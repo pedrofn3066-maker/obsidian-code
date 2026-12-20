@@ -20,7 +20,7 @@ tags:
 
 ### 20/12
 
-> [!calendar]- 📅 20/12/2026 (6 dúvidas · clique para expandir)
+> [!calendar]- 📅 20/12/2026 (7 dúvidas · clique para expandir)
 > > [!question]- 20/12 12:19 · Legislação Tributária Federal · Treino de CIDE pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — CIDE-Remessas sobre patentes e marcas
 > > A Sigma Alimentos Ltda., com sede no Brasil, paga mensalmente royalties à controladora no exterior pelo uso da marca e pela exploração de uma patente de envase. O contador prepara parecer sobre a CIDE, contribuição com previsão constitucional que alcança determinada atividade econômica como instrumento da atuação da União. À luz da Constituição e da legislação, é correto afirmar que a CIDE:
 > >
@@ -155,6 +155,27 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]
 > > > **Fonte:** P2 - Legislação Tributária Federal.md:222 (RIPI, art. 19-A; p. 15)
+>
+> > [!question]- 20/12 18:26 · Legislação Tributária Federal · Treino de disponibilidade da renda pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — condição suspensiva impede a disponibilidade jurídica
+> > Sobre a disponibilidade econômica ou jurídica que configura o fato gerador do IR, é correto afirmar que
+> >
+> > (A) o fato gerador exige disponibilidade financeira, isto é, dinheiro em mãos ou na conta.
+> > (B) <mark style="background:#affad1">a disponibilidade jurídica dispensa o recebimento físico, mas não existe enquanto o direito depende de condição suspensiva.</mark>
+> > (C) a disponibilidade econômica e a jurídica precisam estar presentes ao mesmo tempo.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o direito sob condição suspensiva já gera disponibilidade jurídica.</mark>
+> > (E) para o STJ, disponibilidade financeira e disponibilidade econômica são a mesma coisa.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Disponibilidade ==jurídica== é ter ==direito ao crédito== garantido por lei ou contrato, sem recebê-lo fisicamente. Mas, enquanto o direito depende de ==condição suspensiva==, ele ainda não existe (CC, art. 125), logo ==não há disponibilidade jurídica==. D afirma o contrário. Basta uma das duas (econômica **ou** jurídica), e a financeira não é necessária.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: a frase da condição suspensiva já estava grifada de vermelho.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal.md:1271 (CTN, art. 43; PDF p. 16)
 
 ### 17/12
 

@@ -15,7 +15,7 @@ nota: "P2 - Comércio Internacional"
 secao: "Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)"
 conceito: "desconto da própria operação reduz valor aduaneiro; sem teto; RFB prova subfaturamento"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "intermediário"
 lote: "SM5"
 situacao: ainda errando

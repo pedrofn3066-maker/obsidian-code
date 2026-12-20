@@ -15,11 +15,14 @@ assuntos:
   - "Compensação de prejuízos fiscais (arts. 579 a 586)"
   - "Taxas: serviço, polícia e base de cálculo (jurisprudência)"
   - "Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)"
+  - "Responsabilidade Tributária"
+  - "Prazo de recolhimento, MP e empréstimo compulsório"
+  - "Sigilo bancário e acesso do Fisco (LC 105/2001)"
 slot:
-total: 11
-acertos: 9
-tempo_min: 30
-erro_tipo:
+total: 16
+acertos: 14
+tempo_min: 42
+erro_tipo: desconhecimento
 banca: FGV
 origem: aula
 tec:

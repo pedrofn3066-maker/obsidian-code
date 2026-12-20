@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P2"
 situacao: acertou depois
 volta_em: 2026-12-21
-erros_heading: 1
+erros_heading: 2
 ---
 # direção é única em cada esfera, não no Ministério da Saúde
 

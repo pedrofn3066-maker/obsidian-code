@@ -15,7 +15,7 @@ nota: "P2 - Comércio Internacional"
 secao: "Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)"
 conceito: "AFC: simplificar procedimentos, coordenar órgãos, gestão de riscos e padrões internacionais"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "iniciante"
 lote: "SM2"
 situacao: ainda errando

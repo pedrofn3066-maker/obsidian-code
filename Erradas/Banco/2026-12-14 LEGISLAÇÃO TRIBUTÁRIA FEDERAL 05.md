@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P1"
 situacao: acertou depois
 volta_em: 2026-12-18
-erros_heading: 2
+erros_heading: 3
 ---
 # condição suspensiva impede a disponibilidade jurídica; financeira não é exigida
 

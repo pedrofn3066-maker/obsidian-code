@@ -18,11 +18,15 @@ assuntos:
   - "Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)"
   - "Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)"
   - "Transparência, câmbio, subvenções e indústria nascente (GATT, arts. X, XV, XVI e XVIII)"
+  - "Cláusula da nação mais favorecida (GATT, art. I)"
+  - "Teoria das Vantagens Comparativas (David Ricardo): custo de oportunidade, produtividade relativa × salário relativo e limites"
+  - "Do Bretton Woods ao GATT 1947: a OIC que não nasceu, o GATT como acordo e as rodadas de negociação"
+  - "Estrutura institucional e processo decisório da OMC (Acordo Constitutivo, arts. IV, VI, VIII e IX)"
 slot:
-total: 15
-acertos: 10
-tempo_min: 50
-erro_tipo:
+total: 22
+acertos: 16
+tempo_min: 67
+erro_tipo: desconhecimento
 banca: FGV
 origem: aula
 tec:
@@ -31,7 +35,7 @@ obs: "Gerado de Questoes/Aula/2026-12-20.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Mercosul: solução de controvérsias - evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR) — 1/2
+- Mercosul: solução de controvérsias - evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR) — 2/4
 - Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º) — 0/1
 - Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º) — 0/1
 - Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81) — 0/1

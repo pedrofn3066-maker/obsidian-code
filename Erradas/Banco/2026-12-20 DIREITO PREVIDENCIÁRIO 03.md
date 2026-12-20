@@ -15,7 +15,7 @@ nota: "P2 - Direito Previdenciário"
 secao: "Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)"
 conceito: "pessoa física pode equiparar-se a empresa para encargos previdenciários"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "intermediário"
 lote: "SM5"
 situacao: ainda errando

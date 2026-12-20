@@ -32,6 +32,27 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/12
+
+> [!calendar]- 📅 20/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 20/12 17:20 · Contabilidade Avançada · Treino de venda em moeda estrangeira (CPC 02) pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — receita pela taxa da data da venda
+> > Em 31/10, uma empresa tinha estoque de R$ 40.000. Em 05/11, vendeu metade dele a um cliente no exterior por US$ 5.000, a receber em 90 dias. O dólar valia R$ 5,40 na data da venda e R$ 5,90 em 30/11; a cotação projetada para o fechamento era R$ 5,50. O resultado bruto de novembro é de
+> >
+> > (A) R$ 9.500.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 7.500.</mark>
+> > (C) <mark style="background:#affad1">R$ 7.000.</mark>
+> > (D) R$ 27.000.
+> > (E) R$ 29.500.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A receita entra pela ==taxa à vista da data da transação== (CPC 02, item 21): 5.000 × 5,40 = 27.000; CMV = 20.000; resultado bruto = ==7.000==. A taxa projetada (5,50, que você usou) não vale nada contabilmente. A diferença até 5,90 é ==variação cambial== do recebível, resultado financeiro, fora do resultado bruto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]]
+> > > **Fonte:** P2 - Contabilidade Avançada e de Custos.md:6136 e 6158 (CPC 02, itens 21 e 23)
+
 ### 18/12
 
 > [!calendar]- 📅 18/12/2026 (3 dúvidas · clique para expandir)

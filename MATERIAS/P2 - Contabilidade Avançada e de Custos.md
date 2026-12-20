@@ -6133,7 +6133,7 @@ Uma entidade mantém atividades em moeda estrangeira de duas formas: **transaç�
 
 - **Moeda funcional** é a do ambiente econômico principal em que a entidade opera, normalmente aquele em que ela <mark style="background:#fff88f">gera e despende caixa</mark>; pesam a moeda que mais influencia os preços de venda e a que mais influencia os custos (mão de obra, matéria-prima) (definições, p. 4; item 9, p. 5).
 - **Itens monetários** são dinheiro em caixa e ativos e passivos a receber ou pagar em <mark style="background:#fff88f">número fixo ou determinável de unidades de moeda</mark> (clientes, fornecedores, empréstimos). O resto (estoque, imobilizado, adiantamentos em bens) é não monetário (definições, p. 4).
-- **Reconhecimento inicial:** pela taxa de câmbio **à vista da data da transação** (item 21, p. 9).
+- **Reconhecimento inicial:** pela taxa de câmbio **<mark style="background:rgba(255,0,0,0.25)">à vista da data da transação</mark>** (item 21, p. 9).
 
 **No fechamento de cada período (item 23, p. 9)**
 

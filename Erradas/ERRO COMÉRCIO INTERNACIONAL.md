@@ -20,7 +20,7 @@ tags:
 
 ### 20/12
 
-> [!calendar]- 📅 20/12/2026 (5 dúvidas · clique para expandir)
+> [!calendar]- 📅 20/12/2026 (6 dúvidas · clique para expandir)
 > > [!question]- 20/12 12:19 · Comércio Internacional · Treino de Acordo sobre Facilitação do Comércio pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — objetivos do AFC
 > > Reduzir procedimentos ineficientes no comércio exterior e adotar boas práticas de governo, como coordenação entre órgãos, gestão de riscos e uso de tecnologias e padrões internacionais, são objetivos do:
 > >
@@ -125,6 +125,27 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]
 > > > **Fonte:** P2 - Comércio Internacional.md:1080–1081 (Protocolo de Olivos; PDF p. 81)
+>
+> > [!question]- 20/12 17:20 · Comércio Internacional · Treino de acesso direto ao TPR pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — acesso direto pede acordo expresso, sem GMC
+> > Pelo Protocolo de Olivos, o acesso direto ao Tribunal Permanente de Revisão, em instância única,
+> >
+> > (A) <mark style="background:#affad1">depende de acordo expresso das partes, depois de concluídas as negociações diretas.</mark>
+> > (B) pode ser pedido unilateralmente por qualquer Estado envolvido.
+> > (C) só é possível depois do laudo do Tribunal Arbitral Ad Hoc.
+> > (D) fica limitado às questões de direito, como o recurso de revisão.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">exige a passagem prévia e obrigatória pelo Grupo Mercado Comum.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Em Olivos, a fase do ==GMC é facultativa==. Depois das ==negociações diretas==, as partes podem pular o TAH e ir ==direto ao TPR em instância única==, mas só por ==acordo expresso==. Unilateral é o acionamento do TAH (B). Nesse acesso direto não há a limitação às questões de direito (D), que é do recurso de revisão.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Terceiro erro seguido no fluxo de Olivos (P1 17 e simulados): vale a /aula.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]
+> > > **Fonte:** P2 - Comércio Internacional.md:1080 (Protocolo de Olivos)
 
 ### 19/12
 

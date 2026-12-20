@@ -15,7 +15,7 @@ nota: "P2 - Direito Previdenciário"
 secao: "Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)"
 conceito: "Adicional de 2,5% dos bancos incide também sobre contribuintes individuais"
 conf: ""
-causa: "não sabia"
+causa: "desatenção"
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando

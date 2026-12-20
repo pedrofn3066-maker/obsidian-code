@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "5"
 situacao: ainda errando
 volta_em: 2026-11-20
-erros_heading: 7
+erros_heading: 8
 ---
 # estoque fica na taxa do dia; só a dívida vai ao fechamento
 

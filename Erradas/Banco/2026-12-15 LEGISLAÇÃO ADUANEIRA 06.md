@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P1"
 situacao: acertou depois
 volta_em: 2026-12-19
-erros_heading: 1
+erros_heading: 3
 ---
 # S.A. aberta é Expressa, sem limite
 

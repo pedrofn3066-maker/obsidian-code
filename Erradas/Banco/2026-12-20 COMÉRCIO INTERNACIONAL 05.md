@@ -15,12 +15,12 @@ nota: "P2 - Comércio Internacional"
 secao: "Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)"
 conceito: "Laudo ex aequo et bono não admite recurso de revisão ao TPR"
 conf: "?"
-causa: "chute"
+causa: "desatenção"
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando
 volta_em: 2026-12-21
-erros_heading: 4
+erros_heading: 5
 ---
 # ex aequo et bono não sobe ao TPR
 

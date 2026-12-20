@@ -13,14 +13,14 @@ gab: "A"
 heading: "[[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]]"
 nota: "P2 - Legislação Aduaneira"
 secao: "II: sujeitos e mercadoria não identificada"
-conceito: "Encomenda: importador é contribuinte; encomendante predeterminado é solidário"
+conceito: "Conta e ordem: importadora contribuinte; adquirente solidário"
 conf: ""
-causa: ""
+causa: "desatenção"
 nivel: "intermediário"
-lote: "P1"
+lote: "P2"
 situacao: ainda errando
 volta_em: 2026-12-21
-erros_heading: 3
+erros_heading: 5
 ---
 # encomendante é solidário, importador é contribuinte
 

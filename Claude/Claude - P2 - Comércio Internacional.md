@@ -53,6 +53,14 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] — P2 - Comércio Internacional.md:1080–1081 (Protocolo de Olivos; PDF p. 81)
 
+> [!question]- 20/12/2026 · P2 - Comércio Internacional · acesso direto pede acordo expresso, sem GMC (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Olivos: negociações diretas → ==GMC (facultativo)== → TAH (unilateral) → TPR (revisão, só direito).
+> Acesso direto ao TPR: ==acordo expresso==, após negociações diretas, sem limite a questões de direito.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] — P2 - Comércio Internacional.md:1080 (Protocolo de Olivos)
+
 ### 19/12
 
 > [!question]- 19/12/2026 · P2 - Comércio Internacional · GMC é facultativo; TAH se aciona sozinho (análise enxuta do lote R2 da /revisao S1)

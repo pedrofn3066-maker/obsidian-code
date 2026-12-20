@@ -15,7 +15,7 @@ nota: "P2 - Legislação Aduaneira"
 secao: "IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)"
 conceito: "Granel: IPI só sobre o que exceder 1%; II sobre toda a falta"
 conf: "?"
-causa: "chute"
+causa: "desatenção"
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando

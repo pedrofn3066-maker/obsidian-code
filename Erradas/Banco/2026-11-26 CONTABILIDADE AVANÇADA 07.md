@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "2"
 situacao: ainda errando
 volta_em: 2026-11-27
-erros_heading: 7
+erros_heading: 8
 ---
 # alta do dólar aumenta a dívida em reais e gera despesa, não receita
 

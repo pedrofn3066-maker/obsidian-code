@@ -15,7 +15,7 @@ nota: "P2 - Legislação Aduaneira"
 secao: "Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685)"
 conceito: "cinco penalidades aduaneiras: perdimento de veículo, mercadoria e moeda, multa e sanção administrativa"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "intermediário"
 lote: "SM1"
 situacao: ainda errando

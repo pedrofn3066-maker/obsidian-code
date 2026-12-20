@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "R2"
 situacao: acertou depois
 volta_em: 2026-12-20
-erros_heading: 2
+erros_heading: 3
 ---
 # até 2026: R$ 81 mil e 1 empregado; 2027: R$ 110 mil e 2; 2028: R$ 140 mil
 

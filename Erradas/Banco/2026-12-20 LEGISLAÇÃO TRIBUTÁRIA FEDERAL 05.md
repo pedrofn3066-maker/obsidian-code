@@ -15,7 +15,7 @@ nota: "P2 - Legislação Tributária Federal"
 secao: "CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)"
 conceito: "CIDE-Remessas não incide sobre software, salvo transferência de tecnologia"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando

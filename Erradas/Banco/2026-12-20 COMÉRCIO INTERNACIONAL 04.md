@@ -15,7 +15,7 @@ nota: "P2 - Comércio Internacional"
 secao: "Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)"
 conceito: "GATT art. XXIV prevê expressamente só ALC e união aduaneira"
 conf: "?"
-causa: "chute"
+causa: "desatenção"
 nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando

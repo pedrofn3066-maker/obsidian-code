@@ -15,7 +15,7 @@ nota: "P2 - Legislação Tributária Federal"
 secao: "CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)"
 conceito: "CIDE-Combustíveis integra a receita bruta do vendedor"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "avançado"
 lote: "SM5"
 situacao: ainda errando

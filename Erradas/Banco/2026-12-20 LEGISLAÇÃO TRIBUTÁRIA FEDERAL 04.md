@@ -15,7 +15,7 @@ nota: "P2 - Legislação Tributária Federal"
 secao: "IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)"
 conceito: "IOF-ouro: 30% ao Estado de origem e 70% ao Município"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "avançado"
 lote: "SM6"
 situacao: ainda errando

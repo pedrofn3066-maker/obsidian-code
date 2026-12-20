@@ -59,6 +59,46 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] — P2 - Legislação Aduaneira.md:1033 e 1036 (RA, arts. 104 e 106)
 
+> [!question]- 20/12/2026 · P2 - Legislação Aduaneira · Ilimitada é acima de US$ 150 mil; órgão público dispensado (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> RADAR: Expressa = ==S.A. aberta e estatais==; Limitada = ==até US$ 50/150 mil por 6 meses==; Ilimitada = ==acima de US$ 150 mil==.
+> Dispensados: PF sem revenda e ==órgãos públicos== (direta, autárquica, fundacional).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]] — P2 - Legislação Aduaneira.md:131–133 e dispensas (IN RFB 1.984/2020, arts. 16, 17 e 19)
+
+> [!question]- 20/12/2026 · P2 - Legislação Aduaneira · adquirente por conta e ordem é solidário (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Regra única: ==quem registra a DI é contribuinte==.
+> Quem fica por trás (adquirente na conta e ordem, encomendante) = ==solidário==, sem benefício de ordem.
+> Transportador e depositário = responsáveis (art. 105).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] — P2 - Legislação Aduaneira.md:1033 e 1036 (RA, arts. 104 e 106)
+
+> [!question]- 20/12/2026 · P2 - Legislação Aduaneira · extravio no transporte: transportador responde sozinho (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Art. 104 contribuinte (==quem registra==); art. 105 ==responsáveis sozinhos== (transportador, depositário: extravio); art. 106 ==solidários== (quem está por trás).
+> Quem tinha a guarda no extravio responde.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Papel | Quem | Artigo |
+> > | --- | --- | --- |
+> > | Contribuinte | quem registra a DI | 104 |
+> > | Responsável (sozinho) | transportador, depositário | 105 |
+> > | Solidário | adquirente por conta e ordem, encomendante | 106 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] — P2 - Legislação Aduaneira.md:1035 (RA, art. 105)
+
+> [!question]- 20/12/2026 · P2 - Legislação Aduaneira · exportação fora do limite da Limitada (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Limitada: ==importações== até US$ 50/150 mil ==por 6 meses==, pelo valor aduaneiro.
+> Fora do limite: ==exportação==, ZFM, conta e ordem (importadora), sem cobertura cambial.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]] — P2 - Legislação Aduaneira.md:131 e 144 (IN RFB 1.984/2020, art. 17, §§ 2º a 4º)
+
 ### 19/12
 
 > [!question]- 19/12/2026 · P2 - Legislação Aduaneira · encomendante é responsável solidário, não contribuinte (análise enxuta do lote P1 da /slot S2)

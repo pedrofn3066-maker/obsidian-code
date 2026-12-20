@@ -398,3 +398,12 @@ O | (B) R$ 46.000. |
 O | (C) R$ 44.000. |
 O | (D) R$ 39.000. |
 I | Você marcou C; gabarito E. Causa: não sabia. Os dois controles chegam ao mesmo saldo ajustado. Pelo extrato: 46.000 − 11.000 + 4.000 = 39.000. O Razão ainda não tinha a cobrança nem a tarifa: Razão + 5.300 − 300 = 39.000, logo R$ 34.000. **(C)** somou a cobrança e tirou a tarifa a partir do saldo já ajustado: 39.000 + 5.300 − 300 = 44.000. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7703`. [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]] |
+
+T | 20/12 17:20 · receita pela taxa da data da venda |
+MCQ | Em 31/10, uma empresa tinha estoque de R$ 40.000. Em 05/11, vendeu metade dele a um cliente no exterior por US$ 5.000, a receber em 90 dias. O dólar valia R$ 5,40 na data da venda e R$ 5,90 em 30/11; a cotação projetada para o fechamento era R$ 5,50. O resultado bruto de novembro é de |
+A | (C) R$ 7.000. |
+O | (A) R$ 9.500. |
+O | (B) R$ 7.500. |
+O | (D) R$ 27.000. |
+O | (E) R$ 29.500. |
+I | Você marcou B; gabarito C. Causa: desatenção. A receita entra pela taxa à vista da data da transação (CPC 02, item 21): 5.000 × 5,40 = 27.000; CMV = 20.000; resultado bruto = 7.000. A taxa projetada (5,50, que você usou) não vale nada contabilmente. A diferença até 5,90 é variação cambial do recebível, resultado financeiro, fora do resultado bruto. Fonte: P2 - Contabilidade Avançada e de Custos.md:6136 e 6158 (CPC 02, itens 21 e 23). [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] |

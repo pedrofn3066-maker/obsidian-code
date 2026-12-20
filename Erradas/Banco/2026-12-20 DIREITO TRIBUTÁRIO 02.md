@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)"
 conceito: "Contribuição do trabalhador custeia só a previdência (benefícios do RGPS)"
 conf: "?"
-causa: "chute"
+causa: "desatenção"
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando

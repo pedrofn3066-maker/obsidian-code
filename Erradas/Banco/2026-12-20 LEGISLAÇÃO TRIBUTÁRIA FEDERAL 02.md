@@ -15,7 +15,7 @@ nota: "P2 - Legislação Tributária Federal"
 secao: "PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)"
 conceito: "não cumulativo: devolução de vendas gera crédito, não exclusão da base"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "intermediário"
 lote: "SM4"
 situacao: ainda errando

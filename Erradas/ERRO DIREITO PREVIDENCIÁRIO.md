@@ -22,7 +22,7 @@ tags:
 
 ### 20/12
 
-> [!calendar]- 📅 20/12/2026 (4 dúvidas · clique para expandir)
+> [!calendar]- 📅 20/12/2026 (7 dúvidas · clique para expandir)
 > > [!question]- 20/12 09:44 · Direito Previdenciário · Treino de segurado especial pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — limite de 4 módulos só na agropecuária; seringueiro sem limite
 > > Joana é seringueira e vive dessa atividade com a família, numa área de 6 módulos fiscais. Antônio planta milho em regime de economia familiar, sem empregados, numa área de 5 módulos fiscais. Assinale a afirmativa correta quanto à condição de segurado especial.
 > >
@@ -119,6 +119,78 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
 > > > **Fonte:** P2 - Direito Previdenciário.md:1837 (Lei 8.212/1991, art. 22, § 1º)
+>
+> > [!question]- 20/12 17:20 · Direito Previdenciário · Treino de segurado especial pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — outorga até 50% e turismo até 120 dias
+> > João é produtor rural em regime de economia familiar, num imóvel de 3 módulos fiscais. Não o faz perder a condição de segurado especial:
+> >
+> > (A) <mark style="background:#affad1">ceder, por contrato escrito de parceria, 40% do imóvel, desde que ele e o parceiro continuem na atividade rural.</mark>
+> > (B) ceder 70% do imóvel em comodato, mantendo-se na atividade.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">explorar turismo rural com hospedagem durante 180 dias no ano.</mark>
+> > (D) associar-se a uma cooperativa de trabalho.
+> > (E) exercer atividade remunerada urbana por 150 dias no ano civil.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O § 9º lista o que ==não descaracteriza==: outorga por contrato ==escrito== de parceria, meação ou comodato de ==até 50%== do imóvel (40% cabe) e turismo rural por <span class="g-prazo">até 120 dias ao ano</span>. Sua dúvida estava certa: o teto do turismo é 120 dias, então 180 descaracteriza. Atividade remunerada também tem teto de 120 dias; cooperativa de trabalho é a exceção expressa à associação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Teto |
+> > > | --- | --- |
+> > > | Outorga escrita do imóvel | até 50% |
+> > > | Turismo rural com hospedagem | até 120 dias/ano |
+> > > | Atividade remunerada | até 120 dias/ano civil |
+> > > | Cooperativa | sim, salvo cooperativa de trabalho |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Os tetos de 120 dias se repetem (turismo, atividade remunerada) e o "120" também aparece no heading vizinho.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md:1438 (Lei 8.212/1991, art. 12, §§ 9º e 10)
+>
+> > [!question]- 20/12 17:20 · Direito Previdenciário · Treino de MEI pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — patronal 3%; própria 5% do salário mínimo
+> > Paula é microempreendedora individual e tem um empregado. Quanto às contribuições previdenciárias, é correto afirmar que ela
+> >
+> > (A) recolhe 20% sobre a remuneração do empregado, como qualquer empresa.
+> > (B) recolhe 5% do salário mínimo como contribuição patronal pelo empregado.
+> > (C) fica isenta de contribuição patronal, por ser MEI.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">contribui obrigatoriamente com 11% do salário mínimo sobre a própria remuneração.</mark>
+> > (E) <mark style="background:#affad1">recolhe 3% sobre o salário de contribuição do empregado, como contribuição patronal, e retém e recolhe a contribuição dele.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O MEI tem ==três papéis==: (1) como empresa, patronal única de <span class="g-num">3%</span> sobre o salário do empregado; (2) retém e recolhe a contribuição do empregado; (3) como contribuinte individual, a própria de <span class="g-num">5% do salário mínimo</span> (plano simplificado), podendo complementar até 20%. Os 11% são do plano simplificado do CI comum, não do MEI.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Papel do MEI | Contribuição |
+> > > | --- | --- |
+> > > | Empregador | 3% sobre o salário do empregado |
+> > > | Retentor | desconta e recolhe a do empregado |
+> > > | Segurado (CI) | 5% do salário mínimo (ou complementa até 20%) |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md:1948 (LC 123/2006, art. 18-C, § 1º; p. 129–130)
+>
+> > [!question]- 20/12 18:26 · Direito Previdenciário · Treino de SUS pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — União 15% da RCL; ACS pelo gestor local
+> > Sobre o Sistema Único de Saúde na Constituição, é correto afirmar que
+> >
+> > (A) a União aplica em saúde, por ano, pelo menos 12% da receita de impostos.
+> > (B) a direção do SUS é nacional e única para todas as esferas de governo.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">os agentes comunitários de saúde são admitidos pela União por concurso público nacional.</mark>
+> > (D) os percentuais mínimos dos Estados e Municípios são fixados por lei ordinária anual.
+> > (E) <mark style="background:#affad1">a União aplica em saúde, por ano, pelo menos 15% da receita corrente líquida do exercício.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A ==União== aplica no mínimo <span class="g-num">15% da receita corrente líquida</span> (CF, art. 198, § 2º, I). Os agentes comunitários são admitidos pelos ==gestores locais== do SUS por ==processo seletivo público== (§ 4º), não pela União nem por concurso nacional. A direção é ==única em cada esfera==, não nacional para todas; os mínimos de Estados e Municípios vêm de ==lei complementar==.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md:200–205 (CF, art. 198, §§ 2º a 4º)
 
 ### 19/12
 

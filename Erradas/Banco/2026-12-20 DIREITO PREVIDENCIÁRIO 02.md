@@ -15,7 +15,7 @@ nota: "P2 - Direito Previdenciário"
 secao: "Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)"
 conceito: "empregador informa vínculo e remunerações; falha dele não tira direito do empregado"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "intermediário"
 lote: "SM3"
 situacao: ainda errando

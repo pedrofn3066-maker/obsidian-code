@@ -15,7 +15,7 @@ nota: "P2 - Fluência de Dados BD"
 secao: "Características, sintaxe e operadores"
 conceito: "Python: potência , resto %, igualdade"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "intermediário"
 lote: "SM2"
 situacao: ainda errando

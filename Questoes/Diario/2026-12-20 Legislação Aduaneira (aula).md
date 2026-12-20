@@ -21,11 +21,16 @@ assuntos:
   - "II: não ocorrência e não incidência"
   - "IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)"
   - "II: sujeitos e mercadoria não identificada"
+  - "Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)"
+  - "Controle aduaneiro de veículos (RA, arts. 26 a 36 e 64)"
+  - "Administração aduaneira (CF, art. 237; RA, arts. 15, 16 e 25)"
+  - "Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)"
+  - "Tributação do comércio exterior e princípios (CF)"
 slot:
-total: 19
-acertos: 14
-tempo_min: 41
-erro_tipo:
+total: 29
+acertos: 20
+tempo_min: 65
+erro_tipo: desatencao
 banca: FGV
 origem: aula
 tec:
@@ -37,7 +42,8 @@ obs: "Gerado de Questoes/Aula/2026-12-20.md pela /aula. Itens inéditos curtos, 
 - Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685) — 0/1
 - ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º) — 1/2
 - Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643) — 0/1
-- IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242) — 0/1
-- II: sujeitos e mercadoria não identificada — 0/1
+- IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242) — 1/2
+- II: sujeitos e mercadoria não identificada — 0/3
+- Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17) — 0/2
 
 Log completo: [[2026-12-20]] (`Questoes/Aula/`).

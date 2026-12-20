@@ -59,6 +59,15 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] — P2 - Legislação Tributária Federal.md:222 (RIPI, art. 19-A; p. 15)
 
+> [!question]- 20/12/2026 · P2 - Legislação Tributária Federal · condição suspensiva impede a disponibilidade jurídica (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> Disponibilidade ==econômica ou jurídica==: basta uma.
+> Jurídica = direito ao crédito sem receber, mas ==não sob condição suspensiva==.
+> Financeira (dinheiro na mão) ==não é exigida==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] — P2 - Legislação Tributária Federal.md:1271 (CTN, art. 43; PDF p. 16)
+
 ### 17/12
 
 > [!question]- 17/12/2026 · P2 - Legislação Tributária Federal · nova industrialização reabre o IPI na segunda locação (análise enxuta do lote R1 da /revisao S1)

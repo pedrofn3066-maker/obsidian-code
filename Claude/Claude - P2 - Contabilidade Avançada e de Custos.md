@@ -8,6 +8,17 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/12
+
+> [!question]- 20/12/2026 · P2 - Contabilidade Avançada e de Custos · receita pela taxa da data da venda (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Venda em moeda estrangeira: receita pela ==taxa da data da venda==.
+> No fechamento, o recebível vai à taxa de fechamento e a diferença é ==variação cambial (financeira)==.
+> Taxa projetada é distrator.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] — P2 - Contabilidade Avançada e de Custos.md:6136 e 6158 (CPC 02, itens 21 e 23)
+
 ### 18/12
 
 > [!question]- 18/12/2026 · P2 - Contabilidade Avançada e de Custos · o ORA acumulado também entra no ganho (análise enxuta do lote P2 da /slot S6)

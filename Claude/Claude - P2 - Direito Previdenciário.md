@@ -49,6 +49,48 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — P2 - Direito Previdenciário.md:1837 (Lei 8.212/1991, art. 22, § 1º)
 
+> [!question]- 20/12/2026 · P2 - Direito Previdenciário · outorga até 50% e turismo até 120 dias (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> Segurado especial: outorga escrita de ==até 50%== do imóvel não descaracteriza.
+> Turismo rural e atividade remunerada: ==até 120 dias== no ano.
+> Cooperativa sim, ==salvo cooperativa de trabalho==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Teto |
+> > | --- | --- |
+> > | Outorga escrita do imóvel | até 50% |
+> > | Turismo rural com hospedagem | até 120 dias/ano |
+> > | Atividade remunerada | até 120 dias/ano civil |
+> > | Cooperativa | sim, salvo cooperativa de trabalho |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] — P2 - Direito Previdenciário.md:1438 (Lei 8.212/1991, art. 12, §§ 9º e 10)
+
+> [!question]- 20/12/2026 · P2 - Direito Previdenciário · patronal 3%; própria 5% do salário mínimo (análise enxuta do lote P2 da /slot S4)
+> **Explicação do Tutor:**
+> MEI = empregador (==3%== sobre o salário do empregado) + retentor + segurado (==5% do SM==).
+> 11% é o plano simplificado do CI comum.
+> Empregador doméstico não pode contratar MEI.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Papel do MEI | Contribuição |
+> > | --- | --- |
+> > | Empregador | 3% sobre o salário do empregado |
+> > | Retentor | desconta e recolhe a do empregado |
+> > | Segurado (CI) | 5% do salário mínimo (ou complementa até 20%) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] — P2 - Direito Previdenciário.md:1948 (LC 123/2006, art. 18-C, § 1º; p. 129–130)
+
+> [!question]- 20/12/2026 · P2 - Direito Previdenciário · União 15% da RCL; ACS pelo gestor local (análise enxuta do lote P3 da /slot S4)
+> **Explicação do Tutor:**
+> SUS: União ==15% da RCL==; Estados e Municípios por ==LC==.
+> ACS e ACE: ==gestores locais==, ==processo seletivo público==.
+> Direção ==única em cada esfera==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] — P2 - Direito Previdenciário.md:200–205 (CF, art. 198, §§ 2º a 4º)
+
 ### 19/12
 
 > [!question]- 19/12/2026 · P2 - Direito Previdenciário · facultativo não sumiu com a CF/88; segurado especial não é todo rural (análise enxuta do lote P5 da /slot S6)

@@ -15,7 +15,7 @@ nota: "P2 - Comércio Internacional"
 secao: "Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)"
 conceito: "dumping predatório: eliminar concorrência no importador e depois subir preço"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "intermediário"
 lote: "SM5"
 situacao: ainda errando

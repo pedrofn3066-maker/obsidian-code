@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P5"
 situacao: acertou depois
 volta_em: 2026-11-20
-erros_heading: 7
+erros_heading: 8
 ---
 # variação de empréstimo em dólar vai ao resultado, não ao AAC
 

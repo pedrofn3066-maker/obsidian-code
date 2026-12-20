@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "3. Embargos à Execução Fiscal"
 conceito: "embargos à execução fiscal: 30 dias da intimação da penhora"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "iniciante"
 lote: "SM4"
 situacao: ainda errando

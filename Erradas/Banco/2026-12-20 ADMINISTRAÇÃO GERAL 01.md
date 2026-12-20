@@ -15,7 +15,7 @@ nota: "P1 - Administração Geral"
 secao: "Partes interessadas, áreas de conhecimento e grupos de processos"
 conceito: "iniciação do projeto: Termo de Abertura formaliza necessidades e produto"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "iniciante"
 lote: "SM2"
 situacao: ainda errando

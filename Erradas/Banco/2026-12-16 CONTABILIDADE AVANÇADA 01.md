@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "R7"
 situacao: ainda errando
 volta_em: 2026-12-17
-erros_heading: 7
+erros_heading: 8
 ---
 # a dívida vai ao balanço pelo dólar do fechamento, e o depósito em dólar gera receita
 

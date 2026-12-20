@@ -1,6 +1,6 @@
 ---
 tipo: historico-metas
-gerado_em: 2026-12-13
+gerado_em: 2026-12-20
 ---
 # Histórico de metas
 
@@ -8,6 +8,7 @@ Uma linha por semana: a meta que o [[Fechamento da semana]] gravou e o que foi f
 
 | Semana | Situação | Meta de questões | Feitas | % da meta | Acerto | Meta de headings novos | Headings de 1º treino | Dias com estudo | Simulado |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 14/12 a 20/12 | em andamento | 900 | 970 | 108% | 74% | 41 | 113 | 7 | 58 |
 | 30/11 a 06/12 | fechada | 960 | 643 | 67% | 83% | 31 | 31 | 7 | — |
 | 23/11 a 29/11 | fechada | 855 | 1092 | 128% | 80% | 38 | 101 | 7 | 63 |
 | 16/11 a 22/11 | fechada | 645 | 1159 | 180% | 77% | 42 | 174 | 7 | — |
@@ -26,7 +27,7 @@ Metas guardadas (lidas na próxima regeração; o fechamento só guarda a semana
 ```json
 {
  "versao": 1,
- "gerado_em": "2026-12-13",
+ "gerado_em": "2026-12-20",
  "metas": [
   {
    "semana": "2026-11-16",
@@ -114,6 +115,30 @@ Metas guardadas (lidas na próxima regeração; o fechamento só guarda a semana
     "Fluência de Dados": 85,
     "Legislação Aduaneira": 85,
     "Legislação Tributária Federal": 130
+   }
+  },
+  {
+   "semana": "2026-12-21",
+   "gerado_em": "2026-12-20",
+   "questoes": 860,
+   "novos": 48,
+   "blocos": {
+    "Adm. e Governança": 25,
+    "Auditoria": 80,
+    "Cont. Geral e Pública": 45,
+    "Const./Adm./Civil/Penal": 60,
+    "Mat. Fin./Estat./RLM": 25,
+    "Língua Inglesa": 20,
+    "Língua Portuguesa": 20,
+    "Economia": 10,
+    "Finanças Públicas": 15,
+    "Comércio Internacional": 95,
+    "Cont. Avançada e de Custos": 45,
+    "Direito Previdenciário": 80,
+    "Direito Tributário": 105,
+    "Fluência de Dados": 35,
+    "Legislação Aduaneira": 130,
+    "Legislação Tributária Federal": 70
    }
   }
  ]

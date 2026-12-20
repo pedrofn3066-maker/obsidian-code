@@ -202,7 +202,7 @@ cssclasses:
 - **Aplicação mínima em saúde (§§ 2º e 3º):** a **União** aplica, por ano, pelo menos <mark>15% da receita corrente líquida</mark> do exercício; Estados, DF e Municípios aplicam percentuais sobre seus impostos (inclusive o IBS, art. 156-A) e transferências, fixados por **lei complementar reavaliada pelo menos a cada 5 anos**, hoje a **LC 141/2012** (PDF Const. 21, p. 20–21).
 - **Agentes comunitários de saúde (ACS) e de combate às endemias (ACE):**
   - atuação **obrigatória e permanente**, atividade **essencial ao SUS e exclusiva de Estado** (inciso IV, EC 140/2026);
-  - admitidos pelos **gestores locais** do SUS por **processo seletivo público** (§ 4º);
+  - admitidos pelos **<mark style="background:rgba(255,0,0,0.25)">gestores locais</mark>** do SUS por **processo seletivo público** (§ 4º);
   - ⚠️ **vedada a contratação temporária ou terceirizada**, salvo **emergência em saúde pública** (§ 4º-A), e submetidos ao **regime dos servidores de cargo efetivo** (§ 4º-B), ambos da EC 140/2026;
   - lei federal fixa regime, **piso salarial nacional** e carreira, com assistência financeira complementar da União (§ 5º); perda do cargo também por descumprir os requisitos legais do exercício (§ 6º);
   - **vencimento a cargo da União**, em dotação própria e exclusiva, **não inferior a 2 salários mínimos**, repassado aos entes, que podem somar incentivos e gratificações; o repasse **não entra no limite de despesa com pessoal** (§§ 7º a 9º e 11, EC 120/2022);
@@ -1435,7 +1435,7 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Não descaracteriza a condição (`Lei 8.212, art. 12, § 9º`):**
-  1. **outorga**, por contrato **escrito** de parceria, meação ou comodato, de <mark>até 50%</mark> do imóvel de até 4 módulos, se outorgante e outorgado continuarem na atividade;
+  1. **outorga**, por contrato **escrito** <mark style="background:rgba(255,0,0,0.25)">de parceria, meação ou comodato</mark>, de <mark>até 50%</mark> do imóvel de até 4 módulos, se outorgante e outorgado continuarem na atividade;
   2. **turismo** rural, inclusive hospedagem, por até **120 dias ao ano**;
   3. **previdência complementar** de entidade **classista**, em razão da condição de trabalhador ou produtor rural;
   4. ser beneficiário (ou ter alguém no grupo beneficiário) de **programa assistencial oficial**;
@@ -1945,7 +1945,7 @@ cssclasses:
     - **a partir de 1º/1/2028:** <mark>R$ 140.000,00</mark> (no início de atividade, R$ 11.666,67 por mês; LC 123, art. 18-A, §§ 1º e 2º, na redação da LC 238, art. 10, I) e **até 2 empregados**.
     - Quadro e texto literal em [[#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]].
   - **O empregado (art. 18-C):** **1** até 31/12/2026 e **até 2** a partir de 1º/1/2027 (LC 238/2026), ganhando **exclusivamente 1 salário mínimo ou o piso da categoria**. No **afastamento legal** de qualquer empregado, pode contratar substitutos **em número equivalente** aos afastados, inclusive por prazo determinado, até cessar o afastamento (§ 2º, na redação da LC 238). Não pode contratar o **cônjuge ou companheiro** (IN INSS 77/2015, só pelo PDF).
-  - **Contribuições:** patronal única de <mark>3% sobre o salário de contribuição do empregado</mark> (art. 18-C, § 1º, III) + **retém e recolhe** a do empregado (§ 1º, I) + a **própria**, como contribuinte individual: **5% do salário mínimo** (plano simplificado, sem aposentadoria por tempo de contribuição) ou complementação até **20%** (p. 129–130).
+  - **Contribuições:** patronal única de <mark>3% sobre o salário de contribuição do empregado</mark> (art. 18-C, § 1º, III) + **retém e recolhe** a do empregado (§ 1º, I) + a **própria**, como contribuinte individual: **<mark style="background:rgba(255,0,0,0.25)">5% do salário mínimo</mark>** (plano simplificado, sem aposentadoria por tempo de contribuição) ou complementação até **20%** (p. 129–130).
   - **Isenções (art. 18-A, § 3º, VI):** IRPJ, IPI, CSLL, Cofins, PIS e CPP (ressalvado o art. 18-C).
   - **Benefício em curso:** auxílio por incapacidade temporária ou salário-maternidade que cobre o **mês inteiro** dispensa a contribuição do MEI naquele mês (p. 128). Formalizar-se como MEI **suspende** a aposentadoria por incapacidade permanente e pode suspender o seguro-desemprego; não corta de imediato o BPC nem o Bolsa Família (p. 127).
 - **Empregador doméstico × MEI (Lei 8.212, art. 24, p. u.):** havendo relação de emprego doméstico, o empregador <mark>não pode contratar MEI</mark>; se contratar, responde por todas as obrigações trabalhistas, tributárias e previdenciárias.

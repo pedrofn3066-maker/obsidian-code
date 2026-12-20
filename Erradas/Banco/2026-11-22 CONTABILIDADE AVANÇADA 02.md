@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P3"
 situacao: ainda errando
 volta_em: 2026-12-17
-erros_heading: 7
+erros_heading: 8
 ---
 # real desvalorizado aumenta a dívida em dólar: despesa financeira
 

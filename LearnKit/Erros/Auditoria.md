@@ -79,7 +79,7 @@ O | (A) III – V – I – IV – II |
 O | (C) I – IV – V – II – III |
 O | (D) III – V – IV – I – II |
 O | (E) I – V – IV – II – III |
-I | Você marcou E; gabarito B. Resolva pela contrapartida de cada lançamento. Pagar empréstimo (II) é D Passivo / C Caixa: crédito no caixa que diminui o passivo (1º efeito). Cancelar venda (I) é D Receita (devolução) / C Caixa: crédito no caixa que diminui a receita (4º efeito). Você trocou I e II, que são os dois créditos no caixa; a diferença está só na conta do outro lado. Os outros: V = débito em Clientes em vez de Caixa; IV = crédito menor no caixa e despesa menor; III = D Caixa / C Empréstimos fictício. Fonte: MATERIAS/P1 - Auditoria.md:2243 e 2250-2253 (partidas dobradas: devedoras e credoras testadas juntas). [[P1 - Auditoria#Testes de superavaliação e subavaliação]] |
+I | Você marcou E; gabarito B. Causa: não sabia. Resolva pela contrapartida de cada lançamento. Pagar empréstimo (II) é D Passivo / C Caixa: crédito no caixa que diminui o passivo (1º efeito). Cancelar venda (I) é D Receita (devolução) / C Caixa: crédito no caixa que diminui a receita (4º efeito). Você trocou I e II, que são os dois créditos no caixa; a diferença está só na conta do outro lado. Os outros: V = débito em Clientes em vez de Caixa; IV = crédito menor no caixa e despesa menor; III = D Caixa / C Empréstimos fictício. Fonte: MATERIAS/P1 - Auditoria.md:2243 e 2250-2253 (partidas dobradas: devedoras e credoras testadas juntas). [[P1 - Auditoria#Testes de superavaliação e subavaliação]] |
 
 T | 20/12 13:49 · documentar tempestivamente |
 MCQ | Pela norma de auditoria sobre documentação, preparar documentação de auditoria suficiente e apropriada melhora a qualidade da auditoria quando isso é feito com: |
@@ -88,7 +88,7 @@ O | (A) comparabilidade. |
 O | (B) materialidade. |
 O | (C) verificabilidade. |
 O | (D) conservadorismo. |
-I | Você marcou C; gabarito E. Causa: chute. A NBC TA 230 manda preparar a documentação tempestivamente: a feita depois do trabalho tende a ser menos precisa. A tempestividade é que melhora a qualidade e facilita a revisão antes do relatório. Verificabilidade (marcada) é característica qualitativa de melhoria da informação contábil (estrutura conceitual), não requisito da documentação de auditoria. Fonte: MATERIAS/P1 - Auditoria.md:859 (NBC TA 230). [[P1 - Auditoria#O que registrar e quando (NBC TA 230)]] |
+I | Você marcou C; gabarito E. Causa: não sabia. A NBC TA 230 manda preparar a documentação tempestivamente: a feita depois do trabalho tende a ser menos precisa. A tempestividade é que melhora a qualidade e facilita a revisão antes do relatório. Verificabilidade (marcada) é característica qualitativa de melhoria da informação contábil (estrutura conceitual), não requisito da documentação de auditoria. Fonte: MATERIAS/P1 - Auditoria.md:859 (NBC TA 230). [[P1 - Auditoria#O que registrar e quando (NBC TA 230)]] |
 
 T | 20/12 14:41 · métodos de seleção da NBC TA 530 |
 MCQ | As alternativas abaixo trazem métodos que o auditor usa para selecionar amostras, exceto uma. Assinale-a. |
@@ -97,4 +97,4 @@ O | (A) Seleção aleatória. |
 O | (B) Seleção sistemática. |
 O | (D) Seleção ao acaso. |
 O | (E) Seleção de bloco. |
-I | Você marcou E; gabarito C. Causa: chute. A NBC TA 530 lista cinco métodos de seleção: aleatória, sistemática, por unidade monetária, ao acaso e de bloco. A seleção de bloco existe, só que em geral não serve para amostragem, porque itens contíguos tendem a ser parecidos; por isso parece intrusa. "Seleção por intervalo" não está na lista (o intervalo é ferramenta da sistemática, não um método próprio). Fonte: MATERIAS/P1 - Auditoria.md:1767 e 1803 (NBC TA 530). [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] |
+I | Você marcou E; gabarito C. Causa: não sabia. A NBC TA 530 lista cinco métodos de seleção: aleatória, sistemática, por unidade monetária, ao acaso e de bloco. A seleção de bloco existe, só que em geral não serve para amostragem, porque itens contíguos tendem a ser parecidos; por isso parece intrusa. "Seleção por intervalo" não está na lista (o intervalo é ferramenta da sistemática, não um método próprio). Fonte: MATERIAS/P1 - Auditoria.md:1767 e 1803 (NBC TA 530). [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] |

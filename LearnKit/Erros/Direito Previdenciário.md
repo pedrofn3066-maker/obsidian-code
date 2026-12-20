@@ -132,7 +132,7 @@ O | (A) como professora empregada, Renata é a responsável pelos próprios reco
 O | (B) a Receita Federal não tem a atribuição de identificar falta de recolhimento previdenciário de segurados empregados. |
 O | (C) Renata precisa entrar com ação judicial contra o empregador para obrigá-lo a recolher as contribuições devidas. |
 O | (E) se o empregador não recolher a cota patronal, Renata pode perder o direito à aposentadoria. |
-I | Você marcou C; gabarito D. Do segurado empregado, quem desconta, recolhe e informa é o empregador: ele declara à Previdência o vínculo e as remunerações. A cobrança do que faltou é da Receita Federal, por fiscalização e lançamento, não da empregada por ação judicial (C). A falha do empregador também não tira o direito de Renata ao benefício (E errada). Fonte: MATERIAS/P2 - Direito Previdenciário.md:2655 (Lei 8.212/1991, art. 32, III e IV). [[P2 - Direito Previdenciário#Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)]] |
+I | Você marcou C; gabarito D. Causa: não sabia. Do segurado empregado, quem desconta, recolhe e informa é o empregador: ele declara à Previdência o vínculo e as remunerações. A cobrança do que faltou é da Receita Federal, por fiscalização e lançamento, não da empregada por ação judicial (C). A falha do empregador também não tira o direito de Renata ao benefício (E errada). Fonte: MATERIAS/P2 - Direito Previdenciário.md:2655 (Lei 8.212/1991, art. 32, III e IV). [[P2 - Direito Previdenciário#Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)]] |
 
 T | 20/12 14:21 · PF equiparada a empresa |
 MCQ | Sobre as responsabilidades das sociedades empresárias e dos empregadores domésticos na Previdência Social, é correto afirmar que: |
@@ -141,7 +141,7 @@ O | (A) as contribuições das sociedades empresárias e dos empregadores domés
 O | (B) o empregador doméstico é segurado obrigatório do RGPS. |
 O | (C) todas as sociedades empresárias nacionais recolhem a cota patronal da mesma forma. |
 O | (E) o empregador doméstico deve recolher sua contribuição até o dia 30 do mês seguinte. |
-I | Você marcou B; gabarito D. Causa: chute. A lei equipara pessoas físicas a empresa para os encargos previdenciários: o contribuinte individual em relação a quem lhe presta serviço e a pessoa física dona de obra de construção civil, entre outros. Contratar empregada doméstica não faz do empregador segurado obrigatório (B): ele é contribuinte (cota patronal), e só é segurado se tiver atividade própria que o enquadre. Fonte: MATERIAS/P2 - Direito Previdenciário.md:1722 e 1726-1727 (Lei 8.212/1991, art. 15, parágrafo único); ponte em 1293. [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]] |
+I | Você marcou B; gabarito D. Causa: não sabia. A lei equipara pessoas físicas a empresa para os encargos previdenciários: o contribuinte individual em relação a quem lhe presta serviço e a pessoa física dona de obra de construção civil, entre outros. Contratar empregada doméstica não faz do empregador segurado obrigatório (B): ele é contribuinte (cota patronal), e só é segurado se tiver atividade própria que o enquadre. Fonte: MATERIAS/P2 - Direito Previdenciário.md:1722 e 1726-1727 (Lei 8.212/1991, art. 15, parágrafo único); ponte em 1293. [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]] |
 
 T | 20/12 16:38 · 22,5% também sobre o contribuinte individual |
 MCQ | No mês, o Banco Kappa pagou R$ 200.000 a empregados e R$ 40.000 a contribuintes individuais. Desconsiderados o GILRAT e as contribuições de terceiros, a contribuição patronal básica, já com o adicional das instituições financeiras, é de |
@@ -150,4 +150,31 @@ O | (A) R$ 48.000. |
 O | (B) R$ 45.000. |
 O | (C) R$ 53.000. |
 O | (E) R$ 40.000. |
-I | Você marcou C; gabarito D. Causa: não sabia. O adicional de 2,5% (art. 22, § 1º) incide sobre as bases dos incisos I e III: empregados/avulsos **e** contribuintes individuais. Conta: 22,5% × 240.000 = 54.000. Você aplicou 20% ao CI (53.000) porque misturou com o GILRAT, que é que não incide sobre CI (só inciso II, empregados e avulsos). Fonte: P2 - Direito Previdenciário.md:1837 (Lei 8.212/1991, art. 22, § 1º). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
+I | Você marcou C; gabarito D. Causa: desatenção. O adicional de 2,5% (art. 22, § 1º) incide sobre as bases dos incisos I e III: empregados/avulsos **e** contribuintes individuais. Conta: 22,5% × 240.000 = 54.000. Você aplicou 20% ao CI (53.000) porque misturou com o GILRAT, que é que não incide sobre CI (só inciso II, empregados e avulsos). Fonte: P2 - Direito Previdenciário.md:1837 (Lei 8.212/1991, art. 22, § 1º). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
+
+T | 20/12 17:20 · patronal 3%; própria 5% do salário mínimo |
+MCQ | Paula é microempreendedora individual e tem um empregado. Quanto às contribuições previdenciárias, é correto afirmar que ela |
+A | (E) recolhe 3% sobre o salário de contribuição do empregado, como contribuição patronal, e retém e recolhe a contribuição dele. |
+O | (A) recolhe 20% sobre a remuneração do empregado, como qualquer empresa. |
+O | (B) recolhe 5% do salário mínimo como contribuição patronal pelo empregado. |
+O | (C) fica isenta de contribuição patronal, por ser MEI. |
+O | (D) contribui obrigatoriamente com 11% do salário mínimo sobre a própria remuneração. |
+I | Você marcou D; gabarito E. Causa: desatenção. O MEI tem três papéis: (1) como empresa, patronal única de 3% sobre o salário do empregado; (2) retém e recolhe a contribuição do empregado; (3) como contribuinte individual, a própria de 5% do salário mínimo (plano simplificado), podendo complementar até 20%. Os 11% são do plano simplificado do CI comum, não do MEI. Fonte: P2 - Direito Previdenciário.md:1948 (LC 123/2006, art. 18-C, § 1º; p. 129–130). [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] |
+
+T | 20/12 17:20 · outorga até 50% e turismo até 120 dias |
+MCQ | João é produtor rural em regime de economia familiar, num imóvel de 3 módulos fiscais. Não o faz perder a condição de segurado especial: |
+A | (A) ceder, por contrato escrito de parceria, 40% do imóvel, desde que ele e o parceiro continuem na atividade rural. |
+O | (B) ceder 70% do imóvel em comodato, mantendo-se na atividade. |
+O | (C) explorar turismo rural com hospedagem durante 180 dias no ano. |
+O | (D) associar-se a uma cooperativa de trabalho. |
+O | (E) exercer atividade remunerada urbana por 150 dias no ano civil. |
+I | Você marcou C; gabarito A. Causa: desatenção. O § 9º lista o que não descaracteriza: outorga por contrato escrito de parceria, meação ou comodato de até 50% do imóvel (40% cabe) e turismo rural por até 120 dias ao ano. Sua dúvida estava certa: o teto do turismo é 120 dias, então 180 descaracteriza. Atividade remunerada também tem teto de 120 dias; cooperativa de trabalho é a exceção expressa à associação. Fonte: P2 - Direito Previdenciário.md:1438 (Lei 8.212/1991, art. 12, §§ 9º e 10). [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] |
+
+T | 20/12 18:26 · União 15% da RCL; ACS pelo gestor local |
+MCQ | Sobre o Sistema Único de Saúde na Constituição, é correto afirmar que |
+A | (E) a União aplica em saúde, por ano, pelo menos 15% da receita corrente líquida do exercício. |
+O | (A) a União aplica em saúde, por ano, pelo menos 12% da receita de impostos. |
+O | (B) a direção do SUS é nacional e única para todas as esferas de governo. |
+O | (C) os agentes comunitários de saúde são admitidos pela União por concurso público nacional. |
+O | (D) os percentuais mínimos dos Estados e Municípios são fixados por lei ordinária anual. |
+I | Você marcou C; gabarito E. Causa: não sabia. A União aplica no mínimo 15% da receita corrente líquida (CF, art. 198, § 2º, I). Os agentes comunitários são admitidos pelos gestores locais do SUS por processo seletivo público (§ 4º), não pela União nem por concurso nacional. A direção é única em cada esfera, não nacional para todas; os mínimos de Estados e Municípios vêm de lei complementar. Fonte: P2 - Direito Previdenciário.md:200–205 (CF, art. 198, §§ 2º a 4º). [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] |

@@ -15,7 +15,7 @@ nota: "P2 - Legislação Tributária Federal"
 secao: "IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)"
 conceito: "Conta e ordem: 30 dias; data é a da declaração de exportação"
 conf: "?"
-causa: "chute"
+causa: "desatenção"
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando

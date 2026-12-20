@@ -15,7 +15,7 @@ nota: "P2 - Legislação Aduaneira"
 secao: "ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º)"
 conceito: "ZFM: isenção na entrada, exceto armas, fumo, bebidas, automóveis e perfumaria"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "avançado"
 lote: "SM4"
 situacao: ainda errando

@@ -20,7 +20,7 @@ tags:
 
 ### 20/12
 
-> [!calendar]- 📅 20/12/2026 (5 dúvidas · clique para expandir)
+> [!calendar]- 📅 20/12/2026 (9 dúvidas · clique para expandir)
 > > [!question]- 20/12 11:28 · Legislação Aduaneira · Treino de infrações e penalidades aduaneiras pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — as cinco penalidades do RA
 > > Pelo Regulamento Aduaneiro, as penalidades para as infrações aduaneiras podem ser aplicadas isolada ou cumulativamente. Essas penalidades consistem em:
 > >
@@ -143,6 +143,94 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]]
 > > > **Fonte:** P2 - Legislação Aduaneira.md:1033 e 1036 (RA, arts. 104 e 106)
+>
+> > [!question]- 20/12 17:20 · Legislação Aduaneira · Treino de habilitação no Siscomex pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — Ilimitada é acima de US$ 150 mil; órgão público dispensado
+> > Sobre a habilitação dos declarantes no Siscomex, é correto afirmar que
+> >
+> > (A) a sociedade anônima de capital fechado se habilita na modalidade Expressa.
+> > (B) na modalidade Limitada, o teto é de US$ 150 mil em importações por ano civil.
+> > (C) a pessoa física fica dispensada de habilitação mesmo quando importa para revender.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">a modalidade Ilimitada vale para capacidade financeira de até US$ 150 mil.</mark>
+> > (E) <mark style="background:#affad1">os órgãos da administração pública direta, autárquica e fundacional são dispensados de habilitação.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > As modalidades sobem por capacidade financeira: ==Limitada== até <span class="g-num">US$ 50 mil ou US$ 150 mil</span> por ==6 meses==; ==Ilimitada== ==acima de US$ 150 mil==; ==Expressa== para S.A. aberta, estatais e subsidiárias integrais. D trocou "acima" por "até". E certa: IN 1.984, art. 19, II, dispensa os órgãos públicos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:131–133 e dispensas (IN RFB 1.984/2020, arts. 16, 17 e 19)
+>
+> > [!question]- 20/12 17:20 · Legislação Aduaneira · Treino de sujeitos do II pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — adquirente por conta e ordem é solidário
+> > Na importação por conta e ordem, quanto ao Imposto de Importação, é correto afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o adquirente é contribuinte, e a importadora, responsável solidária.</mark>
+> > (B) o adquirente só responde se a importadora não pagar, com benefício de ordem.
+> > (C) <mark style="background:#affad1">a importadora é contribuinte, e o adquirente responde solidariamente.</mark>
+> > (D) ambos são contribuintes, em igualdade de condições.
+> > (E) o adquirente não responde, porque não registrou a declaração.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Mesma lógica da encomenda (P1, item 16): ==contribuinte é quem registra a declaração== (RA, art. 104, I), a importadora. Quem está por trás e se beneficia, o ==adquirente por conta e ordem== ou o ==encomendante predeterminado==, é ==responsável solidário== (art. 106). Na conta e ordem o dinheiro é do adquirente, mas o papel de contribuinte não muda.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência no mesmo dia: inverteu os papéis de novo (P1 16).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:1033 e 1036 (RA, arts. 104 e 106)
+>
+> > [!question]- 20/12 18:26 · Legislação Aduaneira · Treino de sujeitos do II pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — extravio no transporte: transportador responde sozinho
+> > Uma mercadoria importada, sob controle aduaneiro, foi extraviada durante o transporte do porto até um porto seco do interior, feito pela Transportadora Sigma. Pelo Regulamento Aduaneiro, responde pelo II sobre a mercadoria extraviada
+> >
+> > (A) <mark style="background:#affad1">a Transportadora Sigma, como responsável.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o importador, como contribuinte, e a transportadora, solidariamente.</mark>
+> > (C) o depositário do porto de origem.
+> > (D) o adquirente por conta e ordem, se houver.
+> > (E) ninguém, porque não houve desembaraço.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O extravio é culpa de quem tinha a mercadoria sob guarda naquele momento. Por isso o art. 105 põe o ==transportador== (inclusive no ==percurso interno==) e o ==depositário== como ==responsáveis== que ==respondem sozinhos==, por exemplo, pelo extravio. Não há solidariedade com o importador aqui: solidários são os do art. 106 (adquirente por conta e ordem, encomendante). Como na mercadoria estava com Sigma, responde Sigma.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Papel | Quem | Artigo |
+> > > | --- | --- | --- |
+> > > | Contribuinte | quem registra a DI | 104 |
+> > > | Responsável (sozinho) | transportador, depositário | 105 |
+> > > | Solidário | adquirente por conta e ordem, encomendante | 106 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Terceiro erro hoje em sujeitos do II: o mapa 104/105/106 ainda não fixou.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:1035 (RA, art. 105)
+>
+> > [!question]- 20/12 18:26 · Legislação Aduaneira · Treino de habilitação no Siscomex pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — exportação fora do limite da Limitada
+> > Uma empresa habilitada na modalidade Limitada do Siscomex quer saber o que conta para o seu limite de operações. É correto afirmar que
+> >
+> > (A) o limite é calculado por ano civil.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">as exportações entram no cálculo do limite.</mark>
+> > (C) a modalidade Expressa tem o mesmo limite de US$ 150 mil.
+> > (D) o limite é apurado pelo preço FOB declarado na exportação.
+> > (E) <mark style="background:#affad1">as exportações não entram no limite da modalidade Limitada.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O limite da Limitada serve para barrar o "laranja" na ==importação==: são ==US$ 50 mil ou US$ 150 mil== em importações por <span class="g-prazo">6 meses consecutivos</span>, pelo ==valor aduaneiro==. Por isso ficam ==fora do limite==: ==exportação==, internação da ZFM, conta e ordem (para a importadora) e importação sem cobertura cambial. Expressa e Ilimitada não têm limite.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Segundo erro hoje no RADAR (P2 7).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:131 e 144 (IN RFB 1.984/2020, art. 17, §§ 2º a 4º)
 
 ### 19/12
 

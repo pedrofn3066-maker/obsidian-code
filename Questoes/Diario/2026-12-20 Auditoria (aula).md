@@ -10,11 +10,13 @@ assuntos:
   - "Confiabilidade da Evidência e os 7 Procedimentos (NBC TA 500)"
   - "Propriedade e confidencialidade dos papéis de trabalho (normas revogadas)"
   - "Métodos de Seleção, Estratificação, Projeção e NBC T 11"
+  - "Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)"
+  - "Definições, ceticismo e julgamento profissional (NBC TA 200, itens 13, 15 e 16)"
 slot:
-total: 6
-acertos: 3
-tempo_min: 12
-erro_tipo:
+total: 10
+acertos: 7
+tempo_min: 22
+erro_tipo: desconhecimento
 banca: FGV
 origem: aula
 tec:
@@ -23,8 +25,8 @@ obs: "Gerado de Questoes/Aula/2026-12-20.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Testes de superavaliação e subavaliação — 0/1
-- O que registrar e quando (NBC TA 230) — 0/1
+- Testes de superavaliação e subavaliação — 1/2
+- O que registrar e quando (NBC TA 230) — 1/2
 - Métodos de Seleção, Estratificação, Projeção e NBC T 11 — 0/1
 
 Log completo: [[2026-12-20]] (`Questoes/Aula/`).

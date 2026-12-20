@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "R2"
 situacao: acertou depois
 volta_em: 2026-12-19
-erros_heading: 2
+erros_heading: 3
 ---
 # 30/6 não é prazo fatal; a vedação só vem 5 anos depois
 

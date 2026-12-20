@@ -15,7 +15,7 @@ nota: "P2 - Legislação Aduaneira"
 secao: "Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)"
 conceito: "universalidade: toda mercadoria do exterior passa por despacho, sujeita ou não ao II"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "avançado"
 lote: "SM4"
 situacao: ainda errando

@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P2"
 situacao: ainda errando
 volta_em: 2026-12-17
-erros_heading: 2
+erros_heading: 3
 ---
 # bônus sujeito a meta futura: condição suspensiva, sem disponibilidade jurídica
 

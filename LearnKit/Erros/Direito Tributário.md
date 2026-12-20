@@ -342,7 +342,7 @@ O | (B) 30 dias, contados da citação. |
 O | (C) 15 dias, contados da citação. |
 O | (D) 10 dias, contados do depósito. |
 O | (E) 15 dias, contados da intimação da penhora. |
-I | Você marcou B; gabarito A. Na execução fiscal, os embargos só vêm depois de garantido o juízo. Por isso o prazo de 30 dias conta da garantia: do depósito, da juntada da fiança ou seguro, ou da intimação da penhora. A citação abre outro prazo, o de 5 dias para pagar ou garantir. Você acertou os 30 dias e trocou o marco. Fonte: MATERIAS/P2 - Direito Tributário.md:10032 e 9725 (LEF, Lei 6.830/1980, art. 16, III). [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]] |
+I | Você marcou B; gabarito A. Causa: não sabia. Na execução fiscal, os embargos só vêm depois de garantido o juízo. Por isso o prazo de 30 dias conta da garantia: do depósito, da juntada da fiança ou seguro, ou da intimação da penhora. A citação abre outro prazo, o de 5 dias para pagar ou garantir. Você acertou os 30 dias e trocou o marco. Fonte: MATERIAS/P2 - Direito Tributário.md:10032 e 9725 (LEF, Lei 6.830/1980, art. 16, III). [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]] |
 
 T | 20/12 16:38 · contribuição do segurado só custeia o RGPS |
 MCQ | Sobre a contribuição do trabalhador e dos demais segurados do regime geral, prevista na Constituição entre as fontes da seguridade social, é correto afirmar que |
@@ -351,4 +351,4 @@ O | (A) custeia toda a seguridade social, isto é, saúde, previdência e assist
 O | (C) custeia apenas a previdência e a assistência social. |
 O | (D) incide sobre as aposentadorias e pensões concedidas pelo regime geral. |
 O | (E) não pode ter alíquotas progressivas, ao contrário da contribuição dos servidores públicos. |
-I | Você marcou A; gabarito B. Causa: chute. A seguridade tem várias fontes, mas a do trabalhador e demais segurados (CF, art. 195, II) tem destino carimbado: o art. 167, XI, veda usá-la para outra coisa que não os benefícios do RGPS. Por isso ela não custeia saúde nem assistência (A e C erram). D erra: a CF exclui aposentadorias e pensões do RGPS da incidência. Fonte: P2 - Direito Tributário.md:633 (a nota não traz o ponto; lastro na prova FGV 2022 SEFAZ-AM Q51; CF arts. 167, XI, e 195, II). [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
+I | Você marcou A; gabarito B. Causa: desatenção. A seguridade tem várias fontes, mas a do trabalhador e demais segurados (CF, art. 195, II) tem destino carimbado: o art. 167, XI, veda usá-la para outra coisa que não os benefícios do RGPS. Por isso ela não custeia saúde nem assistência (A e C erram). D erra: a CF exclui aposentadorias e pensões do RGPS da incidência. Fonte: P2 - Direito Tributário.md:633 (a nota não traz o ponto; lastro na prova FGV 2022 SEFAZ-AM Q51; CF arts. 167, XI, e 195, II). [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
