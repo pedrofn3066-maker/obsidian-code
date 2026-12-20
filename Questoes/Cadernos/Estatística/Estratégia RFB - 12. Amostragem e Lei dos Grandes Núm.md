@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 963656051
 caderno: "Estratégia RFB · 12. Amostragem e Lei dos Grandes Núm"
 materia: Estatística
@@ -43,11 +43,9 @@ Porém, se houver alguma periodicidade nos dados, a amostra selecionada pode nã
 representar bem a população.
 Gabarito: Letra C.
 ​
-12. Amostragem e Lei dos Grandes Números
 
 Tabela da distribuição Qui-quadrado
 Tabela da distribuição Normal padrão
-12. Amostragem e Lei dos Grandes Números
 
 Um Tribunal de Justiça deseja obter uma amostra de tamanho 3.000 de uma população de 60.000 ações. Esse Tribunal
 possui um cadastro em que cada ação está associada, sequencialmente, a um número (começando com o número 1 e
@@ -73,7 +71,6 @@ Gabarito: **D**
 
 > [!quote]- Comentário do professor (Estratégia)
 > GABARITO: LETRA D.
-> 12. Amostragem e Lei dos Grandes Números
 >
 > O enunciado descreve a amostragem sistemática, em que primeiro calculamos a razão R entre o número de elementos
 > da população e o número de elementos da amostra (aqui, temos R = 20); e, em seguida, selecionamos aleatoriamente
@@ -139,8 +136,10 @@ Gabarito: **D**
 > ​
 > M dia
 > eˊ
-> 12. Amostragem e Lei dos Grandes Números
 >
+> Para o nosso exemplo, em uma amostragem uniforme, poderíamos selecionar n
+>  = n
+>  =
 > […]
 
 ### Q18 · #59345593 · FGV Analista Judiciário - Área Apoio Especializado - Área Estatística (TJ AL) 2017 · sem resposta ⚠️ fórmula
@@ -155,7 +154,7 @@ Esses aspectos estão logicamente interligados e sobre eles é correto afirmar q
 - **B)** os indivíduos que serão alvo da pesquisa não precisam de uma característica em comum para delimitar população;
 - **C)** em comum, os modos de seleção demandam a existência de um cadastro exaustivo;
 - **D)** o cálculo do tamanho da amostra depende do conhecimento a respeito do tamanho da população;
-- **E)** mesmo quando a população é finita, é possível sortear uma amostra grande, com probabilidades de ocorrência iguais. Ordem da amostra Ordem da população Idade do indivíduo 1 4 64 2 4 + 3 = 7 41 3 7 + 3 = 10 14 4 10 + 3 = 13 22 5 13 + 3 = 16 28 6 16 + 3 = 19 71 ​ = X ​ = n ​X ∑ ​ = 6 64 + 41 + 14 + 22 + 28 + 71 ​ = 6 240 40 12. Amostragem e Lei dos Grandes Números ✅
+- **E)** mesmo quando a população é finita, é possível sortear uma amostra grande, com probabilidades de ocorrência iguais. Ordem da amostra Ordem da população Idade do indivíduo 1 4 64 2 4 + 3 = 7 41 3 7 + 3 = 10 14 4 10 + 3 = 13 22 5 13 + 3 = 16 28 6 16 + 3 = 19 71 ​ = X ​ = n ​X ∑ ​ = 6 64 + 41 + 14 + 22 + 28 + 71 ​ = 6 240 40 ✅
 
 Gabarito: **E**
 
@@ -213,7 +212,7 @@ Assinale a opção que apresenta a escolha do pesquisador.
 
 - **A)** Amostragem por conglomerado e amostragem aleatória simples
 - **B)** Amostragem sistemática e amostragem por cota ✅
-- **C)** Amostragem por julgamento e amostragem conglomerado Questões Comentadas – FGV Amostragem Não Probabilística 12. Amostragem e Lei dos Grandes Números
+- **C)** Amostragem por julgamento e amostragem conglomerado Questões Comentadas – FGV Amostragem Não Probabilística
 - **D)** Amostragem aleatória simples e amostragem sistemática
 - **E)** Amostragem por cota e amostragem por julgamento
 
@@ -261,7 +260,6 @@ Gabarito: **A**
 > Na amostragem por estratos, os grupos são compostos de elementos homogêneos; e na amostragem por
 > conglomerados ou cluster, os grupos são compostos de elementos heterogêneos.
 > Na amostragem múltipla, as amostras são extraídas em etapas sequenciais.
-> 12. Amostragem e Lei dos Grandes Números
 >
 > 12.3.1 Questões Comentadas - FGV
 
@@ -326,7 +324,6 @@ Gabarito: **B**
 > dividida em grupos, sendo selecionados alguns elementos dentre todos os elementos da população.
 > A amostragem por julgamento (alternativa C) é um tipo não probabilístico de amostragem, em que a amostra é
 > extraída de acordo com os critérios do pesquisador.
-> 12. Amostragem e Lei dos Grandes Números
 >
 > Na amostragem por conglomerados (alternativa E), a população é dividida em grupos, mas são selecionados alguns
 > grupos, dos quais todos os elementos são analisados, e não uma amostra de cada grupo, como descrito no enunciado.
@@ -363,7 +360,6 @@ Gabarito: **A**
 > Em relação à segunda descrição, quando dividimos a população em grupos e selecionamos grupos inteiros para a
 > amostra, temos uma amostragem por conglomerados (2). Nesse tipo de amostragem, os grupos (chamados
 > conglomerados) são constituídos de elementos diferentes entre si, enquanto os grupos são similares uns dos outros.
-> 12. Amostragem e Lei dos Grandes Números
 >
 > Em relação à terceira descrição, quando dividimos a população em grupos e sorteamos (ou seja, selecionamos
 > aleatoriamente) alguns elementos de cada grupo, temos uma amostragem estratificada (3). Nesse tipo de
@@ -423,7 +419,6 @@ Gabarito: **C**
 > ​
 > x
 > x
-> 12. Amostragem e Lei dos Grandes Números
 >
 > Em outras palavras, o tamanho da amostra é proporcional ao tamanho da população do estrato e à sua variação,
 > medida pelo desvio padrão. Portanto, a afirmativa está correta.
@@ -439,7 +434,6 @@ Para a resolução da questão, pode ser necessário utilizar alguns dos resulta
 Também podem ser úteis os trechos de tabelas das distribuições a seguir.
 • Distribuição t de Student:
 • Distribuição qui-quadrado:
-12. Amostragem e Lei dos Grandes Números
 
 • Distribuição qui-quadrado:
 Uma corretora decide inspecionar os procedimentos de seus escritórios por amostragem. Para isso, ela conduz uma
@@ -463,7 +457,6 @@ Gabarito: **E**
 > selecionados podem não refletir corretamente a diversidade da população.
 > Agora vamos analisar as alternativas. A alternativa A está errada porque afirma que a amostragem por conglomerados é
 > operacionalmente mais complexa. Pelo contrário, ela é mais simples. A alternativa B está errada porque a amostragem
-> 12. Amostragem e Lei dos Grandes Números
 >
 > por conglomerados não demanda um cadastro de todos os elementos.
 > Por outro lado, os resultados podem ser menos precisos, ou seja, pode haver perda de eficiência estatística, motivo
@@ -507,7 +500,7 @@ A técnica de amostragem indicada nesse caso é:
 - **B)** estratificada; ✅
 - **C)** sistemática;
 - **D)** por conveniência;
-- **E)** por conglomerados. 12. Amostragem e Lei dos Grandes Números
+- **E)** por conglomerados.
 
 Gabarito: **B**
 
@@ -545,8 +538,6 @@ Estão corretas as afirmativas
 Gabarito: **D**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 12. Amostragem e Lei dos Grandes Números
->
 > GABARITO: LETRA D.
 > Essa questão trabalha com a amostragem estratificada.
 > Em relação à afirmativa I, nesse tipo de amostragem, a população é dividida conforme a característica (ou as
@@ -563,7 +554,6 @@ Gabarito: **D**
 
 Atenção: tabelas das distribuições Normal-padrão e t-Student encontram-se abaixo. Use-as, se precisar.
 Distribuição t de Student
-12. Amostragem e Lei dos Grandes Números
 
 “Este esquema amostral é usado quando há uma subdivisão da população em grupos que sejam bastante semelhantes entre
 si, mas com fortes discrepâncias dentro dos grupos, de modo que cada um possa ser uma pequena representação da
@@ -586,7 +576,6 @@ Gabarito: **C**
 > Em relação à alternativa A, a amostragem simples é conduzida quando a população é homogênea, isto é, não dividida
 > em grupos. A amostragem sistemática (alternativa D) também é conduzida quando a população é homogênea e, além
 > disso, finita.
-> 12. Amostragem e Lei dos Grandes Números
 >
 > Em relação à alternativa B, na amostragem estratificada, a população é divida em grupos, mas os grupos são
 > diferentes, enquanto os elementos dentro de cada grupo são similares.
@@ -628,7 +617,6 @@ Avalie se os seguintes tipos de amostragem são probabilísticas.
 I. Amostragem estratificada.
 II. Amostragem por conglomerados.
 III. Amostragem sistemática.
-12. Amostragem e Lei dos Grandes Números
 
 Assinale a opção que indica as amostragens probabilísticas.
 
@@ -665,7 +653,6 @@ Gabarito: **B**
 > Essa questão trata da amostragem estratificada.
 > Em relação à alternativa A, o número de estratos depende das características da população e de como ela é dividida
 > nos estratos. Logo, a alternativa A está errada.
-> 12. Amostragem e Lei dos Grandes Números
 >
 > Em relação à alternativa B, na alocação ótima, a amostra de cada estrato não considera somente o tamanho de cada
 > estrato, mas também a variabilidade (variância) de cada estrato. Logo, a alternativa B está correta.
@@ -706,7 +693,7 @@ Gabarito: **A**
 > Em relação à afirmativa III, o objetivo da estratificação é produzir estimativas mais precisas, porém não é possível
 > garantir uma estimativa mais eficiente, pois os estimadores são variáveis aleatórias. Logo, a afirmativa III está incorreta.
 
-### Q16 · #62876865 · FGV 12. Amostragem e Lei dos Grandes Números 2018 · sem resposta
+### Q16 · #62876865 · FGV Assembleia Legislativa do Estado de Rondônia 2018 · sem resposta
 
 *Assembleia Legislativa do Estado de Rondônia* · p. 56
 
@@ -748,7 +735,7 @@ Se o intervalo de seleção é igual a três, a estimativa não tendenciosa da m
 - **A)** 34;
 - **B)** 40; ✅
 - **C)** 41;
-- **D)** 47; 12. Amostragem e Lei dos Grandes Números
+- **D)** 47;
 - **E)** 52.
 
 Gabarito: **B**
@@ -810,7 +797,6 @@ Gabarito: **E**
 > [!quote]- Comentário do professor (Estratégia)
 > GABARITO: LETRA E.
 > A questão trata da amostragem por conglomerados.
-> 12. Amostragem e Lei dos Grandes Números
 >
 > Em relação à alternativa A, de fato, é possível realizar a amostragem por conglomerados em 2 estágios. Sabemos
 > também que não é necessário ter um cadastro com todos os elementos da população, porém há necessidade de um
@@ -853,7 +839,7 @@ Existem diversas técnicas e desenhos amostrais que podem ser aplicados às pesq
 difundidas evidencia-se o seguinte:
 
 - **A)** em amostras por conglomerados a população é particionada segundo grupos homogêneos de indivíduos, que são definidos por uma variável que guarde relação direta com o objetivo do levantamento;
-- **B)** as pesquisas de cunho qualitativo são realizadas, em geral regra, através de métodos amostrais não causais, como são os casos da amostra sistemática e seleção em bola de neve; 12. Amostragem e Lei dos Grandes Números
+- **B)** as pesquisas de cunho qualitativo são realizadas, em geral regra, através de métodos amostrais não causais, como são os casos da amostra sistemática e seleção em bola de neve;
 - **C)** em amostras por estratos procura-se identificar grupos de indivíduos que sejam heterogêneos e que possam, por si só, representar a população como um todo. O levantamento das informações concentra-se, então, nesses grupos;
 - **D)** os métodos probabilísticos se sobrepõem aos não métodos não probabilísticos, dentre outro motivos, por comportarem métodos de expansão, capazes de generalizar os resultados obtidos para a amostra; ✅
 - **E)** no método de Amostragem Aleatória Simples a seleção é realizada através do sorteio inicial de um dos indivíduos da população, adotando-se, em seguida, uma regra, a partir deste, para a seleção dos demais elementos da amostra.
@@ -906,7 +892,6 @@ Gabarito: **D**
 > 8
 > 120
 > 15
-> 12. Amostragem e Lei dos Grandes Números
 >
 > Se no primeiro estágio, será utilizada a amostragem por conglomerados, então os grupos devem ser compostos de
 > elementos heterogêneos. Dentre as informações disponíveis, aquela que divide os cidadãos nos grupos mais
@@ -931,7 +916,6 @@ Gabarito: **D**
 > Para assistir ao vídeo correspondente, acesse o LDI.
 > Tipos de Amostragem Não Probabilística
 > Amostragem por Conveniência
-> 12. Amostragem e Lei dos Grandes Números
 
 ### Q25 · #4001112555 · FGV Analista Censitário - Métodos Quantitativos (IBGE) 2017 · sem resposta
 
@@ -952,7 +936,6 @@ Gabarito: **A**
 > [!quote]- Comentário do professor (Estratégia)
 > GABARITO: LETRA A.
 > A amostragem por conveniência não segue critério específico, sendo utilizado por sua praticidade.
-> 12. Amostragem e Lei dos Grandes Números
 >
 > Na amostragem por cotas, as amostras são proporcionais aos estratos da população.
 > Na amostragem por julgamento, o pesquisador seleciona a amostra com base em seu julgamento, arbítrio.
@@ -969,7 +952,6 @@ Gabarito: **A**
 
 As amostras, quanto à forma de seleção, podem ser do tipo probabilístico ou não probabilístico. Como exemplos dessas
 últimas, podem ser citados os casos de amostras obtidas por cotas, por conveniência ou em bola de neve.
-12. Amostragem e Lei dos Grandes Números
 
 Sobre essas três modalidades, e nessa ordem, é correto afirmar que:
 
@@ -1004,7 +986,7 @@ Sobre cada um desses tipos de obtenção das amostras, pode-se destacar que:
 - **A)** nos probabilísticos, todos os indivíduos da população têm igual probabilidade de ser selecionado;
 - **B)** nos probabilísticos, a tarefa de seleção é simplificada pela dispensa de um cadastro exaustivo das unidades amostrais;
 - **C)** nos não probabilísticos, a aplicação das técnicas de inferência estatística são facilitadas pelo uso da distribuição uniforme;
-- **D)** nos probabilísticos, a distribuição de probabilidades de seleção dos indivíduos da população é conhecida; 12. Amostragem e Lei dos Grandes Números ✅
+- **D)** nos probabilísticos, a distribuição de probabilidades de seleção dos indivíduos da população é conhecida; ✅
 - **E)** nos não probabilísticos, a probabilidade de seleção de cada indivíduo amostrado só é conhecida a posteriori.
 
 Gabarito: **D**
@@ -1042,7 +1024,6 @@ Gabarito: **C**
 > [!quote]- Comentário do professor (Estratégia)
 > GABARITO: LETRA C.
 > A questão trata dos tipos probabilísticos de amostragem (natureza aleatória).
-> 12. Amostragem e Lei dos Grandes Números
 >
 > Em relação à alternativa A, na amostragem estratificada, a população é dividida em grupos (estratos) compostos de
 > elementos homogêneos. Por isso, a alternativa está incorreta.
@@ -1054,7 +1035,6 @@ Gabarito: **C**
 > de serem selecionados. Por isso, a alternativa está incorreta.
 > Em relação à alternativa E, na amostragem por cotas (amostragem não probabilística), a amostra é proporcional ao
 > tamanho dos grupos populacionais, mas extraída de forma não aleatória. Por isso, a alternativa está incorreta.
-> 12. Amostragem e Lei dos Grandes Números
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -1067,7 +1047,6 @@ Gabarito: **C**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 12. Amostragem e Lei dos Grandes Números
 
 ## Mapa de headings
 

@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 944318473
 caderno: "Estratégia RFB · 11. Teoria dos Conjuntos"
 materia: Raciocínio Lógico

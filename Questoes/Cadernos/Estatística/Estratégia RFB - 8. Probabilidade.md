@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 993900179
 caderno: "Estratégia RFB · 8. Probabilidade"
 materia: Estatística

@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 966181526
 caderno: "Estratégia RFB · 22. Plano Cartesiano"
 materia: Raciocínio Lógico

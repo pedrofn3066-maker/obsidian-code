@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 972346278
 caderno: "Estratégia RFB · 14. Testes de Hipóteses"
 materia: Estatística
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Estatística/Estratégia RFB - 14. Testes de Hipót
 
 Questões FGV do PDF do curso (`inbox/RFB/Estatistica/md/14. Testes de Hipóteses.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 52. No mapa de headings: 27.
+Questões: 52. No mapa de headings: 28.
 
-## (sem heading) (25)
+## (sem heading) (24)
 
 ### Q1 · #1784404828 · FGV Especialidade Economia ou Gestão Financeira (Pref Salvador/BA) 2017 · sem resposta
 
@@ -236,45 +236,6 @@ Gabarito: **D**
 >  (
 > ) relativa à curva verde é muito menor do
 > […]
-
-### Q5 · #4001015873 · FGV Perito Criminal 4ª Classe - Economia (PC AM) 2021 · sem resposta
-
-*Polícia Civil do Estado do Amazonas* · p. 28
-
-Em relação ao poder de um teste de hipóteses, não é possível afirmar que
-
-- **A)** é definido como a probabilidade de se rejeitar a hipótese nula, quando essa é falsa.
-- **B)** é igual à unidade deduzida da probabilidade de erro do tipo II.
-- **C)** quanto maior o tamanho da amostra, maior o poder do teste de hipóteses.
-- **D)** é afetado pelo verdadeiro valor do parâmetro que é testado.
-- **E)** independe do nível de significância fixado pelo pesquisador. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> A questão pede a alternativa INCORRETA a respeito do poder do teste.
-> Em relação à alternativa A, o poder do teste corresponde à probabilidade de rejeitar a hipótese nula, sendo ela
-> falsa. Logo, a alternativa A está correta.
-> Em relação à alternativa B, o poder do teste é o complementar da probabilidade do erro tipo II. Ou seja, sendo
->  a
-> probabilidade do erro tipo II, o poder do teste é
-> . Logo, a alternativa B está correta.
-> Em relação à alternativa C, quanto maior o tamanho da amostra (mantendo as demais características constantes),
-> maior o poder do teste, de fato. Afinal, o poder do teste corresponde a uma decisão correta e quanto maior o
-> tamanho da amostra, mais precisa é a estimativa e, consequentemente, maior a probabilidade de tomar uma decisão
-> correta. Logo, a alternativa C está correta.
-> Em relação à alternativa D, a função do poder do teste (chamada função potência) é dependente do valor verdadeiro
-> do parâmetro: quanto maior a diferença entre o parâmetro verdadeiro e o parâmetro indicado na hipótese nula,
-> maior o poder do teste. Logo, a alternativa D está correta.
-> Em relação à alternativa E, o nível de significância também influencia o poder do teste - quanto maior o nível de
-> significância, maior o poder do teste. Afinal, o nível de significância está associado à região crítica e,
-> consequentemente, à probabilidade de rejeição da hipótese nula. Logo, a alternativa E está incorreta.
-> 14.2.1 Questões Comentadas - FGV
-> β
-> 1 −β
-> Questões Comentadas - FGV
-> Tipos de Erros
 
 ### Q8 · #4001425837 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJ SE) 2023 · sem resposta ⚠️ fórmula/texto misturado
 
@@ -4636,14 +4597,56 @@ Gabarito: **C**
 > .
 > 14.11 Questões Comentadas - Multibancas
 
+## Poder do teste e função potência (1)
+
+### Q5 · #4001015873 · FGV Perito Criminal 4ª Classe - Economia (PC AM) 2021 · sem resposta
+
+*Polícia Civil do Estado do Amazonas* · p. 28
+
+Em relação ao poder de um teste de hipóteses, não é possível afirmar que
+
+- **A)** é definido como a probabilidade de se rejeitar a hipótese nula, quando essa é falsa.
+- **B)** é igual à unidade deduzida da probabilidade de erro do tipo II.
+- **C)** quanto maior o tamanho da amostra, maior o poder do teste de hipóteses.
+- **D)** é afetado pelo verdadeiro valor do parâmetro que é testado.
+- **E)** independe do nível de significância fixado pelo pesquisador. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> A questão pede a alternativa INCORRETA a respeito do poder do teste.
+> Em relação à alternativa A, o poder do teste corresponde à probabilidade de rejeitar a hipótese nula, sendo ela
+> falsa. Logo, a alternativa A está correta.
+> Em relação à alternativa B, o poder do teste é o complementar da probabilidade do erro tipo II. Ou seja, sendo
+>  a
+> probabilidade do erro tipo II, o poder do teste é
+> . Logo, a alternativa B está correta.
+> Em relação à alternativa C, quanto maior o tamanho da amostra (mantendo as demais características constantes),
+> maior o poder do teste, de fato. Afinal, o poder do teste corresponde a uma decisão correta e quanto maior o
+> tamanho da amostra, mais precisa é a estimativa e, consequentemente, maior a probabilidade de tomar uma decisão
+> correta. Logo, a alternativa C está correta.
+> Em relação à alternativa D, a função do poder do teste (chamada função potência) é dependente do valor verdadeiro
+> do parâmetro: quanto maior a diferença entre o parâmetro verdadeiro e o parâmetro indicado na hipótese nula,
+> maior o poder do teste. Logo, a alternativa D está correta.
+> Em relação à alternativa E, o nível de significância também influencia o poder do teste - quanto maior o nível de
+> significância, maior o poder do teste. Afinal, o nível de significância está associado à região crítica e,
+> consequentemente, à probabilidade de rejeição da hipótese nula. Logo, a alternativa E está incorreta.
+> 14.2.1 Questões Comentadas - FGV
+> β
+> 1 −β
+> Questões Comentadas - FGV
+> Tipos de Erros
+
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
-| 2 | [[P1 - Estatística#Moda]] | #1600504100 | órgão+ano+p. |
+| 2 | [[P1 - Estatística#Moda]] | #1600504100 | ID |
 | 3 | [[P1 - Estatística#Testes de Hipóteses]] | #4001748994 | página |
+| 5 | [[P1 - Estatística#Poder do teste e função potência]] | #4001015873 | página |
 | 6 | [[P1 - Estatística#Testes de Hipóteses]] | #4001919721 | página |
 | 7 | [[P1 - Estatística#Testes de Hipóteses]] | #4001864905 | página |
 | 9 | [[P1 - Estatística#Testes de Hipóteses]] | #4001270318 | página |

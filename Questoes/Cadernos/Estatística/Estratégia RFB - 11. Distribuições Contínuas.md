@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 921483907
 caderno: "Estratégia RFB · 11. Distribuições Contínuas"
 materia: Estatística

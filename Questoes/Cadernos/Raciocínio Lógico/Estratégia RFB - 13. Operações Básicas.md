@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 987637746
 caderno: "Estratégia RFB · 13. Operações Básicas"
 materia: Raciocínio Lógico

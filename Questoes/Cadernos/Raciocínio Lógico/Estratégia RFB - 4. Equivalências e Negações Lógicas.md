@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 902680003
 caderno: "Estratégia RFB · 4. Equivalências e Negações Lógicas"
 materia: Raciocínio Lógico

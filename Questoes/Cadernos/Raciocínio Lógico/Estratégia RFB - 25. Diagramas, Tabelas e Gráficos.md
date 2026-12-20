@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 981792147
 caderno: "Estratégia RFB · 25. Diagramas, Tabelas e Gráficos"
 materia: Raciocínio Lógico

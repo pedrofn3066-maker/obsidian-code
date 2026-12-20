@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 986302109
 caderno: "Estratégia RFB · 2. Estruturas Lógicas I"
 materia: Raciocínio Lógico

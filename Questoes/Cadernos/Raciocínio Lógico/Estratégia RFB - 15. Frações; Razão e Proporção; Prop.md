@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 974330697
 caderno: "Estratégia RFB · 15. Frações; Razão e Proporção; Prop"
 materia: Raciocínio Lógico
@@ -61,7 +61,6 @@ Gabarito: **E**
 > 1
 > 8
 > 1
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Obtenção do todo a partir da parte
 > Se disséssemos que 1/3 de uma barra de chocolate tem 200g, quantos gramas tem a barra de
@@ -122,7 +121,6 @@ Gabarito: **E**
 > 200g
 > = 3 × 100g
 > = 300g
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Obtenção da fração complementar
 > Observe a seguinte barra com 8 pedaços de chocolate.
@@ -174,9 +172,10 @@ Gabarito: **E**
 > 3
 > = 270 litros
 > ​
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Se comermos 5/8 da barra, qual fração da barra original ainda resta?
+> Note que a parte que não foi comida é dada pela subtração de 5/8 da barra inteira. A barra
+> inteira pode ser representada por 8/8 (8 pedaços de um total de 8 pedaços) ou então pelo
 > […]
 
 ### Q5 · #4001621576 · FGV Analista Legislativo III - Curso Superior em Qualquer Área (ALE SC) 2024 · sem resposta ⚠️ fórmula
@@ -209,7 +208,6 @@ p
 q
 p + q
 43 + 120 = 163
-15. Frações; Razão e Proporção; Proporcionalidade
 
 A área do menor terreno é igual a
 
@@ -271,7 +269,6 @@ Gabarito: **C**
 > ​
 > 5
 > 6C
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Agora que temos
 >  e
@@ -295,7 +292,7 @@ Segundo essa enquete, assinale a fração do total de estudantes da turma prefe
 - **B)** 2/5. ✅
 - **C)** 3/5.
 - **D)** 5/8.
-- **E)** 7/8. A = ​ 10 18C A = ​ 5 9C A B C A + B + C = 1.400 ​ + 5 9C ​ + 5 6C C = 1.400 ​ = 5 9C + 6C + 5C 1.400 ​ = 5 20C 1.400 4C = 1.400 C = ​ 4 1.400 C = 350 m2 2 15. Frações; Razão e Proporção; Proporcionalidade
+- **E)** 7/8. A = ​ 10 18C A = ​ 5 9C A B C A + B + C = 1.400 ​ + 5 9C ​ + 5 6C C = 1.400 ​ = 5 9C + 6C + 5C 1.400 ​ = 5 20C 1.400 4C = 1.400 C = ​ 4 1.400 C = 350 m2 2
 
 Gabarito: **B**
 
@@ -337,7 +334,6 @@ está plantada com soja. Sabe-se ainda que a área da fazenda B é uma vez e mei
 16
 ​5
 2
-15. Frações; Razão e Proporção; Proporcionalidade
 
 A fração da área total das duas fazendas que está plantada com soja é:
 
@@ -435,7 +431,6 @@ Gabarito: **E**
 > ​
 > 20
 > 27a
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Para realizar a divisão entre
 >  e
@@ -587,7 +582,6 @@ Gabarito: **B**
 > (
 > 2022
 > 2022 −1)
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Simplificado o denominador de uma fração com o numerador da fração seguinte, ficam restando apenas o numerador
 > da primeira fração e o denominador da última fração. Logo:
@@ -672,7 +666,6 @@ Gabarito: **D**
 > 2
 > ​5
 > 1
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Portanto, após esse novo pagamento, restou
 >  de
@@ -760,7 +753,6 @@ Gabarito: **C**
 > ​S
 > 4
 > 1
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > "...e, do que sobra, ela gasta 1/3 com alimentação."
 > O valor restante após o gasto com aluguel é:
@@ -862,7 +854,6 @@ S −
 ​S
 2
 1
-15. Frações; Razão e Proporção; Proporcionalidade
 
 - **A)** 1/10.
 - **B)** 1/12.
@@ -920,7 +911,6 @@ O número mínimo de bolas rosas na caixa é
 ​
 20
 1
-15. Frações; Razão e Proporção; Proporcionalidade
 
 - **A)** 1
 - **B)** 2
@@ -999,7 +989,6 @@ Gabarito: **D**
 > T = 15,
 > R = 7 × 1 −10
 > R = −3
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Por outro lado, se
 >  for igual a 2, isto é, se
@@ -1033,7 +1022,6 @@ Gabarito: **E**
 > T = 30
 > R = 7 × 2 −10
 > R = 4
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Na sequência, a água que corre pela esquerda é dividida em duas partes. Temos, portanto, metade
 >  da
@@ -1090,7 +1078,6 @@ Gabarito: **E**
 > 1
 > ​4
 > 1
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Do primeiro fluxo, apenas
 >  é a aproveitado em Y:
@@ -1154,7 +1141,6 @@ Gabarito: **E**
 > ​
 > 12
 > 1
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Total de água que sai por Y
 > A partir da figura anterior, temos que o total de água que sai por Y é:
@@ -1232,7 +1218,6 @@ M = 120
 1
 120
 = 24
-15. Frações; Razão e Proporção; Proporcionalidade
 
 O número de alunos dessa turma que torcem pelo Manaus FC é
 
@@ -1302,7 +1287,6 @@ Gabarito: **D**
 > 5
 > 12
 > A = 84
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Portanto, o total de alunos é 84. Queremos obter o número de alunos que torcem pelo Manaus FC:
 
@@ -1338,7 +1322,6 @@ Gabarito: **D**
 > ​
 > novo
 > grupo
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Ainda no novo grupo, temos
 >  das mulheres. O total de mulheres nesse novo grupo é:
@@ -1429,7 +1412,6 @@ Gabarito: **D**
 > 23
 > 15
 > Proporção
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Conceito de proporção
 > Proporção é a igualdade entre duas ou mais razões.
@@ -1472,7 +1454,6 @@ Gabarito: **D**
 > C
 > C × B = A × D
 > ​
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Considere, por exemplo, a proporção:
 > Note que o produto dos meios,
@@ -1487,7 +1468,6 @@ Gabarito: **D**
 > 20
 > 10 × 20
 > 5 × 40
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > ​
 > Determine o valor de incógnita
@@ -1546,6 +1526,35 @@ Gabarito: **D**
 > 9 (x + 1)
 > 4
 > 9 (x + 1)
+> ​ =
+> 4
+> 3(x −2)
+> ​
+> 20
+> 9 (x + 1)
+> ​ =
+> 1
+> 3(x −2)
+> ​
+> 20
+> 4 × 9(x + 1)
+> ​ =
+> 4 × 9  x + 1
+> (
+> )
+> 3(x −2)
+> ​
+> 20
+> 1
+> ​ =
+> 9 (x + 1)
+> 3(x −2)
+> ​
+> 20
+> 4
+> ​
+>
+> Vamos praticar o que aprendemos sobre “multiplicação cruzada”.
 > […]
 
 ### Q22 · #4001698397 · FGV Soldado 2ª Classe (PM SP) 2024 · sem resposta ⚠️ fórmula
@@ -1583,7 +1592,6 @@ Medida real = 32.000 cm
 320 m
 500 m × 320 m
 = 160.000 m2
-15. Frações; Razão e Proporção; Proporcionalidade
 
 Em um encontro de 57 Policiais Militares, há apenas sargentos, cabos e soldados. Para cada cabo, há 5 soldados, e para
 cada sargento, há 3 cabos.
@@ -1717,7 +1725,6 @@ Gabarito: **C**
 > d
 > d
 > 57
-> 15. Frações; Razão e Proporção; Proporcionalidade
 
 ### Q26 · #4001478650 · FGV Analista Legislativo - Informática Legislativa (CD) 2023 · sem resposta ⚠️ fórmula/texto misturado
 
@@ -1730,7 +1737,7 @@ Quando elas se encontram, elas estão
 - **A)** a igual distância do teto e do chão.
 - **B)** duas vezes mais perto do teto do que do chão. ✅
 - **C)** duas vezes mais perto do chão do que do teto.
-- **D)** três vezes mais perto do teto do que do chão. V ​ A t V ​ = A ​t 24 V ​L n t V ​ = L ​t n V ​ = A 3V ​L ​ = t 24 3 ​t n 24 = 3n n = ​ 3 24 n = 8 t n = 8 2 ultrapassagens por volta do L o  × eˊ 8 voltas do L o eˊ = 16 ultrapassagens 15. Frações; Razão e Proporção; Proporcionalidade
+- **D)** três vezes mais perto do teto do que do chão. V ​ A t V ​ = A ​t 24 V ​L n t V ​ = L ​t n V ​ = A 3V ​L ​ = t 24 3 ​t n 24 = 3n n = ​ 3 24 n = 8 t n = 8 2 ultrapassagens por volta do L o  × eˊ 8 voltas do L o eˊ = 16 ultrapassagens
 - **E)** três vezes mais perto do chão do que do teto.
 
 Gabarito: **B**
@@ -1775,7 +1782,6 @@ Gabarito: **B**
 > ​t
 > h
 > 2d −h = 2h
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Logo, ficamos com o seguinte esquema:
 > Portanto, quando elas se encontram, elas estão duas vezes mais longe do chão
@@ -1845,7 +1851,6 @@ Gabarito: **C**
 > ​
 > 29
 > 35
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > GABARITO: LETRA C.
 > Considere que temos
@@ -1940,7 +1945,6 @@ Gabarito: **C**
 > ​
 > 13
 > 5
-> 15. Frações; Razão e Proporção; Proporcionalidade
 
 ### Q35 · #1480862585 · FGV Assistente Securitário (BANESTES) 2018 · sem resposta ⚠️ fórmula
 
@@ -2049,7 +2053,6 @@ k
 ​
 1k
 ​d
-15. Frações; Razão e Proporção; Proporcionalidade
 
 As quantidades de cada um dos três tipos de cédula na máquina são inversamente proporcionais aos seus valores.
 
@@ -2252,7 +2255,6 @@ Gabarito: **E**
 > ​ =
 > 20
 > 80
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > A quantidade total de dinheiro armazenado é:
 > Quando se apresentam problemas em que uma grandeza A é diretamente proporcional a
@@ -2303,7 +2305,6 @@ Gabarito: **E**
 > (grandeza A)
 > k
 > k
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > VIDEO ID 64351
 > ​
@@ -2314,6 +2315,8 @@ Gabarito: **E**
 > de R$ 10.000,00, sendo o dólar cotado a R$ 2,50.
 > Determine a receita em reais obtida ao se produzir 500.000 parafusos com o dólar
 > cotado a R$ 5,00.
+> Veja que a grandeza "receita obtida" é diretamente proporcional a grandeza "número de
+> parafusos" e inversamente proporcional à grandeza "cotação do dólar".
 > […]
 
 ### Q39 · #4001221651 · FGV Recepcionista Legislativo (CM Taubaté/SP) 2022 · sem resposta ⚠️ fórmula
@@ -2413,7 +2416,6 @@ Gabarito: **A**
 > C = 4
 > A
 > 27
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Sabemos que a grandeza
 >  é diretamente proporcional à grandeza
@@ -2497,7 +2499,6 @@ Gabarito: **D**
 > ​M
 > 5
 > 2
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Desse total que restou,
 >  ficou com o Gilson. Logo, o número de miniaturas que ficaram com Gilson foi:
@@ -2545,7 +2546,6 @@ Gabarito: **E**
 > 228 ⋅3
 > x = 171
 > S = 1 + 7 + 1
-> 15. Frações; Razão e Proporção; Proporcionalidade
 
 ### Q4 · #4001698394 · FGV Soldado 2ª Classe (PM SP) 2024 · sem resposta
 
@@ -2650,7 +2650,6 @@ Gabarito: **E**
 > ​
 > 18
 > 13
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > A ordem crescente entre as frações com o denominador 18 é
 > . Logo, a ordem crescente das frações
@@ -2728,7 +2727,6 @@ Gabarito: **B**
 > ​
 > 100
 > 65
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > 
 > Para assistir ao vídeo correspondente, acesse o LDI.
@@ -2739,7 +2737,6 @@ Gabarito: **B**
 > 
 > Para assistir ao vídeo correspondente, acesse o LDI.
 > Razão e proporção
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > RESUMO: Razão e proporção
 > Razão
@@ -2826,7 +2823,6 @@ Gabarito: **B**
 > ​
 > b −d
 > a −c
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Dois conceitos importantes derivados das frações são a razão e a proporção. Vamos
 > compreendê-los.
@@ -2889,6 +2885,8 @@ Gabarito: **B**
 > Medida representada
 > Velocidade Média e Vazão
 > Velocidade Média
+> A velocidade média corresponde à razão entre uma distância percorrida e o tempo em que se
+> percorreu essa distância:
 > […]
 
 ### Q18 · #4001262383 · FGV Cadete BM - 1º CFO (CBM RJ) 2022 · sem resposta
@@ -2980,7 +2978,6 @@ Gabarito: **E**
 > 40
 > 360
 > 9
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Logo, serão dadas 81 voltas. O gabarito, portanto, é letra E.
 
@@ -3024,7 +3021,6 @@ Gabarito: **C**
 > x
 > x
 > t
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Logo:
 > Além disso:
@@ -3076,7 +3072,6 @@ Gabarito: **C**
 > ​
 > Tempo
 > Volume
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Se o volume despejado for dado em litros (l) e o tempo for dado em horas (h), a vazão será
 > obtida em litros por hora (l/h). Por exemplo, caso uma torneira encha um recipiente de 10 litros
@@ -3103,6 +3098,10 @@ Gabarito: **C**
 > a~
 > ​ =
 > 2 min
+> 500 ml
+> 250 ml/min
+> ​
+> Em problemas envolvendo vazão, geralmente devemos utilizar o fato
 > […]
 
 ### Q20 · #1494888998 · FGV Técnico em Multimeios Didáticos (Pref Cuiabá/MT) 2015 · sem resposta
@@ -3171,7 +3170,6 @@ Gabarito: **D**
 > V
 > ​2
 > 900 −10t = 15t
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > 15.2.1 Questões Comentadas - FGV
 
@@ -3205,7 +3203,6 @@ Gabarito: **D**
 > t = 36 horas
 > Questões Comentadas – FGV
 > Razão e proporção
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > A escala é um tipo específico de razão. Trata-se da razão entre uma medida representada em um desenho e a
 > medida real do objeto que se representa.
@@ -3265,7 +3262,6 @@ Gabarito: **E**
 > S
 > ​= 45
 > d
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Um minuto-luz é a distância que a luz percorre em um minuto no vácuo.
 > Um segundo-luz é a distância que a luz percorre em um segundo no vácuo.
@@ -3307,7 +3303,6 @@ Gabarito: **B**
 > 1,3 segundos −luz
 > 498 segundos −luz
 > 383,07
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Sabemos que Marcela realizou o percurso em 45min. Como 1h = 60min, o tempo que ela levou para fazer o percurso,
 > em horas, é 45/60 = 0,75h.
@@ -3361,7 +3356,6 @@ Gabarito: **A**
 > 1,25 h
 > 15 km
 > = 12 km/h
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > GABARITO: LETRA A.
 > Sabemos que uma velocidade constante corresponde a uma velocidade média, que é a razão entre uma distância
@@ -3436,7 +3430,6 @@ Gabarito: **E**
 > =
 > ​6
 > 5
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > GABARITO: LETRA E.
 > Considere que temos
@@ -3536,7 +3529,6 @@ Gabarito: **E**
 > 14
 > 14J + 35J + 15J
 > J
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Simplificando o numerador e o denominador por 2, temos:
 
@@ -3601,7 +3593,6 @@ Gabarito: **E**
 > A
 > ​7
 > 3
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Além disso, para cada 5 moedas brasileiras, Michel tem 2 francesas. Logo:
 > Portanto, a razão procurada é:
@@ -3662,7 +3653,6 @@ Gabarito: **A**
 > ∘
 > mm
 > 30 + 203,5 = 233,5 mm
-> 15. Frações; Razão e Proporção; Proporcionalidade
 
 ### Q31 · #4001215316 · FGV Agente de Segurança Penitenciário (SEJUSP MG) 2022 · sem resposta
 
@@ -3704,7 +3694,6 @@ Gabarito: **A**
 > 3N + N = 120
 > 4N = 120
 > N = 30
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Substituindo
 >  em
@@ -3773,7 +3762,6 @@ Gabarito: **D**
 > a b
 > c.
 > a + b + c
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > "A razão entre o número de aprendizes da Turma A e o número de aprendizes da Turma B é
 > ."
@@ -3900,7 +3888,6 @@ Gabarito: **D**
 > 24
 > c
 > 1
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Nesse caso:
 > Portanto, o número mínimo de aprendizes da Unidade Estudantil é 79.
@@ -3974,7 +3961,6 @@ Gabarito: **C**
 > ​ o 1)
 > 2
 > c¸a˜
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > "Na primeira urna, a razão do número de fichas vermelhas para o número de fichas azuis é de 5:1..."
 > A partir dessa informação, temos:
@@ -4109,7 +4095,6 @@ Gabarito: **C**
 > A
 > ​= 27
 > 2
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Além disso, como
 > , temos:
@@ -4172,12 +4157,17 @@ Gabarito: **C**
 > 
 > Para assistir ao vídeo correspondente, acesse o LDI.
 > Proporcionalidade
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > RESUMO: Proporcionalidade
 > Grandezas diretamente proporcionais
 > Uma grandeza A é diretamente proporcional às grandezas B, C e D quando
 > Para todos os valores que podem ser assumidos simultaneamente por A, B, C e D
+> Quando uma questão disser que duas ou mais grandezas são proporcionais, entenda que elas
+> são diretamente proporcionais.
+> Duas sequências
+>  e
+>  são diretamente proporcionais
+> quando:
 > […]
 
 ### Q34 · #4001073125 · FGV Agente de Tributos Estaduais - Administração Tributária (SEFAZ BA) 2022 · sem resposta
@@ -4262,7 +4252,6 @@ Gabarito: **C**
 > 2
 > M + N
 > L = 45
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Logo, para
 > , temos:
@@ -4357,7 +4346,6 @@ Gabarito: **E**
 > 7
 > c
 > 6
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > A maior quantidade recebida é aquela que é diretamente proporcional ao maior número (7):
 > A menor quantidade recebida é aquela que é diretamente proporcional ao menor número (4):
@@ -4435,7 +4423,6 @@ Gabarito: **A**
 > 9
 > 1
 > a + b
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Portanto, as partes recebidas são tais que:
 > Logo, a filha mais nova recebeu  = R$270,00 e a filha mais velha recebeu  = R$ 150,00. Portanto, é correto afirmar
@@ -4502,7 +4489,6 @@ Gabarito: **C**
 > B
 > k
 > ​1
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Além disso, a grandeza
 >  é inversamente proporcional ao quadrado da grandeza
@@ -4761,7 +4747,6 @@ Gabarito: **B**
 > 6
 > c
 > 60.000
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > A menor parte corresponde àquela que é diretamente proporcional ao menor número (4). Logo:
 
@@ -4823,7 +4808,6 @@ Gabarito: **C**
 > ​a
 > c¸
 > k
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Portanto, a velocidade em km/h é 12,5.
 
@@ -4883,7 +4867,6 @@ Gabarito: **C**
 > 1
 > G
 > k
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Devemos determinar o valor de G quando A vale 144 e B vale 40.
 > ​ =
@@ -4923,7 +4906,6 @@ Gabarito: **C**
 > 40
 > 1
 > G = 18
-> 15. Frações; Razão e Proporção; Proporcionalidade
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -4936,7 +4918,6 @@ Gabarito: **C**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 15. Frações; Razão e Proporção; Proporcionalidade
 
 ## Mapa de headings
 

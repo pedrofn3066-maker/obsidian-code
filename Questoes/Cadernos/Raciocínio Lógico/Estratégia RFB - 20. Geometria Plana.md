@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 976910554
 caderno: "Estratégia RFB · 20. Geometria Plana"
 materia: Raciocínio Lógico

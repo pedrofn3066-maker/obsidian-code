@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 946474305
 caderno: "Estratégia RFB · 7. Análise Combinatória"
 materia: Raciocínio Lógico
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Raciocínio Lógico/Estratégia RFB - 7. Análise C
 
 Questões FGV do PDF do curso (`inbox/RFB/Estatistica/md/7. Análise Combinatória.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 54. No mapa de headings: 11.
+Questões: 54. No mapa de headings: 38.
 
-## (sem heading) (43)
+## Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações) (38)
 
 ### Q1 · #4000873164 · FGV Curso de Formação de Oficiais Combatentes (PM PB) 2021 · sem resposta
 
@@ -176,184 +176,390 @@ Gabarito: **C**
 > Considerando que esses cenários são mutuamente excludentes, o número de maneira de selecionar uma amostra do
 > tipo A OU do tipo B OU do tipo C OU do tipo D é a soma (princípio aditivo):
 
-### Q4 · #4001948664 · FGV Professor de Matemática (SEEC RN) 2025 · sem resposta ⚠️ fórmula
+### Q8 · #4001216839 · FGV Contador Legislativo (CM Taubaté/SP) 2022 · sem resposta
 
-*Secretaria de Estado de Educação do Rio Grande do Norte* · p. 22
+*Câmara Municipal de Taubaté (SP)* · p. 26
 
-Seis pessoas (𝐴, 𝐵, 𝐶, 𝐷, 𝐸 e 𝐹) devem ser separadas em dois grupos: um formado por 4 desses indivíduos e o outro com os
-demais. Por razões particulares, 𝐴 e 𝐵 devem ficar em grupos distintos e, além disso, 𝐸 e 𝐹 devem ficar no mesmo grupo.
+Utilizando apenas os elementos do conjunto {0, 1, 2, 3, 4, 5} a quantidade de números ímpares de 3 algarismos distintos que
+podem ser formados é
 
-O número de diferentes formas nas quais esses grupos podem ser constituídos é
+- **A)** 24.
+- **B)** 26.
+- **C)** 48. ✅
+- **D)** 60.
+- **E)** 96.
 
-- **A)** 3.
-- **B)** 4. ✅
-- **C)** 6. n ​ = A 5 × 3 × 2 = 30 n ​ = B 5 × 3 × 1 = 15 n ​ = C 5 × 2 × 1 = 10 n ​ = D 3 × 2 × 1 = 6 N = 30 + 15 + 10 + 6 = 61
-- **D)** 8.
-- **E)** 10.
-
-Gabarito: **B**
+Gabarito: **C**
 
 > [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA B.
-> Precisamos separar 6 pessoas em dois grupos, sendo um de 4 e o outro com os outros 2. Se E e F devem ficar no
-> mesmo grupo e A e B devem ficar em grupos diferentes, então E e F não podem ficar no grupo de 2, porque isso
-> obrigaria A e B a ficarem no mesmo grupo.
-> Fixando E e F no grupo grande, podemos escolher A ou B para ficar no grupo grande (2 possibilidades).
-> Em seguida, devemos escolher mais uma pessoa, dentre as opções C ou D, para ficar no grupo grande também (2
-> possibilidades).
-> Uma vez definido o grupo grande, o grupo pequeno ficará com os demais. Pelo princípio multiplicativo, o número de
-> possibilidades é:
-> Nesse caso, há tão poucas opções, que podemos identificá-las:
-> A, C, E, F / B, D
-> B, C, E, F / A, D
-> A, D, E, F / B, C
-> B, D, E, F / A, C
-
-### Q5 · #4002009508 · FGV Técnico Judiciário - Área Administrativa - Especialidade Agente da Polícia Judicial (Poder Judiciário da União) 2025 · sem resposta
-
-*Tribunal Regional do Trabalho de Mato Grosso do Sul (24ª Região)* · p. 23
-
-Um palíndromo numérico, ou capicua, é um número que lido de trás para a frente é igual ao número original. Por exemplo:
-121, 35653, 8778, 108801 são palíndromos. Entre os números de seis algarismos, a quantidade de palíndromos numéricos é
-igual a
-
-- **A)** 600. n = 2 × 2 = 4
-- **B)** 900. ✅
-- **C)** 8.100.
-- **D)** 18.000.
-- **E)** 180.000.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA B.
-> Para definir um palíndromo de 6 algarismos, precisamos pensar nos 3 primeiros algarismos, pois os outros 3 estarão
-> definidos: o último algarismo deve ser igual ao primeiro; o penúltimo algarismo deve ser igual ao segundo; e o quarto
-> algarismo deve ser igual ao terceiro.
-> Para o primeiro algarismo, podemos selecionar qualquer dígito de 1 a 9 (9 possibilidades); para o segundo algarismo,
-> podemos selecionar qualquer dígito de 0 a 9 (10 possibilidades), uma vez que a repetição é permitida; para o terceiro
-> algarismo, também podemos selecionar qualquer dígito de 0 a 9 (10 possibilidades).
-> Pelo princípio multiplicativo, o número de possibilidades é:
-
-### Q6 · #4001980927 · FGV Soldado 2ª Classe (PM SP) 2025 · sem resposta
-
-*Polícia Militar do Estado de São Paulo* · p. 24
-
-Para receber o novo comandante, o 1º Tenente Ramiro deverá organizar, no pátio do quartel da PM, uma formação retangular
-com 72 soldados dispostos regularmente em linhas (horizontais) e colunas (verticais). Sabe-se que essa formação retangular
-deve ter, no mínimo, três linhas e, no mínimo, oito colunas.
-O número de arrumações diferentes que Ramiro poderá fazer é igual a
-
-- **A)** 2.
-- **B)** 3. n = 9 × 10 × 10 = 900
-- **C)** 4.
-- **D)** 5. ✅
-- **E)** 6.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Para formar retângulos exatos com 72 soldados, precisamos que o número de linhas vezes o número de colunas seja
-> igual a 72. Por isso, precisamos pensar nos divisores de 72, quais sejam
-> O enunciado informa que a formação deve ter no mínimo 3 linhas e, no mínimo 8 colunas (ou seja, no máximo 9
-> linhas). Assim, a formação pode ter 3, 4, 6, 8 ou 9 linhas, o que corresponde a 5 arrumações possíveis.
-
-### Q9 · #4001340001 · FGV Assistente em Administração 40h (Pref Manaus/AM) 2022 · sem resposta ⚠️ figura
-
-*Prefeitura de Manaus (AM)* · p. 27
-
-Cada quadradinho da figura a seguir contém um algarismo do conjunto {1, 2, 3, 4, 5} que juntos formam, em sequência, a
-senha que abre um cofre.
-O primeiro quadradinho (o da esquerda) só aceita algarismo ímpar e os outros dois só aceitam algarismos pares, distintos
-ou não.
-O número de senhas diferente possíveis é
-
-- **A)** 9
-- **B)** 40.
-- **C)** 11.
-- **D)** 12. ✅
-- **E)** 13.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> ​ ​
-> 3
-> ​
-> 4
-> ​
-> 3
-> ​
-> 4
-> 4
-> 3
-> ​
-> 4 × 4 × 3 = 48
+> GABARITO: LETRA C.
 >
-> Precisamos calcular o número de senhas que pode ser formada a partir dos algarismos {1, 2, 3, 4, 5}, nas condições
-> descritas. Sabendo que o primeiro algarismo deve ser ímpar, há 3 possibilidades para ele:
-> Os demais algarismos devem ser pares, podendo ser iguais ou diferentes. Assim, há 2 possibilidades para o segundo
-> algarismo e 2 possibilidades para o terceiro:
-> Pelo princípio multiplicativo, o número de maneiras de escolher toda a senha (eventos concomitantes) é o produto:
+> A questão pede para formarmos números ímpares de 3 algarismos distintos do conjunto {0, 1, 2, 3, 4, 5}. Para isso, o
+> último algarismo deve ser ímpar. Sabendo que há 3 números ímpares {1, 3, 5}, há 3 possibilidades para o último
+> algarismo:
+> Considerando que 0 não pode ser escolhido como primeiro algarismo, restarão 4 possibilidades (2 números ímpares e
+> os números 2 e 4) para a escolha do primeiro algarismo:
+> Para a escolha do segundo algarismo, restarão 4 possibilidades, uma vez que o número 0 pode ser escolhido para essa
+> posição:
+> Pelo princípio multiplicativo, o número total de maneiras de formar um número nessas condições é o produto:
 
-### Q11 · #4001246694 · FGV Técnico Legislativo - Área Polícia Legislativa - Especialidade Policial Legislativo Federal (SF) 2022 · sem resposta ⚠️ figura
+### Q10 · #4001033170 · FGV Secretário Assistente (MP GO) 2022 · sem resposta
 
-*Senado Federal* · p. 29
+*Ministério Público do Estado de Goiás* · p. 28
 
-Determine quantos retângulos existem na figura a seguir.
+No código Morse, as “letras” são · e – (ponto e traço). Certa instrução é formada por “símbolos” e cada símbolo é
+formado por uma sequência de duas, três ou quatro letras do código Morse. Por exemplo, “– · –” e “– – ·” são símbolos
+diferentes.
+O número de símbolos diferentes que essa instrução possui é
 
-- **A)** 70
-- **B)** 90
-- **C)** 110
-- **D)** 130
-- **E)** 150 ✅
+- **A)** 18.
+- **B)** 20.
+- **C)** 24.
+- **D)** 26.
+- **E)** 28. ✅
 
 Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
 > GABARITO: LETRA E.
-> Precisamos encontrar o número total de retângulos que podem ser formados.
-> Vamos considerar que o menor retângulo que pode ser formado possui 1 medida na horizontal e 1 medida na vertical,
-> como ilustrado a seguir:
-> 2
+> O enunciado afirma que os símbolos do código Morse são sequências de 2, 3 ou 4 "letras", as quais podem ser um
+> ponto (·) ou traço (-). Assim, há 2 possibilidades para cada "letra".
+> O número de símbolos com 2 "letras" é, pelo princípio multiplicativo:
+> O número de símbolos com 3 "letras" é:
+> 3
+> ​ ​
+> ​
+> 3
 > 2
 > 2
 > ​
-> 2 × 2 × 2 = 8
-> 2
-> 2
+> n = 3 × 2 × 2 = 12
 > 2
 > 2
 > ​
-> 2 × 2 × 2 × 2 = 16
-> n = 4 + 8 + 16 = 28
+> 2 × 2 = 4
 >
-> Considerando que há 5 desses retângulos na horizontal, então os retângulos podem apresentar 1, 2, 3, 4 ou 5 medidas
-> na horizontal:
-> há 5 possibilidades com 1 medida;
-> há 4 possibilidades com 2 medidas;
-> há 3 possibilidades com 3 medidas;
-> há 2 possibilidades com 4 medidas; e
-> há 1 possibilidade com 5 medidas.
+> Por fim, o número de símbolos com 4 "letras" é:
+> Como essas possibilidades são mutuamente excludentes, o número total de símbolos é a soma (princípio aditivo):
+
+### Q12 · #4001372347 · FGV Professor de Educação Básica II - Matemática (Pref Paulínia/SP) 2021 · sem resposta
+
+*Prefeitura de Paulínia (SP)* · p. 32
+
+Dois dados comuns, um azul e outro vermelho, são lançados. Sejam:
+x, o número de maneiras diferentes de se obter soma 3;
+y, o número de maneiras diferentes de se obter soma 6;
+z, o número de maneiras diferentes de se obter soma 9.
+É correto afirmar que:
+
+- **A)** x < y < z
+- **B)** x = y = z
+- **C)** x = y < z
+- **D)** x < z < y ✅
+- **E)** z < y < x
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Para que a soma de dois dados seja igual a 3, é necessário termos 1 em um dado e 2 no outro dado. Como podemos
+> ter 1 - azul e 2 - vermelho ou o contrário, há 2 possibilidades de obtermos a soma 3:
+> x = 2
+> Para que a soma seja igual a 6, o primeiro dado pode apresentar qualquer resultado de 1 a 5, enquanto o segundo
+> dado apresenta o complemento para formar 6. Ou seja, podemos ter 1 e 5, 2 e 4, 3 e 3, 4 e 2, 5 e 1. Portanto, há 5
+> possibilidades de obtermos a soma 6:
+> y = 5
+> Por fim, para que a soma seja 9, o primeiro dado pode obter qualquer resultado de 3 a 6, enquanto o segundo dado
+> apresenta o complemento para formar 9. Ou seja, podemos ter 3 e 6, 4 e 5, 5 e 4, 6 e 3. Logo, há 4 possibilidades:
+> z = 4
+> Portanto, temos x < z < y.
+
+### Q13 · #4000760529 · FGV Engenheiro de Segurança do Trabalho (IMBEL) 2021 · sem resposta
+
+*Indústria de Material Bélico do Brasil* · p. 33
+
+Três dados, um vermelho, um azul e um amarelo, são lançados. O número de possibilidades de que a soma dos três números
+sorteados seja igual a 7 é
+
+- **A)** 15. ✅
+- **B)** 14.
+- **C)** 13.
+- **D)** 12.
+- **E)** 10.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> Para que a soma de três dados seja igual a 7, temos os seguintes resultados possíveis, desconsiderando-se inicialmente
+> a ordem:
+> 5 / 1 / 1
+> 4 / 2 / 1
+> 3 / 3 / 1
+> 3 / 2 / 2
+> Em relação ao primeiro resultado, há 3 possibilidades de escolher qual dado apresentará a face 5. Uma vez escolhido
+> esse dado, os demais necessariamente apresentarão a face 1.
+> Em relação ao segundo resultado, há 3 possibilidades de escolher o dado que apresentará a face 4; e, em seguida,
+> haverá 2 possibilidades de escolher o dado que apresentará a face 2. Após a escolha desses dois dados, o último dado
+> necessariamente apresentará a face 1. Pelo princípio multiplicativo, há 3 x 2 = 6 possibilidades de obtermos o segundo
+> resultado.
+> Em relação ao terceiro resultado, há 3 possibilidades de escolher qual dado apresentará a face 1, enquanto os demais
+> necessariamente apresentarão a face 3.
+> Por fim, em relação ao quarto resultado, há 3 possibilidades de escolher o dado que apresentará a face 3, enquanto os
+> demais necessariamente apresentarão a face 2.
+> Como são possibilidades mutuamente excludentes, o número total de possibilidades corresponde à soma (princípio
+> aditivo):
+> 3 + 6 + 3 + 3 = 15
+
+### Q14 · #4000760303 · FGV Guarda de Segurança Patrimonial (IMBEL) 2021 · sem resposta
+
+*Indústria de Material Bélico do Brasil* · p. 34
+
+Uma empresa solicita a seus funcionários que cadastrem uma senha de 4 dígitos (algarismos de 0 a 9) com a condição de
+que essa senha não contenha três dígitos iguais juntos.
+O número de senhas possível é
+
+- **A)** 9760.
+- **B)** 9780.
+- **C)** 9800.
+- **D)** 9810. ✅
+- **E)** 9820.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> A questão informa que a senha precisa ser de 4 dígitos, mas não pode haver 3 dígitos iguais juntos. Primeiro, vamos
+> formar a senha, desconsiderando-se qualquer restrição, sabendo que há 10 algarismos possíveis (de 0 a 9) para cada
+> dígito:
+> Pelo princípio multiplicativo, o total de senhas possíveis é:
+> 10 x 10 x 10 x 10 = 10.000
+> Agora, vejamos as senhas que não atendem à condição indicada. Supondo que um algarismo será repetido 3 vezes e
+> que haverá um algarismo diferente para formar a senha de 4 dígitos, há 10 possibilidades para escolher o algarismo
+> que será repetido e 9 possibilidades para escolher o algarismo diferente.
+> Ademais, os algarismos repetidos podem ocupar as três posições iniciais da senha (A A A X) ou as três posições finais
+> da senha (X A A A). Assim, para cada possibilidade de escolher o algarismo repetido e o algarismo diferente, há 2
+> maneiras de organizá-los.
+> Pelo princípio multiplicativo, o número de senhas que podem ser formadas com um algarismo repetido 3 vezes e um
+> algarismo diferente é:
+> 10 x 9 x 2 = 180
+> Também temos que remover os casos em que todos os algarismos são iguais, pois neste caso também haverá 3
+> algarismos iguais juntos, o que não é permitido. Nessa situação, há 10 possibilidades para a escolha do único
+> algarismo da senha. Assim, o número de senhas que não apresentam 3 algarismos iguais juntos é:
+> 10.000 - 180 - 10 = 9.810
+> 2019
+> MetroCapital
+> Prefeitura de Conchas (SP)
+> 10
+> 10
+> 10
+> 10
+> ​
+
+### Q15 · #193890711 · FGV Assistente Legislativo - Especialidade: Técnico em Eletroeletrônica (ALE-RO) 2018 · sem resposta
+
+*Assembleia Legislativa do Estado de Rondônia* · p. 36
+
+Em um circuito elétrico há 4 disjuntores que podem ficar, cada um deles, independente dos demais, nas posições “ligado” ou
+“desligado”.
+O número de maneiras diferentes de se posicionar (“ligado” ou “desligado”) esses 4 disjuntores é
+
+- **A)** 4.
+- **B)** 6.
+- **C)** 8.
+- **D)** 12.
+- **E)** 16. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> Há 4 disjuntores e duas posições para cada um. Pelo princípio multiplicativo, o número de maneiras diferentes de
+> posicionar o conjunto desses 4 disjuntores é:
+> 2 x 2 x 2 x 2 = 16
+
+### Q16 · #62122828 · FGV Analista Legislativo - Especialidade: Processo Legislativo (ALE-RO) 2018 · sem resposta
+
+*Assembleia Legislativa do Estado de Rondônia* · p. 36
+
+O presidente e o vice-presidente de uma comissão serão escolhidos entre os 10 deputados do Partido X e os 6 deputados do
+Partido Y. Os Partidos acordaram que os dois cargos não poderão ser ocupados por deputados de um mesmo Partido.
+O número de maneiras diferentes de se escolher o presidente e o vice-presidente dessa comissão, é
+
+- **A)** 16.
+- **B)** 32.
+- **C)** 60.
+- **D)** 64.
+- **E)** 120. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
 >
-> Considerando que os eventos são mutuamente exclusivos, o número total de possibilidades de escolher uma medida
-> na horizontal para formar um retângulo é a soma (princípio aditivo):
-> 5 + 4 + 3 + 2 + 1 = 15
-> Considerando que há 4 retângulos mínimos na vertical, então os retângulos podem apresentar 1, 2, 3 ou 4 medidas na
-> vertical:
-> há 4 possibilidades com 1 medida;
-> há 3 possibilidades com 2 medidas;
-> há 2 possibilidades com 3 medidas; e
-> 1 possibilidades com 4 medidas.
-> Considerando que os eventos são mutuamente exclusivos, o número total de possibilidades de escolher uma medida
-> na vertical para formar um retângulo é a soma (princípio aditivo):
-> 4 + 3 + 2 + 1 = 10
+> Se o presidente for do Partido X, haverá 10 possibilidades para o presidente, e 6 possibilidades para escolher o vice-
+> presidente, dentre os membros do Partido Y.
+> Analogamente, se o presidente for do Partido Y, haverá 6 possibilidades para o presidente, e 10 possibilidades para o
+> vice-presidente, dentre os membros do Partido X.
+> Por serem opções alternativas, pelo princípio aditivo, o número de possibilidades no total é:
+> 60 + 60 = 120
+
+### Q18 · #2102310736 · FGV Especialidade em Direito (Pref Salvador/BA) 2017 · sem resposta
+
+*Prefeitura de Salvador (BA)* · p. 38
+
+Cinco pessoas de diferentes alturas devem ocupar as cinco cadeiras abaixo para uma fotografia.
+O fotógrafo pediu que nem o mais baixo nem o mais alto ocupassem as cadeiras das extremidades. Respeitando essa
+condição, o número de maneiras como as pessoas podem se posicionar para a fotografia é:
+
+- **A)** 12.
+- **B)** 18.
+- **C)** 24.
+- **D)** 36. ✅
+- **E)** 72.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Sabendo que, de 5 pessoas, nem o mais baixo nem o mais alto podem se sentar nos extremos, há apenas 3
+> possibilidades uma das extremidades (por exemplo, a da esquerda) e 2 possibilidades para a outra:
+> Selecionados as 2 pessoas dos extremos, restarão 3 pessoas para a primeira das três posições centrais, 2 para a
+> segunda e 1 para a última:
+> 3
+> ​ ​ ​
+> 2
+> ​
 >
-> Considerando que a escolha de uma medida na horizontal e na vertical são eventos concomitantes, o número total de
-> maneiras de formar um retângulo é o produto (princípio multiplicativo):
-> 15 x 10 = 150
+> Pelo princípio multiplicativo, o número de maneiras de sentar as 5 pessoas nessas condições é:
+> 3 x 3 x 2 x 1 x 2 = 36
+> 7.2 Fatorial de um Número Natural
+> Para resolvermos diversas questões de análise combinatória, utilizamos o chamado fatorial.
+> O fatorial de um número natural (0, 1, 2, 3, ...) é representado como:
+> Por exemplo:
+> 2! = 2 x 1 = 2
+> 3! = 3 x 2 x 1 = 6
+> 4! = 4 x 3 x 2 x 1 = 24
+> 5! = 5 x 4 x 3 x 2 x 1 = 120
+> 6! = 6 x 5 x 4 x 3 x 2 x 1 = 720
+> Note que podemos escrever o fatorial de um número natural em função do fatorial de qualquer
+> outro número natural menor, por exemplo:
+> 3
+> 3
+> 2
+> 1
+> 2
+> ​
+> Fatorial de um número natural
+> n!
+> ​
+> O fatorial representa o produto de todos os números inteiros positivos
+> menores ou iguais àquele número, conforme indicado a seguir:
+> n! = n× n −1 ×
+> (
+> )
+> n −2 × … × 2 × 1
+> (
+> )
+> ​
+>
+> Esse tipo de mudança facilita o cálculo das divisões entre fatoriais (muito comuns em
+> combinatória):
+> ​ =
+> 3!
+> 6!
+> =
+> 3!
+> 6 × 5 × 4 × 3!
+> ​ =
+> 3!
+> 6 × 5 × 4 × 3!
+> 6 × 5 × 4 = 120
+> ​ =
+> 7!
+> 10!
+> =
+> 7!
+> 10 × 9 × 8 × 7!
+> ​ =
+> 7!
+> 10 × 9 × 8 × 7!
+> 10 × 9 × 8 = 720
+> ​ =
+> 13!
+> 15!
+> ​ =
+> 13!
+> 15 × 14 × 13!
+> ​ =
+> 13!
+> 15 × 14 × 13!
+> 15 × 14 = 210
+>
+> Agora, vejamos dois casos especiais do fatorial. O fatorial de 1 pode ser entendido pela própria
+> definição de fatorial. Como não há número inteiro positivo menor do que 1, apenas igual, então
+> esse será o único fator:
+> 1! = 1
+> O segundo caso especial é 0! Você pode considerar que o seguinte resultado é uma
+> convenção:
+> 0! = 1
+> ​
+> Nesses casos, aplicamos o fatorial antes de efetuar a divisão. Quando
+> for necessário realizar a divisão antes, utilizaremos o parêntesis. Por
+> exemplo:
+> ​
+> Em
+> , calculamos os fatoriais antes:
+> ; já em
+> , efetuamos a divisão entre parêntesis,
+> antes do fatorial:
+> ​
+> Analogamente, em um produto, temos:
+> !
+> Em
+> , calculamos o fatorial de 4 antes da multiplicação:
+> ​
+> Em
+> !, multiplicamos os fatores, antes de aplicar o fatorial:
+> ​
+> O mesmo vale para as demais operações:
+> !
+> Pois
+> ; e
+> .
+> !
+> Pois
+> ; e
+> .
+> ​ =
+> 3!
+> 6! 
+> ​ !
+> (3
+> 6)
+> ​
+> 3!
+> 6!
+> ​ =
+> 3!
+> 6!
+> ​ =
+> 3!
+> 6 × 5 × 4 × 3!
+> 6 ×
+> 5 × 4 = 120
+> ​ !
+> (3
+> 6)
+> ​ ! =
+> (3
+> 6)
+> 2! = 2 × 1 = 2
+> 2 × 4! =(2 × 4)
+> 2 × 4!
+> 2 × 4! = 2 × 4 × 3 × 2 × 1 = 48
+> (2 × 4)
+> […]
 
 ### Q19 · #316665752 · FGV Fiscal de Serviços Municipais (Pref Salvador/BA) 2019 · sem resposta
 
@@ -543,72 +749,6 @@ Gabarito: **D**
 > Assim, temos 3 possibilidades para a 1ª posição e 2 possibilidades para a última posição:
 > Para organizar as outras 3 crianças nas três posições restantes, calculamos a permutação de 3 elementos:
 > Pelo princípio multiplicativo, o número de maneiras de reordenar todas as 5 crianças é o produto:
-
-### Q24 · #4001031595 · FGV Analista Jurídico (MP GO) 2022 · sem resposta ⚠️ figura/fórmula
-
-*Ministério Público do Estado de Goiás* · p. 68
-
-P
-​ =
-4
-4! = 4 × 3 × 2 × 1 = 24
-n = 24 × 2 × 2 × 2 × 2 = 384
-3
-​ ​ ​
-2
-​
-P
-​ =
-3
-3! = 3 × 2 × 1 = 6
-3 × 2 × 6 = 36
-
-Uma mesa retangular está encostada em uma parede, possui dois lugares de um lado, dois lugares do outro e um na
-cabeceira como mostra a figura.
-Alberto e mais 4 amigos vão ocupar esses 5 lugares, mas Alberto não quer ficar na cabeceira.
-O número de maneiras que as 5 pessoas podem ficar dispostas em volta dessa mesa e atender à restrição de Alberto é
-
-- **A)** 48.
-- **B)** 60.
-- **C)** 72.
-- **D)** 96. ✅
-- **E)** 120.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Precisamos alocar 5 amigos em 5 cadeiras distintas, de modo que Alberto não fique na cabeceira. Assim, há 4
-> possibilidades para Alberto sentar-se.
-> Em seguida, restarão 4 amigos que podem se sentar em quaisquer das 4 cadeiras restantes. Assim, temos a permutação
-> de 4 elementos:
-> Pelo princípio multiplicativo, o número de maneiras de Alberto e seus amigos se sentarem é o produto:
-
-### Q25 · #4001239330 · FGV Professor de Educação Básica e Profissional - Matemática (SEAD AP) 2022 · sem resposta ⚠️ fórmula
-
-*Secretaria de Estado de Administração do Amapá* · p. 69
-
-Arnaldo tem 3 livros de Química, 4 de Física e 2 de Matemática, todos diferentes entre si e deseja arrumá-los em uma
-prateleira de modo que os livros de Química fiquem juntos e os de Física também.
-O número de maneiras distintas de Arnaldo arrumar os seus livros na prateleira é igual a
-
-- **A)** 288.
-- **B)** 576.
-- **C)** 1152.
-- **D)** 3456. ✅
-- **E)** 6912. P ​ = 4 4! = 4 × 3 × 2 × 1 = 24 n = 4 × 24 = 96
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Para que os livros de Química fiquem juntos, vamos primeiro tratá-los como elemento único (Q), assim como os livros
-> de Física (F). Assim, temos inicialmente a permutação de 4 elementos (Q, F e os 2 livros de Matemática):
-> Sabendo que os livros de Química podem ser arrumados em qualquer ordem, assim como os de Física, precisamos
-> multiplicar esse resultado pelo número de maneiras de reordenar os livros de ambos os grupos.
-> O número de maneiras de reordenar os 3 livros de Química é:
-> E o número de maneiras de reordenar os 4 livros de Física é:
-> Logo, o número de maneiras de arrumar todos os livros, nessas condições, é o produto:
 
 ### Q26 · #4001093997 · FGV Técnico Judiciário - Informática (TJ TO) 2022 · sem resposta
 
@@ -826,36 +966,6 @@ Gabarito: **C**
 > 2 x 6 = 12
 > Logo, o número de maneiras de organizar uma fila que se inicia OU termina por um homem é:
 > 48 + 48 - 12 = 84
-
-### Q31 · #4000990885 · FGV Técnico de Nível Superior (SSP AM) 2022 · sem resposta ⚠️ fórmula
-
-*Secretaria de Segurança Pública do Estado do Amazonas* · p. 75
-
-Os algarismos 1, 2, 3, 4, 5, devem formar um número de cinco algarismos de forma que cada um desses algarismos apareça
-uma vez e que os algarismos pares não fiquem juntos. Por exemplo, o número 34152 é um desses números.
-A quantidade de números que cumprem essas condições é
-
-- **A)** 12.
-- **B)** 12.
-- **C)** 36
-- **D)** 60
-- **E)** 72. P ​ = 4 4! = 4 × 3 × 2 × 1 = 24 P ​ = 3 3! = 3 × 2 × 1 = 6 ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> A questão pede para organizarmos os algarismos de 1 a 5, de modo que os algarismos pares não fiquem juntos. Uma
-> forma de fazer esse cálculo é obtendo o número total de possibilidades e subtraindo os casos que não atendem à
-> restrição.
-> O número total de maneiras de organizar 5 algarismos corresponde à permutação de 5 elementos:
-> Agora, calculamos o número de possibilidades em que os algarismos pares ficam juntos. Para isso, vamos considerá-los
-> inicialmente como elemento único. Nessa situação, temos 4 elementos (1, 3, 5 e 2-4) a serem permutados:
-> Para cada uma dessas possibilidades, podemos reorganizar os números pares de 2 maneiras (2-4 e 4-2). Pelo princípio
-> multiplicativo, o número de senhas em que os números pares ficam juntos em qualquer ordem é:
-> 24 x 2 = 48
-> E o número de senhas em que os algarismos pares não estão juntos é a diferença:
-> 120 - 48 = 72
 
 ### Q32 · #4000999994 · FGV Técnico Federal de Finanças e Controle (CGU) 2021 · sem resposta
 
@@ -1264,61 +1374,6 @@ Gabarito: **B**
 > D
 > […]
 
-### Q37 · #4001945057 · FGV Analista Administrativo - Tecnologia da Informação Especialidade em Banco de Dados (TCE RR) 2025 · sem resposta ⚠️ figura/fórmula/texto misturado
-
-*Tribunal de Contas do Estado de Roraima* · p. 110
-
-Os números 1, 2, 3 e 4 devem ser colocados cada um em um dos quadradinhos da figura abaixo (permanecendo dois
-quadradinhos vazios) de forma que, da esquerda para a direita, mantenham a ordem crescente.
-O número de maneiras diferentes em que os quatro números podem ser colocados da forma descrita acima é
-
-- **A)** 10.
-- **B)** 12.
-- **C)** 15. ✅
-- **D)** 20.
-- **E)** 30. ​ (FUNVAPI/Pref. Espigão d´Oeste/2024) Quantas soluções inteiras não negativas tem a equação ? a) 2024 b) 1012 c) 506 d) 253 Comentários: O número de soluções inteiras não negativas para essa equação com variáveis ( sinais de +), cujo resultado é , pode ser calculado pela combinação completa: ​ Gabarito: Letra A. a + b + c + d = 21 n = 4 n −1 = 3 p = 21 CR ​ = 4 21 P ​ = 24 3,21 ​ = 3! × 21! 24! ​ = 3! × 21! 24 × 23 × 22 × 21! ​ = 3 × 2 24 × 23 × 22 4 × 23 × 22 = 2.024 ​ Questões Comentadas – FGV Arranjo e Combinação
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> Como os 4 números serão colocados em determinada ordem, então o número de maneiras de colocá-los nos 6
-> quadradinhos corresponde ao número de maneiras de selecionar os 4 quadradinhos, dentre os 6 disponíveis, para
-> colocarmos os números; ou os 2 quadradinhos, dentre os 6, que ficarão vazios (o resultado é o mesmo).
-> Para isso, a ordem da escolha não importa. Pensando nos quadradinhos que ficarão vazios, se eu selecionar, por
-> exemplo, o segundo quadradinho primeiro e o quarto depois, teremos o mesmo resultado de selecionarmos o quarto
-> quadradinho primeiro e o segundo depois.
-> Em ambos os casos, teremos:
-> Por isso, para selecionar os 4 quadradinhos para colocarmos os números (ou os 2 para ficarem vazios), utilizamos a
-> combinação:
-
-### Q38 · #4001301217 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta ⚠️ fórmula
-
-*Secretaria de Estado da Fazenda de Minas Gerais* · p. 111
-
-Os carros A, B, C e D ocupam quatro das seis vagas do estacionamento representado abaixo.
-Sabe-se que os carros A e B estão em vagas vizinhas.
-O número de maneiras diferentes em que os carros podem estar dispostos nesse estacionamento é igual a
-
-- **A)** 30
-- **B)** 60
-- **C)** 80
-- **D)** 120 ✅
-- **E)** 240 1 X 2 X 3 4 ​ C ​ = 6,4 ​ = (6 −4)! × 4! 6! ​ = 2! × 4! 6 × 5 × 4! ​ = 2 6 × 5 15
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Precisamos selecionar 4 das 6 vagas, com importância da ordem, com a restrição de que A e B estão em vagas
-> vizinhas.
-> Como primeiro passo, vamos selecionar as vagas dos carros A e B. Há 5 possibilidades de escolher vagas vizinhas
-> ({1,2},{2,3},{3,4},{4,5},{5,6}). Para cada uma dessas possibilidades, há 2 possibilidades de posicionar os carros (A-B ou
-> B-A). Pelo princípio multiplicativo, o número de vagas possíveis para A e B é o produto:
-> Após a escolha dessas vagas, restarão 2 carros a serem posicionados em 4 vagas distintas, o que corresponde ao
-> arranjo:
-> E o número de maneiras de alocar todos os carros é o produto (princípio multiplicativo):
-
 ### Q39 · #4000943032 · FGV Agente de Polícia Científica (PC RJ) 2021 · sem resposta
 
 *Polícia Civil do Estado do Rio de Janeiro* · p. 112
@@ -1351,77 +1406,6 @@ Gabarito: **C**
 >
 > Para calcular o número de maneiras de escolher 2 policiais, dentre 6, sem que a ordem importe, uma vez que os
 > escolhidos terão o mesmo destino, utilizamos a combinação:
-
-### Q41 · #4001016683 · FGV Analista de Pesquisa Energética - Petróleo/Exploração e Produção (EPE) 2022 · sem resposta ⚠️ fórmula
-
-*Empresa de Pesquisa Energética* · p. 113
-
-C
-​ =
-6,2
-​ =
-(6 −2)! × 2!
-6!
-​ =
-4! × 2
-6 × 5 × 4!
-3 × 5 = 15
-C
-​ =
-5,2
-​ =
-(5 −2)! × 2!
-5!
-​ =
-3! × 2
-5 × 4 × 3!
-5 × 2 = 10
-
-De um grupo composto por cinco homens e cinco mulheres, serão sorteados ao acaso dois homens e duas mulheres para
-formar um subgrupo representativo do grupo.
-
-O número de diferentes subgrupos que podem ser formados é igual a
-
-- **A)** 60.
-- **B)** 80.
-- **C)** 100. ✅
-- **D)** 120.
-- **E)** 160.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> O número de maneiras de escolher 2 homens, dentre 5, sem que a ordem importe, corresponde à combinação de 2
-> elementos, dentre 5:
-> Similarmente, também há 10 maneiras de escolher 2 mulheres, dentre 5.
-> Pelo princípio multiplicativo, o número de maneiras de escolher os homens E as mulheres é o produto:
-
-### Q42 · #4001013082 · FGV Analista de Pesquisa Energética - Gás e Bioenergia (EPE) 2022 · sem resposta ⚠️ fórmula
-
-*Empresa de Pesquisa Energética* · p. 114
-
-Doze pessoas, representantes de torcidas organizadas, estão reunidas numa sala: quatro flamenguistas, quatro tricolores e
-quatro vascaínos. Elas decidem formar um grupo de trabalho composto por dois flamenguistas, dois tricolores e dois
-vascaínos.
-
-O número de diferentes grupos que podem ser formados é igual a
-
-- **A)** 27.
-- **B)** 54.
-- **C)** 108. C ​ = 5,2 ​ = (5 −2)! × 2! 5! ​ = 3! × 2 5 × 4 × 3! 5 × 2 = 10 n = 10 × 10 = 100
-- **D)** 216. ✅
-- **E)** 432.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Precisamos escolher 2 flamenguistas, dentre 4; 2 tricolores, dentre 4; e 2 vascaínas, dentre 4.
-> A escolha de cada um deles corresponde à combinação de 2 elementos, dentre 4:
-> Portanto, há 6 maneiras de escolher os flamenguistas, 6 maneiras de escolher os tricolores e 6 maneiras de escolher os
-> vascaínos. Pelo princípio multiplicativo, o número de maneiras de escolher todos os membros do grupo (eventos
-> concomitantes) é o produto:
 
 ### Q43 · #4000991481 · FGV Assistente Operacional (SSP AM) 2022 · sem resposta
 
@@ -1635,31 +1619,6 @@ Gabarito: **C**
 > Considerando que todos os times jogam com os outros times uma vez, então o número de partidas entre 2 times
 > corresponde ao número de maneiras de selecionar 2 times, dentre o total de 5 times. Tendo em vista que a ordem não
 > importa, temos a combinação de 2 elementos, dentre 5:
-
-### Q49 · #261371688 · FGV Docente II - Arte (Pref Angra dos Reis/RJ) 2019 · sem resposta ⚠️ fórmula/texto misturado
-
-*Prefeitura de Angra dos Reis (RJ)* · p. 120
-
-Deseja-se pintar os lados de um quadrado feito de madeira, sendo cada lado de uma única cor. Lados opostos devem ter a
-mesma cor e lados adjacentes devem ter cores diferentes. Dispõe-se de 5 cores diferentes.
-O número de maneiras diferentes de pintar o quadrado nas condições dadas é
-
-- **A)** 20. C ​ = 6,2 ​ = (6 −2)! × 2! 6! ​ = 4! × 2 6! ​ = 4! × 2 6 × 5 × 4! ​ = 2 6 × 5 15 C ​ = 5,2 ​ = (5 −2)! × 2! 5! ​ = 3! × 2 5! ​ = 3! × 2 5 × 4 × 3! ​ = 2 5 × 4 10
-- **B)** 16.
-- **C)** 12.
-- **D)** 10. ✅
-- **E)** 8.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Para pintar os lados de um quadrado de modo que lados opostos tenham a mesma cor e lados adjacentes tenham
-> cores diferentes, precisamos de 2 cores diferentes.
-> Havendo 5 cores disponíveis, o número de maneiras de pintar o quadro corresponde ao número de maneiras de
-> selecionar 2 cores, dentre 5.
-> Por se tratar de um quadrado (lados iguais), a ordem dessa seleção não importa, logo, temos uma combinação de 2
-> elementos, dentre 5:
 
 ### Q50 · #62123325 · FGV Analista Processual (MP RJ) 2019 · sem resposta
 
@@ -2031,7 +1990,90 @@ Gabarito: **D**
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
 
-## Lógica de Proposição e Lógica de Argumentação (10)
+## (sem heading) (16)
+
+### Q4 · #4001948664 · FGV Professor de Matemática (SEEC RN) 2025 · sem resposta ⚠️ fórmula
+
+*Secretaria de Estado de Educação do Rio Grande do Norte* · p. 22
+
+Seis pessoas (𝐴, 𝐵, 𝐶, 𝐷, 𝐸 e 𝐹) devem ser separadas em dois grupos: um formado por 4 desses indivíduos e o outro com os
+demais. Por razões particulares, 𝐴 e 𝐵 devem ficar em grupos distintos e, além disso, 𝐸 e 𝐹 devem ficar no mesmo grupo.
+
+O número de diferentes formas nas quais esses grupos podem ser constituídos é
+
+- **A)** 3.
+- **B)** 4. ✅
+- **C)** 6. n ​ = A 5 × 3 × 2 = 30 n ​ = B 5 × 3 × 1 = 15 n ​ = C 5 × 2 × 1 = 10 n ​ = D 3 × 2 × 1 = 6 N = 30 + 15 + 10 + 6 = 61
+- **D)** 8.
+- **E)** 10.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA B.
+> Precisamos separar 6 pessoas em dois grupos, sendo um de 4 e o outro com os outros 2. Se E e F devem ficar no
+> mesmo grupo e A e B devem ficar em grupos diferentes, então E e F não podem ficar no grupo de 2, porque isso
+> obrigaria A e B a ficarem no mesmo grupo.
+> Fixando E e F no grupo grande, podemos escolher A ou B para ficar no grupo grande (2 possibilidades).
+> Em seguida, devemos escolher mais uma pessoa, dentre as opções C ou D, para ficar no grupo grande também (2
+> possibilidades).
+> Uma vez definido o grupo grande, o grupo pequeno ficará com os demais. Pelo princípio multiplicativo, o número de
+> possibilidades é:
+> Nesse caso, há tão poucas opções, que podemos identificá-las:
+> A, C, E, F / B, D
+> B, C, E, F / A, D
+> A, D, E, F / B, C
+> B, D, E, F / A, C
+
+### Q5 · #4002009508 · FGV Técnico Judiciário - Área Administrativa - Especialidade Agente da Polícia Judicial (Poder Judiciário da União) 2025 · sem resposta
+
+*Tribunal Regional do Trabalho de Mato Grosso do Sul (24ª Região)* · p. 23
+
+Um palíndromo numérico, ou capicua, é um número que lido de trás para a frente é igual ao número original. Por exemplo:
+121, 35653, 8778, 108801 são palíndromos. Entre os números de seis algarismos, a quantidade de palíndromos numéricos é
+igual a
+
+- **A)** 600. n = 2 × 2 = 4
+- **B)** 900. ✅
+- **C)** 8.100.
+- **D)** 18.000.
+- **E)** 180.000.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA B.
+> Para definir um palíndromo de 6 algarismos, precisamos pensar nos 3 primeiros algarismos, pois os outros 3 estarão
+> definidos: o último algarismo deve ser igual ao primeiro; o penúltimo algarismo deve ser igual ao segundo; e o quarto
+> algarismo deve ser igual ao terceiro.
+> Para o primeiro algarismo, podemos selecionar qualquer dígito de 1 a 9 (9 possibilidades); para o segundo algarismo,
+> podemos selecionar qualquer dígito de 0 a 9 (10 possibilidades), uma vez que a repetição é permitida; para o terceiro
+> algarismo, também podemos selecionar qualquer dígito de 0 a 9 (10 possibilidades).
+> Pelo princípio multiplicativo, o número de possibilidades é:
+
+### Q6 · #4001980927 · FGV Soldado 2ª Classe (PM SP) 2025 · sem resposta
+
+*Polícia Militar do Estado de São Paulo* · p. 24
+
+Para receber o novo comandante, o 1º Tenente Ramiro deverá organizar, no pátio do quartel da PM, uma formação retangular
+com 72 soldados dispostos regularmente em linhas (horizontais) e colunas (verticais). Sabe-se que essa formação retangular
+deve ter, no mínimo, três linhas e, no mínimo, oito colunas.
+O número de arrumações diferentes que Ramiro poderá fazer é igual a
+
+- **A)** 2.
+- **B)** 3. n = 9 × 10 × 10 = 900
+- **C)** 4.
+- **D)** 5. ✅
+- **E)** 6.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Para formar retângulos exatos com 72 soldados, precisamos que o número de linhas vezes o número de colunas seja
+> igual a 72. Por isso, precisamos pensar nos divisores de 72, quais sejam
+> O enunciado informa que a formação deve ter no mínimo 3 linhas e, no mínimo 8 colunas (ou seja, no máximo 9
+> linhas). Assim, a formação pode ter 3, 4, 6, 8 ou 9 linhas, o que corresponde a 5 arrumações possíveis.
 
 ### Q7 · #4001245841 · FGV Técnico Judiciário - Área Administrativa (Poder Judiciário da União) 2022 · sem resposta
 
@@ -2065,233 +2107,101 @@ Gabarito: **A**
 > O número total de peças diferentes é (princípio aditivo):
 > 6 + 3 = 9
 
-### Q8 · #4001216839 · FGV Contador Legislativo (CM Taubaté/SP) 2022 · sem resposta
+### Q9 · #4001340001 · FGV Assistente em Administração 40h (Pref Manaus/AM) 2022 · sem resposta ⚠️ figura
 
-*Câmara Municipal de Taubaté (SP)* · p. 26
+*Prefeitura de Manaus (AM)* · p. 27
 
-Utilizando apenas os elementos do conjunto {0, 1, 2, 3, 4, 5} a quantidade de números ímpares de 3 algarismos distintos que
-podem ser formados é
+Cada quadradinho da figura a seguir contém um algarismo do conjunto {1, 2, 3, 4, 5} que juntos formam, em sequência, a
+senha que abre um cofre.
+O primeiro quadradinho (o da esquerda) só aceita algarismo ímpar e os outros dois só aceitam algarismos pares, distintos
+ou não.
+O número de senhas diferente possíveis é
 
-- **A)** 24.
-- **B)** 26.
-- **C)** 48. ✅
-- **D)** 60.
-- **E)** 96.
+- **A)** 9
+- **B)** 40.
+- **C)** 11.
+- **D)** 12. ✅
+- **E)** 13.
 
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
->
-> A questão pede para formarmos números ímpares de 3 algarismos distintos do conjunto {0, 1, 2, 3, 4, 5}. Para isso, o
-> último algarismo deve ser ímpar. Sabendo que há 3 números ímpares {1, 3, 5}, há 3 possibilidades para o último
-> algarismo:
-> Considerando que 0 não pode ser escolhido como primeiro algarismo, restarão 4 possibilidades (2 números ímpares e
-> os números 2 e 4) para a escolha do primeiro algarismo:
-> Para a escolha do segundo algarismo, restarão 4 possibilidades, uma vez que o número 0 pode ser escolhido para essa
-> posição:
-> Pelo princípio multiplicativo, o número total de maneiras de formar um número nessas condições é o produto:
-
-### Q10 · #4001033170 · FGV Secretário Assistente (MP GO) 2022 · sem resposta
-
-*Ministério Público do Estado de Goiás* · p. 28
-
-No código Morse, as “letras” são · e – (ponto e traço). Certa instrução é formada por “símbolos” e cada símbolo é
-formado por uma sequência de duas, três ou quatro letras do código Morse. Por exemplo, “– · –” e “– – ·” são símbolos
-diferentes.
-O número de símbolos diferentes que essa instrução possui é
-
-- **A)** 18.
-- **B)** 20.
-- **C)** 24.
-- **D)** 26.
-- **E)** 28. ✅
-
-Gabarito: **E**
+Gabarito: **D**
 
 > [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> O enunciado afirma que os símbolos do código Morse são sequências de 2, 3 ou 4 "letras", as quais podem ser um
-> ponto (·) ou traço (-). Assim, há 2 possibilidades para cada "letra".
-> O número de símbolos com 2 "letras" é, pelo princípio multiplicativo:
-> O número de símbolos com 3 "letras" é:
-> 3
+> GABARITO: LETRA D.
 > ​ ​
+> 3
+> ​
+> 4
 > ​
 > 3
-> 2
-> 2
 > ​
-> n = 3 × 2 × 2 = 12
-> 2
-> 2
+> 4
+> 4
+> 3
 > ​
-> 2 × 2 = 4
+> 4 × 4 × 3 = 48
 >
-> Por fim, o número de símbolos com 4 "letras" é:
-> Como essas possibilidades são mutuamente excludentes, o número total de símbolos é a soma (princípio aditivo):
+> Precisamos calcular o número de senhas que pode ser formada a partir dos algarismos {1, 2, 3, 4, 5}, nas condições
+> descritas. Sabendo que o primeiro algarismo deve ser ímpar, há 3 possibilidades para ele:
+> Os demais algarismos devem ser pares, podendo ser iguais ou diferentes. Assim, há 2 possibilidades para o segundo
+> algarismo e 2 possibilidades para o terceiro:
+> Pelo princípio multiplicativo, o número de maneiras de escolher toda a senha (eventos concomitantes) é o produto:
 
-### Q12 · #4001372347 · FGV Professor de Educação Básica II - Matemática (Pref Paulínia/SP) 2021 · sem resposta
+### Q11 · #4001246694 · FGV Técnico Legislativo - Área Polícia Legislativa - Especialidade Policial Legislativo Federal (SF) 2022 · sem resposta ⚠️ figura
 
-*Prefeitura de Paulínia (SP)* · p. 32
+*Senado Federal* · p. 29
 
-Dois dados comuns, um azul e outro vermelho, são lançados. Sejam:
-x, o número de maneiras diferentes de se obter soma 3;
-y, o número de maneiras diferentes de se obter soma 6;
-z, o número de maneiras diferentes de se obter soma 9.
-É correto afirmar que:
+Determine quantos retângulos existem na figura a seguir.
 
-- **A)** x < y < z
-- **B)** x = y = z
-- **C)** x = y < z
-- **D)** x < z < y ✅
-- **E)** z < y < x
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Para que a soma de dois dados seja igual a 3, é necessário termos 1 em um dado e 2 no outro dado. Como podemos
-> ter 1 - azul e 2 - vermelho ou o contrário, há 2 possibilidades de obtermos a soma 3:
-> x = 2
-> Para que a soma seja igual a 6, o primeiro dado pode apresentar qualquer resultado de 1 a 5, enquanto o segundo
-> dado apresenta o complemento para formar 6. Ou seja, podemos ter 1 e 5, 2 e 4, 3 e 3, 4 e 2, 5 e 1. Portanto, há 5
-> possibilidades de obtermos a soma 6:
-> y = 5
-> Por fim, para que a soma seja 9, o primeiro dado pode obter qualquer resultado de 3 a 6, enquanto o segundo dado
-> apresenta o complemento para formar 9. Ou seja, podemos ter 3 e 6, 4 e 5, 5 e 4, 6 e 3. Logo, há 4 possibilidades:
-> z = 4
-> Portanto, temos x < z < y.
-
-### Q13 · #4000760529 · FGV Engenheiro de Segurança do Trabalho (IMBEL) 2021 · sem resposta
-
-*Indústria de Material Bélico do Brasil* · p. 33
-
-Três dados, um vermelho, um azul e um amarelo, são lançados. O número de possibilidades de que a soma dos três números
-sorteados seja igual a 7 é
-
-- **A)** 15. ✅
-- **B)** 14.
-- **C)** 13.
-- **D)** 12.
-- **E)** 10.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> Para que a soma de três dados seja igual a 7, temos os seguintes resultados possíveis, desconsiderando-se inicialmente
-> a ordem:
-> 5 / 1 / 1
-> 4 / 2 / 1
-> 3 / 3 / 1
-> 3 / 2 / 2
-> Em relação ao primeiro resultado, há 3 possibilidades de escolher qual dado apresentará a face 5. Uma vez escolhido
-> esse dado, os demais necessariamente apresentarão a face 1.
-> Em relação ao segundo resultado, há 3 possibilidades de escolher o dado que apresentará a face 4; e, em seguida,
-> haverá 2 possibilidades de escolher o dado que apresentará a face 2. Após a escolha desses dois dados, o último dado
-> necessariamente apresentará a face 1. Pelo princípio multiplicativo, há 3 x 2 = 6 possibilidades de obtermos o segundo
-> resultado.
-> Em relação ao terceiro resultado, há 3 possibilidades de escolher qual dado apresentará a face 1, enquanto os demais
-> necessariamente apresentarão a face 3.
-> Por fim, em relação ao quarto resultado, há 3 possibilidades de escolher o dado que apresentará a face 3, enquanto os
-> demais necessariamente apresentarão a face 2.
-> Como são possibilidades mutuamente excludentes, o número total de possibilidades corresponde à soma (princípio
-> aditivo):
-> 3 + 6 + 3 + 3 = 15
-
-### Q14 · #4000760303 · FGV Guarda de Segurança Patrimonial (IMBEL) 2021 · sem resposta
-
-*Indústria de Material Bélico do Brasil* · p. 34
-
-Uma empresa solicita a seus funcionários que cadastrem uma senha de 4 dígitos (algarismos de 0 a 9) com a condição de
-que essa senha não contenha três dígitos iguais juntos.
-O número de senhas possível é
-
-- **A)** 9760.
-- **B)** 9780.
-- **C)** 9800.
-- **D)** 9810. ✅
-- **E)** 9820.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> A questão informa que a senha precisa ser de 4 dígitos, mas não pode haver 3 dígitos iguais juntos. Primeiro, vamos
-> formar a senha, desconsiderando-se qualquer restrição, sabendo que há 10 algarismos possíveis (de 0 a 9) para cada
-> dígito:
-> Pelo princípio multiplicativo, o total de senhas possíveis é:
-> 10 x 10 x 10 x 10 = 10.000
-> Agora, vejamos as senhas que não atendem à condição indicada. Supondo que um algarismo será repetido 3 vezes e
-> que haverá um algarismo diferente para formar a senha de 4 dígitos, há 10 possibilidades para escolher o algarismo
-> que será repetido e 9 possibilidades para escolher o algarismo diferente.
-> Ademais, os algarismos repetidos podem ocupar as três posições iniciais da senha (A A A X) ou as três posições finais
-> da senha (X A A A). Assim, para cada possibilidade de escolher o algarismo repetido e o algarismo diferente, há 2
-> maneiras de organizá-los.
-> Pelo princípio multiplicativo, o número de senhas que podem ser formadas com um algarismo repetido 3 vezes e um
-> algarismo diferente é:
-> 10 x 9 x 2 = 180
-> Também temos que remover os casos em que todos os algarismos são iguais, pois neste caso também haverá 3
-> algarismos iguais juntos, o que não é permitido. Nessa situação, há 10 possibilidades para a escolha do único
-> algarismo da senha. Assim, o número de senhas que não apresentam 3 algarismos iguais juntos é:
-> 10.000 - 180 - 10 = 9.810
-> 2019
-> MetroCapital
-> Prefeitura de Conchas (SP)
-> 10
-> 10
-> 10
-> 10
-> ​
-
-### Q15 · #193890711 · FGV Assistente Legislativo - Especialidade: Técnico em Eletroeletrônica (ALE-RO) 2018 · sem resposta
-
-*Assembleia Legislativa do Estado de Rondônia* · p. 36
-
-Em um circuito elétrico há 4 disjuntores que podem ficar, cada um deles, independente dos demais, nas posições “ligado” ou
-“desligado”.
-O número de maneiras diferentes de se posicionar (“ligado” ou “desligado”) esses 4 disjuntores é
-
-- **A)** 4.
-- **B)** 6.
-- **C)** 8.
-- **D)** 12.
-- **E)** 16. ✅
+- **A)** 70
+- **B)** 90
+- **C)** 110
+- **D)** 130
+- **E)** 150 ✅
 
 Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
 > GABARITO: LETRA E.
-> Há 4 disjuntores e duas posições para cada um. Pelo princípio multiplicativo, o número de maneiras diferentes de
-> posicionar o conjunto desses 4 disjuntores é:
-> 2 x 2 x 2 x 2 = 16
-
-### Q16 · #62122828 · FGV Analista Legislativo - Especialidade: Processo Legislativo (ALE-RO) 2018 · sem resposta
-
-*Assembleia Legislativa do Estado de Rondônia* · p. 36
-
-O presidente e o vice-presidente de uma comissão serão escolhidos entre os 10 deputados do Partido X e os 6 deputados do
-Partido Y. Os Partidos acordaram que os dois cargos não poderão ser ocupados por deputados de um mesmo Partido.
-O número de maneiras diferentes de se escolher o presidente e o vice-presidente dessa comissão, é
-
-- **A)** 16.
-- **B)** 32.
-- **C)** 60.
-- **D)** 64.
-- **E)** 120. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
+> Precisamos encontrar o número total de retângulos que podem ser formados.
+> Vamos considerar que o menor retângulo que pode ser formado possui 1 medida na horizontal e 1 medida na vertical,
+> como ilustrado a seguir:
+> 2
+> 2
+> 2
+> ​
+> 2 × 2 × 2 = 8
+> 2
+> 2
+> 2
+> 2
+> ​
+> 2 × 2 × 2 × 2 = 16
+> n = 4 + 8 + 16 = 28
 >
-> Se o presidente for do Partido X, haverá 10 possibilidades para o presidente, e 6 possibilidades para escolher o vice-
-> presidente, dentre os membros do Partido Y.
-> Analogamente, se o presidente for do Partido Y, haverá 6 possibilidades para o presidente, e 10 possibilidades para o
-> vice-presidente, dentre os membros do Partido X.
-> Por serem opções alternativas, pelo princípio aditivo, o número de possibilidades no total é:
-> 60 + 60 = 120
+> Considerando que há 5 desses retângulos na horizontal, então os retângulos podem apresentar 1, 2, 3, 4 ou 5 medidas
+> na horizontal:
+> há 5 possibilidades com 1 medida;
+> há 4 possibilidades com 2 medidas;
+> há 3 possibilidades com 3 medidas;
+> há 2 possibilidades com 4 medidas; e
+> há 1 possibilidade com 5 medidas.
+>
+> Considerando que os eventos são mutuamente exclusivos, o número total de possibilidades de escolher uma medida
+> na horizontal para formar um retângulo é a soma (princípio aditivo):
+> 5 + 4 + 3 + 2 + 1 = 15
+> Considerando que há 4 retângulos mínimos na vertical, então os retângulos podem apresentar 1, 2, 3 ou 4 medidas na
+> vertical:
+> há 4 possibilidades com 1 medida;
+> há 3 possibilidades com 2 medidas;
+> há 2 possibilidades com 3 medidas; e
+> 1 possibilidades com 4 medidas.
+> Considerando que os eventos são mutuamente exclusivos, o número total de possibilidades de escolher uma medida
+> na vertical para formar um retângulo é a soma (princípio aditivo):
+> 4 + 3 + 2 + 1 = 10
+>
+> Considerando que a escolha de uma medida na horizontal e na vertical são eventos concomitantes, o número total de
+> maneiras de formar um retângulo é o produto (princípio multiplicativo):
+> 15 x 10 = 150
 
 ### Q17 · #62120135 · FGV Consultor Legislativo - Especialidade: Assessoramento em Orçamentos (ALE-RO) 2018 · sem resposta
 
@@ -2326,164 +2236,156 @@ Gabarito: **E**
 > Pelo princípio multiplicativo, o número de possibilidades de pintar todas as regiões é:
 > 5 x 4 x 3 x 3 x 4 = 720
 
-### Q18 · #2102310736 · FGV Especialidade em Direito (Pref Salvador/BA) 2017 · sem resposta
+### Q24 · #4001031595 · FGV Analista Jurídico (MP GO) 2022 · sem resposta ⚠️ figura/fórmula
 
-*Prefeitura de Salvador (BA)* · p. 38
+*Ministério Público do Estado de Goiás* · p. 68
 
-Cinco pessoas de diferentes alturas devem ocupar as cinco cadeiras abaixo para uma fotografia.
-O fotógrafo pediu que nem o mais baixo nem o mais alto ocupassem as cadeiras das extremidades. Respeitando essa
-condição, o número de maneiras como as pessoas podem se posicionar para a fotografia é:
+P
+​ =
+4
+4! = 4 × 3 × 2 × 1 = 24
+n = 24 × 2 × 2 × 2 × 2 = 384
+3
+​ ​ ​
+2
+​
+P
+​ =
+3
+3! = 3 × 2 × 1 = 6
+3 × 2 × 6 = 36
 
-- **A)** 12.
-- **B)** 18.
-- **C)** 24.
-- **D)** 36. ✅
-- **E)** 72.
+Uma mesa retangular está encostada em uma parede, possui dois lugares de um lado, dois lugares do outro e um na
+cabeceira como mostra a figura.
+Alberto e mais 4 amigos vão ocupar esses 5 lugares, mas Alberto não quer ficar na cabeceira.
+O número de maneiras que as 5 pessoas podem ficar dispostas em volta dessa mesa e atender à restrição de Alberto é
+
+- **A)** 48.
+- **B)** 60.
+- **C)** 72.
+- **D)** 96. ✅
+- **E)** 120.
 
 Gabarito: **D**
 
 > [!quote]- Comentário do professor (Estratégia)
 > GABARITO: LETRA D.
-> Sabendo que, de 5 pessoas, nem o mais baixo nem o mais alto podem se sentar nos extremos, há apenas 3
-> possibilidades uma das extremidades (por exemplo, a da esquerda) e 2 possibilidades para a outra:
-> Selecionados as 2 pessoas dos extremos, restarão 3 pessoas para a primeira das três posições centrais, 2 para a
-> segunda e 1 para a última:
-> 3
-> ​ ​ ​
-> 2
-> ​
->
-> Pelo princípio multiplicativo, o número de maneiras de sentar as 5 pessoas nessas condições é:
-> 3 x 3 x 2 x 1 x 2 = 36
-> 7.2 Fatorial de um Número Natural
-> Para resolvermos diversas questões de análise combinatória, utilizamos o chamado fatorial.
-> O fatorial de um número natural (0, 1, 2, 3, ...) é representado como:
-> Por exemplo:
-> 2! = 2 x 1 = 2
-> 3! = 3 x 2 x 1 = 6
-> 4! = 4 x 3 x 2 x 1 = 24
-> 5! = 5 x 4 x 3 x 2 x 1 = 120
-> 6! = 6 x 5 x 4 x 3 x 2 x 1 = 720
-> Note que podemos escrever o fatorial de um número natural em função do fatorial de qualquer
-> outro número natural menor, por exemplo:
-> 3
-> 3
-> 2
-> 1
-> 2
-> ​
-> Fatorial de um número natural
-> n!
-> ​
-> O fatorial representa o produto de todos os números inteiros positivos
-> menores ou iguais àquele número, conforme indicado a seguir:
-> n! = n× n −1 ×
-> (
-> )
-> n −2 × … × 2 × 1
-> (
-> )
-> ​
->
-> Esse tipo de mudança facilita o cálculo das divisões entre fatoriais (muito comuns em
-> combinatória):
-> ​ =
-> 3!
-> 6!
-> =
-> 3!
-> 6 × 5 × 4 × 3!
-> ​ =
-> 3!
-> 6 × 5 × 4 × 3!
-> 6 × 5 × 4 = 120
-> ​ =
-> 7!
-> 10!
-> =
-> 7!
-> 10 × 9 × 8 × 7!
-> ​ =
-> 7!
-> 10 × 9 × 8 × 7!
-> 10 × 9 × 8 = 720
-> ​ =
-> 13!
-> 15!
-> ​ =
-> 13!
-> 15 × 14 × 13!
-> ​ =
-> 13!
-> 15 × 14 × 13!
-> 15 × 14 = 210
->
-> Agora, vejamos dois casos especiais do fatorial. O fatorial de 1 pode ser entendido pela própria
-> definição de fatorial. Como não há número inteiro positivo menor do que 1, apenas igual, então
-> esse será o único fator:
-> 1! = 1
-> O segundo caso especial é 0! Você pode considerar que o seguinte resultado é uma
-> convenção:
-> 0! = 1
-> ​
-> Nesses casos, aplicamos o fatorial antes de efetuar a divisão. Quando
-> for necessário realizar a divisão antes, utilizaremos o parêntesis. Por
-> exemplo:
-> ​
-> Em
-> , calculamos os fatoriais antes:
-> ; já em
-> , efetuamos a divisão entre parêntesis,
-> antes do fatorial:
-> ​
-> Analogamente, em um produto, temos:
-> !
-> Em
-> , calculamos o fatorial de 4 antes da multiplicação:
-> ​
-> Em
-> !, multiplicamos os fatores, antes de aplicar o fatorial:
-> ​
-> O mesmo vale para as demais operações:
-> !
-> Pois
-> ; e
-> .
-> !
-> Pois
-> ; e
-> .
-> ​ =
-> 3!
-> 6! 
-> ​ !
-> (3
-> 6)
-> ​
-> 3!
-> 6!
-> ​ =
-> 3!
-> 6!
-> ​ =
-> 3!
-> 6 × 5 × 4 × 3!
-> 6 ×
-> 5 × 4 = 120
-> ​ !
-> (3
-> 6)
-> ​ ! =
-> (3
-> 6)
-> 2! = 2 × 1 = 2
-> 2 × 4! =(2 × 4)
-> 2 × 4!
-> 2 × 4! = 2 × 4 × 3 × 2 × 1 = 48
-> (2 × 4)
-> […]
+> Precisamos alocar 5 amigos em 5 cadeiras distintas, de modo que Alberto não fique na cabeceira. Assim, há 4
+> possibilidades para Alberto sentar-se.
+> Em seguida, restarão 4 amigos que podem se sentar em quaisquer das 4 cadeiras restantes. Assim, temos a permutação
+> de 4 elementos:
+> Pelo princípio multiplicativo, o número de maneiras de Alberto e seus amigos se sentarem é o produto:
 
-## Variáveis Aleatórias Discretas: Esperança, Variância e Covariância (1)
+### Q25 · #4001239330 · FGV Professor de Educação Básica e Profissional - Matemática (SEAD AP) 2022 · sem resposta ⚠️ fórmula
+
+*Secretaria de Estado de Administração do Amapá* · p. 69
+
+Arnaldo tem 3 livros de Química, 4 de Física e 2 de Matemática, todos diferentes entre si e deseja arrumá-los em uma
+prateleira de modo que os livros de Química fiquem juntos e os de Física também.
+O número de maneiras distintas de Arnaldo arrumar os seus livros na prateleira é igual a
+
+- **A)** 288.
+- **B)** 576.
+- **C)** 1152.
+- **D)** 3456. ✅
+- **E)** 6912. P ​ = 4 4! = 4 × 3 × 2 × 1 = 24 n = 4 × 24 = 96
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Para que os livros de Química fiquem juntos, vamos primeiro tratá-los como elemento único (Q), assim como os livros
+> de Física (F). Assim, temos inicialmente a permutação de 4 elementos (Q, F e os 2 livros de Matemática):
+> Sabendo que os livros de Química podem ser arrumados em qualquer ordem, assim como os de Física, precisamos
+> multiplicar esse resultado pelo número de maneiras de reordenar os livros de ambos os grupos.
+> O número de maneiras de reordenar os 3 livros de Química é:
+> E o número de maneiras de reordenar os 4 livros de Física é:
+> Logo, o número de maneiras de arrumar todos os livros, nessas condições, é o produto:
+
+### Q31 · #4000990885 · FGV Técnico de Nível Superior (SSP AM) 2022 · sem resposta ⚠️ fórmula
+
+*Secretaria de Segurança Pública do Estado do Amazonas* · p. 75
+
+Os algarismos 1, 2, 3, 4, 5, devem formar um número de cinco algarismos de forma que cada um desses algarismos apareça
+uma vez e que os algarismos pares não fiquem juntos. Por exemplo, o número 34152 é um desses números.
+A quantidade de números que cumprem essas condições é
+
+- **A)** 12.
+- **B)** 12.
+- **C)** 36
+- **D)** 60
+- **E)** 72. P ​ = 4 4! = 4 × 3 × 2 × 1 = 24 P ​ = 3 3! = 3 × 2 × 1 = 6 ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> A questão pede para organizarmos os algarismos de 1 a 5, de modo que os algarismos pares não fiquem juntos. Uma
+> forma de fazer esse cálculo é obtendo o número total de possibilidades e subtraindo os casos que não atendem à
+> restrição.
+> O número total de maneiras de organizar 5 algarismos corresponde à permutação de 5 elementos:
+> Agora, calculamos o número de possibilidades em que os algarismos pares ficam juntos. Para isso, vamos considerá-los
+> inicialmente como elemento único. Nessa situação, temos 4 elementos (1, 3, 5 e 2-4) a serem permutados:
+> Para cada uma dessas possibilidades, podemos reorganizar os números pares de 2 maneiras (2-4 e 4-2). Pelo princípio
+> multiplicativo, o número de senhas em que os números pares ficam juntos em qualquer ordem é:
+> 24 x 2 = 48
+> E o número de senhas em que os algarismos pares não estão juntos é a diferença:
+> 120 - 48 = 72
+
+### Q37 · #4001945057 · FGV Analista Administrativo - Tecnologia da Informação Especialidade em Banco de Dados (TCE RR) 2025 · sem resposta ⚠️ figura/fórmula/texto misturado
+
+*Tribunal de Contas do Estado de Roraima* · p. 110
+
+Os números 1, 2, 3 e 4 devem ser colocados cada um em um dos quadradinhos da figura abaixo (permanecendo dois
+quadradinhos vazios) de forma que, da esquerda para a direita, mantenham a ordem crescente.
+O número de maneiras diferentes em que os quatro números podem ser colocados da forma descrita acima é
+
+- **A)** 10.
+- **B)** 12.
+- **C)** 15. ✅
+- **D)** 20.
+- **E)** 30. ​ (FUNVAPI/Pref. Espigão d´Oeste/2024) Quantas soluções inteiras não negativas tem a equação ? a) 2024 b) 1012 c) 506 d) 253 Comentários: O número de soluções inteiras não negativas para essa equação com variáveis ( sinais de +), cujo resultado é , pode ser calculado pela combinação completa: ​ Gabarito: Letra A. a + b + c + d = 21 n = 4 n −1 = 3 p = 21 CR ​ = 4 21 P ​ = 24 3,21 ​ = 3! × 21! 24! ​ = 3! × 21! 24 × 23 × 22 × 21! ​ = 3 × 2 24 × 23 × 22 4 × 23 × 22 = 2.024 ​ Questões Comentadas – FGV Arranjo e Combinação
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> Como os 4 números serão colocados em determinada ordem, então o número de maneiras de colocá-los nos 6
+> quadradinhos corresponde ao número de maneiras de selecionar os 4 quadradinhos, dentre os 6 disponíveis, para
+> colocarmos os números; ou os 2 quadradinhos, dentre os 6, que ficarão vazios (o resultado é o mesmo).
+> Para isso, a ordem da escolha não importa. Pensando nos quadradinhos que ficarão vazios, se eu selecionar, por
+> exemplo, o segundo quadradinho primeiro e o quarto depois, teremos o mesmo resultado de selecionarmos o quarto
+> quadradinho primeiro e o segundo depois.
+> Em ambos os casos, teremos:
+> Por isso, para selecionar os 4 quadradinhos para colocarmos os números (ou os 2 para ficarem vazios), utilizamos a
+> combinação:
+
+### Q38 · #4001301217 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta ⚠️ fórmula
+
+*Secretaria de Estado da Fazenda de Minas Gerais* · p. 111
+
+Os carros A, B, C e D ocupam quatro das seis vagas do estacionamento representado abaixo.
+Sabe-se que os carros A e B estão em vagas vizinhas.
+O número de maneiras diferentes em que os carros podem estar dispostos nesse estacionamento é igual a
+
+- **A)** 30
+- **B)** 60
+- **C)** 80
+- **D)** 120 ✅
+- **E)** 240 1 X 2 X 3 4 ​ C ​ = 6,4 ​ = (6 −4)! × 4! 6! ​ = 2! × 4! 6 × 5 × 4! ​ = 2 6 × 5 15
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Precisamos selecionar 4 das 6 vagas, com importância da ordem, com a restrição de que A e B estão em vagas
+> vizinhas.
+> Como primeiro passo, vamos selecionar as vagas dos carros A e B. Há 5 possibilidades de escolher vagas vizinhas
+> ({1,2},{2,3},{3,4},{4,5},{5,6}). Para cada uma dessas possibilidades, há 2 possibilidades de posicionar os carros (A-B ou
+> B-A). Pelo princípio multiplicativo, o número de vagas possíveis para A e B é o produto:
+> Após a escolha dessas vagas, restarão 2 carros a serem posicionados em 4 vagas distintas, o que corresponde ao
+> arranjo:
+> E o número de maneiras de alocar todos os carros é o produto (princípio multiplicativo):
 
 ### Q40 · #4001340108 · FGV Assistente em Administração 40h (Pref Manaus/AM) 2022 · sem resposta
 
@@ -2510,20 +2412,143 @@ Gabarito: **C**
 > vez que as demais serão necessariamente brancas.
 > Considerando que a ordem dessa escolha não importa, temos a combinação de 2 elementos, dentre 5:
 
+### Q41 · #4001016683 · FGV Analista de Pesquisa Energética - Petróleo/Exploração e Produção (EPE) 2022 · sem resposta ⚠️ fórmula
+
+*Empresa de Pesquisa Energética* · p. 113
+
+C
+​ =
+6,2
+​ =
+(6 −2)! × 2!
+6!
+​ =
+4! × 2
+6 × 5 × 4!
+3 × 5 = 15
+C
+​ =
+5,2
+​ =
+(5 −2)! × 2!
+5!
+​ =
+3! × 2
+5 × 4 × 3!
+5 × 2 = 10
+
+De um grupo composto por cinco homens e cinco mulheres, serão sorteados ao acaso dois homens e duas mulheres para
+formar um subgrupo representativo do grupo.
+
+O número de diferentes subgrupos que podem ser formados é igual a
+
+- **A)** 60.
+- **B)** 80.
+- **C)** 100. ✅
+- **D)** 120.
+- **E)** 160.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> O número de maneiras de escolher 2 homens, dentre 5, sem que a ordem importe, corresponde à combinação de 2
+> elementos, dentre 5:
+> Similarmente, também há 10 maneiras de escolher 2 mulheres, dentre 5.
+> Pelo princípio multiplicativo, o número de maneiras de escolher os homens E as mulheres é o produto:
+
+### Q42 · #4001013082 · FGV Analista de Pesquisa Energética - Gás e Bioenergia (EPE) 2022 · sem resposta ⚠️ fórmula
+
+*Empresa de Pesquisa Energética* · p. 114
+
+Doze pessoas, representantes de torcidas organizadas, estão reunidas numa sala: quatro flamenguistas, quatro tricolores e
+quatro vascaínos. Elas decidem formar um grupo de trabalho composto por dois flamenguistas, dois tricolores e dois
+vascaínos.
+
+O número de diferentes grupos que podem ser formados é igual a
+
+- **A)** 27.
+- **B)** 54.
+- **C)** 108. C ​ = 5,2 ​ = (5 −2)! × 2! 5! ​ = 3! × 2 5 × 4 × 3! 5 × 2 = 10 n = 10 × 10 = 100
+- **D)** 216. ✅
+- **E)** 432.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Precisamos escolher 2 flamenguistas, dentre 4; 2 tricolores, dentre 4; e 2 vascaínas, dentre 4.
+> A escolha de cada um deles corresponde à combinação de 2 elementos, dentre 4:
+> Portanto, há 6 maneiras de escolher os flamenguistas, 6 maneiras de escolher os tricolores e 6 maneiras de escolher os
+> vascaínos. Pelo princípio multiplicativo, o número de maneiras de escolher todos os membros do grupo (eventos
+> concomitantes) é o produto:
+
+### Q49 · #261371688 · FGV Docente II - Arte (Pref Angra dos Reis/RJ) 2019 · sem resposta ⚠️ fórmula/texto misturado
+
+*Prefeitura de Angra dos Reis (RJ)* · p. 120
+
+Deseja-se pintar os lados de um quadrado feito de madeira, sendo cada lado de uma única cor. Lados opostos devem ter a
+mesma cor e lados adjacentes devem ter cores diferentes. Dispõe-se de 5 cores diferentes.
+O número de maneiras diferentes de pintar o quadrado nas condições dadas é
+
+- **A)** 20. C ​ = 6,2 ​ = (6 −2)! × 2! 6! ​ = 4! × 2 6! ​ = 4! × 2 6 × 5 × 4! ​ = 2 6 × 5 15 C ​ = 5,2 ​ = (5 −2)! × 2! 5! ​ = 3! × 2 5! ​ = 3! × 2 5 × 4 × 3! ​ = 2 5 × 4 10
+- **B)** 16.
+- **C)** 12.
+- **D)** 10. ✅
+- **E)** 8.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Para pintar os lados de um quadrado de modo que lados opostos tenham a mesma cor e lados adjacentes tenham
+> cores diferentes, precisamos de 2 cores diferentes.
+> Havendo 5 cores disponíveis, o número de maneiras de pintar o quadro corresponde ao número de maneiras de
+> selecionar 2 cores, dentre 5.
+> Por se tratar de um quadrado (lados iguais), a ordem dessa seleção não importa, logo, temos uma combinação de 2
+> elementos, dentre 5:
+
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
-| 7 | [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]] | #4001245841 | página |
-| 8 | [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]] | #4001216839 | página |
-| 10 | [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]] | #4001033170 | página |
-| 12 | [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]] | #4001372347 | página |
-| 13 | [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]] | #4000760529 | entre |
-| 14 | [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]] | #4000760303 | página |
-| 15 | [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]] | #193890711 | entre |
-| 16 | [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]] | #62122828 | entre |
-| 17 | [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]] | #62120135 | página |
-| 18 | [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]] | #2102310736 | página |
-| 40 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4001340108 | entre |
+| 1 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4000873164 | curadoria |
+| 2 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4002009511 | curadoria |
+| 3 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001943710 | curadoria |
+| 8 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001216839 | curadoria |
+| 10 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001033170 | curadoria |
+| 12 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001372347 | curadoria |
+| 13 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4000760529 | curadoria |
+| 14 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4000760303 | curadoria |
+| 15 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #193890711 | curadoria |
+| 16 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #62122828 | curadoria |
+| 18 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #2102310736 | curadoria |
+| 19 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #316665752 | curadoria |
+| 20 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001947347 | curadoria |
+| 21 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001987084 | curadoria |
+| 22 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001080004 | curadoria |
+| 23 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001217572 | curadoria |
+| 26 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001093997 | curadoria |
+| 27 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001080258 | curadoria |
+| 28 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001037524 | curadoria |
+| 29 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4000971519 | curadoria |
+| 30 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001039783 | curadoria |
+| 32 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4000999994 | curadoria |
+| 33 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4000918085 | curadoria |
+| 34 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4000740695 | curadoria |
+| 35 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #257564684 | curadoria |
+| 36 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4000899041 | curadoria |
+| 39 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4000943032 | curadoria |
+| 43 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4000991481 | curadoria |
+| 44 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4000988193 | curadoria |
+| 45 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001067255 | curadoria |
+| 46 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001372401 | curadoria |
+| 47 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #263098462 | curadoria |
+| 48 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #329947385 | curadoria |
+| 50 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #62123325 | curadoria |
+| 51 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #62970474 | curadoria |
+| 52 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4000884314 | curadoria |
+| 53 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001372391 | curadoria |
+| 54 | [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]] | #4001372392 | curadoria |

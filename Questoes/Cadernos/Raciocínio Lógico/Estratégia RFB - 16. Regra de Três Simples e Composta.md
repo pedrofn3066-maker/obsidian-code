@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 932614265
 caderno: "Estratégia RFB · 16. Regra de Três Simples e Composta"
 materia: Raciocínio Lógico

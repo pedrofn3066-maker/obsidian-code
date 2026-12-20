@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 907184930
 caderno: "Estratégia RFB · 2. Apresentação de Dados"
 materia: Estatística

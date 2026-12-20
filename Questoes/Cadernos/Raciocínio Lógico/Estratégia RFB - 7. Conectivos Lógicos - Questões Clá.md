@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 916584186
 caderno: "Estratégia RFB · 7. Conectivos Lógicos - Questões Clá"
 materia: Raciocínio Lógico
@@ -52,7 +52,6 @@ Gabarito: **D**
 > Sejam as proposições:
 > c: "Valter come carne."
 > f: "Valter come frango."
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > l: "Valter come legumes."
 > m: "Valter come macarrão."
@@ -82,6 +81,7 @@ Gabarito: **D**
 > Observação: lembre-se de que "nem" corresponde a "e não".
 > "[Valter não comeu frango] [nem carne]."
 > corresponde a
+> "[Valter não comeu frango] e [Valter não comeu carne]."
 > […]
 
 ### Q2 · #4001459375 · FGV Analista Técnico (AGENERSA) 2023 · sem resposta
@@ -119,7 +119,6 @@ Gabarito: **B**
 > Afirmação I: v∨f (V)
 > Afirmação II: f→b (V)
 > Afirmação III: ~b (V)
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > Etapa 3: obter os valores lógicos das proposições simples
 > A afirmação III é uma proposição simples verdadeira. Logo, ~b é verdadeiro. Portanto, b é F.
@@ -158,7 +157,6 @@ Gabarito: **B**
 > A questão apresenta um conjunto de afirmações no enunciado e pergunta por uma consequência verdadeira
 > resultante dessas afirmações.
 > Vamos seguir as quatro etapas apresentadas na teoria da aula.
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > Etapa 1: identificar as afirmações que se apresentam em algum dos "formatos fáceis"
 > Note que temos uma proposição simples verdadeira em "Lúcia não é torcedora do Botafogo". É essa afirmação que
@@ -191,7 +189,6 @@ Gabarito: **B**
 > e) "Lúcia é torcedora do Treze" – Veja que essa proposição é nova, pois não está presente nas afirmações do
 > enunciado. Logo, nada podemos afirmar sobre essa proposição.
 > Veja que a questão apresenta dois possíveis gabaritos, motivo pelo qual a questão foi ANULADA.
-> 7. Conectivos Lógicos - Questões Clássicas
 
 ### Q4 · #4000867256 · FGV Assistente Administrativo (FUNSAÚDE CE) 2021 · sem resposta
 
@@ -227,7 +224,6 @@ Gabarito: **D**
 > Etapa 2: desconsiderar o contexto
 > Considere as proposições simples:
 > g: "Roberto faz ginástica."
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > n: "Roberto faz natação."
 > c: "Roberto vai ao clube."
@@ -281,7 +277,6 @@ Gabarito: **A**
 > Observação: Dado o contexto da fala completa de Alberto, consideramos que a última informação, dada por "certo
 > dia, Alberto chegou em casa e não tomou café", é uma proposição simples que pretende passar unicamente a ideia de
 > que "Alberto não tomou café".
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > Situação diferente ocorreria caso a última informação fosse "Alberto chegou tarde em casa e não tomou café". Nesse
 > caso, considerando a fala original de Alberto, teríamos duas informações: "Alberto chegou tarde" e "Alberto não
@@ -310,14 +305,14 @@ Gabarito: **A**
 > b) t – errado, pois nada podemos afirmar quanto ao valor lógico de t.
 > c) ~c – errado, pois c é V e, portanto, ~c é F.
 > d) ~t – errado. Mesmo considerando correta a negação de "chegar tarde" como "chegar cedo", essa alternativa está
-> […]
+> errada, pois nada podemos afirmar quanto ao valor lógico de t.
+> e) l − Errado, pois l é F.
 
 ### Q6 · #1050184940 · FGV Assistente de Saneamento e Gestão - Técnico de Contabilidade (COMPESA PE) 2018 · sem resposta
 
 *Companhia Pernambucana de Saneamento* · p. 32
 
 Considere verdadeiras as afirmações feitas por Adelson:
-7. Conectivos Lógicos - Questões Clássicas
 
 Vejo TV ou leio.
 Bebo cerveja ou não vejo TV.
@@ -353,7 +348,6 @@ Gabarito: **E**
 > Afirmação III: p∨~l (V)
 > Afirmação IV: ~p (V)
 > Etapa 3: obter os valores lógicos das proposições simples
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > A afirmação IV é uma proposição simples verdadeira. Como ~p é V, temos que p é F.
 > A afirmação III é uma disjunção inclusiva verdadeira e, portanto, deve apresentar ao menos um termo verdadeiro.
@@ -391,7 +385,6 @@ Gabarito: **E**
 > GABARITO: LETRA E.
 > A questão apresenta um conjunto de afirmações no enunciado e pergunta por uma consequência verdadeira
 > resultante dessas afirmações.
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > Vamos seguir as quatro etapas apresentadas na teoria da aula.
 > Etapa 1: identificar as afirmações que se apresentam em algum dos "formatos fáceis"
@@ -429,7 +422,6 @@ Carlos fez quatro afirmações verdadeiras sobre algumas de suas atividades diá
 ▪ Almoço, ou vou à academia.
 ▪ Vou ao restaurante, ou não almoço.
 ▪ Visto bermuda, ou não vou à academia.
-7. Conectivos Lógicos - Questões Clássicas
 
 Certo dia, Carlos vestiu uma calça pela manhã.
 É correto concluir que Carlos
@@ -465,7 +457,6 @@ Gabarito: **B**
 > Afirmação V: c (V)
 > Etapa 3: obter os valores lógicos das proposições simples
 > Como a afirmação V é verdadeira, c é V.
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > Para a afirmação I ser verdadeira, um dos termos da disjunção exclusiva deve ser verdadeiro e o outro termo deve ser
 > falso. Como c é V, devemos ter que b é F.
@@ -504,7 +495,6 @@ Gabarito: **D**
 > GABARITO: LETRA D.
 > A questão apresenta um conjunto de afirmações no enunciado e pergunta por uma consequência verdadeira
 > resultante dessas afirmações.
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > Vamos seguir as quatro etapas apresentadas na teoria da aula.
 > Etapa 1: identificar as afirmações que se apresentam em algum dos "formatos fáceis"
@@ -541,7 +531,6 @@ Gabarito: **D**
 *Prefeitura de Paulínia (SP)* · p. 38
 
 Carlos costuma dizer, ao chegar do trabalho:
-7. Conectivos Lógicos - Questões Clássicas
 
 “Se estou cansado, não leio e, se não leio, vejo televisão. Porém, quando leio, coloco óculos.”
 
@@ -577,7 +566,6 @@ Gabarito: **A**
 > Afirmação III: l→o (V) − "Quando leio, coloco óculos."
 > Afirmação IV: ~o (V) − "Carlos não colocou os óculos."
 > Etapa 3: obter os valores lógicos das proposições simples
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > A afirmação IV é uma proposição simples verdadeira. Como ~o é V, temos que o é F.
 > A afirmação III é uma condicional verdadeira. Como o consequente o é F, o antecedente l é F, pois caso contrário
@@ -614,7 +602,6 @@ Gabarito: **D**
 
 > [!quote]- Comentário do professor (Estratégia)
 > GABARITO: LETRA D.
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > A questão apresenta um conjunto de afirmações no enunciado e pergunta por uma consequência verdadeira
 > resultante dessas afirmações.
@@ -647,7 +634,6 @@ Gabarito: **D**
 > c) c ∧ ~a – conjunção falsa, pois ~a é F.
 > d) a ∧ c – conjunção verdadeira, pois a é V e c é V. Esse é o gabarito.
 > e) ~g ∧ ~a – Conjunção falsa, pois ~a é F.
-> 7. Conectivos Lógicos - Questões Clássicas
 
 ### Q12 · #1183720564 · FGV Auditor do Estado (CGE MA) 2013 · sem resposta
 
@@ -685,7 +671,6 @@ Gabarito: **B**
 > Afirmação II: ~r→s (V)
 > Afirmação III: ~s (V)
 > Etapa 3: obter os valores lógicos das proposições simples
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > Como a afirmação III é verdadeira, ~s é verdadeira. Logo, s é F.
 > Para a condicional da afirmação II ser verdadeira, como temos o consequente s falso, não podemos ter o antecedente
@@ -723,7 +708,6 @@ Gabarito: **D**
 > resultante dessas afirmações.
 > Vamos seguir as quatro etapas apresentadas na teoria da aula.
 > Etapa 1: identificar as afirmações que se apresentam em algum dos "formatos fáceis"
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > Note que temos uma afirmação verdadeira em forma de proposição simples: "Maria ouve a televisão". É essa
 > afirmação que devemos atacar primeiro.
@@ -761,7 +745,6 @@ Se Samuel briga com Darwin, então Darwin vai ao bar.
 Se Darwin vai ao bar, então Wallace briga com Darwin.
 Ora, Wallace não briga com Darwin.
 Logo,
-7. Conectivos Lógicos - Questões Clássicas
 
 - **A)** Darwin não vai ao bar e Samuel briga com Darwin.
 - **B)** Darwin vai ao bar e Samuel briga com Darwin.
@@ -796,7 +779,6 @@ Gabarito: **C**
 > entraríamos no único caso em que a condicional é falsa (V→F).
 > A afirmação II é uma condicional verdadeira com o consequente d falso. Logo, s é F.
 > A afirmação I é uma condicional verdadeira com o consequente s falso. Logo, h é F.
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > Etapa 4: verificar a resposta que apresenta uma proposição verdadeira
 > a) ~d ∧ s − a conjunção é falsa, pois s é falso.
@@ -804,7 +786,6 @@ Gabarito: **C**
 > c) ~s ∧ ~h − a conjunção é verdadeira, pois ~s e ~h são ambas verdadeiras. Esse é o gabarito.
 > d) s ∧ h − a conjunção é falsa, pois s e h são falsos.
 > e) ~s ∧ h − a conjunção é falsa, pois h é falso.
-> 7. Conectivos Lógicos - Questões Clássicas
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -816,7 +797,7 @@ Gabarito: **C**
 > diversas ações judiciais nos Tribunais de Justiça por este motivo.
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
-> […]
+> Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
 
 ## Mapa de headings
 

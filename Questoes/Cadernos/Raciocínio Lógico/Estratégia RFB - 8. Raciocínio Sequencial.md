@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 948747604
 caderno: "Estratégia RFB · 8. Raciocínio Sequencial"
 materia: Raciocínio Lógico

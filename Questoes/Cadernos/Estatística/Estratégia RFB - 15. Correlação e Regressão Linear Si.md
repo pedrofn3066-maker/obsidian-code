@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 909375664
 caderno: "Estratégia RFB · 15. Correlação e Regressão Linear Si"
 materia: Estatística
@@ -103,7 +103,6 @@ Gabarito: **A**
 > E(X) = −1 × 0,5 + 1 × 0,5 = 0
 > E(Y ) = −2 × 0,4 + 0 × 0,2 + 2 × 0,4 = 0
 > Cov(X, Y ) = 0 −0 × 0 = 0
-> 15. Correlação e Regressão Linear Simples
 >
 > O coeficiente de correlação entre X e Y é determinado pela divisão entre a covariância de X e Y e os desvios-padrões
 > de X e de Y:
@@ -161,7 +160,6 @@ Gabarito: **A**
 > Para assistir ao vídeo correspondente, acesse o LDI.
 > Regressão Linear Simples
 > y = m ∙x + b
-> 15. Correlação e Regressão Linear Simples
 >
 > O coeficiente
 >  é conhecido como taxa de variação ou coeficiente angular da reta. Esse
@@ -191,6 +189,30 @@ Gabarito: **A**
 >  como referência, teremos:
 > Dessa forma, a equação da reta fica:
 > Para calcular o valor de , podemos usar qualquer ponto da reta, a exemplo de (2, 7).
+> m
+> m > 0
+> m < 0
+> m = 0
+> x
+> ​,y
+> ​
+> (
+> 0
+> 0)
+> (x,y)
+> m =
+> ​ =
+> Δx
+> Δy
+> ​
+> x −x
+> ​0
+> y −y
+> ​0
+> y
+> (m)
+> y
+> x
 > […]
 
 ## (sem heading) (11)
@@ -205,7 +227,7 @@ O coeficiente de correlação entre X e Y é, então, igual a
 
 - **A)** - 1/2.
 - **B)** - 1/3. ✅
-- **C)** 0. X Y Y = 2X + 3 ρ ​ = X,Y ​. σ ​σ ​ X Y Cov(X, Y ) Cov(X, Y ) = Cov(X, 2X + 3). Cov(X, aX + b) = a Var(X) Cov(X, b) = 0 Cov(X, Y ) = 2Var(X). Y Var(Y ) = Var(2X + 3) = 2 Var(X) = 2 4Var(X), σ ​ = Y ​ = Var(Y ) ​ = 4Var(X) 2σ ​. X ρ ​ = X,Y ​ = σ ​ ⋅2σ ​ X X 2Var(X) ​ = 2Var(X) 2Var(X) 1, Var(X) > 0 X X Y 15. Correlação e Regressão Linear Simples
+- **C)** 0. X Y Y = 2X + 3 ρ ​ = X,Y ​. σ ​σ ​ X Y Cov(X, Y ) Cov(X, Y ) = Cov(X, 2X + 3). Cov(X, aX + b) = a Var(X) Cov(X, b) = 0 Cov(X, Y ) = 2Var(X). Y Var(Y ) = Var(2X + 3) = 2 Var(X) = 2 4Var(X), σ ​ = Y ​ = Var(Y ) ​ = 4Var(X) 2σ ​. X ρ ​ = X,Y ​ = σ ​ ⋅2σ ​ X X 2Var(X) ​ = 2Var(X) 2Var(X) 1, Var(X) > 0 X X Y
 - **D)** 1/3.
 - **E)** 1/2.
 
@@ -270,7 +292,6 @@ Valores de X
 P[X = 5; Y = 0] = 0, 1
 X
 Y
-15. Correlação e Regressão Linear Simples
 
 - **A)** 0. ✅
 - **B)** 0,1.
@@ -316,7 +337,6 @@ Gabarito: **A**
 > E(X.Y ) = (−1) × (−2) × 0,2 + (−1) × 0 × 0,1 + (−1) × 2 × 0,2 + 1 × (−2) × 0,2 + 1 × 0 × 0,1 + 1 ×
 > 2 × 0,2
 > E(X.Y ) = 0,4 + 0 −0,4 −0,4 + 0 + 0,4 = 0
-> 15. Correlação e Regressão Linear Simples
 >
 > A esperança marginal de X pode ser calculada como:
 > E a esperança marginal de Y é:
@@ -332,7 +352,7 @@ Em um modelo de regressão linear simples, o estimador de máxima verossimilhan
 
 - **A)** correlação (x,y) / desvio padrão (x);
 - **B)** correlação (x,y) / variância (x);
-- **C)** covariância (x,y) / correlação (x,y); ​ = ∂b ∂log  L ​ ​ Y ​ −a −bX ​ X ​ = σ2 1 ∑i=1 n ( i i) i 0. ​ b = ​ ​ X ​ − ∑i=1 n ( i X) 2 ​ X ​ − Y ​ − ∑i=1 n ( i X) ( i Y ) ​ a = − Y bX σ2 ​ = σ2 ​ ​ Y ​ − ​ = n 1 ∑i=1 n ( i Y ​i) 2 ​ ​ Y ​ −a −bX ​ n 1 ∑i=1 n ( i i)2 a Y X = 0 b Y X σ2 Questões Comentadas – FGV Regressão Linear Simples 15. Correlação e Regressão Linear Simples
+- **C)** covariância (x,y) / correlação (x,y); ​ = ∂b ∂log  L ​ ​ Y ​ −a −bX ​ X ​ = σ2 1 ∑i=1 n ( i i) i 0. ​ b = ​ ​ X ​ − ∑i=1 n ( i X) 2 ​ X ​ − Y ​ − ∑i=1 n ( i X) ( i Y ) ​ a = − Y bX σ2 ​ = σ2 ​ ​ Y ​ − ​ = n 1 ∑i=1 n ( i Y ​i) 2 ​ ​ Y ​ −a −bX ​ n 1 ∑i=1 n ( i i)2 a Y X = 0 b Y X σ2 Questões Comentadas – FGV Regressão Linear Simples
 - **D)** covariância (x,y) / desvio padrão (x);
 - **E)** covariância (x,y) / variância (x). ✅
 
@@ -378,7 +398,6 @@ Gabarito: **C**
 > ​
 > Var(x)
 > Cov(x, y)
-> 15. Correlação e Regressão Linear Simples
 >
 > GABARITO: LETRA C.
 > Para encontrar a potência estimada para um carro de 1.6 litros de cilindrada usando um modelo de regressão linear
@@ -537,7 +556,6 @@ Gabarito: **C**
 > =
 > X
 > 130 −(75) × 1,733 = 130 −130 = 0
-> 15. Correlação e Regressão Linear Simples
 >
 > Portanto, a equação da reta será
 > , bastando substituirmos
@@ -595,7 +613,6 @@ a = 20 −1 × 10
 a = 10
 a
 b
-15. Correlação e Regressão Linear Simples
 
 Uma reta de regressão linear simples foi obtida a partir do modelo
 Y = aX + β  + e
@@ -653,7 +670,6 @@ Gabarito: **B**
 > Y = αX + β + e
 > β
 > b = 0,5
-> 15. Correlação e Regressão Linear Simples
 >
 > Portanto, apenas a afirmativa II está correta.
 
@@ -668,7 +684,7 @@ A variância residual do modelo foi de:
 
 - **A)** 0,01;
 - **B)** 0,10;
-- **C)** 0,25; R = ​ ​ SQT SQM Y R = 2 ​ SQT SQM R = 2 0,756 ≅ 2 0,57 15. Correlação e Regressão Linear Simples ✅
+- **C)** 0,25; R = ​ ​ SQT SQM Y R = 2 ​ SQT SQM R = 2 0,756 ≅ 2 0,57 ✅
 - **D)** 0,35;
 - **E)** 0,40.
 
@@ -859,7 +875,6 @@ Gabarito: **C**
 > (
 > i
 > xi)2
-> 15. Correlação e Regressão Linear Simples
 >
 > Por fim, a variância residual do modelo é igual ao quadrado médio dos resíduos
 > Já derivamos uma expressão similar a essa no início da resolução. Vamos relembrar:
@@ -951,7 +966,6 @@ Gabarito: **D**
 > (20
 > 60)
 > 4,5 −6 = −1,5
-> 15. Correlação e Regressão Linear Simples
 >
 > GABARITO: LETRA D.
 > Dado o modelo de regressão linear apresentado a seguir:
@@ -1053,7 +1067,6 @@ r =
 16.000
 0,1 × 4.000
 r ≅0,158
-15. Correlação e Regressão Linear Simples
 
 Linear Simples (MRLS). Além disso, para determinada amostra de pares (X,Y), foram calculadas as estatísticas ρ(X,Y) = 0,8,
  = 6,
@@ -1143,7 +1156,6 @@ Gabarito: **B**
 > =
 > α
 > 3
-> 15. Correlação e Regressão Linear Simples
 
 ### Q19 · #32882634 · FGV Auditor Fiscal da Receita Estadual (SEFAZ RJ) 2011 · sem resposta ⚠️ figura/fórmula
 
@@ -1181,7 +1193,6 @@ y
 ​
 ​
 β0
-15. Correlação e Regressão Linear Simples
 
 3       5
 2      5.5
@@ -1253,7 +1264,6 @@ Gabarito: **C**
 > ​
 > 11
 > 4
-> 15. Correlação e Regressão Linear Simples
 
 ### Q20 · #4000655875 · FGV Analista Legislativo - Área Comunicação Social, Eventos e Contatos - Especialidade Estatístico (SF) 2008 · sem resposta ⚠️ figura
 
@@ -1276,7 +1286,6 @@ Gabarito: **B**
 > Vamos analisar cada alternativa:
 > Letra A: Errada. Um desvio é representado pela distância vertical de um ponto até a reta de regressão. No caso do
 > ponto em destaque, está representado pela reta vermelha tracejada.
-> 15. Correlação e Regressão Linear Simples
 >
 > Letra B: Correta. Caso o ponto X = 8 e Y = 8 fosse desconsiderado na regressão, a reta de regressão seria algo como
 > a reta verde. Isso indica que o ponto em questão tem forte influência na regressão.
@@ -1287,7 +1296,6 @@ Gabarito: **B**
 > alguns testes de homocedasticidade, uma análise da normalidade dos resíduos.
 > Letra E: Errada. Não podemos afirmar que se trata de uma medição incorreta. Existem testes específicos para a
 > detecção de outliers em um conjunto de dados, entretanto, não significa que o dado é incorreto.
-> 15. Correlação e Regressão Linear Simples
 >
 > 15.3 Análise de Variância da Regressão
 > A estratégia que adotamos para verificar se compensa ou não utilizar um modelo de regressão
@@ -1312,6 +1320,10 @@ Gabarito: **B**
 > ).
 > Portanto, o número de graus de liberdade do modelo é:
 > Agora, temos que descobrir o número de graus de liberdade dos resíduos. Para isso, utilizamos
+> a seguinte relação:
+> 
+> Para assistir ao vídeo correspondente, acesse o LDI.
+> 
 > […]
 
 ### Q21 · #4001582599 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Estatístico (TJ AP) 2024 · sem resposta ⚠️ fórmula/texto misturado
@@ -1326,7 +1338,7 @@ A partir disso, o cálculo da medida que representa o coeficiente de determinaç
 - **A)** 1 - SQE / SQT;
 - **B)** SQE / SQT; ✅
 - **C)** SQR / SQT;
-- **D)** SQE / SQR; QMT = ​ n −1 SQT F F = ∗ ​ QMR QMM F > ∗ F ​ cr tico ıˊ F < ∗ F ​ cr tico ıˊ Fonte de Variação Graus de Liberdade Soma dos Quadrados Quadrados Médios Estatística F (Razão F) Modelo 1 SQM QMM = ​ 1 SQM F = ∗ ​ QMR QMM Resíduos n −2 SQR QMR = ​ n −2 SQR Total n −1 SQT QMT = ​ n −1 SQT Questões Comentadas – FGV Análise de Variância da Regressão 15. Correlação e Regressão Linear Simples
+- **D)** SQE / SQR; QMT = ​ n −1 SQT F F = ∗ ​ QMR QMM F > ∗ F ​ cr tico ıˊ F < ∗ F ​ cr tico ıˊ Fonte de Variação Graus de Liberdade Soma dos Quadrados Quadrados Médios Estatística F (Razão F) Modelo 1 SQM QMM = ​ 1 SQM F = ∗ ​ QMR QMM Resíduos n −2 SQR QMR = ​ n −2 SQR Total n −1 SQT QMT = ​ n −1 SQT Questões Comentadas – FGV Análise de Variância da Regressão
 - **E)** SQT / SQE.
 
 Gabarito: **B**
@@ -1443,7 +1455,6 @@ Gabarito: **A**
 > ​
 > Var(X)
 > Cov(X, Y )
-> 15. Correlação e Regressão Linear Simples
 
 ### Q8 · #4001377815 · FGV Analista Econômico Financeiro - Gestão Estatística (BANESTES) 2023 · sem resposta
 
@@ -1653,7 +1664,6 @@ Gabarito: **E**
 > ​
 > ​
 > β1X
-> 15. Correlação e Regressão Linear Simples
 >
 > O próprio enunciado nos disse que os resíduos correspondem às diferenças entre os valores observados,
 > , e os
@@ -1961,7 +1971,6 @@ Gabarito: **E**
 > β1 (
 > i
 > x)
-> 15. Correlação e Regressão Linear Simples
 >
 > Logo, no ponto
 > , temos que:
@@ -2102,7 +2111,6 @@ Gabarito: **C**
 > ∑i=1
 > n
 > i
-> 15. Correlação e Regressão Linear Simples
 >
 > Utilizando as fórmulas acima, temos que:
 > Dessa forma, o modelo de regressão será:
@@ -2254,7 +2262,6 @@ Gabarito: **D**
 > 0,78 =
 > 2
 > 0,6084
-> 15. Correlação e Regressão Linear Simples
 
 ### Q25 · #4001432895 · FGV Fiscal da Receita Estadual (SEAD AP) 2010 · sem resposta
 
@@ -2288,7 +2295,6 @@ Gabarito: **E**
 > 0,64
 > R = ±0,8
 > R
-> 15. Correlação e Regressão Linear Simples
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -2301,7 +2307,6 @@ Gabarito: **E**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 15. Correlação e Regressão Linear Simples
 
 ## Mapa de headings
 

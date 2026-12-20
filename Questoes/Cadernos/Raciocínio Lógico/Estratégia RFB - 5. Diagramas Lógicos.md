@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 925259533
 caderno: "Estratégia RFB · 5. Diagramas Lógicos"
 materia: Raciocínio Lógico

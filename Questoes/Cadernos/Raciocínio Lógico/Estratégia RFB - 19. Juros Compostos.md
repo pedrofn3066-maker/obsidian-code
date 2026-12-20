@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 952430054
 caderno: "Estratégia RFB · 19. Juros Compostos"
 materia: Raciocínio Lógico
@@ -2770,5 +2770,5 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 38 | [[P1 - Raciocínio Lógico#- Juros Simples e Compostos;]] | #1481992085 | página |
 | 39 | [[P1 - Raciocínio Lógico#- Juros Simples e Compostos;]] | #1506578875 | página |
 | 40 | [[P1 - Raciocínio Lógico#- Juros Simples e Compostos;]] | #2379466780 | página |
-| 41 | [[P1 - Raciocínio Lógico#- Juros Simples e Compostos;]] | #4001386454 | PDF de um tema |
+| 41 | [[P1 - Raciocínio Lógico#- Juros Simples e Compostos;]] | #4001386454 | curadoria |
 | 42 | [[P1 - Raciocínio Lógico#- Juros Simples e Compostos;]] | #954177412 | órgão+ano+p. |

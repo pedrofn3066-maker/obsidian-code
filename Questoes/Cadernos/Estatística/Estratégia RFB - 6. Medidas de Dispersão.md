@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 927895523
 caderno: "Estratégia RFB · 6. Medidas de Dispersão"
 materia: Estatística

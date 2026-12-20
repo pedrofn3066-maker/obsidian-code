@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 962699226
 caderno: "Estratégia RFB · 21. Geometria Espacial"
 materia: Raciocínio Lógico

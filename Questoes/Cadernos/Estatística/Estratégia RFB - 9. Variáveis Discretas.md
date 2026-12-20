@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 993605106
 caderno: "Estratégia RFB · 9. Variáveis Discretas"
 materia: Estatística

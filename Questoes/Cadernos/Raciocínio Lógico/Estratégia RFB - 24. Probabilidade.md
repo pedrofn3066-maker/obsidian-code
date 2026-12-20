@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 959813542
 caderno: "Estratégia RFB · 24. Probabilidade"
 materia: Raciocínio Lógico

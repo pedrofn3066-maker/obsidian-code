@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 969319840
 caderno: "Estratégia RFB · 6. Lógica de Primeira Ordem"
 materia: Raciocínio Lógico

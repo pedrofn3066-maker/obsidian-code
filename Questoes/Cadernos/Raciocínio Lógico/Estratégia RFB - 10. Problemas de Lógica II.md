@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 989211896
 caderno: "Estratégia RFB · 10. Problemas de Lógica II"
 materia: Raciocínio Lógico

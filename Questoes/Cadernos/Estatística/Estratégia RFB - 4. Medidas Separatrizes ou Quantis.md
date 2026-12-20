@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 959222788
 caderno: "Estratégia RFB · 4. Medidas Separatrizes ou Quantis"
 materia: Estatística

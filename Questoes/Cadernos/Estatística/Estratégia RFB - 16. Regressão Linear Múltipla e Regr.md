@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 903787071
 caderno: "Estratégia RFB · 16. Regressão Linear Múltipla e Regr"
 materia: Estatística
@@ -78,7 +78,6 @@ Gabarito: **D**
 > 0,8
 > Questões Comentadas – FGV
 > Regressão Múltipla
-> 16. Regressão Linear Múltipla e Regressão Logística
 >
 > O teste F é usado para testar a significância conjunta de um conjunto de variáveis independentes no modelo de
 > regressão linear múltipla. Ele compara a variabilidade explicada pelo modelo (variabilidade ajustada) com a
@@ -139,7 +138,6 @@ Gabarito: **B**
 > GABARITO: LETRA B.
 > Ocorrendo o fenômeno de sobreajuste (overfitting), o modelo estimado será capaz de explicar “perfeitamente” a
 > variável de resposta. Isso ocorre, com frequência, em modelos muito complexos, isto é, quando muitas variáveis
-> 16. Regressão Linear Múltipla e Regressão Logística
 >
 > explicativas são consideradas. A tendência é que modelos sobreajustados errem bastante para a previsão de dados
 > futuros (não observados).
@@ -248,7 +246,6 @@ Gabarito: **D**
 > n −1
 > p −1
 > Variável Binária ou Variável Dummy
-> 16. Regressão Linear Múltipla e Regressão Logística
 >
 > ocorre nas questões apresentadas a seguir, objetivam estimar as diferenças de intercepto.
 > Podem também ser usadas interagindo com outras variáveis explicativas, nesse caso objetivam
@@ -288,7 +285,6 @@ Gabarito: **E**
 > chance
 > Questões Comentadas – FGV
 > Regressão Logística
-> 16. Regressão Linear Múltipla e Regressão Logística
 
 ### Q9 · #4001371968 · FGV Auditor do Estado - Economia (CGE SC) 2023 · sem resposta
 
@@ -434,7 +430,6 @@ Gabarito: **B**
 > ​ =
 > i
 > 0
-> 16. Regressão Linear Múltipla e Regressão Logística
 >
 > Logo, os homens ganham, em média,
 >  a mais do que as mulheres.
@@ -517,7 +512,6 @@ Gabarito: **A**
 > j
 > [
 > j ]
-> 16. Regressão Linear Múltipla e Regressão Logística
 >
 > em que 1,64 é o
 >  para q nível de confiança de 90% (nível de significância de 10%); e
@@ -531,7 +525,6 @@ Gabarito: **A**
 > j
 > β
 > ​j
-> 16. Regressão Linear Múltipla e Regressão Logística
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -544,7 +537,6 @@ Gabarito: **A**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 16. Regressão Linear Múltipla e Regressão Logística
 
 ## (sem heading) (2)
 
@@ -567,8 +559,6 @@ indica a média.
 Gabarito: **D**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 16. Regressão Linear Múltipla e Regressão Logística
->
 > GABARITO: LETRA D.
 > Em um modelo de regressão linear múltipla, onde há uma variável dependente
 >  e
@@ -666,7 +656,6 @@ H
 ​ :
 a
 λ = 1
-16. Regressão Linear Múltipla e Regressão Logística
 
 Em ambos os testes
  foi rejeitada.
@@ -745,7 +734,6 @@ Gabarito: **C**
 > α + β ∙X +
 > ∗
 > ε
-> 16. Regressão Linear Múltipla e Regressão Logística
 >
 > Por fim, tomando
 > , temos que:
@@ -805,7 +793,6 @@ Gabarito: **C**
 > ( i
 > j)
 > 
-> 16. Regressão Linear Múltipla e Regressão Logística
 >
 > Pelo método dos mínimos quadrados ordinários (MQO), podemos demonstrar que o estimador
 > de
@@ -827,6 +814,15 @@ Gabarito: **C**
 > :
 > :
 > - Coeficiente de Determinação
+> O coeficiente de determinação corrigido pelos graus de liberdade é dado por:
+> - Estatística F
+> ​β
+> ​
+> ​ =
+> β
+> X X
+> X y
+> (
 > […]
 
 ## Mapa de headings
