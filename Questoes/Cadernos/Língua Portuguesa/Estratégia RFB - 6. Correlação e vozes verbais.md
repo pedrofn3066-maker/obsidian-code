@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 984068216
 caderno: "Estratégia RFB · 6. Correlação e vozes verbais"
 materia: Língua Portuguesa
@@ -65,8 +65,6 @@ Assinale a opção que apresenta frases que mostram simultaneidade de ações.
 Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 6. Correlação e vozes verbais.
->
 > A letra A está incorreta.
 > Recapitulemos:
 > Simultaneidade: os eventos ocorrem ao mesmo tempo.
@@ -115,7 +113,7 @@ A forma verbal “houvera”, no texto 2, corresponde à forma simples do mais-q
 formas compostas equivalentes a essa forma simples são:
 
 - **A)** era havido / tinha havido;
-- **B)** tinha havido / havia havido; 6. Correlação e vozes verbais. ✅
+- **B)** tinha havido / havia havido; ✅
 - **C)** havia havido / seja havido;
 - **D)** seja havido / tinha sido havido;
 - **E)** tinha sido havido / era havido.
@@ -158,7 +156,6 @@ Gabarito: **E**
 > D) A correlação verbal rigorosa seria: Viajasse eu mais vezes, compraRIA mais roupas. Embora prevista essa correlação
 > verbal com pretérito imperfeito no lugar do futuro do pretérito, é considerada “coloquial”, informal, típica da fala:
 > Você me prometeu que não contava (contariA) isso para ninguém, hem. (Sacconi)
-> 6. Correlação e vozes verbais.
 >
 > Se eu fosse o prefeito, desapropriava (desapropriariA) toda essa região (Sacconi)
 > Gabarito letra E.
@@ -201,7 +198,6 @@ Gabarito: **A**
 > “No discurso direto — a oratio recta do latim —, o narrador reproduz (ou imagina reproduzir) textualmente as
 > palavras — i.e., a fala — das personagens ou interlocutores:
 > Carlota, que estava a meu lado, observou que, afinal, eu não tinha motivo
-> 6. Correlação e vozes verbais.
 >
 > para deixar de atender ao pedido de Mère Blandine (...)
 > — [Eu] Estou com preguiça este ano, disse-lhe.
@@ -264,7 +260,6 @@ Gabarito: **D**
 > de mudar o marco temporal para o passado (com o uso dos particípios).
 > Em outras palavras, passamos a ter o pretérito mais-que-perfeito composto: tivesse dado.
 > Gabarito letra D.
-> 6. Correlação e vozes verbais.
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -277,7 +272,6 @@ Gabarito: **D**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 6. Correlação e vozes verbais.
 
 ## Mapa de headings
 

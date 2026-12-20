@@ -12,7 +12,8 @@ de caderno em Questoes/Cadernos/<Matéria>/, no mesmo formato do PY/tec-caderno-
 O que faz:
   - lê só o layout padrão do Estratégia/TEC: "Questão / <id> / <ano> / FGV / <órgão> / <cargo>", enunciado,
     "A)"…"E)", "Gabarito: X)" e "Comentário do professor:". Outros layouts (Economia "(ano/FGV/órgão)",
-    Português "N. FGV / órgão / ano", Inglês por lista) ainda NÃO são lidos: o --pastas avisa.
+    Inglês por lista) ainda NÃO são lidos: o --pastas avisa. Português "N. FGV / órgão / ano" é lido desde 20/12/2026
+    (questoes_lista: id sintético 7xxxxxxxxx; item certo/errado fica de fora).
   - uma nota por PDF, `tipo: caderno-estrategia`, `idCaderno` sintético (9 dígitos começando por 9, estável:
     crc32 de "<pasta>/<pdf>"), `banca: "FGV"`. A mesma questão (#id) em dois PDFs da pasta entra só no primeiro.
   - heading de cada questão: pelos callouts "Cobrado em prova" das notas de MATERIAS/ que citam "PDF <n>" e
@@ -161,6 +162,70 @@ def questoes_do_md(md):
         if gc and gab in list("ABCDE") and gc.group(1) != gab:
             avisos.append("gabarito divergente")
         out.append(dict(id=qid, ano=ano, banca=banca, orgao=orgao, cargo=cargo, pag=bloco[0][0],
+                        enun=enun_t, alts=alts, gab=gab, com=com, avisos=avisos))
+    return out + questoes_lista(md, ls, out)
+
+
+RE_LISTA = re.compile(r"^\s*\d+\.\s*FGV\s*/\s*(.+?)\s*/\s*(\d{4})\s*$")
+
+
+def questoes_lista(md, ls, padrao):
+    """Layout "N. FGV / órgão[ / cargo] / ano" (Português, desde 20/12/2026): enunciado, "A)"…"E)", "Comentário:" e
+    "Gabarito Letra X". Sem #id no PDF: o id é sintético (10 dígitos começando por 7, crc32 do enunciado e das
+    alternativas), estável enquanto o texto não mudar. Questão que já veio no layout padrão (mesmo texto) não repete."""
+    freq = Counter(l.strip() for _, l in ls if len(l.strip()) > 15)
+    # cabeçalho/rodapé corrido (linha longa que se repete em muitas páginas); "Gabarito Letra B." também se repete
+    ruido = lambda s: (s.startswith(("#VamosPraticar", "Questões Comentadas"))
+                       or (freq[s] >= 5 and not re.match(r"^(Gabarito|Coment|Está|[A-E]\))", s)))
+    ini = [i for i, (_, l) in enumerate(ls) if RE_LISTA.match(l)]
+    if not ini:
+        return []
+    ja = {norm(q["enun"])[:160] for q in padrao}
+    out = []
+    for k, a in enumerate(ini):
+        b = ini[k + 1] if k + 1 < len(ini) else len(ls)
+        m = RE_LISTA.match(ls[a][1])
+        partes = [p.strip() for p in m.group(1).split("/")]
+        orgao, cargo, ano = partes[0], " / ".join(partes[1:]), m.group(2)
+        txt = [l for _, l in ls[a + 1:b] if not ruido(l.strip())]
+        j = next((i for i, l in enumerate(txt) if ALT.match(l.strip())), None)
+        ci = next((i for i, l in enumerate(txt) if re.match(r"^\s*Coment[aá]rios?( do professor)?:?\s*$", l)), None)
+        if j is None or (ci is not None and ci < j):
+            continue
+        enun = txt[:j]
+        alts, atual = [], None
+        for l in txt[j:ci if ci is not None else len(txt)]:
+            mm = ALT.match(l.strip())
+            if mm and (not alts or ord(mm.group(1)) == ord(alts[-1][0]) + 1) and (alts or mm.group(1) == "A"):
+                atual = [mm.group(1), mm.group(2).strip()]
+                alts.append(atual)
+            elif atual is not None:
+                atual[1] = (atual[1] + " " + l.strip()).strip()
+        depois = txt[ci + 1:] if ci is not None else []
+        gi = next((i for i, l in enumerate(depois) if re.match(r"^\s*Gabarito\b", l, re.I)), None)
+        gab = None
+        if gi is not None:
+            g = re.match(r"^\s*Gabarito:?\s*(?:Letra|Alternativa)?\s*([A-E])\b", depois[gi], re.I)
+            gab = g.group(1).upper() if g else ("anulada" if re.search(r"anulad", depois[gi], re.I) else None)
+        com = "\n".join(depois[:gi] if gi is not None else depois).strip()
+        if len(com) > MAX_COM:
+            com = com[:MAX_COM].rsplit("\n", 1)[0] + "\n[…]"
+        enun_t = re.sub(r"\n{3,}", "\n\n", "\n".join(enun)).strip()
+        if not enun_t or norm(enun_t)[:160] in ja:
+            continue
+        corpo = enun_t + " " + " ".join(t for _, t in alts)
+        qid = str(7000000000 + zlib.crc32(norm(corpo).encode()) % 1000000000)
+        avisos = []
+        if RE_FIG.search(enun_t):
+            avisos.append("figura")
+        if "​" in corpo or re.search(r"(^|\n)\s*[=×÷√∑]\s*(\n|$)", enun_t) or any(not t for _, t in alts):
+            avisos.append("fórmula")
+        tams = sorted(len(t) for _, t in alts)
+        med = tams[len(tams) // 2] if tams else 0
+        if any(re.search(r"Gabarito|GABARITO|Comentário|Questões Comentadas", t) for _, t in alts) or \
+                (tams and tams[-1] > max(150, 4 * med)) or re.search(r"Gabarito|GABARITO|Comentários?:", enun_t):
+            avisos.append("texto misturado")
+        out.append(dict(id=qid, ano=ano, banca="FGV", orgao=orgao, cargo=cargo, pag=ls[a][0],
                         enun=enun_t, alts=alts, gab=gab, com=com, avisos=avisos))
     return out
 
@@ -451,7 +516,7 @@ def nota_caderno(pasta, md, qs, mapa, idc, rel, principal=None):
 def pastas_resumo():
     for p in sorted(x for x in INBOX.iterdir() if (x / "md").is_dir()):
         n = len({q["id"] for md in (p / "md").glob("*.md") for q in questoes_do_md(md)})
-        outro = sum(len(re.findall(r"\(\d{4}/FGV/|^\d+\. FGV / |Questões Comentadas.{0,5}FGV",
+        outro = sum(len(re.findall(r"\(\d{4}/FGV/|Questões Comentadas.{0,5}FGV",
                                    nfc(md.read_text(errors="ignore")), re.M)) for md in (p / "md").glob("*.md"))
         print(f"{p.name:40s} FGV layout padrão: {n:5d}" + (f"   · outro layout: ~{outro} (não lido)" if outro else ""))
 

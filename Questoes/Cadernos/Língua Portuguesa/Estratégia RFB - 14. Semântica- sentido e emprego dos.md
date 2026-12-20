@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 982094345
 caderno: "Estratégia RFB · 14. Semântica- sentido e emprego dos"
 materia: Língua Portuguesa

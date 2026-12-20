@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 966375513
 caderno: "Estratégia RFB · 2. Classes gramaticais- substantivo,"
 materia: Língua Portuguesa
-questoes: 84
+questoes: 95
 banca: "FGV"
-bancas: {"FGV": 84}
+bancas: {"FGV": 95}
 ano_min: 2016
-ano_max: 2025
-fiscal_pct: 8
+ano_max: 2026
+fiscal_pct: 7
 fonte: "inbox/RFB/Portugues-Luccas/md/2. Classes gramaticais- substantivo,.md"
 pontos: "[[Questoes/Cadernos/Língua Portuguesa/Estratégia RFB - 2. Classes gramaticais- substantivo,]]"
 ---
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Língua Portuguesa/Estratégia RFB - 2. Classes gra
 
 Questões FGV do PDF do curso (`inbox/RFB/Portugues-Luccas/md/2. Classes gramaticais- substantivo,.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 84. No mapa de headings: 83.
+Questões: 95. No mapa de headings: 91.
 
-## Substantivo: classificação, flexão, grau e nominalização (21)
+## Substantivo: classificação, flexão, grau e nominalização (22)
 
 ### Q1 · #4002057288 · FGV Agente de Serviços Gerais (Pref Canaã dos Carajás/PA) 2025 · sem resposta
 
@@ -632,6 +632,56 @@ Gabarito: **C**
 > Derivado: É formado a partir de outra palavra (Ex: bondoso)
 > Explicativo: Indica característica inerente e geral do ser (Ex: homem mortal)
 > […]
+
+### Q86 · #7540982066 · FGV TJ-RS 2026 · sem resposta
+
+*TJ-RS* · p. 132
+
+A correção faz parte da boa escrita.
+Assinale a frase que exemplifica o correto emprego gramatical da língua.
+
+- **A)** A esposa do ministro já havia enfrentado duas ou três situações de gravidez de risco. ✅
+- **B)** As saias cremes do uniforme oficial não agradavam à maioria das adolescentes da escola.
+- **C)** Os nortes-americanos são vistos como militares bem treinados e de grande dedicação.
+- **D)** As fachadas dos prédios eram verde-abacates, pintadas há pouco tempo.
+- **E)** Os abaixos-assinados pretendiam convencer as autoridades a darem mais atenção ao bairro.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está correta:
+> A) A esposa do ministro já havia enfrentado duas ou três situações de gravidez de risco.
+> “gravidez de risco” não se trata de substantivo composto; logo, não leva hífen. Temos apenas
+> substantivo “gravidez” modificado por locução adjetiva “de risco=arriscada”.
+> Vamos corrigir as demais:
+> B) As saias cremes saias-creme do uniforme oficial não agradavam à maioria das adolescentes
+> da escola.
+> Quando um substantivo é usado no “papel de um adjetivo”, a regra é que fique invariável. É o
+> caso de “festas surpresa”; “ataque relâmpago”; “enxaqueca monstro”. Não são palavras
+> compostas!
+> C) Os nortes-americanos norte-americanos são vistos como militares bem treinados e de
+> grande dedicação.
+> No caso de substantivos compostos que indicam origem, só o 2º elemento irá variar: norte-
+> americanos, nova-iorquinos, afro-brasileiros...
+> Se forem adjetivos compostos, a regra também é que apenas o segundo membro da
+> composição vá ao plural: Cidadãos norte-americanos...
+> D) As fachadas dos prédios eram verde-abacates verdes-abacate/verdes-abacates, pintadas
+> há pouco tempo.
+> O ponto principal que a banca explora aqui é a regra típica de plural de adjetivos compostos
+> indicativos de cores. Quando um adjetivo composto vai ao plural, a regra é que apenas a
+>
+> segunda parte receba a flexão de número:
+> Uma camisa verde-clara > Duas camisas verde-claraS.
+> Um olho azul-escuro > Dois olhos azul-escuroS.
+> Porém, se há um substantivo na composição, o adjetivo composto fica invariável
+> Um terno azul-petróleo > Dois ternos azul-petróleo.
+> Uma blusa cinza-claro > Duas blusas cinza-claro.
+> É o mesmo caso de “amarelo-ouro”, “vermelho-sangue”, “marrom-café”, “verde-musgo” e
+> “verde-abacate”
+> E) Os abaixos-assinados abaixo-assinados pretendiam convencer as autoridades a darem mais
+> atenção ao bairro.
+> “abaixo-assinado” é formado pelo advérbio “abaixo” (invariável) e pelo adjetivo “assinado”
+> (variável); só o elemento variável se flexiona: abaixo-assinados.
 
 ## Adjetivo: estado, qualidade, característica e relação (32)
 
@@ -1661,7 +1711,7 @@ Gabarito: **C**
 >
 > […]
 
-## (sem heading) (1)
+## (sem heading) (4)
 
 ### Q48 · #62122684 · FGV Analista Legislativo - Especialidade: Comunicação Social - Jornalismo (ALE-RO) 2018 · sem resposta ⚠️ figura
 
@@ -1708,6 +1758,105 @@ Gabarito: **D**
 >
 > O texto não se refere a "traço psicológico" ou "estado". Além disso, "qualidade" tem relação com juízo de valor,
 > opinião e "relação" traz o sentido de origem. Portanto, gabarito letra D.
+
+### Q89 · #7942695110 · FGV TJ-RJ 2026 · sem resposta
+
+*TJ-RJ* · p. 135
+
+Todas as frases abaixo trazem preposições em sua construção. A única frase em que a
+preposição sublinhada foi usada corretamente é:
+
+- **A)** Todos os políticos nos encontramos contra o raio de ação de campanhas populares.
+- **B)** Os assaltantes não só levaram todas as joias da vitrine como atiraram sobre o gerente da loja.
+- **C)** As partidas que mais atraíam o público torcedor eram aquelas em que se enfrentavam Vasco e Flamengo. ✅
+- **D)** No início a ideia principal era de incrementar a participação de todos nas decisões escolares.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está correta:
+> C) As partidas que mais atraíam o público torcedor eram aquelas em que se enfrentavam Vasco
+> e Flamengo.
+> “enfrentar-se” pede a preposição “em”: Vasco e Flamengo se enfrentavam EM algo... naquelas
+> partidas.
+> Vamos corrigir as demais:
+> A) Todos os políticos nos encontramos contra com o raio de ação de campanhas populares.
+> “encontrar-se” exige a preposição “com”: encontrar-se COM alguém.
+> B) Os assaltantes não só levaram todas as joias da vitrine como atiraram sobre o no gerente da
+> loja.
+> “atirar” pede a preposição “em”: atirar em alguém.
+> D) No início a ideia principal era de incrementar a participação de todos nas decisões escolares.
+> “era” é verbo de ligação, e “incrementar a participação de todos nas decisões escolares” é
+> oração substantiva predicativa. Não há necessidade da preposição.
+
+### Q91 · #7904703223 · FGV IBGE 2026 · sem resposta
+
+*IBGE* · p. 137
+
+Assinale a opção em que o elemento sublinhado não atua como adjetivo.
+
+- **A)** Compreendia bem que o sentimento e a imaginação nas mulheres só servem para a dor. ✅
+- **B)** Mário recomeçou a passear, com as mãos nos bolsos, a cabeça baixa.
+- **C)** (...) para as outras há pedras, duras como aquelas palavras do seu filho adorado.
+- **D)** (...) ela só se desviara para um homem, depois de lutas redentoras (...).
+- **E)** Tudo lhe parecia preferível àquela humilhação.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está correta:
+> A) Compreendia bem que o sentimento e a imaginação nas mulheres só servem para a dor.
+> Na letra A, “bem” é advérbio e modifica o verbo “compreendia”.
+> Nas demais, os termos sublinhados funcionam como adjetivos e caracterizam um substantivo, a
+> palavra em negrito:
+> B) Mário recomeçou a passear, com as mãos nos bolsos, a cabeça baixa.
+> C) (...) para as outras há pedras, duras como aquelas palavras do seu filho adorado.
+> D) (...) ela só se desviara para um homem, depois de lutas redentoras (...).
+> E) Tudo lhe parecia preferível àquela humilhação.
+
+### Q92 · #7369529694 · FGV AL-GO 2026 · sem resposta
+
+*AL-GO* · p. 138
+
+No segmento do texto:
+“Contratou Nestor de Holanda para escrever o texto e deixou claro: - O primeiro ato termina
+com Alexandre VI coroando Lucrécia rainha da Itália”.
+O termo “claro” é morfologicamente um adjetivo, mas funcionando como advérbio.
+O mesmo ocorre com o termo sublinhado na seguinte frase, retirada do romance O Cortiço, de
+Aluísio Azevedo:
+
+- **A)** O vendeiro, de fraque e chapéu alto, foi direito ao grupo, então muito mais reforçado de gente, e intimou a todos que se recolhessem.
+- **B)** No entanto, em redor do seu desassossego e do seu mal-estar, tudo ali prosperava forte em grosso, aos contos de réis, com a mesma febre com que dantes, em torno da sua atividade de escrava trabalhadeira, os vinténs choviam dentro da gaveta da venda. ✅
+- **C)** — E acrescentou, falando à Piedade, em tom mais baixo e pousando-lhe a mão no ombro carnudo: — Ele daqui a nada deve estar ensopado de suor; mude-lhe toda a roupa e dê-lhe dois dedos de parati, logo que peça água.
+- **D)** Em seguida via-se uma miserável estrebaria, cheia de capim seco e excremento de bestas, com lugar para meia dúzia de animais.
+- **E)** E correu para o lugar, onde estava, aquecendo-se ao belo sol de abril, um octogenário, seco, que parecia mumificado pela idade, a fumar num resto de cachimbo, cujo pipo desaparecia na sua boca já sem lábios.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Vamos analisar essa questão com a lente da FGV. Depois, vou indicar uma falha de elaboração.
+> Em “deixou claro”, “claro” equivale ao advérbio de modo “claramente” e modifica o verbo
+> “deixar”: falou/estabeleceu claramente.
+> Isso também acontece na letra B:
+> B) “... tudo ali prosperava forte em grosso”
+> “em grosso” é uma locução adverbial e intensifica o sentido do verbo “prosperava”. Trata-se de
+> expressão pouco usual, com sentido de “abundância/intensidade”: prosperava muito.
+> Nas demais, temos apenas adjetivos caracterizando os substantivos em negrito:
+> A) “chapéu alto”
+> C) “tom mais baixo”
+>
+> D) “capim seco”
+> E) “um octogenário, seco”
+> OBS: Seria perfeitamente responder à questão por essa lógica, até por exclusão de alternativas,
+> já que todas trazem claros adjetivos e o enunciado pedia expressão adverbial.
+> Contudo, rigorosamente, “claro” aqui não é advérbio. A classificação precisa seria “adjetivo”, na
+> função de predicativo:
+> “Contratou Nestor de Holanda para escrever o texto e deixou claro: - O primeiro ato termina
+> com Alexandre VI coroando Lucrécia rainha da Itália”.
+> Deixou [ALGO] claro.
+> Deixou claro [(que) O primeiro ato termina com Alexandre VI coroando Lucrécia rainha da
+> Itália].
+> Deixou [ISSO] claro.
 
 ## Posição do adjetivo e troca de classe no grupo nominal (11)
 
@@ -2084,7 +2233,7 @@ Gabarito: **D**
 > Estudo sempre. (“advérbio” de tempo)
 > […]
 
-## Advérbio, locução adverbial e palavras especiais (15)
+## Advérbio, locução adverbial e palavras especiais (18)
 
 ### Q66 · #4001924809 · FGV Auditor de Controle Externo - Tecnologia da Informação - Infraestrutura e Segurança (TCE PI) 2025 · sem resposta
 
@@ -2609,7 +2758,114 @@ Gabarito: **B**
 > O verbo “rodar” virou substantivo e está acompanhado do artigo definido “o”.
 > […]
 
-## Artigo, substantivação e "todo × todo o" (4)
+### Q88 · #7754132909 · FGV AMAZUL 2026 · sem resposta
+
+*AMAZUL* · p. 133
+
+Por não estarem distraídos
+(Clarice Lispector)
+Havia a levíssima embriaguez de andarem juntos, a alegria como quando se sente a garganta
+um pouco seca e se vê que por admiração se estava de boca entreaberta: eles respiravam de
+antemão o ar que estava à frente, e ter esta sede era a própria água deles. Andavam por ruas e
+ruas falando e rindo, falavam e riam para dar matéria e peso à levíssima embriaguez que era a
+alegria da sede deles. Por causa de carros e pessoas, às vezes eles se tocavam, e ao toque – a
+sede é a graça, mas as águas são uma beleza de escuras – e ao toque brilhava o brilho da água
+deles, a boca ficando um pouco mais seca de admiração. Como eles admiravam estarem juntos!
+Até que tudo se transformou em não. Tudo se transformou em não quando eles quiseram essa
+mesma alegria deles. Então a grande dança dos erros. O cerimonial das palavras desacertadas.
+Ele procurava e não via, ela não via que ele não vira, ela que estava ali, no entanto. No entanto,
+ele que estava ali. Tudo errou, e havia a grande poeira das ruas, e quanto mais erravam, mais
+com aspereza queriam, sem um sorriso. Tudo só porque tinham prestado atenção, só porque
+não estavam bastante distraídos. Só porque, de súbitos, exigentes e duros, quiseram ter o que já
+tinham. Tudo porque quiseram dar um nome; porque quiseram ser, eles que eram. Foram então
+aprender que, não se estando distraído, o telefone não toca, e é preciso sair de casa para que a
+carta chegue, e quando o telefone finalmente toca, o deserto da espera já cortou os fios. Tudo,
+tudo por não estarem mais distraídos.
+Em “a boca ficando um pouco mais seca de admiração”, a locução destacada tem valor de
+
+- **A)** origem.
+- **B)** modo.
+- **C)** meio.
+- **D)** assunto.
+- **E)** causa. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está correta:
+> E) causa.
+> A preposição “de” introduz a causa/motivo de a boca estar ficando seca: a boca ficando um
+> pouco mais seca de (= por causa da) admiração.
+> Vamos ver exemplos da preposição “de” com os demais sentidos:
+> A) origem: Comi um prato típico de Minas Gerais.
+> B) modo: Você fez isso de propósito.
+> C) meio: Viajei de carro para a fazenda.
+> D) assunto: Todos falavam do jogo de ontem.
+
+### Q90 · #7508887284 · FGV IBGE 2026 · sem resposta
+
+*IBGE* · p. 136
+
+Assinale a opção que apresenta a análise correta sobre o elemento destacado em “De 2010 para
+cá, houve uma redução na diferença...”.
+
+- **A)** É um advérbio que indica lugar de onde se fala.
+- **B)** É uma preposição que aponta para uma distância espacial.
+- **C)** Antecipa algo que ainda será enunciado no texto.
+- **D)** Faz referência ao ano em que o texto foi publicado. ✅
+- **E)** Cria uma ambiguidade por apontar para noção espacial ou temporal.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está correta:
+> D) Faz referência ao ano em que o texto foi publicado.
+> Na frase, o advérbio “cá” se refere ao tempo agora, ou seja, ao ano presente.
+> De 2010 até hoje.
+> Vejamos o erro das demais:
+> A) É um advérbio que indica lugar de onde se fala.
+> Incorreta. “cá” é um advérbio que geralmente indica lugar, mas, na frase, se refere ao intervalo
+> de tempo entre 2010 e o ano presente.
+> B) É uma preposição que aponta para uma distância espacial.
+> Incorreta. “cá” é advérbio.
+> C) Antecipa algo que ainda será enunciado no texto.
+> Incorreta. “cá” não funciona como um elemento catafórico (=antecipa algo); antes, refere-se ao
+> ano em que o texto foi publicado.
+> E) Cria uma ambiguidade por apontar para noção espacial ou temporal.
+> Incorreta. Não há ambiguidade; “cá” indica uma noção temporal, referindo-se ao tempo
+> presente.
+
+### Q94 · #7723674217 · FGV AMAZUL 2026 · sem resposta
+
+*AMAZUL* · p. 140
+
+Assinale a opção em que o valor do elemento destacado está incorretamente explicado.
+
+- **A)** Tomo café com gosto - modo.
+- **B)** E nem posso pedir que me telefonem no meio da noite – tempo.
+- **C)** E o telefone à mão – lugar.
+- **D)** E o telefone mudo, sem aquele toque súbito que sobressalta – explicação. ✅
+- **E)** Tomar uma pílula para dormir – fim.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está incorreta:
+> D) E o telefone mudo, sem aquele toque súbito que sobressalta – explicação.
+> “que sobressalta” é uma oração adjetiva restritiva que caracteriza a expressão “toque súbito”. Se
+> a oração viesse antecedida por vírgula, seria o caso de uma oração adjetiva explicativa e estaria
+> correta a relação.
+> Nas demais, o valor semântico está adequado:
+> A) Tomo café com gosto - modo.
+> É a forma de tomar café; prazerosamente.
+> B) E nem posso pedir que me telefonem no meio da noite – tempo.
+> “no meio da noite” é adjunto adverbial de tempo.
+> C) E o telefone à mão – lugar.
+> “à mão” é onde está o telefone; seria o mesmo que dizer: o telefone nas mãos.
+> E) Tomar uma pílula para dormir – fim.
+> Trata-se da finalidade da pílula: para dormir, com o objetivo de dormir.
+
+## Artigo, substantivação e "todo × todo o" (5)
 
 ### Q78 · #4002130667 · FGV Analista - Área Administrativa (MP RJ) 2025 · sem resposta
 
@@ -2772,6 +3028,136 @@ Gabarito: **E**
 > Flexionam-se em gênero os numerais cardinais UM, DOIS e as CENTENAS a partir de duzentos
 > […]
 
+### Q85 · #7032301034 · FGV TJ-RJ 2026 · sem resposta
+
+*TJ-RJ* · p. 130
+
+A substantivação é um processo sintático de transformar outras classes de palavras em
+substantivos.
+A frase em que isso NÃO ocorre é:
+
+- **A)** “O silêncio não era completo; ouvia-se o rodar de carros que passavam fora.” (A Mão e a Luva)
+- **B)** “O proceder de Luís Alves, sóbrio, direto, sem desfalecimentos, fazia perceber à moça que ele nascera para vencer.” (A Mão e a Luva)
+- **C)** “Estácio gostava de lhe ver o airoso do busto e a firme serenidade com que ela conduzia o animal.” (Helena)
+- **D)** “Apertei-lhes a mão e saí, a rir comigo da superstição das duas mulheres, um rir filosófico, desinteressado, superior.” (Memórias Póstumas de Brás Cubas)
+- **E)** “Raimundo parecia feito expressamente para servir Luís Garcia.” (Iaiá Garcia) ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A substantivação é um processo sintático de transformar outras classes de palavras em
+> substantivos.
+> Na FGV, normalmente é o processo de transformar um verbo ou um adjetivo em substantivo,
+> quase sempre com o acréscimo de um determinante:
+> Ex: O viver em sociedade é um desafio.
+> Ex: Com o passar dos anos, a vida piora.
+> Ex: Notei um andar cambaleante.
+> Ex: O adiantado da hora é preocupante.
+> Ex: Isso é o esperado.
+> Está correta:
+> E) “Raimundo parecia feito expressamente para servir Luís Garcia.” (Iaiá Garcia)
+> “servir” é verbo no infinitivo e não vem acompanhado de determinante; “para servir” é uma
+> oração adverbial final reduzida de infinitivo. Não houve mudança de classe gramatical; logo, não
+> houve substantivação.
+> A forma mais direta de identificar a substantivação é a presença de um determinante (artigo,
+> pronome...) antes da palavra. Isso ocorre nas demais:
+> A) “O silêncio não era completo; ouvia-se o rodar de carros que passavam fora.” (A Mão e a
+> Luva)
+> O verbo “rodar” virou substantivo e está acompanhado do artigo definido “o”.
+> B) “O proceder de Luís Alves, sóbrio, direto, sem desfalecimentos, fazia perceber à moça que
+> ele nascera para vencer.” (A Mão e a Luva)
+> O verbo “proceder” virou substantivo e está acompanhado do artigo definido “o”.
+> C) “Estácio gostava de lhe ver o airoso do busto e a firme serenidade com que ela conduzia o
+> animal.” (Helena)
+> O adjetivo “airoso” (=elegante, esbelto) virou substantivo e está acompanhado do artigo definido.
+>
+> D) “Apertei-lhes a mão e saí, a rir comigo da superstição das duas mulheres, um rir filosófico,
+> desinteressado, superior.” (Memórias Póstumas de Brás Cubas)
+> O verbo “rir” virou substantivo e está acompanhado do artigo indefinido “um”.
+
+## Formação de palavras: derivação, composição, radicais e afixos (1)
+
+### Q87 · #7929938587 · FGV IBGE 2026 · sem resposta
+
+*IBGE* · p. 133
+
+Sobre o trecho “Em 2010, o cenário era inverso, com 29,7% das mulheres como cônjuges e
+apenas 22,9% como responsáveis pelos lares.”, assinale a opção em que o prefixo da palavra em
+destaque apresenta valor diferente.
+
+- **A)** invisível.
+- **B)** Inativo.
+- **C)** Infiltrado. ✅
+- **D)** Inseguro.
+- **E)** Inodoro.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> O prefixo “in-” tem sentido de negação ou de algo contrário/oposto. Isso acontece nas
+> seguintes palavras:
+> “inverso” (= contrário); “invisível” (= não visível); “inativo” (= não ativo); “inseguro” (= não seguro);
+> “inodoro” (= não tem odor).
+> Já, na letra C, a palavra “infiltrado” significa alguém que entrou/penetrou em algo. O prefixo
+> “in” não tem sentido de negação, tem sentido de “movimento para dentro”, como em “inspirar”,
+> “internalizar”, “interior”, “importar”.
+
+## Coesão referencial, sequencial e coerência (interna × externa) (2)
+
+### Q93 · #7302794389 · FGV PC-PI 2026 · sem resposta
+
+*PC-PI* · p. 139
+
+“Na área da justiça criminal, o número de prisões por mandado judicial aumentou 19,04%. Já as
+mortes a esclarecer sem indícios de crime tiveram uma queda expressiva de 75%, em contraste
+com o aumento de 10,46% registrado no cenário nacional.”
+Em relação à frase anterior, o período “Já as mortes a esclarecer sem indícios de crime tiveram
+uma queda expressiva de 75%”, expressa
+
+- **A)** equivalência.
+- **B)** contraste. ✅
+- **C)** simultaneidade.
+- **D)** ampliação.
+- **E)** alternância.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> No período anterior, o texto fala do aumento do número de prisões; no período subsequente,
+> fala da queda do número de mortes a esclarecer. Assim, observa-se um contraste entre os
+> dados, sinalizado pelo “já”, advérbio que aqui tem sentido de “por outro lado”. Está correta a B.
+> Vejamos expressões típicas do sentido das demais alternativas:
+> A) equivalência (isto é, ou seja, em outras palavras...).
+> C) simultaneidade (enquanto, à medida que...).
+> D) ampliação (além disso, ademais, também...).
+>
+> E) alternância (ou...ou, ora... ora).
+
+### Q95 · #7969277591 · FGV Prefeitura de São José dos Campos - SP 2026 · sem resposta
+
+*Prefeitura de São José dos Campos - SP* · p. 140
+
+Na estruturação de um texto podem ocorrer casos em que um substantivo ou expressão seja
+referida por um advérbio (pronome adverbial) ou locução adverbial.
+Assinale a frase em que isso não ocorre em relação ao termo sublinhado.
+
+- **A)** Todo homem deveria ser incendiário até os 25 anos de idade e bombeiro daí em diante.
+- **B)** Eu fui para lugares onde a mão do homem aí não chegou.
+- **C)** O mar é só este conselho: sempre avançar, nunca chegar. ✅
+- **D)** Por que subir ao cume da montanha? Porque ele está lá.
+- **E)** Outrora os analfabetos eram os que não iam à escola; hoje são os que lá estão.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> C) O mar é só este conselho: sempre avançar, nunca chegar.
+> Não há retomada do termo “conselho”.
+> Nas demais, os termos sublinhados são retomados pelos advérbios destacados:
+> A) Todo homem deveria ser incendiário até os 25 anos de idade e bombeiro daí em diante.
+> B) Eu fui para lugares onde a mão do homem aí não chegou.
+> D) Por que subir ao cume da montanha? Porque ele está lá.
+> E) Outrora os analfabetos eram os que não iam à escola; hoje são os que lá estão.
+
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
@@ -2861,3 +3247,11 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 82 | [[P1 - Língua Portuguesa#Advérbio, locução adverbial e palavras especiais]] | #4001505548 | ID |
 | 83 | [[P1 - Língua Portuguesa#Advérbio, locução adverbial e palavras especiais]] | #4001523569 | ID |
 | 84 | [[P1 - Língua Portuguesa#Advérbio, locução adverbial e palavras especiais]] | #4001509845 | ID |
+| 85 | [[P1 - Língua Portuguesa#Artigo, substantivação e "todo × todo o"]] | #7032301034 | curadoria |
+| 86 | [[P1 - Língua Portuguesa#Substantivo: classificação, flexão, grau e nominalização]] | #7540982066 | curadoria |
+| 87 | [[P1 - Língua Portuguesa#Formação de palavras: derivação, composição, radicais e afixos]] | #7929938587 | curadoria |
+| 88 | [[P1 - Língua Portuguesa#Advérbio, locução adverbial e palavras especiais]] | #7754132909 | curadoria |
+| 90 | [[P1 - Língua Portuguesa#Advérbio, locução adverbial e palavras especiais]] | #7508887284 | curadoria |
+| 93 | [[P1 - Língua Portuguesa#Coesão referencial, sequencial e coerência (interna × externa)]] | #7302794389 | curadoria |
+| 94 | [[P1 - Língua Portuguesa#Advérbio, locução adverbial e palavras especiais]] | #7723674217 | curadoria |
+| 95 | [[P1 - Língua Portuguesa#Coesão referencial, sequencial e coerência (interna × externa)]] | #7969277591 | curadoria |

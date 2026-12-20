@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 965954605
 caderno: "Estratégia RFB · 4. Classes gramaticais- pronomes. (r"
 materia: Língua Portuguesa
-questoes: 27
+questoes: 42
 banca: "FGV"
-bancas: {"FGV": 27}
+bancas: {"FGV": 42}
 ano_min: 2017
-ano_max: 2025
-fiscal_pct: 11
+ano_max: 2026
+fiscal_pct: 7
 fonte: "inbox/RFB/Portugues-Luccas/md/4. Classes gramaticais- pronomes. (r.md"
 pontos: "[[Questoes/Cadernos/Língua Portuguesa/Estratégia RFB - 4. Classes gramaticais- pronomes. (r]]"
 ---
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Língua Portuguesa/Estratégia RFB - 4. Classes gra
 
 Questões FGV do PDF do curso (`inbox/RFB/Portugues-Luccas/md/4. Classes gramaticais- pronomes. (r.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 27. No mapa de headings: 27.
+Questões: 42. No mapa de headings: 42.
 
-## Pronomes: classificação, emprego e armadilhas FGV (26)
+## Pronomes: classificação, emprego e armadilhas FGV (39)
 
 ### Q1 · #4001926772 · FGV Auditor do Estado (CAGE RS) 2025 · sem resposta
 
@@ -937,7 +937,503 @@ Gabarito: **E**
 > pronome pessoal “o”.
 > […]
 
-## Coesão referencial, sequencial e coerência (interna × externa) (1)
+### Q28 · #7047640093 · FGV AL-RO 2026 · sem resposta
+
+*AL-RO* · p. 57
+
+“Caiu o arraial a 5. No dia 6 acabaram de o destruir desmanchando-lhe as casas, 5.200,
+cuidadosamente contadas.”
+Nesse último parágrafo do texto, o termo “arraial” foi substituído, na continuidade do texto, pelo
+pronome pessoal “o”.
+Assinale a frase abaixo em que o termo sublinhado não é repetido na sequência da frase por um
+pronome pessoal.
+
+- **A)** “A natureza nunca traiu o coração que a amou.” (William Wordsworth)
+- **B)** “Ponha o pé com cuidado sobre a crosta terrestre – ela é fina.” (Edna St. Vicente Milley)
+- **C)** “A vida que a gente vive não deixa a gente viver.” (Álvaro Pacheco) ✅
+- **D)** “Qual pode ser a vida que começa pelos gritos da mãe, que a dá, e o choro do filho que a recebe?” (Baltasar Gracián)
+- **E)** “Não penso na idade, ela cuida de si.” (Tatiana Belinky)
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na letra C, a retomada acontece por pronome relativo “que”.
+>
+> C) “A vida que a gente vive não deixa a gente viver.” (Álvaro Pacheco)
+> Nas demais, o termo sublinhado é repetido pelo pronome pessoal destacado:
+> A) “A natureza nunca traiu o coração que a amou.” (William Wordsworth)
+> B) “Ponha o pé com cuidado sobre a crosta terrestre – ela é fina.” (Edna St. Vicente Milley)
+> Retomada pelo pronome pessoal do caso reto “ela”.
+> D) “Qual pode ser a vida que começa pelos gritos da mãe, que a dá, e o choro do filho que a
+> recebe?” (Baltasar Gracián)
+> E) “Não penso na idade, ela cuida de si.” (Tatiana Belinky)
+> Retomada pelo pronome pessoal do caso reto “ela”.
+
+### Q29 · #7456452549 · FGV AL-RO 2026 · sem resposta
+
+*AL-RO* · p. 59
+
+Entre as frases abaixo, assinale aquela que mostra uma construção correta e adequada no uso
+do pronome relativo.
+
+- **A)** O operário o qual ficou ferido no desabamento está fora de perigo, segundo os médicos.
+- **B)** Os romancistas de quem falaram muito bem no Congresso enviaram agradecimentos. ✅
+- **C)** O cantor afirmou que o momento que conheceu sua atual esposa, foi mágico.
+- **D)** Há canções que sua fama continua viva.
+- **E)** Roberto Bach, muitos quadros do qual são expostos em museus mineiros, viajou definitivamente para a Europa.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A regra básica exige que a preposição seja colocada imediatamente antes do pronome relativo
+> se o termo regente (verbo ou nome) a exigir; caso contrário, não deve haver preposição. Assim,
+> está correta:
+> B) Os romancistas de quem falaram muito bem no Congresso enviaram agradecimentos.
+> Na frase, “falar” é verbo intransitivo, mas pede a preposição “de” para se ligar ao seu adjunto
+> adverbial de assunto: (eles) falaram dos romancistas muito bem no Congresso. A preposição
+> vem antes do pronome relativo “quem”.
+> Vamos corrigir as demais:
+> A) O operário o qual que ficou ferido no desabamento está fora de perigo, segundo os médicos.
+> Como o enunciado pede uma construção não apenas correta, mas também adequada, o uso de
+> “o qual”, embora seja correto gramaticalmente, não é adequado na frase. Como não há
+> ambiguidade nem exigência de preposição, basta apenas o pronome relativo “que”: O operário
+> que ficou ferido...
+>
+> Vamos fazer um aprofundamento voltado para a FGV:
+> Aqui, a banca explorou ponto muito específico: quando devemos usar “o qual” e variações no
+> lugar de “que”.
+> Na frase ("O operário o qual ficou ferido..."), a oração subordinada adjetiva é restritiva (ou seja,
+> não está isolada por vírgulas) e o pronome relativo liga-se ao seu antecedente ("operário") sem
+> nenhuma preposição.
+> A inadequação ocorre porque a forma "o qual" (e suas flexões "a qual", "os quais", "as quais"),
+> quando empregada sem preposição, só deve ser utilizada em orações com pausa, isto é, nas
+> orações adjetivas explicativas (aquelas que vêm obrigatoriamente entre vírgulas).
+> Celso Pedro Luft condena expressamente construções contínuas desse tipo, citando como
+> incorreto um exemplo estruturalmente idêntico ao da questão: "Os rapazes os quais jogaram
+> ontem estão cansados".
+> Para que o uso de "o qual" sem preposição estivesse correto, a oração deveria ser explicativa,
+> exigindo o uso de vírgulas:
+> "Os rapazes, os quais ontem jogaram, estão cansados".
+> Quando o uso de "o qual" é adequado e recomendado na norma culta?
+> As gramáticas indicam que a substituição do pronome básico "que" por "o qual" possui
+> aplicações bem delimitadas:
+> Para evitar ambiguidade: Quando o pronome relativo vem distanciado do seu antecedente,
+> ensejando falsos sentidos
+> Ex: "Conheci o pai da garota o qual se acidentou". O uso do masculino "o qual" resgata o
+> antecedente distante e deixa claro que quem se acidentou foi o pai, eliminando a dupla
+> interpretação que ocorreria com o pronome "que".
+> […]
+
+### Q30 · #7424745198 · FGV TJ-RJ 2026 · sem resposta
+
+*TJ-RJ* · p. 61
+
+Em todas as alternativas abaixo, os termos sublinhados foram substituídos, na continuidade da
+frase, por pronomes demonstrativos.
+A única frase em que o pronome substituto NÃO é um pronome demonstrativo, como os
+demais, é:
+
+- **A)** “Não devemos nunca nos acostumar com a vida; isto seria a morte.” (Paulo Bomfim);
+- **B)** “Poucas vezes quem ganha o que não merece agradece o que ganha.” (Quevedo);
+- **C)** “Deve-se evitar chamar alguém por um apelido, ainda que ele esteja acostumado a isso.” (W. Hazlitt);
+- **D)** “E desde então todo o povo alemão foi dividido pelo seu governo em duas classes: a dos espiões e a dos espionados.” (Ludwig Börne);
+- **E)** “Adular os tolos é um meio ordinário de os desfrutar; os velhacos o empregam eficazmente.” (Marquês de Maricá). ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> E) “Adular os tolos é um meio ordinário de os desfrutar; os velhacos o empregam eficazmente.”
+> (Marquês de Maricá).
+> Na E, o trecho “um meio ordinário de os desfrutar” é retomado pelo pronome oblíquo átono “o”
+> que atua como objeto direto do verbo “empregar”.
+> Nas demais, os elementos sublinhados são substituídos pelos pronomes demonstrativos
+> destacados abaixo:
+> A) “Não devemos nunca nos acostumar com a vida; isto seria a morte.” (Paulo Bomfim);
+> B) “Poucas vezes quem ganha o que não merece agradece o que ganha.” (Quevedo);
+> C) “Deve-se evitar chamar alguém por um apelido, ainda que ele esteja acostumado a isso.” (W.
+> Hazlitt);
+> D) “E desde então todo o povo alemão foi dividido pelo seu governo em duas classes: a dos
+> espiões e a dos espionados.” (Ludwig Börne);
+
+### Q31 · #7986450664 · FGV Prefeitura de São José dos Campos - SP 2026 · sem resposta
+
+*Prefeitura de São José dos Campos - SP* · p. 62
+
+Assinale a frase em que o referente do pronome demonstrativo destacado está corretamente
+indicado.
+
+- **A)** Tudo aquilo que não é prosa é verso; e tudo o que não é verso é prosa. / que não é verso.
+- **B)** Criar o que nunca iremos ver: isso é a poesia. / o que nunca iremos ver.
+- **C)** O maior suspiro é o que faz o verso mais belo./ o maior suspiro. ✅
+- **D)** Mande-me fazer uma música sobre a cabeça de um alfinete, mas não me dê tema livre. Isso me mata do coração. / fazer uma música sobre a cabeça de um alfinete.
+- **E)** Os ingleses vendem pólvora a todo mundo; venderiam ao diabo se este tivesse dinheiro. / todo mundo.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na letra C, “o” é pronome demonstrativo, equivale a “aquele” e retoma a expressão anterior “o
+> maior suspiro”:
+> C) O maior suspiro é [o=aquele] que faz o verso mais belo. / [aquele suspiro] que faz o verso
+> mais belo.
+> Vejamos o referente correto das demais:
+> A) Tudo aquilo que não é prosa é verso; e tudo o que não é verso é prosa. / que não é verso
+> aquilo.
+> Aqui, o “aquilo” faz uma menção vaga ao que é escrito: Tudo aquilo que se escreve e não é
+> verso é prosa.
+> B) Criar o que nunca iremos ver: isso é a poesia. / o que nunca iremos ver Criar o que nunca
+> iremos ver.
+> D) Mande-me fazer uma música sobre a cabeça de um alfinete, mas não me dê tema livre. Isso
+> me mata do coração. / fazer uma música sobre a cabeça de um alfinete não me dê tema livre.
+> Isso retoma a ideia mencionada antes: dar tema livre
+> E) Os ingleses vendem pólvora a todo mundo; venderiam ao diabo se este tivesse dinheiro. /
+> todo mundo diabo.
+> “este” retoma o referente mais próximo, citado por último (o diabo). Essa questão prova que o
+> “este” pode ser anafórico também.
+
+### Q32 · #7482930691 · FGV AL-RO 2026 · sem resposta
+
+*AL-RO* · p. 62
+
+Nas frases a seguir, os termos sublinhados foram substituídos, na continuidade da frase, por
+pronomes pessoais.
+
+Assinale a única frase em que o pronome substituto não é oblíquo, como os demais.
+
+- **A)** Adular os tolos é um meio ordinário de os desfrutar; os velhacos o empregam eficazmente.
+- **B)** Conselho cordato é enfrentar as adversidades com rosto alegre, porque com ele se vencem os inimigos e se dá alento aos amigos.
+- **C)** Qualquer coisa que faças, faze-a com prudência e considera o fim.
+- **D)** Nunca fazemos bem alguma coisa enquanto não paramos de pensar na maneira de fazê-la.
+- **E)** Nunca falar de si mesmo aos outros, e falar-lhes sempre de modo a que eles falem deles mesmos, é a essência da arte de agradar. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na letra E, o pronome indefinido “outros” é retomado pelos pronomes pessoais: “lhes” (oblíquo
+> átono), “eles” (do caso reto) e “deles” (preposição de + oblíquo tônico):
+> E) Nunca falar de si mesmo aos outros, e falar-lhes sempre de modo a que eles falem deles
+> mesmos, é a essência da arte de agradar.
+> Nas demais, os termos sublinhados são retomados por pronomes pessoais oblíquos átonos,
+> fracos na pronúncia (me, te, se, lhe, o, a, nos, vos):
+> A) Adular os tolos é um meio ordinário de os desfrutar; os velhacos o empregam eficazmente.
+> “os” é pronome pessoal oblíquo átono.
+> B) Conselho cordato é enfrentar as adversidades com rosto alegre, porque com ele se vencem
+> os inimigos e se dá alento aos amigos.
+> “ele” é pronome pessoal oblíquo tônico, pois vem antecedido da preposição “com”.
+> C) Qualquer coisa que faças, faze-a com prudência e considera o fim.
+> “a” é pronome pessoal oblíquo átono.
+> D) Nunca fazemos bem alguma coisa enquanto não paramos de pensar na maneira de fazê-la.
+> “la” é pronome pessoal oblíquo átono.
+
+### Q33 · #7797875894 · FGV AL-RO 2026 · sem resposta
+
+*AL-RO* · p. 63
+
+Em todas as frases abaixo, os termos sublinhados foram substituídos, na continuidade da frase,
+por pronomes relativos,
+A única frase em que o pronome substituto não é um pronome relativo, como os demais, é:
+
+- **A)** Aprendei que todo adulador vive à custa de quem o escuta. (La Fontaine) ✅
+- **B)** E se Adão não tivesse resistido àquela operação nas costelas a que tão prematuramente se submeteu? (Eno T. Wanke)
+- **C)** Conheces o país onde florescem os canhões? (E. Kastner)
+- **D)** O mundo abunda em alfabetos fora de uso, cujo código se perdeu. (Roger Caillois)
+- **E)** O modo por que o nosso corpo elabora a vida escapa-nos por completo. (Joaquim Nabuco)
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na letra A, “adulador” é retomado pelo pronome oblíquo átono “o” e não pelo pronome relativo
+> “quem”:
+> A) Aprendei que todo adulador vive à custa de quem o escuta. / quem escuta todo adulador
+> Nas demais, os termos sublinhados são retomados pelos pronomes relativos destacados abaixo:
+> B) E se Adão não tivesse resistido àquela operação nas costelas a que tão prematuramente se
+> submeteu? / (Adão) se submeteu tão prematuramente àquela operação
+> C) Conheces o país onde florescem os canhões? / os canhões florescem no país
+> D) O mundo abunda em alfabetos fora de uso, cujo código se perdeu. / código dos alfabetos
+> E) O modo por que o nosso corpo elabora a vida escapa-nos por completo. / o nosso corpo
+> elabora a vida pelo modo
+
+### Q34 · #7129936488 · FGV AL-RO 2026 · sem resposta
+
+*AL-RO* · p. 64
+
+Assinale a frase em que o pronome possessivo sublinhado mostra valor real de posse ou
+propriedade.
+
+- **A)** Assim como o médico não deixa ver nada de suas apreensões ao seu paciente, da mesma forma o advogado mostra sempre uma fisionomia cheia de esperança ao seu cliente.
+- **B)** Como seriam venturosos os agricultores, se conhecessem a sua fortuna. (Virgílio)
+- **C)** A mais nobre missão do ser humano é prestar sua ajuda ao semelhante por todos os meios ao seu alcance. (Sófocles)
+- **D)** O poeta, o romancista, o dramaturgo, muitas vezes são às suas figuras uma natureza moral.
+- **E)** Na origem de sua riqueza, há coisas que fazem tremer. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> MUITA ATENÇÃO: Aqui vai uma jurisprudência FGV.
+> Para a FGV, “valor real de posse” indica a propriedade em sentido literal, algo mais tangível,
+> patrimonial, concreto, jurídico.
+> Ex: Meus bens foram confiscados.
+> É diferente da posse “em sentido amplo”, que engloba classificações gerais e diversas. Para
+> diferenciar em exemplos simples:
+>
+> Ex: Meu filho está na escola.
+> “meu” não indica “valor real de posse”, pois ninguém é proprietário de um filho.
+> Ex: Eu estava com meus vinte anos de idade.
+> “meus” não indica “valor real de posse”, pois ninguém é proprietário do tempo, da idade. Noa
+> exemplos acima, poderíamos até dizer que há sentido de “posse em sentido amplo” (a
+> classificação tradicional); mas, em sentido estrito, a ideia é de “parentesco” e “idade
+> aproximada”.
+> Dito de outra forma, embora a função primária dos pronomes possessivos seja atribuir a posse
+> de algo às pessoas do discurso, a gramática esclarece que esse pronome nem sempre exprime
+> uma relação de propriedade literal, assumindo múltiplos valores e relações de sentido na língua
+> moderna.
+> É por isso que se faz a distinção entre a posse real e a posse em sentido amplo:
+> Posse em sentido amplo (ou relacional): Estabelece vínculos de parentesco, convívio, origem,
+> afetividade ou mera classificação. Como ensina o gramático José Augusto Carvalho, quando
+> dizemos "meu avião", "meu jardineiro" ou "minha poltrona no cinema" (ou, como no seu
+> exemplo, "meu filho"), não estamos indicando que somos donos ou proprietários literais
+> daquelas pessoas ou daquele assento, mas apenas estabelecendo uma relação de referência ou
+> classificação.
+> Posse real (ou propriedade): Ocorre quando o pronome possessivo indica o domínio legal,
+> material ou financeiro sobre um objeto, um bem concreto ou um patrimônio. No exemplo "meu
+> livro", a indicação é de posse real e propriedade do objeto
+> Está correta:
+> E) Na origem de sua riqueza, há coisas que fazem tremer.
+> “sua riqueza” revela a ideia de propriedade, de ser dono de uma grande soma de dinheiro/bens.
+> Aqui, o termo "riqueza" denota o conjunto de bens, patrimônio, dinheiro ou coisas de valor
+> material. O pronome possessivo "sua" exerce, portanto, o valor real de posse e propriedade
+> sobre bens concretos.
+> Assim, o pronome possessivo “sua” mostra valor real de posse.
+> Vejamos o sentido das demais:
+> A) Assim como o médico não deixa ver nada de suas apreensões ao seu paciente, da mesma
+> forma o advogado mostra sempre uma fisionomia cheia de esperança ao seu cliente.
+> […]
+
+### Q35 · #7253793281 · FGV AL-RO 2026 · sem resposta
+
+*AL-RO* · p. 66
+
+Nas opções abaixo há termos destacados que são referidos de forma diferente na continuidade
+do texto. Assinale a opção em que essa segunda referência é feita por um pronome indefinido.
+
+- **A)** Os acessórios eletrônicos irão sumir. No futuro todos poderão ser facilmente inseridos em materiais tão corriqueiros quanto o tecido de uma roupa. (David Eves) ✅
+- **B)** Um avião deve ser bonito. Se não tem beleza voa mal. (Marcel Dassault)
+- **C)** As nações mais avançadas são sempre as que mais navegam. (Ralph W. Emerson)
+- **D)** Em matéria de rede, prefiro aquela feita no Ceará. (Internet)
+- **E)** A ciência consiste em esquecer o que se crê saber, e a sabedoria em não se preocupar com isso. (Charles Nodier)
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na letra A, a expressão “Os acessórios eletrônicos” é retomada pelo pronome indefinido “todos”:
+> A) Os acessórios eletrônicos irão sumir. No futuro todos (= os acessórios eletrônicos) poderão
+> ser facilmente inseridos em materiais tão corriqueiros quanto o tecido de uma roupa. (David
+> Eves)
+> B) Um avião deve ser bonito. Se (um avião) não tem beleza (um avião) voa mal. (Marcel
+> Dassault)
+> Retomada por elipse.
+> C) As nações mais avançadas são sempre as que mais navegam. (Ralph W. Emerson)
+> Retomada pelo pronome demonstrativo “as”.
+> D) Em matéria de rede, prefiro aquela feita no Ceará. (Internet)
+> Retomada pelo pronome demonstrativo “aquela”.
+> E) A ciência consiste em esquecer o que se crê saber, e a sabedoria em não se preocupar com
+> isso. (Charles Nodier)
+>
+> Retomada pelo pronome demonstrativo “isso” (aquilo que se crê saber).
+
+### Q36 · #7444238012 · FGV AL-RO 2026 · sem resposta
+
+*AL-RO* · p. 67
+
+Observe o seguinte segmento textual:
+“Clara Malraux conheceu André Malraux quando este tinha 19 anos. De inteligência precoce,
+mentalidade inquieta e origem humilde, aquele voluntarioso autodidata ficou surpreso com
+aquela moça judia, independente e provocativa, além de culta, e se apaixonaram.”
+Assinale a afirmativa correta sobre sua estruturação.
+
+- **A)** Os nomes próprios do texto aparecem sem identificação, o que mostra uma falha na escrita do texto.
+- **B)** O pronome demonstrativo “este” se refere ao primeiro dos nomes próprios citados.
+- **C)** Uma das razões para o emprego de “aquele” em “aquele voluntarioso autodidata” é a distância temporal. ✅
+- **D)** O termo “De inteligência precoce”, na situação textual em que está, só pode referir-se a André Malraux.
+- **E)** O texto tem a preocupação de mostrar somente a razão de André Malraux apaixonar-se por Clara, mas não a razão de esta apaixonar-se por ele.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está correta:
+> C) Uma das razões para o emprego de “aquele” em “aquele voluntarioso autodidata” é a
+> distância temporal.
+> No texto, o pronome “aquele” se refere ao “André Malraux quando este tinha 19 anos”,
+> evidenciando uma distância temporal em relação ao tempo presente.
+> Vejamos o erro das demais:
+> A) Os nomes próprios do texto aparecem sem identificação, o que mostra uma falha na escrita
+> do texto.
+> Incorreta. “André Malraux” é identificado no texto como “aquele voluntarioso autodidata”.  Já
+> “Clara Malraux” é caracterizada como “aquela moça judia, independente e provocativa, além de
+> culta”.
+> B) O pronome demonstrativo “este” se refere ao primeiro dos nomes próprios citados.
+> Incorreta. “este” se refere ao elemento mais próximo no texto, ou seja, “André Malraux”, o
+> segundo nome próprio citado no texto. Usamos “este” para o mais próximo e “aquele” para o
+> mais distante.
+>
+> D) O termo “De inteligência precoce”, na situação textual em que está, só pode referir-se a
+> André Malraux.
+> Incorreta. O adjunto adnominal “De inteligência precoce” antecipado para o início da frase gera
+> ambiguidade sintática. Não se sabe se ele se refere a Clara ou a André. Aliás, ela é descrita
+> como “culta”, o que alimenta essa ambiguidade.
+> E) O texto tem a preocupação de mostrar somente a razão de André Malraux apaixonar-se por
+> Clara, mas não a razão de esta apaixonar-se por ele.
+> Incorreta. O texto aponta qualidades de cada um que fizeram o outro se apaixonar.
+
+### Q37 · #7130074910 · FGV AL-RO 2026 · sem resposta
+
+*AL-RO* · p. 68
+
+Observe o seguinte segmento textual:
+“Ao lado da loja de queijos havia uma oficina mecânica e uma loja de doces. Tanto a oficina,
+como a loja estavam recebendo o pó que se levantava da demolição do prédio da esquina, mas
+aquela, não estava previsto fechá-la até o fim do ano.”
+A afirmação incorreta sobre a estruturação desse texto é:
+
+- **A)** A expressão “uma oficina mecânica” mostra um artigo indefinido porque é a primeira vez que é mencionada.
+- **B)** A segunda vez em que a oficina é mencionada, é precedida de um artigo definido, por já ser uma realidade conhecida.
+- **C)** Do mesmo modo, o pronome pessoal “la” também se refere a essa mesma realidade já conhecida.
+- **D)** O demonstrativo “aquela” se refere ao substantivo “loja”, presente nos segmentos anteriores. ✅
+- **E)** Tanto o pronome pessoal “la” como o demonstrativo “aquela” e a expressão “a oficina” levam o leitor a identificar um elemento textual já conhecido.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está incorreta:
+> D) O demonstrativo “aquela” se refere ao substantivo “loja”, presente nos segmentos anteriores.
+> Quando há dois referentes discriminados, emprega-se “este(a)(s)” para o mais próximo, que foi
+> mencionado por último; e “aquele(a)(s)” para o mais distante, que foi mencionado primeiro. No
+> texto do enunciado, “aquela” retoma a “oficina mecânica”.
+> Tanto a oficina, como a loja estavam recebendo o pó que se levantava da demolição do prédio
+> da esquina, mas aquela, não estava previsto fechá-la até o fim do ano.”
+> As demais alternativas estão corretas
+>
+> A) A expressão “uma oficina mecânica” mostra um artigo indefinido porque é a primeira vez
+> que é mencionada.
+> Correta. O artigo indefinido “uma” evidencia um caráter genérico, não especificado. Na
+> primeira menção ao substantivo, ele ainda não é familiar, então se usa o artigo indefinido.
+> B) A segunda vez em que a oficina é mencionada, é precedida de um artigo definido, por já ser
+> uma realidade conhecida.
+> Correta. Como já havia sido mencionada no período anterior, agora utiliza-se o artigo definido
+> para identificar a oficina.
+> C) Do mesmo modo, o pronome pessoal “la” também se refere a essa mesma realidade já
+> conhecida.
+> Correta. “la” se refere à “oficina mecânica”, já identificada anteriormente no texto.
+> E) Tanto o pronome pessoal “la” como o demonstrativo “aquela” e a expressão “a oficina” levam
+> o leitor a identificar um elemento textual já conhecido.
+> Correta. Ambos os pronomes se referem à “oficina mecânica”, já identificada anteriormente no
+> texto.
+
+### Q38 · #7194001194 · FGV AL-RO 2026 · sem resposta
+
+*AL-RO* · p. 69
+
+Nas opções a seguir, há termos destacados que são referidos de forma diferente na
+continuidade do texto.
+Assinale a opção em que essa segunda referência não é feita por um pronome pessoal.
+
+- **A)** O telescópio restringiu a imagem do mundo, o microscópio ampliou-a. (Chesterton)
+- **B)** Não há nada que atrapalhe mais o conhecimento científico do que o desejo de que ele aconteça rápido demais. (Georg C. Lichtenberg)
+- **C)** Preparar em primeiro lugar o molho de carne, o que requer bastante tempo. (Livro de cozinha) ✅
+- **D)** Os homens se fascinam pela nova tecnologia mesmo se não sabem para que a querem. (Oliver Strimpel)
+- **E)** Computadores não servem para nada. Eles só podem lhe dar respostas. (Pablo Picasso)
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na letra C, “o molho de carne” é retomado pelo pronome demonstrativo “o” que equivale a
+> “aquilo”:
+> C) Preparar em primeiro lugar o molho de carne, o que requer bastante tempo. (Livro de
+> cozinha)
+> Nas demais, os termos sublinhados são retomados por pronomes pessoais:
+>
+> A) O telescópio restringiu a imagem do mundo, o microscópio ampliou-a. (Chesterton)
+> B) Não há nada que atrapalhe mais o conhecimento científico do que o desejo de que ele
+> aconteça rápido demais. (Georg C. Lichtenberg)
+> Retomada pelo pronome pessoal do caso reto “ele”.
+> D) Os homens se fascinam pela nova tecnologia mesmo se não sabem para que a querem.
+> (Oliver Strimpel)
+> E) Computadores não servem para nada. Eles só podem lhe dar respostas. (Pablo Picasso)
+> Retomada pelo pronome pessoal do caso reto “eles”.
+
+### Q39 · #7845714551 · FGV TJ-RJ 2026 · sem resposta
+
+*TJ-RJ* · p. 70
+
+Todas as frases abaixo contêm pronomes relativos.
+A alternativa em que o emprego desse tipo de pronome está correto é:
+
+- **A)** O policial mais alto, quem tinha o uniforme mais escuro, aproximou-se da janela do carro.
+- **B)** Esse escritor, alguns dos livros do qual suscitaram uma grande polêmica, anunciou que vai parar de escrever.
+- **C)** Dado o pouco tempo do que se dispunha, só se falou daqueles temas de que se havia tratado antes.
+- **D)** Foi o clube quem decidiu rescindir o contrato do jogador.
+- **E)** O artista a quem se entregou o prêmio ficou bastante emocionado. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está correta:
+> E) O artista a quem se entregou o prêmio ficou bastante emocionado.
+> “entregar-se” pede a preposição “a” (entregar-se A ALGO/ALGUÉM); “quem” é pronome relativo
+> usado para substituir pessoas; no caso, “o artista”.
+> Vejamos o erro das demais:
+> A) O policial mais alto, quem que tinha o uniforme mais escuro, aproximou-se da janela do
+> carro.
+> O pronome relativo “quem” deve vir precedido de preposição. Se não tem preposição, basta o
+> pronome relativo “que”.
+>
+> B) Esse escritor, de alguns dos livros do qual os quais suscitaram uma grande polêmica,
+> anunciou que vai parar de escrever.
+> Vamos corrigir. O pronome relativo deve concordar com seu referente “livros” no plural: os
+> quais. O escritor DE alguns livros. Os livros suscitaram uma grande polêmica.
+> C) Dado o pouco tempo do que de que se dispunha, só se falou daqueles temas de que se
+> havia tratado antes.
+> “dispor-se” pede a preposição “de”: dispor-se DE algo. Não há artigo.
+> D) Foi o clube quem que decidiu rescindir o contrato do jogador.
+> O pronome relativo “quem” só pode substituir pessoas. Além disso, aqui nessa estrutura, a
+> análise rigorosa seria considerar “FOI + QUE” como uma locução expletiva, pois poderia ser
+> removida sem qualquer prejuízo:
+> Foi o clube que decidiu rescindir o contrato do jogador.
+> O clube decidiu rescindir o contrato do jogador.
+
+### Q42 · #7780922946 · FGV AL-RO 2026 · sem resposta
+
+*AL-RO* · p. 73
+
+Assinale a opção que mostra uma frase em que foram substituídos corretamente os segmentos
+sublinhados por um pronome pessoal, colocado em posição adequada.
+
+- **A)** Os dentes são meus; eu comprei os dentes no ano passado / Os dentes são meus; eu comprei eles no ano passado.
+- **B)** Não vale a pena pensar na beleza / Não vale a pena pensá-la.
+- **C)** É preciso obedecer às ordens do chefe / É preciso obedecer a elas. ✅
+- **D)** Encontrei meu vizinho no passeio / Encontrei-lhe no passeio.
+- **E)** Deram a mim o maior prêmio da noite / Me deram o maior prêmio da noite.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Os pronomes pessoais do caso reto “ele(s)”, “ela(s)”, “nós” e “vós” podem atuar como objeto
+> indireto ou como objeto direto, desde que regidas sempre de preposição. Assim, está correta a
+> letra C:
+> C) É preciso obedecer às ordens do chefe / É preciso obedecer a elas.
+> Vamos corrigir as demais:
+> A) Os dentes são meus; eu comprei os dentes no ano passado / Os dentes são meus; eu
+> comprei eles comprei-os/os comprei no ano passado.
+> Pronomes retos (eu, tu, ele, ela, nós...) não exercem função de objeto direto. “o(s)” e “a(s)”
+> funcionam como objetos diretos.
+> B) Não vale a pena pensar na beleza / Não vale a pena pensá-la pensar nela.
+> “pensar” é verbo transitivo indireto e pede a preposição “em”: em + ela = nela.
+> D) Encontrei meu vizinho no passeio / Encontrei-lhe Encontrei-o no passeio.
+> “encontrar” é verbo transitivo direto; “o(s)” e “a(s)” são os pronomes pessoais oblíquos que
+> atuam como objetos diretos.
+> E) Deram a mim o maior prêmio da noite / Me deram Deram-me o maior prêmio da noite.
+> A próclise (pronome oblíquo átono antes do verbo) é proibida no início da oração.
+
+## Coesão referencial, sequencial e coerência (interna × externa) (2)
 
 ### Q23 · #554336534 · FGV Oficial de Justiça (TJ RS) 2020 · sem resposta
 
@@ -968,6 +1464,91 @@ Gabarito: **B**
 > "os". Já em (C), o verbo "obedeci" pede complemento verbal indireto (obedecer a alguém), ou seja, a substituição é
 > feito pelo pronome "lhe".
 > Gabarito: Letra B.
+
+### Q40 · #7554457755 · FGV TJ-RJ 2026 · sem resposta
+
+*TJ-RJ* · p. 71
+
+Em todas as opções abaixo – retiradas do livro Temas de Hoje, de Carmen Alborch – foi feita a
+substituição do pronome sublinhado por uma expressão nominal precedida de demonstrativo.
+A alternativa em que a substituição foi feita de forma semanticamente adequada é:
+
+- **A)** A marca mais característica da língua barroca foi o emprego sistemático e repetido de cultismos. Mas nisso também não fez mais do que extremar uma tendência já estabelecida. / nessa mania;
+- **B)** Tratava-se, portanto, de um círculo em que existia uma absoluta liberdade de pensamento e de expressão. Um grupo que se manteve unido por laços afetivos e pela inteligente entrega à arte. Isso é o que mostram suas obras. / Essa inteligência;
+- **C)** Por que preocupa tanto a mulher que não parece disposta a casar-se? Porque tal decisão é percebida como uma ameaça: se escolhe não casar-se se supõe que durante toda a sua vida será independente econômica, sexual e socialmente. Isso cria preocupação nos pais, que pensam que ninguém vai cuidar dela. / Essa opção; ✅
+- **D)** Uma grande diferença entre o século atual e os precedentes é a existência de muito mais jovens cuja preocupação não consiste em achar um marido, mas de encontrarem-se a si mesmas. É como se tivéssemos decidido que a felicidade é mais importante que a resignação, que é melhor viver rodeadas de amor e de afetos, mas que isso não se identifica necessariamente com o matrimônio. / essa identificação;
+- **E)** Nessa época surgiu um grupo importante de mulheres que tiveram a possibilidade de receber uma educação que daria o aparecimento da primeira investigadora, a primeira arquiteta, a primeira catedrática. Para que isso se produzisse foi decisivo o interesse dos pais em fomentar o gosto pelo estudo. / esse fomento.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na letra C, o pronome demonstrativo “isso” retoma a decisão/escolha de mulheres em não se
+> casar. Por isso, a substituição por “Essa opção” é adequada:
+> C) Por que preocupa tanto a mulher que não parece disposta a casar-se? Porque tal decisão é
+> percebida como uma ameaça: se escolhe não casar-se se supõe que durante toda a sua vida
+> será independente econômica, sexual e socialmente. Isso (= Essa opção de não casar-se) cria
+> preocupação nos pais, que pensam que ninguém vai cuidar dela. / Essa opção;
+> A) A marca mais característica da língua barroca foi o emprego sistemático e repetido de
+> cultismos. Mas nisso também não fez mais do que extremar uma tendência já estabelecida. /
+> nessa mania;
+> “nisso” retoma “o emprego sistemático e repetido de cultismos”. Não tem a ver com uma
+> “mania”, mas uma “marca”, uma “característica”.
+> B) Tratava-se, portanto, de um círculo em que existia uma absoluta liberdade de pensamento e
+> de expressão. Um grupo que se manteve unido por laços afetivos e pela inteligente entrega à
+> arte. Isso é o que mostram suas obras. / Essa inteligência;
+> “Isso” retoma “círculo”, “grupo”, e não “inteligência”.
+> D) Uma grande diferença entre o século atual e os precedentes é a existência de muito mais
+> jovens cuja preocupação não consiste em achar um marido, mas de encontrarem-se a si
+> mesmas. É como se tivéssemos decidido que a felicidade é mais importante que a resignação,
+> que é melhor viver rodeadas de amor e de afetos, mas que isso não se identifica
+> necessariamente com o matrimônio. / essa identificação;
+> “isso” retoma a expressão antecedente: “viver rodeadas de amor e de afetos”. Não tem a ver
+> com “identificação”.
+> E) Nessa época surgiu um grupo importante de mulheres que tiveram a possibilidade de
+> receber uma educação que daria o aparecimento da primeira investigadora, a primeira
+> arquiteta, a primeira catedrática. Para que isso se produzisse foi decisivo o interesse dos pais
+> em fomentar o gosto pelo estudo. / esse fomento.
+> “isso” se refere ao surgimento de um grupo de mulheres que receberam educação; não se trata
+> de fomento/estímulo.
+
+## Regras de Posição dos Pronomes Oblíquos Átonos (1)
+
+### Q41 · #7996906058 · FGV ALERJ 2026 · sem resposta
+
+*ALERJ* · p. 72
+
+O texto traz a frase:
+“À medida que se investe na capacitação de educadores e se promove o uso efetivo dos
+recursos disponíveis ...”, em que ocorre o uso correto de pronomes pessoais oblíquos.
+Assinale a opção em que a colocação do pronome pessoal oblíquo também está
+gramaticalmente correta.
+
+- **A)** “Deveria existir uma pitada de diletantismo na crítica, pois o diletante é um entusiasta que ainda não acomodou-se e não está preso aos hábitos.”
+- **B)** “Não pode chamar-se realmente de língua o idioma que não possui escritor.” ✅
+- **C)** “Se enganam aqueles que querem combater o uso com a gramática.”
+- **D)** “Ai dos feitores de traduções literárias que, ao traduzirem cada palavra, enfraquecem o sentido! Este é bem o caso em que não pode se dizer que a letra mata e o espírito vivifica.”
+- **E)** “Podes conhecer o espírito de qualquer pessoa, se observares como ela comporta-se ao receber elogios.”
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está correta:
+> B) “Não pode chamar-se realmente de língua o idioma que não possui escritor.”
+> Embora haja a palavra negativa “não” que atrai próclise (pronome antes do verbo), temos o
+> verbo “chamar” no infinitivo “chamar” e, com verbos no infinitivo, a posição é FACULTATIVA.
+> Vamos corrigir as demais:
+> A) “Deveria existir uma pitada de diletantismo na crítica, pois o diletante é um entusiasta que
+> ainda não acomodou-se se acomodou e não está preso aos hábitos.”
+> “não” é palavra negativa e atrai próclise.
+> C) “Se enganam Enganam-se aqueles que querem combater o uso com a gramática.”
+> A próclise (antes do verbo) é proibida no início da oração.
+> D) “Ai dos feitores de traduções literárias que, ao traduzirem cada palavra, enfraquecem o
+> sentido! Este é bem o caso em que não pode se se pode dizer que a letra mata e o espírito
+> vivifica.”
+> “não” é palavra negativa e atrai próclise.
+> E) “Podes conhecer o espírito de qualquer pessoa, se observares como ela comporta-se se
+> comporta ao receber elogios.”
+> “como” é advérbio e atrai próclise.
 
 ## Mapa de headings
 
@@ -1002,3 +1583,18 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 25 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #260547189 | ID |
 | 26 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #64864631 | ID |
 | 27 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #264330276 | ID |
+| 28 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #7047640093 | curadoria |
+| 29 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #7456452549 | curadoria |
+| 30 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #7424745198 | curadoria |
+| 31 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #7986450664 | curadoria |
+| 32 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #7482930691 | curadoria |
+| 33 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #7797875894 | curadoria |
+| 34 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #7129936488 | curadoria |
+| 35 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #7253793281 | curadoria |
+| 36 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #7444238012 | curadoria |
+| 37 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #7130074910 | curadoria |
+| 38 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #7194001194 | curadoria |
+| 39 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #7845714551 | curadoria |
+| 40 | [[P1 - Língua Portuguesa#Coesão referencial, sequencial e coerência (interna × externa)]] | #7554457755 | curadoria |
+| 41 | [[P1 - Língua Portuguesa#Regras de Posição dos Pronomes Oblíquos Átonos]] | #7996906058 | curadoria |
+| 42 | [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] | #7780922946 | curadoria |

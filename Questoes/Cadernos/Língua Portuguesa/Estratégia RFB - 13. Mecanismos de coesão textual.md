@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 923756751
 caderno: "Estratégia RFB · 13. Mecanismos de coesão textual"
 materia: Língua Portuguesa
@@ -31,7 +31,7 @@ Nessa frase, há cinco termos sublinhados que se referem a outros elementos da 
 referência que está erradamente indicada.
 
 - **A)** a melhor coisa / comer os animais.
-- **B)** los / os búfalos. Uso de Pronomes 13. Mecanismos de coesão textual.
+- **B)** los / os búfalos. Uso de Pronomes
 - **C)** animais / os búfalos. ✅
 - **D)** que / animais.
 - **E)** isso / os animais que o ser humano come não se extinguem.
@@ -75,7 +75,6 @@ Gabarito: **E**
 > 2025
 > FGV
 > Tribunal de Contas do Estado do Piauí
-> 13. Mecanismos de coesão textual.
 
 ### Q3 · #4001504995 · FGV Consultor Técnico Legislativo - Contador (CM São Paulo/SP) 2024 · sem resposta
 
@@ -122,7 +121,6 @@ Gabarito: **B**
 > Incorreto. Entre dois referentes discriminados, utiliza-se "este" para o mais próximo e "aquele" para retomar o termo
 > mais distante. Logo, "aquele" não seria o pronome adequado para substituir o gato, que é o termo mais próximo.
 >
-> 13. Mecanismos de coesão textual.
 >
 > O proprietário acende uma tocha e se aproxima do esconderijo do gato. Este mostrou todas as suas unhas e fugiu
 > (daquele).
@@ -154,7 +152,6 @@ Gabarito: **A**
 > por meio de um mesmo nome com um determinante demonstrativo;
 > Correto. Como a história já havia sido mencionada, utilizou-se adequadamente o pronome demonstrativo anafórico
 > "essa".
-> 13. Mecanismos de coesão textual.
 >
 >
 > Corrijamos as demais:
@@ -193,7 +190,6 @@ Gabarito: **D**
 > Vejamos a estratégia de reescritura/coesão utilizada:
 > A) Luís Filipe acaba de comprar três esferográficas, dois lápis e folhas de papel pautado. Ele necessita desses artigos
 > para suas anotações arqueológicas. / hiperônimo, termo geral.
-> 13. Mecanismos de coesão textual.
 >
 > B) Cristiane comprou recentemente novos patins. Os seus velhos já não cabiam mais. / elipse do nome "patins".
 > C) Desde alguns anos, nos foram indicados vários produtos para substituírem a aspirina. Entretanto esse medicamento
@@ -271,7 +267,7 @@ Assinale a opção em que o termo “o” sublinhado se refere a um termo anter
 - **B)** O risco deriva do fato de você não saber o que está fazendo.
 - **C)** Comprei o livro, mas não era o que estava sendo recomendado pela imprensa. ✅
 - **D)** A mudança de clima não trouxe o que estava sendo prometido pelo secretário de turismo.
-- **E)** As aulas gratuitas na televisão não correspondiam ao que estava sendo anunciado no curso. 13. Mecanismos de coesão textual.
+- **E)** As aulas gratuitas na televisão não correspondiam ao que estava sendo anunciado no curso.
 
 Gabarito: **C**
 
@@ -308,7 +304,6 @@ Gabarito: **B**
 >
 > Entramos com recurso.
 >
-> 13. Mecanismos de coesão textual.
 >
 > GABARITO OFICIAL B
 >
@@ -349,7 +344,6 @@ Gabarito: **C**
 > Apenas na letra C não temos uso de numeral:
 > O ônibus aproximou-se, mas o veículo não parou;
 > A técnica de coesão utilizada foi o uso da relação hiperônimo (geral) x hipônimo (específico)
-> 13. Mecanismos de coesão textual.
 >
 > "veículo" é um substantivo de valor específico, que retoma "ônibus", de valor geral.
 > Gabarito letra C.
@@ -390,7 +384,6 @@ Gabarito: **A**
 > Voltando à questão...
 > Como o próprio enunciado explica, a catáfora, ou referência catafórica, é a retomada de um termo/informação que é
 > "futuro" no texto, que não foi mencionado ainda e será trazido depois. Observem:
-> 13. Mecanismos de coesão textual.
 >
 > "os" é pronome oblíquo átono e se refere a "ministros", termo que só aparece ao final da sentença, após o próprio
 > pronome que o retoma. Temos aqui um exemplo de catáfora.
@@ -423,7 +416,6 @@ Gabarito: **E**
 > A) Incorreto. Conforme o próprio texto, a "pureza" NÃO qualifica a nossa natureza moral.
 > B) Incorreto. O segmento "para dizê-lo com outras palavras" indica a inclusão de uma explicação ou reformulação em
 > relação a um termo anterior. Expressões retificativas clássicas são: ou melhor, melhor dizendo, digo, ou antes, na
-> 13. Mecanismos de coesão textual.
 >
 > verdade...
 > C) Incorreto. O uso dos colchetes com pontos em seu interior indica ao leitor que algo foi omitido ou suprimido do
@@ -464,7 +456,6 @@ Gabarito: **C**
 > passagens curtas que me parecessem dignas de atenção / sentenças isoladas ou passagens curtas.
 > Muita gente ficou em dúvida na E. Naturalmente.
 > — Felipe, por que o relativo "que" não retoma apenas "passagens curtas"?
-> 13. Mecanismos de coesão textual.
 >
 > Pessoal, leiam de novo: o autor diz que anota sentenças e passagens. Se ele anota, é porque chamam sua atenção.
 > "Parecer digna de atenção" é a própria razão de anotar.
@@ -505,7 +496,6 @@ Gabarito: **C**
 > d) Há ações ainda mais ignóbeis do que o próprio homem que as comete / pronome pessoal oblíquo átono.
 > e) Ninguém está contente com a sorte que lhe coube / pronome pessoal oblíquo átono.
 > Gabarito Letra C
-> 13. Mecanismos de coesão textual.
 
 ### Q15 · #4001221637 · FGV Recepcionista Legislativo (CM Taubaté/SP) 2022 · sem resposta
 
@@ -547,7 +537,6 @@ Gabarito: **D**
 > Gabarito letra D.
 > A letra A está incorreta.
 > A) Incorreto... Ela (a banda) iniciará
-> 13. Mecanismos de coesão textual.
 >
 > A letra B está incorreta.
 > B) Incorreto... ele lhe explicou (explicou ao grupo)
@@ -591,8 +580,6 @@ Gabarito: **D**
 
 *Tribunal de Justiça do Estado de Alagoas* · p. 56
 
-13. Mecanismos de coesão textual.
-
 “A direção da casa legislativa confirmou que as imagens foram feitas durante a sessão de quarta feira e esclareceu que elas
 mostram dois ‘assessores de deputados’ trocando figurinhas durante a sessão. ‘O comportamento não é justificável. Os
 gabinetes dos deputados aos quais os assessores pertencem, já foram informados, e cabe aos parlamentares decidir como
@@ -618,7 +605,6 @@ Gabarito: **A**
 > sessão – refere-se à sessão dos deputados, à sessão parlamentar de quarta-feira.
 > A letra D está incorreta.
 > comportamento – refere-se a “trocar figurinhas”
-> 13. Mecanismos de coesão textual.
 >
 > A letra E está incorreta.
 > deputados – repete e retoma os deputados que estavam trocando figurinhas.
@@ -664,7 +650,7 @@ país a se interessar sobre o que a preocupa”.
 O termo sublinhado no segmento acima que mostra seu antecedente textual de forma INADEQUADA é:
 
 - **A)** suas / cidadãos;
-- **B)** aos quais / problemas; 13. Mecanismos de coesão textual.
+- **B)** aos quais / problemas;
 - **C)** esse sistema / votações, opiniões e tópicos especiais;
 - **D)** que / o;
 - **E)** a / iniciativa popular. ✅
@@ -707,7 +693,6 @@ Gabarito: **E**
 > d) o elemento “uma cidade” se prende à cidade citada posteriormente, somente no título do livro entre parênteses
 > (Rio);
 > A letra E está correta.
-> 13. Mecanismos de coesão textual.
 >
 > e) De fato, o pronome “ela” repete o termo “cidade”.
 
@@ -766,7 +751,7 @@ Gabarito: **C**
 As marcas mais visíveis da textualidade são a coesão, a coerência e a intertextualidade.
 Entre as frases a seguir, assinale aquela que não mostra coerência.
 
-- **A)** O amor se parece com a sede: um pouco de comida o sustenta. 13. Mecanismos de coesão textual.
+- **A)** O amor se parece com a sede: um pouco de comida o sustenta.
 - **B)** Charme é conseguir a resposta sem ter feito nenhuma pergunta clara.
 - **C)** Posso bem perdoar, mas esquecer é outra coisa.
 - **D)** Ninguém escreve em seu caderno de notas os favores recebidos de outrem.
@@ -804,7 +789,6 @@ Gabarito: **B**
 > Vejamos a incoerência:
 > A) É raro alguém querer ouvir aquilo que não quer ouvir.
 > há contradição entre "querer ouvir" e não querer ouvir.
-> 13. Mecanismos de coesão textual.
 >
 > C) Disseram-me que metade dos sócios estaria ansiosa para envolver-se, e a outra metade seria apática. Depois de
 > quatro anos descobri que é exatamente o contrário.
@@ -853,7 +837,6 @@ Gabarito: **A**
 *Prefeitura de Belo Horizonte (MG)* · p. 63
 
 Assinale a frase que se apresenta inteiramente coerente.
-13. Mecanismos de coesão textual.
 
 - **A)** Não me lembro do que ele morreu. Só me lembro que não era nada sério.
 - **B)** Minha certidão de nascimento é velha, mas não a minha idade.
@@ -896,7 +879,6 @@ Gabarito: **B**
 > Essa conversa só faz sentido se assumirmos que o ouvinte sabe que o Coliseu fica na Itália.
 > Se trocar o país, a conversa fica totalmente sem lógica:
 > "Se você vai viajar para a China, não esqueça de visitar o Coliseu"
-> 13. Mecanismos de coesão textual.
 >
 > Ora, não tem cabimento esse diálogo, pois é impossível visitar o Coliseu na China, pois o Coliseu fica em Roma, na
 > Itália.
@@ -945,7 +927,6 @@ Gabarito: **A**
 *Câmara Municipal de Taubaté (SP)* · p. 65
 
 Uma das marcas da textualidade é a coerência; assinale a frase abaixo que não exemplifica a incoerência.
-13. Mecanismos de coesão textual.
 
 - **A)** A história é um profeta que faz previsões sobre o passado.
 - **B)** Deixe para amanhã o que você já fez ontem.
@@ -1026,7 +1007,6 @@ Gabarito: **B**
 > A letra C traz clara mudança de sentido; a B não traz nenhum erro na voz passiva. Mesmo assim, a banca não
 > admitiu.
 >
-> 13. Mecanismos de coesão textual.
 >
 > Gabarito letra *B.
 
@@ -1078,7 +1058,6 @@ despeito disso, as temperaturas seguem subindo.
 Um trabalho exaustivo de avaliação e teste da hipótese de que diferentes forçantes climáticas poderiam explicar o cenário
 atual deixa, como principal responsável pelo aquecimento, o acúmulo de CO₂ gerado por atividade humana na atmosfera nos
 últimos 200 anos.
-13. Mecanismos de coesão textual.
 
 A saída que resta para quem insiste em negar esses fatos é apostar em alguma espécie de ilusão coletiva ou conspiração
 envolvendo praticamente todos os cientistas – mais de 90%, na verdade – que têm o estudo do clima e de suas variações de
@@ -1113,7 +1092,6 @@ Gabarito: **A**
 > Por isso, está correta a letra A:
 > ela é levada em conta, por exemplo, no design de mísseis termoguiados, aqueles pelos quais o avião acrobático do
 > herói é perseguido nos filmes de ação (o avião é perseguido pelos mísseis...)
-> 13. Mecanismos de coesão textual.
 >
 > Corrigindo as demais:
 > B) ... temos uma cadeia de premissas que leva a deduções lógicas as quais não pressupõem nenhum ‘Xeroque Rolmes’
@@ -1154,7 +1132,6 @@ Gabarito: **D**
 > como recurso coesivo, numa relação "gênero-espécie".
 > Ex: Messi foi o herói da copa. O jogador marcou dois gols na final.
 > Ex: O diesel é um vilão ambiental. Tornou-se combustível mais poluente.
-> 13. Mecanismos de coesão textual.
 >
 > D) Correto. Paralelismo é o uso de estruturas paralelas, simétricas, idênticas.
 > Em "O arquiteto deseja sempre [realizar o projeto] e [o pagamento do serviço]", os termos não estão com a mesma
@@ -1194,7 +1171,6 @@ Gabarito: **A**
 > O processo foi a simples reformulação (reescritura) do enunciado, sem alteração de sentido nem acréscimo de ideias,
 > pontos de vista ou exemplos.
 > Gabarito letra A.
-> 13. Mecanismos de coesão textual.
 
 ### Q35 · #4001015418 · FGV Agente Censitário Municipal (IBGE) 2021 · sem resposta
 
@@ -1242,7 +1218,6 @@ Gabarito: **E**
 > D - Os termos destacados não apresentam o mesmo sentido.
 > "não continuar" = não prosseguir / "fracassar" = falhar
 > E - Um dos sinônimos do verbo "declinar" é exatamente "recusar".
-> 13. Mecanismos de coesão textual.
 >
 > Gabarito: letra E.
 
@@ -1274,8 +1249,6 @@ Gabarito: **B**
 ### Q39 · #272787855 · FGV Técnico Judiciário - Área Técnico Administrativa (TJ CE) 2019 · sem resposta
 
 *Tribunal de Justiça do Estado do Ceará* · p. 80
-
-13. Mecanismos de coesão textual.
 
 “Quem critica a injustiça o faz não porque teme cometer ações injustas, mas porque teme sofrê-las”.
 No caso desse pensamento de Platão, o verbo fazer substitui toda uma oração anterior (critica a injustiça); a mesma situação
@@ -1317,7 +1290,6 @@ Gabarito: **D**
 > D) “que duram pouco” dá ideia de breve, efêmero, passageiro.
 > E) “que são guardadas” apenas traz ideia de armazenamento; “resguardar” possui sentido de proteger, cuidar.
 > Gabarito letra D.
-> 13. Mecanismos de coesão textual.
 
 ### Q41 · #230600289 · FGV Analista de Gestão - Especialidade: Advogado (COMPESA PE) 2016 · sem resposta
 
@@ -1344,7 +1316,6 @@ Gabarito: **B**
 > 2
 > https://www.instagram.com/luizfelipedurval/
 > In
-> 13. Mecanismos de coesão textual.
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -1357,7 +1328,6 @@ Gabarito: **B**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 13. Mecanismos de coesão textual.
 
 ## Campo semântico, hiperonímia, polissemia e ambiguidade (1)
 

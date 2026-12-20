@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 920756324
 caderno: "Estratégia RFB · 16. Variação linguística- norma cult"
 materia: Língua Portuguesa

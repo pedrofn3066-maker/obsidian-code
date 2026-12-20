@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 909406188
 caderno: "Estratégia RFB · 5. Classes gramaticais- verbos (reco"
 materia: Língua Portuguesa
-questoes: 43
+questoes: 52
 banca: "FGV"
-bancas: {"FGV": 43}
+bancas: {"FGV": 52}
 ano_min: 2014
-ano_max: 2025
-fiscal_pct: 7
+ano_max: 2026
+fiscal_pct: 6
 fonte: "inbox/RFB/Portugues-Luccas/md/5. Classes gramaticais- verbos (reco.md"
 pontos: "[[Questoes/Cadernos/Língua Portuguesa/Estratégia RFB - 5. Classes gramaticais- verbos (reco]]"
 ---
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Língua Portuguesa/Estratégia RFB - 5. Classes gra
 
 Questões FGV do PDF do curso (`inbox/RFB/Portugues-Luccas/md/5. Classes gramaticais- verbos (reco.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 43. No mapa de headings: 43.
+Questões: 52. No mapa de headings: 52.
 
-## Formas nominais, particípios abundantes e verbos irregulares (20)
+## Formas nominais, particípios abundantes e verbos irregulares (21)
 
 ### Q1 · #4000999903 · FGV Técnico Federal de Finanças e Controle (CGU) 2021 · sem resposta
 
@@ -511,7 +511,53 @@ Gabarito: **A**
 > Na conversão da voz ativa para a passiva, o sujeito da voz ativa “Os estados do Rio de Janeiro e
 > […]
 
-### Q35 · #4002106154 · FGV Analista de Arquivologia (MPU) 2025 · sem resposta
+### Q41 · #7660974790 · FGV AL-GO 2026 · sem resposta
+
+*AL-GO* · p. 132
+
+No segmento do texto:
+“- O primeiro ato termina com Alexandre VI coroando Lucrécia rainha da Itália.”
+A forma verbal de gerúndio “coroando” está empregada de forma correta.
+Dentre as frases retiradas do romance O Cortiço, de Aluísio Azevedo, assinale a única incorreta
+no uso do gerúndio.
+
+- **A)** — Você quer encarregar-se disto? – propôs ele ao companheiro, parando ambos à espera do bonde; se quiser pode tratar, que lhe darei uma gratificação menos má...
+- **B)** ...era vista com frequência a dar de mamar a um pequerrucho de poucos meses, empinando muito a barriga para a frente, pelo hábito de andar sempre grávida.
+- **C)** ...que muitas vezes lhe arrancara, a ele, sinceras lágrimas de comoção, declamando no teatro em honra da moral triunfante e estigmatizando o adultério com a retórica mais veemente e indignada.
+- **D)** O rapaz não respondeu à carta, e, daí a meses, desaparecendo Pombinha da casa da mãe, essa quase morre de desgosto. ✅
+- **E)** A cadeia continuava e continuaria interminavelmente; o cortiço estava preparando uma nova prostituta naquela pobre menina desamparada, que se fazia mulher ao lado de uma infeliz mãe ébria.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> O gerúndio deve ser empregado para indicar ações simultâneas, ou seja, processos verbais que
+> ocorrem ao mesmo tempo. Rigorosamente, não é recomendável usar para relações de antes e
+> depois.
+> Assim, está incorreta:
+> D) O rapaz não respondeu à carta, e, daí a meses, desaparecendo Pombinha da casa da mãe,
+> essa quase morre de desgosto.
+> O gerúndio “desaparecendo” não indica uma ação simultânea em relação à primeira oração “O
+> rapaz não respondeu à carta” nem tampouco em relação à forma verbal “morre”, pois fazia
+> meses que Pombinha estava desaparecida. Se não há simultaneidade, o gerúndio foi empregado
+> indevidamente.
+> Nas demais, há ações simultâneas:
+> A) — Você quer encarregar-se disto? – propôs ele ao companheiro, parando ambos à espera
+> do bonde; se quiser pode tratar, que lhe darei uma gratificação menos má...
+> Enquanto esperavam o bonde, ele propôs algo ao companheiro. Ações simultâneas.
+> B) ...era vista com frequência a dar de mamar a um pequerrucho de poucos meses, empinando
+> muito a barriga para a frente, pelo hábito de andar sempre grávida.
+> Enquanto dava de mamar ao bebê, ela empinava a barriga para frente. Ações simultâneas.
+> C) ...que muitas vezes lhe arrancara, a ele, sinceras lágrimas de comoção, declamando no
+> teatro em honra da moral triunfante e estigmatizando o adultério com a retórica mais
+> veemente e indignada.
+> Enquanto declamava no teatro e estigmatizava o adultério, arrancava lágrimas de comoção.
+> Ações simultâneas.
+> E) A cadeia continuava e continuaria interminavelmente; o cortiço estava preparando uma
+> nova prostituta naquela pobre menina desamparada, que se fazia mulher ao lado de uma infeliz
+> mãe ébria.
+> “estava preparando” dá ideia de continuidade, de ação em desenvolvimento.
+
+### Q44 · #4002106154 · FGV Analista de Arquivologia (MPU) 2025 · sem resposta
 
 *Ministério Público da União* · p. 138
 
@@ -548,7 +594,7 @@ Gabarito: **B**
 > A letra E está incorreta.
 > Aqui, o verbo foi flexionado no futuro do pretérito.
 
-### Q36 · #4001926776 · FGV Auditor do Estado (CAGE RS) 2025 · sem resposta
+### Q45 · #4001926776 · FGV Auditor do Estado (CAGE RS) 2025 · sem resposta
 
 *Contadoria e Auditoria-Geral do Estado do Rio Grande do Sul* · p. 139
 
@@ -607,7 +653,7 @@ Gabarito: **D**
 > E) Não faça de seu cargo uma arma; a vítima pode ser você.
 > […]
 
-### Q37 · #4001639104 · FGV Programa de Residência - Direito (TJ RJ) 2024 · sem resposta
+### Q46 · #4001639104 · FGV Programa de Residência - Direito (TJ RJ) 2024 · sem resposta
 
 *Tribunal de Justiça do Estado do Rio de Janeiro* · p. 141
 
@@ -668,7 +714,7 @@ Gabarito: **E**
 > Em todas as frases abaixo ocorre o emprego do verbo haver; a frase em que esse verbo foi
 > […]
 
-### Q38 · #4001216775 · FGV Contador Legislativo (CM Taubaté/SP) 2022 · sem resposta
+### Q47 · #4001216775 · FGV Contador Legislativo (CM Taubaté/SP) 2022 · sem resposta
 
 *Câmara Municipal de Taubaté (SP)* · p. 148
 
@@ -727,7 +773,7 @@ Gabarito: **B**
 > (E) Sorrindo, João guardou as fotos na gaveta.
 > […]
 
-### Q39 · #4001349095 · FGV Coordenador Censitário Subárea (IBGE) 2019 · sem resposta
+### Q48 · #4001349095 · FGV Coordenador Censitário Subárea (IBGE) 2019 · sem resposta
 
 *Instituto Brasileiro de Geografia e Estatística* · p. 149
 
@@ -789,7 +835,7 @@ Gabarito: **E**
 > Gabarito letra B.
 > #VamosPraticar#
 
-### Q40 · #62126821 · FGV Técnico Superior Jurídico (DPE RJ) 2018 · sem resposta
+### Q49 · #62126821 · FGV Técnico Superior Jurídico (DPE RJ) 2018 · sem resposta
 
 *Defensoria Pública do Estado do Rio de Janeiro* · p. 151
 
@@ -816,7 +862,7 @@ Gabarito: **C**
 > Nas demais sentenças em voz passiva, o agente foi omitido.
 > Gabarito letra C.
 
-### Q41 · #62127067 · FGV Técnico Superior Jurídico (DPE RJ) 2018 · sem resposta
+### Q50 · #62127067 · FGV Técnico Superior Jurídico (DPE RJ) 2018 · sem resposta
 
 *Defensoria Pública do Estado do Rio de Janeiro* · p. 152
 
@@ -842,7 +888,7 @@ Gabarito: **A**
 > intransitivo, por não pedir complemento, não admite essa transposição que foi feita.
 > Gabarito letra A.
 
-### Q42 · #62127166 · FGV Técnico Superior Jurídico (DPE RJ) 2018 · sem resposta
+### Q51 · #62127166 · FGV Técnico Superior Jurídico (DPE RJ) 2018 · sem resposta
 
 *Defensoria Pública do Estado do Rio de Janeiro* · p. 152
 
@@ -905,7 +951,7 @@ Gabarito: **A**
 > B) CORRETO. O verbo "dar" está no futuro do pretérito do indicativo, o que nos indica uma
 > […]
 
-### Q43 · #1659361281 · FGV Analista Administrativo (TJ SC) 2018 · sem resposta
+### Q52 · #1659361281 · FGV Analista Administrativo (TJ SC) 2018 · sem resposta
 
 *Tribunal de Justiça do Estado de Santa Catarina* · p. 161
 
@@ -1006,7 +1052,7 @@ Gabarito: **B**
 > Comentários:
 > […]
 
-## Verbos: tempos, modos, valores semânticos e imperativo (FGV) (23)
+## Verbos: tempos, modos, valores semânticos e imperativo (FGV) (25)
 
 ### Q3 · #4002106157 · FGV Analista de Arquivologia (MPU) 2025 · sem resposta
 
@@ -1730,6 +1776,269 @@ Gabarito: **B**
 > Nunca roubes (tu); Rouba (tu); Nunca procures (tu); Procura (tu).
 > Gabarito letra B.
 
+### Q35 · #7441720313 · FGV IBGE 2026 · sem resposta
+
+*IBGE* · p. 127
+
+Em “Eles haveriam de ter outra vida. Com eles tudo haveria de ser diferente”, o verbo em
+destaque indica
+
+- **A)** hipótese. ✅
+- **B)** certeza.
+- **C)** realidade.
+- **D)** tempo passado.
+- **E)** ordem.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> “haveria” está flexionado no futuro do pretérito do indicativo que serve para expressar
+> possibilidade/hipótese ou incerteza sobre um fato passado.
+> Aqui, é um verbo auxiliar numa locução que expressa algo desejado, um evento hipotético
+> futuro esperado.
+
+### Q42 · #7289734951 · FGV AMAZUL 2026 · sem resposta
+
+*AMAZUL* · p. 133
+
+Insônia infeliz e feliz (Clarice Lispector)
+Sente-se uma coisa que só tem um nome: solidão. Ler? Jamais. Escrever? Jamais. Passa-se um
+tempo, olha-se o relógio, quem sabe são cinco horas. Nem quatro chegaram. Quem estará
+acordado agora? E nem posso pedir que me telefonem no meio da noite, pois posso estar
+dormindo e não perdoar. Tomar uma pílula para dormir? Mas e o vício que nos espreita?
+Ninguém me perdoaria o vício. Então fico sentada na sala, sentindo. Sentindo o quê? O nada. E
+o telefone à mão.
+Mas quantas vezes a insônia é um dom. De repente despertar no meio da noite e ter essa coisa
+rara: solidão. Quase nenhum ruído. Só o das ondas do mar batendo na praia. E tomo café com
+
+gosto, toda sozinha no mundo. Ninguém me interrompe o nada. É um nada a um tempo vazio e
+rico. E o telefone mudo, sem aquele toque súbito que sobressalta. Depois vai amanhecendo. As
+nuvens se clareando sob um sol às vezes pálido como uma lua, às vezes de fogo puro. Vou ao
+terraço e sou talvez a primeira do dia a ver a espuma branca do mar. O mar é meu, o sol é
+meu, a terra é minha. E sinto-me feliz por nada, por tudo. Até que, como o sol subindo, a casa
+vai acordando e há o reencontro com meus filhos sonolentos.
+LISPECTOR, Clarice. A descoberta do mundo. Rio de Janeiro: Rocco, 1999.
+Os verbos no texto encontram-se majoritariamente no presente do indicativo, apontando para
+ações descritas com certo grau de verdade e concretude.
+No entanto, há usos que indicam outros sentidos, como
+
+- **A)** o futuro do pretérito reforçando uma possibilidade, em “ninguém me perdoaria o vício”. ✅
+- **B)** o gerúndio indicando dúvida, em “então fico sentada na sala, sentindo”.
+- **C)** o infinitivo ressaltando a ação acabada, em “de repente despertar no meio da noite e ter essa coisa rara: solidão”.
+- **D)** o pretérito perfeito marcando um passado contínuo, em “nem quatro chegaram”.
+- **E)** o futuro do presente assinalando simultaneidade, em “quem estará acordado agora?”.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> No entanto, há usos que indicam outros sentidos, como
+> Está correta:
+> A) o futuro do pretérito reforçando uma possibilidade, em “ninguém me perdoaria o vício”.
+> “perdoaria” está flexionado no futuro do pretérito do indicativo e serve para indicar possibilidade
+> ou hipótese sobre um fato passado.
+> B) o gerúndio indicando dúvida, em “então fico sentada na sala, sentindo”.
+> Incorreta. O gerúndio geralmente indica uma ação continuada ou ações que ocorrem
+> simultaneamente.
+> C) o infinitivo ressaltando a ação acabada, em “de repente despertar no meio da noite e ter essa
+> coisa rara: solidão”.
+> Incorreta. É o pretérito perfeito que indica ação concluída, e não o infinitivo.
+> D) o pretérito perfeito marcando um passado contínuo, em “nem quatro chegaram”.
+> Incorreta. O pretérito perfeito do indicativo fala de algo que já aconteceu e acabou (ação
+> concluída). Quem descreve ações que aconteciam de forma repetida ou habitual no passado é
+> o pretérito imperfeito do indicativo.
+> E) o futuro do presente assinalando simultaneidade, em “quem estará acordado agora?”.
+>
+> Incorreta. O gerúndio é a forma nominal do verbo que costuma indicar uma ação simultânea. O
+> futuro do presente do indicativo indica um fato futuro em relação ao momento da fala.
+
+## Transposição de Vozes Verbais na Reescrita (3)
+
+### Q36 · #7210795849 · FGV IBGE 2026 · sem resposta
+
+*IBGE* · p. 128
+
+Assinale a opção que indica corretamente a voz passiva analítica da frase “Os estados do Rio de
+Janeiro e do Rio Grande do Sul apresentaram as maiores proporções de domicílios
+unipessoais...”.
+
+- **A)** Apresentaram-se as maiores proporções de domicílios pessoais.
+- **B)** As maiores proporções de domicílios unipessoais eram apresentadas pelos estados do Rio de Janeiro e do Rio Grande do Sul.
+- **C)** Os estados do Rio de Janeiro e do Rio Grande do Sul têm apresentado as maiores proporções de domicílios unipessoais.
+- **D)** As maiores proporções de domicílios unipessoais tinham sido apresentadas pelos estados do Rio de Janeiro e do Rio Grande do Sul.
+- **E)** As maiores proporções de domicílios unipessoais foram apresentadas pelos estados do Rio de Janeiro e do Rio Grande do Sul. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na conversão da voz ativa para a passiva, o sujeito da voz ativa “Os estados do Rio de Janeiro e
+> do Rio Grande do Sul” vira o agente da passiva introduzido pela preposição POR: pelos estados
+> do Rio de Janeiro e do Rio Grande do Sul.
+> O objeto direto da ativa “as maiores proporções de domicílios unipessoais” vira sujeito
+> paciente na passiva.
+> Está correta:
+> E) As maiores proporções de domicílios unipessoais foram apresentadas pelos estados do
+> Rio de Janeiro e do Rio Grande do Sul.
+> Além disso, no caso da voz passiva analítica (SER + Particípio), o verbo auxiliar SER deve ser
+> conjugado no mesmo tempo e modo do verbo original da voz ativa:
+> apresentaram (pretérito perfeito do indicativo) >>> foram apresentadas (pretérito perfeito do
+> indicativo).
+> Já, na voz passiva sintética (VTD + SE), teríamos a seguinte estrutura:
+> Apresentaram-se as maiores proporções de domicílios unipessoais pelos estados do Rio de
+> Janeiro e do Rio Grande do Sul.
+> Na A), “Apresentaram-se as” é estrutura de voz passiva PRONOMINAL/SINTÉTICA, não
+> analítica, como pede o enunciado.
+> Nas demais, há mudança de tempo, nenhuma seguiu a fórmula e só há uma conversão
+> possível.
+> B) As maiores proporções de domicílios unipessoais eram apresentadas pelos estados do Rio de
+> Janeiro e do Rio Grande do Sul.
+> C) Os estados do Rio de Janeiro e do Rio Grande do Sul têm apresentado as maiores
+> proporções de domicílios unipessoais.
+> D) As maiores proporções de domicílios unipessoais tinham sido apresentadas pelos estados do
+> Rio de Janeiro e do Rio Grande do Sul.
+
+### Q37 · #7962661475 · FGV TJ-RS 2026 · sem resposta
+
+*TJ-RS* · p. 129
+
+Assinale a opção que indica a frase em que a modificação da voz ativa para a voz passiva está
+correta.
+
+- **A)** O pássaro azul carrega o céu nas suas costas. / O céu foi carregado nas costas do pássaro azul.
+- **B)** A mais bela conquista que o homem já fez é o cavalo. / O cavalo é a mais bela conquista já feita pelo homem. ✅
+- **C)** A ostra doente é a que possui a pérola. / A pérola é a que é possuída pela ostra doente.
+- **D)** Eu sempre compreendi o meu cão porque ele não falava. / O meu cão sempre é compreendido por mim porque ele não falava.
+- **E)** O cão foi criado especialmente para as crianças. / As crianças foram criadas especialmente para os cães.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está correta:
+> B) A mais bela conquista que o homem já fez é o cavalo. / O cavalo é a mais bela conquista já
+> feita pelo homem.
+> A) Incorreta. “carrega” está no presente do indicativo; para mudar para voz passiva analítica, o
+> verbo auxiliar “ser” deve seguir o mesmo tempo e modo verbais: é carregado.
+> C) Incorreta. A ostra doente é a que possui a pérola. / A pérola é a que é possuída pela ostra
+> doente.
+> D) Incorreta. “compreendi” está no pretérito perfeito do indicativo; para mudar para voz passiva
+> analítica, o verbo auxiliar “ser” deve seguir o mesmo tempo e modo verbais: foi compreendido.
+> E) Incorreta. As duas orações estão na voz passiva analítica.
+
+### Q43 · #7719917876 · FGV TJ-RS 2026 · sem resposta
+
+*TJ-RS* · p. 135
+
+Assinale a opção que mostra, corretamente, duas frases com tipos diferentes de voz passiva.
+
+- **A)** Perdoam-se os ignorantes já que não sabem o que fazem. / Já que não sabem o que fazem, os ignorantes são perdoados. ✅
+- **B)** Os livros de Machado de Assis são lidos em todas as épocas. / Em todas as épocas, foram lidos os livros de Machado de Assis.
+- **C)** Todos os meus livros foram vendidos para pagamento de meu tratamento. / Venderam todos os meus livros para pagamento de meu tratamento.
+- **D)** Os automóveis foram colocados na garagem do primeiro andar. / Os funcionários colocaram os carros na garagem do primeiro andar.
+- **E)** Venderam-se todos os bens da família. / Os filhos venderam todos os bens da família.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> A única opção que apresenta duas frases com tipos diferentes de voz passiva está na letra A. Na
+> primeira frase, temos o verbo transitivo direto “perdoar” seguido da partícula apassivadora,
+> sendo caso de voz passiva sintética. Na segunda, “são perdoados” é o verbo auxiliar SER com o
+> verbo principal no particípio “perdoados”, sendo um caso de voz passiva analítica:
+> A) Perdoam-se os ignorantes já que não sabem o que fazem. (voz passiva sintética; VTD+SE)
+> / Já que não sabem o que fazem, os ignorantes são perdoados. (voz passiva analítica;
+> SER+VTD)
+> Vejamos as demais:
+> B) Os livros de Machado de Assis são lidos em todas as épocas. (voz passiva analítica) / Em
+> todas as épocas, foram lidos os livros de Machado de Assis. (voz passiva analítica)
+> C) Todos os meus livros foram vendidos para pagamento de meu tratamento. (voz passiva
+> analítica) / Venderam todos os meus livros para pagamento de meu tratamento. (voz ativa)
+> D) Os automóveis foram colocados na garagem do primeiro andar. (voz passiva analítica) / Os
+> funcionários colocaram os carros na garagem do primeiro andar. (voz ativa)
+> E) Venderam-se todos os bens da família. (voz passiva sintética) / Os filhos venderam todos
+> os bens da família. (voz ativa)
+
+## Termos da oração: sujeito, complementos, predicativo, aposto, ordem direta e elipse (1)
+
+### Q38 · #7138066762 · FGV IBGE 2026 · sem resposta
+
+*IBGE* · p. 130
+
+Assinale a opção em que há um verbo de estado.
+
+- **A)** A palma de uma de suas mãos doía.
+- **B)** No dia anterior, no domingo, havia tido festa na casa da patroa.
+- **C)** Maria sentou-se na frente.
+- **D)** Ele continuava o mesmo. ✅
+- **E)** Sabe que sinto falta de vocês?
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Verbos de estado são os chamados verbos de ligação, porque “ligam” o sujeito a um termo que
+> indica um estado ou característica (esse termo é chamado de “predicativo do sujeito”). Os
+> principais verbos de ligação são: ser, estar, parecer, ficar, tornar-se, continuar, permanecer.
+> Temos um caso de verbo de ligação na letra D:
+> D) Ele continuava o mesmo.
+> O verbo “continuava” apenas liga o sujeito ao seu predicativo do sujeito (Ele = o mesmo).
+>
+> Nas demais alternativas, os verbos são nocionais: “doía” (verbo intransitivo); “havia tido” (locução
+> verbal; intransitivo); “sentou-se” (verbo intransitivo); “sabe” e “sinto” (verbos transitivos diretos).
+
+## Correlação dos Tempos e Modos Verbais (1)
+
+### Q39 · #7389885788 · FGV IBGE 2026 · sem resposta
+
+*IBGE* · p. 131
+
+Assinale a frase que completa corretamente a correspondência verbal da seguinte frase:
+Quando a distância for menor, eu _____.
+
+- **A)** iria a pé.
+- **B)** irei a pé. ✅
+- **C)** teria ido a pé.
+- **D)** terei ido a pé.
+- **E)** vou a pé.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está correta:
+> B) irei a pé.
+> As correlações mais usuais, que devemos tomar como referência são:
+> Se eu pudeSSE, viajaRIA. (Pretérito Imperfeito do Subjuntivo + Futuro do Pretérito do Indicativo)
+> Se eu pudeR, viajaREI. (Futuro do Subjuntivo + Futuro do Presente do Indicativo)
+> Caso eu possa, viajaREI. (Presente do Subjuntivo + Futuro do Presente do Indicativo)
+> Na frase do enunciado, temos o verbo “for” na 1ª pessoa do singular do futuro do subjuntivo.
+> Para fazer a correlação adequada, o verbo “ir” deverá ser flexionado no futuro do presente do
+> indicativo: “irei”. Assim a frase fica assim:
+> Quando a distância for menor, eu irei a pé.
+
+## Campo semântico, hiperonímia, polissemia e ambiguidade (1)
+
+### Q40 · #7901533640 · FGV AL-GO 2026 · sem resposta
+
+*AL-GO* · p. 131
+
+Todas as frases abaixo utilizam o verbo pôr em lugar de outro de significado mais específico.
+Assinale a frase em que a substituição de pôr por outro verbo é feita de forma adequada.
+
+- **A)** Agora já podemos comunicar-nos por e-mail, pois já puseram internet no computador / uniram.
+- **B)** Quando viu a confusão que havia provocado, o menino se pôs debaixo da mesa / enfiou. ✅
+- **C)** Antes de suturar, o médico pôs uma pomada sobre a ferida / aconselhou.
+- **D)** Melhor será que ponhamos os livros em ordem alfabética / situemos.
+- **E)** A cozinheira tinha que pôr mais açúcar neste bolo / juntar.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está correta:
+> B) Quando viu a confusão que havia provocado, o menino se pôs/se enfiou debaixo da mesa.
+> Na frase, “pôr” tem o sentido de se meter, de se colocar, de se enfiar em algum lugar.
+> Vamos ver o sentido das demais:
+> A) Agora já podemos comunicar-nos por e-mail, pois já puseram internet no computador /
+> uniram instalaram.
+> C) Antes de suturar, o médico pôs uma pomada sobre a ferida / aconselhou aplicou.
+> D) Melhor será que ponhamos os livros em ordem alfabética / situemos organizemos.
+> E) A cozinheira tinha que pôr mais açúcar neste bolo / juntar adicionar.
+
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
@@ -1770,12 +2079,21 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 32 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #1454359035 | ID |
 | 33 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #4001347862 | ID |
 | 34 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #4001347873 | ID |
-| 35 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #4002106154 | ID |
-| 36 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #4001926776 | ID |
-| 37 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #4001639104 | ID |
-| 38 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #4001216775 | ID |
-| 39 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #4001349095 | ID |
-| 40 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #62126821 | ID |
-| 41 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #62127067 | ID |
-| 42 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #62127166 | ID |
-| 43 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #1659361281 | ID |
+| 35 | [[P1 - Língua Portuguesa#Verbos: tempos, modos, valores semânticos e imperativo (FGV)]] | #7441720313 | curadoria |
+| 36 | [[P1 - Língua Portuguesa#Transposição de Vozes Verbais na Reescrita]] | #7210795849 | curadoria |
+| 37 | [[P1 - Língua Portuguesa#Transposição de Vozes Verbais na Reescrita]] | #7962661475 | curadoria |
+| 38 | [[P1 - Língua Portuguesa#Termos da oração: sujeito, complementos, predicativo, aposto, ordem direta e elipse]] | #7138066762 | curadoria |
+| 39 | [[P1 - Língua Portuguesa#Correlação dos Tempos e Modos Verbais]] | #7389885788 | curadoria |
+| 40 | [[P1 - Língua Portuguesa#Campo semântico, hiperonímia, polissemia e ambiguidade]] | #7901533640 | curadoria |
+| 41 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #7660974790 | curadoria |
+| 42 | [[P1 - Língua Portuguesa#Verbos: tempos, modos, valores semânticos e imperativo (FGV)]] | #7289734951 | curadoria |
+| 43 | [[P1 - Língua Portuguesa#Transposição de Vozes Verbais na Reescrita]] | #7719917876 | curadoria |
+| 44 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #4002106154 | ID |
+| 45 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #4001926776 | ID |
+| 46 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #4001639104 | ID |
+| 47 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #4001216775 | ID |
+| 48 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #4001349095 | ID |
+| 49 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #62126821 | ID |
+| 50 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #62127067 | ID |
+| 51 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #62127166 | ID |
+| 52 | [[P1 - Língua Portuguesa#Formas nominais, particípios abundantes e verbos irregulares]] | #1659361281 | ID |

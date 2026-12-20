@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 936573683
 caderno: "Estratégia RFB · 15. Língua Portuguesa- Elementos de"
 materia: Língua Portuguesa

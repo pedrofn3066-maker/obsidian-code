@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 986550498
 caderno: "Estratégia RFB · 8. Sintaxe- frase, oração e período;"
 materia: Língua Portuguesa

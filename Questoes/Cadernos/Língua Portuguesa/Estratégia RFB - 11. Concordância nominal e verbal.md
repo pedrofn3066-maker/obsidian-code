@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 998584189
 caderno: "Estratégia RFB · 11. Concordância nominal e verbal"
 materia: Língua Portuguesa
@@ -68,7 +68,6 @@ Gabarito: **E**
 > costumacostumam ter um altíssimo nível de consumo. (sujeito no plural e verbo no singular)
 > Gabarito letra E.
 > #VamosPraticar#
-> 11. Concordância nominal e verbal.
 
 ### Q2 · #4001544988 · FGV Auditor de Contas Públicas - Auditoria de Obras Públicas (CGE PB) 2024 · sem resposta
 
@@ -99,7 +98,6 @@ Gabarito: **D**
 >
 > D) Deve estar passando dois minutos das seis horas;
 > Incorreto. Aqui, temos sujeito expresso: "dois minutos".
-> 11. Concordância nominal e verbal.
 >
 > Dois minutos devem estar passando.
 >
@@ -139,7 +137,6 @@ Gabarito: **C**
 > plural. Na mensagem, temos "aprender" no infinitivo impessoal, sem um sujeito expresso. Para que ficasse claro que
 > são os funcionários que vão aprender, utilizou-se o pronome "lhes": permita a eles (aos funcionários) aprender. Há
 > uma espécie de silepse de número para dar mais clareza e coerência com a ideia de grupo.
-> 11. Concordância nominal e verbal.
 >
 > Como o termo é preposicionado "a eles", apenas o "lhe é correto. A forma "os" é incorreta; eliminamos D.
 > Aqui também eliminamos a B, pois o "lhes" acaba com essa impessoalização do infinitivo: eles (o funcionalismo) vão
@@ -227,7 +224,6 @@ Gabarito: **A**
 > A letra D está incorreta.
 > d) CORRETA. O verbo SER está flexionado no singular para concordar com o sujeito BRASIL que também é singular.
 > A letra E está incorreta.
-> 11. Concordância nominal e verbal.
 >
 > e) CORRETA. O verbo HAVER, quando utilizado com o sentido de EXISTIR (assim como acontece na alternativa), deve
 > permanecer na 3ª pessoa do singular.
@@ -286,7 +282,6 @@ Gabarito: **C**
 > [!quote]- Comentário do professor (Estratégia)
 > Considerando “dores na coluna” como sujeito, o verbo deveria estar no plural: dores tÊm vários motivos.
 > Vejamos:
-> 11. Concordância nominal e verbal.
 >
 > A) O singular é correto, pois concorda com ‘população’. Seria possível também concordar com a porcentagem, caso
 > em que o verbo ficaria no plural.
@@ -309,7 +304,6 @@ Rio, Minas e Espírito Santo tiveram redução de 25,7% no número de calouros. 
 Mantenedoras de Ensino Superior (Semesp) com 99 instituições. Desemprego, queda de renda, crise econômica, redução dos
 programas de financiamento estudantil são as razões apontadas pelo Semesp para a diminuição de matrículas. No Rio, a
 violência agrava o problema, porque desestimula quem estuda à noite. (adaptado)
-11. Concordância nominal e verbal.
 
 O Globo, 24/07/2018
 Assinale a frase a seguir em que a concordância verbal com porcentagens está incorreta.
@@ -356,7 +350,6 @@ comportado, um encostar de lábios, foi um escândalo para a época.
 A questão do momento é se existe limite para a expressão da arte.
 Simone Kamenetz, O Globo, 18/10/2017. (Adaptado)
 Apesar de bem escrito, o primeiro parágrafo do texto apresenta uma incorreção, segundo a norma padrão.
-11. Concordância nominal e verbal.
 
 Assinale a opção que a apresenta.
 
@@ -409,8 +402,6 @@ Gabarito: **E**
 
 *Ministério Público do Estado do Rio de Janeiro* · p. 102
 
-11. Concordância nominal e verbal.
-
 “Muitos sites de saúde estão a serviço exclusivamente dos patrocinadores, geralmente empresas de produtos e equipamentos
 médicos, além da indústria farmacêutica que, em alguns casos, interferem no conteúdo e na linha editorial, pois estão
 interessados em vender seus produtos”.
@@ -436,7 +427,6 @@ Gabarito: **B**
 *Instituto Brasileiro de Geografia e Estatística* · p. 103
 
 Diploma superior é privilégio de apenas 13%
-11. Concordância nominal e verbal.
 
 Quando se avalia o nível de instrução da totalidade de brasileiros acima de 25 anos, mais de metade da população (57,5%)
 tem no máximo o ensino médio completo, sendo que 32% não completaram o ensino fundamental. Uma graduação
@@ -484,7 +474,6 @@ em contato de forma sistemática com outros mundos, outros olhares, outros saber
 até então desconhecidas. É o convívio com professores e colegas que nos dá suporte para refletir sobre nossas posições,
 sermos questionados sobre opiniões divergentes e, assim, pensarmos num projeto de vida de forma plena.
 (Ivan Aguirra, Educatrix, Moderna, ano 5, ne 9 2015.)
-11. Concordância nominal e verbal.
 
 "De forma contrária às principais críticas que se ouve hoje, meus anos de Ensino Médio foram, sim, muito significativos para
 uma formação dita cidadã, e não só voltada aos vestibulares".
@@ -519,8 +508,6 @@ Assinale a opção em que o segmento retirado do texto está correto.
 Gabarito: **A**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 11. Concordância nominal e verbal.
->
 > Gabarito letra A.
 > A letra A está correta.
 > a) Correta. O verbo “contém”, na terceira pessoa do singular, não leva acento circunflexo e concorda normalmente
@@ -544,7 +531,7 @@ sujo do que outras partes da casa. Prefira deixar os recipientes em locais mais 
 que em locais próximos ao chão, para evitar possível contaminação da água.
 Já na frase “local por onde passa insetos e naturalmente é mais sujo do que outras partes da casa", há um erro em
 
-- **A)** nas duas formas verbais (passa / é), que deveriam estar no plural. 11. Concordância nominal e verbal.
+- **A)** nas duas formas verbais (passa / é), que deveriam estar no plural.
 - **B)** na ausência da preposição “em" antes de “outras partes da casa".
 - **C)** na falta de vírgulas antes e depois de “naturalmente".
 - **D)** na falta de concordância da forma verbal “passa". ✅
@@ -570,7 +557,6 @@ Sua vantagem é tanta que a prefeitura da Cidade do México lançou um programa 
 mil vasos por modelos mais econômicos. As substituições reduziram de tal forma o consumo que seria possível abastecer 250
 mil pessoas a mais. No entanto, muitas casas no Brasil têm descargas embutidas na parede, que costuma ter um altíssimo
 nível de consumo. O ideal é substituí-las por outros modelos. O banho é outro problema. Quem opta por uma ducha gasta
-11. Concordância nominal e verbal.
 
 até 3 vezes mais do que quem usa um chuveiro convencional. São gastos, em média, 30 litros a cada cinco minutos de
 banho. O consumidor - doméstico, industrial ou agrícola - não é o único esbanjador. De acordo com a Agência Nacional de
@@ -620,7 +606,6 @@ Gabarito: **A**
 > lógica, embora haja faculdade, se ambos estiverem no mesmo número, o verbo só poderá estar flexionado naquele
 > número.
 > Gabarito letra A.
-> 11. Concordância nominal e verbal.
 
 ### Q23 · #1521726008 · FGV Auditor Legislativo (ALBA) 2014 · sem resposta
 
@@ -629,7 +614,6 @@ Gabarito: **A**
 Sai a energia limpa, entra o pré‐sal
 Vivemos um tempo em que o fantasma do apagão assombra o já inseguro, pouco competitivo e bamboleante setor industrial
 brasileiro. Pouco a pouco esse fantasma começa também a assustar os incautos cidadãos comuns de nosso país.
-11. Concordância nominal e verbal.
 
 Por um lado, o Brasil possui uma das matrizes elétricas consideradas uma das mais limpas do mundo. Entre 80% e 90% da
 nossa geração elétrica vêm de fontes renováveis. Segundo o Relatório de Conjuntura dos Recursos Hídricos no Brasil – da
@@ -675,7 +659,6 @@ Gabarito: **D**
 > 1,7% do povo aceitam aceita a Copa do Mundo no Brasil.
 > O numeral é menor que 2, então leva o verbo para o singular. O núcleo do determinante é “povo”, que também leva o
 > verbo para o singular. Logo, é impossível o verbo concordar no plural.
-> 11. Concordância nominal e verbal.
 >
 > Gabarito letra D.
 > 11.9 Questões Comentadas - Sujeito Composto - FGV
@@ -693,7 +676,7 @@ estabelecem entre si qualquer relação de concordância são:
 - **B)** atendimento público;
 - **C)** alguém espera;
 - **D)** horário regulamentar;
-- **E)** mais cedo. 11. Concordância nominal e verbal. ✅
+- **E)** mais cedo. ✅
 
 Gabarito: **E**
 
@@ -788,7 +771,6 @@ Gabarito: **C**
 > e) CORRETO. E como arquitetura portuguesa, nesse caso, cumpre reconhecer a de característica ou de estilo
 > barroco”. - No trecho optou-se pela concordância do adjetivo "barroco" com o substantivo "estilo". Lembre-se de que
 > quando um adjetivo se refere a dois substantivos com gêneros diferentes, a concordância pode ser estabelecida com o
-> 11. Concordância nominal e verbal.
 >
 > substantivo mais próximo ou com a flexão do adjetivo no masculino plural para concordar com ambos os
 > substantivos.
@@ -800,7 +782,7 @@ Gabarito: **C**
 Assinale a frase em que a palavra sublinhada está empregada corretamente.
 
 - **A)** Chegamos meios cansados.
-- **B)** Ela estava meia abatida. 11. Concordância nominal e verbal.
+- **B)** Ela estava meia abatida.
 - **C)** As frutas estavam meio caras. ✅
 - **D)** Nos meio tempos, os times mudam.
 - **E)** Ficaram todos meios tristes com o ocorrido.
@@ -831,7 +813,6 @@ Gabarito: **E**
 > O "mesmo", aqui, funciona como um pronome demonstrativo, com valor de reforço, ênfase, normalmente ligado e
 > fazendo concordância com um pronome pessoal ou termo indicativo de pessoa: ti mesma (a), nós mesmos (b), ela
 > mesma (c e d).
-> 11. Concordância nominal e verbal.
 >
 >
 > O único erro está na E, por falta de concordância:
@@ -873,7 +854,6 @@ Gabarito: **E**
 > vírgula entre o sujeito e o verbo, o que faria a questão estar errada também. Infelizmente, é comum a banca trazer
 > gabaritos discutíveis ou flagrantemente equivocados.
 > Gabarito letra *E.
-> 11. Concordância nominal e verbal.
 
 ### Q30 · #4001505017 · FGV Consultor Técnico Legislativo - Contador (CM São Paulo/SP) 2024 · sem resposta
 
@@ -905,7 +885,6 @@ Gabarito: **A**
 > Nos é permitido.
 > [ISSO] Nos é permitido .
 >
-> 11. Concordância nominal e verbal.
 >
 > Gabarito letra A.
 
@@ -1010,13 +989,11 @@ Gabarito: **E**
 > Nas letras A e B, temos concordância nominal, o adjetivo se flexiona para o plural porque o substantivo está no plural.
 > Nas letras C e D, temos concordância verbal, pois o verbo se flexiona na terceira pessoa do plural para concordar com
 > o sujeito.
-> 11. Concordância nominal e verbal.
 >
 > Em “milhares de anos” não nenhum termo se flexionando para concordar, a relação é de mera ligação por meio de
 > preposição. Gabarito letra E.
 > Referências e links deste capítulo
 > 1 https://www.instagram.com/p/DOvidimDmDy/?igsh=M2hjNWN0cTgxYzl0%0A
-> 11. Concordância nominal e verbal.
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -1029,7 +1006,6 @@ Gabarito: **E**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 11. Concordância nominal e verbal.
 
 ## Sujeito composto e verbos impessoais (haver, fazer) (5)
 
@@ -1043,7 +1019,7 @@ Na frase “A aviação e o rádio nos aproximou” há um mesmo tipo de erro gr
 - **B)** “Neste mesmo instante, a minha voz chega a milhares de pessoas pelo mundo afora.”
 - **C)** “Milhões de desesperados: homens, mulheres, criancinhas, vítimas de um sistema que tortura seres humanos e encarcera inocentes.”
 - **D)** “Aos que podem me ouvir eu digo: não desespereis!”
-- **E)** “A desgraça que tem caído sobre nós não é mais do que o produto da cobiça em agonia, da amargura de homens que temem o avanço do progresso humano.” 11. Concordância nominal e verbal.
+- **E)** “A desgraça que tem caído sobre nós não é mais do que o produto da cobiça em agonia, da amargura de homens que temem o avanço do progresso humano.”
 
 Gabarito: **A**
 
@@ -1095,7 +1071,6 @@ Gabarito: **E**
 > O detalhe seria perceber que o plural seria “quaisquer” e que “autorização”, “autores” e “texto qualquer” não deveriam
 > ir ao plural, pois a concordância não obriga a flexão do verbo para acompanhar o sujeito ou dos termos adjetivos para
 > acompanhar os seus substantivos. Não há regra de concordância que obrigue a flexionar esses termos. Por isso, não
-> 11. Concordância nominal e verbal.
 >
 > faz muito sentido que o plural de “O copo de vinho é bom” é “Os copos DE VINHOS são bons”. O adjunto não tem
 > que ir ao plural. Gabarito letra E.
@@ -1132,7 +1107,6 @@ Gabarito: **E**
 > B) A capa dos livros da coleção, por ser vermelho-escura, atraía a atenção dos clientes da
 > livraria.
 > C) Os sapatos marrons e as bolsas areias combinavam razoavelmente.
-> 11. Concordância nominal e verbal.
 >
 > D) Os automóveis da companhia eram todos eles, por uma questão de uniformidade, azul-
 > claros.
@@ -1191,7 +1165,6 @@ Gabarito: **C**
 > A letra D está incorreta.
 > d) “o número de residências com computador teve a primeira leve queda em 2014, de 49,5% para 49,2%”;
 > A letra E está incorreta.
-> 11. Concordância nominal e verbal.
 >
 > e) “o número de crianças em situação de trabalho infantil era quase o triplo do número atual”.
 

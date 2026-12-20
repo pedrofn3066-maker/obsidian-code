@@ -1,6 +1,6 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 999810823
 caderno: "Estratégia RFB · 1. Ortografia. Acentuação gráfica"
 materia: Língua Portuguesa
@@ -50,7 +50,6 @@ Gabarito: **D**
 > D) a dupla grafia de uma mesma palavra: alevantar/levantar.
 > A grafia não é dupla, "levantar" é a única forma correta.
 > As demais são autoexplicativas e trazem exemplos adequados que a banca utiliza em outras questões.
-> 1. Ortografia. Acentuação gráfica.
 >
 > Gabarito letra D.
 
@@ -84,7 +83,6 @@ Gabarito: **D**
 > Para assistir ao vídeo correspondente, acesse o LDI.
 > Encontros Vocálicos
 > DITONGO (V + sv ou sv + V)
-> 1. Ortografia. Acentuação gráfica.
 >
 > O ditongo é o encontro de dois sons vocálicos na mesma sílaba. Pode ser uma vogal seguida de
 > uma semivogal (V + sv: SAi, MEu, CÉu, ImóvEis, sAudade, vAidade) ou uma semivogal seguida
@@ -107,6 +105,7 @@ Gabarito: **D**
 > De modo contrário, no ditongo decrescente, primeiro temos a vogal (forte), seguida da
 > semivogal (fraca), de modo que a entonação “decresce”.
 > Ex: jóquEi, fôssEis, imóvEis, manAus, azEite, sAudade, vAidade, pAisagem, mEu, flUido
+> (ditongos orais), cÃimbra, amAm, bebEm, sótÃo (ditongos nasais).
 > […]
 
 ### Q3 · #4002057361 · FGV Agente de Serviços de Segurança Patrimonial (Pref Canaã dos Carajás/PA) 2025 · sem resposta
@@ -137,7 +136,6 @@ Gabarito: **A**
 > D) Camundongo não tem acento porque é paroxítona terminada em O. Acentuam-se todas as paroxítonas, EXCETO
 > as terminadas em A(s), E(s), O(s), EM, ENS.
 > A letra E está incorreta.
-> 1. Ortografia. Acentuação gráfica.
 >
 > E) Força não tem acento porque é uma paroxítona terminada em A. Acentuam-se todas as paroxítonas, EXCETO as
 > terminadas em A(s), E(s), O(s), EM, ENS.
@@ -160,7 +158,6 @@ Gabarito: **E**
 > [!quote]- Comentário do professor (Estratégia)
 > Ca-lú-nia e plá-gio são paroxítonas terminadas em ditongo, logo são acentuadas pela mesma regra. Também está
 > nessa regra a palavra história.
-> 1. Ortografia. Acentuação gráfica.
 >
 > Indébita, crônicas e veículo são proparoxítonas.
 > Co-í-ba e a-tri-bu-í-dos são acentuadas pela regra do hiato.
@@ -178,7 +175,7 @@ pela mesma regra.
 - **A)** Lua
 - **B)** Marejado
 - **C)** Caju ✅
-- **D)** Ideia 1. Ortografia. Acentuação gráfica.
+- **D)** Ideia
 - **E)** Rochedo
 
 Gabarito: **C**
@@ -222,8 +219,6 @@ As palavras do texto acentuadas pela mesma regra de acentuação gráfica são
 Gabarito: **A**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 1. Ortografia. Acentuação gráfica.
->
 > Vamos fazer por exclusão:
 > b) frequências (paroxítona terminada em ditongo)/ destruídas (regra do hiato).
 > c) responsável / média (paroxítona terminada em ditongo).
@@ -273,8 +268,6 @@ A palavra abaixo cujo acento pode deixar de existir porque existe a mesma palavr
 Gabarito: **B**
 
 > [!quote]- Comentário do professor (Estratégia)
-> 1. Ortografia. Acentuação gráfica.
->
 > Questão difícil. Era necessário saber que existe o verbo: (con.fe.ren.ci. ar)
 > Trocar ideias; discutir ou tratar em conferência; ter conferência.
 > Então, conferencia é a terceira pessoa do singular desse verbo.
@@ -360,7 +353,6 @@ continuam usando aviões da FAB para passear e se criminosos estão soltos, algu
 participando de comissões no Congresso.
 3 – A sociedade quer estabilidade econômica: para a percepção do cidadão comum, os 20 centavos pesaram como mais um
 sinal de que a economia está saindo do controle. A percepção do aumento da inflação é crescente em todas as classes
-1. Ortografia. Acentuação gráfica.
 
 sociais; em última análise, este será o fator determinante dos rumos da crise a médio prazo, já que não há discurso ou
 propaganda que camufle a corrosão do poder de compra das pessoas, sobretudo daquelas recentemente incorporadas à
@@ -420,7 +412,6 @@ Gabarito: **E**
 > A letra B está incorreta.
 > CÁtedra / faCEta.
 > A letra C está incorreta.
-> 1. Ortografia. Acentuação gráfica.
 >
 >  ÍNterim / rubrica (não é “rúbrica").
 > A letra D está incorreta.
@@ -484,7 +475,6 @@ Em um país que bateu o recorde histórico de homicídios em 2012, discutir solu
 Naquele ano, mais de 55 mil pessoas morreram – uma média de 154 mortes por dia. Os dados são do Mapa da Violência, que
 tem como base o Sistema de Vigilância em Saúde do Ministério da Saúde. O estudo do Instituto Avante Brasil constatou,
 ainda, que a taxa de homicídios também alcançou o patamar mais elevado, com 29 casos por 100 mil habitantes. O índice
-1. Ortografia. Acentuação gráfica.
 
 considerado "não epidêmico" pela Organização Mundial da Saúde, da ONU, é de 10 mortes para cada grupo de 100 mil
 habitantes.
@@ -530,8 +520,6 @@ centenas de pontos luminosos). Um bebé pequeno não consegue acompanhar a veloc
 cortes constantes de luz e de som, sendo estes ansiogénicos. Os bebés avaliam a sua segurança através dos ritmos, das
 rotinas, da tranquilidade, assim, qualquer presença disrítmica, como a da televisão, será geradora de ansiedade, aumentando o
 choro e dificultando o sono. (CAROLINA Albino, Sapolifestyle)
-
-1. Ortografia. Acentuação gráfica.
 
 “Os bebés têm uma necessidade muito grande de interação.” Sobre os acentos e sinais gráficos presentes nas palavras desse
 segmento do texto 2, a afirmação correta é:
@@ -612,7 +600,6 @@ Mas há casos em que a alternativa para as coisas como estão é conhecida. Já 
 bem como ela é. Por exemplo: a alternativa de um país sem políticos, ou com políticos cerceados por um poder mais alto e
 armado. Tivemos vinte anos desta alternativa e quem tem saudade dela precisa ser constantemente lembrado de como foi.
 Não havia corrupção? Havia, sim, não havia era investigação pra valer. Havia prepotência, havia censura à imprensa, havia a
-1. Ortografia. Acentuação gráfica.
 
 Presidência passando de general para general sem consulta popular, repressão criminosa à divergência, uma política
 econômica subserviente a um “milagre” econômico enganador. Quem viveu naquele tempo lembra que as ordens do dia nos
@@ -654,7 +641,6 @@ Gabarito: **E**
 > oxítona e paroxítona é outro tipo de classificação, baseada na posição da sílaba tônica. Então,
 > por exemplo, a palavra “a-ça-í” é uma oxítona, mas traz um hiato na separação entre “a” e “i”.
 > Acentuação Do Hiato
-> 1. Ortografia. Acentuação gráfica.
 >
 > Regra:  Devemos acentuar o “i” e o “u” tônicos, em hiato com vogal ou ditongo anterior,
 > formando sílaba sozinhos ou com s: caí, faísca, Paraíba, egoísta, ruído, saúde, saúva, balaústre.
@@ -724,7 +710,6 @@ Gabarito: **A**
 > A alternativa correta está logo na letra A, pois cons-tru-í-ram é acentuada pela regra do hiato.
 > b) irá – oxítona terminada em A
 > c) métodos - proparoxítona
-> 1. Ortografia. Acentuação gráfica.
 >
 > d) dá - é um monossílabo tônico terminado em A
 > e) gás – monossílabo tônico terminado em A
@@ -753,7 +738,6 @@ Gabarito: **A**
 > 
 > Para assistir ao vídeo correspondente, acesse o LDI.
 > Acentos Diferenciais
-> 1. Ortografia. Acentuação gráfica.
 >
 > 2) Pôr (verbo) Vs. Por (preposição)
 > 3) Têm e vêm (plural) Vs. Tem e Vem (singular)
@@ -767,11 +751,15 @@ Gabarito: **A**
 > pera (a fruta) e pera (preposição arcaica)
 > A primeira palavra desses pares costumava ter acento, agora não tem mais!
 > #VamosPraticar#
-> 1. Ortografia. Acentuação gráfica.
 >
 > Prefeitura de Bela Vista de Goiás - GO / 2026
 > Analise as alternativas abaixo e marque aquela na qual todas as palavras são acentuadas
 > por serem monossílabas tônicas:
+> A) já, só, pó.
+> B) baú, alô, jaú.
+> C) sabiá, júri, póde.
+> D) pêra, pêlo, aí.
+> Comentário:
 > […]
 
 ### Q23 · #1635695790 · FGV Analista Judiciário Analista de Sistemas - Telecomunicações (TJ PI) 2015 · sem resposta
@@ -800,7 +788,6 @@ Gabarito: **B**
 > d) INCORRETO. A forma “enfim" deve ser grafada em uma única palavra.
 > e) INCORRETO. A forma “dos demais" tem sentido de “dos outros”.
 > Gabarito letra B.
-> 1. Ortografia. Acentuação gráfica.
 >
 > 1.6.2 Questões Comentadas - Acentos Diferenciais -
 > Cebraspe
@@ -865,7 +852,6 @@ Gabarito: **E**
 AS DOZE BACTÉRIAS MAIS AMEAÇADORAS
 “Pela segunda vez em apenas cinco meses, a Organização Mundial de Saúde (OMS) veio a público para chamar a atenção do
 mundo a respeito da ameaça causada pelas bactérias super-resistentes à ação dos antibióticos. Na semana passada, a
-1. Ortografia. Acentuação gráfica.
 
 entidade divulgou uma lista com doze famílias de microorganismos considerados de alto risco e contra os quais as opções
 terapêuticas estão se esgotando.
@@ -906,7 +892,6 @@ Gabarito: **C**
 > acento por ser oxítona terminada em ditongo aberto ói. Anti-inflacionário recebeu hífen para separação de vogais
 > iguais. Hiperinflação não leva hífen porque o prefixo termina com consoante e a palavra seguinte se inicia por vogal.
 > Gabarito letra C.
-> 1. Ortografia. Acentuação gráfica.
 >
 > 1.7.2 Questões Comentadas - Emprego do Hífen -
 > Cebraspe
@@ -937,7 +922,7 @@ Gabarito: **C**
 
 Assinale o vocábulo que mostra correta grafia.
 
-- **A)** analizar. 1. Ortografia. Acentuação gráfica.
+- **A)** analizar.
 - **B)** democratisar.
 - **C)** concretizar. ✅
 - **D)** gazeificar.
@@ -968,7 +953,7 @@ Entre as opções abaixo, aquela que mostra todos os verbos em ISAR/IZAR grafado
 - **B)** batizar / democratizar / catequizar. ✅
 - **C)** paralizar / deslizar / analisar.
 - **D)** improvizar / amenizar / atualizar.
-- **E)** avizar / alizar / realizar. 1. Ortografia. Acentuação gráfica.
+- **E)** avizar / alizar / realizar.
 
 Gabarito: **B**
 
@@ -1011,7 +996,6 @@ Gabarito: **A**
 
 Texto 2
 Notícia publicada na imprensa na penúltima semana de setembro de 2019:
-1. Ortografia. Acentuação gráfica.
 
 “Tráfico da Rocinha ameaça quem joga lixo na rua
 Bandidos espalham cartazes em área onde houve deslizamentos de terra nas últimas chuvas, alertando moradores para não
@@ -1049,7 +1033,6 @@ Gabarito: **C**
 > Deputados, Terra, Sol, Lua, Netuno, Brasil, Portugal, Austrália, Oceano Atlântico, Cabo das
 > Tormentas...
 > Uso De Letras Maiúsculas E Minúsculas
-> 1. Ortografia. Acentuação gráfica.
 >
 > Se o nome for composto, as iniciais dos componentes se grafam maiúsculas: Pró-Reitoria de
 > Ensino e Graduação, Pós-Graduação em Linguística.
@@ -1062,6 +1045,7 @@ Gabarito: **C**
 > No início de período ou citação. Exclamação, reticências e interrogação também encerram
 > período. Após sinal de dois-pontos, use minúsculas.
 > Nas datas oficiais e nomes de fatos ou épocas históricas, de festas religiosas, de atos
+> solenes e de grandes empreendimentos públicos ou institucionais: Sete de Setembro, Quinze
 > […]
 
 ## Expressões Problemáticas e Homônimos de Alta Frequência (11)
@@ -1100,8 +1084,6 @@ Gabarito: **A**
 ### Q34 · #4001639106 · FGV Programa de Residência - Direito (TJ RJ) 2024 · sem resposta
 
 *Tribunal de Justiça do Estado do Rio de Janeiro* · p. 124
-
-1. Ortografia. Acentuação gráfica.
 
 Assinale a frase em que houve a troca indevida entre onde/aonde.
 
@@ -1146,7 +1128,6 @@ Gabarito: **E**
 
 > [!quote]- Comentário do professor (Estratégia)
 > Em suma, utilizamos “onde” para retomar lugar físico, a preposição relacionada é o “em”:
-> 1. Ortografia. Acentuação gráfica.
 >
 > A casa onde moro é linda.
 > A casa em que moro é linda.
@@ -1188,7 +1169,6 @@ Gabarito: **E**
 > "ao invés de" = ao contrário de (a FGV considera adequado entre antônimos ou entre ideias claramente opostas:
 > Sorriu ao invés de chorar.
 > Gabarito letra E.
-> 1. Ortografia. Acentuação gráfica.
 
 ### Q37 · #4001216787 · FGV Contador Legislativo (CM Taubaté/SP) 2022 · sem resposta
 
@@ -1233,7 +1213,6 @@ Gabarito: **E**
 > A locução interrogativa (equivalente a “por qual motivo” é escrita separadamente:
 > Quem não sabe por que perde, também não sabe por que ganha.
 > Gabarito Letra E
-> 1. Ortografia. Acentuação gráfica.
 
 ### Q39 · #272851221 · FGV Técnico Judiciário - Área Técnico Administrativa (TJ CE) 2019 · sem resposta
 
@@ -1280,7 +1259,6 @@ vestibular, obrigando os alunos a decorar fórmulas matemáticas, afluentes de r
 seus conhecimentos testados e avaliados por notas que não diferenciam as vocações ou interesses individuais. É uma
 avaliação cruel, que prioriza a inteligência da decoreba ao invés da inteligência criativa”.
 “É uma avaliação cruel, que prioriza a inteligência da decoreba ao invés da inteligência criativa”.
-1. Ortografia. Acentuação gráfica.
 
 Nesse segmento do texto, há a correta utilização da expressão “ao invés de”, que é muitas vezes confundida com “em vez
 de”.
@@ -1346,8 +1324,6 @@ Gabarito: **E**
 
 *Prefeitura de Salvador (BA)* · p. 130
 
-1. Ortografia. Acentuação gráfica.
-
 Assinale a frase em que a grafia do vocábulo sublinhado está equivocada.
 
 - **A)** Por que sentimos calafrios?
@@ -1378,7 +1354,7 @@ A frase cuja grafia do vocábulo sublinhado está correta é:
 - **B)** O que é uma erva daninha se não uma planta cujas virtudes ainda não foram descobertas?
 - **C)** Liberdade não é nada se não a distância entre a caça e o caçador.
 - **D)** Se você espera pelo amanhã, o amanhã chega; se não espera pelo amanhã, o amanhã chega. ✅
-- **E)** A civilização nada mais é se não uma camada de pintura que qualquer chuvinha lava. 1. Ortografia. Acentuação gráfica.
+- **E)** A civilização nada mais é se não uma camada de pintura que qualquer chuvinha lava.
 
 Gabarito: **D**
 
@@ -1416,7 +1392,6 @@ Gabarito: **D**
 > http://Re.la.TÓ.rio
 > http://Pi.au
 > http://PÚ.bli.co
-> 1. Ortografia. Acentuação gráfica.
 >
 > 14
 > 15
@@ -1460,7 +1435,6 @@ Gabarito: **D**
 > http://for.TUI.to
 > http://es.sen.ci
 > http://ca.ir
-> 1. Ortografia. Acentuação gráfica.
 >
 > 35
 > 36
@@ -1496,7 +1470,6 @@ Gabarito: **D**
 > http://ÊX.ta.se
 > http://rei.vin.di.car
 > http://po.li.o.mi.e.li
-> 1. Ortografia. Acentuação gráfica.
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -1509,7 +1482,6 @@ Gabarito: **D**
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-> 1. Ortografia. Acentuação gráfica.
 
 ## Mapa de headings
 

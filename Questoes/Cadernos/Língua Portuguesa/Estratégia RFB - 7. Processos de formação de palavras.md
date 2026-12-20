@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 917712179
 caderno: "Estratégia RFB · 7. Processos de formação de palavras"
 materia: Língua Portuguesa
-questoes: 3
+questoes: 5
 banca: "FGV"
-bancas: {"FGV": 3}
+bancas: {"FGV": 5}
 ano_min: 2021
-ano_max: 2025
-fiscal_pct: 33
+ano_max: 2026
+fiscal_pct: 20
 fonte: "inbox/RFB/Portugues-Luccas/md/7. Processos de formação de palavras.md"
 pontos: "[[Questoes/Cadernos/Língua Portuguesa/Estratégia RFB - 7. Processos de formação de palavras]]"
 ---
@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Língua Portuguesa/Estratégia RFB - 7. Processos d
 
 Questões FGV do PDF do curso (`inbox/RFB/Portugues-Luccas/md/7. Processos de formação de palavras.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 3. No mapa de headings: 3.
+Questões: 5. No mapa de headings: 4.
 
-## Formação de palavras: derivação, composição, radicais e afixos (3)
+## Formação de palavras: derivação, composição, radicais e afixos (4)
 
 ### Q1 · #4001049814 · FGV Assistente em Saúde - Cozinheiro Fluvial (Pref Manaus/AM) 2021 · sem resposta
 
@@ -28,7 +28,6 @@ Questões: 3. No mapa de headings: 3.
 “É bastante inconveniente desobedecer às ordens médicas”.
 Nessa frase, a palavra desobedecer mostra o prefixo des- com valor de negação, equivalente a não.
 Assinale a opção em que a palavra sublinhada mostra esse  mesmo valor.
-7. Processos de formação de palavras.
 
 - **A)** O hospital decidiu desmontar o aparelho de raio-X.
 - **B)** Os eleitores desaprovaram a decisão. ✅
@@ -62,7 +61,6 @@ Gabarito: **B**
 > acro- alto, elevado (acrobata, acrofobia)
 > Anexo - Radicais e Afixos
 > Radicais Gregos
-> 7. Processos de formação de palavras.
 >
 > aero- ar (aeronave, aeronauta)
 > agro- campo (agronegócio, agrônomo)
@@ -88,9 +86,44 @@ Gabarito: **B**
 > crono- tempo (cronologia, cronograma)
 > da(c)tilo- dedo (dactilografia, datilografia)
 > deca- dez (Edecaedro, decâmetro)
+> demo- povo (democracia, demográfico)
 > […]
 
-### Q2 · #4001924797 · FGV Auditor de Controle Externo - Tecnologia da Informação - Infraestrutura e Segurança (TCE PI) 2025 · sem resposta
+### Q3 · #7319222391 · FGV AMAZUL 2026 · sem resposta
+
+*AMAZUL* · p. 42
+
+Na frase “Até que tudo se transformou em não”, assinale a alternativa incorreta sobre o
+elemento em destaque.
+
+- **A)** Trata-se de uma palavra substantivada, precedida de preposição.
+- **B)** Originalmente é um advérbio de negação.
+- **C)** Atua, no trecho, como identificador do estado do sujeito.
+- **D)** Mantém sua função original como modificador do verbo. ✅
+- **E)** Sofreu um processo de derivação imprópria.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está incorreta:
+> D) Mantém sua função original como modificador do verbo.
+> Na frase, o “não” atua como predicativo do sujeito e não como adjunto adverbial de negação.
+> Logo, não apresenta sua função original de modificador do verbo.
+> As demais estão corretas:
+> A) Trata-se de uma palavra substantivada, precedida de preposição.
+> Correta. O “não” ocupa função própria de substantivo (no caso, predicativo do sujeito) e está
+> antecedido pela preposição “em”. Assim, torna-se um advérbio substantivado.
+> B) Originalmente é um advérbio de negação.
+> Correta. “não” é advérbio de negação, mas, na frase, está substantivado.
+> C) Atua, no trecho, como identificador do estado do sujeito.
+> Correta. Temos um predicado nominal formado pelo verbo de ligação “transformar-se” e pelo
+> predicativo do sujeito “não”, que indica o estado do sujeito.
+> E) Sofreu um processo de derivação imprópria.
+> Correta. Ocorre derivação imprópria quando uma palavra altera sua classe gramatical sem
+> modificar sua grafia. É o que se observa com o “não” na frase, que deixa de ser advérbio e vira
+> substantivo.
+
+### Q4 · #4001924797 · FGV Auditor de Controle Externo - Tecnologia da Informação - Infraestrutura e Segurança (TCE PI) 2025 · sem resposta
 
 *Tribunal de Contas do Estado do Piauí* · p. 43
 
@@ -104,7 +137,7 @@ Nesse pensamento aparecem três palavras da mesma família: honesto, honestamen
 Assinale a opção que apresenta três palavras que pertencem também a uma mesma família e repetem, respectivamente,
 as mesmas classes gramaticais.
 
-- **A)** legível – legalmente – leitura. 7. Processos de formação de palavras.
+- **A)** legível – legalmente – leitura.
 - **B)** correto – corretamente – correção. ✅
 - **C)** elegível – eleitoralmente – eleitoral.
 - **D)** distinguido – distintamente – distinto.
@@ -129,7 +162,6 @@ Gabarito: **B**
 > “distinto” é adjetivo, não é substantivo; então, não satisfaz o enunciado.
 > A letra E está incorreta.
 > “punibilidade” é substantivo; então, não satisfaz o enunciado
-> 7. Processos de formação de palavras.
 >
 > Gabarito Letra B.
 > #VamosPraticar#
@@ -162,11 +194,11 @@ Gabarito: **B**
 > A) o sufixo -íssima aparece ligado a um substantivo e não a um adjetivo, como de hábito;
 > B) a formação do vocábulo indica intensidade;
 > C) o vocábulo formado indica a noção de quantidade incontável;
-> 7. Processos de formação de palavras.
 >
+> D)  o sufixo utilizado no vocábulo corresponde, por tratar-se de um substantivo, ao sufixo
 > […]
 
-### Q3 · #4001012250 · FGV Perito Criminal 4ª Classe - Engenharia Mecânica (PC AM) 2022 · sem resposta
+### Q5 · #4001012250 · FGV Perito Criminal 4ª Classe - Engenharia Mecânica (PC AM) 2022 · sem resposta
 
 *Polícia Civil do Estado do Amazonas* · p. 48
 
@@ -176,7 +208,7 @@ Assinale a frase em que o estrangeirismo está adequadamente substituído por p
 
 - **A)** O shopping tem horário de funcionamento colocado em pequeno cartaz na porta / loja.
 - **B)** Os comerciantes deviam fazer estudos de marketing, antes de abrirem seus estabelecimentos / economia.
-- **C)** A modelo dizia jamais ter usado shampoo brasileiro, por sua má qualidade / sabonete bactericida. 7. Processos de formação de palavras.
+- **C)** A modelo dizia jamais ter usado shampoo brasileiro, por sua má qualidade / sabonete bactericida.
 - **D)** Os meninos de hoje trocam qualquer atividade por um game / jogo de cartas.
 - **E)** Obtive todas essas informações no site da própria empresa / sítio. ✅
 
@@ -213,7 +245,6 @@ Gabarito: **E**
 > Moto-boy – motobói
 > Pancake – panqueca
 > Penalty – pênalti
-> 7. Processos de formação de palavras.
 >
 > Picnic – piquenique
 > Poker – pôquer
@@ -238,7 +269,6 @@ Gabarito: **E**
 > (D) Os meninos de hoje trocam qualquer atividade por um game / jogo.
 > A letra E está correta.
 > (E) Obtive todas essas informações no site da própria empresa / sítio.
-> 7. Processos de formação de palavras.
 >
 > Denuncie a pirataria
 > Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
@@ -249,7 +279,43 @@ Gabarito: **E**
 > As pessoas que compram os cursos para revenda desenvolvem atividade ilegal, e já estão em curso
 > diversas ações judiciais nos Tribunais de Justiça por este motivo.
 > Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
+> link (ou e-mail) enviado pelos piratas.
 > […]
+
+## (sem heading) (1)
+
+### Q2 · #7173846522 · FGV AL-RO 2026 · sem resposta
+
+*AL-RO* · p. 41
+
+No trecho “e já no parágrafo seguinte caio de boca [...] no saboreio do último barbarismo ouvido
+na esquina”, o processo de formação da palavra sublinhada é
+
+- **A)** a reduplicação.
+- **B)** a derivação prefixal e sufixal.
+- **C)** o hibridismo.
+- **D)** a derivação parassintética.
+- **E)** a conversão. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Conversão, ou mais conhecida como derivação imprópria, consiste na simples mudança na
+> classificação morfológica da palavra, que não sofre nenhuma alteração, mas muda de classe.
+> Uma das formas mais comuns de conversão é a substantivação, que ocorre quando uma
+> palavra que não seja substantivo (adjetivo, advérbio, verbo...) vem antecedida de um
+> determinante (artigo, pronome...), tornando-se um substantivo.
+> “saboreio” é o verbo “saborear” flexionado na 1ª pessoa do singular do presente do indicativo.
+> Mas, na frase do enunciado, ele vem determinado pelo artigo definido “o”: no saboreio. Temos
+> um verbo substantivado.
+> Vejamos as demais:
+> A) a reduplicação (= repetição de parte de uma palavra ou de toda ela com finalidade
+> expressiva / ex: ioiô, reco-reco)
+> B) a derivação prefixal e sufixal (= acréscimo NÃO SIMULTÂNEO de prefixos e sufixos / ex:
+> deslealdade – des + leal + dade)
+> C) o hibridismo (= formação de palavras a partir de radicais de línguas diferentes / ex:
+> automóvel – “auto” do grego + “móvel” do latim)
+> D) a derivação parassintética (= acréscimo SIMULTÂNEO de prefixos e sufixos / ex: envelhecer)
 
 ## Mapa de headings
 
@@ -258,5 +324,6 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
 | 1 | [[P1 - Língua Portuguesa#Formação de palavras: derivação, composição, radicais e afixos]] | #4001049814 | ID |
-| 2 | [[P1 - Língua Portuguesa#Formação de palavras: derivação, composição, radicais e afixos]] | #4001924797 | ID |
-| 3 | [[P1 - Língua Portuguesa#Formação de palavras: derivação, composição, radicais e afixos]] | #4001012250 | ID |
+| 3 | [[P1 - Língua Portuguesa#Formação de palavras: derivação, composição, radicais e afixos]] | #7319222391 | curadoria |
+| 4 | [[P1 - Língua Portuguesa#Formação de palavras: derivação, composição, radicais e afixos]] | #4001924797 | ID |
+| 5 | [[P1 - Língua Portuguesa#Formação de palavras: derivação, composição, radicais e afixos]] | #4001012250 | ID |

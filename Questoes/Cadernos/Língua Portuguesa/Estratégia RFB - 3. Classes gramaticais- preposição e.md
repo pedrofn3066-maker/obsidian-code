@@ -1,15 +1,15 @@
 ---
 tipo: caderno-estrategia
-data: 2026-12-13
+data: 2026-12-20
 idCaderno: 967154035
 caderno: "Estratégia RFB · 3. Classes gramaticais- preposição e"
 materia: Língua Portuguesa
-questoes: 42
+questoes: 55
 banca: "FGV"
-bancas: {"FGV": 42}
+bancas: {"FGV": 55}
 ano_min: 2017
-ano_max: 2025
-fiscal_pct: 19
+ano_max: 2026
+fiscal_pct: 16
 fonte: "inbox/RFB/Portugues-Luccas/md/3. Classes gramaticais- preposição e.md"
 pontos: "[[Questoes/Cadernos/Língua Portuguesa/Estratégia RFB - 3. Classes gramaticais- preposição e]]"
 ---
@@ -17,11 +17,194 @@ pontos: "[[Questoes/Cadernos/Língua Portuguesa/Estratégia RFB - 3. Classes gra
 
 Questões FGV do PDF do curso (`inbox/RFB/Portugues-Luccas/md/3. Classes gramaticais- preposição e.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 42. No mapa de headings: 40.
+Questões: 55. No mapa de headings: 51.
 
-## Conjunções coordenativas, subordinativas e polissemia de conectivos (22)
+## Conjunções coordenativas, subordinativas e polissemia de conectivos (28)
 
-### Q1 · #4002106147 · FGV Analista de Arquivologia (MPU) 2025 · sem resposta
+### Q1 · #7417146259 · FGV TJ-RS 2026 · sem resposta
+
+*TJ-RS* · p. 82
+
+Assinale a frase que mostra uma oposição entre os segmentos que a compõem.
+
+- **A)** Primeiro aprenda a fazer, seja o que for, para depois fazer bem-feito.
+- **B)** A natureza é grande nas grandes coisas, mas é grandiosa nas pequenas coisas. ✅
+- **C)** Basta ver um promontório, uma montanha, um mar e um rio, para ter visto todos.
+- **D)** A grande invenção polivalente de Deus foi o pato. Ele anda, nada e voa. E faz tudo isso mal.
+- **E)** Sê prudente como as serpentes e simples como as pombas.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está correta:
+> B) A natureza é grande nas grandes coisas, mas é grandiosa nas pequenas coisas.
+> Há uma relação de oposição entre as orações, evidenciada pela conjunção adversativa “mas”.
+> CONJUNÇÕES SUBORDINATIVAS
+> Integrantes
+> Adverbiais
+> Que
+> Se
+> Causais
+> Consecutivas
+> Comparativas
+> Conformativas
+> Concessivas
+> Finais
+> Temporais
+> Proporcionais
+>
+> Vejamos o sentido das demais:
+> A) Primeiro aprenda a fazer, seja o que for, para depois fazer bem-feito. (finalidade)
+> C) Basta ver um promontório, uma montanha, um mar e um rio, para ter visto todos.
+> (finalidade)
+> D) A grande invenção polivalente de Deus foi o pato. Ele anda, nada e voa. E faz tudo isso mal.
+> (adição)
+> E) Sê prudente como as serpentes e simples como as pombas. (adição)
+
+### Q2 · #7002812681 · FGV AMAZUL 2026 · sem resposta
+
+*AMAZUL* · p. 83
+
+Insônia infeliz e feliz (Clarice Lispector)
+Sente-se uma coisa que só tem um nome: solidão. Ler? Jamais. Escrever? Jamais. Passa-se um
+tempo, olha-se o relógio, quem sabe são cinco horas. Nem quatro chegaram. Quem estará
+acordado agora? E nem posso pedir que me telefonem no meio da noite, pois posso estar
+dormindo e não perdoar. Tomar uma pílula para dormir? Mas e o vício que nos espreita?
+Ninguém me perdoaria o vício. Então fico sentada na sala, sentindo. Sentindo o quê? O nada. E
+o telefone à mão.
+Mas quantas vezes a insônia é um dom. De repente despertar no meio da noite e ter essa coisa
+rara: solidão. Quase nenhum ruído. Só o das ondas do mar batendo na praia. E tomo café com
+gosto, toda sozinha no mundo. Ninguém me interrompe o nada. É um nada a um tempo vazio e
+rico. E o telefone mudo, sem aquele toque súbito que sobressalta. Depois vai amanhecendo. As
+nuvens se clareando sob um sol às vezes pálido como uma lua, às vezes de fogo puro. Vou ao
+terraço e sou talvez a primeira do dia a ver a espuma branca do mar. O mar é meu, o sol é
+meu, a terra é minha. E sinto-me feliz por nada, por tudo. Até que, como o sol subindo, a casa
+vai acordando e há o reencontro com meus filhos sonolentos.
+LISPECTOR, Clarice. A descoberta do mundo. Rio de Janeiro: Rocco, 1999.
+O texto explora o uso de orações coordenadas assindéticas, que imprimem um ritmo acelerado
+à narrativa. Assinale a opção em que não se observa este uso.
+
+- **A)** Passa-se um tempo, olha-se o relógio, quem sabe são cinco horas. Nem quatro chegaram. Quem estará acordado agora?
+- **B)** E nem posso pedir que me telefonem no meio da noite, pois posso estar dormindo e não perdoar. ✅
+- **C)** Quase nenhum ruído. Só o das ondas do mar batendo na praia.
+- **D)** O mar é meu, o sol é meu, a terra é minha.
+- **E)** Ler? Jamais. Escrever? Jamais.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Orações coordenadas assindéticas são aquelas sem a presença da conjunção coordenativa. Na
+> letra B, temos duas conjunções presentes: “e” (aditiva) e “pois” (explicativa).
+> B) E nem posso pedir que me telefonem no meio da noite, pois posso estar dormindo e não
+> perdoar.
+> As demais não apresentam conjunções.
+
+### Q3 · #7738647651 · FGV IBGE 2026 · sem resposta
+
+*IBGE* · p. 84
+
+Em “Tinha sofrido um corte, bem no meio, enquanto cortava o pernil para a patroa.”, o conectivo
+sublinhado pode ser substituído, sem alteração de sentido, por
+
+- **A)** “depois que”.
+- **B)** “antes de”
+- **C)** “cada vez que”.
+- **D)** “no momento em que”. ✅
+- **E)** “após”.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na frase, “enquanto” exprime a ideia de algo simultâneo, concomitante. São duas ações (“tinha
+> sofrido um corte” e “cortava o pernil”) ocorrendo no mesmo momento. Assim, a conjunção
+> “enquanto” pode ser substituída por “no momento em que” (letra D) que também expressa
+> concomitância.
+> As demais não dão ideia de simultaneidade: “depois que”, “antes de”, “cada vez que”, “após”.
+
+### Q4 · #7932805054 · FGV Prefeitura de São José dos Campos - SP 2026 · sem resposta
+
+*Prefeitura de São José dos Campos - SP* · p. 84
+
+Há uma série de locuções conjuntivas que terminam com o vocábulo “que”.
+Assinale a frase abaixo em que a locução sublinhada tem seu significado erradamente indicado.
+
+- **A)** A gente distorce a forma a fim de que criemos espaço. / finalidade.
+- **B)** O sinal certo de um bom livro é que ele nos agrada cada vez mais à medida que envelhecemos. / tempo.
+- **C)** Todas as palavras são pinos para que nelas se pendurem as ideias. / direção. ✅
+- **D)** Sou a favor da liberdade de pensamento, desde que não se transforme em palavras. / condição.
+- **E)** Escrever é simplesmente um modo de falar sem que interrompam a gente. / modo.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está incorreta:
+> C) Todas as palavras são pinos para que nelas se pendurem as ideias. / direção finalidade.
+> “para que” indica finalidade ou objetivo e equivale a “a fim de que”.
+> As demais alternativas têm o sentido correto:
+> A) A gente distorce a forma a fim de que criemos espaço. / finalidade.
+> Pode ser substituída por “para que”: A gente distorce a forma para que criemos espaço.
+> B) O sinal certo de um bom livro é que ele nos agrada cada vez mais à medida que
+> envelhecemos. / tempo.
+> “à medida que” é uma conjunção originalmente proporcional, porém aqui tem sentido temporal:
+> ... cada vez mais à medida que/ao mesmo tempo que envelhecemos.
+> D) Sou a favor da liberdade de pensamento, desde que não se transforme em palavras. /
+> condição.
+> “desde que” é locução conjuntiva condicional e equivale a: se, caso, contanto que.
+> E) Escrever é simplesmente um modo de falar sem que interrompam a gente. / modo.
+> “sem que” introduz a maneira/jeito de falar: sem interrupções.
+
+### Q5 · #7458322231 · FGV AMAZUL 2026 · sem resposta
+
+*AMAZUL* · p. 85
+
+Na frase “Ele procurava e não via”, o conectivo destacado tem o valor de
+
+- **A)** adição.
+- **B)** alternância.
+- **C)** oposição. ✅
+- **D)** complementariedade.
+- **E)** concomitância.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na frase, a conjunção “e” tem valor de adversidade/oposição e equivale a “mas”, “porém”.
+> Ele procurava e (= mas, porém) não via.
+> Vejamos os conectivos próprios dos demais:
+> A) adição: e, mas também, bem como.
+> B) alternância: ou... ou, ora... ora.
+>
+> D) complementariedade: além disso, ademais.
+> E) concomitância: à medida que, ao mesmo tempo em que.
+
+### Q6 · #7274553369 · FGV IBGE 2026 · sem resposta
+
+*IBGE* · p. 86
+
+Na frase “Antes ela fora surda: não as teria ouvido.”, o conectivo que liga as duas orações,
+mantendo o sentido, é
+
+- **A)** mas.
+- **B)** e.
+- **C)** quando.
+- **D)** se.
+- **E)** dessa forma. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Há uma relação de causa e consequência entre as orações:
+> porque ela fora surda (causa) >> não as teria ouvido (consequência).
+> Como se trata de uma consequência lógica, é possível utilizar conectivos como: logo, por isso,
+> dessa forma. Assim, está correta:
+> E) dessa forma.
+> Vejamos o sentido das demais:
+> A) mas (oposição).
+> B) e (adição).
+> C) quando (tempo).
+> D) se (condicional).
+
+### Q12 · #4002106147 · FGV Analista de Arquivologia (MPU) 2025 · sem resposta
 
 *Ministério Público da União* · p. 93
 
@@ -43,7 +226,7 @@ Gabarito: **A**
 > empregar a conjunção condicional “se”.
 > Gabarito Letra A.
 
-### Q2 · #4001926819 · FGV Auditor Público Interno (CGM Cuiabá/MT) 2025 · sem resposta
+### Q13 · #4001926819 · FGV Auditor Público Interno (CGM Cuiabá/MT) 2025 · sem resposta
 
 *Controladoria-Geral do Município de Cuiabá (MT)* · p. 94
 
@@ -76,7 +259,7 @@ Gabarito: **B**
 > Incorreto.  “elegerem” está no infinitivo, continua em forma reduzida.
 > Gabarito Letra B.
 
-### Q3 · #4001943680 · FGV Perito Criminal - Área I (PC MG) 2025 · sem resposta
+### Q14 · #4001943680 · FGV Perito Criminal - Área I (PC MG) 2025 · sem resposta
 
 *Polícia Civil do Estado de Minas Gerais* · p. 95
 
@@ -107,7 +290,7 @@ Gabarito: **A**
 > A construção expressa uma relação proporcional e não uma ideia de concessão.
 > Gabarito letra A.
 
-### Q4 · #4001505550 · FGV Técnico Tributário (Pref São José dos Campos/SP) 2024 · sem resposta
+### Q15 · #4001505550 · FGV Técnico Tributário (Pref São José dos Campos/SP) 2024 · sem resposta
 
 *Prefeitura de São José dos Campos (SP)* · p. 96
 
@@ -135,7 +318,7 @@ Gabarito: **E**
 >
 > Gabarito letra E.
 
-### Q5 · #4001906303 · FGV Mediador Judicial (TJ RJ) 2024 · sem resposta
+### Q16 · #4001906303 · FGV Mediador Judicial (TJ RJ) 2024 · sem resposta
 
 *Tribunal de Justiça do Estado do Rio de Janeiro* · p. 97
 
@@ -157,7 +340,7 @@ Gabarito: **A**
 > existir, acaba a outra também.
 > Gabarito letra A.
 
-### Q6 · #4001505536 · FGV Técnico Tributário (Pref São José dos Campos/SP) 2024 · sem resposta
+### Q17 · #4001505536 · FGV Técnico Tributário (Pref São José dos Campos/SP) 2024 · sem resposta
 
 *Prefeitura de São José dos Campos (SP)* · p. 97
 
@@ -219,7 +402,7 @@ Gabarito: **B**
 > Comentários:
 > […]
 
-### Q7 · #4001366848 · FGV Técnico Jurídico - Área Judiciaria (TJ RN) 2023 · sem resposta
+### Q19 · #4001366848 · FGV Técnico Jurídico - Área Judiciaria (TJ RN) 2023 · sem resposta
 
 *Tribunal de Justiça do Estado do Rio Grande do Norte* · p. 104
 
@@ -251,7 +434,7 @@ Gabarito: **A**
 > Gabarito letra A.
 > 3. Classes gramaticais preposição e conjunção (reconhecimento, emprego e sentido).
 
-### Q8 · #4001371373 · FGV Analista Judiciário – Tecnologia da Informação - Análise de Sistemas (TJ RN) 2023 · sem resposta
+### Q20 · #4001371373 · FGV Analista Judiciário – Tecnologia da Informação - Análise de Sistemas (TJ RN) 2023 · sem resposta
 
 *Tribunal de Justiça do Estado do Rio Grande do Norte* · p. 105
 
@@ -298,7 +481,7 @@ Gabarito: **A**
 > Gabarito letra A.
 > 3. Classes gramaticais preposição e conjunção (reconhecimento, emprego e sentido).
 
-### Q9 · #4001361246 · FGV Fiscal de Tributos Estaduais (SEFAZ MT) 2023 · sem resposta
+### Q21 · #4001361246 · FGV Fiscal de Tributos Estaduais (SEFAZ MT) 2023 · sem resposta
 
 *Secretaria de Estado da Fazenda de Mato Grosso* · p. 106
 
@@ -330,7 +513,7 @@ Gabarito: **B**
 > "ainda que" expressa uma relação concessiva, não uma consequência.
 > Gabarito letra B.
 
-### Q10 · #4001361226 · FGV Fiscal de Tributos Estaduais (SEFAZ MT) 2023 · sem resposta
+### Q22 · #4001361226 · FGV Fiscal de Tributos Estaduais (SEFAZ MT) 2023 · sem resposta
 
 *Secretaria de Estado da Fazenda de Mato Grosso* · p. 106
 
@@ -373,7 +556,7 @@ Gabarito: **A**
 > https://pantheon.ufrj.br/bitstream/11422/6121/1/613532.pdf
 > Gabarito letra A.
 
-### Q11 · #4001334626 · FGV Oficial de Promotoria I (MP SP) 2023 · sem resposta
+### Q23 · #4001334626 · FGV Oficial de Promotoria I (MP SP) 2023 · sem resposta
 
 *Ministério Público do Estado de São Paulo* · p. 107
 
@@ -404,7 +587,7 @@ Gabarito: **E**
 > relação de causa e efeito, pois não temos relações naturais/físicas/científicas.
 > Gabarito letra E.
 
-### Q12 · #4001333409 · FGV Técnico Bancário (BANESTES) 2023 · sem resposta
+### Q24 · #4001333409 · FGV Técnico Bancário (BANESTES) 2023 · sem resposta
 
 *Banco do Estado do Espírito Santo* · p. 108
 
@@ -436,7 +619,7 @@ Gabarito: **B**
 > Nas demais, temos relação de motivação e ação.
 > Gabarito letra B.
 
-### Q13 · #4001333402 · FGV Técnico Bancário (BANESTES) 2023 · sem resposta
+### Q25 · #4001333402 · FGV Técnico Bancário (BANESTES) 2023 · sem resposta
 
 *Banco do Estado do Espírito Santo* · p. 109
 
@@ -461,7 +644,7 @@ Gabarito: **A**
 > respostas a outras ideias contrárias.
 > Gabarito letra A.
 
-### Q14 · #4001221631 · FGV Recepcionista Legislativo (CM Taubaté/SP) 2022 · sem resposta
+### Q26 · #4001221631 · FGV Recepcionista Legislativo (CM Taubaté/SP) 2022 · sem resposta
 
 *Câmara Municipal de Taubaté (SP)* · p. 109
 
@@ -485,7 +668,7 @@ Gabarito: **B**
 > Entendo que a letra C também está correta, já que o atraso é o efeito de perder o ônibus.
 > Gabarito Letra B
 
-### Q15 · #4001215213 · FGV Agente de Segurança Penitenciário (SEJUSP MG) 2022 · sem resposta
+### Q27 · #4001215213 · FGV Agente de Segurança Penitenciário (SEJUSP MG) 2022 · sem resposta
 
 *Secretaria de Estado de Justiça e Segurança Pública de Minas Gerais* · p. 110
 
@@ -500,7 +683,7 @@ Assinale a opção que apresenta a frase em que a lacuna foi preenchida com o co
 
 Gabarito: **A**
 
-### Q16 · #4001215226 · FGV Agente de Segurança Penitenciário (SEJUSP MG) 2022 · sem resposta
+### Q28 · #4001215226 · FGV Agente de Segurança Penitenciário (SEJUSP MG) 2022 · sem resposta
 
 *Secretaria de Estado de Justiça e Segurança Pública de Minas Gerais* · p. 110
 
@@ -516,7 +699,7 @@ Assinale a frase abaixo que não contém uma estrutura comparativa.
 
 Gabarito: **D**
 
-### Q17 · #4001173620 · FGV Soldado 2ª Classe (PM SP) 2022 · sem resposta
+### Q29 · #4001173620 · FGV Soldado 2ª Classe (PM SP) 2022 · sem resposta
 
 *Polícia Militar do Estado de São Paulo* · p. 111
 
@@ -551,7 +734,7 @@ Gabarito: **D**
 > irritação dos japoneses é a consequência que ocorre após a má educação (causA).
 > Gabarito Letra D
 
-### Q18 · #4001240287 · FGV Professor de Educação Básica e Profissional - Sociologia (SEAD AP) 2022 · sem resposta
+### Q30 · #4001240287 · FGV Professor de Educação Básica e Profissional - Sociologia (SEAD AP) 2022 · sem resposta
 
 *Secretaria de Estado de Administração do Amapá* · p. 111
 
@@ -572,7 +755,7 @@ Gabarito: **E**
 >
 > Gabarito Letra E
 
-### Q19 · #4001032803 · FGV Secretário Assistente (MP GO) 2022 · sem resposta
+### Q31 · #4001032803 · FGV Secretário Assistente (MP GO) 2022 · sem resposta
 
 *Ministério Público do Estado de Goiás* · p. 112
 
@@ -624,7 +807,7 @@ Gabarito: **A**
 > Incorreta; "caso" indica condição.
 > Gabarito letra A.
 
-### Q20 · #4001012251 · FGV Perito Criminal 4ª Classe - Engenharia Mecânica (PC AM) 2022 · sem resposta
+### Q32 · #4001012251 · FGV Perito Criminal 4ª Classe - Engenharia Mecânica (PC AM) 2022 · sem resposta
 
 *Polícia Civil do Estado do Amazonas* · p. 113
 
@@ -648,7 +831,7 @@ Gabarito: **B**
 > Dessa forma, não caberia utilizar conectivos indicativos de oposição (mas, embora, contudo, ainda que).
 > Gabarito letra B.
 
-### Q22 · #554066149 · FGV Oficial de Justiça (TJ RS) 2020 · sem resposta
+### Q35 · #554066149 · FGV Oficial de Justiça (TJ RS) 2020 · sem resposta
 
 *Tribunal de Justiça do Estado do Rio Grande do Sul* · p. 118
 
@@ -679,7 +862,7 @@ Gabarito: **E**
 > substituir o "mas" sem qualquer problema.
 > Gabarito: letra E.
 
-### Q23 · #329737130 · FGV Agente de Salvamento Aquático (Pref Salvador/BA) 2019 · sem resposta
+### Q36 · #329737130 · FGV Agente de Salvamento Aquático (Pref Salvador/BA) 2019 · sem resposta
 
 *Prefeitura de Salvador (BA)* · p. 119
 
@@ -705,9 +888,197 @@ Gabarito: **A**
 > relação lógica entre os dois segmentos sublinhados é a de simultaneidade temporal. Gabarito: letra A.
 > 3.6 Questões Comentadas - Preposição - FGV
 
-## (sem heading) (2)
+## Critérios FGV de reescritura: correção gramatical × sentido × coerência (3)
 
-### Q21 · #4001046675 · FGV Assistente em Saúde - Cozinheiro Fluvial (Pref Manaus/AM) 2021 · sem resposta ⚠️ figura
+### Q7 · #7926913493 · FGV Prefeitura de São José dos Campos - SP 2026 · sem resposta
+
+*Prefeitura de São José dos Campos - SP* · p. 86
+
+Observe atentamente o texto a seguir:
+
+Fonte: https://blogdoaftm.com.br/wp-content/ uploads/2024/05/5267.jpg acesso em: 6.10.25
+No balão de fala da personagem, há a seguinte constatação: Aqui em casa não convivemos com
+insegurança alimentar, mas não sei se a nossa comida é muito segura. Assinale, dentre as
+opções a seguir, a única em que se reescreve esse período, mantendo-se sua ideia principal.
+
+- **A)** Embora não convivamos com insegurança alimentar, não sei se nossa comida é muito segura. ✅
+- **B)** Não sei se a nossa comida é muito segura porque não convivemos com insegurança alimentar.
+- **C)** Nossa comida não é muito segura, porém não convivemos com insegurança alimentar.
+- **D)** Como não convivemos com insegurança alimentar, não sei se nossa comida é muito segura.
+- **E)** Não convivemos com insegurança alimentar, então não sei se nossa comida é muito segura.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Está correta:
+> A) Embora não convivamos com insegurança alimentar, não sei se nossa comida é muito
+> segura.
+> Na frase original, há uma relação de oposição, sinalizada pela conjunção adversativa “mas”. Na
+> letra A, “embora” é conjunção concessiva e mantém esse contraste entre as orações.
+> B) Incorreta. “porque” é conjunção explicativa/causal; não mantém a ideia de oposição.
+> C) Incorreta. “porém” é conjunção adversativa, mas houve mudança de sentido. A retirada do
+> “não sei” acaba dando certeza quanto à insegurança da comida.
+> D) Incorreta. “como” introduz uma ideia de causa. Mudança de sentido.
+> E) Incorreta. “então” dá ideia de conclusão. Mudança de sentido.
+
+### Q11 · #7572809134 · FGV TJ-RS 2026 · sem resposta
+
+*TJ-RS* · p. 90
+
+Um dos conselhos para quem deseja escrever bem é, atualmente, preferir a concisão,
+eliminando os excessos, as repetições e a prolixidade. As frases a seguir mostram esse tipo de
+problema no segmento sublinhado.
+Assinale a frase em que a modificação foi feita de forma adequada.
+
+- **A)** As empresas admitiram novos funcionários com o objetivo de maior rapidez na produção. / para ✅
+- **B)** O chefe declarou que iria aumentar os salários sob a condição de que os empregados passassem a chegar na hora devida. / já que
+- **C)** Estávamos todos com pressa e em consequência dessa aceleração, a produção ficou de baixa qualidade. / apesar disso
+- **D)** Meu neto lia os jornais com extremo cuidado para procurar sua classificação nas provas vestibulares. / desatento
+- **E)** Eu fumo porque, neste momento não tenho mais que me preocupar com isso. / então
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na letra A, “com o objetivo de” tem o sentido de finalidade e pode ser substituída por uma
+> única preposição: para. São quatro palavras sendo substituídas por uma única; isso contribui
+> para a concisão.
+> A) As empresas admitiram novos funcionários para maior rapidez na produção.
+> B) O chefe declarou que iria aumentar os salários sob a condição de que os empregados
+> passassem a chegar na hora devida. / já que
+> “já que” é locução conjuntiva causal; não é possível efetuar a substituição.
+> C) Estávamos todos com pressa e em consequência dessa aceleração, a produção ficou de
+> baixa qualidade. / apesar disso
+> “em consequência dessa aceleração” tem ideia de consequência/resultado lógico; “apesar
+> disso” exprime concessão. Há mudança de sentido.
+> D) Meu neto lia os jornais com extremo cuidado para procurar sua classificação nas provas
+> vestibulares. / desatento
+> “com extremo cuidado” é o exato oposto de “desatento”.
+> E) Eu fumo porque, neste momento não tenho mais que me preocupar com isso. / então
+> “neste momento” tem valor temporal; “então” exprime consequência.
+
+### Q18 · #7715688165 · FGV SEFAZ-MT 2023 · sem resposta
+
+*SEFAZ-MT* · p. 103
+
+"Trabalhar pelo preço oferecido por outro e para o lucro deste, sem interesse algum pelo
+trabalho sendo preço do trabalho ajustado pela competição hostil, com um lado pedindo o mais
+possível e o outro pagando o menos que puder -, não é, mesmo quando os salários são
+elevados, um estado satisfatório para seres humanos de inteligência cultivada, que deixaram de
+julgar-se inferiores àqueles a quem servem." John Stuart Mill (1848)
+Todos os segmentos sublinhados foram substituídos por outros de mesmo sentido; assinale a
+opção em que a substituição proposta modifica o sentido original ou fica estruturalmente
+inadequada.
+
+- **A)** e para o lucro deste / e para o seu lucro.
+- **B)** sem interesse algum pelo trabalho / desinteressado pelo trabalho.
+- **C)** pela competição hostil/ por meio de uma competição hostil.
+- **D)** mesmo quando os salários são elevados / ainda que os salários fossem elevados. ✅
+- **E)** àqueles a quem servem / aos patrões.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Pessoal, nessa aqui, sejamos objetivos:
+> "mesmo quando" indica concessão e tempo; "ainda que" indica apenas concessão. Já houve
+> modificação do sentido original.
+>
+> Nas demais, evidentemente, as formas são equivalentes e não há problema estrutural.
+> A) "de" indica posse, assim como "seu"
+> B) "sem" indica negação, ausência, assim como o prefixo "des"
+> C) "por" indica meio, assim como "por meio de"
+> E) pelo contexto, inferimos que servem justamente "aos patrões".
+
+## Período composto: orações reduzidas × desenvolvidas e valores adverbiais (1)
+
+### Q8 · #7382954846 · FGV Prefeitura de São José dos Campos - SP 2026 · sem resposta
+
+*Prefeitura de São José dos Campos - SP* · p. 88
+
+Leio no jornal a notícia de que um homem morreu de fome. Um homem de cor branca, trinta
+anos presumíveis, pobremente vestido, morreu de fome, sem socorros, em pleno centro da
+cidade, permanecendo deitado na calçada durante setenta e duas horas, para finalmente
+morrer de fome.
+Dentre as opções a seguir, assinale aquela que reescreve a oração sublinhada no primeiro
+parágrafo do texto acima, mantendo-se o sentido que ela expressa no contexto do período.
+
+- **A)** a fim de que finalmente morresse de fome.
+- **B)** depois de finalmente morrer de fome.
+- **C)** assim que finalmente morrera de fome.
+- **D)** quando finalmente morresse de fome.
+- **E)** até que finalmente morreu de fome. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na frase original, “para” não tem ideia de finalidade/objetivo, mas sim de consequência lógica,
+> de resultado. Assim, manteria o sentido original a letra E:
+> E) até que finalmente morreu de fome.
+> O “até que” aponta para a consequência/resultado da ação do homem estendido no chão por
+> 72h: morrer de fome.
+> A) Incorreta. “a fim de que” dá ideia de finalidade e não de consequência.
+> B) Incorreta. “depois de” inverte a ordem das ações. No original, o homem fica estendido por 72
+> horas para depois morrer de fome. Na reescrita da B, o homem morre de fome para depois
+> ficar estendido por 72h.
+> C) Incorreta. “morrera” é pretérito mais-que-perfeito do indicativo e serve para indicar uma
+> ação passada anterior à outra também do passado. Isso também inverteria a ordem da frase
+> original.
+> D) Incorreta. “morresse” está conjugado no subjuntivo e dá ideia de hipótese, de algo incerto.
+> Muda o sentido original.
+
+## (sem heading) (4)
+
+### Q9 · #7004448117 · FGV IBGE 2026 · sem resposta
+
+*IBGE* · p. 88
+
+Sobre a frase “Estava feliz, apesar do cansaço”, assinale a afirmativa correta.
+
+- **A)** A alteração da ordem da oração destacada na frase implica mudança de sentido.
+- **B)** A oração destacada estabelece relação de coordenação em relação à primeira.
+- **C)** A oração destacada veicula a ideia de concessão.
+- **D)** O conectivo “apesar de” pode ser substituído, sem alteração de sentido por “em virtude de”.
+- **E)** A oração destacada completa o sentido da primeira oração.
+
+Gabarito: anulada
+
+> [!quote]- Comentário do professor (Estratégia)
+> No gabarito preliminar, a resposta era a letra C:
+> C) A oração destacada veicula a ideia de concessão.
+> “apesar de” é locução conjuntiva que exprime a ideia de concessão e equivale a “embora”,
+> “mesmo que”. Logo, estaria correta, porém, no gabarito definitivo, a questão foi anulada pela
+> banca FGV. Possivelmente a banca anulou a questão por chamar o segmento sublinhado de
+> oração, sendo que não há a presença de verbo. Logo, não se trata de oração, mas de um
+> adjunto adverbial.
+
+### Q10 · #7744609970 · FGV AL-RO 2026 · sem resposta
+
+*AL-RO* · p. 89
+
+Assinale a opção em que há erro na classificação gramatical do termo sublinhado.
+
+- **A)** Meu irmão chegou cansado de viagem / advérbio. ✅
+- **B)** Como estivesse atrasado, acabou perdendo o avião / conjunção.
+- **C)** Apesar de muito esforço, não conseguiu passar no concurso / locução prepositiva.
+- **D)** Um ciclone inesperado atingiu Rio Bonito do Iguaçu, no estado do Paraná / adjetivo.
+- **E)** Em 99% das casas e do comércio da cidade, a energia que foi cortada já foi restabelecida / pronome.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Na letra A, “cansado” é adjetivo e caracteriza o substantivo “irmão”, atuando como predicativo
+> do sujeito. Indica o estado em que “Meu irmão” chegou.
+> As demais alternativas apresentam corretamente a classe de palavras:
+> B) “como” é conjunção subordinativa adverbial causal:
+> Como estivesse atrasado, acabou perdendo o avião
+> Já que estivesse (estava) atrasado, acabou perdendo o avião
+> OBS: Não estranhe. Nessa frase, temos uma construção culta mais rara, em que a forma
+> “estivesse”, no pretérito imperfeito do subjuntivo, equivale a “estava”.
+> C) “apesar de” é locução prepositiva com sentido de concessão.
+> D) “inesperado” é adjetivo e caracteriza o substantivo “ciclone”.
+>
+> E) “que” é pronome relativo e retoma o termo antecedente “energia”.
+
+### Q33 · #4001046675 · FGV Assistente em Saúde - Cozinheiro Fluvial (Pref Manaus/AM) 2021 · sem resposta ⚠️ figura
 
 *Prefeitura de Manaus (AM)* · p. 114
 
@@ -767,7 +1138,7 @@ Gabarito: **E**
 > segundo retoma “trilho”.
 > […]
 
-### Q41 · #51114220 · FGV Técnico Tributário (SEFIN RO) 2017 · sem resposta ⚠️ figura
+### Q54 · #51114220 · FGV Técnico Tributário (SEFIN RO) 2017 · sem resposta ⚠️ figura
 
 *Secretaria de Estado da Fazenda de Rondônia* · p. 137
 
@@ -810,9 +1181,54 @@ Gabarito: **C**
 > equipamentos.
 > Gabarito letra C.
 
-## Preposições: essenciais × acidentais e valor relacional × nocional (FGV) (17)
+## Preposições: essenciais × acidentais e valor relacional × nocional (FGV) (18)
 
-### Q24 · #4002130664 · FGV Analista do Ministério Público - Área Processual (MP RJ) 2025 · sem resposta
+### Q34 · #7702589222 · FGV PM SP 2022 · sem resposta
+
+*PM SP* · p. 114
+
+Texto II
+Além de ter palmeiras onde canta o sabiá, minha terra tem um monumento muito visitado. E
+para chegar até o Cristo Redentor, uma das maneiras mais práticas é pegar o trenzinho que
+sobe até o topo do Corcovado, através de um trilho que atravessa a floresta.
+
+Em um dos trechos, o trem segue mata adentro até fazer uma curva, na qual um clarão na mata
+e o vão das alturas descortinam uma vista deslumbrante. É a Cidade Maravilhosa vista de cima.
+O trecho ficou conhecido como “A curva do ohhhh”, em função da representação
+onomatopeica da interjeição, produzida pelos turistas que seguem no trem rumo à estátua mais
+famosa do Brasil. Tão certo como encontrar o Redentor de braços abertos é escutar o
+“ohhhhhh” em uníssono, expressado pelos passageiros rumo ao Cristo.
+Em Paris, acontece algo semelhante na linha 6 do metrô. Durante a ligação entre as estações
+de Bir-Hakeim e Passy, o trem passa por cima do rio Sena, atravessando a ponte Bir-Hakeim na
+superfície. A Torre Eiffel, exibida que é, aparece toda frondosa e não há passageiro que resista.
+Não chega a ser um “ohhhh” tão expressivo quanto acontece sobre os trilhos cariocas, mas já vi
+mesmo o mais concentrado ou sisudo francês largar um livro, parar de mexer no celular ou
+simplesmente desviar um pouco os pensamentos e dar uma espiadinha na velha dama de ferro
+imponente.
+(Somos todos turistas – Crônicas de Paris. Disponível em
+https://cronicasdeparis.com/index.php/2017/07/02/somos-todos-turistas/)
+“Além de ter palmeiras onde canta o sabiá, minha terra tem um monumento muito visitado. E
+para chegar até o Cristo Redentor, uma das maneiras mais práticas é pegar o trenzinho que
+sobe até o topo do Corcovado, através de um trilho que atravessa a floresta.”
+Assinale a opção que indica a afirmativa correta sobre um dos termos sublinhados.
+
+- **A)** “além de” traz ideia de “lugar”.
+- **B)** “para” indica direção.
+- **C)** “até” dá ideia de “inclusão”.
+- **D)** os dois “quês” mostram o mesmo antecedente.
+- **E)** “através de” tem ideia de “meio”. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> a) “além de” traz ideia de “adição”.
+> b) “para” indica finalidade.
+> c) “até” dá ideia de “direção/lugar”.
+> d) os dois “quês” não mostram o mesmo antecedente. O primeiro retoma “trenzinho”; o
+> segundo retoma “trilho”.
+> e) “através de” tem ideia de “meio”.
+
+### Q37 · #4002130664 · FGV Analista do Ministério Público - Área Processual (MP RJ) 2025 · sem resposta
 
 *Ministério Público do Estado do Rio de Janeiro* · p. 119
 
@@ -844,7 +1260,7 @@ Gabarito: **D**
 > Gabarito Letra D.
 > 3. Classes gramaticais preposição e conjunção (reconhecimento, emprego e sentido).
 
-### Q25 · #4001943658 · FGV Perito Criminal - Área I (PC MG) 2025 · sem resposta
+### Q38 · #4001943658 · FGV Perito Criminal - Área I (PC MG) 2025 · sem resposta
 
 *Polícia Civil do Estado de Minas Gerais* · p. 121
 
@@ -893,7 +1309,7 @@ Gabarito: **E**
 > se ao pé da imagem da santa.".
 > Gabarito letra E.
 
-### Q26 · #4001926823 · FGV Auditor Público Interno (CGM Cuiabá/MT) 2025 · sem resposta
+### Q39 · #4001926823 · FGV Auditor Público Interno (CGM Cuiabá/MT) 2025 · sem resposta
 
 *Controladoria-Geral do Município de Cuiabá (MT)* · p. 122
 
@@ -921,7 +1337,7 @@ Gabarito: **B**
 > Gabarito Letra B.
 > 3. Classes gramaticais preposição e conjunção (reconhecimento, emprego e sentido).
 
-### Q27 · #4001504990 · FGV Consultor Técnico Legislativo - Contador (CM São Paulo/SP) 2024 · sem resposta
+### Q40 · #4001504990 · FGV Consultor Técnico Legislativo - Contador (CM São Paulo/SP) 2024 · sem resposta
 
 *Câmara Municipal de São Paulo (SP)* · p. 123
 
@@ -949,7 +1365,7 @@ Gabarito: **A**
 >
 > Gabarito letra A.
 
-### Q28 · #4001507573 · FGV Analista em Gestão Municipal - Tecnologia da Informação (Pref São José dos Campos/SP) 2024 · sem resposta
+### Q41 · #4001507573 · FGV Analista em Gestão Municipal - Tecnologia da Informação (Pref São José dos Campos/SP) 2024 · sem resposta
 
 *Prefeitura de São José dos Campos (SP)* · p. 123
 
@@ -978,7 +1394,7 @@ Gabarito: **A**
 >
 > Gabarito letra A.
 
-### Q29 · #4001509851 · FGV Técnico Legislativo - Taquigrafia (CM São Paulo/SP) 2024 · sem resposta
+### Q42 · #4001509851 · FGV Técnico Legislativo - Taquigrafia (CM São Paulo/SP) 2024 · sem resposta
 
 *Câmara Municipal de São Paulo (SP)* · p. 124
 
@@ -1005,7 +1421,7 @@ Gabarito: **D**
 > E Nenhum pássaro voa alto demais se voa com as próprias asas. (meio/instrumento)
 > Gabarito letra D.
 
-### Q30 · #4001507569 · FGV Analista em Gestão Municipal - Tecnologia da Informação (Pref São José dos Campos/SP) 2024 · sem resposta
+### Q43 · #4001507569 · FGV Analista em Gestão Municipal - Tecnologia da Informação (Pref São José dos Campos/SP) 2024 · sem resposta
 
 *Prefeitura de São José dos Campos (SP)* · p. 125
 
@@ -1054,7 +1470,7 @@ Gabarito: **B**
 > E) O grupo de turistas decidiu economizar, almoçando num restaurante popular AO INVÉS DE/AO CONTRÁRIO DE
 > gastar dinheiro no restaurante luxuoso da esquina. (há oposição direta entre "popular" e "luxuoso")
 
-### Q32 · #4001507565 · FGV Analista em Gestão Municipal - Tecnologia da Informação (Pref São José dos Campos/SP) 2024 · sem resposta
+### Q45 · #4001507565 · FGV Analista em Gestão Municipal - Tecnologia da Informação (Pref São José dos Campos/SP) 2024 · sem resposta
 
 *Prefeitura de São José dos Campos (SP)* · p. 127
 
@@ -1077,7 +1493,7 @@ Gabarito: **E**
 > E) Os convidados espalharam-se por si sóS pelo quintal da chácara.
 > Gabarito letra E.
 
-### Q33 · #4001507563 · FGV Analista em Gestão Municipal - Tecnologia da Informação (Pref São José dos Campos/SP) 2024 · sem resposta
+### Q46 · #4001507563 · FGV Analista em Gestão Municipal - Tecnologia da Informação (Pref São José dos Campos/SP) 2024 · sem resposta
 
 *Prefeitura de São José dos Campos (SP)* · p. 128
 
@@ -1109,7 +1525,7 @@ Gabarito: **A**
 >
 > Gabarito letra A.
 
-### Q34 · #4001361229 · FGV Fiscal de Tributos Estaduais (SEFAZ MT) 2023 · sem resposta
+### Q47 · #4001361229 · FGV Fiscal de Tributos Estaduais (SEFAZ MT) 2023 · sem resposta
 
 *Secretaria de Estado da Fazenda de Mato Grosso* · p. 128
 
@@ -1142,7 +1558,7 @@ Gabarito: **D**
 > E) pelo contexto, inferimos que servem justamente "aos patrões".
 > Gabarito letra D
 
-### Q35 · #4001170926 · FGV Soldado 2ª Classe (PM SP) 2022 · sem resposta
+### Q48 · #4001170926 · FGV Soldado 2ª Classe (PM SP) 2022 · sem resposta
 
 *Polícia Militar do Estado de São Paulo* · p. 129
 
@@ -1185,7 +1601,7 @@ Gabarito: **E**
 > e) “através de” tem ideia de “meio”.
 > Gabarito Letra E
 
-### Q36 · #4001240278 · FGV Professor de Educação Básica e Profissional - Sociologia (SEAD AP) 2022 · sem resposta
+### Q49 · #4001240278 · FGV Professor de Educação Básica e Profissional - Sociologia (SEAD AP) 2022 · sem resposta
 
 *Secretaria de Estado de Administração do Amapá* · p. 130
 
@@ -1218,7 +1634,7 @@ Gabarito: **C**
 >
 > Gabarito Letra C
 
-### Q37 · #4001220896 · FGV Apresentador Legislativo de Rádio e Televisão (CM Taubaté/SP) 2022 · sem resposta
+### Q50 · #4001220896 · FGV Apresentador Legislativo de Rádio e Televisão (CM Taubaté/SP) 2022 · sem resposta
 
 *Câmara Municipal de Taubaté (SP)* · p. 131
 
@@ -1242,7 +1658,7 @@ Gabarito: **C**
 > Gabarito Letra C
 > 3. Classes gramaticais preposição e conjunção (reconhecimento, emprego e sentido).
 
-### Q38 · #274218981 · FGV Agente Censitário Operacional (IBGE) 2019 · sem resposta
+### Q51 · #274218981 · FGV Agente Censitário Operacional (IBGE) 2019 · sem resposta
 
 *Instituto Brasileiro de Geografia e Estatística* · p. 132
 
@@ -1279,7 +1695,7 @@ Gabarito: **B**
 > e - Aqui, a preposição "de" resulta de uma regência nominal, sendo necessária para ligar o termo anterior
 > "necessidade" ao próximo elemento da frase.
 
-### Q39 · #261873759 · FGV Especialista em Desportos (Pref Angra dos Reis/RJ) 2019 · sem resposta
+### Q52 · #261873759 · FGV Especialista em Desportos (Pref Angra dos Reis/RJ) 2019 · sem resposta
 
 *Prefeitura de Angra dos Reis (RJ)* · p. 133
 
@@ -1311,7 +1727,7 @@ Gabarito: **D**
 > A letra E está incorreta.
 > A alternativa está incorreta porque a preposição "de" é exigida por um termo anterior: prática.
 
-### Q40 · #261173140 · FGV Docente II - Arte (Pref Angra dos Reis/RJ) 2019 · sem resposta
+### Q53 · #261173140 · FGV Docente II - Arte (Pref Angra dos Reis/RJ) 2019 · sem resposta
 
 *Prefeitura de Angra dos Reis (RJ)* · p. 134
 
@@ -1343,7 +1759,7 @@ Gabarito: **C**
 > A letra E está incorreta.
 > E - A alternativa está incorreta porque a preposição “de” está ligada a uma palavra anterior a ela.
 
-### Q42 · #938950169 · FGV Analista de Planejamento e Finanças (SEPOG/RO) 2017 · sem resposta
+### Q55 · #938950169 · FGV Analista de Planejamento e Finanças (SEPOG/RO) 2017 · sem resposta
 
 *Secretaria de Estado do Planejamento, Orçamento e Gestão de Rondônia* · p. 138
 
@@ -1414,7 +1830,7 @@ Gabarito: **A**
 
 ## Campo semântico, hiperonímia, polissemia e ambiguidade (1)
 
-### Q31 · #4001507571 · FGV Analista em Gestão Municipal - Tecnologia da Informação (Pref São José dos Campos/SP) 2024 · sem resposta
+### Q44 · #4001507571 · FGV Analista em Gestão Municipal - Tecnologia da Informação (Pref São José dos Campos/SP) 2024 · sem resposta
 
 *Prefeitura de São José dos Campos (SP)* · p. 126
 
@@ -1453,43 +1869,54 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
-| 1 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4002106147 | ID |
-| 2 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001926819 | ID |
-| 3 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001943680 | ID |
-| 4 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001505550 | ID |
-| 5 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001906303 | ID |
-| 6 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001505536 | ID |
-| 7 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001366848 | ID |
-| 8 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001371373 | ID |
-| 9 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001361246 | ID |
-| 10 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001361226 | ID |
-| 11 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001334626 | ID |
-| 12 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001333409 | ID |
-| 13 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001333402 | ID |
-| 14 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001221631 | ID |
-| 15 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001215213 | ID |
-| 16 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001215226 | ID |
-| 17 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001173620 | ID |
-| 18 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001240287 | ID |
-| 19 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001032803 | ID |
-| 20 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001012251 | ID |
-| 22 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #554066149 | ID |
-| 23 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #329737130 | ID |
-| 24 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4002130664 | ID |
-| 25 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001943658 | ID |
-| 26 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001926823 | ID |
-| 27 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001504990 | ID |
-| 28 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001507573 | ID |
-| 29 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001509851 | ID |
-| 30 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001507569 | ID |
-| 31 | [[P1 - Língua Portuguesa#Campo semântico, hiperonímia, polissemia e ambiguidade]] | #4001507571 | ID |
-| 32 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001507565 | ID |
-| 33 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001507563 | ID |
-| 34 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001361229 | ID |
-| 35 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001170926 | ID |
-| 36 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001240278 | ID |
-| 37 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001220896 | ID |
-| 38 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #274218981 | ID |
-| 39 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #261873759 | ID |
-| 40 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #261173140 | ID |
-| 42 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #938950169 | ID |
+| 1 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #7417146259 | curadoria |
+| 2 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #7002812681 | curadoria |
+| 3 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #7738647651 | curadoria |
+| 4 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #7932805054 | curadoria |
+| 5 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #7458322231 | curadoria |
+| 6 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #7274553369 | curadoria |
+| 7 | [[P1 - Língua Portuguesa#Critérios FGV de reescritura: correção gramatical × sentido × coerência]] | #7926913493 | curadoria |
+| 8 | [[P1 - Língua Portuguesa#Período composto: orações reduzidas × desenvolvidas e valores adverbiais]] | #7382954846 | curadoria |
+| 11 | [[P1 - Língua Portuguesa#Critérios FGV de reescritura: correção gramatical × sentido × coerência]] | #7572809134 | curadoria |
+| 12 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4002106147 | ID |
+| 13 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001926819 | ID |
+| 14 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001943680 | ID |
+| 15 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001505550 | ID |
+| 16 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001906303 | ID |
+| 17 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001505536 | ID |
+| 18 | [[P1 - Língua Portuguesa#Critérios FGV de reescritura: correção gramatical × sentido × coerência]] | #7715688165 | curadoria |
+| 19 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001366848 | ID |
+| 20 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001371373 | ID |
+| 21 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001361246 | ID |
+| 22 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001361226 | ID |
+| 23 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001334626 | ID |
+| 24 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001333409 | ID |
+| 25 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001333402 | ID |
+| 26 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001221631 | ID |
+| 27 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001215213 | ID |
+| 28 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001215226 | ID |
+| 29 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001173620 | ID |
+| 30 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001240287 | ID |
+| 31 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001032803 | ID |
+| 32 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #4001012251 | ID |
+| 34 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #7702589222 | curadoria |
+| 35 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #554066149 | ID |
+| 36 | [[P1 - Língua Portuguesa#Conjunções coordenativas, subordinativas e polissemia de conectivos]] | #329737130 | ID |
+| 37 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4002130664 | ID |
+| 38 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001943658 | ID |
+| 39 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001926823 | ID |
+| 40 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001504990 | ID |
+| 41 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001507573 | ID |
+| 42 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001509851 | ID |
+| 43 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001507569 | ID |
+| 44 | [[P1 - Língua Portuguesa#Campo semântico, hiperonímia, polissemia e ambiguidade]] | #4001507571 | ID |
+| 45 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001507565 | ID |
+| 46 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001507563 | ID |
+| 47 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001361229 | ID |
+| 48 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001170926 | ID |
+| 49 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001240278 | ID |
+| 50 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #4001220896 | ID |
+| 51 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #274218981 | ID |
+| 52 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #261873759 | ID |
+| 53 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #261173140 | ID |
+| 55 | [[P1 - Língua Portuguesa#Preposições: essenciais × acidentais e valor relacional × nocional (FGV)]] | #938950169 | ID |
