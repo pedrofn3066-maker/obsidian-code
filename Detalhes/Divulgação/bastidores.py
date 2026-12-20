@@ -128,8 +128,33 @@ def painel():
         '<p class="mao" style="left:780px;top:530px;font-size:40px">quatro fases.</p>'
         '<p class="mao" style="left:130px;top:1316px;font-size:40px">cinco blocos.</p>'
         '<div class="cap" style="left:96px;right:96px;top:1420px"><p>Da fase do estudo ao bloco da manhã, <em>a estrutura sai do próprio cofre.</em> Eu abro e começo pelo primeiro.</p></div>'+ASS)
+def edital():
+    # visão geral do edital verticalizado, inteira: anel, barras por disciplina e a legenda de cores
+    img='prints/obsidian-edital-visao.png'; reg=(0,0,1434,1050); X,Y,W=90,630,900
+    jan,s,h=janela(img,1434,1700,reg,X,Y,W,'Edital verticalizado')
+    P=lambda px,py:(X+(px-reg[0])*s, Y+34+(py-reg[1])*s)
+    lx,ly=P(520,1030); bx,by=P(700,380)
+    return (f'<p class="k">Bastidores <b>· o edital verticalizado</b></p><h1>912 itens no edital.<em>Nenhum perdido.</em></h1>'+jan
+        +f'<svg class="fio" viewBox="0 0 1080 1920" aria-hidden="true">'
+        f'<path d="M820 590 C 800 640, {bx+80:.0f} {by-60:.0f}, {bx+10:.0f} {by-6:.0f}" fill="none" stroke="var(--ouro)" stroke-width="2.5"/>'
+        f'<ellipse cx="{lx:.0f}" cy="{ly:.0f}" rx="310" ry="22" fill="none" stroke="var(--ouro)" stroke-width="3"/>'
+        f'<path d="M150 {ly+96:.0f} C 130 {ly+60:.0f}, 150 {ly+30:.0f}, {lx-300:.0f} {ly+8:.0f}" fill="none" stroke="var(--ouro)" stroke-width="2.5"/></svg>'
+        '<p class="mao" style="left:740px;top:530px;font-size:40px">a prova inteira.</p>'
+        f'<p class="mao" style="left:150px;top:{ly+90:.0f}px;font-size:40px">uma cor por estado.</p>'
+        '<div class="cap" style="left:96px;right:96px;top:1480px"><p>Cada disciplina vira uma barra do tamanho do seu peso na prova, <em>pintada item por item.</em></p></div>'+ASS)
+def edital_itens():
+    img='prints/obsidian-edital-itens.png'; reg=(30,0,1392,976); X,Y,W=90,630,900
+    jan,s,h=janela(img,1392,1702,reg,X,Y,W,'Edital verticalizado')
+    P=lambda px,py:(X+(px-reg[0])*s, Y+34+(py-reg[1])*s)
+    ex,ey=P(1268,152); ax,ay=P(1310,593)
+    return (f'<p class="k">Bastidores <b>· o edital verticalizado</b></p><h1>Item por item.<em>Com estrela.</em></h1>'+jan
+        +f'<svg class="fio" viewBox="0 0 1080 1920" aria-hidden="true">'
+        f'<circle cx="{ex:.0f}" cy="{ey:.0f}" r="20" fill="none" stroke="var(--ouro)" stroke-width="3"/>'
+        f'<path d="M900 590 C 900 620, {ex+40:.0f} {ey-50:.0f}, {ex+8:.0f} {ey-20:.0f}" fill="none" stroke="var(--ouro)" stroke-width="2.5"/></svg>'
+        '<p class="mao" style="left:640px;top:530px;font-size:40px">a FGV já cobrou.</p>'
+        '<div class="cap" style="left:96px;right:96px;top:1420px"><p>Cada item do edital ligado ao trecho da minha nota, com o acerto ao lado. <em>A estrela marca o que a banca já pôs em prova.</em></p></div>'+ASS)
 FEED_S=.85; FEED_T=(40,round(84-268*FEED_S))   # do topo do kicker (268) até a assinatura cabe em 1350
-PECAS={'Errei Mahalanobis':mahalanobis,'148 mil palavras':grifos,'Marquei C, era B':erro,'Toda manhã':revisao,'22 questões':hoje,'Reler engana':ciencia,'O dia já vem montado':painel}
+PECAS={'Errei Mahalanobis':mahalanobis,'148 mil palavras':grifos,'Marquei C, era B':erro,'Toda manhã':revisao,'22 questões':hoje,'Reler engana':ciencia,'O dia já vem montado':painel,'912 itens':edital,'Item por item':edital_itens}
 def shot(html,png,w,h):
     p=subprocess.Popen(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless=new','--user-data-dir='+str(S/'cr'),'--no-first-run','--hide-scrollbars','--force-device-scale-factor=1',f'--window-size={w},{h}','--screenshot='+str(d/png),(d/html).as_uri()],stderr=subprocess.DEVNULL)
     try:p.wait(40)
@@ -227,7 +252,16 @@ def capa_painel():
     return (s+lab+f'<p class="mao" style="left:{hx-40:.0f}px;top:{y-80}px;font-size:32px;color:var(--ourotx)">hoje</p>'
         f'<p class="mao" style="left:{x1-110}px;top:{y-80}px;font-size:32px;color:var(--ourotx)">prova</p>'
         +kk(96,96,'o painel de abertura')+'<h1 class="t" style="left:92px;top:1010px">O dia já vem<em>montado.</em></h1>')
-CAPAS={'Errei Mahalanobis':capa_mahalanobis,'148 mil palavras':capa_grifos,'Marquei C, era B':capa_erro,'Toda manhã':capa_revisao,'22 questões':capa_hoje,'Reler engana':capa_ciencia,'O dia já vem montado':capa_painel}
+def capa_edital():
+    # os 912 itens do edital como pontos, em ordem de estado (de 20/12/2026: PY/edital-verticalizado.py --dry)
+    est=[('acao',1,60),('acao',.42,208),('ouro',1,56),('ouro',.45,45),('mudo',.32,489),('linha',1,54)]
+    cols,c=38,22; x0,y0=96,180; s='<svg class="art" viewBox="0 0 1080 1350">'; k=0
+    for cor,op,n in est:
+        for _ in range(n):
+            x,y=x0+(k%cols)*c+c/2, y0+(k//cols)*c+c/2
+            s+=f'<circle cx="{x:.0f}" cy="{y:.0f}" r="6.5" fill="var(--{cor})" opacity="{op}"/>'; k+=1
+    return (s+'</svg>'+kk(96,96,'o edital verticalizado')+'<h1 class="t" style="left:92px;top:1010px">912 itens.<em>Nenhum perdido.</em></h1>')
+CAPAS={'Errei Mahalanobis':capa_mahalanobis,'148 mil palavras':capa_grifos,'Marquei C, era B':capa_erro,'Toda manhã':capa_revisao,'22 questões':capa_hoje,'Reler engana':capa_ciencia,'O dia já vem montado':capa_painel,'912 itens':capa_edital}
 for nome,fn in PECAS.items():
     if sys.argv[1:] and nome not in sys.argv[1:]: continue
     corpo=fn()

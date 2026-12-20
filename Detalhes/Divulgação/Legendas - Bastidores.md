@@ -115,3 +115,25 @@ Não preciso decidir por onde começar. Abro o painel e sigo o primeiro bloco.
 **Story** (uma linha, se quiser escrever por cima)
 
 Quatro fases até a prova. Cinco blocos hoje. Começo pelo primeiro.
+
+---
+
+## 912 itens. Nenhum perdido.
+
+Carrossel: `Capa - 912 itens` → `Feed 2 - 912 itens` → `Feed 2 - Item por item`.
+
+**Feed**
+
+O edital da Receita tem 912 itens, contando tópicos e subtópicos. Com uma lista desse tamanho, o difícil não é estudar: é saber, a qualquer momento, o que já está firme e o que ainda nem foi aberto.
+
+Por isso o edital mora dentro do cofre, verticalizado. Cada disciplina vira uma barra do tamanho do seu peso na prova, e cada item ganha uma cor: não estudado, lido, fraco, regular, bom ou dominado. Dominado só depois de acertar em dois dias diferentes.
+
+Abrindo a disciplina, aparece item por item, cada um ligado ao trecho da nota onde o assunto está escrito, com o acerto ao lado. A estrela marca o que a FGV já cobrou em prova.
+
+Um script do cofre monta tudo a partir do edital publicado e das minhas próprias notas e questões. Eu não preencho nada à mão.
+
+#obsidian #claudecode #receitafederal #editalverticalizado #diariodeestudos
+
+**Story** (uma linha, se quiser escrever por cima)
+
+912 itens, cada um com uma cor. Sei onde estou em todos.
