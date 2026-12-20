@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-12-20
+volta_em: 2026-12-21
 erros_heading: 3
 ---
 # base do IE é o preço normal (FOB), não o CIF

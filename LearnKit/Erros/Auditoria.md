@@ -1,6 +1,6 @@
 # Erros · Auditoria
 
-Gerado por `python3 PY/learnkit-erros.py` em 19/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 20/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-702666846
 T | 29/09 · Não obteve evidência, efeitos generalizados e sem renúncia: abstenção (NBC TA 705, item 13) |
@@ -51,6 +51,7 @@ O | (C) I e III, somente. |
 O | (D) II e III, somente. |
 I | Você marcou B; gabarito E. Os três itens são exemplos literais da lista da NBC TA 265, A7: incapacidade da administração de supervisionar as demonstrações; distorção detectada pelo auditor que o controle interno não preveniu nem corrigiu; e reapresentação de demonstrações anteriores para corrigir distorção relevante por erro ou fraude. Deficiência significativa depende da **probabilidade** e da **magnitude** possível da distorção, não só de ela ter ocorrido: pode existir mesmo sem distorção identificada (A5). Fonte: comentário do TEC (NBC TA 265, A5 e A7) · cofre `MATERIAS/P1 - Auditoria.md:738`. |
 
+^learnkit-703626254
 T | 22/10 · Finalidades adicionais da documentação de auditoria (NBC TA 230) |
 MCQ | Considere os itens abaixo.
 I. Assistir à equipe de trabalho no planejamento e execução da auditoria.

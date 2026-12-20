@@ -17,6 +17,11 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 20/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
+>   * **Assunto:** limite de 4 módulos só na agropecuária; seringueiro sem limite (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+
 > [!calendar]- 📅 19/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
 >   * **Assunto:** GMC é facultativo; TAH se aciona sozinho (lote R2 da /revisao S1).

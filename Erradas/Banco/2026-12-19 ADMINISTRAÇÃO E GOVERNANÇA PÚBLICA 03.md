@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P6"
 situacao: ainda errando
-volta_em: 2026-12-20
+volta_em: 2026-12-21
 erros_heading: 1
 ---
 # capacidade de resposta é princípio; monitorar desempenho é diretriz

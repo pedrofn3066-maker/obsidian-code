@@ -1,6 +1,6 @@
 # Erros · Contabilidade Geral
 
-Gerado por `python3 PY/learnkit-erros.py` em 19/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 20/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-442471567
 T | 04/10 · Direito de recesso do acionista (Lei 6.404, art. 109, V) |
@@ -128,6 +128,7 @@ O | (C) em substituição ao regime de competência. |
 O | (E) em registros auxiliares, desde que modifiquem a escrituração mercantil. |
 I | Você marcou A; gabarito D. A escrituração oficial (mercantil) **não muda** por causa da lei tributária. O que a lei tributária ou uma lei especial exige de diferente vai exclusivamente em livros ou registros auxiliares, sem tocar na escrituração mercantil nem nas demonstrações da Lei. **(A)** e **(B)** misturam com outro instituto: a **nota explicativa** é para quando a própria companhia **muda** de método ou critério com efeito relevante (§ 1º), e não para a lei tributária. **(C)** o regime de competência continua valendo. **(E)** é o inverso: os registros auxiliares existem justamente para **não** modificar a escrituração mercantil. Fonte: Lei 6.404/76, art. 177, § 2º (pdf-md `Lei 6.404-1976 S.A. (Planalto, vigente).md`).. [[P2 - Contabilidade Avançada e de Custos#Escrituração (Lei 6.404/76)]] |
 
+^learnkit-109156242
 T | 18/12 · custo inicial e origem do dinheiro |
 MCQ | Em 2025, uma sociedade empresária adquiriu três ativos, do seguinte modo:
 • Um computador por R$ 20.000. Para o pagamento, foi resgatado um investimento. Os custos com o resgate do investimento foram de R$ 1.000.
@@ -141,6 +142,7 @@ O | (D) R$ 21.000; R$ 45.000; R$ 50.000. |
 O | (E) R$ 21.000; R$ 45.000; R$ 52.000. |
 I | Você marcou A; gabarito C. Gasto para obter o dinheiro fica fora do custo do bem, salvo o custo de empréstimo diretamente atribuído à aquisição, na linha do **CPC 20**. Computador: 20.000 (o resgate vai ao resultado). Automóvel: 40.000 + 5.000 = 45.000. Máquina: 50.000 (o gasto com aumento de capital é redutora do PL). **(A)** exclui também o custo do empréstimo, apesar de o enunciado dizer "atribuídos diretamente à aquisição". Fonte: comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:3263` (regra dos juros) e `:4889` (gasto com emissão de ações). [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] |
 
+^learnkit-283549543
 T | 18/12 · prédio alugado por empresa de locação |
 MCQ | Uma sociedade empresária exerce a atividade de arrendamento de imóveis a terceiros. Em 31/12/2024, ela atuou como arrendadora e realizou um arrendamento operacional de um prédio de quatro andares a uma escola em um contrato de dois anos. O prédio estava avaliado no Balanço Patrimonial da sociedade empresária por R$ 800.000. O aluguel mensal era de R$ 10.000. O primeiro andar da escola era destinado à secretaria e a atendimentos e o restante era destinado às aulas. Assinale a opção que indica a classificação do prédio no Balanço Patrimonial da sociedade empresária em 31/12/2024: |
 A | (D) R$ 800.000 em ativo imobilizado. |
@@ -150,6 +152,7 @@ O | (C) R$ 240.000 em propriedade para investimentos. |
 O | (E) R$ 800.000 em propriedade para investimentos. |
 I | Você marcou E; gabarito D. Para a banca, quando alugar imóveis é a atividade-fim da empresa, o prédio é imobilizado: o **CPC 27, item 6**, inclui o bem mantido "para aluguel a outros". **(E)** seria a resposta para quem aluga como renda à parte da atividade principal. **(A)**, **(B)** e **(C)** usam o uso dos andares pela escola ou o total dos aluguéis, que não decidem a classificação. Fonte: comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:9002` (questão) e `:5528` (regra em conflito). [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] |
 
+^learnkit-294438926
 T | 18/12 · reversão da PECLD na DRE |
 MCQ | Em 01/01/2024, uma sociedade empresária tinha R$ 50.000 a receber de clientes. As perdas estimadas com crédito de liquidação duvidosa eram de R$ 5.000. Na data, a sociedade empresária resolveu que passaria a aceitar somente pagamentos à vista. A sociedade empresária prestou serviços até 20/12 e entrou em recesso até o ano seguinte. Ao elaborar a sua Demonstração do Resultado mensal apurou os seguintes saldos: Receita de vendas: R$ 200.000; Custo das mercadorias vendidas: R$ 80.000; Despesas comerciais: R$ 50.000; Despesas administrativas: R$ 40.000. Em 27/12, todos os clientes pagaram integralmente as suas dívidas, de modo que a sociedade empresária precisou reconhecer uma reversão em perdas estimadas com crédito de liquidação duvidosa. O reconhecimento do fato modificou a Demonstração do Resultado do seguinte modo: |
 A | (D) as despesas operacionais foram de -R$ 90.000 para -R$ 85.000; |

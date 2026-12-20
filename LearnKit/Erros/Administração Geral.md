@@ -1,6 +1,6 @@
 # Erros · Administração Geral
 
-Gerado por `python3 PY/learnkit-erros.py` em 19/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 20/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-550940998
 T | 17/12 15:53 · no tático predominam as humanas; as técnicas, no operacional |
@@ -22,6 +22,7 @@ O | (D) disseminador, alocador de recursos e solucionador de conflitos. |
 O | (E) elemento de ligação, monitor e símbolo. |
 I | Você marcou C; gabarito A. O mercado está fora da empresa. Quem leva informação para fora é o porta-voz; quem leva para dentro, aos subordinados, é o disseminador. **(C)** acerta empreendedor e líder, mas põe a comunicação externa no disseminador. O elemento de ligação é outro papel, interpessoal: cria e mantém a rede de contatos, dentro e fora da organização. Fonte: `MATERIAS/P1 - Administração Geral.md:99` · caderno 996247487, Q43. [[P1 - Administração Geral#- Administrador e Administração]] |
 
+^learnkit-554202896
 T | 17/12 16:22 · norma é o nível mais detalhado, não o mais amplo |
 MCQ | Analise as afirmativas.
 I. O plano responde o quê, quando, como, onde e por quem.

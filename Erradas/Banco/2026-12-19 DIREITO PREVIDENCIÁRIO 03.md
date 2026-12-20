@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P5"
 situacao: ainda errando
-volta_em: 2026-12-20
-erros_heading: 2
+volta_em: 2026-12-21
+erros_heading: 3
 ---
 # 4 módulos só para agropecuária; seringueiro sem limite
 

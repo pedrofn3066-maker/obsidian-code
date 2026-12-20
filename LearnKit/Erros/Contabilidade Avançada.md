@@ -1,15 +1,6 @@
 # Erros · Contabilidade Avançada
 
-Gerado por `python3 PY/learnkit-erros.py` em 19/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
-
-T | 12/11 08:34 · perdeu a influência significativa: o MEP acaba na data e o ORA vai para o resultado |
-MCQ | A investidora perde a influência significativa sobre a coligada e a participação remanescente passa a ser um ativo financeiro, mensurado pelo CPC 48. Nessa data, a investidora deve: |
-A | (B) mensurar a participação ao valor justo, reconhecer a diferença no resultado e reclassificar para o resultado o ORA acumulado relativo a esse investimento. |
-O | (A) manter o valor contábil da participação e apenas divulgar o fato em nota explicativa. |
-O | (C) mensurar a participação ao valor justo e reconhecer a diferença em outros resultados abrangentes. |
-O | (D) manter o ORA acumulado no PL, porque a investida não alienou os ativos que o originaram. |
-O | (E) continuar aplicando o MEP até a venda efetiva da participação remanescente. |
-I | Você marcou E; gabarito B. O MEP acaba na data em que o investimento deixa de ser coligada, não na data da venda (item 22). Nessa data, a fatia que sobra é mensurada pelo valor justo, e a diferença entre esse valor e o valor contábil anterior vai para o resultado do período. O ORA acumulado daquele investimento é reciclado para a DRE, na mesma base que seria exigida se a investida tivesse alienado diretamente os ativos. C erra o destino da diferença (manda para ORA); D esquece a reciclagem obrigatória; E troca a data. Fonte: cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:5630–5642` (CPC 18 R3, itens 20 e 22, p. 58–59). [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] |
+Gerado por `python3 PY/learnkit-erros.py` em 20/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-831148829
 T | 12/11 09:01 · capital social pela taxa histórica e lucros acumulados pela média |
@@ -398,6 +389,7 @@ O | (C) R$ 460 mil e R$ 40 mil. |
 O | (D) R$ 428 mil e R$ 40 mil. |
 I | Você marcou B; gabarito E. Causa: chute. Resultado de equivalência é só a parte do lucro: 40% × 100 = 40. O ajuste de conversão (40% × 50 = 20) aumenta o investimento, mas vai direto ao PL. Saldo: 400 + 40 + 20 − 12 = 448. **(B)** acertou o saldo e somou os 20 do ajuste ao resultado. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6611`. [[P2 - Contabilidade Avançada e de Custos#5. Aplicação do MEP]] |
 
+^learnkit-812284476
 T | 18/12 18:29 · para voltar ao Razão sem ajustes, os sinais se invertem |
 MCQ | O extrato bancário de 31 de dezembro mostra saldo de R$ 46.000 a favor da empresa. A conciliação apontou: cheques emitidos e não apresentados, R$ 11.000; depósito ainda não creditado pelo banco, R$ 4.000; duplicata cobrada pelo banco sem aviso à empresa, R$ 5.300; tarifa debitada pelo banco sem aviso à empresa, R$ 300. Antes de qualquer ajuste, o saldo da conta Bancos no Razão era de |
 A | (E) R$ 34.000. |
@@ -406,12 +398,3 @@ O | (B) R$ 46.000. |
 O | (C) R$ 44.000. |
 O | (D) R$ 39.000. |
 I | Você marcou C; gabarito E. Causa: não sabia. Os dois controles chegam ao mesmo saldo ajustado. Pelo extrato: 46.000 − 11.000 + 4.000 = 39.000. O Razão ainda não tinha a cobrança nem a tarifa: Razão + 5.300 − 300 = 39.000, logo R$ 34.000. **(C)** somou a cobrança e tirou a tarifa a partir do saldo já ajustado: 39.000 + 5.300 − 300 = 44.000. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7703`. [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]] |
-
-T | 18/12 18:29 · o ORA acumulado também entra no ganho |
-MCQ | A Cia Alfa detinha 30% da coligada Beta. O investimento estava registrado por R$ 300 mil, e havia saldo credor de R$ 20 mil em outros resultados abrangentes, referente à conversão das demonstrações de Beta. Alfa vendeu dois terços da participação por R$ 240 mil e perdeu a influência significativa. A parcela mantida tinha valor justo de R$ 120 mil. O ganho total no resultado de Alfa é de |
-A | (D) R$ 80 mil. |
-O | (A) R$ 20 mil. |
-O | (B) R$ 40 mil. |
-O | (C) R$ 60 mil. |
-O | (E) R$ 100 mil. |
-I | Você marcou B; gabarito D. Causa: não sabia. Ao perder a influência, a investidora encerra a equivalência: compara o recebido mais o valor justo da parte mantida com o valor contábil total e leva o ORA credor ao resultado. 240 + 120 − 300 + 20 = R$ 80 mil. **(B)** só considerou a parte vendida: 240 − 200 = 40. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6946` e `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6947`. [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);]] |

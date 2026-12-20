@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "avançado"
 lote: "F2"
-situacao: acertou depois
-volta_em: 2026-12-23
+situacao: dominado
+volta_em: 2026-12-27
 erros_heading: 5
 ---
 # DMPL: reserva de capital altera o total do PL, reserva de lucros não

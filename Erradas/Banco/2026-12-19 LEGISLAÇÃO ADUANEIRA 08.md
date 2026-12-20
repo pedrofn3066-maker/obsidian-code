@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-12-20
+situacao: acertou depois
+volta_em: 2026-12-22
 erros_heading: 2
 ---
 # registrada a declaração, perde a espontaneidade até o desembaraço

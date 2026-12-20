@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-20
+situacao: acertou depois
+volta_em: 2026-12-22
 erros_heading: 2
 ---
 # no curso do despacho, até o desembaraço, não há espontaneidade

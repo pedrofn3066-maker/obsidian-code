@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-19
+situacao: acertou depois
+volta_em: 2026-12-22
 erros_heading: 6
 ---
 # perdeu a influência significativa: o MEP acaba na data e o ORA vai para o resultado

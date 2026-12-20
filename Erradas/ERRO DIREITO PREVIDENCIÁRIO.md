@@ -20,6 +20,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/12
+
+> [!calendar]- 📅 20/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 20/12 09:44 · Direito Previdenciário · Treino de segurado especial pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — limite de 4 módulos só na agropecuária; seringueiro sem limite
+> > Joana é seringueira e vive dessa atividade com a família, numa área de 6 módulos fiscais. Antônio planta milho em regime de economia familiar, sem empregados, numa área de 5 módulos fiscais. Assinale a afirmativa correta quanto à condição de segurado especial.
+> >
+> > (A) <mark style="background:#affad1">Joana pode ser segurada especial, porque para o seringueiro não há limite de área; Antônio não, porque passou de 4 módulos fiscais.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Os dois podem ser segurados especiais, porque o regime de economia familiar dispensa limite de área.</mark>
+> > (C) Nenhum dos dois pode ser segurado especial, porque o limite de 4 módulos fiscais vale para qualquer atividade rural.
+> > (D) Antônio pode ser segurado especial; Joana não, porque o extrativista vegetal é contribuinte individual.
+> > (E) Os dois são segurados facultativos, porque nenhum tem empregados.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O regime de economia familiar **não dispensa** o limite de área: na atividade **agropecuária** o produtor só é segurado especial em área de <span class="g-num">até 4 módulos fiscais</span>. O ==seringueiro e o extrativista vegetal== que vivem principalmente dessa atividade não têm teto: <span class="g-cond">sem limite de área</span>. Por isso Joana (6 módulos, seringueira) entra e Antônio (5 módulos, milho) fica de fora. A (B) erra ao estender a ausência de limite à agropecuária.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca põe 'economia familiar' como se bastasse; o teto de 4 módulos continua valendo para quem planta ou cria.
+> >
+> > > [!tip] 💡 Macete
+> > > Árvore nativa não tem cerca: seringueiro e extrativista sem teto; lavoura e criação até 4 módulos.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 8.212/1991, art. 12, VII, a
+> > > a) produtor, seja proprietário, usufrutuário, possuidor, assentado, parceiro ou meeiro outorgados, comodatário ou arrendatário rurais, que explore atividade: 1. agropecuária em área de até 4 (quatro) módulos fiscais; 2. de seringueiro ou extrativista vegetal que exerça suas atividades nos termos do inciso XII do caput do art. 2º da Lei nº 9.985, de 18 de julho de 2000, e faça dessas atividades o principal meio de vida;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Previdenciário.md:1403 e 1506; Lei 8.212/1991, art. 12, VII, a, 1 e 2
+
 ### 19/12
 
 > [!calendar]- 📅 19/12/2026 (14 dúvidas · clique para expandir)

@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/12
+
+> [!question]- 20/12/2026 · P2 - Direito Previdenciário · limite de 4 módulos só na agropecuária; seringueiro sem limite (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Segurado especial produtor: ==agropecuária até 4 módulos fiscais==; ==seringueiro e extrativista vegetal sem limite de área==, se for o principal meio de vida. Economia familiar é requisito a mais, não dispensa o teto da lavoura. Reincidente: segundo erro no mesmo ponto (19/12 e 20/12).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]] — MATERIAS/P2 - Direito Previdenciário.md:1403 e 1506; Lei 8.212/1991, art. 12, VII, a, 1 e 2
+
 ### 19/12
 
 > [!question]- 19/12/2026 · P2 - Direito Previdenciário · facultativo não sumiu com a CF/88; segurado especial não é todo rural (análise enxuta do lote P5 da /slot S6)

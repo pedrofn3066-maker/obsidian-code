@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-20
+volta_em: 2026-12-21
 erros_heading: 3
 ---
 # base é o preço normal internacional, FOB; CIF é do II

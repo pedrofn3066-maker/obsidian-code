@@ -1,6 +1,6 @@
 # Erros · Legislação Aduaneira
 
-Gerado por `python3 PY/learnkit-erros.py` em 19/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 20/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-546904618
 T | 08/12 09:58 · DI e LI ainda convivem com DUIMP; exportação já unificada na DU-E |
@@ -11,15 +11,6 @@ O | (B) na exportação, a DE e o RE do Siscomex continuam valendo ao lado da DU
 O | (C) a DI e a LI já foram desligadas e não convivem com a DUIMP. |
 O | (D) a licença emitida pelo Portal Único serve para uma única declaração. |
 I | Você marcou C; gabarito E. Causa: não sabia. No Novo Processo, licença e despacho correm em paralelo: a DUIMP pode ser registrada antes do LPCO, que tem de estar deferido para o desembaraço. **(C)** mistura os lados: a exportação já é só DU-E (DE e RE acabaram); na importação, DUIMP e LPCO convivem com DI e LI conforme o cronograma de desligamento. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:76-78` · PDF Estratégia (Siscomex, p. 17-18). [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] |
-
-T | 08/12 10:25 · no curso do despacho, até o desembaraço, não há espontaneidade |
-MCQ | A importadora Delta registrou a DUIMP e, antes do desembaraço, percebeu que tinha declarado a mercadoria com valor menor. Ela apresentou denúncia espontânea e pagou a diferença com juros. Nesse contexto hipotético, é **correto** afirmar que |
-A | (B) a denúncia não é espontânea, porque foi apresentada no curso do despacho aduaneiro, antes do desembaraço. |
-O | (A) a denúncia é eficaz, porque nenhum termo de início de fiscalização foi lavrado. |
-O | (C) a denúncia é eficaz, porque Delta pagou a diferença com juros de mora. |
-O | (D) a denúncia é eficaz, desde que apresentada antes da conferência física. |
-O | (E) a importadora só perde a espontaneidade se a declaração for para o canal vermelho. |
-I | Você marcou C; gabarito B. Causa: chute. O despacho aduaneiro já é procedimento fiscal: registrada a declaração, o importador perde a espontaneidade até o desembaraço. **(C)** aplica a lógica do CTN (pagar com juros) a um momento em que não cabe denúncia nenhuma. O pagamento é requisito, mas não salva a denúncia feita fora do tempo. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:536` · RA, art. 683, § 1º, I. [[P2 - Legislação Aduaneira#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]] |
 
 ^learnkit-738361756
 T | 08/12 10:25 · porto: terrestre ou aquática, contínua ou descontínua; aeroporto: só terrestre |
@@ -165,16 +156,6 @@ O | (C) da entrada da mercadoria no território aduaneiro, sem exceção. |
 O | (D) do registro da declaração, podendo a CAMEX fixar outros momentos. |
 I | Você marcou D; gabarito E. Causa: não sabia. O II é pago no registro da declaração. Em casos especiais, quem pode fixar outro momento é o Ministro da Fazenda. **(D)** acerta a data e troca a autoridade: a CAMEX altera as alíquotas do II, não o momento do pagamento. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:849` e `:851`. [[P2 - Legislação Aduaneira#II: natureza, lançamento, base de cálculo e pagamento]] |
 
-^learnkit-424497690
-T | 17/12 07:58 · tráfego local e exclusivo de veículos matriculados nessas cidades |
-MCQ | Nas cidades fronteiriças, podem ser alfandegados pontos de fronteira para o tráfego |
-A | (D) local e exclusivo de veículos matriculados nessas cidades. |
-O | (A) de qualquer veículo nacional, em horário determinado. |
-O | (B) exclusivo de veículos de carga em trânsito internacional. |
-O | (C) exclusivo de pessoas cadastradas, vedado o de veículos. |
-O | (E) local de veículos de qualquer município da faixa de fronteira. |
-I | Você marcou A; gabarito D. Causa: não sabia. É um ponto de fronteira simplificado para quem mora ali e cruza sempre: tráfego local e exclusivo de veículos matriculados nessas cidades. **(A)** abre o ponto a qualquer veículo nacional e inventa um horário que a norma não prevê. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:298` e `:359`. [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]] |
-
 ^learnkit-159809660
 T | 17/12 07:58 · IPI só sobre o que exceder 1%; II sobre todo o extravio |
 MCQ | No despacho de 1.000 toneladas de granel, verificou-se a falta de 30 toneladas. Quanto à diferença, o II e o IPI serão exigidos, respectivamente, sobre |
@@ -185,6 +166,7 @@ O | (D) 20 t e 30 t. |
 O | (E) 0 t e 20 t. |
 I | Você marcou C; gabarito B. Causa: não sabia. A falta foi de 3%, acima da tolerância de 1% (10 t). No II, passou de 1%, a tolerância some: cobra-se sobre todo o extravio (30 t). No IPI, a tolerância continua valendo: cobra-se só o que exceder (20 t). **(C)** acerta o II e estende a regra dele ao IPI. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1519` e `:1548`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
 
+^learnkit-242679573
 T | 19/12 17:27 · base é o preço normal internacional, FOB; CIF é do II |
 MCQ | A base de cálculo do Imposto de Exportação é: |
 A | (B) o preço normal em livre concorrência no mercado internacional, tomado o valor FOB. |
@@ -194,15 +176,7 @@ O | (D) o preço no mercado interno, acrescido de IPI e ICMS. |
 O | (E) o custo de aquisição no mercado interno. |
 I | Você marcou A; gabarito B. Causa: chute. A base do IE é o preço normal que a mercadoria alcançaria em livre concorrência no mercado internacional, com o preço à vista FOB (ou posto na fronteira) como indicativo. CIF (com frete e seguro) é a lógica do valor aduaneiro do II, por isso A e C erram; D e E trocam o mercado internacional pelo interno. Fonte: P2 - Legislação Aduaneira.md:1491 (RA, art. 214). [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]] |
 
-T | 19/12 17:27 · só no registro da DI; não incide na exportação |
-MCQ | Sobre a Taxa de Utilização do Siscomex, é correto afirmar que: |
-A | (A) é devida no registro da declaração de importação e não incide no registro de exportação. |
-O | (B) incide tanto no registro de importação quanto no de exportação. |
-O | (C) pode ser reajustada livremente por ato da RFB, segundo o STF. |
-O | (D) tem alíquota ad valorem sobre o valor aduaneiro. |
-O | (E) é imposto de competência residual da União. |
-I | Você marcou B; gabarito A. A taxa do Siscomex é taxa de polícia da importação: devida no registro da declaração de importação (DI ou DUIMP) e não incide no registro de exportação. A alíquota é específica, por declaração e por adição. O STF (RE 1.258.934) derrubou o reajuste por IN sem parâmetro e só admite atualizar até a inflação oficial. Fonte: P2 - Legislação Aduaneira.md:1441-1444 (Lei 9.716/1998, art. 3º; RA, art. 306). [[P2 - Legislação Aduaneira#Taxa de Utilização do Siscomex]] |
-
+^learnkit-352967089
 T | 19/12 17:27 · encomendante é responsável solidário, não contribuinte |
 MCQ | É contribuinte do Imposto de Importação: |
 A | (C) o destinatário de remessa postal internacional indicado pelo remetente. |
@@ -212,24 +186,7 @@ O | (D) o depositário, no extravio de mercadoria em armazém. |
 O | (E) o beneficiário do entreposto aduaneiro, ao receber a mercadoria para armazenar. |
 I | Você marcou B; gabarito C. Causa: chute. O II tem só três contribuintes: o importador, o destinatário de remessa postal indicado pelo remetente e o adquirente de mercadoria entrepostada. O encomendante predeterminado é responsável solidário, não contribuinte; transportador e depositário são responsáveis; o beneficiário do entreposto não é contribuinte, quem é contribuinte é o adquirente. Fonte: P2 - Legislação Aduaneira.md:1032-1035 (RA, arts. 104 a 106). [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] |
 
-T | 19/12 17:27 · suspensão e isenção = SECEX; restituição = RFB |
-MCQ | Sobre as modalidades clássicas de drawback, é correto afirmar que: |
-A | (A) suspensão e isenção são concedidas pela SECEX, por ato concessório; a restituição, pela RFB. |
-O | (B) suspensão e restituição são concedidas pela RFB, por ato concessório. |
-O | (C) a restituição, ou reposição de estoque, é a modalidade-padrão do regime. |
-O | (D) a suspensão permite repor o estoque na mesma quantidade dos insumos usados. |
-O | (E) todas as modalidades são concedidas pela RFB. |
-I | Você marcou B; gabarito A. Causa: chute. No drawback, suspensão e isenção são concedidas pela SECEX, por ato concessório; a restituição, pouco usada, pela RFB. A suspensão é a modalidade-padrão; a isenção é a que repõe o estoque. A alternativa B junta suspensão com restituição na RFB. Fonte: P2 - Legislação Aduaneira.md:4079 (RA, arts. 386, 393 e 397). [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] |
-
-T | 19/12 17:48 · peças de manutenção de transporte internacional, sem cobertura cambial, 5 anos |
-MCQ | O depósito afiançado é o regime que permite: |
-A | (E) estocar, com suspensão, materiais importados sem cobertura cambial para manutenção e reparo de veículos de empresa de transporte comercial internacional, por até 5 anos. |
-O | (A) armazenar mercadoria estrangeira à espera de comprador, com cobertura cambial. |
-O | (B) estocar peças para manutenção de embarcações de qualquer empresa nacional, por 1 ano. |
-O | (C) vender a passageiros em viagem internacional, com isenção. |
-O | (D) importar bens para industrializar e exportar, sob controle informatizado. |
-I | Você marcou A; gabarito E. Causa: chute. O depósito afiançado é o estoque de peças das companhias de transporte internacional: materiais importados sem cobertura cambial para manutenção e reparo de embarcação ou aeronave de empresa autorizada ao transporte comercial internacional, com suspensão, por até 5 anos. Na prática, só existem os das companhias aéreas. A alternativa A descreve o entreposto aduaneiro (estoque à espera de comprador); C é a loja franca e D, o RECOF. Fonte: P2 - Legislação Aduaneira.md:5039 e 5045 (RA, arts. 488 e 490). [[P2 - Legislação Aduaneira#Depósito afiançado (RA, arts. 488 a 492)]] |
-
+^learnkit-828138916
 T | 19/12 17:48 · tributos normais; isenção só de AFRMM e CIDE |
 MCQ | A microempresa Beta, optante pelo Simples, importa mercadorias por via marítima. É correto afirmar que: |
 A | (B) paga os tributos da importação normalmente, mas fica isenta do AFRMM e da CIDE-Combustíveis. |
@@ -238,30 +195,3 @@ O | (C) paga só o II, e os demais tributos vêm no DAS. |
 O | (D) fica isenta do II, mas paga o AFRMM. |
 O | (E) na exportação, fica isenta do Imposto de Exportação. |
 I | Você marcou C; gabarito B. Causa: chute. O Simples não alcança a importação: os tributos aduaneiros são cobrados normalmente, fora do DAS, com isenção só do AFRMM e da CIDE-Combustíveis (LC 123, art. 13, § 3º). Na exportação, a receita é segregada para reduzir o Simples, mas o IE incide normalmente. A alternativa C põe no DAS o que a lei deixa fora. Fonte: P2 - Legislação Aduaneira.md:2165 (LC 123/2006, art. 13, § 1º e § 3º). [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]] |
-
-T | 19/12 17:48 · 50% só sobre o excedente da cota |
-MCQ | Um viajante chega de avião com bens de US$ 2.500 sujeitos à cota. No regime de tributação especial da bagagem: |
-A | (E) paga II de 50% sobre US$ 1.500, o que excede a cota de US$ 1.000. |
-O | (A) paga II de 60% sobre US$ 2.500. |
-O | (B) paga II, IPI e ICMS sobre o excedente. |
-O | (C) paga II de 50% sobre US$ 2.000, porque a cota terrestre é de US$ 500. |
-O | (D) fica isento, porque bens de viajante são sempre de uso pessoal. |
-I | Você marcou A; gabarito E. Causa: chute. A bagagem cai no Regime de Tributação Especial: só II, a 50%, e só sobre o que exceder a cota. A cota é de US$ 1.000 por via aérea ou marítima e de US$ 500 por via terrestre, fluvial ou lacustre. 2.500 − 1.000 = 1.500 × 50%. A alternativa A usa os 60% do RTS (remessa postal) sobre o valor total. Fonte: P2 - Legislação Aduaneira.md:1128 (RA, art. 101; IN RFB 1.059/2010). [[P2 - Legislação Aduaneira#II: regimes de tributação simplificada, especial e unificada]] |
-
-T | 19/12 18:14 · tráfego local e exclusivo de veículos matriculados nelas |
-MCQ | Nas cidades fronteiriças, o RA admite o alfandegamento de pontos de fronteira: |
-A | (C) para o tráfego local e exclusivo de veículos matriculados nessas cidades. |
-O | (A) para qualquer veículo, de qualquer procedência. |
-O | (B) só para veículos de transporte de carga internacional. |
-O | (D) só para pedestres, sem veículos. |
-O | (E) mediante concessão a empresa privada. |
-I | Você marcou B; gabarito C. Causa: chute. Nas cidades fronteiriças (as cidades-gêmeas da fronteira), o RA admite pontos de fronteira alfandegados para o tráfego local e exclusivo de veículos matriculados nessas cidades, e as autoridades podem manter cadastro de quem cruza a fronteira habitualmente. A ideia é o vaivém da vida local, não a carga internacional (B). Fonte: P2 - Legislação Aduaneira.md:299 (RA, art. 14). [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]] |
-
-T | 19/12 18:14 · registrada a declaração, perde a espontaneidade até o desembaraço |
-MCQ | A importadora Psi registrou a declaração de importação e, antes do desembaraço, informou à RFB um erro de classificação, pagando a diferença com juros. Essa denúncia: |
-A | (D) não é espontânea, porque foi apresentada no curso do despacho, antes do desembaraço. |
-O | (A) é espontânea, porque não havia termo de início de fiscalização. |
-O | (B) é espontânea, porque veio acompanhada do pagamento com juros. |
-O | (C) só seria espontânea se feita depois do desembaraço. |
-O | (E) é espontânea, porque o registro da declaração não é procedimento fiscal. |
-I | Você marcou A; gabarito D. No aduaneiro, o despacho já é procedimento fiscal: registrada a declaração, o importador perde a espontaneidade até o desembaraço. Não precisa de termo de início, por isso a A erra. É a regra do CTN, art. 138, aplicada ao despacho: denúncia depois de iniciado o procedimento não exclui a responsabilidade. Fonte: P2 - Legislação Aduaneira.md:538 (RA, art. 683, § 1º, I). [[P2 - Legislação Aduaneira#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]] |
