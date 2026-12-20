@@ -17,7 +17,7 @@ pontos: "[[Questoes/Cadernos/Estatística/Estratégia RFB - 10. Distribuições 
 
 Questões FGV do PDF do curso (`inbox/RFB/Estatistica/md/10. Distribuições Discretas.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 38. No mapa de headings: 23.
+Questões: 38. No mapa de headings: 25.
 
 ## Variáveis Aleatórias Discretas: Esperança, Variância e Covariância (23)
 
@@ -1478,7 +1478,7 @@ Gabarito: **E**
 > = 30 dias e probabilidade de sucesso
 > :
 
-## (sem heading) (15)
+## (sem heading) (13)
 
 ### Q2 · #4002019462 · FGV Engenheiro de Segurança do Trabalho (EBSERH) 2025 · sem resposta ⚠️ figura/fórmula
 
@@ -2349,48 +2349,6 @@ Gabarito: **A**
 > (120) e o número total de audiências no mês (200):
 > Sabendo que o tamanho da amostra é n = 80, a esperança é:
 
-### Q28 · #4001041611 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
-
-*Secretaria de Estado da Fazenda do Amazonas* · p. 104
-
-Suponha que o número de carros que chega a uma praça de pedágio siga uma distribuição Poisson, com uma média de 2
-carros por minuto.
-A probabilidade de que, num intervalo de 2 minutos, passe no máximo um carro é aproximadamente igual a
-[use e⁻⁴ = 0,0183]
-
-- **A)** 0,09. ✅
-- **B)** 0,12.
-- **C)** 0,17.
-- **D)** 0,20.
-- **E)** 0,22.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> O enunciado informa que a média é de 2 carros por minuto e pede a probabilidade associada a um tempo de 2
-> minutos. O primeiro passo é calcular a média de carros a cada 2 minutos:
-> S −X = X + Y + Z −X = Y + Z
-> λ
-> ​ =
-> S−X
-> λ
-> ​ +
-> Y
-> λ
-> ​ =
-> Z
-> 2 + 3 = 5
->
-> A probabilidade de passar no máximo um carro, ou seja, 0 ou 1 carro é a soma:
-> A probabilidade da distribuição de Poisson é dada por:
-> Para k = 0, sendo
-> , temos:
-> Para k = 1, temos:
-> E a soma é:
-> Sendo
-> , temos:
-
 ### Q32 · #4001080541 · FGV Analista de Dados e Pesquisas (MP SC) 2022 · sem resposta ⚠️ fórmula
 
 *Ministério Público do Estado de Santa Catarina* · p. 111
@@ -2719,6 +2677,50 @@ Gabarito: **D**
 > necessariamente o
 > […]
 
+## Distribuições Discretas (2)
+
+### Q28 · #4001041611 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
+
+*Secretaria de Estado da Fazenda do Amazonas* · p. 104
+
+Suponha que o número de carros que chega a uma praça de pedágio siga uma distribuição Poisson, com uma média de 2
+carros por minuto.
+A probabilidade de que, num intervalo de 2 minutos, passe no máximo um carro é aproximadamente igual a
+[use e⁻⁴ = 0,0183]
+
+- **A)** 0,09. ✅
+- **B)** 0,12.
+- **C)** 0,17.
+- **D)** 0,20.
+- **E)** 0,22.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> O enunciado informa que a média é de 2 carros por minuto e pede a probabilidade associada a um tempo de 2
+> minutos. O primeiro passo é calcular a média de carros a cada 2 minutos:
+> S −X = X + Y + Z −X = Y + Z
+> λ
+> ​ =
+> S−X
+> λ
+> ​ +
+> Y
+> λ
+> ​ =
+> Z
+> 2 + 3 = 5
+>
+> A probabilidade de passar no máximo um carro, ou seja, 0 ou 1 carro é a soma:
+> A probabilidade da distribuição de Poisson é dada por:
+> Para k = 0, sendo
+> , temos:
+> Para k = 1, temos:
+> E a soma é:
+> Sendo
+> , temos:
+
 ### Q38 · #4001015509 · FGV Analista de Pesquisa Energética - Petróleo/Abastecimento (EPE) 2022 · sem resposta
 
 *Empresa de Pesquisa Energética* · p. 124
@@ -2795,9 +2797,11 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 24 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4001243940 | página |
 | 25 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4000874030 | página |
 | 27 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #59326859 | página |
+| 28 | [[P1 - Estatística#Distribuições Discretas]] | #4001041611 | curadoria |
 | 29 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4002122546 | página |
 | 30 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4001328551 | página |
 | 31 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4001328335 | página |
 | 33 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4001012355 | página |
 | 34 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4001243937 | página |
 | 36 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4000899971 | página |
+| 38 | [[P1 - Estatística#Distribuições Discretas]] | #4001015509 | curadoria |

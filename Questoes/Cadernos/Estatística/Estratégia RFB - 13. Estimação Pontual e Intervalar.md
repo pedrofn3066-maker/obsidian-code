@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Estatística/Estratégia RFB - 13. Estimação Pont
 
 Questões FGV do PDF do curso (`inbox/RFB/Estatistica/md/13. Estimação Pontual e Intervalar.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 60. No mapa de headings: 41.
+Questões: 60. No mapa de headings: 39.
 
-## Dimensionamento da Amostra e ICs Complementares (41)
+## (sem heading) (21)
 
 ### Q1 · #1810315288 · FGV Tecnologista - Estatística (IBGE) 2016 · sem resposta
 
@@ -274,3688 +274,6 @@ Gabarito: **A**
 > 50 × 2 + 30 × 3 + 20 × 4
 > ​ =
 > […]
-
-### Q3 · #4001730576 · FGV Auditor de Controle Externo - Área Administrativa - Especialidade Ciência de Dados (TCE PA) 2024 · sem resposta
-
-*Tribunal de Contas do Estado do Pará* · p. 38
-
-Os candidatos de um concurso público realizaram um teste de redação que vale até 1000 pontos. 5000 candidatos realizaram
-o teste, o que gerou uma distribuição das notas cuja média foi de 600 pontos e cujo desvio padrão foi de 90 pontos.
-
-Dessa distribuição são retiradas 40 novas amostras, com 100 notas em cada amostra, sem reposição.
-
-Dados: √4999 =70,7; 100/101 =0,99
-
-O desvio-padrão da distribuição das 40 médias obtidas a partir das novas amostras (de 100 notas) retiradas é igual a
-
-- **A)** 8,91. ✅
-- **B)** 9.
-- **C)** 60.
-- **D)** 89,1.
-- **E)** 90.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> Precisamos calcular o desvio padrão das médias amostrais. Para uma população infinita, a variância da média amostral
-> é a razão entre a variância da população e a média:
-> Considerando que a população é finita e que as amostras foram selecionadas sem reposição, devemos multiplicar
-> pelo fator de correção:
-> E o desvio padrão (ou erro padrão) da média amostral é a raiz quadrada desse resultado:
-> Var
-> =
-> (X)
-> ​
-> n
-> σ2
-> Var
-> =
-> (X)
-> ​ ×
-> n
-> σ2
-> ​
-> N −1
-> N −n
-> EP
-> =
-> (X)
-> ​ =
-> Var(
-> )
-> X
-> ​
-> ​ ×
-> ​
-> n
-> σ2
-> N −1
-> N −n
->
-> O enunciado informa que:
-> O número total de candidatos que realizaram o teste (população) é
-> ;
-> O desvio padrão da população é
-> ;
-> O tamanho de cada amostra é
-> .
-> Com isso, podemos calcular o desvio padrão:
-> Agora, vamos utilizar o dado fornecido de que
-> :
-> Logo, o desvio padrão é:
-
-### Q4 · #4001328337 · FGV Auditor de Controle Externo - Auditoria Governamental (TCE ES) 2022 · sem resposta
-
-*Tribunal de Contas do Estado do Espírito Santo* · p. 39
-
-A distribuição do comprimento de pranchas de surfe fabricadas por um artesão segue uma distribuição uniforme em [t-1/2,
-t+1/2], com t > 0.
-Suponha que uma amostra aleatória de 12 pranchas é medida, e a média amostral, X_b, é calculada.
-Nesse caso:
-
-- **A)** a esperança de X_b é t e Pr (X_b < t - 1/6) é aproximadamente 95%;
-- **B)** a esperança de X_b é t/2 e Pr (X_b > t + 1/6) é aproximadamente 95%;
-- **C)** a esperança de X_b é t/2 e Pr (X_b <= t - 1/6) é aproximadamente 97%;
-- **D)** a esperança de X_b é t/4 e Pr (X_b > t + 1/6) é aproximadamente 2,5%;
-- **E)** a esperança de X_b é t e Pr (X_b <= t - 1/6) é aproximadamente 2,5%. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> O enunciado informa que a variável segue distribuição uniforme no intervalo
-> . Assim, a média e a
-> variância de cada variável são:
-> N = 5000
-> σ = 90
-> n = 100
-> EP
-> =
-> (X)
-> ​ =
-> ​ ×
-> ​
-> 100
-> 902
-> 5000 −1
-> 5000 −100
-> ​ ×
-> 10
-> 90
-> ​ =
-> ​
-> 4999
-> 4900
-> 9 ×
-> ​ =
-> ​
-> 4999
-> 70
-> 9 ×
-> ​
-> 70,7
-> 70
-> ​ =
-> 101
-> 100
-> 0,99
-> ​ =
-> 70,7
-> 70
-> ​ =
-> 707
-> 700
-> ​ =
-> 7 × 101
-> 7 × 100
-> ​ =
-> 101
-> 100
-> 0,99
-> EP
-> =
-> (X)
-> 9 × 0,99 = 8,91
-> t −
-> ​, t +
-> ​
-> [
-> 2
-> 1
-> 2
-> 1]
->
-> Com base no teorema central do limite, podemos aproximar a média de 12 variáveis a uma distribuição normal, cuja
-> média é:
-> Com isso, verificamos que as alternativas B, C e D estão erradas. Ademais, a variância é:
-> E o desvio padrão é a raiz quadrada:
-> Portanto, a transformação para a normal padrão é:
-> Assim, a probabilidade associada a
->  corresponde ao seguinte valor de z:
-> Em outras palavras, a probabilidade indicada nas alternativas A e E
->  corresponde à probabilidade
-> , que é aproximadamente 2,5% (e não 95%).
-
-### Q6 · #4001270127 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
-
-*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 41
-
-Considere uma amostra aleatória simples X₁, X₂ ..., Xₙ de uma variável normalmente distribuída com média  e variância σ² e
-as estatísticas suficientes x̅ e ∑ (Xᵢ - x̅ )².
-Analise as afirmativas a seguir e assinale V para a verdadeira e F para a falsa.
-I. x̅ tem distribuição N(μ, σ²/N)
-II. ∑ (Xᵢ - X)² / σ² tem distribuição qui-quadrado com (n – 1) graus de liberdade.
-III. x̅ e ∑(Xᵢ - x̅)² são independentes.
-As afirmativas são, respectivamente,
-
-- **A)** V, F e F.
-- **B)** F, V e V.
-- **C)** V, F e V.
-- **D)** F, V e F.
-- **E)** V, V e V. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> Quando a população segue distribuição normal, com média
->  e variância
-> , a média amostral segue distribuição
-> normal, com média
->  e variância
-> . Logo, a afirmativa I é verdadeira.
-> Nessa situação, o estimador para a variância (variância amostral)
-> , multiplicado pelo fator
-> , segue distribuição qui-quadrado com
->  graus de liberdade:
-> Assim, de fato,
->  segue distribuição qui-quadrado com
->  graus de liberdade e a afirmativa II
-> é verdadeira. Por fim, a afirmativa III também é verdadeira, pois a média amostral e a variância amostral, para uma
-> população normal, são independentes.
-
-### Q9 · #4001271038 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
-
-*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 53
-
-Suponha que X₁, X₂, ..., Xₙ seja uma amostra aleatória da densidade f(x; θ) = θxᵒ ⁻¹, se 0 < x < 1, f( x ) = 0 nos demais casos, θ
-> 0. Uma estatística suficiente para θ é dada por
-
-- **A)** S = ∑ⁿᵢ = 1 Xᵢ
-- **B)** S = 1/∑ⁿᵢ = 1 Xᵢ
-- **C)** S = ∑ⁿᵢ = 1 X²ᵢ
-- **D)** S = ∏ⁿᵢ = 1 Xᵢ ✅
-- **E)** S = máx{Xᵢ}
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Para resolver essa questão, vamos utilizar o teorema de Neyman-Fisher. A função conjunta da amostra é:
-> Para a estatística
-> , temos:
-> Que não depende de qualquer valor da amostra além da estatística. Assim, temos
-> , tal
-> que:
-> Assim concluímos que
->  é uma estatística suficiente para
-> . Com qualquer outra estatística indicada
-> dentre as alternativas, não será possível aplicar o teorema.
-> Não viés
-> g = θ .(1 −
-> t
-> θ)3−t
-> θ
-> t
-> h =
-> θ
-> .(1 −
-> −x
-> ​.x
-> ​+x
-> ​+x
-> ​
-> 2
-> 3
-> 2
-> 3
-> θ)x
-> ​.x
-> ​−x
-> ​−x
-> ​
-> 2
-> 3
-> 2
-> 3
-> θ
-> f(x, θ)
-> g(θ, t)
-> h(x)
-> f(x, θ) = θ.x
-> ​ ×
-> 1
-> θ−1
-> … × θ.x
-> ​ =
-> n
-> θ−1
-> θ
-> x
-> ​ × … × x
-> ​
-> n (
-> 1
-> n)θ−1
-> S =
-> ​X
-> ​ =
-> ∏i=1
-> n
-> i
-> x
-> ​ ×
-> 1
-> … × x
-> ​n
-> f(x, θ) = θ .S
-> n
-> θ−1
-> f(x, θ) = g(θ, S) × h(x)
-> g(θ, S) = θ .S
-> n
-> θ−1
-> h(x) = 1
-> S =
-> ​X
-> ​
-> ∏i=1
-> n
-> i
-> θ
->
-> Dizemos que um estimador
->  é não viesado (também chamado de não viciado ou não
-> tendencioso) quando a sua esperança é igual ao parâmetro populacional  sendo estimado:
-> Em relação aos principais estimadores que mencionamos anteriormente, temos:
-> Logo, podemos afirmar que a média amostral
->  é um estimador não viesado (ENV) para a
-> média populacional; o parâmetro amostral  é um ENV para o parâmetro populacional; e
->  é
-> um ENV para a variância populacional.
-> Apesar de
->  ser um estimador não tendencioso para a variância populacional, a sua raiz
-> quadrada
->  é um estimador tendencioso para o desvio padrão populacional, ou seja, a
-> esperança de
->  é diferente do desvio padrão populacional¹, embora seja o estimador mais
-> comum.
-> θ
-> θ
-> ​
-> ​
-> E
-> ​ =
-> (θ
-> ​
-> NT )
-> θ
-> ​
-> E
-> =
-> (X)
-> μ
-> E
-> ​ =
-> (p)
-> p
-> E s
-> =
-> ( 2)
-> σ2
-> X
-> ​p
-> s2
-> ​
-> O estimador não tendencioso para a variância populacional é
-> definido como:
-> ​
-> Já o estimador
-> , com a divisão por
->  em vez
-> de
-> , é tendencioso, ou seja:
-> ​
-> s =
-> 2
-> ​
-> n −1
-> ​ (X
-> ​ −
-> )
-> ∑
-> i
-> X
-> 2
-> s
-> ​ =
-> ∗
-> 2
-> ​
-> n
-> ​ (X
-> ​ −
-> )
-> ∑
-> i
-> X
-> 2
-> n
-> n −1
-> E s
-> ​ =
-> ( ∗
-> 2) σ2
-> ​
-> s2
-> s =
-> ​
-> s2
-> s
->
-> Outra forma de descrever essa propriedade é com base no erro, que é a diferença entre o
-> estimador e o parâmetro populacional:
-> A esperança do erro é chamada de viés do estimador (ou tendenciosidade), denotado por
-> :
-> O viés pode ser calculado pelas propriedades da esperança:
-> Assim, o viés representa a diferença entre a média (ou esperança) da estimativa e o parâmetro
-> populacional estimado. Para um estimador
->  não tendencioso, a sua esperança é igual ao
-> parâmetro populacional
-> . Logo, o viés do estimador (esperança do erro) é nulo:
-> ¹ Essa aparente discrepância decorre do fato de que a esperança da raiz quadrada é diferente
-> da raiz quadrada da esperança:
-> Cálculo do Viés para a Média
-> […]
-
-### Q10 · #4001243894 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
-
-*Tribunal Regional do Trabalho do Maranhão (16ª Região)* · p. 65
-
-Atenção: tabelas das distribuições Normal-padrão e t-Student encontram-se abaixo. Use-as, se precisar.
-Distribuição t de Student
-μ
-T
-
-Suponha uma amostra X₁, X₂, X₃, X₄ de uma variável populacional com média μ e variância σ². Se 𝑋̅ é a média amostral,
-assinale a opção que apresenta uma estatística não tendenciosa para σ²
-
-- **A)** (X₁²+ X₂²+ X₃²+X₄²- 4𝑋̅²)/3 ✅
-- **B)** (X₁²+ X₂²+ X₃²+X₄²)/3
-- **C)** (X₁²+ X₂²+ X₃²+X₄²)/4
-- **D)** (X₁²+ X₂²+ X₃²+X₄² -𝑋̅²)/3
-- **E)** (X₁²+ X₂²+ X₃²+X₄² - 4𝑋̅²)/4
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> Para identificar o estimador não tendencioso para a variância
-> , precisamos calcular a sua esperança.
-> A esperança do estimador da alternativa A é:
-> Sendo
->  e
-> , com
-> , então:
-> σ2
-> E θ
-> ​ =
-> ( A)
-> E
-> ​
-> =
-> (
-> 3
-> X
-> ​ + X
-> ​ + X
-> ​ + X
-> ​ −4.
-> 1
-> 2
-> 2
-> 2
-> 3
-> 2
-> 4
-> 2
-> X
-> 2
-> )
-> ​
-> 3
-> E(X
-> ​) + E(X
-> ​) + E(X
-> ​) + E(X
-> ​) −4.E(
-> )
-> 1
-> 2
-> 2
-> 2
-> 3
-> 2
-> 4
-> 2
-> X
-> 2
-> E X
-> ​ =
-> (
-> i
-> 2)
-> σ +
-> 2
-> μ2
-> E
-> =
-> (X
-> 2)
-> ​ +
-> n
-> σ2
-> μ2
-> n = 4
-> E θ
-> ​ =
-> ( A)
-> ​
-> 3
-> σ + μ + σ + μ + σ + μ + σ + μ −4
-> ​ + μ
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> ( 4
-> σ2
-> 2)
->
-> Que é igual ao parâmetro
->  estimado. Logo, esse estimador é não tendencioso.
-> Mas, vejamos as demais alternativas. A esperança do estimador da alternativa B é:
-> Sendo
-> :
-> Que é diferente de
-> . Logo, esse estimador é tendencioso.
-> Em relação ao estimador da alternativa C, temos:
-> Sendo
-> :
-> Que também é diferente de
-> . Logo, esse estimador é tendencioso. Vejamos o estimador da alternativa D:
-> Sendo
->  e
-> , com
-> , então:
-> Que é diferente de
-> . Logo, esse estimador é tendencioso.
-> Por fim, a esperança do estimador da alternativa E é:
-> Sendo
->  e
-> , com
-> , então:
-> E θ
-> ​ =
-> ( A)
-> ​ =
-> 3
-> 4.σ + 4.μ −σ −4.μ
-> 2
-> 2
-> 2
-> 2
-> ​ =
-> 3
-> 3.σ2
-> σ2
-> σ2
-> E θ
-> ​ =
-> ( B)
-> E
-> ​
-> =
-> (
-> 3
-> X
-> ​ + X
-> ​ + X
-> ​ + X
-> ​
-> 1
-> 2
-> 2
-> 2
-> 3
-> 2
-> 4
-> 2
-> )
-> ​
-> 3
-> E(X ) + E(X
-> ​) + E(X
-> ​) + E(X
-> ​)
-> 1
-> 2
-> 2
-> 2
-> 3
-> 2
-> 4
-> 2
-> E X
-> ​ =
-> (
-> i
-> 2)
-> σ +
-> 2
-> μ2
-> E θ
-> ​ =
-> ( B)
-> ​ =
-> 3
-> σ + μ + σ + μ + σ + μ + σ + μ
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> ​ =
-> 3
-> 4.σ + 4.μ
-> 2
-> 2
-> ​(σ +
-> 3
-> 4
-> 2
-> μ )
-> 2
-> σ2
-> E θ
-> ​ =
-> ( C)
-> E
-> ​
-> =
-> (
-> 4
-> X
-> ​ + X
-> ​ + X
-> ​ + X
-> ​
-> 1
-> 2
-> 2
-> 2
-> 3
-> 2
-> 4
-> 2
-> )
-> ​
-> 4
-> E(X
-> ​) + E(X
-> ​) + E(X
-> ​) + E(X
-> ​)
-> 1
-> 2
-> 2
-> 2
-> 3
-> 2
-> 4
-> 2
-> E X
-> ​ =
-> (
-> i
-> 2)
-> σ +
-> 2
-> μ2
-> E θ
-> ​ =
-> ( C)
-> ​ =
-> 4
-> σ + μ + σ + μ + σ + μ + σ + μ
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> ​ =
-> 4
-> 4.σ + 4.μ
-> 2
-> 2
-> σ +
-> 2
-> μ2
-> σ2
-> E θ
-> ​ =
-> ( D)
-> E
-> ​
-> =
-> (
-> 3
-> X
-> ​ + X
-> ​ + X
-> ​ + X
-> ​ −
-> 1
-> 2
-> 2
-> 2
-> 3
-> 2
-> 4
-> 2
-> X
-> 2
-> )
-> ​
-> 3
-> E(X
-> ​) + E(X
-> ​) + E(X
-> ​) + E(X
-> ​) −E(
-> )
-> 1
-> 2
-> 2
-> 2
-> 3
-> 2
-> 4
-> 2
-> X
-> 2
-> E X
-> ​ =
-> (
-> i
-> 2)
-> σ +
-> 2
-> μ2
-> E
-> =
-> (X
-> 2)
-> ​ +
-> n
-> σ2
-> μ2
-> n = 4
-> E θ
-> ​ =
-> ( D)
-> ​
-> 3
-> σ + μ + σ + μ + σ + μ + σ + μ −
-> ​ + μ
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> ( 4
-> σ2
-> 2)
-> E θ
-> ​ =
-> ( D)
-> ​ =
-> 3
-> 4.σ + 4.μ −
-> −4.μ
-> 2
-> 2
-> 4
-> σ2
-> 2
-> ​ −
-> 3
-> 4.σ2
-> ​ =
-> 12
-> σ2
-> ​ =
-> 12
-> 16.σ −σ
-> 2
-> 2
-> =
-> ​σ
-> 12
-> 15.σ2
-> 4
-> 5
-> 2
-> σ2
-> E θ
-> ​ =
-> ( E)
-> E
-> ​
-> =
-> (
-> 4
-> X
-> ​ + X
-> ​ + X
-> ​ + X
-> ​ −4.
-> 12
-> 22
-> 32
-> 42
-> X
-> 2
-> )
-> ​
-> 4
-> E(X
-> ​) + E(X
-> ​) + E(X
-> ​) + E(X
-> ​) −4.E(
-> )
-> 12
-> 22
-> 32
-> 42
-> X
-> 2
-> E X
-> ​ =
-> (
-> i
-> 2)
-> σ +
-> 2
-> μ2
-> E
-> =
-> (X
-> 2)
-> ​ +
-> n
-> σ2
-> μ2
-> n = 4
-> E θ
-> ​ =
-> ( D)
-> ​
-> 4
-> σ + μ + σ + μ + σ + μ + σ + μ −4
-> ​ + μ
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> 2
-> ( 4
-> σ2
-> 2)
->
-> Que também é diferente de
-> . Logo, esse estimador também é tendencioso.
-
-### Q11 · #4000971695 · FGV Consultor do Tesouro Estadual - Ciências Econômicas (SEFAZ ES) 2021 · sem resposta
-
-*Secretaria de Estado da Fazenda do Espírito Santo* · p. 98
-
-Uma amostra aleatória simples de tamanho 4 de uma população normalmente distribuída forneceu os seguintes dados:
-2,1 3,8 3,1 3,0
-As estimativas de máxima verossimilhança da média e da variância populacionais são respectivamente
-
-- **A)** 3,0 e 0,486.
-- **B)** 2,8 e 0,386.
-- **C)** 2,8 e 0,535.
-- **D)** 3,0 e 0,544.
-- **E)** 3,0 e 0,365. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> Essa questão trabalha com o método de máxima verossimilhança para estimar a média e a variância de uma
-> população com distribuição normal. Para estimar a média populacional, utilizamos a média amostral:
-> Já a estimativa de máxima verossimilhança para a variância é o estimador tendencioso, em que dividimos a soma dos
-> quadrados dos desvios por
-> , e não por
-> :
-> Para calcular o numerador, vamos construir uma tabela com os desvios:
-> E o numerador é a soma dos valores da última linha:
-> =
-> X
-> ​ =
-> n
-> ​x
-> ∑
-> ​ =
-> 4
-> 2,1 + 3,8 + 3,1 + 3,0
-> ​ =
-> 4
-> 12
-> 3
-> n
-> n −1
-> ​ =
-> σ
-> ​
-> MV
-> 2
-> ​
-> n
-> ​ x
-> ​ −
-> ∑(
-> i
-> X)
-> 2
->
-> Para calcular o estimador da variância, dividimos esse resultado por
-> :
-
-### Q13 · #4001928519 · FGV Auditor de Controle Externo - Área Comum (TCE PI) 2025 · sem resposta
-
-*Tribunal de Contas do Estado do Piauí* · p. 102
-
-Um bom estimador de um parâmetro θ deve
-
-- **A)** ser não tendencioso e ter variância grande.
-- **B)** ser tendencioso e ter variância pequena.
-- **C)** ser não tendencioso e ter variância pequena. ✅
-- **D)** ser tendencioso e ter variância grande.
-- **E)** ter tendência pequena, compensada por variância razoavelmente grande.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> Dentre as propriedades dos estimadores, há o não viés, ou seja, um bom estimador deve ser não tendencioso. Além
-> disso, ele deve ser eficiente, o que é inversamente relacionado à variância, ou seja, um bom estimador deve ter
-> variância pequena.
-
-### Q14 · #4001635567 · FGV Estatístico (SES-MT) 2024 · sem resposta
-
-*Secretaria de Estado de Saúde de Mato Grosso* · p. 102
-
-Uma amostra aleatória simples X₁, X₂, X₂, X₄, de tamanho 4, será obtida de uma variável populacional com média μ.
-Considere os seguintes possíveis estimadores de μ:
-T₁ = (X₁ + X₂ + X₃ + X₄) / 4
-Questões Comentadas - FGV
-Estimação Pontual
-
-T₂ = (X₁ + 2X₂ + 3X₃ + 4X₄) / 10
-T₃ = X₄
-T₄ = (X₁- X₂ + 3X₃- X₄) / 4
-São estimadores não tendenciosos de μ:
-
-- **A)** T₁ e T₃ , apenas.
-- **B)** T₁ e T₂ , apenas.
-- **C)** T₁, T₂ e T₃, apenas. ✅
-- **D)** T₁, T₂,T₃ e T₄.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> Para verificar se os estimadores são não tendenciosos, devemos calcular a esperança desses estimadores. Em relação ao
-> primeiro estimador, temos:
-> Considerando que a amostra segue a mesma distribuição da população, temos
-> :
-> Como a esperança do estimador é igual à esperança da variável, concluímos que o estimador é não tendencioso. Em
-> relação ao segundo estimador, temos:
-> Assim, o segundo estimador também é não tendencioso. Em relação ao terceiro estimador, temos:
-> Logo, o terceiro estimador também é não tendencioso. Em relação ao quarto estimador, temos:
-> Que é diferente de
-> . Portanto, o quarto estimador é tendencioso.
-> E T
-> ​ =
-> (
-> 1)
-> E
-> ​
-> =
-> (
-> 4
-> X
-> ​ + X
-> ​ + X
-> ​ + X
-> ​
-> 1
-> 2
-> 3
-> 4 )
-> ​
-> 4
-> E X
-> ​ + E X
-> ​ + E X
-> ​ + E(X
-> ​)
-> (
-> 1)
-> (
-> 2)
-> (
-> 3)
-> 4
-> E X
-> ​ =
-> (
-> 1)
-> E X
-> ​ =
-> (
-> 2)
-> E X
-> ​ =
-> (
-> 3)
-> E X
-> ​ =
-> (
-> 4)
-> E(X)
-> E T
-> ​ =
-> (
-> 1)
-> ​ =
-> 4
-> E(X) + E(X) + E(X) + E(X)
-> ​ =
-> 4
-> 4.E(X)
-> E(X)
-> E T
-> ​ =
-> (
-> 2)
-> E
-> ​
-> =
-> (
-> 10
-> X
-> ​ + 2.X
-> ​ + 3.X
-> ​ + 4.X
-> ​
-> 1
-> 2
-> 3
-> 4 )
-> ​
-> 10
-> E X
-> ​ + 2.E X
-> ​ + 3.E X
-> ​ + 4.E(X
-> ​)
-> (
-> 1)
-> (
-> 2)
-> (
-> 3)
-> 4
-> E T
-> ​ =
-> (
-> 2)
-> ​ =
-> 10
-> E(X) + 2.E(X) + 3.E(X) + 4.E(X)
-> ​ =
-> 10
-> 10.E(X)
-> E(X)
-> E T
-> ​ =
-> (
-> 3)
-> E X
-> ​ =
-> (
-> 4)
-> E(X)
-> E T
-> ​ =
-> (
-> 4)
-> E
-> ​
-> =
-> (
-> 4
-> X
-> ​ −X
-> ​ + 3.X
-> ​ −X
-> ​
-> 1
-> 2
-> 3
-> 4 )
-> ​
-> 4
-> E X
-> ​ −E X
-> ​ + 3.E X
-> −E X
-> ​
-> (
-> 1)
-> (
-> 2)
-> (
-> 3)
-> (
-> 4)
-> E T
-> =
-> (
-> 4)
-> ​ =
-> 4
-> E(X) −E(X) + 3.E(X) −E(X)
-> ​ =
-> 4
-> 2.E(X)
-> ​
-> 2
-> E(X)
-> E(X)
-
-### Q15 · #4001693701 · FGV Tecnologista Pleno I - Desenvolvimento ou Aprimoramento de Sistema de Assimilação de Dados nas 2024 · sem resposta
-
-*Instituto Nacional de Pesquisas Espaciais* · p. 104
-
-Componentes do Sistema Terrestre (INPE)
-Cientistas interessados em estimar os parâmetros de modelos de assimilação oceânica, utilizaram um método de estimação
-cujo objetivo é minimizar a soma dos quadrados das diferenças entre o valor estimado e valor real.
-Diante do exposto, assinale a opção que apresenta o método que se enquadra na descrição do objetivo acima.
-
-- **A)** da máxima verossimilhança.
-- **B)** bayesiano.
-- **C)** do problema inverso.
-- **D)** dos momentos.
-- **E)** dos mínimos quadrados. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> O método de estimação que minimiza a soma dos quadrados das diferenças entre o valor estimado e o valor real é o
-> método dos mínimos quadrados, como descrito na alternativa E. Em outras palavras, ele minimiza o erro quadrático
-> total da amostra.
-> O método de máxima verossimilhança (A) busca a estimativa para a qual a probabilidade de obter a amostra
-> observada é a maior possível.
-> O método dos momentos (D) iguala os momentos amostrais aos teóricos (ou populacionais).
-
-### Q16 · #4001809933 · FGV Analista em Gestão Pública - Estatístico (Pref Vitória/ES) 2024 · sem resposta
-
-*Prefeitura de Vitória (ES)* · p. 104
-
-Avalie se as afirmativas a seguir, acerca das características de um bom estimador são falsas (F) ou verdadeiras (V).
-(   ) Um bom estimador de um parâmetro θ deve ser não tendencioso para θ.
-(   ) Um bom estimador de um parâmetro θ deve ter a maior variância possível.
-(   ) Um bom estimador de um parâmetro θ deve ter erro médio quadrático máximo.
-As afirmativas são, respectivamente,
-
-- **A)** F – F – F.
-- **B)** F – V – F.
-- **C)** V – V – V.
-- **D)** V – F – F. ✅
-- **E)** V – F – V.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Para resolver essa questão precisamos conhecer as propriedades dos estimadores.
-> A primeira afirmativa é verdadeira, porque a não tendência (ou o não viés) é, de fato, uma das propriedades dos
-> estimadores. Logo, um bom estimador deve realmente ser não tendencioso.
-> A segunda afirmativa é falsa, porque a variância está inversamente relacionada à precisão do estimador, de modo que
-> quanto maior a variância, menor a precisão. Assim, um bom estimador deve ter a menor variância possível.
-> A terceira afirmativa também é falsa, porque o erro quadrático médio, que é a soma da variância com o quadrado do
-> viés, também deve ser o menor possível.
-
-### Q17 · #4001662864 · FGV Analista de Controle Externo - Especialidade: Controle Externo (TCE GO) 2024 · sem resposta
-
-*Tribunal de Contas do Estado de Goiás* · p. 105
-
-Num processo de estimação pontual de um parâmetro θ por um estimador T, avalie se as seguintes propriedades de T são
-desejáveis:
-I. T deve ser tendencioso para θ.
-II. T deve ter variância pequena.
-III. T deve ter o maior erro quadrático médio possível.
-Está correto apenas o que se afirma em
-
-- **A)** I.
-- **B)** II. ✅
-- **C)** III.
-- **D)** I e III.
-- **E)** II e III.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA B.
-> Novamente, precisamos das propriedades dos estimadores.
-> Em relação à afirmativa I, a um bom estimador deve ser não tendencioso, isto é, a sua esperança deve ser igual ao
-> parâmetro populacional estimado. Logo, a afirmativa I é falsa.
-> Em relação à afirmativa II, a variância está inversamente relacionada à precisão do estimador, de modo que quanto
-> maior a variância, menor a precisão. Assim, um bom estimador deve ter variância pequena. Logo, a afirmativa II é
-> verdadeira.
-> Em relação à afirmativa III, o erro quadrático médio, que é a soma da variância com o quadrado do viés, deve ser o
-> menor possível. Logo, a afirmativa III é falsa.
-
-### Q18 · #4001684358 · FGV Auditor Federal de Finanças e Controle - Econômico Financeira (STN) 2024 · sem resposta
-
-*Secretaria do Tesouro Nacional* · p. 106
-
-Suponha que uma amostra aleatória simples X₁, X₂, ...,
-, de tamanho n, será observada para se estimar a média μ de
-uma variável populacional suposta normalmente distribuída com média μ e variância σ².
-O pesquisador cogita usar a média amostral 𝑋̅ como estimador de μ. Avalie se, nessas condições, as seguintes afirmativas
-acerca das propriedades de 𝑋̅ estão corretas:
-I. 𝑋̅ é estimador não tendencioso de variância uniformemente mínima de μ.
-II. 𝑋̅ é estimador de máxima verossimilhança de μ.
-III. 𝑋̅ é uma estatística suficiente.
-Está correto o que se afirma em
-
-- **A)** I, apenas.
-- **B)** I e II, apenas.
-- **C)** I e III, apenas.
-- **D)** II e III, apenas.
-- **E)** I, II e III. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> Vamos analisar as afirmativas, em relação à média amostral.
-> Em relação à afirmativa I, a média amostral é, de fato, um estimador eficiente para a média de uma população normal,
-> ou seja, ele é não tendencioso e de variância mínima. Logo, a afirmativa I está certa.
->
-> Em relação à afirmativa II, a média amostral é, de fato, o estimador para a média de uma população normal, obtido
-> pelo método da máxima verossimilhança, logo, a afirmativa II está certa.
-> Em relação à afirmativa III, a média amostral é, sim, uma estatística suficiente, pois ela captura todas as informações
-> disponíveis na amostra, para estimar a média populacional.
-
-### Q19 · #4001864581 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado de Roraima* · p. 107
-
-Considere uma amostra aleatória simples X₁, X₂,..., Xₙ de uma variável aleatória populacional X com média μ e variância σ².
-Sejam: 𝑋̅ =
- e 𝑆² =
-Em relação à estimação de μ e de σ², avalie se as seguintes afirmativas são verdadeiras (V) ou falsas (F).
-(  ) 𝑋̅ é estimador não tendencioso de variância uniformemente mínima de μ.
-(  ) 𝑆² é estimador não tendencioso de σ².
-(  ) 𝑋̅ é estimador de máxima verossimilhança de μ.
-(  ) 𝑆² é estimador de máxima verossimilhança de σ².
-As afirmativas são, respectivamente,
-
-- **A)** V – V – V – V.
-- **B)** V – F – V – V. ✅
-- **C)** V – V – F – F.
-- **D)** F – V – F – V.
-- **E)** F – F – V – V.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA B.
-> Vamos analisar as afirmativas, em relação aos estimadores
->  e
-> .
-> Em relação à primeira afirmativa, a média amostral
->  é realmente o estimador não tendencioso de variância mínima
-> para a média populacional. Logo, essa afirmativa é verdadeira.
-> Em relação à segunda afirmativa, o estimador
-> , em que dividimos a soma dos quadrados dos desvios por
-> , é um
-> estimador tendencioso para a variância populacional. O estimador não tendencioso é aquele em que dividimos por
-> . Logo, essa afirmativa é falsa.
-> Ademais, quando utilizamos o método da máxima verossimilhança, para uma população normal, obtemos a média
-> amostral
->  como estimador para a média populacional (logo, a terceira afirmativa é verdadeira) e
->  como estimador
-> (tendencioso) para a variância populacional (logo, a quarta afirmativa é verdadeira).
-> X
-> S2
-> X
-> S2
-> n
-> n −1
-> X
-> S2
-
-### Q20 · #4001635558 · FGV Estatístico (SES-MT) 2024 · sem resposta
-
-*Secretaria de Estado de Saúde de Mato Grosso* · p. 108
-
-Uma amostra aleatória simples X₁, X₂, ..., Xₙ de tamanho n será obtida de uma variável aleatória populacional
-normalmente distribuída com média μ e variância σ².
-Se 𝑋̅ e s² =
- /(𝑛 − 1) são a média amostral e a variância amostral de μ e de σ², respectivamente, então
-os estimadores de máxima verossimilhança de μ e de σ² são, respectivamente,
-
-- **A)** n𝑋̅ e (n – 1)s²/n.
-- **B)** (n – 1) 𝑋̅/n e s².
-- **C)** 𝑋̅ e s².
-- **D)** 𝑋̅ e (n – 1)s²/n. ✅
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> O estimador de máxima verossimilhança para a média de uma população com distribuição normal é a média amostral
-> .
-> E para a variância da população é o estimador tendencioso, em que dividimos a soma dos quadrados dos desvios por
-> :
-> Portanto, a partir do estimador não tendencioso para a variância
-> , devemos multiplicá-lo
-> por
->  e dividi-lo por
->  para obter o estimador de máxima verossimilhança:
-
-### Q22 · #4001864596 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado de Roraima* · p. 111
-
-A seguinte amostra aleatória simples foi observada de uma distribuição Bernoulli(p):
-1 1 0 0 0 1 0 1 0 1 0 0 0 0 1 0 1 1 1 0 1 1 0 0 1
-Nesse caso, a estimativa de máxima verossimilhança de p é igual a
-
-- **A)** 0,24
-- **B)** 0,30
-- **C)** 0,36
-- **D)** 0,48 ✅
-- **E)** 0,54
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> P(X < 2) = P(X = 0) + P(X = 1) = e
-> +
-> −4
-> 4.e
-> =
-> −4
-> 5.e
-> ≅
-> −4
-> 5 × 0,018 = 0,09
-> P(X ≥2) = 1 −0,09 = 0,91
-> f(θ, x) =
-> ​
-> x!
-> e
-> .θ
-> −θ
-> x
-> L(θ,  x
-> ​)
-> i
-> L θ,  x
-> ​ =
-> (
-> i)
-> ​f(θ, x
-> ​) =
-> ∏i=1
-> n
-> i
-> ​ ×
-> x
-> ​!
-> 1
-> e
-> .θ
-> −θ
-> x
-> ​1
-> ​ ×
-> x
-> ​!
-> 2
-> e
-> .θ
-> −θ
-> x
-> ​2
-> … ×
-> ​ =
-> x
-> ​!
-> n
-> e
-> .θ
-> −θ
-> x
-> ​n
-> ​
-> ​ x
-> ​!
-> ∏i=1
-> n
-> (
-> i )
-> e
-> .θ
-> −n.θ
-> ​ x
-> ​
-> ∑i=1
-> n
-> i
-> ln L θ,  x
-> ​ =
-> (
-> i)
-> ln (e
-> ) +
-> −n.θ
-> ln θ
-> −
-> (
-> ​ x
-> ​
-> ∑i=1
-> n
-> i)
-> ​ln x
-> ​! =
-> ∑i=1
-> n
-> (
-> i )
-> −n.θ +
-> ​x
-> ​. ln θ −
-> ∑i=1
-> n
-> i
-> ​ln (x
-> ​!)
-> ∑i=1
-> n
-> i
-> θ
-> ​ =
-> ∂θ
-> ∂ln L θ,  x
-> ​
-> (
-> i)
-> −n +
-> ​ =
-> θ
-> ​x
-> ​
-> ∑i=1
-> n
-> i
-> 0
-> ​ =
-> θ
-> ​x
-> ​
-> ∑i=1
-> n
-> i
-> n
-> θ =
-> ​
-> n
-> ​x
-> ​
-> ∑i=1
-> n
-> i
->
-> A estimativa de máxima verossimilhança para a proporção populacional p é a proporção amostral, dada pela soma dos
-> elementos, dividida pela quantidade total de elementos:
-
-### Q24 · #4001693697 · FGV Tecnologista Pleno I - Desenvolvimento ou Aprimoramento de Sistema de Assimilação de Dados nas 2024 · sem resposta
-
-*Instituto Nacional de Pesquisas Espaciais* · p. 113
-
-Componentes do Sistema Terrestre (INPE)
-Uma empresa faz pesquisas na área ambiental. Sabe-se que o tempo entre secas (em anos) em determinada região no Brasil
-segue uma distribuição exponencial com parâmetro β.
-
-Considere uma amostra de tamanho 5 cujos elementos são 15, 18, 20, 22 e 25.
-
-Aplicando o método da máxima verossimilhança, o valor da estimativa de β é
-
-- **A)** 0,01.
-- **B)** 0,03.
-- **C)** 0,05. ✅
-- **D)** 0,10.
-- **E)** 0,12.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> =
-> θ
-> ​ =
-> X
-> 1
-> ​
-> ​X
-> ​
-> ∑i=1
-> n
-> i
-> n
-> f(θ, x) =
-> θ.e−θ.x
-> L(θ,  x
-> ​)
-> i
-> L θ,  x
-> ​ =
-> (
-> i)
-> θ.e
-> ×
-> −θ.x
-> ​1
-> θ.e
-> ×
-> −θ.x
-> ​2
-> … × θ.e
-> =
-> −θ.x
-> ​n
-> θ .e
-> n
-> −θ.
-> ​ x
-> ​
-> ∑i=1
-> n
-> i
-> ln L θ,  x
-> ​ =
-> (
-> i)
-> ln θ .e
-> =
-> ( n
-> −θ.
-> ​ x
-> ​
-> ∑i=1
-> n
-> i)
-> n. ln θ −θ.
-> ​x
-> ​
-> ∑i=1
-> n
-> i
-> ​ =
-> ∂θ
-> ∂ln L θ,  x
-> ​
-> (
-> i)
-> ​ −
-> θ
-> n
-> ​x
-> ​ =
-> ∑i=1
-> n
-> i
-> 0
-> ​ =
-> θ
-> n
-> ​x
-> ​
-> ∑i=1
-> n
-> i
-> θ =
-> ​ =
-> ​x
-> ​
-> ∑i=1
-> n
-> i
-> n
-> ​
-> X
-> 1
->
-> GABARITO: LETRA C.
-> Para a distribuição exponencial, a média é o inverso do parâmetro:
-> , e a estimativa de máxima
-> verossimilhança para  é o inverso da média amostral:
-> A média da amostra é:
-> E o seu inverso, que corresponde à estimativa do parâmetro desejado, é:
-
-### Q27 · #4001582514 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Estatístico (TJ AP) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado do Amapá* · p. 117
-
-Seja uma variável aleatória Xᵢ com distribuição Normal de parâmetros desconhecidos. Se
- e
-, então a variância estimada pelo método dos momentos será:
-
-- **A)** 1;
-- **B)** 2;
-- **C)** 3;
-- **D)** 4;
-- **E)** 5. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> O estimador para a variância obtida pelo método dos momentos é igual à soma dos quadrados dos desvios dividida
-> pelo número de elementos
->  (que é um estimador tendencioso para a variância):
-> Uma fórmula alternativa para esse estimador é:
-> Sabendo que
->  e que
-> , temos:
-
-### Q28 · #4001864795 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado de Roraima* · p. 119
-
-Avalie se as seguintes afirmativas acerca de suficiência estão corretas.
-I. Se X₁, X₂, ... Xₙ é uma amostra aleatória de uma densidade f parametrizada por um parâmetro θ, então uma estatística S é
-suficiente se e somente se a distribuição condicional de X₁, X₂, ... Xₙ dado S = s é independente de θ para todo valor s de S.
-II. Se X₁, X₂, ... Xₙ é uma amostra aleatória de uma densidade f parametrizada por um parâmetro θ, uma estatística S = s(X₁, X₂,
-... Xₙ) é suficiente se e somente se a densidade conjunta de X₁, X₂, ... Xₙ fatora como uma função g(s; θ) não negativa que
-depende de x₁, x₂, ... xₙ apenas por meio de s multiplicada por uma função h(x₁, x₂, ... xₙ) não negativa e independente de θ.
-III. Um estimador de máxima verossimilhança de um parâmetro θ só depende da amostra por meio de uma estatística
-suficiente.
-Está correto o que se afirma em
-
-- **A)** I, apenas.
-- **B)** I e II, apenas.
-- **C)** I e III, apenas.
-- **D)** II e III, apenas.
-- **E)** I, II e III. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> Vamos analisar as afirmativas, em relação à propriedade da suficiência. Em relação à afirmativa I, uma estatística
->  é
-> dita
-> suficiente
-> se
-> a
-> função
-> densidade
-> conjunta
-> aplicada
-> à
-> amostra,
-> condicionada
-> à
-> estatística
-> , não depende do parâmetro estimado
-> . Assim, a afirmativa I apresenta a definição de
-> estatística suficiente e, portanto, está correta.
-> Em relação à afirmativa II, o Teorema de Neyman-Fisher (ou da Fatorização) afirma que uma estatística  é considerada
-> suficiente se, e somente se, a função densidade conjunta aplicada à amostra
->  puder ser fatorada
-> como o produto de uma função
-> , que só depende da amostra por meio da estatística
-> , por uma função
-> , que não depende do parâmetro . Assim, a afirmativa II apresenta o referido teorema e, portanto,
-> está correta.
-> Em relação à afirmativa III, um estimador de máxima verossimilhança realmente não depende diretamente da amostra,
-> somente por meio da estatística, desde que ela seja suficiente.
-> S
-> f x
-> ​, x
-> ​, … , x
-> ​∣S = s
-> (
-> 1
-> 2
-> n
-> )
-> θ
-> s
-> f x
-> ​, x
-> ​, … , x
-> ​
-> (
-> 1
-> 2
-> n)
-> g(s, θ)
-> s
-> h(x
-> ​, x
-> ​, … , x
-> ​)
-> 1
-> 2
-> n
-> θ
->
-> Essa conclusão é consequência do mesmo Teorema de Neyman-Fisher. De acordo com ele, podemos indicar a função
-> de máxima verossimilhança como:
-> O logaritmo dessa função é:
-> Para obter o estimador de máxima verossimilhança, igualamos a zero a derivada dessa função em relação a . Como a
-> função
->  não depende de , a sua derivada é nula, logo:
-> Em outras palavras, a função que permite calcular o estimador de máxima verossimilhança não depende diretamente
-> da amostra
-> , apenas por meio da estatística . Assim, a afirmativa III está correta.
-
-### Q30 · #4001888788 · FGV Analista Legislativo - Técnico em Material e Patrimônio (CD) 2023 · sem resposta
-
-*Câmara dos Deputados* · p. 121
-
-Uma amostra aleatória simples
- de uma população descrita por uma variável aleatória com distribuição
-normal de parâmetros
- e
- desconhecidos será observada. Nesse caso, avalie se as seguintes afirmativas estão corretas
-I - A média amostral
- é estimador não tendencioso de
-II - A média amostral
- é estimador de máxima verossimilhança de
-III - Um estimador não tendencioso de
- é dado por
-Está correto o que se afirma em
-
-- **A)** I, apenas
-- **B)** I e II, apenas ✅
-- **C)** I e III, apenas
-- **D)** II e III, apenas
-- **E)** I, II e III
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> ​ =
-> λMV
-> ​
-> ​X
-> ​
-> n
-> 1 ∑i=1
-> n
-> i
-> ​ =
-> σMV
-> ​ =
-> ​
-> λMV
-> ​
-> ​
-> ​X
-> ​
-> n
-> 1 ∑i=1
-> n
-> i
-> X
-> ​, X
-> ​, … ,X
-> ​
-> 1
-> 2
-> n
-> μ
-> σ2
-> X
-> μ
-> X
-> μ
-> σ2
-> ​
-> n
-> ​ X
-> ​ −
-> ∑i=1
-> n
-> (
-> i
-> X)
-> 2
->
-> GABARITO: LETRA B.
-> A média amostral é um estimador não tendencioso para a média populacional, uma vez que a esperança do estimador
-> é igual ao parâmetro populacional. Logo, a afirmativa I está correta. Ademais, a média amostral é o estimador de
-> máxima verossimilhança para a média populacional, quando a população segue distribuição normal, logo a afirmativa
-> II está correta.
-> Em relação à variância, o estimador
-> , em que dividimos a soma dos quadrados por
-> , é
-> tendencioso. O estimador não tendencioso para a variância é
-> , em que dividimos a soma dos
-> quadrados por
-> . Logo, a afirmativa III está errada.
-
-### Q31 · #4001371959 · FGV Auditor do Estado - Economia (CGE SC) 2023 · sem resposta
-
-*Controladoria-Geral do Estado de Santa Catarina* · p. 122
-
-Seja uma amostra aleatória {2,2,4,4} extraída de uma variável populacional X que segue distribuição com média µ e variância
-σ² .
-São estimativas não viesadas para µ e σ² , respectivamente,
-
-- **A)** 3 e 0.
-- **B)** 3 e 4/3. ✅
-- **C)** 3 e 1.
-- **D)** 4 e 1.
-- **E)** 4 e 4/3.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA B.
-> A estimativa não viesada (ou não tendenciosa) para a média populacional é a média amostral:
-> E a estimativa não viesada para a variância populacional é a variância amostral:
-> ​
-> n
-> ​ X
-> ​ −
-> ∑i=1
-> n
-> (
-> i
-> X)
-> 2
-> n
-> ​
-> n −1
-> ​ X
-> ​ −
-> ∑i=1
-> n
-> (
-> i
-> X)
-> 2
-> n −1
-> =
-> X
-> ​ =
-> n
-> ​X
-> ​
-> ∑
-> i
-> ​ =
-> 4
-> 2 + 2 + 4 + 4
-> ​ =
-> 4
-> 12
-> 3
-> s =
-> 2
-> ​
-> n −1
-> ​ X
-> ​ −
-> ∑(
-> i
-> X)
-> 2
-> s =
-> 2
-> ​ =
-> 4 −1
-> (2 −3) + (2 −3) + (4 −3) + (4 −3)
-> 2
-> 2
-> 2
-> 2
-> ​ =
-> 3
-> (−1) + (−1) + (1) + (1)
-> 2
-> 2
-> 2
-> 2
-> ​3
-> 4
-
-### Q32 · #4001243874 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
-
-*Tribunal Regional do Trabalho do Maranhão (16ª Região)* · p. 123
-
-Atenção: tabelas das distribuições Normal-padrão e t-Student encontram-se abaixo. Use-as, se precisar.
-Distribuição t de Student
-Suponha uma amostra aleatória simples X₁, X₂, X₃, X₄ de uma variável populacional com média μ. Assinale a opção que
-apresenta um estimador não tendencioso de μ.
-
-- **A)** X₁ + X₂
-- **B)** X₁,- X₂  -X₃ - X₄
-- **C)** (2X₃ + 3X₄) / 5 ✅
-- **D)** (2X₁ + 3X₂ + 2X₃ + 3X₄)/5
-- **E)** 5X₄
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> Para um estimador não tendencioso, a sua esperança deve ser igual ao parâmetro sendo estimado:
-> A esperança do estimador da alternativa A é:
-> Considerando que os elementos da amostra seguem a mesma distribuição da população, temos
-> :
-> Assim, a esperança do estimador é o dobro do parâmetro (e não igual ao parâmetro). Logo, o estimador definido na
-> alternativa A é tendencioso.
-> A esperança do estimador da alternativa B é:
-> Sabendo que
-> , então:
-> Assim, a esperança do estimador é nula (e não igual ao parâmetro). Logo, o estimador definido na alternativa B é
-> tendencioso.
-> A esperança do estimador da alternativa C é:
-> Sendo
-> , então:
-> Assim, a esperança do estimador é igual ao parâmetro
-> . Logo, o estimador definido na alternativa C é não
-> tendencioso.
-> A esperança do estimador da alternativa D é:
-> E(θ) = μ
-> E θ
-> ​ =
-> ( A)
-> E X
-> ​ + X
-> ​ =
-> (
-> 1
-> 2)
-> E X
-> ​ +
-> (
-> 1)
-> E(X
-> ​)
-> 2
-> E X
-> ​ =
-> (
-> 1)
-> E X
-> ​ =
-> (
-> 2)
-> μ
-> E θ
-> ​ =
-> ( A)
-> μ + μ = 2.μ
-> E θ
-> ​ =
-> ( B)
-> E X
-> ​ −X
-> ​ + X
-> ​ −X
-> ​ =
-> (
-> 1
-> 2
-> 3
-> 4)
-> E X
-> ​ −
-> (
-> 1)
-> E X
-> ​ +
-> (
-> 2)
-> E X
-> ​ −
-> (
-> 3)
-> E(X
-> ​)
-> 4
-> E X
-> ​ =
-> (
-> 1)
-> E X
-> =
-> (
-> 2)
-> E X
-> ​ =
-> (
-> 3)
-> E(X
-> ​) =
-> 4
-> μ
-> E θ
-> ​ =
-> ( B)
-> μ −μ + μ −μ = 0
-> E θ
-> ​ =
-> ( C)
-> E
-> ​
-> =
-> (
-> 5
-> 2.X
-> ​ + 3.X
-> ​
-> 3
-> 4 )
-> ​
-> 5
-> 2.E X
-> ​ + 3.E(X
-> ​)
-> (
-> 3)
-> 4
-> E X
-> ​ =
-> (
-> 3)
-> E(X
-> ​) =
-> 4
-> μ
-> E θ
-> ​ =
-> ( C)
-> ​ =
-> 5
-> 2.μ + 3.μ
-> ​ =
-> 5
-> 5.μ
-> μ
-> μ
->
-> Sendo
-> , então:
-> Assim, a esperança do estimador é o dobro do parâmetro (e não igual ao parâmetro). Logo, o estimador definido na
-> alternativa D é tendencioso.
-> Por fim, a esperança do estimador da alternativa E é:
-> Portanto, a esperança do estimador é 5 vezes o parâmetro (e não igual ao parâmetro). Logo, o estimador definido na
-> alternativa E é tendencioso.
-
-### Q36 · #4001080573 · FGV Analista de Dados e Pesquisas (MP SC) 2022 · sem resposta
-
-*Ministério Público do Estado de Santa Catarina* · p. 144
-
-O tempo, em horas diárias, que homens com idades entre os 40 e 50 anos acessam redes sociais segue uma distribuição
-Normal com média 2,5 e desvio padrão 1,5. Para o mesmo grupo etário de mulheres, esse tempo segue também uma
-distribuição Normal com média 3 e desvio padrão 1. Serão retiradas duas amostras casuais e independentes, uma de homens e
-outra de mulheres.
-O tamanho mínimo da amostra da população das mulheres que se pretende com probabilidade pelo menos 0,95 e cuja
-diferença em valor absoluto entre a média amostral e a média populacional não exceda 0,1 é, aproximadamente:
-
-- **A)** 20
-- **B)** 100
-- **C)** 250
-- **D)** 385 ✅
-- **E)** 500
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Essa questão também trabalha com o tamanho amostral, para um intervalo de confiança para a média, com variância
-> conhecida:
-> Em que  é o valor da tabela normal padrão associado ao nível de confiança desejado;
->  é a margem de erro e
->  é o
-> desvio padrão.
-> A questão pede o tamanho mínimo para o tempo das mulheres, em que o desvio padrão é
-> .
-> O enunciado informa, ainda, que a probabilidade do intervalo (nível de confiança) é de 95%, logo, z = 1,96.
-> Ademais, a questão informa que a diferença máxima entre a média amostral e a média populacional, que corresponde
-> à margem de erro, é E = 0,1. Substituindo esses dados na fórmula, temos:
-> Logo, o menor tamanho amostral, isto é, o menor número inteiro maior que o valor calculado, é 385.
-> n =
-> z.
-> ​
-> (
-> E
-> σ )
-> 2
-> n =
-> 1,96.
-> ​
-> =
-> (
-> 0,49
-> 6 )
-> 2
-> (24) =
-> 2
-> 576
-> n =
-> ​.σ
-> (E
-> z
-> )
-> 2
-> z
-> E
-> σ
-> σ = 1
-> n =
-> ​.1
-> =
-> ( 0,1
-> 1,96
-> )
-> 2
-> (19,6) =
-> 2
-> 384,16
-
-### Q38 · #4001328535 · FGV Auditor de Controle Externo - Estatística (TCE ES) 2022 · sem resposta
-
-*Tribunal de Contas do Estado do Espírito Santo* · p. 154
-
-Duas máquinas de empacotar, X e Y, estão reguladas de modo que cada pacote tenha média de 5 quilos e desvio padrão de
-0,2 quilo.
-Seja 𝑋̅ o peso médio dos pacotes enchidos pela máquina X e 𝑌̅ o peso médio dos pacotes enchidos pela máquina Y. Suponha
-que as máquinas operem de forma independente e que os pesos dos pacotes enchidos por elas sigam uma distribuição
-normal.
-Selecionou-se uma amostra aleatória de 128 pacotes de cada máquina. A probabilidade de que a diferença entre os pesos
-médios não ultrapasse 5%, isto é, 𝑃𝑟𝑜𝑏(−0,05 < 𝑋̅ − 𝑌̅ < 0,05), é:
-
-- **A)** 𝑃𝑟𝑜𝑏(−2,5 < 𝑍 < 2,5), 𝑠𝑒𝑛𝑑𝑜 𝑍~𝑁(0,1);
-- **B)** 𝑃𝑟𝑜𝑏(−2 < 𝑍 < 2), 𝑠𝑒𝑛𝑑𝑜 𝑍~𝑁(0,1); ✅
-- **C)** 𝑃𝑟𝑜𝑏(−1,25 < 𝑍 < 1,25), 𝑠𝑒𝑛𝑑𝑜 𝑍~𝑁(0,1);
-- **D)** 𝑃𝑟𝑜𝑏(−1 < 𝑍 < 1), 𝑠𝑒𝑛𝑑𝑜 𝑍~𝑁(0,1);
-- **E)** 𝑃𝑟𝑜𝑏(−0,25 < 𝑍 < 0,25), 𝑠𝑒𝑛𝑑𝑜 𝑍~𝑁(0,1)
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA B.
-> ​
-> Se a questão fornecer os desvios padrão das populações, é
-> necessário elevá-los ao quadrado, para obter as variâncias, antes de
-> aplicar a fórmula.
-> Não some os desvios padrão populacionais diretamente.
-> ​
-> X
-> Y
-> s
-> ​ =
-> −
-> ​
-> x
-> y
-> ​
-> ​ +
-> ​
-> n
-> ​
-> X
-> s
-> ​
-> X
-> 2
-> n
-> ​
-> Y
-> s
-> ​
-> Y
-> 2
->
-> Para resolver essa questão, precisamos utilizar a fórmula da normal padrão para a diferença entre as médias:
-> Em que o erro padrão do estimador da diferença é dado por:
-> O enunciado informa que o desvio padrão de ambas as populações é igual a 0,2, logo a variância é:
-> Sabendo que o tamanho da amostra de cada população é
-> , temos:
-> Sabendo que as médias são iguais, temos
-> . Assim, o valor de z associado a uma diferença
->  é:
-> Para estimar a proporção populacional , utilizamos a proporção observada na amostra .
-> Para viabilizar os cálculos, as questões consideram a aproximação da distribuição desse
-> estimador a uma normal. Assim, devemos encontrar os valores limites que delimitam uma área
-> sob a curva normal, correspondente a
-> :
-> A variância da proporção amostral é dada por:
-> Sendo
-> . O desvio padrão (erro padrão do estimador) é, portanto:
-> z =
-> ​
-> σ
-> ​
-> −
-> ​
-> x
-> y
-> −
-> ​ −μ
-> ​ −μ
-> ​
-> (x
-> y)
-> (
-> X
-> Y )
-> σ
-> ​ =
-> −
-> ​
-> x
-> y
-> ​
-> ​ +
-> ​
-> n
-> ​
-> X
-> Var(X)
-> n
-> ​
-> Y
-> Var(Y )
-> Var(X) = Var(Y ) = 0,2 =
-> 2
-> 0,04
-> n
-> ​ =
-> X
-> n
-> ​ =
-> Y
-> 128
-> σ
-> ​ =
-> −
-> ​
-> x
-> y
-> ​ =
-> ​ +
-> ​
-> 128
-> 0,04
-> 128
-> 0,04
-> ​ =
-> 2 ×
-> ​
-> 128
-> 0,04
-> ​ =
-> ​
-> 64
-> 0,04
-> ​ =
-> 8
-> 0,2
-> 0,025
-> μ
-> ​ −
-> X
-> μ
-> ​ =
-> Y
-> 0
-> −
-> ​ =
-> ∣x
-> y∣
-> 0,05
-> z =
-> ​ =
-> 0,025
-> 0,05 −0
-> 2
-> Intervalo de Confiança para a Proporção
-> p
-> ​p
-> 1 −α
-> V
-> ​ =
-> (p)
-> ​
-> n
-> ​.
-> ​
-> p q
-> ​ =
-> q
-> 1 −
-> ​p
->
-> Sabendo que a média da distribuição é a proporção amostral , então a transformação para a
-> normal padrão de
->  é:
-> Reorganizando essa expressão, obtemos a fórmula do erro do intervalo de confiança:
-> E o intervalo de confiança será
-> .
-> Vamos supor que tenhamos estimado a proporção amostral de defeito em
->  (logo,
-> ), considerando uma amostra de
->  peças.
-> Nesse caso, o desvio padrão (ou erro padrão) é dado por:
-> Considerando um nível de confiança de 95% (z = 1,96), a margem de erro será:
-> Então, o intervalo de confiança para a proporção será:
-> Tamanho Amostral
-> EP
-> ​ =
-> (p)
-> ​ =
-> V
-> ​
-> (p)
-> ​
-> ​
-> n
-> ​.
-> ​
-> p q
-> ​p
-> ​ +
-> p
-> E
-> z =
-> desvio padr o
-> a~
-> valor procurado −m dia
-> eˊ
-> z =
-> ​ =
-> ​
-> ​
-> n
-> ​.
-> ​
-> p q
-> ​ + E  −
-> ​
-> p
-> p
-> ​
-> ​
-> n
-> ​.p q
-> E
-> ​
-> ​
-> E = z.
-> ​
-> ​
-> n
-> ​.
-> ​
-> p q
-> ​
-> ​ ±
-> p
-> E =
-> ​ −z.
-> ​;
-> ​ + z.
-> ​
-> (p
-> ​
-> n
-> ​.
-> ​
-> p q p
-> ​
-> n
-> ​.
-> ​
-> p q )
-> ​ =
-> p
-> 0,2
-> ​ =
-> q
-> 1 −
-> ​ =
-> p
-> 0,8
-> n = 100
-> EP
-> ​ =
-> (p)
-> ​ =
-> ​
-> n
-> ​.
-> ​
-> p q
-> ​ =
-> ​
-> 100
-> 0,2 × 0,8
-> ​ =
-> ​
-> 100
-> ​
-> 0,16
-> ​ =
-> 10
-> 0,4
-> 0,04
-> E = z.
-> ​ =
-> ​
-> n
-> ​.
-> ​
-> p q
-> 1,96 × 0,04 = 0,0784 ≅0,08
-> ​ +
-> p
-> z.
-> ​ ≅
-> ​
-> n
-> ​.
-> ​
-> p q
-> 0,2 + 0,08 = 0,28
-> […]
-
-### Q39 · #4001080618 · FGV Analista de Dados e Pesquisas (MP SC) 2022 · sem resposta
-
-*Ministério Público do Estado de Santa Catarina* · p. 161
-
-Uma empresa recebeu um lote muito grande, milhões de peças de refugo, e deseja saber quantas peças deverá examinar para
-estimar a proporção de itens defeituosos, de modo que o erro de estimação seja no máximo 2%. Será empregada uma seleção
-aleatória de itens onde cada um será classificado como defeituoso ou não defeituoso. Deseja-se extrair uma amostra aleatória
-de tamanho 𝑛.
-Tendo como padrão um grau de confiança de 95%, o tamanho da amostra necessário para garantir o processo é:
-
-- **A)** 189
-- **B)** 384
-- **C)** 600
-- **D)** 1681
-- **E)** 2401 ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> Essa questão também trabalha com o tamanho amostral, para a estimação de proporções:
-> Em que  é o valor da tabela normal padrão associado ao nível de confiança desejado;
->  é a margem de erro (ou erro
-> máximo de estimação);  é a estimativa para a proporção de sucesso e  é a estimativa para a proporção de fracasso,
-> n =
-> ​
-> ​.
-> ​
-> (E
-> z )
-> 2
-> p q
-> z = 1,96
-> E = 0,03
-> ​p
-> ​ =
-> p
-> 0,3
-> ​ =
-> q
-> 1 −
-> ​ =
-> p
-> 0,7
-> n =
-> ​
-> ×
-> (0,03
-> 1,96)
-> 2
-> 0,3 × 0,7 ≅897
-> n =
-> ​
-> .
-> ​.
-> ​
-> (E
-> z )
-> 2
-> p q
-> z
-> E
-> ​p
-> ​q
->
-> sendo
-> .
-> O enunciado informa que o erro máximo é
-> ; e que o grau de confiança é de 95%, logo, z=1,96.
-> A questão não informa a estimativa para a proporção de sucesso, logo, devemos considerar aquela que maximiza o
-> tamanho da amostra, qual seja
-> . Substituindo esses dados na fórmula, temos:
-> O estimador da variância
->  (variância amostral), multiplicado pelo fator
-> , segue
-> uma distribuição qui-quadrado com
->  graus de liberdade:
-> Como essa distribuição é assimétrica, utilizaremos a tabela da distribuição qui-quadrado para
-> encontrar tanto o limite superior
->  quanto o limite inferior
->  do intervalo de confiança:
-> Isolando
->  nessa expressão, temos:
-> Ou seja, para calcular o limite inferior, dividimos pelo valor crítico superior da tabela
-> , e
-> para calcular o limite superior dividimos pelo valor crítico inferior da tabela
-> .
-> Isso porque
->  é maior que
-> . Assim, quando dividimos por
-> , obtemos um valor
-> menor (limite inferior) do que quando dividimos por
->  (limite superior).
-> Assim, o intervalo de confiança para a variância é da forma:
-> Os valores
->  e
->  são obtidos a partir da tabela da distribuição qui-quadrado,
-> dependendo do nível de confiança
->  desejado:
-> ​ =
-> q
-> 1 −
-> ​p
-> E = 2% = 0,02
-> ​ =
-> p
-> ​ =
-> q
-> 0,5
-> n =
-> ​
-> ×
-> (0,02
-> 1,96)
-> 2
-> 0,5 × 0,5 = (98) ×
-> 2
-> 0,25 = 2401
-> Intervalo de Confiança para a Variância
-> s2
-> ​
-> ( σ2
-> n −1)
-> n −1
-> X
-> ​ =
-> n−1
-> 2
-> ​
-> s
-> ( σ2
-> n −1)
-> 2
-> X
-> ​
-> SUP
-> 2
-> X
-> ​
-> INF
-> 2
-> X
-> ​ <
-> INF
-> 2
-> ​
-> s <
-> ( σ2
-> n −1)
-> 2
-> X
-> ​
-> SUP
-> 2
-> σ2
-> ​ <
-> X
-> ​
-> SUP
-> 2
-> (n −1).s2
-> σ <
-> 2
-> ​
-> X
-> ​
-> INF
-> 2
-> (n −1).s2
-> X
-> ​
-> SUP
-> 2
-> X
-> ​
-> INF
-> 2
-> X
-> ​
-> SUP
-> 2
-> X
-> ​
-> INF
-> 2
-> X
-> ​
-> SUP
-> 2
-> X
-> ​
-> INF
-> 2
-> ​
-> ​
-> ​;
-> ​
-> (
-> X
-> ​
-> SUP
-> 2
-> (n −1).s2
-> X
-> ​
-> INF
-> 2
-> (n −1).s2
-> )
-> ​
-> X
-> ​
-> SUP
-> 2
-> X
-> ​
-> INF
-> 2
-> 1 −α
->
-> Observamos que o valor
->  deixa
->  da distribuição abaixo e o valor
->  deixa
->  da
-> distribuição acima, assim como vimos para os outros intervalos de confiança. A diferença é que
-> agora não estamos mais lidando com uma distribuição simétrica:
-> Os valores da tabela da distribuição qui-quadrado também dependem do número de graus de
-> liberdade, igual ao tamanho da amostra menos 1.
-> […]
-
-### Q41 · #4001928518 · FGV Auditor de Controle Externo - Área Comum (TCE PI) 2025 · sem resposta
-
-*Tribunal de Contas do Estado do Piauí* · p. 171
-
-Suponha que uma amostra aleatória simples de tamanho n de uma distribuição normal com média μ e variância σ² será
-obtida.
-
-Sejam 𝑥̅ 𝑒 𝑠 a média amostral e o desvio padrão amostral usuais. Se z denota o 97,5% percentil da distribuição normal
-padrão, então o intervalo de 95% de confiança usual para μ será dado por
-
-- **A)** (𝑥̅ – √𝑛 zs/2; 𝑥̅ + √𝑛 zs/2).
-- **B)** (𝑥̅ – 2zs/√𝑛; 𝑥̅ + 2zs/√𝑛).
-- **C)** (𝑥̅ – z/𝑠√𝑛; 𝑥̅ + z/𝑠√𝑛).
-- **D)** (𝑥̅ – zs/√𝑛; 𝑥̅ + zs/√𝑛). ✅
-- **E)** (𝑥̅ – zs; 𝑥̅ + zs).
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> O intervalo de confiança para a média, quando a variância é estimada a partir da amostra, é:
-> Essa questão utilizou a distribuição normal, em vez da t-Student, o que pode ser feito para amostras suficientemente
-> grandes:
-> Questões Comentadas - FGV
-> Estimação Intervalar
-> IC =
-> ±
-> x
-> E =
-> ±
-> x
-> t.
-> ​
-> ​n
-> s
-> IC =
-> ±
-> x
-> z.
-> ​
-> ​n
-> s
->
-> O enunciado informa que
->  denota o 97,5% percentil da distribuição normal padrão, ou seja,
-> .
-> Portanto, ao utilizarmos  como valor crítico, construímos um intervalo de 95% de confiança (que é justamente o que
-> a questão pede), pois temos 2,5% acima de  e 2,5% abaixo de
-> , conforme ilustrado a seguir:
-> Assim, o intervalo de confiança é realmente
-> .
-
-### Q42 · #4001635535 · FGV Estatístico (SES-MT) 2024 · sem resposta
-
-*Secretaria de Estado de Saúde de Mato Grosso* · p. 172
-
-Uma amostra aleatória simples de tamanho 25 de uma variável aleatória populacional suposta normalmente distribuída
-com média
- desconhecida e variância suposta igual a 100 revelou uma média amostral igual a 20,8.
-Lembre-se que se Z tem distribuição normal padrão, então
-P[ - 1,96 < Z < 1,96 ] = 0,95.
-Assim, um intervalo de 95% de confiança para
- será dado, aproximadamente, por
-
-- **A)** (16,9; 24,7) ✅
-- **B)** (16,4; 25,2)
-- **C)** (15,9; 25,7)
-- **D)** (15,4; 26,2)
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> Precisamos construir um intervalo de confiança para a média de uma população normal com variância conhecida,
-> dado por:
-> O enunciado informa que:
-> z
-> P(Z < z) = 97,5%
-> z
-> z
-> −z
-> IC =
-> ±
-> x
-> z.
-> ​ =
-> ​n
-> s
-> ( −
-> x
-> z.s/
-> ​ ;
-> +
-> n
-> x
-> z.s/
-> ​)
-> n
-> IC =
-> ±
-> X
-> z.
-> ​
-> ​n
-> σ
->
-> A média amostral observada é
-> ;
-> O tamanho da amostra é
-> ;
-> A variância da população é
-> , logo o desvio padrão é
-> ;
-> Para 95% de confiança, o escore da normal padrão é
-> .
-> Substituindo esses dados na fórmula, temos:
-
-### Q43 · #4001808637 · FGV Analista em Gestão Pública - Administrador (Pref Vitória/ES) 2024 · sem resposta
-
-*Prefeitura de Vitória (ES)* · p. 173
-
-Uma amostra aleatória simples de tamanho 25 de uma variável populacional com média desconhecida  μ e variância suposta
-igual a 4 foi obtida e resultou numa média amostral igual a 5,48.
-Lembre-se de que, se Z tem distribuição normal padrão, então P[ -1,96 < Z < 1,96] = 0,95.
-Um intervalo de 95% de confiança para  μ será então dado aproximadamente por
-
-- **A)** (4,70; 6,26) ✅
-- **B)** (4,50; 6,46)
-- **C)** (4,30; 6,66)
-- **D)** (4,10; 6,86)
-- **E)** (3,90; 7,06)
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> Precisamos construir um intervalo de confiança para a média de uma população normal com variância conhecida,
-> dado por:
-> =
-> X
-> 20,8
-> n = 25
-> σ =
-> 2
-> 100
-> σ =
-> ​ =
-> 100
-> 10
-> z = 1,96
-> IC = 20,8 ± 1,96.
-> ​ =
-> ​
-> 25
-> 10
-> 20,8 ± 1,96.
-> ​ =
-> 5
-> 10
-> 20,8 ± 1,96 × 2 = 20,8 ± 3,92
-> IC ≅(16,9; 24,7)
-> IC =
-> ±
-> X
-> z.
-> ​
-> ​n
-> σ
->
-> O enunciado informa que:
-> A média amostral observada é
-> ;
-> O tamanho da amostra é
-> ;
-> A variância da população é
-> , logo o desvio padrão é
-> ;
-> Para 95% de confiança, o escore da normal padrão é
-> .
-> Substituindo esses dados na fórmula, temos:
-
-### Q44 · #4001809914 · FGV Analista em Gestão Pública - Estatístico (Pref Vitória/ES) 2024 · sem resposta
-
-*Prefeitura de Vitória (ES)* · p. 174
-
-Uma amostra aleatória simples x₁, x₂,..., x₂₅, de tamanho 25 foi obtida de uma variável populacional normalmente distribuída
-com média μ desconhecida e variância σ² = 100. A média amostral obtida foi x̅ = 60.
-Lembre-se de que, se Z tem distribuição normal padrão, então P [ Z < 1.96 ] = 0,975.
-Um intervalo de 95% de confiança para  μ será então dado por
-
-- **A)** (50,16; 69,84)
-- **B)** (53,88; 66,12)
-- **C)** (56,08; 63,92) ✅
-- **D)** (57,25; 62,75)
-- **E)** (57,99; 62,01)
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> Precisamos construir novamente um intervalo de confiança para a média de uma população normal com variância
-> conhecida, dado por:
-> =
-> X
-> 5,48
-> n = 25
-> σ =
-> 2
-> 4
-> σ =
-> ​ =
-> 4
-> 2
-> z = 1,96
-> IC = 5,48 ± 1,96.
-> ​ =
-> ​
-> 25
-> 2
-> 5,48 ± 1,96.
-> ​ =
-> 5
-> 2
-> 5,48 ± 0,784
-> IC ≅(4,70; 6,26)
->
-> O enunciado informa que:
-> A média amostral observada é
-> ;
-> O tamanho da amostra é
-> ;
-> A variância da população é
-> , logo o desvio padrão é
-> ;
-> Para 95% de confiança, o escore da normal padrão é
-> .
-> Substituindo esses dados na fórmula, temos:
-
-### Q45 · #4001864593 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado de Roraima* · p. 175
-
-Uma amostra aleatória simples X₁, X₂,..., X₄₀₀, de tamanho 400, foi obtida de uma distribuição normal com média
-desconhecida μ.
-Os seguintes dados foram observados:
-𝑥 = 6 e
-= 17.991
-Um intervalo aproximado de 95% de confiança para μ será então dado por
-
-- **A)** (5,9; 6,1).
-- **B)** (5,8; 6,2).
-- **C)** (5,7; 6,3). ✅
-- **D)** (5,6; 6,4).
-- **E)** (5,5; 6,5).
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> Precisamos construir um intervalo de confiança para a média de uma população normal. O enunciado fornece dados
-> que nos permitem calcular a variância amostral, pela fórmula:
-> IC =
-> ±
-> X
-> z.
-> ​
-> ​n
-> σ
-> =
-> X
-> 60
-> n = 25
-> σ =
-> 2
-> 100
-> σ =
-> ​ =
-> 100
-> 10
-> z = 1,96
-> IC = 60 ± 1,96.
-> ​ =
-> ​
-> 25
-> 10
-> 60 ± 1,96.
-> ​ =
-> 5
-> 10
-> 60 ± 3,92
-> IC = (56,08; 63,92)
-> s =
-> 2
-> ​ −
-> ×
-> (
-> n
-> ​x
-> ​
-> ∑
-> i
-> 2
-> x2)
-> ​
-> n −1
-> n
->
-> Entre parêntesis, temos a fórmula alternativa para o cálculo da variância populacional. Em seguida, precisamos
-> multiplicá-la por
->  e dividi-la por
-> , para obter a variância amostral. Essa expressão pode ser indicada como:
-> O enunciado informa que
-> ,
->  e
-> , logo a variância amostral é:
-> Logo, o desvio padrão amostral é
-> .
-> Agora, podemos obter o intervalo de confiança. Considerando que a amostra é suficientemente grande, podemos
-> utilizar a aproximação para a distribuição normal padrão, em que o nível de confiança de 95% está associado ao
-> escore
-> :
-
-### Q46 · #4001622763 · FGV Técnico de Nível Superior - Estatístico - Estatística (TJ MS) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado de Mato Grosso do Sul* · p. 176
-
-Um estatístico precisa estimar a quantidade média de processos administrativos com 99% de confiança. Assuma que o
-desvio padrão é conhecido e igual a 10 processos, e que a margem de erro aceita é de 1 processo. O menor tamanho amostral
-que ele deve usar é de, aproximadamente:
-Observação: Considere a estatística teste utilizada como sendo exatamente igual a 2,58 para o grau de confiança desejado.
-
-- **A)** 15;
-- **B)** 26;
-- **C)** 100;
-- **D)** 258;
-- **E)** 666. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> n
-> n −1
-> s =
-> 2
-> ​ −
-> ×
-> (
-> n
-> ​x
-> ​
-> ∑
-> i
-> 2
-> x2)
-> ​ =
-> n −1
-> n
-> ​
-> n −1
-> ​x
-> ​ −n.
-> ∑
-> i
-> 2
-> x2
-> =
-> x
-> 6
-> ​x
-> ​ =
-> ∑
-> i
-> 2
-> 17.991
-> n = 400
-> s =
-> 2
-> ​ =
-> 400 −1
-> 17.991 −400 × 62
-> ​ =
-> 399
-> 17.991 −14.400
-> ​ =
-> 399
-> 17.991 −14.400
-> ​ =
-> 399
-> 3591
-> 9
-> s =
-> ​ =
-> s2
-> ​ =
-> 9
-> 3
-> z = 1,96
-> IC =
-> ±
-> x
-> z.
-> ​ =
-> ​n
-> s
-> 6 ± 1,96 ×
-> ​ =
-> ​
-> 400
-> 3
-> 6 ± 1,96 ×
-> =
-> 20
-> 3
-> 6 ± 0,294 ≅(5,7; 6,3)
->
-> Precisamos calcular o tamanho da amostra necessária, para estimar a média de uma população, com variância
-> conhecida, dado por:
-> O enunciado informa que:
-> O desvio padrão da população é
-> ;
-> A margem de erro é
-> ;
-> O escore da normal padrão associado ao nível de confiança desejado é
-> .
-> Substituindo esses dados na fórmula, temos:
-
-### Q47 · #4001635707 · FGV Estatístico (SES-MT) 2024 · sem resposta
-
-*Secretaria de Estado de Saúde de Mato Grosso* · p. 177
-
-Para estimar um parâmetro p (uma proporção de “sucessos”) de uma distribuição Bernoulli, uma amostra aleatória simples
-de tamanho 625 foi obtida e mostrou um número de “sucessos” igual a 344.
-Lembre que se Z ~N (0, 1), então P[ - 1,96 < Z < 1,96 ] = 0,95; assim, um intervalo de 95% de confiança estimado para p, no
-pior caso, será dado aproximadamente por
-
-- **A)** (0,53; 0,57).
-- **B)** (0,51; 0,59). ✅
-- **C)** (0,48; 0,62).
-- **D)** (0,45; 0,65).
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA B.
-> Precisamos construir um intervalo de confiança para a proporção, dado por:
-> O enunciado informa que o tamanho da amostra é
-> , dos quais 344 correspondem ao sucesso. Assim, a
-> proporção amostral é:
-> Considerando que o escore da normal padrão associado ao nível de confiança desejado é
-> , temos:
-> n =
-> ​.σ
-> (E
-> z
-> )
-> 2
-> σ = 10
-> E = 1
-> z = 2,58
-> n =
-> ​ × 10
-> =
-> ( 1
-> 2,58
-> )
-> 2
-> 25,8 ≅
-> 2
-> 665,6
-> IC =
-> ​±
-> p
-> z.
-> ​
-> ​
-> n
-> ​× (1 −
-> ​)
-> p
-> p
-> n = 625
-> ​ =
-> p
-> ​ ≅
-> 625
-> 344
-> 0,55
-> z = 1,96
-
-### Q48 · #4001809915 · FGV Analista em Gestão Pública - Estatístico (Pref Vitória/ES) 2024 · sem resposta
-
-*Prefeitura de Vitória (ES)* · p. 178
-
-Uma amostra aleatória simples de tamanho 100 foi obtida para estimar uma proporção p populacional de indivíduos
-que apresentam uma característica A. Como resultado, 36 indivíduos amostrais apresentaram a característica A.
-Lembre-se que de, se Z tem distribuição normal padrão, então P [ Z < 1.96 ] = 0,975. Usando a estimativa de p no lugar do
-valor desconhecido, um intervalo de 95% de confiança para p será dado aproximadamente por
-
-- **A)** (0,304; 0,416)
-- **B)** (0,266; 0,454) ✅
-- **C)** (0,210; 0,510)
-- **D)** (0,202; 0,518)
-- **E)** (0,199; 0,601)
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA B.
-> Precisamos construir um intervalo de confiança para a proporção, dado por:
-> O enunciado informa que o tamanho da amostra é
-> , dos quais 36 correspondem ao sucesso. Assim, a
-> proporção amostral é:
-> Considerando que o escore da normal padrão associado ao nível de confiança desejado é
-> , temos:
-> IC = 0,55 ± 1,96.
-> ​ =
-> ​
-> 625
-> 0,55 × (1 −0,55)
-> 0,55 ± 1,96.
-> ​
-> ​
-> 625
-> 0,55 × 0,45
-> IC ≅0,55 ± 1,96.
-> ​ =
-> ​
-> 625
-> 0,25
-> 0,55 ± 1,96.
-> ​ ≅
-> 25
-> 0,5
-> 0,55 ± 0,04 = (0,51; 0,59)
-> IC =
-> ​±
-> p
-> z.
-> ​
-> ​
-> n
-> ​× (1 −
-> ​)
-> p
-> p
-> n = 100
-> ​ =
-> p
-> ​ =
-> 100
-> 36
-> 0,36
-> z = 1,96
-
-### Q49 · #4001666468 · FGV Tecnologista Júnior I - Metrologia Mecânica e Metrologia Física (INPE) 2024 · sem resposta
-
-*Instituto Nacional de Pesquisas Espaciais* · p. 179
-
-Uma empresa do ramo de turismo procurou um analista de mercado para realizar uma pesquisa de satisfação do seu serviço.
-Supondo que o nível de significância adotado pelo analista foi de 5% e que o tamanho da amostra foi de 2401 indivíduos,
-assinale a opção que indica o erro amostral utilizado na pesquisa.
-Dado:
-.
-
-- **A)** 1%
-- **B)** 2% ✅
-- **C)** 3%
-- **D)** 4%
-- **E)** 5%
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA B.
-> Precisamos calcular a margem de erro, na pesquisa de satisfação realizada. Considerando que o objetivo é estimar a
-> proporção de clientes satisfeitos, a margem de erro é dada por:
-> O enunciado informa que o tamanho da amostra é
->  indivíduos e que o escore da normal padrão associado
-> ao nível de confiança desejado é
-> .
-> Como não há qualquer informação sobre a proporção, utilizamos aquela que maximiza o erro, quais sejam,
-> .
-> Assim, temos:
-> IC = 0,36 ± 1,96.
-> ​ =
-> ​
-> 100
-> 0,36 × (1 −0,36)
-> 0,36 ± 1,96.
-> ​
-> ​
-> 100
-> 0,36 × 0,64
-> IC = 0,36 ± 1,96.
-> ​ =
-> 10
-> 0,6 × 0,8
-> 0,36 ± 0,196 × 0,48 ≅0,36 ± 0,094 = (0,266; 0,454)
-> E = z.
-> ​
-> ​
-> n
-> p × (1 −p)
-> n = 2401
-> z = 1,96
-> p = 0,5
-> E = 1,96.
-> ​ =
-> ​
-> 2401
-> 0,5 × 0,5
-> 1,96.
-> ​ =
-> 49
-> 0,5
-> ​ =
-> 49
-> 0,98
-> 0,02 = 2%
-
-### Q50 · #4001635764 · FGV Estatístico (SES-MT) 2024 · sem resposta
-
-*Secretaria de Estado de Saúde de Mato Grosso* · p. 180
-
-Pretende-se estimar a proporção populacional de pessoas p que têm um certo atributo. Planeja-se obter uma amostra
-aleatória simples que assegure que a probabilidade de a proporção amostral de pessoas com o tal atributo na amostra não
-difira do valor de p por mais de 3% com 95% de confiança.
-Lembrando que o valor de percentil 97,5% da distribuição normal padrão é 1,96, o tamanho da amostra deve ser, no
-mínimo, aproximadamente igual a
-
-- **A)** 987.
-- **B)** 1026.
-- **C)** 1067. ✅
-- **D)** 1234.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> Precisamos calcular o tamanho da amostra necessária, para estimar a proporção de uma população:
-> O enunciado informa que:
-> A margem de erro é
-> ;
-> O escore da normal padrão associado ao nível de confiança desejado é
-> .
-> Considerando que a proporção não é fornecida, devemos utilizar aquela que maximiza o tamanho amostral, qual seja,
-> . Substituindo esses dados na fórmula, temos:
-
-### Q54 · #4001425849 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJ SE) 2023 · sem resposta
-
-*Tribunal de Justiça do Estado de Sergipe* · p. 185
-
-Numa tentativa de melhorar o esquema de atendimento, um médico procurou estimar o tempo médio que gasta com cada
-paciente. Uma amostra de 30 pacientes acusou uma média de 40 minutos, com desvio padrão de 4 minutos.
-Se, em vez da amostra de 30 pacientes, tivesse sido adotada uma amostra de 60 pacientes:
-
-- **A)** a estimativa do tempo médio de atendimento seria menor;
-- **B)** a estimativa do tempo médio de atendimento seria maior;
-- **C)** o erro da estimativa do tempo médio de atendimento dos pacientes seria maior;
-- **D)** o erro da estimativa do tempo médio de atendimento dos pacientes seria menor; ✅
-- **E)** nada poderia ser afirmado sobre o erro da estimativa do tempo médio de atendimento.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Essa questão trabalha com um intervalo para a média. O erro da estimativa corresponde ao produto do valor de z
-> associado ao nível de confiança pelo erro padrão do estimador, que, por sua vez, é a razão entre o desvio padrão da
-> população e a raiz quadrada do tamanho amostral:
-> Assim, quando aumentamos o tamanho da amostra, diminuímos o erro. Portanto, a alternativa D está certa e as
-> alternativas C e E estão erradas. Em relação às alternativas A e B, não temos como saber qual seria a média da nova
-> amostra, que pode aumentar ou diminuir.
-
-### Q55 · #4001301517 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta
-
-*Secretaria de Estado da Fazenda de Minas Gerais* · p. 186
-
-O menor tamanho da amostra aleatória simples para que possamos garantir, com 99% de confiança, que a proporção de
-sucessos amostral não diferirá da proporção de sucessos populacional por mais de 1% deve ser aproximadamente igual
-a [dado: se Z
-N(0, 1), P[ Z < 2,58] = 0,995]
-
-- **A)** 1.032.
-- **B)** 4.236.
-- **C)** 6.488.
-- **D)** 16.642. ✅
-- **E)** 18.544
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> O enunciado pede o tamanho da amostra necessário, na construção de um intervalo de confiança para a proporção:
-> O enunciado informa que a proporção amostral não deve se afastar da proporção populacional por mais de 1%, o
-> que corresponde ao erro amostral: E = 0,01.
-> Para um nível de 99% de confiança, temos 0,5% abaixo do limite inferior e 0,5% acima do limite superior. Assim,
-> precisamos do valor de z que delimita uma probabilidade P(Z < z) = 0,5% + 99% = 99,5% = 0,995.
-> Pelos dados fornecidos, observamos que z = 2,58, pois P(Z < 2,58) = 0,995.
-> E = z.σ
-> ​ =
-> x
-> z.
-> ​
-> ​n
-> σ
-> n =
-> ​
-> ​.
-> ​
-> (E
-> z )
-> 2
-> p q
->
-> Como o enunciado não forneceu uma estimativa para a proporção, devemos utilizar a proporção que maximiza o
-> tamanho amostral, para que possamos garantir que ele estará adequado.
-> Essa proporção é
-> , logo:
-
-### Q56 · #4001269964 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
-
-*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 187
-
-Supondo amostra aleatória simples, usando o teorema central do limite e considerando, ainda, o pior caso, o tamanho da
-amostra para que possamos garantir, com 99% de confiança, que o valor de uma proporção amostral não diferirá do valor da
-proporção populacional por mais de 2% é, no mínimo, aproximadamente igual a
-
-- **A)** 1.640.
-- **B)** 2.720.
-- **C)** 3.105.
-- **D)** 3.458.
-- **E)** 4.160. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> Essa questão trabalha com o tamanho da amostra necessário, na construção de um intervalo de confiança para a
-> proporção:
-> O enunciado informa que a proporção amostral não deve se afastar da proporção população por mais de 2%, o que
-> corresponde ao erro amostral: E = 0,02.
-> Para um nível de 99% de confiança, temos 0,5% abaixo do limite inferior e 0,5% acima do limite superior. Assim,
-> precisamos do valor de z que delimita uma probabilidade P(Z < z) = 0,5% + 99% = 99,5%.
-> Pela tabela fornecida na prova, observamos que z = 2,58, pois P(Z < 2,58) = 0,9951
->  0,995.
-> O enunciado considera o pior caso, para que possamos garantir o intervalo de confiança. Em outras palavras,
-> devemos utilizar a proporção que maximiza o tamanho amostral, qual seja
-> , logo:
-> ​ =
-> p
-> ​ =
-> q
-> 0,5
-> n =
-> ​
-> ×
-> (0,01
-> 2,58)
-> 2
-> 0,5 × 0,5 = (258) ×
-> 2
-> 0,25 = 16.641
-> n =
-> ​
-> ​.
-> ​
-> (E
-> z )
-> 2
-> p q
-> ≅
-> ​ =
-> p
-> ​ =
-> q
-> 0,5
-> n =
-> ​
-> ×
-> (0,02
-> 2,58)
-> 2
-> 0,5 × 0,5 = (129) ×
-> 2
-> 0,25 ≅4160
-
-### Q57 · #4000999659 · FGV Auditor Federal de Finanças e Controle - Contabilidade Pública e Finanças (CGU) 2021 · sem resposta
-
-*Controladoria-Geral da União* · p. 188
-
-Um analista da CGU gostaria de estimar a quantidade média de processos administrativos contra um certo ente federativo
-com 95% de confiança. Assuma que o desvio padrão é conhecido e é igual a cinco processos. A margem de erro aceita é
-0,25.
-O menor tamanho amostral que o analista deve usar é:
-
-- **A)** 30;
-- **B)** 1.500;
-- **C)** 1.535;
-- **D)** 1.536;
-- **E)** 1.537. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> Essa questão trabalha com o tamanho amostral para construir um intervalo de confiança para a média, com variância
-> conhecida, cuja fórmula é:
-> Em que  é o valor da tabela normal padrão associado ao nível de confiança desejado;
->  é a margem de erro e
->  é o
-> desvio padrão.
-> O enunciado informa que o nível de confiança é de 95% (logo, z = 1,96); margem de erro E = 0,25 e desvio padrão
-> = 5:
-> Logo, o menor tamanho amostral, que corresponde ao menor número inteiro maior que o valor calculado, é 1537.
-
-### Q59 · #4001270128 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
-
-*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 190
-
-Uma amostra aleatória simples de tamanho 16 de uma densidade normal com média   e variância 2 apresentou os
-seguintes resultados:
-x̅ = 20,5 e ∑ (Xᵢ - x̅)² = 60
-Um intervalo de 95% de confiança para   será dado aproximadamente por
-
-- **A)** (19,43; 21,57) ✅
-- **B)** (19,14; 21,86)
-- **C)** (18,62; 22,38)
-- **D)** (18,32; 22,68)
-- **E)** (18,00; 23,00)
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> Essa questão pede o intervalo de confiança para a média, com variância populacional desconhecida (estimada a partir
-> da amostra), dado por:
-> Em que o erro é calculado como:
-> E a estimativa para o desvio padrão (amostral) é:
-> Sabendo que
->  e que o tamanho da amostra é
-> , a estimativa para o desvio padrão
-> (amostral) é:
-> Para um nível de confiança de 95%, temos 2,5% abaixo do limite inferior (e 2,5% acima do limite superior).
-> Considerando que é fornecida a tabela da distribuição acumulada de t-Student
-> , precisamos do valor de
-> que delimita uma probabilidade
->  para
->  graus de liberdade. Observamos que
-> . Assim, o erro é dado por:
-> (28,2 −0,26; 28,2 + 0,26) = (27,94; 28,46)
-> ±
-> X
-> E
-> E = t.
-> ​
-> ​n
-> s
-> s =
-> ​ =
-> s2
-> ​
-> ​
-> n −1
-> ​ X
-> ​ −
-> ∑(
-> i
-> X)
-> 2
-> ​ X
-> ​ −
-> =
-> ∑(
-> i
-> X)
-> 2
-> 60
-> n = 16
-> s =
-> ​ =
-> ​
-> 16 −1
-> 60
-> ​ =
-> ​
-> 15
-> 60
-> ​ =
-> 4
-> 2
-> P(T ≤t)
-> t
-> P(T ≤t) = 97,5%
-> n −1 = 15
-> t =
-> 2,131
->
-> Sabendo que a média amostral é
-> , o intervalo de confiança é:
-
-### Q60 · #4001041608 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
-
-*Secretaria de Estado da Fazenda do Amazonas* · p. 191
-
-Uma mostra aleatória simples de 1.600 eleitores mostrou que 800 disseram que, se a eleição fosse naquele momento, votariam
-no candidato X.
-Um intervalo de 95% de confiança para p, a verdadeira proporção de leitores que pretendiam, naquele momento, votar em X,
-é aproximadamente dado por
-[use P[Z < 1,96] = 0,975]
-
-- **A)** (0,45; 0,55).
-- **B)** (0,465; 0,535).
-- **C)** (0,468; 0,532).
-- **D)** (0,471; 0,529).
-- **E)** (0,475; 0,525). ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> Essa questão trabalha com um intervalo de confiança para a proporção, dada por:
-> Em que
-> .
-> O enunciado informa que o tamanho da amostra é n = 1600, dos quais 800 votariam no candidato, logo a proporção
-> de sucessos é:
-> E a proporção de fracassos também é
-> .
-> Um nível de confiança de 95% deixa 2,5% abaixo do limite mínimo (e 2,5% acima do limite máximo), de modo que
-> precisamos do valor de z, para o qual P(Z < z) = 95% + 2,5% = 97,5% = 0,975. O enunciado informou justamente que
-> z = 1,96.
-> Substituindo os dados na fórmula do intervalo de confiança, temos:
-> E = 2,131.
-> ​ =
-> ​
-> 16
-> 2
-> 2,131.
-> ​ ≅
-> 4
-> 2
-> 1,07
-> =
-> X
-> 20,5
-> ±
-> X
-> E = (20,5 −1,07; 20,5 + 1,07) = (19,43; 21,57)
-> ​±
-> p
-> z.
-> ​
-> ​
-> n
-> ​.
-> ​
-> p q
-> ​ =
-> q
-> 1 −
-> ​p
-> ​ =
-> p
-> ​ =
-> 1600
-> 800
-> 2 = 0,5
-> ​ =
-> q
-> 1 −
-> ​ =
-> p
-> 0,5
->
-> 0,5 ± 1,96.
-> ​ =
-> ​
-> 1600
-> 0,5 × 0,5
-> 0,5 ± 1,96.
-> ​ ≅
-> 40
-> 0,5
-> 0,5 ± 0,025 = (0,475; 0,525)
->
-> Denuncie a pirataria
-> Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
-> 9.610/98, que altera, atualiza e consolida a legislação sobre direitos autorais e dá outras
-> providências.
-> Grupos de rateio e pirataria são clandestinos, violam a lei e prejudicam os professores que elaboram
-> os cursos.
-> As pessoas que compram os cursos para revenda desenvolvem atividade ilegal, e já estão em curso
-> diversas ações judiciais nos Tribunais de Justiça por este motivo.
-> Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
-> link (ou e-mail) enviado pelos piratas.
-> Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
-
-## (sem heading) (19)
 
 ### Q2 · #4001748992 · FGV Analista de Gestão Corporativa - Tecnologia da Informação - Ciência de Dados (EPE) 2024 · sem resposta ⚠️ fórmula
 
@@ -4461,6 +779,210 @@ Gabarito: **A**
 > na amostra, sem perder as informações necessárias para estimar o parâmetro populacional.
 > Por exemplo, a média amostral captura toda a informação, disponível na amostra, necessária
 > para estimar a média populacional. Qualquer outra informação, como a média geométrica ou a
+> […]
+
+### Q9 · #4001271038 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
+
+*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 53
+
+Suponha que X₁, X₂, ..., Xₙ seja uma amostra aleatória da densidade f(x; θ) = θxᵒ ⁻¹, se 0 < x < 1, f( x ) = 0 nos demais casos, θ
+> 0. Uma estatística suficiente para θ é dada por
+
+- **A)** S = ∑ⁿᵢ = 1 Xᵢ
+- **B)** S = 1/∑ⁿᵢ = 1 Xᵢ
+- **C)** S = ∑ⁿᵢ = 1 X²ᵢ
+- **D)** S = ∏ⁿᵢ = 1 Xᵢ ✅
+- **E)** S = máx{Xᵢ}
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Para resolver essa questão, vamos utilizar o teorema de Neyman-Fisher. A função conjunta da amostra é:
+> Para a estatística
+> , temos:
+> Que não depende de qualquer valor da amostra além da estatística. Assim, temos
+> , tal
+> que:
+> Assim concluímos que
+>  é uma estatística suficiente para
+> . Com qualquer outra estatística indicada
+> dentre as alternativas, não será possível aplicar o teorema.
+> Não viés
+> g = θ .(1 −
+> t
+> θ)3−t
+> θ
+> t
+> h =
+> θ
+> .(1 −
+> −x
+> ​.x
+> ​+x
+> ​+x
+> ​
+> 2
+> 3
+> 2
+> 3
+> θ)x
+> ​.x
+> ​−x
+> ​−x
+> ​
+> 2
+> 3
+> 2
+> 3
+> θ
+> f(x, θ)
+> g(θ, t)
+> h(x)
+> f(x, θ) = θ.x
+> ​ ×
+> 1
+> θ−1
+> … × θ.x
+> ​ =
+> n
+> θ−1
+> θ
+> x
+> ​ × … × x
+> ​
+> n (
+> 1
+> n)θ−1
+> S =
+> ​X
+> ​ =
+> ∏i=1
+> n
+> i
+> x
+> ​ ×
+> 1
+> … × x
+> ​n
+> f(x, θ) = θ .S
+> n
+> θ−1
+> f(x, θ) = g(θ, S) × h(x)
+> g(θ, S) = θ .S
+> n
+> θ−1
+> h(x) = 1
+> S =
+> ​X
+> ​
+> ∏i=1
+> n
+> i
+> θ
+>
+> Dizemos que um estimador
+>  é não viesado (também chamado de não viciado ou não
+> tendencioso) quando a sua esperança é igual ao parâmetro populacional  sendo estimado:
+> Em relação aos principais estimadores que mencionamos anteriormente, temos:
+> Logo, podemos afirmar que a média amostral
+>  é um estimador não viesado (ENV) para a
+> média populacional; o parâmetro amostral  é um ENV para o parâmetro populacional; e
+>  é
+> um ENV para a variância populacional.
+> Apesar de
+>  ser um estimador não tendencioso para a variância populacional, a sua raiz
+> quadrada
+>  é um estimador tendencioso para o desvio padrão populacional, ou seja, a
+> esperança de
+>  é diferente do desvio padrão populacional¹, embora seja o estimador mais
+> comum.
+> θ
+> θ
+> ​
+> ​
+> E
+> ​ =
+> (θ
+> ​
+> NT )
+> θ
+> ​
+> E
+> =
+> (X)
+> μ
+> E
+> ​ =
+> (p)
+> p
+> E s
+> =
+> ( 2)
+> σ2
+> X
+> ​p
+> s2
+> ​
+> O estimador não tendencioso para a variância populacional é
+> definido como:
+> ​
+> Já o estimador
+> , com a divisão por
+>  em vez
+> de
+> , é tendencioso, ou seja:
+> ​
+> s =
+> 2
+> ​
+> n −1
+> ​ (X
+> ​ −
+> )
+> ∑
+> i
+> X
+> 2
+> s
+> ​ =
+> ∗
+> 2
+> ​
+> n
+> ​ (X
+> ​ −
+> )
+> ∑
+> i
+> X
+> 2
+> n
+> n −1
+> E s
+> ​ =
+> ( ∗
+> 2) σ2
+> ​
+> s2
+> s =
+> ​
+> s2
+> s
+>
+> Outra forma de descrever essa propriedade é com base no erro, que é a diferença entre o
+> estimador e o parâmetro populacional:
+> A esperança do erro é chamada de viés do estimador (ou tendenciosidade), denotado por
+> :
+> O viés pode ser calculado pelas propriedades da esperança:
+> Assim, o viés representa a diferença entre a média (ou esperança) da estimativa e o parâmetro
+> populacional estimado. Para um estimador
+>  não tendencioso, a sua esperança é igual ao
+> parâmetro populacional
+> . Logo, o viés do estimador (esperança do erro) é nulo:
+> ¹ Essa aparente discrepância decorre do fato de que a esperança da raiz quadrada é diferente
+> da raiz quadrada da esperança:
+> Cálculo do Viés para a Média
 > […]
 
 ### Q12 · #4001112449 · FGV Analista Censitário - Métodos Quantitativos (IBGE) 2017 · sem resposta ⚠️ fórmula
@@ -6448,19 +2970,3499 @@ Gabarito: **A**
 > 3,92
 > 0,26
 
+## Dimensionamento da Amostra e ICs Complementares (36)
+
+### Q3 · #4001730576 · FGV Auditor de Controle Externo - Área Administrativa - Especialidade Ciência de Dados (TCE PA) 2024 · sem resposta
+
+*Tribunal de Contas do Estado do Pará* · p. 38
+
+Os candidatos de um concurso público realizaram um teste de redação que vale até 1000 pontos. 5000 candidatos realizaram
+o teste, o que gerou uma distribuição das notas cuja média foi de 600 pontos e cujo desvio padrão foi de 90 pontos.
+
+Dessa distribuição são retiradas 40 novas amostras, com 100 notas em cada amostra, sem reposição.
+
+Dados: √4999 =70,7; 100/101 =0,99
+
+O desvio-padrão da distribuição das 40 médias obtidas a partir das novas amostras (de 100 notas) retiradas é igual a
+
+- **A)** 8,91. ✅
+- **B)** 9.
+- **C)** 60.
+- **D)** 89,1.
+- **E)** 90.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> Precisamos calcular o desvio padrão das médias amostrais. Para uma população infinita, a variância da média amostral
+> é a razão entre a variância da população e a média:
+> Considerando que a população é finita e que as amostras foram selecionadas sem reposição, devemos multiplicar
+> pelo fator de correção:
+> E o desvio padrão (ou erro padrão) da média amostral é a raiz quadrada desse resultado:
+> Var
+> =
+> (X)
+> ​
+> n
+> σ2
+> Var
+> =
+> (X)
+> ​ ×
+> n
+> σ2
+> ​
+> N −1
+> N −n
+> EP
+> =
+> (X)
+> ​ =
+> Var(
+> )
+> X
+> ​
+> ​ ×
+> ​
+> n
+> σ2
+> N −1
+> N −n
+>
+> O enunciado informa que:
+> O número total de candidatos que realizaram o teste (população) é
+> ;
+> O desvio padrão da população é
+> ;
+> O tamanho de cada amostra é
+> .
+> Com isso, podemos calcular o desvio padrão:
+> Agora, vamos utilizar o dado fornecido de que
+> :
+> Logo, o desvio padrão é:
+
+### Q4 · #4001328337 · FGV Auditor de Controle Externo - Auditoria Governamental (TCE ES) 2022 · sem resposta
+
+*Tribunal de Contas do Estado do Espírito Santo* · p. 39
+
+A distribuição do comprimento de pranchas de surfe fabricadas por um artesão segue uma distribuição uniforme em [t-1/2,
+t+1/2], com t > 0.
+Suponha que uma amostra aleatória de 12 pranchas é medida, e a média amostral, X_b, é calculada.
+Nesse caso:
+
+- **A)** a esperança de X_b é t e Pr (X_b < t - 1/6) é aproximadamente 95%;
+- **B)** a esperança de X_b é t/2 e Pr (X_b > t + 1/6) é aproximadamente 95%;
+- **C)** a esperança de X_b é t/2 e Pr (X_b <= t - 1/6) é aproximadamente 97%;
+- **D)** a esperança de X_b é t/4 e Pr (X_b > t + 1/6) é aproximadamente 2,5%;
+- **E)** a esperança de X_b é t e Pr (X_b <= t - 1/6) é aproximadamente 2,5%. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> O enunciado informa que a variável segue distribuição uniforme no intervalo
+> . Assim, a média e a
+> variância de cada variável são:
+> N = 5000
+> σ = 90
+> n = 100
+> EP
+> =
+> (X)
+> ​ =
+> ​ ×
+> ​
+> 100
+> 902
+> 5000 −1
+> 5000 −100
+> ​ ×
+> 10
+> 90
+> ​ =
+> ​
+> 4999
+> 4900
+> 9 ×
+> ​ =
+> ​
+> 4999
+> 70
+> 9 ×
+> ​
+> 70,7
+> 70
+> ​ =
+> 101
+> 100
+> 0,99
+> ​ =
+> 70,7
+> 70
+> ​ =
+> 707
+> 700
+> ​ =
+> 7 × 101
+> 7 × 100
+> ​ =
+> 101
+> 100
+> 0,99
+> EP
+> =
+> (X)
+> 9 × 0,99 = 8,91
+> t −
+> ​, t +
+> ​
+> [
+> 2
+> 1
+> 2
+> 1]
+>
+> Com base no teorema central do limite, podemos aproximar a média de 12 variáveis a uma distribuição normal, cuja
+> média é:
+> Com isso, verificamos que as alternativas B, C e D estão erradas. Ademais, a variância é:
+> E o desvio padrão é a raiz quadrada:
+> Portanto, a transformação para a normal padrão é:
+> Assim, a probabilidade associada a
+>  corresponde ao seguinte valor de z:
+> Em outras palavras, a probabilidade indicada nas alternativas A e E
+>  corresponde à probabilidade
+> , que é aproximadamente 2,5% (e não 95%).
+
+### Q6 · #4001270127 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
+
+*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 41
+
+Considere uma amostra aleatória simples X₁, X₂ ..., Xₙ de uma variável normalmente distribuída com média  e variância σ² e
+as estatísticas suficientes x̅ e ∑ (Xᵢ - x̅ )².
+Analise as afirmativas a seguir e assinale V para a verdadeira e F para a falsa.
+I. x̅ tem distribuição N(μ, σ²/N)
+II. ∑ (Xᵢ - X)² / σ² tem distribuição qui-quadrado com (n – 1) graus de liberdade.
+III. x̅ e ∑(Xᵢ - x̅)² são independentes.
+As afirmativas são, respectivamente,
+
+- **A)** V, F e F.
+- **B)** F, V e V.
+- **C)** V, F e V.
+- **D)** F, V e F.
+- **E)** V, V e V. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> Quando a população segue distribuição normal, com média
+>  e variância
+> , a média amostral segue distribuição
+> normal, com média
+>  e variância
+> . Logo, a afirmativa I é verdadeira.
+> Nessa situação, o estimador para a variância (variância amostral)
+> , multiplicado pelo fator
+> , segue distribuição qui-quadrado com
+>  graus de liberdade:
+> Assim, de fato,
+>  segue distribuição qui-quadrado com
+>  graus de liberdade e a afirmativa II
+> é verdadeira. Por fim, a afirmativa III também é verdadeira, pois a média amostral e a variância amostral, para uma
+> população normal, são independentes.
+
+### Q13 · #4001928519 · FGV Auditor de Controle Externo - Área Comum (TCE PI) 2025 · sem resposta
+
+*Tribunal de Contas do Estado do Piauí* · p. 102
+
+Um bom estimador de um parâmetro θ deve
+
+- **A)** ser não tendencioso e ter variância grande.
+- **B)** ser tendencioso e ter variância pequena.
+- **C)** ser não tendencioso e ter variância pequena. ✅
+- **D)** ser tendencioso e ter variância grande.
+- **E)** ter tendência pequena, compensada por variância razoavelmente grande.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> Dentre as propriedades dos estimadores, há o não viés, ou seja, um bom estimador deve ser não tendencioso. Além
+> disso, ele deve ser eficiente, o que é inversamente relacionado à variância, ou seja, um bom estimador deve ter
+> variância pequena.
+
+### Q14 · #4001635567 · FGV Estatístico (SES-MT) 2024 · sem resposta
+
+*Secretaria de Estado de Saúde de Mato Grosso* · p. 102
+
+Uma amostra aleatória simples X₁, X₂, X₂, X₄, de tamanho 4, será obtida de uma variável populacional com média μ.
+Considere os seguintes possíveis estimadores de μ:
+T₁ = (X₁ + X₂ + X₃ + X₄) / 4
+Questões Comentadas - FGV
+Estimação Pontual
+
+T₂ = (X₁ + 2X₂ + 3X₃ + 4X₄) / 10
+T₃ = X₄
+T₄ = (X₁- X₂ + 3X₃- X₄) / 4
+São estimadores não tendenciosos de μ:
+
+- **A)** T₁ e T₃ , apenas.
+- **B)** T₁ e T₂ , apenas.
+- **C)** T₁, T₂ e T₃, apenas. ✅
+- **D)** T₁, T₂,T₃ e T₄.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> Para verificar se os estimadores são não tendenciosos, devemos calcular a esperança desses estimadores. Em relação ao
+> primeiro estimador, temos:
+> Considerando que a amostra segue a mesma distribuição da população, temos
+> :
+> Como a esperança do estimador é igual à esperança da variável, concluímos que o estimador é não tendencioso. Em
+> relação ao segundo estimador, temos:
+> Assim, o segundo estimador também é não tendencioso. Em relação ao terceiro estimador, temos:
+> Logo, o terceiro estimador também é não tendencioso. Em relação ao quarto estimador, temos:
+> Que é diferente de
+> . Portanto, o quarto estimador é tendencioso.
+> E T
+> ​ =
+> (
+> 1)
+> E
+> ​
+> =
+> (
+> 4
+> X
+> ​ + X
+> ​ + X
+> ​ + X
+> ​
+> 1
+> 2
+> 3
+> 4 )
+> ​
+> 4
+> E X
+> ​ + E X
+> ​ + E X
+> ​ + E(X
+> ​)
+> (
+> 1)
+> (
+> 2)
+> (
+> 3)
+> 4
+> E X
+> ​ =
+> (
+> 1)
+> E X
+> ​ =
+> (
+> 2)
+> E X
+> ​ =
+> (
+> 3)
+> E X
+> ​ =
+> (
+> 4)
+> E(X)
+> E T
+> ​ =
+> (
+> 1)
+> ​ =
+> 4
+> E(X) + E(X) + E(X) + E(X)
+> ​ =
+> 4
+> 4.E(X)
+> E(X)
+> E T
+> ​ =
+> (
+> 2)
+> E
+> ​
+> =
+> (
+> 10
+> X
+> ​ + 2.X
+> ​ + 3.X
+> ​ + 4.X
+> ​
+> 1
+> 2
+> 3
+> 4 )
+> ​
+> 10
+> E X
+> ​ + 2.E X
+> ​ + 3.E X
+> ​ + 4.E(X
+> ​)
+> (
+> 1)
+> (
+> 2)
+> (
+> 3)
+> 4
+> E T
+> ​ =
+> (
+> 2)
+> ​ =
+> 10
+> E(X) + 2.E(X) + 3.E(X) + 4.E(X)
+> ​ =
+> 10
+> 10.E(X)
+> E(X)
+> E T
+> ​ =
+> (
+> 3)
+> E X
+> ​ =
+> (
+> 4)
+> E(X)
+> E T
+> ​ =
+> (
+> 4)
+> E
+> ​
+> =
+> (
+> 4
+> X
+> ​ −X
+> ​ + 3.X
+> ​ −X
+> ​
+> 1
+> 2
+> 3
+> 4 )
+> ​
+> 4
+> E X
+> ​ −E X
+> ​ + 3.E X
+> −E X
+> ​
+> (
+> 1)
+> (
+> 2)
+> (
+> 3)
+> (
+> 4)
+> E T
+> =
+> (
+> 4)
+> ​ =
+> 4
+> E(X) −E(X) + 3.E(X) −E(X)
+> ​ =
+> 4
+> 2.E(X)
+> ​
+> 2
+> E(X)
+> E(X)
+
+### Q15 · #4001693701 · FGV Tecnologista Pleno I - Desenvolvimento ou Aprimoramento de Sistema de Assimilação de Dados nas 2024 · sem resposta
+
+*Instituto Nacional de Pesquisas Espaciais* · p. 104
+
+Componentes do Sistema Terrestre (INPE)
+Cientistas interessados em estimar os parâmetros de modelos de assimilação oceânica, utilizaram um método de estimação
+cujo objetivo é minimizar a soma dos quadrados das diferenças entre o valor estimado e valor real.
+Diante do exposto, assinale a opção que apresenta o método que se enquadra na descrição do objetivo acima.
+
+- **A)** da máxima verossimilhança.
+- **B)** bayesiano.
+- **C)** do problema inverso.
+- **D)** dos momentos.
+- **E)** dos mínimos quadrados. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> O método de estimação que minimiza a soma dos quadrados das diferenças entre o valor estimado e o valor real é o
+> método dos mínimos quadrados, como descrito na alternativa E. Em outras palavras, ele minimiza o erro quadrático
+> total da amostra.
+> O método de máxima verossimilhança (A) busca a estimativa para a qual a probabilidade de obter a amostra
+> observada é a maior possível.
+> O método dos momentos (D) iguala os momentos amostrais aos teóricos (ou populacionais).
+
+### Q16 · #4001809933 · FGV Analista em Gestão Pública - Estatístico (Pref Vitória/ES) 2024 · sem resposta
+
+*Prefeitura de Vitória (ES)* · p. 104
+
+Avalie se as afirmativas a seguir, acerca das características de um bom estimador são falsas (F) ou verdadeiras (V).
+(   ) Um bom estimador de um parâmetro θ deve ser não tendencioso para θ.
+(   ) Um bom estimador de um parâmetro θ deve ter a maior variância possível.
+(   ) Um bom estimador de um parâmetro θ deve ter erro médio quadrático máximo.
+As afirmativas são, respectivamente,
+
+- **A)** F – F – F.
+- **B)** F – V – F.
+- **C)** V – V – V.
+- **D)** V – F – F. ✅
+- **E)** V – F – V.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Para resolver essa questão precisamos conhecer as propriedades dos estimadores.
+> A primeira afirmativa é verdadeira, porque a não tendência (ou o não viés) é, de fato, uma das propriedades dos
+> estimadores. Logo, um bom estimador deve realmente ser não tendencioso.
+> A segunda afirmativa é falsa, porque a variância está inversamente relacionada à precisão do estimador, de modo que
+> quanto maior a variância, menor a precisão. Assim, um bom estimador deve ter a menor variância possível.
+> A terceira afirmativa também é falsa, porque o erro quadrático médio, que é a soma da variância com o quadrado do
+> viés, também deve ser o menor possível.
+
+### Q17 · #4001662864 · FGV Analista de Controle Externo - Especialidade: Controle Externo (TCE GO) 2024 · sem resposta
+
+*Tribunal de Contas do Estado de Goiás* · p. 105
+
+Num processo de estimação pontual de um parâmetro θ por um estimador T, avalie se as seguintes propriedades de T são
+desejáveis:
+I. T deve ser tendencioso para θ.
+II. T deve ter variância pequena.
+III. T deve ter o maior erro quadrático médio possível.
+Está correto apenas o que se afirma em
+
+- **A)** I.
+- **B)** II. ✅
+- **C)** III.
+- **D)** I e III.
+- **E)** II e III.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA B.
+> Novamente, precisamos das propriedades dos estimadores.
+> Em relação à afirmativa I, a um bom estimador deve ser não tendencioso, isto é, a sua esperança deve ser igual ao
+> parâmetro populacional estimado. Logo, a afirmativa I é falsa.
+> Em relação à afirmativa II, a variância está inversamente relacionada à precisão do estimador, de modo que quanto
+> maior a variância, menor a precisão. Assim, um bom estimador deve ter variância pequena. Logo, a afirmativa II é
+> verdadeira.
+> Em relação à afirmativa III, o erro quadrático médio, que é a soma da variância com o quadrado do viés, deve ser o
+> menor possível. Logo, a afirmativa III é falsa.
+
+### Q18 · #4001684358 · FGV Auditor Federal de Finanças e Controle - Econômico Financeira (STN) 2024 · sem resposta
+
+*Secretaria do Tesouro Nacional* · p. 106
+
+Suponha que uma amostra aleatória simples X₁, X₂, ...,
+, de tamanho n, será observada para se estimar a média μ de
+uma variável populacional suposta normalmente distribuída com média μ e variância σ².
+O pesquisador cogita usar a média amostral 𝑋̅ como estimador de μ. Avalie se, nessas condições, as seguintes afirmativas
+acerca das propriedades de 𝑋̅ estão corretas:
+I. 𝑋̅ é estimador não tendencioso de variância uniformemente mínima de μ.
+II. 𝑋̅ é estimador de máxima verossimilhança de μ.
+III. 𝑋̅ é uma estatística suficiente.
+Está correto o que se afirma em
+
+- **A)** I, apenas.
+- **B)** I e II, apenas.
+- **C)** I e III, apenas.
+- **D)** II e III, apenas.
+- **E)** I, II e III. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> Vamos analisar as afirmativas, em relação à média amostral.
+> Em relação à afirmativa I, a média amostral é, de fato, um estimador eficiente para a média de uma população normal,
+> ou seja, ele é não tendencioso e de variância mínima. Logo, a afirmativa I está certa.
+>
+> Em relação à afirmativa II, a média amostral é, de fato, o estimador para a média de uma população normal, obtido
+> pelo método da máxima verossimilhança, logo, a afirmativa II está certa.
+> Em relação à afirmativa III, a média amostral é, sim, uma estatística suficiente, pois ela captura todas as informações
+> disponíveis na amostra, para estimar a média populacional.
+
+### Q19 · #4001864581 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado de Roraima* · p. 107
+
+Considere uma amostra aleatória simples X₁, X₂,..., Xₙ de uma variável aleatória populacional X com média μ e variância σ².
+Sejam: 𝑋̅ =
+ e 𝑆² =
+Em relação à estimação de μ e de σ², avalie se as seguintes afirmativas são verdadeiras (V) ou falsas (F).
+(  ) 𝑋̅ é estimador não tendencioso de variância uniformemente mínima de μ.
+(  ) 𝑆² é estimador não tendencioso de σ².
+(  ) 𝑋̅ é estimador de máxima verossimilhança de μ.
+(  ) 𝑆² é estimador de máxima verossimilhança de σ².
+As afirmativas são, respectivamente,
+
+- **A)** V – V – V – V.
+- **B)** V – F – V – V. ✅
+- **C)** V – V – F – F.
+- **D)** F – V – F – V.
+- **E)** F – F – V – V.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA B.
+> Vamos analisar as afirmativas, em relação aos estimadores
+>  e
+> .
+> Em relação à primeira afirmativa, a média amostral
+>  é realmente o estimador não tendencioso de variância mínima
+> para a média populacional. Logo, essa afirmativa é verdadeira.
+> Em relação à segunda afirmativa, o estimador
+> , em que dividimos a soma dos quadrados dos desvios por
+> , é um
+> estimador tendencioso para a variância populacional. O estimador não tendencioso é aquele em que dividimos por
+> . Logo, essa afirmativa é falsa.
+> Ademais, quando utilizamos o método da máxima verossimilhança, para uma população normal, obtemos a média
+> amostral
+>  como estimador para a média populacional (logo, a terceira afirmativa é verdadeira) e
+>  como estimador
+> (tendencioso) para a variância populacional (logo, a quarta afirmativa é verdadeira).
+> X
+> S2
+> X
+> S2
+> n
+> n −1
+> X
+> S2
+
+### Q20 · #4001635558 · FGV Estatístico (SES-MT) 2024 · sem resposta
+
+*Secretaria de Estado de Saúde de Mato Grosso* · p. 108
+
+Uma amostra aleatória simples X₁, X₂, ..., Xₙ de tamanho n será obtida de uma variável aleatória populacional
+normalmente distribuída com média μ e variância σ².
+Se 𝑋̅ e s² =
+ /(𝑛 − 1) são a média amostral e a variância amostral de μ e de σ², respectivamente, então
+os estimadores de máxima verossimilhança de μ e de σ² são, respectivamente,
+
+- **A)** n𝑋̅ e (n – 1)s²/n.
+- **B)** (n – 1) 𝑋̅/n e s².
+- **C)** 𝑋̅ e s².
+- **D)** 𝑋̅ e (n – 1)s²/n. ✅
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> O estimador de máxima verossimilhança para a média de uma população com distribuição normal é a média amostral
+> .
+> E para a variância da população é o estimador tendencioso, em que dividimos a soma dos quadrados dos desvios por
+> :
+> Portanto, a partir do estimador não tendencioso para a variância
+> , devemos multiplicá-lo
+> por
+>  e dividi-lo por
+>  para obter o estimador de máxima verossimilhança:
+
+### Q22 · #4001864596 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado de Roraima* · p. 111
+
+A seguinte amostra aleatória simples foi observada de uma distribuição Bernoulli(p):
+1 1 0 0 0 1 0 1 0 1 0 0 0 0 1 0 1 1 1 0 1 1 0 0 1
+Nesse caso, a estimativa de máxima verossimilhança de p é igual a
+
+- **A)** 0,24
+- **B)** 0,30
+- **C)** 0,36
+- **D)** 0,48 ✅
+- **E)** 0,54
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> P(X < 2) = P(X = 0) + P(X = 1) = e
+> +
+> −4
+> 4.e
+> =
+> −4
+> 5.e
+> ≅
+> −4
+> 5 × 0,018 = 0,09
+> P(X ≥2) = 1 −0,09 = 0,91
+> f(θ, x) =
+> ​
+> x!
+> e
+> .θ
+> −θ
+> x
+> L(θ,  x
+> ​)
+> i
+> L θ,  x
+> ​ =
+> (
+> i)
+> ​f(θ, x
+> ​) =
+> ∏i=1
+> n
+> i
+> ​ ×
+> x
+> ​!
+> 1
+> e
+> .θ
+> −θ
+> x
+> ​1
+> ​ ×
+> x
+> ​!
+> 2
+> e
+> .θ
+> −θ
+> x
+> ​2
+> … ×
+> ​ =
+> x
+> ​!
+> n
+> e
+> .θ
+> −θ
+> x
+> ​n
+> ​
+> ​ x
+> ​!
+> ∏i=1
+> n
+> (
+> i )
+> e
+> .θ
+> −n.θ
+> ​ x
+> ​
+> ∑i=1
+> n
+> i
+> ln L θ,  x
+> ​ =
+> (
+> i)
+> ln (e
+> ) +
+> −n.θ
+> ln θ
+> −
+> (
+> ​ x
+> ​
+> ∑i=1
+> n
+> i)
+> ​ln x
+> ​! =
+> ∑i=1
+> n
+> (
+> i )
+> −n.θ +
+> ​x
+> ​. ln θ −
+> ∑i=1
+> n
+> i
+> ​ln (x
+> ​!)
+> ∑i=1
+> n
+> i
+> θ
+> ​ =
+> ∂θ
+> ∂ln L θ,  x
+> ​
+> (
+> i)
+> −n +
+> ​ =
+> θ
+> ​x
+> ​
+> ∑i=1
+> n
+> i
+> 0
+> ​ =
+> θ
+> ​x
+> ​
+> ∑i=1
+> n
+> i
+> n
+> θ =
+> ​
+> n
+> ​x
+> ​
+> ∑i=1
+> n
+> i
+>
+> A estimativa de máxima verossimilhança para a proporção populacional p é a proporção amostral, dada pela soma dos
+> elementos, dividida pela quantidade total de elementos:
+
+### Q24 · #4001693697 · FGV Tecnologista Pleno I - Desenvolvimento ou Aprimoramento de Sistema de Assimilação de Dados nas 2024 · sem resposta
+
+*Instituto Nacional de Pesquisas Espaciais* · p. 113
+
+Componentes do Sistema Terrestre (INPE)
+Uma empresa faz pesquisas na área ambiental. Sabe-se que o tempo entre secas (em anos) em determinada região no Brasil
+segue uma distribuição exponencial com parâmetro β.
+
+Considere uma amostra de tamanho 5 cujos elementos são 15, 18, 20, 22 e 25.
+
+Aplicando o método da máxima verossimilhança, o valor da estimativa de β é
+
+- **A)** 0,01.
+- **B)** 0,03.
+- **C)** 0,05. ✅
+- **D)** 0,10.
+- **E)** 0,12.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> =
+> θ
+> ​ =
+> X
+> 1
+> ​
+> ​X
+> ​
+> ∑i=1
+> n
+> i
+> n
+> f(θ, x) =
+> θ.e−θ.x
+> L(θ,  x
+> ​)
+> i
+> L θ,  x
+> ​ =
+> (
+> i)
+> θ.e
+> ×
+> −θ.x
+> ​1
+> θ.e
+> ×
+> −θ.x
+> ​2
+> … × θ.e
+> =
+> −θ.x
+> ​n
+> θ .e
+> n
+> −θ.
+> ​ x
+> ​
+> ∑i=1
+> n
+> i
+> ln L θ,  x
+> ​ =
+> (
+> i)
+> ln θ .e
+> =
+> ( n
+> −θ.
+> ​ x
+> ​
+> ∑i=1
+> n
+> i)
+> n. ln θ −θ.
+> ​x
+> ​
+> ∑i=1
+> n
+> i
+> ​ =
+> ∂θ
+> ∂ln L θ,  x
+> ​
+> (
+> i)
+> ​ −
+> θ
+> n
+> ​x
+> ​ =
+> ∑i=1
+> n
+> i
+> 0
+> ​ =
+> θ
+> n
+> ​x
+> ​
+> ∑i=1
+> n
+> i
+> θ =
+> ​ =
+> ​x
+> ​
+> ∑i=1
+> n
+> i
+> n
+> ​
+> X
+> 1
+>
+> GABARITO: LETRA C.
+> Para a distribuição exponencial, a média é o inverso do parâmetro:
+> , e a estimativa de máxima
+> verossimilhança para  é o inverso da média amostral:
+> A média da amostra é:
+> E o seu inverso, que corresponde à estimativa do parâmetro desejado, é:
+
+### Q27 · #4001582514 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Estatístico (TJ AP) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado do Amapá* · p. 117
+
+Seja uma variável aleatória Xᵢ com distribuição Normal de parâmetros desconhecidos. Se
+ e
+, então a variância estimada pelo método dos momentos será:
+
+- **A)** 1;
+- **B)** 2;
+- **C)** 3;
+- **D)** 4;
+- **E)** 5. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> O estimador para a variância obtida pelo método dos momentos é igual à soma dos quadrados dos desvios dividida
+> pelo número de elementos
+>  (que é um estimador tendencioso para a variância):
+> Uma fórmula alternativa para esse estimador é:
+> Sabendo que
+>  e que
+> , temos:
+
+### Q28 · #4001864795 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado de Roraima* · p. 119
+
+Avalie se as seguintes afirmativas acerca de suficiência estão corretas.
+I. Se X₁, X₂, ... Xₙ é uma amostra aleatória de uma densidade f parametrizada por um parâmetro θ, então uma estatística S é
+suficiente se e somente se a distribuição condicional de X₁, X₂, ... Xₙ dado S = s é independente de θ para todo valor s de S.
+II. Se X₁, X₂, ... Xₙ é uma amostra aleatória de uma densidade f parametrizada por um parâmetro θ, uma estatística S = s(X₁, X₂,
+... Xₙ) é suficiente se e somente se a densidade conjunta de X₁, X₂, ... Xₙ fatora como uma função g(s; θ) não negativa que
+depende de x₁, x₂, ... xₙ apenas por meio de s multiplicada por uma função h(x₁, x₂, ... xₙ) não negativa e independente de θ.
+III. Um estimador de máxima verossimilhança de um parâmetro θ só depende da amostra por meio de uma estatística
+suficiente.
+Está correto o que se afirma em
+
+- **A)** I, apenas.
+- **B)** I e II, apenas.
+- **C)** I e III, apenas.
+- **D)** II e III, apenas.
+- **E)** I, II e III. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> Vamos analisar as afirmativas, em relação à propriedade da suficiência. Em relação à afirmativa I, uma estatística
+>  é
+> dita
+> suficiente
+> se
+> a
+> função
+> densidade
+> conjunta
+> aplicada
+> à
+> amostra,
+> condicionada
+> à
+> estatística
+> , não depende do parâmetro estimado
+> . Assim, a afirmativa I apresenta a definição de
+> estatística suficiente e, portanto, está correta.
+> Em relação à afirmativa II, o Teorema de Neyman-Fisher (ou da Fatorização) afirma que uma estatística  é considerada
+> suficiente se, e somente se, a função densidade conjunta aplicada à amostra
+>  puder ser fatorada
+> como o produto de uma função
+> , que só depende da amostra por meio da estatística
+> , por uma função
+> , que não depende do parâmetro . Assim, a afirmativa II apresenta o referido teorema e, portanto,
+> está correta.
+> Em relação à afirmativa III, um estimador de máxima verossimilhança realmente não depende diretamente da amostra,
+> somente por meio da estatística, desde que ela seja suficiente.
+> S
+> f x
+> ​, x
+> ​, … , x
+> ​∣S = s
+> (
+> 1
+> 2
+> n
+> )
+> θ
+> s
+> f x
+> ​, x
+> ​, … , x
+> ​
+> (
+> 1
+> 2
+> n)
+> g(s, θ)
+> s
+> h(x
+> ​, x
+> ​, … , x
+> ​)
+> 1
+> 2
+> n
+> θ
+>
+> Essa conclusão é consequência do mesmo Teorema de Neyman-Fisher. De acordo com ele, podemos indicar a função
+> de máxima verossimilhança como:
+> O logaritmo dessa função é:
+> Para obter o estimador de máxima verossimilhança, igualamos a zero a derivada dessa função em relação a . Como a
+> função
+>  não depende de , a sua derivada é nula, logo:
+> Em outras palavras, a função que permite calcular o estimador de máxima verossimilhança não depende diretamente
+> da amostra
+> , apenas por meio da estatística . Assim, a afirmativa III está correta.
+
+### Q30 · #4001888788 · FGV Analista Legislativo - Técnico em Material e Patrimônio (CD) 2023 · sem resposta
+
+*Câmara dos Deputados* · p. 121
+
+Uma amostra aleatória simples
+ de uma população descrita por uma variável aleatória com distribuição
+normal de parâmetros
+ e
+ desconhecidos será observada. Nesse caso, avalie se as seguintes afirmativas estão corretas
+I - A média amostral
+ é estimador não tendencioso de
+II - A média amostral
+ é estimador de máxima verossimilhança de
+III - Um estimador não tendencioso de
+ é dado por
+Está correto o que se afirma em
+
+- **A)** I, apenas
+- **B)** I e II, apenas ✅
+- **C)** I e III, apenas
+- **D)** II e III, apenas
+- **E)** I, II e III
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> ​ =
+> λMV
+> ​
+> ​X
+> ​
+> n
+> 1 ∑i=1
+> n
+> i
+> ​ =
+> σMV
+> ​ =
+> ​
+> λMV
+> ​
+> ​
+> ​X
+> ​
+> n
+> 1 ∑i=1
+> n
+> i
+> X
+> ​, X
+> ​, … ,X
+> ​
+> 1
+> 2
+> n
+> μ
+> σ2
+> X
+> μ
+> X
+> μ
+> σ2
+> ​
+> n
+> ​ X
+> ​ −
+> ∑i=1
+> n
+> (
+> i
+> X)
+> 2
+>
+> GABARITO: LETRA B.
+> A média amostral é um estimador não tendencioso para a média populacional, uma vez que a esperança do estimador
+> é igual ao parâmetro populacional. Logo, a afirmativa I está correta. Ademais, a média amostral é o estimador de
+> máxima verossimilhança para a média populacional, quando a população segue distribuição normal, logo a afirmativa
+> II está correta.
+> Em relação à variância, o estimador
+> , em que dividimos a soma dos quadrados por
+> , é
+> tendencioso. O estimador não tendencioso para a variância é
+> , em que dividimos a soma dos
+> quadrados por
+> . Logo, a afirmativa III está errada.
+
+### Q31 · #4001371959 · FGV Auditor do Estado - Economia (CGE SC) 2023 · sem resposta
+
+*Controladoria-Geral do Estado de Santa Catarina* · p. 122
+
+Seja uma amostra aleatória {2,2,4,4} extraída de uma variável populacional X que segue distribuição com média µ e variância
+σ² .
+São estimativas não viesadas para µ e σ² , respectivamente,
+
+- **A)** 3 e 0.
+- **B)** 3 e 4/3. ✅
+- **C)** 3 e 1.
+- **D)** 4 e 1.
+- **E)** 4 e 4/3.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA B.
+> A estimativa não viesada (ou não tendenciosa) para a média populacional é a média amostral:
+> E a estimativa não viesada para a variância populacional é a variância amostral:
+> ​
+> n
+> ​ X
+> ​ −
+> ∑i=1
+> n
+> (
+> i
+> X)
+> 2
+> n
+> ​
+> n −1
+> ​ X
+> ​ −
+> ∑i=1
+> n
+> (
+> i
+> X)
+> 2
+> n −1
+> =
+> X
+> ​ =
+> n
+> ​X
+> ​
+> ∑
+> i
+> ​ =
+> 4
+> 2 + 2 + 4 + 4
+> ​ =
+> 4
+> 12
+> 3
+> s =
+> 2
+> ​
+> n −1
+> ​ X
+> ​ −
+> ∑(
+> i
+> X)
+> 2
+> s =
+> 2
+> ​ =
+> 4 −1
+> (2 −3) + (2 −3) + (4 −3) + (4 −3)
+> 2
+> 2
+> 2
+> 2
+> ​ =
+> 3
+> (−1) + (−1) + (1) + (1)
+> 2
+> 2
+> 2
+> 2
+> ​3
+> 4
+
+### Q32 · #4001243874 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
+
+*Tribunal Regional do Trabalho do Maranhão (16ª Região)* · p. 123
+
+Atenção: tabelas das distribuições Normal-padrão e t-Student encontram-se abaixo. Use-as, se precisar.
+Distribuição t de Student
+Suponha uma amostra aleatória simples X₁, X₂, X₃, X₄ de uma variável populacional com média μ. Assinale a opção que
+apresenta um estimador não tendencioso de μ.
+
+- **A)** X₁ + X₂
+- **B)** X₁,- X₂  -X₃ - X₄
+- **C)** (2X₃ + 3X₄) / 5 ✅
+- **D)** (2X₁ + 3X₂ + 2X₃ + 3X₄)/5
+- **E)** 5X₄
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> Para um estimador não tendencioso, a sua esperança deve ser igual ao parâmetro sendo estimado:
+> A esperança do estimador da alternativa A é:
+> Considerando que os elementos da amostra seguem a mesma distribuição da população, temos
+> :
+> Assim, a esperança do estimador é o dobro do parâmetro (e não igual ao parâmetro). Logo, o estimador definido na
+> alternativa A é tendencioso.
+> A esperança do estimador da alternativa B é:
+> Sabendo que
+> , então:
+> Assim, a esperança do estimador é nula (e não igual ao parâmetro). Logo, o estimador definido na alternativa B é
+> tendencioso.
+> A esperança do estimador da alternativa C é:
+> Sendo
+> , então:
+> Assim, a esperança do estimador é igual ao parâmetro
+> . Logo, o estimador definido na alternativa C é não
+> tendencioso.
+> A esperança do estimador da alternativa D é:
+> E(θ) = μ
+> E θ
+> ​ =
+> ( A)
+> E X
+> ​ + X
+> ​ =
+> (
+> 1
+> 2)
+> E X
+> ​ +
+> (
+> 1)
+> E(X
+> ​)
+> 2
+> E X
+> ​ =
+> (
+> 1)
+> E X
+> ​ =
+> (
+> 2)
+> μ
+> E θ
+> ​ =
+> ( A)
+> μ + μ = 2.μ
+> E θ
+> ​ =
+> ( B)
+> E X
+> ​ −X
+> ​ + X
+> ​ −X
+> ​ =
+> (
+> 1
+> 2
+> 3
+> 4)
+> E X
+> ​ −
+> (
+> 1)
+> E X
+> ​ +
+> (
+> 2)
+> E X
+> ​ −
+> (
+> 3)
+> E(X
+> ​)
+> 4
+> E X
+> ​ =
+> (
+> 1)
+> E X
+> =
+> (
+> 2)
+> E X
+> ​ =
+> (
+> 3)
+> E(X
+> ​) =
+> 4
+> μ
+> E θ
+> ​ =
+> ( B)
+> μ −μ + μ −μ = 0
+> E θ
+> ​ =
+> ( C)
+> E
+> ​
+> =
+> (
+> 5
+> 2.X
+> ​ + 3.X
+> ​
+> 3
+> 4 )
+> ​
+> 5
+> 2.E X
+> ​ + 3.E(X
+> ​)
+> (
+> 3)
+> 4
+> E X
+> ​ =
+> (
+> 3)
+> E(X
+> ​) =
+> 4
+> μ
+> E θ
+> ​ =
+> ( C)
+> ​ =
+> 5
+> 2.μ + 3.μ
+> ​ =
+> 5
+> 5.μ
+> μ
+> μ
+>
+> Sendo
+> , então:
+> Assim, a esperança do estimador é o dobro do parâmetro (e não igual ao parâmetro). Logo, o estimador definido na
+> alternativa D é tendencioso.
+> Por fim, a esperança do estimador da alternativa E é:
+> Portanto, a esperança do estimador é 5 vezes o parâmetro (e não igual ao parâmetro). Logo, o estimador definido na
+> alternativa E é tendencioso.
+
+### Q36 · #4001080573 · FGV Analista de Dados e Pesquisas (MP SC) 2022 · sem resposta
+
+*Ministério Público do Estado de Santa Catarina* · p. 144
+
+O tempo, em horas diárias, que homens com idades entre os 40 e 50 anos acessam redes sociais segue uma distribuição
+Normal com média 2,5 e desvio padrão 1,5. Para o mesmo grupo etário de mulheres, esse tempo segue também uma
+distribuição Normal com média 3 e desvio padrão 1. Serão retiradas duas amostras casuais e independentes, uma de homens e
+outra de mulheres.
+O tamanho mínimo da amostra da população das mulheres que se pretende com probabilidade pelo menos 0,95 e cuja
+diferença em valor absoluto entre a média amostral e a média populacional não exceda 0,1 é, aproximadamente:
+
+- **A)** 20
+- **B)** 100
+- **C)** 250
+- **D)** 385 ✅
+- **E)** 500
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Essa questão também trabalha com o tamanho amostral, para um intervalo de confiança para a média, com variância
+> conhecida:
+> Em que  é o valor da tabela normal padrão associado ao nível de confiança desejado;
+>  é a margem de erro e
+>  é o
+> desvio padrão.
+> A questão pede o tamanho mínimo para o tempo das mulheres, em que o desvio padrão é
+> .
+> O enunciado informa, ainda, que a probabilidade do intervalo (nível de confiança) é de 95%, logo, z = 1,96.
+> Ademais, a questão informa que a diferença máxima entre a média amostral e a média populacional, que corresponde
+> à margem de erro, é E = 0,1. Substituindo esses dados na fórmula, temos:
+> Logo, o menor tamanho amostral, isto é, o menor número inteiro maior que o valor calculado, é 385.
+> n =
+> z.
+> ​
+> (
+> E
+> σ )
+> 2
+> n =
+> 1,96.
+> ​
+> =
+> (
+> 0,49
+> 6 )
+> 2
+> (24) =
+> 2
+> 576
+> n =
+> ​.σ
+> (E
+> z
+> )
+> 2
+> z
+> E
+> σ
+> σ = 1
+> n =
+> ​.1
+> =
+> ( 0,1
+> 1,96
+> )
+> 2
+> (19,6) =
+> 2
+> 384,16
+
+### Q39 · #4001080618 · FGV Analista de Dados e Pesquisas (MP SC) 2022 · sem resposta
+
+*Ministério Público do Estado de Santa Catarina* · p. 161
+
+Uma empresa recebeu um lote muito grande, milhões de peças de refugo, e deseja saber quantas peças deverá examinar para
+estimar a proporção de itens defeituosos, de modo que o erro de estimação seja no máximo 2%. Será empregada uma seleção
+aleatória de itens onde cada um será classificado como defeituoso ou não defeituoso. Deseja-se extrair uma amostra aleatória
+de tamanho 𝑛.
+Tendo como padrão um grau de confiança de 95%, o tamanho da amostra necessário para garantir o processo é:
+
+- **A)** 189
+- **B)** 384
+- **C)** 600
+- **D)** 1681
+- **E)** 2401 ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> Essa questão também trabalha com o tamanho amostral, para a estimação de proporções:
+> Em que  é o valor da tabela normal padrão associado ao nível de confiança desejado;
+>  é a margem de erro (ou erro
+> máximo de estimação);  é a estimativa para a proporção de sucesso e  é a estimativa para a proporção de fracasso,
+> n =
+> ​
+> ​.
+> ​
+> (E
+> z )
+> 2
+> p q
+> z = 1,96
+> E = 0,03
+> ​p
+> ​ =
+> p
+> 0,3
+> ​ =
+> q
+> 1 −
+> ​ =
+> p
+> 0,7
+> n =
+> ​
+> ×
+> (0,03
+> 1,96)
+> 2
+> 0,3 × 0,7 ≅897
+> n =
+> ​
+> .
+> ​.
+> ​
+> (E
+> z )
+> 2
+> p q
+> z
+> E
+> ​p
+> ​q
+>
+> sendo
+> .
+> O enunciado informa que o erro máximo é
+> ; e que o grau de confiança é de 95%, logo, z=1,96.
+> A questão não informa a estimativa para a proporção de sucesso, logo, devemos considerar aquela que maximiza o
+> tamanho da amostra, qual seja
+> . Substituindo esses dados na fórmula, temos:
+> O estimador da variância
+>  (variância amostral), multiplicado pelo fator
+> , segue
+> uma distribuição qui-quadrado com
+>  graus de liberdade:
+> Como essa distribuição é assimétrica, utilizaremos a tabela da distribuição qui-quadrado para
+> encontrar tanto o limite superior
+>  quanto o limite inferior
+>  do intervalo de confiança:
+> Isolando
+>  nessa expressão, temos:
+> Ou seja, para calcular o limite inferior, dividimos pelo valor crítico superior da tabela
+> , e
+> para calcular o limite superior dividimos pelo valor crítico inferior da tabela
+> .
+> Isso porque
+>  é maior que
+> . Assim, quando dividimos por
+> , obtemos um valor
+> menor (limite inferior) do que quando dividimos por
+>  (limite superior).
+> Assim, o intervalo de confiança para a variância é da forma:
+> Os valores
+>  e
+>  são obtidos a partir da tabela da distribuição qui-quadrado,
+> dependendo do nível de confiança
+>  desejado:
+> ​ =
+> q
+> 1 −
+> ​p
+> E = 2% = 0,02
+> ​ =
+> p
+> ​ =
+> q
+> 0,5
+> n =
+> ​
+> ×
+> (0,02
+> 1,96)
+> 2
+> 0,5 × 0,5 = (98) ×
+> 2
+> 0,25 = 2401
+> Intervalo de Confiança para a Variância
+> s2
+> ​
+> ( σ2
+> n −1)
+> n −1
+> X
+> ​ =
+> n−1
+> 2
+> ​
+> s
+> ( σ2
+> n −1)
+> 2
+> X
+> ​
+> SUP
+> 2
+> X
+> ​
+> INF
+> 2
+> X
+> ​ <
+> INF
+> 2
+> ​
+> s <
+> ( σ2
+> n −1)
+> 2
+> X
+> ​
+> SUP
+> 2
+> σ2
+> ​ <
+> X
+> ​
+> SUP
+> 2
+> (n −1).s2
+> σ <
+> 2
+> ​
+> X
+> ​
+> INF
+> 2
+> (n −1).s2
+> X
+> ​
+> SUP
+> 2
+> X
+> ​
+> INF
+> 2
+> X
+> ​
+> SUP
+> 2
+> X
+> ​
+> INF
+> 2
+> X
+> ​
+> SUP
+> 2
+> X
+> ​
+> INF
+> 2
+> ​
+> ​
+> ​;
+> ​
+> (
+> X
+> ​
+> SUP
+> 2
+> (n −1).s2
+> X
+> ​
+> INF
+> 2
+> (n −1).s2
+> )
+> ​
+> X
+> ​
+> SUP
+> 2
+> X
+> ​
+> INF
+> 2
+> 1 −α
+>
+> Observamos que o valor
+>  deixa
+>  da distribuição abaixo e o valor
+>  deixa
+>  da
+> distribuição acima, assim como vimos para os outros intervalos de confiança. A diferença é que
+> agora não estamos mais lidando com uma distribuição simétrica:
+> Os valores da tabela da distribuição qui-quadrado também dependem do número de graus de
+> liberdade, igual ao tamanho da amostra menos 1.
+> […]
+
+### Q41 · #4001928518 · FGV Auditor de Controle Externo - Área Comum (TCE PI) 2025 · sem resposta
+
+*Tribunal de Contas do Estado do Piauí* · p. 171
+
+Suponha que uma amostra aleatória simples de tamanho n de uma distribuição normal com média μ e variância σ² será
+obtida.
+
+Sejam 𝑥̅ 𝑒 𝑠 a média amostral e o desvio padrão amostral usuais. Se z denota o 97,5% percentil da distribuição normal
+padrão, então o intervalo de 95% de confiança usual para μ será dado por
+
+- **A)** (𝑥̅ – √𝑛 zs/2; 𝑥̅ + √𝑛 zs/2).
+- **B)** (𝑥̅ – 2zs/√𝑛; 𝑥̅ + 2zs/√𝑛).
+- **C)** (𝑥̅ – z/𝑠√𝑛; 𝑥̅ + z/𝑠√𝑛).
+- **D)** (𝑥̅ – zs/√𝑛; 𝑥̅ + zs/√𝑛). ✅
+- **E)** (𝑥̅ – zs; 𝑥̅ + zs).
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> O intervalo de confiança para a média, quando a variância é estimada a partir da amostra, é:
+> Essa questão utilizou a distribuição normal, em vez da t-Student, o que pode ser feito para amostras suficientemente
+> grandes:
+> Questões Comentadas - FGV
+> Estimação Intervalar
+> IC =
+> ±
+> x
+> E =
+> ±
+> x
+> t.
+> ​
+> ​n
+> s
+> IC =
+> ±
+> x
+> z.
+> ​
+> ​n
+> s
+>
+> O enunciado informa que
+>  denota o 97,5% percentil da distribuição normal padrão, ou seja,
+> .
+> Portanto, ao utilizarmos  como valor crítico, construímos um intervalo de 95% de confiança (que é justamente o que
+> a questão pede), pois temos 2,5% acima de  e 2,5% abaixo de
+> , conforme ilustrado a seguir:
+> Assim, o intervalo de confiança é realmente
+> .
+
+### Q42 · #4001635535 · FGV Estatístico (SES-MT) 2024 · sem resposta
+
+*Secretaria de Estado de Saúde de Mato Grosso* · p. 172
+
+Uma amostra aleatória simples de tamanho 25 de uma variável aleatória populacional suposta normalmente distribuída
+com média
+ desconhecida e variância suposta igual a 100 revelou uma média amostral igual a 20,8.
+Lembre-se que se Z tem distribuição normal padrão, então
+P[ - 1,96 < Z < 1,96 ] = 0,95.
+Assim, um intervalo de 95% de confiança para
+ será dado, aproximadamente, por
+
+- **A)** (16,9; 24,7) ✅
+- **B)** (16,4; 25,2)
+- **C)** (15,9; 25,7)
+- **D)** (15,4; 26,2)
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> Precisamos construir um intervalo de confiança para a média de uma população normal com variância conhecida,
+> dado por:
+> O enunciado informa que:
+> z
+> P(Z < z) = 97,5%
+> z
+> z
+> −z
+> IC =
+> ±
+> x
+> z.
+> ​ =
+> ​n
+> s
+> ( −
+> x
+> z.s/
+> ​ ;
+> +
+> n
+> x
+> z.s/
+> ​)
+> n
+> IC =
+> ±
+> X
+> z.
+> ​
+> ​n
+> σ
+>
+> A média amostral observada é
+> ;
+> O tamanho da amostra é
+> ;
+> A variância da população é
+> , logo o desvio padrão é
+> ;
+> Para 95% de confiança, o escore da normal padrão é
+> .
+> Substituindo esses dados na fórmula, temos:
+
+### Q43 · #4001808637 · FGV Analista em Gestão Pública - Administrador (Pref Vitória/ES) 2024 · sem resposta
+
+*Prefeitura de Vitória (ES)* · p. 173
+
+Uma amostra aleatória simples de tamanho 25 de uma variável populacional com média desconhecida  μ e variância suposta
+igual a 4 foi obtida e resultou numa média amostral igual a 5,48.
+Lembre-se de que, se Z tem distribuição normal padrão, então P[ -1,96 < Z < 1,96] = 0,95.
+Um intervalo de 95% de confiança para  μ será então dado aproximadamente por
+
+- **A)** (4,70; 6,26) ✅
+- **B)** (4,50; 6,46)
+- **C)** (4,30; 6,66)
+- **D)** (4,10; 6,86)
+- **E)** (3,90; 7,06)
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> Precisamos construir um intervalo de confiança para a média de uma população normal com variância conhecida,
+> dado por:
+> =
+> X
+> 20,8
+> n = 25
+> σ =
+> 2
+> 100
+> σ =
+> ​ =
+> 100
+> 10
+> z = 1,96
+> IC = 20,8 ± 1,96.
+> ​ =
+> ​
+> 25
+> 10
+> 20,8 ± 1,96.
+> ​ =
+> 5
+> 10
+> 20,8 ± 1,96 × 2 = 20,8 ± 3,92
+> IC ≅(16,9; 24,7)
+> IC =
+> ±
+> X
+> z.
+> ​
+> ​n
+> σ
+>
+> O enunciado informa que:
+> A média amostral observada é
+> ;
+> O tamanho da amostra é
+> ;
+> A variância da população é
+> , logo o desvio padrão é
+> ;
+> Para 95% de confiança, o escore da normal padrão é
+> .
+> Substituindo esses dados na fórmula, temos:
+
+### Q44 · #4001809914 · FGV Analista em Gestão Pública - Estatístico (Pref Vitória/ES) 2024 · sem resposta
+
+*Prefeitura de Vitória (ES)* · p. 174
+
+Uma amostra aleatória simples x₁, x₂,..., x₂₅, de tamanho 25 foi obtida de uma variável populacional normalmente distribuída
+com média μ desconhecida e variância σ² = 100. A média amostral obtida foi x̅ = 60.
+Lembre-se de que, se Z tem distribuição normal padrão, então P [ Z < 1.96 ] = 0,975.
+Um intervalo de 95% de confiança para  μ será então dado por
+
+- **A)** (50,16; 69,84)
+- **B)** (53,88; 66,12)
+- **C)** (56,08; 63,92) ✅
+- **D)** (57,25; 62,75)
+- **E)** (57,99; 62,01)
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> Precisamos construir novamente um intervalo de confiança para a média de uma população normal com variância
+> conhecida, dado por:
+> =
+> X
+> 5,48
+> n = 25
+> σ =
+> 2
+> 4
+> σ =
+> ​ =
+> 4
+> 2
+> z = 1,96
+> IC = 5,48 ± 1,96.
+> ​ =
+> ​
+> 25
+> 2
+> 5,48 ± 1,96.
+> ​ =
+> 5
+> 2
+> 5,48 ± 0,784
+> IC ≅(4,70; 6,26)
+>
+> O enunciado informa que:
+> A média amostral observada é
+> ;
+> O tamanho da amostra é
+> ;
+> A variância da população é
+> , logo o desvio padrão é
+> ;
+> Para 95% de confiança, o escore da normal padrão é
+> .
+> Substituindo esses dados na fórmula, temos:
+
+### Q45 · #4001864593 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado de Roraima* · p. 175
+
+Uma amostra aleatória simples X₁, X₂,..., X₄₀₀, de tamanho 400, foi obtida de uma distribuição normal com média
+desconhecida μ.
+Os seguintes dados foram observados:
+𝑥 = 6 e
+= 17.991
+Um intervalo aproximado de 95% de confiança para μ será então dado por
+
+- **A)** (5,9; 6,1).
+- **B)** (5,8; 6,2).
+- **C)** (5,7; 6,3). ✅
+- **D)** (5,6; 6,4).
+- **E)** (5,5; 6,5).
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> Precisamos construir um intervalo de confiança para a média de uma população normal. O enunciado fornece dados
+> que nos permitem calcular a variância amostral, pela fórmula:
+> IC =
+> ±
+> X
+> z.
+> ​
+> ​n
+> σ
+> =
+> X
+> 60
+> n = 25
+> σ =
+> 2
+> 100
+> σ =
+> ​ =
+> 100
+> 10
+> z = 1,96
+> IC = 60 ± 1,96.
+> ​ =
+> ​
+> 25
+> 10
+> 60 ± 1,96.
+> ​ =
+> 5
+> 10
+> 60 ± 3,92
+> IC = (56,08; 63,92)
+> s =
+> 2
+> ​ −
+> ×
+> (
+> n
+> ​x
+> ​
+> ∑
+> i
+> 2
+> x2)
+> ​
+> n −1
+> n
+>
+> Entre parêntesis, temos a fórmula alternativa para o cálculo da variância populacional. Em seguida, precisamos
+> multiplicá-la por
+>  e dividi-la por
+> , para obter a variância amostral. Essa expressão pode ser indicada como:
+> O enunciado informa que
+> ,
+>  e
+> , logo a variância amostral é:
+> Logo, o desvio padrão amostral é
+> .
+> Agora, podemos obter o intervalo de confiança. Considerando que a amostra é suficientemente grande, podemos
+> utilizar a aproximação para a distribuição normal padrão, em que o nível de confiança de 95% está associado ao
+> escore
+> :
+
+### Q46 · #4001622763 · FGV Técnico de Nível Superior - Estatístico - Estatística (TJ MS) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado de Mato Grosso do Sul* · p. 176
+
+Um estatístico precisa estimar a quantidade média de processos administrativos com 99% de confiança. Assuma que o
+desvio padrão é conhecido e igual a 10 processos, e que a margem de erro aceita é de 1 processo. O menor tamanho amostral
+que ele deve usar é de, aproximadamente:
+Observação: Considere a estatística teste utilizada como sendo exatamente igual a 2,58 para o grau de confiança desejado.
+
+- **A)** 15;
+- **B)** 26;
+- **C)** 100;
+- **D)** 258;
+- **E)** 666. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> n
+> n −1
+> s =
+> 2
+> ​ −
+> ×
+> (
+> n
+> ​x
+> ​
+> ∑
+> i
+> 2
+> x2)
+> ​ =
+> n −1
+> n
+> ​
+> n −1
+> ​x
+> ​ −n.
+> ∑
+> i
+> 2
+> x2
+> =
+> x
+> 6
+> ​x
+> ​ =
+> ∑
+> i
+> 2
+> 17.991
+> n = 400
+> s =
+> 2
+> ​ =
+> 400 −1
+> 17.991 −400 × 62
+> ​ =
+> 399
+> 17.991 −14.400
+> ​ =
+> 399
+> 17.991 −14.400
+> ​ =
+> 399
+> 3591
+> 9
+> s =
+> ​ =
+> s2
+> ​ =
+> 9
+> 3
+> z = 1,96
+> IC =
+> ±
+> x
+> z.
+> ​ =
+> ​n
+> s
+> 6 ± 1,96 ×
+> ​ =
+> ​
+> 400
+> 3
+> 6 ± 1,96 ×
+> =
+> 20
+> 3
+> 6 ± 0,294 ≅(5,7; 6,3)
+>
+> Precisamos calcular o tamanho da amostra necessária, para estimar a média de uma população, com variância
+> conhecida, dado por:
+> O enunciado informa que:
+> O desvio padrão da população é
+> ;
+> A margem de erro é
+> ;
+> O escore da normal padrão associado ao nível de confiança desejado é
+> .
+> Substituindo esses dados na fórmula, temos:
+
+### Q47 · #4001635707 · FGV Estatístico (SES-MT) 2024 · sem resposta
+
+*Secretaria de Estado de Saúde de Mato Grosso* · p. 177
+
+Para estimar um parâmetro p (uma proporção de “sucessos”) de uma distribuição Bernoulli, uma amostra aleatória simples
+de tamanho 625 foi obtida e mostrou um número de “sucessos” igual a 344.
+Lembre que se Z ~N (0, 1), então P[ - 1,96 < Z < 1,96 ] = 0,95; assim, um intervalo de 95% de confiança estimado para p, no
+pior caso, será dado aproximadamente por
+
+- **A)** (0,53; 0,57).
+- **B)** (0,51; 0,59). ✅
+- **C)** (0,48; 0,62).
+- **D)** (0,45; 0,65).
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA B.
+> Precisamos construir um intervalo de confiança para a proporção, dado por:
+> O enunciado informa que o tamanho da amostra é
+> , dos quais 344 correspondem ao sucesso. Assim, a
+> proporção amostral é:
+> Considerando que o escore da normal padrão associado ao nível de confiança desejado é
+> , temos:
+> n =
+> ​.σ
+> (E
+> z
+> )
+> 2
+> σ = 10
+> E = 1
+> z = 2,58
+> n =
+> ​ × 10
+> =
+> ( 1
+> 2,58
+> )
+> 2
+> 25,8 ≅
+> 2
+> 665,6
+> IC =
+> ​±
+> p
+> z.
+> ​
+> ​
+> n
+> ​× (1 −
+> ​)
+> p
+> p
+> n = 625
+> ​ =
+> p
+> ​ ≅
+> 625
+> 344
+> 0,55
+> z = 1,96
+
+### Q48 · #4001809915 · FGV Analista em Gestão Pública - Estatístico (Pref Vitória/ES) 2024 · sem resposta
+
+*Prefeitura de Vitória (ES)* · p. 178
+
+Uma amostra aleatória simples de tamanho 100 foi obtida para estimar uma proporção p populacional de indivíduos
+que apresentam uma característica A. Como resultado, 36 indivíduos amostrais apresentaram a característica A.
+Lembre-se que de, se Z tem distribuição normal padrão, então P [ Z < 1.96 ] = 0,975. Usando a estimativa de p no lugar do
+valor desconhecido, um intervalo de 95% de confiança para p será dado aproximadamente por
+
+- **A)** (0,304; 0,416)
+- **B)** (0,266; 0,454) ✅
+- **C)** (0,210; 0,510)
+- **D)** (0,202; 0,518)
+- **E)** (0,199; 0,601)
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA B.
+> Precisamos construir um intervalo de confiança para a proporção, dado por:
+> O enunciado informa que o tamanho da amostra é
+> , dos quais 36 correspondem ao sucesso. Assim, a
+> proporção amostral é:
+> Considerando que o escore da normal padrão associado ao nível de confiança desejado é
+> , temos:
+> IC = 0,55 ± 1,96.
+> ​ =
+> ​
+> 625
+> 0,55 × (1 −0,55)
+> 0,55 ± 1,96.
+> ​
+> ​
+> 625
+> 0,55 × 0,45
+> IC ≅0,55 ± 1,96.
+> ​ =
+> ​
+> 625
+> 0,25
+> 0,55 ± 1,96.
+> ​ ≅
+> 25
+> 0,5
+> 0,55 ± 0,04 = (0,51; 0,59)
+> IC =
+> ​±
+> p
+> z.
+> ​
+> ​
+> n
+> ​× (1 −
+> ​)
+> p
+> p
+> n = 100
+> ​ =
+> p
+> ​ =
+> 100
+> 36
+> 0,36
+> z = 1,96
+
+### Q49 · #4001666468 · FGV Tecnologista Júnior I - Metrologia Mecânica e Metrologia Física (INPE) 2024 · sem resposta
+
+*Instituto Nacional de Pesquisas Espaciais* · p. 179
+
+Uma empresa do ramo de turismo procurou um analista de mercado para realizar uma pesquisa de satisfação do seu serviço.
+Supondo que o nível de significância adotado pelo analista foi de 5% e que o tamanho da amostra foi de 2401 indivíduos,
+assinale a opção que indica o erro amostral utilizado na pesquisa.
+Dado:
+.
+
+- **A)** 1%
+- **B)** 2% ✅
+- **C)** 3%
+- **D)** 4%
+- **E)** 5%
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA B.
+> Precisamos calcular a margem de erro, na pesquisa de satisfação realizada. Considerando que o objetivo é estimar a
+> proporção de clientes satisfeitos, a margem de erro é dada por:
+> O enunciado informa que o tamanho da amostra é
+>  indivíduos e que o escore da normal padrão associado
+> ao nível de confiança desejado é
+> .
+> Como não há qualquer informação sobre a proporção, utilizamos aquela que maximiza o erro, quais sejam,
+> .
+> Assim, temos:
+> IC = 0,36 ± 1,96.
+> ​ =
+> ​
+> 100
+> 0,36 × (1 −0,36)
+> 0,36 ± 1,96.
+> ​
+> ​
+> 100
+> 0,36 × 0,64
+> IC = 0,36 ± 1,96.
+> ​ =
+> 10
+> 0,6 × 0,8
+> 0,36 ± 0,196 × 0,48 ≅0,36 ± 0,094 = (0,266; 0,454)
+> E = z.
+> ​
+> ​
+> n
+> p × (1 −p)
+> n = 2401
+> z = 1,96
+> p = 0,5
+> E = 1,96.
+> ​ =
+> ​
+> 2401
+> 0,5 × 0,5
+> 1,96.
+> ​ =
+> 49
+> 0,5
+> ​ =
+> 49
+> 0,98
+> 0,02 = 2%
+
+### Q50 · #4001635764 · FGV Estatístico (SES-MT) 2024 · sem resposta
+
+*Secretaria de Estado de Saúde de Mato Grosso* · p. 180
+
+Pretende-se estimar a proporção populacional de pessoas p que têm um certo atributo. Planeja-se obter uma amostra
+aleatória simples que assegure que a probabilidade de a proporção amostral de pessoas com o tal atributo na amostra não
+difira do valor de p por mais de 3% com 95% de confiança.
+Lembrando que o valor de percentil 97,5% da distribuição normal padrão é 1,96, o tamanho da amostra deve ser, no
+mínimo, aproximadamente igual a
+
+- **A)** 987.
+- **B)** 1026.
+- **C)** 1067. ✅
+- **D)** 1234.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> Precisamos calcular o tamanho da amostra necessária, para estimar a proporção de uma população:
+> O enunciado informa que:
+> A margem de erro é
+> ;
+> O escore da normal padrão associado ao nível de confiança desejado é
+> .
+> Considerando que a proporção não é fornecida, devemos utilizar aquela que maximiza o tamanho amostral, qual seja,
+> . Substituindo esses dados na fórmula, temos:
+
+### Q54 · #4001425849 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJ SE) 2023 · sem resposta
+
+*Tribunal de Justiça do Estado de Sergipe* · p. 185
+
+Numa tentativa de melhorar o esquema de atendimento, um médico procurou estimar o tempo médio que gasta com cada
+paciente. Uma amostra de 30 pacientes acusou uma média de 40 minutos, com desvio padrão de 4 minutos.
+Se, em vez da amostra de 30 pacientes, tivesse sido adotada uma amostra de 60 pacientes:
+
+- **A)** a estimativa do tempo médio de atendimento seria menor;
+- **B)** a estimativa do tempo médio de atendimento seria maior;
+- **C)** o erro da estimativa do tempo médio de atendimento dos pacientes seria maior;
+- **D)** o erro da estimativa do tempo médio de atendimento dos pacientes seria menor; ✅
+- **E)** nada poderia ser afirmado sobre o erro da estimativa do tempo médio de atendimento.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Essa questão trabalha com um intervalo para a média. O erro da estimativa corresponde ao produto do valor de z
+> associado ao nível de confiança pelo erro padrão do estimador, que, por sua vez, é a razão entre o desvio padrão da
+> população e a raiz quadrada do tamanho amostral:
+> Assim, quando aumentamos o tamanho da amostra, diminuímos o erro. Portanto, a alternativa D está certa e as
+> alternativas C e E estão erradas. Em relação às alternativas A e B, não temos como saber qual seria a média da nova
+> amostra, que pode aumentar ou diminuir.
+
+### Q55 · #4001301517 · FGV Auditor Fiscal da Receita Estadual - Auditoria e Fiscalização (SEFAZ MG) 2023 · sem resposta
+
+*Secretaria de Estado da Fazenda de Minas Gerais* · p. 186
+
+O menor tamanho da amostra aleatória simples para que possamos garantir, com 99% de confiança, que a proporção de
+sucessos amostral não diferirá da proporção de sucessos populacional por mais de 1% deve ser aproximadamente igual
+a [dado: se Z
+N(0, 1), P[ Z < 2,58] = 0,995]
+
+- **A)** 1.032.
+- **B)** 4.236.
+- **C)** 6.488.
+- **D)** 16.642. ✅
+- **E)** 18.544
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> O enunciado pede o tamanho da amostra necessário, na construção de um intervalo de confiança para a proporção:
+> O enunciado informa que a proporção amostral não deve se afastar da proporção populacional por mais de 1%, o
+> que corresponde ao erro amostral: E = 0,01.
+> Para um nível de 99% de confiança, temos 0,5% abaixo do limite inferior e 0,5% acima do limite superior. Assim,
+> precisamos do valor de z que delimita uma probabilidade P(Z < z) = 0,5% + 99% = 99,5% = 0,995.
+> Pelos dados fornecidos, observamos que z = 2,58, pois P(Z < 2,58) = 0,995.
+> E = z.σ
+> ​ =
+> x
+> z.
+> ​
+> ​n
+> σ
+> n =
+> ​
+> ​.
+> ​
+> (E
+> z )
+> 2
+> p q
+>
+> Como o enunciado não forneceu uma estimativa para a proporção, devemos utilizar a proporção que maximiza o
+> tamanho amostral, para que possamos garantir que ele estará adequado.
+> Essa proporção é
+> , logo:
+
+### Q56 · #4001269964 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
+
+*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 187
+
+Supondo amostra aleatória simples, usando o teorema central do limite e considerando, ainda, o pior caso, o tamanho da
+amostra para que possamos garantir, com 99% de confiança, que o valor de uma proporção amostral não diferirá do valor da
+proporção populacional por mais de 2% é, no mínimo, aproximadamente igual a
+
+- **A)** 1.640.
+- **B)** 2.720.
+- **C)** 3.105.
+- **D)** 3.458.
+- **E)** 4.160. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> Essa questão trabalha com o tamanho da amostra necessário, na construção de um intervalo de confiança para a
+> proporção:
+> O enunciado informa que a proporção amostral não deve se afastar da proporção população por mais de 2%, o que
+> corresponde ao erro amostral: E = 0,02.
+> Para um nível de 99% de confiança, temos 0,5% abaixo do limite inferior e 0,5% acima do limite superior. Assim,
+> precisamos do valor de z que delimita uma probabilidade P(Z < z) = 0,5% + 99% = 99,5%.
+> Pela tabela fornecida na prova, observamos que z = 2,58, pois P(Z < 2,58) = 0,9951
+>  0,995.
+> O enunciado considera o pior caso, para que possamos garantir o intervalo de confiança. Em outras palavras,
+> devemos utilizar a proporção que maximiza o tamanho amostral, qual seja
+> , logo:
+> ​ =
+> p
+> ​ =
+> q
+> 0,5
+> n =
+> ​
+> ×
+> (0,01
+> 2,58)
+> 2
+> 0,5 × 0,5 = (258) ×
+> 2
+> 0,25 = 16.641
+> n =
+> ​
+> ​.
+> ​
+> (E
+> z )
+> 2
+> p q
+> ≅
+> ​ =
+> p
+> ​ =
+> q
+> 0,5
+> n =
+> ​
+> ×
+> (0,02
+> 2,58)
+> 2
+> 0,5 × 0,5 = (129) ×
+> 2
+> 0,25 ≅4160
+
+### Q57 · #4000999659 · FGV Auditor Federal de Finanças e Controle - Contabilidade Pública e Finanças (CGU) 2021 · sem resposta
+
+*Controladoria-Geral da União* · p. 188
+
+Um analista da CGU gostaria de estimar a quantidade média de processos administrativos contra um certo ente federativo
+com 95% de confiança. Assuma que o desvio padrão é conhecido e é igual a cinco processos. A margem de erro aceita é
+0,25.
+O menor tamanho amostral que o analista deve usar é:
+
+- **A)** 30;
+- **B)** 1.500;
+- **C)** 1.535;
+- **D)** 1.536;
+- **E)** 1.537. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> Essa questão trabalha com o tamanho amostral para construir um intervalo de confiança para a média, com variância
+> conhecida, cuja fórmula é:
+> Em que  é o valor da tabela normal padrão associado ao nível de confiança desejado;
+>  é a margem de erro e
+>  é o
+> desvio padrão.
+> O enunciado informa que o nível de confiança é de 95% (logo, z = 1,96); margem de erro E = 0,25 e desvio padrão
+> = 5:
+> Logo, o menor tamanho amostral, que corresponde ao menor número inteiro maior que o valor calculado, é 1537.
+
+### Q59 · #4001270128 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
+
+*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 190
+
+Uma amostra aleatória simples de tamanho 16 de uma densidade normal com média   e variância 2 apresentou os
+seguintes resultados:
+x̅ = 20,5 e ∑ (Xᵢ - x̅)² = 60
+Um intervalo de 95% de confiança para   será dado aproximadamente por
+
+- **A)** (19,43; 21,57) ✅
+- **B)** (19,14; 21,86)
+- **C)** (18,62; 22,38)
+- **D)** (18,32; 22,68)
+- **E)** (18,00; 23,00)
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> Essa questão pede o intervalo de confiança para a média, com variância populacional desconhecida (estimada a partir
+> da amostra), dado por:
+> Em que o erro é calculado como:
+> E a estimativa para o desvio padrão (amostral) é:
+> Sabendo que
+>  e que o tamanho da amostra é
+> , a estimativa para o desvio padrão
+> (amostral) é:
+> Para um nível de confiança de 95%, temos 2,5% abaixo do limite inferior (e 2,5% acima do limite superior).
+> Considerando que é fornecida a tabela da distribuição acumulada de t-Student
+> , precisamos do valor de
+> que delimita uma probabilidade
+>  para
+>  graus de liberdade. Observamos que
+> . Assim, o erro é dado por:
+> (28,2 −0,26; 28,2 + 0,26) = (27,94; 28,46)
+> ±
+> X
+> E
+> E = t.
+> ​
+> ​n
+> s
+> s =
+> ​ =
+> s2
+> ​
+> ​
+> n −1
+> ​ X
+> ​ −
+> ∑(
+> i
+> X)
+> 2
+> ​ X
+> ​ −
+> =
+> ∑(
+> i
+> X)
+> 2
+> 60
+> n = 16
+> s =
+> ​ =
+> ​
+> 16 −1
+> 60
+> ​ =
+> ​
+> 15
+> 60
+> ​ =
+> 4
+> 2
+> P(T ≤t)
+> t
+> P(T ≤t) = 97,5%
+> n −1 = 15
+> t =
+> 2,131
+>
+> Sabendo que a média amostral é
+> , o intervalo de confiança é:
+
+### Q60 · #4001041608 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
+
+*Secretaria de Estado da Fazenda do Amazonas* · p. 191
+
+Uma mostra aleatória simples de 1.600 eleitores mostrou que 800 disseram que, se a eleição fosse naquele momento, votariam
+no candidato X.
+Um intervalo de 95% de confiança para p, a verdadeira proporção de leitores que pretendiam, naquele momento, votar em X,
+é aproximadamente dado por
+[use P[Z < 1,96] = 0,975]
+
+- **A)** (0,45; 0,55).
+- **B)** (0,465; 0,535).
+- **C)** (0,468; 0,532).
+- **D)** (0,471; 0,529).
+- **E)** (0,475; 0,525). ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> Essa questão trabalha com um intervalo de confiança para a proporção, dada por:
+> Em que
+> .
+> O enunciado informa que o tamanho da amostra é n = 1600, dos quais 800 votariam no candidato, logo a proporção
+> de sucessos é:
+> E a proporção de fracassos também é
+> .
+> Um nível de confiança de 95% deixa 2,5% abaixo do limite mínimo (e 2,5% acima do limite máximo), de modo que
+> precisamos do valor de z, para o qual P(Z < z) = 95% + 2,5% = 97,5% = 0,975. O enunciado informou justamente que
+> z = 1,96.
+> Substituindo os dados na fórmula do intervalo de confiança, temos:
+> E = 2,131.
+> ​ =
+> ​
+> 16
+> 2
+> 2,131.
+> ​ ≅
+> 4
+> 2
+> 1,07
+> =
+> X
+> 20,5
+> ±
+> X
+> E = (20,5 −1,07; 20,5 + 1,07) = (19,43; 21,57)
+> ​±
+> p
+> z.
+> ​
+> ​
+> n
+> ​.
+> ​
+> p q
+> ​ =
+> q
+> 1 −
+> ​p
+> ​ =
+> p
+> ​ =
+> 1600
+> 800
+> 2 = 0,5
+> ​ =
+> q
+> 1 −
+> ​ =
+> p
+> 0,5
+>
+> 0,5 ± 1,96.
+> ​ =
+> ​
+> 1600
+> 0,5 × 0,5
+> 0,5 ± 1,96.
+> ​ ≅
+> 40
+> 0,5
+> 0,5 ± 0,025 = (0,475; 0,525)
+>
+> Denuncie a pirataria
+> Os cursos de nosso site são protegidos por direitos autorais (copyright), nos termos da Lei
+> 9.610/98, que altera, atualiza e consolida a legislação sobre direitos autorais e dá outras
+> providências.
+> Grupos de rateio e pirataria são clandestinos, violam a lei e prejudicam os professores que elaboram
+> os cursos.
+> As pessoas que compram os cursos para revenda desenvolvem atividade ilegal, e já estão em curso
+> diversas ações judiciais nos Tribunais de Justiça por este motivo.
+> Garantimos o sigilo absoluto dos dados do denunciante, e pedimos que inclua em sua denúncia o
+> link (ou e-mail) enviado pelos piratas.
+> Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
+
+## Estimação Pontual: Propriedades e Métodos (2)
+
+### Q10 · #4001243894 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
+
+*Tribunal Regional do Trabalho do Maranhão (16ª Região)* · p. 65
+
+Atenção: tabelas das distribuições Normal-padrão e t-Student encontram-se abaixo. Use-as, se precisar.
+Distribuição t de Student
+μ
+T
+
+Suponha uma amostra X₁, X₂, X₃, X₄ de uma variável populacional com média μ e variância σ². Se 𝑋̅ é a média amostral,
+assinale a opção que apresenta uma estatística não tendenciosa para σ²
+
+- **A)** (X₁²+ X₂²+ X₃²+X₄²- 4𝑋̅²)/3 ✅
+- **B)** (X₁²+ X₂²+ X₃²+X₄²)/3
+- **C)** (X₁²+ X₂²+ X₃²+X₄²)/4
+- **D)** (X₁²+ X₂²+ X₃²+X₄² -𝑋̅²)/3
+- **E)** (X₁²+ X₂²+ X₃²+X₄² - 4𝑋̅²)/4
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> Para identificar o estimador não tendencioso para a variância
+> , precisamos calcular a sua esperança.
+> A esperança do estimador da alternativa A é:
+> Sendo
+>  e
+> , com
+> , então:
+> σ2
+> E θ
+> ​ =
+> ( A)
+> E
+> ​
+> =
+> (
+> 3
+> X
+> ​ + X
+> ​ + X
+> ​ + X
+> ​ −4.
+> 1
+> 2
+> 2
+> 2
+> 3
+> 2
+> 4
+> 2
+> X
+> 2
+> )
+> ​
+> 3
+> E(X
+> ​) + E(X
+> ​) + E(X
+> ​) + E(X
+> ​) −4.E(
+> )
+> 1
+> 2
+> 2
+> 2
+> 3
+> 2
+> 4
+> 2
+> X
+> 2
+> E X
+> ​ =
+> (
+> i
+> 2)
+> σ +
+> 2
+> μ2
+> E
+> =
+> (X
+> 2)
+> ​ +
+> n
+> σ2
+> μ2
+> n = 4
+> E θ
+> ​ =
+> ( A)
+> ​
+> 3
+> σ + μ + σ + μ + σ + μ + σ + μ −4
+> ​ + μ
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> ( 4
+> σ2
+> 2)
+>
+> Que é igual ao parâmetro
+>  estimado. Logo, esse estimador é não tendencioso.
+> Mas, vejamos as demais alternativas. A esperança do estimador da alternativa B é:
+> Sendo
+> :
+> Que é diferente de
+> . Logo, esse estimador é tendencioso.
+> Em relação ao estimador da alternativa C, temos:
+> Sendo
+> :
+> Que também é diferente de
+> . Logo, esse estimador é tendencioso. Vejamos o estimador da alternativa D:
+> Sendo
+>  e
+> , com
+> , então:
+> Que é diferente de
+> . Logo, esse estimador é tendencioso.
+> Por fim, a esperança do estimador da alternativa E é:
+> Sendo
+>  e
+> , com
+> , então:
+> E θ
+> ​ =
+> ( A)
+> ​ =
+> 3
+> 4.σ + 4.μ −σ −4.μ
+> 2
+> 2
+> 2
+> 2
+> ​ =
+> 3
+> 3.σ2
+> σ2
+> σ2
+> E θ
+> ​ =
+> ( B)
+> E
+> ​
+> =
+> (
+> 3
+> X
+> ​ + X
+> ​ + X
+> ​ + X
+> ​
+> 1
+> 2
+> 2
+> 2
+> 3
+> 2
+> 4
+> 2
+> )
+> ​
+> 3
+> E(X ) + E(X
+> ​) + E(X
+> ​) + E(X
+> ​)
+> 1
+> 2
+> 2
+> 2
+> 3
+> 2
+> 4
+> 2
+> E X
+> ​ =
+> (
+> i
+> 2)
+> σ +
+> 2
+> μ2
+> E θ
+> ​ =
+> ( B)
+> ​ =
+> 3
+> σ + μ + σ + μ + σ + μ + σ + μ
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> ​ =
+> 3
+> 4.σ + 4.μ
+> 2
+> 2
+> ​(σ +
+> 3
+> 4
+> 2
+> μ )
+> 2
+> σ2
+> E θ
+> ​ =
+> ( C)
+> E
+> ​
+> =
+> (
+> 4
+> X
+> ​ + X
+> ​ + X
+> ​ + X
+> ​
+> 1
+> 2
+> 2
+> 2
+> 3
+> 2
+> 4
+> 2
+> )
+> ​
+> 4
+> E(X
+> ​) + E(X
+> ​) + E(X
+> ​) + E(X
+> ​)
+> 1
+> 2
+> 2
+> 2
+> 3
+> 2
+> 4
+> 2
+> E X
+> ​ =
+> (
+> i
+> 2)
+> σ +
+> 2
+> μ2
+> E θ
+> ​ =
+> ( C)
+> ​ =
+> 4
+> σ + μ + σ + μ + σ + μ + σ + μ
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> ​ =
+> 4
+> 4.σ + 4.μ
+> 2
+> 2
+> σ +
+> 2
+> μ2
+> σ2
+> E θ
+> ​ =
+> ( D)
+> E
+> ​
+> =
+> (
+> 3
+> X
+> ​ + X
+> ​ + X
+> ​ + X
+> ​ −
+> 1
+> 2
+> 2
+> 2
+> 3
+> 2
+> 4
+> 2
+> X
+> 2
+> )
+> ​
+> 3
+> E(X
+> ​) + E(X
+> ​) + E(X
+> ​) + E(X
+> ​) −E(
+> )
+> 1
+> 2
+> 2
+> 2
+> 3
+> 2
+> 4
+> 2
+> X
+> 2
+> E X
+> ​ =
+> (
+> i
+> 2)
+> σ +
+> 2
+> μ2
+> E
+> =
+> (X
+> 2)
+> ​ +
+> n
+> σ2
+> μ2
+> n = 4
+> E θ
+> ​ =
+> ( D)
+> ​
+> 3
+> σ + μ + σ + μ + σ + μ + σ + μ −
+> ​ + μ
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> ( 4
+> σ2
+> 2)
+> E θ
+> ​ =
+> ( D)
+> ​ =
+> 3
+> 4.σ + 4.μ −
+> −4.μ
+> 2
+> 2
+> 4
+> σ2
+> 2
+> ​ −
+> 3
+> 4.σ2
+> ​ =
+> 12
+> σ2
+> ​ =
+> 12
+> 16.σ −σ
+> 2
+> 2
+> =
+> ​σ
+> 12
+> 15.σ2
+> 4
+> 5
+> 2
+> σ2
+> E θ
+> ​ =
+> ( E)
+> E
+> ​
+> =
+> (
+> 4
+> X
+> ​ + X
+> ​ + X
+> ​ + X
+> ​ −4.
+> 12
+> 22
+> 32
+> 42
+> X
+> 2
+> )
+> ​
+> 4
+> E(X
+> ​) + E(X
+> ​) + E(X
+> ​) + E(X
+> ​) −4.E(
+> )
+> 12
+> 22
+> 32
+> 42
+> X
+> 2
+> E X
+> ​ =
+> (
+> i
+> 2)
+> σ +
+> 2
+> μ2
+> E
+> =
+> (X
+> 2)
+> ​ +
+> n
+> σ2
+> μ2
+> n = 4
+> E θ
+> ​ =
+> ( D)
+> ​
+> 4
+> σ + μ + σ + μ + σ + μ + σ + μ −4
+> ​ + μ
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> 2
+> ( 4
+> σ2
+> 2)
+>
+> Que também é diferente de
+> . Logo, esse estimador também é tendencioso.
+
+### Q11 · #4000971695 · FGV Consultor do Tesouro Estadual - Ciências Econômicas (SEFAZ ES) 2021 · sem resposta
+
+*Secretaria de Estado da Fazenda do Espírito Santo* · p. 98
+
+Uma amostra aleatória simples de tamanho 4 de uma população normalmente distribuída forneceu os seguintes dados:
+2,1 3,8 3,1 3,0
+As estimativas de máxima verossimilhança da média e da variância populacionais são respectivamente
+
+- **A)** 3,0 e 0,486.
+- **B)** 2,8 e 0,386.
+- **C)** 2,8 e 0,535.
+- **D)** 3,0 e 0,544.
+- **E)** 3,0 e 0,365. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> Essa questão trabalha com o método de máxima verossimilhança para estimar a média e a variância de uma
+> população com distribuição normal. Para estimar a média populacional, utilizamos a média amostral:
+> Já a estimativa de máxima verossimilhança para a variância é o estimador tendencioso, em que dividimos a soma dos
+> quadrados dos desvios por
+> , e não por
+> :
+> Para calcular o numerador, vamos construir uma tabela com os desvios:
+> E o numerador é a soma dos valores da última linha:
+> =
+> X
+> ​ =
+> n
+> ​x
+> ∑
+> ​ =
+> 4
+> 2,1 + 3,8 + 3,1 + 3,0
+> ​ =
+> 4
+> 12
+> 3
+> n
+> n −1
+> ​ =
+> σ
+> ​
+> MV
+> 2
+> ​
+> n
+> ​ x
+> ​ −
+> ∑(
+> i
+> X)
+> 2
+>
+> Para calcular o estimador da variância, dividimos esse resultado por
+> :
+
+## Distribuições Amostrais: Fator de Correção e Variância (1)
+
+### Q38 · #4001328535 · FGV Auditor de Controle Externo - Estatística (TCE ES) 2022 · sem resposta
+
+*Tribunal de Contas do Estado do Espírito Santo* · p. 154
+
+Duas máquinas de empacotar, X e Y, estão reguladas de modo que cada pacote tenha média de 5 quilos e desvio padrão de
+0,2 quilo.
+Seja 𝑋̅ o peso médio dos pacotes enchidos pela máquina X e 𝑌̅ o peso médio dos pacotes enchidos pela máquina Y. Suponha
+que as máquinas operem de forma independente e que os pesos dos pacotes enchidos por elas sigam uma distribuição
+normal.
+Selecionou-se uma amostra aleatória de 128 pacotes de cada máquina. A probabilidade de que a diferença entre os pesos
+médios não ultrapasse 5%, isto é, 𝑃𝑟𝑜𝑏(−0,05 < 𝑋̅ − 𝑌̅ < 0,05), é:
+
+- **A)** 𝑃𝑟𝑜𝑏(−2,5 < 𝑍 < 2,5), 𝑠𝑒𝑛𝑑𝑜 𝑍~𝑁(0,1);
+- **B)** 𝑃𝑟𝑜𝑏(−2 < 𝑍 < 2), 𝑠𝑒𝑛𝑑𝑜 𝑍~𝑁(0,1); ✅
+- **C)** 𝑃𝑟𝑜𝑏(−1,25 < 𝑍 < 1,25), 𝑠𝑒𝑛𝑑𝑜 𝑍~𝑁(0,1);
+- **D)** 𝑃𝑟𝑜𝑏(−1 < 𝑍 < 1), 𝑠𝑒𝑛𝑑𝑜 𝑍~𝑁(0,1);
+- **E)** 𝑃𝑟𝑜𝑏(−0,25 < 𝑍 < 0,25), 𝑠𝑒𝑛𝑑𝑜 𝑍~𝑁(0,1)
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA B.
+> ​
+> Se a questão fornecer os desvios padrão das populações, é
+> necessário elevá-los ao quadrado, para obter as variâncias, antes de
+> aplicar a fórmula.
+> Não some os desvios padrão populacionais diretamente.
+> ​
+> X
+> Y
+> s
+> ​ =
+> −
+> ​
+> x
+> y
+> ​
+> ​ +
+> ​
+> n
+> ​
+> X
+> s
+> ​
+> X
+> 2
+> n
+> ​
+> Y
+> s
+> ​
+> Y
+> 2
+>
+> Para resolver essa questão, precisamos utilizar a fórmula da normal padrão para a diferença entre as médias:
+> Em que o erro padrão do estimador da diferença é dado por:
+> O enunciado informa que o desvio padrão de ambas as populações é igual a 0,2, logo a variância é:
+> Sabendo que o tamanho da amostra de cada população é
+> , temos:
+> Sabendo que as médias são iguais, temos
+> . Assim, o valor de z associado a uma diferença
+>  é:
+> Para estimar a proporção populacional , utilizamos a proporção observada na amostra .
+> Para viabilizar os cálculos, as questões consideram a aproximação da distribuição desse
+> estimador a uma normal. Assim, devemos encontrar os valores limites que delimitam uma área
+> sob a curva normal, correspondente a
+> :
+> A variância da proporção amostral é dada por:
+> Sendo
+> . O desvio padrão (erro padrão do estimador) é, portanto:
+> z =
+> ​
+> σ
+> ​
+> −
+> ​
+> x
+> y
+> −
+> ​ −μ
+> ​ −μ
+> ​
+> (x
+> y)
+> (
+> X
+> Y )
+> σ
+> ​ =
+> −
+> ​
+> x
+> y
+> ​
+> ​ +
+> ​
+> n
+> ​
+> X
+> Var(X)
+> n
+> ​
+> Y
+> Var(Y )
+> Var(X) = Var(Y ) = 0,2 =
+> 2
+> 0,04
+> n
+> ​ =
+> X
+> n
+> ​ =
+> Y
+> 128
+> σ
+> ​ =
+> −
+> ​
+> x
+> y
+> ​ =
+> ​ +
+> ​
+> 128
+> 0,04
+> 128
+> 0,04
+> ​ =
+> 2 ×
+> ​
+> 128
+> 0,04
+> ​ =
+> ​
+> 64
+> 0,04
+> ​ =
+> 8
+> 0,2
+> 0,025
+> μ
+> ​ −
+> X
+> μ
+> ​ =
+> Y
+> 0
+> −
+> ​ =
+> ∣x
+> y∣
+> 0,05
+> z =
+> ​ =
+> 0,025
+> 0,05 −0
+> 2
+> Intervalo de Confiança para a Proporção
+> p
+> ​p
+> 1 −α
+> V
+> ​ =
+> (p)
+> ​
+> n
+> ​.
+> ​
+> p q
+> ​ =
+> q
+> 1 −
+> ​p
+>
+> Sabendo que a média da distribuição é a proporção amostral , então a transformação para a
+> normal padrão de
+>  é:
+> Reorganizando essa expressão, obtemos a fórmula do erro do intervalo de confiança:
+> E o intervalo de confiança será
+> .
+> Vamos supor que tenhamos estimado a proporção amostral de defeito em
+>  (logo,
+> ), considerando uma amostra de
+>  peças.
+> Nesse caso, o desvio padrão (ou erro padrão) é dado por:
+> Considerando um nível de confiança de 95% (z = 1,96), a margem de erro será:
+> Então, o intervalo de confiança para a proporção será:
+> Tamanho Amostral
+> EP
+> ​ =
+> (p)
+> ​ =
+> V
+> ​
+> (p)
+> ​
+> ​
+> n
+> ​.
+> ​
+> p q
+> ​p
+> ​ +
+> p
+> E
+> z =
+> desvio padr o
+> a~
+> valor procurado −m dia
+> eˊ
+> z =
+> ​ =
+> ​
+> ​
+> n
+> ​.
+> ​
+> p q
+> ​ + E  −
+> ​
+> p
+> p
+> ​
+> ​
+> n
+> ​.p q
+> E
+> ​
+> ​
+> E = z.
+> ​
+> ​
+> n
+> ​.
+> ​
+> p q
+> ​
+> ​ ±
+> p
+> E =
+> ​ −z.
+> ​;
+> ​ + z.
+> ​
+> (p
+> ​
+> n
+> ​.
+> ​
+> p q p
+> ​
+> n
+> ​.
+> ​
+> p q )
+> ​ =
+> p
+> 0,2
+> ​ =
+> q
+> 1 −
+> ​ =
+> p
+> 0,8
+> n = 100
+> EP
+> ​ =
+> (p)
+> ​ =
+> ​
+> n
+> ​.
+> ​
+> p q
+> ​ =
+> ​
+> 100
+> 0,2 × 0,8
+> ​ =
+> ​
+> 100
+> ​
+> 0,16
+> ​ =
+> 10
+> 0,4
+> 0,04
+> E = z.
+> ​ =
+> ​
+> n
+> ​.
+> ​
+> p q
+> 1,96 × 0,04 = 0,0784 ≅0,08
+> ​ +
+> p
+> z.
+> ​ ≅
+> ​
+> n
+> ​.
+> ​
+> p q
+> 0,2 + 0,08 = 0,28
+> […]
+
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
-| 1 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #1810315288 | PDF de um tema |
 | 3 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001730576 | página |
 | 4 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001328337 | página |
 | 6 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001270127 | página |
-| 9 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001271038 | PDF de um tema |
-| 10 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001243894 | PDF de um tema |
-| 11 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4000971695 | PDF de um tema |
+| 10 | [[P1 - Estatística#Estimação Pontual: Propriedades e Métodos]] | #4001243894 | curadoria |
+| 11 | [[P1 - Estatística#Estimação Pontual: Propriedades e Métodos]] | #4000971695 | curadoria |
 | 13 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001928519 | página |
 | 14 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001635567 | página |
 | 15 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001693701 | página |
@@ -6476,9 +6478,9 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 30 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001888788 | página |
 | 31 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001371959 | página |
 | 32 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001243874 | página |
-| 36 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001080573 | PDF de um tema |
-| 38 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001328535 | PDF de um tema |
-| 39 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001080618 | PDF de um tema |
+| 36 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001080573 | curadoria |
+| 38 | [[P1 - Estatística#Distribuições Amostrais: Fator de Correção e Variância]] | #4001328535 | curadoria |
+| 39 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001080618 | curadoria |
 | 41 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001928518 | página |
 | 42 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001635535 | página |
 | 43 | [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] | #4001808637 | página |

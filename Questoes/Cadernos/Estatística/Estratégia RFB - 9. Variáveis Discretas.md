@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Estatística/Estratégia RFB - 9. Variáveis Discre
 
 Questões FGV do PDF do curso (`inbox/RFB/Estatistica/md/9. Variáveis Discretas.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 30. No mapa de headings: 22.
+Questões: 30. No mapa de headings: 19.
 
-## Variáveis Aleatórias Discretas: Esperança, Variância e Covariância (22)
+## Variáveis Aleatórias Discretas: Esperança, Variância e Covariância (19)
 
 ### Q1 · #4001335360 · FGV Analista Tributário da Receita Federal do Brasil (RFB) 2023 · sem resposta
 
@@ -369,178 +369,6 @@ Gabarito: **D**
 > ​6
 > 3
 > […]
-
-### Q9 · #4002024273 · FGV Analista Administrativo - Contabilidade (EBSERH) 2025 · sem resposta
-
-*Empresa Brasileira de Serviços Hospitalares* · p. 68
-
-A função de probabilidade de uma variável aleatória discreta X é dada por
-O valor da função de distribuição acumulada de X quando x = 1,5 é igual a
-
-- **A)** 0,4.
-- **B)** 0,5.
-- **C)** 0,6. ✅
-- **D)** 0,7.
-- **E)** 0,8.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> A função de distribuição acumulada para x = 1,5 corresponde à probabilidade P(X
->  1,5), dada pela soma:
-> ≤
-
-### Q10 · #62643275 · FGV Analista Legislativo - Especialidade: Estatística (ALE-RO) 2018 · sem resposta
-
-*Assembleia Legislativa do Estado de Rondônia* · p. 69
-
-Uma variável aleatória discreta
- tem função de probabilidade dada por:
-Se
-representa a função de distribuição de
-,   real, então
- é igual a
-
-- **A)** 0,3. ✅
-- **B)** 0,4.
-- **C)** 0,5.
-- **D)** 0,6.
-- **E)** 1,0.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> A função acumulada F(-0,8) corresponde à probabilidade P(X
-> -0,8), que nesse caso é igual à soma das
-> probabilidades P(X = –2) + P(X = –1):
-
-### Q12 · #4002122544 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Estatística (Poder Judiciário da União) 2025 · sem resposta
-
-*Tribunal Regional do Trabalho de Mato Grosso do Sul (24ª Região)* · p. 86
-
-Uma variável aleatória discreta
- tem função de probabilidade dada por:
-Se somarmos os valores da média, da mediana e da variância de
-, obtemos
-
-- **A)** 3,4.
-- **B)** 3,8. ✅
-- **C)** 4,2.
-- **D)** 4,6.
-- **E)** 5,0.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA B.
-> Essa questão pede para somarmos a média, a mediana e a variância da variável.
-> Para calcularmos a média, multiplicamos os valores da variável pelas probabilidades correspondentes e somamos os
-> produtos:
-> V (X) = 1,8 −0 =
-> 2
-> 1,8
-> X
-> x
-> -1
-> 0
-> 1
-> 2
-> 3
-> p(x)
-> 0,2
-> 0,1
-> 0,4
-> 0,1
-> 0,2
-> X
-> E(X) = −1 × 0,2 + 0 × 0,1 + 1 × 0,4 + 2 × 0,1 + 3 × 0,2
-> E(X) = −0,2 + 0,4 + 0,2 + 0,6 = 1
->
-> Para encontrar a mediana, vamos calcular o valor da função de distribuição acumulada:
-> O menor valor da variável tal que
->  é
-> . Esse é o valor da mediana.
-> Por fim, para calcular a variância, primeiro multiplicamos o quadrado dos valores da variável pelas probabilidades
-> correspondentes:
-> A variância é a diferença entre esse resultado e o quadrado da média:
-> E a soma é:
-> Ao utilizarmos os quadrados dos desvios, perdemos um pouco a noção da grandeza dos
-> resultados. Se estivermos interessados na altura dos brasileiros, por exemplo, a média adulta
-> masculina seria algo em torno de 173cm e a variância, 400cm , por exemplo. Analisando
-> somente esses números, não entendemos muito bem o que 400cm querem dizer.
-> Por isso, existe o conceito do desvio padrão, que representamos por
-> ,
->  ou
-> ,
-> definido como a raiz quadrada da variância:
-> Nesse exemplo hipotético, o desvio padrão seria de:
-> Ora, esse resultado é bem mais palatável – ele indica que uma boa parcela da população adulta
-> masculina tem altura entre 153cm e 193cm. Agora, o quanto uma “boa parcela” representa
-> depende de alguns fatores. Então, aguarde cenas dos próximos capítulos! Para o nosso exemplo
-> da moeda equilibrada, em que calculamos a variância
-> , o desvio padrão é a raiz
-> quadrada desse valor:
-> F(x) ≥0,5
-> x = 1
-> E X
-> =
-> (
-> 2)
-> (−1) ×
-> 2
-> 0,2 + 0 ×
-> 2
-> 0,1 + 1 ×
-> 2
-> 0,4 + 2 ×
-> 2
-> 0,1 + 3 ×
-> 2
-> 0,2
-> E X
-> =
-> (
-> 2)
-> 0,2 + 0,4 + 0,4 + 1,8 = 2,8
-> Var(X) = E X
-> −
-> (
-> 2)
-> E(X)
-> =
-> [
-> ]2
-> 2,8 −1 =
-> 2
-> 1,8
-> s = 1 + 1 + 1,8 = 3,8
-> Desvio Padrão
-> 2
-> 2
-> σ D(X)
-> DP(X)
-> ​
-> σ =
-> ​
-> σ2
-> ​
-> σ =
-> ​ =
-> 400
-> 20cm
-> σ =
-> 2
-> ​
-> 12
-> 35
-> σ =
-> ​ ≅
-> ​
-> 12
-> 35
-> 1,7
 
 ### Q14 · #4001425893 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJ SE) 2023 · sem resposta
 
@@ -1490,7 +1318,7 @@ Gabarito: **C**
 > link (ou e-mail) enviado pelos piratas.
 > Caso tenha recebido proposta de participação em atividades desta natureza, faça sua denúncia!
 
-## (sem heading) (8)
+## (sem heading) (11)
 
 ### Q2 · #4001335345 · FGV Analista Tributário da Receita Federal do Brasil (RFB) 2023 · sem resposta ⚠️ fórmula/texto misturado
 
@@ -1590,6 +1418,52 @@ Gabarito: **D**
 > [!quote]- Comentário do professor (Estratégia)
 > GABARITO: LETRA D.
 > A média (ou esperança) de uma variável é o produto dos valores da variável pelas respectivas probabilidades:
+
+### Q9 · #4002024273 · FGV Analista Administrativo - Contabilidade (EBSERH) 2025 · sem resposta
+
+*Empresa Brasileira de Serviços Hospitalares* · p. 68
+
+A função de probabilidade de uma variável aleatória discreta X é dada por
+O valor da função de distribuição acumulada de X quando x = 1,5 é igual a
+
+- **A)** 0,4.
+- **B)** 0,5.
+- **C)** 0,6. ✅
+- **D)** 0,7.
+- **E)** 0,8.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> A função de distribuição acumulada para x = 1,5 corresponde à probabilidade P(X
+>  1,5), dada pela soma:
+> ≤
+
+### Q10 · #62643275 · FGV Analista Legislativo - Especialidade: Estatística (ALE-RO) 2018 · sem resposta
+
+*Assembleia Legislativa do Estado de Rondônia* · p. 69
+
+Uma variável aleatória discreta
+ tem função de probabilidade dada por:
+Se
+representa a função de distribuição de
+,   real, então
+ é igual a
+
+- **A)** 0,3. ✅
+- **B)** 0,4.
+- **C)** 0,5.
+- **D)** 0,6.
+- **E)** 1,0.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> A função acumulada F(-0,8) corresponde à probabilidade P(X
+> -0,8), que nesse caso é igual à soma das
+> probabilidades P(X = –2) + P(X = –1):
 
 ### Q11 · #1640220409 · FGV Analista Judiciário - Especialidade Estatístico (TJ RO) 2015 · sem resposta ⚠️ texto misturado
 
@@ -1722,6 +1596,132 @@ Gabarito: **A**
 > .
 > Isso significa que
 > […]
+
+### Q12 · #4002122544 · FGV Analista Judiciário - Área Apoio Especializado - Especialidade Estatística (Poder Judiciário da União) 2025 · sem resposta
+
+*Tribunal Regional do Trabalho de Mato Grosso do Sul (24ª Região)* · p. 86
+
+Uma variável aleatória discreta
+ tem função de probabilidade dada por:
+Se somarmos os valores da média, da mediana e da variância de
+, obtemos
+
+- **A)** 3,4.
+- **B)** 3,8. ✅
+- **C)** 4,2.
+- **D)** 4,6.
+- **E)** 5,0.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA B.
+> Essa questão pede para somarmos a média, a mediana e a variância da variável.
+> Para calcularmos a média, multiplicamos os valores da variável pelas probabilidades correspondentes e somamos os
+> produtos:
+> V (X) = 1,8 −0 =
+> 2
+> 1,8
+> X
+> x
+> -1
+> 0
+> 1
+> 2
+> 3
+> p(x)
+> 0,2
+> 0,1
+> 0,4
+> 0,1
+> 0,2
+> X
+> E(X) = −1 × 0,2 + 0 × 0,1 + 1 × 0,4 + 2 × 0,1 + 3 × 0,2
+> E(X) = −0,2 + 0,4 + 0,2 + 0,6 = 1
+>
+> Para encontrar a mediana, vamos calcular o valor da função de distribuição acumulada:
+> O menor valor da variável tal que
+>  é
+> . Esse é o valor da mediana.
+> Por fim, para calcular a variância, primeiro multiplicamos o quadrado dos valores da variável pelas probabilidades
+> correspondentes:
+> A variância é a diferença entre esse resultado e o quadrado da média:
+> E a soma é:
+> Ao utilizarmos os quadrados dos desvios, perdemos um pouco a noção da grandeza dos
+> resultados. Se estivermos interessados na altura dos brasileiros, por exemplo, a média adulta
+> masculina seria algo em torno de 173cm e a variância, 400cm , por exemplo. Analisando
+> somente esses números, não entendemos muito bem o que 400cm querem dizer.
+> Por isso, existe o conceito do desvio padrão, que representamos por
+> ,
+>  ou
+> ,
+> definido como a raiz quadrada da variância:
+> Nesse exemplo hipotético, o desvio padrão seria de:
+> Ora, esse resultado é bem mais palatável – ele indica que uma boa parcela da população adulta
+> masculina tem altura entre 153cm e 193cm. Agora, o quanto uma “boa parcela” representa
+> depende de alguns fatores. Então, aguarde cenas dos próximos capítulos! Para o nosso exemplo
+> da moeda equilibrada, em que calculamos a variância
+> , o desvio padrão é a raiz
+> quadrada desse valor:
+> F(x) ≥0,5
+> x = 1
+> E X
+> =
+> (
+> 2)
+> (−1) ×
+> 2
+> 0,2 + 0 ×
+> 2
+> 0,1 + 1 ×
+> 2
+> 0,4 + 2 ×
+> 2
+> 0,1 + 3 ×
+> 2
+> 0,2
+> E X
+> =
+> (
+> 2)
+> 0,2 + 0,4 + 0,4 + 1,8 = 2,8
+> Var(X) = E X
+> −
+> (
+> 2)
+> E(X)
+> =
+> [
+> ]2
+> 2,8 −1 =
+> 2
+> 1,8
+> s = 1 + 1 + 1,8 = 3,8
+> Desvio Padrão
+> 2
+> 2
+> σ D(X)
+> DP(X)
+> ​
+> σ =
+> ​
+> σ2
+> ​
+> σ =
+> ​ =
+> 400
+> 20cm
+> σ =
+> 2
+> ​
+> 12
+> 35
+> σ =
+> ​ ≅
+> ​
+> 12
+> 35
+> 1,7
 
 ### Q13 · #4001928514 · FGV Auditor de Controle Externo - Área Comum (TCE PI) 2025 · sem resposta ⚠️ texto misturado
 
@@ -2061,15 +2061,12 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 6 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #62633719 | página |
 | 7 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #1024267234 | página |
 | 8 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #1930466608 | página |
-| 9 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4002024273 | PDF de um tema |
-| 10 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #62643275 | PDF de um tema |
-| 12 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4002122544 | PDF de um tema |
 | 14 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4001425893 | página |
 | 15 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4001041606 | página |
 | 16 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4001269954 | página |
 | 20 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4000874130 | página |
 | 21 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #62637852 | página |
-| 22 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #497038897 | PDF de um tema |
+| 22 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #497038897 | curadoria |
 | 23 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4000991039 | página |
 | 24 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4001425885 | página |
 | 26 | [[P1 - Estatística#Variáveis Aleatórias Discretas: Esperança, Variância e Covariância]] | #4001112284 | página |

@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Estatística/Estratégia RFB - 14. Testes de Hipót
 
 Questões FGV do PDF do curso (`inbox/RFB/Estatistica/md/14. Testes de Hipóteses.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 52. No mapa de headings: 28.
+Questões: 52. No mapa de headings: 35.
 
-## (sem heading) (24)
+## Testes de Hipóteses (32)
 
 ### Q1 · #1784404828 · FGV Especialidade Economia ou Gestão Financeira (Pref Salvador/BA) 2017 · sem resposta
 
@@ -148,6 +148,89 @@ Gabarito: **D**
 > Podemos, ainda, classificar as hipóteses em simples ou compostas.
 > […]
 
+### Q3 · #4001748994 · FGV Analista de Gestão Corporativa - Tecnologia da Informação - Ciência de Dados (EPE) 2024 · sem resposta
+
+*Empresa de Pesquisa Energética* · p. 14
+
+Um fabricante de certo equipamento diz que o tempo médio de sobrevida de seu produto é de 720 dias. Para verificar se a
+afirmação do fabricante estava correta, foi realizado um teste de hipótese.
+
+Para tanto, foi selecionado uma amostra de 25 equipamentos, em que se observou que o tempo médio e o desvio padrão
+dessa amostra foi de, aproximadamente, 700 dias e 20 dias respectivamente.
+Levando em consideração a potência do teste, assinale a opção que apresenta a hipótese alternativa mais adequada para a
+realização do teste.
+
+- **A)** Hᴀ: µ < 720. ✅
+- **B)** Hᴀ: µ ≠ 720.
+- **C)** Hᴀ: µ > 720.
+- **D)** Hᴀ: µ < 700.
+- **E)** Hᴀ: µ ≠ 700.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> O fabricante informa que a sobrevida de seu produto é de 720 dias, mas a média amostral observada foi inferior.
+> Assim, o teste mais adequado, para verificar se a média é aquela descrita pelo fabricante, ou se é inferior, é o teste
+> unilateral à esquerda, em que a hipótese nula é
+>  e a hipótese alternativa é
+> .
+> 14.2 Tipos de Erros
+> O nível de significância
+>  corresponde à probabilidade de rejeitarmos a hipótese nula, sendo
+> ela verdadeira.
+> Mas essa situação não é desejável, certo? No mundo ideal, gostaríamos de aceitar a hipótese
+> nula quando ela for verdadeira e rejeitá-la quando ela for falsa.
+> Realmente, essa situação de rejeitar a hipótese nula quando ela é verdadeira é um erro,
+> chamado de erro tipo I. Essa situação pode ser chamada de falso positivo.
+> Normalmente, o nível de significância é pré-definido, mas ele pode diminuir quando o tamanho
+> da amostra aumenta, sem alterar os limites da Região de Não Rejeição. Também é possível
+> H
+> ​ :
+> 0
+> μ = 720
+> H
+> ​ :
+> A
+> μ < 720
+> 
+> Para assistir ao vídeo correspondente, acesse o LDI.
+> Tipos de Erros
+> α
+>
+> diminuir o nível de significância, sem alterar o tamanho da amostra, aumentando a Região de
+> Não Rejeição.
+> Por outro lado, existe a possibilidade de não rejeitar a hipótese nula quando ela é falsa, que
+> também é um erro, chamado de erro tipo II, que pode ser chamada de falso negativo.
+> A probabilidade desse erro é indicada como
+> .
+> Os erros correspondem aos respectivos eventos, ou seja, o erro tipo I é o evento de rejeitar a
+> hipótese nula quando esta é verdadeira e o erro tipo II é o evento de não rejeitar a hipótese
+> nula quando esta é falsa. As probabilidades desses eventos são, respectivamente,
+>  (isto é, o
+> nível de significância) e
+> .
+> Nós vamos conviver com esses erros, ok? Sempre que o resultado estiver na Região de Não
+> Rejeição, vamos decidir não rejeitar a hipótese nula e sempre que o resultado estiver na
+> Região Crítica, vamos rejeitar a hipótese nula. Seguiremos essa regra, mesmo sabendo que
+> existe um risco ( e
+> , respectivamente), de estarmos tomando a decisão errada.
+> Nos gráficos que construímos para os testes de hipóteses, que têm como premissa a hipótese
+> nula, podemos identificar a região de rejeição, cuja probabilidade é
+> .
+> Considerando o exemplo em que a hipótese nula é
+>  e que vamos rejeitá-la se a
+> média amostral observada for
+>  (e não a rejeitar, caso contrário), a probabilidade do erro
+> tipo I corresponde à região à esquerda do limite crítico L= 1,9:
+> β
+> ​
+> Erro tipo I (probabilidade
+> ): rejeitar
+>  dado que
+>  é
+> […]
+
 ### Q4 · #1536894792 · FGV Analista Judiciário - Economia (TJ AM) 2013 · sem resposta
 
 *Tribunal de Justiça do Estado do Amazonas* · p. 20
@@ -237,230 +320,189 @@ Gabarito: **D**
 > ) relativa à curva verde é muito menor do
 > […]
 
-### Q8 · #4001425837 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJ SE) 2023 · sem resposta ⚠️ fórmula/texto misturado
+### Q6 · #4001919721 · FGV Auditor Fiscal do Tesouro Municipal (Pref Nova Iguaçu/RJ) 2024 · sem resposta
 
-*Tribunal de Justiça do Estado de Sergipe* · p. 30
+*Prefeitura de Nova Iguaçu (RJ)* · p. 29
 
-A função poder de um teste de hipóteses é uma medida importante para avaliar a capacidade de o teste detectar
-uma diferença ou efeito verdadeiro, caso ele exista. A função poder é definida como a probabilidade de:
+A prefeitura de uma cidade está preocupada com o elevado índice de acidentes automobilísticos que vêm acontecendo em
+determinada rodovia.
 
-- **A)** rejeitar a hipótese nula falsa; ✅
-- **B)** rejeitar a hipótese nula verdadeira;
-- **C)** aceitar a hipótese nula verdadeira;
-- **D)** aceitar a hipótese nula, dada a hipótese alternativa verdadeira; H ​0 > x 10,82 H ​ : 1 μ > 10 > x 10,82 μ = 11 σ = 2 25 σ = ​ = 25 5 n = 100 z = ​ = ​ ​n σ −μ x ​ = ​ ​ 100 5 10,82 −11 ​ = ​ 10 5 −0,18 −0,36 poder = P ​ > 10,82  = μ=11 (x ) P(Z > −0,36) P(Z < 0,36) ≅0,64 P(Z > −0,36) = P(Z < 0,36) = 0,64
-- **E)** rejeitar a hipótese alternativa, dada a hipótese nula verdadeira.
+O número de acidentes nesse local pode ser modelado por uma distribuição Poisson de média λ. A prefeitura decide registrar
+o número X de acidentes nessa rodovia ao longo de um mês para testar a hipótese de que o número médio de acidentes
+nesse intervalo é maior que 20.
 
-Gabarito: **A**
+Assim, foi definido que:
 
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> O poder do teste corresponde à probabilidade de rejeitar a hipótese nula, sendo ela falsa (decisão correta). Ele é
-> complementar ao erro tipo II.
+H₀ : λ = 20
 
-### Q11 · #4000760782 · FGV Engenheiro de Controle de Qualidade (IMBEL) 2021 · sem resposta ⚠️ figura/fórmula
+H₁ : λ > 20
 
-*Indústria de Material Bélico do Brasil* · p. 33
+E a hipótese nula será rejeitada se X > 26.
 
-O planejamento e controle de qualidade de uma operação envolvem amostragens de desempenho, que devem ser analisadas.
-Nessas análises, podem ocorrer erros de julgamento, que se classificam em tipos X e Z. Assim, o quadro a seguir apresenta as
-possíveis decisões a se tomar para cada resultado de análise.
-                           O lote de sacos de arroz está, na realidade...
-Decisão                     Adequado                      Inadequado
-Rejeitar                            (a)                             Decisão correta
-Aceitar                  Decisão correta                            (b)
-Sobre esse quadro, analise as afirmativas a seguir.
-I. O erro de análise indicado por (a) corresponde a um erro do tipo X.
-II. O erro de análise indicado por (b) também corresponde a um erro do tipo X.
-III. Os erros (a) e (b) podem também ser referidos como riscos para o consumidor e para o produtor, respectivamente.
-Está correto o que se afirma em
+É correto afirmar que a probabilidade de que seja cometido erro do Tipo I corresponde à
 
-- **A)** I, somente. ✅
-- **B)** II, somente.
-- **C)** I e II, somente.
-- **D)** I e III, somente.
-- **E)** II e III, somente. Y ∗ α sup ​π (θ) = θ∈Θ ​o Y ∗ α α π ​(θ) ≥ Y ∗ π ​(θ),   ∀ θ ∈ Y Θ ​1 Θ ​ = 1 Θ −Θ ​0 α Y ∗ α α Y ∗ α
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> Nas análises de amostragem, podem ocorrer os erros do tipo I (que o enunciado chama de X), que corresponde a uma
-> decisão de rejeição, quando o lote está adequado; e do tipo II (que o enunciado chama de Z), que corresponde a uma
-> decisão de aceitação, quando o lote está inadequado.
-> Na afirmativa I, consta que o erro indicado por (a), que corresponde a uma decisão de rejeição, quando o lote está
-> adequado, corresponde a um erro do tipo X. De fato, esse erro corresponde ao erro do tipo I, logo, a afirmativa I está
-> correta.
-> Na afirmativa II, consta que o erro indicado por (b), que corresponde a uma decisão de aceitação, quando o lote está
-> inadequado, também corresponde a um erro do tipo X. No entanto, esse erro corresponde ao erro do tipo II, que o
-> enunciado chamou de Z, logo a afirmativa II está incorreta.
-> Na afirmativa III, consta que o erro indicado por (a) é um risco para o consumidor e que o erro indicado por (b) é um
-> risco para o produtor. No entanto, (a) corresponde à rejeição de um lote adequado, ou seja, esse é um risco para o
-> produtor; enquanto (b) corresponde à aceitação de um lote inadequado, tratando-se, portanto, de um risco para o
-> consumidor. Logo, a afirmativa III está incorreta.
-> 14.3 Testes para Distribuições Uniformes
-> As distribuições contínuas uniformes são aquelas que assumem um valor constante em
-> determinado intervalo
->  e 0 para todos os demais valores, como ilustrado a seguir:
-> Como a área sob toda função representa a probabilidade de todo o Espaço Amostral (U) com
-> probabilidade P(U) = 100% = 1, temos:
-> Testes de Hipóteses para Distribuições Uniformes
-> (a,b)
-> rea =
-> Aˊ
-> Base × altura = 1
-> (b −a) × k = 1
->
-> Ou seja, os limites do intervalo são os únicos parâmetros da distribuição.
-> Assim, os testes de hipóteses com esse tipo de distribuição consistem em aceitar a hipótese
-> nula relativa aos parâmetros da distribuição
-> , caso o valor observado esteja em
-> determinado intervalo e rejeitar a hipótese nula, caso contrário.
-> Por exemplo, vamos supor que a hipótese nula seja de que uma distribuição uniforme esteja
-> definida no intervalo entre a = 1 e b = 5, a qual será rejeitada se o valor observado for
-> .
-> Para calcular o nível de significância
->  desse teste, isto é, a probabilidade de rejeitar a
-> hipótese nula sendo ela verdadeira, precisamos da probabilidade
-> , considerando a
-> distribuição uniforme no intervalo (1,5) (parâmetros definidos na hipótese nula).
-> […]
-
-### Q12 · #4001067278 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJDFT) 2022 · sem resposta
-
-*Tribunal de Justiça do Distrito Federal e dos Territórios* · p. 46
-
-Tabelas para consulta
-Tabela da distribuição t-student
-Tabela da distribuição Qui-quadrado
-Tabela da distribuição Normal padrão
-
-Deseja-se testar a média populacional μ, sendo as hipóteses: H₀μ=600 e H₁:μ>600
-Suponha que o tamanho da amostra seja n = 100, a variância seja conhecida e igual a σ²=400 e a probabilidade de ocorrer o
-erro do tipo I, 2,5%.
-O poder do teste, quando a média, sob a hipótese alternativa, for μ=608 é, aproximadamente:
-
-- **A)** 82,3%;
-- **B)** 87,2%;
-- **C)** 92,2%;
-- **D)** 97,7%; ✅
-- **E)** 100,0%.
+- **A)** P (X ≥ 25 | λ = 20).
+- **B)** P (X ≥ 25 | λ = 26).
+- **C)** P (X ≥ 26 | λ = 20).
+- **D)** P (X ≥ 27 | λ = 20). ✅
+- **E)** P (X ≥ 27 | λ = 26).
 
 Gabarito: **D**
 
 > [!quote]- Comentário do professor (Estratégia)
 > GABARITO: LETRA D.
-> Essa questão trabalha pede o poder do teste. O primeiro passo é calcularmos o limite da região crítica, considerando o
-> parâmetro indicado na hipótese nula
-> , sabendo que se trata de um teste unilateral à direita (limite crítico superior
-> somente):
-> Para isso, o enunciado informa que:
-> O parâmetro indicado na hipótese nula é
-> ;
-> μ
-> L = μ + z.
-> ​
-> ​n
-> σ
-> μ = 600
->
-> A variância da população é σ = 400, logo o desvio padrão é
-> ;
-> O tamanho da amostra é
-> , logo a raiz quadrada é
+> O erro tipo I corresponde à rejeição da hipótese nula, sendo ela verdadeira. Sabendo que a hipótese nula será rejeitada
+> se X > 26, então o erro tipo I está associado ao evento X > 26 (que não consta dentre as alternativas) ou X ≥ 27 (que
+> consta nas alternativas D e E), considerando que o verdadeiro parâmetro é aquele indicado na hipótese nula, qual seja,
+> λ = 20, como indicado na alternativa D.
+
+### Q7 · #4001864905 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado de Roraima* · p. 30
+
+Considere que uma amostra aleatória simples de tamanho 100 de uma densidade N(μ, 25) será obtida para testar H₀: μ ≤ 10
+versus H₁: μ ≤ 10. Será usado como critério de decisão rejeitar H₀ se
+ > 10,82.
+A função de potência desse teste quando μ = 11 é aproximadamente igual a
+
+- **A)** 0,36.
+- **B)** 0,50.
+- **C)** 0,64. ✅
+- **D)** 0,72.
+- **E)** 0,80.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> Inicialmente, pontue-se que houve um equívoco no enunciado, pois a hipótese alternativa não pode ser igual à
+> hipótese nula. Considerando que o critério de decisão é rejeitar
+>  se
+> , conclui-se que se trata de um teste
+> unilateral à direita, sendo a hipótese alternativa
 > .
-> Para obtermos o valor de z, o enunciado informa que a probabilidade de ocorrer o erro tipo I (nível de significância) é
-> . Assim, precisamos do valor de Z tal que P(Z > Z ) = 0,025:
-> Pela tabela, observamos que Z = 1,96
->  2. Agora, podemos encontrar o limite superior:
-> O poder do teste corresponde à probabilidade de rejeitar a hipótese nula (ou seja, de observarmos um resultado
-> maior que esse limite), considerando que o parâmetro verdadeiro é
->  (hipótese nula falsa).
-> Para isso, utilizamos a fórmula da transformação para
-> , considerando o parâmetro verdadeiro:
-> Assim, o poder do teste é
-> , ilustrada a seguir:
-> Pela simetria da normal padrão, temos:
-> Pela tabela observamos que
-> .
-> Logo, o poder do teste é:
-> 2
-> σ =
-> ​ =
-> 400
-> 20
-> n = 100
-> ​ =
-> n
-> 10
-> α = 2,5% = 0,025
-> ​0
-> ​0
-> ​0
-> ≅
-> L = 600 + 2 ×
-> ​ =
-> 10
-> 20
-> 600 + 4 = 604
-> μ = 608
-> L = 604
+> De todo modo, para calcular o poder do teste, precisamos do critério de rejeição
+>  e do parâmetro
+> verdadeiro
+> . Além disso, sabendo que a variância da população é
+> , o desvio padrão é a raiz quadrada,
+> . Considerando que a amostra tem tamanho
+> , a transformação para a normal padrão é:
+> Sabendo que o poder do teste é a probabilidade de rejeitar a hipótese nula, sendo ela falsa, então:
+> Pela tabela normal padrão fornecida na prova, observamos que
+> , logo:
+
+### Q9 · #4001270318 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
+
+*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 31
+
+Uma amostra aleatória simples de tamanho 400 será usada para testar Hₒ: μ 100 versus H₁: μ > 100, em que μ é a média de
+uma densidade normal com desvio padrão suposto igual a 50. O critério que rejeita Hₒ se x̅ > 105 será usado.
+O nível de significância desse critério e a probabilidade de erro tipo II se μ = 103 valem, respectivamente, aproximadamente,
+
+- **A)** 0,02 e 0,79. ✅
+- **B)** 0,02 e 0,21.
+- **C)** 0,02 e 0,54.
+- **D)** 0,05 e 0,21.
+- **E)** 0,05 e 0,38.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> O nível de significância do teste é a probabilidade de rejeitar a hipótese nula, considerando-a verdadeira.
+> Sabendo que a hipótese nula será rejeitada se
+> , temos:
+> Considerando que o parâmetro indicado na hipótese nula é
+> , que o desvio padrão é
+>  e que o
+> tamanho da amostra é
+> , a transformação para a normal padrão é:
+> >
+> x
+> 105
+> α = P(
+> >
+> X
+> 105)
+> μ = 100
+> σ = 50
+> n = 400
 > z =
 > ​ =
 > ​
-> 10
-> 20
-> 604 −608
+> ​n
+> σ
+> −μ
+> x
 > ​ =
+> ​
+> ​
+> 400
+> 50
+> 105 −100
+> ​ =
+> ​
+> 20
+> 50
+> 5
 > 2
-> −4
-> −2
-> 1 −β = P(Z > −2)
-> P(Z < −2) = P(Z > 2)
-> β = P(Z > 2) = 0,0228
-> 1 −β = 1 −0,0228 = 0,9772 ≅97,7%
-> Teste para Média com Variância Desconhecida
 >
-> Quando a variância da população for desconhecida, precisamos estimá-la pela variância
-> amostral.
-> O estimador não tendencioso para a variância (variância amostral) é:
-> Em que
->  é o tamanho da amostra.
-> Esse estimador vale para populações infinitas OU amostras extraídas com reposição.
-> Caso a população seja finita de tamanho
-> , e a amostra seja extraída sem reposição, é
-> necessário aplicar o fator de correção, multiplicando a fórmula da variância amostral por
+> Assim, o nível de significância pode ser calculado como:
+> Pela tabela normal padrão fornecida, observamos que
+> , logo:
+> Já, a probabilidade do erro tipo II é a probabilidade de não rejeitar a hipótese nula, sendo ela falsa:
+> Considerando que o parâmetro verdadeiro é
+> , que o desvio padrão é
+>  e que o tamanho da amostra é
+> , a transformação para a normal padrão é:
+> Assim, a probabilidade do erro tipo II pode ser calculada como:
+> Pela tabela normal padrão fornecida, observamos que
+> , logo:
+
+### Q10 · #4001270652 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
+
+*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 32
+
+Considere testar Hₒ: θ ∊ ⊛ₒ versus Hₒ: ∊ ⊛ - ⊛ₒ, em que ⊛ é o espaço paramétrico e considere uma coleção de critérios
+de testes possíveis {Y}. Considere ainda que 𝜋Y (θ) é a função de poder do teste Y.
+Avalie então se um teste uniformemente mais poderoso Y* de tamanho a satisfará as seguintes condições:
+I. sup 𝜋 y* (θ) = a, se θ ∊ ⊛ₒ
+II. 𝜋 y* (θ)≥ 𝜋y (θ) para todo θ ∊ ⊛ - ⊛ₒ e para qualquer teste Y de tamanho menor ou igual a a.
+III. 𝜋 y* (θ) < 𝜋y (θ) para ao menos um valor θ ∊ ⊛ₒ.
+Está correto o que se afirma em
+
+- **A)** I, apenas.
+- **B)** I e II, apenas. ✅
+- **C)** I e III, apenas.
+- **D)** II e III, apenas.
+- **E)** I, II e III.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA B.
+> Um teste uniformemente mais poderoso
+>  atende às seguintes condições:
+> a probabilidade de rejeitar a hipótese nula, quando ela é verdadeira, é, no máximo, igual a
+> :
+> a probabilidade de rejeitar a hipótese nula, quando ela é falsa, é maior do que a de qualquer outro teste Y, com
+> o mesmo nível de significância
 > .
-> Com a estimativa para a variância populacional, calculamos a estimativa para a variância da
-> média amostral (basta substituir
->  por
-> , na fórmula da variância da média amostral, que
-> conhecemos):
-> s =
-> 2
-> ​
-> n −1
-> ​ X
-> ​ −
-> ∑i=1
-> n
-> (
-> i
-> X)
-> 2
-> n
-> ​
-> Alternativamente, podemos calcular o estimador não tendencioso
-> para a variância como:
-> ​
-> Que decorre da fórmula da variância populacional
-> .
-> Como dividimos por
-> , na fórmula da variância populacional, e por
-> , na fórmula da variância amostral, precisamos multiplicar a
-> fórmula da variância populacional por
->  e dividir por
-> , para
-> […]
+> A afirmativa I corresponde à primeira condição e está correta. A afirmativa II está associada à segunda condição, sendo
+> , mas a afirmativa menciona qualquer teste Y de tamanho "menor ou igual a
+> ". Sabendo que o poder
+> do teste de
+>  é maior do que o de qualquer outro teste com mesmo
+> ; e sabendo que o poder do teste diminui
+> quando
+>  diminui; podemos concluir que o poder do teste de
+>  é maior do que o de qualquer com mesmo
+>  ou
+> inferior. Assim, concluímos que a afirmativa II está correta. Segundo a afirmativa III, a probabilidade de um teste
+> uniformemente mais poderoso rejeitar a hipótese nula, quando ela é verdadeira, é maior do que a de um outro teste Y
+> qualquer, para pelo menos algum parâmetro. No entanto, essa não é uma condição de um teste uniformemente mais
+> poderoso, logo, a afirmativa III é falsa.
 
 ### Q13 · #4000991048 · FGV Auditor Federal de Controle Externo - Área de Controle Externo (TCU) 2021 · sem resposta
 
@@ -605,6 +647,1794 @@ Gabarito: **A**
 > x
 > μ −t × s
 > ​ =
+> […]
+
+### Q15 · #4001635724 · FGV Estatístico (SES-MT) 2024 · sem resposta
+
+*Secretaria de Estado de Saúde de Mato Grosso* · p. 73
+
+Para testar H₀: μ ≤ 20 versus H₁: μ > 20, em que μ é a média de uma distribuição normal com variância conhecida e igual a
+125, uma amostra aleatória simples de tamanho 100 será obtida e o critério de decisão rejeitará H₀ se o valor da média
+amostral for maior do que 23.
+Se P[ Z > z ] indica a probabilidade de que uma variável com distribuição normal padrão seja maior do que z, então,
+o tamanho 𝝰 deste critério de teste será dado por
+
+- **A)** 𝝰 =P[ Z > 2 ]   0,023. ✅
+- **B)** 𝝰 =P[ Z > 1,6 ]   0,054.
+- **C)** 𝝰 =P[ Z > 1,4 ]   0,081.
+- **D)** 𝝰 =P[ Z > 1,2 ]   0,115.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> O nível de significância
+>  é a probabilidade de rejeição da hipótese nula, considerando-a como verdadeira.
+> Considerando que a hipótese nula será rejeitada se a média amostral for
+> , então:
+> Essa probabilidade deve ser calculada utilizando o parâmetro indicado na hipótese nula, qual seja,
+> . Sabendo
+> que a variância da população é conhecida
+>  (o desvio padrão é
+> ) e que a amostra tem
+> tamanho
+> , temos a seguinte transformação para a normal padrão:
+> Assim, o nível de significância do teste é:
+
+### Q20 · #4001864610 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado de Roraima* · p. 80
+
+Uma amostra de tamanho 25 de uma densidade normal com média μ e variância σ² desconhecidas resultou nos seguintes
+dados:
+ = 31,2  e
+  = 96
+Deseja-se testar H₀: μ ≤ 30 versus H₁: μ > 30 usando a estatística t usual.
+Assinale a opção que indica o valor da estatística t, o critério de decisão e a correspondente decisão ao nível de significância
+de 5%.
+
+- **A)** t = 2,0 / Rejeitar H₀ se t > 2,064 / H₀ rejeitada
+- **B)** t = 1,5 / Rejeitar H₀ se t > 1,711 / H₀ não rejeitada
+- **C)** t = 1,5 / Rejeitar H₀ se t > 2,064 / H₀ não rejeitada
+- **D)** t = 3,0 / Rejeitar H₀ se t > 1,711 / H₀ rejeitada ✅
+- **E)** t = 3,0 / Rejeitar H₀ se t > 2,064 / H₀ rejeitada
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Precisamos calcular a estatística t do teste. Mas, para isso, precisamos calcular a variância amostral, dividindo a soma
+> dos quadrados fornecida por
+> :
+> E o desvio padrão amostral é a raiz quadrada:
+> Sabendo que a média amostral observada é
+>  e que a média populacional indicada na hipótese nula é
+> , temos:
+> Agora, precisamos buscar o valor tabelado da distribuição de t-Student com
+>  graus de liberdade,
+> considerando que o nível de significância é de 5%. Por se tratar de um teste unilateral, devemos buscar o valor
+> associado à probabilidade
+> . Pela tabela fornecida, verificamos que
+> .
+> Por fim, sabendo que a estatística do teste é superior ao valor tabelado, rejeitamos a hipótese nula.
+
+### Q21 · #4001041609 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
+
+*Secretaria de Estado da Fazenda do Amazonas* · p. 81
+
+Uma amostra aleatória de tamanho 16 de uma variável populacional normalmente distribuída com parâmetros desconhecidos
+será obtida para testar as seguintes hipóteses acerca do valor da média populacional:
+H₀ : μ ≤ μ₀ versus H₁: μ > μ₀.
+A estatística de teste usual mais adequada a ser usada tem, quando μ = μ₀, distribuição
+
+- **A)** N(0, 1).
+- **B)** t-student com 15 graus de liberdade. ✅
+- **C)** t-student com 16 graus de liberdade.
+- **D)** qui-quadrado com 16 graus de liberdade.
+- **E)** qui-quadrado com 15 graus de liberdade.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> n −1 = 25 −1 = 24
+> s =
+> 2
+> ​ =
+> n −1
+> ​ x
+> ​ −
+> ∑i=1
+> n
+> (
+> i
+> x)2
+> ​ =
+> 24
+> 96
+> 4
+> s =
+> ​ =
+> 4
+> 2.
+> =
+> x
+> 31,2
+> μ = 30
+> t
+> ​ =
+> c
+> ​ =
+> ​
+> ​n
+> s
+> −μ
+> x
+> ​ =
+> ​
+> ​
+> 25
+> 2
+> 31,2 −30
+> ​ =
+> ​5
+> 2
+> 1,2
+> ​ =
+> 2
+> 6
+> 3
+> n −1 = 24
+> t
+> p = P(T < t) = 0,95
+> t = 1,711
+>
+> GABARITO: LETRA B.
+> O enunciado informa que a população segue distribuição normal com parâmetros desconhecidos, ou seja, trata-se de
+> um teste para a média, com variância desconhecida, em que utilizamos a distribuição de t-Student, com n - 1 graus de
+> liberdade. Sendo o tamanho da amostra n = 16, então a estatística do teste segue distribuição de t-Student com n - 1 =
+> 15 graus de liberdade.
+> 8. (FGV/2022 – TRT/MA) Uma amostra aleatória de tamanho 144 de uma população descrita
+> por uma variável aleatória suposta normalmente distribuída com média
+>  e variância
+> apresentou os seguintes dados:
+> Assim, se queremos testar H :
+>  ≤ 50 versus H :
+>  > 50, o critério de decisão com base na
+> estatística de teste t usual, ao nível de significância de 5%, e a respectiva decisão serão:
+> a) Rejeitar H se
+>  54,02, logo não rejeitamos H .
+> b) Rejeitar H se
+>  49,12, logo rejeitamos H .
+> c) Rejeitar H se
+>  55,03, logo não rejeitamos H .
+> d) Rejeitar H se
+>  50,82, logo rejeitamos H .
+> e) Rejeitar H se
+>  53,28, logo não rejeitamos H .
+> Para essa questão, considere as tabelas constantes no final desta seção de questões,
+> fornecidas na prova.
+> Comentários:
+> Aqui temos um teste unilateral à direita para a média, com variância desconhecida (teste t), em
+> que precisamos calcular o limite crítico superior para a média amostral:
+> O enunciado fornece os seguintes dados:
+> A média indicada na hipótese alternativa é
+> ; e
+> O tamanho da amostra é
+> .
+> Ademais, a partir da soma do quadrado dos desvios, podemos calcular a variância amostral
+> μ
+> σ2
+> = 52,5,
+> ​ x −
+> = 5148
+> x
+> ∑i=1
+> 144 (
+> x)2
+> ​0 μ
+> ​1 μ
+> ​0
+> ≥
+> x
+> ​0
+> ​0
+> ≥
+> x
+> ​0
+> ​0
+> ≥
+> x
+> ​0
+> ​0
+> ≥
+> x
+> ​0
+> ​0
+> ≥
+> x
+> ​0
+> L
+> ​ =
+> Sup
+> μ + t .
+> ​
+> α
+> ​n
+> s
+> μ = 50
+> n = 144
+> s :
+> 2
+> s =
+> 2
+> ​ =
+> n −1
+> ​ x −
+> ∑i=1
+> 144 (
+> x)2
+> ​ =
+> 143
+> 5148
+> 36
+>
+> O desvio padrão amostral é a raiz quadrada desse resultado:
+> Por fim, precisamos do valor de
+>  para
+>  graus de liberdade e para um nível de
+> confiança
+> . Pela tabela fornecida, observamos que o valor de
+> está entre 1,658 e 1,645.
+> Utilizando
+>  (valor aproximado), obtemos o seguinte limite superior:
+> Assim, rejeitamos a hipótese nula se a média amostral for superior a 50,82. Considerando que a
+> média observada é
+> , que é superior ao limite máximo, rejeitamos a hipótese nula.
+> Gabarito: D
+
+### Q23 · #4000874200 · FGV Analista de Pesquisa E Informações - Estatística (FUNSAÚDE CE) 2021 · sem resposta
+
+*Fundação Regional de Saúde do Estado do Ceará (CE)* · p. 86
+
+Para testar H₀: µ ≤ 20 contra H₁: µ > 20, em que µ é a média de uma distribuição normal com variância igual a 4, uma
+amostra aleatória simples de tamanho 100 foi observada e revelou uma média amostral igual a 20, 3.
+O p-valor aproximado associado ao teste uniformemente mais poderoso de tamanho α e a respectiva decisão ao nível α =
+0,01 são, respectivamente,
+
+- **A)** 0,067 e rejeitar H₀.
+- **B)** 0,006 e não rejeitar H₀.
+- **C)** 0,067 e não rejeitar H₀. ✅
+- **D)** 0,006 e rejeitar H₀.
+- **E)** 0,344 e não rejeitar H₀.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> Aqui, temos um teste para média, com variância conhecida. O enunciado fornece os seguintes dados:
+> Variância da população
+>  (logo, o desvio padrão é
+> );
+> Tamanho da amostra
+> ;
+> Média amostral observada
+> ;
+> Parâmetro da hipótese nula:
+> .
+> Com esses dados, podemos calcular a estatística do teste:
+> O enunciado pede o p-valor, que corresponde à probabilidade de o resultado ser mais extremo do que o resultado
+> observado. Como estamos em um teste unilateral à direita, o p-valor é:
+> Pela tabela fornecida na prova, observamos que P(Z < 1,5) = 0,9332, que é complementar à probabilidade desejada:
+> Para o nível de significância
+> , temos
+> , conforme ilustrado a seguir:
+> σ =
+> 2
+> 4
+> σ =
+> ​ =
+>  σ2
+> ​ =
+> 4
+> 2
+> n = 100
+> =
+> x
+> 20,3
+> μ = 20
+> z =
+> ​ =
+> ​
+> ​n
+> σ
+> −μ
+> x
+> ​ =
+> ​
+> ​
+> 100
+> 2
+> 20,3 −20
+> ​ =
+> ​
+> 10
+> 2
+> 0,3
+> ​ =
+> 0,2
+> 0,3
+> 1,5
+> p = P(Z > 1,5)
+> p = P(Z > 1,5) = 1 −0,9332 = 0,0668 ≅0,067
+> α = 0,01
+> p > α
+>
+> Nessa situação, não rejeitamos a hipótese nula.
+> 14.5 Testes de Hipóteses para Proporções
+> Agora, veremos os testes de hipóteses para proporções, utilizada para populações que seguem
+> distribuições de Bernoulli (em que cada elemento é categorizado em sucesso ou fracasso), com
+> proporção  desconhecida.
+> Para iniciar o teste para a proporção, é feita uma suposição a respeito da proporção
+> populacional  (hipótese nula), a qual será testada a partir da proporção amostral observada .
+> A estatística do teste pode ser calculada pela fórmula da transformação para a normal padrão
+> para uma amostra suficientemente grande (aproximação baseada no Teorema do Limite
+> Central):
+> O
+>  corresponde à proporção
+>  observada na amostra.
+> A
+>  é o parâmetro indicado na hipótese nula
+> .
+> Para calcular o desvio padrão da distribuição, precisamos da variância populacional, dada por:
+> Em que
+> . A variância da proporção amostral é dada pela razão entre a variância da
+> proporção populacional e o tamanho da amostra:
+> 
+> Para assistir ao vídeo correspondente, acesse o LDI.
+> Testes de Hipóteses para Proporções
+> p
+> Teste para a Proporção de uma População
+> p
+> ​p
+> z =
+> ​
+> desvio padr o da distribui
+> ​ o
+> a~
+> c¸a˜
+> valor da distribui
+> ​ o −m dia da distribui
+> ​ o
+> c¸a˜
+> eˊ
+> c¸a˜
+> valor da distribui
+> ​ o
+> c¸a˜
+> ​p
+> m dia da distribui
+> ​ o
+> eˊ
+> c¸a˜
+> p
+> V (p) = p.q
+> q = 1 −p
+>
+> Em que
+>  é o tamanho da amostra.
+> Por fim, o
+>  é a raiz quadrada da variância da proporção
+> amostral:
+> Portanto, a estatística do teste é dada por:
+> Por exemplo, vamos considerar uma grande empresa que alega ter o mesmo número de
+> homens e mulheres dentre os seus colaboradores, ou seja, que a proporção de homens seja de
+> […]
+
+### Q25 · #4001425854 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJ SE) 2023 · sem resposta
+
+*Tribunal de Justiça do Estado de Sergipe* · p. 96
+
+Um fabricante garante que, no mínimo, 95% de seus produtos estão dentro das especificações. Na dúvida, um auditor testa
+200 peças e detecta 17 defeituosas.
+A 5% de significância, ele conclui que a alegação do fabricante é:
+Obs: Por aproximação e simplificação rejeita-se a hipótese nula para estatísticas maiores que 2, em módulo.
+
+- **A)** provavelmente falsa; ✅
+- **B)** certamente falsa;
+- **C)** provavelmente verdadeira;
+- **D)** certamente verdadeira;
+- **E)** impossível de ser verificada.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> Para concluirmos se a afirmação do fabricante é verdadeira ou falsa, conduzimos um teste de hipóteses para a
+> proporção e calculamos a estatística do teste:
+> Sendo
+> , que é o desvio padrão da proporção amostral.
+> O enunciado informa que 95% dos produtos estão dentro da especificação, que corresponde à hipótese nula. Assim,
+> considerando essa hipótese, a proporção de defeito é p = 0,05 e a de não defeito é q = 0,95. Sabendo que o tamanho
+> da amostra é n = 200, o desvio padrão da proporção amostral é:
+> E a proporção de defeito encontrada na amostra é:
+> Portanto, a estatística da amostra é aproximadamente:
+> p = 90%
+> z =
+> ​
+> σ
+> ​p
+> ​−p
+> p
+> σ
+> ​ =
+> p
+> ​
+> ​
+> n
+> p.q
+> σ
+> ​ =
+> p
+> ​ =
+> ​
+> n
+> p.q
+> ​ =
+> ​
+> 200
+> 0,05 × 0,95
+> ​ =
+> ​
+> 200
+> 0,0475
+> ​ ≅
+> ​
+> 100
+> 0,02375
+> ​ =
+> 10
+> 0,15
+> 0,015
+> ​ =
+> p
+> ​ =
+> 200
+> 17
+> 0,085
+> z ≅
+> ​ =
+> 0,015
+> 0,085 −0,05
+> ​ ≅
+> 0,015
+> 0,035
+> 2,3
+>
+> Que é maior que o limite crítico, igual a 2. Assim, concluímos que a hipótese nula (afirmação do fabricante) é
+> provavelmente falsa.
+
+### Q26 · #4001425827 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJ SE) 2023 · sem resposta
+
+*Tribunal de Justiça do Estado de Sergipe* · p. 97
+
+Em um período histórico, verificou-se que dos 10 mil processos semelhantes julgados por diversos julgadores, 8 mil tiveram a
+liminar concedida a favor.
+Considerando a normalidade dentro de um intervalo de 3 desvios padrões, se um determinado julgador concedeu 780
+liminares a favor entre os 900 processos julgados por ele, pode-se inferir, estatisticamente, que o julgador:
+
+- **A)** está sobrecarregado;
+- **B)** concede liminares abaixo da média;
+- **C)** concede mais liminares que qualquer outro julgador;
+- **D)** concede liminares aleatoriamente com probabilidade de 50%;
+- **E)** concede liminares acima do normal. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> Essa questão trabalha com intervalo de confiança para a proporção. A proporção padrão das liminares concedidas é p
+> = 80% = 0,8, enquanto a proporção observada para determinado julgador é:
+> Para verificar se esse resultado está dentro do limite esperado, considerando a hipótese nula como premissa,
+> calculamos o limite crítico superior:
+> Em que
+>  é o desvio padrão da proporção amostral. Sabendo que n = 900, temos:
+> Considerando o valor crítico z = 3, o limite superior é:
+> Como a proporção do julgador supera o limite crítico superior, concluímos que a proporção de liminares que ele
+> concede é maior do que 80% (acima do normal).
+> ​ =
+> p
+> ​ ≅
+> 900
+> 780
+> 0,87
+> L
+> ​ =
+> Sup
+> p + z.σ
+> ​
+> ​p
+> σ
+> ​ =
+> ​p
+> ​
+> ​
+> n
+> p.q
+> σ
+> ​ =
+> ​p
+> ​ =
+> ​
+> n
+> p.q
+> ​ =
+> ​
+> 900
+> 0,8 × 0,2
+> ​ =
+> ​
+> 900
+> 0,16
+> ​
+> 30
+> 0,4
+> L
+> =
+> Sup
+> 0,8 + 3 ×
+> ​ =
+> 30
+> 0,4
+> 0,8 + 0,04 = 0,84
+
+### Q27 · #4001244071 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
+
+*Tribunal Regional do Trabalho do Maranhão (16ª Região)* · p. 98
+
+Atenção: tabelas das distribuições Normal-padrão e t-Student encontram-se abaixo. Use-as, se precisar.
+Distribuição t de Student
+Para testar se a proporção p de pessoas infectadas pela dengue já é superior a 10%, num dado momento, uma amostra
+aleatória simples de 400 pessoas será observada e será usado o critério de decisão que decide por p > 10% se ao menos 48
+pessoas estiverem infectadas.
+
+O nível de significância associado a esse critério é aproximadamente igual a
+
+- **A)** 0,01.
+- **B)** 0,02.
+- **C)** 0,05.
+- **D)** 0,09. ✅
+- **E)** 0,12.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Essa questão trabalha com o teste para a proporção, em que as hipóteses são:
+> O enunciado informa que, se pelo menos 48 pessoas, da amostra de 400 pessoas, estiverem infectadas, ficará decido
+> que p > 10%. Em outras palavras, o limite crítico para a proporção amostral é:
+> Utilizando a aproximação à distribuição normal, haja vista o tamanho da amostra, temos a seguinte transformação para
+> a normal padrão, sabendo que
+> , logo
+> , e que
+> :
+> Assim, o nível de significância, isto é, a probabilidade de obter uma proporção amostral que nos leva à rejeição da
+> hipótese nula, dado que a verdadeira proporção populacional é
+> , corresponde a:
+> Pela tabela fornecida, observamos que
+> . A probabilidade desejada é complementar:
+
+### Q30 · #4001635575 · FGV Estatístico (SES-MT) 2024 · sem resposta
+
+*Secretaria de Estado de Saúde de Mato Grosso* · p. 106
+
+Para testar H₀: p = 0,1 versus H₁: p = 0,5, em que p é a probabilidade de “sucesso” de uma distribuição Bernoulli(p),
+será obtida uma amostra aleatória simples de tamanho n = 5 e será usado o critério que rejeita H₀ se o número de “sucessos”
+na amostra for maior ou igual a 1.
+Assim, a probabilidade de erro tipo I com esse critério é aproximadamente igual a
+
+- **A)** 0,22.
+- **B)** 0,41. ✅
+- **C)** 0,48.
+- **D)** 0,50.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA B.
+> O erro tipo I corresponde à rejeição da hipótese nula, sendo ela verdadeira. Sabendo que essa hipótese será rejeitada
+> se o número de sucessos for maior ou igual a 1, então:
+> Considerando como probabilidade de sucesso o parâmetro indicado na hipótese nula, qual seja,
+> .
+> Essa probabilidade pode ser calculada pela probabilidade complementar:
+> Considerando que o tamanho da amostra é
+> , então a probabilidade de não obter sucesso algum é:
+> E a probabilidade do erro tipo I é complementar:
+> Questões Comentadas – FGV
+> Testes para a Distribuição Binomial
+> α = P(X ≥1)
+> p = 0,1
+> α = 1 −P(X < 1) = 1 −P(X = 0)
+> n = 5
+> P(X = k) = C
+> ​ ×
+> n,k
+> p ×
+> k
+> (1 −p)n−k
+> P(X = 0) = C
+> ​ ×
+> 5,0
+> 0,1 ×
+> 0
+> 0,9 =
+> 5
+> 0,9 ≅
+> 5
+> 0,59
+> α = 1 −0,59 = 0,41
+
+### Q31 · #4001809926 · FGV Analista em Gestão Pública - Estatístico (Pref Vitória/ES) 2024 · sem resposta
+
+*Prefeitura de Vitória (ES)* · p. 107
+
+Para testar a hipótese nula de que uma proporção populacional p de sucessos é menor ou igual a 0,5 contra a hipótese
+alternativa de que p é maior do que 0,5, uma amostra aleatória simples de tamanho 100 será observada e o critério que rejeita
+a hipótese nula se a proporção de sucessos amostral for maior do que 0,64 será usado.
+A probabilidade de erro tipo I máxima com esse critério é aproximadamente igual a
+
+- **A)** P [ Z > 3,1 ] (= 0,001)
+- **B)** P [ Z > 2,8 ] (= 0,0026) ✅
+- **C)** P [ Z > 2,5 ] (= 0,0062)
+- **D)** P [ Z > 2,0 ] (= 0,0228)
+- **E)** P [ Z > 1,8 ] (= 0,0359)
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA B.
+> Essa questão trabalha com a distribuição binomial, mas como a amostra é grande, considera a sua aproximação à
+> distribuição normal.
+> Para calcular o erro tipo I, consideramos o parâmetro indicado na hipótese nula, qual seja, p = 0,5. Sabendo que a
+> amostra tem tamanho n = 100, a média e a variância dessa distribuição é:
+> E o desvio padrão é a raiz quadrada disso:
+> A hipótese nula será rejeitada se a proporção de sucessos for maior que 0,64, ou seja, se forem observados mais que
+> 64 sucessos, na amostra de 100 elementos. Assim, o erro tipo I é a probabilidade de isso ocorrer, considerando a
+> hipótese nula como premissa:
+> Considerando a aproximação da binomial à normal, temos a seguinte transformação para a normal padrão:
+> E(X) = n × p = 100 × 0,5 = 50
+> Var(X) = n × p × (1 −p) = 100 × 0,5 × (1 −0,5) = 100 × 0,5 × 0,5 = 25
+> σ = 5
+> α = P(X > 64)
+> z =
+> ​ =
+> σ
+> x −μ
+> ​ =
+> 5
+> 64 −50
+> ​ =
+> 5
+> 14
+> 2,8
+>
+> Portanto, a probabilidade do erro tipo I é:
+
+### Q32 · #4001270246 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
+
+*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 108
+
+Uma amostra aleatória simples de tamanho 10 de uma densidade Bernoulli (p) será observada para testar Hᵒ: p ≤ 0,5 versus H₁
+: p > 0,5 e será usado o critério que rejeita Hₒ se o número de “sucessos” na amostra for maior do que 7.
+A probabilidade de erro tipo I máxima com esse critério é aproximadamente igual a
+
+- **A)** 0,001.
+- **B)** 0,01.
+- **C)** 0,05. ✅
+- **D)** 0,1.
+- **E)** 0,2.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> Essa questão trabalha com o teste para a distribuição binomial e pede a probabilidade do erro tipo I, que é a
+> probabilidade de rejeitar a hipótese nula, sendo ela verdadeira. Considerando que a hipótese nula é rejeitada se houver
+> mais de 7 sucessos na amostra de tamanho
+> , a probabilidade do erro tipo I é:
+> Em que a probabilidade de obter  sucessos é dada por:
+> Considerando a probabilidade de sucesso indicada na hipótese nula
+>  (logo,
+> ), temos:
+> E a soma é:
+> Essa expressão pode ser reescrita como:
+> α = P(Z > 2,8)
+> n = 10
+> α = P(X > 7) = P(X = 8) + P(X = 9) + P(X = 10)
+> k
+> P(X = k) = C
+> ​ ×
+> n,k
+> p ×
+> k
+> qn−k
+> p = 0,5
+> q = 1 −p = 0,5
+> P(X = 8) = C
+> ​ ×
+> 10,8
+> 0,5 ×
+> 8
+> 0,5 =
+> 2
+> ​ ×
+> (10 −8)! × 8!
+> 10!
+> 0,5
+> =
+> 10
+> ​ ×
+> 2
+> 10 × 9
+> 0,5
+> =
+> 10
+> 45 × 0,510
+> P(X = 9) = C
+> ​ ×
+> 10,9
+> 0,5 ×
+> 9
+> 0,5 =
+> 1
+> ​ ×
+> (10 −9)! × 9!
+> 10!
+> 0,5
+> =
+> 10
+> 10 × 0,510
+> P(X = 10) = C
+> ​ ×
+> 10,10
+> 0,5
+> ×
+> 10
+> 0,5 =
+> 0
+> ​ ×
+> (10 −10)! × 0!
+> 10!
+> 0,5
+> =
+> 10
+> 1 × 0,510
+> α = P(X > 7) = 45 × 0,5
+> +
+> 10
+> 10 × 0,5
+> +
+> 10
+> 1 × 0,5
+> =
+> 10
+> 56 × 0,510
+>
+> |k e y -ite m-1| 14.7 Testes de Hipóteses para a Variância
+> Nos testes de hipóteses para a variância, verificamos se a variância indicada na hipótese
+> inicial
+>  deve ser rejeitada ou não, com base na variância amostral observada
+> .
+> Para esse teste, consideramos que o estimador da variância
+> , multiplicado pelo fator
+> , segue uma distribuição qui-quadrado com
+>  graus de liberdade.
+> Assim, a estatística do teste é:
+> Em que
+>  é o tamanho da amostra.
+> A variância amostral é calculada como:
+> E o valor da variância populacional
+>  é o parâmetro indicado na hipótese nula.
+> Por exemplo, supondo que a hipótese nula seja de que a variância populacional é
+> e que, a partir de uma amostra de tamanho
+> , tenha sido observada a variância amostral
+> .
+> A estatística desse teste é:
+> Esse valor deve ser comparado ao valor crítico tabelado da distribuição qui-quadrado
+> ,
+> considerando o nível de significância
+>  desejado, o tipo de teste (bilateral ou unilateral) e o
+> número de graus de liberdade
+> .
+> Uma diferença relevante em relação aos outros testes de hipóteses é que a distribuição qui-
+> quadrado é positiva e assimétrica. Assim, o limite superior tabelado é diferente do limite
+> α = 56 ×
+> ​
+> =
+> (2
+> 1)
+> 10
+> ​ =
+> 210
+> 56
+> ​ ≅
+> 1024
+> 56
+> 0,05
+> Testes de Hipóteses para a Variância
+> σ2
+> s2
+> s2
+> ​
+> ( σ2
+> n −1)
+> n −1
+> ​
+> X
+> ​ =
+> n−1
+> 2
+> ​
+> s
+> (
+> σ2
+> n −1)
+> 2
+> ​
+> n
+> s =
+> 2
+> ​
+> n −1
+> ​(X
+> ​ −
+> )
+> ∑i=1
+> n
+> i
+> X
+> 2
+> σ2
+> H
+> ​ :
+> o
+> σ =
+> 2
+> 2
+> n = 5
+> s =
+> 2
+> 3
+> X
+> ​ =
+> 5−1
+> 2
+> ​
+> ×
+> (
+> 2
+> 5 −1)
+> 3 = 2 × 3 = 6
+> X
+> ​
+> C
+> 2
+> α
+> n −1
+>
+> inferior tabelado, diferentemente dos outros testes, em que ambos apresentavam o mesmo
+> módulo.
+> […]
+
+### Q33 · #4001068123 · FGV Analista Judiciário - Área Apoio Especializado - Análise de Dados (TJDFT) 2022 · sem resposta
+
+*Tribunal de Justiça do Distrito Federal e dos Territórios* · p. 120
+
+Um analista é contratado para analisar dados de volume de suco de laranja produzido em duas fábricas da mesma empresa.
+Suponha que sejam medidos 16 lotes na fábrica A e 61 lotes na fábrica B, e que as médias amostrais tenham sido A_bar = 104
+e B_bar = 112, com somas de desvios quadráticos em relação à média S^2_A = 40.000 e S^2_B = 100.000, respectivamente.
+A chefia quer saber se uma fábrica tem menor variabilidade em relação à outra.
+O teste a ser usado e o valor da sua estatística de teste são, respectivamente:
+
+- **A)** teste T e o valor da estatística é -1.6;
+- **B)** teste T e o valor da estatística é -0.8;
+- **C)** teste F e o valor da estatística é -0.8;
+- **D)** teste F e o valor da estatística é 0.8;
+- **E)** teste F e o valor da estatística é 1.6. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> O objetivo do teste descrito no enunciado é comparar a variabilidade de uma população em relação à outra. Para
+> isso, utilizamos o teste F, pois segue distribuição de F-Snedecor.
+> Sob a hipótese nula
+> , a estatística do teste consiste na razão entre as variâncias amostrais:
+> Por sua vez, a variância amostral é a razão entre a soma dos quadrados e
+> :
+> Embora o enunciado tenha representado por
+> , foram fornecidas as somas dos desvios quadráticos em relação à
+> média, ou seja,
+> .
+> Assim, precisamos calcular as variâncias amostrais, dividindo cada resultado por
+> .
+> Em relação à amostra A, temos
+>  e
+> , logo a variância amostral é:
+> Em relação à amostra B, temos
+>  e
+> , logo a variância amostral é:
+> E a estatística é a razão:
+> H
+> ​ :
+> 0
+> σ
+> ​ =
+> A
+> 2
+> σ
+> ​
+> B
+> 2
+> F =
+> ​
+> s
+> ​
+> B
+> 2
+> s
+> ​
+> A
+> 2
+> n −1
+> s =
+> 2
+> ​
+> n −1
+> ​(X
+> ​ −
+> )
+> ∑i=1
+> n
+> i
+> X
+> 2
+> S2
+> ​(X
+> ​ −
+> )
+> ∑i=1
+> n
+> i
+> X
+> 2
+> n −1
+> ​(X
+> ​ −
+> ) =
+> ∑i=1
+> n
+> ​
+> A
+> i
+> X
+> 2
+> 40.000
+> n
+> ​ =
+> A
+> 16
+> s
+> ​ =
+> A
+> 2
+> ​ =
+> 16 −1
+> 40.000
+> ​
+> 15
+> 40.000
+> ​(X
+> ​ −
+> ) =
+> ∑i=1
+> n
+> ​
+> B
+> i
+> X
+> 2
+> 100.000
+> n
+> ​ =
+> B
+> 61
+> s
+> ​ =
+> B
+> 2
+> ​ =
+> 61 −1
+> 100.000
+> ​
+> 60
+> 100.000
+>
+> 14.7.1 Questões Comentadas - FGV
+
+### Q34 · #4001042799 · FGV Especialistas em Saúde - Estatístico (Pref Manaus/AM) 2021 · sem resposta
+
+*Prefeitura de Manaus (AM)* · p. 121
+
+Para testar se as variâncias de duas variáveis X e Y normalmente distribuídas e independentes são iguais, uma amostra
+aleatória de tamanho 10 de X, e uma de tamanho 17 de Y foram obtidas e mostraram os seguintes resultados:
+O valor da estatística adequada a ser usada para esse teste é aproximadamente igual a
+
+- **A)** 1,52. ✅
+- **B)** 1,86.
+- **C)** 2,38.
+- **D)** 2,55.
+- **E)** 3,12.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> Essa questão trabalha com o teste de comparação de variâncias, em que desejamos verificar se as variâncias são iguais
+> ou diferentes. A estatística desse teste, sob a hipótese nula de que as variâncias são iguais,
+> , é dada
+> por:
+> Em que
+>  são as variâncias amostrais, calculadas como:
+> O enunciado forneceu as somas dos quadrados
+>  e os tamanhos amostrais
+> , para cada variável. Para
+> X, temos:
+> Para Y, temos:
+> Logo, a estatística do teste é:
+
+### Q35 · #4001947707 · FGV Auditor Substituto de Conselheiro (TCE RR) 2025 · sem resposta
+
+*Tribunal de Contas do Estado de Roraima* · p. 131
+
+Sobre noções básicas de estimação e testes de hipóteses, considere as afirmativas a seguir.
+I. Em uma estimação pontual, o objetivo é determinar um único valor numérico como melhor estimativa do parâmetro
+populacional, como a média ou a proporção.
+II. Um intervalo de confiança fornece uma estimativa por intervalo para o parâmetro populacional, acompanhada de um nível
+de confiança que indica a probabilidade de o intervalo conter o verdadeiro valor do parâmetro.
+III. Em um teste de hipóteses, a hipótese nula (H₀) é não rejeitada se a probabilidade p-valor for maior que o nível de
+significância (𝝰).
+IV. O erro tipo I ocorre quando a hipótese nula (H₀) é não rejeitada, mas na verdade deveria ter sido rejeitada.
+Estão corretas as afirmativas
+
+- **A)** I e II, apenas.
+- **B)** I, III e IV, apenas.
+- **C)** II, III e IV, apenas.
+- **D)** I, II e III, apenas. ✅
+- **E)** I, II, III e IV.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Questões Comentadas - FGV
+> p-valor
+>
+> Vamos analisar as afirmativas. Em relação à afirmativa I, na estimação pontual, calcula-se uma estimativa, ou seja, um
+> único valor numérico para estimar o parâmetro populacional. Além disso, a média e a proporção são realmente
+> exemplos de parâmetros populacionais. Portanto, a afirmativa I está correta.
+> Em relação à afirmativa II, um intervalo de confiança é um intervalo utilizado para estimar o parâmetro populacional
+> desconhecido, indicando a precisão da estimativa. O intervalo é realmente associado a um nível de confiança, que
+> indica a probabilidade de o intervalo conter o verdadeiro valor do parâmetro. Portanto, a afirmativa II está correta.
+> Em relação à afirmativa III, o p-valor é a probabilidade de o resultado ser tão ou mais extremo do que o valor
+> observado, considerando como premissa a hipótese nula. Assim, quanto menor o p-valor, menores são as chances de a
+> hipótese nula ser verdadeira. Decidimos rejeitá-la quando o p-valor for menor que o nível de significância do teste.
+> Logo, quando o p-valor for maior que o nível de significância, não rejeitamos a hipótese nula. Portanto, a afirmativa III
+> está correta.
+> Em relação à afirmativa IV, o erro tipo I (cuja probabilidade é igual ao nível de significância) ocorre quando rejeitamos
+> a hipótese nula, quando ela é verdadeira. Portanto, a afirmativa IV está errada.
+
+### Q36 · #4001987426 · FGV Auditor de Controle Externo - Ciências Atuariais (TCE RR) 2025 · sem resposta
+
+*Tribunal de Contas do Estado de Roraima* · p. 132
+
+Com relação aos conceitos de estimação e testes de hipóteses, avalie as afirmativas a seguir e assinale (V) para a afirmativa
+verdadeira e (F) para a falsa.
+( ) A estimativa pontual é obtida por meio de um intervalo de confiança que contém o valor estimado do parâmetro
+populacional com uma certa probabilidade, como 95%.
+( ) O erro tipo I ocorre quando rejeitamos a hipótese nula (H₀) quando, na verdade, ela é verdadeira.
+( ) No teste de hipóteses, a hipótese alternativa (H₁) é aceita sempre que o valor p-valor é maior que o nível de significância (
+).
+As afirmativas são, respectivamente,
+
+- **A)** V – V – V.
+- **B)** V – V – F.
+- **C)** V – F – F.
+- **D)** F – V – F. ✅
+- **E)** F – F – F.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Vamos analisar as afirmativas. Em relação à afirmativa I, a estimativa pontual infere a respeito do parâmetro
+> populacional, por meio de um único valor. Quando construímos um intervalo de confiança, temos a estimação
+> intervalar. Logo, a afirmativa I é FALSA.
+> Em relação à afirmativa II, o erro tipo I, de fato, ocorre quando rejeitamos a hipótese nula, quando ela é verdadeira.
+> Logo, a afirmativa II é VERDADEIRA.
+> Em relação à afirmativa III, rejeitamos a hipótese nula (o que corresponde à aceitação da hipótese alternativa) sempre
+> que o p-valor for menor que o nível de significância. Logo, a afirmativa III é FALSA.
+
+### Q37 · #4001995546 · FGV Auditor de Controle Externo - Tecnologia com Especialidade em Análise de Dados (TCE RR) 2025 · sem resposta
+
+*Tribunal de Contas do Estado de Roraima* · p. 133
+
+Com relação às afirmativas a seguir sobre inferência estatística, avalie as afirmativas a seguir e assinale (V) para a afirmativa e
+(F) para a falsa.
+( ) O p-valor indica a probabilidade de que a hipótese nula seja verdadeira, com base nos dados observados.
+( ) O teste de hipótese presume que a negação da hipótese nula é verdadeira, cria um modelo para isso e testa se o efeito
+observado é plausível dentro de um intervalo de confiança.
+( ) Em um teste de hipótese, se a hipótese alternativa contém o símbolo maior que (“>”), então tem-se um teste unilateral à
+esquerda.
+As afirmativas são, respectivamente,
+
+- **A)** F – V – F.
+- **B)** F – F – V.
+- **C)** V – V – V.
+- **D)** V – F – F.
+- **E)** F – F – F. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> Vamos analisar as afirmativas. Em relação à afirmativa I, o p-valor é a probabilidade de o resultado ser tão ou mais
+> extremo do que o valor observado, considerando como premissa que a hipótese nula é verdadeira; e não a
+> probabilidade de a hipótese nula ser verdadeira. Logo, a afirmativa I é FALSA.
+> Em relação à afirmativa II, o teste de hipótese presume que a hipótese nula é verdadeira, ou seja, ele não presume a
+> negação da hipótese nula. Logo, a afirmativa II é FALSA.
+> Em relação à afirmativa III, quando a hipótese alternativa contém o símbolo ">", a região crítica fica à direita. Nesse
+> caso, temos um teste unilateral à direita. Logo, a afirmativa III é FALSA.
+
+### Q38 · #4001270199 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
+
+*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 134
+
+Para testar Hₒ: P > 0,5 versus H₁: P ≤ 0,5 será usado o critério usual baseado na proporção de sucessos amostral.
+Observada uma amostra aleatória de tamanho 225, verificou-se uma proporção de sucessos amostral aproximadamente igual
+a 46%. O p-valor associado a esse critério é, então, aproximadamente igual a
+
+- **A)** 0,01.
+- **B)** 0,05.
+- **C)** 0,09.
+- **D)** 0,12. ✅
+- **E)** 0,15.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> O p-valor é a probabilidade de o resultado do teste ser mais extremo que o resultado obtido, considerando a hipótese
+> nula como premissa. Sabendo que a proporção amostral observada foi
+>  e que o teste é unilateral à esquerda,
+> temos:
+> Para calcular essa probabilidade, vamos utilizar a transformação para a normal padrão, sabendo que a proporção
+> indicada na hipótese nula é
+>  (logo,
+> ):
+> Pela tabela normal padrão, observamos que
+> . A probabilidade complementar é:
+> Pela simetria da normal padrão, temos:
+> Que é justamente a probabilidade desejada.
+
+### Q40 · #4000991070 · FGV Auditor Federal de Controle Externo - Área de Controle Externo (TCU) 2021 · sem resposta
+
+*Tribunal de Contas da União* · p. 149
+
+Numa empresa com 100 funcionários, todos foram perguntados a respeito de suas preferências sobre trabalho remoto
+ou presencial. Dos funcionários de 18 a 39 anos, 40% preferem trabalho presencial. Dos funcionários acima de 40 anos,
+40% mostraram preferência pelo remoto. Dos 100 funcionários, 50 têm mais de 40 anos. O presidente da empresa está
+interessado em saber se a preferência por trabalho remoto é independente da categoria de idade (18 a 39 e acima de 40
+anos).
+O teste a ser usado pelo presidente e o valor da estatística de teste são, respectivamente:
+
+- **A)** teste T e o valor da estatística é 4;
+- **B)** teste T e o valor da estatística é 0;
+- **C)** teste chi-quadrado e o valor da estatística é 4/5;
+- **D)** teste chi-quadrado e o valor da estatística é 4; ✅
+- **E)** teste chi-quadrado e o valor da estatística é 0.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> O enunciado informa as preferências em relação a 2 tipos de trabalho (remoto e presencial) de funcionários divididos
+> em 2 categorias de idade (abaixo de 40 anos e acima de 40 anos). Para verificar se a preferência pelo tipo de trabalho
+> é independente da categoria de idade, fazemos um teste qui-quadrado (ou chi-quadrado) de independência.
+> Para calcularmos a estatística do teste, vamos primeiro inserir os dados fornecidos na seguinte tabela, considerando
+> que há 100 funcionários no total, dos quais 50 têm mais de 40 anos (logo, 50 têm menos de 40 anos):
+> O enunciado informa que 40% dos funcionários com menos de 40 anos preferem o trabalho presencial. Ou seja,
+> 40% x 50 = 20 funcionários nessa categoria preferem o trabalho presencial. Os demais (os outros 30) preferem o
+> trabalho remoto.
+> Ademais, 40% dos funcionários com mais de 40 anos preferem o trabalho remoto. Ou seja, 20 funcionários nessa
+> categoria preferem o trabalho remoto e 30 preferem o trabalho presencial. Inserindo esses dados, temos:
+>
+> Em seguida, calculamos o valor esperado de cada campo, que corresponde ao produto do total da linha com o total
+> da coluna, dividido pelo número total de funcionários. Como os totais são todos iguais, o valor esperado de todos os
+> campos é:
+> Agora, calculamos a razão entre o quadrado do desvio e o valor esperado para cada campo. Para o campo da primeira
+> linha e primeira coluna, temos:
+> Vale observar que os desvios em relação ao valor esperado (E = 25) é igual a 5, em módulo, para todos os campos.
+> Assim, essa razão será igual a 1 para todos os campos.
+> E a estatística do teste que consiste na soma desses resultados:
+> Já encontramos a resposta da questão, mas vale reforçar que devemos comparar a estatística do teste com o valor
+> indicado na tabela da distribuição qui-quadrado com k = (L - 1).(C - 1) = 1x1 = 1 grau de liberdade.
+
+### Q42 · #4001622771 · FGV Técnico de Nível Superior - Estatístico - Estatística (TJ MS) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado de Mato Grosso do Sul* · p. 158
+
+A suposição ou característica desejável no teste qui-quadrado de independência é:
+
+- **A)** observações interdependentes;
+- **B)** presença de missing values (valores ausentes);
+- **C)** seleção aleatória dos elementos; ✅
+- **D)** tamanho amostral reduzido;
+- **E)** variáveis contínuas.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> O teste qui-quadrado considera os seguintes pressupostos de validade:
+> i) Os dados são aleatórios e representativos da população;
+> ii) As variáveis estudadas são categóricas e não numéricas;
+> iii) Não deve haver valores esperados muito baixos; e
+> iv) A quantidade de valores esperados menores que 5 não deve ser grande.
+> Dentre as alternativas, a única que indica um dos pressupostos acima é a alternativa C - seleção aleatória dos
+> elementos.
+
+### Q43 · #4001864801 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado de Roraima* · p. 158
+
+Para testar a hipótese nula de que as probabilidades de classificação em cinco classes são todas igualmente prováveis, uma
+amostra de 200 indivíduos mostrou os seguintes resultados:
+
+O valor da estatística qui-quadrado usual sob a hipótese nula é igual a
+
+- **A)** 8.
+- **B)** 9.
+- **C)** 10. ✅
+- **D)** 11.
+- **E)** 12.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> Aqui, temos um teste de aderência, que verifica se os dados seguem determinadas proporções, no caso, de que as
+> probabilidades são todas iguais. Considerando que o tamanho total da amostral é de 200 indivíduos e que há 5
+> classes, então, o número esperado de indivíduos para cada classe é:
+> E a estatística do teste qui-quadrado é dada por:
+
+### Q45 · #4001425897 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJ SE) 2023 · sem resposta
+
+*Tribunal de Justiça do Estado de Sergipe* · p. 160
+
+Para se testar a independência entre dois atributos, dados amostrais serão organizados em uma tabela de contingência. O
+atributo A tem seis classes e o atributo B tem cinco.
+Se a amostra é suficientemente grande, será usada então uma estatística de teste que tem, sob a hipótese de independência,
+distribuição:
+
+- **A)** qui-quadrado com 20 graus de liberdade; ✅
+- **B)** qui-quadrado com 30 graus de liberdade;
+- **C)** t de student com 20 graus de liberdade;
+- **D)** t de student com 30 graus de liberdade;
+- **E)** normal.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> Para testar a independência entre dois atributos, utilizamos o teste qui-quadrado de independência, que segue
+> distribuição qui-quadrado. O número de graus de liberdade é dado por:
+> Em que L é o número de linhas e C é o número de colunas da tabela de contingência. O enunciado informa que o
+> atributo A tem 6 classes e o atributo B tem 5 classes, logo, temos L = 6 e C = 5 (ou vice-versa). Assim, o número de
+> graus de liberdade é:
+
+### Q46 · #4001041833 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
+
+*Secretaria de Estado da Fazenda do Amazonas* · p. 161
+
+Para se testar a independência entre dois atributos, dados amostrais serão organizados em uma tabela de contingência. O
+atributo A tem seis classes, o atributo B tem cinco.
+Se a amostra á suficientemente grande, será usada então uma estatística de teste que tem, sob a hipótese de independência,
+distribuição
+
+- **A)** qui-quadrado com 30 graus de liberdade.
+- **B)** qui-quadrado com 20 graus de liberdade. ✅
+- **C)** normal padrão.
+- **D)** F-Snedecor com 5 graus de liberdade no numerador e 6 no denominador.
+- **E)** F-Snedecor com 4 graus de liberdade no numerador e 5 no denominador.
+
+Gabarito: **B**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA B.
+> Para testar a independência entre 2 atributos, utilizamos o teste qui-quadrado de independência. O número de graus
+> de liberdade é dado por:
+> Em que L é o número de linhas e C é o número de colunas da tabela de contingência. O enunciado informa que o
+> atributo A tem 6 classes e o atributo B tem 5 classes, logo, temos L = 6 e C = 5 (ou vice-versa). Assim, o número de
+> graus de liberdade é:
+> k = (L −1).(C −1)
+> k = (6 −1).(5 −1) = 5 × 4 = 20
+> k = (L −1).(C −1)
+
+### Q48 · #4001244034 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
+
+*Tribunal Regional do Trabalho do Maranhão (16ª Região)* · p. 165
+
+Atenção: tabelas das distribuições Normal-padrão e t-Student encontram-se abaixo. Use-as, se precisar.
+Distribuição t de Student
+
+Para testar a independência entre dois atributos, 400 pessoas foram classificadas de acordo com sexo e opinião em relação a
+certa proposta da prefeitura. Os resultados observados estão na tabela de contingências a seguir.
+O valor da estatística de teste qui-quadrado usual para esses dados é aproximadamente igual a
+
+- **A)** 1,07. ✅
+- **B)** 1,56.
+- **C)** 2,24.
+- **D)** 2,56.
+- **E)** 3,02.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> A medida denominada qui-quadrado, representada por
+> , é calculada por meio da expressão:
+> X 2
+> X =
+> 2
+> ​
+> ​
+> ​
+> ∑j=1
+> c
+> ∑i=1
+> l
+> Eij
+> (O
+> ​ −E
+> ​)
+> ij
+> ij
+> 2
+>
+> Essa medida é utilizada para avaliar possíveis discrepâncias entre as frequências observadas e esperadas. Essa fórmula
+> nos mostra que quanto maior for a discrepância entre as frequências observadas empiricamente (O) e as frequências
+> esperadas (E), maior será a estatística.
+> O enunciado nos forneceu as frequências observadas, precisamos, então, calcular as frequências esperadas. Para isso,
+> basta multiplicarmos o total da linha pelo total da coluna e dividirmos pelo total geral. Assim, para a primeira linha,
+> temos as seguintes frequências esperadas:
+> Para a segunda linha, temos:
+> Para encontrarmos o valor de
+> , calculamos as diferenças entre as frequências observadas e esperadas, (
+> );
+> elevamos ao quadrado,
+> ; dividimos esse valor pelo esperado
+> ; e somamos os quocientes para todas as
+> linhas e colunas:
+
+### Q51 · #4001244066 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
+
+*Tribunal Regional do Trabalho do Maranhão (16ª Região)* · p. 180
+
+Avalie se as seguintes afirmativas acerca dos pressupostos do teste de postos sinalizados de Wilcoxon são falsas (F) ou
+verdadeiras (V):
+1. A população das diferenças tem distribuição que pode ser assimétrica ou simétrica.
+2. Cada par é escolhido aleatoriamente e de forma independente.
+3. Os dados podem ser medidos em escala nominal.
+As afirmativas são, respectivamente,
+
+- **A)** V, V e V.
+- **B)** V, F e V.
+- **C)** F, V e V.
+- **D)** F, V e F.
+- **E)** F, F e F. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> Essa questão exige os pressupostos do Teste de Wilcoxon.
+>
+> Em relação à afirmativa 1, as diferenças devem ser variáveis contínuas e simétricas, ou seja, não podem ser
+> assimétricas. Assim, a afirmativa 1 é falsa.
+>
+> Em relação à afirmativa 2, as observações pareadas (os pares) devem ser aleatórias e independentes. Assim, a
+> afirmativa 2 é verdadeira.
+>
+> Em relação à afirmativa 3, os dados precisam estar no mínimo em escala ordinal, ou seja, variáveis em escala nominal
+> não são admitidas. Por isso, a afirmativa 3 é falsa.
+>
+> Gabarito: D.
+> O teste de Mann-Whitney ou teste da soma dos postos de Wilcoxon (para amostras
+> independentes) é um teste não paramétrico, utilizado para comparar duas populações de
+> elementos não pareados e independentes.
+> O objetivo também é semelhante ao do teste de t-Student (paramétrico) para comparar médias
+> populacionais, mas o teste de Mann-Whitney é utilizado quando não podemos assumir que a
+> população siga distribuição normal.
+> Assim como no teste de Wilcoxon, os dados precisam estar no mínimo em escala ordinal.
+> A hipótese nula desse teste é de que as amostras provêm da mesma população (isto é, de que
+> a população da primeira amostra é igual à população da segunda amostra); e a hipótese
+> alternativa é de que existe alguma diferença entre as duas populações.
+> Para conduzir o teste, devemos ordenar todos os valores de ambas as amostras, em uma única
+> ordem crescente (que denotamos por postos). Em caso de empate, utilizamos a média dos
+> postos, assim como fazemos para o teste de Wilcoxon.
+> Em seguida, somamos os postos de cada amostra em separado.
+> Vamos supor que estejamos interessados em comparar os resultados dos alunos de duas turmas,
+> cujos dados e respectivos postos estão descritos na tabela a seguir.
+> Teste de Mann-Whitney
+>
+> Para este exemplo, o tamanho das 2 amostras é o mesmo, mas isso não é uma condição
+> necessária.
+> Chamamos o tamanho da 1ª amostra de
+> , o tamanho da 2ª amostra de
+> , a soma dos postos
+> da 1ª amostra de
+>  e a soma dos postos da 2ª amostra de
+> .
+> Para amostras pequenas, em que o tamanho de cada amostra seja
+> , a estatística do
+> teste bilateral
+>  será o menor valor entre:
+> Para o nosso exemplo, temos
+> , então o menor valor estará associado à amostra com
+> menor
+>  (soma dos postos), no caso, a turma 2:
+> Esse valor é comparado com o valor crítico, baseado na tabela do teste. A seguir apresentamos
+> a tabela para um nível de significância
+>  em um teste bilateral.
+> Nessa tabela, considera-se que
+>  corresponde à amostra de menor tamanho e
+>  à amostra
+> […]
+
+### Q52 · #4001864822 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
+
+*Tribunal de Justiça do Estado de Roraima* · p. 190
+
+Para se avaliar se duas amostras independentes, obtidas de diferentes fontes, podem ser supostas como oriundas de uma
+mesma variável aleatória populacional, os seguintes dados foram observados:
+• Amostra 1: 35 40 45 46 56 60 100
+• Amostra 2: 22 44 61 66 70 75 82 90 92 98
+Se o pesquisador usar o teste U de Wilcoxon – Mann – Whitney, então o valor da estatística U para esse problema é igual a
+
+- **A)** 3.
+- **B)** 15.
+- **C)** 20. ✅
+- **D)** 22.
+- **E)** 48.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> Essa questão trabalha com o teste de Mann-Whitney, que é utilizado para comparar duas populações independentes,
+> quando não podemos assumir que a população segue distribuição normal. O primeiro passo é ordenar ambos os
+> grupos em uma única ordem crescente (o que chamamos de postos), mas sabendo quais são os valores de cada grupo.
+> Em seguida, somamos os postos de cada grupo.
+> Em seguida, calculamos, para cada grupo:
+> Em que
+>  é a soma dos postos do grupo e
+>  é o tamanho da amostra. No caso, temos
+>  e
+> :
+> A estatística do teste é o menor desses valores, no caso,
+> .
+> 14.11 Questões Comentadas - Multibancas
+
+## Moda (1)
+
+### Q2 · #1600504100 · FGV Técnico Superior Especializado - Estatística (DPE RJ) 2014 · sem resposta
+
+*Defensoria Pública do Estado do Rio de Janeiro* · p. 12
+
+A Defensoria Pública tem como prioridade garantir o acesso à assistência jurídica a todos aqueles que dela necessitam,
+mesmo que, por natural imprecisão de critérios, venha a prestar eventual e involuntariamente serviços a indivíduos capazes de
+pagar. Para testar se um grupo de pessoas merece receber assistência é fixada uma linha de corte igual a R$ 1.448,00, ou seja,
+dois salários mínimos para a renda média (Rm). Considerando a prioridade da inclusão dos que de fato necessitam, as
+hipóteses do teste devem ser
+
+- **A)** H₀: = 1.448 contra Hₐ: ≠ 1.448.
+- **B)** H₀: ≥ 1.448 contra Hₐ: < 1.448.
+- **C)** H₀: < 1.448 contra Hₐ: ≥ 1.448.
+- **D)** H₀: ≤ 1.448 contra Hₐ: > 1.448. ✅
+- **E)** H₀: ≠ 1.448 contra Hₐ: = 1.448.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Nessa questão, precisamos interpretar o texto para encontrar as hipóteses nula e alternativa. O enunciado informa que
+> fará um teste para verificar se um grupo de pessoas merece receber assistência gratuita ou não, considerando a renda
+> média de referência de R$ 1.448,00.
+> O enunciado também informa que a prioridade é garantir a assistência a todos que precisam, ou seja, àqueles que
+> apresentam baixa renda média, mesmo que isso implique em prestar o serviço gratuito a alguns indivíduos capazes de
+> pagar, por erro.
+> Isso significa que o teste deve indicar que o serviço não deve ser prestado apenas em casos excepcionais, em que a
+> renda for realmente superior ao valor de referência. Em outras palavras, a renda maior que a referência deve constar
+> como hipótese alternativa, pois só iremos concordar com ela se o teste for estatisticamente significativo.
+> Portanto, a hipótese nula é de que a renda é menor ou igual ao valor de referência e a hipótese alternativa é de que a
+> renda é maior que o valor de referência:
+> 14.1.1 Questões Comentadas - FGV
+
+## Poder do teste e função potência (2)
+
+### Q5 · #4001015873 · FGV Perito Criminal 4ª Classe - Economia (PC AM) 2021 · sem resposta
+
+*Polícia Civil do Estado do Amazonas* · p. 28
+
+Em relação ao poder de um teste de hipóteses, não é possível afirmar que
+
+- **A)** é definido como a probabilidade de se rejeitar a hipótese nula, quando essa é falsa.
+- **B)** é igual à unidade deduzida da probabilidade de erro do tipo II.
+- **C)** quanto maior o tamanho da amostra, maior o poder do teste de hipóteses.
+- **D)** é afetado pelo verdadeiro valor do parâmetro que é testado.
+- **E)** independe do nível de significância fixado pelo pesquisador. ✅
+
+Gabarito: **E**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA E.
+> A questão pede a alternativa INCORRETA a respeito do poder do teste.
+> Em relação à alternativa A, o poder do teste corresponde à probabilidade de rejeitar a hipótese nula, sendo ela
+> falsa. Logo, a alternativa A está correta.
+> Em relação à alternativa B, o poder do teste é o complementar da probabilidade do erro tipo II. Ou seja, sendo
+>  a
+> probabilidade do erro tipo II, o poder do teste é
+> . Logo, a alternativa B está correta.
+> Em relação à alternativa C, quanto maior o tamanho da amostra (mantendo as demais características constantes),
+> maior o poder do teste, de fato. Afinal, o poder do teste corresponde a uma decisão correta e quanto maior o
+> tamanho da amostra, mais precisa é a estimativa e, consequentemente, maior a probabilidade de tomar uma decisão
+> correta. Logo, a alternativa C está correta.
+> Em relação à alternativa D, a função do poder do teste (chamada função potência) é dependente do valor verdadeiro
+> do parâmetro: quanto maior a diferença entre o parâmetro verdadeiro e o parâmetro indicado na hipótese nula,
+> maior o poder do teste. Logo, a alternativa D está correta.
+> Em relação à alternativa E, o nível de significância também influencia o poder do teste - quanto maior o nível de
+> significância, maior o poder do teste. Afinal, o nível de significância está associado à região crítica e,
+> consequentemente, à probabilidade de rejeição da hipótese nula. Logo, a alternativa E está incorreta.
+> 14.2.1 Questões Comentadas - FGV
+> β
+> 1 −β
+> Questões Comentadas - FGV
+> Tipos de Erros
+
+### Q12 · #4001067278 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJDFT) 2022 · sem resposta
+
+*Tribunal de Justiça do Distrito Federal e dos Territórios* · p. 46
+
+Tabelas para consulta
+Tabela da distribuição t-student
+Tabela da distribuição Qui-quadrado
+Tabela da distribuição Normal padrão
+
+Deseja-se testar a média populacional μ, sendo as hipóteses: H₀μ=600 e H₁:μ>600
+Suponha que o tamanho da amostra seja n = 100, a variância seja conhecida e igual a σ²=400 e a probabilidade de ocorrer o
+erro do tipo I, 2,5%.
+O poder do teste, quando a média, sob a hipótese alternativa, for μ=608 é, aproximadamente:
+
+- **A)** 82,3%;
+- **B)** 87,2%;
+- **C)** 92,2%;
+- **D)** 97,7%; ✅
+- **E)** 100,0%.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> Essa questão trabalha pede o poder do teste. O primeiro passo é calcularmos o limite da região crítica, considerando o
+> parâmetro indicado na hipótese nula
+> , sabendo que se trata de um teste unilateral à direita (limite crítico superior
+> somente):
+> Para isso, o enunciado informa que:
+> O parâmetro indicado na hipótese nula é
+> ;
+> μ
+> L = μ + z.
+> ​
+> ​n
+> σ
+> μ = 600
+>
+> A variância da população é σ = 400, logo o desvio padrão é
+> ;
+> O tamanho da amostra é
+> , logo a raiz quadrada é
+> .
+> Para obtermos o valor de z, o enunciado informa que a probabilidade de ocorrer o erro tipo I (nível de significância) é
+> . Assim, precisamos do valor de Z tal que P(Z > Z ) = 0,025:
+> Pela tabela, observamos que Z = 1,96
+>  2. Agora, podemos encontrar o limite superior:
+> O poder do teste corresponde à probabilidade de rejeitar a hipótese nula (ou seja, de observarmos um resultado
+> maior que esse limite), considerando que o parâmetro verdadeiro é
+>  (hipótese nula falsa).
+> Para isso, utilizamos a fórmula da transformação para
+> , considerando o parâmetro verdadeiro:
+> Assim, o poder do teste é
+> , ilustrada a seguir:
+> Pela simetria da normal padrão, temos:
+> Pela tabela observamos que
+> .
+> Logo, o poder do teste é:
+> 2
+> σ =
+> ​ =
+> 400
+> 20
+> n = 100
+> ​ =
+> n
+> 10
+> α = 2,5% = 0,025
+> ​0
+> ​0
+> ​0
+> ≅
+> L = 600 + 2 ×
+> ​ =
+> 10
+> 20
+> 600 + 4 = 604
+> μ = 608
+> L = 604
+> z =
+> ​ =
+> ​
+> 10
+> 20
+> 604 −608
+> ​ =
+> 2
+> −4
+> −2
+> 1 −β = P(Z > −2)
+> P(Z < −2) = P(Z > 2)
+> β = P(Z > 2) = 0,0228
+> 1 −β = 1 −0,0228 = 0,9772 ≅97,7%
+> Teste para Média com Variância Desconhecida
+>
+> Quando a variância da população for desconhecida, precisamos estimá-la pela variância
+> amostral.
+> O estimador não tendencioso para a variância (variância amostral) é:
+> Em que
+>  é o tamanho da amostra.
+> Esse estimador vale para populações infinitas OU amostras extraídas com reposição.
+> Caso a população seja finita de tamanho
+> , e a amostra seja extraída sem reposição, é
+> necessário aplicar o fator de correção, multiplicando a fórmula da variância amostral por
+> .
+> Com a estimativa para a variância populacional, calculamos a estimativa para a variância da
+> média amostral (basta substituir
+>  por
+> , na fórmula da variância da média amostral, que
+> conhecemos):
+> s =
+> 2
+> ​
+> n −1
+> ​ X
+> ​ −
+> ∑i=1
+> n
+> (
+> i
+> X)
+> 2
+> n
+> ​
+> Alternativamente, podemos calcular o estimador não tendencioso
+> para a variância como:
+> ​
+> Que decorre da fórmula da variância populacional
+> .
+> Como dividimos por
+> , na fórmula da variância populacional, e por
+> , na fórmula da variância amostral, precisamos multiplicar a
+> fórmula da variância populacional por
+>  e dividir por
+> , para
+> […]
+
+## (sem heading) (17)
+
+### Q8 · #4001425837 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJ SE) 2023 · sem resposta ⚠️ fórmula/texto misturado
+
+*Tribunal de Justiça do Estado de Sergipe* · p. 30
+
+A função poder de um teste de hipóteses é uma medida importante para avaliar a capacidade de o teste detectar
+uma diferença ou efeito verdadeiro, caso ele exista. A função poder é definida como a probabilidade de:
+
+- **A)** rejeitar a hipótese nula falsa; ✅
+- **B)** rejeitar a hipótese nula verdadeira;
+- **C)** aceitar a hipótese nula verdadeira;
+- **D)** aceitar a hipótese nula, dada a hipótese alternativa verdadeira; H ​0 > x 10,82 H ​ : 1 μ > 10 > x 10,82 μ = 11 σ = 2 25 σ = ​ = 25 5 n = 100 z = ​ = ​ ​n σ −μ x ​ = ​ ​ 100 5 10,82 −11 ​ = ​ 10 5 −0,18 −0,36 poder = P ​ > 10,82  = μ=11 (x ) P(Z > −0,36) P(Z < 0,36) ≅0,64 P(Z > −0,36) = P(Z < 0,36) = 0,64
+- **E)** rejeitar a hipótese alternativa, dada a hipótese nula verdadeira.
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> O poder do teste corresponde à probabilidade de rejeitar a hipótese nula, sendo ela falsa (decisão correta). Ele é
+> complementar ao erro tipo II.
+
+### Q11 · #4000760782 · FGV Engenheiro de Controle de Qualidade (IMBEL) 2021 · sem resposta ⚠️ figura/fórmula
+
+*Indústria de Material Bélico do Brasil* · p. 33
+
+O planejamento e controle de qualidade de uma operação envolvem amostragens de desempenho, que devem ser analisadas.
+Nessas análises, podem ocorrer erros de julgamento, que se classificam em tipos X e Z. Assim, o quadro a seguir apresenta as
+possíveis decisões a se tomar para cada resultado de análise.
+                           O lote de sacos de arroz está, na realidade...
+Decisão                     Adequado                      Inadequado
+Rejeitar                            (a)                             Decisão correta
+Aceitar                  Decisão correta                            (b)
+Sobre esse quadro, analise as afirmativas a seguir.
+I. O erro de análise indicado por (a) corresponde a um erro do tipo X.
+II. O erro de análise indicado por (b) também corresponde a um erro do tipo X.
+III. Os erros (a) e (b) podem também ser referidos como riscos para o consumidor e para o produtor, respectivamente.
+Está correto o que se afirma em
+
+- **A)** I, somente. ✅
+- **B)** II, somente.
+- **C)** I e II, somente.
+- **D)** I e III, somente.
+- **E)** II e III, somente. Y ∗ α sup ​π (θ) = θ∈Θ ​o Y ∗ α α π ​(θ) ≥ Y ∗ π ​(θ),   ∀ θ ∈ Y Θ ​1 Θ ​ = 1 Θ −Θ ​0 α Y ∗ α α Y ∗ α
+
+Gabarito: **A**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA A.
+> Nas análises de amostragem, podem ocorrer os erros do tipo I (que o enunciado chama de X), que corresponde a uma
+> decisão de rejeição, quando o lote está adequado; e do tipo II (que o enunciado chama de Z), que corresponde a uma
+> decisão de aceitação, quando o lote está inadequado.
+> Na afirmativa I, consta que o erro indicado por (a), que corresponde a uma decisão de rejeição, quando o lote está
+> adequado, corresponde a um erro do tipo X. De fato, esse erro corresponde ao erro do tipo I, logo, a afirmativa I está
+> correta.
+> Na afirmativa II, consta que o erro indicado por (b), que corresponde a uma decisão de aceitação, quando o lote está
+> inadequado, também corresponde a um erro do tipo X. No entanto, esse erro corresponde ao erro do tipo II, que o
+> enunciado chamou de Z, logo a afirmativa II está incorreta.
+> Na afirmativa III, consta que o erro indicado por (a) é um risco para o consumidor e que o erro indicado por (b) é um
+> risco para o produtor. No entanto, (a) corresponde à rejeição de um lote adequado, ou seja, esse é um risco para o
+> produtor; enquanto (b) corresponde à aceitação de um lote inadequado, tratando-se, portanto, de um risco para o
+> consumidor. Logo, a afirmativa III está incorreta.
+> 14.3 Testes para Distribuições Uniformes
+> As distribuições contínuas uniformes são aquelas que assumem um valor constante em
+> determinado intervalo
+>  e 0 para todos os demais valores, como ilustrado a seguir:
+> Como a área sob toda função representa a probabilidade de todo o Espaço Amostral (U) com
+> probabilidade P(U) = 100% = 1, temos:
+> Testes de Hipóteses para Distribuições Uniformes
+> (a,b)
+> rea =
+> Aˊ
+> Base × altura = 1
+> (b −a) × k = 1
+>
+> Ou seja, os limites do intervalo são os únicos parâmetros da distribuição.
+> Assim, os testes de hipóteses com esse tipo de distribuição consistem em aceitar a hipótese
+> nula relativa aos parâmetros da distribuição
+> , caso o valor observado esteja em
+> determinado intervalo e rejeitar a hipótese nula, caso contrário.
+> Por exemplo, vamos supor que a hipótese nula seja de que uma distribuição uniforme esteja
+> definida no intervalo entre a = 1 e b = 5, a qual será rejeitada se o valor observado for
+> .
+> Para calcular o nível de significância
+>  desse teste, isto é, a probabilidade de rejeitar a
+> hipótese nula sendo ela verdadeira, precisamos da probabilidade
+> , considerando a
+> distribuição uniforme no intervalo (1,5) (parâmetros definidos na hipótese nula).
 > […]
 
 ### Q14 · #62132876 · FGV Técnico Superior Especializado - Estatística (DPE RJ) 2018 · sem resposta ⚠️ fórmula/texto misturado
@@ -1851,142 +3681,6 @@ Gabarito: **A**
 > Logo, o nível de significância do teste é a soma:
 > […]
 
-### Q33 · #4001068123 · FGV Analista Judiciário - Área Apoio Especializado - Análise de Dados (TJDFT) 2022 · sem resposta
-
-*Tribunal de Justiça do Distrito Federal e dos Territórios* · p. 120
-
-Um analista é contratado para analisar dados de volume de suco de laranja produzido em duas fábricas da mesma empresa.
-Suponha que sejam medidos 16 lotes na fábrica A e 61 lotes na fábrica B, e que as médias amostrais tenham sido A_bar = 104
-e B_bar = 112, com somas de desvios quadráticos em relação à média S^2_A = 40.000 e S^2_B = 100.000, respectivamente.
-A chefia quer saber se uma fábrica tem menor variabilidade em relação à outra.
-O teste a ser usado e o valor da sua estatística de teste são, respectivamente:
-
-- **A)** teste T e o valor da estatística é -1.6;
-- **B)** teste T e o valor da estatística é -0.8;
-- **C)** teste F e o valor da estatística é -0.8;
-- **D)** teste F e o valor da estatística é 0.8;
-- **E)** teste F e o valor da estatística é 1.6. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> O objetivo do teste descrito no enunciado é comparar a variabilidade de uma população em relação à outra. Para
-> isso, utilizamos o teste F, pois segue distribuição de F-Snedecor.
-> Sob a hipótese nula
-> , a estatística do teste consiste na razão entre as variâncias amostrais:
-> Por sua vez, a variância amostral é a razão entre a soma dos quadrados e
-> :
-> Embora o enunciado tenha representado por
-> , foram fornecidas as somas dos desvios quadráticos em relação à
-> média, ou seja,
-> .
-> Assim, precisamos calcular as variâncias amostrais, dividindo cada resultado por
-> .
-> Em relação à amostra A, temos
->  e
-> , logo a variância amostral é:
-> Em relação à amostra B, temos
->  e
-> , logo a variância amostral é:
-> E a estatística é a razão:
-> H
-> ​ :
-> 0
-> σ
-> ​ =
-> A
-> 2
-> σ
-> ​
-> B
-> 2
-> F =
-> ​
-> s
-> ​
-> B
-> 2
-> s
-> ​
-> A
-> 2
-> n −1
-> s =
-> 2
-> ​
-> n −1
-> ​(X
-> ​ −
-> )
-> ∑i=1
-> n
-> i
-> X
-> 2
-> S2
-> ​(X
-> ​ −
-> )
-> ∑i=1
-> n
-> i
-> X
-> 2
-> n −1
-> ​(X
-> ​ −
-> ) =
-> ∑i=1
-> n
-> ​
-> A
-> i
-> X
-> 2
-> 40.000
-> n
-> ​ =
-> A
-> 16
-> s
-> ​ =
-> A
-> 2
-> ​ =
-> 16 −1
-> 40.000
-> ​
-> 15
-> 40.000
-> ​(X
-> ​ −
-> ) =
-> ∑i=1
-> n
-> ​
-> B
-> i
-> X
-> 2
-> 100.000
-> n
-> ​ =
-> B
-> 61
-> s
-> ​ =
-> B
-> 2
-> ​ =
-> 61 −1
-> 100.000
-> ​
-> 60
-> 100.000
->
-> 14.7.1 Questões Comentadas - FGV
-
 ### Q39 · #4001371960 · FGV Auditor do Estado - Economia (CGE SC) 2023 · sem resposta ⚠️ fórmula
 
 *Controladoria-Geral do Estado de Santa Catarina* · p. 135
@@ -2138,49 +3832,6 @@ Gabarito: **D**
 > Os testes de aderência verificam se a população pode ser descrita por determinado modelo
 > probabilístico, isto é, se ela segue determinadas proporções, com base nos resultados
 > […]
-
-### Q40 · #4000991070 · FGV Auditor Federal de Controle Externo - Área de Controle Externo (TCU) 2021 · sem resposta
-
-*Tribunal de Contas da União* · p. 149
-
-Numa empresa com 100 funcionários, todos foram perguntados a respeito de suas preferências sobre trabalho remoto
-ou presencial. Dos funcionários de 18 a 39 anos, 40% preferem trabalho presencial. Dos funcionários acima de 40 anos,
-40% mostraram preferência pelo remoto. Dos 100 funcionários, 50 têm mais de 40 anos. O presidente da empresa está
-interessado em saber se a preferência por trabalho remoto é independente da categoria de idade (18 a 39 e acima de 40
-anos).
-O teste a ser usado pelo presidente e o valor da estatística de teste são, respectivamente:
-
-- **A)** teste T e o valor da estatística é 4;
-- **B)** teste T e o valor da estatística é 0;
-- **C)** teste chi-quadrado e o valor da estatística é 4/5;
-- **D)** teste chi-quadrado e o valor da estatística é 4; ✅
-- **E)** teste chi-quadrado e o valor da estatística é 0.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> O enunciado informa as preferências em relação a 2 tipos de trabalho (remoto e presencial) de funcionários divididos
-> em 2 categorias de idade (abaixo de 40 anos e acima de 40 anos). Para verificar se a preferência pelo tipo de trabalho
-> é independente da categoria de idade, fazemos um teste qui-quadrado (ou chi-quadrado) de independência.
-> Para calcularmos a estatística do teste, vamos primeiro inserir os dados fornecidos na seguinte tabela, considerando
-> que há 100 funcionários no total, dos quais 50 têm mais de 40 anos (logo, 50 têm menos de 40 anos):
-> O enunciado informa que 40% dos funcionários com menos de 40 anos preferem o trabalho presencial. Ou seja,
-> 40% x 50 = 20 funcionários nessa categoria preferem o trabalho presencial. Os demais (os outros 30) preferem o
-> trabalho remoto.
-> Ademais, 40% dos funcionários com mais de 40 anos preferem o trabalho remoto. Ou seja, 20 funcionários nessa
-> categoria preferem o trabalho remoto e 30 preferem o trabalho presencial. Inserindo esses dados, temos:
->
-> Em seguida, calculamos o valor esperado de cada campo, que corresponde ao produto do total da linha com o total
-> da coluna, dividido pelo número total de funcionários. Como os totais são todos iguais, o valor esperado de todos os
-> campos é:
-> Agora, calculamos a razão entre o quadrado do desvio e o valor esperado para cada campo. Para o campo da primeira
-> linha e primeira coluna, temos:
-> Vale observar que os desvios em relação ao valor esperado (E = 25) é igual a 5, em módulo, para todos os campos.
-> Assim, essa razão será igual a 1 para todos os campos.
-> E a estatística do teste que consiste na soma desses resultados:
-> Já encontramos a resposta da questão, mas vale reforçar que devemos comparar a estatística do teste com o valor
-> indicado na tabela da distribuição qui-quadrado com k = (L - 1).(C - 1) = 1x1 = 1 grau de liberdade.
 
 ### Q41 · #62133269 · FGV Técnico Superior Especializado - Estatística (DPE RJ) 2018 · sem resposta ⚠️ fórmula
 
@@ -2987,1670 +4638,23 @@ Gabarito: **C**
 > =
 > […]
 
-### Q51 · #4001244066 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
-
-*Tribunal Regional do Trabalho do Maranhão (16ª Região)* · p. 180
-
-Avalie se as seguintes afirmativas acerca dos pressupostos do teste de postos sinalizados de Wilcoxon são falsas (F) ou
-verdadeiras (V):
-1. A população das diferenças tem distribuição que pode ser assimétrica ou simétrica.
-2. Cada par é escolhido aleatoriamente e de forma independente.
-3. Os dados podem ser medidos em escala nominal.
-As afirmativas são, respectivamente,
-
-- **A)** V, V e V.
-- **B)** V, F e V.
-- **C)** F, V e V.
-- **D)** F, V e F.
-- **E)** F, F e F. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> Essa questão exige os pressupostos do Teste de Wilcoxon.
->
-> Em relação à afirmativa 1, as diferenças devem ser variáveis contínuas e simétricas, ou seja, não podem ser
-> assimétricas. Assim, a afirmativa 1 é falsa.
->
-> Em relação à afirmativa 2, as observações pareadas (os pares) devem ser aleatórias e independentes. Assim, a
-> afirmativa 2 é verdadeira.
->
-> Em relação à afirmativa 3, os dados precisam estar no mínimo em escala ordinal, ou seja, variáveis em escala nominal
-> não são admitidas. Por isso, a afirmativa 3 é falsa.
->
-> Gabarito: D.
-> O teste de Mann-Whitney ou teste da soma dos postos de Wilcoxon (para amostras
-> independentes) é um teste não paramétrico, utilizado para comparar duas populações de
-> elementos não pareados e independentes.
-> O objetivo também é semelhante ao do teste de t-Student (paramétrico) para comparar médias
-> populacionais, mas o teste de Mann-Whitney é utilizado quando não podemos assumir que a
-> população siga distribuição normal.
-> Assim como no teste de Wilcoxon, os dados precisam estar no mínimo em escala ordinal.
-> A hipótese nula desse teste é de que as amostras provêm da mesma população (isto é, de que
-> a população da primeira amostra é igual à população da segunda amostra); e a hipótese
-> alternativa é de que existe alguma diferença entre as duas populações.
-> Para conduzir o teste, devemos ordenar todos os valores de ambas as amostras, em uma única
-> ordem crescente (que denotamos por postos). Em caso de empate, utilizamos a média dos
-> postos, assim como fazemos para o teste de Wilcoxon.
-> Em seguida, somamos os postos de cada amostra em separado.
-> Vamos supor que estejamos interessados em comparar os resultados dos alunos de duas turmas,
-> cujos dados e respectivos postos estão descritos na tabela a seguir.
-> Teste de Mann-Whitney
->
-> Para este exemplo, o tamanho das 2 amostras é o mesmo, mas isso não é uma condição
-> necessária.
-> Chamamos o tamanho da 1ª amostra de
-> , o tamanho da 2ª amostra de
-> , a soma dos postos
-> da 1ª amostra de
->  e a soma dos postos da 2ª amostra de
-> .
-> Para amostras pequenas, em que o tamanho de cada amostra seja
-> , a estatística do
-> teste bilateral
->  será o menor valor entre:
-> Para o nosso exemplo, temos
-> , então o menor valor estará associado à amostra com
-> menor
->  (soma dos postos), no caso, a turma 2:
-> Esse valor é comparado com o valor crítico, baseado na tabela do teste. A seguir apresentamos
-> a tabela para um nível de significância
->  em um teste bilateral.
-> Nessa tabela, considera-se que
->  corresponde à amostra de menor tamanho e
->  à amostra
-> […]
-
-## Moda (1)
-
-### Q2 · #1600504100 · FGV Técnico Superior Especializado - Estatística (DPE RJ) 2014 · sem resposta
-
-*Defensoria Pública do Estado do Rio de Janeiro* · p. 12
-
-A Defensoria Pública tem como prioridade garantir o acesso à assistência jurídica a todos aqueles que dela necessitam,
-mesmo que, por natural imprecisão de critérios, venha a prestar eventual e involuntariamente serviços a indivíduos capazes de
-pagar. Para testar se um grupo de pessoas merece receber assistência é fixada uma linha de corte igual a R$ 1.448,00, ou seja,
-dois salários mínimos para a renda média (Rm). Considerando a prioridade da inclusão dos que de fato necessitam, as
-hipóteses do teste devem ser
-
-- **A)** H₀: = 1.448 contra Hₐ: ≠ 1.448.
-- **B)** H₀: ≥ 1.448 contra Hₐ: < 1.448.
-- **C)** H₀: < 1.448 contra Hₐ: ≥ 1.448.
-- **D)** H₀: ≤ 1.448 contra Hₐ: > 1.448. ✅
-- **E)** H₀: ≠ 1.448 contra Hₐ: = 1.448.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Nessa questão, precisamos interpretar o texto para encontrar as hipóteses nula e alternativa. O enunciado informa que
-> fará um teste para verificar se um grupo de pessoas merece receber assistência gratuita ou não, considerando a renda
-> média de referência de R$ 1.448,00.
-> O enunciado também informa que a prioridade é garantir a assistência a todos que precisam, ou seja, àqueles que
-> apresentam baixa renda média, mesmo que isso implique em prestar o serviço gratuito a alguns indivíduos capazes de
-> pagar, por erro.
-> Isso significa que o teste deve indicar que o serviço não deve ser prestado apenas em casos excepcionais, em que a
-> renda for realmente superior ao valor de referência. Em outras palavras, a renda maior que a referência deve constar
-> como hipótese alternativa, pois só iremos concordar com ela se o teste for estatisticamente significativo.
-> Portanto, a hipótese nula é de que a renda é menor ou igual ao valor de referência e a hipótese alternativa é de que a
-> renda é maior que o valor de referência:
-> 14.1.1 Questões Comentadas - FGV
-
-## Testes de Hipóteses (26)
-
-### Q3 · #4001748994 · FGV Analista de Gestão Corporativa - Tecnologia da Informação - Ciência de Dados (EPE) 2024 · sem resposta
-
-*Empresa de Pesquisa Energética* · p. 14
-
-Um fabricante de certo equipamento diz que o tempo médio de sobrevida de seu produto é de 720 dias. Para verificar se a
-afirmação do fabricante estava correta, foi realizado um teste de hipótese.
-
-Para tanto, foi selecionado uma amostra de 25 equipamentos, em que se observou que o tempo médio e o desvio padrão
-dessa amostra foi de, aproximadamente, 700 dias e 20 dias respectivamente.
-Levando em consideração a potência do teste, assinale a opção que apresenta a hipótese alternativa mais adequada para a
-realização do teste.
-
-- **A)** Hᴀ: µ < 720. ✅
-- **B)** Hᴀ: µ ≠ 720.
-- **C)** Hᴀ: µ > 720.
-- **D)** Hᴀ: µ < 700.
-- **E)** Hᴀ: µ ≠ 700.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> O fabricante informa que a sobrevida de seu produto é de 720 dias, mas a média amostral observada foi inferior.
-> Assim, o teste mais adequado, para verificar se a média é aquela descrita pelo fabricante, ou se é inferior, é o teste
-> unilateral à esquerda, em que a hipótese nula é
->  e a hipótese alternativa é
-> .
-> 14.2 Tipos de Erros
-> O nível de significância
->  corresponde à probabilidade de rejeitarmos a hipótese nula, sendo
-> ela verdadeira.
-> Mas essa situação não é desejável, certo? No mundo ideal, gostaríamos de aceitar a hipótese
-> nula quando ela for verdadeira e rejeitá-la quando ela for falsa.
-> Realmente, essa situação de rejeitar a hipótese nula quando ela é verdadeira é um erro,
-> chamado de erro tipo I. Essa situação pode ser chamada de falso positivo.
-> Normalmente, o nível de significância é pré-definido, mas ele pode diminuir quando o tamanho
-> da amostra aumenta, sem alterar os limites da Região de Não Rejeição. Também é possível
-> H
-> ​ :
-> 0
-> μ = 720
-> H
-> ​ :
-> A
-> μ < 720
-> 
-> Para assistir ao vídeo correspondente, acesse o LDI.
-> Tipos de Erros
-> α
->
-> diminuir o nível de significância, sem alterar o tamanho da amostra, aumentando a Região de
-> Não Rejeição.
-> Por outro lado, existe a possibilidade de não rejeitar a hipótese nula quando ela é falsa, que
-> também é um erro, chamado de erro tipo II, que pode ser chamada de falso negativo.
-> A probabilidade desse erro é indicada como
-> .
-> Os erros correspondem aos respectivos eventos, ou seja, o erro tipo I é o evento de rejeitar a
-> hipótese nula quando esta é verdadeira e o erro tipo II é o evento de não rejeitar a hipótese
-> nula quando esta é falsa. As probabilidades desses eventos são, respectivamente,
->  (isto é, o
-> nível de significância) e
-> .
-> Nós vamos conviver com esses erros, ok? Sempre que o resultado estiver na Região de Não
-> Rejeição, vamos decidir não rejeitar a hipótese nula e sempre que o resultado estiver na
-> Região Crítica, vamos rejeitar a hipótese nula. Seguiremos essa regra, mesmo sabendo que
-> existe um risco ( e
-> , respectivamente), de estarmos tomando a decisão errada.
-> Nos gráficos que construímos para os testes de hipóteses, que têm como premissa a hipótese
-> nula, podemos identificar a região de rejeição, cuja probabilidade é
-> .
-> Considerando o exemplo em que a hipótese nula é
->  e que vamos rejeitá-la se a
-> média amostral observada for
->  (e não a rejeitar, caso contrário), a probabilidade do erro
-> tipo I corresponde à região à esquerda do limite crítico L= 1,9:
-> β
-> ​
-> Erro tipo I (probabilidade
-> ): rejeitar
->  dado que
->  é
-> […]
-
-### Q6 · #4001919721 · FGV Auditor Fiscal do Tesouro Municipal (Pref Nova Iguaçu/RJ) 2024 · sem resposta
-
-*Prefeitura de Nova Iguaçu (RJ)* · p. 29
-
-A prefeitura de uma cidade está preocupada com o elevado índice de acidentes automobilísticos que vêm acontecendo em
-determinada rodovia.
-
-O número de acidentes nesse local pode ser modelado por uma distribuição Poisson de média λ. A prefeitura decide registrar
-o número X de acidentes nessa rodovia ao longo de um mês para testar a hipótese de que o número médio de acidentes
-nesse intervalo é maior que 20.
-
-Assim, foi definido que:
-
-H₀ : λ = 20
-
-H₁ : λ > 20
-
-E a hipótese nula será rejeitada se X > 26.
-
-É correto afirmar que a probabilidade de que seja cometido erro do Tipo I corresponde à
-
-- **A)** P (X ≥ 25 | λ = 20).
-- **B)** P (X ≥ 25 | λ = 26).
-- **C)** P (X ≥ 26 | λ = 20).
-- **D)** P (X ≥ 27 | λ = 20). ✅
-- **E)** P (X ≥ 27 | λ = 26).
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> O erro tipo I corresponde à rejeição da hipótese nula, sendo ela verdadeira. Sabendo que a hipótese nula será rejeitada
-> se X > 26, então o erro tipo I está associado ao evento X > 26 (que não consta dentre as alternativas) ou X ≥ 27 (que
-> consta nas alternativas D e E), considerando que o verdadeiro parâmetro é aquele indicado na hipótese nula, qual seja,
-> λ = 20, como indicado na alternativa D.
-
-### Q7 · #4001864905 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado de Roraima* · p. 30
-
-Considere que uma amostra aleatória simples de tamanho 100 de uma densidade N(μ, 25) será obtida para testar H₀: μ ≤ 10
-versus H₁: μ ≤ 10. Será usado como critério de decisão rejeitar H₀ se
- > 10,82.
-A função de potência desse teste quando μ = 11 é aproximadamente igual a
-
-- **A)** 0,36.
-- **B)** 0,50.
-- **C)** 0,64. ✅
-- **D)** 0,72.
-- **E)** 0,80.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> Inicialmente, pontue-se que houve um equívoco no enunciado, pois a hipótese alternativa não pode ser igual à
-> hipótese nula. Considerando que o critério de decisão é rejeitar
->  se
-> , conclui-se que se trata de um teste
-> unilateral à direita, sendo a hipótese alternativa
-> .
-> De todo modo, para calcular o poder do teste, precisamos do critério de rejeição
->  e do parâmetro
-> verdadeiro
-> . Além disso, sabendo que a variância da população é
-> , o desvio padrão é a raiz quadrada,
-> . Considerando que a amostra tem tamanho
-> , a transformação para a normal padrão é:
-> Sabendo que o poder do teste é a probabilidade de rejeitar a hipótese nula, sendo ela falsa, então:
-> Pela tabela normal padrão fornecida na prova, observamos que
-> , logo:
-
-### Q9 · #4001270318 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
-
-*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 31
-
-Uma amostra aleatória simples de tamanho 400 será usada para testar Hₒ: μ 100 versus H₁: μ > 100, em que μ é a média de
-uma densidade normal com desvio padrão suposto igual a 50. O critério que rejeita Hₒ se x̅ > 105 será usado.
-O nível de significância desse critério e a probabilidade de erro tipo II se μ = 103 valem, respectivamente, aproximadamente,
-
-- **A)** 0,02 e 0,79. ✅
-- **B)** 0,02 e 0,21.
-- **C)** 0,02 e 0,54.
-- **D)** 0,05 e 0,21.
-- **E)** 0,05 e 0,38.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> O nível de significância do teste é a probabilidade de rejeitar a hipótese nula, considerando-a verdadeira.
-> Sabendo que a hipótese nula será rejeitada se
-> , temos:
-> Considerando que o parâmetro indicado na hipótese nula é
-> , que o desvio padrão é
->  e que o
-> tamanho da amostra é
-> , a transformação para a normal padrão é:
-> >
-> x
-> 105
-> α = P(
-> >
-> X
-> 105)
-> μ = 100
-> σ = 50
-> n = 400
-> z =
-> ​ =
-> ​
-> ​n
-> σ
-> −μ
-> x
-> ​ =
-> ​
-> ​
-> 400
-> 50
-> 105 −100
-> ​ =
-> ​
-> 20
-> 50
-> 5
-> 2
->
-> Assim, o nível de significância pode ser calculado como:
-> Pela tabela normal padrão fornecida, observamos que
-> , logo:
-> Já, a probabilidade do erro tipo II é a probabilidade de não rejeitar a hipótese nula, sendo ela falsa:
-> Considerando que o parâmetro verdadeiro é
-> , que o desvio padrão é
->  e que o tamanho da amostra é
-> , a transformação para a normal padrão é:
-> Assim, a probabilidade do erro tipo II pode ser calculada como:
-> Pela tabela normal padrão fornecida, observamos que
-> , logo:
-
-### Q10 · #4001270652 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
-
-*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 32
-
-Considere testar Hₒ: θ ∊ ⊛ₒ versus Hₒ: ∊ ⊛ - ⊛ₒ, em que ⊛ é o espaço paramétrico e considere uma coleção de critérios
-de testes possíveis {Y}. Considere ainda que 𝜋Y (θ) é a função de poder do teste Y.
-Avalie então se um teste uniformemente mais poderoso Y* de tamanho a satisfará as seguintes condições:
-I. sup 𝜋 y* (θ) = a, se θ ∊ ⊛ₒ
-II. 𝜋 y* (θ)≥ 𝜋y (θ) para todo θ ∊ ⊛ - ⊛ₒ e para qualquer teste Y de tamanho menor ou igual a a.
-III. 𝜋 y* (θ) < 𝜋y (θ) para ao menos um valor θ ∊ ⊛ₒ.
-Está correto o que se afirma em
-
-- **A)** I, apenas.
-- **B)** I e II, apenas. ✅
-- **C)** I e III, apenas.
-- **D)** II e III, apenas.
-- **E)** I, II e III.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA B.
-> Um teste uniformemente mais poderoso
->  atende às seguintes condições:
-> a probabilidade de rejeitar a hipótese nula, quando ela é verdadeira, é, no máximo, igual a
-> :
-> a probabilidade de rejeitar a hipótese nula, quando ela é falsa, é maior do que a de qualquer outro teste Y, com
-> o mesmo nível de significância
-> .
-> A afirmativa I corresponde à primeira condição e está correta. A afirmativa II está associada à segunda condição, sendo
-> , mas a afirmativa menciona qualquer teste Y de tamanho "menor ou igual a
-> ". Sabendo que o poder
-> do teste de
->  é maior do que o de qualquer outro teste com mesmo
-> ; e sabendo que o poder do teste diminui
-> quando
->  diminui; podemos concluir que o poder do teste de
->  é maior do que o de qualquer com mesmo
->  ou
-> inferior. Assim, concluímos que a afirmativa II está correta. Segundo a afirmativa III, a probabilidade de um teste
-> uniformemente mais poderoso rejeitar a hipótese nula, quando ela é verdadeira, é maior do que a de um outro teste Y
-> qualquer, para pelo menos algum parâmetro. No entanto, essa não é uma condição de um teste uniformemente mais
-> poderoso, logo, a afirmativa III é falsa.
-
-### Q15 · #4001635724 · FGV Estatístico (SES-MT) 2024 · sem resposta
-
-*Secretaria de Estado de Saúde de Mato Grosso* · p. 73
-
-Para testar H₀: μ ≤ 20 versus H₁: μ > 20, em que μ é a média de uma distribuição normal com variância conhecida e igual a
-125, uma amostra aleatória simples de tamanho 100 será obtida e o critério de decisão rejeitará H₀ se o valor da média
-amostral for maior do que 23.
-Se P[ Z > z ] indica a probabilidade de que uma variável com distribuição normal padrão seja maior do que z, então,
-o tamanho 𝝰 deste critério de teste será dado por
-
-- **A)** 𝝰 =P[ Z > 2 ]   0,023. ✅
-- **B)** 𝝰 =P[ Z > 1,6 ]   0,054.
-- **C)** 𝝰 =P[ Z > 1,4 ]   0,081.
-- **D)** 𝝰 =P[ Z > 1,2 ]   0,115.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> O nível de significância
->  é a probabilidade de rejeição da hipótese nula, considerando-a como verdadeira.
-> Considerando que a hipótese nula será rejeitada se a média amostral for
-> , então:
-> Essa probabilidade deve ser calculada utilizando o parâmetro indicado na hipótese nula, qual seja,
-> . Sabendo
-> que a variância da população é conhecida
->  (o desvio padrão é
-> ) e que a amostra tem
-> tamanho
-> , temos a seguinte transformação para a normal padrão:
-> Assim, o nível de significância do teste é:
-
-### Q20 · #4001864610 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado de Roraima* · p. 80
-
-Uma amostra de tamanho 25 de uma densidade normal com média μ e variância σ² desconhecidas resultou nos seguintes
-dados:
- = 31,2  e
-  = 96
-Deseja-se testar H₀: μ ≤ 30 versus H₁: μ > 30 usando a estatística t usual.
-Assinale a opção que indica o valor da estatística t, o critério de decisão e a correspondente decisão ao nível de significância
-de 5%.
-
-- **A)** t = 2,0 / Rejeitar H₀ se t > 2,064 / H₀ rejeitada
-- **B)** t = 1,5 / Rejeitar H₀ se t > 1,711 / H₀ não rejeitada
-- **C)** t = 1,5 / Rejeitar H₀ se t > 2,064 / H₀ não rejeitada
-- **D)** t = 3,0 / Rejeitar H₀ se t > 1,711 / H₀ rejeitada ✅
-- **E)** t = 3,0 / Rejeitar H₀ se t > 2,064 / H₀ rejeitada
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Precisamos calcular a estatística t do teste. Mas, para isso, precisamos calcular a variância amostral, dividindo a soma
-> dos quadrados fornecida por
-> :
-> E o desvio padrão amostral é a raiz quadrada:
-> Sabendo que a média amostral observada é
->  e que a média populacional indicada na hipótese nula é
-> , temos:
-> Agora, precisamos buscar o valor tabelado da distribuição de t-Student com
->  graus de liberdade,
-> considerando que o nível de significância é de 5%. Por se tratar de um teste unilateral, devemos buscar o valor
-> associado à probabilidade
-> . Pela tabela fornecida, verificamos que
-> .
-> Por fim, sabendo que a estatística do teste é superior ao valor tabelado, rejeitamos a hipótese nula.
-
-### Q21 · #4001041609 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
-
-*Secretaria de Estado da Fazenda do Amazonas* · p. 81
-
-Uma amostra aleatória de tamanho 16 de uma variável populacional normalmente distribuída com parâmetros desconhecidos
-será obtida para testar as seguintes hipóteses acerca do valor da média populacional:
-H₀ : μ ≤ μ₀ versus H₁: μ > μ₀.
-A estatística de teste usual mais adequada a ser usada tem, quando μ = μ₀, distribuição
-
-- **A)** N(0, 1).
-- **B)** t-student com 15 graus de liberdade. ✅
-- **C)** t-student com 16 graus de liberdade.
-- **D)** qui-quadrado com 16 graus de liberdade.
-- **E)** qui-quadrado com 15 graus de liberdade.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> n −1 = 25 −1 = 24
-> s =
-> 2
-> ​ =
-> n −1
-> ​ x
-> ​ −
-> ∑i=1
-> n
-> (
-> i
-> x)2
-> ​ =
-> 24
-> 96
-> 4
-> s =
-> ​ =
-> 4
-> 2.
-> =
-> x
-> 31,2
-> μ = 30
-> t
-> ​ =
-> c
-> ​ =
-> ​
-> ​n
-> s
-> −μ
-> x
-> ​ =
-> ​
-> ​
-> 25
-> 2
-> 31,2 −30
-> ​ =
-> ​5
-> 2
-> 1,2
-> ​ =
-> 2
-> 6
-> 3
-> n −1 = 24
-> t
-> p = P(T < t) = 0,95
-> t = 1,711
->
-> GABARITO: LETRA B.
-> O enunciado informa que a população segue distribuição normal com parâmetros desconhecidos, ou seja, trata-se de
-> um teste para a média, com variância desconhecida, em que utilizamos a distribuição de t-Student, com n - 1 graus de
-> liberdade. Sendo o tamanho da amostra n = 16, então a estatística do teste segue distribuição de t-Student com n - 1 =
-> 15 graus de liberdade.
-> 8. (FGV/2022 – TRT/MA) Uma amostra aleatória de tamanho 144 de uma população descrita
-> por uma variável aleatória suposta normalmente distribuída com média
->  e variância
-> apresentou os seguintes dados:
-> Assim, se queremos testar H :
->  ≤ 50 versus H :
->  > 50, o critério de decisão com base na
-> estatística de teste t usual, ao nível de significância de 5%, e a respectiva decisão serão:
-> a) Rejeitar H se
->  54,02, logo não rejeitamos H .
-> b) Rejeitar H se
->  49,12, logo rejeitamos H .
-> c) Rejeitar H se
->  55,03, logo não rejeitamos H .
-> d) Rejeitar H se
->  50,82, logo rejeitamos H .
-> e) Rejeitar H se
->  53,28, logo não rejeitamos H .
-> Para essa questão, considere as tabelas constantes no final desta seção de questões,
-> fornecidas na prova.
-> Comentários:
-> Aqui temos um teste unilateral à direita para a média, com variância desconhecida (teste t), em
-> que precisamos calcular o limite crítico superior para a média amostral:
-> O enunciado fornece os seguintes dados:
-> A média indicada na hipótese alternativa é
-> ; e
-> O tamanho da amostra é
-> .
-> Ademais, a partir da soma do quadrado dos desvios, podemos calcular a variância amostral
-> μ
-> σ2
-> = 52,5,
-> ​ x −
-> = 5148
-> x
-> ∑i=1
-> 144 (
-> x)2
-> ​0 μ
-> ​1 μ
-> ​0
-> ≥
-> x
-> ​0
-> ​0
-> ≥
-> x
-> ​0
-> ​0
-> ≥
-> x
-> ​0
-> ​0
-> ≥
-> x
-> ​0
-> ​0
-> ≥
-> x
-> ​0
-> L
-> ​ =
-> Sup
-> μ + t .
-> ​
-> α
-> ​n
-> s
-> μ = 50
-> n = 144
-> s :
-> 2
-> s =
-> 2
-> ​ =
-> n −1
-> ​ x −
-> ∑i=1
-> 144 (
-> x)2
-> ​ =
-> 143
-> 5148
-> 36
->
-> O desvio padrão amostral é a raiz quadrada desse resultado:
-> Por fim, precisamos do valor de
->  para
->  graus de liberdade e para um nível de
-> confiança
-> . Pela tabela fornecida, observamos que o valor de
-> está entre 1,658 e 1,645.
-> Utilizando
->  (valor aproximado), obtemos o seguinte limite superior:
-> Assim, rejeitamos a hipótese nula se a média amostral for superior a 50,82. Considerando que a
-> média observada é
-> , que é superior ao limite máximo, rejeitamos a hipótese nula.
-> Gabarito: D
-
-### Q23 · #4000874200 · FGV Analista de Pesquisa E Informações - Estatística (FUNSAÚDE CE) 2021 · sem resposta
-
-*Fundação Regional de Saúde do Estado do Ceará (CE)* · p. 86
-
-Para testar H₀: µ ≤ 20 contra H₁: µ > 20, em que µ é a média de uma distribuição normal com variância igual a 4, uma
-amostra aleatória simples de tamanho 100 foi observada e revelou uma média amostral igual a 20, 3.
-O p-valor aproximado associado ao teste uniformemente mais poderoso de tamanho α e a respectiva decisão ao nível α =
-0,01 são, respectivamente,
-
-- **A)** 0,067 e rejeitar H₀.
-- **B)** 0,006 e não rejeitar H₀.
-- **C)** 0,067 e não rejeitar H₀. ✅
-- **D)** 0,006 e rejeitar H₀.
-- **E)** 0,344 e não rejeitar H₀.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> Aqui, temos um teste para média, com variância conhecida. O enunciado fornece os seguintes dados:
-> Variância da população
->  (logo, o desvio padrão é
-> );
-> Tamanho da amostra
-> ;
-> Média amostral observada
-> ;
-> Parâmetro da hipótese nula:
-> .
-> Com esses dados, podemos calcular a estatística do teste:
-> O enunciado pede o p-valor, que corresponde à probabilidade de o resultado ser mais extremo do que o resultado
-> observado. Como estamos em um teste unilateral à direita, o p-valor é:
-> Pela tabela fornecida na prova, observamos que P(Z < 1,5) = 0,9332, que é complementar à probabilidade desejada:
-> Para o nível de significância
-> , temos
-> , conforme ilustrado a seguir:
-> σ =
-> 2
-> 4
-> σ =
-> ​ =
->  σ2
-> ​ =
-> 4
-> 2
-> n = 100
-> =
-> x
-> 20,3
-> μ = 20
-> z =
-> ​ =
-> ​
-> ​n
-> σ
-> −μ
-> x
-> ​ =
-> ​
-> ​
-> 100
-> 2
-> 20,3 −20
-> ​ =
-> ​
-> 10
-> 2
-> 0,3
-> ​ =
-> 0,2
-> 0,3
-> 1,5
-> p = P(Z > 1,5)
-> p = P(Z > 1,5) = 1 −0,9332 = 0,0668 ≅0,067
-> α = 0,01
-> p > α
->
-> Nessa situação, não rejeitamos a hipótese nula.
-> 14.5 Testes de Hipóteses para Proporções
-> Agora, veremos os testes de hipóteses para proporções, utilizada para populações que seguem
-> distribuições de Bernoulli (em que cada elemento é categorizado em sucesso ou fracasso), com
-> proporção  desconhecida.
-> Para iniciar o teste para a proporção, é feita uma suposição a respeito da proporção
-> populacional  (hipótese nula), a qual será testada a partir da proporção amostral observada .
-> A estatística do teste pode ser calculada pela fórmula da transformação para a normal padrão
-> para uma amostra suficientemente grande (aproximação baseada no Teorema do Limite
-> Central):
-> O
->  corresponde à proporção
->  observada na amostra.
-> A
->  é o parâmetro indicado na hipótese nula
-> .
-> Para calcular o desvio padrão da distribuição, precisamos da variância populacional, dada por:
-> Em que
-> . A variância da proporção amostral é dada pela razão entre a variância da
-> proporção populacional e o tamanho da amostra:
-> 
-> Para assistir ao vídeo correspondente, acesse o LDI.
-> Testes de Hipóteses para Proporções
-> p
-> Teste para a Proporção de uma População
-> p
-> ​p
-> z =
-> ​
-> desvio padr o da distribui
-> ​ o
-> a~
-> c¸a˜
-> valor da distribui
-> ​ o −m dia da distribui
-> ​ o
-> c¸a˜
-> eˊ
-> c¸a˜
-> valor da distribui
-> ​ o
-> c¸a˜
-> ​p
-> m dia da distribui
-> ​ o
-> eˊ
-> c¸a˜
-> p
-> V (p) = p.q
-> q = 1 −p
->
-> Em que
->  é o tamanho da amostra.
-> Por fim, o
->  é a raiz quadrada da variância da proporção
-> amostral:
-> Portanto, a estatística do teste é dada por:
-> Por exemplo, vamos considerar uma grande empresa que alega ter o mesmo número de
-> homens e mulheres dentre os seus colaboradores, ou seja, que a proporção de homens seja de
-> […]
-
-### Q25 · #4001425854 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJ SE) 2023 · sem resposta
-
-*Tribunal de Justiça do Estado de Sergipe* · p. 96
-
-Um fabricante garante que, no mínimo, 95% de seus produtos estão dentro das especificações. Na dúvida, um auditor testa
-200 peças e detecta 17 defeituosas.
-A 5% de significância, ele conclui que a alegação do fabricante é:
-Obs: Por aproximação e simplificação rejeita-se a hipótese nula para estatísticas maiores que 2, em módulo.
-
-- **A)** provavelmente falsa; ✅
-- **B)** certamente falsa;
-- **C)** provavelmente verdadeira;
-- **D)** certamente verdadeira;
-- **E)** impossível de ser verificada.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> Para concluirmos se a afirmação do fabricante é verdadeira ou falsa, conduzimos um teste de hipóteses para a
-> proporção e calculamos a estatística do teste:
-> Sendo
-> , que é o desvio padrão da proporção amostral.
-> O enunciado informa que 95% dos produtos estão dentro da especificação, que corresponde à hipótese nula. Assim,
-> considerando essa hipótese, a proporção de defeito é p = 0,05 e a de não defeito é q = 0,95. Sabendo que o tamanho
-> da amostra é n = 200, o desvio padrão da proporção amostral é:
-> E a proporção de defeito encontrada na amostra é:
-> Portanto, a estatística da amostra é aproximadamente:
-> p = 90%
-> z =
-> ​
-> σ
-> ​p
-> ​−p
-> p
-> σ
-> ​ =
-> p
-> ​
-> ​
-> n
-> p.q
-> σ
-> ​ =
-> p
-> ​ =
-> ​
-> n
-> p.q
-> ​ =
-> ​
-> 200
-> 0,05 × 0,95
-> ​ =
-> ​
-> 200
-> 0,0475
-> ​ ≅
-> ​
-> 100
-> 0,02375
-> ​ =
-> 10
-> 0,15
-> 0,015
-> ​ =
-> p
-> ​ =
-> 200
-> 17
-> 0,085
-> z ≅
-> ​ =
-> 0,015
-> 0,085 −0,05
-> ​ ≅
-> 0,015
-> 0,035
-> 2,3
->
-> Que é maior que o limite crítico, igual a 2. Assim, concluímos que a hipótese nula (afirmação do fabricante) é
-> provavelmente falsa.
-
-### Q26 · #4001425827 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJ SE) 2023 · sem resposta
-
-*Tribunal de Justiça do Estado de Sergipe* · p. 97
-
-Em um período histórico, verificou-se que dos 10 mil processos semelhantes julgados por diversos julgadores, 8 mil tiveram a
-liminar concedida a favor.
-Considerando a normalidade dentro de um intervalo de 3 desvios padrões, se um determinado julgador concedeu 780
-liminares a favor entre os 900 processos julgados por ele, pode-se inferir, estatisticamente, que o julgador:
-
-- **A)** está sobrecarregado;
-- **B)** concede liminares abaixo da média;
-- **C)** concede mais liminares que qualquer outro julgador;
-- **D)** concede liminares aleatoriamente com probabilidade de 50%;
-- **E)** concede liminares acima do normal. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> Essa questão trabalha com intervalo de confiança para a proporção. A proporção padrão das liminares concedidas é p
-> = 80% = 0,8, enquanto a proporção observada para determinado julgador é:
-> Para verificar se esse resultado está dentro do limite esperado, considerando a hipótese nula como premissa,
-> calculamos o limite crítico superior:
-> Em que
->  é o desvio padrão da proporção amostral. Sabendo que n = 900, temos:
-> Considerando o valor crítico z = 3, o limite superior é:
-> Como a proporção do julgador supera o limite crítico superior, concluímos que a proporção de liminares que ele
-> concede é maior do que 80% (acima do normal).
-> ​ =
-> p
-> ​ ≅
-> 900
-> 780
-> 0,87
-> L
-> ​ =
-> Sup
-> p + z.σ
-> ​
-> ​p
-> σ
-> ​ =
-> ​p
-> ​
-> ​
-> n
-> p.q
-> σ
-> ​ =
-> ​p
-> ​ =
-> ​
-> n
-> p.q
-> ​ =
-> ​
-> 900
-> 0,8 × 0,2
-> ​ =
-> ​
-> 900
-> 0,16
-> ​
-> 30
-> 0,4
-> L
-> =
-> Sup
-> 0,8 + 3 ×
-> ​ =
-> 30
-> 0,4
-> 0,8 + 0,04 = 0,84
-
-### Q27 · #4001244071 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
-
-*Tribunal Regional do Trabalho do Maranhão (16ª Região)* · p. 98
-
-Atenção: tabelas das distribuições Normal-padrão e t-Student encontram-se abaixo. Use-as, se precisar.
-Distribuição t de Student
-Para testar se a proporção p de pessoas infectadas pela dengue já é superior a 10%, num dado momento, uma amostra
-aleatória simples de 400 pessoas será observada e será usado o critério de decisão que decide por p > 10% se ao menos 48
-pessoas estiverem infectadas.
-
-O nível de significância associado a esse critério é aproximadamente igual a
-
-- **A)** 0,01.
-- **B)** 0,02.
-- **C)** 0,05.
-- **D)** 0,09. ✅
-- **E)** 0,12.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Essa questão trabalha com o teste para a proporção, em que as hipóteses são:
-> O enunciado informa que, se pelo menos 48 pessoas, da amostra de 400 pessoas, estiverem infectadas, ficará decido
-> que p > 10%. Em outras palavras, o limite crítico para a proporção amostral é:
-> Utilizando a aproximação à distribuição normal, haja vista o tamanho da amostra, temos a seguinte transformação para
-> a normal padrão, sabendo que
-> , logo
-> , e que
-> :
-> Assim, o nível de significância, isto é, a probabilidade de obter uma proporção amostral que nos leva à rejeição da
-> hipótese nula, dado que a verdadeira proporção populacional é
-> , corresponde a:
-> Pela tabela fornecida, observamos que
-> . A probabilidade desejada é complementar:
-
-### Q30 · #4001635575 · FGV Estatístico (SES-MT) 2024 · sem resposta
-
-*Secretaria de Estado de Saúde de Mato Grosso* · p. 106
-
-Para testar H₀: p = 0,1 versus H₁: p = 0,5, em que p é a probabilidade de “sucesso” de uma distribuição Bernoulli(p),
-será obtida uma amostra aleatória simples de tamanho n = 5 e será usado o critério que rejeita H₀ se o número de “sucessos”
-na amostra for maior ou igual a 1.
-Assim, a probabilidade de erro tipo I com esse critério é aproximadamente igual a
-
-- **A)** 0,22.
-- **B)** 0,41. ✅
-- **C)** 0,48.
-- **D)** 0,50.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA B.
-> O erro tipo I corresponde à rejeição da hipótese nula, sendo ela verdadeira. Sabendo que essa hipótese será rejeitada
-> se o número de sucessos for maior ou igual a 1, então:
-> Considerando como probabilidade de sucesso o parâmetro indicado na hipótese nula, qual seja,
-> .
-> Essa probabilidade pode ser calculada pela probabilidade complementar:
-> Considerando que o tamanho da amostra é
-> , então a probabilidade de não obter sucesso algum é:
-> E a probabilidade do erro tipo I é complementar:
-> Questões Comentadas – FGV
-> Testes para a Distribuição Binomial
-> α = P(X ≥1)
-> p = 0,1
-> α = 1 −P(X < 1) = 1 −P(X = 0)
-> n = 5
-> P(X = k) = C
-> ​ ×
-> n,k
-> p ×
-> k
-> (1 −p)n−k
-> P(X = 0) = C
-> ​ ×
-> 5,0
-> 0,1 ×
-> 0
-> 0,9 =
-> 5
-> 0,9 ≅
-> 5
-> 0,59
-> α = 1 −0,59 = 0,41
-
-### Q31 · #4001809926 · FGV Analista em Gestão Pública - Estatístico (Pref Vitória/ES) 2024 · sem resposta
-
-*Prefeitura de Vitória (ES)* · p. 107
-
-Para testar a hipótese nula de que uma proporção populacional p de sucessos é menor ou igual a 0,5 contra a hipótese
-alternativa de que p é maior do que 0,5, uma amostra aleatória simples de tamanho 100 será observada e o critério que rejeita
-a hipótese nula se a proporção de sucessos amostral for maior do que 0,64 será usado.
-A probabilidade de erro tipo I máxima com esse critério é aproximadamente igual a
-
-- **A)** P [ Z > 3,1 ] (= 0,001)
-- **B)** P [ Z > 2,8 ] (= 0,0026) ✅
-- **C)** P [ Z > 2,5 ] (= 0,0062)
-- **D)** P [ Z > 2,0 ] (= 0,0228)
-- **E)** P [ Z > 1,8 ] (= 0,0359)
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA B.
-> Essa questão trabalha com a distribuição binomial, mas como a amostra é grande, considera a sua aproximação à
-> distribuição normal.
-> Para calcular o erro tipo I, consideramos o parâmetro indicado na hipótese nula, qual seja, p = 0,5. Sabendo que a
-> amostra tem tamanho n = 100, a média e a variância dessa distribuição é:
-> E o desvio padrão é a raiz quadrada disso:
-> A hipótese nula será rejeitada se a proporção de sucessos for maior que 0,64, ou seja, se forem observados mais que
-> 64 sucessos, na amostra de 100 elementos. Assim, o erro tipo I é a probabilidade de isso ocorrer, considerando a
-> hipótese nula como premissa:
-> Considerando a aproximação da binomial à normal, temos a seguinte transformação para a normal padrão:
-> E(X) = n × p = 100 × 0,5 = 50
-> Var(X) = n × p × (1 −p) = 100 × 0,5 × (1 −0,5) = 100 × 0,5 × 0,5 = 25
-> σ = 5
-> α = P(X > 64)
-> z =
-> ​ =
-> σ
-> x −μ
-> ​ =
-> 5
-> 64 −50
-> ​ =
-> 5
-> 14
-> 2,8
->
-> Portanto, a probabilidade do erro tipo I é:
-
-### Q32 · #4001270246 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
-
-*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 108
-
-Uma amostra aleatória simples de tamanho 10 de uma densidade Bernoulli (p) será observada para testar Hᵒ: p ≤ 0,5 versus H₁
-: p > 0,5 e será usado o critério que rejeita Hₒ se o número de “sucessos” na amostra for maior do que 7.
-A probabilidade de erro tipo I máxima com esse critério é aproximadamente igual a
-
-- **A)** 0,001.
-- **B)** 0,01.
-- **C)** 0,05. ✅
-- **D)** 0,1.
-- **E)** 0,2.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> Essa questão trabalha com o teste para a distribuição binomial e pede a probabilidade do erro tipo I, que é a
-> probabilidade de rejeitar a hipótese nula, sendo ela verdadeira. Considerando que a hipótese nula é rejeitada se houver
-> mais de 7 sucessos na amostra de tamanho
-> , a probabilidade do erro tipo I é:
-> Em que a probabilidade de obter  sucessos é dada por:
-> Considerando a probabilidade de sucesso indicada na hipótese nula
->  (logo,
-> ), temos:
-> E a soma é:
-> Essa expressão pode ser reescrita como:
-> α = P(Z > 2,8)
-> n = 10
-> α = P(X > 7) = P(X = 8) + P(X = 9) + P(X = 10)
-> k
-> P(X = k) = C
-> ​ ×
-> n,k
-> p ×
-> k
-> qn−k
-> p = 0,5
-> q = 1 −p = 0,5
-> P(X = 8) = C
-> ​ ×
-> 10,8
-> 0,5 ×
-> 8
-> 0,5 =
-> 2
-> ​ ×
-> (10 −8)! × 8!
-> 10!
-> 0,5
-> =
-> 10
-> ​ ×
-> 2
-> 10 × 9
-> 0,5
-> =
-> 10
-> 45 × 0,510
-> P(X = 9) = C
-> ​ ×
-> 10,9
-> 0,5 ×
-> 9
-> 0,5 =
-> 1
-> ​ ×
-> (10 −9)! × 9!
-> 10!
-> 0,5
-> =
-> 10
-> 10 × 0,510
-> P(X = 10) = C
-> ​ ×
-> 10,10
-> 0,5
-> ×
-> 10
-> 0,5 =
-> 0
-> ​ ×
-> (10 −10)! × 0!
-> 10!
-> 0,5
-> =
-> 10
-> 1 × 0,510
-> α = P(X > 7) = 45 × 0,5
-> +
-> 10
-> 10 × 0,5
-> +
-> 10
-> 1 × 0,5
-> =
-> 10
-> 56 × 0,510
->
-> |k e y -ite m-1| 14.7 Testes de Hipóteses para a Variância
-> Nos testes de hipóteses para a variância, verificamos se a variância indicada na hipótese
-> inicial
->  deve ser rejeitada ou não, com base na variância amostral observada
-> .
-> Para esse teste, consideramos que o estimador da variância
-> , multiplicado pelo fator
-> , segue uma distribuição qui-quadrado com
->  graus de liberdade.
-> Assim, a estatística do teste é:
-> Em que
->  é o tamanho da amostra.
-> A variância amostral é calculada como:
-> E o valor da variância populacional
->  é o parâmetro indicado na hipótese nula.
-> Por exemplo, supondo que a hipótese nula seja de que a variância populacional é
-> e que, a partir de uma amostra de tamanho
-> , tenha sido observada a variância amostral
-> .
-> A estatística desse teste é:
-> Esse valor deve ser comparado ao valor crítico tabelado da distribuição qui-quadrado
-> ,
-> considerando o nível de significância
->  desejado, o tipo de teste (bilateral ou unilateral) e o
-> número de graus de liberdade
-> .
-> Uma diferença relevante em relação aos outros testes de hipóteses é que a distribuição qui-
-> quadrado é positiva e assimétrica. Assim, o limite superior tabelado é diferente do limite
-> α = 56 ×
-> ​
-> =
-> (2
-> 1)
-> 10
-> ​ =
-> 210
-> 56
-> ​ ≅
-> 1024
-> 56
-> 0,05
-> Testes de Hipóteses para a Variância
-> σ2
-> s2
-> s2
-> ​
-> ( σ2
-> n −1)
-> n −1
-> ​
-> X
-> ​ =
-> n−1
-> 2
-> ​
-> s
-> (
-> σ2
-> n −1)
-> 2
-> ​
-> n
-> s =
-> 2
-> ​
-> n −1
-> ​(X
-> ​ −
-> )
-> ∑i=1
-> n
-> i
-> X
-> 2
-> σ2
-> H
-> ​ :
-> o
-> σ =
-> 2
-> 2
-> n = 5
-> s =
-> 2
-> 3
-> X
-> ​ =
-> 5−1
-> 2
-> ​
-> ×
-> (
-> 2
-> 5 −1)
-> 3 = 2 × 3 = 6
-> X
-> ​
-> C
-> 2
-> α
-> n −1
->
-> inferior tabelado, diferentemente dos outros testes, em que ambos apresentavam o mesmo
-> módulo.
-> […]
-
-### Q34 · #4001042799 · FGV Especialistas em Saúde - Estatístico (Pref Manaus/AM) 2021 · sem resposta
-
-*Prefeitura de Manaus (AM)* · p. 121
-
-Para testar se as variâncias de duas variáveis X e Y normalmente distribuídas e independentes são iguais, uma amostra
-aleatória de tamanho 10 de X, e uma de tamanho 17 de Y foram obtidas e mostraram os seguintes resultados:
-O valor da estatística adequada a ser usada para esse teste é aproximadamente igual a
-
-- **A)** 1,52. ✅
-- **B)** 1,86.
-- **C)** 2,38.
-- **D)** 2,55.
-- **E)** 3,12.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> Essa questão trabalha com o teste de comparação de variâncias, em que desejamos verificar se as variâncias são iguais
-> ou diferentes. A estatística desse teste, sob a hipótese nula de que as variâncias são iguais,
-> , é dada
-> por:
-> Em que
->  são as variâncias amostrais, calculadas como:
-> O enunciado forneceu as somas dos quadrados
->  e os tamanhos amostrais
-> , para cada variável. Para
-> X, temos:
-> Para Y, temos:
-> Logo, a estatística do teste é:
-
-### Q35 · #4001947707 · FGV Auditor Substituto de Conselheiro (TCE RR) 2025 · sem resposta
-
-*Tribunal de Contas do Estado de Roraima* · p. 131
-
-Sobre noções básicas de estimação e testes de hipóteses, considere as afirmativas a seguir.
-I. Em uma estimação pontual, o objetivo é determinar um único valor numérico como melhor estimativa do parâmetro
-populacional, como a média ou a proporção.
-II. Um intervalo de confiança fornece uma estimativa por intervalo para o parâmetro populacional, acompanhada de um nível
-de confiança que indica a probabilidade de o intervalo conter o verdadeiro valor do parâmetro.
-III. Em um teste de hipóteses, a hipótese nula (H₀) é não rejeitada se a probabilidade p-valor for maior que o nível de
-significância (𝝰).
-IV. O erro tipo I ocorre quando a hipótese nula (H₀) é não rejeitada, mas na verdade deveria ter sido rejeitada.
-Estão corretas as afirmativas
-
-- **A)** I e II, apenas.
-- **B)** I, III e IV, apenas.
-- **C)** II, III e IV, apenas.
-- **D)** I, II e III, apenas. ✅
-- **E)** I, II, III e IV.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Questões Comentadas - FGV
-> p-valor
->
-> Vamos analisar as afirmativas. Em relação à afirmativa I, na estimação pontual, calcula-se uma estimativa, ou seja, um
-> único valor numérico para estimar o parâmetro populacional. Além disso, a média e a proporção são realmente
-> exemplos de parâmetros populacionais. Portanto, a afirmativa I está correta.
-> Em relação à afirmativa II, um intervalo de confiança é um intervalo utilizado para estimar o parâmetro populacional
-> desconhecido, indicando a precisão da estimativa. O intervalo é realmente associado a um nível de confiança, que
-> indica a probabilidade de o intervalo conter o verdadeiro valor do parâmetro. Portanto, a afirmativa II está correta.
-> Em relação à afirmativa III, o p-valor é a probabilidade de o resultado ser tão ou mais extremo do que o valor
-> observado, considerando como premissa a hipótese nula. Assim, quanto menor o p-valor, menores são as chances de a
-> hipótese nula ser verdadeira. Decidimos rejeitá-la quando o p-valor for menor que o nível de significância do teste.
-> Logo, quando o p-valor for maior que o nível de significância, não rejeitamos a hipótese nula. Portanto, a afirmativa III
-> está correta.
-> Em relação à afirmativa IV, o erro tipo I (cuja probabilidade é igual ao nível de significância) ocorre quando rejeitamos
-> a hipótese nula, quando ela é verdadeira. Portanto, a afirmativa IV está errada.
-
-### Q36 · #4001987426 · FGV Auditor de Controle Externo - Ciências Atuariais (TCE RR) 2025 · sem resposta
-
-*Tribunal de Contas do Estado de Roraima* · p. 132
-
-Com relação aos conceitos de estimação e testes de hipóteses, avalie as afirmativas a seguir e assinale (V) para a afirmativa
-verdadeira e (F) para a falsa.
-( ) A estimativa pontual é obtida por meio de um intervalo de confiança que contém o valor estimado do parâmetro
-populacional com uma certa probabilidade, como 95%.
-( ) O erro tipo I ocorre quando rejeitamos a hipótese nula (H₀) quando, na verdade, ela é verdadeira.
-( ) No teste de hipóteses, a hipótese alternativa (H₁) é aceita sempre que o valor p-valor é maior que o nível de significância (
-).
-As afirmativas são, respectivamente,
-
-- **A)** V – V – V.
-- **B)** V – V – F.
-- **C)** V – F – F.
-- **D)** F – V – F. ✅
-- **E)** F – F – F.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> Vamos analisar as afirmativas. Em relação à afirmativa I, a estimativa pontual infere a respeito do parâmetro
-> populacional, por meio de um único valor. Quando construímos um intervalo de confiança, temos a estimação
-> intervalar. Logo, a afirmativa I é FALSA.
-> Em relação à afirmativa II, o erro tipo I, de fato, ocorre quando rejeitamos a hipótese nula, quando ela é verdadeira.
-> Logo, a afirmativa II é VERDADEIRA.
-> Em relação à afirmativa III, rejeitamos a hipótese nula (o que corresponde à aceitação da hipótese alternativa) sempre
-> que o p-valor for menor que o nível de significância. Logo, a afirmativa III é FALSA.
-
-### Q37 · #4001995546 · FGV Auditor de Controle Externo - Tecnologia com Especialidade em Análise de Dados (TCE RR) 2025 · sem resposta
-
-*Tribunal de Contas do Estado de Roraima* · p. 133
-
-Com relação às afirmativas a seguir sobre inferência estatística, avalie as afirmativas a seguir e assinale (V) para a afirmativa e
-(F) para a falsa.
-( ) O p-valor indica a probabilidade de que a hipótese nula seja verdadeira, com base nos dados observados.
-( ) O teste de hipótese presume que a negação da hipótese nula é verdadeira, cria um modelo para isso e testa se o efeito
-observado é plausível dentro de um intervalo de confiança.
-( ) Em um teste de hipótese, se a hipótese alternativa contém o símbolo maior que (“>”), então tem-se um teste unilateral à
-esquerda.
-As afirmativas são, respectivamente,
-
-- **A)** F – V – F.
-- **B)** F – F – V.
-- **C)** V – V – V.
-- **D)** V – F – F.
-- **E)** F – F – F. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> Vamos analisar as afirmativas. Em relação à afirmativa I, o p-valor é a probabilidade de o resultado ser tão ou mais
-> extremo do que o valor observado, considerando como premissa que a hipótese nula é verdadeira; e não a
-> probabilidade de a hipótese nula ser verdadeira. Logo, a afirmativa I é FALSA.
-> Em relação à afirmativa II, o teste de hipótese presume que a hipótese nula é verdadeira, ou seja, ele não presume a
-> negação da hipótese nula. Logo, a afirmativa II é FALSA.
-> Em relação à afirmativa III, quando a hipótese alternativa contém o símbolo ">", a região crítica fica à direita. Nesse
-> caso, temos um teste unilateral à direita. Logo, a afirmativa III é FALSA.
-
-### Q38 · #4001270199 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
-
-*Tribunal Regional do Trabalho da Paraíba (13ª Região)* · p. 134
-
-Para testar Hₒ: P > 0,5 versus H₁: P ≤ 0,5 será usado o critério usual baseado na proporção de sucessos amostral.
-Observada uma amostra aleatória de tamanho 225, verificou-se uma proporção de sucessos amostral aproximadamente igual
-a 46%. O p-valor associado a esse critério é, então, aproximadamente igual a
-
-- **A)** 0,01.
-- **B)** 0,05.
-- **C)** 0,09.
-- **D)** 0,12. ✅
-- **E)** 0,15.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> O p-valor é a probabilidade de o resultado do teste ser mais extremo que o resultado obtido, considerando a hipótese
-> nula como premissa. Sabendo que a proporção amostral observada foi
->  e que o teste é unilateral à esquerda,
-> temos:
-> Para calcular essa probabilidade, vamos utilizar a transformação para a normal padrão, sabendo que a proporção
-> indicada na hipótese nula é
->  (logo,
-> ):
-> Pela tabela normal padrão, observamos que
-> . A probabilidade complementar é:
-> Pela simetria da normal padrão, temos:
-> Que é justamente a probabilidade desejada.
-
-### Q42 · #4001622771 · FGV Técnico de Nível Superior - Estatístico - Estatística (TJ MS) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado de Mato Grosso do Sul* · p. 158
-
-A suposição ou característica desejável no teste qui-quadrado de independência é:
-
-- **A)** observações interdependentes;
-- **B)** presença de missing values (valores ausentes);
-- **C)** seleção aleatória dos elementos; ✅
-- **D)** tamanho amostral reduzido;
-- **E)** variáveis contínuas.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> O teste qui-quadrado considera os seguintes pressupostos de validade:
-> i) Os dados são aleatórios e representativos da população;
-> ii) As variáveis estudadas são categóricas e não numéricas;
-> iii) Não deve haver valores esperados muito baixos; e
-> iv) A quantidade de valores esperados menores que 5 não deve ser grande.
-> Dentre as alternativas, a única que indica um dos pressupostos acima é a alternativa C - seleção aleatória dos
-> elementos.
-
-### Q43 · #4001864801 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado de Roraima* · p. 158
-
-Para testar a hipótese nula de que as probabilidades de classificação em cinco classes são todas igualmente prováveis, uma
-amostra de 200 indivíduos mostrou os seguintes resultados:
-
-O valor da estatística qui-quadrado usual sob a hipótese nula é igual a
-
-- **A)** 8.
-- **B)** 9.
-- **C)** 10. ✅
-- **D)** 11.
-- **E)** 12.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> Aqui, temos um teste de aderência, que verifica se os dados seguem determinadas proporções, no caso, de que as
-> probabilidades são todas iguais. Considerando que o tamanho total da amostral é de 200 indivíduos e que há 5
-> classes, então, o número esperado de indivíduos para cada classe é:
-> E a estatística do teste qui-quadrado é dada por:
-
-### Q45 · #4001425897 · FGV Analista Judiciário - Área Apoio Especializado - Estatística (TJ SE) 2023 · sem resposta
-
-*Tribunal de Justiça do Estado de Sergipe* · p. 160
-
-Para se testar a independência entre dois atributos, dados amostrais serão organizados em uma tabela de contingência. O
-atributo A tem seis classes e o atributo B tem cinco.
-Se a amostra é suficientemente grande, será usada então uma estatística de teste que tem, sob a hipótese de independência,
-distribuição:
-
-- **A)** qui-quadrado com 20 graus de liberdade; ✅
-- **B)** qui-quadrado com 30 graus de liberdade;
-- **C)** t de student com 20 graus de liberdade;
-- **D)** t de student com 30 graus de liberdade;
-- **E)** normal.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> Para testar a independência entre dois atributos, utilizamos o teste qui-quadrado de independência, que segue
-> distribuição qui-quadrado. O número de graus de liberdade é dado por:
-> Em que L é o número de linhas e C é o número de colunas da tabela de contingência. O enunciado informa que o
-> atributo A tem 6 classes e o atributo B tem 5 classes, logo, temos L = 6 e C = 5 (ou vice-versa). Assim, o número de
-> graus de liberdade é:
-
-### Q46 · #4001041833 · FGV Auditor Fiscal de Tributos Estaduais (SEFAZ AM) 2022 · sem resposta
-
-*Secretaria de Estado da Fazenda do Amazonas* · p. 161
-
-Para se testar a independência entre dois atributos, dados amostrais serão organizados em uma tabela de contingência. O
-atributo A tem seis classes, o atributo B tem cinco.
-Se a amostra á suficientemente grande, será usada então uma estatística de teste que tem, sob a hipótese de independência,
-distribuição
-
-- **A)** qui-quadrado com 30 graus de liberdade.
-- **B)** qui-quadrado com 20 graus de liberdade. ✅
-- **C)** normal padrão.
-- **D)** F-Snedecor com 5 graus de liberdade no numerador e 6 no denominador.
-- **E)** F-Snedecor com 4 graus de liberdade no numerador e 5 no denominador.
-
-Gabarito: **B**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA B.
-> Para testar a independência entre 2 atributos, utilizamos o teste qui-quadrado de independência. O número de graus
-> de liberdade é dado por:
-> Em que L é o número de linhas e C é o número de colunas da tabela de contingência. O enunciado informa que o
-> atributo A tem 6 classes e o atributo B tem 5 classes, logo, temos L = 6 e C = 5 (ou vice-versa). Assim, o número de
-> graus de liberdade é:
-> k = (L −1).(C −1)
-> k = (6 −1).(5 −1) = 5 × 4 = 20
-> k = (L −1).(C −1)
-
-### Q48 · #4001244034 · FGV Analista Judiciário - Área Administrativa - Estatístico (Poder Judiciário da União) 2022 · sem resposta
-
-*Tribunal Regional do Trabalho do Maranhão (16ª Região)* · p. 165
-
-Atenção: tabelas das distribuições Normal-padrão e t-Student encontram-se abaixo. Use-as, se precisar.
-Distribuição t de Student
-
-Para testar a independência entre dois atributos, 400 pessoas foram classificadas de acordo com sexo e opinião em relação a
-certa proposta da prefeitura. Os resultados observados estão na tabela de contingências a seguir.
-O valor da estatística de teste qui-quadrado usual para esses dados é aproximadamente igual a
-
-- **A)** 1,07. ✅
-- **B)** 1,56.
-- **C)** 2,24.
-- **D)** 2,56.
-- **E)** 3,02.
-
-Gabarito: **A**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA A.
-> A medida denominada qui-quadrado, representada por
-> , é calculada por meio da expressão:
-> X 2
-> X =
-> 2
-> ​
-> ​
-> ​
-> ∑j=1
-> c
-> ∑i=1
-> l
-> Eij
-> (O
-> ​ −E
-> ​)
-> ij
-> ij
-> 2
->
-> Essa medida é utilizada para avaliar possíveis discrepâncias entre as frequências observadas e esperadas. Essa fórmula
-> nos mostra que quanto maior for a discrepância entre as frequências observadas empiricamente (O) e as frequências
-> esperadas (E), maior será a estatística.
-> O enunciado nos forneceu as frequências observadas, precisamos, então, calcular as frequências esperadas. Para isso,
-> basta multiplicarmos o total da linha pelo total da coluna e dividirmos pelo total geral. Assim, para a primeira linha,
-> temos as seguintes frequências esperadas:
-> Para a segunda linha, temos:
-> Para encontrarmos o valor de
-> , calculamos as diferenças entre as frequências observadas e esperadas, (
-> );
-> elevamos ao quadrado,
-> ; dividimos esse valor pelo esperado
-> ; e somamos os quocientes para todas as
-> linhas e colunas:
-
-### Q52 · #4001864822 · FGV Analista Judiciário - Estatística (TJ RR) 2024 · sem resposta
-
-*Tribunal de Justiça do Estado de Roraima* · p. 190
-
-Para se avaliar se duas amostras independentes, obtidas de diferentes fontes, podem ser supostas como oriundas de uma
-mesma variável aleatória populacional, os seguintes dados foram observados:
-• Amostra 1: 35 40 45 46 56 60 100
-• Amostra 2: 22 44 61 66 70 75 82 90 92 98
-Se o pesquisador usar o teste U de Wilcoxon – Mann – Whitney, então o valor da estatística U para esse problema é igual a
-
-- **A)** 3.
-- **B)** 15.
-- **C)** 20. ✅
-- **D)** 22.
-- **E)** 48.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> Essa questão trabalha com o teste de Mann-Whitney, que é utilizado para comparar duas populações independentes,
-> quando não podemos assumir que a população segue distribuição normal. O primeiro passo é ordenar ambos os
-> grupos em uma única ordem crescente (o que chamamos de postos), mas sabendo quais são os valores de cada grupo.
-> Em seguida, somamos os postos de cada grupo.
-> Em seguida, calculamos, para cada grupo:
-> Em que
->  é a soma dos postos do grupo e
->  é o tamanho da amostra. No caso, temos
->  e
-> :
-> A estatística do teste é o menor desses valores, no caso,
-> .
-> 14.11 Questões Comentadas - Multibancas
-
-## Poder do teste e função potência (1)
-
-### Q5 · #4001015873 · FGV Perito Criminal 4ª Classe - Economia (PC AM) 2021 · sem resposta
-
-*Polícia Civil do Estado do Amazonas* · p. 28
-
-Em relação ao poder de um teste de hipóteses, não é possível afirmar que
-
-- **A)** é definido como a probabilidade de se rejeitar a hipótese nula, quando essa é falsa.
-- **B)** é igual à unidade deduzida da probabilidade de erro do tipo II.
-- **C)** quanto maior o tamanho da amostra, maior o poder do teste de hipóteses.
-- **D)** é afetado pelo verdadeiro valor do parâmetro que é testado.
-- **E)** independe do nível de significância fixado pelo pesquisador. ✅
-
-Gabarito: **E**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA E.
-> A questão pede a alternativa INCORRETA a respeito do poder do teste.
-> Em relação à alternativa A, o poder do teste corresponde à probabilidade de rejeitar a hipótese nula, sendo ela
-> falsa. Logo, a alternativa A está correta.
-> Em relação à alternativa B, o poder do teste é o complementar da probabilidade do erro tipo II. Ou seja, sendo
->  a
-> probabilidade do erro tipo II, o poder do teste é
-> . Logo, a alternativa B está correta.
-> Em relação à alternativa C, quanto maior o tamanho da amostra (mantendo as demais características constantes),
-> maior o poder do teste, de fato. Afinal, o poder do teste corresponde a uma decisão correta e quanto maior o
-> tamanho da amostra, mais precisa é a estimativa e, consequentemente, maior a probabilidade de tomar uma decisão
-> correta. Logo, a alternativa C está correta.
-> Em relação à alternativa D, a função do poder do teste (chamada função potência) é dependente do valor verdadeiro
-> do parâmetro: quanto maior a diferença entre o parâmetro verdadeiro e o parâmetro indicado na hipótese nula,
-> maior o poder do teste. Logo, a alternativa D está correta.
-> Em relação à alternativa E, o nível de significância também influencia o poder do teste - quanto maior o nível de
-> significância, maior o poder do teste. Afinal, o nível de significância está associado à região crítica e,
-> consequentemente, à probabilidade de rejeição da hipótese nula. Logo, a alternativa E está incorreta.
-> 14.2.1 Questões Comentadas - FGV
-> β
-> 1 −β
-> Questões Comentadas - FGV
-> Tipos de Erros
-
 ## Mapa de headings
 
 Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da questão).
 
 | # | Heading | Ref. TEC | Como |
 | --- | --- | --- | --- |
+| 1 | [[P1 - Estatística#Testes de Hipóteses]] | #1784404828 | curadoria |
 | 2 | [[P1 - Estatística#Moda]] | #1600504100 | ID |
 | 3 | [[P1 - Estatística#Testes de Hipóteses]] | #4001748994 | página |
+| 4 | [[P1 - Estatística#Testes de Hipóteses]] | #1536894792 | curadoria |
 | 5 | [[P1 - Estatística#Poder do teste e função potência]] | #4001015873 | página |
 | 6 | [[P1 - Estatística#Testes de Hipóteses]] | #4001919721 | página |
 | 7 | [[P1 - Estatística#Testes de Hipóteses]] | #4001864905 | página |
 | 9 | [[P1 - Estatística#Testes de Hipóteses]] | #4001270318 | página |
 | 10 | [[P1 - Estatística#Testes de Hipóteses]] | #4001270652 | página |
+| 12 | [[P1 - Estatística#Poder do teste e função potência]] | #4001067278 | curadoria |
+| 13 | [[P1 - Estatística#Testes de Hipóteses]] | #4000991048 | curadoria |
 | 15 | [[P1 - Estatística#Testes de Hipóteses]] | #4001635724 | página |
 | 20 | [[P1 - Estatística#Testes de Hipóteses]] | #4001864610 | página |
 | 21 | [[P1 - Estatística#Testes de Hipóteses]] | #4001041609 | página |
@@ -4661,14 +4665,17 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 30 | [[P1 - Estatística#Testes de Hipóteses]] | #4001635575 | página |
 | 31 | [[P1 - Estatística#Testes de Hipóteses]] | #4001809926 | página |
 | 32 | [[P1 - Estatística#Testes de Hipóteses]] | #4001270246 | página |
+| 33 | [[P1 - Estatística#Testes de Hipóteses]] | #4001068123 | curadoria |
 | 34 | [[P1 - Estatística#Testes de Hipóteses]] | #4001042799 | página |
 | 35 | [[P1 - Estatística#Testes de Hipóteses]] | #4001947707 | página |
 | 36 | [[P1 - Estatística#Testes de Hipóteses]] | #4001987426 | página |
 | 37 | [[P1 - Estatística#Testes de Hipóteses]] | #4001995546 | página |
 | 38 | [[P1 - Estatística#Testes de Hipóteses]] | #4001270199 | página |
+| 40 | [[P1 - Estatística#Testes de Hipóteses]] | #4000991070 | curadoria |
 | 42 | [[P1 - Estatística#Testes de Hipóteses]] | #4001622771 | página |
 | 43 | [[P1 - Estatística#Testes de Hipóteses]] | #4001864801 | página |
 | 45 | [[P1 - Estatística#Testes de Hipóteses]] | #4001425897 | página |
 | 46 | [[P1 - Estatística#Testes de Hipóteses]] | #4001041833 | página |
 | 48 | [[P1 - Estatística#Testes de Hipóteses]] | #4001244034 | página |
+| 51 | [[P1 - Estatística#Testes de Hipóteses]] | #4001244066 | curadoria |
 | 52 | [[P1 - Estatística#Testes de Hipóteses]] | #4001864822 | página |

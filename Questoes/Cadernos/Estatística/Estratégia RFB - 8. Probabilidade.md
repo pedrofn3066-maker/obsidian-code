@@ -17,9 +17,9 @@ pontos: "[[Questoes/Cadernos/Estatística/Estratégia RFB - 8. Probabilidade]]"
 
 Questões FGV do PDF do curso (`inbox/RFB/Estatistica/md/8. Probabilidade.md`), gravadas por `PY/estrategia-caderno.py`. Não edite à mão: regerar sobrescreve. Gabarito do próprio PDF. O heading de cada questão está na tabela do fim (o /simulado e o /caderno só sorteiam as que estão nela; ⚠️ = depende de figura ou tem fórmula quebrada na extração, fora da tabela).
 
-Questões: 62. No mapa de headings: 35.
+Questões: 62. No mapa de headings: 37.
 
-## Problemas Introdutórios de Probabilidade: Eventos Equiprováveis e Abordagem Frequentista (15)
+## Problemas Introdutórios de Probabilidade: Eventos Equiprováveis e Abordagem Frequentista (16)
 
 ### Q1 · #4001313896 · FGV Professor de Ensino Fundamental II e Médio - Matemática (Pref São Paulo/SP) 2022 · sem resposta
 
@@ -980,7 +980,111 @@ Gabarito: **A**
 > iii) Sendo A e B eventos quaisquer, a probabilidade de ocorrer A e não ocorrer B, que
 > […]
 
-## (sem heading) (27)
+### Q56 · #260653868 · FGV Inspetor de Alunos (Pref Angra dos Reis/RJ) 2019 · sem resposta
+
+*Prefeitura de Angra dos Reis (RJ)* · p. 146
+
+Uma pesquisa feita com os alunos de uma sala mostrou que 7 alunos torcem pelo Flamengo, 6 pelo Vasco, 5 pelo
+Fluminense, 4 pelo Botafogo e 3 não torcem por time nenhum.
+Escolhendo ao acaso um dos alunos dessa turma, a probabilidade de que ele seja torcedor do Vasco é de
+
+- **A)** 12%.
+- **B)** 18%.
+- **C)** 20%.
+- **D)** 24%. ✅
+- **E)** 30%.
+
+Gabarito: **D**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA D.
+> A probabilidade de escolher um torcedor do Vasco equivale à razão entre o número de torcedores do Vasco (casos
+> favoráveis) e o número de alunos (casos totais):
+> O número total de alunos é de:
+> O número de torcedores do Vasco é n(V) = 6.
+> Logo, a probabilidade desejada é:
+> Nessa seção, vamos calcular a probabilidade de eventos que resultam de combinações de
+> outros eventos.
+> Teorema da União
+> A união do evento A com o evento B, que representamos como A ∪ B (A OU B), é um novo
+> evento, em que estão incluídos tanto os elementos de A quanto os de B, conforme indicado no
+> diagrama abaixo.
+> Por exemplo, considerando o lançamento de um dado, se o evento A representa os resultados
+> menores que 5 e o evento B representa os resultados maiores que 3, então a união dos eventos
+> corresponde aos valores menores que 5 OU maiores que 3:
+> A = {1, 2, 3, 4}
+> B = {4, 5, 6}
+> P =
+> ​ =
+> n mero de casos totais
+> uˊ
+> n mero de casos favor veis
+> uˊ
+> aˊ
+> ​
+> n(U)
+> n(V )
+> n(U) = 7 + 6 + 5 + 4 + 3 = 25
+> P =
+> ​ =
+> 25
+> 6
+> 0,24 = 24%
+> Combinações de Eventos
+>
+> A ∪ B = {1, 2, 3, 4, 5, 6}
+> A união corresponde à soma dos elementos de A e B, mas sem duplicar os elementos que
+> constam em ambos os eventos (nesse exemplo, o número 4).
+> Os elementos que constam em ambos os eventos pertencem à interseção, que representamos
+> como A ∩ B (A E B), e corresponde à região cinza no diagrama abaixo.
+> Nesse exemplo, temos:
+> A ∩ B = {4}
+> Para calcular o número de elementos na união, sem duplicar os elementos da interseção,
+> somamos os elementos de ambos os eventos e subtraímos os elementos da interseção, para
+> que não sejam somados duas vezes:
+> Assim, a probabilidade da união é dada por:
+> Sendo A = {1, 2, 3, 4}, B = {4, 5, 6} e A ∩ B = {4}, as probabilidades dos eventos A, B e da
+> interseção, considerando o Espaço Amostral U = {1, 2, 3, 4, 5, 6}, são:
+> E a probabilidade da união é:
+> n(A ∪B) = n(A) + n(B) −n(A ∩B)
+> ​
+> P(A ∪B) = P(A) + P(B) −P(A ∩B)
+> ​
+> P(A) =
+> ​ =
+> n(U)
+> n(A)
+> ​,   P(B) =
+> 6
+> 4
+> ​ =
+> n(U)
+> n(B)
+> ​,   P(A ∩
+> 6
+> 3
+> B) =
+> ​ =
+> n(U)
+> n(A ∩B)
+> ​6
+> 1
+> P(A ∪B) = P(A) + P(B) −P(A ∩B) =
+> ​ +
+> 6
+> 4
+> ​ −
+> 6
+> 3
+> ​ =
+> 6
+> 1
+> ​ =
+> 6
+> 6
+> 1
+
+## (sem heading) (25)
 
 ### Q2 · #4000943055 · FGV Agente de Polícia Científica (PC RJ) 2021 · sem resposta ⚠️ fórmula
 
@@ -1615,120 +1719,6 @@ Gabarito: **E**
 > 144
 >
 > E a probabilidade complementar é:
-
-### Q26 · #4001015754 · FGV Perito Criminal 4ª Classe - Economia (PC AM) 2021 · sem resposta
-
-*Polícia Civil do Estado do Amazonas* · p. 75
-
-Considere dois eventos A e B mutuamente exclusivos e que Prob(.) indica a probabilidade do evento indicado
-entre parênteses. Logo
-
-- **A)** 𝑃𝑟𝑜𝑏(A ∩ B) = Prob(A)Prob(B).
-- **B)** 𝑃𝑟𝑜𝑏(A U B) = Prob(A)Prob(B).
-- **C)** 𝑃𝑟𝑜𝑏(A ∩ B) = 0. ✅
-- **D)** 𝑃𝑟𝑜𝑏(A U B) = 0.
-- **E)** 𝑃𝑟𝑜𝑏(A U B) = 1.
-
-Gabarito: **C**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA C.
-> Eventos mutuamente exclusivos (ou excludentes) são aqueles que não apresentam interseção (conjunto vazio). Logo, a
-> probabilidade da interseção é igual a zero:
-> Prob(A ∩ B) = 0, se A e B são eventos mutuamente exclusivos
-> Logo, a alternativa A está incorreta e a alternativa C está correta. Em relação às demais alternativas, a probabilidade da
-> união é dada pela soma das probabilidades:
-> Prob(A U B) = Prob(A) + Prob(B)
-> Logo, as alternativas B, D e E estão incorretas.
-> 8.5 Probabilidade Condicional
-> P(3) =
-> ​ =
-> 32
-> x
-> .
-> ​ =
-> 61
-> 144
-> 9
-> 1
-> 61
-> 16
-> P(2 ou 4) = 1 −P(3) = 1 −
-> ​ =
-> 61
-> 16
-> ​
-> 61
-> 45
-> 
-> Para assistir ao vídeo correspondente, acesse o LDI.
-> 
-> Para assistir ao vídeo correspondente, acesse o LDI.
->
-> A probabilidade condicional trabalha com a probabilidade de um evento ocorrer, sabendo que
-> outro já ocorreu.
-> Por exemplo, vamos supor que, em um auditório, existam enfermeiros e dentistas, tanto homens
-> quanto mulheres. Podemos calcular a probabilidade de uma pessoa escolhida aleatoriamente
-> ser enfermeiro, sabendo que é homem.
-> O fato de sabermos que a pessoa escolhida é homem corresponde a uma redução do universo
-> de possibilidades – não estamos mais considerando todo o auditório, mas apenas os homens
-> nesse auditório. Com esse “novo” universo, calculamos a probabilidade de esse homem ser
-> enfermeiro.
-> Para ilustrar, vamos atribuir números a esse exemplo, conforme tabela abaixo:
-> Nesse caso, o “novo” universo são os 120 homens, ao invés de todas as 200 pessoas no
-> auditório. Assim, a probabilidade de ser um enfermeiro pode ser calculado pela razão entre os
-> casos favoráveis (número de enfermeiros) e os casos possíveis (número de homens), nesse
-> "novo" universo:
-> O que fizemos foi dividir o número de enfermeiros e homens (interseção) pelo número de
-> homens (evento que se sabe ter ocorrido).
-> Dividindo tanto o numerador quanto o denominador pelo número de elementos de todo o
-> Espaço Amostral n(U), obtemos a fórmula da probabilidade de condicional do evento E, dado o
-> evento H, indicada por P(E|H):
-> Probabilidade Condicional
-> ​
-> ​
-> Homens
-> Mulheres
-> Totais
-> Enfermeiros
-> 40
-> 50
-> 90
-> Dentistas
-> 80
-> 30
-> 110
-> Totais
-> 120
-> 80
-> 200
-> ​
-> P =
-> ​ =
-> casos poss veis
-> ıˊ
-> casos favor veis
-> aˊ
-> ​
-> n U
-> (
-> ′)
-> n(A)
-> P =
-> ​ =
-> 120
-> 40
-> ​3
-> 1
-> P =
-> ​
-> n(H)
-> n(E ∩H)
->
-> O evento que sabemos ter ocorrido (o evento "homem", no nosso exemplo) é chamado de
-> evento a priori (ocorre antes). O outro evento é aquele cuja probabilidade queremos calcular
-> (no nosso exemplo, o evento "enfermeiro"). Esse evento é chamado de evento a posteriori
-> […]
 
 ### Q29 · #59323306 · FGV Analista Judiciário - Área Apoio Especializado - Área Estatística (TJ AL) 2017 · sem resposta ⚠️ fórmula
 
@@ -2493,110 +2483,6 @@ Gabarito: **A**
 >  e
 >  são, respectivamente: 0,2; 0,6; 0,1.
 
-### Q56 · #260653868 · FGV Inspetor de Alunos (Pref Angra dos Reis/RJ) 2019 · sem resposta
-
-*Prefeitura de Angra dos Reis (RJ)* · p. 146
-
-Uma pesquisa feita com os alunos de uma sala mostrou que 7 alunos torcem pelo Flamengo, 6 pelo Vasco, 5 pelo
-Fluminense, 4 pelo Botafogo e 3 não torcem por time nenhum.
-Escolhendo ao acaso um dos alunos dessa turma, a probabilidade de que ele seja torcedor do Vasco é de
-
-- **A)** 12%.
-- **B)** 18%.
-- **C)** 20%.
-- **D)** 24%. ✅
-- **E)** 30%.
-
-Gabarito: **D**
-
-> [!quote]- Comentário do professor (Estratégia)
-> GABARITO: LETRA D.
-> A probabilidade de escolher um torcedor do Vasco equivale à razão entre o número de torcedores do Vasco (casos
-> favoráveis) e o número de alunos (casos totais):
-> O número total de alunos é de:
-> O número de torcedores do Vasco é n(V) = 6.
-> Logo, a probabilidade desejada é:
-> Nessa seção, vamos calcular a probabilidade de eventos que resultam de combinações de
-> outros eventos.
-> Teorema da União
-> A união do evento A com o evento B, que representamos como A ∪ B (A OU B), é um novo
-> evento, em que estão incluídos tanto os elementos de A quanto os de B, conforme indicado no
-> diagrama abaixo.
-> Por exemplo, considerando o lançamento de um dado, se o evento A representa os resultados
-> menores que 5 e o evento B representa os resultados maiores que 3, então a união dos eventos
-> corresponde aos valores menores que 5 OU maiores que 3:
-> A = {1, 2, 3, 4}
-> B = {4, 5, 6}
-> P =
-> ​ =
-> n mero de casos totais
-> uˊ
-> n mero de casos favor veis
-> uˊ
-> aˊ
-> ​
-> n(U)
-> n(V )
-> n(U) = 7 + 6 + 5 + 4 + 3 = 25
-> P =
-> ​ =
-> 25
-> 6
-> 0,24 = 24%
-> Combinações de Eventos
->
-> A ∪ B = {1, 2, 3, 4, 5, 6}
-> A união corresponde à soma dos elementos de A e B, mas sem duplicar os elementos que
-> constam em ambos os eventos (nesse exemplo, o número 4).
-> Os elementos que constam em ambos os eventos pertencem à interseção, que representamos
-> como A ∩ B (A E B), e corresponde à região cinza no diagrama abaixo.
-> Nesse exemplo, temos:
-> A ∩ B = {4}
-> Para calcular o número de elementos na união, sem duplicar os elementos da interseção,
-> somamos os elementos de ambos os eventos e subtraímos os elementos da interseção, para
-> que não sejam somados duas vezes:
-> Assim, a probabilidade da união é dada por:
-> Sendo A = {1, 2, 3, 4}, B = {4, 5, 6} e A ∩ B = {4}, as probabilidades dos eventos A, B e da
-> interseção, considerando o Espaço Amostral U = {1, 2, 3, 4, 5, 6}, são:
-> E a probabilidade da união é:
-> n(A ∪B) = n(A) + n(B) −n(A ∩B)
-> ​
-> P(A ∪B) = P(A) + P(B) −P(A ∩B)
-> ​
-> P(A) =
-> ​ =
-> n(U)
-> n(A)
-> ​,   P(B) =
-> 6
-> 4
-> ​ =
-> n(U)
-> n(B)
-> ​,   P(A ∩
-> 6
-> 3
-> B) =
-> ​ =
-> n(U)
-> n(A ∩B)
-> ​6
-> 1
-> P(A ∪B) = P(A) + P(B) −P(A ∩B) =
-> ​ +
-> 6
-> 4
-> ​ −
-> 6
-> 3
-> ​ =
-> 6
-> 1
-> ​ =
-> 6
-> 6
-> 1
-
 ### Q57 · #4001042363 · FGV Especialistas em Saúde - Estatístico (Pref Manaus/AM) 2021 · sem resposta
 
 *Prefeitura de Manaus (AM)* · p. 162
@@ -2721,6 +2607,122 @@ Gabarito: **A**
 > ímpares {1, 3, 7 e 9}, dentre 7, a probabilidade de selecionar um número ímpar é:
 > E a probabilidade de ambos os números serem ímpares é o produto (interseção de eventos independentes):
 > Logo, a probabilidade de o produto ser par é complementar:
+
+## Eventos Independentes e Eventos Mutuamente Excludentes (1)
+
+### Q26 · #4001015754 · FGV Perito Criminal 4ª Classe - Economia (PC AM) 2021 · sem resposta
+
+*Polícia Civil do Estado do Amazonas* · p. 75
+
+Considere dois eventos A e B mutuamente exclusivos e que Prob(.) indica a probabilidade do evento indicado
+entre parênteses. Logo
+
+- **A)** 𝑃𝑟𝑜𝑏(A ∩ B) = Prob(A)Prob(B).
+- **B)** 𝑃𝑟𝑜𝑏(A U B) = Prob(A)Prob(B).
+- **C)** 𝑃𝑟𝑜𝑏(A ∩ B) = 0. ✅
+- **D)** 𝑃𝑟𝑜𝑏(A U B) = 0.
+- **E)** 𝑃𝑟𝑜𝑏(A U B) = 1.
+
+Gabarito: **C**
+
+> [!quote]- Comentário do professor (Estratégia)
+> GABARITO: LETRA C.
+> Eventos mutuamente exclusivos (ou excludentes) são aqueles que não apresentam interseção (conjunto vazio). Logo, a
+> probabilidade da interseção é igual a zero:
+> Prob(A ∩ B) = 0, se A e B são eventos mutuamente exclusivos
+> Logo, a alternativa A está incorreta e a alternativa C está correta. Em relação às demais alternativas, a probabilidade da
+> união é dada pela soma das probabilidades:
+> Prob(A U B) = Prob(A) + Prob(B)
+> Logo, as alternativas B, D e E estão incorretas.
+> 8.5 Probabilidade Condicional
+> P(3) =
+> ​ =
+> 32
+> x
+> .
+> ​ =
+> 61
+> 144
+> 9
+> 1
+> 61
+> 16
+> P(2 ou 4) = 1 −P(3) = 1 −
+> ​ =
+> 61
+> 16
+> ​
+> 61
+> 45
+> 
+> Para assistir ao vídeo correspondente, acesse o LDI.
+> 
+> Para assistir ao vídeo correspondente, acesse o LDI.
+>
+> A probabilidade condicional trabalha com a probabilidade de um evento ocorrer, sabendo que
+> outro já ocorreu.
+> Por exemplo, vamos supor que, em um auditório, existam enfermeiros e dentistas, tanto homens
+> quanto mulheres. Podemos calcular a probabilidade de uma pessoa escolhida aleatoriamente
+> ser enfermeiro, sabendo que é homem.
+> O fato de sabermos que a pessoa escolhida é homem corresponde a uma redução do universo
+> de possibilidades – não estamos mais considerando todo o auditório, mas apenas os homens
+> nesse auditório. Com esse “novo” universo, calculamos a probabilidade de esse homem ser
+> enfermeiro.
+> Para ilustrar, vamos atribuir números a esse exemplo, conforme tabela abaixo:
+> Nesse caso, o “novo” universo são os 120 homens, ao invés de todas as 200 pessoas no
+> auditório. Assim, a probabilidade de ser um enfermeiro pode ser calculado pela razão entre os
+> casos favoráveis (número de enfermeiros) e os casos possíveis (número de homens), nesse
+> "novo" universo:
+> O que fizemos foi dividir o número de enfermeiros e homens (interseção) pelo número de
+> homens (evento que se sabe ter ocorrido).
+> Dividindo tanto o numerador quanto o denominador pelo número de elementos de todo o
+> Espaço Amostral n(U), obtemos a fórmula da probabilidade de condicional do evento E, dado o
+> evento H, indicada por P(E|H):
+> Probabilidade Condicional
+> ​
+> ​
+> Homens
+> Mulheres
+> Totais
+> Enfermeiros
+> 40
+> 50
+> 90
+> Dentistas
+> 80
+> 30
+> 110
+> Totais
+> 120
+> 80
+> 200
+> ​
+> P =
+> ​ =
+> casos poss veis
+> ıˊ
+> casos favor veis
+> aˊ
+> ​
+> n U
+> (
+> ′)
+> n(A)
+> P =
+> ​ =
+> 120
+> 40
+> ​3
+> 1
+> P =
+> ​
+> n(H)
+> n(E ∩H)
+>
+> O evento que sabemos ter ocorrido (o evento "homem", no nosso exemplo) é chamado de
+> evento a priori (ocorre antes). O outro evento é aquele cuja probabilidade queremos calcular
+> (no nosso exemplo, o evento "enfermeiro"). Esse evento é chamado de evento a posteriori
+> […]
 
 ## Teorema de Bayes (20)
 
@@ -3905,6 +3907,7 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 22 | [[P1 - Estatística#Problemas Introdutórios de Probabilidade: Eventos Equiprováveis e Abordagem Frequentista]] | #4000991468 | página |
 | 23 | [[P1 - Estatística#Problemas Introdutórios de Probabilidade: Eventos Equiprováveis e Abordagem Frequentista]] | #4001041028 | página |
 | 24 | [[P1 - Estatística#Problemas Introdutórios de Probabilidade: Eventos Equiprováveis e Abordagem Frequentista]] | #4001269813 | página |
+| 26 | [[P1 - Estatística#Eventos Independentes e Eventos Mutuamente Excludentes]] | #4001015754 | curadoria |
 | 27 | [[P1 - Estatística#Teorema de Bayes]] | #4000971559 | página |
 | 28 | [[P1 - Estatística#Teorema de Bayes]] | #62624738 | página |
 | 30 | [[P1 - Estatística#Teorema de Bayes]] | #62616131 | página |
@@ -3922,6 +3925,7 @@ Lido pelo simulado-banco, banco-questoes e bloco-banco (coluna Ref. TEC = #id da
 | 52 | [[P1 - Estatística#Teorema de Bayes]] | #4001228284 | página |
 | 53 | [[P1 - Estatística#Teorema de Bayes]] | #4001042364 | página |
 | 55 | [[P1 - Estatística#Teorema de Bayes]] | #4001243783 | página |
+| 56 | [[P1 - Estatística#Problemas Introdutórios de Probabilidade: Eventos Equiprováveis e Abordagem Frequentista]] | #260653868 | curadoria |
 | 59 | [[P1 - Estatística#Teorema de Bayes]] | #4000988827 | página |
 | 60 | [[P1 - Estatística#Teorema de Bayes]] | #4000873792 | página |
 | 61 | [[P1 - Estatística#Teorema de Bayes]] | #4000874038 | página |
