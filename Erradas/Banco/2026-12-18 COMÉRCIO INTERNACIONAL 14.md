@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "2"
 situacao: ainda errando
 volta_em: 2026-12-19
-erros_heading: 7
+erros_heading: 8
 ---
 # 'substancialmente todo o comércio' não permite excluir setor livremente
 

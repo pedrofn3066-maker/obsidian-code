@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando
 volta_em: 2026-12-20
-erros_heading: 2
+erros_heading: 3
 ---
 # encomendante é responsável solidário, não contribuinte
 

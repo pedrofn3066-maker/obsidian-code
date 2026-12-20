@@ -81,6 +81,28 @@ def pontos(nota):
     return _pontos[nota]
 
 
+RE_ALT = re.compile(r"^(?:> ?)?(?:\(A\)|- \*\*A\)\*\*|\*\*A\)\*\*|A\))")
+
+
+def assinatura(linhas):
+    """Começo (100 letras) e fim (60) do enunciado + começo da alternativa A (40), só letras e sem acento. A mesma questão aparece
+    com duas chaves (prova resolvida e caderno do TEC); a assinatura junta as duas no sorteio e na cobertura
+    (20/12/2026). O fim do enunciado e a alternativa A separam questões diferentes com o mesmo texto-base."""
+    txt, alt = [], ""
+    for l in linhas:
+        if RE_ALT.match(l.strip()):
+            alt = RE_ALT.sub("", l.strip(), count=1)
+            break
+        if l.lstrip("> ").startswith("*") and "·" in l:      # linha de órgão/página do caderno do TEC
+            continue
+        if re.match(r"^\d+\.\s+\S", l.strip()):          # título de capítulo colado pelo caderno do Estratégia
+            continue
+        txt.append(l)
+    letras = lambda x: re.sub(r"[^a-z]", "", norm(re.sub(r"<[^>]+>", "", x)))
+    so, a = letras(" ".join(txt)), letras(alt)
+    return f"{so[:100]}|{so[-60:]}|{a[:40]}" if len(so) >= 60 and a else None
+
+
 def cobertas():
     chaves = set()
     for f in AULA.glob("*.md"):
@@ -127,7 +149,7 @@ def ler_provas():
             t, n = tamanho("\n".join(corpo))
             ano, fiscal = ano_cargo(prova, True)
             out.append(dict(chave=f"{prova}#Q{m.group(1)}", fonte="prova", nota=link[0], heading=link[1],
-                            ano=ano, fiscal=fiscal,
+                            ano=ano, fiscal=fiscal, assin=assinatura(corpo),
                             gab=g.group(1), tam=t, chars=n, onde=f"{f.relative_to(VAULT)}:{a + 1}",
                             tema=cab.split("—", 1)[-1].strip()[:90]))
     return out
@@ -258,7 +280,7 @@ def ler_tec():
             nota, h = mapa[m.group(2)]
             ano, fiscal = ano_cargo(m.group(3), False)
             out.append(dict(chave=f"{idc.group(1)}:Q{m.group(1)}", fonte="TEC", nota=nota, heading=h,
-                            ano=ano, fiscal=fiscal,
+                            ano=ano, fiscal=fiscal, assin=assinatura(corpo),
                             gab=g.group(1) if g else "sem", tam=t, chars=n, onde=f"{f.relative_to(VAULT)}:{a + 1}",
                             tema=m.group(3)[:90]))
     return out
@@ -374,11 +396,13 @@ def sortear(banco, n, sem, filtro, sem_pesos=False):
     rnd.shuffle(vagas)
     for k, t in zip(vagas, tamanhos):
         hs = {q["heading"] for q in escolha if q["nota"] == k}
-        livres = [q for q in por_nota[k] if q["chave"] not in usadas]
+        livres = [q for q in por_nota[k] if q["chave"] not in usadas and q.get("assin") not in usadas]
         q = achar(livres, t, hs, restante)
         if q:
             escolha.append(q)
             usadas.add(q["chave"])
+            if q.get("assin"):
+                usadas.add(q["assin"])        # a mesma questão com a outra chave (prova × TEC) não volta
             if restante:
                 restante[q["cat"]] -= 1       # negativo = teto relaxado (q["_estouro"])
     return escolha, cota
@@ -445,8 +469,9 @@ def main():
     a = ap.parse_args()
     cob = cobertas()
     banco = ler_provas() + ler_tec()
+    assin_cob = {q["assin"] for q in banco if q["chave"] in cob and q.get("assin")}
     for q in banco:
-        q["coberta"] = q["chave"] in cob
+        q["coberta"] = q["chave"] in cob or q.get("assin") in assin_cob
     if not a.sem_pesos:
         pesar(banco)
     filtro = [x.strip() for x in a.materias.split(",")] if a.materias else None

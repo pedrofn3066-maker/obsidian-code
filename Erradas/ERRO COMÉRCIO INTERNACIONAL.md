@@ -18,6 +18,114 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/12
+
+> [!calendar]- 📅 20/12/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 20/12 12:19 · Comércio Internacional · Treino de Acordo sobre Facilitação do Comércio pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — objetivos do AFC
+> > Reduzir procedimentos ineficientes no comércio exterior e adotar boas práticas de governo, como coordenação entre órgãos, gestão de riscos e uso de tecnologias e padrões internacionais, são objetivos do:
+> >
+> > (A) Acordo sobre Barreiras Técnicas ao Comércio.
+> > (B) Acordo Geral sobre Tarifas Aduaneiras e Comércio.
+> > (C) Protocolo de Ouro Preto, de 1994, sobre o Mercosul.
+> > (D) <mark style="background:#affad1">Acordo sobre Facilitação do Comércio.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Acordo sobre a Implementação do Artigo VII do GATT.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O acordo da OMC que trata de ==desburocratizar o despacho== (procedimentos, coordenação entre órgãos, gestão de risco, OEA, auditoria pós-despacho) é o ==Acordo sobre Facilitação do Comércio==, promulgado pelo Decreto 9.326/2018. O Acordo do Artigo VII (marcado) é o de ==valoração aduaneira==: diz como achar o valor da mercadoria, não como simplificar procedimentos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Palavras de procedimento aduaneiro levam ao acordo de valoração; procedimento e risco = AFC.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:3028 e 3247-3256; 3271-3286 (gestão de risco, art. 7º)
+>
+> > [!question]- 20/12 14:21 · Comércio Internacional · Treino de defesa comercial pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — dumping predatório
+> > Partindo da ideia de que o dumping prejudica a economia do país importador, é correto afirmar que:
+> >
+> > (A) a diferença de preços entre o mercado do exportador e o do importador pode ser compensada com proposta de acordo de preços enviada ao país importador.
+> > (B) <mark style="background:#affad1">o caráter predatório do dumping está, basicamente, em eliminar a concorrência no país importador e dominar o mercado, para depois subir os preços.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o dumping é danoso porque os produtores do país importador baixam seus preços para enfrentar e anular a concorrência externa.</mark>
+> > (D) segundo o GATT, países que protegem o consumidor podem aceitar o dumping, por estimular a queda de preços.
+> > (E) a aplicação de direitos antidumping é obrigatória, para proteger o mercado produtor.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Dumping é prática do ==exportador estrangeiro==: vender abaixo do valor normal. O ==predatório== baixa o preço para ==eliminar a concorrência== no país importador e, dominado o mercado, ==subir os preços== (preço de monopólio). A (C) troca o agente: põe a redução de preço nos produtores locais, que reagem, mas não praticam dumping. E o antidumping é facultativo (E errada).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar quem pratica a conduta: exportador (dumping) × produtor doméstico (reação).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:1248 e 1139
+>
+> > [!question]- 20/12 14:21 · Comércio Internacional · Treino de valoração aduaneira pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — desconto comercial sem teto
+> > A Hidro Norte Importadora comprou de fabricante italiano 20 bombas centrífugas com desconto de 4% sobre o preço normal, por ser cliente antiga. Na fiscalização, a autoridade aduaneira recusou o desconto e cobrou os tributos sobre o preço cheio. Essa exigência da Receita:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">está correta, porque o Acordo de Valoração Aduaneira limita o desconto a no máximo 2%.</mark>
+> > (B) está correta, porque os valores divergem dos preços de outras operações idênticas.
+> > (C) está correta, porque, embora o AVA não limite o desconto, 4% não é razoável.
+> > (D) não está correta, porque o GATT tem entre seus objetivos a liberdade de comércio.
+> > (E) <mark style="background:#affad1">não está correta, porque o percentual é razoável, e cabe à Receita provar eventual subfaturamento.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O desconto comercial ==da própria operação reduz o valor aduaneiro==, e o AVA ==não fixa teto percentual==. A simples divergência de preço não basta: se a Receita suspeita de subfaturamento, ==o ônus da prova é dela==. O limite de 2% da (A) não existe no acordo. (Não confunda com os 2% do de minimis do antidumping.)
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Número inventado com cara de regra (2%); o AVA não tem teto de desconto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:2772 e 2820 (AVA, art. 1º; RA, arts. 76 e 86)
+>
+> > [!question]- 20/12 16:38 · Comércio Internacional · Treino de integração regional no GATT pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — art. XXIV prevê só ALC e UA
+> > A regra do GATT que admite os acordos regionais como exceção à cláusula da nação mais favorecida prevê expressamente as seguintes formas de integração:
+> >
+> > (A) <mark style="background:#affad1">área de livre comércio e união aduaneira.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">zona de preferência tarifária, área de livre comércio e união aduaneira.</mark>
+> > (C) área de livre comércio, união aduaneira e mercado comum.
+> > (D) união aduaneira, mercado comum e união econômica.
+> > (E) os cinco estágios de Balassa, da área de livre comércio à integração total.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O ==art. XXIV do GATT== só nomeia <span class="g-num">duas</span> formas: ==área de livre comércio== e ==união aduaneira== (mais o acordo provisório que leva a uma delas). A ZPT não está no art. XXIV: ela vive na Cláusula de Habilitação (1979), para países em desenvolvimento. Mercado comum e união econômica são estágios de Balassa, não do GATT.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: o trecho já estava grifado de vermelho. A ZPT entra como distrator porque é o 1º estágio de Balassa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]]
+> > > **Fonte:** P2 - Comércio Internacional.md:725 (PDF p. 5–9)
+>
+> > [!question]- 20/12 16:38 · Comércio Internacional · Treino de recurso ao TPR pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — ex aequo et bono não sobe ao TPR
+> > Num litígio do Mercosul, as partes acordaram que o Tribunal Arbitral Ad Hoc julgaria ex aequo et bono. Proferido o laudo, a parte vencida quer recorrer ao Tribunal Permanente de Revisão. É correto afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">cabe recurso de revisão, que reexaminará os fatos e o mérito.</mark>
+> > (B) cabe recurso, mas apenas quanto às questões de fato.
+> > (C) <mark style="background:#affad1">não cabe recurso de revisão, pois o TPR se limita a questões de direito, e o laudo por equidade não as tem.</mark>
+> > (D) cabe recurso diretamente ao Órgão de Apelação da OMC.
+> > (E) cabe recurso ao Grupo Mercado Comum, que pode reformar o laudo.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O recurso de revisão ao TPR é limitado a ==questões de direito e interpretações jurídicas==. Laudo por ==equidade (ex aequo et bono)== não decide pelo direito, então ==não cabe recurso de revisão==. A erra duas vezes: o TPR nunca reexamina fatos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: "não cabe recurso de revisão ao TPR" já estava grifado de vermelho.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]
+> > > **Fonte:** P2 - Comércio Internacional.md:1080–1081 (Protocolo de Olivos; PDF p. 81)
+
 ### 19/12
 
 > [!calendar]- 📅 19/12/2026 (1 dúvida · clique para expandir)

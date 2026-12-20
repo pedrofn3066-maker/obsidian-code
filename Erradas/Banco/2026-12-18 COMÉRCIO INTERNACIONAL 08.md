@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando
 volta_em: 2026-12-20
-erros_heading: 7
+erros_heading: 8
 ---
 # sem protecionismo líquido a terceiros (§ 5º, a)
 

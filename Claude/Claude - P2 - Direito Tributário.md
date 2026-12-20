@@ -8,6 +8,26 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/12
+
+> [!question]- 20/12/2026 · P2 - Direito Tributário · prazo dos embargos conta da garantia (análise enxuta do lote SM4 da /simulado)
+> **Explicação do Tutor:**
+> LEF: citado, o devedor tem ==5 dias para pagar ou garantir==.
+> Garantido o juízo, tem ==30 dias para embargar==, contados do depósito, da fiança/seguro ou da ==intimação da penhora==.
+> Os 15 dias são do CPC, não da LEF.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]] — MATERIAS/P2 - Direito Tributário.md:10032 e 9725 (LEF, Lei 6.830/1980, art. 16, III)
+
+> [!question]- 20/12/2026 · P2 - Direito Tributário · contribuição do segurado só custeia o RGPS (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Contribuição do segurado (art. 195, II) = ==só RGPS== (art. 167, XI).
+> Não custeia saúde nem assistência.
+> Não incide sobre aposentadoria e pensão do RGPS.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] — P2 - Direito Tributário.md:633 (a nota não traz o ponto; lastro na prova FGV 2022 SEFAZ-AM Q51; CF arts. 167, XI, e 195, II)
+
 ### 18/12
 
 > [!question]- 18/12/2026 · P2 - Direito Tributário · arrendamento mercantil está no rol; ações próprias, não (análise enxuta do lote R2 da /revisao)

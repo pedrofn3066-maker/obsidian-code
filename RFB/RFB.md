@@ -3,9 +3,9 @@ tipo: painel
 concurso: RFB
 cargo: Auditor-Fiscal da Receita Federal do Brasil (AFRFB)
 banca: FGV
-status: pré-edital
+status: edital publicado
 foco-desde: 2026-12-05
-atualizado: 2026-12-18
+atualizado: 2026-12-20
 ---
 
 # RFB — Painel
@@ -28,8 +28,8 @@ Siga o [[Plano de ação RFB]] na ordem. Decisões estruturais em [[Registro de 
 | --- | --- | --- |
 | Banca | **FGV**, contratada por dispensa de licitação (Termo de Dispensa nº 9/2026, 23/11/2026). O edital depende da assinatura do contrato | [Folha Dirigida](https://folha.qconcursos.com/n/concurso-receita-federal-2026-banca-definida), [Estratégia](https://www.estrategiaconcursos.com.br/blog/concurso-receita-federal-banca-fgv/amp/) |
 | Vagas | 146 autorizadas: **30 de auditor-fiscal** e 116 de analista-tributário (Portaria MGI nº 5.505, de 03/07/2026) | [Folha Dirigida](https://folha.qconcursos.com/n/concurso-receita-federal-2026-autorizacao) |
-| Edital | **Não saiu** (conferido em 18/12/2026). Previsões apontam dezembro de 2026, com prazo legal até 03/01/2027 | [Folha Dirigida](https://folha.qconcursos.com/n/concurso-receita-federal-2026-prazos), [Certou](https://certou.com.br/concurso-receita-federal-conteudo-cronograma/) |
-| Conteúdo programático | **Provisório**: divulgado pela Receita em 27/11/2026 e, no de auditor, retificado em 30/11/2026 (a primeira versão não era a final; a retificação pôs Economia e Finanças Públicas nos básicos). Módulo I: Português, Inglês, Raciocínio Lógico-Matemático e Estatística, Constitucional, Administrativo, Economia e Finanças Públicas, Administração Geral e Pública, Fluência em Dados. Módulo II: Contabilidade Geral e Avançada, Auditoria, Tributário, Previdenciário, Legislação Tributária, Comércio Internacional, Legislação Aduaneira. Sem quantidade de questões nem peso. A Receita avisa que vale só o que sair no edital. Verticalizado do Qconcursos em `inbox/RFB/verticalizado-rfb-auditor-fiscal-2026 (conteúdo provisório retificado).pdf` | [Direção Concursos](https://www.direcaoconcursos.com.br/noticias/concurso-receita-federal-conteudo-programatico-provisorio), [Gran Cursos](https://blog.grancursosonline.com.br/concurso-receita-federal-estude-com-o-conteudo-provisorio/) |
+| Edital | **Publicado**: Edital nº 1/2026, de 18/12/2026 (PDF da minuta revisada de 17/12/2026, baixado em 20/12/2026). Inscrições de 21/12/2026 a 04/02/2027; isenção da taxa até 05/01/2027; provas objetiva e discursiva em **21/03/2027** (Anexo IV, cronograma previsto). Imagem dos cartões em https://conhecimento.fgv.br/concursos/rfb26 | Edital nº 1/2026, Anexo IV |
+| Conteúdo programático | **Oficial**: Anexo I do Edital nº 1/2026, item a item em [[Edital 2026 - Conteúdo programático]] (só Auditor-Fiscal), pintado pelo domínio em [[Edital verticalizado]]. O conteúdo provisório de 27/11/2026 (retificado em 30/11/2026) fica em `inbox/RFB/` só como histórico | Edital nº 1/2026, Anexo I |
 | Último concurso | Edital 01/2022, FGV, provas em 19/03/2023: 140 objetivas (80 de manhã e 60 à tarde) e 2 discursivas | [página da FGV](https://conhecimento.fgv.br/concursos/rfb22) |
 | Peso dos itens (2023) | Segundo o Gran Cursos, todos valeram 1 ponto. **Não conferido no edital** | [Gran Cursos](https://blog.grancursosonline.com.br/concurso-receita-federal-prova-objetiva/amp/) |
 
@@ -41,8 +41,10 @@ Disciplinas agrupadas pelos módulos do **conteúdo programático provisório** 
 
 ### Pesos do edital de 2026 (18/12/2026)
 
-> [!warning] Fonte provisória
-> Números tirados de um post de cursinho (Instagram, 18/12/2026), não do texto oficial. Conferir no edital publicado.
+> [!info] Conferido no edital oficial (20/12/2026)
+> Edital nº 1/2026: quadro de disciplinas no item 9.6.4, pesos no 9.6.1, aprovação na objetiva no 9.6.12, discursiva nos 9.7.1, 9.7.3 e 9.7.11. Os números abaixo, tirados antes de um post de cursinho (18/12/2026), batem com o texto oficial.
+>
+> **Atenção:** além de 50% de acertos em cada módulo, quem tirar **nota zero em qualquer disciplina** é eliminado na objetiva (9.6.12, c). A discursiva só é corrigida para os aprovados e classificados até **4× as vagas** de cada modalidade (9.7.3; 30 vagas de auditor) e cada resposta tem de ter **20 a 30 linhas** (9.7.1).
 
 **Prova em 21/03/2027.** Total de **142 questões / 280 pontos**: Objetiva de **220 pontos** — Conhecimentos Básicos (Módulo I) com 60 questões de peso 1 (**mínimo 30 pts**); Conhecimentos Específicos (Módulo II) com 80 questões de **peso 2** = 160 pontos (**mínimo 80 pts**). Discursiva de **60 pontos** (**mínimo 30 pts**): uma questão de Direito Tributário e uma de Legislação Aduaneira, 30 cada. O `pontos` de cada nota passou a ser questões × peso (o valor de 2023 ficou em `pontos_2023`).
 

@@ -25,6 +25,38 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/12
+
+> [!calendar]- 📅 20/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 20/12 12:19 · Fluência de Dados · Treino de operadores do Python pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — potência é ** no Python
+> > Considere os seguintes operadores, nesta ordem: módulo (resto da divisão), exponenciação e comparação de igualdade. Assinale a opção que traz os símbolos que representam esses operadores no Python, respectivamente.
+> >
+> > (A) <mark style="background:#affad1">% ** ==</mark>
+> > (B) mod ^ =
+> > (C) % ** =
+> > (D) mod ** ==
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">% ^ ==</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No Python a ==potência é **==; o ^ é o OU exclusivo bit a bit (XOR), não exponenciação. O ^ como potência é do R. Resto é %, comparação de igualdade é == (o = sozinho é atribuição). Você acertou % e ==, mas trocou ** por ^.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Operação | Python | R |
+> > > | --- | --- | --- |
+> > > | potência | ** | ^ ou ** |
+> > > | resto | % | %% |
+> > > | igualdade | == | == |
+> > > | atribuição | = | <- ou = |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Contaminação com o R (e com a calculadora): ^ parece potência, mas no Python é XOR.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#Características, sintaxe e operadores]]
+> > > **Fonte:** MATERIAS/P2 - Fluência de Dados BD.md:2733 e 2746
+
 ### 13/12
 
 > [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)

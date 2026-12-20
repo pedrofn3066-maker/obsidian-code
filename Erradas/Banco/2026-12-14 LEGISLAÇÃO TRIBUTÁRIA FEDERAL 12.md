@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "2"
 situacao: ainda errando
 volta_em: 2026-12-15
-erros_heading: 6
+erros_heading: 7
 ---
 # exportação sem saída exige comprador no exterior (ou governo estrangeiro/organismo de que o Brasil é membro); empresa sediada no Brasil não serve
 

@@ -81,8 +81,40 @@ def revisao():
     return (f'<p class="k">Bastidores <b>· /revisao</b></p><h1>Toda manhã<em>começa assim.</em></h1>'
         f'<div class="masc" aria-hidden="true" style="left:760px;top:694px;width:220px;height:146px"></div>'+jan
         +'<div class="cap" style="left:96px;width:720px;top:1290px"><p>Primeiro, o que errei ontem. Depois, rodadas mistas <em>só no que ainda não fixei.</em></p><small>Claude Code<br>dentro do cofre do Obsidian</small></div>'+ASS)
+def hoje():
+    img='prints/obsidian-hoje-22-21.webp' if os.path.exists('prints/obsidian-hoje-22-21.webp') else 'prints/obsidian-hoje-22-21.png'
+    reg=(0,150,1388,1500); X,Y,W=-60,600,820
+    jan,s,h=janela(img,1388,1674,reg,X,Y,W,'Hoje')
+    P=lambda px,py:(X+px*s, Y+34+(py-reg[1])*s)
+    ax,ay=P(1152,314); bx,by=P(1144,1444)
+    return (f'<p class="k">Bastidores <b>· um dia de questões</b></p><h1>22 questões.<em>Uma escapou.</em></h1>'+jan
+        +f'<svg class="fio" viewBox="0 0 1080 1920" aria-hidden="true">'
+        f'<ellipse cx="{ax:.0f}" cy="{ay:.0f}" rx="62" ry="30" fill="none" stroke="var(--ouro)" stroke-width="3" transform="rotate(-3 {ax:.0f} {ay:.0f})"/>'
+        f'<path d="M820 {ay-70:.0f} C 790 {ay-60:.0f}, {ax+90:.0f} {ay-40:.0f}, {ax+66:.0f} {ay-14:.0f}" fill="none" stroke="var(--ouro)" stroke-width="2.5"/>'
+        f'<ellipse cx="{bx:.0f}" cy="{by:.0f}" rx="56" ry="28" fill="none" stroke="var(--ouro)" stroke-width="3" transform="rotate(2 {bx:.0f} {by:.0f})"/>'
+        f'<path d="M800 {by-34:.0f} C 770 {by-34:.0f}, {bx+90:.0f} {by-30:.0f}, {bx+58:.0f} {by-10:.0f}" fill="none" stroke="var(--ouro)" stroke-width="2.5"/></svg>'
+        f'<p class="mao" style="left:800px;top:{ay-140:.0f}px">21 de 22.</p>'
+        f'<p class="mao" style="left:806px;top:{by-62:.0f}px;font-size:40px;line-height:1.1">a que<br>escapou.</p>'
+        '<div class="cap" style="left:96px;right:96px;top:1486px"><p>Oito matérias, intercaladas. A errada era de Previdenciário: <em>volta amanhã, e de novo depois, até fixar.</em></p></div>'+ASS)
+def ciencia():
+    y=lambda v:1150-(v-30)/60*480; x0,x1=230,760
+    L=[('mudo',81,40,'leu 4 vezes',3),('acao',75,61,'leu 1 vez,<br>testou 3',5)]
+    svg='<svg class="fio" viewBox="0 0 1080 1920" aria-hidden="true">'
+    svg+=f'<line x1="{x0}" y1="1180" x2="{x0}" y2="650" stroke="var(--linha)" stroke-width="2"/><line x1="{x1}" y1="1180" x2="{x1}" y2="650" stroke="var(--linha)" stroke-width="2"/>'
+    txt=''
+    for cor,a,b,nome,w in L:
+        svg+=f'<line x1="{x0}" y1="{y(a):.0f}" x2="{x1}" y2="{y(b):.0f}" stroke="var(--{cor})" stroke-width="{w}" stroke-linecap="round"/>'
+        svg+=''.join(f'<circle cx="{xx}" cy="{y(v):.0f}" r="11" fill="var(--{cor})"/>' for xx,v in ((x0,a),(x1,b)))
+        txt+=f'<p style="position:absolute;right:{1080-x0+26}px;top:{y(a)-28:.0f}px;font-family:NY,Georgia,serif;font-size:44px;color:var(--{cor})">{a}%</p>'
+        txt+=f'<p style="position:absolute;left:{x1+26}px;top:{y(b)-30:.0f}px;font-family:NY,Georgia,serif;font-size:52px;line-height:1;color:var(--{cor})">{b}%<small style="display:block;margin-top:8px;font-family:Helvetica Neue,sans-serif;font-size:19px;letter-spacing:.14em;text-transform:uppercase;line-height:1.35;color:var(--mudo)">{nome}</small></p>'
+    svg+='</svg>'
+    eixo=''.join(f'<p style="position:absolute;left:{xx-120}px;width:240px;text-align:center;top:1196px;font-size:19px;letter-spacing:.2em;text-transform:uppercase;color:var(--mudo)">{t}</p>' for xx,t in ((x0,'5 minutos depois'),(x1,'1 semana depois')))
+    return (f'<p class="k">Bastidores <b>· por que revisar testando</b></p><h1>Reler engana.<em>Testar fica.</em></h1>'
+        +svg+txt+eixo+f'<p class="mao" style="left:{x0+40}px;top:640px;font-size:36px;color:var(--mudo)">quem releu saiu confiante.</p>'
+        +'<div class="cap" style="left:96px;right:96px;top:1270px"><p>Num experimento clássico, quem só releu o texto foi melhor no teste feito logo depois. Uma semana mais tarde, <em>quem se testou lembrava mais.</em> Numa revisão de dez técnicas, só duas tiveram nota alta: testar-se e espaçar a revisão.</p>'
+        '<small>Roediger &amp; Karpicke, 2006 · Dunlosky et al., 2013</small></div>'+ASS)
 FEED_S=.85; FEED_T=(40,round(84-268*FEED_S))   # do topo do kicker (268) até a assinatura cabe em 1350
-PECAS={'Errei Mahalanobis':mahalanobis,'148 mil palavras':grifos,'Marquei C, era B':erro,'Toda manhã':revisao}
+PECAS={'Errei Mahalanobis':mahalanobis,'148 mil palavras':grifos,'Marquei C, era B':erro,'Toda manhã':revisao,'22 questões':hoje,'Reler engana':ciencia}
 def shot(html,png,w,h):
     p=subprocess.Popen(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless=new','--user-data-dir='+str(S/'cr'),'--no-first-run','--hide-scrollbars','--force-device-scale-factor=1',f'--window-size={w},{h}','--screenshot='+str(d/png),(d/html).as_uri()],stderr=subprocess.DEVNULL)
     try:p.wait(40)
@@ -98,6 +130,7 @@ body::after{{content:"";position:absolute;inset:0;background-image:{GRAO};mix-bl
 .kk{{position:absolute;font-size:19px;letter-spacing:.3em;text-transform:uppercase;color:var(--ourotx)}}
 .kk b{{font-weight:400;color:var(--mudo)}}
 .masc{{position:absolute;background:url({MASCOTE}) 0 100%/contain no-repeat;image-rendering:pixelated}}
+.mao{{position:absolute;font-family:NY,Georgia,serif;font-style:italic;font-size:46px;color:var(--acao)}}
 .mono{{position:absolute;font-family:"SF Mono",Menlo,monospace;color:var(--texto)}}
 """
 def kk(x,y,tema): return f'<p class="kk" style="left:{x}px;top:{y}px">Bastidores <b>· {tema}</b></p>'
@@ -137,7 +170,28 @@ def capa_revisao():
         +f'<div class="masc" style="left:{cx-75}px;top:{cy-100}px;width:150px;height:100px"></div>'
         +kk(96,96,'/revisao')+'<h1 class="t" style="left:92px;top:200px">Toda<em>manhã.</em></h1>'
         +f'<p class="mono" style="left:96px;top:{cy+80}px;font-size:40px">/revisao<span style="display:inline-block;width:22px;height:42px;background:var(--acao);vertical-align:-6px;margin-left:8px"></span></p>')
-CAPAS={'Errei Mahalanobis':capa_mahalanobis,'148 mil palavras':capa_grifos,'Marquei C, era B':capa_erro,'Toda manhã':capa_revisao}
+def capa_hoje():
+    # 22 pontos numa grade 2 x 11; o 22º saiu da fila e o bichinho vai atrás
+    pts=''; x0,y0,g=150,560,72
+    for i in range(21):
+        c,l=i%11,i//11
+        pts+=f'<circle cx="{x0+c*g}" cy="{y0+l*g}" r="14" fill="var(--texto)" opacity=".85"/>'
+    ex,ey=x0+10*g+150,y0+g-190
+    trilha=''.join(f'<circle cx="{x0+10*g+k*30:.0f}" cy="{y0+g-k*38:.0f}" r="3" fill="var(--ouro)"/>' for k in range(1,5))
+    vazio=f'<circle cx="{x0+10*g}" cy="{y0+g}" r="14" fill="none" stroke="var(--mudo)" stroke-width="2" stroke-dasharray="3 6"/>'
+    return (f'<svg class="art" viewBox="0 0 1080 1350">{pts}{vazio}{trilha}<circle cx="{ex}" cy="{ey}" r="16" fill="var(--acao)"/></svg>'
+        +f'<div class="masc" style="left:{x0+10*g-40}px;top:{y0+g+44}px;width:120px;height:80px"></div>'
+        +kk(96,96,'um dia de questões')+'<h1 class="t" style="left:92px;top:1010px">22 questões.<em>Uma escapou.</em></h1>')
+def capa_ciencia():
+    # duas linhas que se cruzam: quem releu começa na frente e cai
+    a1,b1=(150,300),(960,860); a2,b2=(150,420),(960,620)
+    return (f'<svg class="art" viewBox="0 0 1080 1350"><line x1="{a1[0]}" y1="{a1[1]}" x2="{b1[0]}" y2="{b1[1]}" stroke="var(--mudo)" stroke-width="3" stroke-linecap="round" opacity=".7"/>'
+        f'<line x1="{a2[0]}" y1="{a2[1]}" x2="{b2[0]}" y2="{b2[1]}" stroke="var(--acao)" stroke-width="7" stroke-linecap="round"/>'
+        + ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="var(--{c})"/>' for (x,y),r,c in ((a1,12,'mudo'),(b1,12,'mudo'),(a2,15,'acao'),(b2,15,'acao')))
+        +'<circle cx="420" cy="487" r="26" fill="none" stroke="var(--ouro)" stroke-width="2.5"/></svg>'
+        +'<p class="mao" style="left:452px;top:360px;font-size:34px;color:var(--ourotx)">aqui virou.</p>'
+        +kk(96,96,'por que revisar testando')+'<h1 class="t" style="left:92px;top:1010px">Reler engana.<em>Testar fica.</em></h1>')
+CAPAS={'Errei Mahalanobis':capa_mahalanobis,'148 mil palavras':capa_grifos,'Marquei C, era B':capa_erro,'Toda manhã':capa_revisao,'22 questões':capa_hoje,'Reler engana':capa_ciencia}
 for nome,fn in PECAS.items():
     if sys.argv[1:] and nome not in sys.argv[1:]: continue
     corpo=fn()
@@ -149,6 +203,7 @@ for nome,fn in PECAS.items():
         f=f'Feed 2 - {nome} ({n})'; tx,ty=FEED_T
         (d/(f+'.html')).write_text(f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>{f}</title><style>:root{{{v}}}{CSS}body{{height:1350px}}</style><body><div style="position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;transform:translate({tx}px,{ty}px) scale({FEED_S})">{corpo}</div></body></html>')
         shot(f+'.html',f+'.png',1080,1350); print(f)
+    if nome not in CAPAS: continue
     corpo=CAPAS[nome]()
     for n,c in PAL.items():
         f=f'Capa - {nome} ({n})'; v=';'.join(f'--{k}:{x}' for k,x in c.items())

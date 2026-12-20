@@ -27,7 +27,7 @@ Pasta ou nota nova de rascunho, teste ou plugin morto vai para `Detalhes/` (índ
 | `Questoes/Provas/` | Provas antigas resolvidas. |
 | `Questoes/Pontos/` | Pontos cobrados dos cadernos do TEC (`/absorver-caderno`), lidos por `PY/pontos-heading.py "<nota>" "<heading>"`. `Questoes/Pontos/Banco/` é derivado (`PY/pontos-banco.py`). |
 | `Questoes/Cadernos/` | Cadernos inteiros por matéria (TEC via `PY/tec-caderno-nota.py`; Estratégia RFB via `PY/estrategia-caderno.py <pasta> --gravar`). Não edite à mão. Questão com ⚠️ fica fora da tabela e não é sorteada. Regerar renumera as chaves `<idCaderno>:Q<n>`. |
-| `RFB/` | `RFB.md` (o que se sabe, matriz de cobertura) e `Plano de ação RFB.md`. |
+| `RFB/` | `RFB.md` (o que se sabe, matriz de cobertura) e `Plano de ação RFB.md`. `Edital verticalizado.md` é gerado por `PY/edital-verticalizado.py` (o `plano-dia.py` roda uma vez por dia) a partir de `Edital 2026 - Conteúdo programático.md` (Anexo I, Auditor); não edite à mão: correções de nível vão em `Edital - domínio manual.md`. |
 | `Claude/` | Respostas salvas do `/tutor` e o painel `Claude - Controle de Estudos Diários.md`. |
 | `PY/` | Scripts de apoio. **Prefira rodá-los a ler arquivo na unha.** |
 | `Excalidraw/` | Mapas da `/mapa` (`PY/mapa-excalidraw.py`; regerar sobrescreve o desenho à mão). |

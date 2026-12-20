@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/12
+
+> [!question]- 20/12/2026 · P1 - Administração Geral · TAP é o documento da iniciação (análise enxuta do lote SM2 da /simulado)
+> **Explicação do Tutor:**
+> Iniciação = ==Termo de Abertura (TAP)==: autoriza o projeto, nomeia o gerente, resume necessidade e produto.
+> EAP e Plano de Gerenciamento = planejamento.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Grupo | Documento-símbolo |
+> > | --- | --- |
+> > | Iniciação | Termo de Abertura (TAP) e registro das partes interessadas |
+> > | Planejamento | EAP e Plano de Gerenciamento do Projeto |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração Geral#Partes interessadas, áreas de conhecimento e grupos de processos]] — MATERIAS/P1 - Administração Geral.md:4902 e 4907 (Guia PMBOK)
+
 ### 17/12
 
 > [!question]- 17/12/2026 · P1 - Administração Geral · informar o mercado é porta-voz; ligação é rede de contatos (análise enxuta do lote P5 da /slot S5)

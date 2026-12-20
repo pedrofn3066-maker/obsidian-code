@@ -3581,6 +3581,15 @@ def atualizar_paineis(hoje):
             print("Painel do INÍCIO: " + ("atualizado" if r.returncode == 0 else f"falhou ({r.stderr.strip()[-200:]})"))
     except Exception as e:
         print(f"Painel do INÍCIO: não atualizado ({e})", file=sys.stderr)
+    # Edital verticalizado (desde 20/12/2026): RFB/Edital verticalizado.md, de PY/edital-verticalizado.py.
+    dados = VAULT / "Painel" / "dados" / "edital-rfb.json"
+    try:
+        if not (dados.exists() and f'"gerado": "{hoje.isoformat()}"' in dados.read_text(encoding="utf-8")[:200]):
+            r = subprocess.run([sys.executable, str(Path(__file__).with_name("edital-verticalizado.py"))], cwd=VAULT,
+                               capture_output=True, text=True, timeout=180)
+            print("Edital verticalizado: " + ("atualizado" if r.returncode == 0 else f"falhou ({r.stderr.strip()[-200:]})"))
+    except Exception as e:
+        print(f"Edital verticalizado: não atualizado ({e})", file=sys.stderr)
 
 
 def main():

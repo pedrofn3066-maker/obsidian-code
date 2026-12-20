@@ -8,6 +8,17 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/12
+
+> [!question]- 20/12/2026 · P1 - Língua Portuguesa · dele não retoma alguém (análise enxuta do lote SM2 da /simulado)
+> **Explicação do Tutor:**
+> Para a FGV, ==ele/dele não retoma pronome indefinido== (alguém, ninguém): o referente é vago.
+> Troque por "essa pessoa" ou reformule.
+> Oblíquo *o/a* retomando substantivo claro (uma norma → a descumprem) está certo.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] — MATERIAS/P1 - Língua Portuguesa.md:1646 (Pref. BH 2024, FGV, gab. D)
+
 ### 09/12
 
 > [!question]- 09/12/2026 · P1 - Língua Portuguesa · a preposição do verbo da adjetiva sobe para antes do relativo (análise enxuta do lote R1 da /revisao S1)

@@ -20,6 +20,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/12
+
+> [!calendar]- 📅 20/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 20/12 12:19 · Administração Geral · Treino de gestão de projetos (PMBOK) pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — TAP é o documento da iniciação
+> > Na iniciação de um projeto, as informações levantadas são condensadas num único documento, que formaliza as necessidades do negócio, o entendimento das necessidades dos clientes e o novo produto, bem ou serviço, que resultará do projeto. Esse documento é o:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Estrutura Analítica do Projeto.</mark>
+> > (B) Termo Analítico do Projeto.
+> > (C) <mark style="background:#affad1">Termo de Abertura do Projeto.</mark>
+> > (D) Plano de Iniciação do Projeto.
+> > (E) Plano de Gerenciamento do Projeto.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Cada grupo de processos tem seu documento-símbolo. Na ==iniciação==, o documento único que autoriza o projeto, nomeia o gerente e resume necessidades do negócio e produto é o ==Termo de Abertura do Projeto (TAP, project charter)==. A EAP (marcada) é do ==planejamento==: decompõe o escopo em entregas e pacotes de trabalho, depois que o projeto já foi aberto.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Grupo | Documento-símbolo |
+> > > | --- | --- |
+> > > | Iniciação | Termo de Abertura (TAP) e registro das partes interessadas |
+> > > | Planejamento | EAP e Plano de Gerenciamento do Projeto |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Estrutura" e "Plano" soam como começo de projeto, mas são do planejamento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração Geral#Partes interessadas, áreas de conhecimento e grupos de processos]]
+> > > **Fonte:** MATERIAS/P1 - Administração Geral.md:4902 e 4907 (Guia PMBOK)
+
 ### 17/12
 
 > [!calendar]- 📅 17/12/2026 (5 dúvidas · clique para expandir)

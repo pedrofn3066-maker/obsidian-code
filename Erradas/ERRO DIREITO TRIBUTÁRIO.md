@@ -66,6 +66,51 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/12
+
+> [!calendar]- 📅 20/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 20/12 13:49 · Direito Tributário · Treino de execução fiscal pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — prazo dos embargos conta da garantia
+> > A União, representada pela PGFN, ajuizou execução fiscal contra a Empresa Ômega. O prazo para Ômega opor embargos à execução fiscal é de:
+> >
+> > (A) <mark style="background:#affad1">30 dias, contados da intimação da penhora.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">30 dias, contados da citação.</mark>
+> > (C) 15 dias, contados da citação.
+> > (D) 10 dias, contados do depósito.
+> > (E) 15 dias, contados da intimação da penhora.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na execução fiscal, os embargos só vêm ==depois de garantido o juízo==. Por isso o prazo de ==30 dias== conta da garantia: do depósito, da juntada da fiança ou seguro, ou da ==intimação da penhora==. A citação abre outro prazo, o de 5 dias para pagar ou garantir. Você acertou os 30 dias e trocou o marco.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Citação × intimação da penhora: na LEF os embargos dependem de garantia, então o prazo nunca corre da citação.
+> >
+> > > [!tip] 💡 Macete
+> > > Cita → 5 dias para pagar ou garantir; garante → 30 dias para embargar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]]
+> > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:10032 e 9725 (LEF, Lei 6.830/1980, art. 16, III)
+>
+> > [!question]- 20/12 16:38 · Direito Tributário · Treino de contribuições da seguridade pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — contribuição do segurado só custeia o RGPS
+> > Sobre a contribuição do trabalhador e dos demais segurados do regime geral, prevista na Constituição entre as fontes da seguridade social, é correto afirmar que
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">custeia toda a seguridade social, isto é, saúde, previdência e assistência social.</mark>
+> > (B) <mark style="background:#affad1">sua receita é vinculada ao pagamento de benefícios do regime geral de previdência social.</mark>
+> > (C) custeia apenas a previdência e a assistência social.
+> > (D) incide sobre as aposentadorias e pensões concedidas pelo regime geral.
+> > (E) não pode ter alíquotas progressivas, ao contrário da contribuição dos servidores públicos.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A seguridade tem várias fontes, mas a do ==trabalhador e demais segurados== (CF, art. 195, II) tem destino carimbado: o art. 167, XI, veda usá-la para outra coisa que não os ==benefícios do RGPS==. Por isso ela não custeia saúde nem assistência (A e C erram). D erra: a CF exclui aposentadorias e pensões do RGPS da incidência.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]
+> > > **Fonte:** P2 - Direito Tributário.md:633 (a nota não traz o ponto; lastro na prova FGV 2022 SEFAZ-AM Q51; CF arts. 167, XI, e 195, II)
+
 ### 18/12
 
 > [!calendar]- 📅 18/12/2026 (2 dúvidas · clique para expandir)

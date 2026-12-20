@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P9"
-situacao: ainda errando
-volta_em: 2026-11-10
+situacao: acertou depois
+volta_em: 2026-12-24
 erros_heading: 3
 ---
 # eficácia futura da nulidade: até 6 meses, prorrogável uma vez

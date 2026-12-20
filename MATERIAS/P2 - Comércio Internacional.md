@@ -1245,7 +1245,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - **Dumping não é proibido em si:** só é condenável com <mark>dano</mark> e <mark>nexo causal</mark>. Os três requisitos do direito antidumping são **dumping + dano + nexo** (p. 17–18 e 25).
 - **Dolo é irrelevante:** não se prova intenção de dominar mercado (p. 25).
 - **Espécies doutrinárias** (fora das normas da OMC, p. 18–19):
-  - **predatório:** reduz preço para <mark>eliminar a concorrência</mark> e depois cobrar preço de monopólio; é a espécie clássica e a única com dolo (FGV 2023, Q46, D);
+  - **predatório:** reduz preço para <mark>eliminar a concorrência</mark> <mark style="background:rgba(255,0,0,0.25)">e depois cobrar preço de monopólio</mark>; é a espécie clássica e a única com dolo (FGV 2023, Q46, D);
   - **social:** preço baixo por desrespeito a padrões trabalhistas;
   - **ambiental:** preço baixo por descumprir normas ambientais;
   - **cambial:** preço baixo por desvalorização artificial da moeda.
@@ -2817,7 +2817,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > - [[#Termos comerciais internacionais (Incoterms)]]: a base do valor aduaneiro no Brasil equivale ao **CIF** até o local de entrada (sem a capatazia nacional destacada).
 > - [[P2 - Legislação Aduaneira#II: natureza, lançamento, base de cálculo e pagamento]]: reflexo direto do art. 77 do RA na base de cálculo do II.
 
-**Descontos comerciais e controle/arbitramento do valor aduaneiro (AVA, art. 1º; RA, arts. 76 e 86):** o AVA **não estabelece teto percentual rígido** para descontos comerciais concedidos na própria operação (ex.: 3% reduz normalmente o valor aduaneiro); a mera divergência frente a outras operações não afasta automaticamente o 1º método, cabendo à RFB comprovar fraude/sonegação/conluio ou falta de documentos obrigatórios para arbitrar o preço (RA, art. 86).
+**Descontos comerciais e controle/arbitramento do valor aduaneiro (AVA, art. 1º; RA, arts. 76 e 86):** o AVA **<mark style="background:rgba(255,0,0,0.25)">não estabelece teto percentual rígido</mark>** para descontos comerciais concedidos na própria operação (ex.: 3% reduz normalmente o valor aduaneiro); a mera divergência frente a outras operações não afasta automaticamente o 1º método, cabendo à RFB comprovar fraude/sonegação/conluio ou falta de documentos obrigatórios para arbitrar o preço (RA, art. 86).
 
 > [!quote]- Texto literal: RA (Decreto 6.759/2009), arts. 76 e 86 (Planalto, baixado 2026-12-05)
 > **Art. 76.** Toda mercadoria submetida a despacho de importação está sujeita ao controle do correspondente valor aduaneiro.

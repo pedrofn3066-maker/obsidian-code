@@ -334,3 +334,21 @@ O | (B) inconstitucional, pois a segurança pública se custeia por impostos. |
 O | (C) inconstitucional, pois a matéria é privativa da União. |
 O | (D) constitucional, podendo cobrir também o policiamento ostensivo. |
 I | Você marcou C; gabarito E. Causa: não sabia. Alvará e atestado são atos de poder de polícia voltados a um estabelecimento ou pessoa: há aproveitamento individual, e o Estado que exerce a fiscalização pode cobrar a taxa. Difere da Q6: ali era o policiamento do evento, que é de todos. **(C)** confunde legislar sobre armas (União) com fiscalizar e cobrar pela fiscalização. A D erra porque policiamento ostensivo não entra em taxa. Fonte: `MATERIAS/P2 - Direito Tributário.md:856` e `MATERIAS/P2 - Direito Tributário.md:511` · caderno 984771920, Q6. [[P2 - Direito Tributário#Taxas: serviço, polícia e base de cálculo (jurisprudência)]] |
+
+T | 20/12 13:49 · prazo dos embargos conta da garantia |
+MCQ | A União, representada pela PGFN, ajuizou execução fiscal contra a Empresa Ômega. O prazo para Ômega opor embargos à execução fiscal é de: |
+A | (A) 30 dias, contados da intimação da penhora. |
+O | (B) 30 dias, contados da citação. |
+O | (C) 15 dias, contados da citação. |
+O | (D) 10 dias, contados do depósito. |
+O | (E) 15 dias, contados da intimação da penhora. |
+I | Você marcou B; gabarito A. Na execução fiscal, os embargos só vêm depois de garantido o juízo. Por isso o prazo de 30 dias conta da garantia: do depósito, da juntada da fiança ou seguro, ou da intimação da penhora. A citação abre outro prazo, o de 5 dias para pagar ou garantir. Você acertou os 30 dias e trocou o marco. Fonte: MATERIAS/P2 - Direito Tributário.md:10032 e 9725 (LEF, Lei 6.830/1980, art. 16, III). [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]] |
+
+T | 20/12 16:38 · contribuição do segurado só custeia o RGPS |
+MCQ | Sobre a contribuição do trabalhador e dos demais segurados do regime geral, prevista na Constituição entre as fontes da seguridade social, é correto afirmar que |
+A | (B) sua receita é vinculada ao pagamento de benefícios do regime geral de previdência social. |
+O | (A) custeia toda a seguridade social, isto é, saúde, previdência e assistência social. |
+O | (C) custeia apenas a previdência e a assistência social. |
+O | (D) incide sobre as aposentadorias e pensões concedidas pelo regime geral. |
+O | (E) não pode ter alíquotas progressivas, ao contrário da contribuição dos servidores públicos. |
+I | Você marcou A; gabarito B. Causa: chute. A seguridade tem várias fontes, mas a do trabalhador e demais segurados (CF, art. 195, II) tem destino carimbado: o art. 167, XI, veda usá-la para outra coisa que não os benefícios do RGPS. Por isso ela não custeia saúde nem assistência (A e C erram). D erra: a CF exclui aposentadorias e pensões do RGPS da incidência. Fonte: P2 - Direito Tributário.md:633 (a nota não traz o ponto; lastro na prova FGV 2022 SEFAZ-AM Q51; CF arts. 167, XI, e 195, II). [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |

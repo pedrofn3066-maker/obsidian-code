@@ -21,6 +21,68 @@ tags:
 > * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
 >   * **Assunto:** limite de 4 módulos só na agropecuária; seringueiro sem limite (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** empregador informa vínculo e remunerações (lote SM3 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** PF equiparada a empresa (lote SM5 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** 22,5% também sobre o contribuinte individual (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
+>   * **Assunto:** as cinco penalidades do RA (lote SM1 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** exclusões da isenção na ZFM (lote SM4 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** universalidade do despacho (lote SM4 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** IPI só sobre o excesso de 1%; II sobre tudo (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** encomendante é solidário, importador é contribuinte (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Língua Portuguesa|P1 - Língua Portuguesa]]
+>   * **Assunto:** dele não retoma alguém (lote SM2 da /simulado).
+>   * **Ação:** Salvo em Claude - P1 - Língua Portuguesa (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados BD|P2 - Fluência de Dados BD]]
+>   * **Assunto:** potência é ** no Python (lote SM2 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
+>   * **Assunto:** objetivos do AFC (lote SM2 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** dumping predatório (lote SM5 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** desconto comercial sem teto (lote SM5 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** art. XXIV prevê só ALC e UA (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** ex aequo et bono não sobe ao TPR (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
+>   * **Assunto:** CIDE-Remessas sobre patentes e marcas (lote SM2 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** devolução no não cumulativo vira crédito (lote SM4 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** integra a receita bruta; alíquota específica (lote SM5 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** repartição 30% Estado, 70% Município (lote SM6 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** contribuinte é PJ; software fora salvo transferência (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** data da exportação = declaração da trading (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Administração Geral|P1 - Administração Geral]]
+>   * **Assunto:** TAP é o documento da iniciação (lote SM2 da /simulado).
+>   * **Ação:** Salvo em Claude - P1 - Administração Geral (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** contrapartida de cada lançamento no caixa (lote SM3 da /simulado).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** documentar tempestivamente (lote SM4 da /simulado).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
+>   * **Assunto:** métodos de seleção da NBC TA 530 (lote SM6 da /simulado).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** prazo dos embargos conta da garantia (lote SM4 da /simulado).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** contribuição do segurado só custeia o RGPS (lote P1 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
 
 > [!calendar]- 📅 19/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]

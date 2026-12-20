@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "5"
 situacao: ainda errando
 volta_em: 2026-12-20
-erros_heading: 3
+erros_heading: 4
 ---
 # recurso ao TPR só discute direito; decisão por equidade não comporta recurso
 

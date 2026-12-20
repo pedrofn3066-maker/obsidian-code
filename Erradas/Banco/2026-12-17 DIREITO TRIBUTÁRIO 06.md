@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "CD1"
 situacao: ainda errando
 volta_em: 2026-12-18
-erros_heading: 3
+erros_heading: 4
 ---
 # a CSLL não é repartida com ninguém; vai à seguridade
 

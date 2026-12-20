@@ -8,6 +8,57 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/12
+
+> [!question]- 20/12/2026 · P2 - Legislação Aduaneira · as cinco penalidades do RA (análise enxuta do lote SM1 da /simulado)
+> **Explicação do Tutor:**
+> Penalidades aduaneiras = lista fechada de cinco: ==perdimento de veículo, de mercadoria e de moeda, multa e sanção administrativa==, separadas ou cumulativas.
+> Alternativa com um item real e um de fora (proibir de transacionar com a Fazenda, proibir de viajar, suspender cadastro) está errada.
+> Quem propõe é o AFRFB; quem aplica é a autoridade julgadora.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685)]] — MATERIAS/P2 - Legislação Aduaneira.md:6237 e 6266-6276 (RA, Decreto 6.759/2009, art. 675)
+
+> [!question]- 20/12/2026 · P2 - Legislação Aduaneira · exclusões da isenção na ZFM (análise enxuta do lote SM4 da /simulado)
+> **Explicação do Tutor:**
+> ZFM, entrada de estrangeira: ==isenção de II e IPI== (consumo, industrialização, agropecuária, pesca).
+> Exclusões: ==armas, fumo, bebidas alcoólicas, automóveis de passageiros, perfumaria==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º)]] — MATERIAS/P2 - Legislação Aduaneira.md:5252-5253 e 5261-5270 (RA, art. 505, § 1º)
+
+> [!question]- 20/12/2026 · P2 - Legislação Aduaneira · universalidade do despacho (análise enxuta do lote SM4 da /simulado)
+> **Explicação do Tutor:**
+> Despacho de importação é ==universal==: toda mercadoria do exterior, definitiva ou não, ==tributada, isenta ou imune==.
+> Pode ser em zona primária ou ==secundária==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]] — MATERIAS/P2 - Legislação Aduaneira.md:2243 e 2228 (RA, art. 543)
+
+> [!question]- 20/12/2026 · P2 - Legislação Aduaneira · IPI só sobre o excesso de 1%; II sobre tudo (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Granel acima de 1%: ==II cobra tudo==, ==IPI cobra só o excesso==.
+> Até 1%, nenhum dos dois.
+> A natureza da mercadoria (química etc.) não muda a regra.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Falta a granel | II | IPI |
+> > | --- | --- | --- |
+> > | até 1% | nada | nada |
+> > | acima de 1% | tudo | só o excesso |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] — P2 - Legislação Aduaneira.md:1542 e 1571 (RA, art. 238, §§ 3º e 4º; p. 164)
+
+> [!question]- 20/12/2026 · P2 - Legislação Aduaneira · encomendante é solidário, importador é contribuinte (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Contribuinte do II = ==quem registra a DI== (importador), na encomenda e na conta e ordem.
+> Encomendante e adquirente por conta e ordem = ==solidários== (art. 106).
+> Solidário sem benefício de ordem.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] — P2 - Legislação Aduaneira.md:1033 e 1036 (RA, arts. 104 e 106)
+
 ### 19/12
 
 > [!question]- 19/12/2026 · P2 - Legislação Aduaneira · encomendante é responsável solidário, não contribuinte (análise enxuta do lote P1 da /slot S2)

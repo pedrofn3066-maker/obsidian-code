@@ -8,6 +8,57 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/12
+
+> [!question]- 20/12/2026 · P2 - Legislação Tributária Federal · CIDE-Remessas sobre patentes e marcas (análise enxuta do lote SM2 da /simulado)
+> **Explicação do Tutor:**
+> CIDE-Remessas: royalties ao exterior por ==exploração de patentes e uso de marcas==, tecnologia e assistência técnica.
+> CIDE incide na importação e pode ter alíquota ==ad valorem ou específica== (nunca "exclusivamente" uma delas).
+> Categorias profissionais = contribuição corporativa, não CIDE.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]] — MATERIAS/P2 - Legislação Tributária Federal.md:7357 e 7367 (Lei 10.168/2000, art. 2º, § 1º); 7506 (CF, art. 149, § 2º)
+
+> [!question]- 20/12/2026 · P2 - Legislação Tributária Federal · devolução no não cumulativo vira crédito (análise enxuta do lote SM4 da /simulado)
+> **Explicação do Tutor:**
+> Devolução de vendas no PIS/COFINS: ==cumulativo = exclusão da base==; ==não cumulativo = crédito==.
+> Vendas canceladas, descontos incondicionais, ICMS destacado e revenda com ST são exclusões.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]] — MATERIAS/P2 - Legislação Tributária Federal.md:7833 (Lei 10.833/2003, art. 1º, § 3º, e art. 3º, VIII)
+
+> [!question]- 20/12/2026 · P2 - Legislação Tributária Federal · integra a receita bruta; alíquota específica (análise enxuta do lote SM5 da /simulado)
+> **Explicação do Tutor:**
+> CIDE-Combustíveis: alíquota ==específica== (R$/m³ ou R$/t), ==integra a receita bruta== do vendedor, incide sobre álcool, formulador só PJ, paga no registro da DI.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] — MATERIAS/P2 - Legislação Tributária Federal.md:7272, 7305 e 7310 (Lei 10.336/2001, arts. 4º, 5º, § 7º, e 6º); 7500
+
+> [!question]- 20/12/2026 · P2 - Legislação Tributária Federal · repartição 30% Estado, 70% Município (análise enxuta do lote SM6 da /simulado)
+> **Explicação do Tutor:**
+> IOF-ouro (ativo financeiro): incidência ==exclusiva do IOF==; ==30% Estado/DF/Território== de origem, ==70% Município== de origem; a União não fica com nada.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)]] — MATERIAS/P2 - Legislação Tributária Federal.md:6886 e 7185 (CF, art. 153, § 5º)
+
+> [!question]- 20/12/2026 · P2 - Legislação Tributária Federal · contribuinte é PJ; software fora salvo transferência (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> CIDE-Remessas: contribuinte é ==PJ==, alíquota 10%, administra a ==RFB==, subsidiária a lei do ==IR==.
+> Software: não incide, ==salvo transferência de tecnologia==.
+> Ente público pagando curso a servidor no exterior: fora (§ 6º).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]] — P2 - Legislação Tributária Federal.md:7356 e 7368 (Lei 10.168/2000, art. 2º, caput e § 1º-A, e art. 3º)
+
+> [!question]- 20/12/2026 · P2 - Legislação Tributária Federal · data da exportação = declaração da trading (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Conta e ordem: exportador fiscal é o ==produtor/revendedor contratante==.
+> Prazo: ==30 dias da contratação==.
+> Data da exportação: ==declaração de exportação da trading==, não a NF do produtor.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] — P2 - Legislação Tributária Federal.md:222 (RIPI, art. 19-A; p. 15)
+
 ### 17/12
 
 > [!question]- 17/12/2026 · P2 - Legislação Tributária Federal · nova industrialização reabre o IPI na segunda locação (análise enxuta do lote R1 da /revisao S1)

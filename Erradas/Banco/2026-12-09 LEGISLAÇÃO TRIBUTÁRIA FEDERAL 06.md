@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P1"
 situacao: acertou depois
 volta_em: 2026-12-16
-erros_heading: 6
+erros_heading: 7
 ---
 # pagamento a prazo: efeitos desde a contratação, sob condição resolutória, aperfeiçoados com o recebimento integral
 

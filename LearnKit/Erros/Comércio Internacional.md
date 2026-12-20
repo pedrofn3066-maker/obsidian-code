@@ -62,16 +62,6 @@ O | (D) Beta tem vantagem comparativa em carros e em milho. |
 O | (E) Beta não ganha com o comércio, por ser mais produtiva em tudo. |
 I | Você marcou B; gabarito A. Pergunte quanto milho se perde para fazer 1 carro. Gama: 20 ÷ 4 = **5 t**. Beta: 30 ÷ 5 = **6 t**. O carro sai mais barato em Gama, que tem a vantagem comparativa em carros. **(B)** inverte: 1 t de milho custa 0,2 carro em Gama e 0,17 em Beta, então o milho é de Beta. Fonte: `MATERIAS/P2 - Comércio Internacional.md:112`. [[P2 - Comércio Internacional#Teoria das Vantagens Comparativas (David Ricardo): custo de oportunidade, produtividade relativa × salário relativo e limites]] |
 
-^learnkit-236077130
-T | 16/12 11:36 · cotas, câmbio múltiplo, preferências e tributo maior são vedados |
-MCQ | Cotas de importação, câmbios diferenciados por operação, preferências a certos países em detrimento de outros e tributação interna mais onerosa para o produto importado são, segundo o GATT, medidas |
-A | (E) vedadas, por criarem obstáculos às trocas de mercadorias. |
-O | (A) admitidas em período de crise econômica, como regra. |
-O | (B) admitidas em substituição aos direitos antidumping. |
-O | (C) admitidas a países em desenvolvimento, sem limite de prazo. |
-O | (D) admitidas, desde que publicadas com antecedência. |
-I | Você marcou B; gabarito E. Causa: chute. Todas são vedadas: cada uma fere uma regra do GATT, cujo objetivo é eliminar obstáculos ao comércio. Existem exceções pontuais, mas não como regra. **(B)** o direito antidumping é resposta a uma prática desleal apurada em investigação, e não se troca por cota ou câmbio. Fonte: `MATERIAS/P2 - Comércio Internacional.md:600`. [[P2 - Comércio Internacional#Transparência, câmbio, subvenções e indústria nascente (GATT, arts. X, XV, XVI e XVIII)]] |
-
 ^learnkit-835802068
 T | 16/12 13:33 · o órgão máximo é a Conferência Ministerial, não o Conselho Geral |
 MCQ | Sobre a estrutura da OMC, assinale a afirmativa correta. |
@@ -225,3 +215,48 @@ O | (C) é cabível, desde que o GMC o autorize por consenso. |
 O | (D) não é cabível, pois o TPR só atua em instância única. |
 O | (E) é cabível, desde que interposto em conjunto pelos dois Estados. |
 I | Você marcou B; gabarito A. Causa: chute. O recurso de revisão é limitado a questões de direito e às interpretações jurídicas do laudo. Decisão ex aequo et bono se funda na equidade, sem questão de direito a rever: não cabe recurso. O exame de fatos e direito pelo TPR ocorre no acesso direto, em instância única, por acordo expresso. Fonte: MATERIAS/P2 - Comércio Internacional.md:1081; .vault-meta/pdf-md/RFB/Comercio-Internacional/4. Mercosul. Estrutura Institucional.md:3425-3474 (p. 80-81). [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |
+
+T | 20/12 12:19 · objetivos do AFC |
+MCQ | Reduzir procedimentos ineficientes no comércio exterior e adotar boas práticas de governo, como coordenação entre órgãos, gestão de riscos e uso de tecnologias e padrões internacionais, são objetivos do: |
+A | (D) Acordo sobre Facilitação do Comércio. |
+O | (A) Acordo sobre Barreiras Técnicas ao Comércio. |
+O | (B) Acordo Geral sobre Tarifas Aduaneiras e Comércio. |
+O | (C) Protocolo de Ouro Preto, de 1994, sobre o Mercosul. |
+O | (E) Acordo sobre a Implementação do Artigo VII do GATT. |
+I | Você marcou E; gabarito D. Causa: chute. O acordo da OMC que trata de desburocratizar o despacho (procedimentos, coordenação entre órgãos, gestão de risco, OEA, auditoria pós-despacho) é o Acordo sobre Facilitação do Comércio, promulgado pelo Decreto 9.326/2018. O Acordo do Artigo VII (marcado) é o de valoração aduaneira: diz como achar o valor da mercadoria, não como simplificar procedimentos. Fonte: MATERIAS/P2 - Comércio Internacional.md:3028 e 3247-3256; 3271-3286 (gestão de risco, art. 7º). [[P2 - Comércio Internacional#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]] |
+
+T | 20/12 14:21 · dumping predatório |
+MCQ | Partindo da ideia de que o dumping prejudica a economia do país importador, é correto afirmar que: |
+A | (B) o caráter predatório do dumping está, basicamente, em eliminar a concorrência no país importador e dominar o mercado, para depois subir os preços. |
+O | (A) a diferença de preços entre o mercado do exportador e o do importador pode ser compensada com proposta de acordo de preços enviada ao país importador. |
+O | (C) o dumping é danoso porque os produtores do país importador baixam seus preços para enfrentar e anular a concorrência externa. |
+O | (D) segundo o GATT, países que protegem o consumidor podem aceitar o dumping, por estimular a queda de preços. |
+O | (E) a aplicação de direitos antidumping é obrigatória, para proteger o mercado produtor. |
+I | Você marcou C; gabarito B. Dumping é prática do exportador estrangeiro: vender abaixo do valor normal. O predatório baixa o preço para eliminar a concorrência no país importador e, dominado o mercado, subir os preços (preço de monopólio). A (C) troca o agente: põe a redução de preço nos produtores locais, que reagem, mas não praticam dumping. E o antidumping é facultativo (E errada). Fonte: MATERIAS/P2 - Comércio Internacional.md:1248 e 1139. [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] |
+
+T | 20/12 14:21 · desconto comercial sem teto |
+MCQ | A Hidro Norte Importadora comprou de fabricante italiano 20 bombas centrífugas com desconto de 4% sobre o preço normal, por ser cliente antiga. Na fiscalização, a autoridade aduaneira recusou o desconto e cobrou os tributos sobre o preço cheio. Essa exigência da Receita: |
+A | (E) não está correta, porque o percentual é razoável, e cabe à Receita provar eventual subfaturamento. |
+O | (A) está correta, porque o Acordo de Valoração Aduaneira limita o desconto a no máximo 2%. |
+O | (B) está correta, porque os valores divergem dos preços de outras operações idênticas. |
+O | (C) está correta, porque, embora o AVA não limite o desconto, 4% não é razoável. |
+O | (D) não está correta, porque o GATT tem entre seus objetivos a liberdade de comércio. |
+I | Você marcou A; gabarito E. Causa: chute. O desconto comercial da própria operação reduz o valor aduaneiro, e o AVA não fixa teto percentual. A simples divergência de preço não basta: se a Receita suspeita de subfaturamento, o ônus da prova é dela. O limite de 2% da (A) não existe no acordo. (Não confunda com os 2% do de minimis do antidumping.) Fonte: MATERIAS/P2 - Comércio Internacional.md:2772 e 2820 (AVA, art. 1º; RA, arts. 76 e 86). [[P2 - Comércio Internacional#Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)]] |
+
+T | 20/12 16:38 · art. XXIV prevê só ALC e UA |
+MCQ | A regra do GATT que admite os acordos regionais como exceção à cláusula da nação mais favorecida prevê expressamente as seguintes formas de integração: |
+A | (A) área de livre comércio e união aduaneira. |
+O | (B) zona de preferência tarifária, área de livre comércio e união aduaneira. |
+O | (C) área de livre comércio, união aduaneira e mercado comum. |
+O | (D) união aduaneira, mercado comum e união econômica. |
+O | (E) os cinco estágios de Balassa, da área de livre comércio à integração total. |
+I | Você marcou B; gabarito A. Causa: chute. O art. XXIV do GATT só nomeia duas formas: área de livre comércio e união aduaneira (mais o acordo provisório que leva a uma delas). A ZPT não está no art. XXIV: ela vive na Cláusula de Habilitação (1979), para países em desenvolvimento. Mercado comum e união econômica são estágios de Balassa, não do GATT. Fonte: P2 - Comércio Internacional.md:725 (PDF p. 5–9). [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] |
+
+T | 20/12 16:38 · ex aequo et bono não sobe ao TPR |
+MCQ | Num litígio do Mercosul, as partes acordaram que o Tribunal Arbitral Ad Hoc julgaria ex aequo et bono. Proferido o laudo, a parte vencida quer recorrer ao Tribunal Permanente de Revisão. É correto afirmar que |
+A | (C) não cabe recurso de revisão, pois o TPR se limita a questões de direito, e o laudo por equidade não as tem. |
+O | (A) cabe recurso de revisão, que reexaminará os fatos e o mérito. |
+O | (B) cabe recurso, mas apenas quanto às questões de fato. |
+O | (D) cabe recurso diretamente ao Órgão de Apelação da OMC. |
+O | (E) cabe recurso ao Grupo Mercado Comum, que pode reformar o laudo. |
+I | Você marcou A; gabarito C. Causa: chute. O recurso de revisão ao TPR é limitado a questões de direito e interpretações jurídicas. Laudo por equidade (ex aequo et bono) não decide pelo direito, então não cabe recurso de revisão. A erra duas vezes: o TPR nunca reexamina fatos. Fonte: P2 - Comércio Internacional.md:1080–1081 (Protocolo de Olivos; PDF p. 81). [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |

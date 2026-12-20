@@ -2730,7 +2730,7 @@ Isso significa que não oferecem consultas complexas. Essas consultas simples n�
 
 | Grupo | Operadores |
 | --- | --- |
-| Aritméticos | `+ - * /`, `//` (divisão com piso: `25 // 4` = 6), `**` (potência), `%` (resto: `30 % 7` = 2) |
+| Aritméticos | `+ - * /`, `//` (divisão com piso: `25 // 4` = 6), `**` <mark style="background:rgba(255,0,0,0.25)">(potência)</mark>, `%` (resto: `30 % 7` = 2) |
 | Atribuição | `=`, `+=`, `-=`, `*=`, `/=` |
 | Comparação | `== != > < >= <=`; <mark>diferente é `!=`, nunca `<>`</mark> |
 | Lógicos | `and`, `or`, `not` |

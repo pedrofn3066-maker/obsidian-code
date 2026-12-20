@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "R1"
 situacao: acertou depois
 volta_em: 2026-12-19
-erros_heading: 5
+erros_heading: 6
 ---
 # o próprio II entra na base do IPI
 

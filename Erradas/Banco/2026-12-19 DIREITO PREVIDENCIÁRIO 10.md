@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "2"
 situacao: ainda errando
 volta_em: 2026-12-20
-erros_heading: 9
+erros_heading: 10
 ---
 # cooperativa de trabalho: tomadora paga 9/7/5 sobre a fatura
 

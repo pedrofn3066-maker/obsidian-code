@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P5"
 situacao: ainda errando
 volta_em: 2026-12-20
-erros_heading: 9
+erros_heading: 10
 ---
 # no cálculo do GILRAT, a remuneração do contribuinte individual fica fora
 

@@ -18,6 +18,144 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/12
+
+> [!calendar]- 📅 20/12/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 20/12 12:19 · Legislação Tributária Federal · Treino de CIDE pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — CIDE-Remessas sobre patentes e marcas
+> > A Sigma Alimentos Ltda., com sede no Brasil, paga mensalmente royalties à controladora no exterior pelo uso da marca e pela exploração de uma patente de envase. O contador prepara parecer sobre a CIDE, contribuição com previsão constitucional que alcança determinada atividade econômica como instrumento da atuação da União. À luz da Constituição e da legislação, é correto afirmar que a CIDE:
+> >
+> > (A) não incide sobre a importação de produtos estrangeiros.
+> > (B) não transita pelo orçamento como fonte de custeio das despesas públicas.
+> > (C) se destina a atender categorias profissionais e suas entidades representativas.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">tem alíquotas exclusivamente ad valorem, sobre a receita bruta ou o valor da operação.</mark>
+> > (E) <mark style="background:#affad1">incide sobre os contratos relativos à exploração de patentes e ao uso de marcas.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A CIDE-Remessas alcança ==contratos de transferência de tecnologia==, e a lei diz que são os de ==exploração de patentes ou de uso de marcas== e os de fornecimento de tecnologia e assistência técnica: é o caso da Sigma. A (D) erra pelo "exclusivamente": a CF permite à CIDE alíquota ad valorem <span class="g-cond">ou específica</span> (por unidade de medida). As outras: CIDE incide também na importação; passa pelo orçamento; e quem serve a categorias profissionais é a contribuição corporativa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Advérbio absoluto (exclusivamente) em alíquota: a CF admite ad valorem ou específica.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 10.168/2000, art. 2º, § 1º
+> > > Consideram-se, para fins desta Lei, contratos de transferência de tecnologia os relativos à exploração de patentes ou de uso de marcas e os de fornecimento de tecnologia e prestação de assistência técnica.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:7357 e 7367 (Lei 10.168/2000, art. 2º, § 1º); 7506 (CF, art. 149, § 2º)
+>
+> > [!question]- 20/12 13:49 · Legislação Tributária Federal · Treino de PIS e COFINS pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — devolução no não cumulativo vira crédito
+> > A Contribuição para o PIS/Pasep e a COFINS admitem várias exclusões na base de cálculo. Assinale o único valor que não pode ser excluído da base de cálculo dessas contribuições.
+> >
+> > (A) Valor das vendas canceladas.
+> > (B) Valor dos descontos incondicionais concedidos.
+> > (C) Valor do ICMS destacado no documento fiscal.
+> > (D) <mark style="background:#affad1">Valor das devoluções de vendas, no regime de apuração não cumulativa.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Receita da pessoa jurídica revendedora na revenda de mercadorias cuja contribuição é cobrada da vendedora como substituta tributária.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A devolução de vendas sai da base ==só no regime cumulativo==. No ==não cumulativo== ela não é excluída: ==gera crédito== (o vendedor recupera via crédito o que pagou na venda). A receita do revendedor em mercadoria com ST (marcada) é exclusão legítima, porque a contribuição já foi cobrada da substituta na etapa anterior.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A ressalva "no regime não cumulativo" é o que torna o item errado; o mesmo valor é exclusão no cumulativo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:7833 (Lei 10.833/2003, art. 1º, § 3º, e art. 3º, VIII)
+>
+> > [!question]- 20/12 14:21 · Legislação Tributária Federal · Treino de CIDE-Combustíveis pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — integra a receita bruta; alíquota específica
+> > A Petrosul Distribuidora importa gasolina e diesel e vende etanol no mercado interno, e revisa a CIDE-Combustíveis (Lei 10.336/2001). Sobre essa contribuição, é correto afirmar que:
+> >
+> > (A) a venda de etanol combustível no mercado interno não é fato gerador, porque o etanol não é composto de hidrocarbonetos.
+> > (B) o contribuinte formulador de combustíveis pode ser pessoa física.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a contribuição devida na venda dos combustíveis tributados não integra a receita bruta do vendedor.</mark>
+> > (D) na importação, a contribuição deve ser paga na data da entrega da mercadoria.
+> > (E) <mark style="background:#affad1">as alíquotas são específicas, expressas em unidades de medida: o metro cúbico e a tonelada.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A CIDE-Combustíveis tem ==alíquotas específicas==, em reais por ==m³ ou tonelada==, não percentuais. A (C) inverte a lei: a CIDE devida na comercialização ==integra a receita bruta do vendedor==. As demais: o álcool está no fato gerador; formulador só PJ; na importação paga-se no registro da DI. Ligação com o erro da manhã: lá a FGV dizia "exclusivamente ad valorem"; aqui a certa é a específica.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Não integra a receita bruta" soa como exclusão normal de tributo, mas a lei manda integrar.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 10.336/2001, art. 5º, § 7º
+> > > A Cide devida na comercialização dos produtos referidos no caput integra a receita bruta do vendedor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:7272, 7305 e 7310 (Lei 10.336/2001, arts. 4º, 5º, § 7º, e 6º); 7500
+>
+> > [!question]- 20/12 14:41 · Legislação Tributária Federal · Treino de IOF-ouro pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — repartição 30% Estado, 70% Município
+> > A Mineração Serra Dourada vende ouro do Pará a joalherias e, como ativo financeiro, a instituição autorizada. Como ativo financeiro, o imposto que incide e o percentual que fica com o Estado de origem são, respectivamente:
+> >
+> > (A) <mark style="background:#affad1">IOF, com 30% para o Estado.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">IOF, com 70% para o Estado.</mark>
+> > (C) ICMS, com 100% para o Estado.
+> > (D) ICMS, com 30% para o Estado.
+> > (E) ICMS, com 70% para o Estado.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Ouro ativo financeiro sofre ==só IOF==, e a arrecadação é ==toda repartida==: ==30% ao Estado== (DF ou Território) de origem e ==70% ao Município== de origem. Você acertou o imposto e inverteu a repartição: a fatia maior é do Município, onde está a lavra.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Inverter 30/70 entre Estado e Município.
+> >
+> > > [!tip] 💡 Macete
+> > > Ouro fica no chão do Município: 70% para quem tem a mina.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Tributária Federal.md:6886 e 7185 (CF, art. 153, § 5º)
+>
+> > [!question]- 20/12 16:38 · Legislação Tributária Federal · Treino de CIDE-Remessas pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — contribuinte é PJ; software fora salvo transferência
+> > Sobre a CIDE destinada a financiar o programa de interação universidade-empresa (CIDE-Remessas), assinale a afirmativa correta.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">É devida pela pessoa física que firma contrato de transferência de tecnologia com residente no exterior.</mark>
+> > (B) Incide quando uma autarquia municipal contrata instituição de ensino estrangeira para treinar seus servidores.
+> > (C) Sua administração e sua fiscalização cabem à Financiadora de Estudos e Projetos (FINEP).
+> > (D) Aplica-se a ela, subsidiariamente, a legislação da CIDE-Combustíveis.
+> > (E) <mark style="background:#affad1">Não incide sobre a licença de uso de programa de computador, salvo quando houver transferência da tecnologia correspondente.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Contribuinte da CIDE-Remessas é só a ==pessoa jurídica== (art. 2º, caput): A erra. Software fica fora, ==salvo transferência da tecnologia== (§ 1º-A): E certa. B erra pelo § 6º (ente público pagando curso a servidores); C erra (administra a ==Receita Federal==); D erra (subsidiária é a legislação do ==IR==).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > As quatro distratoras são exatamente as da nota (linha 7363): pessoa física, autarquia, FINEP, CIDE-Combustíveis.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal.md:7356 e 7368 (Lei 10.168/2000, art. 2º, caput e § 1º-A, e art. 3º)
+>
+> > [!question]- 20/12 16:38 · Legislação Tributária Federal · Treino de exportação por conta e ordem pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — data da exportação = declaração da trading
+> > A Indústria Rho contrata a Trading Tau para exportar um lote por conta e ordem. Para que Rho seja considerada exportadora, para efeito da imunidade do IPI, é correto afirmar que
+> >
+> > (A) a exportação deve ocorrer em até 180 dias da contratação, valendo como data a do embarque.
+> > (B) basta a contratação, sem prazo, valendo como data a da nota fiscal de Rho.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a exportação deve ocorrer em até 30 dias da contratação, valendo como data a da nota fiscal de saída de Rho.</mark>
+> > (D) a exportadora, para efeitos fiscais, é sempre a Trading Tau, nunca Rho.
+> > (E) <mark style="background:#affad1">a exportação deve ocorrer em até 30 dias da contratação, valendo como data a da declaração de exportação apresentada pela Trading.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Os <span class="g-prazo">30 dias</span> você acertou; o erro foi a data. Na conta e ordem (RIPI, art. 19-A), a data da exportação é a da ==declaração de exportação apresentada pela exportadora== (a trading), não a da nota fiscal de saída do produtor. Faz sentido: quem despacha é a trading, então o marco é o documento dela.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência no art. 19-A: o prazo de 30 dias e o produtor contratante já estavam grifados.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal.md:222 (RIPI, art. 19-A; p. 15)
+
 ### 17/12
 
 > [!calendar]- 📅 17/12/2026 (1 dúvida · clique para expandir)

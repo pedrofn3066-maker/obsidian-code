@@ -18,6 +18,132 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/12
+
+> [!calendar]- 📅 20/12/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 20/12 11:28 · Legislação Aduaneira · Treino de infrações e penalidades aduaneiras pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — as cinco penalidades do RA
+> > Pelo Regulamento Aduaneiro, as penalidades para as infrações aduaneiras podem ser aplicadas isolada ou cumulativamente. Essas penalidades consistem em:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">perdimento da mercadoria e proibição temporária de fazer transações com a Fazenda.</mark>
+> > (B) suspensão do cadastro de importadores e exportadores na Receita Federal.
+> > (C) <mark style="background:#affad1">perdimento do veículo, da mercadoria e da moeda, multa e sanções administrativas.</mark>
+> > (D) perdimento da moeda e proibição de viajar ao exterior, no caso de viajante.
+> > (E) aplicação de multas, que parte da doutrina considera sanções políticas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > As penalidades aduaneiras formam uma lista fechada de cinco: ==três perdimentos (veículo, mercadoria, moeda), multa e sanção administrativa==, aplicáveis separada ou cumulativamente. A (A) começa certa (perdimento da mercadoria), mas acrescenta a <span class="g-cond">proibição de transacionar com a Fazenda</span>, que não está na lista. Regra prática: qualquer item fora dos cinco (proibir de viajar, suspender cadastro, auto de infração) torna a alternativa errada.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Alternativa que mistura uma penalidade real com uma inventada; a parte certa faz parecer completa.
+> >
+> > > [!tip] 💡 Macete
+> > > 3P + M + S: perdimento de veículo, mercadoria e moeda, multa, sanção administrativa.
+> >
+> > > [!quote]- 📜 Texto literal — RA, art. 675
+> > > As infrações estão sujeitas às seguintes penalidades, aplicáveis separada ou cumulativamente: I - perdimento do veículo; II - perdimento da mercadoria; III - perdimento de moeda; IV - multa; e V - sanção administrativa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Aduaneira.md:6237 e 6266-6276 (RA, Decreto 6.759/2009, art. 675)
+>
+> > [!question]- 20/12 13:49 · Legislação Aduaneira · Treino de Zona Franca de Manaus pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — exclusões da isenção na ZFM
+> > A Rio Negro Importadora Ltda., de Manaus, vai trazer do exterior cinco lotes para consumo na Zona Franca de Manaus. Assinale a opção que indica os produtos isentos quando vêm do exterior.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Automóveis de passageiros.</mark>
+> > (B) <mark style="background:#affad1">Produtos de pesca.</mark>
+> > (C) Produtos de perfumaria.
+> > (D) Bebidas alcoólicas.
+> > (E) Armas e munições.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na entrada da ZFM a regra é a ==isenção de II e IPI== para consumo, industrialização, agropecuária, ==pesca== e outros fins. Ficam fora só cinco grupos: ==armas e munições, fumo, bebidas alcoólicas, automóveis de passageiros e perfumaria/cosméticos==. Automóvel de passageiros (marcado) está na lista de exclusões.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Questão inverte o raciocínio: quatro alternativas são as exclusões; a isenta é a atividade econômica da região.
+> >
+> > > [!tip] 💡 Macete
+> > > A-F-B-A-P: Armas, Fumo, Bebidas, Automóveis, Perfumaria.
+> >
+> > > [!quote]- 📜 Texto literal — RA, art. 505, § 1º
+> > > Excluem-se da isenção: I - armas e munições; II - fumo; III - bebidas alcoólicas; IV - automóveis de passageiros; e V - produtos de perfumaria ou de toucador, preparados e preparações cosméticas (...).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Aduaneira.md:5252-5253 e 5261-5270 (RA, art. 505, § 1º)
+>
+> > [!question]- 20/12 13:49 · Legislação Aduaneira · Treino de despacho de importação pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — universalidade do despacho
+> > A Trento Comércio Exterior Ltda. faz importação definitiva de máquinas, admissão temporária para feiras e importação de livros imunes. No resumo das regras do despacho de importação, é correto afirmar que:
+> >
+> > (A) <mark style="background:#affad1">toda mercadoria vinda do exterior, importada a título definitivo ou não, sujeita ou não ao pagamento do Imposto de Importação, deve passar por despacho de importação.</mark>
+> > (B) mercadorias nacionais ou nacionalizadas que são reimportadas não se consideram estrangeiras, exceto as enviadas em consignação que não encontraram comprador.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">o despacho de importação só pode ser feito na zona primária, que abrange o interior dos portos, os aeroportos e os pontos de fronteira alfandegados.</mark>
+> > (D) as informações do importador na declaração não produzem efeitos fiscais quando o despacho é interrompido ou o consignatário abandona a mercadoria.
+> > (E) a declaração de importação deve ser instruída com a via original do conhecimento de carga, e nenhum outro documento é aceito como comprovante da importação.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O despacho é ==universal==: ==toda mercadoria== procedente do exterior, definitiva ou temporária, ==sujeita ou não ao II== (inclusive imune), passa por despacho, com base em declaração à unidade sob cujo controle estiver. O "só" da (C) é o erro: o despacho pode ocorrer também em ==zona secundária== (recintos alfandegados, porto seco).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Advérbio restritivo ("só na zona primária"): despacho em zona secundária existe.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Aduaneira.md:2243 e 2228 (RA, art. 543)
+>
+> > [!question]- 20/12 16:38 · Legislação Aduaneira · Treino de granel no II e no IPI pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — IPI só sobre o excesso de 1%; II sobre tudo
+> > Na importação de 1.000 toneladas de um insumo químico a granel, a conferência apurou falta de 3% em relação ao manifestado. Quanto ao IPI vinculado à importação e ao II sobre a falta, é correto afirmar que
+> >
+> > (A) <mark style="background:#affad1">o IPI é exigido apenas sobre os 2% que excedem a tolerância de 1%, e o II, sobre toda a falta de 3%.</mark>
+> > (B) II e IPI são exigidos apenas sobre os 2% que excedem a tolerância.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">II e IPI são exigidos sobre toda a falta de 3%.</mark>
+> > (D) nada se exige, porque a quebra a granel é sempre tolerada.
+> > (E) o II é exigido apenas sobre o que exceder 1%, e o IPI, sobre toda a falta.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Os dois têm tolerância de ==1%== no granel, mas acima dela mudam: no ==IPI== exige-se ==somente o que exceder 1%== (RA, art. 238, § 4º); no ==II==, passou de 1%, exige-se a falta inteira. Ser produto químico não muda nada: a regra é do granel, não da mercadoria.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Falta a granel | II | IPI |
+> > > | --- | --- | --- |
+> > > | até 1% | nada | nada |
+> > > | acima de 1% | tudo | só o excesso |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: os trechos já estavam grifados de vermelho. Escolher a opção mais restritiva por instinto não funciona aqui.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:1542 e 1571 (RA, art. 238, §§ 3º e 4º; p. 164)
+>
+> > [!question]- 20/12 16:38 · Legislação Aduaneira · Treino de sujeitos do II pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — encomendante é solidário, importador é contribuinte
+> > Na importação por encomenda feita pela Importadora Lambda para o encomendante predeterminado Mu, quanto ao Imposto de Importação, é correto afirmar que
+> >
+> > (A) <mark style="background:#affad1">Lambda é contribuinte, como importadora, e Mu responde solidariamente.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Mu é contribuinte, e Lambda é responsável solidária.</mark>
+> > (C) ambas são contribuintes, em igualdade de condições.
+> > (D) Mu responde solidariamente, mas com benefício de ordem em relação a Lambda.
+> > (E) Mu não tem responsabilidade alguma, porque não registrou a declaração.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Contribuinte do II é o ==importador==, aquele ==em nome de quem se registra a declaração== (RA, art. 104, I): na encomenda é a importadora (Lambda), que compra com recursos próprios. O ==encomendante predeterminado== é ==responsável solidário== (art. 106), e solidariedade não comporta benefício de ordem (CTN, art. 124, par. único). Você inverteu os papéis.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: "encomendante predeterminado" já estava grifado de vermelho no art. 106.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]]
+> > > **Fonte:** P2 - Legislação Aduaneira.md:1033 e 1036 (RA, arts. 104 e 106)
+
 ### 19/12
 
 > [!calendar]- 📅 19/12/2026 (9 dúvidas · clique para expandir)

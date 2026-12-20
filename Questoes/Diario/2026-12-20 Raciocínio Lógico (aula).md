@@ -5,10 +5,11 @@ materia: "Raciocínio Lógico"
 bloco: "Mat. Fin./Estat./RLM"
 assuntos:
   - "Equivalências Lógicas"
+  - "- Juros Simples e Compostos;"
 slot:
-total: 1
-acertos: 1
-tempo_min: 1
+total: 2
+acertos: 2
+tempo_min: 6
 erro_tipo:
 banca: FGV
 origem: aula

@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "CD11"
 situacao: ainda errando
 volta_em: 2026-11-10
-erros_heading: 1
+erros_heading: 2
 ---
 # execução por carta: embargos oferecidos no deprecado, julgados no deprecante
 

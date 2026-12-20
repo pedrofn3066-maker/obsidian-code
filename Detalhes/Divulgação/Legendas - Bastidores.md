@@ -53,3 +53,45 @@ Quem decide o que volta é uma escada simples: um dia, dois, quatro, sete, quinz
 Leva por volta de meia hora.
 
 #obsidian #claudecode #revisaoespacada #receitafederal #diariodeestudos
+
+---
+
+## 22 questões. Uma escapou.
+
+**Feed**
+
+Vinte e duas questões hoje, de oito matérias, misturadas na mesma bateria. Acertei vinte e uma.
+
+A que escapou foi de Direito Previdenciário. Ela não fica esquecida no meio do caminho: vai para o caderno de erros com a resposta explicada e volta amanhã. Depois volta de novo, com intervalos cada vez maiores, até eu acertar em dois dias diferentes.
+
+Misturar as matérias custa um pouco mais no dia. Em troca, a prova não me pega de surpresa, porque ela também não vem em ordem.
+
+O painel é do meu cofre no Obsidian. As questões, a correção e o registro acontecem numa conversa com o Claude.
+
+#obsidian #claudecode #receitafederal #concursopublico #diariodeestudos
+
+**Story** (uma linha, se quiser escrever por cima)
+
+Hoje, 21 de 22. A que errei já tem data para voltar.
+
+---
+
+## Reler engana. Testar fica.
+
+**Feed**
+
+Reler dá a sensação de que a matéria entrou. O texto parece familiar, e familiar parece sabido.
+
+Num experimento de 2006, Roediger e Karpicke pediram a estudantes que aprendessem um texto. Um grupo leu quatro vezes. O outro leu uma vez e depois tentou escrever o que lembrava, três vezes. Cinco minutos depois, quem só releu foi melhor: 81% contra 75%. Uma semana depois, a ordem se inverteu: quem se testou lembrava 61%, e quem releu, 40%.
+
+Em 2013, Dunlosky e colegas revisaram dez técnicas de estudo. Só duas tiveram nota alta: testar-se e espaçar a revisão no tempo.
+
+É por isso que a minha revisão é feita de perguntas, não de releitura, e que cada ponto volta em 1, 2, 4, 7, 15, 30 e 60 dias.
+
+Roediger & Karpicke, Psychological Science, 2006. Dunlosky et al., Psychological Science in the Public Interest, 2013.
+
+#obsidian #claudecode #revisaoespacada #concursopublico #diariodeestudos
+
+**Story** (uma linha, se quiser escrever por cima)
+
+Cinco minutos depois, reler ganha. Uma semana depois, não.

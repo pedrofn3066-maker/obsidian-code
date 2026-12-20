@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando
 volta_em: 2026-12-19
-erros_heading: 7
+erros_heading: 8
 ---
 # com Balassa são 5 estágios e a ZPT fica fora
 

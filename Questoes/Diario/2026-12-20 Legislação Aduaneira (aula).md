@@ -11,10 +11,20 @@ assuntos:
   - "Imposto de Exportação (RA, arts. 212 a 217)"
   - "II: regimes de tributação simplificada, especial e unificada"
   - "Depósito afiançado (RA, arts. 488 a 492)"
+  - "Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685)"
+  - "ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º)"
+  - "REPORTO (RA, arts. 471 a 475; Lei 11.033/2004, arts. 13 a 16)"
+  - "Exportação temporária: prazo, extinção e descumprimento (RA, arts. 437, 443 a 446 e 724)"
+  - "Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)"
+  - "Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)"
+  - "II: fato gerador e seu momento"
+  - "II: não ocorrência e não incidência"
+  - "IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)"
+  - "II: sujeitos e mercadoria não identificada"
 slot:
-total: 7
-acertos: 7
-tempo_min: 11
+total: 19
+acertos: 14
+tempo_min: 41
 erro_tipo:
 banca: FGV
 origem: aula
@@ -24,6 +34,10 @@ obs: "Gerado de Questoes/Aula/2026-12-20.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Nenhum.
+- Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685) — 0/1
+- ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º) — 1/2
+- Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643) — 0/1
+- IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242) — 0/1
+- II: sujeitos e mercadoria não identificada — 0/1
 
 Log completo: [[2026-12-20]] (`Questoes/Aula/`).

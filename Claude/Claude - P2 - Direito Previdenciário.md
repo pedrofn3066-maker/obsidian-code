@@ -17,6 +17,38 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]] — MATERIAS/P2 - Direito Previdenciário.md:1403 e 1506; Lei 8.212/1991, art. 12, VII, a, 1 e 2
 
+> [!question]- 20/12/2026 · P2 - Direito Previdenciário · empregador informa vínculo e remunerações (análise enxuta do lote SM3 da /simulado)
+> **Explicação do Tutor:**
+> Segurado empregado: o ==empregador== desconta, recolhe e ==informa vínculo e remunerações==.
+> Falta de recolhimento: a ==RFB== fiscaliza e lança; o empregado não precisa ir à Justiça e não perde o direito ao benefício.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)]] — MATERIAS/P2 - Direito Previdenciário.md:2655 (Lei 8.212/1991, art. 32, III e IV)
+
+> [!question]- 20/12/2026 · P2 - Direito Previdenciário · PF equiparada a empresa (análise enxuta do lote SM5 da /simulado)
+> **Explicação do Tutor:**
+> Equiparados a empresa: ==contribuinte individual que contrata==, PF dona de obra, cooperativa, associação etc.
+> Empregador doméstico é ==contribuinte==, não segurado obrigatório por contratar.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]] — MATERIAS/P2 - Direito Previdenciário.md:1722 e 1726-1727 (Lei 8.212/1991, art. 15, parágrafo único); ponte em 1293
+
+> [!question]- 20/12/2026 · P2 - Direito Previdenciário · 22,5% também sobre o contribuinte individual (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> Banco: ==22,5%== sobre empregados, avulsos **e** contribuintes individuais.
+> O que não pega o CI é o ==GILRAT== (e o adicional de aposentadoria especial).
+> Não transfira a regra do GILRAT para o adicional.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Parcela | Empregado/avulso | Contribuinte individual |
+> > | --- | --- | --- |
+> > | 20% básica | sim | sim |
+> > | +2,5% banco | sim | sim |
+> > | GILRAT | sim | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — P2 - Direito Previdenciário.md:1837 (Lei 8.212/1991, art. 22, § 1º)
+
 ### 19/12
 
 > [!question]- 19/12/2026 · P2 - Direito Previdenciário · facultativo não sumiu com a CF/88; segurado especial não é todo rural (análise enxuta do lote P5 da /slot S6)

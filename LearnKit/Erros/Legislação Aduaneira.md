@@ -195,3 +195,48 @@ O | (C) paga só o II, e os demais tributos vêm no DAS. |
 O | (D) fica isenta do II, mas paga o AFRMM. |
 O | (E) na exportação, fica isenta do Imposto de Exportação. |
 I | Você marcou C; gabarito B. Causa: chute. O Simples não alcança a importação: os tributos aduaneiros são cobrados normalmente, fora do DAS, com isenção só do AFRMM e da CIDE-Combustíveis (LC 123, art. 13, § 3º). Na exportação, a receita é segregada para reduzir o Simples, mas o IE incide normalmente. A alternativa C põe no DAS o que a lei deixa fora. Fonte: P2 - Legislação Aduaneira.md:2165 (LC 123/2006, art. 13, § 1º e § 3º). [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]] |
+
+T | 20/12 11:28 · as cinco penalidades do RA |
+MCQ | Pelo Regulamento Aduaneiro, as penalidades para as infrações aduaneiras podem ser aplicadas isolada ou cumulativamente. Essas penalidades consistem em: |
+A | (C) perdimento do veículo, da mercadoria e da moeda, multa e sanções administrativas. |
+O | (A) perdimento da mercadoria e proibição temporária de fazer transações com a Fazenda. |
+O | (B) suspensão do cadastro de importadores e exportadores na Receita Federal. |
+O | (D) perdimento da moeda e proibição de viajar ao exterior, no caso de viajante. |
+O | (E) aplicação de multas, que parte da doutrina considera sanções políticas. |
+I | Você marcou A; gabarito C. Causa: chute. As penalidades aduaneiras formam uma lista fechada de cinco: três perdimentos (veículo, mercadoria, moeda), multa e sanção administrativa, aplicáveis separada ou cumulativamente. A (A) começa certa (perdimento da mercadoria), mas acrescenta a proibição de transacionar com a Fazenda, que não está na lista. Regra prática: qualquer item fora dos cinco (proibir de viajar, suspender cadastro, auto de infração) torna a alternativa errada. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:6237 e 6266-6276 (RA, Decreto 6.759/2009, art. 675). [[P2 - Legislação Aduaneira#Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685)]] |
+
+T | 20/12 13:49 · exclusões da isenção na ZFM |
+MCQ | A Rio Negro Importadora Ltda., de Manaus, vai trazer do exterior cinco lotes para consumo na Zona Franca de Manaus. Assinale a opção que indica os produtos isentos quando vêm do exterior. |
+A | (B) Produtos de pesca. |
+O | (A) Automóveis de passageiros. |
+O | (C) Produtos de perfumaria. |
+O | (D) Bebidas alcoólicas. |
+O | (E) Armas e munições. |
+I | Você marcou A; gabarito B. Causa: chute. Na entrada da ZFM a regra é a isenção de II e IPI para consumo, industrialização, agropecuária, pesca e outros fins. Ficam fora só cinco grupos: armas e munições, fumo, bebidas alcoólicas, automóveis de passageiros e perfumaria/cosméticos. Automóvel de passageiros (marcado) está na lista de exclusões. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:5252-5253 e 5261-5270 (RA, art. 505, § 1º). [[P2 - Legislação Aduaneira#ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º)]] |
+
+T | 20/12 13:49 · universalidade do despacho |
+MCQ | A Trento Comércio Exterior Ltda. faz importação definitiva de máquinas, admissão temporária para feiras e importação de livros imunes. No resumo das regras do despacho de importação, é correto afirmar que: |
+A | (A) toda mercadoria vinda do exterior, importada a título definitivo ou não, sujeita ou não ao pagamento do Imposto de Importação, deve passar por despacho de importação. |
+O | (B) mercadorias nacionais ou nacionalizadas que são reimportadas não se consideram estrangeiras, exceto as enviadas em consignação que não encontraram comprador. |
+O | (C) o despacho de importação só pode ser feito na zona primária, que abrange o interior dos portos, os aeroportos e os pontos de fronteira alfandegados. |
+O | (D) as informações do importador na declaração não produzem efeitos fiscais quando o despacho é interrompido ou o consignatário abandona a mercadoria. |
+O | (E) a declaração de importação deve ser instruída com a via original do conhecimento de carga, e nenhum outro documento é aceito como comprovante da importação. |
+I | Você marcou C; gabarito A. O despacho é universal: toda mercadoria procedente do exterior, definitiva ou temporária, sujeita ou não ao II (inclusive imune), passa por despacho, com base em declaração à unidade sob cujo controle estiver. O "só" da (C) é o erro: o despacho pode ocorrer também em zona secundária (recintos alfandegados, porto seco). Fonte: MATERIAS/P2 - Legislação Aduaneira.md:2243 e 2228 (RA, art. 543). [[P2 - Legislação Aduaneira#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]] |
+
+T | 20/12 16:38 · IPI só sobre o excesso de 1%; II sobre tudo |
+MCQ | Na importação de 1.000 toneladas de um insumo químico a granel, a conferência apurou falta de 3% em relação ao manifestado. Quanto ao IPI vinculado à importação e ao II sobre a falta, é correto afirmar que |
+A | (A) o IPI é exigido apenas sobre os 2% que excedem a tolerância de 1%, e o II, sobre toda a falta de 3%. |
+O | (B) II e IPI são exigidos apenas sobre os 2% que excedem a tolerância. |
+O | (C) II e IPI são exigidos sobre toda a falta de 3%. |
+O | (D) nada se exige, porque a quebra a granel é sempre tolerada. |
+O | (E) o II é exigido apenas sobre o que exceder 1%, e o IPI, sobre toda a falta. |
+I | Você marcou C; gabarito A. Causa: chute. Os dois têm tolerância de 1% no granel, mas acima dela mudam: no IPI exige-se somente o que exceder 1% (RA, art. 238, § 4º); no II, passou de 1%, exige-se a falta inteira. Ser produto químico não muda nada: a regra é do granel, não da mercadoria. Fonte: P2 - Legislação Aduaneira.md:1542 e 1571 (RA, art. 238, §§ 3º e 4º; p. 164). [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
+
+T | 20/12 16:38 · encomendante é solidário, importador é contribuinte |
+MCQ | Na importação por encomenda feita pela Importadora Lambda para o encomendante predeterminado Mu, quanto ao Imposto de Importação, é correto afirmar que |
+A | (A) Lambda é contribuinte, como importadora, e Mu responde solidariamente. |
+O | (B) Mu é contribuinte, e Lambda é responsável solidária. |
+O | (C) ambas são contribuintes, em igualdade de condições. |
+O | (D) Mu responde solidariamente, mas com benefício de ordem em relação a Lambda. |
+O | (E) Mu não tem responsabilidade alguma, porque não registrou a declaração. |
+I | Você marcou B; gabarito A. Contribuinte do II é o importador, aquele em nome de quem se registra a declaração (RA, art. 104, I): na encomenda é a importadora (Lambda), que compra com recursos próprios. O encomendante predeterminado é responsável solidário (art. 106), e solidariedade não comporta benefício de ordem (CTN, art. 124, par. único). Você inverteu os papéis. Fonte: P2 - Legislação Aduaneira.md:1033 e 1036 (RA, arts. 104 e 106). [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] |

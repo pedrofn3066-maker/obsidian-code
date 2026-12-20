@@ -332,3 +332,83 @@ body .leitura .callout[data-callout="semolhar"] > .callout-content { background:
   .rfb .disc .cob, .rfb .disc .cob-rot { display: none; }
   .rfb-topo { flex-direction: column; align-items: flex-start; }
 }
+
+/* ===== Edital verticalizado (20/12/2026): RFB/Edital verticalizado.md, de PY/edital-verticalizado.py ===== */
+.edital-v {
+  --ev-nao: #dcd9cf; --ev-lido: #a9c3e3; --ev-fraco: #d97757; --ev-regular: #e3b85c;
+  --ev-bom: #9cc08c; --ev-dominado: #4e8a5a; --ev-tempo: #8b80c4; --ev-linha: rgba(127,127,127,0.14);
+}
+.theme-dark .edital-v {
+  --ev-nao: #3d3c38; --ev-lido: #4d6f99; --ev-fraco: #c9694e; --ev-regular: #b8933f;
+  --ev-bom: #6f9a62; --ev-dominado: #4f9a63; --ev-tempo: #9a90d0; --ev-linha: rgba(255,255,255,0.08);
+}
+.edital-v .ev-nao { background: var(--ev-nao); } .edital-v .ev-lido { background: var(--ev-lido); }
+.edital-v .ev-fraco { background: var(--ev-fraco); } .edital-v .ev-regular { background: var(--ev-regular); }
+.edital-v .ev-bom { background: var(--ev-bom); } .edital-v .ev-dominado { background: var(--ev-dominado); }
+.edital-v h2, .edital-v .markdown-rendered h2, .edital-v .HyperMD-header-2 { font-size: 0.78em !important; font-weight: 600 !important; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted) !important; -webkit-text-fill-color: var(--text-muted) !important; background: none !important; margin: 2.4em 0 1em !important; border: none !important; text-decoration: none !important; box-shadow: none !important; }
+.edital-v h2::after, .edital-v h2::before { display: none !important; }
+
+/* topo: anel + números */
+.edital-v .ev-hero { display: flex; align-items: center; gap: 36px; margin: 1.2em 0 0.5em; }
+.edital-v .ev-rosca { width: 150px; height: 150px; flex: none; }
+.edital-v .ev-rosca circle { fill: none; stroke-width: 12; }
+.edital-v .ev-s-nao { stroke: var(--ev-nao); } .edital-v .ev-s-lido { stroke: var(--ev-lido); }
+.edital-v .ev-s-fraco { stroke: var(--ev-fraco); } .edital-v .ev-s-regular { stroke: var(--ev-regular); }
+.edital-v .ev-s-bom { stroke: var(--ev-bom); } .edital-v .ev-s-dominado { stroke: var(--ev-dominado); }
+.edital-v .ev-rosca text { text-anchor: middle; fill: var(--text-normal); }
+.edital-v .ev-rosca-num { font-size: 24px; font-weight: 700; }
+.edital-v .ev-rosca-sub { font-size: 8.5px; fill: var(--text-muted) !important; letter-spacing: 0.04em; }
+.edital-v .ev-dias { font-size: 2.2em; font-weight: 700; line-height: 1.1; }
+.edital-v .ev-sub { color: var(--text-muted); font-size: 0.88em; margin-top: 4px; }
+.edital-v .ev-stats { display: flex; gap: 30px; margin: 18px 0 14px; }
+.edital-v .ev-stats div { display: flex; flex-direction: column; }
+.edital-v .ev-stats b { font-size: 1.25em; }
+.edital-v .ev-stats span { font-size: 0.75em; color: var(--text-muted); }
+
+/* onde estão os pontos */
+.edital-v .ev-pontos { display: flex; flex-direction: column; gap: 9px; }
+.edital-v .ev-grupo { font-size: 0.7em; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-faint); margin-top: 10px; }
+.edital-v .ev-linha { display: grid; grid-template-columns: 210px minmax(0, 1fr) 92px; align-items: center; gap: 14px; font-size: 0.86em; }
+.edital-v .ev-rot { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.edital-v .ev-pista { display: block; }
+.edital-v .ev-barra { display: flex; height: 10px; border-radius: 5px; overflow: hidden; }
+.edital-v .ev-barra span { display: block; height: 100%; }
+.edital-v .ev-val { color: var(--text-muted); font-size: 0.9em; text-align: right; font-variant-numeric: tabular-nums; }
+.edital-v .ev-legenda { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.74em; color: var(--text-muted); margin-top: 16px; }
+.edital-v .ev-legenda span { display: inline-flex; align-items: center; gap: 6px; }
+.edital-v .ev-legenda i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; }
+
+/* ritmo */
+.edital-v .ev-linhas { width: 100%; height: 150px; }
+.edital-v .ev-linhas polyline { fill: none; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.edital-v .ev-grade { stroke: var(--ev-linha); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.edital-v .ev-l-tempo { stroke: var(--ev-tempo); background: var(--ev-tempo); stroke-dasharray: 4 4; }
+.edital-v .ev-l-estudado { stroke: var(--ev-lido); background: var(--ev-lido); }
+.edital-v .ev-l-dominio { stroke: var(--ev-dominado); background: var(--ev-dominado); }
+.edital-v .ev-traco { display: inline-block; width: 14px; height: 3px; border-radius: 2px; }
+.edital-v .ev-eixo { display: flex; justify-content: space-between; font-size: 0.72em; color: var(--text-faint); }
+
+/* itens */
+.edital-v .callout[data-callout="edital"] { --callout-color: 140, 140, 130; --callout-icon: lucide-chevron-right; background: transparent; border: none; border-bottom: 1px solid var(--ev-linha); border-radius: 0; padding: 10px 0; margin: 0; }
+.edital-v .callout[data-callout="edital"] .callout-icon { display: none; }
+.edital-v .callout[data-callout="edital"] .callout-title { font-size: 0.95em; font-weight: 500; }
+.edital-v .callout[data-callout="edital"] .callout-content { padding-top: 8px; }
+.edital-v ul.ev-lista { list-style: none; padding-left: 0; margin: 4px 0 8px; }
+.edital-v li.ev-it { display: flex; align-items: baseline; gap: 10px; padding: 5px 0; font-size: 0.88em; line-height: 1.45; }
+.edital-v li.ev-it::before { display: none; }
+.edital-v li.ev-it > i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; flex: none; align-self: center; }
+.edital-v li.ev-it > i.ev-rev { box-shadow: 0 0 0 2px var(--background-primary), 0 0 0 3px var(--ev-fraco); }
+.edital-v li.ev-prof0 { font-weight: 500; padding-top: 10px; }
+.edital-v li.ev-prof1 { padding-left: 20px; } .edital-v li.ev-prof2 { padding-left: 40px; color: var(--text-muted); }
+.edital-v li.ev-prof3 { padding-left: 60px; color: var(--text-muted); }
+.edital-v .ev-num { font-variant-numeric: tabular-nums; color: var(--text-faint); min-width: 3em; font-weight: 400; }
+.edital-v .ev-txt { flex: 1; }
+.edital-v .ev-fim { display: inline-flex; gap: 10px; align-items: baseline; font-size: 0.82em; color: var(--text-faint); font-weight: 400; white-space: nowrap; }
+.edital-v .ev-fgv { color: #c9a227; } .edital-v .ev-man { color: var(--text-accent); }
+.edital-v a.ev-ir { color: var(--text-faint); text-decoration: none; opacity: 0.6; }
+.edital-v a.ev-ir:hover { opacity: 1; color: var(--text-accent); }
+
+@media (max-width: 640px) {
+  .edital-v .ev-hero { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .edital-v .ev-linha { grid-template-columns: 120px minmax(0, 1fr) 70px; gap: 8px; }
+}

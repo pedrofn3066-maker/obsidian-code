@@ -1643,7 +1643,7 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 >   - **TCE-PI (2025 · ID 4001924804 · Gab C):** advérbio *lá* sem antecedente textual (referência exofórica/dêitica).
 >   - **PC-MG (2025 · ID 4001943665 · Gab E):** *Vossa Excelência* = altas autoridades (*Vossa Santidade* = só Papa).
 >   - **TJ-RJ (2024 · ID 4001639107 · Gab D):** em *"tudo o que ganho"*, *que* é relativo retomando *o* demonstrativo (não pronome pessoal).
->   - **Pref. BH (2024 · ID 4001515652 · Gab D):** entendimento FGV de que *ele* (*dele*) é inadequado para retomar o indefinido *alguém*.
+>   - **Pref. BH (2024 · ID 4001515652 · Gab D):** entendimento FGV de que *ele* (*dele*) é <mark style="background:rgba(255,0,0,0.25)">inadequado para retomar o indefinido</mark> *alguém*.
 >   - **DNIT (2024 · ID 4001571918 · Gab E):** retomada por advérbio (*aí* retomando *fundo das gavetas*), não por pronome.
 >   - **TJ-RN (2023 · ID 4001371355 · Gab C):** interrogativa indireta (*"...ainda não sabem quando vão instalar..."*).
 >   - **PGM Niterói (2023 · ID 4001418810 · Gab C):** conversão adequada de pergunta direta em pergunta indireta.

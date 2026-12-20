@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P2"
 situacao: acertou depois
-volta_em: 2026-12-15
+volta_em: 2026-12-22
 erros_heading: 2
 ---
 # tabelião e leiloeiro: ambos no IRPF, sem opção pelo IRPJ

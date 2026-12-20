@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "4"
 situacao: ainda errando
 volta_em: 2026-12-20
-erros_heading: 9
+erros_heading: 10
 ---
 # pôs o contribuinte individual na base do GILRAT
 

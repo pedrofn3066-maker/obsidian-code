@@ -8,6 +8,41 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/12
+
+> [!question]- 20/12/2026 · P1 - Auditoria · contrapartida de cada lançamento no caixa (análise enxuta do lote SM3 da /simulado)
+> **Explicação do Tutor:**
+> Em questão de disponibilidades, escreva o lançamento e olhe a ==contrapartida==.
+> Pagamento de empréstimo: C Caixa e passivo diminui. Cancelamento de venda: C Caixa e receita diminui.
+> Empréstimo fictício: D Caixa e passivo aumenta.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Lançamento | Efeito |
+> > | --- | --- | --- |
+> > | II pagamento de empréstimo | D Empréstimos / C Caixa | crédito no caixa, passivo diminui |
+> > | I cancelamento de venda | D Devolução (receita) / C Caixa | crédito no caixa, receita diminui |
+> > | III empréstimo fictício | D Caixa / C Empréstimos | débito no caixa, passivo aumenta |
+> > | V venda à vista como a prazo | D Clientes / C Vendas | falta débito no caixa |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Testes de superavaliação e subavaliação]] — MATERIAS/P1 - Auditoria.md:2243 e 2250-2253 (partidas dobradas: devedoras e credoras testadas juntas)
+
+> [!question]- 20/12/2026 · P1 - Auditoria · documentar tempestivamente (análise enxuta do lote SM4 da /simulado)
+> **Explicação do Tutor:**
+> Documentação de auditoria: ==preparar tempestivamente==; a posterior é menos precisa.
+> Comparabilidade e verificabilidade são da estrutura conceitual contábil, não da NBC TA 230.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#O que registrar e quando (NBC TA 230)]] — MATERIAS/P1 - Auditoria.md:859 (NBC TA 230)
+
+> [!question]- 20/12/2026 · P1 - Auditoria · métodos de seleção da NBC TA 530 (análise enxuta do lote SM6 da /simulado)
+> **Explicação do Tutor:**
+> NBC TA 530, seleção: ==aleatória, sistemática, unidade monetária, ao acaso, bloco==.
+> Bloco existe, mas em geral não serve à amostragem. "Por intervalo" não é método.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] — MATERIAS/P1 - Auditoria.md:1767 e 1803 (NBC TA 530)
+
 ### 17/12
 
 > [!question]- 17/12/2026 · P1 - Auditoria · vale o maior saldo credor, não o último (análise enxuta do lote R2 da /revisao)

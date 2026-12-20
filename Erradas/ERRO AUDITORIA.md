@@ -30,6 +30,83 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/12
+
+> [!calendar]- 📅 20/12/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 20/12 12:37 · Auditoria · Treino de superavaliação e subavaliação das disponibilidades pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — contrapartida de cada lançamento no caixa
+> > Na auditoria das disponibilidades, o auditor encontrou: I. cancelamento de vendas entregues e recebidas, sem devolução real; II. pagamento de empréstimos sem comprovação; III. empréstimos tomados que nunca existiram; IV. despesas registradas por valor menor que o comprovado; V. vendas à vista registradas a prazo. Efeitos, de cima para baixo: ( ) créditos no caixa que também diminuem o passivo; ( ) falta de débitos no caixa, lançados em outro ativo; ( ) créditos a menor no caixa, que aumentam o saldo e diminuem as despesas; ( ) créditos irregulares no caixa que diminuem as receitas; ( ) débitos irregulares no caixa que aumentam o passivo. A sequência correta é:
+> >
+> > (A) III – V – I – IV – II
+> > (B) <mark style="background:#affad1">II – V – IV – I – III</mark>
+> > (C) I – IV – V – II – III
+> > (D) III – V – IV – I – II
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">I – V – IV – II – III</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Resolva pela ==contrapartida de cada lançamento==. Pagar empréstimo (II) é D Passivo / C Caixa: crédito no caixa que ==diminui o passivo== (1º efeito). Cancelar venda (I) é D Receita (devolução) / C Caixa: crédito no caixa que ==diminui a receita== (4º efeito). Você trocou I e II, que são os dois créditos no caixa; a diferença está só na conta do outro lado. Os outros: V = débito em Clientes em vez de Caixa; IV = crédito menor no caixa e despesa menor; III = D Caixa / C Empréstimos fictício.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Lançamento | Efeito |
+> > > | --- | --- | --- |
+> > > | II pagamento de empréstimo | D Empréstimos / C Caixa | crédito no caixa, passivo diminui |
+> > > | I cancelamento de venda | D Devolução (receita) / C Caixa | crédito no caixa, receita diminui |
+> > > | III empréstimo fictício | D Caixa / C Empréstimos | débito no caixa, passivo aumenta |
+> > > | V venda à vista como a prazo | D Clientes / C Vendas | falta débito no caixa |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dois itens com crédito no caixa: só a contrapartida (passivo ou receita) separa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Testes de superavaliação e subavaliação]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:2243 e 2250-2253 (partidas dobradas: devedoras e credoras testadas juntas)
+>
+> > [!question]- 20/12 13:49 · Auditoria · Treino de documentação de auditoria pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — documentar tempestivamente
+> > Pela norma de auditoria sobre documentação, preparar documentação de auditoria suficiente e apropriada melhora a qualidade da auditoria quando isso é feito com:
+> >
+> > (A) comparabilidade.
+> > (B) materialidade.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">verificabilidade.</mark>
+> > (D) conservadorismo.
+> > (E) <mark style="background:#affad1">tempestividade.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A NBC TA 230 manda ==preparar a documentação tempestivamente==: a feita depois do trabalho tende a ser ==menos precisa==. A tempestividade é que melhora a qualidade e facilita a revisão antes do relatório. Verificabilidade (marcada) é característica qualitativa de melhoria da informação contábil (estrutura conceitual), não requisito da documentação de auditoria.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Distratores tirados das características qualitativas da contabilidade (comparabilidade, verificabilidade).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#O que registrar e quando (NBC TA 230)]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:859 (NBC TA 230)
+>
+> > [!question]- 20/12 14:41 · Auditoria · Treino de amostragem pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — métodos de seleção da NBC TA 530
+> > As alternativas abaixo trazem métodos que o auditor usa para selecionar amostras, exceto uma. Assinale-a.
+> >
+> > (A) Seleção aleatória.
+> > (B) Seleção sistemática.
+> > (C) <mark style="background:#affad1">Seleção por intervalo.</mark>
+> > (D) Seleção ao acaso.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Seleção de bloco.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A NBC TA 530 lista ==cinco métodos de seleção==: aleatória, sistemática, por unidade monetária, ao acaso e ==de bloco==. A seleção de bloco existe, só que ==em geral não serve== para amostragem, porque itens contíguos tendem a ser parecidos; por isso parece intrusa. "Seleção por intervalo" não está na lista (o intervalo é ferramenta da sistemática, não um método próprio).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Bloco é método previsto mas desaconselhado; "pouco usado" não é "inexistente".
+> >
+> > > [!tip] 💡 Macete
+> > > A-S-U-A-B: Aleatória, Sistemática, Unidade monetária, Acaso, Bloco.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:1767 e 1803 (NBC TA 530)
+
 ### 17/12
 
 > [!calendar]- 📅 17/12/2026 (1 dúvida · clique para expandir)

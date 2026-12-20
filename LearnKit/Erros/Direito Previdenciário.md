@@ -46,16 +46,6 @@ O | (D) O trabalhador avulso existe somente na atividade portuária, com interme
 O | (E) Somente trabalhadores subordinados são segurados obrigatórios. |
 I | Você marcou C; gabarito B. O segurado especial é segurado obrigatório, mas só o rural que preenche os requisitos (área, regime de economia familiar, sem empregados permanentes); o rural com empregados permanentes ou acima de 4 módulos é contribuinte individual. O segurado facultativo continua existindo: a universalidade abriu a previdência a quem não exerce atividade remunerada, justamente por meio dele. Fonte: P2 - Direito Previdenciário.md, Segurado especial (Lei 8.212, art. 12, VII) e Princípios (universalidade, abertura ao facultativo); FGV ATRFB 2023, Q37. [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]] |
 
-^learnkit-886779390
-T | 19/12 21:09 · 22,5% vale também para a base dos contribuintes individuais |
-MCQ | Uma cooperativa de crédito remunera empregados e contribuintes individuais. Sobre a contribuição patronal básica (sem o GILRAT), é correto afirmar que |
-A | (B) é de 22,5% sobre a remuneração dos empregados e também sobre a dos contribuintes individuais. |
-O | (A) é de 20% sobre os empregados, e não há contribuição patronal sobre os contribuintes individuais. |
-O | (C) é de 22,5% sobre os empregados e de 20% sobre os contribuintes individuais. |
-O | (D) é de 20% sobre ambos, pois cooperativa não se equipara a instituição financeira. |
-O | (E) é de 22,5%, limitada ao teto do salário de contribuição. |
-I | Você marcou C; gabarito B. Causa: chute. O adicional de 2,5% das instituições financeiras e equiparadas (cooperativas de crédito incluídas) incide sobre as bases dos incisos I e III do art. 22: empregados e avulsos (I) e contribuintes individuais (III). Logo, 22,5% nas duas bases, sem teto. Quem fica restrito a empregados e avulsos é o GILRAT, não o adicional. Fonte: P2 - Direito Previdenciário.md, Contribuição patronal (Lei 8.212, art. 22, § 1º, conferido no Planalto em 14/12/2026). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
-
 ^learnkit-593942480
 T | 19/12 21:09 · 4 módulos só para agropecuária; seringueiro sem limite |
 MCQ | João, residente em imóvel rural, trabalha com a família, sem empregados, como seringueiro em área de 10 módulos fiscais, seu principal meio de vida. Maria, vizinha, explora agropecuária em área de 6 módulos fiscais, nas mesmas condições. Quanto ao enquadramento como segurado especial: |
@@ -65,16 +55,6 @@ O | (C) ambos podem, pois o regime de economia familiar dispensa limite de área
 O | (D) nenhum pode, pois o limite de 4 módulos fiscais vale para qualquer atividade rural. |
 O | (E) ambos podem, desde que contribuam como facultativos. |
 I | Você marcou E; gabarito A. Causa: chute. O limite de 4 módulos fiscais vale para a atividade agropecuária; o seringueiro ou extrativista vegetal que faz disso o principal meio de vida é segurado especial sem limite de área. João (10 módulos, seringueiro) é; Maria (6 módulos, agropecuária) não é. Contribuir como facultativo não cria a condição de especial: só serve para benefício acima do mínimo. Fonte: P2 - Direito Previdenciário.md:1402 (Lei 8.212, art. 12, VII, a, 1 e 2). [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]] |
-
-^learnkit-704620275
-T | 19/12 21:09 · base é a folha de empregados e avulsos, não a receita |
-MCQ | A contribuição que financia os benefícios por incapacidade decorrentes dos riscos ambientais do trabalho incide sobre |
-A | (D) a remuneração de segurados empregados e trabalhadores avulsos. |
-O | (A) a remuneração de empregados, avulsos e contribuintes individuais a serviço da empresa. |
-O | (B) a receita bruta da empresa, conforme o grau de risco preponderante. |
-O | (C) a remuneração dos contribuintes individuais, apenas. |
-O | (E) o lucro líquido, ajustado pelo FAP. |
-I | Você marcou B; gabarito D. O GILRAT é contribuição sobre a folha: incide apenas sobre a remuneração de empregados e trabalhadores avulsos, com alíquota de 1%, 2% ou 3% pelo grau de risco. O grau de risco escolhe a alíquota, não a base. A receita bruta é base de substituição (CPRB, produtor rural), não do GILRAT; e contribuinte individual fica fora. Fonte: P2 - Direito Previdenciário.md, Contribuição patronal (Lei 8.212, art. 22, II); FGV AFRFB 2023, Q24. [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
 
 ^learnkit-939772224
 T | 19/12 21:43 · 40% ou 20%, a multa do FGTS nunca integra |
@@ -144,3 +124,30 @@ O | (C) Nenhum dos dois pode ser segurado especial, porque o limite de 4 módulo
 O | (D) Antônio pode ser segurado especial; Joana não, porque o extrativista vegetal é contribuinte individual. |
 O | (E) Os dois são segurados facultativos, porque nenhum tem empregados. |
 I | Você marcou B; gabarito A. Causa: não sabia. O regime de economia familiar **não dispensa** o limite de área: na atividade **agropecuária** o produtor só é segurado especial em área de até 4 módulos fiscais. O seringueiro e o extrativista vegetal que vivem principalmente dessa atividade não têm teto: sem limite de área. Por isso Joana (6 módulos, seringueira) entra e Antônio (5 módulos, milho) fica de fora. A (B) erra ao estender a ausência de limite à agropecuária. Fonte: MATERIAS/P2 - Direito Previdenciário.md:1403 e 1506; Lei 8.212/1991, art. 12, VII, a, 1 e 2. [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]] |
+
+T | 20/12 12:37 · empregador informa vínculo e remunerações |
+MCQ | Renata é professora empregada de uma faculdade particular e quer pedir aposentadoria ao INSS. Ao reunir os documentos, descobriu falhas no recolhimento das contribuições desse vínculo. Nesse contexto hipotético, é correto afirmar que: |
+A | (D) o empregador deve informar à Previdência Social o vínculo de Renata e as remunerações dela, na forma da legislação. |
+O | (A) como professora empregada, Renata é a responsável pelos próprios recolhimentos, e o empregador só a auxilia. |
+O | (B) a Receita Federal não tem a atribuição de identificar falta de recolhimento previdenciário de segurados empregados. |
+O | (C) Renata precisa entrar com ação judicial contra o empregador para obrigá-lo a recolher as contribuições devidas. |
+O | (E) se o empregador não recolher a cota patronal, Renata pode perder o direito à aposentadoria. |
+I | Você marcou C; gabarito D. Do segurado empregado, quem desconta, recolhe e informa é o empregador: ele declara à Previdência o vínculo e as remunerações. A cobrança do que faltou é da Receita Federal, por fiscalização e lançamento, não da empregada por ação judicial (C). A falha do empregador também não tira o direito de Renata ao benefício (E errada). Fonte: MATERIAS/P2 - Direito Previdenciário.md:2655 (Lei 8.212/1991, art. 32, III e IV). [[P2 - Direito Previdenciário#Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)]] |
+
+T | 20/12 14:21 · PF equiparada a empresa |
+MCQ | Sobre as responsabilidades das sociedades empresárias e dos empregadores domésticos na Previdência Social, é correto afirmar que: |
+A | (D) pessoas físicas podem ser equiparadas a sociedades empresárias, nos termos da Lei 8.212/1991, e ficam sujeitas a encargos tributários semelhantes. |
+O | (A) as contribuições das sociedades empresárias e dos empregadores domésticos são calculadas da mesma forma, nos termos da Lei 8.212/1991. |
+O | (B) o empregador doméstico é segurado obrigatório do RGPS. |
+O | (C) todas as sociedades empresárias nacionais recolhem a cota patronal da mesma forma. |
+O | (E) o empregador doméstico deve recolher sua contribuição até o dia 30 do mês seguinte. |
+I | Você marcou B; gabarito D. Causa: chute. A lei equipara pessoas físicas a empresa para os encargos previdenciários: o contribuinte individual em relação a quem lhe presta serviço e a pessoa física dona de obra de construção civil, entre outros. Contratar empregada doméstica não faz do empregador segurado obrigatório (B): ele é contribuinte (cota patronal), e só é segurado se tiver atividade própria que o enquadre. Fonte: MATERIAS/P2 - Direito Previdenciário.md:1722 e 1726-1727 (Lei 8.212/1991, art. 15, parágrafo único); ponte em 1293. [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]] |
+
+T | 20/12 16:38 · 22,5% também sobre o contribuinte individual |
+MCQ | No mês, o Banco Kappa pagou R$ 200.000 a empregados e R$ 40.000 a contribuintes individuais. Desconsiderados o GILRAT e as contribuições de terceiros, a contribuição patronal básica, já com o adicional das instituições financeiras, é de |
+A | (D) R$ 54.000. |
+O | (A) R$ 48.000. |
+O | (B) R$ 45.000. |
+O | (C) R$ 53.000. |
+O | (E) R$ 40.000. |
+I | Você marcou C; gabarito D. Causa: não sabia. O adicional de 2,5% (art. 22, § 1º) incide sobre as bases dos incisos I e III: empregados/avulsos **e** contribuintes individuais. Conta: 22,5% × 240.000 = 54.000. Você aplicou 20% ao CI (53.000) porque misturou com o GILRAT, que é que não incide sobre CI (só inciso II, empregados e avulsos). Fonte: P2 - Direito Previdenciário.md:1837 (Lei 8.212/1991, art. 22, § 1º). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |

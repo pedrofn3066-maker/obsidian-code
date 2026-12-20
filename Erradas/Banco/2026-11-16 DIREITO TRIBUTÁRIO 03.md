@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "CD1"
 situacao: acertou depois
 volta_em: 2026-12-19
-erros_heading: 3
+erros_heading: 4
 ---
 # exportação não incide, importação incide
 

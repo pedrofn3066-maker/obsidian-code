@@ -107,6 +107,7 @@ html(`<nav class="rfb-acoes">
     <a href="${rodar("leitura01")}">Leitura do dia</a>
     <a href="${rodar("s1ontem01")}">Revisão de ontem</a>
     <a href="${rodar("fechasemana01")}">Fechamento da semana</a>
+    <a href="${abrir("RFB/Edital verticalizado")}">Edital</a>
     <a href="https://claude.ai/artifact/6Gf6nFPVSjm5NCjZu71nfA">Progresso</a>
   </div>
 </nav>`);

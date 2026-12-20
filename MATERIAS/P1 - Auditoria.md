@@ -856,7 +856,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 ### O que registrar e quando (NBC TA 230)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- <mark>Preparar a documentação **tempestivamente**</mark>: a feita depois do trabalho tende a ser **menos precisa** (aula 4, p. 7–8).
+- <mark><mark style="background:rgba(255,0,0,0.25)">Preparar a documentação</mark> **tempestivamente**</mark>: a feita depois do trabalho tende a ser **menos precisa** (aula 4, p. 7–8).
 - Nível de detalhe: **suficiente** para um **auditor experiente** sem envolvimento anterior entender o trabalho (item 8, já transcrito acima), não para qualquer usuário (aula 4, p. 8).
 - Ao documentar os procedimentos, registrar também: (a) as **características que identificam** os itens testados; (b) **quem executou** e quando concluiu; (c) **quem revisou**, quando e com que extensão (aula 4, p. 8).
 - Documentar ainda (aula 4, p. 8–9):
@@ -1764,7 +1764,7 @@ Resumo tec:
   2. **Seleção sistemática:** divide a quantidade de unidades de amostragem na população pelo tamanho da amostra para obter o **intervalo de amostragem** (fixo), escolhendo um ponto de partida aleatório *(campeão na FGV: CGE-PB 2024, IMBEL 2021, CM Salvador 2017, ALBA 2014)*;
   3. **Amostragem de unidade monetária (AUM):** seleção ponderada por valor na qual tamanho, seleção e avaliação geram conclusão em valores monetários;
   4. **Seleção ao acaso:** auditor seleciona a amostra sem seguir técnica estruturada (evitando viés ou previsibilidade; **não é apropriada** na amostragem estatística);
-  5. **Seleção de bloco:** seleção de um ou mais blocos de itens contíguos na população (em geral **não pode ser usada** em amostragem de auditoria porque a maioria das populações tem itens sequenciais com características semelhantes entre si).
+  5. **Seleção de bloco:** <mark style="background:rgba(255,0,0,0.25)">seleção de um ou mais blocos de itens contíguos</mark> na população (em geral **não pode ser usada** em amostragem de auditoria porque a maioria das populações tem itens sequenciais com características semelhantes entre si).
 - **Estratificação (NBC TA 530, item 5, *h* e Apêndice 1):** processo de dividir uma população em subpopulações (**estratos**), cada qual sendo um grupo de unidades de amostragem com **características semelhantes/homogêneas** (frequentemente valor monetário). Reduz a variabilidade dentro de cada estrato e permite **reduzir o tamanho da amostra** sem aumentar o risco; os resultados de um estrato **só podem ser projetados para os itens daquele mesmo estrato**, combinando-se as estimativas dos estratos para a população total *(TJ-AP 2024, CVM 2024, IMBEL 2021)*.
 - **Anomalia e projeção de distorções (NBC TA 530, itens 5, *e*, 13 e 14):**
   - **Anomalia:** distorção ou desvio que é **comprovadamente não representativo** da população (evento extremamente raro — exige elevado grau de certeza mediante procedimentos adicionais).

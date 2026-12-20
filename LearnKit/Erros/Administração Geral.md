@@ -35,3 +35,12 @@ O | (B) I e II, apenas. |
 O | (C) II e III, apenas. |
 O | (E) I, II e III. |
 I | Você marcou E; gabarito D. Causa: chute. A II está invertida. A norma diz como agir em cada procedimento; por isso, é o nível mais restrito e detalhado. O amplo e genérico fica no topo, com os objetivos da organização. **(E)** aceita a II. Fonte: `MATERIAS/P1 - Administração Geral.md:834`. [[P1 - Administração Geral#- Processo de planejamento]] |
+
+T | 20/12 12:19 · TAP é o documento da iniciação |
+MCQ | Na iniciação de um projeto, as informações levantadas são condensadas num único documento, que formaliza as necessidades do negócio, o entendimento das necessidades dos clientes e o novo produto, bem ou serviço, que resultará do projeto. Esse documento é o: |
+A | (C) Termo de Abertura do Projeto. |
+O | (A) Estrutura Analítica do Projeto. |
+O | (B) Termo Analítico do Projeto. |
+O | (D) Plano de Iniciação do Projeto. |
+O | (E) Plano de Gerenciamento do Projeto. |
+I | Você marcou A; gabarito C. Causa: chute. Cada grupo de processos tem seu documento-símbolo. Na iniciação, o documento único que autoriza o projeto, nomeia o gerente e resume necessidades do negócio e produto é o Termo de Abertura do Projeto (TAP, project charter). A EAP (marcada) é do planejamento: decompõe o escopo em entregas e pacotes de trabalho, depois que o projeto já foi aberto. Fonte: MATERIAS/P1 - Administração Geral.md:4902 e 4907 (Guia PMBOK). [[P1 - Administração Geral#Partes interessadas, áreas de conhecimento e grupos de processos]] |

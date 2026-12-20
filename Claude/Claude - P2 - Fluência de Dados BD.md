@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/12
+
+> [!question]- 20/12/2026 · P2 - Fluência de Dados BD · potência é ** no Python (análise enxuta do lote SM2 da /simulado)
+> **Explicação do Tutor:**
+> Python: ==potência **==, resto %, divisão inteira //, igualdade ==, atribuição =.
+> O ^ no Python é XOR; potência com ^ é do R.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Operação | Python | R |
+> > | --- | --- | --- |
+> > | potência | ** | ^ ou ** |
+> > | resto | % | %% |
+> > | igualdade | == | == |
+> > | atribuição | = | <- ou = |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#Características, sintaxe e operadores]] — MATERIAS/P2 - Fluência de Dados BD.md:2733 e 2746
+
 ### 13/12
 
 > [!question]- 13/12/2026 · P2 - Fluência de Dados BD · cliente instala VM e SO = IaaS, não PaaS (análise enxuta do lote SM2 da /simulado)

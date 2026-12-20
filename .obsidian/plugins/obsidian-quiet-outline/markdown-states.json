@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 7.091162790697674
+    "scroll": 0
   },
   "Painel/Fila de revisão por tópico.md": {
     "expandedKeys": [
@@ -686,13 +686,13 @@
   },
   "Revisar hoje.md": {
     "expandedKeys": [],
-    "scroll": 0
+    "scroll": 101.27694050063435
   },
   "Detalhes/Questoes/Paineis/Evolucao.md": {
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 19.612476582429846
+    "scroll": 2.1173103561728808
   },
   "Detalhes/Questoes/Paineis/Mes por bloco.md": {
     "expandedKeys": []
@@ -708,7 +708,7 @@
     "expandedKeys": []
   },
   "Detalhes/Painel/Diagnóstico de erro.md": {
-    "scroll": 7.945611866501854,
+    "scroll": 0,
     "expandedKeys": []
   },
   "Detalhes/Painel/Leitura de provas anteriores.md": {
@@ -731,7 +731,7 @@
     ]
   },
   "Detalhes/Detalhes.md": {
-    "scroll": 0,
+    "scroll": 30.05729103088379,
     "expandedKeys": [
       "item-1-0"
     ]
@@ -780,7 +780,7 @@
       "item-1-0",
       "item-1-6"
     ],
-    "scroll": 38.77833884729235
+    "scroll": 0
   },
   "Detalhes/Painel/Fila de reforço.md": {
     "expandedKeys": []
@@ -797,7 +797,7 @@
     "expandedKeys": [
       "item-2-1"
     ],
-    "scroll": 82.16666666666667
+    "scroll": 0
   },
   "Detalhes/README.md": {
     "expandedKeys": []
@@ -1046,7 +1046,7 @@
     "scroll": 58.67294108072917
   },
   "Painel/Lacunas.md": {
-    "scroll": 65.36491342698464,
+    "scroll": 71.409804094718,
     "expandedKeys": [
       "item-1-0"
     ]
@@ -1187,7 +1187,7 @@
       "item-2-2",
       "item-2-54"
     ],
-    "scroll": 277.65486725663715
+    "scroll": 269.63276811079544
   },
   "MATERIAS/P2 - Direito Previdenciário.md": {
     "expandedKeys": [
@@ -1375,7 +1375,7 @@
   },
   "LearnKit/Erros/Legislação Aduaneira.md": {
     "expandedKeys": [],
-    "scroll": 0
+    "scroll": 128.4865862966954
   },
   "LearnKit/Erros/Direito Administrativo.md": {
     "expandedKeys": [],
@@ -1434,5 +1434,36 @@
   },
   "Painel/Dia/Leitura 2026-12-18.md": {
     "scroll": 68.74611398963731
+  },
+  "Painel/Dia/Leitura 2026-12-19.md": {
+    "scroll": 0
+  },
+  "LearnKit/Erros/Direito Penal.md": {
+    "scroll": 141.11217322716345
+  },
+  "Detalhes/sortspec.md": {
+    "scroll": 0
+  },
+  "Painel/Dia/Leitura 2026-12-20.md": {
+    "scroll": 0
+  },
+  "Painel/Dia/Leitura semana 2026-12-20.md": {
+    "scroll": 0
+  },
+  "RFB/Edital verticalizado.md": {
+    "cursor": {
+      "from": {
+        "line": 4,
+        "ch": 0
+      },
+      "to": {
+        "line": 4,
+        "ch": 0
+      }
+    },
+    "scroll": 0
+  },
+  "RFB/Edital 2026 - Conteúdo programático.md": {
+    "scroll": 34.834140353732636
   }
 }

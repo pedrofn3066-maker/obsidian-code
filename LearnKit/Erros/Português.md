@@ -81,3 +81,12 @@ O | (B) A empresa cuja a sede foi leiloada recorreu da decisão. |
 O | (C) As normas que obedecemos foram revistas no último ano. |
 O | (D) O documento que precisamos ainda não foi assinado. |
 I | Você marcou A; gabarito E. Causa: não sabia. A preposição pedida pelo verbo **que vem depois** do relativo sobe para antes do pronome relativo. *Aspirar* (= pretender) pede **a**: "o cargo a que ela aspira". **(A)** omite a preposição, como (C) (*obedecer a*) e (D) (*precisar de*). (B) erra porque *cujo* não aceita artigo depois. (E) está certa: *aludir a* → "a cujo parecer". Fonte: `MATERIAS/P1 - Língua Portuguesa.md:551` e `:555` · LDI Pronomes, p. 21–22. [[P1 - Língua Portuguesa#Regência com Pronomes Relativos]] |
+
+T | 20/12 12:19 · dele não retoma alguém |
+MCQ | Assinale a opção em que o emprego do pronome sublinhado é inadequado. |
+A | (B) Se você quiser convencer alguém, comece ouvindo as razões dele. |
+O | (A) Quando um gestor confunde metas com resultados, ele perde o rumo da equipe. |
+O | (C) Uma norma não responde pelos servidores que a descumprem. |
+O | (D) O papel do auditor é zelar para que ele próprio não confunda prudência com omissão. |
+O | (E) A comissão analisou o recurso e o indeferiu por intempestivo. |
+I | Você marcou C; gabarito B. Pronome pessoal precisa de um referente determinado. Para a FGV, ele/dele não pode retomar o indefinido alguém, que é vago: o certo seria "as razões dessa pessoa". Na (C), o pronome oblíquo *a* retoma "uma norma", referente claro, e o verbo descumprir pede objeto direto: emprego adequado. Fonte: MATERIAS/P1 - Língua Portuguesa.md:1646 (Pref. BH 2024, FGV, gab. D). [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] |

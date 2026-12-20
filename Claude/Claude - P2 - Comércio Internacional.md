@@ -8,6 +8,51 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 20/12
+
+> [!question]- 20/12/2026 · P2 - Comércio Internacional · objetivos do AFC (análise enxuta do lote SM2 da /simulado)
+> **Explicação do Tutor:**
+> Procedimento, coordenação entre órgãos, ==gestão de riscos==, OEA, pós-despacho = ==AFC== (OMC, Bali 2013; Decreto 9.326/2018).
+> Artigo VII do GATT = valoração aduaneira. TBT = normas técnicas.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]] — MATERIAS/P2 - Comércio Internacional.md:3028 e 3247-3256; 3271-3286 (gestão de risco, art. 7º)
+
+> [!question]- 20/12/2026 · P2 - Comércio Internacional · dumping predatório (análise enxuta do lote SM5 da /simulado)
+> **Explicação do Tutor:**
+> Dumping = ==exportador== vende abaixo do valor normal.
+> Predatório = ==eliminar a concorrência== no importador e depois cobrar preço de monopólio.
+> Direito antidumping é facultativo (decisão da CAMEX).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] — MATERIAS/P2 - Comércio Internacional.md:1248 e 1139
+
+> [!question]- 20/12/2026 · P2 - Comércio Internacional · desconto comercial sem teto (análise enxuta do lote SM5 da /simulado)
+> **Explicação do Tutor:**
+> Valoração: desconto ==da própria operação abate== o valor aduaneiro, ==sem teto==; desconto de operações anteriores não abate.
+> Suspeita de subfaturamento: ==a RFB prova==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)]] — MATERIAS/P2 - Comércio Internacional.md:2772 e 2820 (AVA, art. 1º; RA, arts. 76 e 86)
+
+> [!question]- 20/12/2026 · P2 - Comércio Internacional · art. XXIV prevê só ALC e UA (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> GATT art. XXIV = ==só ALC e UA==, expressamente.
+> ZPT tem base na ==Cláusula de Habilitação==, não no art. XXIV.
+> Mercado comum, união econômica e integração total: doutrina de Balassa.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] — P2 - Comércio Internacional.md:725 (PDF p. 5–9)
+
+> [!question]- 20/12/2026 · P2 - Comércio Internacional · ex aequo et bono não sobe ao TPR (análise enxuta do lote P1 da /slot S4)
+> **Explicação do Tutor:**
+> TPR revisa só ==questões de direito==.
+> Laudo ==ex aequo et bono== = sem recurso de revisão.
+> Acesso direto ao TPR só com ==acordo expresso== das partes.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] — P2 - Comércio Internacional.md:1080–1081 (Protocolo de Olivos; PDF p. 81)
+
 ### 19/12
 
 > [!question]- 19/12/2026 · P2 - Comércio Internacional · GMC é facultativo; TAH se aciona sozinho (análise enxuta do lote R2 da /revisao S1)

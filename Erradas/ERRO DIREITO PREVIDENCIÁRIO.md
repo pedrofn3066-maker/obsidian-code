@@ -22,7 +22,7 @@ tags:
 
 ### 20/12
 
-> [!calendar]- 📅 20/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 20/12/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 20/12 09:44 · Direito Previdenciário · Treino de segurado especial pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — limite de 4 módulos só na agropecuária; seringueiro sem limite
 > > Joana é seringueira e vive dessa atividade com a família, numa área de 6 módulos fiscais. Antônio planta milho em regime de economia familiar, sem empregados, numa área de 5 módulos fiscais. Assinale a afirmativa correta quanto à condição de segurado especial.
 > >
@@ -49,6 +49,76 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]]
 > > > **Fonte:** MATERIAS/P2 - Direito Previdenciário.md:1403 e 1506; Lei 8.212/1991, art. 12, VII, a, 1 e 2
+>
+> > [!question]- 20/12 12:37 · Direito Previdenciário · Treino de obrigações do empregador pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — empregador informa vínculo e remunerações
+> > Renata é professora empregada de uma faculdade particular e quer pedir aposentadoria ao INSS. Ao reunir os documentos, descobriu falhas no recolhimento das contribuições desse vínculo. Nesse contexto hipotético, é correto afirmar que:
+> >
+> > (A) como professora empregada, Renata é a responsável pelos próprios recolhimentos, e o empregador só a auxilia.
+> > (B) a Receita Federal não tem a atribuição de identificar falta de recolhimento previdenciário de segurados empregados.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Renata precisa entrar com ação judicial contra o empregador para obrigá-lo a recolher as contribuições devidas.</mark>
+> > (D) <mark style="background:#affad1">o empregador deve informar à Previdência Social o vínculo de Renata e as remunerações dela, na forma da legislação.</mark>
+> > (E) se o empregador não recolher a cota patronal, Renata pode perder o direito à aposentadoria.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Do segurado empregado, quem ==desconta, recolhe e informa== é o ==empregador==: ele declara à Previdência o vínculo e as remunerações. A cobrança do que faltou é da ==Receita Federal==, por fiscalização e lançamento, não da empregada por ação judicial (C). A falha do empregador também não tira o direito de Renata ao benefício (E errada).
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Transferir ao empregado o ônus de cobrar o empregador: a cobrança é da RFB.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Previdenciário.md:2655 (Lei 8.212/1991, art. 32, III e IV)
+>
+> > [!question]- 20/12 14:21 · Direito Previdenciário · Treino de empresa e equiparados pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — PF equiparada a empresa
+> > Sobre as responsabilidades das sociedades empresárias e dos empregadores domésticos na Previdência Social, é correto afirmar que:
+> >
+> > (A) as contribuições das sociedades empresárias e dos empregadores domésticos são calculadas da mesma forma, nos termos da Lei 8.212/1991.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o empregador doméstico é segurado obrigatório do RGPS.</mark>
+> > (C) todas as sociedades empresárias nacionais recolhem a cota patronal da mesma forma.
+> > (D) <mark style="background:#affad1">pessoas físicas podem ser equiparadas a sociedades empresárias, nos termos da Lei 8.212/1991, e ficam sujeitas a encargos tributários semelhantes.</mark>
+> > (E) o empregador doméstico deve recolher sua contribuição até o dia 30 do mês seguinte.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A lei ==equipara pessoas físicas a empresa== para os encargos previdenciários: o ==contribuinte individual== em relação a quem lhe presta serviço e a pessoa física dona de obra de construção civil, entre outros. Contratar empregada doméstica ==não faz do empregador segurado obrigatório== (B): ele é contribuinte (cota patronal), e só é segurado se tiver atividade própria que o enquadre.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir contribuinte (quem paga a cota patronal) com segurado (quem tem direito ao benefício).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Previdenciário.md:1722 e 1726-1727 (Lei 8.212/1991, art. 15, parágrafo único); ponte em 1293
+>
+> > [!question]- 20/12 16:38 · Direito Previdenciário · Treino de adicional das instituições financeiras pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — 22,5% também sobre o contribuinte individual
+> > No mês, o Banco Kappa pagou R$ 200.000 a empregados e R$ 40.000 a contribuintes individuais. Desconsiderados o GILRAT e as contribuições de terceiros, a contribuição patronal básica, já com o adicional das instituições financeiras, é de
+> >
+> > (A) R$ 48.000.
+> > (B) R$ 45.000.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 53.000.</mark>
+> > (D) <mark style="background:#affad1">R$ 54.000.</mark>
+> > (E) R$ 40.000.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O adicional de ==2,5%== (art. 22, § 1º) incide sobre as bases dos ==incisos I e III==: empregados/avulsos **e** contribuintes individuais. Conta: 22,5% × 240.000 = 54.000. Você aplicou 20% ao CI (53.000) porque misturou com o ==GILRAT==, que é que não incide sobre CI (só inciso II, empregados e avulsos).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Parcela | Empregado/avulso | Contribuinte individual |
+> > > | --- | --- | --- |
+> > > | 20% básica | sim | sim |
+> > > | +2,5% banco | sim | sim |
+> > > | GILRAT | sim | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Adicional do banco segue a base (I e III); GILRAT segue o risco do trabalho (só II).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
+> > > **Fonte:** P2 - Direito Previdenciário.md:1837 (Lei 8.212/1991, art. 22, § 1º)
 
 ### 19/12
 

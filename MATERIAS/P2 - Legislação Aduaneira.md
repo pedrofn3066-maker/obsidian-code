@@ -1030,7 +1030,7 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Sujeito ativo:** a **União** (CF, art. 153, I; CTN, art. 119). ⚠️ "A RFB é o sujeito ativo" = <mark style="background:rgba(255,0,0,0.25)">errado</mark>: a Receita é órgão, sem personalidade jurídica (item de 2026, p. 46).
-- **Contribuintes** (art. 104): (I) o **importador**, <mark>qualquer pessoa que promova a entrada</mark> de mercadoria estrangeira no território aduaneiro (aquele em nome de quem se registra a declaração); (II) o **destinatário de remessa postal** indicado pelo remetente; (III) o **adquirente de mercadoria entrepostada** (p. 42-43).
+- **Contribuintes** (art. 104): (I) o **importador**, <mark>qualquer pessoa que promova a entrada</mark> de mercadoria estrangeira no território aduaneiro (<mark style="background:rgba(255,0,0,0.25)">aquele em nome de quem se registra a declaração</mark>); (II) o **destinatário de remessa postal** indicado pelo remetente; (III) o **adquirente de mercadoria entrepostada** (p. 42-43).
   - O CTN (art. 22) cita ainda o **arrematante** de produtos apreendidos ou abandonados, mas o leilão de mercadoria com perdimento não tem II, por isso ele não aparece no art. 104 (p. 43).
 - **Responsáveis** (art. 105): **transportador** (inclusive em percurso interno) e **depositário** (quem guarda mercadoria sob controle aduaneiro): respondem sozinhos, por exemplo, pelo extravio (p. 43-44).
 - **Responsáveis solidários** (art. 106): adquirente ou cessionário de mercadoria com isenção ou redução; representante no País do transportador estrangeiro; adquirente na importação **por conta e ordem**; **<mark style="background:rgba(255,0,0,0.25)">encomendante predeterminado</mark>**; expedidor, operador de transporte multimodal ou subcontratado; beneficiário de regime suspensivo de industrialização para exportação (admissão por outro beneficiário). Solidariedade <mark style="background:rgba(255,0,0,0.25)">sem benefício de ordem</mark> (p. 43-44).
@@ -2240,7 +2240,7 @@ cssclasses:
 
 - **Controle aduaneiro:** competência da RFB sobre tudo o que entra e sai do território aduaneiro. Tem finalidade <mark>extrafiscal</mark> (segurança, saúde, combate a contrabando, descaminho, fraude e **concorrência desleal**); a arrecadação é finalidade <mark style="background:rgba(255,0,0,0.25)">subsidiária</mark> (p. 3-5).
 - **Despacho de importação:** procedimento que verifica a <mark>exatidão dos dados declarados</mark> pelo importador em relação à mercadoria, aos documentos e à legislação (art. 542).
-- **Universalidade:** <mark>toda mercadoria</mark> procedente do exterior, a título definitivo ou não, **sujeita ou não ao II**, passa por despacho, com base em declaração à unidade sob cujo controle ela estiver (art. 543), inclusive a **reimportada** (§ único). Pode ser feito em zona primária ou secundária (art. 544).
+- **Universalidade:** <mark>toda mercadoria</mark> procedente do exterior, a título definitivo ou não, **<mark style="background:rgba(255,0,0,0.25)">sujeita ou não ao II</mark>**, passa por despacho, com base em declaração à unidade sob cujo controle ela estiver (art. 543), inclusive a **reimportada** (§ único). Pode ser feito em zona primária ou secundária (art. 544).
   - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Mala diplomática (e consular) é dispensada de despacho</mark> (art. 547): só documentos diplomáticos e objetos de uso oficial, com sinais exteriores visíveis, entregue a pessoa credenciada. A **bagagem** do diplomata passa por despacho; só a verificação física é que, em regra, não ocorre (art. 567) (p. 7, 22).
   - **Urna funerária:** despacho **prioritário** e em **rito sumário**, logo após a descarga, com base no conhecimento de carga; o desembaraço espera a autoridade **sanitária** (art. 548). Vale para a urna com restos mortais; urna como simples mercadoria segue o trâmite normal (p. 27).
 - **Modalidades** (p. 8-9): **consumo** (importação definitiva; também o **drawback**, o único regime especial despachado para consumo, a entrada em área especial **sem** isenção e a nacionalização de mercadoria admitida em regime especial), **admissão** (regimes especiais e áreas especiais **com** isenção) e **internação** (saída da ZFM ou de ALC para o resto do país). Pela IN SRF 680/2006 são só duas (consumo e admissão); a internação tem norma própria (IN SRF 242/2002).
@@ -5249,7 +5249,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 ### ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Mercadoria estrangeira:** a entrada é <mark>isenta de II e IPI</mark> quando a mercadoria se destina a **consumo interno, industrialização** em qualquer grau (inclusive beneficiamento), **agropecuária, pesca**, instalação e operação de indústrias e serviços ou **estocagem para reexportação** (art. 505). Não basta entrar: a isenção depende da **efetiva aplicação** na finalidade (§ 2º) (p. 4).
+- **Mercadoria estrangeira:** a entrada é <mark>isenta de II e IPI</mark> quando a mercadoria se destina a **consumo interno, industrialização** em qualquer grau (inclusive beneficiamento), **<mark style="background:rgba(255,0,0,0.25)">agropecuária, pesca</mark>**, instalação e operação de indústrias e serviços ou **estocagem para reexportação** (art. 505). Não basta entrar: a isenção depende da **efetiva aplicação** na finalidade (§ 2º) (p. 4).
 - **Exclusões** (§ 1º): <mark style="background:rgba(255,0,0,0.25)">armas e munições, fumo, bebidas alcoólicas, automóveis de passageiros e perfumaria/cosméticos</mark>. Nos cosméticos, as posições 3303 a 3307 voltam à isenção se forem só para consumo interno na ZFM ou feitas com matéria-prima regional, conforme PPB. O que entra sem isenção vai a despacho para consumo (p. 4).
 - **Produto nacional exportado e reimportado** pela ZFM: <mark style="background:rgba(255,0,0,0.25)">sem isenção</mark> (§ 3º) (p. 11-12).
 - **Reexportação:** o que entrou isento pode ir ao exterior, **ainda que usado**, mantida a isenção (§ 4º). A entrada só se faz por porto, aeroporto ou recinto alfandegado **em Manaus** (§ 5º).
@@ -6273,7 +6273,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 >
 > IV - multa; e
 >
-> V - sanção administrativa.
+> V - <mark style="background:rgba(255,0,0,0.25)">sanção administrativa</mark>.
 >
 > Art. 676. A aplicação das penalidades a que se refere o art. 675 será proposta por Auditor-Fiscal da Receita Federal do Brasil. (Redação dada pelo Decreto nº 7.213, de 2010).
 >

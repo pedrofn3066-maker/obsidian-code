@@ -66,3 +66,35 @@ O | (C) do planejamento da auditoria. |
 O | (D) dos registros contábeis fidedignos. |
 O | (E) do relatório de auditoria. |
 I | Você marcou A; gabarito B. A documentação de auditoria serve a várias finalidades adicionais (NBC TA 230 (R1), item 3), e os cinco itens do enunciado estão todos na lista da norma: apoiar a equipe no planejamento e na execução, apoiar direção e supervisão, permitir que a equipe seja responsabilizada, manter registro de assuntos recorrentes e permitir inspeções externas. **(A)** "papéis de trabalho" é o apelido usual da documentação de auditoria, mas a norma e o enunciado usam o termo documentação de auditoria. **(C)**, **(D)** e **(E)** não têm relação com a lista: planejamento, registros contábeis e relatório são outros objetos. Fonte: comentário do TEC; entrada recuperada em 17/12/2026 de uma cópia de trabalho de 22/10.. |
+
+T | 20/12 12:37 · contrapartida de cada lançamento no caixa |
+MCQ | Na auditoria das disponibilidades, o auditor encontrou:
+I. cancelamento de vendas entregues e recebidas, sem devolução real;
+II. pagamento de empréstimos sem comprovação;
+III. empréstimos tomados que nunca existiram;
+IV. despesas registradas por valor menor que o comprovado;
+V. vendas à vista registradas a prazo. Efeitos, de cima para baixo: ( ) créditos no caixa que também diminuem o passivo; ( ) falta de débitos no caixa, lançados em outro ativo; ( ) créditos a menor no caixa, que aumentam o saldo e diminuem as despesas; ( ) créditos irregulares no caixa que diminuem as receitas; ( ) débitos irregulares no caixa que aumentam o passivo. A sequência correta é: |
+A | (B) II – V – IV – I – III |
+O | (A) III – V – I – IV – II |
+O | (C) I – IV – V – II – III |
+O | (D) III – V – IV – I – II |
+O | (E) I – V – IV – II – III |
+I | Você marcou E; gabarito B. Resolva pela contrapartida de cada lançamento. Pagar empréstimo (II) é D Passivo / C Caixa: crédito no caixa que diminui o passivo (1º efeito). Cancelar venda (I) é D Receita (devolução) / C Caixa: crédito no caixa que diminui a receita (4º efeito). Você trocou I e II, que são os dois créditos no caixa; a diferença está só na conta do outro lado. Os outros: V = débito em Clientes em vez de Caixa; IV = crédito menor no caixa e despesa menor; III = D Caixa / C Empréstimos fictício. Fonte: MATERIAS/P1 - Auditoria.md:2243 e 2250-2253 (partidas dobradas: devedoras e credoras testadas juntas). [[P1 - Auditoria#Testes de superavaliação e subavaliação]] |
+
+T | 20/12 13:49 · documentar tempestivamente |
+MCQ | Pela norma de auditoria sobre documentação, preparar documentação de auditoria suficiente e apropriada melhora a qualidade da auditoria quando isso é feito com: |
+A | (E) tempestividade. |
+O | (A) comparabilidade. |
+O | (B) materialidade. |
+O | (C) verificabilidade. |
+O | (D) conservadorismo. |
+I | Você marcou C; gabarito E. Causa: chute. A NBC TA 230 manda preparar a documentação tempestivamente: a feita depois do trabalho tende a ser menos precisa. A tempestividade é que melhora a qualidade e facilita a revisão antes do relatório. Verificabilidade (marcada) é característica qualitativa de melhoria da informação contábil (estrutura conceitual), não requisito da documentação de auditoria. Fonte: MATERIAS/P1 - Auditoria.md:859 (NBC TA 230). [[P1 - Auditoria#O que registrar e quando (NBC TA 230)]] |
+
+T | 20/12 14:41 · métodos de seleção da NBC TA 530 |
+MCQ | As alternativas abaixo trazem métodos que o auditor usa para selecionar amostras, exceto uma. Assinale-a. |
+A | (C) Seleção por intervalo. |
+O | (A) Seleção aleatória. |
+O | (B) Seleção sistemática. |
+O | (D) Seleção ao acaso. |
+O | (E) Seleção de bloco. |
+I | Você marcou E; gabarito C. Causa: chute. A NBC TA 530 lista cinco métodos de seleção: aleatória, sistemática, por unidade monetária, ao acaso e de bloco. A seleção de bloco existe, só que em geral não serve para amostragem, porque itens contíguos tendem a ser parecidos; por isso parece intrusa. "Seleção por intervalo" não está na lista (o intervalo é ferramenta da sistemática, não um método próprio). Fonte: MATERIAS/P1 - Auditoria.md:1767 e 1803 (NBC TA 530). [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] |

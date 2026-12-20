@@ -223,16 +223,6 @@ O | (D) é discricionária, sem necessidade de avaliar impactos. |
 O | (E) só pode ser decidida pelo Poder Judiciário. |
 I | Você marcou A (chute; a dúvida era com a B); gabarito B. Causa: chute. Na Lei 14.133 a nulidade é exceção: mesmo com irregularidade insanável, só se suspende ou anula se for medida de interesse público, pesando custo da paralisação, empregos, deterioração da obra etc. Se não for, o contrato continua e a irregularidade vira indenização por perdas e danos, com responsabilização. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:4210` e `:4227` (Lei 14.133/2021, art. 147). [[P1 - Direito Administrativo#Nulidade dos contratos (arts. 147 a 150)]] |
 
-^learnkit-794876012
-T | 09/11 12:06 · eficácia futura da nulidade: até 6 meses, prorrogável uma vez |
-MCQ | Ao declarar a nulidade do contrato, para garantir a continuidade da atividade administrativa, a autoridade poderá decidir que ela só tenha eficácia em momento futuro, suficiente para nova contratação, por prazo de até |
-A | (B) 6 meses, prorrogável uma única vez. |
-O | (A) 3 meses, improrrogável. |
-O | (C) 12 meses, prorrogável uma única vez. |
-O | (D) 6 meses, prorrogável sucessivamente. |
-O | (E) 1 ano, improrrogável. |
-I | Você marcou E; gabarito B. A nulidade pode ter eficácia adiada só pelo tempo de fazer nova contratação: até 6 meses, prorrogável uma única vez. A lei não fixa o tamanho da prorrogação, só que ela é uma. Fonte: cofre `MATERIAS/P1 - Direito Administrativo.md:4211` e `:4244` (Lei 14.133/2021, art. 148, § 2º). [[P1 - Direito Administrativo#Nulidade dos contratos (arts. 147 a 150)]] |
-
 ^learnkit-984875277
 T | 09/11 13:57 · Lei 8.112: exoneração só após o PAD; prescrição disciplinar conta do conhecimento do fato |
 MCQ | Pela Lei 8.112, é correto: |

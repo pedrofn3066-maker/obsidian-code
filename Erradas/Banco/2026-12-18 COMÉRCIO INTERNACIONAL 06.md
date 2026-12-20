@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-20
-erros_heading: 7
+volta_em: 2026-12-21
+erros_heading: 8
 ---
 # art. XXIV só prevê ALC e UA
 

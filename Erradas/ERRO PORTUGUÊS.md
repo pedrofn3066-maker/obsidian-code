@@ -21,6 +21,30 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 20/12
+
+> [!calendar]- 📅 20/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 20/12 12:19 · Língua Portuguesa · Treino de emprego de pronomes pela /simulado (estilo FGV, item ilustrativo, sem lastro de prova) — dele não retoma alguém
+> > Assinale a opção em que o emprego do pronome sublinhado é inadequado.
+> >
+> > (A) Quando um gestor confunde metas com resultados, ele perde o rumo da equipe.
+> > (B) <mark style="background:#affad1">Se você quiser convencer alguém, comece ouvindo as razões dele.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Uma norma não responde pelos servidores que a descumprem.</mark>
+> > (D) O papel do auditor é zelar para que ele próprio não confunda prudência com omissão.
+> > (E) A comissão analisou o recurso e o indeferiu por intempestivo.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Pronome pessoal precisa de um referente determinado. Para a FGV, ==ele/dele não pode retomar o indefinido alguém==, que é vago: o certo seria "as razões dessa pessoa". Na (C), o pronome oblíquo *a* retoma "uma norma", referente claro, e o verbo descumprir pede objeto direto: emprego adequado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A frase soa natural na fala; a FGV cobra a norma do referente determinado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]]
+> > > **Fonte:** MATERIAS/P1 - Língua Portuguesa.md:1646 (Pref. BH 2024, FGV, gab. D)
+
 ### 09/12
 
 > [!calendar]- 📅 09/12/2026 (1 dúvida · clique para expandir)

@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "P2"
 situacao: ainda errando
 volta_em: 2026-12-19
-erros_heading: 5
+erros_heading: 6
 ---
 # IPI só sobre o que exceder 1%; II sobre todo o extravio
 
