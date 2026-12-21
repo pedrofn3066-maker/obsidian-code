@@ -24,6 +24,121 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Tributária Federal#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:7833` e `:7851` · Lei 10.833/2003, art. 1º, § 3º, V, a · FGV 2023 ATRFB Q52
 
+> [!question]- 21/12/2026 · P2 - Legislação Tributária Federal · remessa por assistência administrativa: IRRF de 15%, sem depender de transferência de tecnologia (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Dois tributos na mesma remessa: a CIDE (10%) e o IRRF. A Lei 10.168 mexeu no IRRF só para ==assistência administrativa==, fixando 15%. A exceção do software é da CIDE e não condiciona o IRRF.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Remessa | Tributo | Regra |
+> > | --- | --- | --- |
+> > | assistência administrativa e semelhantes | IRRF | 15% (art. 2º-A) |
+> > | royalties, tecnologia, serviços técnicos | CIDE-Remessas | 10% (art. 2º, § 4º) |
+> > | software sem transferência de tecnologia | CIDE-Remessas | não incide (art. 2º, § 1º-A) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:7413` · Lei 10.168/2000, art. 2º-A (Planalto)
+
+> [!question]- 21/12/2026 · P2 - Legislação Tributária Federal · faixa do decreto vai de zero até TIPI + 30 pontos; o piso é zero, não a alíquota básica (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> A faixa tem duas pontas: ==zero== embaixo e TIPI + 30 pontos em cima. Você acertou o teto, mas travou o piso na alíquota básica. O decreto também pode reduzir.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Limite | Valor (TIPI 15%) |
+> > | --- | --- |
+> > | piso | 0% |
+> > | teto | 15 + 30 = 45% |
+> > | acima de 45% | só por lei |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: legalidade e alteração de alíquotas (CF, art. 153, § 1º; RIPI, art. 69; DL 1.199/1971, art. 4º)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:80` · RIPI, art. 69; DL 1.199/1971, art. 4º
+
+> [!question]- 21/12/2026 · P2 - Legislação Tributária Federal · recolhe-se ao Tesouro Nacional, vai ao FNDCT e entra na LOA; FINEP não recebe nem fiscaliza (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> O dinheiro passa pelo ==Tesouro== e pela LOA antes de chegar ao FNDCT. A FINEP é a distratora preferida da FGV nesse tema.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Etapa | Quem |
+> > | --- | --- |
+> > | recolhimento | Tesouro Nacional |
+> > | destino | FNDCT, em programação específica |
+> > | orçamento | proposta de LOA (CF, art. 165, § 5º) |
+> > | administração e fiscalização | RFB |
+> > | piso regional | 30% no N, NE e CO |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:7415` · Lei 10.168/2000, art. 4º
+
+> [!question]- 21/12/2026 · P2 - Legislação Tributária Federal · importador só é equiparado quando dá saída ao produto importado; máquina para o ativo fica só no desembaraço (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> A equiparação está presa à ==saída== do produto importado. Máquina para o ativo não sai do estabelecimento, então só incide o IPI do desembaraço.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Importador | FG 1: desembaraço | FG 2: saída como equiparado |
+> > | --- | --- | --- |
+> > | revende o importado | sim | sim |
+> > | máquina para o ativo | sim | não |
+> > | PF, automóvel para uso próprio | sim (RE 723.651) | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: o importador e os seus dois fatos geradores]] — `MATERIAS/P2 - Legislação Tributária Federal.md:536` · RIPI, arts. 9º, I, e 24, I
+
+> [!question]- 21/12/2026 · P2 - Legislação Tributária Federal · na conta e ordem são três fatos geradores até a venda do adquirente (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Cada estabelecimento que dá ==saída== ao importado entra na cadeia: a importadora duas vezes (desembaraço e saída) e o comerciante uma.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | FG | Quando | Contribuinte |
+> > | --- | --- | --- |
+> > | 1 | desembaraço | importadora (art. 24, I) |
+> > | 2 | saída da importadora | importadora equiparada (art. 9º, I) |
+> > | 3 | saída do comerciante | adquirente/encomendante (art. 9º, IX) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:612` · RIPI, art. 9º, I e IX; art. 24, I
+
+> [!question]- 21/12/2026 · P2 - Legislação Tributária Federal · assistência administrativa: IRRF de 15% e também CIDE de 10% (§ 2º); royalties de marca: CIDE de 10% (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> Pense em duas colunas: ==CIDE== (10%, só PJ, royalties, tecnologia e, desde 2002, serviços técnicos e assistência administrativa) e ==IRRF== (imposto de renda de quem recebe lá fora). A Lei 10.168 só mexeu no IRRF de um caso: assistência administrativa, 15%. As duas podem cair na mesma remessa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Remessa | CIDE-Remessas | IRRF |
+> > | --- | --- | --- |
+> > | royalties de marca e patente | 10% (art. 2º, § 1º e § 4º) | regra própria do IR |
+> > | assistência administrativa e semelhantes | 10% (art. 2º, § 2º) | 15% (art. 2º-A) |
+> > | curso de servidor pago por ente público | não incide (art. 2º, § 6º) | não incide (art. 2º-B) |
+> > | software sem transferência de tecnologia | não incide (art. 2º, § 1º-A) | regra própria do IR |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:7413` · `MATERIAS/P2 - Legislação Tributária Federal.md:7370` · Lei 10.168/2000, arts. 2º, §§ 1º e 4º, e 2º-A
+
+> [!question]- 21/12/2026 · P2 - Legislação Tributária Federal · seguro: contribuinte é o segurado, a seguradora é responsável; factoring: contribuinte é o alienante; crédito externo fica fora do IOF-crédito (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> No IOF, quem ==cobra e recolhe== (seguradora, factoring, banco) é responsável; o contribuinte é quem está do outro lado: segurado, alienante, tomador.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | IOF | Contribuinte | Responsável |
+> > | --- | --- | --- |
+> > | crédito | tomador | instituição financeira / PJ que concede o mútuo |
+> > | factoring | alienante dos direitos | empresa de factoring |
+> > | seguro | segurado | seguradora |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:6680` · `MATERIAS/P2 - Legislação Tributária Federal.md:6800` · RIOF, arts. 2º, § 2º, 4º, 5º, 19 e 20
+
+> [!question]- 21/12/2026 · P2 - Legislação Tributária Federal · empresa antecipa e o empregado devolve com correção e juros: mútuo feneratício, incide IOF (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> Se há ==dever de devolver com juros==, é empréstimo. E empréstimo de empresa para pessoa física cai no IOF-crédito, com ou sem banco no meio.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Sinal no caso | Leitura |
+> > | --- | --- |
+> > | empregado devolve | não é salário |
+> > | correção e juros | mútuo feneratício |
+> > | PJ empresta a PF | IOF-crédito |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:6678` · `MATERIAS/P2 - Legislação Tributária Federal.md:6679` · RIOF, art. 3º, § 3º; STF, Tema 104
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P2 - Legislação Tributária Federal · CIDE-Remessas sobre patentes e marcas (análise enxuta do lote SM2 da /simulado)

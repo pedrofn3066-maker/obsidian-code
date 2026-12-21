@@ -12,6 +12,15 @@ O | (D) Há industrialização apenas se a mão de obra passar de 60% do valor d
 O | (E) Não há industrialização, porque confecção de vestuário nunca é industrialização. |
 I | Você marcou D; gabarito B. Causa: não sabia. A confecção de vestuário por encomenda direta só fica fora do IPI se feita em oficina: no máximo 5 operários e, com força motriz, até 5 kW, as duas condições juntas. Com 8 operários não é oficina, logo industrializa. **(D)** trouxe os 60% do trabalho profissional preponderante, que é requisito do inciso V (preparo de qualquer produto), não do IV (vestuário). Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:381` · PDF (2. IPI – Parte 1, p. 24). [[P2 - Legislação Tributária Federal#IPI: exclusões do conceito de industrialização (RIPI, arts. 5º e 7º)]] |
 
+T | 07/12 11:28 · são 30 pontos somados, não 30% da alíquota |
+MCQ | O produto X tem alíquota de 12% na TIPI. Por razões de política econômica, o Presidente da República quer majorá-la por decreto. Nos limites do Regulamento do IPI, o decreto pode: |
+A | (A) elevar a alíquota até 42%. |
+O | (B) elevar a alíquota até 15,6%. |
+O | (C) elevar a alíquota até 30%. |
+O | (D) elevar a base de cálculo, mas não a alíquota. |
+O | (E) apenas reduzir a alíquota, pois a majoração exige lei. |
+I | Você marcou B; gabarito A. Causa: não sabia. O decreto pode somar até 30 pontos percentuais à alíquota da TIPI: 12% + 30 = 42%. **(B)** leu como 30% da alíquota (12% × 1,3 = 15,6%). A base de cálculo só muda por lei. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:77` · PDF (2. IPI – Parte 1, p. 6–7). [[P2 - Legislação Tributária Federal#IPI: legalidade e alteração de alíquotas (CF, art. 153, § 1º; RIPI, art. 69; DL 1.199/1971, art. 4º)]] |
+
 ^learnkit-896213432
 T | 07/12 11:55 · qualquer produto por encomenda: além da oficina, mão de obra de pelo menos 60% |
 MCQ | Uma marcenaria faz móveis por encomenda direta do consumidor, com 3 operários e máquinas de 3 kW. A mão de obra corresponde a 40% do valor do produto. Assinale a afirmativa **correta**. |
@@ -100,16 +109,6 @@ O | (C) vinhos em garrafas de 750 ml destinados a supermercados. |
 O | (D) bens de produção adquiridos de industrial não interligado. |
 O | (E) automóveis, desde que não seja também fabricante de veículos. |
 I | Você marcou D; gabarito B. O art. 9º, VI equipara qualquer atacadista de pérolas, pedras e metais preciosos (posições 71.01 a 71.16), sem exigir que seja da mesma firma. **(D)** descreve o comerciante de bens de produção, que só se equipara **por opção** (art. 11). Nas iscas: beleza só se equipara se for **importada** (VIII), vinho só em recipiente **acima de 1 litro** (VII), e o atacadista de automóveis é equiparado **inclusive** o fabricante (X). Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:686` · RIPI, art. 9º, VI. [[P2 - Legislação Tributária Federal#IPI: atacadistas equiparados por produto (RIPI, art. 9º, VI, VII, VIII e X)]] |
-
-^learnkit-148461218
-T | 09/12 16:54 · bebida do Cap. 22 por encomenda: encomendante equiparado por lei, sem remessa de insumos e com marca do encomendante, de terceiro ou do executor |
-MCQ | A Comercial Sigma encomenda a uma indústria a produção de um licor da posição 22.08 da TIPI, que será vendido com a marca da própria indústria. Sigma não remete à indústria matérias-primas, embalagens nem outros insumos. Para o IPI, Sigma |
-A | (C) é equiparada a industrial. |
-O | (A) não é equiparada, porque não remeteu insumos ao executor da encomenda. |
-O | (B) não é equiparada, porque o produto sai com a marca do executor. |
-O | (D) só é equiparada se a bebida for importada. |
-O | (E) é equiparada só se optar pela equiparação. |
-I | Você marcou E; gabarito C. Causa: chute. No inciso V (bebidas do Capítulo 22) a equiparação é por lei, sem exigir remessa de insumos, e a marca pode ser do encomendante, de terceiro ou do próprio executor. **(E)** confundiu com a equiparação por opção do art. 11, que é só de quem vende bens de produção. A remessa de insumos é exigência do inciso IV (encomenda de outros produtos). Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:605` · RIPI, art. 9º, V. [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] |
 
 ^learnkit-157817843
 T | 10/12 06:12 · só optam o comerciante de bens de produção e a cooperativa de venda em comum |
@@ -201,16 +200,6 @@ O | (D) empresa sediada no exterior, para revenda do produto no mercado brasilei
 O | (E) organismo internacional, ainda que o Brasil não seja membro, para entrega no País. |
 I | Você marcou A; gabarito B. Causa: não sabia. Na exportação sem saída, o **comprador** precisa estar lá fora: empresa sediada no exterior (para pesquisa ou lavra de petróleo e gás, ou para incorporar a produto final exportado ao Brasil) ou governo estrangeiro ou organismo internacional de que o Brasil seja membro, para entrega no País à ordem do comprador. **(A)** troca o comprador: empresa **sediada no Brasil**, ainda que controlada por estrangeiro, não serve. O que pode ficar no País é o **usuário** (terceiro que opera o bem na lavra), não o comprador. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:203-206` · PDF (p. 16). [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
 
-^learnkit-842870464
-T | 16/12 10:51 · encomendante de bebidas do Capítulo 22 é equiparado por lei, não por opção |
-MCQ | Uma empresa comercial encomenda a uma indústria a fabricação de aguardente, produto do Capítulo 22 da TIPI. A encomendante não remete insumos, e a bebida leva a marca da própria indústria. Quanto ao IPI, a encomendante |
-A | (E) é equiparada a estabelecimento industrial. |
-O | (A) não é equiparada a industrial, pois a marca não é sua. |
-O | (B) não é equiparada a industrial, pois não remeteu insumos. |
-O | (C) só será equiparada a industrial se fizer a opção. |
-O | (D) é apenas responsável solidária pelo imposto da indústria. |
-I | Você marcou C; gabarito E. Causa: chute. Quem encomenda bebida do Capítulo 22 é equiparado pela própria lei. Não importa se remeteu insumos nem de quem é a marca. **(C)** traz a regra da equiparação por opção, que vale para outros casos, como o comerciante de bens de produção e certas cooperativas. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:605`. [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] |
-
 ^learnkit-774878018
 T | 16/12 10:51 · a CF não fixa percentual para o confisco |
 MCQ | Acerca da vedação constitucional ao tributo com efeito de confisco, é correto afirmar que |
@@ -251,6 +240,7 @@ O | (D) 60 dias; 10% sobre o imposto devido. |
 O | (E) 90 dias; 1% ao mês ou fração sobre o imposto devido. |
 I | Você marcou A; gabarito C. Causa: chute. A constituição de usufruto é comunicada no DIAC em 60 dias da ocorrência. Fora do prazo, a multa é de 1% ao mês ou fração sobre o imposto devido, no mínimo R$ 50,00. **(A)** acertou a multa e trocou o prazo. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6290`. [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
 
+^learnkit-641295489
 T | 20/12 13:49 · devolução no não cumulativo vira crédito |
 MCQ | A Contribuição para o PIS/Pasep e a COFINS admitem várias exclusões na base de cálculo. Assinale o único valor que não pode ser excluído da base de cálculo dessas contribuições. |
 A | (D) Valor das devoluções de vendas, no regime de apuração não cumulativa. |
@@ -260,6 +250,7 @@ O | (C) Valor do ICMS destacado no documento fiscal. |
 O | (E) Receita da pessoa jurídica revendedora na revenda de mercadorias cuja contribuição é cobrada da vendedora como substituta tributária. |
 I | Você marcou E; gabarito D. Causa: não sabia. A devolução de vendas sai da base só no regime cumulativo. No não cumulativo ela não é excluída: gera crédito (o vendedor recupera via crédito o que pagou na venda). A receita do revendedor em mercadoria com ST (marcada) é exclusão legítima, porque a contribuição já foi cobrada da substituta na etapa anterior. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:7833 (Lei 10.833/2003, art. 1º, § 3º, e art. 3º, VIII). [[P2 - Legislação Tributária Federal#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]] |
 
+^learnkit-664615970
 T | 20/12 14:21 · integra a receita bruta; alíquota específica |
 MCQ | A Petrosul Distribuidora importa gasolina e diesel e vende etanol no mercado interno, e revisa a CIDE-Combustíveis (Lei 10.336/2001). Sobre essa contribuição, é correto afirmar que: |
 A | (E) as alíquotas são específicas, expressas em unidades de medida: o metro cúbico e a tonelada. |
@@ -269,6 +260,7 @@ O | (C) a contribuição devida na venda dos combustíveis tributados não integ
 O | (D) na importação, a contribuição deve ser paga na data da entrega da mercadoria. |
 I | Você marcou C; gabarito E. Causa: não sabia. A CIDE-Combustíveis tem alíquotas específicas, em reais por m³ ou tonelada, não percentuais. A (C) inverte a lei: a CIDE devida na comercialização integra a receita bruta do vendedor. As demais: o álcool está no fato gerador; formulador só PJ; na importação paga-se no registro da DI. Ligação com o erro da manhã: lá a FGV dizia "exclusivamente ad valorem"; aqui a certa é a específica. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:7272, 7305 e 7310 (Lei 10.336/2001, arts. 4º, 5º, § 7º, e 6º); 7500. [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] |
 
+^learnkit-127430654
 T | 20/12 16:38 · data da exportação = declaração da trading |
 MCQ | A Indústria Rho contrata a Trading Tau para exportar um lote por conta e ordem. Para que Rho seja considerada exportadora, para efeito da imunidade do IPI, é correto afirmar que |
 A | (E) a exportação deve ocorrer em até 30 dias da contratação, valendo como data a da declaração de exportação apresentada pela Trading. |
@@ -278,6 +270,7 @@ O | (C) a exportação deve ocorrer em até 30 dias da contratação, valendo co
 O | (D) a exportadora, para efeitos fiscais, é sempre a Trading Tau, nunca Rho. |
 I | Você marcou C; gabarito E. Causa: desatenção. Os 30 dias você acertou; o erro foi a data. Na conta e ordem (RIPI, art. 19-A), a data da exportação é a da declaração de exportação apresentada pela exportadora (a trading), não a da nota fiscal de saída do produtor. Faz sentido: quem despacha é a trading, então o marco é o documento dela. Fonte: P2 - Legislação Tributária Federal.md:222 (RIPI, art. 19-A; p. 15). [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
 
+^learnkit-362068945
 T | 20/12 18:26 · condição suspensiva impede a disponibilidade jurídica |
 MCQ | Sobre a disponibilidade econômica ou jurídica que configura o fato gerador do IR, é correto afirmar que |
 A | (B) a disponibilidade jurídica dispensa o recebimento físico, mas não existe enquanto o direito depende de condição suspensiva. |
@@ -287,6 +280,7 @@ O | (D) o direito sob condição suspensiva já gera disponibilidade jurídica. 
 O | (E) para o STJ, disponibilidade financeira e disponibilidade econômica são a mesma coisa. |
 I | Você marcou D; gabarito B. Causa: desatenção. Disponibilidade jurídica é ter direito ao crédito garantido por lei ou contrato, sem recebê-lo fisicamente. Mas, enquanto o direito depende de condição suspensiva, ele ainda não existe (CC, art. 125), logo não há disponibilidade jurídica. D afirma o contrário. Basta uma das duas (econômica **ou** jurídica), e a financeira não é necessária. Fonte: P2 - Legislação Tributária Federal.md:1271 (CTN, art. 43; PDF p. 16). [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] |
 
+^learnkit-802899705
 T | 21/12 09:36 · vendas canceladas saem da base; devolução no não cumulativo gera crédito |
 MCQ | A Beta S.A., no regime não cumulativo do PIS e da COFINS, registrou no mês receita bruta de vendas, vendas canceladas, devoluções de vendas e descontos incondicionais concedidos. Sobre o tratamento desses valores, **é correto afirmar** que: |
 A | (A) as vendas canceladas e os descontos incondicionais saem da base; as devoluções geram crédito, sem exclusão. |
@@ -295,3 +289,78 @@ O | (C) as devoluções são excluídas da base e, além disso, geram crédito n
 O | (D) os descontos incondicionais não são excluídos, porque só os condicionais reduzem a base. |
 O | (E) as vendas canceladas não são excluídas, mas geram crédito, como as devoluções. |
 I | Você marcou E; gabarito A. Causa: não sabia. Venda cancelada é receita que deixou de existir: sai da base nos dois regimes, junto com os descontos incondicionais. Só a devolução de vendas muda de tratamento no não cumulativo: lá ela gera crédito em vez de ser excluída. **(E)** estende à venda cancelada o tratamento que é só da devolução. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7833` e `:7851` · Lei 10.833/2003, art. 1º, § 3º, V, a · FGV 2023 ATRFB Q52. [[P2 - Legislação Tributária Federal#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]] |
+
+^learnkit-948242627
+T | 21/12 12:22 · recolhe-se ao Tesouro Nacional, vai ao FNDCT e entra na LOA; FINEP não recebe nem fiscaliza |
+MCQ | Sobre o destino dos recursos da CIDE-Remessas, é **correto** afirmar que: |
+A | (A) são recolhidos ao Tesouro Nacional e destinados ao FNDCT, e o Executivo os inclui na proposta de LOA. |
+O | (B) não transitam pelo orçamento, porque são repassados diretamente ao FNDCT. |
+O | (C) são recolhidos diretamente à FINEP, que administra o FNDCT. |
+O | (D) são arrecadados e administrados pelo próprio FNDCT, sem passar pelo Tesouro Nacional. |
+O | (E) são destinados integralmente às regiões Norte, Nordeste e Centro-Oeste. |
+I | Você marcou C; gabarito A. Causa: não sabia. Art. 4º: recolhida ao Tesouro Nacional e destinada ao **FNDCT**; § 2º: o Executivo inclui os recursos na proposta de **LOA**. **(C)** põe a FINEP no lugar do Tesouro; a FGV já usou a FINEP como distratora da fiscalização (que é da RFB). Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7415` · Lei 10.168/2000, art. 4º. [[P2 - Legislação Tributária Federal#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]] |
+
+^learnkit-429131348
+T | 21/12 12:22 · remessa por assistência administrativa: IRRF de 15%, sem depender de transferência de tecnologia |
+MCQ | A Alfa Ltda. remete ao exterior valores por serviços de assistência administrativa prestados por empresa lá domiciliada. Quanto ao IRRF sobre essa remessa, segundo a Lei 10.168/2000, é **correto** afirmar que: |
+A | (B) o IRRF incide com alíquota reduzida de 15%. |
+O | (A) o IRRF não incide, porque a remessa já sofre a CIDE-Remessas. |
+O | (C) o IRRF incide com alíquota de 10%, igual à da CIDE-Remessas. |
+O | (D) o IRRF só incide se o serviço envolver transferência de tecnologia. |
+O | (E) o IRRF é substituído pela CIDE-Remessas, recolhida ao FNDCT. |
+I | Você marcou D; gabarito B. Causa: não sabia. O art. 2º-A reduziu para 15% o IRRF sobre remessas por assistência administrativa e semelhantes. **(D)** importa a ressalva de **software** da CIDE (art. 2º, § 1º-A), que não condiciona o IRRF. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7413` · Lei 10.168/2000, art. 2º-A (Planalto). [[P2 - Legislação Tributária Federal#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]] |
+
+^learnkit-667893218
+T | 21/12 12:22 · faixa do decreto vai de zero até TIPI + 30 pontos; o piso é zero, não a alíquota básica |
+MCQ | Um produto tem alíquota básica de 15% na TIPI. Por decreto, sem nova lei, o Poder Executivo pode fixar a alíquota do IPI desse produto na faixa de: |
+A | (D) zero a 45%. |
+O | (A) 15% a 19,5%. |
+O | (B) 10,5% a 19,5%. |
+O | (C) zero a 30%. |
+O | (E) 15% a 45%. |
+I | Você marcou E; gabarito D. Causa: desatenção. O Executivo pode reduzir até zero ou majorar até 30 unidades percentuais acima da TIPI: 0% a 45%. **(E)** acerta o teto, mas põe o piso na alíquota básica, como se o decreto só pudesse aumentar. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:80` · RIPI, art. 69; DL 1.199/1971, art. 4º. [[P2 - Legislação Tributária Federal#IPI: legalidade e alteração de alíquotas (CF, art. 153, § 1º; RIPI, art. 69; DL 1.199/1971, art. 4º)]] |
+
+T | 21/12 14:16 · importador só é equiparado quando dá saída ao produto importado; máquina para o ativo fica só no desembaraço |
+MCQ | Sobre o IPI devido pelo importador, é **correto** afirmar que: |
+A | (D) a indústria que importa máquina para o próprio ativo só tem o fato gerador do desembaraço. |
+O | (A) só é contribuinte o importador que industrializa o produto importado. |
+O | (B) a pessoa física que importa automóvel para uso próprio não paga IPI, por falta de operação mercantil. |
+O | (C) todo importador que dá saída ao produto é equiparado a industrial, inclusive a indústria que importa máquina para o ativo. |
+O | (E) o importador tem um único fato gerador: a saída do seu estabelecimento. |
+I | Você marcou C; gabarito D. Causa: não sabia. O importador tem até **dois** fatos geradores: o desembaraço (art. 24, I) e a saída do seu estabelecimento, como equiparado (art. 9º, I). Quem importa máquina para o **ativo** não dá saída ao produto, então só tem o fato gerador do desembaraço. **(C)** generaliza a equiparação. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:536` · RIPI, arts. 9º, I, e 24, I. [[P2 - Legislação Tributária Federal#IPI: o importador e os seus dois fatos geradores]] |
+
+T | 21/12 14:16 · na conta e ordem são três fatos geradores até a venda do adquirente |
+MCQ | Um varejista importa produtos por sua conta e ordem, por meio de uma pessoa jurídica importadora, e depois os revende. Até essa venda do varejista, ocorrem os seguintes fatos geradores do IPI: |
+A | (C) três: o desembaraço, a saída da importadora e a saída do varejista. |
+O | (A) um só: o desembaraço aduaneiro. |
+O | (B) dois: o desembaraço e a saída do varejista. |
+O | (D) dois: a saída da importadora e a saída do varejista. |
+O | (E) três: o registro da declaração de importação, o desembaraço e a saída da importadora. |
+I | Você marcou A; gabarito C. Causa: desatenção. São três fatos geradores: o desembaraço (importadora, art. 24, I), a saída da importadora (equiparada, art. 9º, I) e a saída do varejista (equiparado, art. 9º, IX). **(A)** para no desembaraço, como se o varejista não fosse equiparado. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:612` · RIPI, art. 9º, I e IX; art. 24, I. [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] |
+
+T | 21/12 14:45 · assistência administrativa: IRRF de 15% e também CIDE de 10% (§ 2º); royalties de marca: CIDE de 10% |
+MCQ | A Beta Ltda. faz, no mesmo mês, duas remessas ao exterior: uma por serviços de assistência administrativa e outra por royalties de uso de marca. Pela Lei 10.168/2000, é **correto** afirmar que: |
+A | (A) a primeira remessa sofre IRRF de 15%; a segunda sofre a CIDE-Remessas de 10%. |
+O | (B) as duas sofrem só a CIDE-Remessas de 10%, que afasta o IRRF. |
+O | (C) a primeira sofre CIDE-Remessas de 15%; a segunda, IRRF de 10%. |
+O | (D) só a segunda é tributada, porque assistência administrativa não envolve tecnologia. |
+O | (E) as duas sofrem IRRF de 15%, e a CIDE só incide sobre software. |
+I | Você marcou D; gabarito A. Causa: não sabia. A Lei 10.168 trata de dois tributos. A **CIDE-Remessas** (10%, art. 2º, § 4º) incide sobre royalties, tecnologia e serviços técnicos, inclusive uso de marca (art. 2º, § 1º), e desde 2002 também sobre serviços técnicos e de assistência administrativa (art. 2º, § 2º). O art. 2º-A reduz a 15% o **IRRF** sobre assistência administrativa e semelhantes. A primeira remessa sofre, portanto, IRRF de 15% **e** CIDE de 10%; a (A) é a única sem erro, embora não diga tudo. **(D)** erra ao dizer que só a segunda é tributada. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7413` · `MATERIAS/P2 - Legislação Tributária Federal.md:7370` · Lei 10.168/2000, arts. 2º, §§ 1º e 4º, e 2º-A. [[P2 - Legislação Tributária Federal#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]] |
+
+T | 21/12 14:45 · seguro: contribuinte é o segurado, a seguradora é responsável; factoring: contribuinte é o alienante; crédito externo fica fora do IOF-crédito |
+MCQ | Sobre o IOF, analise: ( ) No IOF sobre seguro, as seguradoras, ao cobrar o prêmio, não são contribuintes, mas só responsáveis pela cobrança e recolhimento. ( ) A operação de crédito externo fica fora do IOF-crédito, sem prejuízo do IOF-câmbio. ( ) Na alienação de direitos creditórios a empresas de factoring, o contribuinte é o adquirente. As afirmativas são, respectivamente: |
+A | (B) V, V e F. |
+O | (A) V, V e V. |
+O | (C) F, F e V. |
+O | (D) F, V e V. |
+O | (E) F, F e F. |
+I | Você marcou C; gabarito B. Causa: não sabia. **1ª V:** contribuinte é o segurado (art. 19); a seguradora é responsável (art. 20). **2ª V:** crédito externo fica fora do IOF-crédito, sem prejuízo do câmbio (art. 2º, § 2º). **3ª F:** no factoring o contribuinte é o alienante dos direitos creditórios (art. 4º, p. u.); a factoring é responsável (art. 5º). Você inverteu as três. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6680` · `MATERIAS/P2 - Legislação Tributária Federal.md:6800` · RIOF, arts. 2º, § 2º, 4º, 5º, 19 e 20. [[P2 - Legislação Tributária Federal#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]] |
+
+T | 21/12 14:45 · empresa antecipa e o empregado devolve com correção e juros: mútuo feneratício, incide IOF |
+MCQ | A Theta Ltda. antecipa ao Fundo de Amparo à Criança e ao Adolescente a doação que o empregado quiser fazer, e o empregado reembolsa no ano seguinte, em cinco parcelas atualizadas e com juros baixíssimos, por desconto em folha. É **correto** afirmar que: |
+A | (B) há mútuo feneratício entre a sociedade e o empregado, e sobre essa operação incide o IOF. |
+O | (A) o pagamento ao Fundo é adiantamento de salário tributado pelo IRPF. |
+O | (C) por ser doação, não incidem impostos federais, só o ITCMD. |
+O | (D) os encargos do empréstimo não se registram como receita financeira da PJ. |
+O | (E) a devolução do principal é receita da PJ. |
+I | Você marcou A; gabarito B. Causa: não sabia. O empregado devolve o valor com correção e juros: é empréstimo (mútuo feneratício), não salário. O mútuo de recursos entre PJ e PF é operação de crédito sujeita ao IOF (RIOF, art. 3º, § 3º; Lei 9.779/1999), mesmo sem instituição financeira (STF, Tema 104). **(A)** ignora o dever de devolver. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6678` · `MATERIAS/P2 - Legislação Tributária Federal.md:6679` · RIOF, art. 3º, § 3º; STF, Tema 104. [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]] |

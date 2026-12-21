@@ -2418,7 +2418,7 @@ O corte serve principalmente para verificar a observância do **princípio da co
 
 > [!tip]- Lupa de prova: Passivo fictício e omissão de receitas
 > **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 4 entrada(s) suas no caderno de erros.
-> **A armadilha:** Comparar o saldo de fornecedores com as duplicatas em aberto revela as já pagas que continuam no passivo. As demais são procedimentos genéricos que não miram o artifício.
+> **A armadilha:** Comparar o saldo de fornecedores com as <mark style="background:rgba(255,0,0,0.25)">duplicatas em aberto</mark> revela as já pagas que continuam no passivo. As demais são procedimentos genéricos que não miram o artifício.
 > **Como resolver:** volte ao trecho da nota: "Passivos ocultos ou fictícios".
 
 **Casos do PDF para ativo fictício e passivo oculto** *(TEC, pp. 3–4)*:

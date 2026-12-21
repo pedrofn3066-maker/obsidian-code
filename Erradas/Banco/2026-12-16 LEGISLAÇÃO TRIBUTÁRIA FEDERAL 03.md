@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-17
-erros_heading: 4
+situacao: acertou depois
+volta_em: 2026-12-23
+erros_heading: 5
 ---
 # encomendante de bebidas do Capítulo 22 é equiparado por lei, não por opção
 

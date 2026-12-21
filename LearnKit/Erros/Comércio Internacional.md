@@ -182,6 +182,7 @@ O | (D) não é cabível, pois o TPR só atua em instância única. |
 O | (E) é cabível, desde que interposto em conjunto pelos dois Estados. |
 I | Você marcou B; gabarito A. Causa: chute. O recurso de revisão é limitado a questões de direito e às interpretações jurídicas do laudo. Decisão ex aequo et bono se funda na equidade, sem questão de direito a rever: não cabe recurso. O exame de fatos e direito pelo TPR ocorre no acesso direto, em instância única, por acordo expresso. Fonte: MATERIAS/P2 - Comércio Internacional.md:1081; .vault-meta/pdf-md/RFB/Comercio-Internacional/4. Mercosul. Estrutura Institucional.md:3425-3474 (p. 80-81). [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |
 
+^learnkit-670850285
 T | 20/12 12:19 · objetivos do AFC |
 MCQ | Reduzir procedimentos ineficientes no comércio exterior e adotar boas práticas de governo, como coordenação entre órgãos, gestão de riscos e uso de tecnologias e padrões internacionais, são objetivos do: |
 A | (D) Acordo sobre Facilitação do Comércio. |
@@ -191,6 +192,7 @@ O | (C) Protocolo de Ouro Preto, de 1994, sobre o Mercosul. |
 O | (E) Acordo sobre a Implementação do Artigo VII do GATT. |
 I | Você marcou E; gabarito D. Causa: não sabia. O acordo da OMC que trata de desburocratizar o despacho (procedimentos, coordenação entre órgãos, gestão de risco, OEA, auditoria pós-despacho) é o Acordo sobre Facilitação do Comércio, promulgado pelo Decreto 9.326/2018. O Acordo do Artigo VII (marcado) é o de valoração aduaneira: diz como achar o valor da mercadoria, não como simplificar procedimentos. Fonte: MATERIAS/P2 - Comércio Internacional.md:3028 e 3247-3256; 3271-3286 (gestão de risco, art. 7º). [[P2 - Comércio Internacional#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]] |
 
+^learnkit-912337737
 T | 20/12 14:21 · dumping predatório |
 MCQ | Partindo da ideia de que o dumping prejudica a economia do país importador, é correto afirmar que: |
 A | (B) o caráter predatório do dumping está, basicamente, em eliminar a concorrência no país importador e dominar o mercado, para depois subir os preços. |
@@ -200,6 +202,7 @@ O | (D) segundo o GATT, países que protegem o consumidor podem aceitar o dumpin
 O | (E) a aplicação de direitos antidumping é obrigatória, para proteger o mercado produtor. |
 I | Você marcou C; gabarito B. Causa: não sabia. Dumping é prática do exportador estrangeiro: vender abaixo do valor normal. O predatório baixa o preço para eliminar a concorrência no país importador e, dominado o mercado, subir os preços (preço de monopólio). A (C) troca o agente: põe a redução de preço nos produtores locais, que reagem, mas não praticam dumping. E o antidumping é facultativo (E errada). Fonte: MATERIAS/P2 - Comércio Internacional.md:1248 e 1139. [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] |
 
+^learnkit-427982200
 T | 20/12 14:21 · desconto comercial sem teto |
 MCQ | A Hidro Norte Importadora comprou de fabricante italiano 20 bombas centrífugas com desconto de 4% sobre o preço normal, por ser cliente antiga. Na fiscalização, a autoridade aduaneira recusou o desconto e cobrou os tributos sobre o preço cheio. Essa exigência da Receita: |
 A | (E) não está correta, porque o percentual é razoável, e cabe à Receita provar eventual subfaturamento. |
@@ -209,6 +212,7 @@ O | (C) está correta, porque, embora o AVA não limite o desconto, 4% não é r
 O | (D) não está correta, porque o GATT tem entre seus objetivos a liberdade de comércio. |
 I | Você marcou A; gabarito E. Causa: não sabia. O desconto comercial da própria operação reduz o valor aduaneiro, e o AVA não fixa teto percentual. A simples divergência de preço não basta: se a Receita suspeita de subfaturamento, o ônus da prova é dela. O limite de 2% da (A) não existe no acordo. (Não confunda com os 2% do de minimis do antidumping.) Fonte: MATERIAS/P2 - Comércio Internacional.md:2772 e 2820 (AVA, art. 1º; RA, arts. 76 e 86). [[P2 - Comércio Internacional#Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)]] |
 
+^learnkit-921188802
 T | 20/12 16:38 · ex aequo et bono não sobe ao TPR |
 MCQ | Num litígio do Mercosul, as partes acordaram que o Tribunal Arbitral Ad Hoc julgaria ex aequo et bono. Proferido o laudo, a parte vencida quer recorrer ao Tribunal Permanente de Revisão. É correto afirmar que |
 A | (C) não cabe recurso de revisão, pois o TPR se limita a questões de direito, e o laudo por equidade não as tem. |
@@ -218,6 +222,7 @@ O | (D) cabe recurso diretamente ao Órgão de Apelação da OMC. |
 O | (E) cabe recurso ao Grupo Mercado Comum, que pode reformar o laudo. |
 I | Você marcou A; gabarito C. Causa: desatenção. O recurso de revisão ao TPR é limitado a questões de direito e interpretações jurídicas. Laudo por equidade (ex aequo et bono) não decide pelo direito, então não cabe recurso de revisão. A erra duas vezes: o TPR nunca reexamina fatos. Fonte: P2 - Comércio Internacional.md:1080–1081 (Protocolo de Olivos; PDF p. 81). [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |
 
+^learnkit-929094815
 T | 20/12 17:20 · acesso direto pede acordo expresso, sem GMC |
 MCQ | Pelo Protocolo de Olivos, o acesso direto ao Tribunal Permanente de Revisão, em instância única, |
 A | (A) depende de acordo expresso das partes, depois de concluídas as negociações diretas. |
@@ -227,6 +232,7 @@ O | (D) fica limitado às questões de direito, como o recurso de revisão. |
 O | (E) exige a passagem prévia e obrigatória pelo Grupo Mercado Comum. |
 I | Você marcou E; gabarito A. Causa: desatenção. Em Olivos, a fase do GMC é facultativa. Depois das negociações diretas, as partes podem pular o TAH e ir direto ao TPR em instância única, mas só por acordo expresso. Unilateral é o acionamento do TAH (B). Nesse acesso direto não há a limitação às questões de direito (D), que é do recurso de revisão. Fonte: P2 - Comércio Internacional.md:1080 (Protocolo de Olivos). [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |
 
+^learnkit-856601006
 T | 21/12 09:19 · acesso direto ao TPR só por acordo expresso; ex aequo et bono sem recurso |
 MCQ | Brasil e Paraguai estão numa controvérsia sobre a aplicação de uma Decisão do CMC, e as negociações diretas não deram resultado. Com base no Protocolo de Olivos, **é correto afirmar** que: |
 A | (A) se as partes acordarem que o Tribunal Arbitral Ad Hoc decida ex aequo et bono, o laudo não comportará recurso de revisão ao TPR. |

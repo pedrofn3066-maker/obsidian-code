@@ -32,7 +32,7 @@ tags:
 
 ### 21/12
 
-> [!calendar]- 📅 21/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 21/12/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 21/12 09:36 · Auditoria · Treino de métodos de seleção da amostra (NBC TA 530) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — seleção ao acaso não serve à amostragem estatística; bloco em geral inadequado
 > > A equipe de auditoria discute os métodos de seleção de amostra da NBC TA 530. **É correto afirmar** que:
 > >
@@ -62,6 +62,33 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]]
 > > > **Fonte:** `MATERIAS/P1 - Auditoria.md:1766` e `:1767` · NBC TA 530, Apêndice 4
+>
+> > [!question]- 21/12 14:16 · Auditoria · Treino de passivo fictício pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — passivo fictício: confrontar o saldo de Fornecedores com as duplicatas em aberto
+> > Os passivos fictícios estão associados à falta de escrituração de pagamentos feitos e admitem a presunção de omissão de receitas. Uma maneira de identificar esse artifício é:
+> >
+> > (A) aplicar testes de subavaliação de passivos e de contas a receber.
+> > (B) buscar evidências por meio de indagação escrita.
+> > (C) <mark style="background:#affad1">comparar o saldo da conta Fornecedores na data do balanço com as duplicatas que representam esse saldo.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">examinar a documentação de suporte dos registros contábeis do período das demonstrações.</mark>
+> > (E) fazer a conciliação bancária junto com o razão analítico do passivo.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Passivo fictício é dívida ==registrada que não existe== (já paga com dinheiro não escriturado). Comparar o saldo de Fornecedores com as **duplicatas em aberto** mostra as já pagas que continuam no passivo. **(D)** é procedimento genérico: a documentação do que foi registrado não revela o pagamento omitido.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Artifício | O que é | Teste |
+> > > | --- | --- | --- |
+> > > | passivo fictício | registrado, não existe | saldo de Fornecedores × duplicatas em aberto |
+> > > | passivo oculto | existe, não registrado | subavaliação de passivos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Escolher o procedimento genérico (documentação de suporte) em vez do teste que mira o artifício.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:2405` · FGV 2023 RFB AFRFB Gerais Q58 (gab. C oficial)
 
 ### 20/12
 

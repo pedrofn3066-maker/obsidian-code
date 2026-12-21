@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-17
-erros_heading: 4
+situacao: acertou depois
+volta_em: 2026-12-23
+erros_heading: 5
 ---
 # bebida do Cap. 22 por encomenda: encomendante equiparado por lei, sem remessa de insumos e com marca do encomendante, de terceiro ou do executor
 

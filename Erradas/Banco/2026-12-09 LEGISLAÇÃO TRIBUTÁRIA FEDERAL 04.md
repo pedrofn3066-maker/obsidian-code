@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P1"
 situacao: acertou depois
 volta_em: 2026-12-12
-erros_heading: 4
+erros_heading: 5
 ---
 # filial varejista que recebe o importado direto da repartição é equiparada por lei, sem opção
 

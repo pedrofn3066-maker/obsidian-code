@@ -27,8 +27,26 @@ tags:
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
 >   * **Assunto:** vendas canceladas saem da base; devolução no não cumulativo gera crédito (lote R2 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** remessa por assistência administrativa: IRRF de 15%, sem depender de transferência de tecnologia (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** faixa do decreto vai de zero até TIPI + 30 pontos; o piso é zero, não a alíquota básica (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** recolhe-se ao Tesouro Nacional, vai ao FNDCT e entra na LOA; FINEP não recebe nem fiscaliza (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** importador só é equiparado quando dá saída ao produto importado; máquina para o ativo fica só no desembaraço (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** na conta e ordem são três fatos geradores até a venda do adquirente (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** assistência administrativa: IRRF de 15%; royalties de marca: CIDE de 10% (e o IRRF próprio da remessa) (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** seguro: contribuinte é o segurado, a seguradora é responsável; factoring: contribuinte é o alienante; crédito externo fica fora do IOF-crédito (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** empresa antecipa e o empregado devolve com correção e juros: mútuo feneratício, incide IOF (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
 >   * **Assunto:** seleção ao acaso não serve à amostragem estatística; bloco em geral inadequado (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** passivo fictício: confrontar o saldo de Fornecedores com as duplicatas em aberto (lote P2 da /slot S2).
 >   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Administração Geral|P1 - Administração Geral]]
 >   * **Assunto:** TAP na iniciação autoriza o projeto; EAP é do planejamento (lote R4 da /revisao).

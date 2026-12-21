@@ -82,6 +82,7 @@ O | (C) As normas que obedecemos foram revistas no último ano. |
 O | (D) O documento que precisamos ainda não foi assinado. |
 I | Você marcou A; gabarito E. Causa: não sabia. A preposição pedida pelo verbo **que vem depois** do relativo sobe para antes do pronome relativo. *Aspirar* (= pretender) pede **a**: "o cargo a que ela aspira". **(A)** omite a preposição, como (C) (*obedecer a*) e (D) (*precisar de*). (B) erra porque *cujo* não aceita artigo depois. (E) está certa: *aludir a* → "a cujo parecer". Fonte: `MATERIAS/P1 - Língua Portuguesa.md:551` e `:555` · LDI Pronomes, p. 21–22. [[P1 - Língua Portuguesa#Regência com Pronomes Relativos]] |
 
+^learnkit-283854843
 T | 20/12 12:19 · dele não retoma alguém |
 MCQ | Assinale a opção em que o emprego do pronome sublinhado é inadequado. |
 A | (B) Se você quiser convencer alguém, comece ouvindo as razões dele. |

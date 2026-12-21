@@ -26,6 +26,19 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] — `MATERIAS/P1 - Auditoria.md:1766` e `:1767` · NBC TA 530, Apêndice 4
 
+> [!question]- 21/12/2026 · P1 - Auditoria · passivo fictício: confrontar o saldo de Fornecedores com as duplicatas em aberto (análise enxuta do lote P2 da /slot S2)
+> **Explicação do Tutor:**
+> Fictício = está no balanço e não existe. O teste certo procura o ==documento que deveria sustentar o saldo==: as duplicatas em aberto.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Artifício | O que é | Teste |
+> > | --- | --- | --- |
+> > | passivo fictício | registrado, não existe | saldo de Fornecedores × duplicatas em aberto |
+> > | passivo oculto | existe, não registrado | subavaliação de passivos |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] — `MATERIAS/P1 - Auditoria.md:2405` · FGV 2023 RFB AFRFB Gerais Q58 (gab. C oficial)
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P1 - Auditoria · contrapartida de cada lançamento no caixa (análise enxuta do lote SM3 da /simulado)

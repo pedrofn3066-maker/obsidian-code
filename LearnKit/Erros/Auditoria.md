@@ -67,6 +67,7 @@ O | (D) dos registros contábeis fidedignos. |
 O | (E) do relatório de auditoria. |
 I | Você marcou A; gabarito B. A documentação de auditoria serve a várias finalidades adicionais (NBC TA 230 (R1), item 3), e os cinco itens do enunciado estão todos na lista da norma: apoiar a equipe no planejamento e na execução, apoiar direção e supervisão, permitir que a equipe seja responsabilizada, manter registro de assuntos recorrentes e permitir inspeções externas. **(A)** "papéis de trabalho" é o apelido usual da documentação de auditoria, mas a norma e o enunciado usam o termo documentação de auditoria. **(C)**, **(D)** e **(E)** não têm relação com a lista: planejamento, registros contábeis e relatório são outros objetos. Fonte: comentário do TEC; entrada recuperada em 17/12/2026 de uma cópia de trabalho de 22/10.. |
 
+^learnkit-926624273
 T | 20/12 13:49 · documentar tempestivamente |
 MCQ | Pela norma de auditoria sobre documentação, preparar documentação de auditoria suficiente e apropriada melhora a qualidade da auditoria quando isso é feito com: |
 A | (E) tempestividade. |
@@ -76,6 +77,7 @@ O | (C) verificabilidade. |
 O | (D) conservadorismo. |
 I | Você marcou C; gabarito E. Causa: não sabia. A NBC TA 230 manda preparar a documentação tempestivamente: a feita depois do trabalho tende a ser menos precisa. A tempestividade é que melhora a qualidade e facilita a revisão antes do relatório. Verificabilidade (marcada) é característica qualitativa de melhoria da informação contábil (estrutura conceitual), não requisito da documentação de auditoria. Fonte: MATERIAS/P1 - Auditoria.md:859 (NBC TA 230). [[P1 - Auditoria#O que registrar e quando (NBC TA 230)]] |
 
+^learnkit-557935438
 T | 20/12 14:41 · métodos de seleção da NBC TA 530 |
 MCQ | As alternativas abaixo trazem métodos que o auditor usa para selecionar amostras, exceto uma. Assinale-a. |
 A | (C) Seleção por intervalo. |
@@ -85,6 +87,7 @@ O | (D) Seleção ao acaso. |
 O | (E) Seleção de bloco. |
 I | Você marcou E; gabarito C. Causa: não sabia. A NBC TA 530 lista cinco métodos de seleção: aleatória, sistemática, por unidade monetária, ao acaso e de bloco. A seleção de bloco existe, só que em geral não serve para amostragem, porque itens contíguos tendem a ser parecidos; por isso parece intrusa. "Seleção por intervalo" não está na lista (o intervalo é ferramenta da sistemática, não um método próprio). Fonte: MATERIAS/P1 - Auditoria.md:1767 e 1803 (NBC TA 530). [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] |
 
+^learnkit-294416101
 T | 21/12 09:36 · seleção ao acaso não serve à amostragem estatística; bloco em geral inadequado |
 MCQ | A equipe de auditoria discute os métodos de seleção de amostra da NBC TA 530. **É correto afirmar** que: |
 A | (C) a seleção de bloco em geral não pode ser usada, porque itens contíguos tendem a ter características semelhantes. |
@@ -93,3 +96,12 @@ O | (B) na seleção sistemática, o intervalo de amostragem muda a cada item, s
 O | (D) a amostragem de unidade monetária pondera a seleção pela quantidade de documentos, não pelo valor. |
 O | (E) "seleção por intervalo" é método próprio da norma, distinto da seleção sistemática. |
 I | Você marcou A; gabarito C. Causa: não sabia. Na seleção ao acaso o auditor escolhe sem técnica estruturada; ele tenta evitar viés, mas sem probabilidade controlada o método não é apropriado na amostragem estatística. **(A)** pega o "evitar viés" e conclui o contrário. A certa é a do bloco: itens contíguos costumam ser parecidos, por isso em geral não serve. Fonte: `MATERIAS/P1 - Auditoria.md:1766` e `:1767` · NBC TA 530, Apêndice 4. [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] |
+
+T | 21/12 14:16 · passivo fictício: confrontar o saldo de Fornecedores com as duplicatas em aberto |
+MCQ | Os passivos fictícios estão associados à falta de escrituração de pagamentos feitos e admitem a presunção de omissão de receitas. Uma maneira de identificar esse artifício é: |
+A | (C) comparar o saldo da conta Fornecedores na data do balanço com as duplicatas que representam esse saldo. |
+O | (A) aplicar testes de subavaliação de passivos e de contas a receber. |
+O | (B) buscar evidências por meio de indagação escrita. |
+O | (D) examinar a documentação de suporte dos registros contábeis do período das demonstrações. |
+O | (E) fazer a conciliação bancária junto com o razão analítico do passivo. |
+I | Você marcou D; gabarito C. Causa: não sabia. Passivo fictício é dívida registrada que não existe (já paga com dinheiro não escriturado). Comparar o saldo de Fornecedores com as **duplicatas em aberto** mostra as já pagas que continuam no passivo. **(D)** é procedimento genérico: a documentação do que foi registrado não revela o pagamento omitido. Fonte: `MATERIAS/P1 - Auditoria.md:2405` · FGV 2023 RFB AFRFB Gerais Q58 (gab. C oficial). [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] |

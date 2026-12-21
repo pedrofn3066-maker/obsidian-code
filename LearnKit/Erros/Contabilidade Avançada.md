@@ -399,6 +399,7 @@ O | (C) R$ 44.000. |
 O | (D) R$ 39.000. |
 I | Você marcou C; gabarito E. Causa: não sabia. Os dois controles chegam ao mesmo saldo ajustado. Pelo extrato: 46.000 − 11.000 + 4.000 = 39.000. O Razão ainda não tinha a cobrança nem a tarifa: Razão + 5.300 − 300 = 39.000, logo R$ 34.000. **(C)** somou a cobrança e tirou a tarifa a partir do saldo já ajustado: 39.000 + 5.300 − 300 = 44.000. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7703`. [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]] |
 
+^learnkit-510705143
 T | 20/12 17:20 · receita pela taxa da data da venda |
 MCQ | Em 31/10, uma empresa tinha estoque de R$ 40.000. Em 05/11, vendeu metade dele a um cliente no exterior por US$ 5.000, a receber em 90 dias. O dólar valia R$ 5,40 na data da venda e R$ 5,90 em 30/11; a cotação projetada para o fechamento era R$ 5,50. O resultado bruto de novembro é de |
 A | (C) R$ 7.000. |

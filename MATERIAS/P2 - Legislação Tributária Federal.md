@@ -77,7 +77,7 @@ cssclasses:
 
 - **Instituir** o IPI exige lei, sem exceção (CF, art. 150, I). Já as **alíquotas** podem ser alteradas pelo Poder Executivo, nas condições e limites da lei (CF, art. 153, § 1º), por **decreto do Presidente da República** (ex. do PDF: o Decreto 8.070/2013 reduziu a zero a alíquota de "outros açúcares de cana") (p. 6).
 - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Só a alíquota</mark>: a **base de cálculo** só muda por lei (p. 6).
-- **Limites (RIPI, art. 69; DL 1.199/1971, art. 4º):** para atingir objetivos de política econômica, mantida a seletividade, ou para corrigir distorções, o Executivo pode <mark>reduzir até zero</mark> ou <mark>majorar até 30 unidades percentuais</mark> sobre o percentual da TIPI. Acima disso, só por ato do Legislativo (p. 6–7).
+- **Limites (RIPI, art. 69; DL 1.199/1971, art. 4º):** para atingir objetivos de política econômica, mantida a seletividade, ou para corrigir distorções, o Executivo pode <mark><mark style="background:rgba(255,0,0,0.25)">reduzir até zero</mark></mark> ou <mark>majorar até 30 unidades percentuais</mark> sobre o percentual da TIPI. Acima disso, só por ato do Legislativo (p. 6–7).
 - A referência é a **TIPI vigente**: o art. 69, parágrafo único, ainda cita a TIPI do Decreto 4.070/2001, mas a tabela em vigor foi aprovada pelo **Decreto 11.158/2022**, com alterações posteriores (p. 7).
 
 > [!quote]- Texto literal: RIPI, art. 69 (Planalto, vigente)
@@ -533,7 +533,7 @@ cssclasses:
 - O importador pode praticar **dois fatos geradores** (p. 5 e 9):
   1. **entrada no País**: desembaraço aduaneiro, como importador (art. 24, I);
   2. **saída do seu estabelecimento**: como **equiparado a industrial** (art. 9º, I, e art. 24, III).
-- ⚠️ <mark>Nem todo importador é equiparado</mark>: a indústria que importa uma máquina para o **ativo** só tem o fato gerador do desembaraço (p. 9).
+- ⚠️ <mark>Nem todo importador é equiparado</mark>: a indústria que importa uma máquina para o **ativo** <mark style="background:rgba(255,0,0,0.25)">só tem o fato gerador do desembaraço</mark> (p. 9).
 
 > [!tip]- Lupa: dois fatos geradores sem pagar duas vezes
 > **A ideia em uma frase:** o importador que revende paga IPI na entrada e na saída, mas o que pagou na entrada vira crédito na saída.
@@ -609,7 +609,7 @@ cssclasses:
 
 - O equiparado <mark>não industrializa e mesmo assim é contribuinte</mark> (se industrializasse, seria industrial), com todas as obrigações principais e acessórias. O CTN dá base: contribuinte do IPI é "o industrial ou quem a ele a lei equiparar". A equiparação vem **da lei** (<mark style="background:rgba(255,0,0,0.25)">obrigatória, arts. 9º e 10</mark>) ou **de opção** (art. 11) (p. 8–9).
 - **Importador que dá saída aos produtos (I)** e **filial que recebe direto da repartição aduaneira (II)**: a filial da mesma firma, <mark>ainda que varejista</mark>, que recebe para comercialização os produtos importados por outro estabelecimento **diretamente da repartição que os liberou**, é equiparada quanto à saída (p. 9–10).
-- **Importação por encomenda ou por conta e ordem (IX):** o atacadista ou varejista que adquire produto estrangeiro importado por encomenda ou por sua conta e ordem, por meio de PJ importadora, é equiparado. Há **três fatos geradores**: desembaraço, saída do importador e saída do comerciante (p. 10).
+- **Importação por encomenda ou por conta e ordem (IX):** o atacadista ou varejista que adquire produto estrangeiro importado por encomenda ou por sua conta e ordem, por meio de PJ importadora, é equiparado. Há **três fatos geradores**: <mark style="background:rgba(255,0,0,0.25)">desembaraço, saída do importador e saída do comerciante</mark> (p. 10).
   - **Presume-se por conta e ordem** (§ 2º) a operação feita com **recursos do terceiro** ou em desacordo com os requisitos da RFB.
   - **Por encomenda** (§ 3º) é a importação com **recursos próprios** da importadora, que compra no exterior para revender a **encomendante predeterminado**, participe ele ou não da compra no exterior.
   - Diferença básica: na conta e ordem o terceiro é o **importador de fato** (os recursos são dele); na encomenda, os recursos são da importadora. Em comum: nas duas o comerciante é equiparado (p. 11).
@@ -6676,8 +6676,8 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - **Fato gerador (art. 3º; CTN, art. 63, I; p. 7):** <mark>entrega</mark> do montante ou do valor que constitua o objeto da obrigação, ou sua **colocação à disposição** do interessado. Os momentos do § 1º: entrega total ou parcial; **cada parcela** liberada, no crédito com liberação parcelada; **adiantamento a depositante** (saldo a descoberto em conta de depósito); registro em conta devedora de crédito liquidado no exterior; **excesso de limite**; **novação, composição, consolidação, confissão de dívida** e negócios assemelhados; lançamento contábil de operações internas que, pela natureza, sejam crédito.
 - ⚠️ O **débito de encargos** não é entrega de recursos (art. 3º, § 2º), salvo quando a base for o somatório dos saldos devedores diários (art. 7º, § 12).
 - **O que é operação de crédito (art. 3º, § 3º):** empréstimo sob qualquer modalidade, inclusive **abertura de crédito** e **desconto de títulos**; **alienação de direitos creditórios** a empresa de *factoring*; <mark>mútuo de recursos financeiros entre PJ ou entre PJ e PF</mark>.
-- **Mútuo fora do sistema financeiro (p. 4):** o STJ (REsp 522.294) validou a Lei 9.779/1999, e o STF, no **Tema 104** (RE 590.186), confirmou a incidência no mútuo entre empresas, ou entre empresa e pessoa física, **ainda que sem instituição financeira**. Exemplo do PDF: a empresa que empresta dinheiro a outra do mesmo grupo paga IOF.
-- **Contribuinte (art. 4º, p. 9):** a pessoa física ou jurídica **tomadora** do crédito. ⚠️ No *factoring*, o contribuinte é o <mark>alienante</mark> dos direitos creditórios, não a empresa de *factoring* (art. 4º, p. u.).
+- **Mútuo fora do sistema financeiro (p. 4):** o STJ (REsp 522.294) validou a Lei 9.779/1999, e o STF, no **Tema 104** (RE 590.186), confirmou a incidência no mútuo entre empresas, ou entre empresa e pessoa física, **<mark style="background:rgba(255,0,0,0.25)">ainda que sem instituição financeira</mark>**. Exemplo do PDF: a empresa que empresta dinheiro a outra do mesmo grupo paga IOF.
+- **Contribuinte (art. 4º, p. 9):** a pessoa física ou jurídica **tomadora** do crédito. ⚠️ No *factoring*, o contribuinte é o <mark>alienante</mark> <mark style="background:rgba(255,0,0,0.25)">dos direitos creditórios</mark>, não a empresa de *factoring* (art. 4º, p. u.).
 - **Responsáveis pela cobrança e pelo recolhimento (art. 5º, fora do PDF):** a **instituição financeira** que faz o crédito, a **empresa de *factoring*** adquirente do direito e, no mútuo, a **pessoa jurídica que concede** o crédito.
 
 > [!quote]- Texto literal: RIOF, arts. 3º a 5º (Planalto, vigente)
@@ -7195,6 +7195,16 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado`): [[08 - CIDE-Combustíveis e CSLL]]
 
+> [!example]- Cobrado em prova (PDF 15, p. 16–27)
+> - **FGV 2023, RFB (Analista Tributário) (p. 16–17):** CIDE-Combustíveis tem alíquotas em **unidades de medida** (m³ e tonelada, gab. A); distratoras erram ao tirar o álcool do FG (art. 3º, VI), admitir **formulador PF** (art. 2º, p. u., só PJ), negar integração à **receita bruta** (art. 5º, § 7º) e pôr pagamento na **entrega** (é no registro da DI, art. 6º) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]], [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]] e [[#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]].
+> - **FGV 2023, RFB (Auditor-Fiscal, Q41) (p. 18–19):** não incide sobre receitas de **exportação de álcool** (gab. D); distratoras erram no importador PF, na ANP, em *ad valorem* e em negar restabelecimento → ver o callout da Q41 abaixo.
+> - **CESGRANRIO 2023, Transpetro (×2, p. 19–21):** (1) não incide sobre **exportação de álcool** (gab. C); (2) contribuintes = **importador, formulador e produtor** (gab. E) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]].
+> - **VUNESP 2023, Câmara de Bady Bassit (p. 17–18):** parcela da CIDE-Combustíveis dos Municípios classifica-se como **receita de transferências** (gab. D) → [[#CIDE-Combustíveis: repartição — 29% aos Estados e 7,25% aos Municípios (CF, art. 159, III e § 4º; Lei 10.336, arts. 1º-A e 1º-B)]].
+> - **MP-TCDF 2021 (Procurador) (p. 24):** negar diferenciação de alíquotas por produto ou uso → **Errado** (CF, art. 177, § 4º, I, "a") → [[#CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)]].
+> - **FGV 2023, RFB (Analista Tributário) (p. 21–22):** **CIDE-Remessas** (Lei 10.168/2000) não incide sobre licença/comercialização de **software**, salvo transferência de tecnologia (gab. E, art. 2º, § 1º-A); distratoras trocam PJ por PF, cobram de autarquia municipal em curso no exterior (art. 2º, § 6º), entregam a fiscalização à **FINEP** (é RFB, art. 3º) e aplicam subsidiariamente a CIDE-Combustíveis (é a legislação do **IR**, art. 3º, p. u.) → [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]].
+> - **FGV 2022, TCE-ES (Auditor de Controle Externo) (p. 23–24):** CIDE incide sobre exploração de **patentes e uso de marcas** (gab. A, Lei 10.168, art. 2º, § 1º); distratoras negam incidência na importação (CF, art. 149, § 2º, II), dizem que **não transita pelo orçamento** (Lei 10.168, art. 4º, § 2º), confundem com contribuição corporativa e dizem ser exclusivamente *ad valorem* → [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]] e [[#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]].
+> - **Inéditas LDI 2026 (7 itens, p. 24–27):** CF não veda importação nem impõe seletividade (Errado); alíquotas da CIDE-Combustíveis são específicas (Certo); dedução de PIS/Cofins não cabe mais pelo Decreto 5.060, art. 2º (Errado); CIDE-Remessas só incide sobre software com transferência de tecnologia (Errado / Certo); alíquotas **podem** — não devem — ser diferenciadas (Errado); recursos não se vinculam **apenas** a projetos ambientais (Errado). ⚠️ *Erros de citação no PDF:* duas inéditas escrevem "Lei 10.226/2001" (o certo é **10.336/2001**) e duas escrevem "Lei 10.168/01" (o certo é **2000**). O PDF 15 não trouxe nenhuma questão comentada de **CSLL**.
+
 ### CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -7356,7 +7366,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - **Contribuinte (art. 2º, caput):** a <mark>pessoa jurídica</mark> detentora de licença de uso ou adquirente de conhecimentos tecnológicos, e a signatária de contratos de **transferência de tecnologia** com residentes ou domiciliados no **exterior**.
 - **Transferência de tecnologia (§ 1º):** exploração de **patentes**, uso de **marcas**, fornecimento de tecnologia e assistência técnica.
 - **Software (§ 1º-A):** <mark>não incide</mark> sobre a licença de uso ou a comercialização de programa de computador, <mark class="prova" style="background:rgba(0,170,170,0.28)">**salvo** quando houver transferência da tecnologia</mark>.
-- **Ampliação de 2002 (§ 2º):** também devem a contribuição a PJ que contrata **serviços técnicos e de assistência administrativa** de residente no exterior e a que paga, credita, entrega, emprega ou remete **royalties, a qualquer título**, ao exterior.
+- **Ampliação de 2002 (§ 2º):** também devem a contribuição a PJ que contrata **serviços técnicos e de assistência administrativa** de residente no exterior e a que paga, credita, entrega, emprega ou remete **royalties, a qualquer título**, ao exterior. Na assistência administrativa entra também o **IRRF de 15%** (art. 2º-A): ver [[#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]].
 - **Base, alíquota e prazo (§§ 3º a 5º):** os valores pagos, creditados, entregues, empregados ou remetidos **a cada mês**; alíquota de <mark>10%</mark>; pagamento até o **último dia útil da quinzena seguinte** ao mês do fato gerador.
 - **Exceção (§ 6º):** não se aplica quando o contratante é **órgão ou entidade pública** (administração direta, autárquica e fundacional) e o contratado é instituição de ensino ou pesquisa no exterior que oferece **curso ou treinamento a servidores**.
 - **Administração e destino (arts. 3º e 4º):** a **Receita Federal** administra; PAF do Decreto 70.235 e, subsidiariamente, a <mark>legislação do imposto de renda</mark>. O dinheiro vai para o **FNDCT**.
@@ -7383,6 +7393,44 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **Trecho usado:** "Software (§ 1º-A): não incide sobre a licença de uso ou a comercialização… salvo quando houver transferência da tecnologia"
 > **Como cobrou:** exceção — Lei 10.168/2000 art. 2º, § 1º-A: CIDE-Remessas não incide sobre software, salvo transferência de tecnologia
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q49]]
+
+### CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+> [!tip]- Lupa: uma remessa, dois tributos (CIDE-Remessas × IRRF)
+> **A ideia em uma frase:** CIDE e IRRF são tributos diferentes e convivem na mesma remessa; a CIDE só é devida por PJ, e o IRRF é o imposto de renda de quem recebe lá fora, retido aqui.
+>
+> | Remessa ao exterior paga por PJ | CIDE-Remessas (10%, art. 2º, § 4º) | IRRF |
+> | --- | --- | --- |
+> | royalties, marcas, patentes, fornecimento de tecnologia, assistência técnica (caput e § 1º) | incide | a Lei 10.168 não trata |
+> | serviços técnicos (§ 2º) | incide | a Lei 10.168 não trata |
+> | assistência administrativa e semelhantes (§ 2º e art. 2º-A) | incide | **15%** |
+> | software sem transferência de tecnologia (§ 1º-A) | não incide | a Lei 10.168 não trata |
+> | ente público paga curso de servidor a instituição de ensino no exterior (§ 6º e art. 2º-B) | não incide | não incide |
+>
+> **O erro clássico:** achar que, sem tecnologia, a remessa escapa de tudo, ou que a CIDE substitui o IRRF.
+
+- **IRRF reduzido a 15% (art. 2º-A — só pela lei):** reduz para <mark>15%</mark> (desde 1º/1/2002) a alíquota do IRRF sobre remessas ao exterior por **serviços de <mark style="background:rgba(255,0,0,0.25)">assistência administrativa e semelhantes</mark>**. ⚠️ A mesma remessa também paga a **CIDE de 10%** (art. 2º, § 2º): os dois tributos convivem.
+- **Não incidência do IRRF em cursos para servidores (art. 2º-B):** espelho da exceção da CIDE (art. 2º, § 6º) — o IRRF **não incide** sobre remessas ao exterior feitas por órgãos/entidades da administração direta, autárquica e fundacional (União, Estados, DF e Municípios) a instituições de ensino e pesquisa para cursos/treinamento de servidores civis ou militares.
+- **Transita pelo orçamento (art. 4º, caput e §§ 1º e 2º):** <mark style="background:rgba(255,0,0,0.25)">recolhida ao Tesouro Nacional</mark> e destinada ao **FNDCT** em programação específica; o Executivo <mark>inclui os recursos na proposta de LOA</mark> (CF, art. 165, § 5º — cobrado na FGV 2022, TCE-ES, distratora "não transita pelo orçamento").
+- **Piso regional (art. 6º):** no mínimo <mark>30%</mark> do total arrecadado com a CIDE-Remessas deve ser aplicado em fomento à capacitação tecnológica e pesquisa nas regiões **Norte, Nordeste e Centro-Oeste**.
+
+> [!quote]- Texto literal: Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º (Planalto, vigente)
+> Art. 2o-A. Fica reduzida para 15% (quinze por cento), a partir de 1o de janeiro de 2002, a alíquota do imposto de renda na fonte incidente sobre as importâncias pagas, creditadas, entregues, empregadas ou remetidas ao exterior a título de remuneração de serviços de assistência administrativa e semelhantes. (Incluído pela Lei nº 10.332, de 2001)
+> Art. 2o-B. O imposto sobre a renda na fonte não incidirá sobre as importâncias pagas, creditadas, entregues, empregadas ou remetidas ao exterior por órgãos ou entidades da administração direta, autárquica e fundacional da União, dos Estados, do Distrito Federal e dos Municípios, em razão de despesas contratuais com instituições de ensino e pesquisa relacionadas à participação em cursos ou atividades de treinamento ou qualificação profissional de servidores civis ou militares do respectivo ente estatal, órgão ou entidade. (Incluído pela Lei nº 12.402, de 2011) (Produção de efeito)
+> Art. 4o A contribuição de que trata o art. 2o será recolhida ao Tesouro Nacional e destinada ao Fundo Nacional de Desenvolvimento Científico e Tecnológico – FNDCT, criado pelo Decreto-Lei no 719, de 31 de julho de 1969, e restabelecido pela Lei no 8.172, de 18 de janeiro de 1991.
+> § 1o Os recursos destinados ao FNDCT serão alocados em categoria de programação específica e administrados conforme o disposto no regulamento.
+> § 2o Para fins do disposto no § 5o do art. 165 da Constituição Federal, o Poder Executivo incluirá na proposta de lei orçamentária anual os recursos de que trata o caput deste artigo.
+> Art. 6o Do total dos recursos a que se refere o art. 2o, trinta por cento, no mínimo, serão aplicados em programas de fomento à capacitação tecnológica e ao amparo à pesquisa científica e ao desenvolvimento tecnológico nas regiões Norte, Nordeste e Centro-Oeste.
+
+> [!info]- Ponte
+> - [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]]: contribuinte, fatos geradores, software, alíquota de 10% e a exceção paralela do art. 2º, § 6º.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q41 (gab. D · oficial)
+> **Trecho usado:** [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] (art. 3º, § 2º, e CF, art. 149, § 2º, I: não incide sobre receitas de exportação, inclusive de álcool etílico combustível)
+> **Como cobrou:** literalidade — CIDE-Combustíveis (Lei 10.336/2001); a certa é "(D) Tal CIDE não incide sobre as receitas de exportação, para o exterior, de álcool etílico combustível."
+> **A armadilha:** (A) exclui o importador PF (é contribuinte, art. 2º) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]]; (B) dá a administração à ANP (é da RFB, art. 13) → [[#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]]; (C) chama as alíquotas de *ad valorem* (são específicas, art. 5º) e (E) nega o restabelecimento por decreto (CF, art. 177, § 4º, I, "b"; Lei 10.336, art. 9º) → [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]].
+> **Lastro:** PDF 15, p. 18–19 · Lei 10.336/2001, arts. 2º, 3º, § 2º, 5º, 9º e 13 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q41]]
 
 ### CIDE-Combustíveis: correntes de hidrocarbonetos, insumo, dispensa com marcação e nafta petroquímica (Lei 10.336, arts. 5º, §§ 1º a 4º, 8º-A e 14)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -7476,41 +7524,6 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!info]- Ponte
 > - [[#CIDE-Combustíveis: repartição — 29% aos Estados e 7,25% aos Municípios (CF, art. 159, III e § 4º; Lei 10.336, arts. 1º-A e 1º-B)]]: os percentuais (29% / 7,25%) e os quatro critérios (40/30/20/10).
-
-### CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **IRRF reduzido a 15% (art. 2º-A — só pela lei):** reduz para <mark>15%</mark> (desde 1º/1/2002) a alíquota do IRRF sobre remessas ao exterior por **serviços de assistência administrativa e semelhantes**.
-- **Não incidência do IRRF em cursos para servidores (art. 2º-B):** espelho da exceção da CIDE (art. 2º, § 6º) — o IRRF **não incide** sobre remessas ao exterior feitas por órgãos/entidades da administração direta, autárquica e fundacional (União, Estados, DF e Municípios) a instituições de ensino e pesquisa para cursos/treinamento de servidores civis ou militares.
-- **Transita pelo orçamento (art. 4º, caput e §§ 1º e 2º):** recolhida ao Tesouro Nacional e destinada ao **FNDCT** em programação específica; o Executivo <mark>inclui os recursos na proposta de LOA</mark> (CF, art. 165, § 5º — cobrado na FGV 2022, TCE-ES, distratora "não transita pelo orçamento").
-- **Piso regional (art. 6º):** no mínimo <mark>30%</mark> do total arrecadado com a CIDE-Remessas deve ser aplicado em fomento à capacitação tecnológica e pesquisa nas regiões **Norte, Nordeste e Centro-Oeste**.
-
-> [!quote]- Texto literal: Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º (Planalto, vigente)
-> Art. 2o-A. Fica reduzida para 15% (quinze por cento), a partir de 1o de janeiro de 2002, a alíquota do imposto de renda na fonte incidente sobre as importâncias pagas, creditadas, entregues, empregadas ou remetidas ao exterior a título de remuneração de serviços de assistência administrativa e semelhantes. (Incluído pela Lei nº 10.332, de 2001)
-> Art. 2o-B. O imposto sobre a renda na fonte não incidirá sobre as importâncias pagas, creditadas, entregues, empregadas ou remetidas ao exterior por órgãos ou entidades da administração direta, autárquica e fundacional da União, dos Estados, do Distrito Federal e dos Municípios, em razão de despesas contratuais com instituições de ensino e pesquisa relacionadas à participação em cursos ou atividades de treinamento ou qualificação profissional de servidores civis ou militares do respectivo ente estatal, órgão ou entidade. (Incluído pela Lei nº 12.402, de 2011) (Produção de efeito)
-> Art. 4o A contribuição de que trata o art. 2o será recolhida ao Tesouro Nacional e destinada ao Fundo Nacional de Desenvolvimento Científico e Tecnológico – FNDCT, criado pelo Decreto-Lei no 719, de 31 de julho de 1969, e restabelecido pela Lei no 8.172, de 18 de janeiro de 1991.
-> § 1o Os recursos destinados ao FNDCT serão alocados em categoria de programação específica e administrados conforme o disposto no regulamento.
-> § 2o Para fins do disposto no § 5o do art. 165 da Constituição Federal, o Poder Executivo incluirá na proposta de lei orçamentária anual os recursos de que trata o caput deste artigo.
-> Art. 6o Do total dos recursos a que se refere o art. 2o, trinta por cento, no mínimo, serão aplicados em programas de fomento à capacitação tecnológica e ao amparo à pesquisa científica e ao desenvolvimento tecnológico nas regiões Norte, Nordeste e Centro-Oeste.
-
-> [!info]- Ponte
-> - [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]]: contribuinte, fatos geradores, software, alíquota de 10% e a exceção paralela do art. 2º, § 6º.
-
-> [!example]- Cobrado em prova (PDF 15, p. 16–27)
-> - **FGV 2023, RFB (Analista Tributário) (p. 16–17):** CIDE-Combustíveis tem alíquotas em **unidades de medida** (m³ e tonelada, gab. A); distratoras erram ao tirar o álcool do FG (art. 3º, VI), admitir **formulador PF** (art. 2º, p. u., só PJ), negar integração à **receita bruta** (art. 5º, § 7º) e pôr pagamento na **entrega** (é no registro da DI, art. 6º) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]], [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]] e [[#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]].
-> - **FGV 2023, RFB (Auditor-Fiscal, Q41) (p. 18–19):** não incide sobre receitas de **exportação de álcool** (gab. D); distratoras erram no importador PF, na ANP, em *ad valorem* e em negar restabelecimento → ver o callout da Q41 abaixo.
-> - **CESGRANRIO 2023, Transpetro (×2, p. 19–21):** (1) não incide sobre **exportação de álcool** (gab. C); (2) contribuintes = **importador, formulador e produtor** (gab. E) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]].
-> - **VUNESP 2023, Câmara de Bady Bassit (p. 17–18):** parcela da CIDE-Combustíveis dos Municípios classifica-se como **receita de transferências** (gab. D) → [[#CIDE-Combustíveis: repartição — 29% aos Estados e 7,25% aos Municípios (CF, art. 159, III e § 4º; Lei 10.336, arts. 1º-A e 1º-B)]].
-> - **MP-TCDF 2021 (Procurador) (p. 24):** negar diferenciação de alíquotas por produto ou uso → **Errado** (CF, art. 177, § 4º, I, "a") → [[#CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)]].
-> - **FGV 2023, RFB (Analista Tributário) (p. 21–22):** **CIDE-Remessas** (Lei 10.168/2000) não incide sobre licença/comercialização de **software**, salvo transferência de tecnologia (gab. E, art. 2º, § 1º-A); distratoras trocam PJ por PF, cobram de autarquia municipal em curso no exterior (art. 2º, § 6º), entregam a fiscalização à **FINEP** (é RFB, art. 3º) e aplicam subsidiariamente a CIDE-Combustíveis (é a legislação do **IR**, art. 3º, p. u.) → [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]].
-> - **FGV 2022, TCE-ES (Auditor de Controle Externo) (p. 23–24):** CIDE incide sobre exploração de **patentes e uso de marcas** (gab. A, Lei 10.168, art. 2º, § 1º); distratoras negam incidência na importação (CF, art. 149, § 2º, II), dizem que **não transita pelo orçamento** (Lei 10.168, art. 4º, § 2º), confundem com contribuição corporativa e dizem ser exclusivamente *ad valorem* → [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]] e [[#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]].
-> - **Inéditas LDI 2026 (7 itens, p. 24–27):** CF não veda importação nem impõe seletividade (Errado); alíquotas da CIDE-Combustíveis são específicas (Certo); dedução de PIS/Cofins não cabe mais pelo Decreto 5.060, art. 2º (Errado); CIDE-Remessas só incide sobre software com transferência de tecnologia (Errado / Certo); alíquotas **podem** — não devem — ser diferenciadas (Errado); recursos não se vinculam **apenas** a projetos ambientais (Errado). ⚠️ *Erros de citação no PDF:* duas inéditas escrevem "Lei 10.226/2001" (o certo é **10.336/2001**) e duas escrevem "Lei 10.168/01" (o certo é **2000**). O PDF 15 não trouxe nenhuma questão comentada de **CSLL**.
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q41 (gab. D · oficial)
-> **Trecho usado:** [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] (art. 3º, § 2º, e CF, art. 149, § 2º, I: não incide sobre receitas de exportação, inclusive de álcool etílico combustível)
-> **Como cobrou:** literalidade — CIDE-Combustíveis (Lei 10.336/2001); a certa é "(D) Tal CIDE não incide sobre as receitas de exportação, para o exterior, de álcool etílico combustível."
-> **A armadilha:** (A) exclui o importador PF (é contribuinte, art. 2º) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]]; (B) dá a administração à ANP (é da RFB, art. 13) → [[#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]]; (C) chama as alíquotas de *ad valorem* (são específicas, art. 5º) e (E) nega o restabelecimento por decreto (CF, art. 177, § 4º, I, "b"; Lei 10.336, art. 9º) → [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]].
-> **Lastro:** PDF 15, p. 18–19 · Lei 10.336/2001, arts. 2º, 3º, § 2º, 5º, 9º e 13 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q41]]
 
 ## CSLL
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]

@@ -20,7 +20,7 @@ tags:
 
 ### 21/12
 
-> [!calendar]- 📅 21/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 21/12/2026 (9 dúvidas · clique para expandir)
 > > [!question]- 21/12 09:36 · Legislação Tributária Federal · Treino de PIS/COFINS exclusões da base pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — vendas canceladas saem da base; devolução no não cumulativo gera crédito
 > > A Beta S.A., no regime não cumulativo do PIS e da COFINS, registrou no mês receita bruta de vendas, vendas canceladas, devoluções de vendas e descontos incondicionais concedidos. Sobre o tratamento desses valores, **é correto afirmar** que:
 > >
@@ -48,6 +48,257 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Tributária Federal#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:7833` e `:7851` · Lei 10.833/2003, art. 1º, § 3º, V, a · FGV 2023 ATRFB Q52
+>
+> > [!question]- 21/12 12:22 · Legislação Tributária Federal · Treino de CIDE-Remessas: IRRF correlato pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — remessa por assistência administrativa: IRRF de 15%, sem depender de transferência de tecnologia
+> > A Alfa Ltda. remete ao exterior valores por serviços de assistência administrativa prestados por empresa lá domiciliada. Quanto ao IRRF sobre essa remessa, segundo a Lei 10.168/2000, é **correto** afirmar que:
+> >
+> > (A) o IRRF não incide, porque a remessa já sofre a CIDE-Remessas.
+> > (B) <mark style="background:#affad1">o IRRF incide com alíquota reduzida de 15%.</mark>
+> > (C) o IRRF incide com alíquota de 10%, igual à da CIDE-Remessas.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">o IRRF só incide se o serviço envolver transferência de tecnologia.</mark>
+> > (E) o IRRF é substituído pela CIDE-Remessas, recolhida ao FNDCT.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O art. 2º-A reduziu para <span class="g-prazo">15%</span> o IRRF sobre remessas por ==assistência administrativa e semelhantes==. **(D)** importa a ressalva de **software** da CIDE (art. 2º, § 1º-A), que não condiciona o IRRF.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Remessa | Tributo | Regra |
+> > > | --- | --- | --- |
+> > > | assistência administrativa e semelhantes | IRRF | 15% (art. 2º-A) |
+> > > | royalties, tecnologia, serviços técnicos | CIDE-Remessas | 10% (art. 2º, § 4º) |
+> > > | software sem transferência de tecnologia | CIDE-Remessas | não incide (art. 2º, § 1º-A) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar a condição "transferência de tecnologia" (do software na CIDE) para o IRRF.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 10.168/2000, art. 2º-A
+> > > Fica reduzida para 15% (quinze por cento), a partir de 1o de janeiro de 2002, a alíquota do imposto de renda na fonte incidente sobre as importâncias pagas, creditadas, entregues, empregadas ou remetidas ao exterior a título de remuneração de serviços de assistência administrativa e semelhantes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:7413` · Lei 10.168/2000, art. 2º-A (Planalto)
+>
+> > [!question]- 21/12 12:22 · Legislação Tributária Federal · Treino de IPI: limites do art. 69 pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — faixa do decreto vai de zero até TIPI + 30 pontos; o piso é zero, não a alíquota básica
+> > Um produto tem alíquota básica de 15% na TIPI. Por decreto, sem nova lei, o Poder Executivo pode fixar a alíquota do IPI desse produto na faixa de:
+> >
+> > (A) 15% a 19,5%.
+> > (B) 10,5% a 19,5%.
+> > (C) zero a 30%.
+> > (D) <mark style="background:#affad1">zero a 45%.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">15% a 45%.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O Executivo pode ==reduzir até zero== ou majorar até <span class="g-prazo">30 unidades percentuais</span> acima da TIPI: 0% a 45%. **(E)** acerta o teto, mas põe o piso na alíquota básica, como se o decreto só pudesse aumentar.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Limite | Valor (TIPI 15%) |
+> > > | --- | --- |
+> > > | piso | 0% |
+> > > | teto | 15 + 30 = 45% |
+> > > | acima de 45% | só por lei |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Esquecer que o decreto também reduz (até zero).
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 69, I e II
+> > > O Poder Executivo, quando se tornar necessário para atingir os objetivos da política econômica governamental, mantida a seletividade em função da essencialidade do produto, ou, ainda, para corrigir distorções, poderá reduzir alíquotas do imposto até zero; e majorar alíquotas do imposto até trinta unidades percentuais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: legalidade e alteração de alíquotas (CF, art. 153, § 1º; RIPI, art. 69; DL 1.199/1971, art. 4º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:80` · RIPI, art. 69; DL 1.199/1971, art. 4º
+>
+> > [!question]- 21/12 12:22 · Legislação Tributária Federal · Treino de CIDE-Remessas: destino da arrecadação pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — recolhe-se ao Tesouro Nacional, vai ao FNDCT e entra na LOA; FINEP não recebe nem fiscaliza
+> > Sobre o destino dos recursos da CIDE-Remessas, é **correto** afirmar que:
+> >
+> > (A) <mark style="background:#affad1">são recolhidos ao Tesouro Nacional e destinados ao FNDCT, e o Executivo os inclui na proposta de LOA.</mark>
+> > (B) não transitam pelo orçamento, porque são repassados diretamente ao FNDCT.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">são recolhidos diretamente à FINEP, que administra o FNDCT.</mark>
+> > (D) são arrecadados e administrados pelo próprio FNDCT, sem passar pelo Tesouro Nacional.
+> > (E) são destinados integralmente às regiões Norte, Nordeste e Centro-Oeste.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Art. 4º: ==recolhida ao Tesouro Nacional== e destinada ao **FNDCT**; § 2º: o Executivo inclui os recursos na proposta de **LOA**. **(C)** põe a FINEP no lugar do Tesouro; a FGV já usou a FINEP como distratora da fiscalização (que é da RFB).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Etapa | Quem |
+> > > | --- | --- |
+> > > | recolhimento | Tesouro Nacional |
+> > > | destino | FNDCT, em programação específica |
+> > > | orçamento | proposta de LOA (CF, art. 165, § 5º) |
+> > > | administração e fiscalização | RFB |
+> > > | piso regional | 30% no N, NE e CO |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > FINEP no lugar do Tesouro ou da RFB; "não transita pelo orçamento".
+> >
+> > > [!quote]- 📜 Texto literal — Lei 10.168/2000, art. 4º, caput e § 2º
+> > > A contribuição de que trata o art. 2o será recolhida ao Tesouro Nacional e destinada ao Fundo Nacional de Desenvolvimento Científico e Tecnológico – FNDCT (...) § 2o Para fins do disposto no § 5o do art. 165 da Constituição Federal, o Poder Executivo incluirá na proposta de lei orçamentária anual os recursos de que trata o caput deste artigo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:7415` · Lei 10.168/2000, art. 4º
+>
+> > [!question]- 21/12 14:16 · Legislação Tributária Federal · Treino de IPI: importador equiparado pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — importador só é equiparado quando dá saída ao produto importado; máquina para o ativo fica só no desembaraço
+> > Sobre o IPI devido pelo importador, é **correto** afirmar que:
+> >
+> > (A) só é contribuinte o importador que industrializa o produto importado.
+> > (B) a pessoa física que importa automóvel para uso próprio não paga IPI, por falta de operação mercantil.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">todo importador que dá saída ao produto é equiparado a industrial, inclusive a indústria que importa máquina para o ativo.</mark>
+> > (D) <mark style="background:#affad1">a indústria que importa máquina para o próprio ativo só tem o fato gerador do desembaraço.</mark>
+> > (E) o importador tem um único fato gerador: a saída do seu estabelecimento.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O importador tem até **dois** fatos geradores: o desembaraço (art. 24, I) e a saída do seu estabelecimento, como equiparado (art. 9º, I). Quem importa máquina para o **ativo** não dá saída ao produto, então ==só tem o fato gerador do desembaraço==. **(C)** generaliza a equiparação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Importador | FG 1: desembaraço | FG 2: saída como equiparado |
+> > > | --- | --- | --- |
+> > > | revende o importado | sim | sim |
+> > > | máquina para o ativo | sim | não |
+> > > | PF, automóvel para uso próprio | sim (RE 723.651) | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Todo importador é equiparado".
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 9º, I
+> > > Equiparam-se a estabelecimento industrial: I - os estabelecimentos importadores de produtos de procedência estrangeira, que derem saída a esses produtos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: o importador e os seus dois fatos geradores]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:536` · RIPI, arts. 9º, I, e 24, I
+>
+> > [!question]- 21/12 14:16 · Legislação Tributária Federal · Treino de IPI: conta e ordem pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — na conta e ordem são três fatos geradores até a venda do adquirente
+> > Um varejista importa produtos por sua conta e ordem, por meio de uma pessoa jurídica importadora, e depois os revende. Até essa venda do varejista, ocorrem os seguintes fatos geradores do IPI:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">um só: o desembaraço aduaneiro.</mark>
+> > (B) dois: o desembaraço e a saída do varejista.
+> > (C) <mark style="background:#affad1">três: o desembaraço, a saída da importadora e a saída do varejista.</mark>
+> > (D) dois: a saída da importadora e a saída do varejista.
+> > (E) três: o registro da declaração de importação, o desembaraço e a saída da importadora.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > São ==três fatos geradores==: o desembaraço (importadora, art. 24, I), a saída da importadora (equiparada, art. 9º, I) e a saída do varejista (equiparado, art. 9º, IX). **(A)** para no desembaraço, como se o varejista não fosse equiparado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | FG | Quando | Contribuinte |
+> > > | --- | --- | --- |
+> > > | 1 | desembaraço | importadora (art. 24, I) |
+> > > | 2 | saída da importadora | importadora equiparada (art. 9º, I) |
+> > > | 3 | saída do comerciante | adquirente/encomendante (art. 9º, IX) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que o comerciante, por não industrializar, fica fora do IPI.
+> >
+> > > [!quote]- 📜 Texto literal — RIPI, art. 9º, IX
+> > > Equiparam-se a estabelecimento industrial: IX - os estabelecimentos, atacadistas ou varejistas, que adquirirem produtos de procedência estrangeira, importados por encomenda ou por sua conta e ordem, por intermédio de pessoa jurídica importadora.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:612` · RIPI, art. 9º, I e IX; art. 24, I
+>
+> > [!question]- 21/12 14:45 · Legislação Tributária Federal · Treino de Lei 10.168: IRRF × CIDE-Remessas pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — assistência administrativa: IRRF de 15% e também CIDE de 10% (§ 2º); royalties de marca: CIDE de 10%
+> > A Beta Ltda. faz, no mesmo mês, duas remessas ao exterior: uma por serviços de assistência administrativa e outra por royalties de uso de marca. Pela Lei 10.168/2000, é **correto** afirmar que:
+> >
+> > (A) <mark style="background:#affad1">a primeira remessa sofre IRRF de 15%; a segunda sofre a CIDE-Remessas de 10%.</mark>
+> > (B) as duas sofrem só a CIDE-Remessas de 10%, que afasta o IRRF.
+> > (C) a primeira sofre CIDE-Remessas de 15%; a segunda, IRRF de 10%.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">só a segunda é tributada, porque assistência administrativa não envolve tecnologia.</mark>
+> > (E) as duas sofrem IRRF de 15%, e a CIDE só incide sobre software.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A Lei 10.168 trata de dois tributos. A **CIDE-Remessas** (10%, art. 2º, § 4º) incide sobre royalties, tecnologia e serviços técnicos, inclusive ==uso de marca== (art. 2º, § 1º), e desde 2002 também sobre ==serviços técnicos e de assistência administrativa== (art. 2º, § 2º). O art. 2º-A reduz a 15% o **IRRF** sobre assistência administrativa e semelhantes. A primeira remessa sofre, portanto, IRRF de 15% **e** CIDE de 10%; a (A) é a única sem erro, embora não diga tudo. **(D)** erra ao dizer que só a segunda é tributada.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Remessa | CIDE-Remessas | IRRF |
+> > > | --- | --- | --- |
+> > > | royalties de marca e patente | 10% (art. 2º, § 1º e § 4º) | regra própria do IR |
+> > > | assistência administrativa e semelhantes | 10% (art. 2º, § 2º) | 15% (art. 2º-A) |
+> > > | curso de servidor pago por ente público | não incide (art. 2º, § 6º) | não incide (art. 2º-B) |
+> > > | software sem transferência de tecnologia | não incide (art. 2º, § 1º-A) | regra própria do IR |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que, sem tecnologia, a remessa escapa de tudo; a CIDE e o IRRF são tributos diferentes que convivem.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 10.168/2000, art. 2º-A
+> > > Fica reduzida para 15% (quinze por cento), a partir de 1o de janeiro de 2002, a alíquota do imposto de renda na fonte incidente sobre as importâncias pagas, creditadas, entregues, empregadas ou remetidas ao exterior a título de remuneração de serviços de assistência administrativa e semelhantes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:7413` · `MATERIAS/P2 - Legislação Tributária Federal.md:7370` · Lei 10.168/2000, arts. 2º, §§ 1º e 4º, e 2º-A
+>
+> > [!question]- 21/12 14:45 · Legislação Tributária Federal · Treino de IOF: contribuinte × responsável pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — seguro: contribuinte é o segurado, a seguradora é responsável; factoring: contribuinte é o alienante; crédito externo fica fora do IOF-crédito
+> > Sobre o IOF, analise: ( ) No IOF sobre seguro, as seguradoras, ao cobrar o prêmio, não são contribuintes, mas só responsáveis pela cobrança e recolhimento. ( ) A operação de crédito externo fica fora do IOF-crédito, sem prejuízo do IOF-câmbio. ( ) Na alienação de direitos creditórios a empresas de factoring, o contribuinte é o adquirente. As afirmativas são, respectivamente:
+> >
+> > (A) V, V e V.
+> > (B) <mark style="background:#affad1">V, V e F.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">F, F e V.</mark>
+> > (D) F, V e V.
+> > (E) F, F e F.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > **1ª V:** contribuinte é o ==segurado== (art. 19); a seguradora é responsável (art. 20). **2ª V:** crédito externo fica fora do IOF-crédito, sem prejuízo do câmbio (art. 2º, § 2º). **3ª F:** no factoring o contribuinte é o ==alienante== dos direitos creditórios (art. 4º, p. u.); a factoring é responsável (art. 5º). Você inverteu as três.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | IOF | Contribuinte | Responsável |
+> > > | --- | --- | --- |
+> > > | crédito | tomador | instituição financeira / PJ que concede o mútuo |
+> > > | factoring | alienante dos direitos | empresa de factoring |
+> > > | seguro | segurado | seguradora |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tratar como contribuinte quem cobra e recolhe (seguradora, factoring).
+> >
+> > > [!quote]- 📜 Texto literal — RIOF, art. 4º, parágrafo único
+> > > No caso de alienação de direitos creditórios resultantes de vendas a prazo a empresas de factoring, contribuinte é o alienante pessoa física ou jurídica.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:6680` · `MATERIAS/P2 - Legislação Tributária Federal.md:6800` · RIOF, arts. 2º, § 2º, 4º, 5º, 19 e 20
+>
+> > [!question]- 21/12 14:45 · Legislação Tributária Federal · Treino de IOF: mútuo entre PJ e PF pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — empresa antecipa e o empregado devolve com correção e juros: mútuo feneratício, incide IOF
+> > A Theta Ltda. antecipa ao Fundo de Amparo à Criança e ao Adolescente a doação que o empregado quiser fazer, e o empregado reembolsa no ano seguinte, em cinco parcelas atualizadas e com juros baixíssimos, por desconto em folha. É **correto** afirmar que:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o pagamento ao Fundo é adiantamento de salário tributado pelo IRPF.</mark>
+> > (B) <mark style="background:#affad1">há mútuo feneratício entre a sociedade e o empregado, e sobre essa operação incide o IOF.</mark>
+> > (C) por ser doação, não incidem impostos federais, só o ITCMD.
+> > (D) os encargos do empréstimo não se registram como receita financeira da PJ.
+> > (E) a devolução do principal é receita da PJ.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O empregado ==devolve== o valor com correção e juros: é empréstimo (mútuo feneratício), não salário. O mútuo de recursos ==entre PJ e PF== é operação de crédito sujeita ao IOF (RIOF, art. 3º, § 3º; Lei 9.779/1999), mesmo sem instituição financeira (STF, Tema 104). **(A)** ignora o dever de devolver.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Sinal no caso | Leitura |
+> > > | --- | --- |
+> > > | empregado devolve | não é salário |
+> > > | correção e juros | mútuo feneratício |
+> > > | PJ empresta a PF | IOF-crédito |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ver "desconto em folha" e concluir adiantamento salarial.
+> >
+> > > [!quote]- 📜 Texto literal — RIOF, art. 3º, § 3º
+> > > A expressão "operações de crédito" compreende as operações de: I - empréstimo sob qualquer modalidade, inclusive abertura de crédito e desconto de títulos; II - alienação, à empresa que exercer as atividades de factoring, de direitos creditórios resultantes de vendas a prazo; III - mútuo de recursos financeiros entre pessoas jurídicas ou entre pessoa jurídica e pessoa física.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:6678` · `MATERIAS/P2 - Legislação Tributária Federal.md:6679` · RIOF, art. 3º, § 3º; STF, Tema 104
 
 ### 20/12
 
