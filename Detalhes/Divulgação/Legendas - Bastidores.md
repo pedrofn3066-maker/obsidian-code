@@ -137,3 +137,25 @@ Um script do cofre monta tudo a partir do edital publicado e das minhas própria
 **Story** (uma linha, se quiser escrever por cima)
 
 912 itens, cada um com uma cor. Sei onde estou em todos.
+
+---
+
+## Hoje, isto. Não tudo.
+
+Carrossel: `Capa - Hoje, isto` → `Feed 2 - Hoje, isto`.
+
+**Feed**
+
+Noventa dias para a prova e quase mil itens no edital. Tentar ver tudo todo dia é o caminho mais curto para não firmar nada.
+
+O plano do dia resolve isso antes de eu sentar. Ele lê o meu próprio cofre e escolhe a ordem por três critérios: o peso da matéria na prova, o que eu ainda nunca testei e o que eu já errei e está vencendo na revisão. Legislação Tributária pesa dois; o tópico nunca testado vem primeiro; o conceito que errei volta no fim do slot, na hora marcada.
+
+Cada item já traz o tempo, o filtro de questões e onde parei da última vez. O resultado é uma lista curta, que cabe no dia, e que muda a cada dia conforme o que acertei e errei.
+
+Não há plano genérico aqui. A lista de hoje só serve para mim, e só para hoje.
+
+#obsidian #claudecode #receitafederal #planodeestudos #diariodeestudos
+
+**Story** (uma linha, se quiser escrever por cima)
+
+Peso, o que nunca testei e o que errei. É isso que monta o meu dia.

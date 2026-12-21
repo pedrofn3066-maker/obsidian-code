@@ -153,8 +153,26 @@ def edital_itens():
         f'<path d="M900 590 C 900 620, {ex+40:.0f} {ey-50:.0f}, {ex+8:.0f} {ey-20:.0f}" fill="none" stroke="var(--ouro)" stroke-width="2.5"/></svg>'
         '<p class="mao" style="left:640px;top:530px;font-size:40px">a FGV já cobrou.</p>'
         '<div class="cap" style="left:96px;right:96px;top:1420px"><p>Cada item do edital ligado ao trecho da minha nota, com o acerto ao lado. <em>A estrela marca o que a banca já pôs em prova.</em></p></div>'+ASS)
+def plano():
+    # o plano do dia inteiro até o último card do S2: peso, nunca testado e erro decidem a ordem
+    img='prints/obsidian-plano-do-dia.png'; reg=(0,0,1476,1665); X,Y,W=60,580,760
+    jan,s,h=janela(img,1476,1754,reg,X,Y,W,'Plano do dia')
+    P=lambda px,py:(X+(px-reg[0])*s, Y+34+(py-reg[1])*s)
+    tx,ty=P(668,562); n1x,n1y=P(258,981); n2x,n2y=P(290,1605)
+    seta=lambda y:f'<path d="M842 {y:.0f} L 826 {y:.0f}" stroke="var(--ouro)" stroke-width="2.5"/><circle cx="821" cy="{y:.0f}" r="5" fill="var(--ouro)"/>'
+    sub=lambda x1,x2,y:f'<path d="M{x1:.0f} {y+12:.0f} Q {(x1+x2)/2:.0f} {y+20:.0f}, {x2:.0f} {y+10:.0f}" fill="none" stroke="var(--ouro)" stroke-width="3"/>'
+    return (f'<p class="k">Bastidores <b>· o plano do dia</b></p><h1>Não é uma lista.<em>É a minha lista.</em></h1>'+jan
+        +f'<svg class="fio" viewBox="0 0 1080 1920" aria-hidden="true">'
+        +sub(P(146,0)[0],tx,ty)+seta(ty)
+        +f'<ellipse cx="{n1x:.0f}" cy="{n1y:.0f}" rx="50" ry="17" fill="none" stroke="var(--ouro)" stroke-width="3"/>'+seta(n1y)
+        +f'<ellipse cx="{n2x:.0f}" cy="{n2y:.0f}" rx="70" ry="17" fill="none" stroke="var(--ouro)" stroke-width="3"/>'+seta(n2y)
+        +'</svg>'
+        f'<p class="mao" style="left:846px;top:{ty-24:.0f}px;width:220px;font-size:36px;line-height:1.1">peso 2 na prova.</p>'
+        f'<p class="mao" style="left:846px;top:{n1y-24:.0f}px;width:220px;font-size:36px;line-height:1.1">nunca testei: vem primeiro.</p>'
+        f'<p class="mao" style="left:846px;top:{n2y-24:.0f}px;width:220px;font-size:36px;line-height:1.1">errei: volta.</p>'
+        '<div class="cap" style="left:96px;right:96px;top:1500px"><p>Peso na prova, o que nunca testei e o que já errei decidem a ordem. <em>Plano genérico não entra aqui.</em></p></div>'+ASS)
 FEED_S=.85; FEED_T=(40,round(84-268*FEED_S))   # do topo do kicker (268) até a assinatura cabe em 1350
-PECAS={'Errei Mahalanobis':mahalanobis,'148 mil palavras':grifos,'Marquei C, era B':erro,'Toda manhã':revisao,'22 questões':hoje,'Reler engana':ciencia,'O dia já vem montado':painel,'912 itens':edital,'Item por item':edital_itens}
+PECAS={'Errei Mahalanobis':mahalanobis,'148 mil palavras':grifos,'Marquei C, era B':erro,'Toda manhã':revisao,'22 questões':hoje,'Reler engana':ciencia,'O dia já vem montado':painel,'912 itens':edital,'Item por item':edital_itens,'Hoje, isto':plano}
 def shot(html,png,w,h):
     p=subprocess.Popen(['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome','--headless=new','--user-data-dir='+str(S/'cr'),'--no-first-run','--hide-scrollbars','--force-device-scale-factor=1',f'--window-size={w},{h}','--screenshot='+str(d/png),(d/html).as_uri()],stderr=subprocess.DEVNULL)
     try:p.wait(40)
@@ -261,7 +279,22 @@ def capa_edital():
             x,y=x0+(k%cols)*c+c/2, y0+(k//cols)*c+c/2
             s+=f'<circle cx="{x:.0f}" cy="{y:.0f}" r="6.5" fill="var(--{cor})" opacity="{op}"/>'; k+=1
     return (s+'</svg>'+kk(96,96,'o edital verticalizado')+'<h1 class="t" style="left:92px;top:1010px">912 itens.<em>Nenhum perdido.</em></h1>')
-CAPAS={'Errei Mahalanobis':capa_mahalanobis,'148 mil palavras':capa_grifos,'Marquei C, era B':capa_erro,'Toda manhã':capa_revisao,'22 questões':capa_hoje,'Reler engana':capa_ciencia,'O dia já vem montado':capa_painel,'912 itens':capa_edital}
+def capa_plano():
+    # o edital (pontos) passa por três peneiras, peso, domínio e erros, e sobra o dia: quatro caixas
+    out='<svg class="art" viewBox="0 0 1080 1350">'
+    def campo(n,cols,y0,c,r,cor,op):
+        o=''; w=(cols-1)*c; x0=540-w/2
+        for k in range(n): o+=f'<circle cx="{x0+(k%cols)*c:.0f}" cy="{y0+(k//cols)*c:.0f}" r="{r}" fill="var(--{cor})" opacity="{op}"/>'
+        return o
+    out+=campo(266,38,190,22,4.5,'mudo',.45)
+    for y,rot in ((372,'peso'),(522,'domínio'),(652,'erros')):
+        out+=(f'<line x1="150" y1="{y}" x2="930" y2="{y}" stroke="var(--ouro)" stroke-width="2"/>'
+              f'<text x="940" y="{y+9}" font-family="NY,Georgia,serif" font-style="italic" font-size="30" fill="var(--ourotx)">{rot}</text>')
+    out+=campo(48,16,412,24,5,'mudo',.7)+campo(12,12,574,30,6,'acao',.6)
+    for k in range(4):
+        x=420+k*80; out+=f'<rect x="{x-20}" y="700" width="40" height="40" rx="6" fill="none" stroke="var(--acao)" stroke-width="3"/>'
+    return out+'</svg>'+kk(96,96,'o plano do dia')+'<h1 class="t" style="left:92px;top:1010px">Hoje, isto.<em>Não tudo.</em></h1>'
+CAPAS={'Errei Mahalanobis':capa_mahalanobis,'148 mil palavras':capa_grifos,'Marquei C, era B':capa_erro,'Toda manhã':capa_revisao,'22 questões':capa_hoje,'Reler engana':capa_ciencia,'O dia já vem montado':capa_painel,'912 itens':capa_edital,'Hoje, isto':capa_plano}
 for nome,fn in PECAS.items():
     if sys.argv[1:] and nome not in sys.argv[1:]: continue
     corpo=fn()
