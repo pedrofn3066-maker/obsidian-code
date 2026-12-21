@@ -159,3 +159,27 @@ Não há plano genérico aqui. A lista de hoje só serve para mim, e só para ho
 **Story** (uma linha, se quiser escrever por cima)
 
 Peso, o que nunca testei e o que errei. É isso que monta o meu dia.
+
+---
+
+## Eu respondo. O cofre lembra.
+
+Carrossel de 7 (`questoes-carrossel.py`): `Questões - 1 Capa` → `2 Roteiro` → `3 Das notas` → `4 A certeza` → `5 A correção` → `6 Um comando` → `7 Volta`.
+
+**Feed**
+
+Hoje eu faço a maior parte das questões conversando com o Claude, dentro do próprio cofre. Não é um banco genérico: cada questão nasce de um trecho das minhas notas e do artigo que o sustenta. Se a nota não sustenta a alternativa, a questão não sai.
+
+A sessão começa com roteiro. Primeiro volta o que eu errei ontem, depois a fila do que está vencendo, em rodadas curtas.
+
+Respondo com uma marca de confiança: ! quando tenho certeza, ? quando chutei, nada quando acho que sei. Essa marca muda tudo na correção. Certeza com erro é ilusão de saber, o erro mais caro, porque é o que eu levaria para a prova. Chute com acerto não conta como sabido e volta em outro ângulo.
+
+Depois da correção, um único comando em Python grava o lote: o log do dia, o caderno de erros, o diário de questões, o baralho de erros e o grifo no trecho da nota. O Claude fica com a parte de pensar; o Python, com a de arquivar.
+
+E a próxima questão já mira o que eu errei. A revisão segue uma escada de 1, 2, 4, 7, 15, 30 e 60 dias; errou, volta ao primeiro degrau, com outra redação. Na manhã seguinte, o ponto já está na minha lista.
+
+#obsidian #claudecode #receitafederal #aprendizagemativa #diariodeestudos
+
+**Story** (uma linha, se quiser escrever por cima)
+
+Eu respondo com ! ou ?. O cofre decide o que volta amanhã.
