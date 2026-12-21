@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "avançado"
 lote: "P3"
-situacao: acertou depois
-volta_em: 2026-12-17
+situacao: dominado
+volta_em: 2026-12-28
 erros_heading: 13
 ---
 # o percentual do simplificado não guarda relação com o débito efetivo da operação

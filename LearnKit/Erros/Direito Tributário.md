@@ -225,6 +225,15 @@ O | (D) Mário não responde, porque a responsabilidade por dívida de terceiro 
 O | (E) Mário responde subsidiariamente, mas apenas após sentença que declare a insolvência da fundação. |
 I | Você marcou E; gabarito B. O art. 134 chama o terceiro para responder **junto** com o contribuinte quando não se consegue exigir dele a obrigação principal, e o administrador de bens de terceiros está no rol (inciso III). A lei escreve solidariamente; a doutrina lê como subsidiária porque ele só entra na falta do contribuinte — mas não existe exigência de sentença de insolvência, e a responsabilidade não é pessoal (pessoal é o art. 131, que trata do sucessor, do meeiro e do espólio). Fonte: `MATERIAS/P2 - Direito Tributário.md:1360-1368` (art. 134), 1409 (aviso sobre multa punitiva).. [[P2 - Direito Tributário#Responsabilidade Tributária]] |
 
+T | 16/11 08:43 · exportação não incide, importação incide |
+MCQ | As contribuições sociais e de intervenção no domínio econômico de competência da União: |
+A | (C) não incidem sobre as receitas de exportação e incidem também na importação de produtos estrangeiros ou serviços. |
+O | (A) incidem sobre as receitas de exportação e não incidem na importação. |
+O | (B) incidem sobre as receitas de exportação e também na importação. |
+O | (D) não incidem nem na exportação nem na importação. |
+O | (E) podem ser instituídas pelos Estados, quando destinadas à seguridade. |
+I | Você marcou D; gabarito C. A CF desonera a exportação e alcança a importação: as contribuições sociais e a CIDE não incidem sobre receitas de exportação e incidem também sobre a importação de produtos estrangeiros ou serviços. **(D)** acerta a exportação e erra a importação. Reincidência do tema de 22/09 (CIDE e art. 149, § 2º). Fonte: `MATERIAS/P2 - Direito Tributário.md:549` e `:574-576` · CF, art. 149, § 2º, I e II. [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
+
 ^learnkit-272419554
 T | 16/12 16:29 · a incorporadora responde também pela multa punitiva anterior |
 MCQ | O alvará da empresa Delta foi desfeito pelo Município porque ela deixou de cumprir as condições de segurança exigidas para mantê-lo. Meses depois, Delta foi incorporada pela empresa Ômega. Antes da incorporação, Delta havia recebido multa punitiva de ISS, ainda não paga. A forma de extinção do alvará e a situação de Ômega quanto à multa são, respectivamente, |
@@ -264,16 +273,6 @@ O | (C) R$ 600 mil pela Sigma e R$ 400 mil pela Tau. |
 O | (D) nada pela Sigma e nada pela Tau. |
 O | (E) nada pela Sigma e R$ 400 mil pela Tau. |
 I | Você marcou C; gabarito A. Causa: não sabia. Prejuízo fiscal não se transfere. A cindida mantém só a parte proporcional ao patrimônio líquido que ficou com ela: 60% de R$ 1 milhão. Os outros R$ 400 mil se perdem; a Tau, sucessora, não os recebe. **(C)** acerta a Sigma e entrega a sobra à sucessora, o que é vedado em incorporação, fusão e cisão. Fonte: `MATERIAS/P2 - Direito Tributário.md:8282` · pdf-md/RFB/Legislacao-Tributaria-Federal/10. IRPJ – Parte 2.md. [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] |
-
-^learnkit-602074775
-T | 17/12 19:41 · a CSLL não é repartida com ninguém; vai à seguridade |
-MCQ | (FGV, SEFAZ-AM 2022, adaptada) Assinale a opção que apresenta uma diferença entre o IRPJ e a CSLL. |
-A | (B) A CSLL financia a seguridade social; o IRPJ, após a repartição constitucional, não tem destino específico. |
-O | (A) A CSLL só se aplica ao lucro real; o IRPJ, também ao presumido. |
-O | (C) A arrecadação da CSLL é dividida com Estados e Municípios; a do IRPJ fica toda com a União. |
-O | (D) A arrecadação da CSLL é repartida somente com os Estados. |
-O | (E) A empresa que paga um dos tributos fica dispensada do outro. |
-I | Você marcou D; gabarito B. Causa: não sabia. A CSLL é contribuição da seguridade social (incide sobre o lucro, art. 195, I, c): a receita é vinculada à seguridade e não é repartida com Estados nem Municípios. Quem é repartido é o imposto de renda (art. 159, I: 21,5% ao FPE e 22,5% ao FPM); o que sobra é receita livre da União. **(D)** inventa uma repartição da CSLL com os Estados. Fonte: `MATERIAS/P2 - Direito Tributário.md:763` e `MATERIAS/P2 - Direito Tributário.md:4772` · prova FGV 2022 SEFAZ-AM, Q50. [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |
 
 ^learnkit-156761780
 T | 17/12 20:24 · vale para todos os impostos, reais e pessoais |
@@ -344,13 +343,3 @@ O | (C) 15 dias, contados da citação. |
 O | (D) 10 dias, contados do depósito. |
 O | (E) 15 dias, contados da intimação da penhora. |
 I | Você marcou B; gabarito A. Causa: não sabia. Na execução fiscal, os embargos só vêm depois de garantido o juízo. Por isso o prazo de 30 dias conta da garantia: do depósito, da juntada da fiança ou seguro, ou da intimação da penhora. A citação abre outro prazo, o de 5 dias para pagar ou garantir. Você acertou os 30 dias e trocou o marco. Fonte: MATERIAS/P2 - Direito Tributário.md:10032 e 9725 (LEF, Lei 6.830/1980, art. 16, III). [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]] |
-
-^learnkit-671085588
-T | 20/12 16:38 · contribuição do segurado só custeia o RGPS |
-MCQ | Sobre a contribuição do trabalhador e dos demais segurados do regime geral, prevista na Constituição entre as fontes da seguridade social, é correto afirmar que |
-A | (B) sua receita é vinculada ao pagamento de benefícios do regime geral de previdência social. |
-O | (A) custeia toda a seguridade social, isto é, saúde, previdência e assistência social. |
-O | (C) custeia apenas a previdência e a assistência social. |
-O | (D) incide sobre as aposentadorias e pensões concedidas pelo regime geral. |
-O | (E) não pode ter alíquotas progressivas, ao contrário da contribuição dos servidores públicos. |
-I | Você marcou A; gabarito B. Causa: desatenção. A seguridade tem várias fontes, mas a do trabalhador e demais segurados (CF, art. 195, II) tem destino carimbado: o art. 167, XI, veda usá-la para outra coisa que não os benefícios do RGPS. Por isso ela não custeia saúde nem assistência (A e C erram). D erra: a CF exclui aposentadorias e pensões do RGPS da incidência. Fonte: P2 - Direito Tributário.md:633 (a nota não traz o ponto; lastro na prova FGV 2022 SEFAZ-AM Q51; CF arts. 167, XI, e 195, II). [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] |

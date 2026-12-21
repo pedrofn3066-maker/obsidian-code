@@ -48,6 +48,10 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
 >   * **Assunto:** passivo fictício: confrontar o saldo de Fornecedores com as duplicatas em aberto (lote P2 da /slot S2).
 >   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** Bancos: conferência com os extratos; cut-off é de Clientes (vendas) (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** empréstimo fictício gera juros inexistentes: despesa financeira superavaliada; passivo contingente não se reconhece (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Administração Geral|P1 - Administração Geral]]
 >   * **Assunto:** TAP na iniciação autoriza o projeto; EAP é do planejamento (lote R4 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Administração Geral (análise enxuta, com quadro).

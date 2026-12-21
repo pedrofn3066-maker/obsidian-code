@@ -5,10 +5,12 @@ materia: "Direito Tributário"
 bloco: "Direito Tributário"
 assuntos:
   - "Responsabilidade Tributária"
+  - "Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)"
+  - "Sigilo bancário e acesso do Fisco (LC 105/2001)"
 slot:
-total: 2
-acertos: 2
-tempo_min: 4
+total: 7
+acertos: 7
+tempo_min: 29
 erro_tipo:
 banca: FGV
 origem: aula

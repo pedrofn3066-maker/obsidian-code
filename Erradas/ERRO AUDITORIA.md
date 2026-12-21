@@ -32,7 +32,7 @@ tags:
 
 ### 21/12
 
-> [!calendar]- 📅 21/12/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 21/12/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 21/12 09:36 · Auditoria · Treino de métodos de seleção da amostra (NBC TA 530) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — seleção ao acaso não serve à amostragem estatística; bloco em geral inadequado
 > > A equipe de auditoria discute os métodos de seleção de amostra da NBC TA 530. **É correto afirmar** que:
 > >
@@ -89,6 +89,67 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]]
 > > > **Fonte:** `MATERIAS/P1 - Auditoria.md:2405` · FGV 2023 RFB AFRFB Gerais Q58 (gab. C oficial)
+>
+> > [!question]- 21/12 16:22 · Auditoria · Treino de teste por conta pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — Bancos: conferência com os extratos; cut-off é de Clientes (vendas)
+> > No teste de saldos de um balanço, é **correta** a associação entre conta e teste:
+> >
+> > (A) Caixa: liquidação subsequente.
+> > (B) <mark style="background:#affad1">Caixa: contagem física; Fornecedores: liquidação subsequente.</mark>
+> > (C) Fornecedores: contagem física.
+> > (D) Aplicações financeiras: cálculo global da depreciação.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Bancos: cut-off de vendas.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > No quadro de Crepaldi, **Caixa** vai com ==contagem física== e **Fornecedores** com ==liquidação subsequente==. **(E)** troca a conta: Bancos se testa com a **conferência com os extratos**; o *cut-off* de vendas é teste de **Clientes**.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conta | Teste |
+> > > | --- | --- |
+> > > | Caixa | contagem física |
+> > > | Bancos | conferência com extratos |
+> > > | Clientes | liquidação subsequente e cut-off de vendas |
+> > > | Aplicações | rendimento pró-rata |
+> > > | Permanente | cálculo global (depreciação) |
+> > > | Fornecedores | liquidação subsequente |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Levar o cut-off de vendas (Clientes) para Bancos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Que teste vai com qual conta]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:2320` · TEC, pp. 23 e 26–27 (Crepaldi)
+>
+> > [!question]- 21/12 16:22 · Auditoria · Treino de erros do passivo e efeitos pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — empréstimo fictício gera juros inexistentes: despesa financeira superavaliada; passivo contingente não se reconhece
+> > Assinale a opção que indica, respectivamente, um erro que a auditoria do passivo pode constatar e o efeito que esse erro pode gerar:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">não reconhecimento de passivo contingente / melhoria nos indicadores de liquidez.</mark>
+> > (B) cálculo errado das perdas estimadas com crédito de liquidação duvidosa / melhor aparência da empresa junto aos credores.
+> > (C) não contabilização da baixa do estoque / ausência de produtos para venda.
+> > (D) reconhecimento de despesa antecipada por valor maior / subavaliação do caixa.
+> > (E) <mark style="background:#affad1">reconhecimento de empréstimo fictício / superavaliação das despesas financeiras.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O ==empréstimo fictício== está no passivo e gera juros que não existem: **despesa financeira superavaliada**. **(A)** não é erro: passivo contingente ==não se reconhece== (CPC 25), só se divulga. (B), (C) e (D) tratam de contas do ativo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Conta | Por que cai |
+> > > | --- | --- | --- |
+> > > | A | passivo contingente | não reconhecer é o certo (CPC 25) |
+> > > | B | PECLD | ativo (redutora de clientes) |
+> > > | C | estoque | ativo |
+> > > | D | despesa antecipada | ativo |
+> > > | E | empréstimo | passivo ✔ |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que não reconhecer passivo contingente é erro de auditoria.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Testes de superavaliação e subavaliação]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:2310` · FGV 2021 SEFAZ-ES AFRE Q58 (gab. A oficial na prova; aqui reordenada para E)
 
 ### 20/12
 

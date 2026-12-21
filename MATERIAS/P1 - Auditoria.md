@@ -2307,7 +2307,7 @@ Em regra, <mark style="background:rgba(240, 200, 0, 0.2)">todas as contas são t
 > - **FGV · SMF Cuiabá 2024** → no teste para **superavaliação** (Marcelo Cavalcanti Almeida), o auditor parte do razão geral para o documento: corretos I (selecionar débito e conferir com o registro final) e III (conferir a soma do registro inicial); errado II dizer que *não inclui* conferência do registro inicial com a documentação comprobatória (gab. A) (p. 86–87).
 > - **FGV · SEFAZ-MT 2023** → notas fiscais de serviços logísticos **provisionadas a maior** no razão: **tanto o teste principal (despesa) como o secundário (passivo) indicam superavaliação** (gab. E) (p. 81).
 > - **FGV · SEFAZ-MT 2023 (2ª)** → análise de contratos de empréstimos quanto a autenticidade, normalidade, legitimidade da aprovação e regularidade dos registros: procedimento mais adequado = **exame de documentos originais e da escrituração** (gab. B) (p. 78–79).
-> - **FGV · SEFAZ-ES 2021** → erro constatado na auditoria do passivo e efeito: **reconhecimento de empréstimo fictício / superavaliação das despesas financeiras** (não reconhecer passivo contingente não é erro — CPC 25) (gab. A) (p. 89–90).
+> - **FGV · SEFAZ-ES 2021** → erro constatado na auditoria do passivo e efeito: **reconhecimento de empréstimo fictício / superavaliação das despesas financeiras** (<mark style="background:rgba(255,0,0,0.25)">não reconhecer passivo contingente não é erro</mark> — CPC 25) (gab. A) (p. 89–90).
 > - **FGV · TCM-SP 2015** → aquisição de mercadorias a prazo em dez/2012 registrada só no pagamento em 2013: **teste principal para subavaliação de passivo (fornecedores) e teste secundário para subavaliação de ativo (mercadorias)** (gab. D) (p. 56–57).
 
 ### Que teste vai com qual conta
@@ -2317,7 +2317,7 @@ O PDF segue Crepaldi: cada conta recebe o teste cabível, e as do **Ativo** entr
 | Grupo | Conta | Teste | Como o PDF descreve |
 | --- | --- | --- | --- |
 | Ativo (super) | Caixa | contagem física | verifica a quantidade de numerário em caixa |
-| Ativo (super) | Bancos | conferência com os extratos | saldos dos extratos conferem com os do balanço |
+| Ativo (super) | Bancos | <mark style="background:rgba(255,0,0,0.25)">conferência com os extratos</mark> | saldos dos extratos conferem com os do balanço |
 | Ativo (super) | Clientes | liquidação subsequente e cut-off de vendas | verifica se houve quitação na data prevista e se as vendas foram contabilizadas pelo regime de competência (notas fiscais emitidas no mês contabilizadas no próprio mês) |
 | Ativo (super) | Aplicações financeiras | apropriação de rendimento pró-rata | rendimentos contabilizados no próprio mês |
 | Ativo (super) | Permanente | cálculo global | verificam-se os lançamentos de depreciação e correção monetária cabíveis a cada bem |

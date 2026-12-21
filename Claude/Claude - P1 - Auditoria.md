@@ -39,6 +39,39 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] — `MATERIAS/P1 - Auditoria.md:2405` · FGV 2023 RFB AFRFB Gerais Q58 (gab. C oficial)
 
+> [!question]- 21/12/2026 · P1 - Auditoria · Bancos: conferência com os extratos; cut-off é de Clientes (vendas) (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Pergunte o que a conta responde: Bancos → o saldo bate com o ==extrato==? Cut-off pergunta se a venda caiu no mês certo, e isso é de Clientes.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conta | Teste |
+> > | --- | --- |
+> > | Caixa | contagem física |
+> > | Bancos | conferência com extratos |
+> > | Clientes | liquidação subsequente e cut-off de vendas |
+> > | Aplicações | rendimento pró-rata |
+> > | Permanente | cálculo global (depreciação) |
+> > | Fornecedores | liquidação subsequente |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Que teste vai com qual conta]] — `MATERIAS/P1 - Auditoria.md:2320` · TEC, pp. 23 e 26–27 (Crepaldi)
+
+> [!question]- 21/12/2026 · P1 - Auditoria · empréstimo fictício gera juros inexistentes: despesa financeira superavaliada; passivo contingente não se reconhece (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Primeiro filtre a conta: só o empréstimo é do ==passivo==. Depois o efeito: dívida falsa gera juros falsos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Alternativa | Conta | Por que cai |
+> > | --- | --- | --- |
+> > | A | passivo contingente | não reconhecer é o certo (CPC 25) |
+> > | B | PECLD | ativo (redutora de clientes) |
+> > | C | estoque | ativo |
+> > | D | despesa antecipada | ativo |
+> > | E | empréstimo | passivo ✔ |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Testes de superavaliação e subavaliação]] — `MATERIAS/P1 - Auditoria.md:2310` · FGV 2021 SEFAZ-ES AFRE Q58 (gab. A oficial na prova; aqui reordenada para E)
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P1 - Auditoria · contrapartida de cada lançamento no caixa (análise enxuta do lote SM3 da /simulado)

@@ -105,3 +105,21 @@ O | (B) buscar evidências por meio de indagação escrita. |
 O | (D) examinar a documentação de suporte dos registros contábeis do período das demonstrações. |
 O | (E) fazer a conciliação bancária junto com o razão analítico do passivo. |
 I | Você marcou D; gabarito C. Causa: não sabia. Passivo fictício é dívida registrada que não existe (já paga com dinheiro não escriturado). Comparar o saldo de Fornecedores com as **duplicatas em aberto** mostra as já pagas que continuam no passivo. **(D)** é procedimento genérico: a documentação do que foi registrado não revela o pagamento omitido. Fonte: `MATERIAS/P1 - Auditoria.md:2405` · FGV 2023 RFB AFRFB Gerais Q58 (gab. C oficial). [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] |
+
+T | 21/12 16:22 · empréstimo fictício gera juros inexistentes: despesa financeira superavaliada; passivo contingente não se reconhece |
+MCQ | Assinale a opção que indica, respectivamente, um erro que a auditoria do passivo pode constatar e o efeito que esse erro pode gerar: |
+A | (E) reconhecimento de empréstimo fictício / superavaliação das despesas financeiras. |
+O | (A) não reconhecimento de passivo contingente / melhoria nos indicadores de liquidez. |
+O | (B) cálculo errado das perdas estimadas com crédito de liquidação duvidosa / melhor aparência da empresa junto aos credores. |
+O | (C) não contabilização da baixa do estoque / ausência de produtos para venda. |
+O | (D) reconhecimento de despesa antecipada por valor maior / subavaliação do caixa. |
+I | Você marcou A; gabarito E. Causa: não sabia. O empréstimo fictício está no passivo e gera juros que não existem: **despesa financeira superavaliada**. **(A)** não é erro: passivo contingente não se reconhece (CPC 25), só se divulga. (B), (C) e (D) tratam de contas do ativo. Fonte: `MATERIAS/P1 - Auditoria.md:2310` · FGV 2021 SEFAZ-ES AFRE Q58 (gab. A oficial na prova; aqui reordenada para E). [[P1 - Auditoria#Testes de superavaliação e subavaliação]] |
+
+T | 21/12 16:22 · Bancos: conferência com os extratos; cut-off é de Clientes (vendas) |
+MCQ | No teste de saldos de um balanço, é **correta** a associação entre conta e teste: |
+A | (B) Caixa: contagem física; Fornecedores: liquidação subsequente. |
+O | (A) Caixa: liquidação subsequente. |
+O | (C) Fornecedores: contagem física. |
+O | (D) Aplicações financeiras: cálculo global da depreciação. |
+O | (E) Bancos: cut-off de vendas. |
+I | Você marcou E; gabarito B. Causa: não sabia. No quadro de Crepaldi, **Caixa** vai com contagem física e **Fornecedores** com liquidação subsequente. **(E)** troca a conta: Bancos se testa com a **conferência com os extratos**; o *cut-off* de vendas é teste de **Clientes**. Fonte: `MATERIAS/P1 - Auditoria.md:2320` · TEC, pp. 23 e 26–27 (Crepaldi). [[P1 - Auditoria#Que teste vai com qual conta]] |

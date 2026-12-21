@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "intermediário"
 lote: "CD1"
-situacao: ainda errando
-volta_em: 2026-12-18
+situacao: acertou depois
+volta_em: 2026-12-23
 erros_heading: 4
 ---
 # a CSLL não é repartida com ninguém; vai à seguridade
