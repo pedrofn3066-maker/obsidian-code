@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P5"
 situacao: ainda errando
 volta_em: 2026-12-15
-erros_heading: 8
+erros_heading: 10
 ---
 # Entrega imediata dispensa termo de contrato qualquer que seja o valor; contrato verbal só vale em pronto pagamento até o teto
 

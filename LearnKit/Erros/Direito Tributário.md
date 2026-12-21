@@ -343,3 +343,55 @@ O | (C) 15 dias, contados da citação. |
 O | (D) 10 dias, contados do depósito. |
 O | (E) 15 dias, contados da intimação da penhora. |
 I | Você marcou B; gabarito A. Causa: não sabia. Na execução fiscal, os embargos só vêm depois de garantido o juízo. Por isso o prazo de 30 dias conta da garantia: do depósito, da juntada da fiança ou seguro, ou da intimação da penhora. A citação abre outro prazo, o de 5 dias para pagar ou garantir. Você acertou os 30 dias e trocou o marco. Fonte: MATERIAS/P2 - Direito Tributário.md:10032 e 9725 (LEF, Lei 6.830/1980, art. 16, III). [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]] |
+
+T | 21/12 · Partidos políticos e a EC 133/2024 |
+MCQ | No que se refere à imunidade dos partidos políticos e de suas fundações, assinale a afirmativa **correta**. |
+A | (C) A partir da Emenda Constitucional no 133/2024, os processos que discutem infrações tributárias, exceto as previdenciárias, devem ser extintos, independentemente da fase processual em que se encontrem. |
+O | (A) A imunidade dos partidos e de suas fundações estende-se a todas as sanções de natureza tributária. |
+O | (B) Os partidos políticos e suas fundações são imunes em relação a quaisquer tributos, por expressa determinação constitucional. |
+O | (D) Os partidos políticos, por serem entidades de direito público, não fazem jus a qualquer programa de recuperação fiscal. |
+O | (E) O benefício concedido pela imunidade dos partidos políticos não alcança os processos de prestação de contas eleitorais e anuais. |
+I | Você marcou E; gabarito C. A **EC 133/2024, art. 4º, § 1º**, estende a imunidade dos partidos a todas as sanções tributárias, exceto as previdenciárias, e manda extinguir os processos em qualquer fase. **(E)** contraria o texto: o § 1º diz expressamente que alcança os valores **inclusive** dos processos de prestação de contas eleitorais e anuais. **(A)** esquece a ressalva previdenciária. **(B)** a imunidade é só de **impostos**. **(D)** partido é pessoa jurídica de direito privado. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1112` · comentário do TEC (#3228223). [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] |
+
+T | 21/12 · Não afetação da receita de impostos |
+MCQ | Em regra geral, é vedada a vinculação de receita decorrente de impostos a órgão, fundo ou despesa, salvo no caso de repartição das receitas tributárias e nas hipóteses expressamente previstas pela Constituição. Acerca dessa matéria, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).
+( ) Não é permitida a vinculação da receita de impostos para as ações e serviços públicos de saúde ou para a manutenção e desenvolvimento de atividades de ensino.
+( ) O STF definiu ser inconstitucional a criação de fundos atípicos, pelos Estados, ainda que suas receitas não estejam vinculadas a programas governamentais específicos e detalhados.
+( ) É constitucional, segundo o STF, a vinculação de programas de incentivo à cultura a parte da receita de ICMS auferida pelos Estados. |
+A | (E) F – F – F. |
+O | (A) F – V – V. |
+O | (B) F – F – V. |
+O | (C) V – V – F. |
+O | (D) F – V – F. |
+I | Você marcou B; gabarito E. A vinculação de receita de impostos é vedada (**CF, art. 167, IV**), ressalvadas a repartição (arts. 158 e 159), saúde, ensino e administração tributária e as garantias de ARO. **1ª (F):** saúde e ensino são justamente exceções expressas. **2ª (F):** o STF julgou **constitucionais** os fundos atípicos do RJ (FEEF e FOT), porque não vinculam receita a programa específico (ADI 5.635, pelo comentário do TEC). **3ª (F):** a cultura **não** é exceção do art. 167, IV; vincular parte do ICMS a programa de cultura foi julgado inconstitucional (pelo comentário do TEC). Você marcou V na 3ª. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:386` · comentário do TEC (#2849047). [[P2 - Direito Tributário#Imposto, competências especiais e a não afetação]] |
+
+T | 21/12 · Imunidade recíproca: estatal concorrencial e taxa |
+MCQ | Instituição financeira pública que atua em regime de livre concorrência, estruturada como empresa pública federal, foi surpreendida com a cobrança feita diretamente a ela, por parte do Município Alfa, de IPTU e de taxa de coleta domiciliar de lixo sobre imóvel de propriedade da União arrendado por tal empresa pública e onde se encontra sua sede nacional. Acerca desse cenário, assinale a afirmativa correta. |
+A | (E) A taxa de coleta de lixo domiciliar poderia ser cobrada diretamente da União, proprietária do imóvel. |
+O | (A) O IPTU não poderia ser cobrado diretamente de tal empresa, em razão da imunidade tributária recíproca de que gozam as empresas públicas federais. |
+O | (B) O IPTU não poderia ser cobrado diretamente de tal empresa, uma vez que a União, proprietária do imóvel, é ente federado que goza de imunidade tributária. |
+O | (C) O IPTU poderia ser cobrado diretamente de tal empresa, desde que mediante previsão no contrato de arrendamento celebrado entre a União e a empresa pública federal. |
+O | (D) A taxa de coleta de lixo domiciliar não poderia ser cobrada diretamente de tal empresa, por ser a União, proprietária do imóvel, ente federado que goza de imunidade tributária. |
+I | Você marcou B; gabarito E. A imunidade recíproca não alcança taxas (**ADI 2.024; RE 364.202**): a União proprietária pode ser cobrada da taxa de lixo. **(B)** erra no IPTU: imóvel público cedido a quem explora atividade econômica **paga IPTU** (**Tema 437, RE 601.720**), e o banco público em livre concorrência não é imune. **(A)** e **(D)** estendem a imunidade a quem não tem ou a taxa. **(C)** a cobrança não depende do contrato. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1010` e `:1079` (sem comentário do TEC nesta questão). [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] |
+
+T | 21/12 · Instrumentos da capacidade contributiva |
+MCQ | Considerando o espaço de tributação em que exista a capacidade contributiva, a gradação dos tributos deverá obedecer aos seguintes critérios: |
+A | (A) Progressividade e Seletividade. |
+O | (B) Pessoalidade e Não Confisco. |
+O | (C) Isonomia e Proporcionalidade. |
+O | (D) Impessoalidade e Essencialidade. |
+O | (E) Necessidade e Igualdade. |
+I | Você marcou D; gabarito A. Os impostos serão graduados segundo a capacidade econômica do contribuinte, sempre que possível (**CF, art. 145, § 1º**). A gradação se faz pela **progressividade** (alíquota cresce com a base) e pela **seletividade** (alíquota varia com a essencialidade do bem). **(D)** junta "impessoalidade", que contraria o caráter pessoal pedido pelo § 1º, com "essencialidade", que é o critério da seletividade, não o nome do instrumento. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:917` · comentário do TEC (#2772272). [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
+
+T | 21/12 · Alcance da capacidade contributiva |
+MCQ | O princípio da capacidade contributiva, em sua plenitude, é um instrumento essencial à justiça tributária e exige que o legislador atue de forma moderada, com o objetivo de permitir ajustes na carga tributária. Com base nessa premissa, analise os itens a seguir.
+I. O princípio da capacidade contributiva pode servir de contraponto ao princípio da progressividade, ao permitir que a lei conceda benefícios em razão de situações individuais que merecem ser tratadas de maneira menos onerosa.
+II. Uma lei hipotética, que extinguisse todas as deduções do imposto sobre a renda das pessoas físicas seria considerada inconstitucional, por ofensa ao princípio da capacidade contributiva.
+III. Embora de aplicação mais fácil em relação aos impostos diretos, o Supremo Tribunal Federal tem reconhecido que o princípio da capacidade contributiva pode servir de parâmetro para os demais impostos.
+É correto o que se afirma em |
+A | (E) I, II e III. |
+O | (A) I, apenas. |
+O | (B) I e II, apenas. |
+O | (C) I e III, apenas. |
+O | (D) II e III, apenas. |
+I | Você marcou C; gabarito E. Os três itens estão certos. O ponto que você deixou de fora é o **II**: o IR é imposto **pessoal**, e o § 1º do art. 145 manda graduá-lo pela capacidade econômica; tirar **todas** as deduções ignoraria a situação pessoal (filhos, saúde, educação) e, para a banca, ofenderia a capacidade contributiva. **III** é o RE 562.045: todos os impostos estão sujeitos à capacidade contributiva, especialmente os diretos. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:918` · comentário do TEC (#2849034). [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |

@@ -8,6 +8,34 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/12
+
+> [!question]- 21/12/2026 · P1 - Direito Administrativo · entrega imediata e integral sem obrigação futura dispensa o termo de contrato, qualquer que seja o valor (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Pergunte primeiro: ==sobra obrigação futura?== Se não sobra e a entrega é imediata e integral, o valor não importa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Porta | Condição | Limite de valor |
+> > | --- | --- | --- |
+> > | I | dispensa em razão de valor | sim |
+> > | II | entrega imediata e integral, sem obrigação futura | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] — `MATERIAS/P1 - Direito Administrativo.md:7145` · Lei 14.133/2021, art. 95, I e II
+
+> [!question]- 21/12/2026 · P1 - Direito Administrativo · contrato verbal é nulo; a exceção tem limite próprio, menor que o da dispensa (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Dispensar **licitação** não é dispensar **papel**: o verbal tem um teto ==só dele==, bem menor.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Limite |
+> > | --- | --- |
+> > | contrato verbal (art. 95, § 2º) | R$ 10.000,00 no texto da lei; R$ 13.098,41 atualizado (Decreto 12.807/2025) |
+> > | dispensa por valor (art. 75, I e II) | limite próprio, maior |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] — `MATERIAS/P1 - Direito Administrativo.md:7270` · Lei 14.133/2021, art. 95, § 2º
+
 ### 17/12
 
 > [!question]- 17/12/2026 · P1 - Direito Administrativo · no ato vinculado, o juiz manda conceder (análise enxuta do lote R2 da /revisao)

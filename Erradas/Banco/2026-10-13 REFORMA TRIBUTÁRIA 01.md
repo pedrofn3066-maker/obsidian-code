@@ -20,7 +20,7 @@ nivel: ""
 lote: "K1"
 situacao: ainda errando
 volta_em: 2026-10-14
-erros_heading: 5
+erros_heading: 6
 ---
 # anuência estadual e municipal na certificação OEA da comercial exportadora (art. 82, § 2º)
 

@@ -20,7 +20,7 @@ tags:
 
 ### 21/12
 
-> [!calendar]- 📅 21/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 21/12/2026 (2 dúvidas · clique para expandir)
 > > [!question]- 21/12 09:19 · Comércio Internacional · Treino de Protocolo de Olivos pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — acesso direto ao TPR só por acordo expresso; ex aequo et bono sem recurso
 > > Brasil e Paraguai estão numa controvérsia sobre a aplicação de uma Decisão do CMC, e as negociações diretas não deram resultado. Com base no Protocolo de Olivos, **é correto afirmar** que:
 > >
@@ -50,6 +50,34 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]
 > > > **Fonte:** `MATERIAS/P2 - Comércio Internacional.md:1080` e `:1081` · PDF (Comércio Internacional, p. 80–81)
+>
+> > [!question]- 21/12 18:15 · Comércio Internacional · Treino de dumping: conceito pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — dumping não é proibido em si; só é condenável com dano e nexo causal
+> > Sobre o dumping, segundo o Decreto 8.058/2013, é **correto** afirmar que:
+> >
+> > (A) é a venda abaixo do custo de produção, praticada pelo governo exportador.
+> > (B) basta o dumping para aplicar o direito antidumping, sem prova de dano.
+> > (C) <mark style="background:#affad1">é introduzir um produto no mercado brasileiro, inclusive sob drawback, a preço de exportação inferior ao valor normal.</mark>
+> > (D) exige prova da intenção do exportador de dominar o mercado.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">é proibido em si, como prática desleal, independentemente dos efeitos.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Dumping é exportar a ==preço inferior ao valor normal==, inclusive sob drawback (Decreto 8.058/2013, art. 7º). **(E)** erra porque ele não é proibido em si: só é condenável com ==dano e nexo causal==.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Requisito do direito antidumping | O que é |
+> > > | --- | --- |
+> > > | dumping | preço de exportação < valor normal |
+> > > | dano | à indústria doméstica |
+> > > | nexo causal | entre o dumping e o dano |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Prática desleal" lida como "proibida em si".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]]
+> > > **Fonte:** `MATERIAS/P2 - Comércio Internacional.md:1241` e `:1245` · Decreto 8.058/2013, art. 7º
 
 ### 20/12
 

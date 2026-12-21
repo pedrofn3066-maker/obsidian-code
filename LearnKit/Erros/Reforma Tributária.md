@@ -110,3 +110,12 @@ O | (B) pode fazê-lo apenas em relação à CBS. |
 O | (C) pode fazê-lo, desde que haja autorização prévia do Comitê Gestor do IBS. |
 O | (E) já está sujeita ao regime regular, independentemente de opção. |
 I | Você marcou C; gabarito D. Causa: chute. O optante pelo Simples pode escolher apurar IBS e CBS pelo regime regular, e a opção é exercida nos termos da LC 123/2006 (LC 214/2025, art. 41, §§ 3º e 4º). **(C)** inventou uma autorização prévia que a lei não exige. Fonte: `MATERIAS/P2 - Reforma Tributária.md:2600`. [[P2 - Reforma Tributária#Regimes de apuração: opção pelo regime regular (art. 41, §§ 3º a 6º)]] |
+
+T | 21/12 18:15 · sem comprovação em 180 dias, a operação vira onerosa e o tributo é exigido com acréscimos |
+MCQ | Uma empresa emitiu o DF-e de uma exportação, mas, passados 180 dias, não comprovou a saída. Segundo a LC 214/2025, art. 81-A, é **correto** afirmar que: |
+A | (B) considera-se ocorrida operação onerosa, e exigem-se do exportador o tributo e os acréscimos. |
+O | (A) a imunidade se mantém, porque o documento fiscal indica exportação. |
+O | (C) o prazo é de 90 dias e não pode ser ampliado. |
+O | (D) só o adquirente estrangeiro responde. |
+O | (E) aplica-se só multa, sem cobrança do tributo. |
+I | Você marcou E; gabarito B. Causa: não sabia. Sem comprovação em 180 dias da emissão do DF-e, considera-se ocorrida operação onerosa e exigem-se **o tributo e os acréscimos** do exportador (art. 81-A, § 1º). **(E)** deixa de fora o principal, que é o próprio tributo. Fonte: `MATERIAS/P2 - Reforma Tributária.md:3335` · LC 214/2025, art. 81-A, § 1º. [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] |

@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P4"
 situacao: ainda errando
 volta_em: 2026-12-15
-erros_heading: 8
+erros_heading: 11
 ---
 # Governador é legitimado (especial) para ADC; ADC só de lei federal e exige controvérsia judicial relevante
 

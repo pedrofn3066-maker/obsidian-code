@@ -241,3 +241,12 @@ O | (C) antes do Tribunal Arbitral Ad Hoc, é obrigatório submeter a controvér
 O | (D) o recurso de revisão ao TPR permite reexaminar os fatos e as provas apreciados pelo Tribunal Ad Hoc. |
 O | (E) no acesso direto ao TPR, o Tribunal fica limitado às questões de direito, como no recurso de revisão. |
 I | Você marcou B; gabarito A. Causa: não sabia. No Protocolo de Olivos, o que um Estado faz **sozinho** é acionar o TAH e recorrer ao TPR; o **atalho direto ao TPR** em instância única pede acordo expresso das partes. **(B)** troca acordo por pedido unilateral. Se o TAH julgou ex aequo et bono (por acordo), não há questão de direito a revisar, logo não cabe recurso ao TPR. Fonte: `MATERIAS/P2 - Comércio Internacional.md:1080` e `:1081` · PDF (Comércio Internacional, p. 80–81). [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |
+
+T | 21/12 18:15 · dumping não é proibido em si; só é condenável com dano e nexo causal |
+MCQ | Sobre o dumping, segundo o Decreto 8.058/2013, é **correto** afirmar que: |
+A | (C) é introduzir um produto no mercado brasileiro, inclusive sob drawback, a preço de exportação inferior ao valor normal. |
+O | (A) é a venda abaixo do custo de produção, praticada pelo governo exportador. |
+O | (B) basta o dumping para aplicar o direito antidumping, sem prova de dano. |
+O | (D) exige prova da intenção do exportador de dominar o mercado. |
+O | (E) é proibido em si, como prática desleal, independentemente dos efeitos. |
+I | Você marcou E; gabarito C. Causa: não sabia. Dumping é exportar a preço inferior ao valor normal, inclusive sob drawback (Decreto 8.058/2013, art. 7º). **(E)** erra porque ele não é proibido em si: só é condenável com dano e nexo causal. Fonte: `MATERIAS/P2 - Comércio Internacional.md:1241` e `:1245` · Decreto 8.058/2013, art. 7º. [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] |

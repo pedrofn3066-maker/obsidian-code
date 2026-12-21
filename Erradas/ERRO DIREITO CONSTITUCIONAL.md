@@ -29,6 +29,212 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/12
+
+> [!calendar]- 📅 21/12/2026 (7 dúvidas · clique para expandir)
+> > [!question]- 21/12 18:15 · Direito Constitucional · Treino de ADI: efeitos e quóruns pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — ex tunc é a regra e pede 6 votos; 2/3 só para modular
+> > O Partido Zeta ajuizou ADI contra a Lei nº X e perguntou quais seriam os efeitos de eventual decisão de procedência do STF. Essa decisão:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">produzirá efeitos ex tunc, se houver maioria de dois terços dos membros do STF nesse sentido.</mark>
+> > (B) em regra, produz efeitos ex nunc, ressalvada a modulação pela maioria absoluta.
+> > (C) não tem efeitos pré-estabelecidos, e o STF deve se pronunciar expressamente.
+> > (D) produzirá efeitos ex nunc se proferida pela totalidade dos presentes, não inferior a oito.
+> > (E) <mark style="background:#affad1">em regra, produz efeitos ex tunc, e a procedência deve contar com o voto de pelo menos seis Ministros.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O *ex tunc* é a ==regra== e não depende de quórum especial: basta a maioria absoluta, ==6 Ministros== (Lei 9.868/1999, art. 23). **(A)** usa os 2/3, que são o quórum para **modular**, ou seja, para sair do *ex tunc* (art. 27).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Etapa | Quórum |
+> > > | --- | --- |
+> > > | instalar a sessão | 8 Ministros (art. 22) |
+> > > | declarar a inconstitucionalidade (*ex tunc*) | 6 Ministros (art. 23) |
+> > > | modular os efeitos | 2/3 = 8 Ministros (art. 27) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o quórum da regra (6) pelo da modulação (2/3).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:6402` · Lei 9.868/1999, arts. 22, 23 e 27
+>
+> > [!question]- 21/12 18:15 · Direito Constitucional · Treino de ADI: imutabilidade da decisão pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — acórdão de ADI transitado em julgado é imutável; não cabe rescisória nem reclamação para rediscutir
+> > Depois do julgamento da ADI nº X e do fim do prazo para embargos de declaração, a Assembleia do Estado Alfa percebeu que o STF não considerou alterações feitas na Lei estadual Y. Nesse cenário:
+> >
+> > (A) pode ser ajuizada ação rescisória.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">cabe reclamação constitucional.</mark>
+> > (C) <mark style="background:#affad1">o acórdão tornou-se imutável, pelo trânsito em julgado.</mark>
+> > (D) podem ser opostos embargos de declaração com efeitos infringentes.
+> > (E) o Estado Alfa não pode editar outra lei de teor idêntico.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Passado o prazo dos embargos, o acórdão ==transita em julgado e fica imutável== (Lei 9.868/1999, art. 26). **(B)** a reclamação serve para fazer **cumprir** a decisão do STF, não para corrigi-la.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Alternativa | Por que cai |
+> > > | --- | --- |
+> > > | rescisória | vedada na ADI (art. 26) |
+> > > | reclamação | garante a autoridade da decisão, não a revê |
+> > > | embargos | o prazo já acabou |
+> > > | proibir nova lei | o Legislativo não é vinculado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Usar a reclamação como se fosse recurso.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:6360` · Lei 9.868/1999, art. 26
+>
+> > [!question]- 21/12 18:15 · Direito Constitucional · Treino de ADC: controvérsia judicial relevante pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — a ADC julga a lei em tese, mas só é admitida se já houver controvérsia judicial relevante
+> > O Governador do Estado Alfa quer ajuizar ADC para confirmar a constitucionalidade de lei federal cuja validade só foi discutida numa sentença isolada. É **correto** afirmar que a ADC:
+> >
+> > (A) é cabível, porque basta qualquer dúvida sobre a validade da lei.
+> > (B) <mark style="background:#affad1">não é cabível sem controvérsia judicial relevante sobre a validade da lei; uma sentença isolada não basta.</mark>
+> > (C) não é cabível, porque o Governador não tem legitimidade para a ADC.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">é cabível, porque a ADC serve para confirmar qualquer lei, em tese.</mark>
+> > (E) só é cabível depois de decisão do STJ sobre a lei.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A ADC pressupõe ==controvérsia judicial relevante== sobre a validade da lei federal; não cabe "no vácuo". **(D)** é verdade só pela metade: o julgamento é mesmo em tese, mas isso não dispensa o requisito de entrada.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | ADI | ADC |
+> > > | --- | --- | --- |
+> > > | julga a lei em tese? | sim | sim |
+> > > | exige controvérsia judicial prévia? | não | **sim** |
+> > > | objeto | lei federal ou estadual | só lei federal |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Usar "em tese" para sugerir que não há requisito nenhum.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:6301`
+>
+> > [!question]- 21/12 18:15 · Direito Constitucional · Treino de lei pré-constitucional: ADPF pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — lei de 1987 contrária à CF/88: ADPF, porque é caso de não recepção
+> > A Lei nº XX/1987, do Estado Beta, colide com a Constituição de 1988 e continua sendo aplicada. O Partido Alfa quer submetê-la ao controle concentrado no STF. Isso pode ser feito por meio:
+> >
+> > (A) <mark style="background:#affad1">da arguição de descumprimento de preceito fundamental.</mark>
+> > (B) da representação de inconstitucionalidade.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">da ação direta de inconstitucionalidade.</mark>
+> > (D) da reclamação constitucional.
+> > (E) do recurso extraordinário.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Lei anterior à CF/88 não é inconstitucional: ela é ==não recepcionada==. Por isso o instrumento é a **ADPF**, não a ADI. **(C)** serviria se a lei estadual fosse posterior a 05/10/1988.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Lei | Ação no STF |
+> > > | --- | --- |
+> > > | federal ou estadual, posterior à CF/88 | ADI |
+> > > | municipal | ADPF |
+> > > | anterior à CF/88, de qualquer ente | ADPF |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Esconder a pista no ano da lei (1987).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:6202` e `:6366` · Lei 9.882/1999, art. 1º, p. u., I
+>
+> > [!question]- 21/12 18:23 · Direito Constitucional · Treino de ADC: controvérsia judicial × doutrinária pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — controvérsia só entre juristas não abre a ADC; a ADI não depende de controvérsia
+> > Uma lei federal foi publicada há duas semanas. Tributaristas divergem em artigos sobre a sua validade, mas nenhum juiz ainda a examinou. O Presidente da República quer confirmá-la no STF por ADC. Diante desse cenário, assinale a afirmativa **correta**.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">A ADC é cabível, porque a divergência entre os juristas já demonstra a controvérsia relevante.</mark>
+> > (B) A ADC é cabível, porque o STF julga a lei em tese, sem depender de processos em curso.
+> > (C) Não cabe ADC nem ADI, porque as duas dependem de controvérsia judicial prévia.
+> > (D) A ADC não é cabível, porque o Presidente da República só tem legitimidade para a ADI.
+> > (E) <mark style="background:#affad1">A ADC ainda não é cabível, mas um legitimado que considere a lei inválida já poderia propor ADI.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A controvérsia que abre a ADC é a ==judicial==: juízes ou tribunais decidindo em sentidos opostos sobre a lei. **(A)** troca juiz por jurista: a divergência só doutrinária não basta. A ADI não tem esse requisito e pode ser proposta logo que a lei é publicada.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | ADC | ADI |
+> > > | --- | --- | --- |
+> > > | controvérsia entre juízes | exige | não exige |
+> > > | controvérsia só entre autores | não basta | indiferente |
+> > > | lei recém-publicada | em regra, cedo demais | já cabe |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Oferecer divergência de doutrina como se fosse controvérsia judicial.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:6301` · Passo Estratégico, PDF 27, p. 18 · Lei 9.868/1999, art. 14, III
+>
+> > [!question]- 21/12 18:27 · Direito Constitucional · Treino de ADI: votação da modulação pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — 7 votos não modulam: 2/3 dos membros são 8, contados sobre 11
+> > No julgamento de uma ADI, estavam presentes nove Ministros do STF. Seis votaram pela inconstitucionalidade da lei. Em seguida, sete Ministros votaram por limitar os efeitos da decisão ao período posterior ao trânsito em julgado. Diante desse cenário, a lei:
+> >
+> > (A) <mark style="background:#affad1">foi declarada inconstitucional, com efeitos ex tunc.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">foi declarada inconstitucional, com efeitos a partir do trânsito em julgado.</mark>
+> > (C) não foi declarada inconstitucional, porque seriam necessários oito votos nesse sentido.
+> > (D) não foi declarada inconstitucional, porque a sessão exigia a presença dos onze Ministros.
+> > (E) foi declarada inconstitucional, com efeitos só entre as partes do processo.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A modulação pede ==2/3 dos membros do STF==, ou seja, <span class="g-num">8 de 11</span>. Com 7 votos ela não passa, e fica a regra: *ex tunc*. **(B)** conta os 2/3 sobre os nove presentes (seriam 6), mas a lei fala em **membros**.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Etapa | Precisa | No caso | Resultado |
+> > > | --- | --- | --- | --- |
+> > > | instalar | 8 presentes | 9 | ok |
+> > > | declarar inconstitucional | 6 votos | 6 | ok |
+> > > | modular | 8 votos | 7 | não passa: *ex tunc* |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dar uma maioria folgada (7 votos), que serve para declarar, mas não para modular.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 9.868/1999, art. 27
+> > > Ao declarar a inconstitucionalidade de lei ou ato normativo, e tendo em vista razões de segurança jurídica ou de excepcional interesse social, poderá o Supremo Tribunal Federal, por maioria de dois terços de seus membros, restringir os efeitos daquela declaração ou decidir que ela só tenha eficácia a partir de seu trânsito em julgado ou de outro momento que venha a ser fixado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:6402` e `:6415` · Lei 9.868/1999, arts. 22, 23 e 27
+>
+> > [!question]- 21/12 18:33 · Direito Constitucional · Treino de ADI: sem maioria absoluta pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — 5 a 4 não decide: faltam 6 votos num dos sentidos, e o julgamento é suspenso
+> > No julgamento de uma ADI, dois Ministros estão ausentes. Dos nove presentes, cinco votam pela inconstitucionalidade da lei e quatro pela constitucionalidade. Diante desse resultado, o STF deve:
+> >
+> > (A) <mark style="background:#affad1">suspender o julgamento e aguardar os Ministros ausentes, até que se atinja o número necessário.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">declarar a lei inconstitucional, pela maioria dos presentes.</mark>
+> > (C) declarar a lei constitucional, por falta de votos para derrubá-la.
+> > (D) declarar a lei inconstitucional, com efeitos ex nunc.
+> > (E) extinguir a ação sem julgar o mérito.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > São precisos <span class="g-num">6 votos</span> ==num ou noutro sentido==, e nenhum lado chegou lá. Como os dois ausentes podem mudar o resultado, o julgamento ==é suspenso==. **(B)** usa a maioria dos **presentes** (5 de 9); a lei exige pelo menos seis Ministros.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Votos (9 presentes) | Resultado |
+> > > | --- | --- |
+> > > | 6 a 3 pela inconstitucionalidade | declara inconstitucional |
+> > > | 3 a 6 | declara constitucional |
+> > > | 5 a 4, com 2 ausentes | suspende e aguarda |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Fazer o 5 a 4 parecer vitória.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 9.868/1999, art. 23, parágrafo único
+> > > Se não for alcançada a maioria necessária à declaração de constitucionalidade ou de inconstitucionalidade, estando ausentes Ministros em número que possa influir no julgamento, este será suspenso a fim de aguardar-se o comparecimento dos Ministros ausentes, até que se atinja o número necessário para prolação da decisão num ou noutro sentido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Constitucional.md:6402` e `:6407` · Lei 9.868/1999, art. 23 e parágrafo único
+
 ### 15/12
 
 > [!calendar]- 📅 15/12/2026 (1 dúvida · clique para expandir)

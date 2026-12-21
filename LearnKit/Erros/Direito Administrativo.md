@@ -311,3 +311,21 @@ O | (C) só (ii) é válida, porque o contrato verbal é sempre nulo. |
 O | (D) nenhuma é válida, porque os contratos administrativos têm forma escrita obrigatória. |
 O | (E) (ii) só é válida se houver assistência técnica futura prevista na nota de empenho. |
 I | Você marcou B; gabarito A. Causa: chute. O art. 95 tem **duas** portas para dispensar o termo de contrato: a dispensa por valor **e** a compra com entrega imediata e integral sem obrigações futuras, independentemente do valor. **(B)** fecha a segunda porta. O verbal de R$ 8 mil em adiantamento está abaixo do teto (R$ 13.098,41), então (i) também vale. Fonte: `MATERIAS/P1 - Direito Administrativo.md:6798-6799` · Lei 14.133/2021, art. 95, I e II e § 2º. [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
+
+T | 21/12 18:15 · contrato verbal é nulo; a exceção tem limite próprio, menor que o da dispensa |
+MCQ | Pela Lei 14.133/2021, art. 95, § 2º, o contrato verbal com a Administração: |
+A | (C) é nulo, salvo nas pequenas compras ou serviços de pronto pagamento, até o valor fixado na lei. |
+O | (A) é válido até o limite da dispensa por valor. |
+O | (B) é válido em qualquer compra com entrega imediata. |
+O | (D) é admitido sempre que houver nota de empenho. |
+O | (E) é admitido em qualquer valor nas compras de pronto pagamento. |
+I | Você marcou A; gabarito C. Causa: não sabia. O contrato verbal é nulo e de nenhum efeito, salvo pequenas compras ou serviços de pronto pagamento de valor não superior a R$ 10.000,00 no texto da lei, atualizado por decreto. **(A)** usa o limite da dispensa por valor, que é outro e bem maior. Fonte: `MATERIAS/P1 - Direito Administrativo.md:7270` · Lei 14.133/2021, art. 95, § 2º. [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |
+
+T | 21/12 18:15 · entrega imediata e integral sem obrigação futura dispensa o termo de contrato, qualquer que seja o valor |
+MCQ | Um órgão compra 200 notebooks por R$ 900 mil, com entrega imediata e integral e sem obrigação futura, nem de assistência técnica. Pela Lei 14.133/2021, art. 95, é **correto** afirmar que: |
+A | (A) o instrumento de contrato pode ser substituído por nota de empenho, carta-contrato ou ordem de serviço, qualquer que seja o valor. |
+O | (B) o instrumento de contrato é obrigatório, porque o valor passa do limite da dispensa. |
+O | (C) só se substitui o instrumento de contrato em dispensa por valor. |
+O | (D) a compra pode ser feita por contrato verbal. |
+O | (E) a substituição afasta as cláusulas do art. 92. |
+I | Você marcou B; gabarito A. Causa: não sabia. O art. 95 tem **duas portas** para substituir o termo de contrato: (I) dispensa em razão de valor; (II) compra com entrega imediata e integral, sem obrigações futuras, independentemente do valor. **(B)** aplica o limite de valor, que é da porta I, à porta II. Fonte: `MATERIAS/P1 - Direito Administrativo.md:7145` · Lei 14.133/2021, art. 95, I e II. [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]] |

@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 5
+erros_heading: 6
 ---
 # Exportação de serviços/bens imateriais: consumo no exterior exige adquirente E destinatário lá (art. 80, § 1º-A)
 

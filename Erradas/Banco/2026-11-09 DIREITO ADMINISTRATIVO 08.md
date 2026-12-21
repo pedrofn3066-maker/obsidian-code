@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P11"
 situacao: acertou depois
 volta_em: 2026-11-14
-erros_heading: 8
+erros_heading: 10
 ---
 # vencedor não assina: facultado chamar remanescentes nas condições do vencedor
 

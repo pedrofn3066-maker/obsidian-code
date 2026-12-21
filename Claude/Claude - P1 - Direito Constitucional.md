@@ -8,6 +8,107 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/12
+
+> [!question]- 21/12/2026 · P1 - Direito Constitucional · ex tunc é a regra e pede 6 votos; 2/3 só para modular (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Os 2/3 servem para ==fugir da regra==. Ficar na regra (*ex tunc*) custa só 6 votos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Etapa | Quórum |
+> > | --- | --- |
+> > | instalar a sessão | 8 Ministros (art. 22) |
+> > | declarar a inconstitucionalidade (*ex tunc*) | 6 Ministros (art. 23) |
+> > | modular os efeitos | 2/3 = 8 Ministros (art. 27) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]] — `MATERIAS/P1 - Direito Constitucional.md:6402` · Lei 9.868/1999, arts. 22, 23 e 27
+
+> [!question]- 21/12/2026 · P1 - Direito Constitucional · acórdão de ADI transitado em julgado é imutável; não cabe rescisória nem reclamação para rediscutir (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Reclamação é ==a favor== da decisão do STF: usa quem quer que ela seja obedecida.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Alternativa | Por que cai |
+> > | --- | --- |
+> > | rescisória | vedada na ADI (art. 26) |
+> > | reclamação | garante a autoridade da decisão, não a revê |
+> > | embargos | o prazo já acabou |
+> > | proibir nova lei | o Legislativo não é vinculado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] — `MATERIAS/P1 - Direito Constitucional.md:6360` · Lei 9.868/1999, art. 26
+
+> [!question]- 21/12/2026 · P1 - Direito Constitucional · a ADC julga a lei em tese, mas só é admitida se já houver controvérsia judicial relevante (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Toda lei nasce presumida constitucional. Só faz sentido pedir ao STF que ==confirme== quando os juízes já estão divergindo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | ADI | ADC |
+> > | --- | --- | --- |
+> > | julga a lei em tese? | sim | sim |
+> > | exige controvérsia judicial prévia? | não | **sim** |
+> > | objeto | lei federal ou estadual | só lei federal |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] — `MATERIAS/P1 - Direito Constitucional.md:6301`
+
+> [!question]- 21/12/2026 · P1 - Direito Constitucional · lei de 1987 contrária à CF/88: ADPF, porque é caso de não recepção (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Antes de escolher a ação, olhe ==o ano e o ente== da lei. Ano anterior a 1988 ou lei municipal: ADPF.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Lei | Ação no STF |
+> > | --- | --- |
+> > | federal ou estadual, posterior à CF/88 | ADI |
+> > | municipal | ADPF |
+> > | anterior à CF/88, de qualquer ente | ADPF |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)]] — `MATERIAS/P1 - Direito Constitucional.md:6202` e `:6366` · Lei 9.882/1999, art. 1º, p. u., I
+
+> [!question]- 21/12/2026 · P1 - Direito Constitucional · controvérsia só entre juristas não abre a ADC; a ADI não depende de controvérsia (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> A palavra que decide é ==judicial==. Livro divergindo não é processo divergindo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | ADC | ADI |
+> > | --- | --- | --- |
+> > | controvérsia entre juízes | exige | não exige |
+> > | controvérsia só entre autores | não basta | indiferente |
+> > | lei recém-publicada | em regra, cedo demais | já cabe |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] — `MATERIAS/P1 - Direito Constitucional.md:6301` · Passo Estratégico, PDF 27, p. 18 · Lei 9.868/1999, art. 14, III
+
+> [!question]- 21/12/2026 · P1 - Direito Constitucional · 7 votos não modulam: 2/3 dos membros são 8, contados sobre 11 (análise enxuta do lote 2 da /aula)
+> **Explicação do Tutor:**
+> São ==duas votações==, cada uma com seu número. A modulação que não alcança 8 cai, e a regra volta sozinha.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Etapa | Precisa | No caso | Resultado |
+> > | --- | --- | --- | --- |
+> > | instalar | 8 presentes | 9 | ok |
+> > | declarar inconstitucional | 6 votos | 6 | ok |
+> > | modular | 8 votos | 7 | não passa: *ex tunc* |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]] — `MATERIAS/P1 - Direito Constitucional.md:6402` e `:6415` · Lei 9.868/1999, arts. 22, 23 e 27
+
+> [!question]- 21/12/2026 · P1 - Direito Constitucional · 5 a 4 não decide: faltam 6 votos num dos sentidos, e o julgamento é suspenso (análise enxuta do lote 3 da /aula)
+> **Explicação do Tutor:**
+> No STF, a conta da ADI é sobre ==os 11 membros==, nunca sobre quem foi à sessão. Vale para o 6 e vale para o 8.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Votos (9 presentes) | Resultado |
+> > | --- | --- |
+> > | 6 a 3 pela inconstitucionalidade | declara inconstitucional |
+> > | 3 a 6 | declara constitucional |
+> > | 5 a 4, com 2 ausentes | suspende e aguarda |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]] — `MATERIAS/P1 - Direito Constitucional.md:6402` e `:6407` · Lei 9.868/1999, art. 23 e parágrafo único
+
 ### 15/12
 
 > [!question]- 15/12/2026 · P1 - Direito Constitucional · Mesa de Assembleia é legitimada especial (análise enxuta do lote R1 da /revisao S1)

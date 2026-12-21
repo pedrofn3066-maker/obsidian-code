@@ -1238,7 +1238,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 ### Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Conceito** (art. 7º): introduzir um produto no mercado brasileiro, <mark>inclusive sob drawback</mark>, a **preço de exportação inferior ao valor normal**. É **discriminação internacional de preços**, não venda abaixo do custo (p. 16–17).
+- **Conceito** (art. 7º): introduzir um produto no mercado brasileiro, <mark>inclusive sob drawback</mark>, a **preço de exportação inferior ao valor normal**. É **discriminação internacional de preços**, <mark style="background:rgba(255,0,0,0.25)">não venda abaixo do custo</mark> (p. 16–17).
 - **Valor normal** (art. 8º): preço do produto similar, <mark>em operações comerciais normais</mark>, destinado ao consumo no mercado interno do país exportador. Por isso "preço menor que o praticado no país exportador", sem a ressalva, foi dado como **errado** pelo CESPE (ANTT 2024).
 - **Produto similar** (art. 9º): o **idêntico**; na falta dele, outro com características **muito próximas**.
 - **Quem pratica:** a **empresa**, não o governo (p. 17). Por isso não se leva dumping à OMC contra empresa (p. 49).

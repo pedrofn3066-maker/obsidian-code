@@ -21,6 +21,8 @@ tags:
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
 >   * **Assunto:** acesso direto ao TPR só por acordo expresso; ex aequo et bono sem recurso (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** dumping não é proibido em si; só é condenável com dano e nexo causal (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
 >   * **Assunto:** limite da Limitada é só de importação; autarquia dispensada (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
@@ -58,6 +60,29 @@ tags:
 > * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
 >   * **Assunto:** CI que contrata segue CI e também é equiparado a empresa (lote R4 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Constitucional|P1 - Direito Constitucional]]
+>   * **Assunto:** ex tunc é a regra e pede 6 votos; 2/3 só para modular (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+>   * **Assunto:** acórdão de ADI transitado em julgado é imutável; não cabe rescisória nem reclamação para rediscutir (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+>   * **Assunto:** a ADC julga a lei em tese, mas só é admitida se já houver controvérsia judicial relevante (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+>   * **Assunto:** lei de 1987 contrária à CF/88: ADPF, porque é caso de não recepção (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+>   * **Assunto:** controvérsia só entre juristas não abre a ADC; a ADI não depende de controvérsia (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+>   * **Assunto:** 7 votos não modulam: 2/3 dos membros são 8, contados sobre 11 (lote 2 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+>   * **Assunto:** 5 a 4 não decide: faltam 6 votos num dos sentidos, e o julgamento é suspenso (lote 3 da /aula).
+>   * **Ação:** Salvo em Claude - P1 - Direito Constitucional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Direito Administrativo|P1 - Direito Administrativo]]
+>   * **Assunto:** entrega imediata e integral sem obrigação futura dispensa o termo de contrato, qualquer que seja o valor (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+>   * **Assunto:** contrato verbal é nulo; a exceção tem limite próprio, menor que o da dispensa (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Direito Administrativo (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** sem comprovação em 180 dias, a operação vira onerosa e o tributo é exigido com acréscimos (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta, com quadro).
 
 > [!calendar]- 📅 20/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]

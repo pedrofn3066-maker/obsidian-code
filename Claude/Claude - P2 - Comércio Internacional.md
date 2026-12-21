@@ -26,6 +26,20 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] — `MATERIAS/P2 - Comércio Internacional.md:1080` e `:1081` · PDF (Comércio Internacional, p. 80–81)
 
+> [!question]- 21/12/2026 · P2 - Comércio Internacional · dumping não é proibido em si; só é condenável com dano e nexo causal (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Ser prática desleal autoriza a reação, mas a reação só vem com os três: ==dumping, dano e nexo==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Requisito do direito antidumping | O que é |
+> > | --- | --- |
+> > | dumping | preço de exportação < valor normal |
+> > | dano | à indústria doméstica |
+> > | nexo causal | entre o dumping e o dano |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] — `MATERIAS/P2 - Comércio Internacional.md:1241` e `:1245` · Decreto 8.058/2013, art. 7º
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P2 - Comércio Internacional · objetivos do AFC (análise enxuta do lote SM2 da /simulado)

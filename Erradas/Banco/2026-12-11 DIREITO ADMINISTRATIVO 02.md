@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P1"
 situacao: acertou depois
 volta_em: 2026-12-16
-erros_heading: 8
+erros_heading: 10
 ---
 # entrega imediata sem obrigação futura dispensa o termo em qualquer valor
 

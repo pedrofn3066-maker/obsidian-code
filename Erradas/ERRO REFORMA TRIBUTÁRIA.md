@@ -46,6 +46,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/12
+
+> [!calendar]- 📅 21/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 21/12 18:15 · Reforma Tributária · Treino de exportação não comprovada pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — sem comprovação em 180 dias, a operação vira onerosa e o tributo é exigido com acréscimos
+> > Uma empresa emitiu o DF-e de uma exportação, mas, passados 180 dias, não comprovou a saída. Segundo a LC 214/2025, art. 81-A, é **correto** afirmar que:
+> >
+> > (A) a imunidade se mantém, porque o documento fiscal indica exportação.
+> > (B) <mark style="background:#affad1">considera-se ocorrida operação onerosa, e exigem-se do exportador o tributo e os acréscimos.</mark>
+> > (C) o prazo é de 90 dias e não pode ser ampliado.
+> > (D) só o adquirente estrangeiro responde.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">aplica-se só multa, sem cobrança do tributo.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Sem comprovação em <span class="g-prazo">180 dias</span> da emissão do DF-e, considera-se ocorrida ==operação onerosa== e exigem-se **o tributo e os acréscimos** do exportador (art. 81-A, § 1º). **(E)** deixa de fora o principal, que é o próprio tributo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Prazo | Quem responde |
+> > > | --- | --- | --- |
+> > > | exportação direta sem comprovação (art. 81-A) | 180 dias do DF-e | exportador |
+> > > | venda à comercial exportadora sem exportar (art. 82, § 5º) | 180 dias da nota do fornecedor | comercial exportadora |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reduzir a consequência a uma multa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:3335` · LC 214/2025, art. 81-A, § 1º
+
 ### 16/12
 
 > [!calendar]- 📅 16/12/2026 (2 dúvidas · clique para expandir)

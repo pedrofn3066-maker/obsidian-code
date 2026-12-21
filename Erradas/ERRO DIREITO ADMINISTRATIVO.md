@@ -37,6 +37,66 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/12
+
+> [!calendar]- 📅 21/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 21/12 18:15 · Direito Administrativo · Treino de art. 95: instrumento de contrato pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — entrega imediata e integral sem obrigação futura dispensa o termo de contrato, qualquer que seja o valor
+> > Um órgão compra 200 notebooks por R$ 900 mil, com entrega imediata e integral e sem obrigação futura, nem de assistência técnica. Pela Lei 14.133/2021, art. 95, é **correto** afirmar que:
+> >
+> > (A) <mark style="background:#affad1">o instrumento de contrato pode ser substituído por nota de empenho, carta-contrato ou ordem de serviço, qualquer que seja o valor.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o instrumento de contrato é obrigatório, porque o valor passa do limite da dispensa.</mark>
+> > (C) só se substitui o instrumento de contrato em dispensa por valor.
+> > (D) a compra pode ser feita por contrato verbal.
+> > (E) a substituição afasta as cláusulas do art. 92.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O art. 95 tem **duas portas** para substituir o termo de contrato: (I) dispensa em razão de valor; (II) compra com ==entrega imediata e integral, sem obrigações futuras==, <span class="g-cond">independentemente do valor</span>. **(B)** aplica o limite de valor, que é da porta I, à porta II.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Porta | Condição | Limite de valor |
+> > > | --- | --- | --- |
+> > > | I | dispensa em razão de valor | sim |
+> > > | II | entrega imediata e integral, sem obrigação futura | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pôr um valor alto na compra de entrega imediata para sugerir contrato obrigatório.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:7145` · Lei 14.133/2021, art. 95, I e II
+>
+> > [!question]- 21/12 18:15 · Direito Administrativo · Treino de art. 95, § 2º: contrato verbal pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — contrato verbal é nulo; a exceção tem limite próprio, menor que o da dispensa
+> > Pela Lei 14.133/2021, art. 95, § 2º, o contrato verbal com a Administração:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">é válido até o limite da dispensa por valor.</mark>
+> > (B) é válido em qualquer compra com entrega imediata.
+> > (C) <mark style="background:#affad1">é nulo, salvo nas pequenas compras ou serviços de pronto pagamento, até o valor fixado na lei.</mark>
+> > (D) é admitido sempre que houver nota de empenho.
+> > (E) é admitido em qualquer valor nas compras de pronto pagamento.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O contrato verbal é ==nulo e de nenhum efeito==, salvo pequenas compras ou serviços de pronto pagamento de valor não superior a <span class="g-num">R$ 10.000,00</span> no texto da lei, atualizado por decreto. **(A)** usa o limite da dispensa por valor, que é outro e bem maior.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Limite |
+> > > | --- | --- |
+> > > | contrato verbal (art. 95, § 2º) | R$ 10.000,00 no texto da lei; R$ 13.098,41 atualizado (Decreto 12.807/2025) |
+> > > | dispensa por valor (art. 75, I e II) | limite próprio, maior |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o limite do contrato verbal pelo da dispensa.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 14.133/2021, art. 95, § 2º
+> > > É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras ou o de prestação de serviços de pronto pagamento, assim entendidos aqueles de valor não superior a R$ 10.000,00 (dez mil reais).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]
+> > > **Fonte:** `MATERIAS/P1 - Direito Administrativo.md:7270` · Lei 14.133/2021, art. 95, § 2º
+
 ### 17/12
 
 > [!calendar]- 📅 17/12/2026 (1 dúvida · clique para expandir)

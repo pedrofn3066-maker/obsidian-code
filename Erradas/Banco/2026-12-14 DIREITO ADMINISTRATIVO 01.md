@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P4"
 situacao: ainda errando
 volta_em: 2026-12-15
-erros_heading: 8
+erros_heading: 10
 ---
 # instrumento de contrato substituível na entrega imediata sem obrigações futuras, independentemente do valor; verbal só no pronto pagamento até o teto
 

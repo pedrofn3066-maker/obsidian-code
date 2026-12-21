@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "R1"
-situacao: acertou depois
-volta_em: 2026-12-18
-erros_heading: 8
+situacao: dominado
+volta_em: 2026-12-28
+erros_heading: 11
 ---
 # Mesa de Assembleia é legitimada especial
 

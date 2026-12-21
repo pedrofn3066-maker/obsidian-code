@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-12-19
+atualizado: 2026-12-21
 cssclasses:
   - agenda
 ---
@@ -256,18 +256,15 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 ## Direito Constitucional (Bloco D: Controle de Constitucionalidade)
 
 > [!note]- O que já treinei
-> [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] (14/12, /slot S4 P4, 4 de 5) · [[P1 - Direito Constitucional#Classificações Gerais (momento, órgão, via e sistema)]], [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]], [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]], [[P1 - Direito Constitucional#ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)]], [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]], [[P1 - Direito Constitucional#Controle de Constitucionalidade Estadual (art. 125, § 2º, da CF/1988)]], [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]], [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]] · **Caderno:** [[ERRO DIREITO CONSTITUCIONAL]] (blocos `08/11` e `07/12`)
+> 21/12 (/aula, 6 de 9): [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]], [[P1 - Direito Constitucional#ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)]] e [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]] · [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] (14/12, /slot S4 P4, 4 de 5) · [[P1 - Direito Constitucional#Classificações Gerais (momento, órgão, via e sistema)]], [[P1 - Direito Constitucional#Controle Difuso e a Reserva de Plenário (art. 97 da CF/1988)]], [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]], [[P1 - Direito Constitucional#ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)]], [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]], [[P1 - Direito Constitucional#Controle de Constitucionalidade Estadual (art. 125, § 2º, da CF/1988)]], [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]], [[P1 - Direito Constitucional#Jurisprudência: remédios constitucionais]] · **Caderno:** [[ERRO DIREITO CONSTITUCIONAL]] (blocos `08/11`, `07/12` e `21/12`)
 
 > [!todo] Próxima sessão
-> **14/12 (/slot S4 P4):** objeto da ADC recuperado (2 certas, inclusive SEFAZ-ES 2021). Erros novos: o **requisito da controvérsia judicial relevante** (uma sentença isolada não basta; TJ-AL 2017, `987344523:Q29`) e a **pertinência temática** do legitimado especial (Mesa de Assembleia pode atacar lei federal; o filtro é a pertinência, não a esfera da lei). `/aula` curta: legitimados universais × especiais e os dois filtros próprios da ADC.
+> Abrir pela `/revisao` dos quóruns da ADI em [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]], sempre contados sobre os **11 membros**: 8 instalam, 6 decidem num ou noutro sentido (5 a 4 com ausentes suspende) e 8 modulam (7 não bastam). Depois, a **controvérsia judicial relevante** da ADC (errou em 14/12 e duas vezes em 21/12; acertou no fim da aula): tem de ser entre juízes, não entre autores nem numa sentença isolada. Confirmar os acertos do dia: lei pré-CF por ADPF, pertinência temática, decisão da ADI sem rescisória e cautelar *ex nunc* (acerto com `?`).
 >
-> 07/12 (/slot S4, P1 e P2): /aula curta em [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]], separando as ações pelo objeto e pelo legitimado: a ADC só alcança lei federal (errada 2x na P1, recuperada na P2); o Procurador-Geral de Justiça não está no art. 103 (errado na P2); lei municipal vai por ADPF ou por representação no TJ. Depois, o sequestro de precatório (Presidente do Tribunal, a requerimento do credor, só por preterição ou falta de verba). Acertos frágeis com `?` para confirmar: Súm. 430 (reincidente), reserva de plenário dispensada, súmula vinculante 2/3, pertinência temática. Sem questão ainda: regime especial do ADCT (arts. 101 a 105).
+> Ainda sem item: [[P1 - Direito Constitucional#Parâmetro, espécies de inconstitucionalidade e recepção]] e [[P1 - Direito Constitucional#Súmula vinculante e reclamação (art. 103-A)]]. Pendentes de 07/12: sequestro de precatório, Súm. 430 (reincidente), reserva de plenário dispensada e regime especial do ADCT (arts. 101 a 105).
 
-> [!info]- Desempenho (14/12, /slot S4 P4)
-> **4 de 5**: ADI × ADC, objeto estadual da ADC e ADO certos (2 com `!`); errou a controvérsia judicial relevante e a pertinência temática (`B?`).
-
-> [!info]- Desempenho (07/12, /slot S4)
-> **24 de 30** (P1 11/15, P2 13/15), com 10 questões reais (FGV SEFAZ-AM, FCC e IBAM). Erros: objeto da ADC (2), Súm. 430 (4º erro, agora "suspende"), Súm. 266 com a 629 por trás, sequestro de precatório e legitimidade do PGJ. Os três erros da P1 voltaram em outro ângulo na P2 e saíram certos. Nenhuma ilusão de saber; 22 dos 30 itens ficaram sem marca de confiança.
+> [!info]- Desempenho (21/12, /aula; antes, /slot S4 P5)
+> **6 de 9** em 3 lotes (2 de 3 em cada). Erros, todos por desconhecimento: controvérsia só doutrinária na ADC, modulação com 7 votos e o 5 a 4 com dois ausentes. Padrão dos dois últimos: contar sobre os presentes, e não sobre os 11 membros. Na bateria P5, antes da aula, Constitucional fez **3 de 7**. Nenhuma ilusão de saber; 7 dos 9 itens sem marca de confiança.
 
 ## Direito Tributário (Jurisprudência: multa isolada e Súmulas 436 e 653)
 

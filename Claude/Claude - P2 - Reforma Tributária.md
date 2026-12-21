@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/12
+
+> [!question]- 21/12/2026 · P2 - Reforma Tributária · sem comprovação em 180 dias, a operação vira onerosa e o tributo é exigido com acréscimos (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Sem prova de exportação não há imunidade. Sem imunidade, volta ==o tributo inteiro==, com acréscimos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Prazo | Quem responde |
+> > | --- | --- | --- |
+> > | exportação direta sem comprovação (art. 81-A) | 180 dias do DF-e | exportador |
+> > | venda à comercial exportadora sem exportar (art. 82, § 5º) | 180 dias da nota do fornecedor | comercial exportadora |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] — `MATERIAS/P2 - Reforma Tributária.md:3335` · LC 214/2025, art. 81-A, § 1º
+
 ### 16/12
 
 > [!question]- 16/12/2026 · P2 - Reforma Tributária · em 2027 e 2028 a CBS cai 0,1 ponto percentual (análise enxuta do lote R1 da /revisao S1)
