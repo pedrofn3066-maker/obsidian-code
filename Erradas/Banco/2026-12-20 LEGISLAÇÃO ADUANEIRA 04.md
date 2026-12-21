@@ -18,8 +18,8 @@ conf: "?"
 causa: "desatenção"
 nivel: "intermediário"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-21
+situacao: acertou depois
+volta_em: 2026-12-25
 erros_heading: 6
 ---
 # IPI só sobre o excesso de 1%; II sobre tudo

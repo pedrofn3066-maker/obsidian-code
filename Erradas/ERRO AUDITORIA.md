@@ -30,6 +30,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/12
+
+> [!calendar]- 📅 21/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 21/12 09:36 · Auditoria · Treino de métodos de seleção da amostra (NBC TA 530) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — seleção ao acaso não serve à amostragem estatística; bloco em geral inadequado
+> > A equipe de auditoria discute os métodos de seleção de amostra da NBC TA 530. **É correto afirmar** que:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a seleção ao acaso é apropriada à amostragem estatística, porque evita viés.</mark>
+> > (B) na seleção sistemática, o intervalo de amostragem muda a cada item, sorteado de novo.
+> > (C) <mark style="background:#affad1">a seleção de bloco em geral não pode ser usada, porque itens contíguos tendem a ter características semelhantes.</mark>
+> > (D) a amostragem de unidade monetária pondera a seleção pela quantidade de documentos, não pelo valor.
+> > (E) "seleção por intervalo" é método próprio da norma, distinto da seleção sistemática.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Na ==seleção ao acaso== o auditor escolhe sem técnica estruturada; ele tenta evitar viés, mas sem probabilidade controlada o método <span class="g-cond">não é apropriado na amostragem estatística</span>. **(A)** pega o "evitar viés" e conclui o contrário. A certa é a do ==bloco==: itens contíguos costumam ser parecidos, por isso em geral não serve.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Método | Ponto que a banca troca |
+> > > | --- | --- |
+> > > | aleatória | números aleatórios |
+> > > | sistemática | intervalo fixo, partida aleatória |
+> > > | unidade monetária | ponderada pelo valor |
+> > > | ao acaso | sem técnica; não serve à estatística |
+> > > | bloco | itens contíguos; em geral inadequada |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (2º dia seguido no heading): "evita viés" não torna o ao acaso estatístico.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:1766` e `:1767` · NBC TA 530, Apêndice 4
+
 ### 20/12
 
 > [!calendar]- 📅 20/12/2026 (3 dúvidas · clique para expandir)

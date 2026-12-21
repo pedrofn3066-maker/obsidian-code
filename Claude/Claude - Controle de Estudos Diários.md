@@ -17,6 +17,26 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 21/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
+>   * **Assunto:** acesso direto ao TPR só por acordo expresso; ex aequo et bono sem recurso (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
+>   * **Assunto:** limite da Limitada é só de importação; autarquia dispensada (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
+>   * **Assunto:** vendas canceladas saem da base; devolução no não cumulativo gera crédito (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** seleção ao acaso não serve à amostragem estatística; bloco em geral inadequado (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Administração Geral|P1 - Administração Geral]]
+>   * **Assunto:** TAP na iniciação autoriza o projeto; EAP é do planejamento (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Administração Geral (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
+>   * **Assunto:** CI que contrata segue CI e também é equiparado a empresa (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+
 > [!calendar]- 📅 20/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
 >   * **Assunto:** limite de 4 módulos só na agropecuária; seringueiro sem limite (lote R1 da /revisao S1).

@@ -19,8 +19,8 @@ causa: "desatenção"
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-21
-erros_heading: 5
+volta_em: 2026-12-22
+erros_heading: 6
 ---
 # ex aequo et bono não sobe ao TPR
 

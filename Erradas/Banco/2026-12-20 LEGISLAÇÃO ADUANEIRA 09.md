@@ -19,8 +19,8 @@ causa: "desatenção"
 nivel: "intermediário"
 lote: "P3"
 situacao: ainda errando
-volta_em: 2026-12-21
-erros_heading: 3
+volta_em: 2026-12-22
+erros_heading: 4
 ---
 # exportação fora do limite da Limitada
 

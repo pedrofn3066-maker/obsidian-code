@@ -20,6 +20,40 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/12
+
+> [!calendar]- 📅 21/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 21/12 11:21 · Administração Geral · Treino de grupos de processos (PMBOK) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — TAP na iniciação autoriza o projeto; EAP é do planejamento
+> > Sobre os documentos dos grupos de processos de gerenciamento de projetos (PMBOK 4ª ed., MGP-SISP), **é correto afirmar** que:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">o Termo de Abertura é elaborado no grupo de planejamento, depois da EAP.</mark>
+> > (B) a EAP é o documento que autoriza formalmente a existência do projeto.
+> > (C) o plano de gerenciamento do projeto nomeia o gerente e autoriza o início do projeto.
+> > (D) <mark style="background:#affad1">o Termo de Abertura, na iniciação, autoriza o projeto; a EAP e o plano são do planejamento.</mark>
+> > (E) o comitê de mudanças emite o Termo de Abertura, depois de avaliar as mudanças pedidas.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O ==Termo de Abertura== responde se o projeto existe: autoriza, nomeia o gerente e resume a necessidade e o produto, por isso vem <span class="g-cond">antes de tudo, na iniciação</span>. A ==EAP== responde como o trabalho se decompõe em entregas: só existe depois que o projeto foi autorizado, no ==planejamento==. **(A)** inverte a ordem, pondo o TAP depois da EAP.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Documento | Pergunta que responde | Grupo |
+> > > | --- | --- | --- |
+> > > | Termo de Abertura | o projeto existe? quem gerencia? | iniciação |
+> > > | EAP | quais entregas, decompostas? | planejamento |
+> > > | Plano de gerenciamento | como será gerenciado? | planejamento |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (2º dia seguido): você mesmo apontou que mistura TAP e EAP, porque os dois "descrevem o projeto".
+> >
+> > > [!tip] 💡 Macete
+> > > TAP = certidão de nascimento do projeto; EAP = planta das entregas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Administração Geral#Partes interessadas, áreas de conhecimento e grupos de processos]]
+> > > **Fonte:** `MATERIAS/P1 - Administração Geral.md:4902` e `:4903` · FGV 2023 ATRFB (Gerais) Q46
+
 ### 20/12
 
 > [!calendar]- 📅 20/12/2026 (1 dúvida · clique para expandir)

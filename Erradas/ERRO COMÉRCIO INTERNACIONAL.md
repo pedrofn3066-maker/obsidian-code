@@ -18,6 +18,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/12
+
+> [!calendar]- 📅 21/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 21/12 09:19 · Comércio Internacional · Treino de Protocolo de Olivos pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — acesso direto ao TPR só por acordo expresso; ex aequo et bono sem recurso
+> > Brasil e Paraguai estão numa controvérsia sobre a aplicação de uma Decisão do CMC, e as negociações diretas não deram resultado. Com base no Protocolo de Olivos, **é correto afirmar** que:
+> >
+> > (A) <mark style="background:#affad1">se as partes acordarem que o Tribunal Arbitral Ad Hoc decida ex aequo et bono, o laudo não comportará recurso de revisão ao TPR.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">qualquer dos dois Estados pode, sozinho, levar a controvérsia diretamente ao TPR, em instância única.</mark>
+> > (C) antes do Tribunal Arbitral Ad Hoc, é obrigatório submeter a controvérsia ao Grupo Mercado Comum.
+> > (D) o recurso de revisão ao TPR permite reexaminar os fatos e as provas apreciados pelo Tribunal Ad Hoc.
+> > (E) no acesso direto ao TPR, o Tribunal fica limitado às questões de direito, como no recurso de revisão.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > No Protocolo de Olivos, o que um Estado faz **sozinho** é acionar o TAH e recorrer ao TPR; o **atalho direto ao TPR** em instância única pede ==acordo expresso== das partes. **(B)** troca acordo por pedido unilateral. Se o TAH julgou ==ex aequo et bono== (por acordo), não há questão de direito a revisar, logo <span class="g-cond">não cabe recurso ao TPR</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Etapa | Como se aciona |
+> > > | --- | --- |
+> > > | Negociações diretas (15 dias) | obrigatória |
+> > > | GMC | facultativo, por comum acordo |
+> > > | TAH | unilateral |
+> > > | Recurso ao TPR | unilateral, só direito |
+> > > | Acesso direto ao TPR | acordo expresso, fatos e direito |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (3ª vez no heading): unilateral × acordo no caminho até o TPR.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]
+> > > **Fonte:** `MATERIAS/P2 - Comércio Internacional.md:1080` e `:1081` · PDF (Comércio Internacional, p. 80–81)
+
 ### 20/12
 
 > [!calendar]- 📅 20/12/2026 (6 dúvidas · clique para expandir)

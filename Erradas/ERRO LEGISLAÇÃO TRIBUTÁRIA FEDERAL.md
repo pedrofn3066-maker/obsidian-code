@@ -18,6 +18,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/12
+
+> [!calendar]- 📅 21/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 21/12 09:36 · Legislação Tributária Federal · Treino de PIS/COFINS exclusões da base pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — vendas canceladas saem da base; devolução no não cumulativo gera crédito
+> > A Beta S.A., no regime não cumulativo do PIS e da COFINS, registrou no mês receita bruta de vendas, vendas canceladas, devoluções de vendas e descontos incondicionais concedidos. Sobre o tratamento desses valores, **é correto afirmar** que:
+> >
+> > (A) <mark style="background:#affad1">as vendas canceladas e os descontos incondicionais saem da base; as devoluções geram crédito, sem exclusão.</mark>
+> > (B) as vendas canceladas, as devoluções e os descontos incondicionais são todos excluídos da base, como no regime cumulativo.
+> > (C) as devoluções são excluídas da base e, além disso, geram crédito no mesmo período.
+> > (D) os descontos incondicionais não são excluídos, porque só os condicionais reduzem a base.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">as vendas canceladas não são excluídas, mas geram crédito, como as devoluções.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Venda cancelada é receita que deixou de existir: ==sai da base== nos dois regimes, junto com os ==descontos incondicionais==. Só a ==devolução de vendas== muda de tratamento no não cumulativo: lá ela <span class="g-cond">gera crédito</span> em vez de ser excluída. **(E)** estende à venda cancelada o tratamento que é só da devolução.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Valor | Cumulativo | Não cumulativo |
+> > > | --- | --- | --- |
+> > > | vendas canceladas | exclui | exclui |
+> > > | descontos incondicionais | exclui | exclui |
+> > > | devoluções de vendas | exclui | gera crédito |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (2º dia seguido): a exceção do não cumulativo é só a devolução.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:7833` e `:7851` · Lei 10.833/2003, art. 1º, § 3º, V, a · FGV 2023 ATRFB Q52
+
 ### 20/12
 
 > [!calendar]- 📅 20/12/2026 (7 dúvidas · clique para expandir)

@@ -20,6 +20,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/12
+
+> [!calendar]- 📅 21/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 21/12 11:21 · Direito Previdenciário · Treino de equiparados a empresa pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — CI que contrata segue CI e também é equiparado a empresa
+> > Marcos é advogado autônomo e contratou uma secretária. Lúcia, pessoa física, contratou um pedreiro para reformar a própria casa. Carla contratou uma empregada que trabalha três dias por semana em sua residência. Diante desse cenário, **é correto afirmar** que:
+> >
+> > (A) só pessoa jurídica pode ser empresa ou equiparada, por isso nenhum dos três se equipara.
+> > (B) <mark style="background:#affad1">Marcos e Lúcia equiparam-se a empresa; Carla é empregadora doméstica, e não equiparada.</mark>
+> > (C) os três equiparam-se a empresa, porque todos remuneram quem lhes presta serviço.
+> > (D) Carla equipara-se a empresa; Lúcia, não, porque a obra é na própria casa.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Marcos deixa de ser contribuinte individual quando passa a equiparar-se a empresa.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Equiparar-se a empresa ==soma== uma obrigação, não troca de categoria: o advogado autônomo que contrata ==segue contribuinte individual== pelo que ganha e passa a recolher ==como equiparado a empresa== pela secretária. **(E)** troca a soma por substituição. Lúcia (PF dona de obra) também se equipara; Carla, empregadora doméstica, não é empresa nem equiparada.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem | Situação previdenciária |
+> > > | --- | --- |
+> > > | CI que contrata | CI + equiparado a empresa |
+> > > | PF dona de obra de construção civil | equiparada a empresa |
+> > > | empregador doméstico | nem empresa nem equiparado |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (2º dia seguido no heading): equiparação soma, não substitui.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]]
+> > > **Fonte:** `MATERIAS/P2 - Direito Previdenciário.md:1727`, `:1728` e `:1733` · Lei 8.212/1991, art. 15, parágrafo único
+
 ### 20/12
 
 > [!calendar]- 📅 20/12/2026 (7 dúvidas · clique para expandir)

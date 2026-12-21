@@ -1,6 +1,6 @@
 # Erros · Comércio Internacional
 
-Gerado por `python3 PY/learnkit-erros.py` em 20/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 21/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-746524850
 T | 11/12 17:49 · diferenças + economias de escala |
@@ -132,26 +132,6 @@ O | (D) entrega em cada ponto de transbordo, cessando ali a sua responsabilidade
 O | (E) carga apenas até a entrega ao primeiro transportador escolhido pelo exportador. |
 I | Você marcou A; gabarito C. Causa: chute. O transporte multimodal compreende, além do transporte, a coleta, a unitização e desunitização e a consolidação e desconsolidação documental: os dois pares. A marcada tirou um deles, que é exatamente o distrator da AFRFB 2023 (Q44). Fonte: MATERIAS/P2 - Comércio Internacional.md:3481 (Lei 9.611/1998, art. 3º). [[P2 - Comércio Internacional#Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)]] |
 
-^learnkit-496300794
-T | 18/12 12:44 · art. XXIV só prevê ALC e UA |
-MCQ | Expressamente, o art. XXIV do GATT prevê como formas de integração |
-A | (A) só a área de livre comércio e a união aduaneira. |
-O | (B) a área de livre comércio, a união aduaneira e o mercado comum. |
-O | (C) só o mercado comum. |
-O | (D) todos os cinco estágios de Balassa. |
-O | (E) só a zona de preferências tarifárias. |
-I | Você marcou C; gabarito A. Causa: chute. O GATT trata de comércio de bens, por isso o art. XXIV só prevê o que mexe em tarifa: área de livre comércio (§ 8º, b) e união aduaneira (§ 8º, a). Mercado comum (fatores de produção) não está no artigo. Fonte: MATERIAS/P2 - Comércio Internacional.md:725. [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] |
-
-^learnkit-764585391
-T | 18/12 13:09 · mercado comum não está no art. XXIV (reincidente) |
-MCQ | Os países Alfa, Beta e Gama querem notificar à OMC um acordo que, além de zerar tarifas entre eles e adotar uma tarifa externa comum, libera a circulação de trabalhadores e de capitais. Sobre o enquadramento no art. XXIV do GATT, é correto afirmar que |
-A | (E) o art. XXIV prevê expressamente só a área de livre comércio e a união aduaneira; a circulação de fatores vai além do que ele regula. |
-O | (A) o art. XXIV prevê expressamente o mercado comum, por isso o acordo inteiro está coberto. |
-O | (B) o art. XXIV prevê os cinco estágios de Balassa. |
-O | (C) o art. XXIV só admite zonas de preferências tarifárias. |
-O | (D) a livre circulação de fatores é vedada pelo GATT, e o acordo deve ser rejeitado. |
-I | Você marcou A; gabarito E. O GATT é acordo sobre comércio de bens e tarifas, então o art. XXIV só prevê as formas que mexem em tarifa: área de livre comércio (§ 8º, b) e união aduaneira (§ 8º, a). O mercado comum soma a livre circulação de fatores (capital e trabalho), que o artigo não regula; isso não torna o acordo proibido, só fora do texto expresso. Reincidência: segundo erro do dia no mesmo ponto. Fonte: MATERIAS/P2 - Comércio Internacional.md:725; .vault-meta/pdf-md/RFB/Comercio-Internacional/3. Integração Comercial. Zona de Pre.md:73-78 (GATT, art. XXIV, §§ 5º e 8º). [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] |
-
 ^learnkit-709979979
 T | 18/12 15:33 · 'substancialmente todo o comércio' não permite excluir setor livremente |
 MCQ | Para que uma área de livre comércio ou uma união aduaneira seja compatível com o GATT, os membros devem eliminar tarifas e barreiras para 'substancialmente todo o comércio' entre eles. Sobre essa expressão, é correto afirmar que |
@@ -171,20 +151,6 @@ O | (C) os órgãos do Mercosul serem supranacionais, e os da União Europeia, i
 O | (D) o GATT exigir internalização apenas das normas de uniões aduaneiras imperfeitas. |
 O | (E) a União Europeia ter atingido a integração econômica total. |
 I | Você marcou A; gabarito B. A vigência imediata não depende do estágio, e sim da natureza do órgão. Órgão intergovernamental (Mercosul) é cooperação entre Estados: a norma precisa de internalização. Órgão supranacional (UE, e 3 órgãos da CAN) recebe parcela de soberania: norma com eficácia e aplicabilidade imediatas. A alternativa A ainda erra os estágios: o Mercosul é UA imperfeita e a UE é união econômica e monetária. Fonte: MATERIAS/P2 - Comércio Internacional.md:724; .vault-meta/pdf-md/RFB/Comercio-Internacional/3. Integração Comercial. Zona de Pre.md (p. 11). [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] |
-
-^learnkit-729691472
-T | 18/12 15:33 · mercado comum fora do art. XXIV (3ª vez no dia) |
-MCQ | Sobre as formas de integração regional que o GATT, em seu artigo que trata dos acordos regionais (art. XXIV), prevê expressamente, analise:
-I. Área de livre comércio (zona de livre troca).
-II. União aduaneira.
-III. Mercado comum.
-Está correto apenas o que se afirma em |
-A | (D) I e II. |
-O | (A) I. |
-O | (B) II. |
-O | (C) III. |
-O | (E) I, II e III. |
-I | Você marcou E; gabarito D. Causa: chute. O art. XXIV define só duas figuras: união aduaneira (§ 8º, a) e zona de livre troca (§ 8º, b). O mercado comum não aparece no texto, porque envolve circulação de capital e trabalho, matéria que o GATT (acordo de bens) não regula. Terceira vez no dia neste ponto. Fonte: MATERIAS/P2 - Comércio Internacional.md:725, 732; .vault-meta/pdf-md/RFB/Comercio-Internacional/3. Integração Comercial. Zona de Pre.md:73-78. [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] |
 
 ^learnkit-479923478
 T | 18/12 17:08 · renovável por até 2 períodos, não uma única vez (reincidente) |
@@ -243,15 +209,6 @@ O | (C) está correta, porque, embora o AVA não limite o desconto, 4% não é r
 O | (D) não está correta, porque o GATT tem entre seus objetivos a liberdade de comércio. |
 I | Você marcou A; gabarito E. Causa: não sabia. O desconto comercial da própria operação reduz o valor aduaneiro, e o AVA não fixa teto percentual. A simples divergência de preço não basta: se a Receita suspeita de subfaturamento, o ônus da prova é dela. O limite de 2% da (A) não existe no acordo. (Não confunda com os 2% do de minimis do antidumping.) Fonte: MATERIAS/P2 - Comércio Internacional.md:2772 e 2820 (AVA, art. 1º; RA, arts. 76 e 86). [[P2 - Comércio Internacional#Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)]] |
 
-T | 20/12 16:38 · art. XXIV prevê só ALC e UA |
-MCQ | A regra do GATT que admite os acordos regionais como exceção à cláusula da nação mais favorecida prevê expressamente as seguintes formas de integração: |
-A | (A) área de livre comércio e união aduaneira. |
-O | (B) zona de preferência tarifária, área de livre comércio e união aduaneira. |
-O | (C) área de livre comércio, união aduaneira e mercado comum. |
-O | (D) união aduaneira, mercado comum e união econômica. |
-O | (E) os cinco estágios de Balassa, da área de livre comércio à integração total. |
-I | Você marcou B; gabarito A. Causa: desatenção. O art. XXIV do GATT só nomeia duas formas: área de livre comércio e união aduaneira (mais o acordo provisório que leva a uma delas). A ZPT não está no art. XXIV: ela vive na Cláusula de Habilitação (1979), para países em desenvolvimento. Mercado comum e união econômica são estágios de Balassa, não do GATT. Fonte: P2 - Comércio Internacional.md:725 (PDF p. 5–9). [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] |
-
 T | 20/12 16:38 · ex aequo et bono não sobe ao TPR |
 MCQ | Num litígio do Mercosul, as partes acordaram que o Tribunal Arbitral Ad Hoc julgaria ex aequo et bono. Proferido o laudo, a parte vencida quer recorrer ao Tribunal Permanente de Revisão. É correto afirmar que |
 A | (C) não cabe recurso de revisão, pois o TPR se limita a questões de direito, e o laudo por equidade não as tem. |
@@ -269,3 +226,12 @@ O | (C) só é possível depois do laudo do Tribunal Arbitral Ad Hoc. |
 O | (D) fica limitado às questões de direito, como o recurso de revisão. |
 O | (E) exige a passagem prévia e obrigatória pelo Grupo Mercado Comum. |
 I | Você marcou E; gabarito A. Causa: desatenção. Em Olivos, a fase do GMC é facultativa. Depois das negociações diretas, as partes podem pular o TAH e ir direto ao TPR em instância única, mas só por acordo expresso. Unilateral é o acionamento do TAH (B). Nesse acesso direto não há a limitação às questões de direito (D), que é do recurso de revisão. Fonte: P2 - Comércio Internacional.md:1080 (Protocolo de Olivos). [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |
+
+T | 21/12 09:19 · acesso direto ao TPR só por acordo expresso; ex aequo et bono sem recurso |
+MCQ | Brasil e Paraguai estão numa controvérsia sobre a aplicação de uma Decisão do CMC, e as negociações diretas não deram resultado. Com base no Protocolo de Olivos, **é correto afirmar** que: |
+A | (A) se as partes acordarem que o Tribunal Arbitral Ad Hoc decida ex aequo et bono, o laudo não comportará recurso de revisão ao TPR. |
+O | (B) qualquer dos dois Estados pode, sozinho, levar a controvérsia diretamente ao TPR, em instância única. |
+O | (C) antes do Tribunal Arbitral Ad Hoc, é obrigatório submeter a controvérsia ao Grupo Mercado Comum. |
+O | (D) o recurso de revisão ao TPR permite reexaminar os fatos e as provas apreciados pelo Tribunal Ad Hoc. |
+O | (E) no acesso direto ao TPR, o Tribunal fica limitado às questões de direito, como no recurso de revisão. |
+I | Você marcou B; gabarito A. Causa: não sabia. No Protocolo de Olivos, o que um Estado faz **sozinho** é acionar o TAH e recorrer ao TPR; o **atalho direto ao TPR** em instância única pede acordo expresso das partes. **(B)** troca acordo por pedido unilateral. Se o TAH julgou ex aequo et bono (por acordo), não há questão de direito a revisar, logo não cabe recurso ao TPR. Fonte: `MATERIAS/P2 - Comércio Internacional.md:1080` e `:1081` · PDF (Comércio Internacional, p. 80–81). [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |

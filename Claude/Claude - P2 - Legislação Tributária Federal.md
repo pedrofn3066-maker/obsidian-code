@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/12
+
+> [!question]- 21/12/2026 · P2 - Legislação Tributária Federal · vendas canceladas saem da base; devolução no não cumulativo gera crédito (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Exclusões comuns: ==vendas canceladas== e ==descontos incondicionais==. No não cumulativo, a ==devolução de vendas== não é exclusão: vira ==crédito==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Valor | Cumulativo | Não cumulativo |
+> > | --- | --- | --- |
+> > | vendas canceladas | exclui | exclui |
+> > | descontos incondicionais | exclui | exclui |
+> > | devoluções de vendas | exclui | gera crédito |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:7833` e `:7851` · Lei 10.833/2003, art. 1º, § 3º, V, a · FGV 2023 ATRFB Q52
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P2 - Legislação Tributária Federal · CIDE-Remessas sobre patentes e marcas (análise enxuta do lote SM2 da /simulado)

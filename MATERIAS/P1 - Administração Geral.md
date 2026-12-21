@@ -4900,7 +4900,7 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 
 **Principais artefatos por grupo de processos (Guia PMBOK / MGP-SISP):**
 - **Iniciação:** <mark style="background:#fff88f">Termo de Abertura do Projeto (TAP / *Project Charter*)</mark> — <mark style="background:rgba(255,0,0,0.25)">documento único que autoriza formalmente a existência do projeto</mark>, nomeia o gerente e sintetiza as necessidades do negócio, dos clientes/partes interessadas e o novo produto ou serviço.
-- **Planejamento:** **EAP / WBS** (Estrutura Analítica do Projeto — decomposição hierárquica das entregas) e **Plano de Gerenciamento do Projeto** (integra os planos auxiliares de escopo, cronograma, custos, riscos etc.).
+- **Planejamento:** **EAP / WBS** (<mark style="background:rgba(255,0,0,0.25)">Estrutura Analítica do Projeto</mark> — decomposição hierárquica das entregas) e **Plano de Gerenciamento do Projeto** (integra os planos auxiliares de escopo, cronograma, custos, riscos etc.).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q46 (gab. D · oficial)
 > **Trecho usado:** "Grupos de processos: iniciação, planejamento, execução, monitoramento e controle, encerramento"

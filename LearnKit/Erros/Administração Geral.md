@@ -1,6 +1,6 @@
 # Erros · Administração Geral
 
-Gerado por `python3 PY/learnkit-erros.py` em 20/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 21/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-550940998
 T | 17/12 15:53 · no tático predominam as humanas; as técnicas, no operacional |
@@ -44,3 +44,12 @@ O | (B) Termo Analítico do Projeto. |
 O | (D) Plano de Iniciação do Projeto. |
 O | (E) Plano de Gerenciamento do Projeto. |
 I | Você marcou A; gabarito C. Causa: não sabia. Cada grupo de processos tem seu documento-símbolo. Na iniciação, o documento único que autoriza o projeto, nomeia o gerente e resume necessidades do negócio e produto é o Termo de Abertura do Projeto (TAP, project charter). A EAP (marcada) é do planejamento: decompõe o escopo em entregas e pacotes de trabalho, depois que o projeto já foi aberto. Fonte: MATERIAS/P1 - Administração Geral.md:4902 e 4907 (Guia PMBOK). [[P1 - Administração Geral#Partes interessadas, áreas de conhecimento e grupos de processos]] |
+
+T | 21/12 11:21 · TAP na iniciação autoriza o projeto; EAP é do planejamento |
+MCQ | Sobre os documentos dos grupos de processos de gerenciamento de projetos (PMBOK 4ª ed., MGP-SISP), **é correto afirmar** que: |
+A | (D) o Termo de Abertura, na iniciação, autoriza o projeto; a EAP e o plano são do planejamento. |
+O | (A) o Termo de Abertura é elaborado no grupo de planejamento, depois da EAP. |
+O | (B) a EAP é o documento que autoriza formalmente a existência do projeto. |
+O | (C) o plano de gerenciamento do projeto nomeia o gerente e autoriza o início do projeto. |
+O | (E) o comitê de mudanças emite o Termo de Abertura, depois de avaliar as mudanças pedidas. |
+I | Você marcou A; gabarito D. Causa: exceção. O Termo de Abertura responde se o projeto existe: autoriza, nomeia o gerente e resume a necessidade e o produto, por isso vem antes de tudo, na iniciação. A EAP responde como o trabalho se decompõe em entregas: só existe depois que o projeto foi autorizado, no planejamento. **(A)** inverte a ordem, pondo o TAP depois da EAP. Fonte: `MATERIAS/P1 - Administração Geral.md:4902` e `:4903` · FGV 2023 ATRFB (Gerais) Q46. [[P1 - Administração Geral#Partes interessadas, áreas de conhecimento e grupos de processos]] |

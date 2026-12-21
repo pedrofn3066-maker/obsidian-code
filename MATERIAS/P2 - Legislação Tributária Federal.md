@@ -7830,7 +7830,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Exclusões comuns aos dois regimes (IN RFB 2.121/2022, art. 26; Lei 10.833, art. 1º, § 3º, p. 10–12):**
-  - (I) vendas canceladas; (<mark class="prova" style="background:rgba(0,170,170,0.28)">II) **devoluções de vendas** (no cumulativo — no não cumulativo geram crédito</mark>); (III) **descontos incondicionais** concedidos;
+  - <mark style="background:rgba(255,0,0,0.25)">(I) vendas canceladas;</mark> (<mark class="prova" style="background:rgba(0,170,170,0.28)">II) **devoluções de vendas** (no cumulativo — no não cumulativo geram crédito</mark>); (III) **descontos incondicionais** concedidos;
   - (IV) reversões de provisões e (V) recuperações de créditos baixados como perda que **não representem ingresso de novas receitas**;
   - (VI) receita da venda de bens do **ativo não circulante** classificado como investimento, imobilizado ou intangível;
   - (VII) receita da PJ revendedora em mercadorias sujeitas à **substituição tributária** exigida da vendedora;
@@ -7848,7 +7848,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > III - auferidas pela pessoa jurídica revendedora, na revenda de mercadorias em relação às quais a contribuição seja exigida da empresa vendedora, na condição de substituta tributária;
 > (Revogado pela Lei nº 11.727, de 2008)
 > V - referentes a:
-> a) vendas canceladas e aos descontos incondicionais concedidos;
+> <mark style="background:rgba(255,0,0,0.25)">a) vendas canceladas</mark> e aos descontos incondicionais concedidos;
 > b) reversões de provisões e recuperações de créditos baixados como perda que não representem ingresso de novas receitas, o resultado positivo da avaliação de investimentos pelo valor do patrimônio líquido e os lucros e dividendos derivados de participações societárias, que tenham sido computados como receita; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
 > VI - decorrentes de transferência onerosa a outros contribuintes do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS de créditos de ICMS originados de operações de exportação, conforme o disposto no inciso II do § 1º do art. 25 da Lei Complementar no 87, de 13 de setembro de 1996. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeito).
 > VII - financeiras decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, referentes a receitas excluídas da base de cálculo da Cofins; (Incluído pela Lei nº 12.973, de 2014) (Vigência)

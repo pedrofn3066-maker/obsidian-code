@@ -18,6 +18,38 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/12
+
+> [!calendar]- 📅 21/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 21/12 09:19 · Legislação Aduaneira · Treino de habilitação no Siscomex (RADAR) pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — limite da Limitada é só de importação; autarquia dispensada
+> > Uma autarquia estadual vai importar equipamentos de laboratório. A Ômega Ltda., habilitada na modalidade Limitada com teto de US$ 50 mil, fechou uma exportação de US$ 400 mil. Segundo a IN RFB 1.984/2020, **é correto afirmar** que:
+> >
+> > (A) a autarquia deve habilitar-se na modalidade Expressa, a mesma das empresas públicas.
+> > (B) a Ômega só poderá exportar depois de migrar para a modalidade Ilimitada.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a exportação da Ômega entra no limite semestral, apurado pelo valor aduaneiro.</mark>
+> > (D) <mark style="background:#affad1">a autarquia está dispensada de habilitação, e a exportação da Ômega não se sujeita ao limite da Limitada.</mark>
+> > (E) a autarquia pode registrar a declaração sem habilitação só se a importação for por conta e ordem.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O teto da modalidade Limitada mede só a capacidade de **importar** (por semestre, pelo valor aduaneiro). ==Exportação== fica fora do limite, junto com internação da ZFM, importação sem cobertura cambial e a importadora na conta e ordem. **(C)** põe a exportação dentro do teto. E órgãos da ==administração direta, autárquica ou fundacional== são dispensados de habilitação; Expressa é para S.A. aberta, empresa pública e SEM.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Fora do limite da Limitada | Dentro do limite |
+> > > | --- | --- |
+> > > | exportação | importação comum |
+> > > | internação da ZFM | adquirente na conta e ordem |
+> > > | importadora na conta e ordem | importadora e encomendante na encomenda |
+> > > | importação sem cobertura cambial | |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (3ª vez): o limite da Limitada é teto de importação, a exportação não conta.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:137` e `:144` · IN RFB 1.984/2020, arts. 17, § 2º, e 19, II (`:161` e `:172`)
+
 ### 20/12
 
 > [!calendar]- 📅 20/12/2026 (9 dúvidas · clique para expandir)

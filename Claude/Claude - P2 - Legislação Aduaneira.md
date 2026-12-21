@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/12
+
+> [!question]- 21/12/2026 · P2 - Legislação Aduaneira · limite da Limitada é só de importação; autarquia dispensada (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Limitada = teto de ==importação== por semestre (valor aduaneiro). ==Exportação==, ZFM, sem cobertura cambial e importadora na conta e ordem ficam fora. Administração ==direta, autárquica e fundacional== é dispensada; Expressa é S.A. aberta, EP e SEM.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Fora do limite da Limitada | Dentro do limite |
+> > | --- | --- |
+> > | exportação | importação comum |
+> > | internação da ZFM | adquirente na conta e ordem |
+> > | importadora na conta e ordem | importadora e encomendante na encomenda |
+> > | importação sem cobertura cambial | |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]] — `MATERIAS/P2 - Legislação Aduaneira.md:137` e `:144` · IN RFB 1.984/2020, arts. 17, § 2º, e 19, II (`:161` e `:172`)
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P2 - Legislação Aduaneira · as cinco penalidades do RA (análise enxuta do lote SM1 da /simulado)

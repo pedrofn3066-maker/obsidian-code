@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/12
+
+> [!question]- 21/12/2026 · P2 - Direito Previdenciário · CI que contrata segue CI e também é equiparado a empresa (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> PF ==pode== equiparar-se a empresa: ==CI que contrata== (e segue CI) e ==PF dona de obra==. Empregador ==doméstico== não é empresa nem equiparado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem | Situação previdenciária |
+> > | --- | --- |
+> > | CI que contrata | CI + equiparado a empresa |
+> > | PF dona de obra de construção civil | equiparada a empresa |
+> > | empregador doméstico | nem empresa nem equiparado |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]] — `MATERIAS/P2 - Direito Previdenciário.md:1727`, `:1728` e `:1733` · Lei 8.212/1991, art. 15, parágrafo único
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P2 - Direito Previdenciário · limite de 4 módulos só na agropecuária; seringueiro sem limite (análise enxuta do lote R1 da /revisao S1)

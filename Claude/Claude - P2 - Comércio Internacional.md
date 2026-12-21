@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/12
+
+> [!question]- 21/12/2026 · P2 - Comércio Internacional · acesso direto ao TPR só por acordo expresso; ex aequo et bono sem recurso (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Unilateral: ==TAH== e ==recurso ao TPR== (só direito). Por acordo: ==GMC== e ==acesso direto ao TPR== (fatos e direito). Laudo ==ex aequo et bono== não sobe ao TPR.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Etapa | Como se aciona |
+> > | --- | --- |
+> > | Negociações diretas (15 dias) | obrigatória |
+> > | GMC | facultativo, por comum acordo |
+> > | TAH | unilateral |
+> > | Recurso ao TPR | unilateral, só direito |
+> > | Acesso direto ao TPR | acordo expresso, fatos e direito |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] — `MATERIAS/P2 - Comércio Internacional.md:1080` e `:1081` · PDF (Comércio Internacional, p. 80–81)
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P2 - Comércio Internacional · objetivos do AFC (análise enxuta do lote SM2 da /simulado)

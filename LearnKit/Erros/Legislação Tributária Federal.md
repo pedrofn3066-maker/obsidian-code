@@ -1,6 +1,6 @@
 # Erros · Legislação Tributária Federal
 
-Gerado por `python3 PY/learnkit-erros.py` em 20/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 21/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-481244953
 T | 07/12 11:28 · oficina = até 5 operários e até 5 kW; 60% é do inciso V |
@@ -251,15 +251,6 @@ O | (D) 60 dias; 10% sobre o imposto devido. |
 O | (E) 90 dias; 1% ao mês ou fração sobre o imposto devido. |
 I | Você marcou A; gabarito C. Causa: chute. A constituição de usufruto é comunicada no DIAC em 60 dias da ocorrência. Fora do prazo, a multa é de 1% ao mês ou fração sobre o imposto devido, no mínimo R$ 50,00. **(A)** acertou a multa e trocou o prazo. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6290`. [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
 
-T | 20/12 12:19 · CIDE-Remessas sobre patentes e marcas |
-MCQ | A Sigma Alimentos Ltda., com sede no Brasil, paga mensalmente royalties à controladora no exterior pelo uso da marca e pela exploração de uma patente de envase. O contador prepara parecer sobre a CIDE, contribuição com previsão constitucional que alcança determinada atividade econômica como instrumento da atuação da União. À luz da Constituição e da legislação, é correto afirmar que a CIDE: |
-A | (E) incide sobre os contratos relativos à exploração de patentes e ao uso de marcas. |
-O | (A) não incide sobre a importação de produtos estrangeiros. |
-O | (B) não transita pelo orçamento como fonte de custeio das despesas públicas. |
-O | (C) se destina a atender categorias profissionais e suas entidades representativas. |
-O | (D) tem alíquotas exclusivamente ad valorem, sobre a receita bruta ou o valor da operação. |
-I | Você marcou D; gabarito E. Causa: não sabia. A CIDE-Remessas alcança contratos de transferência de tecnologia, e a lei diz que são os de exploração de patentes ou de uso de marcas e os de fornecimento de tecnologia e assistência técnica: é o caso da Sigma. A (D) erra pelo "exclusivamente": a CF permite à CIDE alíquota ad valorem ou específica (por unidade de medida). As outras: CIDE incide também na importação; passa pelo orçamento; e quem serve a categorias profissionais é a contribuição corporativa. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:7357 e 7367 (Lei 10.168/2000, art. 2º, § 1º); 7506 (CF, art. 149, § 2º). [[P2 - Legislação Tributária Federal#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]] |
-
 T | 20/12 13:49 · devolução no não cumulativo vira crédito |
 MCQ | A Contribuição para o PIS/Pasep e a COFINS admitem várias exclusões na base de cálculo. Assinale o único valor que não pode ser excluído da base de cálculo dessas contribuições. |
 A | (D) Valor das devoluções de vendas, no regime de apuração não cumulativa. |
@@ -278,15 +269,6 @@ O | (C) a contribuição devida na venda dos combustíveis tributados não integ
 O | (D) na importação, a contribuição deve ser paga na data da entrega da mercadoria. |
 I | Você marcou C; gabarito E. Causa: não sabia. A CIDE-Combustíveis tem alíquotas específicas, em reais por m³ ou tonelada, não percentuais. A (C) inverte a lei: a CIDE devida na comercialização integra a receita bruta do vendedor. As demais: o álcool está no fato gerador; formulador só PJ; na importação paga-se no registro da DI. Ligação com o erro da manhã: lá a FGV dizia "exclusivamente ad valorem"; aqui a certa é a específica. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:7272, 7305 e 7310 (Lei 10.336/2001, arts. 4º, 5º, § 7º, e 6º); 7500. [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] |
 
-T | 20/12 14:41 · repartição 30% Estado, 70% Município |
-MCQ | A Mineração Serra Dourada vende ouro do Pará a joalherias e, como ativo financeiro, a instituição autorizada. Como ativo financeiro, o imposto que incide e o percentual que fica com o Estado de origem são, respectivamente: |
-A | (A) IOF, com 30% para o Estado. |
-O | (B) IOF, com 70% para o Estado. |
-O | (C) ICMS, com 100% para o Estado. |
-O | (D) ICMS, com 30% para o Estado. |
-O | (E) ICMS, com 70% para o Estado. |
-I | Você marcou B; gabarito A. Causa: não sabia. Ouro ativo financeiro sofre só IOF, e a arrecadação é toda repartida: 30% ao Estado (DF ou Território) de origem e 70% ao Município de origem. Você acertou o imposto e inverteu a repartição: a fatia maior é do Município, onde está a lavra. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:6886 e 7185 (CF, art. 153, § 5º). [[P2 - Legislação Tributária Federal#IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)]] |
-
 T | 20/12 16:38 · data da exportação = declaração da trading |
 MCQ | A Indústria Rho contrata a Trading Tau para exportar um lote por conta e ordem. Para que Rho seja considerada exportadora, para efeito da imunidade do IPI, é correto afirmar que |
 A | (E) a exportação deve ocorrer em até 30 dias da contratação, valendo como data a da declaração de exportação apresentada pela Trading. |
@@ -296,15 +278,6 @@ O | (C) a exportação deve ocorrer em até 30 dias da contratação, valendo co
 O | (D) a exportadora, para efeitos fiscais, é sempre a Trading Tau, nunca Rho. |
 I | Você marcou C; gabarito E. Causa: desatenção. Os 30 dias você acertou; o erro foi a data. Na conta e ordem (RIPI, art. 19-A), a data da exportação é a da declaração de exportação apresentada pela exportadora (a trading), não a da nota fiscal de saída do produtor. Faz sentido: quem despacha é a trading, então o marco é o documento dela. Fonte: P2 - Legislação Tributária Federal.md:222 (RIPI, art. 19-A; p. 15). [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
 
-T | 20/12 16:38 · contribuinte é PJ; software fora salvo transferência |
-MCQ | Sobre a CIDE destinada a financiar o programa de interação universidade-empresa (CIDE-Remessas), assinale a afirmativa correta. |
-A | (E) Não incide sobre a licença de uso de programa de computador, salvo quando houver transferência da tecnologia correspondente. |
-O | (A) É devida pela pessoa física que firma contrato de transferência de tecnologia com residente no exterior. |
-O | (B) Incide quando uma autarquia municipal contrata instituição de ensino estrangeira para treinar seus servidores. |
-O | (C) Sua administração e sua fiscalização cabem à Financiadora de Estudos e Projetos (FINEP). |
-O | (D) Aplica-se a ela, subsidiariamente, a legislação da CIDE-Combustíveis. |
-I | Você marcou A; gabarito E. Causa: não sabia. Contribuinte da CIDE-Remessas é só a pessoa jurídica (art. 2º, caput): A erra. Software fica fora, salvo transferência da tecnologia (§ 1º-A): E certa. B erra pelo § 6º (ente público pagando curso a servidores); C erra (administra a Receita Federal); D erra (subsidiária é a legislação do IR). Fonte: P2 - Legislação Tributária Federal.md:7356 e 7368 (Lei 10.168/2000, art. 2º, caput e § 1º-A, e art. 3º). [[P2 - Legislação Tributária Federal#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]] |
-
 T | 20/12 18:26 · condição suspensiva impede a disponibilidade jurídica |
 MCQ | Sobre a disponibilidade econômica ou jurídica que configura o fato gerador do IR, é correto afirmar que |
 A | (B) a disponibilidade jurídica dispensa o recebimento físico, mas não existe enquanto o direito depende de condição suspensiva. |
@@ -313,3 +286,12 @@ O | (C) a disponibilidade econômica e a jurídica precisam estar presentes ao m
 O | (D) o direito sob condição suspensiva já gera disponibilidade jurídica. |
 O | (E) para o STJ, disponibilidade financeira e disponibilidade econômica são a mesma coisa. |
 I | Você marcou D; gabarito B. Causa: desatenção. Disponibilidade jurídica é ter direito ao crédito garantido por lei ou contrato, sem recebê-lo fisicamente. Mas, enquanto o direito depende de condição suspensiva, ele ainda não existe (CC, art. 125), logo não há disponibilidade jurídica. D afirma o contrário. Basta uma das duas (econômica **ou** jurídica), e a financeira não é necessária. Fonte: P2 - Legislação Tributária Federal.md:1271 (CTN, art. 43; PDF p. 16). [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] |
+
+T | 21/12 09:36 · vendas canceladas saem da base; devolução no não cumulativo gera crédito |
+MCQ | A Beta S.A., no regime não cumulativo do PIS e da COFINS, registrou no mês receita bruta de vendas, vendas canceladas, devoluções de vendas e descontos incondicionais concedidos. Sobre o tratamento desses valores, **é correto afirmar** que: |
+A | (A) as vendas canceladas e os descontos incondicionais saem da base; as devoluções geram crédito, sem exclusão. |
+O | (B) as vendas canceladas, as devoluções e os descontos incondicionais são todos excluídos da base, como no regime cumulativo. |
+O | (C) as devoluções são excluídas da base e, além disso, geram crédito no mesmo período. |
+O | (D) os descontos incondicionais não são excluídos, porque só os condicionais reduzem a base. |
+O | (E) as vendas canceladas não são excluídas, mas geram crédito, como as devoluções. |
+I | Você marcou E; gabarito A. Causa: não sabia. Venda cancelada é receita que deixou de existir: sai da base nos dois regimes, junto com os descontos incondicionais. Só a devolução de vendas muda de tratamento no não cumulativo: lá ela gera crédito em vez de ser excluída. **(E)** estende à venda cancelada o tratamento que é só da devolução. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7833` e `:7851` · Lei 10.833/2003, art. 1º, § 3º, V, a · FGV 2023 ATRFB Q52. [[P2 - Legislação Tributária Federal#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]] |

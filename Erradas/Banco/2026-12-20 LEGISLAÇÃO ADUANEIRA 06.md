@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "intermediário"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-12-21
-erros_heading: 3
+volta_em: 2026-12-22
+erros_heading: 4
 ---
 # Ilimitada é acima de US$ 150 mil; órgão público dispensado
 

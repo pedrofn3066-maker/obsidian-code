@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/12
+
+> [!question]- 21/12/2026 · P1 - Auditoria · seleção ao acaso não serve à amostragem estatística; bloco em geral inadequado (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Mnemônico AS-UAB. ==Ao acaso== = sem técnica, ==não serve à amostragem estatística==. ==Bloco== = contíguos, em geral inadequado. Sistemática = intervalo ==fixo==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Método | Ponto que a banca troca |
+> > | --- | --- |
+> > | aleatória | números aleatórios |
+> > | sistemática | intervalo fixo, partida aleatória |
+> > | unidade monetária | ponderada pelo valor |
+> > | ao acaso | sem técnica; não serve à estatística |
+> > | bloco | itens contíguos; em geral inadequada |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] — `MATERIAS/P1 - Auditoria.md:1766` e `:1767` · NBC TA 530, Apêndice 4
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P1 - Auditoria · contrapartida de cada lançamento no caixa (análise enxuta do lote SM3 da /simulado)

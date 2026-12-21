@@ -158,7 +158,7 @@ cssclasses:
 >
 > § 1º Para fins de apuração dos limites estabelecidos neste artigo, as operações de importação serão consideradas pelo valor aduaneiro das mercadorias.
 > § 2º Não estão sujeitas aos limites estabelecidos neste artigo as operações de:
-> I - exportação;
+> <mark style="background:rgba(255,0,0,0.25)">I - exportação;</mark>
 > II - internação de mercadorias da ZFM;
 > III - importação por conta e ordem de terceiros, em relação à pessoa jurídica importadora; e
 > IV - importação sem cobertura cambial.

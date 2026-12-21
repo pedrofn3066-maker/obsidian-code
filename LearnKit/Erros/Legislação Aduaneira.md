@@ -1,6 +1,6 @@
 # Erros · Legislação Aduaneira
 
-Gerado por `python3 PY/learnkit-erros.py` em 20/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 21/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-546904618
 T | 08/12 09:58 · DI e LI ainda convivem com DUIMP; exportação já unificada na DU-E |
@@ -196,51 +196,6 @@ O | (D) fica isenta do II, mas paga o AFRMM. |
 O | (E) na exportação, fica isenta do Imposto de Exportação. |
 I | Você marcou C; gabarito B. Causa: chute. O Simples não alcança a importação: os tributos aduaneiros são cobrados normalmente, fora do DAS, com isenção só do AFRMM e da CIDE-Combustíveis (LC 123, art. 13, § 3º). Na exportação, a receita é segregada para reduzir o Simples, mas o IE incide normalmente. A alternativa C põe no DAS o que a lei deixa fora. Fonte: P2 - Legislação Aduaneira.md:2165 (LC 123/2006, art. 13, § 1º e § 3º). [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]] |
 
-T | 20/12 11:28 · as cinco penalidades do RA |
-MCQ | Pelo Regulamento Aduaneiro, as penalidades para as infrações aduaneiras podem ser aplicadas isolada ou cumulativamente. Essas penalidades consistem em: |
-A | (C) perdimento do veículo, da mercadoria e da moeda, multa e sanções administrativas. |
-O | (A) perdimento da mercadoria e proibição temporária de fazer transações com a Fazenda. |
-O | (B) suspensão do cadastro de importadores e exportadores na Receita Federal. |
-O | (D) perdimento da moeda e proibição de viajar ao exterior, no caso de viajante. |
-O | (E) aplicação de multas, que parte da doutrina considera sanções políticas. |
-I | Você marcou A; gabarito C. Causa: não sabia. As penalidades aduaneiras formam uma lista fechada de cinco: três perdimentos (veículo, mercadoria, moeda), multa e sanção administrativa, aplicáveis separada ou cumulativamente. A (A) começa certa (perdimento da mercadoria), mas acrescenta a proibição de transacionar com a Fazenda, que não está na lista. Regra prática: qualquer item fora dos cinco (proibir de viajar, suspender cadastro, auto de infração) torna a alternativa errada. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:6237 e 6266-6276 (RA, Decreto 6.759/2009, art. 675). [[P2 - Legislação Aduaneira#Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685)]] |
-
-T | 20/12 13:49 · exclusões da isenção na ZFM |
-MCQ | A Rio Negro Importadora Ltda., de Manaus, vai trazer do exterior cinco lotes para consumo na Zona Franca de Manaus. Assinale a opção que indica os produtos isentos quando vêm do exterior. |
-A | (B) Produtos de pesca. |
-O | (A) Automóveis de passageiros. |
-O | (C) Produtos de perfumaria. |
-O | (D) Bebidas alcoólicas. |
-O | (E) Armas e munições. |
-I | Você marcou A; gabarito B. Causa: não sabia. Na entrada da ZFM a regra é a isenção de II e IPI para consumo, industrialização, agropecuária, pesca e outros fins. Ficam fora só cinco grupos: armas e munições, fumo, bebidas alcoólicas, automóveis de passageiros e perfumaria/cosméticos. Automóvel de passageiros (marcado) está na lista de exclusões. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:5252-5253 e 5261-5270 (RA, art. 505, § 1º). [[P2 - Legislação Aduaneira#ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º)]] |
-
-T | 20/12 13:49 · universalidade do despacho |
-MCQ | A Trento Comércio Exterior Ltda. faz importação definitiva de máquinas, admissão temporária para feiras e importação de livros imunes. No resumo das regras do despacho de importação, é correto afirmar que: |
-A | (A) toda mercadoria vinda do exterior, importada a título definitivo ou não, sujeita ou não ao pagamento do Imposto de Importação, deve passar por despacho de importação. |
-O | (B) mercadorias nacionais ou nacionalizadas que são reimportadas não se consideram estrangeiras, exceto as enviadas em consignação que não encontraram comprador. |
-O | (C) o despacho de importação só pode ser feito na zona primária, que abrange o interior dos portos, os aeroportos e os pontos de fronteira alfandegados. |
-O | (D) as informações do importador na declaração não produzem efeitos fiscais quando o despacho é interrompido ou o consignatário abandona a mercadoria. |
-O | (E) a declaração de importação deve ser instruída com a via original do conhecimento de carga, e nenhum outro documento é aceito como comprovante da importação. |
-I | Você marcou C; gabarito A. Causa: não sabia. O despacho é universal: toda mercadoria procedente do exterior, definitiva ou temporária, sujeita ou não ao II (inclusive imune), passa por despacho, com base em declaração à unidade sob cujo controle estiver. O "só" da (C) é o erro: o despacho pode ocorrer também em zona secundária (recintos alfandegados, porto seco). Fonte: MATERIAS/P2 - Legislação Aduaneira.md:2243 e 2228 (RA, art. 543). [[P2 - Legislação Aduaneira#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]] |
-
-T | 20/12 16:38 · IPI só sobre o excesso de 1%; II sobre tudo |
-MCQ | Na importação de 1.000 toneladas de um insumo químico a granel, a conferência apurou falta de 3% em relação ao manifestado. Quanto ao IPI vinculado à importação e ao II sobre a falta, é correto afirmar que |
-A | (A) o IPI é exigido apenas sobre os 2% que excedem a tolerância de 1%, e o II, sobre toda a falta de 3%. |
-O | (B) II e IPI são exigidos apenas sobre os 2% que excedem a tolerância. |
-O | (C) II e IPI são exigidos sobre toda a falta de 3%. |
-O | (D) nada se exige, porque a quebra a granel é sempre tolerada. |
-O | (E) o II é exigido apenas sobre o que exceder 1%, e o IPI, sobre toda a falta. |
-I | Você marcou C; gabarito A. Causa: desatenção. Os dois têm tolerância de 1% no granel, mas acima dela mudam: no IPI exige-se somente o que exceder 1% (RA, art. 238, § 4º); no II, passou de 1%, exige-se a falta inteira. Ser produto químico não muda nada: a regra é do granel, não da mercadoria. Fonte: P2 - Legislação Aduaneira.md:1542 e 1571 (RA, art. 238, §§ 3º e 4º; p. 164). [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
-
-T | 20/12 16:38 · encomendante é solidário, importador é contribuinte |
-MCQ | Na importação por encomenda feita pela Importadora Lambda para o encomendante predeterminado Mu, quanto ao Imposto de Importação, é correto afirmar que |
-A | (A) Lambda é contribuinte, como importadora, e Mu responde solidariamente. |
-O | (B) Mu é contribuinte, e Lambda é responsável solidária. |
-O | (C) ambas são contribuintes, em igualdade de condições. |
-O | (D) Mu responde solidariamente, mas com benefício de ordem em relação a Lambda. |
-O | (E) Mu não tem responsabilidade alguma, porque não registrou a declaração. |
-I | Você marcou B; gabarito A. Causa: desatenção. Contribuinte do II é o importador, aquele em nome de quem se registra a declaração (RA, art. 104, I): na encomenda é a importadora (Lambda), que compra com recursos próprios. O encomendante predeterminado é responsável solidário (art. 106), e solidariedade não comporta benefício de ordem (CTN, art. 124, par. único). Você inverteu os papéis. Fonte: P2 - Legislação Aduaneira.md:1033 e 1036 (RA, arts. 104 e 106). [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] |
-
 T | 20/12 17:20 · Ilimitada é acima de US$ 150 mil; órgão público dispensado |
 MCQ | Sobre a habilitação dos declarantes no Siscomex, é correto afirmar que |
 A | (E) os órgãos da administração pública direta, autárquica e fundacional são dispensados de habilitação. |
@@ -250,24 +205,6 @@ O | (C) a pessoa física fica dispensada de habilitação mesmo quando importa p
 O | (D) a modalidade Ilimitada vale para capacidade financeira de até US$ 150 mil. |
 I | Você marcou D; gabarito E. Causa: não sabia. As modalidades sobem por capacidade financeira: Limitada até US$ 50 mil ou US$ 150 mil por 6 meses; Ilimitada acima de US$ 150 mil; Expressa para S.A. aberta, estatais e subsidiárias integrais. D trocou "acima" por "até". E certa: IN 1.984, art. 19, II, dispensa os órgãos públicos. Fonte: P2 - Legislação Aduaneira.md:131–133 e dispensas (IN RFB 1.984/2020, arts. 16, 17 e 19). [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]] |
 
-T | 20/12 17:20 · adquirente por conta e ordem é solidário |
-MCQ | Na importação por conta e ordem, quanto ao Imposto de Importação, é correto afirmar que |
-A | (C) a importadora é contribuinte, e o adquirente responde solidariamente. |
-O | (A) o adquirente é contribuinte, e a importadora, responsável solidária. |
-O | (B) o adquirente só responde se a importadora não pagar, com benefício de ordem. |
-O | (D) ambos são contribuintes, em igualdade de condições. |
-O | (E) o adquirente não responde, porque não registrou a declaração. |
-I | Você marcou A; gabarito C. Causa: desatenção. Mesma lógica da encomenda (P1, item 16): contribuinte é quem registra a declaração (RA, art. 104, I), a importadora. Quem está por trás e se beneficia, o adquirente por conta e ordem ou o encomendante predeterminado, é responsável solidário (art. 106). Na conta e ordem o dinheiro é do adquirente, mas o papel de contribuinte não muda. Fonte: P2 - Legislação Aduaneira.md:1033 e 1036 (RA, arts. 104 e 106). [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] |
-
-T | 20/12 18:26 · extravio no transporte: transportador responde sozinho |
-MCQ | Uma mercadoria importada, sob controle aduaneiro, foi extraviada durante o transporte do porto até um porto seco do interior, feito pela Transportadora Sigma. Pelo Regulamento Aduaneiro, responde pelo II sobre a mercadoria extraviada |
-A | (A) a Transportadora Sigma, como responsável. |
-O | (B) o importador, como contribuinte, e a transportadora, solidariamente. |
-O | (C) o depositário do porto de origem. |
-O | (D) o adquirente por conta e ordem, se houver. |
-O | (E) ninguém, porque não houve desembaraço. |
-I | Você marcou B; gabarito A. Causa: desatenção. O extravio é culpa de quem tinha a mercadoria sob guarda naquele momento. Por isso o art. 105 põe o transportador (inclusive no percurso interno) e o depositário como responsáveis que respondem sozinhos, por exemplo, pelo extravio. Não há solidariedade com o importador aqui: solidários são os do art. 106 (adquirente por conta e ordem, encomendante). Como na mercadoria estava com Sigma, responde Sigma. Fonte: P2 - Legislação Aduaneira.md:1035 (RA, art. 105). [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] |
-
 T | 20/12 18:26 · exportação fora do limite da Limitada |
 MCQ | Uma empresa habilitada na modalidade Limitada do Siscomex quer saber o que conta para o seu limite de operações. É correto afirmar que |
 A | (E) as exportações não entram no limite da modalidade Limitada. |
@@ -276,3 +213,12 @@ O | (B) as exportações entram no cálculo do limite. |
 O | (C) a modalidade Expressa tem o mesmo limite de US$ 150 mil. |
 O | (D) o limite é apurado pelo preço FOB declarado na exportação. |
 I | Você marcou B; gabarito E. Causa: desatenção. O limite da Limitada serve para barrar o "laranja" na importação: são US$ 50 mil ou US$ 150 mil em importações por 6 meses consecutivos, pelo valor aduaneiro. Por isso ficam fora do limite: exportação, internação da ZFM, conta e ordem (para a importadora) e importação sem cobertura cambial. Expressa e Ilimitada não têm limite. Fonte: P2 - Legislação Aduaneira.md:131 e 144 (IN RFB 1.984/2020, art. 17, §§ 2º a 4º). [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]] |
+
+T | 21/12 09:19 · limite da Limitada é só de importação; autarquia dispensada |
+MCQ | Uma autarquia estadual vai importar equipamentos de laboratório. A Ômega Ltda., habilitada na modalidade Limitada com teto de US$ 50 mil, fechou uma exportação de US$ 400 mil. Segundo a IN RFB 1.984/2020, **é correto afirmar** que: |
+A | (D) a autarquia está dispensada de habilitação, e a exportação da Ômega não se sujeita ao limite da Limitada. |
+O | (A) a autarquia deve habilitar-se na modalidade Expressa, a mesma das empresas públicas. |
+O | (B) a Ômega só poderá exportar depois de migrar para a modalidade Ilimitada. |
+O | (C) a exportação da Ômega entra no limite semestral, apurado pelo valor aduaneiro. |
+O | (E) a autarquia pode registrar a declaração sem habilitação só se a importação for por conta e ordem. |
+I | Você marcou C; gabarito D. Causa: não sabia. O teto da modalidade Limitada mede só a capacidade de **importar** (por semestre, pelo valor aduaneiro). Exportação fica fora do limite, junto com internação da ZFM, importação sem cobertura cambial e a importadora na conta e ordem. **(C)** põe a exportação dentro do teto. E órgãos da administração direta, autárquica ou fundacional são dispensados de habilitação; Expressa é para S.A. aberta, empresa pública e SEM. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:137` e `:144` · IN RFB 1.984/2020, arts. 17, § 2º, e 19, II (`:161` e `:172`). [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]] |

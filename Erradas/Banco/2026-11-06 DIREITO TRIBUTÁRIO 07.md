@@ -18,8 +18,8 @@ conf: "!"
 causa: "ilusão de saber"
 nivel: ""
 lote: "P4"
-situacao: acertou depois
-volta_em: 2026-12-23
+situacao: dominado
+volta_em: 2026-12-28
 erros_heading: 12
 ---
 # paga tributo e juros; só as multas caem

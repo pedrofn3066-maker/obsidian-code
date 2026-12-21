@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "2"
-situacao: ainda errando
-volta_em: 2026-12-21
+situacao: acertou depois
+volta_em: 2026-12-23
 erros_heading: 8
 ---
 # mercado comum fora do art. XXIV (3ª vez no dia)

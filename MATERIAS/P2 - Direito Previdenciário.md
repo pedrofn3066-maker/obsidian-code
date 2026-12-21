@@ -1724,7 +1724,7 @@ cssclasses:
   - A **firma individual** (empresário individual) ou **sociedade** (inclusive sociedade temporária ou EIRELI/SLU) que assume o risco de atividade econômica **urbana ou rural**, **com fins lucrativos ou não**, bem como os **órgãos e entidades da administração pública direta, indireta e fundacional**.
   - ⚠️ **Pegadinha clássica (CESPE INSS 2022):** os órgãos e entidades da Administração Pública **não são "equiparados"** — são considerados **EMPRESAS** para fins previdenciários! E **não** é exigida finalidade lucrativa.
 - **Equiparados a Empresa (`Lei 8.212/1991, art. 15, parágrafo único`; `RPS, art. 12, parágrafo único` `só pelo PDF`):**
-  1. **Contribuinte individual**, em relação a segurado que lhe presta serviço (ex.: advogado autônomo com secretária e *office-boy* recolhe tanto como CI quanto como equiparado a empresa).
+  1. **Contribuinte individual**, em relação a segurado que lhe presta serviço (ex.: advogado autônomo com secretária e *office-boy* <mark style="background:rgba(255,0,0,0.25)">recolhe tanto como CI quanto como equiparado a empresa</mark>).
   2. **Proprietário ou dono de obra de construção civil, quando pessoa física**, em relação a segurado que lhe presta serviço (ex.: PF que contrata mestre de obras e ajudante para reformar a própria casa — CESPE INSS 2015).
   3. **Cooperativa, associação ou entidade de qualquer natureza ou finalidade**, inclusive a **missão diplomática** e a **repartição consular de carreiras estrangeiras**.
   4. **Operador portuário e Órgão Gestor de Mão de Obra — OGMO** (`RPS, art. 12, parágrafo único, III`).

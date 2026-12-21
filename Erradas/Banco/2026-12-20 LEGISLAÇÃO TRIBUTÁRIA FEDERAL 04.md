@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "avançado"
 lote: "SM6"
-situacao: ainda errando
-volta_em: 2026-12-21
+situacao: acertou depois
+volta_em: 2026-12-25
 erros_heading: 1
 ---
 # repartição 30% Estado, 70% Município

@@ -1,6 +1,6 @@
 # Erros · Direito Previdenciário
 
-Gerado por `python3 PY/learnkit-erros.py` em 20/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 21/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-361573935
 T | 08/12 11:12 · cobertura = riscos, atendimento = pessoas; seletividade = escolha, distributividade = entrega |
@@ -45,16 +45,6 @@ O | (C) O segurado facultativo deixou de existir com a Constituição de 1988. |
 O | (D) O trabalhador avulso existe somente na atividade portuária, com intermediação do OGMO. |
 O | (E) Somente trabalhadores subordinados são segurados obrigatórios. |
 I | Você marcou C; gabarito B. O segurado especial é segurado obrigatório, mas só o rural que preenche os requisitos (área, regime de economia familiar, sem empregados permanentes); o rural com empregados permanentes ou acima de 4 módulos é contribuinte individual. O segurado facultativo continua existindo: a universalidade abriu a previdência a quem não exerce atividade remunerada, justamente por meio dele. Fonte: P2 - Direito Previdenciário.md, Segurado especial (Lei 8.212, art. 12, VII) e Princípios (universalidade, abertura ao facultativo); FGV ATRFB 2023, Q37. [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]] |
-
-^learnkit-593942480
-T | 19/12 21:09 · 4 módulos só para agropecuária; seringueiro sem limite |
-MCQ | João, residente em imóvel rural, trabalha com a família, sem empregados, como seringueiro em área de 10 módulos fiscais, seu principal meio de vida. Maria, vizinha, explora agropecuária em área de 6 módulos fiscais, nas mesmas condições. Quanto ao enquadramento como segurado especial: |
-A | (A) somente João pode ser segurado especial. |
-O | (B) somente Maria pode ser segurada especial. |
-O | (C) ambos podem, pois o regime de economia familiar dispensa limite de área. |
-O | (D) nenhum pode, pois o limite de 4 módulos fiscais vale para qualquer atividade rural. |
-O | (E) ambos podem, desde que contribuam como facultativos. |
-I | Você marcou E; gabarito A. Causa: chute. O limite de 4 módulos fiscais vale para a atividade agropecuária; o seringueiro ou extrativista vegetal que faz disso o principal meio de vida é segurado especial sem limite de área. João (10 módulos, seringueiro) é; Maria (6 módulos, agropecuária) não é. Contribuir como facultativo não cria a condição de especial: só serve para benefício acima do mínimo. Fonte: P2 - Direito Previdenciário.md:1402 (Lei 8.212, art. 12, VII, a, 1 e 2). [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]] |
 
 ^learnkit-939772224
 T | 19/12 21:43 · 40% ou 20%, a multa do FGTS nunca integra |
@@ -116,15 +106,6 @@ O | (D) R$ 26.950. |
 O | (E) R$ 2.000. |
 I | Você marcou C; gabarito A. Causa: chute. Cota patronal: 20% × (100.000 + 10.000) = R$ 22.000, sobre empregados e contribuintes individuais. GILRAT: 2% × 1,0 × 100.000 = R$ 2.000, só sobre empregados e avulsos. Total R$ 24.000. R$ 24.200 é o erro de pôr os R$ 10.000 do CI também na base do GILRAT. Fonte: P2 - Direito Previdenciário.md:1834-1842 (Lei 8.212, art. 22, I, II e III). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
 
-T | 20/12 09:44 · limite de 4 módulos só na agropecuária; seringueiro sem limite |
-MCQ | Joana é seringueira e vive dessa atividade com a família, numa área de 6 módulos fiscais. Antônio planta milho em regime de economia familiar, sem empregados, numa área de 5 módulos fiscais. Assinale a afirmativa correta quanto à condição de segurado especial. |
-A | (A) Joana pode ser segurada especial, porque para o seringueiro não há limite de área; Antônio não, porque passou de 4 módulos fiscais. |
-O | (B) Os dois podem ser segurados especiais, porque o regime de economia familiar dispensa limite de área. |
-O | (C) Nenhum dos dois pode ser segurado especial, porque o limite de 4 módulos fiscais vale para qualquer atividade rural. |
-O | (D) Antônio pode ser segurado especial; Joana não, porque o extrativista vegetal é contribuinte individual. |
-O | (E) Os dois são segurados facultativos, porque nenhum tem empregados. |
-I | Você marcou B; gabarito A. Causa: não sabia. O regime de economia familiar **não dispensa** o limite de área: na atividade **agropecuária** o produtor só é segurado especial em área de até 4 módulos fiscais. O seringueiro e o extrativista vegetal que vivem principalmente dessa atividade não têm teto: sem limite de área. Por isso Joana (6 módulos, seringueira) entra e Antônio (5 módulos, milho) fica de fora. A (B) erra ao estender a ausência de limite à agropecuária. Fonte: MATERIAS/P2 - Direito Previdenciário.md:1403 e 1506; Lei 8.212/1991, art. 12, VII, a, 1 e 2. [[P2 - Direito Previdenciário#Segurado especial: quem é, regime de economia familiar e os limites de 120 (Lei 8.212/1991, art. 12, VII e §§ 1º, 7º, 8º e 12)]] |
-
 T | 20/12 12:37 · empregador informa vínculo e remunerações |
 MCQ | Renata é professora empregada de uma faculdade particular e quer pedir aposentadoria ao INSS. Ao reunir os documentos, descobriu falhas no recolhimento das contribuições desse vínculo. Nesse contexto hipotético, é correto afirmar que: |
 A | (D) o empregador deve informar à Previdência Social o vínculo de Renata e as remunerações dela, na forma da legislação. |
@@ -178,3 +159,12 @@ O | (B) a direção do SUS é nacional e única para todas as esferas de governo
 O | (C) os agentes comunitários de saúde são admitidos pela União por concurso público nacional. |
 O | (D) os percentuais mínimos dos Estados e Municípios são fixados por lei ordinária anual. |
 I | Você marcou C; gabarito E. Causa: não sabia. A União aplica no mínimo 15% da receita corrente líquida (CF, art. 198, § 2º, I). Os agentes comunitários são admitidos pelos gestores locais do SUS por processo seletivo público (§ 4º), não pela União nem por concurso nacional. A direção é única em cada esfera, não nacional para todas; os mínimos de Estados e Municípios vêm de lei complementar. Fonte: P2 - Direito Previdenciário.md:200–205 (CF, art. 198, §§ 2º a 4º). [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] |
+
+T | 21/12 11:21 · CI que contrata segue CI e também é equiparado a empresa |
+MCQ | Marcos é advogado autônomo e contratou uma secretária. Lúcia, pessoa física, contratou um pedreiro para reformar a própria casa. Carla contratou uma empregada que trabalha três dias por semana em sua residência. Diante desse cenário, **é correto afirmar** que: |
+A | (B) Marcos e Lúcia equiparam-se a empresa; Carla é empregadora doméstica, e não equiparada. |
+O | (A) só pessoa jurídica pode ser empresa ou equiparada, por isso nenhum dos três se equipara. |
+O | (C) os três equiparam-se a empresa, porque todos remuneram quem lhes presta serviço. |
+O | (D) Carla equipara-se a empresa; Lúcia, não, porque a obra é na própria casa. |
+O | (E) Marcos deixa de ser contribuinte individual quando passa a equiparar-se a empresa. |
+I | Você marcou E; gabarito B. Causa: exceção. Equiparar-se a empresa soma uma obrigação, não troca de categoria: o advogado autônomo que contrata segue contribuinte individual pelo que ganha e passa a recolher como equiparado a empresa pela secretária. **(E)** troca a soma por substituição. Lúcia (PF dona de obra) também se equipara; Carla, empregadora doméstica, não é empresa nem equiparada. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:1727`, `:1728` e `:1733` · Lei 8.212/1991, art. 15, parágrafo único. [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]] |

@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 21/12
+
+> [!question]- 21/12/2026 · P1 - Administração Geral · TAP na iniciação autoriza o projeto; EAP é do planejamento (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> ==TAP== na ==iniciação==: autoriza o projeto, nomeia o gerente, resume necessidade e produto. ==EAP== e ==plano de gerenciamento== no ==planejamento==: decompõem e organizam o trabalho de um projeto já autorizado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Documento | Pergunta que responde | Grupo |
+> > | --- | --- | --- |
+> > | Termo de Abertura | o projeto existe? quem gerencia? | iniciação |
+> > | EAP | quais entregas, decompostas? | planejamento |
+> > | Plano de gerenciamento | como será gerenciado? | planejamento |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Administração Geral#Partes interessadas, áreas de conhecimento e grupos de processos]] — `MATERIAS/P1 - Administração Geral.md:4902` e `:4903` · FGV 2023 ATRFB (Gerais) Q46
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P1 - Administração Geral · TAP é o documento da iniciação (análise enxuta do lote SM2 da /simulado)
