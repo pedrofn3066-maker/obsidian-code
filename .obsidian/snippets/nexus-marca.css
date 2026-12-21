@@ -1,0 +1,253 @@
+/* Nexus — paleta da marca no visual do cofre (21/12/2026, v2).
+   A paleta dos posts do Instagram (Detalhes/Divulgação/marca/Marca Nexus.md):
+   off-white claro dominante, azul-noite no texto, roxo como cor de ação
+   (bem presente) e laranja forte só em pontos. Mexe só na aparência; as
+   notas não mudam. Para voltar, desligue "nexus-marca" em
+   Aparência → Trechos de CSS.
+
+   v2: off-white mais claro (era #F4F3EE no fundo todo, ficou pesado);
+   roxo nos links, títulos h3, nota aberta, botão e barras do painel;
+   laranja mais vivo na aba, na nota aberta, no cursor e no número de alerta.
+
+   Como funciona: o tema AnuPpuccin tira as cores de poucos tokens --ctp-*
+   (triplas RGB); o painel do 00 INÍCIO usa --rfb-* e --nx-* do painel.css.
+   Este trecho troca esses tokens. Os seletores repetem a classe do modo
+   para vencer branco.css, foco-energia.css e painel.css sem depender da
+   ordem de carregamento. */
+
+/* ---------- Paleta ---------- */
+body {
+  --nxm-papel: #FAF9F6;        /* fundo da nota: off-white leve */
+  --nxm-lateral: #F3F1EB;      /* barras laterais */
+  --nxm-card: #FFFFFF;
+  --nxm-borda: #E7E3D9;
+  --nxm-noite: #101629;        /* texto */
+  --nxm-cinza: #5C6072;        /* texto secundário */
+  --nxm-roxo: #6F3BD0;         /* ação */
+  --nxm-roxo-forte: #5A2BB8;   /* hover e texto roxo pequeno */
+  --nxm-lavanda: #EFE9FC;      /* fundo roxo suave */
+  --nxm-lavanda-borda: #D9CCF6;
+  --nxm-laranja: #E5683A;      /* ponto de atenção */
+  --nxm-laranja-suave: #FCE9E1;
+  --nxm-ouro: #C9A44C;
+  --nxm-ouro-texto: #7A5C14;
+  --nxm-serifa: "New York", "Iowan Old Style", "Charter", Georgia, serif;
+}
+
+/* ---------- Modo claro ---------- */
+body.theme-light.theme-light.theme-light {
+  --ctp-base: 247, 246, 241 !important;      /* #F7F6F1  fundo da nota */
+  --ctp-mantle: 236, 234, 226 !important;    /* #ECEAE2  barras laterais */
+  --ctp-crust: 228, 225, 216 !important;
+  --ctp-surface0: 222, 218, 207 !important;  /* #DEDACF  bordas */
+  --ctp-surface1: 233, 230, 222 !important;
+  --ctp-surface2: 214, 209, 198 !important;
+  --ctp-overlay0: 186, 183, 175 !important;
+  --ctp-overlay1: 142, 144, 153 !important;
+  --ctp-overlay2: 92, 96, 114 !important;
+  --ctp-text: 16, 22, 41 !important;         /* #101629 */
+  --ctp-subtext0: 92, 96, 114 !important;    /* #5C6072 */
+  --ctp-subtext1: 58, 63, 85 !important;
+  --ctp-accent: 111, 59, 208 !important;     /* #6F3BD0 */
+
+  /* moldura (faixa de cima) em azul-noite, como o post escuro */
+  --anp-colorful-frame-color: 16, 22, 41 !important;
+  --colorful-icon-color: #F4F3EE !important;
+  --colorful-icon-color-alt: #AEB4CC !important;
+
+  /* títulos */
+  --h1-color: var(--nxm-noite) !important;
+  --h2-color: var(--nxm-noite) !important;
+  --h3-color: var(--nxm-roxo) !important;
+  --h4-color: var(--nxm-ouro-texto) !important;
+  --h5-color: var(--nxm-cinza) !important;
+  --h6-color: var(--nxm-cinza) !important;
+
+  /* negrito e tabelas (foco-energia.css) */
+  --fe-bold: var(--nxm-noite);
+  --fe-t-border: #DEDACF;
+  --fe-t-head-bg: #F3F1EB;
+  --fe-t-head-text: #101629;
+  --fe-t-head-line: #6F3BD0;
+  --fe-t-sep: #ECE9E1;
+  --fe-t-text: #1E2438;
+  --fe-t-first-bg: #F6F2FD;
+  --fe-t-first-text: #5A2BB8;
+  --fe-t-first-line: #E3D9F8;
+  --fe-t-row: #FFFFFF;
+  --fe-t-row-alt: #FBFAF7;
+  --fe-t-hover: #F3EEFC;
+
+  /* painel do 00 INÍCIO (painel.css) */
+  --nx-card: #FFFFFF;
+  --nx-borda: #DEDACF;
+  --nx-forte: #101629;
+  --nx-cheio: #6F3BD0;
+  --nx-vazio: #ECE9E1;
+  --rfb-acento: #6F3BD0;
+  --rfb-acento-suave: #EFE9FC;
+  --rfb-alerta: #E5683A;
+  --rfb-ambar: #C9A44C;
+  --rfb-trilho: #ECE9E1;
+  --rfb-texto2: #5C6072;
+
+  --nxm-ponto: var(--nxm-laranja);
+  --nxm-acao: var(--nxm-roxo);
+  --nxm-acao-forte: var(--nxm-roxo-forte);
+  --nxm-acao-fundo: var(--nxm-lavanda);
+}
+
+/* ---------- Modo escuro: a versão noite dos posts ---------- */
+body.theme-dark.theme-dark.theme-dark {
+  --ctp-base: 16, 22, 41 !important;
+  --ctp-mantle: 12, 17, 34 !important;
+  --ctp-crust: 8, 12, 26 !important;
+  --ctp-surface0: 46, 56, 98 !important;
+  --ctp-surface1: 24, 32, 64 !important;
+  --ctp-surface2: 58, 69, 115 !important;
+  --ctp-overlay0: 90, 99, 144 !important;
+  --ctp-overlay1: 128, 136, 172 !important;
+  --ctp-overlay2: 174, 180, 204 !important;
+  --ctp-text: 244, 243, 238 !important;
+  --ctp-subtext0: 174, 180, 204 !important;
+  --ctp-subtext1: 211, 214, 227 !important;
+  --ctp-accent: 191, 166, 250 !important;
+
+  --anp-colorful-frame-color: 12, 17, 34 !important;
+  --colorful-icon-color: #F4F3EE !important;
+  --colorful-icon-color-alt: #AEB4CC !important;
+
+  --h1-color: #F4F3EE !important;
+  --h2-color: #F4F3EE !important;
+  --h3-color: #BFA6FA !important;
+  --h4-color: #E8CB7A !important;
+  --h5-color: #AEB4CC !important;
+  --h6-color: #AEB4CC !important;
+
+  --fe-bold: #FFFFFF;
+  --fe-t-border: #2E3862;
+  --fe-t-head-bg: #182040;
+  --fe-t-head-text: #F4F3EE;
+  --fe-t-head-line: #BFA6FA;
+  --fe-t-sep: #26305A;
+  --fe-t-text: #DADDE8;
+  --fe-t-first-bg: #2C2358;
+  --fe-t-first-text: #D9CBFF;
+  --fe-t-first-line: #3A3170;
+  --fe-t-row: #141B33;
+  --fe-t-row-alt: #172038;
+  --fe-t-hover: #1E2750;
+
+  --nx-card: #182040;
+  --nx-borda: #2E3862;
+  --nx-forte: #F4F3EE;
+  --nx-cheio: #BFA6FA;
+  --nx-vazio: #26305A;
+  --rfb-acento: #BFA6FA;
+  --rfb-acento-suave: #2C2358;
+  --rfb-alerta: #F08A62;
+  --rfb-ambar: #D8B65C;
+  --rfb-trilho: #26305A;
+  --rfb-texto2: #AEB4CC;
+
+  --nxm-ponto: #F08A62;
+  --nxm-acao: #BFA6FA;
+  --nxm-acao-forte: #D9CBFF;
+  --nxm-acao-fundo: #2C2358;
+}
+
+/* ---------- Pastas: um tom só, sem arco-íris ---------- */
+body:is(.theme-light, .theme-dark) .nav-files-container .tree-item {
+  --rainbow-folder-color: var(--ctp-overlay2) !important;
+}
+
+/* ---------- Títulos em serifa, como nos posts ---------- */
+body .inline-title,
+body .markdown-rendered :is(h1, h2),
+body .markdown-source-view.mod-cm6 :is(.HyperMD-header-1, .HyperMD-header-2),
+body .rfb-h {
+  font-family: var(--nxm-serifa) !important;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+body .inline-title { color: var(--h1-color) !important; }
+
+/* ---------- Laranja: só pontos ---------- */
+body .markdown-source-view.mod-cm6 .cm-content { caret-color: var(--nxm-ponto); }
+body .cm-cursor, body .cm-dropCursor { border-left-color: var(--nxm-ponto) !important; border-left-width: 2px !important; }
+/* aba ativa: traço laranja no topo */
+body .workspace-tab-header.is-active { box-shadow: inset 0 3px 0 var(--nxm-ponto) !important; }
+
+/* ---------- Roxo: ação ---------- */
+/* nota aberta no explorador: fundo lavanda, texto roxo, barra laranja */
+body .nav-files-container .tree-item-self.is-active,
+body .nav-file-title.is-active {
+  background-color: var(--nxm-acao-fundo) !important;
+  color: var(--nxm-acao-forte) !important;
+  box-shadow: inset 3px 0 0 var(--nxm-ponto) !important;
+}
+body .nav-files-container .tree-item-self.is-active .tree-item-icon,
+body .nav-file-title.is-active .nav-file-title-content { color: var(--nxm-acao-forte) !important; }
+/* ícones de pasta em roxo discreto */
+body .nav-folder-title .tree-item-icon,
+body .nav-folder-title svg { color: var(--nxm-acao) !important; opacity: .75; }
+
+/* links */
+body .markdown-rendered a.internal-link,
+body .cm-hmd-internal-link,
+body .cm-hmd-internal-link .cm-underline { color: var(--nxm-acao) !important; }
+body .markdown-rendered a.internal-link:hover { color: var(--nxm-acao-forte) !important; }
+body ::selection { background: rgba(var(--ctp-accent), 0.20); }
+
+/* ---------- Painel do 00 INÍCIO ---------- */
+body .rfb-cta { background: var(--nxm-acao) !important; color: #FFFFFF !important; box-shadow: 0 6px 18px -8px rgba(111, 59, 208, .55); }
+body.theme-dark .rfb-cta { color: #101629 !important; }
+body .rfb-pilulas a:hover,
+body .rfb a.kpi:hover { border-color: var(--nxm-acao) !important; color: var(--nxm-acao-forte) !important; }
+body .rfb-fases .seg.atual span { color: var(--nxm-acao-forte); }
+body .rfb .dias span.hoje { outline-color: var(--nxm-ponto); }
+
+/* ---------- Faixa de cima em lavanda (v4) ----------
+   A barra de abas e o topo das laterais ganham uma lavanda clara, com
+   ícones e abas inativas em roxo; a aba ativa continua off-white, com o
+   traço laranja, e o ícone ativo das laterais fica laranja. */
+body.theme-light {
+  --nxm-faixa: #DED3F8;
+  --nxm-faixa-texto: #4A2299;
+  --nxm-faixa-borda: #C9B8F2;
+}
+body.theme-light .workspace-tab-header-container,
+body.theme-light .titlebar {
+  --tab-container-background: var(--nxm-faixa);
+  --titlebar-background: var(--nxm-faixa);
+  background-color: var(--nxm-faixa) !important;
+  border-bottom: 1px solid var(--nxm-faixa-borda) !important;
+}
+body.theme-light .workspace-tab-header-container .clickable-icon,
+body.theme-light .workspace-tab-header-container .workspace-tab-header:not(.is-active) .workspace-tab-header-inner-title,
+body.theme-light .workspace-tab-header-container .workspace-tab-header:not(.is-active) .workspace-tab-header-inner-icon,
+body.theme-light .workspace-tab-header-container .workspace-tab-header:not(.is-active) .workspace-tab-header-inner-close-button {
+  color: var(--nxm-faixa-texto) !important;
+  --icon-color: var(--nxm-faixa-texto);
+}
+body.theme-light .workspace-tab-header-container .clickable-icon:hover,
+body.theme-light .workspace-tab-header-container .workspace-tab-header:not(.is-active):hover .workspace-tab-header-inner {
+  background-color: rgba(111, 59, 208, 0.10) !important;
+}
+/* ícone ativo das laterais (explorador, busca…): laranja sobre branco */
+body.theme-light .mod-left-split .workspace-tab-header.is-active .workspace-tab-header-inner-icon,
+body.theme-light .mod-right-split .workspace-tab-header.is-active .workspace-tab-header-inner-icon {
+  color: var(--nxm-laranja) !important;
+  --icon-color: var(--nxm-laranja);
+}
+body.theme-light .mod-left-split .workspace-tab-header.is-active,
+body.theme-light .mod-right-split .workspace-tab-header.is-active {
+  background-color: rgba(255, 255, 255, 0.75) !important;
+  box-shadow: none !important;
+}
+
+/* cartões do painel com um pouco mais de relevo sobre o fundo (v5) */
+body.theme-light .rfb .kpi, body.theme-light .rfb .caixa,
+body.theme-light .rfb-edital, body.theme-light .rfb-disc {
+  box-shadow: 0 1px 2px rgba(16, 22, 41, 0.05), 0 4px 14px -8px rgba(16, 22, 41, 0.12);
+}
