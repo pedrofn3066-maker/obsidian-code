@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "CD2"
 situacao: ainda errando
 volta_em: 2026-12-18
-erros_heading: 3
+erros_heading: 5
 ---
 # vale para todos os impostos, reais e pessoais
 

@@ -66,6 +66,133 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 21/12
+
+> [!calendar]- 📅 21/12/2026 (5 dúvidas · clique para expandir)
+> > [!question]- 21/12 (caderno do slot, sem hora registrada) · Direito Tributário · FGV (Câmara dos Deputados, Analista Legislativo, 2024, #2849047) — Não afetação da receita de impostos
+> > Em regra geral, é vedada a vinculação de receita decorrente de impostos a órgão, fundo ou despesa, salvo no caso de repartição das receitas tributárias e nas hipóteses expressamente previstas pela Constituição. Acerca dessa matéria, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).
+> >
+> > ( ) Não é permitida a vinculação da receita de impostos para as ações e serviços públicos de saúde ou para a manutenção e desenvolvimento de atividades de ensino.
+> > ( ) O STF definiu ser inconstitucional a criação de fundos atípicos, pelos Estados, ainda que suas receitas não estejam vinculadas a programas governamentais específicos e detalhados.
+> > ( ) É constitucional, segundo o STF, a vinculação de programas de incentivo à cultura a parte da receita de ICMS auferida pelos Estados.
+> >
+> > (A) F – V – V.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">F – F – V.</mark>
+> > (C) V – V – F.
+> > (D) F – V – F.
+> > (E) <mark style="background:#affad1">F – F – F.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A <mark style="background:#fff88f">vinculação de receita de impostos é vedada</mark> (**CF, art. 167, IV**), ressalvadas a repartição (arts. 158 e 159), <span class="g-cond">saúde, ensino e administração tributária</span> e as garantias de ARO.
+> > >
+> > > **1ª (F):** saúde e ensino são justamente exceções expressas. **2ª (F):** o STF julgou **constitucionais** os fundos atípicos do RJ (FEEF e FOT), porque não vinculam receita a programa específico (ADI 5.635, pelo comentário do TEC). **3ª (F):** a cultura **não** é exceção do art. 167, IV; vincular parte do ICMS a programa de cultura foi julgado inconstitucional (pelo comentário do TEC). Você marcou V na 3ª.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Pôr a cultura ao lado de saúde e ensino, como se também fosse exceção à não afetação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Imposto, competências especiais e a não afetação]] — a regra e as exceções; os julgados dos fundos atípicos e da cultura não estão no cofre
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:386` · comentário do TEC (#2849047)
+>
+> > [!question]- 21/12 (caderno do slot, sem hora registrada) · Direito Tributário · FGV (Pref. São José dos Campos, Procurador, 2024, #2772272) — Instrumentos da capacidade contributiva
+> > Considerando o espaço de tributação em que exista a capacidade contributiva, a gradação dos tributos deverá obedecer aos seguintes critérios:
+> >
+> > (A) <mark style="background:#affad1">Progressividade e Seletividade.</mark>
+> > (B) Pessoalidade e Não Confisco.
+> > (C) Isonomia e Proporcionalidade.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Impessoalidade e Essencialidade.</mark>
+> > (E) Necessidade e Igualdade.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Os impostos <mark style="background:#fff88f">serão graduados segundo a capacidade econômica</mark> do contribuinte, sempre que possível (**CF, art. 145, § 1º**). A gradação se faz pela **progressividade** (alíquota cresce com a base) e pela **seletividade** (alíquota varia com a essencialidade do bem).
+> > >
+> > > **(D)** junta "impessoalidade", que contraria o caráter pessoal pedido pelo § 1º, com "essencialidade", que é o critério da seletividade, não o nome do instrumento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] — o § 1º do art. 145; o par progressividade e seletividade como instrumentos não está escrito no cofre
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:917` · comentário do TEC (#2772272)
+>
+> > [!question]- 21/12 (caderno do slot, sem hora registrada) · Direito Tributário · FGV (Câmara dos Deputados, Analista Legislativo, 2024, #2849034) — Alcance da capacidade contributiva
+> > O princípio da capacidade contributiva, em sua plenitude, é um instrumento essencial à justiça tributária e exige que o legislador atue de forma moderada, com o objetivo de permitir ajustes na carga tributária. Com base nessa premissa, analise os itens a seguir.
+> >
+> > I. O princípio da capacidade contributiva pode servir de contraponto ao princípio da progressividade, ao permitir que a lei conceda benefícios em razão de situações individuais que merecem ser tratadas de maneira menos onerosa.
+> > II. Uma lei hipotética, que extinguisse todas as deduções do imposto sobre a renda das pessoas físicas seria considerada inconstitucional, por ofensa ao princípio da capacidade contributiva.
+> > III. Embora de aplicação mais fácil em relação aos impostos diretos, o Supremo Tribunal Federal tem reconhecido que o princípio da capacidade contributiva pode servir de parâmetro para os demais impostos.
+> >
+> > É correto o que se afirma em
+> > (A) I, apenas.
+> > (B) I e II, apenas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">I e III, apenas.</mark>
+> > (D) II e III, apenas.
+> > (E) <mark style="background:#affad1">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Os três itens estão certos. O ponto que você deixou de fora é o **II**: o IR é imposto **pessoal**, e o § 1º do art. 145 manda graduá-lo pela capacidade econômica; tirar **todas** as deduções ignoraria a situação pessoal (filhos, saúde, educação) e, para a banca, ofenderia a capacidade contributiva.
+> > >
+> > > **III** é o <mark style="background:#fff88f">RE 562.045: todos os impostos estão sujeitos à capacidade contributiva</mark>, especialmente os diretos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Item de hipótese extrema ("todas as deduções") que parece exagerado, mas é certo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] — o RE 562.045 está no cofre; a tese das deduções do IRPF não está
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:918` · comentário do TEC (#2849034)
+>
+> > [!question]- 21/12 (caderno do slot, sem hora registrada) · Direito Tributário · FGV (CAGE-RS, Auditor do Estado, 2025, #3228223) — Partidos políticos e a EC 133/2024
+> > No que se refere à imunidade dos partidos políticos e de suas fundações, assinale a afirmativa **correta**.
+> >
+> > (A) A imunidade dos partidos e de suas fundações estende-se a todas as sanções de natureza tributária.
+> > (B) Os partidos políticos e suas fundações são imunes em relação a quaisquer tributos, por expressa determinação constitucional.
+> > (C) <mark style="background:#affad1">A partir da Emenda Constitucional no 133/2024, os processos que discutem infrações tributárias, exceto as previdenciárias, devem ser extintos, independentemente da fase processual em que se encontrem.</mark>
+> > (D) Os partidos políticos, por serem entidades de direito público, não fazem jus a qualquer programa de recuperação fiscal.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">O benefício concedido pela imunidade dos partidos políticos não alcança os processos de prestação de contas eleitorais e anuais.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A **EC 133/2024, art. 4º, § 1º**, estende a imunidade dos partidos a <mark style="background:#fff88f">todas as sanções tributárias, exceto as previdenciárias</mark>, e manda extinguir os processos em qualquer fase.
+> > >
+> > > **(E)** contraria o texto: o § 1º diz expressamente que alcança os valores **inclusive** dos processos de prestação de contas eleitorais e anuais. **(A)** esquece a ressalva previdenciária. **(B)** a imunidade é só de **impostos**. **(D)** partido é pessoa jurídica de direito privado.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Cobrar emenda recente pela ressalva ("exceto as previdenciárias") e pelo alcance ("inclusive prestação de contas").
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] — já estava no cofre (callout da CAGE-RS 2025)
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1112` · comentário do TEC (#3228223)
+>
+> > [!question]- 21/12 (caderno do slot, sem hora registrada) · Direito Tributário · FGV (RFB, Auditor-Fiscal, 2023, #2347126) — Imunidade recíproca: estatal concorrencial e taxa
+> > Instituição financeira pública que atua em regime de livre concorrência, estruturada como empresa pública federal, foi surpreendida com a cobrança feita diretamente a ela, por parte do Município Alfa, de IPTU e de taxa de coleta domiciliar de lixo sobre imóvel de propriedade da União arrendado por tal empresa pública e onde se encontra sua sede nacional. Acerca desse cenário, assinale a afirmativa correta.
+> >
+> > (A) O IPTU não poderia ser cobrado diretamente de tal empresa, em razão da imunidade tributária recíproca de que gozam as empresas públicas federais.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">O IPTU não poderia ser cobrado diretamente de tal empresa, uma vez que a União, proprietária do imóvel, é ente federado que goza de imunidade tributária.</mark>
+> > (C) O IPTU poderia ser cobrado diretamente de tal empresa, desde que mediante previsão no contrato de arrendamento celebrado entre a União e a empresa pública federal.
+> > (D) A taxa de coleta de lixo domiciliar não poderia ser cobrada diretamente de tal empresa, por ser a União, proprietária do imóvel, ente federado que goza de imunidade tributária.
+> > (E) <mark style="background:#affad1">A taxa de coleta de lixo domiciliar poderia ser cobrada diretamente da União, proprietária do imóvel.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A imunidade recíproca <mark style="background:#fff88f">não alcança taxas</mark> (**ADI 2.024; RE 364.202**): a União proprietária pode ser cobrada da taxa de lixo.
+> > >
+> > > **(B)** erra no IPTU: imóvel público cedido a quem explora atividade econômica **paga IPTU** (**Tema 437, RE 601.720**), e o banco público em livre concorrência não é imune. **(A)** e **(D)** estendem a imunidade a quem não tem ou a taxa. **(C)** a cobrança não depende do contrato.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tributo | Quem é cobrado | Por quê |
+> > > | --- | --- | --- |
+> > > | IPTU | a empresa pública arrendatária | Tema 437: imóvel público com atividade econômica |
+> > > | Taxa de lixo | a União pode ser cobrada | recíproca não alcança taxas |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] — já estava grifado (não alcança taxas)
+> > > **Fonte:** cofre `MATERIAS/P2 - Direito Tributário.md:1010` e `:1079` (sem comentário do TEC nesta questão)
+
 ### 20/12
 
 > [!calendar]- 📅 20/12/2026 (2 dúvidas · clique para expandir)

@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 3
+erros_heading: 5
 ---
 # SV 52: imune ao IPTU o imóvel alugado, não ao ISS do locatário
 
