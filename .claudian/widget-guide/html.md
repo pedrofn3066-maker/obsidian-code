@@ -14,10 +14,14 @@ Use these classes first. They work while the widget streams, follow the chat the
 
 - `w-card` groups controls in a panel. Separate sections with `<hr>`. `w-row` spaces items across a wrapping row. `w-grid` fits as many columns as the width allows.
 - Use `w-hero` for one main number, `w-metric` for inline values and `w-caption` for labels or context.
-- `w-control` makes a slider or select full width. Use `w-button` for the primary action. A plain button inside `w-card` has a quieter style.
+- `w-control` styles a native text input, textarea, slider or select. Use native checkboxes and radio buttons or a checkbox with `w-switch`. Always provide a label. Use `w-button` for one primary action. Plain buttons inside `w-card` are secondary.
+- `w-tabs` turns direct `<section data-tab="Name">` children into a segmented control (`w-segments`). Use short unique names and label the group with `aria-label`.
+- `w-table` aligns the first column left and other columns right. Use native `<details><summary>…</summary>…</details>` for optional detail.
+- `w-badge` marks a short status. `w-callout` highlights a note. Set `data-tone` to `success`, `warning` or `danger` only when the meaning is clear. A drop in cost can be good.
+- `w-diagram` gives inline SVG rectangles, paths, lines and labels theme colors.
+- Helpers generate `w-number` for an editable value and `w-item`, `w-track` and `w-stack` for comparison rows. Let the helpers create these elements.
 - `w-bar` highlights one share against a neutral track. Set its only child's width to that percentage and label both parts in text, highlighted share first.
-- `w-tabs` groups direct `<section data-tab="Name">` children into switchable views. Give each a short unique name.
-- `w-plot` reserves space for a chart. Put only the canvas inside.
+- `w-plot` reserves space for a chart. Put only the canvas inside. Doughnuts generate an interactive `w-legend` below it.
 
 ## Make the answer easy to see
 
@@ -34,6 +38,7 @@ Use the supplied light or dark theme by default. If the reader requests specific
 
 | Variable | Use |
 |---|---|
+| `--radius` | Obsidian corner radius. Fall back to 8px. |
 | `--text`, `--text-muted`, `--text-faint` | Main text, supporting labels, nonessential hints |
 | `--surface` | Opaque fill for panels and tooltips |
 | `--surface-raised` | Table stripes and grouped areas |
@@ -48,4 +53,4 @@ In scripts, read them with `getComputedStyle(document.documentElement).getProper
 
 - Height follows content up to 2000 px. Aim for 200–500 px for most widgets. Keep content in normal flow so the frame measures it. Avoid page heights based on `vh`, `100%` or `innerHeight`. Floating details may clip at the edges.
 - Keep data and scripts inline. Use `data:` for small images. The sandbox has no access to the Vault, Obsidian or chat. Avoid network requests, external assets, storage, cookies, frames, links, navigation, dialogs, downloads, form submission, `eval` and `new Function`.
-- Check IDs, units, long labels and extreme inputs. Script errors appear below the widget. Changing the theme or font size, moving to a pop-out or scrolling away in a long chat can reset the widget. Choose defaults that work on every load. Interactions stay local and cannot send results back to you.
+- Check IDs, units, long labels and extreme inputs. Script errors appear below the widget. Built-in tabs and calculator inputs survive frame reloads while mounted. Custom scripts start over. Choose defaults for every load. The reader can reset a widget to its defaults. Keep results in visible text. The widget cannot send messages or write notes.
