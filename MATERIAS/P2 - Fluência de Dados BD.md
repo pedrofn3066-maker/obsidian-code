@@ -3,7 +3,7 @@ disciplina: Fluência de Dados BD
 bloco: Fluência de Dados
 revisado:
 prova: I
-peso: 2
+peso: 1
 pontos: 0
 origem: CE 2026 (novidade FCC)
 prioridade: importante
@@ -54,11 +54,8 @@ cssclasses:
 - [ ] Ferramentas de BI e Visualização de Dados [dom:: 0] [peso:: 3.2]
 - [ ] Fundamentos e Princípios da Ciência de Dados [dom:: 4] [peso:: 3.0]
 
-> **Zero na âncora BA 2019** — disciplina nova, introduzida pela FCC em CE 2026  Prioridade: **importante**
-
-A grande novidade dos editais fiscais recentes. Substitui a antiga "Noções de Informática" por algo bem mais próximo do trabalho real de um auditor: análise de dados aplicada à seleção de contribuintes e ao cruzamento de informações fiscais.
-
-Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso, concorrência sem repertório, e conteúdo que dialoga direto com Estatística e Auditoria.#
+> **Edital RFB 2026 (FGV): Fluência em Dados tem 10 questões · peso 1 · 10 pontos (Módulo I)**
+> A disciplina está dividida em [[P2 - Fluência de Dados BD]], [[P2 - Fluência de Dados CD]] e [[P2 - Tecnologia da Informação]].
 
 ---
 
@@ -254,8 +251,6 @@ O projeto de banco de dados representa a estrutura em três níveis de abstraç�
 > - FGV, AL-MT 2013 → modelo abstrato independente de SGBD = conceitual (gab. B) (p. 112).
 
 ## - Organização de Arquivos e Métodos de Acesso
-- [ ] status [dom:: 2] [peso:: 3]
-## - Recuperação de Dados em SGBDs
 - [ ] status [dom:: 2] [peso:: 3]
 ## - Transações (Locks, ACID, etc.)
 - [ ] status [dom:: 1] [peso:: 3]
@@ -1048,7 +1043,7 @@ _O OLAP (On-Line Analytical Processing) é uma ferramenta de análise de dados u
 → Enquanto o **OLTP (On-Line Transaction Processing)** é voltado para **transações rotineiras** e rápidas, como inserir, atualizar ou excluir registros, o **OLAP** é voltado para **consultas e análises estratégicas**, sem alterar os dados originais.  
 → Assim, OLTP = operação do dia a dia; OLAP = tomada de decisão._
 
-Em resumo → **OLAP = análise estratégica, modelo multidimensional e foco gerencial** → **OLTP = execução operacional, modelo relacional e foco transacional.
+Em resumo → **OLAP = análise estratégica, modelo multidimensional e foco gerencial** → **OLTP = execução operacional, modelo relacional e foco transacional**.
 
 O OLAP se divide em três principais tipos quanto ao **armazenamento**:  
 → **MOLAP:** usa bancos multidimensionais → desempenho alto, mas pouca escalabilidade.  
@@ -2093,8 +2088,8 @@ UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#- Conceitos e Fundamentos de Modelo Relacional;|Conceitos e Fundamentos de Modelo Relacional]]: a diferença `PRIMARY KEY` × `UNIQUE` (a primária não aceita NULL) foi cobrada pela IBAM Guarulhos Q37; o PDF diz o mesmo (a primária equivale a UNIQUE + NOT NULL).
 > - [[P2 - Fluência de Dados BD#1.6 AS REGRAS DE CODD|Regras de Codd]]: a #5 (sublinguagem de dados abrangente: definição de dados, visões, manipulação, restrições de integridade) e a #10 (integridade definida na linguagem relacional, não nos programas).
-> - [[P2 - Fluência de Dados BD#- Sublinguagens SQL (DDL, DML, DQL, DCL e DTL)|Sublinguagens SQL]]: heading ainda vazio (o PDF desse tema veio em branco). O PDF de Catálogo chama `CREATE TABLE` e `DROP INDEX` de comandos DDL.
-> - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção|SQL: consulta, agregação, junção]]: heading sem corpo; as consultas ficaram neste heading.
+> - [[P2 - Fluência de Dados BD#- Sublinguagens SQL (DDL, DML, DQL, DCL e DTL)|Sublinguagens SQL]]: o PDF de Catálogo chama `CREATE TABLE` e `DROP INDEX` de comandos DDL.
+> - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção|SQL: consulta, agregação, junção]]: as junções (JOIN); as consultas ficaram neste heading.
 > - [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)|Modelo Entidade-Relacionamento]]: a tabela LIVRO, com chave primária composta, é a entidade fraca Livro do MER.
 > - [[P2 - Fluência de Dados BD#- Catálogo e Dicionário de Dados|Catálogo e Dicionário de Dados]]: os comandos DDL (CREATE, DROP) são registrados no catálogo pelo SGBD.
 

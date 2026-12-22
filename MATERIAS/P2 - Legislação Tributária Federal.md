@@ -8,7 +8,6 @@ pontos: 24
 pontos_2023: 8
 origem: RFB 2023 (FGV)
 prioridade: crítico
-status: esqueleto
 cssclasses:
   - estudo
 ---
@@ -17,11 +16,8 @@ cssclasses:
 
 ## Cobrança na prova (RFB 2023, FGV)
 
-> **8 questões de 140** em Legislação Tributária, no Módulo II (tarde) da prova de Auditor-Fiscal da Receita Federal de 19/03/2023 (FGV). Segundo o Gran Cursos, todos os itens valeram 1 ponto (não conferido no edital). Peso é hipótese até o edital de 2026 sair.
-> Prioridade: **crítico**
-
-> [!todo] Nota em esqueleto (criada em 05/12/2026)
-> Os headings abaixo seguem os capítulos do material em `inbox/RFB/Legislacao-Tributaria-Federal/` (texto extraído em `.vault-meta/pdf-md/RFB/Legislacao-Tributaria-Federal/`) e são provisórios até o edital. O conteúdo entra tópico a tópico pelo `/absorver-pdf`, com a tabela de distribuição aprovada antes de gravar.
+> **Edital RFB 2026 (FGV): 12 questões · peso 2 · 24 pontos (Módulo II)**
+> Na prova de 2023 foram 8 de 140 questões.
 
 ---
 
@@ -77,7 +73,7 @@ cssclasses:
 
 - **Instituir** o IPI exige lei, sem exceção (CF, art. 150, I). Já as **alíquotas** podem ser alteradas pelo Poder Executivo, nas condições e limites da lei (CF, art. 153, § 1º), por **decreto do Presidente da República** (ex. do PDF: o Decreto 8.070/2013 reduziu a zero a alíquota de "outros açúcares de cana") (p. 6).
 - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Só a alíquota</mark>: a **base de cálculo** só muda por lei (p. 6).
-- **Limites (RIPI, art. 69; DL 1.199/1971, art. 4º):** para atingir objetivos de política econômica, mantida a seletividade, ou para corrigir distorções, o Executivo pode <mark><mark style="background:rgba(255,0,0,0.25)">reduzir até zero</mark></mark> ou <mark>majorar até 30 unidades percentuais</mark> sobre o percentual da TIPI. Acima disso, só por ato do Legislativo (p. 6–7).
+- **Limites (RIPI, art. 69; DL 1.199/1971, art. 4º):** para atingir objetivos de política econômica, mantida a seletividade, ou para corrigir distorções, o Executivo pode <mark style="background:rgba(255,0,0,0.25)">reduzir até zero</mark> ou <mark>majorar até 30 unidades percentuais</mark> sobre o percentual da TIPI. Acima disso, só por ato do Legislativo (p. 6–7).
 - A referência é a **TIPI vigente**: o art. 69, parágrafo único, ainda cita a TIPI do Decreto 4.070/2001, mas a tabela em vigor foi aprovada pelo **Decreto 11.158/2022**, com alterações posteriores (p. 7).
 
 > [!quote]- Texto literal: RIPI, art. 69 (Planalto, vigente)
@@ -219,7 +215,7 @@ cssclasses:
   3. **governo estrangeiro ou organismo internacional** <mark style="background:rgba(255,0,0,0.25)">de que o Brasil seja membro</mark>, para entrega no País à ordem do comprador.
 - **Outras exportações sem saída (art. 19, § 3º)**, às quais se aplica o regime do pagamento a prazo do § 2º (p. 16–17): produto (I) totalmente incorporado a **bem no País de propriedade do comprador estrangeiro**, inclusive em admissão temporária sob responsabilidade de terceiro; (II) entregue a **órgão público** (direta, autárquica ou fundacional, de qualquer ente) por **licitação internacional**; (III) entregue em consignação a empresa de **loja franca**; (IV) entregue no País: (a) a **subsidiária ou coligada**, como **brinde** a fornecedores e clientes; (b) a terceiro, em **substituição de produto exportado defeituoso**; (c) a **missão diplomática**, repartição consular permanente ou organismo internacional, ou a integrante estrangeiro; (d) para incorporação a **plataforma de petróleo e gás** <mark style="background:rgba(255,0,0,0.25)">contratada por empresa do exterior</mark>; (e) para incorporação a produto **aeronáutico** industrializado no País por encomenda de empresa estrangeira; (f) em **admissão temporária de aeronaves**, por conta do comprador estrangeiro; (g) ao **Ministério da Defesa**, para produto de defesa nacional decorrente de acordo internacional. Fio comum: sempre há um elemento estrangeiro (p. 17).
 - **Pagamento a prazo** (art. 19, § 2º): os efeitos fiscais e cambiais nascem na **contratação**, <mark>sob condição resolutória</mark>, e se aperfeiçoam com o recebimento integral; sem pagamento, os efeitos se desfazem desde a origem (p. 17).
-- **Por conta e ordem (art. 19-A):** para efeitos fiscais, considera-se exportador o **<mark style="background:rgba(255,0,0,0.25)">produtor ou revendedor contratante</mark>**, como se a mercadoria saísse dele imune, desde que a exportação ocorra em <mark><mark style="background:rgba(255,0,0,0.25)">30 dias da contratação</mark></mark> da exportadora por conta e ordem. Data da exportação = data da **declaração de exportação** <mark style="background:rgba(255,0,0,0.25)">apresentada pela exportadora</mark> (p. 15).
+- **Por conta e ordem (art. 19-A):** para efeitos fiscais, considera-se exportador o **<mark style="background:rgba(255,0,0,0.25)">produtor ou revendedor contratante</mark>**, como se a mercadoria saísse dele imune, desde que a exportação ocorra em <mark style="background:rgba(255,0,0,0.25)">30 dias da contratação</mark> da exportadora por conta e ordem. Data da exportação = data da **declaração de exportação** <mark style="background:rgba(255,0,0,0.25)">apresentada pela exportadora</mark> (p. 15).
 
 > [!quote]- Texto literal: RIPI, arts. 19 e 19-A (Planalto, vigente)
 > Art. 19. A exportação de produtos nacionais sem que tenha ocorrido a sua saída do território brasileiro somente será admitida, com a produção de todos os efeitos fiscais e cambiais, quando o pagamento for efetivado em moeda nacional ou estrangeira de livre conversibilidade e a venda for realizada para (Lei nº 9.826, de 23 de agosto de 1999, art. 6º): (Redação dada pelo Decreto nº 10.668, de 2021)
@@ -1184,7 +1180,7 @@ cssclasses:
 
 - O que a CF veda é a tributação **com efeito de confisco**: carga tão pesada que pareça punição ou que tire o mínimo necessário à sobrevivência. Confisco propriamente dito é pena (perdimento, CF, art. 5º, XLVI, b), e tributo não é sanção de ato ilícito (CTN, art. 3º) (p. 6).
 - "Efeito confiscatório" é **conceito indeterminado**: <mark style="background:rgba(255,0,0,0.25)">a CF não fixa limite</mark> (p. 7).
-- **STF:** afere-se pela <mark>totalidade da carga tributária</mark> do contribuinte, num período, <mark><mark style="background:rgba(255,0,0,0.25)">perante a mesma pessoa política</mark></mark>. Para o IR: todo o ônus que o contribuinte suporta **perante a União** (p. 7).
+- **STF:** afere-se pela <mark>totalidade da carga tributária</mark> do contribuinte, num período, <mark style="background:rgba(255,0,0,0.25)">perante a mesma pessoa política</mark>. Para o IR: todo o ônus que o contribuinte suporta **perante a União** (p. 7).
 - <mark style="background:rgba(255,0,0,0.25)">⚠️ Não se somam tributos de entes diferentes, nem se olha o IR isolado</mark> (p. 7).
 
 > [!quote]- Texto literal: CF, art. 150, IV (Planalto, vigente)
@@ -5131,7 +5127,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > [!info]- Ponte
 > - [[#IRPJ: lucro real — obrigados e opção (RIR/2018, art. 257)]]: quem goza de isenção ou redução é obrigado ao lucro real.
 > - [[#IRPJ: isenções (RIR/2018, arts. 184 a 192 e 861)]]: o Prouni também usa o lucro da exploração.
-> - [[P2 - Legislação Aduaneira]]: ZPE e ZFM do lado aduaneiro (Nota 05).
+> - [[P2 - Legislação Aduaneira]]: ZPE e ZFM do lado aduaneiro.
 
 ### IRPJ: deduções do imposto devido — adicional intocável, PAT, Empresa Cidadã e fundos (RIR/2018, arts. 625 e 641 a 651)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -6769,7 +6765,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - **Contribuinte (art. 12, p. 9):** o <mark>comprador</mark> da moeda estrangeira, nas transferências **para** o exterior (remessa); o <mark>vendedor</mark>, nas transferências **do** exterior (ingresso). Transferência financeira = pagamentos e recebimentos em moeda estrangeira, **qualquer que seja a forma de entrega e a natureza** da operação (p. u.).
 - **Responsável (art. 13):** a **instituição autorizada a operar em câmbio** cobra e recolhe.
 - **Base (art. 14; CTN, art. 64, II; p. 11):** o montante em **moeda nacional** recebido, entregue ou posto à disposição, correspondente ao valor da operação em moeda estrangeira. Exemplo do PDF: empresa que compra dólares para pagar um serviço no exterior numa operação de R$ 50.000 → base de R$ 50.000.
-- **Alíquota máxima (art. 15, fora do PDF):** <mark>25%</mark> (Lei 8.894/1994, art. 5º). As alíquotas reduzidas do art. 15-B vão para o lote B.
+- **Alíquota máxima (art. 15, fora do PDF):** <mark>25%</mark> (Lei 8.894/1994, art. 5º). As alíquotas reduzidas estão em [[#IOF-câmbio: alíquotas do art. 15-B e isenções do art. 16]].
 - **Cobrança e recolhimento (art. 17):** cobra-se na data da **liquidação**; recolhe-se até o 3º dia útil subsequente ao decêndio da cobrança ou do registro contábil.
 
 > [!quote]- Texto literal: RIOF, arts. 11 a 15 e 17 (Planalto, vigente)
@@ -6802,7 +6798,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - **Responsáveis (art. 20, redação do Decreto 12.499/2025):** as **seguradoras**, as **entidades abertas de previdência complementar** ou as **instituições financeiras a quem estas encarregarem** da cobrança do prêmio. ⚠️ **Divergência do PDF (p. 9):** o PDF acrescenta "entidades equiparadas a instituições financeiras" ao rol de quem cobra; no caput do art. 20 elas não estão (aparecem só no § 1º, como responsáveis pelos dados da documentação de cobrança).
 - **VGBL e afins, seguro de vida com cobertura por sobrevivência (art. 20, §§ 2º e 3º; p. 10):** a seguradora **recalcula** o IOF pelo total aportado pela pessoa física e oferece canal para que o segurado informe os aportes em outras seguradoras; se a falta dessa informação impedir a cobrança, o **próprio segurado** calcula e recolhe.
 - **Base (art. 21; CTN, art. 64, III; p. 12):** o valor dos <mark>prêmios pagos</mark>.
-- **Alíquotas do VGBL (art. 22, § 1º, I, "e", e V; p. 12):** aportes de PF a partir de 1º/1/2026: **zero** até <mark>R$ 600.000 no ano</mark>, somados todos os planos do segurado, mesmo em seguradoras diferentes; **5%** sobre o que exceder. Exemplo do PDF: aportes de R$ 650.000 → 5% sobre R$ 50.000 = **R$ 2.500**. Aportes do empregador PJ em plano do empregado PF: zero (alínea "j"). A alíquota máxima do art. 22 é **25%**; as demais reduções vão para o lote B.
+- **Alíquotas do VGBL (art. 22, § 1º, I, "e", e V; p. 12):** aportes de PF a partir de 1º/1/2026: **zero** até <mark>R$ 600.000 no ano</mark>, somados todos os planos do segurado, mesmo em seguradoras diferentes; **5%** sobre o que exceder. Exemplo do PDF: aportes de R$ 650.000 → 5% sobre R$ 50.000 = **R$ 2.500**. Aportes do empregador PJ em plano do empregado PF: zero (alínea "j"). A alíquota máxima do art. 22 é **25%**; as demais reduções estão em [[#IOF-seguro: alíquotas e isenções (RIOF, art. 22, § 1º, e art. 23)]].
 - **Cobrança e recolhimento (art. 24):** cobra-se na data do recebimento total ou parcial do prêmio; recolhe-se até o 3º dia útil subsequente ao decêndio.
 
 > [!quote]- Texto literal: RIOF, arts. 18 a 21, art. 22, § 1º, I, "e", e V, e art. 24 (Planalto, vigente)
@@ -7257,7 +7253,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Contribuintes (art. 2º, p. 5):** o <mark>produtor, o formulador e o importador, pessoa física ou jurídica</mark>, dos combustíveis líquidos do art. 3º.
-- **Formulador (art. 2º, p. u.):** é sempre <mark><mark style="background:rgba(255,0,0,0.25)">pessoa jurídica</mark></mark> autorizada pela **ANP** a operar Plantas de Formulação: adquire e mistura correntes de hidrocarbonetos para obter gasolinas e diesel, armazena e comercializa.
+- **Formulador (art. 2º, p. u.):** é sempre <mark style="background:rgba(255,0,0,0.25)">pessoa jurídica</mark> autorizada pela **ANP** a operar Plantas de Formulação: adquire e mistura correntes de hidrocarbonetos para obter gasolinas e diesel, armazena e comercializa.
 - **Fatos geradores (art. 3º, p. 5):** **importação** e **comercialização no mercado interno** de (I) gasolinas e suas correntes; (II) diesel e suas correntes; (III) querosene de aviação e outros querosenes; (IV) óleos combustíveis (*fuel-oil*); (V) GLP, inclusive o derivado de gás natural e de nafta; (VI) <mark>álcool etílico combustível</mark>.
 - **Correntes (art. 3º, § 1º):** hidrocarbonetos líquidos derivados de petróleo ou de gás natural usados em mistura mecânica para produzir gasolina ou diesel.
 - **Exportação (art. 3º, § 2º):** a CIDE <mark>não incide sobre as receitas de exportação</mark> dos produtos do caput (o gabarito da Q41: inclusive o álcool).
@@ -7367,7 +7363,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 ### CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Por que está aqui:** o PDF 15 não tem teoria dela, mas a FGV a cobrou no Analista da RFB 2023 e no TCE-ES 2022 (questões das p. 16–27, ver o lote C).
+- **Por que está aqui:** o PDF 15 não tem teoria dela, mas a FGV a cobrou no Analista da RFB 2023 e no TCE-ES 2022 (questões das p. 16–27).
 - **Contribuinte (art. 2º, caput):** a <mark>pessoa jurídica</mark> detentora de licença de uso ou adquirente de conhecimentos tecnológicos, e a signatária de contratos de **transferência de tecnologia** com residentes ou domiciliados no **exterior**.
 - **Transferência de tecnologia (§ 1º):** exploração de **patentes**, uso de **marcas**, fornecimento de tecnologia e assistência técnica.
 - **Software (§ 1º-A):** <mark>não incide</mark> sobre a licença de uso ou a comercialização de programa de computador, <mark class="prova" style="background:rgba(0,170,170,0.28)">**salvo** quando houver transferência da tecnologia</mark>.
@@ -7925,7 +7921,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 | **Imunes a impostos** (templos, partidos políticos, **sindicatos de trabalhadores**, instituições de educação/assistência social sem fins lucrativos do art. 12 da Lei 9.532) | <mark>1% sobre folha</mark> (não paga sobre receita) | **Regime cumulativo** (IN 2.121, art. 125, I; Lei 10.833, art. 10, IV) |
 | **Fundações públicas** instituídas/mantidas pelo Poder Público | <mark>1% sobre folha</mark> | **Regime cumulativo** (IN 2.121, art. 125, II) |
 | **Isentas / sem fins lucrativos**: filantrópicas, recreativas, culturais, científicas e associações (art. 15 da Lei 9.532); **sindicatos patronais** (exceto trabalhadores); **Serviços Sociais Autônomos (Sistema S — ex. Senac)**; **conselhos de fiscalização profissional**; **fundações privadas**; **OCB** e OECs | <mark>1% sobre folha</mark> (não paga sobre receita) | **Regime não cumulativo** (IN 2.121, art. 146; MP 2.158-35, art. 14, X) |
-| **Condomínios** de proprietários de imóveis residenciais ou comerciais | <mark>1% sobre folha</mark> (não paga sobre receita) | Fora dos arts. 125 e 146 (ver detalhe no Lote B — PIS-folha) |
+| **Condomínios** de proprietários de imóveis residenciais ou comerciais | <mark>1% sobre folha</mark> (não paga sobre receita) | Fora dos arts. 125 e 146 (ver o tópico *PIS/PASEP sobre folha de salários*) |
 
 - ⚠️ **Erro de remissão no PDF (p. 27):** anuncia "art. 151, da IN RFB 2121/22" e transcreve o **art. 146**.
 

@@ -2,7 +2,7 @@
 disciplina: Contabilidade Avançada e de Custos
 bloco: Cont. Avançada e de Custos
 revisado:
-prova: I
+prova: II
 peso: 2
 pontos: 12
 pontos_2023: 0
@@ -16,10 +16,12 @@ foco: RFB 2023 (FGV) · desde 2026-12-05
 cssclasses:
   - estudo
 ---
-`
+
+> **Edital RFB 2026 (FGV):** Contabilidade Geral e Avançada somam **12 questões · peso 2 · 24 pontos** (Módulo II). A teoria das duas mora nesta nota.
+
 ## Percentual de cobrança (VINTEUM Fiscal 4.0)
 
-*Fonte: Guia de Estudo Regular Fiscal 4.0 (VINTEUM) — bancas FCC, FGV e CEBRASPE. Disciplina "Contabilidade de Custos" no guia (a parte "Avançada" desta nota fica coberta pela tabela em `P1 - Contabilidade Geral.md`).*
+*Fonte: Guia de Estudo Regular Fiscal 4.0 (VINTEUM) — bancas FCC, FGV e CEBRASPE. Disciplina "Contabilidade Geral e Avançada" no guia.*
 
 | Tópico                                                         | %    |
 | -------------------------------------------------------------- | ---- |
@@ -137,12 +139,12 @@ O patrimônio decompõe-se estruturalmente em elementos positivos (ativo) e nega
 - **Obrigações:** dívidas e compromissos exigíveis assumidos perante terceiros (fornecedores, empréstimos bancários, salários e impostos a pagar).
 
 **Conceitos Estruturais de Patrimônio e Capital:**
-- **Patrimônio Bruto (Ativo Total):** conjunto total de bens e direitos administrados pela entidade ($\text{Ativo} = 	ext{Bens} + 	ext{Direitos}$). Representa o total das aplicações de recursos.
-- **Capital de Terceiros (Passivo Exigível):** volume total de recursos obtidos junto a credores externos ($\text{Passivo Circulante} + 	ext{Passivo Não Circulante}$).
+- **Patrimônio Bruto (Ativo Total):** conjunto total de bens e direitos administrados pela entidade ($\text{Ativo} = \text{Bens} + \text{Direitos}$). Representa o total das aplicações de recursos.
+- **Capital de Terceiros (Passivo Exigível):** volume total de recursos obtidos junto a credores externos ($\text{Passivo Circulante} + \text{Passivo Não Circulante}$).
 - **Patrimônio Líquido (Situação Líquida / Capital Próprio):** valor residual que pertence efetivamente aos proprietários após a dedução de todas as obrigações exigíveis:
-  $$\text{Patrimônio Líquido (PL)} = 	ext{Ativo Total} - 	ext{Passivo Exigível}$$
+  $$\text{Patrimônio Líquido (PL)} = \text{Ativo Total} - \text{Passivo Exigível}$$
 - **Equação Fundamental do Patrimônio:**
-  $$\text{Ativo} = 	ext{Passivo Exigível} + 	ext{Patrimônio Líquido}$$
+  $$\text{Ativo} = \text{Passivo Exigível} + \text{Patrimônio Líquido}$$
 
 **Os Cinco Estados da Situação Líquida Patrimonial:**
 
@@ -226,11 +228,11 @@ A aplicação prática da ciência contábil realiza-se por meio de quatro técn
 
 > [!example]- Prova anterior: FCC 2012 · TRE-SP · Analista Judiciário - Contadoria · Q1 (gab. A)
 > **Enunciado:** A Cia. Varginha iniciou suas atividades em janeiro de 2011 com um capital totalmente integralizado pelos sócios no valor de R$ 548.000,00. Em 31-12-2011, o total do Ativo da empresa correspondia a R$ 1.480.000,00. Sabendo-se que o lucro apurado no exercício de 2011 foi integralmente retido e incorporado ao Patrimônio Líquido, e que não houve nenhuma outra movimentação no Patrimônio Líquido durante o período, o total do Passivo exigível em 31-12-2011 correspondia a: (A) R$ 932.000,00; (B) R$ 1.480.000,00; (C) R$ 712.000,00; (D) R$ 1.206.000,00; (E) R$ 1.140.000,00.
-> **Comentário:** Pela Equação Fundamental do Patrimônio: $\text{Ativo} = 	ext{Passivo Exigível} + 	ext{PL}$. O PL final é o capital inicial de R$ 548.000,00. Logo: $1.480.000 = 	ext{Passivo} + 548.000 \implies 	ext{Passivo Exigível} = 1.480.000 - 548.000 = \mathbf{R\$\ 932.000,00}$. Gabarito: A.
+> **Comentário:** Pela Equação Fundamental do Patrimônio: $\text{Ativo} = \text{Passivo Exigível} + \text{PL}$. O PL final é o capital inicial de R$ 548.000,00. Logo: $1.480.000 = \text{Passivo} + 548.000 \implies \text{Passivo Exigível} = 1.480.000 - 548.000 = \mathbf{R\$\ 932.000,00}$. Gabarito: A.
 
 > [!example]- Prova anterior: FCC 2012 · TRF-2 · Analista Judiciário - Contadoria · Q2 (gab. C)
 > **Enunciado:** No Balanço Patrimonial da Cia. Fernandópolis, relativo ao exercício encerrado em 31-12-2011, o valor do Patrimônio Líquido correspondia a 150% do valor do Passivo exigível. O valor do Ativo Total correspondia a: (A) 250% do valor do PL; (B) 150% do valor do Passivo; (C) 250% do valor do Passivo; (D) 150% da soma do PL com o Passivo; (E) 200% do valor do PL.
-> **Comentário:** Se $\text{Passivo} = 100$, temos $\text{PL} = 150$. Logo: $\text{Ativo} = 	ext{Passivo} + 	ext{PL} = 100 + 150 = 250$. Comparando o Ativo com o Passivo: $rac{	ext{Ativo}}{	ext{Passivo}} = rac{250}{100} = 2,5 = 250\%$ do Passivo. Gabarito: C.
+> **Comentário:** Se $\text{Passivo} = 100$, temos $\text{PL} = 150$. Logo: $\text{Ativo} = \text{Passivo} + \text{PL} = 100 + 150 = 250$. Comparando o Ativo com o Passivo: $\frac{\text{Ativo}}{\text{Passivo}} = \frac{250}{100} = 2,5 = 250\%$ do Passivo. Gabarito: C.
 
 > [!example]- Prova anterior: FCC 2005 · TCE-PI · Auditor Fiscal de Controle Externo · Q6 (gab. C)
 > **Enunciado:** As funções administrativa e econômica da contabilidade são, respectivamente: (A) apurar o resultado do exercício e controlar o patrimônio; (B) elaborar as demonstrações financeiras e auditar a escrituração; (C) controlar o patrimônio e apurar o resultado do exercício; (D) controlar o fluxo financeiro e calcular a remuneração dos sócios; (E) escriturar os livros obrigatórios e emitir relatórios aos órgãos fiscalizadores.
@@ -702,10 +704,10 @@ A entidade deve selecionar o conceito de capital com base nas necessidades infor
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#Princípios Contábeis|Princípios Contábeis]]: o PDF ressalta que a ideia do antigo princípio da Oportunidade da Res. CFC 750/93 permanece na característica de melhoria Tempestividade da Estrutura Conceitual atual.
 > - [[#- Mensuração a Valor Justo (CPC 46)|Mensuração a Valor Justo (CPC 46)]]: desdobramento detalhado do valor justo, mercados principais e níveis de mensuração hierárquica (níveis 1, 2 e 3).
-> - [[#- Demonstrações Consolidadas (CPC 36 R3 e Lei 6.404)|Demonstrações Consolidadas (CPC 36)]]: normas técnicas para a preparação e eliminação de lucros não realizados na consolidação da entidade que reporta.
-> - [[#- Redução ao Valor Recuperável de Ativos (CPC 01)|Impairment (CPC 01)]]: aplicação prática do Valor em Uso a partir de estimativas de fluxos de caixa futuros descontados.
-> - [[#- Provisões, Passivos e Ativos Contingentes (CPC 25)|Provisões (CPC 25)]]: tratamento de passivos de prazo ou valor incertos, obrigações não formalizadas e contratos onerosos.
-> - [[#- Apresentação das Demonstrações Contábeis (CPC 26)|Apresentação das Demonstrações (CPC 26)]]: detalhamento da estrutura formal do Balanço e da DRE, e regra da não compensação de saldos.
+> - [[#CPC 36 - Demonstrações Consolidadas;|Demonstrações Consolidadas (CPC 36)]]: normas técnicas para a preparação e eliminação de lucros não realizados na consolidação da entidade que reporta.
+> - [[#- Redução ao Valor Recuperável (CPC 01);|Impairment (CPC 01)]]: aplicação prática do Valor em Uso a partir de estimativas de fluxos de caixa futuros descontados.
+> - [[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|Provisões (CPC 25)]]: tratamento de passivos de prazo ou valor incertos, obrigações não formalizadas e contratos onerosos.
+> - [[#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das Demonstrações (CPC 26)]]: detalhamento da estrutura formal do Balanço e da DRE, e regra da não compensação de saldos.
 > - [[ERRO CONTABILIDADE GERAL]]: erros recorrentes em consistência × comparabilidade, características qualitativas e manutenção do capital físico × financeiro.
 
 ---
@@ -1189,9 +1191,9 @@ As **contas retificadoras (ou redutoras)** figuram no mesmo grupo contábil do e
 > **O erro clássico:** trocar "concedidos" por "obtidos", ou "ativos" por "passivos", ou classificar o desconto concedido como receita (é despesa). A banca costuma pôr essas contas como distratores.
 
 > [!info]- Ponte
-> - [[P2 - Contabilidade Avançada e de Custos#Balancete de verificação|Balancete de verificação]]: é a igualdade entre débitos e créditos das partidas dobradas que ele testa.
+> - [[P2 - Contabilidade Avançada e de Custos#Balancete de Verificação (Modelos e Limitações Probatórias)|Balancete de verificação]]: é a igualdade entre débitos e créditos das partidas dobradas que ele testa.
 > - [[#Atos Administrativos e Fatos Contábeis (Permutativos, Modificativos e Mistos)|Atos e fatos contábeis]]: classificação completa em permutativos, modificativos e mistos, fechando a lacuna com a doutrina e questões de prova.
-> - [[P2 - Contabilidade Avançada e de Custos#Escrituração (Lei 6.404/76)|Escrituração (Lei 6.404/76)]]: as formalidades intrínsecas aqui detalham a tabela de exigências.
+> - [[P2 - Contabilidade Avançada e de Custos#Escrituração e Retificação de Lançamentos (Lei 6.404/76 e ITG 2000 R1)|Escrituração (Lei 6.404/76)]]: as formalidades intrínsecas aqui detalham a tabela de exigências.
 > - [[P2 - Contabilidade Avançada e de Custos#- Duplicatas Descontadas;|Duplicatas Descontadas]]: o Registro de Duplicatas e os Juros Ativos como distrator.
 > - [[P2 - Contabilidade Avançada e de Custos#- Capital Social (Subscrito, a Realizar, Realizado)|Capital Social]]: subscrição e integralização já estão lá.
 > - [[ERRO CONTABILIDADE GERAL]]: erros de 04/10 (balancete, natureza da conta) e de 21/10 (lado do lançamento da PECLD).
@@ -1854,13 +1856,6 @@ Venda de mercadorias por R$ 100.000 em duas parcelas: 5% a receber em 60 dias (c
 > - [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|CPC 27 (Imobilizado)]]: reconhecimento do preço à vista equivalente como custo inicial do ativo imobilizado financiado a prazo.
 > - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: segregação transparente entre a receita bruta de vendas (operacional) e as receitas e despesas financeiras apropriadas no exercício.
 
-### - Mensuração a Valor Justo (CPC 46)|CPC 46 (Mensuração a Valor Justo)]]: premissas de preço de saída e técnicas de avaliação por abordagem de receita (fluxo de caixa descontado).
-> - [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|CPC 25 (Provisões)]]: desconto obrigatório a valor presente das provisões de longo prazo quando o efeito do tempo do dinheiro for material (item 45 do CPC 25).
-> - [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)|CPC 16 (Estoques)]]: regra mandatória de que o custo de aquisição de estoques a prazo exclui os encargos financeiros embutidos apurados pelo AVP.
-> - [[P2 - Contabilidade Avançada e de Custos#- Receita com Contrato com Cliente (CPC 47)|CPC 47 (Receita de Contrato)]]: tratamento do componente de financiamento significativo em contratos com clientes, harmonizado com o CPC 12.
-> - [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|CPC 27 (Imobilizado)]]: reconhecimento do preço à vista equivalente como custo inicial do ativo imobilizado financiado a prazo.
-> - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: segregação transparente entre a receita bruta de vendas (operacional) e as receitas e despesas financeiras apropriadas no exercício.
-
 ### - Mensuração a Valor Justo (CPC 46)
 - [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-14
 
@@ -1868,7 +1863,7 @@ Venda de mercadorias por R$ 100.000 em duas parcelas: 5% a receber em 60 dias (c
 
 O **CPC 46 (NBC TG 46 / IFRS 13)** estabelece uma estrutura única e abrangente para a mensuração do valor justo e define as divulgações exigidas nas demonstrações contábeis.
 
-⚠️ **Finalidade e Alcance do Pronunciamento:** O CPC 46 **não define quando** um ativo ou passivo deve ser avaliado a valor justo (essa exigência vem de outros pronunciamentos específicos, como [[#- Instrumentos Financeiros (CPC 48);|CPC 48]], [[#- Propriedades para Investimento|CPC 28]], [[#- Combinação de Negócios (CPC 15);|CPC 15]] ou [[#- Redução ao Valor Recuperável de Ativos (CPC 01)|CPC 01]]); o CPC 46 estabelece **como mensurar** o valor justo uma vez exigido ou permitido `(CPC 46, p. 3–5)`.
+⚠️ **Finalidade e Alcance do Pronunciamento:** O CPC 46 **não define quando** um ativo ou passivo deve ser avaliado a valor justo (essa exigência vem de outros pronunciamentos específicos, como [[#- Instrumentos Financeiros (CPC 48);|CPC 48]], [[#- Propriedades para Investimento|CPC 28]], [[#- Combinação de Negócios (CPC 15);|CPC 15]] ou [[#- Redução ao Valor Recuperável (CPC 01);|CPC 01]]); o CPC 46 estabelece **como mensurar** o valor justo uma vez exigido ou permitido `(CPC 46, p. 3–5)`.
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q15 (gab. C · oficial)
 > **Trecho usado:** "Na ausência de mercado principal, no Mercado Mais Vantajoso para o ativo ou passivo."
@@ -2014,7 +2009,7 @@ O valor justo atua como base obrigatória ou facultativa em múltiplos pronuncia
 - [[#- Instrumentos Financeiros (CPC 48);|CPC 48 (Instrumentos Financeiros)]]: aplicações a VJR (DRE) e VJORA (PL em AAP).
 - [[#- Propriedades para Investimento|CPC 28 (Propriedades para Investimento)]]: terrenos e prédios para aluguel/valorização — avaliados a valor justo **não sofrem depreciação**, com oscilação na DRE.
 - [[#- Ativo Não Circulante Mantido para Venda|CPC 31 (ANCMV)]]: avaliado pelo menor valor entre o valor contábil e o **Valor Justo Líquido de Despesas de Venda (VJLV)**.
-- [[#- Redução ao Valor Recuperável de Ativos (CPC 01)|CPC 01 (Impairment)]]: valor recuperável é o maior entre o VJLV e o Valor em Uso.
+- [[#- Redução ao Valor Recuperável (CPC 01);|CPC 01 (Impairment)]]: valor recuperável é o maior entre o VJLV e o Valor em Uso.
 - [[#- Combinação de Negócios (CPC 15);|CPC 15 (Combinação de Negócios)]]: ativos e passivos identificáveis da adquirida mensurados ao valor justo na data da aquisição.
 - [[#- Ativos Biológicos e Produtos Agrícolas (CPC 29)|CPC 29 (Ativo Biológico)]]: mensurado ao valor justo líquido de despesas de venda no reconhecimento e a cada balanço.
 
@@ -2069,7 +2064,7 @@ O valor justo atua como base obrigatória ou facultativa em múltiplos pronuncia
 > - [[#Estrutura conceitual, princípios e regimes (CPC 00);|Estrutura Conceitual (CPC 00 R2)]]: Capítulo 6 Mensuração (confronto entre Custo Histórico, Valor Justo, Valor em Uso e Custo Corrente).
 > - [[#- Instrumentos Financeiros (CPC 48);|Instrumentos Financeiros (CPC 48)]]: aplicação prática da hierarquia de valor justo nas aplicações financeiras e instrumentos derivativos.
 > - [[#- Propriedades para Investimento|Propriedades para Investimento (CPC 28)]]: opção de mensuração a valor justo com impacto direto na DRE e dispensa de depreciação.
-> - [[#- Redução ao Valor Recuperável de Ativos (CPC 01)|Impairment (CPC 01)]]: apuração do Valor Justo Líquido de Despesas de Venda (VJLV).
+> - [[#- Redução ao Valor Recuperável (CPC 01);|Impairment (CPC 01)]]: apuração do Valor Justo Líquido de Despesas de Venda (VJLV).
 > - [[#- Ativo Não Circulante Mantido para Venda|ANCMV (CPC 31)]]: mensuração pelo menor valor entre o valor contábil e o VJLV.
 > - [[ERRO CONTABILIDADE GERAL]]: erros recorrentes ao deduzir custos de transação do valor justo ou confundir Nível 1 com Nível 2.
 
@@ -2558,9 +2553,9 @@ O **Ativo Realizável a Longo Prazo (ARLP)** compreende duas ordens de direitos 
 > **Onde todo mundo erra (e como a banca cobra):** A banca diz: "A Cia. Alfa emprestou R$ 100.000 ao seu diretor-presidente com promessa de devolução em 4 meses. Classifique no balanço." O candidato desatento calcula 4 meses $\le$ 12 meses e marca "Ativo Circulante". **Gabarito FCC/FGV: Ativo Realizável a Longo Prazo (ARLP)**, por força expressa do art. 179, II, 2ª parte da Lei 6.404/76.
 
 > [!info]- Ponte
-> - [[#Balanço Patrimonial;|Balanço Patrimonial]]: a estrutura geral dos grupos do Ativo Circulante e Não Circulante.
-> - [[#Coligada e influência significativa (art. 243 c/c CPC 18)|Coligadas e MEP]]: definição jurídica e operacional de coligadas e controladas.
-> - [[#Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]]: regra cogente do item 56 que proíbe ativos fiscais diferidos no Circulante.
+> - [[#- Balanço Patrimonial;|Balanço Patrimonial]]: a estrutura geral dos grupos do Ativo Circulante e Não Circulante.
+> - [[#- Investimentos MEP (CPC 18);|Coligadas e MEP]]: definição jurídica e operacional de coligadas e controladas.
+> - [[#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]]: regra cogente do item 56 que proíbe ativos fiscais diferidos no Circulante.
 
 ### - Contas a Receber (Clientes)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -2759,7 +2754,7 @@ Sequência que evita comparar grandezas incompatíveis:
 (a) até o limite da **perda já reconhecida** anteriormente para aquele ativo;
 (b) até o **valor contábil líquido de depreciação/amortização/exaustão** <mark style="background:rgba(255,0,0,0.25)">que o ativo teria se nenhuma perda tivesse sido reconhecida</mark> nos anos anteriores.
 
-**Ativo com reserva de reavaliação:** se o ativo desvalorizado tiver [[#Reavaliação|reserva de reavaliação]] constituída, a perda é **descontada dessa reserva** (lançada no PL) em vez de ir direto ao resultado; só o que **exceder** o saldo da reserva vai para o Resultado. Mesma lógica de assimetria da Reavaliação do Imobilizado, no sentido inverso: lá o aumento não passa pelo resultado, aqui a perda "consome" o que o aumento já havia constituído.
+**Ativo com reserva de reavaliação:** se o ativo desvalorizado tiver [[#- Reserva de Reavaliação (Extinta)|reserva de reavaliação]] constituída, a perda é **descontada dessa reserva** (lançada no PL) em vez de ir direto ao resultado; só o que **exceder** o saldo da reserva vai para o Resultado. Mesma lógica de assimetria da Reavaliação do Imobilizado, no sentido inverso: lá o aumento não passa pelo resultado, aqui a perda "consome" o que o aumento já havia constituído.
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q32 (gab. D · oficial)
 > **Trecho usado:** "(b) até o valor contábil líquido de depreciação/amortização/exaustão que o ativo teria se nenhuma perda tivesse sido reconhecida nos anos anteriores."
@@ -2897,9 +2892,9 @@ Quando não for possível estimar o valor recuperável para um ativo individualm
 
 > [!info]- Ponte
 > - [[#- Intangível (CPC 04);|Intangível (CPC 04)]]: ativos com vida útil indefinida e teste obrigatório anual; vedação de ativação de goodwill interno.
-> - [[#Investimentos MEP (CPC 18);|MEP e Coligadas (CPC 18)]]: teste de impairment sobre o valor contábil do investimento e decomposição do goodwill.
-> - [[#Demonstração de Fluxo de Caixa (CPC 03)|DFC (CPC 03)]]: ajuste de despesa de desvalorização e receita de reversão no método indireto do FCO.
-> - [[#Demonstração do Resultado do Exercício;|DRE]]: evidenciação das perdas e reversões nas outras receitas e despesas operacionais.
+> - [[#- Investimentos MEP (CPC 18);|MEP e Coligadas (CPC 18)]]: teste de impairment sobre o valor contábil do investimento e decomposição do goodwill.
+> - [[#- Demonstração de Fluxo de Caixa (CPC 03)|DFC (CPC 03)]]: ajuste de despesa de desvalorização e receita de reversão no método indireto do FCO.
+> - [[#- Demonstração do Resultado do Exercício;|DRE]]: evidenciação das perdas e reversões nas outras receitas e despesas operacionais.
 
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 01)
@@ -2959,7 +2954,7 @@ O **CPC 48 (NBC TG 48 / IFRS 9)** estabelece os princípios para a classificaç�
 
 - **Alcance Geral (item 1.1):** aplica-se a todos os instrumentos financeiros (ativos financeiros, passivos financeiros e contratos para comprar ou vender itens não financeiros sujeitos à liquidação pelo valor líquido).
 - **Exceções Expressas do Alcance (itens 2.1 e 2.2, CPC 48, p. 3–5):**
-  - Participações em controladas, coligadas e empreendimentos controlados em conjunto ([[#- Demonstrações Consolidadas (CPC 36 R3 e Lei 6.404)|CPC 36]], [[#- Investimentos MEP (CPC 18);|CPC 18]] e CPC 35);
+  - Participações em controladas, coligadas e empreendimentos controlados em conjunto ([[#CPC 36 - Demonstrações Consolidadas;|CPC 36]], [[#- Investimentos MEP (CPC 18);|CPC 18]] e CPC 35);
   - Direitos e obrigações previstos em contratos de arrendamento mercantil ([[#- Arrendamento (CPC 06);|CPC 06]]);
   - Planos de benefícios a empregados (CPC 33);
   - Instrumentos financeiros emitidos pela própria entidade que atendam à definição de **instrumento patrimonial** (ações próprias / ações em tesouraria, opções e bônus de subscrição — CPC 39);
@@ -3192,7 +3187,7 @@ O CPC 48 permite duas faculdades excepcionais na data de aquisição inicial:
 
 > [!info]- Ponte
 > - [[#- Mensuração a Valor Justo (CPC 46)|Mensuração a Valor Justo (CPC 46)]]: definição e critérios hierárquicos para apuração do valor justo dos ativos financeiros.
-> - [[#- Demonstração do Resultado Abrangente (DRA)|DRA e ORA]]: evidenciação da variação da conta Ajuste de Avaliação Patrimonial (AAP) e regras de reciclagem.
+> - [[#- Demonstração do Resultado Abrangente (DRA); e|DRA e ORA]]: evidenciação da variação da conta Ajuste de Avaliação Patrimonial (AAP) e regras de reciclagem.
 > - [[#- Demonstração de Fluxo de Caixa (CPC 03)|DFC (CPC 03)]]: classificação de duplicatas descontadas e remuneração financeira de títulos no FCO vs FCI.
 > - [[#- Debêntures|Debêntures]]: mensuração inicial e apropriação de encargos financeiros pelo custo amortizado da perspectiva do emissor (passivo).
 > - [[ERRO CONTABILIDADE GERAL]]: erros recorrentes ao incluir variação de VJORA no resultado ou tentar aplicar valor justo em ativos ao custo amortizado.
@@ -5228,7 +5223,7 @@ Nível P2: em que ordem o resultado é reduzido até o lucro líquido e quem abs
 
 **Do resultado ao lucro líquido** (Lei 6.404/1976, p. 4):
 - <mark style="background:#fff88f">Prejuízos acumulados e a provisão para o IR saem primeiro</mark>, **antes de qualquer participação** (art. 189).
-- Depois, as participações estatutárias de empregados, administradores e partes beneficiárias, <span class="g-cond">sucessivamente e nessa ordem</span>, cada uma sobre o lucro que remanescer depois da anterior (art. 190). As debêntures e os fundos de assistência entram pelo art. 187, VI (ver [[#Participações estatutárias — cálculo em cascata]]).
+- Depois, as participações estatutárias de empregados, administradores e partes beneficiárias, <span class="g-cond">sucessivamente e nessa ordem</span>, cada uma sobre o lucro que remanescer depois da anterior (art. 190). As debêntures e os fundos de assistência entram pelo art. 187, VI (ver [[#4. Participações Estatutárias nos Lucros (Ordem Legal em Cascata)]]).
 - **Lucro líquido do exercício** é o que sobra depois das participações do art. 190 (art. 191).
 - A administração leva à assembleia ordinária, com as demonstrações, a **proposta de destinação** do lucro líquido (art. 192).
 
@@ -5596,9 +5591,9 @@ O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma 
 
 > [!info]- Ponte
 > - [[#- Imobilizado (CPC 27);|Imobilizado (CPC 27)]]: depreciação de componentes significativos que substitui provisões em reformas periódicas de navios e aviões.
-> - [[#Demonstração do Resultado do Exercício;|DRE]]: compensação líquida autorizada entre a despesa de provisão e a receita de reembolso de seguros.
+> - [[#- Demonstração do Resultado do Exercício;|DRE]]: compensação líquida autorizada entre a despesa de provisão e a receita de reembolso de seguros.
 > - [[#- Redução ao Valor Recuperável (CPC 01);|Impairment (CPC 01)]]: aplicação prioritária de desvalorização de ativos antes do reconhecimento de provisão para contratos onerosos e perdas operacionais futuras.
-> - [[#Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]]: regra cogente da não compensação de contas patrimoniais (ativo de reembolso separado do passivo).
+> - [[#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]]: regra cogente da não compensação de contas patrimoniais (ativo de reembolso separado do passivo).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
 > - FGV, ALE-RO 2026 (Consultor Legislativo) → garantia coberta pelo fabricante, do ponto de vista do varejista: **não há provisão** (gab. E, p. 41).
@@ -6652,7 +6647,7 @@ Uma controladora **não precisa** apresentar demonstrações consolidadas se, e 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q127 e Q136 (gab. C e E · preliminar)
 > **Trecho usado:** Q127: "O investimento em coligada, em controlada e em empreendimento controlado em conjunto deve ser contabilizado pelo MEP" · Q136: "Um investidor controla a investida quando está exposto a, ou tem direitos sobre, retornos variáveis decorrentes de seu envolvimento com a investida"
 > **Q127 — como cobrou:** troca de termo — "Uma sociedade possui influência significativa sobre outra entidade, sem, contudo, exercer controle sobre ela": a certa é "(C) método da equivalência patrimonial."; as erradas trocam por "(A) valor residual do patrimônio líquido", "(D) regime de caixa" e "(E) método da consolidação integral".
-> **Q136 — como cobrou:** troca de termo — Alfa tem "poder sobre as políticas financeiras e operacionais relevantes" de Beta, "exposta a retornos variáveis" e com "capacidade de utilizar seu poder para afetar esses retornos"; a certa é "(E) controladora e controlada." e a errada "(A) controlada e coligada." troca os papéis. A lupa está em [[#3. Controle]].
+> **Q136 — como cobrou:** troca de termo — Alfa tem "poder sobre as políticas financeiras e operacionais relevantes" de Beta, "exposta a retornos variáveis" e com "capacidade de utilizar seu poder para afetar esses retornos"; a certa é "(E) controladora e controlada." e a errada "(A) controlada e coligada." troca os papéis. A lupa está em [[#2. Definição de Controle e Entidade de Investimento]].
 > **Lastro:** Q127: PDF p. 16 · Q127 · Q136: PDF p. 17 · Q136
 
 #### 2. Definição de Controle e Entidade de Investimento
@@ -7122,7 +7117,7 @@ A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0
   - Componentes de longo prazo que configurem extensão do investimento líquido (ex.: empréstimos subordinados sem intenção de liquidação, ações preferenciais): o prejuízo excedente é alocado a esses componentes na **ordem inversa de preferência na liquidação (*seniority*)** `(CPC 18, p. 85–86, 89)`.
   - Perdas além de zero (e passivo): **somente** são reconhecidas na extensão em que o investidor tiver incorrido em obrigações legais ou construtivas (avales, garantias, compromissos formais) ou efetuado desembolsos em nome da investida `(CPC 18, p. 86, 89)`.
   - Retomada do MEP: se a coligada voltar a apurar lucros, a investidora só retoma o reconhecimento de receitas de equivalência após a sua fatia nos lucros superar integralmente o saldo de perdas não reconhecidas `(CPC 18, p. 86)`.
-- **Controladas (item 39A):**
+- **Controladas:**
   - O prejuízo da controlada <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">continua sendo reconhecido integralmente</mark></mark> pela investidora no balanço individual, mesmo após o investimento ter sido reduzido a zero `(CPC 18, p. 89–91)`.
   - A controladora reconhece uma **provisão para perdas (passivo a descoberto)** no passivo não circulante, garantindo que o patrimônio líquido e o resultado líquido do balanço individual sejam rigorosamente iguais aos obtidos no balanço consolidado `(CPC 18, p. 89–90)`.
 
@@ -7146,7 +7141,7 @@ A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0
 > **O passo a passo com exemplo:** Cia Investidora detém participação com valor contábil de R$ 80.000. No período, a investida apura prejuízo gigantesco, e a cota-parte proporcional da investidora é de R$ 120.000 (excesso de R$ 40.000) `(CPC 18, p. 87–91)`.
 > 1. *Se for Coligada:* reconhece perda de MEP limitada a R$ 80.000 (`D Perda com MEP (Resultado) 80.000 / C Investimento 80.000`). O investimento fica com saldo ZERO. Os R$ 40.000 excedentes são anotados em notas explicativas/memória; nenhum passivo é lançado (salvo se houver garantia/aval formalizado). Se no ano seguinte a coligada lucrar R$ 50.000 (cota-parte R$ 20.000), a investidora não reconhece nada, restando R$ 20.000 de perdas a compensar.
 > 2. *Se for Controlada:* reconhece os R$ 120.000 de prejuízo integralmente (`D Perda com MEP (Resultado) 120.000 / C Investimento 80.000 / C Provisão para Perdas em Controladas (Passivo) 40.000`). O balanço individual assume o passivo a descoberto para que o seu PL individual coincida perfeitamente com o PL do balanço consolidado.
-> **O erro clássico:** A banca generaliza dizendo que "em qualquer aplicação do MEP o reconhecimento de perdas é limitado ao valor contábil do investimento". Falso: isso é regra de coligada e joint venture; para controladas (item 39A), o reconhecimento de perdas é ilimitado e gera provisão passiva no balanço individual.
+> **O erro clássico:** A banca generaliza dizendo que "em qualquer aplicação do MEP o reconhecimento de perdas é limitado ao valor contábil do investimento". Falso: isso é regra de coligada e joint venture; para controladas, o reconhecimento de perdas é ilimitado e gera provisão passiva no balanço individual.
 
 > [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Provisões (CPC 25);|Provisões (CPC 25)]] — provisão para perdas e passivo a descoberto por garantias e avais assumidos.
 
@@ -7196,7 +7191,7 @@ LÑR = (Lucro da Operação Intragrupo) × (% de Mercadorias em Estoque)
   - *Controladas:* elimina-se **100% (integralmente)** o lucro não realizado nas operações entre controladora e controlada.
 - ⚠️ <mark style="background:#fff88f">Impacto dos Tributos sobre o Lucro Não Realizado (IRPJ e CSLL):</mark> o lucro não realizado a ser eliminado do cálculo do MEP é **sempre o valor líquido dos tributos incidentes** sobre a operação intragrupo!
   $$\text{LÑR Líquido} = \text{LÑR Bruto} \times (1 - \text{Alíquota de Tributos})$$
-  Exemplo: lucro bruto de R$ 100.000 sob alíquota de 34% de IR/CSLL gera LÑR líquido de R$ 64.000 `(CPC 18, p. 74–76)`.
+  Exemplo: lucro bruto de R$ 100.000 sob alíquota de 34% de IR/CSLL gera LÑR líquido de R$ 66.000 `(CPC 18, p. 74–76)`.
 - **Venda de ativo imobilizado entre companhias:** o LÑR é realizado gradualmente conforme o ativo adquirente for depreciado, amortizado ou alienado a terceiros:
   $$\text{Ganho Não Realizado Líquido} = \text{Ganho na Venda} - \text{Depreciação Acumulada do Período}$$
 - **Prejuízos Não Realizados (item 29 CPC 18 R3):** prejuízos em transações intragrupo **não são eliminados** se a transação fornecer evidência de perda por redução ao valor recuperável (impairment) no ativo transferido `(CPC 18, p. 82–83)`.
@@ -7964,11 +7959,11 @@ A classificação de um imóvel (terreno ou edificação) no balanço depende ex
 > **Lastro:** PDF p. 16 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q66]]
 
 > [!info]- Ponte
-> - [[#Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]]: regras gerais de elaboração e ciclo operacional.
+> - [[#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]]: regras gerais de elaboração e ciclo operacional.
 > - [[#- Ativo Realizável a Longo Prazo - ARLP;|ARLP e Partes Relacionadas]]: regra imperativa de empréstimos fora do negócio usual.
 > - [[#- Imobilizado (CPC 27);|Imobilizado (CPC 27)]]: regras de mensuração ao custo, valor residual e depreciação.
 > - [[#- Intangível (CPC 04);|Intangível (CPC 04)]]: tratamento contábil de bens incorpóreos e fundo de comércio (Goodwill).
-> - [[#Disponibilidades;|Disponibilidades]]: conceitos de caixa e saídas para ARLP em bancos liquidados.
+> - [[#- Disponibilidades;|Disponibilidades]]: conceitos de caixa e saídas para ARLP em bancos liquidados.
 
 ---
 
@@ -8031,12 +8026,9 @@ Empréstimos de longo prazo costumam conter cláusulas restritivas (*covenants*,
 > **A ideia em uma frase:** Em passivo financeiro, o que manda é a situação jurídica na data exata do balanço (31/12). Perdão ou promessa posterior do banco em janeiro não conserta balanço de dezembro.
 >
 > **Passo a passo com exemplos de prova:**
-> 1. *Caso 1 (Rolagem garantida por contrato prévio):* Empréstimo vence em 6 meses, mas o contrato prevê cláusula unilateral dando à empresa o direito potestativo de estender por mais 36 meses, e a empresa pretende exercer. $
-ightarrow$ **Passivo Não Circulante**.
-> 2. *Caso 2 (Rolagem sujeita a aprovação do banco):* Empréstimo vence em 6 meses; a empresa pediu ao banco para rolar por 36 meses e o gerente verbalmente disse que aprovaria. $
-ightarrow$ **Passivo Circulante** (não é direito unilateral).
-> 3. *Caso 3 (Quebra de covenant com waiver posterior):* Em 31/12/X1 a empresa violou o índice de endividamento de um financiamento de 10 anos, gerando cláusula de vencimento imediato. Em 20/01/X2, o banco emitiu carta de renúncia (*waiver*) perdoando a quebra e mantendo o cronograma original. $
-ightarrow$ No Balanço de 31/12/X1, a dívida é **Passivo Circulante**! O perdão só é relatado em Notas Explicativas.
+> 1. *Caso 1 (Rolagem garantida por contrato prévio):* Empréstimo vence em 6 meses, mas o contrato prevê cláusula unilateral dando à empresa o direito potestativo de estender por mais 36 meses, e a empresa pretende exercer. → **Passivo Não Circulante**.
+> 2. *Caso 2 (Rolagem sujeita a aprovação do banco):* Empréstimo vence em 6 meses; a empresa pediu ao banco para rolar por 36 meses e o gerente verbalmente disse que aprovaria. → **Passivo Circulante** (não é direito unilateral).
+> 3. *Caso 3 (Quebra de covenant com waiver posterior):* Em 31/12/X1 a empresa violou o índice de endividamento de um financiamento de 10 anos, gerando cláusula de vencimento imediato. Em 20/01/X2, o banco emitiu carta de renúncia (*waiver*) perdoando a quebra e mantendo o cronograma original. → No Balanço de 31/12/X1, a dívida é **Passivo Circulante**! O perdão só é relatado em Notas Explicativas.
 >
 > **Onde erra / como a banca cobra:**
 > - A banca afirma que, se o credor concordou em não cobrar a dívida antes da publicação do balanço, o passivo pode continuar no Não Circulante. **ERRADO: CPC 26 item 74 proíbe expressamente! Fica no Circulante.**
@@ -8292,12 +8284,12 @@ O CPC 26 concede à entidade a faculdade de classificar suas despesas operaciona
 > 104. A entidade que classificar as despesas por função deve divulgar informação adicional sobre a natureza das despesas, incluindo as despesas de depreciação e de amortização e os gastos com benefícios a empregados."
 
 > [!info]- Ponte
-> - [[#Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]]: comparabilidade, conjunto completo de demonstrações e notas explicativas.
-> - [[#Ajuste a Valor Presente (CPC 12);|AVP (CPC 12)]] e [[#- Ativo Realizável a Longo Prazo - ARLP;|ARLP]]: dedução da receita em vendas a prazo e apropriação subsequente como receita financeira.
+> - [[#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]]: comparabilidade, conjunto completo de demonstrações e notas explicativas.
+> - [[#- Ajuste a Valor Presente (CPC 12); e|AVP (CPC 12)]] e [[#- Ativo Realizável a Longo Prazo - ARLP;|ARLP]]: dedução da receita em vendas a prazo e apropriação subsequente como receita financeira.
 > - [[#Operações com Mercadoria(CMV, RCM, Tributos, Frete, etc.)|CMV e Tributos sobre Vendas]]: apuração de CMV/CSP, créditos de ICMS/PIS/COFINS e descontos incondicionais.
-> - [[#Ativo Não Circulante Mantido para Venda|Operações Descontinuadas (CPC 31)]]: apresentação líquida em linha única.
-> - [[#Debêntures|Debêntures]]: participação estatutária de debenturistas no LADIR.
-> - [[#Tributos sobre Lucro (CPC 32); e|Tributos sobre o Lucro (CPC 32)]]: apuração das provisões correntes e diferidas de IRPJ/CSLL.
+> - [[#- Ativo Não Circulante Mantido para Venda|Operações Descontinuadas (CPC 31)]]: apresentação líquida em linha única.
+> - [[#- Debêntures|Debêntures]]: participação estatutária de debenturistas no LADIR.
+> - [[#- Tributos sobre Lucro (CPC 32); e|Tributos sobre o Lucro (CPC 32)]]: apuração das provisões correntes e diferidas de IRPJ/CSLL.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, DRE)
 > - FGV, SEFAZ-ES 2021 (Consultor) → tributos deduzidos da receita bruta: **ICMS e ISS** (gab. C, PDF 7 p. 52).
@@ -9907,6 +9899,10 @@ A correta contabilização desses eventos exige confronto sistemático:
 
 ___
 # CONTABILIDADE DE CUSTOS
+
+> [!info] Fora do edital RFB 2026
+> O edital cobra só Contabilidade Geral e Avançada. Custos fica como complemento: não gaste sessão aqui.
+
 ## Percentual de cobrança (VINTEUM Fiscal 4.0)
 
 *Fonte: Guia de Estudo Regular Fiscal 4.0 (VINTEUM) — bancas FCC, FGV e CEBRASPE. Disciplina "Contabilidade de Custos" no guia (a parte "Avançada" desta nota fica coberta pela tabela em `P1 - Contabilidade Geral.md`).*

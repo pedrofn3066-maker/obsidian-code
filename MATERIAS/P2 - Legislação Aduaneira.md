@@ -8,7 +8,6 @@ pontos: 24
 pontos_2023: 10
 origem: RFB 2023 (FGV)
 prioridade: crítico
-status: esqueleto
 cssclasses:
   - estudo
 ---
@@ -17,11 +16,8 @@ cssclasses:
 
 ## Cobrança na prova (RFB 2023, FGV)
 
-> **10 questões de 140** em Legislação Aduaneira, no Módulo II (tarde) da prova de Auditor-Fiscal da Receita Federal de 19/03/2023 (FGV). Segundo o Gran Cursos, todos os itens valeram 1 ponto (não conferido no edital). Peso é hipótese até o edital de 2026 sair.
-> Prioridade: **crítico**
-
-> [!todo] Nota em esqueleto (criada em 05/12/2026)
-> Os headings abaixo seguem os capítulos do material em `inbox/RFB/Legislacao-Aduaneira/` (texto extraído em `.vault-meta/pdf-md/RFB/Legislacao-Aduaneira/`) e são provisórios até o edital. O conteúdo entra tópico a tópico pelo `/absorver-pdf`, com a tabela de distribuição aprovada antes de gravar.
+> **Edital RFB 2026 (FGV): 12 questões · peso 2 · 24 pontos (Módulo II), mais uma discursiva de 30 pontos**
+> Na prova de 2023 foram 10 de 140 questões.
 
 ---
 
@@ -264,7 +260,7 @@ cssclasses:
 > **O erro clássico:** a banca tira o "para efeito de controle aduaneiro" do § 1º e afirma que a ZPE "integra" ou "faz parte" da zona primária. Outra troca: dizer que águas territoriais e espaço aéreo ficam fora do território aduaneiro, quando o art. 3º, II, os põe na zona secundária.
 
 > [!info]- Ponte
-> - [[P2 - Comércio Internacional#Mercosul]]: a "união aduaneira imperfeita" e as Áreas de Controle Integrado do Acordo de Recife pertencem ao Mercosul (nota ainda em esqueleto).
+> - [[P2 - Comércio Internacional#Mercosul]]: a "união aduaneira imperfeita" e as Áreas de Controle Integrado do Acordo de Recife pertencem ao Mercosul.
 > - [[P2 - Legislação Aduaneira#Regimes aduaneiros aplicados em áreas especiais]]: o regime da ZPE (art. 534 do RA, citado no § 1º).
 
 ### Zonas de vigilância aduaneira (RA, art. 4º)
@@ -832,7 +828,7 @@ cssclasses:
   - Homologação expressa ou tácita; sem prazo em lei, **5 anos do fato gerador** (CTN, art. 150, § 4º), salvo dolo, fraude ou simulação (p. 23).
   - A **DUIMP** sucede a **DI**, desligada ao longo de 2026 no Novo Processo de Importação; a legislação ainda fala em DI (p. 23).
 - **Base de cálculo** (art. 75): alíquota **ad valorem** → <mark>valor aduaneiro</mark> (Acordo de Valoração do Artigo VII do GATT, com status de lei ordinária); alíquota **específica** → <mark>quantidade</mark> na unidade de medida (ex.: US$ 2,00/kg sobre 2.000 kg). O valor aduaneiro não é exatamente o CIF, mas suas parcelas principais são mercadoria, frete e seguro internacionais: "toma-se como base o valor CIF" é aceitável (p. 24).
-- **Alíquota:** a da **TEC**, vigente na data do fato gerador, salvo RTS, bagagem em tributação especial e RTU; em acordo internacional prevalece o tratamento do acordo, <mark>salvo se a TEC for mais favorável</mark> (art. 95) (p. 24-25).
+- **Alíquota:** a da **TEC**, vigente na data do fato gerador, salvo RTS, bagagem em tributação especial e RTU; em acordo internacional prevalece o tratamento do acordo, <mark>salvo se a TEC for mais favorável</mark> (art. 95) (p. 24-25). TEC e exceções: [[P2 - Comércio Internacional#Mercosul: Tarifa Externa Comum (TEC) e suas exceções (LETEC, desabastecimento, ex-tarifários, desequilíbrios, automotivo, OMC e perfurações)]].
 - **Câmbio:** taxa vigente na data do fato gerador (art. 97); desde 3/6/2012 (Decisão CMC 13/2007), a taxa do fechamento do **dia anterior** à numeração da declaração (p. 25).
 - **Pagamento:** <mark>na data do registro da declaração</mark>, por débito automático; <mark style="background:rgba(255,0,0,0.25)">o Ministro da Fazenda</mark> pode fixar outros momentos em casos especiais (art. 107). Depósito em garantia: na **Caixa Econômica Federal** (p. 26).
 
@@ -855,7 +851,7 @@ cssclasses:
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)]]: o II no CTN (fato gerador, base de cálculo e contribuinte).
-> - [[P2 - Comércio Internacional#Valoração aduaneira (Artigo VII do GATT) e incentivos à exportação]]: os métodos do valor aduaneiro (nota ainda em esqueleto).
+> - [[P2 - Comércio Internacional#Valoração aduaneira (Artigo VII do GATT) e incentivos à exportação]]: os métodos do valor aduaneiro.
 
 ### II: fato gerador e seu momento
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -1306,14 +1302,14 @@ cssclasses:
 > **O erro clássico:** trocar os prazos (3 anos é só para diplomatas e organismos internacionais) ou aplicar à isenção objetiva o "paga antes de transferir".
 
 > [!info]- Ponte
-> - [[P2 - Comércio Internacional#Políticas de comércio exterior do Brasil e financiamento às exportações]]: ex-tarifário como instrumento de política industrial (nota ainda em esqueleto).
+> - [[P2 - Comércio Internacional#Políticas de comércio exterior do Brasil e financiamento às exportações]]: ex-tarifário como instrumento de política industrial.
 
 ### II: imunidades e exame de similaridade
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - O RA traz **uma só** imunidade do II: <mark>livros, jornais, periódicos e o papel destinado a sua impressão</mark> (art. 211-A; CF, art. 150, VI, "d"). Controle: **registro especial** na RFB de quem comercializa, importa ou adquire esse papel; desviar a finalidade gera responsabilidade pelos tributos (art. 211-B) (p. 63-64).
 - **Literalidade × STF** (p. 64-66): as importações por entes federativos e autarquias, partidos políticos e instituições de educação ou assistência social aparecem no RA como **isenção** (art. 136, I, "a" e "b"). Para o STF, a imunidade alcança os impostos em geral, inclusive o II: imunidade recíproca de Município importador (AI 518.405 AgR) e de entidade assistencial sem fins lucrativos que incorpora o bem ao patrimônio e o usa nas finalidades (RE 626.293; AI 481.586 AgR). Na prova: literalidade → **isenção**; jurisprudência → **imunidade**.
-- No **Analista 2023** (FGV), a imunidade do livro alcançava os <mark><mark style="background:rgba(255,0,0,0.25)">componentes eletrônicos que integram unidade didática com fascículos impressos</mark></mark> (C); a imunidade cobre livros eletrônicos (SV 57) e não depende de discricionariedade da RFB (p. 76-77).
+- No **Analista 2023** (FGV), a imunidade do livro alcançava os <mark style="background:rgba(255,0,0,0.25)">componentes eletrônicos que integram unidade didática com fascículos impressos</mark> (C); a imunidade cobre livros eletrônicos (SV 57) e não depende de discricionariedade da RFB (p. 76-77).
 - **Exame de similaridade:** condição para fruir isenção ou redução do II (art. 118); protege a indústria nacional (as beneficiadas devem preferir material nacional, art. 205). Feito pela **SECEX**, antes da importação, no controle administrativo (módulo **LPCO** do Portal Único). Critérios: <mark>qualidade, preço e prazo de entrega</mark> (art. 190); o preço compara com o custo CIF mais tributos (p. 66-67).
 - **Dispensados da similaridade** (art. 201): bagagem; missões diplomáticas e organismos internacionais; amostras e remessas sem valor comercial; partes para aeronaves ou embarcações **estrangeiras**; gêneros de primeira necessidade sujeitos a contingenciamento; partes e ferramentas que acompanham equipamento isento ou para seu reparo; doações a entidades sem fins lucrativos; loja franca; urnas eletrônicas; pesquisa científica até o limite anual (p. 67).
 
@@ -1434,7 +1430,7 @@ cssclasses:
 > **O erro clássico:** achar que a restituição do art. 110 depende de o transportador indenizar antes (§ 1º diz que não) ou que o crédito pode quitar os tributos do próprio registro da DUIMP (§ 1º do art. 113 veda).
 
 > [!info]- Ponte
-> - [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais]]: a admissão temporária para utilização econômica e a suspensão parcial (nota ainda em esqueleto).
+> - [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais]]: a admissão temporária para utilização econômica e a suspensão parcial.
 
 ### Taxa de Utilização do Siscomex
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1543,7 +1539,7 @@ cssclasses:
 - **Não constitui fato gerador** o desembaraço de produto nacional ou nacionalizado que retorne nas hipóteses do art. 70, I a V, ou da **exportação temporária**, ainda que descumprida (art. 238, § 2º). Para o II o art. 70 diz "não estrangeira"; para o IPI diz "não fato gerador", porque o IPI olha a procedência (p. 165-167).
 - **Não incidência** (art. 237, § 1º): só as hipóteses do art. 71, **I, II e V** (erro de expedição, reposição, embarcação que volta ao registro). Nas demais, pelo PDF (p. 168-169): perdimento impede o desembaraço, logo não há fato gerador, salvo mercadoria não localizada, consumida ou revendida; devolução antes do registro e destruição antes do desembaraço também não geram; mas a mercadoria em trânsito de passagem <mark>acidentalmente destruída sofre IPI</mark>, pois não há norma afastando.
 - **Pessoa física:** <mark>incide IPI</mark> na importação de veículo por pessoa natural para uso próprio (STF, RE 723.651): incide uma só vez, a não cumulatividade não serve de isenção, e a isonomia com o fabricante nacional exige a cobrança (p. 169-170).
-- **Base de cálculo** (art. 239): o valor que serve ou serviria de base do II, <mark><mark style="background:rgba(255,0,0,0.25)">mais o II e os encargos cambiais</mark></mark>; ⚠️ o IPI <mark style="background:rgba(255,0,0,0.25)">não integra a própria base</mark> (p. 170, 176, 180). **Contribuinte:** o importador (art. 241). Alíquota do II zero não implica IPI zero (p. 178).
+- **Base de cálculo** (art. 239): o valor que serve ou serviria de base do II, <mark style="background:rgba(255,0,0,0.25)">mais o II e os encargos cambiais</mark>; ⚠️ o IPI <mark style="background:rgba(255,0,0,0.25)">não integra a própria base</mark> (p. 170, 176, 180). **Contribuinte:** o importador (art. 241). Alíquota do II zero não implica IPI zero (p. 178).
 
 > [!quote]- Texto literal: RA, arts. 237 a 242
 > Art. 237. O imposto de que trata este Título, na importação, incide sobre produtos industrializados de procedência estrangeira (Lei nº 4.502, de 1964, art. 1º; e Decreto-Lei nº 34, de 18 de novembro de 1966, art. 1º).
@@ -3407,8 +3403,6 @@ cssclasses:
 > § 2º A certificação a que se refere o caput será concedida em caráter precário e a sua manutenção estará vinculada ao cumprimento dos requisitos e critérios estabelecidos em legislação específica. (Incluído pelo Decreto nº 10.550, de 2020).
 >
 > § 3º A Secretaria Especial da Receita Federal do Brasil do Ministério da Economia poderá, no âmbito de suas competências, editar atos normativos para disciplinar o disposto neste artigo e estender as medidas a que se refere o § 1º a procedimentos disciplinados por órgãos ou entidades anuentes, por meio de ato normativo conjunto. (Incluído pelo Decreto nº 10.550, de 2020).
->
-> APERFEIÇOAMENTO DAS ATIVIDADES DE FISCALIZAÇÃO
 
 > [!tip]- Lupa: o que o OTM faz e por quanto tempo responde (Q44)
 > **A ideia em uma frase:** o OTM faz o caminho inteiro com um só contrato, incluindo unitizar e consolidar; responde ao cliente do recebimento à entrega, e ao fisco durante o trânsito aduaneiro.
@@ -6948,7 +6942,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Hipóteses:** <mark>1% do valor aduaneiro</mark> da mercadoria (art. 711):
-  - **classificada incorretamente** na NCM, nas nomenclaturas complementares ou em outros detalhamentos (I);
+  - **classificada incorretamente** na NCM, nas nomenclaturas complementares ou em outros detalhamentos (I), assunto de [[P2 - Comércio Internacional#Classificação fiscal de mercadorias]];
   - **quantificada incorretamente** na unidade de medida estatística (II);
   - **informação omitida, inexata ou incompleta** de natureza administrativo-tributária, cambial ou comercial necessária ao controle aduaneiro (III): pessoas envolvidas, destinação, descrição completa, países de origem, procedência e aquisição, portos de embarque e desembarque (§ 1º).
 - **Mínimo:** <mark>R$ 500</mark> (§ 2º).
@@ -8273,7 +8267,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 
 - **O que é** (RA, art. 770, I; Decreto 1.488, art. 1º): elevação do II quando a importação de um produto **aumenta**, em termos **absolutos ou em relação à produção nacional**, a ponto de causar ou ameaçar <mark>prejuízo grave</mark> à indústria doméstica de bens **similares ou diretamente concorrentes**. Três elementos: **surto de importações**, **prejuízo grave** (ou ameaça) e **nexo causal** (p. 21).
 - **Comércio leal:** a salvaguarda <mark>não pune prática desleal</mark>; protege por um tempo a indústria que precisa se ajustar (p. 26).
-- **Investigação prévia obrigatória** (RA, art. 771): conduzida pela **SECEX** (pelo PDF, a **SDCOM**), de ofício, a pedido de outros órgãos federais ou da indústria doméstica (Decreto 1.488, art. 3º), com base em fatores **objetivos e quantificáveis** (p. 21–22).
+- **Investigação prévia obrigatória** (RA, art. 771): conduzida pela **SECEX**, por meio do **DECOM** (o PDF usa o nome antigo, SDCOM), de ofício, a pedido de outros órgãos federais ou da indústria doméstica (Decreto 1.488, art. 3º), com base em fatores **objetivos e quantificáveis** (p. 21–22).
 - **Quem fixa:** a <mark>CAMEX</mark>, provisórias e definitivas (RA, art. 771, par. ún.). ⚠️ O Decreto 1.488, art. 2º, ainda fala em ato conjunto dos **Ministros** da Indústria e da Fazenda; vale a CAMEX.
 - **Provisória** (RA, arts. 770, II, e 772; Decreto 1.488, art. 4º):
   - em **circunstâncias críticas**, com prova clara do nexo, quando a demora causaria dano **de difícil reparação**;
@@ -8347,12 +8341,12 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 - **Natureza:** cobrados <mark>independentemente de quaisquer obrigações tributárias</mark> (par. ún.). Segundo o PDF, **não são tributo em nenhuma hipótese**, porque são reação a ato ilícito (prática desleal) e o CTN, art. 3º, exclui sanção de ato ilícito (p. 30). Contraste: a salvaguarda como adicional do II **é** tributo.
 - **Margem de dumping, segundo o PDF** (p. 29–30): **absoluta** = valor normal − preço de exportação; **relativa** = absoluta ÷ preço de exportação. Exemplo do PDF: valor normal 10, exportação 8 → absoluta 2, relativa 25%.
 - **Quem faz o quê** (Lei 9.019):
-  - **SECEX** apura a margem ou o subsídio, o dano e o nexo, em processo administrativo (art. 5º); pelo PDF, a **SDCOM**;
+  - **SECEX** apura a margem ou o subsídio, o dano e o nexo, em processo administrativo (art. 5º), por meio do **DECOM** (o PDF usa o nome antigo, SDCOM);
   - **CAMEX** <mark>fixa os direitos</mark>, provisórios ou definitivos, e decide a suspensão da exigibilidade dos provisórios (art. 6º);
   - o ato de imposição indica **prazo, produto, valor, país** e razões, e, quando couber, os exportadores (art. 6º, par. ún.);
   - **compromisso** com o exportador ou o governo exportador, celebrado perante a SECEX e **homologado pela CAMEX** (art. 4º, § 1º): <mark>suspende a investigação</mark>, sem direitos provisórios ou definitivos (§ 2º).
-- ⚠️ **RA desatualizado nas fontes:** o art. 784 cita os **Decretos 1.602/1995 e 1.751/1995**; hoje a investigação antidumping segue o **Decreto 8.058/2013** e a de subsídios o **Decreto 10.839/2021** (segundo o PDF, p. 32 e 38; não baixados).
-- **A investigação** (petição com 25% e 50%, *de minimis*, volume insignificante, prazos, provisórios de 4 a 6 meses, revisão de 5 anos, tipos de subsídio) fica em [[P2 - Comércio Internacional#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]], a fichar pelo PDF 07, p. 31–39.
+- ⚠️ **RA desatualizado nas fontes:** o art. 784 cita os **Decretos 1.602/1995 e 1.751/1995**; hoje a investigação antidumping segue o **Decreto 8.058/2013** e a de subsídios o **Decreto 10.839/2021** (literais em [[P2 - Comércio Internacional#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]]).
+- **A investigação** (petição com 25% e 50%, *de minimis*, volume insignificante, prazos, provisórios de 4 a 6 meses, revisão de 5 anos, tipos de subsídio) fica em [[P2 - Comércio Internacional#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]].
 
 > [!quote]- Texto literal: RA, arts. 784 e 785 (Planalto)
 > Art. 784. Para os efeitos deste Decreto, entende-se por:
@@ -8388,7 +8382,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > | Quem investiga / quem aplica | SECEX / CAMEX | SECEX / CAMEX | SECEX / CAMEX |
 >
 > **A ideia em uma frase:** só a salvaguarda pode virar cota e só ela é tributo; antidumping e compensatório são resposta a prática desleal e se cobram por fora do tributo.
-> **O erro clássico:** responder "salvaguarda" contra dumping (AFRFB 2009, p. 39: errado, é antidumping). Outro: achar que o mesmo produto pode ter, ao mesmo tempo, antidumping e compensatório (segundo o PDF, não pode, p. 31).
+> **O erro clássico:** responder "salvaguarda" contra dumping (AFRFB 2009, p. 39: errado, é antidumping). Outro: generalizar a vedação de cumular as duas medidas. O Decreto 10.839/2021, art. 2º, § 2º, proíbe aplicar antidumping e compensatória ao mesmo tempo para neutralizar a **mesma situação** de dumping ou de subsídio à exportação.
 
 > [!info]- Ponte
 > - [[P2 - Comércio Internacional#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]]: o Artigo VI do GATT e a investigação.
@@ -8453,6 +8447,10 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 ### Verificação de origem não preferencial: país de origem, transformação substancial, competência e multas (Lei 12.546/2011, arts. 28 a 45)
 - [ ] status [dom:: 0] [peso:: 2]
 
+> [!info]- Ponte
+> - [[P2 - Comércio Internacional#Os anexos do Acordo de Marrakesh, single undertaking e GATT 1994 × GATT 1947 (Acordo Constitutivo, arts. II e XVI)]]: o Acordo sobre Regras de Origem está no Anexo 1A.
+> - [[P2 - Comércio Internacional#ALADI: regras de origem preferenciais, estrutura institucional e Convênio de Pagamentos e Créditos Recíprocos (CCR)]]: a origem **preferencial**, que dá direito à preferência tarifária.
+
 > [!info] Fonte
 > **Lastro:** só a lei. O PDF da aula 7 do Estratégia traz apenas o título do item (p. 60). **Texto literal:** Lei 12.546/2011, arts. 28 a 45, página compilada do Planalto baixada em 07/12/2026 (cópia em `inbox/RFB/fontes-oficiais/`), na redação vigente (alterações da Lei 14.195/2021). Não há questão FGV no cofre sobre o tema.
 
@@ -8515,5 +8513,5 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > [!info]- Ponte
 > - [[#Direitos antidumping e compensatórios: conceito, natureza e quem faz o quê (RA, arts. 784 e 785; Lei 9.019/1995, arts. 1º e 4º a 6º)]]: o direito que a origem decide cobrar.
 > - [[#Salvaguardas: conceito, provisória × definitiva, forma, prazo e natureza (RA, arts. 770 a 773; Decreto 1.488/1995, arts. 1º, 4º e 9º)]]: a outra medida não preferencial.
-> - [[#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: o licenciamento, momento da verificação pela Secex.
+> - [[#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: o licenciamento. A verificação de origem pela Secex ocorre por denúncia ou de ofício, havendo indícios, e não depende dessa fase.
 > - [[P2 - Comércio Internacional#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]]: a investigação de defesa comercial.

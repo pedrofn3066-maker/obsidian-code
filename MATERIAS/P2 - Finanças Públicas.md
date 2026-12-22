@@ -3,7 +3,7 @@ disciplina: Finanças Públicas
 bloco: Finanças Públicas
 revisado:
 prova: I
-peso: 2
+peso: 1
 pontos: 0
 origem: CE 2026 · SP 2026
 prioridade: importante
@@ -18,10 +18,8 @@ cssclasses:
 
 # Finanças Públicas
 
-> ****Zero na âncora BA 2019** — disciplina específica em CE 2026**
-> Prioridade: **importante**
-
-Não existia como disciplina autônoma no edital baiano de 2019, mas é bloco específico nos editais FCC recentes. É também onde sua preparação anterior transfere melhor.
+> **Edital RFB 2026 (FGV): Economia e Finanças Públicas somam 6 questões · peso 1 · 6 pontos (Módulo I)**
+> A disciplina está em três notas: esta, [[P1 - Micro e Finanças Públicas]] e [[P1 - Macro Economia]].
 
 ---
 

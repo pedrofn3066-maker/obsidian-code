@@ -2,8 +2,8 @@
 disciplina: Direito Administrativo
 bloco: Const./Adm./Civil/Penal
 revisado:
-prova: II
-peso: 2
+prova: I
+peso: 1
 pontos: 8
 pontos_2023: 8
 origem: BA 2019 · CE 2026 · SP 2026
@@ -57,11 +57,12 @@ cssclasses:
 
 Jurisprudência (Súmulas Vinculantes + julgados STF/STJ): [[Resumo Jurisprudencia - Direito Administrativo (VINTEUM)]] · [[Sumulas Vinculantes - Direito Administrativo]]
 
-> **15 questões · peso 2 · **30 pontos** · 9,1% da nota**
-> Prioridade: **importante**
+> **Edital RFB 2026 (FGV): 8 questões · peso 1 · 8 pontos (Módulo I)**
 
-Duas matérias grandes disputando quinze questões — o retorno marginal cai rápido. Priorize o recorte que conversa com o cargo e pare. Nos editais FCC recentes, este bloco vem somado a Civil e Penal, o que reduz ainda mais o espaço de cada uma.
+Matéria grande para poucas questões: priorize o que a FGV já cobrou.
+
 [[ERRO DIREITO ADMINISTRATIVO]]
+
 ---
 
 > [!info]- Como preencher
@@ -380,7 +381,7 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]]: os arts. 20 a 24 da LINDB disciplinam os reflexos práticos das orientações gerais e jurisprudência vinculante na segurança jurídica.
-> - [[P1 - Direito Constitucional#Poder Judiciário e Súmula Vinculante]]: o rito de edição, revisão e reclamação contra descumprimento de SV.
+> - [[P1 - Direito Constitucional#Súmula vinculante e reclamação (art. 103-A)]]: o rito de edição, revisão e reclamação contra descumprimento de SV.
 
 
 ## - Ausência de Competência: agente de fato.
@@ -1207,8 +1208,7 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 - **Associação pública = autarquia** (a "autarquia interfederativa"). O art. 41, IV, do CC lista "as autarquias, inclusive as associações públicas" entre as pessoas de direito público interno. Por ser autarquia, paga por **precatório** (CF, art. 100). Só o consórcio de direito **público** é associação pública; o de direito privado não é autarquia. Lastro: CC, art. 41, IV; Lei 11.107/2005, art. 6º, I; comentário do TEC (24/10).
 - **Contrato de rateio**: formaliza as obrigações financeiras de cada ente consorciado; sua vigência não pode ser superior à das dotações que o suportam.
 - **Contrato de programa**: constitui e regula as obrigações entre um ente da Federação (ou entidade de sua Administração Indireta) e o consórcio público ou outro ente, no âmbito da gestão associada.
-- A retirada do consorciado só produz efeitos após a assembleia geral aprovar (protege a estabilidade do consórcio).
-  - ⚠️ O PDF (Estratégia, Consórcios, p. 14) diz outra coisa: a retirada se faz por ato formal do representante na assembleia geral, na forma previamente disciplinada por lei (art. 11), e não depende de aprovação da assembleia. Ver [[#Consórcios públicos: retirada, alteração e extinção]].
+- **Retirada**: ato formal do representante do ente na assembleia geral, na forma previamente disciplinada por lei (Lei 11.107/2005, art. 11). <mark style="background:rgba(255,0,0,0.25)">Não depende de aprovação da assembleia</mark>; o que passa pela assembleia e por lei de todos os entes é a **extinção** do consórcio (art. 12). Ver [[#Consórcios públicos: retirada, alteração e extinção]].
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Convênios, Consórcios e Instrumentos Congêneres.]]: aqui está o detalhamento distintivo entre consórcio público (personalidade jurídica própria) e convênio (sem personalidade jurídica, mera cooperação).
@@ -1220,28 +1220,18 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 
 **Atributos do ato**
 
->**imperatividade****:** Alguns atos são **impostos unilateralmente pela Administração**, independentemente da concordância do particular (ex: multa).
-  **Autoexecutoriedade:** Permite que a Administração **execute diretamente** o ato, **sem necessidade de autorização judicial prévia**, <mark style="background:#fff88f">quando a lei o permite ou em casos de urgência</mark>.
+- **Imperatividade:** alguns atos são **impostos unilateralmente pela Administração**, sem depender da concordância do particular (ex.: multa).
+- **Autoexecutoriedade:** a Administração **executa diretamente** o ato, **sem autorização judicial prévia**, <mark style="background:#fff88f">quando a lei o permite ou em casos de urgência</mark>.
 
-**Espécies: qual é o conteúdo?**
+**Espécies: qual é o conteúdo? (NONEP)**
 
-A questão versa sobre a conceituação dos **atos administrativos ordinatórios**. A doutrina administrativista classifica os atos administrativos em **cinco categorias** distintas, considerando o conteúdo e a finalidade de cada manifestação administrativa. Essa classificação pode ser memorizada através do acrônimo **_NONEP_**, que representa:
-
-> **N** - Normativos
-> 
-> **O** - Ordinatórios**N** - Negociais
-> 
-> **E** - Enunciativos
-> 
-> **P** - Punitivos
-
-- Cada uma dessas espécies possui características próprias e abrange diferentes tipos de atos, distinguindo-se pela natureza do conteúdo veiculado e pelos efeitos jurídicos produzidos pela Administração Pública.
-Os **atos ordinatórios** são aqueles utilizados pela Administração para organizar seu **funcionamento interno** e disciplinar o **comportamento de seus agentes**. Têm como características principais serem **manifestações internas** (não atingem particulares), decorrerem da **hierarquia administrativa** e visarem à **organização dos serviços públicos**. Conforme nos ensina **Alexandre Mazza** (_Manual de Direito Administrativo. 13. ed. São Paulo: SaraivaJur, 2023, p. 463_):
-Os atos administrativos ordinatórios possuem a finalidade de disciplinar o funcionamento da Administração e a conduta funcional dos agentes públicos, portanto, eles têm alcance interno. Nessa linha, o seu fundamento é o poder hierárquico, pois esses atos são editados por um superior, tendo como destinatários os seus subordinados.
-
-_Dica:_
-_Atos normativos → Baseia-se no Poder regulamentar_
-_Atos ordinários  → Baseia-se no Poder hierárquico_
+| Letra | Espécie | Ideia |
+| --- | --- | --- |
+| **N** | Normativos | gerais e abstratos; base no **poder regulamentar** |
+| **O** | Ordinatórios | funcionamento **interno** e conduta dos agentes; base no **poder hierárquico**; não atingem particulares |
+| **N** | Negociais | vontade da Administração coincide com o pedido do particular |
+| **E** | Enunciativos | atestam ou opinam |
+| **P** | Punitivos | aplicam sanção |
 
 **Atos negociais em detalhe:**
 
@@ -2053,15 +2043,13 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
     - **Qualificação**: ato discricionário do Chefe do Poder Executivo;
     - **Áreas de atuação expressas**: ensino, pesquisa científica, desenvolvimento tecnológico, proteção ao meio ambiente, cultura e saúde;
     - **Vínculo formal**: <mark style="background:rgba(240, 167, 216, 0.55)">Contrato de Gestão</mark>;
-    - **Governança**: exige Conselho de Administração colegiado composto por 20% a 40% de representantes do Poder Público e da sociedade civil;
-      - ⚠️ Os percentuais acima não estão no PDF do Estratégia (Terceiro Setor, p. 14), que só diz que o conselho reúne representantes do Poder Público, da sociedade e da própria entidade. Conferir no art. 3º da Lei 9.637/1998.
+    - **Governança**: exige Conselho de Administração (Lei 9.637/1998, art. 3º) com 20% a 40% de membros natos do Poder Público e 20% a 30% de membros natos de entidades da sociedade civil, que juntos devem ser <mark>mais de 50%</mark> do conselho; mandato de 4 anos, com uma recondução;
     - **Fomento estatal**: destinação de dotações orçamentárias, cessão especial de bens públicos e cessão de servidores públicos com ônus para a origem;
     - **Dispensa de licitação**: o Poder Público pode celebrar contrato de gestão com OS com dispensa de licitação fundamentada em lei (STF, ADI 1.923).
       - ⚠️ Atualização (Estratégia, Terceiro Setor, p. 18–19): a dispensa era da Lei 8.666 (art. 24, XXIV), e a Lei 14.133 não a repetiu. Hoje não se licita porque o contrato de gestão é parceria (ADI 1.923), e não por dispensa. Ver [[#Organizações sociais (Lei 9.637/1998)]].
   - <mark style="background:rgba(240, 200, 0, 0.2)">Organizações da Sociedade Civil de Interesse Público (OSCIP — Lei nº 9.790/1999)</mark>:
     - **Qualificação**: ato <mark style="background:rgba(240, 167, 216, 0.55)">vinculado</mark> outorgado pelo Ministério da Justiça (preenchidos os requisitos legais, o administrador é obrigado a conceder a qualificação);
-    - **Vedações de qualificação**: entidades sindicais, partidos políticos, cooperativas, instituições financeiras e entidades de assistência social vinculadas a empresas privadas;
-      - ⚠️ O rol do art. 2º no PDF (Terceiro Setor, p. 26–27) não traz "entidades de assistência social vinculadas a empresas privadas" e traz outros itens (sociedades comerciais, instituições religiosas, OS, fundações públicas, hospitais e escolas não gratuitos etc.). Vale o rol de [[#OSCIP (Lei 9.790/1999)]].
+    - **Vedações de qualificação**: entre outras, sociedades comerciais, sindicatos, instituições religiosas, partidos, cooperativas, OS, fundações públicas e organizações creditícias vinculadas ao sistema financeiro (Lei 9.790/1999, art. 2º). Rol completo em [[#OSCIP (Lei 9.790/1999)]];
     - **Vínculo formal**: <mark style="background:rgba(240, 167, 216, 0.55)">Termo de Parceria</mark>;
     - **Governança**: Conselho Fiscal obrigatório; admite remuneração dos dirigentes estatutários que atuem efetivamente na gestão executiva;
     - **Seleção**: escolha mediante procedimento público prévio (Concurso de Projetos).
@@ -2444,6 +2432,7 @@ Esquema do PDF (p. 9): como o cursinho separa os princípios do processo. É a c
 > - [[ERRO DIREITO ADMINISTRATIVO#29/09]]: o erro #4099196 (IBAM) foi nos arts. 2º e 3º desta lei.
 > - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: processo específico (art. 69), em que a Lei 9.784 se aplica apenas subsidiariamente.
 > - [[P2 - Legislação Aduaneira#Exigência do crédito no processo aduaneiro: remessa ao PAF (RA, arts. 768 e 769)]]: ponte com o PAF federal (Decreto 70.235/1972).
+
 > [!example]- Cobrado em prova (FGV, questão do PDF Estratégia, Lei 8.112 Parte 3)
 > - FGV, TRF3 2025 Juiz Federal → certa: interpretar a norma da forma que melhor garanta o fim público, **vedada a aplicação retroativa de nova interpretação**; erradas: a Lei 9.784 como norma geral pelo art. 22, I, da CF; competência indelegável em qualquer caso; consulta pública que dá, por si, a condição de interessado (gab. B, p. 73–74).
 
@@ -4467,7 +4456,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Bens Públicos.]]: a desapropriação converte bem particular em bem público dominical ou de uso especial.
-> - [[P1 - Direito Constitucional#Direitos e Deveres Individuais e Coletivos]]: o regime constitucional da função social da propriedade e garantias fundamentais.
+> - [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]: o regime constitucional da função social da propriedade e garantias fundamentais.
 
 ### Requisição administrativa (CF, art. 5º, XXV)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
@@ -4880,7 +4869,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
     - O convênio administrativo remanesce aplicado a ajustes celebrados entre **entes públicos entre si** (União, Estados, Municípios) ou ajustes com serviços complementares de saúde do SUS (CF, art. 199, § 1º).
   - **Aplicação Subsidiária da Lei 14.133/2021 (arts. 184 e 184-A)**:
     - O art. 184 aplica as disposições da Lei de Licitações subsidiariamente aos convênios, acordos e ajustes congêneres no que couber;
-    - O art. 184-A (acrescido pela LC 213/2025) instituiu procedimento simplificado para transferências e convênios da União com valores inferiores a R$ 1.500.000,00.
+    - O art. 184-A (acrescido pela Lei 14.770/2023) instituiu procedimento simplificado para transferências e convênios da União com valores inferiores a R$ 1.500.000,00.
 - **Consórcios Públicos (Lei nº 11.107/2005)**:
   - Instrumento de cooperação federativa firmado exclusivamente entre entes políticos (União, Estados, DF e Municípios) para gestão compartilhada de serviços e obras públicas.
   - *Regra Federativa*: a União só participará de consórcio público em que também façam parte todos os Estados em cujos territórios estejam situados os Municípios consorciados.
@@ -5797,7 +5786,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#Agentes da contratação (arts. 7º a 10)]]: o art. 19, IV (modelos de minutas com o auxílio dos órgãos jurídicos e de controle interno) conversa com o art. 8º, § 3º.
 > - [[P1 - Direito Administrativo#Princípios (art. 5º)]]: economicidade e eficiência (art. 20) e desenvolvimento nacional sustentável (art. 26) estão no rol do art. 5º.
 > - [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: o sigilo do orçamento do art. 24 contrasta com a publicidade da LAI.
-> - [[P1 - Direito Administrativo#- Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).]]: o programa de integridade do art. 25, § 4º (heading ainda vazio).
+> - [[P1 - Direito Administrativo#- Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).]]: o programa de integridade do art. 25, § 4º.
 > - [[2026-09-18 Direito Administrativo]] e [[2026-10-01 Direito Administrativo]]: Objetivos, Fases e Formalidades teve 0/1 em 18/09; o assunto do TEC "Instrução do Processo Licitatório (arts. 18 a 27)" entrou no caderno de 01/10 e saiu sem erro.
 
 > [!quote]- Texto literal: Art. 18 (Lei 14.133/2021, PDF p.1)
@@ -6948,7 +6937,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]]: o art. 5º manda aplicar a LINDB junto com os 22 princípios.
 > - [[2026-09-18 Direito Administrativo]]: Princípios (art. 5º) saiu sem erro em 18/09.
-> - [[P1 - Direito Administrativo#Administração pública na CF/88 e princípios]]: heading de jurisprudência sobre a Administração na CF/88 e os princípios, ainda vazio.
+> - [[P1 - Direito Administrativo#Administração pública na CF/88 e princípios]]: o heading ainda está vazio.
 
 > [!quote]- Texto literal: Art. 5º (Lei 14.133/2021, PDF p.1)
 > Art. 5º Na aplicação desta Lei, serão observados os princípios da legalidade, da impessoalidade, da moralidade, da publicidade, da eficiência, do interesse público, da probidade administrativa, da igualdade, do planejamento, da transparência, da eficácia, da segregação de funções, da motivação, da vinculação ao edital, do julgamento objetivo, da segurança jurídica, da razoabilidade, da competitividade, da proporcionalidade, da celeridade, da economicidade e do desenvolvimento nacional sustentável, assim como as disposições do Decreto-Lei nº 4.657, de 4 de setembro de 1942 (Lei de Introdução às Normas do Direito Brasileiro).
@@ -8261,7 +8250,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]: o art. 91, § 4º, manda consultar o Ceis e o Cnep antes de formalizar ou prorrogar o contrato.
 > - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: o programa de integridade do art. 25, § 4º (grande vulto) conversa com o art. 156, § 1º, V, e o art. 163, parágrafo único.
 > - [[P1 - Direito Administrativo#Hipóteses de extinção dos contratos (arts. 137 a 139)]]: o art. 139 (execução da garantia, retenção de créditos) e o art. 162 (multa de mora convertida em compensatória e extinção unilateral).
-> - [[P1 - Direito Administrativo#- Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).]]: heading ainda vazio; o art. 155, XII, e o art. 159 remetem aos atos lesivos e ao rito da Lei 12.846.
+> - [[P1 - Direito Administrativo#- Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).]]: o art. 155, XII, e o art. 159 remetem aos atos lesivos e ao rito da Lei 12.846.
 > - [[2026-09-03 S5 Direito Administrativo]]: o caderno de 03/09 tinha "Infrações e sanções adm (14.133)" entre os erros a revisar.
 
 > [!quote]- Texto literal: Art. 155 (Lei 14.133/2021, PDF p.4)
@@ -8711,7 +8700,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - [[P1 - Direito Administrativo#Consórcios públicos (Lei nº 11.107/2005)]]: os consórcios preferenciais dos Municípios com até 10.000 habitantes para as centrais de compras do art. 181.
 > - [[P1 - Direito Administrativo#Definições (art. 6º)]], [[P1 - Direito Administrativo#Critérios de julgamento (arts. 33 a 39)]], [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]], [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] e [[P1 - Direito Administrativo#Formalização dos contratos (arts. 89 a 95)]]: os valores atualizados por decreto (arts. 6º, XXII; 37, § 2º; 70, III; 75; 95, § 2º) seguem o art. 182.
 > - [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] e [[P1 - Direito Administrativo#Impugnações, pedidos de esclarecimento e recursos (arts. 164 a 168)]]: os prazos em dias úteis (arts. 55, 94 e 164 a 167) são contados pelo art. 183.
-> - [[P1 - Direito Administrativo#- Convênios, Consórcios e Instrumentos Congêneres.]]: heading ainda vazio; o art. 184 e o art. 184-A tratam dos convênios e do regime simplificado.
+> - [[P1 - Direito Administrativo#- Convênios, Consórcios e Instrumentos Congêneres.]]: o art. 184 e o art. 184-A tratam dos convênios e do regime simplificado.
 > - [[P1 - Direito Administrativo#Alteração dos contratos e dos preços (arts. 124 a 136)]]: o art. 184, § 2º, remete ao reequilíbrio do art. 124, II, "d".
 > - [[P1 - Direito Administrativo#- Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.]]: o art. 185 aplica os crimes do art. 178 às licitações das estatais.
 > - [[P1 - Direito Administrativo#Municípios de pequeno porte (art. 176)]]: os prazos transitórios dos Municípios com até 20.000 habitantes.
@@ -9287,7 +9276,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
   - A regra geral é a **vedação de acumulação remunerada de cargos públicos** (estendida a empregos e funções na administração direta e indireta);
   - Exceções constitucionais expressas (desde que haja compatibilidade de horários):
     - (a) dois cargos de professor;
-    - (b) um cargo de professor com outro técnico ou científico (e inovação da EC 138/2025 para professores);
+    - (b) um cargo de professor com outro <mark>de qualquer natureza</mark> (redação da EC 138/2025; antes, só com cargo técnico ou científico);
     - (c) dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.
   - **Teto Constitucional na Cumulação Lícita (STF — Tema 377 de Repercussão Geral)**:
     - Nas hipóteses em que a Constituição autoriza a acumulação lícita de cargos públicos, o teto remuneratório constitucional (subsídio dos Ministros do STF — art. 37, XI) **incide isoladamente sobre a remuneração de cada um dos cargos**, e não sobre o somatório dos proventos recebidos.
@@ -9445,7 +9434,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 ### Acumulação e mandato eletivo (arts. 37, XVI e XVII, e 38)
 - [ ] status [dom:: 0] [peso:: 2]
 - **Regra e alcance:** é vedada a acumulação **remunerada**; a vedação abrange cargos, empregos e funções em toda a Administração direta e indireta, inclusive subsidiárias e sociedades controladas (art. 37, XVII). Atividade gratuita, como a de mesário, não conta (Estratégia, Agentes Públicos, p. 114–115).
-- **Exceções (art. 37, XVI):** com **compatibilidade de horários** e no máximo **dois** vínculos: dois de professor; <mark>um de professor com outro técnico ou científico</mark>; dois privativos de profissionais de saúde com profissão regulamentada. O teto incide sobre cada cargo, sem somar (p. 116). Não há hipótese de dois cargos técnicos ou de três cargos (p. 116).
+- **Exceções (art. 37, XVI):** com **compatibilidade de horários** e no máximo **dois** vínculos: dois de professor; <mark>um de professor com outro de qualquer natureza</mark> (EC 138/2025; antes, só técnico ou científico); dois privativos de profissionais de saúde com profissão regulamentada. O teto incide sobre cada cargo, sem somar (p. 116). Não há hipótese de dois cargos técnicos ou de três cargos (p. 116).
 - **Proventos + remuneração:** aposentado por regime próprio só acumula proventos com cargo que seria acumulável na atividade, com **mandato eletivo** ou com **cargo em comissão**; quem se aposentou pelo RGPS pode ocupar qualquer cargo (p. 119–121); mais de uma aposentadoria de regime próprio só nos cargos acumuláveis (art. 40, § 6º) (p. 121).
 - **Mandato eletivo (art. 38, p. 121–122):**
   - Federal, estadual ou distrital → **afastado** do cargo, recebe pelo mandato.
@@ -10138,7 +10127,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 ### Acumulação e responsabilidades (arts. 118 a 126-A)
 - [ ] status [dom:: 0] [peso:: 2]
-- **Acumulação (art. 118):** vedada a remunerada, salvo, com compatibilidade de horário, dois cargos de professor, um de professor com outro técnico ou científico, ou dois privativos de profissionais de saúde (rol da CF); a vedação alcança autarquias, fundações, EP e SEM de todos os entes (§ 1º); proventos só se acumulam com vencimento quando os cargos seriam acumuláveis na atividade (Estratégia, Lei 8.112 Parte 3, p. 9). Um só cargo em comissão, salvo interinidade com opção de remuneração (art. 119); quem acumula dois efetivos e assume comissão se afasta dos dois, salvo compatibilidade com um deles declarada pelas autoridades máximas (art. 120) (p. 9–10).
+- **Acumulação (art. 118):** vedada a remunerada, salvo, com compatibilidade de horário, dois cargos de professor, um de professor com outro de qualquer natureza (EC 138/2025), ou dois privativos de profissionais de saúde (rol da CF); a vedação alcança autarquias, fundações, EP e SEM de todos os entes (§ 1º); proventos só se acumulam com vencimento quando os cargos seriam acumuláveis na atividade (Estratégia, Lei 8.112 Parte 3, p. 9). Um só cargo em comissão, salvo interinidade com opção de remuneração (art. 119); quem acumula dois efetivos e assume comissão se afasta dos dois, salvo compatibilidade com um deles declarada pelas autoridades máximas (art. 120) (p. 9–10).
 - **Três esferas (art. 121):** o servidor responde civil, penal e administrativamente pelo exercício irregular das atribuições (p. 10).
   - **Civil (art. 122):** ato omissivo ou comissivo, <mark>doloso ou culposo</mark>, com prejuízo ao erário ou a terceiros (responsabilidade subjetiva). Dano ao erário: execução dos bens e, faltando bens, cobrança na forma do art. 46. Dano a terceiro: o Estado indeniza e o servidor responde **em regresso** (CF, art. 37, § 6º). A obrigação passa aos **sucessores**, até o limite da herança (p. 10–11).
   - **Penal (art. 123):** crimes e contravenções imputados ao servidor nessa qualidade (CP, arts. 312 a 326) (p. 11).
@@ -10517,7 +10506,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Conceito para Agentes Públicos]]: o conceito geral de agente público, que o art. 2º da LIA amplia.
 > - [[P1 - Direito Administrativo#- Terceiro Setor (OS, OSCIP, OSC, ...)]]: OS, Oscip e OSC são as entidades dos §§ 6º e 7º e os parceiros do parágrafo único do art. 2º.
-> - [[P1 - Direito Administrativo#- Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).]]: heading ainda vazio; é a lei que prevalece sobre a LIA para a PJ (art. 3º, § 2º).
+> - [[P1 - Direito Administrativo#- Integridade e Combate à Corrupção. Lei Anticorrupção (Lei nº 12.846/2013).]]: é a lei que prevalece sobre a LIA para a PJ (art. 3º, § 2º).
 > - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q8]]: agente e particular na mesma contratação; a certa exigia dolo dos dois.
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q28 (gab. E · preliminar)
@@ -10793,7 +10782,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 
 > [!info]- Ponte
 > - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: a #3182473 errou o art. 21, § 3º ("apenas as sentenças penais") e a compensação do § 5º; o caderno registra o texto literal dos arts. 20 e 21.
-> - [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]]: heading ainda vazio; é onde fica o PAD e a demissão por improbidade (art. 132, IV) da Súmula 651.
+> - [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]]: é onde fica o PAD e a demissão por improbidade (art. 132, IV) da Súmula 651.
 > - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: o julgamento de contas pelo Tribunal de Contas, que o art. 21, II, declara irrelevante para a sanção.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Improbidade)

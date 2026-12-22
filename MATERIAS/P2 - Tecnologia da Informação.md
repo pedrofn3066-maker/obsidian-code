@@ -3,7 +3,7 @@ disciplina: Tecnologia da Informação
 bloco: Fluência de Dados
 revisado:
 prova: I
-peso: 2
+peso: 1
 pontos: 10
 pontos_2023: 10
 origem: BA 2019
@@ -19,12 +19,8 @@ cssclasses:
 
 # Tecnologia da Informação
 
-> **10 questões · peso 3 · **30 pontos** · 9,1% da nota**
-> Prioridade: **importante**
-
-Trinta pontos que a maioria trata como periférico — valia o mesmo que Matemática e RL e mais que Auditoria e Estatística Aplicada somadas.
-
-**Atenção:** nos editais FCC recentes, este bloco foi substituído por Fluência de Dados, bem mais exigente. Se a Bahia seguir o modelo, migre o esforço para lá.
+> **Edital RFB 2026 (FGV): Fluência em Dados tem 10 questões · peso 1 · 10 pontos (Módulo I)**
+> A disciplina está dividida em [[P2 - Fluência de Dados BD]], [[P2 - Fluência de Dados CD]] e [[P2 - Tecnologia da Informação]].
 
 ## Percentual de cobrança (VINTEUM Fiscal 4.0)
 
@@ -64,15 +60,6 @@ Trinta pontos que a maioria trata como periférico — valia o mesmo que Matemá
 > [!info]- Como preencher
 > Cada `- [ ]` é um tópico. Ajuste `[dom:: N]` de 0 a 5 ao estudar; acrescente `[rev:: AAAA-MM-DD]` para
 > o painel te cobrar. Escreva o conteúdo logo abaixo do cabeçalho do tópico, no formato que quiser.
-
-### Hardware, software e sistemas operacionais
-- [ ] status [dom:: 2] [peso:: 3]
-
-### Pacote de escritório; planilhas e fórmulas
-- [ ] status [dom:: 2] [peso:: 3]
-
-### Internet, navegadores e correio eletrônico
-- [ ] status [dom:: 2] [peso:: 3]
 
 ### Segurança da informação; malwares; backup
 - [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-18
@@ -815,11 +802,6 @@ As bancas cobram a norma de forma tangencial. O ciclo segue o **PDCA** e tem a *
 ### Banco de dados e noções de SQL
 - [ ] status [dom:: 2.5] [peso:: 3]
 
-### NF-e, CT-e, MDF-e, SPED e EFD
-- [ ] status [dom:: 2] [peso:: 3]
-
-
-
 ### Gerenciamento de Processos de Negócio (BPM/BPMN)
 - [ ] status [dom:: 3] [peso:: 3]
 
@@ -1321,9 +1303,6 @@ Responder
     
 - **Identification and Authentication Failures** → **1. Permitir ataques por força bruta ou outros ataques automatizados.**  
     Relaciona-se a falhas nos mecanismos de autenticação.
-
-#### - Open Worldwide Application Security Project — OWASP
-- [ ] status [dom:: 2] [peso:: 3]
 
 ### Gestão de Projetos (PMBOK 7)
 - [ ] status [dom:: 2] [peso:: 3]

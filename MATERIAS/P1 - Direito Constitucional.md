@@ -2,8 +2,8 @@
 disciplina: Direito Constitucional
 bloco: Const./Adm./Civil/Penal
 revisado:
-prova: II
-peso: 2
+prova: I
+peso: 1
 pontos: 8
 pontos_2023: 8
 origem: BA 2019 · CE 2026 · SP 2026
@@ -61,10 +61,9 @@ cssclasses:
 
 Jurisprudência (Súmulas Vinculantes + julgados STF/STJ): [[Resumo Jurisprudencia - Direito Constitucional (VINTEUM)]] · [[Sumulas Vinculantes - Direito Constitucional]]
 
-> **15 questões · peso 2 · 30 pontos** · 9,1% da nota
-> Prioridade: **importante**
+> **Edital RFB 2026 (FGV): 8 questões · peso 1 · 8 pontos (Módulo I)**
 
-Duas matérias grandes disputando quinze questões — o retorno marginal cai rápido. Priorize o recorte que conversa com o cargo e pare. Nos editais FCC recentes, este bloco vem somado a Civil e Penal, o que reduz ainda mais o espaço de cada uma.
+Matéria grande para poucas questões: priorize o que a FGV já cobrou.
 
 ---
 
@@ -209,14 +208,11 @@ d. **Regime de Governo**: _Democracia Participativa_.
 
 - **Julgados essenciais do STF sobre colisão de normas constitucionais e princípios:**
   - **Súmula Vinculante 45 (Júri vs. Foro por prerrogativa de função):** quando o foro por prerrogativa de função é estabelecido **apenas pela Constituição Estadual** (norma derivada), prevalece a competência do **Tribunal do Júri** (norma originária da CF/88, art. 5º, XXXVIII). ⚠️ **Contraste essencial:** se o foro especial está previsto **na própria Constituição Federal** (ex.: Deputados, Senadores, Juízes, Promotores — arts. 96, III, e 102, I, *b*), **prevalece o foro por prerrogativa da CF/88** pelo critério da **especialidade** entre normas originárias de mesma hierarquia.
-  - **STF, Tema 483 (RE 636.941 — Imprescritibilidade da pretensão de reconhecimento de vínculo empregatício para fins previdenciários):** o direito fundamental ao reconhecimento do vínculo e à averbação de tempo de serviço junto ao INSS é **indisponível e imprescritível** (núcleo essencial da dignidade humana e da previdência social), embora os **efeitos patrimoniais pretéritos** sujeitem-se à prescrição quinquenal.
   - **STF, ADPF 101 (Importação de pneus usados):** ponderação concreta em que o STF fez prevalecer os princípios da **saúde pública** (art. 196) e do **meio ambiente ecologicamente equilibrado** (art. 225) sobre a **livre iniciativa e livre concorrência** (art. 170), validando a proibição de importação de pneus usados.
   - **Crítica ao Panprincipiologismo e ao Ativismo Judicial:** uso abusivo de princípios vagos para afastar regras claras e válidas (*"carnavalização dos princípios"*), violando a segurança jurídica e a separação de Poderes. Se o constituinte ou o legislador já realizou a ponderação ao editar uma **regra constitucional ou legal válida**, cabe ao intérprete aplicá-la por **subsunção**, salvo inconstitucionalidade.
 
-> [!quote]- Texto literal: Súmula Vinculante 45 do STF e Tese de Repercussão Geral no Tema 483 *(1. Aula 00 - Princípios Fundamentais, pp. 4–5)*
+> [!quote]- Texto literal: Súmula Vinculante 45 do STF *(1. Aula 00 - Princípios Fundamentais, pp. 4–5)*
 > **Súmula Vinculante 45:** "A competência constitucional do Tribunal do Júri prevalece sobre o foro por prerrogativa de função estabelecido exclusivamente pela Constituição Estadual."
->
-> **Tema 483 (RE 636.941/RS):** "A pretensão de reconhecimento de vínculo empregatício, para fins de averbação de tempo de serviço no Instituto Nacional do Seguro Social - INSS, é imprescritível."
 
 > [!tip]- Lupa: Subsunção vs. Ponderação e como diferenciar Dworkin de Alexy na prova
 > **A ideia em uma frase:** se a questão falar em **"tudo ou nada" (*all-or-nothing*)** e **"dimensão de peso" (*dimension of weight*)**, o autor cobrado é **Ronald Dworkin**; se falar em **"mandamentos de otimização" (*Optimierungsgebote*)**, **"possibilidades fáticas e jurídicas"**, **"mandamentos de definição"** e **"máxima da proporcionalidade"** (adequação, necessidade, proporcionalidade em sentido estrito), o autor é **Robert Alexy**.
@@ -849,8 +845,8 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > **O erro clássico:** afirmar que existe "inconstitucionalidade formal superveniente" quando a CF/88 passa a exigir lei complementar para matéria antes regulada por lei ordinária ou decreto-lei, ou dizer que o voto obrigatório está protegido pelas cláusulas pétreas do art. 60, § 4º, II.
 
 > [!info]- Ponte
-> - [[P1 - Direito Constitucional#Das Emendas à Constituição (art. 60 da CF/1988)]]: detalha a tramitação legislativa das PECs e o controle judicial preventivo (via MS de parlamentar) sobre o art. 60, § 4º.
-> - [[P2 - Direito Tributário#Normas Gerais de Direito Tributário (art. 146 da CF/1988)]]: aplicação prática da recepção da Lei 5.172/1966 (CTN) com status de Lei Complementar.
+> - [[P1 - Direito Constitucional#Reforma Constitucional e Emendas (art. 60)]]: detalha a tramitação legislativa das PECs e o controle judicial preventivo (via MS de parlamentar) sobre o art. 60, § 4º.
+> - [[P2 - Direito Tributário#Os cinco elementos do art. 3º (detalhados)]]: aplicação prática da recepção da Lei 5.172/1966 (CTN) com status de Lei Complementar.
 
 ## - Princípios Fundamentais (art. 1º a 4º);
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
@@ -2864,7 +2860,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indi
 > **O erro clássico:** transplantar o "estudo de viabilidade" para o desmembramento de Estado (você errou exatamente isso no CEBRASPE); dizer que a criação de Município é por lei complementar estadual ou por lei federal (é **lei estadual** ordinária, e a LC federal só fixa o **período**); trocar "população diretamente interessada" (§ 3º) por "populações dos Municípios envolvidos" (§ 4º).
 
 > [!info]- Ponte
-> - [[ERRO DIREITO CONSTITUCIONAL#CEBRASPE]]: seu erro registrado, em que o estudo de viabilidade foi posto como requisito do desmembramento de Estado (§ 3º × § 4º).
+> - [[ERRO DIREITO CONSTITUCIONAL]]: seu erro registrado, em que o estudo de viabilidade foi posto como requisito do desmembramento de Estado (§ 3º × § 4º).
 > - [[P1 - Direito Constitucional#- Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);]]: a autonomia do art. 18, caput, é o que a intervenção limita temporariamente, e em Município de Estado quem intervém é o Estado.
 
 > [!example]- Questões FGV — Organização político-administrativa, arts. 18 e 19 (PDF 10, cap. 10.14 — 20 questões FGV)
@@ -4019,7 +4015,7 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > **Lastro:** PDF p. 15 · Q24
 
 > [!info]- Ponte
-> - [[ERRO DIREITO CONSTITUCIONAL#CEBRASPE]]: seu erro registrado sobre a perda do cargo do estável e a avaliação periódica de desempenho (art. 41, § 1º, III).
+> - [[ERRO DIREITO CONSTITUCIONAL]]: seu erro registrado sobre a perda do cargo do estável e a avaliação periódica de desempenho (art. 41, § 1º, III).
 > - [[P1 - Direito Constitucional#Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)]]: o bullet sobre perda do cargo do estável, com a redução de despesa com pessoal, está nesse heading.
 
 ![[Pasted image 20260820121822.png|957]]
@@ -4223,7 +4219,7 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 - A vedação de acumulação remunerada estende-se a toda a Administração Direta e Indireta (autarquias, fundações, empresas públicas, sociedades de economia mista), abrangendo cargos, empregos e funções.
 - Acumulação na ativa é vedada, exceto: 2 cargos de professor; <mark class="prova" style="background:rgba(0,170,170,0.28)">1 cargo de professor com outro de qualquer natureza (EC 138/2025)</mark>; 2 cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas — exigidos compatibilidade de horários e respeito ao teto remuneratório para cada cargo separadamente.
 - Aposentadoria pelo RGPS (INSS): vedada a acumulação de duas aposentadorias desse regime, mas isso não impede que o aposentado pelo RGPS ocupe um cargo público. Nos RPPS (servidores públicos), a acumulação de proventos é possível quando os cargos na ativa também seriam acumuláveis (ex.: dois cargos de professor). Pode-se acumular aposentadoria do RGPS com aposentadoria do RPPS.
-- Outras hipóteses de acumulação: vereador com seu cargo/emprego/função, havendo compatibilidade de horários (art. 38, III); juízes com cargo de magistério (art. 95, parágrafo único, I); membros do MP com função de magistério (art. 125, § 5º, II, "d"); profissionais de saúde das Forças Armadas com outro cargo privativo de saúde, com prevalência da atividade militar (art. 142, VIII); militares estaduais e distritais seguem as regras gerais de acumulação, com prevalência da atividade militar (art. 42, § 3º).
+- Outras hipóteses de acumulação: vereador com seu cargo/emprego/função, havendo compatibilidade de horários (art. 38, III); juízes com cargo de magistério (art. 95, parágrafo único, I); membros do MP com função de magistério (art. 128, § 5º, II, "d"); profissionais de saúde das Forças Armadas com outro cargo privativo de saúde, com prevalência da atividade militar (art. 142, VIII); militares estaduais e distritais seguem as regras gerais de acumulação, com prevalência da atividade militar (art. 42, § 3º).
 - Cargo comissionado é de livre nomeação e exoneração, sem estabilidade.
 - Perda do cargo do servidor estável: sentença judicial transitada em julgado; processo administrativo com ampla defesa; avaliação periódica de desempenho (lei complementar, com ampla defesa); redução de despesa com pessoal, respeitada a ordem — primeiro reduzir em ao menos 20% cargos em comissão e funções de confiança, depois exonerar não estáveis, só então exonerar estável (motivado em ato normativo).
 
@@ -6530,6 +6526,18 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 > [!tip]- Lupa: por que existe controle de constitucionalidade
 > **A ideia em uma frase:** só existe controle de constitucionalidade onde há **rigidez constitucional** (procedimento de emenda mais difícil que o de lei ordinária) e **supremacia formal** da Constituição — sem isso, lei e Constituição estariam no mesmo nível hierárquico e não haveria parâmetro de invalidação. O Brasil tem Constituição rígida (art. 60) e supremacia formal — daí a existência de todo esse aparato.
+
+### Supremacia da Constituição
+- [ ] status [dom:: 0] [peso:: 2]
+
+**A ideia em uma frase:** a Constituição é o fundamento de validade das outras normas; o que a contraria <mark style="background:#fff88f">é inválido</mark>.
+
+- **Supremacia formal:** vem da **rigidez**. Como a emenda exige procedimento mais difícil que o da lei (art. 60), a lei comum não pode mudar a Constituição.
+- **Supremacia material:** vem do **conteúdo** (organização do Estado e direitos fundamentais). Existe até em Constituição flexível, mas nela não há controle de constitucionalidade, porque a lei posterior a modifica.
+- **Consequência:** é a supremacia **formal** que permite o controle: compara-se a norma inferior com a Constituição.
+
+> [!info]- Ponte
+> - [[#Reforma Constitucional e Emendas (art. 60)]]: o procedimento que torna a Constituição rígida.
 
 ### Classificações Gerais (momento, órgão, via e sistema)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -9068,6 +9076,8 @@ O mapa completo, com os percentuais, está na lupa a seguir.
       Compete ao Estado-membro a execução de crédito decorrente de multas simples, aplicadas por Tribunais de Contas estaduais a agentes públicos municipais, em razão da inobservância das normas de Direito Financeiro ou, ainda, do descumprimento dos deveres de colaboração impostos, pela legislação, aos agentes públicos fiscalizados.
 
 Com efeito, **o cargo de Auditor Fiscal da Receita Estadual é considerado cargo técnico/científico, motivo pelo qual a Constituição permite o acúmulo com o cargo de professor nos exatos termos do art. 37, XVI, b, da Constituição Federal.**
+
+⚠️ Julgado anterior à EC 138/2025. Hoje o professor acumula com outro cargo **de qualquer natureza**, sem precisar discutir se o cargo é técnico ou científico.
 
 Tese de julgamento: **O regime de subsídio não afasta a percepção de gratificações pelo exercício de cargos em comissão ou funções de confiança por membro do Ministério Público, desde que observado o teto remuneratório constitucional, sendo a vedada a acumulação e autorizado o exercício da opção**.
 

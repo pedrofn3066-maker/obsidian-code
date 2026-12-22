@@ -3,7 +3,7 @@ disciplina: Fluência de Dados CD
 bloco: Fluência de Dados
 revisado:
 prova: I
-peso: 2
+peso: 1
 pontos: 0
 origem: CE 2026 (novidade FCC)
 prioridade: importante
@@ -54,12 +54,9 @@ cssclasses:
 - [ ] Ferramentas de BI e Visualização de Dados [dom:: 0] [peso:: 3.2]
 - [ ] Fundamentos e Princípios da Ciência de Dados [dom:: 4] [peso:: 3.0]
 
-> ****Zero na âncora BA 2019** — disciplina nova, introduzida pela FCC em CE 2026**
-> Prioridade: **importante**
+> **Edital RFB 2026 (FGV): Fluência em Dados tem 10 questões · peso 1 · 10 pontos (Módulo I)**
+> A disciplina está dividida em [[P2 - Fluência de Dados BD]], [[P2 - Fluência de Dados CD]] e [[P2 - Tecnologia da Informação]].
 
-A grande novidade dos editais fiscais recentes. Substitui a antiga "Noções de Informática" por algo bem mais próximo do trabalho real de um auditor: análise de dados aplicada à seleção de contribuintes e ao cruzamento de informações fiscais.
-
-Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso, concorrência sem repertório, e conteúdo que dialoga direto com Estatística e Auditoria.
 [[ERRO P2 - Fluência de Dados CD]]
 
 ---
@@ -72,9 +69,6 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 
 # Bloco A:  Teoria da Informação. Dados Abertos. Ciclo de Vida. Governança. Qualidade de Dados, DMBOK
 
-## - 1 Teoria da Informação: entropia, redundância, ruído, comunicação e valor da informação.
-- [ ] status [dom:: 2] [peso:: 3]
-
 ## - 2 Dados Abertos: princípios (abertos por padrão, acessíveis, reutilizáveis), transparência governamental e interoperabilidade.
 - [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-12
 
@@ -82,7 +76,7 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 
 - Segundo a Open Knowledge Foundation - OKFn, “**dados são abertos** quando qualquer pessoa pode livremente usá-los, reutilizá-los e redistribuí-los, estando sujeito a, no máximo, a exigência de creditar a sua autoria e compartilhar pela mesma licença”. Quando os dados são produzidos, coletados ou custodiados por autoridades públicas e disponibilizados em formato aberto, diz-se que são dados abertos governamentais. Ainda segundo a OKFn, dados abertos também são pautados por três leis e oito princípios:
 
-	Em 2007, um grupo de trabalho de 30 pessoas reuniu-se na Califórnia, Estados Unidos da América, para definir os princípios dos Dados Abertos Governamentais. Chegaram num consenso sobre os seguintes 8 princípios:
+Em 2007, um grupo de trabalho de 30 pessoas reuniu-se na Califórnia, Estados Unidos da América, para definir os princípios dos Dados Abertos Governamentais. Chegaram num consenso sobre os seguintes 8 princípios:
 1. **Completos.** Todos os dados públicos são disponibilizados. Dados são informações eletronicamente gravadas, incluindo, mas não se limitando a, documentos, bancos de dados, transcrições e gravações audiovisuais. Dados públicos são dados que não estão sujeitos a limitações válidas de privacidade, segurança ou controle de acesso, reguladas por estatutos.
 2. **Primários.** Os dados são publicados na forma coletada na fonte, **com a mais<span class="cloze-span"> fina granularidade</span> possível, e não de forma agregada ou transformada.**
 3. **Atuais.** Os dados são disponibilizados o quão rapidamente seja necessário para preservar o seu valor.
@@ -134,7 +128,8 @@ Benefícios do ILM:
 
 > **O ciclo de vida dos dados é baseado no ciclo de vida do ==produto==. Não deve ser confundido com o ciclo de vida de desenvolvimento de sistemas**. Conceitualmente, o ciclo de vida dos dados é fácil de descrever. Inclui processos que criam ou obtêm dados, aqueles que os movem, transformam e armazenam e permitem que sejam mantidos e compartilhados, e aqueles que os usam ou aplicam, bem como aqueles que os descartam.
 
-==1.4 Transformação dos Dados
+**1.4 Transformação dos dados**
+
 A transformação de dados é um processo no qual os dados brutos são modificados ou manipulados de alguma forma para se adequar às necessidades específicas de análise. No contexto de data literacy, a transformação de dados é uma habilidade crucial para trabalhar eficientemente com grandes conjuntos de dados e extrair insights valiosos. Algumas tarefas comuns de transformação de dados incluem:==
 
 | Tarefa                          | Descrição                                                                                                            | Quando Usar                                                                                                                             | Benefícios                                                                                      | Exemplo                                                                               |

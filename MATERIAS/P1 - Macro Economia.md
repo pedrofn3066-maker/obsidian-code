@@ -3,7 +3,7 @@ disciplina: Macro Economia
 bloco: Economia
 revisado:
 prova: I
-peso: 2
+peso: 1
 pontos: 0
 origem: CE 2026
 prioridade: importante
@@ -52,10 +52,8 @@ cssclasses:
 - [ ] Princípios Teóricos da Tributação [dom:: 4] [peso:: 3.1]
 - [ ] Política Fiscal [dom:: 2] [peso:: 3.1]
 
-> ****Zero na âncora BA 2019** — disciplina autônoma em CE 2026**
-> Prioridade: **complementar**
-
-Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a análise de efeitos da tributação; microeconomia avançada não paga em prova fiscal.
+> **Edital RFB 2026 (FGV): Economia e Finanças Públicas somam 6 questões · peso 1 · 6 pontos (Módulo I)**
+> A disciplina está em três notas: esta, [[P1 - Micro e Finanças Públicas]] e [[P2 - Finanças Públicas]].
 
 ---
 
@@ -447,7 +445,7 @@ O PIB potencial tende a crescer com avanços tecnológicos; o efetivo flutua com
 > **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q64]]
 
 > [!info]- Ponte
-> [[#- Inflação;]] e [[#- Oferta e Demanda Agregada.]] — headings ainda vazios, onde o hiato e a pressão sobre preços se desenvolvem. As provas FCC acima (SEFAZ-CE Q35 e SEFAZ-GO Q64) cobraram o deflator.
+> [[#- Inflação;]] e [[#- Oferta e Demanda Agregada.]] — onde o hiato e a pressão sobre preços se desenvolvem. As provas FCC acima (SEFAZ-CE Q35 e SEFAZ-GO Q64) cobraram o deflator.
 
 *Complemento (Estratégia, cap. 11, p. 35–37).*
 
@@ -874,6 +872,7 @@ Assim como Oferta e Demanda equilibram Preço × Quantidade de um bem, o IS-LM e
 2. **Curva LM (feira do dinheiro)** — mercado monetário/liquidez. Renda alta → mais demanda por moeda para transação → juros sobem para equilibrar a oferta fixa de moeda. Relação **positiva** entre $i$ e $Y$.
 
 ### Os 4 casos extremos
+
 | Caso | Condição | Política Monetária | Política Fiscal |
 | --- | --- | --- | --- |
 | **Clássico** (LM vertical) | demanda por moeda insensível a $i$ ($h=0$) | Máxima eficácia | Ineficaz (*crowding out* de 100%) |
@@ -1517,7 +1516,7 @@ Crédito, quase débito, câmbio e reservas afetam o balanço do banco central (
 > - **FGV 2023 · Câmara dos Deputados · Analista (gab. C):** gasto financiado por dívida não eleva a demanda: os agentes antecipam impostos futuros e poupam (p. 69).
 
 > [!info]- Ponte
-> [[#- Modelo IS-LM;]] — política fiscal e monetária deslocam as curvas IS e LM (e o crowding out). [[#- Sistema Monetário;]] e [[#- Inflação;]] — headings ainda vazios onde a base monetária, o multiplicador e a relação entre juros e inflação se desenvolvem.
+> [[#- Modelo IS-LM;]] — política fiscal e monetária deslocam as curvas IS e LM (e o crowding out). [[#- Sistema Monetário;]] e [[#- Inflação;]] — onde a base monetária, o multiplicador e a relação entre juros e inflação se desenvolvem.
 > [[#- Curva de Phillips.]] e [[#Efeito Crowding Out (deslocamento)]] — a equivalência ricardiana usa os agentes racionais das expectativas de Lucas e chega a outro motivo para a fiscal não mover a demanda (poupança privada, não juros).
 
 ### Mecanismos de transmissão da política monetária
@@ -1620,9 +1619,6 @@ Quadro-resumo da p. 37 (figura do PDF; "−" = sem efeito):
 > - [[P1 - Macro Economia#- Regimes Cambiais;]]: o câmbio fixo, flexível e a flutuação suja que este modelo usa como hipótese (PDF 17).
 > - [[P1 - Macro Economia#- Balanço de Pagamentos;]]: as contas do BP e o erro de 28/10 sobre juros, câmbio e balança: [[ERRO MACRO#28/10]] (a questão #279663, queda de juros com intenso fluxo de capitais, é o caso "perfeita mobilidade, câmbio flexível, monetária expansiva").
 > - [[P1 - Macro Economia#Eficácia das políticas monetária e fiscal pela inclinação das curvas]] e [[P1 - Macro Economia#- Política Fiscal e Monetária;]]: o mesmo raciocínio de eficácia em economia fechada.
-
-## - Crescimento econômico.
-- [ ] status [dom:: 2] [peso:: 2]
 
 # - Bloco D:  
 ## - Sistema Monetário;

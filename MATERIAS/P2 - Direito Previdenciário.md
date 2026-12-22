@@ -8,7 +8,6 @@ pontos: 20
 pontos_2023: 8
 origem: RFB 2023 (FGV)
 prioridade: importante
-status: esqueleto
 cssclasses:
   - estudo
 ---
@@ -17,11 +16,8 @@ cssclasses:
 
 ## Cobrança na prova (RFB 2023, FGV)
 
-> **8 questões de 140** em Direito Previdenciário, no Módulo II (tarde) da prova de Auditor-Fiscal da Receita Federal de 19/03/2023 (FGV). Segundo o Gran Cursos, todos os itens valeram 1 ponto (não conferido no edital). Peso é hipótese até o edital de 2026 sair.
-> Prioridade: **importante**
-
-> [!todo] Nota em esqueleto (criada em 05/12/2026)
-> Os headings abaixo seguem os capítulos do material em `inbox/RFB/Direito-Previdenciario/` (texto extraído em `.vault-meta/pdf-md/RFB/Direito-Previdenciario/`) e são provisórios até o edital. O conteúdo entra tópico a tópico pelo `/absorver-pdf`, com a tabela de distribuição aprovada antes de gravar.
+> **Edital RFB 2026 (FGV): 10 questões · peso 2 · 20 pontos (Módulo II)**
+> Na prova de 2023 foram 8 de 140 questões.
 
 ---
 
@@ -36,10 +32,10 @@ cssclasses:
   - ⚠️ **Pegadinha clássica:** a iniciativa **não** é exclusiva dos Poderes Públicos — envolve <mark>Poderes Públicos e sociedade</mark>. Também não abrange educação, moradia ou trabalho (que integram a Ordem Social / direitos sociais, mas fora do tripé estrito da Seguridade Social).
 - **Organização (CF, art. 194, parágrafo único):** compete ao **Poder Público**, nos termos da lei, organizar a seguridade social com base nos sete objetivos/princípios constitucionais.
 - **Orçamento da Seguridade Social:**
-  - As receitas dos **Estados, DF e Municípios** destinadas à seguridade social constam de seus **respectivos orçamentos** — <mark><mark style="background:rgba(255,0,0,0.25)">não integram o orçamento da União</mark></mark> (CF, art. 195, § 1º).
+  - As receitas dos **Estados, DF e Municípios** destinadas à seguridade social constam de seus **respectivos orçamentos** — <mark style="background:rgba(255,0,0,0.25)">não integram o orçamento da União</mark> (CF, art. 195, § 1º).
   - A proposta de orçamento da seguridade social é elaborada de forma **integrada** pelos órgãos responsáveis pela saúde, previdência social e assistência social, observadas as metas e prioridades da **LDO**, <mark>assegurada a cada área a gestão de seus recursos</mark> (CF, art. 195, § 2º).
   - Segundo a **Lei 8.212/1991, art. 8º** (literal no callout do Tripé, Planalto), as propostas orçamentárias anuais ou plurianuais da seguridade social são elaboradas por **comissão integrada por 3 representantes**, **1 de cada área**: saúde, previdência social e assistência social.
-- **Ponte:** [[P1 - Direito Constitucional#- Ordem Social (art. 193 a 232);]] · - Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)
+- **Ponte:** [[P1 - Direito Constitucional#- Ordem Social (art. 193 a 232);]]
 
 > [!quote]- Texto literal — CF/1988, arts. 194 e 195, §§ 1º e 2º (Planalto local, 2026-12-05)
 > Art. 194. A seguridade social compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social.
@@ -90,7 +86,7 @@ cssclasses:
     - **Empregados públicos (§ 16):** empregados de consórcios públicos, empresas públicas, sociedades de economia mista e subsidiárias têm aposentadoria **compulsória** ao atingir a idade máxima do art. 40, § 1º, II (75 anos), observado o tempo mínimo de contribuição.
     - **Regras correlatas do art. 195:** transferência de recursos de saúde/assistência com **contrapartida** (§ 10); **vedação** de moratória e parcelamento superior a **60 meses**, e de remissão/anistia (na forma de LC) das contribuições da folha e do trabalhador — art. 195, I, "a", e II (§ 11); reconhecimento de competência como tempo de contribuição exige contribuição **igual ou superior à mínima mensal** da categoria, assegurado o **agrupamento** (§ 14).
 
-> [!tip] Lupa didática — Equilíbrio financeiro × Equilíbrio atuarial (Q19 RFB 2023 FGV)
+> [!tip]- Lupa didática — Equilíbrio financeiro × Equilíbrio atuarial (Q19 RFB 2023 FGV)
 > **Ideia em uma frase:** **equilíbrio financeiro** olha o caixa do **exercício atual** (curto prazo); **equilíbrio atuarial** olha a solvência do **fluxo futuro trazido a valor presente** (longo prazo).
 >
 > **Passo a passo para não confundir:**
@@ -304,7 +300,7 @@ cssclasses:
   - **Distributividade:** atua na **alocação / entrega** das prestações com foco em **justiça social e redistribuição de renda**, priorizando quem mais necessita (ex.: **salário-família** e **auxílio-reclusão** restritos a segurados de **baixa renda**; BPC na Assistência Social).
   - ⚠️ **Pegadinha clássica:** bancas invertem os termos (chamam de *distributividade* a escolha prévia das prestações pelo legislador) ou trocam "na prestação dos benefícios e serviços" por "no custeio" (no custeio o princípio é a **equidade**, inciso V).
 
-> [!tip] Lupa didática — Universalidade (cobertura × atendimento) e Seletividade × Distributividade
+> [!tip]- Lupa didática — Universalidade (cobertura × atendimento) e Seletividade × Distributividade
 > **Ideia em uma frase:** **universalidade** expande o guarda-chuva (**cobertura** = quais chuvas/riscos; **atendimento** = quais pessoas); **seletividade e distributividade** administram o cobertor curto (**seletividade** = o que cobrir; **distributividade** = a quem entregar primeiro).
 >
 > **Passo a passo para responder sem cair em troca de palavras:**
@@ -335,7 +331,7 @@ cssclasses:
 | Benefícios da **Previdência Social** (RGPS) | **Valor nominal** + **preservação do valor real** (conforme lei) | CF, art. 194, parágrafo único, IV + art. 201, § 4º |
 | Acumulado anual com **deflação** | Mantém o **valor nominal** (sem redução) | STJ, Corte Especial, REsp 1.265.580/RS |
 
-> [!tip] Lupa didática — Valor nominal × Valor real × Deflação
+> [!tip]- Lupa didática — Valor nominal × Valor real × Deflação
 > **Ideia em uma frase:** o **art. 194, IV** trava o número no papel (**valor nominal**, para toda a Seguridade); o **art. 201, § 4º** trava o poder de compra (**valor real**, só para a Previdência, segundo a lei).
 >
 > **Passo a passo para responder sem cair em pegadinha:**
@@ -362,7 +358,7 @@ cssclasses:
   - ⚠️ **Pegadinhas clássicas:** trocar por *"universalidade da base de financiamento"* ou *"unicidade da base de financiamento"* — ambas **ERRADAS**.
 - **VII — Caráter democrático e descentralizado da administração, mediante gestão quadripartite (CF, art. 194, parágrafo único, VII):**
   - A administração **não é privativa do Poder Público** nem monocrática nem centralizada: é compartilhada em **órgãos colegiados** por **4 segmentos** (<mark>gestão quadripartite</mark>): **trabalhadores**, **empregadores**, **aposentados** e **Governo**.
-  - **Exemplo clássico — CNPS (`só pelo PDF`, aprofundado na Nota 03):** Conselho Nacional de Previdência Social, órgão superior de deliberação colegiada composto por **15 membros**: **6** representantes do Governo Federal + **9** da sociedade civil (**3** aposentados e pensionistas + **3** trabalhadores + **3** empregadores).
+  - **Exemplo clássico — CNPS (`só pelo PDF`; detalhe no tópico do CNPS):** Conselho Nacional de Previdência Social, órgão superior de deliberação colegiada composto por **15 membros**: **6** representantes do Governo Federal + **9** da sociedade civil (**3** aposentados e pensionistas + **3** trabalhadores + **3** empregadores).
   - ⚠️ **Pegadinhas clássicas:** (a) dizer gestão **tripartite** (omitindo os aposentados); (b) dizer que os 4 entes da gestão quadripartite são **União, Estados, DF e Municípios** (ERRADO — são trabalhadores, empregadores, aposentados e Governo); (c) falar em gestão **centralizada** ou **monocrática**.
 - **Princípio da Solidariedade (CF, art. 3º, I — implícito na Seguridade Social):**
   - Deriva do objetivo fundamental da República de construir uma sociedade livre, justa e **solidária**; fundamenta o **regime de repartição** (quem contribui financia o sistema coletivo, e não uma conta individual vinculada como na capitalização pura).
@@ -373,7 +369,7 @@ cssclasses:
     4. **Impede a adoção de sistema de capitalização pura** em todos os segmentos da previdência social (capitalização pura é típica da previdência complementar privada).
   - **Exemplo prático:** trabalhador sofre acidente no 1º dia de emprego sem nenhuma contribuição recolhida ainda e faz jus à aposentadoria por incapacidade permanente — reflexo da solidariedade coletiva.
 
-> [!tip] Lupa didática — Gestão quadripartite × Solidariedade (pegadinhas de prova)
+> [!tip]- Lupa didática — Gestão quadripartite × Solidariedade (pegadinhas de prova)
 > **Ideia em uma frase:** **quadripartite** = **TEAG** (**T**rabalhadores, **E**mpregadores, **A**posentados e **G**overno — nunca os 4 entes federativos); **solidariedade** = **repartição coletiva** (paga-se pelo sistema, nunca só para si).
 >
 > **Passo a passo:**
@@ -1314,7 +1310,7 @@ cssclasses:
 > (...)
 > b) exerça atividade de movimentação de mercadorias em geral, nos termos do disposto na Lei nº 12.023, de 27 de agosto de 2009, em áreas urbanas ou rurais, sem vínculo empregatício, com intermediação obrigatória do sindicato da categoria, por meio de acordo ou convenção coletiva de trabalho, nas atividades de: (Redação dada pelo Decreto nº 10.410, de 2020).
 
-- **Ponte:** a inscrição do avulso pelo OGMO ou sindicato está no lote A, em [[P2 - Direito Previdenciário#Inscrição no RGPS: quem inscreve cada segurado, CNIS, inscrição post mortem e dependente (RPS, arts. 18, 19 e 22; Lei 8.213/1991, art. 17)]] · quem recolhe pelo avulso (OGMO × tomadora) em [[P2 - Direito Previdenciário#Arrecadação e recolhimento: trabalhador avulso (OGMO × tomadora), inadimplente × sonegador e mapa de cobrança (Q22 FGV 2023 + 64 questões do PDF 7)]].
+- **Ponte:** a inscrição do avulso pelo OGMO ou sindicato está em [[P2 - Direito Previdenciário#Inscrição no RGPS: quem inscreve cada segurado, CNIS, inscrição post mortem e dependente (RPS, arts. 18, 19 e 22; Lei 8.213/1991, art. 17)]] · quem recolhe pelo avulso (OGMO × tomadora) em [[P2 - Direito Previdenciário#Arrecadação e recolhimento: trabalhador avulso (OGMO × tomadora), inadimplente × sonegador e mapa de cobrança (Q22 FGV 2023 + 64 questões do PDF 7)]].
 
 ### Contribuinte individual: rural, garimpeiro, religioso, empresários e sócios, eventual, autônomo, cooperados e lista exemplificativa (Lei 8.212/1991, art. 12, V; RPS, art. 9º, V e § 15)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1324,10 +1320,10 @@ cssclasses:
 
 | Quem | O detalhe que a banca troca |
 | --- | --- |
-| **Produtor rural pessoa física fora do segurado especial** (Lei, "a") | área **superior a 4 módulos fiscais**; ou, até 4 módulos (ou pesca), **com auxílio de empregados ou por prepostos**; ou quando deixa de cumprir as condições de segurado especial. O PDF (p. 72) detalha: empregados por mais de **120 pessoas/dia no ano civil** ou empregados permanentes (`só pelo PDF`; vem no lote D) |
+| **Produtor rural pessoa física fora do segurado especial** (Lei, "a") | área **superior a 4 módulos fiscais**; ou, até 4 módulos (ou pesca), **com auxílio de empregados ou por prepostos**; ou quando deixa de cumprir as condições de segurado especial. O PDF (p. 72) detalha: empregados por mais de **120 pessoas/dia no ano civil** ou empregados permanentes (`só pelo PDF`) |
 | **Garimpeiro** (Lei, "b") | proprietário ou não, permanente ou temporário, direto ou por prepostos, **com ou sem empregados**, ainda que de forma não contínua. **Nunca** é segurado especial; com os requisitos do emprego, é empregado; garimpagem proibida a menor de 18 (`só pelo PDF`, p. 73) |
 | **Ministro de confissão religiosa** e membro de instituto de vida consagrada, congregação ou ordem religiosa (Lei, "c") | o valor pago pela entidade para o **mister religioso ou a subsistência**, independente da natureza e da quantidade do trabalho, **não** é remuneração; continua CI, contribuindo sobre o valor que declarar (`só pelo PDF`, p. 74) |
-| **Brasileiro civil no exterior para organismo internacional** de que o Brasil é membro (Lei, "e") | trabalha **para o organismo**, salvo se coberto por RPPS. Se trabalha **para a União** no organismo, é **empregado** (lote B) |
+| **Brasileiro civil no exterior para organismo internacional** de que o Brasil é membro (Lei, "e") | trabalha **para o organismo**, salvo se coberto por RPPS. Se trabalha **para a União** no organismo, é **empregado** |
 | **Empresários e sócios que recebem remuneração pelo trabalho** (Lei, "f"; RPS, "e") | **empresário individual** e titular de EIRELI; **diretor não empregado** (eleito pela assembleia, sem as características do emprego) e **membro do conselho de administração** de S.A.; **sócio de sociedade em nome coletivo**; **sócio solidário, sócio gerente, sócio cotista** e o **administrador não empregado** da limitada |
 | **Associado eleito para direção** de cooperativa, associação ou entidade, e **síndico ou administrador de condomínio** (Lei, "f"; RPS, "i") | **desde que remunerados**. Sem remuneração, o síndico pode ser **facultativo** (`RPS, art. 11, § 1º, II`) |
 | **Eventual** (Lei, "g") | serviço urbano ou rural **em caráter eventual**, a uma ou mais empresas, **sem relação de emprego** (eletricista, pintor, encanador chamados para um serviço) |
@@ -1519,7 +1515,7 @@ cssclasses:
 ### Segurado facultativo: quem pode filiar-se, vedação do participante de RPPS e contribuição no afastamento (RPS, art. 11, §§ 1º, 2º e 5º)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Conceito (`RPS, art. 11, caput`):** maior de 16 anos que se filia **mediante contribuição**, desde que **não** exerça atividade que o enquadre como segurado obrigatório. A filiação depende **só da vontade** dele. Idade (14 na lei × 16 no RPS), filiação com a 1ª contribuição e não retroação estão no lote A, em [[P2 - Direito Previdenciário#Filiação ao RGPS: automática × volitiva, idade mínima e atividade gratuita (RPS, arts. 11 e 20; Lei 8.212/1991, art. 14; Lei 8.213/1991, art. 13)]].
+- **Conceito (`RPS, art. 11, caput`):** maior de 16 anos que se filia **mediante contribuição**, desde que **não** exerça atividade que o enquadre como segurado obrigatório. A filiação depende **só da vontade** dele. Idade (14 na lei × 16 no RPS), filiação com a 1ª contribuição e não retroação estão em [[P2 - Direito Previdenciário#Filiação ao RGPS: automática × volitiva, idade mínima e atividade gratuita (RPS, arts. 11 e 20; Lei 8.212/1991, art. 14; Lei 8.213/1991, art. 13)]].
 - **Podem filiar-se facultativamente, entre outros (`RPS, art. 11, § 1º`):**
 
 | # | Quem | O detalhe que a banca troca |
@@ -1561,9 +1557,9 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Situações especiais:**
-  - **Dirigente sindical (`Lei 8.212, art. 12, § 5º`):** mantém, durante o mandato, <mark>o mesmo enquadramento de antes da investidura</mark> (era empregado, continua empregado). Exceção a lembrar: o dirigente sindical de trabalhadores **rurais** continua segurado especial (`§ 10, IV`, lote D).
+  - **Dirigente sindical (`Lei 8.212, art. 12, § 5º`):** mantém, durante o mandato, <mark>o mesmo enquadramento de antes da investidura</mark> (era empregado, continua empregado). Exceção a lembrar: o dirigente sindical de trabalhadores **rurais** continua segurado especial (`§ 10, IV`).
   - **Aposentado que volta a trabalhar (`§ 4º`):** é **segurado obrigatório** em relação à nova atividade e **contribui** para o custeio.
-  - **Várias atividades (`§ 2º`; `RPS, art. 18, § 3º`):** filiação **obrigatória em relação a cada uma** (e inscrição em cada uma, lote A).
+  - **Várias atividades (`§ 2º`; `RPS, art. 18, § 3º`):** filiação **obrigatória em relação a cada uma** (e inscrição em cada uma).
   - **Reenquadramento pela fiscalização (`RPS, art. 229, § 2º`):** se o Auditor-Fiscal constatar que o contratado como **contribuinte individual, avulso ou sob qualquer outra denominação** preenche os requisitos do art. 9º, I, deve **desconsiderar o vínculo pactuado** e enquadrá-lo como **empregado**. (O texto do RPS ainda fala em "Auditor Fiscal da Previdência Social"; a fiscalização das contribuições é da Receita Federal desde a Lei 11.457/2007.)
   - **Cônjuges ou companheiros (`RPS, art. 9º, § 27`):** o vínculo de emprego entre eles **não impede** a qualidade de segurado empregado, <mark>exceto como doméstico</mark>. Superou a restrição antiga do INSS (IN 77/2015, art. 8º, § 2º, `só pelo PDF`).
 - **Excluídos do RGPS (`Lei 8.213, art. 12`; `RPS, art. 10`):**
@@ -1605,7 +1601,7 @@ cssclasses:
 ### Dependentes do RGPS: as três classes, equiparados a filho, dependência econômica e prova (Lei 8.213/1991, art. 16)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- ⚠️ **Fora do PDF:** o PDF 4 anuncia "Dos dependentes" no título, mas **não** trata o tema. Este `###` vem só da lei (`Lei 8.213, art. 16`, Planalto). A inscrição do dependente (só ao requerer o benefício) está no lote A.
+- ⚠️ **Fora do PDF:** o PDF 4 anuncia "Dos dependentes" no título, mas **não** trata o tema. Este `###` vem só da lei (`Lei 8.213, art. 16`, Planalto). A inscrição do dependente (só ao requerer o benefício) está no tópico da inscrição no RGPS.
 - **As três classes (`art. 16, I a III`):**
 
 | Classe | Quem | Dependência econômica |
@@ -1657,7 +1653,7 @@ cssclasses:
 >   - **Avulso:** ensacador de cacau é avulso e segurado obrigatório (FCC 3955).
 >   - **Servidor efetivo e militar** só ficam fora do RGPS **se amparados por RPPS** (FCC 1860, Matias e Catarina); o **aposentado** que volta a trabalhar contribui pela nova atividade (Cespe 1394); o **dirigente sindical** mantém o enquadramento anterior.
 
-- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q17]] · [[P2 - Direito Previdenciário#Contribuinte individual: rural, garimpeiro, religioso, empresários e sócios, eventual, autônomo, cooperados e lista exemplificativa (Lei 8.212/1991, art. 12, V; RPS, art. 9º, V e § 15)]] · [[P2 - Direito Previdenciário#Empresa e empregador doméstico: mapa de cobrança (Q18, Q23 e Q24 FGV 2023 + 102 questões do PDF 5)]] (o mapa da Nota 05)
+- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q17]] · [[P2 - Direito Previdenciário#Contribuinte individual: rural, garimpeiro, religioso, empresários e sócios, eventual, autônomo, cooperados e lista exemplificativa (Lei 8.212/1991, art. 12, V; RPS, art. 9º, V e § 15)]] · [[P2 - Direito Previdenciário#Empresa e empregador doméstico: mapa de cobrança (Q18, Q23 e Q24 FGV 2023 + 102 questões do PDF 5)]]
 
 ## Empresa e empregador doméstico
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1666,7 +1662,7 @@ cssclasses:
 ### Financiamento constitucional da Seguridade Social: proibições, contribuições residuais, imunidade EBAS, diferenciações, tempo mínimo e CBS (CF, art. 195)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Financiamento por toda a sociedade (`CF, art. 195, caput` — literal recolhido na Nota 01):**
+- **Financiamento por toda a sociedade (`CF, art. 195, caput` — literal recolhido no tópico do conceito constitucional):**
   - **Forma direta:** arrecadação de **contribuições sociais** (incisos I a V e § 4º).
   - **Forma indireta:** recursos provenientes dos **orçamentos da União, Estados, DF e Municípios** (receitas de Estados/DF/Municípios constam de seus próprios orçamentos e não integram o orçamento da União — § 1º).
 - **Proibição à PJ em débito (`CF, art. 195, § 3º`):** a pessoa jurídica em débito com o sistema da seguridade social **não pode contratar com o Poder Público** nem dele receber **benefícios ou incentivos fiscais ou creditícios**.
@@ -1693,7 +1689,7 @@ cssclasses:
 - **CBS — Contribuição sobre Bens e Serviços (`CF, art. 195, V e §§ 15–19` — EC 132/2023):**
   - Instituída por **lei complementar**, mas pode ter **alíquota fixada em lei ordinária** (`§ 15`); segue o princípio da **neutralidade**, incide sobre bens materiais/imateriais/direitos/serviços e importações, com imunidade/crédito nas exportações (`§ 16`); **não integra sua própria base** nem a do IS, IBS, COFINS/PIS (`§ 17`); admite devolução (*cashback*) a pessoas físicas para reduzir desigualdades (`§ 18`), fora do cômputo da RCL (`§ 19`).
 
-> [!tip] Lupa didática — Contribuições Residuais (§ 4º) × Diferenciadas (§ 9º) × Tempo Mínimo (§ 14)
+> [!tip]- Lupa didática — Contribuições Residuais (§ 4º) × Diferenciadas (§ 9º) × Tempo Mínimo (§ 14)
 > **Ideia em uma frase:** **residuais** não podem copiar outra *contribuição social* (mas podem copiar *imposto*); **base de cálculo diferenciada** só vale em *receita/faturamento e lucro* (nunca folha); **agrupamento/complementação** só vale dentro do *mesmo ano civil*.
 >
 > **Passo a passo para não cair em pegadinha:**
@@ -1733,7 +1729,7 @@ cssclasses:
   - **Não é empresa nem equiparado a empresa** (inclusive se o contratante for diretor de empresa, desde que o trabalho seja no âmbito residencial sem fins lucrativos). Também **não** se torna segurado obrigatório do RGPS apenas por ser empregador doméstico (Q23 AFRFB 2023, distrator B).
   - ⚠️ **Pegadinha clássica (CESPE INSS 2022):** caseiro/gestor contratado para fazenda de produção de leite e gado de corte para comércio local **NÃO** caracteriza empregador doméstico (há finalidade lucrativa!).
 
-> [!tip] Lupa didática — Empresa × Equiparado a Empresa × Empregador Doméstico (Q23 RFB 2023)
+> [!tip]- Lupa didática — Empresa × Equiparado a Empresa × Empregador Doméstico (Q23 RFB 2023)
 > **Ideia em uma frase:** **Órgão público** é **Empresa** (nunca equiparado); **PF que contrata segurado como CI ou dono de obra** + **cooperativa/associação/missão diplomática/OGMO** são **Equiparados**; **PF/família sem fim lucrativo no lar (> 2 dias/sem)** é **Empregador Doméstico**.
 >
 > **Passo a passo (4 testes rápidos):**
@@ -1769,7 +1765,7 @@ cssclasses:
 | **Empresa (patronal — regra geral)** | Total das remunerações pagas, devidas ou creditadas aos segurados a seu serviço | <mark>NÃO — sem limite mínimo nem máximo!</mark> |
 | **Empregador doméstico (patronal)** | **Salário de contribuição** do empregado doméstico a seu serviço | <mark>SIM — respeita limite mínimo e teto do RGPS!</mark> |
 
-- **Ponte:** [[P2 - Direito Previdenciário#Salário de contribuição]] · - Dos orçamentos na CF 88 (Art. 163 ao Art. 169 da CF 88)
+- **Ponte:** [[P2 - Direito Previdenciário#Salário de contribuição]]
 
 > [!quote]- Texto literal — CF/1988, art. 167, XI (Planalto local, 2026-12-05)
 > Art. 167. São vedados:
@@ -1814,7 +1810,7 @@ cssclasses:
 > **§ 5º** A contribuição complementar a que se refere o § 3º deste artigo será exigida a qualquer tempo, sob pena de indeferimento do benefício.
 > **Lei 8.213, art. 38-A, § 4º** A atualização anual de que trata o § 1º deste artigo será feita até 30 de junho do ano subsequente. **§ 5º** É vedada a atualização de que trata o § 1º deste artigo após o prazo de 5 (cinco) anos, contado da data estabelecida no § 4º deste artigo. **§ 6º** Decorrido o prazo de 5 (cinco) anos de que trata o § 5º deste artigo, o segurado especial só poderá computar o período de trabalho rural se efetuados em época própria a comercialização da produção e o recolhimento da contribuição prevista no art. 25 da Lei nº 8.212, de 24 de julho de 1991.
 
-> [!tip] Lupa didática — Alíquotas do Contribuinte Individual (11% × 20% × 5% × 20% de 20%)
+> [!tip]- Lupa didática — Alíquotas do Contribuinte Individual (11% × 20% × 5% × 20% de 20%)
 > **Ideia em uma frase:** o CI paga **20%** quando ninguém paga patronal por ele (conta própria, **empresa imune**, cooperativa de trabalho) e **11%** quando há empresa/cooperativa de produção recolhendo patronal (ou no plano simplificado sobre 1 SM).
 >
 > **Passo a passo:**
@@ -1865,7 +1861,7 @@ cssclasses:
 > **Lei 8.213, art. 57, § 6º** O benefício previsto neste artigo será financiado com os recursos provenientes da contribuição de que trata o inciso II do art. 22 da Lei nº 8.212, de 24 de julho de 1991, cujas alíquotas serão acrescidas de doze, nove ou seis pontos percentuais, conforme a atividade exercida pelo segurado a serviço da empresa permita a concessão de aposentadoria especial após quinze, vinte ou vinte e cinco anos de contribuição, respectivamente. **§ 7º** O acréscimo de que trata o parágrafo anterior incide exclusivamente sobre a remuneração do segurado sujeito às condições especiais referidas no caput.
 > **RPS, art. 202-A, § 1º** O FAP consiste em multiplicador variável em um intervalo contínuo de cinco décimos a dois inteiros aplicado à respectiva alíquota, considerado o critério de truncamento na quarta casa decimal. **§ 2º** Para fins da redução ou da majoração a que se refere o caput, o desempenho da empresa, individualizada pelo seu CNPJ será discriminado em relação à sua atividade econômica, a partir da criação de índice composto pelos índices de gravidade, de frequência e de custo que pondera os respectivos percentis.
 
-> [!tip] Lupa didática — GILRAT/SAT × FAP × Adicional Especial (Q18 e Q24 AFRFB 2023 FGV)
+> [!tip]- Lupa didática — GILRAT/SAT × FAP × Adicional Especial (Q18 e Q24 AFRFB 2023 FGV)
 > **Ideia em uma frase:** **GILRAT (1/2/3%)** olha a **CNAE preponderante por estabelecimento** só sobre **empregados e avulsos**; **FAP (0,5–2,0)** calibra o RAT pelo desempenho da empresa; **Adicional (12/9/6%)** incide **só** sobre a remuneração do trabalhador exposto.
 >
 > **Passo a passo (blindagem total contra Q18 e Q24 FGV 2023):**
@@ -2041,7 +2037,7 @@ cssclasses:
 > - **Temas por frequência:** empregador doméstico (22) · contribuição dos segurados (20) · financiamento do art. 195 (20) · faturamento, lucro, prognósticos e importação (17) · patronal, RAT e FAP (14) · conceito de empresa e equiparados (14) · rural, agroindústria, futebol e CPRB (10) · MEI e Simples (4) · outras receitas do art. 27 (4).
 > - **Pegadinhas que se repetem:** base do doméstico = **salário de contribuição** (com teto), não "totalidade dos rendimentos" (inédita LDI, gab. errado); **40%** dos leilões da Receita Federal, não 50% nem 60% (Cespe e adaptadas); MEI com empregado paga **3%** patronal; empregador rural PF **1,3%** (1,43% na Receita desde 1º/4/2026) e segurado especial **1,2% + 0,1%**, não 2,1% (inédita LDI, gab. errado); instituição financeira paga patronal mais alta (22,5%); **sociedade de economia mista** paga os 20% comuns (inédita LDI, gab. D); associação com futebol profissional paga 5% da renda de **qualquer** espetáculo desportivo de que participe.
 
-- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q18]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q24]] · [[P2 - Direito Previdenciário#Arrecadação e recolhimento: trabalhador avulso (OGMO × tomadora), inadimplente × sonegador e mapa de cobrança (Q22 FGV 2023 + 64 questões do PDF 7)]] (o mapa da Nota 07, com a Q22)
+- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q18]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q24]] · [[P2 - Direito Previdenciário#Arrecadação e recolhimento: trabalhador avulso (OGMO × tomadora), inadimplente × sonegador e mapa de cobrança (Q22 FGV 2023 + 64 questões do PDF 7)]] (mapa de cobrança, com a Q22)
 
 ## Salário de contribuição
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2159,13 +2155,13 @@ cssclasses:
 - **Salário e saldo de salário:** integram o salário a importância fixa, as **gratificações legais** e as **comissões** (`CLT, art. 457, § 1º`). O **saldo de salário** pago na rescisão (dias trabalhados no mês) também integra.
 - **Gorjetas:** integram, sejam **espontâneas** (dadas pelo cliente) ou **compulsórias** (cobradas na conta e distribuídas, como os 10%) (`CLT, art. 457, caput e § 3º`; STJ, REsp 1.099.319/RJ, `citado no PDF`).
 - **Comissões e percentagens:** integram (`CLT, art. 457, § 1º`).
-- **Salário-utilidade (in natura):** alimentação, habitação, vestuário e outras prestações fornecidas **habitualmente**, por contrato ou costume, **pelo trabalho**, integram (`CLT, art. 458, caput`). Limites: habitação até **25%** e alimentação até **20%** do salário contratual (`art. 458, § 3º`). A utilidade dada **para o trabalho** não é salário (`art. 458, § 2º`, que lista vestuário e equipamento usados no serviço, educação, transporte de ida e volta, assistência médica, seguro de vida, previdência privada e vale-cultura; o detalhe fica para os lotes C e D).
+- **Salário-utilidade (in natura):** alimentação, habitação, vestuário e outras prestações fornecidas **habitualmente**, por contrato ou costume, **pelo trabalho**, integram (`CLT, art. 458, caput`). Limites: habitação até **25%** e alimentação até **20%** do salário contratual (`art. 458, § 3º`). A utilidade dada **para o trabalho** não é salário (`art. 458, § 2º`, que lista vestuário e equipamento usados no serviço, educação, transporte de ida e volta, assistência médica, seguro de vida, previdência privada e vale-cultura).
 - **Gratificações ajustadas ou habituais:** o PDF diz que integram, pela **Súmula 207/STF** ("as gratificações habituais, inclusive a de Natal, consideram-se tacitamente convencionadas, integrando o salário"). A gratificação **eventual** não integra.
   - ⚠️ **Divergência com o PDF:** desde a **Lei 13.467/2017**, o `art. 457, § 1º` da CLT diz "gratificações **legais**", não mais "gratificações ajustadas". O PDF não comenta a mudança; a conclusão sobre as gratificações ajustadas fica `só pelo PDF`.
 - **Quebra de caixa:** integra (Súmula 247/TST para bancários; STJ, AgRg no REsp 1.397.333/RS, `citados no PDF`).
 - **Adicional por tempo de serviço** (anuênio, quinquênio): integra (Súmula 203/TST, `citada no PDF`).
 - **Horas extras e adicionais de insalubridade, periculosidade e noturno:** integram, por serem retributivos (STJ, REsp 1.358.281/SP, repetitivo, `citado no PDF`). Valores trabalhistas, `só pelo PDF`: insalubridade 10%, 20% ou 40% do salário mínimo; periculosidade 30% do salário básico; noturno urbano de 20% (22h às 5h).
-- **Adicional de transferência provisória:** integra. É o pagamento suplementar de **no mínimo 25%** do salário, enquanto durar a transferência (`CLT, art. 469, § 3º`). Não confundir com a **ajuda de custo** de parcela única pela mudança, que não integra (lote C).
+- **Adicional de transferência provisória:** integra. É o pagamento suplementar de **no mínimo 25%** do salário, enquanto durar a transferência (`CLT, art. 469, § 3º`). Não confundir com a **ajuda de custo** de parcela única pela mudança, que não integra.
 - **Auxílio-moradia:** integra, por não estar no rol do § 9º e ter natureza remuneratória (STJ, AgRg no AREsp 42.673/RS, `citado no PDF`).
 - **Aposentado que volta a trabalhar:** a **remuneração** da nova atividade integra e sofre contribuição (`Lei 8.212, art. 12, § 4º`; STF, RE 437.640/RS, `citado no PDF`). A **aposentadoria** em si não integra.
 
@@ -2203,7 +2199,7 @@ cssclasses:
 ### Afastamentos e verbas pagas sem trabalho: férias gozadas e terço, 13º, salário-maternidade e paternidade, repouso, licenças e aviso prévio (Lei 8.212/1991, art. 28, §§ 2º e 7º; RPS, art. 214, §§ 4º, 6º e 7º; Súmula 688/STF; Temas 72 e 985/STF)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Férias gozadas:** integram (STJ, REsp 1.240.038/PR, `citado no PDF`). As férias **indenizadas** (não gozadas, pagas na rescisão) **não** integram (`art. 28, § 9º, "d"`, lote C).
+- **Férias gozadas:** integram (STJ, REsp 1.240.038/PR, `citado no PDF`). As férias **indenizadas** (não gozadas, pagas na rescisão) **não** integram (`art. 28, § 9º, "d"`).
 - **Terço constitucional das férias gozadas:** integra (`RPS, art. 214, § 4º`). O STF confirmou no **Tema 985** (RE 1.072.485): "É legítima a incidência de contribuição social sobre o valor satisfeito a título de terço constitucional de férias" (`citado no PDF`). O terço das férias **indenizadas** não integra.
   - ⚠️ **Fora do PDF:** em embargos julgados em **2024**, o STF **modulou** os efeitos do Tema 985, com marco em **15/9/2020** (a publicação da ata do julgamento de mérito). Confirmei o marco em decisões do TRF-3, não no acórdão do STF: `conferir no acórdão`.
 - **13º salário:** integra o salário de contribuição, **exceto para o cálculo do benefício** (`Lei 8.212, art. 28, § 7º`). A contribuição é devida no pagamento ou crédito da **última parcela** ou na **rescisão**, sobre o **valor bruto**, sem compensar adiantamentos, em **separado** da remuneração do mês (`RPS, art. 214, §§ 6º e 7º`). **Súmula 688/STF:** "É legítima a incidência da contribuição previdenciária sobre o 13º salário" (`citada no PDF`).
@@ -2252,13 +2248,13 @@ cssclasses:
 >
 > **Erro clássico (`só pelo PDF`):** dizer que, sem prestação de trabalho, não há contribuição. Repouso semanal, feriado, licença-casamento, serviço eleitoral e férias gozadas não têm trabalho e **integram**.
 
-- **Ponte:** os benefícios que não integram (§ 9º, "a") e as férias indenizadas (§ 9º, "d") virão no lote C · a contribuição patronal sobre a remuneração em [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]].
+- **Ponte:** os benefícios que não integram (§ 9º, "a") e as férias indenizadas (§ 9º, "d") estão nos tópicos *Parcelas que não integram* · a contribuição patronal sobre a remuneração em [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]].
 
 ### Parcelas que não integram (I): benefícios, aeronauta, alimentação do PAT, férias indenizadas e indenizações da rescisão (Lei 8.212/1991, art. 28, § 9º, "a" a "e")
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **O rol é fechado:** o § 9º diz "**exclusivamente**". O RPS repete a lista no `art. 214, § 9º`. A ideia comum às alíneas é que a verba **indeniza** (repara um dano) ou **ressarce** (devolve um gasto feito no interesse do empregador) (`só pelo PDF`, p. 36).
-- **"a" — Benefícios da previdência social, nos termos e limites legais, salvo o salário-maternidade:** aposentadoria e pensão do RGPS não sofrem contribuição (`CF, art. 195, II`). No **RPPS** é diferente: os proventos contribuem no que passam do teto do RGPS (`só pelo PDF`, questão Cespe TCE-RO 2013). Sobre o salário-maternidade (cota patronal afastada pelo Tema 72/STF), ver o lote B.
+- **"a" — Benefícios da previdência social, nos termos e limites legais, salvo o salário-maternidade:** aposentadoria e pensão do RGPS não sofrem contribuição (`CF, art. 195, II`). No **RPPS** é diferente: os proventos contribuem no que passam do teto do RGPS (`só pelo PDF`, questão Cespe TCE-RO 2013). Sobre o salário-maternidade (cota patronal afastada pelo Tema 72/STF), ver o tópico dos afastamentos.
 - **"b" — Aeronauta:** a **ajuda de custo** e o **adicional mensal** da Lei 5.929/1973 não integram. Pela Lei 5.929/1973, que deu nova redação ao art. 27 do Decreto-Lei 18/1966 (§§ 1º a 3º e 5º, conferido no Planalto em 14/12/2026): a **ajuda de custo** é devida na transferência **permanente** (mais de 120 dias, com mudança de domicílio), <mark>nunca inferior a 4 meses de salário</mark>; o **adicional mensal**, na **provisória** (até 120 dias, sem mudança de domicílio), <mark>nunca inferior a 25%</mark> do salário recebido na base. Nenhum dos dois se incorpora à remuneração (§ 5º).
 - **"c" — Alimentação in natura do PAT** (programa aprovado pelo Ministério do Trabalho, `Lei 6.321/1976`): não integra.
   - **Fornecida in natura fora do PAT:** o PDF diz que também não integra (jurisprudência do STJ e Parecer PGFN 2.117/2011, `só pelo PDF`).
@@ -2301,7 +2297,7 @@ cssclasses:
 >
 > | Verba | Integra? |
 > | --- | --- |
-> | férias gozadas e o terço delas | sim (lote B; Tema 985) |
+> | férias gozadas e o terço delas | sim (Tema 985) |
 > | férias indenizadas, o terço delas e a dobra | **não** ("d") |
 > | abono de férias (venda de 1/3) | **não** ("e", 6) |
 > | licença-prêmio gozada | sim (é remuneração do afastamento) |
@@ -2325,7 +2321,7 @@ cssclasses:
   - **Pago em dinheiro:** também <mark>não integra</mark>. O STF e o STJ afastaram a incidência; a PGFN dispensou recorrer (Parecer 2.120/2011) e a Súmula nº 60, de 8/12/2011, diz que não incide (`citados no PDF`).
   - **Descumprida a lei do vale-transporte** (por exemplo, sem o desconto de 6%), o PDF diz que a verba integra (`só pelo PDF`).
   - ⚠️ O PDF cita como regulamento o **Decreto 95.247/1987**, que foi substituído pelo Decreto 10.854/2021 (`não conferido no Planalto`).
-- **"g" — Ajuda de custo da mudança:** não integra se for **em parcela única** e **exclusivamente** pela mudança de local de trabalho, na forma do `CLT, art. 470` (as despesas da transferência correm por conta do empregador). Pelo PDF, se paga em duas ou mais parcelas, todas integram (`só pelo PDF`). Não confundir com o **adicional de transferência** de 25%, que integra (lote B).
+- **"g" — Ajuda de custo da mudança:** não integra se for **em parcela única** e **exclusivamente** pela mudança de local de trabalho, na forma do `CLT, art. 470` (as despesas da transferência correm por conta do empregador). Pelo PDF, se paga em duas ou mais parcelas, todas integram (`só pelo PDF`). Não confundir com o **adicional de transferência** de 25%, que integra.
 - **"h" — Diárias para viagem:** <mark>não integram, qualquer que seja o valor</mark>, desde a **Lei 13.467/2017**. Antes, só não integravam até **50% da remuneração mensal**; acima disso, integravam pelo total (o antigo § 8º, "a", hoje revogado). O reembolso de despesas de viagem, com comprovantes, também não integra.
 - **"i" — Bolsa do estagiário paga nos termos da lei:** não integra, porque o estagiário regular não é segurado obrigatório (pode filiar-se como **facultativo**). Estágio **em desacordo com a lei** vira vínculo de **empregado**, e a bolsa integra.
   - ⚠️ A alínea ainda cita a **Lei 6.494/1977**, revogada pela **Lei 11.788/2008**, que é a lei do estágio hoje (`só pelo PDF`).
@@ -2467,13 +2463,13 @@ cssclasses:
   - **Lei e Receita:** integram (`só pelo PDF`).
   - **STJ** (REsp 1.230.957/RS, repetitivo, 2014): <mark>não incide</mark>, porque não há trabalho nem tempo à disposição.
   - **PGFN:** incluiu o tema na lista de **dispensa de contestar e recorrer**, para a cota do empregado, a patronal, o RAT e terceiros (Nota PGFN/CRJ 115/2017; Pareceres SEI 16.120/2020/ME e 1.446/2021/ME, `citados no PDF`).
-- **Aviso prévio indenizado:** não incide pela jurisprudência (STJ, REsp 1.230.957/RS). A PGFN o incluiu na lista de dispensa para as contribuições do empregador e do empregado (Nota PGFN/CRJ 485/2016, `citada no PDF`). Detalhe e regra de prova no lote B.
+- **Aviso prévio indenizado:** não incide pela jurisprudência (STJ, REsp 1.230.957/RS). A PGFN o incluiu na lista de dispensa para as contribuições do empregador e do empregado (Nota PGFN/CRJ 485/2016, `citada no PDF`). Detalhe e regra de prova no tópico dos afastamentos.
 - **Intervalo intrajornada suprimido (hora repouso alimentação, HRA):**
   - Desde a **Lei 13.467/2017**, o pagamento pelo intervalo não concedido tem <mark>natureza indenizatória</mark> e cobre só o período suprimido, com acréscimo de 50% (`CLT, art. 71, § 4º`). Logo, **não incide**.
   - **Antes da reforma**, o STJ entendeu que incidia (EREsp 1.619.117, `citado no PDF`).
   - **Regra de prova do PDF:** sem indicação de período, responda pela regra atual (não incide).
 - **Pagamento em desacordo com a lei (`RPS, art. 214, § 10`):** qualquer parcela do § 9º paga ou creditada **em desacordo com a legislação** <mark>integra</mark> o salário de contribuição, sem prejuízo das penalidades. É isso que faz integrar a PLR fora da Lei 10.101, o estágio irregular e a previdência complementar que não é para todos.
-- **Complemento do lote C (vale-transporte):** desde o **Decreto 10.410/2020**, o próprio RPS diz que não integra o vale-transporte "**ainda que pago em dinheiro**" (`art. 214, § 9º, VI`).
+- **Complemento (vale-transporte):** desde o **Decreto 10.410/2020**, o próprio RPS diz que não integra o vale-transporte "**ainda que pago em dinheiro**" (`art. 214, § 9º, VI`).
 
 > [!quote]- Texto literal: Lei 8.212/1991, art. 22, § 13; RPS, art. 214, § 9º, V, "h" e "l", VI, e § 10; Lei 8.213/1991, art. 60, § 3º; CLT, art. 71, § 4º (Planalto, vigente)
 > **Lei 8.212/1991**
@@ -2541,7 +2537,7 @@ cssclasses:
 >   - **Adicional de transferência** provisória integra (inédita LDI, certo); a ajuda de custo única da mudança não.
 >   - **ESAF AFRFB 2012 (adaptadas):** cobrou, item a item, a lista do § 9º (ajuda de custo, PLR, abono do PIS/PASEP) e o conceito do inciso I.
 
-- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q21]] · os pares lei × jurisprudência em [[P2 - Direito Previdenciário#Parcelas que não integram (IV): ministro religioso, estabilidade convertida, primeiros 15 dias de afastamento, aviso prévio indenizado, intervalo suprimido e pagamento em desacordo com a lei (Lei 8.212/1991, art. 22, § 13; RPS, art. 214, §§ 9º e 10; Lei 8.213/1991, art. 60, § 3º; CLT, art. 71, § 4º)]] · o mapa da Nota 05 em [[P2 - Direito Previdenciário#Empresa e empregador doméstico: mapa de cobrança (Q18, Q23 e Q24 FGV 2023 + 102 questões do PDF 5)]].
+- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q21]] · os pares lei × jurisprudência em [[P2 - Direito Previdenciário#Parcelas que não integram (IV): ministro religioso, estabilidade convertida, primeiros 15 dias de afastamento, aviso prévio indenizado, intervalo suprimido e pagamento em desacordo com a lei (Lei 8.212/1991, art. 22, § 13; RPS, art. 214, §§ 9º e 10; Lei 8.213/1991, art. 60, § 3º; CLT, art. 71, § 4º)]] · o mapa de cobrança em [[P2 - Direito Previdenciário#Empresa e empregador doméstico: mapa de cobrança (Q18, Q23 e Q24 FGV 2023 + 102 questões do PDF 5)]].
 
 ## Arrecadação e recolhimento das contribuições
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2555,7 +2551,7 @@ cssclasses:
   - **Presunção legal de desconto oportuno:** o desconto de contribuição e de consignação legalmente autorizadas **sempre se presume feito oportuna e regularmente** pela empresa, <mark>não lhe sendo lícito alegar omissão para se eximir do recolhimento</mark> (responde diretamente pelo que deixou de reter ou arrecadou em desacordo).
   - **Vedação ao parcelamento (`Lei 10.522/2002, art. 14, I` `só pelo PDF`; antigo art. 244, § 1º do RPS revogado pelo Decreto 10.410/2020, mas vedação mantida):** <mark>não podem ser parceladas</mark> as contribuições **descontadas** dos segurados (empregado, doméstico, avulso e contribuinte individual), as decorrentes de **sub-rogação rural** e as **importâncias retidas** (11% / 3,5%).
   - **Gorjetas cobradas na conta de consumo (`só pelo PDF`):** devem constar na nota fiscal; o empregador pode reter na fonte para custear encargos sociais/previdenciários/trabalhistas até **20%** (empresa em regime tributário federal diferenciado, ex.: Simples Nacional) ou **33%** (demais empresas), revertendo o restante integralmente ao empregado. Se entregue diretamente pelo consumidor, critérios em ACT/CCT (retenção facultada nos mesmos limites).
-  - **Retenção na cessão de mão de obra ou empreitada (visão geral; aprofundado no Lote B):** a contratante retém **11%** (ou **3,5%** se a prestadora recolher **CPRB** com desoneração da folha) do valor bruto da NF/fatura/recibo e recolhe **em nome da empresa contratada**.
+  - **Retenção na cessão de mão de obra ou empreitada (visão geral; detalhe no tópico próprio):** a contratante retém **11%** (ou **3,5%** se a prestadora recolher **CPRB** com desoneração da folha) do valor bruto da NF/fatura/recibo e recolhe **em nome da empresa contratada**.
   - **Faturamento e lucro (COFINS e CSLL):** recolhidos na forma e prazos da legislação tributária federal.
   - **Dirigente sindical:** tanto a **empresa** que remunera empregado licenciado para mandato sindical quanto a **entidade sindical** que remunera dirigente que mantém qualidade de empregado licenciado ou avulso devem arrecadar e recolher até o dia 20 do mês seguinte.
 - **Produção rural — sub-rogação × recolhimento próprio (`Lei 8.212/1991, art. 30, III` `só pelo PDF`):**
@@ -2569,7 +2565,7 @@ cssclasses:
     - Se atua **por conta própria** ou presta serviço a **PF**, **outro CI**, **produtor rural PF**, **missão diplomática / repartição consular estrangeira**, ou é **brasileiro civil no exterior para organismo oficial internacional** do qual o Brasil é membro efetivo → o **próprio CI** recolhe até o dia 15 (**missão diplomática está excluída da obrigação de arrecadar**).
   - **Segurado facultativo:** recolhe por iniciativa própria até o dia 15.
 
-> [!tip] Lupa didática — Quem recolhe pelo Contribuinte Individual e pelo Produtor Rural/Segurado Especial?
+> [!tip]- Lupa didática — Quem recolhe pelo Contribuinte Individual e pelo Produtor Rural/Segurado Especial?
 > **Ideia em uma frase:** se do outro lado está uma **empresa/cooperativa no Brasil**, ela retém e recolhe até o **dia 20**; se não há empresa obrigada (PF, exterior, missão diplomática), o **próprio segurado** recolhe.
 >
 > **Passo a passo para não errar em caso prático:**
@@ -2591,19 +2587,19 @@ cssclasses:
 | Prazo de vencimento | Quem / quais contribuições | Dia não útil (sem expediente bancário) |
 |---|---|---|
 | **Até dia 15 do mês seguinte** | **Segurado facultativo** e **Contribuinte individual** (quando recolhem por iniciativa própria) | <mark>PRORROGA</mark> para o dia útil subsequente (**únicos casos de prorrogação!**) |
-| **Até dia 20 do mês seguinte** | **Empresas** (patronal + descontadas de empregado, avulso e CI), **retenção de 11% / 3,5%**, **sub-rogação rural**, **MEI** (3% patronal + descontada do empregado), **5% patrocínio/transmissão futebol**, e — após a **`Lei 14.438/2022`** — também **Empregador doméstico** e **Segurado especial** (antes era dia 7!) | <mark>ANTECIPA</mark> para o dia útil imediatamente anterior |
+| **Até dia 20 do mês seguinte** | **Empresas** (patronal + descontadas de empregado, avulso e CI), **retenção de 11% / 3,5%**, **sub-rogação rural**, **MEI** (3% patronal + descontada do empregado), **5% patrocínio/transmissão futebol**, **Segurado especial** (já era dia 20 desde a `Lei 11.933/2009`) e, após a **`Lei 14.438/2022`**, também **Empregador doméstico** e **segurado especial que contrata trabalhador** (antes era dia 7!) | <mark>ANTECIPA</mark> para o dia útil imediatamente anterior |
 | **Até 20 de dezembro** | **13º salário** (gratificação natalina): desconto devido **no pagamento ou crédito da última parcela**, calculado **em separado** (`RPS, art. 216, § 1º` `só pelo PDF`). **Exceção — rescisão contratual:** vence até o **dia 20 do mês seguinte ao da rescisão** (também computado em separado) | <mark>ANTECIPA</mark> para o dia útil imediatamente anterior |
 | **Até 2 dias úteis após o evento** | **5% sobre receita bruta de espetáculos desportivos** da associação desportiva com equipe de futebol profissional (em território nacional, inclusive jogos internacionais) | Sempre cai em dia útil |
 
 - **Recolhimento trimestral (`só pelo PDF`):** facultado ao **contribuinte individual** (somente por conta própria) e ao **segurado facultativo** cujo salário de contribuição seja **igual a 1 salário mínimo**; vence no **dia 15 do mês seguinte ao de cada trimestre civil** — e **prorroga** para o dia útil subsequente se não houver expediente bancário.
 - **Valor mínimo para recolhimento (`só pelo PDF` — citado no PDF pela `IN RFB 971/2009, art. 398`, hoje substituída pela `IN RFB 2.110/2022`):** vedado recolher documento de arrecadação com valor inferior a **R$ 10,00**; o saldo deve ser acumulado nas competências seguintes até atingir o mínimo, sujeitando-se aos acréscimos legais a partir da competência em que for alcançado.
 
-> [!tip] Lupa didática — Antecipação × Prorrogação nos prazos previdenciários
+> [!tip]- Lupa didática — Antecipação × Prorrogação nos prazos previdenciários
 > **Ideia em uma frase:** **dia 15 PRORROGA** (só facultativo e CI por conta própria); **dia 20 ANTECIPA** (todo o resto, inclusive doméstico, segurado especial e 13º).
 >
 > **Passo a passo para responder sem cair em pegadinha:**
 > 1. Perguntou se a regra geral para dia sem expediente bancário é "dia útil posterior"? → **ERRADO** (ESAF ATRFB 2009): só prorroga para o **dia 15**; no **dia 20**, **antecipa**!
-> 2. Perguntou prazo do **empregador doméstico** ou do **segurado especial**? → após a **`Lei 14.438/2022`**, passou do dia 7 para o **dia 20** (e **antecipa**).
+> 2. Perguntou prazo do **empregador doméstico** ou do **segurado especial que contrata trabalhador**? → após a **`Lei 14.438/2022`**, passou do dia 7 para o **dia 20** (e **antecipa**). O segurado especial que recolhe sobre a própria produção já era dia 20.
 > 3. Perguntou quando incide o desconto do **13º salário**? → somente na **última parcela** (nunca "a cada parcela"), calculado em separado, com vencimento em **20/dez** (ou dia 20 do mês seguinte na rescisão).
 >
 > **Erro clássico:** achar que o contribuinte individual que presta serviço a empresa recolhe até o dia 15 (quem recolhe é a **empresa**, até o **dia 20**, com antecipação!) ou ainda marcar **dia 7** para empregador doméstico em prova pós-2022.
@@ -2723,7 +2719,7 @@ cssclasses:
   - **Simples Nacional (`Súmula 425/STJ`):** em regra, optantes pelo Simples **NÃO** sofrem retenção de 11% — **salvo** quando prestam serviços de <mark>construção civil, vigilância, limpeza e conservação</mark> (atividades do Anexo IV).
   - **Empresas na CPRB (desoneração da folha):** a retenção cai de 11% para <mark>3,5%</mark> do valor bruto da NF/fatura, recolhida pela contratante em nome da prestadora.
 
-> [!tip] Lupa didática — Retenção de 11%: Cessão × Empreitada, Simples Nacional e Alíquotas
+> [!tip]- Lupa didática — Retenção de 11%: Cessão × Empreitada, Simples Nacional e Alíquotas
 > **Ideia em uma frase:** retenção = **11% sobre o bruto, em nome da prestadora, até dia 20** — mas muda para **3,5%** na CPRB, sobe para **15%/14%/13%** em atividade especial e só pega o **Simples** em 3 setores.
 >
 > **Passo a passo:**
@@ -2770,7 +2766,7 @@ cssclasses:
 > **Art. 221-A.** O instituto da responsabilidade solidária não se aplica à administração pública direta, autárquica e fundacional, quando contratante de serviços, inclusive de obra de construção civil, reforma ou acréscimo, independentemente da forma de contratação. Parágrafo único. A administração pública contratante de serviços, inclusive de construção civil executados por meio de cessão de mão de obra ou empreitada parcial, efetuará a retenção prevista no art. 219.
 > **Art. 222-A.** As empresas integrantes de consórcio constituído nos termos do disposto nos art. 278 e art. 279 da Lei nº 6.404, de 15 de dezembro de 1976, respondem pelas contribuições devidas, em relação às operações praticadas pelo consórcio, na proporção de sua participação no empreendimento. § 1º O consórcio que realizar a contratação, em nome próprio, de pessoas jurídicas e físicas, com ou sem vínculo empregatício, poderá efetuar a retenção das contribuições e cumprir as respectivas obrigações acessórias, hipótese em que as empresas consorciadas serão solidariamente responsáveis. § 2º Na hipótese de a retenção das contribuições ou o cumprimento das obrigações acessórias relativas ao consórcio ser realizado por sua empresa líder, as empresas consorciadas também serão solidariamente responsáveis.
 
-> [!tip] Lupa didática — Solidariedade × Exclusão × Retenção de 11%
+> [!tip]- Lupa didática — Solidariedade × Exclusão × Retenção de 11%
 > **Ideia em uma frase:** **Empreitada total (obra privada) = solidariedade** (elisão por contabilidade, aferição ou 11% opcional); **Cessão / Empreitada parcial = retenção obrigatória de 11%**; **Poder Público / Adquirente na planta / Cooperativa = sem solidariedade**.
 >
 > **Passo a passo:**
@@ -2796,9 +2792,9 @@ cssclasses:
 
 > [!example]- Cobrado em prova — FGV 2023 (AFRFB, Q22) + 64 questões distintas do PDF 7
 > - **FGV 2023 — RFB (AFRFB, Q22, gab. B):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q22]] — Caso de professor empregado de universidade privada com falhas de recolhimento do empregador: cabe ao **empregador informar à Previdência Social o vínculo empregatício e as remunerações** (`Lei 8.212/1991`, art. 32). Distratores afastados: transferir o recolhimento ao empregado (A), retirar da RFB a atribuição de identificar ausência de recolhimento (C), exigir ação judicial prévia do empregado contra o patrão (D) e fazer a falta patronal prejudicar a aposentadoria do empregado (E).
-> - **Nota sobre Q18 e Q24 (AFRFB 2023):** tratam de **RAT/GILRAT** (`Lei 8.212/1991`, art. 22, II; CNAE e base sobre empregados/avulsos) e pertencem materialmente à Nota 05 (*Empresa, Empregador Doméstico e Financiamento*).
+> - **Nota sobre Q18 e Q24 (AFRFB 2023):** tratam de **RAT/GILRAT** (`Lei 8.212/1991`, art. 22, II; CNAE e base sobre empregados/avulsos) e pertencem a *Empresa e empregador doméstico*.
 > - **Inventário do PDF 7 (`7. Arrecadação e recolhimento das co.md`, 127 blocos = 123 IDs distintos, sendo as 63 questões de `7.8` espelho literal das 64 embutidas na teoria; 0 FGV no PDF):** majoritariamente **ESAF AFRFB/ATRFB (2009 e 2012)** adaptadas para C/E + **CESPE** (INSS 2015, STJ 2015, PF 2004, TRE-PE 2017, TRE-MT 2015, TRT-RJ 2010) + **TRT-15 2011**.
-> - **Eixos campeões nas 64 questões do PDF 7:** empresa obrigada a descontar de empregado, avulso e CI (incl. adiantamentos; vedado parcelamento de descontadas/retidas); sub-rogação rural independe de ser operação direta ou com intermediário PF; prazos (dia 15 prorroga × dia 20 antecipa; doméstico e segurado especial agora dia 20 pela `Lei 14.438/2022`; 13º só na última parcela); dirigente público responde pessoalmente pela multa (`RPS, art. 289`; ⚠️ o art. 41 da Lei 8.212 foi revogado); folha mensal coletiva de *todos* os segurados por estabelecimento/obra (não centralizada na sede; códigos livres sem padrão da RFB); exibição (`art. 33, § 2º` — **dependente** não entra!); retenção de **11% sobre valor bruto em nome da cedente**; solidariedade na construção civil (fiscal da prefeitura fora; adquirente na planta excluído; grupo econômico mesmo em ramos distintos; administradores públicos em mora > 30 dias = **solidária**, nunca subsidiária); aferição indireta proporcional à área construída.
+> - **Eixos campeões nas 64 questões do PDF 7:** empresa obrigada a descontar de empregado, avulso e CI (incl. adiantamentos; vedado parcelamento de descontadas/retidas); sub-rogação rural independe de ser operação direta ou com intermediário PF; prazos (dia 15 prorroga × dia 20 antecipa; doméstico e segurado especial que contrata agora dia 20 pela `Lei 14.438/2022`; 13º só na última parcela); dirigente público responde pessoalmente pela multa (`RPS, art. 289`; ⚠️ o art. 41 da Lei 8.212 foi revogado); folha mensal coletiva de *todos* os segurados por estabelecimento/obra (não centralizada na sede; códigos livres sem padrão da RFB); exibição (`art. 33, § 2º` — **dependente** não entra!); retenção de **11% sobre valor bruto em nome da cedente**; solidariedade na construção civil (fiscal da prefeitura fora; adquirente na planta excluído; grupo econômico mesmo em ramos distintos; administradores públicos em mora > 30 dias = **solidária**, nunca subsidiária); aferição indireta proporcional à área construída.
 
 - **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q22]] · [[P2 - Direito Previdenciário#Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)]]
 
@@ -2853,7 +2849,7 @@ cssclasses:
 | **Pequeno empregador PF** | Não previsto | **Sim (`§§ 3º–4º`):** reduz pena de **1/3 a 1/2 OU só multa** |
 | **Devedor contumaz (`LC 225/2026`)** | Veda a extinção do § 2º (`§§ 5º–6º`) | Veda a extinção do § 1º (`§§ 5º–6º`) |
 
-> [!tip] Lupa didática — 168-A × 337-A × LC 225/2026
+> [!tip]- Lupa didática — 168-A × 337-A × LC 225/2026
 > **Ideia em uma frase:** no **168-A**, a empresa descontou/recolheu e "embolsou" (para extinguir antes da ação fiscal tem que **pagar**); no **337-A**, a empresa escondeu a base (para extinguir antes da ação fiscal basta **declarar e confessar**, sem pagar) — mas **nenhum dos dois extingue** para o **devedor contumaz** no Cadin (`LC 225/2026`).
 >
 > **Passo a passo para não cair em pegadinha:**
@@ -2907,7 +2903,7 @@ cssclasses:
     3. **Praticado por terceiro que segue sacando após a morte do beneficiário** (com cartão magnético): aplica-se **continuidade delitiva (`CP, art. 71`)** (`STJ, AgRg no REsp 1.466.641/SC`).
   - **Destinação da prestação pecuniária (`Orientação 2 da 2ª CCR/MPF`, PGR 2017 `citada no PDF`):** orienta aplicar prestações pecuniárias de `art. 171, § 3º` e `art. 337-A` na melhoria do atendimento da agência da Previdência Social lesada.
 
-> [!tip] Lupa didática — Prescrição no Estelionato Previdenciário (STJ) e Corte `313-A × 313-B`
+> [!tip]- Lupa didática — Prescrição no Estelionato Previdenciário (STJ) e Corte `313-A × 313-B`
 > **Ideia em uma frase:** no estelionato previdenciário, quem recebe para **si** comete crime **permanente** (prescrição no **último** saque); quem frauda para **terceiro** comete crime **instantâneo** (prescrição na **1ª** parcela); e sacar após o **óbito** gera **continuidade delitiva**.
 >
 > **Passo a passo:**

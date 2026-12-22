@@ -3,7 +3,7 @@ disciplina: Fluência de Dados SGE
 bloco: Fluência de Dados
 revisado:
 prova: I
-peso: 2
+peso: 1
 pontos: 0
 origem: CE 2026 (novidade FCC)
 prioridade: importante
@@ -53,12 +53,8 @@ cssclasses:
 - [ ] Ferramentas de BI e Visualização de Dados [dom:: 0] [peso:: 3.2]
 - [ ] Fundamentos e Princípios da Ciência de Dados [dom:: 4] [peso:: 3.0]
 
-> ***Zero na âncora BA 2019** — disciplina nova, introduzida pela FCC em CE 2026**
-> Prioridade: **importante**
-
-A grande novidade dos editais fiscais recentes. Substitui a antiga "Noções de Informática" por algo bem mais próximo do trabalho real de um auditor: análise de dados aplicada à seleção de contribuintes e ao cruzamento de informações fiscais.
-
-Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso, concorrência sem repertório, e conteúdo que dialoga direto com Estatística e Auditoria.
+> **Edital RFB 2026 (FGV): Fluência em Dados tem 10 questões · peso 1 · 10 pontos (Módulo I)**
+> A disciplina está dividida em [[P2 - Fluência de Dados BD]], [[P2 - Fluência de Dados CD]] e [[P2 - Tecnologia da Informação]].
 
 ---
 

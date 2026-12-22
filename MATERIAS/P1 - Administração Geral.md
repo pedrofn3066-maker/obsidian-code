@@ -3,7 +3,7 @@ disciplina: Administração Geral
 bloco: Adm. e Governança
 revisado:
 prova: I
-peso: 2
+peso: 1
 pontos: 3
 pontos_2023: 8
 origem: CE 2026
@@ -19,10 +19,8 @@ cssclasses:
 
 # Administração Geral
 
-> **Zero na âncora BA 2019** — disciplina autônoma em CE 2026
-> Prioridade: **complementar**
-
-Cobertura preventiva. Disciplina de leitura rápida e alto rendimento em prova objetiva, porque é conceitual e pouco profunda.
+> **Edital RFB 2026 (FGV): Administração Geral e Pública somam 6 questões · peso 1 (Módulo I); esta nota conta 3 pontos**
+> A outra metade está em [[P1 - Administração e Governança Pública]].
 
 ---
 # - Bloco A:

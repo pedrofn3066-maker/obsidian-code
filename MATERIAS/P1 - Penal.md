@@ -3239,38 +3239,11 @@ Por essa razão, aplica-se o entendimento consolidado pelo STF na Súmula <mark 
 
 
 
-## Imersão Temática 1: _Lavagem de dinheiro; Crime organizado;_
-- [ ] status [dom:: 1] [peso:: 2]
-
-## Imersão Temática 2: _Interceptações telefônicas; e Abuso de autoridade._
-- [ ] status [dom:: 1] [peso:: 2]
-
 ## Imersão Temática 3: _Principais tópicos dos crimes contra a pessoa e contra o patrimônio._
 - [ ] status [dom:: 1] [peso:: 2]
 
 
 ___ 
-
-### LINDB
-- [ ] status [dom:: 1] [peso:: 2]
-
-### Pessoa natural e jurídica; desconsideração da personalidade jurídica
-- [ ] status [dom:: 1] [peso:: 2]
-
-### Negócio jurídico: defeitos e invalidade
-- [ ] status [dom:: 1] [peso:: 2]
-
-### Prescrição e decadência no direito civil
-- [ ] status [dom:: 1] [peso:: 2]
-
-### Obrigações e responsabilidade civil
-- [ ] status [dom:: 1] [peso:: 2]
-
-### Direito de empresa: empresário, estabelecimento e trespasse
-- [ ] status [dom:: 1] [peso:: 2]
-
-### Penal: teoria do crime e elementos
-- [ ] status [dom:: 1] [peso:: 2]
 
 ### Ponte para o Bloco C: ordem tributária
 - [ ] status [dom:: 1] [peso:: 2]

@@ -3,12 +3,11 @@ disciplina: Língua Inglesa
 bloco: Língua Inglesa
 revisado:
 prova: I
-peso: 2
+peso: 1
 pontos: 6
 pontos_2023: 8
 origem: RFB 2023 (FGV)
 prioridade: importante
-status: esqueleto
 cssclasses:
   - estudo
 ---
@@ -17,11 +16,8 @@ cssclasses:
 
 ## Cobrança na prova (RFB 2023, FGV)
 
-> **8 questões de 140** em Língua Inglesa, no Módulo I (manhã) da prova de Auditor-Fiscal da Receita Federal de 19/03/2023 (FGV). Segundo o Gran Cursos, todos os itens valeram 1 ponto (não conferido no edital). Peso é hipótese até o edital de 2026 sair.
-> Prioridade: **importante**
-
-> [!todo] Nota em esqueleto (criada em 05/12/2026)
-> Os headings abaixo seguem os capítulos do material em `inbox/RFB/Passo-Ingles/` (texto extraído em `.vault-meta/pdf-md/RFB/Passo-Ingles/`) e são provisórios até o edital. O conteúdo entra tópico a tópico pelo `/absorver-pdf`, com a tabela de distribuição aprovada antes de gravar.
+> **Edital RFB 2026 (FGV): 6 questões · peso 1 · 6 pontos (Módulo I)**
+> Na prova de 2023 foram 8 de 140 questões.
 
 ---
 
@@ -49,7 +45,7 @@ cssclasses:
 | `collar` | colarinho, coleira | ≠ colar (*necklace*) |
 | `college` | faculdade | ≠ colégio (*high school*) |
 | `compliment` | elogio | ≠ complemento (*complement*) |
-| `comprehensive` | <mark><mark style="background:rgba(255,0,0,0.25)">amplo, extenso, abrangente</mark></mark> | ≠ compreensivo (*understanding*) |
+| `comprehensive` | <mark style="background:rgba(255,0,0,0.25)">amplo, extenso, abrangente</mark> | ≠ compreensivo (*understanding*) |
 | `confident` | confiante | ≠ confidente (*confidant, confider*) — IBFC 2022 |
 | `costume` | fantasia, traje; vestir a caráter | ≠ costume/hábito (*custom/habit*) |
 | `data` | <mark>dados</mark> (números, informações) | ≠ data do calendário (*date*) |
@@ -62,7 +58,7 @@ cssclasses:
 | `fabric` | tecido | ≠ fábrica (*factory/plant*) |
 | `grip` | agarrar firme | ≠ gripe (*flu*) |
 | `hazard` | <mark>perigo, arriscar</mark> | ≠ azar (*bad luck*) |
-| `income tax return` | <mark><mark style="background:rgba(255,0,0,0.25)">declaração de imposto de renda</mark></mark> | ⚠️ `return` = "declaração" **apenas no contexto tributário** (p. 11) |
+| `income tax return` | <mark style="background:rgba(255,0,0,0.25)">declaração de imposto de renda</mark> | ⚠️ `return` = "declaração" **apenas no contexto tributário** (p. 11) |
 | `interest` | <mark>juros</mark> (ou interesse) | ⚠️ Em finanças/tributação, costuma ser **juros** |
 | `journal` | periódico, revista especializada | ≠ jornal diário (*newspaper*) |
 | `legend` | lenda | ≠ legenda (*subtitle/caption*) |
@@ -74,7 +70,7 @@ cssclasses:
 | `parents` | pais (pai e mãe) | ≠ parentes (*relatives*) |
 | `particular` | específico | ≠ privado (*private*) |
 | `plant` | planta, **fábrica/usina** | Em economia/indústria = fábrica |
-| `policy` | <mark><mark style="background:rgba(255,0,0,0.25)">política (diretrizes)</mark></mark> / apólice | ≠ polícia (*police*) |
+| `policy` | <mark style="background:rgba(255,0,0,0.25)">política (diretrizes)</mark> / apólice | ≠ polícia (*police*) |
 | `prejudice` | <mark>preconceito</mark> (ou prejuízo jurídico em *without prejudice*) | ≠ prejuízo financeiro comum (*loss/damage*) |
 | `pretend` | <mark>fingir</mark> | ≠ pretender (*intend*) — IBFC 2022 |
 | `pull` | puxar | ≠ pular (*jump*) |
@@ -83,7 +79,7 @@ cssclasses:
 | `realize` | <mark>estar ciente de, perceber, dar-se conta de</mark> | ≠ realizar no sentido geral (*accomplish*; em contabilidade pode ser realizar lucro) |
 | `recipient` | destinatário, recebedor, premiado | ≠ recipiente (*container*) |
 | `relative` | parente | ≠ apenas "relativo" |
-| `sensible` | <mark><mark style="background:rgba(255,0,0,0.25)">sensato(a)</mark></mark> | ≠ sensível (*sensitive*) |
+| `sensible` | <mark style="background:rgba(255,0,0,0.25)">sensato(a)</mark> | ≠ sensível (*sensitive*) |
 | `several` | <mark>vários(as)</mark> | ≠ severo (*severe*) |
 | `tax` | <mark>imposto / tributo</mark> | ⚠️ ≠ taxa (*fee/rate*) |
 | `temper` | estado de humor | ≠ tempero (*seasoning/spice*) |
@@ -120,7 +116,7 @@ cssclasses:
 | `turmoil` | `disturbance` | instabilidade, turbulência |
 | `wage` | `income` | salário, remuneração |
 
-> [!tip] Lupa — Tripla armadilha fiscal-aduaneira e regra de ouro dos *false friends*
+> [!tip]- Lupa — Tripla armadilha fiscal-aduaneira e regra de ouro dos *false friends*
 > 1. **Tributos em inglês não espelham o português:** `tax` = imposto/tributo (nunca "taxa"); `fee` e `rate` = taxa/alíquota; `duty` = direito aduaneiro/imposto (ou dever); `fine` = multa; `interest` = juros; `income tax return` = **declaração** de imposto de renda (`return` só assume o sentido de "declaração" no contexto tributário, p. 11).
 > 2. **Falsos cognatos que viram questão direta:** *IBFC 2022 (SEC-BA)* pediu o **único cognato verdadeiro** entre `cigar`, `offensive`, `deception`, `confident` e `pretend` → gabarito **`offensive`** (p. 12–14). *CESPE 2023 (TBG)* confirmou que `elusive` é cognato verdadeiro de *"elusivo"* (difícil de definir/capturar, p. 14–15).
 
@@ -155,7 +151,7 @@ cssclasses:
   - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q16]] (*Text II — How trade can become a gateway to climate resilience*, WEF 2022 — objetivo do texto): **`a warning and a way out`** (alerta sobre perdas em café/cacau/fome + saída via comércio resiliente ao clima; elimina tons distorcidos como *scolding*, *dismissal*, *grievance*, *disclaimer*).
   - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]] (*Text II* — posição do autor): **`ought to shift promptly`** parafraseia *"We must immediately rethink"* (equivalência de modal `must` ≈ `ought to` + advérbio `immediately` ≈ `promptly`; demais alternativas minimizam o problema: *shrugged off*, *taken lightly*, *overlooked*).
 
-> [!tip] Lupa — Padrão FGV de interpretação na RFB (Q11, Q16, Q17)
+> [!tip]- Lupa — Padrão FGV de interpretação na RFB (Q11, Q16, Q17)
 > A FGV raramente pergunta por cópia literal: ela testa compreensão via **paráfrase lexical de alto registro** (*insufficient* → `wanting`; *must immediately rethink* → `ought to shift promptly`; *divergence* × `on the same page`) e usa textos reais de organismos econômicos internacionais (**IMF**, **WEF**) com vocabulário fiscal/comercial. Em V/F (Q11), cheque primeiro os **conectivos de contraste** (`However`, `But`) e **palavras de polaridade absoluta** (`impervious`, `on the same page`).
 
 - **Pontes:** [[P1 - Língua Portuguesa#Interpretação e compreensão de texto]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q11]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q16]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]] · [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]].
@@ -181,7 +177,7 @@ cssclasses:
   - ⚠️ **Armadilha percentual clássica:** *"Need to produce more food – as much as 70% more than today"* (até 70% **a mais** que hoje até 2050) **não** significa que hoje os agricultores *"only produce 30% of the expected food"* → gabarito **Errado** (p. 27–28).
 - ⚠️ **Notas de revisão sobre typos na transcrição do PDF 1 (p. 25–28):** na tradução da tirinha (p. 25) saiu `boots` em vez de `boosts` (*boosts their self-confidence*); no enunciado da p. 27 saiu `form` por `from`; e na p. 28 saiu `our word` por `our world`.
 
-> [!tip] Lupa — Armadilha quantitativa em infográficos e textos econômicos
+> [!tip]- Lupa — Armadilha quantitativa em infográficos e textos econômicos
 > Em inglês, **`70% more than today`** significa crescimento relativo (`+70%`, ou `1,7 ×` a produção atual), jamais complemento para `100%` (`100% − 70% = 30%`). Da mesma forma, listar dois fenômenos crescendo juntos (*"droughts and floods become more common"*) não estabelece relação de igualdade (`as fast as`) nem de superioridade entre eles.
 
 - **Pontes:** [[01 - Interpretação de Textos, Cognatos e Textualidade (FGV)]].
@@ -198,7 +194,7 @@ cssclasses:
 | **Citação** | `Quotation` | Repetição **exata** das palavras de outro autor, em regra com atribuição | *"To be, or not to be, that is the question."* — William Shakespeare |
 | **Estilização** | `Stylization` | Adaptação ou modificação de obra/estilo para criar **efeito particular** ou adequá-la a propósito/contexto específico | *A modern stylization of Shakespeare's "Romeo and Juliet" set in the 21st century.* |
 
-> [!tip] Lupa — Confronto rápido dos 4 mecanismos
+> [!tip]- Lupa — Confronto rápido dos 4 mecanismos
 > - **Mudou as palavras, preservou a ideia?** → **Paráfrase** (*paraphrase*) — é o mecanismo-base das alternativas corretas da FGV.
 > - **Manteve as palavras literais com autoria?** → **Citação** (*quotation*).
 > - **Subverteu/exagerou com humor ou sátira?** → **Paródia** (*parody*).
@@ -256,7 +252,7 @@ cssclasses:
 | `between the proverbial rock and hard place` | `thorny position` (posição espinhosa) | Câmara 2023 (Consultor) |
 | `clutched bloodwood truncheons` | `grabbed their cudgels` | Câmara 2023 (Consultor) |
 | `harbor` (*harbor negative feelings*) | <mark>`hold`</mark> (nutrir/guardar) | Senado Federal 2022 |
-| `taxing` (situação desgastante) | <mark><mark style="background:rgba(255,0,0,0.25)">árduo, exaustivo, exigente</mark></mark> (⚠️ ≠ tributar) | EPE 2024 |
+| `taxing` (situação desgastante) | <mark style="background:rgba(255,0,0,0.25)">árduo, exaustivo, exigente</mark> (⚠️ ≠ tributar) | EPE 2024 |
 | `feign` (Resumo `1.10`, p. 120) | `pretend` (fingir) | Resumo FGV `1.10` |
 
 - **Destaques gramaticais-lexicais do Resumo FGV (`1.10`, p. 119–120):**
@@ -267,7 +263,7 @@ cssclasses:
   - Par antônimo recorrente em enunciados FGV: `cognizant` (ciente, informado) × `incognizant` (desinformado, desconhecedor — cobrado na Câmara 2023).
   - Outros termos de alto registro em `1.10`: `sizzling` (escaldante/crepitante) e `skirmish` (escaramuça, conflito/confronto — cobrado na Câmara 2023).
 
-> [!tip] Lupa — Polissemia traiçoeira em provas FGV de alto nível
+> [!tip]- Lupa — Polissemia traiçoeira em provas FGV de alto nível
 > 1. **`taxing`** (EPE 2024): em texto sobre seca extrema na Amazônia, significa **exaustivo/árduo/desgastante**, não "tributando".
 > 2. **`harbor`** (Senado 2022 e EPE 2024): como verbo, significa **nutrir/abrigar/guardar** (`hold`), não "porto".
 > 3. **`address`** (Câmara 2023 e `1.9`): como verbo, significa **abordar/tratar/enfrentar** ou **discursar**, não "endereçar".
@@ -377,7 +373,7 @@ cssclasses:
 | 3 | **Adjetivo + substantivo** | *an American lawyer* | <mark>Adjetivo vem **antes** do substantivo</mark> (*advogado americano*) |
 | 4 | **Caso genitivo (`'s`)** | *John's computer is obsolete* | Traduzir **de trás para frente** (*o computador do João*) |
 
-> [!tip] Lupa — Leitura estrutural de períodos longos na FGV
+> [!tip]- Lupa — Leitura estrutural de períodos longos na FGV
 > Mesmo em textos densos do *IMF*, *WEF* ou *The Economist*, a espinha dorsal permanece `S + V + O/C`. Localize primeiro o verbo principal e leia grupos nominais com adjetivos acumulados ou `'s` **da direita para a esquerda**.
 
 - **Pontes:** [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]] · [[P1 - Língua Inglesa#Verbos frasais e conjunções]].
@@ -407,7 +403,7 @@ cssclasses:
   - **Invariáveis (mesma forma para masc./fem.):** `accountant` (contador/a), `engineer`, `janitor` (zelador/a), `lawyer`, `nurse`, `student`, `teacher`.
   - **Variáveis:** `actor/actress`, `boy/girl`, `brother/sister`, `emperor/empress`, `father/mother`, `grandfather/grandmother`, `husband/wife`, `king/queen`, `man/woman`, `nephew/niece`, `policeman/policewoman`, `prince/princess`, `son/daughter`, `uncle/aunt`, `waiter/waitress`.
 
-> [!tip] Lupa — Três pegadinhas recorrentes em substantivos
+> [!tip]- Lupa — Três pegadinhas recorrentes em substantivos
 > 1. **Palavra em `-ing` com artigo/preposição (`an understanding`, `the filing`):** é **substantivo**, não verbo no contínuo.
 > 2. **Incontáveis que enganam falantes de português:** `advice` (conselho), `furniture` (mobília) e `transportation` (transporte) **não vão ao plural com `-s`**.
 > 3. **Plural igual ao singular:** `sheep` (ovelha/ovelhas — *Igeduc 2023*).
@@ -433,7 +429,7 @@ cssclasses:
   - *IBFC 2023 (SEC-BA):* em *"Tesla's interest in electrical invention was spurred by his mother"*, `'s` é **caso genitivo** (posse/associação), não contração de *to be* ou *to have* (gabarito B).
   - *IBFC 2023 (SEE-AC):* entre `It's better...` (`It is`), `There's a way...` (`There is`), `That's storing...` (`That is`) e **`Teacher's PowerPoint presentation`**, apenas a última traz caso genitivo (gabarito D).
 
-> [!tip] Lupa — Teste instantâneo para distinguir `'s` genitivo de contração
+> [!tip]- Lupa — Teste instantâneo para distinguir `'s` genitivo de contração
 > Se `'s` vem ligado a **substantivo/nome próprio** seguido de outro **substantivo** (sem verbo auxiliar de particípio/`-ing`), é **genitivo (posse)**: *Tesla's interest*, *Teacher's presentation*. Se vem em `It's`, `There's`, `That's` ou seguido de adjetivo/verbo/`-ing`/particípio, é **contração de `is` ou `has`**.
 
 - **Pontes:** [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]].
@@ -462,7 +458,7 @@ cssclasses:
   - **Continentes e ilhas individuais** (*Asia* — exceto cadeias de ilhas).
   - **Antes de pronomes possessivos** (*My parents live in Brazil* — nunca *"the my parents"*).
 
-> [!tip] Lupa — Confronto `a` × `an` e omissão do artigo
+> [!tip]- Lupa — Confronto `a` × `an` e omissão do artigo
 > Não decore "vogal = `an`, consoante = `a`": cheque o **som inicial em inglês** (`a European`, `a U.S. flag`, `a one-time charge` vs. `an hour`, `an honest`, `an heir`). E lembre que em inglês **não se usa `the`** antes de possessivos (*my*, *our*), dias da semana ou nomes próprios de pessoas/países simples (*Brazil*, *Mary*).
 
 - **Pontes:** [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]].
@@ -500,7 +496,7 @@ cssclasses:
     - `4001849633`: *"Saving teaches goalsetting and planning. **It** emphasizes being prepared..."* → `It` retoma **`saving`** (gabarito A).
     - `4001849854`: *"...by using predictive analysis, **which** is the central point of AI and ML"* → `which` retoma **`predictive analysis`** (gabarito C).
 
-> [!tip] Lupa — Técnica dupla de referenciação pronominal (FGV / CESGRANRIO)
+> [!tip]- Lupa — Técnica dupla de referenciação pronominal (FGV / CESGRANRIO)
 > Em questões de referenciação (*"the word in bold refers to"*): (1) **substitua** o pronome pelo termo candidato diretamente na oração e verifique o sentido; (2) **faça a pergunta ao verbo** da oração relativa/seguinte (*"O que é o ponto central da IA?"* → `predictive analysis`). E memorize a regra formal: **preposição + pessoa = `whom`** (jamais `that`).
 
 - **Pontes:** [[02 - Formação de Frases, Substantivos, Artigos, Pronomes e Preposições]] · [[P1 - Língua Inglesa#Interpretação de texto]].
@@ -527,7 +523,7 @@ cssclasses:
 | **Sempre plural** | `both`, `several`, `few`, `many`, `others` | *Both banks **have** thousands of customers.* |
 | **Singular ou plural** *(conforme referente)* | `most`, `all`, `none`, `any`, `some` | *Most of the book **is** interesting.* × *Most of the managers **were** in the bank.* |
 
-> [!tip] Lupa — Duas armadilhas clássicas nos indefinidos
+> [!tip]- Lupa — Duas armadilhas clássicas nos indefinidos
 > 1. **`Everybody / Everyone / Everything` levam verbo no singular** (*Everyone is*, *Everything is*), mesmo traduzindo "todos/tudo".
 > 2. **`any` em frase afirmativa** não é erro — traduz-se por **"qualquer"** (ou acompanha *if* / termos restritivos como *seldom*, *rarely*, *without*).
 
@@ -609,7 +605,7 @@ cssclasses:
   - **Lugar:** `between` (entre **dois**) × `among` (entre elementos de um **grupo**, fazendo parte) × `amid` (em meio a); `below / beneath / under / underneath` (abaixo/sob); `beside / next to / by` (ao lado/junto a); `inside / within` (dentro de); `outside` (fora); `away from` (longe de); `in front of` × `behind`; `at the front` × `at the back`.
   - **Movimento e conectivos preposicionais:** `across` (através de / de través) × `through` (através de, atravessando); `along` (ao longo de); `around / round` (em volta); `from` (origem); `into` (para dentro de) × `out of` (para fora de); `onto` (para cima de); `off` (afastamento); `towards` (em direção a); `about` (sobre, cerca de); `according to` (de acordo com); `ahead of` (à frente de); `during` (durante); `past` (após, além de).
 
-> [!tip] Lupa — Quatro pegadinhas de preposição recorrentes na FGV
+> [!tip]- Lupa — Quatro pegadinhas de preposição recorrentes na FGV
 > 1. **`on time` × `in time`:** `on time` = no horário exato (pontual); `in time` = antes do limite (a tempo de).
 > 2. **`over` + número/tempo = `more than`** (*over 60%* = mais de 60%).
 > 3. **`between` × `among` × `amid`:** dois pontos vs. grupo integrado vs. "em meio a".
@@ -672,7 +668,7 @@ cssclasses:
 | `late` | ⚠️ **3 sentidos:** <mark>`deceased` (falecido)</mark> · `recent` (recente/último) · atrasado | Resumo FGV `2.9` |
 | `make waves` / `full-fledged` / `until quite recently` | causar problema / completo, maduro / `only a short time ago` | Resumo FGV `2.9` |
 
-> [!tip] Lupa — Quatro falsos amigos e polissêmicos de ouro na FGV (PDF 2)
+> [!tip]- Lupa — Quatro falsos amigos e polissêmicos de ouro na FGV (PDF 2)
 > 1. **`actual` = `genuine` (real/efetivo)** — jamais "atual" (*current*) (MRE 2015).
 > 2. **`then` antes de cargo = `former` ("o então" / ex-)** — ex.: *then UN secretary general* (MRE 2015).
 > 3. **`late` antes de pessoa = `deceased` (falecido)** — mas também significa "recente" ou "atrasado" conforme o contexto (`2.9`, p. 151).
@@ -729,7 +725,7 @@ cssclasses:
   - *FGV 2023 (BB Tecnologia, `4001379304`):* em *"conversational, if somewhat **stilted**, responses"*, `stilted` = <mark>`contrived`</mark> (forçado, artificial, afetado — gabarito D; elimina *evasive*, *effusive*, *accurate*, *effortless*).
   - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q13]]: em *"is it **fair** for the state to collect through taxes"*, `fair` = <mark>`befitting`</mark> (justo, adequado — gabarito E; elimina `bewildering`, `befuddling`, `bemusing` [confuso] e `beguiling` [sedutor]).
 
-> [!tip] Lupa — Dois testes rápidos de adjetivos em prova
+> [!tip]- Lupa — Dois testes rápidos de adjetivos em prova
 > 1. **`-ING` causa × `-ED` sente:** *tiring* = cansativo (causa); *tired* = cansado (consequência).
 > 2. **`the` + adjetivo = substantivo plural:** *the poor*, *the homeless*, *the rich* exigem verbo no **plural** (*are*, *have*, *cut*).
 
@@ -764,7 +760,7 @@ cssclasses:
     - (C) `many` = grau básico.
     - (E) `fewer` = **comparativo** de `few` (para contáveis).
 
-> [!tip] Lupa — Armadilha real da Q18 AFRFB 2023 (FGV)
+> [!tip]- Lupa — Armadilha real da Q18 AFRFB 2023 (FGV)
 > Nunca caia na leitura mecânica de terminações: na Q18, a FGV colocou **`harvest`** (substantivo!) só porque acaba em `-est`, e testou a equivalência estrutural entre **superlativo curto (`the poorest`)** e **superlativo longo (`the most comfortable`)**, eliminando comparativos (`more attentive`, `fewer`).
 
 - **Pontes:** [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q18]].
@@ -798,7 +794,7 @@ cssclasses:
   - **Quarteto léxico FGV (`3.7`, p. 40 — atenção à Q11 AFRFB 2023!):** `wary` (desconfiado/cauteloso) × `weary` (cansado/esgotado) × `worried` (preocupado) × <mark>**`wanting`**</mark> (insuficiente, deficiente, desprovido de — palavra exata da assertiva II da [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q11]]!).
   - **Quatro sinônimos extras de `3.7` (p. 40):** `in other words` = `put simply`; `require` = `demand`; `grilling` = interrogatório intenso (*for a long time*); `expensive` = `costly`.
 
-> [!tip] Lupa — Quatro pegadinhas de advérbio e léxico da FGV
+> [!tip]- Lupa — Quatro pegadinhas de advérbio e léxico da FGV
 > 1. **`pretty` + adjetivo = intensidade ("bastante")**, nunca aparência (FGV BB 2023).
 > 2. **`yet` no fim de negativa = `so far` ("até agora")**, não contraste (FGV BB 2023).
 > 3. **`hardly` = quase não** (inverte a polaridade da frase) e **`everyday`** (junto) = adjetivo "cotidiano".
@@ -840,7 +836,7 @@ cssclasses:
 - **Aplicação direta — [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q12]]:**
   - No subtítulo do Texto I (*"point the way to **garnering** broader support"*), `garnering` é gerúndio substantivado após a preposição `to` derivado do verbo `garner` (originalmente "<mark style="background:rgba(255,0,0,0.25)">armazenar em celeiro</mark>" → juntar, obter). A FGV cobrou a noção de origem: <mark>**`storing grains`**</mark> (gabarito A), jogando 4 distratores puramente parônimos (*garrets* = sótãos, *garlands* = guirlandas, *garnets* = granadas/pedras, *garrisons* = guarnições militares).
 
-> [!tip] Lupa — Morfologia aplicada na FGV (`-ING` + parônimos na Q12)
+> [!tip]- Lupa — Morfologia aplicada na FGV (`-ING` + parônimos na Q12)
 > 1. Verbo com **`-ING` logo depois de preposição** (`of`, `to`, `by`, `in`, `without`) é **gerúndio com valor de substantivo** (*to garnering* = a obter/reunir).
 > 2. Na **Q12 AFRFB 2023**, a FGV criou todas as alternativas com palavras que começam por `gar-` (*garrets, garlands, garnets, garrisons*) para testar etimologia e léxico real (*garner* = celeiro → *storing grains*), não semelhança visual.
 
@@ -910,7 +906,7 @@ cssclasses:
 | `address` (*address... social inequities*) | <mark>**`verb`**</mark> (abordar/enfrentar — classe gramatical) | Seplag Niterói 2024 (ESG) |
 | `spurred` / oposto de `faulty` | `prompted` / <mark>**`flawless`**</mark> (sufixo `-less`) | Seplag Niterói 2024 (ESG) |
 
-> [!tip] Lupa — Quatro destaques de prova FGV 2022–2024 (PDF 3)
+> [!tip]- Lupa — Quatro destaques de prova FGV 2022–2024 (PDF 3)
 > 1. **`address` antes de objeto = verbo** (*address inequities*, Seplag Niterói 2024), não substantivo "endereço".
 > 2. **`as` temporal simultâneo = `concomitance`** (*as it unfolds*, Senado 2022).
 > 3. **Antônimo com sufixo `-less`:** `faulty` (falho) × **`flawless`** (impecável, Seplag 2024).
@@ -971,7 +967,7 @@ cssclasses:
 - **Aplicação direta — [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]]:**
   - Em *"regardless of who those people are"*, `regardless of` ("independentemente de / apesar de") equivale a <mark>**`despite`**</mark> (gabarito B), distinguindo-se de `whereas` (contraste "ao passo que"), `however` (adversativa "porém"), `alike` (igualmente) e `concerning` (a respeito de).
 
-> [!tip] Lupa — Três gatilhos de conectivos que a FGV explora
+> [!tip]- Lupa — Três gatilhos de conectivos que a FGV explora
 > 1. **`as well as`:** confira se soma com foco no 1º termo ("bem como") ou se compara modo ("tão bem quanto").
 > 2. **Conectivos polivalentes:** `as` e `since` podem ser **causa ou tempo**; `while` pode ser **tempo ou contraste**; `yet` pode ser **advérbio ("ainda") ou conjunção adversativa ("mas/contudo")**.
 > 3. **Concessão/contraste na RFB 2023 (Q14):** `regardless of` ≈ `despite` = `in spite of` (regência nominal/preposicional) ≠ `although`/`though`/`even though` (seguidos de oração com verbo) ≠ `however`/`nevertheless` (advérbios conjuntivos entre períodos).
@@ -1112,7 +1108,7 @@ cssclasses:
   - *IVIN 2023:* `call out`, `look at` e `go over` (revisar) são *phrasal verbs*; `how come` ("como assim / por quê") é expressão idiomática/interjeição (gabarito B).
   - *FUNCERN 2024:* `call off` = **`cancel`** (cancelar entrevista/evento — gabarito D; ≠ `hang up` desligar telefone, ≠ `tell off` dar bronca, ≠ `end it`).
 
-> [!tip] Lupa — Estratégia FGV para phrasal verbs
+> [!tip]- Lupa — Estratégia FGV para phrasal verbs
 > A FGV testa *phrasal verbs* em dois sentidos: dá o *phrasal verb* no texto e pede o **verbo formal latino** nas alternativas (`take over` → *assume control*, `put up with` → *tolerate*, `look into` → *investigate*, `call off` → *cancel*), ou dá o verbo formal no texto e pede o *phrasal verb* equivalente (`mitigate` → `play down`, Seplag Niterói 2024).
 
 - **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[P1 - Língua Inglesa#Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of]].
@@ -1133,7 +1129,7 @@ cssclasses:
   - Como **verbo principal** ("ter/possuir"): exige `do/does/did` (*Do you have a pen?*; *I don't have a clue*).
 - **Contração `ain't` (p. 21–22):** forma **informal/coloquial (gíria)** usada para negar `to be`, `to have` ou `to do` (`am/is/are not`, `have/has not`, `do/does/did not`) — **não aceita na escrita formal ou acadêmica** (*They ain't happy* = *They aren't happy*).
 
-> [!tip] Lupa — Pegadinha do `do`/`does`/`did` em frase afirmativa
+> [!tip]- Lupa — Pegadinha do `do`/`does`/`did` em frase afirmativa
 > Quando `do`, `does` ou `did` aparece antes do verbo principal numa **afirmativa** (*He does love her*, *I did call you*), trata-se de **uso enfático** ("realmente / de fato / sim"), nunca de erro gramatical — e o verbo principal permanece na forma base sem flexão.
 
 - **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[P1 - Língua Inglesa#Tempos verbais]].
@@ -1175,7 +1171,7 @@ cssclasses:
 | **`should` = `ought to`** | Conselho/ação desejável, forte probabilidade, necessidade lógica, pedido de sugestão (`I/We`) e arrependimento no passado (`should have + particípio`); `ought to` é mais formal e **único com `to`** | *CESGRANRIO 2023 (Transpetro):* `should` = **`a desirable action`** (gabarito A) · **Ponte [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]]:** `must` → `ought to` |
 | **`would` × `used to` · `will` × `shall` · `dare`** | `would` = pedidos formais, futuro do pretérito (`'d like`) e **hábitos passados** (= `used to`, que só existe no passado e cobre também estados permanentes) · `will` (todas as pessoas) × `shall` (britânico `I/We`, convite formal *Shall we dance?*; contração `'ll`) · `dare` semi-modal (neg./interr. sem `to` e sem `-s`: *Dare she tell him? She daren't say...*) | *Consulplan 2024:* humor de cartum baseado em trocadilho com **`contractions`** (contrações gramaticais `can't/won't/couldn't/ain't` × parto) |
 
-> [!tip] Lupa — Três pegadinhas campeãs em verbos modais
+> [!tip]- Lupa — Três pegadinhas campeãs em verbos modais
 > 1. **Negativa invertida:** na afirmativa `must ≈ have to`, mas na negativa **`mustn't` (proibido) ≠ `don't have to` (facultativo)**.
 > 2. **Ação feita à toa:** `needn't have + particípio` indica que a ação **foi realizada** desnecessariamente (≠ `didn't need to`, em que não se fez).
 > 3. **Dedo da FGV na RFB 2023 (Q17):** a banca parafraseou *"We must immediately rethink"* usando o semi-modal formal **`ought to`** (*"ought to shift promptly"*).
@@ -1233,7 +1229,7 @@ cssclasses:
 | `take into account` / `choose` | `contemplate` / `pick out` | Resumo FGV `4.7` |
 | `used to be` / collocation `make` | `was once` / **`made the right choice`** (`make` × `do`) | `4.7` · SEDUC-MT 2025 |
 
-> [!tip] Lupa — Quatro destaques FGV de alto nível (PDF 4)
+> [!tip]- Lupa — Quatro destaques FGV de alto nível (PDF 4)
 > 1. **`act` em texto jurídico/fiscal = lei/estatuto (`law, statute`)** — não "ato" genérico.
 > 2. **Quarteto concessivo FGV completo:** `despite` = `in spite of` = `regardless of` (Q14 AFRFB 2023) = **`notwithstanding`** (Senado 2022).
 > 3. **Plurais eruditos (latim/grego) que a FGV adora:** `corpus → corpora` (plural), `forum → fora` (plural), `criterion → criteria` (singular → plural).
@@ -1288,7 +1284,7 @@ cssclasses:
   - **Interrogativa e negativa dos demais verbos:** usam **`do` / `does`** + **verbo no infinitivo sem `to`** (*Does he watch...?*; *does not wash*).
 - **Cobrado em prova:** *FGV 2023 (SEDUC-TO, `4001800165`, p. 7–9)*: em *"Refers to something that's non-stop"*, `refers` está no **`simple present`** (gabarito C).
 
-> [!tip] Lupa — Presente Simples em textos da FGV
+> [!tip]- Lupa — Presente Simples em textos da FGV
 > Além de hábitos e verdades gerais, o *Simple Present* aparece com frequência nas provas da FGV em **futuros de horário fixo** (*The train leaves at 3:00*) e **manchetes de imprensa** (*US House passes... bill*). E na negativa/interrogativa com `does`, o verbo principal **perde** o `-s` (*Does he watch*, nunca *Does he watches*).
 
 - **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't]].
@@ -1310,7 +1306,7 @@ cssclasses:
   - `arise → arose` (surgir) · `bear → bore` (tolerar, produzir, dar à luz) · `beat → beat` (bater) · `begin → began` · `bite → bit` · `blow → blew` · `break → broke` · `bring → brought` · `build → built` · `buy → bought` · `catch → caught` · `choose → chose` · `come → came` · `cut → cut` · `do → did` · `draw → drew` · `drive → drove` · `eat → ate` · `fall → fell` · `feel → felt` · `find → found` · `fly → flew` · `forbid → forbade` (proibir) · `get → got` · `give → gave` · `go → went` · `grow → grew` · `hang → hung` · `have → had` · `hear → heard` · `hide → hid` · `hit → hit` · `hold → held` (manter/deter/segurar; no PDF: "abraçar") · `be → was/were` · `keep → kept` · `know → knew` · `lay → laid` (pôr/colocar) · `lead → led` (guiar/conduzir) · `learn → learnt/learned` · `leave → left` · `let → let` · `lie → lay` *(deitar — ver `⚠️` abaixo)* · `lose → lost` · `make → made` · `meet → met` · `pay → paid` · `put → put` · `read → read` *(pronúncia muda)* · `rise → rose` (subir/erguer-se) · `run → ran` · `say → said` · `see → saw` · `sell → sold` · `send → sent` · `set → set` (estabelecer) · `shoot → shot` · `shut → shut` · `sit → sat` · `sleep → slept` · `speak → spoke` · `spend → spent` · `stand → stood` · `swear → swore` (jurar) · `take → took` · `teach → taught` · `tell → told` · `think → thought` · `throw → threw` · `understand → understood` · `wear → wore` (usar/vestir) · `write → wrote`.
   - ⚠️ **Alerta técnico no trio `lie` / `lay` (p. 14):** o quadro do PDF coloca `lie = "deitar, mentir" → lay`, mas atenção: **`lie` (deitar/jazer)** é irregular → **`lay`**; **`lie` (mentir)** é **regular** → **`lied`**; e **`lay` (pôr/colocar)** tem passado **`laid`**.
 
-> [!tip] Lupa — Duas armadilhas que mais derrubam no Simple Past
+> [!tip]- Lupa — Duas armadilhas que mais derrubam no Simple Past
 > 1. **Auxiliar `did` / `didn't` zera a flexão do verbo principal:** *Did she **go*** / *She didn't **go*** (jamais *Did she went* — IBFC 2023).
 > 2. **Trio traiçoeiro `lie` × `lay`:** `lie` (deitar) → **`lay`** · `lie` (mentir) → **`lied`** · `lay` (colocar) → **`laid`**.
 
@@ -1329,7 +1325,7 @@ cssclasses:
 - **Marcadores temporais frequentes de futuro (p. 21):** *tomorrow, soon, next week/month/year, in a few days, in a short time*.
 - **Cobrado em prova:** *CESPE 2023 (TBG, `4002577491`, p. 24–26)*: confirmou presença simultânea de presente (*How are you?*), passado (*You showed him*) e futuro (*I will love coffee!*) na tirinha (gabarito **Certo**).
 
-> [!tip] Lupa — Regra de bolso `will` × `going to`
+> [!tip]- Lupa — Regra de bolso `will` × `going to`
 > Decidiu **agora**, prometeu, pediu ou chutou sem evidência (*probably/maybe*) → **`will`**. Já tinha **planejado antes** ou está **vendo a evidência** (*The sky is dark*) → **`going to`**.
 
 - **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova]].

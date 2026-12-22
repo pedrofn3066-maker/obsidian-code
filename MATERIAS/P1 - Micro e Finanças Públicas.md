@@ -3,7 +3,7 @@ disciplina: Micro e Finanças Públicas
 bloco: Finanças Públicas
 revisado:
 prova: I
-peso: 2
+peso: 1
 pontos: 6
 pontos_2023: 6
 origem: CE 2026
@@ -19,10 +19,8 @@ cssclasses:
 
 # Micro e Finanças Públicas
 
-> ****Zero na âncora BA 2019** — disciplina autônoma em CE 2026**
-> Prioridade: **complementar**
-
-Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a análise de efeitos da tributação; microeconomia avançada não paga em prova fiscal.
+> **Edital RFB 2026 (FGV): Economia e Finanças Públicas somam 6 questões · peso 1 · 6 pontos (Módulo I)**
+> A disciplina está em três notas: esta, [[P1 - Macro Economia]] e [[P2 - Finanças Públicas]]. A microeconomia está no edital.
 
 ---
 
@@ -1558,29 +1556,11 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 ### Oferta, demanda e elasticidades
 - [ ] status [dom:: 2] [peso:: 2]
 
-### Estruturas de mercado
-- [ ] status [dom:: 2] [peso:: 2]
-
 ### Falhas de mercado e intervenção estatal
 - [ ] status [dom:: 2] [peso:: 2]
 
 > [!info]- Ponte
 > [[#- Demanda e Oferta;]] — teto e piso de preços, excedentes e peso morto estão lá (cap. 1, p. 66–75), que é onde respondem as FCC SEFAZ-SP Q87 e Q92 que apontam para este heading.
-
-### Contas nacionais e PIB
-- [ ] status [dom:: 2] [peso:: 2]
-
-### Moeda, inflação e política monetária
-- [ ] status [dom:: 2] [peso:: 2]
-
-### Política fiscal e multiplicadores
-- [ ] status [dom:: 2] [peso:: 2]
-
-### Setor externo e câmbio
-- [ ] status [dom:: 2] [peso:: 2]
-
-### Crescimento e desenvolvimento econômico
-- [ ] status [dom:: 2] [peso:: 2]
 
 ### Efeitos econômicos da tributação sobre o consumo
 - [ ] status [dom:: 2] [peso:: 2]

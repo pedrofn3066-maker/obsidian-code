@@ -8,7 +8,6 @@ pontos: 24
 pontos_2023: 8
 origem: RFB 2023 (FGV)
 prioridade: importante
-status: esqueleto
 cssclasses:
   - estudo
 ---
@@ -17,11 +16,8 @@ cssclasses:
 
 ## Cobrança na prova (RFB 2023, FGV)
 
-> **8 questões de 140** em Comércio Internacional, no Módulo II (tarde) da prova de Auditor-Fiscal da Receita Federal de 19/03/2023 (FGV). Segundo o Gran Cursos, todos os itens valeram 1 ponto (não conferido no edital). Peso é hipótese até o edital de 2026 sair.
-> Prioridade: **importante**
-
-> [!todo] Nota em esqueleto (criada em 05/12/2026)
-> Os headings abaixo seguem os capítulos do material em `inbox/RFB/Comercio-Internacional/` (texto extraído em `.vault-meta/pdf-md/RFB/Comercio-Internacional/`) e são provisórios até o edital. O conteúdo entra tópico a tópico pelo `/absorver-pdf`, com a tabela de distribuição aprovada antes de gravar.
+> **Edital RFB 2026 (FGV): 12 questões · peso 2 · 24 pontos (Módulo II)**
+> Na prova de 2023 foram 8 de 140 questões.
 
 ---
 
@@ -81,7 +77,7 @@ cssclasses:
   4. Ignora diferenças nas **dotações de recursos/fatores** entre países (só introduzidas por Heckscher-Ohlin);
   5. Ignora **economias de escala** (retornos crescentes são causa independente tão fundamental quanto a vantagem comparativa).
 
-> [!tip] Lupa — Como resolver qualquer questão numérica de Vantagem Absoluta × Comparativa (padrão FGV/CESGRANRIO)
+> [!tip]- Lupa — Como resolver qualquer questão numérica de Vantagem Absoluta × Comparativa (padrão FGV/CESGRANRIO)
 > - **Ideia em uma frase:** **vantagem absoluta** olha quem gasta menos tempo/produz mais por hora (**produtividade**); **vantagem comparativa** olha de quanto do *outro bem* cada país abre mão (**menor custo de oportunidade**).
 > - **Passo a passo (exemplo clássico Brasil × Inglaterra, p. 10–14):**
 >   1. **Produtividade/hora:** Brasil = `1 sapato` ou `2 bolsas`; Inglaterra = `6 sapatos` ou `3 bolsas` → Inglaterra tem **vantagem absoluta em ambos**!
@@ -112,7 +108,7 @@ cssclasses:
 > - **FGV 2024 · ALETO · Ciências Econômicas (gab. E):** **não** é característica do modelo de Ricardo a ausência de diferenças tecnológicas relativas, que são justamente a base do modelo. São características: concorrência perfeita, trabalho sem mobilidade internacional e cada país exportando o bem de menor custo relativo (PDF, p. 22–23).
 > - **FGV 2024 · TJ-MT · Economia (gab. A):** X produz 10 t de trigo ou 20 barris de vinho; Y, 15 ou 15. Em X o vinho custa 0,5 t de trigo e em Y custa 1 t, então X se especializa em vinho e Y em trigo (PDF, p. 24–25).
 > - **FGV 2021 · TJ-RO · Economista (gab. D):** cada trabalhador produz 2 X ou 4 Y por dia, então 1 Y custa ½ X e 1 X custa 2 Y (PDF, p. 27–28).
-> - **FGV 2021 · TJ-RO · Economista (gab. A):** Gama faz 4 carros ou 20 t de milho; Beta, 5 carros ou 30 t. O carro custa 5 t em Gama e 6 t em Beta, então <mark><mark style="background:rgba(255,0,0,0.25)">Gama tem vantagem comparativa em carros</mark></mark>, embora Beta tenha vantagem absoluta nos dois bens (PDF, p. 28–29).
+> - **FGV 2021 · TJ-RO · Economista (gab. A):** Gama faz 4 carros ou 20 t de milho; Beta, 5 carros ou 30 t. O carro custa 5 t em Gama e 6 t em Beta, então <mark style="background:rgba(255,0,0,0.25)">Gama tem vantagem comparativa em carros</mark>, embora Beta tenha vantagem absoluta nos dois bens (PDF, p. 28–29).
 
 > [!abstract] Pontes
 > - [[04 - Livre Comércio, Vantagem Comparativa e Eficiência nas Trocas]]: desenvolvimento formal em Economia.
@@ -178,7 +174,7 @@ cssclasses:
   - **Estrutura (concorrência imperfeita):** grande número de vendedores + **diferenciação do produto** (cada empresa detém o monopólio da sua marca/modelo — ex.: iPhone × Samsung, Civic × Accord).
   - **Efeitos no comércio internacional:** combina diferenciação + especialização por modelos em países distintos para obter **economias de escala** → <mark>aumenta a diversidade de bens disponíveis e alimenta o comércio intraindústria</mark> (cada país exporta **e** importa manufaturados ao mesmo tempo; nenhum país produz todos os modelos).
 
-> [!tip] Lupa — Quadro comparativo das 4 escolas (como nunca confundir autores e pressupostos)
+> [!tip]- Lupa — Quadro comparativo das 4 escolas (como nunca confundir autores e pressupostos)
 > - **Ideia em uma frase:** cada escola resolve o "furo" deixado pela anterior — de 1 fator absoluto → 1 fator relativo → vários fatores → países iguais com escala/demanda/marca.
 > - **Passo a passo (confronto direto):**
 >
@@ -241,7 +237,7 @@ cssclasses:
 
 - **Bretton Woods (1944):** os aliados planejam três organizações para a nova ordem econômica: o **FMI** (estabilidade cambial e balanço de pagamentos, contra as "desvalorizações competitivas" que empobrecem o vizinho), o **BIRD** (reconstrução da Europa, que acabou feita sobretudo pelo Plano Marshall; o BIRD passou a financiar o desenvolvimento) e a **OIC** (regular o comércio) (p. 4–5).
 - **<mark style="background:rgba(255,0,0,0.25)">A OIC não nasceu:</mark>** a **Carta de Havana** não foi ratificada pelos **EUA** (nem chegou ao Congresso americano). No lugar dela ficou o <mark>GATT 1947</mark>, que regeu o comércio multilateral por quase 50 anos (p. 5).
-- **Pegadinha recorrente:** o GATT <mark><mark style="background:rgba(255,0,0,0.25)">nunca foi organização internacional</mark></mark>, só **acordo**. Há autores que o chamam de organização "de fato", porque funcionou como uma, mas não "de direito" (p. 5–6).
+- **Pegadinha recorrente:** o GATT <mark style="background:rgba(255,0,0,0.25)">nunca foi organização internacional</mark>, só **acordo**. Há autores que o chamam de organização "de fato", porque funcionou como uma, mas não "de direito" (p. 5–6).
 - **Gradualismo:** a liberalização viria aos poucos, por **rodadas** sucessivas de negociação (p. 6).
 - **As rodadas:** as cinco primeiras (Genebra 1947, Annecy 1949, Torquay 1951, Genebra 1956, Dillon 1960–61) trataram só de **tarifas**. Depois:
   - **Kennedy (1964–67):** tarifas e **antidumping**; entra a **Parte IV** do GATT (comércio e desenvolvimento) (p. 7–8).
@@ -329,7 +325,7 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Personalidade jurídica** própria e os privilégios e imunidades necessários às funções (art. VIII) (p. 24).
-- **Conferência Ministerial:** <mark><mark style="background:rgba(255,0,0,0.25)">órgão máximo</mark></mark>, com representantes de **todos** os membros, reúne-se <mark>ao menos uma vez a cada dois anos</mark> e decide sobre qualquer assunto dos acordos multilaterais (art. IV, § 1º).
+- **Conferência Ministerial:** <mark style="background:rgba(255,0,0,0.25)">órgão máximo</mark>, com representantes de **todos** os membros, reúne-se <mark>ao menos uma vez a cada dois anos</mark> e decide sobre qualquer assunto dos acordos multilaterais (art. IV, § 1º).
 - **Conselho Geral:** também com **todos** os membros, reúne-se quando cabível e <mark>exerce as funções da Conferência nos intervalos</mark> (art. IV, § 2º). Funciona ainda como **Órgão de Solução de Controvérsias** e como **Órgão de Exame das Políticas Comerciais**, cada um podendo ter presidente próprio (art. IV, §§ 3º e 4º).
 - **Três Conselhos** sob o Conselho Geral (art. IV, § 5º): **Bens** (supervisiona o Anexo 1A), **Serviços** (GATS) e **TRIPS**. Cada um cria os **comitês** de que precisar (§ 6º); os comitês do Anexo 1A cuidam de acordos como agricultura, SPS, TBT e TRIMS (p. 25).
 - **Comitês da Conferência Ministerial** (art. IV, § 7º): Comércio e Desenvolvimento, Restrições por Balanço de Pagamentos e Assuntos Orçamentários, Financeiros e Administrativos (o PDF cita ainda Comércio e Meio Ambiente e Acordos Regionais, p. 25).
@@ -579,7 +575,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Transparência** (art. X, § 1º): leis, regulamentos e decisões de aplicação geral sobre classificação, valoração, tarifas, restrições, pagamentos, venda, transporte e afins devem ser <mark>prontamente publicados</mark>. Na OMC, ela aparece como **obrigação de notificar** as medidas novas (p. 40).
-- **Câmbio** (art. XV): colaborar com o **FMI** (§ 1º) e <mark><mark style="background:rgba(255,0,0,0.25)">não adotar medida cambial que frustre os objetivos do GATT</mark></mark> (§ 4º). A prática vedada típica são as **taxas múltiplas de câmbio**, uma taxa por produto (p. 43). Exemplo do PDF: câmbio de R$ 10 por dólar só para importar carro, com o mercado a R$ 5, dobra o custo do importado. O Brasil usou isso na **Instrução SUMOC 70**, de 1953, com cinco grupos de mercadorias (p. 44).
+- **Câmbio** (art. XV): colaborar com o **FMI** (§ 1º) e <mark style="background:rgba(255,0,0,0.25)">não adotar medida cambial que frustre os objetivos do GATT</mark> (§ 4º). A prática vedada típica são as **taxas múltiplas de câmbio**, uma taxa por produto (p. 43). Exemplo do PDF: câmbio de R$ 10 por dólar só para importar carro, com o mercado a R$ 5, dobra o custo do importado. O Brasil usou isso na **Instrução SUMOC 70**, de 1953, com cinco grupos de mercadorias (p. 44).
 - **Subvenções** (art. XVI, § 1º): subsídio é qualquer proteção de renda ou sustentação de preço que, direta ou indiretamente, **aumente exportações ou reduza importações**. Quem o concede deve <mark>notificar por escrito</mark> e, se causar prejuízo sério a outro membro, discutir limitá-lo (p. 44).
   - O subsídio distorce **menos** que cota e tarifa, mas é desestimulado porque é **pouco transparente** (muitos não notificam). A OMC prefere a **tarificação**: proteger, se for o caso, por tarifa (p. 44).
 - **Indústria nascente** (art. XVIII, §§ 1º e 2º): país nos primeiros estágios de desenvolvimento pode ter **flexibilidade tarifária** para criar um ramo de produção e **restrições quantitativas** por balanço de pagamentos. A ideia vem de **Friedrich List** (século XIX), para quem o livre comércio só convém a quem chegou ao último estágio de desenvolvimento (p. 44–45). A proteção é <mark>temporária</mark>.
@@ -1189,7 +1185,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **não aplicar** direitos provisórios (II);
   - aplicar direito ou homologar compromisso **em valor diferente** do recomendado (III, redação do Decreto 12.866/2026).
   - O suspenso pode ser reaplicado a qualquer momento; não reaplicado, **extingue-se** ao fim da suspensão (§§ 1º e 2º). Usuários do produto e consumidores podem trazer informações (§ 3º). Toda decisão tem de ser fundamentada (§ 6º).
-- ⚠️ **Subsídios:** o Decreto 10.839, art. 4º, dá o mesmo poder à "**CAMEX**", sem o teto de 1 ano no caput (fica para o lote B).
+- ⚠️ **Subsídios:** o Decreto 10.839, art. 4º, dá o mesmo poder à "**CAMEX**", sem o teto de 1 ano no caput. Ver [[#Investigação compensatória e o direito compensatório: petição, consultas, prazos, provisória, compromisso e vigência (Decreto 10.839/2021, arts. 4º, 25, 31, 35, 36, 39, 61 a 63, 68, 70, 74, 86, 89, 98, 103 e 108)]].
 
 > [!quote]- Texto literal: Decreto 8.058/2013, arts. 2º a 6º (Planalto)
 > Art. 2º Compete ao Conselho de Ministros da Câmara de Comércio Exterior - CAMEX, com base nas recomendações contidas em parecer do Departamento de Defesa Comercial da Secretaria de Comércio Exterior do Ministério do Desenvolvimento, Indústria e Comércio Exterior - DECOM, a decisão de:
@@ -1370,7 +1366,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 >
 > **Exemplo do PDF (p. 26):** China, Índia e Taiwan com 2,5% cada; somam 7,5% (> 7%) → nenhum é insignificante.
 >
-> ⚠️ Nos **subsídios** e nas **salvaguardas** os números mudam (lote B e lote C).
+> ⚠️ Nos **subsídios** e nas **salvaguardas** os números mudam.
 
 ### Investigação antidumping: petição, início e prazos (Decreto 8.058/2013, arts. 37, 38, 41, 44, 65 e 72)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1411,7 +1407,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 >
 > **Exemplo do PDF (p. 28):** A 40%, B 30%, C 15%, D 10%, E 3%, F 2%. D peticiona; só E e F respondem e apoiam. Entre os que se manifestaram o apoio é total (> 50%), mas D + E + F = **15%** da produção nacional (< 25%) → **indeferida**.
 >
-> **O erro clássico:** confundir os prazos do antidumping com os do compensatório (lote B): 15/15 dias e 120 (60–200) dias aqui; 20/45 e 150 (60–210) lá.
+> **O erro clássico:** confundir os prazos do antidumping com os do compensatório: 15/15 dias e 120 (60–200) dias aqui; 20/45 e 150 (60–210) lá.
 
 ### Direitos provisórios, compromisso de preços, retroatividade, vigência e revisões (Decreto 8.058/2013, arts. 66, 67, 85 a 89, 93, 101, 106 e 111)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1609,7 +1605,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - subsídio *de minimis* <mark>abaixo de 1% ad valorem</mark>; para **país em desenvolvimento**, até <mark>2%</mark> (§§ 1º e 2º);
   - volume insignificante abaixo de **3%**, salvo se os países abaixo de 3% somarem mais de **7%** (§§ 3º e 4º); para **país em desenvolvimento**, <mark>4%</mark> e <mark>9%</mark> (§ 5º).
 - **Provisória** (art. 62): mesmos três requisitos do antidumping (investigação iniciada e publicada, preliminar positiva, necessidade); não passa do montante de subsídio; é direito provisório **garantido por depósito ou fiança**; vigência <mark>não superior a 4 meses</mark> (§ 7º), sem a extensão para 6 ou 9 do antidumping.
-- **Compromisso** (art. 63): suspende a investigação se o <mark>governo</mark> concordar em eliminar ou limitar o subsídio, **ou** se produtores ou exportadores revisarem os preços. Celebrado com a SDCOM e **homologado pela CAMEX**.
+- **Compromisso** (art. 63): suspende a investigação se o <mark>governo</mark> concordar em eliminar ou limitar o subsídio, **ou** se produtores ou exportadores revisarem os preços. Celebrado com o **DECOM** (SDCOM no texto do decreto) e **homologado pela CAMEX**.
 - **Direito compensatório** (art. 74): <mark>igual ou inferior ao montante de subsídios</mark>; **poderá** ser inferior se isso bastar para eliminar o dano (§ 1º). Forma: alíquota ad valorem ou específica, fixa ou variável, ou as duas (§ 3º), **igual** ao antidumping (inédita do PDF que dizia "ao contrário dos antidumping": errada, p. 63).
 - **Retroatividade** (art. 86): até <mark>90 dias antes da provisória</mark>, se o dano vier de importações volumosas em período curto; nunca antes do início da investigação ou da violação do compromisso (§ 1º).
 - **Vigência e revisões:** extinção em <mark>5 anos</mark> da aplicação ou da última revisão completa (art. 89); revisão de final de período prorroga **por igual período** (art. 103), com petição <mark>4 meses antes</mark> do fim (art. 108); revisão por alteração das circunstâncias depois de **1 ano** (art. 98).
@@ -1904,7 +1900,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **`CFR` (*Cost and Freight* — porto de destino | só aquaviário):** desde 2010, entrega **a bordo do navio** no porto de embarque (transfere risco) + paga **frete** até o porto de destino (sem obrigação de seguro).
   - **`CIF` (*Cost, Insurance and Freight* — porto de destino | só aquaviário):** igual ao `CFR` + vendedor contrata **seguro internacional** — em 2020, <mark>cobertura restrita (Cláusulas C, 110% do valor)</mark>, podendo as partes pactuar cobertura mais ampla ou complementar.
 
-> [!tip] Lupa — As 3 pegadinhas mais cobradas do Grupo C (CPT, CIP, CFR, CIF)
+> [!tip]- Lupa — As 3 pegadinhas mais cobradas do Grupo C (CPT, CIP, CFR, CIF)
 > - **Ideia em uma frase:** no Grupo C, o vendedor **paga** o caminho até o destino, mas o **risco** já passou para o comprador na **origem**!
 > - **Passo a passo:**
 >   1. **Risco × Custo:** em `CIF` e `CIP`, o fato de o vendedor pagar o seguro **não** mantém o risco com ele — ao contrário, o beneficiário da apólice é o **comprador** justamente porque o risco transferiu-se na origem (a bordo no `CIF`; ao transportador no `CIP`).
@@ -1939,7 +1935,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 | **D** | **DAP** *(ex-DAF/DES/DDU)* | Qualquer *(meios próprios)* | Destino (**embarcada**) | Destino (embarcada) | Não | Vendedor / Comprador |
 | **D** | **DDP** | Qualquer *(meios próprios)* | Destino (embarcada + desembaraçada) | Destino (embarcada + impostos) | Não | Vendedor / **Vendedor** |
 
-> [!tip] Lupa — 4 números-âncora para matar qualquer questão de Incoterms 2020 em 10 segundos
+> [!tip]- Lupa — 4 números-âncora para matar qualquer questão de Incoterms 2020 em 10 segundos
 > - **Ideia em uma frase:** memorize as exceções (`4` aquaviários, `2` seguros obrigatórios, `1` EXW / `1` DDP no desembaraço e `4` termos com meios próprios) e você deduz todo o resto sem decorar 11 textos.
 > - **Passo a passo:**
 >   1. **Só aquaviários (4):** `FAS`, `FOB`, `CFR`, `CIF` — os outros **7** aceitam **qualquer modal (inclusive multimodal)**.
@@ -2030,7 +2026,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **NESH (Notas Explicativas do SH):** compreendem a **interpretação oficial do SH** em nível internacional, mas têm caráter **subsidiário**: <mark>"elemento subsidiário de caráter fundamental"</mark> para interpretar posições, subposições e Notas (`Decreto 435/1992`, art. 1º, parágrafo único, conferido no Planalto em 14/12/2026; última versão aprovada no Brasil pela `IN RFB 2.169/2023`). ⚠️ **Não** são invariáveis, **não** são exaustivas e **não** esclarecem itens/subitens (7º e 8º dígitos) da NCM.
   - **Pareceres de Classificação do CSH (`IN RFB 2.171/2024`):** elemento subsidiário fundamental; após tradução e aprovação pela RFB, têm <mark>caráter vinculativo</mark> para a RFB e demais intervenientes no comércio exterior.
 
-> [!tip] Lupa — Árvore de decisão das 6 RGIs + tabela das 3 embalagens
+> [!tip]- Lupa — Árvore de decisão das 6 RGIs + tabela das 3 embalagens
 > - **Ideia em uma frase:** para a posição (4 dígitos), siga **`1 → 2 → 3a → 3b → 3c → 4`**; para embalagens use **`5`**; e para a subposição (5º/6º dígitos) reaplique tudo com a **`6`** (só comparando mesmo nível).
 > - **Passo a passo nas 3 pegadinhas mais cobradas:**
 >   1. **RGI 1 × Títulos:** título de seção/capítulo **nunca** fundamenta classificação legal (é só GPS/indicativo) — o que vincula são **textos das posições + Notas de Seção/Capítulo**.
@@ -2070,7 +2066,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - Quando entra no País contendo mercadorias, é submetido **automaticamente à admissão temporária** e **NÃO é objeto de classificação fiscal** na DI das mercadorias transportadas.
   - **Exceção:** quando o próprio contêiner é a **mercadoria importada** (ex.: contêiner importado para instalação hospitalar) → classifica-se normalmente (`8609.00.00`).
 
-> [!tip] Lupa — Regra dos zeros (`1101.00.10`) + RGI 5-b × RGC 2 × Contêiner
+> [!tip]- Lupa — Regra dos zeros (`1101.00.10`) + RGI 5-b × RGC 2 × Contêiner
 > - **Ideia em uma frase:** os pares `(5º, 6º)` e `(7º, 8º)` são blocos independentes; embalagem repetida só ganha código próprio em admissão/exportação temporária; e **contêiner nem embalagem é**.
 > - **Passo a passo:**
 >   1. **Zeros na NCM:** `XXXX.00.10` é **válido** (`5º/6º` sem desdobramento no SH, mas `7º` desdobrado no Mercosul); `XXXX.01.00` ou `XXXX.10.01` são **impossíveis** (não existe 2º nível sem 1º nível, nem subitem sem item!).
@@ -2213,7 +2209,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 | **V. Prazo de liquidação** | **Pronta** × **Futura** | **Contratação** = fechamento do contrato (<mark>momento em que a taxa de câmbio é definida</mark>, tanto na pronta quanto na futura). **Liquidação** = entrega efetiva das moedas. **Pronta:** liquidação em **até 2 dias úteis** (≤ D+2). **Futura:** liquidação **após 2 dias úteis** (> D+2 — trava taxa para *hedge*). **Prazo máximo da futura: <mark>1.500 dias</mark>** da contratação, sem ressalva para a importação (`Res. BCB 277/2022`, art. 38, II). Na exportação liquidada após o embarque, também até **1.500 dias** entre o embarque e a liquidação (art. 38, § 4º). ⚠️ O PDF usa a `Circular 4.002/2020`, anterior, que não punha prazo na importação. |
 | **VI. Comparação indireta** | **Taxas cruzadas** (*cross rates*) | Resultam da comparação das cotações de duas moedas em uma terceira moeda (ex.: R$/US$ e €/US$ → R$/€). |
 
-> [!tip] Lupa — Cotação do incerto, repasse × cobertura e contratação × liquidação
+> [!tip]- Lupa — Cotação do incerto, repasse × cobertura e contratação × liquidação
 > - **Ideia em uma frase:** no Brasil (cotação do incerto), **taxa maior = real mais fraco = exportador feliz**; e a taxa é sempre travada na **contratação**, nunca na liquidação.
 > - **Passo a passo nas 3 pegadinhas clássicas:**
 >   1. **Desvalorização cambial:** se o dólar vai de R$ 5 para R$ 6, um produto de R$ 2.000 cai de US$ 400 para US$ 333,33 → **aumenta exportações** (e encarece importações). Para conter a alta do dólar, o BACEN **vende** dólares.
@@ -2302,7 +2298,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
     2. **Swap e investimento:** empresa compra dólares pronto (para aplicar financeiramente no exterior) e simultaneamente vende dólares futuro.
     3. **Swap de exportação:** empresa compra dólares pronto para adquirir insumos externos de um bem a exportar e vende dólares futuro (liquidado após receber a receita da exportação) → funciona como **mecanismo de financiamento às exportações**.
 
-> [!tip] Lupa — Arbitragem × Swap × Spread (a confusão nº 1 das provas de câmbio)
+> [!tip]- Lupa — Arbitragem × Swap × Spread (a confusão nº 1 das provas de câmbio)
 > - **Ideia em uma frase:** **arbitragem** busca **lucro** na diferença de cotação entre praças; **swap** busca **proteção (*hedge*)** combinando dois contratos (compra + venda em datas distintas).
 > - **Passo a passo na questão:**
 >   1. Enunciado fala em *"remeter moedas de uma praça para outra para lucrar com diferença temporária de taxas/preços"* → **ARBITRAGEM** (nunca *swap* nem *hedging*!).
@@ -2374,7 +2370,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - Em seguida, o banco na praça do importador envia ordem de pagamento ao banco do exportador, que paga ao exportador.
   - **Risco × custo:** mais segura para o exportador do que a remessa sem saque, porém **mais arriscada que a carta de crédito** (<mark style="background:rgba(255,0,0,0.25)">os bancos atuam como meros cobradores</mark> — não garantem o pagamento se o importador desistir/inadimplir); em contrapartida, é **mais barata** que a carta de crédito.
 
-> [!tip] Lupa — Quadro comparativo das 4 modalidades de pagamento (como nunca errar questão situacional)
+> [!tip]- Lupa — Quadro comparativo das 4 modalidades de pagamento (como nunca errar questão situacional)
 > - **Ideia em uma frase:** escolha a modalidade cruzando **quem corre o maior risco**, **quem é o cliente do banco** e o **equilíbrio custo × urgência de caixa**.
 > - **Passo a passo (tabela-resumo):**
 >   - **Pagamento antecipado:** maior risco do **importador** | paga antes do embarque | baixo custo.
@@ -2408,7 +2404,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 - ***Red Clause* (cláusula vermelha — p. 18–19):** cláusula especial inserida na carta de crédito que permite <mark>pagamento antecipado total ou parcial ao exportador antes mesmo do embarque</mark> (sem apresentação de documentos), para fornecer capital/suporte financeiro à aquisição ou fabricação do produto a exportar. *(⚠️ Não é "50% no ato do embarque"!)*
 
-> [!tip] Lupa — Quem É obrigado a pagar na carta de crédito? (e a armadilha do Banco Confirmador)
+> [!tip]- Lupa — Quem É obrigado a pagar na carta de crédito? (e a armadilha do Banco Confirmador)
 > - **Ideia em uma frase:** dos 5 bancos possíveis na `UCP 600`, apenas **Emitente** (sempre) e **Confirmador** (quando existe) têm **obrigação jurídica de pagar** — e ambos respondem de forma **própria e independente**.
 > - **Passo a passo:**
 >   1. **Emitente:** obrigado desde o nascimento da carta; o risco de calote do importador é **dele**.
@@ -2532,7 +2528,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **IOF-Câmbio:** base de cálculo exclui despesas bancárias e comissões de agentes; cobrança na data da liquidação, e a instituição recolhe ao Tesouro até o **3º dia útil subsequente ao decêndio** da cobrança (RIOF, art. 17); **alíquota zero** (ex.: ingresso de receitas de exportação, interbancário, JCP/dividendos a investidor estrangeiro) **não equivale a não incidência**; isenções diplomáticas e Itaipu.
   - **IRRF e comissão de agentes:** não incide IR sobre a operação de câmbio em si, mas incide IRRF sobre remessas para cobertura de gastos pessoais de residentes no exterior; porém há <mark>alíquota zero de IRRF sobre comissões pagas por exportadores a seus agentes no exterior</mark> (`Lei 9.481/1997`, art. 1º, II, e `Decreto 6.761/2009`, art. 1º, III, conferidos no Planalto em 14/12/2026), mediante preenchimento de campo específico na **DU-E** (este último detalhe só pelo PDF).
 
-> [!tip] Lupa — 4 confusões clássicas de câmbio operacional (revogação/cassação/cancelamento/baixa + trava/deságio/desconto)
+> [!tip]- Lupa — 4 confusões clássicas de câmbio operacional (revogação/cassação/cancelamento/baixa + trava/deságio/desconto)
 > - **Ideia em uma frase:** separe o **motivo** do fim da autorização no BCB, o **efeito contábil** da baixa e o **mercado** (oficial × marginal) de desconto × deságio.
 > - **Passo a passo:**
 >   1. **Fim da autorização no BCB (`Res. BCB 277/2022`, art. 34):** só **cancelamento**, *a pedido* ou *de ofício* (falta de prática habitual ou descumprimento do plano de negócio, com notificação prévia). ⚠️ Revogação, cassação e os 180 dias eram da Res. CMN 3.568/2008, revogada.
@@ -2569,7 +2565,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > (...) § 4º É proibida, nos financiamentos à exportação de serviços, a concessão de novas operações de crédito entre o BNDES e as pessoas jurídicas de direito público externo inadimplentes com a República Federativa do Brasil, exceto nas hipóteses em que houver a formalização da renegociação da dívida.
 > Art. 3º-B. Os custos incorridos pelo exportador com bens e serviços adquiridos no país do importador e as exportações realizadas a partir de países terceiros poderão ser financiados, conforme diretrizes e limites estabelecidos em regulamento do Poder Executivo federal, em consonância com as melhores práticas internacionais.
 
-> [!tip] Lupa — ACC × ACE × BNDES-Exim × PROEX (as 3 trocas mais comuns em prova)
+> [!tip]- Lupa — ACC × ACE × BNDES-Exim × PROEX (as 3 trocas mais comuns em prova)
 > - **Ideia em uma frase:** **ACC** = antes do embarque; **ACE** = depois do embarque; **BNDES-Exim** = antes **e** depois; **PROEX** = depois (e só o **PROEX Equalização** aceita empresa de **qualquer porte**!).
 > - **Passo a passo:**
 >   1. Enunciado pede capital de giro para produzir **antes do embarque** → **ACC** (ou BNDES-Exim pré-embarque); nunca ACE nem PROEX!
@@ -2618,6 +2614,11 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 ## Valoração aduaneira (Artigo VII do GATT) e incentivos à exportação
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
+
+> [!info]- Ponte: onde estão os incentivos à exportação
+> - [[P2 - Legislação Aduaneira#Incentivos fiscais à exportação: imunidades e créditos]] e [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: os fiscais.
+> - [[#Financiamento às exportações: Registro de Crédito (RC), ACC × ACE, BNDES-Exim e PROEX (Financiamento × Equalização)]]: os de crédito.
+
 - Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–C): [[10 - Valoração Aduaneira (Art. VII do GATT)]]
 
 > [!info] Fonte e data do texto
@@ -2726,7 +2727,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > **Artigo 8.** (...) 3. Os acréscimos ao preço efetivamente pago ou a pagar, previstos neste Artigo, serão baseados exclusivamente em dados objetivos e quantificáveis. 4. Na determinação do valor aduaneiro, nenhum acréscimo será feito ao preço efetivamente pago ou a pagar se não estiver previsto neste Artigo.
 > **Nota ao Artigo 1** (...) 3. O valor aduaneiro não incluirá os seguintes encargos ou custos, desde que estes sejam destacados do preço efetivamente pago ou a pagar pelas mercadorias importadas: (a) encargos relativos à construção, instalação, montagem, manutenção ou assistência técnica executados após a importação, relacionados com as mercadorias importadas, tais como instalações, máquinas ou equipamentos industriais; (b) o custo de transporte após a importação; (c) direitos aduaneiros e impostos incidentes no país de importação.
 
-> [!tip] Lupa — Por que "pessoas vinculadas" e "dúvida da RFB" são duas pegadinhas campeãs
+> [!tip]- Lupa — Por que "pessoas vinculadas" e "dúvida da RFB" são duas pegadinhas campeãs
 > - **Ideia em uma frase:** nem a vinculação entre comprador e vendedor nem a simples suspeita do Auditor derrubam automaticamente o 1º método.
 > - **Passo a passo:**
 >   1. **Vinculação:** confira o rol taxativo do art. 15, § 4º (guarde o número **5% ou mais** com direito a voto de *ambas*). Mesmo vinculadas, se o preço não foi influenciado pela vinculação, **mantém-se o 1º método**.
@@ -2779,7 +2780,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   3. o importador comprove que as mercadorias são vendidas ao preço declarado **e** que a taxa de juros **não excede o nível usualmente praticado** nesse tipo de transação, no momento e no país de concessão. *(Não cumpridos os requisitos, os juros entram no valor aduaneiro.)*
 - **Software / suporte físico (`RA`, art. 81 — Decisão 4.1 do CVA):** suporte físico contendo dados/instruções para processamento de dados é valorado **apenas pelo custo do suporte físico**, se destacado do valor dos dados/instruções (`§ 1º`); **não** abrange circuitos integrados/semicondutores (`§ 2º`) nem gravações de som, cinema ou vídeo (`§ 3º`).
 
-> [!tip] Lupa — Checklist rápido: entra ou fica fora do valor aduaneiro?
+> [!tip]- Lupa — Checklist rápido: entra ou fica fora do valor aduaneiro?
 > - **Ideia em uma frase:** tudo o que custa trazer e colocar a mercadoria na porta do Brasil (CIF) **entra**; o que acontece **depois** de entrar no território nacional (ou remunera agente do comprador / financiamento regular) **fica fora — mas só se vier destacado**.
 > - **Passo a passo na questão:**
 >   1. **Comissão:** de **venda** (agente do exportador) → **ENTRA**; de **compra** (agente do importador) → **FORA**.
@@ -2849,7 +2850,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 | **5º — Valor Computado** (`AVA`, art. 6º) | Construção de baixo para cima: custo de materiais e fabricação/processamento **+** lucros e despesas gerais **+** frete, seguro e carga/descarga internacionais (nos países CIF, como o Brasil) | Pouco usado na prática porque depende de dados de custo do exportador estrangeiro (sobre quem a RFB não tem jurisdição → exige cooperação entre Aduanas, p. 29). |
 | **6º — Critérios Razoáveis** (`AVA`, art. 7º) | **Flexibilização razoável** dos 5 métodos anteriores (Nota Interpretativa ao art. 7º — lista não exaustiva, p. 29) | Exemplos admitidos: aceitar prazo mais longo para idênticas/similares (2º/3º); aceitar mercadorias idênticas/similares produzidas em **terceiro país** distinto do país de exportação. |
 
-> [!tip] Lupa — Como acertar cálculo de "maior quantidade agregada" (4º método) e as trocas clássicas entre os 6 métodos
+> [!tip]- Lupa — Como acertar cálculo de "maior quantidade agregada" (4º método) e as trocas clássicas entre os 6 métodos
 > - **Ideia em uma frase:** no 2º e 3º métodos, entre vários valores vence o **mais baixo**; no 4º método, vence o preço do **maior volume somado** (não o maior preço, nem o menor preço, nem a maior venda isolada!).
 > - **Passo a passo (exemplo do PDF, p. 28):**
 >   1. Agrupe as vendas feitas a **pessoas não vinculadas** que tenham o **mesmo preço unitário**:
@@ -2991,7 +2992,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
     2. **Multa de 100% sobre a diferença** entre o preço declarado e o arbitrado ou efetivamente praticado (`RA`, art. 703, caput — aplicável inclusive na ausência de apresentação da fatura comercial, `§ 1º`), **sem prejuízo** dos tributos, da multa de ofício (`RA`, art. 725) e dos acréscimos legais;
     3. **Sem retenção da mercadoria:** como não há pena de perdimento, a mercadoria **não fica retida** no Procedimento de Fiscalização de Combate às Fraudes Aduaneiras (`IN RFB 1.986/2020`, art. 6º — só pelo PDF).
 
-> [!tip] Lupa — Subfaturamento na importação: por que NÃO dá perdimento (mas dá multa pesada!)
+> [!tip]- Lupa — Subfaturamento na importação: por que NÃO dá perdimento (mas dá multa pesada!)
 > - **Ideia em uma frase:** mentir **só no preço** (subfaturamento) gera **arbitramento + multa de 100% sobre a diferença**, mas **nunca perdimento nem retenção** da mercadoria.
 > - **Passo a passo na questão:**
 >   1. **Falsidade material** (documento forjado/adulterado) ou **falsidade ideológica sobre outro elemento** (ex.: quantidade, natureza da mercadoria, interposição fraudulenta) → incide o `RA`, art. 689, VI → **PERDIMENTO**.
@@ -3016,7 +3017,8 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > [!abstract] Pontes
 > - [[P2 - Legislação Aduaneira#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]]: rol do art. 689 (inc. VI) e limite imposto pelo § 3º-A ao subfaturamento.
 > - [[P2 - Legislação Aduaneira#Perdimento da mercadoria: outras hipóteses e conversão em multa (RA, arts. 689, §§ 1º a 3º, e 690 a 699)]]: detalhamento dos parágrafos do art. 689.
-> - [[P2 - Legislação Aduaneira#Multas proporcionais ao imposto na importação (RA, art. 702)]]: diálogo com a multa de 100% sobre a diferença de preço do art. 703.
+> - [[P2 - Legislação Aduaneira#Multas proporcionais ao imposto na importação (RA, art. 702)]]: as multas por falta de recolhimento.
+> - [[P2 - Legislação Aduaneira#Subfaturamento, mercadoria clandestina consumida, RTU e REPORTO (RA, arts. 703 a 705)]]: a multa de 100% sobre a diferença de preço do art. 703.
 
 ## Barreiras técnicas ao comércio
 - [ ] status [dom:: 0] [peso:: 2]

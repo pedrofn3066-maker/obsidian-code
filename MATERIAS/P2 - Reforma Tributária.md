@@ -27,10 +27,10 @@ foco: RFB 2023 (FGV) · desde 2026-12-05
 | Bloco II       | EC nº 132/2023 (IBS)                                                       | ALTA       |
 | Bloco I        | EC nº 132/2023 (geral)                                                     | ALTA       |
 | Bloco III      | Disposições Preliminares. IBS/CBS sobre Operações I                        | ALTA       |
-| Bloco X        | Administração do IBS/CBS. Comitê Gestor                                    | ALTA       |
+| Bloco X        | Administração do IBS/CBS. Comitê Gestor                                    | MÉDIA      |
 | Bloco IV       | IBS/CBS sobre Operações II                                                 | ALTA       |
 | Bloco V/VI     | IBS/CBS sobre Operações III/IV                                             | ALTA       |
-| Bloco XI       | Comitê Gestor — LC nº 227/2026                                             | ALTA       |
+| Bloco XI       | Comitê Gestor — LC nº 227/2026                                             | BAIXA      |
 | Bloco Extra    | Imposto Seletivo. Avaliação Quinquenal                                     | MÉDIA      |
 | Bloco IX       | Regimes Específicos                                                        | MÉDIA      |
 | Bloco XII      | PAT. Distribuição. Transição do ICMS                                       | MÉDIA      |
@@ -5279,22 +5279,6 @@ Fator de correção aplicado à Receita-Base dos Entes: <mark style="background:
 
 # LC 227/26 . Comitê Gestor do IBS (CGIBS)
 
-> [!info]- 🎯 Bizu Guruja (RETRI.4632, 05/10/2026): o que revisar primeiro para o ISS Santos
-> Critério do bizu: chance de cair × facilidade de fixar × peso no edital; tudo municipal sobe, tudo estadual desce. O `PY/plano-dia.py` usa esta mesma ordem (Checklist Santos: ×1,6 / ×1,2 / ×0,7).
->
-> **ALTA, revise sempre, mesmo acertando:**
-> - [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]] (fato gerador, valor venal e competência) e [[P2 - Direito Tributário#COSIP (art. 82-A)]]
-> - [[P2 - Reforma Tributária#Instituição e natureza jurídica do CGIBS (art. 1º)]] e [[P2 - Reforma Tributária#Competências administrativas do CGIBS (art. 2º)]]
-> - [[P2 - Reforma Tributária#Diretrizes de fiscalização compartilhada e delegação (arts. 3º a 6º)]]
-> - [[P2 - Reforma Tributária#Conselho Superior do CGIBS: composição e eleições (arts. 8º e 9º)]] e [[P2 - Reforma Tributária#Conselho Superior do CGIBS: deliberações e competências (arts. 10 e 11)]] (quórum de três condições)
-> - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] (prazos, dias úteis, recesso) e [[P2 - Reforma Tributária#Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)]] (cota-parte 80/10/5/5)
->
-> **MÉDIA, se sobrar tempo:** [[P2 - Reforma Tributária#Presidência e Vice-Presidência do CGIBS (arts. 12 a 17)]], [[P2 - Reforma Tributária#Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)]], [[P2 - Reforma Tributária#Órgãos de julgamento: estrutura, sessões e composição das Câmaras (art. 88; art. 89, § 1º; e arts. 91 a 96)]], [[P2 - Reforma Tributária#Receita Inicial e Receita-Base: composição e ajustes (arts. 105-113)]] (retenções dos arts. 109 e 110), provimentos vinculantes (art. 74), recurso de ofício (art. 77, § 3º) e transparência e orçamento (arts. 41 a 48).
->
-> **BAIXA, só depois de tudo:** [[P2 - Reforma Tributária#As diretorias do CGIBS (arts. 30 a 39)]] (guarde só os três pares que a banca troca), regimes específicos do art. 113, receita média de referência (arts. 115 e 116), transição do ICMS em detalhe (arts. 132 a 145) e ITCMD (arts. 146 a 164).
->
-> ⚠️ Prioridade baixa não é "não cai". E o item 15 do bizu (cota-parte por VAF) está errado: veja a pegadinha em [[P2 - Reforma Tributária#Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)]].
-
 ## Instituição e natureza jurídica do CGIBS (art. 1º)
 - [x] status [dom:: 5] [peso:: 3] ✅ 2026-10-05
 
@@ -5509,7 +5493,7 @@ back: **14** por voto **igualitário** (chapas da CNM) e **13** por voto **ponde
 **Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Conselho Superior do CGIBS: composição e eleições (arts. 8º e 9º)" · bizu Guruja RETRI.4632 (05/10/2026)
 
 > [!info]- Ponte
-> - [[ERRO REFORMA TRIBUTÁRIA#CEBRASPE]] — erro já registrado: a exigência de "notórios conhecimentos de administração tributária" (art. 9º, caput) vale para a composição do Conselho Superior como um todo, não é uma exigência isolada do cargo de Presidente.
+> - [[ERRO REFORMA TRIBUTÁRIA]] — erro já registrado: a exigência de "notórios conhecimentos de administração tributária" (art. 9º, caput) vale para a composição do Conselho Superior como um todo, não é uma exigência isolada do cargo de Presidente.
 
 LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do CGIBS), arts. 8º e 9º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.29-34.
 
@@ -5914,6 +5898,7 @@ Art. 97 A representação e a defesa jurídica da Fazenda Pública perante as C�
 > **Perda x renúncia tácita.** Perda (art. 101): Presidente da Câmara Superior propõe, Presidente do CGIBS decide, **sem recurso**. Renúncia tácita (art. 100): 3 faltas consecutivas ou 5 alternadas no quadrimestre, salvo justificativa prévia.
 >
 > **Gatilhos de pegadinha.** "exclusivamente" (art. 97), "somente lei complementar" (art. 77 §6º é ato do CGIBS), "dias corridos" (são úteis), "bastando o trânsito em julgado" (falta o Senado), "cabe recurso" da intempestividade ou da perda de mandato (não cabe).
+
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Contencioso administrativo: Comitê de Harmonização e delegação do julgamento]] — contencioso administrativo do IBS e da CBS na LC 214 (arts. 326 e ss.).
 > - [[P2 - Reforma Tributária#Órgãos do CGIBS, sigilo e conflito de interesses (art. 7º)]] — o CGIBS, cujo processo a LC 227 disciplina.

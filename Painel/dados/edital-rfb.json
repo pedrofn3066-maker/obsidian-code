@@ -1,7 +1,7 @@
 {
  "gerado": "2026-12-22",
  "cota": {
-  "falta": 198,
+  "falta": 199,
   "cota": 27,
   "prazo": "2027-02-12",
   "ritmo": 42,
@@ -741,7 +741,7 @@
   [
    "P2 - Direito Tributário",
    "planejamento tributario: elisao, evasao e elusao fiscal",
-   1
+   2
   ],
   [
    "P2 - Direito Tributário",
@@ -1685,9 +1685,9 @@
   },
   {
    "data": "2026-12-22",
-   "estudado": 0.9841,
-   "testado": 0.6151,
-   "dominio": 0.1581,
+   "estudado": 0.9817,
+   "testado": 0.6137,
+   "dominio": 0.1561,
    "tempo": 0.1604,
    "sem_teste": {
     "Língua Portuguesa": 8,
@@ -1700,7 +1700,7 @@
     "Fluência em Dados": 7,
     "Contabilidade Geral e Avançada": 5,
     "Auditoria": 4,
-    "Direito Tributário": 15,
+    "Direito Tributário": 16,
     "Direito Previdenciário": 27,
     "Legislação Tributária": 63,
     "Comércio Internacional": 23,

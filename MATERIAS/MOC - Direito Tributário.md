@@ -18,6 +18,13 @@ Fonte: [[MATERIAL/DIREITO TRIBUTÁRIO/Codigo_Tributario_Nacional_-_Lei_5172-1966
 - [[P2 - Direito Tributário#Planejamento Tributário: Elisão, Evasão e Elusão Fiscal|Planejamento Tributário (elisão/evasão/elusão)]] — art. 116, parágrafo único (ADI 2.446/STF)
 - [[P2 - Direito Tributário#Imersão Temática: Processo Tributário I|Execução Fiscal e Processo Tributário]] — CDA, prescrição (art. 174), penhora online (art. 185-A), concurso de preferência (art. 187/ADPF 357)
 
+## Código de Defesa do Contribuinte (LC 225/2026)
+
+- [[P2 - Direito Tributário#Código de Defesa do Contribuinte (LC 225/2026): alcance, normas fundamentais, direitos e deveres (arts. 1º a 7º)|Alcance, direitos e deveres]]
+- [[P2 - Direito Tributário#Código de Defesa do Contribuinte: bons pagadores e devedor contumaz (LC 225/2026, arts. 8º a 17)|Bons pagadores e devedor contumaz]]
+- [[P2 - Direito Tributário#Código de Defesa do Contribuinte: programas Confia, Sintonia e OEA (LC 225/2026, arts. 18 a 39)|Confia, Sintonia e OEA]]
+- [[P2 - Direito Tributário#Código de Defesa do Contribuinte: selos de conformidade, alterações em outras leis e vigência (LC 225/2026, arts. 40 a 58)|Selos e vigência]]
+
 ## Simples Nacional
 
 - [[P2 - Direito Tributário#Simples Nacional;|Simples Nacional (LC nº 123/2006)]] — disposições preliminares, definição de ME/EPP, inscrição e baixa, tributos e contribuições (abrangidos, sublimites, vedações, cálculo, ST, créditos, PGDAS-D)
@@ -33,7 +40,7 @@ Fonte: [[MATERIAL/DIREITO TRIBUTÁRIO/Codigo_Tributario_Nacional_-_Lei_5172-1966
 
 | Tópico | % | Onde está |
 | --- | --- | --- |
-| Jurisprudência em Matéria Tributária | 14,6% | [[P2 - Direito Tributário#Jurisprudência dos tribunais superiores\|Jurisprudência dos tribunais superiores]] · [[Resumo Jurisprudencia - Direito Tributario (VINTEUM)]] · [[Sumulas Vinculantes - Direito Tributario]] |
+| Jurisprudência em Matéria Tributária | 14,6% | [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária\|Jurisprudência em Matéria Tributária]] · [[Resumo Jurisprudencia - Direito Tributario (VINTEUM)]] · [[Sumulas Vinculantes - Direito Tributario]] |
 | Limitações Constitucionais ao Poder de Tributar | 10,5% | [[P2 - Direito Tributário#Limitações ao Poder de Tributar;\|Limitações ao Poder de Tributar]] |
 | Legislação Tributária | 9,2% | ver CTN acima |
 | Tributos | 8,2% | [[P2 - Direito Tributário#Conceito de Tributo;\|Conceito]] · [[P2 - Direito Tributário#Classificação dos Tributos;\|Classificação]] · [[P2 - Direito Tributário#Natureza Jurídica dos Tributos;\|Natureza Jurídica]] · [[P2 - Direito Tributário#Espécies de Tributos;\|Espécies]] |
@@ -51,21 +58,20 @@ Fonte: [[MATERIAL/DIREITO TRIBUTÁRIO/Codigo_Tributario_Nacional_-_Lei_5172-1966
 ## Notas relacionadas
 
 - [[P2 - Reforma Tributária]] — mesmo bloco de pontuação, tema novo (EC 132/2023, LC 214/2025)
-- nota da Bahia (arquivada) — "mesma matéria em outro nível de abstração", segundo a própria nota principal
+- [[P2 - Legislação Tributária Federal]] — os tributos federais em lei seca
 - [[ERRO DIREITO TRIBUTÁRIO]] — caderno de erros do TEC
-- `Questoes/Diario/2026-09-03 S2 Direito Tributário.md` — único caderno registrado com `bloco: Direito Tributário` até agora
 
 ## Fichas temáticas RFB (banca FGV)
 
-- [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]] (`fichado`)
-- [[02 - Crimes contra a Ordem Tributária e Sonegação (Leis 8.137-1990 e 4.729-1965)]] (`nao-lido`)
-- [[03 - Impostos da União (CF e CTN)]] (`nao-lido`)
-- [[04 - Conceito, Espécies e Classificação dos Tributos]] (`nao-lido`)
-- [[05 - Limitações ao Poder de Tributar - Princípios e Imunidades]] (`nao-lido`)
-- [[06 - Competência e Legislação Tributária]] (`nao-lido`)
-- [[07 - Obrigação Tributária e Planejamento Tributário]] (`nao-lido`)
-- [[08 - Crédito Tributário - Constituição, Suspensão e Exclusão]] (`nao-lido`)
-- [[09 - Extinção, Garantias e Privilégios do Crédito Tributário]] (`nao-lido`)
-- [[10 - Administração Tributária (CTN)]] (`nao-lido`)
-- [[11 - Simples Nacional (LC 123-2006)]] (`nao-lido`)
-- [[12 - Impostos Estaduais, Municipais e Reforma Tributária (IBS-CBS)]] (`nao-lido`)
+- [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]
+- [[02 - Crimes contra a Ordem Tributária e Sonegação (Leis 8.137-1990 e 4.729-1965)]]
+- [[03 - Impostos da União (CF e CTN)]]
+- [[04 - Conceito, Espécies e Classificação dos Tributos]]
+- [[05 - Limitações ao Poder de Tributar - Princípios e Imunidades]]
+- [[06 - Competência e Legislação Tributária]]
+- [[07 - Obrigação Tributária e Planejamento Tributário]]
+- [[08 - Crédito Tributário - Constituição, Suspensão e Exclusão]]
+- [[09 - Extinção, Garantias e Privilégios do Crédito Tributário]]
+- [[10 - Administração Tributária (CTN)]]
+- [[11 - Simples Nacional (LC 123-2006)]]
+- [[12 - Impostos Estaduais, Municipais e Reforma Tributária (IBS-CBS)]]

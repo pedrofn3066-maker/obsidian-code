@@ -3,7 +3,7 @@ disciplina: Raciocínio Lógico
 bloco: Mat. Fin./Estat./RLM
 revisado:
 prova: I
-peso: 2
+peso: 1
 pontos: 3
 pontos_2023: 8
 origem: BA 2019 · CE 2026 (com Mat. Financeira e RL)
@@ -51,8 +51,7 @@ cssclasses:
 - [ ] Porcentagem [dom:: 0] [peso:: 5.2]
 - [ ] Proporções. Grandezas Proporcionais [dom:: 0] [peso:: 5.1]
 
-
-Matéria de **acúmulo lento** — a que mais se beneficia de tempo longo e a que o candidato mais adia por parecer menos urgente que a legislação.
+> **Edital RFB 2026 (FGV): Raciocínio Lógico e Estatística somam 6 questões · peso 1 (Módulo I); esta nota conta 3 pontos**
 
 ---
 

@@ -2,7 +2,7 @@
 disciplina: Contabilidade Geral
 bloco: Cont. Geral e Pública
 revisado:
-prova: I
+prova: II
 peso: 2
 pontos: 12
 pontos_2023: 8
@@ -81,12 +81,7 @@ cssclasses:
 - [ ] CPC 23 — Políticas Contábeis [dom:: 0] [peso:: 1.5]
 - [ ] Dividendos [dom:: 4] [peso:: 1.2]
 
-> **10 questões · peso 2 · **20 pontos** · 6,1% da nota**
-> Prioridade: **importante**
-
-Matéria de **acúmulo lento**: duas sessões por semana desde já, não um bloco concentrado depois. Sustenta Auditoria e Contabilidade Avançada, e é matéria-prima da discursiva.
-
-Nos editais FCC recentes vem como "Contabilidade Geral e Pública" — se a Bahia seguir, entra CASP junto.
+> **Edital RFB 2026 (FGV):** Contabilidade Geral e Avançada somam **12 questões · peso 2 · 24 pontos** (Módulo II).
 
 ---
 
@@ -94,11 +89,8 @@ Nos editais FCC recentes vem como "Contabilidade Geral e Pública" — se a Bahi
 > Cada `- [ ]` é um tópico. Ajuste `[dom:: N]` de 0 a 5 ao estudar; acrescente `[rev:: AAAA-MM-DD]` para
 > o painel te cobrar. Escreva o conteúdo logo abaixo do cabeçalho do tópico, no formato que quiser.
 
-> [!important] Esta nota é a superfície da **Prova I**, não uma segunda Avançada
-> O checklist de 26 tópicos acima é **o mesmo** de [[P2 - Contabilidade Avançada e de Custos]] — o guia VINTEUM trata "Contabilidade Geral e Avançada" como disciplina única, e o vault a partiu em duas notas. A profundidade mora lá; **não se escreve conteúdo de contabilidade aqui**, sob pena de duas cópias que divergem.
->
-> O que muda é a prova. Aqui é **P1, peso 2, 20 pontos**, cobrada em nível de *noções* junto com a pública. Cada tópico abaixo diz o que a P1 cobra e aponta para onde estudar. Ver [[MOC - Contabilidades]] para o mapa completo.
-
+> [!important] Esta nota é o mapa da parte Geral
+> A teoria mora em [[P2 - Contabilidade Avançada e de Custos]]. Cada tópico abaixo diz o que a banca cobra e aponta onde estudar; aqui só ficam DMPL, DRA, dividendos e a análise das demonstrações.
 
 # Contabilidade Basica
 
@@ -109,7 +101,7 @@ Nível P1: reconhecer as formalidades da Lei 6.404 e não trocar **Razão** por 
 
 → [[P2 - Contabilidade Avançada e de Custos#- Escrituração, Balancete, Atos e Fatos;\|Escrituração, Balancete, Atos e Fatos]] — requisitos formais, a tabela Razão × Diário, escrituração resumida em 30 dias.
 
-<mark style="background:#fff88f">Lacuna:</mark> **atos × fatos administrativos** (permutativos, modificativos, mistos) não existe no guia VINTEUM. É justamente o que o título deste tópico promete e o que a P1 tende a cobrar em nível conceitual. Pegar no TEC.
+→ [[P2 - Contabilidade Avançada e de Custos#Atos Administrativos e Fatos Contábeis (Permutativos, Modificativos e Mistos)\|Atos e fatos contábeis]] — permutativos, modificativos e mistos.
 
 
 ## Balancete de verificação
@@ -129,11 +121,10 @@ Nível P1: classificar contas nos grupos certos e montar a DRE até o lucro líq
 
 | | Onde | Estado |
 | --- | --- | --- |
-| BP | [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;\|Avançada]] | fragmento sobre classificação AC/RLP/Investimentos |
+| BP | [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;\|Avançada]] | critérios de circulante e não circulante, grupos e questões |
 | DRE | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;\|Avançada]] | estrutura completa, participações em cascata |
-| BP público | CASP | <mark style="background:#ffb8b8">vazio</mark> |
 
-A DRE foi preenchida em 2026-09-10 — estrutura completa e o cálculo em cascata das participações estatutárias, que é onde a FCC costuma armar a questão de cálculo.
+Na DRE, o ponto de cálculo é a cascata das participações estatutárias.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q47 (gab. C · oficial)
 > **Trecho usado:** "Nível P1: classificar contas nos grupos certos e montar a DRE até o lucro líquido"
@@ -151,7 +142,6 @@ Nível P1: identificar em qual demonstração cada evento aparece, e as três at
 | DFC | [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Fluxo de Caixa (CPC 03)\|Avançada]] | as três atividades, direto × indireto |
 | DVA | [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Valor Adicionado (CPC 09);\|Avançada]] | estrutura completa, receitas → distribuição |
 | DMPL | [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);\|Avançada]] | o que altera o saldo total do PL × o que só move de conta |
-| DFC pública | CASP | <mark style="background:#ffb8b8">vazio</mark> |
 
 Relacionado e já escrito: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e\|DRA]] — a diferença entre ORA e resultado é o que separa DRA de DRE.
 
@@ -260,7 +250,7 @@ Como cada coisa mexe no PL:
 - **Dividendo adicional proposto**: declarado **antes** do encerramento do período, fica **no PL** até a assembleia aprovar (depois vai para o passivo); declarado **depois**, não se contabiliza e vai só em **nota explicativa**.
 - **Dividendos recebidos** de investida: pelo **MEP**, reduzem o saldo do investimento (`D Dividendos a Receber / C Investimentos`) e não são receita; pelo **método de custo**, são receita. Ver [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);\|MEP]].
 
-<mark style="background:#fff88f">Lacuna:</mark> o título da seção na Avançada inclui **juros sobre capital próprio**, mas ela só trata de dividendos. Hoje o cofre só diz que o JCP é tratado como dividendo e **não entra na DRE** (seção da DRE, na Avançada). Limite, retenção e efeito tributário do JCP ficaram sem nota e dependem de fonte oficial antes de entrarem.
+→ [[P2 - Contabilidade Avançada e de Custos#Juros sobre o Capital Próprio (JCP — Lei 9.249/1995, art. 9º)\|JCP]] — limites de dedutibilidade e por que não transita pelo resultado na contabilidade comercial.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q64 (Básicos)
 > **Q64 (Básicos, gab. B · oficial, definitivo)**
@@ -275,7 +265,7 @@ Como cada coisa mexe no PL:
 Nível P1: montar o CMV e escolher entre custo e VRL.
 
 → [[P2 - Contabilidade Avançada e de Custos#- Estoques (CPC 16)\|Estoques (CPC 16)]] — o que compõe o custo de aquisição, VRL, PEAVM.
-→ [[P2 - Contabilidade Avançada e de Custos#- Operações com Receitas e Despesas Antecipadas\|Operações com mercadorias]].
+→ [[P2 - Contabilidade Avançada e de Custos#Operações com Mercadoria(CMV, RCM, Tributos, Frete, etc.)\|Operações com mercadorias]].
 
 Dica do guia para questão de resultado com mercadorias: **resolver por razonete**.
 
@@ -287,11 +277,9 @@ Nível P1: classificar o bem no grupo certo e calcular depreciação linear. Os 
 
 → [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);\|Imobilizado (CPC 27)]] — conceito, itens peculiares, o que entra e não entra no custo, reavaliação.
 → [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;\|Depreciação, Amortização e Exaustão]] — os quatro métodos, início pela **disponibilidade para uso**, prazos fiscais.
-→ [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);\|Intangível (CPC 04)]] — art. 179, VI. <mark style="background:#ffb8b8">Raso</mark>.
+→ [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);\|Intangível (CPC 04)]] — art. 179, VI.
 
 As trocas que a banca explora: terreno sem destinação vai para **Investimentos**; software embarcado é imobilizado e software separável é intangível.
-
-Ótica pública, ambas vazias: CASP Imobilizado · CASP Depreciação.
 
 
 ## Provisões e reservas
@@ -304,9 +292,6 @@ Nível P1: separar **provisão** (passivo de prazo ou valor incertos) de **reser
 | Provisões e contingências | [[P2 - Contabilidade Avançada e de Custos#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)\|Avançada]] | provável/possível/remoto, provisão × reserva de contingência |
 | Reservas de lucros | [[P2 - Contabilidade Avançada e de Custos#- Reservas de Lucros\|Avançada]] | as sete pelo mnemônico LECORE+ID |
 | Reservas de capital | [[P2 - Contabilidade Avançada e de Custos#- Reservas de Capital\|Avançada]] | RAEA, PAPB, PABS, LVAT |
-| Provisões públicas | CASP | <mark style="background:#ffb8b8">vazio</mark> |
-
-O CPC 25, as reservas, DVA, DMPL e agora a DFC foram preenchidos em 2026-09-10. **Todo este tópico tem conteúdo na Avançada** — falta só a ótica pública, em CASP.
 
 
 ## Análise das demonstrações
@@ -499,7 +484,7 @@ Mede a geração de caixa operacional "bruta", isolada de decisões de financiam
 
 | | O que mede | Fórmula |
 | --- | --- | --- |
-| **Alavancagem Operacional (GAO)** | efeito de Δ vendas sobre o lucro operacional, via custos fixos | GAO = 1 + (Custos Fixos / Lucro) — desenvolvido em [[P2 - Contabilidade Avançada e de Custos#- Alavancagem Operacional (GAO)\|Avançada — Bloco C]] |
+| **Alavancagem Operacional (GAO)** | efeito de Δ vendas sobre o lucro operacional, via custos fixos | GAO = 1 + (Custos Fixos / Lucro) — desenvolvido em [[P2 - Contabilidade Avançada e de Custos#Alavancagem Operacional (GAO)\|Avançada, parte de Custos]] |
 | **Alavancagem Financeira (GAF)** | efeito do capital de terceiros sobre o retorno do sócio | GAF = ROE / ROA |
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q59 (gab. A · preliminar)
@@ -548,15 +533,3 @@ Exemplo: LL 120; PL 400; Ativo Total 1.000.
 > - FGV, CFC 2026 (Bacharel) → ciclo pedido: **150 dias** (gab. C, PDF 37 p. 119). ⚠️ Com os dados do enunciado (70 dias de estoque, 90 de recebimento, 20 de pagamento), o ciclo operacional seria 160 e o financeiro 140; registrado como gabarito da banca.
 > - FGV, COMPESA 2016 (Analista) → evento único que pode explicar a mudança dos índices: **integralização de capital com estoques** (gab. E, PDF 37 p. 56).
 > - Anulada: CFC 2026 (PL a partir da liquidez seca), PDF 37 p. 104.
-
-## Noções de contabilidade aplicada ao setor público (CASP) — cobertura preventiva
-- [ ] status [dom:: 2] [peso:: 2]
-
-Nível P1: a P1 cobra CASP em **noções**, junto com a Geral — daí o bloco `Cont. Geral e Pública`. A profundidade é P2 - CASP, que tem checklist próprio de 12 tópicos.
-
-O que é exclusivo do setor público e não tem contrapartida privada:
-NBC TSP 34 (10,9%, o maior peso de lá) · PCASP · Balanço Orçamentário · regimes orçamentário e patrimonial · Patrimônio Público.
-
-Os 12 tópicos do checklist do CASP têm conteúdo desde 2026-09-10. Ver [[MOC - Contabilidades#CASP — o ângulo do setor público\|o mapa]] para a tabela completa e as fontes usadas.
-
-

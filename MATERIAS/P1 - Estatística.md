@@ -3,7 +3,7 @@ disciplina: Estatística
 bloco: Mat. Fin./Estat./RLM
 revisado:
 prova: I
-peso: 2
+peso: 1
 pontos: 3
 pontos_2023: 6
 origem: BA 2019 · CE 2026 (com Mat. Financeira e RL)
@@ -43,10 +43,9 @@ cssclasses:
 - [ ] Distribuições Discretas [dom:: 0] [peso:: 9.3]
 - [ ] Intervalos de Confiança [dom:: 2] [peso:: 7.6]
 
-> **7 questões · peso 2 · **14 pontos** · 4,3% da nota**
-> Prioridade: **importante**
+> **Edital RFB 2026 (FGV): Raciocínio Lógico e Estatística somam 6 questões · peso 1 (Módulo I); esta nota conta 3 pontos**
 
-Matéria de **acúmulo lento** — a que mais se beneficia de tempo longo e a que o candidato mais adia por parecer menos urgente que a legislação.
+Matéria de acúmulo lento para poucos pontos: priorize o que a FGV já cobrou.
 
 ---
 
@@ -426,7 +425,7 @@ Vale notar duas outras importantes relações:
 > - #3169683 · FCC TRT 7ª Região 2024 · gab. a conferir (TEC sem gabarito confiável)
 
 > [!info]- Ponte do cofre: Mediana e Separatrizes
-> - A minimização dos desvios quadráticos pela média aritmética fundamenta o conceito de Variância e Desvio-Padrão em [[MATERIAS/P1 - Estatística#Medidas de Variabilidade ou Dispersão]].
+> - A minimização dos desvios quadráticos pela média aritmética fundamenta o conceito de Variância e Desvio-Padrão em [[P1 - Estatística#Medidas de Dispersão]].
 > - A minimização dos desvios absolutos pela mediana é detalhada em [[MATERIAS/P1 - Estatística#Mediana e Separatrizes]].
 
 ### Moda
@@ -506,7 +505,7 @@ Vale notar duas outras importantes relações:
 > - #1600504100 · FGV DPE RJ 2014 · gab. D
 
 > [!info]- Ponte do cofre: Histograma, Densidade e Assimetria
-> - A regra de **densidade de frequência** ($d_i = f_i / h_i$) para classes de largura desigual é a mesma que rege a altura dos retângulos no **Histograma** em [[MATERIAS/P1 - Estatística#Apresentação de Dados]].
+> - A regra de **densidade de frequência** ($d_i = f_i / h_i$) para classes de largura desigual é a mesma que rege a altura dos retângulos no **Histograma** em [[P1 - Estatística#Distribuição de frequências]].
 > - A relação empírica de Pearson ($M_o = 3 M_d - 2 \bar{x}$) é a base para classificar a **Assimetria** de uma distribuição (positiva: $\bar{x} > M_d > M_o$; negativa: $\bar{x} < M_d < M_o$) em [[MATERIAS/P1 - Estatística#Assimetria e Curtose]].
 
 ### Mediana e Separatrizes
@@ -553,7 +552,7 @@ Vale notar duas outras importantes relações:
 
 > [!warning]- Lupa: 2 armadilhas de prova em Separatrizes e Box Plot
 > 1. **Esquecer de ordenar o rol:** calcular mediana ou quartis diretamente na ordem em que os números vêm no enunciado invalida o resultado.
-> 2. **$DIQ \times D_q$:** a cerca de *outliers* usa $1{,}5 \times \mathbf{DIQ}$ ($Q_3 - Q_1$), e **não** $D_q$ ($rac{Q_3 - Q_1}{2}$)!
+> 2. **$DIQ \times D_q$:** a cerca de *outliers* usa $1{,}5 \times \mathbf{DIQ}$ ($Q_3 - Q_1$), e **não** $D_q$ ($\frac{Q_3 - Q_1}{2}$)!
 
 **Complementos do curso RFB e recalibração FGV — Mediana, Separatrizes e Box Plot** *(Estratégia RFB · Estatística, PDF 4 — Medidas Separatrizes ou Quantis, p. 3–140)*
 
@@ -1034,8 +1033,8 @@ Os resíduos $e_i = y_i - \hat{y}_i$ servem para diagnosticar as 4 suposições 
 > - **Sinal de $r$:** na regressão simples, $r = \pm\sqrt{R^2}$ — o sinal de $r$ é **sempre o mesmo sinal de $\hat{\beta}$**.
 > - **Erro padrão da estimativa ($s_e = \sqrt{QMR}$):** mede o desvio típico dos resíduos em torno da reta; resíduos dentro de $\pm 2 s_e$ são esperados (~95% sob normalidade), enquanto desvios além de $\pm 2 s_e$ ou $\pm 3 s_e$ sinalizam *outliers* / indícios para malha fiscal.
 
-> [!tip] Ponte com o cofre
-> A estatística $F = QMM/QMR$ da tabela ANOVA usa diretamente [[#Distribuição F (Snedecor)]] em [[#Distribuições Contínuas]].
+> [!tip]- Ponte com o cofre
+> A estatística $F = QMM/QMR$ da tabela ANOVA usa diretamente a distribuição F, em [[#Distribuições Contínuas]].
 
 
 **Complementos do curso RFB e recalibração FGV — Regressão Linear Simples e ANOVA** *(Estratégia RFB · Estatística, PDF 15 — Correlação e Regressão Linear Simples, p. 41–105)*
@@ -1300,7 +1299,7 @@ Dessas três regras decorrem as propriedades operacionais:
 > **Ida verdadeira:** $A = \emptyset \implies P(A) = 0$.
 > **Volta FALSA:** $P(A) = 0 \not\implies A = \emptyset$. Em [[#Distribuições Contínuas]], por exemplo, a probabilidade de a variável assumir um valor pontual exato é $0$, embora o ponto pertença ao espaço amostral.
 
-> [!tip] Ponte com o cofre
+> [!tip]- Ponte com o cofre
 > Os conceitos de espaço amostral, eventos e axiomas sustentam [[#Distribuições Discretas]] e [[#Distribuições Contínuas]].
 ## Problemas Introdutórios de Probabilidade: Eventos Equiprováveis e Abordagem Frequentista
 
@@ -1345,7 +1344,7 @@ $$P(E^c \mid H) = 1 - P(E \mid H)$$
 > O evento que aparece **depois da barra** ($\mid H$) é o que **já aconteceu** e vai para o **denominador** ($P(H)$).
 > Sempre que precisar inverter a ordem da condição ("sabendo o efeito, qual a probabilidade da causa?"), use o [[#Teorema de Bayes]].
 
-> [!tip] Ponte com o cofre
+> [!tip]- Ponte com o cofre
 > Daqui saem diretamente o Teorema da Multiplicação em [[#Probabilidade da Intersecção]] e a partição do universo em [[#Teorema da Probabilidade Total]].
 
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/886?indice=1&materia=882)
@@ -1443,7 +1442,7 @@ $$P(A \cap B) = P(A)P(B), \quad P(A \cap C) = P(A)P(C), \quad P(B \cap C) = P(B)
 > [!warning]- Lupa: a pegadinha clássica de banca!
 > Se $P(A) > 0$ e $P(B) > 0$, eventos **mutuamente excludentes são fortemente dependentes**: se $A$ ocorre, a chance de $B$ cai a zero ($P(B \mid A) = 0 \ne P(B)$). Só poderiam ser ambos se pelo menos um deles tivesse probabilidade $0$.
 
-> [!tip] Ponte com o cofre
+> [!tip]- Ponte com o cofre
 > A independência entre ensaios repetidos é a hipótese central de Bernoulli e Binomial em [[#Distribuições Discretas]].
 
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/888?indice=1&materia=882)
@@ -1917,7 +1916,7 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 > **O erro clássico:** dizer que $\bar{X}$ e $S^2$ são dependentes na Normal (Q30, falso), usar $n$ graus de liberdade em $Q/\sigma^2$ (o certo é $n-1$), ou esquecer de inverter $m/n$ ao simplificar $F$.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q30 (gab. C · oficial)
-> **Trecho usado:** o pivô (n−1)S²/σ² ~ qui-quadrado com n−1 g.l. (item III) e a média amostral normal com variância σ²/n (item I). ⚠️ A independência entre a média amostral e Q na população normal, que derruba o item II, não tem lastro no cofre.
+> **Trecho usado:** o pivô (n−1)S²/σ² ~ qui-quadrado com n−1 g.l. (item III) e a média amostral normal com variância σ²/n (item I). ⚠️ A independência entre a média amostral e Q na população normal, que derruba o item II, vem do teorema de Fisher-Cochran, neste mesmo heading.
 > **Como cobrou:** conceito — Distribuição da média e da variância amostral (normal); a certa é "(C) I e III, apenas."
 > **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
 
@@ -2216,7 +2215,7 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 > - **Estimação Pontual (23):** TCE-PI 2025 (não tendencioso e variância pequena, gab. C, p. 102) · SES-MT 2024 ($T_1, T_2, T_3$, gab. C, p. 102) · INPE 2024 (mínimos quadrados, gab. E, p. 104) · Pref. Vitória 2024 (V–F–F, gab. D, p. 104) · TCE-GO 2024 (II, gab. B, p. 105) · STN 2024 (I, II e III, gab. E, p. 106) · TJ-RR 2024 (V–F–V–V, gab. B, p. 107) · SES-MT 2024 (EMV: $\bar{X}$ e $(n-1)s^2/n$, gab. D, p. 108) · CVM 2024 ($0{,}91$, gab. D, p. 108) · TJ-RR 2024 ($0{,}48$, gab. D, p. 111) · Pref. Vitória 2024 (gab. E, p. 112) · INPE 2024 ($0{,}05$, gab. C, p. 113) · CVM 2024 ($1/200$, gab. D, p. 114) · INPE 2024 (EMV: **invariância** e **assintoticamente normal**, gab. B, p. 116) · TJ-AP 2024 ($5$, gab. E, p. 117) · TJ-AP 2024 (propriedades dos estimadores, gab. D, p. 118) · TJ-RR 2024 (I, II e III, gab. E, p. 119) · TJ-SE 2023 (gab. A, p. 120) · Câmara 2023 (I e II, gab. B, p. 121) · CGE-SC 2023 ($3$ e $4/3$, gab. B, p. 122) · TRT-16 MA 2022 ($(2X_3+3X_4)/5$, gab. C, p. 123) · PC-AM 2021 (gab. D, p. 125) · TRT-16 MA 2022 (gab. B, p. 127).
 > - **Estimação Intervalar e Dimensionamento (20):** TCE-PI 2025 ($\bar{x} \pm zs/\sqrt{n}$, gab. D, p. 171) · SES-MT 2024 ($(16{,}9;\, 24{,}7)$, gab. A, p. 172) · Pref. Vitória 2024 ($(4{,}70;\, 6{,}26)$, gab. A, p. 173) · Pref. Vitória 2024 ($(56{,}08;\, 63{,}92)$, gab. C, p. 174) · TJ-RR 2024 ($(5{,}7;\, 6{,}3)$, gab. C, p. 175) · TJ-MS 2024 ($n=666$, gab. E, p. 176) · SES-MT 2024 ($(0{,}51;\, 0{,}59)$, gab. B, p. 177) · Pref. Vitória 2024 ($(0{,}266;\, 0{,}454)$, gab. B, p. 178) · INPE 2024 ($2\%$, gab. B, p. 179) · SES-MT 2024 ($n=1067$, gab. C, p. 180) · CVM 2024 ($50$, gab. D, p. 180) · CVM 2024 ($28$, gab. D, p. 182) · TJ-SE 2023 ($n=1.537$, gab. E, p. 184) · TJ-SE 2023 (erro menor com $n$ maior, gab. D, p. 185) · **SEFAZ-MG 2023** ($n=16.642$, gab. D, p. 186) · TRT-13 PB 2022 ($n=4.160$, gab. E, p. 187) · **CGU 2021** ($n=1.537$, gab. E, p. 188) · **SEFAZ-ES 2021** ($(27{,}94;\, 28{,}46)$, gab. A, p. 188) · TRT-13 PB 2022 ($(19{,}43;\, 21{,}57)$, gab. A, p. 190) · **SEFAZ-AM 2022 (Q26)** ($(0{,}475;\, 0{,}525)$, gab. E, p. 191).
 
-> [!tip] Ponte com o cofre
+> [!tip]- Ponte com o cofre
 > O pivô $\frac{(n-1)S^2}{\sigma^2} \sim \chi^2_{n-1}$ usa [[#Distribuições Contínuas]] e fundamenta o teste qui-quadrado de variância em [[#Testes de Hipóteses]].
 
 ---
@@ -2495,6 +2494,6 @@ Partição da variabilidade total: $SQ_{\text{Total}} = SQ_{\text{Trat}} + SQ_{\
 > 1. **Sempre unilateral à direita:** rejeita-se $H_0$ quando $F_{\text{obs}} > F_{\text{crítico}}(k-1,\, N-k)$, pois diferenças entre médias inflam apenas o numerador ($QM_{\text{Trat}}$).
 > 2. **Rejeitar $H_0$ não diz QUAIS médias diferem:** a ANOVA indica apenas que *pelo menos um grupo* tem média distinta; identificar os pares diferentes exige teste *post-hoc* (ex.: Tukey).
 
-> [!tip] Ponte com o cofre — ANOVA e Teste $t$ na Regressão
+> [!tip]- Ponte com o cofre — ANOVA e Teste $t$ na Regressão
 > Na [[#Regressão Linear Simples]], além da ANOVA global ($F^* = QMM/QMR$), avalia-se a significância individual de cada coeficiente $\hat{\beta}_i$ via **teste $t$**: $t = \frac{\hat{\beta}_i - \beta_0}{s_{\hat{\beta}_i}}$ (sob $H_0: \beta_i = 0$, $t = \frac{\hat{\beta}_i}{s_{\hat{\beta}_i}}$), com $F^* = t^2$ na regressão simples.
 

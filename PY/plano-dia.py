@@ -1728,6 +1728,8 @@ def fator_incidencia(u, hoje=None):
     """(multiplicador, razão) pela incidência da banca-alvo no heading do tópico (desde 18/12/2026).
     Peso 2: 0 → ×1 (o edital inteiro entra); 1 → ×1,5; 3 → ×2; 7 → ×2,5; 15+ → ×3.
     Peso 1: 0 → ×0,5 (fica atrás, salvo erro recente); 1 → ×1,75; 3 → ×2,5; 7 → ×3,25; 15+ → ×4."""
+    if u.heading and u.heading[0].segmento_de(u.heading[1]) == CUSTOS:
+        return 0.25, "Custos está fora do edital da RFB 2026"  # desde 22/12/2026
     n = incidencia_banca().get((u.heading[0].stem, chave_heading(u.heading[3])), 0) if u.heading else 0
     if peso_dois(u.nota.stem):
         if not n:

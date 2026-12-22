@@ -3,7 +3,7 @@ disciplina: Língua Portuguesa
 bloco: Língua Portuguesa
 revisado:
 prova: I
-peso: 2
+peso: 1
 pontos: 10
 pontos_2023: 10
 origem: BA 2019 · CE 2026 · SP 2026
@@ -47,10 +47,9 @@ cssclasses:
 - [ ] Concordância (Verbal e Nominal) [dom:: 2] [peso:: 4.3]
 - [ ] Pontuação [dom:: 4] [peso:: 4.0]
 
-> **10 questões · peso 2 · **20 pontos** · 6,1% da nota**
-> Prioridade: **complementar**
+> **Edital RFB 2026 (FGV): 10 questões · peso 1 · 10 pontos (Módulo I)**
 
-Manutenção, não construção. Só questões. É também critério de desempate residual, depois dos critérios por disciplina da área.
+Manutenção por questões; a teoria entra só onde você erra.
 
 ---
 
