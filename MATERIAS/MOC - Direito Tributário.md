@@ -7,6 +7,12 @@ disciplina: Direito Tributário
 
 Mapa de navegação. Não duplica conteúdo — só aponta pra onde cada assunto mora dentro de [[P2 - Direito Tributário]] e das notas relacionadas. Os 14 tópicos abaixo são os mesmos da tabela "Percentual de cobrança (VINTEUM Fiscal 4.0)" da nota principal, na mesma ordem de peso.
 
+> [!info] Por onde estudar
+> 1. [[P2 - Direito Tributário]]: tributo, competência, limitações, legislação, obrigação e crédito.
+> 2. Tributos da União em [[P2 - Legislação Tributária Federal]]: IR, CSLL, PIS/COFINS, IPI, IOF, ITR e CIDE.
+> 3. CBS e Imposto Seletivo em [[P2 - Reforma Tributária]], pelo índice em [[P2 - Legislação Tributária Federal#CBS e Imposto Seletivo (itens 8 e 9 do programa da RFB)]].
+> 4. Por último: Comitê Gestor, ITCMD e distribuição do IBS, que não aparecem pelo nome no edital.
+
 ## CTN (Código Tributário Nacional)
 
 Fonte: [[MATERIAL/DIREITO TRIBUTÁRIO/Codigo_Tributario_Nacional_-_Lei_5172-1966_2col_8f3279.pdf|PDF do CTN]]. O CTN não tem uma seção própria na nota — o texto legal está citado espalhado em vários blocos. Ramificações:

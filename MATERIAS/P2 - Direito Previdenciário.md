@@ -25,6 +25,30 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado`): [[01 - Seguridade Social - Evolução Histórica, Conceitos e Princípios]]
 
+### Origem e evolução legislativa da seguridade social no Brasil
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Origem e evolução legislativa no Brasil (`2.1` — `Passo Estratégico 12. Origem e Evolução` + Q20 AFRFB 2023 FGV):**
+  - **Pré-história e proteção inicial:** **Santas Casas de Misericórdia** (Olinda 1539 — extinta; Santos 1543, Braz Cubas — mais antiga em funcionamento); **Plano de Benefícios dos Órfãos e Viúvas dos Oficiais da Marinha** (1795 — primeira ideia de pensão por morte); **Montepios** (Guarda Pessoal de D. João VI, 1808; **MONGERAL**, 10/01/1835 — marco da previdência privada/complementar brasileira, com <mark>facultatividade e mutualismo</mark>).
+  - **Lei Eloy Chaves (`Decreto Legislativo 4.682`, 24/01/1923 — marco histórico da Previdência Social brasileira):** instituiu as **Caixas de Aposentadorias e Pensões (CAPs)**, de natureza <mark>privada</mark>, organizadas **por empresa** (administração dos empregadores), inicialmente para **ferroviários** (depois estendidas em 1926 a portuários/marítimos, 1928 a telegráficos e 1930 a força/luz/bondes), assegurando aposentadoria por invalidez, aposentadoria ordinária, pensão por morte e assistência médica.
+  - **IAPs (década de 1930, a partir de 1933 — IAPM dos marítimos):** unificaram as CAPs por **categoria profissional** (não mais por empresa), como <mark>autarquias federais</mark> centralizadas na União. Cada IAP mantinha diploma legal próprio (em 1954 o Dec. 35.448/54 uniformizou princípios gerais).
+  - **LOPS (`Lei 3.807/1960`):** <mark>padronizou a legislação</mark> dos diversos IAPs e criou novos benefícios (auxílio-natalidade, auxílio-funeral e auxílio-reclusão), **sem unificar os próprios institutos** (preparou a unificação posterior). Área rural: **FUNRURAL** (`Lei 4.214/1963`) e **PRORURAL** (`LC 11/1971`).
+  - **INPS (`Decreto-Lei 72/1966`, publicado em 21/11/1966, vigência em 01/01/1967):** <mark>unificou todos os IAPs</mark> em uma única autarquia federal.
+  - **SINPAS (`Lei 6.439/1977`):** agregou previdência, saúde e assistência em **7 entidades**: **INPS** (concessão/manutenção de benefícios), **IAPAS** (arrecadação e fiscalização), **INAMPS** (assistência médica contributiva), **LBA** (assistência social), **FUNABEM** (bem-estar do menor), **CEME** (medicamentos) e **DATAPREV** (processamento de dados — <mark>única entidade do SINPAS ainda existente</mark>).
+  - **INSS (`Lei 8.029/1990` + `Decreto 99.350/1990`, vigência 02/07/1990):** criado pela <mark>fusão de INPS + IAPAS</mark> (extintos INAMPS, LBA, FUNABEM e CEME). Em **2007 (`Lei 11.457/2007` — Super-Receita)**, arrecadação e fiscalização das contribuições previdenciárias passaram à **RFB**, ficando o INSS com a concessão e manutenção de benefícios.
+  - **Linha das Constituições:** **CF/1891** (1ª a usar *"aposentadoria"* — invalidez para servidores, sem contribuição) · **CF/1934** (1ª com **custeio tripartite**: União, empregador e empregado) · **CF/1937** (1ª a usar *"seguro social"*) · **CF/1946** (1ª a usar *"Previdência Social"*; **EC 11/1965** trouxe a regra da **preexistência de custeio**) · **CF/1967** (1ª a prever **seguro-desemprego**; **EC 18/1981** trouxe redução de 5 anos para professores) · **CF/1988** (1ª a usar **"Seguridade Social"** com o tripé Saúde + Assistência + Previdência) · **EC 20/1998** (salário-família e auxílio-reclusão só para baixa renda; fim da aposentadoria proporcional; professores só infantil/fundamental/médio) · **EC 41/2003** (contribuição de inativos acima do teto do RGPS; fim da paridade/integralidade para novos servidores).
+  - **Lastro direto da Q20 de [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]:**
+    - A **Lei Eloy Chaves (Decreto Legislativo 4.682, de 24/01/1923)** é celebrada como o marco histórico da Previdência Social brasileira (centenário em 24/01/2023), mas <mark>não foi o primeiro instrumento normativo a produzir algum tipo de amparo a trabalhadores nacionais</mark> (item I — **CORRETO**).
+    - As **Caixas de Aposentadorias e Pensões (CAPs)**, na forma original, **não** perduraram até a criação do INSS — <mark style="background:rgba(255,0,0,0.25)">foram absorvidas/unificadas décadas antes</mark> pelos **IAPs** (e depois INPS/SINPAS) (item II — **ERRADO**).
+    - O modelo original da Lei Eloy Chaves era voltado aos trabalhadores das **empresas de estradas de ferro (ferroviários)**, e **não** à indústria têxtil (item III — **ERRADO**).
+
+> [!tip]- Lupa didática — pegadinhas FGV na evolução histórica (`CAP × IAP × LOPS × INPS × SINPAS × INSS`)
+> - **CAPs (1923, Lei Eloy Chaves)** = <mark>privadas, por empresa</mark> (ferroviários — **não** foi o primeiro diploma de amparo, mas é o marco histórico da Previdência).
+> - **IAPs (1933, IAPM)** = <mark>autarquias federais, por categoria profissional</mark>.
+> - **LOPS (1960)** = unificou só a **legislação**, <mark style="background:rgba(255,0,0,0.25)">não</mark> os institutos! Quem unificou os IAPs numa autarquia foi o **INPS (DL 72/1966, vigência 1967)**.
+> - **INSS (1990)** = fusão de **INPS + IAPAS** (não de todos os órgãos do SINPAS; a **DATAPREV** continua existindo até hoje).
+> - **Constituições:** `1891` aposentadoria · `1934` custeio tripartite · `1937` seguro social · `1946` Previdência Social · `1988` Seguridade Social.
+
 ### Seguridade Social: conceito constitucional, tripé e organização (CF, arts. 194 e 195)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -407,27 +431,6 @@ cssclasses:
   - **Regra da contrapartida** (denominação cobrada em CESPE 2018 PGM Manaus): é o **art. 195, § 5º, da CF/88** — nenhum benefício ou serviço pode ser criado, majorado ou estendido sem a correspondente fonte de custeio total.
   - **Universalidade do atendimento (`1.3` Resumo):** busca alcançar todas as pessoas, **nacionais ou estrangeiras**.
   - **Princípios específicos da Previdência Social (`Lei 8.212/1991, art. 3º, parágrafo único`, e `Lei 8.213/1991, art. 2º`, literais no Planalto conferidos em 13/12/2026 — FCC 2017 SEGEP-MA):** incluem *universalidade de participação nos planos previdenciários, mediante contribuição* (não confundir com diretrizes da Saúde, como acesso universal e igualitário ou direção única do SUS).
-- **Origem e evolução legislativa no Brasil (`2.1` — `Passo Estratégico 12. Origem e Evolução` + Q20 AFRFB 2023 FGV):**
-  - **Pré-história e proteção inicial:** **Santas Casas de Misericórdia** (Olinda 1539 — extinta; Santos 1543, Braz Cubas — mais antiga em funcionamento); **Plano de Benefícios dos Órfãos e Viúvas dos Oficiais da Marinha** (1795 — primeira ideia de pensão por morte); **Montepios** (Guarda Pessoal de D. João VI, 1808; **MONGERAL**, 10/01/1835 — marco da previdência privada/complementar brasileira, com <mark>facultatividade e mutualismo</mark>).
-  - **Lei Eloy Chaves (`Decreto Legislativo 4.682`, 24/01/1923 — marco histórico da Previdência Social brasileira):** instituiu as **Caixas de Aposentadorias e Pensões (CAPs)**, de natureza <mark>privada</mark>, organizadas **por empresa** (administração dos empregadores), inicialmente para **ferroviários** (depois estendidas em 1926 a portuários/marítimos, 1928 a telegráficos e 1930 a força/luz/bondes), assegurando aposentadoria por invalidez, aposentadoria ordinária, pensão por morte e assistência médica.
-  - **IAPs (década de 1930, a partir de 1933 — IAPM dos marítimos):** unificaram as CAPs por **categoria profissional** (não mais por empresa), como <mark>autarquias federais</mark> centralizadas na União. Cada IAP mantinha diploma legal próprio (em 1954 o Dec. 35.448/54 uniformizou princípios gerais).
-  - **LOPS (`Lei 3.807/1960`):** <mark>padronizou a legislação</mark> dos diversos IAPs e criou novos benefícios (auxílio-natalidade, auxílio-funeral e auxílio-reclusão), **sem unificar os próprios institutos** (preparou a unificação posterior). Área rural: **FUNRURAL** (`Lei 4.214/1963`) e **PRORURAL** (`LC 11/1971`).
-  - **INPS (`Decreto-Lei 72/1966`, publicado em 21/11/1966, vigência em 01/01/1967):** <mark>unificou todos os IAPs</mark> em uma única autarquia federal.
-  - **SINPAS (`Lei 6.439/1977`):** agregou previdência, saúde e assistência em **7 entidades**: **INPS** (concessão/manutenção de benefícios), **IAPAS** (arrecadação e fiscalização), **INAMPS** (assistência médica contributiva), **LBA** (assistência social), **FUNABEM** (bem-estar do menor), **CEME** (medicamentos) e **DATAPREV** (processamento de dados — <mark>única entidade do SINPAS ainda existente</mark>).
-  - **INSS (`Lei 8.029/1990` + `Decreto 99.350/1990`, vigência 02/07/1990):** criado pela <mark>fusão de INPS + IAPAS</mark> (extintos INAMPS, LBA, FUNABEM e CEME). Em **2007 (`Lei 11.457/2007` — Super-Receita)**, arrecadação e fiscalização das contribuições previdenciárias passaram à **RFB**, ficando o INSS com a concessão e manutenção de benefícios.
-  - **Linha das Constituições:** **CF/1891** (1ª a usar *"aposentadoria"* — invalidez para servidores, sem contribuição) · **CF/1934** (1ª com **custeio tripartite**: União, empregador e empregado) · **CF/1937** (1ª a usar *"seguro social"*) · **CF/1946** (1ª a usar *"Previdência Social"*; **EC 11/1965** trouxe a regra da **preexistência de custeio**) · **CF/1967** (1ª a prever **seguro-desemprego**; **EC 18/1981** trouxe redução de 5 anos para professores) · **CF/1988** (1ª a usar **"Seguridade Social"** com o tripé Saúde + Assistência + Previdência) · **EC 20/1998** (salário-família e auxílio-reclusão só para baixa renda; fim da aposentadoria proporcional; professores só infantil/fundamental/médio) · **EC 41/2003** (contribuição de inativos acima do teto do RGPS; fim da paridade/integralidade para novos servidores).
-  - **Lastro direto da Q20 de [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]:**
-    - A **Lei Eloy Chaves (Decreto Legislativo 4.682, de 24/01/1923)** é celebrada como o marco histórico da Previdência Social brasileira (centenário em 24/01/2023), mas <mark>não foi o primeiro instrumento normativo a produzir algum tipo de amparo a trabalhadores nacionais</mark> (item I — **CORRETO**).
-    - As **Caixas de Aposentadorias e Pensões (CAPs)**, na forma original, **não** perduraram até a criação do INSS — <mark style="background:rgba(255,0,0,0.25)">foram absorvidas/unificadas décadas antes</mark> pelos **IAPs** (e depois INPS/SINPAS) (item II — **ERRADO**).
-    - O modelo original da Lei Eloy Chaves era voltado aos trabalhadores das **empresas de estradas de ferro (ferroviários)**, e **não** à indústria têxtil (item III — **ERRADO**).
-
-> [!tip]- Lupa didática — pegadinhas FGV na evolução histórica (`CAP × IAP × LOPS × INPS × SINPAS × INSS`)
-> - **CAPs (1923, Lei Eloy Chaves)** = <mark>privadas, por empresa</mark> (ferroviários — **não** foi o primeiro diploma de amparo, mas é o marco histórico da Previdência).
-> - **IAPs (1933, IAPM)** = <mark>autarquias federais, por categoria profissional</mark>.
-> - **LOPS (1960)** = unificou só a **legislação**, <mark style="background:rgba(255,0,0,0.25)">não</mark> os institutos! Quem unificou os IAPs numa autarquia foi o **INPS (DL 72/1966, vigência 1967)**.
-> - **INSS (1990)** = fusão de **INPS + IAPAS** (não de todos os órgãos do SINPAS; a **DATAPREV** continua existindo até hoje).
-> - **Constituições:** `1891` aposentadoria · `1934` custeio tripartite · `1937` seguro social · `1946` Previdência Social · `1988` Seguridade Social.
-
 > [!example]- Cobrado em prova — FGV 2023 (AFRFB, Q19 e Q20) + 123 questões únicas do PDF 1
 > - **FGV 2023 — RFB (AFRFB, Q19, gab. B):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q19]] — **Equilíbrio financeiro e atuarial (`CF, art. 201, caput`):** comando constitucional ao legislador ordinário que direciona e limita alterações no plano de benefícios. Distratores clássicos da FGV: majoração de contribuição por decreto com efeito imediato (A), exclusão da assistência da seguridade (C), majoração automática de aportes patronais (D) e confusão de equilíbrio atuarial com universalidade irrestrita (E).
 > - **FGV 2023 — RFB (AFRFB, Q20, gab. A):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q20]] — **Lei Eloy Chaves (1923):** apenas item I correto (não foi o primeiro instrumento de amparo a trabalhadores; CAPs não duraram até o INSS; ferroviários, não indústria têxtil).
@@ -1072,99 +1075,6 @@ cssclasses:
 - **Ponte:** o empregado e o avulso com registro no eSocial e no OGMO voltam em [[P2 - Direito Previdenciário#Arrecadação e recolhimento: trabalhador avulso (OGMO × tomadora), inadimplente × sonegador e mapa de cobrança (Q22 FGV 2023 + 64 questões do PDF 7)]].
 
 
-### Período de carência: prazos, isenções, contagem e perda da qualidade (Lei 8.213/1991, arts. 24 a 27-A)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Conceito (`Lei 8.213/1991, art. 24`):** período de carência é o <mark>número mínimo de contribuições mensais indispensáveis</mark> para que o beneficiário faça jus ao benefício, consideradas a partir do **transcurso do 1º dia dos meses de suas competências**.
-- **Prazos de carência (`art. 25`) e isenções (`art. 26`):**
-
-| Benefício / Prestação | Carência legal (`Lei 8.213`) | Observações e pegadinhas |
-| --- | --- | --- |
-| **Auxílio-doença** (incapacidade temporária) e **aposentadoria por invalidez** (incapacidade permanente) | <mark>12 contribuições mensais</mark> (`art. 25, I`) | **Independe de carência** em acidente de qualquer natureza/causa, doença profissional/do trabalho ou doença grave da lista interministerial (atualizada a cada **3 anos**) acometida **após** a filiação (`art. 26, II`) |
-| **Aposentadoria por idade**, **por tempo de serviço** e **especial** | <mark>180 contribuições mensais</mark> (`art. 25, II`) | 15 anos de contribuições mensais |
-| **Salário-maternidade** (empregada, avulsa e doméstica) | **Isento** (`art. 26, VI`) | Independe de carência |
-| **Salário-maternidade** (CI, segurada especial e facultativa) | Texto legal: <mark>10 contribuições mensais</mark> (`art. 25, III`; reduzida em caso de parto antecipado, `parágrafo único`) | ⚠️ O Planalto traz `(Vide ADI 2110)` e `(Vide ADI 2111)`: no STF, a exigência de carência de 10 contribuições para essas seguradas foi afastada (equiparando-as às demais); em prova, atenção se o enunciado pede a **letra da Lei 8.213** ou a **jurisprudência do STF** |
-| **Auxílio-reclusão** | <mark>24 contribuições mensais</mark> (`art. 25, IV`, Lei 13.846/2019) | ⚠️ **Pegadinha clássica:** antes de 2019 era isento; hoje exige **24 meses**, enquanto **pensão por morte** segue **isenta**! |
-| **Pensão por morte**, **salário-família** e **auxílio-acidente** | **Isentos** (`art. 26, I`, Lei 13.846/2019) | Independem de carência |
-| **Serviço social**, **reabilitação profissional** e benefícios do `art. 39, I` ao **segurado especial** | **Isentos** (`art. 26, III, IV e V`) | Independem de carência |
-
-- **Termo inicial de contagem (`art. 27`, redação da LC 150/2015):**
-  - **Empregado (inclusive doméstico) e trabalhador avulso (`I`):** a partir da <mark>data de filiação</mark> ao RGPS (presunção de recolhimento pela fonte pagadora).
-  - **Contribuinte individual, segurado especial e facultativo (`II`):** a contar da <mark>data do efetivo pagamento da 1ª contribuição sem atraso</mark>, **não** se computando contribuições recolhidas em atraso relativas a competências anteriores.
-- **Perda da qualidade de segurado — regra da metade (`art. 27-A`, redação da Lei 13.846/2019):** perdida a qualidade de segurado, para voltar a somar as contribuições anteriores na carência de **auxílio-doença**, **aposentadoria por invalidez**, **salário-maternidade** e **auxílio-reclusão**, o segurado precisa cumprir, a partir da nova filiação, <mark>metade dos períodos</mark> do `art. 25, I, III e IV` (**6 meses** para incapacidade, **5** para maternidade na letra da lei e **12** para auxílio-reclusão). *(⚠️ Não é mais 1/3 — o parágrafo único do art. 24 foi revogado pela Lei 13.457/2017.)*
-
-> [!quote]- Texto literal: Lei 8.213/1991, arts. 24 a 27-A (Planalto, compilada, vigente)
-> Art. 24. Período de carência é o número mínimo de contribuições mensais indispensáveis para que o beneficiário faça jus ao benefício, consideradas a partir do transcurso do primeiro dia dos meses de suas competências.
->
-> Art. 25. A concessão das prestações pecuniárias do Regime Geral de Previdência Social depende dos seguintes períodos de carência, ressalvado o disposto no art. 26:
-> I - auxílio-doença e aposentadoria por invalidez: 12 (doze) contribuições mensais;
-> II - aposentadoria por idade, aposentadoria por tempo de serviço e aposentadoria especial: 180 contribuições mensais. (Redação dada pela Lei nº 8.870, de 1994)
-> III - salário-maternidade para as seguradas de que tratam os incisos V e VII do caput do art. 11 e o art. 13 desta Lei: 10 (dez) contribuições mensais, respeitado o disposto no parágrafo único do art. 39 desta Lei; e (Redação dada pela Lei nº 13.846, de 2019) (Vide ADI 2110) (Vide ADI 2111)
-> IV - auxílio-reclusão: 24 (vinte e quatro) contribuições mensais. (Incluído pela Lei nº 13.846, de 2019)
-> Parágrafo único. Em caso de parto antecipado, o período de carência a que se refere o inciso III será reduzido em número de contribuições equivalente ao número de meses em que o parto foi antecipado. (Incluído pela Lei nº 9.876, de 26.11.99)
->
-> Art. 26. Independe de carência a concessão das seguintes prestações:
-> I - pensão por morte, salário-família e auxílio-acidente; (Redação dada pela Lei nº 13.846, de 2019)
-> II - auxílio-doença e aposentadoria por invalidez nos casos de acidente de qualquer natureza ou causa e de doença profissional ou do trabalho, bem como nos casos de segurado que, após filiar-se ao RGPS, for acometido de alguma das doenças e afecções especificadas em lista elaborada pelos Ministérios da Saúde e da Previdência Social, atualizada a cada 3 (três) anos, de acordo com os critérios de estigma, deformação, mutilação, deficiência ou outro fator que lhe confira especificidade e gravidade que mereçam tratamento particularizado; (Redação dada pela Lei nº 13.135, de 2015)
-> III - os benefícios concedidos na forma do inciso I do art. 39, aos segurados especiais referidos no inciso VII do art. 11 desta Lei;
-> IV - serviço social;
-> V - reabilitação profissional.
-> VI – salário-maternidade para as seguradas empregada, trabalhadora avulsa e empregada doméstica. (Incluído pela Lei nº 9.876, de 26.11.99)
->
-> Art. 27. Para cômputo do período de carência, serão consideradas as contribuições: (Redação dada pela Lei Complementar nº 150, de 2015)
-> I - referentes ao período a partir da data de filiação ao Regime Geral de Previdência Social (RGPS), no caso dos segurados empregados, inclusive os domésticos, e dos trabalhadores avulsos; (Redação dada pela Lei Complementar nº 150, de 2015)
-> II - realizadas a contar da data de efetivo pagamento da primeira contribuição sem atraso, não sendo consideradas para este fim as contribuições recolhidas com atraso referentes a competências anteriores, no caso dos segurados contribuinte individual, especial e facultativo, referidos, respectivamente, nos incisos V e VII do art. 11 e no art. 13. (Redação dada pela Lei Complementar nº 150, de 2015)
->
-> Art. 27-A Na hipótese de perda da qualidade de segurado, para fins da concessão dos benefícios de auxílio-doença, de aposentadoria por invalidez, de salário-maternidade e de auxílio-reclusão, o segurado deverá contar, a partir da data da nova filiação à Previdência Social, com metade dos períodos previstos nos incisos I, III e IV do caput do art. 25 desta Lei. (Redação dada pela Lei nº 13.846, de 2019)
-
-> [!tip]- Lupa didática — 4 pegadinhas certas de carência na FGV
-> - **A ideia:** carência é o mínimo de **contribuições mensais** (não se confunde com tempo de contribuição em dias), e a banca troca quem é isento, quem exige 24 meses e a fração da recomposição.
-> - **Checklist rápido:**
->   1. **Auxílio-reclusão × Pensão por morte:** pensão = **0** (isenta); auxílio-reclusão = **24 meses** (`Lei 13.846/2019`).
->   2. **Empregado doméstico (`art. 27, I`):** conta a carência a partir da **filiação** (igual ao empregado comum desde a LC 150/2015 — pegadinha antiga colocava doméstico no inciso II!).
->   3. **Recomposição após perda (`art. 27-A`):** é **metade (1/2)** dos prazos do `art. 25, I, III e IV` — **não** é mais 1/3 e **não** exige o período integral!
->   4. **Acidente / doença grave (`art. 26, II`):** dispensa carência para incapacidade, mas a doença da lista precisa ter sido acometida **após** a filiação ao RGPS (lista atualizada a cada **3 anos**).
-
-- **Ponte:** [[#Filiação ao RGPS: automática × volitiva, idade mínima e atividade gratuita (RPS, arts. 11 e 20; Lei 8.212/1991, art. 14; Lei 8.213/1991, art. 13)]] · [[#Qualidade de segurado e período de graça: prazos, prorrogações e data da perda (Lei 8.213/1991, art. 15)]]
-
-### Qualidade de segurado e período de graça: prazos, prorrogações e data da perda (Lei 8.213/1991, art. 15)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Período de graça (`Lei 8.213/1991, art. 15`):** é o prazo em que o segurado <mark>mantém a qualidade de segurado e conserva todos os direitos perante a Previdência Social independentemente de contribuições</mark> (`§ 3º`).
-- **Prazos de manutenção (`art. 15, I a VI`):**
-
-| Situação | Prazo de graça | Pegadinha de prova |
-| --- | --- | --- |
-| **Em gozo de benefício** (`I`) | <mark>Sem limite de prazo</mark> | ⚠️ **Exceto auxílio-acidente** (redação da Lei 13.846/2019)! Quem recebe só auxílio-acidente **não** mantém qualidade sem limite |
-| **Cessação de atividade remunerada / suspensão ou licença sem remuneração** (`II`) | <mark>Até 12 meses</mark> após a cessação das contribuições | Prorrogável para **24 meses** se > **120 contribuições** sem interrupção que gere perda (`§ 1º`), e acrescido de **+12 meses** em caso de **desemprego comprovado** (`§ 2º`) → teto de **36 meses** |
-| **Doença de segregação compulsória** (`III`) | <mark>Até 12 meses</mark> após cessar a segregação | Não se somam as prorrogações dos `§§ 1º e 2º` (restritas ao inciso II) |
-| **Retido ou recluso** (`IV`) | <mark>Até 12 meses</mark> após o livramento | Conta do livramento, não da prisão |
-| **Serviço militar (Forças Armadas)** (`V`) | <mark>Até 3 meses</mark> após o licenciamento | Menor prazo da tabela (**3 meses**) |
-| **Segurado facultativo** (`VI`) | <mark>Até 6 meses</mark> após a cessação das contribuições | Só pode recolher em atraso enquanto não perder a qualidade (`RPS, art. 11, § 4º`) |
-
-- **Data exata da perda da qualidade (`art. 15, § 4º`):** não ocorre no último dia do período de graça! A perda se dá no <mark>dia seguinte ao do término do prazo fixado no Plano de Custeio para recolhimento da contribuição referente ao mês imediatamente posterior ao do final do período de graça</mark> (na prática, como o vencimento do mês seguinte é dia 15, a perda ocorre no **dia 16** do 2º mês subsequente ao término do período de graça, se não houver prorrogação de dia útil).
-
-> [!quote]- Texto literal: Lei 8.213/1991, art. 15 (Planalto, compilada, vigente)
-> Art. 15. Mantém a qualidade de segurado, independentemente de contribuições:
-> I - sem limite de prazo, quem está em gozo de benefício, exceto do auxílio-acidente; (Redação dada pela Lei nº 13.846, de 2019)
-> II - até 12 (doze) meses após a cessação das contribuições, o segurado que deixar de exercer atividade remunerada abrangida pela Previdência Social ou estiver suspenso ou licenciado sem remuneração;
-> III - até 12 (doze) meses após cessar a segregação, o segurado acometido de doença de segregação compulsória;
-> IV - até 12 (doze) meses após o livramento, o segurado retido ou recluso;
-> V - até 3 (três) meses após o licenciamento, o segurado incorporado às Forças Armadas para prestar serviço militar;
-> VI - até 6 (seis) meses após a cessação das contribuições, o segurado facultativo.
-> § 1º O prazo do inciso II será prorrogado para até 24 (vinte e quatro) meses se o segurado já tiver pago mais de 120 (cento e vinte) contribuições mensais sem interrupção que acarrete a perda da qualidade de segurado.
-> § 2º Os prazos do inciso II ou do § 1º serão acrescidos de 12 (doze) meses para o segurado desempregado, desde que comprovada essa situação pelo registro no órgão próprio do Ministério do Trabalho e da Previdência Social.
-> § 3º Durante os prazos deste artigo, o segurado conserva todos os seus direitos perante a Previdência Social.
-> § 4º A perda da qualidade de segurado ocorrerá no dia seguinte ao do término do prazo fixado no Plano de Custeio da Seguridade Social para recolhimento da contribuição referente ao mês imediatamente posterior ao do final dos prazos fixados neste artigo e seus parágrafos.
-
-> [!tip]- Lupa didática — escada 12 → 24 → 36 meses e a data da perda
-> - **A ideia:** só o **inciso II** (obrigatório que parou de trabalhar) sobe a escada de prorrogação: **12 meses** base → **24 meses** (se tiver **mais de 120** contribuições sem perda) → **+12 meses** (desemprego comprovado) = **36 meses** no máximo.
-> - **Exemplo ilustrativo (sem lastro):** segurado obrigatório com 130 contribuições (sem perda) é demitido e comprova desemprego: `12 → 24 (§ 1º) + 12 (§ 2º) = 36 meses` de graça; a perda só ocorre no **dia seguinte ao vencimento** da competência do mês seguinte ao 36º mês (`§ 4º`).
-> - **O erro clássico:** dizer que quem recebe **auxílio-acidente** mantém a qualidade sem limite de prazo (a Lei 13.846/2019 excluiu expressamente o auxílio-acidente!), ou somar a prorrogação de 120 contribuições ao **facultativo** (que fica nos 6 meses do inciso VI).
-> - **Jurisprudência (`Súmula 27/TNU` — `Passo Estratégico 11. Manutenção da Qualidade`):** a ausência de registro em órgão do Ministério do Trabalho **não impede** a comprovação do desemprego involuntário (`art. 15, § 2º`) por **outros meios admitidos em Direito**.
-
-- **Ponte:** [[#Período de carência: prazos, isenções, contagem e perda da qualidade (Lei 8.213/1991, arts. 24 a 27-A)]] · [[#Segurado facultativo: quem pode filiar-se, vedação do participante de RPPS e contribuição no afastamento (RPS, art. 11, §§ 1º, 2º e 5º)]]
-
 ### Segurado empregado: conceito e hipóteses típicas (Lei 8.212/1991, art. 12, I; RPS, art. 9º, I e § 2º)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1598,6 +1508,99 @@ cssclasses:
 >
 > **Erro clássico:** achar que o servidor com RPPS **nunca** pode estar no RGPS. Pode, como **obrigatório**, pela atividade privada que exercer ao mesmo tempo.
 
+### Período de carência: prazos, isenções, contagem e perda da qualidade (Lei 8.213/1991, arts. 24 a 27-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (`Lei 8.213/1991, art. 24`):** período de carência é o <mark>número mínimo de contribuições mensais indispensáveis</mark> para que o beneficiário faça jus ao benefício, consideradas a partir do **transcurso do 1º dia dos meses de suas competências**.
+- **Prazos de carência (`art. 25`) e isenções (`art. 26`):**
+
+| Benefício / Prestação | Carência legal (`Lei 8.213`) | Observações e pegadinhas |
+| --- | --- | --- |
+| **Auxílio-doença** (incapacidade temporária) e **aposentadoria por invalidez** (incapacidade permanente) | <mark>12 contribuições mensais</mark> (`art. 25, I`) | **Independe de carência** em acidente de qualquer natureza/causa, doença profissional/do trabalho ou doença grave da lista interministerial (atualizada a cada **3 anos**) acometida **após** a filiação (`art. 26, II`) |
+| **Aposentadoria por idade**, **por tempo de serviço** e **especial** | <mark>180 contribuições mensais</mark> (`art. 25, II`) | 15 anos de contribuições mensais |
+| **Salário-maternidade** (empregada, avulsa e doméstica) | **Isento** (`art. 26, VI`) | Independe de carência |
+| **Salário-maternidade** (CI, segurada especial e facultativa) | Texto legal: <mark>10 contribuições mensais</mark> (`art. 25, III`; reduzida em caso de parto antecipado, `parágrafo único`) | ⚠️ O Planalto traz `(Vide ADI 2110)` e `(Vide ADI 2111)`: no STF, a exigência de carência de 10 contribuições para essas seguradas foi afastada (equiparando-as às demais); em prova, atenção se o enunciado pede a **letra da Lei 8.213** ou a **jurisprudência do STF** |
+| **Auxílio-reclusão** | <mark>24 contribuições mensais</mark> (`art. 25, IV`, Lei 13.846/2019) | ⚠️ **Pegadinha clássica:** antes de 2019 era isento; hoje exige **24 meses**, enquanto **pensão por morte** segue **isenta**! |
+| **Pensão por morte**, **salário-família** e **auxílio-acidente** | **Isentos** (`art. 26, I`, Lei 13.846/2019) | Independem de carência |
+| **Serviço social**, **reabilitação profissional** e benefícios do `art. 39, I` ao **segurado especial** | **Isentos** (`art. 26, III, IV e V`) | Independem de carência |
+
+- **Termo inicial de contagem (`art. 27`, redação da LC 150/2015):**
+  - **Empregado (inclusive doméstico) e trabalhador avulso (`I`):** a partir da <mark>data de filiação</mark> ao RGPS (presunção de recolhimento pela fonte pagadora).
+  - **Contribuinte individual, segurado especial e facultativo (`II`):** a contar da <mark>data do efetivo pagamento da 1ª contribuição sem atraso</mark>, **não** se computando contribuições recolhidas em atraso relativas a competências anteriores.
+- **Perda da qualidade de segurado — regra da metade (`art. 27-A`, redação da Lei 13.846/2019):** perdida a qualidade de segurado, para voltar a somar as contribuições anteriores na carência de **auxílio-doença**, **aposentadoria por invalidez**, **salário-maternidade** e **auxílio-reclusão**, o segurado precisa cumprir, a partir da nova filiação, <mark>metade dos períodos</mark> do `art. 25, I, III e IV` (**6 meses** para incapacidade, **5** para maternidade na letra da lei e **12** para auxílio-reclusão). *(⚠️ Não é mais 1/3 — o parágrafo único do art. 24 foi revogado pela Lei 13.457/2017.)*
+
+> [!quote]- Texto literal: Lei 8.213/1991, arts. 24 a 27-A (Planalto, compilada, vigente)
+> Art. 24. Período de carência é o número mínimo de contribuições mensais indispensáveis para que o beneficiário faça jus ao benefício, consideradas a partir do transcurso do primeiro dia dos meses de suas competências.
+>
+> Art. 25. A concessão das prestações pecuniárias do Regime Geral de Previdência Social depende dos seguintes períodos de carência, ressalvado o disposto no art. 26:
+> I - auxílio-doença e aposentadoria por invalidez: 12 (doze) contribuições mensais;
+> II - aposentadoria por idade, aposentadoria por tempo de serviço e aposentadoria especial: 180 contribuições mensais. (Redação dada pela Lei nº 8.870, de 1994)
+> III - salário-maternidade para as seguradas de que tratam os incisos V e VII do caput do art. 11 e o art. 13 desta Lei: 10 (dez) contribuições mensais, respeitado o disposto no parágrafo único do art. 39 desta Lei; e (Redação dada pela Lei nº 13.846, de 2019) (Vide ADI 2110) (Vide ADI 2111)
+> IV - auxílio-reclusão: 24 (vinte e quatro) contribuições mensais. (Incluído pela Lei nº 13.846, de 2019)
+> Parágrafo único. Em caso de parto antecipado, o período de carência a que se refere o inciso III será reduzido em número de contribuições equivalente ao número de meses em que o parto foi antecipado. (Incluído pela Lei nº 9.876, de 26.11.99)
+>
+> Art. 26. Independe de carência a concessão das seguintes prestações:
+> I - pensão por morte, salário-família e auxílio-acidente; (Redação dada pela Lei nº 13.846, de 2019)
+> II - auxílio-doença e aposentadoria por invalidez nos casos de acidente de qualquer natureza ou causa e de doença profissional ou do trabalho, bem como nos casos de segurado que, após filiar-se ao RGPS, for acometido de alguma das doenças e afecções especificadas em lista elaborada pelos Ministérios da Saúde e da Previdência Social, atualizada a cada 3 (três) anos, de acordo com os critérios de estigma, deformação, mutilação, deficiência ou outro fator que lhe confira especificidade e gravidade que mereçam tratamento particularizado; (Redação dada pela Lei nº 13.135, de 2015)
+> III - os benefícios concedidos na forma do inciso I do art. 39, aos segurados especiais referidos no inciso VII do art. 11 desta Lei;
+> IV - serviço social;
+> V - reabilitação profissional.
+> VI – salário-maternidade para as seguradas empregada, trabalhadora avulsa e empregada doméstica. (Incluído pela Lei nº 9.876, de 26.11.99)
+>
+> Art. 27. Para cômputo do período de carência, serão consideradas as contribuições: (Redação dada pela Lei Complementar nº 150, de 2015)
+> I - referentes ao período a partir da data de filiação ao Regime Geral de Previdência Social (RGPS), no caso dos segurados empregados, inclusive os domésticos, e dos trabalhadores avulsos; (Redação dada pela Lei Complementar nº 150, de 2015)
+> II - realizadas a contar da data de efetivo pagamento da primeira contribuição sem atraso, não sendo consideradas para este fim as contribuições recolhidas com atraso referentes a competências anteriores, no caso dos segurados contribuinte individual, especial e facultativo, referidos, respectivamente, nos incisos V e VII do art. 11 e no art. 13. (Redação dada pela Lei Complementar nº 150, de 2015)
+>
+> Art. 27-A Na hipótese de perda da qualidade de segurado, para fins da concessão dos benefícios de auxílio-doença, de aposentadoria por invalidez, de salário-maternidade e de auxílio-reclusão, o segurado deverá contar, a partir da data da nova filiação à Previdência Social, com metade dos períodos previstos nos incisos I, III e IV do caput do art. 25 desta Lei. (Redação dada pela Lei nº 13.846, de 2019)
+
+> [!tip]- Lupa didática — 4 pegadinhas certas de carência na FGV
+> - **A ideia:** carência é o mínimo de **contribuições mensais** (não se confunde com tempo de contribuição em dias), e a banca troca quem é isento, quem exige 24 meses e a fração da recomposição.
+> - **Checklist rápido:**
+>   1. **Auxílio-reclusão × Pensão por morte:** pensão = **0** (isenta); auxílio-reclusão = **24 meses** (`Lei 13.846/2019`).
+>   2. **Empregado doméstico (`art. 27, I`):** conta a carência a partir da **filiação** (igual ao empregado comum desde a LC 150/2015 — pegadinha antiga colocava doméstico no inciso II!).
+>   3. **Recomposição após perda (`art. 27-A`):** é **metade (1/2)** dos prazos do `art. 25, I, III e IV` — **não** é mais 1/3 e **não** exige o período integral!
+>   4. **Acidente / doença grave (`art. 26, II`):** dispensa carência para incapacidade, mas a doença da lista precisa ter sido acometida **após** a filiação ao RGPS (lista atualizada a cada **3 anos**).
+
+- **Ponte:** [[#Filiação ao RGPS: automática × volitiva, idade mínima e atividade gratuita (RPS, arts. 11 e 20; Lei 8.212/1991, art. 14; Lei 8.213/1991, art. 13)]] · [[#Qualidade de segurado e período de graça: prazos, prorrogações e data da perda (Lei 8.213/1991, art. 15)]]
+
+### Qualidade de segurado e período de graça: prazos, prorrogações e data da perda (Lei 8.213/1991, art. 15)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Período de graça (`Lei 8.213/1991, art. 15`):** é o prazo em que o segurado <mark>mantém a qualidade de segurado e conserva todos os direitos perante a Previdência Social independentemente de contribuições</mark> (`§ 3º`).
+- **Prazos de manutenção (`art. 15, I a VI`):**
+
+| Situação | Prazo de graça | Pegadinha de prova |
+| --- | --- | --- |
+| **Em gozo de benefício** (`I`) | <mark>Sem limite de prazo</mark> | ⚠️ **Exceto auxílio-acidente** (redação da Lei 13.846/2019)! Quem recebe só auxílio-acidente **não** mantém qualidade sem limite |
+| **Cessação de atividade remunerada / suspensão ou licença sem remuneração** (`II`) | <mark>Até 12 meses</mark> após a cessação das contribuições | Prorrogável para **24 meses** se > **120 contribuições** sem interrupção que gere perda (`§ 1º`), e acrescido de **+12 meses** em caso de **desemprego comprovado** (`§ 2º`) → teto de **36 meses** |
+| **Doença de segregação compulsória** (`III`) | <mark>Até 12 meses</mark> após cessar a segregação | Não se somam as prorrogações dos `§§ 1º e 2º` (restritas ao inciso II) |
+| **Retido ou recluso** (`IV`) | <mark>Até 12 meses</mark> após o livramento | Conta do livramento, não da prisão |
+| **Serviço militar (Forças Armadas)** (`V`) | <mark>Até 3 meses</mark> após o licenciamento | Menor prazo da tabela (**3 meses**) |
+| **Segurado facultativo** (`VI`) | <mark>Até 6 meses</mark> após a cessação das contribuições | Só pode recolher em atraso enquanto não perder a qualidade (`RPS, art. 11, § 4º`) |
+
+- **Data exata da perda da qualidade (`art. 15, § 4º`):** não ocorre no último dia do período de graça! A perda se dá no <mark>dia seguinte ao do término do prazo fixado no Plano de Custeio para recolhimento da contribuição referente ao mês imediatamente posterior ao do final do período de graça</mark> (na prática, como o vencimento do mês seguinte é dia 15, a perda ocorre no **dia 16** do 2º mês subsequente ao término do período de graça, se não houver prorrogação de dia útil).
+
+> [!quote]- Texto literal: Lei 8.213/1991, art. 15 (Planalto, compilada, vigente)
+> Art. 15. Mantém a qualidade de segurado, independentemente de contribuições:
+> I - sem limite de prazo, quem está em gozo de benefício, exceto do auxílio-acidente; (Redação dada pela Lei nº 13.846, de 2019)
+> II - até 12 (doze) meses após a cessação das contribuições, o segurado que deixar de exercer atividade remunerada abrangida pela Previdência Social ou estiver suspenso ou licenciado sem remuneração;
+> III - até 12 (doze) meses após cessar a segregação, o segurado acometido de doença de segregação compulsória;
+> IV - até 12 (doze) meses após o livramento, o segurado retido ou recluso;
+> V - até 3 (três) meses após o licenciamento, o segurado incorporado às Forças Armadas para prestar serviço militar;
+> VI - até 6 (seis) meses após a cessação das contribuições, o segurado facultativo.
+> § 1º O prazo do inciso II será prorrogado para até 24 (vinte e quatro) meses se o segurado já tiver pago mais de 120 (cento e vinte) contribuições mensais sem interrupção que acarrete a perda da qualidade de segurado.
+> § 2º Os prazos do inciso II ou do § 1º serão acrescidos de 12 (doze) meses para o segurado desempregado, desde que comprovada essa situação pelo registro no órgão próprio do Ministério do Trabalho e da Previdência Social.
+> § 3º Durante os prazos deste artigo, o segurado conserva todos os seus direitos perante a Previdência Social.
+> § 4º A perda da qualidade de segurado ocorrerá no dia seguinte ao do término do prazo fixado no Plano de Custeio da Seguridade Social para recolhimento da contribuição referente ao mês imediatamente posterior ao do final dos prazos fixados neste artigo e seus parágrafos.
+
+> [!tip]- Lupa didática — escada 12 → 24 → 36 meses e a data da perda
+> - **A ideia:** só o **inciso II** (obrigatório que parou de trabalhar) sobe a escada de prorrogação: **12 meses** base → **24 meses** (se tiver **mais de 120** contribuições sem perda) → **+12 meses** (desemprego comprovado) = **36 meses** no máximo.
+> - **Exemplo ilustrativo (sem lastro):** segurado obrigatório com 130 contribuições (sem perda) é demitido e comprova desemprego: `12 → 24 (§ 1º) + 12 (§ 2º) = 36 meses` de graça; a perda só ocorre no **dia seguinte ao vencimento** da competência do mês seguinte ao 36º mês (`§ 4º`).
+> - **O erro clássico:** dizer que quem recebe **auxílio-acidente** mantém a qualidade sem limite de prazo (a Lei 13.846/2019 excluiu expressamente o auxílio-acidente!), ou somar a prorrogação de 120 contribuições ao **facultativo** (que fica nos 6 meses do inciso VI).
+> - **Jurisprudência (`Súmula 27/TNU` — `Passo Estratégico 11. Manutenção da Qualidade`):** a ausência de registro em órgão do Ministério do Trabalho **não impede** a comprovação do desemprego involuntário (`art. 15, § 2º`) por **outros meios admitidos em Direito**.
+
+- **Ponte:** [[#Período de carência: prazos, isenções, contagem e perda da qualidade (Lei 8.213/1991, arts. 24 a 27-A)]] · [[#Segurado facultativo: quem pode filiar-se, vedação do participante de RPPS e contribuição no afastamento (RPS, art. 11, §§ 1º, 2º e 5º)]]
+
 ### Dependentes do RGPS: as três classes, equiparados a filho, dependência econômica e prova (Lei 8.213/1991, art. 16)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1659,6 +1662,36 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`parcial`): [[05 - Empresa, Empregador Doméstico e Financiamento da Seguridade Social (GILRAT, FAP, CPRB, EBAS)]]
 
+### Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Eixo da Q23 (AFRFB 2023 FGV, gab. E):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] — **<mark style="background:rgba(255,0,0,0.25)">pessoas físicas podem equiparar-se a empresa</mark>** na forma da `Lei 8.212/1991`, submetendo-se a encargos previdenciários análogos (ex.: contribuinte individual que contrata segurado e PF proprietária/dona de obra de construção civil).
+- **Conceito de Empresa (`Lei 8.212/1991, art. 15, I`; `RPS, art. 12, I` `só pelo PDF`):**
+  - A **firma individual** (empresário individual) ou **sociedade** (inclusive sociedade temporária ou EIRELI/SLU) que assume o risco de atividade econômica **urbana ou rural**, **com fins lucrativos ou não**, bem como os **órgãos e entidades da administração pública direta, indireta e fundacional**.
+  - ⚠️ **Pegadinha clássica (CESPE INSS 2022):** os órgãos e entidades da Administração Pública **não são "equiparados"** — são considerados **EMPRESAS** para fins previdenciários! E **não** é exigida finalidade lucrativa.
+- **Equiparados a Empresa (`Lei 8.212/1991, art. 15, parágrafo único`; `RPS, art. 12, parágrafo único` `só pelo PDF`):**
+  1. **Contribuinte individual**, em relação a segurado que lhe presta serviço (ex.: advogado autônomo com secretária e *office-boy* <mark style="background:rgba(255,0,0,0.25)">recolhe tanto como CI quanto como equiparado a empresa</mark>).
+  2. **Proprietário ou dono de obra de construção civil, quando pessoa física**, em relação a segurado que lhe presta serviço (ex.: PF que contrata mestre de obras e ajudante para reformar a própria casa — CESPE INSS 2015).
+  3. **Cooperativa, associação ou entidade de qualquer natureza ou finalidade**, inclusive a **missão diplomática** e a **repartição consular de carreiras estrangeiras**.
+  4. **Operador portuário e Órgão Gestor de Mão de Obra — OGMO** (`RPS, art. 12, parágrafo único, III`).
+- **Empregador Doméstico (`Lei 8.212/1991, art. 15, II`; `RPS, art. 12, II` `só pelo PDF`):**
+  - Exclusivamente **pessoa física ou família** (nunca PJ!) que admite a seu serviço, mediante remuneração, **sem finalidade lucrativa**, no **âmbito residencial**, **empregado doméstico** (trabalho contínuo **> 2 dias por semana**, subordinado, oneroso e pessoal).
+  - **Não é empresa nem equiparado a empresa** (inclusive se o contratante for diretor de empresa, desde que o trabalho seja no âmbito residencial sem fins lucrativos). Também **não** se torna segurado obrigatório do RGPS apenas por ser empregador doméstico (Q23 AFRFB 2023, distrator B).
+  - ⚠️ **Pegadinha clássica (CESPE INSS 2022):** caseiro/gestor contratado para fazenda de produção de leite e gado de corte para comércio local **NÃO** caracteriza empregador doméstico (há finalidade lucrativa!).
+
+> [!tip]- Lupa didática — Empresa × Equiparado a Empresa × Empregador Doméstico (Q23 RFB 2023)
+> **Ideia em uma frase:** **Órgão público** é **Empresa** (nunca equiparado); **PF que contrata segurado como CI ou dono de obra** + **cooperativa/associação/missão diplomática/OGMO** são **Equiparados**; **PF/família sem fim lucrativo no lar (> 2 dias/sem)** é **Empregador Doméstico**.
+>
+> **Passo a passo (4 testes rápidos):**
+> 1. É órgão da União/Estado/Município, autarquia ou fundação? → **Empresa** (art. 15, I).
+> 2. É PF reformando a própria casa com pedreiros ou médico/advogado contratando secretária? → **Equiparado a empresa** (art. 15, parágrafo único — eixo da **Q23 FGV 2023**).
+> 3. É cooperativa, associação, sindicato, missão diplomática ou OGMO? → **Equiparado a empresa**.
+> 4. É PF/família contratando trabalho residencial **sem lucro** por > 2 dias/semana? → **Empregador doméstico** (contribuições distintas da empresa e **não** é segurado obrigatório por isso).
+>
+> **Erro clássico:** classificar órgão público como *equiparado*, exigir *finalidade lucrativa* no conceito de empresa, ou enquadrar caseiro de sítio/fazenda comercial como empregado doméstico.
+
+- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] · [[P2 - Direito Previdenciário#Arrecadação e recolhimento: obrigações das empresas, sub-rogação rural e demais contribuintes (Lei 8.212/1991, art. 30; RPS, art. 216)]]
+
 ### Financiamento constitucional da Seguridade Social: proibições, contribuições residuais, imunidade EBAS, diferenciações, tempo mínimo e CBS (CF, art. 195)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1711,36 +1744,6 @@ cssclasses:
 > § 17. A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239. (Incluído pela Emenda Constitucional nº 132, de 2023)
 > § 18. Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda. (Incluído pela Emenda Constitucional nº 132, de 2023)
 > § 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. (Incluído pela Emenda Constitucional nº 132, de 2023)
-
-### Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Eixo da Q23 (AFRFB 2023 FGV, gab. E):** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] — **<mark style="background:rgba(255,0,0,0.25)">pessoas físicas podem equiparar-se a empresa</mark>** na forma da `Lei 8.212/1991`, submetendo-se a encargos previdenciários análogos (ex.: contribuinte individual que contrata segurado e PF proprietária/dona de obra de construção civil).
-- **Conceito de Empresa (`Lei 8.212/1991, art. 15, I`; `RPS, art. 12, I` `só pelo PDF`):**
-  - A **firma individual** (empresário individual) ou **sociedade** (inclusive sociedade temporária ou EIRELI/SLU) que assume o risco de atividade econômica **urbana ou rural**, **com fins lucrativos ou não**, bem como os **órgãos e entidades da administração pública direta, indireta e fundacional**.
-  - ⚠️ **Pegadinha clássica (CESPE INSS 2022):** os órgãos e entidades da Administração Pública **não são "equiparados"** — são considerados **EMPRESAS** para fins previdenciários! E **não** é exigida finalidade lucrativa.
-- **Equiparados a Empresa (`Lei 8.212/1991, art. 15, parágrafo único`; `RPS, art. 12, parágrafo único` `só pelo PDF`):**
-  1. **Contribuinte individual**, em relação a segurado que lhe presta serviço (ex.: advogado autônomo com secretária e *office-boy* <mark style="background:rgba(255,0,0,0.25)">recolhe tanto como CI quanto como equiparado a empresa</mark>).
-  2. **Proprietário ou dono de obra de construção civil, quando pessoa física**, em relação a segurado que lhe presta serviço (ex.: PF que contrata mestre de obras e ajudante para reformar a própria casa — CESPE INSS 2015).
-  3. **Cooperativa, associação ou entidade de qualquer natureza ou finalidade**, inclusive a **missão diplomática** e a **repartição consular de carreiras estrangeiras**.
-  4. **Operador portuário e Órgão Gestor de Mão de Obra — OGMO** (`RPS, art. 12, parágrafo único, III`).
-- **Empregador Doméstico (`Lei 8.212/1991, art. 15, II`; `RPS, art. 12, II` `só pelo PDF`):**
-  - Exclusivamente **pessoa física ou família** (nunca PJ!) que admite a seu serviço, mediante remuneração, **sem finalidade lucrativa**, no **âmbito residencial**, **empregado doméstico** (trabalho contínuo **> 2 dias por semana**, subordinado, oneroso e pessoal).
-  - **Não é empresa nem equiparado a empresa** (inclusive se o contratante for diretor de empresa, desde que o trabalho seja no âmbito residencial sem fins lucrativos). Também **não** se torna segurado obrigatório do RGPS apenas por ser empregador doméstico (Q23 AFRFB 2023, distrator B).
-  - ⚠️ **Pegadinha clássica (CESPE INSS 2022):** caseiro/gestor contratado para fazenda de produção de leite e gado de corte para comércio local **NÃO** caracteriza empregador doméstico (há finalidade lucrativa!).
-
-> [!tip]- Lupa didática — Empresa × Equiparado a Empresa × Empregador Doméstico (Q23 RFB 2023)
-> **Ideia em uma frase:** **Órgão público** é **Empresa** (nunca equiparado); **PF que contrata segurado como CI ou dono de obra** + **cooperativa/associação/missão diplomática/OGMO** são **Equiparados**; **PF/família sem fim lucrativo no lar (> 2 dias/sem)** é **Empregador Doméstico**.
->
-> **Passo a passo (4 testes rápidos):**
-> 1. É órgão da União/Estado/Município, autarquia ou fundação? → **Empresa** (art. 15, I).
-> 2. É PF reformando a própria casa com pedreiros ou médico/advogado contratando secretária? → **Equiparado a empresa** (art. 15, parágrafo único — eixo da **Q23 FGV 2023**).
-> 3. É cooperativa, associação, sindicato, missão diplomática ou OGMO? → **Equiparado a empresa**.
-> 4. É PF/família contratando trabalho residencial **sem lucro** por > 2 dias/semana? → **Empregador doméstico** (contribuições distintas da empresa e **não** é segurado obrigatório por isso).
->
-> **Erro clássico:** classificar órgão público como *equiparado*, exigir *finalidade lucrativa* no conceito de empresa, ou enquadrar caseiro de sítio/fazenda comercial como empregado doméstico.
-
-- **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q23]] · [[P2 - Direito Previdenciário#Arrecadação e recolhimento: obrigações das empresas, sub-rogação rural e demais contribuintes (Lei 8.212/1991, art. 30; RPS, art. 216)]]
 
 ### Receitas da Seguridade Social, cobertura de déficit pela União, espécies de contribuições e bases de cálculo (Lei 8.212/1991, arts. 11 e 16; RPS, art. 214)
 - [ ] status [dom:: 0] [peso:: 2]

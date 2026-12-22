@@ -53,6 +53,537 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 > Cada `- [ ]` é um tópico. Ajuste `[dom:: N]` de 0 a 5 ao estudar; acrescente `[rev:: AAAA-MM-DD]` para
 > o painel te cobrar. Escreva o conteúdo logo abaixo do cabeçalho do tópico, no formato que quiser.
 
+## - Crimes contra a Ordem Tributária
+- [ ] status [dom:: 1] [peso:: 2]
+
+### Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 4]
+
+- **Art. 1º (crimes materiais, salvo inciso V):** <mark style="background:#fff88f">suprimir ou reduzir tributo, ou contribuição social e qualquer acessório</mark>, mediante conduta prevista nos incisos I a V → reclusão de 2 a 5 anos, e multa. Parágrafo único: a falta de atendimento de exigência da autoridade, no prazo de 10 dias (conversível em horas pela complexidade), caracteriza a infração do inciso V.
+- ⚠️ <mark style="background:#fff88f">Súmula Vinculante 24 do STF</mark>: "<mark class="prova" style="background:rgba(0,170,170,0.28)">Não se tipifica crime material contra a ordem tributária</mark>, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, <mark style="background:rgba(255,0,0,0.25)">antes do lançamento definitivo do tributo</mark>." A tipificação depende do encerramento do processo administrativo fiscal com decisão definitiva. É a mesma lógica da SV 24 que o Tema 1166 estendeu ao art. 168-A. O inciso V (negar nota fiscal) e <mark style="background:rgba(255,0,0,0.25)">todos os incisos do art. 2º são crimes formais</mark> e <mark style="background:rgba(255,0,0,0.25)">independem de lançamento definitivo</mark>.
+- **Art. 2º (crimes formais):** condutas da mesma natureza com pena de detenção de 6 meses a 2 anos, e multa: I - prestar declaração falsa ou omitir rendas/bens para eximir-se de tributo; <mark style="background:rgba(255,0,0,0.25)">II - deixar de recolher tributo descontado ou cobrado</mark> na qualidade de sujeito passivo; III - exigir/receber percentagem sobre incentivo fiscal; IV - aplicar incentivo fiscal em desacordo; V - utilizar/divulgar programa com contabilidade paralela ("caixa dois").
+- **Causas de aumento de pena (art. 12):** as penas dos arts. 1º e 2º podem ser aumentadas de **1/3 (um terço) até a metade** se o crime: I - ocasionar grave dano à coletividade; II - for cometido por servidor público no exercício de suas funções; III - for praticado em serviços ou comércio de bens essenciais à vida ou à saúde; IV - envolver bens alcançados pelas imunidades do art. 150, VI, da CF (inciso IV incluído pela LC 224/2025). Embora a rubrica da lei use o termo "agravar", a doutrina o trata como causa especial de aumento em razão da fração prevista (doutrina, sem lastro em lei).
+- Classificação (doutrina, sem lastro em lei): os crimes do art. 1º, I a IV, são materiais (exigem o resultado naturalístico supressão/redução) e admitem tentativa; o art. 1º, V, e os do art. 2º são formais (consumam-se com a própria conduta).
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q31 (gab. C · oficial)
+> **Trecho usado:** "Não se tipifica crime material contra a ordem tributária"
+> **Como cobrou:** jurisprudência — Crimes contra a ordem tributária (incorreta); a certa é "(C) O delito de apropriação indébita tributária consiste em o contribuinte deixar de recolher, no prazo legal, valor de tributo ou de contribuição social, descontado ou cobrado, na qualidade de sujeito passivo de obrigaçã…"
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]]
+
+> [!tip]- Lupa de prova: Crimes contra a ordem tributária (incorreta)
+> **O padrão:** a FGV cobrou por jurisprudência (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 2 prova(s) de outras bancas e tem 5 entrada(s) suas no caderno de erros.
+> **A armadilha:** **(A)** traz o limite de R$ 20 mil do STJ; **(B)** o art. 1º, III, é material; **(D)** é o crime funcional do art. 3º, III; **(E)** é a SV 24.
+> **Como resolver:** volte ao trecho da nota: "Não se tipifica crime material contra a ordem tributária".
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q50 (gab. B · preliminar)
+> **Trecho usado:** "⚠️ Súmula Vinculante 24 do STF: "Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei…"
+> **Como cobrou:** jurisprudência — caso longo com omissão de vendas, nota não emitida e ICMS não recolhido; a certa é a (B), que junta SV 24, art. 1º, V, formal e contumácia no art. 2º, II
+> **Lastro:** PDF p. 14 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q50]]
+
+> [!example]- Prova anterior: FGV 2024 · MP-GO (Promotor de Justiça Substituto) · TEC `4001517807` (gab. A)
+> **Trecho usado:** art. 1º, V (negar nota fiscal) e art. 12, III (bens essenciais à vida ou à saúde).
+> **Como cobrou:** caso curto: o dono da loja nega a nota fiscal de bens essenciais à saúde e "comemora" o tributo suprimido; a certa é a (A): crime do art. 1º, V, com **causa de aumento** (não agravante) do art. 12, III, e **sem** exigir o lançamento definitivo. Os distratores trocam "causa de aumento" por "agravante" e condicionam o crime à SV 24.
+> **Lastro:** `24. Crimes contra a ordem Tributária.md` (RFB, Estratégia), p. 17–18. O comentário do PDF cita o STF, HC 96.200/PR, para dispensar o lançamento definitivo no inciso V (julgado fora do cofre; a SV 24 só alcança os incisos I a IV).
+
+| Inciso | Art. 1º — reclusão de 2 a 5 anos, e multa (material, salvo V) | Art. 2º — detenção de 6 meses a 2 anos, e multa (formal) |
+| --- | --- | --- |
+| I | Omitir informação ou prestar declaração falsa às autoridades fazendárias | Declaração falsa ou omissão sobre rendas, bens ou fatos, para eximir-se de tributo |
+| II | Fraudar fiscalização inserindo elementos inexatos ou omitindo operação em documento ou livro fiscal | Deixar de recolher, no prazo legal, tributo descontado ou cobrado na qualidade de sujeito passivo |
+| III | Falsificar ou alterar nota fiscal, fatura, duplicata, nota de venda ou documento de operação | Exigir, pagar ou receber percentagem sobre parcela dedutível como incentivo fiscal |
+| IV | Elaborar, distribuir, fornecer, emitir ou utilizar documento que saiba ou deva saber falso ou inexato | Deixar de aplicar, ou aplicar em desacordo, incentivo fiscal liberado por órgão de desenvolvimento |
+| V | Negar ou deixar de fornecer nota fiscal obrigatória, ou fornecê-la em desacordo (**crime formal**) | Utilizar ou divulgar programa que permita ter informação contábil diversa da fornecida à Fazenda ("caixa dois") |
+
+> [!tip]- Lupa: crime material × crime formal e o momento da consumação
+> **A ideia em uma frase:** só exige lançamento definitivo o crime cujo resultado é a efetiva supressão do tributo (art. 1º, I a IV); as condutas formais (art. 1º, V e todo o art. 2º) consumam-se com a prática do ato fraudulento.
+>
+> **O passo a passo:** (1) examine o tipo: incisos I a IV do art. 1º exigem supressão/redução → crime material, aplicação estrita da SV 24; (2) o marco consumativo na SV 24 é a **decisão administrativa final definitiva**, e não a lavratura do auto de infração, a notificação ou a posterior inscrição em dívida ativa; (3) se a conduta for negar nota (art. 1º, V) ou qualquer conduta do art. 2º, o crime é formal e independe de qualquer lançamento; (4) verifique causas de aumento do art. 12 (1/3 a 1/2), inclusive a novel hipótese de bens imunes (LC 224/2025).
+>
+> *Exemplo ilustrativo (sem lastro):* fiscal lavra auto de infração em 10/03; contribuinte impugna administrativamente; processo administrativo se encerra definitivamente em 15/10 mantendo o crédito. A tipificação do crime material (art. 1º, I a IV) ocorre em 15/10 (SV 24), e não em 10/03.
+>
+> **O erro clássico:** achar que todo o art. 1º depende de lançamento (o inciso V é formal) ou confundir a data do auto de infração com a data da decisão administrativa definitiva.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (AFRE, Específicos) · Q44 (gab. A · preliminar)
+> **Diagnóstico:** a questão traz linha do tempo com lavratura do auto, notificação, impugnação, decisão administrativa definitiva e inscrição em dívida ativa, pedindo o momento da tipificação do crime material contra a ordem tributária. O gabarito aplica a SV 24 do STF: tipifica-se na data da **decisão administrativa definitiva** que encerra a discussão. As demais datas funcionam como distratores.
+> **Padrão:** visto em 1 prova; aplicação direta da SV 24.
+> **Lastro:** [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q44]]; Súmula Vinculante 24 do STF.
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q61 (gab. C · oficial)
+> **Trecho usado:** "Crime doloso (art. 18, I): o agente quis o resultado ou assumiu o risco de produzi-lo. A doutrina chama a primeira hipótese de dolo direto…"
+> **Como cobrou:** conceito — Dolo nos crimes dos arts. 1º e 2º da Lei 8.137; a certa é "(C) se ele quiser ou assumir o risco de produzir o resultado da supressão ou de redução do tributo."
+> **Lastro:** PDF p. 16 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q61]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q64 (gab. C · oficial)
+> **Trecho usado:** "⚠️ Súmula Vinculante 24 do STF: "Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei…"
+> **Como cobrou:** jurisprudência — Denúncia só após o lançamento definitivo; a certa é "(C) Antônio pode ser denunciado pelo Ministério Público só quando houver lançamento definitivo do tributo."
+> **Lastro:** PDF p. 17 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q64]]
+
+> [!tip]- Lupa de prova: Dolo e lançamento definitivo
+> **O padrão:** A FGV cobra o elemento subjetivo (dolo direto ou eventual, sem forma culposa) e o momento da denúncia (SV 24). (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** 'só se quiser o resultado' (exclui o dolo eventual) e 'pode ser denunciado a qualquer tempo' com recurso administrativo pendente.
+> **Como resolver:** Dolo = quis ou assumiu o risco (art. 18, I, do CP); crime material do art. 1º só depois do lançamento definitivo (SV 24).
+
+> [!warning]- Pendência: jurisprudência fora do cofre
+> - ✅ **STJ HC 399.109/SC** (conferido em 13/12/2026 no PDF 24 de Direito Tributário do Estratégia RFB, p. 5): "A conduta de não recolher ICMS em operações próprias ou em substituição tributária enquadra-se formalmente no tipo previsto no art. 2º, II, da Lei n. 8.137/1990 (apropriação indébita tributária), desde que comprovado o dolo." (3ª Seção, rel. Min. Rogerio Schietti Cruz, j. 22/08/2018).
+> - **STF RHC 163.334/SC (contumácia e dolo de apropriação):** a tese que a Q31 da RFB 2023 cobrou não está em fonte do cofre; o site do STF recusou o acesso automático em 13/12/2026.
+> - **Absorção do falso pelo crime tributário:** a tese de que o recibo médico ou documento falso usado unicamente para a fraude fiscal é absorvido pelo crime tributário depende de jurisprudência dos Tribunais Superiores fora do cofre.
+> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
+
+> [!info]- Ponte
+> - [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q44]]: crime material tributário e lançamento definitivo (SV 24).
+> - [[P2 - Direito Tributário#Lançamento]]: o lançamento definitivo que a SV 24 exige é o do CTN.
+> - [[2026-09-12 Penal]] e [[2026-09-14 Penal]]: errou "Jurisprudência sobre a Lei nº 8.137/1990" nos dois dias.
+> - [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]]: o recibo médico falso usado só para reduzir o IRPF é absorvido pelo crime tributário.
+> - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: o quadro do parcelamento e extinção pelo pagamento integral (Lei 10.684 e LC 225/2026).
+
+> [!quote]- Texto literal: Arts. 1º e 2º da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 1º Constitui crime contra a ordem tributária suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante as seguintes condutas: (Vide Lei nº 9.964, de 10.4.2000)
+>
+> I - omitir informação, ou prestar declaração falsa às autoridades fazendárias;
+>
+> II - fraudar a fiscalização tributária, inserindo elementos inexatos, ou omitindo operação de qualquer natureza, em documento ou livro exigido pela lei fiscal;
+>
+> III - falsificar ou alterar nota fiscal, fatura, duplicata, nota de venda, ou qualquer outro documento relativo à operação tributável;
+>
+> IV - elaborar, distribuir, fornecer, emitir ou utilizar documento que saiba ou deva saber falso ou inexato;
+>
+> V - negar ou deixar de fornecer, quando obrigatório, nota fiscal ou documento equivalente, relativa a venda de mercadoria ou prestação de serviço, efetivamente realizada, ou fornecê-la em desacordo com a legislação.
+>
+> Pena - reclusão de 2 (dois) a 5 (cinco) anos, e multa.
+>
+> Parágrafo único. A falta de atendimento da exigência da autoridade, no prazo de 10 (dez) dias, que poderá ser convertido em horas em razão da maior ou menor complexidade da matéria ou da dificuldade quanto ao atendimento da exigência, caracteriza a infração prevista no inciso V.
+>
+> Art. 2º Constitui crime da mesma natureza: (Vide Lei nº 9.964, de 10.4.2000)
+>
+> I - fazer declaração falsa ou omitir declaração sobre rendas, bens ou fatos, ou empregar outra fraude, para eximir-se, total ou parcialmente, de pagamento de tributo;
+>
+> II - deixar de recolher, no prazo legal, valor de tributo ou de contribuição social, descontado ou cobrado, na qualidade de sujeito passivo de obrigação e que deveria recolher aos cofres públicos;
+>
+> III - exigir, pagar ou receber, para si ou para o contribuinte beneficiário, qualquer percentagem sobre a parcela dedutível ou deduzida de imposto ou de contribuição como incentivo fiscal;
+>
+> IV - deixar de aplicar, ou aplicar em desacordo com o estatuído, incentivo fiscal ou parcelas de imposto liberadas por órgão ou entidade de desenvolvimento;
+>
+> V - utilizar ou divulgar programa de processamento de dados que permita ao sujeito passivo da obrigação tributária possuir informação contábil diversa daquela que é, por lei, fornecida à Fazenda Pública.
+>
+> Pena - detenção, de 6 (seis) meses a 2 (dois) anos, e multa.
+
+> [!quote]- Texto literal: Súmula Vinculante nº 24 do STF (Planalto / STF)
+> Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, antes do lançamento definitivo do tributo.
+
+> [!quote]- Texto literal: Art. 12 da Lei 8.137/1990 com alteração da LC 224/2025 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 12. São circunstâncias que podem agravar de 1/3 (um terço) até a metade as penas previstas nos arts. 1º, 2º e 4º a 7º:
+>
+> I - ocasionar grave dano à coletividade;
+>
+> II - ser o crime cometido por servidor público no exercício de suas funções;
+>
+> III - ser o crime praticado em relação à prestação de serviços ou ao comércio de bens essenciais à vida ou à saúde.
+>
+> IV - ser o crime relacionado a bens alcançados pelas imunidades tributárias dispostas no inciso VI do caput do art. 150 da Constituição Federal. (Incluído pela Lei Complementar nº 224, de 2025) Produção de efeitos
+
+### Crimes funcionais (art. 3º da Lei 8.137 de 1990)
+- [ ] status [dom:: 1] [peso:: 2]
+
+- **Art. 3º (crimes funcionais contra a ordem tributária):** crimes praticados por funcionários públicos, além dos previstos no Código Penal (Título XI, Capítulo I):
+  - I - **extraviar** livro oficial, processo fiscal ou documento sob sua guarda funcional; **sonegá-lo ou inutilizá-lo**, total ou parcialmente, <mark style="background:#fff88f">acarretando pagamento indevido ou inexato de tributo ou contribuição social</mark> → reclusão de 3 a 8 anos, e multa.
+  - II - **exigir, solicitar ou receber**, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida; ou **aceitar promessa** de tal vantagem, <mark style="background:#fff88f">para deixar de lançar ou cobrar tributo ou contribuição social, ou cobrá-los parcialmente</mark> → reclusão de 3 a 8 anos, e multa.
+  - III - **patrocinar**, direta ou indiretamente, interesse privado perante a **administração fazendária**, valendo-se da qualidade de funcionário público → reclusão de 1 a 4 anos, e multa.
+- **Paralelo com o Código Penal:** cada inciso do art. 3º é a versão fazendária de um crime funcional do CP, exigindo elemento funcional/tributário específico:
+  - Inciso I ↔ art. 314 do CP (extravio/sonegação de documento), com o resultado específico: acarretar pagamento indevido ou inexato de tributo.
+  - Inciso II ↔ arts. 316 (concussão) e 317 (corrupção passiva) do CP, com a finalidade específica: para deixar de lançar ou cobrar tributo.
+  - Inciso III ↔ art. 321 do CP (advocacia administrativa), especificando o patrocínio perante a administração fazendária.
+- Princípio da especialidade (doutrina, sem lastro em lei): quando o autor é servidor no exercício de funções fazendárias e o fato envolve a cobrança ou lançamento de tributo, o art. 3º da Lei 8.137 afasta os tipos funcionais genéricos do Código Penal.
+
+| Inciso na Lei 8.137 | Tipo genérico no CP | Elemento específico na Lei 8.137 | Pena na Lei 8.137 |
+| --- | --- | --- | --- |
+| Art. 3º, I | Art. 314 do CP | Exige o resultado: acarretar pagamento indevido ou inexato de tributo | Reclusão, de 3 a 8 anos, e multa |
+| Art. 3º, II | Arts. 316 e 317 do CP | Exige o fim de deixar de lançar ou cobrar tributo, ou cobrá-lo parcialmente | Reclusão, de 3 a 8 anos, e multa |
+| Art. 3º, III | Art. 321 do CP | Exige patrocínio perante a administração fazendária | Reclusão, de 1 a 4 anos, e multa |
+
+> [!info]- Ponte
+> - [[P1 - Penal#Inserção de dados falsos, extravio e emprego irregular de verbas (arts. 313-A a 315 do CP)]]: o art. 3º, I, é o art. 314 do fiscal, com um resultado a mais (pagamento indevido ou inexato de tributo).
+> - [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]]: a versão fazendária, que afasta o CP quando o autor é fiscal (a lupa de lá põe os quatro tipos lado a lado).
+> - [[P1 - Penal#Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)]]: o art. 3º, III, é a advocacia administrativa perante a administração fazendária.
+
+> [!quote]- Texto literal: Art. 3º da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 3º Constitui crime funcional contra a ordem tributária, além dos previstos no Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal (Título XI, Capítulo I):
+>
+> I - extraviar livro oficial, processo fiscal ou qualquer documento, de que tenha a guarda em razão da função; sonegá-lo, ou inutilizá-lo, total ou parcialmente, acarretando pagamento indevido ou inexato de tributo ou contribuição social;
+>
+> II - exigir, solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de iniciar seu exercício, mas em razão dela, vantagem indevida; ou aceitar promessa de tal vantagem, para deixar de lançar ou cobrar tributo ou contribuição social, ou cobrá-los parcialmente. Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa.
+>
+> III - patrocinar, direta ou indiretamente, interesse privado perante a administração fazendária, valendo-se da qualidade de funcionário público. Pena - reclusão, de 1 (um) a 4 (quatro) anos, e multa.
+
+### Concurso de pessoas (art. 11 da Lei 8.137 de 1990)
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
+
+- **Art. 11:** quem, de qualquer modo, inclusive por meio de pessoa jurídica, concorre para os crimes definidos na lei incide nas penas a estes cominadas, <mark style="background:#fff88f">na medida de sua culpabilidade</mark>.
+- **Parágrafo único:** quando a venda ao consumidor for efetuada por sistema de entrega ao consumo ou por intermédio de outro em que o preço ao consumidor é estabelecido ou sugerido pelo fabricante ou concedente, o ato por este praticado **não alcança o distribuidor ou revendedor**.
+- <mark style="background:#fff88f">Imputação subjetiva e exigência de dolo</mark> (doutrina, sem lastro em lei): para a responsabilização em concurso de pessoas é indispensável a comprovação do **dolo** (consciência e vontade de fraudar o Fisco ou colaborar na supressão). <mark style="background:rgba(255,0,0,0.25)">Não responde quem atua como mero executor de ordens rotineiras sem conhecimento da fraude</mark> (ausência de dolo). A obtenção de vantagem econômica direta não é requisito de tipicidade para a coautoria ou participação.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q25 (gab. A · oficial)
+> **Diagnóstico:** auditor fiscal constata omissão fraudulenta determinada por administrador e executada por contador com contabilidade paralela, enquanto funcionário operacional apenas arquivava documentos sem conhecer o conteúdo. O gabarito fixa que respondem apenas o administrador e o contador que agiram dolosamente, excluindo o funcionário operacional por ausência de dolo.
+> **Padrão:** visto em 1 prova; cobra critério do dolo no concurso de agentes.
+> **Lastro:** [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q25]]; Art. 11 da Lei 8.137/1990.
+
+> [!info]- Ponte
+> - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q25]]: a FCC cobrou o concurso de agentes na Lei 8.137, em que responde quem age com dolo.
+> - [[P1 - Penal#- Concurso de crimes]]: as regras gerais de concurso de agentes (art. 29 do CP) complementadas pelo art. 11 da lei especial.
+
+> [!quote]- Texto literal: Art. 11 da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 11. Quem, de qualquer modo, inclusive por meio de pessoa jurídica, concorre para os crimes definidos nesta lei, incide nas penas a estes cominadas, na medida de sua culpabilidade.
+>
+> Parágrafo único. Quando a venda ao consumidor for efetuada por sistema de entrega ao consumo ou por intermédio de outro em que o preço ao consumidor é estabelecido ou sugerido pelo fabricante ou concedente, o ato por este praticado não alcança o distribuidor ou revendedor.
+
+### Extinção da punibilidade, parcelamento e devedor contumaz
+- [ ] status [dom:: 1] [peso:: 2]
+
+- **Lei e fonte, em ordem:** (a) CP, art. 168-A, § 2º, e art. 337-A, § 1º (extinção antes da ação fiscal; texto na seção dos crimes previdenciários); (b) Lei 8.137/1990, art. 14 (revogado) e art. 15; (c) Lei 10.684/2003, art. 9º; (d) Lei Complementar 225/2026.
+- Histórico: o art. 14 da Lei 8.137 extinguia a punibilidade dos crimes dos arts. 1º a 3º pelo pagamento antes do recebimento da denúncia, e o Planalto o anota como **revogado pela Lei 8.383/1991**. O Planalto também anota "Vide Lei nº 9.249, de 1995" no cabeçalho da Lei 8.137 e "Vide Lei nº 9.964, de 10.4.2000" nos arts. 1º e 2º; o texto dessas leis não está no cofre (ver pendência).
+- Lei 10.684/2003, art. 9º: <mark style="background:#fff88f">o parcelamento suspende a pretensão punitiva</mark> dos crimes dos arts. 1º e 2º da Lei 8.137 e dos arts. 168-A e 337-A do CP, enquanto a pessoa jurídica relacionada com o agente estiver no parcelamento; a prescrição criminal não corre nesse período (§ 1º). <mark style="background:#fff88f">O pagamento integral dos débitos de tributos e contribuições sociais, inclusive acessórios, extingue a punibilidade</mark> (§ 2º). O texto do § 2º não fixa prazo-limite para o pagamento (ver pendência).
+- ⚠️ **LC 225/2026 (devedor contumaz):** <mark style="background:#fff88f">a suspensão e a extinção não se aplicam ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin</mark>; deixar de ser contumaz depois não afasta a vedação quanto aos atos do período em que o era. Vale para o art. 9º, §§ 3º e 4º, da Lei 10.684 e para os §§ 5º e 6º dos arts. 168-A e 337-A do CP (LC 225, arts. 53 e 49).
+- Conceito (art. 11 da LC 225): devedor contumaz é o sujeito passivo "cujo comportamento fiscal se caracteriza pela inadimplência substancial, reiterada e injustificada de tributos". **Substancial:** em âmbito federal, créditos em situação irregular de R$ 15.000.000,00 ou mais e mais de 100% do patrimônio conhecido; estados, DF e municípios podem fixar valores por lei própria. **Reiterada:** pelo menos 4 períodos de apuração consecutivos, ou 6 alternados, em 12 meses. **Injustificada:** ausência de motivos objetivos que afastem a contumácia. Para os efeitos penais, o texto das leis exige a **decisão administrativa definitiva** e a **inscrição no Cadin**, e não apenas preencher os critérios.
+- A LC 225 foi publicada em 8/01/2026 (DOU de 9/01/2026, conforme o rodapé do Planalto); os arts. 48 a 53 entram em vigor na publicação, e só os programas Confia, Sintonia e os selos têm 90 dias (art. 58).
+- Ação penal: os crimes da Lei 8.137 são de ação penal pública (art. 15 da lei, com remissão ao art. 100 do CP). A regra de quando a representação fiscal vai ao MP está na pendência.
+
+**O que o pagamento faz em cada crime:**
+
+| Crime | Conduta do agente | Efeito | Dispositivo |
+| --- | --- | --- | --- |
+| Lei 8.137, arts. 1º e 2º | Parcelamento (da pessoa jurídica relacionada) | Suspende a pretensão punitiva e a prescrição | Lei 10.684, art. 9º, caput e § 1º |
+| Lei 8.137, arts. 1º e 2º | Pagamento integral | Extingue a punibilidade (prazo-limite: ver pendência) | Lei 10.684, art. 9º, § 2º |
+| Art. 168-A | Declarar, confessar e pagar, antes da ação fiscal | Extingue | CP, art. 168-A, § 2º |
+| Art. 168-A | Pagamento integral depois do início da ação | Extingue, pelo § 2º do art. 9º da Lei 10.684 (que lista o art. 168-A) | Lei 10.684, art. 9º, § 2º |
+| Art. 337-A | Declarar e confessar, sem pagar, antes da ação fiscal | Extingue | CP, art. 337-A, § 1º |
+| Todos acima | Agente declarado devedor contumaz e inscrito no Cadin | Não há extinção nem suspensão | CP 168-A §§ 5º e 6º e 337-A §§ 5º e 6º; Lei 10.684, art. 9º, §§ 3º e 4º |
+| Descaminho (art. 334) | Pagar ou parcelar | Nenhuma norma do quadro o alcança: o art. 9º só lista a Lei 8.137 (arts. 1º e 2º) e os arts. 168-A e 337-A. Que não extingue é orientação do STJ, em pendência | Ver [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]] |
+
+**Onde a LC 225 inseriu a vedação:**
+
+| Lei alterada | Dispositivo | O que a LC 225 fez |
+| --- | --- | --- |
+| Código Penal | Arts. 168-A (§§ 5º e 6º) e 337-A (§§ 5º e 6º); LC 225, art. 49 | Tira a extinção do § 2º e do § 1º do agente contumaz |
+| Lei 10.684/2003 | Art. 9º, §§ 3º e 4º; LC 225, art. 53 | Tira a suspensão e a extinção do agente contumaz |
+| Lei 9.249/1995 | Art. 34, §§ 3º e 4º; LC 225, art. 50 | Tira do agente contumaz a extinção "de que trata o caput" (texto do caput fora do cofre) |
+| Lei 9.430/1996 | Art. 83, §§ 5º e 7º; LC 225, art. 51 | Afasta os §§ 1º a 4º nas hipóteses de vedação legal de parcelamento e ao agente contumaz (os §§ 1º a 4º estão fora do cofre) |
+| Lei 10.522/2002 | Art. 2º, VI e § 10; LC 225, art. 48 | Prevê a inclusão no Cadin dos enquadrados como devedores contumazes (texto parcial; o caput está fora do cofre) |
+
+> [!tip]- Lupa: a linha do tempo da extinção
+> **A ideia em uma frase:** nos crimes tributários e previdenciários materiais o Estado prefere receber a punir, por isso pagar apaga o crime; no descaminho nenhuma dessas normas se aplica.
+>
+> **O passo a passo:** (1) identifique o crime; (2) veja o momento: antes do início da ação fiscal, o art. 168-A exige declarar, confessar e pagar, e o art. 337-A se contenta em declarar e confessar; depois disso, vale a Lei 10.684 (parcelou → suspende; pagou tudo → extingue); (3) verifique se o agente foi declarado devedor contumaz e inscrito no Cadin: se foi, não há extinção, mesmo que depois deixe de sê-lo. *Exemplo ilustrativo (sem lastro):* a empresa parcela o ICMS sonegado depois da denúncia → o processo fica suspenso enquanto ela paga; quitado, extingue-se a punibilidade; se ela fosse devedora contumaz declarada, não haveria extinção.
+>
+> **O erro clássico:** dizer que o art. 337-A, § 1º, exige pagamento (basta declarar e confessar antes da ação fiscal) e estender a extinção pelo pagamento ao descaminho.
+
+> [!warning]- Pendência: leis e jurisprudência fora do cofre
+> - **Prazo-limite do pagamento:** o § 2º do art. 9º da Lei 10.684 não fixa limite. A versão anterior registrava duas leituras do STJ: pagamento até o trânsito em julgado (tese 10 da ed. 87 da Jurisprudência em Teses) e pagamento até mesmo depois (HC 362.478). Os dois itens não estão no cofre; conferir antes de usar em prova.
+> - **Lei 9.249/1995 (art. 34) e Lei 9.964/2000 (Refis):** a versão anterior dizia que a Lei 9.249 restabeleceu a extinção pelo pagamento antes do recebimento da denúncia e que, no Refis, a pretensão fica suspensa se a pessoa jurídica entrou antes do recebimento da denúncia. Os textos não estão no cofre; só a anotação "Vide" do Planalto na Lei 8.137.
+> - **Lei 8.383/1991:** o Planalto anota que ela revogou o art. 14 da Lei 8.137; o texto da lei não está no cofre.
+> - **Lei 9.430/1996 (art. 83):** a versão anterior dizia que a representação fiscal para fins penais vai ao MP quando há constituição definitiva do crédito. O caput e os §§ 1º a 4º do art. 83 não estão no cofre; só os §§ 5º e 7º, na LC 225.
+> - **Descaminho:** a versão anterior dizia que, sendo crime formal, pagar ou parcelar não extingue a punibilidade; os acórdãos estão na pendência da seção sobre o descaminho.
+> - **Lei 10.522/2002 (Cadin):** o caput do art. 2º não está no cofre.
+> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Crimes previdenciários (arts. 168-A e 337-A do CP)]]: o texto dos §§ 2º do art. 168-A e 1º do art. 337-A.
+> - [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]: onde o pagamento não extingue.
+> - [[P1 - Penal#Extinção da punibilidade pelo pagamento do tributo]]: o placeholder antigo, que agora aponta para cá.
+
+> [!quote]- Texto literal: Art. 9º da Lei 10.684/2003 (Planalto, PDF da inbox: Lei 10.684-2003 (Planalto).pdf)
+> Art. 9º É suspensa a pretensão punitiva do Estado, referente aos crimes previstos nos arts. 1º e 2o da Lei nº 8.137, de 27 de dezembro de 1990, e nos arts. 168A e 337A do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, durante o período em que a pessoa jurídica relacionada com o agente dos aludidos crimes estiver incluída no regime de parcelamento.
+>
+> § 1º A prescrição criminal não corre durante o período de suspensão da pretensão punitiva.
+>
+> § 2º Extingue-se a punibilidade dos crimes referidos neste artigo quando a pessoa jurídica relacionada com o agente efetuar o pagamento integral dos débitos oriundos de tributos e contribuições sociais, inclusive acessórios.
+>
+> § 3º O disposto neste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002.
+>
+> § 4º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 3º deste artigo em relação aos atos praticados no período em que era assim considerado.
+
+> [!quote]- Texto literal: Art. 11, caput e § 2º, da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
+> Art. 11. Para os fins desta Lei Complementar, considera-se devedor contumaz o sujeito passivo cujo comportamento fiscal se caracteriza pela inadimplência substancial, reiterada e injustificada de tributos.
+>
+> § 2º Para os fins do disposto no caput deste artigo, considera-se inadimplência:
+>
+> I - substancial:
+>
+> a) em âmbito federal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos, em âmbito administrativo ou judicial, de valor igual ou superior a R$ 15.000.000,00 (quinze milhões de reais) e equivalente a mais de 100% (cem por cento) do seu patrimônio conhecido, que corresponde ao total do ativo informado no último balanço patrimonial registrado na contabilidade, constante da Escrituração Contábil Fiscal (ECF) ou da Escrituração Contábil Digital (ECD);
+>
+> b) em âmbito estadual, distrital e municipal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos conforme previsto em legislação própria, a qual poderá prever valores distintos dos previstos na alínea “a” deste inciso;
+>
+> II - reiterada: a manutenção de créditos tributários em situação irregular em, pelo menos, 4 (quatro) períodos de apuração consecutivos, ou em 6 (seis) períodos de apuração alternados, no prazo de 12 (doze) meses;
+>
+> III - injustificada: a ausência de motivos objetivos que afastem a configuração da contumácia.
+
+> [!quote]- Texto literal: Arts. 14 e 15 da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 14. Extingue-se a punibilidade dos crimes definidos nos arts. 1º a 3º quando o agente promover o pagamento de tributo ou contribuição social, inclusive acessórios, antes do recebimento da denúncia. (Revogado pela Lei nº 8.383, de 30.12.1991)
+>
+> Art. 15. Os crimes previstos nesta lei são de ação penal pública, aplicando-se-lhes o disposto no art. 100 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal.
+
+> [!quote]- Texto literal: Art. 100 do CP (Planalto, compilado, inbox L936)
+> Art. 100 - A ação penal é pública, salvo quando a lei expressamente a declara privativa do ofendido.
+>
+> § 1º - A ação pública é promovida pelo Ministério Público, dependendo, quando a lei o exige, de representação do ofendido ou de requisição do Ministro da Justiça.
+>
+> § 2º - A ação de iniciativa privada é promovida mediante queixa do ofendido ou de quem tenha qualidade para representá-lo.
+>
+> § 3º - A ação de iniciativa privada pode intentar-se nos crimes de ação pública, se o Ministério Público não oferece denúncia no prazo legal.
+>
+> § 4º - No caso de morte do ofendido ou de ter sido declarado ausente por decisão judicial, o direito de oferecer queixa ou de prosseguir na ação passa ao cônjuge, ascendente, descendente ou irmão.
+
+### Crimes previdenciários (arts. 168-A e 337-A do CP)
+- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q63 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Omitir receitas para suprimir contribuição previdenciária; a certa é "(B) sonegação de contribuição previdenciária."
+> **Lastro:** PDF p. 17 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q63]]
+
+- **Art. 168-A (apropriação indébita previdenciária):** <mark style="background:#fff88f">deixar de repassar à previdência social as contribuições recolhidas dos contribuintes</mark>, no prazo e forma legal ou convencional → reclusão de 2 a 5 anos, e multa (anotado no Planalto como incluído pela Lei 9.983/2000). O § 1º aplica as mesmas penas a quem deixa de: I - recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento a segurados ou a terceiros, ou arrecadada do público; II - recolher contribuições devidas que tenham integrado despesas contábeis ou custos de produtos ou serviços; III - pagar benefício devido a segurado cujas cotas ou valores já tenham sido reembolsados à empresa pela previdência social.
+- **Art. 337-A (sonegação de contribuição previdenciária):** <mark style="background:#fff88f">suprimir ou reduzir contribuição social previdenciária e qualquer acessório</mark>, mediante: I - omitir de folha de pagamento ou de documento de informações previsto na legislação previdenciária segurados que prestem serviços; II - deixar de lançar mensalmente nos títulos próprios da contabilidade da empresa as quantias descontadas dos segurados ou devidas pelo empregador ou tomador; III - omitir, total ou parcialmente, receitas ou lucros, remunerações pagas ou creditadas e demais fatos geradores de contribuições previdenciárias → reclusão de 2 a 5 anos, e multa (também anotado como incluído pela Lei 9.983/2000).
+- <mark style="background:#fff88f">Art. 168-A, § 2º: extingue a punibilidade quem, espontaneamente, declara, confessa **e paga** as contribuições e presta as informações devidas, antes do início da ação fiscal. Art. 337-A, § 1º: extingue quem, espontaneamente, declara e confessa e presta as informações, antes do início da ação fiscal, **sem exigência de pagamento**</mark>.
+- Perdão judicial ou só multa: o juiz pode deixar de aplicar a pena ou aplicar só a multa ao agente primário e de bons antecedentes (art. 168-A, § 3º; art. 337-A, § 2º). No art. 168-A, a condição é pagar depois do início da ação fiscal e antes da denúncia, **ou** dever valor igual ou inferior ao mínimo administrativo para ajuizar execução fiscal; o § 4º tira o benefício do parcelamento de valor acima desse mínimo. No art. 337-A, resta só a hipótese do valor mínimo, porque o inciso I do § 2º aparece no Planalto como "(VETADO)".
+- Art. 337-A, §§ 3º e 4º: se o empregador não é pessoa jurídica e a folha mensal não passa de R$ 1.510,00, o juiz **poderá** reduzir a pena de um terço até a metade **ou** aplicar apenas a multa (o texto diz "ou"). O valor é reajustado nas mesmas datas e índices dos benefícios da previdência social.
+- <mark style="background:#fff88f">Devedor contumaz</mark>: os §§ 5º e 6º de cada artigo (anotados como incluídos pela Lei Complementar 225/2026, art. 49) tiram a extinção do § 2º do art. 168-A e do § 1º do art. 337-A do agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin; deixar de ser contumaz depois não afasta a vedação para os atos do período em que o era. O quadro completo está em [[#Extinção da punibilidade, parcelamento e devedor contumaz]].
+- Classificação (doutrina, sem lastro em lei): o art. 168-A é omissivo próprio, de norma penal em branco quanto ao prazo e à forma, e o art. 337-A, de conduta fraudulenta. Que os dois sejam crimes materiais, que dependam do lançamento definitivo (lógica da SV 24, Tema 1166 do STJ) e que se admita ou não a tentativa é matéria de jurisprudência (ver pendência).
+
+| Ponto | Art. 168-A | Art. 337-A |
+| --- | --- | --- |
+| Verbo | **Deixar de repassar** (ou recolher) o que já foi descontado ou recolhido | **Suprimir ou reduzir** contribuição mediante omissão de segurados, de lançamento ou de receitas |
+| Pena | Reclusão, de 2 a 5 anos, e multa | Reclusão, de 2 a 5 anos, e multa |
+| Extinção antes da ação fiscal | Declarar, confessar **e pagar**, mais as informações (§ 2º) | Declarar e confessar, mais as informações, **sem pagar** (§ 1º) |
+| Perdão ou só multa (§ 3º, no 168-A; § 2º, no 337-A) | Primário e bons antecedentes, e (I) pagou após a ação fiscal e antes da denúncia, ou (II) valor até o mínimo para execução; o § 4º exclui parcelamento acima do mínimo | Primário e bons antecedentes, e valor até o mínimo para execução (o inciso I foi vetado) |
+| Empregador pessoa física pequeno | — | §§ 3º e 4º: folha mensal de até R$ 1.510,00, reduzir de um terço até a metade **ou** só multa |
+| Devedor contumaz | §§ 5º e 6º | §§ 5º e 6º |
+
+> [!tip]- Lupa: 168-A × 337-A × extinção
+> **A ideia em uma frase:** no art. 168-A o dinheiro já foi descontado ou recolhido e não chegou à previdência; no art. 337-A a contribuição foi reduzida ou suprimida porque se omitiu segurado, lançamento ou receita.
+>
+> **O passo a passo:** (1) o valor já tinha sido descontado dos segurados ou recolhido do público e não foi repassado? → art. 168-A. (2) A base da contribuição foi escondida (segurado fora da folha, lançamento não feito, receita omitida)? → art. 337-A. (3) Momento: antes da ação fiscal, o art. 168-A exige declarar, confessar e **pagar**, e o art. 337-A se contenta em declarar e confessar. (4) Perdão judicial ou só multa: primário, bons antecedentes e valor até o mínimo da execução fiscal. (5) Em qualquer extinção, veja antes se o agente foi declarado devedor contumaz e está no Cadin: se sim, não há extinção.
+>
+> *Exemplo ilustrativo (sem lastro):* uma empresa desconta a contribuição do salário dos empregados e não a repassa → art. 168-A. Outra deixa um empregado fora da folha de pagamento para não recolher sobre o salário dele → art. 337-A.
+>
+> **O erro clássico:** dizer que o § 1º do art. 337-A exige pagamento (basta declarar e confessar antes da ação fiscal) e misturar o perdão judicial do § 3º do art. 168-A (um benefício do juiz, sobre a pena) com a extinção da punibilidade do § 2º (que apaga o crime).
+
+> [!warning]- Pendência: jurisprudência fora do cofre
+> - **Consumação e natureza:** a versão anterior registrava o Tema 1166 do STJ, que estende ao art. 168-A a lógica da SV 24 (crime material, com lançamento definitivo), e as teses 8 e 11 da Jurisprudência em Teses (ed. 87 e 81). Sem texto no cofre.
+> - **Tentativa, dolo e sujeito:** teses 7 e 10 da ed. 87 e 10 da ed. 81, e a tese de que o art. 337-A é crime comum que pode ser cometido por prefeito (ed. 81, tese 13). Sem texto no cofre.
+> - **Insignificância:** AgRg no REsp 1.862.853/MG e ed. 220, tese 5, citados para os dois artigos. Sem texto no cofre.
+> - **Falso e absorção:** a versão anterior registrava que o falso usado só para viabilizar o art. 337-A é absorvido por ele (ed. 81, tese 14). Sem texto no cofre.
+> - **Concurso entre os dois crimes:** Tema 1353 do STJ (REsp 2.094.362/SP, julgado em 10/06/2026), citado na versão anterior para negar a continuidade delitiva entre o art. 168-A e o art. 337-A. O acórdão não está no cofre.
+> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: o quadro do que o pagamento faz em cada crime e a LC 225/2026.
+> - [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]: a mesma lógica da SV 24 que o Tema 1166 estendeu ao art. 168-A.
+> - [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]]: os §§ 3º e 4º do art. 297, o falso previdenciário.
+
+> [!quote]- Texto literal: Arts. 168-A e 337-A do CP (Planalto, compilado, inbox L2204, L4149)
+> Art. 168-A. Deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e forma legal ou convencional:
+>
+> Pena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
+>
+> § 1º Nas mesmas penas incorre quem deixar de:
+>
+> I – recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento efetuado a segurados, a terceiros ou arrecadada do público;
+>
+> II – recolher contribuições devidas à previdência social que tenham integrado despesas contábeis ou custos relativos à venda de produtos ou à prestação de serviços;
+>
+> III - pagar benefício devido a segurado, quando as respectivas cotas ou valores já tiverem sido reembolsados à empresa pela previdência social.
+>
+> § 2º É extinta a punibilidade se o agente, espontaneamente, declara, confessa e efetua o pagamento das contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal.
+>
+> § 3º É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que:
+>
+> I – tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios; ou
+>
+> II – o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
+>
+> § 4º A faculdade prevista no § 3º deste artigo não se aplica aos casos de parcelamento de contribuições cujo valor, inclusive dos acessórios, seja superior àquele estabelecido, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
+>
+> § 5º A extinção de punibilidade de que trata o § 2º deste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002.
+>
+> § 6º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 5º deste artigo em relação aos atos praticados no período em que era assim considerado.
+>
+> Art. 337-A. Suprimir ou reduzir contribuição social previdenciária e qualquer acessório, mediante as seguintes condutas:
+>
+> I – omitir de folha de pagamento da empresa ou de documento de informações previsto pela legislação previdenciária segurados empregado, empresário, trabalhador avulso ou trabalhador autônomo ou a este equiparado que lhe prestem serviços;
+>
+> II – deixar de lançar mensalmente nos títulos próprios da contabilidade da empresa as quantias descontadas dos segurados ou as devidas pelo empregador ou pelo tomador de serviços;
+>
+> III – omitir, total ou parcialmente, receitas ou lucros auferidos, remunerações pagas ou creditadas e demais fatos geradores de contribuições sociais previdenciárias:
+>
+> Pena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
+>
+> § 1º É extinta a punibilidade se o agente, espontaneamente, declara e confessa as contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal.
+>
+> § 2º É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que:
+>
+> I – (VETADO)
+>
+> II – o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
+>
+> § 3º Se o empregador não é pessoa jurídica e sua folha de pagamento mensal não ultrapassa R$ 1.510,00 (um mil, quinhentos e dez reais), o juiz poderá reduzir a pena de um terço até a metade ou aplicar apenas a de multa.
+>
+> § 4º O valor a que se refere o parágrafo anterior será reajustado nas mesmas datas e nos mesmos índices do reajuste dos benefícios da previdência social.
+>
+> § 5º A extinção de punibilidade de que trata o § 1º deste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002.
+>
+> § 6º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 5º deste artigo em relação aos atos praticados no período em que era assim considerado.
+
+### Multa, delação, ordem econômica e relações de consumo (Lei 8.137 de 1990)
+- [ ] status [dom:: 1] [peso:: 2]
+
+- **Pena de multa (art. 8º):** fixada entre **10 (dez) e 360 (trezentos e sessenta) dias-multa** nos crimes dos arts. 1º a 3º, e o dia-multa é fixado pelo juiz entre **14 e 200 BTN** (Bônus do Tesouro Nacional). Pelo **art. 10**, se o juiz verificar a insuficiência ou excessiva onerosidade das penas pecuniárias em razão do ganho ilícito e da situação econômica do réu, poderá **diminuí-las até a décima parte (1/10) ou elevá-las ao décuplo (10x)**.
+- **Iniciativa e delação premiada (art. 16):** qualquer pessoa pode provocar o Ministério Público por escrito. O parágrafo único prevê causa de diminuição por delação: o coautor ou partícipe que, por confissão espontânea, revelar à autoridade policial ou judicial toda a trama delituosa terá a pena reduzida de **1/3 (um terço) a 2/3 (dois terços)**.
+- **Crimes contra a ordem econômica (art. 4º):** punidos com reclusão de 2 a 5 anos, e multa. Condutas vigentes: I - abusar do poder econômico dominando mercado ou eliminando concorrência por ajuste ou acordo de empresas; II - formar acordo, convênio, ajuste ou aliança entre ofertantes (**cartel**) para fixação artificial de preços ou quantidades, controle regionalizado de mercado ou controle de rede de distribuição ou fornecedores. O Planalto anota que os incisos III a VII e os arts. 5º e 6º foram **revogados pela Lei 12.529/2011** (Lei do CADE). Ação penal pública incondicionada.
+- **Crimes contra as relações de consumo (art. 7º):** nove incisos punidos com detenção de 2 a 5 anos, ou multa (vender mercadoria em desacordo com especificações oficiais, misturar gêneros desiguais, induzir consumidor a erro, mercadoria imprópria ao consumo etc.).
+- ⚠️ <mark style="background:#fff88f">Modalidade culposa restrita (art. 7º, parágrafo único): só os incisos II, III e IX admitem a forma culposa</mark>, reduzindo-se a detenção de 1/3 (um terço) ou a de multa à quinta parte (1/5). Os demais seis incisos são exclusivamente dolosos.
+- Classificação (doutrina, sem lastro em lei): o cartel (art. 4º, II) é classificado pela doutrina como crime formal / de mera conduta; o monopólio por si só não é crime. A exigência de laudo pericial para atestar a impropriedade da mercadoria no art. 7º, IX (não bastando a mera expiração da data de validade) é orientação jurisprudencial (ver pendência).
+
+> [!warning]- Pendência: jurisprudência fora do cofre
+> - **STJ RHC 49.221/SC e RHC 69.692/SC (art. 7º, IX):** a versão anterior registrava que a tipificação de mercadoria imprópria ao consumo exige laudo pericial atestando a impropriedade, não bastando a simples expiração da data de validade. Os acórdãos não estão no cofre; confirmar antes de citar.
+> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]: as regras gerais dos crimes tributários principais e o cálculo das causas de aumento do art. 12.
+> - [[P1 - Penal#Concurso de pessoas (art. 11 da Lei 8.137 de 1990)]]: a delação premiada do art. 16, parágrafo único, aplicada à coautoria.
+
+> [!quote]- Texto literal: Art. 4º da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 4º Constitui crime contra a ordem econômica:
+>
+> I - abusar do poder econômico, dominando o mercado ou eliminando, total ou parcialmente, a concorrência mediante qualquer forma de ajuste ou acordo de empresas;
+>
+> II - formar acordo, convênio, ajuste ou aliança entre ofertantes, visando:
+>
+> a) à fixação artificial de preços ou quantidades vendidas ou produzidas;
+>
+> b) ao controle regionalizado do mercado por empresa ou grupo de empresas;
+>
+> c) ao controle, em detrimento da concorrência, de rede de distribuição ou de fornecedores.
+>
+> Pena - reclusão, de 2 (dois) a 5 (cinco) anos e multa.
+>
+> (Os incisos III a VII do art. 4º e os arts. 5º e 6º foram revogados pela Lei nº 12.529/2011).
+
+> [!quote]- Texto literal: Art. 7º da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 7º Constitui crime contra as relações de consumo:
+>
+> I - favorecer ou preferir, sem justa causa, comprador ou freguês, ressalvados os sistemas de entrega ao consumo por intermédio de distribuidores ou revendedores;
+>
+> II - vender ou expor à venda mercadoria cuja embalagem, tipo, especificação, peso ou composição esteja em desacordo com as prescrições legais, ou que não corresponda à respectiva classificação oficial;
+>
+> III - misturar gêneros e mercadorias de espécies diferentes, para vendê-los ou expô-los à venda como puros; misturar gêneros e mercadorias de qualidades desiguais para vendê-los ou expô-los à venda por preço estabelecido para os demais mais alto custo;
+>
+> IV - fraudar preços por meio de:
+>
+> a) alteração, sem modificação essencial ou de qualidade, de elementos tais como denominação, sinal externo, marca, embalagem, especificação técnica, descrição, volume, peso, pintura ou acabamento de bem ou serviço;
+>
+> b) divisão em partes de bem ou serviço, habitualmente oferecido à venda em conjunto;
+>
+> c) junção de bens ou serviços, comumente oferecidos à venda em separado;
+>
+> d) aviso de inclusão de insumo não empregado na produção do bem ou na prestação dos serviços;
+>
+> V - elevar o valor cobrado nas vendas a prazo de bens ou serviços, mediante a exigência de comissão ou de taxa de juros ilegais;
+>
+> VI - sonegar insumos ou bens, recusando-se a vendê-los a quem pretenda comprá-los nas condições publicamente ofertadas, ou retê-los para o fim de especulação;
+>
+> VII - induzir o consumidor ou usuário a erro, por via de indicação ou afirmação falsa ou enganosa sobre a natureza, qualidade do bem ou serviço, utilizando-se de qualquer meio, inclusive a veiculação ou divulgação publicitária;
+>
+> VIII - destruir, inutilizar ou danificar matéria-prima ou mercadoria, com o fim de provocar alta de preço, em proveito próprio ou de terceiros;
+>
+> IX - vender, ter em depósito para vender ou expor à venda ou, de qualquer forma, entregar matéria-prima ou mercadoria, em condições impróprias ao consumo;
+>
+> Pena - detenção, de 2 (dois) a 5 (cinco) anos, ou multa.
+>
+> Parágrafo único. Nas hipóteses dos incisos II, III e IX pune-se a modalidade culposa, reduzindo-se a pena e a detenção de 1/3 (um terço) ou a de multa à quinta parte.
+
+> [!quote]- Texto literal: Arts. 8º e 10 da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 8º Nos crimes definidos nos arts. 1º a 3º desta lei, a pena de multa será fixada entre 10 (dez) e 360 (trezentos e sessenta) dias-multa, conforme seja necessário e suficiente para reprovação e prevenção do crime.
+>
+> Parágrafo único. O dia-multa será fixado pelo juiz em valor não inferior a 14 (quatorze) nem superior a 200 (duzentos) Bônus do Tesouro Nacional BTN.
+>
+> Art. 10. Caso o juiz, considerado o ganho ilícito e a situação econômica do réu, verifique a insuficiência ou excessiva onerosidade das penas pecuniárias previstas nesta lei, poderá diminuí-las até a décima parte ou elevá-las ao décuplo.
+
+> [!quote]- Texto literal: Art. 16 da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
+> Art. 16. Qualquer pessoa poderá provocar a iniciativa do Ministério Público nos crimes descritos nesta lei, fornecendo-lhe por escrito informações sobre o fato e a autoria, bem como indicando o tempo, o lugar e os elementos de convicção.
+>
+> Parágrafo único. Nos crimes previstos nesta Lei, cometidos em quadrilha ou co-autoria, o co-autor ou partícipe que através de confissão espontânea revelar à autoridade policial ou judicial toda a trama delituosa terá a sua pena reduzida de um a dois terços. (Parágrafo incluído pela Lei nº 9.080, de 19.7.1995)
+
+### Sonegação fiscal (Lei 4.729/1965): tipos do art. 1º, penas, aumento para servidor, pessoa jurídica e relação com a Lei 8.137
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Tipos (art. 1º):** constitui crime de sonegação fiscal: I - prestar declaração falsa ou omitir informação devida a agentes das pessoas jurídicas de direito público interno, com a intenção de eximir-se do pagamento de tributos; II - inserir elementos inexatos ou omitir rendimentos ou operações em documentos ou livros exigidos pelas leis fiscais, com a intenção de exonerar-se do pagamento; III - alterar faturas e documentos de operações mercantis com o propósito de fraudar a Fazenda Pública; IV - fornecer ou emitir **documentos graciosos** ou majorar despesas para obter dedução de tributos; V - exigir, pagar ou receber percentagem sobre a parcela dedutível ou deduzida do imposto de renda como incentivo fiscal (incluído pela Lei 5.569/1969).
+- **Pena (art. 1º):** <mark style="background:#fff88f">detenção, de 6 meses a 2 anos, e multa de 2 a 5 vezes o valor do tributo</mark>.
+  - § 1º: <mark style="background:#fff88f">criminoso primário → só multa de 10 vezes o valor do tributo</mark>.
+  - § 2º: agente que se prevalece do cargo público → aumento de **1/6**.
+  - § 3º: <mark style="background:#fff88f">funcionário com atribuição de verificação, lançamento ou fiscalização de tributos que concorre para o crime → aumento de 1/3</mark>, com **abertura obrigatória** de processo administrativo.
+- **Extinção da punibilidade (art. 2º):** recolher o tributo devido **antes de ter início, na esfera administrativa, a ação fiscal própria**. O parágrafo único (sonegação anterior à lei) foi revogado pela Lei 8.383/1991.
+- **Só esta lei define sonegação (art. 3º):** "Sòmente os atos definidos nesta Lei poderão constituir crime de sonegação fiscal."
+- **Multa como receita (art. 4º):** é recolhida integralmente como receita pública extraordinária.
+- **Pessoa jurídica (art. 6º):** a responsabilidade penal é de todos os que, ligados a ela de modo permanente ou eventual, direta ou indiretamente, praticaram ou concorreram para a sonegação. É responsabilidade de quem participou, não responsabilidade penal objetiva (PDF 25, p. 6).
+- **Remessa ao MP (art. 7º):** a autoridade administrativa que souber do crime, sob pena de responsabilidade, remete ao Ministério Público os elementos comprobatórios; se bastarem, o MP oferece denúncia desde logo (§ 1º); se faltar algo, requisita na forma do CPP (§ 2º).
+- **Outros artigos:** o art. 5º reescreveu os §§ 1º e 2º do art. 334 do CP (descaminho), texto hoje substituído pela redação da Lei 13.008/2014 (CP compilado da inbox; ver o heading de descaminho); o art. 8º manda aplicar o CP e o CPP no resto; o art. 9º (lançamento por sinais exteriores de riqueza) foi revogado pela Lei 8.021/1990, mas o parágrafo único, incluído pela Lei 4.862/1965, segue no texto do Planalto (servidor que, de má-fé ou sem elementos, lança imposto indevido é passível de demissão); vigência 60 dias após a publicação (art. 11).
+- Classificação e vigência (doutrina, sem lastro em lei, segundo `25. Lei 4.729 - Define o crime de so.md`, p. 4–5): a **doutrina majoritária entende que a Lei 4.729 foi revogada tacitamente pela Lei 8.137/1990**; o PDF diz ainda que os tipos são de menor potencial ofensivo e que a tentativa "ao que parece não é punível" no inciso I. O Planalto não traz nota de revogação dos arts. 1º a 8º.
+- ⚠️ Erros do PDF 25 (p. 3–5): chama a lei de "Lei nº 4.769/1965"; diz multa "de duas **e** cinco vezes" (a lei diz "de duas **a** cinco"); omite o inciso V do art. 1º e o art. 2º.
+
+> [!tip]- Lupa: Lei 4.729 × Lei 8.137, art. 2º
+> **A ideia em uma frase:** as duas punem a declaração falsa e a fraude em livro ou documento com detenção de 6 meses a 2 anos, mas a Lei 4.729 mede a multa pelo valor do tributo e tem regras próprias para primário e servidor.
+>
+> | Ponto | Lei 4.729/1965, art. 1º | Lei 8.137/1990, art. 2º |
+> |---|---|---|
+> | Pena | detenção de 6 meses a 2 anos | detenção de 6 meses a 2 anos |
+> | Multa | 2 a 5 vezes o valor do tributo | 10 a 360 dias-multa (art. 8º) |
+> | Réu primário | só multa de 10 vezes o tributo (§ 1º) | sem regra própria |
+> | Servidor | +1/6 se se prevalece do cargo; +1/3 se é do fisco e concorre (§§ 2º e 3º) | +1/3 até a metade se cometido por servidor no exercício das funções (art. 12, II) |
+> | Pagamento | extingue antes do início da ação fiscal (art. 2º) | regime da Lei 10.684 e da Lei 9.249 (heading de extinção da punibilidade) |
+>
+> **O passo a passo:** se a questão citar "sonegação fiscal" com multa em múltiplos do tributo, primário punido só com multa ou aumento de 1/6, é a Lei 4.729. Se falar em dias-multa, aumento de 1/3 até a metade ou SV 24, é a Lei 8.137.
+>
+> **O erro clássico:** trocar o aumento do § 2º (1/6, cargo público em geral) pelo do § 3º (1/3, servidor do fisco que concorre) e esquecer que o primário fica **só** com a multa.
+
+> [!info]- Ponte
+> - [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]: os tipos que, segundo a doutrina citada no PDF, absorveram a sonegação da Lei 4.729.
+> - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: o regime atual de extinção pelo pagamento, que convive com o art. 2º desta lei.
+> - [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]: o art. 334 que o art. 5º desta lei alterou em 1965.
+> - [[02 - Crimes contra a Ordem Tributária e Sonegação (Leis 8.137-1990 e 4.729-1965)]]: a ficha RFB/FGV.
+
+> [!quote]- Texto literal: Arts. 1º a 3º, 6º e 7º da Lei 4.729/1965 (Planalto, inbox: Lei 4.729-1965 (Planalto).txt)
+> Art 1º Constitui crime de sonegação fiscal: (Vide Decreto-Lei nº 1.060, de 1969)
+>
+> I - prestar declaração falsa ou omitir, total ou parcialmente, informação que deva ser produzida a agentes das pessoas jurídicas de direito público interno, com a intenção de eximir-se, total ou parcialmente, do pagamento de tributos, taxas e quaisquer adicionais devidos por lei;
+>
+> II - inserir elementos inexatos ou omitir, rendimentos ou operações de qualquer natureza em documentos ou livros exigidos pelas leis fiscais, com a intenção de exonerar-se do pagamento de tributos devidos à Fazenda Pública;
+>
+> III - alterar faturas e quaisquer documentos relativos a operações mercantis com o propósito de fraudar a Fazenda Pública;
+>
+> IV - fornecer ou emitir documentos graciosos ou alterar despesas, majorando-as, com o objetivo de obter dedução de tributos devidos à Fazenda Pública, sem prejuízo das sanções administrativas cabíveis.
+>
+> V - Exigir, pagar ou receber, para si ou para o contribuinte beneficiário da paga, qualquer percentagem sôbre a parcela dedutível ou deduzida do impôsto sôbre a renda como incentivo fiscal. (Incluído pela Lei nº 5.569, de 1969)
+>
+> Pena: Detenção, de seis meses a dois anos, e multa de duas a cinco vêzes o valor do tributo.
+>
+> § 1º Quando se tratar de criminoso primário, a pena será reduzida à multa de 10 (dez) vêzes o valor do tributo.
+>
+> § 2º Se o agente cometer o crime prevalecendo-se do cargo público que exerce, a pena será aumentada da sexta parte.
+>
+> § 3º O funcionário público com atribuições de verificação, lançamento ou fiscalização de tributos, que concorrer para a prática do crime de sonegação fiscal, será punido com a pena dêste artigo aumentada da têrça parte, com a abertura obrigatória do competente processo administrativo.
+>
+> Art 2º Extingue-se a punibilidade dos crimes previstos nesta Lei quando o agente promover o recolhimento do tributo devido, antes de ter início, na esfera administrativa, a ação fiscal própria. (Vide Decreto-Lei nº 94, de 1966) (Vide Lei nº 5.498, de 1968) (Vide Decreto-Lei nº 1.650, de 1978)
+>
+> Parágrafo único. Não será punida com as penas cominadas nos arts. 1º e 6º a sonegação fiscal anterior à vigência desta Lei. (Revogado pela Lei nº 8.383, de 1991)
+>
+> Art 3º Sòmente os atos definidos nesta Lei poderão constituir crime de sonegação fiscal.
+>
+> Art 6º Quando se trata de pessoa jurídica, a responsabilidade penal pelas infrações previstas nesta Lei será de todos os que, direta ou indiretamente ligados à mesma, de modo permanente ou eventual, tenham praticado ou concorrido para a prática da sonegação fiscal.
+>
+> Art 7º As autoridades administrativas que tiverem conhecimento de crime previsto nesta Lei, inclusive em autos e papéis que conhecerem, sob pena de responsabilidade, remeterão ao Ministério Público os elementos comprobatórios da infração, para instrução do procedimento criminal cabível.
+>
+> § 1º Se os elementos comprobatórios forem suficientes, o Ministério Público oferecerá, desde logo, denúncia.
+>
+> § 2º Sendo necessários esclarecimentos, documentos ou diligências complementares, o Ministério Público os requisitará, na forma estabelecida no Código de Processo Penal.
+
+
 # Bloco A
  
 ## -Princípios
@@ -2581,537 +3112,6 @@ Os crimes funcionais (CP, Título XI, Capítulo I, até o art. 327) são, em reg
 > Art. 356 - Inutilizar, total ou parcialmente, ou deixar de restituir autos, documento ou objeto de valor probatório, que recebeu na qualidade de advogado ou procurador:
 >
 > Pena - detenção, de seis meses a três anos, e multa.
-
-## - Crimes contra a Ordem Tributária
-- [ ] status [dom:: 1] [peso:: 2]
-
-### Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 4]
-
-- **Art. 1º (crimes materiais, salvo inciso V):** <mark style="background:#fff88f">suprimir ou reduzir tributo, ou contribuição social e qualquer acessório</mark>, mediante conduta prevista nos incisos I a V → reclusão de 2 a 5 anos, e multa. Parágrafo único: a falta de atendimento de exigência da autoridade, no prazo de 10 dias (conversível em horas pela complexidade), caracteriza a infração do inciso V.
-- ⚠️ <mark style="background:#fff88f">Súmula Vinculante 24 do STF</mark>: "<mark class="prova" style="background:rgba(0,170,170,0.28)">Não se tipifica crime material contra a ordem tributária</mark>, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, <mark style="background:rgba(255,0,0,0.25)">antes do lançamento definitivo do tributo</mark>." A tipificação depende do encerramento do processo administrativo fiscal com decisão definitiva. É a mesma lógica da SV 24 que o Tema 1166 estendeu ao art. 168-A. O inciso V (negar nota fiscal) e <mark style="background:rgba(255,0,0,0.25)">todos os incisos do art. 2º são crimes formais</mark> e <mark style="background:rgba(255,0,0,0.25)">independem de lançamento definitivo</mark>.
-- **Art. 2º (crimes formais):** condutas da mesma natureza com pena de detenção de 6 meses a 2 anos, e multa: I - prestar declaração falsa ou omitir rendas/bens para eximir-se de tributo; <mark style="background:rgba(255,0,0,0.25)">II - deixar de recolher tributo descontado ou cobrado</mark> na qualidade de sujeito passivo; III - exigir/receber percentagem sobre incentivo fiscal; IV - aplicar incentivo fiscal em desacordo; V - utilizar/divulgar programa com contabilidade paralela ("caixa dois").
-- **Causas de aumento de pena (art. 12):** as penas dos arts. 1º e 2º podem ser aumentadas de **1/3 (um terço) até a metade** se o crime: I - ocasionar grave dano à coletividade; II - for cometido por servidor público no exercício de suas funções; III - for praticado em serviços ou comércio de bens essenciais à vida ou à saúde; IV - envolver bens alcançados pelas imunidades do art. 150, VI, da CF (inciso IV incluído pela LC 224/2025). Embora a rubrica da lei use o termo "agravar", a doutrina o trata como causa especial de aumento em razão da fração prevista (doutrina, sem lastro em lei).
-- Classificação (doutrina, sem lastro em lei): os crimes do art. 1º, I a IV, são materiais (exigem o resultado naturalístico supressão/redução) e admitem tentativa; o art. 1º, V, e os do art. 2º são formais (consumam-se com a própria conduta).
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q31 (gab. C · oficial)
-> **Trecho usado:** "Não se tipifica crime material contra a ordem tributária"
-> **Como cobrou:** jurisprudência — Crimes contra a ordem tributária (incorreta); a certa é "(C) O delito de apropriação indébita tributária consiste em o contribuinte deixar de recolher, no prazo legal, valor de tributo ou de contribuição social, descontado ou cobrado, na qualidade de sujeito passivo de obrigaçã…"
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q31]]
-
-> [!tip]- Lupa de prova: Crimes contra a ordem tributária (incorreta)
-> **O padrão:** a FGV cobrou por jurisprudência (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 2 prova(s) de outras bancas e tem 5 entrada(s) suas no caderno de erros.
-> **A armadilha:** **(A)** traz o limite de R$ 20 mil do STJ; **(B)** o art. 1º, III, é material; **(D)** é o crime funcional do art. 3º, III; **(E)** é a SV 24.
-> **Como resolver:** volte ao trecho da nota: "Não se tipifica crime material contra a ordem tributária".
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q50 (gab. B · preliminar)
-> **Trecho usado:** "⚠️ Súmula Vinculante 24 do STF: "Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei…"
-> **Como cobrou:** jurisprudência — caso longo com omissão de vendas, nota não emitida e ICMS não recolhido; a certa é a (B), que junta SV 24, art. 1º, V, formal e contumácia no art. 2º, II
-> **Lastro:** PDF p. 14 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q50]]
-
-> [!example]- Prova anterior: FGV 2024 · MP-GO (Promotor de Justiça Substituto) · TEC `4001517807` (gab. A)
-> **Trecho usado:** art. 1º, V (negar nota fiscal) e art. 12, III (bens essenciais à vida ou à saúde).
-> **Como cobrou:** caso curto: o dono da loja nega a nota fiscal de bens essenciais à saúde e "comemora" o tributo suprimido; a certa é a (A): crime do art. 1º, V, com **causa de aumento** (não agravante) do art. 12, III, e **sem** exigir o lançamento definitivo. Os distratores trocam "causa de aumento" por "agravante" e condicionam o crime à SV 24.
-> **Lastro:** `24. Crimes contra a ordem Tributária.md` (RFB, Estratégia), p. 17–18. O comentário do PDF cita o STF, HC 96.200/PR, para dispensar o lançamento definitivo no inciso V (julgado fora do cofre; a SV 24 só alcança os incisos I a IV).
-
-| Inciso | Art. 1º — reclusão de 2 a 5 anos, e multa (material, salvo V) | Art. 2º — detenção de 6 meses a 2 anos, e multa (formal) |
-| --- | --- | --- |
-| I | Omitir informação ou prestar declaração falsa às autoridades fazendárias | Declaração falsa ou omissão sobre rendas, bens ou fatos, para eximir-se de tributo |
-| II | Fraudar fiscalização inserindo elementos inexatos ou omitindo operação em documento ou livro fiscal | Deixar de recolher, no prazo legal, tributo descontado ou cobrado na qualidade de sujeito passivo |
-| III | Falsificar ou alterar nota fiscal, fatura, duplicata, nota de venda ou documento de operação | Exigir, pagar ou receber percentagem sobre parcela dedutível como incentivo fiscal |
-| IV | Elaborar, distribuir, fornecer, emitir ou utilizar documento que saiba ou deva saber falso ou inexato | Deixar de aplicar, ou aplicar em desacordo, incentivo fiscal liberado por órgão de desenvolvimento |
-| V | Negar ou deixar de fornecer nota fiscal obrigatória, ou fornecê-la em desacordo (**crime formal**) | Utilizar ou divulgar programa que permita ter informação contábil diversa da fornecida à Fazenda ("caixa dois") |
-
-> [!tip]- Lupa: crime material × crime formal e o momento da consumação
-> **A ideia em uma frase:** só exige lançamento definitivo o crime cujo resultado é a efetiva supressão do tributo (art. 1º, I a IV); as condutas formais (art. 1º, V e todo o art. 2º) consumam-se com a prática do ato fraudulento.
->
-> **O passo a passo:** (1) examine o tipo: incisos I a IV do art. 1º exigem supressão/redução → crime material, aplicação estrita da SV 24; (2) o marco consumativo na SV 24 é a **decisão administrativa final definitiva**, e não a lavratura do auto de infração, a notificação ou a posterior inscrição em dívida ativa; (3) se a conduta for negar nota (art. 1º, V) ou qualquer conduta do art. 2º, o crime é formal e independe de qualquer lançamento; (4) verifique causas de aumento do art. 12 (1/3 a 1/2), inclusive a novel hipótese de bens imunes (LC 224/2025).
->
-> *Exemplo ilustrativo (sem lastro):* fiscal lavra auto de infração em 10/03; contribuinte impugna administrativamente; processo administrativo se encerra definitivamente em 15/10 mantendo o crédito. A tipificação do crime material (art. 1º, I a IV) ocorre em 15/10 (SV 24), e não em 10/03.
->
-> **O erro clássico:** achar que todo o art. 1º depende de lançamento (o inciso V é formal) ou confundir a data do auto de infração com a data da decisão administrativa definitiva.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (AFRE, Específicos) · Q44 (gab. A · preliminar)
-> **Diagnóstico:** a questão traz linha do tempo com lavratura do auto, notificação, impugnação, decisão administrativa definitiva e inscrição em dívida ativa, pedindo o momento da tipificação do crime material contra a ordem tributária. O gabarito aplica a SV 24 do STF: tipifica-se na data da **decisão administrativa definitiva** que encerra a discussão. As demais datas funcionam como distratores.
-> **Padrão:** visto em 1 prova; aplicação direta da SV 24.
-> **Lastro:** [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q44]]; Súmula Vinculante 24 do STF.
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q61 (gab. C · oficial)
-> **Trecho usado:** "Crime doloso (art. 18, I): o agente quis o resultado ou assumiu o risco de produzi-lo. A doutrina chama a primeira hipótese de dolo direto…"
-> **Como cobrou:** conceito — Dolo nos crimes dos arts. 1º e 2º da Lei 8.137; a certa é "(C) se ele quiser ou assumir o risco de produzir o resultado da supressão ou de redução do tributo."
-> **Lastro:** PDF p. 16 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q61]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q64 (gab. C · oficial)
-> **Trecho usado:** "⚠️ Súmula Vinculante 24 do STF: "Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei…"
-> **Como cobrou:** jurisprudência — Denúncia só após o lançamento definitivo; a certa é "(C) Antônio pode ser denunciado pelo Ministério Público só quando houver lançamento definitivo do tributo."
-> **Lastro:** PDF p. 17 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q64]]
-
-> [!tip]- Lupa de prova: Dolo e lançamento definitivo
-> **O padrão:** A FGV cobra o elemento subjetivo (dolo direto ou eventual, sem forma culposa) e o momento da denúncia (SV 24). (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** 'só se quiser o resultado' (exclui o dolo eventual) e 'pode ser denunciado a qualquer tempo' com recurso administrativo pendente.
-> **Como resolver:** Dolo = quis ou assumiu o risco (art. 18, I, do CP); crime material do art. 1º só depois do lançamento definitivo (SV 24).
-
-> [!warning]- Pendência: jurisprudência fora do cofre
-> - ✅ **STJ HC 399.109/SC** (conferido em 13/12/2026 no PDF 24 de Direito Tributário do Estratégia RFB, p. 5): "A conduta de não recolher ICMS em operações próprias ou em substituição tributária enquadra-se formalmente no tipo previsto no art. 2º, II, da Lei n. 8.137/1990 (apropriação indébita tributária), desde que comprovado o dolo." (3ª Seção, rel. Min. Rogerio Schietti Cruz, j. 22/08/2018).
-> - **STF RHC 163.334/SC (contumácia e dolo de apropriação):** a tese que a Q31 da RFB 2023 cobrou não está em fonte do cofre; o site do STF recusou o acesso automático em 13/12/2026.
-> - **Absorção do falso pelo crime tributário:** a tese de que o recibo médico ou documento falso usado unicamente para a fraude fiscal é absorvido pelo crime tributário depende de jurisprudência dos Tribunais Superiores fora do cofre.
-> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
-
-> [!info]- Ponte
-> - [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q44]]: crime material tributário e lançamento definitivo (SV 24).
-> - [[P2 - Direito Tributário#Lançamento]]: o lançamento definitivo que a SV 24 exige é o do CTN.
-> - [[2026-09-12 Penal]] e [[2026-09-14 Penal]]: errou "Jurisprudência sobre a Lei nº 8.137/1990" nos dois dias.
-> - [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]]: o recibo médico falso usado só para reduzir o IRPF é absorvido pelo crime tributário.
-> - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: o quadro do parcelamento e extinção pelo pagamento integral (Lei 10.684 e LC 225/2026).
-
-> [!quote]- Texto literal: Arts. 1º e 2º da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
-> Art. 1º Constitui crime contra a ordem tributária suprimir ou reduzir tributo, ou contribuição social e qualquer acessório, mediante as seguintes condutas: (Vide Lei nº 9.964, de 10.4.2000)
->
-> I - omitir informação, ou prestar declaração falsa às autoridades fazendárias;
->
-> II - fraudar a fiscalização tributária, inserindo elementos inexatos, ou omitindo operação de qualquer natureza, em documento ou livro exigido pela lei fiscal;
->
-> III - falsificar ou alterar nota fiscal, fatura, duplicata, nota de venda, ou qualquer outro documento relativo à operação tributável;
->
-> IV - elaborar, distribuir, fornecer, emitir ou utilizar documento que saiba ou deva saber falso ou inexato;
->
-> V - negar ou deixar de fornecer, quando obrigatório, nota fiscal ou documento equivalente, relativa a venda de mercadoria ou prestação de serviço, efetivamente realizada, ou fornecê-la em desacordo com a legislação.
->
-> Pena - reclusão de 2 (dois) a 5 (cinco) anos, e multa.
->
-> Parágrafo único. A falta de atendimento da exigência da autoridade, no prazo de 10 (dez) dias, que poderá ser convertido em horas em razão da maior ou menor complexidade da matéria ou da dificuldade quanto ao atendimento da exigência, caracteriza a infração prevista no inciso V.
->
-> Art. 2º Constitui crime da mesma natureza: (Vide Lei nº 9.964, de 10.4.2000)
->
-> I - fazer declaração falsa ou omitir declaração sobre rendas, bens ou fatos, ou empregar outra fraude, para eximir-se, total ou parcialmente, de pagamento de tributo;
->
-> II - deixar de recolher, no prazo legal, valor de tributo ou de contribuição social, descontado ou cobrado, na qualidade de sujeito passivo de obrigação e que deveria recolher aos cofres públicos;
->
-> III - exigir, pagar ou receber, para si ou para o contribuinte beneficiário, qualquer percentagem sobre a parcela dedutível ou deduzida de imposto ou de contribuição como incentivo fiscal;
->
-> IV - deixar de aplicar, ou aplicar em desacordo com o estatuído, incentivo fiscal ou parcelas de imposto liberadas por órgão ou entidade de desenvolvimento;
->
-> V - utilizar ou divulgar programa de processamento de dados que permita ao sujeito passivo da obrigação tributária possuir informação contábil diversa daquela que é, por lei, fornecida à Fazenda Pública.
->
-> Pena - detenção, de 6 (seis) meses a 2 (dois) anos, e multa.
-
-> [!quote]- Texto literal: Súmula Vinculante nº 24 do STF (Planalto / STF)
-> Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei nº 8.137/90, antes do lançamento definitivo do tributo.
-
-> [!quote]- Texto literal: Art. 12 da Lei 8.137/1990 com alteração da LC 224/2025 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
-> Art. 12. São circunstâncias que podem agravar de 1/3 (um terço) até a metade as penas previstas nos arts. 1º, 2º e 4º a 7º:
->
-> I - ocasionar grave dano à coletividade;
->
-> II - ser o crime cometido por servidor público no exercício de suas funções;
->
-> III - ser o crime praticado em relação à prestação de serviços ou ao comércio de bens essenciais à vida ou à saúde.
->
-> IV - ser o crime relacionado a bens alcançados pelas imunidades tributárias dispostas no inciso VI do caput do art. 150 da Constituição Federal. (Incluído pela Lei Complementar nº 224, de 2025) Produção de efeitos
-
-### Crimes funcionais (art. 3º da Lei 8.137 de 1990)
-- [ ] status [dom:: 1] [peso:: 2]
-
-- **Art. 3º (crimes funcionais contra a ordem tributária):** crimes praticados por funcionários públicos, além dos previstos no Código Penal (Título XI, Capítulo I):
-  - I - **extraviar** livro oficial, processo fiscal ou documento sob sua guarda funcional; **sonegá-lo ou inutilizá-lo**, total ou parcialmente, <mark style="background:#fff88f">acarretando pagamento indevido ou inexato de tributo ou contribuição social</mark> → reclusão de 3 a 8 anos, e multa.
-  - II - **exigir, solicitar ou receber**, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida; ou **aceitar promessa** de tal vantagem, <mark style="background:#fff88f">para deixar de lançar ou cobrar tributo ou contribuição social, ou cobrá-los parcialmente</mark> → reclusão de 3 a 8 anos, e multa.
-  - III - **patrocinar**, direta ou indiretamente, interesse privado perante a **administração fazendária**, valendo-se da qualidade de funcionário público → reclusão de 1 a 4 anos, e multa.
-- **Paralelo com o Código Penal:** cada inciso do art. 3º é a versão fazendária de um crime funcional do CP, exigindo elemento funcional/tributário específico:
-  - Inciso I ↔ art. 314 do CP (extravio/sonegação de documento), com o resultado específico: acarretar pagamento indevido ou inexato de tributo.
-  - Inciso II ↔ arts. 316 (concussão) e 317 (corrupção passiva) do CP, com a finalidade específica: para deixar de lançar ou cobrar tributo.
-  - Inciso III ↔ art. 321 do CP (advocacia administrativa), especificando o patrocínio perante a administração fazendária.
-- Princípio da especialidade (doutrina, sem lastro em lei): quando o autor é servidor no exercício de funções fazendárias e o fato envolve a cobrança ou lançamento de tributo, o art. 3º da Lei 8.137 afasta os tipos funcionais genéricos do Código Penal.
-
-| Inciso na Lei 8.137 | Tipo genérico no CP | Elemento específico na Lei 8.137 | Pena na Lei 8.137 |
-| --- | --- | --- | --- |
-| Art. 3º, I | Art. 314 do CP | Exige o resultado: acarretar pagamento indevido ou inexato de tributo | Reclusão, de 3 a 8 anos, e multa |
-| Art. 3º, II | Arts. 316 e 317 do CP | Exige o fim de deixar de lançar ou cobrar tributo, ou cobrá-lo parcialmente | Reclusão, de 3 a 8 anos, e multa |
-| Art. 3º, III | Art. 321 do CP | Exige patrocínio perante a administração fazendária | Reclusão, de 1 a 4 anos, e multa |
-
-> [!info]- Ponte
-> - [[P1 - Penal#Inserção de dados falsos, extravio e emprego irregular de verbas (arts. 313-A a 315 do CP)]]: o art. 3º, I, é o art. 314 do fiscal, com um resultado a mais (pagamento indevido ou inexato de tributo).
-> - [[P1 - Penal#Concussão, excesso de exação e corrupção passiva (arts. 316 e 317 do CP)]]: a versão fazendária, que afasta o CP quando o autor é fiscal (a lupa de lá põe os quatro tipos lado a lado).
-> - [[P1 - Penal#Facilitação de contrabando, prevaricação, condescendência e advocacia administrativa (arts. 318 a 321 do CP)]]: o art. 3º, III, é a advocacia administrativa perante a administração fazendária.
-
-> [!quote]- Texto literal: Art. 3º da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
-> Art. 3º Constitui crime funcional contra a ordem tributária, além dos previstos no Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal (Título XI, Capítulo I):
->
-> I - extraviar livro oficial, processo fiscal ou qualquer documento, de que tenha a guarda em razão da função; sonegá-lo, ou inutilizá-lo, total ou parcialmente, acarretando pagamento indevido ou inexato de tributo ou contribuição social;
->
-> II - exigir, solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de iniciar seu exercício, mas em razão dela, vantagem indevida; ou aceitar promessa de tal vantagem, para deixar de lançar ou cobrar tributo ou contribuição social, ou cobrá-los parcialmente. Pena - reclusão, de 3 (três) a 8 (oito) anos, e multa.
->
-> III - patrocinar, direta ou indiretamente, interesse privado perante a administração fazendária, valendo-se da qualidade de funcionário público. Pena - reclusão, de 1 (um) a 4 (quatro) anos, e multa.
-
-### Concurso de pessoas (art. 11 da Lei 8.137 de 1990)
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
-
-- **Art. 11:** quem, de qualquer modo, inclusive por meio de pessoa jurídica, concorre para os crimes definidos na lei incide nas penas a estes cominadas, <mark style="background:#fff88f">na medida de sua culpabilidade</mark>.
-- **Parágrafo único:** quando a venda ao consumidor for efetuada por sistema de entrega ao consumo ou por intermédio de outro em que o preço ao consumidor é estabelecido ou sugerido pelo fabricante ou concedente, o ato por este praticado **não alcança o distribuidor ou revendedor**.
-- <mark style="background:#fff88f">Imputação subjetiva e exigência de dolo</mark> (doutrina, sem lastro em lei): para a responsabilização em concurso de pessoas é indispensável a comprovação do **dolo** (consciência e vontade de fraudar o Fisco ou colaborar na supressão). <mark style="background:rgba(255,0,0,0.25)">Não responde quem atua como mero executor de ordens rotineiras sem conhecimento da fraude</mark> (ausência de dolo). A obtenção de vantagem econômica direta não é requisito de tipicidade para a coautoria ou participação.
-
-> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q25 (gab. A · oficial)
-> **Diagnóstico:** auditor fiscal constata omissão fraudulenta determinada por administrador e executada por contador com contabilidade paralela, enquanto funcionário operacional apenas arquivava documentos sem conhecer o conteúdo. O gabarito fixa que respondem apenas o administrador e o contador que agiram dolosamente, excluindo o funcionário operacional por ausência de dolo.
-> **Padrão:** visto em 1 prova; cobra critério do dolo no concurso de agentes.
-> **Lastro:** [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q25]]; Art. 11 da Lei 8.137/1990.
-
-> [!info]- Ponte
-> - [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q25]]: a FCC cobrou o concurso de agentes na Lei 8.137, em que responde quem age com dolo.
-> - [[P1 - Penal#- Concurso de crimes]]: as regras gerais de concurso de agentes (art. 29 do CP) complementadas pelo art. 11 da lei especial.
-
-> [!quote]- Texto literal: Art. 11 da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
-> Art. 11. Quem, de qualquer modo, inclusive por meio de pessoa jurídica, concorre para os crimes definidos nesta lei, incide nas penas a estes cominadas, na medida de sua culpabilidade.
->
-> Parágrafo único. Quando a venda ao consumidor for efetuada por sistema de entrega ao consumo ou por intermédio de outro em que o preço ao consumidor é estabelecido ou sugerido pelo fabricante ou concedente, o ato por este praticado não alcança o distribuidor ou revendedor.
-
-### Extinção da punibilidade, parcelamento e devedor contumaz
-- [ ] status [dom:: 1] [peso:: 2]
-
-- **Lei e fonte, em ordem:** (a) CP, art. 168-A, § 2º, e art. 337-A, § 1º (extinção antes da ação fiscal; texto na seção dos crimes previdenciários); (b) Lei 8.137/1990, art. 14 (revogado) e art. 15; (c) Lei 10.684/2003, art. 9º; (d) Lei Complementar 225/2026.
-- Histórico: o art. 14 da Lei 8.137 extinguia a punibilidade dos crimes dos arts. 1º a 3º pelo pagamento antes do recebimento da denúncia, e o Planalto o anota como **revogado pela Lei 8.383/1991**. O Planalto também anota "Vide Lei nº 9.249, de 1995" no cabeçalho da Lei 8.137 e "Vide Lei nº 9.964, de 10.4.2000" nos arts. 1º e 2º; o texto dessas leis não está no cofre (ver pendência).
-- Lei 10.684/2003, art. 9º: <mark style="background:#fff88f">o parcelamento suspende a pretensão punitiva</mark> dos crimes dos arts. 1º e 2º da Lei 8.137 e dos arts. 168-A e 337-A do CP, enquanto a pessoa jurídica relacionada com o agente estiver no parcelamento; a prescrição criminal não corre nesse período (§ 1º). <mark style="background:#fff88f">O pagamento integral dos débitos de tributos e contribuições sociais, inclusive acessórios, extingue a punibilidade</mark> (§ 2º). O texto do § 2º não fixa prazo-limite para o pagamento (ver pendência).
-- ⚠️ **LC 225/2026 (devedor contumaz):** <mark style="background:#fff88f">a suspensão e a extinção não se aplicam ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin</mark>; deixar de ser contumaz depois não afasta a vedação quanto aos atos do período em que o era. Vale para o art. 9º, §§ 3º e 4º, da Lei 10.684 e para os §§ 5º e 6º dos arts. 168-A e 337-A do CP (LC 225, arts. 53 e 49).
-- Conceito (art. 11 da LC 225): devedor contumaz é o sujeito passivo "cujo comportamento fiscal se caracteriza pela inadimplência substancial, reiterada e injustificada de tributos". **Substancial:** em âmbito federal, créditos em situação irregular de R$ 15.000.000,00 ou mais e mais de 100% do patrimônio conhecido; estados, DF e municípios podem fixar valores por lei própria. **Reiterada:** pelo menos 4 períodos de apuração consecutivos, ou 6 alternados, em 12 meses. **Injustificada:** ausência de motivos objetivos que afastem a contumácia. Para os efeitos penais, o texto das leis exige a **decisão administrativa definitiva** e a **inscrição no Cadin**, e não apenas preencher os critérios.
-- A LC 225 foi publicada em 8/01/2026 (DOU de 9/01/2026, conforme o rodapé do Planalto); os arts. 48 a 53 entram em vigor na publicação, e só os programas Confia, Sintonia e os selos têm 90 dias (art. 58).
-- Ação penal: os crimes da Lei 8.137 são de ação penal pública (art. 15 da lei, com remissão ao art. 100 do CP). A regra de quando a representação fiscal vai ao MP está na pendência.
-
-**O que o pagamento faz em cada crime:**
-
-| Crime | Conduta do agente | Efeito | Dispositivo |
-| --- | --- | --- | --- |
-| Lei 8.137, arts. 1º e 2º | Parcelamento (da pessoa jurídica relacionada) | Suspende a pretensão punitiva e a prescrição | Lei 10.684, art. 9º, caput e § 1º |
-| Lei 8.137, arts. 1º e 2º | Pagamento integral | Extingue a punibilidade (prazo-limite: ver pendência) | Lei 10.684, art. 9º, § 2º |
-| Art. 168-A | Declarar, confessar e pagar, antes da ação fiscal | Extingue | CP, art. 168-A, § 2º |
-| Art. 168-A | Pagamento integral depois do início da ação | Extingue, pelo § 2º do art. 9º da Lei 10.684 (que lista o art. 168-A) | Lei 10.684, art. 9º, § 2º |
-| Art. 337-A | Declarar e confessar, sem pagar, antes da ação fiscal | Extingue | CP, art. 337-A, § 1º |
-| Todos acima | Agente declarado devedor contumaz e inscrito no Cadin | Não há extinção nem suspensão | CP 168-A §§ 5º e 6º e 337-A §§ 5º e 6º; Lei 10.684, art. 9º, §§ 3º e 4º |
-| Descaminho (art. 334) | Pagar ou parcelar | Nenhuma norma do quadro o alcança: o art. 9º só lista a Lei 8.137 (arts. 1º e 2º) e os arts. 168-A e 337-A. Que não extingue é orientação do STJ, em pendência | Ver [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]] |
-
-**Onde a LC 225 inseriu a vedação:**
-
-| Lei alterada | Dispositivo | O que a LC 225 fez |
-| --- | --- | --- |
-| Código Penal | Arts. 168-A (§§ 5º e 6º) e 337-A (§§ 5º e 6º); LC 225, art. 49 | Tira a extinção do § 2º e do § 1º do agente contumaz |
-| Lei 10.684/2003 | Art. 9º, §§ 3º e 4º; LC 225, art. 53 | Tira a suspensão e a extinção do agente contumaz |
-| Lei 9.249/1995 | Art. 34, §§ 3º e 4º; LC 225, art. 50 | Tira do agente contumaz a extinção "de que trata o caput" (texto do caput fora do cofre) |
-| Lei 9.430/1996 | Art. 83, §§ 5º e 7º; LC 225, art. 51 | Afasta os §§ 1º a 4º nas hipóteses de vedação legal de parcelamento e ao agente contumaz (os §§ 1º a 4º estão fora do cofre) |
-| Lei 10.522/2002 | Art. 2º, VI e § 10; LC 225, art. 48 | Prevê a inclusão no Cadin dos enquadrados como devedores contumazes (texto parcial; o caput está fora do cofre) |
-
-> [!tip]- Lupa: a linha do tempo da extinção
-> **A ideia em uma frase:** nos crimes tributários e previdenciários materiais o Estado prefere receber a punir, por isso pagar apaga o crime; no descaminho nenhuma dessas normas se aplica.
->
-> **O passo a passo:** (1) identifique o crime; (2) veja o momento: antes do início da ação fiscal, o art. 168-A exige declarar, confessar e pagar, e o art. 337-A se contenta em declarar e confessar; depois disso, vale a Lei 10.684 (parcelou → suspende; pagou tudo → extingue); (3) verifique se o agente foi declarado devedor contumaz e inscrito no Cadin: se foi, não há extinção, mesmo que depois deixe de sê-lo. *Exemplo ilustrativo (sem lastro):* a empresa parcela o ICMS sonegado depois da denúncia → o processo fica suspenso enquanto ela paga; quitado, extingue-se a punibilidade; se ela fosse devedora contumaz declarada, não haveria extinção.
->
-> **O erro clássico:** dizer que o art. 337-A, § 1º, exige pagamento (basta declarar e confessar antes da ação fiscal) e estender a extinção pelo pagamento ao descaminho.
-
-> [!warning]- Pendência: leis e jurisprudência fora do cofre
-> - **Prazo-limite do pagamento:** o § 2º do art. 9º da Lei 10.684 não fixa limite. A versão anterior registrava duas leituras do STJ: pagamento até o trânsito em julgado (tese 10 da ed. 87 da Jurisprudência em Teses) e pagamento até mesmo depois (HC 362.478). Os dois itens não estão no cofre; conferir antes de usar em prova.
-> - **Lei 9.249/1995 (art. 34) e Lei 9.964/2000 (Refis):** a versão anterior dizia que a Lei 9.249 restabeleceu a extinção pelo pagamento antes do recebimento da denúncia e que, no Refis, a pretensão fica suspensa se a pessoa jurídica entrou antes do recebimento da denúncia. Os textos não estão no cofre; só a anotação "Vide" do Planalto na Lei 8.137.
-> - **Lei 8.383/1991:** o Planalto anota que ela revogou o art. 14 da Lei 8.137; o texto da lei não está no cofre.
-> - **Lei 9.430/1996 (art. 83):** a versão anterior dizia que a representação fiscal para fins penais vai ao MP quando há constituição definitiva do crédito. O caput e os §§ 1º a 4º do art. 83 não estão no cofre; só os §§ 5º e 7º, na LC 225.
-> - **Descaminho:** a versão anterior dizia que, sendo crime formal, pagar ou parcelar não extingue a punibilidade; os acórdãos estão na pendência da seção sobre o descaminho.
-> - **Lei 10.522/2002 (Cadin):** o caput do art. 2º não está no cofre.
-> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
-
-> [!info]- Ponte
-> - [[P1 - Penal#Crimes previdenciários (arts. 168-A e 337-A do CP)]]: o texto dos §§ 2º do art. 168-A e 1º do art. 337-A.
-> - [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]: onde o pagamento não extingue.
-> - [[P1 - Penal#Extinção da punibilidade pelo pagamento do tributo]]: o placeholder antigo, que agora aponta para cá.
-
-> [!quote]- Texto literal: Art. 9º da Lei 10.684/2003 (Planalto, PDF da inbox: Lei 10.684-2003 (Planalto).pdf)
-> Art. 9º É suspensa a pretensão punitiva do Estado, referente aos crimes previstos nos arts. 1º e 2o da Lei nº 8.137, de 27 de dezembro de 1990, e nos arts. 168A e 337A do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, durante o período em que a pessoa jurídica relacionada com o agente dos aludidos crimes estiver incluída no regime de parcelamento.
->
-> § 1º A prescrição criminal não corre durante o período de suspensão da pretensão punitiva.
->
-> § 2º Extingue-se a punibilidade dos crimes referidos neste artigo quando a pessoa jurídica relacionada com o agente efetuar o pagamento integral dos débitos oriundos de tributos e contribuições sociais, inclusive acessórios.
->
-> § 3º O disposto neste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002.
->
-> § 4º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 3º deste artigo em relação aos atos praticados no período em que era assim considerado.
-
-> [!quote]- Texto literal: Art. 11, caput e § 2º, da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 11. Para os fins desta Lei Complementar, considera-se devedor contumaz o sujeito passivo cujo comportamento fiscal se caracteriza pela inadimplência substancial, reiterada e injustificada de tributos.
->
-> § 2º Para os fins do disposto no caput deste artigo, considera-se inadimplência:
->
-> I - substancial:
->
-> a) em âmbito federal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos, em âmbito administrativo ou judicial, de valor igual ou superior a R$ 15.000.000,00 (quinze milhões de reais) e equivalente a mais de 100% (cem por cento) do seu patrimônio conhecido, que corresponde ao total do ativo informado no último balanço patrimonial registrado na contabilidade, constante da Escrituração Contábil Fiscal (ECF) ou da Escrituração Contábil Digital (ECD);
->
-> b) em âmbito estadual, distrital e municipal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos conforme previsto em legislação própria, a qual poderá prever valores distintos dos previstos na alínea “a” deste inciso;
->
-> II - reiterada: a manutenção de créditos tributários em situação irregular em, pelo menos, 4 (quatro) períodos de apuração consecutivos, ou em 6 (seis) períodos de apuração alternados, no prazo de 12 (doze) meses;
->
-> III - injustificada: a ausência de motivos objetivos que afastem a configuração da contumácia.
-
-> [!quote]- Texto literal: Arts. 14 e 15 da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
-> Art. 14. Extingue-se a punibilidade dos crimes definidos nos arts. 1º a 3º quando o agente promover o pagamento de tributo ou contribuição social, inclusive acessórios, antes do recebimento da denúncia. (Revogado pela Lei nº 8.383, de 30.12.1991)
->
-> Art. 15. Os crimes previstos nesta lei são de ação penal pública, aplicando-se-lhes o disposto no art. 100 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 - Código Penal.
-
-> [!quote]- Texto literal: Art. 100 do CP (Planalto, compilado, inbox L936)
-> Art. 100 - A ação penal é pública, salvo quando a lei expressamente a declara privativa do ofendido.
->
-> § 1º - A ação pública é promovida pelo Ministério Público, dependendo, quando a lei o exige, de representação do ofendido ou de requisição do Ministro da Justiça.
->
-> § 2º - A ação de iniciativa privada é promovida mediante queixa do ofendido ou de quem tenha qualidade para representá-lo.
->
-> § 3º - A ação de iniciativa privada pode intentar-se nos crimes de ação pública, se o Ministério Público não oferece denúncia no prazo legal.
->
-> § 4º - No caso de morte do ofendido ou de ter sido declarado ausente por decisão judicial, o direito de oferecer queixa ou de prosseguir na ação passa ao cônjuge, ascendente, descendente ou irmão.
-
-### Crimes previdenciários (arts. 168-A e 337-A do CP)
-- [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q63 (gab. B · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Omitir receitas para suprimir contribuição previdenciária; a certa é "(B) sonegação de contribuição previdenciária."
-> **Lastro:** PDF p. 17 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q63]]
-
-- **Art. 168-A (apropriação indébita previdenciária):** <mark style="background:#fff88f">deixar de repassar à previdência social as contribuições recolhidas dos contribuintes</mark>, no prazo e forma legal ou convencional → reclusão de 2 a 5 anos, e multa (anotado no Planalto como incluído pela Lei 9.983/2000). O § 1º aplica as mesmas penas a quem deixa de: I - recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento a segurados ou a terceiros, ou arrecadada do público; II - recolher contribuições devidas que tenham integrado despesas contábeis ou custos de produtos ou serviços; III - pagar benefício devido a segurado cujas cotas ou valores já tenham sido reembolsados à empresa pela previdência social.
-- **Art. 337-A (sonegação de contribuição previdenciária):** <mark style="background:#fff88f">suprimir ou reduzir contribuição social previdenciária e qualquer acessório</mark>, mediante: I - omitir de folha de pagamento ou de documento de informações previsto na legislação previdenciária segurados que prestem serviços; II - deixar de lançar mensalmente nos títulos próprios da contabilidade da empresa as quantias descontadas dos segurados ou devidas pelo empregador ou tomador; III - omitir, total ou parcialmente, receitas ou lucros, remunerações pagas ou creditadas e demais fatos geradores de contribuições previdenciárias → reclusão de 2 a 5 anos, e multa (também anotado como incluído pela Lei 9.983/2000).
-- <mark style="background:#fff88f">Art. 168-A, § 2º: extingue a punibilidade quem, espontaneamente, declara, confessa **e paga** as contribuições e presta as informações devidas, antes do início da ação fiscal. Art. 337-A, § 1º: extingue quem, espontaneamente, declara e confessa e presta as informações, antes do início da ação fiscal, **sem exigência de pagamento**</mark>.
-- Perdão judicial ou só multa: o juiz pode deixar de aplicar a pena ou aplicar só a multa ao agente primário e de bons antecedentes (art. 168-A, § 3º; art. 337-A, § 2º). No art. 168-A, a condição é pagar depois do início da ação fiscal e antes da denúncia, **ou** dever valor igual ou inferior ao mínimo administrativo para ajuizar execução fiscal; o § 4º tira o benefício do parcelamento de valor acima desse mínimo. No art. 337-A, resta só a hipótese do valor mínimo, porque o inciso I do § 2º aparece no Planalto como "(VETADO)".
-- Art. 337-A, §§ 3º e 4º: se o empregador não é pessoa jurídica e a folha mensal não passa de R$ 1.510,00, o juiz **poderá** reduzir a pena de um terço até a metade **ou** aplicar apenas a multa (o texto diz "ou"). O valor é reajustado nas mesmas datas e índices dos benefícios da previdência social.
-- <mark style="background:#fff88f">Devedor contumaz</mark>: os §§ 5º e 6º de cada artigo (anotados como incluídos pela Lei Complementar 225/2026, art. 49) tiram a extinção do § 2º do art. 168-A e do § 1º do art. 337-A do agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadin; deixar de ser contumaz depois não afasta a vedação para os atos do período em que o era. O quadro completo está em [[#Extinção da punibilidade, parcelamento e devedor contumaz]].
-- Classificação (doutrina, sem lastro em lei): o art. 168-A é omissivo próprio, de norma penal em branco quanto ao prazo e à forma, e o art. 337-A, de conduta fraudulenta. Que os dois sejam crimes materiais, que dependam do lançamento definitivo (lógica da SV 24, Tema 1166 do STJ) e que se admita ou não a tentativa é matéria de jurisprudência (ver pendência).
-
-| Ponto | Art. 168-A | Art. 337-A |
-| --- | --- | --- |
-| Verbo | **Deixar de repassar** (ou recolher) o que já foi descontado ou recolhido | **Suprimir ou reduzir** contribuição mediante omissão de segurados, de lançamento ou de receitas |
-| Pena | Reclusão, de 2 a 5 anos, e multa | Reclusão, de 2 a 5 anos, e multa |
-| Extinção antes da ação fiscal | Declarar, confessar **e pagar**, mais as informações (§ 2º) | Declarar e confessar, mais as informações, **sem pagar** (§ 1º) |
-| Perdão ou só multa (§ 3º, no 168-A; § 2º, no 337-A) | Primário e bons antecedentes, e (I) pagou após a ação fiscal e antes da denúncia, ou (II) valor até o mínimo para execução; o § 4º exclui parcelamento acima do mínimo | Primário e bons antecedentes, e valor até o mínimo para execução (o inciso I foi vetado) |
-| Empregador pessoa física pequeno | — | §§ 3º e 4º: folha mensal de até R$ 1.510,00, reduzir de um terço até a metade **ou** só multa |
-| Devedor contumaz | §§ 5º e 6º | §§ 5º e 6º |
-
-> [!tip]- Lupa: 168-A × 337-A × extinção
-> **A ideia em uma frase:** no art. 168-A o dinheiro já foi descontado ou recolhido e não chegou à previdência; no art. 337-A a contribuição foi reduzida ou suprimida porque se omitiu segurado, lançamento ou receita.
->
-> **O passo a passo:** (1) o valor já tinha sido descontado dos segurados ou recolhido do público e não foi repassado? → art. 168-A. (2) A base da contribuição foi escondida (segurado fora da folha, lançamento não feito, receita omitida)? → art. 337-A. (3) Momento: antes da ação fiscal, o art. 168-A exige declarar, confessar e **pagar**, e o art. 337-A se contenta em declarar e confessar. (4) Perdão judicial ou só multa: primário, bons antecedentes e valor até o mínimo da execução fiscal. (5) Em qualquer extinção, veja antes se o agente foi declarado devedor contumaz e está no Cadin: se sim, não há extinção.
->
-> *Exemplo ilustrativo (sem lastro):* uma empresa desconta a contribuição do salário dos empregados e não a repassa → art. 168-A. Outra deixa um empregado fora da folha de pagamento para não recolher sobre o salário dele → art. 337-A.
->
-> **O erro clássico:** dizer que o § 1º do art. 337-A exige pagamento (basta declarar e confessar antes da ação fiscal) e misturar o perdão judicial do § 3º do art. 168-A (um benefício do juiz, sobre a pena) com a extinção da punibilidade do § 2º (que apaga o crime).
-
-> [!warning]- Pendência: jurisprudência fora do cofre
-> - **Consumação e natureza:** a versão anterior registrava o Tema 1166 do STJ, que estende ao art. 168-A a lógica da SV 24 (crime material, com lançamento definitivo), e as teses 8 e 11 da Jurisprudência em Teses (ed. 87 e 81). Sem texto no cofre.
-> - **Tentativa, dolo e sujeito:** teses 7 e 10 da ed. 87 e 10 da ed. 81, e a tese de que o art. 337-A é crime comum que pode ser cometido por prefeito (ed. 81, tese 13). Sem texto no cofre.
-> - **Insignificância:** AgRg no REsp 1.862.853/MG e ed. 220, tese 5, citados para os dois artigos. Sem texto no cofre.
-> - **Falso e absorção:** a versão anterior registrava que o falso usado só para viabilizar o art. 337-A é absorvido por ele (ed. 81, tese 14). Sem texto no cofre.
-> - **Concurso entre os dois crimes:** Tema 1353 do STJ (REsp 2.094.362/SP, julgado em 10/06/2026), citado na versão anterior para negar a continuidade delitiva entre o art. 168-A e o art. 337-A. O acórdão não está no cofre.
-> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
-
-> [!info]- Ponte
-> - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: o quadro do que o pagamento faz em cada crime e a LC 225/2026.
-> - [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]: a mesma lógica da SV 24 que o Tema 1166 estendeu ao art. 168-A.
-> - [[P1 - Penal#Falsidade documental (arts. 296 a 305 do CP)]]: os §§ 3º e 4º do art. 297, o falso previdenciário.
-
-> [!quote]- Texto literal: Arts. 168-A e 337-A do CP (Planalto, compilado, inbox L2204, L4149)
-> Art. 168-A. Deixar de repassar à previdência social as contribuições recolhidas dos contribuintes, no prazo e forma legal ou convencional:
->
-> Pena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
->
-> § 1º Nas mesmas penas incorre quem deixar de:
->
-> I – recolher, no prazo legal, contribuição ou outra importância destinada à previdência social que tenha sido descontada de pagamento efetuado a segurados, a terceiros ou arrecadada do público;
->
-> II – recolher contribuições devidas à previdência social que tenham integrado despesas contábeis ou custos relativos à venda de produtos ou à prestação de serviços;
->
-> III - pagar benefício devido a segurado, quando as respectivas cotas ou valores já tiverem sido reembolsados à empresa pela previdência social.
->
-> § 2º É extinta a punibilidade se o agente, espontaneamente, declara, confessa e efetua o pagamento das contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal.
->
-> § 3º É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que:
->
-> I – tenha promovido, após o início da ação fiscal e antes de oferecida a denúncia, o pagamento da contribuição social previdenciária, inclusive acessórios; ou
->
-> II – o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
->
-> § 4º A faculdade prevista no § 3º deste artigo não se aplica aos casos de parcelamento de contribuições cujo valor, inclusive dos acessórios, seja superior àquele estabelecido, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
->
-> § 5º A extinção de punibilidade de que trata o § 2º deste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002.
->
-> § 6º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 5º deste artigo em relação aos atos praticados no período em que era assim considerado.
->
-> Art. 337-A. Suprimir ou reduzir contribuição social previdenciária e qualquer acessório, mediante as seguintes condutas:
->
-> I – omitir de folha de pagamento da empresa ou de documento de informações previsto pela legislação previdenciária segurados empregado, empresário, trabalhador avulso ou trabalhador autônomo ou a este equiparado que lhe prestem serviços;
->
-> II – deixar de lançar mensalmente nos títulos próprios da contabilidade da empresa as quantias descontadas dos segurados ou as devidas pelo empregador ou pelo tomador de serviços;
->
-> III – omitir, total ou parcialmente, receitas ou lucros auferidos, remunerações pagas ou creditadas e demais fatos geradores de contribuições sociais previdenciárias:
->
-> Pena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
->
-> § 1º É extinta a punibilidade se o agente, espontaneamente, declara e confessa as contribuições, importâncias ou valores e presta as informações devidas à previdência social, na forma definida em lei ou regulamento, antes do início da ação fiscal.
->
-> § 2º É facultado ao juiz deixar de aplicar a pena ou aplicar somente a de multa se o agente for primário e de bons antecedentes, desde que:
->
-> I – (VETADO)
->
-> II – o valor das contribuições devidas, inclusive acessórios, seja igual ou inferior àquele estabelecido pela previdência social, administrativamente, como sendo o mínimo para o ajuizamento de suas execuções fiscais.
->
-> § 3º Se o empregador não é pessoa jurídica e sua folha de pagamento mensal não ultrapassa R$ 1.510,00 (um mil, quinhentos e dez reais), o juiz poderá reduzir a pena de um terço até a metade ou aplicar apenas a de multa.
->
-> § 4º O valor a que se refere o parágrafo anterior será reajustado nas mesmas datas e nos mesmos índices do reajuste dos benefícios da previdência social.
->
-> § 5º A extinção de punibilidade de que trata o § 1º deste artigo não se aplica ao agente declarado devedor contumaz em decisão administrativa definitiva e inscrito no Cadastro Informativo dos créditos não quitados do setor público federal (Cadin), previsto na Lei nº 10.522, de 19 de julho de 2002.
->
-> § 6º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 5º deste artigo em relação aos atos praticados no período em que era assim considerado.
-
-### Multa, delação, ordem econômica e relações de consumo (Lei 8.137 de 1990)
-- [ ] status [dom:: 1] [peso:: 2]
-
-- **Pena de multa (art. 8º):** fixada entre **10 (dez) e 360 (trezentos e sessenta) dias-multa** nos crimes dos arts. 1º a 3º, e o dia-multa é fixado pelo juiz entre **14 e 200 BTN** (Bônus do Tesouro Nacional). Pelo **art. 10**, se o juiz verificar a insuficiência ou excessiva onerosidade das penas pecuniárias em razão do ganho ilícito e da situação econômica do réu, poderá **diminuí-las até a décima parte (1/10) ou elevá-las ao décuplo (10x)**.
-- **Iniciativa e delação premiada (art. 16):** qualquer pessoa pode provocar o Ministério Público por escrito. O parágrafo único prevê causa de diminuição por delação: o coautor ou partícipe que, por confissão espontânea, revelar à autoridade policial ou judicial toda a trama delituosa terá a pena reduzida de **1/3 (um terço) a 2/3 (dois terços)**.
-- **Crimes contra a ordem econômica (art. 4º):** punidos com reclusão de 2 a 5 anos, e multa. Condutas vigentes: I - abusar do poder econômico dominando mercado ou eliminando concorrência por ajuste ou acordo de empresas; II - formar acordo, convênio, ajuste ou aliança entre ofertantes (**cartel**) para fixação artificial de preços ou quantidades, controle regionalizado de mercado ou controle de rede de distribuição ou fornecedores. O Planalto anota que os incisos III a VII e os arts. 5º e 6º foram **revogados pela Lei 12.529/2011** (Lei do CADE). Ação penal pública incondicionada.
-- **Crimes contra as relações de consumo (art. 7º):** nove incisos punidos com detenção de 2 a 5 anos, ou multa (vender mercadoria em desacordo com especificações oficiais, misturar gêneros desiguais, induzir consumidor a erro, mercadoria imprópria ao consumo etc.).
-- ⚠️ <mark style="background:#fff88f">Modalidade culposa restrita (art. 7º, parágrafo único): só os incisos II, III e IX admitem a forma culposa</mark>, reduzindo-se a detenção de 1/3 (um terço) ou a de multa à quinta parte (1/5). Os demais seis incisos são exclusivamente dolosos.
-- Classificação (doutrina, sem lastro em lei): o cartel (art. 4º, II) é classificado pela doutrina como crime formal / de mera conduta; o monopólio por si só não é crime. A exigência de laudo pericial para atestar a impropriedade da mercadoria no art. 7º, IX (não bastando a mera expiração da data de validade) é orientação jurisprudencial (ver pendência).
-
-> [!warning]- Pendência: jurisprudência fora do cofre
-> - **STJ RHC 49.221/SC e RHC 69.692/SC (art. 7º, IX):** a versão anterior registrava que a tipificação de mercadoria imprópria ao consumo exige laudo pericial atestando a impropriedade, não bastando a simples expiração da data de validade. Os acórdãos não estão no cofre; confirmar antes de citar.
-> Confirmar nos sites oficiais antes de citar qualquer item; aqui só ficam como pistas.
-
-> [!info]- Ponte
-> - [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]: as regras gerais dos crimes tributários principais e o cálculo das causas de aumento do art. 12.
-> - [[P1 - Penal#Concurso de pessoas (art. 11 da Lei 8.137 de 1990)]]: a delação premiada do art. 16, parágrafo único, aplicada à coautoria.
-
-> [!quote]- Texto literal: Art. 4º da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
-> Art. 4º Constitui crime contra a ordem econômica:
->
-> I - abusar do poder econômico, dominando o mercado ou eliminando, total ou parcialmente, a concorrência mediante qualquer forma de ajuste ou acordo de empresas;
->
-> II - formar acordo, convênio, ajuste ou aliança entre ofertantes, visando:
->
-> a) à fixação artificial de preços ou quantidades vendidas ou produzidas;
->
-> b) ao controle regionalizado do mercado por empresa ou grupo de empresas;
->
-> c) ao controle, em detrimento da concorrência, de rede de distribuição ou de fornecedores.
->
-> Pena - reclusão, de 2 (dois) a 5 (cinco) anos e multa.
->
-> (Os incisos III a VII do art. 4º e os arts. 5º e 6º foram revogados pela Lei nº 12.529/2011).
-
-> [!quote]- Texto literal: Art. 7º da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
-> Art. 7º Constitui crime contra as relações de consumo:
->
-> I - favorecer ou preferir, sem justa causa, comprador ou freguês, ressalvados os sistemas de entrega ao consumo por intermédio de distribuidores ou revendedores;
->
-> II - vender ou expor à venda mercadoria cuja embalagem, tipo, especificação, peso ou composição esteja em desacordo com as prescrições legais, ou que não corresponda à respectiva classificação oficial;
->
-> III - misturar gêneros e mercadorias de espécies diferentes, para vendê-los ou expô-los à venda como puros; misturar gêneros e mercadorias de qualidades desiguais para vendê-los ou expô-los à venda por preço estabelecido para os demais mais alto custo;
->
-> IV - fraudar preços por meio de:
->
-> a) alteração, sem modificação essencial ou de qualidade, de elementos tais como denominação, sinal externo, marca, embalagem, especificação técnica, descrição, volume, peso, pintura ou acabamento de bem ou serviço;
->
-> b) divisão em partes de bem ou serviço, habitualmente oferecido à venda em conjunto;
->
-> c) junção de bens ou serviços, comumente oferecidos à venda em separado;
->
-> d) aviso de inclusão de insumo não empregado na produção do bem ou na prestação dos serviços;
->
-> V - elevar o valor cobrado nas vendas a prazo de bens ou serviços, mediante a exigência de comissão ou de taxa de juros ilegais;
->
-> VI - sonegar insumos ou bens, recusando-se a vendê-los a quem pretenda comprá-los nas condições publicamente ofertadas, ou retê-los para o fim de especulação;
->
-> VII - induzir o consumidor ou usuário a erro, por via de indicação ou afirmação falsa ou enganosa sobre a natureza, qualidade do bem ou serviço, utilizando-se de qualquer meio, inclusive a veiculação ou divulgação publicitária;
->
-> VIII - destruir, inutilizar ou danificar matéria-prima ou mercadoria, com o fim de provocar alta de preço, em proveito próprio ou de terceiros;
->
-> IX - vender, ter em depósito para vender ou expor à venda ou, de qualquer forma, entregar matéria-prima ou mercadoria, em condições impróprias ao consumo;
->
-> Pena - detenção, de 2 (dois) a 5 (cinco) anos, ou multa.
->
-> Parágrafo único. Nas hipóteses dos incisos II, III e IX pune-se a modalidade culposa, reduzindo-se a pena e a detenção de 1/3 (um terço) ou a de multa à quinta parte.
-
-> [!quote]- Texto literal: Arts. 8º e 10 da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
-> Art. 8º Nos crimes definidos nos arts. 1º a 3º desta lei, a pena de multa será fixada entre 10 (dez) e 360 (trezentos e sessenta) dias-multa, conforme seja necessário e suficiente para reprovação e prevenção do crime.
->
-> Parágrafo único. O dia-multa será fixado pelo juiz em valor não inferior a 14 (quatorze) nem superior a 200 (duzentos) Bônus do Tesouro Nacional BTN.
->
-> Art. 10. Caso o juiz, considerado o ganho ilícito e a situação econômica do réu, verifique a insuficiência ou excessiva onerosidade das penas pecuniárias previstas nesta lei, poderá diminuí-las até a décima parte ou elevá-las ao décuplo.
-
-> [!quote]- Texto literal: Art. 16 da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
-> Art. 16. Qualquer pessoa poderá provocar a iniciativa do Ministério Público nos crimes descritos nesta lei, fornecendo-lhe por escrito informações sobre o fato e a autoria, bem como indicando o tempo, o lugar e os elementos de convicção.
->
-> Parágrafo único. Nos crimes previstos nesta Lei, cometidos em quadrilha ou co-autoria, o co-autor ou partícipe que através de confissão espontânea revelar à autoridade policial ou judicial toda a trama delituosa terá a sua pena reduzida de um a dois terços. (Parágrafo incluído pela Lei nº 9.080, de 19.7.1995)
-
-### Sonegação fiscal (Lei 4.729/1965): tipos do art. 1º, penas, aumento para servidor, pessoa jurídica e relação com a Lei 8.137
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Tipos (art. 1º):** constitui crime de sonegação fiscal: I - prestar declaração falsa ou omitir informação devida a agentes das pessoas jurídicas de direito público interno, com a intenção de eximir-se do pagamento de tributos; II - inserir elementos inexatos ou omitir rendimentos ou operações em documentos ou livros exigidos pelas leis fiscais, com a intenção de exonerar-se do pagamento; III - alterar faturas e documentos de operações mercantis com o propósito de fraudar a Fazenda Pública; IV - fornecer ou emitir **documentos graciosos** ou majorar despesas para obter dedução de tributos; V - exigir, pagar ou receber percentagem sobre a parcela dedutível ou deduzida do imposto de renda como incentivo fiscal (incluído pela Lei 5.569/1969).
-- **Pena (art. 1º):** <mark style="background:#fff88f">detenção, de 6 meses a 2 anos, e multa de 2 a 5 vezes o valor do tributo</mark>.
-  - § 1º: <mark style="background:#fff88f">criminoso primário → só multa de 10 vezes o valor do tributo</mark>.
-  - § 2º: agente que se prevalece do cargo público → aumento de **1/6**.
-  - § 3º: <mark style="background:#fff88f">funcionário com atribuição de verificação, lançamento ou fiscalização de tributos que concorre para o crime → aumento de 1/3</mark>, com **abertura obrigatória** de processo administrativo.
-- **Extinção da punibilidade (art. 2º):** recolher o tributo devido **antes de ter início, na esfera administrativa, a ação fiscal própria**. O parágrafo único (sonegação anterior à lei) foi revogado pela Lei 8.383/1991.
-- **Só esta lei define sonegação (art. 3º):** "Sòmente os atos definidos nesta Lei poderão constituir crime de sonegação fiscal."
-- **Multa como receita (art. 4º):** é recolhida integralmente como receita pública extraordinária.
-- **Pessoa jurídica (art. 6º):** a responsabilidade penal é de todos os que, ligados a ela de modo permanente ou eventual, direta ou indiretamente, praticaram ou concorreram para a sonegação. É responsabilidade de quem participou, não responsabilidade penal objetiva (PDF 25, p. 6).
-- **Remessa ao MP (art. 7º):** a autoridade administrativa que souber do crime, sob pena de responsabilidade, remete ao Ministério Público os elementos comprobatórios; se bastarem, o MP oferece denúncia desde logo (§ 1º); se faltar algo, requisita na forma do CPP (§ 2º).
-- **Outros artigos:** o art. 5º reescreveu os §§ 1º e 2º do art. 334 do CP (descaminho), texto hoje substituído pela redação da Lei 13.008/2014 (CP compilado da inbox; ver o heading de descaminho); o art. 8º manda aplicar o CP e o CPP no resto; o art. 9º (lançamento por sinais exteriores de riqueza) foi revogado pela Lei 8.021/1990, mas o parágrafo único, incluído pela Lei 4.862/1965, segue no texto do Planalto (servidor que, de má-fé ou sem elementos, lança imposto indevido é passível de demissão); vigência 60 dias após a publicação (art. 11).
-- Classificação e vigência (doutrina, sem lastro em lei, segundo `25. Lei 4.729 - Define o crime de so.md`, p. 4–5): a **doutrina majoritária entende que a Lei 4.729 foi revogada tacitamente pela Lei 8.137/1990**; o PDF diz ainda que os tipos são de menor potencial ofensivo e que a tentativa "ao que parece não é punível" no inciso I. O Planalto não traz nota de revogação dos arts. 1º a 8º.
-- ⚠️ Erros do PDF 25 (p. 3–5): chama a lei de "Lei nº 4.769/1965"; diz multa "de duas **e** cinco vezes" (a lei diz "de duas **a** cinco"); omite o inciso V do art. 1º e o art. 2º.
-
-> [!tip]- Lupa: Lei 4.729 × Lei 8.137, art. 2º
-> **A ideia em uma frase:** as duas punem a declaração falsa e a fraude em livro ou documento com detenção de 6 meses a 2 anos, mas a Lei 4.729 mede a multa pelo valor do tributo e tem regras próprias para primário e servidor.
->
-> | Ponto | Lei 4.729/1965, art. 1º | Lei 8.137/1990, art. 2º |
-> |---|---|---|
-> | Pena | detenção de 6 meses a 2 anos | detenção de 6 meses a 2 anos |
-> | Multa | 2 a 5 vezes o valor do tributo | 10 a 360 dias-multa (art. 8º) |
-> | Réu primário | só multa de 10 vezes o tributo (§ 1º) | sem regra própria |
-> | Servidor | +1/6 se se prevalece do cargo; +1/3 se é do fisco e concorre (§§ 2º e 3º) | +1/3 até a metade se cometido por servidor no exercício das funções (art. 12, II) |
-> | Pagamento | extingue antes do início da ação fiscal (art. 2º) | regime da Lei 10.684 e da Lei 9.249 (heading de extinção da punibilidade) |
->
-> **O passo a passo:** se a questão citar "sonegação fiscal" com multa em múltiplos do tributo, primário punido só com multa ou aumento de 1/6, é a Lei 4.729. Se falar em dias-multa, aumento de 1/3 até a metade ou SV 24, é a Lei 8.137.
->
-> **O erro clássico:** trocar o aumento do § 2º (1/6, cargo público em geral) pelo do § 3º (1/3, servidor do fisco que concorre) e esquecer que o primário fica **só** com a multa.
-
-> [!info]- Ponte
-> - [[P1 - Penal#Crimes dos particulares (arts. 1º e 2º da Lei 8.137 de 1990)]]: os tipos que, segundo a doutrina citada no PDF, absorveram a sonegação da Lei 4.729.
-> - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: o regime atual de extinção pelo pagamento, que convive com o art. 2º desta lei.
-> - [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]]: o art. 334 que o art. 5º desta lei alterou em 1965.
-> - [[02 - Crimes contra a Ordem Tributária e Sonegação (Leis 8.137-1990 e 4.729-1965)]]: a ficha RFB/FGV.
-
-> [!quote]- Texto literal: Arts. 1º a 3º, 6º e 7º da Lei 4.729/1965 (Planalto, inbox: Lei 4.729-1965 (Planalto).txt)
-> Art 1º Constitui crime de sonegação fiscal: (Vide Decreto-Lei nº 1.060, de 1969)
->
-> I - prestar declaração falsa ou omitir, total ou parcialmente, informação que deva ser produzida a agentes das pessoas jurídicas de direito público interno, com a intenção de eximir-se, total ou parcialmente, do pagamento de tributos, taxas e quaisquer adicionais devidos por lei;
->
-> II - inserir elementos inexatos ou omitir, rendimentos ou operações de qualquer natureza em documentos ou livros exigidos pelas leis fiscais, com a intenção de exonerar-se do pagamento de tributos devidos à Fazenda Pública;
->
-> III - alterar faturas e quaisquer documentos relativos a operações mercantis com o propósito de fraudar a Fazenda Pública;
->
-> IV - fornecer ou emitir documentos graciosos ou alterar despesas, majorando-as, com o objetivo de obter dedução de tributos devidos à Fazenda Pública, sem prejuízo das sanções administrativas cabíveis.
->
-> V - Exigir, pagar ou receber, para si ou para o contribuinte beneficiário da paga, qualquer percentagem sôbre a parcela dedutível ou deduzida do impôsto sôbre a renda como incentivo fiscal. (Incluído pela Lei nº 5.569, de 1969)
->
-> Pena: Detenção, de seis meses a dois anos, e multa de duas a cinco vêzes o valor do tributo.
->
-> § 1º Quando se tratar de criminoso primário, a pena será reduzida à multa de 10 (dez) vêzes o valor do tributo.
->
-> § 2º Se o agente cometer o crime prevalecendo-se do cargo público que exerce, a pena será aumentada da sexta parte.
->
-> § 3º O funcionário público com atribuições de verificação, lançamento ou fiscalização de tributos, que concorrer para a prática do crime de sonegação fiscal, será punido com a pena dêste artigo aumentada da têrça parte, com a abertura obrigatória do competente processo administrativo.
->
-> Art 2º Extingue-se a punibilidade dos crimes previstos nesta Lei quando o agente promover o recolhimento do tributo devido, antes de ter início, na esfera administrativa, a ação fiscal própria. (Vide Decreto-Lei nº 94, de 1966) (Vide Lei nº 5.498, de 1968) (Vide Decreto-Lei nº 1.650, de 1978)
->
-> Parágrafo único. Não será punida com as penas cominadas nos arts. 1º e 6º a sonegação fiscal anterior à vigência desta Lei. (Revogado pela Lei nº 8.383, de 1991)
->
-> Art 3º Sòmente os atos definidos nesta Lei poderão constituir crime de sonegação fiscal.
->
-> Art 6º Quando se trata de pessoa jurídica, a responsabilidade penal pelas infrações previstas nesta Lei será de todos os que, direta ou indiretamente ligados à mesma, de modo permanente ou eventual, tenham praticado ou concorrido para a prática da sonegação fiscal.
->
-> Art 7º As autoridades administrativas que tiverem conhecimento de crime previsto nesta Lei, inclusive em autos e papéis que conhecerem, sob pena de responsabilidade, remeterão ao Ministério Público os elementos comprobatórios da infração, para instrução do procedimento criminal cabível.
->
-> § 1º Se os elementos comprobatórios forem suficientes, o Ministério Público oferecerá, desde logo, denúncia.
->
-> § 2º Sendo necessários esclarecimentos, documentos ou diligências complementares, o Ministério Público os requisitará, na forma estabelecida no Código de Processo Penal.
-
 
 ## - Crimes contra as Finanças Públicas (arts. 359-A a 359-H do CP)
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 2]

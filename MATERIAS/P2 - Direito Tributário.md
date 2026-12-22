@@ -68,6 +68,12 @@ Jurisprudência (Súmulas Vinculantes + julgados STF/STJ): [[Resumo Jurisprudenc
 > Cada `- [ ]` é um tópico. Ajuste `[dom:: N]` de 0 a 5 ao estudar; acrescente `[rev:: AAAA-MM-DD]` para
 > o painel te cobrar. Escreva o conteúdo logo abaixo do cabeçalho do tópico, no formato que quiser.
 
+> [!info] Por onde estudar
+> 1. [[P2 - Direito Tributário]]: tributo, competência, limitações, legislação, obrigação e crédito.
+> 2. Tributos da União em [[P2 - Legislação Tributária Federal]]: IR, CSLL, PIS/COFINS, IPI, IOF, ITR e CIDE.
+> 3. CBS e Imposto Seletivo em [[P2 - Reforma Tributária]], pelo índice em [[P2 - Legislação Tributária Federal#CBS e Imposto Seletivo (itens 8 e 9 do programa da RFB)]].
+> 4. Por último: Comitê Gestor, ITCMD e distribuição do IBS, que não aparecem pelo nome no edital.
+
 # Constituição Federal
 ![[Pasted image 20260907163941.png]]
 
@@ -938,6 +944,225 @@ A **Contribuição para o Custeio do Serviço de Iluminação Pública e Sistema
 > - **Súmula STF 666** (p. 94): 8º, IV, da Constituição Federal, só é exigível dos filiados ao sindicato respectivo. Observação: Esta súmula vinculante possui a mesma redação da Súmula 666 do STF. Isso significa que já se tratava de entendimento pacífico no STF.
 > - **ADI 2056** (p. 96): Tais contribuições (antes da EC 132/2023) eram consideradas como facultativas e sem natureza tributária, conforme decisão do STF, por exemplo, no âmbito da ADI 2056, referente ao Fundo de Desenvolvimento do Sistema Rodoviário do Estado de Mato Grosso do Sul (Fundersul).
 
+## Competência Tributária;   
+- [ ] status [dom:: 2] [peso:: 3]
+
+**Jurisprudência (Resumo VINTEUM D. Tributário)**
+- O Congresso Nacional está em **mora** na edição da lei complementar do imposto sobre grandes fortunas (art. 153, VII) (STF, Plenário, ADO 55/DF, 06/11/2025, Info 1198). — *Resumo Jurisp. Trib., p. 40*
+
+*(CTN comentado, Guruja, p. 8–9)*
+
+### Características e classificação da competência
+
+**A ideia em uma frase:** competência é o poder de criar o tributo que a CF entregou a cada ente: ele <mark style="background:#fff88f">pode não usar, mas não pode renunciar nem delegar</mark>.
+
+**Características (além de indelegável e imprescritível):** <mark>inalterável</mark> (só por emenda constitucional; a repartição integra o pacto federativo — cláusula pétrea, art. 60, §4º, I); <mark>irrenunciável</mark> (o ente não renuncia o que a CF lhe deu); <mark>facultativa</mark> no exercício (o ente decide se institui — ex.: IGF, art. 153, VII, nunca instituído). ⚠️ a sanção da LRF (art. 11) só existe para os <mark>impostos</mark> não instituídos (<mark style="background:rgba(255,0,0,0.25)">veda transferências voluntárias</mark>). *(Resumo Competência Tributária, p. 8, 13–15)*
+
+> [!quote]- Texto literal: LC 101/2000 (LRF), art. 11 (Resumo Competência Tributária, p. 14)
+> Art. 11. Constituem requisitos essenciais da responsabilidade na gestão fiscal a instituição, previsão e efetiva arrecadação de todos os tributos da competência constitucional do ente da Federação.
+
+**Classificação:** <mark>privativa</mark> (impostos + empréstimo compulsório + contribuições especiais; regra da União — exceções: regime próprio dos servidores, art. 149, §1º; COSIP, art. 149-A); <mark>comum</mark> (taxas e contribuição de melhoria, art. 145); <mark>cumulativa</mark> (DF e Estados não divididos em Municípios — art. 147, p.u., e art. 18, II, CTN); <mark>residual</mark> (art. 154, I e art. 195, §4º — só União); <mark>extraordinária</mark> (IEG, art. 154, II). ⚠️ a banca troca as cinco. *(Resumo Competência Tributária, p. 15–18)*
+
+> [!quote]- Texto literal: CF, art. 147 (Planalto, vigente)
+> Art. 147. Competem à União, em Território Federal, os impostos estaduais e, se o Território não for dividido em Municípios, cumulativamente, os impostos municipais; ao Distrito Federal cabem os impostos municipais.
+
+> [!quote]- Texto literal: CTN, art. 18 (Planalto, vigente)
+> Art. 18. Compete:
+>
+> I - à União, instituir, nos Territórios Federais, os impostos atribuídos aos Estados e, se aqueles não forem divididos em Municípios, cumulativamente, os atribuídos a êstes;
+>
+> II - ao Distrito Federal e aos Estados não divididos em Municípios, instituir, cumulativamente, os impostos atribuídos aos Estados e aos Municípios.
+
+> [!warning]- Texto conferido no Planalto (07/12/2026)
+> O callout anterior (Resumo Competência Tributária, p. 19) atribuía à CF, art. 147, um "parágrafo único" sobre Territórios como circunscrição fiscal única. O art. 147 vigente **não tem parágrafo único**; a regra dos Territórios está no caput do art. 147 e no art. 18 do CTN, transcritos acima.
+
+**Residual (art. 154, I e art. 195, §4º):** novos impostos/contribuições de seguridade, por <mark>LC</mark>, <mark>não cumulativos</mark>, com <mark>FG/BC diversos</mark> dos já discriminados (nas contribuições, diversos das demais contribuições — RE 242.615/BA). ⚠️ a residual é para o <mark>legislador ordinário</mark>, não para o constituinte derivado (ADI 939/DF). *(Resumo Competência Tributária, p. 19–21)*
+
+**Extraordinária (art. 154, II — IEG):** imposto de guerra, na <mark>iminência ou caso de guerra externa</mark>; pode ser instituído por <mark>lei ordinária ou MP</mark> (sem reserva de LC); <mark>pode ser cumulativo</mark>; pode ter FG "compreendido ou não" na competência da União; ⚠️ o FG <mark>não é a guerra</mark>, mas um fato econômico do contribuinte; suprimido em até <mark>5 anos da paz</mark> (art. 76, CTN); <mark style="background:rgba(255,0,0,0.25)">só guerra externa (não guerra civil)</mark>. *(Resumo Competência Tributária, p. 21–22)*
+
+**Bitributação × bis in idem:** <mark>bis in idem</mark> = mesmo ente tributa o mesmo FG mais de uma vez <mark style="background:rgba(255,0,0,0.25)">(IRPJ + CSLL; PIS + COFINS)</mark> — <mark>não há vedação</mark>; <mark>bitributação</mark> = entes distintos tributam o mesmo FG (invasão de competência, vedada — exceção: IEG). ⚠️ RE 429.306: II + ISS têm fatos geradores distintos (não é bitributação). *(Resumo Competência Tributária, p. 23–26)*
+
+**Parafiscalidade × capacidade ativa:** a lei pode nomear outra PJ como <mark>sujeito ativo</mark> (arrecadar/fiscalizar) e destinar-lhe os recursos; a arrecadação bancária **não** é capacidade ativa (art. 7º, §3º). Sobre o **Sistema S**: o STJ admitia (REsp 1.555.158/AL; AgInt REsp 1.824.474/RJ), mas o <mark>AgInt AREsp 2.394.679/SP (1ª Seção, 22/4/2024) negou</mark> a delegação (Lei 11.457/2007; nulidade do auto do SENAI). *(Resumo Competência Tributária, p. 9–12)*
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q27 (gab. B · oficial)
+> **Trecho usado:** "a lei pode nomear outra PJ como sujeito ativo (arrecadar/fiscalizar)"
+> **Como cobrou:** conceito — Anuidades de conselhos: parafiscalidade; a certa é "(B) consubstancia o fenômeno da parafiscalidade, admitido no ordenamento jurídico nacional."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q27]]
+
+> [!tip]- Lupa de prova: Anuidades de conselhos: parafiscalidade
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 3 entrada(s) suas no caderno de erros.
+> **A armadilha:** **(A)** ignora o teto; **(C)**, **(D)** e **(E)** negam a delegação.
+> **Como resolver:** volte ao trecho da nota: "a lei pode nomear outra PJ como sujeito ativo (arrecadar/fiscalizar)".
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q7 (gab. E · oficial)
+> **Trecho usado:** "Residual (art. 154, I e art. 195, §4º): novos impostos/contribuições de seguridade, por LC, não cumulativos, com FG/BC diversos dos já discriminados (nas contribuições, diversos…"
+> **Como cobrou:** prazo/número — Imposto residual: 20% aos Estados e ao DF; a certa é "(E) Do produto de sua arrecadação, 20% pertencerá aos Estados e ao Distrito Federal."
+> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q7]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q36 (gab. A · oficial)
+> **Trecho usado:** "Residual (art. 154, I e art. 195, §4º): novos impostos/contribuições de seguridade, por LC…"
+> **Como cobrou:** competência — CF art. 195, § 4º: contribuição de seguridade residual exige LC, iniciativa concorrente e só noventena
+> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q36]]
+
+> [!tip]- Lupa de prova: Contribuição de seguridade social residual — art. 195, § 4º
+> **O padrão:** ATRFB 2023 Q36, art. 195, § 4º; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A SEFAZ-ES 2021 Q7 cobrou a repartição do imposto residual, e a AFRFB 2023 Q27, a parafiscalidade.
+> **A armadilha:** Exigir iniciativa privativa do Presidente da República ou sujeitar a contribuição social à anterioridade anual.
+> **Como resolver:** Competência residual (art. 154, I e art. 195, § 4º) exige LC, iniciativa concorrente, não cumulatividade e FG/BC novos; para seguridade, vale só a noventena.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)]]: indelegável/imprescritível e a capacidade ativa.
+> - [[P2 - Direito Tributário#Sujeito Ativo]]: sujeito ativo direto × indireto (parafiscalidade).
+> - [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS]] e [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS]]: a competência compartilhada do IBS.
+> - [[ERRO DIREITO TRIBUTÁRIO#01/11]]: errou o art. 18, II (cumulativa) — gap que este bloco fecha.
+
+> *(Resumo Competência Tributária, p. 3–26)*
+
+#### Competência × capacidade tributária ativa (arts. 6º a 8º)
+
+**A ideia em uma frase:** <mark style="background:#fff88f">criar o tributo não se delega</mark>; arrecadar, fiscalizar e executar podem ser passados a outra pessoa jurídica de direito público.
+
+| | Competência tributária | Capacidade tributária ativa |
+| --- | --- | --- |
+| Delegação | **indelegável** | **delegável** |
+| Conteúdo | competência legislativa plena; aptidão para **instituir** tributos próprios | aptidão para **arrecadar, fiscalizar e executar** leis, serviços, atos ou decisões administrativas |
+| Garantias | — | compreende as **garantias e os privilégios processuais** do ente que a conferiu (art. 7º, §1º) |
+| Revogação | — | a **qualquer tempo**, por **ato unilateral** do ente que conferiu (§2º) |
+| Não-exercício | **não** a defere a pessoa jurídica de direito público diversa (art. 8º) | — |
+
+⚠️ **Não é delegação** cometer a **pessoa de direito privado** o encargo ou a função de arrecadar tributos (art. 7º, §3º). <mark class="prova" style="background:rgba(0,170,170,0.28)">Tributo cuja receita seja distribuída a outros entes fica na competência legislativa</mark> **daquele a que foi atribuído** (art. 6º, par. único).
+
+> [!quote]- Texto literal: CTN, arts. 7º e 8º (Planalto, vigente)
+> Art. 7º A competência tributária é indelegável, salvo atribuição das funções de arrecadar ou fiscalizar tributos, ou de executar leis, serviços, atos ou decisões administrativas em matéria tributária, conferida por uma pessoa jurídica de direito público a outra, nos termos do § 3º do art. 18 da Constituição.
+>
+> § 1º A atribuição compreende as garantias e os privilégios processuais que competem à pessoa jurídica de direito público que a conferir.
+>
+> § 2º A atribuição pode ser revogada, a qualquer tempo, por ato unilateral da pessoa jurídica de direito público que a tenha conferido.
+>
+> § 3º Não constitui delegação de competência o cometimento, a pessoas de direito privado, do encargo ou da função de arrecadar tributos.
+>
+> Art. 8º O não-exercício da competência tributária não a defere a pessoa jurídica de direito público diversa daquela a que a Constituição a tenha atribuído.
+
+> [!warning]- Texto conferido no Planalto (07/12/2026)
+> O callout anterior vinha do CTN comentado (Guruja) e divergia do texto vigente do Planalto em redação ou pontuação; trocado pelo texto oficial.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q63 (gab. B · preliminar) e IBAM 2026 · São Vicente · Q26 (gab. D · preliminar)
+> **Trecho usado:** "Delegação | indelegável | delegável … aptidão para arrecadar, fiscalizar e executar leis, serviços, atos ou decisões administrativas"
+> **Q26 (São Vicente, 2026) — como cobrou:** literalidade — a certa é "(D) A União pode delegar a um de seus órgãos da administração indireta, como uma autarquia federal, a função de fiscalizar um tributo de sua competência, desde que tal delegação seja formalizada por lei e não implique a transferência da competência para instituir o tributo". A "(A)" e a "(B)" negam a atribuição de funções; a "(C)" diz que ela transfere a titularidade.
+> **Q63 (Guarulhos, 2026) — como cobrou:** troca de termo — a certa é "(B) A competência tributária é indelegável, não podendo o ente federativo transferir competência de legislar"; a "(E)" copia o começo certo do art. 7º ("indelegável, salvo atribuição das funções de arrecadar ou fiscalizar tributos") e erra ao dizer que a atribuição "não pode ser revogada por ato unilateral"; "(A)" e "(C)" tratam a competência como delegável.
+> **Lastro:** Q26: PDF p. 14 · Q26 · Q63: PDF p. 21 · Q63
+
+> [!tip]- Lupa de prova: Competência × capacidade: a revogação da atribuição
+> **O padrão:** duas provas do IBAM 2026 (São Vicente Q26 e Guarulhos Q63) cobram a mesma tabela: competência indelegável, funções delegáveis. (padrão de 2 provas da mesma banca)
+> **A armadilha:** Guarulhos Q63 (E): "atribuição que não pode ser revogada por ato unilateral da pessoa jurídica de direito público que a tenha conferido, uma vez estabelecida", colada ao começo certo do art. 7º.
+> **Como resolver:** na linha "Revogação" da tabela: a atribuição das funções vale a qualquer tempo por ato unilateral do ente que conferiu (art. 7º, § 2º); a competência, essa, nunca se delega.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q10 (gab. A · preliminar)
+> **Trecho usado:** "Tributo cuja receita seja distribuída a outros entes fica na competência legislativa daquele a que foi atribuído (art. 6º, par. único)"
+> **Como cobrou:** literalidade — a certa é "(A) a atribuição constitucional de competência tributária compreende a competência legislativa plena… que não se transferirá, mesmo nos casos de tributos cuja receita seja distribuída"; as erradas tornam indelegáveis arrecadar e fiscalizar (B e C), dão à União o IBS não exercido (D) e fixam carência de 180 dias para revogar a atribuição (E)
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q10]]
+
+#### Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+
+**A ideia em uma frase:** a CF já repartiu os tributos, então a pergunta "quem institui?" se responde <mark style="background:#fff88f">achando o tributo na tabela</mark>.
+
+**Quem institui cada tributo**
+
+| Tributo | Quem institui | Dispositivo |
+| --- | --- | --- |
+| Impostos, taxas e contribuição de melhoria | União, Estados, DF e Municípios ("poderão instituir") | art. 145 (p. 87) |
+| Empréstimo compulsório | União, mediante lei complementar | art. 148 (p. 88) |
+| Contribuições sociais, de intervenção no domínio econômico e de categorias | <mark style="background:#fff88f">exclusivamente a União</mark>; exceção: contribuição do regime próprio de previdência dos servidores (todos os entes) | art. 149, caput e § 1º (p. 88) |
+| Contribuição para iluminação pública e sistemas de monitoramento | Municípios e DF | art. 149-A (p. 89) |
+| II, IE, IR, IPI, IOF, ITR, grandes fortunas e Imposto Seletivo | União (grandes fortunas e Imposto Seletivo, nos termos de lei complementar) | art. 153 (p. 91) |
+| Impostos não previstos na CF e impostos extraordinários de guerra | União (os não previstos, por lei complementar, não cumulativos e sem fato gerador ou base de cálculo próprios dos já discriminados) | art. 154 (p. 92) |
+| ITCMD, ICMS e IPVA | Estados e DF | art. 155 (p. 92) |
+| IPTU, ITBI e ISS | Municípios | art. 156 (p. 95) |
+| IBS | competência compartilhada entre Estados, DF e Municípios; instituído por lei complementar | art. 156-A (p. 96) |
+| Impostos estaduais em Território Federal | União (e, se o Território não for dividido em Municípios, também os municipais); ao DF cabem os impostos municipais | art. 147 (p. 88) |
+
+*(síntese dos dispositivos indicados na coluna da direita; sem texto literal do quadro)*
+
+- **Art. 24, I:** <mark style="background:#fff88f">União, Estados e DF</mark> legislam concorrentemente sobre direito tributário e financeiro, entre outros temas. ⚠️ O rol do caput não cita os Municípios. Na competência concorrente a União se limita a <mark style="background:#fff88f">normas gerais</mark> (§ 1º); isso não exclui a competência suplementar dos Estados (§ 2º); sem lei federal de normas gerais, os Estados têm competência legislativa plena (§ 3º); lei federal superveniente de normas gerais suspende a eficácia da lei estadual no que lhe for contrário (§ 4º). *(p. 27–28)*
+- **Art. 146, I e II:** a lei complementar dispõe sobre conflitos de competência em matéria tributária entre os entes e regula as limitações constitucionais ao poder de tributar. *(p. 87)*
+- **Art. 146-A:** lei complementar pode estabelecer critérios especiais de tributação para prevenir desequilíbrios da concorrência, <mark style="background:#fff88f">sem prejuízo</mark> da competência de a União, por lei, estabelecer normas de igual objetivo. *(p. 88)*
+
+**Normas gerais do IPVA (RE 466.480-AgR, STF):** sem lei federal de normas gerais, os Estados as editam para o IPVA no exercício da competência concorrente (art. 24, § 3º); alíquota diferenciada pelo **tipo** do veículo não é progressividade. *(PDF 5, p. 6; conferir no STF)*
+
+> [!quote]- Texto literal: Art. 24, caput, I e §§ 1º a 4º (CF/88, ed. Senado 2026, p. 27–28)
+> Art. 24. Compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre:
+>
+> I – direito tributário, financeiro, penitenciário, econômico e urbanístico;
+>
+> [...]
+>
+> § 1º No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais.
+>
+> § 2º A competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados.
+>
+> § 3º Inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades.
+>
+> § 4º A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário.
+
+> [!quote]- Texto literal: Art. 146-A e Art. 147 (CF/88, ed. Senado 2026, p. 88)
+> Art. 146-A. Lei complementar poderá estabelecer critérios especiais de tributação, com o objetivo de prevenir desequilíbrios da concorrência, sem prejuízo da competência de a União, por lei, estabelecer normas de igual objetivo.
+>
+> Art. 147. Competem à União, <mark style="background:rgba(255,0,0,0.25)">em Território Federal</mark>, os impostos estaduais e, se o Território não for dividido em Municípios, cumulativamente, os impostos municipais; ao Distrito Federal cabem os impostos municipais.
+
+> [!example]- Cobrado em prova (PDF 5, Competência Tributária): 29 questões, 19 FGV (curadoria de 10/12/2026)
+> *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 5 entre parênteses. Questão de outra banca entra como conteúdo, rotulada.*
+>
+> **Competência × capacidade tributária ativa (arts. 6º a 8º)**
+> - **FGV 2024, Pref. Caraguatatuba** (p. 50): a competência inclui a legislativa plena; receita partilhada **não** divide a competência; a função de arrecadar pode passar a outra PJ de direito público (V – F – V). → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|arts. 6º e 7º]]
+> - **FGV 2022, TRT-13** (p. 56): cometer a função de **arrecadar** a pessoa de direito privado não é delegação de competência (art. 7º, § 3º). → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|art. 7º]]
+> - **FGV 2021, SEFAZ-ES** (p. 59): lei estadual pode dar à **autarquia** do regime próprio de previdência a capacidade de fiscalizar, arrecadar e cobrar. → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|capacidade ativa]]
+> - **FGV 2023, SEFAZ-MT** (p. 57): há contribuição ao Sistema S classificada como **CIDE** (a do SEBRAE); a delegação de arrecadar e fiscalizar a esses entes é aceita. → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|capacidade ativa]]
+> - **FGV 2024, Pref. Nova Iguaçu** (p. 49): a competência se classifica em privativa (ou exclusiva), comum e residual. → [[P2 - Direito Tributário#Características e classificação da competência|classificação]]
+> - *CEBRASPE 2026, SEFAZ-RN* (p. 64): a competência é **indelegável**; a capacidade ativa pode ir a outra PJ de direito público. → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|capacidade ativa]]
+> - *CEBRASPE 2024, FINEP* (p. 74): tributo de receita partilhada continua na competência legislativa de quem o recebeu da CF (art. 6º, parágrafo único). → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|art. 6º]]
+> - *CEBRASPE 2024, PGM Cuiabá* (p. 75): pode-se delegar a PJ de direito público a função de **executar** atos ou decisões administrativas tributárias (art. 7º). → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|art. 7º]]
+> - *FCC 2025, SEFAZ-PI* (p. 69): mesmo com receita partilhada com os Municípios, a competência legislativa do ICMS e do IPVA é **só dos Estados**. → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|art. 6º]]
+> - *CEBRASPE 2024* (p. 73): o tributo é obrigação ***ex lege***. → [[P2 - Direito Tributário#Características e classificação da competência|competência]]
+>
+> **Quem institui o quê**
+> - **FGV 2026, AMAZUL** (p. 43): os impostos de **importação** são só da União. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
+> - **FGV 2025, TCE-RR** (p. 46): só a União institui impostos residuais, empréstimos compulsórios e CIDE. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
+> - **FGV 2024, DATAPREV** (p. 53): **IPVA** não é da União. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
+> - **FGV 2024, DATAPREV** (p. 54): à União cabem IR, IPI, IOF, ITR e o Imposto Seletivo; o IPI não é estadual. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
+> - **FGV 2022, SEFAZ-AM** (p. 58): são estaduais o ITCMD, o ICMS e o IPVA. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
+> - *FCC 2025, TRF-4* (p. 68): isenção na compra de veículos por locadoras após as enchentes do RS: **ICMS**, do Estado. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
+> - *CEBRASPE 2026, SEFAZ-PR* (p. 65): distribuição dos impostos entre União, Estados e Municípios, com o DF acumulando os estaduais e os municipais. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
+> - *CEBRASPE 2025, TJ-RO* (p. 66): IPTU, ITBI, ISS e **COSIP** são municipais. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
+> - *FCC 2024* (p. 71): a competência para instituir impostos está repartida entre os quatro entes (I, II e III). → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
+>
+> **Competência residual e extraordinária**
+> - **FGV 2025, ALE-AM** (p. 44): a **medida provisória** cabe no imposto extraordinário de guerra da União. → [[P2 - Direito Tributário#Características e classificação da competência|extraordinária]]
+> - **FGV 2025, SEFAZ-PR** (p. 45): contribuição social **residual** por lei ordinária é inconstitucional: exige **lei complementar** (art. 195, § 4º, com o art. 154, I). → [[P2 - Direito Tributário#Características e classificação da competência|residual]]
+> - **FGV 2024, Pref. São José dos Campos** (p. 52): o imposto residual é da União, por lei complementar, não cumulativo e sem fato gerador ou base dos já previstos. → [[P2 - Direito Tributário#Características e classificação da competência|residual]]
+> - **FGV 2021, SEFAZ-ES** (p. 60): do imposto residual, **20%** vão aos Estados e ao DF. → [[P2 - Direito Tributário#Características e classificação da competência|residual]]
+> - **FGV 2021, TCE-AM** (p. 63): o Estado **não tem** competência residual para criar imposto novo. → [[P2 - Direito Tributário#Características e classificação da competência|residual]]
+>
+> **Território Federal (art. 147)**
+> - **FGV 2024, OAB** (p. 51): Território dividido em Municípios: impostos federais e estaduais da **União**, municipais de cada Município. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|art. 147]]
+> - **FGV 2023, Pref. Rio de Janeiro** (p. 55): no Território, a lei tributária é de **iniciativa privativa do Presidente da República**. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|art. 147]]
+> - *FCC 2025* (p. 70): Estado novo, conforme seja ou não dividido em Municípios: a resposta do gabarito trata dos impostos que o Estado instituiria cumulativamente. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|art. 147]]
+>
+> **Lei complementar e iniciativa**
+> - **FGV 2026, ALE-RO** (p. 42): lei estadual ordinária sobre **prescrição e decadência** é inconstitucional (art. 146, III, "b"); taxa de serviço específico e divisível é válida. ⚠️ O gabarito também julga inconstitucional o projeto que regula a taxa judiciária, com fundamento frouxo no comentário: conferir. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|lei complementar]]
+> - **FGV 2021, TJ-SC** (p. 61): **não há reserva de iniciativa** do Executivo em lei tributária: a vereadora pode propor a revogação da taxa. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|iniciativa]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q29 (gab. E · oficial)
+> **Trecho usado:** "Art. 146. Cabe à lei complementar: III – estabelecer normas gerais…"
+> **Como cobrou:** competência — CF art. 146, III, a/b (FG/BC/contribuintes de impostos e lançamento exigem LC) × CIDE por lei ordinária (art. 149)
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q29]]
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)]]: o CTN, nesta mesma seção, diz que a competência é indelegável e que o não-exercício não a transfere a outro ente (art. 8º).
+> - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]]: lupa das três funções da lei complementar (art. 146, I a III) e texto literal do art. 146.
+> - [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]]: o Município aparece ali com competência para suplementar a legislação federal e a estadual no que couber e para instituir e arrecadar seus tributos (art. 30), que é o que o rol do art. 24 deixa de fora.
+
+*(CF/88, ed. Senado 2026, pp. 27–28, 87–96)*
+
 ## Limitações ao Poder de Tributar; 
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
 
@@ -1473,225 +1698,6 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 > *(Resumo Princípios Tributários, p. 67)*
 
 # Bloco B:  
-## Competência Tributária;   
-- [ ] status [dom:: 2] [peso:: 3]
-
-**Jurisprudência (Resumo VINTEUM D. Tributário)**
-- O Congresso Nacional está em **mora** na edição da lei complementar do imposto sobre grandes fortunas (art. 153, VII) (STF, Plenário, ADO 55/DF, 06/11/2025, Info 1198). — *Resumo Jurisp. Trib., p. 40*
-
-*(CTN comentado, Guruja, p. 8–9)*
-
-### Características e classificação da competência
-
-**A ideia em uma frase:** competência é o poder de criar o tributo que a CF entregou a cada ente: ele <mark style="background:#fff88f">pode não usar, mas não pode renunciar nem delegar</mark>.
-
-**Características (além de indelegável e imprescritível):** <mark>inalterável</mark> (só por emenda constitucional; a repartição integra o pacto federativo — cláusula pétrea, art. 60, §4º, I); <mark>irrenunciável</mark> (o ente não renuncia o que a CF lhe deu); <mark>facultativa</mark> no exercício (o ente decide se institui — ex.: IGF, art. 153, VII, nunca instituído). ⚠️ a sanção da LRF (art. 11) só existe para os <mark>impostos</mark> não instituídos (<mark style="background:rgba(255,0,0,0.25)">veda transferências voluntárias</mark>). *(Resumo Competência Tributária, p. 8, 13–15)*
-
-> [!quote]- Texto literal: LC 101/2000 (LRF), art. 11 (Resumo Competência Tributária, p. 14)
-> Art. 11. Constituem requisitos essenciais da responsabilidade na gestão fiscal a instituição, previsão e efetiva arrecadação de todos os tributos da competência constitucional do ente da Federação.
-
-**Classificação:** <mark>privativa</mark> (impostos + empréstimo compulsório + contribuições especiais; regra da União — exceções: regime próprio dos servidores, art. 149, §1º; COSIP, art. 149-A); <mark>comum</mark> (taxas e contribuição de melhoria, art. 145); <mark>cumulativa</mark> (DF e Estados não divididos em Municípios — art. 147, p.u., e art. 18, II, CTN); <mark>residual</mark> (art. 154, I e art. 195, §4º — só União); <mark>extraordinária</mark> (IEG, art. 154, II). ⚠️ a banca troca as cinco. *(Resumo Competência Tributária, p. 15–18)*
-
-> [!quote]- Texto literal: CF, art. 147 (Planalto, vigente)
-> Art. 147. Competem à União, em Território Federal, os impostos estaduais e, se o Território não for dividido em Municípios, cumulativamente, os impostos municipais; ao Distrito Federal cabem os impostos municipais.
-
-> [!quote]- Texto literal: CTN, art. 18 (Planalto, vigente)
-> Art. 18. Compete:
->
-> I - à União, instituir, nos Territórios Federais, os impostos atribuídos aos Estados e, se aqueles não forem divididos em Municípios, cumulativamente, os atribuídos a êstes;
->
-> II - ao Distrito Federal e aos Estados não divididos em Municípios, instituir, cumulativamente, os impostos atribuídos aos Estados e aos Municípios.
-
-> [!warning]- Texto conferido no Planalto (07/12/2026)
-> O callout anterior (Resumo Competência Tributária, p. 19) atribuía à CF, art. 147, um "parágrafo único" sobre Territórios como circunscrição fiscal única. O art. 147 vigente **não tem parágrafo único**; a regra dos Territórios está no caput do art. 147 e no art. 18 do CTN, transcritos acima.
-
-**Residual (art. 154, I e art. 195, §4º):** novos impostos/contribuições de seguridade, por <mark>LC</mark>, <mark>não cumulativos</mark>, com <mark>FG/BC diversos</mark> dos já discriminados (nas contribuições, diversos das demais contribuições — RE 242.615/BA). ⚠️ a residual é para o <mark>legislador ordinário</mark>, não para o constituinte derivado (ADI 939/DF). *(Resumo Competência Tributária, p. 19–21)*
-
-**Extraordinária (art. 154, II — IEG):** imposto de guerra, na <mark>iminência ou caso de guerra externa</mark>; pode ser instituído por <mark>lei ordinária ou MP</mark> (sem reserva de LC); <mark>pode ser cumulativo</mark>; pode ter FG "compreendido ou não" na competência da União; ⚠️ o FG <mark>não é a guerra</mark>, mas um fato econômico do contribuinte; suprimido em até <mark>5 anos da paz</mark> (art. 76, CTN); <mark style="background:rgba(255,0,0,0.25)">só guerra externa (não guerra civil)</mark>. *(Resumo Competência Tributária, p. 21–22)*
-
-**Bitributação × bis in idem:** <mark>bis in idem</mark> = mesmo ente tributa o mesmo FG mais de uma vez <mark style="background:rgba(255,0,0,0.25)">(IRPJ + CSLL; PIS + COFINS)</mark> — <mark>não há vedação</mark>; <mark>bitributação</mark> = entes distintos tributam o mesmo FG (invasão de competência, vedada — exceção: IEG). ⚠️ RE 429.306: II + ISS têm fatos geradores distintos (não é bitributação). *(Resumo Competência Tributária, p. 23–26)*
-
-**Parafiscalidade × capacidade ativa:** a lei pode nomear outra PJ como <mark>sujeito ativo</mark> (arrecadar/fiscalizar) e destinar-lhe os recursos; a arrecadação bancária **não** é capacidade ativa (art. 7º, §3º). Sobre o **Sistema S**: o STJ admitia (REsp 1.555.158/AL; AgInt REsp 1.824.474/RJ), mas o <mark>AgInt AREsp 2.394.679/SP (1ª Seção, 22/4/2024) negou</mark> a delegação (Lei 11.457/2007; nulidade do auto do SENAI). *(Resumo Competência Tributária, p. 9–12)*
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q27 (gab. B · oficial)
-> **Trecho usado:** "a lei pode nomear outra PJ como sujeito ativo (arrecadar/fiscalizar)"
-> **Como cobrou:** conceito — Anuidades de conselhos: parafiscalidade; a certa é "(B) consubstancia o fenômeno da parafiscalidade, admitido no ordenamento jurídico nacional."
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q27]]
-
-> [!tip]- Lupa de prova: Anuidades de conselhos: parafiscalidade
-> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 3 entrada(s) suas no caderno de erros.
-> **A armadilha:** **(A)** ignora o teto; **(C)**, **(D)** e **(E)** negam a delegação.
-> **Como resolver:** volte ao trecho da nota: "a lei pode nomear outra PJ como sujeito ativo (arrecadar/fiscalizar)".
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q7 (gab. E · oficial)
-> **Trecho usado:** "Residual (art. 154, I e art. 195, §4º): novos impostos/contribuições de seguridade, por LC, não cumulativos, com FG/BC diversos dos já discriminados (nas contribuições, diversos…"
-> **Como cobrou:** prazo/número — Imposto residual: 20% aos Estados e ao DF; a certa é "(E) Do produto de sua arrecadação, 20% pertencerá aos Estados e ao Distrito Federal."
-> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q7]]
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q36 (gab. A · oficial)
-> **Trecho usado:** "Residual (art. 154, I e art. 195, §4º): novos impostos/contribuições de seguridade, por LC…"
-> **Como cobrou:** competência — CF art. 195, § 4º: contribuição de seguridade residual exige LC, iniciativa concorrente e só noventena
-> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q36]]
-
-> [!tip]- Lupa de prova: Contribuição de seguridade social residual — art. 195, § 4º
-> **O padrão:** ATRFB 2023 Q36, art. 195, § 4º; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A SEFAZ-ES 2021 Q7 cobrou a repartição do imposto residual, e a AFRFB 2023 Q27, a parafiscalidade.
-> **A armadilha:** Exigir iniciativa privativa do Presidente da República ou sujeitar a contribuição social à anterioridade anual.
-> **Como resolver:** Competência residual (art. 154, I e art. 195, § 4º) exige LC, iniciativa concorrente, não cumulatividade e FG/BC novos; para seguridade, vale só a noventena.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)]]: indelegável/imprescritível e a capacidade ativa.
-> - [[P2 - Direito Tributário#Sujeito Ativo]]: sujeito ativo direto × indireto (parafiscalidade).
-> - [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS]] e [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS]]: a competência compartilhada do IBS.
-> - [[ERRO DIREITO TRIBUTÁRIO#01/11]]: errou o art. 18, II (cumulativa) — gap que este bloco fecha.
-
-> *(Resumo Competência Tributária, p. 3–26)*
-
-#### Competência × capacidade tributária ativa (arts. 6º a 8º)
-
-**A ideia em uma frase:** <mark style="background:#fff88f">criar o tributo não se delega</mark>; arrecadar, fiscalizar e executar podem ser passados a outra pessoa jurídica de direito público.
-
-| | Competência tributária | Capacidade tributária ativa |
-| --- | --- | --- |
-| Delegação | **indelegável** | **delegável** |
-| Conteúdo | competência legislativa plena; aptidão para **instituir** tributos próprios | aptidão para **arrecadar, fiscalizar e executar** leis, serviços, atos ou decisões administrativas |
-| Garantias | — | compreende as **garantias e os privilégios processuais** do ente que a conferiu (art. 7º, §1º) |
-| Revogação | — | a **qualquer tempo**, por **ato unilateral** do ente que conferiu (§2º) |
-| Não-exercício | **não** a defere a pessoa jurídica de direito público diversa (art. 8º) | — |
-
-⚠️ **Não é delegação** cometer a **pessoa de direito privado** o encargo ou a função de arrecadar tributos (art. 7º, §3º). <mark class="prova" style="background:rgba(0,170,170,0.28)">Tributo cuja receita seja distribuída a outros entes fica na competência legislativa</mark> **daquele a que foi atribuído** (art. 6º, par. único).
-
-> [!quote]- Texto literal: CTN, arts. 7º e 8º (Planalto, vigente)
-> Art. 7º A competência tributária é indelegável, salvo atribuição das funções de arrecadar ou fiscalizar tributos, ou de executar leis, serviços, atos ou decisões administrativas em matéria tributária, conferida por uma pessoa jurídica de direito público a outra, nos termos do § 3º do art. 18 da Constituição.
->
-> § 1º A atribuição compreende as garantias e os privilégios processuais que competem à pessoa jurídica de direito público que a conferir.
->
-> § 2º A atribuição pode ser revogada, a qualquer tempo, por ato unilateral da pessoa jurídica de direito público que a tenha conferido.
->
-> § 3º Não constitui delegação de competência o cometimento, a pessoas de direito privado, do encargo ou da função de arrecadar tributos.
->
-> Art. 8º O não-exercício da competência tributária não a defere a pessoa jurídica de direito público diversa daquela a que a Constituição a tenha atribuído.
-
-> [!warning]- Texto conferido no Planalto (07/12/2026)
-> O callout anterior vinha do CTN comentado (Guruja) e divergia do texto vigente do Planalto em redação ou pontuação; trocado pelo texto oficial.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q63 (gab. B · preliminar) e IBAM 2026 · São Vicente · Q26 (gab. D · preliminar)
-> **Trecho usado:** "Delegação | indelegável | delegável … aptidão para arrecadar, fiscalizar e executar leis, serviços, atos ou decisões administrativas"
-> **Q26 (São Vicente, 2026) — como cobrou:** literalidade — a certa é "(D) A União pode delegar a um de seus órgãos da administração indireta, como uma autarquia federal, a função de fiscalizar um tributo de sua competência, desde que tal delegação seja formalizada por lei e não implique a transferência da competência para instituir o tributo". A "(A)" e a "(B)" negam a atribuição de funções; a "(C)" diz que ela transfere a titularidade.
-> **Q63 (Guarulhos, 2026) — como cobrou:** troca de termo — a certa é "(B) A competência tributária é indelegável, não podendo o ente federativo transferir competência de legislar"; a "(E)" copia o começo certo do art. 7º ("indelegável, salvo atribuição das funções de arrecadar ou fiscalizar tributos") e erra ao dizer que a atribuição "não pode ser revogada por ato unilateral"; "(A)" e "(C)" tratam a competência como delegável.
-> **Lastro:** Q26: PDF p. 14 · Q26 · Q63: PDF p. 21 · Q63
-
-> [!tip]- Lupa de prova: Competência × capacidade: a revogação da atribuição
-> **O padrão:** duas provas do IBAM 2026 (São Vicente Q26 e Guarulhos Q63) cobram a mesma tabela: competência indelegável, funções delegáveis. (padrão de 2 provas da mesma banca)
-> **A armadilha:** Guarulhos Q63 (E): "atribuição que não pode ser revogada por ato unilateral da pessoa jurídica de direito público que a tenha conferido, uma vez estabelecida", colada ao começo certo do art. 7º.
-> **Como resolver:** na linha "Revogação" da tabela: a atribuição das funções vale a qualquer tempo por ato unilateral do ente que conferiu (art. 7º, § 2º); a competência, essa, nunca se delega.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q10 (gab. A · preliminar)
-> **Trecho usado:** "Tributo cuja receita seja distribuída a outros entes fica na competência legislativa daquele a que foi atribuído (art. 6º, par. único)"
-> **Como cobrou:** literalidade — a certa é "(A) a atribuição constitucional de competência tributária compreende a competência legislativa plena… que não se transferirá, mesmo nos casos de tributos cuja receita seja distribuída"; as erradas tornam indelegáveis arrecadar e fiscalizar (B e C), dão à União o IBS não exercido (D) e fixam carência de 180 dias para revogar a atribuição (E)
-> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q10]]
-
-#### Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
-
-**A ideia em uma frase:** a CF já repartiu os tributos, então a pergunta "quem institui?" se responde <mark style="background:#fff88f">achando o tributo na tabela</mark>.
-
-**Quem institui cada tributo**
-
-| Tributo | Quem institui | Dispositivo |
-| --- | --- | --- |
-| Impostos, taxas e contribuição de melhoria | União, Estados, DF e Municípios ("poderão instituir") | art. 145 (p. 87) |
-| Empréstimo compulsório | União, mediante lei complementar | art. 148 (p. 88) |
-| Contribuições sociais, de intervenção no domínio econômico e de categorias | <mark style="background:#fff88f">exclusivamente a União</mark>; exceção: contribuição do regime próprio de previdência dos servidores (todos os entes) | art. 149, caput e § 1º (p. 88) |
-| Contribuição para iluminação pública e sistemas de monitoramento | Municípios e DF | art. 149-A (p. 89) |
-| II, IE, IR, IPI, IOF, ITR, grandes fortunas e Imposto Seletivo | União (grandes fortunas e Imposto Seletivo, nos termos de lei complementar) | art. 153 (p. 91) |
-| Impostos não previstos na CF e impostos extraordinários de guerra | União (os não previstos, por lei complementar, não cumulativos e sem fato gerador ou base de cálculo próprios dos já discriminados) | art. 154 (p. 92) |
-| ITCMD, ICMS e IPVA | Estados e DF | art. 155 (p. 92) |
-| IPTU, ITBI e ISS | Municípios | art. 156 (p. 95) |
-| IBS | competência compartilhada entre Estados, DF e Municípios; instituído por lei complementar | art. 156-A (p. 96) |
-| Impostos estaduais em Território Federal | União (e, se o Território não for dividido em Municípios, também os municipais); ao DF cabem os impostos municipais | art. 147 (p. 88) |
-
-*(síntese dos dispositivos indicados na coluna da direita; sem texto literal do quadro)*
-
-- **Art. 24, I:** <mark style="background:#fff88f">União, Estados e DF</mark> legislam concorrentemente sobre direito tributário e financeiro, entre outros temas. ⚠️ O rol do caput não cita os Municípios. Na competência concorrente a União se limita a <mark style="background:#fff88f">normas gerais</mark> (§ 1º); isso não exclui a competência suplementar dos Estados (§ 2º); sem lei federal de normas gerais, os Estados têm competência legislativa plena (§ 3º); lei federal superveniente de normas gerais suspende a eficácia da lei estadual no que lhe for contrário (§ 4º). *(p. 27–28)*
-- **Art. 146, I e II:** a lei complementar dispõe sobre conflitos de competência em matéria tributária entre os entes e regula as limitações constitucionais ao poder de tributar. *(p. 87)*
-- **Art. 146-A:** lei complementar pode estabelecer critérios especiais de tributação para prevenir desequilíbrios da concorrência, <mark style="background:#fff88f">sem prejuízo</mark> da competência de a União, por lei, estabelecer normas de igual objetivo. *(p. 88)*
-
-**Normas gerais do IPVA (RE 466.480-AgR, STF):** sem lei federal de normas gerais, os Estados as editam para o IPVA no exercício da competência concorrente (art. 24, § 3º); alíquota diferenciada pelo **tipo** do veículo não é progressividade. *(PDF 5, p. 6; conferir no STF)*
-
-> [!quote]- Texto literal: Art. 24, caput, I e §§ 1º a 4º (CF/88, ed. Senado 2026, p. 27–28)
-> Art. 24. Compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre:
->
-> I – direito tributário, financeiro, penitenciário, econômico e urbanístico;
->
-> [...]
->
-> § 1º No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais.
->
-> § 2º A competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados.
->
-> § 3º Inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades.
->
-> § 4º A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário.
-
-> [!quote]- Texto literal: Art. 146-A e Art. 147 (CF/88, ed. Senado 2026, p. 88)
-> Art. 146-A. Lei complementar poderá estabelecer critérios especiais de tributação, com o objetivo de prevenir desequilíbrios da concorrência, sem prejuízo da competência de a União, por lei, estabelecer normas de igual objetivo.
->
-> Art. 147. Competem à União, <mark style="background:rgba(255,0,0,0.25)">em Território Federal</mark>, os impostos estaduais e, se o Território não for dividido em Municípios, cumulativamente, os impostos municipais; ao Distrito Federal cabem os impostos municipais.
-
-> [!example]- Cobrado em prova (PDF 5, Competência Tributária): 29 questões, 19 FGV (curadoria de 10/12/2026)
-> *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 5 entre parênteses. Questão de outra banca entra como conteúdo, rotulada.*
->
-> **Competência × capacidade tributária ativa (arts. 6º a 8º)**
-> - **FGV 2024, Pref. Caraguatatuba** (p. 50): a competência inclui a legislativa plena; receita partilhada **não** divide a competência; a função de arrecadar pode passar a outra PJ de direito público (V – F – V). → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|arts. 6º e 7º]]
-> - **FGV 2022, TRT-13** (p. 56): cometer a função de **arrecadar** a pessoa de direito privado não é delegação de competência (art. 7º, § 3º). → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|art. 7º]]
-> - **FGV 2021, SEFAZ-ES** (p. 59): lei estadual pode dar à **autarquia** do regime próprio de previdência a capacidade de fiscalizar, arrecadar e cobrar. → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|capacidade ativa]]
-> - **FGV 2023, SEFAZ-MT** (p. 57): há contribuição ao Sistema S classificada como **CIDE** (a do SEBRAE); a delegação de arrecadar e fiscalizar a esses entes é aceita. → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|capacidade ativa]]
-> - **FGV 2024, Pref. Nova Iguaçu** (p. 49): a competência se classifica em privativa (ou exclusiva), comum e residual. → [[P2 - Direito Tributário#Características e classificação da competência|classificação]]
-> - *CEBRASPE 2026, SEFAZ-RN* (p. 64): a competência é **indelegável**; a capacidade ativa pode ir a outra PJ de direito público. → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|capacidade ativa]]
-> - *CEBRASPE 2024, FINEP* (p. 74): tributo de receita partilhada continua na competência legislativa de quem o recebeu da CF (art. 6º, parágrafo único). → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|art. 6º]]
-> - *CEBRASPE 2024, PGM Cuiabá* (p. 75): pode-se delegar a PJ de direito público a função de **executar** atos ou decisões administrativas tributárias (art. 7º). → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|art. 7º]]
-> - *FCC 2025, SEFAZ-PI* (p. 69): mesmo com receita partilhada com os Municípios, a competência legislativa do ICMS e do IPVA é **só dos Estados**. → [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)|art. 6º]]
-> - *CEBRASPE 2024* (p. 73): o tributo é obrigação ***ex lege***. → [[P2 - Direito Tributário#Características e classificação da competência|competência]]
->
-> **Quem institui o quê**
-> - **FGV 2026, AMAZUL** (p. 43): os impostos de **importação** são só da União. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
-> - **FGV 2025, TCE-RR** (p. 46): só a União institui impostos residuais, empréstimos compulsórios e CIDE. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
-> - **FGV 2024, DATAPREV** (p. 53): **IPVA** não é da União. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
-> - **FGV 2024, DATAPREV** (p. 54): à União cabem IR, IPI, IOF, ITR e o Imposto Seletivo; o IPI não é estadual. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
-> - **FGV 2022, SEFAZ-AM** (p. 58): são estaduais o ITCMD, o ICMS e o IPVA. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
-> - *FCC 2025, TRF-4* (p. 68): isenção na compra de veículos por locadoras após as enchentes do RS: **ICMS**, do Estado. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
-> - *CEBRASPE 2026, SEFAZ-PR* (p. 65): distribuição dos impostos entre União, Estados e Municípios, com o DF acumulando os estaduais e os municipais. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
-> - *CEBRASPE 2025, TJ-RO* (p. 66): IPTU, ITBI, ISS e **COSIP** são municipais. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
-> - *FCC 2024* (p. 71): a competência para instituir impostos está repartida entre os quatro entes (I, II e III). → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|competência na CF]]
->
-> **Competência residual e extraordinária**
-> - **FGV 2025, ALE-AM** (p. 44): a **medida provisória** cabe no imposto extraordinário de guerra da União. → [[P2 - Direito Tributário#Características e classificação da competência|extraordinária]]
-> - **FGV 2025, SEFAZ-PR** (p. 45): contribuição social **residual** por lei ordinária é inconstitucional: exige **lei complementar** (art. 195, § 4º, com o art. 154, I). → [[P2 - Direito Tributário#Características e classificação da competência|residual]]
-> - **FGV 2024, Pref. São José dos Campos** (p. 52): o imposto residual é da União, por lei complementar, não cumulativo e sem fato gerador ou base dos já previstos. → [[P2 - Direito Tributário#Características e classificação da competência|residual]]
-> - **FGV 2021, SEFAZ-ES** (p. 60): do imposto residual, **20%** vão aos Estados e ao DF. → [[P2 - Direito Tributário#Características e classificação da competência|residual]]
-> - **FGV 2021, TCE-AM** (p. 63): o Estado **não tem** competência residual para criar imposto novo. → [[P2 - Direito Tributário#Características e classificação da competência|residual]]
->
-> **Território Federal (art. 147)**
-> - **FGV 2024, OAB** (p. 51): Território dividido em Municípios: impostos federais e estaduais da **União**, municipais de cada Município. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|art. 147]]
-> - **FGV 2023, Pref. Rio de Janeiro** (p. 55): no Território, a lei tributária é de **iniciativa privativa do Presidente da República**. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|art. 147]]
-> - *FCC 2025* (p. 70): Estado novo, conforme seja ou não dividido em Municípios: a resposta do gabarito trata dos impostos que o Estado instituiria cumulativamente. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|art. 147]]
->
-> **Lei complementar e iniciativa**
-> - **FGV 2026, ALE-RO** (p. 42): lei estadual ordinária sobre **prescrição e decadência** é inconstitucional (art. 146, III, "b"); taxa de serviço específico e divisível é válida. ⚠️ O gabarito também julga inconstitucional o projeto que regula a taxa judiciária, com fundamento frouxo no comentário: conferir. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|lei complementar]]
-> - **FGV 2021, TJ-SC** (p. 61): **não há reserva de iniciativa** do Executivo em lei tributária: a vereadora pode propor a revogação da taxa. → [[P2 - Direito Tributário#Competência na CF/88: quem institui o quê (arts. 24, 145 a 156-A)|iniciativa]]
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q29 (gab. E · oficial)
-> **Trecho usado:** "Art. 146. Cabe à lei complementar: III – estabelecer normas gerais…"
-> **Como cobrou:** competência — CF art. 146, III, a/b (FG/BC/contribuintes de impostos e lançamento exigem LC) × CIDE por lei ordinária (art. 149)
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q29]]
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)]]: o CTN, nesta mesma seção, diz que a competência é indelegável e que o não-exercício não a transfere a outro ente (art. 8º).
-> - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]]: lupa das três funções da lei complementar (art. 146, I a III) e texto literal do art. 146.
-> - [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]]: o Município aparece ali com competência para suplementar a legislação federal e a estadual no que couber e para instituir e arrecadar seus tributos (art. 30), que é o que o rol do art. 24 deixa de fora.
-
-*(CF/88, ed. Senado 2026, pp. 27–28, 87–96)*
-
 ## Legislação Tributária;   
 ### Fontes da legislação tributária (arts. 96 a 100 do CTN)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-10-06
@@ -4378,81 +4384,6 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 
 ## Administração Tributária;  
 
-### Fiscalização e Dívida Ativa (LC 236/2026)
-
-**A ideia em uma frase:** a LC 236/2026 aproximou o Fisco dos tribunais e do contribuinte: <mark style="background:#fff88f">decisão vinculante do STF ou do STJ também obriga a administração tributária</mark>, a autorregularização vem antes do auto de infração e a remessa para a dívida ativa ganhou prazo.
-
-**Art. 194-A (LC 236/2026):** o trânsito em julgado de decisão do STF/STJ com <mark>efeito vinculante</mark> vincula também a administração tributária; a Fazenda tem <mark>90 dias úteis</mark> para dar publicidade à orientação (parecer). ⚠️ não é qualquer decisão — exige definitiva, transitada em julgado e vinculante. **Art. 194, §2º:** a AT deve priorizar a <mark>autorregularização</mark> antes do auto de infração; ⚠️ <mark>não há</mark> procedimento nacional único nem afastamento automático de multa; <mark>≠ denúncia espontânea</mark> (art. 138). §3º: programas de <mark>conformidade</mark>. *(Resumo Administração, p. 3–8)*
-
-> [!quote]- Texto literal: CTN, art. 194-A (Resumo Administração, p. 4) · conferido no Planalto (07/12/2026)
-> Art. 194-A. O trânsito em julgado da decisão definitiva do Supremo Tribunal Federal e do Superior Tribunal de Justiça com efeito vinculante no âmbito judicial vinculará também a administração tributária.
-
-**Art. 195:** o Fisco pode examinar livros/arquivos/documentos, limitado ao <mark>objeto da investigação</mark> (Súm. 439); conservação <mark>até a prescrição</mark> (não 5 nem 10 anos). **Art. 199:** assistência mútua e permuta de informações; a permuta com Estados estrangeiros é <mark>exclusiva da União</mark>. **Art. 199-A (LC 236):** compartilhamento, <mark>via convênio</mark>, de fiscalização/lançamento/cobrança e estrutura do PAF (não altera competências). **Art. 200:** força pública quando houver embaraço/desacato ou for necessária. *(Resumo Administração, p. 9–23)*
-
-> [!quote]- Texto literal: CTN, art. 199-A (Resumo Administração, p. 23) · conferido no Planalto (07/12/2026)
-> Art. 199-A. As Fazendas Públicas da União, dos Estados, do Distrito Federal e dos Municípios poderão estabelecer entre si, mediante convênio, o compartilhamento das atividades de fiscalização, lançamento e cobrança de tributos e de sua estrutura destinada ao processo administrativo fiscal, com vistas à otimização do exercício de sua capacidade tributária.
-
-**Dívida Ativa (art. 201, LC 236/2026):** o §2º garante o <mark>controle de legalidade</mark> (certeza, liquidez e exigibilidade) — direito do contribuinte e dever da Fazenda, a qualquer tempo; o §3º fixa prazo de encaminhamento à inscrição: <mark>90 dias úteis</mark> (regra), <mark>até 120</mark> (maior conformidade), <mark>60</mark> (baixo recolhimento espontâneo). *(Resumo Administração, p. 25–26)*
-
-> [!quote]- Texto literal: CTN, art. 201, §3º (Resumo Administração, p. 26) · conferido no Planalto (07/12/2026)
-> § 3º O órgão responsável pela constituição do crédito deve encaminhar todas as informações necessárias para a inscrição em dívida ativa e a cobrança, administrativa ou judicial, dos créditos de natureza tributária ou não tributária, definitivamente constituídos ou reconhecidos pelo sujeito passivo, no prazo máximo de 90 (noventa) dias úteis a partir de sua exigibilidade, podendo ser ampliado a até 120 (cento e vinte) dias úteis para contribuintes de maior índice de conformidade, e devendo ser reduzido para 60 (sessenta) dias úteis para aqueles com histórico de baixo recolhimento espontâneo, salvo disposição de lei em sentido contrário.
-
-**Art. 211-B (LC 236/2026):** <mark>União, DF, Estados e Municípios</mark> têm <mark>2 anos</mark> para atualizar a legislação e adotar, no mínimo, os arts. 208-A a 208-J; sem implementação, aplicam-se esses artigos. ⚠️ ≠ art. 211-A (que só fala em E/DF/M, p/ o art. 142, §5º). *(Resumo Administração, p. 55)*
-
-> [!example]- Cobrado em prova (PDF 14, Administração Tributária): 32 questões, 32 FGV (curadoria de 10/12/2026)
-> *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 14 entre parênteses.*
->
-> **Fiscalização (arts. 194 a 196 e 200)**
-> - **FGV 2024, Pref. Caraguatatuba** (p. 63): a primeira formalidade da fiscalização é o **documento/termo de início** (art. 196, § 2º, LC 236), não intimação nem pedido de informações. → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 196]]
-> - **FGV 2024, Pref. Caraguatatuba** (p. 75): pela legalidade, **toda** atividade de fiscalização depende de lei. → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|fiscalização]]
-> - **FGV 2025, SEFAZ-PR** (p. 59): o **sigilo comercial** não é oponível ao fiscal: não se aplicam disposições excludentes do direito de examinar livros e documentos (art. 195). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 195]]
-> - **FGV 2024, TCE-PA** (p. 61): livros e comprovantes guardam-se **até a prescrição** dos créditos (art. 195, parágrafo único); só o item I estava certo. → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 195]]
-> - **FGV 2024, Pref. São José dos Campos** (p. 68): **imunidade não dispensa** obrigação acessória nem fiscalização (art. 194, § 1º). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 194]]
-> - **FGV 2024, Pref. São José dos Campos** (p. 71): a legislação de fiscalização alcança contribuintes ou não, inclusive imunes e isentos de caráter pessoal; não há limite legal ao exame de livros (itens I e III). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|arts. 194 e 195]]
-> - **FGV 2024, Pref. São José dos Campos** (p. 69): autoridade federal requisita **força pública** se houver embaraço ou desacato (art. 200); a presunção da dívida ativa é **relativa** (itens I e III). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 200]] · [[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)|art. 204]]
->
-> **Informações de terceiros (art. 197) e acesso a dados bancários**
-> - **FGV 2026, ALE-RO** (p. 54): o fisco requisita **direto** dados cadastrais, patrimoniais e financeiros, sem ordem judicial (art. 197; Tema 225; LC 105, art. 6º). → [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)|sigilo bancário]]
-> - **FGV 2025, TCE-PE** (p. 56): a requisição a terceiros é legítima, salvo dever legal de segredo profissional (art. 197, parágrafo único). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 197]]
-> - **FGV 2024, Pref. São José dos Campos** (p. 67): a **administradora de imóveis** informa imóveis e aluguéis do cliente. → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 197]]
-> - **FGV 2023, SEFAZ-MG** (p. 78): a administradora de bens é obrigada a informar (art. 197, III). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 197]]
-> - **FGV 2022, TJ-TO** (p. 83): os entes **podem compartilhar** cadastros e informações fiscais, na forma da lei ou de **convênio** (art. 199). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 199]] · [[P2 - Direito Tributário#Art. 37, XXII (CF/88): as administrações tributárias|art. 37, XXII]]
->
-> **Sigilo fiscal (arts. 198 e 199)**
-> - **FGV 2026, ALE-RO** (p. 53): servidor não divulga informação obtida em razão do ofício (art. 198, caput). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198]]
-> - **FGV 2025, TCE-RR** (p. 60): protegida é a **situação econômica ou financeira** do contribuinte; dívida ativa não é sigilosa. → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198]]
-> - **FGV 2024, TCE-PA** (p. 75): divulgar a situação financeira e o estado dos negócios **viola** o sigilo; o translado do sigilo bancário ao fiscal (Tema 225) e o CADIN não violam. → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198]]
-> - **FGV 2024, ALEP** (p. 65): é vedado passar informação a autoridade administrativa **antes** de instaurado o processo (art. 198, § 1º, II). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198, § 1º]]
-> - **FGV 2024, AL-TO** (p. 62): CPI quebra sigilo bancário e fiscal com **justificativa** adequada; parcelamento e moratória podem ser divulgados. → [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)|CPI]] · [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198, § 3º]]
-> - **FGV 2024, Pref. Belo Horizonte** (p. 64): o Município **não** troca informação com Estado estrangeiro: só a **União**, por tratado ou convênio (art. 199, parágrafo único). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 199]]
-> - **FGV 2022, Senado** (p. 84): divulgar **benefício fiscal de pessoa jurídica** não viola o sigilo (art. 198, § 3º). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198, § 3º]]
-> - **FGV 2022, PC-AM** (p. 85): podem ser divulgadas representações fiscais para fins penais, inscrições em dívida ativa e parcelamentos (itens I, II e III). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198, § 3º]]
-> - **FGV 2021, SEFAZ-ES** (p. 86): lei estadual que divulga essas mesmas hipóteses **não viola** o sigilo. → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198, § 3º]]
->
-> **Dívida ativa, CDA e protesto**
-> - **FGV 2025, TCE-PE** (p. 57): a CDA **não** pode ser substituída para trocar o **sujeito passivo** (Súmula 392 do STJ). → [[P2 - Direito Tributário#1.2.3. Substituição da CDA|substituição da CDA]]
-> - **FGV 2022, Senado** (p. 82): omitir requisito obrigatório do termo de inscrição **anula** a inscrição (art. 203). → [[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)|dívida ativa]]
-> - **FGV 2024, Pref. São José dos Campos** (p. 74): **não se protesta** dívida sem CDA. → [[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)|protesto de CDA]]
->
-> **Certidões**
-> - **FGV 2023, Analista Tributário da RFB** (p. 80): crédito constituído e **não vencido** (prazo de 30 dias para pagar ou impugnar) dá **certidão positiva com efeito de negativa** (art. 206). → [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)|art. 206]]
-> - **FGV 2023, SEFAZ-MG** (p. 79): no 25º dia após o auto de infração, a certidão é positiva com efeito de negativa. → [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)|art. 206]]
-> - **FGV 2024, Pref. São José dos Campos** (p. 72): impugnação tempestiva **suspende** a exigibilidade e dá direito à certidão positiva com efeito de negativa. → [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)|art. 206]]
-> - **FGV 2021, TJ-MG** (p. 81): com recurso administrativo pendente, a empresa pode participar de licitação que exige prova de quitação. → [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)|art. 206]]
-> - **FGV 2024, TCE-PA** (p. 66): pede a hipótese em que a recusa da certidão é **ilegal**; gabarito do PDF: tributo por homologação enquanto não homologado. A divergência GFIP × guia, ao contrário, **legitima** a recusa (Tema 402). ⚠️ A alternativa D (recurso pendente contra indeferimento de compensação) também parece hipótese de recusa ilegal: conferir. → [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)|Tema 402]]
->
-> **Prazos, falência e a administração tributária na CF**
-> - **FGV 2023, Pref. Rio de Janeiro** (p. 76): prazo contínuo, exclui o dia de início e só começa ou vence em **dia útil** (feriado municipal empurra o início). → [[P2 - Direito Tributário#Disposições Finais e Transitórias (arts. 209 a 218 do CTN)|art. 210]]
-> - **FGV 2023, AFRFB** (p. 77): ordem na falência: acidente de trabalho (sem o teto de 150 salários-mínimos), garantia real até o valor do bem, crédito tributário e depois os demais (art. 186 com a Lei 11.101, art. 83). → [[P2 - Direito Tributário#Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)|garantias e privilégios]]
-> - **FGV 2024, Pref. São José dos Campos** (p. 70): as administrações tributárias reúnem **servidores de carreiras específicas**; sanção política é inconstitucional. → [[P2 - Direito Tributário#Art. 37, XXII (CF/88): as administrações tributárias|art. 37, XXII]]
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]: os Temas 225 e 990 (acesso a dados bancários).
-> - [[P2 - Direito Tributário#1.2. Inscrição em Dívida Ativa e CDA]]: o art. 202/203/204 na imersão de Processo Tributário.
-> - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: o art. 208-G (precedente vinculante) e o 211-B.
-
-> *(Resumo Administração Tributária, p. 3–55)*
-
 ### Fiscalização Tributária (arts. 194 a 200 do CTN)
 - [x] status [dom:: 3.5] [peso:: 3] [prova:: 2] ✅ 2026-10-13
 
@@ -4586,6 +4517,81 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 *(CTN comentado, Guruja, p. 84–85)*
 
 (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/603?indice=1&materia=602)
+
+### Fiscalização e Dívida Ativa (LC 236/2026)
+
+**A ideia em uma frase:** a LC 236/2026 aproximou o Fisco dos tribunais e do contribuinte: <mark style="background:#fff88f">decisão vinculante do STF ou do STJ também obriga a administração tributária</mark>, a autorregularização vem antes do auto de infração e a remessa para a dívida ativa ganhou prazo.
+
+**Art. 194-A (LC 236/2026):** o trânsito em julgado de decisão do STF/STJ com <mark>efeito vinculante</mark> vincula também a administração tributária; a Fazenda tem <mark>90 dias úteis</mark> para dar publicidade à orientação (parecer). ⚠️ não é qualquer decisão — exige definitiva, transitada em julgado e vinculante. **Art. 194, §2º:** a AT deve priorizar a <mark>autorregularização</mark> antes do auto de infração; ⚠️ <mark>não há</mark> procedimento nacional único nem afastamento automático de multa; <mark>≠ denúncia espontânea</mark> (art. 138). §3º: programas de <mark>conformidade</mark>. *(Resumo Administração, p. 3–8)*
+
+> [!quote]- Texto literal: CTN, art. 194-A (Resumo Administração, p. 4) · conferido no Planalto (07/12/2026)
+> Art. 194-A. O trânsito em julgado da decisão definitiva do Supremo Tribunal Federal e do Superior Tribunal de Justiça com efeito vinculante no âmbito judicial vinculará também a administração tributária.
+
+**Art. 195:** o Fisco pode examinar livros/arquivos/documentos, limitado ao <mark>objeto da investigação</mark> (Súm. 439); conservação <mark>até a prescrição</mark> (não 5 nem 10 anos). **Art. 199:** assistência mútua e permuta de informações; a permuta com Estados estrangeiros é <mark>exclusiva da União</mark>. **Art. 199-A (LC 236):** compartilhamento, <mark>via convênio</mark>, de fiscalização/lançamento/cobrança e estrutura do PAF (não altera competências). **Art. 200:** força pública quando houver embaraço/desacato ou for necessária. *(Resumo Administração, p. 9–23)*
+
+> [!quote]- Texto literal: CTN, art. 199-A (Resumo Administração, p. 23) · conferido no Planalto (07/12/2026)
+> Art. 199-A. As Fazendas Públicas da União, dos Estados, do Distrito Federal e dos Municípios poderão estabelecer entre si, mediante convênio, o compartilhamento das atividades de fiscalização, lançamento e cobrança de tributos e de sua estrutura destinada ao processo administrativo fiscal, com vistas à otimização do exercício de sua capacidade tributária.
+
+**Dívida Ativa (art. 201, LC 236/2026):** o §2º garante o <mark>controle de legalidade</mark> (certeza, liquidez e exigibilidade) — direito do contribuinte e dever da Fazenda, a qualquer tempo; o §3º fixa prazo de encaminhamento à inscrição: <mark>90 dias úteis</mark> (regra), <mark>até 120</mark> (maior conformidade), <mark>60</mark> (baixo recolhimento espontâneo). *(Resumo Administração, p. 25–26)*
+
+> [!quote]- Texto literal: CTN, art. 201, §3º (Resumo Administração, p. 26) · conferido no Planalto (07/12/2026)
+> § 3º O órgão responsável pela constituição do crédito deve encaminhar todas as informações necessárias para a inscrição em dívida ativa e a cobrança, administrativa ou judicial, dos créditos de natureza tributária ou não tributária, definitivamente constituídos ou reconhecidos pelo sujeito passivo, no prazo máximo de 90 (noventa) dias úteis a partir de sua exigibilidade, podendo ser ampliado a até 120 (cento e vinte) dias úteis para contribuintes de maior índice de conformidade, e devendo ser reduzido para 60 (sessenta) dias úteis para aqueles com histórico de baixo recolhimento espontâneo, salvo disposição de lei em sentido contrário.
+
+**Art. 211-B (LC 236/2026):** <mark>União, DF, Estados e Municípios</mark> têm <mark>2 anos</mark> para atualizar a legislação e adotar, no mínimo, os arts. 208-A a 208-J; sem implementação, aplicam-se esses artigos. ⚠️ ≠ art. 211-A (que só fala em E/DF/M, p/ o art. 142, §5º). *(Resumo Administração, p. 55)*
+
+> [!example]- Cobrado em prova (PDF 14, Administração Tributária): 32 questões, 32 FGV (curadoria de 10/12/2026)
+> *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 14 entre parênteses.*
+>
+> **Fiscalização (arts. 194 a 196 e 200)**
+> - **FGV 2024, Pref. Caraguatatuba** (p. 63): a primeira formalidade da fiscalização é o **documento/termo de início** (art. 196, § 2º, LC 236), não intimação nem pedido de informações. → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 196]]
+> - **FGV 2024, Pref. Caraguatatuba** (p. 75): pela legalidade, **toda** atividade de fiscalização depende de lei. → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|fiscalização]]
+> - **FGV 2025, SEFAZ-PR** (p. 59): o **sigilo comercial** não é oponível ao fiscal: não se aplicam disposições excludentes do direito de examinar livros e documentos (art. 195). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 195]]
+> - **FGV 2024, TCE-PA** (p. 61): livros e comprovantes guardam-se **até a prescrição** dos créditos (art. 195, parágrafo único); só o item I estava certo. → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 195]]
+> - **FGV 2024, Pref. São José dos Campos** (p. 68): **imunidade não dispensa** obrigação acessória nem fiscalização (art. 194, § 1º). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 194]]
+> - **FGV 2024, Pref. São José dos Campos** (p. 71): a legislação de fiscalização alcança contribuintes ou não, inclusive imunes e isentos de caráter pessoal; não há limite legal ao exame de livros (itens I e III). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|arts. 194 e 195]]
+> - **FGV 2024, Pref. São José dos Campos** (p. 69): autoridade federal requisita **força pública** se houver embaraço ou desacato (art. 200); a presunção da dívida ativa é **relativa** (itens I e III). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 200]] · [[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)|art. 204]]
+>
+> **Informações de terceiros (art. 197) e acesso a dados bancários**
+> - **FGV 2026, ALE-RO** (p. 54): o fisco requisita **direto** dados cadastrais, patrimoniais e financeiros, sem ordem judicial (art. 197; Tema 225; LC 105, art. 6º). → [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)|sigilo bancário]]
+> - **FGV 2025, TCE-PE** (p. 56): a requisição a terceiros é legítima, salvo dever legal de segredo profissional (art. 197, parágrafo único). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 197]]
+> - **FGV 2024, Pref. São José dos Campos** (p. 67): a **administradora de imóveis** informa imóveis e aluguéis do cliente. → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 197]]
+> - **FGV 2023, SEFAZ-MG** (p. 78): a administradora de bens é obrigada a informar (art. 197, III). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 197]]
+> - **FGV 2022, TJ-TO** (p. 83): os entes **podem compartilhar** cadastros e informações fiscais, na forma da lei ou de **convênio** (art. 199). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 199]] · [[P2 - Direito Tributário#Art. 37, XXII (CF/88): as administrações tributárias|art. 37, XXII]]
+>
+> **Sigilo fiscal (arts. 198 e 199)**
+> - **FGV 2026, ALE-RO** (p. 53): servidor não divulga informação obtida em razão do ofício (art. 198, caput). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198]]
+> - **FGV 2025, TCE-RR** (p. 60): protegida é a **situação econômica ou financeira** do contribuinte; dívida ativa não é sigilosa. → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198]]
+> - **FGV 2024, TCE-PA** (p. 75): divulgar a situação financeira e o estado dos negócios **viola** o sigilo; o translado do sigilo bancário ao fiscal (Tema 225) e o CADIN não violam. → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198]]
+> - **FGV 2024, ALEP** (p. 65): é vedado passar informação a autoridade administrativa **antes** de instaurado o processo (art. 198, § 1º, II). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198, § 1º]]
+> - **FGV 2024, AL-TO** (p. 62): CPI quebra sigilo bancário e fiscal com **justificativa** adequada; parcelamento e moratória podem ser divulgados. → [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)|CPI]] · [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198, § 3º]]
+> - **FGV 2024, Pref. Belo Horizonte** (p. 64): o Município **não** troca informação com Estado estrangeiro: só a **União**, por tratado ou convênio (art. 199, parágrafo único). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 199]]
+> - **FGV 2022, Senado** (p. 84): divulgar **benefício fiscal de pessoa jurídica** não viola o sigilo (art. 198, § 3º). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198, § 3º]]
+> - **FGV 2022, PC-AM** (p. 85): podem ser divulgadas representações fiscais para fins penais, inscrições em dívida ativa e parcelamentos (itens I, II e III). → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198, § 3º]]
+> - **FGV 2021, SEFAZ-ES** (p. 86): lei estadual que divulga essas mesmas hipóteses **não viola** o sigilo. → [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 198, § 3º]]
+>
+> **Dívida ativa, CDA e protesto**
+> - **FGV 2025, TCE-PE** (p. 57): a CDA **não** pode ser substituída para trocar o **sujeito passivo** (Súmula 392 do STJ). → [[P2 - Direito Tributário#1.2.3. Substituição da CDA|substituição da CDA]]
+> - **FGV 2022, Senado** (p. 82): omitir requisito obrigatório do termo de inscrição **anula** a inscrição (art. 203). → [[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)|dívida ativa]]
+> - **FGV 2024, Pref. São José dos Campos** (p. 74): **não se protesta** dívida sem CDA. → [[P2 - Direito Tributário#Dívida Ativa Tributária (arts. 201 a 204 do CTN)|protesto de CDA]]
+>
+> **Certidões**
+> - **FGV 2023, Analista Tributário da RFB** (p. 80): crédito constituído e **não vencido** (prazo de 30 dias para pagar ou impugnar) dá **certidão positiva com efeito de negativa** (art. 206). → [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)|art. 206]]
+> - **FGV 2023, SEFAZ-MG** (p. 79): no 25º dia após o auto de infração, a certidão é positiva com efeito de negativa. → [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)|art. 206]]
+> - **FGV 2024, Pref. São José dos Campos** (p. 72): impugnação tempestiva **suspende** a exigibilidade e dá direito à certidão positiva com efeito de negativa. → [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)|art. 206]]
+> - **FGV 2021, TJ-MG** (p. 81): com recurso administrativo pendente, a empresa pode participar de licitação que exige prova de quitação. → [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)|art. 206]]
+> - **FGV 2024, TCE-PA** (p. 66): pede a hipótese em que a recusa da certidão é **ilegal**; gabarito do PDF: tributo por homologação enquanto não homologado. A divergência GFIP × guia, ao contrário, **legitima** a recusa (Tema 402). ⚠️ A alternativa D (recurso pendente contra indeferimento de compensação) também parece hipótese de recusa ilegal: conferir. → [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)|Tema 402]]
+>
+> **Prazos, falência e a administração tributária na CF**
+> - **FGV 2023, Pref. Rio de Janeiro** (p. 76): prazo contínuo, exclui o dia de início e só começa ou vence em **dia útil** (feriado municipal empurra o início). → [[P2 - Direito Tributário#Disposições Finais e Transitórias (arts. 209 a 218 do CTN)|art. 210]]
+> - **FGV 2023, AFRFB** (p. 77): ordem na falência: acidente de trabalho (sem o teto de 150 salários-mínimos), garantia real até o valor do bem, crédito tributário e depois os demais (art. 186 com a Lei 11.101, art. 83). → [[P2 - Direito Tributário#Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)|garantias e privilégios]]
+> - **FGV 2024, Pref. São José dos Campos** (p. 70): as administrações tributárias reúnem **servidores de carreiras específicas**; sanção política é inconstitucional. → [[P2 - Direito Tributário#Art. 37, XXII (CF/88): as administrações tributárias|art. 37, XXII]]
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]: os Temas 225 e 990 (acesso a dados bancários).
+> - [[P2 - Direito Tributário#1.2. Inscrição em Dívida Ativa e CDA]]: o art. 202/203/204 na imersão de Processo Tributário.
+> - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: o art. 208-G (precedente vinculante) e o 211-B.
+
+> *(Resumo Administração Tributária, p. 3–55)*
 
 ### Sigilo bancário e acesso do Fisco (LC 105/2001)
 - [x] status [dom:: 3] [peso:: 3] [prova:: 4] ✅ 2026-10-27
@@ -6188,7 +6194,1244 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 
 > *(Resumo Repartição de Receitas Tributárias, p. 4–21)*
 
+## Ricardo Alexandre
+- [ ] status [dom:: 3] [peso:: 3]
+
+
+A questão não está perguntando quem pode criar tributo, mas para que serve a repartição constitucional das receitas já arrecadadas. O tema mora nos arts. 157 a 162 da Constituição. A lógica é federativa: **a Constituição distribui parcelas de receita entre União, estados, DF e municípios para dar sustentação financeira à autonomia desses entes e reduzir desequilíbrios regionais.** O próprio art. 161, II, fala em critérios de rateio “**objetivando promover o equilíbrio socioeconômico**” entre estados e entre municípios.
+
+
 # Bloco D:   
+## Impostos Federais, Estaduais, Municipais
+
+### 9. Impostos da União na CF (art. 153, §§ 1º a 5º)
+- [ ] status [dom:: 3] [peso:: 3]
+
+**A ideia em uma frase:** a CF dá uma regra própria a cada imposto da União, e só II, IE, IPI e IOF podem ter a <mark style="background:#fff88f">alíquota alterada pelo Poder Executivo</mark>.
+
+| Imposto | Regra do parágrafo |
+| --- | --- |
+| II, IE, IPI e IOF | o Poder Executivo pode <mark style="background:#fff88f">alterar as alíquotas</mark>, atendidas as condições e os limites da lei (§ 1º; incisos I, II, IV e V) |
+| IR | informado pelos critérios da <mark style="background:#fff88f">generalidade, universalidade e progressividade</mark>, na forma da lei (§ 2º, I; o inciso II está revogado) |
+| IPI | <mark style="background:#fff88f">seletivo</mark>, em função da essencialidade; <mark style="background:#fff88f">não cumulativo</mark>; não incide sobre industrializados destinados ao exterior; impacto reduzido na aquisição de bens de capital (§ 3º) |
+| ITR | <mark style="background:#fff88f">progressivo</mark>, para desestimular propriedades improdutivas; não incide sobre pequenas glebas rurais exploradas pelo proprietário que não possua outro imóvel; <mark style="background:#fff88f">fiscalizado e cobrado pelos Municípios</mark> que optarem, sem redução do imposto ou renúncia fiscal (§ 4º) |
+| Ouro (ativo financeiro ou instrumento cambial) | sujeita-se <mark style="background:#fff88f">exclusivamente</mark> ao IOF (inciso V), devido na operação de origem; alíquota mínima de 1%; 30% para o Estado, DF ou Território de origem e 70% para o Município de origem (§ 5º) |
+
+⚠️ O § 1º cita só as alíquotas (não a base de cálculo) e só os incisos I, II, IV e V: o IR (inciso III) não está na lista. *(p. 91)*
+
+> [!quote]- Texto literal: Art. 153, §§ 1º a 5º (CF/88, ed. Senado 2026, p. 91)
+> § 1º É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as alíquotas dos impostos enumerados nos incisos I, II, IV e V.
+>
+> § 2º O imposto previsto no inciso III:
+>
+> I – será informado pelos critérios da generalidade, da universalidade e da progressividade, na forma da lei;
+>
+> II – (Revogado).
+>
+> § 3º O imposto previsto no inciso IV:
+>
+> I – será seletivo, em função da essencialidade do produto;
+>
+> II – será não cumulativo, compensando-se o que for devido em cada operação com o montante cobrado nas anteriores;
+>
+> III – não incidirá sobre produtos industrializados destinados ao exterior;
+>
+> IV – terá reduzido seu impacto sobre a aquisição de bens de capital pelo contribuinte do imposto, na forma da lei.
+>
+> § 4º O imposto previsto no inciso VI do caput:
+>
+> I – será progressivo e terá suas alíquotas fixadas de forma a desestimular a manutenção de propriedades improdutivas;
+>
+> II – não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel;
+>
+> III – será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal.
+>
+> § 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do caput deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos:
+>
+> I – trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;
+>
+> II – setenta por cento para o Município de origem.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)]]: o CTN comparado ao § 1º, com a regra de que o Executivo altera só as alíquotas.
+> - [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)]]: fato gerador e base de cálculo de IR e ITR no CTN; o § 4º, III (Município que opta por fiscalizar e cobrar o ITR) e o art. 158, II (a totalidade do ITR para ele) são a regra constitucional.
+> - [[P1 - Direito Constitucional#Dos Impostos da União (arts. 153 e 154 da CF/1988)]]: texto literal do caput e do art. 154; Imposto Seletivo (§ 6º).
+> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o ouro-ativo financeiro (30/70) e o ITR de Município optante, na repartição.
+
+*(CF/88, ed. Senado 2026, p. 91)*
+
+### 3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
+
+**A ideia em uma frase:** os dois são da União: o II tributa a <mark style="background:#fff88f">entrada</mark> de produto estrangeiro, e o IE tributa a saída de produto nacional ou nacionalizado.
+
+*(CTN comentado, Guruja, p. 15–17)*
+
+| Elemento | II | IE |
+| --- | --- | --- |
+| Competência | União | União |
+| Fato gerador | entrada de produtos estrangeiros no território nacional | saída de produtos nacionais ou nacionalizados do território nacional |
+| Base de cálculo | alíquota **específica**: unidade de medida; **ad valorem**: preço normal de venda em condições de livre concorrência; **leilão**: preço da arrematação (bens apreendidos ou abandonados) | alíquota específica: unidade de medida; ad valorem: preço normal de venda em condições de livre concorrência |
+| Contribuinte | importador (ou quem a lei equiparar) e arrematante | exportador ou quem a lei a ele equiparar |
+
+⚠️ Só a flexibilidade das **alíquotas** (arts. 21 e 26) foi recepcionada. ⚠️ O art. 28 (destinação da receita líquida) **não foi recepcionado**, segundo a doutrina majoritária, pela vedação de vinculação de receita de impostos (CF 167, IV).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q56 (gab. A · oficial)
+> **Trecho usado:** "Contribuinte | … | exportador ou quem a lei a ele equiparar"
+> **Como cobrou:** literalidade — CTN art. 27: contribuinte do IE é o exportador ou quem a lei a ele equiparar
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q56]]
+
+### 4. Imposto sobre Produtos Industrializados — IPI (arts. 46 a 51)
+- [ ] status [dom:: 3] [peso:: 3]
+
+> [!warning]- Muda em 2027 (ADCT, art. 126, EC 132/2023)
+> Alíquotas do IPI reduzidas a **zero**, exceto para produtos com industrialização incentivada na Zona Franca de Manaus, e sem cobrança cumulativa com o Imposto Seletivo. O IPI **não foi extinto**. Ver [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]].
+
+*(CTN comentado, Guruja, p. 24–26)*
+
+| Elemento | Descrição |
+| --- | --- |
+| Competência | União |
+| Fato gerador | desembaraço aduaneiro (importado) · saída do estabelecimento · arrematação em leilão de produto apreendido ou abandonado |
+| Base de cálculo | importação: preço normal (art. 20, II) + II + taxas + encargos cambiais; saída: valor da operação (na falta, preço corrente no atacado); leilão: preço da arrematação |
+| Contribuinte | importador · industrial · comerciante · arrematante; **contribuinte autônomo** = qualquer estabelecimento de importador, industrial, comerciante ou arrematante |
+
+Seletivo em função da essencialidade e não cumulativo (arts. 48 e 49). Arts. 52 a 62: **revogados** (1966/1968); o art. 52 tratava do imposto estadual e o art. 60 do municipal sobre circulação de mercadorias.
+
+### 5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)
+- [ ] status [dom:: 3] [peso:: 3]
+
+> [!warning]- Muda em 2027 (EC 132/2023, art. 3º)
+> O art. 153, V, da CF perde a palavra **seguro**: fica "operações de crédito e câmbio ou relativas a títulos ou valores mobiliários". Literal em [[P2 - Reforma Tributária#EC art. 3º: CF arts. 37, §§ 17 e 18, 195, §§ 9º e 19, e 239]].
+
+*(CTN comentado, Guruja, p. 27–28)*
+
+| Operação | Fato gerador | Base de cálculo |
+| --- | --- | --- |
+| Crédito | entrega ou disponibilização dos recursos | <mark style="background:rgba(255,0,0,0.25)">montante total da obrigação (principal + juros)</mark> |
+| Câmbio | entrega ou disponibilização da moeda (nacional ou estrangeira) | valor em moeda nacional recebido ou posto à disposição |
+| Seguro | emissão da apólice ou recebimento do prêmio | montante do prêmio |
+| Títulos e valores mobiliários | emissão, transmissão, pagamento ou resgate | emissão: valor nominal + ágio (se houver); transmissão: preço, valor nominal ou cotação (conforme a lei); resgate: preço |
+
+**Contribuinte:** <mark style="background:rgba(255,0,0,0.25)">qualquer das partes, conforme a lei definir</mark>. ⚠️ O art. 67 (destinação da receita líquida) também **não foi recepcionado** (CF 167, IV). ⚠️ **Exclusão recíproca:** operação de crédito documentada por título (ex.: debênture) sofre o IOF **uma só vez** — como crédito (inciso I) **ou** como operação com título (inciso IV), nunca ambos.
+
+### 6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)
+- [ ] status [dom:: 3] [peso:: 3]
+
+**A ideia em uma frase:** o IR tributa a <mark style="background:#fff88f">renda ou o provento que se torna disponível</mark>; o ITR tributa o imóvel fora da zona urbana. Os dois são da União.
+
+*(CTN comentado, Guruja, p. 18 e 23–24)*
+**IR** — competência da União. Fato gerador: **aquisição da disponibilidade econômica ou jurídica** de renda ou de proventos.
+
+| | Conceito | Exemplos (CTN comentado) |
+| --- | --- | --- |
+| **Renda** | produto gerado por fonte permanente (capital, trabalho ou a combinação) | capital: juros, aluguéis, dividendos, lucros; trabalho: salários, honorários, comissões |
+| **Proventos** | acréscimos patrimoniais que não se enquadram como "produto" | ganho de capital (venda de imóvel por valor superior ao de compra); prêmios de loteria |
+
+Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos proventos tributáveis. Contribuinte: o titular da renda ou dos proventos (ou seu possuidor). ⚠️ A **fonte pagadora** retém e recolhe, mas é **responsável**, não contribuinte.
+
+- **Art. 43, §1º:** a incidência do IR <mark>independe da denominação</mark> da receita ou do rendimento, da localização, condição jurídica ou nacionalidade da fonte, da origem e da forma de percepção. **§2º:** nos rendimentos do exterior, a lei estabelece as condições e o momento da disponibilidade para a incidência.
+
+**ITR** — competência da União. Fato gerador: propriedade, domínio útil ou posse de imóvel **por natureza fora da zona urbana**. Base de cálculo: **valor fundiário** (preço da **terra nua**, sem construções, plantações ou benfeitorias). Contribuinte: proprietário, titular do domínio útil ou possuidor.
+
+> [!quote]- Texto literal: Art. 43 (CTN Guruja, p. 23) · conferido no Planalto (07/12/2026)
+> Art. 43 O imposto, de competência da União, sobre a renda e proventos de qualquer natureza tem como fato gerador a aquisição da disponibilidade econômica ou jurídica:
+> I - de renda, assim entendido o produto do capital, do trabalho ou da combinação de ambos;
+> II - de proventos de qualquer natureza, assim entendidos os acréscimos patrimoniais não compreendidos no inciso anterior.
+>
+> § 1º A incidência do imposto independe da denominação da receita ou do rendimento, da localização, condição jurídica ou nacionalidade da fonte, da origem e da forma de percepção.
+>
+> § 2º Na hipótese de receita ou de rendimento oriundos do exterior, a lei estabelecerá as condições e o momento em que se dará sua disponibilidade, para fins de incidência do imposto referido neste artigo.
+
+*(CTN comentado, Guruja, p. 23)*
+
+### Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)
+
+**A ideia em uma frase:** os julgados e as leis deste tópico dizem, em cada imposto da União, <mark style="background:#fff88f">quando ele é devido e o que fica fora dele</mark>. *(leitura didática)*
+
+**II/IE:** II — FG é a <mark>entrada</mark>, mas o cálculo é pelo <mark>registro da DI</mark> (despacho p/ consumo; REsp 362.910); regimes de admissão/exportação temporária suspendem; a alteração de alíquota pode ser outorgada à <mark>CAMEX</mark> (RE 570.680); IE — FG no <mark>registro da exportação no SISCOMEX</mark> (Decreto 6.759/09, art. 213, p.u.); alíquota <mark>30%</mark>, podendo o Executivo variar até 150% (DL 1.578/77, art. 3º). ⚠️ II, IE, IPI, IOF e ITR são lançados por <mark>homologação</mark>. *(Resumo Impostos da União, p. 4–11)*
+
+**IPI:** <mark>SV 58</mark> — não há crédito de insumo isento/alíq. zero/não tributado; crédito de produto isento/alíq. zero só pós <mark>Lei 9.779/99</mark>; <mark>Súm. 495/STJ</mark> — ativo permanente não credita; RE 723.651 — IPI legítimo na importação de automóvel por PF p/ uso próprio; <mark>Tema 906</mark> — na revenda de importado há <mark>dois fatos geradores</mark> (desembaraço + saída); <mark>Súm. 671/STJ</mark> — não incide IPI se <mark>furto/roubo</mark> após a saída e antes da entrega. *(Resumo Impostos da União, p. 19–24)*
+
+**IOF:** ouro — "operação de origem" = 1ª aquisição por instituição autorizada ou desembaraço (RE 190.363); <mark>Súm. 664</mark> — inconstitucional IOF sobre poupança; <mark>SV 32</mark> — salvados de sinistro: incide <mark>IOF, não ICMS</mark>; <mark>Tema 104</mark> — IOF sobre mútuo PJ↔PF (não restrito a instituições financeiras). *(Resumo Impostos da União, p. 28–32)*
+
+**IR:** lançamento por <mark>homologação</mark> (a DIRPF não é "declaração"); disponibilidade <mark>econômica</mark> (caixa) × <mark>jurídica</mark> (competência) — a banca troca. ⚠️ súmulas: 627 (doença grave), 598 (laudo), 590 (previdência privada), 498 (danos morais não), 463 (horas extras sim), 447 (E/DF parte legítima), 386 (férias), 262 (cooperativas); ADI 5.422 (alimentos não); Tema 962 (Selic/repetição não). *(Resumo Impostos da União, p. 12–16)*
+
+**ITR:** imunidade de <mark>pequenas glebas</mark> (Lei 9.393/96, art. 2º: 100 ha Amazônia Ocidental/Pantanal; 50 ha Polígono das Secas/Amazônia Oriental; 30 ha demais); ⚠️ imóvel em zona urbana com <mark>destinação rural</mark> paga <mark>ITR</mark>, não IPTU (DL 57/66, art. 15); Município optante <mark>fiscaliza e cobra</mark> (100%) × não optante (50%, art. 158, II); alíquotas <mark>progressivas</mark> e sujeitas à anterioridade + noventena; imóvel <mark>invadido</mark> não paga (REsp 1.144.982). *(Resumo Impostos da União, p. 34–39)*
+
+> [!quote]- Texto literal: Súmula STJ 671 e Súmula Vinculante 58 (Resumo Impostos da União, p. 24)
+> Súmula 671/STJ: Não incide o IPI quando sobrevém furto ou roubo do produto industrializado após sua saída do estabelecimento industrial ou equiparado e antes de sua entrega ao adquirente.
+> Súmula Vinculante 58: Inexiste direito a crédito presumido de IPI relativamente à entrada de insumos isentos, sujeitos à alíquota zero ou não tributáveis, o que não contraria o princípio da não cumulatividade.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q1 (gab. D · oficial)
+> **Trecho usado:** "a alteração de alíquota pode ser outorgada à CAMEX (RE 570.680)"
+> **Como cobrou:** jurisprudência — alteração de alíquota do IE por órgão colegiado do Executivo nos limites da lei (não privativa do Presidente)
+> **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q1]]
+
+> [!example]- Cobrado em prova (PDF 15, Impostos da União): 19 questões, 11 FGV (curadoria de 10/12/2026)
+> *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 15 entre parênteses.*
+>
+> **II e IE**
+> - **FGV 2023, Analista Tributário da RFB** (p. 54): contribuinte do IE é o exportador **ou quem a lei a ele equiparar**; o IE não se sujeita a nenhuma anterioridade; o Executivo só altera a alíquota **nas condições e limites da lei**; alcança produto nacional **e nacionalizado**. → [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)|II e IE]]
+> - **FGV 2024, ALEP** (p. 50): fato gerador do IE é a **saída** do território nacional, não a venda, a chegada ao destino nem o câmbio. → [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)|II e IE]]
+> - **CEBRASPE 2019, SEFAZ-DF** (p. 46): o **arrematante** de produto apreendido é contribuinte do II (certo). → [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)|II e IE]]
+>
+> **IPI**
+> - **FGV 2022, Senado** (p. 60): lei que aumenta o IPI e manda incidir sobre produto exportado é inválida nesse ponto: o IPI é seletivo, não cumulativo, segue só a **noventena** e é **imune na exportação**. → [[P2 - Direito Tributário#4. Imposto sobre Produtos Industrializados — IPI (arts. 46 a 51)|IPI]]
+> - **CEBRASPE 2024, SEFAZ-AC** (p. 70): característica do IPI é a **seletividade** pela essencialidade (não progressividade; fiscalização por Município é só do ITR). → [[P2 - Direito Tributário#4. Imposto sobre Produtos Industrializados — IPI (arts. 46 a 51)|IPI]]
+>
+> **IOF (ouro)**
+> - **FGV 2023, TCE-ES** (p. 53): ouro como ativo financeiro paga **só IOF**, e **30%** vão ao Estado de origem. → [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)|Impostos da União na CF]]
+>
+> **IR**
+> - **FGV 2024, DATAPREV** (p. 52): percentual fixo de lucratividade aplicado à receita bruta = **lucro presumido**. → [[P2 - Legislação Tributária Federal#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)|lucro presumido]]
+> - **FURB 2025, Pref. Florianópolis** (p. 62): o IR segue **generalidade, universalidade e progressividade**, e a hora extra **é** tributada. → [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)|IR e ITR]] · [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)|art. 153, § 2º]]
+> - **FEPESE 2024, Pref. Caçador** (p. 69): o critério pessoal (domicílio, residência) que alcança toda renda é a **generalidade**. → [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)|art. 153, § 2º]]
+>
+> **ITR**
+> - **FGV 2023, AFRFB** (p. 57): terreno de marinha em área urbana usado para cultivo paga **ITR** (destinação rural); auditores desacatados podem requisitar a **guarda municipal** (CTN, art. 200). → [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)|ITR]] · [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 200]]
+> - **FGV 2023, Câmara dos Deputados** (p. 53): o **possuidor com *animus domini***, em vias de usucapir, pode ser contribuinte do ITR (possuidor a qualquer título, CTN art. 31). → [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)|ITR]]
+> - **CEBRASPE 2022, Pref. Maringá** (p. 71): a competência é da União; o Município que **optar** recebe fiscalização e cobrança (capacidade ativa), sem renúncia. → [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)|art. 153, § 4º]]
+> - **CEBRASPE 2022, Pref. Maringá** (p. 72): o ITR não incide sobre **pequenas glebas** exploradas por proprietário sem outro imóvel. → [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)|art. 153, § 4º]]
+> - **CEBRASPE 2021, Pref. Aracaju** (p. 73): o Município que não fez a opção ainda **pode** passar a fiscalizar e cobrar, mesmo sem competência para instituir. → [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)|art. 153, § 4º]]
+>
+> **IGF**
+> - **FGV 2023, SEFAZ-MG** (p. 58): o IGF depende de **lei complementar** e sua receita vai ao **Fundo de Combate e Erradicação da Pobreza** (ADCT, art. 80, III). → [[P2 - Direito Tributário#Imposto, competências especiais e a não afetação|competências especiais]]
+> - **FGV 2024, Câmara Municipal de São Paulo** (p. 56): IGF aplicado em transferência de renda exerce a função **distributiva**. → [[P2 - Direito Tributário#Imposto, competências especiais e a não afetação|competências especiais]]
+>
+> **Imposto Seletivo**
+> - **FGV 2024, SMF Cuiabá** (p. 48): o IS **pode ter o mesmo fato gerador e a mesma base** de outros tributos. → [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)|Imposto Seletivo]]
+> - **FGV 2024, SMF Cuiabá** (p. 49): o IS **não incide** sobre energia elétrica e telecomunicações; não integra a própria base; alíquotas por **lei ordinária**. → [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)|Imposto Seletivo]]
+> - **CEBRASPE 2025, SEFAZ-SE** (p. 61): alíquotas do IS fixadas por **lei ordinária** (não incide em exportação nem em energia e telecom; incidência única). → [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)|Imposto Seletivo]]
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU]]: o contraponto ITR × IPTU.
+> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o art. 158, II (ITR 50%/100%).
+> - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]]: o IS (que conviverá com os federais).
+
+> *(Resumo Impostos da União, p. 4–39)*
+
+### IRPJ — Lucro Real (RIR/2018, Título VIII, arts. 257 a 586)
+
+> [!info]- Ponte
+> O IRPJ completo está em [[P2 - Legislação Tributária Federal]]; aqui fica só um resumo do lucro real.
+
+#### Conceito e obrigatoriedade (arts. 257 a 259)
+
+**A ideia em uma frase:** lucro real é o <mark style="background:#fff88f">lucro líquido contábil já ajustado</mark> pelas regras fiscais, e certas empresas são obrigadas a apurá-lo.
+
+> Art. 258. O lucro real é o lucro líquido do período de apuração ajustado pelas adições, exclusões ou compensações prescritas ou autorizadas pelo RIR. §1º A apuração do lucro real é sempre precedida da apuração do lucro líquido pelas normas contábeis (lei comercial) — a contabilidade vem primeiro, o ajuste fiscal vem depois. §2º Valor que compete a outro período de apuração e foi ajustado (add/excl) no período errado deve ser revertido no período certo — regra de competência do ajuste, não do fato em si.
+
+> Art. 259. O lucro líquido do período é a soma algébrica do lucro operacional + demais receitas/despesas + participações, apurado pela lei comercial.
+
+⚠️ **Pegadinha clássica:** "lucro real" ≠ "lucro líquido contábil". Lucro real = lucro líquido **já ajustado** pelas adições/exclusões/compensações fiscais. A banca gosta de trocar os dois conceitos entre si nas alternativas.
+
+> Art. 257. Ficam obrigadas à apuração do lucro real as pessoas jurídicas: I - cuja receita total no ano-calendário anterior seja superior a R$ 78.000.000,00 (ou proporcional ao nº de meses, se período < 12 meses); II - bancos, financeiras, corretoras, seguradoras, entidades de previdência complementar aberta e afins; III - que tiverem lucros, rendimentos ou ganhos de capital oriundos do exterior; IV - que usufruam de isenção/redução de IR como benefício fiscal; V - que tenham feito pagamento mensal por estimativa no ano-calendário; VI - factoring; VII - securitizadoras de créditos imobiliários/financeiros/agronegócio; VIII - SPE de ME/EPP (LC 123/2006, art. 56); IX - emissoras de ações nos termos do art. 16 da Lei 13.043/2014.
+
+#### Ajustes do lucro líquido — adições e exclusões (arts. 260 e 261)
+
+**Adições (art. 260)** — regra geral: voltam ao lucro (I) custo/despesa/encargo/perda/provisão que a lei fiscal não deixa deduzir; (II) receita que não entrou na contabilidade mas a lei manda tributar. Casos frequentes em prova: CSLL lançada como despesa (sempre indedutível, volta a adicionar); despesas com brindes; despesas com alimentação de sócios/administradores (fora a exceção de refeição-convênio); doações fora das hipóteses de dedutibilidade (incentivos culturais/Pronas-Pronon); perdas em day-trade; perdas em renda variável/swap que excedem os ganhos da mesma espécie.
+
+**Exclusões e compensações (art. 261)** — podem ser excluídos: (I) valor dedutível pela lei fiscal mas não lançado na contabilidade; (II) receita que entrou na contabilidade mas a lei fiscal não tributa; (III) **prejuízo fiscal de período anterior, limitado a 30% do lucro líquido já ajustado pelas adições/exclusões** — a "trava dos 30%" (regra central de compensação, ver Cap. XIV abaixo).
+
+#### Compensação de prejuízos fiscais (arts. 579 a 586)
+
+- **Art. 580 — a trava dos 30%.** Prejuízo fiscal só compensa até <mark style="background:rgba(255,0,0,0.25)">30% do lucro líquido ajustado do período</mark> — mesmo que o prejuízo acumulado seja maior, sobra pra períodos seguintes (não há prazo de decadência pra usar o saldo, só o limite de 30% por período). Exige manter livros/documentos comprobatórios do prejuízo.
+- **Art. 581 — prejuízo não operacional só compensa com lucro da mesma natureza** (venda de imobilizado/investimento/intangível com prejuízo só abate contra lucro de mesma origem, não contra o lucro operacional normal), ainda sujeito à trava de 30%. Não se aplica a baixa por bem imprestável/obsoleto/em desuso (isso é perda normal, não "prejuízo não operacional").
+- **Art. 583 — atividade rural é exceção à trava de 30%**: prejuízo de atividade rural compensa integralmente com lucro da mesma atividade em períodos futuros, <mark style="background:rgba(255,0,0,0.25)">sem limite percentual</mark>.
+- **Art. 584 — mudança de controle societário + ramo de atividade.** ⚠️ Pegadinha de prova: a vedação só vale se as **duas** mudanças ocorrerem **<mark style="background:rgba(255,0,0,0.25)">cumulativamente</mark>** entre a apuração e a compensação. Mudar só o controle, ou só o ramo, não impede compensar o prejuízo próprio.
+- **Art. 585 — sucessão (incorporação/fusão/cisão).** A sucessora **<mark style="background:rgba(255,0,0,0.25)">nunca</mark>** compensa prejuízo fiscal da sucedida. Na cisão **parcial**, a própria cindida pode compensar os seus próprios prejuízos, mas só proporcionalmente à parcela do patrimônio líquido que restou com ela.
+- **Art. 586 — Sociedade em Conta de Participação (SCP).** Prejuízo da SCP só compensa com lucro real da mesma SCP — vedada a compensação cruzada entre SCPs diferentes ou entre a SCP e o sócio ostensivo.
+
+
+### 1. Introdução ao Imposto Predial e Territorial Urbano - IPTU
+- [ ] status [dom:: 1] [peso:: 3]
+
+**A ideia em uma frase:** o IPTU é o imposto municipal sobre a <mark style="background:#fff88f">propriedade, o domínio útil ou a posse de imóvel em zona urbana</mark>, calculado pelo valor venal.
+
+| Elemento | Descrição (CTN) |
+| --- | --- |
+| Fato gerador | propriedade, domínio útil ou posse de bem imóvel em **zona urbana** |
+| Zona urbana | pelo menos **2 de 5 melhoramentos**: meio-fio/calçamento com canalização; abastecimento de água; sistema de esgoto; iluminação pública (com ou sem posteamento); escola primária ou posto de saúde a até 3 km |
+| Flexibilização | o Município pode, por lei, incluir na zona urbana loteamento aprovado destinado à ocupação, mesmo sem os melhoramentos |
+| Base de cálculo | valor venal do imóvel |
+| Contribuinte | proprietário, titular do domínio útil ou possuidor a qualquer título |
+
+**Bem imóvel para o IPTU:** por **natureza** (solo com sua superfície) ou por **acessão física** (o que se incorpora ao solo de modo permanente, como construções e plantações).
+
+**O que a CF permite variar na alíquota:**
+
+**Art. 156.** Compete aos Municípios instituir impostos sobre:
+**I - propriedade predial e territorial urbana;**
+**§ 1º** Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, **o imposto previsto no inciso I poderá:** 
+I – <mark class="prova" style="background:rgba(0,170,170,0.28)">ser progressivo em razão do valor do imóvel</mark>; e 
+**II – ter alíquotas diferentes de acordo com a localização e o uso do imóvel.**
+
+- **Art. 156, § 1º-A:** o IPTU <mark style="background:#fff88f">não incide sobre templos de qualquer culto</mark>, ainda que as entidades abrangidas pela imunidade do art. 150, VI, "b", sejam <mark style="background:#fff88f">apenas locatárias</mark> do imóvel. *(p. 95)*
+- **Art. 182, § 4º:** o Município pode, mediante <mark style="background:#fff88f">lei específica</mark> para área incluída no <mark style="background:#fff88f">plano diretor</mark> e nos termos da lei federal, exigir do proprietário de solo urbano não edificado, subutilizado ou não utilizado que promova seu adequado aproveitamento, sob pena, <mark style="background:#fff88f">sucessivamente</mark>, de: I, parcelamento ou edificação compulsórios; II, IPTU <mark style="background:#fff88f">progressivo no tempo</mark>; III, desapropriação com pagamento em títulos da dívida pública (emissão previamente aprovada pelo Senado, resgate em até dez anos, parcelas anuais, iguais e sucessivas, com o valor real da indenização e os juros legais). ⚠️ A ordem I, II, III é a do texto. *(p. 117)*
+
+**Jurisprudência — IPTU**
+
+⚠️ Progressividade de alíquotas × alíquotas diferenciadas: antes da EC 29/2000, lei municipal que instituísse alíquotas *progressivas* de IPTU era inconstitucional, salvo para assegurar a função social da propriedade (Súmula STF 668). Mas alíquotas *diferenciadas* por localização/uso (edificado × não edificado, residencial × não residencial) já eram constitucionais mesmo antes da EC 29/2000 (STF, Plenário, 11/05/2020).
+
+Legitimidade passiva: o promitente comprador é legitimado a figurar no polo passivo da execução fiscal de IPTU **junto com** o proprietário registrado no Registro de Imóveis — cabe ao legislador municipal eleger o sujeito passivo entre as hipóteses do CTN.
+> Súmula STF 583. Promitente comprador de imóvel residencial transcrito em nome de autarquia é contribuinte do imposto predial territorial urbano.
+
+> Súmula STJ 399. Cabe à legislação municipal estabelecer o sujeito passivo do IPTU.
+
+Legitimidade ativa: o locatário não é contribuinte nem responsável pelo IPTU e, por isso, não pode discutir a relação jurídico-tributária nem pedir a repetição de indébito do IPTU, da Taxa de Conservação e Limpeza Pública e da Taxa de Iluminação Pública do imóvel alugado. Cláusula do contrato de locação que lhe atribui o pagamento não altera o sujeito passivo perante o Fisco (art. 123 do CTN).
+> Súmula STJ 614. O locatário não possui legitimidade ativa para discutir a relação jurídico-tributária de IPTU e de taxas referentes ao imóvel alugado nem para repetir indébito desses tributos.
+
+Área urbanizável/de expansão urbana: a lei municipal que assim classifica a área afasta, por si só, a exigência dos melhoramentos do art. 32, § 1º, CTN.
+> Súmula STJ 626. A incidência do IPTU sobre imóvel situado em área considerada pela lei local como urbanizável ou de expansão urbana <mark style="background:#fff88f">não está condicionada à existência dos melhoramentos</mark> elencados no art. 32, § 1º, do CTN.
+
+> [!quote]- Texto literal: Art. 156, § 1º-A (CF/88, ed. Senado 2026, p. 95)
+> § 1º-A. O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea “b” do inciso VI do caput do art. 150 desta Constituição sejam apenas locatárias do bem imóvel.
+
+> [!quote]- Texto literal: Art. 182, § 4º (CF/88, ed. Senado 2026, p. 117)
+> § 4º É facultado ao Poder Público municipal, mediante lei específica para área incluída no plano diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, subutilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente, de:
+>
+> I – parcelamento ou edificação compulsórios;
+>
+> II – imposto sobre a propriedade predial e territorial urbana progressivo no tempo;
+>
+> III – desapropriação com pagamento mediante títulos da dívida pública de emissão previamente aprovada pelo Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais e sucessivas, assegurados o valor real da indenização e os juros legais.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q101 (gab. B · preliminar)
+> **Trecho usado:** "§ 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto no inciso I poderá: I – ser progressivo em razão do valor do imóvel"
+> **Como cobrou:** troca de termo — a certa é "(B)": além da progressividade para estimular a função social, o imposto "também pode ser progressivo em função do valor venal do imóvel", a base pode ser atualizada pelo Executivo conforme lei municipal e a competência é do "Município da situação do bem". Erradas: "Será progressivo exclusivamente em função do valor venal" (D e E), "Não será progressivo" após a EC 132/23 (C), "Município onde está domiciliado o seu proprietário" (A).
+> **Lastro:** PDF p. 11 · Q101
+> **Ponte:** a atualização da base pelo Executivo (art. 156, § 1º, III, EC 132) e a competência do Município da situação do imóvel constam da nota de [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]], não desta.
+
+> [!tip]- Lupa de prova: IPTU: progressividade pelo valor não é exclusiva
+> **O padrão:** lista de três características do IPTU; as erradas trocam a progressividade, o prazo de atualização da base ou o Município competente. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (D) e (E) "Será progressivo exclusivamente em função do valor venal do imóvel"; (C) "Não será progressivo para fatos geradores ocorridos após a edição da Emenda Constitucional 132/23"; (A) "compete ao Município onde está domiciliado o seu proprietário"; (D) atualização "a cada cinco anos".
+> **Como resolver:** art. 156, § 1º: o IPTU pode ser progressivo em razão do valor do imóvel e ter alíquotas diferentes por localização e uso, sem prejuízo da progressividade no tempo (art. 182, § 4º, II).
+
+> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q28 (gab. A · oficial)
+> **Trecho usado:** "Súmula STJ 399. Cabe à legislação municipal estabelecer o sujeito passivo do IPTU."
+> **Como cobrou:** troca de termo — V/F (gab. A: V, F, F, F). O item I (sujeito ativo é o município; sujeito passivo, o proprietário, "independentemente da existência de habite-se ou do uso efetivo") é o verdadeiro. Os itens sobre habite-se (II) e sobre lançamento "por declaração" (III) e "por homologação" (IV) do IPTU não têm regra correspondente na nota.
+> **Lastro:** Caderno tipo 3, p. 14 · Q28
+
+> [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q12 (gab. A · oficial)
+> **Trecho usado:** "Base de cálculo | valor venal do imóvel"
+> **Como cobrou:** conceito — a certa é "(A) a base de cálculo é o valor venal do imóvel, assim entendido o valor que o imóvel alcançaria para compra e venda à vista, segundo as condições de mercado". A "(D)" diz que "a testada do terreno é irrelevante"; a "(C)", que o valor só pode ser revisado em processo judicial. A nota só traz "valor venal do imóvel".
+> **Lastro:** PDF p. 5 · Q12
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q91 (gab. A · preliminar)
+> **Trecho usado:** "Flexibilização | o Município pode, por lei, incluir na zona urbana loteamento aprovado destinado à ocupação, mesmo sem os melhoramentos"
+> **Como cobrou:** conceito — quatro imóveis em Guarulhos; a certa é "(A) Os Imóveis 3 e 4 são considerados, respectivamente, imóvel não edificado e imóvel localizado em zona urbana", sendo o Imóvel 4 um terreno em loteamento aprovado fora das áreas com melhoramentos. A "(E)" diz que a zona urbana "exige obrigatoriamente a presença simultânea de meio-fio e esgotamento sanitário".
+> **Lastro:** PDF p. 8 · Q91
+
+> [!tip]- Lupa de prova: IPTU: zona urbana por melhoramentos ou por loteamento
+> **O padrão:** hipótese de quatro imóveis, cada um testando um conceito do IPTU (zona urbana, uso agrícola, obra em andamento, sítio de recreio). (padrão de 1 prova, não confirmado)
+> **A armadilha:** (E) a fixação do perímetro urbano "exige obrigatoriamente a presença simultânea de meio-fio e esgotamento sanitário"; (B) sítio de recreio fora da zona urbana "não constitui fato gerador"; (C) exploração agrícola com dois melhoramentos; (D) obra em andamento como imóvel edificado.
+> **Como resolver:** zona urbana exige pelo menos 2 de 5 melhoramentos, e a lei municipal pode incluir loteamento aprovado destinado à ocupação mesmo sem eles (tabela). As regras do sítio de recreio, do uso agrícola e da obra em andamento estão na lei municipal de Guarulhos (Lei 6.793/2010), que a nota não traz.
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]]: texto do art. 156, caput e § 1º (com o inciso III, base atualizada pelo Executivo) e a lupa das duas progressividades (fiscal, art. 156, § 1º, e no tempo, art. 182, § 4º).
+> - [[ERRO DIREITO TRIBUTÁRIO]]: linha do tempo do IPTU (EC 29/2000, EC 116/2022 e EC 132/2023) e a exigência de lei municipal para o decreto que atualiza a base.
+> - [[ERRO DIREITO TRIBUTÁRIO]]: questão da FCC sobre o templo locatário (art. 156, § 1º-A).
+
+*(CTN comentado, Guruja, p. 18–19)*
+
+*(CF/88, ed. Senado 2026, pp. 95 e 117)*
+
+(https://www.tecconcursos.com.br/aulas/materias/18/assuntos/5897)
+
+### 2. Imposto sobre Serviços - ISS
+- [x] status [dom:: 1] [peso:: 3] [prova:: 3] ✅ 2026-09-22
+
+**A ideia em uma frase:** o ISS é o imposto municipal sobre a <mark style="background:#fff88f">prestação de serviços da lista da LC 116/2003</mark>, devido, em regra, no local do estabelecimento prestador.
+
+**Roteiro do imposto:**
+
+| Pergunta | Regra geral |
+| --- | --- |
+| O que paga? | serviço da lista anexa, ainda que não seja a atividade preponderante do prestador |
+| Para qual Município? | o do estabelecimento prestador ou, na falta, o do domicílio do prestador, salvo os incisos I a XXV do art. 3º |
+| Quem paga? | o prestador; a lei pode atribuir a responsabilidade a terceiro |
+| Sobre qual valor? | o preço do serviço |
+| Com qual alíquota? | de 2% a 5% |
+
+**1.  ISS na LC 116/03 - Regra - Matriz do ISS**
+
+**1.1 Aspecto Material**
+
+- **Incidência**
+    - Tem como fato gerador a prestação de serviços constantes da lista anexa, _ainda que esses não se constituam como atividade preponderante do prestador_
+    - A incidência do imposto **não depende** da denominação dada ao serviço prestado
+    - **Incide** ainda sobre os serviços prestados **mediante a utilização de bens e serviços públicos** explorados economicamente mediante **autorização, permissão ou concessão,** com o pagamento de **tarifa, preço ou pedágio pelo usuário final do serviço**.
+
+- **ISS x ICMS**
+
+**📚Não confunda as seguintes incidências:**
+
+**💡Incidência de ISS**
+
+- Prestação de transporte **Intra**municipal
+- Prestação de serviços
+- 🚨Incide ainda sobre os serviços prestados mediante a utilização de bens e serviços **PÚBLICOS** explorados **economicamente mediante autorização, permissão ou concessão**, com o pagamento de **tarifa, preço ou pedágio pelo usuário final do serviço.**🚨
+
+**💡Incidência de ICMS**
+
+- Serviço de **Comunicação**
+- Serviço de transporte **Inter**municipal e **Inter**estadual  
+
+- **Fornecimento de mercadorias + Prestação de Serviços**  
+    - Serviço **previsto na Lei**
+        - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Sem** ressalvas: **ISS** sobre serviços + mercadorias</mark>
+        - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Com** ressalvas: **ICMS** sobre mercadorias e **ISS** sobre serviços</mark>
+    - Serviço **não previsto na Lei**
+        - **ICMS** sobre serviços + mercadorias
+
+> Súmula nº 163. O fornecimento de mercadorias com a simultânea prestação de serviços em bares, restaurantes e estabelecimentos similares constitui fato gerador do ICMS a incidir sobre o valor total da operação.
+
+**Exemplos:**
+- Organização de festas e bufês → **ISS**
+- Fornecimento de alimentação e bebidas → **ICMS**
+- Alimentação cobrada **junto** com a diária de hotel → **ISS**
+- Alimentação cobrada **separada** da diária de hotel → **ICMS**
+- Delivery intramunicipal: o serviço de entrega → **ISS**; a comida vendida → **ICMS**
+
+⚠️STF, ADI 4389 MC: o **ISS não incide** sobre industrialização por encomenda de embalagens destinadas à integração ou utilização direta em processo subsequente de industrialização ou de circulação de mercadoria — nesse caso incide **ICMS**.
+**1.2. Não Incidência**
+
+![[P2 - Direito Tributário - bf835fc0.png|539]]
+
+**Art. 2º, III, LC 116/2003** — o ISS não incide sobre o valor intermediado no mercado de títulos e valores mobiliários, o valor dos depósitos bancários, e o principal, juros e acréscimos moratórios de operações de crédito realizadas por instituições financeiras: sobre essas verbas incide o IOF, de competência da União.
+
+O ISS bancário incide **apenas** sobre o preço dos serviços (item 15 da lista anexa — taxas de administração, tarifas bancárias, comissões). Em operações de mútuo ou intermediação, incide sobre a parcela de remuneração do serviço — ex.: taxa de 1% sobre o montante — desde que prevista no Código Tributário Municipal.
+
+**1.3. Aspecto Temporal**
+
+👉Nesta parte, cada legislação municipal deverá determinar o aspecto temporal, porém, via de regra, segue o seguinte:
+
+- **Regra (Instantâneo):** Conclusão da prestação de serviços, ou
+- **Em caso de** **etapas****,** no momento de medição de cada uma delas (Por exemplo, uma construção civil, educação)
+- Reconhecimento de Receita →→ Apenas quando efetivada a prestação de serviços
+- **Não confunda** →→ Data do pagamento e Momento de incidência do ISS
+
+**1.4. Critério Espacial**
+
+📚Critério Espacial define para qual **município o imposto é devido**.
+
+- **Conceito de Estabelecimento**
+    - Considera-se estabelecimento prestador o **local onde o contribuinte desenvolva a atividade de prestar serviços**, de modo **permanente ou temporário**, e que configure unidade **econômica ou profissional**, sendo irrelevantes para caracterizá-lo as denominações de sede, filial, agência, posto de atendimento, sucursal, escritório de representação ou contato ou quaisquer outras que venham a ser utilizadas.
+
+🎯Você deve estar se perguntando: "Devo decorar todos esses serviços?" Bom, recomendamos que faça uma leitura atenta aos dispositivos e entenda a sistemática da cobrança, assim facilitará sua fixação! Ademais, atente-se para as principais exceções a seguir:
+
+Art. 3o   O serviço considera-se **prestado**, e o imposto, devido, <mark class="prova" style="background:rgba(0,170,170,0.28)">no **local do estabelecimento prestador** ou, na falta do estabelecimento, no **local do domicílio do prestador**</mark>, **exceto nas hipóteses previstas nos incisos I a XXV**, quando o imposto será devido no local:
+
+📍I – do estabelecimento do **tomador ou intermediário do serviço** ou, na falta de estabelecimento, onde **ele estiver domiciliado**, na hipótese do § 1 o  do art. 1 o  desta Lei Complementar; (**Importação de Serviços**)
+
+Ex: _Uma empresa americana de tecnologia presta serviços de desenvolvimento de software para uma empresa localizada no Brasil, cuja sede está localizada em São Paulo. Nessa situação, como o tomador do serviço está estabelecido em São Paulo, o ISS deverá ser recolhido para a prefeitura de São Paulo._
+
+📍III – da execução da obra, no caso dos serviços descritos nos subitens 7.02, 7.19 e 14.14 da lista anexa;
+
+Ex: _Uma empresa de construção com sede em São Paulo foi contratada por uma empresa no Rio de Janeiro para realizar uma obra na cidade de Niterói, portanto, os impostos serão devidos ao município de Niterói._ 
+
+📍XV – onde o bem **estiver guardado ou estacionado**, no caso dos serviços descritos no subitem 11.01 da lista anexa;
+
+Ex: _Se você, futuro aprovado, mora no município de Recife e guarda sua Mercedes em um local de armazenamento no município de João Pessoa, nesse caso, o imposto será devido ao município de João Pessoa._ 
+
+📍XX – do **estabelecimento do tomador da mão-de-obra** ou, na falta de estabelecimento, onde ele estiver domiciliado, no caso dos serviços descritos pelo subitem 17.05 da lista anexa;
+
+💡**Fornecimento de mão-de-obra** →→ Uma empresa A contrata os empregados e fornece para outra empresa B, o empregado não tem vínculo jurídico com o tomador de serviços B, mas sim com a prestadora A (empresa de fornecimento de mão-de-obra);
+
+**💡Agenciamento de mão-de-obra** →→ Empresa A apenas intermedeia (faz a ponte) a contratação do empregado, nesse caso o vínculo jurídico é com a empresa B que quer o empregado.
+
+📍 XVIII – da **execução dos serviços** de **diversão, lazer, entretenimento e congêneres**, no caso dos serviços descritos nos subitens do item 12, **<mark style="background:rgba(255,0,0,0.25)">exceto o 12.13, da lista anexa</mark>**; 12 – Serviços de diversões, lazer, entretenimento e congêneres.
+
+12.13 – **Produção**, mediante ou sem encomenda prévia, de **eventos, espetáculos, entrevistas**, **shows**_,_ **ballet** , danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres.
+
+📍§ 1o No caso dos serviços a que se refere o subitem 3.04 da lista anexa, considera-se ocorrido o **fato gerador e devido o imposto em cada Município em cujo território haja extensão de ferrovia, rodovia, postes, cabos,** dutos e condutos de qualquer natureza, objetos de locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não.
+
+📍§ 3 o  Considera-se ocorrido o fato gerador do imposto no local do **estabelecimento prestador nos serviços executados em águas marítimas,** **excetuados os serviços descritos no subitem 20.01.**
+
+20.01 – Serviços portuários, ferroportuários, utilização de porto, movimentação de passageiros, reboque de embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza, serviços acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres.
+
+**🎯Dica!** Vamos usar um exemplo: uma empresa de demolição com sede em São Paulo realiza um trabalho de demolição na cidade do Rio de Janeiro. Geralmente, o imposto seria cobrado pelo município onde a empresa está estabelecida, ou seja, São Paulo. No entanto, você não acha mais justo que o imposto seja cobrado pelo município onde o serviço foi realizado, ou seja, Rio de Janeiro?
+
+**🚨Cuidado!!** Observe que **a maioria dos serviços deve ter o imposto cobrado pelo município onde o serviço foi realizado** (**EXECUÇÃO**). Porém, há algumas exceções que indicam que o critério espacial para a cobrança do imposto será onde o **tomador de serviços está localizado**. No entanto, é importante ter cuidado com essa decisão do STF, que suspendeu a eficácia dos dispositivos que se referem à localização do tomador de serviços. (_Dificilmente a banca explorará essa suspensão!_)
+
+**1.4. Aspecto Pessoal**
+
+**1.4.1 Contribuinte**
+
+- - Contribuinte é o **prestador do serviço**.
+
+**1.4.2 Responsabilidade**
+
+Os Municípios e o Distrito Federal, **mediante lei**, poderão atribuir de modo expresso a responsabilidade pelo **crédito tributário a terceira pessoa,** vinculada ao fato gerador da respectiva obrigação, <mark class="prova" style="background:rgba(0,170,170,0.28)">excluindo a responsabilidade do contribuinte ou atribuindo-a a este em **caráter supletivo**</mark> do cumprimento total ou parcial da referida obrigação, inclusive no que se refere à multa e aos acréscimos legais.
+
+§ 1o Os responsáveis a que se refere este artigo estão obrigados **ao recolhimento integral do imposto devido**, multa e acréscimos legais, **independentemente de ter sido efetuada sua retenção na fonte.**
+
+2o Sem prejuízo do disposto no **caput** e no § 1o deste artigo, são responsáveis: 
+
+I – <mark class="prova" style="background:rgba(0,170,170,0.28)">o **tomador ou intermediário de serviço** **proveniente do exterior do País** ou cuja prestação se tenha iniciado no exterior do País</mark>;
+
+II – <mark class="prova" style="background:rgba(0,170,170,0.28)">a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens **3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10**</mark> da lista anexa a esta Lei Complementar, **exceto na hipótese dos serviços do subitem 11.05**, relacionados ao monitoramento e rastreamento a distância, em qualquer via ou local, de veículos, cargas, pessoas e semoventes em circulação ou movimento, realizados por meio de telefonia móvel, transmissão de satélites, rádio ou qualquer outro meio, inclusive pelas empresas de Tecnologia da Informação Veicular, independentemente de o prestador de serviços ser proprietário ou não da infraestrutura de telecomunicações que utiliza;       
+
+III - a pessoa jurídica tomadora ou intermediária de serviços, ainda que imune ou isenta, na hipótese prevista no § 4o do art. 3o desta Lei Complementar.  
+
+IV - as pessoas referidas nos incisos II ou III do § 9º do art. 3º desta Lei Complementar, pelo imposto devido pelas pessoas a que se refere o inciso I do mesmo parágrafo, em decorrência dos serviços prestados na forma do subitem 15.01 da lista de serviços anexa a esta Lei Complementar. 
+
+**1.5. Aspecto Quantitativo**
+
+**1.5.1 Base de Cálculo**
+
+A base de cálculo do imposto é o **preço do serviço.**
+
+- - **🚨Não se incluem na Base de Cálculo**🚨
+        - O **valor dos materiais** **fornecidos pelo prestador dos serviços** previstos nos itens 7.02 e 7.05 da lista de serviços anexa a esta Lei Complementar; (_Execução de obras e reformas_) ⚠️ O STJ lê de forma restrita: só saem da base os materiais <mark>produzidos pelo prestador fora da obra e vendidos com ICMS</mark> (REsp 1.916.376, 1ª Turma, 2023, por fonte secundária; AgInt no AREsp 2.486.358). Enunciado com a letra da lei: exclui os materiais; enunciado que cita o STJ: a leitura restrita.
+        - **Não confunda:** **Material fornecido pelo prestador** e **Material PRODUZIDO pelo prestador (**[7.02](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm#lista7.02))
+-  
+    - **Base de cálculo proporcional**
+        - Quando os serviços descritos pelo subitem 3.04 da lista anexa forem prestados no **território de mais de um Município, a base de cálculo será proporcional**, conforme o caso, à **extensão da ferrovia, rodovia, dutos e condutos de qualquer natureza, cabos de qualquer natureza, ou ao número de postes**, existentes em cada Município.
+
+**1.5.2 Alíquotas**
+
+- - **Máxima**: 5%
+    - **Mínima**: 2%
+
+**⚠️Preste bastante atenção aqui!**
+
+§ 1 o   O imposto <mark style="background:#fff88f">**não será objeto de concessão de isenções, incentivos ou benefícios tributários ou financeiros**</mark>, **inclusive de redução de base de cálculo ou de crédito presumido ou outorgado**, ou sob qualquer outra forma que resulte, **direta ou indiretamente**, em **carga tributária menor que a decorrente da aplicação da alíquota mínima estabelecida no  caput** , <span class="g-cond">**exceto**</span> **para os serviços a que se referem os subitens 7.02, 7.05 e 16.01 da lista anexa a esta Lei Complementar.** 
+
+7.02 - Execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes, inclusive sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e a instalação e montagem de produtos, peças e equipamentos 
+
+7.05 - Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres
+
+16.01 - Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros.
+
+§ 2 o   É **nula** a lei ou o ato do Município ou do Distrito Federal que **não respeite as disposições relativas à alíquota mínima** previstas neste artigo no caso de serviço **prestado a tomador ou intermediário localizado** **em Município diverso** **daquele onde está localizado o prestador do serviço**.
+
+§ 3 o   A nulidade a que se refere o § 2 deste artigo gera, para o prestador do serviço, perante o Município ou o Distrito Federal que não respeitar as disposições deste artigo, o **direito à** **restituição** **do valor efetivamente pago** do Imposto sobre Serviços de Qualquer Natureza calculado sob a égide da lei nula.
+
+**Exemplo:** 
+
+Supondo que uma empresa sediada em Teresina preste serviços para uma empresa localizada em Fortaleza, e que tais serviços não se enquadrem nas exceções espaciais previstas. De acordo com a lei municipal de Teresina, a alíquota atribuída para esse serviço é de 1%, não se enquadrando nas exceções estabelecidas no Art.8-A, § 1º. No entanto, devido à irregularidade, a lei de Teresina será considerada nula e o imposto devido será destinado ao município de Fortaleza, que é diferente daquele onde o prestador do serviço está localizado.
+
+**O ISS na Constituição e no ADCT:**
+
+- **Art. 156, III, e § 3º:** o ISS é dos Municípios, sobre serviços de qualquer natureza não compreendidos no art. 155, II, <mark style="background:#fff88f">definidos em lei complementar</mark>. Cabe à lei complementar: I, fixar as <mark style="background:#fff88f">alíquotas máximas e mínimas</mark>; II, <mark style="background:#fff88f">excluir da incidência as exportações de serviços</mark>; III, regular a forma e as condições como isenções, incentivos e benefícios fiscais serão concedidos e revogados. *(p. 95)*
+- **ADCT, art. 88:** <mark style="background:#fff88f">enquanto</mark> lei complementar não disciplinar os incisos I e III do § 3º do art. 156, o ISS terá alíquota mínima de <mark style="background:#fff88f">2%</mark> (exceto para os serviços dos itens 32, 33 e 34 da Lista anexa ao Decreto-lei nº 406/1968) e não será objeto de isenções, incentivos e benefícios fiscais que resultem, direta ou indiretamente, na redução dessa alíquota mínima. *(p. 168)*
+- **ADCT, art. 82, § 2º, e art. 83:** os Municípios devem instituir Fundos de Combate à Pobreza; para financiá-los, pode ser criado <mark style="background:#fff88f">adicional de até meio ponto percentual</mark> na alíquota do ISS (ou do imposto que o substituir), <mark style="background:#fff88f">sobre serviços supérfluos</mark>; lei federal define quais são os produtos e serviços supérfluos. *(p. 166–167)*
+
+Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas não sobre leasing operacional (Tema 125 do STF).
+> RECURSO EXTRAORDINÁRIO. DIREITO TRIBUTÁRIO. ISS. ARRENDAMENTO MERCANTIL. OPERAÇÃO DE LEASING FINANCEIRO. ARTIGO 156, III, DA CONSTITUIÇÃO DO BRASIL. O arrendamento mercantil compreende três modalidades, [i] o leasing operacional, [ii] o leasing financeiro e [iii] o chamado lease-back. No primeiro caso há locação, nos outros dois, serviço. A lei complementar não define o que é serviço, apenas o declara, para os fins do inciso III do artigo 156 da Constituição. Não inventa, simplesmente descobre o que é serviço para os efeitos do inciso III do artigo 156 da Constituição. No arrendamento mercantil (leasing financeiro), contrato autônomo que não é misto, o núcleo é o financiamento, não uma prestação de dar. E financiamento é serviço, sobre o qual o ISS pode incidir, resultando irrelevante a existência de uma compra nas hipóteses do leasing financeiro e do lease-back. (STF – RE 592.905, Rel. Min. Eros Grau, Tribunal Pleno, j. 02/12/2009, repercussão geral).
+
+> [!tip]- Lupa (aula 13/10): trabalho temporário e a base do ISS (Súmula 524 do STJ)
+> **Ponte × time.** Na ==intermediação== a empresa só faz a ponte (o vínculo do trabalhador é com o tomador): o ISS incide <span class="g-comp">apenas sobre a taxa de agenciamento</span>. No ==fornecimento de mão de obra== os trabalhadores são dela: a base <span class="g-comp">inclui salários e encargos sociais</span>.
+> **A banca troca:** põe "e também os salários" na intermediação, ou "apenas a taxa" no fornecimento. O Pedro errou os dois lados (22/09 duas vezes e 13/10 duas vezes).
+> `exemplo ilustrativo (sem lastro)`: a Ponte Ltda. apresenta um motorista à loja e cobra R$ 500 de comissão: ISS sobre R$ 500. A Cede Ltda. mantém o motorista na folha e o aluga por R$ 5.000: ISS sobre R$ 5.000.
+> **Fonte:** enunciado da Súmula 524/STJ na alternativa E da questão TEC #2635915 (VUNESP, ISS São Paulo 2023), resolvida em [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]]. Sem o PDF da súmula no cofre.
+
+> [!quote]- Texto literal: Art. 156, caput, III e § 3º (CF/88, ed. Senado 2026, p. 95)
+> Art. 156. Compete aos Municípios instituir impostos sobre:
+>
+> [...]
+>
+> III – serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar;
+>
+> [...]
+>
+> § 3º Em relação ao imposto previsto no inciso III do caput deste artigo, cabe à lei complementar:
+>
+> I – fixar as suas alíquotas máximas e mínimas;
+>
+> II – excluir da sua incidência exportações de serviços para o exterior;
+>
+> III – regular a forma e as condições como isenções, incentivos e benefícios fiscais serão concedidos e revogados.
+
+> [!quote]- Texto literal: ADCT, Art. 88 (CF/88, ed. Senado 2026, p. 168)
+> Art. 88. Enquanto lei complementar não disciplinar o disposto nos incisos I e III do § 3º do art. 156 da Constituição Federal, o imposto a que se refere o inciso III do caput do mesmo artigo:
+>
+> I – terá alíquota mínima de dois por cento, exceto para os serviços a que se referem os itens 32, 33 e 34 da Lista de Serviços anexa ao Decreto-lei nº 406, de 31 de dezembro de 1968;
+>
+> II – não será objeto de concessão de isenções, incentivos e benefícios fiscais, que resulte, direta ou indiretamente, na redução da alíquota mínima estabelecida no inciso I.
+
+> [!quote]- Texto literal: ADCT, Art. 82, caput e §§ 1º e 2º, e Art. 83 (CF/88, ed. Senado 2026, p. 166–167)
+> Art. 82. Os Estados, o Distrito Federal e os Municípios devem instituir Fundos de Combate à Pobreza, com os recursos de que trata este artigo e outros que vierem a destinar, devendo os referidos Fundos ser geridos por entidades que contem com a participação da sociedade civil.
+>
+> § 1º Para o financiamento dos Fundos Estaduais e Distrital, poderá ser criado adicional de até dois pontos percentuais na alíquota do Imposto sobre Circulação de Mercadorias e Serviços – ICMS, sobre os produtos e serviços supérfluos e nas condições definidas na lei complementar de que trata o art. 155, § 2º, XII, da Constituição, não se aplicando, sobre este percentual, o disposto no art. 158, IV, da Constituição.
+>
+> § 2º Para o financiamento dos Fundos Municipais, poderá ser criado adicional de até meio ponto percentual na alíquota do Imposto sobre Serviços ou do imposto que vier a substituí-lo, sobre serviços supérfluos.
+>
+> Art. 83. Lei federal definirá os produtos e serviços supérfluos a que se referem os arts. 80, II, e 82, § 2º.
+
+**Provas: local do imposto**
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q61 (gab. B · oficial, definitivo)
+> **Trecho usado:** "III – da execução da obra, no caso dos serviços descritos nos subitens 7.02, 7.19 e 14.14 da lista anexa;"
+> **Como cobrou:** exceção — obra (subitens 7.02 e 7.19): ISS no local da execução (LC 116, art. 3º, III); a certa é "(B) O ISS é devido integralmente no local da execução da obra, razão pela qual é correta a autuação pelo Município de Caxias do Sul."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q61]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q90 (gab. C · preliminar)
+> **Trecho usado:** "O serviço considera-se prestado, e o imposto, devido, no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador, exceto nas hipóteses previstas nos incisos I a XXV"
+> **Como cobrou:** exceção — pela Lei nº 5.986/2003 (Guarulhos), que espelha a LC 116; a certa é "(C) A regra geral de competência tributária do ISSQN fixa o imposto no local do estabelecimento prestador ou do domicílio do prestador, constituindo hipótese de exceção a cobrança no local da execução do serviço para obras de construção civil, limpeza de imóveis e vigilância de bens". A "(B)" e a "(D)" trocam o conceito de estabelecimento prestador (sede, filial ou "registro formal do endereço"); a "(E)" leva o valor integral "à sede do prestador".
+> **Lastro:** PDF p. 7 · Q90
+
+> [!tip]- Lupa de prova: ISS: o local do imposto e o estabelecimento prestador
+> **O padrão:** cinco alternativas sobre o local da prestação e o que caracteriza o estabelecimento; a certa junta a regra geral e as exceções. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (A) transporte municipal e cessão de mão de obra "obrigatoriamente no local da sede administrativa"; (B) sede, filial ou escritório registrado "afasta automaticamente" o estabelecimento em outro local; (D) estabelecimento "unicamente pelo registro formal do endereço"; (E) "valor integral à sede do prestador".
+> **Como resolver:** regra: local do estabelecimento prestador ou, na falta, do domicílio do prestador, salvo as hipóteses dos incisos (tomador, execução da obra, mão de obra do tomador etc.). Estabelecimento é o local onde se presta o serviço, de modo permanente ou temporário, irrelevantes a denominação de sede, filial ou agência; nos serviços de ferrovia, rodovia, postes e cabos, o imposto é devido em cada Município com extensão do bem (§ 1º).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q34 (gab. D · preliminar)
+> **Trecho usado:** "📍§ 3 o Considera-se ocorrido o fato gerador do imposto no local do estabelecimento prestador nos serviços executados em águas marítimas, excetuados os serviços descritos…"
+> **Como cobrou:** exceção — mesma empresa, dragagem no mar e no rio; a certa é "(D) Manaus, relativamente aos serviços de dragagem prestados no mar, e ao Município de Itacoatiara, relativamente aos serviços de dragagem prestados no rio"
+> **Lastro:** PDF p. 11 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]]
+
+> [!tip]- Lupa de prova: ISS: águas marítimas vão ao estabelecimento
+> **O padrão:** o local do ISS do art. 3º da LC 116 é tema recorrente (mais de uma prova no heading)
+> **A armadilha:** (C) "São Luís, relativamente aos serviços de dragagem prestados no mar"
+> **Como resolver:** § 3º: serviço em águas marítimas → estabelecimento prestador (exceto 20.01); dragagem de rio (7.18) → local da execução
+
+**Provas: incidência e ISS × ICMS**
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q14 (gab. A · preliminar) e IBAM 2026 · Guarulhos · Q97 (gab. E · preliminar)
+> **Trecho usado:** "Serviço previsto na Lei · Sem ressalvas: ISS sobre serviços + mercadorias · Com ressalvas: ICMS sobre mercadorias e ISS sobre serviços"
+> **Q14 (SEFAZ-CE, 2026) — como cobrou:** exceção — a certa é "(A) obras de arte sob encomenda" (item 40.01, sem ressalva); as erradas são itens da lista que só afastam o ICMS com material fornecido pelo tomador: ourivesaria e lapidação (B), instalação e montagem de máquinas (C), alfaiataria e costura (D), colocação de assoalhos e gesso (E)
+> **Q97 (Guarulhos, 2026) — como cobrou:** exceção — a certa é "(E) A incidência do ISSQN afasta a cobrança do ICMS sobre os serviços expressamente previstos em lei, ainda que envolvam o fornecimento de mercadorias, salvo nos casos em que a própria norma legal ressalve expressamente a incidência do imposto estadual sobre os bens fornecidos". A "(B)" e a "(D)" usam "exclusivamente" para reparo de veículos, bufê e obras de construção civil.
+> **Lastro:** Q14: PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q14]] · Q97: PDF p. 9 · Q97
+
+> [!tip]- Lupa de prova: ISS × ICMS: a ressalva do subitem
+> **O padrão:** cinco alternativas sobre a hipótese de incidência do ISS e sua relação com o ICMS; as erradas transformam a regra em "exclusivamente". (padrão de 1 prova, não confirmado) A FCC 2026 SEFAZ-CE Q14 repetiu o padrão com cinco itens da lista: um sem ressalva (certo) e quatro com a ressalva do material do tomador.
+> **A armadilha:** (B) "a totalidade de suas receitas tributadas exclusivamente pelo ISSQN, sendo vedada a cobrança de ICMS sobre as peças e alimentos fornecidos"; (D) as mercadorias produzidas fora do local "ficam sujeitas exclusivamente ao ISSQN"; (A) incidência "apenas sobre serviços que constituam a atividade econômica principal".
+> **Como resolver:** serviço previsto na lei, sem ressalva: ISS sobre serviços e mercadorias; com ressalva: ICMS sobre as mercadorias e ISS sobre os serviços. O ISS incide ainda que o serviço não seja a atividade preponderante do prestador; na nota, o bufê é ISS e a alimentação fornecida é ICMS.
+
+**Provas: responsabilidade e serviço do exterior**
+
+> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q34 (gab. D · oficial)
+> **Trecho usado:** "excluindo a responsabilidade do contribuinte ou atribuindo-a a este em caráter supletivo"
+> **Como cobrou:** troca de termo — a "(B)" diz que, se o tomador não recolhe, "o município não poderá exigir o tributo do prestador do serviço, pois a responsabilidade tributária do tomador exclui a do contribuinte originário"; a "(C)" chama a responsabilidade do tomador de inconstitucional.
+> **Lastro:** Caderno tipo 3, p. 17 · Q34
+
+> [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q14 (gab. B · oficial)
+> **Trecho usado:** "o tomador ou intermediário de serviço proveniente do exterior do País ou cuja prestação se tenha iniciado no exterior do País"
+> **Como cobrou:** exceção — pede a "não verdadeira": "(B) o imposto não incide sobre o serviço proveniente do exterior do país ou cuja prestação se tenha iniciado no exterior do país". As outras (lista taxativa com interpretação ampla; base de cálculo é o preço; lançamento pela situação fática) são verdadeiras.
+> **Lastro:** PDF p. 5 · Q14
+
+> [!tip]- Lupa de prova: ISS e o serviço do exterior
+> **O padrão:** pede a afirmativa "não verdadeira" sobre o ISS e esconde a inversão na regra do exterior. (padrão de 1 prova, não confirmado)
+> **A armadilha:** a "(B)" diz que o imposto não incide sobre o serviço proveniente do exterior, quando a lei o cobra e põe o tomador como responsável.
+> **Como resolver:** a nota traz o art. 6º, § 2º, I, da LC 116: o tomador ou intermediário de serviço proveniente do exterior é responsável; ou seja, o imposto incide.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q96 (gab. D · preliminar)
+> **Trecho usado:** "a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10"
+> **Como cobrou:** rol/lista fechada — a tomadora contrata vigilância (Empresa A) e decoração e jardinagem (Empresa B) de prestadoras de outro Município; a certa é "(D) A Gama Comercial Ltda. é responsável pela retenção na fonte do ISSQN sobre o serviço da Empresa A, cuja retenção é obrigatória independentemente de o prestador ser de Guarulhos ou de outro município". A "(E)" diz que "serviços de segurança privada não admitem retenção pelo tomador".
+> **Lastro:** PDF p. 9 · Q96
+
+> [!tip]- Lupa de prova: ISS: o tomador que responde pela retenção
+> **O padrão:** caso de tomadora que contrata dois serviços de prestadoras de outro Município e pergunta quem retém o imposto. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (B) a retenção seria dever "exclusivamente" de "órgãos da administração pública"; (C) a tomadora "fica isenta" se deixar de reter, "devendo a fiscalização cobrar primeiro as empresas contratadas"; (E) segurança privada "não admite retenção pelo tomador".
+> **Como resolver:** na LC 116, art. 6º, § 2º, II, a pessoa jurídica tomadora, ainda que imune ou isenta, responde pelos serviços da lista, entre eles o subitem 11.02 (vigilância); e, pelo § 1º, o responsável recolhe o imposto integral, com multa e acréscimos, mesmo que não tenha retido. A nota não traz as listas locais da Lei 5.986/2003.
+
+> [!info]- Ponte
+> - Acima, nesta seção: a nota já registra a alíquota máxima de 5% e a mínima de 2% da LC 116, e a vedação de isenções que reduzam a alíquota mínima; o ADCT 88 é a regra constitucional provisória sobre o mesmo piso.
+> - [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]]: resumo do ISS e das funções da lei complementar (§ 3º), sem o texto literal.
+> - [[P2 - Reforma Tributária#Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)]]: o percentual do IBS para o Fundo de Combate à Pobreza do art. 82 do ADCT.
+
+*(CTN comentado, Guruja, p. 15–31 · CTN Títulos III e IV)*
+
+*(CF/88, ed. Senado 2026, pp. 95 e 166–168)*
+
+### 7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)
+- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-10-05
+
+**A ideia em uma frase:** o ITBI é o imposto municipal sobre a <mark style="background:#fff88f">transmissão onerosa de imóvel</mark>, e o fato gerador só ocorre com o registro no Cartório de Registro de Imóveis.
+
+*(CTN comentado, Guruja, p. 20–22)*
+
+| Elemento | Descrição |
+| --- | --- |
+| Competência | Município |
+| Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de **direitos reais** sobre imóveis, **exceto os de garantia**; cessão onerosa de direitos relativos aos incisos I e II |
+| Momento do FG | registro da transmissão no Cartório de Registro de Imóveis (RGI) — promessa de compra e venda não é fato gerador (STF, Tema 1.124) |
+| Base de cálculo | valor venal em condições normais de mercado à vista (CTN art. 38, § 1º, LC 227/26); critérios técnicos objetivos (§ 2º, I a IV); dever de divulgação pelo Fisco e garantia de procedimento contraditório específico (§ 3º); compartilhamento obrigatório pelos cartórios (§ 4º) |
+| Imunidades | integralização de capital social de PJ (limitada ao capital subscrito, STF Tema 796; sem a condição da atividade preponderante, Tema 1.348) e incorporação/fusão/cisão/extinção de PJ, estas salvo atividade imobiliária preponderante (CTN arts. 36 e 37) |
+| Contribuinte | qualquer das partes, conforme a lei municipal decidir |
+
+**Momento do fato gerador (STF, Tema 1.124 / ARE 1.294.969):**
+O fato gerador do ITBI <mark style="background:#fff88f">ocorre exclusivamente com o registro da transferência da propriedade imobiliária no Cartório de Registro de Imóveis (RGI)</mark>, nos termos do art. 1.245 do Código Civil (Aula 01 - LC 227/26, pp. 6–7, 14–16).
+⚠️ **Pegadinha clássica:** a promessa de compra e venda, o compromisso particular de cessão ou o contrato de gaveta (mesmo quitados ou registrados em cartório de títulos e documentos) **<mark style="background:rgba(255,0,0,0.25)">não configuram fato gerador do ITBI</mark>**. O STF fixou que a cobrança do tributo antes da transferência definitiva no RGI é inconstitucional.
+
+**Base de cálculo no CTN (art. 38 alterado pela LC nº 227/2026):**
+O art. 38 do CTN foi reformado pela LC 227/2026 para positivar a jurisprudência e criar balizas técnicas uniformes (Aula 01 - LC 227/26, pp. 21–25):
+- **§ 1º:** valor venal é o <mark style="background:#fff88f">valor pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado</mark>.
+- **§ 2º:** o valor de mercado será estimado por critérios técnicos objetivos, considerando pelo menos um: (I) preços praticados no mercado imobiliário; (II) informações prestadas por cartórios e agentes financeiros; (III) localização, tipologia, destinação, padrão e área; (IV) outros parâmetros usuais de avaliação.
+- **§ 3º:** os Municípios e o DF <mark style="background:#fff88f">deverão divulgar os critérios utilizados</mark>, facultado ao contribuinte contestar o valor estimado mediante **avaliação contraditória em procedimento administrativo específico**.
+- **§ 4º:** serviços notariais e registrais deverão compartilhar informações com o Fisco, sob pena de multa.
+
+⚠️ **Base de cálculo do ITBI × IPTU (STJ, Tema 1.113):** a expressão "valor venal" do art. 38 do CTN é o <mark style="background:#fff88f">valor do imóvel transmitido <span class="g-cond">em condições normais de mercado</span></mark>, e a base do ITBI <span class="g-cond">não está vinculada à base do IPTU</span>, que nem sequer pode ser usada como **piso** de tributação. O valor da transação declarado pelo contribuinte goza da **presunção** de que é condizente com o valor de mercado, e o Município **não pode arbitrar previamente** a base com um valor de referência fixado unilateralmente; o Fisco só afasta o valor declarado por <span class="g-cond">processo administrativo próprio</span>.
+
+**Art. 41** (redação da LC 227/2026): o imposto compete ao <mark>Município da situação do bem</mark>, ou ao Distrito Federal — mesma regra de sempre, só reescrita.
+
+Art. 39: **revogado (2026)**.
+
+**Quando a atividade imobiliária preponderante importa:**
+
+| Operação | Imunidade do ITBI |
+| --- | --- |
+| Integralização de capital | imune só até o capital subscrito (Tema 796), **sem** a condição da atividade preponderante (Tema 1.348) |
+| Fusão, incorporação, cisão ou extinção de PJ | imune, **salvo** se a atividade preponderante do adquirente for imobiliária |
+
+**Art. 156, § 2º:** o ITBI (I) <mark style="background:#fff88f">não incide</mark> sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica, <mark style="background:#fff88f">salvo</mark> se a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, a locação de bens imóveis ou o arrendamento mercantil; (II) compete ao Município da situação do bem.
+
+**Imunidades societárias e atividade preponderante (CF art. 156, § 2º, I c/c CTN arts. 36 e 37):**
+- **Limite da imunidade na integralização (STF, Tema 796):** a imunidade na integralização de capital <mark style="background:#fff88f">alcança exclusivamente o valor do imóvel correspondente às quotas/capital social subscrito</mark>; <mark style="background:rgba(255,0,0,0.25)">a parcela do valor do bem que exceder o capital social</mark> e for destinada à conta de **reserva de capital (ágio na subscrição)** não é imune e paga ITBI (Aula 01 - LC 227/26, pp. 7–10, 20).
+- **Período de aferição da atividade preponderante (art. 37 do CTN):** a imunidade é afastada se mais de 50% da receita operacional decorrer de venda, locação ou arrendamento mercantil de imóveis. Prazo de apuração: (1) PJ já ativa há mais de 2 anos → apura nos **2 anos anteriores e 2 anos posteriores** à aquisição; (2) PJ iniciando atividade ou ativa há menos de 2 anos → apura nos **3 anos subsequentes**. Exceção da exceção (art. 37, § 4º): não se cassa a imunidade se a transmissão for feita em conjunto com a **totalidade do patrimônio** da PJ alienante.
+- ⚠️ **Tema 1.348 (STF, Plenário, julgado em out/2026, Info 1.235):** a imunidade do ITBI na **integralização** de bens/imóveis ao capital social é <mark>incondicionada</mark> — a ela **não** se aplica a restrição da "atividade preponderante" do art. 37 do CTN, ainda que a sociedade exerça atividade imobiliária, <mark>ressalvada a prática de simulação ou fraude à lei</mark> (RE 1.495.108, 9 a 2, concluído em 19/10/2026; por fonte secundária, conferir a tese no STF). A ressalva da atividade preponderante incide **somente** sobre as transmissões por fusão, incorporação, cisão ou extinção (art. 156, § 2º, I, parte final). ⚠️ *Corrige a leitura anterior, que estendia o art. 37 à integralização.*
+
+**Os arts. 36 e 37 do CTN em resumo** (leia com o Tema 1.348, acima: a ressalva da atividade preponderante não alcança a integralização):
+
+**Não incidência:** transmissão para integralizar capital social; incorporação ou fusão; devolução de bens aos sócios.
+
+⚠️ **Exceção:** não vale se o adquirente tem **atividade imobiliária preponderante** — > **50%** da receita operacional nos **2 anos anteriores + 2 seguintes** à aquisição; se a atividade começou após a aquisição ou há menos de 2 anos, considera-se os **3 primeiros anos** seguintes. **Exceção à exceção:** transmissão da **totalidade do patrimônio**.
+
+> [!tip]- Lupa: por que "exceto os de garantia"?
+> **Ideia:** o ITBI tributa a transferência de riqueza imobiliária. Direito real de **garantia** (hipoteca, anticrese) só assegura o pagamento de uma dívida: o credor não ganha uso, gozo nem propriedade do imóvel.
+> - **Uso e gozo** (usufruto, uso, habitação, servidão, superfície): o titular passa a fruir do bem, então o ITBI incide.
+> - **Garantia:** é acessória do contrato de crédito. A riqueza que circula é o empréstimo, não o imóvel.
+> - **Execução da garantia:** se o credor adjudica ou arremata o imóvel, aí há transmissão de verdade e o ITBI incide sobre ela.
+> - **Penhor:** recai sobre bem móvel, então já ficaria fora do ITBI de qualquer forma.
+>
+> **Pegadinha:** a banca troca por "inclusive os de garantia" para tornar a assertiva falsa.
+>
+> *Exemplo ilustrativo (sem lastro):* hipotecar o apartamento ao banco não gera ITBI; se o banco adjudicar o imóvel por falta de pagamento, gera.
+>
+> **Lastro:** CTN, art. 35, II (texto na tabela acima). A mesma exceção consta do art. 156, II, da CF, não conferido no cofre: conferir antes de citar o número.
+
+> [!tip]- Lupa: Momento do fato gerador do ITBI — promessa de compra e venda × registro no RGI
+> **A ideia em uma frase:** assinar contrato de gaveta ou promessa de compra e venda não transfere imóvel perante a lei; o ITBI só pode ser cobrado quando a escritura for registrada no Cartório de Registro de Imóveis.
+> **O passo a passo:** (1) Houve celebração de promessa de compra e venda ou cessão de direitos preliminares, mesmo com quitação integral do preço? Não há fato gerador de ITBI. (2) Houve lavratura de escritura pública no tabelionato de notas? Ainda não há fato gerador. (3) A escritura foi levada a registro na matrícula do imóvel no Cartório de Registro de Imóveis (RGI)? **Neste momento nasce o fato gerador do ITBI** (CC art. 1.245 c/c STF Tema 1.124).
+> **O erro clássico:** cobrar ITBI antecipadamente na promessa de compra e venda ou na lavratura da escritura no cartório de notas; qualquer lei municipal que antecipe o fato gerador para antes do RGI é inconstitucional.
+
+> [!tip]- Lupa: Imunidade na integralização de capital social — o limite do Tema 796 do STF
+> **A ideia em uma frase:** o sócio só tem imunidade de ITBI no valor exato que vira cota da empresa; o que ele transferir a mais para formar reserva de capital paga ITBI normalmente.
+> **O passo a passo:** (1) O sócio subscreveu capital social de R$ 100 mil na PJ. (2) Ele transfere um imóvel avaliado em R$ 400 mil para integralizar esse capital: R$ 100 mil integralizam as quotas e R$ 300 mil são destinados à conta de **reserva de capital**. (3) Aplicação da imunidade: os R$ 100 mil que integralizaram o capital são **imunes de ITBI** (CF art. 156, § 2º, I). Os R$ 300 mil que excederam o capital subscrito **não são imunes e pagam ITBI** (STF Tema 796).
+> **O erro clássico:** estender a imunidade para a totalidade do imóvel transferido, esquecendo que o excedente alocado em reserva de capital sofre incidência de ITBI.
+
+> [!tip]- Lupa: Base de cálculo do ITBI pós-LC 227/26 — critérios técnicos, STJ 1.113 e contraditório
+> **A ideia em uma frase:** o Fisco municipal não pode impor valor mínimo de gabinete nem se vincular ao IPTU; o valor venal é o de mercado à vista, podendo ser estimado por critérios técnicos divulgados, sempre com direito a avaliação contraditória pelo contribuinte.
+> **O passo a passo:** (1) O contribuinte declara o valor da operação: goza de presunção de conformidade com o mercado. (2) O Fisco pode usar o valor venal do IPTU como piso mínimo do ITBI? Não, forma de apuração distinta (STJ Tema 1.113). (3) O Fisco pode estimar o valor com base em critérios técnicos objetivos (preços de mercado, dados de cartórios/bancos, características do imóvel)? Sim, conforme art. 38, § 2º da LC 227/26. (4) O Fisco é obrigado a divulgar esses critérios e admitir procedimento específico de contestação (avaliação contraditória do art. 38, § 3º).
+> **O erro clássico:** arbitramento unilateral automático do ITBI por "pauta de valores" ou "tabela de referência", sem processo administrativo contraditório individualizado.
+
+> [!quote]- Texto literal: Art. 156, § 2º (CF/88, ed. Senado 2026, p. 95)
+> § 2º O imposto previsto no inciso II:
+>
+> I – não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica, salvo se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, locação de bens imóveis ou arrendamento mercantil;
+>
+> II – compete ao Município da situação do bem.
+
+> [!quote]- Texto literal: Art. 37 (CTN Guruja, p. 20–21) · conferido no Planalto (07/12/2026)
+> Art. 37 O disposto no artigo anterior não se aplica quando a pessoa jurídica adquirente tenha como atividade preponderante a venda ou locação de propriedade imobiliária ou a cessão de direitos relativos à sua aquisição.
+>
+> § 1º Considera-se caracterizada a atividade preponderante referida neste artigo quando mais de 50% (cinquenta por cento) da receita operacional da pessoa jurídica adquirente, nos 2 (dois) anos anteriores e nos 2 (dois) anos subsequentes à aquisição, decorrer de transações mencionadas neste artigo.
+>
+> § 2º Se a pessoa jurídica adquirente iniciar suas atividades após a aquisição, ou menos de 2 (dois) anos antes dela, apurar-se-á a preponderância referida no parágrafo anterior, levando em conta os 3 (três) primeiros anos seguintes à data da aquisição.
+>
+> § 3º Verificada a preponderância referida neste artigo, tornar-se-á devido o imposto, nos termos da lei vigente à data da aquisição, sobre o valor do bem ou direito nessa data.
+>
+> § 4º O disposto neste artigo não se aplica à transmissão de bens ou direitos, quando realizada em conjunto com a da totalidade do patrimônio da pessoa jurídica alienante.
+
+**Art. 38, §§3º-4º** (Incluídos pela LC 227/2026): as administrações tributárias municipais/distritais devem <mark>divulgar os critérios</mark> usados para estimar o valor venal, e o contribuinte pode contestá-los por <mark>avaliação contraditória</mark> em procedimento específico (§3º); os serviços registrais e notariais (cartórios) devem <mark>compartilhar as informações</mark> das operações com imóveis com o Fisco municipal/distrital, sob pena de multa (§4º).
+
+> [!quote]- Texto literal: Art. 38 do CTN com redação da LC nº 227/2026 (Aula 01 - LC 227/26, p. 22)
+> Art. 38. A base de cálculo do imposto é o valor venal dos bens ou direitos transmitidos.
+> § 1º Considera-se valor venal, para fins do caput deste artigo, o valor pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado. (Incluído pela Lei Complementar nº 227, de 2026)
+> § 2º O valor pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado, a que se refere o § 1º deste artigo, será estimado por meio de critérios técnicos, considerando pelo menos um dos seguintes: (Incluído pela Lei Complementar nº 227, de 2026)
+> I - análise de preços praticados no mercado imobiliário;
+> II - informações prestadas pelos serviços notariais e registrais e por agentes financeiros;
+> III - localização, tipologia, destinação, padrão e área de terreno e construção, entre outras características do bem imóvel; e
+> IV - outros parâmetros técnicos usualmente observados na avaliação de imóveis.
+> § 3º As administrações tributárias dos Municípios e do Distrito Federal deverão divulgar os critérios utilizados para estimar o valor venal a que se refere o caput deste artigo, o qual poderá ser contestado pelo contribuinte mediante a apresentação de avaliação contraditória em procedimento específico, nos termos da legislação específica municipal ou distrital.
+> § 4º Os serviços registrais e notariais deverão compartilhar as informações das operações realizadas com bens imóveis com as administrações tributárias dos Municípios e do Distrito Federal, sob pena de multa prevista em lei específica municipal ou distrital.
+
+> [!quote]- Texto literal: Art. 38, §§3º-4º, e Art. 41 (L. 5.172/1966, redação da LC 227/2026, p. 1)
+> § 3º As administrações tributárias dos Municípios e do Distrito Federal deverão divulgar os critérios utilizados para estimar o valor venal a que se refere o caput deste artigo, o qual poderá ser contestado pelo contribuinte mediante a apresentação de avaliação contraditória em procedimento específico, nos termos da legislação específica municipal ou distrital.
+>
+> § 4º Os serviços registrais e notariais deverão compartilhar as informações das operações realizadas com bens imóveis com as administrações tributárias dos Municípios e do Distrito Federal, sob pena de multa prevista em lei específica municipal ou distrital.
+>
+> Art. 41 O imposto compete ao Município da situação do bem, ou ao Distrito Federal.
+
+> [!quote]- Teses dos Temas 1.124 e 796 do STF (Momento do FG e Integralização) (Aula 01 - LC 227/26, pp. 6-7)
+> Tema 1.124 STF: "O fato gerador do imposto sobre transmissão inter vivos de bens imóveis (ITBI) somente ocorre com a efetiva transferência da propriedade imobiliária, que se dá mediante o registro."
+> Tema 796 STF: "A imunidade em relação ITBI, prevista no inciso I do § 2º do art. 156 da Constituição Federal, não alcança o valor dos bens que exceder o limite do capital social a ser integralizado."
+
+> [!quote]- Teses do Tema 1.113 do STJ (REsp 1.937.821, 1.894.741 e 1.895.909)
+> "A base de cálculo do ITBI é o valor do imóvel transmitido em condições normais de mercado, não estando vinculada à base de cálculo do IPTU, que nem sequer pode ser utilizada como piso de tributação."
+>
+> "O valor da transação declarado pelo contribuinte goza da presunção de que é condizente com o valor de mercado, que somente pode ser afastada pelo fisco mediante a regular instauração de processo administrativo próprio."
+>
+> "O Município não pode arbitrar previamente a base de cálculo do ITBI com respaldo em valor de referência por ele estabelecido de forma unilateral."
+>
+> Primeira Seção do STJ, julgado em 24/02/2022 (REsp 1.937.821/SP, Rel. Min. Gurgel de Faria; DJe 03/03/2022; Informativo 730).
+> **Fonte (internet, 05/10/2026):** [STJ, notícia sobre o julgamento](https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/09032022-Base-de-calculo-do-ITBI-e-o-valor-do-imovel-transmitido-em-condicoes-normais-de-mercado--define-Primeira-Secao.aspx) (teses 1 e 3 literais; a tese 2 conforme resumo da mesma Seção) e Informativo de Jurisprudência nº 730 (data e relator). Conferir a redação integral da tese 2 no acórdão.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q8 (gab. B · oficial)
+> **Trecho usado:** "Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de direitos…"
+> **Como cobrou:** exceção — ITBI: servidão sim, hipoteca não; a certa é "(B) Sobre a instituição de servidão de passagem incide ITBI; sobre a instituição da hipoteca não incide qualquer imposto de transmissão."
+> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q8]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q56 (gab. A · oficial)
+> **Trecho usado:** "I – não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão…"
+> **Como cobrou:** exceção — ITBI na hipoteca, na integralização e na laje; a certa é "(A) Sobre a constituição de hipoteca em favor do Banco 100% S/A não incide ITBI."
+> **Lastro:** PDF p. 14 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q56]]
+
+> [!tip]- Lupa de prova: ITBI × ITCD em operações imobiliárias
+> **O padrão:** Um só caso com três operações (hipoteca, integralização de capital, direito de laje gratuito) para separar ITBI e ITCD. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Dizer que incide ITBI na integralização ou na laje gratuita.
+> **Como resolver:** Garantia real não é transmissão; integralização de capital é imune; o que é gratuito é doação (ITCD).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q38 (gab. B · preliminar)
+> **Trecho usado:** "Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de direitos…"
+> **Como cobrou:** rol/lista fechada — a certa é "(B) II e III" (sobre imóvel e por ato oneroso)
+> **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q38]]
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q21 (gab. A · preliminar)
+> **Trecho usado:** "⚠️ Base de cálculo do ITBI × IPTU (STJ, Tema 1.113): a expressão "valor venal" do art. 38 do CTN é o valor do imóvel…"
+> **Como cobrou:** literalidade — a certa é "(A) é aquele pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado"; (C) e (D) amarram ao IPTU
+> **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q21]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q104 (gab. A · preliminar)
+> **Trecho usado:** "Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de direitos reais sobre imóveis, exceto os de garantia"
+> **Como cobrou:** exceção — "o ITBI incide sobre:"; a certa é "(A) transmissão inter vivos da propriedade imobiliária objeto de venda". A "(B)" copia a não incidência da integralização de capital ("cuja atividade preponderante não seja a venda ou locação de propriedade imobiliária"), a "(D)" põe a incorporação e a "(E)" a "transmissão causa mortis a título oneroso".
+> **Lastro:** PDF p. 11 · Q104
+
+> [!tip]- Lupa de prova: ITBI: o que incide e o que a alternativa copia da não incidência
+> **O padrão:** pergunta "sobre o que incide" e esconde entre as erradas hipóteses de não incidência, uma delas com a condição da atividade preponderante. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (B) integralização de capital "cuja atividade preponderante não seja a venda ou locação de propriedade imobiliária"; (D) "transmissão de imóvel da empresa incorporada para a empresa incorporadora"; (E) "transmissão causa mortis a título oneroso".
+> **Como resolver:** o fato gerador é a transmissão onerosa da propriedade, do domínio útil ou de direitos reais sobre imóveis (exceto os de garantia); não incidem a integralização de capital, a incorporação ou fusão e a devolução de bens aos sócios, salvo atividade imobiliária preponderante.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Lançamento]] — o art. 148 (arbitramento) já tratado ali também prevê avaliação contraditória quando o sujeito passivo contesta o valor arbitrado pelo Fisco; a mesma lógica agora está expressa no art. 38, §3º, específica para o ITBI.
+> - [[ERRO DIREITO TRIBUTÁRIO#22/09]] — errou em 22/09 (VUNESP, ISS São Paulo) questão sobre ITBI e fato gerador na consolidação da propriedade fiduciária; mesmo heading.
+> - [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]]: ITBI (§ 2º) resumido, sem o texto literal. O art. 37 do CTN, acima nesta seção, traz a mesma regra da atividade preponderante com os prazos.
+
+```flashcard
+front: ITBI (CTN, art. 35): quais as hipóteses do fato gerador e qual a exclusão expressa?
+back: Transmissão **onerosa** da propriedade ou do domínio útil de bens imóveis; transmissão onerosa de **direitos reais** sobre imóveis, ==exceto os de garantia==; e **cessão onerosa** de direitos relativos a essas transmissões.
+```
+**Fonte:** MATERIAS/P2 - Direito Tributário.md, heading "7. ITBI (arts. 35 a 42)" · bizu Guruja RETRI.4632 (05/10/2026)
+
+```flashcard
+front: O Município pode fixar o valor venal do ITBI sem divulgar os critérios utilizados?
+back: **Não.** A administração tributária deve **divulgar os critérios** de estimativa do valor venal, e o contribuinte pode contestá-los por **avaliação contraditória** (art. 38, § 3º, CTN, incluído pela LC 227/2026).
+```
+**Fonte:** MATERIAS/P2 - Direito Tributário.md, heading "7. ITBI (arts. 35 a 42)" · bizu Guruja RETRI.4632 (05/10/2026)
+
+*(CF/88, ed. Senado 2026, p. 95)*
+
+### IPTU, ISS e ITBI: jurisprudência nova
+
+**A ideia em uma frase:** os julgados dos três impostos municipais respondem a três perguntas: <mark style="background:#fff88f">incide ou não, sobre qual valor e quem paga</mark>. *(leitura didática)*
+
+**IPTU:** <mark>base de cálculo</mark> é exceção à noventena (só anterioridade anual — art. 150, §1º); a EC 132 (art. 156, §1º, III) permite ao Executivo <mark>atualizar a base</mark> por critérios da lei municipal; progressividade <mark>extrafiscal</mark> (art. 182, §4º + Lei 10.257/01: 5 anos, dobro, máx. 15%) × <mark>fiscal</mark> (EC 29/00); FG = propriedade/domínio útil/posse (art. 32); contribuinte: locatário/comodatário <mark>não</mark> (animus domini; REsp 325.489) — **Tema 1158** (credor fiduciário não é sujeito passivo antes da consolidação); <mark>Súm. 397/STJ</mark>: notificação pelo carnê vale. *(Resumo Impostos Municipais, p. 3–18)*
+
+**ISS:** <mark>SV 31</mark> — inconstitucional ISS sobre <mark>locação de bens móveis</mark> (<mark style="background:rgba(255,0,0,0.25)">mas incide sobre serviço</mark> <mark>concomitante</mark>, ARE 656.709); software padronizado/encomenda e streaming → ISS (ADI 5.659/1.945); <mark>Tema 379</mark> (RE 605.552) — farmácia: <mark style="background:rgba(255,0,0,0.25)">sob encomenda = ISS, prateleira = ICMS</mark>; <mark>Tema 296</mark> (RE 784.439) — lista da LC 116 é <mark>taxativa</mark>, com interpretação extensiva; **Súm. 156** (composição gráfica) e **Súm. 167** (concreto) → ISS; **Tema 581** (planos de saúde → ISS). ⚠️ **DL 406/68, art. 9º**: sociedades profissionais por <mark>alíquota fixa</mark> (Tema 918; Tema 1.323/STJ). *(Resumo Impostos Municipais, p. 29–47)*
+
+**ITBI:** <mark>Súm. 656</mark> — inconstitucional progressividade do ITBI com base no valor venal; usucapião e desapropriação <mark>não</mark> incidem (modo originário); arrematação em hasta pública <mark>incide</mark> (REsp 1.188.655); na alienação fiduciária, a compra e venda incide, a garantia não, e a consolidação é novo FG; o contribuinte pode ser <mark>qualquer das partes</mark> (art. 42). *(Resumo Impostos Municipais, p. 18–27)*
+
+**Jurisprudência do PDF 17 que faltava** *(em palavras próprias; PDF 17, Impostos Municipais; conferir no STF/STJ antes de tratar como certo)*
+
+| Imposto | Regra | Julgado (página do PDF 17) |
+| --- | --- | --- |
+| IPTU | Declarada inconstitucional a progressividade, cobra-se pela **alíquota mínima** da destinação do imóvel | Tema 226, RE 602.347 do STF (p. 6) |
+| IPTU | Leis anteriores à EC 29/2000 com alíquotas **diferenciadas** (edificado × não edificado, residencial × não residencial) são constitucionais: não é progressividade | Tema 523, RE 666.156 do STF (p. 6) |
+| IPTU | É inconstitucional o adicional progressivo **pelo número de imóveis** do contribuinte | Súmula 589 do STF (p. 6) |
+| IPTU | APP e proibição de construir (*non aedificandi*) **não afastam** o IPTU sobre a área toda | REsp 1.482.184 do STJ (p. 8) |
+| IPTU | Lei municipal pode **reduzir** o IPTU do imóvel residencial do proprietário que não tem outro | Súmula 539 do STF (p. 13) |
+| IPTU | O Executivo pode avaliar individualmente **imóvel novo** fora da Planta Genérica de Valores, com critérios fixados em lei e contraditório | Tema 1084 do STF (p. 13) |
+| IPTU | Na promessa de compra e venda, **promitente comprador e promitente vendedor** são contribuintes | REsp 1.111.202 do STJ (p. 16) |
+| ISS | Transporte que começa e termina no **mesmo Município** é ISS, ainda que o trajeto passe pelo vizinho | REsp 879.797 do STJ (p. 27) |
+| ISS | Não incide sobre a **atividade-meio** do serviço | REsp 848.490 do STJ (p. 29) |
+| ISS | Não incide na **construção feita pelo próprio incorporador** em terreno próprio (não há serviço a terceiro) | AgRg no REsp 1.295.814 do STJ (p. 29) |
+| ISS | Incide no **leasing de coisas móveis** | Súmula 138 do STJ (p. 33) |
+| ISS | Incide sobre **franquia** (e **franquia postal**: relação complexa dar + fazer) | Tema 300, RE 603.136 e **ADI 4.784** do STF (p. 33; DT Jurisprudencial PDF 5, p. 73) |
+| ISS | Incide sobre **registros públicos, cartorários e notariais** | Tema 688 do STF (p. 33) |
+| ISS | Incide na distribuição e venda de **loteria**; a base é a remuneração do serviço, não o valor da aposta | Tema 700, RE 756.915 e RE 634.764 do STF (p. 34) |
+| ISS | Na **assistência médica**, a base inclui refeições, medicamentos e diárias hospitalares | Súmula 274 do STJ (p. 34) |
+| ISS | Não incide sobre depósitos, comissões e taxas de desconto dos **bancos** | Súmula 588 do STF (p. 35; o PDF a rotula como do STJ) |
+| ISS | O ISS **integra a base da CPRB** | RE 1.285.845 do STF (p. 35) |
+| ISS | É inconstitucional exigir **cadastro** do prestador de outro Município, sob pena de retenção pelo tomador | Tema 1020 do STF (p. 41) |
+| ISS | O art. 9º, § 2º, do DL 406/68 foi recepcionado; pelo STJ, os **materiais** só saem da base se produzidos pelo prestador fora da obra e vendidos com ICMS | Tema 247 do STF; AgInt no AREsp 2.486.358 do STJ (p. 43–44) |
+
+> [!quote]- Texto literal: Súmula Vinculante 31 (Resumo Impostos Municipais, p. 29)
+> É inconstitucional a incidência do Imposto sobre Serviços de Qualquer Natureza – ISS sobre operações de locação de bens móveis.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q37 (gab. C · oficial, definitivo)
+> **Trecho usado:** "IPTU | O Executivo pode avaliar individualmente imóvel novo fora da Planta Genérica de Valores, com critérios fixados em lei e contraditório | Tema 1084…"
+> **Como cobrou:** IPTU — avaliação individualizada de imóvel novo fora da PGV (STF, Tema 1084) — Achar que toda avaliação individualizada de imóvel novo fora da PGV viola a legalidade tributária; a certa é "(C) O lançamento do IPTU é constitucional, desde que a avaliação individualizada seja realizada com base em critérios técnicos fixados em lei e seja assegurado ao contribuinte o direito ao contraditório."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q37]]
+
+> [!example]- Cobrado em prova (PDF 17, Impostos Municipais): 14 questões, 14 FGV (curadoria de 10/12/2026)
+> *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 17 entre parênteses.*
+>
+> **IPTU**
+> - **FGV 2024, TCE-PA** (p. 53): o IPTU é lançado **de ofício**, e o envio do carnê ao endereço é notificação (Súmula 397 do STJ). → [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|IPTU]]
+> - **FGV 2024, Pref. São José dos Campos** (p. 71): só água e posto de saúde a 2,5 km: com **dois melhoramentos** da lei municipal já é zona urbana (CTN, art. 32, § 1º). → [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|zona urbana]]
+> - **FGV 2024, Pref. São José dos Campos** (p. 72): áreas de **expansão urbana** de loteamentos aprovados podem ser urbanas por lei, mesmo sem os melhoramentos (art. 32, § 2º). → [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|zona urbana]]
+> - **FGV 2024, Pref. Nova Iguaçu** (p. 59): o contrato que passa o IPTU ao locatário não vale contra o Fisco: contribuinte é o **proprietário** (art. 123). → [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|IPTU]]
+> - **FGV 2021, Pref. Paulínia** (p. 79): quem tem a posse com ânimo de dono é **contribuinte**, não responsável; os bens móveis do imóvel ficam fora da base (art. 33, parágrafo único). → [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|IPTU]]
+> - **FGV 2021, Pref. Paulínia** (p. 81): imóvel urbano não edificado que descumpre a função social sofre **IPTU progressivo no tempo** (CF, art. 182, § 4º). → [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|progressividade]]
+> - **FGV 2023, Pref. Rio de Janeiro** (p. 66): imóvel da União gerido pela Infraero e **arrendado** para hangares: o Município cobra o IPTU do arrendatário, possuidor a qualquer título (Temas 385 e 437). → [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)|imunidade recíproca]]
+>
+> **ITBI, ITCMD e IR**
+> - **FGV 2024, ENAM** (p. 54): hipoteca não gera ITBI; servidão onerosa gera **ITBI**; usufruto gratuito gera **ITCMD**. → [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|ITBI]]
+> - **FGV 2021, SEFAZ-ES** (p. 84): servidão de passagem paga gera **ITBI**; hipoteca não gera imposto de transmissão. → [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|ITBI]]
+> - **FGV 2025, ENAC** (p. 51): integralização de imóvel em loja de roupas é imune, mas o valor que **excede** o capital subscrito (R$ 100 mil) pode sofrer ITBI (Tema 796). → [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|imunidade na integralização]]
+> - **FGV 2024, Pref. São José dos Campos** (p. 75): o ITBI nasce no **registro**; a imunidade da integralização não alcança o excedente ao capital (itens I, II e IV). → [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|ITBI]]
+> - **FGV 2025, TCE-RR** (p. 50): venda do imóvel pode gerar **IRPF** sobre o ganho, e a transferência gratuita de dinheiro gera **ITCMD**; doação condicional do terreno é ITCMD, não ITBI. → [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)|IR]] · [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
+>
+> **ISS**
+> - **FGV 2024, Pref. São José dos Campos** (p. 74): incide ISS sobre a cessão de uso de espaço em **cemitério** para sepultamento; não incide sobre locação de bens móveis (SV 31) nem sobre exportação de serviço. → [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS|ISS]]
+> - **FGV 2023, TJ-PR** (p. 58): conservação de vias e poda de árvores: ISS devido no Município da **execução** (Paranaguá), não no da sede (LC 116, art. 3º). → [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS|local da prestação]]
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU]]: o art. 156, §1º (progressividade) e o §1º-A (templos).
+> - [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]]: o bloco ISS × ICMS e o local da prestação.
+> - [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]: a imunidade na integralização (Tema 796) e o Tema 1.124.
+
+> *(Resumo Impostos Municipais, p. 3–47)*
+
+### 8. ICMS — energia, telecomunicações e combustíveis; serviços (arts. 68 a 70, 74 a 76)
+- [ ] status [dom:: 3] [peso:: 3]
+
+**A ideia em uma frase:** combustíveis, gás natural, energia, comunicações e transporte coletivo são <mark style="background:#fff88f">essenciais</mark>, e por isso o ICMS sobre eles não pode ter alíquota maior que a das operações em geral.
+
+| Sobre operações relativas a… | Só podem incidir |
+| --- | --- |
+| **energia elétrica e serviços de telecomunicações** | ICMS (155, II) · II (153, I) · IE (153, II) · IBS (156-A) |
+| **derivados de petróleo, combustíveis e minerais** | ICMS · II · IE · IBS · IS (153, VIII) |
+
+Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordinários, compreendidos ou não na competência tributária, **suprimidos gradativamente** cessadas as causas. ⚠️ Cruzar com [[P2 - Reforma Tributária]] (IBS e IS).
+**Art. 18-A** (Incluído pela LC 194/2022): combustíveis, gás natural, energia elétrica, comunicações e transporte coletivo são <mark>bens e serviços essenciais e indispensáveis</mark>, que não podem ser tratados como supérfluos — para fins do ICMS (CF, art. 155, II). ⚠️ Parágrafo único: (I) é <mark>vedada</mark> alíquota sobre essas operações em patamar **superior** ao das operações em geral; (II) é <mark>facultada</mark> (não obrigatória) alíquota **reduzida** para beneficiar o consumidor. O inciso III desse parágrafo já foi revogado (LC 201/2023).
+
+*(CTN comentado, Guruja, p. 29–31)*
+⚠️ **Não recepcionados pela CF/88:** arts. 68 a 70 (imposto da União sobre serviços de transporte e comunicações) e arts. 74 e 75 (imposto da União sobre operações relativas a combustíveis, lubrificantes, energia elétrica e minerais). Hoje: transporte interestadual e intermunicipal e comunicação → **ICMS** (CF 155, II; LC 87/96); transporte municipal → **ISS** (CF 156, III; LC 116/03, item 16 da lista).
+
+> [!quote]- Texto literal: Art. 18-A, caput e parágrafo único, I e II (L. 5.172/1966, redação da LC 194/2022, p. 1)
+> Art. 18-A Para fins da incidência do imposto de que trata o inciso II do caput do art. 155 da Constituição Federal, os combustíveis, o gás natural, a energia elétrica, as comunicações e o transporte coletivo são considerados bens e serviços essenciais e indispensáveis, que não podem ser tratados como supérfluos.
+>
+> Parágrafo único. Para efeito do disposto neste artigo:
+> I - é vedada a fixação de alíquotas sobre as operações referidas no caput deste artigo em patamar superior ao das operações em geral, considerada a essencialidade dos bens e serviços;
+> II - é facultada ao ente federativo competente a aplicação de alíquotas reduzidas em relação aos bens referidos no caput deste artigo, como forma de beneficiar os consumidores em geral; e
+> III - (Revogado pela Lei Complementar nº 201, de 2023)
+
+### ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 5]
+
+**A ideia em uma frase:** nas operações com mercadoria, em regra, sem habitualidade ou sem <mark style="background:#fff88f">troca de titularidade</mark> não há ICMS; a importação foge à regra e paga mesmo sem habitualidade. *(leitura didática)*
+
+**Incide ICMS**
+
+| Situação | Julgado (página do PDF 16) |
+| --- | --- |
+| Importação: fato gerador no **desembaraço aduaneiro** | Súmula Vinculante 48 (p. 11) |
+| Venda de obras cinematográficas em videocassete | Súmula 662 do STF (p. 38) |
+| **Assinatura básica** de telefonia (é prestação de serviço) | RE 912.888 do STF (p. 41) |
+| Telecomunicações com **usuário inadimplente** | Tema 705 do STF (p. 46) |
+| Venda, por **locadora**, de carro com menos de 12 meses da compra na montadora | Tema 1012 do STF (p. 46) |
+| Fornecimento de alimentação e bebidas: **só com lei estadual** | Súmula 574 do STF (p. 24) |
+
+**Não incide ICMS**
+
+| Situação | Julgado (página do PDF 16) |
+| --- | --- |
+| Saída de máquinas e utensílios em **comodato** | Súmula 573 do STF (p. 9) |
+| **Transferência** entre estabelecimentos do mesmo titular, inclusive entre Estados; a LC 204/2023 manteve o crédito das etapas anteriores | Tema 1099 do STF (p. 9); Tema 1367 do STF fixou quando essa não incidência produz efeitos (p. 10) |
+| Venda de bens do **ativo fixo** (não é mercadoria nem há habitualidade) | RE 194.300 e RE 196.339 do STF (p. 10 e 37) |
+| Veículo usado **em consignação** na agência (não há troca de titularidade) | REsp 1.321.681 do STJ (p. 36) |
+| **Transformação societária** | REsp 242.721 do STJ (p. 37) |
+| Provedor de acesso à internet | Súmula 334 do STJ (p. 40) |
+| Importação em **leasing sem opção de compra**, com bem devolvível | RE 226.899 e RE 540.829 do STF (p. 47) |
+| Transporte interestadual de mercadoria destinada ao **exterior** | Súmula 649 do STJ (p. 26) |
+
+**Base de cálculo, seletividade e crédito**
+
+| Regra | Julgado (página do PDF 16) |
+| --- | --- |
+| ICMS **por dentro** também na importação | RE 582.461 do STF (p. 14) |
+| Descontos **incondicionais** não entram na base | Súmula 457 do STJ (p. 39) |
+| Encargos do **financiamento no cartão** não entram na base | Súmula 237 do STJ (p. 40) |
+| Energia: incide só sobre a demanda de potência **efetivamente utilizada** | Súmula 391 do STJ e Tema 176 do STF (p. 39) |
+| TUST e TUSD: a não incidência da LC 194/2022 (LC 87/96, art. 3º, X) está **suspensa** em cautelar; a controvérsia é infraconstitucional | ADI 7195 e Tema 956 do STF (p. 49) |
+| Energia e telecomunicações **não podem** ter alíquota acima da das operações em geral (seletividade adotada) | Tema 745 do STF (p. 7) |
+| Crédito só de insumo que **se incorpora** ao produto ou se consome na industrialização | REsp 889.414 do STJ (p. 42) |
+| Comerciante de **boa-fé** aproveita crédito de nota depois declarada inidônea, provada a compra | Súmula 509 do STJ e REsp 1.148.444 (p. 45) |
+| O exportador só transfere a terceiros o **saldo credor** acumulado depois da saída para o exterior | RE 606.107 do STF (p. 43) |
+| Construtora não paga ICMS sobre insumos comprados em outro Estado | Súmula 432 do STJ (p. 40) |
+| A imunidade da exportação **não alcança** as operações anteriores à exportação | Tema 475 do STF (p. 26) |
+
+**Sujeito ativo, DIFAL, substituição tributária e benefícios**
+
+| Regra | Julgado (página do PDF 16) |
+| --- | --- |
+| Na importação, o ICMS é do Estado do **destinatário jurídico**, onde quer que seja o desembaraço | Tema 520, RE 299.079 e RE 268.586 do STF (p. 42–43) |
+| Energia interestadual para **industrialização** de consumidor final: ICMS todo do Estado de **destino** | Tema 689 do STF (p. 46) |
+| A concessionária de telefonia **não é** sujeito ativo: só repassa o imposto | EDcl no REsp 104.319 do STJ (p. 44) |
+| O DIFAL da EC 87/2015 depende de **lei complementar**; a LC 190/2022 observa só a **noventena** | Tema 1093 e ADI 7066 do STF (p. 20–21) |
+| DIFAL pode ser exigido de empresa do **Simples Nacional** | Tema 517 do STF (p. 45) |
+| **Antecipação** sem substituição tributária: lei ordinária; **substituição tributária** progressiva: lei complementar | Tema 456 do STF (p. 45) |
+| Lei estadual com **convênio do CONFAZ** pode remitir créditos de benefícios julgados inconstitucionais | Tema 817 do STF (p. 46) |
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q52 (gab. C · oficial, definitivo)
+> **Trecho usado:** "Construtora não paga ICMS sobre insumos comprados em outro Estado | Súmula 432 do STJ (p. 40) |"
+> **Como cobrou:** Diferimento de ICMS × benefício fiscal / CONFAZ (STF) — A letra (E) é a armadilha clássica: todo mundo lembra que benefício de ICMS exige convênio CONFAZ, mas esquece que o STF não enquadra o *diferimento* como benefício fiscal; a certa é "(C) se ajusta à sistemática constitucional, pois o referido tratamento diferenciado não consubstancia benefício fiscal."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q52]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q62 (gab. D · oficial, definitivo; alterado após recurso)
+> **Trecho usado:** "Energia interestadual para industrialização de consumidor final: ICMS todo do Estado de destino | Tema 689 do STF (p. 46) |"
+> **Como cobrou:** ICMS-DIFAL no Simples Nacional — STF RE 970.821/RS (Tema 517) — Validar a cobrança do DIFAL apenas por decreto estadual, violando a legalidade tributária; a certa é "(D) I e III, apenas."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q62]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q44 (gab. E · oficial, definitivo)
+> **Trecho usado:** "Lei estadual com convênio do CONFAZ pode remitir créditos de benefícios julgados inconstitucionais | Tema 817 do STF (p. 46) |"
+> **Como cobrou:** Remissão de ICMS de guerra fiscal via convênio CONFAZ (LC 160/2017) — Dizer que decisão anterior do STF impede remissão posterior amparada em convênio CONFAZ (LC 160/2017); a certa é "(E) A lei que concedeu a remissão é constitucional, pois foi amparada em convênio celebrado no âmbito do CONFAZ, conforme exigido pela legislação complementar."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q44]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q46 (gab. B · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Composição gráfica personalizada sob encomenda — ISS × ICMS (Súm. 156/STJ) — Tributar operação gráfica personalizada sob encomenda pelo ICMS ou por ambos proporcionalmente; a certa é "(B) Apenas o ISS é devido, pois a prestação de serviço de composição gráfica personalizada está prevista na lista anexa à Lei Complementar 116/03."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q46]]
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q4 (gab. B · oficial)
+> **Trecho usado:** "O DIFAL da EC 87/2015 depende de lei complementar; a LC 190/2022 observa só a noventena | Tema 1093 e ADI 7066 do STF (p.…"
+> **Como cobrou:** competência — DIFAL na compra pela internet; a certa é "(B) ao Estado do Espírito Santo o ICMS correspondente à diferença entre a alíquota interna do Estado do Espírito Santo e a alíquota interestadual."
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q4]]
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q23 (gab. D · oficial)
+> **Trecho usado:** "Na importação, o ICMS é do Estado do destinatário jurídico, onde quer que seja o desembaraço | Tema 520, RE 299.079 e RE 268.586 do…"
+> **Como cobrou:** jurisprudência — ICMS na importação por conta e ordem; a certa é "(D) O Estado do Espírito Santo."
+> **Lastro:** PDF p. 7 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q23]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q69 (gab. C · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Não cumulatividade do ICMS — prazo de 5 anos para crédito (LC 87/96, art. 23, p.u.) — Negar crédito a comerciante de boa-fé (Súm. 509/STJ) ou errar o prazo de 5 anos do art. 23 da Lei Kandir; a certa é "(C) O direito de o estabelecimento utilizar o crédito de ICMS extingue-se depois de decorridos cinco anos contados da data de emissão do documento."
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q69]]
+
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q75 (gab. E · oficial, definitivo)
+> **Trecho usado:** "Transferência entre estabelecimentos do mesmo titular, inclusive entre Estados; a LC 204/2023 manteve o crédito das etapas anteriores | Tema 1099 do STF (p. 9);…"
+> **Como cobrou:** Base de cálculo ICMS × IPI (CF, art. 155, § 2º, XI) — ⚠️ alerta Tema 69/STF — A letra (B) refletia o cenário pré-trânsito do Tema 69/STF em jan/2018; hoje o ICMS também está excluído da base de PIS/COFINS!; a certa é "(E) A inclusão do IPI na base de cálculo do ICMS, quando a operação, realizada entre contribuintes e o produto for destinado à industrialização, configure fato gerador dos dois impostos."
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q75]]
+
+> [!example]- Cobrado em prova (PDF 16, ICMS): 12 questões, 12 FGV (curadoria de 10/12/2026)
+> *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 16 entre parênteses.*
+>
+> - **FGV 2023, SEFAZ-MG** (p. 85): isenção ou não incidência não gera crédito para as operações seguintes, salvo disposição da legislação; o Senado **pode** fixar alíquotas internas máximas para resolver conflito entre Estados (itens I e II). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|ICMS na CF]]
+> - **FGV 2022, SEFAZ-AM** (p. 84): incide ICMS na importação por pessoa física, **sem habitualidade** e qualquer que seja a finalidade (art. 155, § 2º, IX, "a"). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|importação]]
+> - **FGV 2022, SEFAZ-AM** (p. 88): não incide sobre operações interestaduais de energia elétrica e petróleo destinados à **industrialização ou comercialização** (LC 87/96, art. 3º, III). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|não incidência]]
+> - **FGV 2021, SEFAZ-ES** (p. 90): bicicleta comprada pela internet de SP por consumidor do ES: alíquota interestadual na origem e **DIFAL** para o ES (interna do ES menos a interestadual). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|DIFAL]]
+> - **FGV 2021, SEFAZ-ES** (p. 91): importação com desembaraço no RJ e serviço de importadora de MG para empresa do ES: o ICMS é do **ES**, Estado do destinatário. → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|sujeito ativo]]
+> - **FGV 2021, SEFAZ-ES** (p. 93): a resolução do Senado que majora as alíquotas interestaduais se submete à **anterioridade**. → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|ICMS na CF]] · [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)|anterioridade]]
+> - **FGV 2017, SEFIN-RO** (p. 100): gado levado entre fazendas do mesmo dono em Estados diferentes: **não incide** (mero deslocamento físico). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|não incidência]]
+> - **FGV 2017, SEFIN-RO** (p. 101): na importação, o fato gerador ocorre no **desembaraço aduaneiro** (Súmula Vinculante 48). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|incide]]
+> - **FGV 2017, SEFIN-RO** (p. 105): o direito de usar o crédito extingue-se em **cinco anos** da emissão do documento; a nota inidônea dá crédito ao comerciante de boa-fé (Súmula 509 do STJ). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|crédito]]
+> - **FGV 2010, SEFAZ-RJ** (p. 102): na exportação, a CF garante a **manutenção do crédito** das operações anteriores; venda do ativo fixo não sofre ICMS. → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|exportação]]
+> - **FGV 2010, SEFAZ-RJ** (p. 102): contribuinte do ICMS é quem opera com **habitualidade** ou volume de intuito comercial; responsável é obrigado sem ser contribuinte (todas as afirmativas certas). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|ICMS na CF]]
+> - **FGV 2009, SEFAZ-RJ** (p. 103): anterioridade anual **e** noventena juntas se aplicam ao **ICMS** (não ao IR, ao IPI nem ao empréstimo compulsório de guerra). → [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)|anterioridade]]
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 6)
+> - FGV, Assembleia Legislativa do Paraná 2024 → lei complementar que **adia** o crédito de ICMS de bens de uso e consumo é constitucional: a CF entrega a ela o regime de compensação (art. 155, § 2º, XII, "c"; RE 601.967) (gab. E, p. 8).
+> - FGV, Câmara Municipal de São Paulo 2024 → infográfico do produto nacional × importado: o peso vem da **cumulatividade** e dos resíduos de tributo ao longo da cadeia (gab. A, p. 10).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#8. ICMS — energia, telecomunicações e combustíveis; serviços (arts. 68 a 70, 74 a 76)]]: o art. 18-A do CTN (essencialidade), que segue o Tema 745.
+> - [[P2 - Reforma Tributária]]: o IBS substitui o ICMS na transição até 2033.
+
+*(PDF 16, Impostos dos Estados e do DF, p. 7–49; julgados citados pelo PDF, em palavras próprias; conferir no STF/STJ antes de tratar como certo.)*
+
+### 10. ITCMD e IPVA (art. 155, I e III, CF)
+- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
+
+**A ideia em uma frase:** os dois são estaduais: o ITCMD tributa a <mark style="background:#fff88f">transmissão por morte e a doação</mark>, e o IPVA tributa a propriedade de veículo automotor.
+
+**Para não confundir os dois:**
+
+| | ITCMD | IPVA |
+| --- | --- | --- |
+| Estado que cobra | imóvel: situação do bem; móvel ou título: domicílio do falecido ou do doador | domicílio do proprietário |
+| O Senado fixa | alíquota **máxima** | alíquota **mínima** |
+
+**ITCMD (art. 155, I):** a competência por local segue o art. 155, §1º, I e II — imóvel: <mark>situação do bem</mark>; móvel/título: <mark>domicílio do de cujus ou doador</mark> (a EC 132 trocou "inventário" por "domicílio do de cujus"). ⚠️ a <mark>alíquota máxima</mark> é fixada pelo <mark>Senado Federal</mark> (§1º, IV); a LC regula a hipótese de doador/de cujus no exterior (§1º, III). *(Resumo Impostos dos Estados, p. 56–74)*
+
+**IPVA (art. 155, III):** FG = <mark>propriedade de veículo automotor</mark>; BC = valor do veículo; contribuinte = proprietário; <mark>lançamento de ofício</mark>; ⚠️ **Tema 708:** o sujeito ativo é o Estado do <mark>domicílio do proprietário</mark> (não o do local do licenciamento); a <mark>base de cálculo fica fora da noventena</mark> (só anterioridade anual), mas a <mark>alíquota</mark> sujeita-se às duas. *(Resumo Impostos dos Estados, p. 79–82)*
+
+**Jurisprudência do ITCMD e do IPVA (PDF 16; conferir no STF):**
+- **Tema 825 do STF e RE 851.108:** os Estados não podem instituir ITCMD nas hipóteses do art. 155, § 1º, III (doador ou falecido com vínculo com o **exterior**) **sem a lei complementar** exigida. *(p. 56 e 74)*
+- **Súmula 331 do STF:** incide ITCMD no inventário por **morte presumida**. *(p. 62)*
+- **RE 213.266 do STF:** é inconstitucional lei que vincula automaticamente a alíquota do ITCMD ao **teto** da resolução do Senado. *(p. 69)*
+- **RE 1.016.605 do STF (Tema 708):** o IPVA é do Estado do **<mark style="background:rgba(255,0,0,0.25)">domicílio do proprietário</mark>**, onde o veículo é licenciado e registrado. *(p. 76)*
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q57 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — IPVA: alíquotas, diferenciação e noventena; a certa é "(D) F – F – V."
+> **Lastro:** PDF p. 15 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q57]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q58 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** competência — ITCMD de imóvel e IPVA do veículo herdado; a certa é "(A) Imposto sobre transmissão causa mortis e doação sobre a casa, a ser recolhido na Bahia, e IPVA sobre o automóvel, a ser recolhido em Minas Gerais."
+> **Lastro:** PDF p. 15 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q58]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q49 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Alíquota mínima do IPVA; a certa é "(A) A alíquota mínima será fixada pelo Senado Federal."
+> **Lastro:** PDF p. 10 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q49]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q55 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — ITCMD de imóvel; a certa é "(A) relativamente a bens imóveis e respectivos direitos, compete ao Estado da situação do bem ou ao Distrito Federal."
+> **Lastro:** PDF p. 11 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q55]]
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q28 (gab. B · oficial)
+> **Trecho usado:** "Tema 825 do STF e RE 851.108: os Estados não podem instituir ITCMD nas hipóteses do art. 155, § 1º, III (doador ou falecido com…"
+> **Como cobrou:** jurisprudência — ITCMD sobre bens no exterior; a certa é "(B) inconstitucional, porque a ausência de lei complementar da União, disciplinando a competência tributária, impede que o Estado Alfa legisle sobre a matéria."
+> **Lastro:** PDF p. 8 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q28]]
+
+> [!tip]- Lupa de prova: ITCMD no exterior
+> **O padrão:** lei estadual cobra antes da lei complementar. (padrão de 1 prova, não confirmado)
+> **A armadilha:** "lei complementar **do Estado**" ou competência plena por omissão da União.
+> **Como resolver:** para a prova de 2021, sem lei complementar federal não havia cobrança. Em prova atual, confira a regra provisória da EC 132/2023 (art. 16).
+
+> [!example]- Cobrado em prova (PDF 16, ITCMD e IPVA): 10 questões, 10 FGV (curadoria de 10/12/2026)
+> *Uma linha por questão, em palavras próprias. Página do PDF 16 entre parênteses.*
+>
+> - **FGV 2023, SEFAZ-MG** (p. 86): o Senado fixa a alíquota **mínima** do IPVA (não a máxima); alíquota diferenciada por tipo e utilização (F – F – V). → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|IPVA]]
+> - **FGV 2022, SEFAZ-AM** (p. 95): a alíquota mínima do IPVA é fixada pelo **Senado**. → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|IPVA]]
+> - **FGV 2023, SEFAZ-MG** (p. 87): hipoteca não gera ITBI nem ITCMD; imóvel integralizado no capital da PJ não gera ITBI; direito de laje gratuito gera ITCMD. → [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|ITBI]] · [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
+> - **FGV 2022, SEFAZ-AM** (p. 94): ITCMD sobre imóvel cabe ao Estado da **situação do bem**. → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
+> - **FGV 2017, SEFIN-RO** (p. 99): doação de rebanho (bem móvel): ITCMD no Estado do **domicílio do doador**, não onde está o gado nem onde mora o donatário. → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
+> - **FGV 2017, SEFIN-RO** (p. 100): a base do ITCMD é o **valor de mercado na data do óbito**. → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
+> - **FGV 2017, SEFIN-RO** (p. 104): alíquota progressiva do ITCMD **não ofende** a CF (capacidade contributiva). → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
+> - **FGV 2021, TJ-SC** (p. 106): mesma tese: progressividade admitida no ITCMD. → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
+> - **FGV 2013, CONDER-BA** (p. 107): a Fazenda pode aplicar alíquota progressiva do ITCMD. Hoje a progressividade é **obrigatória** (art. 155, § 1º, VI, EC 132/2023). ⚠️ O fundamento do gabarito ("todos os impostos devem ser graduados") é frouxo: vale a conclusão, não a frase. → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
+> - **FGV 2013, TJ-AM** (p. 108): partilha desigual **sem compensação** é doação do excesso (ITCMD ao Estado sobre R$ 200 mil); com compensação em dinheiro, é transmissão onerosa (ITBI ao Município). → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]] · [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|ITBI]]
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 6)
+> - FGV, Assembleia Legislativa do Paraná 2024 → locadora com sede em X, licença em Y e carros rodando em Z: IPVA só ao Estado da **sede ou domicílio** do contribuinte, X (Tema 708) (gab. A, p. 6).
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)]]: a redação do art. 155, §1º e §6º (IPVA) pós-EC 132.
+> - [[P2 - Reforma Tributária#ITCMD: conceitos do Livro II (arts. 146 e 147)]]: o ITCMD novo (LC 227/2026, Livro II).
+> - [[P2 - Direito Tributário#8. ICMS — energia, telecomunicações e combustíveis; serviços (arts. 68 a 70, 74 a 76)]]: o outro imposto estadual do art. 155.
+> - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: a tabela de exceções (base de cálculo do IPVA fora da noventena).
+
+*(Resumo Impostos dos Estados e do DF, p. 56–83)*
+
+## Planejamento Tributário: Elisão, Evasão e Elusão Fiscal
+- [x] status [dom:: 3.5] [peso:: 3] ✅ 2026-10-02
+
+**Art. 116, Parágrafo único do CTN:**
+"Parágrafo único. A autoridade administrativa poderá desconsiderar atos ou negócios jurídicos praticados com a finalidade de dissimular a ocorrência do fato gerador do tributo ou a natureza dos elementos constitutivos da obrigação tributária, **observados os procedimentos a serem estabelecidos em lei ordinária**."
+- O **Supremo Tribunal Federal (STF)**, ao julgar a **ADI 2.446**, confirmou a constitucionalidade do dispositivo, mas fixou o entendimento de que se trata de uma **norma de eficácia limitada**. Isso significa que o parágrafo único **não é autoaplicável**: cada ente federativo (União, Estados, Distrito Federal e Municípios) deve obrigatoriamente editar uma **lei ordinária específica** para regulamentar o procedimento de desconsideração antes que a fiscalização possa aplicá-lo.
+### Abuso de formas: elisão × evasão × elusão e propósito negocial
+- [ ] status [dom:: 0] [peso:: 3]
+
+*(Absorvido em 22/12/2026, item 23.2 do edital da RFB. Fontes: PDF 7 de Direito Tributário, p. 24–26, e Discursivas, aula 5, p. 80–81.)*
+
+| | Elisão | Evasão | Elusão (elisão ineficaz) |
+| --- | --- | --- | --- |
+| **O que é** | economia **lícita** de tributo | redução **ilícita**: omissão, fraude, sonegação ou simulação | forma jurídica **lícita usada de modo artificial**, sem finalidade negocial |
+| **Quando** | em regra, **antes** do fato gerador | em regra, **depois** (ou ao mesmo tempo) do fato gerador | o fato gerador é dissimulado por um negócio de fachada |
+| **Exemplo** | escolher entre Simples, lucro presumido e lucro real | inflar despesas médicas na declaração do IR | criar e extinguir uma PJ só para não pagar ITBI |
+
+- **Abuso de formas:** é o nome que os autores dão à <mark style="background:#fff88f">elusão</mark>: altera-se a **forma** do negócio para esconder a **essência** dele (PDF 7, p. 24).
+- **Simulação × dissimulação:** na **simulação**, declara-se um negócio que não corresponde ao que se faz; na **dissimulação**, <mark style="background:#fff88f">oculta-se o negócio verdadeiro</mark> sob outro aparente. Pelo art. 167 do Código Civil, o simulado é nulo e o dissimulado subsiste, se válido na substância e na forma (Discursivas, p. 80).
+- **Propósito negocial (*business purpose test*):** teoria do direito norte-americano que pergunta se a operação tem razão econômica própria ou só fiscal. Indícios de falta: nenhum empregado, nenhuma nota emitida, movimentação restrita ao valor do negócio (PDF 7, p. 26). ⚠️ Seu uso em operações **sem simulação** é controvertido (Discursivas, p. 80).
+- ⚠️ **"Norma geral antielisão"** é nome impróprio do art. 116, parágrafo único: a elisão é lícita, e o alvo é a **dissimulação** (PDF 7, p. 25).
+- **Efeito:** a autoridade <mark style="background:#fff88f">desconsidera o negócio só para fins tributários; não o desconstitui</mark>. Entre as partes, ele continua valendo (PDF 7, p. 26).
+- **Limites (ADI 2.446):** a norma é constitucional, mas **não autoriza** cobrar tributo por **analogia** nem por **interpretação econômica** (PDF 7, p. 26). No CTN, a analogia não pode exigir tributo não previsto em lei (art. 108, § 1º).
+- **Sem a lei ordinária, o Fisco fica parado?** Não quando há **simulação provada**: o art. 149, VII, do CTN já autoriza o lançamento de ofício em caso de dolo, fraude ou simulação (Discursivas, p. 80).
+
+> [!warning]- Conferência pendente: ADI 2.446
+> O alcance da decisão vem dos dois PDFs. O site do STF bloqueou a leitura em 21/12/2026, e o acórdão não foi conferido.
+
+> [!tip]- Lupa: a venda do terreno disfarçada de sociedade
+> **A ideia em uma frase:** na elisão você escolhe um caminho real mais barato; no abuso de formas você monta um caminho de fachada para chegar ao mesmo lugar.
+> **Passo a passo (exemplo do PDF 7, p. 25):**
+> 1. João quer vender um terreno a Maria, e o ITBI seria alto.
+> 2. Criam uma empresa: João entra com o terreno; Maria, com o dinheiro.
+> 3. Pouco depois a extinguem: João sai com o dinheiro; Maria, com o terreno.
+> 4. **Forma:** constituição e extinção de PJ. **Essência:** compra e venda do imóvel, que é o fato gerador dissimulado.
+> **O erro clássico:** chamar isso de elisão porque cada ato, isolado, é lícito; ou dizer que o Fisco **anula** o negócio entre as partes.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Fato Gerador (arts. 114 a 118 do CTN)]]: texto literal do art. 116, parágrafo único, e o art. 118 (abstrai-se a validade do ato).
+> - [[P2 - Direito Tributário#Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);]]: o limite da analogia.
+> - [[P2 - Direito Tributário#Lançamento]]: o lançamento de ofício.
+
+## Reforma Tributária: EC 132/2023, LC 214/2025 e LC 227/2026
+- [ ] status [dom:: 3] [peso:: 3]
+
+> [!example]- Cobrado em prova (PDFs 18 e 19, IBS e CBS na CF): 50 questões, 26 FGV (curadoria de 10/12/2026)
+> *Uma linha por questão, em palavras próprias: o ponto cobrado e o heading da [[P2 - Reforma Tributária]] onde ele está. Página do PDF 18 entre parênteses, salvo quando indicado o PDF 19. Questão de outra banca entra como conteúdo, rotulada.*
+>
+> **IBS: competência e características (art. 156-A)**
+> - **FGV 2025, SEFAZ-PR** (p. 88): venda interestadual: o IBS é de competência **compartilhada** entre Estados, DF e Municípios. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
+> - **FGV 2024, Pref. Cuiabá** (p. 61): legislação **única e uniforme**, com alíquota fixada por cada ente. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
+> - **FGV 2024, SMF Cuiabá** (p. 96): cada ente fixa sua alíquota própria **por lei específica**. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
+> - *FCC 2026, SEFAZ-SP* (p. 71): incide sobre operações com bens materiais ou imateriais, inclusive direitos, ou com serviços. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
+> - *FCC 2026, SEFAZ-SP* (p. 75): neutralidade, legislação única, alíquota própria por lei específica e cobrança pela **soma** das alíquotas do Estado e do Município de destino. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
+> - *FCC 2026* (p. 78): o IBS é fiscalizado, lançado e cobrado pelas administrações tributárias e procuradorias de cada ente, não só pelo Comitê. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]] · [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
+> - *FCC 2026* (p. 79): **sem** incentivos ou benefícios fiscais, salvo as hipóteses da própria CF. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
+> - *CEBRASPE 2026, SEFAZ-RN* (p. 82): competência compartilhada, com a capacidade ativa exercida de forma integrada. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
+> - *CEBRASPE 2026, SEFAZ-RN* (p. 83): venda por marketplace de Natal para consumidor de Fortaleza: IBS do Estado e do Município de **destino**, recolhido pela plataforma como responsável (LC 214). → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
+> - *FUNDATEC 2025, Pref. Porto Alegre* (p. 60): é incorreto dizer que o IBS tem alíquota **única** nacional. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
+> - *Legalle 2025, Pref. Igrejinha* (p. 68): o IBS substitui o ISS (não todos os impostos municipais), é compartilhado e alcança bens imateriais. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
+> - *CEBRASPE 2025* (p. 84): incide sobre bens materiais ou imateriais, inclusive direitos, ou serviços. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
+> - *CEBRASPE 2024, CM Maceió* (p. 108): lei complementar institui o IBS, cobrado pela soma das alíquotas do Estado e do Município de destino. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
+> - *CEBRASPE 2024, MPO* (p. 108): a reforma simplifica a cobrança dos tributos dos três níveis. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
+>
+> **Lei complementar, lei ordinária, sujeito passivo e crédito**
+> - **FGV 2025, CAGE-RS** (p. 93): a EC 132 prevê incidência **monofásica** e regimes diferenciados; a alíquota da CBS **não** é fixada por lei complementar (V – V – F). → [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação|art. 156-A, § 6º]] · [[P2 - Reforma Tributária#CBS (art. 195, V e §§ 15 a 18)|CBS]]
+> - **FGV 2024, SMF Cuiabá** (p. 107): a alíquota da **CBS** pode ser fixada por **lei ordinária**. → [[P2 - Reforma Tributária#CBS (art. 195, V e §§ 15 a 18)|CBS]]
+> - **FGV 2024, SMF Cuiabá** (p. 97): lei complementar pode fazer sujeito passivo quem concorre para a operação, **ainda que residente no exterior**. → [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar|art. 156-A, § 5º]]
+> - *FCC 2026, SEFAZ-SP* (p. 69): lei complementar pode condicionar o crédito ao **efetivo recolhimento** na aquisição, desde que o adquirente possa recolher. → [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar|art. 156-A, § 5º]]
+> - *FUNDATEC 2025, Pref. Porto Alegre* (p. 89): **não** cabe à lei complementar fixar a alíquota de referência (é do Senado). → [[P2 - Reforma Tributária#Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback|alíquotas de referência]]
+>
+> **Regimes diferenciados e Simples Nacional**
+> - **FGV 2024, Pref. Cuiabá** (PDF 19, p. 44): a "incorreta" é a redução de **100%** para produto agropecuário *in natura*: a EC 132 prevê **60%**. → [[P2 - Reforma Tributária#Cesta Básica Nacional e regimes diferenciados (EC 132, arts. 8º e 9º)|regimes diferenciados]]
+> - **FGV 2024, Pref. Cuiabá** (PDF 19, p. 45): alimentos para consumo humano têm redução de **60%**. → [[P2 - Reforma Tributária#Cesta Básica Nacional e regimes diferenciados (EC 132, arts. 8º e 9º)|regimes diferenciados]]
+> - **FGV 2024, SMF Cuiabá** (p. 100): o adquirente não optante pelo Simples pode apropriar créditos de IBS e CBS sobre o que compra do optante. → [[P2 - Reforma Tributária#Não cumulatividade: Simples, alíquota reduzida, falência e devolução (art. 47, §§ 9º a 13)|Simples]]
+> - *CEBRASPE 2025, SEFAZ-SE* (p. 86): lei complementar desonera a compra de **bens de capital**, inclusive com redução de 100%. → [[P2 - Reforma Tributária#Desoneração da aquisição de bens de capital (arts. 108 a 111)|bens de capital]]
+> - *FUNDATEC 2025, Pref. Porto Alegre* (p. 95): serviços de **ICT sem fins lucrativos** podem ter redução de 100%. → [[P2 - Reforma Tributária#Cesta Básica Nacional e regimes diferenciados (EC 132, arts. 8º e 9º)|regimes diferenciados]]
+>
+> **Alíquotas de referência, cashback e imunidades**
+> - **FGV 2024, Pref. Cuiabá** (p. 65): a "incorreta" diz que a alíquota de referência é a mesma para todos os entes: o Senado fixa uma **para cada esfera**. → [[P2 - Reforma Tributária#Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback|alíquotas de referência]]
+> - **FGV 2024, Pref. Cuiabá** (p. 67): a "incorreta" diz que a **devolução** do IBS entra na base do FPM. → [[P2 - Reforma Tributária#Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback|cashback]]
+> - *FUNDATEC 2025, Pref. Porto Alegre* (p. 90): o **Senado** fixa a alíquota de referência de cada esfera, aplicada se o ente não fixar a sua. → [[P2 - Reforma Tributária#Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback|alíquotas de referência]]
+> - *CEBRASPE 2025* (p. 93): IBS e CBS têm as **mesmas imunidades**. → [[P2 - Reforma Tributária#Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback|imunidades]]
+>
+> **Comitê Gestor do IBS (art. 156-B)**
+> - **FGV 2025** (p. 92): o Presidente pode ser **convocado** pelo Congresso e comissões; o **STJ** julga conflitos entre entes e Comitê; entidade pública sob regime especial, com independência (I, II e III). → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]] · [[P2 - Reforma Tributária#Arts. 43 (§ 4º), 50 e 105, I, j (CF, EC 132)|arts. 50 e 105]]
+> - **FGV 2024, Pref. Cuiabá** (p. 62): o Comitê **arrecada** e **distribui** o produto entre os entes. → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
+> - **FGV 2024, Pref. Cuiabá** (p. 64): independência técnica, administrativa, orçamentária e financeira (V); deliberação **não** é por maioria simples e o controle externo é dos entes, não da União (V – F – F). → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
+> - **FGV 2024, SMF Cuiabá** (p. 101): cabe ao Comitê efetuar as **compensações**. → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
+> - **FGV 2024, SMF Cuiabá** (p. 102): **alternância** na presidência entre Estados e Municípios. → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
+> - **FGV 2024, SMF Cuiabá** (p. 104): o **STJ** resolve os conflitos entre entes e o Comitê. → [[P2 - Reforma Tributária#Arts. 43 (§ 4º), 50 e 105, I, j (CF, EC 132)|art. 105, I, j]]
+> - **FGV 2024, SMF Cuiabá** (p. 104): comissões da Câmara podem **convocar** o Presidente do Comitê. → [[P2 - Reforma Tributária#Arts. 43 (§ 4º), 50 e 105, I, j (CF, EC 132)|art. 50]]
+> - *FCC 2026, SEFAZ-SP* (p. 73): o Comitê edita o regulamento único, uniformiza a interpretação e decide o contencioso administrativo. → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
+> - *FCC 2026, SEFAZ-SP* (p. 76): antes de distribuir, o Comitê **retém** o saldo de créditos não compensados nem ressarcidos. → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
+> - *FCC 2026* (p. 80): o Comitê não flexibiliza a anterioridade, e Estados e Municípios observam a anterioridade de exercício (I e III). → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
+> - *CEBRASPE 2025, SEFAZ-SE* (p. 87): só o item I certo: entidade pública sob regime especial, com independência. → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
+> - *FCC 2024, Pref. Jaboatão* (p. 109): o Comitê **distribui** a arrecadação entre os entes. → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
+> - *FCC 2024, MP-AM* (p. 110): regulamento único, interpretação uniforme e contencioso são do Comitê (I, II e III). → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
+>
+> **IBS × CBS: as mesmas regras (art. 149-B)**
+> - **FGV 2024, SMF Cuiabá** (p. 99): IBS e CBS têm as mesmas regras de fato gerador, base, não incidência, sujeitos e não cumulatividade, mas **não** as mesmas alíquotas (F – F – F). → [[P2 - Reforma Tributária#Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)|art. 149-B]]
+> - **FGV 2024, SMF Cuiabá** (PDF 19, p. 47): ambos seguem as mesmas regras do art. 149-B. → [[P2 - Reforma Tributária#Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)|art. 149-B]]
+> - **FGV 2024, Pref. Cuiabá** (PDF 19, p. 43): a "errada" diz que a CBS integra a **própria base**: ela não integra. → [[P2 - Reforma Tributária#CBS (art. 195, V e §§ 15 a 18)|CBS]]
+> - **FGV 2024, SMF Cuiabá** (PDF 19, p. 46): a CBS é da **União**, não compartilhada (II e III). → [[P2 - Reforma Tributária#CBS (art. 195, V e §§ 15 a 18)|CBS]]
+> - *FCC 2026, SEFAZ-SP* (p. 72): mesmas regras de fato gerador, base, não incidência, sujeitos passivos e não cumulatividade. → [[P2 - Reforma Tributária#Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)|art. 149-B]]
+>
+> **Transição (ADCT)**
+> - **FGV 2024, Pref. Cuiabá** (p. 63): ICMS e ISS extintos a partir de **2033**. → [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)|transição]]
+> - **FGV 2024, Pref. Cuiabá** (p. 66): a arrecadação do IBS em **2026** não observa as vinculações constitucionais. → [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)|transição]]
+> - **FGV 2024, SMF Cuiabá** (p. 106): o Imposto Seletivo é cobrado a partir de **2027**. → [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)|transição]] · [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)|Imposto Seletivo]]
+> - **FGV 2025, CAGE-RS** (p. 94): o IS pode ter o mesmo fato gerador e a mesma base de outros tributos; o IPI zera em 2027 **salvo** a ZFM (item II errado); há contribuição estadual transitória sobre primários e semielaborados (I e III). → [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)|Imposto Seletivo]] · [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)|transição]]
+
 ## Simples Nacional;
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q47 (gab. B · oficial, definitivo)
@@ -8843,1236 +10086,6 @@ Multas por declaração e comunicação *(arts. 97-A, 98 e 99)*:
 > - **FGV 2021, MEI** (p. 199): , à exceção de uma. Assinale-a. → **gab. C**: O empresário individual ou empreendedor, que exerça atividades de industrialização, comercialização e prestação de serviços no âmbito rural, desde que não tenha empregados, poderá enquadra-se como…
 > - **FGV 2021, Pref Paulínia/SP** (p. 201): Maria, manicure que aufere cerca de R$2.500,00 por mês, desejando regularizar sua atividade profissional, registrou-se como Microempreendedora Individual (MEI), optando por recolher seus tributos na sistemática do Simples… → **gab. A**: em valor fixo mensal.
 
-## Impostos Federais, Estaduais, Municipais
-
-### 1. Introdução ao Imposto Predial e Territorial Urbano - IPTU
-- [ ] status [dom:: 1] [peso:: 3]
-
-**A ideia em uma frase:** o IPTU é o imposto municipal sobre a <mark style="background:#fff88f">propriedade, o domínio útil ou a posse de imóvel em zona urbana</mark>, calculado pelo valor venal.
-
-| Elemento | Descrição (CTN) |
-| --- | --- |
-| Fato gerador | propriedade, domínio útil ou posse de bem imóvel em **zona urbana** |
-| Zona urbana | pelo menos **2 de 5 melhoramentos**: meio-fio/calçamento com canalização; abastecimento de água; sistema de esgoto; iluminação pública (com ou sem posteamento); escola primária ou posto de saúde a até 3 km |
-| Flexibilização | o Município pode, por lei, incluir na zona urbana loteamento aprovado destinado à ocupação, mesmo sem os melhoramentos |
-| Base de cálculo | valor venal do imóvel |
-| Contribuinte | proprietário, titular do domínio útil ou possuidor a qualquer título |
-
-**Bem imóvel para o IPTU:** por **natureza** (solo com sua superfície) ou por **acessão física** (o que se incorpora ao solo de modo permanente, como construções e plantações).
-
-**O que a CF permite variar na alíquota:**
-
-**Art. 156.** Compete aos Municípios instituir impostos sobre:
-**I - propriedade predial e territorial urbana;**
-**§ 1º** Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, **o imposto previsto no inciso I poderá:** 
-I – <mark class="prova" style="background:rgba(0,170,170,0.28)">ser progressivo em razão do valor do imóvel</mark>; e 
-**II – ter alíquotas diferentes de acordo com a localização e o uso do imóvel.**
-
-- **Art. 156, § 1º-A:** o IPTU <mark style="background:#fff88f">não incide sobre templos de qualquer culto</mark>, ainda que as entidades abrangidas pela imunidade do art. 150, VI, "b", sejam <mark style="background:#fff88f">apenas locatárias</mark> do imóvel. *(p. 95)*
-- **Art. 182, § 4º:** o Município pode, mediante <mark style="background:#fff88f">lei específica</mark> para área incluída no <mark style="background:#fff88f">plano diretor</mark> e nos termos da lei federal, exigir do proprietário de solo urbano não edificado, subutilizado ou não utilizado que promova seu adequado aproveitamento, sob pena, <mark style="background:#fff88f">sucessivamente</mark>, de: I, parcelamento ou edificação compulsórios; II, IPTU <mark style="background:#fff88f">progressivo no tempo</mark>; III, desapropriação com pagamento em títulos da dívida pública (emissão previamente aprovada pelo Senado, resgate em até dez anos, parcelas anuais, iguais e sucessivas, com o valor real da indenização e os juros legais). ⚠️ A ordem I, II, III é a do texto. *(p. 117)*
-
-**Jurisprudência — IPTU**
-
-⚠️ Progressividade de alíquotas × alíquotas diferenciadas: antes da EC 29/2000, lei municipal que instituísse alíquotas *progressivas* de IPTU era inconstitucional, salvo para assegurar a função social da propriedade (Súmula STF 668). Mas alíquotas *diferenciadas* por localização/uso (edificado × não edificado, residencial × não residencial) já eram constitucionais mesmo antes da EC 29/2000 (STF, Plenário, 11/05/2020).
-
-Legitimidade passiva: o promitente comprador é legitimado a figurar no polo passivo da execução fiscal de IPTU **junto com** o proprietário registrado no Registro de Imóveis — cabe ao legislador municipal eleger o sujeito passivo entre as hipóteses do CTN.
-> Súmula STF 583. Promitente comprador de imóvel residencial transcrito em nome de autarquia é contribuinte do imposto predial territorial urbano.
-
-> Súmula STJ 399. Cabe à legislação municipal estabelecer o sujeito passivo do IPTU.
-
-Legitimidade ativa: o locatário não é contribuinte nem responsável pelo IPTU e, por isso, não pode discutir a relação jurídico-tributária nem pedir a repetição de indébito do IPTU, da Taxa de Conservação e Limpeza Pública e da Taxa de Iluminação Pública do imóvel alugado. Cláusula do contrato de locação que lhe atribui o pagamento não altera o sujeito passivo perante o Fisco (art. 123 do CTN).
-> Súmula STJ 614. O locatário não possui legitimidade ativa para discutir a relação jurídico-tributária de IPTU e de taxas referentes ao imóvel alugado nem para repetir indébito desses tributos.
-
-Área urbanizável/de expansão urbana: a lei municipal que assim classifica a área afasta, por si só, a exigência dos melhoramentos do art. 32, § 1º, CTN.
-> Súmula STJ 626. A incidência do IPTU sobre imóvel situado em área considerada pela lei local como urbanizável ou de expansão urbana <mark style="background:#fff88f">não está condicionada à existência dos melhoramentos</mark> elencados no art. 32, § 1º, do CTN.
-
-> [!quote]- Texto literal: Art. 156, § 1º-A (CF/88, ed. Senado 2026, p. 95)
-> § 1º-A. O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea “b” do inciso VI do caput do art. 150 desta Constituição sejam apenas locatárias do bem imóvel.
-
-> [!quote]- Texto literal: Art. 182, § 4º (CF/88, ed. Senado 2026, p. 117)
-> § 4º É facultado ao Poder Público municipal, mediante lei específica para área incluída no plano diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, subutilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente, de:
->
-> I – parcelamento ou edificação compulsórios;
->
-> II – imposto sobre a propriedade predial e territorial urbana progressivo no tempo;
->
-> III – desapropriação com pagamento mediante títulos da dívida pública de emissão previamente aprovada pelo Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais e sucessivas, assegurados o valor real da indenização e os juros legais.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q101 (gab. B · preliminar)
-> **Trecho usado:** "§ 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto no inciso I poderá: I – ser progressivo em razão do valor do imóvel"
-> **Como cobrou:** troca de termo — a certa é "(B)": além da progressividade para estimular a função social, o imposto "também pode ser progressivo em função do valor venal do imóvel", a base pode ser atualizada pelo Executivo conforme lei municipal e a competência é do "Município da situação do bem". Erradas: "Será progressivo exclusivamente em função do valor venal" (D e E), "Não será progressivo" após a EC 132/23 (C), "Município onde está domiciliado o seu proprietário" (A).
-> **Lastro:** PDF p. 11 · Q101
-> **Ponte:** a atualização da base pelo Executivo (art. 156, § 1º, III, EC 132) e a competência do Município da situação do imóvel constam da nota de [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]], não desta.
-
-> [!tip]- Lupa de prova: IPTU: progressividade pelo valor não é exclusiva
-> **O padrão:** lista de três características do IPTU; as erradas trocam a progressividade, o prazo de atualização da base ou o Município competente. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (D) e (E) "Será progressivo exclusivamente em função do valor venal do imóvel"; (C) "Não será progressivo para fatos geradores ocorridos após a edição da Emenda Constitucional 132/23"; (A) "compete ao Município onde está domiciliado o seu proprietário"; (D) atualização "a cada cinco anos".
-> **Como resolver:** art. 156, § 1º: o IPTU pode ser progressivo em razão do valor do imóvel e ter alíquotas diferentes por localização e uso, sem prejuízo da progressividade no tempo (art. 182, § 4º, II).
-
-> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q28 (gab. A · oficial)
-> **Trecho usado:** "Súmula STJ 399. Cabe à legislação municipal estabelecer o sujeito passivo do IPTU."
-> **Como cobrou:** troca de termo — V/F (gab. A: V, F, F, F). O item I (sujeito ativo é o município; sujeito passivo, o proprietário, "independentemente da existência de habite-se ou do uso efetivo") é o verdadeiro. Os itens sobre habite-se (II) e sobre lançamento "por declaração" (III) e "por homologação" (IV) do IPTU não têm regra correspondente na nota.
-> **Lastro:** Caderno tipo 3, p. 14 · Q28
-
-> [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q12 (gab. A · oficial)
-> **Trecho usado:** "Base de cálculo | valor venal do imóvel"
-> **Como cobrou:** conceito — a certa é "(A) a base de cálculo é o valor venal do imóvel, assim entendido o valor que o imóvel alcançaria para compra e venda à vista, segundo as condições de mercado". A "(D)" diz que "a testada do terreno é irrelevante"; a "(C)", que o valor só pode ser revisado em processo judicial. A nota só traz "valor venal do imóvel".
-> **Lastro:** PDF p. 5 · Q12
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q91 (gab. A · preliminar)
-> **Trecho usado:** "Flexibilização | o Município pode, por lei, incluir na zona urbana loteamento aprovado destinado à ocupação, mesmo sem os melhoramentos"
-> **Como cobrou:** conceito — quatro imóveis em Guarulhos; a certa é "(A) Os Imóveis 3 e 4 são considerados, respectivamente, imóvel não edificado e imóvel localizado em zona urbana", sendo o Imóvel 4 um terreno em loteamento aprovado fora das áreas com melhoramentos. A "(E)" diz que a zona urbana "exige obrigatoriamente a presença simultânea de meio-fio e esgotamento sanitário".
-> **Lastro:** PDF p. 8 · Q91
-
-> [!tip]- Lupa de prova: IPTU: zona urbana por melhoramentos ou por loteamento
-> **O padrão:** hipótese de quatro imóveis, cada um testando um conceito do IPTU (zona urbana, uso agrícola, obra em andamento, sítio de recreio). (padrão de 1 prova, não confirmado)
-> **A armadilha:** (E) a fixação do perímetro urbano "exige obrigatoriamente a presença simultânea de meio-fio e esgotamento sanitário"; (B) sítio de recreio fora da zona urbana "não constitui fato gerador"; (C) exploração agrícola com dois melhoramentos; (D) obra em andamento como imóvel edificado.
-> **Como resolver:** zona urbana exige pelo menos 2 de 5 melhoramentos, e a lei municipal pode incluir loteamento aprovado destinado à ocupação mesmo sem eles (tabela). As regras do sítio de recreio, do uso agrícola e da obra em andamento estão na lei municipal de Guarulhos (Lei 6.793/2010), que a nota não traz.
-
-> [!info]- Ponte
-> - [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]]: texto do art. 156, caput e § 1º (com o inciso III, base atualizada pelo Executivo) e a lupa das duas progressividades (fiscal, art. 156, § 1º, e no tempo, art. 182, § 4º).
-> - [[ERRO DIREITO TRIBUTÁRIO]]: linha do tempo do IPTU (EC 29/2000, EC 116/2022 e EC 132/2023) e a exigência de lei municipal para o decreto que atualiza a base.
-> - [[ERRO DIREITO TRIBUTÁRIO]]: questão da FCC sobre o templo locatário (art. 156, § 1º-A).
-
-*(CTN comentado, Guruja, p. 18–19)*
-
-*(CF/88, ed. Senado 2026, pp. 95 e 117)*
-
-(https://www.tecconcursos.com.br/aulas/materias/18/assuntos/5897)
-
-### 2. Imposto sobre Serviços - ISS
-- [x] status [dom:: 1] [peso:: 3] [prova:: 3] ✅ 2026-09-22
-
-**A ideia em uma frase:** o ISS é o imposto municipal sobre a <mark style="background:#fff88f">prestação de serviços da lista da LC 116/2003</mark>, devido, em regra, no local do estabelecimento prestador.
-
-**Roteiro do imposto:**
-
-| Pergunta | Regra geral |
-| --- | --- |
-| O que paga? | serviço da lista anexa, ainda que não seja a atividade preponderante do prestador |
-| Para qual Município? | o do estabelecimento prestador ou, na falta, o do domicílio do prestador, salvo os incisos I a XXV do art. 3º |
-| Quem paga? | o prestador; a lei pode atribuir a responsabilidade a terceiro |
-| Sobre qual valor? | o preço do serviço |
-| Com qual alíquota? | de 2% a 5% |
-
-**1.  ISS na LC 116/03 - Regra - Matriz do ISS**
-
-**1.1 Aspecto Material**
-
-- **Incidência**
-    - Tem como fato gerador a prestação de serviços constantes da lista anexa, _ainda que esses não se constituam como atividade preponderante do prestador_
-    - A incidência do imposto **não depende** da denominação dada ao serviço prestado
-    - **Incide** ainda sobre os serviços prestados **mediante a utilização de bens e serviços públicos** explorados economicamente mediante **autorização, permissão ou concessão,** com o pagamento de **tarifa, preço ou pedágio pelo usuário final do serviço**.
-
-- **ISS x ICMS**
-
-**📚Não confunda as seguintes incidências:**
-
-**💡Incidência de ISS**
-
-- Prestação de transporte **Intra**municipal
-- Prestação de serviços
-- 🚨Incide ainda sobre os serviços prestados mediante a utilização de bens e serviços **PÚBLICOS** explorados **economicamente mediante autorização, permissão ou concessão**, com o pagamento de **tarifa, preço ou pedágio pelo usuário final do serviço.**🚨
-
-**💡Incidência de ICMS**
-
-- Serviço de **Comunicação**
-- Serviço de transporte **Inter**municipal e **Inter**estadual  
-
-- **Fornecimento de mercadorias + Prestação de Serviços**  
-    - Serviço **previsto na Lei**
-        - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Sem** ressalvas: **ISS** sobre serviços + mercadorias</mark>
-        - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Com** ressalvas: **ICMS** sobre mercadorias e **ISS** sobre serviços</mark>
-    - Serviço **não previsto na Lei**
-        - **ICMS** sobre serviços + mercadorias
-
-> Súmula nº 163. O fornecimento de mercadorias com a simultânea prestação de serviços em bares, restaurantes e estabelecimentos similares constitui fato gerador do ICMS a incidir sobre o valor total da operação.
-
-**Exemplos:**
-- Organização de festas e bufês → **ISS**
-- Fornecimento de alimentação e bebidas → **ICMS**
-- Alimentação cobrada **junto** com a diária de hotel → **ISS**
-- Alimentação cobrada **separada** da diária de hotel → **ICMS**
-- Delivery intramunicipal: o serviço de entrega → **ISS**; a comida vendida → **ICMS**
-
-⚠️STF, ADI 4389 MC: o **ISS não incide** sobre industrialização por encomenda de embalagens destinadas à integração ou utilização direta em processo subsequente de industrialização ou de circulação de mercadoria — nesse caso incide **ICMS**.
-**1.2. Não Incidência**
-
-![[P2 - Direito Tributário - bf835fc0.png|539]]
-
-**Art. 2º, III, LC 116/2003** — o ISS não incide sobre o valor intermediado no mercado de títulos e valores mobiliários, o valor dos depósitos bancários, e o principal, juros e acréscimos moratórios de operações de crédito realizadas por instituições financeiras: sobre essas verbas incide o IOF, de competência da União.
-
-O ISS bancário incide **apenas** sobre o preço dos serviços (item 15 da lista anexa — taxas de administração, tarifas bancárias, comissões). Em operações de mútuo ou intermediação, incide sobre a parcela de remuneração do serviço — ex.: taxa de 1% sobre o montante — desde que prevista no Código Tributário Municipal.
-
-**1.3. Aspecto Temporal**
-
-👉Nesta parte, cada legislação municipal deverá determinar o aspecto temporal, porém, via de regra, segue o seguinte:
-
-- **Regra (Instantâneo):** Conclusão da prestação de serviços, ou
-- **Em caso de** **etapas****,** no momento de medição de cada uma delas (Por exemplo, uma construção civil, educação)
-- Reconhecimento de Receita →→ Apenas quando efetivada a prestação de serviços
-- **Não confunda** →→ Data do pagamento e Momento de incidência do ISS
-
-**1.4. Critério Espacial**
-
-📚Critério Espacial define para qual **município o imposto é devido**.
-
-- **Conceito de Estabelecimento**
-    - Considera-se estabelecimento prestador o **local onde o contribuinte desenvolva a atividade de prestar serviços**, de modo **permanente ou temporário**, e que configure unidade **econômica ou profissional**, sendo irrelevantes para caracterizá-lo as denominações de sede, filial, agência, posto de atendimento, sucursal, escritório de representação ou contato ou quaisquer outras que venham a ser utilizadas.
-
-🎯Você deve estar se perguntando: "Devo decorar todos esses serviços?" Bom, recomendamos que faça uma leitura atenta aos dispositivos e entenda a sistemática da cobrança, assim facilitará sua fixação! Ademais, atente-se para as principais exceções a seguir:
-
-Art. 3o   O serviço considera-se **prestado**, e o imposto, devido, <mark class="prova" style="background:rgba(0,170,170,0.28)">no **local do estabelecimento prestador** ou, na falta do estabelecimento, no **local do domicílio do prestador**</mark>, **exceto nas hipóteses previstas nos incisos I a XXV**, quando o imposto será devido no local:
-
-📍I – do estabelecimento do **tomador ou intermediário do serviço** ou, na falta de estabelecimento, onde **ele estiver domiciliado**, na hipótese do § 1 o  do art. 1 o  desta Lei Complementar; (**Importação de Serviços**)
-
-Ex: _Uma empresa americana de tecnologia presta serviços de desenvolvimento de software para uma empresa localizada no Brasil, cuja sede está localizada em São Paulo. Nessa situação, como o tomador do serviço está estabelecido em São Paulo, o ISS deverá ser recolhido para a prefeitura de São Paulo._
-
-📍III – da execução da obra, no caso dos serviços descritos nos subitens 7.02, 7.19 e 14.14 da lista anexa;
-
-Ex: _Uma empresa de construção com sede em São Paulo foi contratada por uma empresa no Rio de Janeiro para realizar uma obra na cidade de Niterói, portanto, os impostos serão devidos ao município de Niterói._ 
-
-📍XV – onde o bem **estiver guardado ou estacionado**, no caso dos serviços descritos no subitem 11.01 da lista anexa;
-
-Ex: _Se você, futuro aprovado, mora no município de Recife e guarda sua Mercedes em um local de armazenamento no município de João Pessoa, nesse caso, o imposto será devido ao município de João Pessoa._ 
-
-📍XX – do **estabelecimento do tomador da mão-de-obra** ou, na falta de estabelecimento, onde ele estiver domiciliado, no caso dos serviços descritos pelo subitem 17.05 da lista anexa;
-
-💡**Fornecimento de mão-de-obra** →→ Uma empresa A contrata os empregados e fornece para outra empresa B, o empregado não tem vínculo jurídico com o tomador de serviços B, mas sim com a prestadora A (empresa de fornecimento de mão-de-obra);
-
-**💡Agenciamento de mão-de-obra** →→ Empresa A apenas intermedeia (faz a ponte) a contratação do empregado, nesse caso o vínculo jurídico é com a empresa B que quer o empregado.
-
-📍 XVIII – da **execução dos serviços** de **diversão, lazer, entretenimento e congêneres**, no caso dos serviços descritos nos subitens do item 12, **<mark style="background:rgba(255,0,0,0.25)">exceto o 12.13, da lista anexa</mark>**; 12 – Serviços de diversões, lazer, entretenimento e congêneres.
-
-12.13 – **Produção**, mediante ou sem encomenda prévia, de **eventos, espetáculos, entrevistas**, **shows**_,_ **ballet** , danças, desfiles, bailes, teatros, óperas, concertos, recitais, festivais e congêneres.
-
-📍§ 1o No caso dos serviços a que se refere o subitem 3.04 da lista anexa, considera-se ocorrido o **fato gerador e devido o imposto em cada Município em cujo território haja extensão de ferrovia, rodovia, postes, cabos,** dutos e condutos de qualquer natureza, objetos de locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não.
-
-📍§ 3 o  Considera-se ocorrido o fato gerador do imposto no local do **estabelecimento prestador nos serviços executados em águas marítimas,** **excetuados os serviços descritos no subitem 20.01.**
-
-20.01 – Serviços portuários, ferroportuários, utilização de porto, movimentação de passageiros, reboque de embarcações, rebocador escoteiro, atracação, desatracação, serviços de praticagem, capatazia, armazenagem de qualquer natureza, serviços acessórios, movimentação de mercadorias, serviços de apoio marítimo, de movimentação ao largo, serviços de armadores, estiva, conferência, logística e congêneres.
-
-**🎯Dica!** Vamos usar um exemplo: uma empresa de demolição com sede em São Paulo realiza um trabalho de demolição na cidade do Rio de Janeiro. Geralmente, o imposto seria cobrado pelo município onde a empresa está estabelecida, ou seja, São Paulo. No entanto, você não acha mais justo que o imposto seja cobrado pelo município onde o serviço foi realizado, ou seja, Rio de Janeiro?
-
-**🚨Cuidado!!** Observe que **a maioria dos serviços deve ter o imposto cobrado pelo município onde o serviço foi realizado** (**EXECUÇÃO**). Porém, há algumas exceções que indicam que o critério espacial para a cobrança do imposto será onde o **tomador de serviços está localizado**. No entanto, é importante ter cuidado com essa decisão do STF, que suspendeu a eficácia dos dispositivos que se referem à localização do tomador de serviços. (_Dificilmente a banca explorará essa suspensão!_)
-
-**1.4. Aspecto Pessoal**
-
-**1.4.1 Contribuinte**
-
-- - Contribuinte é o **prestador do serviço**.
-
-**1.4.2 Responsabilidade**
-
-Os Municípios e o Distrito Federal, **mediante lei**, poderão atribuir de modo expresso a responsabilidade pelo **crédito tributário a terceira pessoa,** vinculada ao fato gerador da respectiva obrigação, <mark class="prova" style="background:rgba(0,170,170,0.28)">excluindo a responsabilidade do contribuinte ou atribuindo-a a este em **caráter supletivo**</mark> do cumprimento total ou parcial da referida obrigação, inclusive no que se refere à multa e aos acréscimos legais.
-
-§ 1o Os responsáveis a que se refere este artigo estão obrigados **ao recolhimento integral do imposto devido**, multa e acréscimos legais, **independentemente de ter sido efetuada sua retenção na fonte.**
-
-2o Sem prejuízo do disposto no **caput** e no § 1o deste artigo, são responsáveis: 
-
-I – <mark class="prova" style="background:rgba(0,170,170,0.28)">o **tomador ou intermediário de serviço** **proveniente do exterior do País** ou cuja prestação se tenha iniciado no exterior do País</mark>;
-
-II – <mark class="prova" style="background:rgba(0,170,170,0.28)">a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens **3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10**</mark> da lista anexa a esta Lei Complementar, **exceto na hipótese dos serviços do subitem 11.05**, relacionados ao monitoramento e rastreamento a distância, em qualquer via ou local, de veículos, cargas, pessoas e semoventes em circulação ou movimento, realizados por meio de telefonia móvel, transmissão de satélites, rádio ou qualquer outro meio, inclusive pelas empresas de Tecnologia da Informação Veicular, independentemente de o prestador de serviços ser proprietário ou não da infraestrutura de telecomunicações que utiliza;       
-
-III - a pessoa jurídica tomadora ou intermediária de serviços, ainda que imune ou isenta, na hipótese prevista no § 4o do art. 3o desta Lei Complementar.  
-
-IV - as pessoas referidas nos incisos II ou III do § 9º do art. 3º desta Lei Complementar, pelo imposto devido pelas pessoas a que se refere o inciso I do mesmo parágrafo, em decorrência dos serviços prestados na forma do subitem 15.01 da lista de serviços anexa a esta Lei Complementar. 
-
-**1.5. Aspecto Quantitativo**
-
-**1.5.1 Base de Cálculo**
-
-A base de cálculo do imposto é o **preço do serviço.**
-
-- - **🚨Não se incluem na Base de Cálculo**🚨
-        - O **valor dos materiais** **fornecidos pelo prestador dos serviços** previstos nos itens 7.02 e 7.05 da lista de serviços anexa a esta Lei Complementar; (_Execução de obras e reformas_) ⚠️ O STJ lê de forma restrita: só saem da base os materiais <mark>produzidos pelo prestador fora da obra e vendidos com ICMS</mark> (REsp 1.916.376, 1ª Turma, 2023, por fonte secundária; AgInt no AREsp 2.486.358). Enunciado com a letra da lei: exclui os materiais; enunciado que cita o STJ: a leitura restrita.
-        - **Não confunda:** **Material fornecido pelo prestador** e **Material PRODUZIDO pelo prestador (**[7.02](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp116.htm#lista7.02))
--  
-    - **Base de cálculo proporcional**
-        - Quando os serviços descritos pelo subitem 3.04 da lista anexa forem prestados no **território de mais de um Município, a base de cálculo será proporcional**, conforme o caso, à **extensão da ferrovia, rodovia, dutos e condutos de qualquer natureza, cabos de qualquer natureza, ou ao número de postes**, existentes em cada Município.
-
-**1.5.2 Alíquotas**
-
-- - **Máxima**: 5%
-    - **Mínima**: 2%
-
-**⚠️Preste bastante atenção aqui!**
-
-§ 1 o   O imposto <mark style="background:#fff88f">**não será objeto de concessão de isenções, incentivos ou benefícios tributários ou financeiros**</mark>, **inclusive de redução de base de cálculo ou de crédito presumido ou outorgado**, ou sob qualquer outra forma que resulte, **direta ou indiretamente**, em **carga tributária menor que a decorrente da aplicação da alíquota mínima estabelecida no  caput** , <span class="g-cond">**exceto**</span> **para os serviços a que se referem os subitens 7.02, 7.05 e 16.01 da lista anexa a esta Lei Complementar.** 
-
-7.02 - Execução, por administração, empreitada ou subempreitada, de obras de construção civil, hidráulica ou elétrica e de outras obras semelhantes, inclusive sondagem, perfuração de poços, escavação, drenagem e irrigação, terraplanagem, pavimentação, concretagem e a instalação e montagem de produtos, peças e equipamentos 
-
-7.05 - Reparação, conservação e reforma de edifícios, estradas, pontes, portos e congêneres
-
-16.01 - Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros.
-
-§ 2 o   É **nula** a lei ou o ato do Município ou do Distrito Federal que **não respeite as disposições relativas à alíquota mínima** previstas neste artigo no caso de serviço **prestado a tomador ou intermediário localizado** **em Município diverso** **daquele onde está localizado o prestador do serviço**.
-
-§ 3 o   A nulidade a que se refere o § 2 deste artigo gera, para o prestador do serviço, perante o Município ou o Distrito Federal que não respeitar as disposições deste artigo, o **direito à** **restituição** **do valor efetivamente pago** do Imposto sobre Serviços de Qualquer Natureza calculado sob a égide da lei nula.
-
-**Exemplo:** 
-
-Supondo que uma empresa sediada em Teresina preste serviços para uma empresa localizada em Fortaleza, e que tais serviços não se enquadrem nas exceções espaciais previstas. De acordo com a lei municipal de Teresina, a alíquota atribuída para esse serviço é de 1%, não se enquadrando nas exceções estabelecidas no Art.8-A, § 1º. No entanto, devido à irregularidade, a lei de Teresina será considerada nula e o imposto devido será destinado ao município de Fortaleza, que é diferente daquele onde o prestador do serviço está localizado.
-
-**O ISS na Constituição e no ADCT:**
-
-- **Art. 156, III, e § 3º:** o ISS é dos Municípios, sobre serviços de qualquer natureza não compreendidos no art. 155, II, <mark style="background:#fff88f">definidos em lei complementar</mark>. Cabe à lei complementar: I, fixar as <mark style="background:#fff88f">alíquotas máximas e mínimas</mark>; II, <mark style="background:#fff88f">excluir da incidência as exportações de serviços</mark>; III, regular a forma e as condições como isenções, incentivos e benefícios fiscais serão concedidos e revogados. *(p. 95)*
-- **ADCT, art. 88:** <mark style="background:#fff88f">enquanto</mark> lei complementar não disciplinar os incisos I e III do § 3º do art. 156, o ISS terá alíquota mínima de <mark style="background:#fff88f">2%</mark> (exceto para os serviços dos itens 32, 33 e 34 da Lista anexa ao Decreto-lei nº 406/1968) e não será objeto de isenções, incentivos e benefícios fiscais que resultem, direta ou indiretamente, na redução dessa alíquota mínima. *(p. 168)*
-- **ADCT, art. 82, § 2º, e art. 83:** os Municípios devem instituir Fundos de Combate à Pobreza; para financiá-los, pode ser criado <mark style="background:#fff88f">adicional de até meio ponto percentual</mark> na alíquota do ISS (ou do imposto que o substituir), <mark style="background:#fff88f">sobre serviços supérfluos</mark>; lei federal define quais são os produtos e serviços supérfluos. *(p. 166–167)*
-
-Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas não sobre leasing operacional (Tema 125 do STF).
-> RECURSO EXTRAORDINÁRIO. DIREITO TRIBUTÁRIO. ISS. ARRENDAMENTO MERCANTIL. OPERAÇÃO DE LEASING FINANCEIRO. ARTIGO 156, III, DA CONSTITUIÇÃO DO BRASIL. O arrendamento mercantil compreende três modalidades, [i] o leasing operacional, [ii] o leasing financeiro e [iii] o chamado lease-back. No primeiro caso há locação, nos outros dois, serviço. A lei complementar não define o que é serviço, apenas o declara, para os fins do inciso III do artigo 156 da Constituição. Não inventa, simplesmente descobre o que é serviço para os efeitos do inciso III do artigo 156 da Constituição. No arrendamento mercantil (leasing financeiro), contrato autônomo que não é misto, o núcleo é o financiamento, não uma prestação de dar. E financiamento é serviço, sobre o qual o ISS pode incidir, resultando irrelevante a existência de uma compra nas hipóteses do leasing financeiro e do lease-back. (STF – RE 592.905, Rel. Min. Eros Grau, Tribunal Pleno, j. 02/12/2009, repercussão geral).
-
-> [!tip]- Lupa (aula 13/10): trabalho temporário e a base do ISS (Súmula 524 do STJ)
-> **Ponte × time.** Na ==intermediação== a empresa só faz a ponte (o vínculo do trabalhador é com o tomador): o ISS incide <span class="g-comp">apenas sobre a taxa de agenciamento</span>. No ==fornecimento de mão de obra== os trabalhadores são dela: a base <span class="g-comp">inclui salários e encargos sociais</span>.
-> **A banca troca:** põe "e também os salários" na intermediação, ou "apenas a taxa" no fornecimento. O Pedro errou os dois lados (22/09 duas vezes e 13/10 duas vezes).
-> `exemplo ilustrativo (sem lastro)`: a Ponte Ltda. apresenta um motorista à loja e cobra R$ 500 de comissão: ISS sobre R$ 500. A Cede Ltda. mantém o motorista na folha e o aluga por R$ 5.000: ISS sobre R$ 5.000.
-> **Fonte:** enunciado da Súmula 524/STJ na alternativa E da questão TEC #2635915 (VUNESP, ISS São Paulo 2023), resolvida em [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]]. Sem o PDF da súmula no cofre.
-
-> [!quote]- Texto literal: Art. 156, caput, III e § 3º (CF/88, ed. Senado 2026, p. 95)
-> Art. 156. Compete aos Municípios instituir impostos sobre:
->
-> [...]
->
-> III – serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar;
->
-> [...]
->
-> § 3º Em relação ao imposto previsto no inciso III do caput deste artigo, cabe à lei complementar:
->
-> I – fixar as suas alíquotas máximas e mínimas;
->
-> II – excluir da sua incidência exportações de serviços para o exterior;
->
-> III – regular a forma e as condições como isenções, incentivos e benefícios fiscais serão concedidos e revogados.
-
-> [!quote]- Texto literal: ADCT, Art. 88 (CF/88, ed. Senado 2026, p. 168)
-> Art. 88. Enquanto lei complementar não disciplinar o disposto nos incisos I e III do § 3º do art. 156 da Constituição Federal, o imposto a que se refere o inciso III do caput do mesmo artigo:
->
-> I – terá alíquota mínima de dois por cento, exceto para os serviços a que se referem os itens 32, 33 e 34 da Lista de Serviços anexa ao Decreto-lei nº 406, de 31 de dezembro de 1968;
->
-> II – não será objeto de concessão de isenções, incentivos e benefícios fiscais, que resulte, direta ou indiretamente, na redução da alíquota mínima estabelecida no inciso I.
-
-> [!quote]- Texto literal: ADCT, Art. 82, caput e §§ 1º e 2º, e Art. 83 (CF/88, ed. Senado 2026, p. 166–167)
-> Art. 82. Os Estados, o Distrito Federal e os Municípios devem instituir Fundos de Combate à Pobreza, com os recursos de que trata este artigo e outros que vierem a destinar, devendo os referidos Fundos ser geridos por entidades que contem com a participação da sociedade civil.
->
-> § 1º Para o financiamento dos Fundos Estaduais e Distrital, poderá ser criado adicional de até dois pontos percentuais na alíquota do Imposto sobre Circulação de Mercadorias e Serviços – ICMS, sobre os produtos e serviços supérfluos e nas condições definidas na lei complementar de que trata o art. 155, § 2º, XII, da Constituição, não se aplicando, sobre este percentual, o disposto no art. 158, IV, da Constituição.
->
-> § 2º Para o financiamento dos Fundos Municipais, poderá ser criado adicional de até meio ponto percentual na alíquota do Imposto sobre Serviços ou do imposto que vier a substituí-lo, sobre serviços supérfluos.
->
-> Art. 83. Lei federal definirá os produtos e serviços supérfluos a que se referem os arts. 80, II, e 82, § 2º.
-
-**Provas: local do imposto**
-
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q61 (gab. B · oficial, definitivo)
-> **Trecho usado:** "III – da execução da obra, no caso dos serviços descritos nos subitens 7.02, 7.19 e 14.14 da lista anexa;"
-> **Como cobrou:** exceção — obra (subitens 7.02 e 7.19): ISS no local da execução (LC 116, art. 3º, III); a certa é "(B) O ISS é devido integralmente no local da execução da obra, razão pela qual é correta a autuação pelo Município de Caxias do Sul."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q61]]
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q90 (gab. C · preliminar)
-> **Trecho usado:** "O serviço considera-se prestado, e o imposto, devido, no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador, exceto nas hipóteses previstas nos incisos I a XXV"
-> **Como cobrou:** exceção — pela Lei nº 5.986/2003 (Guarulhos), que espelha a LC 116; a certa é "(C) A regra geral de competência tributária do ISSQN fixa o imposto no local do estabelecimento prestador ou do domicílio do prestador, constituindo hipótese de exceção a cobrança no local da execução do serviço para obras de construção civil, limpeza de imóveis e vigilância de bens". A "(B)" e a "(D)" trocam o conceito de estabelecimento prestador (sede, filial ou "registro formal do endereço"); a "(E)" leva o valor integral "à sede do prestador".
-> **Lastro:** PDF p. 7 · Q90
-
-> [!tip]- Lupa de prova: ISS: o local do imposto e o estabelecimento prestador
-> **O padrão:** cinco alternativas sobre o local da prestação e o que caracteriza o estabelecimento; a certa junta a regra geral e as exceções. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) transporte municipal e cessão de mão de obra "obrigatoriamente no local da sede administrativa"; (B) sede, filial ou escritório registrado "afasta automaticamente" o estabelecimento em outro local; (D) estabelecimento "unicamente pelo registro formal do endereço"; (E) "valor integral à sede do prestador".
-> **Como resolver:** regra: local do estabelecimento prestador ou, na falta, do domicílio do prestador, salvo as hipóteses dos incisos (tomador, execução da obra, mão de obra do tomador etc.). Estabelecimento é o local onde se presta o serviço, de modo permanente ou temporário, irrelevantes a denominação de sede, filial ou agência; nos serviços de ferrovia, rodovia, postes e cabos, o imposto é devido em cada Município com extensão do bem (§ 1º).
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q34 (gab. D · preliminar)
-> **Trecho usado:** "📍§ 3 o Considera-se ocorrido o fato gerador do imposto no local do estabelecimento prestador nos serviços executados em águas marítimas, excetuados os serviços descritos…"
-> **Como cobrou:** exceção — mesma empresa, dragagem no mar e no rio; a certa é "(D) Manaus, relativamente aos serviços de dragagem prestados no mar, e ao Município de Itacoatiara, relativamente aos serviços de dragagem prestados no rio"
-> **Lastro:** PDF p. 11 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q34]]
-
-> [!tip]- Lupa de prova: ISS: águas marítimas vão ao estabelecimento
-> **O padrão:** o local do ISS do art. 3º da LC 116 é tema recorrente (mais de uma prova no heading)
-> **A armadilha:** (C) "São Luís, relativamente aos serviços de dragagem prestados no mar"
-> **Como resolver:** § 3º: serviço em águas marítimas → estabelecimento prestador (exceto 20.01); dragagem de rio (7.18) → local da execução
-
-**Provas: incidência e ISS × ICMS**
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q14 (gab. A · preliminar) e IBAM 2026 · Guarulhos · Q97 (gab. E · preliminar)
-> **Trecho usado:** "Serviço previsto na Lei · Sem ressalvas: ISS sobre serviços + mercadorias · Com ressalvas: ICMS sobre mercadorias e ISS sobre serviços"
-> **Q14 (SEFAZ-CE, 2026) — como cobrou:** exceção — a certa é "(A) obras de arte sob encomenda" (item 40.01, sem ressalva); as erradas são itens da lista que só afastam o ICMS com material fornecido pelo tomador: ourivesaria e lapidação (B), instalação e montagem de máquinas (C), alfaiataria e costura (D), colocação de assoalhos e gesso (E)
-> **Q97 (Guarulhos, 2026) — como cobrou:** exceção — a certa é "(E) A incidência do ISSQN afasta a cobrança do ICMS sobre os serviços expressamente previstos em lei, ainda que envolvam o fornecimento de mercadorias, salvo nos casos em que a própria norma legal ressalve expressamente a incidência do imposto estadual sobre os bens fornecidos". A "(B)" e a "(D)" usam "exclusivamente" para reparo de veículos, bufê e obras de construção civil.
-> **Lastro:** Q14: PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q14]] · Q97: PDF p. 9 · Q97
-
-> [!tip]- Lupa de prova: ISS × ICMS: a ressalva do subitem
-> **O padrão:** cinco alternativas sobre a hipótese de incidência do ISS e sua relação com o ICMS; as erradas transformam a regra em "exclusivamente". (padrão de 1 prova, não confirmado) A FCC 2026 SEFAZ-CE Q14 repetiu o padrão com cinco itens da lista: um sem ressalva (certo) e quatro com a ressalva do material do tomador.
-> **A armadilha:** (B) "a totalidade de suas receitas tributadas exclusivamente pelo ISSQN, sendo vedada a cobrança de ICMS sobre as peças e alimentos fornecidos"; (D) as mercadorias produzidas fora do local "ficam sujeitas exclusivamente ao ISSQN"; (A) incidência "apenas sobre serviços que constituam a atividade econômica principal".
-> **Como resolver:** serviço previsto na lei, sem ressalva: ISS sobre serviços e mercadorias; com ressalva: ICMS sobre as mercadorias e ISS sobre os serviços. O ISS incide ainda que o serviço não seja a atividade preponderante do prestador; na nota, o bufê é ISS e a alimentação fornecida é ICMS.
-
-**Provas: responsabilidade e serviço do exterior**
-
-> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q34 (gab. D · oficial)
-> **Trecho usado:** "excluindo a responsabilidade do contribuinte ou atribuindo-a a este em caráter supletivo"
-> **Como cobrou:** troca de termo — a "(B)" diz que, se o tomador não recolhe, "o município não poderá exigir o tributo do prestador do serviço, pois a responsabilidade tributária do tomador exclui a do contribuinte originário"; a "(C)" chama a responsabilidade do tomador de inconstitucional.
-> **Lastro:** Caderno tipo 3, p. 17 · Q34
-
-> [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q14 (gab. B · oficial)
-> **Trecho usado:** "o tomador ou intermediário de serviço proveniente do exterior do País ou cuja prestação se tenha iniciado no exterior do País"
-> **Como cobrou:** exceção — pede a "não verdadeira": "(B) o imposto não incide sobre o serviço proveniente do exterior do país ou cuja prestação se tenha iniciado no exterior do país". As outras (lista taxativa com interpretação ampla; base de cálculo é o preço; lançamento pela situação fática) são verdadeiras.
-> **Lastro:** PDF p. 5 · Q14
-
-> [!tip]- Lupa de prova: ISS e o serviço do exterior
-> **O padrão:** pede a afirmativa "não verdadeira" sobre o ISS e esconde a inversão na regra do exterior. (padrão de 1 prova, não confirmado)
-> **A armadilha:** a "(B)" diz que o imposto não incide sobre o serviço proveniente do exterior, quando a lei o cobra e põe o tomador como responsável.
-> **Como resolver:** a nota traz o art. 6º, § 2º, I, da LC 116: o tomador ou intermediário de serviço proveniente do exterior é responsável; ou seja, o imposto incide.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q96 (gab. D · preliminar)
-> **Trecho usado:** "a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10"
-> **Como cobrou:** rol/lista fechada — a tomadora contrata vigilância (Empresa A) e decoração e jardinagem (Empresa B) de prestadoras de outro Município; a certa é "(D) A Gama Comercial Ltda. é responsável pela retenção na fonte do ISSQN sobre o serviço da Empresa A, cuja retenção é obrigatória independentemente de o prestador ser de Guarulhos ou de outro município". A "(E)" diz que "serviços de segurança privada não admitem retenção pelo tomador".
-> **Lastro:** PDF p. 9 · Q96
-
-> [!tip]- Lupa de prova: ISS: o tomador que responde pela retenção
-> **O padrão:** caso de tomadora que contrata dois serviços de prestadoras de outro Município e pergunta quem retém o imposto. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) a retenção seria dever "exclusivamente" de "órgãos da administração pública"; (C) a tomadora "fica isenta" se deixar de reter, "devendo a fiscalização cobrar primeiro as empresas contratadas"; (E) segurança privada "não admite retenção pelo tomador".
-> **Como resolver:** na LC 116, art. 6º, § 2º, II, a pessoa jurídica tomadora, ainda que imune ou isenta, responde pelos serviços da lista, entre eles o subitem 11.02 (vigilância); e, pelo § 1º, o responsável recolhe o imposto integral, com multa e acréscimos, mesmo que não tenha retido. A nota não traz as listas locais da Lei 5.986/2003.
-
-> [!info]- Ponte
-> - Acima, nesta seção: a nota já registra a alíquota máxima de 5% e a mínima de 2% da LC 116, e a vedação de isenções que reduzam a alíquota mínima; o ADCT 88 é a regra constitucional provisória sobre o mesmo piso.
-> - [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]]: resumo do ISS e das funções da lei complementar (§ 3º), sem o texto literal.
-> - [[P2 - Reforma Tributária#Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)]]: o percentual do IBS para o Fundo de Combate à Pobreza do art. 82 do ADCT.
-
-*(CTN comentado, Guruja, p. 15–31 · CTN Títulos III e IV)*
-
-*(CF/88, ed. Senado 2026, pp. 95 e 166–168)*
-
-### IPTU, ISS e ITBI: jurisprudência nova
-
-**A ideia em uma frase:** os julgados dos três impostos municipais respondem a três perguntas: <mark style="background:#fff88f">incide ou não, sobre qual valor e quem paga</mark>. *(leitura didática)*
-
-**IPTU:** <mark>base de cálculo</mark> é exceção à noventena (só anterioridade anual — art. 150, §1º); a EC 132 (art. 156, §1º, III) permite ao Executivo <mark>atualizar a base</mark> por critérios da lei municipal; progressividade <mark>extrafiscal</mark> (art. 182, §4º + Lei 10.257/01: 5 anos, dobro, máx. 15%) × <mark>fiscal</mark> (EC 29/00); FG = propriedade/domínio útil/posse (art. 32); contribuinte: locatário/comodatário <mark>não</mark> (animus domini; REsp 325.489) — **Tema 1158** (credor fiduciário não é sujeito passivo antes da consolidação); <mark>Súm. 397/STJ</mark>: notificação pelo carnê vale. *(Resumo Impostos Municipais, p. 3–18)*
-
-**ISS:** <mark>SV 31</mark> — inconstitucional ISS sobre <mark>locação de bens móveis</mark> (<mark style="background:rgba(255,0,0,0.25)">mas incide sobre serviço</mark> <mark>concomitante</mark>, ARE 656.709); software padronizado/encomenda e streaming → ISS (ADI 5.659/1.945); <mark>Tema 379</mark> (RE 605.552) — farmácia: <mark style="background:rgba(255,0,0,0.25)">sob encomenda = ISS, prateleira = ICMS</mark>; <mark>Tema 296</mark> (RE 784.439) — lista da LC 116 é <mark>taxativa</mark>, com interpretação extensiva; **Súm. 156** (composição gráfica) e **Súm. 167** (concreto) → ISS; **Tema 581** (planos de saúde → ISS). ⚠️ **DL 406/68, art. 9º**: sociedades profissionais por <mark>alíquota fixa</mark> (Tema 918; Tema 1.323/STJ). *(Resumo Impostos Municipais, p. 29–47)*
-
-**ITBI:** <mark>Súm. 656</mark> — inconstitucional progressividade do ITBI com base no valor venal; usucapião e desapropriação <mark>não</mark> incidem (modo originário); arrematação em hasta pública <mark>incide</mark> (REsp 1.188.655); na alienação fiduciária, a compra e venda incide, a garantia não, e a consolidação é novo FG; o contribuinte pode ser <mark>qualquer das partes</mark> (art. 42). *(Resumo Impostos Municipais, p. 18–27)*
-
-**Jurisprudência do PDF 17 que faltava** *(em palavras próprias; PDF 17, Impostos Municipais; conferir no STF/STJ antes de tratar como certo)*
-
-| Imposto | Regra | Julgado (página do PDF 17) |
-| --- | --- | --- |
-| IPTU | Declarada inconstitucional a progressividade, cobra-se pela **alíquota mínima** da destinação do imóvel | Tema 226, RE 602.347 do STF (p. 6) |
-| IPTU | Leis anteriores à EC 29/2000 com alíquotas **diferenciadas** (edificado × não edificado, residencial × não residencial) são constitucionais: não é progressividade | Tema 523, RE 666.156 do STF (p. 6) |
-| IPTU | É inconstitucional o adicional progressivo **pelo número de imóveis** do contribuinte | Súmula 589 do STF (p. 6) |
-| IPTU | APP e proibição de construir (*non aedificandi*) **não afastam** o IPTU sobre a área toda | REsp 1.482.184 do STJ (p. 8) |
-| IPTU | Lei municipal pode **reduzir** o IPTU do imóvel residencial do proprietário que não tem outro | Súmula 539 do STF (p. 13) |
-| IPTU | O Executivo pode avaliar individualmente **imóvel novo** fora da Planta Genérica de Valores, com critérios fixados em lei e contraditório | Tema 1084 do STF (p. 13) |
-| IPTU | Na promessa de compra e venda, **promitente comprador e promitente vendedor** são contribuintes | REsp 1.111.202 do STJ (p. 16) |
-| ISS | Transporte que começa e termina no **mesmo Município** é ISS, ainda que o trajeto passe pelo vizinho | REsp 879.797 do STJ (p. 27) |
-| ISS | Não incide sobre a **atividade-meio** do serviço | REsp 848.490 do STJ (p. 29) |
-| ISS | Não incide na **construção feita pelo próprio incorporador** em terreno próprio (não há serviço a terceiro) | AgRg no REsp 1.295.814 do STJ (p. 29) |
-| ISS | Incide no **leasing de coisas móveis** | Súmula 138 do STJ (p. 33) |
-| ISS | Incide sobre **franquia** (e **franquia postal**: relação complexa dar + fazer) | Tema 300, RE 603.136 e **ADI 4.784** do STF (p. 33; DT Jurisprudencial PDF 5, p. 73) |
-| ISS | Incide sobre **registros públicos, cartorários e notariais** | Tema 688 do STF (p. 33) |
-| ISS | Incide na distribuição e venda de **loteria**; a base é a remuneração do serviço, não o valor da aposta | Tema 700, RE 756.915 e RE 634.764 do STF (p. 34) |
-| ISS | Na **assistência médica**, a base inclui refeições, medicamentos e diárias hospitalares | Súmula 274 do STJ (p. 34) |
-| ISS | Não incide sobre depósitos, comissões e taxas de desconto dos **bancos** | Súmula 588 do STF (p. 35; o PDF a rotula como do STJ) |
-| ISS | O ISS **integra a base da CPRB** | RE 1.285.845 do STF (p. 35) |
-| ISS | É inconstitucional exigir **cadastro** do prestador de outro Município, sob pena de retenção pelo tomador | Tema 1020 do STF (p. 41) |
-| ISS | O art. 9º, § 2º, do DL 406/68 foi recepcionado; pelo STJ, os **materiais** só saem da base se produzidos pelo prestador fora da obra e vendidos com ICMS | Tema 247 do STF; AgInt no AREsp 2.486.358 do STJ (p. 43–44) |
-
-> [!quote]- Texto literal: Súmula Vinculante 31 (Resumo Impostos Municipais, p. 29)
-> É inconstitucional a incidência do Imposto sobre Serviços de Qualquer Natureza – ISS sobre operações de locação de bens móveis.
-
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q37 (gab. C · oficial, definitivo)
-> **Trecho usado:** "IPTU | O Executivo pode avaliar individualmente imóvel novo fora da Planta Genérica de Valores, com critérios fixados em lei e contraditório | Tema 1084…"
-> **Como cobrou:** IPTU — avaliação individualizada de imóvel novo fora da PGV (STF, Tema 1084) — Achar que toda avaliação individualizada de imóvel novo fora da PGV viola a legalidade tributária; a certa é "(C) O lançamento do IPTU é constitucional, desde que a avaliação individualizada seja realizada com base em critérios técnicos fixados em lei e seja assegurado ao contribuinte o direito ao contraditório."
-> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q37]]
-
-> [!example]- Cobrado em prova (PDF 17, Impostos Municipais): 14 questões, 14 FGV (curadoria de 10/12/2026)
-> *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 17 entre parênteses.*
->
-> **IPTU**
-> - **FGV 2024, TCE-PA** (p. 53): o IPTU é lançado **de ofício**, e o envio do carnê ao endereço é notificação (Súmula 397 do STJ). → [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|IPTU]]
-> - **FGV 2024, Pref. São José dos Campos** (p. 71): só água e posto de saúde a 2,5 km: com **dois melhoramentos** da lei municipal já é zona urbana (CTN, art. 32, § 1º). → [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|zona urbana]]
-> - **FGV 2024, Pref. São José dos Campos** (p. 72): áreas de **expansão urbana** de loteamentos aprovados podem ser urbanas por lei, mesmo sem os melhoramentos (art. 32, § 2º). → [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|zona urbana]]
-> - **FGV 2024, Pref. Nova Iguaçu** (p. 59): o contrato que passa o IPTU ao locatário não vale contra o Fisco: contribuinte é o **proprietário** (art. 123). → [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|IPTU]]
-> - **FGV 2021, Pref. Paulínia** (p. 79): quem tem a posse com ânimo de dono é **contribuinte**, não responsável; os bens móveis do imóvel ficam fora da base (art. 33, parágrafo único). → [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|IPTU]]
-> - **FGV 2021, Pref. Paulínia** (p. 81): imóvel urbano não edificado que descumpre a função social sofre **IPTU progressivo no tempo** (CF, art. 182, § 4º). → [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU|progressividade]]
-> - **FGV 2023, Pref. Rio de Janeiro** (p. 66): imóvel da União gerido pela Infraero e **arrendado** para hangares: o Município cobra o IPTU do arrendatário, possuidor a qualquer título (Temas 385 e 437). → [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)|imunidade recíproca]]
->
-> **ITBI, ITCMD e IR**
-> - **FGV 2024, ENAM** (p. 54): hipoteca não gera ITBI; servidão onerosa gera **ITBI**; usufruto gratuito gera **ITCMD**. → [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|ITBI]]
-> - **FGV 2021, SEFAZ-ES** (p. 84): servidão de passagem paga gera **ITBI**; hipoteca não gera imposto de transmissão. → [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|ITBI]]
-> - **FGV 2025, ENAC** (p. 51): integralização de imóvel em loja de roupas é imune, mas o valor que **excede** o capital subscrito (R$ 100 mil) pode sofrer ITBI (Tema 796). → [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|imunidade na integralização]]
-> - **FGV 2024, Pref. São José dos Campos** (p. 75): o ITBI nasce no **registro**; a imunidade da integralização não alcança o excedente ao capital (itens I, II e IV). → [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|ITBI]]
-> - **FGV 2025, TCE-RR** (p. 50): venda do imóvel pode gerar **IRPF** sobre o ganho, e a transferência gratuita de dinheiro gera **ITCMD**; doação condicional do terreno é ITCMD, não ITBI. → [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)|IR]] · [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
->
-> **ISS**
-> - **FGV 2024, Pref. São José dos Campos** (p. 74): incide ISS sobre a cessão de uso de espaço em **cemitério** para sepultamento; não incide sobre locação de bens móveis (SV 31) nem sobre exportação de serviço. → [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS|ISS]]
-> - **FGV 2023, TJ-PR** (p. 58): conservação de vias e poda de árvores: ISS devido no Município da **execução** (Paranaguá), não no da sede (LC 116, art. 3º). → [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS|local da prestação]]
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU]]: o art. 156, §1º (progressividade) e o §1º-A (templos).
-> - [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]]: o bloco ISS × ICMS e o local da prestação.
-> - [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]: a imunidade na integralização (Tema 796) e o Tema 1.124.
-
-> *(Resumo Impostos Municipais, p. 3–47)*
-
-### 3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)
-- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
-
-**A ideia em uma frase:** os dois são da União: o II tributa a <mark style="background:#fff88f">entrada</mark> de produto estrangeiro, e o IE tributa a saída de produto nacional ou nacionalizado.
-
-*(CTN comentado, Guruja, p. 15–17)*
-
-| Elemento | II | IE |
-| --- | --- | --- |
-| Competência | União | União |
-| Fato gerador | entrada de produtos estrangeiros no território nacional | saída de produtos nacionais ou nacionalizados do território nacional |
-| Base de cálculo | alíquota **específica**: unidade de medida; **ad valorem**: preço normal de venda em condições de livre concorrência; **leilão**: preço da arrematação (bens apreendidos ou abandonados) | alíquota específica: unidade de medida; ad valorem: preço normal de venda em condições de livre concorrência |
-| Contribuinte | importador (ou quem a lei equiparar) e arrematante | exportador ou quem a lei a ele equiparar |
-
-⚠️ Só a flexibilidade das **alíquotas** (arts. 21 e 26) foi recepcionada. ⚠️ O art. 28 (destinação da receita líquida) **não foi recepcionado**, segundo a doutrina majoritária, pela vedação de vinculação de receita de impostos (CF 167, IV).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q56 (gab. A · oficial)
-> **Trecho usado:** "Contribuinte | … | exportador ou quem a lei a ele equiparar"
-> **Como cobrou:** literalidade — CTN art. 27: contribuinte do IE é o exportador ou quem a lei a ele equiparar
-> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q56]]
-
-### 4. Imposto sobre Produtos Industrializados — IPI (arts. 46 a 51)
-- [ ] status [dom:: 3] [peso:: 3]
-
-> [!warning]- Muda em 2027 (ADCT, art. 126, EC 132/2023)
-> Alíquotas do IPI reduzidas a **zero**, exceto para produtos com industrialização incentivada na Zona Franca de Manaus, e sem cobrança cumulativa com o Imposto Seletivo. O IPI **não foi extinto**. Ver [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]].
-
-*(CTN comentado, Guruja, p. 24–26)*
-
-| Elemento | Descrição |
-| --- | --- |
-| Competência | União |
-| Fato gerador | desembaraço aduaneiro (importado) · saída do estabelecimento · arrematação em leilão de produto apreendido ou abandonado |
-| Base de cálculo | importação: preço normal (art. 20, II) + II + taxas + encargos cambiais; saída: valor da operação (na falta, preço corrente no atacado); leilão: preço da arrematação |
-| Contribuinte | importador · industrial · comerciante · arrematante; **contribuinte autônomo** = qualquer estabelecimento de importador, industrial, comerciante ou arrematante |
-
-Seletivo em função da essencialidade e não cumulativo (arts. 48 e 49). Arts. 52 a 62: **revogados** (1966/1968); o art. 52 tratava do imposto estadual e o art. 60 do municipal sobre circulação de mercadorias.
-
-### 5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)
-- [ ] status [dom:: 3] [peso:: 3]
-
-> [!warning]- Muda em 2027 (EC 132/2023, art. 3º)
-> O art. 153, V, da CF perde a palavra **seguro**: fica "operações de crédito e câmbio ou relativas a títulos ou valores mobiliários". Literal em [[P2 - Reforma Tributária#EC art. 3º: CF arts. 37, §§ 17 e 18, 195, §§ 9º e 19, e 239]].
-
-*(CTN comentado, Guruja, p. 27–28)*
-
-| Operação | Fato gerador | Base de cálculo |
-| --- | --- | --- |
-| Crédito | entrega ou disponibilização dos recursos | <mark style="background:rgba(255,0,0,0.25)">montante total da obrigação (principal + juros)</mark> |
-| Câmbio | entrega ou disponibilização da moeda (nacional ou estrangeira) | valor em moeda nacional recebido ou posto à disposição |
-| Seguro | emissão da apólice ou recebimento do prêmio | montante do prêmio |
-| Títulos e valores mobiliários | emissão, transmissão, pagamento ou resgate | emissão: valor nominal + ágio (se houver); transmissão: preço, valor nominal ou cotação (conforme a lei); resgate: preço |
-
-**Contribuinte:** <mark style="background:rgba(255,0,0,0.25)">qualquer das partes, conforme a lei definir</mark>. ⚠️ O art. 67 (destinação da receita líquida) também **não foi recepcionado** (CF 167, IV). ⚠️ **Exclusão recíproca:** operação de crédito documentada por título (ex.: debênture) sofre o IOF **uma só vez** — como crédito (inciso I) **ou** como operação com título (inciso IV), nunca ambos.
-
-### 6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)
-- [ ] status [dom:: 3] [peso:: 3]
-
-**A ideia em uma frase:** o IR tributa a <mark style="background:#fff88f">renda ou o provento que se torna disponível</mark>; o ITR tributa o imóvel fora da zona urbana. Os dois são da União.
-
-*(CTN comentado, Guruja, p. 18 e 23–24)*
-**IR** — competência da União. Fato gerador: **aquisição da disponibilidade econômica ou jurídica** de renda ou de proventos.
-
-| | Conceito | Exemplos (CTN comentado) |
-| --- | --- | --- |
-| **Renda** | produto gerado por fonte permanente (capital, trabalho ou a combinação) | capital: juros, aluguéis, dividendos, lucros; trabalho: salários, honorários, comissões |
-| **Proventos** | acréscimos patrimoniais que não se enquadram como "produto" | ganho de capital (venda de imóvel por valor superior ao de compra); prêmios de loteria |
-
-Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos proventos tributáveis. Contribuinte: o titular da renda ou dos proventos (ou seu possuidor). ⚠️ A **fonte pagadora** retém e recolhe, mas é **responsável**, não contribuinte.
-
-- **Art. 43, §1º:** a incidência do IR <mark>independe da denominação</mark> da receita ou do rendimento, da localização, condição jurídica ou nacionalidade da fonte, da origem e da forma de percepção. **§2º:** nos rendimentos do exterior, a lei estabelece as condições e o momento da disponibilidade para a incidência.
-
-**ITR** — competência da União. Fato gerador: propriedade, domínio útil ou posse de imóvel **por natureza fora da zona urbana**. Base de cálculo: **valor fundiário** (preço da **terra nua**, sem construções, plantações ou benfeitorias). Contribuinte: proprietário, titular do domínio útil ou possuidor.
-
-> [!quote]- Texto literal: Art. 43 (CTN Guruja, p. 23) · conferido no Planalto (07/12/2026)
-> Art. 43 O imposto, de competência da União, sobre a renda e proventos de qualquer natureza tem como fato gerador a aquisição da disponibilidade econômica ou jurídica:
-> I - de renda, assim entendido o produto do capital, do trabalho ou da combinação de ambos;
-> II - de proventos de qualquer natureza, assim entendidos os acréscimos patrimoniais não compreendidos no inciso anterior.
->
-> § 1º A incidência do imposto independe da denominação da receita ou do rendimento, da localização, condição jurídica ou nacionalidade da fonte, da origem e da forma de percepção.
->
-> § 2º Na hipótese de receita ou de rendimento oriundos do exterior, a lei estabelecerá as condições e o momento em que se dará sua disponibilidade, para fins de incidência do imposto referido neste artigo.
-
-*(CTN comentado, Guruja, p. 23)*
-
-### 7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)
-- [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-10-05
-
-**A ideia em uma frase:** o ITBI é o imposto municipal sobre a <mark style="background:#fff88f">transmissão onerosa de imóvel</mark>, e o fato gerador só ocorre com o registro no Cartório de Registro de Imóveis.
-
-*(CTN comentado, Guruja, p. 20–22)*
-
-| Elemento | Descrição |
-| --- | --- |
-| Competência | Município |
-| Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de **direitos reais** sobre imóveis, **exceto os de garantia**; cessão onerosa de direitos relativos aos incisos I e II |
-| Momento do FG | registro da transmissão no Cartório de Registro de Imóveis (RGI) — promessa de compra e venda não é fato gerador (STF, Tema 1.124) |
-| Base de cálculo | valor venal em condições normais de mercado à vista (CTN art. 38, § 1º, LC 227/26); critérios técnicos objetivos (§ 2º, I a IV); dever de divulgação pelo Fisco e garantia de procedimento contraditório específico (§ 3º); compartilhamento obrigatório pelos cartórios (§ 4º) |
-| Imunidades | integralização de capital social de PJ (limitada ao capital subscrito, STF Tema 796; sem a condição da atividade preponderante, Tema 1.348) e incorporação/fusão/cisão/extinção de PJ, estas salvo atividade imobiliária preponderante (CTN arts. 36 e 37) |
-| Contribuinte | qualquer das partes, conforme a lei municipal decidir |
-
-**Momento do fato gerador (STF, Tema 1.124 / ARE 1.294.969):**
-O fato gerador do ITBI <mark style="background:#fff88f">ocorre exclusivamente com o registro da transferência da propriedade imobiliária no Cartório de Registro de Imóveis (RGI)</mark>, nos termos do art. 1.245 do Código Civil (Aula 01 - LC 227/26, pp. 6–7, 14–16).
-⚠️ **Pegadinha clássica:** a promessa de compra e venda, o compromisso particular de cessão ou o contrato de gaveta (mesmo quitados ou registrados em cartório de títulos e documentos) **<mark style="background:rgba(255,0,0,0.25)">não configuram fato gerador do ITBI</mark>**. O STF fixou que a cobrança do tributo antes da transferência definitiva no RGI é inconstitucional.
-
-**Base de cálculo no CTN (art. 38 alterado pela LC nº 227/2026):**
-O art. 38 do CTN foi reformado pela LC 227/2026 para positivar a jurisprudência e criar balizas técnicas uniformes (Aula 01 - LC 227/26, pp. 21–25):
-- **§ 1º:** valor venal é o <mark style="background:#fff88f">valor pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado</mark>.
-- **§ 2º:** o valor de mercado será estimado por critérios técnicos objetivos, considerando pelo menos um: (I) preços praticados no mercado imobiliário; (II) informações prestadas por cartórios e agentes financeiros; (III) localização, tipologia, destinação, padrão e área; (IV) outros parâmetros usuais de avaliação.
-- **§ 3º:** os Municípios e o DF <mark style="background:#fff88f">deverão divulgar os critérios utilizados</mark>, facultado ao contribuinte contestar o valor estimado mediante **avaliação contraditória em procedimento administrativo específico**.
-- **§ 4º:** serviços notariais e registrais deverão compartilhar informações com o Fisco, sob pena de multa.
-
-⚠️ **Base de cálculo do ITBI × IPTU (STJ, Tema 1.113):** a expressão "valor venal" do art. 38 do CTN é o <mark style="background:#fff88f">valor do imóvel transmitido <span class="g-cond">em condições normais de mercado</span></mark>, e a base do ITBI <span class="g-cond">não está vinculada à base do IPTU</span>, que nem sequer pode ser usada como **piso** de tributação. O valor da transação declarado pelo contribuinte goza da **presunção** de que é condizente com o valor de mercado, e o Município **não pode arbitrar previamente** a base com um valor de referência fixado unilateralmente; o Fisco só afasta o valor declarado por <span class="g-cond">processo administrativo próprio</span>.
-
-**Art. 41** (redação da LC 227/2026): o imposto compete ao <mark>Município da situação do bem</mark>, ou ao Distrito Federal — mesma regra de sempre, só reescrita.
-
-Art. 39: **revogado (2026)**.
-
-**Quando a atividade imobiliária preponderante importa:**
-
-| Operação | Imunidade do ITBI |
-| --- | --- |
-| Integralização de capital | imune só até o capital subscrito (Tema 796), **sem** a condição da atividade preponderante (Tema 1.348) |
-| Fusão, incorporação, cisão ou extinção de PJ | imune, **salvo** se a atividade preponderante do adquirente for imobiliária |
-
-**Art. 156, § 2º:** o ITBI (I) <mark style="background:#fff88f">não incide</mark> sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica, <mark style="background:#fff88f">salvo</mark> se a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, a locação de bens imóveis ou o arrendamento mercantil; (II) compete ao Município da situação do bem.
-
-**Imunidades societárias e atividade preponderante (CF art. 156, § 2º, I c/c CTN arts. 36 e 37):**
-- **Limite da imunidade na integralização (STF, Tema 796):** a imunidade na integralização de capital <mark style="background:#fff88f">alcança exclusivamente o valor do imóvel correspondente às quotas/capital social subscrito</mark>; <mark style="background:rgba(255,0,0,0.25)">a parcela do valor do bem que exceder o capital social</mark> e for destinada à conta de **reserva de capital (ágio na subscrição)** não é imune e paga ITBI (Aula 01 - LC 227/26, pp. 7–10, 20).
-- **Período de aferição da atividade preponderante (art. 37 do CTN):** a imunidade é afastada se mais de 50% da receita operacional decorrer de venda, locação ou arrendamento mercantil de imóveis. Prazo de apuração: (1) PJ já ativa há mais de 2 anos → apura nos **2 anos anteriores e 2 anos posteriores** à aquisição; (2) PJ iniciando atividade ou ativa há menos de 2 anos → apura nos **3 anos subsequentes**. Exceção da exceção (art. 37, § 4º): não se cassa a imunidade se a transmissão for feita em conjunto com a **totalidade do patrimônio** da PJ alienante.
-- ⚠️ **Tema 1.348 (STF, Plenário, julgado em out/2026, Info 1.235):** a imunidade do ITBI na **integralização** de bens/imóveis ao capital social é <mark>incondicionada</mark> — a ela **não** se aplica a restrição da "atividade preponderante" do art. 37 do CTN, ainda que a sociedade exerça atividade imobiliária, <mark>ressalvada a prática de simulação ou fraude à lei</mark> (RE 1.495.108, 9 a 2, concluído em 19/10/2026; por fonte secundária, conferir a tese no STF). A ressalva da atividade preponderante incide **somente** sobre as transmissões por fusão, incorporação, cisão ou extinção (art. 156, § 2º, I, parte final). ⚠️ *Corrige a leitura anterior, que estendia o art. 37 à integralização.*
-
-**Os arts. 36 e 37 do CTN em resumo** (leia com o Tema 1.348, acima: a ressalva da atividade preponderante não alcança a integralização):
-
-**Não incidência:** transmissão para integralizar capital social; incorporação ou fusão; devolução de bens aos sócios.
-
-⚠️ **Exceção:** não vale se o adquirente tem **atividade imobiliária preponderante** — > **50%** da receita operacional nos **2 anos anteriores + 2 seguintes** à aquisição; se a atividade começou após a aquisição ou há menos de 2 anos, considera-se os **3 primeiros anos** seguintes. **Exceção à exceção:** transmissão da **totalidade do patrimônio**.
-
-> [!tip]- Lupa: por que "exceto os de garantia"?
-> **Ideia:** o ITBI tributa a transferência de riqueza imobiliária. Direito real de **garantia** (hipoteca, anticrese) só assegura o pagamento de uma dívida: o credor não ganha uso, gozo nem propriedade do imóvel.
-> - **Uso e gozo** (usufruto, uso, habitação, servidão, superfície): o titular passa a fruir do bem, então o ITBI incide.
-> - **Garantia:** é acessória do contrato de crédito. A riqueza que circula é o empréstimo, não o imóvel.
-> - **Execução da garantia:** se o credor adjudica ou arremata o imóvel, aí há transmissão de verdade e o ITBI incide sobre ela.
-> - **Penhor:** recai sobre bem móvel, então já ficaria fora do ITBI de qualquer forma.
->
-> **Pegadinha:** a banca troca por "inclusive os de garantia" para tornar a assertiva falsa.
->
-> *Exemplo ilustrativo (sem lastro):* hipotecar o apartamento ao banco não gera ITBI; se o banco adjudicar o imóvel por falta de pagamento, gera.
->
-> **Lastro:** CTN, art. 35, II (texto na tabela acima). A mesma exceção consta do art. 156, II, da CF, não conferido no cofre: conferir antes de citar o número.
-
-> [!tip]- Lupa: Momento do fato gerador do ITBI — promessa de compra e venda × registro no RGI
-> **A ideia em uma frase:** assinar contrato de gaveta ou promessa de compra e venda não transfere imóvel perante a lei; o ITBI só pode ser cobrado quando a escritura for registrada no Cartório de Registro de Imóveis.
-> **O passo a passo:** (1) Houve celebração de promessa de compra e venda ou cessão de direitos preliminares, mesmo com quitação integral do preço? Não há fato gerador de ITBI. (2) Houve lavratura de escritura pública no tabelionato de notas? Ainda não há fato gerador. (3) A escritura foi levada a registro na matrícula do imóvel no Cartório de Registro de Imóveis (RGI)? **Neste momento nasce o fato gerador do ITBI** (CC art. 1.245 c/c STF Tema 1.124).
-> **O erro clássico:** cobrar ITBI antecipadamente na promessa de compra e venda ou na lavratura da escritura no cartório de notas; qualquer lei municipal que antecipe o fato gerador para antes do RGI é inconstitucional.
-
-> [!tip]- Lupa: Imunidade na integralização de capital social — o limite do Tema 796 do STF
-> **A ideia em uma frase:** o sócio só tem imunidade de ITBI no valor exato que vira cota da empresa; o que ele transferir a mais para formar reserva de capital paga ITBI normalmente.
-> **O passo a passo:** (1) O sócio subscreveu capital social de R$ 100 mil na PJ. (2) Ele transfere um imóvel avaliado em R$ 400 mil para integralizar esse capital: R$ 100 mil integralizam as quotas e R$ 300 mil são destinados à conta de **reserva de capital**. (3) Aplicação da imunidade: os R$ 100 mil que integralizaram o capital são **imunes de ITBI** (CF art. 156, § 2º, I). Os R$ 300 mil que excederam o capital subscrito **não são imunes e pagam ITBI** (STF Tema 796).
-> **O erro clássico:** estender a imunidade para a totalidade do imóvel transferido, esquecendo que o excedente alocado em reserva de capital sofre incidência de ITBI.
-
-> [!tip]- Lupa: Base de cálculo do ITBI pós-LC 227/26 — critérios técnicos, STJ 1.113 e contraditório
-> **A ideia em uma frase:** o Fisco municipal não pode impor valor mínimo de gabinete nem se vincular ao IPTU; o valor venal é o de mercado à vista, podendo ser estimado por critérios técnicos divulgados, sempre com direito a avaliação contraditória pelo contribuinte.
-> **O passo a passo:** (1) O contribuinte declara o valor da operação: goza de presunção de conformidade com o mercado. (2) O Fisco pode usar o valor venal do IPTU como piso mínimo do ITBI? Não, forma de apuração distinta (STJ Tema 1.113). (3) O Fisco pode estimar o valor com base em critérios técnicos objetivos (preços de mercado, dados de cartórios/bancos, características do imóvel)? Sim, conforme art. 38, § 2º da LC 227/26. (4) O Fisco é obrigado a divulgar esses critérios e admitir procedimento específico de contestação (avaliação contraditória do art. 38, § 3º).
-> **O erro clássico:** arbitramento unilateral automático do ITBI por "pauta de valores" ou "tabela de referência", sem processo administrativo contraditório individualizado.
-
-> [!quote]- Texto literal: Art. 156, § 2º (CF/88, ed. Senado 2026, p. 95)
-> § 2º O imposto previsto no inciso II:
->
-> I – não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica, salvo se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, locação de bens imóveis ou arrendamento mercantil;
->
-> II – compete ao Município da situação do bem.
-
-> [!quote]- Texto literal: Art. 37 (CTN Guruja, p. 20–21) · conferido no Planalto (07/12/2026)
-> Art. 37 O disposto no artigo anterior não se aplica quando a pessoa jurídica adquirente tenha como atividade preponderante a venda ou locação de propriedade imobiliária ou a cessão de direitos relativos à sua aquisição.
->
-> § 1º Considera-se caracterizada a atividade preponderante referida neste artigo quando mais de 50% (cinquenta por cento) da receita operacional da pessoa jurídica adquirente, nos 2 (dois) anos anteriores e nos 2 (dois) anos subsequentes à aquisição, decorrer de transações mencionadas neste artigo.
->
-> § 2º Se a pessoa jurídica adquirente iniciar suas atividades após a aquisição, ou menos de 2 (dois) anos antes dela, apurar-se-á a preponderância referida no parágrafo anterior, levando em conta os 3 (três) primeiros anos seguintes à data da aquisição.
->
-> § 3º Verificada a preponderância referida neste artigo, tornar-se-á devido o imposto, nos termos da lei vigente à data da aquisição, sobre o valor do bem ou direito nessa data.
->
-> § 4º O disposto neste artigo não se aplica à transmissão de bens ou direitos, quando realizada em conjunto com a da totalidade do patrimônio da pessoa jurídica alienante.
-
-**Art. 38, §§3º-4º** (Incluídos pela LC 227/2026): as administrações tributárias municipais/distritais devem <mark>divulgar os critérios</mark> usados para estimar o valor venal, e o contribuinte pode contestá-los por <mark>avaliação contraditória</mark> em procedimento específico (§3º); os serviços registrais e notariais (cartórios) devem <mark>compartilhar as informações</mark> das operações com imóveis com o Fisco municipal/distrital, sob pena de multa (§4º).
-
-> [!quote]- Texto literal: Art. 38 do CTN com redação da LC nº 227/2026 (Aula 01 - LC 227/26, p. 22)
-> Art. 38. A base de cálculo do imposto é o valor venal dos bens ou direitos transmitidos.
-> § 1º Considera-se valor venal, para fins do caput deste artigo, o valor pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado. (Incluído pela Lei Complementar nº 227, de 2026)
-> § 2º O valor pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado, a que se refere o § 1º deste artigo, será estimado por meio de critérios técnicos, considerando pelo menos um dos seguintes: (Incluído pela Lei Complementar nº 227, de 2026)
-> I - análise de preços praticados no mercado imobiliário;
-> II - informações prestadas pelos serviços notariais e registrais e por agentes financeiros;
-> III - localização, tipologia, destinação, padrão e área de terreno e construção, entre outras características do bem imóvel; e
-> IV - outros parâmetros técnicos usualmente observados na avaliação de imóveis.
-> § 3º As administrações tributárias dos Municípios e do Distrito Federal deverão divulgar os critérios utilizados para estimar o valor venal a que se refere o caput deste artigo, o qual poderá ser contestado pelo contribuinte mediante a apresentação de avaliação contraditória em procedimento específico, nos termos da legislação específica municipal ou distrital.
-> § 4º Os serviços registrais e notariais deverão compartilhar as informações das operações realizadas com bens imóveis com as administrações tributárias dos Municípios e do Distrito Federal, sob pena de multa prevista em lei específica municipal ou distrital.
-
-> [!quote]- Texto literal: Art. 38, §§3º-4º, e Art. 41 (L. 5.172/1966, redação da LC 227/2026, p. 1)
-> § 3º As administrações tributárias dos Municípios e do Distrito Federal deverão divulgar os critérios utilizados para estimar o valor venal a que se refere o caput deste artigo, o qual poderá ser contestado pelo contribuinte mediante a apresentação de avaliação contraditória em procedimento específico, nos termos da legislação específica municipal ou distrital.
->
-> § 4º Os serviços registrais e notariais deverão compartilhar as informações das operações realizadas com bens imóveis com as administrações tributárias dos Municípios e do Distrito Federal, sob pena de multa prevista em lei específica municipal ou distrital.
->
-> Art. 41 O imposto compete ao Município da situação do bem, ou ao Distrito Federal.
-
-> [!quote]- Teses dos Temas 1.124 e 796 do STF (Momento do FG e Integralização) (Aula 01 - LC 227/26, pp. 6-7)
-> Tema 1.124 STF: "O fato gerador do imposto sobre transmissão inter vivos de bens imóveis (ITBI) somente ocorre com a efetiva transferência da propriedade imobiliária, que se dá mediante o registro."
-> Tema 796 STF: "A imunidade em relação ITBI, prevista no inciso I do § 2º do art. 156 da Constituição Federal, não alcança o valor dos bens que exceder o limite do capital social a ser integralizado."
-
-> [!quote]- Teses do Tema 1.113 do STJ (REsp 1.937.821, 1.894.741 e 1.895.909)
-> "A base de cálculo do ITBI é o valor do imóvel transmitido em condições normais de mercado, não estando vinculada à base de cálculo do IPTU, que nem sequer pode ser utilizada como piso de tributação."
->
-> "O valor da transação declarado pelo contribuinte goza da presunção de que é condizente com o valor de mercado, que somente pode ser afastada pelo fisco mediante a regular instauração de processo administrativo próprio."
->
-> "O Município não pode arbitrar previamente a base de cálculo do ITBI com respaldo em valor de referência por ele estabelecido de forma unilateral."
->
-> Primeira Seção do STJ, julgado em 24/02/2022 (REsp 1.937.821/SP, Rel. Min. Gurgel de Faria; DJe 03/03/2022; Informativo 730).
-> **Fonte (internet, 05/10/2026):** [STJ, notícia sobre o julgamento](https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/09032022-Base-de-calculo-do-ITBI-e-o-valor-do-imovel-transmitido-em-condicoes-normais-de-mercado--define-Primeira-Secao.aspx) (teses 1 e 3 literais; a tese 2 conforme resumo da mesma Seção) e Informativo de Jurisprudência nº 730 (data e relator). Conferir a redação integral da tese 2 no acórdão.
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q8 (gab. B · oficial)
-> **Trecho usado:** "Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de direitos…"
-> **Como cobrou:** exceção — ITBI: servidão sim, hipoteca não; a certa é "(B) Sobre a instituição de servidão de passagem incide ITBI; sobre a instituição da hipoteca não incide qualquer imposto de transmissão."
-> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q8]]
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q56 (gab. A · oficial)
-> **Trecho usado:** "I – não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão…"
-> **Como cobrou:** exceção — ITBI na hipoteca, na integralização e na laje; a certa é "(A) Sobre a constituição de hipoteca em favor do Banco 100% S/A não incide ITBI."
-> **Lastro:** PDF p. 14 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q56]]
-
-> [!tip]- Lupa de prova: ITBI × ITCD em operações imobiliárias
-> **O padrão:** Um só caso com três operações (hipoteca, integralização de capital, direito de laje gratuito) para separar ITBI e ITCD. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Dizer que incide ITBI na integralização ou na laje gratuita.
-> **Como resolver:** Garantia real não é transmissão; integralização de capital é imune; o que é gratuito é doação (ITCD).
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q38 (gab. B · preliminar)
-> **Trecho usado:** "Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de direitos…"
-> **Como cobrou:** rol/lista fechada — a certa é "(B) II e III" (sobre imóvel e por ato oneroso)
-> **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q38]]
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q21 (gab. A · preliminar)
-> **Trecho usado:** "⚠️ Base de cálculo do ITBI × IPTU (STJ, Tema 1.113): a expressão "valor venal" do art. 38 do CTN é o valor do imóvel…"
-> **Como cobrou:** literalidade — a certa é "(A) é aquele pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado"; (C) e (D) amarram ao IPTU
-> **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q21]]
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q104 (gab. A · preliminar)
-> **Trecho usado:** "Fato gerador | (I) transmissão onerosa da propriedade ou do domínio útil de bens imóveis por natureza ou acessão física; (II) transmissão onerosa de direitos reais sobre imóveis, exceto os de garantia"
-> **Como cobrou:** exceção — "o ITBI incide sobre:"; a certa é "(A) transmissão inter vivos da propriedade imobiliária objeto de venda". A "(B)" copia a não incidência da integralização de capital ("cuja atividade preponderante não seja a venda ou locação de propriedade imobiliária"), a "(D)" põe a incorporação e a "(E)" a "transmissão causa mortis a título oneroso".
-> **Lastro:** PDF p. 11 · Q104
-
-> [!tip]- Lupa de prova: ITBI: o que incide e o que a alternativa copia da não incidência
-> **O padrão:** pergunta "sobre o que incide" e esconde entre as erradas hipóteses de não incidência, uma delas com a condição da atividade preponderante. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) integralização de capital "cuja atividade preponderante não seja a venda ou locação de propriedade imobiliária"; (D) "transmissão de imóvel da empresa incorporada para a empresa incorporadora"; (E) "transmissão causa mortis a título oneroso".
-> **Como resolver:** o fato gerador é a transmissão onerosa da propriedade, do domínio útil ou de direitos reais sobre imóveis (exceto os de garantia); não incidem a integralização de capital, a incorporação ou fusão e a devolução de bens aos sócios, salvo atividade imobiliária preponderante.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Lançamento]] — o art. 148 (arbitramento) já tratado ali também prevê avaliação contraditória quando o sujeito passivo contesta o valor arbitrado pelo Fisco; a mesma lógica agora está expressa no art. 38, §3º, específica para o ITBI.
-> - [[ERRO DIREITO TRIBUTÁRIO#22/09]] — errou em 22/09 (VUNESP, ISS São Paulo) questão sobre ITBI e fato gerador na consolidação da propriedade fiduciária; mesmo heading.
-> - [[P1 - Direito Constitucional#Dos Impostos dos Municípios (art. 156 da CF/1988)]]: ITBI (§ 2º) resumido, sem o texto literal. O art. 37 do CTN, acima nesta seção, traz a mesma regra da atividade preponderante com os prazos.
-
-```flashcard
-front: ITBI (CTN, art. 35): quais as hipóteses do fato gerador e qual a exclusão expressa?
-back: Transmissão **onerosa** da propriedade ou do domínio útil de bens imóveis; transmissão onerosa de **direitos reais** sobre imóveis, ==exceto os de garantia==; e **cessão onerosa** de direitos relativos a essas transmissões.
-```
-**Fonte:** MATERIAS/P2 - Direito Tributário.md, heading "7. ITBI (arts. 35 a 42)" · bizu Guruja RETRI.4632 (05/10/2026)
-
-```flashcard
-front: O Município pode fixar o valor venal do ITBI sem divulgar os critérios utilizados?
-back: **Não.** A administração tributária deve **divulgar os critérios** de estimativa do valor venal, e o contribuinte pode contestá-los por **avaliação contraditória** (art. 38, § 3º, CTN, incluído pela LC 227/2026).
-```
-**Fonte:** MATERIAS/P2 - Direito Tributário.md, heading "7. ITBI (arts. 35 a 42)" · bizu Guruja RETRI.4632 (05/10/2026)
-
-*(CF/88, ed. Senado 2026, p. 95)*
-
-### 8. ICMS — energia, telecomunicações e combustíveis; serviços (arts. 68 a 70, 74 a 76)
-- [ ] status [dom:: 3] [peso:: 3]
-
-**A ideia em uma frase:** combustíveis, gás natural, energia, comunicações e transporte coletivo são <mark style="background:#fff88f">essenciais</mark>, e por isso o ICMS sobre eles não pode ter alíquota maior que a das operações em geral.
-
-| Sobre operações relativas a… | Só podem incidir |
-| --- | --- |
-| **energia elétrica e serviços de telecomunicações** | ICMS (155, II) · II (153, I) · IE (153, II) · IBS (156-A) |
-| **derivados de petróleo, combustíveis e minerais** | ICMS · II · IE · IBS · IS (153, VIII) |
-
-Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordinários, compreendidos ou não na competência tributária, **suprimidos gradativamente** cessadas as causas. ⚠️ Cruzar com [[P2 - Reforma Tributária]] (IBS e IS).
-**Art. 18-A** (Incluído pela LC 194/2022): combustíveis, gás natural, energia elétrica, comunicações e transporte coletivo são <mark>bens e serviços essenciais e indispensáveis</mark>, que não podem ser tratados como supérfluos — para fins do ICMS (CF, art. 155, II). ⚠️ Parágrafo único: (I) é <mark>vedada</mark> alíquota sobre essas operações em patamar **superior** ao das operações em geral; (II) é <mark>facultada</mark> (não obrigatória) alíquota **reduzida** para beneficiar o consumidor. O inciso III desse parágrafo já foi revogado (LC 201/2023).
-
-*(CTN comentado, Guruja, p. 29–31)*
-⚠️ **Não recepcionados pela CF/88:** arts. 68 a 70 (imposto da União sobre serviços de transporte e comunicações) e arts. 74 e 75 (imposto da União sobre operações relativas a combustíveis, lubrificantes, energia elétrica e minerais). Hoje: transporte interestadual e intermunicipal e comunicação → **ICMS** (CF 155, II; LC 87/96); transporte municipal → **ISS** (CF 156, III; LC 116/03, item 16 da lista).
-
-> [!quote]- Texto literal: Art. 18-A, caput e parágrafo único, I e II (L. 5.172/1966, redação da LC 194/2022, p. 1)
-> Art. 18-A Para fins da incidência do imposto de que trata o inciso II do caput do art. 155 da Constituição Federal, os combustíveis, o gás natural, a energia elétrica, as comunicações e o transporte coletivo são considerados bens e serviços essenciais e indispensáveis, que não podem ser tratados como supérfluos.
->
-> Parágrafo único. Para efeito do disposto neste artigo:
-> I - é vedada a fixação de alíquotas sobre as operações referidas no caput deste artigo em patamar superior ao das operações em geral, considerada a essencialidade dos bens e serviços;
-> II - é facultada ao ente federativo competente a aplicação de alíquotas reduzidas em relação aos bens referidos no caput deste artigo, como forma de beneficiar os consumidores em geral; e
-> III - (Revogado pela Lei Complementar nº 201, de 2023)
-
-### ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 5]
-
-**A ideia em uma frase:** nas operações com mercadoria, em regra, sem habitualidade ou sem <mark style="background:#fff88f">troca de titularidade</mark> não há ICMS; a importação foge à regra e paga mesmo sem habitualidade. *(leitura didática)*
-
-**Incide ICMS**
-
-| Situação | Julgado (página do PDF 16) |
-| --- | --- |
-| Importação: fato gerador no **desembaraço aduaneiro** | Súmula Vinculante 48 (p. 11) |
-| Venda de obras cinematográficas em videocassete | Súmula 662 do STF (p. 38) |
-| **Assinatura básica** de telefonia (é prestação de serviço) | RE 912.888 do STF (p. 41) |
-| Telecomunicações com **usuário inadimplente** | Tema 705 do STF (p. 46) |
-| Venda, por **locadora**, de carro com menos de 12 meses da compra na montadora | Tema 1012 do STF (p. 46) |
-| Fornecimento de alimentação e bebidas: **só com lei estadual** | Súmula 574 do STF (p. 24) |
-
-**Não incide ICMS**
-
-| Situação | Julgado (página do PDF 16) |
-| --- | --- |
-| Saída de máquinas e utensílios em **comodato** | Súmula 573 do STF (p. 9) |
-| **Transferência** entre estabelecimentos do mesmo titular, inclusive entre Estados; a LC 204/2023 manteve o crédito das etapas anteriores | Tema 1099 do STF (p. 9); Tema 1367 do STF fixou quando essa não incidência produz efeitos (p. 10) |
-| Venda de bens do **ativo fixo** (não é mercadoria nem há habitualidade) | RE 194.300 e RE 196.339 do STF (p. 10 e 37) |
-| Veículo usado **em consignação** na agência (não há troca de titularidade) | REsp 1.321.681 do STJ (p. 36) |
-| **Transformação societária** | REsp 242.721 do STJ (p. 37) |
-| Provedor de acesso à internet | Súmula 334 do STJ (p. 40) |
-| Importação em **leasing sem opção de compra**, com bem devolvível | RE 226.899 e RE 540.829 do STF (p. 47) |
-| Transporte interestadual de mercadoria destinada ao **exterior** | Súmula 649 do STJ (p. 26) |
-
-**Base de cálculo, seletividade e crédito**
-
-| Regra | Julgado (página do PDF 16) |
-| --- | --- |
-| ICMS **por dentro** também na importação | RE 582.461 do STF (p. 14) |
-| Descontos **incondicionais** não entram na base | Súmula 457 do STJ (p. 39) |
-| Encargos do **financiamento no cartão** não entram na base | Súmula 237 do STJ (p. 40) |
-| Energia: incide só sobre a demanda de potência **efetivamente utilizada** | Súmula 391 do STJ e Tema 176 do STF (p. 39) |
-| TUST e TUSD: a não incidência da LC 194/2022 (LC 87/96, art. 3º, X) está **suspensa** em cautelar; a controvérsia é infraconstitucional | ADI 7195 e Tema 956 do STF (p. 49) |
-| Energia e telecomunicações **não podem** ter alíquota acima da das operações em geral (seletividade adotada) | Tema 745 do STF (p. 7) |
-| Crédito só de insumo que **se incorpora** ao produto ou se consome na industrialização | REsp 889.414 do STJ (p. 42) |
-| Comerciante de **boa-fé** aproveita crédito de nota depois declarada inidônea, provada a compra | Súmula 509 do STJ e REsp 1.148.444 (p. 45) |
-| O exportador só transfere a terceiros o **saldo credor** acumulado depois da saída para o exterior | RE 606.107 do STF (p. 43) |
-| Construtora não paga ICMS sobre insumos comprados em outro Estado | Súmula 432 do STJ (p. 40) |
-| A imunidade da exportação **não alcança** as operações anteriores à exportação | Tema 475 do STF (p. 26) |
-
-**Sujeito ativo, DIFAL, substituição tributária e benefícios**
-
-| Regra | Julgado (página do PDF 16) |
-| --- | --- |
-| Na importação, o ICMS é do Estado do **destinatário jurídico**, onde quer que seja o desembaraço | Tema 520, RE 299.079 e RE 268.586 do STF (p. 42–43) |
-| Energia interestadual para **industrialização** de consumidor final: ICMS todo do Estado de **destino** | Tema 689 do STF (p. 46) |
-| A concessionária de telefonia **não é** sujeito ativo: só repassa o imposto | EDcl no REsp 104.319 do STJ (p. 44) |
-| O DIFAL da EC 87/2015 depende de **lei complementar**; a LC 190/2022 observa só a **noventena** | Tema 1093 e ADI 7066 do STF (p. 20–21) |
-| DIFAL pode ser exigido de empresa do **Simples Nacional** | Tema 517 do STF (p. 45) |
-| **Antecipação** sem substituição tributária: lei ordinária; **substituição tributária** progressiva: lei complementar | Tema 456 do STF (p. 45) |
-| Lei estadual com **convênio do CONFAZ** pode remitir créditos de benefícios julgados inconstitucionais | Tema 817 do STF (p. 46) |
-
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q52 (gab. C · oficial, definitivo)
-> **Trecho usado:** "Construtora não paga ICMS sobre insumos comprados em outro Estado | Súmula 432 do STJ (p. 40) |"
-> **Como cobrou:** Diferimento de ICMS × benefício fiscal / CONFAZ (STF) — A letra (E) é a armadilha clássica: todo mundo lembra que benefício de ICMS exige convênio CONFAZ, mas esquece que o STF não enquadra o *diferimento* como benefício fiscal; a certa é "(C) se ajusta à sistemática constitucional, pois o referido tratamento diferenciado não consubstancia benefício fiscal."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q52]]
-
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q62 (gab. D · oficial, definitivo; alterado após recurso)
-> **Trecho usado:** "Energia interestadual para industrialização de consumidor final: ICMS todo do Estado de destino | Tema 689 do STF (p. 46) |"
-> **Como cobrou:** ICMS-DIFAL no Simples Nacional — STF RE 970.821/RS (Tema 517) — Validar a cobrança do DIFAL apenas por decreto estadual, violando a legalidade tributária; a certa é "(D) I e III, apenas."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q62]]
-
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q44 (gab. E · oficial, definitivo)
-> **Trecho usado:** "Lei estadual com convênio do CONFAZ pode remitir créditos de benefícios julgados inconstitucionais | Tema 817 do STF (p. 46) |"
-> **Como cobrou:** Remissão de ICMS de guerra fiscal via convênio CONFAZ (LC 160/2017) — Dizer que decisão anterior do STF impede remissão posterior amparada em convênio CONFAZ (LC 160/2017); a certa é "(E) A lei que concedeu a remissão é constitucional, pois foi amparada em convênio celebrado no âmbito do CONFAZ, conforme exigido pela legislação complementar."
-> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q44]]
-
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q46 (gab. B · oficial, definitivo)
-> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
-> **Como cobrou:** Composição gráfica personalizada sob encomenda — ISS × ICMS (Súm. 156/STJ) — Tributar operação gráfica personalizada sob encomenda pelo ICMS ou por ambos proporcionalmente; a certa é "(B) Apenas o ISS é devido, pois a prestação de serviço de composição gráfica personalizada está prevista na lista anexa à Lei Complementar 116/03."
-> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q46]]
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q4 (gab. B · oficial)
-> **Trecho usado:** "O DIFAL da EC 87/2015 depende de lei complementar; a LC 190/2022 observa só a noventena | Tema 1093 e ADI 7066 do STF (p.…"
-> **Como cobrou:** competência — DIFAL na compra pela internet; a certa é "(B) ao Estado do Espírito Santo o ICMS correspondente à diferença entre a alíquota interna do Estado do Espírito Santo e a alíquota interestadual."
-> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q4]]
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q23 (gab. D · oficial)
-> **Trecho usado:** "Na importação, o ICMS é do Estado do destinatário jurídico, onde quer que seja o desembaraço | Tema 520, RE 299.079 e RE 268.586 do…"
-> **Como cobrou:** jurisprudência — ICMS na importação por conta e ordem; a certa é "(D) O Estado do Espírito Santo."
-> **Lastro:** PDF p. 7 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q23]]
-
-> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q69 (gab. C · oficial, definitivo)
-> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
-> **Como cobrou:** Não cumulatividade do ICMS — prazo de 5 anos para crédito (LC 87/96, art. 23, p.u.) — Negar crédito a comerciante de boa-fé (Súm. 509/STJ) ou errar o prazo de 5 anos do art. 23 da Lei Kandir; a certa é "(C) O direito de o estabelecimento utilizar o crédito de ICMS extingue-se depois de decorridos cinco anos contados da data de emissão do documento."
-> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q69]]
-
-> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q75 (gab. E · oficial, definitivo)
-> **Trecho usado:** "Transferência entre estabelecimentos do mesmo titular, inclusive entre Estados; a LC 204/2023 manteve o crédito das etapas anteriores | Tema 1099 do STF (p. 9);…"
-> **Como cobrou:** Base de cálculo ICMS × IPI (CF, art. 155, § 2º, XI) — ⚠️ alerta Tema 69/STF — A letra (B) refletia o cenário pré-trânsito do Tema 69/STF em jan/2018; hoje o ICMS também está excluído da base de PIS/COFINS!; a certa é "(E) A inclusão do IPI na base de cálculo do ICMS, quando a operação, realizada entre contribuintes e o produto for destinado à industrialização, configure fato gerador dos dois impostos."
-> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q75]]
-
-> [!example]- Cobrado em prova (PDF 16, ICMS): 12 questões, 12 FGV (curadoria de 10/12/2026)
-> *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 16 entre parênteses.*
->
-> - **FGV 2023, SEFAZ-MG** (p. 85): isenção ou não incidência não gera crédito para as operações seguintes, salvo disposição da legislação; o Senado **pode** fixar alíquotas internas máximas para resolver conflito entre Estados (itens I e II). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|ICMS na CF]]
-> - **FGV 2022, SEFAZ-AM** (p. 84): incide ICMS na importação por pessoa física, **sem habitualidade** e qualquer que seja a finalidade (art. 155, § 2º, IX, "a"). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|importação]]
-> - **FGV 2022, SEFAZ-AM** (p. 88): não incide sobre operações interestaduais de energia elétrica e petróleo destinados à **industrialização ou comercialização** (LC 87/96, art. 3º, III). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|não incidência]]
-> - **FGV 2021, SEFAZ-ES** (p. 90): bicicleta comprada pela internet de SP por consumidor do ES: alíquota interestadual na origem e **DIFAL** para o ES (interna do ES menos a interestadual). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|DIFAL]]
-> - **FGV 2021, SEFAZ-ES** (p. 91): importação com desembaraço no RJ e serviço de importadora de MG para empresa do ES: o ICMS é do **ES**, Estado do destinatário. → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|sujeito ativo]]
-> - **FGV 2021, SEFAZ-ES** (p. 93): a resolução do Senado que majora as alíquotas interestaduais se submete à **anterioridade**. → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|ICMS na CF]] · [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)|anterioridade]]
-> - **FGV 2017, SEFIN-RO** (p. 100): gado levado entre fazendas do mesmo dono em Estados diferentes: **não incide** (mero deslocamento físico). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|não incidência]]
-> - **FGV 2017, SEFIN-RO** (p. 101): na importação, o fato gerador ocorre no **desembaraço aduaneiro** (Súmula Vinculante 48). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|incide]]
-> - **FGV 2017, SEFIN-RO** (p. 105): o direito de usar o crédito extingue-se em **cinco anos** da emissão do documento; a nota inidônea dá crédito ao comerciante de boa-fé (Súmula 509 do STJ). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|crédito]]
-> - **FGV 2010, SEFAZ-RJ** (p. 102): na exportação, a CF garante a **manutenção do crédito** das operações anteriores; venda do ativo fixo não sofre ICMS. → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|exportação]]
-> - **FGV 2010, SEFAZ-RJ** (p. 102): contribuinte do ICMS é quem opera com **habitualidade** ou volume de intuito comercial; responsável é obrigado sem ser contribuinte (todas as afirmativas certas). → [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)|ICMS na CF]]
-> - **FGV 2009, SEFAZ-RJ** (p. 103): anterioridade anual **e** noventena juntas se aplicam ao **ICMS** (não ao IR, ao IPI nem ao empréstimo compulsório de guerra). → [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)|anterioridade]]
-
-> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 6)
-> - FGV, Assembleia Legislativa do Paraná 2024 → lei complementar que **adia** o crédito de ICMS de bens de uso e consumo é constitucional: a CF entrega a ela o regime de compensação (art. 155, § 2º, XII, "c"; RE 601.967) (gab. E, p. 8).
-> - FGV, Câmara Municipal de São Paulo 2024 → infográfico do produto nacional × importado: o peso vem da **cumulatividade** e dos resíduos de tributo ao longo da cadeia (gab. A, p. 10).
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#8. ICMS — energia, telecomunicações e combustíveis; serviços (arts. 68 a 70, 74 a 76)]]: o art. 18-A do CTN (essencialidade), que segue o Tema 745.
-> - [[P2 - Reforma Tributária]]: o IBS substitui o ICMS na transição até 2033.
-
-*(PDF 16, Impostos dos Estados e do DF, p. 7–49; julgados citados pelo PDF, em palavras próprias; conferir no STF/STJ antes de tratar como certo.)*
-
-### 10. ITCMD e IPVA (art. 155, I e III, CF)
-- [ ] status [dom:: 0] [peso:: 3] [prova:: 3]
-
-**A ideia em uma frase:** os dois são estaduais: o ITCMD tributa a <mark style="background:#fff88f">transmissão por morte e a doação</mark>, e o IPVA tributa a propriedade de veículo automotor.
-
-**Para não confundir os dois:**
-
-| | ITCMD | IPVA |
-| --- | --- | --- |
-| Estado que cobra | imóvel: situação do bem; móvel ou título: domicílio do falecido ou do doador | domicílio do proprietário |
-| O Senado fixa | alíquota **máxima** | alíquota **mínima** |
-
-**ITCMD (art. 155, I):** a competência por local segue o art. 155, §1º, I e II — imóvel: <mark>situação do bem</mark>; móvel/título: <mark>domicílio do de cujus ou doador</mark> (a EC 132 trocou "inventário" por "domicílio do de cujus"). ⚠️ a <mark>alíquota máxima</mark> é fixada pelo <mark>Senado Federal</mark> (§1º, IV); a LC regula a hipótese de doador/de cujus no exterior (§1º, III). *(Resumo Impostos dos Estados, p. 56–74)*
-
-**IPVA (art. 155, III):** FG = <mark>propriedade de veículo automotor</mark>; BC = valor do veículo; contribuinte = proprietário; <mark>lançamento de ofício</mark>; ⚠️ **Tema 708:** o sujeito ativo é o Estado do <mark>domicílio do proprietário</mark> (não o do local do licenciamento); a <mark>base de cálculo fica fora da noventena</mark> (só anterioridade anual), mas a <mark>alíquota</mark> sujeita-se às duas. *(Resumo Impostos dos Estados, p. 79–82)*
-
-**Jurisprudência do ITCMD e do IPVA (PDF 16; conferir no STF):**
-- **Tema 825 do STF e RE 851.108:** os Estados não podem instituir ITCMD nas hipóteses do art. 155, § 1º, III (doador ou falecido com vínculo com o **exterior**) **sem a lei complementar** exigida. *(p. 56 e 74)*
-- **Súmula 331 do STF:** incide ITCMD no inventário por **morte presumida**. *(p. 62)*
-- **RE 213.266 do STF:** é inconstitucional lei que vincula automaticamente a alíquota do ITCMD ao **teto** da resolução do Senado. *(p. 69)*
-- **RE 1.016.605 do STF (Tema 708):** o IPVA é do Estado do **<mark style="background:rgba(255,0,0,0.25)">domicílio do proprietário</mark>**, onde o veículo é licenciado e registrado. *(p. 76)*
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q57 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** troca de termo — IPVA: alíquotas, diferenciação e noventena; a certa é "(D) F – F – V."
-> **Lastro:** PDF p. 15 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q57]]
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q58 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** competência — ITCMD de imóvel e IPVA do veículo herdado; a certa é "(A) Imposto sobre transmissão causa mortis e doação sobre a casa, a ser recolhido na Bahia, e IPVA sobre o automóvel, a ser recolhido em Minas Gerais."
-> **Lastro:** PDF p. 15 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q58]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q49 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** literalidade — Alíquota mínima do IPVA; a certa é "(A) A alíquota mínima será fixada pelo Senado Federal."
-> **Lastro:** PDF p. 10 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q49]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q55 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** literalidade — ITCMD de imóvel; a certa é "(A) relativamente a bens imóveis e respectivos direitos, compete ao Estado da situação do bem ou ao Distrito Federal."
-> **Lastro:** PDF p. 11 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q55]]
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q28 (gab. B · oficial)
-> **Trecho usado:** "Tema 825 do STF e RE 851.108: os Estados não podem instituir ITCMD nas hipóteses do art. 155, § 1º, III (doador ou falecido com…"
-> **Como cobrou:** jurisprudência — ITCMD sobre bens no exterior; a certa é "(B) inconstitucional, porque a ausência de lei complementar da União, disciplinando a competência tributária, impede que o Estado Alfa legisle sobre a matéria."
-> **Lastro:** PDF p. 8 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q28]]
-
-> [!tip]- Lupa de prova: ITCMD no exterior
-> **O padrão:** lei estadual cobra antes da lei complementar. (padrão de 1 prova, não confirmado)
-> **A armadilha:** "lei complementar **do Estado**" ou competência plena por omissão da União.
-> **Como resolver:** para a prova de 2021, sem lei complementar federal não havia cobrança. Em prova atual, confira a regra provisória da EC 132/2023 (art. 16).
-
-> [!example]- Cobrado em prova (PDF 16, ITCMD e IPVA): 10 questões, 10 FGV (curadoria de 10/12/2026)
-> *Uma linha por questão, em palavras próprias. Página do PDF 16 entre parênteses.*
->
-> - **FGV 2023, SEFAZ-MG** (p. 86): o Senado fixa a alíquota **mínima** do IPVA (não a máxima); alíquota diferenciada por tipo e utilização (F – F – V). → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|IPVA]]
-> - **FGV 2022, SEFAZ-AM** (p. 95): a alíquota mínima do IPVA é fixada pelo **Senado**. → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|IPVA]]
-> - **FGV 2023, SEFAZ-MG** (p. 87): hipoteca não gera ITBI nem ITCMD; imóvel integralizado no capital da PJ não gera ITBI; direito de laje gratuito gera ITCMD. → [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|ITBI]] · [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
-> - **FGV 2022, SEFAZ-AM** (p. 94): ITCMD sobre imóvel cabe ao Estado da **situação do bem**. → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
-> - **FGV 2017, SEFIN-RO** (p. 99): doação de rebanho (bem móvel): ITCMD no Estado do **domicílio do doador**, não onde está o gado nem onde mora o donatário. → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
-> - **FGV 2017, SEFIN-RO** (p. 100): a base do ITCMD é o **valor de mercado na data do óbito**. → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
-> - **FGV 2017, SEFIN-RO** (p. 104): alíquota progressiva do ITCMD **não ofende** a CF (capacidade contributiva). → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
-> - **FGV 2021, TJ-SC** (p. 106): mesma tese: progressividade admitida no ITCMD. → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
-> - **FGV 2013, CONDER-BA** (p. 107): a Fazenda pode aplicar alíquota progressiva do ITCMD. Hoje a progressividade é **obrigatória** (art. 155, § 1º, VI, EC 132/2023). ⚠️ O fundamento do gabarito ("todos os impostos devem ser graduados") é frouxo: vale a conclusão, não a frase. → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]]
-> - **FGV 2013, TJ-AM** (p. 108): partilha desigual **sem compensação** é doação do excesso (ITCMD ao Estado sobre R$ 200 mil); com compensação em dinheiro, é transmissão onerosa (ITBI ao Município). → [[P2 - Direito Tributário#10. ITCMD e IPVA (art. 155, I e III, CF)|ITCMD]] · [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)|ITBI]]
-
-> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 6)
-> - FGV, Assembleia Legislativa do Paraná 2024 → locadora com sede em X, licença em Y e carros rodando em Z: IPVA só ao Estado da **sede ou domicílio** do contribuinte, X (Tema 708) (gab. A, p. 6).
-
-> [!info]- Ponte
-> - [[P2 - Reforma Tributária#Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)]]: a redação do art. 155, §1º e §6º (IPVA) pós-EC 132.
-> - [[P2 - Reforma Tributária#ITCMD: conceitos do Livro II (arts. 146 e 147)]]: o ITCMD novo (LC 227/2026, Livro II).
-> - [[P2 - Direito Tributário#8. ICMS — energia, telecomunicações e combustíveis; serviços (arts. 68 a 70, 74 a 76)]]: o outro imposto estadual do art. 155.
-> - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: a tabela de exceções (base de cálculo do IPVA fora da noventena).
-
-*(Resumo Impostos dos Estados e do DF, p. 56–83)*
-
-### 9. Impostos da União na CF (art. 153, §§ 1º a 5º)
-- [ ] status [dom:: 3] [peso:: 3]
-
-**A ideia em uma frase:** a CF dá uma regra própria a cada imposto da União, e só II, IE, IPI e IOF podem ter a <mark style="background:#fff88f">alíquota alterada pelo Poder Executivo</mark>.
-
-| Imposto | Regra do parágrafo |
-| --- | --- |
-| II, IE, IPI e IOF | o Poder Executivo pode <mark style="background:#fff88f">alterar as alíquotas</mark>, atendidas as condições e os limites da lei (§ 1º; incisos I, II, IV e V) |
-| IR | informado pelos critérios da <mark style="background:#fff88f">generalidade, universalidade e progressividade</mark>, na forma da lei (§ 2º, I; o inciso II está revogado) |
-| IPI | <mark style="background:#fff88f">seletivo</mark>, em função da essencialidade; <mark style="background:#fff88f">não cumulativo</mark>; não incide sobre industrializados destinados ao exterior; impacto reduzido na aquisição de bens de capital (§ 3º) |
-| ITR | <mark style="background:#fff88f">progressivo</mark>, para desestimular propriedades improdutivas; não incide sobre pequenas glebas rurais exploradas pelo proprietário que não possua outro imóvel; <mark style="background:#fff88f">fiscalizado e cobrado pelos Municípios</mark> que optarem, sem redução do imposto ou renúncia fiscal (§ 4º) |
-| Ouro (ativo financeiro ou instrumento cambial) | sujeita-se <mark style="background:#fff88f">exclusivamente</mark> ao IOF (inciso V), devido na operação de origem; alíquota mínima de 1%; 30% para o Estado, DF ou Território de origem e 70% para o Município de origem (§ 5º) |
-
-⚠️ O § 1º cita só as alíquotas (não a base de cálculo) e só os incisos I, II, IV e V: o IR (inciso III) não está na lista. *(p. 91)*
-
-> [!quote]- Texto literal: Art. 153, §§ 1º a 5º (CF/88, ed. Senado 2026, p. 91)
-> § 1º É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as alíquotas dos impostos enumerados nos incisos I, II, IV e V.
->
-> § 2º O imposto previsto no inciso III:
->
-> I – será informado pelos critérios da generalidade, da universalidade e da progressividade, na forma da lei;
->
-> II – (Revogado).
->
-> § 3º O imposto previsto no inciso IV:
->
-> I – será seletivo, em função da essencialidade do produto;
->
-> II – será não cumulativo, compensando-se o que for devido em cada operação com o montante cobrado nas anteriores;
->
-> III – não incidirá sobre produtos industrializados destinados ao exterior;
->
-> IV – terá reduzido seu impacto sobre a aquisição de bens de capital pelo contribuinte do imposto, na forma da lei.
->
-> § 4º O imposto previsto no inciso VI do caput:
->
-> I – será progressivo e terá suas alíquotas fixadas de forma a desestimular a manutenção de propriedades improdutivas;
->
-> II – não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel;
->
-> III – será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal.
->
-> § 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do caput deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos:
->
-> I – trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;
->
-> II – setenta por cento para o Município de origem.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)]]: o CTN comparado ao § 1º, com a regra de que o Executivo altera só as alíquotas.
-> - [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)]]: fato gerador e base de cálculo de IR e ITR no CTN; o § 4º, III (Município que opta por fiscalizar e cobrar o ITR) e o art. 158, II (a totalidade do ITR para ele) são a regra constitucional.
-> - [[P1 - Direito Constitucional#Dos Impostos da União (arts. 153 e 154 da CF/1988)]]: texto literal do caput e do art. 154; Imposto Seletivo (§ 6º).
-> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o ouro-ativo financeiro (30/70) e o ITR de Município optante, na repartição.
-
-*(CF/88, ed. Senado 2026, p. 91)*
-
-### Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)
-
-**A ideia em uma frase:** os julgados e as leis deste tópico dizem, em cada imposto da União, <mark style="background:#fff88f">quando ele é devido e o que fica fora dele</mark>. *(leitura didática)*
-
-**II/IE:** II — FG é a <mark>entrada</mark>, mas o cálculo é pelo <mark>registro da DI</mark> (despacho p/ consumo; REsp 362.910); regimes de admissão/exportação temporária suspendem; a alteração de alíquota pode ser outorgada à <mark>CAMEX</mark> (RE 570.680); IE — FG no <mark>registro da exportação no SISCOMEX</mark> (Decreto 6.759/09, art. 213, p.u.); alíquota <mark>30%</mark>, podendo o Executivo variar até 150% (DL 1.578/77, art. 3º). ⚠️ II, IE, IPI, IOF e ITR são lançados por <mark>homologação</mark>. *(Resumo Impostos da União, p. 4–11)*
-
-**IPI:** <mark>SV 58</mark> — não há crédito de insumo isento/alíq. zero/não tributado; crédito de produto isento/alíq. zero só pós <mark>Lei 9.779/99</mark>; <mark>Súm. 495/STJ</mark> — ativo permanente não credita; RE 723.651 — IPI legítimo na importação de automóvel por PF p/ uso próprio; <mark>Tema 906</mark> — na revenda de importado há <mark>dois fatos geradores</mark> (desembaraço + saída); <mark>Súm. 671/STJ</mark> — não incide IPI se <mark>furto/roubo</mark> após a saída e antes da entrega. *(Resumo Impostos da União, p. 19–24)*
-
-**IOF:** ouro — "operação de origem" = 1ª aquisição por instituição autorizada ou desembaraço (RE 190.363); <mark>Súm. 664</mark> — inconstitucional IOF sobre poupança; <mark>SV 32</mark> — salvados de sinistro: incide <mark>IOF, não ICMS</mark>; <mark>Tema 104</mark> — IOF sobre mútuo PJ↔PF (não restrito a instituições financeiras). *(Resumo Impostos da União, p. 28–32)*
-
-**IR:** lançamento por <mark>homologação</mark> (a DIRPF não é "declaração"); disponibilidade <mark>econômica</mark> (caixa) × <mark>jurídica</mark> (competência) — a banca troca. ⚠️ súmulas: 627 (doença grave), 598 (laudo), 590 (previdência privada), 498 (danos morais não), 463 (horas extras sim), 447 (E/DF parte legítima), 386 (férias), 262 (cooperativas); ADI 5.422 (alimentos não); Tema 962 (Selic/repetição não). *(Resumo Impostos da União, p. 12–16)*
-
-**ITR:** imunidade de <mark>pequenas glebas</mark> (Lei 9.393/96, art. 2º: 100 ha Amazônia Ocidental/Pantanal; 50 ha Polígono das Secas/Amazônia Oriental; 30 ha demais); ⚠️ imóvel em zona urbana com <mark>destinação rural</mark> paga <mark>ITR</mark>, não IPTU (DL 57/66, art. 15); Município optante <mark>fiscaliza e cobra</mark> (100%) × não optante (50%, art. 158, II); alíquotas <mark>progressivas</mark> e sujeitas à anterioridade + noventena; imóvel <mark>invadido</mark> não paga (REsp 1.144.982). *(Resumo Impostos da União, p. 34–39)*
-
-> [!quote]- Texto literal: Súmula STJ 671 e Súmula Vinculante 58 (Resumo Impostos da União, p. 24)
-> Súmula 671/STJ: Não incide o IPI quando sobrevém furto ou roubo do produto industrializado após sua saída do estabelecimento industrial ou equiparado e antes de sua entrega ao adquirente.
-> Súmula Vinculante 58: Inexiste direito a crédito presumido de IPI relativamente à entrada de insumos isentos, sujeitos à alíquota zero ou não tributáveis, o que não contraria o princípio da não cumulatividade.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q1 (gab. D · oficial)
-> **Trecho usado:** "a alteração de alíquota pode ser outorgada à CAMEX (RE 570.680)"
-> **Como cobrou:** jurisprudência — alteração de alíquota do IE por órgão colegiado do Executivo nos limites da lei (não privativa do Presidente)
-> **Lastro:** PDF p. 3 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q1]]
-
-> [!example]- Cobrado em prova (PDF 15, Impostos da União): 19 questões, 11 FGV (curadoria de 10/12/2026)
-> *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 15 entre parênteses.*
->
-> **II e IE**
-> - **FGV 2023, Analista Tributário da RFB** (p. 54): contribuinte do IE é o exportador **ou quem a lei a ele equiparar**; o IE não se sujeita a nenhuma anterioridade; o Executivo só altera a alíquota **nas condições e limites da lei**; alcança produto nacional **e nacionalizado**. → [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)|II e IE]]
-> - **FGV 2024, ALEP** (p. 50): fato gerador do IE é a **saída** do território nacional, não a venda, a chegada ao destino nem o câmbio. → [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)|II e IE]]
-> - **CEBRASPE 2019, SEFAZ-DF** (p. 46): o **arrematante** de produto apreendido é contribuinte do II (certo). → [[P2 - Direito Tributário#3. Imposto de Importação e Imposto de Exportação (arts. 19 a 28)|II e IE]]
->
-> **IPI**
-> - **FGV 2022, Senado** (p. 60): lei que aumenta o IPI e manda incidir sobre produto exportado é inválida nesse ponto: o IPI é seletivo, não cumulativo, segue só a **noventena** e é **imune na exportação**. → [[P2 - Direito Tributário#4. Imposto sobre Produtos Industrializados — IPI (arts. 46 a 51)|IPI]]
-> - **CEBRASPE 2024, SEFAZ-AC** (p. 70): característica do IPI é a **seletividade** pela essencialidade (não progressividade; fiscalização por Município é só do ITR). → [[P2 - Direito Tributário#4. Imposto sobre Produtos Industrializados — IPI (arts. 46 a 51)|IPI]]
->
-> **IOF (ouro)**
-> - **FGV 2023, TCE-ES** (p. 53): ouro como ativo financeiro paga **só IOF**, e **30%** vão ao Estado de origem. → [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)|Impostos da União na CF]]
->
-> **IR**
-> - **FGV 2024, DATAPREV** (p. 52): percentual fixo de lucratividade aplicado à receita bruta = **lucro presumido**. → [[P2 - Legislação Tributária Federal#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)|lucro presumido]]
-> - **FURB 2025, Pref. Florianópolis** (p. 62): o IR segue **generalidade, universalidade e progressividade**, e a hora extra **é** tributada. → [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)|IR e ITR]] · [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)|art. 153, § 2º]]
-> - **FEPESE 2024, Pref. Caçador** (p. 69): o critério pessoal (domicílio, residência) que alcança toda renda é a **generalidade**. → [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)|art. 153, § 2º]]
->
-> **ITR**
-> - **FGV 2023, AFRFB** (p. 57): terreno de marinha em área urbana usado para cultivo paga **ITR** (destinação rural); auditores desacatados podem requisitar a **guarda municipal** (CTN, art. 200). → [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)|ITR]] · [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)|art. 200]]
-> - **FGV 2023, Câmara dos Deputados** (p. 53): o **possuidor com *animus domini***, em vias de usucapir, pode ser contribuinte do ITR (possuidor a qualquer título, CTN art. 31). → [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)|ITR]]
-> - **CEBRASPE 2022, Pref. Maringá** (p. 71): a competência é da União; o Município que **optar** recebe fiscalização e cobrança (capacidade ativa), sem renúncia. → [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)|art. 153, § 4º]]
-> - **CEBRASPE 2022, Pref. Maringá** (p. 72): o ITR não incide sobre **pequenas glebas** exploradas por proprietário sem outro imóvel. → [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)|art. 153, § 4º]]
-> - **CEBRASPE 2021, Pref. Aracaju** (p. 73): o Município que não fez a opção ainda **pode** passar a fiscalizar e cobrar, mesmo sem competência para instituir. → [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)|art. 153, § 4º]]
->
-> **IGF**
-> - **FGV 2023, SEFAZ-MG** (p. 58): o IGF depende de **lei complementar** e sua receita vai ao **Fundo de Combate e Erradicação da Pobreza** (ADCT, art. 80, III). → [[P2 - Direito Tributário#Imposto, competências especiais e a não afetação|competências especiais]]
-> - **FGV 2024, Câmara Municipal de São Paulo** (p. 56): IGF aplicado em transferência de renda exerce a função **distributiva**. → [[P2 - Direito Tributário#Imposto, competências especiais e a não afetação|competências especiais]]
->
-> **Imposto Seletivo**
-> - **FGV 2024, SMF Cuiabá** (p. 48): o IS **pode ter o mesmo fato gerador e a mesma base** de outros tributos. → [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)|Imposto Seletivo]]
-> - **FGV 2024, SMF Cuiabá** (p. 49): o IS **não incide** sobre energia elétrica e telecomunicações; não integra a própria base; alíquotas por **lei ordinária**. → [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)|Imposto Seletivo]]
-> - **CEBRASPE 2025, SEFAZ-SE** (p. 61): alíquotas do IS fixadas por **lei ordinária** (não incide em exportação nem em energia e telecom; incidência única). → [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)|Imposto Seletivo]]
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#1. Introdução ao Imposto Predial e Territorial Urbano - IPTU]]: o contraponto ITR × IPTU.
-> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o art. 158, II (ITR 50%/100%).
-> - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]]: o IS (que conviverá com os federais).
-
-> *(Resumo Impostos da União, p. 4–39)*
-
-### IRPJ — Lucro Real (RIR/2018, Título VIII, arts. 257 a 586)
-
-> [!info]- Ponte
-> O IRPJ completo está em [[P2 - Legislação Tributária Federal]]; aqui fica só um resumo do lucro real.
-
-#### Conceito e obrigatoriedade (arts. 257 a 259)
-
-**A ideia em uma frase:** lucro real é o <mark style="background:#fff88f">lucro líquido contábil já ajustado</mark> pelas regras fiscais, e certas empresas são obrigadas a apurá-lo.
-
-> Art. 258. O lucro real é o lucro líquido do período de apuração ajustado pelas adições, exclusões ou compensações prescritas ou autorizadas pelo RIR. §1º A apuração do lucro real é sempre precedida da apuração do lucro líquido pelas normas contábeis (lei comercial) — a contabilidade vem primeiro, o ajuste fiscal vem depois. §2º Valor que compete a outro período de apuração e foi ajustado (add/excl) no período errado deve ser revertido no período certo — regra de competência do ajuste, não do fato em si.
-
-> Art. 259. O lucro líquido do período é a soma algébrica do lucro operacional + demais receitas/despesas + participações, apurado pela lei comercial.
-
-⚠️ **Pegadinha clássica:** "lucro real" ≠ "lucro líquido contábil". Lucro real = lucro líquido **já ajustado** pelas adições/exclusões/compensações fiscais. A banca gosta de trocar os dois conceitos entre si nas alternativas.
-
-> Art. 257. Ficam obrigadas à apuração do lucro real as pessoas jurídicas: I - cuja receita total no ano-calendário anterior seja superior a R$ 78.000.000,00 (ou proporcional ao nº de meses, se período < 12 meses); II - bancos, financeiras, corretoras, seguradoras, entidades de previdência complementar aberta e afins; III - que tiverem lucros, rendimentos ou ganhos de capital oriundos do exterior; IV - que usufruam de isenção/redução de IR como benefício fiscal; V - que tenham feito pagamento mensal por estimativa no ano-calendário; VI - factoring; VII - securitizadoras de créditos imobiliários/financeiros/agronegócio; VIII - SPE de ME/EPP (LC 123/2006, art. 56); IX - emissoras de ações nos termos do art. 16 da Lei 13.043/2014.
-
-#### Ajustes do lucro líquido — adições e exclusões (arts. 260 e 261)
-
-**Adições (art. 260)** — regra geral: voltam ao lucro (I) custo/despesa/encargo/perda/provisão que a lei fiscal não deixa deduzir; (II) receita que não entrou na contabilidade mas a lei manda tributar. Casos frequentes em prova: CSLL lançada como despesa (sempre indedutível, volta a adicionar); despesas com brindes; despesas com alimentação de sócios/administradores (fora a exceção de refeição-convênio); doações fora das hipóteses de dedutibilidade (incentivos culturais/Pronas-Pronon); perdas em day-trade; perdas em renda variável/swap que excedem os ganhos da mesma espécie.
-
-**Exclusões e compensações (art. 261)** — podem ser excluídos: (I) valor dedutível pela lei fiscal mas não lançado na contabilidade; (II) receita que entrou na contabilidade mas a lei fiscal não tributa; (III) **prejuízo fiscal de período anterior, limitado a 30% do lucro líquido já ajustado pelas adições/exclusões** — a "trava dos 30%" (regra central de compensação, ver Cap. XIV abaixo).
-
-#### Compensação de prejuízos fiscais (arts. 579 a 586)
-
-- **Art. 580 — a trava dos 30%.** Prejuízo fiscal só compensa até <mark style="background:rgba(255,0,0,0.25)">30% do lucro líquido ajustado do período</mark> — mesmo que o prejuízo acumulado seja maior, sobra pra períodos seguintes (não há prazo de decadência pra usar o saldo, só o limite de 30% por período). Exige manter livros/documentos comprobatórios do prejuízo.
-- **Art. 581 — prejuízo não operacional só compensa com lucro da mesma natureza** (venda de imobilizado/investimento/intangível com prejuízo só abate contra lucro de mesma origem, não contra o lucro operacional normal), ainda sujeito à trava de 30%. Não se aplica a baixa por bem imprestável/obsoleto/em desuso (isso é perda normal, não "prejuízo não operacional").
-- **Art. 583 — atividade rural é exceção à trava de 30%**: prejuízo de atividade rural compensa integralmente com lucro da mesma atividade em períodos futuros, <mark style="background:rgba(255,0,0,0.25)">sem limite percentual</mark>.
-- **Art. 584 — mudança de controle societário + ramo de atividade.** ⚠️ Pegadinha de prova: a vedação só vale se as **duas** mudanças ocorrerem **<mark style="background:rgba(255,0,0,0.25)">cumulativamente</mark>** entre a apuração e a compensação. Mudar só o controle, ou só o ramo, não impede compensar o prejuízo próprio.
-- **Art. 585 — sucessão (incorporação/fusão/cisão).** A sucessora **<mark style="background:rgba(255,0,0,0.25)">nunca</mark>** compensa prejuízo fiscal da sucedida. Na cisão **parcial**, a própria cindida pode compensar os seus próprios prejuízos, mas só proporcionalmente à parcela do patrimônio líquido que restou com ela.
-- **Art. 586 — Sociedade em Conta de Participação (SCP).** Prejuízo da SCP só compensa com lucro real da mesma SCP — vedada a compensação cruzada entre SCPs diferentes ou entre a SCP e o sócio ostensivo.
-
-
-## Planejamento Tributário: Elisão, Evasão e Elusão Fiscal
-- [x] status [dom:: 3.5] [peso:: 3] ✅ 2026-10-02
-
-**Art. 116, Parágrafo único do CTN:**
-"Parágrafo único. A autoridade administrativa poderá desconsiderar atos ou negócios jurídicos praticados com a finalidade de dissimular a ocorrência do fato gerador do tributo ou a natureza dos elementos constitutivos da obrigação tributária, **observados os procedimentos a serem estabelecidos em lei ordinária**."
-- O **Supremo Tribunal Federal (STF)**, ao julgar a **ADI 2.446**, confirmou a constitucionalidade do dispositivo, mas fixou o entendimento de que se trata de uma **norma de eficácia limitada**. Isso significa que o parágrafo único **não é autoaplicável**: cada ente federativo (União, Estados, Distrito Federal e Municípios) deve obrigatoriamente editar uma **lei ordinária específica** para regulamentar o procedimento de desconsideração antes que a fiscalização possa aplicá-lo.
-### Abuso de formas: elisão × evasão × elusão e propósito negocial
-- [ ] status [dom:: 0] [peso:: 3]
-
-*(Absorvido em 22/12/2026, item 23.2 do edital da RFB. Fontes: PDF 7 de Direito Tributário, p. 24–26, e Discursivas, aula 5, p. 80–81.)*
-
-| | Elisão | Evasão | Elusão (elisão ineficaz) |
-| --- | --- | --- | --- |
-| **O que é** | economia **lícita** de tributo | redução **ilícita**: omissão, fraude, sonegação ou simulação | forma jurídica **lícita usada de modo artificial**, sem finalidade negocial |
-| **Quando** | em regra, **antes** do fato gerador | em regra, **depois** (ou ao mesmo tempo) do fato gerador | o fato gerador é dissimulado por um negócio de fachada |
-| **Exemplo** | escolher entre Simples, lucro presumido e lucro real | inflar despesas médicas na declaração do IR | criar e extinguir uma PJ só para não pagar ITBI |
-
-- **Abuso de formas:** é o nome que os autores dão à <mark style="background:#fff88f">elusão</mark>: altera-se a **forma** do negócio para esconder a **essência** dele (PDF 7, p. 24).
-- **Simulação × dissimulação:** na **simulação**, declara-se um negócio que não corresponde ao que se faz; na **dissimulação**, <mark style="background:#fff88f">oculta-se o negócio verdadeiro</mark> sob outro aparente. Pelo art. 167 do Código Civil, o simulado é nulo e o dissimulado subsiste, se válido na substância e na forma (Discursivas, p. 80).
-- **Propósito negocial (*business purpose test*):** teoria do direito norte-americano que pergunta se a operação tem razão econômica própria ou só fiscal. Indícios de falta: nenhum empregado, nenhuma nota emitida, movimentação restrita ao valor do negócio (PDF 7, p. 26). ⚠️ Seu uso em operações **sem simulação** é controvertido (Discursivas, p. 80).
-- ⚠️ **"Norma geral antielisão"** é nome impróprio do art. 116, parágrafo único: a elisão é lícita, e o alvo é a **dissimulação** (PDF 7, p. 25).
-- **Efeito:** a autoridade <mark style="background:#fff88f">desconsidera o negócio só para fins tributários; não o desconstitui</mark>. Entre as partes, ele continua valendo (PDF 7, p. 26).
-- **Limites (ADI 2.446):** a norma é constitucional, mas **não autoriza** cobrar tributo por **analogia** nem por **interpretação econômica** (PDF 7, p. 26). No CTN, a analogia não pode exigir tributo não previsto em lei (art. 108, § 1º).
-- **Sem a lei ordinária, o Fisco fica parado?** Não quando há **simulação provada**: o art. 149, VII, do CTN já autoriza o lançamento de ofício em caso de dolo, fraude ou simulação (Discursivas, p. 80).
-
-> [!warning]- Conferência pendente: ADI 2.446
-> O alcance da decisão vem dos dois PDFs. O site do STF bloqueou a leitura em 21/12/2026, e o acórdão não foi conferido.
-
-> [!tip]- Lupa: a venda do terreno disfarçada de sociedade
-> **A ideia em uma frase:** na elisão você escolhe um caminho real mais barato; no abuso de formas você monta um caminho de fachada para chegar ao mesmo lugar.
-> **Passo a passo (exemplo do PDF 7, p. 25):**
-> 1. João quer vender um terreno a Maria, e o ITBI seria alto.
-> 2. Criam uma empresa: João entra com o terreno; Maria, com o dinheiro.
-> 3. Pouco depois a extinguem: João sai com o dinheiro; Maria, com o terreno.
-> 4. **Forma:** constituição e extinção de PJ. **Essência:** compra e venda do imóvel, que é o fato gerador dissimulado.
-> **O erro clássico:** chamar isso de elisão porque cada ato, isolado, é lícito; ou dizer que o Fisco **anula** o negócio entre as partes.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Fato Gerador (arts. 114 a 118 do CTN)]]: texto literal do art. 116, parágrafo único, e o art. 118 (abstrai-se a validade do ato).
-> - [[P2 - Direito Tributário#Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);]]: o limite da analogia.
-> - [[P2 - Direito Tributário#Lançamento]]: o lançamento de ofício.
-
-## Reforma Tributária: EC 132/2023, LC 214/2025 e LC 227/2026
-- [ ] status [dom:: 3] [peso:: 3]
-
-> [!example]- Cobrado em prova (PDFs 18 e 19, IBS e CBS na CF): 50 questões, 26 FGV (curadoria de 10/12/2026)
-> *Uma linha por questão, em palavras próprias: o ponto cobrado e o heading da [[P2 - Reforma Tributária]] onde ele está. Página do PDF 18 entre parênteses, salvo quando indicado o PDF 19. Questão de outra banca entra como conteúdo, rotulada.*
->
-> **IBS: competência e características (art. 156-A)**
-> - **FGV 2025, SEFAZ-PR** (p. 88): venda interestadual: o IBS é de competência **compartilhada** entre Estados, DF e Municípios. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
-> - **FGV 2024, Pref. Cuiabá** (p. 61): legislação **única e uniforme**, com alíquota fixada por cada ente. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
-> - **FGV 2024, SMF Cuiabá** (p. 96): cada ente fixa sua alíquota própria **por lei específica**. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
-> - *FCC 2026, SEFAZ-SP* (p. 71): incide sobre operações com bens materiais ou imateriais, inclusive direitos, ou com serviços. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
-> - *FCC 2026, SEFAZ-SP* (p. 75): neutralidade, legislação única, alíquota própria por lei específica e cobrança pela **soma** das alíquotas do Estado e do Município de destino. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
-> - *FCC 2026* (p. 78): o IBS é fiscalizado, lançado e cobrado pelas administrações tributárias e procuradorias de cada ente, não só pelo Comitê. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]] · [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
-> - *FCC 2026* (p. 79): **sem** incentivos ou benefícios fiscais, salvo as hipóteses da própria CF. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
-> - *CEBRASPE 2026, SEFAZ-RN* (p. 82): competência compartilhada, com a capacidade ativa exercida de forma integrada. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
-> - *CEBRASPE 2026, SEFAZ-RN* (p. 83): venda por marketplace de Natal para consumidor de Fortaleza: IBS do Estado e do Município de **destino**, recolhido pela plataforma como responsável (LC 214). → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
-> - *FUNDATEC 2025, Pref. Porto Alegre* (p. 60): é incorreto dizer que o IBS tem alíquota **única** nacional. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
-> - *Legalle 2025, Pref. Igrejinha* (p. 68): o IBS substitui o ISS (não todos os impostos municipais), é compartilhado e alcança bens imateriais. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
-> - *CEBRASPE 2025* (p. 84): incide sobre bens materiais ou imateriais, inclusive direitos, ou serviços. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
-> - *CEBRASPE 2024, CM Maceió* (p. 108): lei complementar institui o IBS, cobrado pela soma das alíquotas do Estado e do Município de destino. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
-> - *CEBRASPE 2024, MPO* (p. 108): a reforma simplifica a cobrança dos tributos dos três níveis. → [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS|art. 156-A]]
->
-> **Lei complementar, lei ordinária, sujeito passivo e crédito**
-> - **FGV 2025, CAGE-RS** (p. 93): a EC 132 prevê incidência **monofásica** e regimes diferenciados; a alíquota da CBS **não** é fixada por lei complementar (V – V – F). → [[P2 - Reforma Tributária#Art. 156-A, § 6º: regimes específicos de tributação|art. 156-A, § 6º]] · [[P2 - Reforma Tributária#CBS (art. 195, V e §§ 15 a 18)|CBS]]
-> - **FGV 2024, SMF Cuiabá** (p. 107): a alíquota da **CBS** pode ser fixada por **lei ordinária**. → [[P2 - Reforma Tributária#CBS (art. 195, V e §§ 15 a 18)|CBS]]
-> - **FGV 2024, SMF Cuiabá** (p. 97): lei complementar pode fazer sujeito passivo quem concorre para a operação, **ainda que residente no exterior**. → [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar|art. 156-A, § 5º]]
-> - *FCC 2026, SEFAZ-SP* (p. 69): lei complementar pode condicionar o crédito ao **efetivo recolhimento** na aquisição, desde que o adquirente possa recolher. → [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar|art. 156-A, § 5º]]
-> - *FUNDATEC 2025, Pref. Porto Alegre* (p. 89): **não** cabe à lei complementar fixar a alíquota de referência (é do Senado). → [[P2 - Reforma Tributária#Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback|alíquotas de referência]]
->
-> **Regimes diferenciados e Simples Nacional**
-> - **FGV 2024, Pref. Cuiabá** (PDF 19, p. 44): a "incorreta" é a redução de **100%** para produto agropecuário *in natura*: a EC 132 prevê **60%**. → [[P2 - Reforma Tributária#Cesta Básica Nacional e regimes diferenciados (EC 132, arts. 8º e 9º)|regimes diferenciados]]
-> - **FGV 2024, Pref. Cuiabá** (PDF 19, p. 45): alimentos para consumo humano têm redução de **60%**. → [[P2 - Reforma Tributária#Cesta Básica Nacional e regimes diferenciados (EC 132, arts. 8º e 9º)|regimes diferenciados]]
-> - **FGV 2024, SMF Cuiabá** (p. 100): o adquirente não optante pelo Simples pode apropriar créditos de IBS e CBS sobre o que compra do optante. → [[P2 - Reforma Tributária#Não cumulatividade: Simples, alíquota reduzida, falência e devolução (art. 47, §§ 9º a 13)|Simples]]
-> - *CEBRASPE 2025, SEFAZ-SE* (p. 86): lei complementar desonera a compra de **bens de capital**, inclusive com redução de 100%. → [[P2 - Reforma Tributária#Desoneração da aquisição de bens de capital (arts. 108 a 111)|bens de capital]]
-> - *FUNDATEC 2025, Pref. Porto Alegre* (p. 95): serviços de **ICT sem fins lucrativos** podem ter redução de 100%. → [[P2 - Reforma Tributária#Cesta Básica Nacional e regimes diferenciados (EC 132, arts. 8º e 9º)|regimes diferenciados]]
->
-> **Alíquotas de referência, cashback e imunidades**
-> - **FGV 2024, Pref. Cuiabá** (p. 65): a "incorreta" diz que a alíquota de referência é a mesma para todos os entes: o Senado fixa uma **para cada esfera**. → [[P2 - Reforma Tributária#Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback|alíquotas de referência]]
-> - **FGV 2024, Pref. Cuiabá** (p. 67): a "incorreta" diz que a **devolução** do IBS entra na base do FPM. → [[P2 - Reforma Tributária#Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback|cashback]]
-> - *FUNDATEC 2025, Pref. Porto Alegre* (p. 90): o **Senado** fixa a alíquota de referência de cada esfera, aplicada se o ente não fixar a sua. → [[P2 - Reforma Tributária#Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback|alíquotas de referência]]
-> - *CEBRASPE 2025* (p. 93): IBS e CBS têm as **mesmas imunidades**. → [[P2 - Reforma Tributária#Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback|imunidades]]
->
-> **Comitê Gestor do IBS (art. 156-B)**
-> - **FGV 2025** (p. 92): o Presidente pode ser **convocado** pelo Congresso e comissões; o **STJ** julga conflitos entre entes e Comitê; entidade pública sob regime especial, com independência (I, II e III). → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]] · [[P2 - Reforma Tributária#Arts. 43 (§ 4º), 50 e 105, I, j (CF, EC 132)|arts. 50 e 105]]
-> - **FGV 2024, Pref. Cuiabá** (p. 62): o Comitê **arrecada** e **distribui** o produto entre os entes. → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
-> - **FGV 2024, Pref. Cuiabá** (p. 64): independência técnica, administrativa, orçamentária e financeira (V); deliberação **não** é por maioria simples e o controle externo é dos entes, não da União (V – F – F). → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
-> - **FGV 2024, SMF Cuiabá** (p. 101): cabe ao Comitê efetuar as **compensações**. → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
-> - **FGV 2024, SMF Cuiabá** (p. 102): **alternância** na presidência entre Estados e Municípios. → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
-> - **FGV 2024, SMF Cuiabá** (p. 104): o **STJ** resolve os conflitos entre entes e o Comitê. → [[P2 - Reforma Tributária#Arts. 43 (§ 4º), 50 e 105, I, j (CF, EC 132)|art. 105, I, j]]
-> - **FGV 2024, SMF Cuiabá** (p. 104): comissões da Câmara podem **convocar** o Presidente do Comitê. → [[P2 - Reforma Tributária#Arts. 43 (§ 4º), 50 e 105, I, j (CF, EC 132)|art. 50]]
-> - *FCC 2026, SEFAZ-SP* (p. 73): o Comitê edita o regulamento único, uniformiza a interpretação e decide o contencioso administrativo. → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
-> - *FCC 2026, SEFAZ-SP* (p. 76): antes de distribuir, o Comitê **retém** o saldo de créditos não compensados nem ressarcidos. → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
-> - *FCC 2026* (p. 80): o Comitê não flexibiliza a anterioridade, e Estados e Municípios observam a anterioridade de exercício (I e III). → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
-> - *CEBRASPE 2025, SEFAZ-SE* (p. 87): só o item I certo: entidade pública sob regime especial, com independência. → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
-> - *FCC 2024, Pref. Jaboatão* (p. 109): o Comitê **distribui** a arrecadação entre os entes. → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
-> - *FCC 2024, MP-AM* (p. 110): regulamento único, interpretação uniforme e contencioso são do Comitê (I, II e III). → [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS|Comitê Gestor]]
->
-> **IBS × CBS: as mesmas regras (art. 149-B)**
-> - **FGV 2024, SMF Cuiabá** (p. 99): IBS e CBS têm as mesmas regras de fato gerador, base, não incidência, sujeitos e não cumulatividade, mas **não** as mesmas alíquotas (F – F – F). → [[P2 - Reforma Tributária#Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)|art. 149-B]]
-> - **FGV 2024, SMF Cuiabá** (PDF 19, p. 47): ambos seguem as mesmas regras do art. 149-B. → [[P2 - Reforma Tributária#Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)|art. 149-B]]
-> - **FGV 2024, Pref. Cuiabá** (PDF 19, p. 43): a "errada" diz que a CBS integra a **própria base**: ela não integra. → [[P2 - Reforma Tributária#CBS (art. 195, V e §§ 15 a 18)|CBS]]
-> - **FGV 2024, SMF Cuiabá** (PDF 19, p. 46): a CBS é da **União**, não compartilhada (II e III). → [[P2 - Reforma Tributária#CBS (art. 195, V e §§ 15 a 18)|CBS]]
-> - *FCC 2026, SEFAZ-SP* (p. 72): mesmas regras de fato gerador, base, não incidência, sujeitos passivos e não cumulatividade. → [[P2 - Reforma Tributária#Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)|art. 149-B]]
->
-> **Transição (ADCT)**
-> - **FGV 2024, Pref. Cuiabá** (p. 63): ICMS e ISS extintos a partir de **2033**. → [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)|transição]]
-> - **FGV 2024, Pref. Cuiabá** (p. 66): a arrecadação do IBS em **2026** não observa as vinculações constitucionais. → [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)|transição]]
-> - **FGV 2024, SMF Cuiabá** (p. 106): o Imposto Seletivo é cobrado a partir de **2027**. → [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)|transição]] · [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)|Imposto Seletivo]]
-> - **FGV 2025, CAGE-RS** (p. 94): o IS pode ter o mesmo fato gerador e a mesma base de outros tributos; o IPI zera em 2027 **salvo** a ZFM (item II errado); há contribuição estadual transitória sobre primários e semielaborados (I e III). → [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)|Imposto Seletivo]] · [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)|transição]]
-
 # Imersão Temática: Processo Tributário I
  Ações Judiciais de Iniciativa do Fisco
 
@@ -11025,13 +11038,6 @@ A **eficácia** da medida cautelar fiscal **cessa** (art. 13):
 > - [[#Decadência e prescrição (arts. 173 e 174)]]: prescrição e decadência reconhecidas na cautelar são a exceção do art. 15.
 
 *(Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)*
-
-## Ricardo Alexandre
-- [ ] status [dom:: 3] [peso:: 3]
-
-
-A questão não está perguntando quem pode criar tributo, mas para que serve a repartição constitucional das receitas já arrecadadas. O tema mora nos arts. 157 a 162 da Constituição. A lógica é federativa: **a Constituição distribui parcelas de receita entre União, estados, DF e municípios para dar sustentação financeira à autonomia desses entes e reduzir desequilíbrios regionais.** O próprio art. 161, II, fala em critérios de rateio “**objetivando promover o equilíbrio socioeconômico**” entre estados e entre municípios.
-
 
 ## Jurisprudência em Matéria Tributária
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-10-28

@@ -69,6 +69,36 @@ cssclasses:
 
 # Bloco A:  Teoria da Informação. Dados Abertos. Ciclo de Vida. Governança. Qualidade de Dados, DMBOK
 
+### Fluência em Dados: tipos de dados, atributos e métricas
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Dado × Informação (Pirâmide DIKW)** *(Estratégia RFB · Fluência em Dados, p. 3–4)*: <mark>dados são fatos brutos, discretos e sem significado isolado</mark> (matéria-prima); ao receberem contexto, processamento e propósito, tornam-se **informação**. Cada linha de um *dataset* é uma **instância/tupla/observação**; cada coluna é um **atributo** (*feature*, variável, dimensão). Análise com 1 atributo = **univariada**; 2 = **bivariada**; ≥ 3 = **multivariada** (p. 12–13).
+
+Classificação dos dados quanto à estrutura *(Estratégia RFB · Fluência em Dados, p. 5–11, 33–39)*:
+
+| Tipo | Esquema / Descrição | Exemplos e observações |
+| --- | --- | --- |
+| **Estruturados** | esquema rígido e fixo (linhas e colunas); estrutura descrita de forma **explícita** | tabelas de BDs relacionais, planilhas, Data Warehouses |
+| **Semiestruturados** | marcações/tags flexíveis sem ordem ou esquema fixo; estrutura descrita **implicitamente** | **XML**, **JSON**, **CSV**, HTML, logs de sistemas, NoSQL de documentos |
+| **Não estruturados** | sem esquema predefinido (não descrita implícita nem explicitamente); **maior parte** dos dados corporativos | textos livres, e-mails, PDFs, áudios, vídeos, imagens, redes sociais |
+
+Tipos de atributos *(Estratégia RFB · Fluência em Dados, p. 13–17)*:
+
+| Tipo | Ordem? | Numérico? | Operações matemáticas? | Observação e exemplos |
+| --- | --- | --- | --- | --- |
+| **Nominal (categórico)** | não | não | não | rótulos sem hierarquia (cor dos olhos, estado civil); usa **one-hot encoding** em ML |
+| **Binário (booleano)** | não | não (conceitualmente) | não | caso especial do nominal com 2 estados (`0/1`, sim/não); `1` indica presença, não grandeza |
+| **Ordinal** | sim | não (conceitualmente) | limitadas | há progressão sem distância uniforme entre graus (escolaridade; ruim/regular/bom/excelente) |
+| **Numérico discreto** | sim | sim | sim | valores contáveis/separados (nº de filhos, calçado 8,0/8,5/9,0 — pode ter decimal se enumerável) |
+| **Numérico contínuo** | sim | sim | sim | medições em intervalo real com granularidade potencialmente infinita (altura, peso, temperatura) |
+
+- **Atributos de fluência de dados (conjunto enxuto)** *(p. 20)*: precisão, pontualidade, confiabilidade, relevância, escalabilidade, custo/benefício, qualidade, validade, segurança e robustez. (Os 8 atributos centrais de um *dataset* — relevância, cobertura, profundidade, custo, história, frequência, processamento e custo de aquisição — já constam no item 1.6; o PDF lista ainda amplitude, tempo de publicação, estruturação, qualidade, tendência/viés, disponibilidade, originalidade, tecnologia, *trial*, legalidade/ética, portfólio/ortogonalidade, tipo/frequência de investimento e custo de análise, p. 18–19.)
+- **Boas métricas organizacionais** *(p. 23–26)*: baseadas em dados confiáveis, transparentes (número/percentual + unidade de medida), interpretação comum e acionáveis. Princípios: escolher **poucas métricas-chave** (3 a 5), alinhar à missão/visão, conectar à contribuição individual, usar tendências/comparações/benchmarks, aplicar o **teste de responsabilidade** (permite responsabilizar objetivamente), evitar **silos** e **métricas de autopromoção**, analisar outliers sem comprometer a utilidade prática e praticar o **descarte consciente** de indicadores obsoletos.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#-  3 Ciclo de Vida dos Dados: coleta, armazenamento, processamento, compartilhamento, retenção e descarte.]]: item 1.6 traz a tabela de atributos de dados e item 1.4 traz transformação/codificação (*one-hot encoding*).
+> - [[P2 - Fluência de Dados CD#- Análise Exploratória de Dados (AED) — variáveis qualitativas e quantitativas]]: classifica as variáveis em qualitativas e quantitativas na análise exploratória.
+
 ## - 2 Dados Abertos: princípios (abertos por padrão, acessíveis, reutilizáveis), transparência governamental e interoperabilidade.
 - [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-12
 
@@ -264,36 +294,6 @@ Na maioria dos casos, as atividades se concentram em alguns, senão todos, deste
 
 Erro que cometi: não percebi o reducionismo do enunciado.
 
-
-### Fluência em Dados: tipos de dados, atributos e métricas
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Dado × Informação (Pirâmide DIKW)** *(Estratégia RFB · Fluência em Dados, p. 3–4)*: <mark>dados são fatos brutos, discretos e sem significado isolado</mark> (matéria-prima); ao receberem contexto, processamento e propósito, tornam-se **informação**. Cada linha de um *dataset* é uma **instância/tupla/observação**; cada coluna é um **atributo** (*feature*, variável, dimensão). Análise com 1 atributo = **univariada**; 2 = **bivariada**; ≥ 3 = **multivariada** (p. 12–13).
-
-Classificação dos dados quanto à estrutura *(Estratégia RFB · Fluência em Dados, p. 5–11, 33–39)*:
-
-| Tipo | Esquema / Descrição | Exemplos e observações |
-| --- | --- | --- |
-| **Estruturados** | esquema rígido e fixo (linhas e colunas); estrutura descrita de forma **explícita** | tabelas de BDs relacionais, planilhas, Data Warehouses |
-| **Semiestruturados** | marcações/tags flexíveis sem ordem ou esquema fixo; estrutura descrita **implicitamente** | **XML**, **JSON**, **CSV**, HTML, logs de sistemas, NoSQL de documentos |
-| **Não estruturados** | sem esquema predefinido (não descrita implícita nem explicitamente); **maior parte** dos dados corporativos | textos livres, e-mails, PDFs, áudios, vídeos, imagens, redes sociais |
-
-Tipos de atributos *(Estratégia RFB · Fluência em Dados, p. 13–17)*:
-
-| Tipo | Ordem? | Numérico? | Operações matemáticas? | Observação e exemplos |
-| --- | --- | --- | --- | --- |
-| **Nominal (categórico)** | não | não | não | rótulos sem hierarquia (cor dos olhos, estado civil); usa **one-hot encoding** em ML |
-| **Binário (booleano)** | não | não (conceitualmente) | não | caso especial do nominal com 2 estados (`0/1`, sim/não); `1` indica presença, não grandeza |
-| **Ordinal** | sim | não (conceitualmente) | limitadas | há progressão sem distância uniforme entre graus (escolaridade; ruim/regular/bom/excelente) |
-| **Numérico discreto** | sim | sim | sim | valores contáveis/separados (nº de filhos, calçado 8,0/8,5/9,0 — pode ter decimal se enumerável) |
-| **Numérico contínuo** | sim | sim | sim | medições em intervalo real com granularidade potencialmente infinita (altura, peso, temperatura) |
-
-- **Atributos de fluência de dados (conjunto enxuto)** *(p. 20)*: precisão, pontualidade, confiabilidade, relevância, escalabilidade, custo/benefício, qualidade, validade, segurança e robustez. (Os 8 atributos centrais de um *dataset* — relevância, cobertura, profundidade, custo, história, frequência, processamento e custo de aquisição — já constam no item 1.6; o PDF lista ainda amplitude, tempo de publicação, estruturação, qualidade, tendência/viés, disponibilidade, originalidade, tecnologia, *trial*, legalidade/ética, portfólio/ortogonalidade, tipo/frequência de investimento e custo de análise, p. 18–19.)
-- **Boas métricas organizacionais** *(p. 23–26)*: baseadas em dados confiáveis, transparentes (número/percentual + unidade de medida), interpretação comum e acionáveis. Princípios: escolher **poucas métricas-chave** (3 a 5), alinhar à missão/visão, conectar à contribuição individual, usar tendências/comparações/benchmarks, aplicar o **teste de responsabilidade** (permite responsabilizar objetivamente), evitar **silos** e **métricas de autopromoção**, analisar outliers sem comprometer a utilidade prática e praticar o **descarte consciente** de indicadores obsoletos.
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#-  3 Ciclo de Vida dos Dados: coleta, armazenamento, processamento, compartilhamento, retenção e descarte.]]: item 1.6 traz a tabela de atributos de dados e item 1.4 traz transformação/codificação (*one-hot encoding*).
-> - [[P2 - Fluência de Dados CD#- Análise Exploratória de Dados (AED) — variáveis qualitativas e quantitativas]]: classifica as variáveis em qualitativas e quantitativas na análise exploratória.
 
 ### Governança × Gestão, papéis, documentos e modelos operacionais
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -535,6 +535,17 @@ Comparativo entre os três tipos de dados corporativos no DMBOK *(Estratégia RF
 **Transformação –** Normalização e agregação dos dados.
 **Redução -** Tenta reduzir o volume de dados sem provocar grandes alterações no resultado. Compressão de atributos e redução do número de dados.
 <mark style="background:rgba(240, 200, 0, 0.2)">Discretização</mark> – Faz parte do processo de redução, mas tem papel importante, especialmente com dados numéricos. <font color="#ff0000">Visa estabelecer valores discretos para variáveis contínuas.</font>
+
+## - Análise Exploratória de Dados (AED) — variáveis qualitativas e quantitativas
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
+
+Na classificação de variáveis em AED, os valores não numéricos são **qualitativos**, subdivididos em:
+
+- **nominais** — categorias sem ordem (ex.: raça, cor);
+- **ordinais** — categorias com ordem (ex.: tamanho de roupa, classe social).
+
+⚠️ **Discreta não é subtipo de qualitativa** — é classificação de variável **quantitativa** (valores inteiros e contáveis). O erro clássico de banca troca "nominal" por "discreta" dentro da árvore de variáveis qualitativas.
+
 ## Data Mining: fases do KDD (Knowledge Discovery in Databases)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
@@ -781,80 +792,6 @@ O item está correto e faz uma interpretação perfeita dos coeficientes da equa
     - Portanto, espera-se um aumento de **8 sacas** na produção. A afirmação também está correta neste ponto
 
 
-## Detecção de Anomalias: tipos e classificação
-- [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-12
-
-**A ideia em uma frase:** anomalia é o dado que <mark style="background:#fff88f">destoa do restante</mark>, sozinho, dentro de um contexto ou em conjunto.
-
-Duas categorias de anomalias, por origem: <mark style="background:#fff88f">não intencionais</mark> (desvio da norma por erro ou ruído na coleta — sensor defeituoso, erro humano) e <mark style="background:#fff88f">intencionais</mark> (desvio por ação ou evento real, ex.: pico de vendas em época festiva).
-
-Três subtipos, por escopo (podem ser intencionais ou não intencionais):
-- **Pontuais** (outliers globais) — ponto individual muito fora do restante do conjunto. Ex.: saque bancário muito acima do padrão do usuário.
-- **Contextuais** — não são outliers isolados, mas destoam dentro de um contexto específico (hora do dia, local). Ex.: pico de consumo de energia ao meio-dia, quando a casa costuma estar vazia.
-- **Coletivas** — um conjunto de instâncias que, juntas, destoam da norma, mesmo com cada instância parecendo normal isoladamente. Ex.: aumento simultâneo de tráfego de rede vindo de vários IPs.
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q34 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Detecção de anomalias como classificação; a certa é "(D) classificação binária – falso negativo – falso positivo."
-> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q34]]
-
-> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
-> - FGV, AgSUS 2025 → pontuais = valores discrepantes individuais; coletivas = grupos de dados; não intencionais = erro ou ruído; contextuais = dependem do contexto (gab. B, 2–4–1–3) (ML, p. 177–178).
-
-### Outliers: identificação e tratamento
-- [ ] status [dom:: 1] [peso:: 3]
-
-**Outliers** são observações com comportamento significativamente diferente do padrão predominante; podem representar **erro, evento raro ou informação legítima e relevante** (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 2).
-
-| Técnica | Ideia central |
-| --- | --- |
-| **Distância de Mahalanobis** | <mark style="background:#fff88f">Considera estrutura de variância e covariância</mark>; útil em dados multivariados. |
-| **Modelos probabilísticos** | Podem identificar observações de baixa probabilidade sob o modelo estimado. |
-| **Transformações** | <mark style="background:#fff88f">Podem reduzir assimetria e influência de valores extremos</mark>, mas <span class="g-cond">não significam necessariamente</span> "remover definitivamente" outliers (pp. 2-3). |
-
-⚠️ <mark style="background:#fff88f">OUTLIER ≠ ERRO obrigatoriamente.</mark> Primeiro identifique a causa; depois decida se deve **tratar, transformar, manter ou excluir** (p. 3).
-
-> [!tip]- Lupa: o que cada técnica quer dizer na prática
-> **Mahalanobis.** Mede "quão longe do normal" um ponto está quando há **várias variáveis juntas** que se relacionam.
-> - *Variância* = quanto cada variável se espalha sozinha. *Covariância* = como as variáveis se movem juntas.
-> - Exemplo ilustrativo (sem lastro): média do grupo 1,70 m e 70 kg, e altura e peso andam juntos.
->
-> | Pessoa | Altura | Peso | Estranho? |
-> | --- | --- | --- | --- |
-> | A | 1,90 m | 90 kg | **Não**: alto e pesado combina. |
-> | B | 1,50 m | 90 kg | **Sim**: baixo e pesado foge do padrão conjunto. |
->
-> - Distância euclidiana: A e B ficam quase à mesma distância da média, porque olha cada variável separada.
-> - Mahalanobis: A fica perto e B longe, porque desconta a relação entre as variáveis.
-> - **Para a prova:** serve para outliers **multivariados**, que só aparecem olhando as variáveis em conjunto; cada valor isolado pode parecer normal.
->
-> **Modelos probabilísticos.** Ajusta-se um modelo (ex.: distribuição normal) e marca-se como suspeito o que ele considera muito improvável.
->
-> **Transformações.** Aplicar uma função (ex.: logaritmo) para reduzir a influência de valores gigantes. Exemplo ilustrativo (sem lastro): rendas de 2 mil, 3 mil e 5 milhões; com o log, os 5 milhões deixam de dominar a escala. O outlier **continua nos dados**. Pegadinha: dizer que transformar é "remover definitivamente" o outlier está errado.
->
-> **Mahalanobis, em figura:**
-> ![[mahalanobis.svg]]
->
-> **GMM (mistura de gaussianas), em figura:** modelo probabilístico que ajusta vários "sinos"; o que cai onde a densidade é quase zero é suspeito. O item da FGV (TCE-PI 2025) que diz "GMM só considera gaussianas" foi dado como verdadeiro pelo TEC, **sem fonte confirmada no cofre**.
-> ![[gmm-outliers.svg]]
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — as anomalias pontuais, contextuais e coletivas; aqui entram as técnicas e a regra de decidir pela causa. O quadro de transformação do Bloco A tem a linha "Remoção de Outliers".
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 18)
-> - FGV, TJ-SE 2023 → para verificar anomalias que impediam resultados compreensíveis, a técnica é a detecção de outlier (gab. B) (p. 116).
-
-## Espaço Latente
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-12
-
-Representação abstrata e compactada dos dados, usada por algoritmos de aprendizado de máquina em vez das informações brutas e de alta dimensionalidade (ex.: cada pixel de uma imagem) — foca nas características essenciais, descobrindo padrões e relações ocultas.
-
-## LSTM (Long Short-Term Memory)
-- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-12
-
-Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos arbitrários — adequada para classificar, processar e prever séries temporais com gaps de duração desconhecida. A insensibilidade ao comprimento do gap dá vantagem à LSTM sobre RNNs tradicionais ("vanilla"), Modelos Ocultos de Markov (MOM) e outros métodos de aprendizado de sequências.
-
-
 ## Aprendizado de máquina: tipos de aprendizado e tipos de problema
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 5]
 
@@ -1081,6 +1018,69 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — o DBSCAN é um dos jeitos de apontar ruído e outliers.
+
+## Detecção de Anomalias: tipos e classificação
+- [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-12
+
+**A ideia em uma frase:** anomalia é o dado que <mark style="background:#fff88f">destoa do restante</mark>, sozinho, dentro de um contexto ou em conjunto.
+
+Duas categorias de anomalias, por origem: <mark style="background:#fff88f">não intencionais</mark> (desvio da norma por erro ou ruído na coleta — sensor defeituoso, erro humano) e <mark style="background:#fff88f">intencionais</mark> (desvio por ação ou evento real, ex.: pico de vendas em época festiva).
+
+Três subtipos, por escopo (podem ser intencionais ou não intencionais):
+- **Pontuais** (outliers globais) — ponto individual muito fora do restante do conjunto. Ex.: saque bancário muito acima do padrão do usuário.
+- **Contextuais** — não são outliers isolados, mas destoam dentro de um contexto específico (hora do dia, local). Ex.: pico de consumo de energia ao meio-dia, quando a casa costuma estar vazia.
+- **Coletivas** — um conjunto de instâncias que, juntas, destoam da norma, mesmo com cada instância parecendo normal isoladamente. Ex.: aumento simultâneo de tráfego de rede vindo de vários IPs.
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q34 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Detecção de anomalias como classificação; a certa é "(D) classificação binária – falso negativo – falso positivo."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q34]]
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - FGV, AgSUS 2025 → pontuais = valores discrepantes individuais; coletivas = grupos de dados; não intencionais = erro ou ruído; contextuais = dependem do contexto (gab. B, 2–4–1–3) (ML, p. 177–178).
+
+### Outliers: identificação e tratamento
+- [ ] status [dom:: 1] [peso:: 3]
+
+**Outliers** são observações com comportamento significativamente diferente do padrão predominante; podem representar **erro, evento raro ou informação legítima e relevante** (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 2).
+
+| Técnica | Ideia central |
+| --- | --- |
+| **Distância de Mahalanobis** | <mark style="background:#fff88f">Considera estrutura de variância e covariância</mark>; útil em dados multivariados. |
+| **Modelos probabilísticos** | Podem identificar observações de baixa probabilidade sob o modelo estimado. |
+| **Transformações** | <mark style="background:#fff88f">Podem reduzir assimetria e influência de valores extremos</mark>, mas <span class="g-cond">não significam necessariamente</span> "remover definitivamente" outliers (pp. 2-3). |
+
+⚠️ <mark style="background:#fff88f">OUTLIER ≠ ERRO obrigatoriamente.</mark> Primeiro identifique a causa; depois decida se deve **tratar, transformar, manter ou excluir** (p. 3).
+
+> [!tip]- Lupa: o que cada técnica quer dizer na prática
+> **Mahalanobis.** Mede "quão longe do normal" um ponto está quando há **várias variáveis juntas** que se relacionam.
+> - *Variância* = quanto cada variável se espalha sozinha. *Covariância* = como as variáveis se movem juntas.
+> - Exemplo ilustrativo (sem lastro): média do grupo 1,70 m e 70 kg, e altura e peso andam juntos.
+>
+> | Pessoa | Altura | Peso | Estranho? |
+> | --- | --- | --- | --- |
+> | A | 1,90 m | 90 kg | **Não**: alto e pesado combina. |
+> | B | 1,50 m | 90 kg | **Sim**: baixo e pesado foge do padrão conjunto. |
+>
+> - Distância euclidiana: A e B ficam quase à mesma distância da média, porque olha cada variável separada.
+> - Mahalanobis: A fica perto e B longe, porque desconta a relação entre as variáveis.
+> - **Para a prova:** serve para outliers **multivariados**, que só aparecem olhando as variáveis em conjunto; cada valor isolado pode parecer normal.
+>
+> **Modelos probabilísticos.** Ajusta-se um modelo (ex.: distribuição normal) e marca-se como suspeito o que ele considera muito improvável.
+>
+> **Transformações.** Aplicar uma função (ex.: logaritmo) para reduzir a influência de valores gigantes. Exemplo ilustrativo (sem lastro): rendas de 2 mil, 3 mil e 5 milhões; com o log, os 5 milhões deixam de dominar a escala. O outlier **continua nos dados**. Pegadinha: dizer que transformar é "remover definitivamente" o outlier está errado.
+>
+> **Mahalanobis, em figura:**
+> ![[mahalanobis.svg]]
+>
+> **GMM (mistura de gaussianas), em figura:** modelo probabilístico que ajusta vários "sinos"; o que cai onde a densidade é quase zero é suspeito. O item da FGV (TCE-PI 2025) que diz "GMM só considera gaussianas" foi dado como verdadeiro pelo TEC, **sem fonte confirmada no cofre**.
+> ![[gmm-outliers.svg]]
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — as anomalias pontuais, contextuais e coletivas; aqui entram as técnicas e a regra de decidir pela causa. O quadro de transformação do Bloco A tem a linha "Remoção de Outliers".
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 18)
+> - FGV, TJ-SE 2023 → para verificar anomalias que impediam resultados compreensíveis, a técnica é a detecção de outlier (gab. B) (p. 116).
 
 ## Regras de Associação: Apriori e FP-Growth
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1380,6 +1380,17 @@ Mnemônico do bizu: <mark style="background:#fff88f">TRANSFER LEARNING → não 
 > - [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]]: a rede neural como um dos classificadores.
 
 
+## Espaço Latente
+- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-12
+
+Representação abstrata e compactada dos dados, usada por algoritmos de aprendizado de máquina em vez das informações brutas e de alta dimensionalidade (ex.: cada pixel de uma imagem) — foca nas características essenciais, descobrindo padrões e relações ocultas.
+
+## LSTM (Long Short-Term Memory)
+- [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-12
+
+Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos arbitrários — adequada para classificar, processar e prever séries temporais com gaps de duração desconhecida. A insensibilidade ao comprimento do gap dá vantagem à LSTM sobre RNNs tradicionais ("vanilla"), Modelos Ocultos de Markov (MOM) e outros métodos de aprendizado de sequências.
+
+
 # Bloco D: PLN, IA e LLMs
 
 ## Conceitos Iniciais e Gerais de IA
@@ -1504,6 +1515,384 @@ O PDF cita ainda o deliberativo (planejamento simbólico), o híbrido (reativo +
 
 > [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
 > - FGV, TCE-PE 2025 → agentes baseados em **utilidade** comparam alternativas e escolhem a ação que maximiza uma função numérica; o reativo simples não guarda histórico (gab. C) (IA, p. 198).
+
+## Processamento de Linguagem Natural e LLMs
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
+
+**A ideia em uma frase:** LLMs são modelos de linguagem que <mark style="background:#fff88f">representam palavras por vetores</mark> e, com a atenção do Transformer, mantêm o contexto para compreender e gerar texto.
+
+LLMs avançaram o PLN e se tornaram acessíveis via interfaces como ChatGPT (GPT-3/GPT-4). Outros exemplos: <u><mark style="background:rgba(255,0,0,0.25)">Llama, e os codificadores bidirecionais BERT e RoBERTa</mark></u>.
+GPT-3 (OpenAI, 2020): 175 bilhões de parâmetros — ficou famoso por gerar texto preciso a partir de entradas no ChatGPT.
+Aplicações: responder perguntas, redigir textos, traduzir, resumir documentos, gerar código, chatbots e assistentes digitais — qualquer tarefa de geração ou compreensão de texto.
+
+**Incorporações de palavras (word embeddings):** os LLMs representam as palavras por <mark style="background:#fff88f">vetores multidimensionais</mark>, de modo que palavras com significados contextuais semelhantes ou com outras relações fiquem **próximas entre si no espaço vetorial**. Com isso, os transformadores pré-processam o texto como representações numéricas por meio do **codificador** e entendem o contexto de palavras e frases de significado semelhante, bem como outras relações entre palavras, como partes do discurso. Os LLMs aplicam esse conhecimento da linguagem por meio do **decodificador** para produzir um resultado exclusivo. Item que descreve isso foi dado como CORRETO.
+
+**Complementos do curso RFB** *(Estratégia RFB · IA, p. 138; ML, p. 163)*
+
+- O **Transformer** é a base dos LLMs: <mark>dispensa recorrência e convolução</mark>, usa **atenção** (multi-head) e processa a sequência **em paralelo**, com codificação de posição dos tokens. É o que permite manter o contexto em diálogos longos.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q75 (gab. A · oficial)
+> **Trecho usado:** o PLN permite que computadores "compreendam, interpretem, analisem e gerem linguagem humana", em **texto e fala**, inclusive em recuperação de informações e assistentes virtuais (I e IV certas; II reduz a tradução; III exclui a voz).
+> **Como cobrou:** conceito — Processamento de linguagem natural; a certa é "(A) I e IV, apenas."
+> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q75]]
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - FGV, TCE-PE 2025 → V–V–V: LLMs fazem inferências, traduzem, resumem e geram código; exemplos GPT, Llama, BERT e RoBERTa; servem à IA generativa (gab. C) (IA, p. 199).
+> - FGV, TCE-PE 2025 → LLMs usam **vetores multidimensionais** (incorporações de palavras), não uma tabela numérica fixa nem processamento sequencial (gab. D) (IA, p. 202).
+> - FGV, MACAEPREV 2024 → coerência em conversas longas: **mecanismo de atenção** (mais parâmetros, BPE e fine-tuning não rotulado são distratores) (gab. C) (IA, p. 202).
+
+### Conceitos básicos, níveis de análise e sumarização
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+**Processamento de Linguagem Natural (PLN)** é a área da inteligência artificial que combina linguística, estatística, aprendizado de máquina e ciência da computação para permitir que computadores <mark>compreendam, interpretem, analisem e gerem linguagem humana</mark> de forma automática — em **texto e fala** (incluindo sistemas de recuperação de informações, assistentes virtuais, tradução, sumarização, classificação e reconhecimento de voz) *(Estratégia RFB · PLN, p. 6, 17, 110–111)*.
+
+- **Paradigmas de PLN:** <mark>Simbólico</mark> (regras, gramáticas e conhecimento explícito) e <mark>Neural</mark> (redes neurais e aprendizado profundo) *(p. 100)*.
+- **Conceitos de IA Clássica cobrados junto a PLN** *(p. 7)*:
+  - **Motor de Inferência:** núcleo dos Sistemas Especialistas; aplica regras lógicas à base de conhecimento (fatos) para deduzir novas informações.
+  - **Lógica Nebulosa (Fuzzy Logic):** admite <mark>graus de pertinência contínuos entre 0 e 1</mark> (não apenas 0 ou 1 como a booleana), lidando com incerteza e conceitos vagos.
+- **Recursos clássicos:** **Árvore de Análise Sintática (*Parse Tree*)** marca classes gramaticais e estrutura da frase para reduzir ambiguidade (p. 10); **Grafo do Conhecimento (*Knowledge Graph*)** armazena fatos e relacionamentos entre entidades para gerar respostas factuais (p. 12–13); **ELIZA** (1964, Joseph Weizenbaum) foi o primeiro chatbot, baseado em regras e palavras-chave (p. 14).
+
+Cinco aspectos da linguagem natural e suas três camadas *(Estratégia RFB · PLN, p. 15)*:
+
+| Camada | Aspecto | Foco |
+| --- | --- | --- |
+| **Som** | **Fonologia** | reconhecimento dos sons que compõem as palavras |
+| **Estrutura** | **Morfologia** | unidades primitivas que compõem as palavras (**morfema** = menor unidade dotada de significado, p. 105–106) |
+| **Estrutura** | **Sintaxe** | estrutura da frase e relação entre palavras segundo regras gramaticais |
+| **Significado** | **Semântica** | significado associado à estrutura sintática; <mark>resolução de ambiguidades</mark> |
+| **Significado** | **Pragmática** | significado mais apropriado ao **contexto** externo (intenção do falante e situação comunicativa) |
+
+Cinco etapas de análise linguística *(p. 16)*: **Pré-processamento** (tokenização) → **Análise Léxica** (morfologia, decomposição morfológica, classes, radicais e flexões — usada para mitigar termos técnicos fora do vocabulário, p. 115–116) → **Análise Sintática** (*parsing*, estrutura formal da sentença) → **Análise Semântica** (sentido e redução de ambiguidades) → **Análise Pragmática** (contexto e significados implícitos).
+
+Cinco etapas da interação humano-máquina por voz *(p. 18)*: **Captação da voz** (microfone converte ondas sonoras em sinais elétricos) → **Reconhecimento de fala** (fala → texto) → **Entendimento de Linguagem Natural (NLU)** (interpreta significado e intenções) → **Geração de Linguagem Natural (NLG)** (gera texto a partir de dados estruturados) → **Síntese de fala (*Text-To-Speech* / TTS)** (converte texto em áudio falado).
+
+Sumarização (geração de resumos) *(p. 17–18)*:
+
+| Tipo | Como opera |
+| --- | --- |
+| <mark>**Sumarização Extrativa**</mark> | seleciona e copia frases ou trechos mais importantes do texto original sem reescrever (subconjunto do texto) |
+| <mark>**Sumarização Abstrativa**</mark> | interpreta o texto e **reescreve** com novas palavras, mantendo coesão e podendo alterar o tom (ex.: linguagem jurídica para coloquial) |
+
+> [!tip]- Lupa: níveis de análise linguística e sumarização
+> **A ideia em uma frase:** cada camada sobe um degrau — do som/forma da palavra (léxica) para a estrutura da frase (sintática), o sentido (semântica) e o contexto externo (pragmática).
+>
+> **O passo a passo:**
+> 1. Quebra em morfemas/radicais ou termos técnicos fora do vocabulário → **Análise Léxica** (decomposição morfológica).
+> 2. Estrutura gramatical da frase (*parsing*) → **Análise Sintática**.
+> 3. Resolver ambiguidade de sentido em prompts ou frases → **Análise Semântica**.
+> 4. Intenção implícita e situação comunicativa → **Análise Pragmática**.
+> 5. Resumo que só recorta frases originais = **extrativa**; resumo que reescreve em outro estilo = **abstrativa**.
+>
+> **O erro clássico:** dizer que tradução é "a tarefa principal" do PLN, que PLN não atua em processamento de voz (AFRFB 2023), ou confundir análise sintática com decomposição morfológica (CGU 2022).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
+> - FGV, AFRFB 2023 (Q75) → I e IV certas: PLN envolve compreensão e geração e é aplicado em recuperação de informações e assistentes virtuais; tradução não é "a tarefa principal" e PLN atua em voz (gab. A) (PLN, p. 110–111).
+> - FGV, ATRFB 2023 → resolver ambiguidades em chatbots baseados em prompts textuais: **Análise Semântica** (gab. D) (PLN, p. 110).
+> - FGV, TCE-GO 2024 → paradigmas de PLN: **Neural e Simbólico** (gab. A) (PLN, p. 100).
+> - FGV, TRF-1 2024 → gerar resumos de sentenças em linguagem coloquial mantendo coerência e coesão: **sumarização abstrativa** (gab. D) (PLN, p. 106–107).
+> - FGV, TRF-1 2024 → menor unidade dotada de significado em uma língua: **morfema** (gab. C) (PLN, p. 105–106).
+> - FGV, CGU 2022 → mitigar termos técnicos fora do vocabulário (OOV) em busca biomédica: **decomposição morfológica** no estágio de **análise léxica** (gab. C) (PLN, p. 115–116).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]]: a IA simbólica (regras/sistemas especialistas) e a IA moderna que fundamentam os paradigmas de PLN.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q62 (gab. D · oficial)
+> **Trecho usado:** "Significado | Semântica | significado associado à estrutura sintática; resolução de ambiguidades"
+> **Como cobrou:** conceito — PLN/NLP: Análise Semântica trata de significado e resolução de ambiguidades
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q62]]
+
+### Pré-processamento, POS Tagging e NER
+- [ ] status [dom:: 0] [peso:: 2]
+
+O **pré-processamento** abstrai e normaliza texto bruto (estrutura e vocabulário) para remover ruídos e gerar uma representação estruturada e manipulável *(Estratégia RFB · PLN, p. 19–21)*.
+
+- **Técnicas de normalização e limpeza** *(p. 21)*: remoção de espaços/pontuação duplicados, acentuação, caracteres especiais/emojis, contrações e tags HTML/CSS/JS/URLs; transformação em minúsculas (⚠️ **exceto** quando se pretende extrair nomes e locais); numerais por extenso → números; substituição de valores pelo tipo (`R$50 → Dinheiro`); padronização de siglas, abreviações, datas e CPF; correção ortográfica; remoção de variações de gênero/tempo/grau/número; substituição de palavras raras por sinônimos comuns.
+- **Análise lexical (tokenização)** *(p. 22, 100–101, 107–108)*: separa o texto em unidades linguísticas mínimas (**tokens** — palavras, subpalavras ou sinais), eliminando pontuação/caracteres desnecessários; diferente de **sentenciação** (que separa frases). Idiomas sem espaço entre palavras (ex.: tailandês) exigem regras léxicas e morfológicas adicionais.
+- **Erros clássicos do Stemming** *(p. 23–24)*: como aplica corte heurístico de terminações sem analisar contexto ou morfologia completa, sofre dois erros opostos:
+  - <mark>**Over-stemming** (excesso de corte)</mark>: corta demais e reduz palavras de significados distintos ao mesmo radical (**Falso-Positivo**; ex.: *Universidade* e *Universo* → *Univers*).
+  - <mark>**Under-stemming** (falta de corte)</mark>: corta de menos e mantém flexões da mesma palavra em radicais separados (**Falso-Negativo**; ex.: *aluno* e *alunos*).
+- **Lematização** *(p. 24, 103–104)*: **deflexiona** a palavra retirando inflexões até a forma canônica (**lema** — verbos no infinitivo, substantivos/adjetivos no masculino singular) e agrupa sinônimos/formas relacionadas (ex.: *bom*, *melhor*, *ótimo* → *bom*), preservando o significado original.
+
+Etapas de rotulação e extração pós-normalização *(Estratégia RFB · PLN, p. 24–26)*:
+
+| Técnica | O que faz |
+| --- | --- |
+| <mark>**POS Tagging**</mark> (*Part-of-Speech*) | atribui a **classe gramatical** a cada token (ex.: `Cheguei/V ontem/ADV`) |
+| <mark>**NER**</mark> (*Named Entity Recognition*) | identifica e classifica **entidades nomeadas** (pessoas, datas, organizações, locais); apoia a criação de Grafos do Conhecimento |
+| **Resolução de Correferência** | vincula expressões distintas à mesma entidade do mundo real (ex.: pronome *"ele"* → *"João"*) |
+| **Extração de Eventos** | identifica ações/ocorrências específicas (*quem fez o quê com quem*; ex.: aquisição corporativa) |
+| **Extração de Relacionamentos** | identifica vínculos semânticos entre entidades (ex.: *trabalha para*, *localizado em*) |
+
+> [!tip]- Lupa: over/under-stemming e o quinteto de pré-processamento da FGV
+> **A ideia em uma frase:** no stemming, cortar demais mistura sentidos diferentes (over = FP) e cortar de menos separa o que era igual (under = FN); no pipeline, cada etapa tem um verbo-chave fixo.
+>
+> **O passo a passo:**
+> 1. Divide texto em unidades mínimas (palavras/subpalavras) → **Tokenização / Análise lexical**.
+> 2. Corta sufixos até radical aproximado → **Stemming** (radicalização); deflexiona até forma de dicionário preservando sentido → **Lematização**.
+> 3. Atribui classe gramatical → **POS Tagging** (etiquetagem).
+> 4. Localiza pessoas, locais, organizações, datas → **NER**.
+> 5. Analisa estrutura sintática da frase → **Parsing**.
+>
+> **O erro clássico:** trocar **sentenciação** (frases) por **tokenização** (unidades mínimas), marcar **estemização** quando o enunciado fala em *deflexionar retirando inflexões* (TRF-1 2024: **lematização**), ou confundir análise lexical com eliminação de stopwords (Cuiabá 2024).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
+> - FGV, SEDUC-SP 2025 → sequência de lacunas: **Tokenization**, **Stemming**, **POS Tagging**, **NER**, **Parsing** (gab. D) (PLN, p. 99–100).
+> - FGV, CVM 2024 → separar o texto em unidades linguísticas mínimas (14 unidades): **tokenização** (não sentenciação) (gab. B) (PLN, p. 100–101).
+> - FGV, TRF-1 2024 → ferramenta que deflexiona palavras retirando suas inflexões: **lematização** (gab. E) (PLN, p. 103–104).
+> - FGV, Pref. Cuiabá 2024 → **análise lexical** = gerar lista de termos eliminando pontuação e caracteres desnecessários (antes de stopwords e radicalização) (gab. A) (PLN, p. 107–108).
+> - FGV, TJ-MT 2024 → **tokenização** divide o texto em unidades menores (palavras ou subpalavras) (gab. B) (PLN, p. 108–109).
+> - FGV, SEDUC-SP 2023 → stemização reduz ao radical eliminando afixos/sufixos; **lematização preserva o significado original** da palavra (gab. A) (PLN, p. 111–112).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Mineração de Texto (Text Mining)]]: traz a tabela base de tokenização, stopwords, stemming e lematização e a lupa de stemming × lematização.
+
+### Representação de texto: Semântica Vetorial, BoW, TF-IDF e N-Gramas
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Representação de texto (vetorização)** transforma linguagem natural em vetores numéricos para que algoritmos de ML operem sobre eles *(Estratégia RFB · PLN, p. 27)*.
+
+- **Semântica Vetorial e Hipótese Distributiva** *(p. 27–37)*: <mark>palavras que ocorrem em contextos linguísticos semelhantes tendem a ter significados semelhantes</mark> (e documentos com palavras semelhantes têm vetores semelhantes).
+  - **Matriz Termo-Documento:** linhas = termos do vocabulário, colunas = documentos (espaço `|V|`-dimensional).
+  - **Matriz Termo-Termo (Palavra-Contexto):** dimensão `|V| × |V|`; conta coocorrências em uma janela curta (ex.: `±4` palavras ao redor da palavra-alvo).
+  - **Similaridade de Cosseno:** mede quão semelhantes são dois vetores pelo **ângulo** entre eles, resultando em valor de `0` (díspares) a `1` (alinhados/semelhantes).
+- **Bag of Words (BoW)** *(p. 38–41)*: modela o documento como conjunto **não ordenado** de palavras usando apenas a **frequência** de ocorrência. ⚠️ Ignora gramática, ordem das palavras, contexto e relações sinonímicas; gera vetores **esparsos** e sofre com termos muito frequentes (stopwords).
+- **TF-IDF (*Term Frequency – Inverse Document Frequency*)** *(p. 42–43)*: pondera a importância de um termo valorizando sua frequência no documento (`TF`) e **penalizando** termos que aparecem em muitos documentos do corpus (`IDF`):
+  - `TF(t, d) = qtd. de ocorrências do termo t no documento d ÷ total de termos no documento d`
+  - `IDF(N, n) = log(N ÷ n)`, onde `N` = total de documentos e `n` = nº de documentos que contêm o termo `t`
+  - `TF-IDF = TF × IDF` (quanto maior / mais próximo de 1 no exemplo do texto, mais relevante; se o termo aparece em **todos** os documentos, `N/n = 1` → `log(1) = 0` → `TF-IDF = 0`).
+- **N-Gramas** *(p. 45–52, 97–98, 118–119)*: sequências contíguas de `n` palavras ou caracteres (unigrama `n=1`, bigrama `n=2`, trigrama `n=3`). Diferente do BoW, captura **parcialmente a ordem e o contexto local** e permite representar <mark>termos compostos</mark> como unidade única (ex.: *"Ministério Público"*), porém torna a matriz ainda **mais esparsa** (maior dimensionalidade).
+  - **Propriedade e Ordem de Markov** *(p. 50)*: aproxima a probabilidade da próxima palavra olhando apenas as `N−1` palavras anteriores. Regra geral: <mark>um N-grama é um modelo de Markov de ordem `N−1`</mark> (Bigrama `N=2` → 1ª ordem; Trigrama `N=3` → 2ª ordem).
+  - **Underflow numérico** *(p. 50)*: multiplicar muitas probabilidades pequenas entre `0` e `1` pode arredondar para zero; evita-se usando a <mark>soma dos logaritmos</mark> das probabilidades.
+  - **Avaliação de modelos de linguagem** *(p. 50–51)*: **extrínseca** (roda na aplicação real; cara e demorada) × **intrínseca** (independente da aplicação, no conjunto de teste, usando a métrica **perplexidade** — probabilidade inversa normalizada pelo nº de palavras).
+
+> [!tip]- Lupa: cálculo do TF-IDF e pegadinha da ordem de Markov
+> **A ideia em uma frase:** no TF-IDF, termo presente em todos os documentos zera (`log 1 = 0`); nos N-gramas, a ordem de Markov é sempre `N−1` (nunca `N`).
+>
+> **O passo a passo:**
+> 1. **TF-IDF (padrão TCU 2022):** conte o total de palavras de cada documento (`11`) → calcule `TF = ocorrências / 11` → conte em quantos documentos (`n`) o termo aparece de um total `N = 2` → `IDF = log(N/n)` → multiplique `TF × IDF`. Se o termo aparece nos 2 documentos (`Rosas`), `IDF = log(2/2) = 0`, logo a coluna inteira zera.
+> 2. **Ordem de Markov:** Bigrama (`N=2`) olha `1` palavra anterior → **1ª ordem**; Trigrama (`N=3`) olha `2` palavras anteriores → **2ª ordem**.
+> 3. **Underflow:** troque produto de probabilidades por **soma de logaritmos**.
+>
+> **O erro clássico:** marcar que o trigrama é modelo de Markov de **terceira** ordem (TCE-PI 2025, falso — é de **segunda** ordem) ou confundir *n-gramas* com *NER* para representar termos compostos como "Ministério Público" (MPE-SC 2022).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
+> - FGV, TCE-PI 2025 → V–F–V: bigrama usa só a palavra anterior (V); trigrama **não** é Markov de 3ª ordem, é de 2ª (F); logaritmos evitam **underflow numérico** (V) (gab. E) (PLN, p. 97–98).
+> - FGV, TCU 2022 → submatriz TF-IDF de 2 documentos de 11 palavras para *Rosas*, *Choram* e *Sorriem*: *Rosas* zera nos dois (`log 2/2 = 0`); *Choram* (doc A) e *Sorriem* (doc B) valem `(log 2)/11` (gab. C) (PLN, p. 113–114).
+> - FGV, MPE-SC 2022 → tratar termos compostos por mais de um token (ex.: *"Ministério Público"*) como unidade linguística distinta: **representação por n-gramas** (gab. D) (PLN, p. 118–119).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Índice de Jaccard (similaridade entre conjuntos)]]: métrica complementar à similaridade de cosseno para comparar conjuntos de palavras ou caracteres.
+
+### Embeddings (Word2Vec, GloVe, BERT), RAG e Dimensionalidade
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+**Word Embeddings** mapeiam palavras para **vetores densos de baixa dimensionalidade**, preservando relações semânticas e sintáticas e <mark>mitigando a maldição da dimensionalidade</mark> típica das matrizes esparsas (BoW/TF-IDF) *(Estratégia RFB · PLN, p. 53–63, 97, 109–110)*.
+
+Comparativo dos principais modelos de representação vetorial *(Estratégia RFB · PLN, p. 53–61, 104–105, 114–115)*:
+
+| Modelo | Natureza do vetor | Como aprende | Cache por vocábulo? |
+| --- | --- | --- | --- |
+| **Word2Vec** (CBOW / Skip-Gram) | **denso e estático** (1 vetor fixo por palavra) | rede neural **rasa/linear** (não profunda) sobre janela de contexto local | **sim** |
+| **GloVe** | **denso e estático** | combina **estatísticas globais** (matriz de coocorrência de todo o corpus) com aprendizado vetorial | **sim** |
+| **Doc2Vec (PV-DM)** | vetor por **parágrafo/documento** | adiciona `Paragraph ID` às palavras de contexto; **considera a ordem das palavras** (ao contrário da média de vetores), mas tem **maior custo computacional** | — |
+| **BERT** | **denso e contextual/dinâmico** (muda conforme a frase) | **Transformer bidirecional** (olha antes e depois); pré-treino em **MLM** (linguagem mascarada) e **NSP** (próxima sentença) + *fine-tuning* | **não** (depende da sentença) |
+
+- **CBOW × Skip-Gram (Word2Vec)** *(p. 53–54)*:
+  - **CBOW** (*Continuous Bag-of-Words*): prevê a **palavra central** a partir do contexto; treino mais rápido, levemente melhor para palavras frequentes.
+  - **Skip-Gram**: prevê as **palavras de contexto** a partir da palavra central; funciona bem com poucos dados e palavras raras (janela típica ~10 palavras).
+  - ⚠️ **Pegadinha:** Word2Vec **não** ignora o contexto (ele usa o contexto local para aprender), mas gera vetor **estático** após o treino (ex.: *"banco"* fica com o mesmo vetor médio em qualquer frase).
+- **RNN × Transformer** *(p. 56)*:
+  - **RNN (Redes Neurais Recorrentes):** processa sequencialmente mantendo estado oculto (memória), capturando ordem e dependência contextual melhor que Word2Vec/BoW/TF-IDF sem usar Transformers; porém o processamento sequencial dificulta paralelização e perde contexto em textos longos.
+  - **Transformer:** usa **autoatenção (*self-attention*)** e processa a sequência **em paralelo**, capturando dependências de longo alcance (base dos *foundation models* e tarefas *Seq2Seq*). ⚠️ O custo computacional e de memória da atenção cresce **quadraticamente** com o tamanho da sequência (não tem menor custo em absoluto para sequências muito longas).
+- **RAG (*Retrieval-Augmented Generation*)** *(p. 58–59, 102–103, 107)*: combina **recuperação de informação** em bases externas confiáveis (via embeddings em *vectorstores*) com **geração** em LLM na hora da consulta (*inferência*). <mark>Mitiga alucinações e desatualização</mark>, permite **atualizar conhecimento sem retreinar** a rede neural e dá **rastreabilidade** (citar a fonte).
+- **Matrizes esparsas e Redução de Dimensionalidade** *(p. 61–63)*: matrizes de coocorrência/BoW em vocabulários reais (~50.000 palavras) têm quase todas as células zeradas (**esparsas**), gerando a **Maldição da Dimensionalidade** (mais difícil achar similaridades e maior custo). Resolve-se com **embeddings densos de baixa dimensão** ou técnicas de redução como **PCA** e **t-SNE**.
+
+> [!tip]- Lupa: embeddings estáticos × contextuais × RNN/Transformer (erro 10/11)
+> **A ideia em uma frase:** Word2Vec e GloVe congelam um vetor por palavra (estáticos → vão para cache); RNN e BERT/GPT adaptam o vetor à frase (contextuais → não vão para cache fixo).
+>
+> **O passo a passo:**
+> 1. Quer **cachear um vetor por palavra do vocabulário**? Só os **estáticos**: `Word2Vec` e `GloVe` (nunca BERT, GPT-2 ou TF-IDF).
+> 2. Quer diferenciar **Word2Vec × GloVe**? Word2Vec = rede neural **rasa** + janela local (CBOW: contexto→palavra; Skip-Gram: palavra→contexto); GloVe = **coocorrência global** no corpus inteiro.
+> 3. Quer capturar **dependência contextual na frase** sem Transformer na lista? **RNN** (vence BoW, TF-IDF e Word2Vec).
+> 4. Quer reduzir **alucinação** buscando em base externa no momento da consulta? **RAG**.
+>
+> **O erro clássico:** dizer que Word2Vec usa rede neural **profunda** (TRF-1 2024, falso — é rasa), inverter CBOW com Skip-Gram, achar que BERT/GPT permitem cache de vetor único por palavra (TCU 2022), ou dizer que RAG reduz dados de treinamento ou usa aprendizado por reforço (STN 2024).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
+> - FGV, CAGE-RS 2025 → **word embeddings**: representação vetorial de palavras em espaço de baixa dimensão que preserva relações semânticas (gab. A) (PLN, p. 97).
+> - FGV, CVM 2024 → vetores reais de baixa dimensionalidade obtidos via `word2vec`: **word embeddings** (gab. E) (PLN, p. 101–102).
+> - FGV, TCE-PA 2024 → técnicas de representação numérica vetorial de palavras em NLP: **word2vec e GloVe** (gab. A) (PLN, p. 59–60).
+> - FGV, TRF-1 2024 → **GloVe** captura correlações globais além das locais (Word2Vec não usa rede profunda; CBOW não é fatoração; Skip-Gram prevê contexto, não palavra central) (gab. B) (PLN, p. 104–105).
+> - FGV, Pref. Macaé 2024 → técnica para capturar dependência contextual de palavras na frase: **Redes Neurais Recorrentes (RNN)** (vence BoW, TF-IDF e Word2Vec estático) (gab. D) (PLN, p. 105).
+> - FGV, TCU 2022 → modelos compatíveis com **caching** de vetores de todo o vocabulário: **Word2Vec e GloVe** (estáticos; BERT e GPT-2 são contextuais) (gab. D) (PLN, p. 114–115).
+> - FGV, TCE-ES 2023 → `word embeddings` resolve a **maldição da dimensionalidade** ao representar palavras em vetores de baixa dimensão (gab. C) (PLN, p. 109–110).
+> - FGV, TJDFT 2022 → **Paragraph Vector (PV-DM)** vs. média de vetores: razão = **considera a ordem das palavras**; contrapartida = **maior custo computacional** (gab. A) (PLN, p. 116–117).
+> - FGV, STN 2024 → **RAG** enriquece modelos generativos com bases externas no momento da geração, elevando precisão e riqueza (gab. E) (PLN, p. 102).
+> - FGV, TCE-PA 2024 → **RAG**: I e II corretas (combina recuperação + geração e busca em bases confiáveis durante a consulta); III incorreta pelo gabarito (gab. D) (PLN, p. 102–103).
+> - FGV, TJ-RR 2024 → técnica para mitigar alucinações combinando modelos generativos com recuperação em bases confiáveis: **RAG** (gab. D) (PLN, p. 107).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#IA Generativa: modelos de difusão]]: risco de alucinação mitigado pela arquitetura RAG.
+> - [[P2 - Fluência de Dados CD#LSTM (Long Short-Term Memory)]] e [[P2 - Fluência de Dados CD#Redes neurais e deep learning]]: arquitetura recorrente comparada aos Transformers.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q64 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Word Embeddings mapeiam palavras para vetores densos de baixa dimensionalidade, preservando relações semânticas e sintáticas e mitigando a maldição da dimensionalidade típica das matrizes esparsas…"
+> **Como cobrou:** PLN — Word Embeddings — Confundir *word embeddings* com remoção de *stopwords* (E) ou árvores de decisão (B); a certa é "(A) uma representação vetorial de palavras em um espaço de baixa dimensão, que preserva relações semânticas entre elas."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q64]]
+
+### Tarefas clássicas: Classificação, Análise de Sentimentos e Modelagem de Tópicos
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Classificação de Textos** *(Estratégia RFB · PLN, p. 64–67)*: tarefa de aprendizado **supervisionado** que atribui rótulos/categorias predefinidos a documentos (ex.: filtragem de **SPAM**, categorização de notícias, **análise de sentimentos**). Três abordagens: **baseada em regras** (manual, sofre com polissemia), **baseada em ML** (extração/treino + teste; gargalo na rotulagem manual; usa modelos simples com BoW/TF-IDF ou Deep Learning para ironia/nuances) e **híbrida**.
+- **Análise de Sentimentos (Mineração de Opinião)** *(p. 68–72, 98–99)*: caso particular de classificação de texto que identifica polaridade emocional (positivo, negativo, neutro; pontuação típica de `-1,0` a `+1,0`).
+  - **Sentenças objetivas** (fatos) × **subjetivas** (opiniões — foco principal).
+  - **Duas abordagens:** **baseada em léxico/regras** (não supervisionada/híbrida: dicionário de polaridades, extração de frases, indicador de orientação e média) × **supervisionada (ML)** (treino rotulado com Naive Bayes, SVM, Redes Neurais).
+  - **Granularidade** (quanto menor, mais específica): documento → sentença → palavra/dicionário → aspecto.
+  - **Desafios:** dupla negação, ironia, gírias/estrangeirismos, polissemia e **dificuldade de rotulagem manual** (ex.: avaliações falsas em e-commerce).
+- **Modelagem de Tópicos Latentes** *(p. 73–79)*: conjunto de técnicas **não supervisionadas** para descobrir temas ocultos (*latentes*, não *patentes*) por coocorrência de palavras. **Nuvem de Palavras (*Word Cloud*)** visualiza a frequência de termos de forma proporcional ao tamanho da fonte (p. 74).
+  - ⚠️ **Classificação de tópicos × Modelagem de tópicos** *(p. 75)*: classificação é **supervisionada** e normalmente **mutuamente exclusiva** (1 classe por documento); modelagem de tópicos é **não supervisionada** e **não mutuamente exclusiva** (um documento mistura vários tópicos).
+
+Comparativo dos modelos de tópicos latentes *(Estratégia RFB · PLN, p. 77–79, 112–113, 117–118)*:
+
+| Técnica | Base matemática | Característica decisiva em prova |
+| --- | --- | --- |
+| **LSA** (*Latent Semantic Analysis*) | decomposição em valores singulares (**SVD**) | gera pesos positivos e **negativos**; sem pressuposto probabilístico; **pouco interpretável** |
+| <mark>**LDA**</mark> (*Latent Dirichlet Allocation*) | modelo **estatístico generativo** (distribuição de **Dirichlet**) | cada documento = **distribuição de probabilidade sobre tópicos**; cada tópico = **distribuição de probabilidade sobre todas as palavras** do corpus (não gera títulos automáticos; palavra pode estar em vários tópicos) |
+| <mark>**NMF**</mark> (*Non-Negative Matrix Factorization*) | decomposição matricial **estritamente não negativa** (`≥ 0`) | combinação aditiva, representação **esparsa** e de alta **interpretabilidade / inspeção humana** |
+
+> [!tip]- Lupa: classificação × sentimentos × tópicos (LSA × LDA × NMF)
+> **A ideia em uma frase:** classificação exige rótulos (supervisionada); modelagem de tópicos descobre misturas de assuntos sem rótulos (não supervisionada); e entre os modelos de tópicos, LDA é probabilidade dupla e NMF é não negatividade interpretável.
+>
+> **O passo a passo:**
+> 1. Pergunta pede exemplos de **classificação de documentos**? Só tarefas que rotulam o documento inteiro: **SPAM** e **análise de sentimento** (tokenização, stopwords, POS e NER são pré-processamento ou rotulação de token).
+> 2. Pergunta descreve *extrair frases com padrões + indicador de orientação + média*? Isso é **léxico/regras**, não algoritmo **supervisionado** (TCE-PI 2025).
+> 3. Pergunta pede resultado do **LDA**? Distribuição de probabilidade de **documentos sobre tópicos** + distribuição de probabilidade de **tópicos sobre palavras** (TCU 2022).
+> 4. Pergunta pede **interpretabilidade / inspeção** com representação **esparsa e estritamente não negativa**? **NMF** (TJDFT 2022).
+>
+> **O erro clássico:** dizer que no LDA cada documento pertence a **um único tópico** ou cada palavra pertence a **um único tópico**, ou chamar o fluxo lexical de análise de sentimentos de "supervisionado".
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
+> - FGV, TCE-PI 2025 → Análise de sentimentos: I e II corretas (separar objetivo/subjetivo; difícil rotular reviews falsas); III falsa (padrões + indicador + média é abordagem lexical/heurística, não supervisionada) (gab. B) (PLN, p. 98–99).
+> - FGV, TCU 2022 (Q22 e Q31) → resultado do **LDA**: cada documento tem distribuição de probabilidade sobre tópicos e cada tópico tem distribuição de probabilidade sobre todas as palavras do corpus (gab. E) (PLN, p. 112–113, 119–120).
+> - FGV, TJDFT 2022 → modelo de tópicos com foco em interpretabilidade e inspeção: **Non-Negative Matrix Factorization (NMF)**, pela representação esparsa e estritamente não negativa (gab. C) (PLN, p. 117–118).
+> - FGV, MPE-SC 2022 → exemplos de **classificação de documentos**: **filtragem de SPAM e análise de sentimento** (gab. C) (PLN, p. 118).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]]: separação entre tarefas supervisionadas (classificação) e não supervisionadas (modelagem de tópicos).
+> - [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]]: classificadores usados na abordagem supervisionada de classificação de textos e análise de sentimentos.
+
+## IA Generativa: modelos de difusão
+- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
+
+Modelos generativos profundos: adicionam ruído gaussiano aos dados de treinamento (difusão direta) e depois invertem o processo, removendo o ruído (difusão reversa), para recuperar/gerar dados. O modelo aprende gradualmente a remover ruído, gerando novas imagens de alta qualidade a partir de sementes aleatórias.
+⚠️ Modelos de difusão não fazem classificação (tarefa tradicional de ML que atribui uma classe a um conjunto de dados) — pertencem ao âmbito da <mark style="background:#fff88f">IA generativa</mark>, focada em gerar dados novos a partir de ruído.
+> [!warning]- Pendência de autoria
+> A captura original termina cortada em "É um processo mais complexo, portanto" — sem concluir a frase.
+
+**Complementos do curso RFB** *(Estratégia RFB · IA, p. 129–140)*
+
+IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de padrões estatísticos do treino; não copia, gera saídas probabilísticas conforme o prompt. Apoia-se em pré-treinamento não supervisionado e em reforço para alinhamento; usa **modelos de base** ajustáveis a várias tarefas; é **multimodal** (p. 132–134).
+
+| | Generativo | Discriminativo |
+| --- | --- | --- |
+| Objetivo | aprender a **distribuição** dos dados e gerar amostras novas | separar ou classificar: aprender a **fronteira** entre classes |
+| Exemplos | GAN, VAE, mistura gaussiana (GMM) | regressão logística, SVM, redes neurais tradicionais |
+| Dados | pode ser eficiente com poucos dados | costuma exigir mais dados |
+
+*(p. 136)*
+
+| Modelo | Ideia |
+| --- | --- |
+| **GAN** | geradora cria dados sintéticos; discriminadora julga se são reais; jogo **min–max**. Problema: <mark>**colapso de modo**</mark> (a geradora produz poucos tipos de dado) |
+| **VAE** | encoder e decoder com **espaço latente probabilístico**; mais estável, imagem menos nítida |
+| **Difusão** | reverte, passo a passo, a adição de ruído; estável e de alta qualidade, porém mais lenta |
+
+*(p. 140)*
+
+**Riscos** (p. 129–130): desinformação e **deepfakes**; violação de **direitos autorais** (modelos treinados com obras protegidas); **alucinação** (o modelo prevê a palavra mais provável e inventa com aparência convincente); dados sensíveis (LGPD).
+
+> [!tip]- Lupa: generativo × discriminativo
+> **A ideia em uma frase:** o generativo aprende **como o dado é feito** e por isso consegue fabricar outro; o discriminativo só aprende **onde fica a fronteira** entre as classes.
+>
+> **O passo a passo:**
+> 1. A tarefa é criar amostra nova (imagem, texto)? Generativo: GAN, VAE, difusão.
+> 2. A tarefa é rotular (spam ou não)? Discriminativo: regressão logística, SVM.
+> 3. Na GAN, gerador e discriminador estão **dentro** de um modelo generativo; o "discriminador" da GAN não faz do modelo um discriminativo.
+>
+> **O erro clássico:** dizer que a IA generativa se baseia principalmente em aprendizado supervisionado, que ela elimina problemas de direito autoral, ou confundir colapso de modo com overfitting.
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - FGV, TCE-PA 2024 → a geradora produz poucos tipos de dado e engana a discriminadora: **colapso de modo** (gab. C) (IA, p. 203).
+> - FGV, EPE 2024 → gerador × discriminador em jogo min–max: **GAN** (gab. A) (IA, p. 205).
+> - FGV, TCE-PA 2024 → I e III: reprodução de vieses e deepfakes; a IA generativa **não elimina** a propriedade intelectual (gab. E) (IA, p. 204).
+> - FGV, CNU 2025 → a supervisão humana, com ajuste e captura de padrões nos dados, ocorre na fase de **treinamento** (gab. E) (IA, p. 196).
+
+
+## Engenharia de prompt
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Engenharia de prompt**: criar instruções otimizadas (perguntas, contexto, exemplos) para orientar um modelo generativo; pequenos ajustes no comando mudam muito o resultado *(Estratégia RFB · IA, p. 149)*.
+
+| Técnica | Como funciona |
+| --- | --- |
+| <mark>**Zero-shot**</mark> | só a instrução, **sem exemplos**; depende do pré-treino |
+| <mark>**Few-shot**</mark> | **poucos exemplos resolvidos** no próprio prompt mostram o padrão (2+2=4, 3+3=6… 7+7=?) |
+| **Chain of Thought (CoT)** | pede o raciocínio em **etapas** antes da resposta; ajuda em lógica e cálculo |
+| **Zero-shot CoT** | sem exemplos, mas pede explicitamente "passo a passo" |
+| **Self-consistency** | gera várias cadeias de raciocínio e fica com a resposta **mais recorrente** |
+| **Árvore de pensamentos** | explora caminhos alternativos e escolhe o mais promissor, como uma árvore de decisão |
+| **Role prompting** | o modelo assume um papel ("você é um professor de banco de dados") |
+| **Instruction prompting** | instruções explícitas de formato, estilo e limite |
+| **ReAct** | raciocina, age (consulta ferramenta ou base), observa e refina |
+| **Decomposition** | divide o problema em subtarefas e depois integra |
+
+*(p. 150–151)*
+
+> [!tip]- Lupa: quantos exemplos o prompt traz?
+> **A ideia em uma frase:** o número de exemplos separa zero-shot de few-shot; o pedido de raciocínio em passos é o que faz o CoT.
+>
+> **O passo a passo:**
+> 1. Nenhum exemplo → **zero-shot**.
+> 2. Alguns exemplos certos e errados antes do caso novo → **few-shot** (TCE-PE 2025, cláusulas de contrato).
+> 3. "Explique passo a passo" → **CoT**; sem exemplos e com esse pedido → **zero-shot CoT**.
+> 4. Várias respostas e votação → **self-consistency**.
+>
+> **O erro clássico:** dizer que o zero-shot exige "grande conjunto de exemplos" (STN 2024, falso), confundir o *soft prompt* (ajuste de embeddings) com few-shot, ou achar que prompt precisa ser escrito em Python ou SQL.
+
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - FGV, TCE-PE 2025 → exemplos de cláusulas corretas e incorretas antes de analisar as novas: **few-shot prompt** (gab. E) (IA, p. 195).
+> - FGV, STN 2024 → F–V–V–V: o zero-shot **não** exige exemplos; CoT decompõe o raciocínio; few-shot usa poucos exemplos; zero-shot CoT combina os dois (gab. E) (IA, p. 214).
+> - FGV, TCE-PE 2025 → instruções explícitas, exemplos e delimitação da tarefa aumentam a chance de resposta adequada; o prompt afeta a segurança (gab. C) (IA, p. 201).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Processamento de Linguagem Natural e LLMs]]: os modelos que o prompt orienta.
+> - [[P2 - Fluência de Dados CD#IA Generativa: modelos de difusão]]: a alucinação, risco que o prompt bem feito reduz mas não elimina.
+
+
+
+### Segurança em dados usados por IA e automação (prompts, bases de treinamento e OWASP LLM)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Riscos ao inserir dados sensíveis em ferramentas de IA (`[externa]` — OWASP Top 10 for LLM Applications; item `19.1` do programa RFB):**
+  - **Vazamento de informações em prompts (*Sensitive Information Disclosure*):** colar dados pessoais (LGPD), informações sob **sigilo fiscal** (`CTN, art. 198`), credenciais ou segredos institucionais em LLMs públicos/não homologados pode expor os dados em **logs**, **treinamento futuro** do fornecedor ou respostas a terceiros.
+  - ***Prompt Injection* (direta e indireta):** entradas maliciosas que levam o modelo a ignorar instruções de sistema e vazar contexto, chaves ou documentos internos — **direta** (digitada pelo usuário) ou **indireta** (embutida em e-mail, PDF ou página lida pelo modelo).
+  - **Controle de acesso em RAG e *guardrails*:** em arquiteturas RAG (*Retrieval-Augmented Generation*), o modelo só pode recuperar documentos que o usuário solicitante tem permissão de ver (**menor privilégio**), com filtros (*guardrails*) na entrada e na saída.
+- **Cuidados com bases usadas para treinamento, teste e validação (`[externa]` — OWASP / governança de ML; item `19.2` do programa RFB):**
+  - **Envenenamento de dados (*Training Data Poisoning*):** adulteração maliciosa de dados de pré-treinamento ou *fine-tuning* para injetar **vieses**, *backdoors* ou respostas corrompidas no modelo.
+  - **Separação rigorosa e *data leakage*:** manter separação estrita entre bases de **treinamento, validação e teste** para evitar vazamento de dados (*data leakage*) que mascare a acurácia real; testar resiliência com *adversarial testing* antes de ir à produção.
+  - **Privacidade na origem:** aplicar **anonimização/pseudonimização**, minimização de dados, controle de linhagem (*data lineage*) e revisão de licenças/sigilo antes de incorporar qualquer base ao pipeline de IA.
+
+> [!tip]- Lupa: 3 ameaças clássicas de segurança em IA (OWASP LLM)
+> - **A ideia:** na IA generativa, o risco existe na **entrada** (prompt), na **base** (treinamento/RAG) e na **saída** (vazamento).
+> - **Como não confundir:**
+>   1. ***Prompt Injection*** = atacante manipula o **prompt** (direto ou escondido em um arquivo) para sequestrar o comportamento do LLM.
+>   2. ***Sensitive Information Disclosure*** = modelo **vaza** dado sigiloso/pessoal (inserido em prompt, memorizado no treino ou puxado sem filtro de um RAG).
+>   3. ***Training Data Poisoning*** = atacante contamina a **base de treinamento/fine-tuning** para corromper o modelo desde a raiz.
+> - **O erro clássico:** achar que "usar RAG elimina risco de vazamento" — sem controle de acesso por usuário no índice vetorial, o RAG pode devolver documentos restritos para quem não tem permissão.
+
+> [!info]- Ponte
+> - [[#Política de IA da Receita Federal (Portaria RFB 647/2026)]]: normas internas da RFB sobre sigilo legal, supervisão humana e uso seguro de IA.
+> - [[P2 - Tecnologia da Informação#Segurança da informação; malwares; backup]]: pilares CID, classificação da informação e controles de acesso.
 
 ## IA responsável e explicável
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -1921,384 +2310,6 @@ Também são conceituados ambiente informatizado (I), área de negócio (II), da
 > - [[P2 - Tecnologia da Informação#Classificação de Dados]]: o dado sigiloso e o grau de sigilo que o curador acompanha (art. 12, IV).
 > - [[P1 - Direito Administrativo#Processo administrativo disciplinar (arts. 143 a 182)]]: o processo em que se apura a infração funcional do art. 26.
 
-## IA Generativa: modelos de difusão
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
-
-Modelos generativos profundos: adicionam ruído gaussiano aos dados de treinamento (difusão direta) e depois invertem o processo, removendo o ruído (difusão reversa), para recuperar/gerar dados. O modelo aprende gradualmente a remover ruído, gerando novas imagens de alta qualidade a partir de sementes aleatórias.
-⚠️ Modelos de difusão não fazem classificação (tarefa tradicional de ML que atribui uma classe a um conjunto de dados) — pertencem ao âmbito da <mark style="background:#fff88f">IA generativa</mark>, focada em gerar dados novos a partir de ruído.
-> [!warning]- Pendência de autoria
-> A captura original termina cortada em "É um processo mais complexo, portanto" — sem concluir a frase.
-
-**Complementos do curso RFB** *(Estratégia RFB · IA, p. 129–140)*
-
-IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de padrões estatísticos do treino; não copia, gera saídas probabilísticas conforme o prompt. Apoia-se em pré-treinamento não supervisionado e em reforço para alinhamento; usa **modelos de base** ajustáveis a várias tarefas; é **multimodal** (p. 132–134).
-
-| | Generativo | Discriminativo |
-| --- | --- | --- |
-| Objetivo | aprender a **distribuição** dos dados e gerar amostras novas | separar ou classificar: aprender a **fronteira** entre classes |
-| Exemplos | GAN, VAE, mistura gaussiana (GMM) | regressão logística, SVM, redes neurais tradicionais |
-| Dados | pode ser eficiente com poucos dados | costuma exigir mais dados |
-
-*(p. 136)*
-
-| Modelo | Ideia |
-| --- | --- |
-| **GAN** | geradora cria dados sintéticos; discriminadora julga se são reais; jogo **min–max**. Problema: <mark>**colapso de modo**</mark> (a geradora produz poucos tipos de dado) |
-| **VAE** | encoder e decoder com **espaço latente probabilístico**; mais estável, imagem menos nítida |
-| **Difusão** | reverte, passo a passo, a adição de ruído; estável e de alta qualidade, porém mais lenta |
-
-*(p. 140)*
-
-**Riscos** (p. 129–130): desinformação e **deepfakes**; violação de **direitos autorais** (modelos treinados com obras protegidas); **alucinação** (o modelo prevê a palavra mais provável e inventa com aparência convincente); dados sensíveis (LGPD).
-
-> [!tip]- Lupa: generativo × discriminativo
-> **A ideia em uma frase:** o generativo aprende **como o dado é feito** e por isso consegue fabricar outro; o discriminativo só aprende **onde fica a fronteira** entre as classes.
->
-> **O passo a passo:**
-> 1. A tarefa é criar amostra nova (imagem, texto)? Generativo: GAN, VAE, difusão.
-> 2. A tarefa é rotular (spam ou não)? Discriminativo: regressão logística, SVM.
-> 3. Na GAN, gerador e discriminador estão **dentro** de um modelo generativo; o "discriminador" da GAN não faz do modelo um discriminativo.
->
-> **O erro clássico:** dizer que a IA generativa se baseia principalmente em aprendizado supervisionado, que ela elimina problemas de direito autoral, ou confundir colapso de modo com overfitting.
-
-> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
-> - FGV, TCE-PA 2024 → a geradora produz poucos tipos de dado e engana a discriminadora: **colapso de modo** (gab. C) (IA, p. 203).
-> - FGV, EPE 2024 → gerador × discriminador em jogo min–max: **GAN** (gab. A) (IA, p. 205).
-> - FGV, TCE-PA 2024 → I e III: reprodução de vieses e deepfakes; a IA generativa **não elimina** a propriedade intelectual (gab. E) (IA, p. 204).
-> - FGV, CNU 2025 → a supervisão humana, com ajuste e captura de padrões nos dados, ocorre na fase de **treinamento** (gab. E) (IA, p. 196).
-
-
-## Processamento de Linguagem Natural e LLMs
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
-
-**A ideia em uma frase:** LLMs são modelos de linguagem que <mark style="background:#fff88f">representam palavras por vetores</mark> e, com a atenção do Transformer, mantêm o contexto para compreender e gerar texto.
-
-LLMs avançaram o PLN e se tornaram acessíveis via interfaces como ChatGPT (GPT-3/GPT-4). Outros exemplos: <u><mark style="background:rgba(255,0,0,0.25)">Llama, e os codificadores bidirecionais BERT e RoBERTa</mark></u>.
-GPT-3 (OpenAI, 2020): 175 bilhões de parâmetros — ficou famoso por gerar texto preciso a partir de entradas no ChatGPT.
-Aplicações: responder perguntas, redigir textos, traduzir, resumir documentos, gerar código, chatbots e assistentes digitais — qualquer tarefa de geração ou compreensão de texto.
-
-**Incorporações de palavras (word embeddings):** os LLMs representam as palavras por <mark style="background:#fff88f">vetores multidimensionais</mark>, de modo que palavras com significados contextuais semelhantes ou com outras relações fiquem **próximas entre si no espaço vetorial**. Com isso, os transformadores pré-processam o texto como representações numéricas por meio do **codificador** e entendem o contexto de palavras e frases de significado semelhante, bem como outras relações entre palavras, como partes do discurso. Os LLMs aplicam esse conhecimento da linguagem por meio do **decodificador** para produzir um resultado exclusivo. Item que descreve isso foi dado como CORRETO.
-
-**Complementos do curso RFB** *(Estratégia RFB · IA, p. 138; ML, p. 163)*
-
-- O **Transformer** é a base dos LLMs: <mark>dispensa recorrência e convolução</mark>, usa **atenção** (multi-head) e processa a sequência **em paralelo**, com codificação de posição dos tokens. É o que permite manter o contexto em diálogos longos.
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q75 (gab. A · oficial)
-> **Trecho usado:** o PLN permite que computadores "compreendam, interpretem, analisem e gerem linguagem humana", em **texto e fala**, inclusive em recuperação de informações e assistentes virtuais (I e IV certas; II reduz a tradução; III exclui a voz).
-> **Como cobrou:** conceito — Processamento de linguagem natural; a certa é "(A) I e IV, apenas."
-> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q75]]
-
-> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
-> - FGV, TCE-PE 2025 → V–V–V: LLMs fazem inferências, traduzem, resumem e geram código; exemplos GPT, Llama, BERT e RoBERTa; servem à IA generativa (gab. C) (IA, p. 199).
-> - FGV, TCE-PE 2025 → LLMs usam **vetores multidimensionais** (incorporações de palavras), não uma tabela numérica fixa nem processamento sequencial (gab. D) (IA, p. 202).
-> - FGV, MACAEPREV 2024 → coerência em conversas longas: **mecanismo de atenção** (mais parâmetros, BPE e fine-tuning não rotulado são distratores) (gab. C) (IA, p. 202).
-
-### Conceitos básicos, níveis de análise e sumarização
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-**Processamento de Linguagem Natural (PLN)** é a área da inteligência artificial que combina linguística, estatística, aprendizado de máquina e ciência da computação para permitir que computadores <mark>compreendam, interpretem, analisem e gerem linguagem humana</mark> de forma automática — em **texto e fala** (incluindo sistemas de recuperação de informações, assistentes virtuais, tradução, sumarização, classificação e reconhecimento de voz) *(Estratégia RFB · PLN, p. 6, 17, 110–111)*.
-
-- **Paradigmas de PLN:** <mark>Simbólico</mark> (regras, gramáticas e conhecimento explícito) e <mark>Neural</mark> (redes neurais e aprendizado profundo) *(p. 100)*.
-- **Conceitos de IA Clássica cobrados junto a PLN** *(p. 7)*:
-  - **Motor de Inferência:** núcleo dos Sistemas Especialistas; aplica regras lógicas à base de conhecimento (fatos) para deduzir novas informações.
-  - **Lógica Nebulosa (Fuzzy Logic):** admite <mark>graus de pertinência contínuos entre 0 e 1</mark> (não apenas 0 ou 1 como a booleana), lidando com incerteza e conceitos vagos.
-- **Recursos clássicos:** **Árvore de Análise Sintática (*Parse Tree*)** marca classes gramaticais e estrutura da frase para reduzir ambiguidade (p. 10); **Grafo do Conhecimento (*Knowledge Graph*)** armazena fatos e relacionamentos entre entidades para gerar respostas factuais (p. 12–13); **ELIZA** (1964, Joseph Weizenbaum) foi o primeiro chatbot, baseado em regras e palavras-chave (p. 14).
-
-Cinco aspectos da linguagem natural e suas três camadas *(Estratégia RFB · PLN, p. 15)*:
-
-| Camada | Aspecto | Foco |
-| --- | --- | --- |
-| **Som** | **Fonologia** | reconhecimento dos sons que compõem as palavras |
-| **Estrutura** | **Morfologia** | unidades primitivas que compõem as palavras (**morfema** = menor unidade dotada de significado, p. 105–106) |
-| **Estrutura** | **Sintaxe** | estrutura da frase e relação entre palavras segundo regras gramaticais |
-| **Significado** | **Semântica** | significado associado à estrutura sintática; <mark>resolução de ambiguidades</mark> |
-| **Significado** | **Pragmática** | significado mais apropriado ao **contexto** externo (intenção do falante e situação comunicativa) |
-
-Cinco etapas de análise linguística *(p. 16)*: **Pré-processamento** (tokenização) → **Análise Léxica** (morfologia, decomposição morfológica, classes, radicais e flexões — usada para mitigar termos técnicos fora do vocabulário, p. 115–116) → **Análise Sintática** (*parsing*, estrutura formal da sentença) → **Análise Semântica** (sentido e redução de ambiguidades) → **Análise Pragmática** (contexto e significados implícitos).
-
-Cinco etapas da interação humano-máquina por voz *(p. 18)*: **Captação da voz** (microfone converte ondas sonoras em sinais elétricos) → **Reconhecimento de fala** (fala → texto) → **Entendimento de Linguagem Natural (NLU)** (interpreta significado e intenções) → **Geração de Linguagem Natural (NLG)** (gera texto a partir de dados estruturados) → **Síntese de fala (*Text-To-Speech* / TTS)** (converte texto em áudio falado).
-
-Sumarização (geração de resumos) *(p. 17–18)*:
-
-| Tipo | Como opera |
-| --- | --- |
-| <mark>**Sumarização Extrativa**</mark> | seleciona e copia frases ou trechos mais importantes do texto original sem reescrever (subconjunto do texto) |
-| <mark>**Sumarização Abstrativa**</mark> | interpreta o texto e **reescreve** com novas palavras, mantendo coesão e podendo alterar o tom (ex.: linguagem jurídica para coloquial) |
-
-> [!tip]- Lupa: níveis de análise linguística e sumarização
-> **A ideia em uma frase:** cada camada sobe um degrau — do som/forma da palavra (léxica) para a estrutura da frase (sintática), o sentido (semântica) e o contexto externo (pragmática).
->
-> **O passo a passo:**
-> 1. Quebra em morfemas/radicais ou termos técnicos fora do vocabulário → **Análise Léxica** (decomposição morfológica).
-> 2. Estrutura gramatical da frase (*parsing*) → **Análise Sintática**.
-> 3. Resolver ambiguidade de sentido em prompts ou frases → **Análise Semântica**.
-> 4. Intenção implícita e situação comunicativa → **Análise Pragmática**.
-> 5. Resumo que só recorta frases originais = **extrativa**; resumo que reescreve em outro estilo = **abstrativa**.
->
-> **O erro clássico:** dizer que tradução é "a tarefa principal" do PLN, que PLN não atua em processamento de voz (AFRFB 2023), ou confundir análise sintática com decomposição morfológica (CGU 2022).
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
-> - FGV, AFRFB 2023 (Q75) → I e IV certas: PLN envolve compreensão e geração e é aplicado em recuperação de informações e assistentes virtuais; tradução não é "a tarefa principal" e PLN atua em voz (gab. A) (PLN, p. 110–111).
-> - FGV, ATRFB 2023 → resolver ambiguidades em chatbots baseados em prompts textuais: **Análise Semântica** (gab. D) (PLN, p. 110).
-> - FGV, TCE-GO 2024 → paradigmas de PLN: **Neural e Simbólico** (gab. A) (PLN, p. 100).
-> - FGV, TRF-1 2024 → gerar resumos de sentenças em linguagem coloquial mantendo coerência e coesão: **sumarização abstrativa** (gab. D) (PLN, p. 106–107).
-> - FGV, TRF-1 2024 → menor unidade dotada de significado em uma língua: **morfema** (gab. C) (PLN, p. 105–106).
-> - FGV, CGU 2022 → mitigar termos técnicos fora do vocabulário (OOV) em busca biomédica: **decomposição morfológica** no estágio de **análise léxica** (gab. C) (PLN, p. 115–116).
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]]: a IA simbólica (regras/sistemas especialistas) e a IA moderna que fundamentam os paradigmas de PLN.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q62 (gab. D · oficial)
-> **Trecho usado:** "Significado | Semântica | significado associado à estrutura sintática; resolução de ambiguidades"
-> **Como cobrou:** conceito — PLN/NLP: Análise Semântica trata de significado e resolução de ambiguidades
-> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q62]]
-
-### Pré-processamento, POS Tagging e NER
-- [ ] status [dom:: 0] [peso:: 2]
-
-O **pré-processamento** abstrai e normaliza texto bruto (estrutura e vocabulário) para remover ruídos e gerar uma representação estruturada e manipulável *(Estratégia RFB · PLN, p. 19–21)*.
-
-- **Técnicas de normalização e limpeza** *(p. 21)*: remoção de espaços/pontuação duplicados, acentuação, caracteres especiais/emojis, contrações e tags HTML/CSS/JS/URLs; transformação em minúsculas (⚠️ **exceto** quando se pretende extrair nomes e locais); numerais por extenso → números; substituição de valores pelo tipo (`R$50 → Dinheiro`); padronização de siglas, abreviações, datas e CPF; correção ortográfica; remoção de variações de gênero/tempo/grau/número; substituição de palavras raras por sinônimos comuns.
-- **Análise lexical (tokenização)** *(p. 22, 100–101, 107–108)*: separa o texto em unidades linguísticas mínimas (**tokens** — palavras, subpalavras ou sinais), eliminando pontuação/caracteres desnecessários; diferente de **sentenciação** (que separa frases). Idiomas sem espaço entre palavras (ex.: tailandês) exigem regras léxicas e morfológicas adicionais.
-- **Erros clássicos do Stemming** *(p. 23–24)*: como aplica corte heurístico de terminações sem analisar contexto ou morfologia completa, sofre dois erros opostos:
-  - <mark>**Over-stemming** (excesso de corte)</mark>: corta demais e reduz palavras de significados distintos ao mesmo radical (**Falso-Positivo**; ex.: *Universidade* e *Universo* → *Univers*).
-  - <mark>**Under-stemming** (falta de corte)</mark>: corta de menos e mantém flexões da mesma palavra em radicais separados (**Falso-Negativo**; ex.: *aluno* e *alunos*).
-- **Lematização** *(p. 24, 103–104)*: **deflexiona** a palavra retirando inflexões até a forma canônica (**lema** — verbos no infinitivo, substantivos/adjetivos no masculino singular) e agrupa sinônimos/formas relacionadas (ex.: *bom*, *melhor*, *ótimo* → *bom*), preservando o significado original.
-
-Etapas de rotulação e extração pós-normalização *(Estratégia RFB · PLN, p. 24–26)*:
-
-| Técnica | O que faz |
-| --- | --- |
-| <mark>**POS Tagging**</mark> (*Part-of-Speech*) | atribui a **classe gramatical** a cada token (ex.: `Cheguei/V ontem/ADV`) |
-| <mark>**NER**</mark> (*Named Entity Recognition*) | identifica e classifica **entidades nomeadas** (pessoas, datas, organizações, locais); apoia a criação de Grafos do Conhecimento |
-| **Resolução de Correferência** | vincula expressões distintas à mesma entidade do mundo real (ex.: pronome *"ele"* → *"João"*) |
-| **Extração de Eventos** | identifica ações/ocorrências específicas (*quem fez o quê com quem*; ex.: aquisição corporativa) |
-| **Extração de Relacionamentos** | identifica vínculos semânticos entre entidades (ex.: *trabalha para*, *localizado em*) |
-
-> [!tip]- Lupa: over/under-stemming e o quinteto de pré-processamento da FGV
-> **A ideia em uma frase:** no stemming, cortar demais mistura sentidos diferentes (over = FP) e cortar de menos separa o que era igual (under = FN); no pipeline, cada etapa tem um verbo-chave fixo.
->
-> **O passo a passo:**
-> 1. Divide texto em unidades mínimas (palavras/subpalavras) → **Tokenização / Análise lexical**.
-> 2. Corta sufixos até radical aproximado → **Stemming** (radicalização); deflexiona até forma de dicionário preservando sentido → **Lematização**.
-> 3. Atribui classe gramatical → **POS Tagging** (etiquetagem).
-> 4. Localiza pessoas, locais, organizações, datas → **NER**.
-> 5. Analisa estrutura sintática da frase → **Parsing**.
->
-> **O erro clássico:** trocar **sentenciação** (frases) por **tokenização** (unidades mínimas), marcar **estemização** quando o enunciado fala em *deflexionar retirando inflexões* (TRF-1 2024: **lematização**), ou confundir análise lexical com eliminação de stopwords (Cuiabá 2024).
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
-> - FGV, SEDUC-SP 2025 → sequência de lacunas: **Tokenization**, **Stemming**, **POS Tagging**, **NER**, **Parsing** (gab. D) (PLN, p. 99–100).
-> - FGV, CVM 2024 → separar o texto em unidades linguísticas mínimas (14 unidades): **tokenização** (não sentenciação) (gab. B) (PLN, p. 100–101).
-> - FGV, TRF-1 2024 → ferramenta que deflexiona palavras retirando suas inflexões: **lematização** (gab. E) (PLN, p. 103–104).
-> - FGV, Pref. Cuiabá 2024 → **análise lexical** = gerar lista de termos eliminando pontuação e caracteres desnecessários (antes de stopwords e radicalização) (gab. A) (PLN, p. 107–108).
-> - FGV, TJ-MT 2024 → **tokenização** divide o texto em unidades menores (palavras ou subpalavras) (gab. B) (PLN, p. 108–109).
-> - FGV, SEDUC-SP 2023 → stemização reduz ao radical eliminando afixos/sufixos; **lematização preserva o significado original** da palavra (gab. A) (PLN, p. 111–112).
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#Mineração de Texto (Text Mining)]]: traz a tabela base de tokenização, stopwords, stemming e lematização e a lupa de stemming × lematização.
-
-### Representação de texto: Semântica Vetorial, BoW, TF-IDF e N-Gramas
-- [ ] status [dom:: 0] [peso:: 2]
-
-**Representação de texto (vetorização)** transforma linguagem natural em vetores numéricos para que algoritmos de ML operem sobre eles *(Estratégia RFB · PLN, p. 27)*.
-
-- **Semântica Vetorial e Hipótese Distributiva** *(p. 27–37)*: <mark>palavras que ocorrem em contextos linguísticos semelhantes tendem a ter significados semelhantes</mark> (e documentos com palavras semelhantes têm vetores semelhantes).
-  - **Matriz Termo-Documento:** linhas = termos do vocabulário, colunas = documentos (espaço `|V|`-dimensional).
-  - **Matriz Termo-Termo (Palavra-Contexto):** dimensão `|V| × |V|`; conta coocorrências em uma janela curta (ex.: `±4` palavras ao redor da palavra-alvo).
-  - **Similaridade de Cosseno:** mede quão semelhantes são dois vetores pelo **ângulo** entre eles, resultando em valor de `0` (díspares) a `1` (alinhados/semelhantes).
-- **Bag of Words (BoW)** *(p. 38–41)*: modela o documento como conjunto **não ordenado** de palavras usando apenas a **frequência** de ocorrência. ⚠️ Ignora gramática, ordem das palavras, contexto e relações sinonímicas; gera vetores **esparsos** e sofre com termos muito frequentes (stopwords).
-- **TF-IDF (*Term Frequency – Inverse Document Frequency*)** *(p. 42–43)*: pondera a importância de um termo valorizando sua frequência no documento (`TF`) e **penalizando** termos que aparecem em muitos documentos do corpus (`IDF`):
-  - `TF(t, d) = qtd. de ocorrências do termo t no documento d ÷ total de termos no documento d`
-  - `IDF(N, n) = log(N ÷ n)`, onde `N` = total de documentos e `n` = nº de documentos que contêm o termo `t`
-  - `TF-IDF = TF × IDF` (quanto maior / mais próximo de 1 no exemplo do texto, mais relevante; se o termo aparece em **todos** os documentos, `N/n = 1` → `log(1) = 0` → `TF-IDF = 0`).
-- **N-Gramas** *(p. 45–52, 97–98, 118–119)*: sequências contíguas de `n` palavras ou caracteres (unigrama `n=1`, bigrama `n=2`, trigrama `n=3`). Diferente do BoW, captura **parcialmente a ordem e o contexto local** e permite representar <mark>termos compostos</mark> como unidade única (ex.: *"Ministério Público"*), porém torna a matriz ainda **mais esparsa** (maior dimensionalidade).
-  - **Propriedade e Ordem de Markov** *(p. 50)*: aproxima a probabilidade da próxima palavra olhando apenas as `N−1` palavras anteriores. Regra geral: <mark>um N-grama é um modelo de Markov de ordem `N−1`</mark> (Bigrama `N=2` → 1ª ordem; Trigrama `N=3` → 2ª ordem).
-  - **Underflow numérico** *(p. 50)*: multiplicar muitas probabilidades pequenas entre `0` e `1` pode arredondar para zero; evita-se usando a <mark>soma dos logaritmos</mark> das probabilidades.
-  - **Avaliação de modelos de linguagem** *(p. 50–51)*: **extrínseca** (roda na aplicação real; cara e demorada) × **intrínseca** (independente da aplicação, no conjunto de teste, usando a métrica **perplexidade** — probabilidade inversa normalizada pelo nº de palavras).
-
-> [!tip]- Lupa: cálculo do TF-IDF e pegadinha da ordem de Markov
-> **A ideia em uma frase:** no TF-IDF, termo presente em todos os documentos zera (`log 1 = 0`); nos N-gramas, a ordem de Markov é sempre `N−1` (nunca `N`).
->
-> **O passo a passo:**
-> 1. **TF-IDF (padrão TCU 2022):** conte o total de palavras de cada documento (`11`) → calcule `TF = ocorrências / 11` → conte em quantos documentos (`n`) o termo aparece de um total `N = 2` → `IDF = log(N/n)` → multiplique `TF × IDF`. Se o termo aparece nos 2 documentos (`Rosas`), `IDF = log(2/2) = 0`, logo a coluna inteira zera.
-> 2. **Ordem de Markov:** Bigrama (`N=2`) olha `1` palavra anterior → **1ª ordem**; Trigrama (`N=3`) olha `2` palavras anteriores → **2ª ordem**.
-> 3. **Underflow:** troque produto de probabilidades por **soma de logaritmos**.
->
-> **O erro clássico:** marcar que o trigrama é modelo de Markov de **terceira** ordem (TCE-PI 2025, falso — é de **segunda** ordem) ou confundir *n-gramas* com *NER* para representar termos compostos como "Ministério Público" (MPE-SC 2022).
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
-> - FGV, TCE-PI 2025 → V–F–V: bigrama usa só a palavra anterior (V); trigrama **não** é Markov de 3ª ordem, é de 2ª (F); logaritmos evitam **underflow numérico** (V) (gab. E) (PLN, p. 97–98).
-> - FGV, TCU 2022 → submatriz TF-IDF de 2 documentos de 11 palavras para *Rosas*, *Choram* e *Sorriem*: *Rosas* zera nos dois (`log 2/2 = 0`); *Choram* (doc A) e *Sorriem* (doc B) valem `(log 2)/11` (gab. C) (PLN, p. 113–114).
-> - FGV, MPE-SC 2022 → tratar termos compostos por mais de um token (ex.: *"Ministério Público"*) como unidade linguística distinta: **representação por n-gramas** (gab. D) (PLN, p. 118–119).
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#Índice de Jaccard (similaridade entre conjuntos)]]: métrica complementar à similaridade de cosseno para comparar conjuntos de palavras ou caracteres.
-
-### Embeddings (Word2Vec, GloVe, BERT), RAG e Dimensionalidade
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-**Word Embeddings** mapeiam palavras para **vetores densos de baixa dimensionalidade**, preservando relações semânticas e sintáticas e <mark>mitigando a maldição da dimensionalidade</mark> típica das matrizes esparsas (BoW/TF-IDF) *(Estratégia RFB · PLN, p. 53–63, 97, 109–110)*.
-
-Comparativo dos principais modelos de representação vetorial *(Estratégia RFB · PLN, p. 53–61, 104–105, 114–115)*:
-
-| Modelo | Natureza do vetor | Como aprende | Cache por vocábulo? |
-| --- | --- | --- | --- |
-| **Word2Vec** (CBOW / Skip-Gram) | **denso e estático** (1 vetor fixo por palavra) | rede neural **rasa/linear** (não profunda) sobre janela de contexto local | **sim** |
-| **GloVe** | **denso e estático** | combina **estatísticas globais** (matriz de coocorrência de todo o corpus) com aprendizado vetorial | **sim** |
-| **Doc2Vec (PV-DM)** | vetor por **parágrafo/documento** | adiciona `Paragraph ID` às palavras de contexto; **considera a ordem das palavras** (ao contrário da média de vetores), mas tem **maior custo computacional** | — |
-| **BERT** | **denso e contextual/dinâmico** (muda conforme a frase) | **Transformer bidirecional** (olha antes e depois); pré-treino em **MLM** (linguagem mascarada) e **NSP** (próxima sentença) + *fine-tuning* | **não** (depende da sentença) |
-
-- **CBOW × Skip-Gram (Word2Vec)** *(p. 53–54)*:
-  - **CBOW** (*Continuous Bag-of-Words*): prevê a **palavra central** a partir do contexto; treino mais rápido, levemente melhor para palavras frequentes.
-  - **Skip-Gram**: prevê as **palavras de contexto** a partir da palavra central; funciona bem com poucos dados e palavras raras (janela típica ~10 palavras).
-  - ⚠️ **Pegadinha:** Word2Vec **não** ignora o contexto (ele usa o contexto local para aprender), mas gera vetor **estático** após o treino (ex.: *"banco"* fica com o mesmo vetor médio em qualquer frase).
-- **RNN × Transformer** *(p. 56)*:
-  - **RNN (Redes Neurais Recorrentes):** processa sequencialmente mantendo estado oculto (memória), capturando ordem e dependência contextual melhor que Word2Vec/BoW/TF-IDF sem usar Transformers; porém o processamento sequencial dificulta paralelização e perde contexto em textos longos.
-  - **Transformer:** usa **autoatenção (*self-attention*)** e processa a sequência **em paralelo**, capturando dependências de longo alcance (base dos *foundation models* e tarefas *Seq2Seq*). ⚠️ O custo computacional e de memória da atenção cresce **quadraticamente** com o tamanho da sequência (não tem menor custo em absoluto para sequências muito longas).
-- **RAG (*Retrieval-Augmented Generation*)** *(p. 58–59, 102–103, 107)*: combina **recuperação de informação** em bases externas confiáveis (via embeddings em *vectorstores*) com **geração** em LLM na hora da consulta (*inferência*). <mark>Mitiga alucinações e desatualização</mark>, permite **atualizar conhecimento sem retreinar** a rede neural e dá **rastreabilidade** (citar a fonte).
-- **Matrizes esparsas e Redução de Dimensionalidade** *(p. 61–63)*: matrizes de coocorrência/BoW em vocabulários reais (~50.000 palavras) têm quase todas as células zeradas (**esparsas**), gerando a **Maldição da Dimensionalidade** (mais difícil achar similaridades e maior custo). Resolve-se com **embeddings densos de baixa dimensão** ou técnicas de redução como **PCA** e **t-SNE**.
-
-> [!tip]- Lupa: embeddings estáticos × contextuais × RNN/Transformer (erro 10/11)
-> **A ideia em uma frase:** Word2Vec e GloVe congelam um vetor por palavra (estáticos → vão para cache); RNN e BERT/GPT adaptam o vetor à frase (contextuais → não vão para cache fixo).
->
-> **O passo a passo:**
-> 1. Quer **cachear um vetor por palavra do vocabulário**? Só os **estáticos**: `Word2Vec` e `GloVe` (nunca BERT, GPT-2 ou TF-IDF).
-> 2. Quer diferenciar **Word2Vec × GloVe**? Word2Vec = rede neural **rasa** + janela local (CBOW: contexto→palavra; Skip-Gram: palavra→contexto); GloVe = **coocorrência global** no corpus inteiro.
-> 3. Quer capturar **dependência contextual na frase** sem Transformer na lista? **RNN** (vence BoW, TF-IDF e Word2Vec).
-> 4. Quer reduzir **alucinação** buscando em base externa no momento da consulta? **RAG**.
->
-> **O erro clássico:** dizer que Word2Vec usa rede neural **profunda** (TRF-1 2024, falso — é rasa), inverter CBOW com Skip-Gram, achar que BERT/GPT permitem cache de vetor único por palavra (TCU 2022), ou dizer que RAG reduz dados de treinamento ou usa aprendizado por reforço (STN 2024).
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
-> - FGV, CAGE-RS 2025 → **word embeddings**: representação vetorial de palavras em espaço de baixa dimensão que preserva relações semânticas (gab. A) (PLN, p. 97).
-> - FGV, CVM 2024 → vetores reais de baixa dimensionalidade obtidos via `word2vec`: **word embeddings** (gab. E) (PLN, p. 101–102).
-> - FGV, TCE-PA 2024 → técnicas de representação numérica vetorial de palavras em NLP: **word2vec e GloVe** (gab. A) (PLN, p. 59–60).
-> - FGV, TRF-1 2024 → **GloVe** captura correlações globais além das locais (Word2Vec não usa rede profunda; CBOW não é fatoração; Skip-Gram prevê contexto, não palavra central) (gab. B) (PLN, p. 104–105).
-> - FGV, Pref. Macaé 2024 → técnica para capturar dependência contextual de palavras na frase: **Redes Neurais Recorrentes (RNN)** (vence BoW, TF-IDF e Word2Vec estático) (gab. D) (PLN, p. 105).
-> - FGV, TCU 2022 → modelos compatíveis com **caching** de vetores de todo o vocabulário: **Word2Vec e GloVe** (estáticos; BERT e GPT-2 são contextuais) (gab. D) (PLN, p. 114–115).
-> - FGV, TCE-ES 2023 → `word embeddings` resolve a **maldição da dimensionalidade** ao representar palavras em vetores de baixa dimensão (gab. C) (PLN, p. 109–110).
-> - FGV, TJDFT 2022 → **Paragraph Vector (PV-DM)** vs. média de vetores: razão = **considera a ordem das palavras**; contrapartida = **maior custo computacional** (gab. A) (PLN, p. 116–117).
-> - FGV, STN 2024 → **RAG** enriquece modelos generativos com bases externas no momento da geração, elevando precisão e riqueza (gab. E) (PLN, p. 102).
-> - FGV, TCE-PA 2024 → **RAG**: I e II corretas (combina recuperação + geração e busca em bases confiáveis durante a consulta); III incorreta pelo gabarito (gab. D) (PLN, p. 102–103).
-> - FGV, TJ-RR 2024 → técnica para mitigar alucinações combinando modelos generativos com recuperação em bases confiáveis: **RAG** (gab. D) (PLN, p. 107).
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#IA Generativa: modelos de difusão]]: risco de alucinação mitigado pela arquitetura RAG.
-> - [[P2 - Fluência de Dados CD#LSTM (Long Short-Term Memory)]] e [[P2 - Fluência de Dados CD#Redes neurais e deep learning]]: arquitetura recorrente comparada aos Transformers.
-
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q64 (gab. A · oficial, definitivo)
-> **Trecho usado:** "Word Embeddings mapeiam palavras para vetores densos de baixa dimensionalidade, preservando relações semânticas e sintáticas e mitigando a maldição da dimensionalidade típica das matrizes esparsas…"
-> **Como cobrou:** PLN — Word Embeddings — Confundir *word embeddings* com remoção de *stopwords* (E) ou árvores de decisão (B); a certa é "(A) uma representação vetorial de palavras em um espaço de baixa dimensão, que preserva relações semânticas entre elas."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q64]]
-
-### Tarefas clássicas: Classificação, Análise de Sentimentos e Modelagem de Tópicos
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Classificação de Textos** *(Estratégia RFB · PLN, p. 64–67)*: tarefa de aprendizado **supervisionado** que atribui rótulos/categorias predefinidos a documentos (ex.: filtragem de **SPAM**, categorização de notícias, **análise de sentimentos**). Três abordagens: **baseada em regras** (manual, sofre com polissemia), **baseada em ML** (extração/treino + teste; gargalo na rotulagem manual; usa modelos simples com BoW/TF-IDF ou Deep Learning para ironia/nuances) e **híbrida**.
-- **Análise de Sentimentos (Mineração de Opinião)** *(p. 68–72, 98–99)*: caso particular de classificação de texto que identifica polaridade emocional (positivo, negativo, neutro; pontuação típica de `-1,0` a `+1,0`).
-  - **Sentenças objetivas** (fatos) × **subjetivas** (opiniões — foco principal).
-  - **Duas abordagens:** **baseada em léxico/regras** (não supervisionada/híbrida: dicionário de polaridades, extração de frases, indicador de orientação e média) × **supervisionada (ML)** (treino rotulado com Naive Bayes, SVM, Redes Neurais).
-  - **Granularidade** (quanto menor, mais específica): documento → sentença → palavra/dicionário → aspecto.
-  - **Desafios:** dupla negação, ironia, gírias/estrangeirismos, polissemia e **dificuldade de rotulagem manual** (ex.: avaliações falsas em e-commerce).
-- **Modelagem de Tópicos Latentes** *(p. 73–79)*: conjunto de técnicas **não supervisionadas** para descobrir temas ocultos (*latentes*, não *patentes*) por coocorrência de palavras. **Nuvem de Palavras (*Word Cloud*)** visualiza a frequência de termos de forma proporcional ao tamanho da fonte (p. 74).
-  - ⚠️ **Classificação de tópicos × Modelagem de tópicos** *(p. 75)*: classificação é **supervisionada** e normalmente **mutuamente exclusiva** (1 classe por documento); modelagem de tópicos é **não supervisionada** e **não mutuamente exclusiva** (um documento mistura vários tópicos).
-
-Comparativo dos modelos de tópicos latentes *(Estratégia RFB · PLN, p. 77–79, 112–113, 117–118)*:
-
-| Técnica | Base matemática | Característica decisiva em prova |
-| --- | --- | --- |
-| **LSA** (*Latent Semantic Analysis*) | decomposição em valores singulares (**SVD**) | gera pesos positivos e **negativos**; sem pressuposto probabilístico; **pouco interpretável** |
-| <mark>**LDA**</mark> (*Latent Dirichlet Allocation*) | modelo **estatístico generativo** (distribuição de **Dirichlet**) | cada documento = **distribuição de probabilidade sobre tópicos**; cada tópico = **distribuição de probabilidade sobre todas as palavras** do corpus (não gera títulos automáticos; palavra pode estar em vários tópicos) |
-| <mark>**NMF**</mark> (*Non-Negative Matrix Factorization*) | decomposição matricial **estritamente não negativa** (`≥ 0`) | combinação aditiva, representação **esparsa** e de alta **interpretabilidade / inspeção humana** |
-
-> [!tip]- Lupa: classificação × sentimentos × tópicos (LSA × LDA × NMF)
-> **A ideia em uma frase:** classificação exige rótulos (supervisionada); modelagem de tópicos descobre misturas de assuntos sem rótulos (não supervisionada); e entre os modelos de tópicos, LDA é probabilidade dupla e NMF é não negatividade interpretável.
->
-> **O passo a passo:**
-> 1. Pergunta pede exemplos de **classificação de documentos**? Só tarefas que rotulam o documento inteiro: **SPAM** e **análise de sentimento** (tokenização, stopwords, POS e NER são pré-processamento ou rotulação de token).
-> 2. Pergunta descreve *extrair frases com padrões + indicador de orientação + média*? Isso é **léxico/regras**, não algoritmo **supervisionado** (TCE-PI 2025).
-> 3. Pergunta pede resultado do **LDA**? Distribuição de probabilidade de **documentos sobre tópicos** + distribuição de probabilidade de **tópicos sobre palavras** (TCU 2022).
-> 4. Pergunta pede **interpretabilidade / inspeção** com representação **esparsa e estritamente não negativa**? **NMF** (TJDFT 2022).
->
-> **O erro clássico:** dizer que no LDA cada documento pertence a **um único tópico** ou cada palavra pertence a **um único tópico**, ou chamar o fluxo lexical de análise de sentimentos de "supervisionado".
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 26)
-> - FGV, TCE-PI 2025 → Análise de sentimentos: I e II corretas (separar objetivo/subjetivo; difícil rotular reviews falsas); III falsa (padrões + indicador + média é abordagem lexical/heurística, não supervisionada) (gab. B) (PLN, p. 98–99).
-> - FGV, TCU 2022 (Q22 e Q31) → resultado do **LDA**: cada documento tem distribuição de probabilidade sobre tópicos e cada tópico tem distribuição de probabilidade sobre todas as palavras do corpus (gab. E) (PLN, p. 112–113, 119–120).
-> - FGV, TJDFT 2022 → modelo de tópicos com foco em interpretabilidade e inspeção: **Non-Negative Matrix Factorization (NMF)**, pela representação esparsa e estritamente não negativa (gab. C) (PLN, p. 117–118).
-> - FGV, MPE-SC 2022 → exemplos de **classificação de documentos**: **filtragem de SPAM e análise de sentimento** (gab. C) (PLN, p. 118).
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#Aprendizado de máquina: tipos de aprendizado e tipos de problema]]: separação entre tarefas supervisionadas (classificação) e não supervisionadas (modelagem de tópicos).
-> - [[P2 - Fluência de Dados CD#Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais]]: classificadores usados na abordagem supervisionada de classificação de textos e análise de sentimentos.
-
-## Engenharia de prompt
-- [ ] status [dom:: 0] [peso:: 2]
-
-**Engenharia de prompt**: criar instruções otimizadas (perguntas, contexto, exemplos) para orientar um modelo generativo; pequenos ajustes no comando mudam muito o resultado *(Estratégia RFB · IA, p. 149)*.
-
-| Técnica | Como funciona |
-| --- | --- |
-| <mark>**Zero-shot**</mark> | só a instrução, **sem exemplos**; depende do pré-treino |
-| <mark>**Few-shot**</mark> | **poucos exemplos resolvidos** no próprio prompt mostram o padrão (2+2=4, 3+3=6… 7+7=?) |
-| **Chain of Thought (CoT)** | pede o raciocínio em **etapas** antes da resposta; ajuda em lógica e cálculo |
-| **Zero-shot CoT** | sem exemplos, mas pede explicitamente "passo a passo" |
-| **Self-consistency** | gera várias cadeias de raciocínio e fica com a resposta **mais recorrente** |
-| **Árvore de pensamentos** | explora caminhos alternativos e escolhe o mais promissor, como uma árvore de decisão |
-| **Role prompting** | o modelo assume um papel ("você é um professor de banco de dados") |
-| **Instruction prompting** | instruções explícitas de formato, estilo e limite |
-| **ReAct** | raciocina, age (consulta ferramenta ou base), observa e refina |
-| **Decomposition** | divide o problema em subtarefas e depois integra |
-
-*(p. 150–151)*
-
-> [!tip]- Lupa: quantos exemplos o prompt traz?
-> **A ideia em uma frase:** o número de exemplos separa zero-shot de few-shot; o pedido de raciocínio em passos é o que faz o CoT.
->
-> **O passo a passo:**
-> 1. Nenhum exemplo → **zero-shot**.
-> 2. Alguns exemplos certos e errados antes do caso novo → **few-shot** (TCE-PE 2025, cláusulas de contrato).
-> 3. "Explique passo a passo" → **CoT**; sem exemplos e com esse pedido → **zero-shot CoT**.
-> 4. Várias respostas e votação → **self-consistency**.
->
-> **O erro clássico:** dizer que o zero-shot exige "grande conjunto de exemplos" (STN 2024, falso), confundir o *soft prompt* (ajuste de embeddings) com few-shot, ou achar que prompt precisa ser escrito em Python ou SQL.
-
-> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
-> - FGV, TCE-PE 2025 → exemplos de cláusulas corretas e incorretas antes de analisar as novas: **few-shot prompt** (gab. E) (IA, p. 195).
-> - FGV, STN 2024 → F–V–V–V: o zero-shot **não** exige exemplos; CoT decompõe o raciocínio; few-shot usa poucos exemplos; zero-shot CoT combina os dois (gab. E) (IA, p. 214).
-> - FGV, TCE-PE 2025 → instruções explícitas, exemplos e delimitação da tarefa aumentam a chance de resposta adequada; o prompt afeta a segurança (gab. C) (IA, p. 201).
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#Processamento de Linguagem Natural e LLMs]]: os modelos que o prompt orienta.
-> - [[P2 - Fluência de Dados CD#IA Generativa: modelos de difusão]]: a alucinação, risco que o prompt bem feito reduz mas não elimina.
-
-
-
-### Segurança em dados usados por IA e automação (prompts, bases de treinamento e OWASP LLM)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Riscos ao inserir dados sensíveis em ferramentas de IA (`[externa]` — OWASP Top 10 for LLM Applications; item `19.1` do programa RFB):**
-  - **Vazamento de informações em prompts (*Sensitive Information Disclosure*):** colar dados pessoais (LGPD), informações sob **sigilo fiscal** (`CTN, art. 198`), credenciais ou segredos institucionais em LLMs públicos/não homologados pode expor os dados em **logs**, **treinamento futuro** do fornecedor ou respostas a terceiros.
-  - ***Prompt Injection* (direta e indireta):** entradas maliciosas que levam o modelo a ignorar instruções de sistema e vazar contexto, chaves ou documentos internos — **direta** (digitada pelo usuário) ou **indireta** (embutida em e-mail, PDF ou página lida pelo modelo).
-  - **Controle de acesso em RAG e *guardrails*:** em arquiteturas RAG (*Retrieval-Augmented Generation*), o modelo só pode recuperar documentos que o usuário solicitante tem permissão de ver (**menor privilégio**), com filtros (*guardrails*) na entrada e na saída.
-- **Cuidados com bases usadas para treinamento, teste e validação (`[externa]` — OWASP / governança de ML; item `19.2` do programa RFB):**
-  - **Envenenamento de dados (*Training Data Poisoning*):** adulteração maliciosa de dados de pré-treinamento ou *fine-tuning* para injetar **vieses**, *backdoors* ou respostas corrompidas no modelo.
-  - **Separação rigorosa e *data leakage*:** manter separação estrita entre bases de **treinamento, validação e teste** para evitar vazamento de dados (*data leakage*) que mascare a acurácia real; testar resiliência com *adversarial testing* antes de ir à produção.
-  - **Privacidade na origem:** aplicar **anonimização/pseudonimização**, minimização de dados, controle de linhagem (*data lineage*) e revisão de licenças/sigilo antes de incorporar qualquer base ao pipeline de IA.
-
-> [!tip]- Lupa: 3 ameaças clássicas de segurança em IA (OWASP LLM)
-> - **A ideia:** na IA generativa, o risco existe na **entrada** (prompt), na **base** (treinamento/RAG) e na **saída** (vazamento).
-> - **Como não confundir:**
->   1. ***Prompt Injection*** = atacante manipula o **prompt** (direto ou escondido em um arquivo) para sequestrar o comportamento do LLM.
->   2. ***Sensitive Information Disclosure*** = modelo **vaza** dado sigiloso/pessoal (inserido em prompt, memorizado no treino ou puxado sem filtro de um RAG).
->   3. ***Training Data Poisoning*** = atacante contamina a **base de treinamento/fine-tuning** para corromper o modelo desde a raiz.
-> - **O erro clássico:** achar que "usar RAG elimina risco de vazamento" — sem controle de acesso por usuário no índice vetorial, o RAG pode devolver documentos restritos para quem não tem permissão.
-
-> [!info]- Ponte
-> - [[#Política de IA da Receita Federal (Portaria RFB 647/2026)]]: normas internas da RFB sobre sigilo legal, supervisão humana e uso seguro de IA.
-> - [[P2 - Tecnologia da Informação#Segurança da informação; malwares; backup]]: pilares CID, classificação da informação e controles de acesso.
-
 ## Índice de Jaccard (similaridade entre conjuntos)
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -2314,16 +2325,6 @@ Também pode comparar caracteres dentro de palavras (interseção ÷ união das 
 
 
 # Bloco E: Power BI, AED, Ferramentas de BI e Visualização de Dados, Ferramentas de análise de dados e observabilidade
-
-## - Análise Exploratória de Dados (AED) — variáveis qualitativas e quantitativas
-- [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
-
-Na classificação de variáveis em AED, os valores não numéricos são **qualitativos**, subdivididos em:
-
-- **nominais** — categorias sem ordem (ex.: raça, cor);
-- **ordinais** — categorias com ordem (ex.: tamanho de roupa, classe social).
-
-⚠️ **Discreta não é subtipo de qualitativa** — é classificação de variável **quantitativa** (valores inteiros e contáveis). O erro clássico de banca troca "nominal" por "discreta" dentro da árvore de variáveis qualitativas.
 
 ## - Integração de Sistemas
 - [ ] status [dom:: 2] [peso:: 3]

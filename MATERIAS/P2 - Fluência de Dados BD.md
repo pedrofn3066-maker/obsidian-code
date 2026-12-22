@@ -538,6 +538,234 @@ Incidência baixa em todos, segundo o próprio PDF *(Estratégia RFB · Principa
 > **Como cobrou:** Bancos NoSQL — Cassandra, Neo4j e MongoDB — Troca clássica: inverter Cassandra (família de colunas) com Neo4j (grafos); a certa é "(E) F – F – V."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q52]]
 
+## NoSQL
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
+
+**A ideia em uma frase:** há quatro tipos de banco NoSQL, e <mark style="background:#fff88f">a estrutura do dado indica o tipo</mark>: pares de chave e valor, documentos, famílias de colunas ou grafos.
+
+|Tipo de banco NoSQL|Estrutura|Melhor uso|
+|---|---|---|
+|**Chave/Valor**|Chave → Valor|Cache, sessões, alta velocidade|
+|**Documentos**|JSON/BSON/XML|Aplicações web, APIs, dados semiestruturados|
+|**Colunas (Column Family)**|Famílias de colunas|Big Data, analytics|
+|**Grafos**|Nós + arestas + propriedades|Redes sociais, fraude, recomendações|
+
+**Chave-valor: rápido, mas com consulta simples** (comentário de questão)
+
+> A afirmativa está **CORRETA**, pois o armazenamentos **key–value** (pares chave-valor) são extremamente rápidos e escaláveis, mas oferecem apenas acesso simples, através da **recuperação direta pela chave**.
+Isso significa que não oferecem consultas complexas. Essas consultas simples não permitem junções complexas em diferentes locais de armazenamento contendo referências, como nos modelos relacionais, por exemplo. Além disso, não há filtragens por atributos internos (além da chave) e não há padronização entre diferentes bancos key–value.
+**Os armazenamentos de pares chave-valor são os menos adequados para uso em sistemas que precisam consultar dados em diferentes armazenamentos de pares chave-valor.**
+
+**Documentos: atributos aninhados**
+
+Como é possível notar nos exemplos acima, os dados em documentos podem conter **atributos aninhados e arrays**.  O **atributo aninhado** presente nesse exemplo é o campo:
+"preferencias": {
+"idioma": "pt-BR",
+"tema": "escuro"
+Mais especificamente, '`preferencias'` é um **atributo composto** (ou documento embutido). Dentro dele existem outros atributos: '`idioma'` e '`tema'`. Esses campos **não estão no mesmo nível** do atributo '`usuario'`, por isso são chamados de **aninhados** (_nested attributes_).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q1 (gab. B · preliminar)
+> **Trecho usado:** "Grafos|Nós + arestas + propriedades|Redes sociais, fraude, recomendações"
+> **Como cobrou:** conceito — vínculos entre empresas, sócios e notas com consultas de caminhos; a certa é "(B) banco de grafos com nós, relacionamentos e propriedades, com consultas orientadas a padrões e caminhos"
+> **Lastro:** PDF p. 2 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q1]]
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q75 (Específicos)
+> **Q75 (Específicos, gab. A · oficial, definitivo)**
+> **Trecho usado:** "Chave/Valor|Chave → Valor|Cache, sessões, alta velocidade|"
+> **Como cobrou:** conceito — a certa diz: "Suporte para recuperação de valores por chave com latência muito baixa, adequado a leituras repetitivas."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q75]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q29 (gab. E · preliminar)
+> **Trecho usado:** "Chave/Valor … Documentos … Colunas (Column Family) … Grafos"
+> **Como cobrou:** conceito — asserções: I "Os bancos de dados NoSQL são adequados a cenários com altíssimo volume de dados e necessidade de escalabilidade horizontal" PORQUE II "Esses bancos adotam modelos de dados flexíveis, como chave-valor, documento, coluna e grafo, que dispensam a adoção de um esquema relacional prévio e fixo"; a certa é "(E) As asserções I e II são verdadeiras, e a II é uma justificativa correta da I". A nota traz os quatro modelos; "esquema flexível" e "escalabilidade horizontal" do NoSQL não estão nela.
+> **Lastro:** PDF p. 12 · Q29
+
+### Conceitos e características
+- [ ] status [dom:: 0] [peso:: 2]
+
+**NoSQL** (*Not Only SQL*) é o conjunto de SGBDs **não relacionais**, que não seguem o modelo de tabelas e SQL e foram feitos para grandes volumes, alta escalabilidade, estruturas flexíveis ou semiestruturadas e alta disponibilidade em ambiente distribuído. <mark>Não substitui o relacional: é alternativa complementar</mark> e pode ser usado junto com ele *(Estratégia RFB · NoSQL, p. 4 e 55)*. O PDF marca incidência **altíssima** neste tópico.
+
+| Critério | NoSQL | SQL (relacional) |
+| --- | --- | --- |
+| Modelo | não relacional | relacional |
+| Armazenamento | diversificado (chave-valor, documentos, colunas, grafos) | tabelas (linhas e colunas) |
+| Esquema | flexível ou ausente (*schemaless*) | fixo e predefinido |
+| Dados mais adequados | semiestruturados ou não estruturados | estruturados |
+| Escalabilidade | em geral <mark>horizontal</mark> | em geral vertical |
+| Exemplos | MongoDB, Cassandra, HBase, Neo4j, Redis, DynamoDB | Oracle, MySQL, PostgreSQL, SQL Server |
+
+*(p. 56)*
+
+- **Escalabilidade vertical:** aumentar os recursos de **um** servidor (RAM, processador, disco); tem limite físico e encarece rápido. **Horizontal:** acrescentar servidores e distribuir a carga entre eles (p. 58).
+- Em geral **não impõem integridade referencial** nem esquema rígido: a validação e a consistência passam para a **aplicação** (p. 57–58).
+- **Não há linguagem de consulta padrão** entre os NoSQL; cada tipo tem a sua (p. 57). Joins entre conjuntos são o ponto fraco.
+- Em geral **não garantem ACID pleno**: privilegiam disponibilidade e desempenho (ver ACID × BASE abaixo).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Big Data]]: volume, velocidade e variedade são o motivo de o NoSQL existir.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
+> - FGV, DATAPREV 2024 → NoSQL é adequado a alta disponibilidade e escalabilidade horizontal; erradas: "segue estritamente ACID", "usa sempre o modelo relacional", "sempre grafos" (gab. C) (p. 88).
+> - FGV, TJ-MS 2024 → o banco que guarda grafos, documentos e chave-valor é o NoSQL (gab. B) (p. 90).
+> - FGV, IBGE 2016 → das características "modelo conhecido a priori e estável", "integridade rigorosa" e "velocidade e escalabilidade preponderantes", só a última favorece NoSQL (gab. E) (p. 99).
+> - FGV, TJ-BA 2015 → só uma afirmativa certa: privilegiam rapidez e disponibilidade em detrimento da consistência; erradas: esquema previamente definido, proibição de linguagem tipo SQL, garantia ACID (gab. A) (p. 99).
+> - FGV, Recife 2014 → certas: em geral não garantem ACID; não exigem esquema prévio; errada: "suportam tabelas relacionais" (gab. C, I e III) (p. 100).
+
+### Distribuição e níveis de consistência
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Recurso | O que faz |
+| --- | --- |
+| **Replicação** | cópias idênticas em vários servidores, para disponibilidade e tolerância a falhas; **síncrona** (atualiza tudo junto) ou **assíncrona** (em segundo plano) |
+| **Particionamento (fragmentação)** | divide os dados em partes menores por algum critério (faixa, categoria) |
+| **Sharding** | <mark>particionamento horizontal</mark>: cada *shard* (servidor) guarda só uma parte dos dados; o conjunto forma o banco |
+| **Hashing consistente** | dados e nós num anel de hash: acrescentar ou retirar nó redistribui pouco |
+| **View materializada** | consulta pré-computada guardada fisicamente, para leitura rápida |
+| **Indexação** | estrutura que acelera busca em campos (documentos JSON, colunas, propriedades de grafo) |
+| **Cache** | dados mais acessados em memória rápida (interno, como no Redis, ou externo) |
+
+*(Estratégia RFB · NoSQL, p. 60)*
+
+**Níveis de consistência:** a **forte** garante que toda leitura receba o valor gravado mais recentemente no sistema (<mark>ou um erro</mark>, se não puder); a **fraca** ou **eventual** tolera atraso na replicação e inconsistência de curto prazo, que converge depois *(p. 79 e 96, nas questões comentadas)*.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices]]: view materializada e índice são os mesmos conceitos do relacional.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
+> - FGV, DATAPREV 2024 → sharding é o particionamento horizontal que distribui os dados entre nós; erradas: timestamps, conciliação de escrita, ausência de esquema (gab. E) (p. 89).
+> - FGV, Câmara dos Deputados 2023 → premissa da coerência forte: toda leitura recebe o valor mais recentemente gravado **no network**, ou um erro; erradas: "no nó de origem", "no nó central" (gab. A) (p. 96).
+> - FGV, São José dos Campos 2024 → só a III certa (consistência forte × fraca); erradas: "estruturas tabulares" e "relacional" como tipo de NoSQL (gab. D) (p. 79).
+
+### ACID × BASE e teorema CAP
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+| ACID (relacional) | BASE (NoSQL) |
+| --- | --- |
+| **Atomicidade**: tudo ou nada | **Basically Available**: o sistema sempre aceita a requisição, mesmo sem processá-la na hora |
+| **Consistência**: de um estado válido a outro válido | **Soft state**: o estado não precisa ser constante e pode convergir depois |
+| **Isolamento**: transações simultâneas não interferem | **Eventual consistency**: as réplicas <mark>convergem com o tempo</mark> para o mesmo estado |
+| **Durabilidade**: o confirmado persiste mesmo com falha | |
+
+*(Estratégia RFB · NoSQL, p. 63)*
+
+**Teorema CAP** (ou **teorema de Brewer**): num sistema **distribuído** é impossível garantir ao mesmo tempo as três propriedades; <mark>só duas por vez</mark> *(p. 29 e 64)*.
+
+| Letra | Propriedade | Significado |
+| --- | --- | --- |
+| **C** | *Consistency* (consistência) | todos os clientes veem o mesmo dado, o mais recente, em qualquer nó; a gravação só é "bem-sucedida" depois de replicada |
+| **A** | *Availability* (disponibilidade) | toda requisição recebe resposta, mesmo com nós fora do ar (pode não ser a mais atual) |
+| **P** | *Partition tolerance* (tolerância a partição) | o sistema continua funcionando mesmo com falha de comunicação entre nós |
+
+*(p. 65)*
+
+| Tipo | Garante | Sacrifica | Exemplos do PDF |
+| --- | --- | --- | --- |
+| **CP** | consistência + partição | disponibilidade: o nó inconsistente fica fora até a partição acabar | MongoDB (em certas configurações), Redis |
+| **AP** | disponibilidade + partição | consistência: nós isolados podem devolver dado velho; ressincroniza depois | Cassandra, DynamoDB |
+| **CA** | consistência + disponibilidade | tolerância a partição; <mark>não é viável em ambiente distribuído real</mark> | — |
+
+*(p. 30–32)* Como a partição de rede não se evita, na prática a escolha é **entre C e A quando P acontece**. Em geral os NoSQL <mark>enfraquecem a consistência</mark> (consistência eventual) para manter disponibilidade e tolerância a partição (p. 32–33). O PDF marca incidência **baixa**, mas a RFB cobrou em 2023.
+
+> [!tip]- Lupa: o que a banca troca no CAP
+> **A ideia em uma frase:** CAP = Consistency, Availability, Partition tolerance; com a rede partida, escolhe-se entre C e A.
+> **O passo a passo:** 1) confira as três palavras da sigla; 2) se aparecer atomicidade, durabilidade, persistência, completude, concorrência, cache ou performance, a alternativa é falsa, porque isso é ACID ou outra coisa; 3) confira a definição de cada letra: P é **continuar operando** apesar da falha de comunicação, não "parar de operar com consistência"; 4) em "o NoSQL costuma abrir mão de...", a resposta é consistência.
+> **O erro clássico:** ler o "A" do CAP como Atomicidade. O "A" do ACID é atomicidade; o "A" do CAP é disponibilidade (*availability*).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Transações (Locks, ACID, etc.)]]: o ACID das transações relacionais, que o BASE relaxa.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q79 (gab. C · definitivo)
+> **Trecho usado:** "**Teorema CAP** (ou **teorema de Brewer**): num sistema **distribuído** é impossível garantir ao mesmo tempo as três propriedades" + a tabela C (*Consistency*), A (*Availability*), P (*Partition tolerance*)
+> **Como cobrou:** conceito — pediu os três requerimentos; a certa é "(C) Consistency, Availability e Partition Tolerance"; as erradas trocam termos por *Atomic transactions*, *Persistency*, *Concurrency* e *Caching*.
+> **Lastro:** Estratégia RFB · NoSQL, p. 29 e 64–65 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q79]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
+> - **FGV, RFB 2023 (AFRFB) → CAP = Consistency, Availability e Partition Tolerance (gab. C) (p. 93).**
+> - **FGV, SEFAZ-AM 2022 → só a I certa (consistência = dados mais atualizados); erradas: "atomicidade" e "performance" como propriedades do CAP (gab. A) (p. 97).**
+> - FGV, ALESC 2024 → muitos NoSQL relaxam a consistência; as outras duas propriedades são disponibilidade e tolerância a partições (gab. A) (p. 87).
+> - FGV, TRF-1 2024 → a propriedade presente em bancos para grandes volumes é ser eventualmente consistente (gab. E) (p. 88).
+> - FGV, TJ-RJ 2024 → F–F–F: a sigla não é Completeness/Atomicity; atomicidade não é propriedade do CAP; tolerância a partição é **continuar** operando (gab. E) (p. 90).
+> - FGV, PROCEMPA 2014 → CAP = Consistency, Availability, Partition tolerance (gab. C) (p. 101).
+
+### Os quatro modelos e quando usar cada um
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+| Modelo | Como guarda | Forte em | Fraco em | Exemplos |
+| --- | --- | --- | --- | --- |
+| **Chave-valor** | pares chave → valor, como uma **tabela hash**; o valor pode ser qualquer coisa | acesso muito rápido pela chave exata: cache, sessão, carrinho | consulta por valor, filtro, relacionamento; sem ACID e sem integridade referencial | Redis, Voldemort, BerkeleyDB |
+| **Colunar** (família de colunas) | dados guardados <mark>por atributo</mark>, não por registro | ler um subconjunto (todos os valores de uma coluna); Big Data, análise | recuperar o registro inteiro, que exige ir a várias colunas | Cassandra, HBase, BigTable |
+| **Documento** | documentos autocontidos em **JSON, BSON ou XML**, com identificador único, agrupados em coleções | <mark>schemaless</mark>: documentos da mesma coleção podem ter campos diferentes; aninhamento e listas; aplicações web, APIs, consultas dinâmicas | relacionamentos complexos entre documentos | MongoDB, CouchDB, Riak |
+| **Grafo** | **nós** (instâncias), **arestas** (relacionamentos) e **propriedades** em ambos, com rótulos | percorrer relacionamentos: redes sociais, recomendação, fraude, genealogia | — (é o que mais se distancia dos outros) | Neo4j, AllegroGraph, Virtuoso |
+
+*(Estratégia RFB · NoSQL, p. 35–50 e 66–71)*
+
+- **Chave-valor:** é o modelo mais simples; não há linguagem padrão, só inserir, ler e remover pela chave; o relacionamento fica na aplicação (p. 35–37).
+- **Documento:** o JSON permite campo multivalorado (lista) e documento aninhado; o **JSONPath** seleciona e extrai dados de um JSON (p. 44–45).
+- **Grafo:** os nós correspondem às **linhas** (tuplas) do relacional, não às colunas; as chaves de acesso aos nós são geradas pelo sistema; há dois modelos principais, o **RDF** (triplas sujeito–predicado–objeto, Web Semântica) e o **LPG** (*Labeled Property Graph*, nós e arestas com rótulos e propriedades) (p. 48–50).
+
+> [!tip]- Lupa: o cenário decide o modelo
+> **A ideia em uma frase:** a FGV descreve um sistema e pergunta o modelo; a palavra-chave do cenário aponta a resposta.
+> **O passo a passo:** 1) "relações", "conexões", "caminhos", "rede", "muitos-para-muitos", "rastreabilidade entre..." → **grafo**; 2) "JSON", "perfil com campos variados", "estrutura hierárquica", "registro autocontido" → **documento**; 3) "acesso pela chave", "cache", "sessão", "velocidade de leitura e escrita" → **chave-valor**; 4) "análise de grandes volumes por atributo", "Big Data analítico" → **colunar**; 5) nos nomes: Cassandra é colunar, MongoDB é documento, Neo4j é grafo, Redis é chave-valor.
+> **O erro clássico:** trocar os SGBDs de modelo (Cassandra "orientado a grafos", Neo4j "família de colunas") ou dizer que documentos escalam "verticalmente".
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#JSON]] e [[P2 - Fluência de Dados CD#XML]]: os formatos do modelo de documentos.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
+> - **FGV, RFB 2023 (cargo não indicado no PDF) → o *store* que privilegia velocidade de leitura e escrita, sem esquema prévio, é o *Key Value* (gab. B) (p. 92).**
+> - **FGV, SEFAZ-RS 2025 → F–F–V: Cassandra não é grafo nem ACID pleno; Neo4j não é colunar; MongoDB guarda documentos (gab. E) (p. 77). ⚠️ O PDF discorda do item III (MongoDB não armazena XML nativamente) e acha que cabia recurso; vale o gabarito oficial.**
+> - FGV, TCE-RR 2025 → o modelo que guarda JSON e XML sem esquema rígido é o de documentos (gab. A) (p. 73).
+> - FGV, TCE-RR 2025 → Cassandra (colunas) e MongoDB (documentos) (gab. B) (p. 76).
+> - FGV, TCE-PE 2025 → grafo para relações entre servidores, empresas e licitações: eficiência em **travessias e consultas de caminhos**; errada: "ACID completo em escrita distribuída" (gab. E) (p. 73).
+> - FGV, TCE-PE 2025 → perfis de servidores = documento; análise de relacionamentos = grafo (gab. E) (p. 74).
+> - FGV, TCE-PE 2025 → relações numerosas e complexas, muitos-para-muitos = grafos (gab. B) (p. 75).
+> - FGV, DPE-RO 2025 → documentos são autoexplicativos, com atributos e tipos diferentes (gab. C) (p. 77).
+> - FGV, MPU 2025 → rede de promotores, juízes, réus e advogados = grafo (gab. D) (p. 78).
+> - FGV, TCE-PA 2024 → F–F–F: nós correspondem às linhas, não às colunas; grafo não usa chave estrangeira; grafo aguenta grande volume (gab. E) (p. 80).
+> - FGV, TJ-MT 2024 → banco de documentos guarda JSON, BSON ou XML com estrutura flexível (gab. E) (p. 81).
+> - FGV, TCE-PA 2024 → V–F–F: documentos usam JSON/BSON; escalam **horizontalmente**; não usam normalização para evitar redundância (gab. C) (p. 81).
+> - FGV, Macaé 2024 → documental para dados hierárquicos e complexos (gab. D) (p. 83).
+> - FGV, TRF-1 2024 → esquema definido *a posteriori*, conforme o dado chega: orientado a grafo (gab. E) (p. 84). ⚠️ Documento também seria natural; vale o gabarito oficial.
+> - FGV, CVM 2024 → rastreabilidade entre documentos: modelo sem esquema que guarda as associações direta e explicitamente (grafo) (gab. E) (p. 85).
+> - FGV, Belo Horizonte 2024 → grafos: V–F–F; manipulação por caminhos e adjacência é V; "não suporta restrição de integridade" e "não precisa de índice" são F (gab. B) (p. 85).
+> - FGV, Belo Horizonte 2024 → documentos: certas II (livres de esquema, validação na aplicação) e III (pares atributo-valor aninhados, sem integridade referencial); errada I ("não podem ser multimídia") (gab. D) (p. 86).
+> - FGV, TJ-SE 2023 → schemaless com entidades em nós e relacionamentos em arestas = grafo (gab. A) (p. 91).
+> - FGV, TJ-RN 2023 → figura com nós, arestas e propriedades = grafo (gab. B) (p. 93).
+> - FGV, TJ-RN 2023 → dataset ilustrado com nós e arestas rotuladas = grafo (gab. A) (p. 94).
+> - FGV, BBTS 2023 → `{titulo, corpo, categoria, vistas, assuntos: [...]}` é um documento (gab. A) (p. 95).
+> - FGV, IBGE 2017 → vértices e arestas com propriedades = grafo (gab. C) (p. 98).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 12)
+> - FGV, MPU 2025 → descobrir padrões nas relações entre promotores, juízes, réus e advogados (uma "rede social") = NoSQL orientado a grafos, com nós e arestas (gab. D) (p. 89).
+> - FGV, INPE 2024 → relação certa entre SGBD e tipo: Neo4j, grafos; erradas: Cassandra de documentos, HBase chave-valor, MongoDB colunar, Redis de documentos (gab. D) (p. 97–98).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q68 (gab. B · oficial)
+> **Trecho usado:** "pares chave → valor, como uma tabela hash … acesso muito rápido pela chave exata: cache, sessão, carrinho"
+> **Como cobrou:** conceito — NoSQL Key-Value privilegia velocidade, alta vazão de leitura/escrita e ausência de esquema
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q68]]
+
+> [!tip]- Lupa de prova: NoSQL Key-Value — velocidade sem esquema (padrão de 1 prova)
+> **O padrão:** ATRFB 2023 Q68, modelo NoSQL pelo caso de uso; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado).
+> **A armadilha:** Confundir Key-Value (acesso ultrarrápido pela chave sem esquema) com Document (JSON consultável por campos) ou Wide-Column.
+> **Como resolver:** Velocidade máxima + alta vazão leitura/escrita + sem esquema prévio = **Key-Value** (chave-valor).
+
+### Orientação a agregados
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Agregado** é a unidade lógica de dados <mark>lida e gravada como um todo</mark> (ex.: o pedido com cliente, itens e endereço num único documento). A classificação, popularizada por **Martin Fowler**, não é um quinto tipo: agrupa os modelos que trabalham assim *(Estratégia RFB · NoSQL, p. 53–54)*.
+
+- **São orientados a agregados:** chave-valor (o agregado é o valor), documento (o documento inteiro) e colunar (a linha ou família de colunas).
+- **Não é:** o **grafo**, porque o valor dele está em atravessar relacionamentos, sem fronteira rígida de agregado.
+- Vantagens: menos joins, leitura em bloco, particionamento fácil entre servidores (escala horizontal), modelagem flexível. O PDF marca incidência **baixíssima**.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]]: o join que o agregado evita, porque guarda junto o que o relacional espalha em tabelas.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
+> - FGV, Macaé 2024 → orientação a agregados = guardar juntos os dados relacionados, em documentos ou coleções; errada: "normalizar em várias tabelas" e "exclusivo do relacional" (gab. C) (p. 82).
+
+
+
 ## - Catálogo e Dicionário de Dados
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -936,6 +1164,573 @@ Processo sistemático de decomposição de tabelas relacionais para **eliminar r
 
 
 
+
+
+## - Sublinguagens SQL (DDL, DML, DQL, DCL e DTL)
+- [ ] status [dom:: 2] [peso:: 3]
+
+| Sublinguagem | Significado | Comandos principais | O que faz |
+| --- | --- | --- | --- |
+| **DDL** | *Data Definition Language* | `CREATE`, `ALTER`, `DROP`, `TRUNCATE` | Define e altera a **estrutura** dos objetos (tabelas, views, índices) |
+| **DML** | *Data Manipulation Language* | `INSERT`, `UPDATE`, `DELETE` | Manipula os **dados** (linhas) dentro das tabelas |
+| **DQL** | *Data Query Language* | `SELECT` | Consulta/recupera dados (alguns autores incluem dentro de DML) |
+| **DCL** | *Data Control Language* | `GRANT`, `REVOKE` | Controla **permissões e acesso** de usuários |
+| **DTL / TCL** | *Data/Transaction Control Language* | `BEGIN`, `COMMIT`, `ROLLBACK`, `SAVEPOINT` | Controla **transações** (confirmar ou desfazer blocos de operações) |
+
+**TCL e DCL** *(Estratégia RFB · SQL, p. 183–199)*
+
+- **Transação**: várias operações tratadas como **uma unidade, tudo ou nada**: atômica, consistente, isolada e persistente (p. 183–184).
+- <mark>`COMMIT`</mark>: grava a transação **de forma permanente**; até ele, INSERT, UPDATE e DELETE ficam num estado intermediário (p. 185–187).
+- <mark>`ROLLBACK`</mark>: desfaz as alterações desde o último `COMMIT` ou `ROLLBACK`, ou até um `SAVEPOINT`; trabalha com o **log de transações**, não com backup (p. 190).
+- `SAVEPOINT` e `SET TRANSACTION` também existem; o PDF não os detalha (p. 184).
+- <mark>`GRANT privilégios ON objeto TO usuários;`</mark> concede e <mark>`REVOKE privilégios ON objeto FROM usuários;`</mark> retira (p. 195–198). Os nove privilégios: SELECT, INSERT, UPDATE, DELETE, REFERENCES, USAGE, UNDER, TRIGGER e EXECUTE (p. 194–195).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - FGV, TCE-RR 2025 → só DDL: **ALTER, CREATE e DROP** (INSERT é DML) (gab. B) (p. 288).
+> - FGV, TCE-PE 2025 → só DDL: **ALTER, CREATE, DROP e TRUNCATE** (GRANT e REVOKE são DCL; BACKUP e RESTORE não são DDL) (gab. E) (p. 298).
+> - FGV, TCE-PE 2025 → V–V–F–F: DELETE é DML e não apaga a estrutura; REVOKE é DCL, UPDATE é DML e TRUNCATE é DDL; **SAVEPOINT é TCL, não DCL** (gab. A) (p. 297).
+> - FGV, CM Fortaleza 2024 → GRANT → DCL; TRANSACTION → DTL; SELECT → DQL; INSERT → DML; DROP → DDL (gab. E, 5–4–3–2–1) (p. 320).
+> - FGV, INPE 2024 → só DML: **SELECT, INSERT, DELETE e UPDATE** (DROP, CREATE, ALTER e TRUNCATE são DDL) (gab. C) (p. 72).
+> - FGV, TCE-ES 2022 → cancelar permissão de alteração já concedida: **REVOKE** (gab. B) (p. 198–199).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Transações (Locks, ACID, etc.)]]: as propriedades ACID que o COMMIT e o ROLLBACK garantem.
+> - [[P2 - Fluência de Dados BD#- Segurança em Banco de Dados]]: GRANT e REVOKE como controle de acesso.
+
+## - Consultas e Comandos em SQL
+- [ ] status [dom:: 3] [peso:: 3]
+
+**SQL** *(TEC · SQL, p. 1)*: linguagem de consulta <mark>declarativa</mark>. Permite definir a estrutura do banco (criar tabelas e visões) e manipular os dados (inserir, remover, atualizar, consultar). Na consulta se especifica **qual resultado** se quer, **não como chegar nele**, o que dá liberdade ao SGBD para otimizar. É a linguagem de consulta **padrão dos SGBDs relacionais**; os SGBDs não seguem o padrão à risca, mas as diferenças são pequenas, o que facilita migrar de um para outro.
+
+### CREATE TABLE, tipos e restrições
+
+```sql
+CREATE TABLE ALUNO (
+  CPF CHAR(11) PRIMARY KEY,
+  Nome VARCHAR(50) NOT NULL,
+  Data_Nascimento DATE NOT NULL
+);
+```
+
+**Tipos de dados** *(p. 2–4)*: o tipo especifica o **domínio** do atributo.
+
+| Tipo | Regra |
+| --- | --- |
+| Inteiro | `INTEGER` ou `INT`; também `BIGINT` e `SMALLINT` (mudam o valor máximo e mínimo) |
+| Decimal | `DECIMAL(precisão, escala)` ou `NUMERIC(precisão, escala)`: precisão = total de dígitos; escala = dígitos à direita da vírgula |
+| Tamanho fixo | `CHAR(n)` ou `CHARACTER(n)`: cadeia menor é completada com brancos, ignorados na comparação |
+| Tamanho variável | `VARCHAR(n)` ou `CHARACTER VARYING(n)`: n é o máximo de caracteres |
+| Booleano | `BOOLEAN`: TRUE ou FALSE |
+| Data | `DATE`: só aceita datas válidas (mês não passa de 12) |
+| Hora | `TIME`: HH:MM:SS; admite precisão em segundos fracionários e fuso |
+
+Cadeias de caracteres: entre **aspas simples**, **diferenciam maiúsculas de minúsculas**, comparam com `>`, `>=`, `<`, `<=` (ordem alfabética: 'Casa' é menor que 'Piscina') e concatenam com <mark>`||`</mark> (`'abc' || '999'` resulta em `'abc999'`).
+
+> [!warning]- Formato de DATE no PDF
+> O PDF (p. 3) informa o formato DD-MM-YYYY para `DATE`, mas os exemplos das consultas usam `22/10/1958` e literais de data sem aspas (p. 12–13). Não tratar o formato como regra de prova sem conferir no SGBD.
+
+**CREATE DOMAIN** *(p. 4)*: cria um domínio personalizado.
+
+```sql
+CREATE DOMAIN TIPO_PLACA AS CHAR(7);
+```
+
+**Restrições** *(p. 4–8)*: mecanismos que garantem a integridade e a consistência dos dados.
+
+| Restrição | O que faz |
+| --- | --- |
+| `NOT NULL` | o atributo não aceita nulo; sem ela, o campo pode receber nulo |
+| `DEFAULT` | valor padrão usado quando o INSERT não informa o atributo |
+| `CHECK` | restrição de **regra de negócio**; o INSERT que a viola falha com erro. Ex. do PDF: `SALARIO DECIMAL(7, 2) NOT NULL CHECK (SALARIO >= 1045.00)` |
+| `UNIQUE` | o atributo não aceita valores repetidos |
+| `PRIMARY KEY` | equivale a `UNIQUE` **e** `NOT NULL` ao mesmo tempo. Chave simples: na coluna ou como `PRIMARY KEY (CPF)`; chave **composta**: obrigatoriamente na forma `PRIMARY KEY (a, b)` |
+| `FOREIGN KEY` | indica o atributo e a tabela referenciados (`REFERENCES tabela(atributo)`). Chave simples: na coluna ou como cláusula `FOREIGN KEY (...) REFERENCES ...`; chave **composta**: obrigatoriamente como cláusula. A tabela pode ter qualquer número de chaves estrangeiras |
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q3 (gab. B · preliminar)
+> **Trecho usado:** "CHECK | restrição de regra de negócio; o INSERT que a viola falha com erro. Ex. do PDF: SALARIO DECIMAL(7, 2) NOT NULL CHECK (SALARIO…"
+> **Como cobrou:** conceito — lacunas do CREATE TABLE; a certa é "(B) INTEGER; PRIMARY KEY; VARCHAR(100); CHECK; FOREIGN KEY"; a (D) troca VARCHAR por CHAR
+> **Lastro:** PDF p. 2 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q3]]
+
+```sql
+PRIMARY KEY (CPF_AUTOR, TITULO)
+CPF_DONO CHAR(11) NOT NULL REFERENCES PESSOA(CPF)
+FOREIGN KEY (CPF_AUTOR, TITULO) REFERENCES LIVRO(CPF_AUTOR, TITULO)
+```
+
+> [!warning]- Erros de digitação nos exemplos do PDF
+> No exemplo de `VENDA_LIVRO` (p. 8) falta a vírgula depois de `CODIGO INT PRIMARY KEY`; e no `INSERT` com colunas fora de ordem (p. 10) faltam aspas em `'joaquim@dominio.com'`. Acima ficam só os trechos que ilustram a regra.
+
+**Integridade referencial** *(p. 8–9)*: o que fazer ao excluir ou atualizar uma linha **referenciada** por chave estrangeira (ex.: apagar a PESSOA cujo CPF está em CACHORRO). Ações, declaradas com `ON DELETE` e `ON UPDATE`:
+
+| Ação | Efeito |
+| --- | --- |
+| <mark>RESTRICT</mark> | **rejeita** a exclusão/atualização; é o padrão se nenhuma outra for especificada (segundo o PDF) |
+| <mark>SET NULL</mark> | permite e coloca **NULL** na chave estrangeira |
+| <mark>SET DEFAULT</mark> | permite e coloca o **valor padrão** definido na chave estrangeira |
+| <mark>CASCADE</mark> | permite e **propaga**: exclui/atualiza também a linha que referencia |
+
+```sql
+CPF_DONO CHAR(11) REFERENCES PESSOA(CPF) ON DELETE CASCADE ON UPDATE CASCADE
+```
+
+> [!warning]- Conferir: RESTRICT como ação padrão
+> O PDF (p. 8) afirma que RESTRICT é a opção padrão do banco. Uma busca rápida (fontes não oficiais) indica que, no PostgreSQL, o padrão é NO ACTION, que se comporta como RESTRICT quando a restrição não é adiável. Conferir na documentação do SGBD antes de tratar como regra de prova.
+
+> [!tip]- Lupa: as quatro ações referenciais
+> **A ideia em uma frase:** a ação diz o que acontece com as linhas **filhas** (as que têm a chave estrangeira) quando a linha **pai** referenciada é excluída ou atualizada.
+>
+> **O passo a passo** (exemplo do PDF, p. 8–9): PESSOA tem Joaquim (CPF 09809485910) e CACHORRO tem Belinha com `CPF_DONO` = 09809485910. Excluir Joaquim:
+> 1. `RESTRICT`: a exclusão é **rejeitada**.
+> 2. `SET NULL`: Joaquim sai e a chave de Belinha vira **NULL**.
+> 3. `SET DEFAULT`: Joaquim sai e a chave de Belinha recebe o **valor padrão**.
+> 4. `CASCADE`: Joaquim sai e **Belinha também é excluída**. Em `ON UPDATE CASCADE`, mudar o CPF de Joaquim muda também o `CPF_DONO` de Belinha.
+>
+> **O erro clássico:** a banca troca o efeito de uma ação pelo de outra (ex.: SET NULL "exclui as linhas dependentes"), diz que CASCADE só vale para exclusão (vale para `ON DELETE` e `ON UPDATE`), ou que sem cláusula a ação é CASCADE (o PDF diz RESTRICT).
+
+**Complementos do curso RFB** *(Estratégia RFB · SQL, p. 259–271)*
+
+| Tipo | Regra |
+| --- | --- |
+| `TEXT` / `CLOB` | grandes blocos de texto (CLOB = *Character Large Object*) |
+| `BLOB` | dados binários grandes: arquivos, imagens, vídeos, áudios |
+| `SMALLINT` / `INT` / `BIGINT` | inteiros de cerca de 2, 4 e 8 bytes |
+| `FLOAT` / `REAL` | ponto flutuante, cerca de 4 bytes, valor **aproximado** |
+| `DOUBLE` | ponto flutuante com mais precisão, cerca de 8 bytes |
+| `DECIMAL(P,S)` / `NUMERIC(P,S)` | precisão <mark>exata</mark>: indicado para valores monetários e contábeis |
+| `DATETIME` / `TIMESTAMP` | data e hora no mesmo campo |
+| `YEAR` | só o ano, com quatro dígitos |
+
+- <mark>`PRIMARY KEY` = `NOT NULL` + `UNIQUE`</mark>: a coluna `UNIQUE` não se repete, mas **pode ser nula**; a `NOT NULL` não é nula, mas **pode se repetir** (p. 269). Ao definir a chave primária, o banco **cria um índice automaticamente** (p. 269).
+- Outros comandos DDL: `ALTER TABLE` (manipula colunas ou restrições) e `RENAME TABLE` (renomeia a tabela) (p. 266).
+- `CHECK` aceita qualquer expressão booleana e vale para uma coluna ou para a tabela inteira (combinação de colunas); `DEFAULT` aceita constante ou expressão, como `CURRENT_DATE` (p. 270–271).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - FGV, TJ-SE 2023 → restrição que identifica cada registro de forma única **sem aceitar nulo**: `PRIMARY KEY` (UNIQUE aceita nulo; NOT NULL não garante unicidade) (gab. E) (p. 58–59).
+> - FGV, TJ-SE 2023 → campo `NUM_PROCESSO, INTEGER, NOT NULL, PRIMARY KEY`: identificador único do registro na tabela (gab. E) (p. 325–326).
+> - FGV, TJ-RN 2023 → todo brasileiro tem um CPF; alguns têm passaporte e CNH: `CPF ... not null UNIQUE`, `CNH ... UNIQUE`, `Passaporte ... UNIQUE` (gab. B) (p. 323–325).
+> - FGV, TRF-1 2024 → implementar os relacionamentos para que nenhuma transação os destrua: `FOREIGN KEY` (gab. E) (p. 61–62).
+> - FGV, TCE-PA 2024 → validar a cronologia das etapas no valor inserido: `CHECK` (gab. A) (p. 65–66).
+> - FGV, DATAPREV 2024 → acrescentar coluna em tabela que já existe: `ALTER TABLE` (gab. B) (p. 43).
+> - FGV, CM Taubaté 2022 → a coluna referenciada pela chave estrangeira tem de ser chave primária ou ter restrição `UNIQUE` (só o item I certo, gab. A) (p. 332–333).
+> - FGV, TCE-TO 2022 → `T2.B2` aceita nulo e referencia `T1.A1`, que é `UNIQUE`: cada linha de T2 se relaciona a **0 ou 1** linha de T1 (gab. D) (p. 330–331).
+> - FGV, BANESTES 2021 → duas tabelas referenciadas pedem duas cláusulas: `foreign key (A) references T1(A), foreign key (C) references T2(C)`; uma chave estrangeira não aponta para duas tabelas (gab. A) (p. 335–337).
+> - FGV, TRT-16 2022 → esquema em imagem (não veio no texto); gab. D, "a tabela Y não pode ter mais linhas que a tabela X" (p. 329–330).
+
+
+### Remover, limpar, inserir e atualizar
+
+| Comando | Efeito | A tabela continua? |
+| --- | --- | --- |
+| `DROP TABLE nome;` | remove **completamente** a tabela do banco | **não** |
+| `TRUNCATE TABLE nome;` | elimina **todas** as linhas; <mark style="background:rgba(255,0,0,0.25)">desempenho melhor que o DELETE</mark>; internamente é como um DROP seguido de recriar a tabela | **sim** |
+| `DELETE FROM nome;` | remove **todas** as linhas | **sim** (vazia) |
+| `DELETE FROM nome WHERE condição;` | <mark style="background:rgba(255,0,0,0.25)">remove só as linhas em que a condição é verdadeira</mark> (nenhuma, uma ou várias) | **sim** |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q9 (gab. D · preliminar)
+> **Trecho usado:** "DROP TABLE nome; remove completamente a tabela do banco"
+> **Como cobrou:** conceito — a certa é «(D) executar DROP TABLE para remover a tabela e seus dados do banco»; (A) e (E) usam TRUNCATE e DELETE
+> **Lastro:** PDF p. 3 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q9]]
+
+> [!tip]- Lupa: DROP × TRUNCATE × DELETE
+> **A ideia em uma frase:** só o `DROP` leva a **tabela** embora; `TRUNCATE` e `DELETE` mexem só nas **linhas**.
+>
+> **O passo a passo:** o objetivo é esvaziar a tabela mantendo a estrutura: `TRUNCATE` (mais rápido) ou `DELETE` sem `WHERE`. O objetivo é tirar só algumas linhas: `DELETE ... WHERE`. O objetivo é apagar a própria tabela: `DROP TABLE` (TEC · SQL, p. 9, 11).
+>
+> **O erro clássico:** a banca diz que o `TRUNCATE` "remove a tabela do banco" ou que o `DROP` "mantém a estrutura"; ou troca o desempenho (o PDF diz que o `TRUNCATE` tem desempenho melhor que o `DELETE`).
+
+**INSERT** *(p. 10–11)*: insere novas linhas. Sem lista de colunas, os valores seguem **a ordem da tabela**; com lista, qualquer ordem. É possível **omitir** colunas que aceitam nulo (recebem NULL) e as com `DEFAULT` (recebem o padrão). Todas as restrições valem: valor do domínio; chave primária sem nulo e sem repetir; chave estrangeira apontando para valor que existe; `NOT NULL` sem nulo; `UNIQUE` sem repetir.
+
+```sql
+INSERT INTO ALUNO VALUES ('12345678912', 'Joaquim', TRUE, 'joaquim@dominio.com');
+INSERT INTO ALUNO (CASADO, EMAIL, NOME, CPF) VALUES (TRUE, 'joaquim@dominio.com', 'Joaquim', '12345678912');
+```
+
+**UPDATE** *(p. 11–12)*: o `WHERE` é **opcional**; sem ele, o atributo é atualizado em **todas** as linhas. O `SET` aceita vários atributos e operações aritméticas.
+
+```sql
+UPDATE ALUNO SET Nome = 'Joaquim Silva' WHERE CPF = '09409894910';
+UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17;
+```
+
+> [!warning]- Vírgula decimal no exemplo do PDF
+> O PDF escreve `valor * 1,2` (p. 12). Em SQL o separador decimal costuma ser o ponto (`1.2`); conferir antes de reproduzir em prova ou prática.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - FGV, MPU 2025 → remover uma **tabela** do banco: `DROP` (ALTER modifica a estrutura; DELETE tira linhas) (gab. A) (p. 295–296).
+> - FGV, SEDUC-SP 2024 → F–V–V: o UPDATE **não insere** registros, atualiza os existentes (gab. C) (p. 303–304).
+> - FGV, TJ-SE 2023 → DELETE cuja condição é verdadeira em todas as linhas remove **todas** (gab. E) (p. 322–323).
+> - FGV, TCE-AM 2021 → `delete from T where b + d = c`: conferir linha por linha; só **uma** satisfaz (gab. B) (p. 338–340).
+> - **FGV, RFB 2023 (Analista Tributário)** → linhas apagadas por três DELETEs numa tabela de strings: **6, 5 e 6**; o II compara strings em ordem lexicográfica (gab. D) (p. 326–327). ⚠️ Os comandos estão em imagem e não vieram no texto extraído.
+
+
+### Consultas (SELECT)
+
+`SELECT atributos FROM tabelas WHERE condição;` *(p. 12–13)*. `*` devolve todos os atributos; o `WHERE` é **opcional**; operadores `=`, `>`, `>=`, `<`, `<=`, `<>` (diferente); lógicos `AND`, `OR`, `NOT`.
+
+- **Junção** *(p. 13–14)*: tabelas relacionadas por chave estrangeira; a **condição de junção** vai no `WHERE`: `SELECT Nome, Titulo FROM Autor, Livro WHERE CPF = CPF_Autor AND VALOR < 100;`
+- **Nomes iguais em relações diferentes** *(p. 15)*: qualificar com `RELACAO.atributo`. Apelidos: `FROM FUNCIONARIO F, DEPARTAMENTO D` ou `FUNCIONARIO AS F`; renomear coluna: `NOME AS 'Aniversariante'`.
+
+| Operador | Função |
+| --- | --- |
+| `DISTINCT` | logo após o `SELECT`; devolve só valores **distintos** (sem repetição) |
+| `BETWEEN` | valor **pertence a um intervalo**; <mark>inclui os extremos</mark> (`IDADE BETWEEN 20 AND 60` traz 20 e 60); vale também para datas |
+| `LIKE` | **casamento de padrão** em cadeia. Curingas: <mark>`%`</mark> = qualquer cadeia, inclusive vazia (zero, um ou vários caracteres); <mark>`_`</mark> = **um único** caractere. `'A%'` começa com A; `'_b%'` tem b na 2ª posição |
+| `IS NULL` / `IS NOT NULL` | testa se o valor é (ou não é) nulo |
+| `IN` | atributo **pertence a um conjunto** de valores; equivale a vários `OR` (`CATEGORIA IN ('Higiene', 'Comida')`) |
+
+**Funções de agregação** *(p. 18)*: recebem várias linhas e devolvem **um único valor**: `COUNT` (quantidade de linhas), `MAX`, `MIN`, `AVG` (média aritmética), `SUM` (soma). Ex.: `SELECT COUNT(nome) FROM FUNCIONARIOS WHERE SALARIO > 5000.00;`
+
+**ORDER BY** *(p. 18–19)*: vem **depois do `WHERE`**. `ASC` é **opcional** (crescente é o padrão); o decrescente **exige `DESC`**. Funciona com números, datas e qualquer tipo comparável.
+
+> [!tip]- Lupa: LIKE (% × _) e BETWEEN
+> **A ideia em uma frase:** no `LIKE`, `%` cobre **qualquer quantidade** de caracteres e `_` cobre **exatamente um**; o `BETWEEN` é um intervalo **fechado**.
+>
+> **O passo a passo:** `NOME LIKE 'A%'` traz quem começa com A (o `%` aceita zero ou mais caracteres, inclusive nenhum). `NOME LIKE '_b%'` exige **um** caractere qualquer e depois "b": o b fica na 2ª posição. `IDADE BETWEEN 20 AND 60` traz as idades 20, 21, ..., 60 (TEC · SQL, p. 16–17).
+>
+> **O erro clássico:** a banca troca `%` por `_` (dizer que `_` aceita vários caracteres, ou que `%` exige pelo menos um), ou diz que o `BETWEEN` **exclui** os extremos.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Conceitos e Fundamentos de Modelo Relacional;|Conceitos e Fundamentos de Modelo Relacional]]: a diferença `PRIMARY KEY` × `UNIQUE` (a primária não aceita NULL) foi cobrada pela IBAM Guarulhos Q37; o PDF diz o mesmo (a primária equivale a UNIQUE + NOT NULL).
+> - [[P2 - Fluência de Dados BD#1.6 AS REGRAS DE CODD|Regras de Codd]]: a #5 (sublinguagem de dados abrangente: definição de dados, visões, manipulação, restrições de integridade) e a #10 (integridade definida na linguagem relacional, não nos programas).
+> - [[P2 - Fluência de Dados BD#- Sublinguagens SQL (DDL, DML, DQL, DCL e DTL)|Sublinguagens SQL]]: o PDF de Catálogo chama `CREATE TABLE` e `DROP INDEX` de comandos DDL.
+> - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção|SQL: consulta, agregação, junção]]: as junções (JOIN); as consultas ficaram neste heading.
+> - [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)|Modelo Entidade-Relacionamento]]: a tabela LIVRO, com chave primária composta, é a entidade fraca Livro do MER.
+> - [[P2 - Fluência de Dados BD#- Catálogo e Dicionário de Dados|Catálogo e Dicionário de Dados]]: os comandos DDL (CREATE, DROP) são registrados no catálogo pelo SGBD.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q1 (gab. E · preliminar)
+> **Trecho usado:** "ORDER BY *(p. 18–19)*: vem depois do WHERE. ASC é opcional (crescente é o padrão); o decrescente exige DESC. Funciona com números, datas e qualquer…"
+> **Como cobrou:** conceito — lacunas I, II e III; a certa é "(E) WHERE; AND; ORDER BY"; a (B) põe HAVING no filtro de linhas
+> **Lastro:** PDF p. 2 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q1]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - FGV, PC-MG 2025 → igualdade exata: `SELECT * FROM clientes WHERE cidade = 'São Paulo';` (LIKE é para padrão; IN pede parênteses) (gab. B) (p. 289–290).
+> - FGV, CM Fortaleza 2024 → "Smart" em qualquer posição do tipo: `Tipo LIKE '%Smart%'` (gab. C) (p. 301–303).
+> - FGV, MPU 2025 → o valor gravado é 'Trabalhista', com T maiúsculo: `descricao = 'trabalhista'` falha; `descricao ilike 'trabalhista'` compara sem distinguir maiúsculas (gab. B) (p. 296–297).
+> - FGV, TCE-PI 2025 → eliminar registros redundantes: `DISTINCT` (INTERSECT e UNION combinam consultas) (gab. B) (p. 290–291).
+> - FGV, TCE-PI 2025 → vendedores sem repetição com venda acima de 10.000: `SELECT DISTINCT VendedorID FROM Vendas WHERE ValorVenda > 10000;` (gab. D) (p. 291–292).
+> - FGV, SEAD-AP 2022 → `SELECT DISTINCT A, C` em 4 linhas com uma combinação repetida: **3** linhas (gab. B) (p. 331–332).
+> - FGV, MP-AL 2018 → tabela com 1, 2, 3, 3, 4, 4, 5: os quatro comandos, executados em bloco, dão o mesmo resultado; o primeiro é um `DISTINCT` (gab. E) (p. 359–364).
+> - FGV, DETRAN-RN 2010 → `SELECT * FROM tabela;` seleciona **todas as colunas** (gab. C) (p. 91).
+> - FGV, TRT-24 2025 → script com CREATE, INSERT e um SELECT de soma: gab. A (370). ⚠️ O comentário do PDF soma 1.056 e não bate com o gabarito; a tabela não veio no texto (p. 305–307).
+
+### NULL e lógica de três valores
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
+
+**O que o NULL representa** *(Estratégia RFB · SQL, p. 262)*:
+
+| Interpretação | Exemplo do PDF |
+| --- | --- |
+| Valor **desconhecido** | existe, mas não se sabe (data de nascimento não conhecida) |
+| Valor **ausente** (retido) | existe, mas foi retido de propósito (telefone que a pessoa não quer listar) |
+| Valor **indefinido** | o atributo não se aplica à tupla (CONJUGE de quem não é casado) |
+
+**Comparar com NULL** *(p. 140)*: o NULL não é considerado um valor válido, e <mark>`NULL = NULL` não é verdadeiro</mark>. Comparação com `=`, `!=` ou outro operador relacional dá um terceiro valor, <mark>UNKNOWN</mark>. Para testar nulo, só <mark>`IS NULL` / `IS NOT NULL`</mark>.
+
+**Lógica de três valores** *(p. 263)*:
+
+| Expressão | Resultado |
+| --- | --- |
+| `TRUE AND NULL` | UNKNOWN |
+| `FALSE AND NULL` | <mark>FALSE</mark> (o FALSE domina o AND) |
+| `TRUE OR NULL` | <mark>TRUE</mark> (o TRUE domina o OR) |
+| `FALSE OR NULL` | UNKNOWN |
+| `NOT NULL` | UNKNOWN |
+
+O AND e o OR são simétricos: `NULL AND TRUE` dá o mesmo que `TRUE AND NULL` (p. 263).
+
+**Tratar faltantes e duplicados** *(p. 227–228)*:
+
+- `COALESCE(a, b, ...)`: devolve o **primeiro argumento não nulo**, da esquerda para a direita; se todos forem nulos, devolve NULL. Ex.: `SELECT COALESCE(ENDERECO, 'ENDEREÇO NÃO INFORMADO') FROM CLIENTES;`
+- `IFNULL(a, b)`: função do **MySQL**, com dois argumentos: se `a` é nulo, devolve `b`.
+- Excluir os nulos: `DELETE FROM CLIENTES WHERE ENDERECO IS NULL;`
+- Achar duplicados: `DISTINCT` ou `SELECT NOME FROM CLIENTES GROUP BY NOME HAVING COUNT(*) > 1;`. Tirar nulos e duplicados antes de processar é boa prática do ETL (p. 228).
+
+> [!tip]- Lupa: o WHERE só deixa passar TRUE
+> **A ideia em uma frase:** o WHERE mantém só a linha cuja condição dá **TRUE**; o UNKNOWN cai fora junto com o FALSE.
+>
+> **O passo a passo:**
+> 1. Troque cada comparação que envolve NULL por `?` (UNKNOWN): `nota <> null`, `Z = null` e `Z < X` com Z nulo, tudo vira `?`.
+> 2. Resolva AND e OR pela tabela: o `?` só desaparece diante de quem domina (FALSE no AND, TRUE no OR).
+> 3. `NOT ?` continua `?`.
+> 4. Exemplo do PDF (FGV STN 2024, p. 140–141): X = 10, Y = 20, Z = null. `Z is null or Z = null` → TRUE OR ? = **TRUE**, a linha volta. `not Z is null or Z = null` → FALSE OR ? = ?, a linha não volta.
+>
+> **O erro clássico:** achar que `nota <> null` traz as linhas preenchidas (traz **zero**) ou que `NOT (E = NULL)` equivale a `NOT (E IS NULL)` (não equivale).
+
+> [!warning]- Comentário do PDF: "resulta em false"
+> No comentário da questão do MP-AL 2018 (p. 359), o professor diz que qualquer comparação com null "resulta em false". A tabela do próprio PDF (p. 263) e a questão do STN (p. 140–141) tratam o resultado como UNKNOWN. No WHERE o efeito é o mesmo (a linha não passa), mas `NOT` de UNKNOWN continua UNKNOWN.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q80 (gab. D · definitivo)
+> **Trecho usado:** "FALSE AND NULL → FALSE; TRUE OR NULL → TRUE; NOT NULL → UNKNOWN"
+> **Como cobrou:** cálculo — com T, F e ? (unknown), quais expressões dão unknown: I `(T OR F) AND (? OR T)` = T; II `T AND ((? OR F) OR ?)` = ?; III `NOT (? AND (? AND ?))` = ?; a certa é "(D) II e III, apenas" (a mesma questão está no PDF, p. 19)
+> **Lastro:** PDF p. 263 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q80]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - FGV, STN 2024 → linha com Z nulo: só `(Z is null or Z = null)` devolve 1, porque TRUE OR UNKNOWN = TRUE (gab. A) (p. 140–141).
+> - FGV, BANESTES 2021 → `E <> NULL` e `not (E = NULL)` dão o mesmo resultado (nenhuma linha); `not (E is NULL)` é o que traz os preenchidos (gab. B) (p. 333–334).
+> - FGV, MP-AL 2018 → 100 registros, 15 com nota nula: `nota <> null` retorna **zero** linhas, sem erro (gab. B) (p. 359).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Consultas (SELECT)]]: `IS NULL` / `IS NOT NULL` na tabela de operadores.
+> - [[P2 - Fluência de Dados BD#- ETL (Extração, Transformação e Carga)]]: limpeza de nulos e duplicados antes da carga.
+> - [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]]: a mesma tabela-verdade do AND e do OR, aqui com um terceiro valor.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q69 (gab. A · oficial)
+> **Trecho usado:** "`NULL = NULL` não é verdadeiro … dá um terceiro valor, UNKNOWN. Para testar nulo, só `IS NULL` / `IS NOT NULL`"
+> **Como cobrou:** conceito — WHERE com `= NULL` avalia para UNKNOWN e retorna 0 linhas
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q69]]
+
+> [!tip]- Lupa de prova: Comparação com `= NULL` em SQL sempre retorna 0 linhas
+> **O padrão:** a lógica de três valores (`TRUE`, `FALSE`, `UNKNOWN`) caiu nas duas provas da RFB de 2023 (AFRFB Q80 e ATRFB Q69).
+> **A armadilha:** Achar que `NULL = NULL` dá `TRUE` quando a coluna realmente contém `NULL`.
+> **Como resolver:** `= NULL` e `!= NULL` sempre avaliam para `UNKNOWN`, que o `WHERE` descarta; para testar nulo, só `IS NULL` / `IS NOT NULL`.
+
+### Subconsultas: IN, EXISTS e anti-junção
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
+
+**IN** *(Estratégia RFB · SQL, p. 141–143)*: testa se o valor pertence a uma lista; abrevia vários `OR`; aceita `NOT IN` e **subconsulta**: `WHERE CIDADE IN (SELECT CAPITAL FROM CAPITAIS)`.
+
+**Dois tipos de subconsulta** *(p. 144–147)*:
+
+| | Não correlacionada | Correlacionada |
+| --- | --- | --- |
+| Depende da consulta externa? | não: roda sozinha | <mark>sim: referencia coluna da externa</mark> (rodada sozinha, dá erro) |
+| Quantas vezes roda | uma: primeiro a interna, depois a externa | <mark>uma vez para cada linha candidata da externa</mark> |
+| Exemplo do PDF | `IN (SELECT CAPITAL FROM CAPITAIS)` | `EXISTS (SELECT 1 FROM PEDIDOS P WHERE P.ID_CLIENTE = C.ID_CLIENTE)` |
+
+**EXISTS / NOT EXISTS** *(p. 146–148)*: <mark class="prova" style="background:rgba(0,170,170,0.28)">devolve TRUE se a subconsulta retorna **pelo menos uma linha** e FALSE se não retorna nenhuma</mark>. O conteúdo não importa (por isso `SELECT 1` ou `SELECT *` lá dentro). Para assim que acha a primeira linha; segundo o PDF, é mais eficiente que o IN quando a subconsulta devolve muitos registros. O PDF chama a correlacionada de "o assunto mais difícil de SQL" (p. 152).
+
+**Anti-junção: linhas de R1 sem par em R2** *(questões FGV do PDF, p. 310–314 e 357–359)*:
+
+| Forma | Funciona? |
+| --- | --- |
+| `WHERE NOT EXISTS (SELECT * FROM R2 WHERE R2.A = R1.A)` | sim |
+| `LEFT JOIN R2 ON ... WHERE R2.<coluna> IS NULL` | sim |
+| `WHERE (SELECT COUNT(*) FROM R2 WHERE R2.A = R1.A) = 0` | sim |
+| `WHERE R1.A NOT IN (SELECT A FROM R2)` | ⚠️ <mark>falha se R2.A tiver NULL</mark>: nenhuma linha volta |
+| `INNER JOIN R2 ON R1.A <> R2.A` | **não**: casa com qualquer linha diferente, inclusive nas linhas que têm par |
+
+**"Para todos" (divisão)** *(FGV TCE-RR 2025, p. 299–301)*: a consulta com `NOT EXISTS` e `EXCEPT` devolve os velejadores que reservaram **todos** os barcos, porque não sobra barco sem reserva daquele velejador.
+
+> [!tip]- Lupa: como ler uma subconsulta correlacionada
+> **A ideia em uma frase:** a subconsulta é uma pergunta de sim ou não feita **para cada linha** de fora, com os valores daquela linha.
+>
+> **O passo a passo** (exemplo do PDF, p. 149–152): ARVORE_GENEALOGICA (ASCENDENTE, DESCENDENTE) com (ALICE, LAURA), (BRUNO, ELIS), (BRUNO, HUGO), (ELIS, CAIO), (GABI, ALICE), (HUGO, GABI) e (JUDITH, LAURA). A linha externa volta se `EXISTS (SELECT * FROM ARVORE_GENEALOGICA AG WHERE AG.ASCENDENTE = 'BRUNO' AND AG.DESCENDENTE = ARVORE_GENEALOGICA.ASCENDENTE)`.
+> 1. Comece pelo filtro fixo da interna: `AG.ASCENDENTE = 'BRUNO'` só em (BRUNO, ELIS) e (BRUNO, HUGO).
+> 2. Logo, a interna devolve alguma linha quando o ASCENDENTE da linha externa é ELIS ou HUGO.
+> 3. Linhas externas com esse ascendente: (ELIS, CAIO) e (HUGO, GABI). Resultado: **2 linhas**, os registros cujo ascendente é descendente de Bruno.
+> 4. O atalho evita as 7 × 7 = 49 avaliações (p. 151).
+>
+> **O erro clássico:** achar que o EXISTS compara valores (ele só testa se há linha) ou contar as linhas da subconsulta em vez das linhas de fora que passam.
+
+> [!tip]- Lupa: "todos" com dois NOT EXISTS
+> **A ideia em uma frase:** o SQL não tem "para todo"; escreve-se "não existe um que falte".
+>
+> **O passo a passo:**
+> 1. Traduza: "tenista que venceu **todos** os torneios" = "tenista para quem **não existe** torneio que ele **não** tenha vencido".
+> 2. Cada "não existe" vira um `NOT EXISTS`: o de fora percorre os torneios (v2); o de dentro procura a vitória daquele tenista naquele torneio (v3).
+> 3. Forma da Q77 da RFB 2023: `select distinct Tenista from Vencedores v1 where not exists (select * from Vencedores v2 where not exists (select * from Vencedores v3 where v2.Torneio = v3.Torneio and v1.Tenista = v3.Tenista))`.
+> 4. A TCE-RR 2025 (p. 299–301) faz o mesmo com `NOT EXISTS` + `EXCEPT`: tira dos barcos os que o velejador reservou; se não sobra nenhum, ele reservou todos.
+>
+> **O erro clássico:** marcar o `exists` com `v1.Torneio = v1.Torneio` (a linha comparada com ela mesma, sempre verdadeiro) ou um `for all`, como nas alternativas erradas da Q77.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q77 (gab. E · definitivo)
+> **Trecho usado:** "a consulta com NOT EXISTS e EXCEPT devolve os velejadores que reservaram todos os barcos"
+> **Como cobrou:** consulta — tenistas que venceram todos os torneios da tabela Vencedores; a certa é "(E)", com dois `not exists` aninhados; (B) e (C) usam `exists` com `v1.Torneio = v1.Torneio`; (D) usa `for all`
+> **Lastro:** PDF p. 299–301 (questão análoga, TCE-RR 2025) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q77]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - FGV, TCE-AM 2021 → `update T set a = a + 32 where exists (select * from T t2 where T.c > t2.D)`: toda linha tem algum D menor que seu C; **quatro** linhas alteradas (gab. E) (p. 154–155 e 340–341).
+> - FGV, IMBEL 2021 → `select distinct A from R1 where exists (select * from R1 x where x.B > r1.A)`: o maior B é 3, então só A = 1 e A = 2 passam (gab. B). ⚠️ O comentário do PDF fala em NOT IN, que não está no comando; a conta acima segue o enunciado (p. 343–345).
+> - FGV, TJ-SE 2023 → TAB com 100 linhas, A chave primária e B = 10 em todas: o comando com subconsulta correlacionada devolve **1** linha (gab. B). ⚠️ O comando está em imagem, e o comentário se contradiz sobre maior ou menor A (p. 327–328).
+> - FGV, ALE-RO 2018 → DELETE com EXISTS correlacionado apaga as linhas cuja pessoa é descendente direta de João: **duas** (gab. C) (p. 351–353).
+> - FGV, ALEP 2024 → `left join alocacao a on a.id_recurso = r.id where a.id_projeto is null`: recursos alocados a **nenhum** projeto (gab. A) (p. 310–312).
+> - FGV, AL-TO 2024 → produtos sem fornecedor: LEFT JOIN com `IS NULL`; o `!=` e o `> all` não servem, e o INNER JOIN traz os fornecidos (gab. D) (p. 312–314).
+> - FGV, MP-AL 2018 → R1 sem par em R2: NOT EXISTS, COUNT(*) = 0 e NOT IN sobre INTERSECT funcionam; o `INNER JOIN ... ON r1.A <> r2.A` **não** (gab. C, o terceiro); o NOT IN puro falha se R2.A tiver NULL (p. 357–359).
+> - FGV, TCE-RR 2025 → NOT EXISTS com EXCEPT: velejadores com reserva para **todos** os barcos (gab. A) (p. 299–301).
+> - FGV, BANESTES 2021 → DELETE com subconsulta (contagem maior que 1 e menor valor): remove (2, 120, 10) e (2, 110, 10) (gab. D). Comando em imagem (p. 334–335).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]]: LEFT JOIN, base da anti-junção com `IS NULL`.
+> - [[P2 - Fluência de Dados BD#NULL e lógica de três valores]]: por que o `NOT IN` falha com NULL (a comparação dá UNKNOWN).
+> - [[P2 - Fluência de Dados BD#- Álgebra Relacional]]: a divisão relacional é o "para todos" da álgebra.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q70 (gab. D · oficial)
+> **Trecho usado:** "EXISTS / NOT EXISTS … devolve TRUE se a subconsulta retorna pelo menos uma linha e FALSE se não retorna nenhuma"
+> **Como cobrou:** cálculo — DELETE com EXISTS (igualdade: 6; concatenação A+B > r1: 5, pois 'EdsonMaria' é a menor) e IN (6)
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q70]]
+
+> [!tip]- Lupa de prova: DELETE com EXISTS correlacionado e ordem lexicográfica
+> **O padrão:** ATRFB 2023 Q70, quantas linhas o DELETE apaga com subconsulta correlacionada; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A AFRFB 2023 Q77 cobrou a divisão relacional com NOT EXISTS duplo.
+> **A armadilha:** Esquecer que `EXISTS` sem filtro de desigualdade casa a linha consigo mesma (apaga tudo) ou errar qual string concatenada é a menor em ordem alfabética.
+> **Como resolver:** Avalie a subconsulta linha a linha: em `>` estrito, exatamente o menor valor do conjunto (`'EdsonMaria'`) não tem antecessor e sobrevive.
+
+### Funções de texto, data e número
+- [ ] status [dom:: 0] [peso:: 2]
+
+Incidência baixíssima, segundo o PDF *(Estratégia RFB · SQL, p. 217–226)*.
+
+| Grupo | Função | O que faz |
+| --- | --- | --- |
+| texto | `CONCAT()` | concatena: `CONCAT('Olá,', ' ', 'Mundo')` → 'Olá, Mundo' |
+| texto | `LENGTH()` / `LEN()` | número de caracteres: `LENGTH('Olá')` → 3 |
+| texto | `SUBSTRING()` / `SUBSTR()` | extrai um trecho: `SUBSTRING('Olá, Mundo', 1, 3)` → 'Olá' |
+| texto | `UPPER()` / `LOWER()` | maiúsculas / minúsculas |
+| texto | `TRIM()` | tira espaços do início e do fim |
+| texto | `REPLACE()` | troca um trecho por outro |
+| texto | `INSTR()` | posição do trecho, contada a partir de 1; 0 se não achar: `INSTR('Olá, Mundo', 'Mundo')` → 6 |
+| data | `CURRENT_DATE()` | data atual (YYYY-MM-DD, sem hora) |
+| data | `NOW()` | data e hora atuais |
+| data | `EXTRACT()`, `YEAR()`, `MONTH()`, `DAY()` | extraem parte da data |
+| data | `DATE_FORMAT()` | formata a data |
+| número | `ABS()`, `ROUND()`, `POWER()`, `SQRT()`, `PI()` | absoluto, arredonda, potência, raiz, π |
+| número | `CEILING()` / `FLOOR()` | menor inteiro ≥ x / maior inteiro ≤ x |
+| número | `MOD()` | resto da divisão |
+| número | `RAND()` | aleatório entre 0 e 1 |
+
+### CTE (WITH) e window functions
+- [ ] status [dom:: 0] [peso:: 2]
+
+**CTE (*Common Table Expression*)** *(Estratégia RFB · SQL, p. 234–237)*: resultado **temporário com nome**, definido no início da instrução pela cláusula <mark>`WITH`</mark> e usado como tabela na consulta principal (SELECT, INSERT, UPDATE ou DELETE). Não fica salvo no banco: só existe enquanto a consulta roda. Faz o mesmo que uma subconsulta, com mais legibilidade e organização.
+
+```sql
+WITH vendas_altas AS (SELECT * FROM vendas WHERE valor > 10000)
+SELECT cliente, valor FROM vendas_altas;
+```
+
+**CTE recursiva** (`WITH RECURSIVE`, ou só `WITH` em alguns SGBDs): referencia a si mesma para percorrer hierarquias (organograma, árvore de categorias). Tem um **caso base** (o topo) e uma **parte recursiva** (liga um nível ao próximo) (p. 237).
+
+**Window functions (funções analíticas)** *(p. 238–241)*: calculam sobre um conjunto de linhas relacionadas à linha atual <mark>sem agrupar nem eliminar linhas</mark>, ao contrário do GROUP BY. Exemplo do PDF: vendas de Ana (100 e 200) e de Bruno (150 e 50). O GROUP BY devolve 2 linhas (Ana 300, Bruno 200); a função analítica mantém as 4 e põe o total do vendedor ao lado de cada uma.
+
+| Elemento | O que faz |
+| --- | --- |
+| `OVER()` | torna a função analítica: define a janela e mantém todas as linhas |
+| `PARTITION BY` | divide a janela em grupos independentes; o cálculo reinicia em cada um |
+| `ROW_NUMBER()` | número sequencial **único**, sem empate |
+| `RANK()` | ranking com empate que **pula** posições: 1, 2, 2, 4 |
+| `DENSE_RANK()` | ranking com empate **sem pular**: 1, 2, 2, 3 |
+| `LEAD()` / `LAG()` | valor da linha **seguinte** / **anterior** na ordem da janela |
+
+> [!tip]- Lupa: ROW_NUMBER × RANK × DENSE_RANK
+> **A ideia em uma frase:** os três numeram na ordem do `ORDER BY` da janela; a diferença aparece só no empate.
+>
+> **O passo a passo** (exemplo ilustrativo, sem lastro): notas 9, 8, 8 e 7.
+> 1. `ROW_NUMBER()` → 1, 2, 3, 4 (desempata de qualquer jeito).
+> 2. `RANK()` → 1, 2, 2, 4 (o empate consome duas posições).
+> 3. `DENSE_RANK()` → 1, 2, 2, 3 (o empate não abre lacuna).
+>
+> **O erro clássico:** trocar RANK e DENSE_RANK (quem pula é o RANK) ou dizer que a window function reduz as linhas como o GROUP BY.
+
+> [!example]- Cobrado em prova (questão do PDF Flu. 15)
+> - SEFAZ-RJ, Auditor Fiscal (banca não indicada no PDF) → a principal função do `WITH` é definir blocos de consulta nomeados que podem ser referenciados várias vezes (gab. E) (p. 236).
+
+
+
+
+## SQL: consulta, agregação, junção
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+
+- **Tipos de JOIN (junção explícita):**
+  - `INNER JOIN` (ou apenas `JOIN`): retorna **somente** as linhas que têm correspondência nas duas tabelas.
+  - `LEFT [OUTER] JOIN`: retorna **todas** as linhas da tabela à esquerda + correspondências da direita (`NULL` onde não houver par).
+  - `RIGHT [OUTER] JOIN`: retorna **todas** as linhas da tabela à direita + correspondências da esquerda.
+  - `FULL [OUTER] JOIN`: retorna todas as linhas de ambas as tabelas, preenchendo com `NULL` onde faltar par.
+  - `CROSS JOIN`: produto cartesiano (combina cada linha de A com todas de B; sem cláusula `ON`).
+- **Agregação (`GROUP BY`) e Filtragem (`WHERE` × `HAVING`):**
+  - **`WHERE`** filtra **linhas individuais ANTES** do `GROUP BY` — **não** aceita funções de agregação (`SUM`, `COUNT`, `AVG`).
+  - **`HAVING`** filtra **grupos DEPOIS** do `GROUP BY` — aceita funções de agregação (ex.: `HAVING SUM(valor) > 100000`).
+  - **`COUNT(*)` × `COUNT(coluna)`:** `COUNT(*)` conta todas as linhas (inclusive `NULL`); `COUNT(coluna)` ignora os `NULL` daquela coluna.
+  - **Ordem lógica de execução:** `FROM / JOIN` $\to$ `WHERE` $\to$ `GROUP BY` $\to$ `HAVING` $\to$ `SELECT` $\to$ `DISTINCT` $\to$ `ORDER BY` $\to$ `LIMIT`.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q42 (gab. D · oficial)
+> **Trecho usado:** "LEFT [OUTER] JOIN: retorna todas as linhas da tabela à esquerda + correspondências da direita (NULL onde não houver par)."
+> **Como cobrou:** cálculo — Linhas de LEFT JOIN e RIGHT JOIN; a certa é "(D) Sete/seis."
+> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q42]]
+
+> [!example] 📊 Figura: tipos de JOIN (Venn), ordem lógica de execução do SELECT e as 5 sublinguagens SQL
+> Figura ilustrativa (sem lastro). Visualiza exatamente o que cada JOIN retorna e por que `WHERE` e `HAVING` atuam em etapas diferentes do `SELECT`.
+> ![[Grafico - sql joins e ordem execucao.svg]]
+
+**Complementos do curso RFB** *(Estratégia RFB · SQL, p. 104–233)*
+
+- **Produto cartesiano**: tabelas no `FROM` separadas por vírgula, sem condição de junção, combinam **cada linha de uma com todas as da outra**: <mark>linhas = produto das quantidades</mark> (3 × 2 = 6) (p. 104–105). O `CROSS JOIN` é o mesmo produto (p. 108). Colunas de mesmo nome pedem apelido (`P.CODIGO`, `E.CODIGO`) (p. 105–106).
+- **Os cinco JOINs do padrão ANSI**: INNER, LEFT, RIGHT, FULL OUTER e CROSS. O **SELF JOIN** (a tabela com ela mesma, como funcionário e gerente) não faz parte da padronização oficial (p. 108–109). `OUTER JOIN` sozinho é termo genérico: vem com LEFT, RIGHT ou FULL (p. 113).
+- **HAVING**: a coluna usada tem de estar no `SELECT` **ou dentro de uma função de agregação** (`HAVING MAX(VALOR_PAGO) > 100` vale mesmo sem VALOR_PAGO no SELECT) (p. 166). O `WHERE` não aceita função de agregação **nem apelido** definido no SELECT; o HAVING aceita os dois (p. 164–165).
+- Função de agregação sem `GROUP BY` resume a tabela inteira (`SELECT MAX(VALOR_PAGO) FROM ALUNO_ESTRATEGIA`); todas aceitam `DISTINCT` (p. 159–162).
+- **ORDER BY**: ASC é o padrão; aceita várias colunas (a segunda desempata) e o **número da coluna** (`ORDER BY 6,1`) (p. 172–173).
+- **LIMIT** (incidência baixíssima): não é do SQL padrão; no SQL Server é `TOP`, no Oracle `ROWNUM`; se houver menos resultados que o limite, devolve o que há, sem erro (p. 177). O valor é número, não string: `LIMIT '10'` dá erro (p. 233).
+- **UNION**: junta o resultado de dois SELECTs com <mark>o mesmo número de colunas, tipos semelhantes e a mesma ordem</mark>, e **elimina as duplicatas**; `UNION ALL` mantém as repetidas (p. 178–179).
+- **Ordem das cláusulas** (p. 179): FROM, JOIN, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT.
+- **Erros comuns** (p. 232–233): coluna no SELECT que não está no `GROUP BY` nem numa agregação (`SELECT CIDADE, NOME, SUM(VALOR_COMPRA) FROM CLIENTES GROUP BY CIDADE`); subconsulta com `=` que devolve mais de um valor; subconsulta sem parênteses.
+- **Precedência dos operadores** (p. 217): 1 parênteses; 2 `*`, `/`, `%`; 3 `+`, `-`; 4 `||`; 5 comparação (`=`, `>`, `<`, `>=`, `<=`); 6 `IS [NOT] NULL`, `[NOT] LIKE`, `[NOT] IN`, `[NOT] BETWEEN`; 7 `NOT`; 8 <mark>`AND`</mark>; 9 `OR`. O AND é avaliado antes do OR.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q43 (gab. D · oficial)
+> **Trecho usado:** "O AND é avaliado antes do OR."
+> **Como cobrou:** cálculo — Filtro com NOT, OR e AND; a certa é "(D) 10 12040 12 / 10 12041 12 / 50 1497 12 / 50 1498 10"
+> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q43]]
+
+> [!warning]- Conferir: frases do PDF sem fonte normativa
+> O PDF afirma que "a única cláusula obrigatória do SELECT é o FROM" e que, "se houver um HAVING, antes deve existir um GROUP BY" (p. 179). Conferir na documentação do SGBD antes de tratar como regra de prova. A lista de precedência do mapa mental (p. 257) também difere da do texto (p. 217): põe IS NULL, IS NOT NULL, LIKE, IN, NOT IN, BETWEEN e NOT BETWEEN em níveis separados.
+
+> [!tip]- Lupa: contar as linhas de um JOIN
+> **A ideia em uma frase:** comece pelo INNER (os pares que casam) e some o que cada lado acrescenta sem par.
+>
+> **O passo a passo** (FGV TJ-MS 2024, p. 304–305): A tem 10 registros, B tem 12, e 9 casam pela chave.
+> 1. `INNER JOIN` = os pares: **9**.
+> 2. `LEFT JOIN` = INNER + as linhas de A sem par (10 − 9 = 1): **10**.
+> 3. `RIGHT JOIN` = INNER + as linhas de B sem par (12 − 9 = 3): **12**.
+> 4. `FULL OUTER JOIN` = INNER + os sem par dos dois lados: 9 + 1 + 3 = **13**.
+> 5. `CROSS JOIN` = produto: 10 × 12 = **120**.
+> 6. Sem saber quantos casam, mas com chave primária nos dois lados (FGV SEFAZ-AM 2022, p. 122–123: T1 com 20 linhas e T2 com 30): o FULL OUTER fica **entre 30** (todas as 20 casam) **e 50** (nenhuma casa).
+>
+> **O erro clássico:** somar as duas tabelas no FULL (22), esquecendo que cada par conta uma vez; ou achar que o `DISTINCT *` encolhe um produto cartesiano de tabelas sem linhas repetidas.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
+> - FGV, TJ-MS 2024 → INNER, RIGHT, FULL OUTER, CROSS e LEFT entre A (10) e B (12): **9, 12, 13, 120 e 10** (gab. C) (p. 304–305).
+> - FGV, SEFAZ-AM 2022 (Analista de TI) → FULL OUTER JOIN entre T1 (20 linhas) e T2 (30), A chave primária nas duas: **entre 30 e 50** linhas (gab. E) (p. 122–123).
+> - FGV, TCE-AM 2021 → `select distinct * from T t1, T t2, T t3` com 4 linhas: **64** (gab. D) (p. 341–343).
+> - FGV, IMBEL 2021 → `SELECT DISTINCT * FROM A, B`: o produto das quantidades, **10.000.000** (gab. E) (p. 345–346).
+> - FGV, DPE-RJ 2018 → autojunção `f1.pessoa2 = f2.pessoa1` na tabela FAMILIA (duas gerações): **5** linhas (gab. E) (p. 347–350).
+> - FGV, DPE-RJ 2018 → GROUP BY pela relação com `HAVING COUNT(*) > 1`: só os grupos com mais de uma linha (gab. D) (p. 346–347).
+> - FGV, ALE-RO 2018 → autorrelacionamento de T (A chave primária, 10 registros): **10** linhas (gab. C) (p. 355–357).
+> - FGV, ALE-RO 2018 → INSERT a partir da junção da tabela com ela mesma (ancestral indireto), executado duas vezes: gab. D (três); tabela em imagem (p. 353–355).
+> - FGV, Niterói 2018 → `C > 5` UNION `C <= 5`: a linha com C nulo não entra em nenhum dos dois; **3** linhas (gab. A) (p. 350–351).
+> - FGV, TCE-RR 2025 → **HAVING** não é função de agregação (SUM, MIN, AVG e COUNT são) (gab. E) (p. 287–288).
+> - FGV, TJ-MS 2024 → `SELECT COUNT(*) AS [Quantidade], Tipo_Processo FROM Processo GROUP BY Tipo_Processo;`: a quantidade de processos **por tipo** (gab. B) (p. 162–164).
+> - **FGV, SEFAZ-PR 2025 (Auditor Fiscal)** → V–V–V: o WHERE filtra antes da agregação; o HAVING filtra os grupos; SUM e AVG não entram no WHERE (gab. E) (p. 294–295).
+> - **FGV, SEFAZ-PR 2025 (Auditor Fiscal)** → departamentos com salário médio acima de um valor: `SELECT departamento, AVG(salario) FROM funcionarios GROUP BY departamento HAVING AVG(salario) > ...` (gab. D) (p. 337–338).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Subconsultas: IN, EXISTS e anti-junção]]: o LEFT JOIN com `IS NULL` é uma das formas de anti-junção.
+> - [[P2 - Fluência de Dados BD#- Álgebra Relacional]]: produto cartesiano e junção são operações da álgebra.
+
+
+
+## - Procedimentos Armazenados (Stored Procedures)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Stored procedure** *(Estratégia RFB · SQL, p. 212–214)*: bloco de código SQL **guardado no servidor** do banco, pronto para ser chamado. Pode ter variáveis, parâmetros de **entrada e saída**, condicionais (`IF`), laços (`WHILE`, `LOOP`) e `CASE`.
+
+| Característica | O que dá |
+| --- | --- |
+| Reutilização | chamada várias vezes sem reescrever o SQL |
+| Execução no servidor | <mark>menos tráfego de rede</mark>: a consulta não precisa ser enviada a cada vez |
+| Parâmetros | recebe dados e devolve resultados ou valores |
+| Segurança | o usuário executa a procedure **sem permissão direta** nas tabelas |
+| Desempenho | o código fica **pré-compilado** no servidor |
+
+Sintaxe no PDF (estilo SQL Server): `CREATE PROCEDURE nome @parametro tipo AS <comandos> GO;` e chamada com `EXEC nome ...` (p. 213–214). View × procedure: a view é **tabela virtual**; a procedure usa **parâmetros** para executar uma atividade (p. 214).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices]]: a view é consultada; a trigger dispara sozinha no evento; a procedure precisa ser chamada.
+
+
+### SGBD
+
+
+#### RECUPERAÇÃO DE DADOS 
+- [ ] status [dom:: 1] [peso:: 3]
+
+A **paginação de sombra** é uma técnica utilizada em sistemas de banco de dados para recuperação de transações, que evita a necessidade de logs complexos, garantindo a integridade e consistência dos dados em caso de falhas. Essa técnica é baseada na manutenção de uma cópia "sombra" da página de dados antes de qualquer modificação, permitindo uma recuperação confiável caso a transação não seja concluída com sucesso.
 
 
 # Bloco C:
@@ -1893,494 +2688,6 @@ A **staging area** é a <mark>zona de trabalho temporária</mark>, acessível s�
 
 # Bloco E:
 
-## - Consultas e Comandos em SQL
-- [ ] status [dom:: 3] [peso:: 3]
-
-**SQL** *(TEC · SQL, p. 1)*: linguagem de consulta <mark>declarativa</mark>. Permite definir a estrutura do banco (criar tabelas e visões) e manipular os dados (inserir, remover, atualizar, consultar). Na consulta se especifica **qual resultado** se quer, **não como chegar nele**, o que dá liberdade ao SGBD para otimizar. É a linguagem de consulta **padrão dos SGBDs relacionais**; os SGBDs não seguem o padrão à risca, mas as diferenças são pequenas, o que facilita migrar de um para outro.
-
-### CREATE TABLE, tipos e restrições
-
-```sql
-CREATE TABLE ALUNO (
-  CPF CHAR(11) PRIMARY KEY,
-  Nome VARCHAR(50) NOT NULL,
-  Data_Nascimento DATE NOT NULL
-);
-```
-
-**Tipos de dados** *(p. 2–4)*: o tipo especifica o **domínio** do atributo.
-
-| Tipo | Regra |
-| --- | --- |
-| Inteiro | `INTEGER` ou `INT`; também `BIGINT` e `SMALLINT` (mudam o valor máximo e mínimo) |
-| Decimal | `DECIMAL(precisão, escala)` ou `NUMERIC(precisão, escala)`: precisão = total de dígitos; escala = dígitos à direita da vírgula |
-| Tamanho fixo | `CHAR(n)` ou `CHARACTER(n)`: cadeia menor é completada com brancos, ignorados na comparação |
-| Tamanho variável | `VARCHAR(n)` ou `CHARACTER VARYING(n)`: n é o máximo de caracteres |
-| Booleano | `BOOLEAN`: TRUE ou FALSE |
-| Data | `DATE`: só aceita datas válidas (mês não passa de 12) |
-| Hora | `TIME`: HH:MM:SS; admite precisão em segundos fracionários e fuso |
-
-Cadeias de caracteres: entre **aspas simples**, **diferenciam maiúsculas de minúsculas**, comparam com `>`, `>=`, `<`, `<=` (ordem alfabética: 'Casa' é menor que 'Piscina') e concatenam com <mark>`||`</mark> (`'abc' || '999'` resulta em `'abc999'`).
-
-> [!warning]- Formato de DATE no PDF
-> O PDF (p. 3) informa o formato DD-MM-YYYY para `DATE`, mas os exemplos das consultas usam `22/10/1958` e literais de data sem aspas (p. 12–13). Não tratar o formato como regra de prova sem conferir no SGBD.
-
-**CREATE DOMAIN** *(p. 4)*: cria um domínio personalizado.
-
-```sql
-CREATE DOMAIN TIPO_PLACA AS CHAR(7);
-```
-
-**Restrições** *(p. 4–8)*: mecanismos que garantem a integridade e a consistência dos dados.
-
-| Restrição | O que faz |
-| --- | --- |
-| `NOT NULL` | o atributo não aceita nulo; sem ela, o campo pode receber nulo |
-| `DEFAULT` | valor padrão usado quando o INSERT não informa o atributo |
-| `CHECK` | restrição de **regra de negócio**; o INSERT que a viola falha com erro. Ex. do PDF: `SALARIO DECIMAL(7, 2) NOT NULL CHECK (SALARIO >= 1045.00)` |
-| `UNIQUE` | o atributo não aceita valores repetidos |
-| `PRIMARY KEY` | equivale a `UNIQUE` **e** `NOT NULL` ao mesmo tempo. Chave simples: na coluna ou como `PRIMARY KEY (CPF)`; chave **composta**: obrigatoriamente na forma `PRIMARY KEY (a, b)` |
-| `FOREIGN KEY` | indica o atributo e a tabela referenciados (`REFERENCES tabela(atributo)`). Chave simples: na coluna ou como cláusula `FOREIGN KEY (...) REFERENCES ...`; chave **composta**: obrigatoriamente como cláusula. A tabela pode ter qualquer número de chaves estrangeiras |
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q3 (gab. B · preliminar)
-> **Trecho usado:** "CHECK | restrição de regra de negócio; o INSERT que a viola falha com erro. Ex. do PDF: SALARIO DECIMAL(7, 2) NOT NULL CHECK (SALARIO…"
-> **Como cobrou:** conceito — lacunas do CREATE TABLE; a certa é "(B) INTEGER; PRIMARY KEY; VARCHAR(100); CHECK; FOREIGN KEY"; a (D) troca VARCHAR por CHAR
-> **Lastro:** PDF p. 2 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q3]]
-
-```sql
-PRIMARY KEY (CPF_AUTOR, TITULO)
-CPF_DONO CHAR(11) NOT NULL REFERENCES PESSOA(CPF)
-FOREIGN KEY (CPF_AUTOR, TITULO) REFERENCES LIVRO(CPF_AUTOR, TITULO)
-```
-
-> [!warning]- Erros de digitação nos exemplos do PDF
-> No exemplo de `VENDA_LIVRO` (p. 8) falta a vírgula depois de `CODIGO INT PRIMARY KEY`; e no `INSERT` com colunas fora de ordem (p. 10) faltam aspas em `'joaquim@dominio.com'`. Acima ficam só os trechos que ilustram a regra.
-
-**Integridade referencial** *(p. 8–9)*: o que fazer ao excluir ou atualizar uma linha **referenciada** por chave estrangeira (ex.: apagar a PESSOA cujo CPF está em CACHORRO). Ações, declaradas com `ON DELETE` e `ON UPDATE`:
-
-| Ação | Efeito |
-| --- | --- |
-| <mark>RESTRICT</mark> | **rejeita** a exclusão/atualização; é o padrão se nenhuma outra for especificada (segundo o PDF) |
-| <mark>SET NULL</mark> | permite e coloca **NULL** na chave estrangeira |
-| <mark>SET DEFAULT</mark> | permite e coloca o **valor padrão** definido na chave estrangeira |
-| <mark>CASCADE</mark> | permite e **propaga**: exclui/atualiza também a linha que referencia |
-
-```sql
-CPF_DONO CHAR(11) REFERENCES PESSOA(CPF) ON DELETE CASCADE ON UPDATE CASCADE
-```
-
-> [!warning]- Conferir: RESTRICT como ação padrão
-> O PDF (p. 8) afirma que RESTRICT é a opção padrão do banco. Uma busca rápida (fontes não oficiais) indica que, no PostgreSQL, o padrão é NO ACTION, que se comporta como RESTRICT quando a restrição não é adiável. Conferir na documentação do SGBD antes de tratar como regra de prova.
-
-> [!tip]- Lupa: as quatro ações referenciais
-> **A ideia em uma frase:** a ação diz o que acontece com as linhas **filhas** (as que têm a chave estrangeira) quando a linha **pai** referenciada é excluída ou atualizada.
->
-> **O passo a passo** (exemplo do PDF, p. 8–9): PESSOA tem Joaquim (CPF 09809485910) e CACHORRO tem Belinha com `CPF_DONO` = 09809485910. Excluir Joaquim:
-> 1. `RESTRICT`: a exclusão é **rejeitada**.
-> 2. `SET NULL`: Joaquim sai e a chave de Belinha vira **NULL**.
-> 3. `SET DEFAULT`: Joaquim sai e a chave de Belinha recebe o **valor padrão**.
-> 4. `CASCADE`: Joaquim sai e **Belinha também é excluída**. Em `ON UPDATE CASCADE`, mudar o CPF de Joaquim muda também o `CPF_DONO` de Belinha.
->
-> **O erro clássico:** a banca troca o efeito de uma ação pelo de outra (ex.: SET NULL "exclui as linhas dependentes"), diz que CASCADE só vale para exclusão (vale para `ON DELETE` e `ON UPDATE`), ou que sem cláusula a ação é CASCADE (o PDF diz RESTRICT).
-
-**Complementos do curso RFB** *(Estratégia RFB · SQL, p. 259–271)*
-
-| Tipo | Regra |
-| --- | --- |
-| `TEXT` / `CLOB` | grandes blocos de texto (CLOB = *Character Large Object*) |
-| `BLOB` | dados binários grandes: arquivos, imagens, vídeos, áudios |
-| `SMALLINT` / `INT` / `BIGINT` | inteiros de cerca de 2, 4 e 8 bytes |
-| `FLOAT` / `REAL` | ponto flutuante, cerca de 4 bytes, valor **aproximado** |
-| `DOUBLE` | ponto flutuante com mais precisão, cerca de 8 bytes |
-| `DECIMAL(P,S)` / `NUMERIC(P,S)` | precisão <mark>exata</mark>: indicado para valores monetários e contábeis |
-| `DATETIME` / `TIMESTAMP` | data e hora no mesmo campo |
-| `YEAR` | só o ano, com quatro dígitos |
-
-- <mark>`PRIMARY KEY` = `NOT NULL` + `UNIQUE`</mark>: a coluna `UNIQUE` não se repete, mas **pode ser nula**; a `NOT NULL` não é nula, mas **pode se repetir** (p. 269). Ao definir a chave primária, o banco **cria um índice automaticamente** (p. 269).
-- Outros comandos DDL: `ALTER TABLE` (manipula colunas ou restrições) e `RENAME TABLE` (renomeia a tabela) (p. 266).
-- `CHECK` aceita qualquer expressão booleana e vale para uma coluna ou para a tabela inteira (combinação de colunas); `DEFAULT` aceita constante ou expressão, como `CURRENT_DATE` (p. 270–271).
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
-> - FGV, TJ-SE 2023 → restrição que identifica cada registro de forma única **sem aceitar nulo**: `PRIMARY KEY` (UNIQUE aceita nulo; NOT NULL não garante unicidade) (gab. E) (p. 58–59).
-> - FGV, TJ-SE 2023 → campo `NUM_PROCESSO, INTEGER, NOT NULL, PRIMARY KEY`: identificador único do registro na tabela (gab. E) (p. 325–326).
-> - FGV, TJ-RN 2023 → todo brasileiro tem um CPF; alguns têm passaporte e CNH: `CPF ... not null UNIQUE`, `CNH ... UNIQUE`, `Passaporte ... UNIQUE` (gab. B) (p. 323–325).
-> - FGV, TRF-1 2024 → implementar os relacionamentos para que nenhuma transação os destrua: `FOREIGN KEY` (gab. E) (p. 61–62).
-> - FGV, TCE-PA 2024 → validar a cronologia das etapas no valor inserido: `CHECK` (gab. A) (p. 65–66).
-> - FGV, DATAPREV 2024 → acrescentar coluna em tabela que já existe: `ALTER TABLE` (gab. B) (p. 43).
-> - FGV, CM Taubaté 2022 → a coluna referenciada pela chave estrangeira tem de ser chave primária ou ter restrição `UNIQUE` (só o item I certo, gab. A) (p. 332–333).
-> - FGV, TCE-TO 2022 → `T2.B2` aceita nulo e referencia `T1.A1`, que é `UNIQUE`: cada linha de T2 se relaciona a **0 ou 1** linha de T1 (gab. D) (p. 330–331).
-> - FGV, BANESTES 2021 → duas tabelas referenciadas pedem duas cláusulas: `foreign key (A) references T1(A), foreign key (C) references T2(C)`; uma chave estrangeira não aponta para duas tabelas (gab. A) (p. 335–337).
-> - FGV, TRT-16 2022 → esquema em imagem (não veio no texto); gab. D, "a tabela Y não pode ter mais linhas que a tabela X" (p. 329–330).
-
-
-### Remover, limpar, inserir e atualizar
-
-| Comando | Efeito | A tabela continua? |
-| --- | --- | --- |
-| `DROP TABLE nome;` | remove **completamente** a tabela do banco | **não** |
-| `TRUNCATE TABLE nome;` | elimina **todas** as linhas; <mark style="background:rgba(255,0,0,0.25)">desempenho melhor que o DELETE</mark>; internamente é como um DROP seguido de recriar a tabela | **sim** |
-| `DELETE FROM nome;` | remove **todas** as linhas | **sim** (vazia) |
-| `DELETE FROM nome WHERE condição;` | <mark style="background:rgba(255,0,0,0.25)">remove só as linhas em que a condição é verdadeira</mark> (nenhuma, uma ou várias) | **sim** |
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q9 (gab. D · preliminar)
-> **Trecho usado:** "DROP TABLE nome; remove completamente a tabela do banco"
-> **Como cobrou:** conceito — a certa é «(D) executar DROP TABLE para remover a tabela e seus dados do banco»; (A) e (E) usam TRUNCATE e DELETE
-> **Lastro:** PDF p. 3 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q9]]
-
-> [!tip]- Lupa: DROP × TRUNCATE × DELETE
-> **A ideia em uma frase:** só o `DROP` leva a **tabela** embora; `TRUNCATE` e `DELETE` mexem só nas **linhas**.
->
-> **O passo a passo:** o objetivo é esvaziar a tabela mantendo a estrutura: `TRUNCATE` (mais rápido) ou `DELETE` sem `WHERE`. O objetivo é tirar só algumas linhas: `DELETE ... WHERE`. O objetivo é apagar a própria tabela: `DROP TABLE` (TEC · SQL, p. 9, 11).
->
-> **O erro clássico:** a banca diz que o `TRUNCATE` "remove a tabela do banco" ou que o `DROP` "mantém a estrutura"; ou troca o desempenho (o PDF diz que o `TRUNCATE` tem desempenho melhor que o `DELETE`).
-
-**INSERT** *(p. 10–11)*: insere novas linhas. Sem lista de colunas, os valores seguem **a ordem da tabela**; com lista, qualquer ordem. É possível **omitir** colunas que aceitam nulo (recebem NULL) e as com `DEFAULT` (recebem o padrão). Todas as restrições valem: valor do domínio; chave primária sem nulo e sem repetir; chave estrangeira apontando para valor que existe; `NOT NULL` sem nulo; `UNIQUE` sem repetir.
-
-```sql
-INSERT INTO ALUNO VALUES ('12345678912', 'Joaquim', TRUE, 'joaquim@dominio.com');
-INSERT INTO ALUNO (CASADO, EMAIL, NOME, CPF) VALUES (TRUE, 'joaquim@dominio.com', 'Joaquim', '12345678912');
-```
-
-**UPDATE** *(p. 11–12)*: o `WHERE` é **opcional**; sem ele, o atributo é atualizado em **todas** as linhas. O `SET` aceita vários atributos e operações aritméticas.
-
-```sql
-UPDATE ALUNO SET Nome = 'Joaquim Silva' WHERE CPF = '09409894910';
-UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17;
-```
-
-> [!warning]- Vírgula decimal no exemplo do PDF
-> O PDF escreve `valor * 1,2` (p. 12). Em SQL o separador decimal costuma ser o ponto (`1.2`); conferir antes de reproduzir em prova ou prática.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
-> - FGV, MPU 2025 → remover uma **tabela** do banco: `DROP` (ALTER modifica a estrutura; DELETE tira linhas) (gab. A) (p. 295–296).
-> - FGV, SEDUC-SP 2024 → F–V–V: o UPDATE **não insere** registros, atualiza os existentes (gab. C) (p. 303–304).
-> - FGV, TJ-SE 2023 → DELETE cuja condição é verdadeira em todas as linhas remove **todas** (gab. E) (p. 322–323).
-> - FGV, TCE-AM 2021 → `delete from T where b + d = c`: conferir linha por linha; só **uma** satisfaz (gab. B) (p. 338–340).
-> - **FGV, RFB 2023 (Analista Tributário)** → linhas apagadas por três DELETEs numa tabela de strings: **6, 5 e 6**; o II compara strings em ordem lexicográfica (gab. D) (p. 326–327). ⚠️ Os comandos estão em imagem e não vieram no texto extraído.
-
-
-### Consultas (SELECT)
-
-`SELECT atributos FROM tabelas WHERE condição;` *(p. 12–13)*. `*` devolve todos os atributos; o `WHERE` é **opcional**; operadores `=`, `>`, `>=`, `<`, `<=`, `<>` (diferente); lógicos `AND`, `OR`, `NOT`.
-
-- **Junção** *(p. 13–14)*: tabelas relacionadas por chave estrangeira; a **condição de junção** vai no `WHERE`: `SELECT Nome, Titulo FROM Autor, Livro WHERE CPF = CPF_Autor AND VALOR < 100;`
-- **Nomes iguais em relações diferentes** *(p. 15)*: qualificar com `RELACAO.atributo`. Apelidos: `FROM FUNCIONARIO F, DEPARTAMENTO D` ou `FUNCIONARIO AS F`; renomear coluna: `NOME AS 'Aniversariante'`.
-
-| Operador | Função |
-| --- | --- |
-| `DISTINCT` | logo após o `SELECT`; devolve só valores **distintos** (sem repetição) |
-| `BETWEEN` | valor **pertence a um intervalo**; <mark>inclui os extremos</mark> (`IDADE BETWEEN 20 AND 60` traz 20 e 60); vale também para datas |
-| `LIKE` | **casamento de padrão** em cadeia. Curingas: <mark>`%`</mark> = qualquer cadeia, inclusive vazia (zero, um ou vários caracteres); <mark>`_`</mark> = **um único** caractere. `'A%'` começa com A; `'_b%'` tem b na 2ª posição |
-| `IS NULL` / `IS NOT NULL` | testa se o valor é (ou não é) nulo |
-| `IN` | atributo **pertence a um conjunto** de valores; equivale a vários `OR` (`CATEGORIA IN ('Higiene', 'Comida')`) |
-
-**Funções de agregação** *(p. 18)*: recebem várias linhas e devolvem **um único valor**: `COUNT` (quantidade de linhas), `MAX`, `MIN`, `AVG` (média aritmética), `SUM` (soma). Ex.: `SELECT COUNT(nome) FROM FUNCIONARIOS WHERE SALARIO > 5000.00;`
-
-**ORDER BY** *(p. 18–19)*: vem **depois do `WHERE`**. `ASC` é **opcional** (crescente é o padrão); o decrescente **exige `DESC`**. Funciona com números, datas e qualquer tipo comparável.
-
-> [!tip]- Lupa: LIKE (% × _) e BETWEEN
-> **A ideia em uma frase:** no `LIKE`, `%` cobre **qualquer quantidade** de caracteres e `_` cobre **exatamente um**; o `BETWEEN` é um intervalo **fechado**.
->
-> **O passo a passo:** `NOME LIKE 'A%'` traz quem começa com A (o `%` aceita zero ou mais caracteres, inclusive nenhum). `NOME LIKE '_b%'` exige **um** caractere qualquer e depois "b": o b fica na 2ª posição. `IDADE BETWEEN 20 AND 60` traz as idades 20, 21, ..., 60 (TEC · SQL, p. 16–17).
->
-> **O erro clássico:** a banca troca `%` por `_` (dizer que `_` aceita vários caracteres, ou que `%` exige pelo menos um), ou diz que o `BETWEEN` **exclui** os extremos.
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados BD#- Conceitos e Fundamentos de Modelo Relacional;|Conceitos e Fundamentos de Modelo Relacional]]: a diferença `PRIMARY KEY` × `UNIQUE` (a primária não aceita NULL) foi cobrada pela IBAM Guarulhos Q37; o PDF diz o mesmo (a primária equivale a UNIQUE + NOT NULL).
-> - [[P2 - Fluência de Dados BD#1.6 AS REGRAS DE CODD|Regras de Codd]]: a #5 (sublinguagem de dados abrangente: definição de dados, visões, manipulação, restrições de integridade) e a #10 (integridade definida na linguagem relacional, não nos programas).
-> - [[P2 - Fluência de Dados BD#- Sublinguagens SQL (DDL, DML, DQL, DCL e DTL)|Sublinguagens SQL]]: o PDF de Catálogo chama `CREATE TABLE` e `DROP INDEX` de comandos DDL.
-> - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção|SQL: consulta, agregação, junção]]: as junções (JOIN); as consultas ficaram neste heading.
-> - [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)|Modelo Entidade-Relacionamento]]: a tabela LIVRO, com chave primária composta, é a entidade fraca Livro do MER.
-> - [[P2 - Fluência de Dados BD#- Catálogo e Dicionário de Dados|Catálogo e Dicionário de Dados]]: os comandos DDL (CREATE, DROP) são registrados no catálogo pelo SGBD.
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q1 (gab. E · preliminar)
-> **Trecho usado:** "ORDER BY *(p. 18–19)*: vem depois do WHERE. ASC é opcional (crescente é o padrão); o decrescente exige DESC. Funciona com números, datas e qualquer…"
-> **Como cobrou:** conceito — lacunas I, II e III; a certa é "(E) WHERE; AND; ORDER BY"; a (B) põe HAVING no filtro de linhas
-> **Lastro:** PDF p. 2 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q1]]
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
-> - FGV, PC-MG 2025 → igualdade exata: `SELECT * FROM clientes WHERE cidade = 'São Paulo';` (LIKE é para padrão; IN pede parênteses) (gab. B) (p. 289–290).
-> - FGV, CM Fortaleza 2024 → "Smart" em qualquer posição do tipo: `Tipo LIKE '%Smart%'` (gab. C) (p. 301–303).
-> - FGV, MPU 2025 → o valor gravado é 'Trabalhista', com T maiúsculo: `descricao = 'trabalhista'` falha; `descricao ilike 'trabalhista'` compara sem distinguir maiúsculas (gab. B) (p. 296–297).
-> - FGV, TCE-PI 2025 → eliminar registros redundantes: `DISTINCT` (INTERSECT e UNION combinam consultas) (gab. B) (p. 290–291).
-> - FGV, TCE-PI 2025 → vendedores sem repetição com venda acima de 10.000: `SELECT DISTINCT VendedorID FROM Vendas WHERE ValorVenda > 10000;` (gab. D) (p. 291–292).
-> - FGV, SEAD-AP 2022 → `SELECT DISTINCT A, C` em 4 linhas com uma combinação repetida: **3** linhas (gab. B) (p. 331–332).
-> - FGV, MP-AL 2018 → tabela com 1, 2, 3, 3, 4, 4, 5: os quatro comandos, executados em bloco, dão o mesmo resultado; o primeiro é um `DISTINCT` (gab. E) (p. 359–364).
-> - FGV, DETRAN-RN 2010 → `SELECT * FROM tabela;` seleciona **todas as colunas** (gab. C) (p. 91).
-> - FGV, TRT-24 2025 → script com CREATE, INSERT e um SELECT de soma: gab. A (370). ⚠️ O comentário do PDF soma 1.056 e não bate com o gabarito; a tabela não veio no texto (p. 305–307).
-
-### NULL e lógica de três valores
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
-
-**O que o NULL representa** *(Estratégia RFB · SQL, p. 262)*:
-
-| Interpretação | Exemplo do PDF |
-| --- | --- |
-| Valor **desconhecido** | existe, mas não se sabe (data de nascimento não conhecida) |
-| Valor **ausente** (retido) | existe, mas foi retido de propósito (telefone que a pessoa não quer listar) |
-| Valor **indefinido** | o atributo não se aplica à tupla (CONJUGE de quem não é casado) |
-
-**Comparar com NULL** *(p. 140)*: o NULL não é considerado um valor válido, e <mark>`NULL = NULL` não é verdadeiro</mark>. Comparação com `=`, `!=` ou outro operador relacional dá um terceiro valor, <mark>UNKNOWN</mark>. Para testar nulo, só <mark>`IS NULL` / `IS NOT NULL`</mark>.
-
-**Lógica de três valores** *(p. 263)*:
-
-| Expressão | Resultado |
-| --- | --- |
-| `TRUE AND NULL` | UNKNOWN |
-| `FALSE AND NULL` | <mark>FALSE</mark> (o FALSE domina o AND) |
-| `TRUE OR NULL` | <mark>TRUE</mark> (o TRUE domina o OR) |
-| `FALSE OR NULL` | UNKNOWN |
-| `NOT NULL` | UNKNOWN |
-
-O AND e o OR são simétricos: `NULL AND TRUE` dá o mesmo que `TRUE AND NULL` (p. 263).
-
-**Tratar faltantes e duplicados** *(p. 227–228)*:
-
-- `COALESCE(a, b, ...)`: devolve o **primeiro argumento não nulo**, da esquerda para a direita; se todos forem nulos, devolve NULL. Ex.: `SELECT COALESCE(ENDERECO, 'ENDEREÇO NÃO INFORMADO') FROM CLIENTES;`
-- `IFNULL(a, b)`: função do **MySQL**, com dois argumentos: se `a` é nulo, devolve `b`.
-- Excluir os nulos: `DELETE FROM CLIENTES WHERE ENDERECO IS NULL;`
-- Achar duplicados: `DISTINCT` ou `SELECT NOME FROM CLIENTES GROUP BY NOME HAVING COUNT(*) > 1;`. Tirar nulos e duplicados antes de processar é boa prática do ETL (p. 228).
-
-> [!tip]- Lupa: o WHERE só deixa passar TRUE
-> **A ideia em uma frase:** o WHERE mantém só a linha cuja condição dá **TRUE**; o UNKNOWN cai fora junto com o FALSE.
->
-> **O passo a passo:**
-> 1. Troque cada comparação que envolve NULL por `?` (UNKNOWN): `nota <> null`, `Z = null` e `Z < X` com Z nulo, tudo vira `?`.
-> 2. Resolva AND e OR pela tabela: o `?` só desaparece diante de quem domina (FALSE no AND, TRUE no OR).
-> 3. `NOT ?` continua `?`.
-> 4. Exemplo do PDF (FGV STN 2024, p. 140–141): X = 10, Y = 20, Z = null. `Z is null or Z = null` → TRUE OR ? = **TRUE**, a linha volta. `not Z is null or Z = null` → FALSE OR ? = ?, a linha não volta.
->
-> **O erro clássico:** achar que `nota <> null` traz as linhas preenchidas (traz **zero**) ou que `NOT (E = NULL)` equivale a `NOT (E IS NULL)` (não equivale).
-
-> [!warning]- Comentário do PDF: "resulta em false"
-> No comentário da questão do MP-AL 2018 (p. 359), o professor diz que qualquer comparação com null "resulta em false". A tabela do próprio PDF (p. 263) e a questão do STN (p. 140–141) tratam o resultado como UNKNOWN. No WHERE o efeito é o mesmo (a linha não passa), mas `NOT` de UNKNOWN continua UNKNOWN.
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q80 (gab. D · definitivo)
-> **Trecho usado:** "FALSE AND NULL → FALSE; TRUE OR NULL → TRUE; NOT NULL → UNKNOWN"
-> **Como cobrou:** cálculo — com T, F e ? (unknown), quais expressões dão unknown: I `(T OR F) AND (? OR T)` = T; II `T AND ((? OR F) OR ?)` = ?; III `NOT (? AND (? AND ?))` = ?; a certa é "(D) II e III, apenas" (a mesma questão está no PDF, p. 19)
-> **Lastro:** PDF p. 263 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q80]]
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
-> - FGV, STN 2024 → linha com Z nulo: só `(Z is null or Z = null)` devolve 1, porque TRUE OR UNKNOWN = TRUE (gab. A) (p. 140–141).
-> - FGV, BANESTES 2021 → `E <> NULL` e `not (E = NULL)` dão o mesmo resultado (nenhuma linha); `not (E is NULL)` é o que traz os preenchidos (gab. B) (p. 333–334).
-> - FGV, MP-AL 2018 → 100 registros, 15 com nota nula: `nota <> null` retorna **zero** linhas, sem erro (gab. B) (p. 359).
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados BD#Consultas (SELECT)]]: `IS NULL` / `IS NOT NULL` na tabela de operadores.
-> - [[P2 - Fluência de Dados BD#- ETL (Extração, Transformação e Carga)]]: limpeza de nulos e duplicados antes da carga.
-> - [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]]: a mesma tabela-verdade do AND e do OR, aqui com um terceiro valor.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q69 (gab. A · oficial)
-> **Trecho usado:** "`NULL = NULL` não é verdadeiro … dá um terceiro valor, UNKNOWN. Para testar nulo, só `IS NULL` / `IS NOT NULL`"
-> **Como cobrou:** conceito — WHERE com `= NULL` avalia para UNKNOWN e retorna 0 linhas
-> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q69]]
-
-> [!tip]- Lupa de prova: Comparação com `= NULL` em SQL sempre retorna 0 linhas
-> **O padrão:** a lógica de três valores (`TRUE`, `FALSE`, `UNKNOWN`) caiu nas duas provas da RFB de 2023 (AFRFB Q80 e ATRFB Q69).
-> **A armadilha:** Achar que `NULL = NULL` dá `TRUE` quando a coluna realmente contém `NULL`.
-> **Como resolver:** `= NULL` e `!= NULL` sempre avaliam para `UNKNOWN`, que o `WHERE` descarta; para testar nulo, só `IS NULL` / `IS NOT NULL`.
-
-### Subconsultas: IN, EXISTS e anti-junção
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
-
-**IN** *(Estratégia RFB · SQL, p. 141–143)*: testa se o valor pertence a uma lista; abrevia vários `OR`; aceita `NOT IN` e **subconsulta**: `WHERE CIDADE IN (SELECT CAPITAL FROM CAPITAIS)`.
-
-**Dois tipos de subconsulta** *(p. 144–147)*:
-
-| | Não correlacionada | Correlacionada |
-| --- | --- | --- |
-| Depende da consulta externa? | não: roda sozinha | <mark>sim: referencia coluna da externa</mark> (rodada sozinha, dá erro) |
-| Quantas vezes roda | uma: primeiro a interna, depois a externa | <mark>uma vez para cada linha candidata da externa</mark> |
-| Exemplo do PDF | `IN (SELECT CAPITAL FROM CAPITAIS)` | `EXISTS (SELECT 1 FROM PEDIDOS P WHERE P.ID_CLIENTE = C.ID_CLIENTE)` |
-
-**EXISTS / NOT EXISTS** *(p. 146–148)*: <mark class="prova" style="background:rgba(0,170,170,0.28)">devolve TRUE se a subconsulta retorna **pelo menos uma linha** e FALSE se não retorna nenhuma</mark>. O conteúdo não importa (por isso `SELECT 1` ou `SELECT *` lá dentro). Para assim que acha a primeira linha; segundo o PDF, é mais eficiente que o IN quando a subconsulta devolve muitos registros. O PDF chama a correlacionada de "o assunto mais difícil de SQL" (p. 152).
-
-**Anti-junção: linhas de R1 sem par em R2** *(questões FGV do PDF, p. 310–314 e 357–359)*:
-
-| Forma | Funciona? |
-| --- | --- |
-| `WHERE NOT EXISTS (SELECT * FROM R2 WHERE R2.A = R1.A)` | sim |
-| `LEFT JOIN R2 ON ... WHERE R2.<coluna> IS NULL` | sim |
-| `WHERE (SELECT COUNT(*) FROM R2 WHERE R2.A = R1.A) = 0` | sim |
-| `WHERE R1.A NOT IN (SELECT A FROM R2)` | ⚠️ <mark>falha se R2.A tiver NULL</mark>: nenhuma linha volta |
-| `INNER JOIN R2 ON R1.A <> R2.A` | **não**: casa com qualquer linha diferente, inclusive nas linhas que têm par |
-
-**"Para todos" (divisão)** *(FGV TCE-RR 2025, p. 299–301)*: a consulta com `NOT EXISTS` e `EXCEPT` devolve os velejadores que reservaram **todos** os barcos, porque não sobra barco sem reserva daquele velejador.
-
-> [!tip]- Lupa: como ler uma subconsulta correlacionada
-> **A ideia em uma frase:** a subconsulta é uma pergunta de sim ou não feita **para cada linha** de fora, com os valores daquela linha.
->
-> **O passo a passo** (exemplo do PDF, p. 149–152): ARVORE_GENEALOGICA (ASCENDENTE, DESCENDENTE) com (ALICE, LAURA), (BRUNO, ELIS), (BRUNO, HUGO), (ELIS, CAIO), (GABI, ALICE), (HUGO, GABI) e (JUDITH, LAURA). A linha externa volta se `EXISTS (SELECT * FROM ARVORE_GENEALOGICA AG WHERE AG.ASCENDENTE = 'BRUNO' AND AG.DESCENDENTE = ARVORE_GENEALOGICA.ASCENDENTE)`.
-> 1. Comece pelo filtro fixo da interna: `AG.ASCENDENTE = 'BRUNO'` só em (BRUNO, ELIS) e (BRUNO, HUGO).
-> 2. Logo, a interna devolve alguma linha quando o ASCENDENTE da linha externa é ELIS ou HUGO.
-> 3. Linhas externas com esse ascendente: (ELIS, CAIO) e (HUGO, GABI). Resultado: **2 linhas**, os registros cujo ascendente é descendente de Bruno.
-> 4. O atalho evita as 7 × 7 = 49 avaliações (p. 151).
->
-> **O erro clássico:** achar que o EXISTS compara valores (ele só testa se há linha) ou contar as linhas da subconsulta em vez das linhas de fora que passam.
-
-> [!tip]- Lupa: "todos" com dois NOT EXISTS
-> **A ideia em uma frase:** o SQL não tem "para todo"; escreve-se "não existe um que falte".
->
-> **O passo a passo:**
-> 1. Traduza: "tenista que venceu **todos** os torneios" = "tenista para quem **não existe** torneio que ele **não** tenha vencido".
-> 2. Cada "não existe" vira um `NOT EXISTS`: o de fora percorre os torneios (v2); o de dentro procura a vitória daquele tenista naquele torneio (v3).
-> 3. Forma da Q77 da RFB 2023: `select distinct Tenista from Vencedores v1 where not exists (select * from Vencedores v2 where not exists (select * from Vencedores v3 where v2.Torneio = v3.Torneio and v1.Tenista = v3.Tenista))`.
-> 4. A TCE-RR 2025 (p. 299–301) faz o mesmo com `NOT EXISTS` + `EXCEPT`: tira dos barcos os que o velejador reservou; se não sobra nenhum, ele reservou todos.
->
-> **O erro clássico:** marcar o `exists` com `v1.Torneio = v1.Torneio` (a linha comparada com ela mesma, sempre verdadeiro) ou um `for all`, como nas alternativas erradas da Q77.
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q77 (gab. E · definitivo)
-> **Trecho usado:** "a consulta com NOT EXISTS e EXCEPT devolve os velejadores que reservaram todos os barcos"
-> **Como cobrou:** consulta — tenistas que venceram todos os torneios da tabela Vencedores; a certa é "(E)", com dois `not exists` aninhados; (B) e (C) usam `exists` com `v1.Torneio = v1.Torneio`; (D) usa `for all`
-> **Lastro:** PDF p. 299–301 (questão análoga, TCE-RR 2025) · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q77]]
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
-> - FGV, TCE-AM 2021 → `update T set a = a + 32 where exists (select * from T t2 where T.c > t2.D)`: toda linha tem algum D menor que seu C; **quatro** linhas alteradas (gab. E) (p. 154–155 e 340–341).
-> - FGV, IMBEL 2021 → `select distinct A from R1 where exists (select * from R1 x where x.B > r1.A)`: o maior B é 3, então só A = 1 e A = 2 passam (gab. B). ⚠️ O comentário do PDF fala em NOT IN, que não está no comando; a conta acima segue o enunciado (p. 343–345).
-> - FGV, TJ-SE 2023 → TAB com 100 linhas, A chave primária e B = 10 em todas: o comando com subconsulta correlacionada devolve **1** linha (gab. B). ⚠️ O comando está em imagem, e o comentário se contradiz sobre maior ou menor A (p. 327–328).
-> - FGV, ALE-RO 2018 → DELETE com EXISTS correlacionado apaga as linhas cuja pessoa é descendente direta de João: **duas** (gab. C) (p. 351–353).
-> - FGV, ALEP 2024 → `left join alocacao a on a.id_recurso = r.id where a.id_projeto is null`: recursos alocados a **nenhum** projeto (gab. A) (p. 310–312).
-> - FGV, AL-TO 2024 → produtos sem fornecedor: LEFT JOIN com `IS NULL`; o `!=` e o `> all` não servem, e o INNER JOIN traz os fornecidos (gab. D) (p. 312–314).
-> - FGV, MP-AL 2018 → R1 sem par em R2: NOT EXISTS, COUNT(*) = 0 e NOT IN sobre INTERSECT funcionam; o `INNER JOIN ... ON r1.A <> r2.A` **não** (gab. C, o terceiro); o NOT IN puro falha se R2.A tiver NULL (p. 357–359).
-> - FGV, TCE-RR 2025 → NOT EXISTS com EXCEPT: velejadores com reserva para **todos** os barcos (gab. A) (p. 299–301).
-> - FGV, BANESTES 2021 → DELETE com subconsulta (contagem maior que 1 e menor valor): remove (2, 120, 10) e (2, 110, 10) (gab. D). Comando em imagem (p. 334–335).
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]]: LEFT JOIN, base da anti-junção com `IS NULL`.
-> - [[P2 - Fluência de Dados BD#NULL e lógica de três valores]]: por que o `NOT IN` falha com NULL (a comparação dá UNKNOWN).
-> - [[P2 - Fluência de Dados BD#- Álgebra Relacional]]: a divisão relacional é o "para todos" da álgebra.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q70 (gab. D · oficial)
-> **Trecho usado:** "EXISTS / NOT EXISTS … devolve TRUE se a subconsulta retorna pelo menos uma linha e FALSE se não retorna nenhuma"
-> **Como cobrou:** cálculo — DELETE com EXISTS (igualdade: 6; concatenação A+B > r1: 5, pois 'EdsonMaria' é a menor) e IN (6)
-> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q70]]
-
-> [!tip]- Lupa de prova: DELETE com EXISTS correlacionado e ordem lexicográfica
-> **O padrão:** ATRFB 2023 Q70, quantas linhas o DELETE apaga com subconsulta correlacionada; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). A AFRFB 2023 Q77 cobrou a divisão relacional com NOT EXISTS duplo.
-> **A armadilha:** Esquecer que `EXISTS` sem filtro de desigualdade casa a linha consigo mesma (apaga tudo) ou errar qual string concatenada é a menor em ordem alfabética.
-> **Como resolver:** Avalie a subconsulta linha a linha: em `>` estrito, exatamente o menor valor do conjunto (`'EdsonMaria'`) não tem antecessor e sobrevive.
-
-### Funções de texto, data e número
-- [ ] status [dom:: 0] [peso:: 2]
-
-Incidência baixíssima, segundo o PDF *(Estratégia RFB · SQL, p. 217–226)*.
-
-| Grupo | Função | O que faz |
-| --- | --- | --- |
-| texto | `CONCAT()` | concatena: `CONCAT('Olá,', ' ', 'Mundo')` → 'Olá, Mundo' |
-| texto | `LENGTH()` / `LEN()` | número de caracteres: `LENGTH('Olá')` → 3 |
-| texto | `SUBSTRING()` / `SUBSTR()` | extrai um trecho: `SUBSTRING('Olá, Mundo', 1, 3)` → 'Olá' |
-| texto | `UPPER()` / `LOWER()` | maiúsculas / minúsculas |
-| texto | `TRIM()` | tira espaços do início e do fim |
-| texto | `REPLACE()` | troca um trecho por outro |
-| texto | `INSTR()` | posição do trecho, contada a partir de 1; 0 se não achar: `INSTR('Olá, Mundo', 'Mundo')` → 6 |
-| data | `CURRENT_DATE()` | data atual (YYYY-MM-DD, sem hora) |
-| data | `NOW()` | data e hora atuais |
-| data | `EXTRACT()`, `YEAR()`, `MONTH()`, `DAY()` | extraem parte da data |
-| data | `DATE_FORMAT()` | formata a data |
-| número | `ABS()`, `ROUND()`, `POWER()`, `SQRT()`, `PI()` | absoluto, arredonda, potência, raiz, π |
-| número | `CEILING()` / `FLOOR()` | menor inteiro ≥ x / maior inteiro ≤ x |
-| número | `MOD()` | resto da divisão |
-| número | `RAND()` | aleatório entre 0 e 1 |
-
-### CTE (WITH) e window functions
-- [ ] status [dom:: 0] [peso:: 2]
-
-**CTE (*Common Table Expression*)** *(Estratégia RFB · SQL, p. 234–237)*: resultado **temporário com nome**, definido no início da instrução pela cláusula <mark>`WITH`</mark> e usado como tabela na consulta principal (SELECT, INSERT, UPDATE ou DELETE). Não fica salvo no banco: só existe enquanto a consulta roda. Faz o mesmo que uma subconsulta, com mais legibilidade e organização.
-
-```sql
-WITH vendas_altas AS (SELECT * FROM vendas WHERE valor > 10000)
-SELECT cliente, valor FROM vendas_altas;
-```
-
-**CTE recursiva** (`WITH RECURSIVE`, ou só `WITH` em alguns SGBDs): referencia a si mesma para percorrer hierarquias (organograma, árvore de categorias). Tem um **caso base** (o topo) e uma **parte recursiva** (liga um nível ao próximo) (p. 237).
-
-**Window functions (funções analíticas)** *(p. 238–241)*: calculam sobre um conjunto de linhas relacionadas à linha atual <mark>sem agrupar nem eliminar linhas</mark>, ao contrário do GROUP BY. Exemplo do PDF: vendas de Ana (100 e 200) e de Bruno (150 e 50). O GROUP BY devolve 2 linhas (Ana 300, Bruno 200); a função analítica mantém as 4 e põe o total do vendedor ao lado de cada uma.
-
-| Elemento | O que faz |
-| --- | --- |
-| `OVER()` | torna a função analítica: define a janela e mantém todas as linhas |
-| `PARTITION BY` | divide a janela em grupos independentes; o cálculo reinicia em cada um |
-| `ROW_NUMBER()` | número sequencial **único**, sem empate |
-| `RANK()` | ranking com empate que **pula** posições: 1, 2, 2, 4 |
-| `DENSE_RANK()` | ranking com empate **sem pular**: 1, 2, 2, 3 |
-| `LEAD()` / `LAG()` | valor da linha **seguinte** / **anterior** na ordem da janela |
-
-> [!tip]- Lupa: ROW_NUMBER × RANK × DENSE_RANK
-> **A ideia em uma frase:** os três numeram na ordem do `ORDER BY` da janela; a diferença aparece só no empate.
->
-> **O passo a passo** (exemplo ilustrativo, sem lastro): notas 9, 8, 8 e 7.
-> 1. `ROW_NUMBER()` → 1, 2, 3, 4 (desempata de qualquer jeito).
-> 2. `RANK()` → 1, 2, 2, 4 (o empate consome duas posições).
-> 3. `DENSE_RANK()` → 1, 2, 2, 3 (o empate não abre lacuna).
->
-> **O erro clássico:** trocar RANK e DENSE_RANK (quem pula é o RANK) ou dizer que a window function reduz as linhas como o GROUP BY.
-
-> [!example]- Cobrado em prova (questão do PDF Flu. 15)
-> - SEFAZ-RJ, Auditor Fiscal (banca não indicada no PDF) → a principal função do `WITH` é definir blocos de consulta nomeados que podem ser referenciados várias vezes (gab. E) (p. 236).
-
-
-
-
-## - Sublinguagens SQL (DDL, DML, DQL, DCL e DTL)
-- [ ] status [dom:: 2] [peso:: 3]
-
-| Sublinguagem | Significado | Comandos principais | O que faz |
-| --- | --- | --- | --- |
-| **DDL** | *Data Definition Language* | `CREATE`, `ALTER`, `DROP`, `TRUNCATE` | Define e altera a **estrutura** dos objetos (tabelas, views, índices) |
-| **DML** | *Data Manipulation Language* | `INSERT`, `UPDATE`, `DELETE` | Manipula os **dados** (linhas) dentro das tabelas |
-| **DQL** | *Data Query Language* | `SELECT` | Consulta/recupera dados (alguns autores incluem dentro de DML) |
-| **DCL** | *Data Control Language* | `GRANT`, `REVOKE` | Controla **permissões e acesso** de usuários |
-| **DTL / TCL** | *Data/Transaction Control Language* | `BEGIN`, `COMMIT`, `ROLLBACK`, `SAVEPOINT` | Controla **transações** (confirmar ou desfazer blocos de operações) |
-
-**TCL e DCL** *(Estratégia RFB · SQL, p. 183–199)*
-
-- **Transação**: várias operações tratadas como **uma unidade, tudo ou nada**: atômica, consistente, isolada e persistente (p. 183–184).
-- <mark>`COMMIT`</mark>: grava a transação **de forma permanente**; até ele, INSERT, UPDATE e DELETE ficam num estado intermediário (p. 185–187).
-- <mark>`ROLLBACK`</mark>: desfaz as alterações desde o último `COMMIT` ou `ROLLBACK`, ou até um `SAVEPOINT`; trabalha com o **log de transações**, não com backup (p. 190).
-- `SAVEPOINT` e `SET TRANSACTION` também existem; o PDF não os detalha (p. 184).
-- <mark>`GRANT privilégios ON objeto TO usuários;`</mark> concede e <mark>`REVOKE privilégios ON objeto FROM usuários;`</mark> retira (p. 195–198). Os nove privilégios: SELECT, INSERT, UPDATE, DELETE, REFERENCES, USAGE, UNDER, TRIGGER e EXECUTE (p. 194–195).
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
-> - FGV, TCE-RR 2025 → só DDL: **ALTER, CREATE e DROP** (INSERT é DML) (gab. B) (p. 288).
-> - FGV, TCE-PE 2025 → só DDL: **ALTER, CREATE, DROP e TRUNCATE** (GRANT e REVOKE são DCL; BACKUP e RESTORE não são DDL) (gab. E) (p. 298).
-> - FGV, TCE-PE 2025 → V–V–F–F: DELETE é DML e não apaga a estrutura; REVOKE é DCL, UPDATE é DML e TRUNCATE é DDL; **SAVEPOINT é TCL, não DCL** (gab. A) (p. 297).
-> - FGV, CM Fortaleza 2024 → GRANT → DCL; TRANSACTION → DTL; SELECT → DQL; INSERT → DML; DROP → DDL (gab. E, 5–4–3–2–1) (p. 320).
-> - FGV, INPE 2024 → só DML: **SELECT, INSERT, DELETE e UPDATE** (DROP, CREATE, ALTER e TRUNCATE são DDL) (gab. C) (p. 72).
-> - FGV, TCE-ES 2022 → cancelar permissão de alteração já concedida: **REVOKE** (gab. B) (p. 198–199).
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados BD#- Transações (Locks, ACID, etc.)]]: as propriedades ACID que o COMMIT e o ROLLBACK garantem.
-> - [[P2 - Fluência de Dados BD#- Segurança em Banco de Dados]]: GRANT e REVOKE como controle de acesso.
-
-## - Procedimentos Armazenados (Stored Procedures)
-- [ ] status [dom:: 0] [peso:: 2]
-
-**Stored procedure** *(Estratégia RFB · SQL, p. 212–214)*: bloco de código SQL **guardado no servidor** do banco, pronto para ser chamado. Pode ter variáveis, parâmetros de **entrada e saída**, condicionais (`IF`), laços (`WHILE`, `LOOP`) e `CASE`.
-
-| Característica | O que dá |
-| --- | --- |
-| Reutilização | chamada várias vezes sem reescrever o SQL |
-| Execução no servidor | <mark>menos tráfego de rede</mark>: a consulta não precisa ser enviada a cada vez |
-| Parâmetros | recebe dados e devolve resultados ou valores |
-| Segurança | o usuário executa a procedure **sem permissão direta** nas tabelas |
-| Desempenho | o código fica **pré-compilado** no servidor |
-
-Sintaxe no PDF (estilo SQL Server): `CREATE PROCEDURE nome @parametro tipo AS <comandos> GO;` e chamada com `EXEC nome ...` (p. 213–214). View × procedure: a view é **tabela virtual**; a procedure usa **parâmetros** para executar uma atividade (p. 214).
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices]]: a view é consultada; a trigger dispara sozinha no evento; a procedure precisa ser chamada.
-
-
-### SGBD
-
-
-#### RECUPERAÇÃO DE DADOS 
-- [ ] status [dom:: 1] [peso:: 3]
-
-A **paginação de sombra** é uma técnica utilizada em sistemas de banco de dados para recuperação de transações, que evita a necessidade de logs complexos, garantindo a integridade e consistência dos dados em caso de falhas. Essa técnica é baseada na manutenção de uma cópia "sombra" da página de dados antes de qualquer modificação, permitindo uma recuperação confiável caso a transação não seja concluída com sucesso.
-
-
 ## modelagem de um banco de dados
 - [ ] status [dom:: 1] [peso:: 3]
 
@@ -2418,313 +2725,6 @@ A **paginação de sombra** é uma técnica utilizada em sistemas de banco de 
 C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de acessar o recurso bloqueado para qualquer operação, seja de leitura ou escrita. Isso garante o isolamento - nenhuma outra transação pode ler ou modificar os dados até que a transação atual seja concluída (commit) ou revertida (rollback), consequentemente previne dirty reads.
 **D)** **Two-phase commit**: é um protocolo de controle de transação distribuída que garante que todas as partes envolvidas em uma transação concordem com a sua conclusão antes de ser efetivamente concluída. Não é um mecanismo direto para evitar dirty reads, pois serve para garantir a atomicidade em transações distribuídas.
 **E)** **Three-phase commit**: é uma extensão do two-phase commit que visa reduzir o risco de bloqueio em caso de falhas. Assim como o two-phase commit, não é especificamente um mecanismo para evitar dirty reads, mas para gerenciar transações distribuídas.
-
-## SQL: consulta, agregação, junção
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
-
-- **Tipos de JOIN (junção explícita):**
-  - `INNER JOIN` (ou apenas `JOIN`): retorna **somente** as linhas que têm correspondência nas duas tabelas.
-  - `LEFT [OUTER] JOIN`: retorna **todas** as linhas da tabela à esquerda + correspondências da direita (`NULL` onde não houver par).
-  - `RIGHT [OUTER] JOIN`: retorna **todas** as linhas da tabela à direita + correspondências da esquerda.
-  - `FULL [OUTER] JOIN`: retorna todas as linhas de ambas as tabelas, preenchendo com `NULL` onde faltar par.
-  - `CROSS JOIN`: produto cartesiano (combina cada linha de A com todas de B; sem cláusula `ON`).
-- **Agregação (`GROUP BY`) e Filtragem (`WHERE` × `HAVING`):**
-  - **`WHERE`** filtra **linhas individuais ANTES** do `GROUP BY` — **não** aceita funções de agregação (`SUM`, `COUNT`, `AVG`).
-  - **`HAVING`** filtra **grupos DEPOIS** do `GROUP BY` — aceita funções de agregação (ex.: `HAVING SUM(valor) > 100000`).
-  - **`COUNT(*)` × `COUNT(coluna)`:** `COUNT(*)` conta todas as linhas (inclusive `NULL`); `COUNT(coluna)` ignora os `NULL` daquela coluna.
-  - **Ordem lógica de execução:** `FROM / JOIN` $\to$ `WHERE` $\to$ `GROUP BY` $\to$ `HAVING` $\to$ `SELECT` $\to$ `DISTINCT` $\to$ `ORDER BY` $\to$ `LIMIT`.
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q42 (gab. D · oficial)
-> **Trecho usado:** "LEFT [OUTER] JOIN: retorna todas as linhas da tabela à esquerda + correspondências da direita (NULL onde não houver par)."
-> **Como cobrou:** cálculo — Linhas de LEFT JOIN e RIGHT JOIN; a certa é "(D) Sete/seis."
-> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q42]]
-
-> [!example] 📊 Figura: tipos de JOIN (Venn), ordem lógica de execução do SELECT e as 5 sublinguagens SQL
-> Figura ilustrativa (sem lastro). Visualiza exatamente o que cada JOIN retorna e por que `WHERE` e `HAVING` atuam em etapas diferentes do `SELECT`.
-> ![[Grafico - sql joins e ordem execucao.svg]]
-
-**Complementos do curso RFB** *(Estratégia RFB · SQL, p. 104–233)*
-
-- **Produto cartesiano**: tabelas no `FROM` separadas por vírgula, sem condição de junção, combinam **cada linha de uma com todas as da outra**: <mark>linhas = produto das quantidades</mark> (3 × 2 = 6) (p. 104–105). O `CROSS JOIN` é o mesmo produto (p. 108). Colunas de mesmo nome pedem apelido (`P.CODIGO`, `E.CODIGO`) (p. 105–106).
-- **Os cinco JOINs do padrão ANSI**: INNER, LEFT, RIGHT, FULL OUTER e CROSS. O **SELF JOIN** (a tabela com ela mesma, como funcionário e gerente) não faz parte da padronização oficial (p. 108–109). `OUTER JOIN` sozinho é termo genérico: vem com LEFT, RIGHT ou FULL (p. 113).
-- **HAVING**: a coluna usada tem de estar no `SELECT` **ou dentro de uma função de agregação** (`HAVING MAX(VALOR_PAGO) > 100` vale mesmo sem VALOR_PAGO no SELECT) (p. 166). O `WHERE` não aceita função de agregação **nem apelido** definido no SELECT; o HAVING aceita os dois (p. 164–165).
-- Função de agregação sem `GROUP BY` resume a tabela inteira (`SELECT MAX(VALOR_PAGO) FROM ALUNO_ESTRATEGIA`); todas aceitam `DISTINCT` (p. 159–162).
-- **ORDER BY**: ASC é o padrão; aceita várias colunas (a segunda desempata) e o **número da coluna** (`ORDER BY 6,1`) (p. 172–173).
-- **LIMIT** (incidência baixíssima): não é do SQL padrão; no SQL Server é `TOP`, no Oracle `ROWNUM`; se houver menos resultados que o limite, devolve o que há, sem erro (p. 177). O valor é número, não string: `LIMIT '10'` dá erro (p. 233).
-- **UNION**: junta o resultado de dois SELECTs com <mark>o mesmo número de colunas, tipos semelhantes e a mesma ordem</mark>, e **elimina as duplicatas**; `UNION ALL` mantém as repetidas (p. 178–179).
-- **Ordem das cláusulas** (p. 179): FROM, JOIN, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT.
-- **Erros comuns** (p. 232–233): coluna no SELECT que não está no `GROUP BY` nem numa agregação (`SELECT CIDADE, NOME, SUM(VALOR_COMPRA) FROM CLIENTES GROUP BY CIDADE`); subconsulta com `=` que devolve mais de um valor; subconsulta sem parênteses.
-- **Precedência dos operadores** (p. 217): 1 parênteses; 2 `*`, `/`, `%`; 3 `+`, `-`; 4 `||`; 5 comparação (`=`, `>`, `<`, `>=`, `<=`); 6 `IS [NOT] NULL`, `[NOT] LIKE`, `[NOT] IN`, `[NOT] BETWEEN`; 7 `NOT`; 8 <mark>`AND`</mark>; 9 `OR`. O AND é avaliado antes do OR.
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q43 (gab. D · oficial)
-> **Trecho usado:** "O AND é avaliado antes do OR."
-> **Como cobrou:** cálculo — Filtro com NOT, OR e AND; a certa é "(D) 10 12040 12 / 10 12041 12 / 50 1497 12 / 50 1498 10"
-> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q43]]
-
-> [!warning]- Conferir: frases do PDF sem fonte normativa
-> O PDF afirma que "a única cláusula obrigatória do SELECT é o FROM" e que, "se houver um HAVING, antes deve existir um GROUP BY" (p. 179). Conferir na documentação do SGBD antes de tratar como regra de prova. A lista de precedência do mapa mental (p. 257) também difere da do texto (p. 217): põe IS NULL, IS NOT NULL, LIKE, IN, NOT IN, BETWEEN e NOT BETWEEN em níveis separados.
-
-> [!tip]- Lupa: contar as linhas de um JOIN
-> **A ideia em uma frase:** comece pelo INNER (os pares que casam) e some o que cada lado acrescenta sem par.
->
-> **O passo a passo** (FGV TJ-MS 2024, p. 304–305): A tem 10 registros, B tem 12, e 9 casam pela chave.
-> 1. `INNER JOIN` = os pares: **9**.
-> 2. `LEFT JOIN` = INNER + as linhas de A sem par (10 − 9 = 1): **10**.
-> 3. `RIGHT JOIN` = INNER + as linhas de B sem par (12 − 9 = 3): **12**.
-> 4. `FULL OUTER JOIN` = INNER + os sem par dos dois lados: 9 + 1 + 3 = **13**.
-> 5. `CROSS JOIN` = produto: 10 × 12 = **120**.
-> 6. Sem saber quantos casam, mas com chave primária nos dois lados (FGV SEFAZ-AM 2022, p. 122–123: T1 com 20 linhas e T2 com 30): o FULL OUTER fica **entre 30** (todas as 20 casam) **e 50** (nenhuma casa).
->
-> **O erro clássico:** somar as duas tabelas no FULL (22), esquecendo que cada par conta uma vez; ou achar que o `DISTINCT *` encolhe um produto cartesiano de tabelas sem linhas repetidas.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
-> - FGV, TJ-MS 2024 → INNER, RIGHT, FULL OUTER, CROSS e LEFT entre A (10) e B (12): **9, 12, 13, 120 e 10** (gab. C) (p. 304–305).
-> - FGV, SEFAZ-AM 2022 (Analista de TI) → FULL OUTER JOIN entre T1 (20 linhas) e T2 (30), A chave primária nas duas: **entre 30 e 50** linhas (gab. E) (p. 122–123).
-> - FGV, TCE-AM 2021 → `select distinct * from T t1, T t2, T t3` com 4 linhas: **64** (gab. D) (p. 341–343).
-> - FGV, IMBEL 2021 → `SELECT DISTINCT * FROM A, B`: o produto das quantidades, **10.000.000** (gab. E) (p. 345–346).
-> - FGV, DPE-RJ 2018 → autojunção `f1.pessoa2 = f2.pessoa1` na tabela FAMILIA (duas gerações): **5** linhas (gab. E) (p. 347–350).
-> - FGV, DPE-RJ 2018 → GROUP BY pela relação com `HAVING COUNT(*) > 1`: só os grupos com mais de uma linha (gab. D) (p. 346–347).
-> - FGV, ALE-RO 2018 → autorrelacionamento de T (A chave primária, 10 registros): **10** linhas (gab. C) (p. 355–357).
-> - FGV, ALE-RO 2018 → INSERT a partir da junção da tabela com ela mesma (ancestral indireto), executado duas vezes: gab. D (três); tabela em imagem (p. 353–355).
-> - FGV, Niterói 2018 → `C > 5` UNION `C <= 5`: a linha com C nulo não entra em nenhum dos dois; **3** linhas (gab. A) (p. 350–351).
-> - FGV, TCE-RR 2025 → **HAVING** não é função de agregação (SUM, MIN, AVG e COUNT são) (gab. E) (p. 287–288).
-> - FGV, TJ-MS 2024 → `SELECT COUNT(*) AS [Quantidade], Tipo_Processo FROM Processo GROUP BY Tipo_Processo;`: a quantidade de processos **por tipo** (gab. B) (p. 162–164).
-> - **FGV, SEFAZ-PR 2025 (Auditor Fiscal)** → V–V–V: o WHERE filtra antes da agregação; o HAVING filtra os grupos; SUM e AVG não entram no WHERE (gab. E) (p. 294–295).
-> - **FGV, SEFAZ-PR 2025 (Auditor Fiscal)** → departamentos com salário médio acima de um valor: `SELECT departamento, AVG(salario) FROM funcionarios GROUP BY departamento HAVING AVG(salario) > ...` (gab. D) (p. 337–338).
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados BD#Subconsultas: IN, EXISTS e anti-junção]]: o LEFT JOIN com `IS NULL` é uma das formas de anti-junção.
-> - [[P2 - Fluência de Dados BD#- Álgebra Relacional]]: produto cartesiano e junção são operações da álgebra.
-
-
-
-## NoSQL
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
-
-**A ideia em uma frase:** há quatro tipos de banco NoSQL, e <mark style="background:#fff88f">a estrutura do dado indica o tipo</mark>: pares de chave e valor, documentos, famílias de colunas ou grafos.
-
-|Tipo de banco NoSQL|Estrutura|Melhor uso|
-|---|---|---|
-|**Chave/Valor**|Chave → Valor|Cache, sessões, alta velocidade|
-|**Documentos**|JSON/BSON/XML|Aplicações web, APIs, dados semiestruturados|
-|**Colunas (Column Family)**|Famílias de colunas|Big Data, analytics|
-|**Grafos**|Nós + arestas + propriedades|Redes sociais, fraude, recomendações|
-
-**Chave-valor: rápido, mas com consulta simples** (comentário de questão)
-
-> A afirmativa está **CORRETA**, pois o armazenamentos **key–value** (pares chave-valor) são extremamente rápidos e escaláveis, mas oferecem apenas acesso simples, através da **recuperação direta pela chave**.
-Isso significa que não oferecem consultas complexas. Essas consultas simples não permitem junções complexas em diferentes locais de armazenamento contendo referências, como nos modelos relacionais, por exemplo. Além disso, não há filtragens por atributos internos (além da chave) e não há padronização entre diferentes bancos key–value.
-**Os armazenamentos de pares chave-valor são os menos adequados para uso em sistemas que precisam consultar dados em diferentes armazenamentos de pares chave-valor.**
-
-**Documentos: atributos aninhados**
-
-Como é possível notar nos exemplos acima, os dados em documentos podem conter **atributos aninhados e arrays**.  O **atributo aninhado** presente nesse exemplo é o campo:
-"preferencias": {
-"idioma": "pt-BR",
-"tema": "escuro"
-Mais especificamente, '`preferencias'` é um **atributo composto** (ou documento embutido). Dentro dele existem outros atributos: '`idioma'` e '`tema'`. Esses campos **não estão no mesmo nível** do atributo '`usuario'`, por isso são chamados de **aninhados** (_nested attributes_).
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q1 (gab. B · preliminar)
-> **Trecho usado:** "Grafos|Nós + arestas + propriedades|Redes sociais, fraude, recomendações"
-> **Como cobrou:** conceito — vínculos entre empresas, sócios e notas com consultas de caminhos; a certa é "(B) banco de grafos com nós, relacionamentos e propriedades, com consultas orientadas a padrões e caminhos"
-> **Lastro:** PDF p. 2 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q1]]
-
-> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q75 (Específicos)
-> **Q75 (Específicos, gab. A · oficial, definitivo)**
-> **Trecho usado:** "Chave/Valor|Chave → Valor|Cache, sessões, alta velocidade|"
-> **Como cobrou:** conceito — a certa diz: "Suporte para recuperação de valores por chave com latência muito baixa, adequado a leituras repetitivas."
-> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q75]]
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q29 (gab. E · preliminar)
-> **Trecho usado:** "Chave/Valor … Documentos … Colunas (Column Family) … Grafos"
-> **Como cobrou:** conceito — asserções: I "Os bancos de dados NoSQL são adequados a cenários com altíssimo volume de dados e necessidade de escalabilidade horizontal" PORQUE II "Esses bancos adotam modelos de dados flexíveis, como chave-valor, documento, coluna e grafo, que dispensam a adoção de um esquema relacional prévio e fixo"; a certa é "(E) As asserções I e II são verdadeiras, e a II é uma justificativa correta da I". A nota traz os quatro modelos; "esquema flexível" e "escalabilidade horizontal" do NoSQL não estão nela.
-> **Lastro:** PDF p. 12 · Q29
-
-### Conceitos e características
-- [ ] status [dom:: 0] [peso:: 2]
-
-**NoSQL** (*Not Only SQL*) é o conjunto de SGBDs **não relacionais**, que não seguem o modelo de tabelas e SQL e foram feitos para grandes volumes, alta escalabilidade, estruturas flexíveis ou semiestruturadas e alta disponibilidade em ambiente distribuído. <mark>Não substitui o relacional: é alternativa complementar</mark> e pode ser usado junto com ele *(Estratégia RFB · NoSQL, p. 4 e 55)*. O PDF marca incidência **altíssima** neste tópico.
-
-| Critério | NoSQL | SQL (relacional) |
-| --- | --- | --- |
-| Modelo | não relacional | relacional |
-| Armazenamento | diversificado (chave-valor, documentos, colunas, grafos) | tabelas (linhas e colunas) |
-| Esquema | flexível ou ausente (*schemaless*) | fixo e predefinido |
-| Dados mais adequados | semiestruturados ou não estruturados | estruturados |
-| Escalabilidade | em geral <mark>horizontal</mark> | em geral vertical |
-| Exemplos | MongoDB, Cassandra, HBase, Neo4j, Redis, DynamoDB | Oracle, MySQL, PostgreSQL, SQL Server |
-
-*(p. 56)*
-
-- **Escalabilidade vertical:** aumentar os recursos de **um** servidor (RAM, processador, disco); tem limite físico e encarece rápido. **Horizontal:** acrescentar servidores e distribuir a carga entre eles (p. 58).
-- Em geral **não impõem integridade referencial** nem esquema rígido: a validação e a consistência passam para a **aplicação** (p. 57–58).
-- **Não há linguagem de consulta padrão** entre os NoSQL; cada tipo tem a sua (p. 57). Joins entre conjuntos são o ponto fraco.
-- Em geral **não garantem ACID pleno**: privilegiam disponibilidade e desempenho (ver ACID × BASE abaixo).
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados BD#- Big Data]]: volume, velocidade e variedade são o motivo de o NoSQL existir.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
-> - FGV, DATAPREV 2024 → NoSQL é adequado a alta disponibilidade e escalabilidade horizontal; erradas: "segue estritamente ACID", "usa sempre o modelo relacional", "sempre grafos" (gab. C) (p. 88).
-> - FGV, TJ-MS 2024 → o banco que guarda grafos, documentos e chave-valor é o NoSQL (gab. B) (p. 90).
-> - FGV, IBGE 2016 → das características "modelo conhecido a priori e estável", "integridade rigorosa" e "velocidade e escalabilidade preponderantes", só a última favorece NoSQL (gab. E) (p. 99).
-> - FGV, TJ-BA 2015 → só uma afirmativa certa: privilegiam rapidez e disponibilidade em detrimento da consistência; erradas: esquema previamente definido, proibição de linguagem tipo SQL, garantia ACID (gab. A) (p. 99).
-> - FGV, Recife 2014 → certas: em geral não garantem ACID; não exigem esquema prévio; errada: "suportam tabelas relacionais" (gab. C, I e III) (p. 100).
-
-### Distribuição e níveis de consistência
-- [ ] status [dom:: 0] [peso:: 2]
-
-| Recurso | O que faz |
-| --- | --- |
-| **Replicação** | cópias idênticas em vários servidores, para disponibilidade e tolerância a falhas; **síncrona** (atualiza tudo junto) ou **assíncrona** (em segundo plano) |
-| **Particionamento (fragmentação)** | divide os dados em partes menores por algum critério (faixa, categoria) |
-| **Sharding** | <mark>particionamento horizontal</mark>: cada *shard* (servidor) guarda só uma parte dos dados; o conjunto forma o banco |
-| **Hashing consistente** | dados e nós num anel de hash: acrescentar ou retirar nó redistribui pouco |
-| **View materializada** | consulta pré-computada guardada fisicamente, para leitura rápida |
-| **Indexação** | estrutura que acelera busca em campos (documentos JSON, colunas, propriedades de grafo) |
-| **Cache** | dados mais acessados em memória rápida (interno, como no Redis, ou externo) |
-
-*(Estratégia RFB · NoSQL, p. 60)*
-
-**Níveis de consistência:** a **forte** garante que toda leitura receba o valor gravado mais recentemente no sistema (<mark>ou um erro</mark>, se não puder); a **fraca** ou **eventual** tolera atraso na replicação e inconsistência de curto prazo, que converge depois *(p. 79 e 96, nas questões comentadas)*.
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados BD#- Visão (View), Triggers, Índices]]: view materializada e índice são os mesmos conceitos do relacional.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
-> - FGV, DATAPREV 2024 → sharding é o particionamento horizontal que distribui os dados entre nós; erradas: timestamps, conciliação de escrita, ausência de esquema (gab. E) (p. 89).
-> - FGV, Câmara dos Deputados 2023 → premissa da coerência forte: toda leitura recebe o valor mais recentemente gravado **no network**, ou um erro; erradas: "no nó de origem", "no nó central" (gab. A) (p. 96).
-> - FGV, São José dos Campos 2024 → só a III certa (consistência forte × fraca); erradas: "estruturas tabulares" e "relacional" como tipo de NoSQL (gab. D) (p. 79).
-
-### ACID × BASE e teorema CAP
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-| ACID (relacional) | BASE (NoSQL) |
-| --- | --- |
-| **Atomicidade**: tudo ou nada | **Basically Available**: o sistema sempre aceita a requisição, mesmo sem processá-la na hora |
-| **Consistência**: de um estado válido a outro válido | **Soft state**: o estado não precisa ser constante e pode convergir depois |
-| **Isolamento**: transações simultâneas não interferem | **Eventual consistency**: as réplicas <mark>convergem com o tempo</mark> para o mesmo estado |
-| **Durabilidade**: o confirmado persiste mesmo com falha | |
-
-*(Estratégia RFB · NoSQL, p. 63)*
-
-**Teorema CAP** (ou **teorema de Brewer**): num sistema **distribuído** é impossível garantir ao mesmo tempo as três propriedades; <mark>só duas por vez</mark> *(p. 29 e 64)*.
-
-| Letra | Propriedade | Significado |
-| --- | --- | --- |
-| **C** | *Consistency* (consistência) | todos os clientes veem o mesmo dado, o mais recente, em qualquer nó; a gravação só é "bem-sucedida" depois de replicada |
-| **A** | *Availability* (disponibilidade) | toda requisição recebe resposta, mesmo com nós fora do ar (pode não ser a mais atual) |
-| **P** | *Partition tolerance* (tolerância a partição) | o sistema continua funcionando mesmo com falha de comunicação entre nós |
-
-*(p. 65)*
-
-| Tipo | Garante | Sacrifica | Exemplos do PDF |
-| --- | --- | --- | --- |
-| **CP** | consistência + partição | disponibilidade: o nó inconsistente fica fora até a partição acabar | MongoDB (em certas configurações), Redis |
-| **AP** | disponibilidade + partição | consistência: nós isolados podem devolver dado velho; ressincroniza depois | Cassandra, DynamoDB |
-| **CA** | consistência + disponibilidade | tolerância a partição; <mark>não é viável em ambiente distribuído real</mark> | — |
-
-*(p. 30–32)* Como a partição de rede não se evita, na prática a escolha é **entre C e A quando P acontece**. Em geral os NoSQL <mark>enfraquecem a consistência</mark> (consistência eventual) para manter disponibilidade e tolerância a partição (p. 32–33). O PDF marca incidência **baixa**, mas a RFB cobrou em 2023.
-
-> [!tip]- Lupa: o que a banca troca no CAP
-> **A ideia em uma frase:** CAP = Consistency, Availability, Partition tolerance; com a rede partida, escolhe-se entre C e A.
-> **O passo a passo:** 1) confira as três palavras da sigla; 2) se aparecer atomicidade, durabilidade, persistência, completude, concorrência, cache ou performance, a alternativa é falsa, porque isso é ACID ou outra coisa; 3) confira a definição de cada letra: P é **continuar operando** apesar da falha de comunicação, não "parar de operar com consistência"; 4) em "o NoSQL costuma abrir mão de...", a resposta é consistência.
-> **O erro clássico:** ler o "A" do CAP como Atomicidade. O "A" do ACID é atomicidade; o "A" do CAP é disponibilidade (*availability*).
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados BD#- Transações (Locks, ACID, etc.)]]: o ACID das transações relacionais, que o BASE relaxa.
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q79 (gab. C · definitivo)
-> **Trecho usado:** "**Teorema CAP** (ou **teorema de Brewer**): num sistema **distribuído** é impossível garantir ao mesmo tempo as três propriedades" + a tabela C (*Consistency*), A (*Availability*), P (*Partition tolerance*)
-> **Como cobrou:** conceito — pediu os três requerimentos; a certa é "(C) Consistency, Availability e Partition Tolerance"; as erradas trocam termos por *Atomic transactions*, *Persistency*, *Concurrency* e *Caching*.
-> **Lastro:** Estratégia RFB · NoSQL, p. 29 e 64–65 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q79]]
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
-> - **FGV, RFB 2023 (AFRFB) → CAP = Consistency, Availability e Partition Tolerance (gab. C) (p. 93).**
-> - **FGV, SEFAZ-AM 2022 → só a I certa (consistência = dados mais atualizados); erradas: "atomicidade" e "performance" como propriedades do CAP (gab. A) (p. 97).**
-> - FGV, ALESC 2024 → muitos NoSQL relaxam a consistência; as outras duas propriedades são disponibilidade e tolerância a partições (gab. A) (p. 87).
-> - FGV, TRF-1 2024 → a propriedade presente em bancos para grandes volumes é ser eventualmente consistente (gab. E) (p. 88).
-> - FGV, TJ-RJ 2024 → F–F–F: a sigla não é Completeness/Atomicity; atomicidade não é propriedade do CAP; tolerância a partição é **continuar** operando (gab. E) (p. 90).
-> - FGV, PROCEMPA 2014 → CAP = Consistency, Availability, Partition tolerance (gab. C) (p. 101).
-
-### Os quatro modelos e quando usar cada um
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-| Modelo | Como guarda | Forte em | Fraco em | Exemplos |
-| --- | --- | --- | --- | --- |
-| **Chave-valor** | pares chave → valor, como uma **tabela hash**; o valor pode ser qualquer coisa | acesso muito rápido pela chave exata: cache, sessão, carrinho | consulta por valor, filtro, relacionamento; sem ACID e sem integridade referencial | Redis, Voldemort, BerkeleyDB |
-| **Colunar** (família de colunas) | dados guardados <mark>por atributo</mark>, não por registro | ler um subconjunto (todos os valores de uma coluna); Big Data, análise | recuperar o registro inteiro, que exige ir a várias colunas | Cassandra, HBase, BigTable |
-| **Documento** | documentos autocontidos em **JSON, BSON ou XML**, com identificador único, agrupados em coleções | <mark>schemaless</mark>: documentos da mesma coleção podem ter campos diferentes; aninhamento e listas; aplicações web, APIs, consultas dinâmicas | relacionamentos complexos entre documentos | MongoDB, CouchDB, Riak |
-| **Grafo** | **nós** (instâncias), **arestas** (relacionamentos) e **propriedades** em ambos, com rótulos | percorrer relacionamentos: redes sociais, recomendação, fraude, genealogia | — (é o que mais se distancia dos outros) | Neo4j, AllegroGraph, Virtuoso |
-
-*(Estratégia RFB · NoSQL, p. 35–50 e 66–71)*
-
-- **Chave-valor:** é o modelo mais simples; não há linguagem padrão, só inserir, ler e remover pela chave; o relacionamento fica na aplicação (p. 35–37).
-- **Documento:** o JSON permite campo multivalorado (lista) e documento aninhado; o **JSONPath** seleciona e extrai dados de um JSON (p. 44–45).
-- **Grafo:** os nós correspondem às **linhas** (tuplas) do relacional, não às colunas; as chaves de acesso aos nós são geradas pelo sistema; há dois modelos principais, o **RDF** (triplas sujeito–predicado–objeto, Web Semântica) e o **LPG** (*Labeled Property Graph*, nós e arestas com rótulos e propriedades) (p. 48–50).
-
-> [!tip]- Lupa: o cenário decide o modelo
-> **A ideia em uma frase:** a FGV descreve um sistema e pergunta o modelo; a palavra-chave do cenário aponta a resposta.
-> **O passo a passo:** 1) "relações", "conexões", "caminhos", "rede", "muitos-para-muitos", "rastreabilidade entre..." → **grafo**; 2) "JSON", "perfil com campos variados", "estrutura hierárquica", "registro autocontido" → **documento**; 3) "acesso pela chave", "cache", "sessão", "velocidade de leitura e escrita" → **chave-valor**; 4) "análise de grandes volumes por atributo", "Big Data analítico" → **colunar**; 5) nos nomes: Cassandra é colunar, MongoDB é documento, Neo4j é grafo, Redis é chave-valor.
-> **O erro clássico:** trocar os SGBDs de modelo (Cassandra "orientado a grafos", Neo4j "família de colunas") ou dizer que documentos escalam "verticalmente".
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#JSON]] e [[P2 - Fluência de Dados CD#XML]]: os formatos do modelo de documentos.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
-> - **FGV, RFB 2023 (cargo não indicado no PDF) → o *store* que privilegia velocidade de leitura e escrita, sem esquema prévio, é o *Key Value* (gab. B) (p. 92).**
-> - **FGV, SEFAZ-RS 2025 → F–F–V: Cassandra não é grafo nem ACID pleno; Neo4j não é colunar; MongoDB guarda documentos (gab. E) (p. 77). ⚠️ O PDF discorda do item III (MongoDB não armazena XML nativamente) e acha que cabia recurso; vale o gabarito oficial.**
-> - FGV, TCE-RR 2025 → o modelo que guarda JSON e XML sem esquema rígido é o de documentos (gab. A) (p. 73).
-> - FGV, TCE-RR 2025 → Cassandra (colunas) e MongoDB (documentos) (gab. B) (p. 76).
-> - FGV, TCE-PE 2025 → grafo para relações entre servidores, empresas e licitações: eficiência em **travessias e consultas de caminhos**; errada: "ACID completo em escrita distribuída" (gab. E) (p. 73).
-> - FGV, TCE-PE 2025 → perfis de servidores = documento; análise de relacionamentos = grafo (gab. E) (p. 74).
-> - FGV, TCE-PE 2025 → relações numerosas e complexas, muitos-para-muitos = grafos (gab. B) (p. 75).
-> - FGV, DPE-RO 2025 → documentos são autoexplicativos, com atributos e tipos diferentes (gab. C) (p. 77).
-> - FGV, MPU 2025 → rede de promotores, juízes, réus e advogados = grafo (gab. D) (p. 78).
-> - FGV, TCE-PA 2024 → F–F–F: nós correspondem às linhas, não às colunas; grafo não usa chave estrangeira; grafo aguenta grande volume (gab. E) (p. 80).
-> - FGV, TJ-MT 2024 → banco de documentos guarda JSON, BSON ou XML com estrutura flexível (gab. E) (p. 81).
-> - FGV, TCE-PA 2024 → V–F–F: documentos usam JSON/BSON; escalam **horizontalmente**; não usam normalização para evitar redundância (gab. C) (p. 81).
-> - FGV, Macaé 2024 → documental para dados hierárquicos e complexos (gab. D) (p. 83).
-> - FGV, TRF-1 2024 → esquema definido *a posteriori*, conforme o dado chega: orientado a grafo (gab. E) (p. 84). ⚠️ Documento também seria natural; vale o gabarito oficial.
-> - FGV, CVM 2024 → rastreabilidade entre documentos: modelo sem esquema que guarda as associações direta e explicitamente (grafo) (gab. E) (p. 85).
-> - FGV, Belo Horizonte 2024 → grafos: V–F–F; manipulação por caminhos e adjacência é V; "não suporta restrição de integridade" e "não precisa de índice" são F (gab. B) (p. 85).
-> - FGV, Belo Horizonte 2024 → documentos: certas II (livres de esquema, validação na aplicação) e III (pares atributo-valor aninhados, sem integridade referencial); errada I ("não podem ser multimídia") (gab. D) (p. 86).
-> - FGV, TJ-SE 2023 → schemaless com entidades em nós e relacionamentos em arestas = grafo (gab. A) (p. 91).
-> - FGV, TJ-RN 2023 → figura com nós, arestas e propriedades = grafo (gab. B) (p. 93).
-> - FGV, TJ-RN 2023 → dataset ilustrado com nós e arestas rotuladas = grafo (gab. A) (p. 94).
-> - FGV, BBTS 2023 → `{titulo, corpo, categoria, vistas, assuntos: [...]}` é um documento (gab. A) (p. 95).
-> - FGV, IBGE 2017 → vértices e arestas com propriedades = grafo (gab. C) (p. 98).
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 12)
-> - FGV, MPU 2025 → descobrir padrões nas relações entre promotores, juízes, réus e advogados (uma "rede social") = NoSQL orientado a grafos, com nós e arestas (gab. D) (p. 89).
-> - FGV, INPE 2024 → relação certa entre SGBD e tipo: Neo4j, grafos; erradas: Cassandra de documentos, HBase chave-valor, MongoDB colunar, Redis de documentos (gab. D) (p. 97–98).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q68 (gab. B · oficial)
-> **Trecho usado:** "pares chave → valor, como uma tabela hash … acesso muito rápido pela chave exata: cache, sessão, carrinho"
-> **Como cobrou:** conceito — NoSQL Key-Value privilegia velocidade, alta vazão de leitura/escrita e ausência de esquema
-> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q68]]
-
-> [!tip]- Lupa de prova: NoSQL Key-Value — velocidade sem esquema (padrão de 1 prova)
-> **O padrão:** ATRFB 2023 Q68, modelo NoSQL pelo caso de uso; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado).
-> **A armadilha:** Confundir Key-Value (acesso ultrarrápido pela chave sem esquema) com Document (JSON consultável por campos) ou Wide-Column.
-> **Como resolver:** Velocidade máxima + alta vazão leitura/escrita + sem esquema prévio = **Key-Value** (chave-valor).
-
-### Orientação a agregados
-- [ ] status [dom:: 0] [peso:: 2]
-
-**Agregado** é a unidade lógica de dados <mark>lida e gravada como um todo</mark> (ex.: o pedido com cliente, itens e endereço num único documento). A classificação, popularizada por **Martin Fowler**, não é um quinto tipo: agrupa os modelos que trabalham assim *(Estratégia RFB · NoSQL, p. 53–54)*.
-
-- **São orientados a agregados:** chave-valor (o agregado é o valor), documento (o documento inteiro) e colunar (a linha ou família de colunas).
-- **Não é:** o **grafo**, porque o valor dele está em atravessar relacionamentos, sem fronteira rígida de agregado.
-- Vantagens: menos joins, leitura em bloco, particionamento fácil entre servidores (escala horizontal), modelagem flexível. O PDF marca incidência **baixíssima**.
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]]: o join que o agregado evita, porque guarda junto o que o relacional espalha em tabelas.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 22)
-> - FGV, Macaé 2024 → orientação a agregados = guardar juntos os dados relacionados, em documentos ou coleções; errada: "normalizar em várias tabelas" e "exclusivo do relacional" (gab. C) (p. 82).
-
-
 
 ## Python
 

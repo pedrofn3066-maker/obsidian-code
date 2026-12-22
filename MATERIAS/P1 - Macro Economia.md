@@ -841,6 +841,115 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1655)
 
 
 # - Bloco B:  
+
+## - Sistema Monetário;
+- [ ] status [dom:: 2] [peso:: 2]
+
+- **Base Monetária ($B$ ou $M_0$):** passivo monetário do Banco Central — $B = \text{PMPP} + R$ (papel-moeda em poder do público $+$ reservas bancárias voluntárias e compulsórias).
+- **Agregados monetários (liquidez decrescente):**
+  - **$M_1 = \text{PMPP} + DV$** (depósitos à vista nos bancos comerciais — moeda em sentido estrito).
+  - **$M_2 = M_1 +$** depósitos de poupança $+$ títulos privados (CDB, LCI, LCA).
+  - **$M_3 = M_2 +$** quotas de fundos de renda fixa $+$ operações compromissadas com títulos federais.
+  - **$M_4 = M_3 +$** títulos públicos de alta liquidez (Selic) em poder do público não financeiro.
+- **Multiplicador bancário ($m = M_1 / B$):**
+  $$m = \frac{1}{c + r(1 - c)} = \frac{1}{1 - d(1 - R)}$$
+  onde $c = \text{PMPP}/M_1$ é a preferência do público por papel-moeda (e $d = 1 - c = DV/M_1$), e $r$ (ou $R$) é a taxa de reservas bancárias (compulsórias $+$ voluntárias). **Quanto menor $c$ e menor o compulsório $r$, maior o multiplicador bancário.**
+- **Instrumentos clássicos de Política Monetária do BACEN:**
+  1. **Open Market (operações de mercado aberto):** o mais ágil e usado diariamente — **compra** de títulos pelo BC **injeta** moeda (expansionista, $i\downarrow$); **venda** de títulos **enxuga** moeda (contracionista, $i\uparrow$).
+  2. **Depósito compulsório:** reduzindo a alíquota, sobra mais reserva livre nos bancos $\rightarrow$ multiplica crédito ($M\uparrow$).
+  3. **Taxa de redesconto:** juros dos empréstimos de liquidez do BC aos bancos comerciais — taxa maior encarece liquidez (contracionista).
+
+> [!example]- Cobrado em prova — FGV (PDF 16, edição atual)
+> **Agregados**
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. B, 1–4–2–3):** M1 = meio de pagamento restrito; M4 = poupança financeira; M2 tem poupança e não tem compromissadas; M3 tem fundos de renda fixa e não tem títulos públicos (p. 47). Nomenclatura de 2001.
+> - **FGV 2019 · DPE-RJ · Técnico Superior (gab. B, 1–2–4–3):** só PMPP + depósitos à vista = M1; poupança eleva o M2 e os seguintes; títulos públicos de alta liquidez = M4; cotas de fundos de renda fixa = M3 (p. 54).
+> - **FGV 2018 · ALE-RO · Analista Legislativo (gab. C, V-F-F):** mais caixa no BC reduz o PMPP; menos compulsório **não** eleva a base; sacar cheque no caixa não muda os meios de pagamento (só troca depósito por papel-moeda) (p. 55).
+> - **FGV 2017 · IBGE · Analista Censitário (gab. C):** inflação em alta reduz o grau de monetização, com o público buscando aplicações que rendem juros (p. 56).
+>
+> **Base e multiplicador**
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. D):** a base se expande com o aumento das reservas dos bancos comerciais, porque as reservas **compõem** a base (BM = PMC + reservas) (p. 50).
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. D):** PMPP = depósitos à vista (c = 0,5) e reservas/PMPP = 0,6 → m = 1,25 (p. 48).
+> - **FGV 2022 · PC-AM · Perito (gab. C):** c = 0,6, d = 0,4, R = 0,5 → m = 1 ÷ [1 − 0,4 × 0,5] = 1,25 (p. 52).
+> - **FGV 2022 · Senado · Consultor Legislativo (gab. E, incorreta):** corrida bancária por medo de confisco **reduz** o multiplicador (p. 52).
+> - **FGV 2021 · TJ-RO · Analista Judiciário (gab. A):** m maior quanto maior a preferência por depósitos à vista (p. 54).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. A no PDF):** "aumento dos meios de pagamento eleva m" é a incorreta. ⚠️ Questão **anulada** (duas alternativas incorretas, segundo o PDF), mantida por ser didática (p. 51).
+
+### Funções, características e tipos de moeda
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 16 "Moeda: funções, oferta e demanda de moeda e agregados monetários" (prof. Celso Natale), edição atual. As páginas citadas são as do PDF. Os quadros das p. 3–5 são imagens que não vieram no texto convertido; o conteúdo abaixo sai do texto corrido, do resumo (p. 23) e dos comentários das questões FGV.*
+
+**Definição (p. 3).** <mark>Moeda é todo ativo que pode ser utilizado de forma imediata para realizar transações.</mark>
+
+**As três funções (p. 3; resumo p. 23).** <mark>meio de troca</mark>, <mark>reserva de valor</mark> e <mark>unidade de conta</mark>. O PDF avisa que são frequentes em prova e que é para decorar.
+
+| Função | O que faz | Como a FGV cobra |
+| --- | --- | --- |
+| Meio de troca | ativo de aceitação geral que elimina a dupla coincidência de desejos; divide a troca em venda e compra | SEFAZ-ES 2022: a principal função |
+| Reserva de valor | guardar a moeda para comprar depois; separa no tempo os atos de compra e venda | CM-SP 2024: é a função que se perde na hiperinflação; IBGE 2016: separar parte do salário para as contas do mês |
+| Unidade de conta | padrão para as demais mercadorias expressarem seus valores; linguagem comum dos contratos | CGE-SC 2023: "uma camisa custa R$ 300" |
+
+**Características desejáveis (p. 4; resumo p. 23).** Baixos custos de estocagem e transação, difícil de falsificar, alta durabilidade, divisibilidade, transportável e manuseável. O PDF diz que a lista não é rígida e cai pouco.
+
+**Tipos (p. 5; resumo p. 23).** Em ordem de surgimento: moeda-mercadoria, padrão-ouro (lastreada), fiduciária e escritural (depósitos à vista). Com eles, a moeda separa a troca em duas partes, uma compra e uma venda (p. 5).
+
+> [!tip]- Lupa: qual função a questão descreve
+> **A ideia em uma frase.** Troca agora = meio de troca; guardar para depois = reserva de valor; medir e comparar preços = unidade de conta.
+>
+> **Passo a passo.** Procure o verbo do enunciado. "Aceitação geral", "intermediário", "dupla coincidência" → meio de troca. "Guardar", "separação temporal", "perde na inflação alta" → reserva de valor. "Padrão", "referência do montante", "expressar valores" → unidade de conta.
+>
+> **O erro clássico.** Achar que a hiperinflação destrói primeiro a unidade de conta. A FGV (CM-SP 2024) ligou a perda à **reserva de valor**. Ponte com o Plano Real: a URV foi criada justamente como unidade de conta separada do meio de troca.
+
+> [!example]- Cobrado em prova — FGV (PDF 16, edição atual)
+> - **FGV 2024 · CM-SP · Consultor Legislativo (gab. E, 3–2–1):** perde-se na hiperinflação = reserva de valor; referência do montante entre mercadorias = unidade de conta; separa compra e venda = meio de troca, na numeração da questão (p. 45).
+> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. C):** unidade de conta = padrão para as demais mercadorias expressarem seus valores. O PDF traz "2003"; provável erro de digitação de 2023 (p. 46).
+> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. C):** lacunas: meio de troca, reserva de valor, unidade de conta e sistema de crédito (p. 49).
+> - **FGV 2016 · IBGE · Tecnologista (gab. A):** separar parte do salário para as contas do mês = reserva de valor (p. 57).
+
+> [!info]- Ponte
+> [[#Plano Real: PAI, URV e a reforma monetária]] — URV = unidade de conta, cruzeiro real = meio de troca. [[#Curva LM: demanda por moeda, inclinação e deslocamentos]] — os três motivos da demanda por moeda (transação, precaução, especulação) que o PDF 16 resume na p. 23.
+
+### Criação e destruição de moeda; balancetes do BC e dos bancos
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: mesmo PDF (cap. 16, edição atual), p. 7–18 e resumo p. 23–24.*
+
+**Papel-moeda (p. 7).** <mark>PME = PMC + CXBACEN = PMPP + CXBACOMS + CXBACEN</mark>. Do papel-moeda emitido (PME), parte fica no caixa do BC (CXBACEN); o resto circula (PMC), e uma parte dele fica no caixa dos bancos comerciais (CXBACOMS). "Público" é todo mundo que não é BC nem banco comercial.
+
+**Agregados pela metodologia de 2018 (p. 8–9).** O critério oficial é o **sistema emissor** (desde 2001; a Nota Técnica nº 48 do BCB, de 2018, manteve o critério e mudou a composição). O PDF aceita "grau de liquidez" se a questão não puser os dois em conflito; havendo conflito, marque emissor.
+
+| Agregado | Composição (2018) |
+| --- | --- |
+| M1 (meios de pagamento estritos) | PMPP + depósitos à vista (inclusive das cooperativas de crédito) |
+| M2 | M1 + depósitos de poupança + títulos privados emitidos por instituições depositárias (CDB, LCI, LCA, LF etc.) |
+| M3 | M2 + cotas de fundos de investimento (renda fixa, cambial e multimercado) + operações compromissadas com títulos públicos e privados |
+| M4 ("poupança financeira") | M3 + títulos públicos federais |
+
+⚠️ As bancas ainda usam a nomenclatura de 2001 ("compromissadas registradas no Selic", "quotas de fundos de renda fixa", "títulos públicos de alta liquidez"); a FGV fez isso em 2023. A posição dos componentes não mudou. A única diferença que muda resposta: os **depósitos especiais remunerados** estavam no M2 em 2001 e saíram em 2018 (p. 9).
+
+**Base monetária (p. 9–10).** Passivo monetário do BC: <mark>BM = PMC + reservas bancárias (compulsórias + voluntárias) = PMPP + encaixes bancários</mark>, em que encaixes = reservas bancárias + caixa dos bancos comerciais. Os recolhimentos compulsórios são remunerados, e por isso há reservas voluntárias acima do exigido (p. 10).
+
+**Criação e destruição de moeda (p. 10–12).** Criar ou destruir moeda é aumentar ou reduzir o **M1**. Só há criação ou destruição em transação **entre o público e o setor bancário** (BC, bancos comerciais, múltiplos com carteira comercial e cooperativas de crédito):
+- **cria:** o público recebe haver monetário em troca de não monetário (ex.: transferir da poupança para a conta corrente; o BC comprar títulos de um **banco de investimento**, que é "público" porque não capta depósito à vista);
+- **destrói:** o público recebe haver não monetário em troca de monetário (ex.: aplicar em cotas de fundo debitando a conta corrente);
+- **neutra:** transação dentro do setor bancário (Itaú paga ao Bradesco na compensação; BC com banco comercial) ou dentro do público (governo pagando servidores).
+
+O quadro de exemplos da p. 12 veio embaralhado no texto convertido; registrei só os casos que o texto corrido classifica.
+
+**Balancete do BC (p. 14–15).** Passivo: base monetária (PMPP + encaixes) e empréstimos externos. Ativo: reservas internacionais, títulos públicos, redescontos e empréstimos aos bancos. As contas espelham funções: emissão (base monetária), emprestador de última instância (redescontos), guardião das reservas (reservas internacionais). Financiar o Tesouro comprando título direto dele é proibido no Brasil; no mercado aberto o BC compra e vende, nunca "do" ou "para" o governo.
+
+**Bancos comerciais e sistema monetário (p. 15–17).** Ao emprestar, o banco lança o empréstimo no ativo e o depósito à vista no passivo: <mark>toda concessão de crédito cria moeda escritural</mark>, e o banco não precisa ter recebido depósito antes. Somando os balancetes, o que é passivo do BC e ativo dos bancos (reservas) se anula, o que é ativo do BC e passivo dos bancos (redescontos) também; o que está do mesmo lado (títulos públicos no ativo) se soma. No passivo do sistema sobra o **M1**.
+
+> [!tip]- Lupa: cria, destrói ou é neutra?
+> **A ideia em uma frase.** Pergunte quem está dos dois lados e se o M1 do público mudou.
+>
+> **Passo a passo.** 1) Os dois lados são do setor bancário, ou os dois são público? → neutra. 2) Um é público e o outro é banco/BC: o público ganhou PMPP ou depósito à vista? → cria; perdeu? → destrói. 3) Banco de investimento conta como **público**.
+>
+> **O erro clássico.** Achar que o governo pagando salário cria moeda (é público com público) ou que o BC comprando título de banco comercial cria M1 (aumenta reservas, não o M1 do público). Na FGV/TCM-SP 2015 (p. 17–18), nenhuma das transações afetava o balancete do BC, e o empréstimo do BC a Ministério era falso por ser proibido.
+
+> [!info]- Ponte
+> [[#- Sistema Monetário;]] — a fórmula do multiplicador (m = M1/B) liga a base ao M1. [[#- Política Fiscal e Monetária;]] — compra e venda de títulos no mercado aberto, compulsórios e redesconto agem sobre estas contas.
+
 ## - Modelo IS-LM;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
@@ -856,66 +965,6 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1655)
 - **Economia fechada**: sem importação/exportação (versão básica).
 - **Demanda determina a produção**: Princípio da Demanda Efetiva de Keynes — a renda ($Y$) se ajusta à demanda.
 - **Oferta de moeda exógena**: quantidade de moeda fixada pelo Banco Central.
-
-### A analogia da "Feira Macro"
-Assim como Oferta e Demanda equilibram Preço × Quantidade de um bem, o IS-LM equilibra o país inteiro:
-- **"Preço" = Taxa de juros ($i$)** — o preço de alugar dinheiro.
-- **"Quantidade" = Renda/Produto ($Y$)**.
-
-**A Feira Dupla** (equilíbrio = acordo entre duas curvas):
-1. **Curva IS (feira de bens reais)** — <mark class="prova" style="background:rgba(0,170,170,0.28)">mercado de bens</mark>. Juros altos → poupar rende mais que investir → investimento cai → produção (IS) cai. Relação **negativa** entre $i$ e $Y$.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q40 (gab. E · preliminar)
-> **Trecho usado:** "Curva IS (feira de bens reais) — mercado de bens"
-> **Como cobrou:** conceito — "Na análise da curva IS, o equilíbrio no mercado de bens ocorre quando"; a certa é "(E) a poupança é igual ao investimento"
-> **Lastro:** PDF p. 10 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q40]]
-2. **Curva LM (feira do dinheiro)** — mercado monetário/liquidez. Renda alta → mais demanda por moeda para transação → juros sobem para equilibrar a oferta fixa de moeda. Relação **positiva** entre $i$ e $Y$.
-
-### Os 4 casos extremos
-
-| Caso | Condição | Política Monetária | Política Fiscal |
-| --- | --- | --- | --- |
-| **Clássico** (LM vertical) | demanda por moeda insensível a $i$ ($h=0$) | Máxima eficácia | Ineficaz (*crowding out* de 100%) |
-| **Armadilha da Liquidez / Keynesiano** (LM horizontal) | demanda por moeda infinitamente sensível a $i$ ($h\to\infty$) | Ineficaz | Máxima eficácia (zero *crowding out*) |
-| **Investimento Inelástico** (IS vertical) | investimento insensível a $i$ ($b=0$) | Ineficaz na renda | <mark style="background:rgba(255,0,0,0.25)">Máxima eficácia</mark> |
-| **Investimento Infinitamente Elástico** (IS horizontal) | investimento infinitamente sensível a $i$ ($b\to\infty$) | Máxima eficácia | Ineficaz |
-
-**Regra das inclinações relativas:**
-- **IS íngreme + LM plana** → preponderância da **política fiscal** (crowding out mínimo, governo controla mais a renda).
-- **IS plana + LM íngreme** → preponderância da **política monetária** (crowding out massivo, BC controla mais a renda).
-
-### Casos extremos — mnemônicos
-> [!example]- Armadilha da Liquidez (o pote de feijão)
-> Juro real ~0%: ninguém quer título, todo mundo quer moeda. O BC imprime dinheiro, mas ele é "engolido" pela preferência por liquidez (some no pote de feijão) — a LM fica horizontal e a política monetária não move os juros nem a renda. Só gasto público (política fiscal) resolve.
-
-> [!example]- Investimento Inelástico (o empreendedor fanático)
-> Investimento não reage a juros ($b=0$): mesmo com juros a 500%, o investidor faz o projeto do mesmo jeito. A IS fica vertical — o Banco Central perde o poder de alterar a renda via juros; só a política fiscal desloca $Y$.
-
-### Efeito Crowding Out (deslocamento)
-**Teoria:** aumento do gasto do governo eleva a renda → aumenta a demanda por moeda (motivo transação) → como a oferta de moeda é fixa, os juros sobem → juros altos desestimulam o investimento privado.
-
-> [!example]- Mnemônico: o churrascão do governo
-> O Governo faz o maior churrasco da história (política fiscal expansionista) e pega quase todo o dinheiro emprestado no banco. O empresário Zé, que ia abrir uma lanchonete com um pequeno empréstimo, é avisado que o dinheiro que sobrou agora custa o triplo de juros. Zé desiste. O Governo estimulou a economia, mas "expulsou" (*crowded out*) o Zé.
-
-#### Demonstração matemática
-**Equações estruturais:**
-- IS (mercado de bens): $Y = C + I + G = c_0 + c(Y-T) + \bar{I} - bi + \bar{G}$
-  Definindo $A = c_0 - cT + \bar{I} + \bar{G}$ (gasto autônomo):
-  $$Y = \frac{1}{1-c}[A - bi]$$
-- LM (mercado monetário): $\dfrac{\bar{M}}{\bar{P}} = kY - hi \;\Rightarrow\; i = \dfrac{k}{h}Y - \dfrac{1}{h}\dfrac{\bar{M}}{\bar{P}}$
-
-**Equilíbrio simultâneo** (substituindo $i$ da LM na IS):
-$$Y = \left(\frac{h}{h(1-c)+bk}\right)A + \left(\frac{b}{h(1-c)+bk}\right)\frac{\bar{M}}{\bar{P}}$$
-
-**Multiplicador da política fiscal no IS-LM completo:**
-$$\gamma = \frac{h}{h(1-c)+bk} = \frac{1}{(1-c)+\frac{bk}{h}}$$
-
-**Prova do deslocamento:** no modelo keynesiano simples (juros fixos, sem "feira do dinheiro"), o multiplicador é $\alpha = \dfrac{1}{1-c}$. Como $b, k, h > 0$, o termo $\dfrac{bk}{h} > 0$, então o denominador de $\gamma$ é maior que o de $\alpha$:
-$$(1-c) + \frac{bk}{h} > (1-c) \;\Longrightarrow\; \gamma < \alpha \;\Longrightarrow\; \Delta Y_{ISLM} < \Delta Y_{simples}$$
-
-> [!tip] Mecânica do crowding out
-> $\Delta \bar{G}$ eleva $Y$ → sobe a demanda por moeda por motivo transação ($kY$) → com oferta monetária fixa, $i$ precisa subir para reequilibrar o mercado monetário → o aumento de $i$ derruba o investimento privado ($b \cdot \Delta i$). A diferença exata entre $\Delta Y_{simples}$ e $\Delta Y_{ISLM}$ é o investimento "deslocado" da economia.
-
 
 ### Curva IS: derivação, inclinação e deslocamentos
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1019,6 +1068,20 @@ Na região I, o duplo excesso de oferta pressiona para baixo tanto a renda quant
 > - [[P1 - Macro Economia#Curva IS: derivação, inclinação e deslocamentos]] e [[P1 - Macro Economia#Curva LM: demanda por moeda, inclinação e deslocamentos]]: o que cada curva equilibra, base da leitura dos lados.
 > - [[ERRO MACRO#11/11]]: em 11/11 (CD1) errou o que a LM iguala (oferta e demanda de moeda).
 
+### A analogia da "Feira Macro"
+Assim como Oferta e Demanda equilibram Preço × Quantidade de um bem, o IS-LM equilibra o país inteiro:
+- **"Preço" = Taxa de juros ($i$)** — o preço de alugar dinheiro.
+- **"Quantidade" = Renda/Produto ($Y$)**.
+
+**A Feira Dupla** (equilíbrio = acordo entre duas curvas):
+1. **Curva IS (feira de bens reais)** — <mark class="prova" style="background:rgba(0,170,170,0.28)">mercado de bens</mark>. Juros altos → poupar rende mais que investir → investimento cai → produção (IS) cai. Relação **negativa** entre $i$ e $Y$.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q40 (gab. E · preliminar)
+> **Trecho usado:** "Curva IS (feira de bens reais) — mercado de bens"
+> **Como cobrou:** conceito — "Na análise da curva IS, o equilíbrio no mercado de bens ocorre quando"; a certa é "(E) a poupança é igual ao investimento"
+> **Lastro:** PDF p. 10 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q40]]
+2. **Curva LM (feira do dinheiro)** — mercado monetário/liquidez. Renda alta → mais demanda por moeda para transação → juros sobem para equilibrar a oferta fixa de moeda. Relação **positiva** entre $i$ e $Y$.
+
 ### Eficácia das políticas monetária e fiscal pela inclinação das curvas
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1072,6 +1135,52 @@ Relações entre as variáveis (p. 34):
 > - [[P1 - Macro Economia#Os 4 casos extremos]] e [[P1 - Macro Economia#Efeito Crowding Out (deslocamento)]]: o PDF 15 trata os casos especiais (armadilha da liquidez e caso clássico, p. 38–41) e o crowding out, que já estão nesses headings; este bloco acrescenta a derivação das curvas, a álgebra e a eficácia pela inclinação.
 > - [[P1 - Macro Economia#- Política Fiscal e Monetária;]]: classificação das medidas expansionistas e restritivas que se traduzem em deslocamentos de IS e LM.
 > - [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]: a DA deduz-se deste modelo (PDF 16, p. 8–9).
+
+### Os 4 casos extremos
+
+| Caso | Condição | Política Monetária | Política Fiscal |
+| --- | --- | --- | --- |
+| **Clássico** (LM vertical) | demanda por moeda insensível a $i$ ($h=0$) | Máxima eficácia | Ineficaz (*crowding out* de 100%) |
+| **Armadilha da Liquidez / Keynesiano** (LM horizontal) | demanda por moeda infinitamente sensível a $i$ ($h\to\infty$) | Ineficaz | Máxima eficácia (zero *crowding out*) |
+| **Investimento Inelástico** (IS vertical) | investimento insensível a $i$ ($b=0$) | Ineficaz na renda | <mark style="background:rgba(255,0,0,0.25)">Máxima eficácia</mark> |
+| **Investimento Infinitamente Elástico** (IS horizontal) | investimento infinitamente sensível a $i$ ($b\to\infty$) | Máxima eficácia | Ineficaz |
+
+**Regra das inclinações relativas:**
+- **IS íngreme + LM plana** → preponderância da **política fiscal** (crowding out mínimo, governo controla mais a renda).
+- **IS plana + LM íngreme** → preponderância da **política monetária** (crowding out massivo, BC controla mais a renda).
+
+### Casos extremos — mnemônicos
+> [!example]- Armadilha da Liquidez (o pote de feijão)
+> Juro real ~0%: ninguém quer título, todo mundo quer moeda. O BC imprime dinheiro, mas ele é "engolido" pela preferência por liquidez (some no pote de feijão) — a LM fica horizontal e a política monetária não move os juros nem a renda. Só gasto público (política fiscal) resolve.
+
+> [!example]- Investimento Inelástico (o empreendedor fanático)
+> Investimento não reage a juros ($b=0$): mesmo com juros a 500%, o investidor faz o projeto do mesmo jeito. A IS fica vertical — o Banco Central perde o poder de alterar a renda via juros; só a política fiscal desloca $Y$.
+
+### Efeito Crowding Out (deslocamento)
+**Teoria:** aumento do gasto do governo eleva a renda → aumenta a demanda por moeda (motivo transação) → como a oferta de moeda é fixa, os juros sobem → juros altos desestimulam o investimento privado.
+
+> [!example]- Mnemônico: o churrascão do governo
+> O Governo faz o maior churrasco da história (política fiscal expansionista) e pega quase todo o dinheiro emprestado no banco. O empresário Zé, que ia abrir uma lanchonete com um pequeno empréstimo, é avisado que o dinheiro que sobrou agora custa o triplo de juros. Zé desiste. O Governo estimulou a economia, mas "expulsou" (*crowded out*) o Zé.
+
+#### Demonstração matemática
+**Equações estruturais:**
+- IS (mercado de bens): $Y = C + I + G = c_0 + c(Y-T) + \bar{I} - bi + \bar{G}$
+  Definindo $A = c_0 - cT + \bar{I} + \bar{G}$ (gasto autônomo):
+  $$Y = \frac{1}{1-c}[A - bi]$$
+- LM (mercado monetário): $\dfrac{\bar{M}}{\bar{P}} = kY - hi \;\Rightarrow\; i = \dfrac{k}{h}Y - \dfrac{1}{h}\dfrac{\bar{M}}{\bar{P}}$
+
+**Equilíbrio simultâneo** (substituindo $i$ da LM na IS):
+$$Y = \left(\frac{h}{h(1-c)+bk}\right)A + \left(\frac{b}{h(1-c)+bk}\right)\frac{\bar{M}}{\bar{P}}$$
+
+**Multiplicador da política fiscal no IS-LM completo:**
+$$\gamma = \frac{h}{h(1-c)+bk} = \frac{1}{(1-c)+\frac{bk}{h}}$$
+
+**Prova do deslocamento:** no modelo keynesiano simples (juros fixos, sem "feira do dinheiro"), o multiplicador é $\alpha = \dfrac{1}{1-c}$. Como $b, k, h > 0$, o termo $\dfrac{bk}{h} > 0$, então o denominador de $\gamma$ é maior que o de $\alpha$:
+$$(1-c) + \frac{bk}{h} > (1-c) \;\Longrightarrow\; \gamma < \alpha \;\Longrightarrow\; \Delta Y_{ISLM} < \Delta Y_{simples}$$
+
+> [!tip] Mecânica do crowding out
+> $\Delta \bar{G}$ eleva $Y$ → sobe a demanda por moeda por motivo transação ($kY$) → com oferta monetária fixa, $i$ precisa subir para reequilibrar o mercado monetário → o aumento de $i$ derruba o investimento privado ($b \cdot \Delta i$). A diferença exata entre $\Delta Y_{simples}$ e $\Delta Y_{ISLM}$ é o investimento "deslocado" da economia.
+
 
 ## - Inflação;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -1403,6 +1512,55 @@ Com inflação esperada maior, as empresas preferem vender depois do aumento esp
 > - [[P1 - Macro Economia#- Curva de Phillips.]], "Expectativas racionais": Lucas é o mesmo autor; lá, só o não antecipado move o produto. [[ERRO MACRO#11/11]]: em 11/11 (CD5) atribuiu a rigidez de preços a Lucas.
 
 
+## - Curva de Phillips.
+- [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 16 "Inflação, índices de preços. Índices de Laspeyres e de Paasche" (prof. Celso Natale). As páginas citadas são as do PDF.*
+
+**Curva de Phillips original (p. 16–17).** Relação <mark>negativa</mark> entre desemprego (μ) e inflação (π): quanto maior o desemprego, menor a inflação. Versão de A. W. Phillips (1958): π = −β(μ − μN), em que β é a sensibilidade dos preços ao desemprego e μN a taxa natural de desemprego. Com desemprego igual ao natural, a inflação seria zero (p. 17).
+
+**Expectativas adaptativas e choque de oferta (p. 17–19).** Friedman e Phelps acrescentaram a inflação esperada: curva de Phillips aceleracionista (ou com expectativas adaptativas), π = πE − β(μ − μN) (p. 18). Com o choque de oferta (ε), um choque adverso faz ε positivo e desloca a curva para a direita; um choque positivo faz ε negativo e desloca para a esquerda (p. 18). A inflação pode ser de oferta, de demanda ou inercial, conforme o componente que pese mais (p. 19).
+
+> [!warning]- Equação com choque de oferta fora do PDF
+> O PDF mostra apenas a lista de variáveis (incluindo ε, "choque de oferta (adverso)") e o efeito do sinal de ε; a equação completa com ε não aparece na página (p. 18). Não completei a fórmula.
+
+**Expectativas racionais (p. 19–20).** Versão de Robert Lucas: os agentes <mark>otimizam, <mark style="background:rgba(255,0,0,0.25)">usam todas as informações</mark> e não sofrem de ilusão monetária</mark>. Se acreditam que o governo está comprometido com o controle da inflação, o custo de combatê-la é muito menor, e <mark style="background:rgba(255,0,0,0.25)">só alterações não antecipadas alteram o produto real no curto prazo</mark> (p. 20).
+
+| | Phillips ao longo da curva | Phillips deslocada |
+| --- | --- | --- |
+| Causa | deslocamento da **DA** | deslocamento da **OA** (choque de oferta) |
+| Exemplo | DA sobe: preços maiores (π1 > π0) e menos desemprego (μ1 < μ0) | choque favorável de oferta: menor desemprego e menor inflação; a curva vai para a esquerda |
+
+A Phillips espelha a OA: movimentos **na** curva vêm da demanda; movimentos **da** curva vêm da oferta (p. 20–22). No **longo prazo**, a Phillips é vertical, como a OA: <mark style="background:rgba(255,0,0,0.25)">não há relação entre inflação e desemprego</mark>, o desemprego fica no nível natural, o trade-off deixa de existir e a moeda é neutra (p. 22).
+
+**Lei de Okun (p. 22–24).** O nível de emprego se relaciona diretamente ao produto: <mark>(μ − μN) = λ·(Yp − Y)</mark>, com λ a sensibilidade do desemprego ao hiato do produto, Yp o produto potencial e Y o efetivo. Desemprego acima do natural significa produto abaixo do potencial (hiato do produto); desemprego abaixo do natural, produto acima do potencial, hiato inflacionário (p. 23). Cruzando Phillips (inflação sobe, desemprego cai) com Okun (desemprego cai, produto sobe): a inflação se relaciona positivamente com o produto quando ele está acima do potencial (p. 24).
+
+> [!tip]- Lupa: "ao longo" ou "deslocamento" da Phillips
+> **A ideia em uma frase.** A demanda anda pela mesma curva de Phillips; a oferta empurra a curva inteira.
+>
+> **Passo a passo (p. 20–22).** DA sobe: preços e renda sobem, a inflação sobe e o desemprego cai, tudo sobre a curva. Choque favorável de oferta: renda maior e preços menores, o que só é possível deslocando a Phillips para a esquerda.
+>
+> **O erro clássico.** Tratar um choque de custos (salário, matéria-prima) como movimento ao longo da curva. É deslocamento da curva, como o ε positivo do choque adverso.
+
+> [!example] 📊 Figura: Curva de Phillips (CP × LP), Expectativas Racionais e Lei de Okun
+> ![[Excalidraw/Macro Economia/Grafico - curva de phillips e expectativas.svg]]
+> *Figura ilustrativa (sem lastro de prova). Pontos críticos FCC/SEFAZ-RS:*
+> - **Curto prazo** = negativamente inclinada (trade-off entre inflação e desemprego); **Longo prazo** = **vertical** na taxa natural de desemprego ($u_N$ / NAIRU).
+> - **Choques de demanda (DA)** movem **AO LONGO** da Curva de Phillips; **choques de oferta ($\varepsilon$)** e revisões de **expectativas ($\pi^e$)** **DESLOCAM** a curva inteira.
+> - **Expectativas Racionais (Lucas/Sargent):** os agentes usam **toda a informação disponível**; logo, política monetária **antecipada** é ineficaz para mover o produto real **mesmo no curto prazo** (só uma surpresa não antecipada gera desvio temporário).
+
+> [!example]- Cobrado em prova — FGV (PDF 21, edição atual)
+> - **FGV 2024 · CM-SP · Consultor Legislativo (gab. A):** expectativas racionais: os agentes corrigem erros e têm informação para preveni-los (p. 57).
+> - **FGV 2024 · SES-MT · Profissional Técnico (gab. A):** original = inflação salarial × crescimento do desemprego; moderna incorpora inflação esperada e choques de oferta (p. 58).
+> - **FGV 2024 · STN · Auditor Federal (gab. A, V-V-V):** original de 1958 (inflação salarial × desemprego); Phillips mais horizontal torna mais caro o combate à inflação; "inflação de demanda desloca a CP para a direita". ⚠️ O terceiro item diverge desta nota, para a qual a demanda move a economia **ao longo** da curva; registro o gabarito do PDF (p. 62).
+> - **FGV 2022 · SEMSA Manaus · Especialista (gab. E):** choque adverso no termo aleatório desloca a CP para a direita: mais inflação para o mesmo desemprego (p. 74).
+> - **FGV 2010 · SEFAZ-AP · Auditor da Receita (gab. E, I a III):** trade-off; combinações de curto prazo ao longo da OA pela demanda; sem trade-off no longo prazo (p. 79).
+
+> [!info]- Ponte
+> - [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]: as curvas DA e OA de que a Phillips é o espelho.
+> - [[P1 - Macro Economia#- Inflação;]]: expectativas e metas de inflação, que o PDF liga ao regime de metas (p. 24).
+
+
 # - Bloco C: 
 
 ## - Política Fiscal e Monetária;
@@ -1544,191 +1702,6 @@ Crédito, quase débito, câmbio e reservas afetam o balanço do banco central (
 > [!info]- Ponte
 > [[#- Política Fiscal e Monetária;]] — instrumentos, curva de juros e a sinalização (forward guidance) entre as PMNC. [[#- Inflação;]] — regime de metas e regra de Taylor. [[#- Regimes Cambiais;]] — o canal do câmbio.
 
-## - IS/LM BP;
-- [ ] status [dom:: 2] [peso:: 2]
-
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 18 "O modelo IS-LM (economia aberta)" (prof. Celso Natale). As páginas citadas são as do PDF.*
-
-**O modelo (p. 3–5).** IS-LM-BP é o <mark>modelo Mundell-Fleming</mark>, a versão do IS-LM para economia aberta: soma ao mercado de bens (IS) e ao monetário (LM) o mercado externo, em equilíbrio na curva BP, que mostra as combinações de juros e renda que equilibram o balanço de pagamentos, aqui formado pela balança comercial e pelos capitais autônomos (p. 3). Condição de equilíbrio: <mark>X(Y*, E) − M(Y, E) + CF(r − r*) = 0</mark>, sem variação das reservas oficiais (p. 4).
-
-| Componente | O que o determina |
-| --- | --- |
-| Exportações | renda do resto do mundo (Y*) e taxa de câmbio real (E) |
-| Importações | renda doméstica (Y) e taxa de câmbio real (E) |
-| Capitais autônomos (CF) | diferencial de juros (r − r*): r maior que r* atrai capital |
-
-Renda externa maior aumenta as exportações; renda interna maior aumenta as importações; câmbio real desvalorizado melhora a balança comercial (p. 4). ⚠️ Item BNDES (p. 4–5): juros internos bem acima dos externos promovem a **entrada de capitais**; importações e demanda agregada dependem da renda, não do diferencial de juros; e o aumento da oferta de dólares leva à **valorização** da moeda sob câmbio flutuante.
-
-**A curva BP e a mobilidade de capitais (p. 5–11).** O formato da BP depende da mobilidade de capitais (a liberdade de receber investimento estrangeiro e aplicar no exterior) (p. 5–6).
-
-| Mobilidade | Formato da BP | Por quê |
-| --- | --- | --- |
-| Perfeita | **horizontal** (inelástica à renda, infinitamente elástica aos juros) | déficit em transações correntes é financiado por capital externo; o que define déficit ou superávit é o diferencial de juros; só há equilíbrio com r = r* (r > r*: superávit; r < r*: déficit) (p. 6, 11) |
-| Nenhuma | **vertical** | o equilíbrio depende só das transações correntes, logo da renda: renda maior, mais importações, déficit (p. 7) |
-| Imperfeita | **inclinada para cima** (a mais realista) | renda maior eleva as importações, e o déficit precisa de capital atraído por juros mais altos (p. 7, 25) |
-
-Na mobilidade imperfeita (p. 25–28): quanto <mark>maior a sensibilidade dos capitais aos juros, menos inclinada</mark> a BP (pequeno aumento dos juros compensa grande déficit); quanto <mark>maior a propensão marginal a importar</mark> (PmgM = ΔM ÷ ΔY), <mark>mais inclinada</mark>. Pontos **abaixo** da BP são combinações de renda alta demais para os juros, com déficit no BP (item CESGRANRIO/PETROBRAS, p. 8–9).
-
-> [!tip]- Lupa: o formato da BP em uma frase por caso
-> **A ideia em uma frase.** A BP tem o formato do que decide o equilíbrio externo: se só importam os juros, é horizontal; se só importa a renda, é vertical.
->
-> **Passo a passo.** Pergunte o que financia o déficit comercial. Capital livre (perfeita): tudo depende de r em relação a r*, então a curva é uma reta horizontal. Sem capital: só a renda (importações) importa, então a curva é vertical. Capital parcial (imperfeita): renda maior exige juros maiores, curva ascendente, mais íngreme se a PmgM é alta ou o capital é pouco sensível.
->
-> **O erro clássico.** Confundir "mais inclinada" com "mais mobilidade": é o contrário. BP mais inclinada (mais vertical) é menos mobilidade de capital, e a BP menos inclinada é mais mobilidade.
-
-**Eficácia das políticas por regime e mobilidade (p. 11–36).** Resumo prévio do PDF para perfeita mobilidade (p. 18): <mark>câmbio fixo: monetária ineficaz e fiscal eficaz; câmbio flexível: monetária eficaz e fiscal ineficaz</mark>.
-
-| Mobilidade | Regime | Política monetária expansiva | Política fiscal expansiva |
-| --- | --- | --- | --- |
-| Perfeita | Fixo | **ineficaz**: LM para a direita, juros caem (r < r*), capital sai; o BC vende divisas e retira moeda (contração), a LM volta; a oferta de moeda passa a depender do câmbio (p. 12–13) | **eficaz**: IS para a direita, juros sobem e atraem capital; o BC compra divisas e expande a moeda, LM para a direita; renda maior, mesmos juros (p. 14–15) |
-| Perfeita | Flexível | **eficaz**: juros caem, saída de capitais, desvalorização, mais exportações, IS para a direita (p. 15–17) | **ineficaz**: juros sobem, entra capital, a moeda valoriza, as importações crescem e a renda volta ao nível anterior (p. 17) |
-| Nenhuma | Fixo | **ineficaz**: renda e importações sobem, o BC vende divisas (perde reservas) e retira moeda, e os juros voltam (p. 21–22) | **ineficaz**: renda e juros sobem, as importações pedem divisas, o BC as vende e contrai a moeda (LM para a esquerda): juros maiores, renda de volta e queda de reservas (p. 22–23) |
-| Nenhuma | Flexível | **eficaz**: renda e importações sobem, a moeda desvaloriza, as exportações aumentam e deslocam IS e BP (p. 23–24) | **eficaz**: renda e juros sobem, as importações aumentam e a moeda desvaloriza; mais exportações e novo aumento da renda, com a BP para a direita (p. 24–25) |
-| Imperfeita | Fixo | **ineficaz**: o ponto cai abaixo da BP (déficit), o BC vende divisas e restringe a moeda; o esforço é maior quanto mais inclinada a BP (p. 28–29) | **eficaz**: com BP mais inclinada que LM (mobilidade fraca), déficit no BP, LM volta para a esquerda, mas a renda fica acima da inicial (Y3 > Y1), embora menos eficaz; com BP menos inclinada (mobilidade forte), superávit, o BC expande a moeda (LM para a direita) e é **mais eficaz** (p. 29–32) |
-| Imperfeita | Flexível | **eficaz**: déficit no BP desvaloriza a moeda, BP e IS vão para a direita (p. 33–34) | **eficaz**: com BP mais inclinada que LM, déficit, desvalorização e mais exportações (IS à direita); com BP menos inclinada, superávit, valorização e menos exportações (IS volta), eficaz mas **menos** (p. 34–36) |
-
-Quadro-resumo da p. 37 (figura do PDF; "−" = sem efeito):
-
-| Hipótese | Política expansionista | Variável | Câmbio fixo | Câmbio flexível |
-| --- | --- | --- | --- | --- |
-| Economia fechada | monetária | renda / juros | ↑ / ↓ (igual nos dois regimes) | ↑ / ↓ |
-| Economia fechada | fiscal | renda / juros | ↑ / ↑ | ↑ / ↑ |
-| Perfeita mobilidade | monetária | renda / juros | − / − | ↑ / − |
-| Perfeita mobilidade | fiscal | renda / juros | ↑ / − | − / − |
-| Sem mobilidade | monetária | renda / juros | − / − | ↑ / − |
-| Sem mobilidade | fiscal | renda / juros | − / ↑ | ↑ / ↑ |
-| Imperfeita | monetária | renda / juros | − / − | ↑ / ↓ |
-| Imperfeita | fiscal | renda / juros | ↑ / ↑ | ↑ / ↑ |
-
-⚠️ Sob câmbio fixo e perfeita mobilidade a política monetária é **passiva**: o BC deve abrir mão dela como instrumento (itens CESPE TCE-MG 2018 e SEEDF 2017, p. 14–15). Se há alta mobilidade (não perfeita) com câmbio fixo, a monetária tem capacidade reduzida de alterar os juros (item TRANSPETRO, p. 20).
-
-> [!tip]- Lupa: quem se acomoda decide a eficácia
-> **A ideia em uma frase.** Sob câmbio fixo o BC absorve a política monetária; sob câmbio flexível é o câmbio que absorve a política fiscal.
->
-> **Passo a passo (perfeita mobilidade, p. 12–17).** Monetária expansiva: juros caem e o capital sai. Se o câmbio é **fixo**, o BC vende divisas para segurar a taxa, e isso é uma contração que desfaz a expansão: ineficaz. Se é **flexível**, a moeda desvaloriza, as exportações crescem e a renda sobe: eficaz. Fiscal expansiva: juros sobem e o capital entra. No fixo, o BC compra divisas e expande a moeda, reforçando a renda: eficaz. No flexível, a moeda valoriza, as importações crescem e a renda volta: ineficaz.
->
-> **O erro clássico.** Decorar a regra da perfeita mobilidade e aplicar nas outras linhas. Sem mobilidade, a fiscal é ineficaz no fixo e eficaz no flexível, e na imperfeita as duas políticas deixam de ser nulas e a eficácia depende de a BP ser mais ou menos inclinada que a LM.
-
-> [!example] 📊 Figura: Mundell-Fleming (IS-LM-BP), Mobilidade de Capitais e Cadeia Cambial
-> ![[Excalidraw/Macro Economia/Grafico - mundell fleming is lm bp e cambio.svg]]
-> *Figura ilustrativa (sem lastro de prova). Pontos críticos FCC/SEFAZ-RS:*
-> - **Cadeia cambial (convenção do incerto, R$/US$):** queda de juros ($i\downarrow$) $\rightarrow$ saída de capitais $\rightarrow$ **depreciação cambial** (a taxa nominal $e$ **sobe**) $\rightarrow$ produto nacional fica mais barato lá fora ($X\uparrow$) e importado mais caro ($M\downarrow$) $\rightarrow$ **exportações líquidas ($X - M$) melhoram** (sob a condição de Marshall-Lerner: $|\varepsilon_X| + |\varepsilon_M| > 1$).
-> - **Mobilidade perfeita (BP horizontal):** câmbio **fixo** dá eficácia máxima à **fiscal** (monetária fica passiva/ineficaz); câmbio **flutuante** dá eficácia máxima à **monetária** (fiscal sofre *crowding out* cambial via apreciação).
-
-> [!info]- Ponte
-> - [[P1 - Macro Economia#- Regimes Cambiais;]]: o câmbio fixo, flexível e a flutuação suja que este modelo usa como hipótese (PDF 17).
-> - [[P1 - Macro Economia#- Balanço de Pagamentos;]]: as contas do BP e o erro de 28/10 sobre juros, câmbio e balança: [[ERRO MACRO#28/10]] (a questão #279663, queda de juros com intenso fluxo de capitais, é o caso "perfeita mobilidade, câmbio flexível, monetária expansiva").
-> - [[P1 - Macro Economia#Eficácia das políticas monetária e fiscal pela inclinação das curvas]] e [[P1 - Macro Economia#- Política Fiscal e Monetária;]]: o mesmo raciocínio de eficácia em economia fechada.
-
-# - Bloco D:  
-## - Sistema Monetário;
-- [ ] status [dom:: 2] [peso:: 2]
-
-- **Base Monetária ($B$ ou $M_0$):** passivo monetário do Banco Central — $B = \text{PMPP} + R$ (papel-moeda em poder do público $+$ reservas bancárias voluntárias e compulsórias).
-- **Agregados monetários (liquidez decrescente):**
-  - **$M_1 = \text{PMPP} + DV$** (depósitos à vista nos bancos comerciais — moeda em sentido estrito).
-  - **$M_2 = M_1 +$** depósitos de poupança $+$ títulos privados (CDB, LCI, LCA).
-  - **$M_3 = M_2 +$** quotas de fundos de renda fixa $+$ operações compromissadas com títulos federais.
-  - **$M_4 = M_3 +$** títulos públicos de alta liquidez (Selic) em poder do público não financeiro.
-- **Multiplicador bancário ($m = M_1 / B$):**
-  $$m = \frac{1}{c + r(1 - c)} = \frac{1}{1 - d(1 - R)}$$
-  onde $c = \text{PMPP}/M_1$ é a preferência do público por papel-moeda (e $d = 1 - c = DV/M_1$), e $r$ (ou $R$) é a taxa de reservas bancárias (compulsórias $+$ voluntárias). **Quanto menor $c$ e menor o compulsório $r$, maior o multiplicador bancário.**
-- **Instrumentos clássicos de Política Monetária do BACEN:**
-  1. **Open Market (operações de mercado aberto):** o mais ágil e usado diariamente — **compra** de títulos pelo BC **injeta** moeda (expansionista, $i\downarrow$); **venda** de títulos **enxuga** moeda (contracionista, $i\uparrow$).
-  2. **Depósito compulsório:** reduzindo a alíquota, sobra mais reserva livre nos bancos $\rightarrow$ multiplica crédito ($M\uparrow$).
-  3. **Taxa de redesconto:** juros dos empréstimos de liquidez do BC aos bancos comerciais — taxa maior encarece liquidez (contracionista).
-
-> [!example]- Cobrado em prova — FGV (PDF 16, edição atual)
-> **Agregados**
-> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. B, 1–4–2–3):** M1 = meio de pagamento restrito; M4 = poupança financeira; M2 tem poupança e não tem compromissadas; M3 tem fundos de renda fixa e não tem títulos públicos (p. 47). Nomenclatura de 2001.
-> - **FGV 2019 · DPE-RJ · Técnico Superior (gab. B, 1–2–4–3):** só PMPP + depósitos à vista = M1; poupança eleva o M2 e os seguintes; títulos públicos de alta liquidez = M4; cotas de fundos de renda fixa = M3 (p. 54).
-> - **FGV 2018 · ALE-RO · Analista Legislativo (gab. C, V-F-F):** mais caixa no BC reduz o PMPP; menos compulsório **não** eleva a base; sacar cheque no caixa não muda os meios de pagamento (só troca depósito por papel-moeda) (p. 55).
-> - **FGV 2017 · IBGE · Analista Censitário (gab. C):** inflação em alta reduz o grau de monetização, com o público buscando aplicações que rendem juros (p. 56).
->
-> **Base e multiplicador**
-> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. D):** a base se expande com o aumento das reservas dos bancos comerciais, porque as reservas **compõem** a base (BM = PMC + reservas) (p. 50).
-> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. D):** PMPP = depósitos à vista (c = 0,5) e reservas/PMPP = 0,6 → m = 1,25 (p. 48).
-> - **FGV 2022 · PC-AM · Perito (gab. C):** c = 0,6, d = 0,4, R = 0,5 → m = 1 ÷ [1 − 0,4 × 0,5] = 1,25 (p. 52).
-> - **FGV 2022 · Senado · Consultor Legislativo (gab. E, incorreta):** corrida bancária por medo de confisco **reduz** o multiplicador (p. 52).
-> - **FGV 2021 · TJ-RO · Analista Judiciário (gab. A):** m maior quanto maior a preferência por depósitos à vista (p. 54).
-> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. A no PDF):** "aumento dos meios de pagamento eleva m" é a incorreta. ⚠️ Questão **anulada** (duas alternativas incorretas, segundo o PDF), mantida por ser didática (p. 51).
-
-### Funções, características e tipos de moeda
-- [ ] status [dom:: 0] [peso:: 2]
-
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 16 "Moeda: funções, oferta e demanda de moeda e agregados monetários" (prof. Celso Natale), edição atual. As páginas citadas são as do PDF. Os quadros das p. 3–5 são imagens que não vieram no texto convertido; o conteúdo abaixo sai do texto corrido, do resumo (p. 23) e dos comentários das questões FGV.*
-
-**Definição (p. 3).** <mark>Moeda é todo ativo que pode ser utilizado de forma imediata para realizar transações.</mark>
-
-**As três funções (p. 3; resumo p. 23).** <mark>meio de troca</mark>, <mark>reserva de valor</mark> e <mark>unidade de conta</mark>. O PDF avisa que são frequentes em prova e que é para decorar.
-
-| Função | O que faz | Como a FGV cobra |
-| --- | --- | --- |
-| Meio de troca | ativo de aceitação geral que elimina a dupla coincidência de desejos; divide a troca em venda e compra | SEFAZ-ES 2022: a principal função |
-| Reserva de valor | guardar a moeda para comprar depois; separa no tempo os atos de compra e venda | CM-SP 2024: é a função que se perde na hiperinflação; IBGE 2016: separar parte do salário para as contas do mês |
-| Unidade de conta | padrão para as demais mercadorias expressarem seus valores; linguagem comum dos contratos | CGE-SC 2023: "uma camisa custa R$ 300" |
-
-**Características desejáveis (p. 4; resumo p. 23).** Baixos custos de estocagem e transação, difícil de falsificar, alta durabilidade, divisibilidade, transportável e manuseável. O PDF diz que a lista não é rígida e cai pouco.
-
-**Tipos (p. 5; resumo p. 23).** Em ordem de surgimento: moeda-mercadoria, padrão-ouro (lastreada), fiduciária e escritural (depósitos à vista). Com eles, a moeda separa a troca em duas partes, uma compra e uma venda (p. 5).
-
-> [!tip]- Lupa: qual função a questão descreve
-> **A ideia em uma frase.** Troca agora = meio de troca; guardar para depois = reserva de valor; medir e comparar preços = unidade de conta.
->
-> **Passo a passo.** Procure o verbo do enunciado. "Aceitação geral", "intermediário", "dupla coincidência" → meio de troca. "Guardar", "separação temporal", "perde na inflação alta" → reserva de valor. "Padrão", "referência do montante", "expressar valores" → unidade de conta.
->
-> **O erro clássico.** Achar que a hiperinflação destrói primeiro a unidade de conta. A FGV (CM-SP 2024) ligou a perda à **reserva de valor**. Ponte com o Plano Real: a URV foi criada justamente como unidade de conta separada do meio de troca.
-
-> [!example]- Cobrado em prova — FGV (PDF 16, edição atual)
-> - **FGV 2024 · CM-SP · Consultor Legislativo (gab. E, 3–2–1):** perde-se na hiperinflação = reserva de valor; referência do montante entre mercadorias = unidade de conta; separa compra e venda = meio de troca, na numeração da questão (p. 45).
-> - **FGV 2023 · CGE-SC · Auditor do Estado (gab. C):** unidade de conta = padrão para as demais mercadorias expressarem seus valores. O PDF traz "2003"; provável erro de digitação de 2023 (p. 46).
-> - **FGV 2022 · SEFAZ-ES · Consultor do Tesouro (gab. C):** lacunas: meio de troca, reserva de valor, unidade de conta e sistema de crédito (p. 49).
-> - **FGV 2016 · IBGE · Tecnologista (gab. A):** separar parte do salário para as contas do mês = reserva de valor (p. 57).
-
-> [!info]- Ponte
-> [[#Plano Real: PAI, URV e a reforma monetária]] — URV = unidade de conta, cruzeiro real = meio de troca. [[#Curva LM: demanda por moeda, inclinação e deslocamentos]] — os três motivos da demanda por moeda (transação, precaução, especulação) que o PDF 16 resume na p. 23.
-
-### Criação e destruição de moeda; balancetes do BC e dos bancos
-- [ ] status [dom:: 0] [peso:: 2]
-
-*Fonte: mesmo PDF (cap. 16, edição atual), p. 7–18 e resumo p. 23–24.*
-
-**Papel-moeda (p. 7).** <mark>PME = PMC + CXBACEN = PMPP + CXBACOMS + CXBACEN</mark>. Do papel-moeda emitido (PME), parte fica no caixa do BC (CXBACEN); o resto circula (PMC), e uma parte dele fica no caixa dos bancos comerciais (CXBACOMS). "Público" é todo mundo que não é BC nem banco comercial.
-
-**Agregados pela metodologia de 2018 (p. 8–9).** O critério oficial é o **sistema emissor** (desde 2001; a Nota Técnica nº 48 do BCB, de 2018, manteve o critério e mudou a composição). O PDF aceita "grau de liquidez" se a questão não puser os dois em conflito; havendo conflito, marque emissor.
-
-| Agregado | Composição (2018) |
-| --- | --- |
-| M1 (meios de pagamento estritos) | PMPP + depósitos à vista (inclusive das cooperativas de crédito) |
-| M2 | M1 + depósitos de poupança + títulos privados emitidos por instituições depositárias (CDB, LCI, LCA, LF etc.) |
-| M3 | M2 + cotas de fundos de investimento (renda fixa, cambial e multimercado) + operações compromissadas com títulos públicos e privados |
-| M4 ("poupança financeira") | M3 + títulos públicos federais |
-
-⚠️ As bancas ainda usam a nomenclatura de 2001 ("compromissadas registradas no Selic", "quotas de fundos de renda fixa", "títulos públicos de alta liquidez"); a FGV fez isso em 2023. A posição dos componentes não mudou. A única diferença que muda resposta: os **depósitos especiais remunerados** estavam no M2 em 2001 e saíram em 2018 (p. 9).
-
-**Base monetária (p. 9–10).** Passivo monetário do BC: <mark>BM = PMC + reservas bancárias (compulsórias + voluntárias) = PMPP + encaixes bancários</mark>, em que encaixes = reservas bancárias + caixa dos bancos comerciais. Os recolhimentos compulsórios são remunerados, e por isso há reservas voluntárias acima do exigido (p. 10).
-
-**Criação e destruição de moeda (p. 10–12).** Criar ou destruir moeda é aumentar ou reduzir o **M1**. Só há criação ou destruição em transação **entre o público e o setor bancário** (BC, bancos comerciais, múltiplos com carteira comercial e cooperativas de crédito):
-- **cria:** o público recebe haver monetário em troca de não monetário (ex.: transferir da poupança para a conta corrente; o BC comprar títulos de um **banco de investimento**, que é "público" porque não capta depósito à vista);
-- **destrói:** o público recebe haver não monetário em troca de monetário (ex.: aplicar em cotas de fundo debitando a conta corrente);
-- **neutra:** transação dentro do setor bancário (Itaú paga ao Bradesco na compensação; BC com banco comercial) ou dentro do público (governo pagando servidores).
-
-O quadro de exemplos da p. 12 veio embaralhado no texto convertido; registrei só os casos que o texto corrido classifica.
-
-**Balancete do BC (p. 14–15).** Passivo: base monetária (PMPP + encaixes) e empréstimos externos. Ativo: reservas internacionais, títulos públicos, redescontos e empréstimos aos bancos. As contas espelham funções: emissão (base monetária), emprestador de última instância (redescontos), guardião das reservas (reservas internacionais). Financiar o Tesouro comprando título direto dele é proibido no Brasil; no mercado aberto o BC compra e vende, nunca "do" ou "para" o governo.
-
-**Bancos comerciais e sistema monetário (p. 15–17).** Ao emprestar, o banco lança o empréstimo no ativo e o depósito à vista no passivo: <mark>toda concessão de crédito cria moeda escritural</mark>, e o banco não precisa ter recebido depósito antes. Somando os balancetes, o que é passivo do BC e ativo dos bancos (reservas) se anula, o que é ativo do BC e passivo dos bancos (redescontos) também; o que está do mesmo lado (títulos públicos no ativo) se soma. No passivo do sistema sobra o **M1**.
-
-> [!tip]- Lupa: cria, destrói ou é neutra?
-> **A ideia em uma frase.** Pergunte quem está dos dois lados e se o M1 do público mudou.
->
-> **Passo a passo.** 1) Os dois lados são do setor bancário, ou os dois são público? → neutra. 2) Um é público e o outro é banco/BC: o público ganhou PMPP ou depósito à vista? → cria; perdeu? → destrói. 3) Banco de investimento conta como **público**.
->
-> **O erro clássico.** Achar que o governo pagando salário cria moeda (é público com público) ou que o BC comprando título de banco comercial cria M1 (aumenta reservas, não o M1 do público). Na FGV/TCM-SP 2015 (p. 17–18), nenhuma das transações afetava o balancete do BC, e o empréstimo do BC a Ministério era falso por ser proibido.
-
-> [!info]- Ponte
-> [[#- Sistema Monetário;]] — a fórmula do multiplicador (m = M1/B) liga a base ao M1. [[#- Política Fiscal e Monetária;]] — compra e venda de títulos no mercado aberto, compulsórios e redesconto agem sobre estas contas.
-
 ## - Regimes Cambiais;
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -1843,55 +1816,83 @@ A desvalorização eleva a inflação por dois canais: encarece insumos e capita
 > - [[P1 - Macro Economia#- IS/LM BP;]]: aqui o regime cambial e a mobilidade de capitais decidem a eficácia das políticas (PDF 18).
 > - [[P1 - Macro Economia#- Inflação;]]: a relação câmbio-inflação e a âncora cambial se ligam ao regime de metas.
 
-## - Curva de Phillips.
+## - IS/LM BP;
 - [ ] status [dom:: 2] [peso:: 2]
 
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 16 "Inflação, índices de preços. Índices de Laspeyres e de Paasche" (prof. Celso Natale). As páginas citadas são as do PDF.*
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 18 "O modelo IS-LM (economia aberta)" (prof. Celso Natale). As páginas citadas são as do PDF.*
 
-**Curva de Phillips original (p. 16–17).** Relação <mark>negativa</mark> entre desemprego (μ) e inflação (π): quanto maior o desemprego, menor a inflação. Versão de A. W. Phillips (1958): π = −β(μ − μN), em que β é a sensibilidade dos preços ao desemprego e μN a taxa natural de desemprego. Com desemprego igual ao natural, a inflação seria zero (p. 17).
+**O modelo (p. 3–5).** IS-LM-BP é o <mark>modelo Mundell-Fleming</mark>, a versão do IS-LM para economia aberta: soma ao mercado de bens (IS) e ao monetário (LM) o mercado externo, em equilíbrio na curva BP, que mostra as combinações de juros e renda que equilibram o balanço de pagamentos, aqui formado pela balança comercial e pelos capitais autônomos (p. 3). Condição de equilíbrio: <mark>X(Y*, E) − M(Y, E) + CF(r − r*) = 0</mark>, sem variação das reservas oficiais (p. 4).
 
-**Expectativas adaptativas e choque de oferta (p. 17–19).** Friedman e Phelps acrescentaram a inflação esperada: curva de Phillips aceleracionista (ou com expectativas adaptativas), π = πE − β(μ − μN) (p. 18). Com o choque de oferta (ε), um choque adverso faz ε positivo e desloca a curva para a direita; um choque positivo faz ε negativo e desloca para a esquerda (p. 18). A inflação pode ser de oferta, de demanda ou inercial, conforme o componente que pese mais (p. 19).
+| Componente | O que o determina |
+| --- | --- |
+| Exportações | renda do resto do mundo (Y*) e taxa de câmbio real (E) |
+| Importações | renda doméstica (Y) e taxa de câmbio real (E) |
+| Capitais autônomos (CF) | diferencial de juros (r − r*): r maior que r* atrai capital |
 
-> [!warning]- Equação com choque de oferta fora do PDF
-> O PDF mostra apenas a lista de variáveis (incluindo ε, "choque de oferta (adverso)") e o efeito do sinal de ε; a equação completa com ε não aparece na página (p. 18). Não completei a fórmula.
+Renda externa maior aumenta as exportações; renda interna maior aumenta as importações; câmbio real desvalorizado melhora a balança comercial (p. 4). ⚠️ Item BNDES (p. 4–5): juros internos bem acima dos externos promovem a **entrada de capitais**; importações e demanda agregada dependem da renda, não do diferencial de juros; e o aumento da oferta de dólares leva à **valorização** da moeda sob câmbio flutuante.
 
-**Expectativas racionais (p. 19–20).** Versão de Robert Lucas: os agentes <mark>otimizam, <mark style="background:rgba(255,0,0,0.25)">usam todas as informações</mark> e não sofrem de ilusão monetária</mark>. Se acreditam que o governo está comprometido com o controle da inflação, o custo de combatê-la é muito menor, e <mark style="background:rgba(255,0,0,0.25)">só alterações não antecipadas alteram o produto real no curto prazo</mark> (p. 20).
+**A curva BP e a mobilidade de capitais (p. 5–11).** O formato da BP depende da mobilidade de capitais (a liberdade de receber investimento estrangeiro e aplicar no exterior) (p. 5–6).
 
-| | Phillips ao longo da curva | Phillips deslocada |
+| Mobilidade | Formato da BP | Por quê |
 | --- | --- | --- |
-| Causa | deslocamento da **DA** | deslocamento da **OA** (choque de oferta) |
-| Exemplo | DA sobe: preços maiores (π1 > π0) e menos desemprego (μ1 < μ0) | choque favorável de oferta: menor desemprego e menor inflação; a curva vai para a esquerda |
+| Perfeita | **horizontal** (inelástica à renda, infinitamente elástica aos juros) | déficit em transações correntes é financiado por capital externo; o que define déficit ou superávit é o diferencial de juros; só há equilíbrio com r = r* (r > r*: superávit; r < r*: déficit) (p. 6, 11) |
+| Nenhuma | **vertical** | o equilíbrio depende só das transações correntes, logo da renda: renda maior, mais importações, déficit (p. 7) |
+| Imperfeita | **inclinada para cima** (a mais realista) | renda maior eleva as importações, e o déficit precisa de capital atraído por juros mais altos (p. 7, 25) |
 
-A Phillips espelha a OA: movimentos **na** curva vêm da demanda; movimentos **da** curva vêm da oferta (p. 20–22). No **longo prazo**, a Phillips é vertical, como a OA: <mark style="background:rgba(255,0,0,0.25)">não há relação entre inflação e desemprego</mark>, o desemprego fica no nível natural, o trade-off deixa de existir e a moeda é neutra (p. 22).
+Na mobilidade imperfeita (p. 25–28): quanto <mark>maior a sensibilidade dos capitais aos juros, menos inclinada</mark> a BP (pequeno aumento dos juros compensa grande déficit); quanto <mark>maior a propensão marginal a importar</mark> (PmgM = ΔM ÷ ΔY), <mark>mais inclinada</mark>. Pontos **abaixo** da BP são combinações de renda alta demais para os juros, com déficit no BP (item CESGRANRIO/PETROBRAS, p. 8–9).
 
-**Lei de Okun (p. 22–24).** O nível de emprego se relaciona diretamente ao produto: <mark>(μ − μN) = λ·(Yp − Y)</mark>, com λ a sensibilidade do desemprego ao hiato do produto, Yp o produto potencial e Y o efetivo. Desemprego acima do natural significa produto abaixo do potencial (hiato do produto); desemprego abaixo do natural, produto acima do potencial, hiato inflacionário (p. 23). Cruzando Phillips (inflação sobe, desemprego cai) com Okun (desemprego cai, produto sobe): a inflação se relaciona positivamente com o produto quando ele está acima do potencial (p. 24).
-
-> [!tip]- Lupa: "ao longo" ou "deslocamento" da Phillips
-> **A ideia em uma frase.** A demanda anda pela mesma curva de Phillips; a oferta empurra a curva inteira.
+> [!tip]- Lupa: o formato da BP em uma frase por caso
+> **A ideia em uma frase.** A BP tem o formato do que decide o equilíbrio externo: se só importam os juros, é horizontal; se só importa a renda, é vertical.
 >
-> **Passo a passo (p. 20–22).** DA sobe: preços e renda sobem, a inflação sobe e o desemprego cai, tudo sobre a curva. Choque favorável de oferta: renda maior e preços menores, o que só é possível deslocando a Phillips para a esquerda.
+> **Passo a passo.** Pergunte o que financia o déficit comercial. Capital livre (perfeita): tudo depende de r em relação a r*, então a curva é uma reta horizontal. Sem capital: só a renda (importações) importa, então a curva é vertical. Capital parcial (imperfeita): renda maior exige juros maiores, curva ascendente, mais íngreme se a PmgM é alta ou o capital é pouco sensível.
 >
-> **O erro clássico.** Tratar um choque de custos (salário, matéria-prima) como movimento ao longo da curva. É deslocamento da curva, como o ε positivo do choque adverso.
+> **O erro clássico.** Confundir "mais inclinada" com "mais mobilidade": é o contrário. BP mais inclinada (mais vertical) é menos mobilidade de capital, e a BP menos inclinada é mais mobilidade.
 
-> [!example] 📊 Figura: Curva de Phillips (CP × LP), Expectativas Racionais e Lei de Okun
-> ![[Excalidraw/Macro Economia/Grafico - curva de phillips e expectativas.svg]]
+**Eficácia das políticas por regime e mobilidade (p. 11–36).** Resumo prévio do PDF para perfeita mobilidade (p. 18): <mark>câmbio fixo: monetária ineficaz e fiscal eficaz; câmbio flexível: monetária eficaz e fiscal ineficaz</mark>.
+
+| Mobilidade | Regime | Política monetária expansiva | Política fiscal expansiva |
+| --- | --- | --- | --- |
+| Perfeita | Fixo | **ineficaz**: LM para a direita, juros caem (r < r*), capital sai; o BC vende divisas e retira moeda (contração), a LM volta; a oferta de moeda passa a depender do câmbio (p. 12–13) | **eficaz**: IS para a direita, juros sobem e atraem capital; o BC compra divisas e expande a moeda, LM para a direita; renda maior, mesmos juros (p. 14–15) |
+| Perfeita | Flexível | **eficaz**: juros caem, saída de capitais, desvalorização, mais exportações, IS para a direita (p. 15–17) | **ineficaz**: juros sobem, entra capital, a moeda valoriza, as importações crescem e a renda volta ao nível anterior (p. 17) |
+| Nenhuma | Fixo | **ineficaz**: renda e importações sobem, o BC vende divisas (perde reservas) e retira moeda, e os juros voltam (p. 21–22) | **ineficaz**: renda e juros sobem, as importações pedem divisas, o BC as vende e contrai a moeda (LM para a esquerda): juros maiores, renda de volta e queda de reservas (p. 22–23) |
+| Nenhuma | Flexível | **eficaz**: renda e importações sobem, a moeda desvaloriza, as exportações aumentam e deslocam IS e BP (p. 23–24) | **eficaz**: renda e juros sobem, as importações aumentam e a moeda desvaloriza; mais exportações e novo aumento da renda, com a BP para a direita (p. 24–25) |
+| Imperfeita | Fixo | **ineficaz**: o ponto cai abaixo da BP (déficit), o BC vende divisas e restringe a moeda; o esforço é maior quanto mais inclinada a BP (p. 28–29) | **eficaz**: com BP mais inclinada que LM (mobilidade fraca), déficit no BP, LM volta para a esquerda, mas a renda fica acima da inicial (Y3 > Y1), embora menos eficaz; com BP menos inclinada (mobilidade forte), superávit, o BC expande a moeda (LM para a direita) e é **mais eficaz** (p. 29–32) |
+| Imperfeita | Flexível | **eficaz**: déficit no BP desvaloriza a moeda, BP e IS vão para a direita (p. 33–34) | **eficaz**: com BP mais inclinada que LM, déficit, desvalorização e mais exportações (IS à direita); com BP menos inclinada, superávit, valorização e menos exportações (IS volta), eficaz mas **menos** (p. 34–36) |
+
+Quadro-resumo da p. 37 (figura do PDF; "−" = sem efeito):
+
+| Hipótese | Política expansionista | Variável | Câmbio fixo | Câmbio flexível |
+| --- | --- | --- | --- | --- |
+| Economia fechada | monetária | renda / juros | ↑ / ↓ (igual nos dois regimes) | ↑ / ↓ |
+| Economia fechada | fiscal | renda / juros | ↑ / ↑ | ↑ / ↑ |
+| Perfeita mobilidade | monetária | renda / juros | − / − | ↑ / − |
+| Perfeita mobilidade | fiscal | renda / juros | ↑ / − | − / − |
+| Sem mobilidade | monetária | renda / juros | − / − | ↑ / − |
+| Sem mobilidade | fiscal | renda / juros | − / ↑ | ↑ / ↑ |
+| Imperfeita | monetária | renda / juros | − / − | ↑ / ↓ |
+| Imperfeita | fiscal | renda / juros | ↑ / ↑ | ↑ / ↑ |
+
+⚠️ Sob câmbio fixo e perfeita mobilidade a política monetária é **passiva**: o BC deve abrir mão dela como instrumento (itens CESPE TCE-MG 2018 e SEEDF 2017, p. 14–15). Se há alta mobilidade (não perfeita) com câmbio fixo, a monetária tem capacidade reduzida de alterar os juros (item TRANSPETRO, p. 20).
+
+> [!tip]- Lupa: quem se acomoda decide a eficácia
+> **A ideia em uma frase.** Sob câmbio fixo o BC absorve a política monetária; sob câmbio flexível é o câmbio que absorve a política fiscal.
+>
+> **Passo a passo (perfeita mobilidade, p. 12–17).** Monetária expansiva: juros caem e o capital sai. Se o câmbio é **fixo**, o BC vende divisas para segurar a taxa, e isso é uma contração que desfaz a expansão: ineficaz. Se é **flexível**, a moeda desvaloriza, as exportações crescem e a renda sobe: eficaz. Fiscal expansiva: juros sobem e o capital entra. No fixo, o BC compra divisas e expande a moeda, reforçando a renda: eficaz. No flexível, a moeda valoriza, as importações crescem e a renda volta: ineficaz.
+>
+> **O erro clássico.** Decorar a regra da perfeita mobilidade e aplicar nas outras linhas. Sem mobilidade, a fiscal é ineficaz no fixo e eficaz no flexível, e na imperfeita as duas políticas deixam de ser nulas e a eficácia depende de a BP ser mais ou menos inclinada que a LM.
+
+> [!example] 📊 Figura: Mundell-Fleming (IS-LM-BP), Mobilidade de Capitais e Cadeia Cambial
+> ![[Excalidraw/Macro Economia/Grafico - mundell fleming is lm bp e cambio.svg]]
 > *Figura ilustrativa (sem lastro de prova). Pontos críticos FCC/SEFAZ-RS:*
-> - **Curto prazo** = negativamente inclinada (trade-off entre inflação e desemprego); **Longo prazo** = **vertical** na taxa natural de desemprego ($u_N$ / NAIRU).
-> - **Choques de demanda (DA)** movem **AO LONGO** da Curva de Phillips; **choques de oferta ($\varepsilon$)** e revisões de **expectativas ($\pi^e$)** **DESLOCAM** a curva inteira.
-> - **Expectativas Racionais (Lucas/Sargent):** os agentes usam **toda a informação disponível**; logo, política monetária **antecipada** é ineficaz para mover o produto real **mesmo no curto prazo** (só uma surpresa não antecipada gera desvio temporário).
-
-> [!example]- Cobrado em prova — FGV (PDF 21, edição atual)
-> - **FGV 2024 · CM-SP · Consultor Legislativo (gab. A):** expectativas racionais: os agentes corrigem erros e têm informação para preveni-los (p. 57).
-> - **FGV 2024 · SES-MT · Profissional Técnico (gab. A):** original = inflação salarial × crescimento do desemprego; moderna incorpora inflação esperada e choques de oferta (p. 58).
-> - **FGV 2024 · STN · Auditor Federal (gab. A, V-V-V):** original de 1958 (inflação salarial × desemprego); Phillips mais horizontal torna mais caro o combate à inflação; "inflação de demanda desloca a CP para a direita". ⚠️ O terceiro item diverge desta nota, para a qual a demanda move a economia **ao longo** da curva; registro o gabarito do PDF (p. 62).
-> - **FGV 2022 · SEMSA Manaus · Especialista (gab. E):** choque adverso no termo aleatório desloca a CP para a direita: mais inflação para o mesmo desemprego (p. 74).
-> - **FGV 2010 · SEFAZ-AP · Auditor da Receita (gab. E, I a III):** trade-off; combinações de curto prazo ao longo da OA pela demanda; sem trade-off no longo prazo (p. 79).
+> - **Cadeia cambial (convenção do incerto, R$/US$):** queda de juros ($i\downarrow$) $\rightarrow$ saída de capitais $\rightarrow$ **depreciação cambial** (a taxa nominal $e$ **sobe**) $\rightarrow$ produto nacional fica mais barato lá fora ($X\uparrow$) e importado mais caro ($M\downarrow$) $\rightarrow$ **exportações líquidas ($X - M$) melhoram** (sob a condição de Marshall-Lerner: $|\varepsilon_X| + |\varepsilon_M| > 1$).
+> - **Mobilidade perfeita (BP horizontal):** câmbio **fixo** dá eficácia máxima à **fiscal** (monetária fica passiva/ineficaz); câmbio **flutuante** dá eficácia máxima à **monetária** (fiscal sofre *crowding out* cambial via apreciação).
 
 > [!info]- Ponte
-> - [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]: as curvas DA e OA de que a Phillips é o espelho.
-> - [[P1 - Macro Economia#- Inflação;]]: expectativas e metas de inflação, que o PDF liga ao regime de metas (p. 24).
+> - [[P1 - Macro Economia#- Regimes Cambiais;]]: o câmbio fixo, flexível e a flutuação suja que este modelo usa como hipótese (PDF 17).
+> - [[P1 - Macro Economia#- Balanço de Pagamentos;]]: as contas do BP e o erro de 28/10 sobre juros, câmbio e balança: [[ERRO MACRO#28/10]] (a questão #279663, queda de juros com intenso fluxo de capitais, é o caso "perfeita mobilidade, câmbio flexível, monetária expansiva").
+> - [[P1 - Macro Economia#Eficácia das políticas monetária e fiscal pela inclinação das curvas]] e [[P1 - Macro Economia#- Política Fiscal e Monetária;]]: o mesmo raciocínio de eficácia em economia fechada.
 
-
+# - Bloco D:  
 ## - Dívida Pública, NFSP e Tipos de Déficit Público no Brasil
 - [ ] status [dom:: 3] [peso:: 12.7]
 

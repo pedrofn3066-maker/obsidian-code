@@ -226,17 +226,6 @@ d. **Regime de Governo**: _Democracia Participativa_.
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#- Eficácia, Aplicação e Interpretação das normas constitucionais;]]: aprofunda os métodos e princípios de interpretação constitucional (unidade da Constituição, concordância prática/harmonização e proporcionalidade).
 
-### Princípios Constitucionais Sensíveis, Estabelecidos e Extensíveis
-- [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/357?indice=1&materia=15225)
-
-> [!tip]- Lupa: os três limites à autonomia dos Estados — e o que cada um trava
-> **A ideia em uma frase:** os Estados-membros têm autonomia para se auto-organizar (art. 25), mas essa autonomia não é ilimitada — a doutrina (Pontes de Miranda, difundida por Pedro Lenza) batizou três tipos de princípios constitucionais que a limitam, cada um por uma via diferente.
-> - **Princípios Sensíveis (art. 34, VII, alíneas "a" a "e"):** são os mais graves — seu **descumprimento** pelo Estado autoriza a **intervenção federal** (por isso "sensíveis": tocá-los é como tocar um nervo exposto). São 5: **(a)** forma republicana, sistema representativo e regime democrático; **(b)** direitos da pessoa humana; **(c)** autonomia municipal; **(d)** prestação de contas da administração pública, direta e indireta; **(e)** aplicação do mínimo exigido de receita em saúde e educação. ⚠️ Só existem **5** — decore a lista fechada, a banca gosta de inserir um 6º item falso (ex.: "livre iniciativa" não é princípio sensível).
-> - **Princípios Estabelecidos (ou organizatórios, dispersos por todo o texto):** normas que **organizam a estrutura** dos Estados de forma obrigatória, sem estar reunidas num único artigo — ex.: a exigência de eleição de Governador (art. 28), o teto remuneratório do art. 37, XI, a organização do MP estadual (art. 128). São chamados "estabelecidos" porque **estabelecem** balizas de organização, restringindo a liberdade de auto-organização, mas sem gerar hipótese de intervenção por si só.
-> - **Princípios Extensíveis:** normas organizatórias pensadas originalmente para a **União**, mas que a própria CF **estende** (por simetria) aos Estados e Municípios — ex.: regras do processo legislativo federal (iniciativa de lei, quóruns) aplicadas ao processo legislativo estadual; a estrutura do orçamento (PPA/LDO/LOA) replicada em cada nível federativo.
-> **O erro clássico:** achar que "estabelecidos" e "extensíveis" são a mesma coisa porque ambos não geram intervenção — a diferença é a **origem**: estabelecidos já nascem como regra para os Estados; extensíveis nascem como regra da União e se estendem por decorrência lógica do modelo federativo.
-
 ### Histórico das Constituições no Brasil
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/4204?indice=1&materia=15225)
@@ -255,35 +244,6 @@ d. **Regime de Governo**: _Democracia Participativa_.
 > | **1988** | Constituição Cidadã | **Promulgada** (Assembleia Nacional Constituinte) | Redemocratização definitiva; amplo rol de direitos fundamentais, Estado Democrático de Direito, texto analítico e extenso — a atual. |
 >
 > **O erro clássico:** trocar 1934 (social, promulgada) com 1937 (autoritária, outorgada) — ambas vieram de contextos de crise, mas uma é democrática e a outra é ditatorial; e esquecer que 1946 e 1988 são as duas Constituições **promulgadas por Assembleia Constituinte** genuinamente democrática do rol inteiro (1891 também foi promulgada, mas por Congresso Constituinte de legitimidade mais restrita que as de 1946/1988).
-### 2. Princípios Fundamentais
-- [ ] status [dom:: 2] [peso:: 2]
-
-- - **Fundamentos da república**
-
-|**Sigla**|**Princípio**|
-|---|---|
-|**SO**|**Soberania**|
-|**CI**|**Cidadania**|
-|**DI**|**Dignidade da pessoa humana**|
-|**VA**|**Valores sociais do trabalho e da livre iniciativa**|
-|**PLU**|**Pluralismo político**|
-
-- - **Objetivos da República** >>> Verbos
-        - Erradicar pobreza, marginalização e reduzir desigualdades (sociais e regionais)
-        - **Atenção**, pois já houve questão de prova trocando a frase acima, afirmando que um dos objetivos é erradicar as desigualdades. Questão ERRADA
-    - **Princípios nas relações internacionais**
-        - Concessão de asilo político
-        - Autodeterminação e cooperação entre os povos
-        - Repúdio ao **TERRORISMO** e **RACISMO**
-        - Integração econômica, política, social e cultural dos povos da **América Latina**
-
-_Essa afirmação se baseia na teoria clássica das exigências constitucionais._
-Para que uma Constituição **não seja apenas um símbolo, ela precisa atender a três condições essenciai**s, **que são interdependentes:** 
- 1. **Permanência:** deve ter continuidade no tempo, garantindo que o ordenamento jurídico se mantenha estável. 
-2. **Estabilidade:** Refere-se à proteção contra alterações arbitrárias ou frequentes.   A estabilidade permite que a Constituição sirva de guia confiável para a produção de normas e para a atuação do Estado. 
- 3. **Possibilidade de mudança:** A Constituição também precisa ser alterável, para se adaptar a novas realidades políticas, sociais e econômicas.
- Caso não possa mudar nunca, torna-se obsoleta ou perde eficácia prática.
-
 ## - Constituição - Conceito, Estrutura e Classificação;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
@@ -950,6 +910,35 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > 2. Colocar *"independência nacional"*, *"prevalência dos direitos humanos"* ou *"defesa da paz"* (que são do art. 4º) como fundamentos do art. 1º.
 > 3. No parágrafo único do art. 4º, trocar *"povos da América Latina"* por *"povos da América do Sul"* ou *"Mercosul"*, ou dizer que o Brasil buscará a formação de um *"Estado soberano único latino-americano"* (o texto fala em **comunidade latino-americana de nações**).
 
+### 2. Princípios Fundamentais
+- [ ] status [dom:: 2] [peso:: 2]
+
+- - **Fundamentos da república**
+
+|**Sigla**|**Princípio**|
+|---|---|
+|**SO**|**Soberania**|
+|**CI**|**Cidadania**|
+|**DI**|**Dignidade da pessoa humana**|
+|**VA**|**Valores sociais do trabalho e da livre iniciativa**|
+|**PLU**|**Pluralismo político**|
+
+- - **Objetivos da República** >>> Verbos
+        - Erradicar pobreza, marginalização e reduzir desigualdades (sociais e regionais)
+        - **Atenção**, pois já houve questão de prova trocando a frase acima, afirmando que um dos objetivos é erradicar as desigualdades. Questão ERRADA
+    - **Princípios nas relações internacionais**
+        - Concessão de asilo político
+        - Autodeterminação e cooperação entre os povos
+        - Repúdio ao **TERRORISMO** e **RACISMO**
+        - Integração econômica, política, social e cultural dos povos da **América Latina**
+
+_Essa afirmação se baseia na teoria clássica das exigências constitucionais._
+Para que uma Constituição **não seja apenas um símbolo, ela precisa atender a três condições essenciai**s, **que são interdependentes:** 
+ 1. **Permanência:** deve ter continuidade no tempo, garantindo que o ordenamento jurídico se mantenha estável. 
+2. **Estabilidade:** Refere-se à proteção contra alterações arbitrárias ou frequentes.   A estabilidade permite que a Constituição sirva de guia confiável para a produção de normas e para a atuação do Estado. 
+ 3. **Possibilidade de mudança:** A Constituição também precisa ser alterável, para se adaptar a novas realidades políticas, sociais e econômicas.
+ Caso não possa mudar nunca, torna-se obsoleta ou perde eficácia prática.
+
 ## Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 3] ✅ 2026-10-05
 
@@ -970,6 +959,101 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 | Extradição, processo e prisão | LI a LXVII |
 | Gratuidade, duração do processo e dados | LXXIV a LXXIX |
 | Aplicação imediata, tratados e TPI | §§ 1º a 4º |
+
+### Teoria Geral dos Direitos Fundamentais e Tratados Internacionais de Direitos Humanos (art. 5º, §§ 1º a 4º)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+**A ideia em uma frase:** direito fundamental é o direito humano <mark style="background:#fff88f">escrito na Constituição de um Estado</mark>; ele vale contra o Estado e também entre particulares e, em regra, não é absoluto.
+
+- **Distinção terminológica e estrutural:**
+  - **Direitos Humanos vs. Direitos Fundamentais:** ambos protegem a dignidade humana, mas diferem pelo **plano de positivação**: **Direitos Humanos** são os positivados em documentos e tratados de **Direito Internacional** (válidos para todos os povos em caráter supranacional); **Direitos Fundamentais** são os direitos humanos reconhecidos e positivados na **Constituição de um Estado determinado** (direito constitucional interno).
+  - **Direitos vs. Garantias Fundamentais (Ruy Barbosa):** **Direitos** são normas de conteúdo **declaratório / principal** que reconhecem bens e vantagens jurídicas (vida, liberdade, propriedade); **Garantias** são normas de conteúdo **assecuratório / instrumental / adjetivo** que protegem os direitos e reparam sua violação (ex.: *habeas corpus*, mandado de segurança, devido processo legal, irretroatividade da lei penal).
+- **As Gerações (ou Dimensões) dos Direitos Fundamentais (Karel Vasak e Norberto Bobbio):** *(a doutrina prefere o termo **dimensões** porque uma geração não revoga nem substitui a anterior; elas se somam e interagem cumulativamente)*:
+
+| Dimensão | Lema da Revolução Francesa / Marco Histórico | Conteúdo, Papel do Estado e Exemplos |
+| --- | --- | --- |
+| **1ª Dimensão** | **Liberdade** (final do séc. XVIII — Revoluções Americana de 1776 e Francesa de 1789; transição do Absolutismo para o **Estado Liberal**) | **Direitos Civis e Políticos:** liberdades negativas (**dever de abstenção estatal** — *status negativus* e *status activus*), protegendo o indivíduo contra o arbítrio do Estado (vida, liberdade de expressão, religião, propriedade, devido processo legal, voto). |
+| **2ª Dimensão** | **Igualdade (material)** (início do séc. XX — Revolução Industrial, Constituição Mexicana de 1917, Constituição de Weimar de 1919, Tratado de Versalhes/OIT; **Estado Social**) | **Direitos Sociais, Econômicos e Culturais:** liberdades positivas (**prestações positivas do Estado** — *status positivus*), exigindo políticas públicas para reduzir desigualdades reais (saúde, educação, previdência, direitos trabalhistas — arts. 6º a 11 e 193 ss.), além das **liberdades sociais** (greve, sindicalização). |
+| **3ª Dimensão** | **Fraternidade / Solidariedade** (pós-2ª Guerra Mundial, segunda metade do séc. XX) | **Direitos Difusos e Coletivos (Transindividuais):** titularidade indeterminada (pertencem ao gênero humano / coletividade): **meio ambiente ecologicamente equilibrado** (art. 225), **defesa do consumidor**, **paz**, **autodeterminação dos povos**, **desenvolvimento/progresso** e **patrimônio comum da humanidade**. |
+| **4ª Dimensão** | **Paulo Bonavides vs. Norberto Bobbio** (final do séc. XX) | **Paulo Bonavides:** fruto da globalização política — **democracia direta/participativa**, **direito à informação** e **pluralismo**. **Norberto Bobbio:** avanços da **engenharia genética e biotecnologia** (biodireito, manipulação do patrimônio genético). |
+| **5ª Dimensão** | **Paulo Bonavides** (virada do séc. XXI) | **Direito à Paz** em toda a humanidade (deslocado por Bonavides da 3ª para a 5ª dimensão como axioma supremo da convivência global). |
+
+- **Teoria dos Quatro Status de Georg Jellinek (posição do indivíduo perante o Estado):**
+  1. **Status Passivo (*status subjectionis*):** o indivíduo encontra-se subordinado ao poder do Estado, vinculado a **deveres e obrigações** (ex.: pagar tributos, alistamento militar).
+  2. **Status Negativo (*status libertatis*):** esfera de **liberdade individual imune à ingerência estatal** (direitos de defesa / 1ª dimensão).
+  3. **Status Positivo (*status civitatis*):** direito de **exigir prestações positivas e serviços públicos** do Estado (direitos a prestações / 2ª dimensão).
+  4. **Status Ativo (*status activus civitatis*):** prerrogativa de **participar da formação da vontade política do Estado** (direitos políticos / sufrágio — votar e ser votado).
+- **Características dos Direitos Fundamentais:**
+  - **Historicidade** (evoluem no tempo), **Universalidade** (destinados a todos os seres humanos), **Inalienabilidade / Indisponibilidade** (não possuem conteúdo econômico-patrimonial negociável), **Imprescritibilidade** (não se perdem pelo decurso do tempo — embora pretensões puramente patrimoniais/indenizatórias prescrevam), **Irrenunciabilidade** (não se pode renunciar em caráter definitivo ao direito em si, embora se admita a **autolimitação voluntária temporária do exercício** no caso concreto, como em *reality shows*, desde que não viole o núcleo da dignidade humana), **Relatividade / Limitabilidade** (**nenhum direito fundamental é absoluto** — nem mesmo a vida, que comporta pena de morte em guerra declarada no art. 5º, XLVII, *a*, legítima defesa e aborto legal; a doutrina aponta apenas a vedação à tortura e à escravidão como exceções éticas absolutas), **Complementaridade**, **Concorrência** (exercício simultâneo de vários direitos) e **Proibição do Retrocesso (*efeito cliquet*)**.
+- **Dupla Dimensão (Subjetiva vs. Objetiva) e Eficácia Horizontal vs. Vertical:**
+  - **Dimensão Subjetiva:** faculdade jurídica do titular de exigir judicialmente uma abstenção ou prestação. **Dimensão Objetiva (Eficácia Irradiante):** os direitos fundamentais formam uma **ordem objetiva de valores** que irradia por todo o ordenamento jurídico (constitucionalização do Direito Civil, Penal, Administrativo) e impõe ao Estado **deveres de proteção** (*Schutzpflichten*).
+  - **Eficácia Vertical:** aplicação dos direitos fundamentais nas relações **Estado × Particular** (relação de subordinação).
+  - **Eficácia Horizontal (Privada ou Externa — *Drittwirkung*):** aplicação dos direitos fundamentais nas **relações entre particulares** (relação de coordenação). O **STF adota a Teoria da Eficácia Horizontal Direta e Imediata (*Unmittelbare Drittwirkung*)**: os direitos fundamentais incidem diretamente nas relações privadas independentemente de mediação legislativa. **Três casos clássicos do STF:** **(1) RE 201.819/RJ (UBC — União Brasileira de Compositores):** a exclusão de sócio de associação civil privada sem direito ao contraditório e à ampla defesa é nula por violar diretamente o art. 5º, LV; **(2) RE 161.243/DF (Air France):** empresa privada não pode discriminar empregado brasileiro em relação a empregado francês no mesmo cargo sem justificativa razoável (princípio da isonomia nas relações trabalhistas privadas); **(3) RE 158.215/RS:** cooperativa privada não pode punir cooperado sem assegurar ampla defesa.
+  - **Eficácia Diagonal (Sérgio Gamonal Contreras):** incidência dos direitos fundamentais em **relações privadas marcadas por profunda assimetria de poder** (vulnerabilidade de uma parte perante a outra, como nas **relações de trabalho** — patrão × empregado — e nas **relações de consumo** — grande fornecedor × consumidor).
+- **Titularidade dos Direitos Fundamentais (Art. 5º, *caput*):**
+  - Apesar de o *caput* mencionar *"aos brasileiros e aos estrangeiros residentes no País"*, o **STF** confere **interpretação extensiva/sistemática**: alcança **estrangeiros não residentes (em trânsito / turistas)** e **apátridas** no território nacional (inclusive o direito de impetrar *habeas corpus*, mandado de segurança e até de receber o **benefício assistencial de prestação continuada — BPC/LOAS do art. 203, V**, para estrangeiros residentes no Brasil — **STF, RE 587.970 / Tema 173**), além das **pessoas jurídicas** nos direitos compatíveis com sua natureza (ex.: honra objetiva — **Súmula 227/STJ: "A pessoa jurídica pode sofrer dano moral"** —, propriedade, sigilo de correspondência/dados, devido processo legal, impetração de MS e HD, mas **nunca como paciente de Habeas Corpus**, conforme o STF).
+  - **Pessoas jurídicas de Direito Público (o próprio Estado):** o STF reconhece que detêm **garantias fundamentais processuais** (contraditório, ampla defesa, devido processo legal, juiz natural, impetração de MS para defender prerrogativas institucionais).
+- **Parágrafos do Art. 5º (§§ 1º a 4º) e a Hierarquia Tripartida dos Tratados Internacionais no STF:**
+  - **§ 1º (Aplicabilidade Imediata):** *"As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata."* É um mandado de otimização (presunção em favor da máxima eficácia imediata), mas comporta exceções quando o próprio texto exige lei integradora (normas de eficácia limitada).
+  - **§ 2º (Cláusula de Abertura Material / Rol Exemplificativo):** os direitos e garantias expressos na CF não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais (**bloco de constitucionalidade** em sentido amplo).
+  - **§ 3º (EC 45/2004) e a Tese do STF no RE 466.343/SP (Status Hierárquico dos Tratados Internacionais no Brasil):**
+
+| Tipo de Tratado Internacional | Rito de Aprovação no Congresso Nacional | Status Hierárquico no Direito Brasileiro (STF, RE 466.343) | Efeito sobre as Leis Internas |
+| --- | --- | --- | --- |
+| **1. Tratado de Direitos Humanos aprovado pelo rito do art. 5º, § 3º** | **Em cada Casa do Congresso Nacional**, em **2 turnos**, por **3/5 dos votos dos respectivos membros** (mesmo quórum e turnos de PEC). | **Equivalente a Emenda Constitucional (Status Constitucional Formal e Material)** | Integra o topo da pirâmide (parâmetro de controle de constitucionalidade e cláusula pétrea). **Os 4 únicos no Brasil até hoje:** **(1) Convenção da ONU sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo** (Nova York, Dec. 6.949/2009); **(2) Tratado de Marraqueche** (acesso a obras publicadas para pessoas cegas/deficiência visual, Dec. 9.522/2018); **(3) Convenção Interamericana contra o Racismo, a Discriminação Racial e Formas Correlatas de Intolerância** (Guatemala, Dec. 10.932/2022); e **(4) Convenção nº 138 da OIT sobre Idade Mínima para Admissão a Emprego** (aprovada pelo rito do § 3º pelo DL 179/2025). |
+| **2. Tratado de Direitos Humanos aprovado pelo rito ordinário (sem o quórum do § 3º)** | Maioria simples (art. 47) em cada Casa, via Decreto Legislativo comum (art. 49, I). | **Status SUPRALEGAL** (**abaixo da Constituição**, mas **acima de todas as leis ordinárias e complementares**). | **Efeito paralisante** sobre a legislação infraconstitucional contrária (anterior ou posterior): **Pacto de São José da Costa Rica (CADH)** paralisou a prisão civil do **depositário infiel** (**Súmula Vinculante 25**), restando no Brasil **apenas a prisão civil por dívida alimentar inescusável** (art. 5º, LXVII). Cabível **Controle de Convencionalidade**. |
+| **3. Tratados Internacionais Comuns (comerciais, tributários, extradição — não versam sobre DH)** | Maioria simples (art. 47) em cada Casa, via Decreto Legislativo comum. | **Status de Lei Ordinária Federal (Infraconstitucional)** | Situa-se no mesmo nível das leis ordinárias federais (observada a especialidade tributária do art. 98 do CTN). |
+
+- **As 4 Etapas do Iter de Incorporação de um Tratado Internacional no Brasil:** **(1) Assinatura/Celebração** internacional pelo **Presidente da República** (competência privativa como Chefe de Estado — art. 84, VIII); **(2) Aprovação (Referendo) pelo Congresso Nacional** mediante **Decreto Legislativo** (competência exclusiva — art. 49, I); **(3) Ratificação e Depósito** do instrumento internacional pelo Presidente da República; e **(4) Promulgação e Publicação interna** mediante **Decreto Presidencial (Executivo)** no Diário Oficial, momento em que passa a ter vigência e obrigatoriedade no plano interno.
+- **§ 4º (Tribunal Penal Internacional — TPI / Estatuto de Roma — EC 45/2004):** *"O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão."* O TPI (sede em Haia) julga **pessoas físicas (indivíduos)** (e não Estados, que são julgados pela Corte Internacional de Justiça ou pela Corte IDH) por **4 crimes graves contra a humanidade**: **genocídio, crimes contra a humanidade, crimes de guerra e crime de agressão**. Rege-se pelo **princípio da complementaridade** (só atua se a jurisdição nacional for inerte ou incapaz) e **entrega (*surrender*) ≠ extradição**: enquanto a CF veda a extradição de brasileiro nato a outro Estado soberano (art. 5º, LI), o instituto perante o TPI é a **entrega**, que pode alcançar inclusive brasileiro nato sem violar a CF/88.
+
+**Restrição a direito fundamental: até onde a lei pode ir**
+
+- **Teoria interna × externa das restrições:** na **interna**, o direito já nasce com seus limites (posição definitiva, sem restrição externa); na **externa**, prevalente no Brasil, o direito é **prima facie** e a restrição é algo distinto, que precisa ser justificada (proporcionalidade). Direitos fundamentais são inalienáveis, indisponíveis e aplicam-se também entre particulares (eficácia horizontal).
+
+- **Limites dos limites:** a lei que restringe direito fundamental também tem limite. A restrição deve ser razoável, proporcional e não excessiva, e <mark style="background:#fff88f">preservar o núcleo essencial</mark> do direito (Passo Estratégico, PDF 2, p. 7).
+- **As duas faces da proporcionalidade:** nos mandados constitucionais de criminalização, o legislador fica preso à proibição de **excesso** e à proibição de **proteção insuficiente** (Passo Estratégico, PDF 32, p. 80).
+
+> [!tip]- Lupa: Eficácia Horizontal Direta (UBC) vs. Diagonal e os 4 Tratados com Status de Emenda Constitucional
+> **A ideia em uma frase:** no Brasil, os direitos fundamentais aplicam-se **diretamente** às relações entre particulares (**eficácia horizontal imediata** — caso UBC, RE 201.819), e os tratados internacionais de direitos humanos possuem **duplo estatuto**: se aprovados em **2 turnos por 3/5 em cada Casa** (§ 3º), equivalem a **Emenda Constitucional**; se aprovados pelo rito comum (como o Pacto de São José da Costa Rica), têm status **supralegal** (acima das leis, abaixo da CF).
+>
+> **O erro clássico:** afirmar que o Pacto de São José da Costa Rica tem status de Emenda Constitucional (ele foi aprovado antes da EC 45/2004 pelo rito ordinário, tendo status **supralegal**) ou dizer que a Súmula Vinculante 25 revogou o texto do art. 5º, LXVII, da CF/88 (o texto constitucional continua intacto prevendo o depositário infiel, mas a **legislação infraconstitucional** que regulamentava essa prisão teve sua eficácia **paralisada** pela supralegalidade da CADH).
+
+> [!quote]- Texto literal: CF/88, art. 5º, *caput* e §§ 1º a 4º, e Súmula Vinculante 25 do STF *(4. Aula 03 - ireitos e garantias fun, pp. 26–44)*
+> Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes: [...]
+> § 1º As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.
+> § 2º Os direitos e garantias expressos nesta Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.
+> § 3º Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais.
+> § 4º O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão.
+>
+> **Súmula Vinculante 25:** "É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito."
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q35 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Fundamentos dos Direitos Humanos; a certa é "(B) todos os grupos estão errados."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q35]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q36 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Tratado de direitos humanos com status de emenda; a certa é "(E) os tratados de Direitos Humanos que venham a ser aprovados em cada casa do Congresso Nacional, em dois turnos de votação, por uma maioria qualificada de três quintos dos votos…"
+> **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q36]]
+
+> [!example]- Questões FGV — Teoria geral dos direitos fundamentais (PDF 3, cap. 3.5 — 3 questões FGV)
+> - **TCE-PI (2021 · Auditor de Controle Externo · ID 4000819016 · Gab A · p. 20):** Maria está certa: prevalece a **teoria externa**, porque direito e restrição são individualidades distintas.
+> - **Pref. Cuiabá (2014 · Auditor Fiscal Tributário · ID 4000313880 · Gab D · p. 20):** os direitos e garantias fundamentais são **inalienáveis e indisponíveis**.
+> - **TJ-AM (2013 · adaptada · ID 4001374914 · Gab Certo · p. 21):** eficácia **horizontal**: o devido processo legal vale na exclusão de associado de associação privada.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 4)
+> - FGV, Pref. Cuiabá 2024 (Auditor Fiscal) → direitos fundamentais geram posições *prima facie*; o conflito se resolve na aplicação (gab. C, p. 3).
+> - FGV, TCE-PA 2024 (Auditor) → associada × associação: os direitos fundamentais incidem entre particulares, conforme a natureza do direito e da relação (eficácia horizontal) (gab. D, p. 11).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Jurisprudência: Direitos e Garantias Fundamentais]]: reúne a tabela consolidada dos julgados do STF sobre o art. 5º.
+
+*(4. Aula 03 - ireitos e garantias fun, pp. 3–48)*
+
+### Art. 5º, inciso a inciso
+- [ ] status [dom:: 0] [peso:: 2]
 
 **Isonomia** (art. 5º, caput): tem como fundamento a dignidade da pessoa humana — busca tratamento igualitário para os iguais e diferenciado para os desiguais, tanto na feitura quanto na aplicação do sistema normativo, até se alcançar a igualdade material.
 
@@ -1363,98 +1447,6 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - [[P1 - Direito Constitucional#Jurisprudência: direitos e garantias fundamentais]]: jurisprudência do STF e súmulas vinculantes sobre os direitos do art. 5º.
 > - [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]]: contraditório e ampla defesa em processo administrativo (LV) e razoável duração (LXXVIII), na lei do processo administrativo federal.
 > - [[P1 - Direito Administrativo#- Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).]]: a proteção de dados pessoais do inciso LXXIX, regulada pela LGPD.
-
-### Teoria Geral dos Direitos Fundamentais e Tratados Internacionais de Direitos Humanos (art. 5º, §§ 1º a 4º)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-**A ideia em uma frase:** direito fundamental é o direito humano <mark style="background:#fff88f">escrito na Constituição de um Estado</mark>; ele vale contra o Estado e também entre particulares e, em regra, não é absoluto.
-
-- **Distinção terminológica e estrutural:**
-  - **Direitos Humanos vs. Direitos Fundamentais:** ambos protegem a dignidade humana, mas diferem pelo **plano de positivação**: **Direitos Humanos** são os positivados em documentos e tratados de **Direito Internacional** (válidos para todos os povos em caráter supranacional); **Direitos Fundamentais** são os direitos humanos reconhecidos e positivados na **Constituição de um Estado determinado** (direito constitucional interno).
-  - **Direitos vs. Garantias Fundamentais (Ruy Barbosa):** **Direitos** são normas de conteúdo **declaratório / principal** que reconhecem bens e vantagens jurídicas (vida, liberdade, propriedade); **Garantias** são normas de conteúdo **assecuratório / instrumental / adjetivo** que protegem os direitos e reparam sua violação (ex.: *habeas corpus*, mandado de segurança, devido processo legal, irretroatividade da lei penal).
-- **As Gerações (ou Dimensões) dos Direitos Fundamentais (Karel Vasak e Norberto Bobbio):** *(a doutrina prefere o termo **dimensões** porque uma geração não revoga nem substitui a anterior; elas se somam e interagem cumulativamente)*:
-
-| Dimensão | Lema da Revolução Francesa / Marco Histórico | Conteúdo, Papel do Estado e Exemplos |
-| --- | --- | --- |
-| **1ª Dimensão** | **Liberdade** (final do séc. XVIII — Revoluções Americana de 1776 e Francesa de 1789; transição do Absolutismo para o **Estado Liberal**) | **Direitos Civis e Políticos:** liberdades negativas (**dever de abstenção estatal** — *status negativus* e *status activus*), protegendo o indivíduo contra o arbítrio do Estado (vida, liberdade de expressão, religião, propriedade, devido processo legal, voto). |
-| **2ª Dimensão** | **Igualdade (material)** (início do séc. XX — Revolução Industrial, Constituição Mexicana de 1917, Constituição de Weimar de 1919, Tratado de Versalhes/OIT; **Estado Social**) | **Direitos Sociais, Econômicos e Culturais:** liberdades positivas (**prestações positivas do Estado** — *status positivus*), exigindo políticas públicas para reduzir desigualdades reais (saúde, educação, previdência, direitos trabalhistas — arts. 6º a 11 e 193 ss.), além das **liberdades sociais** (greve, sindicalização). |
-| **3ª Dimensão** | **Fraternidade / Solidariedade** (pós-2ª Guerra Mundial, segunda metade do séc. XX) | **Direitos Difusos e Coletivos (Transindividuais):** titularidade indeterminada (pertencem ao gênero humano / coletividade): **meio ambiente ecologicamente equilibrado** (art. 225), **defesa do consumidor**, **paz**, **autodeterminação dos povos**, **desenvolvimento/progresso** e **patrimônio comum da humanidade**. |
-| **4ª Dimensão** | **Paulo Bonavides vs. Norberto Bobbio** (final do séc. XX) | **Paulo Bonavides:** fruto da globalização política — **democracia direta/participativa**, **direito à informação** e **pluralismo**. **Norberto Bobbio:** avanços da **engenharia genética e biotecnologia** (biodireito, manipulação do patrimônio genético). |
-| **5ª Dimensão** | **Paulo Bonavides** (virada do séc. XXI) | **Direito à Paz** em toda a humanidade (deslocado por Bonavides da 3ª para a 5ª dimensão como axioma supremo da convivência global). |
-
-- **Teoria dos Quatro Status de Georg Jellinek (posição do indivíduo perante o Estado):**
-  1. **Status Passivo (*status subjectionis*):** o indivíduo encontra-se subordinado ao poder do Estado, vinculado a **deveres e obrigações** (ex.: pagar tributos, alistamento militar).
-  2. **Status Negativo (*status libertatis*):** esfera de **liberdade individual imune à ingerência estatal** (direitos de defesa / 1ª dimensão).
-  3. **Status Positivo (*status civitatis*):** direito de **exigir prestações positivas e serviços públicos** do Estado (direitos a prestações / 2ª dimensão).
-  4. **Status Ativo (*status activus civitatis*):** prerrogativa de **participar da formação da vontade política do Estado** (direitos políticos / sufrágio — votar e ser votado).
-- **Características dos Direitos Fundamentais:**
-  - **Historicidade** (evoluem no tempo), **Universalidade** (destinados a todos os seres humanos), **Inalienabilidade / Indisponibilidade** (não possuem conteúdo econômico-patrimonial negociável), **Imprescritibilidade** (não se perdem pelo decurso do tempo — embora pretensões puramente patrimoniais/indenizatórias prescrevam), **Irrenunciabilidade** (não se pode renunciar em caráter definitivo ao direito em si, embora se admita a **autolimitação voluntária temporária do exercício** no caso concreto, como em *reality shows*, desde que não viole o núcleo da dignidade humana), **Relatividade / Limitabilidade** (**nenhum direito fundamental é absoluto** — nem mesmo a vida, que comporta pena de morte em guerra declarada no art. 5º, XLVII, *a*, legítima defesa e aborto legal; a doutrina aponta apenas a vedação à tortura e à escravidão como exceções éticas absolutas), **Complementaridade**, **Concorrência** (exercício simultâneo de vários direitos) e **Proibição do Retrocesso (*efeito cliquet*)**.
-- **Dupla Dimensão (Subjetiva vs. Objetiva) e Eficácia Horizontal vs. Vertical:**
-  - **Dimensão Subjetiva:** faculdade jurídica do titular de exigir judicialmente uma abstenção ou prestação. **Dimensão Objetiva (Eficácia Irradiante):** os direitos fundamentais formam uma **ordem objetiva de valores** que irradia por todo o ordenamento jurídico (constitucionalização do Direito Civil, Penal, Administrativo) e impõe ao Estado **deveres de proteção** (*Schutzpflichten*).
-  - **Eficácia Vertical:** aplicação dos direitos fundamentais nas relações **Estado × Particular** (relação de subordinação).
-  - **Eficácia Horizontal (Privada ou Externa — *Drittwirkung*):** aplicação dos direitos fundamentais nas **relações entre particulares** (relação de coordenação). O **STF adota a Teoria da Eficácia Horizontal Direta e Imediata (*Unmittelbare Drittwirkung*)**: os direitos fundamentais incidem diretamente nas relações privadas independentemente de mediação legislativa. **Três casos clássicos do STF:** **(1) RE 201.819/RJ (UBC — União Brasileira de Compositores):** a exclusão de sócio de associação civil privada sem direito ao contraditório e à ampla defesa é nula por violar diretamente o art. 5º, LV; **(2) RE 161.243/DF (Air France):** empresa privada não pode discriminar empregado brasileiro em relação a empregado francês no mesmo cargo sem justificativa razoável (princípio da isonomia nas relações trabalhistas privadas); **(3) RE 158.215/RS:** cooperativa privada não pode punir cooperado sem assegurar ampla defesa.
-  - **Eficácia Diagonal (Sérgio Gamonal Contreras):** incidência dos direitos fundamentais em **relações privadas marcadas por profunda assimetria de poder** (vulnerabilidade de uma parte perante a outra, como nas **relações de trabalho** — patrão × empregado — e nas **relações de consumo** — grande fornecedor × consumidor).
-- **Titularidade dos Direitos Fundamentais (Art. 5º, *caput*):**
-  - Apesar de o *caput* mencionar *"aos brasileiros e aos estrangeiros residentes no País"*, o **STF** confere **interpretação extensiva/sistemática**: alcança **estrangeiros não residentes (em trânsito / turistas)** e **apátridas** no território nacional (inclusive o direito de impetrar *habeas corpus*, mandado de segurança e até de receber o **benefício assistencial de prestação continuada — BPC/LOAS do art. 203, V**, para estrangeiros residentes no Brasil — **STF, RE 587.970 / Tema 173**), além das **pessoas jurídicas** nos direitos compatíveis com sua natureza (ex.: honra objetiva — **Súmula 227/STJ: "A pessoa jurídica pode sofrer dano moral"** —, propriedade, sigilo de correspondência/dados, devido processo legal, impetração de MS e HD, mas **nunca como paciente de Habeas Corpus**, conforme o STF).
-  - **Pessoas jurídicas de Direito Público (o próprio Estado):** o STF reconhece que detêm **garantias fundamentais processuais** (contraditório, ampla defesa, devido processo legal, juiz natural, impetração de MS para defender prerrogativas institucionais).
-- **Parágrafos do Art. 5º (§§ 1º a 4º) e a Hierarquia Tripartida dos Tratados Internacionais no STF:**
-  - **§ 1º (Aplicabilidade Imediata):** *"As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata."* É um mandado de otimização (presunção em favor da máxima eficácia imediata), mas comporta exceções quando o próprio texto exige lei integradora (normas de eficácia limitada).
-  - **§ 2º (Cláusula de Abertura Material / Rol Exemplificativo):** os direitos e garantias expressos na CF não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais (**bloco de constitucionalidade** em sentido amplo).
-  - **§ 3º (EC 45/2004) e a Tese do STF no RE 466.343/SP (Status Hierárquico dos Tratados Internacionais no Brasil):**
-
-| Tipo de Tratado Internacional | Rito de Aprovação no Congresso Nacional | Status Hierárquico no Direito Brasileiro (STF, RE 466.343) | Efeito sobre as Leis Internas |
-| --- | --- | --- | --- |
-| **1. Tratado de Direitos Humanos aprovado pelo rito do art. 5º, § 3º** | **Em cada Casa do Congresso Nacional**, em **2 turnos**, por **3/5 dos votos dos respectivos membros** (mesmo quórum e turnos de PEC). | **Equivalente a Emenda Constitucional (Status Constitucional Formal e Material)** | Integra o topo da pirâmide (parâmetro de controle de constitucionalidade e cláusula pétrea). **Os 4 únicos no Brasil até hoje:** **(1) Convenção da ONU sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo** (Nova York, Dec. 6.949/2009); **(2) Tratado de Marraqueche** (acesso a obras publicadas para pessoas cegas/deficiência visual, Dec. 9.522/2018); **(3) Convenção Interamericana contra o Racismo, a Discriminação Racial e Formas Correlatas de Intolerância** (Guatemala, Dec. 10.932/2022); e **(4) Convenção nº 138 da OIT sobre Idade Mínima para Admissão a Emprego** (aprovada pelo rito do § 3º pelo DL 179/2025). |
-| **2. Tratado de Direitos Humanos aprovado pelo rito ordinário (sem o quórum do § 3º)** | Maioria simples (art. 47) em cada Casa, via Decreto Legislativo comum (art. 49, I). | **Status SUPRALEGAL** (**abaixo da Constituição**, mas **acima de todas as leis ordinárias e complementares**). | **Efeito paralisante** sobre a legislação infraconstitucional contrária (anterior ou posterior): **Pacto de São José da Costa Rica (CADH)** paralisou a prisão civil do **depositário infiel** (**Súmula Vinculante 25**), restando no Brasil **apenas a prisão civil por dívida alimentar inescusável** (art. 5º, LXVII). Cabível **Controle de Convencionalidade**. |
-| **3. Tratados Internacionais Comuns (comerciais, tributários, extradição — não versam sobre DH)** | Maioria simples (art. 47) em cada Casa, via Decreto Legislativo comum. | **Status de Lei Ordinária Federal (Infraconstitucional)** | Situa-se no mesmo nível das leis ordinárias federais (observada a especialidade tributária do art. 98 do CTN). |
-
-- **As 4 Etapas do Iter de Incorporação de um Tratado Internacional no Brasil:** **(1) Assinatura/Celebração** internacional pelo **Presidente da República** (competência privativa como Chefe de Estado — art. 84, VIII); **(2) Aprovação (Referendo) pelo Congresso Nacional** mediante **Decreto Legislativo** (competência exclusiva — art. 49, I); **(3) Ratificação e Depósito** do instrumento internacional pelo Presidente da República; e **(4) Promulgação e Publicação interna** mediante **Decreto Presidencial (Executivo)** no Diário Oficial, momento em que passa a ter vigência e obrigatoriedade no plano interno.
-- **§ 4º (Tribunal Penal Internacional — TPI / Estatuto de Roma — EC 45/2004):** *"O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão."* O TPI (sede em Haia) julga **pessoas físicas (indivíduos)** (e não Estados, que são julgados pela Corte Internacional de Justiça ou pela Corte IDH) por **4 crimes graves contra a humanidade**: **genocídio, crimes contra a humanidade, crimes de guerra e crime de agressão**. Rege-se pelo **princípio da complementaridade** (só atua se a jurisdição nacional for inerte ou incapaz) e **entrega (*surrender*) ≠ extradição**: enquanto a CF veda a extradição de brasileiro nato a outro Estado soberano (art. 5º, LI), o instituto perante o TPI é a **entrega**, que pode alcançar inclusive brasileiro nato sem violar a CF/88.
-
-**Restrição a direito fundamental: até onde a lei pode ir**
-
-- **Teoria interna × externa das restrições:** na **interna**, o direito já nasce com seus limites (posição definitiva, sem restrição externa); na **externa**, prevalente no Brasil, o direito é **prima facie** e a restrição é algo distinto, que precisa ser justificada (proporcionalidade). Direitos fundamentais são inalienáveis, indisponíveis e aplicam-se também entre particulares (eficácia horizontal).
-
-- **Limites dos limites:** a lei que restringe direito fundamental também tem limite. A restrição deve ser razoável, proporcional e não excessiva, e <mark style="background:#fff88f">preservar o núcleo essencial</mark> do direito (Passo Estratégico, PDF 2, p. 7).
-- **As duas faces da proporcionalidade:** nos mandados constitucionais de criminalização, o legislador fica preso à proibição de **excesso** e à proibição de **proteção insuficiente** (Passo Estratégico, PDF 32, p. 80).
-
-> [!tip]- Lupa: Eficácia Horizontal Direta (UBC) vs. Diagonal e os 4 Tratados com Status de Emenda Constitucional
-> **A ideia em uma frase:** no Brasil, os direitos fundamentais aplicam-se **diretamente** às relações entre particulares (**eficácia horizontal imediata** — caso UBC, RE 201.819), e os tratados internacionais de direitos humanos possuem **duplo estatuto**: se aprovados em **2 turnos por 3/5 em cada Casa** (§ 3º), equivalem a **Emenda Constitucional**; se aprovados pelo rito comum (como o Pacto de São José da Costa Rica), têm status **supralegal** (acima das leis, abaixo da CF).
->
-> **O erro clássico:** afirmar que o Pacto de São José da Costa Rica tem status de Emenda Constitucional (ele foi aprovado antes da EC 45/2004 pelo rito ordinário, tendo status **supralegal**) ou dizer que a Súmula Vinculante 25 revogou o texto do art. 5º, LXVII, da CF/88 (o texto constitucional continua intacto prevendo o depositário infiel, mas a **legislação infraconstitucional** que regulamentava essa prisão teve sua eficácia **paralisada** pela supralegalidade da CADH).
-
-> [!quote]- Texto literal: CF/88, art. 5º, *caput* e §§ 1º a 4º, e Súmula Vinculante 25 do STF *(4. Aula 03 - ireitos e garantias fun, pp. 26–44)*
-> Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes: [...]
-> § 1º As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.
-> § 2º Os direitos e garantias expressos nesta Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.
-> § 3º Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais.
-> § 4º O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão.
->
-> **Súmula Vinculante 25:** "É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito."
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q35 (gab. B · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Fundamentos dos Direitos Humanos; a certa é "(B) todos os grupos estão errados."
-> **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q35]]
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q36 (gab. E · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** literalidade — Tratado de direitos humanos com status de emenda; a certa é "(E) os tratados de Direitos Humanos que venham a ser aprovados em cada casa do Congresso Nacional, em dois turnos de votação, por uma maioria qualificada de três quintos dos votos…"
-> **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q36]]
-
-> [!example]- Questões FGV — Teoria geral dos direitos fundamentais (PDF 3, cap. 3.5 — 3 questões FGV)
-> - **TCE-PI (2021 · Auditor de Controle Externo · ID 4000819016 · Gab A · p. 20):** Maria está certa: prevalece a **teoria externa**, porque direito e restrição são individualidades distintas.
-> - **Pref. Cuiabá (2014 · Auditor Fiscal Tributário · ID 4000313880 · Gab D · p. 20):** os direitos e garantias fundamentais são **inalienáveis e indisponíveis**.
-> - **TJ-AM (2013 · adaptada · ID 4001374914 · Gab Certo · p. 21):** eficácia **horizontal**: o devido processo legal vale na exclusão de associado de associação privada.
-
-> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 4)
-> - FGV, Pref. Cuiabá 2024 (Auditor Fiscal) → direitos fundamentais geram posições *prima facie*; o conflito se resolve na aplicação (gab. C, p. 3).
-> - FGV, TCE-PA 2024 (Auditor) → associada × associação: os direitos fundamentais incidem entre particulares, conforme a natureza do direito e da relação (eficácia horizontal) (gab. D, p. 11).
-
-> [!info]- Ponte
-> - [[P1 - Direito Constitucional#Jurisprudência: Direitos e Garantias Fundamentais]]: reúne a tabela consolidada dos julgados do STF sobre o art. 5º.
-
-*(4. Aula 03 - ireitos e garantias fun, pp. 3–48)*
 
 ### Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -3467,6 +3459,17 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 > - [[ERRO DIREITO CONSTITUCIONAL#22/09]]: errou em 22/09 (IBAM, Câmara de Paraíba do Sul) a iniciativa da lei de subsídios de Prefeito, Vice e Secretários (art. 29, V).
 > - [[P2 - Direito Tributário#Competência Tributária;]]: o art. 30, III (instituir e arrecadar os tributos do Município) pelo lado tributário.
 > - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: a base do teto do art. 29-A (receita tributária e transferências dos arts. 153, § 5º, 158 e 159) pelo lado da repartição.
+
+### Princípios Constitucionais Sensíveis, Estabelecidos e Extensíveis
+- [ ] status [dom:: 2] [peso:: 2]
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/357?indice=1&materia=15225)
+
+> [!tip]- Lupa: os três limites à autonomia dos Estados — e o que cada um trava
+> **A ideia em uma frase:** os Estados-membros têm autonomia para se auto-organizar (art. 25), mas essa autonomia não é ilimitada — a doutrina (Pontes de Miranda, difundida por Pedro Lenza) batizou três tipos de princípios constitucionais que a limitam, cada um por uma via diferente.
+> - **Princípios Sensíveis (art. 34, VII, alíneas "a" a "e"):** são os mais graves — seu **descumprimento** pelo Estado autoriza a **intervenção federal** (por isso "sensíveis": tocá-los é como tocar um nervo exposto). São 5: **(a)** forma republicana, sistema representativo e regime democrático; **(b)** direitos da pessoa humana; **(c)** autonomia municipal; **(d)** prestação de contas da administração pública, direta e indireta; **(e)** aplicação do mínimo exigido de receita em saúde e educação. ⚠️ Só existem **5** — decore a lista fechada, a banca gosta de inserir um 6º item falso (ex.: "livre iniciativa" não é princípio sensível).
+> - **Princípios Estabelecidos (ou organizatórios, dispersos por todo o texto):** normas que **organizam a estrutura** dos Estados de forma obrigatória, sem estar reunidas num único artigo — ex.: a exigência de eleição de Governador (art. 28), o teto remuneratório do art. 37, XI, a organização do MP estadual (art. 128). São chamados "estabelecidos" porque **estabelecem** balizas de organização, restringindo a liberdade de auto-organização, mas sem gerar hipótese de intervenção por si só.
+> - **Princípios Extensíveis:** normas organizatórias pensadas originalmente para a **União**, mas que a própria CF **estende** (por simetria) aos Estados e Municípios — ex.: regras do processo legislativo federal (iniciativa de lei, quóruns) aplicadas ao processo legislativo estadual; a estrutura do orçamento (PPA/LDO/LOA) replicada em cada nível federativo.
+> **O erro clássico:** achar que "estabelecidos" e "extensíveis" são a mesma coisa porque ambos não geram intervenção — a diferença é a **origem**: estabelecidos já nascem como regra para os Estados; extensíveis nascem como regra da União e se estendem por decorrência lógica do modelo federativo.
 
 ## - Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);
 - [ ] status [dom:: 2] [peso:: 2]

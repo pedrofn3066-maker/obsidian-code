@@ -21,1100 +21,6 @@ cssclasses:
 
 ---
 
-## IPI
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`fichado`): [[01 - IPI (RIPI - Decreto 7.212-2010)]]
-
-> [!info]- Fonte do bloco
-> Lastro: *IPI – Parte 1* (Estratégia, Prof. Fábio Dutra, `inbox/RFB/Legislacao-Tributaria-Federal/2. IPI – Parte 1.pdf`), páginas citadas. Texto literal do RIPI (Decreto 7.212/2010) e da LC 214/2025 conferido no Planalto em 06/12/2026, na redação vigente; os demais literais saem do PDF.
-
-### IPI: características e a Reforma Tributária (ADCT, art. 126, III)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- Imposto de <mark>competência privativa da União</mark> (CF, art. 153, IV), instituído pela Lei 4.502/1964 e consolidado no **Regulamento do IPI (RIPI, Decreto 7.212/2010)**; o CTN faz o papel de lei complementar de normas gerais (CF, art. 146, III). Arrecadado e administrado pela RFB, com Instruções Normativas próprias (p. 3).
-- **Extrafiscal** por vocação: a finalidade principal é intervir no comportamento dos agentes econômicos (ex. do PDF: redução do IPI de veículos para estimular o consumo). Cada produto tem alíquota própria na **TIPI** (Tabela de Incidência do IPI), com código específico definido pelas regras de classificação fiscal (p. 3).
-- **Tributo indireto:** <mark style="background:rgba(255,0,0,0.25)">quem recolhe (contribuinte de direito) não é quem suporta o ônus</mark>; o imposto vai embutido no preço até o **consumidor final** (p. 3).
-- **EC 132/2023 (ADCT, art. 126, III):** a partir de **2027**, o IPI terá <mark>alíquotas reduzidas a zero</mark>, **exceto** para os produtos com industrialização incentivada na **Zona Franca de Manaus** (critérios em lei complementar), e <mark>não incidirá de forma cumulativa com o Imposto Seletivo</mark> (art. 153, VIII). Finalidade da exceção: preservar o diferencial competitivo da ZFM (p. 4).
-- ⚠️ <mark style="background:rgba(255,0,0,0.25)">"O IPI será extinto em 2027" está errado</mark>: a regra é alíquota zero, com exceção, e o imposto continua existindo (p. 4).
-- **LC 214/2025, art. 454:** a partir de 1º/1/2027, alíquota zero para os produtos com alíquota **inferior a 6,5%** na TIPI vigente em 31/12/2023 que tenham sido industrializados na ZFM em 2024 **ou** tenham projeto técnico-econômico aprovado pelo CAS da Suframa entre 1º/1/2022 e a publicação da LC; a redução **não alcança** os bens de tecnologia da informação e comunicação (p. 4).
-
-> [!quote]- Texto literal: ADCT, art. 126, III (EC 132/2023) (PDF, p. 4)
-> Art. 126. A partir de 2027: (...)
->
-> III - o imposto previsto no art. 153, IV, da Constituição Federal:
->
-> a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e
->
-> b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição Federal.
-
-> [!quote]- Texto literal: LC 214/2025, art. 454 (Planalto, vigente)
-> Art. 454. A partir de 1º de janeiro de 2027, as alíquotas do IPI ficam reduzidas a zero para produtos sujeitos a alíquota inferior a 6,5% (seis inteiros e cinco décimos por cento) prevista na Tabela de Incidência do Imposto sobre Produtos Industrializados - Tipi vigente em 31 de dezembro de 2023 e que tenham:
->
-> I - sido industrializados na Zona Franca de Manaus no ano de 2024; ou
->
-> II - projeto técnico-econômico aprovado pelo Conselho de Administração da Suframa (CAS) entre 1º de janeiro de 2022 e a data de publicação desta Lei.
->
-> § 1º Serão beneficiados por crédito presumido de CBS, nos termos do inciso I do § 2º do art. 450 desta Lei Complementar os produtos:
->
-> I - de que trata o caput deste artigo ou
->
-> II - (VETADO).
->
-> § 2º A redução a zero das alíquotas a que se refere o caput deste artigo não alcança os produtos enquadrados como bem de tecnologia da informação e comunicação, conforme regulamentação do art. 16-A da Lei nº 8.248, de 23 de outubro de 1991.
->
-> § 3º O Poder Executivo da União divulgará a lista dos produtos cuja alíquota de IPI tenha sido reduzida a zero nos termos deste artigo e do art. 126, inciso III, alínea "a", do ADCT.
-
-> [!info]- Ponte
-> - [[P2 - Reforma Tributária#ADCT: Zona Franca de Manaus (art. 92-B)]]: o regime da ZFM que a exceção do art. 126, III, "a", protege.
-> - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]]: o imposto com que o IPI não pode cumular a partir de 2027.
-
-### IPI: legalidade e alteração de alíquotas (CF, art. 153, § 1º; RIPI, art. 69; DL 1.199/1971, art. 4º)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Instituir** o IPI exige lei, sem exceção (CF, art. 150, I). Já as **alíquotas** podem ser alteradas pelo Poder Executivo, nas condições e limites da lei (CF, art. 153, § 1º), por **decreto do Presidente da República** (ex. do PDF: o Decreto 8.070/2013 reduziu a zero a alíquota de "outros açúcares de cana") (p. 6).
-- ⚠️ <mark style="background:rgba(255,0,0,0.25)">Só a alíquota</mark>: a **base de cálculo** só muda por lei (p. 6).
-- **Limites (RIPI, art. 69; DL 1.199/1971, art. 4º):** para atingir objetivos de política econômica, mantida a seletividade, ou para corrigir distorções, o Executivo pode <mark style="background:rgba(255,0,0,0.25)">reduzir até zero</mark> ou <mark>majorar até 30 unidades percentuais</mark> sobre o percentual da TIPI. Acima disso, só por ato do Legislativo (p. 6–7).
-- A referência é a **TIPI vigente**: o art. 69, parágrafo único, ainda cita a TIPI do Decreto 4.070/2001, mas a tabela em vigor foi aprovada pelo **Decreto 11.158/2022**, com alterações posteriores (p. 7).
-
-> [!quote]- Texto literal: RIPI, art. 69 (Planalto, vigente)
-> Art. 69. O Poder Executivo, quando se tornar necessário para atingir os objetivos da política econômica governamental, mantida a seletividade em função da essencialidade do produto, ou, ainda, para corrigir distorções, poderá reduzir alíquotas do imposto até zero ou <mark style="background:rgba(255,0,0,0.25)">majorá-las até trinta unidades percentuais</mark> (Decreto-Lei nº 1.199, de 1971, art. 4º).
->
-> Parágrafo único. Para efeito do disposto neste artigo, as alíquotas básicas são as constantes da TIPI, aprovada pelo Decreto nº 4.070, de 28 de dezembro de 2001 (Lei nº 10.451, de 2002, art. 7º).
-
-> [!quote]- Texto literal: Decreto-Lei 1.199/1971, art. 4º, I e II (PDF, p. 6–7)
-> Art 4º O Poder Executivo, em relação ao Impôsto sôbre Produtos Industrializados, quando se torne necessário atingir os objetivos da política econômica governamental, mantida a seletividade em função da essencialidade do produto, ou, ainda, para corrigir distorções, fica autorizado:
->
-> I - a reduzir alíquotas até 0 (zero);
->
-> II - a majorar alíquotas, acrescentando até 30 (trinta) unidades ao percentual de incidência fixado na lei;
-
-> [!tip]- Lupa: os 30 pontos do art. 69
-> **A ideia em uma frase:** o Executivo mexe no IPI rápido, por decreto, mas dentro de uma faixa: do zero até a alíquota da TIPI mais 30 pontos.
-> **Passo a passo:** (1) ache a alíquota básica do produto na TIPI vigente; (2) o piso é zero; (3) o teto é a alíquota básica **somada** a 30 unidades percentuais. Exemplo do PDF (p. 7): alíquota de 15% → o decreto pode levar de 0% a **45%**. Passar de 45% exige lei.
-> **O erro clássico:** ler "30 unidades percentuais" como "30% da alíquota" (15% × 1,3 = 19,5%): está errado, são pontos somados. Outra troca: dizer que o decreto pode alterar a **base de cálculo**.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)]]: a mesma exceção à legalidade vista no Tributário, com os seis tributos que a CF excepciona.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q46 (gab. E · oficial)
-> **Trecho usado:** "A redução de alíquota vale de imediato: a noventena protege contra aumento repentino…"
-> **Como cobrou:** exceção — CF arts. 150, § 1º e 153, § 1º: redução de alíquota do IPI por decreto produz efeitos imediatos
-> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q46]]
-
-### IPI: anterioridade e noventena
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- O IPI é <mark>exceção à anterioridade do exercício</mark> (CF, art. 150, III, "b", e § 1º): a instituição ou majoração pode ser cobrada no mesmo exercício da publicação da lei, ou do decreto, no caso de majoração de alíquota (p. 7).
-- Mas <mark>respeita a noventena</mark> (anterioridade nonagesimal, desde a EC 42/2003): <mark style="background:rgba(255,0,0,0.25)">nada se cobra antes de 90 dias</mark> da data da lei ou do decreto (p. 8).
-
-| IPI | Regra |
-| --- | --- |
-| Anterioridade do exercício | **Excepcionado** |
-| Noventena | **Aplica-se** |
-
-- "Instituir" ainda faz sentido para o IPI: a União pode criar **nova hipótese de incidência**, desde que dentro dos contornos de fato gerador, base de cálculo e contribuintes do CTN (CF, art. 146, III, "a"), e cobrá-la no mesmo exercício, respeitados os 90 dias (p. 7–8).
-- ⚠️ <mark class="prova" style="background:rgba(0,170,170,0.28)">A **redução** de alíquota vale de imediato: a noventena protege contra aumento repentino</mark>, não contra benefício (p. 8).
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: o texto do art. 150, § 1º, e as duas listas de exceção; lá está a pegadinha de que o IPI só aparece na lista da anterioridade anual, não na da noventena.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q46 (gab. E · oficial)
-> **Trecho usado:** "A redução de alíquota vale de imediato: a noventena protege contra aumento repentino…"
-> **Como cobrou:** exceção — CF arts. 150, § 1º e 153, § 1º: redução de alíquota do IPI por decreto produz efeitos imediatos
-> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q46]]
-
-### IPI: seletividade e não cumulatividade
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Seletividade** (CF, art. 153, § 3º, I; CTN, art. 48): o IPI <mark>será</mark> <mark style="background:rgba(255,0,0,0.25)">seletivo em função da</mark> **essencialidade** do produto. Como imposto real ignora a pessoa do contribuinte, a seletividade corrige a distorção, tributando mais o supérfluo e menos o essencial, e liga-se à **capacidade contributiva**; é também o canal da extrafiscalidade (ex. do PDF: cigarros chegam a 300%) (p. 8–9).
-- **Não cumulatividade** (CF, art. 153, § 3º, II): compensa-se o que é devido em cada operação com o montante cobrado nas anteriores, evitando o **efeito cascata** (p. 10).
-- Mecânica: a aquisição de produto tributado gera **crédito** no livro fiscal; a saída do produto industrializado gera **débito**; no fim do período, confrontam-se os dois e recolhe-se o saldo devedor. <mark>Saldo credor passa para os períodos seguintes</mark> (CTN, art. 49, parágrafo único) (p. 11).
-- Seletividade e não cumulatividade já existiam antes da CF/88 (EC 18/1965 e Lei 4.502/1964) (p. 9–10). Isonomia, não confisco e irretroatividade valem para o IPI como para qualquer tributo (p. 12).
-
-> [!quote]- Texto literal: CTN, arts. 48 e 49, parágrafo único; CF, art. 153, § 3º, II (PDF, p. 9–11)
-> Art. 48. O imposto é seletivo em função da essencialidade dos produtos.
->
-> Art. 49: (...) Parágrafo único. O saldo verificado, em determinado período, em favor do contribuinte <mark style="background:rgba(255,0,0,0.25)">transfere-se para o período ou períodos seguintes</mark>.
->
-> CF, art. 153, § 3º - O imposto previsto no inciso IV (IPI): (...) II - será não-cumulativo, compensando-se o que for devido em cada operação com o montante cobrado nas anteriores;
-
-> [!tip]- Lupa: débito menos crédito
-> **A ideia em uma frase:** cada elo da cadeia paga o IPI só sobre o que acrescentou, e no fim o total é o mesmo que uma única incidência sobre o preço final.
-> **Passo a passo (exemplo do PDF, p. 10–11, alíquota de 10%):**
->
-> | Etapa | Preço | Débito | Crédito | A recolher |
-> | --- | --- | --- | --- | --- |
-> | Indústria de peças → indústria de motos | R$ 1.500 | R$ 150 | — | R$ 150 |
-> | Indústria de motos → concessionária | R$ 2.500 | R$ 250 | R$ 150 | R$ 100 |
-> | **Total recolhido** | | | | **R$ 250** (= 10% × R$ 2.500) |
->
-> Se fosse cumulativo, seriam R$ 150 + R$ 250 = R$ 400. A concessionária não paga IPI porque não industrializa; o ônus chega ao consumidor no preço.
-> **O erro clássico:** a banca afirma que o IPI "será cumulativo" ou que o saldo credor se perde no período; também troca o "será seletivo" do IPI pelo "poderá ser seletivo" do ICMS.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: o art. 153, § 3º, inteiro e o confronto IPI × ICMS na seletividade.
-
-### IPI: imunidades objetivas (RIPI, art. 18)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Não incidência pode vir de três modos** (p. 13):
-  1. a União **não usa** toda a competência (ex.: moedas não são tributadas, embora industrializadas);
-  2. a União **não tem** competência (ex.: petróleo bruto não é industrializado);
-  3. a **CF proíbe** (ex.: ouro ativo financeiro). Só este terceiro modo é <mark>imunidade</mark>: não incidência constitucionalmente qualificada.
-- Imunidade pode ser **incondicionada** (livros, jornais, periódicos) ou **condicionada** (papel, só se destinado à impressão deles) (p. 13).
-- ⚠️ Imunidade condicionada à destinação e produto desviado: o responsável paga <mark>imposto e penalidade, como se a imunidade não existisse</mark> (RIPI, art. 18, § 4º) (p. 13).
-- ⚠️ Produto imune <mark>não dispensa a nota fiscal</mark> (RIPI, art. 407): a obrigação acessória subsiste em qualquer imunidade (p. 13).
-- **Rol do RIPI, art. 18** (todos com base na CF) (p. 14–15):
-  - **livros, jornais, periódicos e o papel** destinado à impressão. A RFB pode fixar obrigações acessórias para quem opera com papel imune (§ 1º), na prática o **Registro Especial de Controle de Papel Imune (REGPI)**, hoje pela IN RFB 2.217/2024. A imunidade do papel **cessa** se for consumido ou usado em finalidade diversa ou achado em poder de quem não seja fabricante, importador, distribuidor, empresa jornalística ou editora (art. 20);
-  - **produtos industrializados destinados ao exterior** (ver heading seguinte);
-  - **ouro** definido em lei como **ativo financeiro ou instrumento cambial**: só incide IOF. O ouro mercadoria (anel, pulseira) paga IPI normalmente;
-  - **energia elétrica, derivados de petróleo, combustíveis e minerais do País** (CF, art. 155, § 3º). Depois da EC 132/2023, o § 3º admite ICMS, II, IE e IBS sobre energia e telecomunicações e também o Imposto Seletivo sobre derivados, combustíveis e minerais; o IPI não está entre as exceções. **Derivados de petróleo** = produtos do **refino**, classificados como **hidrocarbonetos** (§ 3º). A imunidade é de **impostos**: outras espécies tributárias podem incidir.
-
-> [!quote]- Texto literal: RIPI, arts. 18 e 20 (Planalto, vigente)
-> Art. 18. São imunes da incidência do imposto:
->
-> I - os livros, jornais, periódicos e o papel destinado à sua impressão (Constituição Federal, art. 150, inciso VI, alínea "d");
->
-> II - os produtos industrializados destinados ao exterior (Constituição Federal, art. 153, § 3º, inciso III);
->
-> III - o ouro, quando definido em lei como ativo financeiro ou instrumento cambial (Constituição Federal, art. 153, § 5º); e
->
-> IV - a energia elétrica, derivados de petróleo, combustíveis e minerais do País (Constituição Federal, art. 155, § 3º).
->
-> § 1º A Secretaria da Receita Federal do Brasil poderá estabelecer obrigações acessórias específicas a serem observadas pelas firmas ou estabelecimentos que realizarem operações com o papel referido no inciso I, bem como para a comprovação a que se refere o § 2º, inclusive quanto ao trânsito, dentro do território nacional, do produto a ser exportado (Lei nº 9.779, de 1999, art. 16).
->
-> § 2º Na hipótese do inciso II, a destinação do produto ao exterior será comprovada com a sua saída do território nacional.
->
-> § 3º Para fins do disposto no inciso IV, entende-se como derivados do petróleo os produtos decorrentes da transformação do petróleo, por meio de conjunto de processos genericamente denominado refino ou refinação, classificados quimicamente como hidrocarbonetos (Lei nº 9.478, de 6 de agosto de 1997, art. 6º, incisos III e V).
->
-> § 4º Se a imunidade estiver condicionada à destinação do produto, e a este for dado destino diverso, ficará o responsável pelo fato sujeito ao pagamento do imposto e da penalidade cabível, como se a imunidade não existisse (Lei nº 4.502, de 1964, art. 9º, § 1º, e Lei nº 9.532, de 1997, art. 37, inciso II).
->
-> Art. 20. Cessará a imunidade do papel destinado à impressão de livros, jornais e periódicos quando este for consumido ou utilizado em finalidade diversa da prevista no inciso I do art. 18, ou encontrado em poder de pessoa que não seja fabricante, importador, ou seus estabelecimentos distribuidores, bem como que não sejam empresas jornalísticas ou editoras (Lei nº 9.532, de 1997, art. 40).
-
-> [!quote]- Texto literal: RIPI, art. 407, I (Planalto, vigente)
-> Art. 407. A nota fiscal, modelos 1 ou 1-A, será emitida:
->
-> I - na saída de produto tributado, mesmo que isento ou de alíquota zero, ou quando imune, do estabelecimento industrial, ou equiparado a industrial, ou ainda de estabelecimento comercial atacadista;
-
-> [!tip]- Lupa: imune, fora do campo e isento
-> **A ideia em uma frase:** "não paga IPI" pode ter três causas diferentes, e a banca cobra justamente qual delas é.
-> **Passo a passo:** (1) a CF proíbe? Imunidade (livro, exportação, ouro ativo financeiro, energia e combustíveis). (2) Não é produto industrializado, ou a União não quis tributar? Não incidência pura, que na TIPI aparece como **NT** (p. 13 e 27–28). (3) A lei dispensa o pagamento de um fato gerador que ocorreu? Isenção, exclusão do crédito. Exemplos do PDF: moeda (União não usou a competência), petróleo bruto (sem competência, não industrializado), ouro ativo financeiro (imune).
-> **O erro clássico:** chamar de imunidade qualquer não incidência; dizer que a imunidade do papel é incondicionada; dizer que produto imune dispensa nota fiscal; ou que a imunidade dos combustíveis afasta também taxas e contribuições.
-
-> [!info]- Ponte
-> - [[P2 - Legislação Aduaneira#IPI na importação: isenções, imunidade e suspensão (RA, arts. 243 a 247)]]: as mesmas imunidades vistas do lado da importação.
-> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: a isenção como exclusão do crédito, que a separa da imunidade.
-
-### IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- A imunidade dos produtos destinados ao exterior (CF, art. 153, § 3º, III) quer estimular a exportação. Para evitar que o produto saia imune e fique no País, a destinação ao exterior se <mark>comprova com a saída do território nacional</mark> (art. 18, § 2º), e a RFB pode fixar obrigações acessórias, inclusive sobre o **trânsito interno** do produto a exportar (§ 1º) (p. 15).
-- **Exportação sem saída (art. 19):** produz todos os efeitos fiscais e cambiais só se o pagamento for em **moeda nacional ou estrangeira de livre conversibilidade** e a venda for para (p. 16):
-  1. empresa sediada no exterior, para uso **exclusivo em pesquisa ou lavra de petróleo e gás natural**, <mark style="background:rgba(255,0,0,0.25)">ainda que usado por terceiro sediado no País</mark>;
-  2. empresa sediada no exterior, para ser **totalmente incorporado a produto final exportado para o Brasil**;
-  3. **governo estrangeiro ou organismo internacional** <mark style="background:rgba(255,0,0,0.25)">de que o Brasil seja membro</mark>, para entrega no País à ordem do comprador.
-- **Outras exportações sem saída (art. 19, § 3º)**, às quais se aplica o regime do pagamento a prazo do § 2º (p. 16–17): produto (I) totalmente incorporado a **bem no País de propriedade do comprador estrangeiro**, inclusive em admissão temporária sob responsabilidade de terceiro; (II) entregue a **órgão público** (direta, autárquica ou fundacional, de qualquer ente) por **licitação internacional**; (III) entregue em consignação a empresa de **loja franca**; (IV) entregue no País: (a) a **subsidiária ou coligada**, como **brinde** a fornecedores e clientes; (b) a terceiro, em **substituição de produto exportado defeituoso**; (c) a **missão diplomática**, repartição consular permanente ou organismo internacional, ou a integrante estrangeiro; (d) para incorporação a **plataforma de petróleo e gás** <mark style="background:rgba(255,0,0,0.25)">contratada por empresa do exterior</mark>; (e) para incorporação a produto **aeronáutico** industrializado no País por encomenda de empresa estrangeira; (f) em **admissão temporária de aeronaves**, por conta do comprador estrangeiro; (g) ao **Ministério da Defesa**, para produto de defesa nacional decorrente de acordo internacional. Fio comum: sempre há um elemento estrangeiro (p. 17).
-- **Pagamento a prazo** (art. 19, § 2º): os efeitos fiscais e cambiais nascem na **contratação**, <mark>sob condição resolutória</mark>, e se aperfeiçoam com o recebimento integral; sem pagamento, os efeitos se desfazem desde a origem (p. 17).
-- **Por conta e ordem (art. 19-A):** para efeitos fiscais, considera-se exportador o **<mark style="background:rgba(255,0,0,0.25)">produtor ou revendedor contratante</mark>**, como se a mercadoria saísse dele imune, desde que a exportação ocorra em <mark style="background:rgba(255,0,0,0.25)">30 dias da contratação</mark> da exportadora por conta e ordem. Data da exportação = data da **declaração de exportação** <mark style="background:rgba(255,0,0,0.25)">apresentada pela exportadora</mark> (p. 15).
-
-> [!quote]- Texto literal: RIPI, arts. 19 e 19-A (Planalto, vigente)
-> Art. 19. A exportação de produtos nacionais sem que tenha ocorrido a sua saída do território brasileiro somente será admitida, com a produção de todos os efeitos fiscais e cambiais, quando o pagamento for efetivado em moeda nacional ou estrangeira de livre conversibilidade e a venda for realizada para (Lei nº 9.826, de 23 de agosto de 1999, art. 6º): (Redação dada pelo Decreto nº 10.668, de 2021)
->
-> I - empresa sediada no exterior, para ser utilizado exclusivamente nas atividades de pesquisa ou lavra de jazidas de petróleo e de gás natural, conforme definidas na Lei nº 9.478, de 1997, ainda que a utilização se faça por terceiro sediado no País;
->
-> II - empresa sediada no exterior, para ser totalmente incorporado a produto final exportado para o Brasil; e
->
-> III - órgão ou entidade de governo estrangeiro ou organismo internacional de que o Brasil seja membro, para ser entregue, no País, à ordem do comprador.
->
-> § 1º As operações previstas neste artigo estarão sujeitas ao cumprimento de obrigações e formalidades de natureza administrativa e fiscal, conforme estabelecido pela Secretaria da Receita Federal do Brasil (Lei nº 9.826, de 1999, art. 6º, § 1º).
->
-> § 2º Nas operações de exportação de que trata o caput, com pagamento a prazo, os efeitos fiscais e cambiais, caso reconhecidos pela legislação vigente, serão produzidos no momento da contratação, sob condição resolutória, aperfeiçoando-se pelo recebimento integral em moeda nacional ou estrangeira de livre conversibilidade (Lei nº 10.833, de 2003, art. 61). (Redação dada pelo Decreto nº 10.668, de 2021)
->
-> § 3º O disposto no § 2º aplica-se também ao produto exportado sem saída do território nacional, na forma disciplinada pela Secretaria Especial da Receita Federal do Brasil do Ministério da Economia, para ser (Lei nº 10.833, de 2003, art. 61, parágrafo único): (Redação dada pelo Decreto nº 10.668, de 2021)
->
-> I - totalmente incorporado a bem que se encontre no País, de propriedade do comprador estrangeiro, inclusive em regime de admissão temporária sob a responsabilidade de terceiro;
->
-> II - entregue a órgão da administração direta, autárquica ou fundacional da União, dos Estados, do Distrito Federal ou dos Municípios, em cumprimento de contrato decorrente de licitação internacional;
->
-> III - entregue, em consignação, a empresa nacional autorizada a operar o regime de loja franca; ou (Redação dada pelo Decreto nº 10.668, de 2021)
->
-> IV - entregue no País: (Redação dada pelo Decreto nº 10.668, de 2021)
->
-> a) a subsidiária ou coligada, para distribuição sob a forma de brinde a fornecedores e clientes;
->
-> b) a terceiro, em substituição de produto anteriormente exportado e que tenha se mostrado, após o despacho aduaneiro de importação, defeituoso ou imprestável para o fim a que se destinava;
->
-> c) a missão diplomática, repartição consular de caráter permanente ou organismo internacional de que a República Federativa do Brasil seja membro, ou a seu integrante, estrangeiro;
->
-> d) para ser incorporado a plataforma destinada à pesquisa e à lavra de jazidas de petróleo e gás natural em construção ou conversão contratada por empresa sediada no exterior, ou a seus módulos;
->
-> e) para ser incorporado a produto do setor aeronáutico industrializado no território nacional, na hipótese de industrialização por encomenda de empresa estrangeira do bem a ser incorporado;
->
-> f) em regime de admissão temporária, por conta do comprador estrangeiro, sob a responsabilidade de terceiro, no caso de aeronaves; ou
->
-> g) a órgão do Ministério da Defesa, para ser incorporado a produto de interesse da defesa nacional em construção ou fabricação no território nacional, em decorrência de acordo internacional firmado pela República Federativa do Brasil.
->
-> Art. 19-A. Na hipótese de exportação por conta e ordem, considera-se, para efeitos fiscais, que a mercadoria foi exportada pelo produtor ou revendedor contratante da exportação por conta e ordem (Medida Provisória nº 2.158-35, de 2001, art. 81-A, caput). (Incluído pelo Decreto nº 10.668, de 2021)
->
-> § 1º A exportação da mercadoria deverá ocorrer no prazo de trinta dias, contado da data da contratação da pessoa jurídica exportadora por conta e ordem (Medida Provisória nº 2.158-35, de 2001, art. 81-A, § 1º).
->
-> § 2º Considera-se data da exportação a data da apresentação da declaração de exportação pela pessoa jurídica exportadora por conta e ordem (Medida Provisória nº 2.158-35, de 2001, art. 81-A, § 2º).
->
-> § 3º Não se considera exportação por conta e ordem de terceiro a operação de venda de mercadorias para pessoa jurídica exportadora (Medida Provisória nº 2.158-35, de 2001, art. 81-A, § 4º).
->
-> § 4º A Secretaria Especial da Receita Federal do Brasil do Ministério da Economia poderá estabelecer requisitos e condições para a atuação de pessoa jurídica exportadora por conta e ordem de terceiro (Medida Provisória nº 2.158-35, de 2001, art. 80, caput, inciso I).
-
-> [!warning]- Divergência PDF × Planalto
-> O PDF (p. 16) põe as hipóteses do § 3º como "também alcançado pela imunidade", mas o § 3º, na redação vigente, diz que se aplica a elas o regime do **pagamento a prazo** do § 2º; o PDF também omite o § 3º do art. 19-A (venda a pessoa jurídica exportadora **não** é exportação por conta e ordem). Fica valendo o texto do Planalto acima.
-
-> [!tip]- Lupa: os dois róis de exportação sem saída
-> **A ideia em uma frase:** o produto não cruza a fronteira, mas a operação tem um pé no exterior (comprador, destino ou contrato estrangeiro), e por isso é tratada como exportação.
-> **Passo a passo:** (1) a venda é para **empresa no exterior** (petróleo e gás, ou incorporação a produto final exportado ao Brasil) ou para **governo estrangeiro/organismo internacional**, com pagamento em moeda conversível? É o caput do art. 19. (2) O produto vai para bem do comprador estrangeiro no País, licitação internacional, loja franca, brinde de coligada, reposição de defeituoso, missão diplomática, plataforma, aeronáutico, admissão temporária de aeronave ou Defesa? É o § 3º. (3) Pagamento a prazo? Efeitos desde a contratação, sob condição resolutória.
-> **O erro clássico:** trocar "condição resolutória" por "suspensiva"; dizer que o prazo do conta e ordem é contado da saída ou da emissão da nota (é da **contratação** da exportadora); ou tratar a venda a uma trading como conta e ordem (art. 19-A, § 3º). Na prova, compare com o rol da LC 214, art. 81, que é parecido mas não igual.
-
-> [!info]- Ponte
-> - [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]]: o rol de exportação sem saída da LC 214, art. 81, para IBS e CBS.
-
-### IPI: imunidades subjetivas e contribuinte de fato
-- [ ] status [dom:: 0] [peso:: 2]
-
-- A CF, art. 150, VI, "a", "b" e "c", imuniza os entes políticos (com autarquias e fundações públicas: **recíproca**), os **templos** e os partidos, sindicatos de trabalhadores e instituições de educação e assistência social sem fins lucrativos, mas só quanto a **patrimônio, renda e serviços** (p. 17).
-- Na **compra no mercado interno**, <mark>não há imunidade</mark>: a entidade é só **contribuinte de fato**, sem relação jurídica com a União; o contribuinte de direito é o industrial (p. 17–18).
-- Na **importação**, <mark>há imunidade de IPI e II</mark> para os entes, autarquias e fundações, partidos, sindicatos e instituições de educação e assistência social (posição atual do STF): <mark style="background:rgba(255,0,0,0.25)">quem importa é ao mesmo tempo contribuinte de direito e de fato</mark> (p. 18).
-- **Tema 336 do STF:** entidade religiosa pode ser caracterizada como instituição de assistência social e, assim, ter imunidade também sobre os impostos na **importação** de bens usados em seus objetivos estatutários (p. 18).
-
-> [!quote]- Texto literal: Tema 336 do STF (PDF, p. 18)
-> As entidades religiosas podem se caracterizar como instituições de assistência social a fim de se beneficiarem da imunidade tributária prevista no art. 150, VI, c, da Constituição, que abrangerá não só os impostos sobre o seu patrimônio, renda e serviços, mas também os impostos sobre a importação de bens a serem utilizados na consecução de seus objetivos estatutários.
-
-> [!tip]- Lupa: contribuinte de direito × de fato
-> **A ideia em uma frase:** a imunidade subjetiva protege quem é **devedor legal** do imposto, não quem só paga o preço com o imposto embutido.
-> **Passo a passo:** (1) quem é o contribuinte de direito na operação? No mercado interno, o industrial que dá saída ao produto; na importação, o importador. (2) A entidade imune é esse contribuinte de direito? Se sim (importação), a imunidade alcança o IPI. Se não (compra de um fabricante nacional), não alcança. Exemplo ilustrativo (sem lastro): um município que compra computadores de uma fábrica em São Paulo paga o preço com IPI embutido; o mesmo município importando os computadores diretamente fica imune ao IPI e ao II.
-> **O erro clássico:** afirmar que a imunidade recíproca alcança o IPI em toda compra do ente; ou o contrário, negar a imunidade na importação feita pela própria entidade.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: a Súmula STF 591 (a imunidade do comprador não se estende ao produtor, contribuinte do IPI) testa exatamente esta regra.
-> - [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]: o Tema 336 (RE 630.790) já registrado no Tributário.
-
-### IPI: industrialização e suas modalidades (CTN, art. 46, p. u.; RIPI, arts. 3º, 4º e 6º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **CTN, art. 46, parágrafo único:** industrializado é o produto submetido a qualquer operação que lhe <mark>modifique a natureza ou a finalidade, ou o aperfeiçoe para o consumo</mark> (p. 19).
-- **RIPI, art. 3º:** produto industrializado resulta de operação de industrialização <mark>ainda que incompleta, parcial ou intermediária</mark> (p. 19).
-- **RIPI, art. 4º:** industrialização é qualquer operação que modifique **natureza, funcionamento, acabamento, apresentação ou finalidade** do produto, ou o aperfeiçoe para consumo. ⚠️ São <mark>irrelevantes o processo utilizado e a localização e as condições das instalações e equipamentos</mark> (parágrafo único): importa o que foi feito, não como (p. 19).
-- Para prova, valem as cinco modalidades do RIPI; se a questão citar a doutrina de que o rol não é taxativo (José Eduardo Soares de Melo), pode ser considerada correta (p. 19).
-
-| Modalidade | O que é | Exemplo do PDF |
-| --- | --- | --- |
-| **Transformação** | sobre matéria-prima ou produto intermediário, gera **espécie nova** | fabricação de picolés (p. 20) |
-| **Beneficiamento** | modifica, aperfeiçoa ou altera funcionamento, utilização, acabamento ou aparência; **mesmo produto** | refinação de açúcar (p. 20) |
-| **Montagem** | reúne produtos, peças ou partes e resulta **novo produto ou unidade autônoma**, <mark>ainda que sob a mesma classificação fiscal</mark> | peças → telefone celular (p. 20–21) |
-| **Acondicionamento / reacondicionamento** | altera a apresentação pela colocação ou substituição de **embalagem**, salvo embalagem só de transporte | engarrafar vinho ou água; trocar saco de 25 kg de farinha por pacotes de 1 kg (p. 21) |
-| **Renovação / recondicionamento** | sobre produto **usado** ou resto de produto deteriorado, renova ou restaura para uso | reparo de motor com troca de peças gastas (p. 22) |
-
-- **Acondicionamento para transporte × para apresentação (RIPI, art. 6º)** (p. 21–22):
-  - para **transporte** = o que se destina precipuamente a isso, e **não é industrialização**. Exige, <mark>cumulativamente</mark>: (1) caixas, caixotes, engradados, barricas, latas, tambores, sacos, embrulhos e semelhantes, **sem acabamento e rotulagem promocional** e sem valorizar o produto pelo material, acabamento ou utilidade adicional; e (2) capacidade **acima de 20 kg** ou superior à que o produto é comumente vendido no varejo;
-  - para **apresentação** = o residual, tudo que não é de transporte, e **é industrialização**;
-  - não é acondicionamento de apresentação quando embalagem e rótulo só atendem a **exigências técnicas** de lei ou ato administrativo (ex. do PDF: produtos para laboratórios médicos) (§ 2º);
-  - acondicionamento é <mark>irrelevante</mark> quando a incidência depende do **peso da unidade** (§ 3º).
-- Ex. do PDF (p. 21): o distribuidor que reembala salgadinhos de sacos de 10 kg em saquinhos de 50 g **industrializa**; colocar os saquinhos em caixas descartadas no supermercado é só transporte.
-
-> [!quote]- Texto literal: CTN, art. 46, parágrafo único (PDF, p. 19)
-> Considera-se industrializado o produto que tenha sido submetido a qualquer operação que lhe modifique a natureza ou a finalidade, ou o aperfeiçoe para o consumo.
-
-> [!quote]- Texto literal: RIPI, arts. 3º, 4º e 6º (Planalto, vigente)
-> Art. 3º Produto industrializado é o resultante de qualquer operação definida neste Regulamento como industrialização, mesmo incompleta, parcial ou intermediária (Lei nº 5.172, de 25 de outubro de 1966, art. 46, parágrafo único, e Lei nº 4.502, de 1964, art. 3º).
->
-> Art. 4º Caracteriza industrialização qualquer operação que modifique a natureza, o funcionamento, o acabamento, a apresentação ou a finalidade do produto, ou o aperfeiçoe para consumo, tal como (Lei nº 5.172, de 1966, art. 46, parágrafo único, e Lei nº 4.502, de 1964, art. 3º, parágrafo único):
->
-> I - a que, exercida sobre matérias-primas ou produtos intermediários, importe na obtenção de espécie nova (transformação);
->
-> II - a que importe em modificar, aperfeiçoar ou, de qualquer forma, alterar o funcionamento, a utilização, o acabamento ou a aparência do produto (beneficiamento);
->
-> III - a que consista na reunião de produtos, peças ou partes e de que resulte um novo produto ou unidade autônoma, ainda que sob a mesma classificação fiscal (montagem);
->
-> IV - a que importe em alterar a apresentação do produto, pela colocação da embalagem, ainda que em substituição da original, salvo quando a embalagem colocada se destine apenas ao transporte da mercadoria (acondicionamento ou reacondicionamento); ou
->
-> V - a que, exercida sobre produto usado ou parte remanescente de produto deteriorado ou inutilizado, renove ou restaure o produto para utilização (renovação ou recondicionamento).
->
-> Parágrafo único. São irrelevantes, para caracterizar a operação como industrialização, o processo utilizado para obtenção do produto e a localização e condições das instalações ou equipamentos empregados.
->
-> Art. 6º Quando a incidência do imposto estiver condicionada à forma de embalagem do produto, entender-se-á (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso II):
->
-> I - como acondicionamento para transporte, o que se destinar precipuamente a tal fim; e
->
-> II - como acondicionamento de apresentação, o que não estiver compreendido no inciso I.
->
-> § 1º Para os efeitos do inciso I do caput, o acondicionamento deverá atender, cumulativamente, às seguintes condições:
->
-> I - ser feito em caixas, caixotes, engradados, barricas, latas, tambores, sacos, embrulhos e semelhantes, sem acabamento e rotulagem de função promocional e que não objetive valorizar o produto em razão da qualidade do material nele empregado, da perfeição do seu acabamento ou da sua utilidade adicional; e
->
-> II - ter capacidade acima de vinte quilos ou superior àquela em que o produto é comumente vendido, no varejo, aos consumidores.
->
-> § 2º Não se aplica o disposto no inciso II do caput aos casos em que a natureza do acondicionamento e as características do rótulo atendam, apenas, a exigências técnicas ou outras constantes de leis e de atos administrativos.
->
-> § 3º O acondicionamento do produto, ou a sua forma de apresentação, será irrelevante quando a incidência do imposto estiver condicionada ao peso de sua unidade.
->
-> § 4º Para os produtos relacionados na Subposição 2401.20 da TIPI, a incidência do imposto independe da forma de apresentação, acondicionamento, estado ou peso do produto (Lei nº 10.865, de 30 de abril de 2004, art. 41, § 1º).
-
-> [!tip]- Lupa: qual das cinco é?
-> **A ideia em uma frase:** a pergunta-chave é o que aconteceu com o produto depois da operação: virou outra coisa, ficou melhor, foi juntado, ganhou embalagem de venda ou voltou a funcionar.
-> **Passo a passo:** (1) surgiu **espécie nova** a partir de insumos? Transformação. (2) É o **mesmo** produto, com aparência, acabamento ou funcionamento alterados? Beneficiamento. (3) Partes reunidas viraram **unidade autônoma**, mesmo com a classificação de uma das partes? Montagem. (4) Só mudou a **embalagem**? Veja se é de transporte (caixa sem acabamento, mais de 20 kg ou maior que a unidade de varejo, as duas condições juntas) ou de apresentação. (5) Era **usado ou deteriorado** e voltou a servir? Renovação.
-> **O erro clássico:** a banca diz que a montagem exige classificação fiscal **diferente** das partes (não exige); que a industrialização tem de ser **completa** (pode ser parcial ou intermediária); que importa o **local** ou o equipamento (é irrelevante); ou que toda colocação de embalagem é industrialização (a de transporte não é).
-
-> [!info]- Ponte
-> - [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: o mesmo conceito de produto industrializado, do lado da importação.
-
-### IPI: exclusões do conceito de industrialização (RIPI, arts. 5º e 7º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- Sem industrialização não há estabelecimento industrial nem contribuinte do IPI (p. 22). O art. 5º lista **15 operações que não são industrialização**:
-
-| Inciso | Operação | Condição que a banca troca |
-| --- | --- | --- |
-| I | preparo de **produtos alimentares** **sem embalagem de apresentação**: (a) em residência, restaurante, bar, sorveteria, confeitaria, padaria, quitanda e semelhantes; (b) em cozinha industrial | (a) <mark>venda direta a consumidor</mark>; (b) venda direta a PJ e entidades para consumo de funcionários, empregados ou dirigentes. Com embalagem de apresentação ou para **revenda**, industrializa (p. 22–23) |
-| II | preparo de **refrigerante** a partir de extrato concentrado, em máquina (o *post mix*), em restaurante, bar e similares | <mark>venda direta a consumidor</mark> (p. 23) |
-| III | **artesanato** | trabalho manual de pessoa natural, **sem terceiros assalariados**, vendido ao consumidor direto ou por entidade do artesão (art. 7º, I) (p. 23) |
-| IV | confecção de **vestuário** em oficina ou na residência | <mark>por encomenda direta</mark> do consumidor ou usuário (p. 23) |
-| V | preparo de **qualquer produto** em oficina ou na residência | por encomenda direta **e** com **trabalho profissional preponderante** (p. 23–24) |
-| VI | **manipulação em farmácia** de medicamentos oficinais e magistrais | venda direta a consumidor **e** <mark>mediante receita médica</mark> (p. 24) |
-| VII | **moagem de café torrado** | por **varejista**, como <mark>atividade acessória</mark>; como atividade principal, industrializa (p. 24) |
-| VIII | reunião de produtos, peças ou partes **fora do estabelecimento industrial** que resulte em **edificação**, **instalação** (oleodutos, usinas, telecomunicações, redes de energia) ou **fixação de complexo industrial ao solo** | ⚠️ as peças e partes usadas continuam tributadas (p. u.) (p. 24) |
-| IX | **montagem de óculos** | <mark>mediante receita médica</mark>; fabricar as partes e peças dos óculos é industrialização (p. 24–25) |
-| X | **cestas de natal** e semelhantes com produtos dos **Capítulos 16 a 22** da TIPI (alimentos e bebidas) | produtos <mark>adquiridos de terceiros</mark> (p. 25) |
-| XI | **conserto, restauração e recondicionamento** de produtos usados, e as peças feitas para isso | para **uso da própria executora** ou por encomenda de **terceiro que não comercia** o produto (p. 25–26) |
-| XII | **reparo** de produto com **defeito de fabricação**, inclusive troca de peças | **gratuito**, por **garantia do fabricante**, ainda que feito por concessionário ou representante (p. 26) |
-| XIII | **restauração de sacos usados** | processo **rudimentar**, ainda que com máquina de costura (p. 26) |
-| XIV | **mistura de tintas** entre si ou com pigmentos | sob encomenda do consumidor, em **varejista**, máquina automática ou manual, e fabricante e varejista <mark>não interdependentes</mark> (controladora, controlada ou coligadas) (p. 26) |
-| XV | operação que resulta em **tabaco destalado** (Subposição 2401.20 da TIPI) | feita por **produtor rural pessoa física** (p. 26) |
-
-- **Art. 7º, II** (incisos IV e V): **oficina** = no máximo <mark>5 operários</mark> e, se usar força motriz, potência de até <mark>5 kW</mark>; **trabalho preponderante** = mão de obra que forma <mark>pelo menos 60%</mark> do valor do produto (p. 24).
-
-> [!quote]- Texto literal: RIPI, arts. 5º e 7º (Planalto, vigente)
-> Art. 5º Não se considera industrialização:
->
-> I - o preparo de produtos alimentares, não acondicionados em embalagem de apresentação:
->
-> a) na residência do preparador ou em restaurantes, bares, sorveterias, confeitarias, padarias, quitandas e semelhantes, desde que os produtos se destinem a venda direta a consumidor; ou
->
-> b) em cozinhas industriais, quando destinados a venda direta a pessoas jurídicas e a outras entidades, para consumo de seus funcionários, empregados ou dirigentes;
->
-> II - o preparo de refrigerantes, à base de extrato concentrado, por meio de máquinas, automáticas ou não, em restaurantes, bares e estabelecimentos similares, para venda direta a consumidor (Decreto-Lei nº 1.686, de 26 de junho de 1979, art. 5º, § 2º);
->
-> III - a confecção ou preparo de produto de artesanato, definido no art. 7º;
->
-> IV - a confecção de vestuário, por encomenda direta do consumidor ou usuário, em oficina ou na residência do confeccionador;
->
-> V - o preparo de produto, por encomenda direta do consumidor ou usuário, na residência do preparador ou em oficina, desde que, em qualquer caso, seja preponderante o trabalho profissional;
->
-> VI - a manipulação em farmácia, para venda direta a consumidor, de medicamentos oficinais e magistrais, mediante receita médica (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso III, e Decreto-Lei nº 1.199, de 27 de dezembro de 1971, art. 5º, alteração 2ª);
->
-> VII - a moagem de café torrado, realizada por estabelecimento comercial varejista como atividade acessória (Decreto-Lei nº 400, de 30 de dezembro de 1968, art. 8º);
->
-> VIII - a operação efetuada fora do estabelecimento industrial, consistente na reunião de produtos, peças ou partes e de que resulte:
->
-> a) edificação (casas, edifícios, pontes, hangares, galpões e semelhantes, e suas coberturas);
->
-> b) instalação de oleodutos, usinas hidrelétricas, torres de refrigeração, estações e centrais telefônicas ou outros sistemas de telecomunicação e telefonia, estações, usinas e redes de distribuição de energia elétrica e semelhantes; ou
->
-> c) fixação de unidades ou complexos industriais ao solo;
->
-> IX - a montagem de óculos, mediante receita médica (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso III, e Decreto-Lei nº 1.199, de 1971, art. 5º, alteração 2ª);
->
-> X - o acondicionamento de produtos classificados nos Capítulos 16 a 22 da TIPI, adquiridos de terceiros, em embalagens confeccionadas sob a forma de cestas de natal e semelhantes (Decreto-Lei nº 400, de 1968, art. 9º);
->
-> XI - o conserto, a restauração e o recondicionamento de produtos usados, nos casos em que se destinem ao uso da própria empresa executora ou quando essas operações sejam executadas por encomenda de terceiros não estabelecidos com o comércio de tais produtos, bem como o preparo, pelo consertador, restaurador ou recondicionador, de partes ou peças empregadas exclusiva e especificamente naquelas operações (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso I);
->
-> XII - o reparo de produtos com defeito de fabricação, inclusive mediante substituição de partes e peças, quando a operação for executada gratuitamente, ainda que por concessionários ou representantes, em virtude de garantia dada pelo fabricante (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso I);
->
-> XIII - a restauração de sacos usados, executada por processo rudimentar, ainda que com emprego de máquinas de costura;
->
-> XIV - a mistura de tintas entre si, ou com concentrados de pigmentos, sob encomenda do consumidor ou usuário, realizada em estabelecimento comercial varejista, efetuada por máquina automática ou manual, desde que fabricante e varejista não sejam empresas interdependentes, controladora, controlada ou coligadas (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso IV, e Lei nº 9.493, de 10 de setembro de 1997, art. 18); e
->
-> XV - a operação de que resultem os produtos relacionados na Subposição 2401.20 da TIPI, quando exercida por produtor rural pessoa física (Lei nº 11.051, de 29 de dezembro de 2004, art. 12, e Lei nº 11.452, de 27 de fevereiro de 2007, art. 10).
->
-> Parágrafo único. O disposto no inciso VIII não exclui a incidência do imposto sobre os produtos, partes ou peças utilizados nas operações nele referidas.
->
-> Art. 7º Para os efeitos do art. 5º:
->
-> I - no caso do seu inciso III, produto de artesanato é o proveniente de trabalho manual realizado por pessoa natural, nas seguintes condições:
->
-> a) quando o trabalho não contar com o auxílio ou a participação de terceiros assalariados; e
->
-> b) quando o produto for vendido a consumidor, diretamente ou por intermédio de entidade de que o artesão faça parte ou seja assistido;
->
-> II - nos casos dos seus incisos IV e V:
->
-> a) oficina é o estabelecimento que empregar, <mark style="background:rgba(255,0,0,0.25)">no máximo, cinco operários</mark> e, quando utilizar força motriz não dispuser de potência superior a cinco quilowatts; e
->
-> b) trabalho preponderante é o que contribuir no preparo do produto, para formação de seu valor, a título de mão de obra, <mark style="background:rgba(255,0,0,0.25)">no mínimo com sessenta por cento</mark>.
-
-> [!example]- Prova anterior: RFB 2023 (FGV), Q40 (Específicos)
-> Pediu a **única** hipótese de incidência do IPI entre cinco atividades. Quatro eram exclusões literais do art. 5º: refrigerante *post mix* para venda direta (II), vestuário por encomenda em oficina (IV), manipulação em farmácia com receita (VI) e montagem de óculos com receita (IX). A certa foi a **(C)**: preparo de alimentos **em embalagem de apresentação para revenda** ao varejo, que é acondicionamento e falha nas duas condições do inciso I. Ver [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q40]].
-
-> [!tip]- Lupa: as três travas do art. 5º
-> **A ideia em uma frase:** quase toda exclusão é atividade de pequena escala voltada a um consumidor identificado; quando o produto entra em cadeia de revenda ou em embalagem de venda, volta a ser industrialização.
-> **Passo a passo:** diante da alternativa, procure as três travas: (1) **destino**: venda **direta** a consumidor, ou encomenda **direta**? Se houver revenda, cai a exclusão (I, II, IV, V, VI). (2) **requisito formal**: **receita médica** (VI e IX), **sem embalagem de apresentação** (I), **produtos de terceiros** (X), **gratuidade e garantia** (XII), **sem interdependência** (XIV), **atividade acessória** (VII). (3) **porte**: oficina de até 5 operários e 5 kW, trabalho profissional de 60% ou mais (IV e V), artesão sem assalariados (III).
-> **O erro clássico:** tirar a receita médica (farmácia ou óculos), trocar venda direta por revenda, pôr a moagem de café como atividade principal, deixar a mistura de tintas entre empresas coligadas, ou concluir que, na construção (VIII), as peças também ficam sem IPI.
-
-> [!info]- Ponte
-> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q40]]: a questão da RFB 2023 que cobrou este artigo.
-> - Heading anterior: as cinco modalidades do art. 4º, das quais estas são as exceções.
-
-### IPI: campo de incidência, NT, alíquota zero e isenção (RIPI, art. 2º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- O IPI incide sobre produtos industrializados **nacionais e estrangeiros**, observada a **TIPI** (RIPI, art. 2º). O campo de incidência abrange <mark>todos os produtos com alíquota, ainda que zero</mark>, relacionados na TIPI, **excluídos os com notação "NT"** (não tributado) (parágrafo único) (p. 27).
-- ⚠️ Produto **isento** <mark>está dentro</mark> do campo de incidência: <mark style="background:rgba(255,0,0,0.25)">o fato gerador ocorre e o crédito é excluído</mark> (p. 27).
-- **NT** marca os produtos nos três modos de não incidência (p. 27–28): a União não exerceu toda a competência (moedas), o produto não é industrializado (ex. do PDF: orquídeas) ou é imune (livros, jornais, periódicos). A TIPI se baseia na **NCM** e não foi feita só para o IPI, por isso traz até produtos não industrializados.
-- Também ficam **fora** do campo os produtos resultantes de **operações excluídas da industrialização** (art. 5º), mesmo com alíquota positiva na TIPI. Ex. do PDF: refrigerante tem alíquota positiva, mas o preparo em *post mix* em restaurante não é industrialização, logo não há IPI (p. 28).
-
-| Dentro do campo de incidência | Fora do campo de incidência |
-| --- | --- |
-| alíquota positiva | notação **NT** na TIPI |
-| alíquota **zero** | produto de operação **excluída** da industrialização (art. 5º) |
-| **isento** | |
-
-> [!quote]- Texto literal: RIPI, art. 2º (Planalto, vigente)
-> Art. 2º O imposto incide sobre produtos industrializados, nacionais e estrangeiros, obedecidas as especificações constantes da Tabela de Incidência do Imposto sobre Produtos Industrializados - TIPI (Lei nº 4.502, de 30 de novembro de 1964, art. 1º, e Decreto-Lei nº 34, de 18 de novembro de 1966, art. 1º).
->
-> Parágrafo único. O campo de incidência do imposto abrange todos os produtos com alíquota, ainda que zero, relacionados na TIPI, observadas as disposições contidas nas respectivas notas complementares, excluídos aqueles a que corresponde a notação "NT" (não tributado) (Lei nº 10.451, de 10 de maio de 2002, art. 6º).
-
-> [!tip]- Lupa: zero, isento e NT
-> **A ideia em uma frase:** alíquota zero e isenção não pagam IPI, mas continuam **dentro** do imposto; NT está **fora** dele.
-> **Passo a passo:** (1) o produto está na TIPI com percentual, inclusive 0%? Está no campo. (2) Uma lei o isenta? Continua no campo: o fato gerador ocorre e só o crédito é excluído. (3) Na TIPI aparece "NT", ou a operação está no art. 5º? Fora do campo, sem fato gerador. Consequência prática já vista: a nota fiscal é exigida mesmo para produto isento, de alíquota zero ou imune (RIPI, art. 407, I, no heading das imunidades objetivas).
-> **O erro clássico:** dizer que produto de alíquota zero ou isento está "fora do campo de incidência"; ou que basta a TIPI dar alíquota positiva para haver IPI, ignorando as exclusões do art. 5º.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: a isenção como exclusão do crédito tributário.
-> - Heading das imunidades objetivas: os três modos de não incidência que a TIPI marca como NT.
-
-> [!info]- Fonte dos headings seguintes (contribuintes e equiparados)
-> Lastro: *IPI – Parte 2* (Estratégia, Prof. Fábio Dutra, `inbox/RFB/Legislacao-Tributaria-Federal/3. IPI – Parte 2.pdf`), páginas citadas. Texto literal do RIPI conferido no Planalto em 06/12/2026, na redação vigente.
-
-### IPI: contribuintes e autonomia dos estabelecimentos (RIPI, arts. 24 e 609, IV)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- Contribuinte é o sujeito passivo direto, com relação pessoal e direta com o fato gerador (p. 3). O **RIPI, art. 24**, lista quatro:
-  1. o **importador**, quanto ao fato gerador do **desembaraço aduaneiro**;
-  2. o **industrial**, quanto à **saída** do produto que industrializar e aos demais fatos geradores de atos que praticar;
-  3. o **equiparado a industrial**, quanto à saída dos produtos e aos demais fatos geradores de atos que praticar;
-  4. quem **consumir ou usar em outra finalidade**, ou **remeter a quem não seja empresa jornalística ou editora**, o **papel imune**.
-- **Papel imune desviado** (p. 5): é contribuinte a empresa que deveria imprimir livro, jornal ou periódico e usou o papel para outro fim, ou o **fabricante, importador ou distribuidor** que o remete a empresa que não é jornalística nem editora. Se a remessa foi feita a uma editora e ela desviou, o contribuinte é a **adquirente**.
-- **Autonomia dos estabelecimentos** (art. 24, parágrafo único): <mark>cada estabelecimento é contribuinte autônomo</mark> em relação a cada fato gerador, com domicílio fiscal e obrigações acessórias próprias. Por isso a remessa da fábrica para beneficiamento em **outro estabelecimento da mesma empresa** <mark>já é fato gerador</mark>; na prática não há pagamento porque se usa a **suspensão** (p. 3–4).
-
-> [!quote]- Texto literal: RIPI, arts. 24 e 609, IV (Planalto, vigente)
-> Art. 24. São obrigados ao pagamento do imposto como contribuinte:
->
-> I - o importador, em relação ao fato gerador decorrente do desembaraço aduaneiro de produto de procedência estrangeira (Lei nº 4.502, de 1964, art. 35, inciso I, alínea "b");
->
-> II - o industrial, em relação ao fato gerador decorrente da saída de produto que industrializar em seu estabelecimento, bem como quanto aos demais fatos geradores decorrentes de atos que praticar (Lei nº 4.502, de 1964, art. 35, inciso I, alínea "a");
->
-> III - o estabelecimento equiparado a industrial, quanto ao fato gerador relativo aos produtos que dele saírem, bem como quanto aos demais fatos geradores decorrentes de atos que praticar (Lei nº 4.502, de 1964, art. 35, inciso I, alínea "a"); e
->
-> IV - os que consumirem ou utilizarem em outra finalidade, ou remeterem a pessoas que não sejam empresas jornalísticas ou editoras, o papel destinado à impressão de livros, jornais e periódicos, quando alcançado pela imunidade prevista no inciso I do art. 18 (Lei nº 9.532, de 1997, art. 40).
->
-> Parágrafo único. <mark style="background:rgba(255,0,0,0.25)">Considera-se contribuinte autônomo qualquer estabelecimento</mark> de importador, industrial ou comerciante, em relação a cada fato gerador que decorra de ato que praticar (Lei nº 5.172, de 1966, art. 51, parágrafo único).
->
-> Art. 609. (...) IV - são considerados autônomos, para efeito de cumprimento da obrigação tributária, os estabelecimentos, ainda que pertencentes a uma mesma pessoa física ou jurídica;
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Domicílio tributário (art. 127)]]: a regra geral de domicílio, que a autonomia dos estabelecimentos do IPI especializa.
-> - [[P2 - Legislação Tributária Federal#IPI: imunidades objetivas (RIPI, art. 18)]]: a imunidade do papel e a cessação do art. 20, que fazem nascer o contribuinte do inciso IV.
-
-### IPI: o importador e os seus dois fatos geradores
-- [ ] status [dom:: 0] [peso:: 2]
-
-- Importador é a **pessoa física ou jurídica** que promove a entrada da mercadoria estrangeira e registra a DI; o fato gerador é o **desembaraço aduaneiro**. <mark>Não precisa industrializar</mark>: basta que o produto importado seja industrializado (p. 4).
-- ⚠️ **RE 723.651/RS (STF, repercussão geral, fev. 2016):** <mark>incide IPI na importação de automóvel por pessoa física para uso próprio</mark>. Superou a posição anterior do STJ (operação de natureza mercantil). Fundamentos: não ofende a não cumulatividade nem gera bitributação, e preserva a **isonomia** entre o fabricante nacional e o fornecedor estrangeiro. A **modulação foi rejeitada**: a decisão alcança também as importações anteriores (p. 4).
-- O importador pode praticar **dois fatos geradores** (p. 5 e 9):
-  1. **entrada no País**: desembaraço aduaneiro, como importador (art. 24, I);
-  2. **saída do seu estabelecimento**: como **equiparado a industrial** (art. 9º, I, e art. 24, III).
-- ⚠️ <mark>Nem todo importador é equiparado</mark>: a indústria que importa uma máquina para o **ativo** <mark style="background:rgba(255,0,0,0.25)">só tem o fato gerador do desembaraço</mark> (p. 9).
-
-> [!tip]- Lupa: dois fatos geradores sem pagar duas vezes
-> **A ideia em uma frase:** o importador que revende paga IPI na entrada e na saída, mas o que pagou na entrada vira crédito na saída.
-> **Passo a passo:** (1) desembaraço: paga o IPI da importação; (2) registra esse valor como crédito; (3) na saída do produto do seu estabelecimento, como equiparado, debita o IPI sobre o preço de venda; (4) recolhe só a diferença (p. 9). Exemplo ilustrativo (sem lastro): IPI de R$ 100 no desembaraço e débito de R$ 130 na revenda dão R$ 30 a recolher na saída. Se o bem vai para o ativo imobilizado do importador, não há saída e não há o segundo fato gerador.
-> **O erro clássico:** dizer que pessoa física que importa carro para uso próprio não paga IPI (era o STJ, foi superado); que a decisão do STF só vale para o futuro; ou que todo importador é equiparado a industrial.
-
-> [!info]- Ponte
-> - [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: o RE 723.651 e o fato gerador do desembaraço, do lado aduaneiro.
-
-### IPI: estabelecimento industrial (RIPI, arts. 8º e 609)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Estabelecimento industrial** (art. 8º) é o que executa qualquer operação de industrialização do art. 4º de que resulte <mark>produto tributado, ainda que de alíquota zero ou isento</mark>, mesmo que a industrialização seja incompleta, parcial ou intermediária (p. 5–6).
-- As expressões **"fábrica" e "fabricante"** equivalem a estabelecimento industrial (art. 609, II) (p. 6).
-- **"Estabelecimento"** é o **prédio** onde se exercem as atividades geradoras de obrigações, compreendidos <mark>unicamente</mark> as dependências internas, galpões e áreas contínuas muradas, cercadas ou isoladas de outra forma, onde normalmente se executam operações industriais, comerciais ou de outra natureza (art. 609, III) (p. 6).
-
-> [!quote]- Texto literal: RIPI, arts. 8º e 609, II e III (Planalto, vigente)
-> Art. 8º Estabelecimento industrial é o que executa qualquer das operações referidas no art. 4º, de que resulte produto tributado, ainda que de alíquota zero ou isento (Lei nº 4.502, de 1964, art. 3º).
->
-> Art. 609. Na interpretação e aplicação deste Regulamento, são adotados os seguintes conceitos e definições: (...)
->
-> II - as expressões "fábrica" e "fabricante" são equivalentes a estabelecimento industrial, como definido no art. 8º;
->
-> III - a expressão "estabelecimento", em sua delimitação, diz respeito ao prédio em que são exercidas atividades geradoras de obrigações, nele compreendidos, unicamente, as dependências internas, galpões e áreas contínuas muradas, cercadas ou por outra forma isoladas, em que sejam, normalmente, executadas operações industriais, comerciais ou de outra natureza;
-
-> [!info]- Ponte
-> - [[P2 - Legislação Tributária Federal#IPI: campo de incidência, NT, alíquota zero e isenção (RIPI, art. 2º)]]: o "produto tributado, ainda que de alíquota zero ou isento" é o produto dentro do campo de incidência.
-> - [[P2 - Legislação Tributária Federal#IPI: industrialização e suas modalidades (CTN, art. 46, p. u.; RIPI, arts. 3º, 4º e 6º)]]: as operações do art. 4º.
-
-### IPI: atacadista, varejista e bens de produção (RIPI, arts. 14 e 610)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Atacadista** (art. 14, I) é o que vende (p. 6–7):
-  - **bens de produção**, <mark>exceto a particulares</mark> em quantidade que não exceda a do seu próprio uso;
-  - **bens de consumo** em quantidade **superior** à do uso próprio do adquirente;
-  - a **revendedores**.
-- **Varejista** (art. 14, II) é o que vende **direto a consumidor**, ainda que venda por atacado **esporadicamente**: esporádicas são as vendas por atacado que, <mark>no mesmo semestre civil, não passam de 20% do total</mark> de vendas. Passou de 20%, vira atacadista (p. 7).
-- **Bens de produção** (art. 610): matérias-primas; produtos intermediários, inclusive os consumidos no processo sem integrar o produto final; embalagem e acondicionamento; **ferramentas do processo industrial, <mark>exceto as manuais</mark>**; máquinas, instrumentos, aparelhos e equipamentos (com peças e partes) do processo industrial (p. 7).
-- O ponto central: <mark>atacadista e varejista podem ser equiparados a industrial</mark> (p. 7).
-
-> [!quote]- Texto literal: RIPI, arts. 14 e 610 (Planalto, vigente)
-> Art. 14. Para os efeitos deste Regulamento, consideram-se (Lei nº 4.502, de 1964, art. 4º, § 1º, e Decreto-Lei nº 34, de 1966, art. 2º, alteração 1ª):
->
-> I - estabelecimento comercial atacadista, o que efetuar vendas:
->
-> a) de bens de produção, exceto a particulares em quantidade que não exceda a normalmente destinada ao seu próprio uso;
->
-> b) de bens de consumo, em quantidade superior àquela normalmente destinada a uso próprio do adquirente; e
->
-> c) a revendedores; e
->
-> II - estabelecimento comercial varejista, o que efetuar vendas diretas a consumidor, ainda que realize vendas por atacado esporadicamente, considerando-se esporádicas as vendas por atacado quando, no mesmo semestre civil, o seu valor não exceder a vinte por cento do total das vendas realizadas.
->
-> Art. 610. Consideram-se bens de produção (Lei nº 4.502, de 1964, art. 4º, inciso IV, e Decreto-Lei nº 34, de 1966, art. 2º, alteração 1ª):
->
-> I - as matérias-primas;
->
-> II - os produtos intermediários, inclusive os que, embora não integrando o produto final, sejam consumidos ou utilizados no processo industrial;
->
-> III - os produtos destinados a embalagem e acondicionamento;
->
-> IV - as ferramentas, empregadas no processo industrial, exceto as manuais; e
->
-> V - as máquinas, instrumentos, aparelhos e equipamentos, inclusive suas peças, partes e outros componentes, que se destinem a emprego no processo industrial.
-
-> [!tip]- Lupa: quem é atacadista
-> **A ideia em uma frase:** o que define atacadista não é o tipo de bem, é a quantidade e o destino da venda.
-> **Passo a passo:** (1) vende para **revendedor**? Atacadista. (2) Vende **bem de consumo** acima do que o comprador usa? Atacadista. (3) Vende **bem de produção**? Atacadista, salvo se vender a particular em quantidade de uso próprio. (4) Vende a consumidor e, às vezes, no atacado? Some as vendas por atacado do **semestre civil**: até 20% do total, continua varejista; acima, vira atacadista. Exemplo ilustrativo (sem lastro): loja com R$ 1 milhão de vendas no semestre e R$ 250 mil no atacado (25%) passa a ser atacadista.
-> **O erro clássico:** trocar "semestre civil" por "ano-calendário" ou "mês"; trocar 20% por outro percentual; incluir as **ferramentas manuais** entre os bens de produção.
-
-### IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- O equiparado <mark>não industrializa e mesmo assim é contribuinte</mark> (se industrializasse, seria industrial), com todas as obrigações principais e acessórias. O CTN dá base: contribuinte do IPI é "o industrial ou quem a ele a lei equiparar". A equiparação vem **da lei** (<mark style="background:rgba(255,0,0,0.25)">obrigatória, arts. 9º e 10</mark>) ou **de opção** (art. 11) (p. 8–9).
-- **Importador que dá saída aos produtos (I)** e **filial que recebe direto da repartição aduaneira (II)**: a filial da mesma firma, <mark>ainda que varejista</mark>, que recebe para comercialização os produtos importados por outro estabelecimento **diretamente da repartição que os liberou**, é equiparada quanto à saída (p. 9–10).
-- **Importação por encomenda ou por conta e ordem (IX):** o atacadista ou varejista que adquire produto estrangeiro importado por encomenda ou por sua conta e ordem, por meio de PJ importadora, é equiparado. Há **três fatos geradores**: <mark style="background:rgba(255,0,0,0.25)">desembaraço, saída do importador e saída do comerciante</mark> (p. 10).
-  - **Presume-se por conta e ordem** (§ 2º) a operação feita com **recursos do terceiro** ou em desacordo com os requisitos da RFB.
-  - **Por encomenda** (§ 3º) é a importação com **recursos próprios** da importadora, que compra no exterior para revender a **encomendante predeterminado**, participe ele ou não da compra no exterior.
-  - Diferença básica: na conta e ordem o terceiro é o **importador de fato** (os recursos são dele); na encomenda, os recursos são da importadora. Em comum: nas duas o comerciante é equiparado (p. 11).
-  - A RFB **deve** fixar requisitos para as importadoras e **pode** exigir **garantia** para entregar a mercadoria quando o valor das importações for incompatível com o capital social ou o patrimônio líquido (§ 1º) (p. 11).
-- **Encomendante no mercado interno (IV):** o comerciante cujo produto foi industrializado por outro estabelecimento da mesma firma ou de terceiro, **mediante remessa** de matérias-primas, intermediários, embalagens, recipientes, moldes, matrizes ou modelos. Também paga IPI o industrial na saída para o encomendante (p. 11).
-- **Bebidas do Capítulo 22 por encomenda (V):** mesma ideia, <mark>sem exigir remessa de insumos</mark>, e a **marca ou nome de fantasia pode ser do encomendante, de terceiro ou do próprio executor**. ⚠️ Questão que restringe a marca está errada (p. 11–12).
-
-> [!quote]- Texto literal: RIPI, art. 9º, caput, I, II, IV, V, IX e §§ 1º a 3º (Planalto, vigente)
-> Art. 9º Equiparam-se a estabelecimento industrial:
->
-> I - os estabelecimentos importadores de produtos de procedência estrangeira, que derem saída a esses produtos (Lei nº 4.502, de 1964, art. 4º, inciso I);
->
-> II - os estabelecimentos, ainda que varejistas, que receberem, para comercialização, diretamente da repartição que os liberou, produtos importados por outro estabelecimento da mesma firma;
->
-> (...)
->
-> IV - os estabelecimentos comerciais de produtos cuja industrialização tenha sido realizada por outro estabelecimento da mesma firma ou de terceiro, mediante a remessa, por eles efetuada, de matérias-primas, produtos intermediários, embalagens, recipientes, moldes, matrizes ou modelos (Lei nº 4.502, de 1964, art. 4º, inciso III, e Decreto-Lei nº 34, de 1966, art. 2º, alteração 33ª);
->
-> V - os estabelecimentos comerciais de produtos do Capítulo 22 da TIPI, cuja industrialização tenha sido encomendada a estabelecimento industrial, sob marca ou nome de fantasia de propriedade do encomendante, de terceiro ou do próprio executor da encomenda (Decreto-Lei nº 1.593, de 21 de dezembro de 1977, art. 23);
->
-> (...)
->
-> IX - os estabelecimentos, atacadistas ou varejistas, que adquirirem produtos de procedência estrangeira, importados por encomenda ou por sua conta e ordem, por intermédio de pessoa jurídica importadora (Medida Provisória nº 2.158-35, de 2001, art. 79, e Lei nº 11.281, de 20 de fevereiro de 2006, art. 13);
->
-> (...)
->
-> § 1º Nas hipóteses do inciso IX, a Secretaria da Receita Federal do Brasil (Medida Provisória nº 2.158-35, de 2001, art. 80, e Lei nº 11.281, de 2006, art. 11, § 1º):
->
-> I - deverá estabelecer requisitos e condições para a atuação de pessoa jurídica importadora:
->
-> a) por conta e ordem de terceiro; ou
->
-> b) que adquira mercadorias no exterior para revenda a encomendante predeterminado; e
->
-> II - poderá exigir prestação de garantia como condição para a entrega de mercadorias, quando o valor das importações for incompatível com o capital social ou o patrimônio líquido do importador ou encomendante predeterminado ou, no caso de importação por conta e ordem, do adquirente.
->
-> § 2º Presume-se por conta e ordem de terceiro, ressalvado o disposto no § 3º, a operação de comércio exterior realizada nas condições previstas no inciso IX:
->
-> I - mediante utilização de recursos daquele (Lei nº 10.637, de 30 dezembro de 2002, art. 27); ou
->
-> II - em desacordo com os requisitos e condições estabelecidos nos termos da alínea "b" do inciso I do § 1º (Lei nº 11.281, de 2006, art. 11, § 2º).
->
-> § 3º Considera-se promovida por encomenda, nos termos do inciso IX, não configurando importação por conta e ordem, a importação realizada com recursos próprios da pessoa jurídica importadora que adquira mercadorias no exterior para revenda a encomendante predeterminado, participando ou não o encomendante das operações comerciais relativas à aquisição dos produtos no exterior, ressalvado o disposto na alínea "b" do inciso I do § 1º (Lei nº 11.281, de 2006, art. 11, caput e § 3º, e Lei nº 11.452, de 2007, art. 18).
-
-> [!tip]- Lupa: os três fatos geradores da importação por encomenda ou conta e ordem
-> **A ideia em uma frase:** cada estabelecimento que dá saída ao produto importado, até chegar ao comerciante que vende, entra na cadeia do IPI.
-> **Passo a passo (esquema do PDF, p. 10):**
->
-> | Fato gerador | Quando | Contribuinte |
-> | --- | --- | --- |
-> | 1 | desembaraço aduaneiro | importadora (art. 24, I) |
-> | 2 | saída do estabelecimento da importadora | importadora, como equiparada (art. 9º, I) |
-> | 3 | saída do estabelecimento do comerciante | encomendante ou adquirente, como equiparado (art. 9º, IX) |
->
-> Depois, decida o tipo pela origem do dinheiro: recursos do terceiro, ou importação fora dos requisitos da RFB para encomenda → **conta e ordem**; recursos próprios da importadora, para revender a encomendante predeterminado → **encomenda**.
-> **O erro clássico:** dizer que só o atacadista é equiparado no inciso IX (o varejista também é); inverter de quem são os recursos; dizer que a RFB "deverá" exigir garantia (é "poderá"); ou restringir a marca na encomenda de bebidas.
-
-> [!info]- Ponte
-> - [[P2 - Legislação Aduaneira#Importação por conta e ordem × por encomenda]]: as duas modalidades do lado aduaneiro.
-> - [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]: a conta e ordem na **exportação**, com o prazo de 30 dias.
-
-### IPI: filial atacadista e valor tributável mínimo (RIPI, arts. 9º, III, e 195)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Inciso III:** filiais e demais estabelecimentos que comerciam produtos **importados, industrializados ou mandados industrializar por outro estabelecimento da mesma firma** são equiparados, <mark>salvo se operarem exclusivamente no varejo</mark> e não estiverem no inciso II (p. 12).
-- ⚠️ A filial **exclusivamente varejista** não se equipara, mas a que recebe **direto da repartição aduaneira** (inciso II) é equiparada mesmo sendo varejista (p. 13).
-- Para evitar a transferência por **valor simbólico** a uma filial varejista (que não recolheria IPI), existe o **valor tributável mínimo**: na remessa a outro estabelecimento da mesma empresa que opere **exclusivamente no varejo**, a base de cálculo <mark>não pode ser inferior a 90% do preço de venda aos consumidores</mark>, nem ao preço corrente no mercado atacadista da praça do remetente (art. 195, II) (p. 12–13).
-
-> [!quote]- Texto literal: RIPI, arts. 9º, III, e 195, I e II (Planalto, vigente)
-> Art. 9º (...) III - as filiais e demais estabelecimentos que exercerem o comércio de produtos importados, industrializados ou mandados industrializar por outro estabelecimento da mesma firma, salvo se aqueles operarem exclusivamente na venda a varejo e não estiverem enquadrados na hipótese do inciso II (Lei nº 4.502, de 1964, art. 4º, inciso II, e § 2º, Decreto-Lei nº 34, de 1966, art. 2º, alteração 1ª, e Lei nº 9.532, de 10 de dezembro de 1997, art. 37, inciso I);
->
-> Art. 195. O valor tributável não poderá ser inferior:
->
-> I - ao preço corrente no mercado atacadista da praça do remetente quando o produto for destinado a outro estabelecimento do próprio remetente ou a estabelecimento de firma com a qual mantenha relação de interdependência (Lei nº 4.502, de 1964, art. 15, inciso I, e Decreto-Lei nº 34, de 1966, art. 2º, alteração 5ª);
->
-> II - a noventa por cento do preço de venda aos consumidores, não inferior ao previsto no inciso I, quando o produto for remetido a outro estabelecimento da mesma empresa, desde que o destinatário opere exclusivamente na venda a varejo (Lei nº 4.502, de 1964, art. 15, inciso II, e Lei nº 9.532, de 1997, art. 37, inciso III);
-
-> [!tip]- Lupa: filial varejista, equiparada ou não
-> **A ideia em uma frase:** a filial que só vende no varejo fica fora da equiparação, e a lei compensa isso cobrando mais na remessa para ela.
-> **Passo a passo:** (1) a filial comercia produto importado, fabricado ou mandado fabricar por outro estabelecimento da mesma firma? (2) Recebeu o importado **direto da repartição aduaneira**? Equiparada (inciso II), mesmo varejista. (3) Não recebeu e é **exclusivamente varejista**? Não equiparada; a remessa para ela tem base mínima de 90% do preço ao consumidor. (4) Faz atacado? Equiparada (inciso III). Exemplo do PDF (p. 12): Alfa importa notebooks e manda para Beta, da mesma firma, revender no varejo; a remessa por preço simbólico é barrada pelo art. 195, II.
-> **O erro clássico:** dizer que toda filial que revende é equiparada; esquecer a ressalva do inciso II; ou trocar os 90% por outro percentual ou por "preço de atacado".
-
-### IPI: atacadistas equiparados por produto (RIPI, art. 9º, VI, VII, VIII e X)
-- [ ] status [dom:: 0] [peso:: 2]
-
-| Inciso | Quem é equiparado | Condição | Págs |
-| --- | --- | --- | --- |
-| VI | atacadista de **pérolas, pedras e metais preciosos** e suas obras (posições 71.01 a 71.16 da TIPI) | <mark>qualquer atacadista</mark>, <mark style="background:rgba(255,0,0,0.25)">sem exigir que seja da mesma firma</mark> | 13 |
-| VII | **atacadistas e cooperativas de produtores** que dão saída a **bebidas quentes** nacionais (posições 22.04, 22.05, 22.06 e 22.08: vinhos, vermutes, fermentadas, aguardentes, uísques, rum, vodcas, licores) | bebida em recipiente **acima do limite do varejo**, destinada a (a) industrial que a use como insumo de bebida, (b) atacadista ou cooperativa, ou (c) engarrafador | 13–14 |
-| VIII | atacadista de **produtos de beleza importados** (perfumes, maquiagem, xampus, higiene bucal), comprados de importador | <mark>3 fatos geradores</mark>: desembaraço, saída do importador e saída do atacadista | 15 |
-| X | atacadista de **automóveis** | inclusive o **fabricante** que revende automóveis de outro fabricante, ainda que do exterior (§ 4º) | 15 |
-
-- **Bebidas quentes:** o limite do varejo é o recipiente de <mark>no máximo 1 litro</mark> (art. 339); acima disso haverá novo acondicionamento antes de chegar ao consumidor. Ocorre o fato gerador com contribuinte atacadista, mas a saída é <mark>obrigatoriamente com suspensão</mark> do produtor, do atacadista e da cooperativa para os destinatários do art. 44 (p. 14–15). A Lei 13.241/2015 mudou depois o regime das bebidas quentes (p. 15).
-- **Concessionária de automóveis:** em regra não é atacadista nem equiparada; passa a ser se as vendas no atacado <mark>excederem 20% do total no semestre civil</mark> (p. 15–16).
-
-> [!warning]- Divergência PDF × Planalto: veículos das posições 87.01 a 87.05
-> O PDF (p. 16) diz que também se equipara a atacadista que compra produtos das posições 87.01 a 87.05 (tratores, automóveis etc.) industrializados por encomenda por conta e ordem de PJ no exterior que a controle. No Planalto, o parágrafo do art. 9º entre o § 4º e o § 6º aparece **revogado pelo Decreto 10.668/2021**. Não trate como regra vigente sem conferir a lei de origem.
-
-> [!quote]- Texto literal: RIPI, arts. 9º, VI, VII, VIII, X e § 4º; 44; 339, caput (Planalto, vigente)
-> Art. 9º (...) VI - os estabelecimentos comerciais atacadistas dos produtos classificados nas Posições 71.01 a 71.16 da TIPI (Lei nº 4.502, de 1964, Observações ao Capítulo 71 da Tabela);
->
-> VII - os estabelecimentos atacadistas e cooperativas de produtores que derem saída a bebidas alcoólicas e demais produtos, de produção nacional, classificados nas Posições 22.04, 22.05, 22.06 e 22.08 da TIPI e acondicionados em recipientes de capacidade superior ao limite máximo permitido para venda a varejo, com destino aos seguintes estabelecimentos (Lei nº 9.493, de 1997, art. 3º):
->
-> a) industriais que utilizarem os produtos mencionados como matéria-prima ou produto intermediário na fabricação de bebidas;
->
-> b) atacadistas e cooperativas de produtores; ou
->
-> c) engarrafadores dos mesmos produtos;
->
-> VIII - os estabelecimentos comerciais atacadistas que adquirirem de estabelecimentos importadores produtos de procedência estrangeira, classificados nas Posições 33.03 a 33.07 da TIPI (Medida Provisória nº 2.158-35, de 24 de agosto de 2001, art. 39);
->
-> (...)
->
-> X - os estabelecimentos atacadistas dos produtos da Posição 87.03 da TIPI (Lei nº 9.779, de 19 de janeiro de 1999, art. 12);
->
-> (...)
->
-> § 4º No caso do inciso X, a equiparação aplica-se, inclusive, ao estabelecimento fabricante dos produtos da Posição 87.03 da TIPI, em relação aos produtos da mesma Posição, produzidos por outro fabricante, ainda que domiciliado no exterior, que revender (Lei nº 9.779, de 1999, art. 12, parágrafo único).
->
-> Art. 44. As bebidas alcoólicas e demais produtos de produção nacional, classificados nas Posições 22.04, 22.05, 2206.00 e 22.08 da TIPI, acondicionados em recipientes de capacidade superior ao limite máximo permitido para venda a varejo, sairão obrigatoriamente com suspensão do imposto dos respectivos estabelecimentos produtores, dos estabelecimentos atacadistas e das cooperativas de produtores, quando destinados aos seguintes estabelecimentos (Lei nº 9.493, de 1997, arts. 3º e 4º):
->
-> I - industriais que utilizem os produtos mencionados no caput como matéria-prima ou produto intermediário na fabricação de bebidas;
->
-> II - atacadistas e cooperativas de produtores; e
->
-> III - engarrafadores dos mesmos produtos.
->
-> Art. 339. As bebidas do Capítulo 22 da TIPI somente poderão ser remetidas ao comércio varejista, expostas à venda ou vendidas no varejo, acondicionadas em recipientes de capacidade máxima de um litro (Lei nº 4.502, de 1964, Anexo, Alínea V, Observação 2ª).
-
-> [!tip]- Lupa: o atacadista que vira contribuinte por causa do produto
-> **A ideia em uma frase:** nesses produtos o risco de sonegação está no atacado (valor alto, embalagem a granel ou importação), então a lei leva o IPI até ele.
-> **Passo a passo:** (1) identifique o produto: joia e metal precioso, bebida quente a granel, cosmético importado ou automóvel; (2) confira a condição própria: nas joias, qualquer atacadista; nas bebidas, recipiente acima de 1 litro e destino ao industrial, atacadista, cooperativa ou engarrafador (com suspensão obrigatória); nos cosméticos, compra de importador; nos automóveis, inclusive o fabricante que revende veículo de outro; (3) concessionária só entra se passar de 20% de atacado no semestre.
-> **O erro clássico:** exigir que o atacadista de joias seja da mesma firma; dizer que a saída das bebidas a granel é tributada normalmente (é com suspensão); confundir o atacadista de cosmético importado com o próprio importador (que já é equiparado pelo inciso I); ou dizer que concessionária nunca é equiparada.
-
-### IPI: atacadista de empresa interligada (RIPI, art. 10)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- São equiparados os **atacadistas** que adquirem os produtos do **Anexo III da Lei 7.798/1989** de estabelecimento **industrial** ou de **equiparado dos incisos I a V do art. 9º** (importador, filial que recebe da repartição, filial atacadista, encomendante e encomendante de bebidas) (p. 16).
-- Só vale quando adquirente e remetente são <mark>controladoras ou controladas, coligadas, interligadas ou interdependentes</mark>: é justamente a ligação entre as empresas que permite manobras para reduzir a arrecadação (p. 16).
-- A lista pode ser alterada **por decreto**: excluir produtos irrelevantes para a arrecadação ou <mark>incluir outros com alíquota igual ou superior a 15%</mark>. O Decreto 8.393/2015 incluiu os produtos de beleza, o que não se confunde com o art. 9º, VIII, que é específico da importação e tem rol mais amplo (p. 16).
-
-> [!quote]- Texto literal: RIPI, art. 10 (Planalto, vigente)
-> Art. 10. São equiparados a estabelecimento industrial os estabelecimentos atacadistas que adquirirem os produtos relacionados no Anexo III da Lei nº 7.798, de 10 de julho de 1989, de estabelecimentos industriais ou dos estabelecimentos equiparados a industriais de que tratam os incisos I a V do art. 9º (Lei nº 7.798, de 1989, arts. 7º e 8º).
->
-> § 1º O disposto neste artigo aplica-se nas hipóteses em que <mark style="background:rgba(255,0,0,0.25)">o adquirente e o remetente dos produtos sejam empresas controladoras ou controladas</mark> - Lei nº 6.404, de 15 de dezembro de 1976, art. 243, coligadas - Lei nº 10.406, de 10 de janeiro de 2002, art. 1.099, e Lei nº 11.941, de 27 de maio de 2009, art. 46, parágrafo único, interligadas - Decreto-Lei nº 1.950, de 14 de julho de 1982, art. 10, § 2º - ou interdependentes (Lei nº 7.798, de 1989, art. 7º § 1º).
->
-> § 2º Da relação de que trata o caput poderão, mediante decreto, ser excluídos produtos ou grupo de produtos cuja permanência se torne irrelevante para arrecadação do imposto, ou incluídos outros cuja alíquota seja igual ou superior a quinze por cento (Lei nº 7.798, de 1989, art. 8º).
-
-### IPI: industrial que revende bens de produção e bebidas frias (RIPI, art. 9º, § 6º e XVI a XVIII)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **§ 6º:** o estabelecimento **industrial** que dá saída a matéria-prima, produto intermediário e material de embalagem <mark>adquiridos de terceiros</mark>, para outros estabelecimentos industrializarem ou revenderem, é considerado comerciante de bens de produção e **obrigatoriamente equiparado**, <mark>só em relação a essas operações</mark> (p. 16–17).
-- ⚠️ <mark>Um mesmo estabelecimento pode ser industrial e equiparado a industrial</mark>: industrial no que fabrica, equiparado no que revende de terceiros (p. 17).
-- **Bebidas frias** (água, cerveja, refrigerante): os antigos incisos XI a XV do art. 9º deixaram de valer com a Lei 13.097/2015 (regulamentada pelo Decreto 8.442/2015) e foram revogados pelo Decreto 10.668/2021, que incluiu os incisos **XVI, XVII e XVIII** (p. 17). O PDF não detalha os novos incisos; a redação está no literal abaixo.
-
-> [!quote]- Texto literal: RIPI, art. 9º, § 6º e XVI a XVIII (Planalto, vigente)
-> § 6º Os estabelecimentos industriais quando derem saída a matéria-prima, produto intermediário e material de embalagem, adquiridos de terceiros, com destino a outros estabelecimentos, para industrialização ou revenda, serão considerados estabelecimentos comerciais de bens de produção e obrigatoriamente equiparados a estabelecimento industrial em relação a essas operações (Lei nº 4.502, de 1964, art. 4º, inciso IV, e Decreto-Lei nº 34, de 1966, art. 2º, alteração 1ª).
->
-> XVI - relativamente às saídas dos produtos a que se referem os art. 209 e art. 222, os estabelecimentos de pessoa jurídica que: (Incluído pelo Decreto nº 10.668, de 2021)
->
-> a) seja caracterizada, na forma definida no art. 243 da Lei nº 6.404, de 15 de dezembro de 1976, como controladora, controlada ou coligada de pessoa jurídica que industrialize ou importe os referidos produtos (Lei nº 13.097, de 19 de janeiro de 2015, art. 18, caput, inciso I, e Lei nº 13.241, de 30 de dezembro de 2015, art. 4º, caput, inciso I);
->
-> b) juntamente com pessoa jurídica que industrialize ou importe os referidos produtos, estiver sob controle societário ou administrativo comum (Lei nº 13.097, de 2015, art. 18, caput, inciso III, e Lei nº 13.241, de 2015, art. 4º, caput, inciso III);
->
-> c) apresente sócio ou acionista controlador, em participação direta ou indireta, que seja cônjuge, companheiro ou parente, consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau, de sócio ou acionista controlador de pessoa jurídica que industrialize ou importe os referidos produtos (Lei nº 13.097, de 2015, art. 18, caput, inciso IV, e Lei nº 13.241, de 2015, art. 4º, caput, inciso IV);
->
-> d) tenha participação no capital social de pessoa jurídica que industrialize ou importe os referidos produtos, exceto nas hipóteses de participação inferior a um por cento em pessoa jurídica com registro de companhia aberta na Comissão de Valores Mobiliários (Lei nº 13.097, de 2015, art. 18, caput, inciso V, e Lei nº 13.241, de 2015, art. 4º, caput, inciso V); e
->
-> e) tenha, em comum com pessoa jurídica que industrialize ou importe os referidos produtos, diretor ou sócio que exerça funções de gerência, ainda que essas funções sejam exercidas sob outra denominação (Lei nº 13.097, de 2015, art. 18, caput, inciso VI, e Lei nº 13.241, de 2015, art. 4º, caput, inciso VI);
->
-> XVII - os estabelecimentos filiais de pessoa jurídica que industrialize ou importe os produtos a que se referem os art. 209 e art. 222 (Lei nº 13.097, de 2015, art. 18, caput, inciso II, e Lei nº 13.241, de 2015, art. 4º, caput, inciso II); e (Incluído pelo Decreto nº 10.668, de 2021)
->
-> XVIII - os estabelecimentos que tiverem adquirido ou recebido em consignação, no ano anterior, mais de vinte por cento do volume de saída de pessoa jurídica que industrialize ou importe os produtos a que se referem os art. 209 e art. 222 (Lei nº 13.097, de 2015, art. 18, caput, inciso VII, e Lei nº 13.241, de 2015, art. 4º, caput, inciso VII). (Incluído pelo Decreto nº 10.668, de 2021)
-
-> [!warning]- Pendência
-> O PDF (p. 17) só registra a troca dos incisos XI–XV pelos XVI–XVIII. Os produtos dos arts. 209 e 222 do RIPI, a que os novos incisos remetem, não foram conferidos aqui.
-
-### IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- Podem **optar** pela equiparação (art. 11) (p. 18):
-  1. os **estabelecimentos comerciais** que dão saída a **bens de produção** para estabelecimentos **industriais ou revendedores**;
-  2. as **<mark style="background:rgba(255,0,0,0.25)">cooperativas</mark>** que se dedicam à **venda em comum de bens de produção** recebidos dos associados.
-- **Por que optar:** pela não cumulatividade, o IPI pago permite que os **adquirentes se creditem**; sem a opção, os clientes poderiam preferir outros fornecedores (p. 18).
-- A opção se faz por **alteração cadastral no CNPJ**, incluindo o estabelecimento como contribuinte; a **desistência** também. <mark>Não é irretratável</mark>. Enquanto não formalizada a desistência, o optante cumpre a obrigação principal e as acessórias (p. 18).
-
-> [!quote]- Texto literal: RIPI, arts. 11 a 13 (Planalto, vigente)
-> Art. 11. Equiparam-se a estabelecimento industrial, por opção (Lei nº 4.502, de 1964, art. 4º, inciso IV, e Decreto-Lei nº 34, de 1966, art. 2º, alteração 1ª):
->
-> I - os estabelecimentos comerciais que derem saída a bens de produção, para estabelecimentos industriais ou revendedores, observado o disposto na alínea "a" do inciso I do art. 14; e
->
-> II - as cooperativas, constituídas nos termos da Lei nº 5.764, de 16 de dezembro de 1971, que se dedicarem à venda em comum de bens de produção, recebidos de seus associados para comercialização.
->
-> Art. 12. O exercício da opção de que trata o art. 11 será formalizado mediante alteração dos dados cadastrais do estabelecimento, no Cadastro Nacional da Pessoa Jurídica - CNPJ, para sua inclusão como contribuinte do imposto.
->
-> Parágrafo único. <mark style="background:rgba(255,0,0,0.25)">A desistência da condição de contribuinte do imposto será formalizada</mark>, também, mediante alteração dos dados cadastrais, conforme definido no caput.
->
-> Art. 13. Aos estabelecimentos optantes cumprirá, ainda, observar as seguintes normas:
->
-> I - ao formalizar a sua opção, o interessado deverá relacionar, no livro Registro de Utilização de Documentos Fiscais e Termos de Ocorrências - Modelo 6, os produtos que possuía no dia imediatamente anterior àquele em que iniciar o regime de tributação ou a ele anexar relação dos referidos produtos;
->
-> II - o optante poderá creditar-se, no livro Registro de Apuração do IPI, pelo imposto constante da relação mencionada no inciso I, desde que, nesta, os produtos sejam discriminados pela classificação fiscal, seguidos dos respectivos valores;
->
-> III - formalizada a opção, o optante agirá como contribuinte do imposto, obrigando-se ao cumprimento das normas legais e regulamentares correspondentes, até a formalização da desistência; e
->
-> IV - a partir da data de desistência, perderá o seu autor a condição de contribuinte, mas não ficará desonerado das obrigações tributárias decorrentes dos atos que haja praticado naquela qualidade.
-
-> [!tip]- Lupa: por que alguém escolhe pagar IPI
-> **A ideia em uma frase:** o comerciante de bens de produção que opta paga IPI, mas passa a vender com crédito, o que interessa ao cliente industrial.
-> **Passo a passo:** (1) o cliente é uma indústria, que abate o IPI das compras do IPI das vendas; (2) se o fornecedor comerciante não é contribuinte, não destaca IPI e o cliente fica sem crédito; (3) optando, o fornecedor destaca o imposto, o cliente se credita e a cadeia continua não cumulativa. Exemplo ilustrativo (sem lastro): a distribuidora de matéria-prima opta para não perder clientes industriais para concorrentes que dão crédito.
-> **O erro clássico:** dizer que a opção é irretratável; que a desistência apaga as obrigações dos atos praticados como contribuinte (art. 13, IV); ou que qualquer comerciante pode optar (só o de **bens de produção** e a cooperativa).
-
-> [!info]- Ponte
-> - [[P2 - Legislação Tributária Federal#IPI: seletividade e não cumulatividade]]: o mecanismo de créditos que motiva a opção.
-> - [[P2 - Legislação Tributária Federal#IPI: atacadista, varejista e bens de produção (RIPI, arts. 14 e 610)]]: o conceito de bens de produção.
-
-> [!info]- Fonte dos headings seguintes (fato gerador e base de cálculo)
-> Lastro: *IPI – Parte 3* (Estratégia, Prof. Fábio Dutra, `inbox/RFB/Legislacao-Tributaria-Federal/4. IPI – Parte 3.pdf`), páginas citadas. Texto literal do RIPI conferido no Planalto em 06/12/2026, na redação vigente; CTN, Tema 906 e CF, art. 52, X, pelo PDF.
-
-### IPI: fatos geradores no CTN e no RIPI (CTN, art. 46; RIPI, arts. 35 e 39)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- O **CTN** (art. 46), como lei de normas gerais (CF, art. 146, III, "a"), prevê **três** fatos geradores: desembaraço aduaneiro do produto estrangeiro; saída do estabelecimento industrial ou equiparado; **arrematação** do produto apreendido ou abandonado e levado a leilão (p. 3).
-- O **RIPI** (art. 35) só adota **dois**: desembaraço aduaneiro e saída do estabelecimento industrial ou equiparado. A lei ordinária que instituiu o IPI <mark>não usou toda a competência</mark>: sobre a arrematação <mark>não incide IPI</mark>, caso de não incidência por não exercício da competência (p. 3).
-- ⚠️ Considera-se ocorrido o desembaraço da mercadoria que consta como importada e cujo **extravio ou avaria** for apurado pela fiscalização, <mark>inclusive sob regime suspensivo</mark> (ex. do PDF: admissão temporária de veículos para competição) (art. 35, parágrafo único) (p. 4–5).
-- A ligação entre contribuinte e fato gerador vem do CTN, art. 121, parágrafo único, I: o importador tem relação pessoal e direta com o desembaraço; o industrial e o equiparado, com a saída (p. 5).
-- **Irrelevância do título jurídico** (art. 39, reflexo do CTN, art. 118): o imposto é devido <mark>qualquer que seja a finalidade do produto ou o título jurídico</mark> da importação ou da saída: doação, comodato, uso próprio, locação ou arrendamento (p. 5–6).
-- **Tema 906 do STF (RE 946.648):** é constitucional o IPI no desembaraço do bem industrializado **e** na saída do estabelecimento importador para comercialização no mercado interno, mesmo sem nova industrialização no País (p. 6). O RE 723.651 (importação por pessoa física para uso próprio) está no heading do importador.
-
-> [!quote]- Texto literal: CTN, art. 46, caput e incisos (PDF, p. 3)
-> Art. 46. O imposto, de competência da União, sobre produtos industrializados tem como fato gerador:
->
-> I - o seu desembaraço aduaneiro, quando de procedência estrangeira;
->
-> II - a sua saída dos estabelecimentos a que se refere o parágrafo único do artigo 51;
->
-> III - a sua arrematação, quando apreendido ou abandonado e levado a leilão.
-
-> [!quote]- Texto literal: RIPI, arts. 35 e 39 (Planalto, vigente)
-> Art. 35. São fatos geradores do imposto (Lei nº 4.502, de 1964, art. 2º, e Lei nº 5.172, de 1966, art. 46): (Redação dada pelo Decreto nº 10.668, de 2021)
->
-> I - o desembaraço aduaneiro de produto de procedência estrangeira; e (Redação dada pelo Decreto nº 10.668, de 2021)
->
-> II - a saída de produto do estabelecimento industrial, ou equiparado a industrial.
->
-> Parágrafo único. Para efeito do disposto no inciso I, considerar-se-á ocorrido o respectivo desembaraço aduaneiro da mercadoria que constar como tendo sido importada e cujo extravio ou avaria venham a ser apurados pela autoridade fiscal, inclusive na hipótese de mercadoria sob regime suspensivo de tributação (Lei nº 4.502, de 1964, art. 2º, § 3º, e Lei nº 10.833, de 2003, art. 80).
->
-> Art. 39. O imposto é devido sejam quais forem as finalidades a que se destine o produto ou o título jurídico a que se faça a importação ou de que decorra a saída do estabelecimento produtor (Lei nº 4.502, de 1964, art. 2º, § 2º).
-
-> [!quote]- Texto literal: tese do Tema 906 do STF (PDF, p. 6)
-> É constitucional a incidência do Imposto sobre Produtos Industrializados - IPI no desembaraço aduaneiro de bem industrializado e na saída do estabelecimento importador para comercialização no mercado interno.
-
-> [!tip]- Lupa: CTN × RIPI
-> **A ideia em uma frase:** o CTN desenha o tamanho máximo do IPI; a lei e o RIPI dizem quanto dele a União de fato cobrou.
-> **Passo a passo:** (1) a questão cita o **CTN**? São três fatos geradores, com a arrematação. (2) Cita o **RIPI** ou pergunta o que é cobrado hoje? São dois; a arrematação não é tributada. (3) Produto importado sumiu ou avariou e a fiscalização apurou? Conta como desembaraço, mesmo em admissão temporária. (4) A saída é doação, comodato ou uso próprio? Paga do mesmo jeito (art. 39).
-> **O erro clássico:** afirmar que o RIPI tributa a arrematação, ou que o CTN não a prevê; dizer que mercadoria em regime suspensivo extraviada não gera IPI; ou que a saída gratuita está fora do imposto.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: o Tema 906, o RE 723.651 e a Súm. 671/STJ (furto ou roubo depois da saída).
-> - [[P2 - Legislação Tributária Federal#IPI: o importador e os seus dois fatos geradores]]: os dois fatos geradores do importador.
-
-### IPI: momento de ocorrência do fato gerador (RIPI, art. 36)
-- [ ] status [dom:: 0] [peso:: 2]
-
-| Inciso | Situação | Fato gerador ocorre | Págs |
-| --- | --- | --- | --- |
-| I | venda por **ambulante** | na <mark>entrega ao comprador</mark> (há também o fato gerador da saída para o ambulante) | 6–7 |
-| II | produto em **armazém-geral** ou outro depositário entregue direto a outro estabelecimento | na **saída do armazém** (remessa e retorno ao depositante vão com suspensão) | 7 |
-| III | importado remetido, por ordem do importador, **direto a terceiros** | na **saída da repartição** do desembaraço | 7–8 |
-| IV | produto feito **por encomenda** remetido direto a estabelecimento da mesma firma ou de terceiro, por ordem do encomendante | na **saída do executor**; dois fatos geradores simultâneos, com contribuintes distintos (executor e encomendante) | 8–9 |
-| V | **bens de produção** dos associados para a **cooperativa** equiparada por opção | na saída dos associados (e de novo na saída da cooperativa) | 9 |
-| VI | produto que **não saiu** do estabelecimento até o dia anterior | no <mark>4º dia da emissão da nota fiscal</mark> | 9–10 |
-| VII | industrialização **no local de consumo**, fora do estabelecimento industrial | na **conclusão** da operação: entrega ao adquirente ou início do uso, se anterior (parágrafo único) | 10 |
-| VIII | **papel imune** desviado | no início do consumo em outra finalidade, ou na saída do fabricante, importador ou distribuidor para quem não é editora nem empresa jornalística | 11 |
-| IX | produto **comprado pelo próprio executor** da encomenda antes de sair | na **aquisição**, ou na **conclusão** da industrialização se a venda foi antes | 12 |
-| X | **comercial exportadora** que não exporta (art. 25, VII) | na <mark>data da emissão da nota fiscal</mark> pelo industrial | 12–13 |
-| XI | produto vendido e **consumido dentro do estabelecimento industrial** (ex.: microcervejaria) | no **momento da venda** | 13 |
-| XII | **álcool** das usinas para as cooperativas equiparadas por opção | na <mark>saída simbólica</mark> | 13–14 |
-| XIII | importado **abandonado** por decurso do prazo em recinto alfandegado, despachado antes do perdimento | no **vencimento do prazo de permanência** | 14 |
-
-- **Comercial exportadora** (art. 25, VII): responde pelo IPI que ficou suspenso na saída do industrial quando (a) passarem **180 dias** da nota de venda sem exportação, (b) revender no mercado interno ou (c) houver destruição, furto ou roubo; <mark style="background:rgba(255,0,0,0.25)">o fato gerador retroage à data da nota do industrial</mark> (p. 12–13).
-- **Ambulante**, para o RIPI: comerciante autônomo, pessoa física, que pratica habitualmente atos de comércio com fim de lucro, em nome próprio, revendendo direto a consumidor por oferta domiciliar, com mostruário ou catálogo (p. 6).
-- Nem todo álcool é combustível; o que não é pode sofrer IPI (p. 14).
-
-> [!quote]- Texto literal: RIPI, art. 36 (Planalto, vigente)
-> Art. 36. Considera-se ocorrido o fato gerador:
->
-> I - na entrega ao comprador, quanto aos produtos vendidos por intermédio de ambulantes (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea "a", e Decreto-Lei nº 1.133, de 16 de novembro de 1970, art. 1º);
->
-> II - na saída de armazém-geral ou outro depositário do estabelecimento industrial ou equiparado a industrial depositante, quanto aos produtos entregues diretamente a outro estabelecimento (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea "a", e Decreto-Lei nº 1.133, de 1970, art. 1º);
->
-> III - na saída da repartição que promoveu o desembaraço aduaneiro, quanto aos produtos que, por ordem do importador, forem remetidos diretamente a terceiros (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea "b", e Decreto-Lei nº 1.133, de 1970, art. 1º);
->
-> IV - na saída do estabelecimento industrial diretamente para estabelecimento da mesma firma ou de terceiro, por ordem do encomendante, quanto aos produtos mandados industrializar por encomenda (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea "c", e Decreto-Lei nº 1.133, de 1970, art. 1º);
->
-> V - na saída de bens de produção dos associados para as suas cooperativas, equiparadas, por opção, a estabelecimento industrial;
->
-> VI - <mark style="background:rgba(255,0,0,0.25)">no quarto dia da data da emissão da respectiva nota fiscal</mark>, quanto aos produtos que até o dia anterior não tiverem deixado o estabelecimento do contribuinte (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea "d", e Decreto-Lei nº 1.133, de 1970, art. 1º);
->
-> VII - no momento em que ficar concluída a operação industrial, quando a industrialização se der no próprio local de consumo ou de utilização do produto, fora do estabelecimento industrial (Lei nº 4.502, de 1964, art. 2º, § 1º);
->
-> VIII - no início do consumo ou da utilização do papel destinado à impressão de livros, jornais e periódicos, em finalidade diferente da que lhe é prevista na imunidade de que trata o inciso I do art. 18, ou na saída do fabricante, do importador ou de seus estabelecimentos distribuidores, para pessoas que não sejam empresas jornalísticas ou editoras (Lei nº 9.532, de 1997, art. 40);
->
-> IX - na aquisição ou, se a venda tiver sido feita antes de concluída a operação industrial, na conclusão desta, quanto aos produtos que, antes de sair do estabelecimento que os tenha industrializado por encomenda, sejam por este adquiridos;
->
-> X - na data da emissão da nota fiscal pelo estabelecimento industrial, quando da ocorrência de qualquer das hipóteses enumeradas no inciso VII do art. 25 (Lei nº 9.532, de 1997, art. 39, § 4º);
->
-> XI - no momento da sua venda, quanto aos produtos objeto de operação de venda que forem consumidos ou utilizados dentro do estabelecimento industrial (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea "e", Decreto-Lei nº 1.133, de 1970, art. 1º, e Lei nº 9.532, de 1997, art. 38);
->
-> XII - na saída simbólica de álcool das usinas produtoras para as suas cooperativas, equiparadas, por opção, a estabelecimento industrial; e
->
-> XIII - na data do vencimento do prazo de permanência da mercadoria no recinto alfandegado, antes de aplicada a pena de perdimento, quando as mercadorias importadas forem consideradas abandonadas pelo decurso do referido prazo (Decreto-Lei nº 1.455, de 1976, art. 23, inciso II, e Lei nº 9.779, de 1999, art. 18, e parágrafo único).
->
-> Parágrafo único. Na hipótese do inciso VII, considera-se concluída a operação industrial e ocorrido o fato gerador na data da entrega do produto ao adquirente ou na data em que se iniciar o seu consumo ou a sua utilização, se anterior à formalização da entrega.
-
-> [!quote]- Texto literal: RIPI, art. 25, VII (Planalto, vigente)
-> Art. 25. São obrigados ao pagamento do imposto como responsáveis: (...)
->
-> VII - a empresa comercial exportadora, em relação ao imposto que deixou de ser pago, na saída do estabelecimento industrial, referente aos produtos por ela adquiridos com o fim específico de exportação, nas hipóteses em que (Lei nº 9.532, de 1997, art. 39, § 3º):
->
-> a) tenha transcorrido cento e oitenta dias da data da emissão da nota fiscal de venda pelo estabelecimento industrial, não houver sido efetivada a exportação (Lei nº 9.532, de 1997, art. 39, § 3º, alínea "a");
->
-> b) os produtos forem revendidos no mercado interno (Lei nº 9.532, de 1997, art. 39, § 3º, alínea "b"); ou
->
-> c) ocorrer a destruição, o furto ou roubo dos produtos (Lei nº 9.532, de 1997, art. 39, § 3º, alínea "c");
-
-> [!tip]- Lupa: o 4º dia e os pares que a banca troca
-> **A ideia em uma frase:** a regra é a saída física; o art. 36 cria momentos fictícios para fechar brechas (produto que não sai, que sai por outro caminho ou que nunca sai).
-> **Passo a passo do inciso VI (exemplo do PDF, p. 10):** nota emitida em **01/01**. Se o produto sai em 02/01, o fato gerador é **02/01** (a saída, não a nota). Se não sai até **04/01** (o dia anterior), o fato gerador é **05/01**, por ficção. Conte <mark>dias corridos</mark>, não úteis.
-> **Pares que se confundem:** **VII** (industrialização **fora** do estabelecimento, no local de consumo: conclusão da operação) × **XI** (produto vendido e consumido **dentro** do estabelecimento industrial: momento da venda). **III** (importado direto da repartição a terceiros) × **IV** (encomenda direto do executor a terceiros): nos dois, a lei cria o segundo fato gerador que a remessa direta faria sumir. **V** (bens de produção, saída real) × **XII** (álcool, saída **simbólica**).
-> **O erro clássico:** "quarto dia útil"; fato gerador na emissão da nota quando o produto sai antes; trocar VII por XI; dizer que, no inciso X, o fato gerador é a data da revenda ou do furto (é a data da nota do industrial).
-
-> [!info]- Ponte
-> - [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]]: as cooperativas dos incisos V e XII.
-> - [[P2 - Legislação Tributária Federal#IPI: contribuintes e autonomia dos estabelecimentos (RIPI, arts. 24 e 609, IV)]]: o contribuinte do papel imune (inciso VIII).
-> - [[P2 - Legislação Aduaneira#Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)]]: o abandono do inciso XIII.
-> - [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: a comercial exportadora do inciso X.
-
-### IPI: desvio de destinação e descumprimento de isenção ou suspensão (RIPI, art. 37)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- Produto **destinado ao exterior** que for **vendido, exposto à venda ou consumido no País**, ou **descumprimento das condições de isenção ou suspensão**: o IPI é devido e o fato gerador se considera ocorrido <mark>na data da saída do estabelecimento industrial ou equiparado</mark>, não na data do desvio (p. 15).
-
-> [!quote]- Texto literal: RIPI, art. 37 (Planalto, vigente)
-> Art. 37. Na hipótese de venda, exposição à venda, ou consumo no território nacional, de produtos destinados ao exterior, ou na hipótese de descumprimento das condições estabelecidas para a isenção ou a suspensão do imposto, considerar-se-á ocorrido o fato gerador na data da saída dos produtos do estabelecimento industrial ou equiparado a industrial (Lei nº 4.502, de 1964, art. 9º, § 1º, e Lei nº 9.532, de 1997, art. 37, inciso II).
-
-> [!info]- Ponte
-> - [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]: a imunidade que se perde no desvio.
-> - [[P2 - Legislação Tributária Federal#IPI: imunidades objetivas (RIPI, art. 18)]]: o art. 18, § 4º (destino diverso: imposto e penalidade).
-
-### IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- São casos que o legislador **retirou expressamente** do campo do IPI; não se confundem com a não incidência estudada nas imunidades (p. 15).
-
-| No desembaraço aduaneiro | Na saída do estabelecimento |
-| --- | --- |
-| retorno de produto nacional enviado em **consignação** e não vendido nos prazos | **2ª saída em diante** na **locação ou arrendamento**, <mark style="background:rgba(255,0,0,0.25)">salvo nova industrialização</mark> |
-| retorno por **defeito técnico**, para reparo ou substituição | **2ª saída em diante** de bem do **ativo permanente** industrializado ou importado pela própria firma, para **execução de serviços** por ela |
-| retorno por **mudança na sistemática de importação** do país importador | saída de produto do ativo permanente **após 5 anos** da incorporação, pelo estabelecimento que o industrializou ou importou |
-| retorno por **guerra ou calamidade pública** | saída por **<mark style="background:rgba(255,0,0,0.25)">mudança de endereço</mark>** do estabelecimento |
-| retorno por **outros fatores alheios à vontade do exportador** | — |
-
-- Exemplo do PDF (p. 17): a empresa que fabrica ou importa copiadoras para alugar paga IPI na **primeira** saída para locação (e, se importou, também no desembaraço); quando a máquina volta e é alugada de novo, <mark>não há novo IPI</mark>, salvo se tiver sido reindustrializada (p. 16–17).
-
-> [!warning]- Retorno na exportação temporária
-> O PDF (p. 16) acrescenta como não ocorrência o retorno de mercadoria que saiu em **exportação temporária**, ainda que o regime tenha sido descumprido. Essa hipótese **não está no art. 38** do RIPI vigente e o PDF não cita o dispositivo. Conferir na disciplina da exportação temporária antes de tratar como regra do RIPI.
-
-> [!quote]- Texto literal: RIPI, art. 38 (Planalto, vigente)
-> Art. 38. Não constituem fato gerador:
->
-> I - o desembaraço aduaneiro de produto nacional que retorne ao Brasil, nos seguintes casos (Decreto-Lei nº 491, de 5 de março de 1969, art. 11):
->
-> a) quando enviado em consignação para o exterior e não vendido nos prazos autorizados;
->
-> b) por defeito técnico que exija sua devolução, para reparo ou substituição;
->
-> c) em virtude de modificações na sistemática de importação do país importador;
->
-> d) por motivo de guerra ou calamidade pública; e
->
-> e) por quaisquer outros fatores alheios à vontade do exportador;
->
-> II - <mark style="background:rgba(255,0,0,0.25)">as saídas de produtos subsequentes à primeira</mark>:
->
-> a) nos casos de locação ou arrendamento, <mark style="background:rgba(255,0,0,0.25)">salvo se o produto tiver sido submetido a nova industrialização</mark>; ou
->
-> b) quando se tratar de bens do ativo permanente, industrializados ou importados pelo próprio estabelecimento industrial ou equiparado a industrial, destinados à execução de serviços pela própria firma remetente;
->
-> III - a saída de produtos incorporados ao ativo permanente, após cinco anos de sua incorporação, pelo estabelecimento industrial, ou equiparado a industrial, que os tenha industrializado ou importado; ou
->
-> IV - a saída de produtos por motivo de mudança de endereço do estabelecimento.
-
-> [!tip]- Lupa: primeira saída, sim; as seguintes, não
-> **A ideia em uma frase:** o IPI pega o produto uma vez; se ele vai e volta sem ser reindustrializado, ou nunca deixou de ser nacional, não se tributa de novo.
-> **Passo a passo:** (1) é **retorno** de produto **nacional** exportado? Veja se o motivo é um dos cinco (consignação não vendida, defeito, mudança na sistemática, guerra ou calamidade, fator alheio ao exportador). (2) É **saída** de bem locado, arrendado ou usado em serviços pela própria firma? Só a **primeira** paga. (3) Bem do ativo com **mais de 5 anos**? Não paga. (4) **Mudança de endereço**? Não paga.
-> **O erro clássico:** dizer que toda saída para locação está fora do IPI (a primeira paga); que a nova locação paga mesmo sem reindustrialização; trocar "após cinco anos" por outro prazo; ou incluir o retorno por **vontade do exportador** (só fatores alheios a ela).
-
-> [!info]- Ponte
-> - [[P2 - Legislação Aduaneira#Exportação temporária: prazo, extinção e descumprimento (RA, arts. 437, 443 a 446 e 724)]]: o regime de exportação temporária do aviso acima.
-
-### IPI: cálculo, alíquota ad valorem e específica (RIPI, art. 189)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- O imposto se calcula aplicando a **alíquota da TIPI** sobre o **valor tributável** (art. 189): a regra é a alíquota <mark>ad valorem</mark>, um percentual sobre o valor (ex. do PDF: 10% sobre R$ 500) (p. 19).
-- O parágrafo único admite **outras modalidades** em legislação específica (p. 19–20):
-  - **alíquota específica (ad rem)**: valor por unidade de medida (ex. do PDF: R$ 1,00 por maço de cigarro), e a base passa a ser a unidade (kg, por exemplo);
-  - **Simples Nacional**: o IPI da indústria optante entra no recolhimento unificado, <mark style="background:rgba(255,0,0,0.25)">pela alíquota efetiva da faixa de receita bruta</mark> e pela repartição do **Anexo II** da LC 123/2006.
-- "Valor tributável" no RIPI = <mark>base de cálculo</mark> (p. 20–21).
-
-> [!quote]- Texto literal: RIPI, art. 189 (Planalto, vigente)
-> Art. 189. O imposto será calculado mediante aplicação das alíquotas, constantes da TIPI, sobre o valor tributável dos produtos (Lei nº 4.502, de 1964, art. 13).
->
-> Parágrafo único. O disposto no caput não exclui outra modalidade de cálculo do imposto estabelecida em legislação específica.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Simples Nacional;]]: o recolhimento unificado que inclui o IPI.
-
-### IPI: base de cálculo no CTN e no RIPI (RIPI, art. 190)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **CTN** (art. 47), organizado **por fato gerador** (p. 20–21):
-  1. **desembaraço:** **preço normal** (hoje o **valor aduaneiro**, pelo Acordo de Valoração Aduaneira) acrescido do **Imposto de Importação**, das **taxas** de entrada e dos **encargos cambiais** pagos ou exigíveis;
-  2. **saída:** **valor da operação**; na falta dele, o preço corrente da mercadoria ou similar no <mark>mercado atacadista</mark> (não varejista) <mark>da praça do remetente</mark> (não do destinatário);
-  3. **arrematação:** preço da arrematação, que <mark>não se aplica</mark>, porque a arrematação não foi instituída como fato gerador.
-- **RIPI** (art. 190), organizado **pela procedência** do produto (p. 21–22):
-  - **estrangeiro:** (a) valor que serve ou serviria de base aos tributos aduaneiros no despacho, **mais esses tributos e os encargos cambiais**; (b) **valor total da operação** na saída do estabelecimento equiparado (o importador revendendo);
-  - **nacional:** **valor total da operação** na saída do industrial ou equiparado.
-- **Valor total da operação** (§ 1º): preço do produto <mark>mais frete e demais despesas acessórias</mark> cobradas ou debitadas ao comprador. O frete conta como cobrado também quando o transporte é feito ou cobrado por **controladora, controlada, coligada, interligada ou interdependente**, mesmo subcontratado (§ 2º): "o frete sempre é relevante" (p. 22).
-- **Consignação mercantil** (§ 4º): o valor é o **preço de venda do consignatário**, fixado pelo consignante (p. 23–24).
-- **Concessionárias de veículos** (§§ 5º e 6º): nas vendas diretas do fabricante ou importador ao consumidor final, podem ser excluídos os valores devidos aos concessionários pela intermediação ou entrega, <mark>até 9% do valor total da operação</mark> (p. 23).
-- A base no RIPI **não prevê** a arrematação, coerente com a ausência desse fato gerador (p. 22).
-
-> [!quote]- Texto literal: RIPI, art. 190 (Planalto, vigente)
-> Art. 190. Salvo disposição em contrário deste Regulamento, constitui valor tributável:
->
-> I - dos produtos de procedência estrangeira:
->
-> a) o valor que servir ou que serviria de base para o cálculo dos tributos aduaneiros, por ocasião do despacho de importação, acrescido do montante desses tributos e dos encargos cambiais efetivamente pagos pelo importador ou dele exigíveis (Lei nº 4.502, de 1964, art. 14, inciso I, alínea "b"); e
->
-> b) o valor total da operação de que decorrer a saída do estabelecimento equiparado a industrial (Lei nº 4.502, de 1964, art. 18); ou
->
-> II - dos produtos nacionais, o valor total da operação de que decorrer a saída do estabelecimento industrial ou equiparado a industrial (Lei nº 4.502, de 1964, art. 14, inciso II, e Lei nº 7.798, de 1989, art. 15).
->
-> § 1º O valor da operação referido na alínea "b" do inciso I e no inciso II compreende o preço do produto, acrescido do valor do frete e das demais despesas acessórias, cobradas ou debitadas pelo contribuinte ao comprador ou destinatário (Lei nº 4.502, de 1964, art. 14, § 1º, Decreto-Lei nº 1.593, de 1977, art. 27, e Lei nº 7.798, de 1989, art. 15).
->
-> § 2º Será também considerado como cobrado ou debitado pelo contribuinte, ao comprador ou destinatário, para efeitos do disposto no § 1º, o valor do frete, quando o transporte for realizado ou cobrado por firma controladora ou controlada - Lei nº 6.404, de 15 de dezembro de 1976, art. 243, coligadas - Lei nº 10.406, de 10 de janeiro de 2002, art. 1.099, e Lei nº 11.941, de 27 de maio de 2009, art. 46, parágrafo único, ou interligada - Decreto-Lei nº 1.950, de 1982, art. 10, § 2º - do estabelecimento contribuinte ou por firma com a qual este tenha relação de interdependência, mesmo quando o frete seja subcontratado (Lei nº 4.502, de 1964, art. 14, § 3º, e Lei nº 7.798, de 1989, art. 15).
->
-> § 3º Não podem ser deduzidos do valor da operação os descontos, diferenças ou abatimentos, concedidos a qualquer título, ainda que incondicionalmente (Lei nº 4.502, de 1964, art. 14, § 2º, Decreto-Lei nº 1.593, de 1977, art. 27, e Lei nº 7.798, de 1989, art. 15).
->
-> § 4º Nas saídas de produtos a título de consignação mercantil, o valor da operação referido na alínea "b" do inciso I e no inciso II do caput, será o preço de venda do consignatário, estabelecido pelo consignante.
->
-> § 5º Poderão ser excluídos da base de cálculo do imposto os valores recebidos pelo fabricante ou importador nas vendas diretas ao consumidor final dos veículos classificados nas Posições 87.03 e 87.04 da TIPI, por conta e ordem dos concessionários de que trata a Lei nº 6.729, de 28 de novembro de 1979, a estes devidos pela intermediação ou entrega dos veículos, nos termos estabelecidos nos respectivos contratos de concessão (Lei nº 10.485, de 2002, art. 2º).
->
-> § 6º Os valores referidos no § 5º não poderão exceder a nove por cento do valor total da operação (Lei nº 10.485, de 2002, art. 2º, § 2º, inciso I).
-
-> [!tip]- Lupa: montando a base de cálculo
-> **A ideia em uma frase:** na importação, soma-se tudo que entrou no custo de trazer o produto; na saída, soma-se tudo que se cobrou do comprador.
-> **Passo a passo:** (1) **desembaraço**: valor aduaneiro + II + taxas e demais tributos aduaneiros + encargos cambiais. (2) **saída** (nacional ou do importador revendendo): preço + frete + despesas acessórias cobradas do comprador; frete feito por empresa ligada entra mesmo que pareça "de fora". (3) Não há valor de operação? Preço corrente no atacado da praça do **remetente** (heading seguinte). Exemplo ilustrativo (sem lastro): venda por R$ 1.000 com R$ 80 de frete cobrado do cliente e alíquota de 10% → base R$ 1.080, IPI R$ 108.
-> **O erro clássico:** dizer que a base na importação é só o valor aduaneiro (faltam os acréscimos); trocar "atacadista" por "varejista" ou "praça do remetente" por "do destinatário"; excluir o frete feito por coligada; ou pôr o limite das concessionárias em outro percentual.
-
-> [!info]- Ponte
-> - [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: a base de cálculo do IPI na importação pelo Regulamento Aduaneiro.
-> - [[P2 - Legislação Tributária Federal#IPI: filial atacadista e valor tributável mínimo (RIPI, arts. 9º, III, e 195)]]: o piso da base de cálculo nas remessas entre estabelecimentos.
-
-### IPI: descontos incondicionais (RIPI, art. 190, § 3º; RE 567.935)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- O RIPI, art. 190, § 3º, ainda diz que <mark>não se deduzem</mark> descontos, diferenças ou abatimentos, **ainda que incondicionais** (p. 23).
-- Mas o **STF (RE 567.935, 2014, unânime)** decidiu que <mark>os descontos incondicionais não integram a base de cálculo do IPI</mark>: desconto incondicional é o concedido sem nenhuma condição ou ato posterior do comprador e, uma vez concedido, nunca é pago; incluí-lo tributaria valor que o contribuinte nem recebeu (p. 23).
-- A **Resolução do Senado 1/2017** suspendeu (CF, art. 52, X) a execução do § 2º do art. 14 da Lei 4.502/1964, na redação da Lei 7.798/1989, base legal do RIPI nesse ponto, dando à decisão do controle difuso **eficácia erga omnes**. Conclusão do PDF: hoje <mark>não se consideram os descontos incondicionais</mark> na base do IPI (p. 23).
-
-> [!warning]- O texto do RIPI não mudou
-> O § 3º do art. 190 continua no texto do Planalto sem anotação de suspensão. Na prova, a regra vigente é a do STF e do Senado: desconto **incondicional** fica fora da base.
-
-> [!quote]- Texto literal: RIPI, art. 190, § 3º (Planalto, vigente) e CF, art. 52, X (PDF, p. 23)
-> § 3º Não podem ser deduzidos do valor da operação os descontos, diferenças ou abatimentos, concedidos a qualquer título, ainda que incondicionalmente (Lei nº 4.502, de 1964, art. 14, § 2º, Decreto-Lei nº 1.593, de 1977, art. 27, e Lei nº 7.798, de 1989, art. 15).
->
-> Art. 52. Compete privativamente ao Senado Federal: X - suspender a execução, no todo ou em parte, de lei declarada inconstitucional por decisão definitiva do Supremo Tribunal Federal;
-
-> [!tip]- Lupa: incondicional × condicional
-> **A ideia em uma frase:** só sai da base o desconto que o comprador ganha sem fazer nada depois; o resto continua dentro.
-> **Passo a passo:** (1) o desconto consta da nota e não depende de evento futuro (pagar até certa data, atingir volume)? É **incondicional** → fora da base, pelo RE 567.935 e pela Resolução do Senado 1/2017. (2) Depende de condição posterior? É **condicional** → a decisão não o alcança. Exemplo ilustrativo (sem lastro): preço de tabela R$ 1.000 com 10% de desconto na própria nota → base R$ 900; desconto de 5% "se pagar em 10 dias" não reduz a base.
-> **O erro clássico:** aplicar a letra do § 3º como se estivesse em vigor; estender a decisão aos descontos condicionais; dizer que a Resolução do Senado revogou a lei (ela **suspende a execução**).
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: a jurisprudência de IPI já reunida no Tributário.
-
-### IPI: base de cálculo sem valor de operação e no recondicionamento (RIPI, arts. 192 e 194)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Sem valor de operação** (art. 192): saída a título de **locação ou arrendamento mercantil**, **gratuita** (ex.: doação) ou sem transferência de propriedade e, portanto, sem preço → base = <mark>preço corrente do produto ou similar no mercado atacadista da praça do remetente</mark> (p. 24).
-- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Produto usado renovado ou recondicionado**</mark> (art. 4º, V), comprado de particular ou não: o IPI incide sobre a <mark>diferença entre o preço de aquisição e o de revenda</mark> (art. 194) (p. 24).
-- A Norma Complementar NC 24-2 citada no art. 200 do RIPI já não consta da TIPI (p. 24).
-
-> [!quote]- Texto literal: RIPI, arts. 192 e 194 (Planalto, vigente)
-> Art. 192. Considera-se valor tributável o preço corrente do produto ou seu similar, no mercado atacadista da praça do remetente, na forma do disposto nos arts. 195 e 196, na saída do produto do estabelecimento industrial ou equiparado a industrial, quando a saída se der a título de locação ou arrendamento mercantil ou decorrer de operação a título gratuito, assim considerada também aquela que, em virtude de não transferir a propriedade do produto, não importe em fixar-lhe o preço (Lei nº 4.502, de 1964, art. 16).
->
-> Art. 194. O imposto incidente sobre produtos usados, adquiridos de particulares ou não, que sofrerem o processo de industrialização, de que trata o inciso V do art. 4º (renovação ou recondicionamento), será calculado sobre a diferença de preço entre a aquisição e a revenda (Decreto-Lei nº 400, de 1968, art. 7º).
-
-> [!info]- Ponte
-> - [[P2 - Legislação Tributária Federal#IPI: industrialização e suas modalidades (CTN, art. 46, p. u.; RIPI, arts. 3º, 4º e 6º)]]: a renovação ou recondicionamento do art. 4º, V.
-> - [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]]: só a primeira saída para locação paga, e é sobre ela que se aplica o art. 192.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q45 (gab. A · oficial)
-> **Trecho usado:** "Produto usado renovado ou recondicionado… o IPI incide sobre a diferença entre o preço de aquisição e o de revenda (art. 194)"
-> **Como cobrou:** literalidade — RIPI/2010 art. 194: base de cálculo no recondicionamento de usados = diferença aquisição × revenda
-> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q45]]
-
 ## Imposto de Renda: noções gerais
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
 - Ficha RFB/FGV (`fichado`): [[02 - Imposto de Renda - Noções Gerais (CF e CTN)]]
@@ -5819,6 +4725,87 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - [[P2 - Contabilidade Avançada e de Custos#5. Resultado da Equivalência Patrimonial (REP)]]: a contabilização que a lei tributária neutraliza.
 > - [[#IRPJ: resultado financeiro, variações monetárias, debêntures, AVP e dividendos (RIR/2018, arts. 397 a 416)]]: dividendos.
 
+### IRPJ: reorganizações societárias — mais-valia, goodwill e compra vantajosa na incorporação (RIR/2018, arts. 431 a 435)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que o PDF repete (p. 52–55):** sucessão e solidariedade na cisão (art. 196), apuração na data do evento e balanço específico (arts. 217, § 1º, e 232), transformação sem efeito no período (art. 231), prejuízo da sucedida (art. 585) e transferência de incentivos (art. 670) já estão nos headings da ponte abaixo.
+- **Regra geral (art. 422, p. 55):** a amortização da mais-valia e do goodwill **não é dedutível** enquanto a investidora só detém a participação.
+- **Na incorporação, fusão ou cisão (p. 56–57):**
+
+| Parcela | Artigo | Tratamento depois do evento |
+| --- | --- | --- |
+| **Mais-valia** | 431 | integra o custo do bem que lhe deu causa (depreciação, amortização, exaustão e ganho de capital); se o bem não foi para a sucessora na cisão, dedução em quotas mensais em **no mínimo 5 anos** |
+| **Menos-valia** | 432 | integra o custo do bem; se o bem não foi, tributação em quotas mensais em **no máximo 5 anos** |
+| **Goodwill** | 433 | **pode** ser excluído à razão de <mark>1/60, no máximo</mark>, por mês |
+| **Compra vantajosa** | 434 | **deve** ser computada à razão de <mark>1/60, no mínimo</mark>, por mês |
+
+- **Condições (arts. 431, § 3º, e 433, § 1º):** aquisição entre **partes não dependentes**; laudo elaborado e protocolado ou registrado **no prazo**; valores identificáveis em subcontas. O laudo com vícios relevantes é desconsiderado. A vedação por falta de laudo não alcança participações adquiridas até 31/12/2013 (optantes) ou 31/12/2014.
+- **Incorporação reversa (§ 4º do art. 433 e § 6º do art. 431):** vale também quando a incorporada, fusionada ou cindida é a **própria investidora** (a investida incorpora a investidora: o "ágio de si mesmo", p. 57).
+- **Partes dependentes (art. 435):** mesmo controlador; relação de controle entre adquirente e alienante; alienante sócio, titular, conselheiro ou administrador da adquirente; parente ou afim **até o 3º grau**, cônjuge ou companheiro dessas pessoas; outras relações com dependência comprovada. Nesses casos **não há** o aproveitamento dos arts. 431 e 433.
+
+> [!quote]- Texto literal: RIR/2018, arts. 431 a 435 (Planalto, vigente)
+> Art. 431. Nas hipóteses de incorporação, fusão ou cisão, o saldo existente na contabilidade, na data da aquisição da participação societária, referente à mais-valia de que trata o inciso II do caput do art. 421, decorrente da aquisição de participação societária entre partes não dependentes, poderá ser considerado como integrante do custo do bem ou do direito que lhe deu causa, para fins de determinação de ganho ou perda de capital e do cômputo da depreciação, da amortização ou da exaustão (Lei nº 12.973, de 2014, art. 20, caput).
+> § 1º Se o bem ou o direito que deu causa ao valor de que trata o caput não houver sido transferido, na hipótese de cisão, para o patrimônio da sucessora, esta poderá, para fins de apuração do lucro real, deduzir a referida importância em quotas fixas mensais e no prazo mínimo de cinco anos, contado da data do evento (Lei nº 12.973, de 2014, art. 20, § 1º).
+> § 2º A dedutibilidade da despesa de depreciação, amortização ou exaustão fica condicionada a que o bem ou o direito esteja intrinsecamente relacionado com a produção ou a comercialização dos bens e dos serviços (Lei nº 12.973, de 2014, art. 20, § 2º).
+> § 3º O contribuinte não poderá utilizar o disposto neste artigo quando (Lei nº 12.973, de 2014, art. 20, § 3º):
+> I - o laudo a que se refere o § 2º do art. 421 não for elaborado e protocolado ou registrado tempestivamente; ou
+> II - os valores que compõem o saldo da mais-valia não puderem ser identificados em decorrência da não observância ao disposto no § 3º do art. 427 ou no § 1º do art. 437.
+> § 4º O laudo de que trata o inciso I do § 3º será desconsiderado na hipótese em que os dados dele constantes apresentarem comprovadamente vícios ou incorreções de caráter relevante (Lei nº 12.973, de 2014, art. 20, § 4º).
+> § 5º A vedação prevista no inciso I do § 3º não se aplica às participações societárias adquiridas (Lei nº 12.973, de 2014, art. 20, § 5º):
+> I - até 31 de dezembro de 2013, para os optantes a que se refere o §1º do art. 211; ou
+> II - até 31 de dezembro de 2014, para os demais casos.
+> § 6º O disposto neste artigo aplica-se inclusive quando a empresa incorporada, fusionada ou cindida for aquela que detinha a propriedade da participação societária (Lei nº 12.973, de 2014, art. 24).
+>
+> Art. 432. Nas hipóteses de incorporação, fusão ou cisão, o saldo existente na contabilidade, na data da aquisição da participação societária, referente à menos-valia de que trata o inciso II do caput do art. 421 deverá ser considerado como integrante do custo do bem ou do direito que lhe deu causa para fins de determinação de ganho ou perda de capital e do cômputo da depreciação, da amortização ou da exaustão (Lei nº 12.973, de 2014, art. 21, caput).
+> § 1º Se o bem ou o direito que deu causa ao valor de que trata o caput não houver sido transferido, na hipótese de cisão, para o patrimônio da sucessora, esta poderá, para fins de apuração do lucro real, diferir o reconhecimento da referida importância e oferecer à tributação quotas fixas mensais no prazo máximo de cinco anos, contado da data do evento (Lei nº 12.973, de 2014, art. 21, § 1º).
+> § 2º A dedutibilidade da despesa de depreciação, amortização ou exaustão fica condicionada a que o bem ou o direito esteja intrinsecamente relacionado com a produção ou a comercialização dos bens e dos serviços (Lei nº 12.973, de 2014, art. 21, § 2º).
+> § 3º O valor de que trata o caput será considerado como integrante do custo dos bens ou dos direitos que forem realizados em menor prazo depois da data do evento quando (Lei nº 12.973, de 2014, art. 21, § 3º):
+> I - o laudo a que se refere o § 2º do art. 421 não for elaborado e tempestivamente protocolado ou registrado; ou
+> II - os valores que compõem o saldo da menos-valia não puderem ser identificados em decorrência da não observância ao disposto no § 3º do art. 427 ou no § 1º do art. 437.
+> § 4º O laudo de que trata o inciso I do § 3º será desconsiderado na hipótese em que os dados dele constantes apresentarem comprovadamente vícios ou incorreções de caráter relevante (Lei nº 12.973, de 2014, art. 21, § 4º).
+> § 5º A vedação prevista no inciso I do § 3º não se aplica às participações societárias adquiridas (Lei nº 12.973, de 2014, art. 20, § 5º):
+> I - até 31 de dezembro de 2013, para os optantes a que se refere o §1º do art. 211; ou
+> II - até 31 de dezembro de 2014, para os demais casos.
+> § 6º O disposto neste artigo aplica-se inclusive quando a empresa incorporada, fusionada ou cindida for aquela que detinha a propriedade da participação societária (Lei nº 12.973, de 2014, art. 24).
+>
+> Art. 433. A pessoa jurídica que absorver patrimônio de outra em decorrência de incorporação, fusão ou cisão, na qual detinha participação societária adquirida com ágio por rentabilidade futura (goodwill) decorrente da aquisição de participação societária entre partes não dependentes, apurado de acordo com o disposto no inciso III do caput do art. 421, poderá excluir, para fins de apuração do lucro real dos períodos de apuração subsequentes, o saldo do referido ágio existente na contabilidade na data da aquisição da participação societária à razão de um sessenta avos, no máximo, para cada mês do período de apuração (Lei nº 12.973, de 2014, art. 22, caput).
+> § 1º O contribuinte não poderá utilizar o disposto neste artigo quando (Lei nº 12.973, de 2014, art. 22, § 1º):
+> I - o laudo a que se refere o § 2º do art. 421 não for elaborado e tempestivamente protocolado ou registrado; e
+> II - os valores que compõem o saldo do ágio por rentabilidade futura (goodwill) não puderem ser identificados em decorrência da não observância ao disposto no § 3º do art. 427 ou no § 1º do art. 437.
+> § 2º O laudo de que trata o inciso I do § 1º será desconsiderado na hipótese em que os dados dele constantes apresentarem comprovadamente vícios ou incorreções de caráter relevante (Lei nº 12.973, de 2014, art. 22, § 2º).
+> § 3º A vedação prevista no inciso I do § 1º não se aplica às participações societárias adquiridas (Lei nº 12.973, de 2014, art. 20, § 5º):
+> I - até 31 de dezembro de 2013, para os optantes a que se refere o §1º do art. 211; ou
+> II - até 31 de dezembro de 2014, para os demais casos.
+> § 4º O disposto neste artigo aplica-se inclusive quando a empresa incorporada, fusionada ou cindida for aquela que detinha a propriedade da participação societária (Lei nº 12.973, de 2014, art. 24).
+>
+> Art. 434. A pessoa jurídica que absorver patrimônio de outra em decorrência de incorporação, fusão ou cisão, na qual detinha participação societária adquirida com ganho proveniente de compra vantajosa de acordo com o § 4º do art. 421, deverá computar o referido ganho para fins de determinação do lucro real dos períodos de apuração subsequentes à data do evento à razão de um sessenta avos, no mínimo, para cada mês do período de apuração (Lei nº 12.973, de 2014, art. 23, caput).
+> Parágrafo único. O disposto neste artigo aplica-se inclusive quando a empresa incorporada, fusionada ou cindida for aquela que detinha a propriedade da participação societária (Lei nº 12.973, de 2014, art. 24).
+>
+> Art. 435. Para fins do disposto nos art. 431 e art. 433, consideram-se partes dependentes quando (Lei nº 12.973, de 2014, art. 25, caput):
+> I - o adquirente e o alienante são controlados, direta ou indiretamente, pela mesma parte ou partes (Lei nº 12.973, de 2014, art. 25, caput, inciso I);
+> II - houver relação de controle entre o adquirente e o alienante (Lei nº 12.973, de 2014, art. 25, caput, inciso II);
+> III - o alienante for sócio, titular, conselheiro ou administrador da pessoa jurídica adquirente (Lei nº 12.973, de 2014, art. 25, caput, inciso III);
+> IV - o alienante for parente ou afim até o terceiro grau, cônjuge ou companheiro das pessoas relacionadas no inciso III (Lei nº 12.973, de 2014, art. 25, caput, inciso IV); ou
+> V - em decorrência de outras relações não descritas no inciso I ao inciso IV, em que fique comprovada a dependência societária (Lei nº 12.973, de 2014, art. 25, caput, inciso V).
+> Parágrafo único. Na hipótese de participação societária adquirida em estágios, a relação de dependência entre o alienante e o adquirente de que trata este artigo deverá ser verificada no ato da primeira aquisição, desde que as condições do negócio estejam previstas no instrumento negocial (Lei nº 12.973, de 2014, art. 25, parágrafo único).
+
+> [!warning]- Divergências do PDF
+> - O PDF (p. 57) atribui ao "§ 3º do art. 433" a incorporação reversa, mas transcreve o § 4º, que é o certo.
+> - O RIR, art. 433, § 1º, liga os incisos I e II por "e". A Lei 12.973, art. 22, § 1º (Planalto), fonte do dispositivo, não usa conjunção: são duas vedações autônomas (falta de laudo tempestivo **ou** goodwill não identificável em subconta), como no art. 431, § 3º, que usa "ou".
+> - Declaração da sucedida: o PDF (p. 54) diz "até o último dia útil do mês subsequente ao do evento"; o RIR, art. 232, § 4º, deixa forma e prazo para a RFB e dispensa a incorporadora sob o mesmo controle desde o ano anterior (§ 5º).
+
+> [!tip]- Lupa: no máximo × no mínimo
+> **A ideia em uma frase:** o que reduz imposto vai devagar; o que aumenta vai depressa.
+> **Passo a passo:** goodwill reduz o lucro real → **no máximo** 1/60 ao mês (não pode acelerar). Compra vantajosa aumenta o lucro real → **no mínimo** 1/60 ao mês (não pode adiar). Mais e menos-valia → viram custo do bem.
+> **O erro clássico:** trocar "máximo" e "mínimo"; aceitar o goodwill entre partes dependentes ou sem laudo tempestivo.
+
+> [!info]- Ponte
+> - [[#IRPJ: responsabilidade dos sucessores (RIR/2018, arts. 196 a 199)]]: sucessão e solidariedade na cisão.
+> - [[#IRPJ: fato gerador, período de apuração e eventos especiais (RIR/2018, arts. 209, 210, 217 e 232)]]: data do evento e balanço específico.
+> - [[#IRPJ: compensação de prejuízos fiscais — trava de 30%, não operacionais e atividade rural (RIR/2018, arts. 579 a 585)]]: a sucessora não compensa o prejuízo da sucedida.
+> - [[#IRPJ: incentivos — transferência na incorporação, perda e restrição (RIR/2018, arts. 670 a 675)]]: incentivos passam à incorporadora só a pedido.
+> - [[#IRPJ: investimentos avaliados pelo MEP — desdobramento do custo, ajustes e baixa (RIR/2018, arts. 420 a 426 e 507 a 509)]]: de onde vêm as três subcontas.
+
 ### IRPJ: lucros no exterior — regra geral, filiais e sucursais (RIR/2018, art. 446; Lei 9.532/1997, art. 1º)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
@@ -6064,2238 +5051,6 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > [!info]- Ponte
 > - [[#IRPJ: compensação de prejuízos fiscais — trava de 30%, não operacionais e atividade rural (RIR/2018, arts. 579 a 585)]]: a trava geral.
 > - [[#IRPF: atividade rural da pessoa física (RIR/2018, arts. 50 a 56)]]: as mesmas atividades na pessoa física.
-
-### IRPJ: reorganizações societárias — mais-valia, goodwill e compra vantajosa na incorporação (RIR/2018, arts. 431 a 435)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **O que o PDF repete (p. 52–55):** sucessão e solidariedade na cisão (art. 196), apuração na data do evento e balanço específico (arts. 217, § 1º, e 232), transformação sem efeito no período (art. 231), prejuízo da sucedida (art. 585) e transferência de incentivos (art. 670) já estão nos headings da ponte abaixo.
-- **Regra geral (art. 422, p. 55):** a amortização da mais-valia e do goodwill **não é dedutível** enquanto a investidora só detém a participação.
-- **Na incorporação, fusão ou cisão (p. 56–57):**
-
-| Parcela | Artigo | Tratamento depois do evento |
-| --- | --- | --- |
-| **Mais-valia** | 431 | integra o custo do bem que lhe deu causa (depreciação, amortização, exaustão e ganho de capital); se o bem não foi para a sucessora na cisão, dedução em quotas mensais em **no mínimo 5 anos** |
-| **Menos-valia** | 432 | integra o custo do bem; se o bem não foi, tributação em quotas mensais em **no máximo 5 anos** |
-| **Goodwill** | 433 | **pode** ser excluído à razão de <mark>1/60, no máximo</mark>, por mês |
-| **Compra vantajosa** | 434 | **deve** ser computada à razão de <mark>1/60, no mínimo</mark>, por mês |
-
-- **Condições (arts. 431, § 3º, e 433, § 1º):** aquisição entre **partes não dependentes**; laudo elaborado e protocolado ou registrado **no prazo**; valores identificáveis em subcontas. O laudo com vícios relevantes é desconsiderado. A vedação por falta de laudo não alcança participações adquiridas até 31/12/2013 (optantes) ou 31/12/2014.
-- **Incorporação reversa (§ 4º do art. 433 e § 6º do art. 431):** vale também quando a incorporada, fusionada ou cindida é a **própria investidora** (a investida incorpora a investidora: o "ágio de si mesmo", p. 57).
-- **Partes dependentes (art. 435):** mesmo controlador; relação de controle entre adquirente e alienante; alienante sócio, titular, conselheiro ou administrador da adquirente; parente ou afim **até o 3º grau**, cônjuge ou companheiro dessas pessoas; outras relações com dependência comprovada. Nesses casos **não há** o aproveitamento dos arts. 431 e 433.
-
-> [!quote]- Texto literal: RIR/2018, arts. 431 a 435 (Planalto, vigente)
-> Art. 431. Nas hipóteses de incorporação, fusão ou cisão, o saldo existente na contabilidade, na data da aquisição da participação societária, referente à mais-valia de que trata o inciso II do caput do art. 421, decorrente da aquisição de participação societária entre partes não dependentes, poderá ser considerado como integrante do custo do bem ou do direito que lhe deu causa, para fins de determinação de ganho ou perda de capital e do cômputo da depreciação, da amortização ou da exaustão (Lei nº 12.973, de 2014, art. 20, caput).
-> § 1º Se o bem ou o direito que deu causa ao valor de que trata o caput não houver sido transferido, na hipótese de cisão, para o patrimônio da sucessora, esta poderá, para fins de apuração do lucro real, deduzir a referida importância em quotas fixas mensais e no prazo mínimo de cinco anos, contado da data do evento (Lei nº 12.973, de 2014, art. 20, § 1º).
-> § 2º A dedutibilidade da despesa de depreciação, amortização ou exaustão fica condicionada a que o bem ou o direito esteja intrinsecamente relacionado com a produção ou a comercialização dos bens e dos serviços (Lei nº 12.973, de 2014, art. 20, § 2º).
-> § 3º O contribuinte não poderá utilizar o disposto neste artigo quando (Lei nº 12.973, de 2014, art. 20, § 3º):
-> I - o laudo a que se refere o § 2º do art. 421 não for elaborado e protocolado ou registrado tempestivamente; ou
-> II - os valores que compõem o saldo da mais-valia não puderem ser identificados em decorrência da não observância ao disposto no § 3º do art. 427 ou no § 1º do art. 437.
-> § 4º O laudo de que trata o inciso I do § 3º será desconsiderado na hipótese em que os dados dele constantes apresentarem comprovadamente vícios ou incorreções de caráter relevante (Lei nº 12.973, de 2014, art. 20, § 4º).
-> § 5º A vedação prevista no inciso I do § 3º não se aplica às participações societárias adquiridas (Lei nº 12.973, de 2014, art. 20, § 5º):
-> I - até 31 de dezembro de 2013, para os optantes a que se refere o §1º do art. 211; ou
-> II - até 31 de dezembro de 2014, para os demais casos.
-> § 6º O disposto neste artigo aplica-se inclusive quando a empresa incorporada, fusionada ou cindida for aquela que detinha a propriedade da participação societária (Lei nº 12.973, de 2014, art. 24).
->
-> Art. 432. Nas hipóteses de incorporação, fusão ou cisão, o saldo existente na contabilidade, na data da aquisição da participação societária, referente à menos-valia de que trata o inciso II do caput do art. 421 deverá ser considerado como integrante do custo do bem ou do direito que lhe deu causa para fins de determinação de ganho ou perda de capital e do cômputo da depreciação, da amortização ou da exaustão (Lei nº 12.973, de 2014, art. 21, caput).
-> § 1º Se o bem ou o direito que deu causa ao valor de que trata o caput não houver sido transferido, na hipótese de cisão, para o patrimônio da sucessora, esta poderá, para fins de apuração do lucro real, diferir o reconhecimento da referida importância e oferecer à tributação quotas fixas mensais no prazo máximo de cinco anos, contado da data do evento (Lei nº 12.973, de 2014, art. 21, § 1º).
-> § 2º A dedutibilidade da despesa de depreciação, amortização ou exaustão fica condicionada a que o bem ou o direito esteja intrinsecamente relacionado com a produção ou a comercialização dos bens e dos serviços (Lei nº 12.973, de 2014, art. 21, § 2º).
-> § 3º O valor de que trata o caput será considerado como integrante do custo dos bens ou dos direitos que forem realizados em menor prazo depois da data do evento quando (Lei nº 12.973, de 2014, art. 21, § 3º):
-> I - o laudo a que se refere o § 2º do art. 421 não for elaborado e tempestivamente protocolado ou registrado; ou
-> II - os valores que compõem o saldo da menos-valia não puderem ser identificados em decorrência da não observância ao disposto no § 3º do art. 427 ou no § 1º do art. 437.
-> § 4º O laudo de que trata o inciso I do § 3º será desconsiderado na hipótese em que os dados dele constantes apresentarem comprovadamente vícios ou incorreções de caráter relevante (Lei nº 12.973, de 2014, art. 21, § 4º).
-> § 5º A vedação prevista no inciso I do § 3º não se aplica às participações societárias adquiridas (Lei nº 12.973, de 2014, art. 20, § 5º):
-> I - até 31 de dezembro de 2013, para os optantes a que se refere o §1º do art. 211; ou
-> II - até 31 de dezembro de 2014, para os demais casos.
-> § 6º O disposto neste artigo aplica-se inclusive quando a empresa incorporada, fusionada ou cindida for aquela que detinha a propriedade da participação societária (Lei nº 12.973, de 2014, art. 24).
->
-> Art. 433. A pessoa jurídica que absorver patrimônio de outra em decorrência de incorporação, fusão ou cisão, na qual detinha participação societária adquirida com ágio por rentabilidade futura (goodwill) decorrente da aquisição de participação societária entre partes não dependentes, apurado de acordo com o disposto no inciso III do caput do art. 421, poderá excluir, para fins de apuração do lucro real dos períodos de apuração subsequentes, o saldo do referido ágio existente na contabilidade na data da aquisição da participação societária à razão de um sessenta avos, no máximo, para cada mês do período de apuração (Lei nº 12.973, de 2014, art. 22, caput).
-> § 1º O contribuinte não poderá utilizar o disposto neste artigo quando (Lei nº 12.973, de 2014, art. 22, § 1º):
-> I - o laudo a que se refere o § 2º do art. 421 não for elaborado e tempestivamente protocolado ou registrado; e
-> II - os valores que compõem o saldo do ágio por rentabilidade futura (goodwill) não puderem ser identificados em decorrência da não observância ao disposto no § 3º do art. 427 ou no § 1º do art. 437.
-> § 2º O laudo de que trata o inciso I do § 1º será desconsiderado na hipótese em que os dados dele constantes apresentarem comprovadamente vícios ou incorreções de caráter relevante (Lei nº 12.973, de 2014, art. 22, § 2º).
-> § 3º A vedação prevista no inciso I do § 1º não se aplica às participações societárias adquiridas (Lei nº 12.973, de 2014, art. 20, § 5º):
-> I - até 31 de dezembro de 2013, para os optantes a que se refere o §1º do art. 211; ou
-> II - até 31 de dezembro de 2014, para os demais casos.
-> § 4º O disposto neste artigo aplica-se inclusive quando a empresa incorporada, fusionada ou cindida for aquela que detinha a propriedade da participação societária (Lei nº 12.973, de 2014, art. 24).
->
-> Art. 434. A pessoa jurídica que absorver patrimônio de outra em decorrência de incorporação, fusão ou cisão, na qual detinha participação societária adquirida com ganho proveniente de compra vantajosa de acordo com o § 4º do art. 421, deverá computar o referido ganho para fins de determinação do lucro real dos períodos de apuração subsequentes à data do evento à razão de um sessenta avos, no mínimo, para cada mês do período de apuração (Lei nº 12.973, de 2014, art. 23, caput).
-> Parágrafo único. O disposto neste artigo aplica-se inclusive quando a empresa incorporada, fusionada ou cindida for aquela que detinha a propriedade da participação societária (Lei nº 12.973, de 2014, art. 24).
->
-> Art. 435. Para fins do disposto nos art. 431 e art. 433, consideram-se partes dependentes quando (Lei nº 12.973, de 2014, art. 25, caput):
-> I - o adquirente e o alienante são controlados, direta ou indiretamente, pela mesma parte ou partes (Lei nº 12.973, de 2014, art. 25, caput, inciso I);
-> II - houver relação de controle entre o adquirente e o alienante (Lei nº 12.973, de 2014, art. 25, caput, inciso II);
-> III - o alienante for sócio, titular, conselheiro ou administrador da pessoa jurídica adquirente (Lei nº 12.973, de 2014, art. 25, caput, inciso III);
-> IV - o alienante for parente ou afim até o terceiro grau, cônjuge ou companheiro das pessoas relacionadas no inciso III (Lei nº 12.973, de 2014, art. 25, caput, inciso IV); ou
-> V - em decorrência de outras relações não descritas no inciso I ao inciso IV, em que fique comprovada a dependência societária (Lei nº 12.973, de 2014, art. 25, caput, inciso V).
-> Parágrafo único. Na hipótese de participação societária adquirida em estágios, a relação de dependência entre o alienante e o adquirente de que trata este artigo deverá ser verificada no ato da primeira aquisição, desde que as condições do negócio estejam previstas no instrumento negocial (Lei nº 12.973, de 2014, art. 25, parágrafo único).
-
-> [!warning]- Divergências do PDF
-> - O PDF (p. 57) atribui ao "§ 3º do art. 433" a incorporação reversa, mas transcreve o § 4º, que é o certo.
-> - O RIR, art. 433, § 1º, liga os incisos I e II por "e". A Lei 12.973, art. 22, § 1º (Planalto), fonte do dispositivo, não usa conjunção: são duas vedações autônomas (falta de laudo tempestivo **ou** goodwill não identificável em subconta), como no art. 431, § 3º, que usa "ou".
-> - Declaração da sucedida: o PDF (p. 54) diz "até o último dia útil do mês subsequente ao do evento"; o RIR, art. 232, § 4º, deixa forma e prazo para a RFB e dispensa a incorporadora sob o mesmo controle desde o ano anterior (§ 5º).
-
-> [!tip]- Lupa: no máximo × no mínimo
-> **A ideia em uma frase:** o que reduz imposto vai devagar; o que aumenta vai depressa.
-> **Passo a passo:** goodwill reduz o lucro real → **no máximo** 1/60 ao mês (não pode acelerar). Compra vantajosa aumenta o lucro real → **no mínimo** 1/60 ao mês (não pode adiar). Mais e menos-valia → viram custo do bem.
-> **O erro clássico:** trocar "máximo" e "mínimo"; aceitar o goodwill entre partes dependentes ou sem laudo tempestivo.
-
-> [!info]- Ponte
-> - [[#IRPJ: responsabilidade dos sucessores (RIR/2018, arts. 196 a 199)]]: sucessão e solidariedade na cisão.
-> - [[#IRPJ: fato gerador, período de apuração e eventos especiais (RIR/2018, arts. 209, 210, 217 e 232)]]: data do evento e balanço específico.
-> - [[#IRPJ: compensação de prejuízos fiscais — trava de 30%, não operacionais e atividade rural (RIR/2018, arts. 579 a 585)]]: a sucessora não compensa o prejuízo da sucedida.
-> - [[#IRPJ: incentivos — transferência na incorporação, perda e restrição (RIR/2018, arts. 670 a 675)]]: incentivos passam à incorporadora só a pedido.
-> - [[#IRPJ: investimentos avaliados pelo MEP — desdobramento do custo, ajustes e baixa (RIR/2018, arts. 420 a 426 e 507 a 509)]]: de onde vêm as três subcontas.
-
-## ITR
-- [ ] status [dom:: 0] [peso:: 2]
-- Ficha RFB/FGV (`fichado`): [[06 - ITR (Lei 9.393-1996)]]
-
-### ITR: extrafiscalidade, imunidade da pequena gleba e isenções (CF, art. 153, § 4º; Lei 9.393/1996, arts. 2º, 3º e 3º-A)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Perfil (PDF 13, p. 3):** imposto de competência **privativa da União**, com finalidade <mark>extrafiscal</mark> (instrumento de política agrária). A EC 42/2003 trouxe ao art. 153, § 4º, a **progressividade** para desestimular a manutenção de propriedades improdutivas. ⚠️ "Estimular a produtividade" e "desestimular propriedades improdutivas" são a mesma ideia com sinal trocado.
-- **Princípios (p. 5):** legalidade, anterioridade anual, noventena e irretroatividade **se aplicam** ao ITR. ⚠️ Ser extrafiscal não tira o ITR da anterioridade nem da noventena (p. 9).
-- **Imunidade da pequena gleba (CF, art. 153, § 4º, II; Lei 9.393, art. 2º, p. 3–4):** não incide sobre a pequena gleba que o proprietário explore, **só ou com sua família**, se **não possuir outro imóvel**. O PDF chama de imunidade **mista** (critério objetivo, a área, e subjetivo, o dono sem outro imóvel). Limites de área:
-
-| Localização do imóvel | Pequena gleba (área igual ou inferior a) |
-| --- | --- |
-| Amazônia Ocidental ou Pantanal mato-grossense e sul-mato-grossense | <mark>100 ha</mark> |
-| Polígono das Secas ou Amazônia Oriental | <mark>50 ha</mark> |
-| Qualquer outro município | <mark>30 ha</mark> |
-
-- **Isenção do assentamento (art. 3º, I, p. 4):** imóvel em programa oficial de reforma agrária, caracterizado como **assentamento**, que cumpra **cumulativamente**: (a) exploração por **associação ou cooperativa** de produção; (b) **fração ideal por família** dentro dos limites da tabela acima; (c) assentado **sem outro imóvel**. Exemplo do PDF: em São Paulo (30 ha), fração ideal de 40 ha perde a isenção, ainda que haja cooperativa e o assentado não tenha outro imóvel.
-- **Fora do PDF (Lei 9.393, Planalto):** também é isento o **conjunto de imóveis rurais** de um mesmo proprietário cuja **área total** caiba nos limites da tabela, se ele o explorar só ou com a família (admitida ajuda eventual de terceiros) e **não possuir imóvel urbano** (art. 3º, II). Desde a Lei 13.043/2014, são isentos os imóveis reconhecidos como ocupados por **remanescentes de quilombos**, sob ocupação direta e explorados pelos membros da comunidade (art. 3º-A).
-- ⚠️ Pequena gleba = **imunidade** (está na CF); assentamento, conjunto de imóveis e quilombo = **isenção** (estão na lei). A imunidade do art. 2º e as isenções do art. 3º dispensam o DIAT (art. 8º, § 3º); o § 3º não cita o art. 3º-A.
-
-> [!quote]- Texto literal: CF, art. 153, § 4º (EC 42/2003)
-> § 4º O imposto previsto no inciso VI do caput:
-> I – será progressivo e terá suas alíquotas fixadas de forma a desestimular a manutenção de propriedades improdutivas;
-> II – não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel;
-> III – será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal.
-
-> [!quote]- Texto literal: Lei 9.393/1996, arts. 2º, 3º e 3º-A (Planalto, vigente)
-> Art. 2º Nos termos do art. 153, § 4º, in fine, da Constituição, o imposto não incide sobre pequenas glebas rurais, quando as explore, só ou com sua família, o proprietário que não possua outro imóvel.
-> Parágrafo único. Para os efeitos deste artigo, pequenas glebas rurais são os imóveis com área igual ou inferior a :
-> I - 100 ha, se localizado em município compreendido na Amazônia Ocidental ou no Pantanal mato-grossense e sul-mato-grossense;
-> II - 50 ha, se localizado em município compreendido no Polígono das Secas ou na Amazônia Oriental;
-> III - 30 ha, se localizado em qualquer outro município.
->
-> Art. 3º São isentos do imposto:
-> I - o imóvel rural compreendido em programa oficial de reforma agrária, caracterizado pelas autoridades competentes como assentamento, que, cumulativamente, atenda aos seguintes requisitos:
-> a) seja explorado por associação ou cooperativa de produção;
-> b) a fração ideal por família assentada não ultrapasse os limites estabelecidos no artigo anterior;
-> c) o assentado não possua outro imóvel.
-> II - o conjunto de imóveis rurais de um mesmo proprietário, cuja área total observe os limites fixados no parágrafo único do artigo anterior, desde que, cumulativamente, o proprietário:
-> a) o explore só ou com sua família, admitida ajuda eventual de terceiros;
-> b) não possua imóvel urbano.
->
-> Art. 3º-A. Os imóveis rurais oficialmente reconhecidos como áreas ocupadas por remanescentes de comunidades de quilombos que estejam sob a ocupação direta e sejam explorados, individual ou coletivamente, pelos membros destas comunidades são isentos do Imposto sobre a Propriedade Territorial Rural - ITR.
-> § 1o Ficam dispensados a constituição de créditos da Fazenda Nacional, a inscrição na Dívida Ativa da União e o ajuizamento da respectiva execução fiscal, e cancelados o lançamento e a inscrição relativos ao ITR referentes aos imóveis rurais de que trata o caput a partir da data do registro do título de domínio previsto no art. 68 do Ato das Disposições Constitucionais Transitórias.
-> § 2o Observada a data prevista no § 1o, não serão aplicadas as penalidades estabelecidas nos arts. 7o e 9o para fatos geradores ocorridos até a data de publicação da lei decorrente da conversão da Medida Provisória no 651, de 9 de julho de 2014, e ficam anistiados os valores decorrentes de multas lançadas pela apresentação da declaração do ITR fora do prazo.
-
-> [!tip]- Lupa: imunidade × isenção no ITR
-> **A ideia em uma frase:** a CF protege o pequeno produtor que vive da sua única terra; a lei estende o benefício ao assentamento, a quem tem vários imóveis pequenos e aos quilombos, mas por isenção, com requisitos que se somam.
-> **O passo a passo:** (1) o imóvel cabe na tabela (100, 50 ou 30 ha conforme a região)? (2) se é **um só imóvel** e o dono não tem **outro imóvel** (de qualquer tipo), é imunidade; (3) se são **vários imóveis rurais** que somados cabem na tabela, o dono os explora com a família e **não tem imóvel urbano**, é isenção do art. 3º, II; (4) se é **assentamento**, confira os três requisitos cumulativos, com a tabela aplicada à **fração ideal por família**, não à área do assentamento inteiro. *Exemplo ilustrativo (sem lastro):* produtor no Polígono das Secas com dois sítios rurais de 20 ha cada e um apartamento na cidade não tem imunidade (tem outro imóvel) nem isenção do art. 3º, II (tem imóvel urbano).
-> **O erro clássico:** dizer que o ITR "incidirá" sobre a pequena gleba, chamar de isenção o que é imunidade (e vice-versa) ou esquecer que basta faltar **um** requisito do assentamento para perder a isenção.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: o quadro dos §§ 1º a 5º e o texto literal do § 4º.
-> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: isenção é dispensa legal, diferente da imunidade constitucional.
-
-### ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Regra constitucional (CF, art. 153, § 4º, III; PDF 13, p. 4):** o ITR **será fiscalizado e cobrado pelos Municípios que assim optarem**, na forma da lei, desde que não implique **redução do imposto** ou outra forma de **renúncia fiscal**. É <mark>delegação da capacidade tributária ativa</mark>: a **competência** continua da União.
-- **Quanto fica com o Município (p. 4 e 19–22):** optante = <mark>totalidade</mark> do ITR dos imóveis nele situados; não optante = **50%** (CF, art. 158, II).
-- **Lei 11.250/2005, art. 1º (p. 4–5):** a União, pela Receita Federal, pode celebrar convênio com o **DF e os Municípios** para delegar a **fiscalização, inclusive o lançamento** de ofício, e a **cobrança** do ITR, sem prejuízo da competência **supletiva** da Receita. Aplica-se a **legislação federal** de regência: o Município conveniado não concede isenção nem cria obrigação acessória por lei municipal.
-- **Decreto 6.433/2008 (p. 5):** a Receita disciplina as obrigações acessórias, observadas as resoluções do **CGITR** (art. 12); <mark class="prova" style="background:rgba(0,170,170,0.28)">o **termo de opção** é **exclusivamente eletrônico**, com certificado digital do ente (art. 10, § 1º)</mark>; o convênio pode ser **denunciado a qualquer tempo** (art. 11), com efeitos a partir de **1º de janeiro do ano seguinte** à denúncia (art. 11, p. u.).
-- **Pelo decreto vigente (Planalto), além do PDF:** a opção produz efeitos, de forma irretratável, a partir do **primeiro dia útil do segundo mês** seguinte à sua realização (art. 10, § 2º) e se **prorroga automaticamente** (art. 10, § 7º); a União denuncia o convênio se o ente deixar de cumprir os requisitos (art. 11, II); enquanto o CGITR não regulamentar, o repasse segue as datas decendiais do **FPM** (art. 13, p. u.).
-
-> [!warning]- Divergência do PDF (p. 5)
-> O PDF diz que a celebração ocorre "por intermédio da Receita Federal, sem anuência do Ministério das Cidades". O Decreto 6.433/2008 (Planalto) fala só da Receita Federal e do CGITR; não há menção a Ministério das Cidades. A parte "sem anuência" fica sem lastro na norma.
-
-> [!quote]- Texto literal: Lei 11.250/2005, art. 1º (Planalto, vigente)
-> Art. 1º A União, por intermédio da Secretaria da Receita Federal, para fins do disposto no inciso III do § 4º do art. 153 da Constituição Federal, poderá celebrar convênios com o Distrito Federal e os Municípios que assim optarem, visando a delegar as atribuições de fiscalização, inclusive a de lançamento dos créditos tributários, e de cobrança do Imposto sobre a Propriedade Territorial Rural, de que trata o inciso VI do art. 153 da Constituição Federal, sem prejuízo da competência supletiva da Secretaria da Receita Federal.
-> § 1º Para fins do disposto no caput deste artigo, deverá ser observada a legislação federal de regência do Imposto sobre a Propriedade Territorial Rural.
-> § 2º A opção de que trata o caput deste artigo não poderá implicar redução do imposto ou qualquer outra forma de renúncia fiscal.
-
-> [!quote]- Texto literal: Decreto 6.433/2008, arts. 10 a 13 (Planalto, vigente)
-> Art. 10. A celebração de convênio da União, por intermédio da Secretaria da Receita Federal do Brasil, com os Municípios e o Distrito Federal para efeito de delegação das atribuições de fiscalização, lançamento de ofício e cobrança do ITR, estará condicionada:
-> I - à protocolização, pelo Município ou pelo Distrito Federal, do termo de opção; e
-> II - ao cumprimento dos requisitos e condições necessários à celebração do convênio, estabelecidos pela Secretaria da Receita Federal do Brasil, observadas as resoluções do CGITR.
-> § 1o O termo de opção previsto neste artigo, na forma definida pelo CGITR, será exercido exclusivamente por meio eletrônico, com assinatura eletrônica do Distrito Federal ou do Município optante, mediante utilização de certificado digital válido, e estará disponível no portal do ITR, na página da Secretaria da Receita Federal do Brasil na Internet, no endereço eletrônico <http://www.receita.fazenda.gov.br>.
-> § 2o Cumpridas as exigências previstas nos incisos I e II do caput, a opção produzirá efeitos, de forma irretratável, a partir do primeiro dia útil do segundo mês subseqüente à data da sua realização.
-> § 3o O Município ou o Distrito Federal optante fará jus à totalidade do produto da arrecadação do ITR referente aos imóveis rurais nele situados, a partir do momento disciplinado no convênio.
-> § 4o O portal do ITR conterá a relação dos optantes, as informações e os aplicativos relacionados com o ITR, inclusive os modelos de documentos utilizados nas atividades de fiscalização e cobrança do imposto.
-> § 5o O indeferimento da opção será formalizado pelo CGITR, observado o devido procedimento estabelecido na legislação federal.
-> § 6o A opção de que trata o caput não poderá implicar redução do imposto ou qualquer outra forma de renúncia fiscal.
-> § 7o Ressalvada a hipótese prevista no art. 11, a opção pelo convênio será automaticamente prorrogada para os anos-calendário seguintes.
->
-> Art. 11. O convênio poderá ser denunciado a qualquer tempo, na forma disciplinada pelo CGITR:
-> I - pelo Município ou pelo Distrito Federal, por simples desistência de sua opção; ou
-> II - pela União, por intermédio da Secretaria da Receita Federal do Brasil, no caso de inobservância das condições estabelecidas no inciso II do art. 10.
-> Parágrafo único. A denúncia do convênio, em qualquer caso, produzirá efeitos a partir de 1o de janeiro do ano subseqüente àquele em que ocorrer a denúncia.
->
-> Art. 12. Compete à Secretaria da Receita Federal do Brasil dispor sobre as obrigações acessórias relativas ao ITR, inclusive, estabelecendo forma, prazo e condições para o seu cumprimento, observadas as resoluções do CGITR.
->
-> Art. 13. O CGITR definirá o sistema de repasses do total arrecadado, inclusive encargos legais, para o Distrito Federal ou para os Municípios optantes.
-> Parágrafo único. Enquanto o CGITR não regulamentar o prazo para o repasse previsto no caput, esse repasse será efetuado nas mesmas condições e datas em que são transferidos decendialmente os recursos do Fundo de Participação dos Municípios, vedada qualquer forma de retenção ou condição suspensiva da transferência.
-
-> [!quote]- Texto literal: CF, art. 158, II
-> Art. 158. Pertencem aos Municípios: (...)
-> II – cinquenta por cento do produto da arrecadação do imposto da União sobre a propriedade territorial rural, relativamente aos imóveis neles situados, cabendo a totalidade na hipótese da opção a que se refere o art. 153, § 4º, III;
-
-> [!tip]- Lupa: competência × capacidade ativa no ITR
-> **A ideia em uma frase:** a União continua dona do imposto (cria, muda alíquota, concede isenção); o Município que opta só ganha o papel de fiscalizar, lançar e cobrar, e por isso fica com tudo o que arrecadar.
-> **O passo a passo:** (1) quem **institui**? Sempre a União (art. 153, VI); (2) quem **fiscaliza e cobra**? A Receita, ou o Município/DF que firmar convênio; (3) qual **lei** se aplica? Sempre a federal; (4) quanto fica com o Município? 100% se optou, 50% se não optou; (5) o convênio pode reduzir o imposto? Nunca.
-> **O erro clássico:** chamar o convênio de "transferência de competência", dizer que o optante fica com "metade", que a fiscalização é "privativa" dos auditores federais, que o convênio é vedado por ser delegação ou que o Município passa a ter competência "residual" para o ITR.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)]]: a competência é indelegável; a capacidade ativa, não.
-> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o ITR na repartição (50% ou totalidade).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q48 (gab. B · oficial)
-> **Trecho usado:** "o termo de opção é exclusivamente eletrônico, com certificado digital do ente (art. 10, § 1º)"
-> **Como cobrou:** literalidade — Decreto 6.433/2008 art. 10, § 1º: convênio ITR tem opção exclusivamente eletrônica com certificado digital
-> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q48]]
-
-### ITR: fato gerador, imóvel rural, zona urbana e destinação (CTN, arts. 29 e 32; DL 57/1966, art. 15; Lei 9.393/1996, art. 1º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **CTN, art. 29 (p. 5):** fato gerador = **propriedade, domínio útil ou posse** de **imóvel por natureza**, como definido na lei civil, localizado **fora da zona urbana** do Município. Imóvel por natureza = o **solo nu** e o que a natureza lhe agregou (árvores, vegetação).
-- **Lei 9.393, art. 1º (Planalto; o PDF não transcreve):** o ITR é de **apuração anual** e o fato gerador se dá em <mark>1º de janeiro de cada ano</mark>. Incide inclusive sobre imóvel **declarado de interesse social para reforma agrária**, enquanto não transferida a propriedade, **salvo imissão prévia na posse** (§ 1º). Imóvel rural = área **contínua**, de uma ou mais parcelas, na zona rural (§ 2º).
-- **Zona urbana (CTN, art. 32, §§ 1º e 2º, p. 6):** a definida em **lei municipal**, com pelo menos **2** dos melhoramentos públicos: meio-fio ou calçamento com canalização pluvial; abastecimento de água; esgoto; iluminação pública; escola primária ou posto de saúde a até **3 km**. A lei municipal também pode considerar urbanas as **áreas urbanizáveis ou de expansão urbana** de loteamentos aprovados, ainda que fora dessas zonas.
-- **Destinação (DL 57/1966, art. 15, p. 6–7):** imóvel **comprovadamente** usado em exploração **extrativa vegetal, agrícola, pecuária ou agroindustrial** paga <mark>ITR, e não IPTU</mark>, mesmo situado em zona urbana. O STJ reconheceu a validade do DL 57/66 com status de lei complementar (REsp 492.869/PR) e consolidou a regra no **Tema Repetitivo 174**; segundo o PDF, vale a exploração rural comprovada, inclusive pelo **locatário**. A revogação do art. 15 pela Lei 5.868/1972 está **suspensa** pela Resolução do Senado nº 9/2005 (Planalto).
-- ⚠️ Quem decide é a **destinação** comprovada, não só a localização. O PDF avisa: a questão costuma dar pistas (finalidade do imóvel ou menção ao DL 57).
-
-> [!quote]- Texto literal: CTN, art. 29 (Planalto)
-> Art. 29. O impôsto, de competência da União, sobre a propriedade territorial rural tem como fato gerador a propriedade, o domínio útil ou a posse de imóvel por natureza, como definido na lei civil, localizado fora da zona urbana do Município.
-
-> [!quote]- Texto literal: CTN, art. 32 (Planalto)
-> Art. 32. O impôsto, de competência dos Municípios, sôbre a propriedade predial e territorial urbana tem como fato gerador a propriedade, o domínio útil ou a posse de bem imóvel por natureza ou por acessão física, como definido na lei civil, localizado na zona urbana do Município.
-> § 1º Para os efeitos dêste impôsto, entende-se como zona urbana a definida em lei municipal; observado o requisito mínimo da existência de melhoramentos indicados em pelo menos 2 (dois) dos incisos seguintes, construídos ou mantidos pelo Poder Público:
-> I - meio-fio ou calçamento, com canalização de águas pluviais;
-> II - abastecimento de água;
-> III - sistema de esgotos sanitários;
-> IV - rêde de iluminação pública, com ou sem posteamento para distribuição domiciliar;
-> V - escola primária ou pôsto de saúde a uma distância máxima de 3 (três) quilômetros do imóvel considerado.
-> § 2º A lei municipal pode considerar urbanas as áreas urbanizáveis, ou de expansão urbana, constantes de loteamentos aprovados pelos órgãos competentes, destinados à habitação, à indústria ou ao comércio, mesmo que localizados fora das zonas definidas nos têrmos do parágrafo anterior.
-
-> [!quote]- Texto literal: DL 57/1966, art. 15 (Planalto; revogação suspensa pela RSF nº 9/2005)
-> Art 15. O disposto no art. 32 da Lei nº 5.172, de 25 de outubro de 1966, não abrange o imóvel de que, comprovadamente, seja utilizado em exploração extrativa vegetal, agrícola, pecuária ou agro-industrial, incidindo assim, sôbre o mesmo, o ITR e demais tributos com o mesmo cobrados.
-
-> [!quote]- Texto literal: Lei 9.393/1996, art. 1º (Planalto, vigente)
-> Art. 1º O Imposto sobre a Propriedade Territorial Rural - ITR, de apuração anual, tem como fato gerador a propriedade, o domínio útil ou a posse de imóvel por natureza, localizado fora da zona urbana do município, em 1º de janeiro de cada ano.
-> § 1º O ITR incide inclusive sobre o imóvel declarado de interesse social para fins de reforma agrária, enquanto não transferida a propriedade, exceto se houver imissão prévia na posse.
-> § 2º Para os efeitos desta Lei, considera-se imóvel rural a área contínua, formada de uma ou mais parcelas de terras, localizada na zona rural do município.
-> § 3º O imóvel que pertencer a mais de um município deverá ser enquadrado no município onde fique a sede do imóvel e, se esta não existir, será enquadrado no município onde se localize a maior parte do imóvel.
-
-> [!tip]- Lupa: ITR ou IPTU?
-> **A ideia em uma frase:** o CTN usa a localização (critério topográfico), mas o DL 57/66 manda olhar o uso: terra que produz no campo paga ITR mesmo dentro da cidade.
-> **O passo a passo:** (1) o imóvel está em zona urbana definida em lei municipal, com 2 melhoramentos (ou em área de expansão urbana)? Se não, é ITR; (2) se está, ele é **comprovadamente** usado em exploração extrativa vegetal, agrícola, pecuária ou agroindustrial? Se sim, ITR; se não, IPTU. Na Q28 da FGV 2023, o terreno de marinha em **área urbana** dedicado ao **cultivo de hortaliças** paga ITR, e o **foreiro** é contribuinte.
-> **O erro clássico:** a alternativa "por estar em área urbana, incide o IPTU, e não o ITR"; ou pôr "detenção" no fato gerador do art. 29 (o CTN fala em propriedade, domínio útil ou posse).
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)]]: o ITR no CTN.
-> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]: terreno de marinha em área urbana com cultivo de hortaliças.
-
-### ITR: imóvel em mais de um município, domicílio e endereço para intimação (Lei 9.393/1996, arts. 1º, § 3º, 4º, p. u., e 6º, § 3º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Imóvel em mais de um município (Lei 9.393, art. 1º, § 3º; PDF 13, p. 8):** enquadra-se no município da <mark>sede</mark> do imóvel; **só se não houver sede**, no da **maior parte** da área.
-- **Domicílio tributário (art. 4º, p. u., p. 8):** o **município de localização do imóvel**, <mark>vedada a eleição de qualquer outro</mark>.
-- **Endereço para intimação (art. 6º, § 3º, p. 8):** o contribuinte pode indicar no **DIAC** endereço diferente, **somente para intimação**, válido até ulterior alteração. Não muda o domicílio tributário.
-- Exemplo do PDF: 80% da área em Alfa e sede em Beta → enquadra em **Beta**. A receita **não** é repartida pelo percentual de área, e um convênio de Alfa não lhe dá a fiscalização nem a cobrança desse imóvel.
-
-> [!quote]- Texto literal: Lei 9.393/1996, arts. 1º, § 3º, 4º, parágrafo único, e 6º, § 3º (Planalto, vigente)
-> § 3º O imóvel que pertencer a mais de um município deverá ser enquadrado no município onde fique a sede do imóvel e, se esta não existir, será enquadrado no município onde se localize a maior parte do imóvel.
->
-> Art. 4º (...)
-> Parágrafo único. O domicílio tributário do contribuinte é o município de localização do imóvel, vedada a eleição de qualquer outro.
->
-> Art. 6º (...)
-> § 3º Sem prejuízo do disposto no parágrafo único do art. 4º, o contribuinte poderá indicar no DIAC, somente para fins de intimação, endereço diferente daquele constante do domicílio tributário, que valerá para esse efeito até ulterior alteração.
-
-> [!tip]- Lupa: sede antes da área
-> **A ideia em uma frase:** o imóvel rural tem um município só para o ITR, e a lei escolhe pela sede; a maior parte da área é critério de reserva.
-> **O passo a passo:** (1) o imóvel tem sede? O município é o dela; (2) não tem? O da maior parte da área; (3) esse município é o domicílio tributário, sem escolha do contribuinte; (4) para receber intimações, o DIAC pode indicar outro endereço. Na Q37 da FGV 2023 (75% em Alfa, sede em Beta), o domicílio é **Beta**.
-> **O erro clássico:** "o domicílio é o Município Alfa, onde situada a maior parte do imóvel" (Q37, alternativa A) ou dizer que o endereço do DIAC muda o domicílio.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Domicílio tributário (art. 127)]]: a regra geral do CTN, com eleição de domicílio; no ITR a eleição é vedada.
-
-### ITR: contribuinte, responsável e imóvel invadido (CTN, arts. 30 e 31; Lei 9.393/1996, arts. 4º e 5º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Contribuinte (CTN, art. 31; Lei 9.393, art. 4º; PDF 13, p. 8–9):** o **proprietário** (imóvel registrado em seu nome), o **titular do domínio útil** (enfiteuta ou foreiro) ou o **possuidor a qualquer título** (ex.: quem adquire por usucapião). "Posseiros" podem ser contribuintes: o PDF manda marcar como **certo**.
-- **Enfiteuse (p. 9):** o Código Civil (art. 2.038) proibiu novas enfiteuses e subenfiteuses; as existentes seguem o Código anterior até se extinguirem.
-- **Imóvel invadido (STJ, REsp 1.144.982/PR, p. 9):** segundo o PDF, não se cobra ITR, porque há perda do domínio e dos direitos inerentes à propriedade.
-- **Base de cálculo no CTN (art. 30, p. 9):** o **valor fundiário** (terra nua). ⚠️ Não é o valor venal (IPTU, art. 33), nem o dos bens transmitidos (ITBI, art. 38).
-- **Responsável (Lei 9.393, art. 5º, Planalto; fora do PDF):** o **sucessor, a qualquer título**, nos termos dos arts. 128 a 133 do CTN.
-
-> [!quote]- Texto literal: CTN, arts. 30 e 31 (Planalto)
-> Art. 30. A base do cálculo do impôsto é o valor fundiário.
->
-> Art. 31. Contribuinte do impôsto é o proprietário do imóvel, o titular de seu domínio útil, ou o seu possuidor a qualquer título.
-
-> [!quote]- Texto literal: Lei 9.393/1996, arts. 4º e 5º (Planalto, vigente)
-> Art. 4º Contribuinte do ITR é o proprietário de imóvel rural, o titular de seu domínio útil ou o seu possuidor a qualquer título.
-> Parágrafo único. O domicílio tributário do contribuinte é o município de localização do imóvel, vedada a eleição de qualquer outro.
->
-> Art. 5º É responsável pelo crédito tributário o sucessor, a qualquer título, nos termos dos arts. 128 a 133 da Lei nº 5.172, de 25 de outubro de 1966 (Sistema Tributário Nacional).
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Responsabilidade Tributária (arts. 128 a 138 do CTN);]]: a responsabilidade dos sucessores a que o art. 5º remete.
-> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]: o foreiro é contribuinte do ITR.
-
-### ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **DITR = DIAC + DIAT (PDF 13, p. 10):** a declaração reúne o **DIAC** (informações **cadastrais**) e o **DIAT** (informações de **apuração**). É no DIAT que se declara o VTN.
-- **DIAC (art. 6º, p. 11):** o contribuinte **ou seu sucessor** informa os dados cadastrais de cada imóvel e qualquer alteração. Prazo de <mark>60 dias</mark> <mark style="background:rgba(255,0,0,0.25)">da ocorrência para comunicar</mark>: desmembramento, anexação, transmissão por alienação, sucessão *causa mortis*, cessão de direitos e constituição de reservas ou **usufruto**.
-- **CAFIR (art. 6º, § 2º, p. 11):** as informações cadastrais <mark>integram o CAFIR, administrado pela Receita Federal</mark>, que pode, **a qualquer tempo**, solicitar informações para atualizá-lo. ⚠️ Segundo o PDF, na prática atual o DIAC da DITR não atualiza o CAFIR (IN RFB 2.203/2024 e CNIR); em prova vale a literalidade do art. 6º.
-- **DIAT (art. 8º, p. 10):** entrega **obrigatória, todo ano, por imóvel**. O VTN declarado reflete o **preço de mercado** de terras em **1º de janeiro** e vale como **autoavaliação**. **Dispensados** do DIAT os imóveis imunes ou isentos dos arts. 2º e 3º (§ 3º, Lei 13.043/2014).
-- **Multa por atraso (Lei 9.393, arts. 7º e 9º, Planalto; fora do PDF):** DIAC ou DIAT entregue espontaneamente fora do prazo → <mark>1% ao mês ou fração</mark> sobre o imposto devido, **não inferior a R$ 50,00**, sem prejuízo da multa e dos juros pela falta de recolhimento.
-
-> [!quote]- Texto literal: Lei 9.393/1996, arts. 6º a 9º (Planalto, vigente)
-> Art. 6º O contribuinte ou o seu sucessor comunicará ao órgão local da Secretaria da Receita Federal (SRF), por meio do Documento de Informação e Atualização Cadastral do ITR - DIAC, as informações cadastrais correspondentes a cada imóvel, bem como qualquer alteração ocorrida, na forma estabelecida pela Secretaria da Receita Federal.
-> § 1º É obrigatória, <mark style="background:rgba(255,0,0,0.25)">no prazo de sessenta dias</mark>, contado de sua ocorrência, a comunicação das seguintes alterações:
-> I - desmembramento;
-> II - anexação;
-> III - transmissão, por alienação da propriedade ou dos direitos a ela inerentes, a qualquer título;
-> IV - sucessão causa mortis;
-> V - cessão de direitos;
-> VI - constituição de reservas ou usufruto.
-> § 2º As informações cadastrais <mark style="background:rgba(255,0,0,0.25)">integrarão o Cadastro de Imóveis Rurais - CAFIR, administrado pela Secretaria da Receita Federal</mark>, que poderá, a qualquer tempo, solicitar informações visando à sua atualização.
-> § 3º Sem prejuízo do disposto no parágrafo único do art. 4º, o contribuinte poderá indicar no DIAC, somente para fins de intimação, endereço diferente daquele constante do domicílio tributário, que valerá para esse efeito até ulterior alteração.
->
-> Art. 7º No caso de apresentação espontânea do DIAC fora do prazo estabelecido pela Secretaria da Receita Federal, será cobrada <mark style="background:rgba(255,0,0,0.25)">multa de 1% (um por cento) ao mês ou fração sobre o imposto devido</mark> não inferior a R$ 50,00 (cinqüenta reais), sem prejuízo da multa e dos juros de mora pela falta ou insuficiência de recolhimento do imposto ou quota.
->
-> Art. 8º O contribuinte do ITR entregará, obrigatoriamente, em cada ano, o Documento de Informação e Apuração do ITR - DIAT, correspondente a cada imóvel, observadas data e condições fixadas pela Secretaria da Receita Federal.
-> § 1º O contribuinte declarará, no DIAT, o Valor da Terra Nua - VTN correspondente ao imóvel.
-> § 2º O VTN refletirá o <mark style="background:rgba(255,0,0,0.25)">preço de mercado de terras, apurado em 1º de janeiro</mark> do ano a que se referir o DIAT, e será considerado auto-avaliação da terra nua a preço de mercado.
-> § 3º O contribuinte cujo imóvel se enquadre nas hipóteses estabelecidas nos arts. 2º e 3º <mark style="background:rgba(255,0,0,0.25)">fica dispensado da apresentação do DIAT</mark>.
->
-> Art. 9º A entrega do DIAT fora do prazo estabelecido sujeitará o contribuinte à multa de que trata o art. 7º, sem prejuízo da multa e dos juros de mora pela falta ou insuficiência de recolhimento do imposto ou quota.
-
-> [!info]- Ponte
-> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q37]]: a alternativa certa (B) é a literalidade do art. 6º, § 2º.
-
-### ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Os conceitos do art. 10, § 1º (PDF 13, p. 11–12):**
-  - **VTN:** valor do imóvel **menos** construções, instalações e benfeitorias; culturas permanentes e temporárias; pastagens cultivadas e melhoradas; florestas plantadas.
-  - **Área tributável:** área total **menos** APP e reserva legal; áreas de interesse ecológico declaradas por ato federal ou estadual; áreas imprestáveis declaradas de interesse ecológico; servidão ambiental; florestas nativas em estágio médio ou avançado de regeneração; áreas alagadas para reservatório de hidrelétrica autorizada.
-  - **VTNt:** <mark>VTN × (área tributável ÷ área total)</mark>.
-  - **Área aproveitável:** a passível de exploração agrícola, pecuária, granjeira, aquícola ou florestal, **menos** as benfeitorias úteis e necessárias e as áreas excluídas da tributável.
-  - **Área efetivamente utilizada:** a que **no ano anterior** foi plantada, serviu de pastagem (com índice de lotação), teve exploração extrativa (com índice de rendimento), atividade granjeira ou aquícola, ou projeto técnico.
-  - **GU:** <mark>área efetivamente utilizada ÷ área aproveitável</mark>, em percentual.
-- **Valor do imposto (art. 11, p. 12–13):** <mark>alíquota × VTNt</mark>; a alíquota sai do Anexo, cruzando **área total** e **GU**. Exemplo do PDF: VTN de R$ 500.000 e área tributável de 80% da total → VTNt de R$ 400.000. **Mínimo de R$ 10,00** (§ 2º).
-- **Sem área aproveitável (art. 11, § 1º, Planalto; fora do PDF):** aplicam-se as alíquotas do GU **acima de 80%**, conforme a área total.
-- **Regras do § 3º ao § 6º (Planalto; fora do PDF):** a Receita fixa os índices de lotação e de rendimento, ouvido o Conselho Nacional de Política Agrícola, e **dispensa** deles os imóveis com menos de 1.000, 500 ou 200 ha (mesmas três regiões da pequena gleba); o contribuinte pode usar dados do **arrendatário ou parceiro**; no extrativismo conta a área do **plano de manejo** aprovado e em dia; contam como utilizadas as áreas atingidas por **calamidade pública** decretada <mark>no ano anterior ao do fato gerador</mark> (Lei 15.574/2026) e as destinadas a **pesquisa** agrícola.
-- **APP sem ADA (STJ, REsp 665.123, p. 12):** o ITR é lançado por homologação, e a APP sai da base **sem** Ato Declaratório Ambiental do Ibama. A **reserva legal** sai integralmente; a mesma superfície enquadrada em duas exclusões é descontada **uma vez só** (p. 12).
-- **ADA × CAR (Lei 14.932/2024, p. 12):** a lei retirou a **obrigatoriedade do ADA** para reduzir o ITR (revogou o art. 17-O, § 1º, da Lei 6.938/1981) e autorizou o produtor a apresentar o **CAR** para apurar a área tributável (Lei 12.651/2012, art. 29, § 5º). Segundo o PDF, <mark class="prova" style="background:rgba(0,170,170,0.28)">a vistoria do Ibama com novo ADA de ofício (Lei 6.938, art. 17-O, § 5º)</mark> não torna o ADA obrigatório.
-
-**Anexo da Lei 9.393/1996: alíquotas (%) por área total e GU (p. 13; conferido no Planalto)**
-
-| Área total do imóvel (ha) | GU maior que 80% | maior que 65 até 80 | maior que 50 até 65 | maior que 30 até 50 | até 30 |
-| --- | --- | --- | --- | --- | --- |
-| Até 50 | 0,03 | 0,20 | 0,40 | 0,70 | 1,00 |
-| Maior que 50 até 200 | 0,07 | 0,40 | 0,80 | 1,40 | 2,00 |
-| Maior que 200 até 500 | 0,10 | 0,60 | 1,30 | 2,30 | 3,30 |
-| Maior que 500 até 1.000 | 0,15 | 0,85 | 1,90 | 3,30 | 4,70 |
-| Maior que 1.000 até 5.000 | 0,30 | 1,60 | 3,40 | 6,00 | 8,60 |
-| Acima de 5.000 | 0,45 | 3,00 | 6,40 | 12,00 | 20,00 |
-
-> [!quote]- Texto literal: Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11 (Planalto, vigente)
-> Art. 10. (...)
-> § 1º Para os efeitos de apuração do ITR, considerar-se-á:
-> I - VTN, o valor do imóvel, excluídos os valores relativos a:
-> a) construções, instalações e benfeitorias;
-> b) culturas permanentes e temporárias;
-> c) pastagens cultivadas e melhoradas;
-> d) florestas plantadas;
-> II - área tributável, a área total do imóvel, menos as áreas:
-> a) de preservação permanente e de reserva legal, previstas na Lei no 12.651, de 25 de maio de 2012;
-> b) de interesse ecológico para a proteção dos ecossistemas, assim declaradas mediante ato do órgão competente, federal ou estadual, e que ampliem as restrições de uso previstas na alínea anterior;
-> c) comprovadamente imprestáveis para qualquer exploração agrícola, pecuária, granjeira, aqüícola ou florestal, declaradas de interesse ecológico mediante ato do órgão competente, federal ou estadual;
-> d) sob regime de servidão ambiental;
-> e) cobertas por florestas nativas, primárias ou secundárias em estágio médio ou avançado de regeneração;
-> f) alagadas para fins de constituição de reservatório de usinas hidrelétricas autorizada pelo poder público.
-> III - VTNt, o valor da terra nua tributável, obtido pela multiplicação do VTN pelo quociente entre a área tributável e a área total;
-> IV - área aproveitável, a que for passível de exploração agrícola, pecuária, granjeira, aqüícola ou florestal, excluídas as áreas:
-> a) ocupadas por benfeitorias úteis e necessárias;
-> b) de que tratam as alíneas do inciso II deste parágrafo;
-> V - área efetivamente utilizada, a porção do imóvel que no ano anterior tenha:
-> a) sido plantada com produtos vegetais;
-> b) servido de pastagem, nativa ou plantada, observados índices de lotação por zona de pecuária;
-> c) sido objeto de exploração extrativa, observados os índices de rendimento por produto e a legislação ambiental;
-> d) servido para exploração de atividades granjeira e aqüícola;
-> e) sido o objeto de implantação de projeto técnico, nos termos do art. 7º da Lei nº 8.629, de 25 de fevereiro de 1993;
-> VI - Grau de Utilização - GU, a relação percentual entre a área efetivamente utilizada e a área aproveitável.
-> § 2º As informações que permitam determinar o GU deverão constar do DIAT.
-> § 3º Os índices a que se referem as alíneas "b" e "c" do inciso V do § 1º serão fixados, ouvido o Conselho Nacional de Política Agrícola, pela Secretaria da Receita Federal, que dispensará da sua aplicação os imóveis com área inferior a:
-> a) 1.000 ha, se localizados em municípios compreendidos na Amazônia Ocidental ou no Pantanal mato-grossense e sul-mato-grossense;
-> b) 500 ha, se localizados em municípios compreendidos no Polígono das Secas ou na Amazônia Oriental;
-> c) 200 ha, se localizados em qualquer outro município.
-> § 4º Para os fins do inciso V do § 1º, o contribuinte poderá valer-se dos dados sobre a área utilizada e respectiva produção, fornecidos pelo arrendatário ou parceiro, quando o imóvel, ou parte dele, estiver sendo explorado em regime de arrendamento ou parceria.
-> § 5º Na hipótese de que trata a alínea "c" do inciso V do § 1º, será considerada a área total objeto de plano de manejo sustentado, desde que aprovado pelo órgão competente, e cujo cronograma esteja sendo cumprido pelo contribuinte.
-> § 6º Será considerada como efetivamente utilizada a área dos imóveis rurais que, no ano anterior, estejam:
-> I - comprovadamente situados em área de ocorrência de calamidade pública, da qual resulte frustração de safras ou destruição de pastagens, decretada pelo Poder Público no ano anterior ao de ocorrência do fato gerador do ITR; (Redação dada pela Lei nº 15.574, de 2026)
-> II - oficialmente destinados à execução de atividades de pesquisa e experimentação que objetivem o avanço tecnológico da agricultura.
->
-> Art. 11. O valor do imposto será apurado aplicando-se sobre o Valor da Terra Nua Tributável - VTNt a alíquota correspondente, prevista no Anexo desta Lei, considerados a área total do imóvel e o Grau de Utilização - GU.
-> § 1º Na hipótese de inexistir área aproveitável após efetuadas as exclusões previstas no art. 10, § 1º, inciso IV, serão aplicadas as alíquotas, correspondentes aos imóveis com grau de utilização superior a 80% (oitenta por cento), observada a área total do imóvel.
-> § 2º Em nenhuma hipótese o valor do imposto devido será inferior a R$ 10,00 (dez reais).
-
-> [!quote]- Texto literal: Lei 12.651/2012, art. 29, § 5º, incluído pela Lei 14.932/2024 (Planalto)
-> § 5º É o produtor rural autorizado a apresentar o CAR de que trata o caput deste artigo, para fins de apuração da área tributável prevista no inciso II do § 1º do art. 10 da Lei nº 9.393, de 19 de dezembro de 1996, que dispõe sobre o Imposto sobre a Propriedade Territorial Rural (ITR).
-
-> [!tip]- Lupa: do VTN ao imposto
-> **A ideia em uma frase:** a alíquota mede o tamanho e a produtividade do imóvel (área total e GU); a base mede só o valor da terra que pode ser tributada (VTNt).
-> **O passo a passo:** (1) VTN = valor do imóvel sem benfeitorias, culturas, pastagens cultivadas e florestas plantadas; (2) área tributável = área total menos APP, reserva legal e demais exclusões; (3) VTNt = VTN × área tributável ÷ área total; (4) área aproveitável = área total menos benfeitorias e menos as exclusões; (5) GU = área utilizada ÷ área aproveitável; (6) alíquota do Anexo pela área **total** e pelo GU; (7) imposto = VTNt × alíquota, nunca abaixo de R$ 10,00. *Exemplo ilustrativo (sem lastro):* 1.000 ha, VTN de R$ 2.000.000, 200 ha de APP e reserva legal → área tributável 800 ha e VTNt R$ 1.600.000; aproveitável 750 ha (50 ha de benfeitorias), utilizada 525 ha → GU 70%; faixa "maior que 500 até 1.000" com GU "maior que 65 até 80" = 0,85% → ITR de R$ 13.600.
-> **O erro clássico:** aplicar a alíquota sobre o **VTN** em vez do **VTNt** (Q37 C da FGV 2023), usar a área tributável para achar a alíquota (é a área **total**) ou exigir ADA para excluir APP.
-
-> [!info]- Ponte
-> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q37]]: a alternativa C troca VTNt por VTN.
-
-**Vistoria do Ibama e novo ADA de ofício (Lei 6.938/1981, art. 17-O, § 5º):** embora a Lei 14.932/2024 tenha revogado o § 1º (dispensando a obrigatoriedade do ADA em favor do CAR), o **§ 5º permanece vigente**: constatada divergência em vistoria por amostragem, os técnicos do Ibama lavram <mark style="background:#fff88f">de ofício novo ADA com os dados reais</mark> e o encaminham à **RFB** para apuração do ITR devido.
-
-> [!quote]- Texto literal: Lei 6.938/1981, art. 17-O, § 5º (Planalto, baixado 2026-12-17)
-> **Art. 17-O, § 5º** Após a vistoria, realizada por amostragem, caso os dados constantes do ADA não coincidam com os efetivamente levantados pelos técnicos do Ibama, estes lavrarão, de ofício, novo ADA, contendo os dados reais, o qual será encaminhado à Secretaria da Receita Federal, para as providências cabíveis.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q47 (gab. C · oficial)
-> **Trecho usado:** "a vistoria do Ibama com novo ADA de ofício (Lei 6.938, art. 17-O, § 5º)…"
-> **Como cobrou:** literalidade — Lei 6.938/81 art. 17-O, § 5º: divergência em vistoria do Ibama gera novo ADA de ofício encaminhado à RFB
-> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q47]]
-
-### ITR: pagamento — prazo, quotas e acréscimos (Lei 9.393/1996, arts. 12 e 13)
-- [ ] status [dom:: 0] [peso:: 2]
-
-*Só pela Lei 9.393 (Planalto): o PDF 13 não trata do pagamento.*
-
-- **Prazo (art. 12):** até o **último dia útil do mês fixado para a entrega do DIAT**.
-- **Quotas (art. 12, p. u.):** à opção do contribuinte, em até <mark>3 quotas</mark> iguais, mensais e consecutivas; nenhuma **abaixo de R$ 50,00**; a primeira (ou única) vence no prazo do *caput*; as demais levam **Selic** acumulada mais **1%** no mês do pagamento; pode antecipar.
-- **Atraso (art. 13):** multa de mora de **0,33% ao dia**, limitada a <mark>20%</mark>, mais juros pela Selic e 1% no mês do pagamento.
-
-> [!quote]- Texto literal: Lei 9.393/1996, arts. 12 e 13 (Planalto, vigente)
-> Art. 12. O imposto deverá ser pago até o último dia útil do mês fixado para a entrega do DIAT.
-> Parágrafo único. À opção do contribuinte, o imposto a pagar poderá ser parcelado em até três quotas iguais, mensais e consecutivas, observando-se que:
-> I - nenhuma quota será inferior a R$ 50,00 (cinqüenta reais);
-> II - a primeira quota ou quota única deverá ser paga até a data fixada no caput;
-> III - as demais quotas, acrescidas de juros equivalentes à taxa referencial do Sistema de Liquidação e de Custódia (SELIC) para títulos federais, acumulada mensalmente, calculados a partir do primeiro dia do mês subseqüente à data fixada no caput até o último dia do mês anterior ao do pagamento, e de 1% (um por cento) no mês do pagamento, vencerão no último dia útil de cada mês;
-> IV - é facultado ao contribuinte antecipar, total ou parcialmente, o pagamento do imposto ou das quotas.
->
-> Art. 13. O pagamento do imposto fora dos prazos previstos nesta Lei será acrescido de:
-> I - multa de mora calculada à taxa de 0,33% (zero vírgula trinta e três por cento), por dia de atraso, não podendo ultrapassar 20% (vinte por cento), calculada a partir do primeiro dia subseqüente ao do vencimento do prazo previsto para o pagamento do imposto até o dia em que ocorrer o seu pagamento;
-> II - juros de mora calculados à taxa a que se refere o art. 12, parágrafo único, inciso III, a partir do primeiro dia do mês subseqüente ao vencimento do prazo até o mês anterior ao do pagamento, e de 1% (um por cento) no mês do pagamento.
-
-### ITR: lançamento por homologação e de ofício; penhora e adjudicação ao Incra (Lei 9.393/1996, arts. 10, caput, 14 e 18)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Homologação (art. 10, caput; PDF 13, p. 10):** a apuração é **anual**, e o contribuinte apura e paga **sem prévio procedimento** do Fisco, sujeito a **homologação posterior**. ⚠️ Não é lançamento por declaração (Q37 D da FGV 2023).
-- **De ofício (art. 14, Planalto; fora do PDF):** falta de DIAC ou DIAT, **subavaliação** ou informação inexata, incorreta ou fraudulenta → a Receita lança de ofício com o **sistema de preços de terras** que ela institui e com área total, área tributável e GU apurados na fiscalização. Os preços seguem a Lei 8.629/1993 (art. 12, § 1º, II) e levantamentos das Secretarias de Agricultura; as multas são as dos demais tributos federais.
-- **Execução fiscal (art. 18, p. 13):** penhora ou arresto recaem **preferencialmente sobre o imóvel rural**, se não recaírem sobre dinheiro; a avaliação usa o VTN declarado e o art. 14 (§ 1º). A Fazenda pode, **ouvido o INCRA**, <mark>adjudicar para fins fundiários</mark> o imóvel penhorado, se a execução não for embargada ou se os embargos forem rejeitados (§ 2º); o imóvel vai para o <mark>patrimônio do INCRA</mark>, com carta de adjudicação e registro em nome dele (§ 4º). A diferença do art. 24 da Lei 6.830 pode ser depositada em **TDA** até o VTN declarado (§ 3º).
-
-> [!quote]- Texto literal: Lei 9.393/1996, arts. 10, caput, 14 e 18 (Planalto, vigente)
-> Art. 10. A apuração e o pagamento do ITR serão efetuados pelo contribuinte, independentemente de prévio procedimento da administração tributária, nos prazos e condições estabelecidos pela Secretaria da Receita Federal, sujeitando-se a homologação posterior.
->
-> Art. 14. No caso de falta de entrega do DIAC ou do DIAT, bem como de subavaliação ou prestação de informações inexatas, incorretas ou fraudulentas, a Secretaria da Receita Federal procederá à determinação e ao lançamento de ofício do imposto, considerando informações sobre preços de terras, constantes de sistema a ser por ela instituído, e os dados de área total, área tributável e grau de utilização do imóvel, apurados em procedimentos de fiscalização.
-> § 1º As informações sobre preços de terra observarão os critérios estabelecidos no art. 12, § 1º, inciso II da Lei nº 8.629, de 25 de fevereiro de 1993, e considerarão levantamentos realizados pelas Secretarias de Agricultura das Unidades Federadas ou dos Municípios.
-> § 2º As multas cobradas em virtude do disposto neste artigo serão aquelas aplicáveis aos demais tributos federais.
->
-> Art. 18. Na execução de dívida ativa, decorrente de crédito tributário do ITR, na hipótese de penhora ou arresto de bens, previstos no art. 11 da Lei nº 6.830, de 22 de setembro de 1980, será penhorado ou arrestado, preferencialmente, imóvel rural, não tendo recaído a penhora ou o arresto sobre dinheiro.
-> § 1º No caso do imóvel rural penhorado ou arrestado, na lavratura do termo ou auto de penhora, deverá ser observado, para efeito de avaliação, o VTN declarado e o disposto no art. 14.
-> § 2º A Fazenda Pública poderá, ouvido o INCRA, adjudicar, para fins fundiários, o imóvel rural penhorado, se a execução não for embargada ou se rejeitados os embargos.
-> § 3º O depósito da diferença de que trata o parágrafo único do art. 24 da Lei nº 6.830, de 22 de setembro de 1980, poderá ser feito em Títulos da Dívida Agrária, até o montante equivalente ao VTN declarado.
-> § 4º Na hipótese do § 2º, o imóvel passará a integrar o patrimônio do INCRA, e a carta de adjudicação e o registro imobiliário serão expedidos em seu nome.
-
-> [!tip]- Lupa: para onde vai o imóvel adjudicado
-> **A ideia em uma frase:** a adjudicação do art. 18 serve à reforma agrária, por isso o imóvel vai para o INCRA, e não para o caixa da União.
-> **O passo a passo:** (1) execução de ITR com penhora do imóvel rural; (2) sem embargos ou com embargos rejeitados, a Fazenda pode adjudicar, **ouvido o INCRA**; (3) a carta de adjudicação e o registro saem em nome do **INCRA**.
-> **O erro clássico:** "o imóvel passará a integrar o patrimônio específico do ente federado União" (Q37 E da FGV 2023).
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Lançamento]]: as três modalidades de lançamento no CTN.
-> - [[P2 - Direito Tributário#Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)]]: as garantias gerais do crédito.
-
-### ITR: administração pela RFB e convênios com o INCRA, os Estados e as confederações (Lei 9.393/1996, arts. 15 a 17)
-- [ ] status [dom:: 0] [peso:: 2]
-
-*Só pela Lei 9.393 (Planalto): o PDF 13 não trata destes artigos.*
-
-- **Administração (art. 15):** compete à **Receita Federal** a administração do ITR (arrecadação, tributação e fiscalização). O processo administrativo fiscal, a repetição de indébito, a consulta e a compensação seguem a legislação dos **demais tributos federais**.
-- **INCRA (art. 16):** a Receita pode delegar ao INCRA, por convênio, a **fiscalização das informações** do DIAC e do DIAT; o INCRA pode conveniar com Ibama, Funai e Secretarias Estaduais de Agricultura, e seus agentes têm **acesso ao imóvel particular**. A Receita administra o **CAFIR com apoio do INCRA** e põe as informações à disposição dele, sob o sigilo do art. 198 do CTN.
-- **Estados e confederações (art. 17):** convênios com a administração tributária das **unidades federadas** para delegar a **cobrança e o lançamento**, e com a **CNA** e a **CONTAG** para fornecer dados cadastrais que permitam cobrar as contribuições sindicais delas.
-
-> [!quote]- Texto literal: Lei 9.393/1996, arts. 15 a 17 (Planalto, vigente)
-> Art. 15. Compete à Secretaria da Receita Federal a administração do ITR, incluídas as atividades de arrecadação, tributação e fiscalização.
-> Parágrafo único. No processo administrativo fiscal, compreendendo os procedimentos destinados à determinação e exigência do imposto, imposição de penalidades, repetição de indébito e solução de consultas, bem como a compensação do imposto, observar-se-á a legislação prevista para os demais tributos federais.
->
-> Art. 16. A Secretaria da Receita Federal poderá celebrar convênio com o Instituto Nacional de Colonização e Reforma Agrária - INCRA, com a finalidade de delegar as atividades de fiscalização das informações sobre os imóveis rurais, contidas no DIAC e no DIAT.
-> § 1º No exercício da delegação a que se refere este artigo, o INCRA poderá celebrar convênios de cooperação com o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA, Fundação Nacional do Índio - FUNAI e Secretarias Estaduais de Agricultura.
-> § 2º No uso de suas atribuições, os agentes do INCRA terão acesso ao imóvel de propriedade particular, para levantamento de dados e informações.
-> § 3o A Secretaria da Receita Federal, com o apoio do INCRA, administrará o CAFIR e colocará as informações nele contidas à disposição daquela Autarquia, para fins de levantamento e pesquisa de dados e de proposição de ações administrativas e judiciais.
-> § 4o Às informações a que se refere o § 3o aplica-se o disposto no art. 198 da Lei no 5.172, de 25 de outubro de 1966.
->
-> Art. 17. A Secretaria da Receita Federal poderá, também, celebrar convênios com:
-> I - órgãos da administração tributária das unidades federadas, visando delegar competência para a cobrança e o lançamento do ITR;
-> II - a Confederação Nacional da Agricultura - CNA e a Confederação Nacional dos Trabalhadores na Agricultura - CONTAG, com a finalidade de fornecer dados cadastrais de imóveis rurais que possibilitem a cobrança das contribuições sindicais devidas àquelas entidades.
-
-> [!info]- Ponte
-> - [[#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]]: o convênio com Municípios e DF, que é outro (Lei 11.250/2005).
-
-### ITR: quitação para crédito rural e registro, responsabilidade do registrador e VTN no ganho de capital (Lei 9.393/1996, arts. 19 a 21)
-- [ ] status [dom:: 0] [peso:: 2]
-
-*Só pela Lei 9.393 (Planalto): o PDF 13 não trata destes artigos.*
-
-- **Ganho de capital (art. 19):** desde 1º/1/1997, custo de aquisição e valor de venda do imóvel rural = o **VTN declarado** nos anos da aquisição e da alienação (observado o art. 14). Imóvel adquirido antes: custo = valor da **escritura pública**.
-- **Incentivos e crédito rural (art. 20):** dependem da prova do recolhimento do ITR dos <mark>últimos cinco exercícios</mark>, salvo exigibilidade suspensa ou execução com penhora efetivada; o **PRONAF** dispensa a prova.
-- **Registro de imóveis (art. 21):** é obrigatória a prova de pagamento do ITR dos **cinco últimos exercícios** para os atos dos arts. 167 e 168 da Lei 6.015/1973; o **serventuário** que descumprir responde **solidariamente** pelo imposto e acréscimos (CTN, art. 134).
-
-> [!quote]- Texto literal: Lei 9.393/1996, arts. 19 a 21 (Planalto, vigente)
-> Art. 19. A partir do dia 1º de janeiro de 1997, para fins de apuração de ganho de capital, nos termos da legislação do imposto de renda, considera-se custo de aquisição e valor da venda do imóvel rural o VTN declarado, na forma do art. 8º, observado o disposto no art. 14, respectivamente, nos anos da ocorrência de sua aquisição e de sua alienação.
-> Parágrafo único. Na apuração de ganho de capital correspondente a imóvel rural adquirido anteriormente à data a que se refere este artigo, será considerado custo de aquisição o valor constante da escritura pública, observado o disposto no art. 17 da Lei nº 9.249, de 26 de dezembro de 1995.
->
-> Art. 20. A concessão de incentivos fiscais e de crédito rural, em todas as suas modalidades, bem como a constituição das respectivas contrapartidas ou garantias, ficam condicionadas à comprovação do recolhimento do ITR, relativo ao imóvel rural, correspondente aos últimos cinco exercícios, ressalvados os casos em que a exigibilidade do imposto esteja suspensa, ou em curso de cobrança executiva em que tenha sido efetivada a penhora.
-> Parágrafo único. É dispensada a comprovação de regularidade do recolhimento do imposto relativo ao imóvel rural, para efeito de concessão de financiamento ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar - PRONAF.
->
-> Art. 21. É obrigatória a comprovação do pagamento do ITR, referente aos cinco últimos exercícios, para serem praticados quaisquer dos atos previstos nos arts. 167 e 168 da Lei nº 6.015, de 31 de dezembro de 1973 (Lei dos Registros Públicos), observada a ressalva prevista no caput do artigo anterior, in fine.
-> Parágrafo único. São solidariamente responsáveis pelo imposto e pelos acréscimos legais, nos termos do art. 134 da Lei nº 5.172, de 25 de outubro de 1966 - Sistema Tributário Nacional, os serventuários do registro de imóveis que descumprirem o disposto neste artigo, sem prejuízo de outras sanções legais.
-
-> [!info]- Ponte
-> - [[#IRPF: tributação definitiva — ganhos de capital e ganhos líquidos (RIR/2018, art. 153)]]: o ganho de capital da pessoa física.
-> - [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]]: prova de quitação em geral.
-
-> [!example]- Cobrado em prova (PDF 13)
-> - **FGV 2024, OAB; IMPARH 2024, PGM Fortaleza; AVANÇASP 2024, Paraty; CESPE 2025, CAU-MG (p. 19–25):** o Município que opta fica com a **totalidade** (não metade); é delegação de capacidade ativa, não transferência de competência; a fiscalização não é privativa dos agentes federais; o convênio não é vedado → [[#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]].
-> - **CESPE 2024, Mossoró (p. 26–27):** "competência residual" municipal para instituir o ITR → errado; a residual é da União (CF, art. 154, I) → [[#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]].
-> - **CESPE 2025, InoversaSul (p. 16–17):** ITR "municipal" vinculado a projetos rurais → errado (União; não afetação, CF, art. 167, IV).
-> - **Objetiva 2025, Rio do Oeste; IDIB 2021, Verdejante; IDECAN 2024, PGE-BA (p. 15–16, 22–23 e 29–30):** progressividade contra a improdutividade (certo); ITR "incidirá" sobre a pequena gleba (errado); competência da União e dos Municípios (errado); ITR progressivo sobre área abandonada é devido → [[#ITR: extrafiscalidade, imunidade da pequena gleba e isenções (CF, art. 153, § 4º; Lei 9.393/1996, arts. 2º, 3º e 3º-A)]].
-> - **VUNESP 2021, Câmara de Potim (p. 30):** a não incidência sobre a pequena gleba é **imunidade específica** → [[#ITR: extrafiscalidade, imunidade da pequena gleba e isenções (CF, art. 153, § 4º; Lei 9.393/1996, arts. 2º, 3º e 3º-A)]].
-> - **IBGP 2025, TJ-PR; AVANÇASP 2025, Morungaba (2); Igeduc 2025, Calumbi; FUNDATEC 2024, Giruá; TJ-SP 2022; Suzano 2022 (p. 14–20 e 27–29):** competência da União e fato gerador do art. 29; "detenção" não está no art. 29 → [[#ITR: fato gerador, imóvel rural, zona urbana e destinação (CTN, arts. 29 e 32; DL 57/1966, art. 15; Lei 9.393/1996, art. 1º)]].
-> - **OBJETIVA 2024, Gentil; AVANÇASP 2024, Pedreira; IGECS 2020, São Vicente (p. 23–26 e 31):** base = **valor fundiário**, não valor venal (IPTU), valor dos bens transmitidos (ITBI) nem renda (IR) → [[#ITR: contribuinte, responsável e imóvel invadido (CTN, arts. 30 e 31; Lei 9.393/1996, arts. 4º e 5º)]].
-> - **CESPE 2021, CODEVASF (p. 29):** APP excluída da base sem ADA do Ibama (certo) → [[#ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)]].
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q37 (gab. B · oficial)
-> **Trecho usado:** [[#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] (art. 6º, § 2º: CAFIR administrado pela Receita, que pode pedir informações a qualquer tempo)
-> **Como cobrou:** literalidade — Fazenda Esperança com 75% da área em Alfa e sede em Beta; a certa é "(B) As informações cadastrais deste imóvel rural integram o Cadastro de Imóveis Rurais – CAFIR, administrado pela Secretaria Especial da Receita Federal do Brasil, que poderá, a qualquer tempo, solicitar informações visando à sua atualização."
-> **A armadilha:** (A) domicílio em Alfa, pela maior parte da área → [[#ITR: imóvel em mais de um município, domicílio e endereço para intimação (Lei 9.393/1996, arts. 1º, § 3º, 4º, p. u., e 6º, § 3º)]]; (C) alíquota sobre o VTN → [[#ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)]]; (D) lançamento por declaração → [[#ITR: lançamento por homologação e de ofício; penhora e adjudicação ao Incra (Lei 9.393/1996, arts. 10, caput, 14 e 18)]]; (E) imóvel adjudicado para a União → [[#ITR: lançamento por homologação e de ofício; penhora e adjudicação ao Incra (Lei 9.393/1996, arts. 10, caput, 14 e 18)]].
-> **Lastro:** PDF 13, p. 8, 10–13 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q37]]
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q28 (gab. D · oficial)
-> **Trecho usado:** [[#ITR: fato gerador, imóvel rural, zona urbana e destinação (CTN, arts. 29 e 32; DL 57/1966, art. 15; Lei 9.393/1996, art. 1º)]] (DL 57/66, art. 15) e [[#ITR: contribuinte, responsável e imóvel invadido (CTN, arts. 30 e 31; Lei 9.393/1996, arts. 4º e 5º)]] (foreiro contribuinte)
-> **Como cobrou:** caso — auditores da Receita desacatados pelo foreiro num terreno de marinha em área urbana com cultivo de hortaliças; a certa (D) é a requisição da força pública (CTN, art. 200), matéria de Direito Tributário.
-> **A armadilha:** (A) aforamento afasta o ITR; (B) área urbana → IPTU; (C) foreiro não é contribuinte; (E) fiscalização só municipal → [[#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]].
-> **Lastro:** PDF 13, p. 6–9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]
-
-## IOF
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- Ficha RFB/FGV (`fichado`): [[07 - IOF (Decreto 6.306-2007)]]
-
-### IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)
-- [x] status [dom:: 0] [peso:: 2] [prova:: 1] ✅ 2026-12-08
-
-- **Perfil (PDF 14, p. 3):** imposto da União, <mark>eminentemente extrafiscal</mark>, usado como instrumento de **política monetária**. Além das quatro operações do art. 153, V, incide sobre o **ouro** definido em lei como ativo financeiro ou instrumento cambial (CF, art. 153, § 5º).
-- **Princípios (p. 5):**
-
-| Princípio | IOF |
-| --- | --- |
-| Legalidade | <mark>excepcionada</mark> só na **alíquota**, alterada pelo Executivo nos limites da lei (CF, art. 153, § 1º); a base de cálculo continua sob reserva de lei |
-| Anterioridade anual | excepcionada |
-| Noventena | excepcionada |
-| Irretroatividade | **aplica-se** |
-
-- **As cinco incidências (RIOF, art. 2º, p. 6):** (I) operações de **crédito** feitas por instituição financeira, por empresa de *factoring* e <mark>entre pessoas jurídicas ou entre PJ e PF</mark> (Lei 9.779/1999, art. 13); (II) **câmbio**; (III) **seguro** feito por seguradoras, entidades abertas de previdência complementar e equiparadas (redação do Decreto 12.499/2025); (IV) **títulos ou valores mobiliários**; (V) **ouro** ativo financeiro ou instrumento cambial. O CTN, art. 63, não fala do ouro: ele vem da CF e da Lei 7.766/1989.
-- **Crédito × título (art. 2º, § 1º; CTN, art. 63, p. u.; p. 6):** a incidência sobre o crédito <mark>exclui</mark> a incidência sobre o título representativo da **mesma** operação de crédito, e vice-versa: o IOF não se cobra duas vezes.
-- **Crédito externo (art. 2º, § 2º, fora do PDF):** a operação de crédito externo fica **fora do IOF-crédito**, *sem prejuízo* do **IOF-câmbio** sobre a entrada ou a saída dos recursos.
-- **Poupança (Súm. STF 664, p. 4 e 6):** é inconstitucional o IOF sobre **saques em caderneta de poupança** (Lei 8.033/1990, art. 1º, V).
-- ⚠️ Transferência entre contas do **mesmo titular** não é crédito, câmbio, seguro nem operação com título: **não há IOF** (questão da p. 16).
-
-> [!quote]- Texto literal: Decreto 6.306/2007 (RIOF), art. 2º (Planalto, vigente)
-> Art. 2º O IOF incide sobre:
-> I - operações de crédito realizadas:
-> a) por instituições financeiras (Lei nº 5.143, de 20 de outubro de 1966, art. 1º);
-> b) por empresas que exercem as atividades de prestação cumulativa e contínua de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção de riscos, administração de contas a pagar e a receber, compra de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring) (Lei nº 9.249, de 26 de dezembro de 1995, art. 15, § 1º, inciso III, alínea "d", e Lei nº 9.532, de 10 de dezembro de 1997, art. 58);
-> c) entre pessoas jurídicas ou entre pessoa jurídica e pessoa física (Lei nº 9.779, de 19 de janeiro de 1999, art. 13);
-> II - operações de câmbio (Lei nº 8.894, de 21 de junho de 1994, art. 5º);
-> III - operações de seguro realizadas por seguradoras, entidades abertas de previdência complementar e outras entidades equiparadas a instituições financeiras; (Redação dada pelo Decreto nº 12.499, de 2025)
-> IV - operações relativas a títulos ou valores mobiliários (Lei nº 8.894, de 1994, art. 1º);
-> V - operações com ouro, ativo financeiro, ou instrumento cambial (Lei nº 7.766, de 11 de maio de 1989, art. 4º).
-> § 1º A incidência definida no inciso I exclui a definida no inciso IV, e reciprocamente, quanto à emissão, ao pagamento ou resgate do título representativo de uma mesma operação de crédito (Lei nº 5.172, de 25 de outubro de 1966, art. 63, parágrafo único).
-> § 2º Exclui-se da incidência do IOF referido no inciso I a operação de crédito externo, sem prejuízo da incidência definida no inciso II.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)]]: o CTN do IOF (fato gerador, base, contribuinte e o art. 67 não recepcionado).
-> - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: o § 1º (alíquota pelo Executivo) e o § 5º (ouro).
-> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: Súm. 664, SV 32 e Tema 104.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q50 (gab. B · oficial)
-> **Trecho usado:** "No factoring, o contribuinte é o alienante dos direitos creditórios, não a empresa de factoring (art. 4º, p. u.)"
-> **Como cobrou:** troca de termo — RIOF: seguradoras responsáveis (art. 20), crédito externo fora do IOF-crédito (art. 2º, § 2º), contribuinte no factoring é o alienante
-> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q50]]
-
-### IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Não incidência (RIOF, art. 2º, § 3º, p. 8):** o IOF não alcança as operações dos **<mark style="background:rgba(255,0,0,0.25)">órgãos da administração direta</mark>** da União, dos Estados, do DF e dos Municípios. Para **autarquias e fundações públicas**, **templos**, **partidos** (e suas fundações), **sindicatos de trabalhadores** e **instituições de educação e de assistência social sem fins lucrativos**, só as operações <mark>vinculadas às finalidades essenciais</mark>, atendidos os requisitos da lei.
-- ⚠️ **Divergência do PDF:** a p. 8 cita "art. 1º, § 3º". No RIOF vigente o dispositivo é o **art. 2º, § 3º** (o art. 1º tem só o caput).
-- **Quem é o contribuinte no cartão de crédito internacional (fora do PDF, RIOF, art. 15-B, VII e VIII):** a operação de câmbio tributada é a que se destina a cumprir as obrigações da **emissora do cartão** (instituição de arranjo de pagamento transfronteiriço) com as compras feitas pelos usuários no exterior. A alíquota **zero** do inciso VIII vale só quando o usuário for a **União, os Estados, o DF, os Municípios, suas fundações e autarquias**. A entidade imune que usa o cartão **não** está nessa lista.
-- **A regra que decide (ponte com a Q42):** a imunidade protege o <mark>contribuinte de direito</mark>, não quem <mark style="background:rgba(255,0,0,0.25)">só suporta o encargo na fatura</mark> (contribuinte de fato). Hospital com CEBAS que paga gastos no exterior pelo cartão corporativo **paga** o IOF embutido na fatura.
-
-> [!quote]- Texto literal: RIOF, art. 2º, § 3º, e art. 15-B, VII e VIII (Planalto, vigente)
-> Art. 2º (...)
-> § 3º Não se submetem à incidência do imposto de que trata este Decreto as operações realizadas por órgãos da administração direta da União, dos Estados, do Distrito Federal e dos Municípios, e, desde que vinculadas às finalidades essenciais das respectivas entidades, as operações realizadas por:
-> I - autarquias e fundações instituídas e mantidas pelo Poder Público;
-> II - templos de qualquer culto;
-> III - partidos políticos, inclusive suas fundações, entidades sindicais de trabalhadores e instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei.
->
-> Art. 15-B. A alíquota do IOF será de: (Redação dada pelo Decreto nº 12.499, de 2025)
-> (...)
-> VII - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de aquisição de bens e serviços do exterior efetuada por seus usuários, observado o disposto no inciso VIII: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
-> VIII - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de aquisição de bens e serviços do exterior quando forem usuários a União, os Estados, os Municípios, o Distrito Federal, suas fundações e autarquias: zero; (Redação dada pelo Decreto nº 11.153, de 2022)
-
-> [!tip]- Lupa: por que o hospital imune paga IOF no cartão
-> **A ideia em uma frase:** o IOF do cartão internacional recai sobre o câmbio que a emissora fecha para pagar a conta lá fora; o usuário só vê o imposto repassado na fatura.
-> **O passo a passo:** (1) identifique a operação tributada: é o **câmbio da emissora**, não a compra do usuário; (2) quem é parte nesse câmbio é a emissora, logo ela é o contribuinte de direito; (3) a imunidade do art. 150, VI, "c", da CF olha o contribuinte de direito (Tema 342); (4) a única alíquota zero ligada ao usuário é a dos entes públicos (art. 15-B, VIII), e entidade beneficente não é ente público. *Exemplo ilustrativo (sem lastro):* uma igreja que paga uma conferência no exterior com cartão corporativo recebe a fatura com IOF; se ela mesma comprasse a moeda num banco, como contratante do câmbio, aí sim discutiria a imunidade, desde que a operação se ligasse às finalidades essenciais.
-> **O erro clássico:** estender a imunidade ao encargo da fatura (alternativa A da Q42), chamar a operação de "crédito externo" (C) ou dizer que o IOF não é imposto sobre patrimônio, renda ou serviços e por isso escapa da imunidade (E).
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: Tema 342 (só o contribuinte de direito) e Tema 328 (IOF das aplicações das entidades imunes).
-> - [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]]: o § 2º do art. 2º, que tira o crédito externo do IOF-crédito.
-
-### IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Fato gerador (art. 3º; CTN, art. 63, I; p. 7):** <mark>entrega</mark> do montante ou do valor que constitua o objeto da obrigação, ou sua **colocação à disposição** do interessado. Os momentos do § 1º: entrega total ou parcial; **cada parcela** liberada, no crédito com liberação parcelada; **adiantamento a depositante** (saldo a descoberto em conta de depósito); registro em conta devedora de crédito liquidado no exterior; **excesso de limite**; **novação, composição, consolidação, confissão de dívida** e negócios assemelhados; lançamento contábil de operações internas que, pela natureza, sejam crédito.
-- ⚠️ O **débito de encargos** não é entrega de recursos (art. 3º, § 2º), salvo quando a base for o somatório dos saldos devedores diários (art. 7º, § 12).
-- **O que é operação de crédito (art. 3º, § 3º):** empréstimo sob qualquer modalidade, inclusive **abertura de crédito** e **desconto de títulos**; **alienação de direitos creditórios** a empresa de *factoring*; <mark>mútuo de recursos financeiros entre PJ ou entre PJ e PF</mark>.
-- **Mútuo fora do sistema financeiro (p. 4):** o STJ (REsp 522.294) validou a Lei 9.779/1999, e o STF, no **Tema 104** (RE 590.186), confirmou a incidência no mútuo entre empresas, ou entre empresa e pessoa física, **<mark style="background:rgba(255,0,0,0.25)">ainda que sem instituição financeira</mark>**. Exemplo do PDF: a empresa que empresta dinheiro a outra do mesmo grupo paga IOF.
-- **Contribuinte (art. 4º, p. 9):** a pessoa física ou jurídica **tomadora** do crédito. ⚠️ No *factoring*, o contribuinte é o <mark>alienante</mark> <mark style="background:rgba(255,0,0,0.25)">dos direitos creditórios</mark>, não a empresa de *factoring* (art. 4º, p. u.).
-- **Responsáveis pela cobrança e pelo recolhimento (art. 5º, fora do PDF):** a **instituição financeira** que faz o crédito, a **empresa de *factoring*** adquirente do direito e, no mútuo, a **<mark style="background:rgba(255,0,0,0.25)">pessoa jurídica que concede</mark>** o crédito.
-
-> [!quote]- Texto literal: RIOF, arts. 3º a 5º (Planalto, vigente)
-> Art. 3º O fato gerador do IOF é a entrega do montante ou do valor que constitua o objeto da obrigação, ou sua colocação à disposição do interessado (Lei nº 5.172, de 1966, art. 63, inciso I).
-> § 1º Entende-se ocorrido o fato gerador e devido o IOF sobre operação de crédito:
-> I - na data da efetiva entrega, total ou parcial, do valor que constitua o objeto da obrigação ou sua colocação à disposição do interessado;
-> II - no momento da liberação de cada uma das parcelas, nas hipóteses de crédito sujeito, contratualmente, a liberação parcelada;
-> III - na data do adiantamento a depositante, assim considerado o saldo a descoberto em conta de depósito;
-> IV - na data do registro efetuado em conta devedora por crédito liquidado no exterior;
-> V - na data em que se verificar excesso de limite, assim entendido o saldo a descoberto ocorrido em operação de empréstimo ou financiamento, inclusive sob a forma de abertura de crédito;
-> VI - na data da novação, composição, consolidação, confissão de dívida e dos negócios assemelhados, observado o disposto nos §§ 7º e 10 do art. 7º;
-> VII - na data do lançamento contábil, em relação às operações e às transferências internas que não tenham classificação específica, mas que, pela sua natureza, se enquadrem como operações de crédito.
-> § 2º O débito de encargos, exceto na hipótese do § 12 do art. 7º, não configura entrega ou colocação de recursos à disposição do interessado.
-> § 3º A expressão "operações de crédito" compreende as operações de:
-> I - empréstimo sob qualquer modalidade, inclusive abertura de crédito e desconto de títulos (Decreto-Lei nº 1.783, de 18 de abril de 1980, art. 1º, inciso I);
-> II - alienação, à empresa que exercer as atividades de factoring, de direitos creditórios resultantes de vendas a prazo (Lei nº 9.532, de 1997, art. 58);
-> III - mútuo de recursos financeiros entre pessoas jurídicas ou entre pessoa jurídica e pessoa física (Lei nº 9.779, de 1999, art. 13).
->
-> Art. 4º Contribuintes do IOF são as pessoas físicas ou jurídicas tomadoras de crédito (Lei nº 8.894, de 1994, art. 3º, inciso I, e Lei nº 9.532, de 1997, art. 58).
-> Parágrafo único. No caso de alienação de direitos creditórios resultantes de vendas a prazo a empresas de factoring, contribuinte é o alienante pessoa física ou jurídica.
->
-> Art. 5º São responsáveis pela cobrança do IOF e pelo seu recolhimento ao Tesouro Nacional:
-> I - as instituições financeiras que efetuarem operações de crédito (Decreto-Lei nº 1.783, de 1980, art. 3º, inciso I);
-> II - as empresas de factoring adquirentes do direito creditório, nas hipóteses da alínea "b" do inciso I do art. 2º (Lei nº 9.532, de 1997, art. 58, § 1º);
-> III - a pessoa jurídica que conceder o crédito, nas operações de crédito correspondentes a mútuo de recursos financeiros (Lei nº 9.779, de 1999, art. 13, § 2º).
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: Tema 104 no resumo de jurisprudência.
-> - [[P2 - Direito Tributário#5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)]]: o art. 66 do CTN (qualquer das partes, como a lei dispuser), que o art. 4º do RIOF concretiza.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q50 (gab. B · oficial)
-> **Trecho usado:** "No factoring, o contribuinte é o alienante dos direitos creditórios, não a empresa de factoring (art. 4º, p. u.)"
-> **Como cobrou:** troca de termo — RIOF: seguradoras responsáveis (art. 20), crédito externo fora do IOF-crédito (art. 2º, § 2º), contribuinte no factoring é o alienante
-> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q50]]
-
-### IOF-crédito: base de cálculo, alíquotas e cobrança (RIOF, arts. 6º, 7º, I a IV, e 10)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Base no CTN (art. 64, I):** montante da obrigação, **principal e juros**. O RIOF detalha por modalidade (art. 7º, p. 11):
-
-| Modalidade | Base de cálculo |
-| --- | --- |
-| Empréstimo **com** principal definido | o **principal** entregue ou posto à disposição; com mais de um pagamento, o principal de **cada parcela** |
-| Empréstimo **sem** principal definido (inclusive com reutilização do crédito, como o mútuo em conta corrente) | <mark>somatório dos saldos devedores diários</mark>, apurado no **último dia de cada mês**; os encargos entram na base (§ 12) |
-| Desconto e alienação a *factoring* | o **valor líquido** obtido |
-| Adiantamento a depositante | somatório dos saldos devedores diários, no último dia do mês |
-| Empréstimo com liberação em parcelas | o principal de **cada liberação** |
-
-- **Exemplos do PDF (p. 11):** empréstimo de R$ 20.000 recebido de uma vez → base de R$ 20.000; loja que cede um crédito de R$ 10.000 e recebe R$ 9.500 → base de R$ 9.500.
-- **Alíquotas (fora do PDF):** máxima de <mark>1,5% ao dia</mark> (art. 6º; Lei 8.894/1994, art. 1º). Na regra do art. 7º, 0,0082% ao dia para o mutuário PF e, desde o Decreto 12.499/2025, também para o PJ. A alíquota **adicional** do § 15 (independente do prazo) é de <mark>0,38%</mark> para **PF e PJ** (redação do Decreto 12.499/2025, que revogou o Decreto 12.466/2025, dos 0,95% para PJ).
-- **Risco sacado (art. 7º, § 23, Decreto 12.499/2025, fora do PDF):** a antecipação de pagamentos a fornecedores (*forfait* ou risco sacado) passou a ser considerada **operação de crédito**. O Planalto anota "Vide Decreto Legislativo nº 176/2025" e "Vide ADC nº 96": **conferir a decisão do STF** antes de usar em prova.
-- **Quando se cobra (art. 10, p. 13):** no 1º dia útil do mês seguinte, quando a base é apurada no último dia do mês; na data da prorrogação, renovação, consolidação ou composição; na data do desconto; na data do pagamento, se a operação não foi liquidada no vencimento; **até o 10º dia** depois do descumprimento das condições de operação isenta ou com alíquota zero, ou do desvio de finalidade; **até o 10º dia** depois da desclassificação de crédito rural ou de ACC; nos demais casos, na data da entrega dos recursos.
-- **Recolhimento (art. 10, p. u.):** até o <mark>3º dia útil subsequente ao decêndio</mark> da cobrança ou do registro contábil.
-
-> [!quote]- Texto literal: RIOF, arts. 6º, 7º, I e II (caput das alíneas), e 10 (Planalto, vigente)
-> Art. 6º O IOF será cobrado à alíquota máxima de um vírgula cinco por cento ao dia sobre o valor das operações de crédito (Lei nº 8.894, de 1994, art. 1º).
->
-> Art. 7º A base de cálculo e respectiva alíquota reduzida do IOF são (Lei nº 8.894, de 1994, art. 1º, parágrafo único, e Lei nº 5.172, de 1966, art. 64, inciso I):
-> I - na operação de empréstimo, sob qualquer modalidade, inclusive abertura de crédito:
-> a) quando não ficar definido o valor do principal a ser utilizado pelo mutuário, inclusive por estar contratualmente prevista a reutilização do crédito, até o termo final da operação, a base de cálculo é o somatório dos saldos devedores diários apurado no último dia de cada mês, inclusive na prorrogação ou renovação:
-> (...)
-> b) quando ficar definido o valor do principal a ser utilizado pelo mutuário, a base de cálculo é o principal entregue ou colocado à sua disposição, ou quando previsto mais de um pagamento, o valor do principal de cada uma das parcelas:
-> (...)
-> II - na operação de desconto, inclusive na de alienação a empresas de factoring de direitos creditórios resultantes de vendas a prazo, a base de cálculo é o valor líquido obtido:
-> (...)
-> III - no adiantamento a depositante, a base de cálculo é o somatório dos saldos devedores diários, apurado no último dia de cada mês:
-> (...)
-> § 12. Os encargos integram a base de cálculo quando o IOF for apurado pelo somatório dos saldos devedores diários.
->
-> Art. 10. O IOF será cobrado:
-> I - no primeiro dia útil do mês subseqüente ao de apuração, nas hipóteses em que a apuração da base de cálculo seja feita no último dia de cada mês;
-> II - na data da prorrogação, renovação, consolidação, composição e negócios assemelhados;
-> III - na data da operação de desconto;
-> IV - na data do pagamento, no caso de operação de crédito não liquidada no vencimento;
-> V - até o décimo dia subseqüente à data da caracterização do descumprimento ou da falta de comprovação do cumprimento de condições, total ou parcial, de operações isentas ou tributadas à alíquota zero ou da caracterização do desvirtuamento da finalidade dos recursos decorrentes das mesmas operações;
-> VI - até o décimo dia subseqüente à data da desclassificação ou descaracterização, total ou parcial, de operação de crédito rural ou de adiantamento de contrato de câmbio, quando feita pela própria instituição financeira, ou do recebimento da comunicação da desclassificação ou descaracterização;
-> VII - na data da entrega ou colocação dos recursos à disposição do interessado, nos demais casos.
-> Parágrafo único. O IOF deve ser recolhido ao Tesouro Nacional até o terceiro dia útil subseqüente ao decêndio da cobrança ou do registro contábil do imposto (Lei nº 11.196, de 21 de novembro de 2005, art. 70, inciso II, alínea "b").
-
-> [!tip]- Lupa: principal definido × saldos devedores diários
-> **A ideia em uma frase:** se o contrato já diz quanto vai ser emprestado, tributa-se o principal; se o valor usado oscila, tributa-se a soma dos saldos de cada dia.
-> **O passo a passo:** (1) o contrato fixa o principal? Base = principal entregue (ou de cada parcela). (2) o crédito é rotativo, reutilizável ou sem valor fixo (cheque especial, conta corrente garantida, mútuo em conta corrente entre empresas)? Base = soma dos saldos devedores diários, apurada no último dia do mês, com os encargos dentro (§ 12), e cobrança no 1º dia útil do mês seguinte (art. 10, I). (3) desconto ou *factoring*: base = valor líquido recebido. *Exemplo ilustrativo (sem lastro):* saldo devedor de R$ 1.000 em 10 dias do mês e zero nos demais dá somatório de R$ 10.000; a alíquota diária incide sobre esse somatório.
-> **O erro clássico:** usar o principal contratado no crédito rotativo, ou o valor de face do título no desconto.
-
-### IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Fato gerador (art. 11; CTN, art. 63, II; p. 7):** entrega de moeda nacional ou estrangeira, ou de documento que a represente, ou sua colocação à disposição do interessado, em montante equivalente à moeda entregue ou posta à disposição por ele. ⚠️ O momento é o <mark>ato da liquidação</mark> da operação de câmbio (art. 11, p. u.). Na questão da p. 24, a empresa que recebe a moeda estrangeira já realiza o fato gerador, ainda que não tenha pago em reais naquele momento.
-- **Contribuinte (art. 12, p. 9):** o <mark>comprador</mark> da moeda estrangeira, nas transferências **para** o exterior (remessa); o <mark>vendedor</mark>, nas transferências **do** exterior (ingresso). Transferência financeira = pagamentos e recebimentos em moeda estrangeira, **qualquer que seja a forma de entrega e a natureza** da operação (p. u.).
-- **Responsável (art. 13):** a **instituição autorizada a operar em câmbio** cobra e recolhe.
-- **Base (art. 14; CTN, art. 64, II; p. 11):** o montante em **moeda nacional** recebido, entregue ou posto à disposição, correspondente ao valor da operação em moeda estrangeira. Exemplo do PDF: empresa que compra dólares para pagar um serviço no exterior numa operação de R$ 50.000 → base de R$ 50.000.
-- **Alíquota máxima (art. 15, fora do PDF):** <mark>25%</mark> (Lei 8.894/1994, art. 5º). As alíquotas reduzidas estão em [[#IOF-câmbio: alíquotas do art. 15-B e isenções do art. 16]].
-- **Cobrança e recolhimento (art. 17):** cobra-se na data da **liquidação**; recolhe-se até o 3º dia útil subsequente ao decêndio da cobrança ou do registro contábil.
-
-> [!quote]- Texto literal: RIOF, arts. 11 a 15 e 17 (Planalto, vigente)
-> Art. 11. O fato gerador do IOF é a entrega de moeda nacional ou estrangeira, ou de documento que a represente, ou sua colocação à disposição do interessado, em montante equivalente à moeda estrangeira ou nacional entregue ou posta à disposição por este (Lei nº 5.172, de 1966, art. 63, inciso II).
-> Parágrafo único. Ocorre o fato gerador e torna-se devido o IOF no ato da liquidação da operação de câmbio.
->
-> Art. 12. São contribuintes do IOF os compradores ou vendedores de moeda estrangeira nas operações referentes às transferências financeiras para o ou do exterior, respectivamente (Lei nº 8.894, de 1994, art. 6º).
-> Parágrafo único. As transferências financeiras compreendem os pagamentos e recebimentos em moeda estrangeira, independentemente da forma de entrega e da natureza das operações.
->
-> Art. 13. São responsáveis pela cobrança do IOF e pelo seu recolhimento ao Tesouro Nacional as instituições autorizadas a operar em câmbio (Lei nº 8.894, de 1994, art. 6º, parágrafo único).
->
-> Art. 14. A base de cálculo do IOF é o montante em moeda nacional, recebido, entregue ou posto à disposição, correspondente ao valor, em moeda estrangeira, da operação de câmbio (Lei nº 5.172, de 1966, art. 64, inciso II).
->
-> Art. 15. A alíquota máxima do IOF é de vinte e cinco por cento (Lei nº 8.894, de 1994, art. 5º).
->
-> Art. 17. O IOF será cobrado na data da liquidação da operação de câmbio.
-> Parágrafo único. O IOF deve ser recolhido ao Tesouro Nacional até o terceiro dia útil subseqüente ao decêndio da cobrança ou do registro contábil do imposto (Lei nº 11.196, de 2005, art. 70, inciso II, alínea "b").
-
-> [!info]- Ponte
-> - [[#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]]: no cartão internacional, quem fecha o câmbio é a emissora.
-> - [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]]: o crédito externo sofre o IOF-câmbio, não o IOF-crédito.
-
-### IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-⚠️ **Muda em 2027:** o **seguro sai do IOF**. O art. 153, V, da CF passa a dizer "operações de crédito e câmbio ou relativas a títulos ou valores mobiliários" (EC 132/2023, arts. 3º e 23, I). As regras abaixo valem até o fim de 2026.
-
-- **Fato gerador (art. 18; p. 7):** o CTN (art. 63, III) admite a **emissão da apólice** ou o **recebimento do prêmio**, "na forma da lei aplicável"; o RIOF escolheu o <mark>recebimento total ou parcial do prêmio</mark> (art. 18, § 2º). "Operações de seguro" abrangem seguros de vida e congêneres, de acidentes pessoais e do trabalho e seguros de bens, valores e coisas (§ 1º).
-- **Contribuinte (art. 19, p. 9):** a pessoa física ou jurídica <mark>segurada</mark>.
-- **Responsáveis (art. 20, redação do Decreto 12.499/2025):** as **seguradoras**, as **entidades abertas de previdência complementar** ou as **instituições financeiras a quem estas encarregarem** da cobrança do prêmio. ⚠️ **Divergência do PDF (p. 9):** o PDF acrescenta "entidades equiparadas a instituições financeiras" ao rol de quem cobra; no caput do art. 20 elas não estão (aparecem só no § 1º, como responsáveis pelos dados da documentação de cobrança).
-- **VGBL e afins, seguro de vida com cobertura por sobrevivência (art. 20, §§ 2º e 3º; p. 10):** a seguradora **recalcula** o IOF pelo total aportado pela pessoa física e oferece canal para que o segurado informe os aportes em outras seguradoras; se a falta dessa informação impedir a cobrança, o **próprio segurado** calcula e recolhe.
-- **Base (art. 21; CTN, art. 64, III; p. 12):** o valor dos <mark>prêmios pagos</mark>.
-- **Alíquotas do VGBL (art. 22, § 1º, I, "e", e V; p. 12):** aportes de PF a partir de 1º/1/2026: **zero** até <mark>R$ 600.000 no ano</mark>, somados todos os planos do segurado, mesmo em seguradoras diferentes; **5%** sobre o que exceder. Exemplo do PDF: aportes de R$ 650.000 → 5% sobre R$ 50.000 = **R$ 2.500**. Aportes do empregador PJ em plano do empregado PF: zero (alínea "j"). A alíquota máxima do art. 22 é **25%**; as demais reduções estão em [[#IOF-seguro: alíquotas e isenções (RIOF, art. 22, § 1º, e art. 23)]].
-- **Cobrança e recolhimento (art. 24):** cobra-se na data do recebimento total ou parcial do prêmio; recolhe-se até o 3º dia útil subsequente ao decêndio.
-
-> [!quote]- Texto literal: RIOF, arts. 18 a 21, art. 22, § 1º, I, "e", e V, e art. 24 (Planalto, vigente)
-> Art. 18. O fato gerador do IOF é o recebimento do prêmio (Lei nº 5.143, de 1966, art. 1º, inciso II).
-> § 1º A expressão "operações de seguro" compreende seguros de vida e congêneres, seguro de acidentes pessoais e do trabalho, seguros de bens, valores, coisas e outros não especificados (Decreto-Lei nº 1.783, de 1980, art. 1º, incisos II e III).
-> § 2º Ocorre o fato gerador e torna-se devido o IOF no ato do recebimento total ou parcial do prêmio.
->
-> Art. 19. Contribuintes do IOF são as pessoas físicas ou jurídicas seguradas (Decreto-Lei nº 1.783, de 1980, art. 2º).
->
-> Art. 20. São responsáveis pela cobrança do IOF e pelo seu recolhimento ao Tesouro Nacional as seguradoras, as entidades abertas de previdência complementar ou as instituições financeiras a quem estas encarregarem da cobrança do prêmio. (Redação dada pelo Decreto nº 12.499, de 2025)
-> § 1º A seguradora, a entidade aberta de previdência complementar e as entidades equiparadas a instituições financeiras são responsáveis pelos dados constantes da documentação remetida para cobrança. (Redação dada pelo Decreto nº 12.499, de 2025)
-> § 2º A responsabilidade da seguradora pela cobrança e pelo recolhimento do IOF no caso de plano de seguro de vida com cobertura por sobrevivência inclui a obrigação de recálculo e recolhimento do valor devido considerando-se o valor total aportado por pessoa física, devendo ser disponibilizado ao segurado canal para informar os aportes realizados em planos de sua titularidade em outras seguradoras. (Redação dada pelo Decreto nº 12.499, de 2025)
-> § 3º O segurado deverá calcular e recolher o IOF relativo aos aportes destinados ao custeio de plano de seguro de vida com cobertura por sobrevivência, em caso de impossibilidade de cobrança e recolhimento pela seguradora ou entidade, decorrente de falta de informação sobre o aporte realizado em planos de outras seguradoras ou entidades. (Redação dada pelo Decreto nº 12.499, de 2025)
->
-> Art. 21. A base de cálculo do IOF é o valor dos prêmios pagos (Decreto-Lei nº 1.783, de 1980, art. 1º, incisos II e III).
->
-> Art. 22. A alíquota do IOF é de vinte e cinco por cento (Lei nº 9.718, de 27 de novembro de 1998, art. 15).
-> § 1º A alíquota do IOF fica reduzida:
-> I - a zero, nas seguintes operações:
-> (...)
-> e) em que o valor dos prêmios pagos por pessoa física a partir de 1º de janeiro de 2026 seja destinado ao custeio de planos de seguro de vida com cobertura por sobrevivência desde que a somatória dos valores aportados em todos os planos de titularidade do segurado no ano, ainda que de seguradoras distintas, seja inferior ou igual a R$ 600.000,00 (seiscentos mil reais); (Redação dada pelo Decreto nº 12.499, de 2025)
-> (...)
-> V - nos aportes destinados ao custeio de plano de seguro de vida com cobertura por sobrevivência pagos por pessoa física a partir de 1º de janeiro de 2026, desde que a somatória dos valores aportados em todos os planos de titularidade do segurado no ano, ainda que de seguradoras distintas, seja superior a R$ 600.000,00 (seiscentos mil reais): 5% (cinco por cento) sobre o valor que exceder a R$ 600.000,00 (seiscentos mil reais) ao ano; e (Redação dada pelo Decreto nº 12.499, de 2025)
->
-> Art. 24. O IOF será cobrado na data do recebimento total ou parcial do prêmio.
-> Parágrafo único. O IOF deve ser recolhido ao Tesouro Nacional até o terceiro dia útil subseqüente ao decêndio da cobrança ou do registro contábil do imposto (Lei nº 11.196, de 2005, art. 70, inciso II, alínea "b").
-
-> [!info]- Ponte
-> - [[#IRPF: previdência complementar — PGBL × VGBL e regime regressivo (Lei 11.053/2004, art. 1º; Lei 14.803/2024)]]: o VGBL no IR.
-> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: SV 32 (salvados de sinistro: IOF, não ICMS).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q50 (gab. B · oficial)
-> **Trecho usado:** "No factoring, o contribuinte é o alienante dos direitos creditórios, não a empresa de factoring (art. 4º, p. u.)"
-> **Como cobrou:** troca de termo — RIOF: seguradoras responsáveis (art. 20), crédito externo fora do IOF-crédito (art. 2º, § 2º), contribuinte no factoring é o alienante
-> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q50]]
-
-### IOF-títulos: fato gerador, contribuintes, responsáveis, base e regra dos 95% (RIOF, arts. 25 a 28 e 35)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Fato gerador (art. 25; p. 7):** o CTN (art. 63, IV) fala em **emissão, transmissão, pagamento ou resgate**; o RIOF, em <mark>aquisição, cessão, resgate, repactuação ou pagamento para liquidação</mark> de títulos e valores mobiliários, no ato da operação. Vale para qualquer beneficiário, inclusive **fundos sem personalidade jurídica** e **entidades de previdência privada** (§ 2º).
-- **Contribuintes (art. 26, p. 10):** os **adquirentes**, na aquisição; os **titulares das aplicações**, no resgate, na cessão ou na repactuação. ⚠️ Exceção: na liquidação por **menos de 95%** do valor inicial (art. 28, IV), o contribuinte é a <mark>instituição financeira</mark> ou a autorizada pelo Banco Central.
-- **Responsáveis (art. 27, fora do PDF):** instituições autorizadas a operar com títulos; bolsas, quando aplicam em nome próprio por conta de terceiros; a instituição que liquida perante o beneficiário final, no SELIC ou na CETIP; o **administrador do fundo**; a instituição que intermedeia aplicações em fundo administrado por outra; a que recebe a subscrição de cotas de FII e de fundo de empresas emergentes.
-- **Base no CTN (art. 64, IV; p. 11):** na **emissão**, o valor nominal **mais o ágio**; na **transmissão**, o preço, o valor nominal ou a cotação em Bolsa, como a lei determinar; no **pagamento ou resgate**, o preço. ⚠️ A banca troca a base da emissão com a da transmissão (questão da p. 30).
-- **Base no RIOF (art. 28, p. 12):** valor de aquisição, resgate, cessão ou repactuação; valor do financiamento em bolsa; valor de aquisição ou resgate de cotas de fundos e clubes; e o **valor do pagamento** para liquidar a operação, quando **inferior a 95%** do valor inicial. Nesse último caso, o IOF fica <mark>limitado à diferença</mark> entre 95% do valor inicial e o valor do resgate (§ 1º). Exemplo do PDF: operação de R$ 100.000 liquidada por R$ 94.000 → base de R$ 94.000 e IOF de no máximo **R$ 1.000**.
-- **Alíquota máxima (art. 29, fora do PDF):** 1,5% ao dia.
-- **Cobrança (art. 35, fora do PDF):** na data da **liquidação financeira**; na repactuação, na data do fato gerador; recolhimento até o 3º dia útil subsequente ao decêndio. ⚠️ A p. 13 do PDF diz "cobrado na data da ocorrência do fato gerador" para todos os títulos; no RIOF essa é a regra só da repactuação.
-
-> [!quote]- Texto literal: RIOF, arts. 25, 26, 28 e 35, caput e § 1º (Planalto, vigente)
-> Art. 25. O fato gerador do IOF é a aquisição, cessão, resgate, repactuação ou pagamento para liquidação de títulos e valores mobiliários (Lei nº 5.172, de 1966, art. 63, inciso IV, e Lei nº 8.894, de 1994, art. 2º, inciso II, alíneas "a" e "b").
-> § 1º Ocorre o fato gerador e torna-se devido o IOF no ato da realização das operações de que trata este artigo.
-> § 2º Aplica-se o disposto neste artigo a qualquer operação, independentemente da qualidade ou da forma jurídica de constituição do beneficiário da operação ou do seu titular, estando abrangidos, entre outros, fundos de investimentos e carteiras de títulos e valores mobiliários, fundos ou programas, ainda que sem personalidade jurídica, e entidades de previdência privada. (Redação dada pelo Decreto nº 6.613, de 2008)
->
-> Art. 26. Contribuintes do IOF são:
-> I - os adquirentes, no caso de aquisição de títulos ou valores mobiliários, e os titulares de aplicações financeiras, nos casos de resgate, cessão ou repactuação (Decreto-Lei nº 1.783, de 1980, art. 2º e Lei nº 8.894, de 1994, art. 2º, inciso II, alínea "a", e art. 3º, inciso II); (Redação dada pelo Decreto nº 7.412, de 2010)
-> II - as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, na hipótese prevista no inciso IV do art. 28 (Lei nº 8.894, de 1994, art. 3º, inciso III).
->
-> Art. 28. A base de cálculo do IOF é o valor (Lei nº 8.894, de 1994, art. 2º, II):
-> I - de aquisição, resgate, cessão ou repactuação de títulos e valores mobiliários;
-> II - da operação de financiamento realizada em bolsas de valores, de mercadorias, de futuros e assemelhadas;
-> III - de aquisição ou resgate de cotas de fundos de investimento e de clubes de investimento;
-> IV - do pagamento para a liquidação das operações referidas no inciso I, quando inferior a noventa e cinco por cento do valor inicial da operação.
-> § 1º Na hipótese do inciso IV, o valor do IOF está limitado à diferença positiva entre noventa e cinco por cento do valor inicial da operação e o correspondente valor de resgate ou cessão.
-> § 2º Serão acrescidos ao valor da cessão ou resgate de títulos e valores mobiliários os rendimentos periódicos recebidos, a qualquer título, pelo cedente ou aplicador, durante o período da operação.
-> § 3º O disposto nos incisos I e III abrange quaisquer operações consideradas como de renda fixa.
->
-> Art. 35. O IOF será cobrado na data da liquidação financeira da operação.
-> § 1º No caso de repactuação, o IOF será cobrado na data da ocorrência do fato gerador.
-
-> [!tip]- Lupa: a regra dos 95%
-> **A ideia em uma frase:** se uma aplicação "volta" por bem menos do que entrou, o IOF entra para desestimular operações que simulam perda; quem paga é a instituição, e o imposto não passa do que faltou para 95%.
-> **O passo a passo:** (1) calcule 95% do valor inicial; (2) o pagamento de liquidação ficou abaixo disso? Então a base é o **valor pago** (art. 28, IV); (3) o contribuinte é a **instituição financeira** (art. 26, II); (4) o IOF devido tem um teto: 95% do inicial menos o valor do resgate (§ 1º). No exemplo do PDF, 95.000 − 94.000 = R$ 1.000.
-> **O erro clássico:** pôr o aplicador como contribuinte nessa hipótese ou tomar os R$ 94.000 como o próprio imposto.
-
-### IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Exclusividade (CF, art. 153, § 5º; RIOF, art. 36; p. 3 e 7):** o ouro definido em lei como **ativo financeiro ou instrumento cambial** sujeita-se <mark>exclusivamente</mark> ao IOF, devido na **operação de origem**: não há ICMS (questão CESPE da p. 29). Como mercadoria, o ouro segue no ICMS.
-- **O que é ouro ativo financeiro (art. 36, §§ 1º e 2º, fora do PDF):** desde a **extração**, o ouro em qualquer estado de pureza destinado ao mercado financeiro ou à política cambial, com interveniência de instituição do Sistema Financeiro Nacional. Inclui o ouro em tratamento, refino, transporte ou custódia com compromisso de ir ao Banco Central ou a instituição autorizada, o comprado na **região de garimpo** que sai do Município com esse destino e o **importado** com a interveniência dessas instituições.
-- **Operação de origem (art. 36, §§ 3º e 4º; p. 3 e 8):** a <mark>primeira aquisição</mark> por instituição autorizada do SFN, com o IOF devido **na data da aquisição**; no ouro físico vindo do exterior, no **desembaraço aduaneiro**. O STF (RE 190.363) declarou inconstitucional a incidência sobre a "transmissão" do ouro ativo financeiro, porque o imposto só cabe na operação de origem.
-- **Contribuinte (art. 37, p. 10):** a **instituição autorizada pelo Banco Central** que faz a primeira aquisição.
-- **Base (art. 38, p. 12):** o **preço de aquisição**, dentro dos limites de variação da cotação do mercado doméstico no dia; no ouro importado, o valor de mercado doméstico na data do desembaraço.
-- **Alíquota (CF, art. 153, § 5º; RIOF, art. 39):** a CF fixa a **mínima** de <mark>1%</mark>; o RIOF aplica exatamente 1% sobre o preço de aquisição.
-- **Repartição (CF, art. 153, § 5º; p. 4):** <mark>30%</mark> para o **<mark style="background:rgba(255,0,0,0.25)">Estado, o DF ou o Território</mark>** de origem e <mark>70%</mark> para o **Município** de origem. ⚠️ CESPE (p. 31–32) deu como errada a frase "toda a arrecadação vai aos estados e municípios" por omitir o DF e os Territórios; a FGV (TCE-ES 2023, p. 27) cobrou os 30% do Estado.
-- **Recolhimento (art. 40, fora do PDF, salvo o § 1º, p. 14):** até o 3º dia útil subsequente ao **decêndio de ocorrência dos fatos geradores** (não da cobrança); no Município produtor ou no da matriz, indicando no documento de arrecadação o Estado e o Município de origem; no ouro importado, a origem é o Município e o Estado de **ingresso** no País.
-
-> [!quote]- Texto literal: CF, art. 153, § 5º, e RIOF, arts. 36 a 40 (Planalto, vigente)
-> CF, art. 153, § 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do "caput" deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos:
-> I - trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;
-> II - setenta por cento para o Município de origem.
->
-> RIOF, art. 36. O ouro, ativo financeiro, ou instrumento cambial sujeita-se, exclusivamente, à incidência do IOF (Lei nº 7.766, de 1989, art. 4º).
-> § 1º Entende-se por ouro, ativo financeiro, ou instrumento cambial, desde sua extração, inclusive, o ouro que, em qualquer estado de pureza, em bruto ou refinado, for destinado ao mercado financeiro ou à execução da política cambial do País, em operação realizada com a interveniência de instituição integrante do Sistema Financeiro Nacional, na forma e condições autorizadas pelo Banco Central do Brasil.
-> § 2º Enquadra-se na definição do § 1º deste artigo o ouro:
-> I - envolvido em operações de tratamento, refino, transporte, depósito ou custódia, desde que formalizado compromisso de destiná-lo ao Banco Central do Brasil ou à instituição por ele autorizada;
-> II - adquirido na região de garimpo, onde o ouro é extraído, desde que, na saída do Município, tenha o mesmo destino a que se refere o inciso I;
-> III - importado, com interveniência das instituições mencionadas no inciso I.
-> § 3º O fato gerador do IOF é a primeira aquisição do ouro, ativo financeiro, ou instrumento cambial, efetuada por instituição autorizada integrante do Sistema Financeiro Nacional (Lei nº 7.766, de 1989, art. 8º).
-> § 4º Ocorre o fato gerador e torna-se devido o IOF:
-> I - na data da aquisição;
-> II - no desembaraço aduaneiro, quando se tratar de ouro físico oriundo do exterior.
->
-> Art. 37. Contribuintes do IOF são as instituições autorizadas pelo Banco Central do Brasil que efetuarem a primeira aquisição do ouro, ativo financeiro, ou instrumento cambial (Lei nº 7.766, de 1989, art. 10).
->
-> Art. 38. A base de cálculo do IOF é o preço de aquisição do ouro, desde que dentro dos limites de variação da cotação vigente no mercado doméstico, no dia da operação (Lei nº 7.766, de 1989, art. 9º).
-> Parágrafo único. Tratando-se de ouro físico, oriundo do exterior, o preço de aquisição, em moeda nacional, será determinado com base no valor de mercado doméstico na data do desembaraço aduaneiro.
->
-> Art. 39. A alíquota do IOF é de um por cento sobre o preço de aquisição (Lei nº 7.766, de 1989, art. 4º, parágrafo único).
->
-> Art. 40. O IOF será cobrado na data da primeira aquisição do ouro, ativo financeiro, efetuada por instituição financeira, integrante do Sistema Financeiro Nacional (Lei nº 7.766, de 1989, art. 8º).
-> § 1º O IOF deve ser recolhido ao Tesouro Nacional até o terceiro dia útil subseqüente ao decêndio de ocorrência dos fatos geradores (Lei nº 11.196, de 2005, art. 70, inciso II, alínea "a").
-> § 2º O recolhimento do IOF deve ser efetuado no Município produtor ou no Município em que estiver localizado o estabelecimento-matriz do contribuinte, devendo ser indicado, no documento de arrecadação, o Estado ou o Distrito Federal e o Município, conforme a origem do ouro (Lei nº 7.766, de 1989, art. 12).
-> § 3º Tratando-se de ouro oriundo do exterior, considera-se Município e Estado de origem o de ingresso do ouro no País (Lei nº 7.766, de 1989, art. 6º).
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: o quadro do § 5º.
-> - [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]]: o IOF-ouro no mapa da repartição.
-> - [[#IOF-crédito: base de cálculo, alíquotas e cobrança (RIOF, arts. 6º, 7º, I a IV, e 10)]]: o recolhimento do ouro conta do decêndio dos fatos geradores; o dos demais, do decêndio da cobrança.
-
-### IOF-crédito: alíquota zero, adicional de 0,38% e isenções (RIOF, arts. 8º e 9º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Alíquota zero (art. 8º, fora do PDF), os incisos que mais caem:** tomadora **cooperativa** com menos de <mark>R$ 100 milhões</mark> em operações de crédito no ano anterior, como credora e tomadora (inciso I, redação do Decreto 12.499/2025; o limite soma o grupo econômico, § 9º, e as centrais, federações e confederações ficam na regra do art. 7º, § 8º); crédito **à exportação** (III); **rural** de investimento, custeio e comercialização (IV); penhor de joias em caixa econômica (V); entre instituições financeiras (VII); **FIES** (VIII); **adiantamento de salário** pela PJ ao empregado (XIII); **ACC**, adiantamento de contrato de câmbio de exportação (XVII); devolução antecipada de IOF cobrado indevidamente (XX); **portabilidade** do saldo devedor para outra instituição, sem troca do devedor (XXV); motocicleta para PF (XXVI).
-- **Adicional de 0,38% (art. 8º, § 5º):** mesmo nas operações com alíquota zero, incide o adicional de 0,38% sobre os incisos I, IV, V, VI, X, XI, XIV, XVI, XVIII, XIX, XXI e XXVI. ⚠️ **Não** entram no adicional, entre outros, exportação (III), FIES (VIII), adiantamento de salário (XIII), ACC (XVII) e portabilidade (XXV).
-- **Perda da alíquota zero (art. 8º, §§ 3º e 4º):** desclassificado o crédito rural ou o ACC, ou descumprida a condição ou desviada a finalidade, o IOF é devido **desde o fato gerador**, pela alíquota do art. 7º; no desvio de finalidade, com **juros e multa de mora**. A cobrança segue o art. 10, V e VI: até o 10º dia.
-- **Isenções (art. 9º):** crédito **habitacional**, inclusive infraestrutura e saneamento do programa; *warrant* de mercadoria em entreposto para exportação; recursos do **FNO, FNE e FCO**; **cédula e nota de crédito à exportação**; tomadora **Itaipu**; **automóvel de passageiros nacional de até 127 HP** (Lei 8.383/1991, art. 72); **missões diplomáticas e repartições consulares de carreira** e seus **funcionários estrangeiros**. ⚠️ Não valem para **consulados e cônsules honorários** nem para o funcionário com **residência permanente** no Brasil; alcançam os familiares dependentes sem residência permanente e os organismos internacionais de que o Brasil seja membro (§§ 1º a 4º). O mesmo quadro diplomático se repete no câmbio (art. 16), no seguro (art. 23) e nos títulos (art. 34).
-- ⚠️ **Alíquota zero × isenção:** a alíquota zero é decreto do Executivo e pode ser restabelecida a qualquer tempo, sem anterioridade (CF, art. 153, § 1º); a isenção vem de lei (o RIOF só a reproduz, com a lei citada em cada inciso).
-
-> [!quote]- Texto literal: RIOF, art. 8º, I, III, IV, VIII, XIII, XVII e XXV, §§ 3º a 5º, e art. 9º (Planalto, vigente)
-> Art. 8º A alíquota do imposto é reduzida a zero na operação de crédito, sem prejuízo do disposto no § 5º: (Redação dada pelo Decreto nº 7.011, de 2009)
-> I - em que figure como tomadora cooperativa que tenha realizado, no ano-calendário imediatamente anterior, valor global de operações de crédito, como credora e tomadora, inferior a R$ 100.000.000,00 (cem milhões de reais), observado o disposto no art. 45, caput, inciso I; (Redação dada pelo Decreto nº 12.499, de 2025)
-> (...)
-> III - à exportação, bem como de amparo à produção ou estímulo à exportação;
-> IV - rural, destinada a investimento, custeio e comercialização, observado o disposto no § 1º;
-> (...)
-> VIII - em que o tomador seja estudante, realizada por meio do Fundo de Financiamento ao Estudante do Ensino Superior - FIES, de que trata a Lei nº 10.260, de 12 de julho de 2001;
-> (...)
-> XIII - relativa a adiantamento de salário concedido por pessoa jurídica aos seus empregados, para desconto em folha de pagamento ou qualquer outra forma de reembolso;
-> (...)
-> XVII - relativa a adiantamento de contrato de câmbio de exportação;
-> (...)
-> XXV - realizada por uma instituição financeira para cobertura de saldo devedor em outra instituição financeira, até o montante do valor portado e desde que não haja substituição do devedor.
-> (...)
-> § 3º Quando houver desclassificação ou descaracterização, total ou parcial, de operação de crédito rural ou de adiantamento de contrato de câmbio, tributada à alíquota zero, o IOF será devido a partir da ocorrência do fato gerador e calculado à alíquota correspondente à operação, conforme previsto no art. 7º, incidente sobre o valor desclassificado ou descaracterizado, sem prejuízo do disposto no art. 54.
-> § 4º Quando houver falta de comprovação ou descumprimento de condição, ou desvirtuamento da finalidade dos recursos, total ou parcial, de operação tributada à alíquota zero, o IOF será devido a partir da ocorrência do fato e gerador calculado à alíquota correspondente à operação, conforme previsto no art. 7º, acrescido de juros e multa de mora, sem prejuízo do disposto no art. 54, conforme o caso.
-> § 5º Fica instituída, independentemente do prazo da operação, alíquota adicional de trinta e oito centésimos por cento do IOF incidente sobre o valor das operações de crédito de que tratam os incisos I, IV, V, VI, X, XI, XIV, XVI, XVIII, XIX, XXI e XXVI do caput. (Redação dada pelo Decreto nº 9.017, de 2017)
->
-> Art. 9º É isenta do IOF a operação de crédito:
-> I - para fins habitacionais, inclusive a destinada à infra-estrutura e saneamento básico relativos a programas ou projetos que tenham a mesma finalidade (Decreto-Lei nº 2.407, de 5 de janeiro de 1988);
-> II - realizada mediante conhecimento de depósito e warrant, representativos de mercadorias depositadas para exportação, em entreposto aduaneiro (Decreto-Lei nº 1.269, de 18 de abril de 1973, art. 1º, e Lei nº 8.402, de 8 de janeiro de 1992, art. 1º, inciso XI);
-> III - com recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), do Nordeste (FNE) e do Centro-Oeste (FCO) (Lei nº 7.827, de 27 de setembro de 1989, art. 8º);
-> IV - efetuada por meio de cédula e nota de crédito à exportação (Lei nº 6.313, de 16 de dezembro de 1975, art. 2º, e Lei nº 8.402, de 1992, art. 1º, inciso XII);
-> V - em que o tomador de crédito seja a entidade binacional Itaipu (art. XII do Tratado promulgado pelo Decreto nº 72.707, de 28 de agosto de 1973);
-> VI - para a aquisição de automóvel de passageiros, de fabricação nacional, com até 127 HP de potência bruta (SAE), na forma do art. 72 da Lei nº 8.383, de 30 de dezembro de 1991;
-> (...)
-> VIII - em que os tomadores sejam missões diplomáticas e repartições consulares de carreira (Convenção de Viena sobre Relações Consulares promulgada pelo Decreto nº 61.078, de 26 de julho de 1967, art. 32, e Decreto nº 95.711, de 10 de fevereiro de 1988, art. 1º);
-> IX - contratada por funcionário estrangeiro de missão diplomática ou representação consular (Convenção de Viena sobre Relações Diplomáticas promulgada pelo Decreto nº 56.435, de 8 de junho de 1965, art. 34).
-> § 1º O disposto nos incisos VIII e IX não se aplica aos consulados e cônsules honorários (Convenção de Viena sobre Relações Consulares promulgada pelo Decreto nº 61.078, de 1967, art. 58).
-> § 2º O disposto no inciso IX não se aplica aos funcionários estrangeiros que tenham residência permanente no Brasil (Convenção de Viena sobre Relações Diplomáticas promulgada pelo Decreto nº 56.435, de 1965, art. 37, e Convenção de Viena sobre Relações Consulares promulgada pelo Decreto nº 61.078, de 1967, art. 71).
-
-> [!info]- Ponte
-> - [[#IOF-crédito: base de cálculo, alíquotas e cobrança (RIOF, arts. 6º, 7º, I a IV, e 10)]]: a alíquota do art. 7º que volta quando a alíquota zero se perde, e a cobrança até o 10º dia.
-> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: isenção é dispensa legal; alíquota zero é escolha do Executivo nos limites do art. 153, § 1º.
-
-### IOF-câmbio: alíquotas do art. 15-B e isenções do art. 16
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Regra geral (art. 15-B, caput, fora do PDF):** o art. 15-B lista as alíquotas reduzidas sob o teto de 25% do art. 15. A redação do caput e de vários incisos é do **Decreto 12.499/2025**, com as notas "Vide Decreto Legislativo nº 176/2025" e "Vide ADC nº 96" (ver a pendência no `###` do crédito).
-- **Alíquota zero, os incisos que mais caem:** ingresso de **receita de exportação** de bens e serviços (I); câmbio **interbancário** (II); ingresso para cobrir gastos no País com **cartão emitido no exterior** (V); empréstimo e financiamento **externo** em geral (XI, salvo o XII); remessa de **JCP e dividendos** a investidor estrangeiro (XIII); ingresso e retorno de **investidor estrangeiro** nos mercados financeiro e de capitais (XVI e XVII) e, desde o Decreto 12.499/2025, retorno do investimento em **participações societárias** (XVII-A); uso de cartão no exterior pela **União, Estados, DF, Municípios, suas fundações e autarquias** (VIII).
-- **3,5% (redação do Decreto 12.499/2025):** obrigações da **emissora de cartão** por compras no exterior (VII) e por **saques** no exterior (IX); compra de **cheques de viagem** e carga de **cartão pré-pago** para gastos pessoais em viagem (X); ingresso de **empréstimo externo** com prazo médio mínimo de **até 364 dias** (XII). Antes, as quatro alíquotas eram de 6,38% (VII, IX e X) e 6% (XII, com prazo de até 180 dias).
-- **Isenções (art. 16):** câmbio para **pagamento de bens importados** (I); **Itaipu** compradora ou vendedora (II); **missões diplomáticas e repartições consulares de carreira** (V) e seus **funcionários estrangeiros** (VI), com as mesmas exceções do art. 9º (consulado honorário, residência permanente).
-- ⚠️ Importação de **bens** é isenta de IOF-câmbio; a de **serviços** não está no art. 16. E a isenção da importação convive com o II, o IPI e o ICMS na entrada.
-
-> [!quote]- Texto literal: RIOF, art. 15-B, I, V, VII a X, XII, XIII, XVI e XVII, e art. 16, I, II, V e VI (Planalto, vigente)
-> Art. 15-B. A alíquota do IOF será de: (Redação dada pelo Decreto nº 12.499, de 2025)
-> I - nas operações de câmbio relativas ao ingresso no País de receitas de exportação de bens e serviços: zero; (Incluído pelo Decreto nº 8.325, de 2014)
-> (...)
-> V - nas operações de câmbio relativas a ingresso de moeda estrangeira para cobertura de gastos efetuados no País com utilização de cartão de crédito emitido no exterior: zero; (Incluído pelo Decreto nº 8.325, de 2014)
-> (...)
-> VII - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de aquisição de bens e serviços do exterior efetuada por seus usuários, observado o disposto no inciso VIII: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
-> VIII - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de aquisição de bens e serviços do exterior quando forem usuários a União, os Estados, os Municípios, o Distrito Federal, suas fundações e autarquias: zero; (Redação dada pelo Decreto nº 11.153, de 2022)
-> IX - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de saques no exterior efetuados por seus usuários: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
-> X - nas liquidações de operações de câmbio para aquisição de moeda estrangeira em cheques de viagens e para carregamento de cartão internacional pré-pago, destinadas a atender gastos pessoais em viagens internacionais: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
-> (...)
-> XII - nas liquidações de operações de câmbio para ingresso de recursos no País, inclusive por meio de operações simultâneas, referente a empréstimo externo, sujeito a registro no Banco Central do Brasil, contratado de forma direta ou mediante emissão de títulos no mercado internacional com prazo médio mínimo de até trezentos e sessenta e quatro dias: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
-> XIII - nas liquidações de operações de câmbio para remessa de juros sobre o capital próprio e dividendos recebidos por investidor estrangeiro: zero; (Incluído pelo Decreto nº 8.325, de 2014)
-> (...)
-> XVI - nas liquidações de operações de câmbio contratadas por investidor estrangeiro para ingresso de recursos no País, inclusive por meio de operações simultâneas, para aplicação nos mercados financeiro e de capitais: zero; (Incluído pelo Decreto nº 8.325, de 2014)
-> XVII - nas liquidações de operações de câmbio para fins de retorno de recursos aplicados por investidor estrangeiro nos mercados financeiro e de capitais: zero; e (Incluído pelo Decreto nº 8.325, de 2014)
->
-> Art. 16. É isenta do IOF a operação de câmbio:
-> I - realizada para pagamento de bens importados (Decreto-Lei nº 2.434, de 19 de maio de 1988, art. 6º, e Lei nº 8.402, de 1992, art. 1º, inciso XIII);
-> II - em que o comprador ou o vendedor da moeda estrangeira seja a entidade binacional Itaipu (art. XII do Tratado promulgado pelo Decreto nº 72.707, de 1973);
-> (...)
-> V - em que os compradores ou vendedores da moeda estrangeira sejam missões diplomáticas e repartições consulares de carreira (Convenção de Viena sobre Relações Consulares promulgada pelo Decreto nº 61.078, de 1967, art. 32, e Decreto nº 95.711, de 1988, art. 1º);
-> VI - contratada por funcionário estrangeiro de missão diplomática ou representação consular (Convenção de Viena sobre Relações Diplomáticas promulgada pelo Decreto nº 56.435, de 1965, art. 34).
-
-> [!info]- Ponte
-> - [[#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]]: os incisos VII e VIII aplicados à Q42.
-> - [[#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]]: a alíquota máxima de 25%.
-
-### IOF-seguro: alíquotas e isenções (RIOF, art. 22, § 1º, e art. 23)
-- [ ] status [dom:: 0] [peso:: 2]
-
-⚠️ **Muda em 2027:** o seguro deixa de ser fato gerador do IOF (EC 132/2023, arts. 3º e 23, I). As alíquotas abaixo valem até o fim de 2026.
-
-- **Alíquotas (art. 22, fora do PDF, salvo o VGBL):** máxima de 25%, reduzida para:
-
-| Operação | Alíquota |
-| --- | --- |
-| **Resseguro**; seguro obrigatório do **SFH** vinculado a financiamento habitacional; **crédito à exportação** e **transporte internacional** de mercadorias; satélites Brasilsat; **aeronáutico** e de responsabilidade civil de transportador aéreo (só companhia de transporte remunerado de passageiros ou cargas, § 2º); **seguro garantia**; **SPVAT**; aportes do **empregador PJ** em plano de sobrevivência do empregado | **zero** |
-| VGBL e afins (PF, a partir de 1º/1/2026): até R$ 600.000 no ano | zero |
-| VGBL e afins: o que exceder R$ 600.000 no ano | **5%** sobre o excedente |
-| **Vida** e congêneres, acidentes pessoais e do trabalho, seguro obrigatório de danos por embarcações | <mark>0,38%</mark> |
-| **Assistência à saúde** (planos privados) | <mark>2,38%</mark> |
-| **Demais** seguros (automóvel, residencial, empresarial) | <mark>7,38%</mark> |
-
-- ⚠️ O **SPVAT** (o antigo DPVAT) tem alíquota **zero** desde o Decreto 12.132/2024 e por isso saiu do inciso II, que mantém só o seguro obrigatório de embarcações a 0,38%.
-- **Isenções (art. 23):** segurado **Itaipu**; seguro **rural** (DL 73/1966, art. 19); **missões diplomáticas e repartições consulares de carreira** e seus funcionários estrangeiros, com as exceções de sempre.
-
-> [!quote]- Texto literal: RIOF, art. 22, § 1º, I, "a" a "d", "f" a "h" e "j", II a IV, e art. 23, I e III (Planalto, vigente)
-> Art. 22. A alíquota do IOF é de vinte e cinco por cento (Lei nº 9.718, de 27 de novembro de 1998, art. 15).
-> § 1º A alíquota do IOF fica reduzida:
-> I - a zero, nas seguintes operações:
-> a) de resseguro;
-> b) de seguro obrigatório, vinculado a financiamento de imóvel habitacional, realizado por agente do Sistema Financeiro de Habitação;
-> c) de seguro de crédito à exportação e de transporte internacional de mercadorias;
-> d) de seguro contratado no Brasil, referente à cobertura de riscos relativos ao lançamento e à operação dos satélites Brasilsat I e II;
-> (...)
-> f) de seguro aeronáutico e de seguro de responsabilidade civil pagos por transportador aéreo;
-> g) de seguro garantia; e (Redação pelo Decreto nº 12.132, de 2024)
-> h) de Seguro Obrigatório para Proteção de Vítimas de Acidentes de Trânsito – SPVAT; (Incluído pelo Decreto nº 12.132, de 2024)
-> (...)
-> j) em que o valor dos prêmios pagos por empregador pessoa jurídica seja destinado ao custeio dos planos de seguro de vida com cobertura por sobrevivência de empregado pessoa física. (Incluído pelo Decreto nº 12.499, de 2025)
-> II - nas operações de seguro de vida e congêneres, de acidentes pessoais e de trabalho, incluído o seguro obrigatório de danos pessoais causados por embarcações, ou por sua carga, a pessoas transportadas ou não e excluídas aquelas de que tratam as alíneas "f" e "h" do inciso I: 0,38% (trinta e oito centésimos por cento); (Redação pelo Decreto nº 12.132, de 2024)
-> III - nas operações de seguros privados de assistência à saúde: dois inteiros e trinta e oito centésimos por cento; (Redação dada pelo Decreto nº 6.339, de 2008).
-> IV - nas demais operações de seguro: sete inteiros e trinta e oito centésimos por cento. (Incluído pelo Decreto nº 6.339, de 2008).
->
-> Art. 23. É isenta do IOF a operação de seguro:
-> I - em que o segurado seja a entidade binacional Itaipu (art. XII do Tratado promulgado pelo Decreto nº 72.707, de 1973);
-> (...)
-> III - rural (Decreto-Lei nº 73, de 21 de novembro de 1966, art. 19);
-
-> [!info]- Ponte
-> - [[#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]]: o VGBL e o literal do § 1º, I, "e", e V.
-
-### IOF-títulos: alíquotas, IOF regressivo e isenções (RIOF, arts. 29 a 34 e Anexo)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Máxima (art. 29):** 1,5% ao dia.
-- **IOF regressivo (art. 32 e Anexo, fora do PDF):** <mark>1% ao dia</mark> sobre o valor do resgate, da cessão ou da repactuação, **limitado a um percentual do rendimento** que cai com o prazo: 96% no 1º dia, 50% no 15º, 30% no 21º e <mark>zero a partir do 30º dia</mark>. Alcança a **renda fixa**, o resgate de cotas de fundos e clubes (salvo os de ações) e as compromissadas com debêntures do mesmo grupo (§ 1º).
-- **Fora do IOF regressivo, com alíquota zero (art. 32, § 2º):** operações de **instituições financeiras**; carteiras dos **fundos e clubes**; **renda variável**, inclusive em bolsa; resgate de fundos e clubes **de ações**; **CDCA, LCA e CRA**; **debêntures, CRI e Letras Financeiras**; cotas de **ETF de renda fixa** em bolsa; operações do **FGC** e do **FGCoop**.
-- **Carência (art. 31):** <mark>0,5% ao dia</mark> no resgate de cotas de fundo **antes de completar o prazo de carência** para crédito dos rendimentos, limitado ao que o cotista deixou de receber; nesse caso, não se cobra o IOF regressivo do art. 32 (art. 32, § 5º).
-- **FII e fundos de empresas emergentes com recursos de estrangeiros (art. 30):** 10% se o fundo não foi constituído ou não funciona regularmente; 5% até um ano do registro das cotas na CVM.
-- **FIDC (art. 32-D, Decreto 12.499/2025):** <mark>0,38%</mark> na **aquisição primária** de cotas, inclusive por instituição financeira (com as exceções de cotas subscritas até 13/6/2025 e do mercado secundário). Vale a mesma pendência da ADC 96.
-- **Demais operações (art. 33):** zero, inclusive o resgate de cotas do FAPI.
-- **Isenções (art. 34):** adquirente **Itaipu**; operações com recursos e em benefício do **FNO, FNE e FCO**; **Cédula de Produto Rural** em bolsa e balcão; **CDA e WA**; diplomatas, com as exceções de sempre.
-
-> [!quote]- Texto literal: RIOF, arts. 31 e 32, caput e §§ 1º, 2º e 5º, e Anexo (Planalto, vigente)
-> Art. 31. O IOF será cobrado à alíquota de zero vírgula cinco por cento ao dia sobre o valor de resgate de quotas de fundos de investimento, constituídos sob qualquer forma, na hipótese de o investidor resgatar cotas antes de completado o prazo de carência para crédito dos rendimentos.
-> Parágrafo único. O IOF de que trata este artigo fica limitado à diferença entre o valor da cota, no dia do resgate, multiplicado pelo número de cotas resgatadas, deduzido o valor do imposto de renda, se houver, e o valor pago ou creditado ao cotista.
->
-> Art. 32. O IOF será cobrado à alíquota de um por cento ao dia sobre o valor do resgate, cessão ou repactuação, limitado ao rendimento da operação, em função do prazo, conforme tabela constante do Anexo.
-> § 1º O disposto neste artigo aplica-se:
-> I - às operações realizadas no mercado de renda fixa; (Redação dada pelo Decreto nº 7.487, de 2011)
-> II - ao resgate de cotas de fundos de investimento e de clubes de investimento, ressalvado o disposto no inciso IV do § 2º.
-> III - às operações compromissadas realizadas por instituições financeiras e por demais instituições autorizadas a funcionar pelo Banco Central do Brasil com debêntures de que trata o art. 52 da Lei nº 6.404, de 15 de dezembro de 1976, emitidas por instituições integrantes do mesmo grupo econômico. (Incluído pelo Decreto nº 8.731, de 2016)
-> § 2º Ficam sujeitas à alíquota zero as operações, sem prejuízo do disposto no inciso III do § 1º: (Redação dada pelo Decreto nº 8.731, de 2016)
-> I - de titularidade das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil, excluída a administradora de consórcio de que trata a Lei nº 11.795, de 8 de outubro de 2008; (Redação dada pelo Decreto nº 7.487, de 2011)
-> II - das carteiras dos fundos de investimento e dos clubes de investimento;
-> III - do mercado de renda variável, inclusive as realizadas em bolsas de valores, de mercadorias, de futuros e entidades assemelhadas;
-> IV - de resgate de cotas dos fundos e clubes de investimento em ações, assim considerados pela legislação do imposto de renda.
-> V - com Certificado de Direitos Creditórios do Agronegócio - CDCA, com Letra de Crédito do Agronegócio - LCA, e com Certificado de Recebíveis do Agronegócio - CRA, criados pelo art. 23 da Lei nº 11.076, de 30 de dezembro de 2004; e (Incluído pelo Decreto nº 7.487, de 2011)
-> VI - com debêntures de que trata o art. 52 da Lei nº 6.404, de 15 de dezembro de 1976, com Certificados de Recebíveis Imobiliários de que trata o art. 6º da Lei nº 9.514, de 20 de novembro de 1997, e com Letras Financeiras de que trata o art. 37 da Lei nº 12.249, de 11 de junho de 2010. (Incluído pelo Decreto nº 7.487, de 2011)
-> VII - de negociação de cotas de Fundos de Índice de Renda Fixa em bolsas de valores ou mercado de balcão organizado; e (Redação dada pelo Decreto nº 11.840, de 2023)
-> VIII - de titularidade do Fundo Garantidor de Créditos - FGC e do Fundo Garantidor do Cooperativismo de Crédito - FGCoop. (Incluído pelo Decreto nº 11.840, de 2023)
-> (...)
-> § 5º A incidência de que trata o inciso II do § 4º exclui a cobrança do IOF prevista neste artigo.
->
-> ANEXO — Nº de dias / % limite do rendimento: 01 – 96; 02 – 93; 03 – 90; 04 – 86; 05 – 83; 06 – 80; 07 – 76; 08 – 73; 09 – 70; 10 – 66; 11 – 63; 12 – 60; 13 – 56; 14 – 53; 15 – 50; 16 – 46; 17 – 43; 18 – 40; 19 – 36; 20 – 33; 21 – 30; 22 – 26; 23 – 23; 24 – 20; 25 – 16; 26 – 13; 27 – 10; 28 – 06; 29 – 03; 30 – 00.
-
-> [!tip]- Lupa: o IOF regressivo da renda fixa
-> **A ideia em uma frase:** quem tira o dinheiro da renda fixa antes de 30 dias entrega ao IOF uma fatia do **rendimento** (não do principal), e essa fatia diminui a cada dia até sumir no 30º.
-> **O passo a passo:** (1) a operação é de renda fixa, ou resgate de fundo que não seja de ações? (2) o titular não é instituição financeira e o papel não está no § 2º (LCA, CRA, CDCA, debêntures, CRI, LF, ETF de renda fixa)? (3) conte os dias e aplique o limite do Anexo sobre o **rendimento**. *Exemplo ilustrativo (sem lastro):* CDB resgatado no 10º dia com rendimento de R$ 100 → IOF de até R$ 66 (66%); no 30º dia → zero. Depois vem o IR sobre o que sobrou do rendimento.
-> **O erro clássico:** aplicar o percentual sobre o valor resgatado inteiro, achar que o IOF regressivo alcança ações ou LCA, ou confundi-lo com o 0,5% ao dia do resgate antes da carência do fundo (art. 31), que afasta o art. 32.
-
-> [!info]- Ponte
-> - [[#IOF-títulos: fato gerador, contribuintes, responsáveis, base e regra dos 95% (RIOF, arts. 25 a 28 e 35)]]: base e contribuintes.
-> - [[#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]]: a isenção de IR da LCA, do CRA e do CRI na pessoa física, que acaba para os títulos emitidos a partir de 1º/1/2027 (IRRF de 5%, Lei 15.588/2026).
-
-### IOF: obrigações acessórias, acréscimos, multas e apreensão do ouro (RIOF, arts. 41 a 58; Lei 9.430/1996, art. 44; Lei 8.218/1991, art. 6º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Obrigações acessórias (arts. 41 a 46, fora do PDF):** a PJ que faz operação sujeita ao IOF guarda, **pelo prazo prescricional**, as relações diárias de operações tributadas e de operações isentas ou com alíquota zero e as relações mensais de empréstimos em conta, adiantamentos a depositantes e excessos de limite; a seguradora guarda também o que instruiu a cobrança bancária. O recolhimento é <mark>centralizado na matriz</mark> (art. 42), salvo o do ouro (no Município produtor ou no da matriz, art. 40, §§ 2º e 3º). Para aplicar isenção ou alíquota reduzida, o responsável exige da **cooperativa** e da optante pelo **Simples Nacional** declaração em duas vias (art. 45). O ouro ativo financeiro circula só com o documentário fiscal da RFB, e o **transporte** só com nota fiscal desse documentário (art. 46).
-- **Atraso (art. 47; Lei 9.430, art. 61):** juros pela **Selic** e multa de mora de <mark>0,33% ao dia, limitada a 20%</mark>, contada do dia seguinte ao vencimento.
-- **Denúncia em ação fiscal (art. 48):** até o **20º dia** depois do termo de início de fiscalização, o sujeito passivo ainda paga o IOF **já declarado** com os acréscimos do procedimento espontâneo.
-- **Multa de ofício (art. 49; Lei 9.430, art. 44, I):** <mark>75%</mark> sobre o imposto, na falta de pagamento ou de declaração e na declaração inexata.
-- ⚠️ **Multa qualificada, RIOF desatualizado:** o art. 49, p. u., manda **duplicar** os 75% (150%) nos casos de sonegação, fraude e conluio (Lei 4.502/1964, arts. 71 a 73). Desde a **Lei 14.689/2023**, a Lei 9.430, art. 44, § 1º, fixa <mark>100%</mark> e <mark>150% na reincidência</mark> em 2 anos, e afasta a qualificação sem dolo comprovado e individualizado ou com absolvição penal de mérito (§§ 1º-A e 1º-C). Em prova, vale a lei.
-- **Agravamento (art. 50; Lei 9.430, art. 44, § 2º):** as multas sobem **de metade** se o sujeito passivo não atende, no prazo, à intimação para prestar esclarecimentos ou apresentar arquivos e documentação técnica.
-- **Exigibilidade suspensa (art. 51):** não cabe **multa de ofício** no lançamento para prevenir a decadência quando a exigibilidade estava suspensa por liminar ou tutela (CTN, art. 151, IV e V) antes do início do procedimento de ofício; a liminar interrompe a multa de mora até 30 dias depois da decisão que considerar o imposto devido; o depósito integral afasta também os juros.
-- **Reduções da multa de ofício (art. 52; Lei 8.218/1991, art. 6º, redação da Lei 11.941/2009):**
-
-| O sujeito passivo, em 30 dias contados da ciência... | do lançamento | da decisão de 1ª instância |
-| --- | --- | --- |
-| paga (ou compensa, pela lei) | **50%** | **30%** |
-| pede parcelamento | **40%** | **20%** |
-
-- **Multas fixas (arts. 53 a 55):** informação da Lei 9.779/1999, art. 16, não prestada: **R$ 5.000 por mês-calendário**; informação omitida, inexata ou incompleta: **5%** do valor das operações, no mínimo **R$ 100**. Falsificar guia ou livro, embaraçar a fiscalização e a bolsa que atrasa informação têm multas em reais.
-- **Ouro com documentação irregular (arts. 56 a 58):** é **apreendido**; o dono, possuidor ou detentor é intimado a apresentar os documentos em <mark>24 horas</mark>, ou lavra-se auto de infração; pode ser restituído antes do julgamento, sanadas as irregularidades (sem contribuinte identificado, mediante depósito do IOF e da multa máxima ou fiança); não retirado em 30 dias depois da decisão definitiva, fica sob a guarda do **Banco Central** e, passado o quinquênio, vai ao Tesouro.
-
-> [!quote]- Texto literal: RIOF, arts. 47, 49 e 52; Lei 9.430/1996, art. 44, § 1º; Lei 8.218/1991, art. 6º (Planalto, vigentes)
-> RIOF, art. 47. O IOF não pago ou não recolhido no prazo previsto neste Decreto será acrescido de (Lei nº 9.430, de 27 de dezembro de 1996, art. 5º, § 3º, e art. 61):
-> I - juros de mora equivalentes à taxa referencial SELIC, para títulos federais, acumulada mensalmente, calculados a partir do primeiro dia do mês subseqüente ao do vencimento da obrigação até o último dia do mês anterior ao do pagamento e de um por cento no mês do pagamento;
-> II - multa de mora, calculada à taxa de 0,33%, por dia de atraso, limitada a vinte por cento.
-> Parágrafo único. A multa de que trata o inciso II será calculada a partir do primeiro dia subseqüente ao do vencimento do prazo previsto para o pagamento ou recolhimento do IOF.
->
-> RIOF, art. 49. Nos casos de lançamento de ofício, será aplicada multa de setenta e cinco por cento sobre a totalidade ou diferença do imposto, nos casos de falta de pagamento ou recolhimento, de falta de declaração e nos de declaração inexata (Lei nº 9.430, de 1996, art. 44, inciso I).
-> Parágrafo único. O percentual de multa de que trata o caput será duplicado nos casos previstos nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, independentemente de outras penalidades administrativas ou criminais cabíveis (Lei nº 9.430, de 1996, art. 44, § 1º).
->
-> RIOF, art. 52. Será concedida redução de cinqüenta por cento da multa de lançamento de ofício ao contribuinte que, notificado, efetuar o pagamento do débito no prazo legal de impugnação (Lei nº 8.218, de 1991, art. 6º, e Lei nº 9.430, de 1996, art. 44, § 3º).
-> § 1º Se houver impugnação tempestiva, a redução será de trinta por cento se o pagamento do débito for efetuado dentro de trinta dias da ciência da decisão de primeira instância (Lei nº 8.218, de 1991, art. 6º, parágrafo único).
-> § 2º Será concedida redução de quarenta por cento da multa de lançamento de ofício ao contribuinte que, notificado, requerer o parcelamento do débito no prazo legal de impugnação, observado que (Lei nº 8.383, de 1991, art. 60):
-> I - havendo impugnação tempestiva, a redução será de vinte por cento se o parcelamento for requerido dentro de trinta dias da ciência da decisão da primeira instância (Lei nº 8.383, de 1991, art. 60, § 1º);
->
-> Lei 9.430/1996, art. 44, § 1º O percentual de multa de que trata o inciso I do caput deste artigo será majorado nos casos previstos nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, independentemente de outras penalidades administrativas ou criminais cabíveis, e passará a ser de: (Redação dada pela Lei nº 14.689, de 2023)
-> (...)
-> VI – 100% (cem por cento) sobre a totalidade ou a diferença de imposto ou de contribuição objeto do lançamento de ofício; (Incluído pela Lei nº 14.689, de 2023)
-> VII – 150% (cento e cinquenta por cento) sobre a totalidade ou a diferença de imposto ou de contribuição objeto do lançamento de ofício, nos casos em que verificada a reincidência do sujeito passivo. (Incluído pela Lei nº 14.689, de 2023)
-> § 1º-A. Verifica-se a reincidência prevista no inciso VII do § 1º deste artigo quando, no prazo de 2 (dois) anos, contado do ato de lançamento em que tiver sido imputada a ação ou omissão tipificada nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, ficar comprovado que o sujeito passivo incorreu novamente em qualquer uma dessas ações ou omissões. (Incluído pela Lei nº 14.689, de 2023)
->
-> Lei 8.218/1991, art. 6º Ao sujeito passivo que, notificado, efetuar o pagamento, a compensação ou o parcelamento dos tributos administrados pela Secretaria da Receita Federal do Brasil, (...) será concedido redução da multa de lançamento de ofício nos seguintes percentuais: (Redação dada pela Lei nº 11.941, de 2009)
-> I – 50% (cinquenta por cento), se for efetuado o pagamento ou a compensação no prazo de 30 (trinta) dias, contado da data em que o sujeito passivo foi notificado do lançamento; (Incluído pela Lei nº 11.941, de 2009)
-> II – 40% (quarenta por cento), se o sujeito passivo requerer o parcelamento no prazo de 30 (trinta) dias, contado da data em que foi notificado do lançamento; (Incluído pela Lei nº 11.941, de 2009)
-> III – 30% (trinta por cento), se for efetuado o pagamento ou a compensação no prazo de 30 (trinta) dias, contado da data em que o sujeito passivo foi notificado da decisão administrativa de primeira instância; e (Incluído pela Lei nº 11.941, de 2009)
-> IV – 20% (vinte por cento), se o sujeito passivo requerer o parcelamento no prazo de 30 (trinta) dias, contado da data em que foi notificado da decisão administrativa de primeira instância. (Incluído pela Lei nº 11.941, de 2009)
-
-> [!tip]- Lupa: a multa qualificada que o RIOF ainda "duplica"
-> **A ideia em uma frase:** o decreto copiou a Lei 9.430 de 2007 e não foi atualizado; a lei hoje diz 100%, e só a reincidência leva a 150%.
-> **O passo a passo:** (1) falta de pagamento ou declaração inexata, sem dolo: **75%**; (2) sonegação, fraude ou conluio (Lei 4.502, arts. 71 a 73), com dolo comprovado e individualizado: **100%**; (3) repetição da conduta em 2 anos do lançamento anterior: **150%**; (4) não atendeu à intimação: some **metade** (75% → 112,5%); (5) pagou em 30 dias da ciência do lançamento: **reduz 50%** da multa.
-> **O erro clássico:** responder "150%" para a primeira fraude, porque o RIOF (e muito material antigo) ainda fala em "duplicar"; ou aplicar as reduções sobre o imposto, e não sobre a multa.
-
-> [!info]- Ponte
-> - [[#IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)]]: onde se recolhe o IOF-ouro e o documentário fiscal.
-> - [[P2 - Direito Tributário#Sucessão empresarial, denúncia espontânea e responsabilidade do sócio]]: o prazo do art. 48 é exceção legal ao fim da espontaneidade com o início da fiscalização.
-
-### IOF: administração, processo, restituição, compensação, erro formal e parcelamento vedado (RIOF, arts. 59 a 65)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Administração (art. 59):** a **RFB** arrecada, tributa e fiscaliza o IOF e examina livros e registros dos contribuintes e responsáveis **independentemente de processo**. As **bolsas** prestam informações sobre operações próprias e de terceiros em até <mark>10 dias úteis</mark>, sob a multa diária do art. 55, e essas informações só servem para verificar obrigação tributária (§§ 2º a 5º).
-- **Processo (art. 60):** segue a legislação dos tributos federais (Decreto 70.235/1972).
-- **Restituição (art. 61):** o contribuinte pode pedir; o **responsável**, só quando **assumir o ônus** do imposto ou estiver **expressamente autorizado** (CTN, art. 166, na lógica do tributo indireto).
-- **Compensação (art. 62):** o crédito de IOF compensa débitos próprios de quaisquer tributos administrados pela RFB, por **declaração de compensação**, que **extingue o crédito sob condição resolutória** de homologação em <mark>5 anos</mark> da entrega e vale como **confissão de dívida**. Não homologada, o sujeito passivo é intimado a pagar em 30 dias ou apresentar **manifestação de inconformidade**, que suspende a exigibilidade (CTN, art. 151, III). ⚠️ O § 8º ainda fala em recurso ao "Conselho de Contribuintes": hoje é o **CARF**.
-- **Atualização (art. 63):** Selic do mês seguinte ao pagamento indevido até o mês anterior à restituição, mais 1% no mês dela.
-- **Erro formal (art. 64):** o registro decorrente de **erro formal ou contábil** <mark>não é fato gerador</mark>; guarda-se a documentação e regulariza-se o registro.
-- **Parcelamento vedado (art. 65):** <mark>não se parcela o IOF retido e não recolhido</mark> ao Tesouro, nem se concede novo parcelamento do IOF enquanto não pago o anterior (Lei 10.522/2002, art. 14).
-
-> [!quote]- Texto literal: RIOF, arts. 61, 62, caput e §§ 2º, 3º e 8º, 64 e 65 (Planalto, vigente)
-> Art. 61. Nos casos de pagamento indevido ou a maior do imposto, mesmo quando resultante de reforma, anulação, revogação ou rescisão de decisão condenatória, o contribuinte ou o responsável tributário, quando este assumir o ônus do imposto ou estiver expressamente autorizado, poderá requerer a restituição desse valor, observadas as instruções expedidas pela Secretaria da Receita Federal do Brasil (Lei nº 5.172, de 1966, art. 165).
->
-> Art. 62. O sujeito passivo que apurar crédito de IOF, inclusive os judiciais com trânsito em julgado, passível de restituição, poderá utilizá-lo na compensação de débitos próprios relativos a quaisquer tributos e contribuições administrados pela Secretaria da Receita Federal do Brasil (Lei nº 9.430, de 1996, art. 74, Lei nº 10.637, de 30 de dezembro de 2002, art. 49, Lei nº 10.833, de 29 de dezembro de 2003, art 17, e Lei nº 11.051, de 29 de dezembro de 2004, art. 4º).
-> (...)
-> § 2º A compensação declarada à Secretaria da Receita Federal do Brasil extingue o crédito tributário, sob condição resolutória de sua ulterior homologação.
-> § 3º O prazo para homologação da compensação declarada pelo sujeito passivo será de cinco anos, contado da data da entrega da declaração de compensação.
-> (...)
-> § 8º Da decisão que julgar improcedente a manifestação de inconformidade caberá recurso ao Conselho de Contribuintes.
->
-> Art. 64. Não configura fato gerador o registro decorrente de erro formal ou contábil, devendo, nesta hipótese, ser mantida à disposição da fiscalização a documentação comprobatória e ser promovida a regularização pertinente.
->
-> Art. 65. É vedada a concessão de parcelamento de débitos relativos ao IOF, retido e não recolhido ao Tesouro Nacional (Lei nº 10.522, de 19 de julho de 2002, art. 14, e Lei nº 11.051, de 2004, art. 3º).
-> Parágrafo único. É vedada, igualmente, a concessão de parcelamento de débitos enquanto não integralmente pago parcelamento anterior, relativo ao mesmo tributo.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Restituição (arts. 165 a 169)]]: o art. 166 e a legitimidade do responsável.
-> - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: o rito da manifestação de inconformidade e do recurso ao CARF.
-
-> [!example]- Cobrado em prova (PDF 14)
-> - **Gama 2025, Cotriguaçu e Mauá da Serra; Fundação Aroeira 2023, Bela Vista de Goiás; FUNDATEC 2025, UFRGS (Técnico); AVANÇASP 2023, SANEBAVI; IBADE 2020, Santa Luzia D'Oeste (p. 16–21, 25–27 e 33–34):** a letra do CTN, art. 63, com palavra trocada: no seguro, "destruição", "suspensão" e "devolução do prêmio" (o certo é emissão da apólice ou **recebimento do prêmio**); no câmbio, "entrega de **bens**" (é de moeda); no crédito, "negativa" ou "retenção" (é **entrega** ou colocação à disposição); e incisos trocados entre si; as alternativas de IPVA, IPTU, ICMS, IR, ITBI, IE e ISS caem por exclusão → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
-> - **QUADRIX 2025, CRP-6 (p. 18):** IOF-crédito de competência do Estado → errado; as quatro operações são da **União** (CF, art. 153, V) → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
-> - **FUNDATEC 2025, UFRGS (Contador) (p. 21–22):** certa a (C), contribuinte é **qualquer das partes**, como a lei dispuser (CTN, art. 66); errado dizer que o Executivo não altera alíquotas (CF, art. 153, § 1º) e que a receita vai a programas sociais (o art. 67 fala em reservas monetárias, mas [[P2 - Direito Tributário#5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)|não foi recepcionado]]); a liquidação final e a cotação do mercado paralelo também estão erradas → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
-> - **Objetiva 2025, Harmonia (p. 16):** empréstimo bancário sofre IOF; transferência entre contas do **mesmo titular** não → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
-> - **QUADRIX 2025, CRP-6; Funatec 2024, Abadiânia (p. 20 e 23–24):** fato gerador do IOF-crédito = entrega do montante ou colocação à disposição (certo) → [[#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]].
-> - **INCP 2021, Miguel Pereira; Legalle 2022, Hulha Negra (p. 31–33):** base do crédito = montante da obrigação, **principal e juros**; "montante do prêmio" é a base do **seguro**, e não do crédito → [[#IOF-crédito: base de cálculo, alíquotas e cobrança (RIOF, arts. 6º, 7º, I a IV, e 10)]].
-> - **ISBA 2023, Prado do Colégio (p. 24–25):** empresa que recebe a moeda estrangeira sem pagar os reais no ato → o IOF-câmbio incide com a **entrega** da moeda → [[#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]].
-> - **Legalle 2022, BADESUL (p. 30):** na emissão, valor nominal **mais ágio**; na transmissão, preço, valor nominal ou cotação em Bolsa; no pagamento ou resgate, o preço; a banca inverte emissão e transmissão → [[#IOF-títulos: fato gerador, contribuintes, responsáveis, base e regra dos 95% (RIOF, arts. 25 a 28 e 35)]].
-> - **FGV 2023, TCE-ES (Conselheiro Substituto) (p. 27–28):** ouro ativo financeiro → **IOF**, com <mark>30% para o Estado</mark>; as distratoras trocam por ICMS ou por 70% (que é do Município) → [[#IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)]].
-> - **VUNESP 2024, Marília; VUNESP 2023, Pref. SP; CESPE 2022, TCE-RJ; CESPE 2021, SEFAZ-AL; Miguel Pereira 2021 (p. 22–23, 28–32):** 70% para o Município de origem; sobre o ouro ativo financeiro **não incide ICMS**; "toda a arrecadação aos estados e municípios" foi dada como errada por omitir o **DF e os Territórios**; alíquota mínima de **1%** → [[#IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)]].
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q42 (gab. D · oficial)
-> **Trecho usado:** [[#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]] (art. 15-B, VII e VIII: o câmbio tributado é o da emissora do cartão; alíquota zero só para os entes públicos usuários)
-> **Como cobrou:** caso — hospital com CEBAS que dá cartão corporativo internacional a médicos em curso no exterior; a certa é "(D) O IOF incide no caso, pois o contribuinte é a administradora do cartão de crédito, sendo a entidade imune aquela que meramente suporta o encargo financeiro do imposto na fatura do cartão de crédito."
-> **A armadilha:** (A) estende a imunidade ao encargo da fatura e (E) tira o IOF da imunidade por ser "sobre produção e circulação" → [[#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]] e [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] (Tema 342); (B) põe a entidade como contribuinte e discute finalidade essencial, que não decide; (C) chama de crédito externo, que só sai do IOF-crédito, não do câmbio → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
-> **Lastro:** PDF 14, p. 9 · RIOF, arts. 12 e 15-B · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q42]]
-
-## CIDE
-- [ ] status [dom:: 0] [peso:: 2]
-- Ficha RFB/FGV (`fichado`): [[08 - CIDE-Combustíveis e CSLL]]
-
-> [!example]- Cobrado em prova (PDF 15, p. 16–27)
-> - **FGV 2023, RFB (Analista Tributário) (p. 16–17):** CIDE-Combustíveis tem alíquotas em **unidades de medida** (m³ e tonelada, gab. A); distratoras erram ao tirar o álcool do FG (art. 3º, VI), admitir **formulador PF** (art. 2º, p. u., só PJ), negar integração à **receita bruta** (art. 5º, § 7º) e pôr pagamento na **entrega** (é no registro da DI, art. 6º) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]], [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]] e [[#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]].
-> - **FGV 2023, RFB (Auditor-Fiscal, Q41) (p. 18–19):** não incide sobre receitas de **exportação de álcool** (gab. D); distratoras erram no importador PF, na ANP, em *ad valorem* e em negar restabelecimento → ver o callout da Q41 abaixo.
-> - **CESGRANRIO 2023, Transpetro (×2, p. 19–21):** (1) não incide sobre **exportação de álcool** (gab. C); (2) contribuintes = **importador, formulador e produtor** (gab. E) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]].
-> - **VUNESP 2023, Câmara de Bady Bassit (p. 17–18):** parcela da CIDE-Combustíveis dos Municípios classifica-se como **receita de transferências** (gab. D) → [[#CIDE-Combustíveis: repartição — 29% aos Estados e 7,25% aos Municípios (CF, art. 159, III e § 4º; Lei 10.336, arts. 1º-A e 1º-B)]].
-> - **MP-TCDF 2021 (Procurador) (p. 24):** negar diferenciação de alíquotas por produto ou uso → **Errado** (CF, art. 177, § 4º, I, "a") → [[#CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)]].
-> - **FGV 2023, RFB (Analista Tributário) (p. 21–22):** **CIDE-Remessas** (Lei 10.168/2000) não incide sobre licença/comercialização de **software**, salvo transferência de tecnologia (gab. E, art. 2º, § 1º-A); distratoras trocam PJ por PF, cobram de autarquia municipal em curso no exterior (art. 2º, § 6º), entregam a fiscalização à **FINEP** (é RFB, art. 3º) e aplicam subsidiariamente a CIDE-Combustíveis (é a legislação do **IR**, art. 3º, p. u.) → [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]].
-> - **FGV 2022, TCE-ES (Auditor de Controle Externo) (p. 23–24):** CIDE incide sobre exploração de **patentes e uso de marcas** (gab. A, Lei 10.168, art. 2º, § 1º); distratoras negam incidência na importação (CF, art. 149, § 2º, II), dizem que **não transita pelo orçamento** (Lei 10.168, art. 4º, § 2º), confundem com contribuição corporativa e dizem ser exclusivamente *ad valorem* → [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]] e [[#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]].
-> - **Inéditas LDI 2026 (7 itens, p. 24–27):** CF não veda importação nem impõe seletividade (Errado); alíquotas da CIDE-Combustíveis são específicas (Certo); dedução de PIS/Cofins não cabe mais pelo Decreto 5.060, art. 2º (Errado); CIDE-Remessas só incide sobre software com transferência de tecnologia (Errado / Certo); alíquotas **podem** — não devem — ser diferenciadas (Errado); recursos não se vinculam **apenas** a projetos ambientais (Errado). ⚠️ *Erros de citação no PDF:* duas inéditas escrevem "Lei 10.226/2001" (o certo é **10.336/2001**) e duas escrevem "Lei 10.168/01" (o certo é **2000**). O PDF 15 não trouxe nenhuma questão comentada de **CSLL**.
-
-### CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Perfil (PDF 15, p. 3):** contribuição da União, de finalidade **extrafiscal**, instituída pela **Lei 10.336/2001** com base na EC 33/2001. É a CIDE cujo fato gerador e cuja destinação estão <mark>escritos na própria CF</mark> (art. 177, § 4º).
-- **Regras do art. 149 que valem para ela (p. 3–4):** (§ 2º, I) <mark>não incide sobre receitas de exportação</mark>; (§ 2º, II) incide também na **importação** de produtos e serviços; (§ 2º, III) alíquota *ad valorem* **ou específica**; (§ 3º) a pessoa natural destinatária da importação pode ser **equiparada a PJ**; (§ 4º) a lei pode prever **incidência monofásica**.
-- **Alíquota (art. 177, § 4º, I):** pode ser <mark>diferenciada por produto ou uso</mark> e pode ser **reduzida e restabelecida por ato do Poder Executivo**, sem a anterioridade do exercício (art. 150, III, "b").
-- **Princípios (p. 4):**
-
-| Princípio | CIDE-Combustíveis |
-| --- | --- |
-| Legalidade | <mark>excepcionada</mark> só para **reduzir e restabelecer** (até o teto da lei); majorar acima do teto exige lei |
-| Anterioridade anual | excepcionada (redução e restabelecimento); a majoração por lei se sujeita a ela |
-| Noventena | **aplica-se** |
-| Irretroatividade | **aplica-se** |
-
-- **Destinação (CF, art. 177, § 4º, II; Lei 10.336, art. 1º, § 1º):** (I) **subsídios** a preços ou transporte de álcool combustível, gás natural e derivados e derivados de petróleo; (II) **projetos ambientais** da indústria do petróleo e do gás; (III) **programas de infraestrutura de transportes**; (IV) <mark>auxílio do gás (GLP) para famílias de baixa renda</mark> (Lei 14.237/2021).
-- ⚠️ **Fora do PDF:** o PDF cita só as três destinações da CF. A Lei 10.336 tem ainda o **inciso IV** (auxílio do GLP, Lei 14.237/2021). A **Lei 15.432/2026** (marco legal do transporte público coletivo, art. 41) acrescenta o **inciso V** (subsídios a **tarifas de transporte público coletivo**) e o § 3º (a CIDE da gasolina vai prioritariamente aos Municípios com programa de modicidade tarifária); a lei só produz efeitos **um ano após a publicação**, então em 06/12/2026 o inciso V ainda não vale.
-- ⚠️ "**Devem**" × "**podem**": a CF diz que a alíquota **poderá** ser diferenciada (faculdade), e que os recursos **serão** destinados (vinculação obrigatória).
-
-> [!quote]- Texto literal: CF, art. 177, § 4º, e Lei 10.336/2001, art. 1º, § 1º (Planalto, vigente)
-> **CF, art. 177, § 4º** A lei que instituir contribuição de intervenção no domínio econômico relativa às atividades de importação ou comercialização de petróleo e seus derivados, gás natural e seus derivados e álcool combustível deverá atender aos seguintes requisitos:
-> I - a alíquota da contribuição poderá ser:
-> a) diferenciada por produto ou uso;
-> b) reduzida e restabelecida por ato do Poder Executivo, não se lhe aplicando o disposto no art. 150, III, b;
-> II - os recursos arrecadados serão destinados:
-> a) ao pagamento de subsídios a preços ou transporte de álcool combustível, gás natural e seus derivados e derivados de petróleo;
-> b) ao financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás;
-> c) ao financiamento de programas de infra-estrutura de transportes.
->
-> **Lei 10.336, art. 1º, § 1º** O produto da arrecadação da Cide será destinada, na forma da lei orçamentária, ao:
-> I - pagamento de subsídios a preços ou transporte de álcool combustível, de gás natural e seus derivados e de derivados de petróleo;
-> II - financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás; (Redação dada pela Lei nº 14.237, de 2021)
-> III - financiamento de programas de infraestrutura de transportes; e (Redação dada pela Lei nº 14.237, de 2021)
-> IV - financiamento do auxílio destinado a mitigar o efeito do preço do gás liquefeito de petróleo sobre o orçamento das famílias de baixa renda. (Incluído pela Lei nº 14.237, de 2021)
-
-> [!tip]- Lupa: reduzir e restabelecer não é aumentar
-> **A ideia em uma frase:** o Executivo mexe na alíquota só **entre zero e o teto da lei**; acima do teto é aumento, e aumento é com lei.
-> **O passo a passo:** (1) a lei fixa o teto (gasolina: R$ 860/m³, art. 5º); (2) o decreto pode baixar (hoje R$ 100/m³) e depois **voltar** até R$ 860 sem lei e sem esperar o exercício seguinte; (3) a noventena continua valendo; (4) passar de R$ 860 exige lei, e aí entram a anterioridade anual e a noventena. *Exemplo ilustrativo (sem lastro):* um decreto que levasse a gasolina de R$ 100 para R$ 900/m³ seria inválido no excesso de R$ 40.
-> **O erro clássico:** dizer que o Executivo pode "reduzir, mas não restabelecer" (distratora da Q41) ou que pode "majorar" por decreto.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: o art. 149, §§ 2º a 4º, comum às contribuições sociais e às CIDEs.
-> - [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]]: o lugar da CIDE entre as espécies de contribuição.
-
-### CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Contribuintes (art. 2º, p. 5):** o <mark>produtor, o formulador e o importador, pessoa física ou jurídica</mark>, dos combustíveis líquidos do art. 3º.
-- **Formulador (art. 2º, p. u.):** é sempre <mark style="background:rgba(255,0,0,0.25)">pessoa jurídica</mark> autorizada pela **ANP** a operar Plantas de Formulação: adquire e mistura correntes de hidrocarbonetos para obter gasolinas e diesel, armazena e comercializa.
-- **Fatos geradores (art. 3º, p. 5):** **importação** e **comercialização no mercado interno** de (I) gasolinas e suas correntes; (II) diesel e suas correntes; (III) querosene de aviação e outros querosenes; (IV) óleos combustíveis (*fuel-oil*); (V) GLP, inclusive o derivado de gás natural e de nafta; (VI) <mark>álcool etílico combustível</mark>.
-- **Correntes (art. 3º, § 1º):** hidrocarbonetos líquidos derivados de petróleo ou de gás natural usados em mistura mecânica para produzir gasolina ou diesel.
-- **Exportação (art. 3º, § 2º):** a CIDE <mark>não incide sobre as receitas de exportação</mark> dos produtos do caput (o gabarito da Q41: inclusive o álcool).
-- **Aerossol (art. 3º, § 3º, fora do PDF):** propano, butano e a mistura deles usados como **propelente de aerossol** não sofrem a CIDE, até o limite autorizado pela ANP.
-- ⚠️ Três armadilhas: o **importador pessoa física** é contribuinte; o **formulador** é só PJ; o **álcool** é fato gerador (a alíquota dele está a zero, mas <mark style="background:rgba(255,0,0,0.25)">a incidência existe</mark>).
-
-> [!quote]- Texto literal: Lei 10.336/2001, arts. 2º e 3º (Planalto, vigente)
-> Art. 2º São contribuintes da Cide o produtor, o formulador e o importador, pessoa física ou jurídica, dos combustíveis líquidos relacionados no art. 3º.
-> Parágrafo único. Para efeitos deste artigo, considera-se formulador de combustível líquido, derivados de petróleo e derivados de gás natural, a pessoa jurídica, conforme definido pela Agência Nacional do Petróleo (ANP) autorizada a exercer, em Plantas de Formulação de Combustíveis, as seguintes atividades: (...)
-> Art. 3º A Cide tem como fatos geradores as operações, realizadas pelos contribuintes referidos no art. 2º, de importação e de comercialização no mercado interno de:
-> I – gasolinas e suas correntes;
-> II - diesel e suas correntes;
-> III – querosene de aviação e outros querosenes;
-> IV - óleos combustíveis (fuel-oil);
-> V - gás liqüefeito de petróleo, inclusive o derivado de gás natural e de nafta; e
-> VI - álcool etílico combustível.
-> (...)
-> § 2º A Cide não incidirá sobre as receitas de exportação, para o exterior, dos produtos relacionados no caput deste artigo.
-
-> [!info]- Ponte
-> - [[#CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)]]: a não incidência na exportação vem da CF (art. 149, § 2º, I) e se repete na lei.
-
-### CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Base de cálculo (art. 4º, p. 6):** a <mark>unidade de medida</mark> adotada na lei (m³ ou tonelada), na importação e na comercialização. Por isso as alíquotas são **específicas** (reais por unidade), não percentuais.
-- **Alíquotas da lei (art. 5º):** gasolina **R$ 860/m³**; diesel **R$ 390/m³**; querosene de aviação e outros querosenes **R$ 92,10/m³**; óleos combustíveis (alto e baixo teor de enxofre) **R$ 40,90/t**; GLP **R$ 250/t**; álcool **R$ 37,20/m³** (o inciso VIII aparece no Planalto marcado "sem eficácia"). O PDF (p. 6) diz que não é preciso decorar esses valores.
-- **Redução e restabelecimento (art. 9º):** o Executivo pode reduzir a alíquota de cada produto e <mark>restabelecê-la até o valor do art. 5º</mark>.
-- **Alíquotas em vigor (Decreto 5.060/2004, art. 1º, p. 8):** **gasolina R$ 100/m³** (redação do Decreto 13.134/2026); **zero** para querosenes, óleos combustíveis, GLP, álcool e diesel (Decretos 8.395/2015 e 9.391/2018).
-- ⚠️ **Fora do PDF:** o art. 1º-A do Decreto 5.060 (prazo prorrogado pelo Decreto 13.200/2026) zera a CIDE da gasolina <mark>de 10/10/2026 a 31/12/2026</mark>. Passado esse prazo, sem novo decreto, volta a R$ 100/m³. Conferir antes da prova.
-- ⚠️ **CIDE-Digital, tributo novo (EC 143/2026; Lei 15.588/2026, arts. 1º a 13; fora do PDF):** alíquota de <mark>5%</mark> sobre a receita bruta mensal de serviços digitais (publicidade e atenção digital, intermediação e exploração de dados). Só alcança grupo com receita global de **€ 750 milhões** ou mais **e** ao menos **R$ 100 milhões** de receita digital ligada ao Brasil. Efeitos a partir de **1º/4/2027** (art. 40, I): na data da prova a lei já existe, mas ainda não se cobra.
-
-> [!quote]- Texto literal: Lei 10.336, arts. 4º, 5º, I e II, e 9º; Decreto 5.060/2004, arts. 1º e 1º-A (Planalto, vigente)
-> **Lei 10.336, art. 4º** A base de cálculo da Cide é a unidade de medida adotada nesta Lei para os produtos de que trata o art. 3º, na importação e na comercialização no mercado interno.
-> **Art. 5º** A Cide terá, na importação e na comercialização no mercado interno, as seguintes alíquotas específicas: (Redação dada pela Lei nº 10.636, de 2002)
-> I – gasolina, R$ 860,00 por m³;
-> II – diesel, R$ 390,00 por m³;
-> (...)
-> **Art. 9º** O Poder Executivo poderá reduzir as alíquotas específicas de cada produto, bem assim restabelecê-las até o valor fixado no art. 5º.
->
-> **Decreto 5.060, art. 1º** As alíquotas específicas (...) previstas no art. 5º da Lei nº 10.336, de 19 de dezembro de 2001, ficam reduzidas para: (Redação dada pelo Decreto nº 8.395, de 2015)
-> I - R$ 100,00 (cem reais) por metro cúbico de gasolinas e suas correntes, observado o disposto no art. 1º-A; e (Redação dada pelo Decreto nº 13.134, de 2026)
-> Parágrafo único. Ficam reduzidas a zero as alíquotas de que trata o caput para os seguintes produtos: I - querosene de aviação; II - demais querosenes; III - óleos combustíveis com alto teor de enxofre; IV - óleos combustíveis com baixo teor de enxofre; V - gás liquefeito de petróleo, inclusive o derivado de gás natural e de nafta; VI - álcool etílico combustível; e VII - óleo diesel e suas correntes.
-> **Art. 1º-A** A partir de 10 de outubro de 2026 até 9 de dezembro de 2026, fica reduzida a zero a alíquota específica da Cide para as gasolinas e suas correntes. (Redação dada pelo Decreto nº 13.159, de 2026)
-
-> [!info]- Ponte
-> - [[#CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)]]: a Lupa "reduzir e restabelecer não é aumentar".
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q55 (gab. A · oficial)
-> **Trecho usado:** "a unidade de medida adotada na lei (m³ ou tonelada), na importação e na comercialização"
-> **Como cobrou:** literalidade — Lei 10.336/2001 arts. 4º e 5º: base de cálculo da CIDE-Combustíveis em m³ e tonelada
-> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q55]]
-
-### CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Não cumulatividade (art. 7º, p. 6):** a CIDE é **plurifásica** (incide na importação e em cada comercialização). Da CIDE devida na venda no mercado interno se deduz a CIDE <mark>paga na importação</mark> ou **incidente na aquisição** de outro contribuinte, pelo valor global do mês, sem separar por produto.
-- **Dedução de PIS/Cofins (art. 8º, p. 6–7):** a lei permite abater a CIDE paga do PIS/Pasep e da Cofins devidos na comercialização, até limites por produto. O **Decreto 5.060, art. 2º**, <mark>zerou esses limites</mark>: na prática, **não cabe mais** a dedução.
-- ⚠️ **Fora do PDF:** a **LC 214/2025** (art. 542, XV, "a", e art. 544, III) **revoga o art. 8º** a partir de **1º/1/2027**, quando a CBS substitui o PIS e a Cofins.
-- **Receita bruta (art. 5º, § 7º):** a CIDE devida na comercialização <mark>integra a receita bruta do vendedor</mark> (distratora da FGV 2023, Analista: "não integra").
-- **Pagamento (art. 6º, p. 8):** na **importação**, <mark>na data do registro da Declaração de Importação</mark> (hoje a DUIMP); na **comercialização**, apuração **mensal** e pagamento até o **último dia útil da primeira quinzena** do mês seguinte ao fato gerador.
-- **Administração (art. 13):** compete à <mark>Receita Federal</mark> (não à ANP). Segue o PAF do **Decreto 70.235/1972** e, subsidiariamente, a **legislação do imposto de renda** (penalidades e acréscimos).
-
-> [!quote]- Texto literal: Lei 10.336, arts. 5º, § 7º, 6º, 7º e 13 (Planalto, vigente)
-> **Art. 5º, § 7º** A Cide devida na comercialização dos produtos referidos no caput <mark style="background:rgba(255,0,0,0.25)">integra a receita bruta do vendedor</mark>.
-> **Art. 6º** Na hipótese de importação, o pagamento da Cide deve ser efetuado na data do registro da Declaração de Importação.
-> Parágrafo único. No caso de comercialização, no mercado interno, a Cide devida será apurada mensalmente e será paga até o último dia útil da primeira quinzena do mês subseqüente ao de ocorrência do fato gerador.
-> **Art. 7º** Do valor da Cide incidente na comercialização, no mercado interno, dos produtos referidos no art. 5º poderá ser deduzido o valor da Cide:
-> I – pago na importação daqueles produtos;
-> II – incidente quando da aquisição daqueles produtos de outro contribuinte.
-> **Art. 13.** A administração e a fiscalização da Cide compete à Secretaria da Receita Federal.
-> Parágrafo único. A Cide sujeita-se às normas relativas ao processo administrativo fiscal de determinação e exigência de créditos tributários federais e de consulta, previstas no Decreto nº 70.235, de 6 de março de 1972, bem assim, subsidiariamente e no que couber, às disposições da legislação do imposto de renda, especialmente quanto às penalidades e aos demais acréscimos aplicáveis.
-
-> [!info]- Ponte
-> - [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]]: o mesmo Decreto 5.060 que reduz as alíquotas zera a dedução de PIS/Cofins (art. 2º).
-
-### CIDE-Combustíveis: repartição — 29% aos Estados e 7,25% aos Municípios (CF, art. 159, III e § 4º; Lei 10.336, arts. 1º-A e 1º-B)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Regra da CF (art. 159, III, redação da EC 44/2004, p. 9):** a União entrega <mark>29% aos Estados e ao DF</mark>, na forma da lei, para **infraestrutura de transportes** (art. 177, § 4º, II, "c").
-- **Municípios (CF, art. 159, § 4º; Lei 10.336, art. 1º-B):** <mark>25% da parcela de cada Estado</mark> vão aos seus Municípios, ou seja, **7,25%** do total. A repartição não é autoaplicável: depende de lei.
-- **Critérios entre os Estados (Lei 10.336, art. 1º-A, § 2º, incluído pela Lei 10.866/2004):** **40%** pela malha viária federal e estadual pavimentada (DNIT); **30%** pelo consumo dos combustíveis (ANP); **20%** pela população (IBGE); **10%** em partes iguais. O **TCU** calcula os percentuais.
-- **Entre os Municípios (art. 1º-B, § 1º):** 50% pelos critérios do FPM e 50% pela população, enquanto não vier a lei do art. 159, § 4º.
-- **Base da partilha e DRU (art. 1º-A, caput; STF, ADI 5628):** a arrecadação com adicionais, juros e multas, deduzidos os valores do art. 8º. A parte final do caput mandava deduzir também a parcela da **DRU** (ADCT, art. 76), mas o **STF** julgou a **ADI 5628 parcialmente procedente** (Plenário, Sessão Virtual de 14–21/08/2020, Rel. Min. Alexandre de Moraes; DJe 26/11/2020; <mark>trânsito em julgado em 04/12/2020</mark>), declarando **inconstitucional a parte final do art. 1º-A**: a DRU **não alcança** a repartição federativa constitucional (CF, art. 159, III).
-- ⚠️ **Divergência do PDF:** a p. 9 atribui o "art. 1º-A, § 2º" à Lei 10.866/2004. O artigo é da **Lei 10.336**, com a redação **incluída** pela Lei 10.866.
-
-> [!quote]- Texto literal: CF, art. 159, III; Lei 10.336, arts. 1º-A, caput e § 2º, e 1º-B, caput (Planalto, vigente)
-> **CF, art. 159.** A União entregará: (...) III - do produto da arrecadação da contribuição de intervenção no domínio econômico prevista no art. 177, § 4º, 29% (vinte e nove por cento) para os Estados e o Distrito Federal, distribuídos na forma da lei, observada a destinação a que se refere o inciso II, c, do referido parágrafo. (Redação dada pela Emenda Constitucional nº 44, de 2004)
->
-> **Lei 10.336, art. 1º-A** A União entregará aos Estados e ao Distrito Federal, para ser aplicado, obrigatoriamente, no financiamento de programas de infra-estrutura de transportes, o percentual a que se refere o art. 159, III, da Constituição Federal, calculado sobre a arrecadação da contribuição prevista no art. 1º desta Lei, inclusive os respectivos adicionais, juros e multas moratórias cobrados, administrativa ou judicialmente, deduzidos os valores previstos no art. 8º desta Lei e a parcela desvinculada nos termos do art. 76 do Ato das Disposições Constitucionais Transitórias. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
-> (...)
-> § 2º A distribuição a que se refere o § 1º deste artigo observará os seguintes critérios:
-> I – 40% (quarenta por cento) proporcionalmente à extensão da malha viária federal e estadual pavimentada existente em cada Estado e no Distrito Federal, conforme estatísticas elaboradas pelo Departamento Nacional de Infra-Estrutura de Transportes - DNIT;
-> II – 30% (trinta por cento) proporcionalmente ao consumo, em cada Estado e no Distrito Federal, dos combustíveis a que a Cide se aplica, conforme estatísticas elaboradas pela Agência Nacional do Petróleo - ANP;
-> III – 20% (vinte por cento) proporcionalmente à população, conforme apurada pela Fundação Instituto Brasileiro de Geografia e Estatística - IBGE;
-> IV – 10% (dez por cento) distribuídos em parcelas iguais entre os Estados e o Distrito Federal.
-> **Art. 1º-B** Do montante dos recursos que cabe a cada Estado, com base no caput do art. 1º-A desta Lei, 25% (vinte e cinco por cento) serão destinados aos seus Municípios para serem aplicados no financiamento de programas de infra-estrutura de transportes. (Incluído pela Lei nº 10.866, de 2004)
-
-> [!tip]- Lupa: de onde sai o 7,25%
-> **A ideia em uma frase:** o Município recebe um quarto do que o Estado recebeu.
-> **O passo a passo:** (1) 100 de arrecadação; (2) 29 vão aos Estados e DF; (3) 25% de 29 = 7,25 vão aos Municípios; (4) o Estado fica com 21,75. Para o Município, o dinheiro é **receita de transferência**, não receita tributária própria (VUNESP 2023, Bady Bassit).
-> **O erro clássico:** dar 25% do total aos Municípios, ou esquecer que a CIDE-Combustíveis é a única contribuição cuja arrecadação a CF reparte (PDF, p. 9).
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Repartição: IRRF, ICMS (EC 108/2020), FPM e não repartidos]]: o quadro geral da repartição de receitas (arts. 157 a 159).
-
-### CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Por que está aqui:** o PDF 15 não tem teoria dela, mas a FGV a cobrou no Analista da RFB 2023 e no TCE-ES 2022 (questões das p. 16–27).
-- **Contribuinte (art. 2º, caput):** a <mark>pessoa jurídica</mark> detentora de licença de uso ou adquirente de conhecimentos tecnológicos, e a signatária de contratos de **transferência de tecnologia** com residentes ou domiciliados no **exterior**.
-- **Transferência de tecnologia (§ 1º):** exploração de **patentes**, uso de **marcas**, fornecimento de tecnologia e assistência técnica.
-- **Software (§ 1º-A):** <mark>não incide</mark> sobre a licença de uso ou a comercialização de programa de computador, <mark class="prova" style="background:rgba(0,170,170,0.28)">**salvo** quando houver transferência da tecnologia</mark>.
-- **Ampliação de 2002 (§ 2º):** também devem a contribuição a PJ que contrata **serviços técnicos e de assistência administrativa** de residente no exterior e a que paga, credita, entrega, emprega ou remete **royalties, a qualquer título**, ao exterior. Na assistência administrativa entra também o **IRRF de 15%** (art. 2º-A): ver [[#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]].
-- **Base, alíquota e prazo (§§ 3º a 5º):** os valores pagos, creditados, entregues, empregados ou remetidos **a cada mês**; alíquota de <mark>10%</mark>; pagamento até o **último dia útil da quinzena seguinte** ao mês do fato gerador.
-- **Exceção (§ 6º):** não se aplica quando o contratante é **órgão ou entidade pública** (administração direta, autárquica e fundacional) e o contratado é instituição de ensino ou pesquisa no exterior que oferece **curso ou treinamento a servidores**.
-- **Administração e destino (arts. 3º e 4º):** a **Receita Federal** administra; PAF do Decreto 70.235 e, subsidiariamente, a <mark>legislação do imposto de renda</mark>. O dinheiro vai para o **FNDCT**.
-- ⚠️ Distratoras da FGV: "pessoa física"; "autarquia municipal que paga curso no exterior" (fora, § 6º); "administrada pela FINEP"; "aplica-se subsidiariamente a legislação da CIDE-Combustíveis" (é a do IR).
-
-> [!quote]- Texto literal: Lei 10.168/2000, art. 2º, caput e §§ 1º a 6º, e art. 3º (Planalto, vigente)
-> Art. 2º Para fins de atendimento ao Programa de que trata o artigo anterior, fica instituída contribuição de intervenção no domínio econômico, <mark style="background:rgba(255,0,0,0.25)">devida pela pessoa jurídica</mark> detentora de licença de uso ou adquirente de conhecimentos tecnológicos, bem como aquela signatária de contratos que impliquem transferência de tecnologia, firmados com residentes ou domiciliados no exterior.
-> § 1º Consideram-se, para fins desta Lei, contratos de transferência de tecnologia os relativos à <mark style="background:rgba(255,0,0,0.25)">exploração de patentes ou de uso de marcas</mark> e os de fornecimento de tecnologia e prestação de assistência técnica.
-> § 1º-A. A contribuição de que trata este artigo não incide sobre a remuneração pela licença de uso ou de direitos de comercialização ou distribuição de programa de computador, <mark style="background:rgba(255,0,0,0.25)">salvo quando envolverem a transferência da correspondente tecnologia</mark>. (Incluído pela Lei nº 11.452, de 2007)
-> § 2º A partir de 1º de janeiro de 2002, a contribuição de que trata o caput deste artigo passa a ser devida também pelas pessoas jurídicas signatárias de contratos que tenham por objeto serviços técnicos e de assistência administrativa e semelhantes a serem prestados por residentes ou domiciliados no exterior, bem assim pelas pessoas jurídicas que pagarem, creditarem, entregarem, empregarem ou remeterem royalties, a qualquer título, a beneficiários residentes ou domiciliados no exterior. (Redação da pela Lei nº 10.332, de 2001)
-> § 3º A contribuição incidirá sobre os valores pagos, creditados, entregues, empregados ou remetidos, a cada mês, a residentes ou domiciliados no exterior, a título de remuneração decorrente das obrigações indicadas no caput e no § 2º deste artigo.
-> § 4º A alíquota da contribuição será de 10% (dez por cento).
-> § 5º O pagamento da contribuição será efetuado até o último dia útil da quinzena subseqüente ao mês de ocorrência do fato gerador.
-> § 6º Não se aplica a Contribuição de que trata o caput quando o contratante for órgão ou entidade da administração direta, autárquica e fundacional da União, dos Estados, do Distrito Federal e dos Municípios, e o contratado for instituição de ensino ou pesquisa situada no exterior, para o oferecimento de curso ou atividade de treinamento ou qualificação profissional a servidores civis ou militares do respectivo ente estatal, órgão ou entidade. (Incluído pela Lei nº 12.402, de 2011)
-> Art. 3º Compete à Secretaria da Receita Federal a administração e a fiscalização da contribuição de que trata esta Lei.
-> Parágrafo único. A contribuição de que trata esta Lei sujeita-se às normas relativas ao processo administrativo fiscal (...), previstas no Decreto nº 70.235, de 6 de março de 1972, e alterações posteriores, bem como, subsidiariamente e no que couber, às disposições da legislação do imposto de renda, especialmente quanto a penalidades e demais acréscimos aplicáveis.
-
-> [!tip]- Lupa: CIDE-Remessas × CIDE-Combustíveis
-> **A ideia em uma frase:** a Remessas é *ad valorem* (10% do que vai para fora) e só de PJ; a Combustíveis é específica (reais por m³ ou tonelada) e alcança também a PF importadora.
-> **O passo a passo:** (1) há pagamento a residente no exterior? (2) é tecnologia, marca, patente, assistência técnica, serviço técnico ou royalty? (3) se for software, houve transferência da tecnologia? (4) o contratante é ente público pagando curso para servidor? Se sim no (4), não incide.
-> **O erro clássico:** trocar a legislação subsidiária (as duas usam a do **IR**) ou achar que a Remessas é administrada por órgão de ciência e tecnologia (é a RFB; o FNDCT só recebe).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q49 (gab. E · oficial)
-> **Trecho usado:** "Software (§ 1º-A): não incide sobre a licença de uso ou a comercialização… salvo quando houver transferência da tecnologia"
-> **Como cobrou:** exceção — Lei 10.168/2000 art. 2º, § 1º-A: CIDE-Remessas não incide sobre software, salvo transferência de tecnologia
-> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q49]]
-
-### CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-> [!tip]- Lupa: uma remessa, dois tributos (CIDE-Remessas × IRRF)
-> **A ideia em uma frase:** CIDE e IRRF são tributos diferentes e convivem na mesma remessa; a CIDE só é devida por PJ, e o IRRF é o imposto de renda de quem recebe lá fora, retido aqui.
->
-> | Remessa ao exterior paga por PJ | CIDE-Remessas (10%, art. 2º, § 4º) | IRRF |
-> | --- | --- | --- |
-> | royalties, marcas, patentes, fornecimento de tecnologia, assistência técnica (caput e § 1º) | incide | a Lei 10.168 não trata |
-> | serviços técnicos (§ 2º) | incide | a Lei 10.168 não trata |
-> | assistência administrativa e semelhantes (§ 2º e art. 2º-A) | incide | **15%** |
-> | software sem transferência de tecnologia (§ 1º-A) | não incide | a Lei 10.168 não trata |
-> | ente público paga curso de servidor a instituição de ensino no exterior (§ 6º e art. 2º-B) | não incide | não incide |
->
-> **O erro clássico:** achar que, sem tecnologia, a remessa escapa de tudo, ou que a CIDE substitui o IRRF.
-
-- **IRRF reduzido a 15% (art. 2º-A — só pela lei):** reduz para <mark>15%</mark> (desde 1º/1/2002) a alíquota do IRRF sobre remessas ao exterior por **serviços de <mark style="background:rgba(255,0,0,0.25)">assistência administrativa e semelhantes</mark>**. ⚠️ A mesma remessa também paga a **CIDE de 10%** (art. 2º, § 2º): os dois tributos convivem.
-- **Não incidência do IRRF em cursos para servidores (art. 2º-B):** espelho da exceção da CIDE (art. 2º, § 6º) — o IRRF **não incide** sobre remessas ao exterior feitas por órgãos/entidades da administração direta, autárquica e fundacional (União, Estados, DF e Municípios) a instituições de ensino e pesquisa para cursos/treinamento de servidores civis ou militares.
-- **Transita pelo orçamento (art. 4º, caput e §§ 1º e 2º):** <mark style="background:rgba(255,0,0,0.25)">recolhida ao Tesouro Nacional</mark> e destinada ao **FNDCT** em programação específica; o Executivo <mark>inclui os recursos na proposta de LOA</mark> (CF, art. 165, § 5º — cobrado na FGV 2022, TCE-ES, distratora "não transita pelo orçamento").
-- **Piso regional (art. 6º):** no mínimo <mark>30%</mark> do total arrecadado com a CIDE-Remessas deve ser aplicado em fomento à capacitação tecnológica e pesquisa nas regiões **Norte, Nordeste e Centro-Oeste**.
-
-> [!quote]- Texto literal: Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º (Planalto, vigente)
-> Art. 2o-A. Fica reduzida para 15% (quinze por cento), a partir de 1o de janeiro de 2002, a alíquota do imposto de renda na fonte incidente sobre as importâncias pagas, creditadas, entregues, empregadas ou remetidas ao exterior a título de remuneração de serviços de assistência administrativa e semelhantes. (Incluído pela Lei nº 10.332, de 2001)
-> Art. 2o-B. O imposto sobre a renda na fonte não incidirá sobre as importâncias pagas, creditadas, entregues, empregadas ou remetidas ao exterior por órgãos ou entidades da administração direta, autárquica e fundacional da União, dos Estados, do Distrito Federal e dos Municípios, em razão de despesas contratuais com instituições de ensino e pesquisa relacionadas à participação em cursos ou atividades de treinamento ou qualificação profissional de servidores civis ou militares do respectivo ente estatal, órgão ou entidade. (Incluído pela Lei nº 12.402, de 2011) (Produção de efeito)
-> Art. 4o A contribuição de que trata o art. 2o será recolhida ao Tesouro Nacional e destinada ao Fundo Nacional de Desenvolvimento Científico e Tecnológico – FNDCT, criado pelo Decreto-Lei no 719, de 31 de julho de 1969, e restabelecido pela Lei no 8.172, de 18 de janeiro de 1991.
-> § 1o Os recursos destinados ao FNDCT serão alocados em categoria de programação específica e administrados conforme o disposto no regulamento.
-> § 2o Para fins do disposto no § 5o do art. 165 da Constituição Federal, o Poder Executivo incluirá na proposta de lei orçamentária anual os recursos de que trata o caput deste artigo.
-> Art. 6o Do total dos recursos a que se refere o art. 2o, trinta por cento, no mínimo, serão aplicados em programas de fomento à capacitação tecnológica e ao amparo à pesquisa científica e ao desenvolvimento tecnológico nas regiões Norte, Nordeste e Centro-Oeste.
-
-> [!info]- Ponte
-> - [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]]: contribuinte, fatos geradores, software, alíquota de 10% e a exceção paralela do art. 2º, § 6º.
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q41 (gab. D · oficial)
-> **Trecho usado:** [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] (art. 3º, § 2º, e CF, art. 149, § 2º, I: não incide sobre receitas de exportação, inclusive de álcool etílico combustível)
-> **Como cobrou:** literalidade — CIDE-Combustíveis (Lei 10.336/2001); a certa é "(D) Tal CIDE não incide sobre as receitas de exportação, para o exterior, de álcool etílico combustível."
-> **A armadilha:** (A) exclui o importador PF (é contribuinte, art. 2º) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]]; (B) dá a administração à ANP (é da RFB, art. 13) → [[#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]]; (C) chama as alíquotas de *ad valorem* (são específicas, art. 5º) e (E) nega o restabelecimento por decreto (CF, art. 177, § 4º, I, "b"; Lei 10.336, art. 9º) → [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]].
-> **Lastro:** PDF 15, p. 18–19 · Lei 10.336/2001, arts. 2º, 3º, § 2º, 5º, 9º e 13 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q41]]
-
-### CIDE-Combustíveis: correntes de hidrocarbonetos, insumo, dispensa com marcação e nafta petroquímica (Lei 10.336, arts. 5º, §§ 1º a 4º, 8º-A e 14)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Correntes de hidrocarbonetos (art. 5º, §§ 1º e 2º — só pela lei):** as correntes que, pelas características físico-químicas, só possam ser usadas na formulação de **diesel** pagam a alíquota do <mark>diesel</mark> (§ 1º); as demais correntes pagam a alíquota de <mark>gasolinas</mark> (§ 2º).
-- **Dispensa e marcação (art. 5º, §§ 3º e 4º):** o Poder Executivo pode **dispensar** o pagamento da CIDE sobre correntes **não destinadas** à formulação de gasolina ou diesel, podendo exigir **registro especial** de produtor, formulador, importador e adquirente (§ 3º). Esses hidrocarbonetos dispensados são identificados por <mark>marcação</mark>, nos termos da **ANP** (§ 4º).
-- **Dedução como insumo (art. 8º-A, caput e §§ 1º e 2º):** a CIDE paga pelo vendedor — ou pela **PJ importadora** (§ 1º) — sobre hidrocarbonetos líquidos **não destinados** à formulação de gasolina ou diesel pode ser deduzida de **tributos ou contribuições administrados pela RFB** devidos pela PJ adquirente (em regulamento), <mark>somente quando usados como insumo</mark> (§ 2º).
-- **Nafta petroquímica (art. 14, I e II):** destinada à produção ou formulação de gasolina ou diesel segue as alíquotas específicas: **(I)** do **diesel**, se destinada <mark>exclusivamente</mark> a diesel; **(II)** da **gasolina**, se destinada a **diesel ou gasolina** (no Planalto, marcada *Vide LC 214/2025 — produção de efeitos*).
-- ⚠️ **Pegadinha de exclusividade:** tanto nas correntes (art. 5º, §§ 1º e 2º) quanto na nafta (art. 14, I e II), a alíquota menor (diesel) exige destinação **exclusiva** ao diesel; se servir para os dois, cai na alíquota da **gasolina**.
-
-> [!quote]- Texto literal: Lei 10.336/2001, arts. 5º, §§ 1º a 4º, 8º-A e 14 (Planalto, vigente)
-> **Art. 5º** (...)
-> § 1o Aplicam-se às correntes de hidrocarbonetos líquidos que, pelas suas características físico-químicas, possam ser utilizadas exclusivamente para a formulação de diesel, as mesmas alíquotas específicas fixadas para o produto.
-> § 2o Aplicam-se às correntes de hidrocarbonetos líquidos as mesmas alíquotas específicas fixadas para gasolinas. (Redação dada pela Lei nº 10.833, de 2003)
-> § 3o O Poder Executivo poderá dispensar o pagamento da Cide incidente sobre as correntes de hidrocarbonetos líquidos não destinados à formulação de gasolina ou diesel, nos termos e condições que estabelecer, inclusive de registro especial do produtor, formulador, importador e adquirente. (Redação dada pela Lei nº 10.833, de 2003)
-> § 4o Os hidrocarbonetos líquidos de que trata o § 3o serão identificados mediante marcação, nos termos e condições estabelecidos pela ANP. (Redação dada pela Lei nº 10.833, de 2003)
-> 
-> Art. 8o-A. O valor da Cide-Combustíveis pago pelo vendedor de hidrocarbonetos líquidos não destinados à formulação de gasolina ou diesel poderá ser deduzido dos valores devidos pela pessoa jurídica adquirente desses produtos, relativamente a tributos ou contribuições administrados pela Receita Federal do Brasil, nos termos, limites e condições estabelecidos em regulamento. (Redação dada pela Lei nº 11.196, de 2005)
-> § 1o A pessoa jurídica importadora dos produtos de que trata o caput deste artigo não destinados à formulação de gasolina ou diesel poderá deduzir dos valores dos tributos ou contribuições administrados pela Receita Federal do Brasil, nos termos, limites e condições estabelecidos em regulamento, o valor da Cide-Combustíveis pago na importação. (Incluído pela Lei nº 11.196, de 2005)
-> § 2o Aplica-se o disposto neste artigo somente aos hidrocarbonetos líquidos utilizados como insumo pela pessoa jurídica adquirente. (Incluído pela Lei nº 11.196, de 2005)
-> 
-> Art. 14. Aplicam-se à nafta petroquímica destinada à produção ou formulação de gasolina ou diesel as disposições do art. 4o da Lei no 9.718, de 27 de novembro de 1998, e dos arts. 22 e 23 da Lei no 10.865, de 30 de abril de 2004, incidindo as alíquotas específicas: (Redação dada pela Lei nº 11.196, de 2005) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-> I - fixadas para o óleo diesel, quando a nafta petroquímica for destinada à produção ou formulação exclusivamente de óleo diesel; ou (Incluído pela Lei nº 11.196, de 2005)
-> II - fixadas para a gasolina, quando a nafta petroquímica for destinada à produção ou formulação de óleo diesel ou gasolina. (Incluído pela Lei nº 11.196, de 2005)
-
-> [!info]- Ponte
-> - [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]]: as alíquotas de gasolina (R$ 860/m³, reduzida a R$ 100/m³) e diesel (R$ 390/m³, reduzida a zero) aplicadas aqui.
-
-### CIDE-Combustíveis: comercial exportadora (180 dias), desvio de finalidade e conta e ordem (Lei 10.336, arts. 10 a 12)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Isenção à comercial exportadora (art. 10, caput — só pela lei):** são <mark>isentos</mark> da CIDE os produtos do art. 3º vendidos a empresa comercial exportadora (definida pela **ANP**) com o **fim específico de exportação** para o exterior.
-- **Não exportação em 180 dias (art. 10, §§ 1º a 3º):** se a comercial exportadora não exportar em <mark>180 dias contados da aquisição</mark>, fica obrigada a pagar a CIDE sobre o não exportado até o **10º dia subsequente** ao vencimento do prazo, com **multa de mora** (Lei 9.430, art. 61, caput e § 2º) e **Selic** contadas desde o <mark>1º dia do mês subsequente ao da aquisição</mark> (+ 1% no mês do pagamento).
-- **Alteração de destinação / revenda no mercado interno (art. 10, §§ 4º e 5º):** se alterar a destinação, paga a CIDE objeto da isenção até o **último dia útil da primeira quinzena do mês subsequente ao da revenda no mercado interno**, com a mesma multa de mora e Selic calculadas desde o **1º dia do mês subsequente ao da aquisição**.
-- **Importação por conta e ordem (arts. 11 e 12):** o **adquirente** da mercadoria estrangeira é <mark>responsável solidário</mark> pela CIDE (art. 11) e responde pela infração **conjunta ou isoladamente** (art. 12).
-
-| Hipótese (art. 10) | Prazo de pagamento | Termo inicial da multa de mora e da Selic |
-| --- | --- | --- |
-| Não exportou em **180 dias** (§§ 1º–3º) | até o **10º dia subsequente** ao fim dos 180 dias | 1º dia do mês seguinte ao da **aquisição** |
-| **Alterou a destinação** / revendeu no mercado interno (§§ 4º–5º) | até o **último dia útil da 1ª quinzena** do mês seguinte à revenda | 1º dia do mês seguinte ao da **aquisição** |
-
-> [!quote]- Texto literal: Lei 10.336/2001, arts. 10 a 12 (Planalto, vigente)
-> Art. 10. São isentos da Cide os produtos, referidos no art. 3o, vendidos a empresa comercial exportadora, conforme definida pela ANP, com o fim específico de exportação para o exterior.
-> § 1o A empresa comercial exportadora que no prazo de 180 (cento e oitenta) dias, contado da data de aquisição, não houver efetuado a exportação dos produtos para o exterior, fica obrigada ao pagamento da Cide de que trata esta Lei, relativamente aos produtos adquiridos e não exportados.
-> § 2o Na hipótese do § 1o, o valor a ser pago será determinado mediante a aplicação das alíquotas específicas aos produtos adquiridos e não exportados.
-> § 3o O pagamento do valor referido no § 2o deverá ser efetuado até o décimo dia subseqüente ao do vencimento do prazo estabelecido para a empresa comercial exportadora efetivar a exportação, acrescido de:
-> I – multa de mora, apurada na forma do caput e do § 2o do art. 61 da Lei no 9.430, de 27 de dezembro de 1996, calculada a partir do primeiro dia do mês subseqüente ao de aquisição dos produtos; e
-> II – juros equivalentes à taxa referencial do Sistema Especial de Liquidação e Custódia - Selic, para títulos federais, acumulada mensalmente, calculados a partir do primeiro dia do mês subseqüente ao de aquisição dos produtos, até o último dia do mês anterior ao do pagamento, e de 1% (um por cento) no mês do pagamento.
-> § 4o A empresa comercial exportadora que alterar a destinação do produto adquirido com o fim específico de exportação, ficará sujeita ao pagamento da Cide objeto da isenção na aquisição.
-> § 5o O pagamento do valor referido no § 4o deverá ser efetuado até o último dia útil da primeira quinzena do mês subseqüente ao de ocorrência da revenda no mercado interno, acrescido de:
-> I – multa de mora, apurada na forma do caput e do § 2o do art. 61 da Lei no 9.430, de 1996, calculada a partir do primeiro dia do mês subseqüente ao de aquisição do produto pela empresa comercial exportadora; e
-> II – juros equivalentes à taxa referencial do Sistema Especial de Liquidação e Custódia - Selic, para títulos federais, acumulada mensalmente, calculados a partir do primeiro dia do mês subseqüente ao de aquisição dos produtos pela empresa comercial exportadora, até o último dia do mês anterior ao do pagamento, e de 1% (um por cento) no mês do pagamento.
-> Art. 11. É responsável solidário pela Cide o adquirente de mercadoria de procedência estrangeira, no caso de importação realizada por sua conta e ordem, por intermédio de pessoa jurídica importadora.
-> Art. 12. Respondem pela infração, conjunta ou isoladamente, relativamente à Cide, o adquirente de mercadoria de procedência estrangeira, no caso de importação realizada por sua conta e ordem, por intermédio de pessoa jurídica importadora.
-
-> [!tip]- Lupa: os dois prazos de pagamento e o termo inicial único do art. 10
-> **A ideia em uma frase:** o prazo para recolher muda conforme o motivo da perda da isenção, mas os acréscimos sempre retroagem ao mês seguinte ao da compra.
-> **O passo a passo:** (1) produtor vende com isenção à comercial exportadora em 10/01; (2) se passaram 180 dias sem exportar, ela tem até o **10º dia** após o vencimento dos 180 dias para recolher; (3) se ela revendeu no mercado interno em 20/03, recolhe até o **último dia útil da 1ª quinzena de abril**; (4) em ambos os casos, multa de mora e Selic correm desde **1º/02** (1º dia do mês seguinte à aquisição), com 1% no mês do pagamento (*exemplo ilustrativo (sem lastro)*).
-> **O erro clássico:** contar juros e multa só a partir do fim dos 180 dias ou da revenda, ou trocar os dois vencimentos entre si.
-
-> [!info]- Ponte
-> - [[P2 - Legislação Aduaneira#CIDE-Combustíveis na importação (CF, art. 177, § 4º; RA, arts. 299 a 304)]]: o RA, art. 301, reproduz a solidariedade do art. 11.
-> - [[P2 - Legislação Aduaneira#Importação por conta e ordem × por encomenda]]: o regime aduaneiro geral da conta e ordem.
-
-### CIDE-Combustíveis: repasse trimestral, cronograma do TCU, programa de trabalho e frota rodante (Lei 10.336, arts. 1º-A e 1º-B)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Repasse (art. 1º-A, § 1º — só pela lei):** entregue pela União aos Estados e DF <mark>trimestralmente</mark>, até o **8º dia útil** do mês subsequente ao encerramento de cada trimestre, em **conta vinculada** no Banco do Brasil (ou outra instituição indicada pelo Executivo federal).
-- **Cronograma do TCU (art. 1º-A, § 4º):** **(I)** até o último dia útil de **janeiro**, DNIT, ANP e IBGE enviam os dados ao TCU; **(II)** até **15 de fevereiro**, o TCU publica os percentuais individuais; **(III)** até o último dia útil de **março**, o TCU republica após recursos dos Estados/DF (§§ 5º–6º).
-- **Programa de trabalho e controle (art. 1º-A, §§ 7º a 15):** Estados/DF enviam programa de trabalho ao Ministério dos Transportes até o último dia útil de **outubro** (§ 7º); o Ministério publica no DOU até o último dia útil do ano (§ 8º, I) e alterações em até 15 dias (§ 8º, II). É <mark>vedada alteração para convalidar ato já praticado</mark> em desacordo (§ 9º). Saques exigem previsão na **LOA** estadual/distrital (§ 10); descumprimento permite ao Executivo federal **suspender saques** da conta vinculada até regularização (§ 13). Relatório de execução até o último dia útil de **fevereiro** (§ 11).
-- **Infraestrutura fixa ou rodante (art. 1º-A, § 16, redação Lei 14.440/2022):** os programas de infraestrutura de transportes abrangem projetos de <mark>infraestrutura fixa ou rodante, incluídos os de renovação de frota circulante</mark>.
-- **Municípios (art. 1º-B, §§ 1º a 5º):** percentuais calculados pelo **TCU** (§ 2º); saques condicionados à inclusão na **LOA municipal** (§ 4º); aplicam-se os §§ 14 e 15 do art. 1º-A (§ 5º). *(Na ADI 5628, transitada em julgado em 04/12/2020, o STF declarou inconstitucional apenas a parte final do caput do art. 1º-A, quanto à dedução da DRU; os parágrafos do art. 1º-A permanecem válidos.)*
-
-> [!quote]- Texto literal: Lei 10.336/2001, art. 1º-A, §§ 1º, 4º, 9º, 10, 13 e 16, e art. 1º-B, §§ 1º e 2º (Planalto, vigente)
-> **Art. 1º-A** (...)
-> § 1o Os recursos serão distribuídos pela União aos Estados e ao Distrito Federal, trimestralmente, até o 8o (oitavo) dia útil do mês subseqüente ao do encerramento de cada trimestre, mediante crédito em conta vinculada aberta para essa finalidade no Banco do Brasil S.A. ou em outra instituição financeira que venha a ser indicada pelo Poder Executivo federal. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
-> § 4o A partir do exercício de 2005, os percentuais individuais de participação dos Estados e do Distrito Federal serão calculados pelo Tribunal de Contas da União na forma do § 2o deste artigo, com base nas estatísticas referentes ao ano imediatamente anterior, observado o seguinte cronograma: (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
-> I – até o último dia útil de janeiro, os órgãos indicados nos incisos I a III do § 2o deste artigo enviarão as informações necessárias ao Tribunal de Contas da União; (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
-> II – até 15 de fevereiro, o Tribunal de Contas da União publicará os percentuais individuais de que trata o caput deste parágrafo; (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
-> III – até o último dia útil de março, o Tribunal de Contas da União republicará os percentuais com as eventuais alterações decorrentes da aceitação do recurso a que se refere o § 5o deste artigo. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
-> § 9o É vedada a alteração que implique convalidação de ato já praticado em desacordo com o programa de trabalho vigente. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
-> § 10. Os saques das contas vinculadas referidas no § 1o deste artigo ficam condicionados à inclusão das receitas e à previsão das despesas na lei orçamentária estadual ou do Distrito Federal e limitados ao pagamento das despesas constantes dos programas de trabalho referidos no § 7o deste artigo. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
-> § 13. No caso de descumprimento do programa de trabalho a que se refere o § 7o deste artigo, o Poder Executivo federal poderá determinar à instituição financeira referida no § 1o deste artigo a suspensão do saque dos valores da conta vinculada da respectiva unidade da federação até a regularização da pendência. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
-> § 16. Os programas de infraestrutura de que tratam o caput deste artigo e o inciso III do § 1º do art. 1º desta Lei compreenderão projetos de infraestrutura fixa ou rodante, incluídos os de renovação de frota circulante. (Redação dada pela Lei nº 14.440, de 2022)
-> 
-> **Art. 1º-B** (...)
-> § 1o Enquanto não for sancionada a lei federal a que se refere o art. 159, § 4o, da Constituição Federal, a distribuição entre os Municípios observará os seguintes critérios: (Incluído pela Lei nº 10.866, de 2004)
-> I – 50% (cinqüenta por cento) proporcionalmente aos mesmos critérios previstos na regulamentação da distribuição dos recursos do Fundo de que tratam os arts. 159, I, b, e 161, II, da Constituição Federal; e (Incluído pela Lei nº 10.866, de 2004)
-> II – 50% (cinqüenta por cento) proporcionalmente à população, conforme apurada pela Fundação Instituto Brasileiro de Geografia e Estatística – IBGE. (Incluído pela Lei nº 10.866, de 2004)
-> § 2o Os percentuais individuais de participação dos Municípios serão calculados pelo Tribunal de Contas da União na forma do § 1o deste artigo, observado, no que couber, o disposto nos §§ 4o, 5o e 6o do art. 1o-A desta Lei. (Incluído pela Lei nº 10.866, de 2004)
-
-> [!info]- Ponte
-> - [[#CIDE-Combustíveis: repartição — 29% aos Estados e 7,25% aos Municípios (CF, art. 159, III e § 4º; Lei 10.336, arts. 1º-A e 1º-B)]]: os percentuais (29% / 7,25%) e os quatro critérios (40/30/20/10).
-
-## CSLL
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`fichado`): [[08 - CIDE-Combustíveis e CSLL]]
-
-### CSLL: base constitucional, princípios, contribuintes e imunidades (CF, art. 195, I, c, §§ 6º e 7º; Lei 7.689/1988, arts. 1º, 4º e 6º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Base constitucional (p. 10–11):** contribuição social **do empregador, da empresa e da entidade equiparada** sobre o <mark>lucro</mark> (CF, art. 195, I, "c"), destinada à **seguridade social** (Lei 7.689, art. 1º). Não é imposto: fato gerador, base e contribuintes vêm em **lei ordinária**.
-- **Princípios (p. 11):**
-
-| Princípio | CSLL |
-| --- | --- |
-| Legalidade | **aplica-se** |
-| Anterioridade anual | <mark>excepcionada</mark> (CF, art. 195, § 6º) |
-| Noventena | **aplica-se** (90 dias da lei que institui ou modifica) |
-| Irretroatividade | **aplica-se** |
-
-- **Contribuintes (Lei 7.689, art. 4º):** as PJ **estabelecidas no País** e as **equiparadas** pela legislação tributária, <mark>ressalvados os templos de qualquer culto</mark> (CF, art. 150, VI, "b", na forma restritiva do § 4º; redação da Lei 14.057/2020). O parágrafo único declara **nulas** as autuações que descumprirem essa ressalva.
-- ⚠️ **Divergência do PDF (p. 11–12):** o PDF transcreve o art. 4º sem a ressalva dos templos e diz que as imunidades do art. 150, VI, "referem-se a impostos". Isso continua certo para a **imunidade**, mas a **Lei 7.689** exclui os templos da CSLL por **opção do legislador**, desde 2020.
-- **Imunidade própria (CF, art. 195, § 7º; LC 187/2021, arts. 2º a 4º):** <mark>entidades beneficentes certificadas</mark> que atuam na **saúde, educação ou assistência social** e cumprem os requisitos cumulativos do art. 3º da LC 187 (Planalto, conferido em 07/12/2026).
-- **Casos que a banca troca (p. 11):** a **APE** (associação de poupança e empréstimo) é **isenta do IR**, mas <mark>contribuinte da CSLL</mark>; a **EFPC** (entidade fechada de previdência complementar) é isenta da CSLL (e do IRPJ) relativamente aos fatos geradores ocorridos a partir de **1º/1/2002** (Lei 10.426/2002, art. 5º).
-- **Administração (art. 6º):** a **Receita Federal**; aplica-se, no que couber, a legislação do IR (administração, lançamento, consulta, cobrança, penalidades, garantias e processo).
-
-> [!quote]- Texto literal: Lei 7.689/1988, arts. 1º, 4º e 6º; Lei 10.426/2002, art. 5º (Planalto, vigente)
-> **Lei 7.689**
-> Art. 1º Fica instituída contribuição social sobre o lucro das pessoas jurídicas, destinada ao financiamento da seguridade social.
-> Art. 4º São contribuintes as pessoas jurídicas estabelecidas no País e as que lhe são equiparadas pela legislação tributária, ressalvadas as vedadas na alínea 'b' do inciso VI do caput do art. 150 da Constituição Federal, na forma restritiva prevista no § 4º do mesmo artigo. (Redação dada pela Lei nº 14.057, de 2020)
-> Parágrafo único. Conforme previsto nos arts. 106 e 110 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), passam a ser consideradas nulas as autuações feitas em descumprimento do previsto no caput deste artigo, em desrespeito ao disposto na alínea 'b' do inciso VI do caput do art. 150 da Constituição Federal, na forma restritiva prevista no § 4º do mesmo artigo. (Incluído pela Lei nº 14.057, de 2020)
-> Art. 6º A administração e fiscalização da contribuição social de que trata esta lei compete à Secretaria da Receita Federal.
-> Parágrafo único. Aplicam-se à contribuição social, no que couber, as disposições da legislação do imposto de renda referente à administração, ao lançamento, à consulta, à cobrança, às penalidades, às garantias e ao processo administrativo.
->
-> **Lei 10.426/2002**
-> Art. 5º As entidades fechadas de previdência complementar ficam isentas da Contribuição Social sobre o Lucro Líquido (CSLL), relativamente aos fatos geradores ocorridos a partir de 1º de janeiro de 2002.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: a imunidade dos templos (art. 150, VI, "b") e a das beneficentes (art. 195, § 7º).
-> - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: o art. 195, I, e a noventena do § 6º.
-
-### CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
-
-- **Indedutibilidade (Lei 9.316, art. 1º, p. 12 e 14):** a CSLL <mark>não pode ser deduzida</mark> nem na apuração do **lucro real** nem na **sua própria base**. Se foi lançada como custo ou despesa, deve ser **adicionada** ao lucro líquido.
-- **STF (RE 582.525, Pleno, 2013, p. 12):** é <mark>constitucional</mark> a vedação: o valor pago de CSLL continua sendo parte do lucro, mesmo usado para pagar tributo. Não fere o conceito de renda, a reserva de lei complementar, a capacidade contributiva nem a anterioridade. (A Q36 da AFRFB 2023 cobrou esse ponto.)
-- **Regras comuns (Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28; p. 12–13):** <mark class="prova" style="background:rgba(0,170,170,0.28)">à CSLL se aplicam as normas de **apuração e pagamento** do IRPJ, mantidas a **base e as alíquotas próprias**</mark>. Por isso: apuração trimestral ou anual com estimativas; **omissão de receita** apurada no lançamento entra nas duas bases (Lei 9.430, art. 24); **preço de transferência** (Lei 14.596/2023) e **lucros de controladas no exterior** (Lei 12.973/2014) alcançam as duas bases.
-- ⚠️ **Prejuízo fiscal** é do IRPJ; **base negativa** é da CSLL. Cada saldo tem controle e compensação próprios.
-
-> [!quote]- Texto literal: Lei 9.316/1996, art. 1º; Lei 8.981/1995, art. 57, caput (Planalto, vigente)
-> **Lei 9.316/1996**
-> Art. 1º O valor da contribuição social sobre o lucro líquido não poderá ser deduzido para efeito de determinação do lucro real, nem de sua própria base de cálculo.
-> Parágrafo único. Os valores da contribuição social a que se refere este artigo, registrados como custo ou despesa, deverão ser adicionados ao lucro líquido do respectivo período de apuração para efeito de determinação do lucro real e de sua própria base de cálculo.
->
-> **Lei 8.981/1995**
-> Art. 57. Aplicam-se à Contribuição Social sobre o Lucro (Lei nº 7.689, de 1988) as mesmas normas de apuração e de pagamento estabelecidas para o imposto de renda das pessoas jurídicas, inclusive no que se refere ao disposto no art. 38, mantidas a base de cálculo e as alíquotas previstas na legislação em vigor, com as alterações introduzidas por esta Lei. (Redação dada pela Lei nº 9.065, de 1995)
-
-> [!info]- Ponte
-> - [[#IRPJ: lucro real — lucro líquido, adições e exclusões (RIR/2018, arts. 258 a 261)]]: a CSLL contabilizada como despesa é uma **adição** do lucro real.
-> - [[P2 - Direito Tributário#Ajustes do lucro líquido — adições e exclusões (arts. 260 e 261)]]: onde a Q36 está ligada hoje.
-> - [[#IRPJ: lucros de controladas no exterior — competência, consolidação, prejuízos e equiparação (Lei 12.973/2014, arts. 76 a 80 e 83; RIR/2018, arts. 447 a 451 e 454)]]: regra que vale para as duas bases.
-
-**Vedação à compensação de base negativa da CSLL (Lei 8.981/1995, art. 57 c/c DL 2.341/1987, art. 32):** por força da extensão das normas de apuração do IRPJ à CSLL, a PJ **não pode compensar sua própria base de cálculo negativa** se, entre a apuração e a compensação, ocorrerem <mark style="background:#fff88f">cumulativamente modificação do controle societário e do ramo de atividade</mark>.
-
-> [!quote]- Texto literal: Decreto-Lei 2.341/1987, art. 32 (Planalto, baixado 2026-12-17)
-> **Art. 32.** A pessoa jurídica não poderá compensar seus próprios prejuízos fiscais, se entre a data da apuração e da compensação houver ocorrido, cumulativamente, modificação de seu controle societário e do ramo de atividade.
-
-> [!info]- Ponte
-> [[P2 - Legislação Tributária Federal#IRPJ: compensação de prejuízos fiscais — trava de 30%, não operacionais e atividade rural (RIR/2018, arts. 579 a 585)]] (mesma trava no art. 584 do RIR/2018)
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q54 (gab. D · oficial)
-> **Trecho usado:** "à CSLL se aplicam as normas de apuração e pagamento do IRPJ, mantidas a base e as alíquotas próprias"
-> **Como cobrou:** conceito — Lei 8.981/95 art. 57 c/c DL 2.341/87 art. 32: vedada compensação de base negativa de CSLL se mudarem controle e ramo cumulativamente
-> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q54]]
-
-> [!tip]- Lupa de prova: Regras comuns IRPJ ↔ CSLL na FGV RFB 2023
-> **O padrão:** as duas provas da RFB de 2023 cobraram a CSLL por ângulos diferentes: indedutibilidade na base do IRPJ (AFRFB Q36) e regras comuns com trava de base negativa (ATRFB Q54; padrão de 1 prova, não confirmado).
-> **A armadilha:** Permitir regimes distintos (real para IRPJ e presumido para CSLL) ou esquecer que mudança cumulativa de controle e ramo bloqueia a base negativa.
-> **Como resolver:** Art. 57 da Lei 8.981/95 aplica à CSLL as normas de apuração do IRPJ (inclusive a vedação do art. 584 do RIR/2018).
-
-### CSLL: base de cálculo — lucro real, base negativa, presumido e arbitrado (Lei 7.689/1988, art. 2º; Lei 9.065/1995, arts. 15 e 16; Lei 9.249/1995, art. 20; LC 224/2025; LC 239/2026)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Base geral (Lei 7.689, art. 2º):** o <mark>resultado do exercício antes da provisão para o imposto de renda</mark>, ajustado por adições e exclusões. No regime do lucro real, a base é o lucro líquido antes da provisão do IR, ajustado e, se for o caso, reduzido pela compensação da base negativa (p. 13).
-- **Base negativa (Lei 9.065/1995, arts. 15 e 16, p. 13):** compensável com os resultados seguintes, <mark>até 30% do resultado ajustado</mark> (art. 16; o art. 15 fixa a mesma trava para o prejuízo fiscal do IRPJ), desde que mantidos os livros e documentos comprobatórios (parágrafo único). *Exemplo do PDF:* resultado ajustado de R$ 100.000 e base negativa de R$ 50.000 → compensa R$ 30.000 e paga sobre R$ 70.000.
-  - ⚠️ **Fora do PDF — resseguradoras locais (Lei 15.525/2026, arts. 5º e 6º, I):** a partir de <mark>1º/1/2027</mark>, a trava de 30% (Lei 8.981, arts. 42 e 58; Lei 9.065, arts. 15 e 16) **não se aplica** aos prejuízos fiscais e bases negativas da CSLL das sociedades resseguradoras locais (LC 126/2007, art. 4º, I) não integralmente compensados no prazo de **3 anos** da apuração (inclusive saldos anteriores ainda não compensados).
-- **Resultado presumido (Lei 9.249, art. 20, p. 14):** percentual sobre a receita bruta (deduzidas devoluções, vendas canceladas e descontos incondicionais), mais ganhos de capital, rendimentos financeiros e demais receitas fora da presunção (Lei 9.430, art. 29):
-  - **12%**: <mark>demais receitas</mark> (comércio, indústria);
-  - **32%**: atividades do art. 15, § 1º, III, da Lei 9.249 (serviços em geral, com as exceções legais);
-  - **38,4%**: Empresa Simples de Crédito (art. 15, § 1º, IV).
-- ⚠️ No comércio, o IRPJ presume **8%** e a CSLL **12%**. *Exemplo do PDF:* receita de R$ 100.000 no trimestre → R$ 8.000 de base do IRPJ e R$ 12.000 da CSLL.
-- **Acréscimo da LC 224/2025 (art. 4º, §§ 4º, VII, e 5º, p. 14):** os percentuais sobem <mark>10%</mark> só sobre a **receita que passar de R$ 5 milhões no ano** (comércio: 12% vira 13,2% no excedente). Para a CSLL, **desde 1º/4/2026** (o PDF fala do 2º trimestre; o limite proporcional de 2026 é de R$ 3.750.000 para os três trimestres alcançados).
-- ⚠️ **Fora do PDF: LC 239/2026** (24/11/2026). O acréscimo passa a **20%** (12% vira 14,4% no excedente). Pelo art. 15, I, para os tributos sujeitos à noventena do **art. 195, § 6º**, vale a partir do 1º dia do 4º mês após a publicação: <mark>1º/3/2027 para a CSLL</mark> (no IRPJ, 1º/1/2027). Logo, a CSLL tem **10%** de 1º/4/2026 a 28/2/2027 e **20%** a partir de 1º/3/2027.
-- **Arbitramento (p. 14):** com receita conhecida, os mesmos percentuais do art. 20 mais os acréscimos legais. O acréscimo de 20% do arbitramento do IRPJ é **só do IRPJ** (Lei 9.249, art. 16).
-- **Sem escrituração (Lei 7.689, art. 2º, § 2º, fora do PDF):** a PJ desobrigada de escrituração contábil tem base de <mark>10% da receita bruta</mark> do ano.
-
-> [!quote]- Texto literal: Lei 7.689, art. 2º, caput e § 2º; Lei 9.065/1995, art. 16; Lei 9.249/1995, art. 20; LC 239/2026, art. 15 (Planalto, vigente)
-> **Lei 7.689, art. 2º** A base de cálculo da contribuição é o valor do resultado do exercício, antes da provisão para o imposto de renda.
-> (...)
-> § 2º No caso de pessoa jurídica desobrigada de escrituração contábil, a base de cálculo da contribuição corresponderá a dez por cento da receita bruta auferida no período de 1º janeiro a 31 de dezembro de cada ano, ressalvado o disposto na alínea b do parágrafo anterior.
->
-> **Lei 9.065/1995, art. 16.** A base de cálculo da contribuição social sobre o lucro, quando negativa, apurada a partir do encerramento do ano-calendário de 1995, poderá ser compensada, cumulativamente com a base de cálculo negativa apurada até 31 de dezembro de 1994, com o resultado do período de apuração ajustado pelas adições e exclusões previstas na legislação da referida contribuição social, determinado em anos-calendário subseqüentes, observado o limite máximo de redução de trinta por cento, previsto no art. 58 da Lei nº 8.981, de 1995.
-> Parágrafo único. O disposto neste artigo somente se aplica às pessoas jurídicas que mantiverem os livros e documentos, exigidos pela legislação fiscal, comprobatórios da base de cálculo negativa utilizada para a compensação.
->
-> **Lei 9.249, art. 20.** A base de cálculo da Contribuição Social sobre o Lucro Líquido (CSLL) devida pelas pessoas jurídicas que efetuarem o pagamento mensal ou trimestral a que se referem os arts. 2º, 25 e 27 da Lei nº 9.430, de 27 de dezembro de 1996, corresponderá aos seguintes percentuais aplicados sobre a receita bruta definida pelo art. 12 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977, auferida no período, deduzida das devoluções, das vendas canceladas e dos descontos incondicionais concedidos: (Redação dada pela Lei Complementar nº 167, de 2019)
-> I - 32% (trinta e dois por cento) para a receita bruta decorrente das atividades previstas no inciso III do § 1º do art. 15 desta Lei;
-> II - 38,4% (trinta e oito inteiros e quatro décimos por cento) para a receita bruta decorrente das atividades previstas no inciso IV do § 1º do art. 15 desta Lei; e
-> III - 12% (doze por cento) para as demais receitas brutas.
-> (...)
-> § 2º O percentual de que trata o caput deste artigo também será aplicado sobre a receita financeira de que trata o § 4º do art. 15 desta Lei.
->
-> **LC 239/2026, art. 15.** Esta Lei Complementar entra em vigor na data de sua publicação e produzirá efeitos, em relação ao disposto nos arts. 4º:
-> I – a partir do primeiro dia do quarto mês subsequente ao de sua publicação, para os tributos que estejam sujeitos ao disposto na alínea "c" do inciso III do caput do art. 150 ou no § 6º do art. 195 da Constituição Federal; e
-> II – a partir de 1º de janeiro de 2027, em relação aos demais tributos.
-
-> [!tip]- Lupa: por que a LC 239 chega à CSLL dois meses depois do IRPJ
-> **A ideia em uma frase:** o IRPJ não respeita a noventena; a CSLL respeita.
-> **O passo a passo:** (1) a LC 239 saiu em 24/11/2026; (2) o IRPJ é exceção à noventena (CF, art. 150, § 1º), então vale a regra do inciso II: 1º/1/2027; (3) a CSLL segue a noventena do art. 195, § 6º, então vale o inciso I: 1º dia do 4º mês seguinte (dezembro, janeiro, fevereiro, **março**) = 1º/3/2027; (4) até lá, a CSLL fica com os 10% da LC 224.
-> **O erro clássico:** aplicar à CSLL a data do IRPJ, ou esquecer que o acréscimo pega só o **excedente** de R$ 5 milhões.
-
-> [!info]- Ponte
-> - [[#IRPJ: compensação de prejuízos fiscais — trava de 30%, não operacionais e atividade rural (RIR/2018, arts. 579 a 585)]]: a mesma trava de 30% no IRPJ.
-> - [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]]: os percentuais do IRPJ, o limite de R$ 5 milhões e o aviso da LC 239.
-> - [[#IRPJ: lucro real — lucro líquido, adições e exclusões (RIR/2018, arts. 258 a 261)]]: **Tema 962/STF (`RE 1.063.187`)** — inconstitucional a incidência de IRPJ e CSLL sobre a taxa Selic recebida em repetição de indébito tributário.
-
-### CSLL: alíquotas, adicional, apuração e deduções (Lei 7.689/1988, art. 3º; LC 105/2001, art. 1º, § 1º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Regra (art. 3º, III):** <mark>9%</mark> para as demais pessoas jurídicas.
-- **Instituições financeiras e seguradoras (art. 3º, redação da LC 224/2025, p. 14–15):** a lei se refere aos incisos do art. 1º, § 1º, da **LC 105/2001**:
-
-| Alíquota | Quem (art. 3º) |
-| --- | --- |
-| **20%** (II-A); ⚠️ **25% a partir de 1º/4/2027** (Lei 15.588/2026, arts. 16 e 40, I) | **bancos** de qualquer espécie (LC 105, inciso I). Em 21/03/2027 ainda valem os 20% |
-| **15%** (I) | **seguros privados**; distribuidoras de valores mobiliários (II); corretoras de câmbio e de valores mobiliários (III); crédito imobiliário (V); <mark>administradoras de cartão de crédito</mark> (VI); arrendamento mercantil (VII); cooperativas de crédito (IX); APE (X) |
-| **12% até 31/12/2027 → 15% a partir de 1º/1/2028** (II-B) | **instituições de pagamento**; mercado de balcão organizado (VIII); bolsas (XI); liquidação e compensação (XII); outras definidas pelo CMN (XIII) |
-| **17,5% até 31/12/2027 → 20% a partir de 1º/1/2028** (II-C) | **sociedades de crédito, financiamento e investimentos** (IV) e **capitalização** |
-| **9%** (V) | **resseguradoras locais** (LC 126/2007, art. 4º, I), incluído pela Lei 15.525/2026 (<mark>efeitos a partir de 1º/1/2027</mark>) |
-| **9%** (III) | demais PJ |
-
-- ⚠️ **Fora do PDF:** o PDF (p. 14–15) traz as alíquotas "desde 1º/4/2026", mas **não** os degraus de **2028** (II-B e II-C) nem a **resseguradora local** a 9% (**Lei 15.525/2026**, DOU 29/09/2026, art. 6º: vigência na publicação; **efeitos em 1º/1/2027** para a CSLL de 9% [art. 2º] e flexibilização da trava de 30% após 3 anos [art. 5º]; **efeitos em 1º/1/2030** para o afastamento do adicional de IRPJ [arts. 3º e 4º]).
-- **STF — ADI 5485 (constitucionalidade das alíquotas diferenciadas):** julgada **improcedente por unanimidade** (Plenário, 16/06/2020, Rel. Min. Luiz Fux; DJe 06/07/2020; <mark>trânsito em julgado em 11/08/2020</mark>). As alíquotas diferenciadas de CSLL para seguros/resseguros/financeiras (Lei 13.169/2015, conversão da MP 675/2015) são constitucionais: o **art. 195, § 9º, da CF** autoriza graduação por **atividade econômica**, sem violação à isonomia, capacidade contributiva, livre concorrência, não confisco ou ao **art. 246 da CF** (alterar alíquota por MP não equivale a regulamentar o § 9º).
-- **Adicional da CSLL — Regras GloBE (Lei 15.079/2024, arts. 1º, 2º, 4º e 43):** não é o "adicional de 10%" do IRPJ. Institui <mark>tributação mínima efetiva de 15%</mark> (mantida a destinação da CSLL) em adaptação às **Regras GloBE** (OCDE/G20), aplicável a entidades constituintes de grupos multinacionais com receitas anuais de **€ 750.000.000,00 ou mais** nas demonstrações consolidadas da Entidade Investidora Final em pelo menos **2 dos 4 anos fiscais** imediatamente anteriores (art. 4º). Produz efeitos a partir de **1º/1/2025** para o Adicional da CSLL (art. 43, II; os arts. 38 a 40 e 42, que alteram as Leis 9.430/1996 e 12.973/2014, desde a publicação em 27/12/2024).
-- **Apuração (p. 15):** trimestral (31/3, 30/6, 30/9, 31/12) ou **anual com estimativas mensais** e ajuste em 31/12 (Lei 9.430, arts. 1º a 3º e 28); na estimativa, usam-se os percentuais do art. 20 da Lei 9.249.
-- **Deduções do saldo a pagar (p. 15):** a **CSLL retida na fonte** sobre receitas que entraram na base, que é **antecipação** do devido (Lei 10.833, arts. 30 e 36, conferidos no Planalto em 13/12/2026); e, na apuração anual, as **estimativas** pagas.
-  - ⚠️ **Bônus de adimplência fiscal: <mark style="background:rgba(255,0,0,0.25)">revogado</mark>.** O PDF ainda o lista como dedução. A base era a **Lei 10.637/2002, art. 38** (1% da base de cálculo da CSLL do lucro presumido, para PJ do lucro real ou presumido sem lançamento de ofício, débito suspenso e outras ocorrências nos últimos 5 anos), revogado pelo **art. 56 da LC 225/2026** (Código de Defesa do Contribuinte, DOU de 9/1/2026), em vigor na publicação (art. 58, II). Questão anterior a 2026 que cite o bônus traz regra revogada. O PDF cita como base a MP 2.158-35/2001, art. 38, que trata de outra coisa (multas dos equipamentos contadores de produção).
-
-> [!quote]- Texto literal: Lei 10.833/2003, arts. 30, caput, e 36; LC 225/2026, arts. 56 e 58 (Planalto, 13/12/2026)
-> **Lei 10.833**, Art. 30. Os pagamentos efetuados pelas pessoas jurídicas a outras pessoas jurídicas de direito privado, pela prestação de serviços de limpeza, conservação, manutenção, segurança, vigilância, transporte de valores e locação de mão-de-obra, pela prestação de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, bem como pela remuneração de serviços profissionais, estão sujeitos a retenção na fonte da Contribuição Social sobre o Lucro Líquido - CSLL, da COFINS e da contribuição para o PIS/PASEP.
-> Art. 36. Os valores retidos na forma dos arts. 30, 33 e 34 serão considerados como antecipação do que for devido pelo contribuinte que sofreu a retenção, em relação ao imposto de renda e às respectivas contribuições.
->
-> **LC 225/2026**, Art. 56. Revoga-se o art. 38 da Lei nº 10.637, de 30 de dezembro de 2002 (Legislação Tributária Federal).
-> Art. 58. Esta Lei Complementar entra em vigor: I - 90 (noventa) dias após a data de sua publicação, quanto à instituição dos Programas Confia e Sintonia e dos selos de conformidade de que tratam os arts. 19 a 32 e 40 a 47 desta Lei Complementar, respectivamente; e II - na data de sua publicação, quanto aos demais dispositivos.
-
-> [!quote]- Texto literal: Lei 7.689/1988, art. 3º; Lei 15.079/2024, arts. 2º e 4º (Planalto, vigente)
-> **Lei 7.689/1988**
-> Art. 3º A alíquota da contribuição é de: (Redação dada pela Lei nº 11.727, de 2008)
-> I – 15% (quinze por cento), no caso das pessoas jurídicas de seguros privados, ressalvado o disposto no inciso V deste artigo, e das referidas nos incisos II, III, V, VI, VII, IX e X do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001; (Redação dada pela Lei nº 15.525, de 2026)
-> II - (revogado);
-> II-A - 20% (vinte por cento), no caso das pessoas jurídicas referidas no inciso I do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001; (Redação dada pela Lei Complementar nº 224, de 2025)
-> II-B - no caso das instituições de pagamento, nos termos da Lei nº 12.865, de 9 de outubro de 2013, e das pessoas jurídicas referidas nos incisos VIII, XI, XII e XIII do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001: (Incluído pela Lei Complementar nº 224, de 2025)
-> a) 12% (doze por cento), até 31 de dezembro de 2027; e
-> b) 15% (quinze por cento), a partir de 1º de janeiro de 2028;
-> II-C - no caso das pessoas jurídicas referidas no inciso IV do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001, e das pessoas jurídicas de capitalização: (Incluído pela Lei Complementar nº 224, de 2025)
-> a) 17,5% (dezessete inteiros e cinco décimos por cento), até 31 de dezembro de 2027; e
-> b) 20% (vinte por cento), a partir de 1º de janeiro de 2028;
-> III - 9% (nove por cento), no caso das demais pessoas jurídicas. (Incluído pela Lei nº 13.169, de 2015) (Vide ADIN 5485)
-> V – 9% (nove por cento), no caso das sociedades resseguradoras locais de que trata o inciso I do caput do art. 4º da Lei Complementar nº 126, de 15 de janeiro de 2007. (Incluído pela Lei nº 15.525, de 2026)
->
-> **Lei 15.079/2024**
-> Art. 2º É instituído o Adicional da Contribuição Social sobre o Lucro Líquido (CSLL), mantida a destinação da CSLL, com a finalidade de estabelecer tributação mínima efetiva de 15% (quinze por cento) no processo de adaptação da legislação brasileira às Regras GloBE elaboradas pelo Quadro Inclusivo sobre a Erosão da Base e Transferência de Lucros (Inclusive Framework on Base Erosion and Profit Shifting) sob coordenação da Organização para a Cooperação e Desenvolvimento Econômico (OCDE) e do Grupo dos Vinte (G20).
-> Art. 4º Este Título será aplicado a entidades constituintes de um grupo de empresas multinacional que tiver auferido receitas anuais de € 750.000.000,00 (setecentos e cinquenta milhões de euros) ou mais nas Demonstrações Financeiras Consolidadas da Entidade Investidora Final em pelo menos 2 (dois) dos 4 (quatro) anos fiscais imediatamente anteriores ao analisado.
-
-> [!tip]- Lupa: a escada das alíquotas
-> **A ideia em uma frase:** quanto mais "banco" a instituição é, mais alta a alíquota.
-> **O passo a passo:** (1) banco → 20% (25% a partir de 1º/4/2027); (2) crédito, financiamento e investimentos e capitalização → 17,5% (20% em 2028); (3) seguros e os "parentes" do sistema financeiro (corretoras, distribuidoras, cartão, *leasing*, crédito imobiliário, cooperativas de crédito, APE) → 15%; (4) instituições de pagamento e infraestrutura de mercado (bolsas, balcão, liquidação) → 12% (15% em 2028); (5) resseguradora local e o resto → 9%.
-> **O erro clássico:** pôr a cooperativa de crédito ou a administradora de cartão a 20% (são 15%), ou esquecer que capitalização foi para o grupo dos 17,5%.
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]: a lista completa do art. 1º, § 1º, da LC 105 (incisos I a XIII), à qual o art. 3º remete.
-> - [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]]: a LC 224 também mexeu no presumido.
-
-### CSLL: ajustes legais do resultado, eventos societários e disciplina da Lei 9.430 (Lei 7.689/1988, arts. 2º, § 1º, e 5º, § 2º; Lei 9.430/1996, arts. 28 a 30)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Eventos societários e encerramento (Lei 7.689, art. 2º, § 1º, "b", e art. 5º, § 2º — só pela lei):** na **incorporação, fusão, cisão ou encerramento de atividades**, a base de cálculo é o resultado apurado no **respectivo balanço**, com pagamento até o <mark>último dia útil do mês subsequente</mark> ao evento.
-- **Ajustes expressos do resultado comercial (Lei 7.689, art. 2º, § 1º, "c"):**
-
-| Ajuste | Itens expressos no art. 2º, § 1º, "c" |
-| --- | --- |
-| **Adições (1 a 3)** | (1) resultado **negativo** do MEP; (2) baixa de **reserva de reavaliação** não computada no resultado; (3) **provisões não dedutíveis** do lucro real, <mark>exceto a provisão para o IR</mark> |
-| **Exclusões (4 a 6)** | (4) resultado **positivo** do MEP; (5) **lucros e dividendos** de participações em PJ domiciliadas no Brasil computados como receita (redação Lei 12.973/2014); (6) baixa de provisões anteriormente adicionadas pelo item 3 |
-
-- **Extensão das normas do IRPJ (Lei 9.430/1996, art. 28):** aplicam-se à apuração da base e ao pagamento da CSLL as normas vigentes e as correspondentes aos **arts. 1º a 3º, 5º a 14, 17 a 24-B, 26, 55 e 71** da Lei 9.430.
-- **Presumido, arbitrado e sem escrituração (Lei 9.430, art. 29):** base = **(I)** percentuais do art. 20 da Lei 9.249 + **(II)** ganhos de capital, rendimentos e ganhos líquidos de aplicações financeiras, demais receitas e resultados positivos fora do inciso I, com os respectivos valores do <mark>ajuste a valor presente</mark> (Lei 6.404, art. 183, VIII — redação Lei 12.973/2014).
-- **Pagamento mensal estimado (Lei 9.430, art. 30):** a PJ que opta pela estimativa mensal do IRPJ (art. 2º) fica **automaticamente** sujeita à estimativa mensal da CSLL, calculada pela alíquota sobre a base do art. 29.
-- **Contexto histórico da Lei 7.689:** os arts. 5º (caput, §§ 1º e 3º–5º, em OTN/cruzados) e 7º–11 contêm normas transitórias/históricas de 1988–1989; o **art. 8º** (que mandava cobrar já sobre o lucro encerrado em 31/12/1988) teve a execução suspensa pela **Resolução SF 11/1995** (ADI 15).
-
-> [!quote]- Texto literal: Lei 7.689/1988, arts. 2º, § 1º, e 5º, § 2º; Lei 9.430/1996, arts. 28 a 30 (Planalto, vigente)
-> **Lei 7.689, art. 2º** (...)
-> § 1º Para efeito do disposto neste artigo:
-> a) será considerado o resultado do período-base encerrado em 31 de dezembro de cada ano;
-> b) no caso de incorporação, fusão, cisão ou encerramento de atividades, a base de cálculo é o resultado apurado no respectivo balanço;
-> c ) o resultado do período-base, apurado com observância da legislação comercial, será ajustado pela: (Redação dada pela Lei nº 8.034, de 1990)
-> 1 - adição do resultado negativo da avaliação de investimentos pelo valor de patrimônio líquido; (Redação dada pela Lei nº 8.034, de 1990)
-> 2 - adição do valor de reserva de reavaliação, baixada durante o período-base, cuja contrapartida não tenha sido computada no resultado do período-base; (Redação dada pela Lei nº 8.034, de 1990)
-> 3 - adição do valor das provisões não dedutíveis da determinação do lucro real, exceto a provisão para o Imposto de Renda; (Redação dada pela Lei nº 8.034, de 1990)
-> 4 - exclusão do resultado positivo da avaliação de investimentos pelo valor de patrimônio líquido; (Redação dada pela Lei nº 8.034, de 1990)
-> 5 - exclusão dos lucros e dividendos derivados de participações societárias em pessoas jurídicas domiciliadas no Brasil que tenham sido computados como receita; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
-> 6 - exclusão do valor, corrigido monetariamente, das provisões adicionadas na forma do item 3, que tenham sido baixadas no curso de período-base. (Incluído pela Lei nº 8.034, de 1990)
-> **Art. 5º** (...)
-> § 2º No caso do art. 2º, § 1º, alínea b, a contribuição social deverá ser paga até o último dia útil do mês subseqüente ao da incorporação, fusão, cisão ou encerramento de atividades.
-> 
-> **Lei 9.430**
-> Art. 28. Aplicam-se à apuração da base de cálculo e ao pagamento da contribuição social sobre o lucro líquido as normas da legislação vigente e as correspondentes aos arts. 1o a 3o, 5o a 14, 17 a 24-B, 26, 55 e 71. (Redação dada pela Lei nº 12.715, de 2012)
-> Art. 29. A base de cálculo da contribuição social sobre o lucro líquido, devida pelas pessoas jurídicas tributadas com base no lucro presumido ou arbitrado e pelas demais empresas dispensadas de escrituração contábil, corresponderá à soma dos valores:
-> I - de que trata o art. 20 da Lei nº 9.249, de 26 de dezembro de 1995;
-> II - os ganhos de capital, os rendimentos e ganhos líquidos auferidos em aplicações financeiras, as demais receitas, os resultados positivos decorrentes de receitas não abrangidas pela inciso I do caput, com os respectivos valores decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, e demais valores determinados nesta Lei, auferidos naquele mesmo período. (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
-> Art. 30. A pessoa jurídica que houver optado pela pagamento do imposto de renda na forma do art. 2º fica, também, sujeita ao pagamento mensal da contribuição social sobre o lucro líquido, determinada mediante a aplicação da alíquota a que estiver sujeita sobre a base de cálculo apurada na forma dos incisos I e II do artigo anterior.
-
-> [!tip]- Lupa: por que a provisão do IR fica fora da adição do item 3
-> **A ideia em uma frase:** você só adiciona o que já reduziu o lucro de partida; a base da CSLL já começa **antes** da provisão do IR.
-> **O passo a passo:** (1) o caput do art. 2º parte do resultado **antes da provisão para o IR**; (2) outras provisões não dedutíveis do lucro real (que já baixaram o lucro contábil) precisam ser somadas de volta (item 3); (3) se você também adicionasse a provisão do IR, estaria somando algo que nunca foi subtraído (*exemplo ilustrativo (sem lastro):* LAIR de R$ 200 mil e provisão não dedutível de R$ 20 mil já lançada como despesa → parte de R$ 200 mil e soma só os R$ 20 mil = R$ 220 mil; a provisão de IR não entra na conta). (4) Quando a provisão adicionada é revertida/baixada depois, exclui-se pelo item 6.
-> **O erro clássico:** achar que o item 3 torna a provisão do IR "dedutível" da CSLL, ou confundir com a **própria CSLL** (que é indedutível do IRPJ e de si mesma pela Lei 9.316, art. 1º).
-
-> [!info]- Ponte
-> - [[#CSLL: base de cálculo — lucro real, base negativa, presumido e arbitrado (Lei 7.689/1988, art. 2º; Lei 9.065/1995, arts. 15 e 16; Lei 9.249/1995, art. 20; LC 224/2025; LC 239/2026)]]: o caput do art. 2º, os percentuais do art. 20 da Lei 9.249 e o acréscimo das LCs 224 e 239.
-> - [[#IRPJ: investimentos avaliados pelo MEP — desdobramento do custo, ajustes e baixa (RIR/2018, arts. 420 a 426 e 507 a 509)]]: o mesmo tratamento neutro do resultado de MEP no IRPJ.
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q36 (gab. D · oficial)
-> **Trecho usado:** [[#CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)]] (Lei 9.316, art. 1º, e STF RE 582.525: a CSLL não perde a natureza de parcela do lucro por ser usada para pagar tributo)
-> **Como cobrou:** caso + jurisprudência — sociedade no lucro real questiona judicialmente a indedutibilidade da CSLL na base do IRPJ; a certa é "(D) é devida, pois o valor pago a título de CSLL, pela circunstância de ser utilizado para solver obrigação tributária, não perde a característica de corresponder à parte dos lucros ou da renda do contribuinte."
-> **A armadilha:** (A), (B) e (C) reproduzem as teses rejeitadas pelo STF no RE 582.525 (reserva de LC, capacidade contributiva e conceito constitucional de renda); (E) inventa lacuna legal, mas há vedação expressa na Lei 9.316/1996, art. 1º (e RIR/2018, art. 352, § 6º → [[#IRPJ: provisões, perdas no recebimento de créditos, tributos e multas (RIR/2018, arts. 339 a 352)]]).
-> **Lastro:** PDF 15, p. 12 e 14 · Lei 9.316/1996, art. 1º · RE 582.525 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q36]]
-
-## PIS e COFINS
-- [ ] status [dom:: 0] [peso:: 2]
-- Ficha RFB/FGV (`fichado`): [[09 - PIS e COFINS]]
-
-### PIS e COFINS: base constitucional, destino (art. 239), regimes, alíquotas e extinção pela CBS (CF, arts. 195 e 239; ADCT, art. 126)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Fontes da seguridade (CF, art. 195, p. 3–4):** (I) empregador/empresa (folha, **receita ou faturamento**, lucro); (II) trabalhador; (III) concursos de prognósticos; (IV) **importador** de bens ou serviços; (V) **CBS** (EC 132/2023). Novas fontes residuais (§ 4º) exigem **lei complementar**, não cumulatividade e fato gerador/base novos (art. 154, I).
-- **Lei ordinária (p. 4):** embora instituídas originalmente por LC (LC 7/1970, LC 8/1970 e LC 70/1991), PIS/PASEP e COFINS incidem sobre fontes previstas no próprio art. 195, podendo ser <mark>alteradas por lei ordinária</mark>.
-- **PIS/PASEP (CF, art. 239, p. 5–6):** PIS (LC 7/1970) e PASEP (LC 8/1970) foram unificados pela LC 26/1975. Financia o **seguro-desemprego**, outras ações da previdência social e o **abono anual de 1 salário mínimo** (§ 3º); no mínimo <mark>28%</mark> vão a programas de desenvolvimento econômico via **BNDES** (§ 1º, EC 103/2019).
-- ⚠️ **Divergência do PDF (p. 5) — EC 135/2024:** o PDF transcreve o texto antigo do art. 239, § 3º ("até dois salários mínimos"). Na CF vigente, o limite do abono é **2× o SM do ano-base para pagamento em 2025**, corrigido a partir de 2026 pelo **INPC**, com piso legal nunca inferior a <mark>1,5 salário mínimo</mark> (§ 3º-A).
-- **COFINS e tributo recuperado (p. 6):** instituída pela LC 70/1991 (substituiu o Finsocial). Pelo **ADI SRF 25/2003, art. 2º** (só pelo PDF), <mark>não incidem PIS/COFINS sobre valores recuperados a título de tributo pago indevidamente</mark>. Administração e fiscalização pela **RFB**.
-- **Regimes e alíquotas gerais (p. 4, 6 e 10):**
-
-| Regime | Regra geral de IRPJ | PIS/PASEP | COFINS | Crédito |
-| --- | --- | --- | --- | --- |
-| **Cumulativo** | Lucro Presumido ou Arbitrado | <mark>0,65%</mark> | <mark>3%</mark> | Não |
-| **Não cumulativo** | Lucro Real | <mark>1,65%</mark> | <mark>7,6%</mark> | Sim |
-| **PIS sobre folha** (MP 2.158-35, art. 13) | Entidades sem fins lucrativos listadas | <mark>1%</mark> (folha) | — (só receitas não próprias) | Não |
-
-- **Extinção pela Reforma Tributária (ADCT, art. 126, I e II, EC 132/2023, p. 4):** a partir de <mark>2027</mark>, entram a **CBS** (art. 195, V) e o **Imposto Seletivo** (art. 153, VIII), e são **extintas** as contribuições do art. 195, I, "b" e IV, e do art. 239 (PIS/PASEP, COFINS e importação), desde que instituída a CBS.
-
-> [!quote]- Texto literal: CF, arts. 195, caput, I, b, IV, V, §§ 4º e 12, e 239, caput, §§ 1º, 3º e 3º-A; ADCT, art. 126 (Planalto, vigente)
-> Art. 195. A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais: (Vide Emenda Constitucional nº 20, de 1998)
-> I - do empregador, da empresa e da entidade a ela equiparada na forma da lei, incidentes sobre: (Redação dada pela Emenda Constitucional nº 20, de 1998)
-> b) a receita ou o faturamento; (Incluído pela Emenda Constitucional nº 20, de 1998) (Vide Emenda Constitucional nº 132, de 2023) Vigência
-> IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
-> V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Lei Complementar nº 214, de 2026)
-> (...)
-> § 4º A lei poderá instituir outras fontes destinadas a garantir a manutenção ou expansão da seguridade social, obedecido o disposto no art. 154, I.
-> § 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, b; e IV do capu t, serão não-cumulativas. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
-> 
-> Art. 239. A arrecadação decorrente das contribuições para o Programa de Integração Social, criado pela Lei Complementar nº 7, de 7 de setembro de 1970, e para o Programa de Formação do Patrimônio do Servidor Público, criado pela Lei Complementar nº 8, de 3 de dezembro de 1970, passa, a partir da promulgação desta Constituição, a financiar, nos termos que a lei dispuser, o programa do seguro-desemprego, outras ações da previdência social e o abono de que trata o § 3º deste artigo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-> § 1º Dos recursos mencionados no caput, no mínimo 28% (vinte e oito por cento) serão destinados para o financiamento de programas de desenvolvimento econômico, por meio do Banco Nacional de Desenvolvimento Econômico e Social, com critérios de remuneração que preservem o seu valor. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-> § 3º Aos empregados que percebam de empregadores que contribuem para o Programa de Integração Social ou para o Programa de Formação do Patrimônio do Servidor Público remuneração mensal de até 2 (duas) vezes o salário mínimo do ano-base para pagamento em 2025, corrigida, a partir de 2026, pela variação anual do Índice Nacional de Preços ao Consumidor (INPC), calculado e divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou de outro índice que vier a substituí-lo, acumulada no segundo exercício anterior ao de pagamento do benefício, é assegurado o pagamento de 1 (um) salário mínimo anual, computado nesse valor o rendimento das contas individuais, no caso daqueles que já participavam dos referidos Programas, até a data de promulgação desta Constituição. (Redação dada pela Emenda Constitucional nº 135, de 2024)
-> § 3º-A. O limite para elegibilidade do benefício de que trata o § 3º deste artigo não será inferior ao valor equivalente ao salário mínimo do período trabalhado multiplicado pelo índice de 1,5 (um inteiro e cinco décimos). (Incluído pela Emenda Constitucional nº 135, de 2024)
-> 
-> **ADCT**
-> Art. 126. A partir de 2027: (Incluído pela Emenda Constitucional nº 132, de 2023)
-> I - serão cobrados:
-> a) a contribuição prevista no art. 195, V, da Constituição Federal; (Incluído pela Emenda Constitucional nº 132, de 2023)
-> b) o imposto previsto no art. 153, VIII, da Constituição Federal; (Incluído pela Emenda Constitucional nº 132, de 2023)
-> II - serão extintas as contribuições previstas no art. 195, I, "b", e IV, e a contribuição para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida na alínea "a" do inciso I; (Incluído pela Emenda Constitucional nº 132, de 2023)
-> III - o imposto previsto no art. 153, IV, da Constituição Federal: (Incluído pela Emenda Constitucional nº 132, de 2023)
-> a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e (Incluído pela Emenda Constitucional nº 132, de 2023)
-> b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição Federal. (Incluído pela Emenda Constitucional nº 132, de 2023)
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: princípios constitucionais das contribuições sociais (noventena do § 6º, sem anterioridade anual).
-> - [[P2 - Reforma Tributária#CBS (art. 195, V e §§ 15 a 18)]]: a contribuição que substitui PIS e COFINS.
-> - [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]]: calendário da transição da EC 132/2023.
-
-### PIS e COFINS: fato gerador, base de cálculo (faturamento × total das receitas) e Tema 69 do STF (Lei 10.833, art. 1º; DL 1.598, art. 12)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Fato gerador (IN RFB 2.121/2022, art. 6º; Lei 10.833, art. 1º, p. 6–8):** no regime **não cumulativo**, auferir <mark>receita</mark> (total das receitas do mês, independentemente de denominação ou classificação contábil — alcança receitas financeiras e demais receitas); no regime **cumulativo**, auferir <mark>faturamento</mark> (receita bruta do art. 12 do DL 1.598/1977).
-- **Alargamento do conceito de receita bruta (DL 1.598/1977, art. 12, redação da Lei 12.973/2014, p. 10):** passou a abranger quatro parcelas: (I) venda de bens por conta própria; (II) prestação de serviços em geral; (III) resultado nas operações de conta alheia; e (IV) <mark>receitas da atividade ou objeto principal</mark> da PJ não compreendidas nos incisos I a III. ⚠️ *Erro de digitação no PDF (p. 10):* escreve "Lei 12.793/2014"; a lei correta é **12.973/2014**.
-- **EC 20/1998 (p. 8–9):** a redação original da CF previa só *faturamento*; a EC 20/1998 incluiu **receita ou faturamento** no art. 195, I, "b".
-- **Exclusão do ICMS da base — Tema 69 do STF (RE 574.706/PR, Pleno, 2017, p. 9):** <mark>o ICMS não compõe a base de cálculo para a incidência do PIS e da COFINS</mark> (o valor destacado no documento fiscal não constitui faturamento/receita da empresa; positivado na Lei 10.833, art. 1º, § 3º, XIII, pela Lei 14.592/2023).
-
-> [!quote]- Texto literal: Lei 10.833/2003, arts. 1º, caput e §§ 1º e 2º, e 2º, caput; DL 1.598/1977, art. 12 (redação da Lei 12.973/2014) (Planalto, vigente)
-> **Lei 10.833**
-> Art. 1o A Contribuição para o Financiamento da Seguridade Social - Cofins, com a incidência não cumulativa, incide sobre o total das receitas auferidas no mês pela pessoa jurídica, independentemente de sua denominação ou classificação contábil. (Redação dada pela Lei nº 12.973, de 2014) (Vigência) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-> § 1o Para efeito do disposto neste artigo, o total das receitas compreende a receita bruta de que trata o art. 12 do Decreto-Lei no 1.598, de 26 de dezembro de 1977, e todas as demais receitas auferidas pela pessoa jurídica com os seus respectivos valores decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei no 6.404, de 15 de dezembro de 1976. (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
-> § 2o A base de cálculo da Cofins é o total das receitas auferidas pela pessoa jurídica, conforme definido no caput e no § 1o. (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
-> Art. 2o Para determinação do valor da COFINS aplicar-se-á, sobre a base de cálculo apurada conforme o disposto no art. 1o, a alíquota de 7,6% (sete inteiros e seis décimos por cento). (Produção de efeito) (Vide Medida Provisória nº 497, de 2010) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-> 
-> **DL 1.598 (via Lei 12.973)**
->  Art. 12. A receita bruta compreende:
-> I - o produto da venda de bens nas operações de conta própria;
-> II - o preço da prestação de serviços em geral;
-> III - o resultado auferido nas operações de conta alheia; e
-> IV - as receitas da atividade ou objeto principal da pessoa jurídica não compreendidas nos incisos I a III.
-
-> [!tip]- Lupa: faturamento (cumulativo) × total das receitas (não cumulativo)
-> **A ideia em uma frase:** no cumulativo a base se limita à **receita bruta da atividade** (art. 12 do DL 1.598); no não cumulativo a base abre para **todas as receitas** (inclusive financeiras e eventuais), ressalvadas as exclusões legais.
-> **O passo a passo:** (1) identifique o regime da PJ (presumido/exceção do art. 10 → cumulativo; lucro real fora do art. 10 → não cumulativo); (2) no cumulativo, tribute só as receitas do art. 12 do DL 1.598 (atividade/objeto principal); (3) no não cumulativo, parta do total de receitas do mês; (4) em ambos, tire o **ICMS destacado** (Tema 69 / art. 1º, § 3º, XIII) e as exclusões do art. 1º, § 3º.
-> **O erro clássico:** achar que o cumulativo ainda se restringe apenas à venda de bens e serviços (a Lei 12.973/2014 incluiu o inciso IV: demais receitas da atividade principal) ou incluir o ICMS na base.
-
-> [!info]- Ponte
-> - [[#PIS e COFINS: base constitucional, destino (art. 239), regimes, alíquotas e extinção pela CBS (CF, arts. 195 e 239; ADCT, art. 126)]]: alíquotas de 0,65%/3% e 1,65%/7,6% aplicadas sobre estas bases.
-
-### PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Exclusões comuns aos dois regimes (IN RFB 2.121/2022, art. 26; Lei 10.833, art. 1º, § 3º, p. 10–12):**
-  - <mark style="background:rgba(255,0,0,0.25)">(I) vendas canceladas;</mark> (<mark class="prova" style="background:rgba(0,170,170,0.28)">II) **devoluções de vendas** (no cumulativo — no não cumulativo geram crédito</mark>); (III) **descontos incondicionais** concedidos;
-  - (IV) reversões de provisões e (V) recuperações de créditos baixados como perda que **não representem ingresso de novas receitas**;
-  - (VI) receita da venda de bens do **ativo não circulante** classificado como investimento, imobilizado ou intangível;
-  - (VII) receita da PJ revendedora em mercadorias sujeitas à **substituição tributária** exigida da vendedora;
-  - (VIII) transferência onerosa de **créditos de ICMS de exportação** (LC 87/1996, art. 25, § 1º, II);
-  - (IX) receita de construção/ampliação de infraestrutura em **concessão de serviços públicos** com contrapartida em ativo intangível;
-  - (X) resultado positivo de **MEP** e **lucros/dividendos** de participações societárias computados como receita;
-  - (XI) receita financeira de **AVP** referente a receitas excluídas da base; e (XII) <mark>ICMS destacado no documento fiscal</mark> (Lei 10.833, art. 1º, § 3º, XIII, Lei 14.592/2023).
-- **Exclusões adicionais do regime não cumulativo (Lei 10.833, art. 1º, § 3º, VIII, XI e XII, p. 12):** (a) ganhos de avaliação a **valor justo**; (b) valor do IRPJ que deixar de ser pago por isenções/reduções do **lucro da exploração**; e (c) **prêmio na emissão de debêntures**.
-- ⚠️ **Divergência do PDF (p. 12) — subvenções para investimento revogadas:** o PDF ainda lista as *subvenções para investimento* como exclusão da base do regime não cumulativo (item II da redação original da IN 2.121). Na **Lei 10.833, art. 1º, § 3º, IX**, esse inciso foi <mark>revogado pela Lei 14.789/2023</mark> (novo regime de crédito fiscal de subvenções).
-
-> [!quote]- Texto literal: Lei 10.833/2003, art. 1º, § 3º (Planalto, vigente)
-> § 3o Não integram a base de cálculo a que se refere este artigo as receitas:
-> I - isentas ou não alcançadas pela incidência da contribuição ou sujeitas à alíquota 0 (zero);
-> II - de que trata o inciso IV do caput do art. 187 da Lei nº 6.404, de 15 de dezembro de 1976, decorrentes da venda de bens do ativo não circulante, classificado como investimento, imobilizado ou intangível; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
-> III - auferidas pela pessoa jurídica revendedora, na revenda de mercadorias em relação às quais a contribuição seja exigida da empresa vendedora, na condição de substituta tributária;
-> (Revogado pela Lei nº 11.727, de 2008)
-> V - referentes a:
-> <mark style="background:rgba(255,0,0,0.25)">a) vendas canceladas</mark> e aos descontos incondicionais concedidos;
-> b) reversões de provisões e recuperações de créditos baixados como perda que não representem ingresso de novas receitas, o resultado positivo da avaliação de investimentos pelo valor do patrimônio líquido e os lucros e dividendos derivados de participações societárias, que tenham sido computados como receita; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
-> VI - decorrentes de transferência onerosa a outros contribuintes do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS de créditos de ICMS originados de operações de exportação, conforme o disposto no inciso II do § 1º do art. 25 da Lei Complementar no 87, de 13 de setembro de 1996. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeito).
-> VII - financeiras decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, referentes a receitas excluídas da base de cálculo da Cofins; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
-> VIII - relativas aos ganhos decorrentes de avaliação do ativo e passivo com base no valor justo; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
-> (Revogado Lei nº 14.789, de 2023) (Produção de efeitos)
-> X - reconhecidas pela construção, recuperação, reforma, ampliação ou melhoramento da infraestrutura, cuja contrapartida seja ativo intangível representativo de direito de exploração, no caso de contratos de concessão de serviços públicos; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
-> XI - relativas ao valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º do art. 19 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; (Redação dada pela Lei nº 14.592, de 2023)
-> XII - relativas ao prêmio na emissão de debêntures; e (Redação dada pela Lei nº 14.592, de 2023)
-> XIII - relativas ao valor do ICMS que tenha incidido sobre a operação. (Redação dada pela Lei nº 14.592, de 2023)
-
-> [!info]- Ponte
-> - [[#PIS e COFINS: fato gerador, base de cálculo (faturamento × total das receitas) e Tema 69 do STF (Lei 10.833, art. 1º; DL 1.598, art. 12)]]: a tese do Tema 69 (RE 574.706) positivada no inciso XIII.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q52 (gab. B · oficial)
-> **Trecho usado:** "(II) devoluções de vendas (no cumulativo — no não cumulativo geram crédito)"
-> **Como cobrou:** exceção — Lei 10.833 art. 1º, § 3º e art. 3º, VIII: no PIS/COFINS não cumulativo, devoluções de vendas geram crédito (não exclusão da base)
-> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q52]]
-
-### PIS e COFINS: exclusões específicas por setor — cooperativas, saúde, publicidade, PPP, rede arrecadadora e contratos públicos (IN RFB 2.121/2022, arts. 28 a 37)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Quadro setorial (IN RFB 2.121/2022, arts. 28 a 37 — só pelo PDF, p. 13–20):**
-
-| Setor (IN 2.121) | O que pode excluir da base | Travas e pegadinhas |
-| --- | --- | --- |
-| **Transporte de carga** (art. 28) | **Vale-pedágio** (Lei 10.209/2001, art. 2º) | Exige destaque em campo específico no documento de transporte |
-| **Cooperativas — geral** (art. 29 / arts. 316–322) | Sobras destinadas ao **Fundo de Reserva** e ao **Fates** (excesso aproveitável nos meses seguintes) | <mark>Vedado excluir outros fundos</mark> (inclusive rotativos); **cooperativa de consumo** só usa exclusões gerais; usar a exclusão do Fates obriga ao **PIS-folha** concomitante |
-| **Cooperativas — modalidades** (p. 14–16) | Agropecuária (repasses/vendas/serviços a associados, sobras, custos agregados); eletrificação rural; crédito (ato cooperativo + exclusões de IF); transporte de cargas; médicos (mesmas de planos de saúde); radiotáxi e serviços culturais (música, cinema, letras, artes cênicas/plásticas) | Cada tipo tem rol próprio, sem prejuízo das exclusões gerais e do Fates |
-| **Agências de publicidade** (art. 30) | Valores pagos diretamente ou repassados a **rádio, TV, jornais e revistas** | Responsabilidade solidária pagadora + beneficiária pela comprovação; <mark>vedado crédito</mark> no não cumulativo sobre parcelas excluídas |
-| **Operadoras de planos de saúde** (art. 31) | Corresponsabilidades cedidas; provisões técnicas; indenizações pagas de eventos ocorridos (menos valores recebidos por transferência de responsabilidade) | Atendimento **eventual** a beneficiário de outra operadora **não** é evento (vedada exclusão e receita integra a base); bens para uso futuro só excluem quando destinados a uso/consumo |
-| **PPP** (art. 32) | Aporte de recursos do art. 6º, § 2º, da Lei 11.079/2004 (obras/bens reversíveis) | <mark>Diferimento</mark>: a parcela excluída é adicionada à base ao longo do prazo restante do contrato após o início do serviço |
-| **Rede arrecadadora de receitas federais (bancos)** (arts. 33–35) | Remuneração pelos serviços de arrecadação <mark>dividida por 0,04</mark>, **apenas da base da COFINS** | Substitui o pagamento de tarifas; excesso aproveita em meses seguintes; RFB informa até o **10º dia útil** via **DTE** |
-| **Alienação de participações societárias** (art. 36) | **Custo de aquisição** da participação (tributa só o ganho) | Desde que a receita já não tenha sido excluída pelo art. 26, VI (ANC) |
-| **Contratos com a Administração Pública** (art. 37) | Empreitada ou fornecimento a preço predeterminado a PJ de direito público/estatal: exclui a **parcela ainda não recebida** | Regime de caixa diferido para recebimentos públicos |
-
-> [!quote]- Texto literal: IN RFB 2.121/2022, arts. 28, 30, 31, caput, 32, caput, 33, caput, 36 e 37 (PDF 16, p. 13–20 — só pelo PDF)
-> Art. 28. Os valores recebidos a título de vale-pedágio pelas empresas transportadoras de carga podem ser excluídos da base de cálculo da Contribuição para o PIS/Pasep e da Cofins (Lei nº 10.209, de 2001, art. 2º).
-> Art. 30. As agências de publicidade e propaganda podem excluir da base de cálculo da Contribuição para o PIS/Pasep e da Cofins, as importâncias pagas diretamente ou repassadas a empresas de rádio, televisão, jornais e revistas, referentes aos serviços de propaganda e publicidade (...). § 2º É vedado à agência de publicidade e propaganda submetida ao regime de apuração não cumulativa (...) o aproveitamento de créditos em relação às parcelas excluídas (...).
-> Art. 31. As operadoras de planos de assistência à saúde podem excluir da base de cálculo da Contribuição para o PIS/Pasep e da Cofins os valores referentes: I - às corresponsabilidades cedidas; II - às parcelas das contraprestações pecuniárias destinadas à constituição de provisões técnicas; e III - às indenizações correspondentes aos eventos ocorridos, efetivamente pagos, subtraídas as importâncias recebidas a título de transferência de responsabilidades.
-> Art. 32. As pessoas jurídicas contratadas por meio de parceria público-privada no âmbito da Administração Pública poderão excluir da determinação da base de cálculo da Contribuição para o PIS/Pasep e da Cofins, o valor do aporte de recursos de que trata o § 2º do art. 6º, da Lei nº 11.079, de 30 de dezembro de 2004 (...).
-> Art. 33. As pessoas jurídicas que prestam serviços de arrecadação de receitas federais poderão excluir da base de cálculo da Cofins o valor a elas devido em cada período de apuração como remuneração por esses serviços dividido por 0,04 (quatro centésimos) (...).
-> Art. 36. A pessoa jurídica poderá excluir da base de cálculo da Contribuição para o PIS/Pasep e da Cofins incidentes sobre a receita decorrente da alienação de participação societária o valor despendido para aquisição dessa participação desde que a receita de alienação não tenha sido excluída da base de cálculo das mencionadas contribuições na forma prevista no inciso VI do art. 26 (...).
-> Art. 37. Na hipótese de construção por empreitada ou de fornecimento a preço predeterminado de bens ou serviços à pessoa jurídica de direito público, empresa pública, sociedade de economia mista ou suas subsidiárias, a pessoa jurídica contratada pode excluir da base de cálculo da Contribuição para o PIS/Pasep e da Cofins do mês do auferimento da receita o valor da parcela ainda não recebida nos termos do § 1º do art. 768.
-
-> [!info]- Ponte
-> - [[#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]]: as exclusões gerais que convivem com estas exclusões setoriais.
-
-### PIS e COFINS: contribuintes, entidades sem fins lucrativos e confronto PIS-folha × COFINS sobre receitas não próprias (Lei 10.833, art. 10, IV; IN RFB 2.121/2022, arts. 7º, 125 e 146)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Regra geral (IN RFB 2.121/2022, art. 7º, p. 21):** são contribuintes sobre a receita/faturamento as **PJ de direito privado** e equiparadas pela legislação do IRPJ — incluindo empresas públicas, sociedades de economia mista e subsidiárias, sociedades civis de profissões regulamentadas, cooperativas, **(I)** comerciais exportadoras, **(II)** entidades em liquidação extrajudicial e falência (nas operações da fase de liquidação) e **(III)** **SCP**, recolhidas pelo <mark>sócio ostensivo</mark> (vedada a exclusão de valores devidos a sócios participantes). ⚠️ *Erro de remissão no PDF (p. 21):* cita "art. 6º" para contribuintes, mas art. 6º é fato gerador e **art. 7º** é contribuintes.
-- **Entidades que NÃO pagam PIS sobre receita/faturamento (pagam 1% sobre a folha — MP 2.158-35/2001, art. 13, p. 4, 21–22 e 27; ponto da Q39 da AFRFB 2023):**
-
-| Entidade (MP 2.158-35, art. 13) | PIS/PASEP | COFINS sobre receitas NÃO próprias (atividades próprias são isentas) |
-| --- | --- | --- |
-| **Imunes a impostos** (templos, partidos políticos, **sindicatos de trabalhadores**, instituições de educação/assistência social sem fins lucrativos do art. 12 da Lei 9.532) | <mark>1% sobre folha</mark> (não paga sobre receita) | **Regime cumulativo** (IN 2.121, art. 125, I; Lei 10.833, art. 10, IV) |
-| **Fundações públicas** instituídas/mantidas pelo Poder Público | <mark>1% sobre folha</mark> | **Regime cumulativo** (IN 2.121, art. 125, II) |
-| **Isentas / sem fins lucrativos**: filantrópicas, recreativas, culturais, científicas e associações (art. 15 da Lei 9.532); **sindicatos patronais** (exceto trabalhadores); **Serviços Sociais Autônomos (Sistema S — ex. Senac)**; **conselhos de fiscalização profissional**; **fundações privadas**; **OCB** e OECs | <mark>1% sobre folha</mark> (não paga sobre receita) | **Regime não cumulativo** (IN 2.121, art. 146; MP 2.158-35, art. 14, X) |
-| **Condomínios** de proprietários de imóveis residenciais ou comerciais | <mark>1% sobre folha</mark> (não paga sobre receita) | Fora dos arts. 125 e 146 (ver o tópico *PIS/PASEP sobre folha de salários*) |
-
-- ⚠️ **Erro de remissão no PDF (p. 27):** anuncia "art. 151, da IN RFB 2121/22" e transcreve o **art. 146**.
-
-> [!quote]- Texto literal: Lei 10.833/2003, art. 10, IV (Planalto, vigente) e IN RFB 2.121/2022, arts. 125 e 146 (PDF 16, p. 22 e 27 — só pelo PDF)
-> **Lei 10.833, art. 10.** Permanecem sujeitas às normas da legislação da COFINS, vigentes anteriormente a esta Lei (...): IV - as pessoas jurídicas imunes a impostos;
-> 
-> **IN RFB 2.121, art. 125.** São contribuintes da Cofins incidente sobre as receitas que não sejam decorrentes de atividades próprias, no regime de apuração cumulativa (...): I - as seguintes pessoas jurídicas imunes a impostos: a) templos de qualquer culto; b) partidos políticos; c) entidades sindicais dos trabalhadores, suas federações e confederações; e d) instituições de educação e de assistência social, sem fins lucrativos, a que se refere o art. 12 da Lei nº 9.532, de 1997; e II - fundações públicas instituídas ou mantidas pelo Poder Público. Parágrafo único. Nos termos do art. 8º, as pessoas jurídicas mencionadas neste artigo não são contribuintes da Contribuição para o PIS/Pasep incidente sobre a receita ou o faturamento (Medida Provisória nº 2.158-35, de 2001, art. 13).
-> **Art. 146.** São também contribuintes da Cofins incidente sobre as receitas que não sejam decorrentes de atividades próprias, no regime de apuração não cumulativa, sem prejuízo da isenção de Cofins de que trata os arts. 23 (...): I - instituições de caráter filantrópico, recreativo, cultural, científico e as associações, a que se refere o art. 15 da Lei nº 9.532, de 1997; II - sindicatos, federações e confederações, com exceção das entidades sindicais dos trabalhadores; III - serviços sociais autônomos, criados ou autorizados por lei; IV - conselhos de fiscalização de profissões regulamentadas; V - fundações de direito privado; e VI - OCB e as Organizações Estaduais de Cooperativas (...).
-
-> [!tip]- Lupa: o corte fino entre imunes (cumulativo) e isentas (não cumulativo) na COFINS
-> **A ideia em uma frase:** no **PIS**, os dez grupos do art. 13 da MP 2.158-35 ficam juntos na **folha (1%)**; na **COFINS sobre receitas não próprias**, eles se dividem pelo critério da **imunidade constitucional**.
-> **O passo a passo:** (1) pergunte primeiro: é PIS ou COFINS? Se for PIS sobre receita, **nenhum** dos dez grupos do art. 13 (incluindo Senac, sindicato patronal e condomínio — Q39 da AFRFB 2023) é contribuinte; (2) se for COFINS sobre receita **não própria**, cheque se a entidade é imune a impostos (art. 150, VI — templos, partidos, sindicato de **trabalhadores**, educação/assistência social) ou fundação pública → **cumulativo** (art. 125); (3) se for associação, sindicato **patronal**, Sistema S, conselho profissional, fundação privada ou OCB → **não cumulativo** (art. 146).
-> **O erro clássico:** colocar **sindicato de empregadores** junto com sindicato de trabalhadores na imunidade do art. 125, ou achar que Senac/condomínio pagam PIS sobre faturamento (Q39 da FGV 2023).
-
-> [!info]- Ponte
-> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q39]]: cobrou exatamente Senac, sindicato patronal e condomínio como **não** contribuintes do PIS-faturamento (gabarito A: N, N, N).
-
-### PIS e COFINS: sujeição ao regime cumulativo × não cumulativo, exceções por sujeito e por receita e regime de caixa (Lei 10.833, art. 10; IN RFB 2.121/2022, arts. 122 a 126 e 145 a 147)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Regra geral (Lei 10.833, art. 10, II; IN 2.121, arts. 122 e 145, p. 7, 22 e 26):** PJ no **lucro presumido ou arbitrado** → **cumulativo**; PJ no **lucro real** (inclusive **factoring**, obrigada ao lucro real — IN 2.121, art. 147, p. 27) → **não cumulativo** (salvo exceção legal). ⚠️ *Erro de remissão no PDF (p. 22):* anuncia "art. 118" e transcreve o **art. 122**.
-- **Exceções subjetivas (ficam no CUMULATIVO mesmo sendo Lucro Real — Lei 10.833, art. 10, I, III–VI; IN 2.121, art. 123, p. 7–8 e 23):**
-  - Bancos, caixas econômicas, agências de fomento, sociedades de crédito/financiamento/investimento, crédito imobiliário, corretoras e distribuidoras de TVM (<mark>exceto corretoras de seguro</mark>), *leasing*, cooperativas de crédito, seguradoras, capitalização, agentes autônomos, previdência complementar (aberta e fechada) e APE;
-  - Securitizadoras de créditos (imobiliários, financeiros e agrícolas), operadoras de **planos de saúde** e empresas de **vigilância e transporte de valores** (⚠️ o PDF cita a Lei 7.102/1983; a **Lei 10.833, art. 10, I**, na redação da **Lei 14.967/2024**, já remete ao *Estatuto da Segurança Privada e da Segurança das Instituições Financeiras*);
-  - **Sociedades cooperativas**, <mark>exceto as de produção agropecuária e as de consumo</mark>; optantes pelo Simples Nacional (art. 10, III); órgãos públicos e autarquias (art. 10, V).
-- **Exceções objetivas / por receita (ficam no CUMULATIVO quanto a essas receitas específicas — Lei 10.833, art. 10, VII–XXX; IN 2.121, art. 126, p. 24–25):** substituição tributária (contribuinte substituto); revenda de veículos usados; telecomunicações; jornais, periódicos e radiodifusão; CCEE; contratos anteriores a 31/10/2003 (consórcios/empreitadas/contratos públicos/imobiliário); transporte coletivo de passageiros (rodoviário, metroviário, ferroviário, aquaviário, aéreo doméstico e táxi aéreo); serviços hospitalares/clínicas/laboratórios; educação (infantil, fundamental, médio e superior); lojas francas; aviação agrícola; *call center*/telemarketing; **construção civil** (administração, empreitada ou subempreitada); parques temáticos, hotelaria e feiras/eventos; Correios; concessionárias de rodovias; agências de viagem; **serviços de informática / desenvolvimento e licenciamento de software**; pedra britada e areia; **alienação de participações societárias**.
-- ⚠️ **Fora do PDF (Lei 10.833, art. 10, § 2º):** a exceção cumulativa de software (inciso XXV) <mark>não alcança a comercialização, licenciamento ou cessão de direito de uso de software importado</mark>.
-- **Regime de caixa no cumulativo (p. 25–26):** a PJ optante pelo **lucro presumido** pode adotar o <mark>regime de caixa</mark> para PIS/COFINS cumulativos, **desde que** adote o mesmo critério para **IRPJ e CSLL**.
-
-> [!quote]- Texto literal: Lei 10.833/2003, art. 10, caput, I a VI, XX, XXV, XXX e § 2º (Planalto, vigente)
-> Art. 10. Permanecem sujeitas às normas da legislação da COFINS, vigentes anteriormente a esta Lei, não se lhes aplicando as disposições dos arts. 1o a 8o: (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-> I – as pessoas jurídicas referidas nos §§ 6º, 8º e 9º do art. 3º da Lei nº 9.718, de 27 de novembro de 1998, e na Lei que institui o Estatuto da Segurança Privada e da Segurança das Instituições Financeiras; (Redação dada pela Lei nº 14.967, de 2024)
-> II - as pessoas jurídicas tributadas pelo imposto de renda com base no lucro presumido ou arbitrado; (Vide Medida Provisória nº 497, de 2010)
-> III - as pessoas jurídicas optantes pelo SIMPLES;
-> IV - as pessoas jurídicas imunes a impostos;
-> V - os órgãos públicos, as autarquias e fundações públicas federais, estaduais e municipais, e as fundações cuja criação tenha sido autorizada por lei, referidas no art. 61 do Ato das Disposições Constitucionais Transitórias da Constituição;
-> VI - sociedades cooperativas, exceto as de produção agropecuária, sem prejuízo das deduções de que trata o art. 15 da Medida Provisória no 2.158-35, de 24 de agosto de 2001, e o art. 17 da Lei no 10.684, de 30 de maio de 2003, não lhes aplicando as disposições do § 7o do art. 3o das Leis nos 10.637, de 30 de dezembro de 2002, e 10.833, de 29 de dezembro de 2003, e as de consumo; (Redação dada pela Lei nº 10.865, de 2004)
-> (...)
-> XX - as receitas decorrentes da execução por administração, empreitada ou subempreitada, de obras de construção civil; (Redação dada pela Lei nº 13.043, de 2014) Vigência
-> (...)
-> XXV - as receitas auferidas por empresas de serviços de informática, decorrentes das atividades de desenvolvimento de software e o seu licenciamento ou cessão de direito de uso, bem como de análise, programação, instalação, configuração, assessoria, consultoria, suporte técnico e manutenção ou atualização de software, compreendidas ainda como softwares as páginas eletrônicas. (Incluído pela Lei nº 11.051, de 2004)
-> (...)
-> XXX - as receitas decorrentes da alienação de participações societárias. (Incluído pela Lei nº 13.043, de 2014) Vigência
-> (...)
-> § 2o O disposto no inciso XXV do caput deste artigo não alcança a comercialização, licenciamento ou cessão de direito de uso de software importado. (Incluído pela Lei nº 11.051, de 2004)
-
-> [!tip]- Lupa: exceção subjetiva × exceção objetiva (regime misto)
-> **A ideia em uma frase:** se a exceção é pelo **sujeito** (art. 10, I–VI), a PJ inteira fica no cumulativo; se é pela **receita** (art. 10, VII–XXX), uma PJ do lucro real pode ter **regime misto** (cumulativo nessa receita, não cumulativo nas outras).
-> **O passo a passo:** (1) cheque o IRPJ (presumido/arbitrado → tudo cumulativo); (2) se for lucro real, cheque se o **sujeito** está nos incisos I a VI (ex.: banco, plano de saúde, vigilância, cooperativa comum → tudo cumulativo; cuidado: **corretora de seguros**, **factoring**, **cooperativa de produção agropecuária** e **cooperativa de consumo** ficam no não cumulativo); (3) se o sujeito não saiu, cheque se a **receita** está nos incisos VII a XXX (ex.: hospital, escola, construção civil, software nacional → só essa receita vai ao cumulativo; **software importado** permanece no não cumulativo pelo § 2º).
-> **O erro clássico:** jogar **corretora de seguros**, **factoring** ou **software importado** no cumulativo, ou achar que cooperativa de consumo segue o regime cumulativo das cooperativas comuns.
-
-> [!info]- Ponte
-> - [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]]: a opção pelo lucro presumido (e pelo regime de caixa) puxa PIS/COFINS para o cumulativo.
-
-### PIS e COFINS: apuração mensal, prazo de recolhimento (25º dia) e dedução de retenções (Lei 10.833, art. 11; IN RFB 2.121/2022, arts. 113, 114 e 120)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Apuração (IN RFB 2.121/2022, art. 113, p. 27–28):** período <mark>mensal</mark>, considerando-se ocorrido o fato gerador no **último dia do mês** de referência (no não cumulativo, faz-se o encontro de débitos e créditos ao fim de cada mês).
-- **Prazo de pagamento (Lei 10.833, art. 11; IN 2.121, art. 114, p. 28–29):** até o <mark>25º dia do mês subsequente</mark> ao do fato gerador (ou ao da venda pelo substituto tributário). Se o dia 25 não for dia útil, o prazo é **antecipado** para o primeiro dia útil anterior (parágrafo único).
-- **Dedução de retenções na fonte (IN 2.121, art. 120, p. 28–29):** a PJ pode deduzir do valor a pagar as contribuições efetivamente retidas na fonte até o mês imediatamente anterior ao do vencimento.
-
-> [!quote]- Texto literal: Lei 10.833/2003, art. 11 (Planalto, vigente)
-> Art. 11. A contribuição de que trata o art. 1o desta Lei deverá ser paga até o 25o (vigésimo quinto) dia do mês subsequente ao de ocorrência do fato gerador. (Redação dada pela Lei nº 11.933, de 2007) (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-> Parágrafo único. Se o dia do vencimento de que trata o caput deste artigo não for dia útil, considerar-se-á antecipado o prazo para o primeiro dia útil que o anteceder. (Incluído pela Lei nº 11.933, de 2007)
-
-> [!info]- Ponte
-> - [[#IRRF: retenções na fonte]]: disciplina das retenções na fonte (ficha 10).
-
-### PIS e COFINS: créditos no regime não cumulativo — regras gerais, vedações, ICMS pós-Lei 14.592/2023 e manutenção (Lei 10.833, arts. 3º, §§ 1º a 3º e 10, e 13; Lei 11.033, art. 17)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Regras gerais (Lei 10.833, arts. 3º, §§ 3º e 10, e 13; IN RFB 2.121/2022, arts. 159 a 169, p. 29–33):**
-  - **Alíquotas do crédito:** <mark>1,65% (PIS)</mark> e <mark>7,6% (COFINS)</mark> sobre a base de aquisição/custo (método indireto subtrativo / base sobre base);
-  - **Aproveitamento:** crédito não usado no mês transfere-se aos meses seguintes; prescreve em **5 anos** (Decreto 20.910/1932, art. 1º); aproveitamento <mark>sem atualização monetária nem juros</mark> (Lei 10.833, art. 13); **não constitui receita** da PJ (art. 3º, § 10); exige escrituração **segregada** por natureza, origem e vinculação; regra geral serve só para desconto das próprias contribuições;
-  - **Origem no mercado interno (art. 3º, § 3º):** aplica-se exclusivamente a bens, serviços, custos e despesas adquiridos/pagos/creditados a <mark>PJ domiciliada no País</mark>. Versão de bens em **fusão, incorporação ou cisão** considera-se aquisição quando a sucedida teria direito ao crédito (Lei 10.865/2004, art. 30, p. 33).
-- **Vedações (Lei 10.833, art. 3º, § 2º; IN 2.121, arts. 160 e 170, p. 31–34):** não geram crédito: **(I)** <mark>mão de obra paga a pessoa física</mark>; **(II)** bens ou serviços **não sujeitos ao pagamento** das contribuições — *ressalva*: se adquiridos com **isenção** e posteriormente revendidos ou usados como insumo em saída **tributada**, geram crédito; **(III)** aquisições para revenda sujeitas à **substituição tributária**, à **tributação concentrada (monofásica)** (salvo entre fabricantes/importadores) ou de álcool por distribuidor/varejista/TRR; **(IV)** IPI incidente na venda pelo fornecedor, ICMS-ST e seguro/frete não sujeitos às contribuições. *(⚠️ Erro de digitação no PDF, p. 34: escreve "crédito de IPI" onde é PIS/COFINS.)*
-- ⚠️ **Divergência crítica do PDF (p. 34) — ICMS no crédito (Lei 14.592/2023):** o PDF (citando redação antiga do art. 171, II, da IN 2.121) afirma que o ICMS da venda pelo fornecedor entra na base do crédito. Na **Lei 10.833, art. 3º, § 2º, III** (incluído pela **Lei 14.592/2023**), <mark>não dará direito a crédito o valor do ICMS que tenha incidido sobre a operação de aquisição</mark>. Seguem incluídas as parcelas redutoras do **AVP** (Lei 10.833, art. 3º, § 25).
-- **Manutenção de créditos nas saídas desoneradas (Lei 11.033/2004, art. 17; IN 2.121, art. 172, p. 32):** vendas com **suspensão, isenção, alíquota zero ou não incidência** <mark>não impedem a manutenção</mark> pelo vendedor dos créditos regularmente apurados (oposto da regra geral do ICMS).
-
-> [!quote]- Texto literal: Lei 10.833/2003, arts. 3º, §§ 1º a 3º e 10, e 13 (Planalto, vigente)
-> **Art. 3º** (...)
-> § 1o Observado o disposto no § 15 deste artigo, o crédito será determinado mediante a aplicação da alíquota prevista no caput do art. 2o desta Lei sobre o valor: (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeito)
-> I - dos itens mencionados nos incisos I e II do caput, adquiridos no mês;
-> II - dos itens mencionados nos incisos III a V e IX do caput, incorridos no mês;
-> III - dos encargos de depreciação e amortização dos bens mencionados nos incisos VI, VII e XI do caput, incorridos no mês; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
-> IV - dos bens mencionados no inciso VIII do caput, devolvidos no mês.
-> § 2o Não dará direito a crédito o valor: (Redação dada pela Lei nº 10.865, de 2004)
-> I - de mão de obra paga a pessoa física; (Redação dada pela Lei nº 14.592, de 2023)
-> II - da aquisição de bens ou serviços não sujeitos ao pagamento da contribuição, inclusive no caso de isenção, esse último quando revendidos ou utilizados como insumo em produtos ou serviços sujeitos à alíquota 0 (zero), isentos ou não alcançados pela contribuição; e (Redação dada pela Lei nº 14.592, de 2023)
-> III - do ICMS que tenha incidido sobre a operação de aquisição. (Incluído pela Lei nº 14.592, de 2023)
-> § 3o O direito ao crédito aplica-se, exclusivamente, em relação:
-> I - aos bens e serviços adquiridos de pessoa jurídica domiciliada no País;
-> II - aos custos e despesas incorridos, pagos ou creditados a pessoa jurídica domiciliada no País;
-> III - aos bens e serviços adquiridos e aos custos e despesas incorridos a partir do mês em que se iniciar a aplicação do disposto nesta Lei.
-> (...)
-> § 10. O valor dos créditos apurados de acordo com este artigo não constitui receita bruta da pessoa jurídica, servindo somente para dedução do valor devido da contribuição.
-> 
-> Art. 13. O aproveitamento de crédito na forma do § 4o do art. 3o, do art. 4o e dos §§ 1o e 2o do art. 6o, bem como do § 2o e inciso II do § 4o e § 5o do art. 12, não ensejará atualização monetária ou incidência de juros sobre os respectivos valores. (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-
-> [!tip]- Lupa: a matriz A → B → C da entrada e saída desonerada
-> **A ideia em uma frase:** no PIS/COFINS, saída desonerada **mantém** crédito; entrada não tributada **veda** crédito, salvo se houve **isenção** na entrada seguida de saída **tributada**.
-> **O passo a passo:** (1) A (não tributada) → B (não tributada) → C: **sem crédito** para B; (2) A (**isenta**) → B (**tributada**) → C: **há crédito** para B (art. 3º, § 2º, II); (3) A (**tributada**) → B (suspensão/isenção/alíquota zero/não incidência) → C: **mantém crédito** para B (Lei 11.033, art. 17).
-> **O erro clássico:** aplicar ao PIS/COFINS a lógica do ICMS (estornar crédito quando a saída é isenta), ou esquecer que a Lei 14.592/2023 tirou o **ICMS da aquisição** da base do crédito.
-
-> [!info]- Ponte
-> - [[#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]]: a mesma Lei 14.592/2023 excluiu o ICMS do débito (art. 1º, § 3º, XIII) e do crédito (art. 3º, § 2º, III).
-
-### PIS e COFINS: créditos básicos — revenda, insumos (essencialidade e relevância) e estorno (Lei 10.833, art. 3º, I, II e § 13; IN RFB 2.121/2022, arts. 173 a 178)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Bens para revenda (Lei 10.833, art. 3º, I; IN 2.121, arts. 173–174, p. 35):** aquisições no mês; **seguro e frete na aquisição** suportados pelo comprador integram o valor de aquisição.
-- **Estorno obrigatório (art. 3º, § 13, p. 35–37):** devem ser estornados os créditos relativos a bens para revenda ou insumos que tenham sido <mark>furtados ou roubados, inutilizados ou deteriorados, destruídos em sinistro</mark>, ou empregados em produtos com a mesma destinação.
-- **Insumos — critério (art. 3º, II; IN 2.121, arts. 175–177, p. 35–41):** bens (inclusive **intangíveis**) e serviços considerados <mark>essenciais ou relevantes</mark> para a produção/fabricação de bens destinados à venda ou prestação de serviços, inclusive combustíveis e lubrificantes usados na produção de vapor ou geradores de energia elétrica produtiva (excluído o pagamento ao concessionário na intermediação/entrega de veículos 87.03 e 87.04).
-
-| **É insumo — gera crédito** (IN 2.121, art. 176, § 1º, e art. 177) | **NÃO é insumo — sem crédito** (IN 2.121, art. 176, § 2º, e art. 177, p. u.) |
-| --- | --- |
-| **Insumo do insumo** (etapa anterior) | Bens incluídos no **ativo imobilizado** (creditam via depreciação, não como insumo) |
-| **Embalagens de apresentação** (ex.: pacote do salgadinho) | **Embalagens de transporte** de produto acabado |
-| **Transporte de insumos e produtos em elaboração** em/entre estabelecimentos da PJ | **Transporte de produtos acabados** em/entre estabelecimentos da PJ |
-| **EPI** e bens/serviços exigidos por **norma legal ou infralegal** (mesmo após o processo produtivo) | Bens/serviços decorrentes de **acordo ou convenção coletiva** de trabalho |
-| **Vale-transporte** (parcela do empregador) e contratação de PJ para transporte da mão de obra produtiva (proporcional) | Alimentação, vestimenta, cursos, plano de saúde e seguro de vida da mão de obra (salvo regra específica de limpeza/conservação) |
-| **Moldes/modelos** não contabilizados no imobilizado; peças/manutenção que aumentem vida útil em **até 1 ano**; limpeza/dedetização de ativos produtivos; **testes de qualidade** antes da comercialização; subcontratação de parcela do serviço; frete/seguro na aquisição de insumos/imobilizado (mesmo desonerados) | Combustíveis/veículos administrativos, de vendas, cobrança ou entrega; inspeções regulares de imobilizado; auditoria/certificação; testes de qualidade no SAC/entrega; operações comerciais, administrativas, contábeis e jurídicas |
-
-- **Produtos monofásicos usados como insumo (IN 2.121, art. 178, p. 41):** a vedação do art. 160, I, não se aplica a produtos de tributação concentrada usados como insumo, desde que tenha havido pagamento das contribuições em etapa anterior.
-
-> [!quote]- Texto literal: Lei 10.833/2003, art. 3º, caput, I, II e § 13 (Planalto, vigente)
-> Art. 3o Do valor apurado na forma do art. 2o a pessoa jurídica poderá descontar créditos calculados em relação a: (Produção de efeito) (Vide Medida Provisória nº 497, de 2010) (Regulamento) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-> I - bens adquiridos para revenda, exceto em relação às mercadorias e aos produtos referidos: (Redação dada pela Lei nº 10.865, de 2004)
-> a) no inciso III do § 3o do art. 1o desta Lei; e (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeitos)
-> b) nos §§ 1o e 1o-A do art. 2o desta Lei; (Redação dada pela lei nº 11.787, de 2008) (Vide Lei nº 9.718, de 1998)
-> II - bens e serviços, utilizados como insumo na prestação de serviços e na produção ou fabricação de bens ou produtos destinados à venda, inclusive combustíveis e lubrificantes, exceto em relação ao pagamento de que trata o art. 2o da Lei no 10.485, de 3 de julho de 2002, devido pelo fabricante ou importador, ao concessionário, pela intermediação ou entrega dos veículos classificados nas posições 87.03 e 87.04 da Tipi; (Redação dada pela Lei nº 10.865, de 2004)
-> (...)
-> § 13. Deverá ser estornado o crédito da COFINS relativo a bens adquiridos para revenda ou utilizados como insumos na prestação de serviços e na produção ou fabricação de bens ou produtos destinados à venda, que tenham sido furtados ou roubados, inutilizados ou deteriorados, destruídos em sinistro ou, ainda, empregados em outros produtos que tenham tido a mesma destinação. (Incluído pela Lei nº 10.865, de 2004)
-
-> [!tip]- Lupa: os quatro pares de confronto favoritos da banca em insumos
-> **A ideia em uma frase:** tudo o que toca o **processo produtivo** (ou decorre de **lei**) entra; o que é **pós-produção/comercial/administrativo** (ou decorre de **acordo coletivo**) sai.
-> **O passo a passo:** teste os 4 pares na prova: (1) embalagem de **apresentação** (sim) × **transporte** (não); (2) frete entre estabelecimentos de **insumo/em elaboração** (sim) × **produto acabado** (não); (3) exigência por **norma legal/infralegal** ou **EPI** (sim) × **acordo/convenção coletiva** (não); (4) **molde fora do imobilizado** (sim) × **no imobilizado** (não como insumo — vai para depreciação).
-> **O erro clássico:** trocar transporte de produto em elaboração por transporte de produto acabado, ou dar crédito para benefício previsto em convenção coletiva.
-
-> [!info]- Ponte
-> - [[#PIS e COFINS: créditos no regime não cumulativo — regras gerais, vedações, ICMS pós-Lei 14.592/2023 e manutenção (Lei 10.833, arts. 3º, §§ 1º a 3º e 10, e 13; Lei 11.033, art. 17)]]: regras gerais e alíquotas (1,65% / 7,6%) aplicadas a estas bases.
-
-### PIS e COFINS: créditos sobre ativo imobilizado, intangível, depreciação, arrendamento e demais despesas básicas (Lei 10.833, art. 3º, III a XI, §§ 14 e 16; IN RFB 2.121/2022, arts. 179 a 192)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Imobilizado e intangível (Lei 10.833, art. 3º, VI, VII e XI; IN 2.121, arts. 179–189, p. 41–47):** o crédito recai sobre os **encargos de depreciação ou amortização** incorridos no mês (taxas da RFB — IN 1.700/2017; seguro e frete na aquisição integram o custo; critério escolhido deve ser o mesmo para PIS e COFINS) de: **(I)** máquinas, equipamentos e bens do imobilizado para produção, prestação de serviços ou **locação a terceiros**; **(II)** edificações e benfeitorias em imóveis **próprios ou de terceiros** usados nas atividades; **(III)** **ativo intangível** adquirido para produção ou serviços.
-- **Opções aceleradas de crédito sobre imobilizado (irretratáveis no recolhimento):**
-
-| Bem do ativo imobilizado | Prazo opcional de apropriação | Restrições |
-| --- | --- | --- |
-| **Máquinas e equipamentos novos** (produção/serviços) | <mark>Imediato (integral)</mark> (Lei 11.774/2008) ou **48 meses (1/48)** (art. 3º, § 14) | A opção imediata exige bem **novo** e produção/serviços (não locação) |
-| **Edificações novas ou construídas** (produção/serviços) | <mark>24 meses (1/24)</mark> a partir da conclusão da obra (Lei 11.488/2007, art. 6º) | Exclui **terreno**, mão de obra PF e bens/serviços sem PIS/COFINS |
-| **Embalagens de vidro retornáveis** (TIPI 7010.90.21) | <mark>12 meses (1/12)</mark> (art. 3º, § 16) | Vedado para vasilhames usados ou reavaliação |
-
-- **Vedações no imobilizado (IN 2.121, arts. 180, 181 e 183, p. u., p. 42–44):** vedado crédito sobre **bens usados**, encargos de empréstimos capitalizados, custos de desmontagem/remoção/restauração, bem arrendado na **arrendatária** (e contratos assemelhados), ganhos/perdas de **valor justo**, **reavaliação** e **depreciação acelerada incentivada** do RIR/2018 (art. 324). Em **concessões de serviços públicos** (art. 189), o crédito sobre infraestrutura só é aproveitado à medida da amortização do intangível ou do recebimento do ativo financeiro.
-- **Arrendamento mercantil — arrendador × arrendatário (arts. 190 e 191, III, p. 47–48):** o **arrendador** pode creditar o custo de aquisição/construção proporcionalmente a cada contraprestação; o **arrendatário** não credita o bem no imobilizado, mas credita o valor das **contraprestações** pagas a PJ, <mark>exceto quando a arrendadora for optante pelo Simples Nacional</mark>.
-- **Demais créditos básicos (Lei 10.833, art. 3º, III, IV, V, VIII, IX e X; IN 2.121, arts. 191–192, p. 48–49):**
-  - (III) **energia elétrica e energia térmica** (inclusive vapor) consumida nos estabelecimentos da PJ;
-  - (IV) **aluguéis** de prédios, máquinas e equipamentos pagos a PJ, usados nas atividades da empresa;
-  - (V) contraprestações de **arrendamento mercantil** (exceto de optante pelo Simples); ⚠️ *Trava (art. 191, p. u.):* <mark>vedado crédito de aluguel ou leasing de bem que já tenha integrado o patrimônio da própria PJ</mark> (*sale-leaseback*);
-  - (VIII) **bens recebidos em devolução** cuja receita integrou a base não cumulativa do mês ou de mês anterior (apropriado no mês da devolução, sem o ICMS excluído na venda);
-  - (IX) **armazenagem** de mercadoria e **frete na operação de venda** (revenda/insumos), quando o <mark>ônus for suportado pelo vendedor</mark>;
-  - (X) vale-transporte, vale-refeição/alimentação, fardamento ou uniforme fornecidos aos empregados **apenas** por PJ de serviços de <mark>limpeza, conservação e manutenção</mark>.
-
-> [!quote]- Texto literal: Lei 10.833/2003, art. 3º, III a XI (Planalto, vigente)
-> **Art. 3º** (...)
-> III - energia elétrica e energia térmica, inclusive sob a forma de vapor, consumidas nos estabelecimentos da pessoa jurídica; (Redação dada pela Lei nº 11.488, de 2007)
-> IV - aluguéis de prédios, máquinas e equipamentos, pagos a pessoa jurídica, utilizados nas atividades da empresa;
-> V - valor das contraprestações de operações de arrendamento mercantil de pessoa jurídica, exceto de optante pelo Sistema Integrado de Pagamento de Impostos e Contribuições das Microempresas e das Empresas de Pequeno Porte - SIMPLES; (Redação dada pela Lei nº 10.865, de 2004)
-> VI - máquinas, equipamentos e outros bens incorporados ao ativo imobilizado, adquiridos ou fabricados para locação a terceiros, ou para utilização na produção de bens destinados à venda ou na prestação de serviços; (Redação dada pela Lei nº 11.196, de 2005)
-> VII - edificações e benfeitorias em imóveis próprios ou de terceiros, utilizados nas atividades da empresa;
-> VIII - bens recebidos em devolução cuja receita de venda tenha integrado faturamento do mês ou de mês anterior, e tributada conforme o disposto nesta Lei;
-> IX - armazenagem de mercadoria e frete na operação de venda, nos casos dos incisos I e II, quando o ônus for suportado pelo vendedor.
-> X - vale-transporte, vale-refeição ou vale-alimentação, fardamento ou uniforme fornecidos aos empregados por pessoa jurídica que explore as atividades de prestação de serviços de limpeza, conservação e manutenção. (Incluído pela Lei nº 11.898, de 2009)
-> XI - bens incorporados ao ativo intangível, adquiridos para utilização na produção de bens destinados a venda ou na prestação de serviços. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
-
-> [!info]- Ponte
-> - [[#PIS e COFINS: créditos básicos — revenda, insumos (essencialidade e relevância) e estorno (Lei 10.833, art. 3º, I, II e § 13; IN RFB 2.121/2022, arts. 173 a 178)]]: por que o bem no imobilizado não é insumo — ele gera crédito aqui, pela depreciação.
-
-### PIS e COFINS: créditos diferenciados, vedações específicas e créditos presumidos — estoque de abertura, agro e transporte (Lei 10.833, arts. 3º, §§ 19–20, 4º, 7º e 12; IN RFB 2.121/2022, arts. 193 a 213)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Quadro de créditos diferenciados, vedações específicas e presumidos (p. 49–56):**
-
-| Categoria | Regra principal | Detalhe / alíquota |
-| --- | --- | --- |
-| **Diferenciados** (arts. 193–198) | **ZFM e ALC** (PJ fora da ZFM/ALC comprando produção industrial aprovada); **atividade imobiliária** (custo orçado em unidade não concluída); **papel imune** para impressão de periódicos; **tributação concentrada** (produtor/fabricante comprando de outro fabricante/importador) | Papel imune: **0,8% (PIS) / 3,2% (COFINS)**; tributação concentrada = valor devido pelo vendedor |
-| **Vedações específicas** (arts. 199–203) | **Publicidade** (vedado crédito sobre valores excluídos de rádio/TV/jornais/revistas); **contratos públicos com diferimento** (crédito só na proporção da receita reconhecida); **atividade imobiliária** (crédito só a partir da venda e à medida do recebimento); **concessionário de veículos 87.03/87.04** | Segue simetria com o diferimento/exclusão da receita |
-| **Estoque de abertura** (Lei 10.833, art. 12; IN 2.121, arts. 204–205) | PJ que migra do **lucro presumido ou Simples** para o lucro real (não cumulativo): crédito presumido sobre estoques de revenda, insumos, produtos acabados e em elaboração (adquiridos de PJ no País) | <mark>0,65% (PIS) e 3% (COFINS)</mark> em **12 parcelas mensais** iguais e sucessivas (sem ICMS e IPI) |
-| **Agropecuária, café, soja e leite** (arts. 206–209) | Créditos presumidos para produção de mercadorias de origem animal/vegetal, exportação de café, cadeia da soja e *Programa Mais Leite Saudável* (leite *in natura*, inclusive de PF) | Regras setoriais (Leis 10.925, 12.599 e 12.865 — só pelo PDF) |
-| **Transporte de carga (PF autônomo ou PJ Simples)** (Lei 10.833, art. 3º, §§ 19 e 20; IN 2.121, arts. 210–211) | Contratação de frete prestado por **PF transportador autônomo** (crédito presumido) ou **PJ transportadora do Simples** | <mark>75% da alíquota normal</mark>: **1,2375% (PIS)** e **5,7% (COFINS)** |
-| **Selos de controle e fármacos** (arts. 212–213) | Taxa de selos de controle/contadores de produção (Lei 12.995/2014, art. 13); regime especial de medicamentos tarja vermelha/preta (Lei 10.147/2000) | Só pelo PDF |
-
-- ⚠️ **Divergência do PDF (p. 55) — Lei 14.440/2022:** o PDF (arts. 210–211 da IN 2.121) restringe o crédito de 75% sobre transportador autônomo PF ou PJ Simples à *subcontratação por empresa de transporte rodoviário de carga*. Na **Lei 10.833, art. 3º, § 19** (redação da **Lei 14.440/2022**), o benefício foi ampliado para <mark>as pessoas jurídicas que contratem serviço de transporte de carga</mark> prestado por PF autônomo ou PJ Simples.
-
-> [!quote]- Texto literal: Lei 10.833/2003, arts. 3º, §§ 19 e 20, e 12, caput e §§ 1º a 5º (Planalto, vigente)
-> **Art. 3º** (...)
-> § 19. As pessoas jurídicas que contratem serviço de transporte de carga prestado por: (Redação dada pela Lei nº 14.440, de 2022)
-> I – pessoa física, transportador autônomo, poderá descontar, da Cofins devida em cada período de apuração, crédito presumido calculado sobre o valor dos pagamentos efetuados por esses serviços; (Incluído pela Lei nº 11.051, de 2004)
-> II - pessoa jurídica transportadora, optante pelo SIMPLES, poderá descontar, da Cofins devida em cada período de apuração, crédito calculado sobre o valor dos pagamentos efetuados por esses serviços. (Incluído pela Lei nº 11.051, de 2004) (Vigência)
-> § 20. Relativamente aos créditos referidos no § 19 deste artigo, seu montante será determinado mediante aplicação, sobre o valor dos mencionados pagamentos, de alíquota correspondente a 75% (setenta e cinco por cento) daquela constante do art. 2o desta Lei. (Incluído pela Lei nº 11.051, de 2004) (Vigência)
-> 
-> Art. 12. A pessoa jurídica contribuinte da COFINS, submetida à apuração do valor devido na forma do art. 3o, terá direito a desconto correspondente ao estoque de abertura dos bens de que tratam os incisos I e II daquele mesmo artigo, adquiridos de pessoa jurídica domiciliada no País, existentes na data de início da incidência desta contribuição de acordo com esta Lei. (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-> § 1o O montante de crédito presumido será igual ao resultado da aplicação do percentual de 3% (três por cento) sobre o valor do estoque.
-> § 2o O crédito presumido calculado segundo os §§ 1o, 9o e 10 deste artigo será utilizado em 12 (doze) parcelas mensais, iguais e sucessivas, a partir da data a que se refere o caput deste artigo. (Redação dada pela Lei nº 10.925, de 2004) (Vide Lei nº 10.925, de 2004)
-> § 3o O disposto no caput aplica-se também aos estoques de produtos acabados e em elaboração.
-> § 4o A pessoa jurídica referida no art. 4o que, antes da data de início da vigência da incidência não-cumulativa da COFINS, tenha incorrido em custos com unidade imobiliária construída ou em construção poderá calcular crédito presumido, naquela data, observado:
-> I - no cálculo do crédito será aplicado o percentual previsto no § 1o sobre o valor dos bens e dos serviços, inclusive combustíveis e lubrificantes, adquiridos de pessoas jurídicas domiciliadas no País, utilizados como insumo na construção;
-> II - o valor do crédito presumido apurado na forma deste parágrafo deverá ser utilizado na proporção da receita relativa à venda da unidade imobiliária, à medida do recebimento.
-> § 5o A pessoa jurídica que, tributada com base no lucro presumido ou optante pelo SIMPLES, passar a ser tributada com base no lucro real, na hipótese de sujeitar-se à incidência não-cumulativa da COFINS, terá direito ao aproveitamento do crédito presumido na forma prevista neste artigo, calculado sobre o estoque de abertura, devidamente comprovado, na data da mudança do regime de tributação adotado para fins do imposto de renda.
-
-> [!info]- Ponte
-> - [[#PIS e COFINS: exclusões específicas por setor — cooperativas, saúde, publicidade, PPP, rede arrecadadora e contratos públicos (IN RFB 2.121/2022, arts. 28 a 37)]]: a vedação de crédito das agências de publicidade e o diferimento nos contratos públicos espelham aquelas exclusões.
-
-### PIS/PASEP-Importação e COFINS-Importação: incidência e créditos na importação (CF, art. 195, IV; Lei 10.865/2004; IN RFB 2.121/2022, arts. 216 a 234)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Base constitucional e matriz (CF, art. 195, IV, EC 42/2003; Lei 10.865/2004, art. 1º — conferido no Planalto em 13/12/2026, p. 57–58):** a Lei 10.865 é **conversão da MP 164/2004** e institui as contribuições com base nos arts. 149, § 2º, II, e 195, IV, da CF; instituídas pela MP 164/2004 (exemplo de MP instituindo tributo) e administradas pela RFB.
-
-| Elemento | Importação de BENS | Importação de SERVIÇOS |
-| --- | --- | --- |
-| **Fato gerador** | Entrada de bens estrangeiros no território nacional (momento: **registro da DI** para consumo) | Pagamento, crédito, entrega, emprego ou remessa a residente no exterior (momento: na prática do ato) |
-| **Contribuinte** | Importador (PF ou PJ) | Contratante (PF ou PJ) ou **beneficiário** do serviço (se o contratante também residir no exterior) |
-| **Base de cálculo** | <mark>Apenas o valor aduaneiro</mark> (excluídos ICMS e as próprias contribuições) | Valor pago/remetido antes da retenção do IR, **acrescido do ISS e das próprias contribuições** |
-
-- **Créditos na importação (IN 2.121, arts. 216 a 234 — só pelo PDF, p. 58–65):**
-  - Somente para PJ no **regime não cumulativo** (art. 216) e sobre valores **efetivamente pagos** na importação (art. 217);
-  - **Adicional da COFINS-Importação (art. 218; STF, RE 1.178.310/PR, 2020):** <mark>não gera direito a crédito</mark>;
-  - **Base do crédito (art. 219):** base da contribuição na importação acrescida do **IPI vinculado à importação** quando integrar o custo de aquisição; saídas desoneradas **mantêm** o crédito (Lei 11.033, art. 17 / art. 220);
-  - **Hipóteses:** bens para revenda; insumos (mesmo conceito do art. 176, incluindo **direitos autorais** pagos pela indústria fonográfica); depreciação de imobilizado (com opções de 1/48, imediata para máquinas novas e 1/12 para vasilhames); energia elétrica e aluguéis/leasing de prédios, máquinas, equipamentos, **embarcações e aeronaves** (art. 228);
-  - **Vedações (art. 229):** importações sujeitas à **ST**, vinculadas a receita **cumulativa** ou **não sujeitas ao pagamento** na importação. Créditos diferenciados (arts. 230–234): concentrados (veículos, autopeças, pneus, fármacos, perfumaria), papel imune e nafta/petroquímicos básicos.
-
-> [!quote]- Texto literal: IN RFB 2.121/2022, arts. 216 a 220, 228 e 229 (PDF 16, p. 58–63 — só pelo PDF)
-> Art. 216. O disposto neste Capítulo alcança somente as pessoas jurídicas sujeitas ao regime de apuração não cumulativa (Lei nº 10.865, de 2004, art. 15, caput; e Lei nº 11.116, de 2005, art. 8º, caput).
-> Art. 217. O direito ao crédito de que trata este Capítulo aplica-se em relação à Contribuição para o PIS/Pasep-Importação e à Cofins-Importação efetivamente pagas na importação de bens e serviços (Lei nº 10.865, de 2004, art. 15, § 1º).
-> Art. 218. O valor da Cofins-Importação pago em decorrência do adicional de alíquota de que trata o art. 279 não gera direito ao desconto do crédito de que trata este Capítulo (Lei nº 10.865, de 2004, art. 15, § 1º-A, e art. 17, § 2º-A (...); e Recurso Extraordinário (RE) STF nº 1.178.310/PR, de 16 de setembro de 2020).
-> Art. 219. Os créditos de que trata esta Seção serão determinados mediante a aplicação dos percentuais de que trata o art. 274 sobre o valor que serviu de base de cálculo da Contribuição para o PIS/Pasep-Importação e da Cofins-Importação (...), acrescido do IPI vinculado à importação quando integrante do custo de aquisição (Lei nº 10.865, de 2004, art. 15, § 3º).
-> Art. 228. Compõem a base de cálculo dos créditos (...): I - energia elétrica consumida nos estabelecimentos da pessoa jurídica; II - aluguéis de prédios, máquinas e equipamentos, embarcações e aeronaves, utilizados na atividade da empresa; e III - contraprestação de operações de arrendamento mercantil de prédios, máquinas e equipamentos, embarcações e aeronaves, utilizados na atividade da empresa.
-> Art. 229. Não darão direito a crédito da Contribuição para o PIS/Pasep e da Cofins, as importações de bens ou serviços: I - sujeitos à substituição tributária (...); II - cuja receita de venda esteja sujeita ao regime de apuração cumulativa (...); e III - não sujeitos ao pagamento da Contribuição para o PIS/Pasep-Importação e da Cofins-Importação.
-
-> [!info]- Ponte
-> - [[P2 - Legislação Aduaneira#Tributos incidentes sobre o comércio exterior]]: o quadro aduaneiro completo da importação e a substituição pela CBS na importação.
-
-**Isenções (Lei 10.865/2004, art. 9º) × Alíquota zero (art. 8º, § 12):** as isenções do art. 9º exigem cumprimento dos mesmos requisitos da isenção do IPI (§ 1º) e alcançam entes públicos (União, Estados, DF, Municípios, autarquias e fundações públicas), missões diplomáticas/organismos internacionais, amostras/remessas sem valor comercial, remessas postais/encomendas aéreas a PF, **bagagem de viajantes**, loja franca, comércio de fronteira, **drawback isenção** (⚠️ não abrange restituição) e doações de obras de arte a museus. Já os <mark style="background:#fff88f">programas (softwares) de leitores de tela para deficientes visuais</mark> têm **alíquota zero** (art. 8º, § 12, XXXV), e **não isenção** (motivo da anulação da Q62 ATRFB 2023).
-
-> [!quote]- Texto literal: Lei 10.865/2004, art. 8º, § 12, XXXV, e art. 9º (Planalto, baixado 2026-12-17)
-> **Art. 8º, § 12.** Ficam reduzidas a 0 (zero) as alíquotas das contribuições, nas hipóteses de importação de: (...) **XXXV** - programas - *softwares* - de leitores de tela que convertem texto em voz sintetizada para auxílio de pessoas com deficiência visual;
-> **Art. 9º** São isentas das contribuições de que trata o art. 1º desta Lei:
-> **I** - as importações realizadas: a) pela União, Estados, Distrito Federal e Municípios, suas autarquias e fundações instituídas e mantidas pelo poder público; b) pelas Missões Diplomáticas e Repartições Consulares de caráter permanente e pelos respectivos integrantes; c) pelas representações de organismos internacionais de caráter permanente, inclusive os de âmbito regional, dos quais o Brasil seja membro, e pelos respectivos integrantes;
-> **II** - as hipóteses de: a) amostras e remessas postais internacionais, sem valor comercial; b) remessas postais e encomendas aéreas internacionais, destinadas a pessoa física; c) bagagem de viajantes procedentes do exterior e bens importados a que se apliquem os regimes de tributação simplificada ou especial; d) bens adquiridos em loja franca no País; e) bens trazidos do exterior, no comércio característico das cidades situadas nas fronteiras terrestres, destinados à subsistência da unidade familiar de residentes nas cidades fronteiriças brasileiras; f) bens importados sob o regime aduaneiro especial de drawback, na modalidade de isenção; g) objetos de arte, classificados nas posições 97.01, 97.02, 97.03 e 97.06 da NCM, recebidos em doação, por museus instituídos e mantidos pelo poder público ou por outras entidades culturais reconhecidas como de utilidade pública; e h) máquinas, equipamentos, aparelhos e instrumentos, e suas partes e peças de reposição, acessórios, matérias-primas e produtos intermediários, importados por instituições científicas e tecnológicas e por cientistas e pesquisadores, conforme o disposto na Lei nº 8.010, de 29 de março de 1990.
-> **§ 1º** As isenções de que tratam os incisos I e II deste artigo somente serão concedidas se satisfeitos os requisitos e condições exigidos para o reconhecimento de isenção do Imposto sobre Produtos Industrializados - IPI.
-
-> [!info]- Ponte
-> [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] (drawback isenção vs. suspensão/restituição) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q62]]
-
-### PIS e COFINS: Reintegra, regime misto (rateio), compensação e ressarcimento trimestral (Lei 10.833, arts. 3º, §§ 7º–9º, e 6º; Lei 13.043/2014; IN RFB 2.121/2022, arts. 235 a 250)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Reintegra (Lei 13.043/2014, arts. 22–29, e Decreto 8.415/2015, art. 2º, conferidos no Planalto em 13/12/2026; IN 2.121, arts. 235–243, só pelo PDF; p. 66–70):** crédito por percentual fixado pelo Executivo **entre 0,1% e 3%** (art. 22, § 1º, redação da LC 216/2025): <mark>0,1%</mark> desde 1º/6/2018 (Decreto 8.415, art. 2º, § 7º, IV), mas <mark style="background:rgba(255,0,0,0.25)">3% para MEI, ME e EPP de 1º/8/2025 a 31/12/2026</mark> (§ 7º-A, Decreto 12.565/2025), sobre a receita de exportação (direta ou via comercial exportadora; **vendas nacionais à ZFM** equiparam-se à exportação) de bem cumulativamente: **(I)** industrializado no País (transformação, beneficiamento, montagem ou renovação/recondicionamento); **(II)** listado no Anexo VI da TIPI; e **(III)** custo de insumos importados dentro do limite do Anexo VI (insumos do **Mercosul** com origem contam como nacionais). Divisão: **17,84% PIS / 82,16% COFINS**. Uso após encerramento do trimestre e averbação: compensação com tributos RFB ou ressarcimento. **Não se aplica à comercial exportadora** (art. 243); se esta revender no mercado interno ou não exportar em **180 dias** da NF, recolhe o crédito com Selic e multa **de mora ou de ofício** até o **10º dia subsequente** (Lei 13.043, art. 25; IN, art. 242).
-- **Regime misto — parcialmente não cumulativo (Lei 10.833, art. 3º, §§ 7º–9º; IN 2.121, art. 244, p. 70–71):** o crédito calcula-se **exclusivamente** sobre custos/despesas vinculados às receitas não cumulativas, por opção entre dois métodos (consistente por todo o **ano-calendário** e **igual para PIS e COFINS**):
-  - **(I) Apropriação direta** (contabilidade de custos integrada e coordenada com a escrituração); ou
-  - **(II) Rateio proporcional** (relação entre receita bruta não cumulativa e receita bruta total do mês).
-- **Compensação e ressarcimento (Lei 10.833, art. 6º; Lei 11.116/2005, art. 16; IN 2.121, arts. 245–250, p. 71–74):**
-  - **Exportação (art. 6º):** não incide PIS/COFINS sobre exportação de mercadorias, serviços ao exterior com ingresso de divisas e vendas a comercial exportadora com fim específico. Créditos vinculados podem ser usados em: (1) desconto das demais operações internas; (2) **compensação** com débitos próprios de tributos administrados pela RFB; e (3) **ressarcimento em dinheiro** ao fim do trimestre-calendário. ⚠️ *Trava (§ 4º):* <mark>vedado à comercial exportadora</mark> apurar créditos vinculados à exportação das mercadorias compradas com fim específico.
-  - **Vendas com suspensão, isenção, alíquota zero ou não incidência (art. 247):** saldo acumulado ao final de cada **trimestre-calendário** pode ser objeto de **compensação** com tributos RFB ou **ressarcimento**.
-
-> [!quote]- Texto literal: Lei 13.043/2014, arts. 22, § 1º, e 25; Decreto 8.415/2015, art. 2º, § 7º, IV, e § 7º-A (Planalto, 13/12/2026)
-> **Lei 13.043**, Art. 22. (...) § 1º O percentual referido no caput deste artigo poderá variar entre 0,1% (um décimo por cento) e 3% (três por cento), admitidas diferenciações por bem e por porte de empresa. (Redação dada pela Lei Complementar nº 216, de 2025)
-> Art. 25. A ECE é obrigada ao recolhimento de valor correspondente ao crédito atribuído à empresa produtora vendedora se: I - revender, no mercado interno, os produtos adquiridos para exportação; ou II - no prazo de 180 (cento e oitenta) dias, contado da data da emissão da nota fiscal de venda pela empresa produtora, não houver efetuado a exportação dos produtos para o exterior.
-> Parágrafo único. O recolhimento do valor referido no caput deverá ser efetuado: I - acrescido de multa de mora ou de ofício e de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia - SELIC (...); II - a título da Contribuição para o PIS/Pasep e da Cofins, nas proporções definidas no § 5º do art. 22; e III - até o 10º (décimo) dia subsequente: a) ao da revenda no mercado interno; ou b) ao do vencimento do prazo estabelecido para a efetivação da exportação para o exterior.
->
-> **Decreto 8.415**, Art. 2º (...) § 7º O percentual de que trata o caput será de: (...) IV - um décimo por cento, a partir de 1º de junho de 2018.
-> § 7º-A Entre 1º de agosto de 2025 e 31 de dezembro de 2026, o percentual de 3% (três por cento) de que trata o caput será aplicado para microempreendedores individuais, microempresas e empresas de pequeno porte, nos termos do disposto na Lei Complementar nº 123, de 14 de dezembro de 2006. (Incluído pelo Decreto nº 12.565, de 2025)
-
-> [!quote]- Texto literal: Lei 10.833/2003, arts. 3º, §§ 7º a 9º, e 6º (Planalto, vigente)
-> **Art. 3º** (...)
-> § 7o Na hipótese de a pessoa jurídica sujeitar-se à incidência não-cumulativa da COFINS, em relação apenas à parte de suas receitas, o crédito será apurado, exclusivamente, em relação aos custos, despesas e encargos vinculados a essas receitas.
-> § 8o Observadas as normas a serem editadas pela Secretaria da Receita Federal, no caso de custos, despesas e encargos vinculados às receitas referidas no § 7o e àquelas submetidas ao regime de incidência cumulativa dessa contribuição, o crédito será determinado, a critério da pessoa jurídica, pelo método de:
-> I - apropriação direta, inclusive em relação aos custos, por meio de sistema de contabilidade de custos integrada e coordenada com a escrituração; ou
-> II - rateio proporcional, aplicando-se aos custos, despesas e encargos comuns a relação percentual existente entre a receita bruta sujeita à incidência não-cumulativa e a receita bruta total, auferidas em cada mês.
-> § 9o O método eleito pela pessoa jurídica para determinação do crédito, na forma do § 8o, será aplicado consistentemente por todo o ano-calendário e, igualmente, adotado na apuração do crédito relativo à contribuição para o PIS/PASEP não-cumulativa, observadas as normas a serem editadas pela Secretaria da Receita Federal.
-> 
-> Art. 6o A COFINS não incidirá sobre as receitas decorrentes das operações de: (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
-> I - exportação de mercadorias para o exterior;
-> II - prestação de serviços para pessoa física ou jurídica residente ou domiciliada no exterior, cujo pagamento represente ingresso de divisas; (Redação dada pela Lei nº 10.865, de 2004)
-> III - vendas a empresa comercial exportadora com o fim específico de exportação.
-> § 1o Na hipótese deste artigo, a pessoa jurídica vendedora poderá utilizar o crédito apurado na forma do art. 3o, para fins de:
-> I - dedução do valor da contribuição a recolher, decorrente das demais operações no mercado interno;
-> II - compensação com débitos próprios, vencidos ou vincendos, relativos a tributos e contribuições administrados pela Secretaria da Receita Federal, observada a legislação específica aplicável à matéria.
-> § 2o A pessoa jurídica que, até o final de cada trimestre do ano civil, não conseguir utilizar o crédito por qualquer das formas previstas no § 1o poderá solicitar o seu ressarcimento em dinheiro, observada a legislação específica aplicável à matéria.
-> § 3o O disposto nos §§ 1o e 2o aplica-se somente aos créditos apurados em relação a custos, despesas e encargos vinculados à receita de exportação, observado o disposto nos §§ 8o e 9o do art. 3o.
-> § 4o O direito de utilizar o crédito de acordo com o § 1o não beneficia a empresa comercial exportadora que tenha adquirido mercadorias com o fim previsto no inciso III do caput, ficando vedada, nesta hipótese, a apuração de créditos vinculados à receita de exportação.
-
-> [!tip]- Lupa: quando o crédito sai de PIS/COFINS e vira dinheiro ou compensação com outros tributos
-> **A ideia em uma frase:** no dia a dia o crédito só abate PIS/COFINS (regra geral); só quando fica **preso** por exportação ou saída desonerada (alíquota zero, isenção, suspensão, não incidência) é que a lei libera compensar com outros tributos da RFB ou pedir ressarcimento trimestral.
-> **O passo a passo:** (1) empresa mista separa créditos por apropriação direta ou rateio proporcional (mesmo método no ano inteiro e para PIS e COFINS); (2) desconta de débitos de PIS/COFINS no mercado interno; (3) se sobrar crédito vinculado a **exportação** ou **saída desonerada** ao fim do **trimestre-calendário**, pode compensar com outros tributos RFB (PER/DCOMP) ou pedir ressarcimento; (4) **comercial exportadora** não gera crédito de exportação nem Reintegra.
-> **O erro clássico:** achar que qualquer saldo credor de PIS/COFINS pode ser ressarcido em dinheiro imediatamente, ou permitir que a comercial exportadora aproveite o crédito da exportação ou do Reintegra.
-
-> [!info]- Ponte
-> - [[#PIS e COFINS: sujeição ao regime cumulativo × não cumulativo, exceções por sujeito e por receita e regime de caixa (Lei 10.833, art. 10; IN RFB 2.121/2022, arts. 122 a 126 e 145 a 147)]]: quando uma PJ do lucro real cai no regime misto.
-> - [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: o lado aduaneiro do Reintegra e da comercial exportadora.
-
-### PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Regra central (MP 2.158-35/2001, art. 13, conferido no Planalto em 13/12/2026; IN 2.121, arts. 8º e 300–305, só pelo PDF; p. 4 e 74–78):** alíquota de <mark>1%</mark> sobre a folha de salários mensal; fato gerador é a **constituição da obrigação de pagar salários** (art. 300). A Academia Brasileira de Letras, a ABI e o IHGB são **isentos** do PIS-folha (art. 13-A, Lei 13.353/2016). Essas 10 entidades **não** são contribuintes do PIS sobre a receita ou faturamento (ponto cobrado na **Q39 da AFRFB 2023**):
-  - (I) templos de qualquer culto; (II) partidos políticos; (III) instituições de educação e assistência social (art. 12 da Lei 9.532); (IV) filantrópicas, recreativas, culturais, científicas e associações (art. 15 da Lei 9.532); (V) **<mark style="background:rgba(255,0,0,0.25)">sindicatos, federações e confederações</mark>**; (VI) **serviços sociais autônomos** (Sistema S — ex.: Senac); (VII) conselhos de fiscalização profissional; (VIII) fundações privadas e fundações públicas; (IX) **condomínios** residenciais ou comerciais; (X) **OCB** e Organizações Estaduais de Cooperativas.
-- **Cooperativas com exclusão do Fates (art. 301, § 1º):** nos meses em que usarem as exclusões dos arts. 316 a 322, pagam PIS sobre a receita **e também** PIS sobre a folha de salários.
-- **Imunidade das beneficentes (CF, art. 195, § 7º; art. 301, § 2º):** entidades beneficentes de assistência social certificadas **não sofrem incidência** do PIS-folha. ⚠️ *Divergência do PDF (p. 76):* o art. 301, § 2º, transcrito cita a antiga **Lei 12.101/2009**, revogada pela **LC 187/2021** (art. 47, II). A LC 187, art. 4º, estende a imunidade expressamente às contribuições do **art. 239 da CF** (PIS) (Planalto, conferido em 07/12/2026).
-- **Base de cálculo e prazo (arts. 303 e 305):** total das remunerações pagas ou creditadas a empregados (Lei 8.212, art. 22, I), **excluídas** as parcelas do **art. 28, § 9º, da Lei 8.212** (benefícios previdenciários exceto salário-maternidade, PAT *in natura*, férias indenizadas + dobra, vale-transporte, diárias, PLR legal, complementação de auxílio-doença extensiva a todos, vale-cultura, prêmios e abonos). Pagamento até o <mark>25º dia do mês subsequente</mark> (antecipa se não for dia útil).
-
-> [!quote]- Texto literal: MP 2.158-35/2001, arts. 13 e 13-A (Planalto, 13/12/2026)
-> Art. 13. A contribuição para o PIS/PASEP será determinada com base na folha de salários, à alíquota de um por cento, pelas seguintes entidades:
-> I - templos de qualquer culto; II - partidos políticos; III - instituições de educação e de assistência social a que se refere o art. 12 da Lei nº 9.532, de 10 de dezembro de 1997; IV - instituições de caráter filantrópico, recreativo, cultural, científico e as associações, a que se refere o art. 15 da Lei nº 9.532, de 1997; V - sindicatos, federações e confederações; VI - serviços sociais autônomos, criados ou autorizados por lei; VII - conselhos de fiscalização de profissões regulamentadas; VIII - fundações de direito privado e fundações públicas instituídas ou mantidas pelo Poder Público; IX - condomínios de proprietários de imóveis residenciais ou comerciais; e X - a Organização das Cooperativas Brasileiras - OCB e as Organizações Estaduais de Cooperativas previstas no art. 105 e seu § 1º da Lei nº 5.764, de 16 de dezembro de 1971.
-> Art. 13-A. São isentos da contribuição para o PIS/Pasep de que trata o art. 13 desta Medida Provisória a Academia Brasileira de Letras, a Associação Brasileira de Imprensa e o Instituto Histórico e Geográfico Brasileiro. (Incluído pela Lei nº 13.353, de 2016)
-
-> [!quote]- Texto literal: IN RFB 2.121/2022, arts. 8º, 300, 301, 303 e 305 (PDF 16, p. 74–78 — só pelo PDF)
-> Art. 8º Não são contribuintes da Contribuição para o PIS/Pasep incidente sobre a receita ou o faturamento as seguintes entidades (Medida Provisória nº 2.158-35, de 24 de agosto de 2001, art. 13): I - templos de qualquer culto; II - partidos políticos; III - instituições de educação e de assistência social a que se refere o art. 12 da Lei nº 9.532, de 10 de dezembro de 1997; IV - instituições de caráter filantrópico, recreativo, cultural, científico e as associações, a que se refere o art. 15 da Lei nº 9.532, de 1997; V - sindicatos, federações e confederações; VI - serviços sociais autônomos, criados ou autorizados por lei; VII - conselhos de fiscalização de profissões regulamentadas; VIII - fundações de direito privado e fundações públicas instituídas ou mantidas pelo Poder Público; IX - condomínios de proprietários de imóveis residenciais ou comerciais; e X - a Organização das Cooperativas Brasileiras (OCB) e as Organizações Estaduais de Cooperativas (...).
-> Art. 300. A Contribuição para o PIS/Pasep de que trata esta Parte tem como fato gerador a constituição da obrigação de pagar salários (Medida Provisória nº 2.158-35, de 2001, art. 13, caput).
-> Art. 301. (...) § 1º As sociedades cooperativas, nos meses em que fizerem uso de quaisquer das exclusões previstas nos arts. 316 a 322, além da Contribuição para o PIS/Pasep incidente sobre a receita, deverão também efetuar o pagamento da Contribuição para o PIS/Pasep incidente sobre a folha de salários (...). § 2º As entidades beneficentes certificadas (...) não sofrem incidência da contribuição a que se refere o caput (Constituição Federal, art. 195, § 7º).
-> Art. 303. A base de cálculo da Contribuição para o PIS/Pasep incidente sobre a folha de salários mensal das entidades relacionadas no art. 301 corresponde ao total das remunerações pagas ou creditadas a empregados nos termos do inciso I do art. 22 da Lei nº 8.212, de 1991, excluídos os valores de que trata o § 9º do art. 28 dessa Lei (...).
-> Art. 305. O pagamento da Contribuição para o PIS/Pasep incidente sobre a folha de salários deverá ser efetuado até o 25º (vigésimo quinto) dia do mês subsequente ao de ocorrência do fato gerador (...). Parágrafo único. Se o dia do vencimento a que se refere o caput não for dia útil, o pagamento deverá ser antecipado para o primeiro dia útil que o anteceder.
-
-> [!info]- Ponte
-> - [[#PIS e COFINS: contribuintes, entidades sem fins lucrativos e confronto PIS-folha × COFINS sobre receitas não próprias (Lei 10.833, art. 10, IV; IN RFB 2.121/2022, arts. 7º, 125 e 146)]]: como essas mesmas entidades se dividem na COFINS sobre receitas não próprias.
-> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q39]]: cobrou Senac, sindicato patronal e condomínio como contribuintes do PIS-folha (e não do PIS-receita).
-
-### PIS/PASEP sobre receitas governamentais: PJ de direito público interno, base, transferências e prazo (Lei 9.715/1998, arts. 2º, III, e 7º; IN RFB 2.121/2022, arts. 307 a 313)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Contribuintes (Lei 9.715/1998, art. 2º, III, conferido no Planalto em 13/12/2026; IN 2.121, arts. 308–309, só pelo PDF; p. 78–79):** **PJ de direito público interno** (União, Estados, DF, Territórios, Municípios, autarquias — inclusive associações públicas — e demais entidades públicas criadas por lei), obrigadas <mark>independentemente de ato de adesão</mark>. **Empresas públicas, sociedades de economia mista e subsidiárias ficam de fora** (pagam PIS/COFINS sobre a receita como PJ de direito privado).
-- **Fato gerador, alíquota e base (arts. 307 e 311, p. 78–80 e 89):** alíquota de <mark>1%</mark> sobre o montante mensal de: **(I)** **receitas correntes arrecadadas** e **(II)** **transferências correntes e de capital recebidas** de outras PJ de direito público interno. Prazo: **25º dia do mês subsequente** (antecipa se não for dia útil, art. 313).
-- **Corte das transferências (para evitar bitributação entre entes — art. 311, §§ 1º a 3º):**
-
-> [!quote]- Texto literal: Lei 9.715/1998, art. 2º, I e III (Planalto, 13/12/2026)
-> Art. 2º A contribuição para o PIS/PASEP será apurada mensalmente:
-> I - pelas pessoas jurídicas de direito privado e as que lhes são equiparadas pela legislação do imposto de renda, inclusive as empresas públicas e as sociedades de economia mista e suas subsidiárias, com base no faturamento do mês;
-> (...) III - pelas pessoas jurídicas de direito público interno, com base no valor mensal das receitas correntes arrecadadas e das transferências correntes e de capital recebidas.
-
-| Tipo de transferência | Na base de quem TRANSFERE (inciso I) | Na base de quem RECEBE (inciso II) |
-| --- | --- | --- |
-| **Constitucionais ou legais** (ex.: FPE, FPM, fundos contábeis) | <mark>Excluída</mark> | <mark>Incluída</mark> |
-| **Voluntárias / convênios / contratos de repasse / consórcios públicos** | <mark>Incluída</mark> | <mark>Excluída</mark> |
-| **União → autarquias federais** (recursos do Tesouro nos Orçamentos Fiscal/Seguridade) | Excluída | Excluída (art. 311, § 3º, I) |
-| **Estados/DF/Municípios → suas autarquias** | Incluída | Incluída (art. 311, § 3º, II) |
-
-> [!quote]- Texto literal: IN RFB 2.121/2022, arts. 307 a 309, 311 e 313 (PDF 16, p. 78–81 — só pelo PDF)
-> Art. 307. A Contribuição para o PIS/Pasep de que trata esta Parte tem como fato gerador (Lei nº 9.715, de 1998, art. 2º, inciso III): I - a arrecadação mensal de receitas correntes; e II - o recebimento mensal de recursos, a título de transferências correntes e de capital, oriundos de outras pessoas jurídicas de direito público interno.
-> Art. 308. São contribuintes da Contribuição para o PIS/Pasep as pessoas jurídicas de direito público interno (...). Parágrafo único. As pessoas jurídicas de direito público interno são obrigadas a contribuir independentemente de ato de adesão ao Programa de Integração Social (PIS) ou ao Programa de Formação do Patrimônio do Servidor Público (Pasep).
-> Art. 309. (...) Parágrafo único. Nos termos do § 1º do art. 7º, as empresas públicas, as sociedades de economia mista e suas subsidiárias são contribuintes da Contribuição para o PIS/Pasep e da Cofins incidentes sobre a receita (...), não se lhes aplicando as disposições desta Parte IV.
-> Art. 311. A base de cálculo da Contribuição para o PIS/Pasep de que trata o art. 307 é o montante mensal: I - das receitas correntes (...); II - das transferências correntes e de capital, ambas recebidas de outras pessoas jurídicas de direito público interno (...).
-> Art. 313. O pagamento da Contribuição para o PIS/Pasep incidente sobre as receitas governamentais deverá ser efetuado até o 25º (vigésimo quinto) dia do mês subsequente ao de ocorrência do fato gerador (...).
-
-> [!tip]- Lupa: quem paga o PASEP na transferência — o dono da decisão
-> **A ideia em uma frase:** se a transferência é **obrigatória** (constitucional/legal), quem paga o PASEP é quem **recebe**; se é **voluntária** (convênio/repasse), quem paga é quem **transfere**.
-> **O passo a passo:** (1) FPM/FPE (constitucional): a União **exclui** das receitas correntes e o Estado/Município **inclui** nas transferências recebidas; (2) convênio voluntário com objeto definido: o ente transferidor **mantém** na sua base e o recebedor **exclui**; (3) note a assimetria das autarquias: repasse do Tesouro da **União** à autarquia federal fica fora dos dois lados; repasse de Estado/Município à sua autarquia entra.
-> **O erro clássico:** achar que empresas públicas ou sociedades de economia mista pagam PASEP sobre receitas governamentais (elas pagam PIS/COFINS sobre a receita como PJ privada), ou incluir convênios recebidos na base do ente beneficiário.
-
-> [!info]- Ponte
-> - [[#PIS e COFINS: apuração mensal, prazo de recolhimento (25º dia) e dedução de retenções (Lei 10.833, art. 11; IN RFB 2.121/2022, arts. 113, 114 e 120)]]: mesmo vencimento no 25º dia do mês seguinte (antecipa se não útil).
-
-> [!example]- Cobrado em prova (PDF 16, p. 81–100)
-> - **QUADRIX 2025, CRF-MS; Instituto Consulplan 2025, TJ-RO; CESPE 2025, Delegado PF e ANM (p. 81–84 e 85–87):** PIS/COFINS são deduções da receita bruta; COFINS financia toda a **Seguridade Social** (não só a Previdência) e admite regimes cumulativo e não cumulativo; ICMS não entra na base; não há opção livre entre regimes; lucro presumido não desconta créditos; contribuição patronal sobre folha (art. 195, I, "a") só custeia benefícios do RGPS (CF, art. 167, XI); método da não cumulatividade de PIS/COFINS é **base sobre base** (errado chamá-lo de imposto sobre imposto — ⚠️ o comentário da CESPE/ANM inverte os rótulos "crédito financeiro" × "crédito físico", e o da Consulplan/TJ-RO afirma erroneamente que o PIS não incide sobre folha) → [[#PIS e COFINS: base constitucional, destino (art. 239), regimes, alíquotas e extinção pela CBS (CF, arts. 195 e 239; ADCT, art. 126)]], [[#PIS e COFINS: fato gerador, base de cálculo (faturamento × total das receitas) e Tema 69 do STF (Lei 10.833, art. 1º; DL 1.598, art. 12)]] e [[#PIS e COFINS: créditos no regime não cumulativo — regras gerais, vedações, ICMS pós-Lei 14.592/2023 e manutenção (Lei 10.833, arts. 3º, §§ 1º a 3º e 10, e 13; Lei 11.033, art. 17)]].
-> - **CESPE 2025, FUNPRESP-EXE; CESPE 2024, STJ (p. 85 e 87):** vendas canceladas e descontos incondicionais são **excluídos** da base da COFINS; em regra, tributos incidentes sobre a receita bruta integram a base, com as exceções legais (ICMS destacado/Tema 69, ICMS-ST e IPI industrial) → [[#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]].
-> - **FCC 2025, TRT-2; CESPE 2024, Pref. Mossoró (p. 89–90):** **cooperativas de crédito** ficam no regime **cumulativo** (gab. B, incorreta — mesmo no lucro real); lucro presumido = cumulativo e lucro real = não cumulativo (a CESPE inverteu); na importação de serviços, se o contratante reside no exterior, o contribuinte é o **beneficiário** no País → [[#PIS e COFINS: sujeição ao regime cumulativo × não cumulativo, exceções por sujeito e por receita e regime de caixa (Lei 10.833, art. 10; IN RFB 2.121/2022, arts. 122 a 126 e 145 a 147)]] e [[#PIS/PASEP-Importação e COFINS-Importação: incidência e créditos na importação (CF, art. 195, IV; Lei 10.865/2004; IN RFB 2.121/2022, arts. 216 a 234)]].
-> - **CESPE 2025, FUNPRESP-EXE (p. 88–89):** PJ de direito público interno apura PIS/PASEP mensalmente (1%) sobre receitas correntes arrecadadas e transferências correntes/capital recebidas (Certo — ⚠️ o comentário cita convênios como transferência recebida incluída, contrariando o art. 311, § 2º, II, da IN 2.121, que os exclui no recebedor) → [[#PIS/PASEP sobre receitas governamentais: PJ de direito público interno, base, transferências e prazo (Lei 9.715/1998, arts. 2º, III, e 7º; IN RFB 2.121/2022, arts. 307 a 313)]].
-> - **CESPE 2025, EMBRAPA; CESPE 2024, Pref. Mossoró (p. 84–85 e 87–88):** retenção CSRF na fonte = **4,65%** (1% CSLL + 3% COFINS + 0,65% PIS, Lei 10.833, art. 31); optantes do Simples Nacional não retêm e não sofrem retenção se apresentarem declaração assinada → [[#PIS e COFINS: apuração mensal, prazo de recolhimento (25º dia) e dedução de retenções (Lei 10.833, art. 11; IN RFB 2.121/2022, arts. 113, 114 e 120)]] e [[#IRRF: retenções na fonte]].
-> - **Inéditas LDI 2026 (19 itens, p. 91–100):** arbitrado e presumido = cumulativo; real = não cumulativo; apuração **mensal** (não anual com estimativas); cooperativas de crédito = cumulativo; **corretoras de seguro** = fora do cumulativo obrigatório; **templos** pagam PIS sobre folha (não faturamento); vendas canceladas e ICMS destacado excluem-se da base (⚠️ comentário da `4001357345` troca inciso para `26, I` e escreve o oposto do gabarito); sem crédito em mão de obra PF e em aquisições não tributadas; crédito não usado segue aos meses seguintes, **sem atualização monetária**; vale para **serviços** contratados de PJ no País; estorno em furto/roubo/sinistro; combustíveis/lubrificantes como insumos; PJ privada e estatais/subsidiárias são contribuintes. ⚠️ *Gabarito errado no PDF (`4001357379`, p. 99–100):* o enunciado afirma que a receita bruta "não compreende" operações de conta alheia e o PDF marcou Certo, mas pelo DL 1.598, art. 12, III, compreende (o correto é **Errado**). *(O PDF 16 não trouxe questões da FGV.)*
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q39 (gab. A · oficial)
-> **Trecho usado:** [[#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] e [[#PIS e COFINS: contribuintes, entidades sem fins lucrativos e confronto PIS-folha × COFINS sobre receitas não próprias (Lei 10.833, art. 10, IV; IN RFB 2.121/2022, arts. 7º, 125 e 146)]] (MP 2.158-35, art. 13, V, VI e IX: sindicatos, serviços sociais autônomos e condomínios pagam PIS sobre a folha, não sobre a receita)
-> **Como cobrou:** classificação S/N — avaliar se (1) Senac, (2) Sindicato dos Empregadores da Construção Civil e (3) Condomínio de imóveis comerciais são contribuintes do PIS/Pasep sobre receita/faturamento nas atividades típicas; a certa é "(A) 1 – N; 2 – N; 3 – N."
-> **A armadilha:** misturar a regra de **imunidade a impostos** (em que sindicato patronal, Sistema S e condomínio não são imunes — e que na COFINS sobre receitas não próprias separa o art. 125 do art. 146) com a sujeição ao **PIS-folha**, em que os três estão expressamente no rol do art. 13 da MP 2.158-35.
-> **Lastro:** PDF 16, p. 21–22 e 74–76 · MP 2.158-35/2001, art. 13 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q39]]
 
 ## IRRF: retenções na fonte
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
@@ -8601,6 +5356,777 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > [!info]- Ponte
 > - [[#IRRF de pessoas jurídicas: escrituração e alíquotas específicas (1%, 1,5% e órgãos federais) (RIR/2018, arts. 284, 714, 716, 718 a 720 e 723)]]: o art. 720 que o art. 721 estende às estatais federais.
 
+## CSLL
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
+- Ficha RFB/FGV (`fichado`): [[08 - CIDE-Combustíveis e CSLL]]
+
+### CSLL: base constitucional, princípios, contribuintes e imunidades (CF, art. 195, I, c, §§ 6º e 7º; Lei 7.689/1988, arts. 1º, 4º e 6º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base constitucional (p. 10–11):** contribuição social **do empregador, da empresa e da entidade equiparada** sobre o <mark>lucro</mark> (CF, art. 195, I, "c"), destinada à **seguridade social** (Lei 7.689, art. 1º). Não é imposto: fato gerador, base e contribuintes vêm em **lei ordinária**.
+- **Princípios (p. 11):**
+
+| Princípio | CSLL |
+| --- | --- |
+| Legalidade | **aplica-se** |
+| Anterioridade anual | <mark>excepcionada</mark> (CF, art. 195, § 6º) |
+| Noventena | **aplica-se** (90 dias da lei que institui ou modifica) |
+| Irretroatividade | **aplica-se** |
+
+- **Contribuintes (Lei 7.689, art. 4º):** as PJ **estabelecidas no País** e as **equiparadas** pela legislação tributária, <mark>ressalvados os templos de qualquer culto</mark> (CF, art. 150, VI, "b", na forma restritiva do § 4º; redação da Lei 14.057/2020). O parágrafo único declara **nulas** as autuações que descumprirem essa ressalva.
+- ⚠️ **Divergência do PDF (p. 11–12):** o PDF transcreve o art. 4º sem a ressalva dos templos e diz que as imunidades do art. 150, VI, "referem-se a impostos". Isso continua certo para a **imunidade**, mas a **Lei 7.689** exclui os templos da CSLL por **opção do legislador**, desde 2020.
+- **Imunidade própria (CF, art. 195, § 7º; LC 187/2021, arts. 2º a 4º):** <mark>entidades beneficentes certificadas</mark> que atuam na **saúde, educação ou assistência social** e cumprem os requisitos cumulativos do art. 3º da LC 187 (Planalto, conferido em 07/12/2026).
+- **Casos que a banca troca (p. 11):** a **APE** (associação de poupança e empréstimo) é **isenta do IR**, mas <mark>contribuinte da CSLL</mark>; a **EFPC** (entidade fechada de previdência complementar) é isenta da CSLL (e do IRPJ) relativamente aos fatos geradores ocorridos a partir de **1º/1/2002** (Lei 10.426/2002, art. 5º).
+- **Administração (art. 6º):** a **Receita Federal**; aplica-se, no que couber, a legislação do IR (administração, lançamento, consulta, cobrança, penalidades, garantias e processo).
+
+> [!quote]- Texto literal: Lei 7.689/1988, arts. 1º, 4º e 6º; Lei 10.426/2002, art. 5º (Planalto, vigente)
+> **Lei 7.689**
+> Art. 1º Fica instituída contribuição social sobre o lucro das pessoas jurídicas, destinada ao financiamento da seguridade social.
+> Art. 4º São contribuintes as pessoas jurídicas estabelecidas no País e as que lhe são equiparadas pela legislação tributária, ressalvadas as vedadas na alínea 'b' do inciso VI do caput do art. 150 da Constituição Federal, na forma restritiva prevista no § 4º do mesmo artigo. (Redação dada pela Lei nº 14.057, de 2020)
+> Parágrafo único. Conforme previsto nos arts. 106 e 110 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), passam a ser consideradas nulas as autuações feitas em descumprimento do previsto no caput deste artigo, em desrespeito ao disposto na alínea 'b' do inciso VI do caput do art. 150 da Constituição Federal, na forma restritiva prevista no § 4º do mesmo artigo. (Incluído pela Lei nº 14.057, de 2020)
+> Art. 6º A administração e fiscalização da contribuição social de que trata esta lei compete à Secretaria da Receita Federal.
+> Parágrafo único. Aplicam-se à contribuição social, no que couber, as disposições da legislação do imposto de renda referente à administração, ao lançamento, à consulta, à cobrança, às penalidades, às garantias e ao processo administrativo.
+>
+> **Lei 10.426/2002**
+> Art. 5º As entidades fechadas de previdência complementar ficam isentas da Contribuição Social sobre o Lucro Líquido (CSLL), relativamente aos fatos geradores ocorridos a partir de 1º de janeiro de 2002.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: a imunidade dos templos (art. 150, VI, "b") e a das beneficentes (art. 195, § 7º).
+> - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: o art. 195, I, e a noventena do § 6º.
+
+### CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
+
+- **Indedutibilidade (Lei 9.316, art. 1º, p. 12 e 14):** a CSLL <mark>não pode ser deduzida</mark> nem na apuração do **lucro real** nem na **sua própria base**. Se foi lançada como custo ou despesa, deve ser **adicionada** ao lucro líquido.
+- **STF (RE 582.525, Pleno, 2013, p. 12):** é <mark>constitucional</mark> a vedação: o valor pago de CSLL continua sendo parte do lucro, mesmo usado para pagar tributo. Não fere o conceito de renda, a reserva de lei complementar, a capacidade contributiva nem a anterioridade. (A Q36 da AFRFB 2023 cobrou esse ponto.)
+- **Regras comuns (Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28; p. 12–13):** <mark class="prova" style="background:rgba(0,170,170,0.28)">à CSLL se aplicam as normas de **apuração e pagamento** do IRPJ, mantidas a **base e as alíquotas próprias**</mark>. Por isso: apuração trimestral ou anual com estimativas; **omissão de receita** apurada no lançamento entra nas duas bases (Lei 9.430, art. 24); **preço de transferência** (Lei 14.596/2023) e **lucros de controladas no exterior** (Lei 12.973/2014) alcançam as duas bases.
+- ⚠️ **Prejuízo fiscal** é do IRPJ; **base negativa** é da CSLL. Cada saldo tem controle e compensação próprios.
+
+> [!quote]- Texto literal: Lei 9.316/1996, art. 1º; Lei 8.981/1995, art. 57, caput (Planalto, vigente)
+> **Lei 9.316/1996**
+> Art. 1º O valor da contribuição social sobre o lucro líquido não poderá ser deduzido para efeito de determinação do lucro real, nem de sua própria base de cálculo.
+> Parágrafo único. Os valores da contribuição social a que se refere este artigo, registrados como custo ou despesa, deverão ser adicionados ao lucro líquido do respectivo período de apuração para efeito de determinação do lucro real e de sua própria base de cálculo.
+>
+> **Lei 8.981/1995**
+> Art. 57. Aplicam-se à Contribuição Social sobre o Lucro (Lei nº 7.689, de 1988) as mesmas normas de apuração e de pagamento estabelecidas para o imposto de renda das pessoas jurídicas, inclusive no que se refere ao disposto no art. 38, mantidas a base de cálculo e as alíquotas previstas na legislação em vigor, com as alterações introduzidas por esta Lei. (Redação dada pela Lei nº 9.065, de 1995)
+
+> [!info]- Ponte
+> - [[#IRPJ: lucro real — lucro líquido, adições e exclusões (RIR/2018, arts. 258 a 261)]]: a CSLL contabilizada como despesa é uma **adição** do lucro real.
+> - [[P2 - Direito Tributário#Ajustes do lucro líquido — adições e exclusões (arts. 260 e 261)]]: onde a Q36 está ligada hoje.
+> - [[#IRPJ: lucros de controladas no exterior — competência, consolidação, prejuízos e equiparação (Lei 12.973/2014, arts. 76 a 80 e 83; RIR/2018, arts. 447 a 451 e 454)]]: regra que vale para as duas bases.
+
+**Vedação à compensação de base negativa da CSLL (Lei 8.981/1995, art. 57 c/c DL 2.341/1987, art. 32):** por força da extensão das normas de apuração do IRPJ à CSLL, a PJ **não pode compensar sua própria base de cálculo negativa** se, entre a apuração e a compensação, ocorrerem <mark style="background:#fff88f">cumulativamente modificação do controle societário e do ramo de atividade</mark>.
+
+> [!quote]- Texto literal: Decreto-Lei 2.341/1987, art. 32 (Planalto, baixado 2026-12-17)
+> **Art. 32.** A pessoa jurídica não poderá compensar seus próprios prejuízos fiscais, se entre a data da apuração e da compensação houver ocorrido, cumulativamente, modificação de seu controle societário e do ramo de atividade.
+
+> [!info]- Ponte
+> [[P2 - Legislação Tributária Federal#IRPJ: compensação de prejuízos fiscais — trava de 30%, não operacionais e atividade rural (RIR/2018, arts. 579 a 585)]] (mesma trava no art. 584 do RIR/2018)
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q54 (gab. D · oficial)
+> **Trecho usado:** "à CSLL se aplicam as normas de apuração e pagamento do IRPJ, mantidas a base e as alíquotas próprias"
+> **Como cobrou:** conceito — Lei 8.981/95 art. 57 c/c DL 2.341/87 art. 32: vedada compensação de base negativa de CSLL se mudarem controle e ramo cumulativamente
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q54]]
+
+> [!tip]- Lupa de prova: Regras comuns IRPJ ↔ CSLL na FGV RFB 2023
+> **O padrão:** as duas provas da RFB de 2023 cobraram a CSLL por ângulos diferentes: indedutibilidade na base do IRPJ (AFRFB Q36) e regras comuns com trava de base negativa (ATRFB Q54; padrão de 1 prova, não confirmado).
+> **A armadilha:** Permitir regimes distintos (real para IRPJ e presumido para CSLL) ou esquecer que mudança cumulativa de controle e ramo bloqueia a base negativa.
+> **Como resolver:** Art. 57 da Lei 8.981/95 aplica à CSLL as normas de apuração do IRPJ (inclusive a vedação do art. 584 do RIR/2018).
+
+### CSLL: base de cálculo — lucro real, base negativa, presumido e arbitrado (Lei 7.689/1988, art. 2º; Lei 9.065/1995, arts. 15 e 16; Lei 9.249/1995, art. 20; LC 224/2025; LC 239/2026)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base geral (Lei 7.689, art. 2º):** o <mark>resultado do exercício antes da provisão para o imposto de renda</mark>, ajustado por adições e exclusões. No regime do lucro real, a base é o lucro líquido antes da provisão do IR, ajustado e, se for o caso, reduzido pela compensação da base negativa (p. 13).
+- **Base negativa (Lei 9.065/1995, arts. 15 e 16, p. 13):** compensável com os resultados seguintes, <mark>até 30% do resultado ajustado</mark> (art. 16; o art. 15 fixa a mesma trava para o prejuízo fiscal do IRPJ), desde que mantidos os livros e documentos comprobatórios (parágrafo único). *Exemplo do PDF:* resultado ajustado de R$ 100.000 e base negativa de R$ 50.000 → compensa R$ 30.000 e paga sobre R$ 70.000.
+  - ⚠️ **Fora do PDF — resseguradoras locais (Lei 15.525/2026, arts. 5º e 6º, I):** a partir de <mark>1º/1/2027</mark>, a trava de 30% (Lei 8.981, arts. 42 e 58; Lei 9.065, arts. 15 e 16) **não se aplica** aos prejuízos fiscais e bases negativas da CSLL das sociedades resseguradoras locais (LC 126/2007, art. 4º, I) não integralmente compensados no prazo de **3 anos** da apuração (inclusive saldos anteriores ainda não compensados).
+- **Resultado presumido (Lei 9.249, art. 20, p. 14):** percentual sobre a receita bruta (deduzidas devoluções, vendas canceladas e descontos incondicionais), mais ganhos de capital, rendimentos financeiros e demais receitas fora da presunção (Lei 9.430, art. 29):
+  - **12%**: <mark>demais receitas</mark> (comércio, indústria);
+  - **32%**: atividades do art. 15, § 1º, III, da Lei 9.249 (serviços em geral, com as exceções legais);
+  - **38,4%**: Empresa Simples de Crédito (art. 15, § 1º, IV).
+- ⚠️ No comércio, o IRPJ presume **8%** e a CSLL **12%**. *Exemplo do PDF:* receita de R$ 100.000 no trimestre → R$ 8.000 de base do IRPJ e R$ 12.000 da CSLL.
+- **Acréscimo da LC 224/2025 (art. 4º, §§ 4º, VII, e 5º, p. 14):** os percentuais sobem <mark>10%</mark> só sobre a **receita que passar de R$ 5 milhões no ano** (comércio: 12% vira 13,2% no excedente). Para a CSLL, **desde 1º/4/2026** (o PDF fala do 2º trimestre; o limite proporcional de 2026 é de R$ 3.750.000 para os três trimestres alcançados).
+- ⚠️ **Fora do PDF: LC 239/2026** (24/11/2026). O acréscimo passa a **20%** (12% vira 14,4% no excedente). Pelo art. 15, I, para os tributos sujeitos à noventena do **art. 195, § 6º**, vale a partir do 1º dia do 4º mês após a publicação: <mark>1º/3/2027 para a CSLL</mark> (no IRPJ, 1º/1/2027). Logo, a CSLL tem **10%** de 1º/4/2026 a 28/2/2027 e **20%** a partir de 1º/3/2027.
+- **Arbitramento (p. 14):** com receita conhecida, os mesmos percentuais do art. 20 mais os acréscimos legais. O acréscimo de 20% do arbitramento do IRPJ é **só do IRPJ** (Lei 9.249, art. 16).
+- **Sem escrituração (Lei 7.689, art. 2º, § 2º, fora do PDF):** a PJ desobrigada de escrituração contábil tem base de <mark>10% da receita bruta</mark> do ano.
+
+> [!quote]- Texto literal: Lei 7.689, art. 2º, caput e § 2º; Lei 9.065/1995, art. 16; Lei 9.249/1995, art. 20; LC 239/2026, art. 15 (Planalto, vigente)
+> **Lei 7.689, art. 2º** A base de cálculo da contribuição é o valor do resultado do exercício, antes da provisão para o imposto de renda.
+> (...)
+> § 2º No caso de pessoa jurídica desobrigada de escrituração contábil, a base de cálculo da contribuição corresponderá a dez por cento da receita bruta auferida no período de 1º janeiro a 31 de dezembro de cada ano, ressalvado o disposto na alínea b do parágrafo anterior.
+>
+> **Lei 9.065/1995, art. 16.** A base de cálculo da contribuição social sobre o lucro, quando negativa, apurada a partir do encerramento do ano-calendário de 1995, poderá ser compensada, cumulativamente com a base de cálculo negativa apurada até 31 de dezembro de 1994, com o resultado do período de apuração ajustado pelas adições e exclusões previstas na legislação da referida contribuição social, determinado em anos-calendário subseqüentes, observado o limite máximo de redução de trinta por cento, previsto no art. 58 da Lei nº 8.981, de 1995.
+> Parágrafo único. O disposto neste artigo somente se aplica às pessoas jurídicas que mantiverem os livros e documentos, exigidos pela legislação fiscal, comprobatórios da base de cálculo negativa utilizada para a compensação.
+>
+> **Lei 9.249, art. 20.** A base de cálculo da Contribuição Social sobre o Lucro Líquido (CSLL) devida pelas pessoas jurídicas que efetuarem o pagamento mensal ou trimestral a que se referem os arts. 2º, 25 e 27 da Lei nº 9.430, de 27 de dezembro de 1996, corresponderá aos seguintes percentuais aplicados sobre a receita bruta definida pelo art. 12 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977, auferida no período, deduzida das devoluções, das vendas canceladas e dos descontos incondicionais concedidos: (Redação dada pela Lei Complementar nº 167, de 2019)
+> I - 32% (trinta e dois por cento) para a receita bruta decorrente das atividades previstas no inciso III do § 1º do art. 15 desta Lei;
+> II - 38,4% (trinta e oito inteiros e quatro décimos por cento) para a receita bruta decorrente das atividades previstas no inciso IV do § 1º do art. 15 desta Lei; e
+> III - 12% (doze por cento) para as demais receitas brutas.
+> (...)
+> § 2º O percentual de que trata o caput deste artigo também será aplicado sobre a receita financeira de que trata o § 4º do art. 15 desta Lei.
+>
+> **LC 239/2026, art. 15.** Esta Lei Complementar entra em vigor na data de sua publicação e produzirá efeitos, em relação ao disposto nos arts. 4º:
+> I – a partir do primeiro dia do quarto mês subsequente ao de sua publicação, para os tributos que estejam sujeitos ao disposto na alínea "c" do inciso III do caput do art. 150 ou no § 6º do art. 195 da Constituição Federal; e
+> II – a partir de 1º de janeiro de 2027, em relação aos demais tributos.
+
+> [!tip]- Lupa: por que a LC 239 chega à CSLL dois meses depois do IRPJ
+> **A ideia em uma frase:** o IRPJ não respeita a noventena; a CSLL respeita.
+> **O passo a passo:** (1) a LC 239 saiu em 24/11/2026; (2) o IRPJ é exceção à noventena (CF, art. 150, § 1º), então vale a regra do inciso II: 1º/1/2027; (3) a CSLL segue a noventena do art. 195, § 6º, então vale o inciso I: 1º dia do 4º mês seguinte (dezembro, janeiro, fevereiro, **março**) = 1º/3/2027; (4) até lá, a CSLL fica com os 10% da LC 224.
+> **O erro clássico:** aplicar à CSLL a data do IRPJ, ou esquecer que o acréscimo pega só o **excedente** de R$ 5 milhões.
+
+> [!info]- Ponte
+> - [[#IRPJ: compensação de prejuízos fiscais — trava de 30%, não operacionais e atividade rural (RIR/2018, arts. 579 a 585)]]: a mesma trava de 30% no IRPJ.
+> - [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]]: os percentuais do IRPJ, o limite de R$ 5 milhões e o aviso da LC 239.
+> - [[#IRPJ: lucro real — lucro líquido, adições e exclusões (RIR/2018, arts. 258 a 261)]]: **Tema 962/STF (`RE 1.063.187`)** — inconstitucional a incidência de IRPJ e CSLL sobre a taxa Selic recebida em repetição de indébito tributário.
+
+### CSLL: ajustes legais do resultado, eventos societários e disciplina da Lei 9.430 (Lei 7.689/1988, arts. 2º, § 1º, e 5º, § 2º; Lei 9.430/1996, arts. 28 a 30)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Eventos societários e encerramento (Lei 7.689, art. 2º, § 1º, "b", e art. 5º, § 2º — só pela lei):** na **incorporação, fusão, cisão ou encerramento de atividades**, a base de cálculo é o resultado apurado no **respectivo balanço**, com pagamento até o <mark>último dia útil do mês subsequente</mark> ao evento.
+- **Ajustes expressos do resultado comercial (Lei 7.689, art. 2º, § 1º, "c"):**
+
+| Ajuste | Itens expressos no art. 2º, § 1º, "c" |
+| --- | --- |
+| **Adições (1 a 3)** | (1) resultado **negativo** do MEP; (2) baixa de **reserva de reavaliação** não computada no resultado; (3) **provisões não dedutíveis** do lucro real, <mark>exceto a provisão para o IR</mark> |
+| **Exclusões (4 a 6)** | (4) resultado **positivo** do MEP; (5) **lucros e dividendos** de participações em PJ domiciliadas no Brasil computados como receita (redação Lei 12.973/2014); (6) baixa de provisões anteriormente adicionadas pelo item 3 |
+
+- **Extensão das normas do IRPJ (Lei 9.430/1996, art. 28):** aplicam-se à apuração da base e ao pagamento da CSLL as normas vigentes e as correspondentes aos **arts. 1º a 3º, 5º a 14, 17 a 24-B, 26, 55 e 71** da Lei 9.430.
+- **Presumido, arbitrado e sem escrituração (Lei 9.430, art. 29):** base = **(I)** percentuais do art. 20 da Lei 9.249 + **(II)** ganhos de capital, rendimentos e ganhos líquidos de aplicações financeiras, demais receitas e resultados positivos fora do inciso I, com os respectivos valores do <mark>ajuste a valor presente</mark> (Lei 6.404, art. 183, VIII — redação Lei 12.973/2014).
+- **Pagamento mensal estimado (Lei 9.430, art. 30):** a PJ que opta pela estimativa mensal do IRPJ (art. 2º) fica **automaticamente** sujeita à estimativa mensal da CSLL, calculada pela alíquota sobre a base do art. 29.
+- **Contexto histórico da Lei 7.689:** os arts. 5º (caput, §§ 1º e 3º–5º, em OTN/cruzados) e 7º–11 contêm normas transitórias/históricas de 1988–1989; o **art. 8º** (que mandava cobrar já sobre o lucro encerrado em 31/12/1988) teve a execução suspensa pela **Resolução SF 11/1995** (ADI 15).
+
+> [!quote]- Texto literal: Lei 7.689/1988, arts. 2º, § 1º, e 5º, § 2º; Lei 9.430/1996, arts. 28 a 30 (Planalto, vigente)
+> **Lei 7.689, art. 2º** (...)
+> § 1º Para efeito do disposto neste artigo:
+> a) será considerado o resultado do período-base encerrado em 31 de dezembro de cada ano;
+> b) no caso de incorporação, fusão, cisão ou encerramento de atividades, a base de cálculo é o resultado apurado no respectivo balanço;
+> c ) o resultado do período-base, apurado com observância da legislação comercial, será ajustado pela: (Redação dada pela Lei nº 8.034, de 1990)
+> 1 - adição do resultado negativo da avaliação de investimentos pelo valor de patrimônio líquido; (Redação dada pela Lei nº 8.034, de 1990)
+> 2 - adição do valor de reserva de reavaliação, baixada durante o período-base, cuja contrapartida não tenha sido computada no resultado do período-base; (Redação dada pela Lei nº 8.034, de 1990)
+> 3 - adição do valor das provisões não dedutíveis da determinação do lucro real, exceto a provisão para o Imposto de Renda; (Redação dada pela Lei nº 8.034, de 1990)
+> 4 - exclusão do resultado positivo da avaliação de investimentos pelo valor de patrimônio líquido; (Redação dada pela Lei nº 8.034, de 1990)
+> 5 - exclusão dos lucros e dividendos derivados de participações societárias em pessoas jurídicas domiciliadas no Brasil que tenham sido computados como receita; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> 6 - exclusão do valor, corrigido monetariamente, das provisões adicionadas na forma do item 3, que tenham sido baixadas no curso de período-base. (Incluído pela Lei nº 8.034, de 1990)
+> **Art. 5º** (...)
+> § 2º No caso do art. 2º, § 1º, alínea b, a contribuição social deverá ser paga até o último dia útil do mês subseqüente ao da incorporação, fusão, cisão ou encerramento de atividades.
+> 
+> **Lei 9.430**
+> Art. 28. Aplicam-se à apuração da base de cálculo e ao pagamento da contribuição social sobre o lucro líquido as normas da legislação vigente e as correspondentes aos arts. 1o a 3o, 5o a 14, 17 a 24-B, 26, 55 e 71. (Redação dada pela Lei nº 12.715, de 2012)
+> Art. 29. A base de cálculo da contribuição social sobre o lucro líquido, devida pelas pessoas jurídicas tributadas com base no lucro presumido ou arbitrado e pelas demais empresas dispensadas de escrituração contábil, corresponderá à soma dos valores:
+> I - de que trata o art. 20 da Lei nº 9.249, de 26 de dezembro de 1995;
+> II - os ganhos de capital, os rendimentos e ganhos líquidos auferidos em aplicações financeiras, as demais receitas, os resultados positivos decorrentes de receitas não abrangidas pela inciso I do caput, com os respectivos valores decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, e demais valores determinados nesta Lei, auferidos naquele mesmo período. (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> Art. 30. A pessoa jurídica que houver optado pela pagamento do imposto de renda na forma do art. 2º fica, também, sujeita ao pagamento mensal da contribuição social sobre o lucro líquido, determinada mediante a aplicação da alíquota a que estiver sujeita sobre a base de cálculo apurada na forma dos incisos I e II do artigo anterior.
+
+> [!tip]- Lupa: por que a provisão do IR fica fora da adição do item 3
+> **A ideia em uma frase:** você só adiciona o que já reduziu o lucro de partida; a base da CSLL já começa **antes** da provisão do IR.
+> **O passo a passo:** (1) o caput do art. 2º parte do resultado **antes da provisão para o IR**; (2) outras provisões não dedutíveis do lucro real (que já baixaram o lucro contábil) precisam ser somadas de volta (item 3); (3) se você também adicionasse a provisão do IR, estaria somando algo que nunca foi subtraído (*exemplo ilustrativo (sem lastro):* LAIR de R$ 200 mil e provisão não dedutível de R$ 20 mil já lançada como despesa → parte de R$ 200 mil e soma só os R$ 20 mil = R$ 220 mil; a provisão de IR não entra na conta). (4) Quando a provisão adicionada é revertida/baixada depois, exclui-se pelo item 6.
+> **O erro clássico:** achar que o item 3 torna a provisão do IR "dedutível" da CSLL, ou confundir com a **própria CSLL** (que é indedutível do IRPJ e de si mesma pela Lei 9.316, art. 1º).
+
+> [!info]- Ponte
+> - [[#CSLL: base de cálculo — lucro real, base negativa, presumido e arbitrado (Lei 7.689/1988, art. 2º; Lei 9.065/1995, arts. 15 e 16; Lei 9.249/1995, art. 20; LC 224/2025; LC 239/2026)]]: o caput do art. 2º, os percentuais do art. 20 da Lei 9.249 e o acréscimo das LCs 224 e 239.
+> - [[#IRPJ: investimentos avaliados pelo MEP — desdobramento do custo, ajustes e baixa (RIR/2018, arts. 420 a 426 e 507 a 509)]]: o mesmo tratamento neutro do resultado de MEP no IRPJ.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q36 (gab. D · oficial)
+> **Trecho usado:** [[#CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)]] (Lei 9.316, art. 1º, e STF RE 582.525: a CSLL não perde a natureza de parcela do lucro por ser usada para pagar tributo)
+> **Como cobrou:** caso + jurisprudência — sociedade no lucro real questiona judicialmente a indedutibilidade da CSLL na base do IRPJ; a certa é "(D) é devida, pois o valor pago a título de CSLL, pela circunstância de ser utilizado para solver obrigação tributária, não perde a característica de corresponder à parte dos lucros ou da renda do contribuinte."
+> **A armadilha:** (A), (B) e (C) reproduzem as teses rejeitadas pelo STF no RE 582.525 (reserva de LC, capacidade contributiva e conceito constitucional de renda); (E) inventa lacuna legal, mas há vedação expressa na Lei 9.316/1996, art. 1º (e RIR/2018, art. 352, § 6º → [[#IRPJ: provisões, perdas no recebimento de créditos, tributos e multas (RIR/2018, arts. 339 a 352)]]).
+> **Lastro:** PDF 15, p. 12 e 14 · Lei 9.316/1996, art. 1º · RE 582.525 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q36]]
+
+### CSLL: alíquotas, adicional, apuração e deduções (Lei 7.689/1988, art. 3º; LC 105/2001, art. 1º, § 1º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra (art. 3º, III):** <mark>9%</mark> para as demais pessoas jurídicas.
+- **Instituições financeiras e seguradoras (art. 3º, redação da LC 224/2025, p. 14–15):** a lei se refere aos incisos do art. 1º, § 1º, da **LC 105/2001**:
+
+| Alíquota | Quem (art. 3º) |
+| --- | --- |
+| **20%** (II-A); ⚠️ **25% a partir de 1º/4/2027** (Lei 15.588/2026, arts. 16 e 40, I) | **bancos** de qualquer espécie (LC 105, inciso I). Em 21/03/2027 ainda valem os 20% |
+| **15%** (I) | **seguros privados**; distribuidoras de valores mobiliários (II); corretoras de câmbio e de valores mobiliários (III); crédito imobiliário (V); <mark>administradoras de cartão de crédito</mark> (VI); arrendamento mercantil (VII); cooperativas de crédito (IX); APE (X) |
+| **12% até 31/12/2027 → 15% a partir de 1º/1/2028** (II-B) | **instituições de pagamento**; mercado de balcão organizado (VIII); bolsas (XI); liquidação e compensação (XII); outras definidas pelo CMN (XIII) |
+| **17,5% até 31/12/2027 → 20% a partir de 1º/1/2028** (II-C) | **sociedades de crédito, financiamento e investimentos** (IV) e **capitalização** |
+| **9%** (V) | **resseguradoras locais** (LC 126/2007, art. 4º, I), incluído pela Lei 15.525/2026 (<mark>efeitos a partir de 1º/1/2027</mark>) |
+| **9%** (III) | demais PJ |
+
+- ⚠️ **Fora do PDF:** o PDF (p. 14–15) traz as alíquotas "desde 1º/4/2026", mas **não** os degraus de **2028** (II-B e II-C) nem a **resseguradora local** a 9% (**Lei 15.525/2026**, DOU 29/09/2026, art. 6º: vigência na publicação; **efeitos em 1º/1/2027** para a CSLL de 9% [art. 2º] e flexibilização da trava de 30% após 3 anos [art. 5º]; **efeitos em 1º/1/2030** para o afastamento do adicional de IRPJ [arts. 3º e 4º]).
+- **STF — ADI 5485 (constitucionalidade das alíquotas diferenciadas):** julgada **improcedente por unanimidade** (Plenário, 16/06/2020, Rel. Min. Luiz Fux; DJe 06/07/2020; <mark>trânsito em julgado em 11/08/2020</mark>). As alíquotas diferenciadas de CSLL para seguros/resseguros/financeiras (Lei 13.169/2015, conversão da MP 675/2015) são constitucionais: o **art. 195, § 9º, da CF** autoriza graduação por **atividade econômica**, sem violação à isonomia, capacidade contributiva, livre concorrência, não confisco ou ao **art. 246 da CF** (alterar alíquota por MP não equivale a regulamentar o § 9º).
+- **Adicional da CSLL — Regras GloBE (Lei 15.079/2024, arts. 1º, 2º, 4º e 43):** não é o "adicional de 10%" do IRPJ. Institui <mark>tributação mínima efetiva de 15%</mark> (mantida a destinação da CSLL) em adaptação às **Regras GloBE** (OCDE/G20), aplicável a entidades constituintes de grupos multinacionais com receitas anuais de **€ 750.000.000,00 ou mais** nas demonstrações consolidadas da Entidade Investidora Final em pelo menos **2 dos 4 anos fiscais** imediatamente anteriores (art. 4º). Produz efeitos a partir de **1º/1/2025** para o Adicional da CSLL (art. 43, II; os arts. 38 a 40 e 42, que alteram as Leis 9.430/1996 e 12.973/2014, desde a publicação em 27/12/2024).
+- **Apuração (p. 15):** trimestral (31/3, 30/6, 30/9, 31/12) ou **anual com estimativas mensais** e ajuste em 31/12 (Lei 9.430, arts. 1º a 3º e 28); na estimativa, usam-se os percentuais do art. 20 da Lei 9.249.
+- **Deduções do saldo a pagar (p. 15):** a **CSLL retida na fonte** sobre receitas que entraram na base, que é **antecipação** do devido (Lei 10.833, arts. 30 e 36, conferidos no Planalto em 13/12/2026); e, na apuração anual, as **estimativas** pagas.
+  - ⚠️ **Bônus de adimplência fiscal: <mark style="background:rgba(255,0,0,0.25)">revogado</mark>.** O PDF ainda o lista como dedução. A base era a **Lei 10.637/2002, art. 38** (1% da base de cálculo da CSLL do lucro presumido, para PJ do lucro real ou presumido sem lançamento de ofício, débito suspenso e outras ocorrências nos últimos 5 anos), revogado pelo **art. 56 da LC 225/2026** (Código de Defesa do Contribuinte, DOU de 9/1/2026), em vigor na publicação (art. 58, II). Questão anterior a 2026 que cite o bônus traz regra revogada. O PDF cita como base a MP 2.158-35/2001, art. 38, que trata de outra coisa (multas dos equipamentos contadores de produção).
+
+> [!quote]- Texto literal: Lei 10.833/2003, arts. 30, caput, e 36; LC 225/2026, arts. 56 e 58 (Planalto, 13/12/2026)
+> **Lei 10.833**, Art. 30. Os pagamentos efetuados pelas pessoas jurídicas a outras pessoas jurídicas de direito privado, pela prestação de serviços de limpeza, conservação, manutenção, segurança, vigilância, transporte de valores e locação de mão-de-obra, pela prestação de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, bem como pela remuneração de serviços profissionais, estão sujeitos a retenção na fonte da Contribuição Social sobre o Lucro Líquido - CSLL, da COFINS e da contribuição para o PIS/PASEP.
+> Art. 36. Os valores retidos na forma dos arts. 30, 33 e 34 serão considerados como antecipação do que for devido pelo contribuinte que sofreu a retenção, em relação ao imposto de renda e às respectivas contribuições.
+>
+> **LC 225/2026**, Art. 56. Revoga-se o art. 38 da Lei nº 10.637, de 30 de dezembro de 2002 (Legislação Tributária Federal).
+> Art. 58. Esta Lei Complementar entra em vigor: I - 90 (noventa) dias após a data de sua publicação, quanto à instituição dos Programas Confia e Sintonia e dos selos de conformidade de que tratam os arts. 19 a 32 e 40 a 47 desta Lei Complementar, respectivamente; e II - na data de sua publicação, quanto aos demais dispositivos.
+
+> [!quote]- Texto literal: Lei 7.689/1988, art. 3º; Lei 15.079/2024, arts. 2º e 4º (Planalto, vigente)
+> **Lei 7.689/1988**
+> Art. 3º A alíquota da contribuição é de: (Redação dada pela Lei nº 11.727, de 2008)
+> I – 15% (quinze por cento), no caso das pessoas jurídicas de seguros privados, ressalvado o disposto no inciso V deste artigo, e das referidas nos incisos II, III, V, VI, VII, IX e X do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001; (Redação dada pela Lei nº 15.525, de 2026)
+> II - (revogado);
+> II-A - 20% (vinte por cento), no caso das pessoas jurídicas referidas no inciso I do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001; (Redação dada pela Lei Complementar nº 224, de 2025)
+> II-B - no caso das instituições de pagamento, nos termos da Lei nº 12.865, de 9 de outubro de 2013, e das pessoas jurídicas referidas nos incisos VIII, XI, XII e XIII do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001: (Incluído pela Lei Complementar nº 224, de 2025)
+> a) 12% (doze por cento), até 31 de dezembro de 2027; e
+> b) 15% (quinze por cento), a partir de 1º de janeiro de 2028;
+> II-C - no caso das pessoas jurídicas referidas no inciso IV do § 1º do art. 1º da Lei Complementar nº 105, de 10 de janeiro de 2001, e das pessoas jurídicas de capitalização: (Incluído pela Lei Complementar nº 224, de 2025)
+> a) 17,5% (dezessete inteiros e cinco décimos por cento), até 31 de dezembro de 2027; e
+> b) 20% (vinte por cento), a partir de 1º de janeiro de 2028;
+> III - 9% (nove por cento), no caso das demais pessoas jurídicas. (Incluído pela Lei nº 13.169, de 2015) (Vide ADIN 5485)
+> V – 9% (nove por cento), no caso das sociedades resseguradoras locais de que trata o inciso I do caput do art. 4º da Lei Complementar nº 126, de 15 de janeiro de 2007. (Incluído pela Lei nº 15.525, de 2026)
+>
+> **Lei 15.079/2024**
+> Art. 2º É instituído o Adicional da Contribuição Social sobre o Lucro Líquido (CSLL), mantida a destinação da CSLL, com a finalidade de estabelecer tributação mínima efetiva de 15% (quinze por cento) no processo de adaptação da legislação brasileira às Regras GloBE elaboradas pelo Quadro Inclusivo sobre a Erosão da Base e Transferência de Lucros (Inclusive Framework on Base Erosion and Profit Shifting) sob coordenação da Organização para a Cooperação e Desenvolvimento Econômico (OCDE) e do Grupo dos Vinte (G20).
+> Art. 4º Este Título será aplicado a entidades constituintes de um grupo de empresas multinacional que tiver auferido receitas anuais de € 750.000.000,00 (setecentos e cinquenta milhões de euros) ou mais nas Demonstrações Financeiras Consolidadas da Entidade Investidora Final em pelo menos 2 (dois) dos 4 (quatro) anos fiscais imediatamente anteriores ao analisado.
+
+> [!tip]- Lupa: a escada das alíquotas
+> **A ideia em uma frase:** quanto mais "banco" a instituição é, mais alta a alíquota.
+> **O passo a passo:** (1) banco → 20% (25% a partir de 1º/4/2027); (2) crédito, financiamento e investimentos e capitalização → 17,5% (20% em 2028); (3) seguros e os "parentes" do sistema financeiro (corretoras, distribuidoras, cartão, *leasing*, crédito imobiliário, cooperativas de crédito, APE) → 15%; (4) instituições de pagamento e infraestrutura de mercado (bolsas, balcão, liquidação) → 12% (15% em 2028); (5) resseguradora local e o resto → 9%.
+> **O erro clássico:** pôr a cooperativa de crédito ou a administradora de cartão a 20% (são 15%), ou esquecer que capitalização foi para o grupo dos 17,5%.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Sigilo bancário e acesso do Fisco (LC 105/2001)]]: a lista completa do art. 1º, § 1º, da LC 105 (incisos I a XIII), à qual o art. 3º remete.
+> - [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]]: a LC 224 também mexeu no presumido.
+
+## PIS e COFINS
+- [ ] status [dom:: 0] [peso:: 2]
+- Ficha RFB/FGV (`fichado`): [[09 - PIS e COFINS]]
+
+### PIS e COFINS: base constitucional, destino (art. 239), regimes, alíquotas e extinção pela CBS (CF, arts. 195 e 239; ADCT, art. 126)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fontes da seguridade (CF, art. 195, p. 3–4):** (I) empregador/empresa (folha, **receita ou faturamento**, lucro); (II) trabalhador; (III) concursos de prognósticos; (IV) **importador** de bens ou serviços; (V) **CBS** (EC 132/2023). Novas fontes residuais (§ 4º) exigem **lei complementar**, não cumulatividade e fato gerador/base novos (art. 154, I).
+- **Lei ordinária (p. 4):** embora instituídas originalmente por LC (LC 7/1970, LC 8/1970 e LC 70/1991), PIS/PASEP e COFINS incidem sobre fontes previstas no próprio art. 195, podendo ser <mark>alteradas por lei ordinária</mark>.
+- **PIS/PASEP (CF, art. 239, p. 5–6):** PIS (LC 7/1970) e PASEP (LC 8/1970) foram unificados pela LC 26/1975. Financia o **seguro-desemprego**, outras ações da previdência social e o **abono anual de 1 salário mínimo** (§ 3º); no mínimo <mark>28%</mark> vão a programas de desenvolvimento econômico via **BNDES** (§ 1º, EC 103/2019).
+- ⚠️ **Divergência do PDF (p. 5) — EC 135/2024:** o PDF transcreve o texto antigo do art. 239, § 3º ("até dois salários mínimos"). Na CF vigente, o limite do abono é **2× o SM do ano-base para pagamento em 2025**, corrigido a partir de 2026 pelo **INPC**, com piso legal nunca inferior a <mark>1,5 salário mínimo</mark> (§ 3º-A).
+- **COFINS e tributo recuperado (p. 6):** instituída pela LC 70/1991 (substituiu o Finsocial). Pelo **ADI SRF 25/2003, art. 2º** (só pelo PDF), <mark>não incidem PIS/COFINS sobre valores recuperados a título de tributo pago indevidamente</mark>. Administração e fiscalização pela **RFB**.
+- **Regimes e alíquotas gerais (p. 4, 6 e 10):**
+
+| Regime | Regra geral de IRPJ | PIS/PASEP | COFINS | Crédito |
+| --- | --- | --- | --- | --- |
+| **Cumulativo** | Lucro Presumido ou Arbitrado | <mark>0,65%</mark> | <mark>3%</mark> | Não |
+| **Não cumulativo** | Lucro Real | <mark>1,65%</mark> | <mark>7,6%</mark> | Sim |
+| **PIS sobre folha** (MP 2.158-35, art. 13) | Entidades sem fins lucrativos listadas | <mark>1%</mark> (folha) | — (só receitas não próprias) | Não |
+
+- **Extinção pela Reforma Tributária (ADCT, art. 126, I e II, EC 132/2023, p. 4):** a partir de <mark>2027</mark>, entram a **CBS** (art. 195, V) e o **Imposto Seletivo** (art. 153, VIII), e são **extintas** as contribuições do art. 195, I, "b" e IV, e do art. 239 (PIS/PASEP, COFINS e importação), desde que instituída a CBS.
+
+> [!quote]- Texto literal: CF, arts. 195, caput, I, b, IV, V, §§ 4º e 12, e 239, caput, §§ 1º, 3º e 3º-A; ADCT, art. 126 (Planalto, vigente)
+> Art. 195. A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais: (Vide Emenda Constitucional nº 20, de 1998)
+> I - do empregador, da empresa e da entidade a ela equiparada na forma da lei, incidentes sobre: (Redação dada pela Emenda Constitucional nº 20, de 1998)
+> b) a receita ou o faturamento; (Incluído pela Emenda Constitucional nº 20, de 1998) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+> IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+> V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Lei Complementar nº 214, de 2026)
+> (...)
+> § 4º A lei poderá instituir outras fontes destinadas a garantir a manutenção ou expansão da seguridade social, obedecido o disposto no art. 154, I.
+> § 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, b; e IV do capu t, serão não-cumulativas. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+> 
+> Art. 239. A arrecadação decorrente das contribuições para o Programa de Integração Social, criado pela Lei Complementar nº 7, de 7 de setembro de 1970, e para o Programa de Formação do Patrimônio do Servidor Público, criado pela Lei Complementar nº 8, de 3 de dezembro de 1970, passa, a partir da promulgação desta Constituição, a financiar, nos termos que a lei dispuser, o programa do seguro-desemprego, outras ações da previdência social e o abono de que trata o § 3º deste artigo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 1º Dos recursos mencionados no caput, no mínimo 28% (vinte e oito por cento) serão destinados para o financiamento de programas de desenvolvimento econômico, por meio do Banco Nacional de Desenvolvimento Econômico e Social, com critérios de remuneração que preservem o seu valor. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 3º Aos empregados que percebam de empregadores que contribuem para o Programa de Integração Social ou para o Programa de Formação do Patrimônio do Servidor Público remuneração mensal de até 2 (duas) vezes o salário mínimo do ano-base para pagamento em 2025, corrigida, a partir de 2026, pela variação anual do Índice Nacional de Preços ao Consumidor (INPC), calculado e divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou de outro índice que vier a substituí-lo, acumulada no segundo exercício anterior ao de pagamento do benefício, é assegurado o pagamento de 1 (um) salário mínimo anual, computado nesse valor o rendimento das contas individuais, no caso daqueles que já participavam dos referidos Programas, até a data de promulgação desta Constituição. (Redação dada pela Emenda Constitucional nº 135, de 2024)
+> § 3º-A. O limite para elegibilidade do benefício de que trata o § 3º deste artigo não será inferior ao valor equivalente ao salário mínimo do período trabalhado multiplicado pelo índice de 1,5 (um inteiro e cinco décimos). (Incluído pela Emenda Constitucional nº 135, de 2024)
+> 
+> **ADCT**
+> Art. 126. A partir de 2027: (Incluído pela Emenda Constitucional nº 132, de 2023)
+> I - serão cobrados:
+> a) a contribuição prevista no art. 195, V, da Constituição Federal; (Incluído pela Emenda Constitucional nº 132, de 2023)
+> b) o imposto previsto no art. 153, VIII, da Constituição Federal; (Incluído pela Emenda Constitucional nº 132, de 2023)
+> II - serão extintas as contribuições previstas no art. 195, I, "b", e IV, e a contribuição para o Programa de Integração Social de que trata o art. 239, todos da Constituição Federal, desde que instituída a contribuição referida na alínea "a" do inciso I; (Incluído pela Emenda Constitucional nº 132, de 2023)
+> III - o imposto previsto no art. 153, IV, da Constituição Federal: (Incluído pela Emenda Constitucional nº 132, de 2023)
+> a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e (Incluído pela Emenda Constitucional nº 132, de 2023)
+> b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição Federal. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: princípios constitucionais das contribuições sociais (noventena do § 6º, sem anterioridade anual).
+> - [[P2 - Reforma Tributária#CBS (art. 195, V e §§ 15 a 18)]]: a contribuição que substitui PIS e COFINS.
+> - [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]]: calendário da transição da EC 132/2023.
+
+### PIS e COFINS: sujeição ao regime cumulativo × não cumulativo, exceções por sujeito e por receita e regime de caixa (Lei 10.833, art. 10; IN RFB 2.121/2022, arts. 122 a 126 e 145 a 147)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra geral (Lei 10.833, art. 10, II; IN 2.121, arts. 122 e 145, p. 7, 22 e 26):** PJ no **lucro presumido ou arbitrado** → **cumulativo**; PJ no **lucro real** (inclusive **factoring**, obrigada ao lucro real — IN 2.121, art. 147, p. 27) → **não cumulativo** (salvo exceção legal). ⚠️ *Erro de remissão no PDF (p. 22):* anuncia "art. 118" e transcreve o **art. 122**.
+- **Exceções subjetivas (ficam no CUMULATIVO mesmo sendo Lucro Real — Lei 10.833, art. 10, I, III–VI; IN 2.121, art. 123, p. 7–8 e 23):**
+  - Bancos, caixas econômicas, agências de fomento, sociedades de crédito/financiamento/investimento, crédito imobiliário, corretoras e distribuidoras de TVM (<mark>exceto corretoras de seguro</mark>), *leasing*, cooperativas de crédito, seguradoras, capitalização, agentes autônomos, previdência complementar (aberta e fechada) e APE;
+  - Securitizadoras de créditos (imobiliários, financeiros e agrícolas), operadoras de **planos de saúde** e empresas de **vigilância e transporte de valores** (⚠️ o PDF cita a Lei 7.102/1983; a **Lei 10.833, art. 10, I**, na redação da **Lei 14.967/2024**, já remete ao *Estatuto da Segurança Privada e da Segurança das Instituições Financeiras*);
+  - **Sociedades cooperativas**, <mark>exceto as de produção agropecuária e as de consumo</mark>; optantes pelo Simples Nacional (art. 10, III); órgãos públicos e autarquias (art. 10, V).
+- **Exceções objetivas / por receita (ficam no CUMULATIVO quanto a essas receitas específicas — Lei 10.833, art. 10, VII–XXX; IN 2.121, art. 126, p. 24–25):** substituição tributária (contribuinte substituto); revenda de veículos usados; telecomunicações; jornais, periódicos e radiodifusão; CCEE; contratos anteriores a 31/10/2003 (consórcios/empreitadas/contratos públicos/imobiliário); transporte coletivo de passageiros (rodoviário, metroviário, ferroviário, aquaviário, aéreo doméstico e táxi aéreo); serviços hospitalares/clínicas/laboratórios; educação (infantil, fundamental, médio e superior); lojas francas; aviação agrícola; *call center*/telemarketing; **construção civil** (administração, empreitada ou subempreitada); parques temáticos, hotelaria e feiras/eventos; Correios; concessionárias de rodovias; agências de viagem; **serviços de informática / desenvolvimento e licenciamento de software**; pedra britada e areia; **alienação de participações societárias**.
+- ⚠️ **Fora do PDF (Lei 10.833, art. 10, § 2º):** a exceção cumulativa de software (inciso XXV) <mark>não alcança a comercialização, licenciamento ou cessão de direito de uso de software importado</mark>.
+- **Regime de caixa no cumulativo (p. 25–26):** a PJ optante pelo **lucro presumido** pode adotar o <mark>regime de caixa</mark> para PIS/COFINS cumulativos, **desde que** adote o mesmo critério para **IRPJ e CSLL**.
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 10, caput, I a VI, XX, XXV, XXX e § 2º (Planalto, vigente)
+> Art. 10. Permanecem sujeitas às normas da legislação da COFINS, vigentes anteriormente a esta Lei, não se lhes aplicando as disposições dos arts. 1o a 8o: (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> I – as pessoas jurídicas referidas nos §§ 6º, 8º e 9º do art. 3º da Lei nº 9.718, de 27 de novembro de 1998, e na Lei que institui o Estatuto da Segurança Privada e da Segurança das Instituições Financeiras; (Redação dada pela Lei nº 14.967, de 2024)
+> II - as pessoas jurídicas tributadas pelo imposto de renda com base no lucro presumido ou arbitrado; (Vide Medida Provisória nº 497, de 2010)
+> III - as pessoas jurídicas optantes pelo SIMPLES;
+> IV - as pessoas jurídicas imunes a impostos;
+> V - os órgãos públicos, as autarquias e fundações públicas federais, estaduais e municipais, e as fundações cuja criação tenha sido autorizada por lei, referidas no art. 61 do Ato das Disposições Constitucionais Transitórias da Constituição;
+> VI - sociedades cooperativas, exceto as de produção agropecuária, sem prejuízo das deduções de que trata o art. 15 da Medida Provisória no 2.158-35, de 24 de agosto de 2001, e o art. 17 da Lei no 10.684, de 30 de maio de 2003, não lhes aplicando as disposições do § 7o do art. 3o das Leis nos 10.637, de 30 de dezembro de 2002, e 10.833, de 29 de dezembro de 2003, e as de consumo; (Redação dada pela Lei nº 10.865, de 2004)
+> (...)
+> XX - as receitas decorrentes da execução por administração, empreitada ou subempreitada, de obras de construção civil; (Redação dada pela Lei nº 13.043, de 2014) Vigência
+> (...)
+> XXV - as receitas auferidas por empresas de serviços de informática, decorrentes das atividades de desenvolvimento de software e o seu licenciamento ou cessão de direito de uso, bem como de análise, programação, instalação, configuração, assessoria, consultoria, suporte técnico e manutenção ou atualização de software, compreendidas ainda como softwares as páginas eletrônicas. (Incluído pela Lei nº 11.051, de 2004)
+> (...)
+> XXX - as receitas decorrentes da alienação de participações societárias. (Incluído pela Lei nº 13.043, de 2014) Vigência
+> (...)
+> § 2o O disposto no inciso XXV do caput deste artigo não alcança a comercialização, licenciamento ou cessão de direito de uso de software importado. (Incluído pela Lei nº 11.051, de 2004)
+
+> [!tip]- Lupa: exceção subjetiva × exceção objetiva (regime misto)
+> **A ideia em uma frase:** se a exceção é pelo **sujeito** (art. 10, I–VI), a PJ inteira fica no cumulativo; se é pela **receita** (art. 10, VII–XXX), uma PJ do lucro real pode ter **regime misto** (cumulativo nessa receita, não cumulativo nas outras).
+> **O passo a passo:** (1) cheque o IRPJ (presumido/arbitrado → tudo cumulativo); (2) se for lucro real, cheque se o **sujeito** está nos incisos I a VI (ex.: banco, plano de saúde, vigilância, cooperativa comum → tudo cumulativo; cuidado: **corretora de seguros**, **factoring**, **cooperativa de produção agropecuária** e **cooperativa de consumo** ficam no não cumulativo); (3) se o sujeito não saiu, cheque se a **receita** está nos incisos VII a XXX (ex.: hospital, escola, construção civil, software nacional → só essa receita vai ao cumulativo; **software importado** permanece no não cumulativo pelo § 2º).
+> **O erro clássico:** jogar **corretora de seguros**, **factoring** ou **software importado** no cumulativo, ou achar que cooperativa de consumo segue o regime cumulativo das cooperativas comuns.
+
+> [!info]- Ponte
+> - [[#IRPJ: lucro presumido — base de cálculo, percentuais e acréscimo da LC 224/2025 (RIR/2018, arts. 591, 592 e 595; LC 224/2025, art. 4º, §§ 4º e 5º)]]: a opção pelo lucro presumido (e pelo regime de caixa) puxa PIS/COFINS para o cumulativo.
+
+### PIS e COFINS: contribuintes, entidades sem fins lucrativos e confronto PIS-folha × COFINS sobre receitas não próprias (Lei 10.833, art. 10, IV; IN RFB 2.121/2022, arts. 7º, 125 e 146)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra geral (IN RFB 2.121/2022, art. 7º, p. 21):** são contribuintes sobre a receita/faturamento as **PJ de direito privado** e equiparadas pela legislação do IRPJ — incluindo empresas públicas, sociedades de economia mista e subsidiárias, sociedades civis de profissões regulamentadas, cooperativas, **(I)** comerciais exportadoras, **(II)** entidades em liquidação extrajudicial e falência (nas operações da fase de liquidação) e **(III)** **SCP**, recolhidas pelo <mark>sócio ostensivo</mark> (vedada a exclusão de valores devidos a sócios participantes). ⚠️ *Erro de remissão no PDF (p. 21):* cita "art. 6º" para contribuintes, mas art. 6º é fato gerador e **art. 7º** é contribuintes.
+- **Entidades que NÃO pagam PIS sobre receita/faturamento (pagam 1% sobre a folha — MP 2.158-35/2001, art. 13, p. 4, 21–22 e 27; ponto da Q39 da AFRFB 2023):**
+
+| Entidade (MP 2.158-35, art. 13) | PIS/PASEP | COFINS sobre receitas NÃO próprias (atividades próprias são isentas) |
+| --- | --- | --- |
+| **Imunes a impostos** (templos, partidos políticos, **sindicatos de trabalhadores**, instituições de educação/assistência social sem fins lucrativos do art. 12 da Lei 9.532) | <mark>1% sobre folha</mark> (não paga sobre receita) | **Regime cumulativo** (IN 2.121, art. 125, I; Lei 10.833, art. 10, IV) |
+| **Fundações públicas** instituídas/mantidas pelo Poder Público | <mark>1% sobre folha</mark> | **Regime cumulativo** (IN 2.121, art. 125, II) |
+| **Isentas / sem fins lucrativos**: filantrópicas, recreativas, culturais, científicas e associações (art. 15 da Lei 9.532); **sindicatos patronais** (exceto trabalhadores); **Serviços Sociais Autônomos (Sistema S — ex. Senac)**; **conselhos de fiscalização profissional**; **fundações privadas**; **OCB** e OECs | <mark>1% sobre folha</mark> (não paga sobre receita) | **Regime não cumulativo** (IN 2.121, art. 146; MP 2.158-35, art. 14, X) |
+| **Condomínios** de proprietários de imóveis residenciais ou comerciais | <mark>1% sobre folha</mark> (não paga sobre receita) | Fora dos arts. 125 e 146 (ver o tópico *PIS/PASEP sobre folha de salários*) |
+
+- ⚠️ **Erro de remissão no PDF (p. 27):** anuncia "art. 151, da IN RFB 2121/22" e transcreve o **art. 146**.
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 10, IV (Planalto, vigente) e IN RFB 2.121/2022, arts. 125 e 146 (PDF 16, p. 22 e 27 — só pelo PDF)
+> **Lei 10.833, art. 10.** Permanecem sujeitas às normas da legislação da COFINS, vigentes anteriormente a esta Lei (...): IV - as pessoas jurídicas imunes a impostos;
+> 
+> **IN RFB 2.121, art. 125.** São contribuintes da Cofins incidente sobre as receitas que não sejam decorrentes de atividades próprias, no regime de apuração cumulativa (...): I - as seguintes pessoas jurídicas imunes a impostos: a) templos de qualquer culto; b) partidos políticos; c) entidades sindicais dos trabalhadores, suas federações e confederações; e d) instituições de educação e de assistência social, sem fins lucrativos, a que se refere o art. 12 da Lei nº 9.532, de 1997; e II - fundações públicas instituídas ou mantidas pelo Poder Público. Parágrafo único. Nos termos do art. 8º, as pessoas jurídicas mencionadas neste artigo não são contribuintes da Contribuição para o PIS/Pasep incidente sobre a receita ou o faturamento (Medida Provisória nº 2.158-35, de 2001, art. 13).
+> **Art. 146.** São também contribuintes da Cofins incidente sobre as receitas que não sejam decorrentes de atividades próprias, no regime de apuração não cumulativa, sem prejuízo da isenção de Cofins de que trata os arts. 23 (...): I - instituições de caráter filantrópico, recreativo, cultural, científico e as associações, a que se refere o art. 15 da Lei nº 9.532, de 1997; II - sindicatos, federações e confederações, com exceção das entidades sindicais dos trabalhadores; III - serviços sociais autônomos, criados ou autorizados por lei; IV - conselhos de fiscalização de profissões regulamentadas; V - fundações de direito privado; e VI - OCB e as Organizações Estaduais de Cooperativas (...).
+
+> [!tip]- Lupa: o corte fino entre imunes (cumulativo) e isentas (não cumulativo) na COFINS
+> **A ideia em uma frase:** no **PIS**, os dez grupos do art. 13 da MP 2.158-35 ficam juntos na **folha (1%)**; na **COFINS sobre receitas não próprias**, eles se dividem pelo critério da **imunidade constitucional**.
+> **O passo a passo:** (1) pergunte primeiro: é PIS ou COFINS? Se for PIS sobre receita, **nenhum** dos dez grupos do art. 13 (incluindo Senac, sindicato patronal e condomínio — Q39 da AFRFB 2023) é contribuinte; (2) se for COFINS sobre receita **não própria**, cheque se a entidade é imune a impostos (art. 150, VI — templos, partidos, sindicato de **trabalhadores**, educação/assistência social) ou fundação pública → **cumulativo** (art. 125); (3) se for associação, sindicato **patronal**, Sistema S, conselho profissional, fundação privada ou OCB → **não cumulativo** (art. 146).
+> **O erro clássico:** colocar **sindicato de empregadores** junto com sindicato de trabalhadores na imunidade do art. 125, ou achar que Senac/condomínio pagam PIS sobre faturamento (Q39 da FGV 2023).
+
+> [!info]- Ponte
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q39]]: cobrou exatamente Senac, sindicato patronal e condomínio como **não** contribuintes do PIS-faturamento (gabarito A: N, N, N).
+
+### PIS e COFINS: fato gerador, base de cálculo (faturamento × total das receitas) e Tema 69 do STF (Lei 10.833, art. 1º; DL 1.598, art. 12)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fato gerador (IN RFB 2.121/2022, art. 6º; Lei 10.833, art. 1º, p. 6–8):** no regime **não cumulativo**, auferir <mark>receita</mark> (total das receitas do mês, independentemente de denominação ou classificação contábil — alcança receitas financeiras e demais receitas); no regime **cumulativo**, auferir <mark>faturamento</mark> (receita bruta do art. 12 do DL 1.598/1977).
+- **Alargamento do conceito de receita bruta (DL 1.598/1977, art. 12, redação da Lei 12.973/2014, p. 10):** passou a abranger quatro parcelas: (I) venda de bens por conta própria; (II) prestação de serviços em geral; (III) resultado nas operações de conta alheia; e (IV) <mark>receitas da atividade ou objeto principal</mark> da PJ não compreendidas nos incisos I a III. ⚠️ *Erro de digitação no PDF (p. 10):* escreve "Lei 12.793/2014"; a lei correta é **12.973/2014**.
+- **EC 20/1998 (p. 8–9):** a redação original da CF previa só *faturamento*; a EC 20/1998 incluiu **receita ou faturamento** no art. 195, I, "b".
+- **Exclusão do ICMS da base — Tema 69 do STF (RE 574.706/PR, Pleno, 2017, p. 9):** <mark>o ICMS não compõe a base de cálculo para a incidência do PIS e da COFINS</mark> (o valor destacado no documento fiscal não constitui faturamento/receita da empresa; positivado na Lei 10.833, art. 1º, § 3º, XIII, pela Lei 14.592/2023).
+
+> [!quote]- Texto literal: Lei 10.833/2003, arts. 1º, caput e §§ 1º e 2º, e 2º, caput; DL 1.598/1977, art. 12 (redação da Lei 12.973/2014) (Planalto, vigente)
+> **Lei 10.833**
+> Art. 1o A Contribuição para o Financiamento da Seguridade Social - Cofins, com a incidência não cumulativa, incide sobre o total das receitas auferidas no mês pela pessoa jurídica, independentemente de sua denominação ou classificação contábil. (Redação dada pela Lei nº 12.973, de 2014) (Vigência) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> § 1o Para efeito do disposto neste artigo, o total das receitas compreende a receita bruta de que trata o art. 12 do Decreto-Lei no 1.598, de 26 de dezembro de 1977, e todas as demais receitas auferidas pela pessoa jurídica com os seus respectivos valores decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei no 6.404, de 15 de dezembro de 1976. (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> § 2o A base de cálculo da Cofins é o total das receitas auferidas pela pessoa jurídica, conforme definido no caput e no § 1o. (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> Art. 2o Para determinação do valor da COFINS aplicar-se-á, sobre a base de cálculo apurada conforme o disposto no art. 1o, a alíquota de 7,6% (sete inteiros e seis décimos por cento). (Produção de efeito) (Vide Medida Provisória nº 497, de 2010) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> 
+> **DL 1.598 (via Lei 12.973)**
+>  Art. 12. A receita bruta compreende:
+> I - o produto da venda de bens nas operações de conta própria;
+> II - o preço da prestação de serviços em geral;
+> III - o resultado auferido nas operações de conta alheia; e
+> IV - as receitas da atividade ou objeto principal da pessoa jurídica não compreendidas nos incisos I a III.
+
+> [!tip]- Lupa: faturamento (cumulativo) × total das receitas (não cumulativo)
+> **A ideia em uma frase:** no cumulativo a base se limita à **receita bruta da atividade** (art. 12 do DL 1.598); no não cumulativo a base abre para **todas as receitas** (inclusive financeiras e eventuais), ressalvadas as exclusões legais.
+> **O passo a passo:** (1) identifique o regime da PJ (presumido/exceção do art. 10 → cumulativo; lucro real fora do art. 10 → não cumulativo); (2) no cumulativo, tribute só as receitas do art. 12 do DL 1.598 (atividade/objeto principal); (3) no não cumulativo, parta do total de receitas do mês; (4) em ambos, tire o **ICMS destacado** (Tema 69 / art. 1º, § 3º, XIII) e as exclusões do art. 1º, § 3º.
+> **O erro clássico:** achar que o cumulativo ainda se restringe apenas à venda de bens e serviços (a Lei 12.973/2014 incluiu o inciso IV: demais receitas da atividade principal) ou incluir o ICMS na base.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: base constitucional, destino (art. 239), regimes, alíquotas e extinção pela CBS (CF, arts. 195 e 239; ADCT, art. 126)]]: alíquotas de 0,65%/3% e 1,65%/7,6% aplicadas sobre estas bases.
+
+### PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Exclusões comuns aos dois regimes (IN RFB 2.121/2022, art. 26; Lei 10.833, art. 1º, § 3º, p. 10–12):**
+  - <mark style="background:rgba(255,0,0,0.25)">(I) vendas canceladas;</mark> (<mark class="prova" style="background:rgba(0,170,170,0.28)">II) **devoluções de vendas** (no cumulativo — no não cumulativo geram crédito</mark>); (III) **descontos incondicionais** concedidos;
+  - (IV) reversões de provisões e (V) recuperações de créditos baixados como perda que **não representem ingresso de novas receitas**;
+  - (VI) receita da venda de bens do **ativo não circulante** classificado como investimento, imobilizado ou intangível;
+  - (VII) receita da PJ revendedora em mercadorias sujeitas à **substituição tributária** exigida da vendedora;
+  - (VIII) transferência onerosa de **créditos de ICMS de exportação** (LC 87/1996, art. 25, § 1º, II);
+  - (IX) receita de construção/ampliação de infraestrutura em **concessão de serviços públicos** com contrapartida em ativo intangível;
+  - (X) resultado positivo de **MEP** e **lucros/dividendos** de participações societárias computados como receita;
+  - (XI) receita financeira de **AVP** referente a receitas excluídas da base; e (XII) <mark>ICMS destacado no documento fiscal</mark> (Lei 10.833, art. 1º, § 3º, XIII, Lei 14.592/2023).
+- **Exclusões adicionais do regime não cumulativo (Lei 10.833, art. 1º, § 3º, VIII, XI e XII, p. 12):** (a) ganhos de avaliação a **valor justo**; (b) valor do IRPJ que deixar de ser pago por isenções/reduções do **lucro da exploração**; e (c) **prêmio na emissão de debêntures**.
+- ⚠️ **Divergência do PDF (p. 12) — subvenções para investimento revogadas:** o PDF ainda lista as *subvenções para investimento* como exclusão da base do regime não cumulativo (item II da redação original da IN 2.121). Na **Lei 10.833, art. 1º, § 3º, IX**, esse inciso foi <mark>revogado pela Lei 14.789/2023</mark> (novo regime de crédito fiscal de subvenções).
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 1º, § 3º (Planalto, vigente)
+> § 3o Não integram a base de cálculo a que se refere este artigo as receitas:
+> I - isentas ou não alcançadas pela incidência da contribuição ou sujeitas à alíquota 0 (zero);
+> II - de que trata o inciso IV do caput do art. 187 da Lei nº 6.404, de 15 de dezembro de 1976, decorrentes da venda de bens do ativo não circulante, classificado como investimento, imobilizado ou intangível; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> III - auferidas pela pessoa jurídica revendedora, na revenda de mercadorias em relação às quais a contribuição seja exigida da empresa vendedora, na condição de substituta tributária;
+> (Revogado pela Lei nº 11.727, de 2008)
+> V - referentes a:
+> <mark style="background:rgba(255,0,0,0.25)">a) vendas canceladas</mark> e aos descontos incondicionais concedidos;
+> b) reversões de provisões e recuperações de créditos baixados como perda que não representem ingresso de novas receitas, o resultado positivo da avaliação de investimentos pelo valor do patrimônio líquido e os lucros e dividendos derivados de participações societárias, que tenham sido computados como receita; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> VI - decorrentes de transferência onerosa a outros contribuintes do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS de créditos de ICMS originados de operações de exportação, conforme o disposto no inciso II do § 1º do art. 25 da Lei Complementar no 87, de 13 de setembro de 1996. (Incluído pela Lei nº 11.945, de 2009). (Produção de efeito).
+> VII - financeiras decorrentes do ajuste a valor presente de que trata o inciso VIII do caput do art. 183 da Lei nº 6.404, de 15 de dezembro de 1976, referentes a receitas excluídas da base de cálculo da Cofins; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+> VIII - relativas aos ganhos decorrentes de avaliação do ativo e passivo com base no valor justo; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+> (Revogado Lei nº 14.789, de 2023) (Produção de efeitos)
+> X - reconhecidas pela construção, recuperação, reforma, ampliação ou melhoramento da infraestrutura, cuja contrapartida seja ativo intangível representativo de direito de exploração, no caso de contratos de concessão de serviços públicos; (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+> XI - relativas ao valor do imposto que deixar de ser pago em virtude das isenções e reduções de que tratam as alíneas “a”, “b”, “c” e “e” do § 1º do art. 19 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977; (Redação dada pela Lei nº 14.592, de 2023)
+> XII - relativas ao prêmio na emissão de debêntures; e (Redação dada pela Lei nº 14.592, de 2023)
+> XIII - relativas ao valor do ICMS que tenha incidido sobre a operação. (Redação dada pela Lei nº 14.592, de 2023)
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: fato gerador, base de cálculo (faturamento × total das receitas) e Tema 69 do STF (Lei 10.833, art. 1º; DL 1.598, art. 12)]]: a tese do Tema 69 (RE 574.706) positivada no inciso XIII.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q52 (gab. B · oficial)
+> **Trecho usado:** "(II) devoluções de vendas (no cumulativo — no não cumulativo geram crédito)"
+> **Como cobrou:** exceção — Lei 10.833 art. 1º, § 3º e art. 3º, VIII: no PIS/COFINS não cumulativo, devoluções de vendas geram crédito (não exclusão da base)
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q52]]
+
+### PIS e COFINS: exclusões específicas por setor — cooperativas, saúde, publicidade, PPP, rede arrecadadora e contratos públicos (IN RFB 2.121/2022, arts. 28 a 37)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro setorial (IN RFB 2.121/2022, arts. 28 a 37 — só pelo PDF, p. 13–20):**
+
+| Setor (IN 2.121) | O que pode excluir da base | Travas e pegadinhas |
+| --- | --- | --- |
+| **Transporte de carga** (art. 28) | **Vale-pedágio** (Lei 10.209/2001, art. 2º) | Exige destaque em campo específico no documento de transporte |
+| **Cooperativas — geral** (art. 29 / arts. 316–322) | Sobras destinadas ao **Fundo de Reserva** e ao **Fates** (excesso aproveitável nos meses seguintes) | <mark>Vedado excluir outros fundos</mark> (inclusive rotativos); **cooperativa de consumo** só usa exclusões gerais; usar a exclusão do Fates obriga ao **PIS-folha** concomitante |
+| **Cooperativas — modalidades** (p. 14–16) | Agropecuária (repasses/vendas/serviços a associados, sobras, custos agregados); eletrificação rural; crédito (ato cooperativo + exclusões de IF); transporte de cargas; médicos (mesmas de planos de saúde); radiotáxi e serviços culturais (música, cinema, letras, artes cênicas/plásticas) | Cada tipo tem rol próprio, sem prejuízo das exclusões gerais e do Fates |
+| **Agências de publicidade** (art. 30) | Valores pagos diretamente ou repassados a **rádio, TV, jornais e revistas** | Responsabilidade solidária pagadora + beneficiária pela comprovação; <mark>vedado crédito</mark> no não cumulativo sobre parcelas excluídas |
+| **Operadoras de planos de saúde** (art. 31) | Corresponsabilidades cedidas; provisões técnicas; indenizações pagas de eventos ocorridos (menos valores recebidos por transferência de responsabilidade) | Atendimento **eventual** a beneficiário de outra operadora **não** é evento (vedada exclusão e receita integra a base); bens para uso futuro só excluem quando destinados a uso/consumo |
+| **PPP** (art. 32) | Aporte de recursos do art. 6º, § 2º, da Lei 11.079/2004 (obras/bens reversíveis) | <mark>Diferimento</mark>: a parcela excluída é adicionada à base ao longo do prazo restante do contrato após o início do serviço |
+| **Rede arrecadadora de receitas federais (bancos)** (arts. 33–35) | Remuneração pelos serviços de arrecadação <mark>dividida por 0,04</mark>, **apenas da base da COFINS** | Substitui o pagamento de tarifas; excesso aproveita em meses seguintes; RFB informa até o **10º dia útil** via **DTE** |
+| **Alienação de participações societárias** (art. 36) | **Custo de aquisição** da participação (tributa só o ganho) | Desde que a receita já não tenha sido excluída pelo art. 26, VI (ANC) |
+| **Contratos com a Administração Pública** (art. 37) | Empreitada ou fornecimento a preço predeterminado a PJ de direito público/estatal: exclui a **parcela ainda não recebida** | Regime de caixa diferido para recebimentos públicos |
+
+> [!quote]- Texto literal: IN RFB 2.121/2022, arts. 28, 30, 31, caput, 32, caput, 33, caput, 36 e 37 (PDF 16, p. 13–20 — só pelo PDF)
+> Art. 28. Os valores recebidos a título de vale-pedágio pelas empresas transportadoras de carga podem ser excluídos da base de cálculo da Contribuição para o PIS/Pasep e da Cofins (Lei nº 10.209, de 2001, art. 2º).
+> Art. 30. As agências de publicidade e propaganda podem excluir da base de cálculo da Contribuição para o PIS/Pasep e da Cofins, as importâncias pagas diretamente ou repassadas a empresas de rádio, televisão, jornais e revistas, referentes aos serviços de propaganda e publicidade (...). § 2º É vedado à agência de publicidade e propaganda submetida ao regime de apuração não cumulativa (...) o aproveitamento de créditos em relação às parcelas excluídas (...).
+> Art. 31. As operadoras de planos de assistência à saúde podem excluir da base de cálculo da Contribuição para o PIS/Pasep e da Cofins os valores referentes: I - às corresponsabilidades cedidas; II - às parcelas das contraprestações pecuniárias destinadas à constituição de provisões técnicas; e III - às indenizações correspondentes aos eventos ocorridos, efetivamente pagos, subtraídas as importâncias recebidas a título de transferência de responsabilidades.
+> Art. 32. As pessoas jurídicas contratadas por meio de parceria público-privada no âmbito da Administração Pública poderão excluir da determinação da base de cálculo da Contribuição para o PIS/Pasep e da Cofins, o valor do aporte de recursos de que trata o § 2º do art. 6º, da Lei nº 11.079, de 30 de dezembro de 2004 (...).
+> Art. 33. As pessoas jurídicas que prestam serviços de arrecadação de receitas federais poderão excluir da base de cálculo da Cofins o valor a elas devido em cada período de apuração como remuneração por esses serviços dividido por 0,04 (quatro centésimos) (...).
+> Art. 36. A pessoa jurídica poderá excluir da base de cálculo da Contribuição para o PIS/Pasep e da Cofins incidentes sobre a receita decorrente da alienação de participação societária o valor despendido para aquisição dessa participação desde que a receita de alienação não tenha sido excluída da base de cálculo das mencionadas contribuições na forma prevista no inciso VI do art. 26 (...).
+> Art. 37. Na hipótese de construção por empreitada ou de fornecimento a preço predeterminado de bens ou serviços à pessoa jurídica de direito público, empresa pública, sociedade de economia mista ou suas subsidiárias, a pessoa jurídica contratada pode excluir da base de cálculo da Contribuição para o PIS/Pasep e da Cofins do mês do auferimento da receita o valor da parcela ainda não recebida nos termos do § 1º do art. 768.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]]: as exclusões gerais que convivem com estas exclusões setoriais.
+
+### PIS e COFINS: créditos no regime não cumulativo — regras gerais, vedações, ICMS pós-Lei 14.592/2023 e manutenção (Lei 10.833, arts. 3º, §§ 1º a 3º e 10, e 13; Lei 11.033, art. 17)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regras gerais (Lei 10.833, arts. 3º, §§ 3º e 10, e 13; IN RFB 2.121/2022, arts. 159 a 169, p. 29–33):**
+  - **Alíquotas do crédito:** <mark>1,65% (PIS)</mark> e <mark>7,6% (COFINS)</mark> sobre a base de aquisição/custo (método indireto subtrativo / base sobre base);
+  - **Aproveitamento:** crédito não usado no mês transfere-se aos meses seguintes; prescreve em **5 anos** (Decreto 20.910/1932, art. 1º); aproveitamento <mark>sem atualização monetária nem juros</mark> (Lei 10.833, art. 13); **não constitui receita** da PJ (art. 3º, § 10); exige escrituração **segregada** por natureza, origem e vinculação; regra geral serve só para desconto das próprias contribuições;
+  - **Origem no mercado interno (art. 3º, § 3º):** aplica-se exclusivamente a bens, serviços, custos e despesas adquiridos/pagos/creditados a <mark>PJ domiciliada no País</mark>. Versão de bens em **fusão, incorporação ou cisão** considera-se aquisição quando a sucedida teria direito ao crédito (Lei 10.865/2004, art. 30, p. 33).
+- **Vedações (Lei 10.833, art. 3º, § 2º; IN 2.121, arts. 160 e 170, p. 31–34):** não geram crédito: **(I)** <mark>mão de obra paga a pessoa física</mark>; **(II)** bens ou serviços **não sujeitos ao pagamento** das contribuições — *ressalva*: se adquiridos com **isenção** e posteriormente revendidos ou usados como insumo em saída **tributada**, geram crédito; **(III)** aquisições para revenda sujeitas à **substituição tributária**, à **tributação concentrada (monofásica)** (salvo entre fabricantes/importadores) ou de álcool por distribuidor/varejista/TRR; **(IV)** IPI incidente na venda pelo fornecedor, ICMS-ST e seguro/frete não sujeitos às contribuições. *(⚠️ Erro de digitação no PDF, p. 34: escreve "crédito de IPI" onde é PIS/COFINS.)*
+- ⚠️ **Divergência crítica do PDF (p. 34) — ICMS no crédito (Lei 14.592/2023):** o PDF (citando redação antiga do art. 171, II, da IN 2.121) afirma que o ICMS da venda pelo fornecedor entra na base do crédito. Na **Lei 10.833, art. 3º, § 2º, III** (incluído pela **Lei 14.592/2023**), <mark>não dará direito a crédito o valor do ICMS que tenha incidido sobre a operação de aquisição</mark>. Seguem incluídas as parcelas redutoras do **AVP** (Lei 10.833, art. 3º, § 25).
+- **Manutenção de créditos nas saídas desoneradas (Lei 11.033/2004, art. 17; IN 2.121, art. 172, p. 32):** vendas com **suspensão, isenção, alíquota zero ou não incidência** <mark>não impedem a manutenção</mark> pelo vendedor dos créditos regularmente apurados (oposto da regra geral do ICMS).
+
+> [!quote]- Texto literal: Lei 10.833/2003, arts. 3º, §§ 1º a 3º e 10, e 13 (Planalto, vigente)
+> **Art. 3º** (...)
+> § 1o Observado o disposto no § 15 deste artigo, o crédito será determinado mediante a aplicação da alíquota prevista no caput do art. 2o desta Lei sobre o valor: (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeito)
+> I - dos itens mencionados nos incisos I e II do caput, adquiridos no mês;
+> II - dos itens mencionados nos incisos III a V e IX do caput, incorridos no mês;
+> III - dos encargos de depreciação e amortização dos bens mencionados nos incisos VI, VII e XI do caput, incorridos no mês; (Redação dada pela Lei nº 12.973, de 2014) (Vigência)
+> IV - dos bens mencionados no inciso VIII do caput, devolvidos no mês.
+> § 2o Não dará direito a crédito o valor: (Redação dada pela Lei nº 10.865, de 2004)
+> I - de mão de obra paga a pessoa física; (Redação dada pela Lei nº 14.592, de 2023)
+> II - da aquisição de bens ou serviços não sujeitos ao pagamento da contribuição, inclusive no caso de isenção, esse último quando revendidos ou utilizados como insumo em produtos ou serviços sujeitos à alíquota 0 (zero), isentos ou não alcançados pela contribuição; e (Redação dada pela Lei nº 14.592, de 2023)
+> III - do ICMS que tenha incidido sobre a operação de aquisição. (Incluído pela Lei nº 14.592, de 2023)
+> § 3o O direito ao crédito aplica-se, exclusivamente, em relação:
+> I - aos bens e serviços adquiridos de pessoa jurídica domiciliada no País;
+> II - aos custos e despesas incorridos, pagos ou creditados a pessoa jurídica domiciliada no País;
+> III - aos bens e serviços adquiridos e aos custos e despesas incorridos a partir do mês em que se iniciar a aplicação do disposto nesta Lei.
+> (...)
+> § 10. O valor dos créditos apurados de acordo com este artigo não constitui receita bruta da pessoa jurídica, servindo somente para dedução do valor devido da contribuição.
+> 
+> Art. 13. O aproveitamento de crédito na forma do § 4o do art. 3o, do art. 4o e dos §§ 1o e 2o do art. 6o, bem como do § 2o e inciso II do § 4o e § 5o do art. 12, não ensejará atualização monetária ou incidência de juros sobre os respectivos valores. (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+
+> [!tip]- Lupa: a matriz A → B → C da entrada e saída desonerada
+> **A ideia em uma frase:** no PIS/COFINS, saída desonerada **mantém** crédito; entrada não tributada **veda** crédito, salvo se houve **isenção** na entrada seguida de saída **tributada**.
+> **O passo a passo:** (1) A (não tributada) → B (não tributada) → C: **sem crédito** para B; (2) A (**isenta**) → B (**tributada**) → C: **há crédito** para B (art. 3º, § 2º, II); (3) A (**tributada**) → B (suspensão/isenção/alíquota zero/não incidência) → C: **mantém crédito** para B (Lei 11.033, art. 17).
+> **O erro clássico:** aplicar ao PIS/COFINS a lógica do ICMS (estornar crédito quando a saída é isenta), ou esquecer que a Lei 14.592/2023 tirou o **ICMS da aquisição** da base do crédito.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]]: a mesma Lei 14.592/2023 excluiu o ICMS do débito (art. 1º, § 3º, XIII) e do crédito (art. 3º, § 2º, III).
+
+### PIS e COFINS: créditos básicos — revenda, insumos (essencialidade e relevância) e estorno (Lei 10.833, art. 3º, I, II e § 13; IN RFB 2.121/2022, arts. 173 a 178)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Bens para revenda (Lei 10.833, art. 3º, I; IN 2.121, arts. 173–174, p. 35):** aquisições no mês; **seguro e frete na aquisição** suportados pelo comprador integram o valor de aquisição.
+- **Estorno obrigatório (art. 3º, § 13, p. 35–37):** devem ser estornados os créditos relativos a bens para revenda ou insumos que tenham sido <mark>furtados ou roubados, inutilizados ou deteriorados, destruídos em sinistro</mark>, ou empregados em produtos com a mesma destinação.
+- **Insumos — critério (art. 3º, II; IN 2.121, arts. 175–177, p. 35–41):** bens (inclusive **intangíveis**) e serviços considerados <mark>essenciais ou relevantes</mark> para a produção/fabricação de bens destinados à venda ou prestação de serviços, inclusive combustíveis e lubrificantes usados na produção de vapor ou geradores de energia elétrica produtiva (excluído o pagamento ao concessionário na intermediação/entrega de veículos 87.03 e 87.04).
+
+| **É insumo — gera crédito** (IN 2.121, art. 176, § 1º, e art. 177) | **NÃO é insumo — sem crédito** (IN 2.121, art. 176, § 2º, e art. 177, p. u.) |
+| --- | --- |
+| **Insumo do insumo** (etapa anterior) | Bens incluídos no **ativo imobilizado** (creditam via depreciação, não como insumo) |
+| **Embalagens de apresentação** (ex.: pacote do salgadinho) | **Embalagens de transporte** de produto acabado |
+| **Transporte de insumos e produtos em elaboração** em/entre estabelecimentos da PJ | **Transporte de produtos acabados** em/entre estabelecimentos da PJ |
+| **EPI** e bens/serviços exigidos por **norma legal ou infralegal** (mesmo após o processo produtivo) | Bens/serviços decorrentes de **acordo ou convenção coletiva** de trabalho |
+| **Vale-transporte** (parcela do empregador) e contratação de PJ para transporte da mão de obra produtiva (proporcional) | Alimentação, vestimenta, cursos, plano de saúde e seguro de vida da mão de obra (salvo regra específica de limpeza/conservação) |
+| **Moldes/modelos** não contabilizados no imobilizado; peças/manutenção que aumentem vida útil em **até 1 ano**; limpeza/dedetização de ativos produtivos; **testes de qualidade** antes da comercialização; subcontratação de parcela do serviço; frete/seguro na aquisição de insumos/imobilizado (mesmo desonerados) | Combustíveis/veículos administrativos, de vendas, cobrança ou entrega; inspeções regulares de imobilizado; auditoria/certificação; testes de qualidade no SAC/entrega; operações comerciais, administrativas, contábeis e jurídicas |
+
+- **Produtos monofásicos usados como insumo (IN 2.121, art. 178, p. 41):** a vedação do art. 160, I, não se aplica a produtos de tributação concentrada usados como insumo, desde que tenha havido pagamento das contribuições em etapa anterior.
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 3º, caput, I, II e § 13 (Planalto, vigente)
+> Art. 3o Do valor apurado na forma do art. 2o a pessoa jurídica poderá descontar créditos calculados em relação a: (Produção de efeito) (Vide Medida Provisória nº 497, de 2010) (Regulamento) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> I - bens adquiridos para revenda, exceto em relação às mercadorias e aos produtos referidos: (Redação dada pela Lei nº 10.865, de 2004)
+> a) no inciso III do § 3o do art. 1o desta Lei; e (Redação dada pela Lei nº 11.727, de 2008) (Produção de efeitos)
+> b) nos §§ 1o e 1o-A do art. 2o desta Lei; (Redação dada pela lei nº 11.787, de 2008) (Vide Lei nº 9.718, de 1998)
+> II - bens e serviços, utilizados como insumo na prestação de serviços e na produção ou fabricação de bens ou produtos destinados à venda, inclusive combustíveis e lubrificantes, exceto em relação ao pagamento de que trata o art. 2o da Lei no 10.485, de 3 de julho de 2002, devido pelo fabricante ou importador, ao concessionário, pela intermediação ou entrega dos veículos classificados nas posições 87.03 e 87.04 da Tipi; (Redação dada pela Lei nº 10.865, de 2004)
+> (...)
+> § 13. Deverá ser estornado o crédito da COFINS relativo a bens adquiridos para revenda ou utilizados como insumos na prestação de serviços e na produção ou fabricação de bens ou produtos destinados à venda, que tenham sido furtados ou roubados, inutilizados ou deteriorados, destruídos em sinistro ou, ainda, empregados em outros produtos que tenham tido a mesma destinação. (Incluído pela Lei nº 10.865, de 2004)
+
+> [!tip]- Lupa: os quatro pares de confronto favoritos da banca em insumos
+> **A ideia em uma frase:** tudo o que toca o **processo produtivo** (ou decorre de **lei**) entra; o que é **pós-produção/comercial/administrativo** (ou decorre de **acordo coletivo**) sai.
+> **O passo a passo:** teste os 4 pares na prova: (1) embalagem de **apresentação** (sim) × **transporte** (não); (2) frete entre estabelecimentos de **insumo/em elaboração** (sim) × **produto acabado** (não); (3) exigência por **norma legal/infralegal** ou **EPI** (sim) × **acordo/convenção coletiva** (não); (4) **molde fora do imobilizado** (sim) × **no imobilizado** (não como insumo — vai para depreciação).
+> **O erro clássico:** trocar transporte de produto em elaboração por transporte de produto acabado, ou dar crédito para benefício previsto em convenção coletiva.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: créditos no regime não cumulativo — regras gerais, vedações, ICMS pós-Lei 14.592/2023 e manutenção (Lei 10.833, arts. 3º, §§ 1º a 3º e 10, e 13; Lei 11.033, art. 17)]]: regras gerais e alíquotas (1,65% / 7,6%) aplicadas a estas bases.
+
+### PIS e COFINS: créditos sobre ativo imobilizado, intangível, depreciação, arrendamento e demais despesas básicas (Lei 10.833, art. 3º, III a XI, §§ 14 e 16; IN RFB 2.121/2022, arts. 179 a 192)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Imobilizado e intangível (Lei 10.833, art. 3º, VI, VII e XI; IN 2.121, arts. 179–189, p. 41–47):** o crédito recai sobre os **encargos de depreciação ou amortização** incorridos no mês (taxas da RFB — IN 1.700/2017; seguro e frete na aquisição integram o custo; critério escolhido deve ser o mesmo para PIS e COFINS) de: **(I)** máquinas, equipamentos e bens do imobilizado para produção, prestação de serviços ou **locação a terceiros**; **(II)** edificações e benfeitorias em imóveis **próprios ou de terceiros** usados nas atividades; **(III)** **ativo intangível** adquirido para produção ou serviços.
+- **Opções aceleradas de crédito sobre imobilizado (irretratáveis no recolhimento):**
+
+| Bem do ativo imobilizado | Prazo opcional de apropriação | Restrições |
+| --- | --- | --- |
+| **Máquinas e equipamentos novos** (produção/serviços) | <mark>Imediato (integral)</mark> (Lei 11.774/2008) ou **48 meses (1/48)** (art. 3º, § 14) | A opção imediata exige bem **novo** e produção/serviços (não locação) |
+| **Edificações novas ou construídas** (produção/serviços) | <mark>24 meses (1/24)</mark> a partir da conclusão da obra (Lei 11.488/2007, art. 6º) | Exclui **terreno**, mão de obra PF e bens/serviços sem PIS/COFINS |
+| **Embalagens de vidro retornáveis** (TIPI 7010.90.21) | <mark>12 meses (1/12)</mark> (art. 3º, § 16) | Vedado para vasilhames usados ou reavaliação |
+
+- **Vedações no imobilizado (IN 2.121, arts. 180, 181 e 183, p. u., p. 42–44):** vedado crédito sobre **bens usados**, encargos de empréstimos capitalizados, custos de desmontagem/remoção/restauração, bem arrendado na **arrendatária** (e contratos assemelhados), ganhos/perdas de **valor justo**, **reavaliação** e **depreciação acelerada incentivada** do RIR/2018 (art. 324). Em **concessões de serviços públicos** (art. 189), o crédito sobre infraestrutura só é aproveitado à medida da amortização do intangível ou do recebimento do ativo financeiro.
+- **Arrendamento mercantil — arrendador × arrendatário (arts. 190 e 191, III, p. 47–48):** o **arrendador** pode creditar o custo de aquisição/construção proporcionalmente a cada contraprestação; o **arrendatário** não credita o bem no imobilizado, mas credita o valor das **contraprestações** pagas a PJ, <mark>exceto quando a arrendadora for optante pelo Simples Nacional</mark>.
+- **Demais créditos básicos (Lei 10.833, art. 3º, III, IV, V, VIII, IX e X; IN 2.121, arts. 191–192, p. 48–49):**
+  - (III) **energia elétrica e energia térmica** (inclusive vapor) consumida nos estabelecimentos da PJ;
+  - (IV) **aluguéis** de prédios, máquinas e equipamentos pagos a PJ, usados nas atividades da empresa;
+  - (V) contraprestações de **arrendamento mercantil** (exceto de optante pelo Simples); ⚠️ *Trava (art. 191, p. u.):* <mark>vedado crédito de aluguel ou leasing de bem que já tenha integrado o patrimônio da própria PJ</mark> (*sale-leaseback*);
+  - (VIII) **bens recebidos em devolução** cuja receita integrou a base não cumulativa do mês ou de mês anterior (apropriado no mês da devolução, sem o ICMS excluído na venda);
+  - (IX) **armazenagem** de mercadoria e **frete na operação de venda** (revenda/insumos), quando o <mark>ônus for suportado pelo vendedor</mark>;
+  - (X) vale-transporte, vale-refeição/alimentação, fardamento ou uniforme fornecidos aos empregados **apenas** por PJ de serviços de <mark>limpeza, conservação e manutenção</mark>.
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 3º, III a XI (Planalto, vigente)
+> **Art. 3º** (...)
+> III - energia elétrica e energia térmica, inclusive sob a forma de vapor, consumidas nos estabelecimentos da pessoa jurídica; (Redação dada pela Lei nº 11.488, de 2007)
+> IV - aluguéis de prédios, máquinas e equipamentos, pagos a pessoa jurídica, utilizados nas atividades da empresa;
+> V - valor das contraprestações de operações de arrendamento mercantil de pessoa jurídica, exceto de optante pelo Sistema Integrado de Pagamento de Impostos e Contribuições das Microempresas e das Empresas de Pequeno Porte - SIMPLES; (Redação dada pela Lei nº 10.865, de 2004)
+> VI - máquinas, equipamentos e outros bens incorporados ao ativo imobilizado, adquiridos ou fabricados para locação a terceiros, ou para utilização na produção de bens destinados à venda ou na prestação de serviços; (Redação dada pela Lei nº 11.196, de 2005)
+> VII - edificações e benfeitorias em imóveis próprios ou de terceiros, utilizados nas atividades da empresa;
+> VIII - bens recebidos em devolução cuja receita de venda tenha integrado faturamento do mês ou de mês anterior, e tributada conforme o disposto nesta Lei;
+> IX - armazenagem de mercadoria e frete na operação de venda, nos casos dos incisos I e II, quando o ônus for suportado pelo vendedor.
+> X - vale-transporte, vale-refeição ou vale-alimentação, fardamento ou uniforme fornecidos aos empregados por pessoa jurídica que explore as atividades de prestação de serviços de limpeza, conservação e manutenção. (Incluído pela Lei nº 11.898, de 2009)
+> XI - bens incorporados ao ativo intangível, adquiridos para utilização na produção de bens destinados a venda ou na prestação de serviços. (Incluído pela Lei nº 12.973, de 2014) (Vigência)
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: créditos básicos — revenda, insumos (essencialidade e relevância) e estorno (Lei 10.833, art. 3º, I, II e § 13; IN RFB 2.121/2022, arts. 173 a 178)]]: por que o bem no imobilizado não é insumo — ele gera crédito aqui, pela depreciação.
+
+### PIS e COFINS: créditos diferenciados, vedações específicas e créditos presumidos — estoque de abertura, agro e transporte (Lei 10.833, arts. 3º, §§ 19–20, 4º, 7º e 12; IN RFB 2.121/2022, arts. 193 a 213)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro de créditos diferenciados, vedações específicas e presumidos (p. 49–56):**
+
+| Categoria | Regra principal | Detalhe / alíquota |
+| --- | --- | --- |
+| **Diferenciados** (arts. 193–198) | **ZFM e ALC** (PJ fora da ZFM/ALC comprando produção industrial aprovada); **atividade imobiliária** (custo orçado em unidade não concluída); **papel imune** para impressão de periódicos; **tributação concentrada** (produtor/fabricante comprando de outro fabricante/importador) | Papel imune: **0,8% (PIS) / 3,2% (COFINS)**; tributação concentrada = valor devido pelo vendedor |
+| **Vedações específicas** (arts. 199–203) | **Publicidade** (vedado crédito sobre valores excluídos de rádio/TV/jornais/revistas); **contratos públicos com diferimento** (crédito só na proporção da receita reconhecida); **atividade imobiliária** (crédito só a partir da venda e à medida do recebimento); **concessionário de veículos 87.03/87.04** | Segue simetria com o diferimento/exclusão da receita |
+| **Estoque de abertura** (Lei 10.833, art. 12; IN 2.121, arts. 204–205) | PJ que migra do **lucro presumido ou Simples** para o lucro real (não cumulativo): crédito presumido sobre estoques de revenda, insumos, produtos acabados e em elaboração (adquiridos de PJ no País) | <mark>0,65% (PIS) e 3% (COFINS)</mark> em **12 parcelas mensais** iguais e sucessivas (sem ICMS e IPI) |
+| **Agropecuária, café, soja e leite** (arts. 206–209) | Créditos presumidos para produção de mercadorias de origem animal/vegetal, exportação de café, cadeia da soja e *Programa Mais Leite Saudável* (leite *in natura*, inclusive de PF) | Regras setoriais (Leis 10.925, 12.599 e 12.865 — só pelo PDF) |
+| **Transporte de carga (PF autônomo ou PJ Simples)** (Lei 10.833, art. 3º, §§ 19 e 20; IN 2.121, arts. 210–211) | Contratação de frete prestado por **PF transportador autônomo** (crédito presumido) ou **PJ transportadora do Simples** | <mark>75% da alíquota normal</mark>: **1,2375% (PIS)** e **5,7% (COFINS)** |
+| **Selos de controle e fármacos** (arts. 212–213) | Taxa de selos de controle/contadores de produção (Lei 12.995/2014, art. 13); regime especial de medicamentos tarja vermelha/preta (Lei 10.147/2000) | Só pelo PDF |
+
+- ⚠️ **Divergência do PDF (p. 55) — Lei 14.440/2022:** o PDF (arts. 210–211 da IN 2.121) restringe o crédito de 75% sobre transportador autônomo PF ou PJ Simples à *subcontratação por empresa de transporte rodoviário de carga*. Na **Lei 10.833, art. 3º, § 19** (redação da **Lei 14.440/2022**), o benefício foi ampliado para <mark>as pessoas jurídicas que contratem serviço de transporte de carga</mark> prestado por PF autônomo ou PJ Simples.
+
+> [!quote]- Texto literal: Lei 10.833/2003, arts. 3º, §§ 19 e 20, e 12, caput e §§ 1º a 5º (Planalto, vigente)
+> **Art. 3º** (...)
+> § 19. As pessoas jurídicas que contratem serviço de transporte de carga prestado por: (Redação dada pela Lei nº 14.440, de 2022)
+> I – pessoa física, transportador autônomo, poderá descontar, da Cofins devida em cada período de apuração, crédito presumido calculado sobre o valor dos pagamentos efetuados por esses serviços; (Incluído pela Lei nº 11.051, de 2004)
+> II - pessoa jurídica transportadora, optante pelo SIMPLES, poderá descontar, da Cofins devida em cada período de apuração, crédito calculado sobre o valor dos pagamentos efetuados por esses serviços. (Incluído pela Lei nº 11.051, de 2004) (Vigência)
+> § 20. Relativamente aos créditos referidos no § 19 deste artigo, seu montante será determinado mediante aplicação, sobre o valor dos mencionados pagamentos, de alíquota correspondente a 75% (setenta e cinco por cento) daquela constante do art. 2o desta Lei. (Incluído pela Lei nº 11.051, de 2004) (Vigência)
+> 
+> Art. 12. A pessoa jurídica contribuinte da COFINS, submetida à apuração do valor devido na forma do art. 3o, terá direito a desconto correspondente ao estoque de abertura dos bens de que tratam os incisos I e II daquele mesmo artigo, adquiridos de pessoa jurídica domiciliada no País, existentes na data de início da incidência desta contribuição de acordo com esta Lei. (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> § 1o O montante de crédito presumido será igual ao resultado da aplicação do percentual de 3% (três por cento) sobre o valor do estoque.
+> § 2o O crédito presumido calculado segundo os §§ 1o, 9o e 10 deste artigo será utilizado em 12 (doze) parcelas mensais, iguais e sucessivas, a partir da data a que se refere o caput deste artigo. (Redação dada pela Lei nº 10.925, de 2004) (Vide Lei nº 10.925, de 2004)
+> § 3o O disposto no caput aplica-se também aos estoques de produtos acabados e em elaboração.
+> § 4o A pessoa jurídica referida no art. 4o que, antes da data de início da vigência da incidência não-cumulativa da COFINS, tenha incorrido em custos com unidade imobiliária construída ou em construção poderá calcular crédito presumido, naquela data, observado:
+> I - no cálculo do crédito será aplicado o percentual previsto no § 1o sobre o valor dos bens e dos serviços, inclusive combustíveis e lubrificantes, adquiridos de pessoas jurídicas domiciliadas no País, utilizados como insumo na construção;
+> II - o valor do crédito presumido apurado na forma deste parágrafo deverá ser utilizado na proporção da receita relativa à venda da unidade imobiliária, à medida do recebimento.
+> § 5o A pessoa jurídica que, tributada com base no lucro presumido ou optante pelo SIMPLES, passar a ser tributada com base no lucro real, na hipótese de sujeitar-se à incidência não-cumulativa da COFINS, terá direito ao aproveitamento do crédito presumido na forma prevista neste artigo, calculado sobre o estoque de abertura, devidamente comprovado, na data da mudança do regime de tributação adotado para fins do imposto de renda.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: exclusões específicas por setor — cooperativas, saúde, publicidade, PPP, rede arrecadadora e contratos públicos (IN RFB 2.121/2022, arts. 28 a 37)]]: a vedação de crédito das agências de publicidade e o diferimento nos contratos públicos espelham aquelas exclusões.
+
+### PIS e COFINS: apuração mensal, prazo de recolhimento (25º dia) e dedução de retenções (Lei 10.833, art. 11; IN RFB 2.121/2022, arts. 113, 114 e 120)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Apuração (IN RFB 2.121/2022, art. 113, p. 27–28):** período <mark>mensal</mark>, considerando-se ocorrido o fato gerador no **último dia do mês** de referência (no não cumulativo, faz-se o encontro de débitos e créditos ao fim de cada mês).
+- **Prazo de pagamento (Lei 10.833, art. 11; IN 2.121, art. 114, p. 28–29):** até o <mark>25º dia do mês subsequente</mark> ao do fato gerador (ou ao da venda pelo substituto tributário). Se o dia 25 não for dia útil, o prazo é **antecipado** para o primeiro dia útil anterior (parágrafo único).
+- **Dedução de retenções na fonte (IN 2.121, art. 120, p. 28–29):** a PJ pode deduzir do valor a pagar as contribuições efetivamente retidas na fonte até o mês imediatamente anterior ao do vencimento.
+
+> [!quote]- Texto literal: Lei 10.833/2003, art. 11 (Planalto, vigente)
+> Art. 11. A contribuição de que trata o art. 1o desta Lei deverá ser paga até o 25o (vigésimo quinto) dia do mês subsequente ao de ocorrência do fato gerador. (Redação dada pela Lei nº 11.933, de 2007) (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> Parágrafo único. Se o dia do vencimento de que trata o caput deste artigo não for dia útil, considerar-se-á antecipado o prazo para o primeiro dia útil que o anteceder. (Incluído pela Lei nº 11.933, de 2007)
+
+> [!info]- Ponte
+> - [[#IRRF: retenções na fonte]]: disciplina das retenções na fonte (ficha 10).
+
+### PIS e COFINS: Reintegra, regime misto (rateio), compensação e ressarcimento trimestral (Lei 10.833, arts. 3º, §§ 7º–9º, e 6º; Lei 13.043/2014; IN RFB 2.121/2022, arts. 235 a 250)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Reintegra (Lei 13.043/2014, arts. 22–29, e Decreto 8.415/2015, art. 2º, conferidos no Planalto em 13/12/2026; IN 2.121, arts. 235–243, só pelo PDF; p. 66–70):** crédito por percentual fixado pelo Executivo **entre 0,1% e 3%** (art. 22, § 1º, redação da LC 216/2025): <mark>0,1%</mark> desde 1º/6/2018 (Decreto 8.415, art. 2º, § 7º, IV), mas <mark style="background:rgba(255,0,0,0.25)">3% para MEI, ME e EPP de 1º/8/2025 a 31/12/2026</mark> (§ 7º-A, Decreto 12.565/2025), sobre a receita de exportação (direta ou via comercial exportadora; **vendas nacionais à ZFM** equiparam-se à exportação) de bem cumulativamente: **(I)** industrializado no País (transformação, beneficiamento, montagem ou renovação/recondicionamento); **(II)** listado no Anexo VI da TIPI; e **(III)** custo de insumos importados dentro do limite do Anexo VI (insumos do **Mercosul** com origem contam como nacionais). Divisão: **17,84% PIS / 82,16% COFINS**. Uso após encerramento do trimestre e averbação: compensação com tributos RFB ou ressarcimento. **Não se aplica à comercial exportadora** (art. 243); se esta revender no mercado interno ou não exportar em **180 dias** da NF, recolhe o crédito com Selic e multa **de mora ou de ofício** até o **10º dia subsequente** (Lei 13.043, art. 25; IN, art. 242).
+- **Regime misto — parcialmente não cumulativo (Lei 10.833, art. 3º, §§ 7º–9º; IN 2.121, art. 244, p. 70–71):** o crédito calcula-se **exclusivamente** sobre custos/despesas vinculados às receitas não cumulativas, por opção entre dois métodos (consistente por todo o **ano-calendário** e **igual para PIS e COFINS**):
+  - **(I) Apropriação direta** (contabilidade de custos integrada e coordenada com a escrituração); ou
+  - **(II) Rateio proporcional** (relação entre receita bruta não cumulativa e receita bruta total do mês).
+- **Compensação e ressarcimento (Lei 10.833, art. 6º; Lei 11.116/2005, art. 16; IN 2.121, arts. 245–250, p. 71–74):**
+  - **Exportação (art. 6º):** não incide PIS/COFINS sobre exportação de mercadorias, serviços ao exterior com ingresso de divisas e vendas a comercial exportadora com fim específico. Créditos vinculados podem ser usados em: (1) desconto das demais operações internas; (2) **compensação** com débitos próprios de tributos administrados pela RFB; e (3) **ressarcimento em dinheiro** ao fim do trimestre-calendário. ⚠️ *Trava (§ 4º):* <mark>vedado à comercial exportadora</mark> apurar créditos vinculados à exportação das mercadorias compradas com fim específico.
+  - **Vendas com suspensão, isenção, alíquota zero ou não incidência (art. 247):** saldo acumulado ao final de cada **trimestre-calendário** pode ser objeto de **compensação** com tributos RFB ou **ressarcimento**.
+
+> [!quote]- Texto literal: Lei 13.043/2014, arts. 22, § 1º, e 25; Decreto 8.415/2015, art. 2º, § 7º, IV, e § 7º-A (Planalto, 13/12/2026)
+> **Lei 13.043**, Art. 22. (...) § 1º O percentual referido no caput deste artigo poderá variar entre 0,1% (um décimo por cento) e 3% (três por cento), admitidas diferenciações por bem e por porte de empresa. (Redação dada pela Lei Complementar nº 216, de 2025)
+> Art. 25. A ECE é obrigada ao recolhimento de valor correspondente ao crédito atribuído à empresa produtora vendedora se: I - revender, no mercado interno, os produtos adquiridos para exportação; ou II - no prazo de 180 (cento e oitenta) dias, contado da data da emissão da nota fiscal de venda pela empresa produtora, não houver efetuado a exportação dos produtos para o exterior.
+> Parágrafo único. O recolhimento do valor referido no caput deverá ser efetuado: I - acrescido de multa de mora ou de ofício e de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia - SELIC (...); II - a título da Contribuição para o PIS/Pasep e da Cofins, nas proporções definidas no § 5º do art. 22; e III - até o 10º (décimo) dia subsequente: a) ao da revenda no mercado interno; ou b) ao do vencimento do prazo estabelecido para a efetivação da exportação para o exterior.
+>
+> **Decreto 8.415**, Art. 2º (...) § 7º O percentual de que trata o caput será de: (...) IV - um décimo por cento, a partir de 1º de junho de 2018.
+> § 7º-A Entre 1º de agosto de 2025 e 31 de dezembro de 2026, o percentual de 3% (três por cento) de que trata o caput será aplicado para microempreendedores individuais, microempresas e empresas de pequeno porte, nos termos do disposto na Lei Complementar nº 123, de 14 de dezembro de 2006. (Incluído pelo Decreto nº 12.565, de 2025)
+
+> [!quote]- Texto literal: Lei 10.833/2003, arts. 3º, §§ 7º a 9º, e 6º (Planalto, vigente)
+> **Art. 3º** (...)
+> § 7o Na hipótese de a pessoa jurídica sujeitar-se à incidência não-cumulativa da COFINS, em relação apenas à parte de suas receitas, o crédito será apurado, exclusivamente, em relação aos custos, despesas e encargos vinculados a essas receitas.
+> § 8o Observadas as normas a serem editadas pela Secretaria da Receita Federal, no caso de custos, despesas e encargos vinculados às receitas referidas no § 7o e àquelas submetidas ao regime de incidência cumulativa dessa contribuição, o crédito será determinado, a critério da pessoa jurídica, pelo método de:
+> I - apropriação direta, inclusive em relação aos custos, por meio de sistema de contabilidade de custos integrada e coordenada com a escrituração; ou
+> II - rateio proporcional, aplicando-se aos custos, despesas e encargos comuns a relação percentual existente entre a receita bruta sujeita à incidência não-cumulativa e a receita bruta total, auferidas em cada mês.
+> § 9o O método eleito pela pessoa jurídica para determinação do crédito, na forma do § 8o, será aplicado consistentemente por todo o ano-calendário e, igualmente, adotado na apuração do crédito relativo à contribuição para o PIS/PASEP não-cumulativa, observadas as normas a serem editadas pela Secretaria da Receita Federal.
+> 
+> Art. 6o A COFINS não incidirá sobre as receitas decorrentes das operações de: (Produção de efeito) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> I - exportação de mercadorias para o exterior;
+> II - prestação de serviços para pessoa física ou jurídica residente ou domiciliada no exterior, cujo pagamento represente ingresso de divisas; (Redação dada pela Lei nº 10.865, de 2004)
+> III - vendas a empresa comercial exportadora com o fim específico de exportação.
+> § 1o Na hipótese deste artigo, a pessoa jurídica vendedora poderá utilizar o crédito apurado na forma do art. 3o, para fins de:
+> I - dedução do valor da contribuição a recolher, decorrente das demais operações no mercado interno;
+> II - compensação com débitos próprios, vencidos ou vincendos, relativos a tributos e contribuições administrados pela Secretaria da Receita Federal, observada a legislação específica aplicável à matéria.
+> § 2o A pessoa jurídica que, até o final de cada trimestre do ano civil, não conseguir utilizar o crédito por qualquer das formas previstas no § 1o poderá solicitar o seu ressarcimento em dinheiro, observada a legislação específica aplicável à matéria.
+> § 3o O disposto nos §§ 1o e 2o aplica-se somente aos créditos apurados em relação a custos, despesas e encargos vinculados à receita de exportação, observado o disposto nos §§ 8o e 9o do art. 3o.
+> § 4o O direito de utilizar o crédito de acordo com o § 1o não beneficia a empresa comercial exportadora que tenha adquirido mercadorias com o fim previsto no inciso III do caput, ficando vedada, nesta hipótese, a apuração de créditos vinculados à receita de exportação.
+
+> [!tip]- Lupa: quando o crédito sai de PIS/COFINS e vira dinheiro ou compensação com outros tributos
+> **A ideia em uma frase:** no dia a dia o crédito só abate PIS/COFINS (regra geral); só quando fica **preso** por exportação ou saída desonerada (alíquota zero, isenção, suspensão, não incidência) é que a lei libera compensar com outros tributos da RFB ou pedir ressarcimento trimestral.
+> **O passo a passo:** (1) empresa mista separa créditos por apropriação direta ou rateio proporcional (mesmo método no ano inteiro e para PIS e COFINS); (2) desconta de débitos de PIS/COFINS no mercado interno; (3) se sobrar crédito vinculado a **exportação** ou **saída desonerada** ao fim do **trimestre-calendário**, pode compensar com outros tributos RFB (PER/DCOMP) ou pedir ressarcimento; (4) **comercial exportadora** não gera crédito de exportação nem Reintegra.
+> **O erro clássico:** achar que qualquer saldo credor de PIS/COFINS pode ser ressarcido em dinheiro imediatamente, ou permitir que a comercial exportadora aproveite o crédito da exportação ou do Reintegra.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: sujeição ao regime cumulativo × não cumulativo, exceções por sujeito e por receita e regime de caixa (Lei 10.833, art. 10; IN RFB 2.121/2022, arts. 122 a 126 e 145 a 147)]]: quando uma PJ do lucro real cai no regime misto.
+> - [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: o lado aduaneiro do Reintegra e da comercial exportadora.
+
+### PIS/PASEP-Importação e COFINS-Importação: incidência e créditos na importação (CF, art. 195, IV; Lei 10.865/2004; IN RFB 2.121/2022, arts. 216 a 234)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base constitucional e matriz (CF, art. 195, IV, EC 42/2003; Lei 10.865/2004, art. 1º — conferido no Planalto em 13/12/2026, p. 57–58):** a Lei 10.865 é **conversão da MP 164/2004** e institui as contribuições com base nos arts. 149, § 2º, II, e 195, IV, da CF; instituídas pela MP 164/2004 (exemplo de MP instituindo tributo) e administradas pela RFB.
+
+| Elemento | Importação de BENS | Importação de SERVIÇOS |
+| --- | --- | --- |
+| **Fato gerador** | Entrada de bens estrangeiros no território nacional (momento: **registro da DI** para consumo) | Pagamento, crédito, entrega, emprego ou remessa a residente no exterior (momento: na prática do ato) |
+| **Contribuinte** | Importador (PF ou PJ) | Contratante (PF ou PJ) ou **beneficiário** do serviço (se o contratante também residir no exterior) |
+| **Base de cálculo** | <mark>Apenas o valor aduaneiro</mark> (excluídos ICMS e as próprias contribuições) | Valor pago/remetido antes da retenção do IR, **acrescido do ISS e das próprias contribuições** |
+
+- **Créditos na importação (IN 2.121, arts. 216 a 234 — só pelo PDF, p. 58–65):**
+  - Somente para PJ no **regime não cumulativo** (art. 216) e sobre valores **efetivamente pagos** na importação (art. 217);
+  - **Adicional da COFINS-Importação (art. 218; STF, RE 1.178.310/PR, 2020):** <mark>não gera direito a crédito</mark>;
+  - **Base do crédito (art. 219):** base da contribuição na importação acrescida do **IPI vinculado à importação** quando integrar o custo de aquisição; saídas desoneradas **mantêm** o crédito (Lei 11.033, art. 17 / art. 220);
+  - **Hipóteses:** bens para revenda; insumos (mesmo conceito do art. 176, incluindo **direitos autorais** pagos pela indústria fonográfica); depreciação de imobilizado (com opções de 1/48, imediata para máquinas novas e 1/12 para vasilhames); energia elétrica e aluguéis/leasing de prédios, máquinas, equipamentos, **embarcações e aeronaves** (art. 228);
+  - **Vedações (art. 229):** importações sujeitas à **ST**, vinculadas a receita **cumulativa** ou **não sujeitas ao pagamento** na importação. Créditos diferenciados (arts. 230–234): concentrados (veículos, autopeças, pneus, fármacos, perfumaria), papel imune e nafta/petroquímicos básicos.
+
+> [!quote]- Texto literal: IN RFB 2.121/2022, arts. 216 a 220, 228 e 229 (PDF 16, p. 58–63 — só pelo PDF)
+> Art. 216. O disposto neste Capítulo alcança somente as pessoas jurídicas sujeitas ao regime de apuração não cumulativa (Lei nº 10.865, de 2004, art. 15, caput; e Lei nº 11.116, de 2005, art. 8º, caput).
+> Art. 217. O direito ao crédito de que trata este Capítulo aplica-se em relação à Contribuição para o PIS/Pasep-Importação e à Cofins-Importação efetivamente pagas na importação de bens e serviços (Lei nº 10.865, de 2004, art. 15, § 1º).
+> Art. 218. O valor da Cofins-Importação pago em decorrência do adicional de alíquota de que trata o art. 279 não gera direito ao desconto do crédito de que trata este Capítulo (Lei nº 10.865, de 2004, art. 15, § 1º-A, e art. 17, § 2º-A (...); e Recurso Extraordinário (RE) STF nº 1.178.310/PR, de 16 de setembro de 2020).
+> Art. 219. Os créditos de que trata esta Seção serão determinados mediante a aplicação dos percentuais de que trata o art. 274 sobre o valor que serviu de base de cálculo da Contribuição para o PIS/Pasep-Importação e da Cofins-Importação (...), acrescido do IPI vinculado à importação quando integrante do custo de aquisição (Lei nº 10.865, de 2004, art. 15, § 3º).
+> Art. 228. Compõem a base de cálculo dos créditos (...): I - energia elétrica consumida nos estabelecimentos da pessoa jurídica; II - aluguéis de prédios, máquinas e equipamentos, embarcações e aeronaves, utilizados na atividade da empresa; e III - contraprestação de operações de arrendamento mercantil de prédios, máquinas e equipamentos, embarcações e aeronaves, utilizados na atividade da empresa.
+> Art. 229. Não darão direito a crédito da Contribuição para o PIS/Pasep e da Cofins, as importações de bens ou serviços: I - sujeitos à substituição tributária (...); II - cuja receita de venda esteja sujeita ao regime de apuração cumulativa (...); e III - não sujeitos ao pagamento da Contribuição para o PIS/Pasep-Importação e da Cofins-Importação.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Tributos incidentes sobre o comércio exterior]]: o quadro aduaneiro completo da importação e a substituição pela CBS na importação.
+
+**Isenções (Lei 10.865/2004, art. 9º) × Alíquota zero (art. 8º, § 12):** as isenções do art. 9º exigem cumprimento dos mesmos requisitos da isenção do IPI (§ 1º) e alcançam entes públicos (União, Estados, DF, Municípios, autarquias e fundações públicas), missões diplomáticas/organismos internacionais, amostras/remessas sem valor comercial, remessas postais/encomendas aéreas a PF, **bagagem de viajantes**, loja franca, comércio de fronteira, **drawback isenção** (⚠️ não abrange restituição) e doações de obras de arte a museus. Já os <mark style="background:#fff88f">programas (softwares) de leitores de tela para deficientes visuais</mark> têm **alíquota zero** (art. 8º, § 12, XXXV), e **não isenção** (motivo da anulação da Q62 ATRFB 2023).
+
+> [!quote]- Texto literal: Lei 10.865/2004, art. 8º, § 12, XXXV, e art. 9º (Planalto, baixado 2026-12-17)
+> **Art. 8º, § 12.** Ficam reduzidas a 0 (zero) as alíquotas das contribuições, nas hipóteses de importação de: (...) **XXXV** - programas - *softwares* - de leitores de tela que convertem texto em voz sintetizada para auxílio de pessoas com deficiência visual;
+> **Art. 9º** São isentas das contribuições de que trata o art. 1º desta Lei:
+> **I** - as importações realizadas: a) pela União, Estados, Distrito Federal e Municípios, suas autarquias e fundações instituídas e mantidas pelo poder público; b) pelas Missões Diplomáticas e Repartições Consulares de caráter permanente e pelos respectivos integrantes; c) pelas representações de organismos internacionais de caráter permanente, inclusive os de âmbito regional, dos quais o Brasil seja membro, e pelos respectivos integrantes;
+> **II** - as hipóteses de: a) amostras e remessas postais internacionais, sem valor comercial; b) remessas postais e encomendas aéreas internacionais, destinadas a pessoa física; c) bagagem de viajantes procedentes do exterior e bens importados a que se apliquem os regimes de tributação simplificada ou especial; d) bens adquiridos em loja franca no País; e) bens trazidos do exterior, no comércio característico das cidades situadas nas fronteiras terrestres, destinados à subsistência da unidade familiar de residentes nas cidades fronteiriças brasileiras; f) bens importados sob o regime aduaneiro especial de drawback, na modalidade de isenção; g) objetos de arte, classificados nas posições 97.01, 97.02, 97.03 e 97.06 da NCM, recebidos em doação, por museus instituídos e mantidos pelo poder público ou por outras entidades culturais reconhecidas como de utilidade pública; e h) máquinas, equipamentos, aparelhos e instrumentos, e suas partes e peças de reposição, acessórios, matérias-primas e produtos intermediários, importados por instituições científicas e tecnológicas e por cientistas e pesquisadores, conforme o disposto na Lei nº 8.010, de 29 de março de 1990.
+> **§ 1º** As isenções de que tratam os incisos I e II deste artigo somente serão concedidas se satisfeitos os requisitos e condições exigidos para o reconhecimento de isenção do Imposto sobre Produtos Industrializados - IPI.
+
+> [!info]- Ponte
+> [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] (drawback isenção vs. suspensão/restituição) · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q62]]
+
+### PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Regra central (MP 2.158-35/2001, art. 13, conferido no Planalto em 13/12/2026; IN 2.121, arts. 8º e 300–305, só pelo PDF; p. 4 e 74–78):** alíquota de <mark>1%</mark> sobre a folha de salários mensal; fato gerador é a **constituição da obrigação de pagar salários** (art. 300). A Academia Brasileira de Letras, a ABI e o IHGB são **isentos** do PIS-folha (art. 13-A, Lei 13.353/2016). Essas 10 entidades **não** são contribuintes do PIS sobre a receita ou faturamento (ponto cobrado na **Q39 da AFRFB 2023**):
+  - (I) templos de qualquer culto; (II) partidos políticos; (III) instituições de educação e assistência social (art. 12 da Lei 9.532); (IV) filantrópicas, recreativas, culturais, científicas e associações (art. 15 da Lei 9.532); (V) **<mark style="background:rgba(255,0,0,0.25)">sindicatos, federações e confederações</mark>**; (VI) **serviços sociais autônomos** (Sistema S — ex.: Senac); (VII) conselhos de fiscalização profissional; (VIII) fundações privadas e fundações públicas; (IX) **condomínios** residenciais ou comerciais; (X) **OCB** e Organizações Estaduais de Cooperativas.
+- **Cooperativas com exclusão do Fates (art. 301, § 1º):** nos meses em que usarem as exclusões dos arts. 316 a 322, pagam PIS sobre a receita **e também** PIS sobre a folha de salários.
+- **Imunidade das beneficentes (CF, art. 195, § 7º; art. 301, § 2º):** entidades beneficentes de assistência social certificadas **não sofrem incidência** do PIS-folha. ⚠️ *Divergência do PDF (p. 76):* o art. 301, § 2º, transcrito cita a antiga **Lei 12.101/2009**, revogada pela **LC 187/2021** (art. 47, II). A LC 187, art. 4º, estende a imunidade expressamente às contribuições do **art. 239 da CF** (PIS) (Planalto, conferido em 07/12/2026).
+- **Base de cálculo e prazo (arts. 303 e 305):** total das remunerações pagas ou creditadas a empregados (Lei 8.212, art. 22, I), **excluídas** as parcelas do **art. 28, § 9º, da Lei 8.212** (benefícios previdenciários exceto salário-maternidade, PAT *in natura*, férias indenizadas + dobra, vale-transporte, diárias, PLR legal, complementação de auxílio-doença extensiva a todos, vale-cultura, prêmios e abonos). Pagamento até o <mark>25º dia do mês subsequente</mark> (antecipa se não for dia útil).
+
+> [!quote]- Texto literal: MP 2.158-35/2001, arts. 13 e 13-A (Planalto, 13/12/2026)
+> Art. 13. A contribuição para o PIS/PASEP será determinada com base na folha de salários, à alíquota de um por cento, pelas seguintes entidades:
+> I - templos de qualquer culto; II - partidos políticos; III - instituições de educação e de assistência social a que se refere o art. 12 da Lei nº 9.532, de 10 de dezembro de 1997; IV - instituições de caráter filantrópico, recreativo, cultural, científico e as associações, a que se refere o art. 15 da Lei nº 9.532, de 1997; V - sindicatos, federações e confederações; VI - serviços sociais autônomos, criados ou autorizados por lei; VII - conselhos de fiscalização de profissões regulamentadas; VIII - fundações de direito privado e fundações públicas instituídas ou mantidas pelo Poder Público; IX - condomínios de proprietários de imóveis residenciais ou comerciais; e X - a Organização das Cooperativas Brasileiras - OCB e as Organizações Estaduais de Cooperativas previstas no art. 105 e seu § 1º da Lei nº 5.764, de 16 de dezembro de 1971.
+> Art. 13-A. São isentos da contribuição para o PIS/Pasep de que trata o art. 13 desta Medida Provisória a Academia Brasileira de Letras, a Associação Brasileira de Imprensa e o Instituto Histórico e Geográfico Brasileiro. (Incluído pela Lei nº 13.353, de 2016)
+
+> [!quote]- Texto literal: IN RFB 2.121/2022, arts. 8º, 300, 301, 303 e 305 (PDF 16, p. 74–78 — só pelo PDF)
+> Art. 8º Não são contribuintes da Contribuição para o PIS/Pasep incidente sobre a receita ou o faturamento as seguintes entidades (Medida Provisória nº 2.158-35, de 24 de agosto de 2001, art. 13): I - templos de qualquer culto; II - partidos políticos; III - instituições de educação e de assistência social a que se refere o art. 12 da Lei nº 9.532, de 10 de dezembro de 1997; IV - instituições de caráter filantrópico, recreativo, cultural, científico e as associações, a que se refere o art. 15 da Lei nº 9.532, de 1997; V - sindicatos, federações e confederações; VI - serviços sociais autônomos, criados ou autorizados por lei; VII - conselhos de fiscalização de profissões regulamentadas; VIII - fundações de direito privado e fundações públicas instituídas ou mantidas pelo Poder Público; IX - condomínios de proprietários de imóveis residenciais ou comerciais; e X - a Organização das Cooperativas Brasileiras (OCB) e as Organizações Estaduais de Cooperativas (...).
+> Art. 300. A Contribuição para o PIS/Pasep de que trata esta Parte tem como fato gerador a constituição da obrigação de pagar salários (Medida Provisória nº 2.158-35, de 2001, art. 13, caput).
+> Art. 301. (...) § 1º As sociedades cooperativas, nos meses em que fizerem uso de quaisquer das exclusões previstas nos arts. 316 a 322, além da Contribuição para o PIS/Pasep incidente sobre a receita, deverão também efetuar o pagamento da Contribuição para o PIS/Pasep incidente sobre a folha de salários (...). § 2º As entidades beneficentes certificadas (...) não sofrem incidência da contribuição a que se refere o caput (Constituição Federal, art. 195, § 7º).
+> Art. 303. A base de cálculo da Contribuição para o PIS/Pasep incidente sobre a folha de salários mensal das entidades relacionadas no art. 301 corresponde ao total das remunerações pagas ou creditadas a empregados nos termos do inciso I do art. 22 da Lei nº 8.212, de 1991, excluídos os valores de que trata o § 9º do art. 28 dessa Lei (...).
+> Art. 305. O pagamento da Contribuição para o PIS/Pasep incidente sobre a folha de salários deverá ser efetuado até o 25º (vigésimo quinto) dia do mês subsequente ao de ocorrência do fato gerador (...). Parágrafo único. Se o dia do vencimento a que se refere o caput não for dia útil, o pagamento deverá ser antecipado para o primeiro dia útil que o anteceder.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: contribuintes, entidades sem fins lucrativos e confronto PIS-folha × COFINS sobre receitas não próprias (Lei 10.833, art. 10, IV; IN RFB 2.121/2022, arts. 7º, 125 e 146)]]: como essas mesmas entidades se dividem na COFINS sobre receitas não próprias.
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q39]]: cobrou Senac, sindicato patronal e condomínio como contribuintes do PIS-folha (e não do PIS-receita).
+
+### PIS/PASEP sobre receitas governamentais: PJ de direito público interno, base, transferências e prazo (Lei 9.715/1998, arts. 2º, III, e 7º; IN RFB 2.121/2022, arts. 307 a 313)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Contribuintes (Lei 9.715/1998, art. 2º, III, conferido no Planalto em 13/12/2026; IN 2.121, arts. 308–309, só pelo PDF; p. 78–79):** **PJ de direito público interno** (União, Estados, DF, Territórios, Municípios, autarquias — inclusive associações públicas — e demais entidades públicas criadas por lei), obrigadas <mark>independentemente de ato de adesão</mark>. **Empresas públicas, sociedades de economia mista e subsidiárias ficam de fora** (pagam PIS/COFINS sobre a receita como PJ de direito privado).
+- **Fato gerador, alíquota e base (arts. 307 e 311, p. 78–80 e 89):** alíquota de <mark>1%</mark> sobre o montante mensal de: **(I)** **receitas correntes arrecadadas** e **(II)** **transferências correntes e de capital recebidas** de outras PJ de direito público interno. Prazo: **25º dia do mês subsequente** (antecipa se não for dia útil, art. 313).
+- **Corte das transferências (para evitar bitributação entre entes — art. 311, §§ 1º a 3º):**
+
+> [!quote]- Texto literal: Lei 9.715/1998, art. 2º, I e III (Planalto, 13/12/2026)
+> Art. 2º A contribuição para o PIS/PASEP será apurada mensalmente:
+> I - pelas pessoas jurídicas de direito privado e as que lhes são equiparadas pela legislação do imposto de renda, inclusive as empresas públicas e as sociedades de economia mista e suas subsidiárias, com base no faturamento do mês;
+> (...) III - pelas pessoas jurídicas de direito público interno, com base no valor mensal das receitas correntes arrecadadas e das transferências correntes e de capital recebidas.
+
+| Tipo de transferência | Na base de quem TRANSFERE (inciso I) | Na base de quem RECEBE (inciso II) |
+| --- | --- | --- |
+| **Constitucionais ou legais** (ex.: FPE, FPM, fundos contábeis) | <mark>Excluída</mark> | <mark>Incluída</mark> |
+| **Voluntárias / convênios / contratos de repasse / consórcios públicos** | <mark>Incluída</mark> | <mark>Excluída</mark> |
+| **União → autarquias federais** (recursos do Tesouro nos Orçamentos Fiscal/Seguridade) | Excluída | Excluída (art. 311, § 3º, I) |
+| **Estados/DF/Municípios → suas autarquias** | Incluída | Incluída (art. 311, § 3º, II) |
+
+> [!quote]- Texto literal: IN RFB 2.121/2022, arts. 307 a 309, 311 e 313 (PDF 16, p. 78–81 — só pelo PDF)
+> Art. 307. A Contribuição para o PIS/Pasep de que trata esta Parte tem como fato gerador (Lei nº 9.715, de 1998, art. 2º, inciso III): I - a arrecadação mensal de receitas correntes; e II - o recebimento mensal de recursos, a título de transferências correntes e de capital, oriundos de outras pessoas jurídicas de direito público interno.
+> Art. 308. São contribuintes da Contribuição para o PIS/Pasep as pessoas jurídicas de direito público interno (...). Parágrafo único. As pessoas jurídicas de direito público interno são obrigadas a contribuir independentemente de ato de adesão ao Programa de Integração Social (PIS) ou ao Programa de Formação do Patrimônio do Servidor Público (Pasep).
+> Art. 309. (...) Parágrafo único. Nos termos do § 1º do art. 7º, as empresas públicas, as sociedades de economia mista e suas subsidiárias são contribuintes da Contribuição para o PIS/Pasep e da Cofins incidentes sobre a receita (...), não se lhes aplicando as disposições desta Parte IV.
+> Art. 311. A base de cálculo da Contribuição para o PIS/Pasep de que trata o art. 307 é o montante mensal: I - das receitas correntes (...); II - das transferências correntes e de capital, ambas recebidas de outras pessoas jurídicas de direito público interno (...).
+> Art. 313. O pagamento da Contribuição para o PIS/Pasep incidente sobre as receitas governamentais deverá ser efetuado até o 25º (vigésimo quinto) dia do mês subsequente ao de ocorrência do fato gerador (...).
+
+> [!tip]- Lupa: quem paga o PASEP na transferência — o dono da decisão
+> **A ideia em uma frase:** se a transferência é **obrigatória** (constitucional/legal), quem paga o PASEP é quem **recebe**; se é **voluntária** (convênio/repasse), quem paga é quem **transfere**.
+> **O passo a passo:** (1) FPM/FPE (constitucional): a União **exclui** das receitas correntes e o Estado/Município **inclui** nas transferências recebidas; (2) convênio voluntário com objeto definido: o ente transferidor **mantém** na sua base e o recebedor **exclui**; (3) note a assimetria das autarquias: repasse do Tesouro da **União** à autarquia federal fica fora dos dois lados; repasse de Estado/Município à sua autarquia entra.
+> **O erro clássico:** achar que empresas públicas ou sociedades de economia mista pagam PASEP sobre receitas governamentais (elas pagam PIS/COFINS sobre a receita como PJ privada), ou incluir convênios recebidos na base do ente beneficiário.
+
+> [!info]- Ponte
+> - [[#PIS e COFINS: apuração mensal, prazo de recolhimento (25º dia) e dedução de retenções (Lei 10.833, art. 11; IN RFB 2.121/2022, arts. 113, 114 e 120)]]: mesmo vencimento no 25º dia do mês seguinte (antecipa se não útil).
+
+> [!example]- Cobrado em prova (PDF 16, p. 81–100)
+> - **QUADRIX 2025, CRF-MS; Instituto Consulplan 2025, TJ-RO; CESPE 2025, Delegado PF e ANM (p. 81–84 e 85–87):** PIS/COFINS são deduções da receita bruta; COFINS financia toda a **Seguridade Social** (não só a Previdência) e admite regimes cumulativo e não cumulativo; ICMS não entra na base; não há opção livre entre regimes; lucro presumido não desconta créditos; contribuição patronal sobre folha (art. 195, I, "a") só custeia benefícios do RGPS (CF, art. 167, XI); método da não cumulatividade de PIS/COFINS é **base sobre base** (errado chamá-lo de imposto sobre imposto — ⚠️ o comentário da CESPE/ANM inverte os rótulos "crédito financeiro" × "crédito físico", e o da Consulplan/TJ-RO afirma erroneamente que o PIS não incide sobre folha) → [[#PIS e COFINS: base constitucional, destino (art. 239), regimes, alíquotas e extinção pela CBS (CF, arts. 195 e 239; ADCT, art. 126)]], [[#PIS e COFINS: fato gerador, base de cálculo (faturamento × total das receitas) e Tema 69 do STF (Lei 10.833, art. 1º; DL 1.598, art. 12)]] e [[#PIS e COFINS: créditos no regime não cumulativo — regras gerais, vedações, ICMS pós-Lei 14.592/2023 e manutenção (Lei 10.833, arts. 3º, §§ 1º a 3º e 10, e 13; Lei 11.033, art. 17)]].
+> - **CESPE 2025, FUNPRESP-EXE; CESPE 2024, STJ (p. 85 e 87):** vendas canceladas e descontos incondicionais são **excluídos** da base da COFINS; em regra, tributos incidentes sobre a receita bruta integram a base, com as exceções legais (ICMS destacado/Tema 69, ICMS-ST e IPI industrial) → [[#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]].
+> - **FCC 2025, TRT-2; CESPE 2024, Pref. Mossoró (p. 89–90):** **cooperativas de crédito** ficam no regime **cumulativo** (gab. B, incorreta — mesmo no lucro real); lucro presumido = cumulativo e lucro real = não cumulativo (a CESPE inverteu); na importação de serviços, se o contratante reside no exterior, o contribuinte é o **beneficiário** no País → [[#PIS e COFINS: sujeição ao regime cumulativo × não cumulativo, exceções por sujeito e por receita e regime de caixa (Lei 10.833, art. 10; IN RFB 2.121/2022, arts. 122 a 126 e 145 a 147)]] e [[#PIS/PASEP-Importação e COFINS-Importação: incidência e créditos na importação (CF, art. 195, IV; Lei 10.865/2004; IN RFB 2.121/2022, arts. 216 a 234)]].
+> - **CESPE 2025, FUNPRESP-EXE (p. 88–89):** PJ de direito público interno apura PIS/PASEP mensalmente (1%) sobre receitas correntes arrecadadas e transferências correntes/capital recebidas (Certo — ⚠️ o comentário cita convênios como transferência recebida incluída, contrariando o art. 311, § 2º, II, da IN 2.121, que os exclui no recebedor) → [[#PIS/PASEP sobre receitas governamentais: PJ de direito público interno, base, transferências e prazo (Lei 9.715/1998, arts. 2º, III, e 7º; IN RFB 2.121/2022, arts. 307 a 313)]].
+> - **CESPE 2025, EMBRAPA; CESPE 2024, Pref. Mossoró (p. 84–85 e 87–88):** retenção CSRF na fonte = **4,65%** (1% CSLL + 3% COFINS + 0,65% PIS, Lei 10.833, art. 31); optantes do Simples Nacional não retêm e não sofrem retenção se apresentarem declaração assinada → [[#PIS e COFINS: apuração mensal, prazo de recolhimento (25º dia) e dedução de retenções (Lei 10.833, art. 11; IN RFB 2.121/2022, arts. 113, 114 e 120)]] e [[#IRRF: retenções na fonte]].
+> - **Inéditas LDI 2026 (19 itens, p. 91–100):** arbitrado e presumido = cumulativo; real = não cumulativo; apuração **mensal** (não anual com estimativas); cooperativas de crédito = cumulativo; **corretoras de seguro** = fora do cumulativo obrigatório; **templos** pagam PIS sobre folha (não faturamento); vendas canceladas e ICMS destacado excluem-se da base (⚠️ comentário da `4001357345` troca inciso para `26, I` e escreve o oposto do gabarito); sem crédito em mão de obra PF e em aquisições não tributadas; crédito não usado segue aos meses seguintes, **sem atualização monetária**; vale para **serviços** contratados de PJ no País; estorno em furto/roubo/sinistro; combustíveis/lubrificantes como insumos; PJ privada e estatais/subsidiárias são contribuintes. ⚠️ *Gabarito errado no PDF (`4001357379`, p. 99–100):* o enunciado afirma que a receita bruta "não compreende" operações de conta alheia e o PDF marcou Certo, mas pelo DL 1.598, art. 12, III, compreende (o correto é **Errado**). *(O PDF 16 não trouxe questões da FGV.)*
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q39 (gab. A · oficial)
+> **Trecho usado:** [[#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] e [[#PIS e COFINS: contribuintes, entidades sem fins lucrativos e confronto PIS-folha × COFINS sobre receitas não próprias (Lei 10.833, art. 10, IV; IN RFB 2.121/2022, arts. 7º, 125 e 146)]] (MP 2.158-35, art. 13, V, VI e IX: sindicatos, serviços sociais autônomos e condomínios pagam PIS sobre a folha, não sobre a receita)
+> **Como cobrou:** classificação S/N — avaliar se (1) Senac, (2) Sindicato dos Empregadores da Construção Civil e (3) Condomínio de imóveis comerciais são contribuintes do PIS/Pasep sobre receita/faturamento nas atividades típicas; a certa é "(A) 1 – N; 2 – N; 3 – N."
+> **A armadilha:** misturar a regra de **imunidade a impostos** (em que sindicato patronal, Sistema S e condomínio não são imunes — e que na COFINS sobre receitas não próprias separa o art. 125 do art. 146) com a sujeição ao **PIS-folha**, em que os três estão expressamente no rol do art. 13 da MP 2.158-35.
+> **Lastro:** PDF 16, p. 21–22 e 74–76 · MP 2.158-35/2001, art. 13 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q39]]
+
 ### Retenções na fonte de CSLL, COFINS e PIS (CSRF — 4,65%): serviços, dispensa e Simples Nacional (Lei 10.833/2003, arts. 30 a 32 e 35)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -8643,6 +6169,2480 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > - **FCC 2025, TRT-15 (p. 26–27):** trabalho sem vínculo prestado por residente no exterior (fora de serviço técnico/assistência) = **25%** (gab. E, RIR art. 746 — não 15% nem tabela progressiva) → [[#IRRF: residentes ou domiciliados no exterior — 15% × 25%, Tema 1174 do STF e ganho de capital (RIR/2018, arts. 741, 744 a 746 e 765)]].
 > - **CESGRANRIO 2023, Transpetro (p. 29–31):** encargo de apurar a incidência, calcular e recolher o IRRF é da **fonte pagadora** (gab. E, RIR arts. 775 e 782) → [[#IRRF: responsabilidade da fonte pagadora, solidariedade de administradores e dispensa de R$ 10 (RIR/2018, arts. 775, 782, 783 e 785; PN Cosit 1/2002)]].
 > - **Inéditas LDI 2026 (8 itens, p. 4–5, 22–23 e 35–41):** adiantamento só escapa da retenção se o pagamento integral ocorrer no próprio mês (Errado, art. 678); multas por rescisão contratual = **15%** (Certo, art. 740); cooperativa pagando médico PF sem vínculo retém pela tabela progressiva (gab. B, art. 685); representação comercial PJ–PJ = **1,5%** (gab. B, art. 718, I); vigilância/segurança = **1%** (gab. A, art. 716 — não 4,65%, que é só CSRF); propaganda = **1,5%** excluindo repasses a rádio/TV/jornais (gab. B, art. 718, § 1º); assistência técnica remetida ao exterior = **15%** (gab. A, art. 765 — ⚠️ comentário erra ao restringir o art. 744, § 1º, a royalties/aluguéis); múltiplos pagamentos no mesmo mês pela mesma fonte somam-se com dedução do já retido (Certo, art. 677, § 2º). *(O PDF 17 não trouxe questões da FGV.)*
+
+## IPI
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- Ficha RFB/FGV (`fichado`): [[01 - IPI (RIPI - Decreto 7.212-2010)]]
+
+> [!info]- Fonte do bloco
+> Lastro: *IPI – Parte 1* (Estratégia, Prof. Fábio Dutra, `inbox/RFB/Legislacao-Tributaria-Federal/2. IPI – Parte 1.pdf`), páginas citadas. Texto literal do RIPI (Decreto 7.212/2010) e da LC 214/2025 conferido no Planalto em 06/12/2026, na redação vigente; os demais literais saem do PDF.
+
+### IPI: características e a Reforma Tributária (ADCT, art. 126, III)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Imposto de <mark>competência privativa da União</mark> (CF, art. 153, IV), instituído pela Lei 4.502/1964 e consolidado no **Regulamento do IPI (RIPI, Decreto 7.212/2010)**; o CTN faz o papel de lei complementar de normas gerais (CF, art. 146, III). Arrecadado e administrado pela RFB, com Instruções Normativas próprias (p. 3).
+- **Extrafiscal** por vocação: a finalidade principal é intervir no comportamento dos agentes econômicos (ex. do PDF: redução do IPI de veículos para estimular o consumo). Cada produto tem alíquota própria na **TIPI** (Tabela de Incidência do IPI), com código específico definido pelas regras de classificação fiscal (p. 3).
+- **Tributo indireto:** <mark style="background:rgba(255,0,0,0.25)">quem recolhe (contribuinte de direito) não é quem suporta o ônus</mark>; o imposto vai embutido no preço até o **consumidor final** (p. 3).
+- **EC 132/2023 (ADCT, art. 126, III):** a partir de **2027**, o IPI terá <mark>alíquotas reduzidas a zero</mark>, **exceto** para os produtos com industrialização incentivada na **Zona Franca de Manaus** (critérios em lei complementar), e <mark>não incidirá de forma cumulativa com o Imposto Seletivo</mark> (art. 153, VIII). Finalidade da exceção: preservar o diferencial competitivo da ZFM (p. 4).
+- ⚠️ <mark style="background:rgba(255,0,0,0.25)">"O IPI será extinto em 2027" está errado</mark>: a regra é alíquota zero, com exceção, e o imposto continua existindo (p. 4).
+- **LC 214/2025, art. 454:** a partir de 1º/1/2027, alíquota zero para os produtos com alíquota **inferior a 6,5%** na TIPI vigente em 31/12/2023 que tenham sido industrializados na ZFM em 2024 **ou** tenham projeto técnico-econômico aprovado pelo CAS da Suframa entre 1º/1/2022 e a publicação da LC; a redução **não alcança** os bens de tecnologia da informação e comunicação (p. 4).
+
+> [!quote]- Texto literal: ADCT, art. 126, III (EC 132/2023) (PDF, p. 4)
+> Art. 126. A partir de 2027: (...)
+>
+> III - o imposto previsto no art. 153, IV, da Constituição Federal:
+>
+> a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e
+>
+> b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição Federal.
+
+> [!quote]- Texto literal: LC 214/2025, art. 454 (Planalto, vigente)
+> Art. 454. A partir de 1º de janeiro de 2027, as alíquotas do IPI ficam reduzidas a zero para produtos sujeitos a alíquota inferior a 6,5% (seis inteiros e cinco décimos por cento) prevista na Tabela de Incidência do Imposto sobre Produtos Industrializados - Tipi vigente em 31 de dezembro de 2023 e que tenham:
+>
+> I - sido industrializados na Zona Franca de Manaus no ano de 2024; ou
+>
+> II - projeto técnico-econômico aprovado pelo Conselho de Administração da Suframa (CAS) entre 1º de janeiro de 2022 e a data de publicação desta Lei.
+>
+> § 1º Serão beneficiados por crédito presumido de CBS, nos termos do inciso I do § 2º do art. 450 desta Lei Complementar os produtos:
+>
+> I - de que trata o caput deste artigo ou
+>
+> II - (VETADO).
+>
+> § 2º A redução a zero das alíquotas a que se refere o caput deste artigo não alcança os produtos enquadrados como bem de tecnologia da informação e comunicação, conforme regulamentação do art. 16-A da Lei nº 8.248, de 23 de outubro de 1991.
+>
+> § 3º O Poder Executivo da União divulgará a lista dos produtos cuja alíquota de IPI tenha sido reduzida a zero nos termos deste artigo e do art. 126, inciso III, alínea "a", do ADCT.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#ADCT: Zona Franca de Manaus (art. 92-B)]]: o regime da ZFM que a exceção do art. 126, III, "a", protege.
+> - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]]: o imposto com que o IPI não pode cumular a partir de 2027.
+
+### IPI: legalidade e alteração de alíquotas (CF, art. 153, § 1º; RIPI, art. 69; DL 1.199/1971, art. 4º)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Instituir** o IPI exige lei, sem exceção (CF, art. 150, I). Já as **alíquotas** podem ser alteradas pelo Poder Executivo, nas condições e limites da lei (CF, art. 153, § 1º), por **decreto do Presidente da República** (ex. do PDF: o Decreto 8.070/2013 reduziu a zero a alíquota de "outros açúcares de cana") (p. 6).
+- ⚠️ <mark style="background:rgba(255,0,0,0.25)">Só a alíquota</mark>: a **base de cálculo** só muda por lei (p. 6).
+- **Limites (RIPI, art. 69; DL 1.199/1971, art. 4º):** para atingir objetivos de política econômica, mantida a seletividade, ou para corrigir distorções, o Executivo pode <mark style="background:rgba(255,0,0,0.25)">reduzir até zero</mark> ou <mark>majorar até 30 unidades percentuais</mark> sobre o percentual da TIPI. Acima disso, só por ato do Legislativo (p. 6–7).
+- A referência é a **TIPI vigente**: o art. 69, parágrafo único, ainda cita a TIPI do Decreto 4.070/2001, mas a tabela em vigor foi aprovada pelo **Decreto 11.158/2022**, com alterações posteriores (p. 7).
+
+> [!quote]- Texto literal: RIPI, art. 69 (Planalto, vigente)
+> Art. 69. O Poder Executivo, quando se tornar necessário para atingir os objetivos da política econômica governamental, mantida a seletividade em função da essencialidade do produto, ou, ainda, para corrigir distorções, poderá reduzir alíquotas do imposto até zero ou <mark style="background:rgba(255,0,0,0.25)">majorá-las até trinta unidades percentuais</mark> (Decreto-Lei nº 1.199, de 1971, art. 4º).
+>
+> Parágrafo único. Para efeito do disposto neste artigo, as alíquotas básicas são as constantes da TIPI, aprovada pelo Decreto nº 4.070, de 28 de dezembro de 2001 (Lei nº 10.451, de 2002, art. 7º).
+
+> [!quote]- Texto literal: Decreto-Lei 1.199/1971, art. 4º, I e II (PDF, p. 6–7)
+> Art 4º O Poder Executivo, em relação ao Impôsto sôbre Produtos Industrializados, quando se torne necessário atingir os objetivos da política econômica governamental, mantida a seletividade em função da essencialidade do produto, ou, ainda, para corrigir distorções, fica autorizado:
+>
+> I - a reduzir alíquotas até 0 (zero);
+>
+> II - a majorar alíquotas, acrescentando até 30 (trinta) unidades ao percentual de incidência fixado na lei;
+
+> [!tip]- Lupa: os 30 pontos do art. 69
+> **A ideia em uma frase:** o Executivo mexe no IPI rápido, por decreto, mas dentro de uma faixa: do zero até a alíquota da TIPI mais 30 pontos.
+> **Passo a passo:** (1) ache a alíquota básica do produto na TIPI vigente; (2) o piso é zero; (3) o teto é a alíquota básica **somada** a 30 unidades percentuais. Exemplo do PDF (p. 7): alíquota de 15% → o decreto pode levar de 0% a **45%**. Passar de 45% exige lei.
+> **O erro clássico:** ler "30 unidades percentuais" como "30% da alíquota" (15% × 1,3 = 19,5%): está errado, são pontos somados. Outra troca: dizer que o decreto pode alterar a **base de cálculo**.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)]]: a mesma exceção à legalidade vista no Tributário, com os seis tributos que a CF excepciona.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q46 (gab. E · oficial)
+> **Trecho usado:** "A redução de alíquota vale de imediato: a noventena protege contra aumento repentino…"
+> **Como cobrou:** exceção — CF arts. 150, § 1º e 153, § 1º: redução de alíquota do IPI por decreto produz efeitos imediatos
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q46]]
+
+### IPI: anterioridade e noventena
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- O IPI é <mark>exceção à anterioridade do exercício</mark> (CF, art. 150, III, "b", e § 1º): a instituição ou majoração pode ser cobrada no mesmo exercício da publicação da lei, ou do decreto, no caso de majoração de alíquota (p. 7).
+- Mas <mark>respeita a noventena</mark> (anterioridade nonagesimal, desde a EC 42/2003): <mark style="background:rgba(255,0,0,0.25)">nada se cobra antes de 90 dias</mark> da data da lei ou do decreto (p. 8).
+
+| IPI | Regra |
+| --- | --- |
+| Anterioridade do exercício | **Excepcionado** |
+| Noventena | **Aplica-se** |
+
+- "Instituir" ainda faz sentido para o IPI: a União pode criar **nova hipótese de incidência**, desde que dentro dos contornos de fato gerador, base de cálculo e contribuintes do CTN (CF, art. 146, III, "a"), e cobrá-la no mesmo exercício, respeitados os 90 dias (p. 7–8).
+- ⚠️ <mark class="prova" style="background:rgba(0,170,170,0.28)">A **redução** de alíquota vale de imediato: a noventena protege contra aumento repentino</mark>, não contra benefício (p. 8).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Anterioridade — CTN × CF (art. 104 × CF 150, III)]]: o texto do art. 150, § 1º, e as duas listas de exceção; lá está a pegadinha de que o IPI só aparece na lista da anterioridade anual, não na da noventena.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q46 (gab. E · oficial)
+> **Trecho usado:** "A redução de alíquota vale de imediato: a noventena protege contra aumento repentino…"
+> **Como cobrou:** exceção — CF arts. 150, § 1º e 153, § 1º: redução de alíquota do IPI por decreto produz efeitos imediatos
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q46]]
+
+### IPI: seletividade e não cumulatividade
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Seletividade** (CF, art. 153, § 3º, I; CTN, art. 48): o IPI <mark>será</mark> <mark style="background:rgba(255,0,0,0.25)">seletivo em função da</mark> **essencialidade** do produto. Como imposto real ignora a pessoa do contribuinte, a seletividade corrige a distorção, tributando mais o supérfluo e menos o essencial, e liga-se à **capacidade contributiva**; é também o canal da extrafiscalidade (ex. do PDF: cigarros chegam a 300%) (p. 8–9).
+- **Não cumulatividade** (CF, art. 153, § 3º, II): compensa-se o que é devido em cada operação com o montante cobrado nas anteriores, evitando o **efeito cascata** (p. 10).
+- Mecânica: a aquisição de produto tributado gera **crédito** no livro fiscal; a saída do produto industrializado gera **débito**; no fim do período, confrontam-se os dois e recolhe-se o saldo devedor. <mark>Saldo credor passa para os períodos seguintes</mark> (CTN, art. 49, parágrafo único) (p. 11).
+- Seletividade e não cumulatividade já existiam antes da CF/88 (EC 18/1965 e Lei 4.502/1964) (p. 9–10). Isonomia, não confisco e irretroatividade valem para o IPI como para qualquer tributo (p. 12).
+
+> [!quote]- Texto literal: CTN, arts. 48 e 49, parágrafo único; CF, art. 153, § 3º, II (PDF, p. 9–11)
+> Art. 48. O imposto é seletivo em função da essencialidade dos produtos.
+>
+> Art. 49: (...) Parágrafo único. O saldo verificado, em determinado período, em favor do contribuinte <mark style="background:rgba(255,0,0,0.25)">transfere-se para o período ou períodos seguintes</mark>.
+>
+> CF, art. 153, § 3º - O imposto previsto no inciso IV (IPI): (...) II - será não-cumulativo, compensando-se o que for devido em cada operação com o montante cobrado nas anteriores;
+
+> [!tip]- Lupa: débito menos crédito
+> **A ideia em uma frase:** cada elo da cadeia paga o IPI só sobre o que acrescentou, e no fim o total é o mesmo que uma única incidência sobre o preço final.
+> **Passo a passo (exemplo do PDF, p. 10–11, alíquota de 10%):**
+>
+> | Etapa | Preço | Débito | Crédito | A recolher |
+> | --- | --- | --- | --- | --- |
+> | Indústria de peças → indústria de motos | R$ 1.500 | R$ 150 | — | R$ 150 |
+> | Indústria de motos → concessionária | R$ 2.500 | R$ 250 | R$ 150 | R$ 100 |
+> | **Total recolhido** | | | | **R$ 250** (= 10% × R$ 2.500) |
+>
+> Se fosse cumulativo, seriam R$ 150 + R$ 250 = R$ 400. A concessionária não paga IPI porque não industrializa; o ônus chega ao consumidor no preço.
+> **O erro clássico:** a banca afirma que o IPI "será cumulativo" ou que o saldo credor se perde no período; também troca o "será seletivo" do IPI pelo "poderá ser seletivo" do ICMS.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: o art. 153, § 3º, inteiro e o confronto IPI × ICMS na seletividade.
+
+### IPI: imunidades objetivas (RIPI, art. 18)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Não incidência pode vir de três modos** (p. 13):
+  1. a União **não usa** toda a competência (ex.: moedas não são tributadas, embora industrializadas);
+  2. a União **não tem** competência (ex.: petróleo bruto não é industrializado);
+  3. a **CF proíbe** (ex.: ouro ativo financeiro). Só este terceiro modo é <mark>imunidade</mark>: não incidência constitucionalmente qualificada.
+- Imunidade pode ser **incondicionada** (livros, jornais, periódicos) ou **condicionada** (papel, só se destinado à impressão deles) (p. 13).
+- ⚠️ Imunidade condicionada à destinação e produto desviado: o responsável paga <mark>imposto e penalidade, como se a imunidade não existisse</mark> (RIPI, art. 18, § 4º) (p. 13).
+- ⚠️ Produto imune <mark>não dispensa a nota fiscal</mark> (RIPI, art. 407): a obrigação acessória subsiste em qualquer imunidade (p. 13).
+- **Rol do RIPI, art. 18** (todos com base na CF) (p. 14–15):
+  - **livros, jornais, periódicos e o papel** destinado à impressão. A RFB pode fixar obrigações acessórias para quem opera com papel imune (§ 1º), na prática o **Registro Especial de Controle de Papel Imune (REGPI)**, hoje pela IN RFB 2.217/2024. A imunidade do papel **cessa** se for consumido ou usado em finalidade diversa ou achado em poder de quem não seja fabricante, importador, distribuidor, empresa jornalística ou editora (art. 20);
+  - **produtos industrializados destinados ao exterior** (ver heading seguinte);
+  - **ouro** definido em lei como **ativo financeiro ou instrumento cambial**: só incide IOF. O ouro mercadoria (anel, pulseira) paga IPI normalmente;
+  - **energia elétrica, derivados de petróleo, combustíveis e minerais do País** (CF, art. 155, § 3º). Depois da EC 132/2023, o § 3º admite ICMS, II, IE e IBS sobre energia e telecomunicações e também o Imposto Seletivo sobre derivados, combustíveis e minerais; o IPI não está entre as exceções. **Derivados de petróleo** = produtos do **refino**, classificados como **hidrocarbonetos** (§ 3º). A imunidade é de **impostos**: outras espécies tributárias podem incidir.
+
+> [!quote]- Texto literal: RIPI, arts. 18 e 20 (Planalto, vigente)
+> Art. 18. São imunes da incidência do imposto:
+>
+> I - os livros, jornais, periódicos e o papel destinado à sua impressão (Constituição Federal, art. 150, inciso VI, alínea "d");
+>
+> II - os produtos industrializados destinados ao exterior (Constituição Federal, art. 153, § 3º, inciso III);
+>
+> III - o ouro, quando definido em lei como ativo financeiro ou instrumento cambial (Constituição Federal, art. 153, § 5º); e
+>
+> IV - a energia elétrica, derivados de petróleo, combustíveis e minerais do País (Constituição Federal, art. 155, § 3º).
+>
+> § 1º A Secretaria da Receita Federal do Brasil poderá estabelecer obrigações acessórias específicas a serem observadas pelas firmas ou estabelecimentos que realizarem operações com o papel referido no inciso I, bem como para a comprovação a que se refere o § 2º, inclusive quanto ao trânsito, dentro do território nacional, do produto a ser exportado (Lei nº 9.779, de 1999, art. 16).
+>
+> § 2º Na hipótese do inciso II, a destinação do produto ao exterior será comprovada com a sua saída do território nacional.
+>
+> § 3º Para fins do disposto no inciso IV, entende-se como derivados do petróleo os produtos decorrentes da transformação do petróleo, por meio de conjunto de processos genericamente denominado refino ou refinação, classificados quimicamente como hidrocarbonetos (Lei nº 9.478, de 6 de agosto de 1997, art. 6º, incisos III e V).
+>
+> § 4º Se a imunidade estiver condicionada à destinação do produto, e a este for dado destino diverso, ficará o responsável pelo fato sujeito ao pagamento do imposto e da penalidade cabível, como se a imunidade não existisse (Lei nº 4.502, de 1964, art. 9º, § 1º, e Lei nº 9.532, de 1997, art. 37, inciso II).
+>
+> Art. 20. Cessará a imunidade do papel destinado à impressão de livros, jornais e periódicos quando este for consumido ou utilizado em finalidade diversa da prevista no inciso I do art. 18, ou encontrado em poder de pessoa que não seja fabricante, importador, ou seus estabelecimentos distribuidores, bem como que não sejam empresas jornalísticas ou editoras (Lei nº 9.532, de 1997, art. 40).
+
+> [!quote]- Texto literal: RIPI, art. 407, I (Planalto, vigente)
+> Art. 407. A nota fiscal, modelos 1 ou 1-A, será emitida:
+>
+> I - na saída de produto tributado, mesmo que isento ou de alíquota zero, ou quando imune, do estabelecimento industrial, ou equiparado a industrial, ou ainda de estabelecimento comercial atacadista;
+
+> [!tip]- Lupa: imune, fora do campo e isento
+> **A ideia em uma frase:** "não paga IPI" pode ter três causas diferentes, e a banca cobra justamente qual delas é.
+> **Passo a passo:** (1) a CF proíbe? Imunidade (livro, exportação, ouro ativo financeiro, energia e combustíveis). (2) Não é produto industrializado, ou a União não quis tributar? Não incidência pura, que na TIPI aparece como **NT** (p. 13 e 27–28). (3) A lei dispensa o pagamento de um fato gerador que ocorreu? Isenção, exclusão do crédito. Exemplos do PDF: moeda (União não usou a competência), petróleo bruto (sem competência, não industrializado), ouro ativo financeiro (imune).
+> **O erro clássico:** chamar de imunidade qualquer não incidência; dizer que a imunidade do papel é incondicionada; dizer que produto imune dispensa nota fiscal; ou que a imunidade dos combustíveis afasta também taxas e contribuições.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#IPI na importação: isenções, imunidade e suspensão (RA, arts. 243 a 247)]]: as mesmas imunidades vistas do lado da importação.
+> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: a isenção como exclusão do crédito, que a separa da imunidade.
+
+### IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- A imunidade dos produtos destinados ao exterior (CF, art. 153, § 3º, III) quer estimular a exportação. Para evitar que o produto saia imune e fique no País, a destinação ao exterior se <mark>comprova com a saída do território nacional</mark> (art. 18, § 2º), e a RFB pode fixar obrigações acessórias, inclusive sobre o **trânsito interno** do produto a exportar (§ 1º) (p. 15).
+- **Exportação sem saída (art. 19):** produz todos os efeitos fiscais e cambiais só se o pagamento for em **moeda nacional ou estrangeira de livre conversibilidade** e a venda for para (p. 16):
+  1. empresa sediada no exterior, para uso **exclusivo em pesquisa ou lavra de petróleo e gás natural**, <mark style="background:rgba(255,0,0,0.25)">ainda que usado por terceiro sediado no País</mark>;
+  2. empresa sediada no exterior, para ser **totalmente incorporado a produto final exportado para o Brasil**;
+  3. **governo estrangeiro ou organismo internacional** <mark style="background:rgba(255,0,0,0.25)">de que o Brasil seja membro</mark>, para entrega no País à ordem do comprador.
+- **Outras exportações sem saída (art. 19, § 3º)**, às quais se aplica o regime do pagamento a prazo do § 2º (p. 16–17): produto (I) totalmente incorporado a **bem no País de propriedade do comprador estrangeiro**, inclusive em admissão temporária sob responsabilidade de terceiro; (II) entregue a **órgão público** (direta, autárquica ou fundacional, de qualquer ente) por **licitação internacional**; (III) entregue em consignação a empresa de **loja franca**; (IV) entregue no País: (a) a **subsidiária ou coligada**, como **brinde** a fornecedores e clientes; (b) a terceiro, em **substituição de produto exportado defeituoso**; (c) a **missão diplomática**, repartição consular permanente ou organismo internacional, ou a integrante estrangeiro; (d) para incorporação a **plataforma de petróleo e gás** <mark style="background:rgba(255,0,0,0.25)">contratada por empresa do exterior</mark>; (e) para incorporação a produto **aeronáutico** industrializado no País por encomenda de empresa estrangeira; (f) em **admissão temporária de aeronaves**, por conta do comprador estrangeiro; (g) ao **Ministério da Defesa**, para produto de defesa nacional decorrente de acordo internacional. Fio comum: sempre há um elemento estrangeiro (p. 17).
+- **Pagamento a prazo** (art. 19, § 2º): os efeitos fiscais e cambiais nascem na **contratação**, <mark>sob condição resolutória</mark>, e se aperfeiçoam com o recebimento integral; sem pagamento, os efeitos se desfazem desde a origem (p. 17).
+- **Por conta e ordem (art. 19-A):** para efeitos fiscais, considera-se exportador o **<mark style="background:rgba(255,0,0,0.25)">produtor ou revendedor contratante</mark>**, como se a mercadoria saísse dele imune, desde que a exportação ocorra em <mark style="background:rgba(255,0,0,0.25)">30 dias da contratação</mark> da exportadora por conta e ordem. Data da exportação = data da **declaração de exportação** <mark style="background:rgba(255,0,0,0.25)">apresentada pela exportadora</mark> (p. 15).
+
+> [!quote]- Texto literal: RIPI, arts. 19 e 19-A (Planalto, vigente)
+> Art. 19. A exportação de produtos nacionais sem que tenha ocorrido a sua saída do território brasileiro somente será admitida, com a produção de todos os efeitos fiscais e cambiais, quando o pagamento for efetivado em moeda nacional ou estrangeira de livre conversibilidade e a venda for realizada para (Lei nº 9.826, de 23 de agosto de 1999, art. 6º): (Redação dada pelo Decreto nº 10.668, de 2021)
+>
+> I - empresa sediada no exterior, para ser utilizado exclusivamente nas atividades de pesquisa ou lavra de jazidas de petróleo e de gás natural, conforme definidas na Lei nº 9.478, de 1997, ainda que a utilização se faça por terceiro sediado no País;
+>
+> II - empresa sediada no exterior, para ser totalmente incorporado a produto final exportado para o Brasil; e
+>
+> III - órgão ou entidade de governo estrangeiro ou organismo internacional de que o Brasil seja membro, para ser entregue, no País, à ordem do comprador.
+>
+> § 1º As operações previstas neste artigo estarão sujeitas ao cumprimento de obrigações e formalidades de natureza administrativa e fiscal, conforme estabelecido pela Secretaria da Receita Federal do Brasil (Lei nº 9.826, de 1999, art. 6º, § 1º).
+>
+> § 2º Nas operações de exportação de que trata o caput, com pagamento a prazo, os efeitos fiscais e cambiais, caso reconhecidos pela legislação vigente, serão produzidos no momento da contratação, sob condição resolutória, aperfeiçoando-se pelo recebimento integral em moeda nacional ou estrangeira de livre conversibilidade (Lei nº 10.833, de 2003, art. 61). (Redação dada pelo Decreto nº 10.668, de 2021)
+>
+> § 3º O disposto no § 2º aplica-se também ao produto exportado sem saída do território nacional, na forma disciplinada pela Secretaria Especial da Receita Federal do Brasil do Ministério da Economia, para ser (Lei nº 10.833, de 2003, art. 61, parágrafo único): (Redação dada pelo Decreto nº 10.668, de 2021)
+>
+> I - totalmente incorporado a bem que se encontre no País, de propriedade do comprador estrangeiro, inclusive em regime de admissão temporária sob a responsabilidade de terceiro;
+>
+> II - entregue a órgão da administração direta, autárquica ou fundacional da União, dos Estados, do Distrito Federal ou dos Municípios, em cumprimento de contrato decorrente de licitação internacional;
+>
+> III - entregue, em consignação, a empresa nacional autorizada a operar o regime de loja franca; ou (Redação dada pelo Decreto nº 10.668, de 2021)
+>
+> IV - entregue no País: (Redação dada pelo Decreto nº 10.668, de 2021)
+>
+> a) a subsidiária ou coligada, para distribuição sob a forma de brinde a fornecedores e clientes;
+>
+> b) a terceiro, em substituição de produto anteriormente exportado e que tenha se mostrado, após o despacho aduaneiro de importação, defeituoso ou imprestável para o fim a que se destinava;
+>
+> c) a missão diplomática, repartição consular de caráter permanente ou organismo internacional de que a República Federativa do Brasil seja membro, ou a seu integrante, estrangeiro;
+>
+> d) para ser incorporado a plataforma destinada à pesquisa e à lavra de jazidas de petróleo e gás natural em construção ou conversão contratada por empresa sediada no exterior, ou a seus módulos;
+>
+> e) para ser incorporado a produto do setor aeronáutico industrializado no território nacional, na hipótese de industrialização por encomenda de empresa estrangeira do bem a ser incorporado;
+>
+> f) em regime de admissão temporária, por conta do comprador estrangeiro, sob a responsabilidade de terceiro, no caso de aeronaves; ou
+>
+> g) a órgão do Ministério da Defesa, para ser incorporado a produto de interesse da defesa nacional em construção ou fabricação no território nacional, em decorrência de acordo internacional firmado pela República Federativa do Brasil.
+>
+> Art. 19-A. Na hipótese de exportação por conta e ordem, considera-se, para efeitos fiscais, que a mercadoria foi exportada pelo produtor ou revendedor contratante da exportação por conta e ordem (Medida Provisória nº 2.158-35, de 2001, art. 81-A, caput). (Incluído pelo Decreto nº 10.668, de 2021)
+>
+> § 1º A exportação da mercadoria deverá ocorrer no prazo de trinta dias, contado da data da contratação da pessoa jurídica exportadora por conta e ordem (Medida Provisória nº 2.158-35, de 2001, art. 81-A, § 1º).
+>
+> § 2º Considera-se data da exportação a data da apresentação da declaração de exportação pela pessoa jurídica exportadora por conta e ordem (Medida Provisória nº 2.158-35, de 2001, art. 81-A, § 2º).
+>
+> § 3º Não se considera exportação por conta e ordem de terceiro a operação de venda de mercadorias para pessoa jurídica exportadora (Medida Provisória nº 2.158-35, de 2001, art. 81-A, § 4º).
+>
+> § 4º A Secretaria Especial da Receita Federal do Brasil do Ministério da Economia poderá estabelecer requisitos e condições para a atuação de pessoa jurídica exportadora por conta e ordem de terceiro (Medida Provisória nº 2.158-35, de 2001, art. 80, caput, inciso I).
+
+> [!warning]- Divergência PDF × Planalto
+> O PDF (p. 16) põe as hipóteses do § 3º como "também alcançado pela imunidade", mas o § 3º, na redação vigente, diz que se aplica a elas o regime do **pagamento a prazo** do § 2º; o PDF também omite o § 3º do art. 19-A (venda a pessoa jurídica exportadora **não** é exportação por conta e ordem). Fica valendo o texto do Planalto acima.
+
+> [!tip]- Lupa: os dois róis de exportação sem saída
+> **A ideia em uma frase:** o produto não cruza a fronteira, mas a operação tem um pé no exterior (comprador, destino ou contrato estrangeiro), e por isso é tratada como exportação.
+> **Passo a passo:** (1) a venda é para **empresa no exterior** (petróleo e gás, ou incorporação a produto final exportado ao Brasil) ou para **governo estrangeiro/organismo internacional**, com pagamento em moeda conversível? É o caput do art. 19. (2) O produto vai para bem do comprador estrangeiro no País, licitação internacional, loja franca, brinde de coligada, reposição de defeituoso, missão diplomática, plataforma, aeronáutico, admissão temporária de aeronave ou Defesa? É o § 3º. (3) Pagamento a prazo? Efeitos desde a contratação, sob condição resolutória.
+> **O erro clássico:** trocar "condição resolutória" por "suspensiva"; dizer que o prazo do conta e ordem é contado da saída ou da emissão da nota (é da **contratação** da exportadora); ou tratar a venda a uma trading como conta e ordem (art. 19-A, § 3º). Na prova, compare com o rol da LC 214, art. 81, que é parecido mas não igual.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]]: o rol de exportação sem saída da LC 214, art. 81, para IBS e CBS.
+
+### IPI: imunidades subjetivas e contribuinte de fato
+- [ ] status [dom:: 0] [peso:: 2]
+
+- A CF, art. 150, VI, "a", "b" e "c", imuniza os entes políticos (com autarquias e fundações públicas: **recíproca**), os **templos** e os partidos, sindicatos de trabalhadores e instituições de educação e assistência social sem fins lucrativos, mas só quanto a **patrimônio, renda e serviços** (p. 17).
+- Na **compra no mercado interno**, <mark>não há imunidade</mark>: a entidade é só **contribuinte de fato**, sem relação jurídica com a União; o contribuinte de direito é o industrial (p. 17–18).
+- Na **importação**, <mark>há imunidade de IPI e II</mark> para os entes, autarquias e fundações, partidos, sindicatos e instituições de educação e assistência social (posição atual do STF): <mark style="background:rgba(255,0,0,0.25)">quem importa é ao mesmo tempo contribuinte de direito e de fato</mark> (p. 18).
+- **Tema 336 do STF:** entidade religiosa pode ser caracterizada como instituição de assistência social e, assim, ter imunidade também sobre os impostos na **importação** de bens usados em seus objetivos estatutários (p. 18).
+
+> [!quote]- Texto literal: Tema 336 do STF (PDF, p. 18)
+> As entidades religiosas podem se caracterizar como instituições de assistência social a fim de se beneficiarem da imunidade tributária prevista no art. 150, VI, c, da Constituição, que abrangerá não só os impostos sobre o seu patrimônio, renda e serviços, mas também os impostos sobre a importação de bens a serem utilizados na consecução de seus objetivos estatutários.
+
+> [!tip]- Lupa: contribuinte de direito × de fato
+> **A ideia em uma frase:** a imunidade subjetiva protege quem é **devedor legal** do imposto, não quem só paga o preço com o imposto embutido.
+> **Passo a passo:** (1) quem é o contribuinte de direito na operação? No mercado interno, o industrial que dá saída ao produto; na importação, o importador. (2) A entidade imune é esse contribuinte de direito? Se sim (importação), a imunidade alcança o IPI. Se não (compra de um fabricante nacional), não alcança. Exemplo ilustrativo (sem lastro): um município que compra computadores de uma fábrica em São Paulo paga o preço com IPI embutido; o mesmo município importando os computadores diretamente fica imune ao IPI e ao II.
+> **O erro clássico:** afirmar que a imunidade recíproca alcança o IPI em toda compra do ente; ou o contrário, negar a imunidade na importação feita pela própria entidade.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: a Súmula STF 591 (a imunidade do comprador não se estende ao produtor, contribuinte do IPI) testa exatamente esta regra.
+> - [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]: o Tema 336 (RE 630.790) já registrado no Tributário.
+
+### IPI: industrialização e suas modalidades (CTN, art. 46, p. u.; RIPI, arts. 3º, 4º e 6º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **CTN, art. 46, parágrafo único:** industrializado é o produto submetido a qualquer operação que lhe <mark>modifique a natureza ou a finalidade, ou o aperfeiçoe para o consumo</mark> (p. 19).
+- **RIPI, art. 3º:** produto industrializado resulta de operação de industrialização <mark>ainda que incompleta, parcial ou intermediária</mark> (p. 19).
+- **RIPI, art. 4º:** industrialização é qualquer operação que modifique **natureza, funcionamento, acabamento, apresentação ou finalidade** do produto, ou o aperfeiçoe para consumo. ⚠️ São <mark>irrelevantes o processo utilizado e a localização e as condições das instalações e equipamentos</mark> (parágrafo único): importa o que foi feito, não como (p. 19).
+- Para prova, valem as cinco modalidades do RIPI; se a questão citar a doutrina de que o rol não é taxativo (José Eduardo Soares de Melo), pode ser considerada correta (p. 19).
+
+| Modalidade | O que é | Exemplo do PDF |
+| --- | --- | --- |
+| **Transformação** | sobre matéria-prima ou produto intermediário, gera **espécie nova** | fabricação de picolés (p. 20) |
+| **Beneficiamento** | modifica, aperfeiçoa ou altera funcionamento, utilização, acabamento ou aparência; **mesmo produto** | refinação de açúcar (p. 20) |
+| **Montagem** | reúne produtos, peças ou partes e resulta **novo produto ou unidade autônoma**, <mark>ainda que sob a mesma classificação fiscal</mark> | peças → telefone celular (p. 20–21) |
+| **Acondicionamento / reacondicionamento** | altera a apresentação pela colocação ou substituição de **embalagem**, salvo embalagem só de transporte | engarrafar vinho ou água; trocar saco de 25 kg de farinha por pacotes de 1 kg (p. 21) |
+| **Renovação / recondicionamento** | sobre produto **usado** ou resto de produto deteriorado, renova ou restaura para uso | reparo de motor com troca de peças gastas (p. 22) |
+
+- **Acondicionamento para transporte × para apresentação (RIPI, art. 6º)** (p. 21–22):
+  - para **transporte** = o que se destina precipuamente a isso, e **não é industrialização**. Exige, <mark>cumulativamente</mark>: (1) caixas, caixotes, engradados, barricas, latas, tambores, sacos, embrulhos e semelhantes, **sem acabamento e rotulagem promocional** e sem valorizar o produto pelo material, acabamento ou utilidade adicional; e (2) capacidade **acima de 20 kg** ou superior à que o produto é comumente vendido no varejo;
+  - para **apresentação** = o residual, tudo que não é de transporte, e **é industrialização**;
+  - não é acondicionamento de apresentação quando embalagem e rótulo só atendem a **exigências técnicas** de lei ou ato administrativo (ex. do PDF: produtos para laboratórios médicos) (§ 2º);
+  - acondicionamento é <mark>irrelevante</mark> quando a incidência depende do **peso da unidade** (§ 3º).
+- Ex. do PDF (p. 21): o distribuidor que reembala salgadinhos de sacos de 10 kg em saquinhos de 50 g **industrializa**; colocar os saquinhos em caixas descartadas no supermercado é só transporte.
+
+> [!quote]- Texto literal: CTN, art. 46, parágrafo único (PDF, p. 19)
+> Considera-se industrializado o produto que tenha sido submetido a qualquer operação que lhe modifique a natureza ou a finalidade, ou o aperfeiçoe para o consumo.
+
+> [!quote]- Texto literal: RIPI, arts. 3º, 4º e 6º (Planalto, vigente)
+> Art. 3º Produto industrializado é o resultante de qualquer operação definida neste Regulamento como industrialização, mesmo incompleta, parcial ou intermediária (Lei nº 5.172, de 25 de outubro de 1966, art. 46, parágrafo único, e Lei nº 4.502, de 1964, art. 3º).
+>
+> Art. 4º Caracteriza industrialização qualquer operação que modifique a natureza, o funcionamento, o acabamento, a apresentação ou a finalidade do produto, ou o aperfeiçoe para consumo, tal como (Lei nº 5.172, de 1966, art. 46, parágrafo único, e Lei nº 4.502, de 1964, art. 3º, parágrafo único):
+>
+> I - a que, exercida sobre matérias-primas ou produtos intermediários, importe na obtenção de espécie nova (transformação);
+>
+> II - a que importe em modificar, aperfeiçoar ou, de qualquer forma, alterar o funcionamento, a utilização, o acabamento ou a aparência do produto (beneficiamento);
+>
+> III - a que consista na reunião de produtos, peças ou partes e de que resulte um novo produto ou unidade autônoma, ainda que sob a mesma classificação fiscal (montagem);
+>
+> IV - a que importe em alterar a apresentação do produto, pela colocação da embalagem, ainda que em substituição da original, salvo quando a embalagem colocada se destine apenas ao transporte da mercadoria (acondicionamento ou reacondicionamento); ou
+>
+> V - a que, exercida sobre produto usado ou parte remanescente de produto deteriorado ou inutilizado, renove ou restaure o produto para utilização (renovação ou recondicionamento).
+>
+> Parágrafo único. São irrelevantes, para caracterizar a operação como industrialização, o processo utilizado para obtenção do produto e a localização e condições das instalações ou equipamentos empregados.
+>
+> Art. 6º Quando a incidência do imposto estiver condicionada à forma de embalagem do produto, entender-se-á (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso II):
+>
+> I - como acondicionamento para transporte, o que se destinar precipuamente a tal fim; e
+>
+> II - como acondicionamento de apresentação, o que não estiver compreendido no inciso I.
+>
+> § 1º Para os efeitos do inciso I do caput, o acondicionamento deverá atender, cumulativamente, às seguintes condições:
+>
+> I - ser feito em caixas, caixotes, engradados, barricas, latas, tambores, sacos, embrulhos e semelhantes, sem acabamento e rotulagem de função promocional e que não objetive valorizar o produto em razão da qualidade do material nele empregado, da perfeição do seu acabamento ou da sua utilidade adicional; e
+>
+> II - ter capacidade acima de vinte quilos ou superior àquela em que o produto é comumente vendido, no varejo, aos consumidores.
+>
+> § 2º Não se aplica o disposto no inciso II do caput aos casos em que a natureza do acondicionamento e as características do rótulo atendam, apenas, a exigências técnicas ou outras constantes de leis e de atos administrativos.
+>
+> § 3º O acondicionamento do produto, ou a sua forma de apresentação, será irrelevante quando a incidência do imposto estiver condicionada ao peso de sua unidade.
+>
+> § 4º Para os produtos relacionados na Subposição 2401.20 da TIPI, a incidência do imposto independe da forma de apresentação, acondicionamento, estado ou peso do produto (Lei nº 10.865, de 30 de abril de 2004, art. 41, § 1º).
+
+> [!tip]- Lupa: qual das cinco é?
+> **A ideia em uma frase:** a pergunta-chave é o que aconteceu com o produto depois da operação: virou outra coisa, ficou melhor, foi juntado, ganhou embalagem de venda ou voltou a funcionar.
+> **Passo a passo:** (1) surgiu **espécie nova** a partir de insumos? Transformação. (2) É o **mesmo** produto, com aparência, acabamento ou funcionamento alterados? Beneficiamento. (3) Partes reunidas viraram **unidade autônoma**, mesmo com a classificação de uma das partes? Montagem. (4) Só mudou a **embalagem**? Veja se é de transporte (caixa sem acabamento, mais de 20 kg ou maior que a unidade de varejo, as duas condições juntas) ou de apresentação. (5) Era **usado ou deteriorado** e voltou a servir? Renovação.
+> **O erro clássico:** a banca diz que a montagem exige classificação fiscal **diferente** das partes (não exige); que a industrialização tem de ser **completa** (pode ser parcial ou intermediária); que importa o **local** ou o equipamento (é irrelevante); ou que toda colocação de embalagem é industrialização (a de transporte não é).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: o mesmo conceito de produto industrializado, do lado da importação.
+
+### IPI: exclusões do conceito de industrialização (RIPI, arts. 5º e 7º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Sem industrialização não há estabelecimento industrial nem contribuinte do IPI (p. 22). O art. 5º lista **15 operações que não são industrialização**:
+
+| Inciso | Operação | Condição que a banca troca |
+| --- | --- | --- |
+| I | preparo de **produtos alimentares** **sem embalagem de apresentação**: (a) em residência, restaurante, bar, sorveteria, confeitaria, padaria, quitanda e semelhantes; (b) em cozinha industrial | (a) <mark>venda direta a consumidor</mark>; (b) venda direta a PJ e entidades para consumo de funcionários, empregados ou dirigentes. Com embalagem de apresentação ou para **revenda**, industrializa (p. 22–23) |
+| II | preparo de **refrigerante** a partir de extrato concentrado, em máquina (o *post mix*), em restaurante, bar e similares | <mark>venda direta a consumidor</mark> (p. 23) |
+| III | **artesanato** | trabalho manual de pessoa natural, **sem terceiros assalariados**, vendido ao consumidor direto ou por entidade do artesão (art. 7º, I) (p. 23) |
+| IV | confecção de **vestuário** em oficina ou na residência | <mark>por encomenda direta</mark> do consumidor ou usuário (p. 23) |
+| V | preparo de **qualquer produto** em oficina ou na residência | por encomenda direta **e** com **trabalho profissional preponderante** (p. 23–24) |
+| VI | **manipulação em farmácia** de medicamentos oficinais e magistrais | venda direta a consumidor **e** <mark>mediante receita médica</mark> (p. 24) |
+| VII | **moagem de café torrado** | por **varejista**, como <mark>atividade acessória</mark>; como atividade principal, industrializa (p. 24) |
+| VIII | reunião de produtos, peças ou partes **fora do estabelecimento industrial** que resulte em **edificação**, **instalação** (oleodutos, usinas, telecomunicações, redes de energia) ou **fixação de complexo industrial ao solo** | ⚠️ as peças e partes usadas continuam tributadas (p. u.) (p. 24) |
+| IX | **montagem de óculos** | <mark>mediante receita médica</mark>; fabricar as partes e peças dos óculos é industrialização (p. 24–25) |
+| X | **cestas de natal** e semelhantes com produtos dos **Capítulos 16 a 22** da TIPI (alimentos e bebidas) | produtos <mark>adquiridos de terceiros</mark> (p. 25) |
+| XI | **conserto, restauração e recondicionamento** de produtos usados, e as peças feitas para isso | para **uso da própria executora** ou por encomenda de **terceiro que não comercia** o produto (p. 25–26) |
+| XII | **reparo** de produto com **defeito de fabricação**, inclusive troca de peças | **gratuito**, por **garantia do fabricante**, ainda que feito por concessionário ou representante (p. 26) |
+| XIII | **restauração de sacos usados** | processo **rudimentar**, ainda que com máquina de costura (p. 26) |
+| XIV | **mistura de tintas** entre si ou com pigmentos | sob encomenda do consumidor, em **varejista**, máquina automática ou manual, e fabricante e varejista <mark>não interdependentes</mark> (controladora, controlada ou coligadas) (p. 26) |
+| XV | operação que resulta em **tabaco destalado** (Subposição 2401.20 da TIPI) | feita por **produtor rural pessoa física** (p. 26) |
+
+- **Art. 7º, II** (incisos IV e V): **oficina** = no máximo <mark>5 operários</mark> e, se usar força motriz, potência de até <mark>5 kW</mark>; **trabalho preponderante** = mão de obra que forma <mark>pelo menos 60%</mark> do valor do produto (p. 24).
+
+> [!quote]- Texto literal: RIPI, arts. 5º e 7º (Planalto, vigente)
+> Art. 5º Não se considera industrialização:
+>
+> I - o preparo de produtos alimentares, não acondicionados em embalagem de apresentação:
+>
+> a) na residência do preparador ou em restaurantes, bares, sorveterias, confeitarias, padarias, quitandas e semelhantes, desde que os produtos se destinem a venda direta a consumidor; ou
+>
+> b) em cozinhas industriais, quando destinados a venda direta a pessoas jurídicas e a outras entidades, para consumo de seus funcionários, empregados ou dirigentes;
+>
+> II - o preparo de refrigerantes, à base de extrato concentrado, por meio de máquinas, automáticas ou não, em restaurantes, bares e estabelecimentos similares, para venda direta a consumidor (Decreto-Lei nº 1.686, de 26 de junho de 1979, art. 5º, § 2º);
+>
+> III - a confecção ou preparo de produto de artesanato, definido no art. 7º;
+>
+> IV - a confecção de vestuário, por encomenda direta do consumidor ou usuário, em oficina ou na residência do confeccionador;
+>
+> V - o preparo de produto, por encomenda direta do consumidor ou usuário, na residência do preparador ou em oficina, desde que, em qualquer caso, seja preponderante o trabalho profissional;
+>
+> VI - a manipulação em farmácia, para venda direta a consumidor, de medicamentos oficinais e magistrais, mediante receita médica (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso III, e Decreto-Lei nº 1.199, de 27 de dezembro de 1971, art. 5º, alteração 2ª);
+>
+> VII - a moagem de café torrado, realizada por estabelecimento comercial varejista como atividade acessória (Decreto-Lei nº 400, de 30 de dezembro de 1968, art. 8º);
+>
+> VIII - a operação efetuada fora do estabelecimento industrial, consistente na reunião de produtos, peças ou partes e de que resulte:
+>
+> a) edificação (casas, edifícios, pontes, hangares, galpões e semelhantes, e suas coberturas);
+>
+> b) instalação de oleodutos, usinas hidrelétricas, torres de refrigeração, estações e centrais telefônicas ou outros sistemas de telecomunicação e telefonia, estações, usinas e redes de distribuição de energia elétrica e semelhantes; ou
+>
+> c) fixação de unidades ou complexos industriais ao solo;
+>
+> IX - a montagem de óculos, mediante receita médica (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso III, e Decreto-Lei nº 1.199, de 1971, art. 5º, alteração 2ª);
+>
+> X - o acondicionamento de produtos classificados nos Capítulos 16 a 22 da TIPI, adquiridos de terceiros, em embalagens confeccionadas sob a forma de cestas de natal e semelhantes (Decreto-Lei nº 400, de 1968, art. 9º);
+>
+> XI - o conserto, a restauração e o recondicionamento de produtos usados, nos casos em que se destinem ao uso da própria empresa executora ou quando essas operações sejam executadas por encomenda de terceiros não estabelecidos com o comércio de tais produtos, bem como o preparo, pelo consertador, restaurador ou recondicionador, de partes ou peças empregadas exclusiva e especificamente naquelas operações (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso I);
+>
+> XII - o reparo de produtos com defeito de fabricação, inclusive mediante substituição de partes e peças, quando a operação for executada gratuitamente, ainda que por concessionários ou representantes, em virtude de garantia dada pelo fabricante (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso I);
+>
+> XIII - a restauração de sacos usados, executada por processo rudimentar, ainda que com emprego de máquinas de costura;
+>
+> XIV - a mistura de tintas entre si, ou com concentrados de pigmentos, sob encomenda do consumidor ou usuário, realizada em estabelecimento comercial varejista, efetuada por máquina automática ou manual, desde que fabricante e varejista não sejam empresas interdependentes, controladora, controlada ou coligadas (Lei nº 4.502, de 1964, art. 3º, parágrafo único, inciso IV, e Lei nº 9.493, de 10 de setembro de 1997, art. 18); e
+>
+> XV - a operação de que resultem os produtos relacionados na Subposição 2401.20 da TIPI, quando exercida por produtor rural pessoa física (Lei nº 11.051, de 29 de dezembro de 2004, art. 12, e Lei nº 11.452, de 27 de fevereiro de 2007, art. 10).
+>
+> Parágrafo único. O disposto no inciso VIII não exclui a incidência do imposto sobre os produtos, partes ou peças utilizados nas operações nele referidas.
+>
+> Art. 7º Para os efeitos do art. 5º:
+>
+> I - no caso do seu inciso III, produto de artesanato é o proveniente de trabalho manual realizado por pessoa natural, nas seguintes condições:
+>
+> a) quando o trabalho não contar com o auxílio ou a participação de terceiros assalariados; e
+>
+> b) quando o produto for vendido a consumidor, diretamente ou por intermédio de entidade de que o artesão faça parte ou seja assistido;
+>
+> II - nos casos dos seus incisos IV e V:
+>
+> a) oficina é o estabelecimento que empregar, <mark style="background:rgba(255,0,0,0.25)">no máximo, cinco operários</mark> e, quando utilizar força motriz não dispuser de potência superior a cinco quilowatts; e
+>
+> b) trabalho preponderante é o que contribuir no preparo do produto, para formação de seu valor, a título de mão de obra, <mark style="background:rgba(255,0,0,0.25)">no mínimo com sessenta por cento</mark>.
+
+> [!example]- Prova anterior: RFB 2023 (FGV), Q40 (Específicos)
+> Pediu a **única** hipótese de incidência do IPI entre cinco atividades. Quatro eram exclusões literais do art. 5º: refrigerante *post mix* para venda direta (II), vestuário por encomenda em oficina (IV), manipulação em farmácia com receita (VI) e montagem de óculos com receita (IX). A certa foi a **(C)**: preparo de alimentos **em embalagem de apresentação para revenda** ao varejo, que é acondicionamento e falha nas duas condições do inciso I. Ver [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q40]].
+
+> [!tip]- Lupa: as três travas do art. 5º
+> **A ideia em uma frase:** quase toda exclusão é atividade de pequena escala voltada a um consumidor identificado; quando o produto entra em cadeia de revenda ou em embalagem de venda, volta a ser industrialização.
+> **Passo a passo:** diante da alternativa, procure as três travas: (1) **destino**: venda **direta** a consumidor, ou encomenda **direta**? Se houver revenda, cai a exclusão (I, II, IV, V, VI). (2) **requisito formal**: **receita médica** (VI e IX), **sem embalagem de apresentação** (I), **produtos de terceiros** (X), **gratuidade e garantia** (XII), **sem interdependência** (XIV), **atividade acessória** (VII). (3) **porte**: oficina de até 5 operários e 5 kW, trabalho profissional de 60% ou mais (IV e V), artesão sem assalariados (III).
+> **O erro clássico:** tirar a receita médica (farmácia ou óculos), trocar venda direta por revenda, pôr a moagem de café como atividade principal, deixar a mistura de tintas entre empresas coligadas, ou concluir que, na construção (VIII), as peças também ficam sem IPI.
+
+> [!info]- Ponte
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q40]]: a questão da RFB 2023 que cobrou este artigo.
+> - Heading anterior: as cinco modalidades do art. 4º, das quais estas são as exceções.
+
+### IPI: campo de incidência, NT, alíquota zero e isenção (RIPI, art. 2º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O IPI incide sobre produtos industrializados **nacionais e estrangeiros**, observada a **TIPI** (RIPI, art. 2º). O campo de incidência abrange <mark>todos os produtos com alíquota, ainda que zero</mark>, relacionados na TIPI, **excluídos os com notação "NT"** (não tributado) (parágrafo único) (p. 27).
+- ⚠️ Produto **isento** <mark>está dentro</mark> do campo de incidência: <mark style="background:rgba(255,0,0,0.25)">o fato gerador ocorre e o crédito é excluído</mark> (p. 27).
+- **NT** marca os produtos nos três modos de não incidência (p. 27–28): a União não exerceu toda a competência (moedas), o produto não é industrializado (ex. do PDF: orquídeas) ou é imune (livros, jornais, periódicos). A TIPI se baseia na **NCM** e não foi feita só para o IPI, por isso traz até produtos não industrializados.
+- Também ficam **fora** do campo os produtos resultantes de **operações excluídas da industrialização** (art. 5º), mesmo com alíquota positiva na TIPI. Ex. do PDF: refrigerante tem alíquota positiva, mas o preparo em *post mix* em restaurante não é industrialização, logo não há IPI (p. 28).
+
+| Dentro do campo de incidência | Fora do campo de incidência |
+| --- | --- |
+| alíquota positiva | notação **NT** na TIPI |
+| alíquota **zero** | produto de operação **excluída** da industrialização (art. 5º) |
+| **isento** | |
+
+> [!quote]- Texto literal: RIPI, art. 2º (Planalto, vigente)
+> Art. 2º O imposto incide sobre produtos industrializados, nacionais e estrangeiros, obedecidas as especificações constantes da Tabela de Incidência do Imposto sobre Produtos Industrializados - TIPI (Lei nº 4.502, de 30 de novembro de 1964, art. 1º, e Decreto-Lei nº 34, de 18 de novembro de 1966, art. 1º).
+>
+> Parágrafo único. O campo de incidência do imposto abrange todos os produtos com alíquota, ainda que zero, relacionados na TIPI, observadas as disposições contidas nas respectivas notas complementares, excluídos aqueles a que corresponde a notação "NT" (não tributado) (Lei nº 10.451, de 10 de maio de 2002, art. 6º).
+
+> [!tip]- Lupa: zero, isento e NT
+> **A ideia em uma frase:** alíquota zero e isenção não pagam IPI, mas continuam **dentro** do imposto; NT está **fora** dele.
+> **Passo a passo:** (1) o produto está na TIPI com percentual, inclusive 0%? Está no campo. (2) Uma lei o isenta? Continua no campo: o fato gerador ocorre e só o crédito é excluído. (3) Na TIPI aparece "NT", ou a operação está no art. 5º? Fora do campo, sem fato gerador. Consequência prática já vista: a nota fiscal é exigida mesmo para produto isento, de alíquota zero ou imune (RIPI, art. 407, I, no heading das imunidades objetivas).
+> **O erro clássico:** dizer que produto de alíquota zero ou isento está "fora do campo de incidência"; ou que basta a TIPI dar alíquota positiva para haver IPI, ignorando as exclusões do art. 5º.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: a isenção como exclusão do crédito tributário.
+> - Heading das imunidades objetivas: os três modos de não incidência que a TIPI marca como NT.
+
+> [!info]- Fonte dos headings seguintes (fato gerador e base de cálculo)
+> Lastro: *IPI – Parte 3* (Estratégia, Prof. Fábio Dutra, `inbox/RFB/Legislacao-Tributaria-Federal/4. IPI – Parte 3.pdf`), páginas citadas. Texto literal do RIPI conferido no Planalto em 06/12/2026, na redação vigente; CTN, Tema 906 e CF, art. 52, X, pelo PDF.
+
+### IPI: fatos geradores no CTN e no RIPI (CTN, art. 46; RIPI, arts. 35 e 39)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O **CTN** (art. 46), como lei de normas gerais (CF, art. 146, III, "a"), prevê **três** fatos geradores: desembaraço aduaneiro do produto estrangeiro; saída do estabelecimento industrial ou equiparado; **arrematação** do produto apreendido ou abandonado e levado a leilão (p. 3).
+- O **RIPI** (art. 35) só adota **dois**: desembaraço aduaneiro e saída do estabelecimento industrial ou equiparado. A lei ordinária que instituiu o IPI <mark>não usou toda a competência</mark>: sobre a arrematação <mark>não incide IPI</mark>, caso de não incidência por não exercício da competência (p. 3).
+- ⚠️ Considera-se ocorrido o desembaraço da mercadoria que consta como importada e cujo **extravio ou avaria** for apurado pela fiscalização, <mark>inclusive sob regime suspensivo</mark> (ex. do PDF: admissão temporária de veículos para competição) (art. 35, parágrafo único) (p. 4–5).
+- A ligação entre contribuinte e fato gerador vem do CTN, art. 121, parágrafo único, I: o importador tem relação pessoal e direta com o desembaraço; o industrial e o equiparado, com a saída (p. 5).
+- **Irrelevância do título jurídico** (art. 39, reflexo do CTN, art. 118): o imposto é devido <mark>qualquer que seja a finalidade do produto ou o título jurídico</mark> da importação ou da saída: doação, comodato, uso próprio, locação ou arrendamento (p. 5–6).
+- **Tema 906 do STF (RE 946.648):** é constitucional o IPI no desembaraço do bem industrializado **e** na saída do estabelecimento importador para comercialização no mercado interno, mesmo sem nova industrialização no País (p. 6). O RE 723.651 (importação por pessoa física para uso próprio) está no heading do importador.
+
+> [!quote]- Texto literal: CTN, art. 46, caput e incisos (PDF, p. 3)
+> Art. 46. O imposto, de competência da União, sobre produtos industrializados tem como fato gerador:
+>
+> I - o seu desembaraço aduaneiro, quando de procedência estrangeira;
+>
+> II - a sua saída dos estabelecimentos a que se refere o parágrafo único do artigo 51;
+>
+> III - a sua arrematação, quando apreendido ou abandonado e levado a leilão.
+
+> [!quote]- Texto literal: RIPI, arts. 35 e 39 (Planalto, vigente)
+> Art. 35. São fatos geradores do imposto (Lei nº 4.502, de 1964, art. 2º, e Lei nº 5.172, de 1966, art. 46): (Redação dada pelo Decreto nº 10.668, de 2021)
+>
+> I - o desembaraço aduaneiro de produto de procedência estrangeira; e (Redação dada pelo Decreto nº 10.668, de 2021)
+>
+> II - a saída de produto do estabelecimento industrial, ou equiparado a industrial.
+>
+> Parágrafo único. Para efeito do disposto no inciso I, considerar-se-á ocorrido o respectivo desembaraço aduaneiro da mercadoria que constar como tendo sido importada e cujo extravio ou avaria venham a ser apurados pela autoridade fiscal, inclusive na hipótese de mercadoria sob regime suspensivo de tributação (Lei nº 4.502, de 1964, art. 2º, § 3º, e Lei nº 10.833, de 2003, art. 80).
+>
+> Art. 39. O imposto é devido sejam quais forem as finalidades a que se destine o produto ou o título jurídico a que se faça a importação ou de que decorra a saída do estabelecimento produtor (Lei nº 4.502, de 1964, art. 2º, § 2º).
+
+> [!quote]- Texto literal: tese do Tema 906 do STF (PDF, p. 6)
+> É constitucional a incidência do Imposto sobre Produtos Industrializados - IPI no desembaraço aduaneiro de bem industrializado e na saída do estabelecimento importador para comercialização no mercado interno.
+
+> [!tip]- Lupa: CTN × RIPI
+> **A ideia em uma frase:** o CTN desenha o tamanho máximo do IPI; a lei e o RIPI dizem quanto dele a União de fato cobrou.
+> **Passo a passo:** (1) a questão cita o **CTN**? São três fatos geradores, com a arrematação. (2) Cita o **RIPI** ou pergunta o que é cobrado hoje? São dois; a arrematação não é tributada. (3) Produto importado sumiu ou avariou e a fiscalização apurou? Conta como desembaraço, mesmo em admissão temporária. (4) A saída é doação, comodato ou uso próprio? Paga do mesmo jeito (art. 39).
+> **O erro clássico:** afirmar que o RIPI tributa a arrematação, ou que o CTN não a prevê; dizer que mercadoria em regime suspensivo extraviada não gera IPI; ou que a saída gratuita está fora do imposto.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: o Tema 906, o RE 723.651 e a Súm. 671/STJ (furto ou roubo depois da saída).
+> - [[P2 - Legislação Tributária Federal#IPI: o importador e os seus dois fatos geradores]]: os dois fatos geradores do importador.
+
+> [!info]- Fonte dos headings seguintes (contribuintes e equiparados)
+> Lastro: *IPI – Parte 2* (Estratégia, Prof. Fábio Dutra, `inbox/RFB/Legislacao-Tributaria-Federal/3. IPI – Parte 2.pdf`), páginas citadas. Texto literal do RIPI conferido no Planalto em 06/12/2026, na redação vigente.
+
+### IPI: contribuintes e autonomia dos estabelecimentos (RIPI, arts. 24 e 609, IV)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Contribuinte é o sujeito passivo direto, com relação pessoal e direta com o fato gerador (p. 3). O **RIPI, art. 24**, lista quatro:
+  1. o **importador**, quanto ao fato gerador do **desembaraço aduaneiro**;
+  2. o **industrial**, quanto à **saída** do produto que industrializar e aos demais fatos geradores de atos que praticar;
+  3. o **equiparado a industrial**, quanto à saída dos produtos e aos demais fatos geradores de atos que praticar;
+  4. quem **consumir ou usar em outra finalidade**, ou **remeter a quem não seja empresa jornalística ou editora**, o **papel imune**.
+- **Papel imune desviado** (p. 5): é contribuinte a empresa que deveria imprimir livro, jornal ou periódico e usou o papel para outro fim, ou o **fabricante, importador ou distribuidor** que o remete a empresa que não é jornalística nem editora. Se a remessa foi feita a uma editora e ela desviou, o contribuinte é a **adquirente**.
+- **Autonomia dos estabelecimentos** (art. 24, parágrafo único): <mark>cada estabelecimento é contribuinte autônomo</mark> em relação a cada fato gerador, com domicílio fiscal e obrigações acessórias próprias. Por isso a remessa da fábrica para beneficiamento em **outro estabelecimento da mesma empresa** <mark>já é fato gerador</mark>; na prática não há pagamento porque se usa a **suspensão** (p. 3–4).
+
+> [!quote]- Texto literal: RIPI, arts. 24 e 609, IV (Planalto, vigente)
+> Art. 24. São obrigados ao pagamento do imposto como contribuinte:
+>
+> I - o importador, em relação ao fato gerador decorrente do desembaraço aduaneiro de produto de procedência estrangeira (Lei nº 4.502, de 1964, art. 35, inciso I, alínea "b");
+>
+> II - o industrial, em relação ao fato gerador decorrente da saída de produto que industrializar em seu estabelecimento, bem como quanto aos demais fatos geradores decorrentes de atos que praticar (Lei nº 4.502, de 1964, art. 35, inciso I, alínea "a");
+>
+> III - o estabelecimento equiparado a industrial, quanto ao fato gerador relativo aos produtos que dele saírem, bem como quanto aos demais fatos geradores decorrentes de atos que praticar (Lei nº 4.502, de 1964, art. 35, inciso I, alínea "a"); e
+>
+> IV - os que consumirem ou utilizarem em outra finalidade, ou remeterem a pessoas que não sejam empresas jornalísticas ou editoras, o papel destinado à impressão de livros, jornais e periódicos, quando alcançado pela imunidade prevista no inciso I do art. 18 (Lei nº 9.532, de 1997, art. 40).
+>
+> Parágrafo único. <mark style="background:rgba(255,0,0,0.25)">Considera-se contribuinte autônomo qualquer estabelecimento</mark> de importador, industrial ou comerciante, em relação a cada fato gerador que decorra de ato que praticar (Lei nº 5.172, de 1966, art. 51, parágrafo único).
+>
+> Art. 609. (...) IV - são considerados autônomos, para efeito de cumprimento da obrigação tributária, os estabelecimentos, ainda que pertencentes a uma mesma pessoa física ou jurídica;
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Domicílio tributário (art. 127)]]: a regra geral de domicílio, que a autonomia dos estabelecimentos do IPI especializa.
+> - [[P2 - Legislação Tributária Federal#IPI: imunidades objetivas (RIPI, art. 18)]]: a imunidade do papel e a cessação do art. 20, que fazem nascer o contribuinte do inciso IV.
+
+### IPI: o importador e os seus dois fatos geradores
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Importador é a **pessoa física ou jurídica** que promove a entrada da mercadoria estrangeira e registra a DI; o fato gerador é o **desembaraço aduaneiro**. <mark>Não precisa industrializar</mark>: basta que o produto importado seja industrializado (p. 4).
+- ⚠️ **RE 723.651/RS (STF, repercussão geral, fev. 2016):** <mark>incide IPI na importação de automóvel por pessoa física para uso próprio</mark>. Superou a posição anterior do STJ (operação de natureza mercantil). Fundamentos: não ofende a não cumulatividade nem gera bitributação, e preserva a **isonomia** entre o fabricante nacional e o fornecedor estrangeiro. A **modulação foi rejeitada**: a decisão alcança também as importações anteriores (p. 4).
+- O importador pode praticar **dois fatos geradores** (p. 5 e 9):
+  1. **entrada no País**: desembaraço aduaneiro, como importador (art. 24, I);
+  2. **saída do seu estabelecimento**: como **equiparado a industrial** (art. 9º, I, e art. 24, III).
+- ⚠️ <mark>Nem todo importador é equiparado</mark>: a indústria que importa uma máquina para o **ativo** <mark style="background:rgba(255,0,0,0.25)">só tem o fato gerador do desembaraço</mark> (p. 9).
+
+> [!tip]- Lupa: dois fatos geradores sem pagar duas vezes
+> **A ideia em uma frase:** o importador que revende paga IPI na entrada e na saída, mas o que pagou na entrada vira crédito na saída.
+> **Passo a passo:** (1) desembaraço: paga o IPI da importação; (2) registra esse valor como crédito; (3) na saída do produto do seu estabelecimento, como equiparado, debita o IPI sobre o preço de venda; (4) recolhe só a diferença (p. 9). Exemplo ilustrativo (sem lastro): IPI de R$ 100 no desembaraço e débito de R$ 130 na revenda dão R$ 30 a recolher na saída. Se o bem vai para o ativo imobilizado do importador, não há saída e não há o segundo fato gerador.
+> **O erro clássico:** dizer que pessoa física que importa carro para uso próprio não paga IPI (era o STJ, foi superado); que a decisão do STF só vale para o futuro; ou que todo importador é equiparado a industrial.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: o RE 723.651 e o fato gerador do desembaraço, do lado aduaneiro.
+
+### IPI: estabelecimento industrial (RIPI, arts. 8º e 609)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Estabelecimento industrial** (art. 8º) é o que executa qualquer operação de industrialização do art. 4º de que resulte <mark>produto tributado, ainda que de alíquota zero ou isento</mark>, mesmo que a industrialização seja incompleta, parcial ou intermediária (p. 5–6).
+- As expressões **"fábrica" e "fabricante"** equivalem a estabelecimento industrial (art. 609, II) (p. 6).
+- **"Estabelecimento"** é o **prédio** onde se exercem as atividades geradoras de obrigações, compreendidos <mark>unicamente</mark> as dependências internas, galpões e áreas contínuas muradas, cercadas ou isoladas de outra forma, onde normalmente se executam operações industriais, comerciais ou de outra natureza (art. 609, III) (p. 6).
+
+> [!quote]- Texto literal: RIPI, arts. 8º e 609, II e III (Planalto, vigente)
+> Art. 8º Estabelecimento industrial é o que executa qualquer das operações referidas no art. 4º, de que resulte produto tributado, ainda que de alíquota zero ou isento (Lei nº 4.502, de 1964, art. 3º).
+>
+> Art. 609. Na interpretação e aplicação deste Regulamento, são adotados os seguintes conceitos e definições: (...)
+>
+> II - as expressões "fábrica" e "fabricante" são equivalentes a estabelecimento industrial, como definido no art. 8º;
+>
+> III - a expressão "estabelecimento", em sua delimitação, diz respeito ao prédio em que são exercidas atividades geradoras de obrigações, nele compreendidos, unicamente, as dependências internas, galpões e áreas contínuas muradas, cercadas ou por outra forma isoladas, em que sejam, normalmente, executadas operações industriais, comerciais ou de outra natureza;
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IPI: campo de incidência, NT, alíquota zero e isenção (RIPI, art. 2º)]]: o "produto tributado, ainda que de alíquota zero ou isento" é o produto dentro do campo de incidência.
+> - [[P2 - Legislação Tributária Federal#IPI: industrialização e suas modalidades (CTN, art. 46, p. u.; RIPI, arts. 3º, 4º e 6º)]]: as operações do art. 4º.
+
+### IPI: atacadista, varejista e bens de produção (RIPI, arts. 14 e 610)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Atacadista** (art. 14, I) é o que vende (p. 6–7):
+  - **bens de produção**, <mark>exceto a particulares</mark> em quantidade que não exceda a do seu próprio uso;
+  - **bens de consumo** em quantidade **superior** à do uso próprio do adquirente;
+  - a **revendedores**.
+- **Varejista** (art. 14, II) é o que vende **direto a consumidor**, ainda que venda por atacado **esporadicamente**: esporádicas são as vendas por atacado que, <mark>no mesmo semestre civil, não passam de 20% do total</mark> de vendas. Passou de 20%, vira atacadista (p. 7).
+- **Bens de produção** (art. 610): matérias-primas; produtos intermediários, inclusive os consumidos no processo sem integrar o produto final; embalagem e acondicionamento; **ferramentas do processo industrial, <mark>exceto as manuais</mark>**; máquinas, instrumentos, aparelhos e equipamentos (com peças e partes) do processo industrial (p. 7).
+- O ponto central: <mark>atacadista e varejista podem ser equiparados a industrial</mark> (p. 7).
+
+> [!quote]- Texto literal: RIPI, arts. 14 e 610 (Planalto, vigente)
+> Art. 14. Para os efeitos deste Regulamento, consideram-se (Lei nº 4.502, de 1964, art. 4º, § 1º, e Decreto-Lei nº 34, de 1966, art. 2º, alteração 1ª):
+>
+> I - estabelecimento comercial atacadista, o que efetuar vendas:
+>
+> a) de bens de produção, exceto a particulares em quantidade que não exceda a normalmente destinada ao seu próprio uso;
+>
+> b) de bens de consumo, em quantidade superior àquela normalmente destinada a uso próprio do adquirente; e
+>
+> c) a revendedores; e
+>
+> II - estabelecimento comercial varejista, o que efetuar vendas diretas a consumidor, ainda que realize vendas por atacado esporadicamente, considerando-se esporádicas as vendas por atacado quando, no mesmo semestre civil, o seu valor não exceder a vinte por cento do total das vendas realizadas.
+>
+> Art. 610. Consideram-se bens de produção (Lei nº 4.502, de 1964, art. 4º, inciso IV, e Decreto-Lei nº 34, de 1966, art. 2º, alteração 1ª):
+>
+> I - as matérias-primas;
+>
+> II - os produtos intermediários, inclusive os que, embora não integrando o produto final, sejam consumidos ou utilizados no processo industrial;
+>
+> III - os produtos destinados a embalagem e acondicionamento;
+>
+> IV - as ferramentas, empregadas no processo industrial, exceto as manuais; e
+>
+> V - as máquinas, instrumentos, aparelhos e equipamentos, inclusive suas peças, partes e outros componentes, que se destinem a emprego no processo industrial.
+
+> [!tip]- Lupa: quem é atacadista
+> **A ideia em uma frase:** o que define atacadista não é o tipo de bem, é a quantidade e o destino da venda.
+> **Passo a passo:** (1) vende para **revendedor**? Atacadista. (2) Vende **bem de consumo** acima do que o comprador usa? Atacadista. (3) Vende **bem de produção**? Atacadista, salvo se vender a particular em quantidade de uso próprio. (4) Vende a consumidor e, às vezes, no atacado? Some as vendas por atacado do **semestre civil**: até 20% do total, continua varejista; acima, vira atacadista. Exemplo ilustrativo (sem lastro): loja com R$ 1 milhão de vendas no semestre e R$ 250 mil no atacado (25%) passa a ser atacadista.
+> **O erro clássico:** trocar "semestre civil" por "ano-calendário" ou "mês"; trocar 20% por outro percentual; incluir as **ferramentas manuais** entre os bens de produção.
+
+### IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O equiparado <mark>não industrializa e mesmo assim é contribuinte</mark> (se industrializasse, seria industrial), com todas as obrigações principais e acessórias. O CTN dá base: contribuinte do IPI é "o industrial ou quem a ele a lei equiparar". A equiparação vem **da lei** (<mark style="background:rgba(255,0,0,0.25)">obrigatória, arts. 9º e 10</mark>) ou **de opção** (art. 11) (p. 8–9).
+- **Importador que dá saída aos produtos (I)** e **filial que recebe direto da repartição aduaneira (II)**: a filial da mesma firma, <mark>ainda que varejista</mark>, que recebe para comercialização os produtos importados por outro estabelecimento **diretamente da repartição que os liberou**, é equiparada quanto à saída (p. 9–10).
+- **Importação por encomenda ou por conta e ordem (IX):** o atacadista ou varejista que adquire produto estrangeiro importado por encomenda ou por sua conta e ordem, por meio de PJ importadora, é equiparado. Há **três fatos geradores**: <mark style="background:rgba(255,0,0,0.25)">desembaraço, saída do importador e saída do comerciante</mark> (p. 10).
+  - **Presume-se por conta e ordem** (§ 2º) a operação feita com **recursos do terceiro** ou em desacordo com os requisitos da RFB.
+  - **Por encomenda** (§ 3º) é a importação com **recursos próprios** da importadora, que compra no exterior para revender a **encomendante predeterminado**, participe ele ou não da compra no exterior.
+  - Diferença básica: na conta e ordem o terceiro é o **importador de fato** (os recursos são dele); na encomenda, os recursos são da importadora. Em comum: nas duas o comerciante é equiparado (p. 11).
+  - A RFB **deve** fixar requisitos para as importadoras e **pode** exigir **garantia** para entregar a mercadoria quando o valor das importações for incompatível com o capital social ou o patrimônio líquido (§ 1º) (p. 11).
+- **Encomendante no mercado interno (IV):** o comerciante cujo produto foi industrializado por outro estabelecimento da mesma firma ou de terceiro, **mediante remessa** de matérias-primas, intermediários, embalagens, recipientes, moldes, matrizes ou modelos. Também paga IPI o industrial na saída para o encomendante (p. 11).
+- **Bebidas do Capítulo 22 por encomenda (V):** mesma ideia, <mark>sem exigir remessa de insumos</mark>, e a **marca ou nome de fantasia pode ser do encomendante, de terceiro ou do próprio executor**. ⚠️ Questão que restringe a marca está errada (p. 11–12).
+
+> [!quote]- Texto literal: RIPI, art. 9º, caput, I, II, IV, V, IX e §§ 1º a 3º (Planalto, vigente)
+> Art. 9º Equiparam-se a estabelecimento industrial:
+>
+> I - os estabelecimentos importadores de produtos de procedência estrangeira, que derem saída a esses produtos (Lei nº 4.502, de 1964, art. 4º, inciso I);
+>
+> II - os estabelecimentos, ainda que varejistas, que receberem, para comercialização, diretamente da repartição que os liberou, produtos importados por outro estabelecimento da mesma firma;
+>
+> (...)
+>
+> IV - os estabelecimentos comerciais de produtos cuja industrialização tenha sido realizada por outro estabelecimento da mesma firma ou de terceiro, mediante a remessa, por eles efetuada, de matérias-primas, produtos intermediários, embalagens, recipientes, moldes, matrizes ou modelos (Lei nº 4.502, de 1964, art. 4º, inciso III, e Decreto-Lei nº 34, de 1966, art. 2º, alteração 33ª);
+>
+> V - os estabelecimentos comerciais de produtos do Capítulo 22 da TIPI, cuja industrialização tenha sido encomendada a estabelecimento industrial, sob marca ou nome de fantasia de propriedade do encomendante, de terceiro ou do próprio executor da encomenda (Decreto-Lei nº 1.593, de 21 de dezembro de 1977, art. 23);
+>
+> (...)
+>
+> IX - os estabelecimentos, atacadistas ou varejistas, que adquirirem produtos de procedência estrangeira, importados por encomenda ou por sua conta e ordem, por intermédio de pessoa jurídica importadora (Medida Provisória nº 2.158-35, de 2001, art. 79, e Lei nº 11.281, de 20 de fevereiro de 2006, art. 13);
+>
+> (...)
+>
+> § 1º Nas hipóteses do inciso IX, a Secretaria da Receita Federal do Brasil (Medida Provisória nº 2.158-35, de 2001, art. 80, e Lei nº 11.281, de 2006, art. 11, § 1º):
+>
+> I - deverá estabelecer requisitos e condições para a atuação de pessoa jurídica importadora:
+>
+> a) por conta e ordem de terceiro; ou
+>
+> b) que adquira mercadorias no exterior para revenda a encomendante predeterminado; e
+>
+> II - poderá exigir prestação de garantia como condição para a entrega de mercadorias, quando o valor das importações for incompatível com o capital social ou o patrimônio líquido do importador ou encomendante predeterminado ou, no caso de importação por conta e ordem, do adquirente.
+>
+> § 2º Presume-se por conta e ordem de terceiro, ressalvado o disposto no § 3º, a operação de comércio exterior realizada nas condições previstas no inciso IX:
+>
+> I - mediante utilização de recursos daquele (Lei nº 10.637, de 30 dezembro de 2002, art. 27); ou
+>
+> II - em desacordo com os requisitos e condições estabelecidos nos termos da alínea "b" do inciso I do § 1º (Lei nº 11.281, de 2006, art. 11, § 2º).
+>
+> § 3º Considera-se promovida por encomenda, nos termos do inciso IX, não configurando importação por conta e ordem, a importação realizada com recursos próprios da pessoa jurídica importadora que adquira mercadorias no exterior para revenda a encomendante predeterminado, participando ou não o encomendante das operações comerciais relativas à aquisição dos produtos no exterior, ressalvado o disposto na alínea "b" do inciso I do § 1º (Lei nº 11.281, de 2006, art. 11, caput e § 3º, e Lei nº 11.452, de 2007, art. 18).
+
+> [!tip]- Lupa: os três fatos geradores da importação por encomenda ou conta e ordem
+> **A ideia em uma frase:** cada estabelecimento que dá saída ao produto importado, até chegar ao comerciante que vende, entra na cadeia do IPI.
+> **Passo a passo (esquema do PDF, p. 10):**
+>
+> | Fato gerador | Quando | Contribuinte |
+> | --- | --- | --- |
+> | 1 | desembaraço aduaneiro | importadora (art. 24, I) |
+> | 2 | saída do estabelecimento da importadora | importadora, como equiparada (art. 9º, I) |
+> | 3 | saída do estabelecimento do comerciante | encomendante ou adquirente, como equiparado (art. 9º, IX) |
+>
+> Depois, decida o tipo pela origem do dinheiro: recursos do terceiro, ou importação fora dos requisitos da RFB para encomenda → **conta e ordem**; recursos próprios da importadora, para revender a encomendante predeterminado → **encomenda**.
+> **O erro clássico:** dizer que só o atacadista é equiparado no inciso IX (o varejista também é); inverter de quem são os recursos; dizer que a RFB "deverá" exigir garantia (é "poderá"); ou restringir a marca na encomenda de bebidas.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Importação por conta e ordem × por encomenda]]: as duas modalidades do lado aduaneiro.
+> - [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]: a conta e ordem na **exportação**, com o prazo de 30 dias.
+
+### IPI: filial atacadista e valor tributável mínimo (RIPI, arts. 9º, III, e 195)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Inciso III:** filiais e demais estabelecimentos que comerciam produtos **importados, industrializados ou mandados industrializar por outro estabelecimento da mesma firma** são equiparados, <mark>salvo se operarem exclusivamente no varejo</mark> e não estiverem no inciso II (p. 12).
+- ⚠️ A filial **exclusivamente varejista** não se equipara, mas a que recebe **direto da repartição aduaneira** (inciso II) é equiparada mesmo sendo varejista (p. 13).
+- Para evitar a transferência por **valor simbólico** a uma filial varejista (que não recolheria IPI), existe o **valor tributável mínimo**: na remessa a outro estabelecimento da mesma empresa que opere **exclusivamente no varejo**, a base de cálculo <mark>não pode ser inferior a 90% do preço de venda aos consumidores</mark>, nem ao preço corrente no mercado atacadista da praça do remetente (art. 195, II) (p. 12–13).
+
+> [!quote]- Texto literal: RIPI, arts. 9º, III, e 195, I e II (Planalto, vigente)
+> Art. 9º (...) III - as filiais e demais estabelecimentos que exercerem o comércio de produtos importados, industrializados ou mandados industrializar por outro estabelecimento da mesma firma, salvo se aqueles operarem exclusivamente na venda a varejo e não estiverem enquadrados na hipótese do inciso II (Lei nº 4.502, de 1964, art. 4º, inciso II, e § 2º, Decreto-Lei nº 34, de 1966, art. 2º, alteração 1ª, e Lei nº 9.532, de 10 de dezembro de 1997, art. 37, inciso I);
+>
+> Art. 195. O valor tributável não poderá ser inferior:
+>
+> I - ao preço corrente no mercado atacadista da praça do remetente quando o produto for destinado a outro estabelecimento do próprio remetente ou a estabelecimento de firma com a qual mantenha relação de interdependência (Lei nº 4.502, de 1964, art. 15, inciso I, e Decreto-Lei nº 34, de 1966, art. 2º, alteração 5ª);
+>
+> II - a noventa por cento do preço de venda aos consumidores, não inferior ao previsto no inciso I, quando o produto for remetido a outro estabelecimento da mesma empresa, desde que o destinatário opere exclusivamente na venda a varejo (Lei nº 4.502, de 1964, art. 15, inciso II, e Lei nº 9.532, de 1997, art. 37, inciso III);
+
+> [!tip]- Lupa: filial varejista, equiparada ou não
+> **A ideia em uma frase:** a filial que só vende no varejo fica fora da equiparação, e a lei compensa isso cobrando mais na remessa para ela.
+> **Passo a passo:** (1) a filial comercia produto importado, fabricado ou mandado fabricar por outro estabelecimento da mesma firma? (2) Recebeu o importado **direto da repartição aduaneira**? Equiparada (inciso II), mesmo varejista. (3) Não recebeu e é **exclusivamente varejista**? Não equiparada; a remessa para ela tem base mínima de 90% do preço ao consumidor. (4) Faz atacado? Equiparada (inciso III). Exemplo do PDF (p. 12): Alfa importa notebooks e manda para Beta, da mesma firma, revender no varejo; a remessa por preço simbólico é barrada pelo art. 195, II.
+> **O erro clássico:** dizer que toda filial que revende é equiparada; esquecer a ressalva do inciso II; ou trocar os 90% por outro percentual ou por "preço de atacado".
+
+### IPI: atacadistas equiparados por produto (RIPI, art. 9º, VI, VII, VIII e X)
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Inciso | Quem é equiparado | Condição | Págs |
+| --- | --- | --- | --- |
+| VI | atacadista de **pérolas, pedras e metais preciosos** e suas obras (posições 71.01 a 71.16 da TIPI) | <mark>qualquer atacadista</mark>, <mark style="background:rgba(255,0,0,0.25)">sem exigir que seja da mesma firma</mark> | 13 |
+| VII | **atacadistas e cooperativas de produtores** que dão saída a **bebidas quentes** nacionais (posições 22.04, 22.05, 22.06 e 22.08: vinhos, vermutes, fermentadas, aguardentes, uísques, rum, vodcas, licores) | bebida em recipiente **acima do limite do varejo**, destinada a (a) industrial que a use como insumo de bebida, (b) atacadista ou cooperativa, ou (c) engarrafador | 13–14 |
+| VIII | atacadista de **produtos de beleza importados** (perfumes, maquiagem, xampus, higiene bucal), comprados de importador | <mark>3 fatos geradores</mark>: desembaraço, saída do importador e saída do atacadista | 15 |
+| X | atacadista de **automóveis** | inclusive o **fabricante** que revende automóveis de outro fabricante, ainda que do exterior (§ 4º) | 15 |
+
+- **Bebidas quentes:** o limite do varejo é o recipiente de <mark>no máximo 1 litro</mark> (art. 339); acima disso haverá novo acondicionamento antes de chegar ao consumidor. Ocorre o fato gerador com contribuinte atacadista, mas a saída é <mark>obrigatoriamente com suspensão</mark> do produtor, do atacadista e da cooperativa para os destinatários do art. 44 (p. 14–15). A Lei 13.241/2015 mudou depois o regime das bebidas quentes (p. 15).
+- **Concessionária de automóveis:** em regra não é atacadista nem equiparada; passa a ser se as vendas no atacado <mark>excederem 20% do total no semestre civil</mark> (p. 15–16).
+
+> [!warning]- Divergência PDF × Planalto: veículos das posições 87.01 a 87.05
+> O PDF (p. 16) diz que também se equipara a atacadista que compra produtos das posições 87.01 a 87.05 (tratores, automóveis etc.) industrializados por encomenda por conta e ordem de PJ no exterior que a controle. No Planalto, o parágrafo do art. 9º entre o § 4º e o § 6º aparece **revogado pelo Decreto 10.668/2021**. Não trate como regra vigente sem conferir a lei de origem.
+
+> [!quote]- Texto literal: RIPI, arts. 9º, VI, VII, VIII, X e § 4º; 44; 339, caput (Planalto, vigente)
+> Art. 9º (...) VI - os estabelecimentos comerciais atacadistas dos produtos classificados nas Posições 71.01 a 71.16 da TIPI (Lei nº 4.502, de 1964, Observações ao Capítulo 71 da Tabela);
+>
+> VII - os estabelecimentos atacadistas e cooperativas de produtores que derem saída a bebidas alcoólicas e demais produtos, de produção nacional, classificados nas Posições 22.04, 22.05, 22.06 e 22.08 da TIPI e acondicionados em recipientes de capacidade superior ao limite máximo permitido para venda a varejo, com destino aos seguintes estabelecimentos (Lei nº 9.493, de 1997, art. 3º):
+>
+> a) industriais que utilizarem os produtos mencionados como matéria-prima ou produto intermediário na fabricação de bebidas;
+>
+> b) atacadistas e cooperativas de produtores; ou
+>
+> c) engarrafadores dos mesmos produtos;
+>
+> VIII - os estabelecimentos comerciais atacadistas que adquirirem de estabelecimentos importadores produtos de procedência estrangeira, classificados nas Posições 33.03 a 33.07 da TIPI (Medida Provisória nº 2.158-35, de 24 de agosto de 2001, art. 39);
+>
+> (...)
+>
+> X - os estabelecimentos atacadistas dos produtos da Posição 87.03 da TIPI (Lei nº 9.779, de 19 de janeiro de 1999, art. 12);
+>
+> (...)
+>
+> § 4º No caso do inciso X, a equiparação aplica-se, inclusive, ao estabelecimento fabricante dos produtos da Posição 87.03 da TIPI, em relação aos produtos da mesma Posição, produzidos por outro fabricante, ainda que domiciliado no exterior, que revender (Lei nº 9.779, de 1999, art. 12, parágrafo único).
+>
+> Art. 44. As bebidas alcoólicas e demais produtos de produção nacional, classificados nas Posições 22.04, 22.05, 2206.00 e 22.08 da TIPI, acondicionados em recipientes de capacidade superior ao limite máximo permitido para venda a varejo, sairão obrigatoriamente com suspensão do imposto dos respectivos estabelecimentos produtores, dos estabelecimentos atacadistas e das cooperativas de produtores, quando destinados aos seguintes estabelecimentos (Lei nº 9.493, de 1997, arts. 3º e 4º):
+>
+> I - industriais que utilizem os produtos mencionados no caput como matéria-prima ou produto intermediário na fabricação de bebidas;
+>
+> II - atacadistas e cooperativas de produtores; e
+>
+> III - engarrafadores dos mesmos produtos.
+>
+> Art. 339. As bebidas do Capítulo 22 da TIPI somente poderão ser remetidas ao comércio varejista, expostas à venda ou vendidas no varejo, acondicionadas em recipientes de capacidade máxima de um litro (Lei nº 4.502, de 1964, Anexo, Alínea V, Observação 2ª).
+
+> [!tip]- Lupa: o atacadista que vira contribuinte por causa do produto
+> **A ideia em uma frase:** nesses produtos o risco de sonegação está no atacado (valor alto, embalagem a granel ou importação), então a lei leva o IPI até ele.
+> **Passo a passo:** (1) identifique o produto: joia e metal precioso, bebida quente a granel, cosmético importado ou automóvel; (2) confira a condição própria: nas joias, qualquer atacadista; nas bebidas, recipiente acima de 1 litro e destino ao industrial, atacadista, cooperativa ou engarrafador (com suspensão obrigatória); nos cosméticos, compra de importador; nos automóveis, inclusive o fabricante que revende veículo de outro; (3) concessionária só entra se passar de 20% de atacado no semestre.
+> **O erro clássico:** exigir que o atacadista de joias seja da mesma firma; dizer que a saída das bebidas a granel é tributada normalmente (é com suspensão); confundir o atacadista de cosmético importado com o próprio importador (que já é equiparado pelo inciso I); ou dizer que concessionária nunca é equiparada.
+
+### IPI: atacadista de empresa interligada (RIPI, art. 10)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- São equiparados os **atacadistas** que adquirem os produtos do **Anexo III da Lei 7.798/1989** de estabelecimento **industrial** ou de **equiparado dos incisos I a V do art. 9º** (importador, filial que recebe da repartição, filial atacadista, encomendante e encomendante de bebidas) (p. 16).
+- Só vale quando adquirente e remetente são <mark>controladoras ou controladas, coligadas, interligadas ou interdependentes</mark>: é justamente a ligação entre as empresas que permite manobras para reduzir a arrecadação (p. 16).
+- A lista pode ser alterada **por decreto**: excluir produtos irrelevantes para a arrecadação ou <mark>incluir outros com alíquota igual ou superior a 15%</mark>. O Decreto 8.393/2015 incluiu os produtos de beleza, o que não se confunde com o art. 9º, VIII, que é específico da importação e tem rol mais amplo (p. 16).
+
+> [!quote]- Texto literal: RIPI, art. 10 (Planalto, vigente)
+> Art. 10. São equiparados a estabelecimento industrial os estabelecimentos atacadistas que adquirirem os produtos relacionados no Anexo III da Lei nº 7.798, de 10 de julho de 1989, de estabelecimentos industriais ou dos estabelecimentos equiparados a industriais de que tratam os incisos I a V do art. 9º (Lei nº 7.798, de 1989, arts. 7º e 8º).
+>
+> § 1º O disposto neste artigo aplica-se nas hipóteses em que <mark style="background:rgba(255,0,0,0.25)">o adquirente e o remetente dos produtos sejam empresas controladoras ou controladas</mark> - Lei nº 6.404, de 15 de dezembro de 1976, art. 243, coligadas - Lei nº 10.406, de 10 de janeiro de 2002, art. 1.099, e Lei nº 11.941, de 27 de maio de 2009, art. 46, parágrafo único, interligadas - Decreto-Lei nº 1.950, de 14 de julho de 1982, art. 10, § 2º - ou interdependentes (Lei nº 7.798, de 1989, art. 7º § 1º).
+>
+> § 2º Da relação de que trata o caput poderão, mediante decreto, ser excluídos produtos ou grupo de produtos cuja permanência se torne irrelevante para arrecadação do imposto, ou incluídos outros cuja alíquota seja igual ou superior a quinze por cento (Lei nº 7.798, de 1989, art. 8º).
+
+### IPI: industrial que revende bens de produção e bebidas frias (RIPI, art. 9º, § 6º e XVI a XVIII)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **§ 6º:** o estabelecimento **industrial** que dá saída a matéria-prima, produto intermediário e material de embalagem <mark>adquiridos de terceiros</mark>, para outros estabelecimentos industrializarem ou revenderem, é considerado comerciante de bens de produção e **obrigatoriamente equiparado**, <mark>só em relação a essas operações</mark> (p. 16–17).
+- ⚠️ <mark>Um mesmo estabelecimento pode ser industrial e equiparado a industrial</mark>: industrial no que fabrica, equiparado no que revende de terceiros (p. 17).
+- **Bebidas frias** (água, cerveja, refrigerante): os antigos incisos XI a XV do art. 9º deixaram de valer com a Lei 13.097/2015 (regulamentada pelo Decreto 8.442/2015) e foram revogados pelo Decreto 10.668/2021, que incluiu os incisos **XVI, XVII e XVIII** (p. 17). O PDF não detalha os novos incisos; a redação está no literal abaixo.
+
+> [!quote]- Texto literal: RIPI, art. 9º, § 6º e XVI a XVIII (Planalto, vigente)
+> § 6º Os estabelecimentos industriais quando derem saída a matéria-prima, produto intermediário e material de embalagem, adquiridos de terceiros, com destino a outros estabelecimentos, para industrialização ou revenda, serão considerados estabelecimentos comerciais de bens de produção e obrigatoriamente equiparados a estabelecimento industrial em relação a essas operações (Lei nº 4.502, de 1964, art. 4º, inciso IV, e Decreto-Lei nº 34, de 1966, art. 2º, alteração 1ª).
+>
+> XVI - relativamente às saídas dos produtos a que se referem os art. 209 e art. 222, os estabelecimentos de pessoa jurídica que: (Incluído pelo Decreto nº 10.668, de 2021)
+>
+> a) seja caracterizada, na forma definida no art. 243 da Lei nº 6.404, de 15 de dezembro de 1976, como controladora, controlada ou coligada de pessoa jurídica que industrialize ou importe os referidos produtos (Lei nº 13.097, de 19 de janeiro de 2015, art. 18, caput, inciso I, e Lei nº 13.241, de 30 de dezembro de 2015, art. 4º, caput, inciso I);
+>
+> b) juntamente com pessoa jurídica que industrialize ou importe os referidos produtos, estiver sob controle societário ou administrativo comum (Lei nº 13.097, de 2015, art. 18, caput, inciso III, e Lei nº 13.241, de 2015, art. 4º, caput, inciso III);
+>
+> c) apresente sócio ou acionista controlador, em participação direta ou indireta, que seja cônjuge, companheiro ou parente, consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau, de sócio ou acionista controlador de pessoa jurídica que industrialize ou importe os referidos produtos (Lei nº 13.097, de 2015, art. 18, caput, inciso IV, e Lei nº 13.241, de 2015, art. 4º, caput, inciso IV);
+>
+> d) tenha participação no capital social de pessoa jurídica que industrialize ou importe os referidos produtos, exceto nas hipóteses de participação inferior a um por cento em pessoa jurídica com registro de companhia aberta na Comissão de Valores Mobiliários (Lei nº 13.097, de 2015, art. 18, caput, inciso V, e Lei nº 13.241, de 2015, art. 4º, caput, inciso V); e
+>
+> e) tenha, em comum com pessoa jurídica que industrialize ou importe os referidos produtos, diretor ou sócio que exerça funções de gerência, ainda que essas funções sejam exercidas sob outra denominação (Lei nº 13.097, de 2015, art. 18, caput, inciso VI, e Lei nº 13.241, de 2015, art. 4º, caput, inciso VI);
+>
+> XVII - os estabelecimentos filiais de pessoa jurídica que industrialize ou importe os produtos a que se referem os art. 209 e art. 222 (Lei nº 13.097, de 2015, art. 18, caput, inciso II, e Lei nº 13.241, de 2015, art. 4º, caput, inciso II); e (Incluído pelo Decreto nº 10.668, de 2021)
+>
+> XVIII - os estabelecimentos que tiverem adquirido ou recebido em consignação, no ano anterior, mais de vinte por cento do volume de saída de pessoa jurídica que industrialize ou importe os produtos a que se referem os art. 209 e art. 222 (Lei nº 13.097, de 2015, art. 18, caput, inciso VII, e Lei nº 13.241, de 2015, art. 4º, caput, inciso VII). (Incluído pelo Decreto nº 10.668, de 2021)
+
+> [!warning]- Pendência
+> O PDF (p. 17) só registra a troca dos incisos XI–XV pelos XVI–XVIII. Os produtos dos arts. 209 e 222 do RIPI, a que os novos incisos remetem, não foram conferidos aqui.
+
+### IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Podem **optar** pela equiparação (art. 11) (p. 18):
+  1. os **estabelecimentos comerciais** que dão saída a **bens de produção** para estabelecimentos **industriais ou revendedores**;
+  2. as **<mark style="background:rgba(255,0,0,0.25)">cooperativas</mark>** que se dedicam à **venda em comum de bens de produção** recebidos dos associados.
+- **Por que optar:** pela não cumulatividade, o IPI pago permite que os **adquirentes se creditem**; sem a opção, os clientes poderiam preferir outros fornecedores (p. 18).
+- A opção se faz por **alteração cadastral no CNPJ**, incluindo o estabelecimento como contribuinte; a **desistência** também. <mark>Não é irretratável</mark>. Enquanto não formalizada a desistência, o optante cumpre a obrigação principal e as acessórias (p. 18).
+
+> [!quote]- Texto literal: RIPI, arts. 11 a 13 (Planalto, vigente)
+> Art. 11. Equiparam-se a estabelecimento industrial, por opção (Lei nº 4.502, de 1964, art. 4º, inciso IV, e Decreto-Lei nº 34, de 1966, art. 2º, alteração 1ª):
+>
+> I - os estabelecimentos comerciais que derem saída a bens de produção, para estabelecimentos industriais ou revendedores, observado o disposto na alínea "a" do inciso I do art. 14; e
+>
+> II - as cooperativas, constituídas nos termos da Lei nº 5.764, de 16 de dezembro de 1971, que se dedicarem à venda em comum de bens de produção, recebidos de seus associados para comercialização.
+>
+> Art. 12. O exercício da opção de que trata o art. 11 será formalizado mediante alteração dos dados cadastrais do estabelecimento, no Cadastro Nacional da Pessoa Jurídica - CNPJ, para sua inclusão como contribuinte do imposto.
+>
+> Parágrafo único. <mark style="background:rgba(255,0,0,0.25)">A desistência da condição de contribuinte do imposto será formalizada</mark>, também, mediante alteração dos dados cadastrais, conforme definido no caput.
+>
+> Art. 13. Aos estabelecimentos optantes cumprirá, ainda, observar as seguintes normas:
+>
+> I - ao formalizar a sua opção, o interessado deverá relacionar, no livro Registro de Utilização de Documentos Fiscais e Termos de Ocorrências - Modelo 6, os produtos que possuía no dia imediatamente anterior àquele em que iniciar o regime de tributação ou a ele anexar relação dos referidos produtos;
+>
+> II - o optante poderá creditar-se, no livro Registro de Apuração do IPI, pelo imposto constante da relação mencionada no inciso I, desde que, nesta, os produtos sejam discriminados pela classificação fiscal, seguidos dos respectivos valores;
+>
+> III - formalizada a opção, o optante agirá como contribuinte do imposto, obrigando-se ao cumprimento das normas legais e regulamentares correspondentes, até a formalização da desistência; e
+>
+> IV - a partir da data de desistência, perderá o seu autor a condição de contribuinte, mas não ficará desonerado das obrigações tributárias decorrentes dos atos que haja praticado naquela qualidade.
+
+> [!tip]- Lupa: por que alguém escolhe pagar IPI
+> **A ideia em uma frase:** o comerciante de bens de produção que opta paga IPI, mas passa a vender com crédito, o que interessa ao cliente industrial.
+> **Passo a passo:** (1) o cliente é uma indústria, que abate o IPI das compras do IPI das vendas; (2) se o fornecedor comerciante não é contribuinte, não destaca IPI e o cliente fica sem crédito; (3) optando, o fornecedor destaca o imposto, o cliente se credita e a cadeia continua não cumulativa. Exemplo ilustrativo (sem lastro): a distribuidora de matéria-prima opta para não perder clientes industriais para concorrentes que dão crédito.
+> **O erro clássico:** dizer que a opção é irretratável; que a desistência apaga as obrigações dos atos praticados como contribuinte (art. 13, IV); ou que qualquer comerciante pode optar (só o de **bens de produção** e a cooperativa).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IPI: seletividade e não cumulatividade]]: o mecanismo de créditos que motiva a opção.
+> - [[P2 - Legislação Tributária Federal#IPI: atacadista, varejista e bens de produção (RIPI, arts. 14 e 610)]]: o conceito de bens de produção.
+
+### IPI: momento de ocorrência do fato gerador (RIPI, art. 36)
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Inciso | Situação | Fato gerador ocorre | Págs |
+| --- | --- | --- | --- |
+| I | venda por **ambulante** | na <mark>entrega ao comprador</mark> (há também o fato gerador da saída para o ambulante) | 6–7 |
+| II | produto em **armazém-geral** ou outro depositário entregue direto a outro estabelecimento | na **saída do armazém** (remessa e retorno ao depositante vão com suspensão) | 7 |
+| III | importado remetido, por ordem do importador, **direto a terceiros** | na **saída da repartição** do desembaraço | 7–8 |
+| IV | produto feito **por encomenda** remetido direto a estabelecimento da mesma firma ou de terceiro, por ordem do encomendante | na **saída do executor**; dois fatos geradores simultâneos, com contribuintes distintos (executor e encomendante) | 8–9 |
+| V | **bens de produção** dos associados para a **cooperativa** equiparada por opção | na saída dos associados (e de novo na saída da cooperativa) | 9 |
+| VI | produto que **não saiu** do estabelecimento até o dia anterior | no <mark>4º dia da emissão da nota fiscal</mark> | 9–10 |
+| VII | industrialização **no local de consumo**, fora do estabelecimento industrial | na **conclusão** da operação: entrega ao adquirente ou início do uso, se anterior (parágrafo único) | 10 |
+| VIII | **papel imune** desviado | no início do consumo em outra finalidade, ou na saída do fabricante, importador ou distribuidor para quem não é editora nem empresa jornalística | 11 |
+| IX | produto **comprado pelo próprio executor** da encomenda antes de sair | na **aquisição**, ou na **conclusão** da industrialização se a venda foi antes | 12 |
+| X | **comercial exportadora** que não exporta (art. 25, VII) | na <mark>data da emissão da nota fiscal</mark> pelo industrial | 12–13 |
+| XI | produto vendido e **consumido dentro do estabelecimento industrial** (ex.: microcervejaria) | no **momento da venda** | 13 |
+| XII | **álcool** das usinas para as cooperativas equiparadas por opção | na <mark>saída simbólica</mark> | 13–14 |
+| XIII | importado **abandonado** por decurso do prazo em recinto alfandegado, despachado antes do perdimento | no **vencimento do prazo de permanência** | 14 |
+
+- **Comercial exportadora** (art. 25, VII): responde pelo IPI que ficou suspenso na saída do industrial quando (a) passarem **180 dias** da nota de venda sem exportação, (b) revender no mercado interno ou (c) houver destruição, furto ou roubo; <mark style="background:rgba(255,0,0,0.25)">o fato gerador retroage à data da nota do industrial</mark> (p. 12–13).
+- **Ambulante**, para o RIPI: comerciante autônomo, pessoa física, que pratica habitualmente atos de comércio com fim de lucro, em nome próprio, revendendo direto a consumidor por oferta domiciliar, com mostruário ou catálogo (p. 6).
+- Nem todo álcool é combustível; o que não é pode sofrer IPI (p. 14).
+
+> [!quote]- Texto literal: RIPI, art. 36 (Planalto, vigente)
+> Art. 36. Considera-se ocorrido o fato gerador:
+>
+> I - na entrega ao comprador, quanto aos produtos vendidos por intermédio de ambulantes (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea "a", e Decreto-Lei nº 1.133, de 16 de novembro de 1970, art. 1º);
+>
+> II - na saída de armazém-geral ou outro depositário do estabelecimento industrial ou equiparado a industrial depositante, quanto aos produtos entregues diretamente a outro estabelecimento (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea "a", e Decreto-Lei nº 1.133, de 1970, art. 1º);
+>
+> III - na saída da repartição que promoveu o desembaraço aduaneiro, quanto aos produtos que, por ordem do importador, forem remetidos diretamente a terceiros (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea "b", e Decreto-Lei nº 1.133, de 1970, art. 1º);
+>
+> IV - na saída do estabelecimento industrial diretamente para estabelecimento da mesma firma ou de terceiro, por ordem do encomendante, quanto aos produtos mandados industrializar por encomenda (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea "c", e Decreto-Lei nº 1.133, de 1970, art. 1º);
+>
+> V - na saída de bens de produção dos associados para as suas cooperativas, equiparadas, por opção, a estabelecimento industrial;
+>
+> VI - <mark style="background:rgba(255,0,0,0.25)">no quarto dia da data da emissão da respectiva nota fiscal</mark>, quanto aos produtos que até o dia anterior não tiverem deixado o estabelecimento do contribuinte (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea "d", e Decreto-Lei nº 1.133, de 1970, art. 1º);
+>
+> VII - no momento em que ficar concluída a operação industrial, quando a industrialização se der no próprio local de consumo ou de utilização do produto, fora do estabelecimento industrial (Lei nº 4.502, de 1964, art. 2º, § 1º);
+>
+> VIII - no início do consumo ou da utilização do papel destinado à impressão de livros, jornais e periódicos, em finalidade diferente da que lhe é prevista na imunidade de que trata o inciso I do art. 18, ou na saída do fabricante, do importador ou de seus estabelecimentos distribuidores, para pessoas que não sejam empresas jornalísticas ou editoras (Lei nº 9.532, de 1997, art. 40);
+>
+> IX - na aquisição ou, se a venda tiver sido feita antes de concluída a operação industrial, na conclusão desta, quanto aos produtos que, antes de sair do estabelecimento que os tenha industrializado por encomenda, sejam por este adquiridos;
+>
+> X - na data da emissão da nota fiscal pelo estabelecimento industrial, quando da ocorrência de qualquer das hipóteses enumeradas no inciso VII do art. 25 (Lei nº 9.532, de 1997, art. 39, § 4º);
+>
+> XI - no momento da sua venda, quanto aos produtos objeto de operação de venda que forem consumidos ou utilizados dentro do estabelecimento industrial (Lei nº 4.502, de 1964, art. 2º e art. 5º, inciso I, alínea "e", Decreto-Lei nº 1.133, de 1970, art. 1º, e Lei nº 9.532, de 1997, art. 38);
+>
+> XII - na saída simbólica de álcool das usinas produtoras para as suas cooperativas, equiparadas, por opção, a estabelecimento industrial; e
+>
+> XIII - na data do vencimento do prazo de permanência da mercadoria no recinto alfandegado, antes de aplicada a pena de perdimento, quando as mercadorias importadas forem consideradas abandonadas pelo decurso do referido prazo (Decreto-Lei nº 1.455, de 1976, art. 23, inciso II, e Lei nº 9.779, de 1999, art. 18, e parágrafo único).
+>
+> Parágrafo único. Na hipótese do inciso VII, considera-se concluída a operação industrial e ocorrido o fato gerador na data da entrega do produto ao adquirente ou na data em que se iniciar o seu consumo ou a sua utilização, se anterior à formalização da entrega.
+
+> [!quote]- Texto literal: RIPI, art. 25, VII (Planalto, vigente)
+> Art. 25. São obrigados ao pagamento do imposto como responsáveis: (...)
+>
+> VII - a empresa comercial exportadora, em relação ao imposto que deixou de ser pago, na saída do estabelecimento industrial, referente aos produtos por ela adquiridos com o fim específico de exportação, nas hipóteses em que (Lei nº 9.532, de 1997, art. 39, § 3º):
+>
+> a) tenha transcorrido cento e oitenta dias da data da emissão da nota fiscal de venda pelo estabelecimento industrial, não houver sido efetivada a exportação (Lei nº 9.532, de 1997, art. 39, § 3º, alínea "a");
+>
+> b) os produtos forem revendidos no mercado interno (Lei nº 9.532, de 1997, art. 39, § 3º, alínea "b"); ou
+>
+> c) ocorrer a destruição, o furto ou roubo dos produtos (Lei nº 9.532, de 1997, art. 39, § 3º, alínea "c");
+
+> [!tip]- Lupa: o 4º dia e os pares que a banca troca
+> **A ideia em uma frase:** a regra é a saída física; o art. 36 cria momentos fictícios para fechar brechas (produto que não sai, que sai por outro caminho ou que nunca sai).
+> **Passo a passo do inciso VI (exemplo do PDF, p. 10):** nota emitida em **01/01**. Se o produto sai em 02/01, o fato gerador é **02/01** (a saída, não a nota). Se não sai até **04/01** (o dia anterior), o fato gerador é **05/01**, por ficção. Conte <mark>dias corridos</mark>, não úteis.
+> **Pares que se confundem:** **VII** (industrialização **fora** do estabelecimento, no local de consumo: conclusão da operação) × **XI** (produto vendido e consumido **dentro** do estabelecimento industrial: momento da venda). **III** (importado direto da repartição a terceiros) × **IV** (encomenda direto do executor a terceiros): nos dois, a lei cria o segundo fato gerador que a remessa direta faria sumir. **V** (bens de produção, saída real) × **XII** (álcool, saída **simbólica**).
+> **O erro clássico:** "quarto dia útil"; fato gerador na emissão da nota quando o produto sai antes; trocar VII por XI; dizer que, no inciso X, o fato gerador é a data da revenda ou do furto (é a data da nota do industrial).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]]: as cooperativas dos incisos V e XII.
+> - [[P2 - Legislação Tributária Federal#IPI: contribuintes e autonomia dos estabelecimentos (RIPI, arts. 24 e 609, IV)]]: o contribuinte do papel imune (inciso VIII).
+> - [[P2 - Legislação Aduaneira#Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)]]: o abandono do inciso XIII.
+> - [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: a comercial exportadora do inciso X.
+
+### IPI: desvio de destinação e descumprimento de isenção ou suspensão (RIPI, art. 37)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Produto **destinado ao exterior** que for **vendido, exposto à venda ou consumido no País**, ou **descumprimento das condições de isenção ou suspensão**: o IPI é devido e o fato gerador se considera ocorrido <mark>na data da saída do estabelecimento industrial ou equiparado</mark>, não na data do desvio (p. 15).
+
+> [!quote]- Texto literal: RIPI, art. 37 (Planalto, vigente)
+> Art. 37. Na hipótese de venda, exposição à venda, ou consumo no território nacional, de produtos destinados ao exterior, ou na hipótese de descumprimento das condições estabelecidas para a isenção ou a suspensão do imposto, considerar-se-á ocorrido o fato gerador na data da saída dos produtos do estabelecimento industrial ou equiparado a industrial (Lei nº 4.502, de 1964, art. 9º, § 1º, e Lei nº 9.532, de 1997, art. 37, inciso II).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]]: a imunidade que se perde no desvio.
+> - [[P2 - Legislação Tributária Federal#IPI: imunidades objetivas (RIPI, art. 18)]]: o art. 18, § 4º (destino diverso: imposto e penalidade).
+
+### IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- São casos que o legislador **retirou expressamente** do campo do IPI; não se confundem com a não incidência estudada nas imunidades (p. 15).
+
+| No desembaraço aduaneiro | Na saída do estabelecimento |
+| --- | --- |
+| retorno de produto nacional enviado em **consignação** e não vendido nos prazos | **2ª saída em diante** na **locação ou arrendamento**, <mark style="background:rgba(255,0,0,0.25)">salvo nova industrialização</mark> |
+| retorno por **defeito técnico**, para reparo ou substituição | **2ª saída em diante** de bem do **ativo permanente** industrializado ou importado pela própria firma, para **execução de serviços** por ela |
+| retorno por **mudança na sistemática de importação** do país importador | saída de produto do ativo permanente **após 5 anos** da incorporação, pelo estabelecimento que o industrializou ou importou |
+| retorno por **guerra ou calamidade pública** | saída por **<mark style="background:rgba(255,0,0,0.25)">mudança de endereço</mark>** do estabelecimento |
+| retorno por **outros fatores alheios à vontade do exportador** | — |
+
+- Exemplo do PDF (p. 17): a empresa que fabrica ou importa copiadoras para alugar paga IPI na **primeira** saída para locação (e, se importou, também no desembaraço); quando a máquina volta e é alugada de novo, <mark>não há novo IPI</mark>, salvo se tiver sido reindustrializada (p. 16–17).
+
+> [!warning]- Retorno na exportação temporária
+> O PDF (p. 16) acrescenta como não ocorrência o retorno de mercadoria que saiu em **exportação temporária**, ainda que o regime tenha sido descumprido. Essa hipótese **não está no art. 38** do RIPI vigente e o PDF não cita o dispositivo. Conferir na disciplina da exportação temporária antes de tratar como regra do RIPI.
+
+> [!quote]- Texto literal: RIPI, art. 38 (Planalto, vigente)
+> Art. 38. Não constituem fato gerador:
+>
+> I - o desembaraço aduaneiro de produto nacional que retorne ao Brasil, nos seguintes casos (Decreto-Lei nº 491, de 5 de março de 1969, art. 11):
+>
+> a) quando enviado em consignação para o exterior e não vendido nos prazos autorizados;
+>
+> b) por defeito técnico que exija sua devolução, para reparo ou substituição;
+>
+> c) em virtude de modificações na sistemática de importação do país importador;
+>
+> d) por motivo de guerra ou calamidade pública; e
+>
+> e) por quaisquer outros fatores alheios à vontade do exportador;
+>
+> II - <mark style="background:rgba(255,0,0,0.25)">as saídas de produtos subsequentes à primeira</mark>:
+>
+> a) nos casos de locação ou arrendamento, <mark style="background:rgba(255,0,0,0.25)">salvo se o produto tiver sido submetido a nova industrialização</mark>; ou
+>
+> b) quando se tratar de bens do ativo permanente, industrializados ou importados pelo próprio estabelecimento industrial ou equiparado a industrial, destinados à execução de serviços pela própria firma remetente;
+>
+> III - a saída de produtos incorporados ao ativo permanente, após cinco anos de sua incorporação, pelo estabelecimento industrial, ou equiparado a industrial, que os tenha industrializado ou importado; ou
+>
+> IV - a saída de produtos por motivo de mudança de endereço do estabelecimento.
+
+> [!tip]- Lupa: primeira saída, sim; as seguintes, não
+> **A ideia em uma frase:** o IPI pega o produto uma vez; se ele vai e volta sem ser reindustrializado, ou nunca deixou de ser nacional, não se tributa de novo.
+> **Passo a passo:** (1) é **retorno** de produto **nacional** exportado? Veja se o motivo é um dos cinco (consignação não vendida, defeito, mudança na sistemática, guerra ou calamidade, fator alheio ao exportador). (2) É **saída** de bem locado, arrendado ou usado em serviços pela própria firma? Só a **primeira** paga. (3) Bem do ativo com **mais de 5 anos**? Não paga. (4) **Mudança de endereço**? Não paga.
+> **O erro clássico:** dizer que toda saída para locação está fora do IPI (a primeira paga); que a nova locação paga mesmo sem reindustrialização; trocar "após cinco anos" por outro prazo; ou incluir o retorno por **vontade do exportador** (só fatores alheios a ela).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Exportação temporária: prazo, extinção e descumprimento (RA, arts. 437, 443 a 446 e 724)]]: o regime de exportação temporária do aviso acima.
+
+### IPI: cálculo, alíquota ad valorem e específica (RIPI, art. 189)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O imposto se calcula aplicando a **alíquota da TIPI** sobre o **valor tributável** (art. 189): a regra é a alíquota <mark>ad valorem</mark>, um percentual sobre o valor (ex. do PDF: 10% sobre R$ 500) (p. 19).
+- O parágrafo único admite **outras modalidades** em legislação específica (p. 19–20):
+  - **alíquota específica (ad rem)**: valor por unidade de medida (ex. do PDF: R$ 1,00 por maço de cigarro), e a base passa a ser a unidade (kg, por exemplo);
+  - **Simples Nacional**: o IPI da indústria optante entra no recolhimento unificado, <mark style="background:rgba(255,0,0,0.25)">pela alíquota efetiva da faixa de receita bruta</mark> e pela repartição do **Anexo II** da LC 123/2006.
+- "Valor tributável" no RIPI = <mark>base de cálculo</mark> (p. 20–21).
+
+> [!quote]- Texto literal: RIPI, art. 189 (Planalto, vigente)
+> Art. 189. O imposto será calculado mediante aplicação das alíquotas, constantes da TIPI, sobre o valor tributável dos produtos (Lei nº 4.502, de 1964, art. 13).
+>
+> Parágrafo único. O disposto no caput não exclui outra modalidade de cálculo do imposto estabelecida em legislação específica.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Simples Nacional;]]: o recolhimento unificado que inclui o IPI.
+
+### IPI: base de cálculo no CTN e no RIPI (RIPI, art. 190)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **CTN** (art. 47), organizado **por fato gerador** (p. 20–21):
+  1. **desembaraço:** **preço normal** (hoje o **valor aduaneiro**, pelo Acordo de Valoração Aduaneira) acrescido do **Imposto de Importação**, das **taxas** de entrada e dos **encargos cambiais** pagos ou exigíveis;
+  2. **saída:** **valor da operação**; na falta dele, o preço corrente da mercadoria ou similar no <mark>mercado atacadista</mark> (não varejista) <mark>da praça do remetente</mark> (não do destinatário);
+  3. **arrematação:** preço da arrematação, que <mark>não se aplica</mark>, porque a arrematação não foi instituída como fato gerador.
+- **RIPI** (art. 190), organizado **pela procedência** do produto (p. 21–22):
+  - **estrangeiro:** (a) valor que serve ou serviria de base aos tributos aduaneiros no despacho, **mais esses tributos e os encargos cambiais**; (b) **valor total da operação** na saída do estabelecimento equiparado (o importador revendendo);
+  - **nacional:** **valor total da operação** na saída do industrial ou equiparado.
+- **Valor total da operação** (§ 1º): preço do produto <mark>mais frete e demais despesas acessórias</mark> cobradas ou debitadas ao comprador. O frete conta como cobrado também quando o transporte é feito ou cobrado por **controladora, controlada, coligada, interligada ou interdependente**, mesmo subcontratado (§ 2º): "o frete sempre é relevante" (p. 22).
+- **Consignação mercantil** (§ 4º): o valor é o **preço de venda do consignatário**, fixado pelo consignante (p. 23–24).
+- **Concessionárias de veículos** (§§ 5º e 6º): nas vendas diretas do fabricante ou importador ao consumidor final, podem ser excluídos os valores devidos aos concessionários pela intermediação ou entrega, <mark>até 9% do valor total da operação</mark> (p. 23).
+- A base no RIPI **não prevê** a arrematação, coerente com a ausência desse fato gerador (p. 22).
+
+> [!quote]- Texto literal: RIPI, art. 190 (Planalto, vigente)
+> Art. 190. Salvo disposição em contrário deste Regulamento, constitui valor tributável:
+>
+> I - dos produtos de procedência estrangeira:
+>
+> a) o valor que servir ou que serviria de base para o cálculo dos tributos aduaneiros, por ocasião do despacho de importação, acrescido do montante desses tributos e dos encargos cambiais efetivamente pagos pelo importador ou dele exigíveis (Lei nº 4.502, de 1964, art. 14, inciso I, alínea "b"); e
+>
+> b) o valor total da operação de que decorrer a saída do estabelecimento equiparado a industrial (Lei nº 4.502, de 1964, art. 18); ou
+>
+> II - dos produtos nacionais, o valor total da operação de que decorrer a saída do estabelecimento industrial ou equiparado a industrial (Lei nº 4.502, de 1964, art. 14, inciso II, e Lei nº 7.798, de 1989, art. 15).
+>
+> § 1º O valor da operação referido na alínea "b" do inciso I e no inciso II compreende o preço do produto, acrescido do valor do frete e das demais despesas acessórias, cobradas ou debitadas pelo contribuinte ao comprador ou destinatário (Lei nº 4.502, de 1964, art. 14, § 1º, Decreto-Lei nº 1.593, de 1977, art. 27, e Lei nº 7.798, de 1989, art. 15).
+>
+> § 2º Será também considerado como cobrado ou debitado pelo contribuinte, ao comprador ou destinatário, para efeitos do disposto no § 1º, o valor do frete, quando o transporte for realizado ou cobrado por firma controladora ou controlada - Lei nº 6.404, de 15 de dezembro de 1976, art. 243, coligadas - Lei nº 10.406, de 10 de janeiro de 2002, art. 1.099, e Lei nº 11.941, de 27 de maio de 2009, art. 46, parágrafo único, ou interligada - Decreto-Lei nº 1.950, de 1982, art. 10, § 2º - do estabelecimento contribuinte ou por firma com a qual este tenha relação de interdependência, mesmo quando o frete seja subcontratado (Lei nº 4.502, de 1964, art. 14, § 3º, e Lei nº 7.798, de 1989, art. 15).
+>
+> § 3º Não podem ser deduzidos do valor da operação os descontos, diferenças ou abatimentos, concedidos a qualquer título, ainda que incondicionalmente (Lei nº 4.502, de 1964, art. 14, § 2º, Decreto-Lei nº 1.593, de 1977, art. 27, e Lei nº 7.798, de 1989, art. 15).
+>
+> § 4º Nas saídas de produtos a título de consignação mercantil, o valor da operação referido na alínea "b" do inciso I e no inciso II do caput, será o preço de venda do consignatário, estabelecido pelo consignante.
+>
+> § 5º Poderão ser excluídos da base de cálculo do imposto os valores recebidos pelo fabricante ou importador nas vendas diretas ao consumidor final dos veículos classificados nas Posições 87.03 e 87.04 da TIPI, por conta e ordem dos concessionários de que trata a Lei nº 6.729, de 28 de novembro de 1979, a estes devidos pela intermediação ou entrega dos veículos, nos termos estabelecidos nos respectivos contratos de concessão (Lei nº 10.485, de 2002, art. 2º).
+>
+> § 6º Os valores referidos no § 5º não poderão exceder a nove por cento do valor total da operação (Lei nº 10.485, de 2002, art. 2º, § 2º, inciso I).
+
+> [!tip]- Lupa: montando a base de cálculo
+> **A ideia em uma frase:** na importação, soma-se tudo que entrou no custo de trazer o produto; na saída, soma-se tudo que se cobrou do comprador.
+> **Passo a passo:** (1) **desembaraço**: valor aduaneiro + II + taxas e demais tributos aduaneiros + encargos cambiais. (2) **saída** (nacional ou do importador revendendo): preço + frete + despesas acessórias cobradas do comprador; frete feito por empresa ligada entra mesmo que pareça "de fora". (3) Não há valor de operação? Preço corrente no atacado da praça do **remetente** (heading seguinte). Exemplo ilustrativo (sem lastro): venda por R$ 1.000 com R$ 80 de frete cobrado do cliente e alíquota de 10% → base R$ 1.080, IPI R$ 108.
+> **O erro clássico:** dizer que a base na importação é só o valor aduaneiro (faltam os acréscimos); trocar "atacadista" por "varejista" ou "praça do remetente" por "do destinatário"; excluir o frete feito por coligada; ou pôr o limite das concessionárias em outro percentual.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: a base de cálculo do IPI na importação pelo Regulamento Aduaneiro.
+> - [[P2 - Legislação Tributária Federal#IPI: filial atacadista e valor tributável mínimo (RIPI, arts. 9º, III, e 195)]]: o piso da base de cálculo nas remessas entre estabelecimentos.
+
+### IPI: descontos incondicionais (RIPI, art. 190, § 3º; RE 567.935)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- O RIPI, art. 190, § 3º, ainda diz que <mark>não se deduzem</mark> descontos, diferenças ou abatimentos, **ainda que incondicionais** (p. 23).
+- Mas o **STF (RE 567.935, 2014, unânime)** decidiu que <mark>os descontos incondicionais não integram a base de cálculo do IPI</mark>: desconto incondicional é o concedido sem nenhuma condição ou ato posterior do comprador e, uma vez concedido, nunca é pago; incluí-lo tributaria valor que o contribuinte nem recebeu (p. 23).
+- A **Resolução do Senado 1/2017** suspendeu (CF, art. 52, X) a execução do § 2º do art. 14 da Lei 4.502/1964, na redação da Lei 7.798/1989, base legal do RIPI nesse ponto, dando à decisão do controle difuso **eficácia erga omnes**. Conclusão do PDF: hoje <mark>não se consideram os descontos incondicionais</mark> na base do IPI (p. 23).
+
+> [!warning]- O texto do RIPI não mudou
+> O § 3º do art. 190 continua no texto do Planalto sem anotação de suspensão. Na prova, a regra vigente é a do STF e do Senado: desconto **incondicional** fica fora da base.
+
+> [!quote]- Texto literal: RIPI, art. 190, § 3º (Planalto, vigente) e CF, art. 52, X (PDF, p. 23)
+> § 3º Não podem ser deduzidos do valor da operação os descontos, diferenças ou abatimentos, concedidos a qualquer título, ainda que incondicionalmente (Lei nº 4.502, de 1964, art. 14, § 2º, Decreto-Lei nº 1.593, de 1977, art. 27, e Lei nº 7.798, de 1989, art. 15).
+>
+> Art. 52. Compete privativamente ao Senado Federal: X - suspender a execução, no todo ou em parte, de lei declarada inconstitucional por decisão definitiva do Supremo Tribunal Federal;
+
+> [!tip]- Lupa: incondicional × condicional
+> **A ideia em uma frase:** só sai da base o desconto que o comprador ganha sem fazer nada depois; o resto continua dentro.
+> **Passo a passo:** (1) o desconto consta da nota e não depende de evento futuro (pagar até certa data, atingir volume)? É **incondicional** → fora da base, pelo RE 567.935 e pela Resolução do Senado 1/2017. (2) Depende de condição posterior? É **condicional** → a decisão não o alcança. Exemplo ilustrativo (sem lastro): preço de tabela R$ 1.000 com 10% de desconto na própria nota → base R$ 900; desconto de 5% "se pagar em 10 dias" não reduz a base.
+> **O erro clássico:** aplicar a letra do § 3º como se estivesse em vigor; estender a decisão aos descontos condicionais; dizer que a Resolução do Senado revogou a lei (ela **suspende a execução**).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: a jurisprudência de IPI já reunida no Tributário.
+
+### IPI: base de cálculo sem valor de operação e no recondicionamento (RIPI, arts. 192 e 194)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Sem valor de operação** (art. 192): saída a título de **locação ou arrendamento mercantil**, **gratuita** (ex.: doação) ou sem transferência de propriedade e, portanto, sem preço → base = <mark>preço corrente do produto ou similar no mercado atacadista da praça do remetente</mark> (p. 24).
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">**Produto usado renovado ou recondicionado**</mark> (art. 4º, V), comprado de particular ou não: o IPI incide sobre a <mark>diferença entre o preço de aquisição e o de revenda</mark> (art. 194) (p. 24).
+- A Norma Complementar NC 24-2 citada no art. 200 do RIPI já não consta da TIPI (p. 24).
+
+> [!quote]- Texto literal: RIPI, arts. 192 e 194 (Planalto, vigente)
+> Art. 192. Considera-se valor tributável o preço corrente do produto ou seu similar, no mercado atacadista da praça do remetente, na forma do disposto nos arts. 195 e 196, na saída do produto do estabelecimento industrial ou equiparado a industrial, quando a saída se der a título de locação ou arrendamento mercantil ou decorrer de operação a título gratuito, assim considerada também aquela que, em virtude de não transferir a propriedade do produto, não importe em fixar-lhe o preço (Lei nº 4.502, de 1964, art. 16).
+>
+> Art. 194. O imposto incidente sobre produtos usados, adquiridos de particulares ou não, que sofrerem o processo de industrialização, de que trata o inciso V do art. 4º (renovação ou recondicionamento), será calculado sobre a diferença de preço entre a aquisição e a revenda (Decreto-Lei nº 400, de 1968, art. 7º).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IPI: industrialização e suas modalidades (CTN, art. 46, p. u.; RIPI, arts. 3º, 4º e 6º)]]: a renovação ou recondicionamento do art. 4º, V.
+> - [[P2 - Legislação Tributária Federal#IPI: hipóteses que não constituem fato gerador (RIPI, art. 38)]]: só a primeira saída para locação paga, e é sobre ela que se aplica o art. 192.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q45 (gab. A · oficial)
+> **Trecho usado:** "Produto usado renovado ou recondicionado… o IPI incide sobre a diferença entre o preço de aquisição e o de revenda (art. 194)"
+> **Como cobrou:** literalidade — RIPI/2010 art. 194: base de cálculo no recondicionamento de usados = diferença aquisição × revenda
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q45]]
+
+## IOF
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+- Ficha RFB/FGV (`fichado`): [[07 - IOF (Decreto 6.306-2007)]]
+
+### IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)
+- [x] status [dom:: 0] [peso:: 2] [prova:: 1] ✅ 2026-12-08
+
+- **Perfil (PDF 14, p. 3):** imposto da União, <mark>eminentemente extrafiscal</mark>, usado como instrumento de **política monetária**. Além das quatro operações do art. 153, V, incide sobre o **ouro** definido em lei como ativo financeiro ou instrumento cambial (CF, art. 153, § 5º).
+- **Princípios (p. 5):**
+
+| Princípio | IOF |
+| --- | --- |
+| Legalidade | <mark>excepcionada</mark> só na **alíquota**, alterada pelo Executivo nos limites da lei (CF, art. 153, § 1º); a base de cálculo continua sob reserva de lei |
+| Anterioridade anual | excepcionada |
+| Noventena | excepcionada |
+| Irretroatividade | **aplica-se** |
+
+- **As cinco incidências (RIOF, art. 2º, p. 6):** (I) operações de **crédito** feitas por instituição financeira, por empresa de *factoring* e <mark>entre pessoas jurídicas ou entre PJ e PF</mark> (Lei 9.779/1999, art. 13); (II) **câmbio**; (III) **seguro** feito por seguradoras, entidades abertas de previdência complementar e equiparadas (redação do Decreto 12.499/2025); (IV) **títulos ou valores mobiliários**; (V) **ouro** ativo financeiro ou instrumento cambial. O CTN, art. 63, não fala do ouro: ele vem da CF e da Lei 7.766/1989.
+- **Crédito × título (art. 2º, § 1º; CTN, art. 63, p. u.; p. 6):** a incidência sobre o crédito <mark>exclui</mark> a incidência sobre o título representativo da **mesma** operação de crédito, e vice-versa: o IOF não se cobra duas vezes.
+- **Crédito externo (art. 2º, § 2º, fora do PDF):** a operação de crédito externo fica **fora do IOF-crédito**, *sem prejuízo* do **IOF-câmbio** sobre a entrada ou a saída dos recursos.
+- **Poupança (Súm. STF 664, p. 4 e 6):** é inconstitucional o IOF sobre **saques em caderneta de poupança** (Lei 8.033/1990, art. 1º, V).
+- ⚠️ Transferência entre contas do **mesmo titular** não é crédito, câmbio, seguro nem operação com título: **não há IOF** (questão da p. 16).
+
+> [!quote]- Texto literal: Decreto 6.306/2007 (RIOF), art. 2º (Planalto, vigente)
+> Art. 2º O IOF incide sobre:
+> I - operações de crédito realizadas:
+> a) por instituições financeiras (Lei nº 5.143, de 20 de outubro de 1966, art. 1º);
+> b) por empresas que exercem as atividades de prestação cumulativa e contínua de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção de riscos, administração de contas a pagar e a receber, compra de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring) (Lei nº 9.249, de 26 de dezembro de 1995, art. 15, § 1º, inciso III, alínea "d", e Lei nº 9.532, de 10 de dezembro de 1997, art. 58);
+> c) entre pessoas jurídicas ou entre pessoa jurídica e pessoa física (Lei nº 9.779, de 19 de janeiro de 1999, art. 13);
+> II - operações de câmbio (Lei nº 8.894, de 21 de junho de 1994, art. 5º);
+> III - operações de seguro realizadas por seguradoras, entidades abertas de previdência complementar e outras entidades equiparadas a instituições financeiras; (Redação dada pelo Decreto nº 12.499, de 2025)
+> IV - operações relativas a títulos ou valores mobiliários (Lei nº 8.894, de 1994, art. 1º);
+> V - operações com ouro, ativo financeiro, ou instrumento cambial (Lei nº 7.766, de 11 de maio de 1989, art. 4º).
+> § 1º A incidência definida no inciso I exclui a definida no inciso IV, e reciprocamente, quanto à emissão, ao pagamento ou resgate do título representativo de uma mesma operação de crédito (Lei nº 5.172, de 25 de outubro de 1966, art. 63, parágrafo único).
+> § 2º Exclui-se da incidência do IOF referido no inciso I a operação de crédito externo, sem prejuízo da incidência definida no inciso II.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)]]: o CTN do IOF (fato gerador, base, contribuinte e o art. 67 não recepcionado).
+> - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: o § 1º (alíquota pelo Executivo) e o § 5º (ouro).
+> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: Súm. 664, SV 32 e Tema 104.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q50 (gab. B · oficial)
+> **Trecho usado:** "No factoring, o contribuinte é o alienante dos direitos creditórios, não a empresa de factoring (art. 4º, p. u.)"
+> **Como cobrou:** troca de termo — RIOF: seguradoras responsáveis (art. 20), crédito externo fora do IOF-crédito (art. 2º, § 2º), contribuinte no factoring é o alienante
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q50]]
+
+### IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Não incidência (RIOF, art. 2º, § 3º, p. 8):** o IOF não alcança as operações dos **<mark style="background:rgba(255,0,0,0.25)">órgãos da administração direta</mark>** da União, dos Estados, do DF e dos Municípios. Para **autarquias e fundações públicas**, **templos**, **partidos** (e suas fundações), **sindicatos de trabalhadores** e **instituições de educação e de assistência social sem fins lucrativos**, só as operações <mark>vinculadas às finalidades essenciais</mark>, atendidos os requisitos da lei.
+- ⚠️ **Divergência do PDF:** a p. 8 cita "art. 1º, § 3º". No RIOF vigente o dispositivo é o **art. 2º, § 3º** (o art. 1º tem só o caput).
+- **Quem é o contribuinte no cartão de crédito internacional (fora do PDF, RIOF, art. 15-B, VII e VIII):** a operação de câmbio tributada é a que se destina a cumprir as obrigações da **emissora do cartão** (instituição de arranjo de pagamento transfronteiriço) com as compras feitas pelos usuários no exterior. A alíquota **zero** do inciso VIII vale só quando o usuário for a **União, os Estados, o DF, os Municípios, suas fundações e autarquias**. A entidade imune que usa o cartão **não** está nessa lista.
+- **A regra que decide (ponte com a Q42):** a imunidade protege o <mark>contribuinte de direito</mark>, não quem <mark style="background:rgba(255,0,0,0.25)">só suporta o encargo na fatura</mark> (contribuinte de fato). Hospital com CEBAS que paga gastos no exterior pelo cartão corporativo **paga** o IOF embutido na fatura.
+
+> [!quote]- Texto literal: RIOF, art. 2º, § 3º, e art. 15-B, VII e VIII (Planalto, vigente)
+> Art. 2º (...)
+> § 3º Não se submetem à incidência do imposto de que trata este Decreto as operações realizadas por órgãos da administração direta da União, dos Estados, do Distrito Federal e dos Municípios, e, desde que vinculadas às finalidades essenciais das respectivas entidades, as operações realizadas por:
+> I - autarquias e fundações instituídas e mantidas pelo Poder Público;
+> II - templos de qualquer culto;
+> III - partidos políticos, inclusive suas fundações, entidades sindicais de trabalhadores e instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei.
+>
+> Art. 15-B. A alíquota do IOF será de: (Redação dada pelo Decreto nº 12.499, de 2025)
+> (...)
+> VII - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de aquisição de bens e serviços do exterior efetuada por seus usuários, observado o disposto no inciso VIII: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
+> VIII - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de aquisição de bens e serviços do exterior quando forem usuários a União, os Estados, os Municípios, o Distrito Federal, suas fundações e autarquias: zero; (Redação dada pelo Decreto nº 11.153, de 2022)
+
+> [!tip]- Lupa: por que o hospital imune paga IOF no cartão
+> **A ideia em uma frase:** o IOF do cartão internacional recai sobre o câmbio que a emissora fecha para pagar a conta lá fora; o usuário só vê o imposto repassado na fatura.
+> **O passo a passo:** (1) identifique a operação tributada: é o **câmbio da emissora**, não a compra do usuário; (2) quem é parte nesse câmbio é a emissora, logo ela é o contribuinte de direito; (3) a imunidade do art. 150, VI, "c", da CF olha o contribuinte de direito (Tema 342); (4) a única alíquota zero ligada ao usuário é a dos entes públicos (art. 15-B, VIII), e entidade beneficente não é ente público. *Exemplo ilustrativo (sem lastro):* uma igreja que paga uma conferência no exterior com cartão corporativo recebe a fatura com IOF; se ela mesma comprasse a moeda num banco, como contratante do câmbio, aí sim discutiria a imunidade, desde que a operação se ligasse às finalidades essenciais.
+> **O erro clássico:** estender a imunidade ao encargo da fatura (alternativa A da Q42), chamar a operação de "crédito externo" (C) ou dizer que o IOF não é imposto sobre patrimônio, renda ou serviços e por isso escapa da imunidade (E).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]]: Tema 342 (só o contribuinte de direito) e Tema 328 (IOF das aplicações das entidades imunes).
+> - [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]]: o § 2º do art. 2º, que tira o crédito externo do IOF-crédito.
+
+### IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Fato gerador (art. 3º; CTN, art. 63, I; p. 7):** <mark>entrega</mark> do montante ou do valor que constitua o objeto da obrigação, ou sua **colocação à disposição** do interessado. Os momentos do § 1º: entrega total ou parcial; **cada parcela** liberada, no crédito com liberação parcelada; **adiantamento a depositante** (saldo a descoberto em conta de depósito); registro em conta devedora de crédito liquidado no exterior; **excesso de limite**; **novação, composição, consolidação, confissão de dívida** e negócios assemelhados; lançamento contábil de operações internas que, pela natureza, sejam crédito.
+- ⚠️ O **débito de encargos** não é entrega de recursos (art. 3º, § 2º), salvo quando a base for o somatório dos saldos devedores diários (art. 7º, § 12).
+- **O que é operação de crédito (art. 3º, § 3º):** empréstimo sob qualquer modalidade, inclusive **abertura de crédito** e **desconto de títulos**; **alienação de direitos creditórios** a empresa de *factoring*; <mark>mútuo de recursos financeiros entre PJ ou entre PJ e PF</mark>.
+- **Mútuo fora do sistema financeiro (p. 4):** o STJ (REsp 522.294) validou a Lei 9.779/1999, e o STF, no **Tema 104** (RE 590.186), confirmou a incidência no mútuo entre empresas, ou entre empresa e pessoa física, **<mark style="background:rgba(255,0,0,0.25)">ainda que sem instituição financeira</mark>**. Exemplo do PDF: a empresa que empresta dinheiro a outra do mesmo grupo paga IOF.
+- **Contribuinte (art. 4º, p. 9):** a pessoa física ou jurídica **tomadora** do crédito. ⚠️ No *factoring*, o contribuinte é o <mark>alienante</mark> <mark style="background:rgba(255,0,0,0.25)">dos direitos creditórios</mark>, não a empresa de *factoring* (art. 4º, p. u.).
+- **Responsáveis pela cobrança e pelo recolhimento (art. 5º, fora do PDF):** a **instituição financeira** que faz o crédito, a **empresa de *factoring*** adquirente do direito e, no mútuo, a **<mark style="background:rgba(255,0,0,0.25)">pessoa jurídica que concede</mark>** o crédito.
+
+> [!quote]- Texto literal: RIOF, arts. 3º a 5º (Planalto, vigente)
+> Art. 3º O fato gerador do IOF é a entrega do montante ou do valor que constitua o objeto da obrigação, ou sua colocação à disposição do interessado (Lei nº 5.172, de 1966, art. 63, inciso I).
+> § 1º Entende-se ocorrido o fato gerador e devido o IOF sobre operação de crédito:
+> I - na data da efetiva entrega, total ou parcial, do valor que constitua o objeto da obrigação ou sua colocação à disposição do interessado;
+> II - no momento da liberação de cada uma das parcelas, nas hipóteses de crédito sujeito, contratualmente, a liberação parcelada;
+> III - na data do adiantamento a depositante, assim considerado o saldo a descoberto em conta de depósito;
+> IV - na data do registro efetuado em conta devedora por crédito liquidado no exterior;
+> V - na data em que se verificar excesso de limite, assim entendido o saldo a descoberto ocorrido em operação de empréstimo ou financiamento, inclusive sob a forma de abertura de crédito;
+> VI - na data da novação, composição, consolidação, confissão de dívida e dos negócios assemelhados, observado o disposto nos §§ 7º e 10 do art. 7º;
+> VII - na data do lançamento contábil, em relação às operações e às transferências internas que não tenham classificação específica, mas que, pela sua natureza, se enquadrem como operações de crédito.
+> § 2º O débito de encargos, exceto na hipótese do § 12 do art. 7º, não configura entrega ou colocação de recursos à disposição do interessado.
+> § 3º A expressão "operações de crédito" compreende as operações de:
+> I - empréstimo sob qualquer modalidade, inclusive abertura de crédito e desconto de títulos (Decreto-Lei nº 1.783, de 18 de abril de 1980, art. 1º, inciso I);
+> II - alienação, à empresa que exercer as atividades de factoring, de direitos creditórios resultantes de vendas a prazo (Lei nº 9.532, de 1997, art. 58);
+> III - mútuo de recursos financeiros entre pessoas jurídicas ou entre pessoa jurídica e pessoa física (Lei nº 9.779, de 1999, art. 13).
+>
+> Art. 4º Contribuintes do IOF são as pessoas físicas ou jurídicas tomadoras de crédito (Lei nº 8.894, de 1994, art. 3º, inciso I, e Lei nº 9.532, de 1997, art. 58).
+> Parágrafo único. No caso de alienação de direitos creditórios resultantes de vendas a prazo a empresas de factoring, contribuinte é o alienante pessoa física ou jurídica.
+>
+> Art. 5º São responsáveis pela cobrança do IOF e pelo seu recolhimento ao Tesouro Nacional:
+> I - as instituições financeiras que efetuarem operações de crédito (Decreto-Lei nº 1.783, de 1980, art. 3º, inciso I);
+> II - as empresas de factoring adquirentes do direito creditório, nas hipóteses da alínea "b" do inciso I do art. 2º (Lei nº 9.532, de 1997, art. 58, § 1º);
+> III - a pessoa jurídica que conceder o crédito, nas operações de crédito correspondentes a mútuo de recursos financeiros (Lei nº 9.779, de 1999, art. 13, § 2º).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: Tema 104 no resumo de jurisprudência.
+> - [[P2 - Direito Tributário#5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)]]: o art. 66 do CTN (qualquer das partes, como a lei dispuser), que o art. 4º do RIOF concretiza.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q50 (gab. B · oficial)
+> **Trecho usado:** "No factoring, o contribuinte é o alienante dos direitos creditórios, não a empresa de factoring (art. 4º, p. u.)"
+> **Como cobrou:** troca de termo — RIOF: seguradoras responsáveis (art. 20), crédito externo fora do IOF-crédito (art. 2º, § 2º), contribuinte no factoring é o alienante
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q50]]
+
+### IOF-crédito: base de cálculo, alíquotas e cobrança (RIOF, arts. 6º, 7º, I a IV, e 10)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Base no CTN (art. 64, I):** montante da obrigação, **principal e juros**. O RIOF detalha por modalidade (art. 7º, p. 11):
+
+| Modalidade | Base de cálculo |
+| --- | --- |
+| Empréstimo **com** principal definido | o **principal** entregue ou posto à disposição; com mais de um pagamento, o principal de **cada parcela** |
+| Empréstimo **sem** principal definido (inclusive com reutilização do crédito, como o mútuo em conta corrente) | <mark>somatório dos saldos devedores diários</mark>, apurado no **último dia de cada mês**; os encargos entram na base (§ 12) |
+| Desconto e alienação a *factoring* | o **valor líquido** obtido |
+| Adiantamento a depositante | somatório dos saldos devedores diários, no último dia do mês |
+| Empréstimo com liberação em parcelas | o principal de **cada liberação** |
+
+- **Exemplos do PDF (p. 11):** empréstimo de R$ 20.000 recebido de uma vez → base de R$ 20.000; loja que cede um crédito de R$ 10.000 e recebe R$ 9.500 → base de R$ 9.500.
+- **Alíquotas (fora do PDF):** máxima de <mark>1,5% ao dia</mark> (art. 6º; Lei 8.894/1994, art. 1º). Na regra do art. 7º, 0,0082% ao dia para o mutuário PF e, desde o Decreto 12.499/2025, também para o PJ. A alíquota **adicional** do § 15 (independente do prazo) é de <mark>0,38%</mark> para **PF e PJ** (redação do Decreto 12.499/2025, que revogou o Decreto 12.466/2025, dos 0,95% para PJ).
+- **Risco sacado (art. 7º, § 23, Decreto 12.499/2025, fora do PDF):** a antecipação de pagamentos a fornecedores (*forfait* ou risco sacado) passou a ser considerada **operação de crédito**. O Planalto anota "Vide Decreto Legislativo nº 176/2025" e "Vide ADC nº 96": **conferir a decisão do STF** antes de usar em prova.
+- **Quando se cobra (art. 10, p. 13):** no 1º dia útil do mês seguinte, quando a base é apurada no último dia do mês; na data da prorrogação, renovação, consolidação ou composição; na data do desconto; na data do pagamento, se a operação não foi liquidada no vencimento; **até o 10º dia** depois do descumprimento das condições de operação isenta ou com alíquota zero, ou do desvio de finalidade; **até o 10º dia** depois da desclassificação de crédito rural ou de ACC; nos demais casos, na data da entrega dos recursos.
+- **Recolhimento (art. 10, p. u.):** até o <mark>3º dia útil subsequente ao decêndio</mark> da cobrança ou do registro contábil.
+
+> [!quote]- Texto literal: RIOF, arts. 6º, 7º, I e II (caput das alíneas), e 10 (Planalto, vigente)
+> Art. 6º O IOF será cobrado à alíquota máxima de um vírgula cinco por cento ao dia sobre o valor das operações de crédito (Lei nº 8.894, de 1994, art. 1º).
+>
+> Art. 7º A base de cálculo e respectiva alíquota reduzida do IOF são (Lei nº 8.894, de 1994, art. 1º, parágrafo único, e Lei nº 5.172, de 1966, art. 64, inciso I):
+> I - na operação de empréstimo, sob qualquer modalidade, inclusive abertura de crédito:
+> a) quando não ficar definido o valor do principal a ser utilizado pelo mutuário, inclusive por estar contratualmente prevista a reutilização do crédito, até o termo final da operação, a base de cálculo é o somatório dos saldos devedores diários apurado no último dia de cada mês, inclusive na prorrogação ou renovação:
+> (...)
+> b) quando ficar definido o valor do principal a ser utilizado pelo mutuário, a base de cálculo é o principal entregue ou colocado à sua disposição, ou quando previsto mais de um pagamento, o valor do principal de cada uma das parcelas:
+> (...)
+> II - na operação de desconto, inclusive na de alienação a empresas de factoring de direitos creditórios resultantes de vendas a prazo, a base de cálculo é o valor líquido obtido:
+> (...)
+> III - no adiantamento a depositante, a base de cálculo é o somatório dos saldos devedores diários, apurado no último dia de cada mês:
+> (...)
+> § 12. Os encargos integram a base de cálculo quando o IOF for apurado pelo somatório dos saldos devedores diários.
+>
+> Art. 10. O IOF será cobrado:
+> I - no primeiro dia útil do mês subseqüente ao de apuração, nas hipóteses em que a apuração da base de cálculo seja feita no último dia de cada mês;
+> II - na data da prorrogação, renovação, consolidação, composição e negócios assemelhados;
+> III - na data da operação de desconto;
+> IV - na data do pagamento, no caso de operação de crédito não liquidada no vencimento;
+> V - até o décimo dia subseqüente à data da caracterização do descumprimento ou da falta de comprovação do cumprimento de condições, total ou parcial, de operações isentas ou tributadas à alíquota zero ou da caracterização do desvirtuamento da finalidade dos recursos decorrentes das mesmas operações;
+> VI - até o décimo dia subseqüente à data da desclassificação ou descaracterização, total ou parcial, de operação de crédito rural ou de adiantamento de contrato de câmbio, quando feita pela própria instituição financeira, ou do recebimento da comunicação da desclassificação ou descaracterização;
+> VII - na data da entrega ou colocação dos recursos à disposição do interessado, nos demais casos.
+> Parágrafo único. O IOF deve ser recolhido ao Tesouro Nacional até o terceiro dia útil subseqüente ao decêndio da cobrança ou do registro contábil do imposto (Lei nº 11.196, de 21 de novembro de 2005, art. 70, inciso II, alínea "b").
+
+> [!tip]- Lupa: principal definido × saldos devedores diários
+> **A ideia em uma frase:** se o contrato já diz quanto vai ser emprestado, tributa-se o principal; se o valor usado oscila, tributa-se a soma dos saldos de cada dia.
+> **O passo a passo:** (1) o contrato fixa o principal? Base = principal entregue (ou de cada parcela). (2) o crédito é rotativo, reutilizável ou sem valor fixo (cheque especial, conta corrente garantida, mútuo em conta corrente entre empresas)? Base = soma dos saldos devedores diários, apurada no último dia do mês, com os encargos dentro (§ 12), e cobrança no 1º dia útil do mês seguinte (art. 10, I). (3) desconto ou *factoring*: base = valor líquido recebido. *Exemplo ilustrativo (sem lastro):* saldo devedor de R$ 1.000 em 10 dias do mês e zero nos demais dá somatório de R$ 10.000; a alíquota diária incide sobre esse somatório.
+> **O erro clássico:** usar o principal contratado no crédito rotativo, ou o valor de face do título no desconto.
+
+### IOF-crédito: alíquota zero, adicional de 0,38% e isenções (RIOF, arts. 8º e 9º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Alíquota zero (art. 8º, fora do PDF), os incisos que mais caem:** tomadora **cooperativa** com menos de <mark>R$ 100 milhões</mark> em operações de crédito no ano anterior, como credora e tomadora (inciso I, redação do Decreto 12.499/2025; o limite soma o grupo econômico, § 9º, e as centrais, federações e confederações ficam na regra do art. 7º, § 8º); crédito **à exportação** (III); **rural** de investimento, custeio e comercialização (IV); penhor de joias em caixa econômica (V); entre instituições financeiras (VII); **FIES** (VIII); **adiantamento de salário** pela PJ ao empregado (XIII); **ACC**, adiantamento de contrato de câmbio de exportação (XVII); devolução antecipada de IOF cobrado indevidamente (XX); **portabilidade** do saldo devedor para outra instituição, sem troca do devedor (XXV); motocicleta para PF (XXVI).
+- **Adicional de 0,38% (art. 8º, § 5º):** mesmo nas operações com alíquota zero, incide o adicional de 0,38% sobre os incisos I, IV, V, VI, X, XI, XIV, XVI, XVIII, XIX, XXI e XXVI. ⚠️ **Não** entram no adicional, entre outros, exportação (III), FIES (VIII), adiantamento de salário (XIII), ACC (XVII) e portabilidade (XXV).
+- **Perda da alíquota zero (art. 8º, §§ 3º e 4º):** desclassificado o crédito rural ou o ACC, ou descumprida a condição ou desviada a finalidade, o IOF é devido **desde o fato gerador**, pela alíquota do art. 7º; no desvio de finalidade, com **juros e multa de mora**. A cobrança segue o art. 10, V e VI: até o 10º dia.
+- **Isenções (art. 9º):** crédito **habitacional**, inclusive infraestrutura e saneamento do programa; *warrant* de mercadoria em entreposto para exportação; recursos do **FNO, FNE e FCO**; **cédula e nota de crédito à exportação**; tomadora **Itaipu**; **automóvel de passageiros nacional de até 127 HP** (Lei 8.383/1991, art. 72); **missões diplomáticas e repartições consulares de carreira** e seus **funcionários estrangeiros**. ⚠️ Não valem para **consulados e cônsules honorários** nem para o funcionário com **residência permanente** no Brasil; alcançam os familiares dependentes sem residência permanente e os organismos internacionais de que o Brasil seja membro (§§ 1º a 4º). O mesmo quadro diplomático se repete no câmbio (art. 16), no seguro (art. 23) e nos títulos (art. 34).
+- ⚠️ **Alíquota zero × isenção:** a alíquota zero é decreto do Executivo e pode ser restabelecida a qualquer tempo, sem anterioridade (CF, art. 153, § 1º); a isenção vem de lei (o RIOF só a reproduz, com a lei citada em cada inciso).
+
+> [!quote]- Texto literal: RIOF, art. 8º, I, III, IV, VIII, XIII, XVII e XXV, §§ 3º a 5º, e art. 9º (Planalto, vigente)
+> Art. 8º A alíquota do imposto é reduzida a zero na operação de crédito, sem prejuízo do disposto no § 5º: (Redação dada pelo Decreto nº 7.011, de 2009)
+> I - em que figure como tomadora cooperativa que tenha realizado, no ano-calendário imediatamente anterior, valor global de operações de crédito, como credora e tomadora, inferior a R$ 100.000.000,00 (cem milhões de reais), observado o disposto no art. 45, caput, inciso I; (Redação dada pelo Decreto nº 12.499, de 2025)
+> (...)
+> III - à exportação, bem como de amparo à produção ou estímulo à exportação;
+> IV - rural, destinada a investimento, custeio e comercialização, observado o disposto no § 1º;
+> (...)
+> VIII - em que o tomador seja estudante, realizada por meio do Fundo de Financiamento ao Estudante do Ensino Superior - FIES, de que trata a Lei nº 10.260, de 12 de julho de 2001;
+> (...)
+> XIII - relativa a adiantamento de salário concedido por pessoa jurídica aos seus empregados, para desconto em folha de pagamento ou qualquer outra forma de reembolso;
+> (...)
+> XVII - relativa a adiantamento de contrato de câmbio de exportação;
+> (...)
+> XXV - realizada por uma instituição financeira para cobertura de saldo devedor em outra instituição financeira, até o montante do valor portado e desde que não haja substituição do devedor.
+> (...)
+> § 3º Quando houver desclassificação ou descaracterização, total ou parcial, de operação de crédito rural ou de adiantamento de contrato de câmbio, tributada à alíquota zero, o IOF será devido a partir da ocorrência do fato gerador e calculado à alíquota correspondente à operação, conforme previsto no art. 7º, incidente sobre o valor desclassificado ou descaracterizado, sem prejuízo do disposto no art. 54.
+> § 4º Quando houver falta de comprovação ou descumprimento de condição, ou desvirtuamento da finalidade dos recursos, total ou parcial, de operação tributada à alíquota zero, o IOF será devido a partir da ocorrência do fato e gerador calculado à alíquota correspondente à operação, conforme previsto no art. 7º, acrescido de juros e multa de mora, sem prejuízo do disposto no art. 54, conforme o caso.
+> § 5º Fica instituída, independentemente do prazo da operação, alíquota adicional de trinta e oito centésimos por cento do IOF incidente sobre o valor das operações de crédito de que tratam os incisos I, IV, V, VI, X, XI, XIV, XVI, XVIII, XIX, XXI e XXVI do caput. (Redação dada pelo Decreto nº 9.017, de 2017)
+>
+> Art. 9º É isenta do IOF a operação de crédito:
+> I - para fins habitacionais, inclusive a destinada à infra-estrutura e saneamento básico relativos a programas ou projetos que tenham a mesma finalidade (Decreto-Lei nº 2.407, de 5 de janeiro de 1988);
+> II - realizada mediante conhecimento de depósito e warrant, representativos de mercadorias depositadas para exportação, em entreposto aduaneiro (Decreto-Lei nº 1.269, de 18 de abril de 1973, art. 1º, e Lei nº 8.402, de 8 de janeiro de 1992, art. 1º, inciso XI);
+> III - com recursos dos Fundos Constitucionais de Financiamento do Norte (FNO), do Nordeste (FNE) e do Centro-Oeste (FCO) (Lei nº 7.827, de 27 de setembro de 1989, art. 8º);
+> IV - efetuada por meio de cédula e nota de crédito à exportação (Lei nº 6.313, de 16 de dezembro de 1975, art. 2º, e Lei nº 8.402, de 1992, art. 1º, inciso XII);
+> V - em que o tomador de crédito seja a entidade binacional Itaipu (art. XII do Tratado promulgado pelo Decreto nº 72.707, de 28 de agosto de 1973);
+> VI - para a aquisição de automóvel de passageiros, de fabricação nacional, com até 127 HP de potência bruta (SAE), na forma do art. 72 da Lei nº 8.383, de 30 de dezembro de 1991;
+> (...)
+> VIII - em que os tomadores sejam missões diplomáticas e repartições consulares de carreira (Convenção de Viena sobre Relações Consulares promulgada pelo Decreto nº 61.078, de 26 de julho de 1967, art. 32, e Decreto nº 95.711, de 10 de fevereiro de 1988, art. 1º);
+> IX - contratada por funcionário estrangeiro de missão diplomática ou representação consular (Convenção de Viena sobre Relações Diplomáticas promulgada pelo Decreto nº 56.435, de 8 de junho de 1965, art. 34).
+> § 1º O disposto nos incisos VIII e IX não se aplica aos consulados e cônsules honorários (Convenção de Viena sobre Relações Consulares promulgada pelo Decreto nº 61.078, de 1967, art. 58).
+> § 2º O disposto no inciso IX não se aplica aos funcionários estrangeiros que tenham residência permanente no Brasil (Convenção de Viena sobre Relações Diplomáticas promulgada pelo Decreto nº 56.435, de 1965, art. 37, e Convenção de Viena sobre Relações Consulares promulgada pelo Decreto nº 61.078, de 1967, art. 71).
+
+> [!info]- Ponte
+> - [[#IOF-crédito: base de cálculo, alíquotas e cobrança (RIOF, arts. 6º, 7º, I a IV, e 10)]]: a alíquota do art. 7º que volta quando a alíquota zero se perde, e a cobrança até o 10º dia.
+> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: isenção é dispensa legal; alíquota zero é escolha do Executivo nos limites do art. 153, § 1º.
+
+### IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fato gerador (art. 11; CTN, art. 63, II; p. 7):** entrega de moeda nacional ou estrangeira, ou de documento que a represente, ou sua colocação à disposição do interessado, em montante equivalente à moeda entregue ou posta à disposição por ele. ⚠️ O momento é o <mark>ato da liquidação</mark> da operação de câmbio (art. 11, p. u.). Na questão da p. 24, a empresa que recebe a moeda estrangeira já realiza o fato gerador, ainda que não tenha pago em reais naquele momento.
+- **Contribuinte (art. 12, p. 9):** o <mark>comprador</mark> da moeda estrangeira, nas transferências **para** o exterior (remessa); o <mark>vendedor</mark>, nas transferências **do** exterior (ingresso). Transferência financeira = pagamentos e recebimentos em moeda estrangeira, **qualquer que seja a forma de entrega e a natureza** da operação (p. u.).
+- **Responsável (art. 13):** a **instituição autorizada a operar em câmbio** cobra e recolhe.
+- **Base (art. 14; CTN, art. 64, II; p. 11):** o montante em **moeda nacional** recebido, entregue ou posto à disposição, correspondente ao valor da operação em moeda estrangeira. Exemplo do PDF: empresa que compra dólares para pagar um serviço no exterior numa operação de R$ 50.000 → base de R$ 50.000.
+- **Alíquota máxima (art. 15, fora do PDF):** <mark>25%</mark> (Lei 8.894/1994, art. 5º). As alíquotas reduzidas estão em [[#IOF-câmbio: alíquotas do art. 15-B e isenções do art. 16]].
+- **Cobrança e recolhimento (art. 17):** cobra-se na data da **liquidação**; recolhe-se até o 3º dia útil subsequente ao decêndio da cobrança ou do registro contábil.
+
+> [!quote]- Texto literal: RIOF, arts. 11 a 15 e 17 (Planalto, vigente)
+> Art. 11. O fato gerador do IOF é a entrega de moeda nacional ou estrangeira, ou de documento que a represente, ou sua colocação à disposição do interessado, em montante equivalente à moeda estrangeira ou nacional entregue ou posta à disposição por este (Lei nº 5.172, de 1966, art. 63, inciso II).
+> Parágrafo único. Ocorre o fato gerador e torna-se devido o IOF no ato da liquidação da operação de câmbio.
+>
+> Art. 12. São contribuintes do IOF os compradores ou vendedores de moeda estrangeira nas operações referentes às transferências financeiras para o ou do exterior, respectivamente (Lei nº 8.894, de 1994, art. 6º).
+> Parágrafo único. As transferências financeiras compreendem os pagamentos e recebimentos em moeda estrangeira, independentemente da forma de entrega e da natureza das operações.
+>
+> Art. 13. São responsáveis pela cobrança do IOF e pelo seu recolhimento ao Tesouro Nacional as instituições autorizadas a operar em câmbio (Lei nº 8.894, de 1994, art. 6º, parágrafo único).
+>
+> Art. 14. A base de cálculo do IOF é o montante em moeda nacional, recebido, entregue ou posto à disposição, correspondente ao valor, em moeda estrangeira, da operação de câmbio (Lei nº 5.172, de 1966, art. 64, inciso II).
+>
+> Art. 15. A alíquota máxima do IOF é de vinte e cinco por cento (Lei nº 8.894, de 1994, art. 5º).
+>
+> Art. 17. O IOF será cobrado na data da liquidação da operação de câmbio.
+> Parágrafo único. O IOF deve ser recolhido ao Tesouro Nacional até o terceiro dia útil subseqüente ao decêndio da cobrança ou do registro contábil do imposto (Lei nº 11.196, de 2005, art. 70, inciso II, alínea "b").
+
+> [!info]- Ponte
+> - [[#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]]: no cartão internacional, quem fecha o câmbio é a emissora.
+> - [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]]: o crédito externo sofre o IOF-câmbio, não o IOF-crédito.
+
+### IOF-câmbio: alíquotas do art. 15-B e isenções do art. 16
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra geral (art. 15-B, caput, fora do PDF):** o art. 15-B lista as alíquotas reduzidas sob o teto de 25% do art. 15. A redação do caput e de vários incisos é do **Decreto 12.499/2025**, com as notas "Vide Decreto Legislativo nº 176/2025" e "Vide ADC nº 96" (ver a pendência no `###` do crédito).
+- **Alíquota zero, os incisos que mais caem:** ingresso de **receita de exportação** de bens e serviços (I); câmbio **interbancário** (II); ingresso para cobrir gastos no País com **cartão emitido no exterior** (V); empréstimo e financiamento **externo** em geral (XI, salvo o XII); remessa de **JCP e dividendos** a investidor estrangeiro (XIII); ingresso e retorno de **investidor estrangeiro** nos mercados financeiro e de capitais (XVI e XVII) e, desde o Decreto 12.499/2025, retorno do investimento em **participações societárias** (XVII-A); uso de cartão no exterior pela **União, Estados, DF, Municípios, suas fundações e autarquias** (VIII).
+- **3,5% (redação do Decreto 12.499/2025):** obrigações da **emissora de cartão** por compras no exterior (VII) e por **saques** no exterior (IX); compra de **cheques de viagem** e carga de **cartão pré-pago** para gastos pessoais em viagem (X); ingresso de **empréstimo externo** com prazo médio mínimo de **até 364 dias** (XII). Antes, as quatro alíquotas eram de 6,38% (VII, IX e X) e 6% (XII, com prazo de até 180 dias).
+- **Isenções (art. 16):** câmbio para **pagamento de bens importados** (I); **Itaipu** compradora ou vendedora (II); **missões diplomáticas e repartições consulares de carreira** (V) e seus **funcionários estrangeiros** (VI), com as mesmas exceções do art. 9º (consulado honorário, residência permanente).
+- ⚠️ Importação de **bens** é isenta de IOF-câmbio; a de **serviços** não está no art. 16. E a isenção da importação convive com o II, o IPI e o ICMS na entrada.
+
+> [!quote]- Texto literal: RIOF, art. 15-B, I, V, VII a X, XII, XIII, XVI e XVII, e art. 16, I, II, V e VI (Planalto, vigente)
+> Art. 15-B. A alíquota do IOF será de: (Redação dada pelo Decreto nº 12.499, de 2025)
+> I - nas operações de câmbio relativas ao ingresso no País de receitas de exportação de bens e serviços: zero; (Incluído pelo Decreto nº 8.325, de 2014)
+> (...)
+> V - nas operações de câmbio relativas a ingresso de moeda estrangeira para cobertura de gastos efetuados no País com utilização de cartão de crédito emitido no exterior: zero; (Incluído pelo Decreto nº 8.325, de 2014)
+> (...)
+> VII - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de aquisição de bens e serviços do exterior efetuada por seus usuários, observado o disposto no inciso VIII: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
+> VIII - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de aquisição de bens e serviços do exterior quando forem usuários a União, os Estados, os Municípios, o Distrito Federal, suas fundações e autarquias: zero; (Redação dada pelo Decreto nº 11.153, de 2022)
+> IX - nas operações de câmbio destinadas ao cumprimento de obrigações das instituições que participem de arranjos de pagamento de abrangência transfronteiriça na qualidade de emissores destes, decorrentes de saques no exterior efetuados por seus usuários: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
+> X - nas liquidações de operações de câmbio para aquisição de moeda estrangeira em cheques de viagens e para carregamento de cartão internacional pré-pago, destinadas a atender gastos pessoais em viagens internacionais: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
+> (...)
+> XII - nas liquidações de operações de câmbio para ingresso de recursos no País, inclusive por meio de operações simultâneas, referente a empréstimo externo, sujeito a registro no Banco Central do Brasil, contratado de forma direta ou mediante emissão de títulos no mercado internacional com prazo médio mínimo de até trezentos e sessenta e quatro dias: 3,5% (três inteiros e cinco décimos por cento); (Redação dada pelo Decreto nº 12.499, de 2025)
+> XIII - nas liquidações de operações de câmbio para remessa de juros sobre o capital próprio e dividendos recebidos por investidor estrangeiro: zero; (Incluído pelo Decreto nº 8.325, de 2014)
+> (...)
+> XVI - nas liquidações de operações de câmbio contratadas por investidor estrangeiro para ingresso de recursos no País, inclusive por meio de operações simultâneas, para aplicação nos mercados financeiro e de capitais: zero; (Incluído pelo Decreto nº 8.325, de 2014)
+> XVII - nas liquidações de operações de câmbio para fins de retorno de recursos aplicados por investidor estrangeiro nos mercados financeiro e de capitais: zero; e (Incluído pelo Decreto nº 8.325, de 2014)
+>
+> Art. 16. É isenta do IOF a operação de câmbio:
+> I - realizada para pagamento de bens importados (Decreto-Lei nº 2.434, de 19 de maio de 1988, art. 6º, e Lei nº 8.402, de 1992, art. 1º, inciso XIII);
+> II - em que o comprador ou o vendedor da moeda estrangeira seja a entidade binacional Itaipu (art. XII do Tratado promulgado pelo Decreto nº 72.707, de 1973);
+> (...)
+> V - em que os compradores ou vendedores da moeda estrangeira sejam missões diplomáticas e repartições consulares de carreira (Convenção de Viena sobre Relações Consulares promulgada pelo Decreto nº 61.078, de 1967, art. 32, e Decreto nº 95.711, de 1988, art. 1º);
+> VI - contratada por funcionário estrangeiro de missão diplomática ou representação consular (Convenção de Viena sobre Relações Diplomáticas promulgada pelo Decreto nº 56.435, de 1965, art. 34).
+
+> [!info]- Ponte
+> - [[#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]]: os incisos VII e VIII aplicados à Q42.
+> - [[#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]]: a alíquota máxima de 25%.
+
+### IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+⚠️ **Muda em 2027:** o **seguro sai do IOF**. O art. 153, V, da CF passa a dizer "operações de crédito e câmbio ou relativas a títulos ou valores mobiliários" (EC 132/2023, arts. 3º e 23, I). As regras abaixo valem até o fim de 2026.
+
+- **Fato gerador (art. 18; p. 7):** o CTN (art. 63, III) admite a **emissão da apólice** ou o **recebimento do prêmio**, "na forma da lei aplicável"; o RIOF escolheu o <mark>recebimento total ou parcial do prêmio</mark> (art. 18, § 2º). "Operações de seguro" abrangem seguros de vida e congêneres, de acidentes pessoais e do trabalho e seguros de bens, valores e coisas (§ 1º).
+- **Contribuinte (art. 19, p. 9):** a pessoa física ou jurídica <mark>segurada</mark>.
+- **Responsáveis (art. 20, redação do Decreto 12.499/2025):** as **seguradoras**, as **entidades abertas de previdência complementar** ou as **instituições financeiras a quem estas encarregarem** da cobrança do prêmio. ⚠️ **Divergência do PDF (p. 9):** o PDF acrescenta "entidades equiparadas a instituições financeiras" ao rol de quem cobra; no caput do art. 20 elas não estão (aparecem só no § 1º, como responsáveis pelos dados da documentação de cobrança).
+- **VGBL e afins, seguro de vida com cobertura por sobrevivência (art. 20, §§ 2º e 3º; p. 10):** a seguradora **recalcula** o IOF pelo total aportado pela pessoa física e oferece canal para que o segurado informe os aportes em outras seguradoras; se a falta dessa informação impedir a cobrança, o **próprio segurado** calcula e recolhe.
+- **Base (art. 21; CTN, art. 64, III; p. 12):** o valor dos <mark>prêmios pagos</mark>.
+- **Alíquotas do VGBL (art. 22, § 1º, I, "e", e V; p. 12):** aportes de PF a partir de 1º/1/2026: **zero** até <mark>R$ 600.000 no ano</mark>, somados todos os planos do segurado, mesmo em seguradoras diferentes; **5%** sobre o que exceder. Exemplo do PDF: aportes de R$ 650.000 → 5% sobre R$ 50.000 = **R$ 2.500**. Aportes do empregador PJ em plano do empregado PF: zero (alínea "j"). A alíquota máxima do art. 22 é **25%**; as demais reduções estão em [[#IOF-seguro: alíquotas e isenções (RIOF, art. 22, § 1º, e art. 23)]].
+- **Cobrança e recolhimento (art. 24):** cobra-se na data do recebimento total ou parcial do prêmio; recolhe-se até o 3º dia útil subsequente ao decêndio.
+
+> [!quote]- Texto literal: RIOF, arts. 18 a 21, art. 22, § 1º, I, "e", e V, e art. 24 (Planalto, vigente)
+> Art. 18. O fato gerador do IOF é o recebimento do prêmio (Lei nº 5.143, de 1966, art. 1º, inciso II).
+> § 1º A expressão "operações de seguro" compreende seguros de vida e congêneres, seguro de acidentes pessoais e do trabalho, seguros de bens, valores, coisas e outros não especificados (Decreto-Lei nº 1.783, de 1980, art. 1º, incisos II e III).
+> § 2º Ocorre o fato gerador e torna-se devido o IOF no ato do recebimento total ou parcial do prêmio.
+>
+> Art. 19. Contribuintes do IOF são as pessoas físicas ou jurídicas seguradas (Decreto-Lei nº 1.783, de 1980, art. 2º).
+>
+> Art. 20. São responsáveis pela cobrança do IOF e pelo seu recolhimento ao Tesouro Nacional as seguradoras, as entidades abertas de previdência complementar ou as instituições financeiras a quem estas encarregarem da cobrança do prêmio. (Redação dada pelo Decreto nº 12.499, de 2025)
+> § 1º A seguradora, a entidade aberta de previdência complementar e as entidades equiparadas a instituições financeiras são responsáveis pelos dados constantes da documentação remetida para cobrança. (Redação dada pelo Decreto nº 12.499, de 2025)
+> § 2º A responsabilidade da seguradora pela cobrança e pelo recolhimento do IOF no caso de plano de seguro de vida com cobertura por sobrevivência inclui a obrigação de recálculo e recolhimento do valor devido considerando-se o valor total aportado por pessoa física, devendo ser disponibilizado ao segurado canal para informar os aportes realizados em planos de sua titularidade em outras seguradoras. (Redação dada pelo Decreto nº 12.499, de 2025)
+> § 3º O segurado deverá calcular e recolher o IOF relativo aos aportes destinados ao custeio de plano de seguro de vida com cobertura por sobrevivência, em caso de impossibilidade de cobrança e recolhimento pela seguradora ou entidade, decorrente de falta de informação sobre o aporte realizado em planos de outras seguradoras ou entidades. (Redação dada pelo Decreto nº 12.499, de 2025)
+>
+> Art. 21. A base de cálculo do IOF é o valor dos prêmios pagos (Decreto-Lei nº 1.783, de 1980, art. 1º, incisos II e III).
+>
+> Art. 22. A alíquota do IOF é de vinte e cinco por cento (Lei nº 9.718, de 27 de novembro de 1998, art. 15).
+> § 1º A alíquota do IOF fica reduzida:
+> I - a zero, nas seguintes operações:
+> (...)
+> e) em que o valor dos prêmios pagos por pessoa física a partir de 1º de janeiro de 2026 seja destinado ao custeio de planos de seguro de vida com cobertura por sobrevivência desde que a somatória dos valores aportados em todos os planos de titularidade do segurado no ano, ainda que de seguradoras distintas, seja inferior ou igual a R$ 600.000,00 (seiscentos mil reais); (Redação dada pelo Decreto nº 12.499, de 2025)
+> (...)
+> V - nos aportes destinados ao custeio de plano de seguro de vida com cobertura por sobrevivência pagos por pessoa física a partir de 1º de janeiro de 2026, desde que a somatória dos valores aportados em todos os planos de titularidade do segurado no ano, ainda que de seguradoras distintas, seja superior a R$ 600.000,00 (seiscentos mil reais): 5% (cinco por cento) sobre o valor que exceder a R$ 600.000,00 (seiscentos mil reais) ao ano; e (Redação dada pelo Decreto nº 12.499, de 2025)
+>
+> Art. 24. O IOF será cobrado na data do recebimento total ou parcial do prêmio.
+> Parágrafo único. O IOF deve ser recolhido ao Tesouro Nacional até o terceiro dia útil subseqüente ao decêndio da cobrança ou do registro contábil do imposto (Lei nº 11.196, de 2005, art. 70, inciso II, alínea "b").
+
+> [!info]- Ponte
+> - [[#IRPF: previdência complementar — PGBL × VGBL e regime regressivo (Lei 11.053/2004, art. 1º; Lei 14.803/2024)]]: o VGBL no IR.
+> - [[P2 - Direito Tributário#Impostos da União: II/IE, IPI, IOF, IR e ITR (jurisprudência)]]: SV 32 (salvados de sinistro: IOF, não ICMS).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q50 (gab. B · oficial)
+> **Trecho usado:** "No factoring, o contribuinte é o alienante dos direitos creditórios, não a empresa de factoring (art. 4º, p. u.)"
+> **Como cobrou:** troca de termo — RIOF: seguradoras responsáveis (art. 20), crédito externo fora do IOF-crédito (art. 2º, § 2º), contribuinte no factoring é o alienante
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q50]]
+
+### IOF-seguro: alíquotas e isenções (RIOF, art. 22, § 1º, e art. 23)
+- [ ] status [dom:: 0] [peso:: 2]
+
+⚠️ **Muda em 2027:** o seguro deixa de ser fato gerador do IOF (EC 132/2023, arts. 3º e 23, I). As alíquotas abaixo valem até o fim de 2026.
+
+- **Alíquotas (art. 22, fora do PDF, salvo o VGBL):** máxima de 25%, reduzida para:
+
+| Operação | Alíquota |
+| --- | --- |
+| **Resseguro**; seguro obrigatório do **SFH** vinculado a financiamento habitacional; **crédito à exportação** e **transporte internacional** de mercadorias; satélites Brasilsat; **aeronáutico** e de responsabilidade civil de transportador aéreo (só companhia de transporte remunerado de passageiros ou cargas, § 2º); **seguro garantia**; **SPVAT**; aportes do **empregador PJ** em plano de sobrevivência do empregado | **zero** |
+| VGBL e afins (PF, a partir de 1º/1/2026): até R$ 600.000 no ano | zero |
+| VGBL e afins: o que exceder R$ 600.000 no ano | **5%** sobre o excedente |
+| **Vida** e congêneres, acidentes pessoais e do trabalho, seguro obrigatório de danos por embarcações | <mark>0,38%</mark> |
+| **Assistência à saúde** (planos privados) | <mark>2,38%</mark> |
+| **Demais** seguros (automóvel, residencial, empresarial) | <mark>7,38%</mark> |
+
+- ⚠️ O **SPVAT** (o antigo DPVAT) tem alíquota **zero** desde o Decreto 12.132/2024 e por isso saiu do inciso II, que mantém só o seguro obrigatório de embarcações a 0,38%.
+- **Isenções (art. 23):** segurado **Itaipu**; seguro **rural** (DL 73/1966, art. 19); **missões diplomáticas e repartições consulares de carreira** e seus funcionários estrangeiros, com as exceções de sempre.
+
+> [!quote]- Texto literal: RIOF, art. 22, § 1º, I, "a" a "d", "f" a "h" e "j", II a IV, e art. 23, I e III (Planalto, vigente)
+> Art. 22. A alíquota do IOF é de vinte e cinco por cento (Lei nº 9.718, de 27 de novembro de 1998, art. 15).
+> § 1º A alíquota do IOF fica reduzida:
+> I - a zero, nas seguintes operações:
+> a) de resseguro;
+> b) de seguro obrigatório, vinculado a financiamento de imóvel habitacional, realizado por agente do Sistema Financeiro de Habitação;
+> c) de seguro de crédito à exportação e de transporte internacional de mercadorias;
+> d) de seguro contratado no Brasil, referente à cobertura de riscos relativos ao lançamento e à operação dos satélites Brasilsat I e II;
+> (...)
+> f) de seguro aeronáutico e de seguro de responsabilidade civil pagos por transportador aéreo;
+> g) de seguro garantia; e (Redação pelo Decreto nº 12.132, de 2024)
+> h) de Seguro Obrigatório para Proteção de Vítimas de Acidentes de Trânsito – SPVAT; (Incluído pelo Decreto nº 12.132, de 2024)
+> (...)
+> j) em que o valor dos prêmios pagos por empregador pessoa jurídica seja destinado ao custeio dos planos de seguro de vida com cobertura por sobrevivência de empregado pessoa física. (Incluído pelo Decreto nº 12.499, de 2025)
+> II - nas operações de seguro de vida e congêneres, de acidentes pessoais e de trabalho, incluído o seguro obrigatório de danos pessoais causados por embarcações, ou por sua carga, a pessoas transportadas ou não e excluídas aquelas de que tratam as alíneas "f" e "h" do inciso I: 0,38% (trinta e oito centésimos por cento); (Redação pelo Decreto nº 12.132, de 2024)
+> III - nas operações de seguros privados de assistência à saúde: dois inteiros e trinta e oito centésimos por cento; (Redação dada pelo Decreto nº 6.339, de 2008).
+> IV - nas demais operações de seguro: sete inteiros e trinta e oito centésimos por cento. (Incluído pelo Decreto nº 6.339, de 2008).
+>
+> Art. 23. É isenta do IOF a operação de seguro:
+> I - em que o segurado seja a entidade binacional Itaipu (art. XII do Tratado promulgado pelo Decreto nº 72.707, de 1973);
+> (...)
+> III - rural (Decreto-Lei nº 73, de 21 de novembro de 1966, art. 19);
+
+> [!info]- Ponte
+> - [[#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]]: o VGBL e o literal do § 1º, I, "e", e V.
+
+### IOF-títulos: fato gerador, contribuintes, responsáveis, base e regra dos 95% (RIOF, arts. 25 a 28 e 35)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Fato gerador (art. 25; p. 7):** o CTN (art. 63, IV) fala em **emissão, transmissão, pagamento ou resgate**; o RIOF, em <mark>aquisição, cessão, resgate, repactuação ou pagamento para liquidação</mark> de títulos e valores mobiliários, no ato da operação. Vale para qualquer beneficiário, inclusive **fundos sem personalidade jurídica** e **entidades de previdência privada** (§ 2º).
+- **Contribuintes (art. 26, p. 10):** os **adquirentes**, na aquisição; os **titulares das aplicações**, no resgate, na cessão ou na repactuação. ⚠️ Exceção: na liquidação por **menos de 95%** do valor inicial (art. 28, IV), o contribuinte é a <mark>instituição financeira</mark> ou a autorizada pelo Banco Central.
+- **Responsáveis (art. 27, fora do PDF):** instituições autorizadas a operar com títulos; bolsas, quando aplicam em nome próprio por conta de terceiros; a instituição que liquida perante o beneficiário final, no SELIC ou na CETIP; o **administrador do fundo**; a instituição que intermedeia aplicações em fundo administrado por outra; a que recebe a subscrição de cotas de FII e de fundo de empresas emergentes.
+- **Base no CTN (art. 64, IV; p. 11):** na **emissão**, o valor nominal **mais o ágio**; na **transmissão**, o preço, o valor nominal ou a cotação em Bolsa, como a lei determinar; no **pagamento ou resgate**, o preço. ⚠️ A banca troca a base da emissão com a da transmissão (questão da p. 30).
+- **Base no RIOF (art. 28, p. 12):** valor de aquisição, resgate, cessão ou repactuação; valor do financiamento em bolsa; valor de aquisição ou resgate de cotas de fundos e clubes; e o **valor do pagamento** para liquidar a operação, quando **inferior a 95%** do valor inicial. Nesse último caso, o IOF fica <mark>limitado à diferença</mark> entre 95% do valor inicial e o valor do resgate (§ 1º). Exemplo do PDF: operação de R$ 100.000 liquidada por R$ 94.000 → base de R$ 94.000 e IOF de no máximo **R$ 1.000**.
+- **Alíquota máxima (art. 29, fora do PDF):** 1,5% ao dia.
+- **Cobrança (art. 35, fora do PDF):** na data da **liquidação financeira**; na repactuação, na data do fato gerador; recolhimento até o 3º dia útil subsequente ao decêndio. ⚠️ A p. 13 do PDF diz "cobrado na data da ocorrência do fato gerador" para todos os títulos; no RIOF essa é a regra só da repactuação.
+
+> [!quote]- Texto literal: RIOF, arts. 25, 26, 28 e 35, caput e § 1º (Planalto, vigente)
+> Art. 25. O fato gerador do IOF é a aquisição, cessão, resgate, repactuação ou pagamento para liquidação de títulos e valores mobiliários (Lei nº 5.172, de 1966, art. 63, inciso IV, e Lei nº 8.894, de 1994, art. 2º, inciso II, alíneas "a" e "b").
+> § 1º Ocorre o fato gerador e torna-se devido o IOF no ato da realização das operações de que trata este artigo.
+> § 2º Aplica-se o disposto neste artigo a qualquer operação, independentemente da qualidade ou da forma jurídica de constituição do beneficiário da operação ou do seu titular, estando abrangidos, entre outros, fundos de investimentos e carteiras de títulos e valores mobiliários, fundos ou programas, ainda que sem personalidade jurídica, e entidades de previdência privada. (Redação dada pelo Decreto nº 6.613, de 2008)
+>
+> Art. 26. Contribuintes do IOF são:
+> I - os adquirentes, no caso de aquisição de títulos ou valores mobiliários, e os titulares de aplicações financeiras, nos casos de resgate, cessão ou repactuação (Decreto-Lei nº 1.783, de 1980, art. 2º e Lei nº 8.894, de 1994, art. 2º, inciso II, alínea "a", e art. 3º, inciso II); (Redação dada pelo Decreto nº 7.412, de 2010)
+> II - as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil, na hipótese prevista no inciso IV do art. 28 (Lei nº 8.894, de 1994, art. 3º, inciso III).
+>
+> Art. 28. A base de cálculo do IOF é o valor (Lei nº 8.894, de 1994, art. 2º, II):
+> I - de aquisição, resgate, cessão ou repactuação de títulos e valores mobiliários;
+> II - da operação de financiamento realizada em bolsas de valores, de mercadorias, de futuros e assemelhadas;
+> III - de aquisição ou resgate de cotas de fundos de investimento e de clubes de investimento;
+> IV - do pagamento para a liquidação das operações referidas no inciso I, quando inferior a noventa e cinco por cento do valor inicial da operação.
+> § 1º Na hipótese do inciso IV, o valor do IOF está limitado à diferença positiva entre noventa e cinco por cento do valor inicial da operação e o correspondente valor de resgate ou cessão.
+> § 2º Serão acrescidos ao valor da cessão ou resgate de títulos e valores mobiliários os rendimentos periódicos recebidos, a qualquer título, pelo cedente ou aplicador, durante o período da operação.
+> § 3º O disposto nos incisos I e III abrange quaisquer operações consideradas como de renda fixa.
+>
+> Art. 35. O IOF será cobrado na data da liquidação financeira da operação.
+> § 1º No caso de repactuação, o IOF será cobrado na data da ocorrência do fato gerador.
+
+> [!tip]- Lupa: a regra dos 95%
+> **A ideia em uma frase:** se uma aplicação "volta" por bem menos do que entrou, o IOF entra para desestimular operações que simulam perda; quem paga é a instituição, e o imposto não passa do que faltou para 95%.
+> **O passo a passo:** (1) calcule 95% do valor inicial; (2) o pagamento de liquidação ficou abaixo disso? Então a base é o **valor pago** (art. 28, IV); (3) o contribuinte é a **instituição financeira** (art. 26, II); (4) o IOF devido tem um teto: 95% do inicial menos o valor do resgate (§ 1º). No exemplo do PDF, 95.000 − 94.000 = R$ 1.000.
+> **O erro clássico:** pôr o aplicador como contribuinte nessa hipótese ou tomar os R$ 94.000 como o próprio imposto.
+
+### IOF-títulos: alíquotas, IOF regressivo e isenções (RIOF, arts. 29 a 34 e Anexo)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Máxima (art. 29):** 1,5% ao dia.
+- **IOF regressivo (art. 32 e Anexo, fora do PDF):** <mark>1% ao dia</mark> sobre o valor do resgate, da cessão ou da repactuação, **limitado a um percentual do rendimento** que cai com o prazo: 96% no 1º dia, 50% no 15º, 30% no 21º e <mark>zero a partir do 30º dia</mark>. Alcança a **renda fixa**, o resgate de cotas de fundos e clubes (salvo os de ações) e as compromissadas com debêntures do mesmo grupo (§ 1º).
+- **Fora do IOF regressivo, com alíquota zero (art. 32, § 2º):** operações de **instituições financeiras**; carteiras dos **fundos e clubes**; **renda variável**, inclusive em bolsa; resgate de fundos e clubes **de ações**; **CDCA, LCA e CRA**; **debêntures, CRI e Letras Financeiras**; cotas de **ETF de renda fixa** em bolsa; operações do **FGC** e do **FGCoop**.
+- **Carência (art. 31):** <mark>0,5% ao dia</mark> no resgate de cotas de fundo **antes de completar o prazo de carência** para crédito dos rendimentos, limitado ao que o cotista deixou de receber; nesse caso, não se cobra o IOF regressivo do art. 32 (art. 32, § 5º).
+- **FII e fundos de empresas emergentes com recursos de estrangeiros (art. 30):** 10% se o fundo não foi constituído ou não funciona regularmente; 5% até um ano do registro das cotas na CVM.
+- **FIDC (art. 32-D, Decreto 12.499/2025):** <mark>0,38%</mark> na **aquisição primária** de cotas, inclusive por instituição financeira (com as exceções de cotas subscritas até 13/6/2025 e do mercado secundário). Vale a mesma pendência da ADC 96.
+- **Demais operações (art. 33):** zero, inclusive o resgate de cotas do FAPI.
+- **Isenções (art. 34):** adquirente **Itaipu**; operações com recursos e em benefício do **FNO, FNE e FCO**; **Cédula de Produto Rural** em bolsa e balcão; **CDA e WA**; diplomatas, com as exceções de sempre.
+
+> [!quote]- Texto literal: RIOF, arts. 31 e 32, caput e §§ 1º, 2º e 5º, e Anexo (Planalto, vigente)
+> Art. 31. O IOF será cobrado à alíquota de zero vírgula cinco por cento ao dia sobre o valor de resgate de quotas de fundos de investimento, constituídos sob qualquer forma, na hipótese de o investidor resgatar cotas antes de completado o prazo de carência para crédito dos rendimentos.
+> Parágrafo único. O IOF de que trata este artigo fica limitado à diferença entre o valor da cota, no dia do resgate, multiplicado pelo número de cotas resgatadas, deduzido o valor do imposto de renda, se houver, e o valor pago ou creditado ao cotista.
+>
+> Art. 32. O IOF será cobrado à alíquota de um por cento ao dia sobre o valor do resgate, cessão ou repactuação, limitado ao rendimento da operação, em função do prazo, conforme tabela constante do Anexo.
+> § 1º O disposto neste artigo aplica-se:
+> I - às operações realizadas no mercado de renda fixa; (Redação dada pelo Decreto nº 7.487, de 2011)
+> II - ao resgate de cotas de fundos de investimento e de clubes de investimento, ressalvado o disposto no inciso IV do § 2º.
+> III - às operações compromissadas realizadas por instituições financeiras e por demais instituições autorizadas a funcionar pelo Banco Central do Brasil com debêntures de que trata o art. 52 da Lei nº 6.404, de 15 de dezembro de 1976, emitidas por instituições integrantes do mesmo grupo econômico. (Incluído pelo Decreto nº 8.731, de 2016)
+> § 2º Ficam sujeitas à alíquota zero as operações, sem prejuízo do disposto no inciso III do § 1º: (Redação dada pelo Decreto nº 8.731, de 2016)
+> I - de titularidade das instituições financeiras e das demais instituições autorizadas a funcionar pelo Banco Central do Brasil, excluída a administradora de consórcio de que trata a Lei nº 11.795, de 8 de outubro de 2008; (Redação dada pelo Decreto nº 7.487, de 2011)
+> II - das carteiras dos fundos de investimento e dos clubes de investimento;
+> III - do mercado de renda variável, inclusive as realizadas em bolsas de valores, de mercadorias, de futuros e entidades assemelhadas;
+> IV - de resgate de cotas dos fundos e clubes de investimento em ações, assim considerados pela legislação do imposto de renda.
+> V - com Certificado de Direitos Creditórios do Agronegócio - CDCA, com Letra de Crédito do Agronegócio - LCA, e com Certificado de Recebíveis do Agronegócio - CRA, criados pelo art. 23 da Lei nº 11.076, de 30 de dezembro de 2004; e (Incluído pelo Decreto nº 7.487, de 2011)
+> VI - com debêntures de que trata o art. 52 da Lei nº 6.404, de 15 de dezembro de 1976, com Certificados de Recebíveis Imobiliários de que trata o art. 6º da Lei nº 9.514, de 20 de novembro de 1997, e com Letras Financeiras de que trata o art. 37 da Lei nº 12.249, de 11 de junho de 2010. (Incluído pelo Decreto nº 7.487, de 2011)
+> VII - de negociação de cotas de Fundos de Índice de Renda Fixa em bolsas de valores ou mercado de balcão organizado; e (Redação dada pelo Decreto nº 11.840, de 2023)
+> VIII - de titularidade do Fundo Garantidor de Créditos - FGC e do Fundo Garantidor do Cooperativismo de Crédito - FGCoop. (Incluído pelo Decreto nº 11.840, de 2023)
+> (...)
+> § 5º A incidência de que trata o inciso II do § 4º exclui a cobrança do IOF prevista neste artigo.
+>
+> ANEXO — Nº de dias / % limite do rendimento: 01 – 96; 02 – 93; 03 – 90; 04 – 86; 05 – 83; 06 – 80; 07 – 76; 08 – 73; 09 – 70; 10 – 66; 11 – 63; 12 – 60; 13 – 56; 14 – 53; 15 – 50; 16 – 46; 17 – 43; 18 – 40; 19 – 36; 20 – 33; 21 – 30; 22 – 26; 23 – 23; 24 – 20; 25 – 16; 26 – 13; 27 – 10; 28 – 06; 29 – 03; 30 – 00.
+
+> [!tip]- Lupa: o IOF regressivo da renda fixa
+> **A ideia em uma frase:** quem tira o dinheiro da renda fixa antes de 30 dias entrega ao IOF uma fatia do **rendimento** (não do principal), e essa fatia diminui a cada dia até sumir no 30º.
+> **O passo a passo:** (1) a operação é de renda fixa, ou resgate de fundo que não seja de ações? (2) o titular não é instituição financeira e o papel não está no § 2º (LCA, CRA, CDCA, debêntures, CRI, LF, ETF de renda fixa)? (3) conte os dias e aplique o limite do Anexo sobre o **rendimento**. *Exemplo ilustrativo (sem lastro):* CDB resgatado no 10º dia com rendimento de R$ 100 → IOF de até R$ 66 (66%); no 30º dia → zero. Depois vem o IR sobre o que sobrou do rendimento.
+> **O erro clássico:** aplicar o percentual sobre o valor resgatado inteiro, achar que o IOF regressivo alcança ações ou LCA, ou confundi-lo com o 0,5% ao dia do resgate antes da carência do fundo (art. 31), que afasta o art. 32.
+
+> [!info]- Ponte
+> - [[#IOF-títulos: fato gerador, contribuintes, responsáveis, base e regra dos 95% (RIOF, arts. 25 a 28 e 35)]]: base e contribuintes.
+> - [[#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]]: a isenção de IR da LCA, do CRA e do CRI na pessoa física, que acaba para os títulos emitidos a partir de 1º/1/2027 (IRRF de 5%, Lei 15.588/2026).
+
+### IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Exclusividade (CF, art. 153, § 5º; RIOF, art. 36; p. 3 e 7):** o ouro definido em lei como **ativo financeiro ou instrumento cambial** sujeita-se <mark>exclusivamente</mark> ao IOF, devido na **operação de origem**: não há ICMS (questão CESPE da p. 29). Como mercadoria, o ouro segue no ICMS.
+- **O que é ouro ativo financeiro (art. 36, §§ 1º e 2º, fora do PDF):** desde a **extração**, o ouro em qualquer estado de pureza destinado ao mercado financeiro ou à política cambial, com interveniência de instituição do Sistema Financeiro Nacional. Inclui o ouro em tratamento, refino, transporte ou custódia com compromisso de ir ao Banco Central ou a instituição autorizada, o comprado na **região de garimpo** que sai do Município com esse destino e o **importado** com a interveniência dessas instituições.
+- **Operação de origem (art. 36, §§ 3º e 4º; p. 3 e 8):** a <mark>primeira aquisição</mark> por instituição autorizada do SFN, com o IOF devido **na data da aquisição**; no ouro físico vindo do exterior, no **desembaraço aduaneiro**. O STF (RE 190.363) declarou inconstitucional a incidência sobre a "transmissão" do ouro ativo financeiro, porque o imposto só cabe na operação de origem.
+- **Contribuinte (art. 37, p. 10):** a **instituição autorizada pelo Banco Central** que faz a primeira aquisição.
+- **Base (art. 38, p. 12):** o **preço de aquisição**, dentro dos limites de variação da cotação do mercado doméstico no dia; no ouro importado, o valor de mercado doméstico na data do desembaraço.
+- **Alíquota (CF, art. 153, § 5º; RIOF, art. 39):** a CF fixa a **mínima** de <mark>1%</mark>; o RIOF aplica exatamente 1% sobre o preço de aquisição.
+- **Repartição (CF, art. 153, § 5º; p. 4):** <mark>30%</mark> para o **<mark style="background:rgba(255,0,0,0.25)">Estado, o DF ou o Território</mark>** de origem e <mark>70%</mark> para o **Município** de origem. ⚠️ CESPE (p. 31–32) deu como errada a frase "toda a arrecadação vai aos estados e municípios" por omitir o DF e os Territórios; a FGV (TCE-ES 2023, p. 27) cobrou os 30% do Estado.
+- **Recolhimento (art. 40, fora do PDF, salvo o § 1º, p. 14):** até o 3º dia útil subsequente ao **decêndio de ocorrência dos fatos geradores** (não da cobrança); no Município produtor ou no da matriz, indicando no documento de arrecadação o Estado e o Município de origem; no ouro importado, a origem é o Município e o Estado de **ingresso** no País.
+
+> [!quote]- Texto literal: CF, art. 153, § 5º, e RIOF, arts. 36 a 40 (Planalto, vigente)
+> CF, art. 153, § 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do "caput" deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos:
+> I - trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;
+> II - setenta por cento para o Município de origem.
+>
+> RIOF, art. 36. O ouro, ativo financeiro, ou instrumento cambial sujeita-se, exclusivamente, à incidência do IOF (Lei nº 7.766, de 1989, art. 4º).
+> § 1º Entende-se por ouro, ativo financeiro, ou instrumento cambial, desde sua extração, inclusive, o ouro que, em qualquer estado de pureza, em bruto ou refinado, for destinado ao mercado financeiro ou à execução da política cambial do País, em operação realizada com a interveniência de instituição integrante do Sistema Financeiro Nacional, na forma e condições autorizadas pelo Banco Central do Brasil.
+> § 2º Enquadra-se na definição do § 1º deste artigo o ouro:
+> I - envolvido em operações de tratamento, refino, transporte, depósito ou custódia, desde que formalizado compromisso de destiná-lo ao Banco Central do Brasil ou à instituição por ele autorizada;
+> II - adquirido na região de garimpo, onde o ouro é extraído, desde que, na saída do Município, tenha o mesmo destino a que se refere o inciso I;
+> III - importado, com interveniência das instituições mencionadas no inciso I.
+> § 3º O fato gerador do IOF é a primeira aquisição do ouro, ativo financeiro, ou instrumento cambial, efetuada por instituição autorizada integrante do Sistema Financeiro Nacional (Lei nº 7.766, de 1989, art. 8º).
+> § 4º Ocorre o fato gerador e torna-se devido o IOF:
+> I - na data da aquisição;
+> II - no desembaraço aduaneiro, quando se tratar de ouro físico oriundo do exterior.
+>
+> Art. 37. Contribuintes do IOF são as instituições autorizadas pelo Banco Central do Brasil que efetuarem a primeira aquisição do ouro, ativo financeiro, ou instrumento cambial (Lei nº 7.766, de 1989, art. 10).
+>
+> Art. 38. A base de cálculo do IOF é o preço de aquisição do ouro, desde que dentro dos limites de variação da cotação vigente no mercado doméstico, no dia da operação (Lei nº 7.766, de 1989, art. 9º).
+> Parágrafo único. Tratando-se de ouro físico, oriundo do exterior, o preço de aquisição, em moeda nacional, será determinado com base no valor de mercado doméstico na data do desembaraço aduaneiro.
+>
+> Art. 39. A alíquota do IOF é de um por cento sobre o preço de aquisição (Lei nº 7.766, de 1989, art. 4º, parágrafo único).
+>
+> Art. 40. O IOF será cobrado na data da primeira aquisição do ouro, ativo financeiro, efetuada por instituição financeira, integrante do Sistema Financeiro Nacional (Lei nº 7.766, de 1989, art. 8º).
+> § 1º O IOF deve ser recolhido ao Tesouro Nacional até o terceiro dia útil subseqüente ao decêndio de ocorrência dos fatos geradores (Lei nº 11.196, de 2005, art. 70, inciso II, alínea "a").
+> § 2º O recolhimento do IOF deve ser efetuado no Município produtor ou no Município em que estiver localizado o estabelecimento-matriz do contribuinte, devendo ser indicado, no documento de arrecadação, o Estado ou o Distrito Federal e o Município, conforme a origem do ouro (Lei nº 7.766, de 1989, art. 12).
+> § 3º Tratando-se de ouro oriundo do exterior, considera-se Município e Estado de origem o de ingresso do ouro no País (Lei nº 7.766, de 1989, art. 6º).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: o quadro do § 5º.
+> - [[P1 - Direito Constitucional#Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)]]: o IOF-ouro no mapa da repartição.
+> - [[#IOF-crédito: base de cálculo, alíquotas e cobrança (RIOF, arts. 6º, 7º, I a IV, e 10)]]: o recolhimento do ouro conta do decêndio dos fatos geradores; o dos demais, do decêndio da cobrança.
+
+### IOF: obrigações acessórias, acréscimos, multas e apreensão do ouro (RIOF, arts. 41 a 58; Lei 9.430/1996, art. 44; Lei 8.218/1991, art. 6º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Obrigações acessórias (arts. 41 a 46, fora do PDF):** a PJ que faz operação sujeita ao IOF guarda, **pelo prazo prescricional**, as relações diárias de operações tributadas e de operações isentas ou com alíquota zero e as relações mensais de empréstimos em conta, adiantamentos a depositantes e excessos de limite; a seguradora guarda também o que instruiu a cobrança bancária. O recolhimento é <mark>centralizado na matriz</mark> (art. 42), salvo o do ouro (no Município produtor ou no da matriz, art. 40, §§ 2º e 3º). Para aplicar isenção ou alíquota reduzida, o responsável exige da **cooperativa** e da optante pelo **Simples Nacional** declaração em duas vias (art. 45). O ouro ativo financeiro circula só com o documentário fiscal da RFB, e o **transporte** só com nota fiscal desse documentário (art. 46).
+- **Atraso (art. 47; Lei 9.430, art. 61):** juros pela **Selic** e multa de mora de <mark>0,33% ao dia, limitada a 20%</mark>, contada do dia seguinte ao vencimento.
+- **Denúncia em ação fiscal (art. 48):** até o **20º dia** depois do termo de início de fiscalização, o sujeito passivo ainda paga o IOF **já declarado** com os acréscimos do procedimento espontâneo.
+- **Multa de ofício (art. 49; Lei 9.430, art. 44, I):** <mark>75%</mark> sobre o imposto, na falta de pagamento ou de declaração e na declaração inexata.
+- ⚠️ **Multa qualificada, RIOF desatualizado:** o art. 49, p. u., manda **duplicar** os 75% (150%) nos casos de sonegação, fraude e conluio (Lei 4.502/1964, arts. 71 a 73). Desde a **Lei 14.689/2023**, a Lei 9.430, art. 44, § 1º, fixa <mark>100%</mark> e <mark>150% na reincidência</mark> em 2 anos, e afasta a qualificação sem dolo comprovado e individualizado ou com absolvição penal de mérito (§§ 1º-A e 1º-C). Em prova, vale a lei.
+- **Agravamento (art. 50; Lei 9.430, art. 44, § 2º):** as multas sobem **de metade** se o sujeito passivo não atende, no prazo, à intimação para prestar esclarecimentos ou apresentar arquivos e documentação técnica.
+- **Exigibilidade suspensa (art. 51):** não cabe **multa de ofício** no lançamento para prevenir a decadência quando a exigibilidade estava suspensa por liminar ou tutela (CTN, art. 151, IV e V) antes do início do procedimento de ofício; a liminar interrompe a multa de mora até 30 dias depois da decisão que considerar o imposto devido; o depósito integral afasta também os juros.
+- **Reduções da multa de ofício (art. 52; Lei 8.218/1991, art. 6º, redação da Lei 11.941/2009):**
+
+| O sujeito passivo, em 30 dias contados da ciência... | do lançamento | da decisão de 1ª instância |
+| --- | --- | --- |
+| paga (ou compensa, pela lei) | **50%** | **30%** |
+| pede parcelamento | **40%** | **20%** |
+
+- **Multas fixas (arts. 53 a 55):** informação da Lei 9.779/1999, art. 16, não prestada: **R$ 5.000 por mês-calendário**; informação omitida, inexata ou incompleta: **5%** do valor das operações, no mínimo **R$ 100**. Falsificar guia ou livro, embaraçar a fiscalização e a bolsa que atrasa informação têm multas em reais.
+- **Ouro com documentação irregular (arts. 56 a 58):** é **apreendido**; o dono, possuidor ou detentor é intimado a apresentar os documentos em <mark>24 horas</mark>, ou lavra-se auto de infração; pode ser restituído antes do julgamento, sanadas as irregularidades (sem contribuinte identificado, mediante depósito do IOF e da multa máxima ou fiança); não retirado em 30 dias depois da decisão definitiva, fica sob a guarda do **Banco Central** e, passado o quinquênio, vai ao Tesouro.
+
+> [!quote]- Texto literal: RIOF, arts. 47, 49 e 52; Lei 9.430/1996, art. 44, § 1º; Lei 8.218/1991, art. 6º (Planalto, vigentes)
+> RIOF, art. 47. O IOF não pago ou não recolhido no prazo previsto neste Decreto será acrescido de (Lei nº 9.430, de 27 de dezembro de 1996, art. 5º, § 3º, e art. 61):
+> I - juros de mora equivalentes à taxa referencial SELIC, para títulos federais, acumulada mensalmente, calculados a partir do primeiro dia do mês subseqüente ao do vencimento da obrigação até o último dia do mês anterior ao do pagamento e de um por cento no mês do pagamento;
+> II - multa de mora, calculada à taxa de 0,33%, por dia de atraso, limitada a vinte por cento.
+> Parágrafo único. A multa de que trata o inciso II será calculada a partir do primeiro dia subseqüente ao do vencimento do prazo previsto para o pagamento ou recolhimento do IOF.
+>
+> RIOF, art. 49. Nos casos de lançamento de ofício, será aplicada multa de setenta e cinco por cento sobre a totalidade ou diferença do imposto, nos casos de falta de pagamento ou recolhimento, de falta de declaração e nos de declaração inexata (Lei nº 9.430, de 1996, art. 44, inciso I).
+> Parágrafo único. O percentual de multa de que trata o caput será duplicado nos casos previstos nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, independentemente de outras penalidades administrativas ou criminais cabíveis (Lei nº 9.430, de 1996, art. 44, § 1º).
+>
+> RIOF, art. 52. Será concedida redução de cinqüenta por cento da multa de lançamento de ofício ao contribuinte que, notificado, efetuar o pagamento do débito no prazo legal de impugnação (Lei nº 8.218, de 1991, art. 6º, e Lei nº 9.430, de 1996, art. 44, § 3º).
+> § 1º Se houver impugnação tempestiva, a redução será de trinta por cento se o pagamento do débito for efetuado dentro de trinta dias da ciência da decisão de primeira instância (Lei nº 8.218, de 1991, art. 6º, parágrafo único).
+> § 2º Será concedida redução de quarenta por cento da multa de lançamento de ofício ao contribuinte que, notificado, requerer o parcelamento do débito no prazo legal de impugnação, observado que (Lei nº 8.383, de 1991, art. 60):
+> I - havendo impugnação tempestiva, a redução será de vinte por cento se o parcelamento for requerido dentro de trinta dias da ciência da decisão da primeira instância (Lei nº 8.383, de 1991, art. 60, § 1º);
+>
+> Lei 9.430/1996, art. 44, § 1º O percentual de multa de que trata o inciso I do caput deste artigo será majorado nos casos previstos nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, independentemente de outras penalidades administrativas ou criminais cabíveis, e passará a ser de: (Redação dada pela Lei nº 14.689, de 2023)
+> (...)
+> VI – 100% (cem por cento) sobre a totalidade ou a diferença de imposto ou de contribuição objeto do lançamento de ofício; (Incluído pela Lei nº 14.689, de 2023)
+> VII – 150% (cento e cinquenta por cento) sobre a totalidade ou a diferença de imposto ou de contribuição objeto do lançamento de ofício, nos casos em que verificada a reincidência do sujeito passivo. (Incluído pela Lei nº 14.689, de 2023)
+> § 1º-A. Verifica-se a reincidência prevista no inciso VII do § 1º deste artigo quando, no prazo de 2 (dois) anos, contado do ato de lançamento em que tiver sido imputada a ação ou omissão tipificada nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, ficar comprovado que o sujeito passivo incorreu novamente em qualquer uma dessas ações ou omissões. (Incluído pela Lei nº 14.689, de 2023)
+>
+> Lei 8.218/1991, art. 6º Ao sujeito passivo que, notificado, efetuar o pagamento, a compensação ou o parcelamento dos tributos administrados pela Secretaria da Receita Federal do Brasil, (...) será concedido redução da multa de lançamento de ofício nos seguintes percentuais: (Redação dada pela Lei nº 11.941, de 2009)
+> I – 50% (cinquenta por cento), se for efetuado o pagamento ou a compensação no prazo de 30 (trinta) dias, contado da data em que o sujeito passivo foi notificado do lançamento; (Incluído pela Lei nº 11.941, de 2009)
+> II – 40% (quarenta por cento), se o sujeito passivo requerer o parcelamento no prazo de 30 (trinta) dias, contado da data em que foi notificado do lançamento; (Incluído pela Lei nº 11.941, de 2009)
+> III – 30% (trinta por cento), se for efetuado o pagamento ou a compensação no prazo de 30 (trinta) dias, contado da data em que o sujeito passivo foi notificado da decisão administrativa de primeira instância; e (Incluído pela Lei nº 11.941, de 2009)
+> IV – 20% (vinte por cento), se o sujeito passivo requerer o parcelamento no prazo de 30 (trinta) dias, contado da data em que foi notificado da decisão administrativa de primeira instância. (Incluído pela Lei nº 11.941, de 2009)
+
+> [!tip]- Lupa: a multa qualificada que o RIOF ainda "duplica"
+> **A ideia em uma frase:** o decreto copiou a Lei 9.430 de 2007 e não foi atualizado; a lei hoje diz 100%, e só a reincidência leva a 150%.
+> **O passo a passo:** (1) falta de pagamento ou declaração inexata, sem dolo: **75%**; (2) sonegação, fraude ou conluio (Lei 4.502, arts. 71 a 73), com dolo comprovado e individualizado: **100%**; (3) repetição da conduta em 2 anos do lançamento anterior: **150%**; (4) não atendeu à intimação: some **metade** (75% → 112,5%); (5) pagou em 30 dias da ciência do lançamento: **reduz 50%** da multa.
+> **O erro clássico:** responder "150%" para a primeira fraude, porque o RIOF (e muito material antigo) ainda fala em "duplicar"; ou aplicar as reduções sobre o imposto, e não sobre a multa.
+
+> [!info]- Ponte
+> - [[#IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)]]: onde se recolhe o IOF-ouro e o documentário fiscal.
+> - [[P2 - Direito Tributário#Sucessão empresarial, denúncia espontânea e responsabilidade do sócio]]: o prazo do art. 48 é exceção legal ao fim da espontaneidade com o início da fiscalização.
+
+### IOF: administração, processo, restituição, compensação, erro formal e parcelamento vedado (RIOF, arts. 59 a 65)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Administração (art. 59):** a **RFB** arrecada, tributa e fiscaliza o IOF e examina livros e registros dos contribuintes e responsáveis **independentemente de processo**. As **bolsas** prestam informações sobre operações próprias e de terceiros em até <mark>10 dias úteis</mark>, sob a multa diária do art. 55, e essas informações só servem para verificar obrigação tributária (§§ 2º a 5º).
+- **Processo (art. 60):** segue a legislação dos tributos federais (Decreto 70.235/1972).
+- **Restituição (art. 61):** o contribuinte pode pedir; o **responsável**, só quando **assumir o ônus** do imposto ou estiver **expressamente autorizado** (CTN, art. 166, na lógica do tributo indireto).
+- **Compensação (art. 62):** o crédito de IOF compensa débitos próprios de quaisquer tributos administrados pela RFB, por **declaração de compensação**, que **extingue o crédito sob condição resolutória** de homologação em <mark>5 anos</mark> da entrega e vale como **confissão de dívida**. Não homologada, o sujeito passivo é intimado a pagar em 30 dias ou apresentar **manifestação de inconformidade**, que suspende a exigibilidade (CTN, art. 151, III). ⚠️ O § 8º ainda fala em recurso ao "Conselho de Contribuintes": hoje é o **CARF**.
+- **Atualização (art. 63):** Selic do mês seguinte ao pagamento indevido até o mês anterior à restituição, mais 1% no mês dela.
+- **Erro formal (art. 64):** o registro decorrente de **erro formal ou contábil** <mark>não é fato gerador</mark>; guarda-se a documentação e regulariza-se o registro.
+- **Parcelamento vedado (art. 65):** <mark>não se parcela o IOF retido e não recolhido</mark> ao Tesouro, nem se concede novo parcelamento do IOF enquanto não pago o anterior (Lei 10.522/2002, art. 14).
+
+> [!quote]- Texto literal: RIOF, arts. 61, 62, caput e §§ 2º, 3º e 8º, 64 e 65 (Planalto, vigente)
+> Art. 61. Nos casos de pagamento indevido ou a maior do imposto, mesmo quando resultante de reforma, anulação, revogação ou rescisão de decisão condenatória, o contribuinte ou o responsável tributário, quando este assumir o ônus do imposto ou estiver expressamente autorizado, poderá requerer a restituição desse valor, observadas as instruções expedidas pela Secretaria da Receita Federal do Brasil (Lei nº 5.172, de 1966, art. 165).
+>
+> Art. 62. O sujeito passivo que apurar crédito de IOF, inclusive os judiciais com trânsito em julgado, passível de restituição, poderá utilizá-lo na compensação de débitos próprios relativos a quaisquer tributos e contribuições administrados pela Secretaria da Receita Federal do Brasil (Lei nº 9.430, de 1996, art. 74, Lei nº 10.637, de 30 de dezembro de 2002, art. 49, Lei nº 10.833, de 29 de dezembro de 2003, art 17, e Lei nº 11.051, de 29 de dezembro de 2004, art. 4º).
+> (...)
+> § 2º A compensação declarada à Secretaria da Receita Federal do Brasil extingue o crédito tributário, sob condição resolutória de sua ulterior homologação.
+> § 3º O prazo para homologação da compensação declarada pelo sujeito passivo será de cinco anos, contado da data da entrega da declaração de compensação.
+> (...)
+> § 8º Da decisão que julgar improcedente a manifestação de inconformidade caberá recurso ao Conselho de Contribuintes.
+>
+> Art. 64. Não configura fato gerador o registro decorrente de erro formal ou contábil, devendo, nesta hipótese, ser mantida à disposição da fiscalização a documentação comprobatória e ser promovida a regularização pertinente.
+>
+> Art. 65. É vedada a concessão de parcelamento de débitos relativos ao IOF, retido e não recolhido ao Tesouro Nacional (Lei nº 10.522, de 19 de julho de 2002, art. 14, e Lei nº 11.051, de 2004, art. 3º).
+> Parágrafo único. É vedada, igualmente, a concessão de parcelamento de débitos enquanto não integralmente pago parcelamento anterior, relativo ao mesmo tributo.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Restituição (arts. 165 a 169)]]: o art. 166 e a legitimidade do responsável.
+> - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: o rito da manifestação de inconformidade e do recurso ao CARF.
+
+> [!example]- Cobrado em prova (PDF 14)
+> - **Gama 2025, Cotriguaçu e Mauá da Serra; Fundação Aroeira 2023, Bela Vista de Goiás; FUNDATEC 2025, UFRGS (Técnico); AVANÇASP 2023, SANEBAVI; IBADE 2020, Santa Luzia D'Oeste (p. 16–21, 25–27 e 33–34):** a letra do CTN, art. 63, com palavra trocada: no seguro, "destruição", "suspensão" e "devolução do prêmio" (o certo é emissão da apólice ou **recebimento do prêmio**); no câmbio, "entrega de **bens**" (é de moeda); no crédito, "negativa" ou "retenção" (é **entrega** ou colocação à disposição); e incisos trocados entre si; as alternativas de IPVA, IPTU, ICMS, IR, ITBI, IE e ISS caem por exclusão → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
+> - **QUADRIX 2025, CRP-6 (p. 18):** IOF-crédito de competência do Estado → errado; as quatro operações são da **União** (CF, art. 153, V) → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
+> - **FUNDATEC 2025, UFRGS (Contador) (p. 21–22):** certa a (C), contribuinte é **qualquer das partes**, como a lei dispuser (CTN, art. 66); errado dizer que o Executivo não altera alíquotas (CF, art. 153, § 1º) e que a receita vai a programas sociais (o art. 67 fala em reservas monetárias, mas [[P2 - Direito Tributário#5. Imposto sobre Operações Financeiras — IOF (arts. 63 a 67)|não foi recepcionado]]); a liquidação final e a cotação do mercado paralelo também estão erradas → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
+> - **Objetiva 2025, Harmonia (p. 16):** empréstimo bancário sofre IOF; transferência entre contas do **mesmo titular** não → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
+> - **QUADRIX 2025, CRP-6; Funatec 2024, Abadiânia (p. 20 e 23–24):** fato gerador do IOF-crédito = entrega do montante ou colocação à disposição (certo) → [[#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]].
+> - **INCP 2021, Miguel Pereira; Legalle 2022, Hulha Negra (p. 31–33):** base do crédito = montante da obrigação, **principal e juros**; "montante do prêmio" é a base do **seguro**, e não do crédito → [[#IOF-crédito: base de cálculo, alíquotas e cobrança (RIOF, arts. 6º, 7º, I a IV, e 10)]].
+> - **ISBA 2023, Prado do Colégio (p. 24–25):** empresa que recebe a moeda estrangeira sem pagar os reais no ato → o IOF-câmbio incide com a **entrega** da moeda → [[#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]].
+> - **Legalle 2022, BADESUL (p. 30):** na emissão, valor nominal **mais ágio**; na transmissão, preço, valor nominal ou cotação em Bolsa; no pagamento ou resgate, o preço; a banca inverte emissão e transmissão → [[#IOF-títulos: fato gerador, contribuintes, responsáveis, base e regra dos 95% (RIOF, arts. 25 a 28 e 35)]].
+> - **FGV 2023, TCE-ES (Conselheiro Substituto) (p. 27–28):** ouro ativo financeiro → **IOF**, com <mark>30% para o Estado</mark>; as distratoras trocam por ICMS ou por 70% (que é do Município) → [[#IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)]].
+> - **VUNESP 2024, Marília; VUNESP 2023, Pref. SP; CESPE 2022, TCE-RJ; CESPE 2021, SEFAZ-AL; Miguel Pereira 2021 (p. 22–23, 28–32):** 70% para o Município de origem; sobre o ouro ativo financeiro **não incide ICMS**; "toda a arrecadação aos estados e municípios" foi dada como errada por omitir o **DF e os Territórios**; alíquota mínima de **1%** → [[#IOF-ouro: ativo financeiro, operação de origem, contribuinte, base, alíquota e repartição (CF, art. 153, § 5º; RIOF, arts. 36 a 40; RE 190.363)]].
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q42 (gab. D · oficial)
+> **Trecho usado:** [[#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]] (art. 15-B, VII e VIII: o câmbio tributado é o da emissora do cartão; alíquota zero só para os entes públicos usuários)
+> **Como cobrou:** caso — hospital com CEBAS que dá cartão corporativo internacional a médicos em curso no exterior; a certa é "(D) O IOF incide no caso, pois o contribuinte é a administradora do cartão de crédito, sendo a entidade imune aquela que meramente suporta o encargo financeiro do imposto na fatura do cartão de crédito."
+> **A armadilha:** (A) estende a imunidade ao encargo da fatura e (E) tira o IOF da imunidade por ser "sobre produção e circulação" → [[#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]] e [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] (Tema 342); (B) põe a entidade como contribuinte e discute finalidade essencial, que não decide; (C) chama de crédito externo, que só sai do IOF-crédito, não do câmbio → [[#IOF: extrafiscalidade, princípios e incidências (CF, art. 153, V e § 1º; CTN, art. 63; RIOF, art. 2º)]].
+> **Lastro:** PDF 14, p. 9 · RIOF, arts. 12 e 15-B · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q42]]
+
+## ITR
+- [ ] status [dom:: 0] [peso:: 2]
+- Ficha RFB/FGV (`fichado`): [[06 - ITR (Lei 9.393-1996)]]
+
+### ITR: extrafiscalidade, imunidade da pequena gleba e isenções (CF, art. 153, § 4º; Lei 9.393/1996, arts. 2º, 3º e 3º-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Perfil (PDF 13, p. 3):** imposto de competência **privativa da União**, com finalidade <mark>extrafiscal</mark> (instrumento de política agrária). A EC 42/2003 trouxe ao art. 153, § 4º, a **progressividade** para desestimular a manutenção de propriedades improdutivas. ⚠️ "Estimular a produtividade" e "desestimular propriedades improdutivas" são a mesma ideia com sinal trocado.
+- **Princípios (p. 5):** legalidade, anterioridade anual, noventena e irretroatividade **se aplicam** ao ITR. ⚠️ Ser extrafiscal não tira o ITR da anterioridade nem da noventena (p. 9).
+- **Imunidade da pequena gleba (CF, art. 153, § 4º, II; Lei 9.393, art. 2º, p. 3–4):** não incide sobre a pequena gleba que o proprietário explore, **só ou com sua família**, se **não possuir outro imóvel**. O PDF chama de imunidade **mista** (critério objetivo, a área, e subjetivo, o dono sem outro imóvel). Limites de área:
+
+| Localização do imóvel | Pequena gleba (área igual ou inferior a) |
+| --- | --- |
+| Amazônia Ocidental ou Pantanal mato-grossense e sul-mato-grossense | <mark>100 ha</mark> |
+| Polígono das Secas ou Amazônia Oriental | <mark>50 ha</mark> |
+| Qualquer outro município | <mark>30 ha</mark> |
+
+- **Isenção do assentamento (art. 3º, I, p. 4):** imóvel em programa oficial de reforma agrária, caracterizado como **assentamento**, que cumpra **cumulativamente**: (a) exploração por **associação ou cooperativa** de produção; (b) **fração ideal por família** dentro dos limites da tabela acima; (c) assentado **sem outro imóvel**. Exemplo do PDF: em São Paulo (30 ha), fração ideal de 40 ha perde a isenção, ainda que haja cooperativa e o assentado não tenha outro imóvel.
+- **Fora do PDF (Lei 9.393, Planalto):** também é isento o **conjunto de imóveis rurais** de um mesmo proprietário cuja **área total** caiba nos limites da tabela, se ele o explorar só ou com a família (admitida ajuda eventual de terceiros) e **não possuir imóvel urbano** (art. 3º, II). Desde a Lei 13.043/2014, são isentos os imóveis reconhecidos como ocupados por **remanescentes de quilombos**, sob ocupação direta e explorados pelos membros da comunidade (art. 3º-A).
+- ⚠️ Pequena gleba = **imunidade** (está na CF); assentamento, conjunto de imóveis e quilombo = **isenção** (estão na lei). A imunidade do art. 2º e as isenções do art. 3º dispensam o DIAT (art. 8º, § 3º); o § 3º não cita o art. 3º-A.
+
+> [!quote]- Texto literal: CF, art. 153, § 4º (EC 42/2003)
+> § 4º O imposto previsto no inciso VI do caput:
+> I – será progressivo e terá suas alíquotas fixadas de forma a desestimular a manutenção de propriedades improdutivas;
+> II – não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel;
+> III – será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal.
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 2º, 3º e 3º-A (Planalto, vigente)
+> Art. 2º Nos termos do art. 153, § 4º, in fine, da Constituição, o imposto não incide sobre pequenas glebas rurais, quando as explore, só ou com sua família, o proprietário que não possua outro imóvel.
+> Parágrafo único. Para os efeitos deste artigo, pequenas glebas rurais são os imóveis com área igual ou inferior a :
+> I - 100 ha, se localizado em município compreendido na Amazônia Ocidental ou no Pantanal mato-grossense e sul-mato-grossense;
+> II - 50 ha, se localizado em município compreendido no Polígono das Secas ou na Amazônia Oriental;
+> III - 30 ha, se localizado em qualquer outro município.
+>
+> Art. 3º São isentos do imposto:
+> I - o imóvel rural compreendido em programa oficial de reforma agrária, caracterizado pelas autoridades competentes como assentamento, que, cumulativamente, atenda aos seguintes requisitos:
+> a) seja explorado por associação ou cooperativa de produção;
+> b) a fração ideal por família assentada não ultrapasse os limites estabelecidos no artigo anterior;
+> c) o assentado não possua outro imóvel.
+> II - o conjunto de imóveis rurais de um mesmo proprietário, cuja área total observe os limites fixados no parágrafo único do artigo anterior, desde que, cumulativamente, o proprietário:
+> a) o explore só ou com sua família, admitida ajuda eventual de terceiros;
+> b) não possua imóvel urbano.
+>
+> Art. 3º-A. Os imóveis rurais oficialmente reconhecidos como áreas ocupadas por remanescentes de comunidades de quilombos que estejam sob a ocupação direta e sejam explorados, individual ou coletivamente, pelos membros destas comunidades são isentos do Imposto sobre a Propriedade Territorial Rural - ITR.
+> § 1o Ficam dispensados a constituição de créditos da Fazenda Nacional, a inscrição na Dívida Ativa da União e o ajuizamento da respectiva execução fiscal, e cancelados o lançamento e a inscrição relativos ao ITR referentes aos imóveis rurais de que trata o caput a partir da data do registro do título de domínio previsto no art. 68 do Ato das Disposições Constitucionais Transitórias.
+> § 2o Observada a data prevista no § 1o, não serão aplicadas as penalidades estabelecidas nos arts. 7o e 9o para fatos geradores ocorridos até a data de publicação da lei decorrente da conversão da Medida Provisória no 651, de 9 de julho de 2014, e ficam anistiados os valores decorrentes de multas lançadas pela apresentação da declaração do ITR fora do prazo.
+
+> [!tip]- Lupa: imunidade × isenção no ITR
+> **A ideia em uma frase:** a CF protege o pequeno produtor que vive da sua única terra; a lei estende o benefício ao assentamento, a quem tem vários imóveis pequenos e aos quilombos, mas por isenção, com requisitos que se somam.
+> **O passo a passo:** (1) o imóvel cabe na tabela (100, 50 ou 30 ha conforme a região)? (2) se é **um só imóvel** e o dono não tem **outro imóvel** (de qualquer tipo), é imunidade; (3) se são **vários imóveis rurais** que somados cabem na tabela, o dono os explora com a família e **não tem imóvel urbano**, é isenção do art. 3º, II; (4) se é **assentamento**, confira os três requisitos cumulativos, com a tabela aplicada à **fração ideal por família**, não à área do assentamento inteiro. *Exemplo ilustrativo (sem lastro):* produtor no Polígono das Secas com dois sítios rurais de 20 ha cada e um apartamento na cidade não tem imunidade (tem outro imóvel) nem isenção do art. 3º, II (tem imóvel urbano).
+> **O erro clássico:** dizer que o ITR "incidirá" sobre a pequena gleba, chamar de isenção o que é imunidade (e vice-versa) ou esquecer que basta faltar **um** requisito do assentamento para perder a isenção.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: o quadro dos §§ 1º a 5º e o texto literal do § 4º.
+> - [[P2 - Direito Tributário#Isenção (arts. 175 a 179)]]: isenção é dispensa legal, diferente da imunidade constitucional.
+
+### ITR: fato gerador, imóvel rural, zona urbana e destinação (CTN, arts. 29 e 32; DL 57/1966, art. 15; Lei 9.393/1996, art. 1º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **CTN, art. 29 (p. 5):** fato gerador = **propriedade, domínio útil ou posse** de **imóvel por natureza**, como definido na lei civil, localizado **fora da zona urbana** do Município. Imóvel por natureza = o **solo nu** e o que a natureza lhe agregou (árvores, vegetação).
+- **Lei 9.393, art. 1º (Planalto; o PDF não transcreve):** o ITR é de **apuração anual** e o fato gerador se dá em <mark>1º de janeiro de cada ano</mark>. Incide inclusive sobre imóvel **declarado de interesse social para reforma agrária**, enquanto não transferida a propriedade, **salvo imissão prévia na posse** (§ 1º). Imóvel rural = área **contínua**, de uma ou mais parcelas, na zona rural (§ 2º).
+- **Zona urbana (CTN, art. 32, §§ 1º e 2º, p. 6):** a definida em **lei municipal**, com pelo menos **2** dos melhoramentos públicos: meio-fio ou calçamento com canalização pluvial; abastecimento de água; esgoto; iluminação pública; escola primária ou posto de saúde a até **3 km**. A lei municipal também pode considerar urbanas as **áreas urbanizáveis ou de expansão urbana** de loteamentos aprovados, ainda que fora dessas zonas.
+- **Destinação (DL 57/1966, art. 15, p. 6–7):** imóvel **comprovadamente** usado em exploração **extrativa vegetal, agrícola, pecuária ou agroindustrial** paga <mark>ITR, e não IPTU</mark>, mesmo situado em zona urbana. O STJ reconheceu a validade do DL 57/66 com status de lei complementar (REsp 492.869/PR) e consolidou a regra no **Tema Repetitivo 174**; segundo o PDF, vale a exploração rural comprovada, inclusive pelo **locatário**. A revogação do art. 15 pela Lei 5.868/1972 está **suspensa** pela Resolução do Senado nº 9/2005 (Planalto).
+- ⚠️ Quem decide é a **destinação** comprovada, não só a localização. O PDF avisa: a questão costuma dar pistas (finalidade do imóvel ou menção ao DL 57).
+
+> [!quote]- Texto literal: CTN, art. 29 (Planalto)
+> Art. 29. O impôsto, de competência da União, sobre a propriedade territorial rural tem como fato gerador a propriedade, o domínio útil ou a posse de imóvel por natureza, como definido na lei civil, localizado fora da zona urbana do Município.
+
+> [!quote]- Texto literal: CTN, art. 32 (Planalto)
+> Art. 32. O impôsto, de competência dos Municípios, sôbre a propriedade predial e territorial urbana tem como fato gerador a propriedade, o domínio útil ou a posse de bem imóvel por natureza ou por acessão física, como definido na lei civil, localizado na zona urbana do Município.
+> § 1º Para os efeitos dêste impôsto, entende-se como zona urbana a definida em lei municipal; observado o requisito mínimo da existência de melhoramentos indicados em pelo menos 2 (dois) dos incisos seguintes, construídos ou mantidos pelo Poder Público:
+> I - meio-fio ou calçamento, com canalização de águas pluviais;
+> II - abastecimento de água;
+> III - sistema de esgotos sanitários;
+> IV - rêde de iluminação pública, com ou sem posteamento para distribuição domiciliar;
+> V - escola primária ou pôsto de saúde a uma distância máxima de 3 (três) quilômetros do imóvel considerado.
+> § 2º A lei municipal pode considerar urbanas as áreas urbanizáveis, ou de expansão urbana, constantes de loteamentos aprovados pelos órgãos competentes, destinados à habitação, à indústria ou ao comércio, mesmo que localizados fora das zonas definidas nos têrmos do parágrafo anterior.
+
+> [!quote]- Texto literal: DL 57/1966, art. 15 (Planalto; revogação suspensa pela RSF nº 9/2005)
+> Art 15. O disposto no art. 32 da Lei nº 5.172, de 25 de outubro de 1966, não abrange o imóvel de que, comprovadamente, seja utilizado em exploração extrativa vegetal, agrícola, pecuária ou agro-industrial, incidindo assim, sôbre o mesmo, o ITR e demais tributos com o mesmo cobrados.
+
+> [!quote]- Texto literal: Lei 9.393/1996, art. 1º (Planalto, vigente)
+> Art. 1º O Imposto sobre a Propriedade Territorial Rural - ITR, de apuração anual, tem como fato gerador a propriedade, o domínio útil ou a posse de imóvel por natureza, localizado fora da zona urbana do município, em 1º de janeiro de cada ano.
+> § 1º O ITR incide inclusive sobre o imóvel declarado de interesse social para fins de reforma agrária, enquanto não transferida a propriedade, exceto se houver imissão prévia na posse.
+> § 2º Para os efeitos desta Lei, considera-se imóvel rural a área contínua, formada de uma ou mais parcelas de terras, localizada na zona rural do município.
+> § 3º O imóvel que pertencer a mais de um município deverá ser enquadrado no município onde fique a sede do imóvel e, se esta não existir, será enquadrado no município onde se localize a maior parte do imóvel.
+
+> [!tip]- Lupa: ITR ou IPTU?
+> **A ideia em uma frase:** o CTN usa a localização (critério topográfico), mas o DL 57/66 manda olhar o uso: terra que produz no campo paga ITR mesmo dentro da cidade.
+> **O passo a passo:** (1) o imóvel está em zona urbana definida em lei municipal, com 2 melhoramentos (ou em área de expansão urbana)? Se não, é ITR; (2) se está, ele é **comprovadamente** usado em exploração extrativa vegetal, agrícola, pecuária ou agroindustrial? Se sim, ITR; se não, IPTU. Na Q28 da FGV 2023, o terreno de marinha em **área urbana** dedicado ao **cultivo de hortaliças** paga ITR, e o **foreiro** é contribuinte.
+> **O erro clássico:** a alternativa "por estar em área urbana, incide o IPTU, e não o ITR"; ou pôr "detenção" no fato gerador do art. 29 (o CTN fala em propriedade, domínio útil ou posse).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#6. Imposto sobre a Renda (IR) e ITR (arts. 29 a 31 e 43 a 45)]]: o ITR no CTN.
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]: terreno de marinha em área urbana com cultivo de hortaliças.
+
+### ITR: contribuinte, responsável e imóvel invadido (CTN, arts. 30 e 31; Lei 9.393/1996, arts. 4º e 5º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Contribuinte (CTN, art. 31; Lei 9.393, art. 4º; PDF 13, p. 8–9):** o **proprietário** (imóvel registrado em seu nome), o **titular do domínio útil** (enfiteuta ou foreiro) ou o **possuidor a qualquer título** (ex.: quem adquire por usucapião). "Posseiros" podem ser contribuintes: o PDF manda marcar como **certo**.
+- **Enfiteuse (p. 9):** o Código Civil (art. 2.038) proibiu novas enfiteuses e subenfiteuses; as existentes seguem o Código anterior até se extinguirem.
+- **Imóvel invadido (STJ, REsp 1.144.982/PR, p. 9):** segundo o PDF, não se cobra ITR, porque há perda do domínio e dos direitos inerentes à propriedade.
+- **Base de cálculo no CTN (art. 30, p. 9):** o **valor fundiário** (terra nua). ⚠️ Não é o valor venal (IPTU, art. 33), nem o dos bens transmitidos (ITBI, art. 38).
+- **Responsável (Lei 9.393, art. 5º, Planalto; fora do PDF):** o **sucessor, a qualquer título**, nos termos dos arts. 128 a 133 do CTN.
+
+> [!quote]- Texto literal: CTN, arts. 30 e 31 (Planalto)
+> Art. 30. A base do cálculo do impôsto é o valor fundiário.
+>
+> Art. 31. Contribuinte do impôsto é o proprietário do imóvel, o titular de seu domínio útil, ou o seu possuidor a qualquer título.
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 4º e 5º (Planalto, vigente)
+> Art. 4º Contribuinte do ITR é o proprietário de imóvel rural, o titular de seu domínio útil ou o seu possuidor a qualquer título.
+> Parágrafo único. O domicílio tributário do contribuinte é o município de localização do imóvel, vedada a eleição de qualquer outro.
+>
+> Art. 5º É responsável pelo crédito tributário o sucessor, a qualquer título, nos termos dos arts. 128 a 133 da Lei nº 5.172, de 25 de outubro de 1966 (Sistema Tributário Nacional).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Responsabilidade Tributária (arts. 128 a 138 do CTN);]]: a responsabilidade dos sucessores a que o art. 5º remete.
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]: o foreiro é contribuinte do ITR.
+
+### ITR: imóvel em mais de um município, domicílio e endereço para intimação (Lei 9.393/1996, arts. 1º, § 3º, 4º, p. u., e 6º, § 3º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Imóvel em mais de um município (Lei 9.393, art. 1º, § 3º; PDF 13, p. 8):** enquadra-se no município da <mark>sede</mark> do imóvel; **só se não houver sede**, no da **maior parte** da área.
+- **Domicílio tributário (art. 4º, p. u., p. 8):** o **município de localização do imóvel**, <mark>vedada a eleição de qualquer outro</mark>.
+- **Endereço para intimação (art. 6º, § 3º, p. 8):** o contribuinte pode indicar no **DIAC** endereço diferente, **somente para intimação**, válido até ulterior alteração. Não muda o domicílio tributário.
+- Exemplo do PDF: 80% da área em Alfa e sede em Beta → enquadra em **Beta**. A receita **não** é repartida pelo percentual de área, e um convênio de Alfa não lhe dá a fiscalização nem a cobrança desse imóvel.
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 1º, § 3º, 4º, parágrafo único, e 6º, § 3º (Planalto, vigente)
+> § 3º O imóvel que pertencer a mais de um município deverá ser enquadrado no município onde fique a sede do imóvel e, se esta não existir, será enquadrado no município onde se localize a maior parte do imóvel.
+>
+> Art. 4º (...)
+> Parágrafo único. O domicílio tributário do contribuinte é o município de localização do imóvel, vedada a eleição de qualquer outro.
+>
+> Art. 6º (...)
+> § 3º Sem prejuízo do disposto no parágrafo único do art. 4º, o contribuinte poderá indicar no DIAC, somente para fins de intimação, endereço diferente daquele constante do domicílio tributário, que valerá para esse efeito até ulterior alteração.
+
+> [!tip]- Lupa: sede antes da área
+> **A ideia em uma frase:** o imóvel rural tem um município só para o ITR, e a lei escolhe pela sede; a maior parte da área é critério de reserva.
+> **O passo a passo:** (1) o imóvel tem sede? O município é o dela; (2) não tem? O da maior parte da área; (3) esse município é o domicílio tributário, sem escolha do contribuinte; (4) para receber intimações, o DIAC pode indicar outro endereço. Na Q37 da FGV 2023 (75% em Alfa, sede em Beta), o domicílio é **Beta**.
+> **O erro clássico:** "o domicílio é o Município Alfa, onde situada a maior parte do imóvel" (Q37, alternativa A) ou dizer que o endereço do DIAC muda o domicílio.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Domicílio tributário (art. 127)]]: a regra geral do CTN, com eleição de domicílio; no ITR a eleição é vedada.
+
+### ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **DITR = DIAC + DIAT (PDF 13, p. 10):** a declaração reúne o **DIAC** (informações **cadastrais**) e o **DIAT** (informações de **apuração**). É no DIAT que se declara o VTN.
+- **DIAC (art. 6º, p. 11):** o contribuinte **ou seu sucessor** informa os dados cadastrais de cada imóvel e qualquer alteração. Prazo de <mark>60 dias</mark> <mark style="background:rgba(255,0,0,0.25)">da ocorrência para comunicar</mark>: desmembramento, anexação, transmissão por alienação, sucessão *causa mortis*, cessão de direitos e constituição de reservas ou **usufruto**.
+- **CAFIR (art. 6º, § 2º, p. 11):** as informações cadastrais <mark>integram o CAFIR, administrado pela Receita Federal</mark>, que pode, **a qualquer tempo**, solicitar informações para atualizá-lo. ⚠️ Segundo o PDF, na prática atual o DIAC da DITR não atualiza o CAFIR (IN RFB 2.203/2024 e CNIR); em prova vale a literalidade do art. 6º.
+- **DIAT (art. 8º, p. 10):** entrega **obrigatória, todo ano, por imóvel**. O VTN declarado reflete o **preço de mercado** de terras em **1º de janeiro** e vale como **autoavaliação**. **Dispensados** do DIAT os imóveis imunes ou isentos dos arts. 2º e 3º (§ 3º, Lei 13.043/2014).
+- **Multa por atraso (Lei 9.393, arts. 7º e 9º, Planalto; fora do PDF):** DIAC ou DIAT entregue espontaneamente fora do prazo → <mark>1% ao mês ou fração</mark> sobre o imposto devido, **não inferior a R$ 50,00**, sem prejuízo da multa e dos juros pela falta de recolhimento.
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 6º a 9º (Planalto, vigente)
+> Art. 6º O contribuinte ou o seu sucessor comunicará ao órgão local da Secretaria da Receita Federal (SRF), por meio do Documento de Informação e Atualização Cadastral do ITR - DIAC, as informações cadastrais correspondentes a cada imóvel, bem como qualquer alteração ocorrida, na forma estabelecida pela Secretaria da Receita Federal.
+> § 1º É obrigatória, <mark style="background:rgba(255,0,0,0.25)">no prazo de sessenta dias</mark>, contado de sua ocorrência, a comunicação das seguintes alterações:
+> I - desmembramento;
+> II - anexação;
+> III - transmissão, por alienação da propriedade ou dos direitos a ela inerentes, a qualquer título;
+> IV - sucessão causa mortis;
+> V - cessão de direitos;
+> VI - constituição de reservas ou usufruto.
+> § 2º As informações cadastrais <mark style="background:rgba(255,0,0,0.25)">integrarão o Cadastro de Imóveis Rurais - CAFIR, administrado pela Secretaria da Receita Federal</mark>, que poderá, a qualquer tempo, solicitar informações visando à sua atualização.
+> § 3º Sem prejuízo do disposto no parágrafo único do art. 4º, o contribuinte poderá indicar no DIAC, somente para fins de intimação, endereço diferente daquele constante do domicílio tributário, que valerá para esse efeito até ulterior alteração.
+>
+> Art. 7º No caso de apresentação espontânea do DIAC fora do prazo estabelecido pela Secretaria da Receita Federal, será cobrada <mark style="background:rgba(255,0,0,0.25)">multa de 1% (um por cento) ao mês ou fração sobre o imposto devido</mark> não inferior a R$ 50,00 (cinqüenta reais), sem prejuízo da multa e dos juros de mora pela falta ou insuficiência de recolhimento do imposto ou quota.
+>
+> Art. 8º O contribuinte do ITR entregará, obrigatoriamente, em cada ano, o Documento de Informação e Apuração do ITR - DIAT, correspondente a cada imóvel, observadas data e condições fixadas pela Secretaria da Receita Federal.
+> § 1º O contribuinte declarará, no DIAT, o Valor da Terra Nua - VTN correspondente ao imóvel.
+> § 2º O VTN refletirá o <mark style="background:rgba(255,0,0,0.25)">preço de mercado de terras, apurado em 1º de janeiro</mark> do ano a que se referir o DIAT, e será considerado auto-avaliação da terra nua a preço de mercado.
+> § 3º O contribuinte cujo imóvel se enquadre nas hipóteses estabelecidas nos arts. 2º e 3º <mark style="background:rgba(255,0,0,0.25)">fica dispensado da apresentação do DIAT</mark>.
+>
+> Art. 9º A entrega do DIAT fora do prazo estabelecido sujeitará o contribuinte à multa de que trata o art. 7º, sem prejuízo da multa e dos juros de mora pela falta ou insuficiência de recolhimento do imposto ou quota.
+
+> [!info]- Ponte
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q37]]: a alternativa certa (B) é a literalidade do art. 6º, § 2º.
+
+### ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Os conceitos do art. 10, § 1º (PDF 13, p. 11–12):**
+  - **VTN:** valor do imóvel **menos** construções, instalações e benfeitorias; culturas permanentes e temporárias; pastagens cultivadas e melhoradas; florestas plantadas.
+  - **Área tributável:** área total **menos** APP e reserva legal; áreas de interesse ecológico declaradas por ato federal ou estadual; áreas imprestáveis declaradas de interesse ecológico; servidão ambiental; florestas nativas em estágio médio ou avançado de regeneração; áreas alagadas para reservatório de hidrelétrica autorizada.
+  - **VTNt:** <mark>VTN × (área tributável ÷ área total)</mark>.
+  - **Área aproveitável:** a passível de exploração agrícola, pecuária, granjeira, aquícola ou florestal, **menos** as benfeitorias úteis e necessárias e as áreas excluídas da tributável.
+  - **Área efetivamente utilizada:** a que **no ano anterior** foi plantada, serviu de pastagem (com índice de lotação), teve exploração extrativa (com índice de rendimento), atividade granjeira ou aquícola, ou projeto técnico.
+  - **GU:** <mark>área efetivamente utilizada ÷ área aproveitável</mark>, em percentual.
+- **Valor do imposto (art. 11, p. 12–13):** <mark>alíquota × VTNt</mark>; a alíquota sai do Anexo, cruzando **área total** e **GU**. Exemplo do PDF: VTN de R$ 500.000 e área tributável de 80% da total → VTNt de R$ 400.000. **Mínimo de R$ 10,00** (§ 2º).
+- **Sem área aproveitável (art. 11, § 1º, Planalto; fora do PDF):** aplicam-se as alíquotas do GU **acima de 80%**, conforme a área total.
+- **Regras do § 3º ao § 6º (Planalto; fora do PDF):** a Receita fixa os índices de lotação e de rendimento, ouvido o Conselho Nacional de Política Agrícola, e **dispensa** deles os imóveis com menos de 1.000, 500 ou 200 ha (mesmas três regiões da pequena gleba); o contribuinte pode usar dados do **arrendatário ou parceiro**; no extrativismo conta a área do **plano de manejo** aprovado e em dia; contam como utilizadas as áreas atingidas por **calamidade pública** decretada <mark>no ano anterior ao do fato gerador</mark> (Lei 15.574/2026) e as destinadas a **pesquisa** agrícola.
+- **APP sem ADA (STJ, REsp 665.123, p. 12):** o ITR é lançado por homologação, e a APP sai da base **sem** Ato Declaratório Ambiental do Ibama. A **reserva legal** sai integralmente; a mesma superfície enquadrada em duas exclusões é descontada **uma vez só** (p. 12).
+- **ADA × CAR (Lei 14.932/2024, p. 12):** a lei retirou a **obrigatoriedade do ADA** para reduzir o ITR (revogou o art. 17-O, § 1º, da Lei 6.938/1981) e autorizou o produtor a apresentar o **CAR** para apurar a área tributável (Lei 12.651/2012, art. 29, § 5º). Segundo o PDF, <mark class="prova" style="background:rgba(0,170,170,0.28)">a vistoria do Ibama com novo ADA de ofício (Lei 6.938, art. 17-O, § 5º)</mark> não torna o ADA obrigatório.
+
+**Anexo da Lei 9.393/1996: alíquotas (%) por área total e GU (p. 13; conferido no Planalto)**
+
+| Área total do imóvel (ha) | GU maior que 80% | maior que 65 até 80 | maior que 50 até 65 | maior que 30 até 50 | até 30 |
+| --- | --- | --- | --- | --- | --- |
+| Até 50 | 0,03 | 0,20 | 0,40 | 0,70 | 1,00 |
+| Maior que 50 até 200 | 0,07 | 0,40 | 0,80 | 1,40 | 2,00 |
+| Maior que 200 até 500 | 0,10 | 0,60 | 1,30 | 2,30 | 3,30 |
+| Maior que 500 até 1.000 | 0,15 | 0,85 | 1,90 | 3,30 | 4,70 |
+| Maior que 1.000 até 5.000 | 0,30 | 1,60 | 3,40 | 6,00 | 8,60 |
+| Acima de 5.000 | 0,45 | 3,00 | 6,40 | 12,00 | 20,00 |
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11 (Planalto, vigente)
+> Art. 10. (...)
+> § 1º Para os efeitos de apuração do ITR, considerar-se-á:
+> I - VTN, o valor do imóvel, excluídos os valores relativos a:
+> a) construções, instalações e benfeitorias;
+> b) culturas permanentes e temporárias;
+> c) pastagens cultivadas e melhoradas;
+> d) florestas plantadas;
+> II - área tributável, a área total do imóvel, menos as áreas:
+> a) de preservação permanente e de reserva legal, previstas na Lei no 12.651, de 25 de maio de 2012;
+> b) de interesse ecológico para a proteção dos ecossistemas, assim declaradas mediante ato do órgão competente, federal ou estadual, e que ampliem as restrições de uso previstas na alínea anterior;
+> c) comprovadamente imprestáveis para qualquer exploração agrícola, pecuária, granjeira, aqüícola ou florestal, declaradas de interesse ecológico mediante ato do órgão competente, federal ou estadual;
+> d) sob regime de servidão ambiental;
+> e) cobertas por florestas nativas, primárias ou secundárias em estágio médio ou avançado de regeneração;
+> f) alagadas para fins de constituição de reservatório de usinas hidrelétricas autorizada pelo poder público.
+> III - VTNt, o valor da terra nua tributável, obtido pela multiplicação do VTN pelo quociente entre a área tributável e a área total;
+> IV - área aproveitável, a que for passível de exploração agrícola, pecuária, granjeira, aqüícola ou florestal, excluídas as áreas:
+> a) ocupadas por benfeitorias úteis e necessárias;
+> b) de que tratam as alíneas do inciso II deste parágrafo;
+> V - área efetivamente utilizada, a porção do imóvel que no ano anterior tenha:
+> a) sido plantada com produtos vegetais;
+> b) servido de pastagem, nativa ou plantada, observados índices de lotação por zona de pecuária;
+> c) sido objeto de exploração extrativa, observados os índices de rendimento por produto e a legislação ambiental;
+> d) servido para exploração de atividades granjeira e aqüícola;
+> e) sido o objeto de implantação de projeto técnico, nos termos do art. 7º da Lei nº 8.629, de 25 de fevereiro de 1993;
+> VI - Grau de Utilização - GU, a relação percentual entre a área efetivamente utilizada e a área aproveitável.
+> § 2º As informações que permitam determinar o GU deverão constar do DIAT.
+> § 3º Os índices a que se referem as alíneas "b" e "c" do inciso V do § 1º serão fixados, ouvido o Conselho Nacional de Política Agrícola, pela Secretaria da Receita Federal, que dispensará da sua aplicação os imóveis com área inferior a:
+> a) 1.000 ha, se localizados em municípios compreendidos na Amazônia Ocidental ou no Pantanal mato-grossense e sul-mato-grossense;
+> b) 500 ha, se localizados em municípios compreendidos no Polígono das Secas ou na Amazônia Oriental;
+> c) 200 ha, se localizados em qualquer outro município.
+> § 4º Para os fins do inciso V do § 1º, o contribuinte poderá valer-se dos dados sobre a área utilizada e respectiva produção, fornecidos pelo arrendatário ou parceiro, quando o imóvel, ou parte dele, estiver sendo explorado em regime de arrendamento ou parceria.
+> § 5º Na hipótese de que trata a alínea "c" do inciso V do § 1º, será considerada a área total objeto de plano de manejo sustentado, desde que aprovado pelo órgão competente, e cujo cronograma esteja sendo cumprido pelo contribuinte.
+> § 6º Será considerada como efetivamente utilizada a área dos imóveis rurais que, no ano anterior, estejam:
+> I - comprovadamente situados em área de ocorrência de calamidade pública, da qual resulte frustração de safras ou destruição de pastagens, decretada pelo Poder Público no ano anterior ao de ocorrência do fato gerador do ITR; (Redação dada pela Lei nº 15.574, de 2026)
+> II - oficialmente destinados à execução de atividades de pesquisa e experimentação que objetivem o avanço tecnológico da agricultura.
+>
+> Art. 11. O valor do imposto será apurado aplicando-se sobre o Valor da Terra Nua Tributável - VTNt a alíquota correspondente, prevista no Anexo desta Lei, considerados a área total do imóvel e o Grau de Utilização - GU.
+> § 1º Na hipótese de inexistir área aproveitável após efetuadas as exclusões previstas no art. 10, § 1º, inciso IV, serão aplicadas as alíquotas, correspondentes aos imóveis com grau de utilização superior a 80% (oitenta por cento), observada a área total do imóvel.
+> § 2º Em nenhuma hipótese o valor do imposto devido será inferior a R$ 10,00 (dez reais).
+
+> [!quote]- Texto literal: Lei 12.651/2012, art. 29, § 5º, incluído pela Lei 14.932/2024 (Planalto)
+> § 5º É o produtor rural autorizado a apresentar o CAR de que trata o caput deste artigo, para fins de apuração da área tributável prevista no inciso II do § 1º do art. 10 da Lei nº 9.393, de 19 de dezembro de 1996, que dispõe sobre o Imposto sobre a Propriedade Territorial Rural (ITR).
+
+> [!tip]- Lupa: do VTN ao imposto
+> **A ideia em uma frase:** a alíquota mede o tamanho e a produtividade do imóvel (área total e GU); a base mede só o valor da terra que pode ser tributada (VTNt).
+> **O passo a passo:** (1) VTN = valor do imóvel sem benfeitorias, culturas, pastagens cultivadas e florestas plantadas; (2) área tributável = área total menos APP, reserva legal e demais exclusões; (3) VTNt = VTN × área tributável ÷ área total; (4) área aproveitável = área total menos benfeitorias e menos as exclusões; (5) GU = área utilizada ÷ área aproveitável; (6) alíquota do Anexo pela área **total** e pelo GU; (7) imposto = VTNt × alíquota, nunca abaixo de R$ 10,00. *Exemplo ilustrativo (sem lastro):* 1.000 ha, VTN de R$ 2.000.000, 200 ha de APP e reserva legal → área tributável 800 ha e VTNt R$ 1.600.000; aproveitável 750 ha (50 ha de benfeitorias), utilizada 525 ha → GU 70%; faixa "maior que 500 até 1.000" com GU "maior que 65 até 80" = 0,85% → ITR de R$ 13.600.
+> **O erro clássico:** aplicar a alíquota sobre o **VTN** em vez do **VTNt** (Q37 C da FGV 2023), usar a área tributável para achar a alíquota (é a área **total**) ou exigir ADA para excluir APP.
+
+> [!info]- Ponte
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q37]]: a alternativa C troca VTNt por VTN.
+
+**Vistoria do Ibama e novo ADA de ofício (Lei 6.938/1981, art. 17-O, § 5º):** embora a Lei 14.932/2024 tenha revogado o § 1º (dispensando a obrigatoriedade do ADA em favor do CAR), o **§ 5º permanece vigente**: constatada divergência em vistoria por amostragem, os técnicos do Ibama lavram <mark style="background:#fff88f">de ofício novo ADA com os dados reais</mark> e o encaminham à **RFB** para apuração do ITR devido.
+
+> [!quote]- Texto literal: Lei 6.938/1981, art. 17-O, § 5º (Planalto, baixado 2026-12-17)
+> **Art. 17-O, § 5º** Após a vistoria, realizada por amostragem, caso os dados constantes do ADA não coincidam com os efetivamente levantados pelos técnicos do Ibama, estes lavrarão, de ofício, novo ADA, contendo os dados reais, o qual será encaminhado à Secretaria da Receita Federal, para as providências cabíveis.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q47 (gab. C · oficial)
+> **Trecho usado:** "a vistoria do Ibama com novo ADA de ofício (Lei 6.938, art. 17-O, § 5º)…"
+> **Como cobrou:** literalidade — Lei 6.938/81 art. 17-O, § 5º: divergência em vistoria do Ibama gera novo ADA de ofício encaminhado à RFB
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q47]]
+
+### ITR: pagamento — prazo, quotas e acréscimos (Lei 9.393/1996, arts. 12 e 13)
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Só pela Lei 9.393 (Planalto): o PDF 13 não trata do pagamento.*
+
+- **Prazo (art. 12):** até o **último dia útil do mês fixado para a entrega do DIAT**.
+- **Quotas (art. 12, p. u.):** à opção do contribuinte, em até <mark>3 quotas</mark> iguais, mensais e consecutivas; nenhuma **abaixo de R$ 50,00**; a primeira (ou única) vence no prazo do *caput*; as demais levam **Selic** acumulada mais **1%** no mês do pagamento; pode antecipar.
+- **Atraso (art. 13):** multa de mora de **0,33% ao dia**, limitada a <mark>20%</mark>, mais juros pela Selic e 1% no mês do pagamento.
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 12 e 13 (Planalto, vigente)
+> Art. 12. O imposto deverá ser pago até o último dia útil do mês fixado para a entrega do DIAT.
+> Parágrafo único. À opção do contribuinte, o imposto a pagar poderá ser parcelado em até três quotas iguais, mensais e consecutivas, observando-se que:
+> I - nenhuma quota será inferior a R$ 50,00 (cinqüenta reais);
+> II - a primeira quota ou quota única deverá ser paga até a data fixada no caput;
+> III - as demais quotas, acrescidas de juros equivalentes à taxa referencial do Sistema de Liquidação e de Custódia (SELIC) para títulos federais, acumulada mensalmente, calculados a partir do primeiro dia do mês subseqüente à data fixada no caput até o último dia do mês anterior ao do pagamento, e de 1% (um por cento) no mês do pagamento, vencerão no último dia útil de cada mês;
+> IV - é facultado ao contribuinte antecipar, total ou parcialmente, o pagamento do imposto ou das quotas.
+>
+> Art. 13. O pagamento do imposto fora dos prazos previstos nesta Lei será acrescido de:
+> I - multa de mora calculada à taxa de 0,33% (zero vírgula trinta e três por cento), por dia de atraso, não podendo ultrapassar 20% (vinte por cento), calculada a partir do primeiro dia subseqüente ao do vencimento do prazo previsto para o pagamento do imposto até o dia em que ocorrer o seu pagamento;
+> II - juros de mora calculados à taxa a que se refere o art. 12, parágrafo único, inciso III, a partir do primeiro dia do mês subseqüente ao vencimento do prazo até o mês anterior ao do pagamento, e de 1% (um por cento) no mês do pagamento.
+
+### ITR: lançamento por homologação e de ofício; penhora e adjudicação ao Incra (Lei 9.393/1996, arts. 10, caput, 14 e 18)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Homologação (art. 10, caput; PDF 13, p. 10):** a apuração é **anual**, e o contribuinte apura e paga **sem prévio procedimento** do Fisco, sujeito a **homologação posterior**. ⚠️ Não é lançamento por declaração (Q37 D da FGV 2023).
+- **De ofício (art. 14, Planalto; fora do PDF):** falta de DIAC ou DIAT, **subavaliação** ou informação inexata, incorreta ou fraudulenta → a Receita lança de ofício com o **sistema de preços de terras** que ela institui e com área total, área tributável e GU apurados na fiscalização. Os preços seguem a Lei 8.629/1993 (art. 12, § 1º, II) e levantamentos das Secretarias de Agricultura; as multas são as dos demais tributos federais.
+- **Execução fiscal (art. 18, p. 13):** penhora ou arresto recaem **preferencialmente sobre o imóvel rural**, se não recaírem sobre dinheiro; a avaliação usa o VTN declarado e o art. 14 (§ 1º). A Fazenda pode, **ouvido o INCRA**, <mark>adjudicar para fins fundiários</mark> o imóvel penhorado, se a execução não for embargada ou se os embargos forem rejeitados (§ 2º); o imóvel vai para o <mark>patrimônio do INCRA</mark>, com carta de adjudicação e registro em nome dele (§ 4º). A diferença do art. 24 da Lei 6.830 pode ser depositada em **TDA** até o VTN declarado (§ 3º).
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 10, caput, 14 e 18 (Planalto, vigente)
+> Art. 10. A apuração e o pagamento do ITR serão efetuados pelo contribuinte, independentemente de prévio procedimento da administração tributária, nos prazos e condições estabelecidos pela Secretaria da Receita Federal, sujeitando-se a homologação posterior.
+>
+> Art. 14. No caso de falta de entrega do DIAC ou do DIAT, bem como de subavaliação ou prestação de informações inexatas, incorretas ou fraudulentas, a Secretaria da Receita Federal procederá à determinação e ao lançamento de ofício do imposto, considerando informações sobre preços de terras, constantes de sistema a ser por ela instituído, e os dados de área total, área tributável e grau de utilização do imóvel, apurados em procedimentos de fiscalização.
+> § 1º As informações sobre preços de terra observarão os critérios estabelecidos no art. 12, § 1º, inciso II da Lei nº 8.629, de 25 de fevereiro de 1993, e considerarão levantamentos realizados pelas Secretarias de Agricultura das Unidades Federadas ou dos Municípios.
+> § 2º As multas cobradas em virtude do disposto neste artigo serão aquelas aplicáveis aos demais tributos federais.
+>
+> Art. 18. Na execução de dívida ativa, decorrente de crédito tributário do ITR, na hipótese de penhora ou arresto de bens, previstos no art. 11 da Lei nº 6.830, de 22 de setembro de 1980, será penhorado ou arrestado, preferencialmente, imóvel rural, não tendo recaído a penhora ou o arresto sobre dinheiro.
+> § 1º No caso do imóvel rural penhorado ou arrestado, na lavratura do termo ou auto de penhora, deverá ser observado, para efeito de avaliação, o VTN declarado e o disposto no art. 14.
+> § 2º A Fazenda Pública poderá, ouvido o INCRA, adjudicar, para fins fundiários, o imóvel rural penhorado, se a execução não for embargada ou se rejeitados os embargos.
+> § 3º O depósito da diferença de que trata o parágrafo único do art. 24 da Lei nº 6.830, de 22 de setembro de 1980, poderá ser feito em Títulos da Dívida Agrária, até o montante equivalente ao VTN declarado.
+> § 4º Na hipótese do § 2º, o imóvel passará a integrar o patrimônio do INCRA, e a carta de adjudicação e o registro imobiliário serão expedidos em seu nome.
+
+> [!tip]- Lupa: para onde vai o imóvel adjudicado
+> **A ideia em uma frase:** a adjudicação do art. 18 serve à reforma agrária, por isso o imóvel vai para o INCRA, e não para o caixa da União.
+> **O passo a passo:** (1) execução de ITR com penhora do imóvel rural; (2) sem embargos ou com embargos rejeitados, a Fazenda pode adjudicar, **ouvido o INCRA**; (3) a carta de adjudicação e o registro saem em nome do **INCRA**.
+> **O erro clássico:** "o imóvel passará a integrar o patrimônio específico do ente federado União" (Q37 E da FGV 2023).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Lançamento]]: as três modalidades de lançamento no CTN.
+> - [[P2 - Direito Tributário#Garantias e Privilégios do Crédito Tributário (arts. 183 a 193 do CTN)]]: as garantias gerais do crédito.
+
+### ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Regra constitucional (CF, art. 153, § 4º, III; PDF 13, p. 4):** o ITR **será fiscalizado e cobrado pelos Municípios que assim optarem**, na forma da lei, desde que não implique **redução do imposto** ou outra forma de **renúncia fiscal**. É <mark>delegação da capacidade tributária ativa</mark>: a **competência** continua da União.
+- **Quanto fica com o Município (p. 4 e 19–22):** optante = <mark>totalidade</mark> do ITR dos imóveis nele situados; não optante = **50%** (CF, art. 158, II).
+- **Lei 11.250/2005, art. 1º (p. 4–5):** a União, pela Receita Federal, pode celebrar convênio com o **DF e os Municípios** para delegar a **fiscalização, inclusive o lançamento** de ofício, e a **cobrança** do ITR, sem prejuízo da competência **supletiva** da Receita. Aplica-se a **legislação federal** de regência: o Município conveniado não concede isenção nem cria obrigação acessória por lei municipal.
+- **Decreto 6.433/2008 (p. 5):** a Receita disciplina as obrigações acessórias, observadas as resoluções do **CGITR** (art. 12); <mark class="prova" style="background:rgba(0,170,170,0.28)">o **termo de opção** é **exclusivamente eletrônico**, com certificado digital do ente (art. 10, § 1º)</mark>; o convênio pode ser **denunciado a qualquer tempo** (art. 11), com efeitos a partir de **1º de janeiro do ano seguinte** à denúncia (art. 11, p. u.).
+- **Pelo decreto vigente (Planalto), além do PDF:** a opção produz efeitos, de forma irretratável, a partir do **primeiro dia útil do segundo mês** seguinte à sua realização (art. 10, § 2º) e se **prorroga automaticamente** (art. 10, § 7º); a União denuncia o convênio se o ente deixar de cumprir os requisitos (art. 11, II); enquanto o CGITR não regulamentar, o repasse segue as datas decendiais do **FPM** (art. 13, p. u.).
+
+> [!warning]- Divergência do PDF (p. 5)
+> O PDF diz que a celebração ocorre "por intermédio da Receita Federal, sem anuência do Ministério das Cidades". O Decreto 6.433/2008 (Planalto) fala só da Receita Federal e do CGITR; não há menção a Ministério das Cidades. A parte "sem anuência" fica sem lastro na norma.
+
+> [!quote]- Texto literal: Lei 11.250/2005, art. 1º (Planalto, vigente)
+> Art. 1º A União, por intermédio da Secretaria da Receita Federal, para fins do disposto no inciso III do § 4º do art. 153 da Constituição Federal, poderá celebrar convênios com o Distrito Federal e os Municípios que assim optarem, visando a delegar as atribuições de fiscalização, inclusive a de lançamento dos créditos tributários, e de cobrança do Imposto sobre a Propriedade Territorial Rural, de que trata o inciso VI do art. 153 da Constituição Federal, sem prejuízo da competência supletiva da Secretaria da Receita Federal.
+> § 1º Para fins do disposto no caput deste artigo, deverá ser observada a legislação federal de regência do Imposto sobre a Propriedade Territorial Rural.
+> § 2º A opção de que trata o caput deste artigo não poderá implicar redução do imposto ou qualquer outra forma de renúncia fiscal.
+
+> [!quote]- Texto literal: Decreto 6.433/2008, arts. 10 a 13 (Planalto, vigente)
+> Art. 10. A celebração de convênio da União, por intermédio da Secretaria da Receita Federal do Brasil, com os Municípios e o Distrito Federal para efeito de delegação das atribuições de fiscalização, lançamento de ofício e cobrança do ITR, estará condicionada:
+> I - à protocolização, pelo Município ou pelo Distrito Federal, do termo de opção; e
+> II - ao cumprimento dos requisitos e condições necessários à celebração do convênio, estabelecidos pela Secretaria da Receita Federal do Brasil, observadas as resoluções do CGITR.
+> § 1o O termo de opção previsto neste artigo, na forma definida pelo CGITR, será exercido exclusivamente por meio eletrônico, com assinatura eletrônica do Distrito Federal ou do Município optante, mediante utilização de certificado digital válido, e estará disponível no portal do ITR, na página da Secretaria da Receita Federal do Brasil na Internet, no endereço eletrônico <http://www.receita.fazenda.gov.br>.
+> § 2o Cumpridas as exigências previstas nos incisos I e II do caput, a opção produzirá efeitos, de forma irretratável, a partir do primeiro dia útil do segundo mês subseqüente à data da sua realização.
+> § 3o O Município ou o Distrito Federal optante fará jus à totalidade do produto da arrecadação do ITR referente aos imóveis rurais nele situados, a partir do momento disciplinado no convênio.
+> § 4o O portal do ITR conterá a relação dos optantes, as informações e os aplicativos relacionados com o ITR, inclusive os modelos de documentos utilizados nas atividades de fiscalização e cobrança do imposto.
+> § 5o O indeferimento da opção será formalizado pelo CGITR, observado o devido procedimento estabelecido na legislação federal.
+> § 6o A opção de que trata o caput não poderá implicar redução do imposto ou qualquer outra forma de renúncia fiscal.
+> § 7o Ressalvada a hipótese prevista no art. 11, a opção pelo convênio será automaticamente prorrogada para os anos-calendário seguintes.
+>
+> Art. 11. O convênio poderá ser denunciado a qualquer tempo, na forma disciplinada pelo CGITR:
+> I - pelo Município ou pelo Distrito Federal, por simples desistência de sua opção; ou
+> II - pela União, por intermédio da Secretaria da Receita Federal do Brasil, no caso de inobservância das condições estabelecidas no inciso II do art. 10.
+> Parágrafo único. A denúncia do convênio, em qualquer caso, produzirá efeitos a partir de 1o de janeiro do ano subseqüente àquele em que ocorrer a denúncia.
+>
+> Art. 12. Compete à Secretaria da Receita Federal do Brasil dispor sobre as obrigações acessórias relativas ao ITR, inclusive, estabelecendo forma, prazo e condições para o seu cumprimento, observadas as resoluções do CGITR.
+>
+> Art. 13. O CGITR definirá o sistema de repasses do total arrecadado, inclusive encargos legais, para o Distrito Federal ou para os Municípios optantes.
+> Parágrafo único. Enquanto o CGITR não regulamentar o prazo para o repasse previsto no caput, esse repasse será efetuado nas mesmas condições e datas em que são transferidos decendialmente os recursos do Fundo de Participação dos Municípios, vedada qualquer forma de retenção ou condição suspensiva da transferência.
+
+> [!quote]- Texto literal: CF, art. 158, II
+> Art. 158. Pertencem aos Municípios: (...)
+> II – cinquenta por cento do produto da arrecadação do imposto da União sobre a propriedade territorial rural, relativamente aos imóveis neles situados, cabendo a totalidade na hipótese da opção a que se refere o art. 153, § 4º, III;
+
+> [!tip]- Lupa: competência × capacidade ativa no ITR
+> **A ideia em uma frase:** a União continua dona do imposto (cria, muda alíquota, concede isenção); o Município que opta só ganha o papel de fiscalizar, lançar e cobrar, e por isso fica com tudo o que arrecadar.
+> **O passo a passo:** (1) quem **institui**? Sempre a União (art. 153, VI); (2) quem **fiscaliza e cobra**? A Receita, ou o Município/DF que firmar convênio; (3) qual **lei** se aplica? Sempre a federal; (4) quanto fica com o Município? 100% se optou, 50% se não optou; (5) o convênio pode reduzir o imposto? Nunca.
+> **O erro clássico:** chamar o convênio de "transferência de competência", dizer que o optante fica com "metade", que a fiscalização é "privativa" dos auditores federais, que o convênio é vedado por ser delegação ou que o Município passa a ter competência "residual" para o ITR.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Competência × capacidade tributária ativa (arts. 6º a 8º)]]: a competência é indelegável; a capacidade ativa, não.
+> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o ITR na repartição (50% ou totalidade).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q48 (gab. B · oficial)
+> **Trecho usado:** "o termo de opção é exclusivamente eletrônico, com certificado digital do ente (art. 10, § 1º)"
+> **Como cobrou:** literalidade — Decreto 6.433/2008 art. 10, § 1º: convênio ITR tem opção exclusivamente eletrônica com certificado digital
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q48]]
+
+### ITR: administração pela RFB e convênios com o INCRA, os Estados e as confederações (Lei 9.393/1996, arts. 15 a 17)
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Só pela Lei 9.393 (Planalto): o PDF 13 não trata destes artigos.*
+
+- **Administração (art. 15):** compete à **Receita Federal** a administração do ITR (arrecadação, tributação e fiscalização). O processo administrativo fiscal, a repetição de indébito, a consulta e a compensação seguem a legislação dos **demais tributos federais**.
+- **INCRA (art. 16):** a Receita pode delegar ao INCRA, por convênio, a **fiscalização das informações** do DIAC e do DIAT; o INCRA pode conveniar com Ibama, Funai e Secretarias Estaduais de Agricultura, e seus agentes têm **acesso ao imóvel particular**. A Receita administra o **CAFIR com apoio do INCRA** e põe as informações à disposição dele, sob o sigilo do art. 198 do CTN.
+- **Estados e confederações (art. 17):** convênios com a administração tributária das **unidades federadas** para delegar a **cobrança e o lançamento**, e com a **CNA** e a **CONTAG** para fornecer dados cadastrais que permitam cobrar as contribuições sindicais delas.
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 15 a 17 (Planalto, vigente)
+> Art. 15. Compete à Secretaria da Receita Federal a administração do ITR, incluídas as atividades de arrecadação, tributação e fiscalização.
+> Parágrafo único. No processo administrativo fiscal, compreendendo os procedimentos destinados à determinação e exigência do imposto, imposição de penalidades, repetição de indébito e solução de consultas, bem como a compensação do imposto, observar-se-á a legislação prevista para os demais tributos federais.
+>
+> Art. 16. A Secretaria da Receita Federal poderá celebrar convênio com o Instituto Nacional de Colonização e Reforma Agrária - INCRA, com a finalidade de delegar as atividades de fiscalização das informações sobre os imóveis rurais, contidas no DIAC e no DIAT.
+> § 1º No exercício da delegação a que se refere este artigo, o INCRA poderá celebrar convênios de cooperação com o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA, Fundação Nacional do Índio - FUNAI e Secretarias Estaduais de Agricultura.
+> § 2º No uso de suas atribuições, os agentes do INCRA terão acesso ao imóvel de propriedade particular, para levantamento de dados e informações.
+> § 3o A Secretaria da Receita Federal, com o apoio do INCRA, administrará o CAFIR e colocará as informações nele contidas à disposição daquela Autarquia, para fins de levantamento e pesquisa de dados e de proposição de ações administrativas e judiciais.
+> § 4o Às informações a que se refere o § 3o aplica-se o disposto no art. 198 da Lei no 5.172, de 25 de outubro de 1966.
+>
+> Art. 17. A Secretaria da Receita Federal poderá, também, celebrar convênios com:
+> I - órgãos da administração tributária das unidades federadas, visando delegar competência para a cobrança e o lançamento do ITR;
+> II - a Confederação Nacional da Agricultura - CNA e a Confederação Nacional dos Trabalhadores na Agricultura - CONTAG, com a finalidade de fornecer dados cadastrais de imóveis rurais que possibilitem a cobrança das contribuições sindicais devidas àquelas entidades.
+
+> [!info]- Ponte
+> - [[#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]]: o convênio com Municípios e DF, que é outro (Lei 11.250/2005).
+
+### ITR: quitação para crédito rural e registro, responsabilidade do registrador e VTN no ganho de capital (Lei 9.393/1996, arts. 19 a 21)
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Só pela Lei 9.393 (Planalto): o PDF 13 não trata destes artigos.*
+
+- **Ganho de capital (art. 19):** desde 1º/1/1997, custo de aquisição e valor de venda do imóvel rural = o **VTN declarado** nos anos da aquisição e da alienação (observado o art. 14). Imóvel adquirido antes: custo = valor da **escritura pública**.
+- **Incentivos e crédito rural (art. 20):** dependem da prova do recolhimento do ITR dos <mark>últimos cinco exercícios</mark>, salvo exigibilidade suspensa ou execução com penhora efetivada; o **PRONAF** dispensa a prova.
+- **Registro de imóveis (art. 21):** é obrigatória a prova de pagamento do ITR dos **cinco últimos exercícios** para os atos dos arts. 167 e 168 da Lei 6.015/1973; o **serventuário** que descumprir responde **solidariamente** pelo imposto e acréscimos (CTN, art. 134).
+
+> [!quote]- Texto literal: Lei 9.393/1996, arts. 19 a 21 (Planalto, vigente)
+> Art. 19. A partir do dia 1º de janeiro de 1997, para fins de apuração de ganho de capital, nos termos da legislação do imposto de renda, considera-se custo de aquisição e valor da venda do imóvel rural o VTN declarado, na forma do art. 8º, observado o disposto no art. 14, respectivamente, nos anos da ocorrência de sua aquisição e de sua alienação.
+> Parágrafo único. Na apuração de ganho de capital correspondente a imóvel rural adquirido anteriormente à data a que se refere este artigo, será considerado custo de aquisição o valor constante da escritura pública, observado o disposto no art. 17 da Lei nº 9.249, de 26 de dezembro de 1995.
+>
+> Art. 20. A concessão de incentivos fiscais e de crédito rural, em todas as suas modalidades, bem como a constituição das respectivas contrapartidas ou garantias, ficam condicionadas à comprovação do recolhimento do ITR, relativo ao imóvel rural, correspondente aos últimos cinco exercícios, ressalvados os casos em que a exigibilidade do imposto esteja suspensa, ou em curso de cobrança executiva em que tenha sido efetivada a penhora.
+> Parágrafo único. É dispensada a comprovação de regularidade do recolhimento do imposto relativo ao imóvel rural, para efeito de concessão de financiamento ao amparo do Programa Nacional de Fortalecimento da Agricultura Familiar - PRONAF.
+>
+> Art. 21. É obrigatória a comprovação do pagamento do ITR, referente aos cinco últimos exercícios, para serem praticados quaisquer dos atos previstos nos arts. 167 e 168 da Lei nº 6.015, de 31 de dezembro de 1973 (Lei dos Registros Públicos), observada a ressalva prevista no caput do artigo anterior, in fine.
+> Parágrafo único. São solidariamente responsáveis pelo imposto e pelos acréscimos legais, nos termos do art. 134 da Lei nº 5.172, de 25 de outubro de 1966 - Sistema Tributário Nacional, os serventuários do registro de imóveis que descumprirem o disposto neste artigo, sem prejuízo de outras sanções legais.
+
+> [!info]- Ponte
+> - [[#IRPF: tributação definitiva — ganhos de capital e ganhos líquidos (RIR/2018, art. 153)]]: o ganho de capital da pessoa física.
+> - [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]]: prova de quitação em geral.
+
+> [!example]- Cobrado em prova (PDF 13)
+> - **FGV 2024, OAB; IMPARH 2024, PGM Fortaleza; AVANÇASP 2024, Paraty; CESPE 2025, CAU-MG (p. 19–25):** o Município que opta fica com a **totalidade** (não metade); é delegação de capacidade ativa, não transferência de competência; a fiscalização não é privativa dos agentes federais; o convênio não é vedado → [[#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]].
+> - **CESPE 2024, Mossoró (p. 26–27):** "competência residual" municipal para instituir o ITR → errado; a residual é da União (CF, art. 154, I) → [[#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]].
+> - **CESPE 2025, InoversaSul (p. 16–17):** ITR "municipal" vinculado a projetos rurais → errado (União; não afetação, CF, art. 167, IV).
+> - **Objetiva 2025, Rio do Oeste; IDIB 2021, Verdejante; IDECAN 2024, PGE-BA (p. 15–16, 22–23 e 29–30):** progressividade contra a improdutividade (certo); ITR "incidirá" sobre a pequena gleba (errado); competência da União e dos Municípios (errado); ITR progressivo sobre área abandonada é devido → [[#ITR: extrafiscalidade, imunidade da pequena gleba e isenções (CF, art. 153, § 4º; Lei 9.393/1996, arts. 2º, 3º e 3º-A)]].
+> - **VUNESP 2021, Câmara de Potim (p. 30):** a não incidência sobre a pequena gleba é **imunidade específica** → [[#ITR: extrafiscalidade, imunidade da pequena gleba e isenções (CF, art. 153, § 4º; Lei 9.393/1996, arts. 2º, 3º e 3º-A)]].
+> - **IBGP 2025, TJ-PR; AVANÇASP 2025, Morungaba (2); Igeduc 2025, Calumbi; FUNDATEC 2024, Giruá; TJ-SP 2022; Suzano 2022 (p. 14–20 e 27–29):** competência da União e fato gerador do art. 29; "detenção" não está no art. 29 → [[#ITR: fato gerador, imóvel rural, zona urbana e destinação (CTN, arts. 29 e 32; DL 57/1966, art. 15; Lei 9.393/1996, art. 1º)]].
+> - **OBJETIVA 2024, Gentil; AVANÇASP 2024, Pedreira; IGECS 2020, São Vicente (p. 23–26 e 31):** base = **valor fundiário**, não valor venal (IPTU), valor dos bens transmitidos (ITBI) nem renda (IR) → [[#ITR: contribuinte, responsável e imóvel invadido (CTN, arts. 30 e 31; Lei 9.393/1996, arts. 4º e 5º)]].
+> - **CESPE 2021, CODEVASF (p. 29):** APP excluída da base sem ADA do Ibama (certo) → [[#ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)]].
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q37 (gab. B · oficial)
+> **Trecho usado:** [[#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] (art. 6º, § 2º: CAFIR administrado pela Receita, que pode pedir informações a qualquer tempo)
+> **Como cobrou:** literalidade — Fazenda Esperança com 75% da área em Alfa e sede em Beta; a certa é "(B) As informações cadastrais deste imóvel rural integram o Cadastro de Imóveis Rurais – CAFIR, administrado pela Secretaria Especial da Receita Federal do Brasil, que poderá, a qualquer tempo, solicitar informações visando à sua atualização."
+> **A armadilha:** (A) domicílio em Alfa, pela maior parte da área → [[#ITR: imóvel em mais de um município, domicílio e endereço para intimação (Lei 9.393/1996, arts. 1º, § 3º, 4º, p. u., e 6º, § 3º)]]; (C) alíquota sobre o VTN → [[#ITR: apuração — VTN, área tributável, VTNt, GU e alíquotas (Lei 9.393/1996, arts. 10, § 1º a § 6º, e 11; Lei 12.651/2012, art. 29, § 5º)]]; (D) lançamento por declaração → [[#ITR: lançamento por homologação e de ofício; penhora e adjudicação ao Incra (Lei 9.393/1996, arts. 10, caput, 14 e 18)]]; (E) imóvel adjudicado para a União → [[#ITR: lançamento por homologação e de ofício; penhora e adjudicação ao Incra (Lei 9.393/1996, arts. 10, caput, 14 e 18)]].
+> **Lastro:** PDF 13, p. 8, 10–13 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q37]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q28 (gab. D · oficial)
+> **Trecho usado:** [[#ITR: fato gerador, imóvel rural, zona urbana e destinação (CTN, arts. 29 e 32; DL 57/1966, art. 15; Lei 9.393/1996, art. 1º)]] (DL 57/66, art. 15) e [[#ITR: contribuinte, responsável e imóvel invadido (CTN, arts. 30 e 31; Lei 9.393/1996, arts. 4º e 5º)]] (foreiro contribuinte)
+> **Como cobrou:** caso — auditores da Receita desacatados pelo foreiro num terreno de marinha em área urbana com cultivo de hortaliças; a certa (D) é a requisição da força pública (CTN, art. 200), matéria de Direito Tributário.
+> **A armadilha:** (A) aforamento afasta o ITR; (B) área urbana → IPTU; (C) foreiro não é contribuinte; (E) fiscalização só municipal → [[#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]].
+> **Lastro:** PDF 13, p. 6–9 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q28]]
+
+## CIDE
+- [ ] status [dom:: 0] [peso:: 2]
+- Ficha RFB/FGV (`fichado`): [[08 - CIDE-Combustíveis e CSLL]]
+
+> [!example]- Cobrado em prova (PDF 15, p. 16–27)
+> - **FGV 2023, RFB (Analista Tributário) (p. 16–17):** CIDE-Combustíveis tem alíquotas em **unidades de medida** (m³ e tonelada, gab. A); distratoras erram ao tirar o álcool do FG (art. 3º, VI), admitir **formulador PF** (art. 2º, p. u., só PJ), negar integração à **receita bruta** (art. 5º, § 7º) e pôr pagamento na **entrega** (é no registro da DI, art. 6º) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]], [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]] e [[#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]].
+> - **FGV 2023, RFB (Auditor-Fiscal, Q41) (p. 18–19):** não incide sobre receitas de **exportação de álcool** (gab. D); distratoras erram no importador PF, na ANP, em *ad valorem* e em negar restabelecimento → ver o callout da Q41 abaixo.
+> - **CESGRANRIO 2023, Transpetro (×2, p. 19–21):** (1) não incide sobre **exportação de álcool** (gab. C); (2) contribuintes = **importador, formulador e produtor** (gab. E) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]].
+> - **VUNESP 2023, Câmara de Bady Bassit (p. 17–18):** parcela da CIDE-Combustíveis dos Municípios classifica-se como **receita de transferências** (gab. D) → [[#CIDE-Combustíveis: repartição — 29% aos Estados e 7,25% aos Municípios (CF, art. 159, III e § 4º; Lei 10.336, arts. 1º-A e 1º-B)]].
+> - **MP-TCDF 2021 (Procurador) (p. 24):** negar diferenciação de alíquotas por produto ou uso → **Errado** (CF, art. 177, § 4º, I, "a") → [[#CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)]].
+> - **FGV 2023, RFB (Analista Tributário) (p. 21–22):** **CIDE-Remessas** (Lei 10.168/2000) não incide sobre licença/comercialização de **software**, salvo transferência de tecnologia (gab. E, art. 2º, § 1º-A); distratoras trocam PJ por PF, cobram de autarquia municipal em curso no exterior (art. 2º, § 6º), entregam a fiscalização à **FINEP** (é RFB, art. 3º) e aplicam subsidiariamente a CIDE-Combustíveis (é a legislação do **IR**, art. 3º, p. u.) → [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]].
+> - **FGV 2022, TCE-ES (Auditor de Controle Externo) (p. 23–24):** CIDE incide sobre exploração de **patentes e uso de marcas** (gab. A, Lei 10.168, art. 2º, § 1º); distratoras negam incidência na importação (CF, art. 149, § 2º, II), dizem que **não transita pelo orçamento** (Lei 10.168, art. 4º, § 2º), confundem com contribuição corporativa e dizem ser exclusivamente *ad valorem* → [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]] e [[#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]].
+> - **Inéditas LDI 2026 (7 itens, p. 24–27):** CF não veda importação nem impõe seletividade (Errado); alíquotas da CIDE-Combustíveis são específicas (Certo); dedução de PIS/Cofins não cabe mais pelo Decreto 5.060, art. 2º (Errado); CIDE-Remessas só incide sobre software com transferência de tecnologia (Errado / Certo); alíquotas **podem** — não devem — ser diferenciadas (Errado); recursos não se vinculam **apenas** a projetos ambientais (Errado). ⚠️ *Erros de citação no PDF:* duas inéditas escrevem "Lei 10.226/2001" (o certo é **10.336/2001**) e duas escrevem "Lei 10.168/01" (o certo é **2000**). O PDF 15 não trouxe nenhuma questão comentada de **CSLL**.
+
+### CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Perfil (PDF 15, p. 3):** contribuição da União, de finalidade **extrafiscal**, instituída pela **Lei 10.336/2001** com base na EC 33/2001. É a CIDE cujo fato gerador e cuja destinação estão <mark>escritos na própria CF</mark> (art. 177, § 4º).
+- **Regras do art. 149 que valem para ela (p. 3–4):** (§ 2º, I) <mark>não incide sobre receitas de exportação</mark>; (§ 2º, II) incide também na **importação** de produtos e serviços; (§ 2º, III) alíquota *ad valorem* **ou específica**; (§ 3º) a pessoa natural destinatária da importação pode ser **equiparada a PJ**; (§ 4º) a lei pode prever **incidência monofásica**.
+- **Alíquota (art. 177, § 4º, I):** pode ser <mark>diferenciada por produto ou uso</mark> e pode ser **reduzida e restabelecida por ato do Poder Executivo**, sem a anterioridade do exercício (art. 150, III, "b").
+- **Princípios (p. 4):**
+
+| Princípio | CIDE-Combustíveis |
+| --- | --- |
+| Legalidade | <mark>excepcionada</mark> só para **reduzir e restabelecer** (até o teto da lei); majorar acima do teto exige lei |
+| Anterioridade anual | excepcionada (redução e restabelecimento); a majoração por lei se sujeita a ela |
+| Noventena | **aplica-se** |
+| Irretroatividade | **aplica-se** |
+
+- **Destinação (CF, art. 177, § 4º, II; Lei 10.336, art. 1º, § 1º):** (I) **subsídios** a preços ou transporte de álcool combustível, gás natural e derivados e derivados de petróleo; (II) **projetos ambientais** da indústria do petróleo e do gás; (III) **programas de infraestrutura de transportes**; (IV) <mark>auxílio do gás (GLP) para famílias de baixa renda</mark> (Lei 14.237/2021).
+- ⚠️ **Fora do PDF:** o PDF cita só as três destinações da CF. A Lei 10.336 tem ainda o **inciso IV** (auxílio do GLP, Lei 14.237/2021). A **Lei 15.432/2026** (marco legal do transporte público coletivo, art. 41) acrescenta o **inciso V** (subsídios a **tarifas de transporte público coletivo**) e o § 3º (a CIDE da gasolina vai prioritariamente aos Municípios com programa de modicidade tarifária); a lei só produz efeitos **um ano após a publicação**, então em 06/12/2026 o inciso V ainda não vale.
+- ⚠️ "**Devem**" × "**podem**": a CF diz que a alíquota **poderá** ser diferenciada (faculdade), e que os recursos **serão** destinados (vinculação obrigatória).
+
+> [!quote]- Texto literal: CF, art. 177, § 4º, e Lei 10.336/2001, art. 1º, § 1º (Planalto, vigente)
+> **CF, art. 177, § 4º** A lei que instituir contribuição de intervenção no domínio econômico relativa às atividades de importação ou comercialização de petróleo e seus derivados, gás natural e seus derivados e álcool combustível deverá atender aos seguintes requisitos:
+> I - a alíquota da contribuição poderá ser:
+> a) diferenciada por produto ou uso;
+> b) reduzida e restabelecida por ato do Poder Executivo, não se lhe aplicando o disposto no art. 150, III, b;
+> II - os recursos arrecadados serão destinados:
+> a) ao pagamento de subsídios a preços ou transporte de álcool combustível, gás natural e seus derivados e derivados de petróleo;
+> b) ao financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás;
+> c) ao financiamento de programas de infra-estrutura de transportes.
+>
+> **Lei 10.336, art. 1º, § 1º** O produto da arrecadação da Cide será destinada, na forma da lei orçamentária, ao:
+> I - pagamento de subsídios a preços ou transporte de álcool combustível, de gás natural e seus derivados e de derivados de petróleo;
+> II - financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás; (Redação dada pela Lei nº 14.237, de 2021)
+> III - financiamento de programas de infraestrutura de transportes; e (Redação dada pela Lei nº 14.237, de 2021)
+> IV - financiamento do auxílio destinado a mitigar o efeito do preço do gás liquefeito de petróleo sobre o orçamento das famílias de baixa renda. (Incluído pela Lei nº 14.237, de 2021)
+
+> [!tip]- Lupa: reduzir e restabelecer não é aumentar
+> **A ideia em uma frase:** o Executivo mexe na alíquota só **entre zero e o teto da lei**; acima do teto é aumento, e aumento é com lei.
+> **O passo a passo:** (1) a lei fixa o teto (gasolina: R$ 860/m³, art. 5º); (2) o decreto pode baixar (hoje R$ 100/m³) e depois **voltar** até R$ 860 sem lei e sem esperar o exercício seguinte; (3) a noventena continua valendo; (4) passar de R$ 860 exige lei, e aí entram a anterioridade anual e a noventena. *Exemplo ilustrativo (sem lastro):* um decreto que levasse a gasolina de R$ 100 para R$ 900/m³ seria inválido no excesso de R$ 40.
+> **O erro clássico:** dizer que o Executivo pode "reduzir, mas não restabelecer" (distratora da Q41) ou que pode "majorar" por decreto.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: o art. 149, §§ 2º a 4º, comum às contribuições sociais e às CIDEs.
+> - [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]]: o lugar da CIDE entre as espécies de contribuição.
+
+### CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Contribuintes (art. 2º, p. 5):** o <mark>produtor, o formulador e o importador, pessoa física ou jurídica</mark>, dos combustíveis líquidos do art. 3º.
+- **Formulador (art. 2º, p. u.):** é sempre <mark style="background:rgba(255,0,0,0.25)">pessoa jurídica</mark> autorizada pela **ANP** a operar Plantas de Formulação: adquire e mistura correntes de hidrocarbonetos para obter gasolinas e diesel, armazena e comercializa.
+- **Fatos geradores (art. 3º, p. 5):** **importação** e **comercialização no mercado interno** de (I) gasolinas e suas correntes; (II) diesel e suas correntes; (III) querosene de aviação e outros querosenes; (IV) óleos combustíveis (*fuel-oil*); (V) GLP, inclusive o derivado de gás natural e de nafta; (VI) <mark>álcool etílico combustível</mark>.
+- **Correntes (art. 3º, § 1º):** hidrocarbonetos líquidos derivados de petróleo ou de gás natural usados em mistura mecânica para produzir gasolina ou diesel.
+- **Exportação (art. 3º, § 2º):** a CIDE <mark>não incide sobre as receitas de exportação</mark> dos produtos do caput (o gabarito da Q41: inclusive o álcool).
+- **Aerossol (art. 3º, § 3º, fora do PDF):** propano, butano e a mistura deles usados como **propelente de aerossol** não sofrem a CIDE, até o limite autorizado pela ANP.
+- ⚠️ Três armadilhas: o **importador pessoa física** é contribuinte; o **formulador** é só PJ; o **álcool** é fato gerador (a alíquota dele está a zero, mas <mark style="background:rgba(255,0,0,0.25)">a incidência existe</mark>).
+
+> [!quote]- Texto literal: Lei 10.336/2001, arts. 2º e 3º (Planalto, vigente)
+> Art. 2º São contribuintes da Cide o produtor, o formulador e o importador, pessoa física ou jurídica, dos combustíveis líquidos relacionados no art. 3º.
+> Parágrafo único. Para efeitos deste artigo, considera-se formulador de combustível líquido, derivados de petróleo e derivados de gás natural, a pessoa jurídica, conforme definido pela Agência Nacional do Petróleo (ANP) autorizada a exercer, em Plantas de Formulação de Combustíveis, as seguintes atividades: (...)
+> Art. 3º A Cide tem como fatos geradores as operações, realizadas pelos contribuintes referidos no art. 2º, de importação e de comercialização no mercado interno de:
+> I – gasolinas e suas correntes;
+> II - diesel e suas correntes;
+> III – querosene de aviação e outros querosenes;
+> IV - óleos combustíveis (fuel-oil);
+> V - gás liqüefeito de petróleo, inclusive o derivado de gás natural e de nafta; e
+> VI - álcool etílico combustível.
+> (...)
+> § 2º A Cide não incidirá sobre as receitas de exportação, para o exterior, dos produtos relacionados no caput deste artigo.
+
+> [!info]- Ponte
+> - [[#CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)]]: a não incidência na exportação vem da CF (art. 149, § 2º, I) e se repete na lei.
+
+### CIDE-Combustíveis: comercial exportadora (180 dias), desvio de finalidade e conta e ordem (Lei 10.336, arts. 10 a 12)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Isenção à comercial exportadora (art. 10, caput — só pela lei):** são <mark>isentos</mark> da CIDE os produtos do art. 3º vendidos a empresa comercial exportadora (definida pela **ANP**) com o **fim específico de exportação** para o exterior.
+- **Não exportação em 180 dias (art. 10, §§ 1º a 3º):** se a comercial exportadora não exportar em <mark>180 dias contados da aquisição</mark>, fica obrigada a pagar a CIDE sobre o não exportado até o **10º dia subsequente** ao vencimento do prazo, com **multa de mora** (Lei 9.430, art. 61, caput e § 2º) e **Selic** contadas desde o <mark>1º dia do mês subsequente ao da aquisição</mark> (+ 1% no mês do pagamento).
+- **Alteração de destinação / revenda no mercado interno (art. 10, §§ 4º e 5º):** se alterar a destinação, paga a CIDE objeto da isenção até o **último dia útil da primeira quinzena do mês subsequente ao da revenda no mercado interno**, com a mesma multa de mora e Selic calculadas desde o **1º dia do mês subsequente ao da aquisição**.
+- **Importação por conta e ordem (arts. 11 e 12):** o **adquirente** da mercadoria estrangeira é <mark>responsável solidário</mark> pela CIDE (art. 11) e responde pela infração **conjunta ou isoladamente** (art. 12).
+
+| Hipótese (art. 10) | Prazo de pagamento | Termo inicial da multa de mora e da Selic |
+| --- | --- | --- |
+| Não exportou em **180 dias** (§§ 1º–3º) | até o **10º dia subsequente** ao fim dos 180 dias | 1º dia do mês seguinte ao da **aquisição** |
+| **Alterou a destinação** / revendeu no mercado interno (§§ 4º–5º) | até o **último dia útil da 1ª quinzena** do mês seguinte à revenda | 1º dia do mês seguinte ao da **aquisição** |
+
+> [!quote]- Texto literal: Lei 10.336/2001, arts. 10 a 12 (Planalto, vigente)
+> Art. 10. São isentos da Cide os produtos, referidos no art. 3o, vendidos a empresa comercial exportadora, conforme definida pela ANP, com o fim específico de exportação para o exterior.
+> § 1o A empresa comercial exportadora que no prazo de 180 (cento e oitenta) dias, contado da data de aquisição, não houver efetuado a exportação dos produtos para o exterior, fica obrigada ao pagamento da Cide de que trata esta Lei, relativamente aos produtos adquiridos e não exportados.
+> § 2o Na hipótese do § 1o, o valor a ser pago será determinado mediante a aplicação das alíquotas específicas aos produtos adquiridos e não exportados.
+> § 3o O pagamento do valor referido no § 2o deverá ser efetuado até o décimo dia subseqüente ao do vencimento do prazo estabelecido para a empresa comercial exportadora efetivar a exportação, acrescido de:
+> I – multa de mora, apurada na forma do caput e do § 2o do art. 61 da Lei no 9.430, de 27 de dezembro de 1996, calculada a partir do primeiro dia do mês subseqüente ao de aquisição dos produtos; e
+> II – juros equivalentes à taxa referencial do Sistema Especial de Liquidação e Custódia - Selic, para títulos federais, acumulada mensalmente, calculados a partir do primeiro dia do mês subseqüente ao de aquisição dos produtos, até o último dia do mês anterior ao do pagamento, e de 1% (um por cento) no mês do pagamento.
+> § 4o A empresa comercial exportadora que alterar a destinação do produto adquirido com o fim específico de exportação, ficará sujeita ao pagamento da Cide objeto da isenção na aquisição.
+> § 5o O pagamento do valor referido no § 4o deverá ser efetuado até o último dia útil da primeira quinzena do mês subseqüente ao de ocorrência da revenda no mercado interno, acrescido de:
+> I – multa de mora, apurada na forma do caput e do § 2o do art. 61 da Lei no 9.430, de 1996, calculada a partir do primeiro dia do mês subseqüente ao de aquisição do produto pela empresa comercial exportadora; e
+> II – juros equivalentes à taxa referencial do Sistema Especial de Liquidação e Custódia - Selic, para títulos federais, acumulada mensalmente, calculados a partir do primeiro dia do mês subseqüente ao de aquisição dos produtos pela empresa comercial exportadora, até o último dia do mês anterior ao do pagamento, e de 1% (um por cento) no mês do pagamento.
+> Art. 11. É responsável solidário pela Cide o adquirente de mercadoria de procedência estrangeira, no caso de importação realizada por sua conta e ordem, por intermédio de pessoa jurídica importadora.
+> Art. 12. Respondem pela infração, conjunta ou isoladamente, relativamente à Cide, o adquirente de mercadoria de procedência estrangeira, no caso de importação realizada por sua conta e ordem, por intermédio de pessoa jurídica importadora.
+
+> [!tip]- Lupa: os dois prazos de pagamento e o termo inicial único do art. 10
+> **A ideia em uma frase:** o prazo para recolher muda conforme o motivo da perda da isenção, mas os acréscimos sempre retroagem ao mês seguinte ao da compra.
+> **O passo a passo:** (1) produtor vende com isenção à comercial exportadora em 10/01; (2) se passaram 180 dias sem exportar, ela tem até o **10º dia** após o vencimento dos 180 dias para recolher; (3) se ela revendeu no mercado interno em 20/03, recolhe até o **último dia útil da 1ª quinzena de abril**; (4) em ambos os casos, multa de mora e Selic correm desde **1º/02** (1º dia do mês seguinte à aquisição), com 1% no mês do pagamento (*exemplo ilustrativo (sem lastro)*).
+> **O erro clássico:** contar juros e multa só a partir do fim dos 180 dias ou da revenda, ou trocar os dois vencimentos entre si.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#CIDE-Combustíveis na importação (CF, art. 177, § 4º; RA, arts. 299 a 304)]]: o RA, art. 301, reproduz a solidariedade do art. 11.
+> - [[P2 - Legislação Aduaneira#Importação por conta e ordem × por encomenda]]: o regime aduaneiro geral da conta e ordem.
+
+### CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Base de cálculo (art. 4º, p. 6):** a <mark>unidade de medida</mark> adotada na lei (m³ ou tonelada), na importação e na comercialização. Por isso as alíquotas são **específicas** (reais por unidade), não percentuais.
+- **Alíquotas da lei (art. 5º):** gasolina **R$ 860/m³**; diesel **R$ 390/m³**; querosene de aviação e outros querosenes **R$ 92,10/m³**; óleos combustíveis (alto e baixo teor de enxofre) **R$ 40,90/t**; GLP **R$ 250/t**; álcool **R$ 37,20/m³** (o inciso VIII aparece no Planalto marcado "sem eficácia"). O PDF (p. 6) diz que não é preciso decorar esses valores.
+- **Redução e restabelecimento (art. 9º):** o Executivo pode reduzir a alíquota de cada produto e <mark>restabelecê-la até o valor do art. 5º</mark>.
+- **Alíquotas em vigor (Decreto 5.060/2004, art. 1º, p. 8):** **gasolina R$ 100/m³** (redação do Decreto 13.134/2026); **zero** para querosenes, óleos combustíveis, GLP, álcool e diesel (Decretos 8.395/2015 e 9.391/2018).
+- ⚠️ **Fora do PDF:** o art. 1º-A do Decreto 5.060 (prazo prorrogado pelo Decreto 13.200/2026) zera a CIDE da gasolina <mark>de 10/10/2026 a 31/12/2026</mark>. Passado esse prazo, sem novo decreto, volta a R$ 100/m³. Conferir antes da prova.
+- ⚠️ **CIDE-Digital, tributo novo (EC 143/2026; Lei 15.588/2026, arts. 1º a 13; fora do PDF):** alíquota de <mark>5%</mark> sobre a receita bruta mensal de serviços digitais (publicidade e atenção digital, intermediação e exploração de dados). Só alcança grupo com receita global de **€ 750 milhões** ou mais **e** ao menos **R$ 100 milhões** de receita digital ligada ao Brasil. Efeitos a partir de **1º/4/2027** (art. 40, I): na data da prova a lei já existe, mas ainda não se cobra.
+
+> [!quote]- Texto literal: Lei 10.336, arts. 4º, 5º, I e II, e 9º; Decreto 5.060/2004, arts. 1º e 1º-A (Planalto, vigente)
+> **Lei 10.336, art. 4º** A base de cálculo da Cide é a unidade de medida adotada nesta Lei para os produtos de que trata o art. 3º, na importação e na comercialização no mercado interno.
+> **Art. 5º** A Cide terá, na importação e na comercialização no mercado interno, as seguintes alíquotas específicas: (Redação dada pela Lei nº 10.636, de 2002)
+> I – gasolina, R$ 860,00 por m³;
+> II – diesel, R$ 390,00 por m³;
+> (...)
+> **Art. 9º** O Poder Executivo poderá reduzir as alíquotas específicas de cada produto, bem assim restabelecê-las até o valor fixado no art. 5º.
+>
+> **Decreto 5.060, art. 1º** As alíquotas específicas (...) previstas no art. 5º da Lei nº 10.336, de 19 de dezembro de 2001, ficam reduzidas para: (Redação dada pelo Decreto nº 8.395, de 2015)
+> I - R$ 100,00 (cem reais) por metro cúbico de gasolinas e suas correntes, observado o disposto no art. 1º-A; e (Redação dada pelo Decreto nº 13.134, de 2026)
+> Parágrafo único. Ficam reduzidas a zero as alíquotas de que trata o caput para os seguintes produtos: I - querosene de aviação; II - demais querosenes; III - óleos combustíveis com alto teor de enxofre; IV - óleos combustíveis com baixo teor de enxofre; V - gás liquefeito de petróleo, inclusive o derivado de gás natural e de nafta; VI - álcool etílico combustível; e VII - óleo diesel e suas correntes.
+> **Art. 1º-A** A partir de 10 de outubro de 2026 até 9 de dezembro de 2026, fica reduzida a zero a alíquota específica da Cide para as gasolinas e suas correntes. (Redação dada pelo Decreto nº 13.159, de 2026)
+
+> [!info]- Ponte
+> - [[#CIDE-Combustíveis: base constitucional, princípios e destinação (CF, arts. 149, §§ 2º a 4º, e 177, § 4º; Lei 10.336, art. 1º)]]: a Lupa "reduzir e restabelecer não é aumentar".
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q55 (gab. A · oficial)
+> **Trecho usado:** "a unidade de medida adotada na lei (m³ ou tonelada), na importação e na comercialização"
+> **Como cobrou:** literalidade — Lei 10.336/2001 arts. 4º e 5º: base de cálculo da CIDE-Combustíveis em m³ e tonelada
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q55]]
+
+### CIDE-Combustíveis: correntes de hidrocarbonetos, insumo, dispensa com marcação e nafta petroquímica (Lei 10.336, arts. 5º, §§ 1º a 4º, 8º-A e 14)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Correntes de hidrocarbonetos (art. 5º, §§ 1º e 2º — só pela lei):** as correntes que, pelas características físico-químicas, só possam ser usadas na formulação de **diesel** pagam a alíquota do <mark>diesel</mark> (§ 1º); as demais correntes pagam a alíquota de <mark>gasolinas</mark> (§ 2º).
+- **Dispensa e marcação (art. 5º, §§ 3º e 4º):** o Poder Executivo pode **dispensar** o pagamento da CIDE sobre correntes **não destinadas** à formulação de gasolina ou diesel, podendo exigir **registro especial** de produtor, formulador, importador e adquirente (§ 3º). Esses hidrocarbonetos dispensados são identificados por <mark>marcação</mark>, nos termos da **ANP** (§ 4º).
+- **Dedução como insumo (art. 8º-A, caput e §§ 1º e 2º):** a CIDE paga pelo vendedor — ou pela **PJ importadora** (§ 1º) — sobre hidrocarbonetos líquidos **não destinados** à formulação de gasolina ou diesel pode ser deduzida de **tributos ou contribuições administrados pela RFB** devidos pela PJ adquirente (em regulamento), <mark>somente quando usados como insumo</mark> (§ 2º).
+- **Nafta petroquímica (art. 14, I e II):** destinada à produção ou formulação de gasolina ou diesel segue as alíquotas específicas: **(I)** do **diesel**, se destinada <mark>exclusivamente</mark> a diesel; **(II)** da **gasolina**, se destinada a **diesel ou gasolina** (no Planalto, marcada *Vide LC 214/2025 — produção de efeitos*).
+- ⚠️ **Pegadinha de exclusividade:** tanto nas correntes (art. 5º, §§ 1º e 2º) quanto na nafta (art. 14, I e II), a alíquota menor (diesel) exige destinação **exclusiva** ao diesel; se servir para os dois, cai na alíquota da **gasolina**.
+
+> [!quote]- Texto literal: Lei 10.336/2001, arts. 5º, §§ 1º a 4º, 8º-A e 14 (Planalto, vigente)
+> **Art. 5º** (...)
+> § 1o Aplicam-se às correntes de hidrocarbonetos líquidos que, pelas suas características físico-químicas, possam ser utilizadas exclusivamente para a formulação de diesel, as mesmas alíquotas específicas fixadas para o produto.
+> § 2o Aplicam-se às correntes de hidrocarbonetos líquidos as mesmas alíquotas específicas fixadas para gasolinas. (Redação dada pela Lei nº 10.833, de 2003)
+> § 3o O Poder Executivo poderá dispensar o pagamento da Cide incidente sobre as correntes de hidrocarbonetos líquidos não destinados à formulação de gasolina ou diesel, nos termos e condições que estabelecer, inclusive de registro especial do produtor, formulador, importador e adquirente. (Redação dada pela Lei nº 10.833, de 2003)
+> § 4o Os hidrocarbonetos líquidos de que trata o § 3o serão identificados mediante marcação, nos termos e condições estabelecidos pela ANP. (Redação dada pela Lei nº 10.833, de 2003)
+> 
+> Art. 8o-A. O valor da Cide-Combustíveis pago pelo vendedor de hidrocarbonetos líquidos não destinados à formulação de gasolina ou diesel poderá ser deduzido dos valores devidos pela pessoa jurídica adquirente desses produtos, relativamente a tributos ou contribuições administrados pela Receita Federal do Brasil, nos termos, limites e condições estabelecidos em regulamento. (Redação dada pela Lei nº 11.196, de 2005)
+> § 1o A pessoa jurídica importadora dos produtos de que trata o caput deste artigo não destinados à formulação de gasolina ou diesel poderá deduzir dos valores dos tributos ou contribuições administrados pela Receita Federal do Brasil, nos termos, limites e condições estabelecidos em regulamento, o valor da Cide-Combustíveis pago na importação. (Incluído pela Lei nº 11.196, de 2005)
+> § 2o Aplica-se o disposto neste artigo somente aos hidrocarbonetos líquidos utilizados como insumo pela pessoa jurídica adquirente. (Incluído pela Lei nº 11.196, de 2005)
+> 
+> Art. 14. Aplicam-se à nafta petroquímica destinada à produção ou formulação de gasolina ou diesel as disposições do art. 4o da Lei no 9.718, de 27 de novembro de 1998, e dos arts. 22 e 23 da Lei no 10.865, de 30 de abril de 2004, incidindo as alíquotas específicas: (Redação dada pela Lei nº 11.196, de 2005) (Vide Lei Complementar nº 214, de 2025) Produção de efeitos
+> I - fixadas para o óleo diesel, quando a nafta petroquímica for destinada à produção ou formulação exclusivamente de óleo diesel; ou (Incluído pela Lei nº 11.196, de 2005)
+> II - fixadas para a gasolina, quando a nafta petroquímica for destinada à produção ou formulação de óleo diesel ou gasolina. (Incluído pela Lei nº 11.196, de 2005)
+
+> [!info]- Ponte
+> - [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]]: as alíquotas de gasolina (R$ 860/m³, reduzida a R$ 100/m³) e diesel (R$ 390/m³, reduzida a zero) aplicadas aqui.
+
+### CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Não cumulatividade (art. 7º, p. 6):** a CIDE é **plurifásica** (incide na importação e em cada comercialização). Da CIDE devida na venda no mercado interno se deduz a CIDE <mark>paga na importação</mark> ou **incidente na aquisição** de outro contribuinte, pelo valor global do mês, sem separar por produto.
+- **Dedução de PIS/Cofins (art. 8º, p. 6–7):** a lei permite abater a CIDE paga do PIS/Pasep e da Cofins devidos na comercialização, até limites por produto. O **Decreto 5.060, art. 2º**, <mark>zerou esses limites</mark>: na prática, **não cabe mais** a dedução.
+- ⚠️ **Fora do PDF:** a **LC 214/2025** (art. 542, XV, "a", e art. 544, III) **revoga o art. 8º** a partir de **1º/1/2027**, quando a CBS substitui o PIS e a Cofins.
+- **Receita bruta (art. 5º, § 7º):** a CIDE devida na comercialização <mark>integra a receita bruta do vendedor</mark> (distratora da FGV 2023, Analista: "não integra").
+- **Pagamento (art. 6º, p. 8):** na **importação**, <mark>na data do registro da Declaração de Importação</mark> (hoje a DUIMP); na **comercialização**, apuração **mensal** e pagamento até o **último dia útil da primeira quinzena** do mês seguinte ao fato gerador.
+- **Administração (art. 13):** compete à <mark>Receita Federal</mark> (não à ANP). Segue o PAF do **Decreto 70.235/1972** e, subsidiariamente, a **legislação do imposto de renda** (penalidades e acréscimos).
+
+> [!quote]- Texto literal: Lei 10.336, arts. 5º, § 7º, 6º, 7º e 13 (Planalto, vigente)
+> **Art. 5º, § 7º** A Cide devida na comercialização dos produtos referidos no caput <mark style="background:rgba(255,0,0,0.25)">integra a receita bruta do vendedor</mark>.
+> **Art. 6º** Na hipótese de importação, o pagamento da Cide deve ser efetuado na data do registro da Declaração de Importação.
+> Parágrafo único. No caso de comercialização, no mercado interno, a Cide devida será apurada mensalmente e será paga até o último dia útil da primeira quinzena do mês subseqüente ao de ocorrência do fato gerador.
+> **Art. 7º** Do valor da Cide incidente na comercialização, no mercado interno, dos produtos referidos no art. 5º poderá ser deduzido o valor da Cide:
+> I – pago na importação daqueles produtos;
+> II – incidente quando da aquisição daqueles produtos de outro contribuinte.
+> **Art. 13.** A administração e a fiscalização da Cide compete à Secretaria da Receita Federal.
+> Parágrafo único. A Cide sujeita-se às normas relativas ao processo administrativo fiscal de determinação e exigência de créditos tributários federais e de consulta, previstas no Decreto nº 70.235, de 6 de março de 1972, bem assim, subsidiariamente e no que couber, às disposições da legislação do imposto de renda, especialmente quanto às penalidades e aos demais acréscimos aplicáveis.
+
+> [!info]- Ponte
+> - [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]]: o mesmo Decreto 5.060 que reduz as alíquotas zera a dedução de PIS/Cofins (art. 2º).
+
+### CIDE-Combustíveis: repartição — 29% aos Estados e 7,25% aos Municípios (CF, art. 159, III e § 4º; Lei 10.336, arts. 1º-A e 1º-B)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra da CF (art. 159, III, redação da EC 44/2004, p. 9):** a União entrega <mark>29% aos Estados e ao DF</mark>, na forma da lei, para **infraestrutura de transportes** (art. 177, § 4º, II, "c").
+- **Municípios (CF, art. 159, § 4º; Lei 10.336, art. 1º-B):** <mark>25% da parcela de cada Estado</mark> vão aos seus Municípios, ou seja, **7,25%** do total. A repartição não é autoaplicável: depende de lei.
+- **Critérios entre os Estados (Lei 10.336, art. 1º-A, § 2º, incluído pela Lei 10.866/2004):** **40%** pela malha viária federal e estadual pavimentada (DNIT); **30%** pelo consumo dos combustíveis (ANP); **20%** pela população (IBGE); **10%** em partes iguais. O **TCU** calcula os percentuais.
+- **Entre os Municípios (art. 1º-B, § 1º):** 50% pelos critérios do FPM e 50% pela população, enquanto não vier a lei do art. 159, § 4º.
+- **Base da partilha e DRU (art. 1º-A, caput; STF, ADI 5628):** a arrecadação com adicionais, juros e multas, deduzidos os valores do art. 8º. A parte final do caput mandava deduzir também a parcela da **DRU** (ADCT, art. 76), mas o **STF** julgou a **ADI 5628 parcialmente procedente** (Plenário, Sessão Virtual de 14–21/08/2020, Rel. Min. Alexandre de Moraes; DJe 26/11/2020; <mark>trânsito em julgado em 04/12/2020</mark>), declarando **inconstitucional a parte final do art. 1º-A**: a DRU **não alcança** a repartição federativa constitucional (CF, art. 159, III).
+- ⚠️ **Divergência do PDF:** a p. 9 atribui o "art. 1º-A, § 2º" à Lei 10.866/2004. O artigo é da **Lei 10.336**, com a redação **incluída** pela Lei 10.866.
+
+> [!quote]- Texto literal: CF, art. 159, III; Lei 10.336, arts. 1º-A, caput e § 2º, e 1º-B, caput (Planalto, vigente)
+> **CF, art. 159.** A União entregará: (...) III - do produto da arrecadação da contribuição de intervenção no domínio econômico prevista no art. 177, § 4º, 29% (vinte e nove por cento) para os Estados e o Distrito Federal, distribuídos na forma da lei, observada a destinação a que se refere o inciso II, c, do referido parágrafo. (Redação dada pela Emenda Constitucional nº 44, de 2004)
+>
+> **Lei 10.336, art. 1º-A** A União entregará aos Estados e ao Distrito Federal, para ser aplicado, obrigatoriamente, no financiamento de programas de infra-estrutura de transportes, o percentual a que se refere o art. 159, III, da Constituição Federal, calculado sobre a arrecadação da contribuição prevista no art. 1º desta Lei, inclusive os respectivos adicionais, juros e multas moratórias cobrados, administrativa ou judicialmente, deduzidos os valores previstos no art. 8º desta Lei e a parcela desvinculada nos termos do art. 76 do Ato das Disposições Constitucionais Transitórias. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> (...)
+> § 2º A distribuição a que se refere o § 1º deste artigo observará os seguintes critérios:
+> I – 40% (quarenta por cento) proporcionalmente à extensão da malha viária federal e estadual pavimentada existente em cada Estado e no Distrito Federal, conforme estatísticas elaboradas pelo Departamento Nacional de Infra-Estrutura de Transportes - DNIT;
+> II – 30% (trinta por cento) proporcionalmente ao consumo, em cada Estado e no Distrito Federal, dos combustíveis a que a Cide se aplica, conforme estatísticas elaboradas pela Agência Nacional do Petróleo - ANP;
+> III – 20% (vinte por cento) proporcionalmente à população, conforme apurada pela Fundação Instituto Brasileiro de Geografia e Estatística - IBGE;
+> IV – 10% (dez por cento) distribuídos em parcelas iguais entre os Estados e o Distrito Federal.
+> **Art. 1º-B** Do montante dos recursos que cabe a cada Estado, com base no caput do art. 1º-A desta Lei, 25% (vinte e cinco por cento) serão destinados aos seus Municípios para serem aplicados no financiamento de programas de infra-estrutura de transportes. (Incluído pela Lei nº 10.866, de 2004)
+
+> [!tip]- Lupa: de onde sai o 7,25%
+> **A ideia em uma frase:** o Município recebe um quarto do que o Estado recebeu.
+> **O passo a passo:** (1) 100 de arrecadação; (2) 29 vão aos Estados e DF; (3) 25% de 29 = 7,25 vão aos Municípios; (4) o Estado fica com 21,75. Para o Município, o dinheiro é **receita de transferência**, não receita tributária própria (VUNESP 2023, Bady Bassit).
+> **O erro clássico:** dar 25% do total aos Municípios, ou esquecer que a CIDE-Combustíveis é a única contribuição cuja arrecadação a CF reparte (PDF, p. 9).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Repartição: IRRF, ICMS (EC 108/2020), FPM e não repartidos]]: o quadro geral da repartição de receitas (arts. 157 a 159).
+
+### CIDE-Combustíveis: repasse trimestral, cronograma do TCU, programa de trabalho e frota rodante (Lei 10.336, arts. 1º-A e 1º-B)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Repasse (art. 1º-A, § 1º — só pela lei):** entregue pela União aos Estados e DF <mark>trimestralmente</mark>, até o **8º dia útil** do mês subsequente ao encerramento de cada trimestre, em **conta vinculada** no Banco do Brasil (ou outra instituição indicada pelo Executivo federal).
+- **Cronograma do TCU (art. 1º-A, § 4º):** **(I)** até o último dia útil de **janeiro**, DNIT, ANP e IBGE enviam os dados ao TCU; **(II)** até **15 de fevereiro**, o TCU publica os percentuais individuais; **(III)** até o último dia útil de **março**, o TCU republica após recursos dos Estados/DF (§§ 5º–6º).
+- **Programa de trabalho e controle (art. 1º-A, §§ 7º a 15):** Estados/DF enviam programa de trabalho ao Ministério dos Transportes até o último dia útil de **outubro** (§ 7º); o Ministério publica no DOU até o último dia útil do ano (§ 8º, I) e alterações em até 15 dias (§ 8º, II). É <mark>vedada alteração para convalidar ato já praticado</mark> em desacordo (§ 9º). Saques exigem previsão na **LOA** estadual/distrital (§ 10); descumprimento permite ao Executivo federal **suspender saques** da conta vinculada até regularização (§ 13). Relatório de execução até o último dia útil de **fevereiro** (§ 11).
+- **Infraestrutura fixa ou rodante (art. 1º-A, § 16, redação Lei 14.440/2022):** os programas de infraestrutura de transportes abrangem projetos de <mark>infraestrutura fixa ou rodante, incluídos os de renovação de frota circulante</mark>.
+- **Municípios (art. 1º-B, §§ 1º a 5º):** percentuais calculados pelo **TCU** (§ 2º); saques condicionados à inclusão na **LOA municipal** (§ 4º); aplicam-se os §§ 14 e 15 do art. 1º-A (§ 5º). *(Na ADI 5628, transitada em julgado em 04/12/2020, o STF declarou inconstitucional apenas a parte final do caput do art. 1º-A, quanto à dedução da DRU; os parágrafos do art. 1º-A permanecem válidos.)*
+
+> [!quote]- Texto literal: Lei 10.336/2001, art. 1º-A, §§ 1º, 4º, 9º, 10, 13 e 16, e art. 1º-B, §§ 1º e 2º (Planalto, vigente)
+> **Art. 1º-A** (...)
+> § 1o Os recursos serão distribuídos pela União aos Estados e ao Distrito Federal, trimestralmente, até o 8o (oitavo) dia útil do mês subseqüente ao do encerramento de cada trimestre, mediante crédito em conta vinculada aberta para essa finalidade no Banco do Brasil S.A. ou em outra instituição financeira que venha a ser indicada pelo Poder Executivo federal. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> § 4o A partir do exercício de 2005, os percentuais individuais de participação dos Estados e do Distrito Federal serão calculados pelo Tribunal de Contas da União na forma do § 2o deste artigo, com base nas estatísticas referentes ao ano imediatamente anterior, observado o seguinte cronograma: (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> I – até o último dia útil de janeiro, os órgãos indicados nos incisos I a III do § 2o deste artigo enviarão as informações necessárias ao Tribunal de Contas da União; (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> II – até 15 de fevereiro, o Tribunal de Contas da União publicará os percentuais individuais de que trata o caput deste parágrafo; (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> III – até o último dia útil de março, o Tribunal de Contas da União republicará os percentuais com as eventuais alterações decorrentes da aceitação do recurso a que se refere o § 5o deste artigo. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> § 9o É vedada a alteração que implique convalidação de ato já praticado em desacordo com o programa de trabalho vigente. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> § 10. Os saques das contas vinculadas referidas no § 1o deste artigo ficam condicionados à inclusão das receitas e à previsão das despesas na lei orçamentária estadual ou do Distrito Federal e limitados ao pagamento das despesas constantes dos programas de trabalho referidos no § 7o deste artigo. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> § 13. No caso de descumprimento do programa de trabalho a que se refere o § 7o deste artigo, o Poder Executivo federal poderá determinar à instituição financeira referida no § 1o deste artigo a suspensão do saque dos valores da conta vinculada da respectiva unidade da federação até a regularização da pendência. (Incluído pela Lei nº 10.866, de 2004) (Vide ADIN 5628)
+> § 16. Os programas de infraestrutura de que tratam o caput deste artigo e o inciso III do § 1º do art. 1º desta Lei compreenderão projetos de infraestrutura fixa ou rodante, incluídos os de renovação de frota circulante. (Redação dada pela Lei nº 14.440, de 2022)
+> 
+> **Art. 1º-B** (...)
+> § 1o Enquanto não for sancionada a lei federal a que se refere o art. 159, § 4o, da Constituição Federal, a distribuição entre os Municípios observará os seguintes critérios: (Incluído pela Lei nº 10.866, de 2004)
+> I – 50% (cinqüenta por cento) proporcionalmente aos mesmos critérios previstos na regulamentação da distribuição dos recursos do Fundo de que tratam os arts. 159, I, b, e 161, II, da Constituição Federal; e (Incluído pela Lei nº 10.866, de 2004)
+> II – 50% (cinqüenta por cento) proporcionalmente à população, conforme apurada pela Fundação Instituto Brasileiro de Geografia e Estatística – IBGE. (Incluído pela Lei nº 10.866, de 2004)
+> § 2o Os percentuais individuais de participação dos Municípios serão calculados pelo Tribunal de Contas da União na forma do § 1o deste artigo, observado, no que couber, o disposto nos §§ 4o, 5o e 6o do art. 1o-A desta Lei. (Incluído pela Lei nº 10.866, de 2004)
+
+> [!info]- Ponte
+> - [[#CIDE-Combustíveis: repartição — 29% aos Estados e 7,25% aos Municípios (CF, art. 159, III e § 4º; Lei 10.336, arts. 1º-A e 1º-B)]]: os percentuais (29% / 7,25%) e os quatro critérios (40/30/20/10).
+
+### CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Por que está aqui:** o PDF 15 não tem teoria dela, mas a FGV a cobrou no Analista da RFB 2023 e no TCE-ES 2022 (questões das p. 16–27).
+- **Contribuinte (art. 2º, caput):** a <mark>pessoa jurídica</mark> detentora de licença de uso ou adquirente de conhecimentos tecnológicos, e a signatária de contratos de **transferência de tecnologia** com residentes ou domiciliados no **exterior**.
+- **Transferência de tecnologia (§ 1º):** exploração de **patentes**, uso de **marcas**, fornecimento de tecnologia e assistência técnica.
+- **Software (§ 1º-A):** <mark>não incide</mark> sobre a licença de uso ou a comercialização de programa de computador, <mark class="prova" style="background:rgba(0,170,170,0.28)">**salvo** quando houver transferência da tecnologia</mark>.
+- **Ampliação de 2002 (§ 2º):** também devem a contribuição a PJ que contrata **serviços técnicos e de assistência administrativa** de residente no exterior e a que paga, credita, entrega, emprega ou remete **royalties, a qualquer título**, ao exterior. Na assistência administrativa entra também o **IRRF de 15%** (art. 2º-A): ver [[#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]].
+- **Base, alíquota e prazo (§§ 3º a 5º):** os valores pagos, creditados, entregues, empregados ou remetidos **a cada mês**; alíquota de <mark>10%</mark>; pagamento até o **último dia útil da quinzena seguinte** ao mês do fato gerador.
+- **Exceção (§ 6º):** não se aplica quando o contratante é **órgão ou entidade pública** (administração direta, autárquica e fundacional) e o contratado é instituição de ensino ou pesquisa no exterior que oferece **curso ou treinamento a servidores**.
+- **Administração e destino (arts. 3º e 4º):** a **Receita Federal** administra; PAF do Decreto 70.235 e, subsidiariamente, a <mark>legislação do imposto de renda</mark>. O dinheiro vai para o **FNDCT**.
+- ⚠️ Distratoras da FGV: "pessoa física"; "autarquia municipal que paga curso no exterior" (fora, § 6º); "administrada pela FINEP"; "aplica-se subsidiariamente a legislação da CIDE-Combustíveis" (é a do IR).
+
+> [!quote]- Texto literal: Lei 10.168/2000, art. 2º, caput e §§ 1º a 6º, e art. 3º (Planalto, vigente)
+> Art. 2º Para fins de atendimento ao Programa de que trata o artigo anterior, fica instituída contribuição de intervenção no domínio econômico, <mark style="background:rgba(255,0,0,0.25)">devida pela pessoa jurídica</mark> detentora de licença de uso ou adquirente de conhecimentos tecnológicos, bem como aquela signatária de contratos que impliquem transferência de tecnologia, firmados com residentes ou domiciliados no exterior.
+> § 1º Consideram-se, para fins desta Lei, contratos de transferência de tecnologia os relativos à <mark style="background:rgba(255,0,0,0.25)">exploração de patentes ou de uso de marcas</mark> e os de fornecimento de tecnologia e prestação de assistência técnica.
+> § 1º-A. A contribuição de que trata este artigo não incide sobre a remuneração pela licença de uso ou de direitos de comercialização ou distribuição de programa de computador, <mark style="background:rgba(255,0,0,0.25)">salvo quando envolverem a transferência da correspondente tecnologia</mark>. (Incluído pela Lei nº 11.452, de 2007)
+> § 2º A partir de 1º de janeiro de 2002, a contribuição de que trata o caput deste artigo passa a ser devida também pelas pessoas jurídicas signatárias de contratos que tenham por objeto serviços técnicos e de assistência administrativa e semelhantes a serem prestados por residentes ou domiciliados no exterior, bem assim pelas pessoas jurídicas que pagarem, creditarem, entregarem, empregarem ou remeterem royalties, a qualquer título, a beneficiários residentes ou domiciliados no exterior. (Redação da pela Lei nº 10.332, de 2001)
+> § 3º A contribuição incidirá sobre os valores pagos, creditados, entregues, empregados ou remetidos, a cada mês, a residentes ou domiciliados no exterior, a título de remuneração decorrente das obrigações indicadas no caput e no § 2º deste artigo.
+> § 4º A alíquota da contribuição será de 10% (dez por cento).
+> § 5º O pagamento da contribuição será efetuado até o último dia útil da quinzena subseqüente ao mês de ocorrência do fato gerador.
+> § 6º Não se aplica a Contribuição de que trata o caput quando o contratante for órgão ou entidade da administração direta, autárquica e fundacional da União, dos Estados, do Distrito Federal e dos Municípios, e o contratado for instituição de ensino ou pesquisa situada no exterior, para o oferecimento de curso ou atividade de treinamento ou qualificação profissional a servidores civis ou militares do respectivo ente estatal, órgão ou entidade. (Incluído pela Lei nº 12.402, de 2011)
+> Art. 3º Compete à Secretaria da Receita Federal a administração e a fiscalização da contribuição de que trata esta Lei.
+> Parágrafo único. A contribuição de que trata esta Lei sujeita-se às normas relativas ao processo administrativo fiscal (...), previstas no Decreto nº 70.235, de 6 de março de 1972, e alterações posteriores, bem como, subsidiariamente e no que couber, às disposições da legislação do imposto de renda, especialmente quanto a penalidades e demais acréscimos aplicáveis.
+
+> [!tip]- Lupa: CIDE-Remessas × CIDE-Combustíveis
+> **A ideia em uma frase:** a Remessas é *ad valorem* (10% do que vai para fora) e só de PJ; a Combustíveis é específica (reais por m³ ou tonelada) e alcança também a PF importadora.
+> **O passo a passo:** (1) há pagamento a residente no exterior? (2) é tecnologia, marca, patente, assistência técnica, serviço técnico ou royalty? (3) se for software, houve transferência da tecnologia? (4) o contratante é ente público pagando curso para servidor? Se sim no (4), não incide.
+> **O erro clássico:** trocar a legislação subsidiária (as duas usam a do **IR**) ou achar que a Remessas é administrada por órgão de ciência e tecnologia (é a RFB; o FNDCT só recebe).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q49 (gab. E · oficial)
+> **Trecho usado:** "Software (§ 1º-A): não incide sobre a licença de uso ou a comercialização… salvo quando houver transferência da tecnologia"
+> **Como cobrou:** exceção — Lei 10.168/2000 art. 2º, § 1º-A: CIDE-Remessas não incide sobre software, salvo transferência de tecnologia
+> **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q49]]
+
+### CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+> [!tip]- Lupa: uma remessa, dois tributos (CIDE-Remessas × IRRF)
+> **A ideia em uma frase:** CIDE e IRRF são tributos diferentes e convivem na mesma remessa; a CIDE só é devida por PJ, e o IRRF é o imposto de renda de quem recebe lá fora, retido aqui.
+>
+> | Remessa ao exterior paga por PJ | CIDE-Remessas (10%, art. 2º, § 4º) | IRRF |
+> | --- | --- | --- |
+> | royalties, marcas, patentes, fornecimento de tecnologia, assistência técnica (caput e § 1º) | incide | a Lei 10.168 não trata |
+> | serviços técnicos (§ 2º) | incide | a Lei 10.168 não trata |
+> | assistência administrativa e semelhantes (§ 2º e art. 2º-A) | incide | **15%** |
+> | software sem transferência de tecnologia (§ 1º-A) | não incide | a Lei 10.168 não trata |
+> | ente público paga curso de servidor a instituição de ensino no exterior (§ 6º e art. 2º-B) | não incide | não incide |
+>
+> **O erro clássico:** achar que, sem tecnologia, a remessa escapa de tudo, ou que a CIDE substitui o IRRF.
+
+- **IRRF reduzido a 15% (art. 2º-A — só pela lei):** reduz para <mark>15%</mark> (desde 1º/1/2002) a alíquota do IRRF sobre remessas ao exterior por **serviços de <mark style="background:rgba(255,0,0,0.25)">assistência administrativa e semelhantes</mark>**. ⚠️ A mesma remessa também paga a **CIDE de 10%** (art. 2º, § 2º): os dois tributos convivem.
+- **Não incidência do IRRF em cursos para servidores (art. 2º-B):** espelho da exceção da CIDE (art. 2º, § 6º) — o IRRF **não incide** sobre remessas ao exterior feitas por órgãos/entidades da administração direta, autárquica e fundacional (União, Estados, DF e Municípios) a instituições de ensino e pesquisa para cursos/treinamento de servidores civis ou militares.
+- **Transita pelo orçamento (art. 4º, caput e §§ 1º e 2º):** <mark style="background:rgba(255,0,0,0.25)">recolhida ao Tesouro Nacional</mark> e destinada ao **FNDCT** em programação específica; o Executivo <mark>inclui os recursos na proposta de LOA</mark> (CF, art. 165, § 5º — cobrado na FGV 2022, TCE-ES, distratora "não transita pelo orçamento").
+- **Piso regional (art. 6º):** no mínimo <mark>30%</mark> do total arrecadado com a CIDE-Remessas deve ser aplicado em fomento à capacitação tecnológica e pesquisa nas regiões **Norte, Nordeste e Centro-Oeste**.
+
+> [!quote]- Texto literal: Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º (Planalto, vigente)
+> Art. 2o-A. Fica reduzida para 15% (quinze por cento), a partir de 1o de janeiro de 2002, a alíquota do imposto de renda na fonte incidente sobre as importâncias pagas, creditadas, entregues, empregadas ou remetidas ao exterior a título de remuneração de serviços de assistência administrativa e semelhantes. (Incluído pela Lei nº 10.332, de 2001)
+> Art. 2o-B. O imposto sobre a renda na fonte não incidirá sobre as importâncias pagas, creditadas, entregues, empregadas ou remetidas ao exterior por órgãos ou entidades da administração direta, autárquica e fundacional da União, dos Estados, do Distrito Federal e dos Municípios, em razão de despesas contratuais com instituições de ensino e pesquisa relacionadas à participação em cursos ou atividades de treinamento ou qualificação profissional de servidores civis ou militares do respectivo ente estatal, órgão ou entidade. (Incluído pela Lei nº 12.402, de 2011) (Produção de efeito)
+> Art. 4o A contribuição de que trata o art. 2o será recolhida ao Tesouro Nacional e destinada ao Fundo Nacional de Desenvolvimento Científico e Tecnológico – FNDCT, criado pelo Decreto-Lei no 719, de 31 de julho de 1969, e restabelecido pela Lei no 8.172, de 18 de janeiro de 1991.
+> § 1o Os recursos destinados ao FNDCT serão alocados em categoria de programação específica e administrados conforme o disposto no regulamento.
+> § 2o Para fins do disposto no § 5o do art. 165 da Constituição Federal, o Poder Executivo incluirá na proposta de lei orçamentária anual os recursos de que trata o caput deste artigo.
+> Art. 6o Do total dos recursos a que se refere o art. 2o, trinta por cento, no mínimo, serão aplicados em programas de fomento à capacitação tecnológica e ao amparo à pesquisa científica e ao desenvolvimento tecnológico nas regiões Norte, Nordeste e Centro-Oeste.
+
+> [!info]- Ponte
+> - [[#CIDE-Remessas: royalties, tecnologia e serviços técnicos do exterior (Lei 10.168/2000, arts. 2º a 4º)]]: contribuinte, fatos geradores, software, alíquota de 10% e a exceção paralela do art. 2º, § 6º.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q41 (gab. D · oficial)
+> **Trecho usado:** [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] (art. 3º, § 2º, e CF, art. 149, § 2º, I: não incide sobre receitas de exportação, inclusive de álcool etílico combustível)
+> **Como cobrou:** literalidade — CIDE-Combustíveis (Lei 10.336/2001); a certa é "(D) Tal CIDE não incide sobre as receitas de exportação, para o exterior, de álcool etílico combustível."
+> **A armadilha:** (A) exclui o importador PF (é contribuinte, art. 2º) → [[#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]]; (B) dá a administração à ANP (é da RFB, art. 13) → [[#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]]; (C) chama as alíquotas de *ad valorem* (são específicas, art. 5º) e (E) nega o restabelecimento por decreto (CF, art. 177, § 4º, I, "b"; Lei 10.336, art. 9º) → [[#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]].
+> **Lastro:** PDF 15, p. 18–19 · Lei 10.336/2001, arts. 2º, 3º, § 2º, 5º, 9º e 13 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q41]]
 
 ## CBS e Imposto Seletivo (itens 8 e 9 do programa da RFB)
 

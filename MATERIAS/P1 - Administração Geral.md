@@ -1469,6 +1469,569 @@ Exemplos (p. 69): NPS (satisfação e lealdade), retenção de clientes, ROI, cr
 > - [[#OKR (Objectives and Key Results)]]: o NPS aparece como key result.
 > - [[#Balanced Scorecard (BSC)]]: os KPIs organizados por perspectiva.
 
+## - Organização
+- [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/6. Organização.pdf` (doutrina citada lá: Chiavenato, Robbins, Djalma Oliveira, Burns e Stalker, Weber, Mintzberg). Redação própria; a página do PDF vai em cada ###.
+
+### Conceito, componentes e sistemas da estrutura
+- [ ] status [dom:: 2] [peso:: 2]
+
+**Organização tem 3 sentidos** (PDF p. 3): a **entidade** (a empresa), a **função administrativa** (o "O" do PODC: dividir o trabalho, agrupar e alocar recursos) e o **resultado** dessa função, que é a estrutura.
+
+**Componentes da função** (Chiavenato, p. 3–4): <mark style="background:#fff88f">tarefas, pessoas, órgãos e relações</mark>. A função passa pelos **3 níveis** (estratégico, tático e operacional): no topo desenha a estrutura global; no meio, o desenho departamental; na base, cargos e tarefas.
+
+**A estrutura organizacional** define como as tarefas são formalmente **divididas, agrupadas e coordenadas** e reúne <mark style="background:#fff88f">4 sistemas: autoridade, responsabilidade, decisão e comunicação</mark> (p. 7).
+
+**Fatores condicionantes da estrutura** (p. 7–8): o fator **humano**; os **objetivos, estratégias e políticas**; a **tecnologia**; e o **ambiente externo**.
+
+> [!info]- Ponte
+> - [[#- Processo organizacional e função administrativa]]: o PODC, onde organizar é a 2ª função (Q40 da RFB 2023).
+> - [[#Elementos da estrutura (Robbins) e especialização]]: os 6 elementos que montam a estrutura.
+
+### Elementos da estrutura (Robbins) e especialização
+- [ ] status [dom:: 2] [peso:: 2]
+
+**Os 6 elementos de Robbins** (PDF p. 9), cada um responde a uma pergunta:
+
+| Elemento | Pergunta que responde |
+| --- | --- |
+| Especialização do trabalho | até onde dividir as atividades em tarefas separadas |
+| Departamentalização | com que critério agrupar as tarefas |
+| Cadeia de comando | a quem cada um se reporta |
+| Amplitude de controle | quantos subordinados um chefe dirige bem |
+| Centralização × descentralização | onde fica a autoridade de decidir |
+| Formalização | quanto há de regras e procedimentos escritos |
+
+**Especialização** (p. 11–12): dividir o trabalho simplifica e padroniza a tarefa, facilita o treino e, pela repetição, aumenta a **eficiência e a produtividade**. Passado certo ponto, a superespecialização gera tédio e cansaço, e a produtividade cai: são as <mark style="background:#fff88f">deseconomias humanas</mark>. Busca-se o ponto ótimo.
+
+- **Vertical**: cria mais **níveis hierárquicos** (mais autoridade em escada).
+- **Horizontal**: cria mais **unidades no mesmo nível**, ou seja, é a **departamentalização**.
+
+> [!tip]- Lupa: vertical × horizontal
+> Vertical cresce "para cima" (mais chefes acima de chefes); horizontal cresce "para os lados" (mais departamentos lado a lado). A departamentalização é sempre a especialização horizontal.
+
+> [!info]- Ponte
+> - [[#Escola Administração Científica]]: Taylor e a divisão do trabalho como fonte de eficiência.
+
+### Departamentalização: tipos, vantagens e desvantagens
+- [ ] status [dom:: 2] [peso:: 2]
+
+**Departamentalização** (PDF p. 12): agrupar atividades **homogêneas** e seus recursos em unidades (departamentos, áreas) para coordenar melhor. Rege-a o **princípio da homogeneidade**. Departamentalização é **um elemento** da estrutura (o "como agrupar"); estrutura é o todo (p. 53).
+
+| Tipo | Agrupa por | Ambiente / nível | Vantagens-chave | Desvantagens-chave |
+| --- | --- | --- | --- | --- |
+| **Funcional** (p. 13–14) | função especializada (produção, finanças, vendas) | **estável**, atividades rotineiras; o tipo **mais usado** | especialização; economia de escala; estabilidade; treino simples | **introversão**; adapta-se mal a mudanças; foco no objetivo do setor; conflito e **má coordenação interdepartamental**; perde a visão do todo |
+| **Produto ou serviço** (p. 17–19) | produto ou linha (unidades semiautônomas) | **mutável**; contraindicada em ambiente estável | responsabilidade fixada no produto; **facilita a coordenação interdepartamental**; flexibilidade; **inovação** (equipes multidisciplinares) | **custo** (duplica recursos); obsolescência técnica dos especialistas; ruim com poucos produtos; insegurança |
+| **Cliente / clientela** (p. 21–22) | tipo de cliente | **extroversão**; em geral nível **operacional** | conhece e atende melhor o cliente | outras atividades viram "acessórias"; sacrifica lucro e produtividade; decisões dependem do cliente |
+| **Processo** (p. 23–24) | fase do processo produtivo (arranjo físico) | quase só nível **operacional**; tecnologia e produto **estáveis** | processo integrado; economia de escala; produtividade; melhor layout | **inflexível** (preso à tecnologia); perde a visão do todo; falha numa fase para tudo |
+| **Projetos** (p. 25–27) | resultado (*output*) temporário e único | estrutura **flexível**; produtos grandes e complexos (prédios, navios) | convergência de esforços; equipes multidisciplinares; prazos; adaptabilidade | **temporalidade** e medo do desemprego; foco só no projeto; altos investimentos |
+| **Territorial / geográfica** (p. 28–29) | local onde o trabalho é feito ou mercado atendido | empresas **dispersas no território** | <mark style="background:#fff88f">adaptação às condições e preferências locais</mark>; decisão mais próxima; resposta rápida | o topo controla pior; duplica instalações; desequilíbrio de poder entre regiões |
+| **Mista / híbrida** (p. 30) | mais de um critério | o tipo **mais frequente** na prática | cada parte com o critério que lhe serve | — |
+| **Matricial / em grade** (p. 31–33) | sobrepõe dois critérios na mesma pessoa (em regra **funcional + projetos**) | intermediária entre funcional e projetos | coordenação lateral; cooperação interdisciplinar; uso ótimo de recursos; flexibilidade | <mark style="background:rgba(255,0,0,0.25)">quebra a unidade de comando</mark> (dupla subordinação): conflito de comando e de papéis, luta de poder, reuniões demais |
+
+⚠️ **Produto: inter × intra** (p. 19). O entendimento que mais cai é que a departamentalização por produto **facilita a coordenação interdepartamental** (entre os departamentos de uma mesma divisão). Há autores que dizem **intradepartamental**: muda só o nome da caixa (divisão com departamentos × departamento com áreas). Se a banca reproduzir um autor, siga o autor.
+
+⚠️ **Processo × territorial.** "Adaptar-se à realidade **local**" é da **territorial**. A por processo é **inflexível** e fica no nível **operacional**, nunca "recomendada para o nível estratégico por sua flexibilidade".
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q42 (gab. D · oficial)
+> **Trecho usado:** a tabela acima (produto: inovação e cooperação em ambiente que muda; funcional: coopera entre especialistas e responde mal à mudança; territorial, e não processo, adapta-se à realidade local).
+> **Como cobrou:** V/F em 3 itens; a certa é "(D) V, V e F". O 3º item troca a territorial pela por processos e ainda a manda para o nível estratégico.
+> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q42]]
+
+> [!tip]- Lupa: qual tipo é qual, pela palavra-chave
+> - **função, especialista, introversão, estável** → funcional
+> - **produto, inovação, duplicação de custo, divisão** → produto
+> - **cliente, extroversão** → clientela
+> - **fase, fluxo, layout, tecnologia fixa** → processo
+> - **temporário, resultado único, equipe se desfaz** → projetos
+> - **região, preferência local, empresa dispersa** → territorial
+> - **dois chefes, unidade de comando quebrada** → matricial
+
+> [!info]- Ponte
+> - [[#- Gestão de Projetos e PMBOK]]: projeto como esforço temporário de resultado único.
+> - [[#Tipos de estrutura organizacional]]: a estrutura matricial e a divisional, que usam esses critérios.
+> - ⚠️ Não confundir com [[P2 - Contabilidade Avançada e de Custos#Departamentalização]]: lá é a divisão da fábrica em centros de custo para ratear custos indiretos.
+
+### Amplitude de controle e cadeia de comando
+- [ ] status [dom:: 2] [peso:: 2]
+
+**Amplitude de controle** (amplitude administrativa ou de comando, PDF p. 37–39): <mark style="background:#fff88f">quantos subordinados um chefe dirige com eficiência e eficácia</mark>. É ela que define **quantos níveis hierárquicos** a empresa terá.
+
+| | Amplitude **maior** | Amplitude **menor** |
+| --- | --- | --- |
+| Formato | estrutura **achatada** (horizontal), poucos níveis | estrutura **alta** (vertical), muitos níveis |
+| Custo | **menor** (menos chefes) | **maior** (mais chefes) |
+| Autonomia | mais **delegação**, mais flexibilidade e agilidade | supervisão próxima, que pode ficar **rígida** |
+| Risco | depois de certo ponto o chefe não dá conta e a eficácia cai | comunicação vertical pior; o topo fica isolado das decisões |
+
+**Cadeia de comando** (p. 9): a linha contínua de autoridade do topo à base; diz **a quem se reporta**. Anda junto da **unidade de comando** (Fayol): cada um responde a **um só chefe**.
+
+> [!tip]- Lupa: a conta da amplitude
+> exemplo ilustrativo (sem lastro): 200 funcionários com amplitude 10 pedem menos camadas de chefia do que 200 com amplitude 5. Amplitude e número de níveis andam em sentidos opostos.
+
+> [!info]- Ponte
+> - [[#Departamentalização: tipos, vantagens e desvantagens]]: a matricial é o caso clássico de quebra da unidade de comando.
+
+### Centralização, descentralização, delegação e desconcentração
+- [ ] status [dom:: 2] [peso:: 2]
+
+**Centralização × descentralização** (PDF p. 40–41) mede **onde está o poder de decidir**.
+
+| | Centralização | Descentralização |
+| --- | --- | --- |
+| Quem decide | a cúpula | o poder é distribuído para os níveis tático e operacional |
+| A favor | decisões **alinhadas** aos objetivos globais; controle mais fácil | decisões **mais rápidas** e com **informação melhor**, ajustadas à realidade **local**; motiva a base; estimula criatividade |
+| Contra | decisor longe dos fatos e com informação pobre; **lentidão**; chefe sobrecarregado | — (exige gestão flexível e estrutura mais horizontal) |
+
+Princípio citado por Chiavenato (p. 44): a autoridade para agir deve ficar **o mais perto possível da cena** da ação. A tendência moderna é descentralizar.
+
+**Delegação** (p. 44) = transferir **autoridade** de um chefe para um subordinado, para uma tarefa. ⚠️ Há divergência:
+- **Chiavenato**: transfere <mark style="background:#fff88f">autoridade e responsabilidade</mark>;
+- **Djalma Oliveira**: transfere só **autoridade**; a responsabilidade não se delega (nem o chefe nem o subordinado se livram dela).
+Se a questão reproduzir um dos autores, siga o autor.
+
+**Desconcentração** (p. 43): separação **física** das atividades em instalações distantes umas das outras. Não é transferência de poder de decidir.
+
+> [!tip]- Lupa: três palavras parecidas
+> - **Descentralização**: o poder de decidir desce na estrutura, de forma estável (é desenho da organização).
+> - **Delegação**: um chefe passa autoridade a um subordinado, para uma tarefa (é ato pessoa a pessoa).
+> - **Desconcentração**: as atividades se espalham fisicamente em lugares diferentes.
+> O quadro comparativo da p. 43 do PDF é imagem; a distinção acima segue as definições citadas na p. 44.
+
+> [!info]- Ponte
+> - ⚠️ No Direito Administrativo as palavras têm outro sentido: [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]] (descentralização = outra pessoa jurídica; desconcentração = órgãos dentro da mesma pessoa).
+> - [[P1 - Direito Administrativo#Competência, delegação e avocação (arts. 11 a 17)]]: a delegação na Lei 9.784/99.
+> - [[#Amplitude de controle e cadeia de comando]]: a estrutura achatada favorece a delegação.
+
+### Formalização, organograma e organização formal × informal
+- [ ] status [dom:: 2] [peso:: 2]
+
+**Formalização** (PDF p. 52): o grau em que tarefas e comportamentos estão **padronizados em regras e manuais**. <mark style="background:#fff88f">Mais formalização, mais padronização e menos autonomia</mark> do funcionário.
+
+**Estrutura × departamentalização** (p. 53): departamentalização é só o agrupamento (configuração **horizontal**); a estrutura abrange também cadeia de comando, amplitude, formalização e centralização (configuração vertical e horizontal). ⚠️ Banca às vezes chama de "departamentalização" o que é tipo de estrutura (ex.: matricial).
+
+**Organograma** (p. 53): gráfico da **estrutura formal**: cargos, órgãos, hierarquia e relações de subordinação. A organização informal **não aparece** nele.
+
+| | Formal | Informal |
+| --- | --- | --- |
+| Base | racionalidade, normas, regulamentos | espontaneidade, afinidade, relações pessoais e status |
+| Origem | criada de propósito para os objetivos | surge naturalmente, sem objetivo claro |
+| Onde se vê | organograma e manuais | não está no organograma; transcende horário, local e regras |
+
+Hoje se valoriza a informal: a comunicação corre mais rápido e o funcionário participa e se motiva mais (p. 54).
+
+> [!info]- Ponte
+> - [[#- Clima e cultura organizacional]]: os grupos informais e a cultura.
+> - [[#Elementos da estrutura (Robbins) e especialização]]: a formalização é o 6º elemento.
+
+### Diferenciação, integração e modelos mecanicista × orgânico
+- [ ] status [dom:: 2] [peso:: 2]
+
+**Teoria da Contingência** (PDF p. 55): toda organização **se diferencia** (divide-se em subsistemas especializados, cada um olhando a sua fatia do ambiente) e **se integra** (coordena esses subsistemas para responder junto ao ambiente). <mark style="background:#fff88f">É o ambiente que dita quanto de cada uma</mark>; tem mais sucesso quem dosa as duas como o ambiente pede (Lawrence e Lorsch).
+
+**Burns e Stalker** (p. 56):
+
+| | Mecanicista | Orgânica |
+| --- | --- | --- |
+| Ambiente | **estável e previsível** | **dinâmico e imprevisível** (tecnologia e mercado mudando) |
+| Hierarquia | rígida, interação **vertical** chefe–subordinado | flexível, interação **lateral** |
+| Regras | muitas regras e procedimentos formais | poucas regras; tarefas redefinidas pela interação |
+| Decisão | centralizada | descentralizada |
+
+O quadro da p. 56 é imagem; os traços acima saem do texto da p. 56 e das questões comentadas das p. 56–57.
+
+⚠️ Mecanicista em ambiente dinâmico, de forte concorrência e variação tecnológica: **errado** (lá cabe a orgânica).
+
+> [!info]- Ponte
+> - [[#- Teoria do Desenvolvimento Organizacional e Mudança Organizacional;]]: mudança e adaptação ao ambiente.
+> - [[#Configurações de Mintzberg]]: Chiavenato divide as configurações de Mintzberg em desenhos mecanísticos e orgânicos.
+
+### Tipos de estrutura organizacional
+- [ ] status [dom:: 2] [peso:: 2]
+
+**Desenho estrutural** (PDF p. 58): o formato que melhor acomoda estratégia, ambiente, tecnologia, pessoas e tamanho.
+
+| Estrutura | Traço que a banca usa | Prós | Contras |
+| --- | --- | --- | --- |
+| **Simples** (p. 58) | pouca departamentalização, **grande amplitude**, pouca formalização, poder num só dono; 2 ou 3 níveis | simples, flexível, barata, ágil | só serve para empresa pequena |
+| **Linear** ("militar", p. 58–59) | **unidade de comando**, decisão centralizada, comunicação formal e vertical, **pequena amplitude**, pirâmide | simples; responsabilidade clara; boa em ambiente **estável** | rígida; não favorece especialização; sobrecarrega o topo |
+| **Funcional** (Taylor, p. 60–62) | **subordinação múltipla** (um chefe por especialidade), autoridade dividida, comunicação direta | máxima especialização; supervisão técnica; separa planejar de executar | perde-se o todo; conflito entre especialistas; disciplina difícil; ambiente **estável** |
+| **Linha-staff** (p. 64–65) | linear + **assessoria** junto aos gerentes | mantém a unidade de comando e ganha assessoria técnica | — |
+| **Divisional** (Sloan, GM, p. 66–68) | divisões **semiautônomas** por produto, cliente ou região; cada uma é **centro de resultados** | flexibilidade; resposta rápida; decisão relativamente descentralizada | **duplica** gerências e custos; decisões estratégicas ficam no topo |
+| **Matricial** (p. 69–70) | funcional (permanente, vertical) + projetos ou produtos (temporária, horizontal) | especialização + coordenação; evita ociosidade e duplicação | **dupla subordinação** (fere a unidade de comando de Fayol) |
+| **Adhocrática** (Toffler, p. 72) | equipes **temporárias**, autônomas e multidisciplinares; pouca formalização; **ajustamento mútuo** | inovação; flexibilidade em ambiente **instável** | — (é o oposto da burocrática) |
+| **Burocrática** (Weber, p. 74–81) | normas legais, comunicação formal, impessoalidade, hierarquia, mérito, profissionalização | previsível e uniforme; ambiente **estável** | as **disfunções** (abaixo) |
+| **Em rede** (p. 83–84) | núcleo (empresa-mãe) cercado de unidades, parceiros e alianças, cada um centro de lucro | flexível; custo baixo; resposta rápida | — |
+| **Virtual** (p. 85–86) | rede com núcleo quase virtual que **terceiriza** o resto via TIC | flexível; custo muito baixo | **menos controle** sobre partes-chave do negócio |
+| **Sem fronteiras** (p. 86) | elimina fronteiras verticais, horizontais e externas; amplitude "ilimitada"; equipes no lugar de departamentos | — | — |
+| **De equipe** (p. 86) | equipes como meio de coordenação, decisão descentralizada nelas | flexibilidade | exige profissional generalista e especialista ao mesmo tempo |
+
+**Linha × staff** (p. 65): **linha** faz a atividade-fim e tem **autoridade hierárquica**; **staff** faz a atividade-meio, é **consultivo** e tem só autoridade de **conhecimento**. Staff pode existir em qualquer nível.
+
+**Burocracia: características × disfunções** (p. 74–77).
+- **Características** (o tipo ideal de Weber): legalidade das normas; comunicação formal; divisão racional do trabalho; impessoalidade; hierarquia (o poder está no **cargo**); rotinas padronizadas e previsíveis; mérito e competência técnica; separação entre propriedade e administração; profissionalização.
+- **Disfunções** (os problemas que surgiram na prática): excesso de formalismo e de papel; resistência a mudanças; apego às regras, que viram fim em vez de meio; rigidez; decisão pela **categoria** (quem está mais alto decide, saiba ou não); despersonalização; perda da visão do todo; controle de processo e não de resultado; exibição de sinais de autoridade; conflito com o cliente.
+- ⚠️ <mark style="background:rgba(255,0,0,0.25)">Disfunção apresentada como "característica" está errada.</mark> Só pense em disfunção quando a banca falar em "disfunções", "críticas", "problemas" ou "dilemas".
+- Para Maximiano, Weber resume a burocracia em **3 características**: formalidade, impessoalidade e profissionalismo (p. 80). Ele e algumas bancas tratam "organização formal moderna" como sinônimo de burocracia (p. 78–79), com os princípios: divisão do trabalho, especialização, hierarquia, distribuição de autoridade e responsabilidade, amplitude administrativa e racionalismo (p. 81).
+
+> [!tip]- Lupa: linear × funcional × linha-staff
+> - Linear = **um chefe** só, de cima para baixo.
+> - Funcional = **vários chefes**, um por especialidade.
+> - Linha-staff = um chefe só (linha) **com conselheiros** (staff) que opinam mas não mandam.
+
+> [!info]- Ponte
+> - [[P1 - Administração e Governança Pública#Modelos de administração pública: patrimonialista, burocrático, gerencial]]: o modelo burocrático no setor público.
+> - [[#Departamentalização: tipos, vantagens e desvantagens]]: os critérios que a divisional e a matricial usam.
+
+### Configurações de Mintzberg
+- [ ] status [dom:: 2] [peso:: 2]
+
+**As 6 partes básicas** (PDF p. 87–88): **cúpula estratégica**; **linha intermediária** (os "gerentes dos gerentes"); **núcleo operacional** (quem produz); **tecnoestrutura** (analistas que padronizam e planejam, fora da linha de autoridade); **assessoria de apoio** (copa, jurídico, portaria, fora do fluxo operacional); **ideologia** (a cultura, um "halo" em volta de tudo). As 3 primeiras formam a cadeia única de autoridade.
+
+**Os 6 mecanismos de coordenação** (p. 88–89): ajustamento mútuo; supervisão direta; padronização dos **processos**; padronização dos **resultados**; padronização das **habilidades** (padroniza o próprio trabalhador); padronização das **normas** (crenças compartilhadas).
+
+| Configuração | Mecanismo principal | Parte-chave | Ambiente |
+| --- | --- | --- | --- |
+| **Estrutura simples** (empreendedora) | supervisão direta | cúpula estratégica | dinâmico e simples |
+| **Burocracia mecanizada** | padronização dos **processos** | **tecnoestrutura** | estável e simples |
+| **Burocracia profissional** (ex.: hospital) | padronização das **habilidades** | núcleo operacional | estável e **complexo** |
+| **Forma divisionalizada** | padronização dos **resultados** | linha intermediária | mercados diversificados, estável em cada divisão |
+| **Adhocracia** | **ajustamento mútuo** | assessoria de apoio | instável, complexo e dinâmico |
+| **Missionária** (6ª) | padronização das **normas** | **ideologia** | organizações voluntárias, partidos, igrejas |
+
+⚠️ Mintzberg descreve **5** configurações e só no fim do livro sugere a **6ª** (missionária); Chiavenato fala em 5 (p. 90–91). Aceite 5 ou 6, conforme a banca.
+
+> [!tip]- Lupa: amarrar mecanismo e parte-chave
+> Cada configuração "puxa" para a parte que domina o seu mecanismo: quem padroniza processos é a tecnoestrutura (mecanizada); quem chega já padronizado pela formação é o profissional do núcleo (profissional); quem cobra resultado das divisões é a linha intermediária (divisionalizada); quem se ajusta entre si são os especialistas da assessoria (adhocracia).
+
+> [!info]- Ponte
+> - [[#Tipos de estrutura organizacional]]: estrutura simples, adhocrática e burocrática aparecem também lá.
+> - [[#Diferenciação, integração e modelos mecanicista × orgânico]]: Chiavenato agrupa as 5 configurações em desenhos mecanísticos e orgânicos (p. 90).
+
+## - Direção
+- [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/7. Direção Liderança.pdf` (doutrina citada lá: Chiavenato, Robbins, Bass, House, Fiedler, Hersey e Blanchard, Blake e Mouton, Likert). Redação própria; a página do PDF vai em cada ###.
+
+### Função direção, liderança × chefia e bases de poder
+- [ ] status [dom:: 2] [peso:: 2]
+
+**Direção** (PDF p. 5–6): a função que **conduz as pessoas** rumo aos objetivos, por meio de <mark style="background:#fff88f">liderança, motivação e comunicação</mark>. Para Chiavenato, planejar, organizar e controlar são impessoais; a direção é a função **interpessoal**. Ela acontece nos **3 níveis** (presidente → diretores → gerentes → supervisores → executores), sempre pelo mesmo processo.
+
+**Liderança × chefia** (p. 8–9):
+- **Chefe** influencia pela **posição hierárquica** (autoridade formal, regras, poder de mandar).
+- **Líder** influencia pelas **qualidades pessoais** e pela comunicação; é processo **informal**: as pessoas fazem porque querem.
+- ⚠️ O chefe não é necessariamente o líder, e o líder não é necessariamente o chefe. Liderança **pode ser aprendida**.
+
+**Os 4 ângulos da liderança para os humanistas** (Chiavenato, p. 10–11): fenômeno de **influência interpessoal**; processo de **redução da incerteza** do grupo; **relação funcional** entre líder e grupo; processo em função de **líder, liderados e situação** (situacional).
+
+**Tipos de poder** (p. 12–13):
+
+| Poder | Vem de |
+| --- | --- |
+| **Legítimo** | o cargo na hierarquia |
+| **Coercitivo** | a capacidade de punir (medo) |
+| **De recompensa** | a capacidade de premiar (salário, bônus) |
+| **De competência** (perito) | conhecimento e *expertise* |
+| **De referência** (carismático) | identificação e admiração pelo líder |
+| **De informação** | posse de informação estratégica |
+| **Pessoal** | características individuais |
+
+> [!tip]- Lupa: poder do cargo × poder da pessoa
+> Legítimo, coercitivo e de recompensa nascem da **posição** (o chefe tem mesmo sem ser admirado). Competência e referência nascem da **pessoa** (o colega sem cargo pode ter). Banca troca "referência" por "legítimo" quando descreve alguém seguido por admiração.
+
+> [!info]- Ponte
+> - [[#- Processo organizacional e função administrativa]]: direção é o "D" do PODC.
+> - [[#Centralização, descentralização, delegação e desconcentração]]: autoridade formal e delegação.
+
+### Teoria dos traços
+- [ ] status [dom:: 2] [peso:: 2]
+
+**As 3 abordagens da liderança** (PDF p. 15): **traços** (o que o líder **é**), **comportamentais** (o que o líder **faz**) e **situacionais** (como o líder se adapta à situação).
+
+**Traços** (p. 16–17): a mais antiga. O líder **já nasce líder** (líder nato); a liderança não se aprende. Traços estudados: **físicos** (altura, voz), **habilidades** (inteligência, fluência), **personalidade** (autoconfiança, extroversão, controle emocional), **sociais** e **ligados à tarefa** (iniciativa, persistência). Os traços **aumentam a probabilidade** de sucesso, mas **não garantem**.
+
+**Limitações**: traços difíceis de identificar (subjetivos); não há traços universais; ignora os liderados; supõe que o líder é líder em toda situação; prevê quem surge como líder, mas não separa o eficaz do ineficaz. ⚠️ Hoje é **superada**: a liderança pode ser aprendida.
+
+> [!info]- Ponte
+> - [[#Teorias emergentes de liderança]]: a carismática retoma a ideia de traços, mas a maioria dos autores a vê como aprendível.
+
+### Teorias comportamentais (estilos de liderança)
+- [ ] status [dom:: 2] [peso:: 2]
+
+**Ideia** (PDF p. 17): oposto dos traços. A liderança vem do **comportamento**, e comportamento **se aprende**. Ainda buscavam **um estilo ideal** para todas as situações.
+
+**White e Lippitt** (Iowa, com base em Lewin, p. 18–22):
+
+| Estilo | Quem decide | Efeito no grupo |
+| --- | --- | --- |
+| **Autocrático** (ênfase no líder) | o líder, sem delegar; crítica "pessoal" | **maior produtividade** (quantidade), mas frustração, falta de iniciativa; só rende com o líder presente |
+| **Democrático** (ênfase em líder e grupo) | o grupo, com o líder orientando; crítica "objetiva" | **maior satisfação**, boa produtividade e **melhor qualidade** |
+| **Liberal / *laissez-faire*** (ênfase no grupo) | o grupo, com liberdade total; líder só responde quando chamado | nenhuma vantagem: individualismo, baixa produtividade |
+
+Conclusão: **não há um melhor estilo**; na prática o líder usa os três conforme a situação, as pessoas e a tarefa.
+
+**Ohio** (anos 1940, p. 22–23): **estrutura de iniciação** (organizar o trabalho, metas, prazos) × **consideração** (confiança, respeito, apoio).
+
+**Michigan** (teoria bidimensional, p. 23): líder orientado para a **tarefa/produção** (≈ estrutura de iniciação) × orientado para as **pessoas** (≈ consideração).
+
+**Likert, 4 sistemas** (p. 24–26): <mark style="background:#fff88f">1 autoritário-coercitivo → 2 autoritário-benevolente → 3 consultivo → 4 participativo</mark>, do mais fechado ao mais participativo. O quadro com as características de cada sistema é imagem no PDF; confira lá.
+
+**Grid gerencial de Blake e Mouton** (p. 27–31): eixos **preocupação com a produção** × **preocupação com as pessoas**, de 1 a 9 (81 combinações), 5 estilos:
+
+| Coordenada | Estilo |
+| --- | --- |
+| **1.1** | empobrecido / negligente |
+| **1.9** | clube de campo (só pessoas) |
+| **5.5** | meio-termo (equilíbrio morno) |
+| **9.1** | tarefa / autoridade-obediência |
+| **9.9** | **equipe**: o **estilo ideal** |
+
+⚠️ <mark style="background:rgba(255,0,0,0.25)">O ideal de Blake e Mouton é o 9.9, não o 5.5.</mark> E o 1º número é a **produção**, o 2º as **pessoas**.
+
+> [!tip]- Lupa: as duas dimensões que se repetem
+> Ohio (iniciação × consideração), Michigan (tarefa × pessoas), Blake e Mouton (produção × pessoas) e, adiante, Hersey e Blanchard, Fiedler e Reddin olham o mesmo par: **tarefa** e **gente**. O que muda é se há um estilo ideal (comportamentais) ou se depende da situação (contingenciais).
+
+> [!info]- Ponte
+> - [[#Teorias contingenciais (situacionais)]]: quando o "melhor estilo" passa a depender da situação.
+
+### Teorias contingenciais (situacionais)
+- [ ] status [dom:: 2] [peso:: 2]
+
+**Ideia** (PDF p. 33): **não há estilo universal**; cada situação pede um estilo. É a abordagem **mais aceita** hoje.
+
+**Fiedler, contingência** (p. 34–35): o desempenho do grupo depende do **estilo do líder** (tarefa ou relacionamento) e do **controle que a situação dá ao líder**, medido por 3 variáveis: <mark style="background:#fff88f">relação líder-liderados (boa/ruim), estrutura da tarefa (alta/baixa) e poder de posição (forte/fraco)</mark>, que geram 8 situações.
+- Situação **muito favorável ou muito desfavorável** → rende mais o líder **orientado para a tarefa**.
+- Situação **moderada** → rende mais o líder **orientado para relacionamento**.
+- ⚠️ Para Fiedler o estilo do líder é **fixo**: muda-se a situação (ou o líder), não o estilo.
+
+**Fiedler e Garcia, recurso cognitivo** (1986, p. 36): tarefa **complexa** → vale mais a **inteligência**; situação de **alto estresse** → vale mais a **experiência** (a inteligência não faz diferença).
+
+**Caminho-meta de House** (p. 37–38): o líder é **facilitador**: clareia o caminho e remove barreiras para o liderado atingir as metas pessoais e as da organização. 4 estilos:
+
+| Estilo | Quando |
+| --- | --- |
+| **Apoiador** | tarefa estruturada e repetitiva |
+| **Diretivo** | tarefa ambígua ou estressante (redundante para experientes) |
+| **Participativo** | liderados capazes e experientes |
+| **Orientado para resultados** | metas desafiadoras, busca de alto desempenho |
+
+**Hersey e Blanchard, situacional** (p. 38–43): foco nos **liderados**. O estilo depende da **maturidade** (motivação + capacidade) de cada um.
+
+| Maturidade | Motivação / capacidade | Estilo | Tarefa / relacionamento |
+| --- | --- | --- | --- |
+| **M1** | baixa / baixa | **E1 Determinar** (dirigir, narrar) | alta / baixo |
+| **M2** | alta / baixa | **E2 Persuadir** (vender) | alta / alto |
+| **M3** | baixa / alta | **E3 Compartilhar** (participar) | baixa / alto |
+| **M4** | alta / alta | **E4 Delegar** | baixa / baixo |
+
+**Reddin, 3D** (p. 44–45): pessoas × tarefa dão 4 estilos: **integrado** (ambos), **relacionado** (pessoas), **dedicado** (tarefa), **separado** (nenhum).
+
+**Continuum de Tannenbaum e Schmidt** (p. 45–46): o comportamento vai de **centrado no chefe** (usa a autoridade) a **centrado no subordinado** (dá liberdade). A escolha pesa **3 forças**: no **gestor** (valores, confiança nos subordinados), nos **subordinados** (experiência, vontade de assumir responsabilidade) e na **situação** (problema, tempo, cultura da empresa).
+
+> [!tip]- Lupa: Fiedler × Hersey e Blanchard
+> Fiedler: o **líder não muda**; casa-se o líder certo com a situação. Hersey e Blanchard: o **líder muda** de estilo conforme a maturidade de cada liderado. Na maturidade, "M2 motivado mas incapaz" pede persuadir; "M3 capaz mas desmotivado" pede compartilhar.
+
+> [!info]- Ponte
+> - [[#Teorias de processo]]: metas, expectativas e recompensas do lado de quem é liderado.
+> - [[#Teorias comportamentais (estilos de liderança)]]: o mesmo par tarefa × pessoas.
+
+### Teorias emergentes de liderança
+- [ ] status [dom:: 2] [peso:: 2]
+
+**Transacional** (Bass, PDF p. 48): liderança por **troca**: o liderado entrega a meta, o líder dá a **recompensa** (incentivo material). Foco nos objetivos e no esclarecimento de papéis. Abordagens: **recompensa contingente**; **administração por exceção ativa** (monitora e corrige o desvio na hora); **por exceção passiva** (só intervém depois que a meta falhou); **laissez-faire** (abdica de decidir).
+
+**Transformacional** (Bass, p. 48–49): o líder **inspira** os liderados a **transcenderem os próprios interesses**; agente de mudança; dá **empowerment**. Os **4 Is**: **influência idealizada** (visão e missão, respeito); **motivação inspiracional** (altas expectativas comunicadas de forma simples); **estimulação intelectual** (racionalidade, solução cuidadosa de problemas); **consideração individualizada** (orientação personalizada). ⚠️ Vai **além** da carismática.
+
+**Carismática** (Conger e Kanungo, p. 52–53): liderados atribuem ao líder traços "heroicos". Traços: **visão** de um futuro melhor que o *status quo*; **articulação** dessa visão; **risco pessoal**; **sensibilidade** às necessidades dos liderados; **comportamento não convencional**. A maioria dos autores entende que pode ser **aprendida**.
+
+**Autêntica** (p. 53): o líder sabe quem é e age conforme os **próprios valores**; base em **ética e confiança**.
+
+**Servidora** (p. 53): o líder age como **servo** dos liderados: remove barreiras, dá recursos, é humilde.
+
+**Visionária** (p. 54): cria e "vende" uma **visão** de futuro, que motiva e converge esforços.
+
+**LMX, troca líder-liderado** (p. 54–55): pela pressão do tempo, o líder forma um **grupo de dentro** (confiança, privilégios, melhores avaliações, menos rotatividade, mais satisfação) e um **grupo de fora** (relação formal, baseada na autoridade). Os de dentro tendem a se parecer com o líder ou a ser mais competentes.
+
+**Confiança** (Robbins, p. 56–57): expectativa de que o outro não agirá de forma oportunista. Dimensões: **integridade** (a mais crítica), competência, consistência, lealdade e abertura. Tipos: baseada na **intimidação** (medo; frágil), no **conhecimento** (previsibilidade; a mais comum nas organizações) e na **identificação** (conexão emocional; o nível mais alto).
+
+> [!tip]- Lupa: transacional × transformacional
+> Transacional = **"faça a meta e ganhe o bônus"** (troca, controle, exceção). Transformacional = **"vamos mudar isto juntos"** (inspiração, visão, crescimento do liderado). FGV gosta de pôr traço de uma na outra.
+
+> [!info]- Ponte
+> - [[#- Grupos e equipes de trabalho]]: o líder e a equipe.
+> - [[#Teoria dos traços]]: a carismática e os traços.
+
+## - Controle e avaliação
+- [ ] status [dom:: 2] [peso:: 2]
+
+*Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/10. Controle. Indicadores.pdf` (doutrina citada lá: Djalma Oliveira, Chiavenato, Maximiano, Sobral e Peci, Perrow, Josir Gomes). Redação própria; a página do PDF vai em cada ###.
+
+### Conceito, objetivos e características do controle
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Controle (ou avaliação)** (PDF p. 5–6): a função administrativa que **monitora** as atividades, **compara** o resultado obtido com o planejado e **corrige** o rumo para que os objetivos sejam alcançados. Pressupõe o planejamento: sem objetivo definido antes, não há com o que comparar.
+
+- **Djalma Oliveira**: metodologia que, pela comparação com <mark style="background:#fff88f">padrões previamente estabelecidos</mark>, mede e avalia o desempenho para **realimentar** os tomadores de decisão, que corrigem ou reforçam esse desempenho.
+- **Chiavenato**: função que consiste em **medir e corrigir** o desempenho para assegurar que os objetivos e os planos sejam realizados.
+
+**Os 3 objetivos básicos** (p. 7):
+1. assegurar que os resultados e os objetivos planejados sejam alcançados;
+2. **corrigir os desvios negativos** (falhas e erros);
+3. <mark style="background:#fff88f">**reforçar os desvios positivos**</mark> (identificar as boas práticas e repeti-las ou aprimorá-las).
+
+⚠️ "O controle objetiva **exclusivamente** a correção de falhas" está **errado** (CESPE, EBSERH 2018, p. 7): ele também reforça o desempenho bom.
+
+**Características do controle eficaz** (Maximiano e Chiavenato, p. 8–9):
+
+| Característica | O que exige |
+| --- | --- |
+| **Orientação estratégica para resultados** (foco estratégico) | focar as atividades essenciais, que mais trazem resultado |
+| **Compreensão** (inteligibilidade) | linguagem simples, sem relatórios complicados nem estatística enganosa |
+| **Orientação rápida para as exceções** | identificar os desvios depressa, a partir de visão panorâmica |
+| **Flexibilidade** | julgamento individual, adaptável a novas situações |
+| **Autocontrole** | confiabilidade, participação e boa comunicação |
+| **Natureza positiva** | enfatizar desenvolvimento e melhoria; minimizar punição |
+| **Economia** | benefício maior que o custo do controle |
+| **Clareza e objetividade** | imparcial, acurado, "economia de palavras" |
+| **Aceitação** | aceito pelos controlados |
+| **Rapidez** | informação chega depressa a quem decide |
+| **Precisão** | informação precisa para a decisão |
+
+> [!info]- Ponte
+> - [[#- Processo organizacional e função administrativa]]: controle é o "C" do PODC; a Q40 da RFB 2023 (FGV) define o controle como "definir padrões, monitorar e avaliar desempenho".
+> - [[#Construção de indicadores: etapas, variáveis e mitos]]: o mito da medição absoluta repete a característica do foco estratégico.
+
+### Etapas do processo de controle
+- [ ] status [dom:: 0] [peso:: 2]
+
+**As 4 etapas** (PDF p. 10–11):
+
+| Etapa | O que acontece |
+| --- | --- |
+| **1. Definição dos objetivos** (padrões de desempenho) | fixa o resultado esperado |
+| **2. Monitoramento / medição / avaliação** | coleta informação sobre o desempenho **atual** (real) |
+| **3. Comparação** | confronta o desempenho atual com o padrão |
+| **4. Correção / realimentação / feedback** | corrige os desvios negativos e reforça os positivos |
+
+> [!tip]- Lupa: as 4 etapas
+> **A ideia:** sem padrão não há medida que signifique algo; sem comparação a medida não vira decisão; sem correção o controle é só registro.
+> **Passo a passo** (exemplo do PDF, p. 11): o concurseiro fixa a meta de 80 acertos em 100 (padrão) → faz um simulado (medição) → acerta 50 e confronta com os 80 (comparação) → aumenta as horas de estudo e as revisões (correção).
+> **Erro clássico:** alternativas com etapas inventadas ("ajuste dos instrumentos", "identificação da situação-problema") ou fora de ordem. Na AOCP (MP-BA 2013, p. 11–12), a certa era: parâmetros → medição do desempenho real → comparação → medidas corretivas, "ajustando o desempenho **ou os parâmetros**".
+
+> [!info]- Ponte
+> - [[#- Processo organizacional e função administrativa]]: o resumo do capítulo já lista as 4 etapas sob "Controlar".
+> - [[#Conceito, finalidades e componentes do indicador]]: padrão de comparação e meta são componentes do indicador.
+
+### Controle por nível: estratégico, tático e operacional
+- [ ] status [dom:: 0] [peso:: 2]
+
+Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p. 12–17):
+
+| | **Estratégico** (organizacional, institucional) | **Tático** | **Operacional** |
+| --- | --- | --- | --- |
+| Liga-se a | planejamento estratégico | planejamento tático | planejamento operacional |
+| Avalia | a organização **como um todo**, com informação interna e externa (forte orientação **externa**) | **unidades** (departamentos, áreas, divisões); a "articulação interna" | **tarefas e atividades** específicas; eficiência e consumo de recursos |
+| Conteúdo | genérico e sintético | menos genérico, mais detalhado | o mais detalhado e analítico |
+| Prazo | longo | médio | curto |
+| Exemplos | balanço contábil, relatórios financeiros, satisfação dos usuários, retorno sobre o investimento | controle orçamentário, contabilidade de custos | inventário de estoque, controle de qualidade, *just-in-time* |
+
+⚠️ **Controle orçamentário** (p. 15): <mark style="background:rgba(255,0,0,0.25)">**Chiavenato** o põe no controle **tático**</mark> (embora diga que orçamento é planejamento operacional); **Sobral e Peci**, no **operacional**. Aceite os dois conforme o contexto. O CESPE (TCE-PA 2016) deu como certo o orçamentário "nos níveis intermediários" como tático.
+
+> [!tip]- Lupa: qual nível é esse?
+> **A ideia:** pergunte **o que está sendo avaliado**. Organização inteira ou missão → estratégico; uma área → tático; uma tarefa ou processo de uma pessoa ou grupo → operacional.
+> **Passo a passo** (FGV, CM Salvador 2017, p. 16–17): "No nível tático, o foco do controle está..." → certa: **desempenho de unidades ou áreas**. As outras alternativas eram os outros níveis: capacidade de inovação, grau de realização da missão e desempenho financeiro global (estratégico); atividades e processos atribuídos a pessoas ou grupos (operacional).
+> **Erro clássico:** atribuir ao tático o que é "institucional" ou "a empresa em sua totalidade" (AOCP, FUNPAPA 2018, p. 17–18: assertiva errada).
+
+> [!info]- Ponte
+> - [[#Vantagens, etapas e níveis do planejamento]]: os três níveis do planejamento que o controle espelha.
+> - [[#Tipos de indicadores]]: indicadores estratégicos, táticos e operacionais seguem a mesma divisão.
+
+### Controle por momento: preventivo, simultâneo e posterior
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Quanto ao momento** (PDF p. 18–19):
+
+| Tipo | Sinônimos | Quando | Foco | Postura |
+| --- | --- | --- | --- | --- |
+| **Preventivo** | preliminar, pré-ação, avaliação diagnóstica, *ex ante*, pré-controle | **antes** da atividade | <mark style="background:#fff88f">**insumos**</mark> (recursos, máquinas, matéria-prima) | proativo: evita o problema |
+| **Simultâneo** | concorrente, monitoramento, *in itinere* | **durante** a execução | <mark style="background:#fff88f">**processo**</mark> | reativo: detecta e corrige o desvio enquanto ocorre |
+| **Posterior** | pós-ação, avaliação somativa, feedback, por retroação, *ex post* | **depois** de encerrada | <mark style="background:#fff88f">**resultado**</mark> | busca as causas para que o erro não se repita no futuro |
+
+⚠️ O posterior **não corrige o desempenho atual** (a atividade já acabou): identifica as causas para corrigir as ações **futuras** (AOCP, EBSERH 2015, p. 20).
+
+> [!tip]- Lupa: entrada, processo, saída
+> **A ideia:** cada momento vigia um pedaço do sistema. Antes de começar só há insumo para inspecionar; durante, só o processo; depois, só o resultado.
+> **Passo a passo** (CCV-UFC 2017, p. 19): "O controle simultâneo está relacionado com os processos" → certa. "O feedback antecipa os problemas" → errada (quem antecipa é o preventivo). "O feedback corrige os problemas conforme ocorrem" → errada (é o simultâneo).
+> **Erro clássico:** a banca troca "feedback" (posterior) por "corrige enquanto acontece" (simultâneo), ou liga o preventivo às saídas.
+
+> [!info]- Ponte
+> - [[#Teoria dos Sistemas]]: entrada, processo, saída e retroalimentação, os mesmos elos que cada momento vigia.
+> - [[#Tipos de indicadores]]: indicador lag olha o resultado passado, como o controle posterior; o lead direciona o resultado futuro.
+
+### Outras classificações do controle
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Níveis de Perrow** (PDF p. 21):
+- **1ª ordem**: supervisão direta (o dono controla os empregados; pequenas empresas);
+- **2ª ordem**: padronização de processos, por tecnologia (automação) e burocracia (regras racionais);
+- **3ª ordem**: controle por premissas e **cultura**, implícito, pelos valores e crenças compartilhados.
+
+**Quanto à orientação** (p. 21–22): **burocrático** (regras, normas, procedimentos); **de mercado** (participação de mercado, satisfação dos clientes); **de clã** (crenças e valores compartilhados, relações informais).
+
+**Quanto ao tipo de empresa** (Josir Gomes, p. 22):
+
+| Tipo | Empresa | Traço |
+| --- | --- | --- |
+| **Familiar** | familiar, em geral pequena | o dono controla; informal; fidelidade ao proprietário; sem mapeamento de processo |
+| **Burocrático** | grande, centralizada | normas rígidas e formais; destaca-se o "chefe" |
+| **Por resultado** | grande, em ambiente complexo e competitivo | descentralizada em **centros de responsabilidade**; o gerente responde só pelo que está sob seu controle |
+| ***Ad hoc*** | ambiente muito dinâmico e de alta tecnologia (consultoria, publicidade) | informal, autocontrole, decisões colegiadas de profissionais |
+
+**Sobre o comportamento das pessoas** (Maximiano, p. 22–23):
+- **formal**: o chefe usa o cargo (poder racional-legal), com recompensas e punições; a mera existência do chefe já controla;
+- **social**: o grupo ajusta o membro às suas normas (**conformidade social**), com censura, exclusão ou recompensa;
+- **técnico**: sistemas determinam direção, intensidade e frequência do comportamento, sem chefe nem colegas (relógio, faixa de rodagem, linha de montagem, orçamento). ⚠️ **Não premia** o desempenho.
+
+**Quanto à natureza do controlador** (p. 23): **judicial** (só o Judiciário; jurisdição una, decisão com força de coisa julgada); **legislativo** ou parlamentar (político e financeiro, espécie de controle externo); **administrativo** (autocontrole pela autotutela, espécie de controle interno).
+
+**Quanto à origem** (p. 23): **interno** (fiscalizador e fiscalizado na mesma estrutura, como a CGU no Executivo); **externo** (um Poder sobre outro, como o Congresso julgando as contas do Presidente); **popular** (o povo, diretamente ou por entidades).
+
+> [!quote]- Texto literal: CF/88, art. 74, § 2º (citado no PDF, p. 23)
+> "qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas da União".
+
+**Quanto à iniciativa** (p. 23): **de ofício** (espontâneo, pela autotutela) × **provocado** (por terceiro: recurso administrativo, ação judicial).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: controle interno, externo, judicial e popular no regime jurídico.
+> - [[#Teoria da Burocracia (Weber)]]: o controle burocrático e o de 2ª ordem de Perrow vêm das regras racionais-legais.
+
+### O fator humano no controle
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Efeitos comportamentais indesejados** (Sobral e Peci, PDF p. 54–55):
+- **Comportamento burocrático**: o esforço vai só para o que o sistema mede; bom desempenho nos parâmetros, mas rigidez e nenhum envolvimento com os problemas.
+- **Comportamento tático**: "táticas" para burlar o controle, como manipular informações diante de parâmetros irrealistas ou fixar metas fáceis demais.
+- **Resistência ao controle**: perda de autonomia ("liberdade"), medo diante da exposição dos erros e competição que reduz a integração social.
+
+**Estratégias de controle comportamental** (p. 55):
+- **Imposição externa**: as pessoas se movem por **recompensas e punições** externas.
+- **Motivação interna**: as pessoas se movem pelo **comprometimento** com os objetivos (realização, reconhecimento, autoestima).
+
+**Técnicas de controle comportamental** (p. 56–57):
+- **supervisão direta**: observação do desempenho; corrige à medida que o problema ocorre;
+- **avaliação de desempenho**: direciona o comportamento para obter boa avaliação;
+- **disciplina**: para quem ignora as regras ou tem desempenho reiteradamente insuficiente; deve ser **impessoal, consistente e imediata** à infração;
+- e ainda recrutamento e seleção, orientação, desenho de cargos, treinamento, estabelecimento de objetivos, formalização, incentivos e bônus, cultura organizacional.
+
+> [!warning]- Pendência
+> O quadro que compara imposição externa × motivação interna (PDF p. 55) é imagem; a nota traz só o texto. Conferir no PDF.
+
+> [!info]- Ponte
+> - [[#Conceito, motivação × desempenho e ciclo motivacional]]: motivação interna × imposição externa.
+> - [[#Desempenho, gestão e avaliação do desempenho]]: a avaliação de desempenho como técnica de controle.
+
 # - Bloco C:
 
 ## - Gestão de Qualidade, 
@@ -3321,569 +3884,6 @@ Carvalhal cruza o interesse na **tarefa** (resultado) com o interesse no **relac
 > **Erro clássico:** dizer que a mediação sempre termina em solução. Quem sempre resolve é a **arbitragem**.
 
 # - Bloco D:
-
-## - Direção
-- [ ] status [dom:: 2] [peso:: 2]
-
-*Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/7. Direção Liderança.pdf` (doutrina citada lá: Chiavenato, Robbins, Bass, House, Fiedler, Hersey e Blanchard, Blake e Mouton, Likert). Redação própria; a página do PDF vai em cada ###.
-
-### Função direção, liderança × chefia e bases de poder
-- [ ] status [dom:: 2] [peso:: 2]
-
-**Direção** (PDF p. 5–6): a função que **conduz as pessoas** rumo aos objetivos, por meio de <mark style="background:#fff88f">liderança, motivação e comunicação</mark>. Para Chiavenato, planejar, organizar e controlar são impessoais; a direção é a função **interpessoal**. Ela acontece nos **3 níveis** (presidente → diretores → gerentes → supervisores → executores), sempre pelo mesmo processo.
-
-**Liderança × chefia** (p. 8–9):
-- **Chefe** influencia pela **posição hierárquica** (autoridade formal, regras, poder de mandar).
-- **Líder** influencia pelas **qualidades pessoais** e pela comunicação; é processo **informal**: as pessoas fazem porque querem.
-- ⚠️ O chefe não é necessariamente o líder, e o líder não é necessariamente o chefe. Liderança **pode ser aprendida**.
-
-**Os 4 ângulos da liderança para os humanistas** (Chiavenato, p. 10–11): fenômeno de **influência interpessoal**; processo de **redução da incerteza** do grupo; **relação funcional** entre líder e grupo; processo em função de **líder, liderados e situação** (situacional).
-
-**Tipos de poder** (p. 12–13):
-
-| Poder | Vem de |
-| --- | --- |
-| **Legítimo** | o cargo na hierarquia |
-| **Coercitivo** | a capacidade de punir (medo) |
-| **De recompensa** | a capacidade de premiar (salário, bônus) |
-| **De competência** (perito) | conhecimento e *expertise* |
-| **De referência** (carismático) | identificação e admiração pelo líder |
-| **De informação** | posse de informação estratégica |
-| **Pessoal** | características individuais |
-
-> [!tip]- Lupa: poder do cargo × poder da pessoa
-> Legítimo, coercitivo e de recompensa nascem da **posição** (o chefe tem mesmo sem ser admirado). Competência e referência nascem da **pessoa** (o colega sem cargo pode ter). Banca troca "referência" por "legítimo" quando descreve alguém seguido por admiração.
-
-> [!info]- Ponte
-> - [[#- Processo organizacional e função administrativa]]: direção é o "D" do PODC.
-> - [[#Centralização, descentralização, delegação e desconcentração]]: autoridade formal e delegação.
-
-### Teoria dos traços
-- [ ] status [dom:: 2] [peso:: 2]
-
-**As 3 abordagens da liderança** (PDF p. 15): **traços** (o que o líder **é**), **comportamentais** (o que o líder **faz**) e **situacionais** (como o líder se adapta à situação).
-
-**Traços** (p. 16–17): a mais antiga. O líder **já nasce líder** (líder nato); a liderança não se aprende. Traços estudados: **físicos** (altura, voz), **habilidades** (inteligência, fluência), **personalidade** (autoconfiança, extroversão, controle emocional), **sociais** e **ligados à tarefa** (iniciativa, persistência). Os traços **aumentam a probabilidade** de sucesso, mas **não garantem**.
-
-**Limitações**: traços difíceis de identificar (subjetivos); não há traços universais; ignora os liderados; supõe que o líder é líder em toda situação; prevê quem surge como líder, mas não separa o eficaz do ineficaz. ⚠️ Hoje é **superada**: a liderança pode ser aprendida.
-
-> [!info]- Ponte
-> - [[#Teorias emergentes de liderança]]: a carismática retoma a ideia de traços, mas a maioria dos autores a vê como aprendível.
-
-### Teorias comportamentais (estilos de liderança)
-- [ ] status [dom:: 2] [peso:: 2]
-
-**Ideia** (PDF p. 17): oposto dos traços. A liderança vem do **comportamento**, e comportamento **se aprende**. Ainda buscavam **um estilo ideal** para todas as situações.
-
-**White e Lippitt** (Iowa, com base em Lewin, p. 18–22):
-
-| Estilo | Quem decide | Efeito no grupo |
-| --- | --- | --- |
-| **Autocrático** (ênfase no líder) | o líder, sem delegar; crítica "pessoal" | **maior produtividade** (quantidade), mas frustração, falta de iniciativa; só rende com o líder presente |
-| **Democrático** (ênfase em líder e grupo) | o grupo, com o líder orientando; crítica "objetiva" | **maior satisfação**, boa produtividade e **melhor qualidade** |
-| **Liberal / *laissez-faire*** (ênfase no grupo) | o grupo, com liberdade total; líder só responde quando chamado | nenhuma vantagem: individualismo, baixa produtividade |
-
-Conclusão: **não há um melhor estilo**; na prática o líder usa os três conforme a situação, as pessoas e a tarefa.
-
-**Ohio** (anos 1940, p. 22–23): **estrutura de iniciação** (organizar o trabalho, metas, prazos) × **consideração** (confiança, respeito, apoio).
-
-**Michigan** (teoria bidimensional, p. 23): líder orientado para a **tarefa/produção** (≈ estrutura de iniciação) × orientado para as **pessoas** (≈ consideração).
-
-**Likert, 4 sistemas** (p. 24–26): <mark style="background:#fff88f">1 autoritário-coercitivo → 2 autoritário-benevolente → 3 consultivo → 4 participativo</mark>, do mais fechado ao mais participativo. O quadro com as características de cada sistema é imagem no PDF; confira lá.
-
-**Grid gerencial de Blake e Mouton** (p. 27–31): eixos **preocupação com a produção** × **preocupação com as pessoas**, de 1 a 9 (81 combinações), 5 estilos:
-
-| Coordenada | Estilo |
-| --- | --- |
-| **1.1** | empobrecido / negligente |
-| **1.9** | clube de campo (só pessoas) |
-| **5.5** | meio-termo (equilíbrio morno) |
-| **9.1** | tarefa / autoridade-obediência |
-| **9.9** | **equipe**: o **estilo ideal** |
-
-⚠️ <mark style="background:rgba(255,0,0,0.25)">O ideal de Blake e Mouton é o 9.9, não o 5.5.</mark> E o 1º número é a **produção**, o 2º as **pessoas**.
-
-> [!tip]- Lupa: as duas dimensões que se repetem
-> Ohio (iniciação × consideração), Michigan (tarefa × pessoas), Blake e Mouton (produção × pessoas) e, adiante, Hersey e Blanchard, Fiedler e Reddin olham o mesmo par: **tarefa** e **gente**. O que muda é se há um estilo ideal (comportamentais) ou se depende da situação (contingenciais).
-
-> [!info]- Ponte
-> - [[#Teorias contingenciais (situacionais)]]: quando o "melhor estilo" passa a depender da situação.
-
-### Teorias contingenciais (situacionais)
-- [ ] status [dom:: 2] [peso:: 2]
-
-**Ideia** (PDF p. 33): **não há estilo universal**; cada situação pede um estilo. É a abordagem **mais aceita** hoje.
-
-**Fiedler, contingência** (p. 34–35): o desempenho do grupo depende do **estilo do líder** (tarefa ou relacionamento) e do **controle que a situação dá ao líder**, medido por 3 variáveis: <mark style="background:#fff88f">relação líder-liderados (boa/ruim), estrutura da tarefa (alta/baixa) e poder de posição (forte/fraco)</mark>, que geram 8 situações.
-- Situação **muito favorável ou muito desfavorável** → rende mais o líder **orientado para a tarefa**.
-- Situação **moderada** → rende mais o líder **orientado para relacionamento**.
-- ⚠️ Para Fiedler o estilo do líder é **fixo**: muda-se a situação (ou o líder), não o estilo.
-
-**Fiedler e Garcia, recurso cognitivo** (1986, p. 36): tarefa **complexa** → vale mais a **inteligência**; situação de **alto estresse** → vale mais a **experiência** (a inteligência não faz diferença).
-
-**Caminho-meta de House** (p. 37–38): o líder é **facilitador**: clareia o caminho e remove barreiras para o liderado atingir as metas pessoais e as da organização. 4 estilos:
-
-| Estilo | Quando |
-| --- | --- |
-| **Apoiador** | tarefa estruturada e repetitiva |
-| **Diretivo** | tarefa ambígua ou estressante (redundante para experientes) |
-| **Participativo** | liderados capazes e experientes |
-| **Orientado para resultados** | metas desafiadoras, busca de alto desempenho |
-
-**Hersey e Blanchard, situacional** (p. 38–43): foco nos **liderados**. O estilo depende da **maturidade** (motivação + capacidade) de cada um.
-
-| Maturidade | Motivação / capacidade | Estilo | Tarefa / relacionamento |
-| --- | --- | --- | --- |
-| **M1** | baixa / baixa | **E1 Determinar** (dirigir, narrar) | alta / baixo |
-| **M2** | alta / baixa | **E2 Persuadir** (vender) | alta / alto |
-| **M3** | baixa / alta | **E3 Compartilhar** (participar) | baixa / alto |
-| **M4** | alta / alta | **E4 Delegar** | baixa / baixo |
-
-**Reddin, 3D** (p. 44–45): pessoas × tarefa dão 4 estilos: **integrado** (ambos), **relacionado** (pessoas), **dedicado** (tarefa), **separado** (nenhum).
-
-**Continuum de Tannenbaum e Schmidt** (p. 45–46): o comportamento vai de **centrado no chefe** (usa a autoridade) a **centrado no subordinado** (dá liberdade). A escolha pesa **3 forças**: no **gestor** (valores, confiança nos subordinados), nos **subordinados** (experiência, vontade de assumir responsabilidade) e na **situação** (problema, tempo, cultura da empresa).
-
-> [!tip]- Lupa: Fiedler × Hersey e Blanchard
-> Fiedler: o **líder não muda**; casa-se o líder certo com a situação. Hersey e Blanchard: o **líder muda** de estilo conforme a maturidade de cada liderado. Na maturidade, "M2 motivado mas incapaz" pede persuadir; "M3 capaz mas desmotivado" pede compartilhar.
-
-> [!info]- Ponte
-> - [[#Teorias de processo]]: metas, expectativas e recompensas do lado de quem é liderado.
-> - [[#Teorias comportamentais (estilos de liderança)]]: o mesmo par tarefa × pessoas.
-
-### Teorias emergentes de liderança
-- [ ] status [dom:: 2] [peso:: 2]
-
-**Transacional** (Bass, PDF p. 48): liderança por **troca**: o liderado entrega a meta, o líder dá a **recompensa** (incentivo material). Foco nos objetivos e no esclarecimento de papéis. Abordagens: **recompensa contingente**; **administração por exceção ativa** (monitora e corrige o desvio na hora); **por exceção passiva** (só intervém depois que a meta falhou); **laissez-faire** (abdica de decidir).
-
-**Transformacional** (Bass, p. 48–49): o líder **inspira** os liderados a **transcenderem os próprios interesses**; agente de mudança; dá **empowerment**. Os **4 Is**: **influência idealizada** (visão e missão, respeito); **motivação inspiracional** (altas expectativas comunicadas de forma simples); **estimulação intelectual** (racionalidade, solução cuidadosa de problemas); **consideração individualizada** (orientação personalizada). ⚠️ Vai **além** da carismática.
-
-**Carismática** (Conger e Kanungo, p. 52–53): liderados atribuem ao líder traços "heroicos". Traços: **visão** de um futuro melhor que o *status quo*; **articulação** dessa visão; **risco pessoal**; **sensibilidade** às necessidades dos liderados; **comportamento não convencional**. A maioria dos autores entende que pode ser **aprendida**.
-
-**Autêntica** (p. 53): o líder sabe quem é e age conforme os **próprios valores**; base em **ética e confiança**.
-
-**Servidora** (p. 53): o líder age como **servo** dos liderados: remove barreiras, dá recursos, é humilde.
-
-**Visionária** (p. 54): cria e "vende" uma **visão** de futuro, que motiva e converge esforços.
-
-**LMX, troca líder-liderado** (p. 54–55): pela pressão do tempo, o líder forma um **grupo de dentro** (confiança, privilégios, melhores avaliações, menos rotatividade, mais satisfação) e um **grupo de fora** (relação formal, baseada na autoridade). Os de dentro tendem a se parecer com o líder ou a ser mais competentes.
-
-**Confiança** (Robbins, p. 56–57): expectativa de que o outro não agirá de forma oportunista. Dimensões: **integridade** (a mais crítica), competência, consistência, lealdade e abertura. Tipos: baseada na **intimidação** (medo; frágil), no **conhecimento** (previsibilidade; a mais comum nas organizações) e na **identificação** (conexão emocional; o nível mais alto).
-
-> [!tip]- Lupa: transacional × transformacional
-> Transacional = **"faça a meta e ganhe o bônus"** (troca, controle, exceção). Transformacional = **"vamos mudar isto juntos"** (inspiração, visão, crescimento do liderado). FGV gosta de pôr traço de uma na outra.
-
-> [!info]- Ponte
-> - [[#- Grupos e equipes de trabalho]]: o líder e a equipe.
-> - [[#Teoria dos traços]]: a carismática e os traços.
-
-## - Organização
-- [ ] status [dom:: 2] [peso:: 2]
-
-*Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/6. Organização.pdf` (doutrina citada lá: Chiavenato, Robbins, Djalma Oliveira, Burns e Stalker, Weber, Mintzberg). Redação própria; a página do PDF vai em cada ###.
-
-### Conceito, componentes e sistemas da estrutura
-- [ ] status [dom:: 2] [peso:: 2]
-
-**Organização tem 3 sentidos** (PDF p. 3): a **entidade** (a empresa), a **função administrativa** (o "O" do PODC: dividir o trabalho, agrupar e alocar recursos) e o **resultado** dessa função, que é a estrutura.
-
-**Componentes da função** (Chiavenato, p. 3–4): <mark style="background:#fff88f">tarefas, pessoas, órgãos e relações</mark>. A função passa pelos **3 níveis** (estratégico, tático e operacional): no topo desenha a estrutura global; no meio, o desenho departamental; na base, cargos e tarefas.
-
-**A estrutura organizacional** define como as tarefas são formalmente **divididas, agrupadas e coordenadas** e reúne <mark style="background:#fff88f">4 sistemas: autoridade, responsabilidade, decisão e comunicação</mark> (p. 7).
-
-**Fatores condicionantes da estrutura** (p. 7–8): o fator **humano**; os **objetivos, estratégias e políticas**; a **tecnologia**; e o **ambiente externo**.
-
-> [!info]- Ponte
-> - [[#- Processo organizacional e função administrativa]]: o PODC, onde organizar é a 2ª função (Q40 da RFB 2023).
-> - [[#Elementos da estrutura (Robbins) e especialização]]: os 6 elementos que montam a estrutura.
-
-### Elementos da estrutura (Robbins) e especialização
-- [ ] status [dom:: 2] [peso:: 2]
-
-**Os 6 elementos de Robbins** (PDF p. 9), cada um responde a uma pergunta:
-
-| Elemento | Pergunta que responde |
-| --- | --- |
-| Especialização do trabalho | até onde dividir as atividades em tarefas separadas |
-| Departamentalização | com que critério agrupar as tarefas |
-| Cadeia de comando | a quem cada um se reporta |
-| Amplitude de controle | quantos subordinados um chefe dirige bem |
-| Centralização × descentralização | onde fica a autoridade de decidir |
-| Formalização | quanto há de regras e procedimentos escritos |
-
-**Especialização** (p. 11–12): dividir o trabalho simplifica e padroniza a tarefa, facilita o treino e, pela repetição, aumenta a **eficiência e a produtividade**. Passado certo ponto, a superespecialização gera tédio e cansaço, e a produtividade cai: são as <mark style="background:#fff88f">deseconomias humanas</mark>. Busca-se o ponto ótimo.
-
-- **Vertical**: cria mais **níveis hierárquicos** (mais autoridade em escada).
-- **Horizontal**: cria mais **unidades no mesmo nível**, ou seja, é a **departamentalização**.
-
-> [!tip]- Lupa: vertical × horizontal
-> Vertical cresce "para cima" (mais chefes acima de chefes); horizontal cresce "para os lados" (mais departamentos lado a lado). A departamentalização é sempre a especialização horizontal.
-
-> [!info]- Ponte
-> - [[#Escola Administração Científica]]: Taylor e a divisão do trabalho como fonte de eficiência.
-
-### Departamentalização: tipos, vantagens e desvantagens
-- [ ] status [dom:: 2] [peso:: 2]
-
-**Departamentalização** (PDF p. 12): agrupar atividades **homogêneas** e seus recursos em unidades (departamentos, áreas) para coordenar melhor. Rege-a o **princípio da homogeneidade**. Departamentalização é **um elemento** da estrutura (o "como agrupar"); estrutura é o todo (p. 53).
-
-| Tipo | Agrupa por | Ambiente / nível | Vantagens-chave | Desvantagens-chave |
-| --- | --- | --- | --- | --- |
-| **Funcional** (p. 13–14) | função especializada (produção, finanças, vendas) | **estável**, atividades rotineiras; o tipo **mais usado** | especialização; economia de escala; estabilidade; treino simples | **introversão**; adapta-se mal a mudanças; foco no objetivo do setor; conflito e **má coordenação interdepartamental**; perde a visão do todo |
-| **Produto ou serviço** (p. 17–19) | produto ou linha (unidades semiautônomas) | **mutável**; contraindicada em ambiente estável | responsabilidade fixada no produto; **facilita a coordenação interdepartamental**; flexibilidade; **inovação** (equipes multidisciplinares) | **custo** (duplica recursos); obsolescência técnica dos especialistas; ruim com poucos produtos; insegurança |
-| **Cliente / clientela** (p. 21–22) | tipo de cliente | **extroversão**; em geral nível **operacional** | conhece e atende melhor o cliente | outras atividades viram "acessórias"; sacrifica lucro e produtividade; decisões dependem do cliente |
-| **Processo** (p. 23–24) | fase do processo produtivo (arranjo físico) | quase só nível **operacional**; tecnologia e produto **estáveis** | processo integrado; economia de escala; produtividade; melhor layout | **inflexível** (preso à tecnologia); perde a visão do todo; falha numa fase para tudo |
-| **Projetos** (p. 25–27) | resultado (*output*) temporário e único | estrutura **flexível**; produtos grandes e complexos (prédios, navios) | convergência de esforços; equipes multidisciplinares; prazos; adaptabilidade | **temporalidade** e medo do desemprego; foco só no projeto; altos investimentos |
-| **Territorial / geográfica** (p. 28–29) | local onde o trabalho é feito ou mercado atendido | empresas **dispersas no território** | <mark style="background:#fff88f">adaptação às condições e preferências locais</mark>; decisão mais próxima; resposta rápida | o topo controla pior; duplica instalações; desequilíbrio de poder entre regiões |
-| **Mista / híbrida** (p. 30) | mais de um critério | o tipo **mais frequente** na prática | cada parte com o critério que lhe serve | — |
-| **Matricial / em grade** (p. 31–33) | sobrepõe dois critérios na mesma pessoa (em regra **funcional + projetos**) | intermediária entre funcional e projetos | coordenação lateral; cooperação interdisciplinar; uso ótimo de recursos; flexibilidade | <mark style="background:rgba(255,0,0,0.25)">quebra a unidade de comando</mark> (dupla subordinação): conflito de comando e de papéis, luta de poder, reuniões demais |
-
-⚠️ **Produto: inter × intra** (p. 19). O entendimento que mais cai é que a departamentalização por produto **facilita a coordenação interdepartamental** (entre os departamentos de uma mesma divisão). Há autores que dizem **intradepartamental**: muda só o nome da caixa (divisão com departamentos × departamento com áreas). Se a banca reproduzir um autor, siga o autor.
-
-⚠️ **Processo × territorial.** "Adaptar-se à realidade **local**" é da **territorial**. A por processo é **inflexível** e fica no nível **operacional**, nunca "recomendada para o nível estratégico por sua flexibilidade".
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q42 (gab. D · oficial)
-> **Trecho usado:** a tabela acima (produto: inovação e cooperação em ambiente que muda; funcional: coopera entre especialistas e responde mal à mudança; territorial, e não processo, adapta-se à realidade local).
-> **Como cobrou:** V/F em 3 itens; a certa é "(D) V, V e F". O 3º item troca a territorial pela por processos e ainda a manda para o nível estratégico.
-> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q42]]
-
-> [!tip]- Lupa: qual tipo é qual, pela palavra-chave
-> - **função, especialista, introversão, estável** → funcional
-> - **produto, inovação, duplicação de custo, divisão** → produto
-> - **cliente, extroversão** → clientela
-> - **fase, fluxo, layout, tecnologia fixa** → processo
-> - **temporário, resultado único, equipe se desfaz** → projetos
-> - **região, preferência local, empresa dispersa** → territorial
-> - **dois chefes, unidade de comando quebrada** → matricial
-
-> [!info]- Ponte
-> - [[#- Gestão de Projetos e PMBOK]]: projeto como esforço temporário de resultado único.
-> - [[#Tipos de estrutura organizacional]]: a estrutura matricial e a divisional, que usam esses critérios.
-> - ⚠️ Não confundir com [[P2 - Contabilidade Avançada e de Custos#Departamentalização]]: lá é a divisão da fábrica em centros de custo para ratear custos indiretos.
-
-### Amplitude de controle e cadeia de comando
-- [ ] status [dom:: 2] [peso:: 2]
-
-**Amplitude de controle** (amplitude administrativa ou de comando, PDF p. 37–39): <mark style="background:#fff88f">quantos subordinados um chefe dirige com eficiência e eficácia</mark>. É ela que define **quantos níveis hierárquicos** a empresa terá.
-
-| | Amplitude **maior** | Amplitude **menor** |
-| --- | --- | --- |
-| Formato | estrutura **achatada** (horizontal), poucos níveis | estrutura **alta** (vertical), muitos níveis |
-| Custo | **menor** (menos chefes) | **maior** (mais chefes) |
-| Autonomia | mais **delegação**, mais flexibilidade e agilidade | supervisão próxima, que pode ficar **rígida** |
-| Risco | depois de certo ponto o chefe não dá conta e a eficácia cai | comunicação vertical pior; o topo fica isolado das decisões |
-
-**Cadeia de comando** (p. 9): a linha contínua de autoridade do topo à base; diz **a quem se reporta**. Anda junto da **unidade de comando** (Fayol): cada um responde a **um só chefe**.
-
-> [!tip]- Lupa: a conta da amplitude
-> exemplo ilustrativo (sem lastro): 200 funcionários com amplitude 10 pedem menos camadas de chefia do que 200 com amplitude 5. Amplitude e número de níveis andam em sentidos opostos.
-
-> [!info]- Ponte
-> - [[#Departamentalização: tipos, vantagens e desvantagens]]: a matricial é o caso clássico de quebra da unidade de comando.
-
-### Centralização, descentralização, delegação e desconcentração
-- [ ] status [dom:: 2] [peso:: 2]
-
-**Centralização × descentralização** (PDF p. 40–41) mede **onde está o poder de decidir**.
-
-| | Centralização | Descentralização |
-| --- | --- | --- |
-| Quem decide | a cúpula | o poder é distribuído para os níveis tático e operacional |
-| A favor | decisões **alinhadas** aos objetivos globais; controle mais fácil | decisões **mais rápidas** e com **informação melhor**, ajustadas à realidade **local**; motiva a base; estimula criatividade |
-| Contra | decisor longe dos fatos e com informação pobre; **lentidão**; chefe sobrecarregado | — (exige gestão flexível e estrutura mais horizontal) |
-
-Princípio citado por Chiavenato (p. 44): a autoridade para agir deve ficar **o mais perto possível da cena** da ação. A tendência moderna é descentralizar.
-
-**Delegação** (p. 44) = transferir **autoridade** de um chefe para um subordinado, para uma tarefa. ⚠️ Há divergência:
-- **Chiavenato**: transfere <mark style="background:#fff88f">autoridade e responsabilidade</mark>;
-- **Djalma Oliveira**: transfere só **autoridade**; a responsabilidade não se delega (nem o chefe nem o subordinado se livram dela).
-Se a questão reproduzir um dos autores, siga o autor.
-
-**Desconcentração** (p. 43): separação **física** das atividades em instalações distantes umas das outras. Não é transferência de poder de decidir.
-
-> [!tip]- Lupa: três palavras parecidas
-> - **Descentralização**: o poder de decidir desce na estrutura, de forma estável (é desenho da organização).
-> - **Delegação**: um chefe passa autoridade a um subordinado, para uma tarefa (é ato pessoa a pessoa).
-> - **Desconcentração**: as atividades se espalham fisicamente em lugares diferentes.
-> O quadro comparativo da p. 43 do PDF é imagem; a distinção acima segue as definições citadas na p. 44.
-
-> [!info]- Ponte
-> - ⚠️ No Direito Administrativo as palavras têm outro sentido: [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]] (descentralização = outra pessoa jurídica; desconcentração = órgãos dentro da mesma pessoa).
-> - [[P1 - Direito Administrativo#Competência, delegação e avocação (arts. 11 a 17)]]: a delegação na Lei 9.784/99.
-> - [[#Amplitude de controle e cadeia de comando]]: a estrutura achatada favorece a delegação.
-
-### Formalização, organograma e organização formal × informal
-- [ ] status [dom:: 2] [peso:: 2]
-
-**Formalização** (PDF p. 52): o grau em que tarefas e comportamentos estão **padronizados em regras e manuais**. <mark style="background:#fff88f">Mais formalização, mais padronização e menos autonomia</mark> do funcionário.
-
-**Estrutura × departamentalização** (p. 53): departamentalização é só o agrupamento (configuração **horizontal**); a estrutura abrange também cadeia de comando, amplitude, formalização e centralização (configuração vertical e horizontal). ⚠️ Banca às vezes chama de "departamentalização" o que é tipo de estrutura (ex.: matricial).
-
-**Organograma** (p. 53): gráfico da **estrutura formal**: cargos, órgãos, hierarquia e relações de subordinação. A organização informal **não aparece** nele.
-
-| | Formal | Informal |
-| --- | --- | --- |
-| Base | racionalidade, normas, regulamentos | espontaneidade, afinidade, relações pessoais e status |
-| Origem | criada de propósito para os objetivos | surge naturalmente, sem objetivo claro |
-| Onde se vê | organograma e manuais | não está no organograma; transcende horário, local e regras |
-
-Hoje se valoriza a informal: a comunicação corre mais rápido e o funcionário participa e se motiva mais (p. 54).
-
-> [!info]- Ponte
-> - [[#- Clima e cultura organizacional]]: os grupos informais e a cultura.
-> - [[#Elementos da estrutura (Robbins) e especialização]]: a formalização é o 6º elemento.
-
-### Diferenciação, integração e modelos mecanicista × orgânico
-- [ ] status [dom:: 2] [peso:: 2]
-
-**Teoria da Contingência** (PDF p. 55): toda organização **se diferencia** (divide-se em subsistemas especializados, cada um olhando a sua fatia do ambiente) e **se integra** (coordena esses subsistemas para responder junto ao ambiente). <mark style="background:#fff88f">É o ambiente que dita quanto de cada uma</mark>; tem mais sucesso quem dosa as duas como o ambiente pede (Lawrence e Lorsch).
-
-**Burns e Stalker** (p. 56):
-
-| | Mecanicista | Orgânica |
-| --- | --- | --- |
-| Ambiente | **estável e previsível** | **dinâmico e imprevisível** (tecnologia e mercado mudando) |
-| Hierarquia | rígida, interação **vertical** chefe–subordinado | flexível, interação **lateral** |
-| Regras | muitas regras e procedimentos formais | poucas regras; tarefas redefinidas pela interação |
-| Decisão | centralizada | descentralizada |
-
-O quadro da p. 56 é imagem; os traços acima saem do texto da p. 56 e das questões comentadas das p. 56–57.
-
-⚠️ Mecanicista em ambiente dinâmico, de forte concorrência e variação tecnológica: **errado** (lá cabe a orgânica).
-
-> [!info]- Ponte
-> - [[#- Teoria do Desenvolvimento Organizacional e Mudança Organizacional;]]: mudança e adaptação ao ambiente.
-> - [[#Configurações de Mintzberg]]: Chiavenato divide as configurações de Mintzberg em desenhos mecanísticos e orgânicos.
-
-### Tipos de estrutura organizacional
-- [ ] status [dom:: 2] [peso:: 2]
-
-**Desenho estrutural** (PDF p. 58): o formato que melhor acomoda estratégia, ambiente, tecnologia, pessoas e tamanho.
-
-| Estrutura | Traço que a banca usa | Prós | Contras |
-| --- | --- | --- | --- |
-| **Simples** (p. 58) | pouca departamentalização, **grande amplitude**, pouca formalização, poder num só dono; 2 ou 3 níveis | simples, flexível, barata, ágil | só serve para empresa pequena |
-| **Linear** ("militar", p. 58–59) | **unidade de comando**, decisão centralizada, comunicação formal e vertical, **pequena amplitude**, pirâmide | simples; responsabilidade clara; boa em ambiente **estável** | rígida; não favorece especialização; sobrecarrega o topo |
-| **Funcional** (Taylor, p. 60–62) | **subordinação múltipla** (um chefe por especialidade), autoridade dividida, comunicação direta | máxima especialização; supervisão técnica; separa planejar de executar | perde-se o todo; conflito entre especialistas; disciplina difícil; ambiente **estável** |
-| **Linha-staff** (p. 64–65) | linear + **assessoria** junto aos gerentes | mantém a unidade de comando e ganha assessoria técnica | — |
-| **Divisional** (Sloan, GM, p. 66–68) | divisões **semiautônomas** por produto, cliente ou região; cada uma é **centro de resultados** | flexibilidade; resposta rápida; decisão relativamente descentralizada | **duplica** gerências e custos; decisões estratégicas ficam no topo |
-| **Matricial** (p. 69–70) | funcional (permanente, vertical) + projetos ou produtos (temporária, horizontal) | especialização + coordenação; evita ociosidade e duplicação | **dupla subordinação** (fere a unidade de comando de Fayol) |
-| **Adhocrática** (Toffler, p. 72) | equipes **temporárias**, autônomas e multidisciplinares; pouca formalização; **ajustamento mútuo** | inovação; flexibilidade em ambiente **instável** | — (é o oposto da burocrática) |
-| **Burocrática** (Weber, p. 74–81) | normas legais, comunicação formal, impessoalidade, hierarquia, mérito, profissionalização | previsível e uniforme; ambiente **estável** | as **disfunções** (abaixo) |
-| **Em rede** (p. 83–84) | núcleo (empresa-mãe) cercado de unidades, parceiros e alianças, cada um centro de lucro | flexível; custo baixo; resposta rápida | — |
-| **Virtual** (p. 85–86) | rede com núcleo quase virtual que **terceiriza** o resto via TIC | flexível; custo muito baixo | **menos controle** sobre partes-chave do negócio |
-| **Sem fronteiras** (p. 86) | elimina fronteiras verticais, horizontais e externas; amplitude "ilimitada"; equipes no lugar de departamentos | — | — |
-| **De equipe** (p. 86) | equipes como meio de coordenação, decisão descentralizada nelas | flexibilidade | exige profissional generalista e especialista ao mesmo tempo |
-
-**Linha × staff** (p. 65): **linha** faz a atividade-fim e tem **autoridade hierárquica**; **staff** faz a atividade-meio, é **consultivo** e tem só autoridade de **conhecimento**. Staff pode existir em qualquer nível.
-
-**Burocracia: características × disfunções** (p. 74–77).
-- **Características** (o tipo ideal de Weber): legalidade das normas; comunicação formal; divisão racional do trabalho; impessoalidade; hierarquia (o poder está no **cargo**); rotinas padronizadas e previsíveis; mérito e competência técnica; separação entre propriedade e administração; profissionalização.
-- **Disfunções** (os problemas que surgiram na prática): excesso de formalismo e de papel; resistência a mudanças; apego às regras, que viram fim em vez de meio; rigidez; decisão pela **categoria** (quem está mais alto decide, saiba ou não); despersonalização; perda da visão do todo; controle de processo e não de resultado; exibição de sinais de autoridade; conflito com o cliente.
-- ⚠️ <mark style="background:rgba(255,0,0,0.25)">Disfunção apresentada como "característica" está errada.</mark> Só pense em disfunção quando a banca falar em "disfunções", "críticas", "problemas" ou "dilemas".
-- Para Maximiano, Weber resume a burocracia em **3 características**: formalidade, impessoalidade e profissionalismo (p. 80). Ele e algumas bancas tratam "organização formal moderna" como sinônimo de burocracia (p. 78–79), com os princípios: divisão do trabalho, especialização, hierarquia, distribuição de autoridade e responsabilidade, amplitude administrativa e racionalismo (p. 81).
-
-> [!tip]- Lupa: linear × funcional × linha-staff
-> - Linear = **um chefe** só, de cima para baixo.
-> - Funcional = **vários chefes**, um por especialidade.
-> - Linha-staff = um chefe só (linha) **com conselheiros** (staff) que opinam mas não mandam.
-
-> [!info]- Ponte
-> - [[P1 - Administração e Governança Pública#Modelos de administração pública: patrimonialista, burocrático, gerencial]]: o modelo burocrático no setor público.
-> - [[#Departamentalização: tipos, vantagens e desvantagens]]: os critérios que a divisional e a matricial usam.
-
-### Configurações de Mintzberg
-- [ ] status [dom:: 2] [peso:: 2]
-
-**As 6 partes básicas** (PDF p. 87–88): **cúpula estratégica**; **linha intermediária** (os "gerentes dos gerentes"); **núcleo operacional** (quem produz); **tecnoestrutura** (analistas que padronizam e planejam, fora da linha de autoridade); **assessoria de apoio** (copa, jurídico, portaria, fora do fluxo operacional); **ideologia** (a cultura, um "halo" em volta de tudo). As 3 primeiras formam a cadeia única de autoridade.
-
-**Os 6 mecanismos de coordenação** (p. 88–89): ajustamento mútuo; supervisão direta; padronização dos **processos**; padronização dos **resultados**; padronização das **habilidades** (padroniza o próprio trabalhador); padronização das **normas** (crenças compartilhadas).
-
-| Configuração | Mecanismo principal | Parte-chave | Ambiente |
-| --- | --- | --- | --- |
-| **Estrutura simples** (empreendedora) | supervisão direta | cúpula estratégica | dinâmico e simples |
-| **Burocracia mecanizada** | padronização dos **processos** | **tecnoestrutura** | estável e simples |
-| **Burocracia profissional** (ex.: hospital) | padronização das **habilidades** | núcleo operacional | estável e **complexo** |
-| **Forma divisionalizada** | padronização dos **resultados** | linha intermediária | mercados diversificados, estável em cada divisão |
-| **Adhocracia** | **ajustamento mútuo** | assessoria de apoio | instável, complexo e dinâmico |
-| **Missionária** (6ª) | padronização das **normas** | **ideologia** | organizações voluntárias, partidos, igrejas |
-
-⚠️ Mintzberg descreve **5** configurações e só no fim do livro sugere a **6ª** (missionária); Chiavenato fala em 5 (p. 90–91). Aceite 5 ou 6, conforme a banca.
-
-> [!tip]- Lupa: amarrar mecanismo e parte-chave
-> Cada configuração "puxa" para a parte que domina o seu mecanismo: quem padroniza processos é a tecnoestrutura (mecanizada); quem chega já padronizado pela formação é o profissional do núcleo (profissional); quem cobra resultado das divisões é a linha intermediária (divisionalizada); quem se ajusta entre si são os especialistas da assessoria (adhocracia).
-
-> [!info]- Ponte
-> - [[#Tipos de estrutura organizacional]]: estrutura simples, adhocrática e burocrática aparecem também lá.
-> - [[#Diferenciação, integração e modelos mecanicista × orgânico]]: Chiavenato agrupa as 5 configurações em desenhos mecanísticos e orgânicos (p. 90).
-
-## - Controle e avaliação
-- [ ] status [dom:: 2] [peso:: 2]
-
-*Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/10. Controle. Indicadores.pdf` (doutrina citada lá: Djalma Oliveira, Chiavenato, Maximiano, Sobral e Peci, Perrow, Josir Gomes). Redação própria; a página do PDF vai em cada ###.
-
-### Conceito, objetivos e características do controle
-- [ ] status [dom:: 0] [peso:: 2]
-
-**Controle (ou avaliação)** (PDF p. 5–6): a função administrativa que **monitora** as atividades, **compara** o resultado obtido com o planejado e **corrige** o rumo para que os objetivos sejam alcançados. Pressupõe o planejamento: sem objetivo definido antes, não há com o que comparar.
-
-- **Djalma Oliveira**: metodologia que, pela comparação com <mark style="background:#fff88f">padrões previamente estabelecidos</mark>, mede e avalia o desempenho para **realimentar** os tomadores de decisão, que corrigem ou reforçam esse desempenho.
-- **Chiavenato**: função que consiste em **medir e corrigir** o desempenho para assegurar que os objetivos e os planos sejam realizados.
-
-**Os 3 objetivos básicos** (p. 7):
-1. assegurar que os resultados e os objetivos planejados sejam alcançados;
-2. **corrigir os desvios negativos** (falhas e erros);
-3. <mark style="background:#fff88f">**reforçar os desvios positivos**</mark> (identificar as boas práticas e repeti-las ou aprimorá-las).
-
-⚠️ "O controle objetiva **exclusivamente** a correção de falhas" está **errado** (CESPE, EBSERH 2018, p. 7): ele também reforça o desempenho bom.
-
-**Características do controle eficaz** (Maximiano e Chiavenato, p. 8–9):
-
-| Característica | O que exige |
-| --- | --- |
-| **Orientação estratégica para resultados** (foco estratégico) | focar as atividades essenciais, que mais trazem resultado |
-| **Compreensão** (inteligibilidade) | linguagem simples, sem relatórios complicados nem estatística enganosa |
-| **Orientação rápida para as exceções** | identificar os desvios depressa, a partir de visão panorâmica |
-| **Flexibilidade** | julgamento individual, adaptável a novas situações |
-| **Autocontrole** | confiabilidade, participação e boa comunicação |
-| **Natureza positiva** | enfatizar desenvolvimento e melhoria; minimizar punição |
-| **Economia** | benefício maior que o custo do controle |
-| **Clareza e objetividade** | imparcial, acurado, "economia de palavras" |
-| **Aceitação** | aceito pelos controlados |
-| **Rapidez** | informação chega depressa a quem decide |
-| **Precisão** | informação precisa para a decisão |
-
-> [!info]- Ponte
-> - [[#- Processo organizacional e função administrativa]]: controle é o "C" do PODC; a Q40 da RFB 2023 (FGV) define o controle como "definir padrões, monitorar e avaliar desempenho".
-> - [[#Construção de indicadores: etapas, variáveis e mitos]]: o mito da medição absoluta repete a característica do foco estratégico.
-
-### Etapas do processo de controle
-- [ ] status [dom:: 0] [peso:: 2]
-
-**As 4 etapas** (PDF p. 10–11):
-
-| Etapa | O que acontece |
-| --- | --- |
-| **1. Definição dos objetivos** (padrões de desempenho) | fixa o resultado esperado |
-| **2. Monitoramento / medição / avaliação** | coleta informação sobre o desempenho **atual** (real) |
-| **3. Comparação** | confronta o desempenho atual com o padrão |
-| **4. Correção / realimentação / feedback** | corrige os desvios negativos e reforça os positivos |
-
-> [!tip]- Lupa: as 4 etapas
-> **A ideia:** sem padrão não há medida que signifique algo; sem comparação a medida não vira decisão; sem correção o controle é só registro.
-> **Passo a passo** (exemplo do PDF, p. 11): o concurseiro fixa a meta de 80 acertos em 100 (padrão) → faz um simulado (medição) → acerta 50 e confronta com os 80 (comparação) → aumenta as horas de estudo e as revisões (correção).
-> **Erro clássico:** alternativas com etapas inventadas ("ajuste dos instrumentos", "identificação da situação-problema") ou fora de ordem. Na AOCP (MP-BA 2013, p. 11–12), a certa era: parâmetros → medição do desempenho real → comparação → medidas corretivas, "ajustando o desempenho **ou os parâmetros**".
-
-> [!info]- Ponte
-> - [[#- Processo organizacional e função administrativa]]: o resumo do capítulo já lista as 4 etapas sob "Controlar".
-> - [[#Conceito, finalidades e componentes do indicador]]: padrão de comparação e meta são componentes do indicador.
-
-### Controle por nível: estratégico, tático e operacional
-- [ ] status [dom:: 0] [peso:: 2]
-
-Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p. 12–17):
-
-| | **Estratégico** (organizacional, institucional) | **Tático** | **Operacional** |
-| --- | --- | --- | --- |
-| Liga-se a | planejamento estratégico | planejamento tático | planejamento operacional |
-| Avalia | a organização **como um todo**, com informação interna e externa (forte orientação **externa**) | **unidades** (departamentos, áreas, divisões); a "articulação interna" | **tarefas e atividades** específicas; eficiência e consumo de recursos |
-| Conteúdo | genérico e sintético | menos genérico, mais detalhado | o mais detalhado e analítico |
-| Prazo | longo | médio | curto |
-| Exemplos | balanço contábil, relatórios financeiros, satisfação dos usuários, retorno sobre o investimento | controle orçamentário, contabilidade de custos | inventário de estoque, controle de qualidade, *just-in-time* |
-
-⚠️ **Controle orçamentário** (p. 15): <mark style="background:rgba(255,0,0,0.25)">**Chiavenato** o põe no controle **tático**</mark> (embora diga que orçamento é planejamento operacional); **Sobral e Peci**, no **operacional**. Aceite os dois conforme o contexto. O CESPE (TCE-PA 2016) deu como certo o orçamentário "nos níveis intermediários" como tático.
-
-> [!tip]- Lupa: qual nível é esse?
-> **A ideia:** pergunte **o que está sendo avaliado**. Organização inteira ou missão → estratégico; uma área → tático; uma tarefa ou processo de uma pessoa ou grupo → operacional.
-> **Passo a passo** (FGV, CM Salvador 2017, p. 16–17): "No nível tático, o foco do controle está..." → certa: **desempenho de unidades ou áreas**. As outras alternativas eram os outros níveis: capacidade de inovação, grau de realização da missão e desempenho financeiro global (estratégico); atividades e processos atribuídos a pessoas ou grupos (operacional).
-> **Erro clássico:** atribuir ao tático o que é "institucional" ou "a empresa em sua totalidade" (AOCP, FUNPAPA 2018, p. 17–18: assertiva errada).
-
-> [!info]- Ponte
-> - [[#Vantagens, etapas e níveis do planejamento]]: os três níveis do planejamento que o controle espelha.
-> - [[#Tipos de indicadores]]: indicadores estratégicos, táticos e operacionais seguem a mesma divisão.
-
-### Controle por momento: preventivo, simultâneo e posterior
-- [ ] status [dom:: 0] [peso:: 2]
-
-**Quanto ao momento** (PDF p. 18–19):
-
-| Tipo | Sinônimos | Quando | Foco | Postura |
-| --- | --- | --- | --- | --- |
-| **Preventivo** | preliminar, pré-ação, avaliação diagnóstica, *ex ante*, pré-controle | **antes** da atividade | <mark style="background:#fff88f">**insumos**</mark> (recursos, máquinas, matéria-prima) | proativo: evita o problema |
-| **Simultâneo** | concorrente, monitoramento, *in itinere* | **durante** a execução | <mark style="background:#fff88f">**processo**</mark> | reativo: detecta e corrige o desvio enquanto ocorre |
-| **Posterior** | pós-ação, avaliação somativa, feedback, por retroação, *ex post* | **depois** de encerrada | <mark style="background:#fff88f">**resultado**</mark> | busca as causas para que o erro não se repita no futuro |
-
-⚠️ O posterior **não corrige o desempenho atual** (a atividade já acabou): identifica as causas para corrigir as ações **futuras** (AOCP, EBSERH 2015, p. 20).
-
-> [!tip]- Lupa: entrada, processo, saída
-> **A ideia:** cada momento vigia um pedaço do sistema. Antes de começar só há insumo para inspecionar; durante, só o processo; depois, só o resultado.
-> **Passo a passo** (CCV-UFC 2017, p. 19): "O controle simultâneo está relacionado com os processos" → certa. "O feedback antecipa os problemas" → errada (quem antecipa é o preventivo). "O feedback corrige os problemas conforme ocorrem" → errada (é o simultâneo).
-> **Erro clássico:** a banca troca "feedback" (posterior) por "corrige enquanto acontece" (simultâneo), ou liga o preventivo às saídas.
-
-> [!info]- Ponte
-> - [[#Teoria dos Sistemas]]: entrada, processo, saída e retroalimentação, os mesmos elos que cada momento vigia.
-> - [[#Tipos de indicadores]]: indicador lag olha o resultado passado, como o controle posterior; o lead direciona o resultado futuro.
-
-### Outras classificações do controle
-- [ ] status [dom:: 0] [peso:: 2]
-
-**Níveis de Perrow** (PDF p. 21):
-- **1ª ordem**: supervisão direta (o dono controla os empregados; pequenas empresas);
-- **2ª ordem**: padronização de processos, por tecnologia (automação) e burocracia (regras racionais);
-- **3ª ordem**: controle por premissas e **cultura**, implícito, pelos valores e crenças compartilhados.
-
-**Quanto à orientação** (p. 21–22): **burocrático** (regras, normas, procedimentos); **de mercado** (participação de mercado, satisfação dos clientes); **de clã** (crenças e valores compartilhados, relações informais).
-
-**Quanto ao tipo de empresa** (Josir Gomes, p. 22):
-
-| Tipo | Empresa | Traço |
-| --- | --- | --- |
-| **Familiar** | familiar, em geral pequena | o dono controla; informal; fidelidade ao proprietário; sem mapeamento de processo |
-| **Burocrático** | grande, centralizada | normas rígidas e formais; destaca-se o "chefe" |
-| **Por resultado** | grande, em ambiente complexo e competitivo | descentralizada em **centros de responsabilidade**; o gerente responde só pelo que está sob seu controle |
-| ***Ad hoc*** | ambiente muito dinâmico e de alta tecnologia (consultoria, publicidade) | informal, autocontrole, decisões colegiadas de profissionais |
-
-**Sobre o comportamento das pessoas** (Maximiano, p. 22–23):
-- **formal**: o chefe usa o cargo (poder racional-legal), com recompensas e punições; a mera existência do chefe já controla;
-- **social**: o grupo ajusta o membro às suas normas (**conformidade social**), com censura, exclusão ou recompensa;
-- **técnico**: sistemas determinam direção, intensidade e frequência do comportamento, sem chefe nem colegas (relógio, faixa de rodagem, linha de montagem, orçamento). ⚠️ **Não premia** o desempenho.
-
-**Quanto à natureza do controlador** (p. 23): **judicial** (só o Judiciário; jurisdição una, decisão com força de coisa julgada); **legislativo** ou parlamentar (político e financeiro, espécie de controle externo); **administrativo** (autocontrole pela autotutela, espécie de controle interno).
-
-**Quanto à origem** (p. 23): **interno** (fiscalizador e fiscalizado na mesma estrutura, como a CGU no Executivo); **externo** (um Poder sobre outro, como o Congresso julgando as contas do Presidente); **popular** (o povo, diretamente ou por entidades).
-
-> [!quote]- Texto literal: CF/88, art. 74, § 2º (citado no PDF, p. 23)
-> "qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas da União".
-
-**Quanto à iniciativa** (p. 23): **de ofício** (espontâneo, pela autotutela) × **provocado** (por terceiro: recurso administrativo, ação judicial).
-
-> [!info]- Ponte
-> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: controle interno, externo, judicial e popular no regime jurídico.
-> - [[#Teoria da Burocracia (Weber)]]: o controle burocrático e o de 2ª ordem de Perrow vêm das regras racionais-legais.
-
-### O fator humano no controle
-- [ ] status [dom:: 0] [peso:: 2]
-
-**Efeitos comportamentais indesejados** (Sobral e Peci, PDF p. 54–55):
-- **Comportamento burocrático**: o esforço vai só para o que o sistema mede; bom desempenho nos parâmetros, mas rigidez e nenhum envolvimento com os problemas.
-- **Comportamento tático**: "táticas" para burlar o controle, como manipular informações diante de parâmetros irrealistas ou fixar metas fáceis demais.
-- **Resistência ao controle**: perda de autonomia ("liberdade"), medo diante da exposição dos erros e competição que reduz a integração social.
-
-**Estratégias de controle comportamental** (p. 55):
-- **Imposição externa**: as pessoas se movem por **recompensas e punições** externas.
-- **Motivação interna**: as pessoas se movem pelo **comprometimento** com os objetivos (realização, reconhecimento, autoestima).
-
-**Técnicas de controle comportamental** (p. 56–57):
-- **supervisão direta**: observação do desempenho; corrige à medida que o problema ocorre;
-- **avaliação de desempenho**: direciona o comportamento para obter boa avaliação;
-- **disciplina**: para quem ignora as regras ou tem desempenho reiteradamente insuficiente; deve ser **impessoal, consistente e imediata** à infração;
-- e ainda recrutamento e seleção, orientação, desenho de cargos, treinamento, estabelecimento de objetivos, formalização, incentivos e bônus, cultura organizacional.
-
-> [!warning]- Pendência
-> O quadro que compara imposição externa × motivação interna (PDF p. 55) é imagem; a nota traz só o texto. Conferir no PDF.
-
-> [!info]- Ponte
-> - [[#Conceito, motivação × desempenho e ciclo motivacional]]: motivação interna × imposição externa.
-> - [[#Desempenho, gestão e avaliação do desempenho]]: a avaliação de desempenho como técnica de controle.
 
 ## - Motivação
 - [ ] status [dom:: 2] [peso:: 2]

@@ -1209,6 +1209,27 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - **CM Taubaté (2022 · ID 4001221644 · Gab A · p. 106):** todos corretos: *baronesa / frieza / avareza* (*-esa* não derivado de adjetivo × *-eza* derivado).
 > - **IBGE (2019 · ID 274336724 · Gab C · p. 107):** INCORRETO afirmar que *deslizamentos* deveria ter S (vem de *deslizar*).
 
+### Acentos Diferenciais Vigentes e Extintos
+- **Acentos diferenciais obrigatórios mantidos pelo Acordo Ortográfico (LDI Ortografia e Acentuação, p. 52–53):**
+  1. <mark>Pôde</mark> (3ª pessoa do singular do pretérito perfeito do indicativo) × <mark>Pode</mark> (3ª pessoa do singular do presente do indicativo) do verbo *poder*.
+  2. <mark>Pôr</mark> (verbo infinitivo) × <mark>Por</mark> (preposição).
+  3. <mark>Têm / Vêm</mark> (3ª pessoa do plural) × <mark>Tem / Vem</mark> (3ª pessoa do singular) dos verbos *ter* e *vir*.
+- **Derivados de Ter e Vir (*manter, conter, intervir, provir*):**
+  - Singular leva acento agudo: <mark>ele mantém, ela provém, o governo intervém</mark> (oxítona terminada em -EM).
+  - Plural leva acento circunflexo: <mark>eles mantêm, elas provêm, os governos intervêm</mark> (diferencial de número).
+- ⚠️ **Diferenciais extintos pelo Acordo:** perderam totalmente o acento diferencial as formas *para* (verbo), *pela* (verbo), *polo* (substantivo) e *pera* (substantivo).
+
+> [!quote]- Resumo da aula: Acentos Diferenciais (LDI Ortografia e Acentuação, p. 52–53)
+> Utilizaremos o acento diferencial para diferenciar Pôde (pretérito perfeito do indicativo) de Pode (presente do indicativo). Além disso, a forma verbal pôr mantém o acento circunflexo para se diferenciar da preposição por. Por fim, aspecto muitíssimo cobrado em concordância verbal, temos o acento diferencial de número nos verbos ter e vir e seus derivados: Ele tem / Eles têm; Ela vem / Elas vêm; O governo intervém / Os governos intervêm. Três principais acentos diferenciais que permanecem: Pôde vs Pode; Pôr vs Por; Têm e vêm vs Tem e Vem. Palavras que NÃO trazem mais acentos diferenciais: pela (verbo), polo, pelo (substantivo), pera.
+
+> [!tip]- Lupa: Acento diferencial em verbos derivados de Ter e Vir
+> **A ideia em uma frase:** Verbo simples (*ter/vir*) só leva acento no plural (circunflexo); verbo derivado (*manter, intervir*) leva acento tanto no singular (agudo) quanto no plural (circunflexo).
+> **O passo a passo:** 1. Identifique o sujeito: singular ou plural? 2. Verbo primitivo: *ele tem / eles têm*; *ele vem / eles vêm*. 3. Verbo derivado: *ele mantém / eles mantêm*; *o juiz intervém / os juízes intervêm*. 4. No singular dos derivados, o acento é agudo porque são oxítonas terminadas em -em (*alguém, armazém*); no plural, o acento vira circunflexo para marcar concordância plural.
+> **O erro clássico:** A banca afirma que a forma do singular *intervem* ou *mantem* não leva acento (falso: são oxítonas em -em e exigem agudo) ou atribui acento circunflexo ao sujeito no singular.
+
+> [!info]- Ponte
+> [[ERRO PORTUGUÊS#08/10]] (Q1 IBAM Mauá #2575731) e [[P1 - Língua Portuguesa#Ortografia e acentuação gráfica]].
+
 ## Morfologia e classes de palavras
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
@@ -1798,6 +1819,186 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > [!info]- Ponte
 > [[P1 - Língua Portuguesa#Concordância nominal e verbal]] (`### Acentos Diferenciais Vigentes e Extintos`: *tem/têm, vem/vêm, mantém/mantêm*) e [[P1 - Língua Portuguesa#Transposição de Vozes Verbais na Reescrita]].
 
+## Sintaxe
+- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q9 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Sujeito: indeterminado, passiva sintética, sujeito simples; a certa é "(E) As duas últimas frases mostram sujeito claro."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q9]]
+
+![[Pasted image 20260907104824.png|809]]
+
+### Termos da oração: sujeito, complementos, predicativo, aposto, ordem direta e elipse
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Três grupos (PDF 8, p. 4–5):** essenciais (sujeito e predicado); integrantes (objeto direto, objeto indireto, complemento nominal, agente da passiva); acessórios (adjunto adnominal, adjunto adverbial, aposto). O vocativo fica fora dos três.
+- **Ordem direta:** sujeito + verbo + complemento + adjunto (*"A família teria comprado um novo apartamento no mesmo bairro"*). A FGV pede a frase "em ordem direta" e põe nas outras adjunto ou complemento antecipado.
+- **Sujeito:** oculto ou desinencial = **determinado** pela desinência (*encontramos* → nós); **indeterminado** = verbo na 3ª do plural sem referente (*Pagaram o imposto*) ou VTI/VI/VL + *se*; **inexistente** com verbo impessoal (*haver* = existir, fenômeno da natureza, tempo). VTD + *se* = sujeito paciente, claro (*Pagou-se o imposto*).
+- **Objeto direto preposicionado:** com nome de Deus ou pessoa (*amar a Deus*), pronome oblíquo tônico (*a mim*), *quem* (*a quem reclamar*), partitivo (*ler de tudo*) ou para evitar ambiguidade.
+- **Predicativo do sujeito:** qualidade ou estado atribuído ao sujeito pelo verbo de ligação ou por verbo significativo (*voltou cansado*); o adjetivo que funciona como predicativo é diferente do adjetivo adjunto (*é impossível ser ridículo*).
+- **Aposto explicativo** (entre vírgulas: *O Vasco, time do Rio,*) × **especificativo** (sem pausa, nomeia: *a praia da Pipa*, *o artilheiro Messi*); o adjunto adnominal tem valor de posse ou adjetivo (*o clima do Rio*).
+- **Elipse:** omissão de termo fácil de recuperar (*e as [páginas] dos jornais [trazem] fotos*); **pleonasmo** sintático: termo deslocado retomado por pronome (*Meu conselho, aceite-o*).
+
+> [!quote]- Texto literal (PDF 8, p. 36–37)
+> "O aposto “especificativo” não vem separado por pontuação e individualiza o seu referente."
+> "Porque não há valor adjetivo nem de posse."
+
+> [!example]- Questões FGV — Termos da oração (PDF 8, cap. 8.2.1 — 17 questões FGV)
+> - **TCE-PI (2025 · Certo/Errado · Gab Errado · p. 45):** o complemento de *pensar* não é só a primeira oração: são as duas coordenadas (*que... são naturais e [que] a improbidade é uma regra*).
+> - **CM São Paulo (2024 · ID 4001505013 · Gab C · p. 47):** adjetivo de função diferente das demais: *"É impossível ser ridículo dentro de um Mercedes"* (predicativo).
+> - **Pref. São José dos Campos (2024 · ID 4001726551 · Gab C · p. 50):** em ordem direta: *"A família teria comprado um novo apartamento no mesmo bairro, neste final de semana"*.
+> - **Pref. São José dos Campos (2024 · ID 4001507572 · Gab C · p. 51):** objeto direto preposicionado de caso diferente: *"não têm a quem reclamar"* (pronome *quem*).
+> - **MP-SP (2023 · ID 4001372704 · Gab B · p. 52):** em ordem direta: *"A Inglaterra é o paraíso das mulheres..."*.
+> - **SEJUSP-MG (2022 · ID 4001215168 · Gab C · p. 55):** termo elíptico em *"Trabalhou a noite inteira?"* (sujeito).
+> - **SEJUSP-MG (2022 · ID 4001215174 · Gab E · p. 55):** ordem direta: *"O Vasco, time do Rio, joga amanhã em São Paulo"*.
+> - **PM-SP (2022 · ID 4001173633 · Gab A · p. 57):** preposição exigida por termo anterior: *com* (regência de termo anterior).
+> - **SEAD-AP (2022 · ID 4001240280 · Gab B · p. 57):** pleonasmo bem feito por deslocamento: *"Meu conselho, aceite-o"*.
+> - **IBGE (2019 · ID 274390198 · Gab C · p. 60):** sujeito explícito adequado para *"Caso contrário, varrerá até a Rua 1"*: *o infrator da "lei"*.
+> - **BANESTES (2018 · ID 1476971631 · Gab A · p. 63):** ordem direta: *"O medo tem muitos olhos e enxerga coisas nos subterrâneos"*.
+> - **DPE-RJ (2014 · ID 1489343849 · Gab B · p. 70):** em *"Quem vive e estuda problemas, ajuda a achar soluções"*, *quem* é sujeito.
+> - **Pref. Recife (2014 · Auditor do Tesouro Municipal · ID 395871479 · Gab B · p. 71):** *"dos maus costumes"* é a especificação dos *costumes* mencionados (aposto).
+> - **TJ-RJ (2014 · ID 1623147138 · Gab A · p. 72):** mesma adição de dois adjetivos que *"não só muitas, mas infindas"*: *"arraigada e onipresente cultura"*.
+> - **TJ-RJ (2014 · ID 1625973230 · Gab A · p. 73):** classes diferentes: *"mais água"* (pronome indefinido) × *"mais ricas"* (advérbio).
+> - **SEFAZ-RJ (2011 · Auditor Fiscal · ID 32497077 · Gab D · p. 78):** *sujeitas* exerce a função de **predicativo do sujeito**.
+> - **TRE-PA (2010 · ID 4000451738 · Gab B · p. 85):** verbo no plural sem referente na fala do aluno: sujeito **indeterminado**.
+
+
+### Complemento nominal × adjunto adnominal: agente × paciente
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Quando não há dúvida (PDF 8, p. 26):** ligado a adjetivo ou advérbio, é complemento nominal; sem preposição, é adjunto; ligado a substantivo concreto, é adjunto; substantivo abstrato com preposição diferente de *de*, em geral complemento.
+- **O caso difícil:** substantivo abstrato + *de*. Valor **paciente** (alvo da ação: *redução da maioridade, inclusão de jovens, utilização de bebidas*) = complemento nominal. Valor **agente** ou de posse (*impactos das denúncias, criação de Deus*) ou troca por adjetivo (*transporte de mercadorias* × *centro de detenção*) = adjunto adnominal.
+- **Teste:** transforme o nome em verbo; se o termo vira objeto, é complemento (*reduzir a maioridade*); se vira sujeito, é adjunto (*as denúncias impactam*).
+- **Núcleo × termo:** a FGV pede o vocábulo que é núcleo de uma função, e não termo acessório dentro dela.
+
+> [!quote]- Texto literal (PDF 8, p. 26 e 29)
+> "O termo preposicionado tem sentido agente: adjunto adnominal."
+> "O termo preposicionado tem sentido paciente, de alvo: complemento nominal."
+> "Lembre-se: o complemento nominal completa substantivo, adjetivo ou advérbio e tem valor paciente; o adjunto adnominal tem valor agente ou de posse e apenas caracteriza o nome."
+
+> [!tip]- Lupa: agente ou paciente em 10 segundos
+> **A ideia em uma frase:** em *X de Y*, pergunte se Y faz a ação de X ou sofre a ação de X.
+> **O passo a passo:** 1. O nome X é abstrato de ação (*redução, ampliação, cobrança*)? 2. Verbalize: *reduzir a maioridade* (Y sofre) = complemento; *as denúncias impactam* (Y faz) = adjunto. 3. Se X é concreto ou Y vira adjetivo (*de detenção = prisional*), adjunto.
+> **O erro clássico:** marcar complemento só porque há *de* depois de substantivo abstrato; a FGV pede justamente o agente (*impactos das denúncias*) no meio de pacientes.
+
+> [!example]- Questões FGV — Complemento nominal × adjunto adnominal (PDF 8, cap. 8.2.1 — 12 questões FGV)
+> - **Pref. Salvador (2019 · Agente de Fiscalização · ID 329691465 · Gab D · p. 59):** mesma função: *"de que o planeta precisa urgentemente de nossos cuidados"* e *"do meio ambiente"* (complementos nominais).
+> - **TJ-SC (2018 · ID 1659585752 · Gab D · p. 62):** o vocábulo sublinhado que é núcleo de função, e não termo acessório, está na frase *"Isso também é verdadeiro em relação à capacidade de investir mais ou menos em seu próprio bem-estar e no dos outros"*.
+> - **Pref. Niterói (2018 · ID 1983210698 · Gab A · p. 63):** complemento de termo anterior: *"às fontes murmurantes"*.
+> - **CODEBA (2015 · ID 1659163805 · Gab B · p. 64):** função diferente das demais: *"por impactos das denúncias"* (agente).
+> - **TJ-PI (2015 · ID 1637037842 · Gab D · p. 65):** complemento: *"cobrança de pedágio"*.
+> - **TJ-RO (2015 · ID 1497515292 · Gab D · p. 67):** agente do termo anterior, não paciente: *"reservas de petróleo"*.
+> - **SMF Niterói (2015 · Agente Fazendário · ID 934758138 · Gab D · p. 68):** em *"redução da maioridade penal"* e *"inclusão de jovens"*, os dois termos são **complementos nominais**.
+> - **DPE-RJ (2014 · ID 1498625519 · Gab E · p. 69):** complemento, não adjunto: *"ampliação das liberdades"*.
+> - **Polícia Penal-MA (2013 · ID 1012476341 · Gab E · p. 74):** função diferente de *"de detenção"* (adjunto): *"transporte de mercadorias"* (complemento).
+> - **DETRAN-MA (2013 · ID 981443487 · Gab C · p. 75):** paciente do termo anterior: *"utilização de bebidas alcoólicas"*.
+> - **INEA-RJ (2013 · ID 1486919788 · Gab B · p. 75):** função diferente das demais: *"Redução de riscos"* (complemento).
+> - **TRE-PA (2010 · ID 4000450479 · Gab B · p. 84):** *"para a consolidação da democracia e o permanente desenvolvimento da cidadania"*: complemento nominal e complemento nominal.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q7 (gab. C · oficial, definitivo)
+> **Trecho usado:** "O caso difícil: substantivo abstrato + *de*. Valor paciente (alvo da ação: *redução da maioridade, inclusão de jovens, utilização de bebidas*) = complemento nominal. Valor…"
+> **Como cobrou:** conceito — *de esquecer* completa o substantivo abstrato *tendência*; a certa é "(C) “de esquecer” é um termo dependente sintaticamente do substantivo “tendência”."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q7]]
+
+
+### Período composto: orações reduzidas × desenvolvidas e valores adverbiais
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Desenvolvida × reduzida (PDF 9, p. 28):** a desenvolvida tem conectivo (conjunção ou pronome relativo) e verbo conjugado; a reduzida não tem conectivo e traz o verbo em forma nominal (infinitivo, gerúndio, particípio), às vezes com preposição.
+- **Desenvolver:** inserir o conectivo e conjugar o verbo, mantendo o sujeito e a voz: *É preciso fazer uma reflexão* → *que se faça uma reflexão*; *Ao analisar o progresso* → *Quando se analisa* (temporal); *Terminado o serviço* → *Assim que terminou o serviço*. Com sujeito indeterminado ou genérico, a desenvolvida usa *se* ou a 1ª do plural (*que desenvolvamos*, *que relembremos*).
+- **Erros que a FGV planta:** trocar o sujeito ou o tempo ao desenvolver; manter infinitivo depois do conectivo; nominalização com regência diferente.
+- **Valor adverbial:** temporal, causal, condicional (*se, caso, desde que*), concessiva, final (*para*), consecutiva. Adjunto adverbial de lugar e finalidade (*nas redes sociais*, *para aproveitar as férias*).
+- **Oração adjetiva trocada por adjetivo** e **classe do *que*** (pronome relativo × conjunção integrante): ponte para [[P1 - Língua Portuguesa#Regência com Pronomes Relativos]].
+
+> [!quote]- Texto literal (PDF 9, p. 28)
+> "As desenvolvidas terão conjunção integrante, pronome relativo ou conjunções adverbiais. Além disso, o verbo estará conjugado."
+> "Basicamente, desenvolver uma oração reduzida é (1) inserir nela uma conjunção (ou pronome relativo); e (2) conjugar seu verbo."
+
+> [!tip]- Lupa: desenvolver sem mudar o sentido
+> **A ideia em uma frase:** a desenvolvida tem de dizer exatamente o mesmo: mesmo sujeito, mesma voz, mesmo tempo, mesma circunstância.
+> **O passo a passo:** 1. Ache o sujeito da reduzida (às vezes indeterminado). 2. Escolha o conectivo pelo valor (*que* integrante, *quando*, *para que*, *se*). 3. Conjugue no tempo pedido pelo verbo da principal (*é natural* → subjuntivo).
+> **O erro clássico:** desenvolver com sujeito novo ou com o verbo no indicativo depois de *é preciso, é natural, é bom* (o certo é subjuntivo).
+
+> [!example]- Questões FGV — Período composto (PDF 9, cap. 9.6.1 a 9.12, e PDF 8 — 16 questões FGV)
+> - **TCE-ES (2022 · ID 4001328171 · Gab C · p. 24):** sem oração condicional: *"O mundo não gira em torno de você... Só quando você bebe demais"*.
+> - **SEFAZ-RJ (2011 · Analista de Controle · ID 33733634 · Gab D · p. 27):** *"Ao analisar o progresso da humanidade"* tem valor **temporal** (*quando se analisa*).
+> - **TJ-RJ (2024 · Gab B · p. 33):** reduzida bem substituída: *"para ser feliz"* → *"para que seja feliz"*.
+> - **PC-SC (2024 · ID 4001523655 · Gab B · p. 35):** desenvolvida adequada: *"sempre crê poder melhorá-la"* → *"sempre crê que possa melhorá-la"*.
+> - **CM Taubaté (2022 · ID 4001220892 · Gab E · p. 36):** desenvolvida correta: *"ter a nossa disposição"* → *"que tenhamos a nossa disposição"*.
+> - **SEAD-AP (2022 · ID 4001240284 · Gab E · p. 37):** erro na passagem para desenvolvida e para estrutura nominal em *"sem nos preocupar em saber se eles tinham outras"*.
+> - **PM-SP (2022 · ID 4001170922 · Gab E · p. 38):** *"É preciso fazer uma reflexão"* → *"É preciso que se faça uma reflexão"*.
+> - **TJ-CE (2019 · ID 272735373 · Gab A · p. 38):** *"É natural desejar que se faça justiça"* → *"que se deseje que se faça justiça"*.
+> - **TJ-SC (2018 · ID 1659497349 · Gab E · p. 39):** *"é necessário desenvolver uma sabedoria excepcional"* → *"que desenvolvamos..."*.
+> - **BANESTES (2018 · ID 4000444725 · Gab C · p. 40):** *"seja bom relembrar este dia"* → *"que relembremos este dia"*.
+> - **TJ-SC (2018 · ID 1663241485 · Gab E · p. 40):** *"não poder dar-se amor a quem se ama"* → *"que não se possa dar amor"*.
+> - **CODEBA (2015 · ID 1914553998 · Gab C · p. 42):** desenvolvida trocada por reduzida adequada: *"para que sejam vistas"* → *"para serem vistas"*.
+> - **Pref. São José dos Campos (2024 · Técnico Tributário · ID 4001505540 · Gab E · p. 58):** classe do *que* corretamente indicada: *"passa para trás os que venceram"* = pronome relativo.
+> - **TJ-RN (2023 · Gab A · p. 82):** oração adjetiva bem trocada por adjetivo: *"que desperta entusiasmo"* → *motivadora*.
+> - **PM-SP (2020 · Gab D · p. 86):** *"nas redes sociais"* e *"para aproveitar as férias"*: **lugar e finalidade**.
+> - **SEFAZ-RJ (2011 · Auditor Fiscal · ID 32557651 · Gab E · PDF 8 p. 82):** análise de período (coordenadas aditiva e alternativa, passivas com e sem agente, adjetivas desenvolvidas e reduzida): **todas as afirmativas corretas**.
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q8 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Desenvolver: inserir o conectivo e conjugar o verbo, mantendo o sujeito e a voz: *É preciso fazer uma reflexão* → *que se faça uma reflexão*;…"
+> **Como cobrou:** troca de termo — *para fazer* → *para que se faça*; a certa é "(A) Para fazer um bom soldado é necessária uma certa dose de sacrifício. / Para que se faça."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q8]]
+
+
+### Paralelismo sintático
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Regra (PDF 9, p. 43):** só se coordenam termos de mesma forma: adjetivo com adjetivo, termo preposicionado com termo preposicionado, reduzida com reduzida, desenvolvida com desenvolvida. *Primo inteligente e que tem dinheiro* → *inteligente e rico*; *por estar desempregado e porque aspiro* → *por estar desempregado e por aspirar*.
+- **Na enumeração:** <mark class="prova" style="background:rgba(0,170,170,0.28)">mesma estrutura em cada item</mark> (*Brastemp economiza mais. Brastemp demora menos. Brastemp assa melhor*); repetir ou não a preposição e o artigo de forma uniforme (ponte para o paralelismo da crase em [[P1 - Língua Portuguesa#Crase: obrigatória, proibida e facultativa]]).
+
+> [!quote]- Texto literal (PDF 9, p. 43)
+> "Como o nome sugere, paralelismo é o uso de estruturas paralelas, simétricas, com estrutura gramatical idêntica ou semelhante."
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q7 (gab. C · oficial)
+> **Trecho usado:** "Na enumeração: mesma estrutura em cada item (*Brastemp economiza mais. Brastemp demora menos. Brastemp assa melhor*); repetir ou não a preposição e o artigo de…"
+> **Como cobrou:** conceito — Estrutura paralelística; a certa é "(C) “Algum dinheiro evita preocupações. Muito dinheiro as atrai.”"
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q7]]
+
+> [!example]- Questões FGV — Paralelismo (PDF 9, cap. 9.7.1 e 9.8.1 — 3 questões FGV)
+> - **TJ-RN (2023 · ID 4001366863 · Gab C · p. 50):** frase publicitária com paralelismo: *"Brastemp economiza mais. Brastemp demora menos. Brastemp assa melhor."*
+> - **CGU (2021 · ID 4000999925 · Gab B · p. 50):** paralelismo correto: *"uma lei que é dura e que pode dar jeito no setor"* (duas adjetivas).
+> - **SEFIN-RO (2018 · Contador · ID 50733411 · Gab A · p. 41):** para igualar *"Se hoje é possível existir redes sociais; se é possível que pessoas se organizem"*, a primeira deveria ser *"Se é possível que existam redes sociais"*.
+
+
+
+### As Funções Sintáticas da Partícula "SE"
+- **Quadro das 6 funções da partícula SE (LDI Correlação Verbal e Vozes Verbais, p. 20):**
+  1. <mark>Pronome Apassivador (Partícula Apassivadora):</mark> ocorre com Verbo Transitivo Direto (VTD) ou Transitivo Direto e Indireto (VTDI). O sujeito é paciente e o verbo <mark>concorda obrigatoriamente com ele</mark> (*"Vendem-se casas" = casas são vendidas; "Fez-se o silêncio" = o silêncio foi feito*).
+  2. <mark>Índice de Indeterminação do Sujeito (IIS):</mark> ocorre com Verbo Transitivo Indireto (VTI), Intransitivo (VI) ou de Ligação (VL). Não há sujeito paciente; o sujeito é indeterminado e o verbo <mark>permanece obrigatoriamente na 3ª pessoa do singular</mark> (*"Precisa-se de médicos", "Vive-se bem aqui", "Era-se feliz"*).
+  3. <mark>Pronome Reflexivo:</mark> indica ação praticada e sofrida pelo mesmo sujeito (= *a si mesmo*). Exerce função sintática de objeto direto ou indireto (*"O menino feriu-se com a faca [OD]", "Eles deram-se uma nova chance [OI]"*).
+  4. <mark>Pronome Recíproco:</mark> indica ação mútua entre dois ou mais sujeitos (= *um ao outro, mutuamente*). Exige sujeito no plural ou composto (*"Os noivos beijaram-se", "Ana e Pedro cumprimentaram-se"*).
+  5. <mark>Parte Integrante do Verbo (PIV):</mark> integra verbos essencialmente pronominais (que expressam sentimentos, atitudes ou fenômenos mentais), sem exercer função sintática (*"Ele queixou-se da prova", "Arrependeu-se do ato", "Suicidou-se"*).
+  6. <mark>Conjunção Subordinativa:</mark> integrante (*"Não sei se ele vem"* = *não sei isso*) ou condicional (*"Se chover, não irei"* = *caso chova*).
+
+| Função do SE | Transitividade verbal | Sujeito | Flexão do verbo | Equivalência |
+| --- | --- | --- | --- | --- |
+| Pronome Apassivador | VTD ou VTDI | Sujeito Paciente | <mark>Singular ou Plural</mark> | Admite conversão para passiva analítica (*casas são vendidas*) |
+| Índice de Indeterminação | VTI, VI ou VL | Indeterminado | <mark>Sempre no Singular</mark> (3ª p.) | Preposição obrigatória após VTI (*de médicos*) |
+| Pronome Reflexivo | VTD ou VTDI | Agente e Paciente | Singular ou Plural | Equivale a *a si mesmo* |
+| Pronome Recíproco | VTD ou VTDI | Plural ou Composto | Plural | Equivale a *um ao outro / mutuamente* |
+| Parte Integrante (PIV) | Verbo pronominal | Agente | Conforme a pessoa | Verbo não existe sem o pronome (*queixar-se*) |
+| Conjunção | Oração subordinada | — | — | Integrante (= *isso*) ou Condicional (= *caso*) |
+
+> [!quote]- Texto literal: As funções do SE (LDI Correlação Verbal e Vozes Verbais, p. 20)
+> Como a banca gosta de perguntar "qual a função do SE", segue o resumo: pronome apassivador (VTD + SE; o sujeito é paciente e o verbo concorda com ele: Vendem-se casas); índice de indeterminação do sujeito (VTI, VI ou VL + SE; verbo sempre no singular: Precisa-se de médicos; Vive-se bem); pronome reflexivo (= a si mesmo: Ela se feriu); pronome recíproco (= um ao outro: Eles se abraçaram); parte integrante do verbo (verbos pronominais, sem função sintática: Ele se queixou); conjunção (Não sei se ele vem; Se chover, não vou).
+
+> [!tip]- Lupa: O teste do filtro para diferenciar Partícula Apassivadora de Índice de Indeterminação
+> **A ideia em uma frase:** Se o verbo pede objeto direto (sem preposição), o SE apassiva e o verbo vai para o plural; se há preposição (VTI), o SE indetermina e o verbo fica travado no singular.
+> **O passo a passo:** 1. Olhe para o verbo e faça a pergunta sintática: quem vende, vende algo? Sim (VTD) → se o termo seguinte for plural (*casas*), ele é o sujeito e o verbo vai para o plural (*"Vendem-se casas"*). Teste definitivo: consegue falar *"casas são vendidas"*? Consegue → é pronome apassivador. 2. O verbo pede preposição (*precisar de, tratar de, assistir a*)? Sim (VTI) → o termo com preposição é objeto indireto e NÃO pode ser sujeito. O SE é índice de indeterminação e o verbo fica congelado no singular (*"Precisa-se de técnicos"*, jamais *"Precisam-se"*).
+> **O erro clássico:** A banca coloca um substantivo no plural após preposição (*"Trata-se de assuntos urgentes"*) e sugere flexionar o verbo no plural (*"Tratam-se de assuntos..."* ❌); com preposição após o verbo, a flexão no plural é proibida.
+
+> [!info]- Ponte
+> [[P1 - Língua Portuguesa#Concordância nominal e verbal]] (L332) e [[P1 - Língua Portuguesa#Colocação pronominal]] (L433).
+
+> [!example]- Questões FGV — Partícula SE (PDF 9, cap. 9.10.1 — 3 questões FGV)
+> - **CGE-SC (2023 · Auditor do Estado · ID 4001321253 · Gab C · p. 66):** *se* de função diferente das demais em *"É preciso se livrar da convicção..."* (parte do verbo pronominal).
+> - **SEAD-AP (2022 · ID 4001240286 · Gab A · p. 66):** *"Não se deliberam sentimentos; ama-se ou aborrece-se"*: pronome apassivador / indeterminador do sujeito / indeterminador do sujeito.
+> - **Pref. Salvador (2019 · Agente de Fiscalização · ID 329670413 · Gab E · p. 67):** reescrita incorreta *"Comete-se as mesmas falhas"* (o certo é *cometem-se*: VTD + *se*, o verbo concorda).
+
 ## Concordância nominal e verbal
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
@@ -1824,27 +2025,6 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **Trecho usado:** "Incorreta. Com a construção "cada um", o verbo concorda no singular: "cada um desses modelos estará mostrando"."
 > **Como cobrou:** troca de termo — *cada um* pede verbo no singular; a certa é "(D) Cada um desses modelos estará mostrando, na prática, suas qualidades e seus defeitos, num prazo máximo de dois anos."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q12]]
-
-### Acentos Diferenciais Vigentes e Extintos
-- **Acentos diferenciais obrigatórios mantidos pelo Acordo Ortográfico (LDI Ortografia e Acentuação, p. 52–53):**
-  1. <mark>Pôde</mark> (3ª pessoa do singular do pretérito perfeito do indicativo) × <mark>Pode</mark> (3ª pessoa do singular do presente do indicativo) do verbo *poder*.
-  2. <mark>Pôr</mark> (verbo infinitivo) × <mark>Por</mark> (preposição).
-  3. <mark>Têm / Vêm</mark> (3ª pessoa do plural) × <mark>Tem / Vem</mark> (3ª pessoa do singular) dos verbos *ter* e *vir*.
-- **Derivados de Ter e Vir (*manter, conter, intervir, provir*):**
-  - Singular leva acento agudo: <mark>ele mantém, ela provém, o governo intervém</mark> (oxítona terminada em -EM).
-  - Plural leva acento circunflexo: <mark>eles mantêm, elas provêm, os governos intervêm</mark> (diferencial de número).
-- ⚠️ **Diferenciais extintos pelo Acordo:** perderam totalmente o acento diferencial as formas *para* (verbo), *pela* (verbo), *polo* (substantivo) e *pera* (substantivo).
-
-> [!quote]- Resumo da aula: Acentos Diferenciais (LDI Ortografia e Acentuação, p. 52–53)
-> Utilizaremos o acento diferencial para diferenciar Pôde (pretérito perfeito do indicativo) de Pode (presente do indicativo). Além disso, a forma verbal pôr mantém o acento circunflexo para se diferenciar da preposição por. Por fim, aspecto muitíssimo cobrado em concordância verbal, temos o acento diferencial de número nos verbos ter e vir e seus derivados: Ele tem / Eles têm; Ela vem / Elas vêm; O governo intervém / Os governos intervêm. Três principais acentos diferenciais que permanecem: Pôde vs Pode; Pôr vs Por; Têm e vêm vs Tem e Vem. Palavras que NÃO trazem mais acentos diferenciais: pela (verbo), polo, pelo (substantivo), pera.
-
-> [!tip]- Lupa: Acento diferencial em verbos derivados de Ter e Vir
-> **A ideia em uma frase:** Verbo simples (*ter/vir*) só leva acento no plural (circunflexo); verbo derivado (*manter, intervir*) leva acento tanto no singular (agudo) quanto no plural (circunflexo).
-> **O passo a passo:** 1. Identifique o sujeito: singular ou plural? 2. Verbo primitivo: *ele tem / eles têm*; *ele vem / eles vêm*. 3. Verbo derivado: *ele mantém / eles mantêm*; *o juiz intervém / os juízes intervêm*. 4. No singular dos derivados, o acento é agudo porque são oxítonas terminadas em -em (*alguém, armazém*); no plural, o acento vira circunflexo para marcar concordância plural.
-> **O erro clássico:** A banca afirma que a forma do singular *intervem* ou *mantem* não leva acento (falso: são oxítonas em -em e exigem agudo) ou atribui acento circunflexo ao sujeito no singular.
-
-> [!info]- Ponte
-> [[ERRO PORTUGUÊS#08/10]] (Q1 IBAM Mauá #2575731) e [[P1 - Língua Portuguesa#Ortografia e acentuação gráfica]].
 
 ### Concordância em Locuções Verbais na Voz Passiva Sintética
 - **Concordância do verbo auxiliar com o sujeito paciente:** em locuções passivas sintéticas formadas por pronome apassivador SE, o pronome pode ligar-se ao verbo auxiliar ou ao infinitivo, e é o <mark>verbo auxiliar que deve concordar obrigatoriamente em número com o sujeito paciente</mark> (*"Deverão exibir-se advertências"* ou *"Devem-se exibir advertências"* = *advertências devem ser exibidas*) (LDI Correlação Verbal e Vozes Verbais, p. 22–24).
@@ -2149,186 +2329,6 @@ Em "de afastar usuários das complexidades", há oração subordinada reduzida d
 > - **TJ-AL (2018 · Gab D · p. 68):** *"colocarão à disposição"* tem a mesma causa de *"Saiu à procura da namorada"*: locução prepositiva feminina.
 > - **Agente de Trânsito (2014 · Gab D · p. 82):** em *"dando ênfase àquelas"*, o acento é a junção da preposição *a* com a 1ª vogal de *aquelas*.
 > - **Agente Educacional (2014 · Gab B · p. 83):** pedem a preposição em *"mandavam... à farmácia"*, *"associados ao ódio e à improdutividade"* e *"associados... à sensualidade"*: **mandavam / associados / associados**.
-
-## Sintaxe
-- [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q9 (gab. E · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Sujeito: indeterminado, passiva sintética, sujeito simples; a certa é "(E) As duas últimas frases mostram sujeito claro."
-> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q9]]
-
-![[Pasted image 20260907104824.png|809]]
-
-### Termos da oração: sujeito, complementos, predicativo, aposto, ordem direta e elipse
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Três grupos (PDF 8, p. 4–5):** essenciais (sujeito e predicado); integrantes (objeto direto, objeto indireto, complemento nominal, agente da passiva); acessórios (adjunto adnominal, adjunto adverbial, aposto). O vocativo fica fora dos três.
-- **Ordem direta:** sujeito + verbo + complemento + adjunto (*"A família teria comprado um novo apartamento no mesmo bairro"*). A FGV pede a frase "em ordem direta" e põe nas outras adjunto ou complemento antecipado.
-- **Sujeito:** oculto ou desinencial = **determinado** pela desinência (*encontramos* → nós); **indeterminado** = verbo na 3ª do plural sem referente (*Pagaram o imposto*) ou VTI/VI/VL + *se*; **inexistente** com verbo impessoal (*haver* = existir, fenômeno da natureza, tempo). VTD + *se* = sujeito paciente, claro (*Pagou-se o imposto*).
-- **Objeto direto preposicionado:** com nome de Deus ou pessoa (*amar a Deus*), pronome oblíquo tônico (*a mim*), *quem* (*a quem reclamar*), partitivo (*ler de tudo*) ou para evitar ambiguidade.
-- **Predicativo do sujeito:** qualidade ou estado atribuído ao sujeito pelo verbo de ligação ou por verbo significativo (*voltou cansado*); o adjetivo que funciona como predicativo é diferente do adjetivo adjunto (*é impossível ser ridículo*).
-- **Aposto explicativo** (entre vírgulas: *O Vasco, time do Rio,*) × **especificativo** (sem pausa, nomeia: *a praia da Pipa*, *o artilheiro Messi*); o adjunto adnominal tem valor de posse ou adjetivo (*o clima do Rio*).
-- **Elipse:** omissão de termo fácil de recuperar (*e as [páginas] dos jornais [trazem] fotos*); **pleonasmo** sintático: termo deslocado retomado por pronome (*Meu conselho, aceite-o*).
-
-> [!quote]- Texto literal (PDF 8, p. 36–37)
-> "O aposto “especificativo” não vem separado por pontuação e individualiza o seu referente."
-> "Porque não há valor adjetivo nem de posse."
-
-> [!example]- Questões FGV — Termos da oração (PDF 8, cap. 8.2.1 — 17 questões FGV)
-> - **TCE-PI (2025 · Certo/Errado · Gab Errado · p. 45):** o complemento de *pensar* não é só a primeira oração: são as duas coordenadas (*que... são naturais e [que] a improbidade é uma regra*).
-> - **CM São Paulo (2024 · ID 4001505013 · Gab C · p. 47):** adjetivo de função diferente das demais: *"É impossível ser ridículo dentro de um Mercedes"* (predicativo).
-> - **Pref. São José dos Campos (2024 · ID 4001726551 · Gab C · p. 50):** em ordem direta: *"A família teria comprado um novo apartamento no mesmo bairro, neste final de semana"*.
-> - **Pref. São José dos Campos (2024 · ID 4001507572 · Gab C · p. 51):** objeto direto preposicionado de caso diferente: *"não têm a quem reclamar"* (pronome *quem*).
-> - **MP-SP (2023 · ID 4001372704 · Gab B · p. 52):** em ordem direta: *"A Inglaterra é o paraíso das mulheres..."*.
-> - **SEJUSP-MG (2022 · ID 4001215168 · Gab C · p. 55):** termo elíptico em *"Trabalhou a noite inteira?"* (sujeito).
-> - **SEJUSP-MG (2022 · ID 4001215174 · Gab E · p. 55):** ordem direta: *"O Vasco, time do Rio, joga amanhã em São Paulo"*.
-> - **PM-SP (2022 · ID 4001173633 · Gab A · p. 57):** preposição exigida por termo anterior: *com* (regência de termo anterior).
-> - **SEAD-AP (2022 · ID 4001240280 · Gab B · p. 57):** pleonasmo bem feito por deslocamento: *"Meu conselho, aceite-o"*.
-> - **IBGE (2019 · ID 274390198 · Gab C · p. 60):** sujeito explícito adequado para *"Caso contrário, varrerá até a Rua 1"*: *o infrator da "lei"*.
-> - **BANESTES (2018 · ID 1476971631 · Gab A · p. 63):** ordem direta: *"O medo tem muitos olhos e enxerga coisas nos subterrâneos"*.
-> - **DPE-RJ (2014 · ID 1489343849 · Gab B · p. 70):** em *"Quem vive e estuda problemas, ajuda a achar soluções"*, *quem* é sujeito.
-> - **Pref. Recife (2014 · Auditor do Tesouro Municipal · ID 395871479 · Gab B · p. 71):** *"dos maus costumes"* é a especificação dos *costumes* mencionados (aposto).
-> - **TJ-RJ (2014 · ID 1623147138 · Gab A · p. 72):** mesma adição de dois adjetivos que *"não só muitas, mas infindas"*: *"arraigada e onipresente cultura"*.
-> - **TJ-RJ (2014 · ID 1625973230 · Gab A · p. 73):** classes diferentes: *"mais água"* (pronome indefinido) × *"mais ricas"* (advérbio).
-> - **SEFAZ-RJ (2011 · Auditor Fiscal · ID 32497077 · Gab D · p. 78):** *sujeitas* exerce a função de **predicativo do sujeito**.
-> - **TRE-PA (2010 · ID 4000451738 · Gab B · p. 85):** verbo no plural sem referente na fala do aluno: sujeito **indeterminado**.
-
-
-### Complemento nominal × adjunto adnominal: agente × paciente
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Quando não há dúvida (PDF 8, p. 26):** ligado a adjetivo ou advérbio, é complemento nominal; sem preposição, é adjunto; ligado a substantivo concreto, é adjunto; substantivo abstrato com preposição diferente de *de*, em geral complemento.
-- **O caso difícil:** substantivo abstrato + *de*. Valor **paciente** (alvo da ação: *redução da maioridade, inclusão de jovens, utilização de bebidas*) = complemento nominal. Valor **agente** ou de posse (*impactos das denúncias, criação de Deus*) ou troca por adjetivo (*transporte de mercadorias* × *centro de detenção*) = adjunto adnominal.
-- **Teste:** transforme o nome em verbo; se o termo vira objeto, é complemento (*reduzir a maioridade*); se vira sujeito, é adjunto (*as denúncias impactam*).
-- **Núcleo × termo:** a FGV pede o vocábulo que é núcleo de uma função, e não termo acessório dentro dela.
-
-> [!quote]- Texto literal (PDF 8, p. 26 e 29)
-> "O termo preposicionado tem sentido agente: adjunto adnominal."
-> "O termo preposicionado tem sentido paciente, de alvo: complemento nominal."
-> "Lembre-se: o complemento nominal completa substantivo, adjetivo ou advérbio e tem valor paciente; o adjunto adnominal tem valor agente ou de posse e apenas caracteriza o nome."
-
-> [!tip]- Lupa: agente ou paciente em 10 segundos
-> **A ideia em uma frase:** em *X de Y*, pergunte se Y faz a ação de X ou sofre a ação de X.
-> **O passo a passo:** 1. O nome X é abstrato de ação (*redução, ampliação, cobrança*)? 2. Verbalize: *reduzir a maioridade* (Y sofre) = complemento; *as denúncias impactam* (Y faz) = adjunto. 3. Se X é concreto ou Y vira adjetivo (*de detenção = prisional*), adjunto.
-> **O erro clássico:** marcar complemento só porque há *de* depois de substantivo abstrato; a FGV pede justamente o agente (*impactos das denúncias*) no meio de pacientes.
-
-> [!example]- Questões FGV — Complemento nominal × adjunto adnominal (PDF 8, cap. 8.2.1 — 12 questões FGV)
-> - **Pref. Salvador (2019 · Agente de Fiscalização · ID 329691465 · Gab D · p. 59):** mesma função: *"de que o planeta precisa urgentemente de nossos cuidados"* e *"do meio ambiente"* (complementos nominais).
-> - **TJ-SC (2018 · ID 1659585752 · Gab D · p. 62):** o vocábulo sublinhado que é núcleo de função, e não termo acessório, está na frase *"Isso também é verdadeiro em relação à capacidade de investir mais ou menos em seu próprio bem-estar e no dos outros"*.
-> - **Pref. Niterói (2018 · ID 1983210698 · Gab A · p. 63):** complemento de termo anterior: *"às fontes murmurantes"*.
-> - **CODEBA (2015 · ID 1659163805 · Gab B · p. 64):** função diferente das demais: *"por impactos das denúncias"* (agente).
-> - **TJ-PI (2015 · ID 1637037842 · Gab D · p. 65):** complemento: *"cobrança de pedágio"*.
-> - **TJ-RO (2015 · ID 1497515292 · Gab D · p. 67):** agente do termo anterior, não paciente: *"reservas de petróleo"*.
-> - **SMF Niterói (2015 · Agente Fazendário · ID 934758138 · Gab D · p. 68):** em *"redução da maioridade penal"* e *"inclusão de jovens"*, os dois termos são **complementos nominais**.
-> - **DPE-RJ (2014 · ID 1498625519 · Gab E · p. 69):** complemento, não adjunto: *"ampliação das liberdades"*.
-> - **Polícia Penal-MA (2013 · ID 1012476341 · Gab E · p. 74):** função diferente de *"de detenção"* (adjunto): *"transporte de mercadorias"* (complemento).
-> - **DETRAN-MA (2013 · ID 981443487 · Gab C · p. 75):** paciente do termo anterior: *"utilização de bebidas alcoólicas"*.
-> - **INEA-RJ (2013 · ID 1486919788 · Gab B · p. 75):** função diferente das demais: *"Redução de riscos"* (complemento).
-> - **TRE-PA (2010 · ID 4000450479 · Gab B · p. 84):** *"para a consolidação da democracia e o permanente desenvolvimento da cidadania"*: complemento nominal e complemento nominal.
-
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q7 (gab. C · oficial, definitivo)
-> **Trecho usado:** "O caso difícil: substantivo abstrato + *de*. Valor paciente (alvo da ação: *redução da maioridade, inclusão de jovens, utilização de bebidas*) = complemento nominal. Valor…"
-> **Como cobrou:** conceito — *de esquecer* completa o substantivo abstrato *tendência*; a certa é "(C) “de esquecer” é um termo dependente sintaticamente do substantivo “tendência”."
-> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q7]]
-
-
-### Período composto: orações reduzidas × desenvolvidas e valores adverbiais
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Desenvolvida × reduzida (PDF 9, p. 28):** a desenvolvida tem conectivo (conjunção ou pronome relativo) e verbo conjugado; a reduzida não tem conectivo e traz o verbo em forma nominal (infinitivo, gerúndio, particípio), às vezes com preposição.
-- **Desenvolver:** inserir o conectivo e conjugar o verbo, mantendo o sujeito e a voz: *É preciso fazer uma reflexão* → *que se faça uma reflexão*; *Ao analisar o progresso* → *Quando se analisa* (temporal); *Terminado o serviço* → *Assim que terminou o serviço*. Com sujeito indeterminado ou genérico, a desenvolvida usa *se* ou a 1ª do plural (*que desenvolvamos*, *que relembremos*).
-- **Erros que a FGV planta:** trocar o sujeito ou o tempo ao desenvolver; manter infinitivo depois do conectivo; nominalização com regência diferente.
-- **Valor adverbial:** temporal, causal, condicional (*se, caso, desde que*), concessiva, final (*para*), consecutiva. Adjunto adverbial de lugar e finalidade (*nas redes sociais*, *para aproveitar as férias*).
-- **Oração adjetiva trocada por adjetivo** e **classe do *que*** (pronome relativo × conjunção integrante): ponte para [[P1 - Língua Portuguesa#Regência com Pronomes Relativos]].
-
-> [!quote]- Texto literal (PDF 9, p. 28)
-> "As desenvolvidas terão conjunção integrante, pronome relativo ou conjunções adverbiais. Além disso, o verbo estará conjugado."
-> "Basicamente, desenvolver uma oração reduzida é (1) inserir nela uma conjunção (ou pronome relativo); e (2) conjugar seu verbo."
-
-> [!tip]- Lupa: desenvolver sem mudar o sentido
-> **A ideia em uma frase:** a desenvolvida tem de dizer exatamente o mesmo: mesmo sujeito, mesma voz, mesmo tempo, mesma circunstância.
-> **O passo a passo:** 1. Ache o sujeito da reduzida (às vezes indeterminado). 2. Escolha o conectivo pelo valor (*que* integrante, *quando*, *para que*, *se*). 3. Conjugue no tempo pedido pelo verbo da principal (*é natural* → subjuntivo).
-> **O erro clássico:** desenvolver com sujeito novo ou com o verbo no indicativo depois de *é preciso, é natural, é bom* (o certo é subjuntivo).
-
-> [!example]- Questões FGV — Período composto (PDF 9, cap. 9.6.1 a 9.12, e PDF 8 — 16 questões FGV)
-> - **TCE-ES (2022 · ID 4001328171 · Gab C · p. 24):** sem oração condicional: *"O mundo não gira em torno de você... Só quando você bebe demais"*.
-> - **SEFAZ-RJ (2011 · Analista de Controle · ID 33733634 · Gab D · p. 27):** *"Ao analisar o progresso da humanidade"* tem valor **temporal** (*quando se analisa*).
-> - **TJ-RJ (2024 · Gab B · p. 33):** reduzida bem substituída: *"para ser feliz"* → *"para que seja feliz"*.
-> - **PC-SC (2024 · ID 4001523655 · Gab B · p. 35):** desenvolvida adequada: *"sempre crê poder melhorá-la"* → *"sempre crê que possa melhorá-la"*.
-> - **CM Taubaté (2022 · ID 4001220892 · Gab E · p. 36):** desenvolvida correta: *"ter a nossa disposição"* → *"que tenhamos a nossa disposição"*.
-> - **SEAD-AP (2022 · ID 4001240284 · Gab E · p. 37):** erro na passagem para desenvolvida e para estrutura nominal em *"sem nos preocupar em saber se eles tinham outras"*.
-> - **PM-SP (2022 · ID 4001170922 · Gab E · p. 38):** *"É preciso fazer uma reflexão"* → *"É preciso que se faça uma reflexão"*.
-> - **TJ-CE (2019 · ID 272735373 · Gab A · p. 38):** *"É natural desejar que se faça justiça"* → *"que se deseje que se faça justiça"*.
-> - **TJ-SC (2018 · ID 1659497349 · Gab E · p. 39):** *"é necessário desenvolver uma sabedoria excepcional"* → *"que desenvolvamos..."*.
-> - **BANESTES (2018 · ID 4000444725 · Gab C · p. 40):** *"seja bom relembrar este dia"* → *"que relembremos este dia"*.
-> - **TJ-SC (2018 · ID 1663241485 · Gab E · p. 40):** *"não poder dar-se amor a quem se ama"* → *"que não se possa dar amor"*.
-> - **CODEBA (2015 · ID 1914553998 · Gab C · p. 42):** desenvolvida trocada por reduzida adequada: *"para que sejam vistas"* → *"para serem vistas"*.
-> - **Pref. São José dos Campos (2024 · Técnico Tributário · ID 4001505540 · Gab E · p. 58):** classe do *que* corretamente indicada: *"passa para trás os que venceram"* = pronome relativo.
-> - **TJ-RN (2023 · Gab A · p. 82):** oração adjetiva bem trocada por adjetivo: *"que desperta entusiasmo"* → *motivadora*.
-> - **PM-SP (2020 · Gab D · p. 86):** *"nas redes sociais"* e *"para aproveitar as férias"*: **lugar e finalidade**.
-> - **SEFAZ-RJ (2011 · Auditor Fiscal · ID 32557651 · Gab E · PDF 8 p. 82):** análise de período (coordenadas aditiva e alternativa, passivas com e sem agente, adjetivas desenvolvidas e reduzida): **todas as afirmativas corretas**.
-
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q8 (gab. A · oficial, definitivo)
-> **Trecho usado:** "Desenvolver: inserir o conectivo e conjugar o verbo, mantendo o sujeito e a voz: *É preciso fazer uma reflexão* → *que se faça uma reflexão*;…"
-> **Como cobrou:** troca de termo — *para fazer* → *para que se faça*; a certa é "(A) Para fazer um bom soldado é necessária uma certa dose de sacrifício. / Para que se faça."
-> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q8]]
-
-
-### Paralelismo sintático
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Regra (PDF 9, p. 43):** só se coordenam termos de mesma forma: adjetivo com adjetivo, termo preposicionado com termo preposicionado, reduzida com reduzida, desenvolvida com desenvolvida. *Primo inteligente e que tem dinheiro* → *inteligente e rico*; *por estar desempregado e porque aspiro* → *por estar desempregado e por aspirar*.
-- **Na enumeração:** <mark class="prova" style="background:rgba(0,170,170,0.28)">mesma estrutura em cada item</mark> (*Brastemp economiza mais. Brastemp demora menos. Brastemp assa melhor*); repetir ou não a preposição e o artigo de forma uniforme (ponte para o paralelismo da crase em [[P1 - Língua Portuguesa#Crase: obrigatória, proibida e facultativa]]).
-
-> [!quote]- Texto literal (PDF 9, p. 43)
-> "Como o nome sugere, paralelismo é o uso de estruturas paralelas, simétricas, com estrutura gramatical idêntica ou semelhante."
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q7 (gab. C · oficial)
-> **Trecho usado:** "Na enumeração: mesma estrutura em cada item (*Brastemp economiza mais. Brastemp demora menos. Brastemp assa melhor*); repetir ou não a preposição e o artigo de…"
-> **Como cobrou:** conceito — Estrutura paralelística; a certa é "(C) “Algum dinheiro evita preocupações. Muito dinheiro as atrai.”"
-> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q7]]
-
-> [!example]- Questões FGV — Paralelismo (PDF 9, cap. 9.7.1 e 9.8.1 — 3 questões FGV)
-> - **TJ-RN (2023 · ID 4001366863 · Gab C · p. 50):** frase publicitária com paralelismo: *"Brastemp economiza mais. Brastemp demora menos. Brastemp assa melhor."*
-> - **CGU (2021 · ID 4000999925 · Gab B · p. 50):** paralelismo correto: *"uma lei que é dura e que pode dar jeito no setor"* (duas adjetivas).
-> - **SEFIN-RO (2018 · Contador · ID 50733411 · Gab A · p. 41):** para igualar *"Se hoje é possível existir redes sociais; se é possível que pessoas se organizem"*, a primeira deveria ser *"Se é possível que existam redes sociais"*.
-
-
-
-### As Funções Sintáticas da Partícula "SE"
-- **Quadro das 6 funções da partícula SE (LDI Correlação Verbal e Vozes Verbais, p. 20):**
-  1. <mark>Pronome Apassivador (Partícula Apassivadora):</mark> ocorre com Verbo Transitivo Direto (VTD) ou Transitivo Direto e Indireto (VTDI). O sujeito é paciente e o verbo <mark>concorda obrigatoriamente com ele</mark> (*"Vendem-se casas" = casas são vendidas; "Fez-se o silêncio" = o silêncio foi feito*).
-  2. <mark>Índice de Indeterminação do Sujeito (IIS):</mark> ocorre com Verbo Transitivo Indireto (VTI), Intransitivo (VI) ou de Ligação (VL). Não há sujeito paciente; o sujeito é indeterminado e o verbo <mark>permanece obrigatoriamente na 3ª pessoa do singular</mark> (*"Precisa-se de médicos", "Vive-se bem aqui", "Era-se feliz"*).
-  3. <mark>Pronome Reflexivo:</mark> indica ação praticada e sofrida pelo mesmo sujeito (= *a si mesmo*). Exerce função sintática de objeto direto ou indireto (*"O menino feriu-se com a faca [OD]", "Eles deram-se uma nova chance [OI]"*).
-  4. <mark>Pronome Recíproco:</mark> indica ação mútua entre dois ou mais sujeitos (= *um ao outro, mutuamente*). Exige sujeito no plural ou composto (*"Os noivos beijaram-se", "Ana e Pedro cumprimentaram-se"*).
-  5. <mark>Parte Integrante do Verbo (PIV):</mark> integra verbos essencialmente pronominais (que expressam sentimentos, atitudes ou fenômenos mentais), sem exercer função sintática (*"Ele queixou-se da prova", "Arrependeu-se do ato", "Suicidou-se"*).
-  6. <mark>Conjunção Subordinativa:</mark> integrante (*"Não sei se ele vem"* = *não sei isso*) ou condicional (*"Se chover, não irei"* = *caso chova*).
-
-| Função do SE | Transitividade verbal | Sujeito | Flexão do verbo | Equivalência |
-| --- | --- | --- | --- | --- |
-| Pronome Apassivador | VTD ou VTDI | Sujeito Paciente | <mark>Singular ou Plural</mark> | Admite conversão para passiva analítica (*casas são vendidas*) |
-| Índice de Indeterminação | VTI, VI ou VL | Indeterminado | <mark>Sempre no Singular</mark> (3ª p.) | Preposição obrigatória após VTI (*de médicos*) |
-| Pronome Reflexivo | VTD ou VTDI | Agente e Paciente | Singular ou Plural | Equivale a *a si mesmo* |
-| Pronome Recíproco | VTD ou VTDI | Plural ou Composto | Plural | Equivale a *um ao outro / mutuamente* |
-| Parte Integrante (PIV) | Verbo pronominal | Agente | Conforme a pessoa | Verbo não existe sem o pronome (*queixar-se*) |
-| Conjunção | Oração subordinada | — | — | Integrante (= *isso*) ou Condicional (= *caso*) |
-
-> [!quote]- Texto literal: As funções do SE (LDI Correlação Verbal e Vozes Verbais, p. 20)
-> Como a banca gosta de perguntar "qual a função do SE", segue o resumo: pronome apassivador (VTD + SE; o sujeito é paciente e o verbo concorda com ele: Vendem-se casas); índice de indeterminação do sujeito (VTI, VI ou VL + SE; verbo sempre no singular: Precisa-se de médicos; Vive-se bem); pronome reflexivo (= a si mesmo: Ela se feriu); pronome recíproco (= um ao outro: Eles se abraçaram); parte integrante do verbo (verbos pronominais, sem função sintática: Ele se queixou); conjunção (Não sei se ele vem; Se chover, não vou).
-
-> [!tip]- Lupa: O teste do filtro para diferenciar Partícula Apassivadora de Índice de Indeterminação
-> **A ideia em uma frase:** Se o verbo pede objeto direto (sem preposição), o SE apassiva e o verbo vai para o plural; se há preposição (VTI), o SE indetermina e o verbo fica travado no singular.
-> **O passo a passo:** 1. Olhe para o verbo e faça a pergunta sintática: quem vende, vende algo? Sim (VTD) → se o termo seguinte for plural (*casas*), ele é o sujeito e o verbo vai para o plural (*"Vendem-se casas"*). Teste definitivo: consegue falar *"casas são vendidas"*? Consegue → é pronome apassivador. 2. O verbo pede preposição (*precisar de, tratar de, assistir a*)? Sim (VTI) → o termo com preposição é objeto indireto e NÃO pode ser sujeito. O SE é índice de indeterminação e o verbo fica congelado no singular (*"Precisa-se de técnicos"*, jamais *"Precisam-se"*).
-> **O erro clássico:** A banca coloca um substantivo no plural após preposição (*"Trata-se de assuntos urgentes"*) e sugere flexionar o verbo no plural (*"Tratam-se de assuntos..."* ❌); com preposição após o verbo, a flexão no plural é proibida.
-
-> [!info]- Ponte
-> [[P1 - Língua Portuguesa#Concordância nominal e verbal]] (L332) e [[P1 - Língua Portuguesa#Colocação pronominal]] (L433).
-
-> [!example]- Questões FGV — Partícula SE (PDF 9, cap. 9.10.1 — 3 questões FGV)
-> - **CGE-SC (2023 · Auditor do Estado · ID 4001321253 · Gab C · p. 66):** *se* de função diferente das demais em *"É preciso se livrar da convicção..."* (parte do verbo pronominal).
-> - **SEAD-AP (2022 · ID 4001240286 · Gab A · p. 66):** *"Não se deliberam sentimentos; ama-se ou aborrece-se"*: pronome apassivador / indeterminador do sujeito / indeterminador do sujeito.
-> - **Pref. Salvador (2019 · Agente de Fiscalização · ID 329670413 · Gab E · p. 67):** reescrita incorreta *"Comete-se as mesmas falhas"* (o certo é *cometem-se*: VTD + *se*, o verbo concorda).
 
 ## Colocação pronominal
 - [ ] status [dom:: 2] [peso:: 2]

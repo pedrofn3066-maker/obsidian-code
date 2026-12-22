@@ -200,329 +200,6 @@ cssclasses:
 > - [[#- Materialidade, Relevância e Risco em Auditoria Independente;]]: risco de auditoria = risco de distorção relevante × risco de detecção, desenvolvido lá.
 
 
-## Auditoria Interna;
-- [ ] status [dom:: 3.5] [peso:: 2] [prova:: 2]
- [cad:: 7d] [prox:: 2026-08-28]
-- **A auditoria interna é ~~dependente~~ e subordinada ao conselho de administração.**
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q43 (gab. C · preliminar)
-> **Trecho usado:** "A auditoria interna é ~~dependente~~ e subordinada ao conselho de administração."
-> **Como cobrou:** conceito — quatro situações; a certa é "(C) auditoria interna; auditoria independente; auditoria fiscal; perícia contábil"
-> **Lastro:** PDF p. 14 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q43]]
-
-- **12.3.4 – A Auditoria Interna deve avaliar a necessidade de emissão de relatório parcial, na hipótese de constatar impropriedades/irregularidades/ ilegalidades que necessitem providências imediatas da administração da entidade, e que não possam aguardar o final dos exames, considerando o disposto no item 12.1.3.1.**
-**(...)**
-- **12.1.3.1 – A Auditoria Interna deve assessorar a administração da entidade no trabalho de prevenção de fraudes e erros, obrigando-se a informá-la, <span style="color:rgb(192, 0, 0)"><i>sempre por escrito, de maneira reservada</i></span>, sobre quaisquer indícios ou confirmações de irregularidades detectadas no decorrer de seu trabalho.**
-
-**12.1.3.1 – <mark class="prova" style="background:rgba(0,170,170,0.28)">A Auditoria Interna deve assessorar a administração da entidade no trabalho de prevenção de fraudes e erros</mark>, obrigando-se a informá-la, sempre por escrito, de maneira reservada, sobre quaisquer indícios ou confirmações de irregularidades detectadas no decorrer de seu trabalho.**
-(não é **identificar** )
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q155 (gab. D · preliminar)
-> **Trecho usado:** "A Auditoria Interna deve assessorar a administração da entidade no trabalho de prevenção de fraudes e erros"
-> **Como cobrou:** exceção — a certa é "(D) I e III, apenas": o item I diz que a auditoria interna "integra a estrutura de governança e controle da entidade, podendo avaliar a eficácia dos processos de gestão de riscos e controles internos". O item II é o falso ("finalidade exclusiva identificar todas as fraudes"). A nota traz só o papel da auditoria interna na prevenção de fraudes e erros (não é identificar), não a integração à governança.
-> **Lastro:** PDF p. 21 · Q155
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q36 (gab. E · oficial)
-> **Trecho usado:** "– Os testes de observância visam à obtenção de razoável segurança de que os controles internos estabelecidos pela administração estão em efetivo funcionamento, inclusive quanto…"
-> **Como cobrou:** rol/lista fechada — Procedimentos dos testes de observância; a certa é "(E) I, II e III."
-> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q36]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q37 (gab. C · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** troca de termo — Atributos da informação na auditoria interna; a certa é "(C) A informação tempestiva é conservadora e livre de erros."
-> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q37]]
-
->**Mneumônico do Estratégia:** 
- **AME UM SUFACO RECO**
- **A**dequada **➡ Melhor Evidência** alcançavel
-**Ú**teis ➡ **M**etas
-**SU**ficientes ➡ **FActual** e **COnvincente**
-**RE**levante ➡ **COnclusões** e **Recomendações**
-
-> 12.2.3.2 – Os testes de **observância** visam à obtenção de razoável segurança de que os controles internos estabelecidos pela administração estão em efetivo funcionamento, inclusive quanto ao seu cumprimento pelos funcionários e administradores da entidade. Na sua aplicação, devem ser considerados os seguintes procedimentos:
-**a) inspeção – verificação de registros, documentos e ativos tangíveis;**
-**b) observação – acompanhamento de processo ou procedimento quando de sua execução; e**
-**c) investigação e confirmação – obtenção de informações perante pessoas físicas ou jurídicas conhecedoras das transações e das operações, dentro ou fora da entidade.**
-  ⚠️ São testes de **observância** (compliance), não substantivos.
-
->**NBC TI 01 – DA AUDITORIA INTERNA** 
-**12.2 – NORMAS DE EXECUÇÃO DOS TRABALHOS** 
-**12.2.1 – Planejamento da Auditoria Interna**
-12.2.1.2 – O planejamento deve considerar os fatores relevantes na execução dos trabalhos, especialmente os seguintes: 
-a) o conhecimento detalhado da política e dos instrumentos de gestão de riscos da entidade; 
-b) o conhecimento detalhado das atividades operacionais e dos sistemas contábil e de controles internos e seu grau de confiabilidade da entidade; 
-c) a natureza, a oportunidade e a extensão dos procedimentos de auditoria interna a serem aplicados, alinhados com a política de gestão de riscos da entidade; 
-d) a existência de entidades associadas, filiais e partes relacionadas que estejam no âmbito dos trabalhos da Auditoria Interna; 
-**e) o uso do trabalho de especialistas;**
-f) os riscos de auditoria, quer pelo volume ou pela complexidade das transações e operações; 
-**g) o conhecimento do resultado e das providências tomadas em relação a trabalhos anteriores, semelhantes ou relacionados;**
-h) as orientações e as expectativas externadas pela administração aos auditores internos; e 
-i) o conhecimento da missão e objetivos estratégicos da entidade.
-
-
-### Conceito, objetivo e finalidade (NBC TI 01, 12.1.1)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- <mark>Exercida em pessoas jurídicas de **direito público, interno ou externo, e de direito privado**</mark> (12.1.1.2). ⚠️ A banca restringe a "empresas privadas" (VUNESP TJ-SP 2018, letra B) (Estratégia RFB, Auditoria aula 2, p. 4 e 6).
-- Avalia **integridade, adequação, eficácia, eficiência e economicidade** dos processos, dos sistemas de informação, dos controles internos e do gerenciamento de riscos (12.1.1.3).
-- **Objetivo:** assistir a administração no cumprimento dos objetivos dela (12.1.1.3). **Finalidade:** <mark>agregar valor ao resultado da organização</mark>, com subsídios para aperfeiçoar **processos, gestão e controles internos**, recomendando soluções para as não conformidades (12.1.1.4). Enfoque **técnico, objetivo, sistemático e disciplinado** (mnemônico do PDF: T.O.D.S.) (aula 2, p. 12).
-- ⚠️ "Obter achados que fundamentem as evidências" **não** é o objetivo principal (DPU 2016, aula 2, p. 5).
-
-> [!quote]- Texto literal: NBC TI 01, 12.1.1.2 a 12.1.1.4 (aula 2, p. 4)
-> 12.1.1.2 – A Auditoria Interna é exercida nas pessoas jurídicas de direito público, interno ou externo, e de direito privado.
-> 12.1.1.3 – A Auditoria Interna compreende os exames, análises, avaliações, levantamentos e comprovações, metodologicamente estruturados para a avaliação da integridade, adequação, eficácia, eficiência e economicidade dos processos, dos sistemas de informações e de controles internos integrados ao ambiente, e de gerenciamento de riscos, com vistas a assistir à administração da entidade no cumprimento de seus objetivos.
-> 12.1.1.4 – A atividade da Auditoria Interna está estruturada em procedimentos, com enfoque técnico, objetivo, sistemático e disciplinado, e tem por finalidade agregar valor ao resultado da organização, apresentando subsídios para o aperfeiçoamento dos processos, da gestão e dos controles internos, por meio da recomendação de soluções para as não-conformidades apontadas nos relatórios.
-
-> [!tip]- Lupa: auditoria interna × auditoria independente × controle interno
-> **A ideia:** a interna trabalha **para a administração** (ajudar a gestão a funcionar); a independente trabalha **para os usuários das demonstrações** (dar confiança com uma opinião); o controle interno é o **sistema** que as duas avaliam.
-> **Passo a passo:** na afirmativa, pergunte "para quem e para quê". Melhorar processos, gestão e controles, agregar valor → interna. Segurança razoável e opinião sobre as demonstrações → independente. Processo da própria entidade para proteger ativos e gerar registros confiáveis → controle interno, que é o **gênero**; a auditoria interna é **espécie** dele, parte dos controles internos abrangentes (comentário de questão, aula 2, p. 41–42).
-> **O erro clássico:** "interna e externa cumprem a mesma função e respondem à administração" (TJ-SP 2018, letra C); "controle interno e auditoria interna são equivalentes" (p. 41, letra D); "independente não se confunde com externa" (são a mesma coisa, TJ-SP letra E).
-
-> [!info]- Ponte
-> - [[#Normas Profissionais do Auditor Independente;]]: o objetivo da independente (aumentar a confiança dos usuários) e os objetivos gerais do auditor (item 11).
-> - [[#- Controle Interno da Entidade Auditada;]]: o gênero de que a auditoria interna faz parte.
-
-### Papéis de trabalho (NBC TI 01, 12.1.2)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- Em meio **físico ou eletrônico**, organizados e arquivados de forma **sistemática e racional** (12.1.2.1). Registram fatos, informações e provas para evidenciar os exames e sustentar opinião, críticas, sugestões e recomendações (12.1.2.2).
-- <mark>Abrangência e grau de detalhe **suficientes**</mark> para compreender o planejamento, a natureza, a oportunidade e a extensão dos procedimentos, o julgamento e as conclusões (12.1.2.3) (FCC CLDF 2018 pediu a palavra "suficientes").
-- <mark>Integridade verificada **sempre** que um documento for anexado</mark>, inclusive os de terceiros (12.1.2.4; Porto Alegre 2024, item I falso) (aula 2, p. 15–17).
-
-> [!quote]- Texto literal: NBC TI 01, 12.1.2.1 a 12.1.2.4 (aula 2, p. 16)
-> 12.1.2.1 – A Auditoria Interna deve ser documentada por meio de papéis de trabalho, elaborados em meio físico ou eletrônico, que devem ser organizados e arquivados de forma sistemática e racional.
-> 12.1.2.2 – Os papéis de trabalho constituem documentos e registros dos fatos, informações e provas, obtido no curso da auditoria, a fim de evidenciar os exames realizados e dar suporte à sua opinião, críticas, sugestões e recomendações.
-> 12.1.2.3 – Os papéis de trabalho devem ter abrangência e grau de detalhe suficientes para propiciarem a compreensão do planejamento, da natureza, da oportunidade e da extensão dos procedimentos de Auditoria Interna aplicados, bem como do julgamento exercido e do suporte das conclusões alcançadas.
-> 12.1.2.4 – Análises, demonstrações ou quaisquer outros documentos devem ter sua integridade verificada sempre que forem anexados aos papéis de trabalho.
-
-> [!info]- Ponte
-> - [[#Finalidades e definições (NBC TA 230, itens 2, 3 e 6)]]: na independente, a medida do detalhe é o **auditor experiente** sem envolvimento anterior; na interna, a **compreensão** do planejamento, dos procedimentos e das conclusões.
-
-### Fraude e erro (NBC TI 01, 12.1.3)
-- [ ] status [dom:: 0] [peso:: 2]
-
-| | Fraude (12.1.3.2) | Erro (12.1.3.3) |
-| --- | --- | --- |
-| Intenção | **intencional** | **não intencional** |
-| Formas | omissão e/ou **manipulação** de transações; **adulteração** de documentos, registros, relatórios e demonstrações | omissão, **desatenção**, **desconhecimento** ou **má interpretação** de fatos |
-| Alcance | termos físicos e monetários | termos físicos e monetários |
-
-(aula 2, p. 18–19)
-
-- A responsabilidade **primária** pela prevenção é da **administração**; a auditoria interna **assessora** e informa <mark>**sempre por escrito, de maneira reservada**</mark> (12.1.3.1, transcrito acima neste `##`) (aula 2, p. 18).
-  ⚠️ "Intencional ou não intencional" para fraude (SEGEP-MA 2018); "por escrito ou, excepcionalmente, verbalmente" (idem); "de imediato e verbalmente" (Liquigás 2018); a auditoria interna "promove as mudanças" ou "registra os ajustes" (idem): tudo errado (aula 2, p. 10–11 e 20–21).
-
-> [!quote]- Texto literal: NBC TI 01, 12.1.3.2 e 12.1.3.3 (aula 2, p. 19)
-> 12.1.3.2 – O termo "fraude" aplica-se a ato intencional de omissão e/ou manipulação de transações e operações, adulteração de documentos, registros, relatórios, informações e demonstrações contábeis, tanto em termos físicos quanto monetários.
-> 12.1.3.3 – O termo "erro" aplica-se a ato não-intencional de omissão, desatenção, desconhecimento ou má interpretação de fatos na elaboração de registros, informações e demonstrações contábeis, bem como de transações e operações da entidade, tanto em termos físicos quanto monetários.
-
-> [!info]- Ponte
-> - [[#- Fraude e Erro;]]: a mesma distinção na NBC TA 240 (intencional × não intencional, item 2).
-> - [[#Normas Profissionais do Auditor Independente;]]: a lupa NBC TA 240 sobre quem tem a responsabilidade primária.
-
-### Planejamento da auditoria interna (NBC TI 01, 12.2.1)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- Compreende os **exames preliminares** de áreas, atividades, produtos e processos para definir a **amplitude e a época**, conforme as **diretrizes da administração** (12.2.1.1).
-- Os fatores do 12.2.1.2 estão transcritos acima neste `##`. ⚠️ A FGV (ALBA 2014) pôs "**a localização geográfica da entidade**" como o que **não** é fator (aula 2, p. 56).
-- Planejamento **documentado**; programas de trabalho **formalmente preparados** (natureza, oportunidade, extensão, equipe técnica e especialistas) (12.2.1.3), estruturados como **guia e meio de controle** e **revisados sempre que as circunstâncias exigirem** (12.2.1.4) (aula 2, p. 22–23).
-
-> [!quote]- Texto literal: NBC TI 01, 12.2.1.1, 12.2.1.3 e 12.2.1.4 (aula 2, p. 22–23)
-> 12.2.1.1 – O planejamento do trabalho da Auditoria Interna compreende os exames preliminares das áreas, atividades, produtos e processos, para definir a amplitude e a época do trabalho a ser realizado, de acordo com as diretrizes estabelecidas pela administração da entidade.
-> 12.2.1.3 – O planejamento deve ser documentado e os programas de trabalho formalmente preparados, detalhando-se o que for necessário à compreensão dos procedimentos que serão aplicados, em termos de natureza, oportunidade, extensão, equipe técnica e uso de especialistas.
-> 12.2.1.4 – Os programas de trabalho devem ser estruturados de forma a servir como guia e meio de controle de execução do trabalho, devendo ser revisados e atualizados sempre que as circunstâncias o exigirem.
-
-> [!info]- Ponte
-> - [[#Planejamento na NBC T 11 (revogada, ainda cobrada)]]: lista de fatores quase igual e a mesma ideia de programas como "guia e meio de controle".
-> - [[ERRO AUDITORIA]]: em 26/11 você acertou a questão de "não é fator" pelo motivo errado ("atividades operacionais" está na lista, alínea b).
-
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q78 (gab. D · oficial, definitivo)
-> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
-> **Como cobrou:** Planejamento de auditoria governamental — Matriz de planejamento — Confundir matriz de planejamento (planejamento) com matriz de achados/responsabilização (execução/relatório); a certa é "(D) os procedimentos de auditoria devem constar da matriz de planejamento."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q78]]
-
-### Riscos da auditoria interna (NBC TI 01, 12.2.2)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- <mark>Analisados **na fase de planejamento**</mark>; risco = possibilidade de **não atingir, de forma satisfatória, o objetivo dos trabalhos** (12.2.2.1) (aula 2, p. 25).
-- Aspectos principais: (a) verificar e **comunicar limitações ao alcance** dos procedimentos, pelo volume ou complexidade das operações; (b) a **extensão da responsabilidade** do auditor interno no uso de **especialistas**.
-  ⚠️ "Análise de riscos na fase de execução" (aula 2, p. 32 e 56) e "limitações não atreladas aos riscos" (CESPE CGM-João Pessoa, p. 26): errados.
-
-> [!quote]- Texto literal: NBC TI 01, 12.2.2.1 (aula 2, p. 25)
-> 12.2.2.1 – A análise dos riscos da Auditoria Interna deve ser feita na fase de planejamento dos trabalhos; estão relacionados à possibilidade de não se atingir, de forma satisfatória, o objetivo dos trabalhos. Nesse sentido, devem ser considerados, principalmente, os seguintes aspectos:
-> a) a verificação e a comunicação de eventuais limitações ao alcance dos procedimentos da Auditoria Interna, a serem aplicados, considerando o volume ou a complexidade das transações e das operações;
-> b) a extensão da responsabilidade do auditor interno no uso dos trabalhos de especialistas.
-
-> [!info]- Ponte
-> - [[#- Materialidade, Relevância e Risco em Auditoria Independente;]]: na independente, o risco de auditoria é outro conceito (opinião inadequada sobre demonstrações com distorção relevante).
-
-### Procedimentos, evidências e informação (NBC TI 01, 12.2.3)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- Procedimentos = **exames e investigações**, com **testes de observância** e **testes substantivos**, para fundamentar conclusões e recomendações (12.2.3.1).
-
-| | Testes de observância (12.2.3.2, acima) | Testes substantivos (12.2.3.3) |
-| --- | --- | --- |
-| Alvo | os **controles internos** estão em efetivo funcionamento | os **dados** produzidos pelos sistemas de informação |
-| Busca | razoável segurança do funcionamento e do cumprimento | **suficiência, exatidão e validade** (mnemônico do PDF: S.E.V.) |
-| Como | inspeção; observação; investigação e confirmação | — |
-
-- **Evidências** = as informações que fundamentam os resultados; devem ser **suficientes, fidedignas, relevantes e úteis** (12.2.3.4).
-- Os 4 atributos da **informação** (12.2.3.5, I) e a avaliação da efetividade das informações, com testes substantivos se preciso (12.2.3.5, II). O processo é **supervisionado** para razoável segurança, e "segurança razoável" não é "segurança máxima" (12.2.3.6) (aula 2, p. 26–31).
-
-| Informação | É a que… | Mnemônico do PDF |
-| --- | --- | --- |
-| **Suficiente** | é **factual e convincente**, entendida igual por pessoa prudente e informada | SUFACO |
-| **Adequada** | sendo confiável, dá a **melhor evidência** alcançável | AME |
-| **Relevante** | dá **suporte às conclusões** e recomendações | RECO |
-| **Útil** | ajuda a entidade a atingir suas **metas** | UM |
-
-> [!quote]- Texto literal: NBC TI 01, 12.2.3.1 e 12.2.3.3 a 12.2.3.6 (aula 2, p. 27–29)
-> 12.2.3.1 – Os procedimentos da Auditoria Interna constituem exames e investigações, incluindo testes de observância e testes substantivos, que permitem ao auditor interno obter subsídios suficientes para fundamentar suas conclusões e recomendações à administração da entidade.
-> 12.2.3.3 – Os testes substantivos visam à obtenção de evidência quanto à suficiência, exatidão e validade dos dados produzidos pelos sistemas de informação da entidade.
-> 12.2.3.4 – As informações que fundamentam os resultados da Auditoria Interna são denominadas de "evidências", que devem ser suficientes, fidedignas, relevantes e úteis, de modo a fornecer base sólida para as conclusões e recomendações à administração da entidade.
-> 12.2.3.5 – O processo de obtenção e avaliação das informações compreende:
-> I – a obtenção de informações sobre os assuntos relacionados aos objetivos e ao alcance da Auditoria Interna, devendo ser observado que:
-> a) a informação suficiente é aquela que é factual e convincente, de tal forma que uma pessoa prudente e informada possa entendê-la da mesma forma que o auditor interno;
-> b) a informação adequada é aquela que, sendo confiável, propicia a melhor evidência alcançável, por meio do uso apropriado das técnicas de Auditoria Interna;
-> c) a informação relevante é a que dá suporte às conclusões e às recomendações da Auditoria Interna;
-> d) a informação útil é a que auxilia a entidade a atingir suas metas.
-> II – a avaliação da efetividade das informações obtidas, mediante a aplicação de procedimentos da Auditoria Interna, incluindo testes substantivos, se as circunstâncias assim o exigirem.
-> 12.2.3.6 – O processo deve ser supervisionado para alcançar razoável segurança de que o objetivo do trabalho da Auditoria Interna está sendo atingido.
-
-> [!tip]- Lupa: observância × substantivo e os 4 atributos
-> **A ideia:** o teste de observância olha o **controle** (ele funciona?); o substantivo olha o **dado** (o número está certo?). Os 4 atributos dizem quanto a informação vale como prova.
-> **Passo a passo:** ① ache o objeto da frase: "controles em funcionamento" → observância; "suficiência, exatidão e validade dos dados" → substantivo. ② Para os atributos, ligue cada adjetivo à sua dupla fixa: suficiente–factual e convincente; adequada–melhor evidência; relevante–conclusões; útil–metas.
-> **O erro clássico:** a FGV troca os pares. "Os testes de observância visam à suficiência, exatidão e validade dos dados" (CM-SP, letra A, falso); "suficiente é a que propicia a melhor evidência" (letra B, falso); "adequada é a que dá suporte às conclusões" (letra C, falso) (aula 2, p. 30–31). A SEFAZ-AM 2022 (Q36 e Q37, nos callouts acima) cobrou os dois lados.
-
-**Contingências e observância de normas (12.2.3.7 e 12.2.3.8)**
-
-- Procedimentos para assegurar que as **contingências ativas e passivas** relevantes (processos judiciais e extrajudiciais, reivindicações, reclamações, tributos e contribuições em disputa) foram **identificadas e são do conhecimento da administração** (12.2.3.7).
-- Quando aplicável, examinar a observância dos **Princípios de Contabilidade**, das **NBC** e da legislação **tributária, trabalhista e societária**, e das normas reguladoras da entidade (12.2.3.8) (aula 2, p. 29).
-
-> [!quote]- Texto literal: NBC TI 01, 12.2.3.7 e 12.2.3.8 (aula 2, p. 29)
-> 12.2.3.7 – Devem ser adotados procedimentos adequados para assegurar que as contingências ativas e passivas relevantes - decorrentes de processos judiciais e extrajudiciais, reivindicações e reclamações, bem como de lançamentos de tributos e de contribuições em disputa, - foram identificadas e são do conhecimento da administração da entidade.
-> 12.2.3.8 – No trabalho da Auditoria Interna, quando aplicável, deve ser examinada a observância dos Princípios Fundamentais de Contabilidade, das Normas Brasileiras de Contabilidade e da legislação tributária, trabalhista e societária, bem como o cumprimento das normas reguladoras a que estiver sujeita a entidade.
-
-> [!info]- Ponte
-> - [[#- Contingências e Estimativas Contábeis;]]: o lado da auditoria independente.
-
-### Amostragem e processamento eletrônico de dados (NBC TI 01, 12.2.4 e 12.2.5)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- <mark>**Podem** ser empregadas técnicas de amostragem</mark> para definir a extensão do teste ou selecionar itens (12.2.4.1). A amostra, **estatística ou não**, deve proporcionar evidência **suficiente e apropriada** (12.2.4.2) (aula 2, p. 32–33).
-- Se a entidade usa processamento eletrônico de dados, a equipe precisa de **profissional com conhecimento suficiente de TI** e dos sistemas (12.2.5.1), para executar os próprios procedimentos ou **orientar, supervisionar e revisar** especialistas (12.2.5.2) (aula 2, p. 34–35).
-
-> [!quote]- Texto literal: NBC TI 01, 12.2.4.1, 12.2.4.2, 12.2.5.1 e 12.2.5.2 (aula 2, p. 32 e 34–35)
-> 12.2.4.1 – Ao determinar a extensão de um teste de auditoria ou um método de seleção de itens a serem testados, podem ser empregadas técnicas de amostragem.
-> 12.2.4.2 – Ao usar método de amostragem, estatística ou não, deve ser projetada e selecionada uma amostra que possa proporcionar evidência de auditoria suficiente e apropriada.
-> 12.2.5.1 – A utilização de processamento eletrônico de dados pela entidade requer que exista, na equipe da Auditoria Interna, profissional com conhecimento suficiente sobre a tecnologia da informação e os sistemas de informação utilizados.
-> 12.2.5.2 – O uso de técnicas de Auditoria Interna, que demandem o emprego de recursos tecnológicos de processamento de informações, requer que exista na equipe da Auditoria Interna profissional com conhecimento suficiente de forma a implementar os próprios procedimentos ou, se for o caso, orientar, supervisionar e revisar os trabalhos de especialistas.
-
-> [!info]- Ponte
-> - [[#- Amostragem em Auditoria;]]: amostragem estatística × não estatística na independente (NBC TA 530).
-
-### Relatório da auditoria interna (NBC TI 01, 12.3)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- Redigido com <mark>**objetividade e imparcialidade**</mark>, expressando conclusões, recomendações e providências para a administração (12.3.1).
-- Conteúdo **mínimo** (12.3.2): objetivo e extensão; metodologia; principais procedimentos e extensão; **limitações ao alcance**; fatos constatados e evidências; **riscos** associados; conclusões e recomendações.
-  ⚠️ "Julgamento sobre a adequação das demonstrações contábeis" **não** está no rol; é papel da auditoria independente (Porto Alegre 2024) (aula 2, p. 37).
-- Apresentado a **quem solicitou ou a quem este autorizar**, preservando a **confidencialidade** (12.3.3). O **parcial** (12.3.4) está transcrito acima neste `##`.
-  ⚠️ **Imparcial** (isento) é dever; **parcial** (incompleto) é exceção para providência imediata. A banca usa "parcial" no sentido de tendencioso (aula 2, p. 36 e 38).
-
-> [!quote]- Texto literal: NBC TI 01, 12.3.1 a 12.3.3 (aula 2, p. 36)
-> 12.3.1 – O relatório é o documento pelo qual a Auditoria Interna apresenta o resultado dos seus trabalhos, devendo ser redigido com objetividade e imparcialidade, de forma a expressar, claramente, suas conclusões, recomendações e providências a serem tomadas pela administração da entidade.
-> 12.3.2 – O relatório da Auditoria Interna deve abordar, no mínimo, os seguintes aspectos:
-> a) o objetivo e a extensão dos trabalhos;
-> b) a metodologia adotada;
-> c) os principais procedimentos de auditoria aplicados e sua extensão;
-> d) eventuais limitações ao alcance dos procedimentos de auditoria;
-> e) a descrição dos fatos constatados e as evidências encontradas;
-> f) os riscos associados aos fatos constatados; e
-> g) as conclusões e as recomendações resultantes dos fatos constatados.
-> 12.3.3 – O relatório da Auditoria Interna deve ser apresentado a quem tenha solicitado o trabalho ou a quem este autorizar, devendo ser preservada a confidencialidade do seu conteúdo.
-
-> [!info]- Ponte
-> - [[#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: o relatório da independente expressa **opinião** sobre as demonstrações; o da interna traz **conclusões e recomendações** à administração.
-
-### Normas profissionais do auditor interno (NBC PI 01, revogada)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- A NBC PI 01 foi **revogada pela NBC PG 100** (DOU de 25/03/2014), mas os conceitos ainda são cobrados (aula 2, p. 38). Pontos (aula 2, p. 39–40):
-  - **Competência:** conhecimento atualizado das NBC, das técnicas contábeis e de auditoria, da legislação da profissão, das técnicas administrativas e da legislação da entidade.
-  - **Autonomia profissional**, apesar da posição funcional. A independência do auditor interno (em grau menor que a do externo) não tem respaldo expresso nas normas nacionais, só nas internacionais (IIA) e na doutrina.
-  - **Responsabilidade:** máximo cuidado, imparcialidade e zelo; <mark>amplitude do trabalho e responsabilidade **limitadas à sua área de atuação**</mark>; equipe técnica com capacitação e treinamento; **assessoria ao Conselho Fiscal**, quando solicitado.
-  - **Outras áreas:** trabalho compartilhado, com divisão de tarefas pela habilitação técnica e legal.
-  - **Sigilo:** não divulgar a terceiros sem **autorização expressa** da entidade; <mark>o dever **continua depois de terminado o vínculo**</mark>.
-  - **Cooperação com o auditor independente:** se previamente estabelecido com a administração, apresenta os papéis de trabalho e entrega cópias (3.6.1). ⚠️ "Acesso vedado à auditoria externa" está errado (aula 2, p. 40–41).
-
-> [!quote]- Texto literal: NBC PI 01 (revogada), 3.6.1 (aula 2, p. 40–41)
-> 3.6.1 – O auditor interno, quando previamente estabelecido com a administração da entidade em que atua, e no âmbito de planejamento conjunto do trabalho a realizar, deve apresentar os seus papéis de trabalho ao auditor independente e entregar-lhe cópias, quando este entender necessário.
-
-> [!warning]- Pendência
-> Os demais itens da NBC PI 01 vêm no PDF sem número e possivelmente em paráfrase (p. 39–40). Conferir no texto da norma revogada e ver o que a NBC PG 100 manteve.
-
-> [!info]- Ponte
-> - [[#- Utilização do Trabalho de Outros Profissionais.]]: o lado da independente (usar o trabalho da auditoria interna).
-> - [[#Propriedade e confidencialidade dos papéis de trabalho (normas revogadas)]]: o sigilo e a propriedade dos papéis na independente.
-
-
-### Auditoria interna × externa: quadro, obrigatoriedade e formação
-- [ ] status [dom:: 0] [peso:: 2]
-
-**Obrigatoriedade** (aula 1, p. 5 e 7)
-
-- <mark>**Companhias abertas**: auditoria obrigatória, por auditores independentes **registrados na CVM**</mark> (Lei 6.404/1976, art. 177, § 3º).
-- Também se submetem: **sociedades de grande porte** (no exercício anterior, ativo total > **R$ 240 milhões** ou receita bruta anual > **R$ 300 milhões**), instituições financeiras, seguradoras, fundos de previdência complementar, fundações públicas ou privadas de interesse público e empresas subordinadas a agências reguladoras.
-- ⚠️ **Não há previsão legal** de auditoria **interna** obrigatória (comentário de questão AOCP 2024, p. 7).
-
-> [!quote]- Texto literal: Lei 6.404/1976, art. 177, § 3º (aula 1, p. 5)
-> § 3º As demonstrações financeiras das companhias abertas observarão, ainda, as normas expedidas pela Comissão de Valores Mobiliários e serão obrigatoriamente submetidas a auditoria por auditores independentes nela registrados.
-
-> [!warning]- Pendência
-> O PDF traz os limites da sociedade de grande porte e a lista das outras entidades sem citar a base legal. Conferir a fonte (lei e normas setoriais) antes de citar artigo.
-
-**Quadro comparativo** (Crepaldi, adaptado; aula 1, p. 10–11)
-
-| Elemento | Auditoria interna | Auditoria externa |
-| --- | --- | --- |
-| Sujeito | funcionários da empresa (via de regra) | profissional independente |
-| Ação e objetivo | exame dos **controles operacionais** | exame das **demonstrações financeiras** |
-| Finalidade | promover melhorias nos controles | **opinar** sobre as demonstrações |
-| Relatório principal | recomendações de controle interno e eficiência administrativa | relatório (antigo parecer) |
-| Grau de independência | **menos amplo** (autonomia profissional) | **mais amplo** |
-| Interessados | a própria empresa | a empresa e o público em geral |
-| Responsabilidade | **trabalhista** | **profissional, civil e criminal** |
-| Continuidade | **contínua** | **periódica / pontual** |
-| Tipo | contábil e operacional | contábil |
-
-- <mark>O auditor interno é subordinado à **alta administração**</mark> (presidência, conselho de administração), não à controladoria: "pegadinha clássica" (aula 1, p. 6).
-- Interno **via de regra** é funcionário, mas nenhuma norma obriga ("necessariamente" torna a afirmativa errada); o externo **não pode** ser funcionário da entidade (p. 9).
-- Escopo da interna: em geral **definido pela gerência**; extensão do exame da externa: **pelas normas** do país ou por lei específica, não pelo conselho de administração. Os métodos de trabalho são, em geral, idênticos (Crepaldi, p. 13).
-
-**Formação do auditor interno** (aula 1, p. 12)
-
-- A NBC T 12 (**revogada**) dava a auditoria interna como competência exclusiva de **contador** com registro no CRC. A NBC TI 01, que a substituiu, **não diz** a formação.
-- A **Res. CFC 1.640/2021** põe auditoria interna e operacional e auditoria externa independente entre as atribuições **privativas de contador**.
-- Conclusão do PDF: <mark>leve "contador" para a prova</mark>, salvo se a questão citar expressamente a NBC TI 01.
-
-> [!quote]- Texto literal: NBC T 12 (revogada), 12.1.1.2, e Res. CFC 1.640/2021, art. 3º (aula 1, p. 12)
-> 12.1.1.2 – A auditoria interna é de competência exclusiva de contador, registrado em Conselho Regional de Contabilidade, nesta norma denominado auditor interno.
->
-> Art. 3º São atribuições privativas dos profissionais da contabilidade: [...]
-> XXI - auditoria interna e operacional;
-> XXII - auditoria externa independente;
-> § 1º São atribuições privativas dos contadores, observado o disposto no §2º, as enunciadas neste artigo, sob os incisos I, II, III, IV, VII, XVI, XX, XXI, XXII, XXIII, XXVII, XXVIII e XXXI.
-
-> [!warning]- Pendência
-> Conferir se a Res. CFC 1.640/2021 segue vigente com essa redação.
-
-> [!info]- Ponte
-> - [[#Conceito, objetivo e finalidade (NBC TI 01, 12.1.1)]]: a lupa interna × independente × controle interno.
-> - [[#Normas profissionais do auditor interno (NBC PI 01, revogada)]]: autonomia profissional e responsabilidade limitada à área.
-
-
 ## - Planejamento de Auditoria Independente;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
@@ -951,7 +628,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 > **Como cobrou:** conceito — NBC TA 315: risco de distorção relevante; a certa é "(C) inclui tanto aqueles causados por erro como aqueles causados por fraude."
 > **Lastro:** PDF p. 14 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q62]]
 
-#### 1. MATERIALIDADE E RELEVÂNCIA DE AUDITORIA
+### 1. MATERIALIDADE E RELEVÂNCIA DE AUDITORIA
 - [ ] status [dom:: 2] [peso:: 2]
 
 - **Materialidade** para execução da auditoria significa o valor ou valores fixados **pelo** **AUDITOR**, **INFERIORES** **ao considerado relevante** para as DCs como um **todo,** para **adequadamente reduzir a um nível baixo a probabilidade de que as distorções não corrigidas e não detectadas em conjunto, excedam a materialidade para as DCs como um todo**.  
@@ -1021,7 +698,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > - **FGV · SMF Cuiabá 2016** → valores fixados pelo auditor para reduzir a um nível baixo a probabilidade de distorções não corrigidas e não detectadas em conjunto excederem a materialidade global = **materialidade para execução da auditoria** (gab. A) (p. 23).
 > - **FGV · Pref. Recife 2014** → incorreta: dizer que a determinação da materialidade é questão de **"apuração científica"** (é julgamento profissional) (gab. A) (p. 24).
 
-#### 2. RISCO DE AUDITORIA
+### 2. RISCO DE AUDITORIA
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
 
 **A ideia em uma frase:** risco de auditoria é o de dar opinião inadequada quando as demonstrações têm distorção relevante. A distorção é risco da entidade; o auditor <mark style="background:#fff88f">só controla o risco de detecção</mark>, e nenhum risco chega a zero.
@@ -1155,6 +832,122 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > - [[P1 - Auditoria#- Representações Formais/Carta de Responsabilidade.]]: a representação formal do item 14.
 > - [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: não corrigidas relevantes levam à opinião com ressalva ou adversa.
 
+
+## - Controle Interno da Entidade Auditada;
+- [ ] status [dom:: 1] [peso:: 2]
+
+**Deficiência significativa de controle interno** (NBC TA 265; captura 06/10, comentário do TEC na #2893655) — é a deficiência, ou combinação de deficiências, que, no julgamento profissional do auditor, é de importância suficiente para <mark style="background:#fff88f">merecer a atenção dos responsáveis pela governança</mark>. A importância depende da probabilidade e da possível magnitude da distorção, e não só de ela ter ocorrido (A5): <span class="g-cond">mesmo que</span> o auditor não tenha identificado distorções na auditoria, pode haver deficiência significativa.
+
+**Indicadores (A7)**, entre os que o comentário traz: <mark style="background:#fff88f">incapacidade da administração de supervisionar a elaboração das demonstrações</mark>; distorção detectada pelos procedimentos do auditor que o controle interno não preveniu, ou não detectou e corrigiu; reapresentação de demonstrações emitidas anteriormente para corrigir distorção relevante devido a erro ou fraude.
+
+⚠️ Na #2893655 (FGV, ALEP 2024) os três itens eram indicadores (gabarito E). Marquei "I e II" nas duas vezes (29/09 e 06/10), deixando de fora a reapresentação.
+
+> [!quote]- Texto literal: NBC TA 265, definição, A5 e A7 (comentário do TEC, #2893655)
+> Deficiência significativa de controle interno é a deficiência ou a combinação de deficiências de controle interno que, no julgamento profissional do auditor, é de importância suficiente para merecer a atenção dos responsáveis pela governança (ver item A5).
+>
+> A5. A importância de uma deficiência ou de uma combinação de deficiências de controle interno não depende somente se a distorção realmente ocorreu, mas, também, da probabilidade de que a distorção poderia ocorrer e a possível magnitude da distorção. Portanto, podem existir deficiências significativas mesmo que o auditor não tenha identificado distorções durante a auditoria.
+>
+> A7. Os indicadores de deficiência significativa do controle interno incluem, por exemplo:
+> (...)
+> - evidência da incapacidade da administração de supervisionar a elaboração das demonstrações contábeis;
+> - distorção detectada pelos procedimentos do auditor que não foi prevenida ou detectada e corrigida, pelo controle interno da entidade;
+> - reapresentação de demonstrações contábeis emitidas anteriormente para refletir a correção de distorção relevante devido a erro ou a fraude;
+> (...)
+
+> [!warning]- Pendência: lista do A7 incompleta
+> O comentário do TEC reproduz só 3 dos indicadores do A7 (os "(...)" marcam o corte). Conferir a lista completa no texto do CFC.
+
+> [!tip]- Lupa: o que torna uma deficiência "significativa"
+> **A ideia em uma frase:** o critério é o risco de distorção (probabilidade e magnitude), por isso os indicadores do A7 misturam falha de supervisão, distorção que o controle deixou passar e reapresentação de demonstrações, e não só erros já encontrados.
+> **Passo a passo (da #2893655):** (I) administração incapaz de supervisionar a elaboração das demonstrações → indicador; (II) distorção que os procedimentos do auditor acharam e o controle não preveniu nem corrigiu → indicador; (III) reapresentação de demonstrações anteriores para corrigir distorção relevante por erro ou fraude → indicador. Os três valem, gabarito E.
+> **O erro clássico:** deixar de fora o item III por parecer consequência de um erro passado, e não sintoma de controle fraco. Foi o item que cortei duas vezes.
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]]: a NBC TA 330, item 4, define teste de controle como o procedimento que avalia a efetividade operacional dos controles; aqui entra a NBC TA 265, que diz quando a deficiência desses controles é significativa.
+> - [[ERRO AUDITORIA]]: a #2893655 está na entrada de 29/09 e foi errada de novo em 06/10.
+
+### Conceito, Categorias (COSO), Limitações e 5 Componentes (NBC TA 315 R2)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Conceito, categorias e limitações inerentes (COSO I; NBC TA 315 R2, item 12; NBC T 16.8; PDF Aud. 11, p. 3–4, 14–16, 31–38):**
+- **Sistema de controle interno (NBC TA 315 R2, item 12(m)):** planejado, implementado e mantido pelos **responsáveis pela governança, administração e outros empregados** para fornecer **segurança razoável** (nunca absoluta) quanto ao alcance de 3 categorias de objetivos: (1) **confiabilidade dos relatórios financeiros** (divulgação); (2) **efetividade e eficiência das operações** (operacional); e (3) **conformidade com leis e regulamentos** (*compliance*).
+- **Categorias na revogada NBC T 16.8 (ainda cobrada pela FGV):** **operacional** (ações que propiciam o alcance dos objetivos), **contábil** (veracidade e fidedignidade dos registros e DCs) e **normativo** (observância da regulamentação pertinente).
+- **Limitações inerentes:** julgamento humano falho, erro humano, **conluio** entre duas ou mais pessoas, **burla pela administração** e **relação custo-benefício** (o custo do controle não deve superar o benefício esperado). Por isso, mesmo com controle interno excelente, **o auditor sempre executa um volume mínimo de procedimentos** (relação **inversa** entre qualidade/eficiência do controle interno e amplitude dos testes substantivos, nunca zero).
+- **Princípios norteadores cobrados pela FGV:** **segregação de funções / oposição de interesses** (separar autorização/aprovação, execução/custódia, controle e contabilização/registro — quem opera não registra; quem compra não autoriza pagamento), **relação custo-benefício**, atribuição de responsabilidades, definição de rotinas, limitação de acesso aos ativos, confronto de ativos com registros. *(Doutrina Crepaldi, cobrada na FGV: **desfalque temporário** = apossa-se do bem sem alterar o registro contábil; **desfalque permanente** = desvia o bem e **modifica os registros contábeis** para conciliar com o inventário.)*
+
+**Os 5 componentes inter-relacionados do sistema de controle interno (NBC TA 315 R2, itens 12(m) e 21–27; PDF Aud. 11, p. 15–20):**
+1. **Ambiente de controle (item 21):** dá o **tom** da organização e serve de base para os demais componentes (cultura de integridade e ética, supervisão e independência da governança, atribuição de autoridade/responsabilidade, atração/retenção de competência, responsabilização). *Elementos clássicos do A78 (R1, ainda cobrados):* integridade e ética; compromisso com competência; participação da governança; filosofia e estilo operacional da administração; estrutura organizacional; atribuição de autoridade e responsabilidade; políticas e práticas de RH. *(Atividades de controle sobre TI **não** são elemento do ambiente de controle — são do componente Atividades de Controle!)*
+2. **Processo de avaliação de riscos da entidade (itens 22–23):** como a entidade identifica, avalia (importância e probabilidade) e endereça riscos de negócio relevantes para os relatórios financeiros.
+3. **Processo da entidade para monitorar o sistema de controles internos (item 24):** avaliações contínuas e separadas para monitorar a efetividade dos controles e corrigir deficiências (inclui a função de auditoria interna, se houver).
+4. **Sistema de informação e comunicação (item 25):** atividades de processamento de informações (fluxo das transações até as DCs, registros contábeis, ambiente de TI) e comunicação interna (papéis, governança) e externa (reguladores).
+5. **Atividades de controle (item 26):** políticas e procedimentos que tratam dos riscos de distorção relevante no nível da afirmação — controles sobre riscos significativos, lançamentos no diário (inclusive não rotineiros), controles a testar efetividade operacional e **controles gerais de TI** (suportam operação contínua do ambiente de TI) × **controles de processamento de informações** (abordam diretamente integridade, precisão e validade das transações).
+
+> [!quote]- Texto literal: NBC TA 315 (R2), item 12(c), (d), (e) e (m) (PDF Aud. 11, p. 14–15)
+> 12. Para fins das normas de auditoria, os termos abaixo têm os seguintes significados:
+> (c) Controles – políticas ou procedimentos que uma entidade estabelece para alcançar os objetivos de controle da administração ou dos responsáveis pela governança. (...)
+> (d) Controles gerais de tecnologia da informação (TI) são os controles sobre os processos de TI da entidade que suportam a operação adequada contínua do ambiente de TI, incluindo o funcionamento efetivo continuado dos controles de processamento de informações e a integridade das informações (ou seja, a integridade, a precisão e a validade das informações) no sistema de informações da entidade.
+> (e) Controles de processamento de informações são os controles relacionados com o processamento das informações em aplicativos de TI ou processos manuais de informações no sistema de informação da entidade que abordam diretamente os riscos à integridade das informações (...).
+> (m) Sistema de controle interno é o sistema planejado, implementado e mantido pelos responsáveis pela governança, pela administração e por outros empregados para fornecer segurança razoável quanto ao alcance dos objetivos da entidade no que se refere à confiabilidade dos relatórios financeiros, à efetividade e eficiência das operações e à conformidade com leis e regulamentos aplicáveis. Para fins das normas de auditoria, o sistema de controles internos consiste de cinco componentes interrelacionados:
+> (i) ambiente de controle; (ii) processo de avaliação de riscos da entidade; (iii) processo da entidade para monitorar o sistema de controles internos; (iv) sistema de informação e comunicação; e (v) atividades de controle.
+
+> [!tip]- Lupa: os 5 componentes e a relação inversa com os testes substantivos
+> **A ideia:** memorize os 5 componentes como **A-A-M-I-A** (Ambiente, Avaliação de riscos, Monitoramento, Informação/comunicação, Atividades de controle). O **Ambiente de controle** é o alicerce ("dá o tom") — deficiências nele enfraquecem todos os outros.
+> **Relação inversa:** melhor controle interno → menor risco de controle → **menor** extensão de testes substantivos — mas **nunca zero** (sempre há volume mínimo de procedimentos).
+> **Erro clássico FGV:** jogar "atividades de controle sobre TI" dentro do *ambiente de controle*; afirmar que controle interno bom elimina limitações ou zera os testes; ou inverter a relação dizendo que melhor controle exige *mais* testes substantivos.
+
+> [!example]- Cobrado pela FGV (10 questões — PDF Aud. 11)
+> - **FGV · TCE-PI 2021** → princípio da **oposição de interesse** (= segregação de funções): a pessoa que realiza uma operação **não pode ser a mesma envolvida na função de registro** (gab. C) (p. 31).
+> - **FGV · ALERJ 2016** → não instalar controle que onera o projeto com menor relevância aplica o princípio da **relação custo-benefício** (gab. E) (p. 33).
+> - **FGV · TJ-PI 2015 (Auditor)** → relação inversa entre eficiência do controle interno e amplitude dos testes: quando a eficiência for alta, deve-se executar **ao menos um volume mínimo de testes** (nunca zerar) (gab. E) (p. 36).
+> - **FGV · TJ-PI 2015 (Contador)** → exceção aos elementos do ambiente de controle: **atividades de controle sobre a tecnologia** (pertence a atividades de controle) (gab. A) (p. 36–37).
+> - **FGV · ALBA 2014** → controle relacionado às ações que propiciam o alcance dos objetivos da entidade = **operacional** (NBC T 16.8) (gab. C) (p. 32–33).
+> - **FGV · DPE-RJ 2014** → chefe com competência para efetuar compras e autorizar o pagamento gera **risco de segregação de função** que precisa ser documentado e reportado pelo auditor (gab. D) (p. 34–35).
+> - **FGV · SEDUC-AM 2014** → categorias de classificação do controle interno segundo o CFC (NBC T 16.8): **operacional, contábil e normativo** (gab. C) (p. 37–38).
+> - **FGV · SUDENE-PE 2013** → item I errado (controle interno tem limitações inerentes); item II certo (mesmo com excelente controle, o auditor executa procedimentos mínimos) (gab. B/Errado na junção do PDF) (p. 31–32).
+> - **FGV · Hemocentro-SP 2013** → funcionário desvia estoque e **modifica os registros contábeis** para conciliar com inventário = desfalque **permanente** (temporário não altera registro) (gab. A) (p. 38).
+> - **FGV · SEFAZ-RJ 2011** → **errado** afirmar que quanto melhor o controle interno, *maior* a quantidade de testes substantivos (a relação é inversa) (gab. B/Errado) (p. 38–39).
+
+### Comunicação de Deficiências de Controle Interno (NBC TA 265)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Deficiência × deficiência significativa e quem recebe o quê (NBC TA 265, itens 5–11, A6–A7; PDF Aud. 11, p. 20–23):**
+- **Deficiência de controle interno (item 6):** ocorre quando (i) um controle é planejado, implementado ou operado de forma que não consegue prevenir, ou detectar e corrigir tempestivamente, distorções nas DCs; ou (ii) falta um controle necessário para isso.
+- **Comunicação à governança (item 9):** o auditor deve comunicar **tempestivamente e por escrito** as **deficiências significativas** identificadas durante a auditoria.
+- **Comunicação à administração (item 10):** tempestivamente, no nível apropriado: (a) **por escrito**, as **deficiências significativas** comunicadas (ou a comunicar) à governança, salvo se inapropriado comunicar diretamente à administração; e (b) **outras deficiências** (não significativas, mas que mereçam atenção da administração — não precisam ser por escrito).
+- **Conteúdo obrigatório da comunicação escrita (item 11):** (a) descrição das deficiências e explicação dos possíveis efeitos; (b) contexto da comunicação, explicando expressamente que: (i) o objetivo da auditoria era expressar opinião sobre as DCs; (ii) o controle interno foi considerado para planejar procedimentos, **não para expressar opinião sobre a eficácia do controle interno**; e (iii) os assuntos comunicados limitam-se às deficiências identificadas durante a auditoria consideradas importantes o suficiente para comunicar à governança.
+- **Lista completa dos indicadores de deficiência significativa (item A7 — fecha a pendência acima) × fatores de avaliação (item A6):**
+  - **Indicadores (A7):** (1) aspectos ineficazes do ambiente de controle (transações de interesse financeiro da administração não analisadas pela governança; **fraude da administração, relevante ou não**, não prevenida pelo controle; falha em corrigir deficiências significativas comunicadas antes); (2) ausência de processo de avaliação de risco quando normalmente esperado; (3) processo de avaliação de risco ineficaz; (4) resposta ineficaz a riscos significativos; (5) distorção detectada pelo auditor que o controle não preveniu/detectou e corrigiu; (6) reapresentação de DCs anteriores para corrigir distorção relevante por erro ou fraude; (7) incapacidade da administração de supervisionar a elaboração das DCs.
+  - **Assuntos de ponderação (A6 — NÃO são indicadores do A7):** probabilidade de distorção futura; suscetibilidade a perda/fraude; **subjetividade e complexidade na determinação de valores estimados** (ex.: valor de mercado); valores expostos; volume de atividade; importância dos controles; causa/frequência das exceções; interação com outras deficiências.
+
+> [!quote]- Texto literal: NBC TA 265, itens 6, 9, 10, 11 e A7 (PDF Aud. 11, p. 21–23)
+> Deficiência de controle interno existe quando: (i) o controle é planejado, implementado ou operado de tal forma que não consegue prevenir, ou detectar e corrigir tempestivamente, distorções nas demonstrações contábeis; ou (ii) falta um controle necessário para prevenir, ou detectar e corrigir tempestivamente, distorções nas demonstrações contábeis.
+>
+> 9. O auditor deve comunicar tempestivamente por escrito as deficiências significativas de controle interno identificadas durante a auditoria aos responsáveis pela governança.
+> 10. O auditor também deve comunicar tempestivamente à administração no nível apropriado de responsabilidade:
+> (a) por escrito, as deficiências significativas de controle interno que o auditor comunicou ou pretende comunicar aos responsáveis pela governança, a menos que não seja apropriado nas circunstâncias comunicar diretamente à administração; e
+> (b) outras deficiências de controle interno identificadas durante a auditoria que não foram comunicadas à administração ou a outras partes e que, no julgamento profissional do auditor, são de importância suficiente para merecer a atenção da administração.
+> 11. O auditor deve incluir na comunicação por escrito das deficiências significativas de controle interno: (a) descrição das deficiências e explicação de seus possíveis efeitos; e (b) informações suficientes para permitir que os responsáveis pela governança e a administração entendam o contexto da comunicação. O auditor deve especificamente explicar que: (i) o objetivo da auditoria era o de expressar uma opinião sobre as demonstrações contábeis; (ii) a auditoria incluiu a consideração do controle interno relevante para a elaboração das demonstrações contábeis com a finalidade de planejar procedimentos de auditoria que são apropriados nas circunstâncias, mas não para fins de expressar uma opinião sobre a eficácia do controle interno; (iii) os assuntos comunicados estão limitados às deficiências que o auditor identificou durante a auditoria e concluiu serem de importância suficiente para comunicar aos responsáveis pela governança.
+>
+> A7. Os indicadores de deficiência significativa do controle interno incluem, por exemplo:
+> • Evidência de aspectos ineficazes do ambiente de controle, como: indicações de que transações significativas, nas quais a administração está financeiramente interessada, não estão sendo apropriadamente analisadas pelos responsáveis pela governança; identificação de fraude da administração, relevante ou não, que não foi prevenida pelo controle interno da entidade; falha da administração ao não implementar medidas corretivas apropriadas para as deficiências significativas anteriormente comunicadas;
+> • Ausência de processo de avaliação de risco na entidade em que a existência desse processo seria normalmente esperada;
+> • Evidência de processo de avaliação de risco ineficaz (...);
+> • Evidência de resposta ineficaz a riscos significativos identificados (por exemplo, ausência de controle sobre esses riscos);
+> • Distorção detectada pelos procedimentos do auditor que não foi prevenida ou detectada e corrigida, pelo controle interno da entidade;
+> • Reapresentação de demonstrações contábeis emitidas anteriormente para refletir a correção de distorção relevante devido a erro ou a fraude;
+> • Evidência da incapacidade da administração de supervisionar a elaboração das demonstrações contábeis.
+
+> [!tip]- Lupa: A6 × A7 e a regra do "por escrito" na NBC TA 265
+> **A ideia:** **deficiência significativa** vai **tempestivamente e por escrito** à governança (item 9) e à administração (item 10a, salvo se inapropriado); **outras deficiências** vão só à administração (item 10b, sem exigir forma escrita).
+> **Pegadinha cirúrgica FGV (TCM-SP 2015):** a banca coloca um item do **A6** (*subjetividade na determinação de valores estimados, como valor de mercado*) no meio de 4 indicadores do **A7** e pede a exceção — A6 são *fatores de ponderação* (ter estimativa subjetiva não é defeito de controle), enquanto A7 são *sinais concretos de falha* (indicadores de deficiência significativa).
+
+> [!example]- Cobrado pela FGV (2 questões — PDF Aud. 11)
+> - **FGV · CFC 2024** → ao constatar deficiências significativas de controle interno, o auditor deve **reportar por escrito as deficiências encontradas tempestivamente à administração** (e à governança) (gab. C) (p. 32).
+> - **FGV · TCM-SP 2015** → exceção aos indicadores de deficiência significativa (A7): **evidência de subjetividade na determinação de valores estimados** (item do A6, não indicador do A7); os outros 4 (ausência de avaliação de risco, distorção não prevenida, incapacidade de supervisão e reapresentação de DCs) são indicadores do A7 (gab. D) (p. 35).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Comunicação de Fraude e Retirada do Trabalho (NBC TA 240)]]: na fraude (NBC TA 240), a comunicação à governança pode ser verbal ou escrita; na deficiência significativa de controle (NBC TA 265), é **obrigatoriamente por escrito**.
+> - [[P1 - Auditoria#Testes de controle: quando, como e reaproveitamento (NBC TA 330 R1)]]: testes de controle avaliam a efetividade operacional dos controles aqui entendidos pela NBC TA 315 (R2).
 
 ## - Testes e Procedimentos em Auditoria;
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
@@ -1408,7 +1201,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > - **SUDENE-PE (2013 · Controlador Interno · ID 1200763199 · Gab E · p. 46):** classificação dos resultados das confirmações externas individuais (todos corretos): respostas apropriadas, respostas não confiáveis, respostas não recebidas e exceções.
 > - **SEFAZ-RJ (2011 · Auditor Fiscal · ID 33043658 · Gab C · p. 13):** literalidade de **resposta não recebida** na NBC TA 505 (não responde, responde incompletamente à positiva, ou devolução sem entrega).
 
-## Tipos de evidências 
+### Tipos de evidências 
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 4]
 
 **A ideia em uma frase:** evidência boa é apropriada e suficiente: <mark style="background:#fff88f">suficiência é quantidade, adequação é qualidade</mark>.
@@ -1855,7 +1648,8 @@ Resumo tec:
 > - [[P1 - Auditoria#- Evidência em Auditoria;]]: "evidência apropriada e suficiente", o primeiro item (a) da lista, é o assunto desse heading.
 > - [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q80]]: a FCC cobrou a opinião não modificada (NBC TA 700) com abstenção e adversa como distratores.
 
-**NBC TA 700(R1): formação da opinião e relatório do auditor (pp. 3–19)**
+### NBC TA 700(R1): formação da opinião e relatório do auditor
+- [ ] status [dom:: 1] [peso:: 2]
 
 Quadro: apresentação adequada × conformidade na NBC TA 700
 
@@ -1963,7 +1757,8 @@ Quadro: onde a NBC TA 700 trata de cada elemento do relatório
 > - [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]]: o item 38 repete o conceito de segurança razoável (alto nível, mas não garantia) da NBC TA 200 (R1), item 11.
 > - [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q80]]: cobrou a opinião não modificada da NBC TA 700.
 
-**NBC TA 705(R1): modificações na opinião do auditor (pp. 19–35)**
+### NBC TA 705(R1): modificações na opinião do auditor
+- [ ] status [dom:: 1] [peso:: 2]
 
 Quadro: matriz da NBC TA 705 (esquema da p. 36)
 
@@ -2098,7 +1893,8 @@ Quadro: título, frase-chave e o que muda no relatório, por tipo (itens 16 a 29
 > - [[P1 - Auditoria#- Evidência em Auditoria;]]: "evidência apropriada e suficiente" é o gatilho de toda a matriz da NBC TA 705.
 > - [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]]: a NBC TA 200 (R1), item 12, é a mesma saída (renunciar ou abster-se) que o comentário do TEC cita na entrada de #3976540.
 
-**NBC TA 706(R1): parágrafos de ênfase e de outros assuntos (pp. 36–44)**
+### NBC TA 706(R1): parágrafos de ênfase e de outros assuntos
+- [ ] status [dom:: 1] [peso:: 2]
 
 Quadro: parágrafo de ênfase × parágrafo de outros assuntos (NBC TA 706)
 
@@ -2173,7 +1969,8 @@ Quadro: parágrafo de ênfase × parágrafo de outros assuntos (NBC TA 706)
 > - [[P1 - Auditoria#- Continuidade Normal das Atividades da Entidade;]]: o A7(c) manda usar o relatório da NBC TA 570, não a ênfase, quando há incerteza relevante sobre a continuidade.
 > - [[ERRO AUDITORIA]]: a entrada de 29/09 (#3976540) traz a alternativa "acrescentar uma ênfase" como distrator.
 
-**Mudanças do novo relatório do auditor (Madeira, Grant Thornton, pp. 45–48)**
+### Mudanças do novo relatório do auditor (Madeira, Grant Thornton, pp. 45–48)
+- [ ] status [dom:: 1] [peso:: 2]
 
 - ⚠️ **Números das normas trocados no artigo (p. 46):** o texto diz que a NBC TA 705 trata do parágrafo de ênfase e a 706 de modificação no parecer. É o contrário: a **705** trata das modificações na opinião (p. 20) e a **706**, dos parágrafos de ênfase e de outros assuntos (p. 36).
 - **Opinião vem no início** *(Madeira, p. 46)*: a opinião, que antes ficava no final, passa a abrir o relatório, descrevendo as demonstrações examinadas e em seguida a opinião. O parágrafo de <mark style="background:#fff88f">ressalva, adversa ou abstenção</mark> é o <span class="g-cond">2º parágrafo</span>, logo após a opinião.
@@ -2186,6 +1983,8 @@ Quadro: parágrafo de ênfase × parágrafo de outros assuntos (NBC TA 706)
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#Normas Profissionais do Auditor Independente;]]: o "segurança razoável é um alto nível de segurança" que o artigo destaca é o conceito da NBC TA 200 (R1) desse heading.
+
+### Provas anteriores: relatório, tipos de opinião e parágrafos
 
 **Provas da FGV: DVA em Outros Assuntos**
 
@@ -2772,6 +2571,78 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 
 > [!example]- Cobrado pela FGV (1 questão nova — PDF Aud. 18)
 > - **FGV · SEFAZ-MT 2023** → sequência lógica do **teste das provisões** (Marcelo Cavalcanti Almeida): (III) conferir saldo inicial com papéis de trabalho do ano anterior → (IV) inspecionar documentação comprobatória das baixas/pagamentos no exercício → (I) conferir cálculos e natureza das provisões constituídas no ano → (II) conferir saldo final com o livro razão geral (gab. C: III, IV, I e II) (p. 79–80).
+
+### 6. Roteiro da auditoria fiscal no programa da RFB (item 2)
+
+*(Índice criado em 18/12/2026 para o item 2 de Auditoria do conteúdo programático provisório da RFB (27/11/2026, retificado em 30/11/2026). Os pontos estão espalhados por esta nota, pela LTF (RIR/2018) e por Contabilidade Avançada; aqui ficam só os links.)*
+
+- **2.1 Identificação de fraudes na escrita contábil:** [[P1 - Auditoria#- Fraude e Erro;|Fraude e Erro]] · [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)|Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] · [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)|Presunção de omissão de receitas]] (desfalques, *lapping* e *kiting*)
+- **2.2.1 Recomposição contábil do fluxo de caixa:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]]
+- **2.2.2 Saldo credor de caixa por falta de documento fiscal:** [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)|Presunção de omissão de receitas]] · [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)|IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] (art. 293)
+- **2.2.3 Suprimento das disponibilidades sem comprovação:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] · [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)|IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] (art. 294)
+- **2.2.4 Aquisições não contabilizadas, sem origem do numerário:** [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)|Presunção de omissão de receitas]] (ativo oculto)
+- **2.2.5 Baixa fictícia de títulos não recebidos:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] (mecanismo, circularização NBC TA 505 e cotejamento bancário)
+- **2.2.6 Cotejamento de recebíveis com os registros de receitas:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] (cotejamento; LC 105, art. 5º) · [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)|IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] (art. 299)
+- **2.2.7 Superavaliação na formação dos custos de estoque:** [[P1 - Auditoria#Testes de superavaliação e subavaliação|Testes de superavaliação e subavaliação]] · [[P1 - Auditoria#Auditoria dos estoques: contagem física (NBC TA 501)|Auditoria dos estoques: contagem física (NBC TA 501)]]
+- **2.3.1 Investimentos: participações societárias e propriedades para investimento:** [[P1 - Auditoria#Auditoria em investimentos|Auditoria em investimentos]] · [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);|Investimentos MEP (CPC 18)]] · [[P2 - Contabilidade Avançada e de Custos#- Propriedades para Investimento|Propriedades para Investimento]]
+- **2.3.2 Imobilizado: ativos ocultos, alienação fictícia, depreciação e perdas:** [[P1 - Auditoria#Auditoria do imobilizado|Auditoria do imobilizado]] · [[P1 - Auditoria#Perda de valor do imobilizado e do intangível (Lei 6.404/76)|Perda de valor do imobilizado e do intangível (Lei 6.404/76)]] · [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] (alienação fictícia) · [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|Imobilizado (CPC 27)]] · [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);|Redução ao Valor Recuperável (CPC 01)]]
+- **2.3.3 Intangível: classificação e mensuração:** [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);|Intangível (CPC 04)]] · [[P1 - Auditoria#Perda de valor do imobilizado e do intangível (Lei 6.404/76)|Perda de valor do imobilizado e do intangível (Lei 6.404/76)]]
+- **2.4 Passivo: falta de registro, passivos fictícios, passivos pagos e não baixados:** [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)|Presunção de omissão de receitas]] (FGV RFB 2023 Q58) · [[P1 - Auditoria#Passivo — principais erros|Passivo — principais erros]]
+- **2.5.1 Aumento de capital sem comprovação da entrega dos recursos:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] (aumento fictício de capital)
+- **2.5.2 Contabilização de reservas:** [[P2 - Contabilidade Avançada e de Custos#- Reservas de Lucros|Reservas de Lucros]] · [[P2 - Contabilidade Avançada e de Custos#- Reservas de Capital|Reservas de Capital]]
+- **2.5.3 Subvenções indevidamente em reserva de incentivos fiscais:** [[P2 - Contabilidade Avançada e de Custos#Reserva de Incentivos Fiscais (RIF) e RPED|Reserva de Incentivos Fiscais (RIF) e RPED]] · [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);|Subvenções (CPC 07)]]
+- **2.6 Contas de resultado: registro, ocultação e subavaliação de receitas, superavaliação de custos e despesas:** [[P1 - Auditoria#Auditoria das contas de resultado — objetivos|Auditoria das contas de resultado — objetivos]] · [[P1 - Auditoria#Testes de superavaliação e subavaliação|Testes de superavaliação e subavaliação]]
+- **2.7 Distribuição disfarçada de lucros ou dividendos:** [[P2 - Legislação Tributária Federal#IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)|IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)]]
+- **2.7.1 e 2.7.2 *In natura* acima do mercado; em contrapartida à liquidação de obrigações:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] (técnica de auditoria fiscal em DDL) · [[P2 - Legislação Tributária Federal#IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)|IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)]] (RIR, art. 528, II e VI)
+- **2.8 Auditoria em operações de importação:** [[P2 - Legislação Aduaneira]] (o PDF Aud. 22, pp. 18–19, diz que o tema é cobrado pela legislação, não por técnica de auditoria)
+
+### 5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Recomposição contábil do fluxo de caixa e presunções legais de omissão de receita (PDF Aud. 22, p. 3–11):**
+- **Efeito da presunção legal:** **inverte o ônus da prova** — é **presunção relativa** (*juris tantum*), cabendo ao contribuinte provar a improcedência.
+- **Recomposição do fluxo de caixa:** recalcula o saldo diário/periódico da conta Caixa (saldo inicial + entradas comprovadas − saídas comprovadas). A receita omitida será, **<mark style="background:rgba(255,0,0,0.25)">no mínimo, igual ao maior saldo credor apurado no período</mark>** (ex.: se o caixa bateu `−3.000` em 03/01 e `−7.000` em 05/01, a omissão mínima é `7.000`).
+- **Suprimento de caixa sem comprovação (simulado):** tentativa de "injetar" numerário no caixa para evitar o estouro (empréstimo simulado, aumento fictício de capital social, alienação fictícia de imobilizado/investimentos, recebimentos sem origem). A autoridade tributária pode arbitrar a receita omitida se **não forem comprovadas cumulativamente (i) a efetividade da entrega E (ii) a origem dos recursos** fornecidos por administradores, sócios, titular de empresa individual ou acionista controlador.
+- **Demais artifícios ligados ao caixa dois:** falta de escrituração de pagamentos efetuados (**ativo oculto**, ex.: estoque físico > estoque contábil), manutenção no passivo de obrigações já pagas ou sem exigibilidade comprovada (**passivo fictício**), déficit financeiro e diferenças entre registros contábeis e fiscais.
+
+**Cotejamento de recebíveis com os registros de receita (PDF Aud. 22, p. 9):** entre os procedimentos do Auditor Fiscal, o PDF destaca a **correlação das informações obtidas**, que consiste no <mark>cotejamento de informações obtidas de fontes independentes, autônomas e distintas</mark>, e a **análise documental** (exame de processos, atos formalizados e documentos avulsos). Aplicado aos recebíveis: o que entrou de fato (bancos, administradoras, clientes) é confrontado com a receita escriturada; a diferença sem explicação aponta para receita omitida.
+- Ponte: [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)|IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] — o art. 299 presume omissão nos **depósitos bancários de origem não comprovada**; e o art. 5º da LC 105, logo abaixo, é a fonte dos informes periódicos das instituições financeiras à RFB.
+
+**Sigilo bancário na fiscalização tributária (LC 105/2001; PDF Aud. 22, p. 11–18):**
+- **Abrangência (art. 1º, §§ 1º–2º):** bancos, distribuidoras/corretoras, administradoras de cartões de crédito, cooperativas de crédito, bolsas, entidades de liquidação e **empresas de *factoring*** (obedecem às mesmas normas).
+- **Não constitui violação de sigilo (art. 1º, § 3º):** troca cadastral entre instituições financeiras, cadastro de cheques sem fundo/inadimplentes (SERASA/SPC), comunicação de ilícitos penais/administrativos às autoridades competentes, consentimento expresso do interessado, cadastro positivo e prestação de informações nos termos dos arts. 2º a 7º e 9º da LC 105.
+- **Informes periódicos à RFB (art. 5º):** instituições financeiras informam à administração tributária da União apenas **identificação dos titulares e montantes globais mensalmente movimentados**, **vedada** a inserção de elemento que identifique a **origem ou natureza dos gastos** (excluídas as operações da Administração direta e indireta da União, Estados, DF e Municípios).
+- **Exame direto pelo Fisco — RMF (art. 6º):** autoridades e agentes fiscais tributários da **União, Estados, DF e Municípios** somente podem examinar documentos, livros e registros de instituições financeiras (inclusive contas de depósito e aplicações) quando houver **dois requisitos cumulativos**: (1) **processo administrativo instaurado ou procedimento fiscal em curso**; E (2) **exames considerados indispensáveis pela autoridade administrativa competente**, mantido o sigilo fiscal.
+- **Outros órgãos e penalidades (arts. 3º, 4º, 9º, 10 e 11):** comissão de inquérito administrativo contra servidor público depende de **prévia autorização judicial** (independe de processo judicial em curso); **CPIs** obtêm diretamente mediante aprovação do Plenário da Casa ou da própria CPI; BACEN/CVM comunicam crime de ação pública ao MP em **até 15 dias** (art. 9º); quebra ilegal de sigilo (ou omissão/retardo/falsidade nas informações) = **crime de reclusão de 1 a 4 anos e multa** (art. 10); servidor que usar indevidamente responde **pessoal e diretamente** pelos danos, sem prejuízo da responsabilidade objetiva da entidade pública se agiu sob orientação oficial (art. 11).
+
+> [!quote]- Texto literal: LC 105/2001, arts. 6º, 10 e 11 (PDF Aud. 22, p. 16–18)
+> Art. 6º As autoridades e os agentes fiscais tributários da União, dos Estados, do Distrito Federal e dos Municípios somente poderão examinar documentos, livros e registros de instituições financeiras, inclusive os referentes a contas de depósitos e aplicações financeiras, quando houver processo administrativo instaurado ou procedimento fiscal em curso e tais exames sejam considerados indispensáveis pela autoridade administrativa competente.
+>
+> Art. 10. A quebra de sigilo, fora das hipóteses autorizadas na Lei Complementar, constitui crime e sujeita os responsáveis à pena de reclusão, de um a quatro anos, e multa, aplicando-se, no que couber, o Código Penal, sem prejuízo de outras sanções cabíveis. Incorre nas mesmas penas quem omitir, retardar injustificadamente ou prestar falsamente as informações requeridas nos termos desta Lei Complementar.
+>
+> Art. 11. O servidor público que utilizar ou viabilizar a utilização de qualquer informação obtida em decorrência da quebra de sigilo de que trata esta Lei Complementar responde pessoal e diretamente pelos danos decorrentes, sem prejuízo da responsabilidade objetiva da entidade pública, quando comprovado que o servidor agiu de acordo com orientação oficial.
+
+> [!tip]- Lupa: requisitos do art. 6º (LC 105) e o maior saldo credor na recomposição
+> **Na recomposição do caixa:** nunca some os saldos credores de dias diferentes — o valor mínimo da receita omitida é o **maior saldo credor isolado** apurado no período. Nos suprimentos de caixa, o contribuinte precisa provar **duas coisas juntas**: **efetividade da entrega** + **origem dos recursos**.
+> **Na LC 105/2001:** diferencie **art. 5º** (informes globais mensais periódicos à RFB, **sem** origem nem natureza dos gastos) do **art. 6º** (exame de extratos/documentos pelo Fisco dos 4 entes, exigindo **processo administrativo instaurado ou procedimento fiscal em curso** + **indispensabilidade**).
+
+- **Baixa fictícia de títulos não recebidos (`[externa]` — auditoria fiscal / `NBC TA 505`; item `2.2.5` do programa RFB):** ocorre quando a entidade registra a baixa de duplicatas/contas a receber (`D: Caixa/Bancos · C: Clientes`) **sem ingresso efetivo de numerário**, ou baixa como perda sem respaldo documental. A fraude serve para **mascarar inadimplência** ou **injetar origem falsa no disponível** para evitar saldo credor ("estouro de caixa") e encobrir vendas omitidas.
+  - **Procedimentos de detecção:** <mark>confirmação externa (circularização — `NBC TA 505`)</mark> junto aos clientes para checar se o título foi efetivamente quitado; **cotejamento** do Razão de Clientes com extratos bancários, NF-e/SPED e avisos de cobrança; verificação de trânsito de cheques próprios para simular liquidação. Constatada a fraude, aplica-se lançamento de ofício por **omissão de receitas**.
+- **Distribuição Disfarçada de Lucros — DDL na auditoria fiscal (`[externa]` — `RIR/2018, art. 528` / auditoria fiscal; itens `2.7.1` e `2.7.2`):** além da base legal em [[P2 - Legislação Tributária Federal#IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)]], o auditor fiscal foca dois esquemas recorrentes com **pessoas ligadas**:
+  - **Distribuição *in natura* por valor superior ao de mercado (`2.7.1`):** entrega ou aquisição de bens/direitos (imóveis, veículos, ativos) em lugar de dinheiro por valor **notoriamente superior ao de mercado** (`RIR/2018, art. 528, II`), transferindo riqueza sem tributação regular → o auditor confronta o valor contabilizado com laudos/cotações de mercado (princípio *arm's length*, `art. 528, § 3º`).
+  - **Em contrapartida à liquidação de obrigações (`2.7.2`):** a PJ quita dívidas particulares do sócio ou realiza compensações mútuas favorecidas registrando a saída como despesa operacional ou baixa de obrigação fictícia → o auditor rastreia a titularidade real do passivo liquidado e exige comprovação de interesse da empresa e condições comutativas.
+
+> [!tip]- Lupa: Baixa fictícia × Passivo fictício × Estouro de caixa
+> - **A ideia:** quando a empresa vende sem nota ("caixa dois") e usa o dinheiro para pagar despesas contabilizadas, o caixa contábil fica **credor (estouro de caixa)**. Para esconder o estouro, o fraudador cria entradas falsas de caixa: ou inventa um **passivo fictício** (empréstimo de sócio/fornecedor inexistente), ou faz uma **baixa fictícia de título** (finge que um cliente pagou duplicata ainda em aberto).
+> - **Como o auditor pega:** no passivo fictício, pede prova da efetiva entrega do recurso e circulariza fornecedores; na baixa fictícia, **circulariza clientes (`NBC TA 505`)** e cruza o Razão com o **extrato bancário** (não há crédito bancário correspondente à baixa).
+> - **O erro clássico:** achar que baixa fictícia afeta só o Balanço (Ativo) — na auditoria fiscal, ela é indício direto de **omissão de receitas** por encobrir a falta de caixa.
+
+> [!example]- Cobrado pela FGV — Recomposição de Caixa (1 questão nova — PDF Aud. 22; TCM-RJ 2008 já está em `Presunção de omissão de receitas`)
+> - **FGV · TCM-PA 2008** → causa do **"estouro de caixa"** (saldo credor da conta caixa): **prestação de serviços à vista (com entrada de recursos) não contabilizada** (entrada de mercadorias sem nota é *consequência*, não causa do saldo credor) (gab. A) (p. 20–21).
+
+> [!info]- Ponte
+> - [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]]: quadro completo de ativo oculto, passivo fictício e `kiting`.
+> - [[P2 - Legislação Aduaneira]]: a auditoria em operações de importação (PDF Aud. 22, p. 18–19) remete diretamente à legislação aduaneira e tributária (Ajuste SINIEF 07/05 transmite NF-e de importação à RFB e à UF de desembaraço/destino).
 
 ## - Transações com Partes Relacionadas;
 - [ ] status [dom:: 3] [peso:: 2]
@@ -3488,200 +3359,12 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > - [[P1 - Auditoria#1.1 Conceitos de SPED e seus Módulos|Conceitos de SPED e seus Módulos]] — tabela com todos os módulos do SPED, incluindo ECD e ECF.
 > - [[P1 - Auditoria#1. DECRETO Nº 6.022/2007]] — a regra de que o SPED "não dispensa a guarda" dos livros e documentos vale também para a ECD.
 
-### 5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001
-- [ ] status [dom:: 0] [peso:: 2]
-
-**Recomposição contábil do fluxo de caixa e presunções legais de omissão de receita (PDF Aud. 22, p. 3–11):**
-- **Efeito da presunção legal:** **inverte o ônus da prova** — é **presunção relativa** (*juris tantum*), cabendo ao contribuinte provar a improcedência.
-- **Recomposição do fluxo de caixa:** recalcula o saldo diário/periódico da conta Caixa (saldo inicial + entradas comprovadas − saídas comprovadas). A receita omitida será, **<mark style="background:rgba(255,0,0,0.25)">no mínimo, igual ao maior saldo credor apurado no período</mark>** (ex.: se o caixa bateu `−3.000` em 03/01 e `−7.000` em 05/01, a omissão mínima é `7.000`).
-- **Suprimento de caixa sem comprovação (simulado):** tentativa de "injetar" numerário no caixa para evitar o estouro (empréstimo simulado, aumento fictício de capital social, alienação fictícia de imobilizado/investimentos, recebimentos sem origem). A autoridade tributária pode arbitrar a receita omitida se **não forem comprovadas cumulativamente (i) a efetividade da entrega E (ii) a origem dos recursos** fornecidos por administradores, sócios, titular de empresa individual ou acionista controlador.
-- **Demais artifícios ligados ao caixa dois:** falta de escrituração de pagamentos efetuados (**ativo oculto**, ex.: estoque físico > estoque contábil), manutenção no passivo de obrigações já pagas ou sem exigibilidade comprovada (**passivo fictício**), déficit financeiro e diferenças entre registros contábeis e fiscais.
-
-**Cotejamento de recebíveis com os registros de receita (PDF Aud. 22, p. 9):** entre os procedimentos do Auditor Fiscal, o PDF destaca a **correlação das informações obtidas**, que consiste no <mark>cotejamento de informações obtidas de fontes independentes, autônomas e distintas</mark>, e a **análise documental** (exame de processos, atos formalizados e documentos avulsos). Aplicado aos recebíveis: o que entrou de fato (bancos, administradoras, clientes) é confrontado com a receita escriturada; a diferença sem explicação aponta para receita omitida.
-- Ponte: [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)|IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] — o art. 299 presume omissão nos **depósitos bancários de origem não comprovada**; e o art. 5º da LC 105, logo abaixo, é a fonte dos informes periódicos das instituições financeiras à RFB.
-
-**Sigilo bancário na fiscalização tributária (LC 105/2001; PDF Aud. 22, p. 11–18):**
-- **Abrangência (art. 1º, §§ 1º–2º):** bancos, distribuidoras/corretoras, administradoras de cartões de crédito, cooperativas de crédito, bolsas, entidades de liquidação e **empresas de *factoring*** (obedecem às mesmas normas).
-- **Não constitui violação de sigilo (art. 1º, § 3º):** troca cadastral entre instituições financeiras, cadastro de cheques sem fundo/inadimplentes (SERASA/SPC), comunicação de ilícitos penais/administrativos às autoridades competentes, consentimento expresso do interessado, cadastro positivo e prestação de informações nos termos dos arts. 2º a 7º e 9º da LC 105.
-- **Informes periódicos à RFB (art. 5º):** instituições financeiras informam à administração tributária da União apenas **identificação dos titulares e montantes globais mensalmente movimentados**, **vedada** a inserção de elemento que identifique a **origem ou natureza dos gastos** (excluídas as operações da Administração direta e indireta da União, Estados, DF e Municípios).
-- **Exame direto pelo Fisco — RMF (art. 6º):** autoridades e agentes fiscais tributários da **União, Estados, DF e Municípios** somente podem examinar documentos, livros e registros de instituições financeiras (inclusive contas de depósito e aplicações) quando houver **dois requisitos cumulativos**: (1) **processo administrativo instaurado ou procedimento fiscal em curso**; E (2) **exames considerados indispensáveis pela autoridade administrativa competente**, mantido o sigilo fiscal.
-- **Outros órgãos e penalidades (arts. 3º, 4º, 9º, 10 e 11):** comissão de inquérito administrativo contra servidor público depende de **prévia autorização judicial** (independe de processo judicial em curso); **CPIs** obtêm diretamente mediante aprovação do Plenário da Casa ou da própria CPI; BACEN/CVM comunicam crime de ação pública ao MP em **até 15 dias** (art. 9º); quebra ilegal de sigilo (ou omissão/retardo/falsidade nas informações) = **crime de reclusão de 1 a 4 anos e multa** (art. 10); servidor que usar indevidamente responde **pessoal e diretamente** pelos danos, sem prejuízo da responsabilidade objetiva da entidade pública se agiu sob orientação oficial (art. 11).
-
-> [!quote]- Texto literal: LC 105/2001, arts. 6º, 10 e 11 (PDF Aud. 22, p. 16–18)
-> Art. 6º As autoridades e os agentes fiscais tributários da União, dos Estados, do Distrito Federal e dos Municípios somente poderão examinar documentos, livros e registros de instituições financeiras, inclusive os referentes a contas de depósitos e aplicações financeiras, quando houver processo administrativo instaurado ou procedimento fiscal em curso e tais exames sejam considerados indispensáveis pela autoridade administrativa competente.
->
-> Art. 10. A quebra de sigilo, fora das hipóteses autorizadas na Lei Complementar, constitui crime e sujeita os responsáveis à pena de reclusão, de um a quatro anos, e multa, aplicando-se, no que couber, o Código Penal, sem prejuízo de outras sanções cabíveis. Incorre nas mesmas penas quem omitir, retardar injustificadamente ou prestar falsamente as informações requeridas nos termos desta Lei Complementar.
->
-> Art. 11. O servidor público que utilizar ou viabilizar a utilização de qualquer informação obtida em decorrência da quebra de sigilo de que trata esta Lei Complementar responde pessoal e diretamente pelos danos decorrentes, sem prejuízo da responsabilidade objetiva da entidade pública, quando comprovado que o servidor agiu de acordo com orientação oficial.
-
-> [!tip]- Lupa: requisitos do art. 6º (LC 105) e o maior saldo credor na recomposição
-> **Na recomposição do caixa:** nunca some os saldos credores de dias diferentes — o valor mínimo da receita omitida é o **maior saldo credor isolado** apurado no período. Nos suprimentos de caixa, o contribuinte precisa provar **duas coisas juntas**: **efetividade da entrega** + **origem dos recursos**.
-> **Na LC 105/2001:** diferencie **art. 5º** (informes globais mensais periódicos à RFB, **sem** origem nem natureza dos gastos) do **art. 6º** (exame de extratos/documentos pelo Fisco dos 4 entes, exigindo **processo administrativo instaurado ou procedimento fiscal em curso** + **indispensabilidade**).
-
-- **Baixa fictícia de títulos não recebidos (`[externa]` — auditoria fiscal / `NBC TA 505`; item `2.2.5` do programa RFB):** ocorre quando a entidade registra a baixa de duplicatas/contas a receber (`D: Caixa/Bancos · C: Clientes`) **sem ingresso efetivo de numerário**, ou baixa como perda sem respaldo documental. A fraude serve para **mascarar inadimplência** ou **injetar origem falsa no disponível** para evitar saldo credor ("estouro de caixa") e encobrir vendas omitidas.
-  - **Procedimentos de detecção:** <mark>confirmação externa (circularização — `NBC TA 505`)</mark> junto aos clientes para checar se o título foi efetivamente quitado; **cotejamento** do Razão de Clientes com extratos bancários, NF-e/SPED e avisos de cobrança; verificação de trânsito de cheques próprios para simular liquidação. Constatada a fraude, aplica-se lançamento de ofício por **omissão de receitas**.
-- **Distribuição Disfarçada de Lucros — DDL na auditoria fiscal (`[externa]` — `RIR/2018, art. 528` / auditoria fiscal; itens `2.7.1` e `2.7.2`):** além da base legal em [[P2 - Legislação Tributária Federal#IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)]], o auditor fiscal foca dois esquemas recorrentes com **pessoas ligadas**:
-  - **Distribuição *in natura* por valor superior ao de mercado (`2.7.1`):** entrega ou aquisição de bens/direitos (imóveis, veículos, ativos) em lugar de dinheiro por valor **notoriamente superior ao de mercado** (`RIR/2018, art. 528, II`), transferindo riqueza sem tributação regular → o auditor confronta o valor contabilizado com laudos/cotações de mercado (princípio *arm's length*, `art. 528, § 3º`).
-  - **Em contrapartida à liquidação de obrigações (`2.7.2`):** a PJ quita dívidas particulares do sócio ou realiza compensações mútuas favorecidas registrando a saída como despesa operacional ou baixa de obrigação fictícia → o auditor rastreia a titularidade real do passivo liquidado e exige comprovação de interesse da empresa e condições comutativas.
-
-> [!tip]- Lupa: Baixa fictícia × Passivo fictício × Estouro de caixa
-> - **A ideia:** quando a empresa vende sem nota ("caixa dois") e usa o dinheiro para pagar despesas contabilizadas, o caixa contábil fica **credor (estouro de caixa)**. Para esconder o estouro, o fraudador cria entradas falsas de caixa: ou inventa um **passivo fictício** (empréstimo de sócio/fornecedor inexistente), ou faz uma **baixa fictícia de título** (finge que um cliente pagou duplicata ainda em aberto).
-> - **Como o auditor pega:** no passivo fictício, pede prova da efetiva entrega do recurso e circulariza fornecedores; na baixa fictícia, **circulariza clientes (`NBC TA 505`)** e cruza o Razão com o **extrato bancário** (não há crédito bancário correspondente à baixa).
-> - **O erro clássico:** achar que baixa fictícia afeta só o Balanço (Ativo) — na auditoria fiscal, ela é indício direto de **omissão de receitas** por encobrir a falta de caixa.
-
-> [!example]- Cobrado pela FGV — Recomposição de Caixa (1 questão nova — PDF Aud. 22; TCM-RJ 2008 já está em `Presunção de omissão de receitas`)
-> - **FGV · TCM-PA 2008** → causa do **"estouro de caixa"** (saldo credor da conta caixa): **prestação de serviços à vista (com entrada de recursos) não contabilizada** (entrada de mercadorias sem nota é *consequência*, não causa do saldo credor) (gab. A) (p. 20–21).
-
-> [!info]- Ponte
-> - [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]]: quadro completo de ativo oculto, passivo fictício e `kiting`.
-> - [[P2 - Legislação Aduaneira]]: a auditoria em operações de importação (PDF Aud. 22, p. 18–19) remete diretamente à legislação aduaneira e tributária (Ajuste SINIEF 07/05 transmite NF-e de importação à RFB e à UF de desembaraço/destino).
-
-### 6. Roteiro da auditoria fiscal no programa da RFB (item 2)
-
-*(Índice criado em 18/12/2026 para o item 2 de Auditoria do conteúdo programático provisório da RFB (27/11/2026, retificado em 30/11/2026). Os pontos estão espalhados por esta nota, pela LTF (RIR/2018) e por Contabilidade Avançada; aqui ficam só os links.)*
-
-- **2.1 Identificação de fraudes na escrita contábil:** [[P1 - Auditoria#- Fraude e Erro;|Fraude e Erro]] · [[P1 - Auditoria#Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)|Responsabilidades, Tipos de Fraude, Ceticismo e Respostas (NBC TA 240)]] · [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)|Presunção de omissão de receitas]] (desfalques, *lapping* e *kiting*)
-- **2.2.1 Recomposição contábil do fluxo de caixa:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]]
-- **2.2.2 Saldo credor de caixa por falta de documento fiscal:** [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)|Presunção de omissão de receitas]] · [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)|IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] (art. 293)
-- **2.2.3 Suprimento das disponibilidades sem comprovação:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] · [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)|IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] (art. 294)
-- **2.2.4 Aquisições não contabilizadas, sem origem do numerário:** [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)|Presunção de omissão de receitas]] (ativo oculto)
-- **2.2.5 Baixa fictícia de títulos não recebidos:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] (mecanismo, circularização NBC TA 505 e cotejamento bancário)
-- **2.2.6 Cotejamento de recebíveis com os registros de receitas:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] (cotejamento; LC 105, art. 5º) · [[P2 - Legislação Tributária Federal#IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)|IRPJ: omissão de receitas — presunções e tratamento (RIR/2018, arts. 293 a 300)]] (art. 299)
-- **2.2.7 Superavaliação na formação dos custos de estoque:** [[P1 - Auditoria#Testes de superavaliação e subavaliação|Testes de superavaliação e subavaliação]] · [[P1 - Auditoria#Auditoria dos estoques: contagem física (NBC TA 501)|Auditoria dos estoques: contagem física (NBC TA 501)]]
-- **2.3.1 Investimentos: participações societárias e propriedades para investimento:** [[P1 - Auditoria#Auditoria em investimentos|Auditoria em investimentos]] · [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);|Investimentos MEP (CPC 18)]] · [[P2 - Contabilidade Avançada e de Custos#- Propriedades para Investimento|Propriedades para Investimento]]
-- **2.3.2 Imobilizado: ativos ocultos, alienação fictícia, depreciação e perdas:** [[P1 - Auditoria#Auditoria do imobilizado|Auditoria do imobilizado]] · [[P1 - Auditoria#Perda de valor do imobilizado e do intangível (Lei 6.404/76)|Perda de valor do imobilizado e do intangível (Lei 6.404/76)]] · [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] (alienação fictícia) · [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|Imobilizado (CPC 27)]] · [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);|Redução ao Valor Recuperável (CPC 01)]]
-- **2.3.3 Intangível: classificação e mensuração:** [[P2 - Contabilidade Avançada e de Custos#- Intangível (CPC 04);|Intangível (CPC 04)]] · [[P1 - Auditoria#Perda de valor do imobilizado e do intangível (Lei 6.404/76)|Perda de valor do imobilizado e do intangível (Lei 6.404/76)]]
-- **2.4 Passivo: falta de registro, passivos fictícios, passivos pagos e não baixados:** [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)|Presunção de omissão de receitas]] (FGV RFB 2023 Q58) · [[P1 - Auditoria#Passivo — principais erros|Passivo — principais erros]]
-- **2.5.1 Aumento de capital sem comprovação da entrega dos recursos:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] (aumento fictício de capital)
-- **2.5.2 Contabilização de reservas:** [[P2 - Contabilidade Avançada e de Custos#- Reservas de Lucros|Reservas de Lucros]] · [[P2 - Contabilidade Avançada e de Custos#- Reservas de Capital|Reservas de Capital]]
-- **2.5.3 Subvenções indevidamente em reserva de incentivos fiscais:** [[P2 - Contabilidade Avançada e de Custos#Reserva de Incentivos Fiscais (RIF) e RPED|Reserva de Incentivos Fiscais (RIF) e RPED]] · [[P2 - Contabilidade Avançada e de Custos#- Subvenções (CPC 07);|Subvenções (CPC 07)]]
-- **2.6 Contas de resultado: registro, ocultação e subavaliação de receitas, superavaliação de custos e despesas:** [[P1 - Auditoria#Auditoria das contas de resultado — objetivos|Auditoria das contas de resultado — objetivos]] · [[P1 - Auditoria#Testes de superavaliação e subavaliação|Testes de superavaliação e subavaliação]]
-- **2.7 Distribuição disfarçada de lucros ou dividendos:** [[P2 - Legislação Tributária Federal#IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)|IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)]]
-- **2.7.1 e 2.7.2 *In natura* acima do mercado; em contrapartida à liquidação de obrigações:** [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001|5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]] (técnica de auditoria fiscal em DDL) · [[P2 - Legislação Tributária Federal#IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)|IRPJ: distribuição disfarçada de lucros (RIR/2018, arts. 528 a 532)]] (RIR, art. 528, II e VI)
-- **2.8 Auditoria em operações de importação:** [[P2 - Legislação Aduaneira]] (o PDF Aud. 22, pp. 18–19, diz que o tema é cobrado pela legislação, não por técnica de auditoria)
-
 ## - Perícia Contábil;
 - [ ] status [dom:: 2] [peso:: 2]
 - **Perícia ≠ auditoria.** As duas são técnicas da contabilidade, mas a perícia contábil é o conjunto de procedimentos técnicos e científicos que leva à **instância decisória** elementos de **prova** para a justa solução do **litígio**, por meio de **laudo pericial** e/ou **parecer pericial** contábil (Estratégia RFB, Auditoria aula 1, p. 14).
 
 > [!info]- Ponte
 > - [[#Auditoria Interna;]]: o callout FCC Manaus Q43 cobrou quatro situações (auditoria interna, independente, fiscal e perícia).
-
-## - Controle Interno da Entidade Auditada;
-- [ ] status [dom:: 1] [peso:: 2]
-
-**Deficiência significativa de controle interno** (NBC TA 265; captura 06/10, comentário do TEC na #2893655) — é a deficiência, ou combinação de deficiências, que, no julgamento profissional do auditor, é de importância suficiente para <mark style="background:#fff88f">merecer a atenção dos responsáveis pela governança</mark>. A importância depende da probabilidade e da possível magnitude da distorção, e não só de ela ter ocorrido (A5): <span class="g-cond">mesmo que</span> o auditor não tenha identificado distorções na auditoria, pode haver deficiência significativa.
-
-**Indicadores (A7)**, entre os que o comentário traz: <mark style="background:#fff88f">incapacidade da administração de supervisionar a elaboração das demonstrações</mark>; distorção detectada pelos procedimentos do auditor que o controle interno não preveniu, ou não detectou e corrigiu; reapresentação de demonstrações emitidas anteriormente para corrigir distorção relevante devido a erro ou fraude.
-
-⚠️ Na #2893655 (FGV, ALEP 2024) os três itens eram indicadores (gabarito E). Marquei "I e II" nas duas vezes (29/09 e 06/10), deixando de fora a reapresentação.
-
-> [!quote]- Texto literal: NBC TA 265, definição, A5 e A7 (comentário do TEC, #2893655)
-> Deficiência significativa de controle interno é a deficiência ou a combinação de deficiências de controle interno que, no julgamento profissional do auditor, é de importância suficiente para merecer a atenção dos responsáveis pela governança (ver item A5).
->
-> A5. A importância de uma deficiência ou de uma combinação de deficiências de controle interno não depende somente se a distorção realmente ocorreu, mas, também, da probabilidade de que a distorção poderia ocorrer e a possível magnitude da distorção. Portanto, podem existir deficiências significativas mesmo que o auditor não tenha identificado distorções durante a auditoria.
->
-> A7. Os indicadores de deficiência significativa do controle interno incluem, por exemplo:
-> (...)
-> - evidência da incapacidade da administração de supervisionar a elaboração das demonstrações contábeis;
-> - distorção detectada pelos procedimentos do auditor que não foi prevenida ou detectada e corrigida, pelo controle interno da entidade;
-> - reapresentação de demonstrações contábeis emitidas anteriormente para refletir a correção de distorção relevante devido a erro ou a fraude;
-> (...)
-
-> [!warning]- Pendência: lista do A7 incompleta
-> O comentário do TEC reproduz só 3 dos indicadores do A7 (os "(...)" marcam o corte). Conferir a lista completa no texto do CFC.
-
-> [!tip]- Lupa: o que torna uma deficiência "significativa"
-> **A ideia em uma frase:** o critério é o risco de distorção (probabilidade e magnitude), por isso os indicadores do A7 misturam falha de supervisão, distorção que o controle deixou passar e reapresentação de demonstrações, e não só erros já encontrados.
-> **Passo a passo (da #2893655):** (I) administração incapaz de supervisionar a elaboração das demonstrações → indicador; (II) distorção que os procedimentos do auditor acharam e o controle não preveniu nem corrigiu → indicador; (III) reapresentação de demonstrações anteriores para corrigir distorção relevante por erro ou fraude → indicador. Os três valem, gabarito E.
-> **O erro clássico:** deixar de fora o item III por parecer consequência de um erro passado, e não sintoma de controle fraco. Foi o item que cortei duas vezes.
-
-> [!info]- Ponte
-> - [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]]: a NBC TA 330, item 4, define teste de controle como o procedimento que avalia a efetividade operacional dos controles; aqui entra a NBC TA 265, que diz quando a deficiência desses controles é significativa.
-> - [[ERRO AUDITORIA]]: a #2893655 está na entrada de 29/09 e foi errada de novo em 06/10.
-
-### Conceito, Categorias (COSO), Limitações e 5 Componentes (NBC TA 315 R2)
-- [ ] status [dom:: 0] [peso:: 2]
-
-**Conceito, categorias e limitações inerentes (COSO I; NBC TA 315 R2, item 12; NBC T 16.8; PDF Aud. 11, p. 3–4, 14–16, 31–38):**
-- **Sistema de controle interno (NBC TA 315 R2, item 12(m)):** planejado, implementado e mantido pelos **responsáveis pela governança, administração e outros empregados** para fornecer **segurança razoável** (nunca absoluta) quanto ao alcance de 3 categorias de objetivos: (1) **confiabilidade dos relatórios financeiros** (divulgação); (2) **efetividade e eficiência das operações** (operacional); e (3) **conformidade com leis e regulamentos** (*compliance*).
-- **Categorias na revogada NBC T 16.8 (ainda cobrada pela FGV):** **operacional** (ações que propiciam o alcance dos objetivos), **contábil** (veracidade e fidedignidade dos registros e DCs) e **normativo** (observância da regulamentação pertinente).
-- **Limitações inerentes:** julgamento humano falho, erro humano, **conluio** entre duas ou mais pessoas, **burla pela administração** e **relação custo-benefício** (o custo do controle não deve superar o benefício esperado). Por isso, mesmo com controle interno excelente, **o auditor sempre executa um volume mínimo de procedimentos** (relação **inversa** entre qualidade/eficiência do controle interno e amplitude dos testes substantivos, nunca zero).
-- **Princípios norteadores cobrados pela FGV:** **segregação de funções / oposição de interesses** (separar autorização/aprovação, execução/custódia, controle e contabilização/registro — quem opera não registra; quem compra não autoriza pagamento), **relação custo-benefício**, atribuição de responsabilidades, definição de rotinas, limitação de acesso aos ativos, confronto de ativos com registros. *(Doutrina Crepaldi, cobrada na FGV: **desfalque temporário** = apossa-se do bem sem alterar o registro contábil; **desfalque permanente** = desvia o bem e **modifica os registros contábeis** para conciliar com o inventário.)*
-
-**Os 5 componentes inter-relacionados do sistema de controle interno (NBC TA 315 R2, itens 12(m) e 21–27; PDF Aud. 11, p. 15–20):**
-1. **Ambiente de controle (item 21):** dá o **tom** da organização e serve de base para os demais componentes (cultura de integridade e ética, supervisão e independência da governança, atribuição de autoridade/responsabilidade, atração/retenção de competência, responsabilização). *Elementos clássicos do A78 (R1, ainda cobrados):* integridade e ética; compromisso com competência; participação da governança; filosofia e estilo operacional da administração; estrutura organizacional; atribuição de autoridade e responsabilidade; políticas e práticas de RH. *(Atividades de controle sobre TI **não** são elemento do ambiente de controle — são do componente Atividades de Controle!)*
-2. **Processo de avaliação de riscos da entidade (itens 22–23):** como a entidade identifica, avalia (importância e probabilidade) e endereça riscos de negócio relevantes para os relatórios financeiros.
-3. **Processo da entidade para monitorar o sistema de controles internos (item 24):** avaliações contínuas e separadas para monitorar a efetividade dos controles e corrigir deficiências (inclui a função de auditoria interna, se houver).
-4. **Sistema de informação e comunicação (item 25):** atividades de processamento de informações (fluxo das transações até as DCs, registros contábeis, ambiente de TI) e comunicação interna (papéis, governança) e externa (reguladores).
-5. **Atividades de controle (item 26):** políticas e procedimentos que tratam dos riscos de distorção relevante no nível da afirmação — controles sobre riscos significativos, lançamentos no diário (inclusive não rotineiros), controles a testar efetividade operacional e **controles gerais de TI** (suportam operação contínua do ambiente de TI) × **controles de processamento de informações** (abordam diretamente integridade, precisão e validade das transações).
-
-> [!quote]- Texto literal: NBC TA 315 (R2), item 12(c), (d), (e) e (m) (PDF Aud. 11, p. 14–15)
-> 12. Para fins das normas de auditoria, os termos abaixo têm os seguintes significados:
-> (c) Controles – políticas ou procedimentos que uma entidade estabelece para alcançar os objetivos de controle da administração ou dos responsáveis pela governança. (...)
-> (d) Controles gerais de tecnologia da informação (TI) são os controles sobre os processos de TI da entidade que suportam a operação adequada contínua do ambiente de TI, incluindo o funcionamento efetivo continuado dos controles de processamento de informações e a integridade das informações (ou seja, a integridade, a precisão e a validade das informações) no sistema de informações da entidade.
-> (e) Controles de processamento de informações são os controles relacionados com o processamento das informações em aplicativos de TI ou processos manuais de informações no sistema de informação da entidade que abordam diretamente os riscos à integridade das informações (...).
-> (m) Sistema de controle interno é o sistema planejado, implementado e mantido pelos responsáveis pela governança, pela administração e por outros empregados para fornecer segurança razoável quanto ao alcance dos objetivos da entidade no que se refere à confiabilidade dos relatórios financeiros, à efetividade e eficiência das operações e à conformidade com leis e regulamentos aplicáveis. Para fins das normas de auditoria, o sistema de controles internos consiste de cinco componentes interrelacionados:
-> (i) ambiente de controle; (ii) processo de avaliação de riscos da entidade; (iii) processo da entidade para monitorar o sistema de controles internos; (iv) sistema de informação e comunicação; e (v) atividades de controle.
-
-> [!tip]- Lupa: os 5 componentes e a relação inversa com os testes substantivos
-> **A ideia:** memorize os 5 componentes como **A-A-M-I-A** (Ambiente, Avaliação de riscos, Monitoramento, Informação/comunicação, Atividades de controle). O **Ambiente de controle** é o alicerce ("dá o tom") — deficiências nele enfraquecem todos os outros.
-> **Relação inversa:** melhor controle interno → menor risco de controle → **menor** extensão de testes substantivos — mas **nunca zero** (sempre há volume mínimo de procedimentos).
-> **Erro clássico FGV:** jogar "atividades de controle sobre TI" dentro do *ambiente de controle*; afirmar que controle interno bom elimina limitações ou zera os testes; ou inverter a relação dizendo que melhor controle exige *mais* testes substantivos.
-
-> [!example]- Cobrado pela FGV (10 questões — PDF Aud. 11)
-> - **FGV · TCE-PI 2021** → princípio da **oposição de interesse** (= segregação de funções): a pessoa que realiza uma operação **não pode ser a mesma envolvida na função de registro** (gab. C) (p. 31).
-> - **FGV · ALERJ 2016** → não instalar controle que onera o projeto com menor relevância aplica o princípio da **relação custo-benefício** (gab. E) (p. 33).
-> - **FGV · TJ-PI 2015 (Auditor)** → relação inversa entre eficiência do controle interno e amplitude dos testes: quando a eficiência for alta, deve-se executar **ao menos um volume mínimo de testes** (nunca zerar) (gab. E) (p. 36).
-> - **FGV · TJ-PI 2015 (Contador)** → exceção aos elementos do ambiente de controle: **atividades de controle sobre a tecnologia** (pertence a atividades de controle) (gab. A) (p. 36–37).
-> - **FGV · ALBA 2014** → controle relacionado às ações que propiciam o alcance dos objetivos da entidade = **operacional** (NBC T 16.8) (gab. C) (p. 32–33).
-> - **FGV · DPE-RJ 2014** → chefe com competência para efetuar compras e autorizar o pagamento gera **risco de segregação de função** que precisa ser documentado e reportado pelo auditor (gab. D) (p. 34–35).
-> - **FGV · SEDUC-AM 2014** → categorias de classificação do controle interno segundo o CFC (NBC T 16.8): **operacional, contábil e normativo** (gab. C) (p. 37–38).
-> - **FGV · SUDENE-PE 2013** → item I errado (controle interno tem limitações inerentes); item II certo (mesmo com excelente controle, o auditor executa procedimentos mínimos) (gab. B/Errado na junção do PDF) (p. 31–32).
-> - **FGV · Hemocentro-SP 2013** → funcionário desvia estoque e **modifica os registros contábeis** para conciliar com inventário = desfalque **permanente** (temporário não altera registro) (gab. A) (p. 38).
-> - **FGV · SEFAZ-RJ 2011** → **errado** afirmar que quanto melhor o controle interno, *maior* a quantidade de testes substantivos (a relação é inversa) (gab. B/Errado) (p. 38–39).
-
-### Comunicação de Deficiências de Controle Interno (NBC TA 265)
-- [ ] status [dom:: 0] [peso:: 2]
-
-**Deficiência × deficiência significativa e quem recebe o quê (NBC TA 265, itens 5–11, A6–A7; PDF Aud. 11, p. 20–23):**
-- **Deficiência de controle interno (item 6):** ocorre quando (i) um controle é planejado, implementado ou operado de forma que não consegue prevenir, ou detectar e corrigir tempestivamente, distorções nas DCs; ou (ii) falta um controle necessário para isso.
-- **Comunicação à governança (item 9):** o auditor deve comunicar **tempestivamente e por escrito** as **deficiências significativas** identificadas durante a auditoria.
-- **Comunicação à administração (item 10):** tempestivamente, no nível apropriado: (a) **por escrito**, as **deficiências significativas** comunicadas (ou a comunicar) à governança, salvo se inapropriado comunicar diretamente à administração; e (b) **outras deficiências** (não significativas, mas que mereçam atenção da administração — não precisam ser por escrito).
-- **Conteúdo obrigatório da comunicação escrita (item 11):** (a) descrição das deficiências e explicação dos possíveis efeitos; (b) contexto da comunicação, explicando expressamente que: (i) o objetivo da auditoria era expressar opinião sobre as DCs; (ii) o controle interno foi considerado para planejar procedimentos, **não para expressar opinião sobre a eficácia do controle interno**; e (iii) os assuntos comunicados limitam-se às deficiências identificadas durante a auditoria consideradas importantes o suficiente para comunicar à governança.
-- **Lista completa dos indicadores de deficiência significativa (item A7 — fecha a pendência acima) × fatores de avaliação (item A6):**
-  - **Indicadores (A7):** (1) aspectos ineficazes do ambiente de controle (transações de interesse financeiro da administração não analisadas pela governança; **fraude da administração, relevante ou não**, não prevenida pelo controle; falha em corrigir deficiências significativas comunicadas antes); (2) ausência de processo de avaliação de risco quando normalmente esperado; (3) processo de avaliação de risco ineficaz; (4) resposta ineficaz a riscos significativos; (5) distorção detectada pelo auditor que o controle não preveniu/detectou e corrigiu; (6) reapresentação de DCs anteriores para corrigir distorção relevante por erro ou fraude; (7) incapacidade da administração de supervisionar a elaboração das DCs.
-  - **Assuntos de ponderação (A6 — NÃO são indicadores do A7):** probabilidade de distorção futura; suscetibilidade a perda/fraude; **subjetividade e complexidade na determinação de valores estimados** (ex.: valor de mercado); valores expostos; volume de atividade; importância dos controles; causa/frequência das exceções; interação com outras deficiências.
-
-> [!quote]- Texto literal: NBC TA 265, itens 6, 9, 10, 11 e A7 (PDF Aud. 11, p. 21–23)
-> Deficiência de controle interno existe quando: (i) o controle é planejado, implementado ou operado de tal forma que não consegue prevenir, ou detectar e corrigir tempestivamente, distorções nas demonstrações contábeis; ou (ii) falta um controle necessário para prevenir, ou detectar e corrigir tempestivamente, distorções nas demonstrações contábeis.
->
-> 9. O auditor deve comunicar tempestivamente por escrito as deficiências significativas de controle interno identificadas durante a auditoria aos responsáveis pela governança.
-> 10. O auditor também deve comunicar tempestivamente à administração no nível apropriado de responsabilidade:
-> (a) por escrito, as deficiências significativas de controle interno que o auditor comunicou ou pretende comunicar aos responsáveis pela governança, a menos que não seja apropriado nas circunstâncias comunicar diretamente à administração; e
-> (b) outras deficiências de controle interno identificadas durante a auditoria que não foram comunicadas à administração ou a outras partes e que, no julgamento profissional do auditor, são de importância suficiente para merecer a atenção da administração.
-> 11. O auditor deve incluir na comunicação por escrito das deficiências significativas de controle interno: (a) descrição das deficiências e explicação de seus possíveis efeitos; e (b) informações suficientes para permitir que os responsáveis pela governança e a administração entendam o contexto da comunicação. O auditor deve especificamente explicar que: (i) o objetivo da auditoria era o de expressar uma opinião sobre as demonstrações contábeis; (ii) a auditoria incluiu a consideração do controle interno relevante para a elaboração das demonstrações contábeis com a finalidade de planejar procedimentos de auditoria que são apropriados nas circunstâncias, mas não para fins de expressar uma opinião sobre a eficácia do controle interno; (iii) os assuntos comunicados estão limitados às deficiências que o auditor identificou durante a auditoria e concluiu serem de importância suficiente para comunicar aos responsáveis pela governança.
->
-> A7. Os indicadores de deficiência significativa do controle interno incluem, por exemplo:
-> • Evidência de aspectos ineficazes do ambiente de controle, como: indicações de que transações significativas, nas quais a administração está financeiramente interessada, não estão sendo apropriadamente analisadas pelos responsáveis pela governança; identificação de fraude da administração, relevante ou não, que não foi prevenida pelo controle interno da entidade; falha da administração ao não implementar medidas corretivas apropriadas para as deficiências significativas anteriormente comunicadas;
-> • Ausência de processo de avaliação de risco na entidade em que a existência desse processo seria normalmente esperada;
-> • Evidência de processo de avaliação de risco ineficaz (...);
-> • Evidência de resposta ineficaz a riscos significativos identificados (por exemplo, ausência de controle sobre esses riscos);
-> • Distorção detectada pelos procedimentos do auditor que não foi prevenida ou detectada e corrigida, pelo controle interno da entidade;
-> • Reapresentação de demonstrações contábeis emitidas anteriormente para refletir a correção de distorção relevante devido a erro ou a fraude;
-> • Evidência da incapacidade da administração de supervisionar a elaboração das demonstrações contábeis.
-
-> [!tip]- Lupa: A6 × A7 e a regra do "por escrito" na NBC TA 265
-> **A ideia:** **deficiência significativa** vai **tempestivamente e por escrito** à governança (item 9) e à administração (item 10a, salvo se inapropriado); **outras deficiências** vão só à administração (item 10b, sem exigir forma escrita).
-> **Pegadinha cirúrgica FGV (TCM-SP 2015):** a banca coloca um item do **A6** (*subjetividade na determinação de valores estimados, como valor de mercado*) no meio de 4 indicadores do **A7** e pede a exceção — A6 são *fatores de ponderação* (ter estimativa subjetiva não é defeito de controle), enquanto A7 são *sinais concretos de falha* (indicadores de deficiência significativa).
-
-> [!example]- Cobrado pela FGV (2 questões — PDF Aud. 11)
-> - **FGV · CFC 2024** → ao constatar deficiências significativas de controle interno, o auditor deve **reportar por escrito as deficiências encontradas tempestivamente à administração** (e à governança) (gab. C) (p. 32).
-> - **FGV · TCM-SP 2015** → exceção aos indicadores de deficiência significativa (A7): **evidência de subjetividade na determinação de valores estimados** (item do A6, não indicador do A7); os outros 4 (ausência de avaliação de risco, distorção não prevenida, incapacidade de supervisão e reapresentação de DCs) são indicadores do A7 (gab. D) (p. 35).
-
-> [!info]- Ponte
-> - [[P1 - Auditoria#Comunicação de Fraude e Retirada do Trabalho (NBC TA 240)]]: na fraude (NBC TA 240), a comunicação à governança pode ser verbal ou escrita; na deficiência significativa de controle (NBC TA 265), é **obrigatoriamente por escrito**.
-> - [[P1 - Auditoria#Testes de controle: quando, como e reaproveitamento (NBC TA 330 R1)]]: testes de controle avaliam a efetividade operacional dos controles aqui entendidos pela NBC TA 315 (R2).
 
 ## - Gestão de Riscos de Fraude e Corrupção no Setor Público e Compliance
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4080,3 +3763,326 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 > - [[P1 - Auditoria#Respostas gerais e procedimentos adicionais (NBC TA 330 R1, itens 5 e 6)]]: as respostas gerais e os procedimentos adicionais da lista dos assuntos em que o especialista ajuda.
 > - [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: a opinião modificada, único caso em que o especialista pode aparecer no relatório.
 > - [[P1 - Auditoria#- Contingências e Estimativas Contábeis;]]: as estimativas (provisões atuariais, valor justo) em que o especialista da administração costuma atuar.
+
+## Auditoria Interna;
+- [ ] status [dom:: 3.5] [peso:: 2] [prova:: 2]
+ [cad:: 7d] [prox:: 2026-08-28]
+- **A auditoria interna é ~~dependente~~ e subordinada ao conselho de administração.**
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q43 (gab. C · preliminar)
+> **Trecho usado:** "A auditoria interna é ~~dependente~~ e subordinada ao conselho de administração."
+> **Como cobrou:** conceito — quatro situações; a certa é "(C) auditoria interna; auditoria independente; auditoria fiscal; perícia contábil"
+> **Lastro:** PDF p. 14 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q43]]
+
+- **12.3.4 – A Auditoria Interna deve avaliar a necessidade de emissão de relatório parcial, na hipótese de constatar impropriedades/irregularidades/ ilegalidades que necessitem providências imediatas da administração da entidade, e que não possam aguardar o final dos exames, considerando o disposto no item 12.1.3.1.**
+**(...)**
+- **12.1.3.1 – A Auditoria Interna deve assessorar a administração da entidade no trabalho de prevenção de fraudes e erros, obrigando-se a informá-la, <span style="color:rgb(192, 0, 0)"><i>sempre por escrito, de maneira reservada</i></span>, sobre quaisquer indícios ou confirmações de irregularidades detectadas no decorrer de seu trabalho.**
+
+**12.1.3.1 – <mark class="prova" style="background:rgba(0,170,170,0.28)">A Auditoria Interna deve assessorar a administração da entidade no trabalho de prevenção de fraudes e erros</mark>, obrigando-se a informá-la, sempre por escrito, de maneira reservada, sobre quaisquer indícios ou confirmações de irregularidades detectadas no decorrer de seu trabalho.**
+(não é **identificar** )
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q155 (gab. D · preliminar)
+> **Trecho usado:** "A Auditoria Interna deve assessorar a administração da entidade no trabalho de prevenção de fraudes e erros"
+> **Como cobrou:** exceção — a certa é "(D) I e III, apenas": o item I diz que a auditoria interna "integra a estrutura de governança e controle da entidade, podendo avaliar a eficácia dos processos de gestão de riscos e controles internos". O item II é o falso ("finalidade exclusiva identificar todas as fraudes"). A nota traz só o papel da auditoria interna na prevenção de fraudes e erros (não é identificar), não a integração à governança.
+> **Lastro:** PDF p. 21 · Q155
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q36 (gab. E · oficial)
+> **Trecho usado:** "– Os testes de observância visam à obtenção de razoável segurança de que os controles internos estabelecidos pela administração estão em efetivo funcionamento, inclusive quanto…"
+> **Como cobrou:** rol/lista fechada — Procedimentos dos testes de observância; a certa é "(E) I, II e III."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q36]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q37 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Atributos da informação na auditoria interna; a certa é "(C) A informação tempestiva é conservadora e livre de erros."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q37]]
+
+>**Mneumônico do Estratégia:** 
+ **AME UM SUFACO RECO**
+ **A**dequada **➡ Melhor Evidência** alcançavel
+**Ú**teis ➡ **M**etas
+**SU**ficientes ➡ **FActual** e **COnvincente**
+**RE**levante ➡ **COnclusões** e **Recomendações**
+
+> 12.2.3.2 – Os testes de **observância** visam à obtenção de razoável segurança de que os controles internos estabelecidos pela administração estão em efetivo funcionamento, inclusive quanto ao seu cumprimento pelos funcionários e administradores da entidade. Na sua aplicação, devem ser considerados os seguintes procedimentos:
+**a) inspeção – verificação de registros, documentos e ativos tangíveis;**
+**b) observação – acompanhamento de processo ou procedimento quando de sua execução; e**
+**c) investigação e confirmação – obtenção de informações perante pessoas físicas ou jurídicas conhecedoras das transações e das operações, dentro ou fora da entidade.**
+  ⚠️ São testes de **observância** (compliance), não substantivos.
+
+>**NBC TI 01 – DA AUDITORIA INTERNA** 
+**12.2 – NORMAS DE EXECUÇÃO DOS TRABALHOS** 
+**12.2.1 – Planejamento da Auditoria Interna**
+12.2.1.2 – O planejamento deve considerar os fatores relevantes na execução dos trabalhos, especialmente os seguintes: 
+a) o conhecimento detalhado da política e dos instrumentos de gestão de riscos da entidade; 
+b) o conhecimento detalhado das atividades operacionais e dos sistemas contábil e de controles internos e seu grau de confiabilidade da entidade; 
+c) a natureza, a oportunidade e a extensão dos procedimentos de auditoria interna a serem aplicados, alinhados com a política de gestão de riscos da entidade; 
+d) a existência de entidades associadas, filiais e partes relacionadas que estejam no âmbito dos trabalhos da Auditoria Interna; 
+**e) o uso do trabalho de especialistas;**
+f) os riscos de auditoria, quer pelo volume ou pela complexidade das transações e operações; 
+**g) o conhecimento do resultado e das providências tomadas em relação a trabalhos anteriores, semelhantes ou relacionados;**
+h) as orientações e as expectativas externadas pela administração aos auditores internos; e 
+i) o conhecimento da missão e objetivos estratégicos da entidade.
+
+
+### Conceito, objetivo e finalidade (NBC TI 01, 12.1.1)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- <mark>Exercida em pessoas jurídicas de **direito público, interno ou externo, e de direito privado**</mark> (12.1.1.2). ⚠️ A banca restringe a "empresas privadas" (VUNESP TJ-SP 2018, letra B) (Estratégia RFB, Auditoria aula 2, p. 4 e 6).
+- Avalia **integridade, adequação, eficácia, eficiência e economicidade** dos processos, dos sistemas de informação, dos controles internos e do gerenciamento de riscos (12.1.1.3).
+- **Objetivo:** assistir a administração no cumprimento dos objetivos dela (12.1.1.3). **Finalidade:** <mark>agregar valor ao resultado da organização</mark>, com subsídios para aperfeiçoar **processos, gestão e controles internos**, recomendando soluções para as não conformidades (12.1.1.4). Enfoque **técnico, objetivo, sistemático e disciplinado** (mnemônico do PDF: T.O.D.S.) (aula 2, p. 12).
+- ⚠️ "Obter achados que fundamentem as evidências" **não** é o objetivo principal (DPU 2016, aula 2, p. 5).
+
+> [!quote]- Texto literal: NBC TI 01, 12.1.1.2 a 12.1.1.4 (aula 2, p. 4)
+> 12.1.1.2 – A Auditoria Interna é exercida nas pessoas jurídicas de direito público, interno ou externo, e de direito privado.
+> 12.1.1.3 – A Auditoria Interna compreende os exames, análises, avaliações, levantamentos e comprovações, metodologicamente estruturados para a avaliação da integridade, adequação, eficácia, eficiência e economicidade dos processos, dos sistemas de informações e de controles internos integrados ao ambiente, e de gerenciamento de riscos, com vistas a assistir à administração da entidade no cumprimento de seus objetivos.
+> 12.1.1.4 – A atividade da Auditoria Interna está estruturada em procedimentos, com enfoque técnico, objetivo, sistemático e disciplinado, e tem por finalidade agregar valor ao resultado da organização, apresentando subsídios para o aperfeiçoamento dos processos, da gestão e dos controles internos, por meio da recomendação de soluções para as não-conformidades apontadas nos relatórios.
+
+> [!tip]- Lupa: auditoria interna × auditoria independente × controle interno
+> **A ideia:** a interna trabalha **para a administração** (ajudar a gestão a funcionar); a independente trabalha **para os usuários das demonstrações** (dar confiança com uma opinião); o controle interno é o **sistema** que as duas avaliam.
+> **Passo a passo:** na afirmativa, pergunte "para quem e para quê". Melhorar processos, gestão e controles, agregar valor → interna. Segurança razoável e opinião sobre as demonstrações → independente. Processo da própria entidade para proteger ativos e gerar registros confiáveis → controle interno, que é o **gênero**; a auditoria interna é **espécie** dele, parte dos controles internos abrangentes (comentário de questão, aula 2, p. 41–42).
+> **O erro clássico:** "interna e externa cumprem a mesma função e respondem à administração" (TJ-SP 2018, letra C); "controle interno e auditoria interna são equivalentes" (p. 41, letra D); "independente não se confunde com externa" (são a mesma coisa, TJ-SP letra E).
+
+> [!info]- Ponte
+> - [[#Normas Profissionais do Auditor Independente;]]: o objetivo da independente (aumentar a confiança dos usuários) e os objetivos gerais do auditor (item 11).
+> - [[#- Controle Interno da Entidade Auditada;]]: o gênero de que a auditoria interna faz parte.
+
+### Papéis de trabalho (NBC TI 01, 12.1.2)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Em meio **físico ou eletrônico**, organizados e arquivados de forma **sistemática e racional** (12.1.2.1). Registram fatos, informações e provas para evidenciar os exames e sustentar opinião, críticas, sugestões e recomendações (12.1.2.2).
+- <mark>Abrangência e grau de detalhe **suficientes**</mark> para compreender o planejamento, a natureza, a oportunidade e a extensão dos procedimentos, o julgamento e as conclusões (12.1.2.3) (FCC CLDF 2018 pediu a palavra "suficientes").
+- <mark>Integridade verificada **sempre** que um documento for anexado</mark>, inclusive os de terceiros (12.1.2.4; Porto Alegre 2024, item I falso) (aula 2, p. 15–17).
+
+> [!quote]- Texto literal: NBC TI 01, 12.1.2.1 a 12.1.2.4 (aula 2, p. 16)
+> 12.1.2.1 – A Auditoria Interna deve ser documentada por meio de papéis de trabalho, elaborados em meio físico ou eletrônico, que devem ser organizados e arquivados de forma sistemática e racional.
+> 12.1.2.2 – Os papéis de trabalho constituem documentos e registros dos fatos, informações e provas, obtido no curso da auditoria, a fim de evidenciar os exames realizados e dar suporte à sua opinião, críticas, sugestões e recomendações.
+> 12.1.2.3 – Os papéis de trabalho devem ter abrangência e grau de detalhe suficientes para propiciarem a compreensão do planejamento, da natureza, da oportunidade e da extensão dos procedimentos de Auditoria Interna aplicados, bem como do julgamento exercido e do suporte das conclusões alcançadas.
+> 12.1.2.4 – Análises, demonstrações ou quaisquer outros documentos devem ter sua integridade verificada sempre que forem anexados aos papéis de trabalho.
+
+> [!info]- Ponte
+> - [[#Finalidades e definições (NBC TA 230, itens 2, 3 e 6)]]: na independente, a medida do detalhe é o **auditor experiente** sem envolvimento anterior; na interna, a **compreensão** do planejamento, dos procedimentos e das conclusões.
+
+### Fraude e erro (NBC TI 01, 12.1.3)
+- [ ] status [dom:: 0] [peso:: 2]
+
+| | Fraude (12.1.3.2) | Erro (12.1.3.3) |
+| --- | --- | --- |
+| Intenção | **intencional** | **não intencional** |
+| Formas | omissão e/ou **manipulação** de transações; **adulteração** de documentos, registros, relatórios e demonstrações | omissão, **desatenção**, **desconhecimento** ou **má interpretação** de fatos |
+| Alcance | termos físicos e monetários | termos físicos e monetários |
+
+(aula 2, p. 18–19)
+
+- A responsabilidade **primária** pela prevenção é da **administração**; a auditoria interna **assessora** e informa <mark>**sempre por escrito, de maneira reservada**</mark> (12.1.3.1, transcrito acima neste `##`) (aula 2, p. 18).
+  ⚠️ "Intencional ou não intencional" para fraude (SEGEP-MA 2018); "por escrito ou, excepcionalmente, verbalmente" (idem); "de imediato e verbalmente" (Liquigás 2018); a auditoria interna "promove as mudanças" ou "registra os ajustes" (idem): tudo errado (aula 2, p. 10–11 e 20–21).
+
+> [!quote]- Texto literal: NBC TI 01, 12.1.3.2 e 12.1.3.3 (aula 2, p. 19)
+> 12.1.3.2 – O termo "fraude" aplica-se a ato intencional de omissão e/ou manipulação de transações e operações, adulteração de documentos, registros, relatórios, informações e demonstrações contábeis, tanto em termos físicos quanto monetários.
+> 12.1.3.3 – O termo "erro" aplica-se a ato não-intencional de omissão, desatenção, desconhecimento ou má interpretação de fatos na elaboração de registros, informações e demonstrações contábeis, bem como de transações e operações da entidade, tanto em termos físicos quanto monetários.
+
+> [!info]- Ponte
+> - [[#- Fraude e Erro;]]: a mesma distinção na NBC TA 240 (intencional × não intencional, item 2).
+> - [[#Normas Profissionais do Auditor Independente;]]: a lupa NBC TA 240 sobre quem tem a responsabilidade primária.
+
+### Planejamento da auditoria interna (NBC TI 01, 12.2.1)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- Compreende os **exames preliminares** de áreas, atividades, produtos e processos para definir a **amplitude e a época**, conforme as **diretrizes da administração** (12.2.1.1).
+- Os fatores do 12.2.1.2 estão transcritos acima neste `##`. ⚠️ A FGV (ALBA 2014) pôs "**a localização geográfica da entidade**" como o que **não** é fator (aula 2, p. 56).
+- Planejamento **documentado**; programas de trabalho **formalmente preparados** (natureza, oportunidade, extensão, equipe técnica e especialistas) (12.2.1.3), estruturados como **guia e meio de controle** e **revisados sempre que as circunstâncias exigirem** (12.2.1.4) (aula 2, p. 22–23).
+
+> [!quote]- Texto literal: NBC TI 01, 12.2.1.1, 12.2.1.3 e 12.2.1.4 (aula 2, p. 22–23)
+> 12.2.1.1 – O planejamento do trabalho da Auditoria Interna compreende os exames preliminares das áreas, atividades, produtos e processos, para definir a amplitude e a época do trabalho a ser realizado, de acordo com as diretrizes estabelecidas pela administração da entidade.
+> 12.2.1.3 – O planejamento deve ser documentado e os programas de trabalho formalmente preparados, detalhando-se o que for necessário à compreensão dos procedimentos que serão aplicados, em termos de natureza, oportunidade, extensão, equipe técnica e uso de especialistas.
+> 12.2.1.4 – Os programas de trabalho devem ser estruturados de forma a servir como guia e meio de controle de execução do trabalho, devendo ser revisados e atualizados sempre que as circunstâncias o exigirem.
+
+> [!info]- Ponte
+> - [[#Planejamento na NBC T 11 (revogada, ainda cobrada)]]: lista de fatores quase igual e a mesma ideia de programas como "guia e meio de controle".
+> - [[ERRO AUDITORIA]]: em 26/11 você acertou a questão de "não é fator" pelo motivo errado ("atividades operacionais" está na lista, alínea b).
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q78 (gab. D · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Planejamento de auditoria governamental — Matriz de planejamento — Confundir matriz de planejamento (planejamento) com matriz de achados/responsabilização (execução/relatório); a certa é "(D) os procedimentos de auditoria devem constar da matriz de planejamento."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q78]]
+
+### Riscos da auditoria interna (NBC TI 01, 12.2.2)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- <mark>Analisados **na fase de planejamento**</mark>; risco = possibilidade de **não atingir, de forma satisfatória, o objetivo dos trabalhos** (12.2.2.1) (aula 2, p. 25).
+- Aspectos principais: (a) verificar e **comunicar limitações ao alcance** dos procedimentos, pelo volume ou complexidade das operações; (b) a **extensão da responsabilidade** do auditor interno no uso de **especialistas**.
+  ⚠️ "Análise de riscos na fase de execução" (aula 2, p. 32 e 56) e "limitações não atreladas aos riscos" (CESPE CGM-João Pessoa, p. 26): errados.
+
+> [!quote]- Texto literal: NBC TI 01, 12.2.2.1 (aula 2, p. 25)
+> 12.2.2.1 – A análise dos riscos da Auditoria Interna deve ser feita na fase de planejamento dos trabalhos; estão relacionados à possibilidade de não se atingir, de forma satisfatória, o objetivo dos trabalhos. Nesse sentido, devem ser considerados, principalmente, os seguintes aspectos:
+> a) a verificação e a comunicação de eventuais limitações ao alcance dos procedimentos da Auditoria Interna, a serem aplicados, considerando o volume ou a complexidade das transações e das operações;
+> b) a extensão da responsabilidade do auditor interno no uso dos trabalhos de especialistas.
+
+> [!info]- Ponte
+> - [[#- Materialidade, Relevância e Risco em Auditoria Independente;]]: na independente, o risco de auditoria é outro conceito (opinião inadequada sobre demonstrações com distorção relevante).
+
+### Procedimentos, evidências e informação (NBC TI 01, 12.2.3)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Procedimentos = **exames e investigações**, com **testes de observância** e **testes substantivos**, para fundamentar conclusões e recomendações (12.2.3.1).
+
+| | Testes de observância (12.2.3.2, acima) | Testes substantivos (12.2.3.3) |
+| --- | --- | --- |
+| Alvo | os **controles internos** estão em efetivo funcionamento | os **dados** produzidos pelos sistemas de informação |
+| Busca | razoável segurança do funcionamento e do cumprimento | **suficiência, exatidão e validade** (mnemônico do PDF: S.E.V.) |
+| Como | inspeção; observação; investigação e confirmação | — |
+
+- **Evidências** = as informações que fundamentam os resultados; devem ser **suficientes, fidedignas, relevantes e úteis** (12.2.3.4).
+- Os 4 atributos da **informação** (12.2.3.5, I) e a avaliação da efetividade das informações, com testes substantivos se preciso (12.2.3.5, II). O processo é **supervisionado** para razoável segurança, e "segurança razoável" não é "segurança máxima" (12.2.3.6) (aula 2, p. 26–31).
+
+| Informação | É a que… | Mnemônico do PDF |
+| --- | --- | --- |
+| **Suficiente** | é **factual e convincente**, entendida igual por pessoa prudente e informada | SUFACO |
+| **Adequada** | sendo confiável, dá a **melhor evidência** alcançável | AME |
+| **Relevante** | dá **suporte às conclusões** e recomendações | RECO |
+| **Útil** | ajuda a entidade a atingir suas **metas** | UM |
+
+> [!quote]- Texto literal: NBC TI 01, 12.2.3.1 e 12.2.3.3 a 12.2.3.6 (aula 2, p. 27–29)
+> 12.2.3.1 – Os procedimentos da Auditoria Interna constituem exames e investigações, incluindo testes de observância e testes substantivos, que permitem ao auditor interno obter subsídios suficientes para fundamentar suas conclusões e recomendações à administração da entidade.
+> 12.2.3.3 – Os testes substantivos visam à obtenção de evidência quanto à suficiência, exatidão e validade dos dados produzidos pelos sistemas de informação da entidade.
+> 12.2.3.4 – As informações que fundamentam os resultados da Auditoria Interna são denominadas de "evidências", que devem ser suficientes, fidedignas, relevantes e úteis, de modo a fornecer base sólida para as conclusões e recomendações à administração da entidade.
+> 12.2.3.5 – O processo de obtenção e avaliação das informações compreende:
+> I – a obtenção de informações sobre os assuntos relacionados aos objetivos e ao alcance da Auditoria Interna, devendo ser observado que:
+> a) a informação suficiente é aquela que é factual e convincente, de tal forma que uma pessoa prudente e informada possa entendê-la da mesma forma que o auditor interno;
+> b) a informação adequada é aquela que, sendo confiável, propicia a melhor evidência alcançável, por meio do uso apropriado das técnicas de Auditoria Interna;
+> c) a informação relevante é a que dá suporte às conclusões e às recomendações da Auditoria Interna;
+> d) a informação útil é a que auxilia a entidade a atingir suas metas.
+> II – a avaliação da efetividade das informações obtidas, mediante a aplicação de procedimentos da Auditoria Interna, incluindo testes substantivos, se as circunstâncias assim o exigirem.
+> 12.2.3.6 – O processo deve ser supervisionado para alcançar razoável segurança de que o objetivo do trabalho da Auditoria Interna está sendo atingido.
+
+> [!tip]- Lupa: observância × substantivo e os 4 atributos
+> **A ideia:** o teste de observância olha o **controle** (ele funciona?); o substantivo olha o **dado** (o número está certo?). Os 4 atributos dizem quanto a informação vale como prova.
+> **Passo a passo:** ① ache o objeto da frase: "controles em funcionamento" → observância; "suficiência, exatidão e validade dos dados" → substantivo. ② Para os atributos, ligue cada adjetivo à sua dupla fixa: suficiente–factual e convincente; adequada–melhor evidência; relevante–conclusões; útil–metas.
+> **O erro clássico:** a FGV troca os pares. "Os testes de observância visam à suficiência, exatidão e validade dos dados" (CM-SP, letra A, falso); "suficiente é a que propicia a melhor evidência" (letra B, falso); "adequada é a que dá suporte às conclusões" (letra C, falso) (aula 2, p. 30–31). A SEFAZ-AM 2022 (Q36 e Q37, nos callouts acima) cobrou os dois lados.
+
+**Contingências e observância de normas (12.2.3.7 e 12.2.3.8)**
+
+- Procedimentos para assegurar que as **contingências ativas e passivas** relevantes (processos judiciais e extrajudiciais, reivindicações, reclamações, tributos e contribuições em disputa) foram **identificadas e são do conhecimento da administração** (12.2.3.7).
+- Quando aplicável, examinar a observância dos **Princípios de Contabilidade**, das **NBC** e da legislação **tributária, trabalhista e societária**, e das normas reguladoras da entidade (12.2.3.8) (aula 2, p. 29).
+
+> [!quote]- Texto literal: NBC TI 01, 12.2.3.7 e 12.2.3.8 (aula 2, p. 29)
+> 12.2.3.7 – Devem ser adotados procedimentos adequados para assegurar que as contingências ativas e passivas relevantes - decorrentes de processos judiciais e extrajudiciais, reivindicações e reclamações, bem como de lançamentos de tributos e de contribuições em disputa, - foram identificadas e são do conhecimento da administração da entidade.
+> 12.2.3.8 – No trabalho da Auditoria Interna, quando aplicável, deve ser examinada a observância dos Princípios Fundamentais de Contabilidade, das Normas Brasileiras de Contabilidade e da legislação tributária, trabalhista e societária, bem como o cumprimento das normas reguladoras a que estiver sujeita a entidade.
+
+> [!info]- Ponte
+> - [[#- Contingências e Estimativas Contábeis;]]: o lado da auditoria independente.
+
+### Amostragem e processamento eletrônico de dados (NBC TI 01, 12.2.4 e 12.2.5)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- <mark>**Podem** ser empregadas técnicas de amostragem</mark> para definir a extensão do teste ou selecionar itens (12.2.4.1). A amostra, **estatística ou não**, deve proporcionar evidência **suficiente e apropriada** (12.2.4.2) (aula 2, p. 32–33).
+- Se a entidade usa processamento eletrônico de dados, a equipe precisa de **profissional com conhecimento suficiente de TI** e dos sistemas (12.2.5.1), para executar os próprios procedimentos ou **orientar, supervisionar e revisar** especialistas (12.2.5.2) (aula 2, p. 34–35).
+
+> [!quote]- Texto literal: NBC TI 01, 12.2.4.1, 12.2.4.2, 12.2.5.1 e 12.2.5.2 (aula 2, p. 32 e 34–35)
+> 12.2.4.1 – Ao determinar a extensão de um teste de auditoria ou um método de seleção de itens a serem testados, podem ser empregadas técnicas de amostragem.
+> 12.2.4.2 – Ao usar método de amostragem, estatística ou não, deve ser projetada e selecionada uma amostra que possa proporcionar evidência de auditoria suficiente e apropriada.
+> 12.2.5.1 – A utilização de processamento eletrônico de dados pela entidade requer que exista, na equipe da Auditoria Interna, profissional com conhecimento suficiente sobre a tecnologia da informação e os sistemas de informação utilizados.
+> 12.2.5.2 – O uso de técnicas de Auditoria Interna, que demandem o emprego de recursos tecnológicos de processamento de informações, requer que exista na equipe da Auditoria Interna profissional com conhecimento suficiente de forma a implementar os próprios procedimentos ou, se for o caso, orientar, supervisionar e revisar os trabalhos de especialistas.
+
+> [!info]- Ponte
+> - [[#- Amostragem em Auditoria;]]: amostragem estatística × não estatística na independente (NBC TA 530).
+
+### Relatório da auditoria interna (NBC TI 01, 12.3)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Redigido com <mark>**objetividade e imparcialidade**</mark>, expressando conclusões, recomendações e providências para a administração (12.3.1).
+- Conteúdo **mínimo** (12.3.2): objetivo e extensão; metodologia; principais procedimentos e extensão; **limitações ao alcance**; fatos constatados e evidências; **riscos** associados; conclusões e recomendações.
+  ⚠️ "Julgamento sobre a adequação das demonstrações contábeis" **não** está no rol; é papel da auditoria independente (Porto Alegre 2024) (aula 2, p. 37).
+- Apresentado a **quem solicitou ou a quem este autorizar**, preservando a **confidencialidade** (12.3.3). O **parcial** (12.3.4) está transcrito acima neste `##`.
+  ⚠️ **Imparcial** (isento) é dever; **parcial** (incompleto) é exceção para providência imediata. A banca usa "parcial" no sentido de tendencioso (aula 2, p. 36 e 38).
+
+> [!quote]- Texto literal: NBC TI 01, 12.3.1 a 12.3.3 (aula 2, p. 36)
+> 12.3.1 – O relatório é o documento pelo qual a Auditoria Interna apresenta o resultado dos seus trabalhos, devendo ser redigido com objetividade e imparcialidade, de forma a expressar, claramente, suas conclusões, recomendações e providências a serem tomadas pela administração da entidade.
+> 12.3.2 – O relatório da Auditoria Interna deve abordar, no mínimo, os seguintes aspectos:
+> a) o objetivo e a extensão dos trabalhos;
+> b) a metodologia adotada;
+> c) os principais procedimentos de auditoria aplicados e sua extensão;
+> d) eventuais limitações ao alcance dos procedimentos de auditoria;
+> e) a descrição dos fatos constatados e as evidências encontradas;
+> f) os riscos associados aos fatos constatados; e
+> g) as conclusões e as recomendações resultantes dos fatos constatados.
+> 12.3.3 – O relatório da Auditoria Interna deve ser apresentado a quem tenha solicitado o trabalho ou a quem este autorizar, devendo ser preservada a confidencialidade do seu conteúdo.
+
+> [!info]- Ponte
+> - [[#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: o relatório da independente expressa **opinião** sobre as demonstrações; o da interna traz **conclusões e recomendações** à administração.
+
+### Normas profissionais do auditor interno (NBC PI 01, revogada)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- A NBC PI 01 foi **revogada pela NBC PG 100** (DOU de 25/03/2014), mas os conceitos ainda são cobrados (aula 2, p. 38). Pontos (aula 2, p. 39–40):
+  - **Competência:** conhecimento atualizado das NBC, das técnicas contábeis e de auditoria, da legislação da profissão, das técnicas administrativas e da legislação da entidade.
+  - **Autonomia profissional**, apesar da posição funcional. A independência do auditor interno (em grau menor que a do externo) não tem respaldo expresso nas normas nacionais, só nas internacionais (IIA) e na doutrina.
+  - **Responsabilidade:** máximo cuidado, imparcialidade e zelo; <mark>amplitude do trabalho e responsabilidade **limitadas à sua área de atuação**</mark>; equipe técnica com capacitação e treinamento; **assessoria ao Conselho Fiscal**, quando solicitado.
+  - **Outras áreas:** trabalho compartilhado, com divisão de tarefas pela habilitação técnica e legal.
+  - **Sigilo:** não divulgar a terceiros sem **autorização expressa** da entidade; <mark>o dever **continua depois de terminado o vínculo**</mark>.
+  - **Cooperação com o auditor independente:** se previamente estabelecido com a administração, apresenta os papéis de trabalho e entrega cópias (3.6.1). ⚠️ "Acesso vedado à auditoria externa" está errado (aula 2, p. 40–41).
+
+> [!quote]- Texto literal: NBC PI 01 (revogada), 3.6.1 (aula 2, p. 40–41)
+> 3.6.1 – O auditor interno, quando previamente estabelecido com a administração da entidade em que atua, e no âmbito de planejamento conjunto do trabalho a realizar, deve apresentar os seus papéis de trabalho ao auditor independente e entregar-lhe cópias, quando este entender necessário.
+
+> [!warning]- Pendência
+> Os demais itens da NBC PI 01 vêm no PDF sem número e possivelmente em paráfrase (p. 39–40). Conferir no texto da norma revogada e ver o que a NBC PG 100 manteve.
+
+> [!info]- Ponte
+> - [[#- Utilização do Trabalho de Outros Profissionais.]]: o lado da independente (usar o trabalho da auditoria interna).
+> - [[#Propriedade e confidencialidade dos papéis de trabalho (normas revogadas)]]: o sigilo e a propriedade dos papéis na independente.
+
+
+### Auditoria interna × externa: quadro, obrigatoriedade e formação
+- [ ] status [dom:: 0] [peso:: 2]
+
+**Obrigatoriedade** (aula 1, p. 5 e 7)
+
+- <mark>**Companhias abertas**: auditoria obrigatória, por auditores independentes **registrados na CVM**</mark> (Lei 6.404/1976, art. 177, § 3º).
+- Também se submetem: **sociedades de grande porte** (no exercício anterior, ativo total > **R$ 240 milhões** ou receita bruta anual > **R$ 300 milhões**), instituições financeiras, seguradoras, fundos de previdência complementar, fundações públicas ou privadas de interesse público e empresas subordinadas a agências reguladoras.
+- ⚠️ **Não há previsão legal** de auditoria **interna** obrigatória (comentário de questão AOCP 2024, p. 7).
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 177, § 3º (aula 1, p. 5)
+> § 3º As demonstrações financeiras das companhias abertas observarão, ainda, as normas expedidas pela Comissão de Valores Mobiliários e serão obrigatoriamente submetidas a auditoria por auditores independentes nela registrados.
+
+> [!warning]- Pendência
+> O PDF traz os limites da sociedade de grande porte e a lista das outras entidades sem citar a base legal. Conferir a fonte (lei e normas setoriais) antes de citar artigo.
+
+**Quadro comparativo** (Crepaldi, adaptado; aula 1, p. 10–11)
+
+| Elemento | Auditoria interna | Auditoria externa |
+| --- | --- | --- |
+| Sujeito | funcionários da empresa (via de regra) | profissional independente |
+| Ação e objetivo | exame dos **controles operacionais** | exame das **demonstrações financeiras** |
+| Finalidade | promover melhorias nos controles | **opinar** sobre as demonstrações |
+| Relatório principal | recomendações de controle interno e eficiência administrativa | relatório (antigo parecer) |
+| Grau de independência | **menos amplo** (autonomia profissional) | **mais amplo** |
+| Interessados | a própria empresa | a empresa e o público em geral |
+| Responsabilidade | **trabalhista** | **profissional, civil e criminal** |
+| Continuidade | **contínua** | **periódica / pontual** |
+| Tipo | contábil e operacional | contábil |
+
+- <mark>O auditor interno é subordinado à **alta administração**</mark> (presidência, conselho de administração), não à controladoria: "pegadinha clássica" (aula 1, p. 6).
+- Interno **via de regra** é funcionário, mas nenhuma norma obriga ("necessariamente" torna a afirmativa errada); o externo **não pode** ser funcionário da entidade (p. 9).
+- Escopo da interna: em geral **definido pela gerência**; extensão do exame da externa: **pelas normas** do país ou por lei específica, não pelo conselho de administração. Os métodos de trabalho são, em geral, idênticos (Crepaldi, p. 13).
+
+**Formação do auditor interno** (aula 1, p. 12)
+
+- A NBC T 12 (**revogada**) dava a auditoria interna como competência exclusiva de **contador** com registro no CRC. A NBC TI 01, que a substituiu, **não diz** a formação.
+- A **Res. CFC 1.640/2021** põe auditoria interna e operacional e auditoria externa independente entre as atribuições **privativas de contador**.
+- Conclusão do PDF: <mark>leve "contador" para a prova</mark>, salvo se a questão citar expressamente a NBC TI 01.
+
+> [!quote]- Texto literal: NBC T 12 (revogada), 12.1.1.2, e Res. CFC 1.640/2021, art. 3º (aula 1, p. 12)
+> 12.1.1.2 – A auditoria interna é de competência exclusiva de contador, registrado em Conselho Regional de Contabilidade, nesta norma denominado auditor interno.
+>
+> Art. 3º São atribuições privativas dos profissionais da contabilidade: [...]
+> XXI - auditoria interna e operacional;
+> XXII - auditoria externa independente;
+> § 1º São atribuições privativas dos contadores, observado o disposto no §2º, as enunciadas neste artigo, sob os incisos I, II, III, IV, VII, XVI, XX, XXI, XXII, XXIII, XXVII, XXVIII e XXXI.
+
+> [!warning]- Pendência
+> Conferir se a Res. CFC 1.640/2021 segue vigente com essa redação.
+
+> [!info]- Ponte
+> - [[#Conceito, objetivo e finalidade (NBC TI 01, 12.1.1)]]: a lupa interna × independente × controle interno.
+> - [[#Normas profissionais do auditor interno (NBC PI 01, revogada)]]: autonomia profissional e responsabilidade limitada à área.
+

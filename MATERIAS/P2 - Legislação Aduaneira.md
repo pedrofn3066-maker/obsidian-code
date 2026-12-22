@@ -36,6 +36,81 @@ cssclasses:
 >
 > Prova resolvida: [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]
 
+### Direito aduaneiro e fontes (CF, art. 22, VIII)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito:** conjunto de princípios e normas que disciplinam a <mark>intervenção governamental sobre o comércio exterior</mark>. Para Rosaldo Trevisan, ramo **autônomo** do Direito, que <mark>não se confunde com o Direito Tributário</mark> (p. 29).
+- **Argumentos da autonomia** (p. 29-30): (I) princípios e institutos próprios: universalidade do controle aduaneiro (alcança todos os bens e veículos), defesa comercial, regimes aduaneiros especiais e aplicados em áreas especiais; (II) complexo de relações jurídicas do comércio internacional; (III) dinamismo próprio dessas relações; (IV) necessidade de controle governamental; (V) extrapola o tributário: protege segurança nacional, saúde e concorrência leal.
+  - ⚠️ Há infração aduaneira com **perdimento** <mark style="background:rgba(255,0,0,0.25)">sem prejuízo à arrecadação</mark>, como a interposição fraudulenta de terceiros (p. 30).
+- **Competência para legislar:** a CF não fala em "Direito Aduaneiro"; como compete <mark>privativamente à União</mark> legislar sobre comércio exterior (art. 22, VIII), a competência sobre Direito Aduaneiro é privativa da União (p. 30).
+- **Regulamento Aduaneiro (Decreto 6.759/2009):** norma **infralegal**; <mark style="background:rgba(255,0,0,0.25)">não traz norma jurídica primária</mark>, <mark style="background:rgba(255,0,0,0.25)">só reproduz e disciplina leis esparsas</mark>, consolidando-as. A legislação aduaneira não se esgota nele (há, por exemplo, as instruções normativas da RFB) (p. 30-31). ⚠️ Item inédito: dizer que o RA introduz as normas primárias do sistema está **errado** (p. 33).
+
+> [!quote]- Texto literal: CF, art. 22, caput e VIII (Planalto)
+> Art. 22. Compete privativamente à União legislar sobre:
+>
+> VIII - comércio exterior e interestadual;
+
+> [!quote]- Texto literal: RA, art. 1º
+> Art. 1º A administração das atividades aduaneiras, e a fiscalização, o controle e a tributação das operações de comércio exterior serão exercidos em conformidade com o disposto neste Decreto.
+
+### Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- <mark>O território aduaneiro compreende todo o território nacional</mark> (art. 2º), e a jurisdição dos serviços aduaneiros se estende por todo ele (art. 3º): não há local imune à fiscalização aduaneira (p. 34). Território aduaneiro = zona primária + zona secundária.
+- **Zona primária** (art. 3º, I): áreas <mark>demarcadas pela autoridade aduaneira local</mark>, por onde entram e saem mercadorias, pessoas e veículos (p. 34):
+  - <mark style="background:rgba(255,0,0,0.25)">portos alfandegados: área</mark> **terrestre ou aquática, contínua ou descontínua**;
+  - <mark style="background:rgba(255,0,0,0.25)">aeroportos alfandegados</mark>: área **terrestre**;
+  - <mark style="background:rgba(255,0,0,0.25)">pontos de fronteira alfandegados: área</mark> **terrestre**.
+  - Na demarcação, ouve-se o órgão ou empresa que administra o local (§ 2º); a autoridade pode exigir obstáculos contra o acesso indiscriminado de veículos, pessoas ou animais (§ 3º) e restringir a entrada de quem não trabalha ali e de veículos fora de serviço (§ 4º) (p. 35).
+- **Zona secundária** (art. 3º, II): o restante do território aduaneiro, <mark>incluídas as águas territoriais e o espaço aéreo</mark> (p. 35).
+- ⚠️ **ZPE:** <mark style="background:rgba(255,0,0,0.25)">para efeito de controle aduaneiro</mark>, as zonas de processamento de exportação constituem zona primária (§ 1º), mas integram a **zona secundária**. "Para fins de controle, ZPE é zona primária" = certo; "ZPE faz parte da zona primária" = errado (p. 34).
+- **Áreas de Controle Integrado** (§ 5º): a jurisdição se estende às áreas criadas em regiões limítrofes dos países do Mercosul com o Brasil, onde funcionários dos dois países fazem o controle, mesmo do outro lado da fronteira. Daí a **atuação extraterritorial** do Auditor-Fiscal, cobrada na discursiva AFRFB 2014 (ESAF) (p. 35-36).
+- **Enclave × exclave aduaneiro:** conceitos do Código Aduaneiro do Mercosul, <mark style="background:rgba(255,0,0,0.25)">ainda não em vigor</mark> (p. 35). O Mercosul é hoje **união aduaneira imperfeita**; o Código fala em "território aduaneiro do MERCOSUL" (p. 36).
+
+| Conceito | Onde fica | Que legislação se aplica |
+| --- | --- | --- |
+| Enclave | Território de Estado **não** integrante do Mercosul | Legislação aduaneira **do Mercosul** |
+| Exclave | Território de **Estado-Parte** do Mercosul | Legislação aduaneira **de terceiro Estado** |
+
+> [!quote]- Texto literal: RA, arts. 2º e 3º
+> Art. 2º O território aduaneiro compreende todo o território nacional.
+>
+> Art. 3º A jurisdição dos serviços aduaneiros estende-se por todo o território aduaneiro e abrange (Decreto-Lei nº 37, de 18 de novembro de 1966, art. 33, caput):
+>
+> I - a zona primária, constituída pelas seguintes áreas demarcadas pela autoridade aduaneira local:
+>
+> a) a área terrestre ou aquática, contínua ou descontínua, nos portos alfandegados;
+>
+> b) a área terrestre, nos aeroportos alfandegados; e
+>
+> c) a área terrestre, que compreende os pontos de fronteira alfandegados; e
+>
+> II - a zona secundária, que compreende a parte restante do território aduaneiro, nela incluídas as águas territoriais e o espaço aéreo.
+>
+> § 1º Para efeito de controle aduaneiro, as zonas de processamento de exportação, referidas no art. 534, constituem zona primária (Lei nº 11.508, de 20 de julho de 2007, art. 1º, parágrafo único).
+>
+> § 2º Para a demarcação da zona primária, deverá ser ouvido o órgão ou empresa a que esteja afeta a administração do local a ser alfandegado.
+>
+> § 3º A autoridade aduaneira poderá exigir que a zona primária, ou parte dela, seja protegida por obstáculos que impeçam o acesso indiscriminado de veículos, pessoas ou animais.
+>
+> § 4º A autoridade aduaneira poderá estabelecer, em locais e recintos alfandegados, restrições à entrada de pessoas que ali não exerçam atividades profissionais, e a veículos não utilizados em serviço.
+>
+> § 5º A jurisdição dos serviços aduaneiros estende-se ainda às Áreas de Controle Integrado criadas em regiões limítrofes dos países integrantes do Mercosul com o Brasil (Acordo de Alcance Parcial para a Facilitação do Comércio nº 5 - Acordo de Recife, aprovado pelo Decreto Legislativo nº 66, de 16 de novembro de 1981, e promulgado pelo Decreto nº 1.280, de 14 de outubro de 1994; e Segundo Protocolo Adicional ao Acordo de Recife, Anexo - Acordo de Alcance Parcial de Promoção do Comércio nº 5 para a Facilitação do Comércio, art. 3º, alínea “a”, internalizado pelo Decreto nº 3.761, de 5 de março de 2001).
+
+> [!quote]- Texto literal: Código Aduaneiro do Mercosul, enclave e exclave (citado no PDF, p. 35-36)
+> [enclave] a parte do território de um Estado não integrante do MERCOSUL na qual se permite a aplicação da legislação aduaneira do MERCOSUL, nos termos do acordo internacional que assim o estabeleça.
+>
+> [exclave] a parte do território de um Estado-Parte do MERCOSUL na qual se permite a aplicação da legislação aduaneira de um terceiro Estado, nos termos do acordo internacional que assim o estabeleça.
+
+> [!tip]- Lupa: zona primária, zona secundária e a ZPE
+> **A ideia em uma frase:** zona primária é a "porta" do país (onde o bem cruza a fronteira, sob alfandegamento); todo o resto, inclusive mar territorial e espaço aéreo, é zona secundária, e a jurisdição aduaneira vale nas duas.
+> **Passo a passo:** (1) o local é porto, aeroporto ou ponto de fronteira **alfandegado** e a área foi **demarcada** pela autoridade local? Então é zona primária. (2) Não é? Zona secundária, mesmo que lá exista recinto alfandegado (porto seco, por exemplo). (3) A pergunta é sobre **controle aduaneiro** de ZPE? Trate como zona primária (§ 1º); a pergunta é sobre **onde a ZPE está**? Zona secundária (p. 34).
+> **O erro clássico:** a banca tira o "para efeito de controle aduaneiro" do § 1º e afirma que a ZPE "integra" ou "faz parte" da zona primária. Outra troca: dizer que águas territoriais e espaço aéreo ficam fora do território aduaneiro, quando o art. 3º, II, os põe na zona secundária.
+
+> [!info]- Ponte
+> - [[P2 - Comércio Internacional#Mercosul]]: a "união aduaneira imperfeita" e as Áreas de Controle Integrado do Acordo de Recife pertencem ao Mercosul.
+> - [[P2 - Legislação Aduaneira#Regimes aduaneiros aplicados em áreas especiais]]: o regime da ZPE (art. 534 do RA, citado no § 1º).
+
 ### Comércio exterior e os três controles: administrativo, aduaneiro e cambial
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -187,81 +262,6 @@ cssclasses:
 > - [[#Importação por conta e ordem × por encomenda]]: o adquirente e o encomendante, que também se habilitam.
 > - [[#Intervenientes e sanções administrativas (Lei 10.833/2003, art. 76; RA, arts. 735 a 735-C)]]: a sanção a quem atua sem habilitação.
 > - [[#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]]: a ocultação do real adquirente (interposição fraudulenta) como dano ao Erário.
-
-### Direito aduaneiro e fontes (CF, art. 22, VIII)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Conceito:** conjunto de princípios e normas que disciplinam a <mark>intervenção governamental sobre o comércio exterior</mark>. Para Rosaldo Trevisan, ramo **autônomo** do Direito, que <mark>não se confunde com o Direito Tributário</mark> (p. 29).
-- **Argumentos da autonomia** (p. 29-30): (I) princípios e institutos próprios: universalidade do controle aduaneiro (alcança todos os bens e veículos), defesa comercial, regimes aduaneiros especiais e aplicados em áreas especiais; (II) complexo de relações jurídicas do comércio internacional; (III) dinamismo próprio dessas relações; (IV) necessidade de controle governamental; (V) extrapola o tributário: protege segurança nacional, saúde e concorrência leal.
-  - ⚠️ Há infração aduaneira com **perdimento** <mark style="background:rgba(255,0,0,0.25)">sem prejuízo à arrecadação</mark>, como a interposição fraudulenta de terceiros (p. 30).
-- **Competência para legislar:** a CF não fala em "Direito Aduaneiro"; como compete <mark>privativamente à União</mark> legislar sobre comércio exterior (art. 22, VIII), a competência sobre Direito Aduaneiro é privativa da União (p. 30).
-- **Regulamento Aduaneiro (Decreto 6.759/2009):** norma **infralegal**; <mark style="background:rgba(255,0,0,0.25)">não traz norma jurídica primária</mark>, <mark style="background:rgba(255,0,0,0.25)">só reproduz e disciplina leis esparsas</mark>, consolidando-as. A legislação aduaneira não se esgota nele (há, por exemplo, as instruções normativas da RFB) (p. 30-31). ⚠️ Item inédito: dizer que o RA introduz as normas primárias do sistema está **errado** (p. 33).
-
-> [!quote]- Texto literal: CF, art. 22, caput e VIII (Planalto)
-> Art. 22. Compete privativamente à União legislar sobre:
->
-> VIII - comércio exterior e interestadual;
-
-> [!quote]- Texto literal: RA, art. 1º
-> Art. 1º A administração das atividades aduaneiras, e a fiscalização, o controle e a tributação das operações de comércio exterior serão exercidos em conformidade com o disposto neste Decreto.
-
-### Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- <mark>O território aduaneiro compreende todo o território nacional</mark> (art. 2º), e a jurisdição dos serviços aduaneiros se estende por todo ele (art. 3º): não há local imune à fiscalização aduaneira (p. 34). Território aduaneiro = zona primária + zona secundária.
-- **Zona primária** (art. 3º, I): áreas <mark>demarcadas pela autoridade aduaneira local</mark>, por onde entram e saem mercadorias, pessoas e veículos (p. 34):
-  - <mark style="background:rgba(255,0,0,0.25)">portos alfandegados: área</mark> **terrestre ou aquática, contínua ou descontínua**;
-  - <mark style="background:rgba(255,0,0,0.25)">aeroportos alfandegados</mark>: área **terrestre**;
-  - <mark style="background:rgba(255,0,0,0.25)">pontos de fronteira alfandegados: área</mark> **terrestre**.
-  - Na demarcação, ouve-se o órgão ou empresa que administra o local (§ 2º); a autoridade pode exigir obstáculos contra o acesso indiscriminado de veículos, pessoas ou animais (§ 3º) e restringir a entrada de quem não trabalha ali e de veículos fora de serviço (§ 4º) (p. 35).
-- **Zona secundária** (art. 3º, II): o restante do território aduaneiro, <mark>incluídas as águas territoriais e o espaço aéreo</mark> (p. 35).
-- ⚠️ **ZPE:** <mark style="background:rgba(255,0,0,0.25)">para efeito de controle aduaneiro</mark>, as zonas de processamento de exportação constituem zona primária (§ 1º), mas integram a **zona secundária**. "Para fins de controle, ZPE é zona primária" = certo; "ZPE faz parte da zona primária" = errado (p. 34).
-- **Áreas de Controle Integrado** (§ 5º): a jurisdição se estende às áreas criadas em regiões limítrofes dos países do Mercosul com o Brasil, onde funcionários dos dois países fazem o controle, mesmo do outro lado da fronteira. Daí a **atuação extraterritorial** do Auditor-Fiscal, cobrada na discursiva AFRFB 2014 (ESAF) (p. 35-36).
-- **Enclave × exclave aduaneiro:** conceitos do Código Aduaneiro do Mercosul, <mark style="background:rgba(255,0,0,0.25)">ainda não em vigor</mark> (p. 35). O Mercosul é hoje **união aduaneira imperfeita**; o Código fala em "território aduaneiro do MERCOSUL" (p. 36).
-
-| Conceito | Onde fica | Que legislação se aplica |
-| --- | --- | --- |
-| Enclave | Território de Estado **não** integrante do Mercosul | Legislação aduaneira **do Mercosul** |
-| Exclave | Território de **Estado-Parte** do Mercosul | Legislação aduaneira **de terceiro Estado** |
-
-> [!quote]- Texto literal: RA, arts. 2º e 3º
-> Art. 2º O território aduaneiro compreende todo o território nacional.
->
-> Art. 3º A jurisdição dos serviços aduaneiros estende-se por todo o território aduaneiro e abrange (Decreto-Lei nº 37, de 18 de novembro de 1966, art. 33, caput):
->
-> I - a zona primária, constituída pelas seguintes áreas demarcadas pela autoridade aduaneira local:
->
-> a) a área terrestre ou aquática, contínua ou descontínua, nos portos alfandegados;
->
-> b) a área terrestre, nos aeroportos alfandegados; e
->
-> c) a área terrestre, que compreende os pontos de fronteira alfandegados; e
->
-> II - a zona secundária, que compreende a parte restante do território aduaneiro, nela incluídas as águas territoriais e o espaço aéreo.
->
-> § 1º Para efeito de controle aduaneiro, as zonas de processamento de exportação, referidas no art. 534, constituem zona primária (Lei nº 11.508, de 20 de julho de 2007, art. 1º, parágrafo único).
->
-> § 2º Para a demarcação da zona primária, deverá ser ouvido o órgão ou empresa a que esteja afeta a administração do local a ser alfandegado.
->
-> § 3º A autoridade aduaneira poderá exigir que a zona primária, ou parte dela, seja protegida por obstáculos que impeçam o acesso indiscriminado de veículos, pessoas ou animais.
->
-> § 4º A autoridade aduaneira poderá estabelecer, em locais e recintos alfandegados, restrições à entrada de pessoas que ali não exerçam atividades profissionais, e a veículos não utilizados em serviço.
->
-> § 5º A jurisdição dos serviços aduaneiros estende-se ainda às Áreas de Controle Integrado criadas em regiões limítrofes dos países integrantes do Mercosul com o Brasil (Acordo de Alcance Parcial para a Facilitação do Comércio nº 5 - Acordo de Recife, aprovado pelo Decreto Legislativo nº 66, de 16 de novembro de 1981, e promulgado pelo Decreto nº 1.280, de 14 de outubro de 1994; e Segundo Protocolo Adicional ao Acordo de Recife, Anexo - Acordo de Alcance Parcial de Promoção do Comércio nº 5 para a Facilitação do Comércio, art. 3º, alínea “a”, internalizado pelo Decreto nº 3.761, de 5 de março de 2001).
-
-> [!quote]- Texto literal: Código Aduaneiro do Mercosul, enclave e exclave (citado no PDF, p. 35-36)
-> [enclave] a parte do território de um Estado não integrante do MERCOSUL na qual se permite a aplicação da legislação aduaneira do MERCOSUL, nos termos do acordo internacional que assim o estabeleça.
->
-> [exclave] a parte do território de um Estado-Parte do MERCOSUL na qual se permite a aplicação da legislação aduaneira de um terceiro Estado, nos termos do acordo internacional que assim o estabeleça.
-
-> [!tip]- Lupa: zona primária, zona secundária e a ZPE
-> **A ideia em uma frase:** zona primária é a "porta" do país (onde o bem cruza a fronteira, sob alfandegamento); todo o resto, inclusive mar territorial e espaço aéreo, é zona secundária, e a jurisdição aduaneira vale nas duas.
-> **Passo a passo:** (1) o local é porto, aeroporto ou ponto de fronteira **alfandegado** e a área foi **demarcada** pela autoridade local? Então é zona primária. (2) Não é? Zona secundária, mesmo que lá exista recinto alfandegado (porto seco, por exemplo). (3) A pergunta é sobre **controle aduaneiro** de ZPE? Trate como zona primária (§ 1º); a pergunta é sobre **onde a ZPE está**? Zona secundária (p. 34).
-> **O erro clássico:** a banca tira o "para efeito de controle aduaneiro" do § 1º e afirma que a ZPE "integra" ou "faz parte" da zona primária. Outra troca: dizer que águas territoriais e espaço aéreo ficam fora do território aduaneiro, quando o art. 3º, II, os põe na zona secundária.
-
-> [!info]- Ponte
-> - [[P2 - Comércio Internacional#Mercosul]]: a "união aduaneira imperfeita" e as Áreas de Controle Integrado do Acordo de Recife pertencem ao Mercosul.
-> - [[P2 - Legislação Aduaneira#Regimes aduaneiros aplicados em áreas especiais]]: o regime da ZPE (art. 534 do RA, citado no § 1º).
 
 ### Zonas de vigilância aduaneira (RA, art. 4º)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -710,6 +710,1162 @@ cssclasses:
 > [!info]- Ponte
 > - [[#II: não ocorrência e não incidência]]: o extravio apurado aqui é o que torna o II devido (exigido do transportador) na Q57 da RFB 2023.
 
+## Controle aduaneiro de mercadorias, decadência e prescrição
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
+- Ficha RFB/FGV (`fichado`): [[03 - Controle Aduaneiro de Mercadorias, Revisão Aduaneira, Decadência e Prescrição]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Ricardo Vale, *Legislação Aduaneira para Receita Federal (Auditor Fiscal)*, aula 3 (Estratégia, PDF de 122 págs: `inbox/RFB/Legislacao-Aduaneira/3. Controle Aduaneiro de Mercadorias.pdf`); as páginas desta seção são as desse PDF. Lote A: controle aduaneiro e despacho de importação (p. 3-29). Lote B: lançamento, acréscimos, decadência e prescrição, conta e ordem × encomenda (p. 29-38) e despacho de exportação (p. 73-83). Lote C: casos especiais (p. 95-101), revisão aduaneira (p. 102-104) e atividades relacionadas aos serviços aduaneiros (p. 104-122).
+> **Texto literal:** Regulamento Aduaneiro (**Decreto 6.759/2009**), **Lei 9.430/1996** (multa de ofício) e **Lei 9.611/1998** (transporte multimodal), páginas compiladas do Planalto baixadas em **05/12/2026** (cópias em `.vault-meta/leis/`), só a redação vigente (ordinais "1o" normalizados para "1º").
+> ⚠️ **RA desatualizado:** o art. 725 ainda traz 150% para a multa qualificada (a Lei 14.689/2023 baixou para 100%) e os arts. 584 e 585 tratam do Registro de Exportação, substituído pela **DU-E** (IN RFB 1.702/2017). Órgãos com nome antigo no RA: DNPM (hoje ANM, art. 635), Ministério dos Transportes no registro do OTM (hoje ANTT, art. 811) e Ministério de Minas e Energia no gás natural (o PDF fala em ANP, art. 618-A).
+> ⚠️ **DI × DUIMP:** o RA ainda fala em **declaração de importação (DI)**, registrada no SISCOMEX. O Novo Processo de Importação troca a DI pela **DUIMP**, registrada no Portal Único; os dois fluxos convivem enquanto a DI é desligada. As regras gerais do RA valem para os dois; o fluxo da DI está na IN SRF 680/2006 e o da DUIMP na Portaria COANA 165/2024 (segundo o PDF, p. 5).
+> **Só pelo PDF, sem conferência na fonte oficial:** regras de IN e portaria (licenciamento pela Portaria SECEX 249/2023, canais da DUIMP, prazo de 16 dias para apurar fraude, entrega antes da conclusão da conferência, desembaraço que só depende de laudo, hipóteses da DSI da IN SRF 611/2006, NTS, OEA da IN RFB 2.318/2026) e a tese do Tema 1.042 do STF; no lote B, Tema 863, IN RFB 1.861/2018 (conta e ordem e encomenda) e IN RFB 1.702/2017 (DU-E, canais, RUC/CCT, despacho fracionado, cancelamento automático); no lote C, o perdimento de produto com marca falsificada na prática, a ANTT no registro do OTM (Decreto 3.411/2000) e a responsabilidade fiscal do OTM durante o trânsito.
+
+> [!example]- Cobrado em prova
+> - **RFB 2023 (FGV):** nenhuma questão de despacho de importação na prova de AFRFB (Q51 a Q60 de Aduaneira).
+> - **RFB 2023, Q44 (AFRFB, FGV, Comércio Internacional):** transporte multimodal; o OTM responde por unitização/desunitização **e** consolidação/desconsolidação (Lei 9.611, art. 3º) → [[#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]] (p. 113)
+> - **RFB 2023, Analista Tributário (FGV):** gabarito (A), "toda mercadoria procedente do exterior, importada a título definitivo ou não, sujeita ou não ao II" passa por despacho (art. 543). Erradas: despacho só em zona primária; declarações sem efeito fiscal no abandono (art. 549 diz o contrário); conhecimento de carga sem documento equivalente (art. 553, I) → [[#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]] (p. 42-43)
+> - **AFRFB 2014 (ESAF), adaptadas pelo PDF:** canal cinza = exame documental + verificação + apuração de indícios de fraude → [[#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]; o cancelamento da declaração **não** exime o importador das infrações → [[#Desembaraço, entrega da mercadoria e cancelamento da declaração (RA, arts. 571 a 577)]] (p. 40-41)
+> - **AFRFB 2010 (curso de formação):** conta e ordem, importador como mero mandatário → [[#Importação por conta e ordem × por encomenda]] (p. 50)
+> - **AFRFB 2000 (ESAF):** ato final = desembaraço (importação) e averbação (exportação); **Ajudante de despachante 2018 (ESAF):** DU-E, despacho domiciliar e RUC → [[#Exportação: canais, conferência, desembaraço, averbação e cancelamento (RA, arts. 589 a 596)]] (p. 84, 88)
+> - **AFRFB 2000 (ESAF):** responsabilidade do OTM perante o contratante e o fisco → [[#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]] (p. 114)
+> - **TTN 1998:** atividades do art. 808 (acompanhar a verificação e receber a mercadoria desembaraçada) → [[#Atividades relacionadas ao despacho, representação e despachante aduaneiro (RA, arts. 808 a 810)]] (p. 113)
+> - **Inéditas do PDF:** cigarro de exportação, marca falsificada, couros em bruto, Kimberley, revisão contada do registro (p. 100-103); irregularidade cadastral do importador impede o registro da DUIMP (p. 40); desembaraço = registro da conclusão da conferência (p. 40)
+>
+> Prova resolvida: [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]
+
+> [!info]- Ponte
+> - Lançamento, acréscimos, decadência e prescrição estão no fim dos tributos: [[#Lançamento dos tributos na importação (RA, arts. 744 e 745)]], [[#Acréscimos legais: multa de mora, multa de ofício e juros (RA, arts. 746 a 750; Lei 9.430/1996, arts. 44, 61 e 63)]] e [[#Decadência, prescrição e restituição (RA, arts. 752 a 757)]].
+
+### Importação por conta e ordem × por encomenda
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Traço comum:** quem registra a declaração (o **importador**, pessoa jurídica) não é o destinatário final da mercadoria. Importador, **adquirente** e **encomendante** precisam de habilitação no SISCOMEX (segundo o PDF, IN RFB 1.861/2018, p. 36).
+- **Por conta e ordem:** a importadora é contratada para fazer, em seu nome, o despacho de mercadoria **comprada no exterior por outra pessoa** (o adquirente, o "importador de fato", física ou jurídica). O importador é <mark>mero mandatário, prestador de serviço</mark>; quem negocia a compra e precisa ter **capacidade econômica** é o <mark>adquirente</mark> (p. 37).
+  - Conhecimento de carga **consignado ao importador**; **fatura** identifica o **adquirente**.
+  - O importador emite nota de **entrada**, registra que a mercadoria é de terceiro e, na saída para o adquirente (destinatário obrigatório), nota de **saída** (que não é venda) e nota de **serviço** (p. 37-38).
+- **Por encomenda:** a importadora compra no exterior <mark>com recursos próprios</mark> para **revender** a encomendante predeterminado, por contrato prévio. É **revendedora**, e tanto ela quanto o encomendante precisam de capacidade econômica. O pagamento ao fornecedor é feito **só pelo importador**; adiantamentos do encomendante contam como recursos próprios (p. 38).
+- **Sujeição passiva do II:** contribuinte = **importador** (RA, art. 104, I); responsáveis solidários = adquirente (art. 106, III) e encomendante (art. 106, IV). ⚠️ <mark style="background:rgba(255,0,0,0.25)">Na CBS e no IBS a regra muda</mark>: na conta e ordem, quem promove a entrada é o **adquirente** (LC 214, art. 72, § único).
+
+
+> [!tip]- Lupa: quem compra e com que dinheiro
+> **A ideia em uma frase:** na conta e ordem, o dinheiro e a compra são do **adquirente** e o importador só presta o serviço do despacho; na encomenda, a importadora compra com **o próprio dinheiro** e depois revende.
+> **Na prova:** AFRFB 2010 (curso de formação): gabarito (E), "importador atua como mero mandatário do adquirente, sendo que este último pactua a compra internacional e dispõe de capacidade econômica". Erradas: adquirente dispensado de habilitação; adquirente tem de controlar o importador; importador é "laranja" (isso pressupõe fraude); adquirente é contribuinte do II (p. 50).
+> **O erro clássico:** chamar o adquirente ou o encomendante de **contribuinte** do II (são responsáveis solidários) ou dizer que, na encomenda, o encomendante paga o fornecedor estrangeiro.
+
+> [!info]- Ponte
+> - [[#II: sujeitos e mercadoria não identificada]]: o literal do RA, arts. 104 a 106, e as presunções de conta e ordem por uso de recursos de terceiro.
+> - [[#CBS e IBS na importação de bens materiais (LC 214/2025, arts. 63 e 65 a 78)]]: o adquirente como contribuinte na conta e ordem.
+> - [[#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]]: a guarda de documentos pelo adquirente por conta e ordem.
+
+### Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **Controle aduaneiro:** competência da RFB sobre tudo o que entra e sai do território aduaneiro. Tem finalidade <mark>extrafiscal</mark> (segurança, saúde, combate a contrabando, descaminho, fraude e **concorrência desleal**); a arrecadação é finalidade <mark style="background:rgba(255,0,0,0.25)">subsidiária</mark> (p. 3-5).
+- **Despacho de importação:** procedimento que verifica a <mark>exatidão dos dados declarados</mark> pelo importador em relação à mercadoria, aos documentos e à legislação (art. 542).
+- **Universalidade:** <mark>toda mercadoria</mark> procedente do exterior, a título definitivo ou não, **<mark style="background:rgba(255,0,0,0.25)">sujeita ou não ao II</mark>**, passa por despacho, com base em declaração à unidade sob cujo controle ela estiver (art. 543), inclusive a **reimportada** (§ único). Pode ser feito em zona primária ou secundária (art. 544).
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Mala diplomática (e consular) é dispensada de despacho</mark> (art. 547): só documentos diplomáticos e objetos de uso oficial, com sinais exteriores visíveis, entregue a pessoa credenciada. A **bagagem** do diplomata passa por despacho; só a verificação física é que, em regra, não ocorre (art. 567) (p. 7, 22).
+  - **Urna funerária:** despacho **prioritário** e em **rito sumário**, logo após a descarga, com base no conhecimento de carga; o desembaraço espera a autoridade **sanitária** (art. 548). Vale para a urna com restos mortais; urna como simples mercadoria segue o trâmite normal (p. 27).
+- **Modalidades** (p. 8-9): **consumo** (importação definitiva; também o **drawback**, o único regime especial despachado para consumo, a entrada em área especial **sem** isenção e a nacionalização de mercadoria admitida em regime especial), **admissão** (regimes especiais e áreas especiais **com** isenção) e **internação** (saída da ZFM ou de ALC para o resto do país). Pela IN SRF 680/2006 são só duas (consumo e admissão); a internação tem norma própria (IN SRF 242/2002).
+- **Início:** <mark>na data do registro da declaração</mark>, que é a sua numeração pela RFB no SISCOMEX (art. 545). O registro é o momento do **fato gerador do II**, do débito dos tributos e da **perda da espontaneidade** (p. 14). As declarações do importador **subsistem** mesmo se o despacho for interrompido e a mercadoria abandonada (art. 549).
+  - Na **DUIMP**, o registro **antecipado** (antes da chegada da carga) virou a **regra**; na DI era exceção. Com registro antecipado, o desembaraço só vem depois de complementar os dados após a descarga e pagar eventual diferença, mas os tributos seguem a legislação da **data do registro** (segundo o PDF, p. 15).
+- **Prazos para iniciar o despacho** (art. 546; abandono pelo art. 642):
+
+| Situação | Prazo |
+| --- | --- |
+| Recinto alfandegado de **zona primária** | <mark>90 dias da descarga</mark> |
+| Remessa postal (importação comum) | 90 dias do aviso de chegada |
+| Recinto alfandegado de **zona secundária** | 45 dias depois de esgotada a permanência, que é de **75 dias** da entrada (art. 642, § 2º) |
+| Entreposto aduaneiro | 45 dias depois de esgotado o prazo do regime |
+| **Bagagem** (acompanhada ou desacompanhada) | 45 dias da chegada ao país |
+| Naufrágio e outros acidentes | 60 dias da notificação (art. 640) |
+| Relevação do perdimento ou reconhecimento do direito de despachar | 30 dias da ciência |
+| Despacho **interrompido** por ação ou omissão do importador | abandono após **60 dias** |
+
+- Passado o prazo, a mercadoria é **abandonada** e abre-se o processo de perdimento. Mas, <mark>antes de aplicada a pena de perdimento</mark>, o importador ainda pode iniciar o despacho pagando os tributos com **juros e multa de mora** e as despesas de armazenagem (art. 643).
+
+> [!quote]- Texto literal: RA, arts. 542 a 549, 642 e 643 (Planalto)
+> Art. 542. Despacho de importação é o procedimento mediante o qual é verificada a exatidão dos dados declarados pelo importador em relação à mercadoria importada, aos documentos apresentados e à legislação específica.
+>
+> Art. 543. Toda mercadoria procedente do exterior, importada a título definitivo ou não, sujeita ou não ao pagamento do imposto de importação, deverá ser submetida a despacho de importação, que será realizado com base em declaração apresentada à unidade aduaneira sob cujo controle estiver a mercadoria (Decreto-Lei nº 37, de 1966, art. 44, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> Parágrafo único. O disposto no caput aplica-se inclusive às mercadorias reimportadas e às referidas nos incisos I a V do art. 70.
+>
+> Art. 544. O despacho de importação poderá ser efetuado em zona primária ou em zona secundária (Decreto-Lei nº 37, de 1966, art. 49, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> Art. 545. Tem-se por iniciado o despacho de importação na data do registro da declaração de importação.
+>
+> § 1º O registro da declaração de importação consiste em sua numeração pela Secretaria da Receita Federal do Brasil, por meio do SISCOMEX.
+>
+> § 2º A Secretaria da Receita Federal do Brasil disporá sobre as condições necessárias ao registro da declaração de importação e sobre a dispensa de seu registro no SISCOMEX.
+>
+> Art. 546. O despacho de importação deverá ser iniciado em (Decreto-Lei nº 37, de 1966, art. 44, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º):
+>
+> I - até noventa dias da descarga, se a mercadoria estiver em recinto alfandegado de zona primária;
+>
+> II - até quarenta e cinco dias após esgotar-se o prazo de permanência da mercadoria em recinto alfandegado de zona secundária; e
+>
+> III - até noventa dias, contados do recebimento do aviso de chegada da remessa postal.
+>
+> Art. 547. Está dispensada de despacho de importação a entrada, no País, de mala diplomática, assim considerada a que contenha tão-somente documentos diplomáticos e objetos destinados a uso oficial (Convenção de Viena sobre Relações Diplomáticas, Artigo 27, promulgada pelo Decreto nº 56.435, de 1965).
+>
+> § 1º A mala diplomática deverá conter sinais exteriores visíveis que indiquem seu caráter e ser entregue a pessoa formalmente credenciada pela Missão Diplomática.
+>
+> § 2º Aplica-se o disposto neste artigo à mala consular (Convenção de Viena sobre Relações Consulares, Artigo 35, promulgada pelo Decreto nº 61.078, de 1967).
+>
+> Art. 548. O despacho de importação de urna funerária será realizado em caráter prioritário e mediante rito sumário, logo após a sua descarga, com base no respectivo conhecimento de carga ou em documento de efeito equivalente.
+>
+> Parágrafo único. O desembaraço aduaneiro da urna somente será efetuado após a manifestação da autoridade sanitária competente.
+>
+> Art. 549. As declarações do importador subsistem para quaisquer efeitos fiscais, ainda que o despacho de importação seja interrompido e a mercadoria abandonada (Decreto-Lei nº 37, de 1966, art. 45, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> (...)
+>
+> Art. 642. Considera-se abandonada a mercadoria que permanecer em recinto alfandegado sem que o seu despacho de importação seja iniciado no decurso dos seguintes prazos (Decreto-Lei nº 1.455, de 1976, art. 23, incisos II e III):
+>
+> I - noventa dias:
+>
+> a) da sua descarga; e
+>
+> b) do recebimento do aviso de chegada da remessa postal internacional sujeita ao regime de importação comum;
+>
+> II - quarenta e cinco dias:
+>
+> a) após esgotar-se o prazo de sua permanência em regime de entreposto aduaneiro;
+>
+> b) após esgotar-se o prazo de sua permanência em recinto alfandegado de zona secundária; e
+>
+> c) da sua chegada ao País, trazida do exterior como bagagem, acompanhada ou desacompanhada; e
+>
+> III - sessenta dias da notificação a que se refere o art. 640.
+>
+> § 1º Considera-se também abandonada a mercadoria que permaneça em recinto alfandegado, e cujo despacho de importação:
+>
+> I - não seja iniciado ou retomado no prazo de trinta dias da ciência (Decreto-Lei nº 1.455, de 1976, art. 23, inciso II; e Lei nº 9.779, de 1999, art. 18, caput):
+>
+> a) da relevação da pena de perdimento aplicada; ou
+>
+> b) do reconhecimento do direito de iniciar ou de retomar o despacho; ou
+>
+> II - tenha seu curso interrompido durante sessenta dias, por ação ou por omissão do importador (Decreto-Lei nº 1.455, de 1976, art. 23, inciso II, alínea “b”).
+>
+> § 2º O prazo a que se refere a alínea “b” do inciso II do caput é de setenta e cinco dias, contados da data de entrada da mercadoria no recinto.
+>
+> Art. 643. Nas hipóteses a que se refere o art. 642, o importador, antes de aplicada a pena de perdimento, poderá iniciar o respectivo despacho de importação, mediante o cumprimento das formalidades exigíveis e o pagamento dos tributos incidentes na importação, acrescidos de juros e de multa de mora, e das despesas decorrentes da permanência da mercadoria em recinto alfandegado (Lei nº 9.779, de 1999, art. 18, caput).
+
+> [!tip]- Lupa: quando começa, até quando dá e o que está fora
+> **A ideia em uma frase:** o despacho começa no **registro** da declaração; se ninguém registrar no prazo, a mercadoria vira **abandonada**, e o importador só se salva enquanto o perdimento não for aplicado.
+> **Passo a passo:** (1) onde a mercadoria está? Zona primária → 90 dias da descarga; zona secundária → 75 de permanência + 45; bagagem → 45 da chegada. (2) Venceu? Abandono (art. 642). (3) Perdimento ainda não aplicado? Pode despachar pagando tributos + juros + multa de mora + armazenagem (art. 643).
+> **Na prova:** "toda mercadoria, **sujeita ou não ao II**, passa por despacho"; "mala diplomática é dispensada"; "o despacho se inicia na data do registro".
+> **O erro clássico:** dizer que a bagagem do diplomata é dispensada de despacho (é a **mala** que é); que o despacho sempre se processa com DI ou DUIMP (há a **DSI**, p. 8); ou que o drawback é despachado para admissão (é para **consumo**).
+> **Exemplo ilustrativo (sem lastro):** contêiner descarregado em Santos em 1º/3 → a DUIMP precisa ser registrada até 30/5; sem registro, abandono e processo de perdimento.
+
+> [!info]- Ponte
+> - [[#II: fato gerador e seu momento]]: o registro da declaração como fato gerador do II.
+> - [[#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]]: o registro tira a espontaneidade até o desembaraço.
+> - [[#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]]: os recintos de zona primária e secundária dos prazos.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q70 (gab. A · oficial)
+> **Trecho usado:** "Toda mercadoria procedente do exterior, importada a título definitivo ou não, sujeita ou não ao pagamento do imposto de importação, deverá ser submetida a despacho de importação"
+> **Como cobrou:** literalidade — princípio da universalidade do despacho aduaneiro de importação (RA art. 543)
+> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q70]]
+
+### Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Licenciamento** pelo SISCOMEX, na forma da legislação específica; os órgãos anuentes também se manifestam por ele (art. 550). É **controle administrativo**, anterior ao despacho (p. 12).
+  - Segundo o PDF (Portaria SECEX 249/2023, arts. 20 e 21): a <mark>regra é a importação dispensada de licenciamento</mark>; há licenciamento **automático** (ex.: drawback) e **não automático** (cotas, exame de similaridade, material usado, restrições do Conselho de Segurança da ONU). Na DI o licenciamento é a **LI**; na DUIMP, o **LPCO** (p. 12-13).
+- **Declaração de importação:** <mark>documento base do despacho</mark> (art. 551). Contém a identificação do **importador** e a identificação, **classificação, valor aduaneiro e origem** da mercadoria (§ 1º); a RFB pode exigir outras informações e criar tipos de declaração (§ 2º). A **retificação** é feita pelo importador ou pela autoridade (art. 552).
+- **Instrução** (art. 553): (I) via original do **conhecimento de carga**; (II) via original da **fatura comercial, assinada pelo exportador**; (III) comprovante de pagamento dos tributos, **se exigível**; outros documentos por acordo internacional, lei, regulamento ou ato normativo (§ único), como o certificado de origem do Mercosul (p. 12).
+- **Conhecimento de carga:** prova de <mark>posse ou propriedade</mark> da mercadoria (art. 554); <mark>a cada conhecimento, uma única declaração</mark>, salvo exceções da RFB (art. 555).
+- **Fatura comercial** (art. 557), com a tríade que a banca troca:
+  - **país de origem**: onde foi produzida ou onde houve a **última transformação substancial**;
+  - **país de aquisição**: de onde foi **comprada** para vir ao Brasil, qualquer que seja a origem;
+  - **país de procedência**: onde a mercadoria **estava** no momento da aquisição.
+  - Emendas, ressalvas ou entrelinhas valem se <mark>autenticadas pelo exportador</mark> (§ único). A primeira via é sempre a original, por qualquer processo (art. 559).
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">O conhecimento de carga aéreo equipara-se à fatura</mark> se trouxer quantidade, espécie e valor (art. 560). O **visto consular** só é exigido por ato da RFB a pedido da CAMEX (art. 561).
+- **Origem favorecida:** comprovada por qualquer meio idôneo, conforme o acordo internacional (art. 563).
+
+> [!quote]- Texto literal: RA, arts. 550, 551, 553 a 555, 557, 560, 561 e 563 (Planalto)
+> Art. 550. A importação de mercadoria está sujeita, na forma da legislação específica, a licenciamento, por meio do SISCOMEX.
+>
+> § 1º A manifestação de outros órgãos, a cujo controle a mercadoria importada estiver sujeita, também ocorrerá por meio do SISCOMEX.
+>
+> (...)
+>
+> Art. 551. A declaração de importação é o documento base do despacho de importação (Decreto-Lei nº 37, de 1966, art. 44, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> § 1º A declaração de importação deverá conter:
+>
+> I - a identificação do importador; e
+>
+> II - a identificação, a classificação, o valor aduaneiro e a origem da mercadoria.
+>
+> § 2º A Secretaria da Receita Federal do Brasil poderá:
+>
+> I - exigir, na declaração de importação, outras informações, inclusive as destinadas a estatísticas de comércio exterior; e
+>
+> II - estabelecer diferentes tipos de apresentação da declaração de importação, apropriados à natureza dos despachos, ou a situações específicas em relação à mercadoria ou a seu tratamento tributário.
+>
+> (...)
+>
+> Art. 553. A declaração de importação será obrigatoriamente instruída com (Decreto-Lei nº 37, de 1966, art. 46, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º): (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - a via original do conhecimento de carga ou documento de efeito equivalente;
+>
+> II - a via original da fatura comercial, assinada pelo exportador; e (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III - o comprovante de pagamento dos tributos, se exigível. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Parágrafo único. Poderão ser exigidos outros documentos instrutivos da declaração aduaneira em decorrência de acordos internacionais ou por força de lei, de regulamento ou de outro ato normativo. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 554. O conhecimento de carga original, ou documento de efeito equivalente, constitui prova de posse ou de propriedade da mercadoria (Decreto-Lei nº 37, de 1966, art. 46, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> Parágrafo único. A Secretaria da Receita Federal do Brasil poderá dispor sobre hipóteses de não-exigência do conhecimento de carga para instrução da declaração de importação.
+>
+> Art. 555. A cada conhecimento de carga deverá corresponder uma única declaração de importação, salvo exceções estabelecidas pela Secretaria da Receita Federal do Brasil.
+>
+> (...)
+>
+> Art. 557. A fatura comercial deverá conter as seguintes indicações:
+>
+> VIII - país de origem, como tal entendido aquele onde houver sido produzida a mercadoria ou onde tiver ocorrido a última transformação substancial;
+>
+> IX - país de aquisição, assim considerado aquele do qual a mercadoria foi adquirida para ser exportada para o Brasil, independentemente do país de origem da mercadoria ou de seus insumos;
+>
+> X - país de procedência, assim considerado aquele onde se encontrava a mercadoria no momento de sua aquisição;
+>
+> Parágrafo único. As emendas, ressalvas ou entrelinhas feitas na fatura deverão ser autenticadas pelo exportador.
+>
+> (...)
+>
+> Art. 560. Equipara-se à fatura comercial, para todos os efeitos, o conhecimento de carga aéreo, desde que nele constem as indicações de quantidade, espécie e valor das mercadorias que lhe correspondam (Decreto-Lei nº 37, de 1966, art. 46, § 1º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> Art. 561. Poderá ser estabelecida, por ato normativo da Secretaria da Receita Federal do Brasil, à vista de solicitação da Câmara de Comércio Exterior, a exigência de visto consular em fatura comercial (Decreto-Lei nº 37, de 1966, art. 46, § 2º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> Parágrafo único. O visto a que se refere o caput poderá ser substituído por declaração de órgão público ou de entidade representativa de exportadores, no país de procedência ou na comunidade econômica a que pertencerem.
+>
+> (...)
+>
+> Art. 563. No caso de mercadoria que goze de tratamento tributário favorecido em razão de sua origem, a comprovação desta será feita por qualquer meio julgado idôneo, em conformidade com o estabelecido no correspondente acordo internacional, atendido o disposto no art. 117.
+
+> [!info]- Ponte
+> - [[#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]]: o conhecimento de carga no controle do veículo.
+> - [[#II: imunidades e exame de similaridade]]: o exame de similaridade que leva ao licenciamento não automático.
+
+### Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Finalidade:** <mark>identificar o importador</mark>, verificar a mercadoria e a correção das informações sobre **natureza, classificação fiscal, quantificação e valor**, e confirmar o cumprimento das obrigações fiscais e outras (art. 564). A conferência é **uma etapa** do despacho, não o despacho inteiro (p. 18).
+- **Canais de seleção** definem o tipo e a amplitude do controle (art. 564, § único). Segundo o PDF (p. 16-17):
+
+| Canal | O que se faz |
+| --- | --- |
+| **Verde** | desembaraço automático, sem exame documental nem físico |
+| **Amarelo** | só exame **documental** |
+| **Vermelho** | exame documental + **verificação física** |
+| **Cinza** | documental + física + <mark>apuração de elementos indiciários de fraude</mark> |
+
+  - A seleção sai do **gerenciamento de riscos** (regularidade fiscal, habitualidade, natureza, volume e valor, origem, procedência, capacidade do importador, histórico), não é aleatória nem discricionária. Na **DUIMP** há **duas** parametrizações (riscos aduaneiros, com 4 canais, e riscos administrativos dos anuentes, com 3) e vale o canal de <mark>maior amplitude</mark>. Mesmo no verde, o chefe da unidade pode mandar conferir se souber de indício (segundo o PDF, p. 17).
+  - O prazo para apurar indícios de fraude no curso da conferência, em qualquer canal, é de **16 dias** da distribuição da declaração ao AFRFB (segundo o PDF, p. 20).
+- **Onde:** zona primária ou secundária (art. 565). Na secundária: recinto alfandegado; **estabelecimento do importador** (em ato de fiscalização ou para completar a conferência iniciada na primária); ou, excepcionalmente, outro local com anuência prévia (§ 1º).
+- **Verificação física:** feita pelo <mark>Auditor-Fiscal</mark> ou, **sob a supervisão dele, pelo Analista-Tributário**, na presença do viajante, do importador ou de representantes (art. 566). Em recinto alfandegado basta a presença do **depositário**; com mercadoria sob responsabilidade do transportador, a do **transportador**, que passam a representar o importador (§§ 1º a 3º). Admite **seleção e amostragem** (art. 568) e **perícia** (art. 569). É agendada, e o importador pode acompanhar de forma remota (segundo o PDF, p. 19).
+- **Bagagem diplomática e consular** (missões permanentes): <mark style="background:rgba(255,0,0,0.25)">não está sujeita a verificação, salvo fundadas razões</mark> de que contenha bens para uso diverso das Convenções de Viena ou de importação proibida; aí a verificação é feita na presença do interessado ou de representante autorizado (art. 567) (p. 22-23).
+
+> [!quote]- Texto literal: RA, arts. 564 a 569 (Planalto)
+> Art. 564. A conferência aduaneira na importação tem por finalidade identificar o importador, verificar a mercadoria e a correção das informações relativas a sua natureza, classificação fiscal, quantificação e valor, e confirmar o cumprimento de todas as obrigações, fiscais e outras, exigíveis em razão da importação.
+>
+> Parágrafo único. A fim de determinar o tipo e a amplitude do controle a ser efetuado na conferência aduaneira, serão adotados canais de seleção (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigos 64 e 65, aprovada pela Decisão do Conselho do Mercado Comum - CMC n 50, aprovada no âmbito do Mercosul, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 565. A conferência aduaneira poderá ser realizada na zona primária ou na zona secundária (Decreto-Lei nº 37, de 1966, art. 49, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> § 1º A conferência aduaneira, quando realizada na zona secundária, poderá ser feita:
+>
+> I - em recintos alfandegados;
+>
+> II - no estabelecimento do importador:
+>
+> a) em ato de fiscalização; ou
+>
+> b) como complementação da iniciada na zona primária; ou
+>
+> III - excepcionalmente, em outros locais, mediante prévia anuência da autoridade aduaneira.
+>
+> § 2º A Secretaria da Receita Federal do Brasil estabelecerá termos e condições para a realização da conferência aduaneira em recinto não-alfandegado de zona secundária, na forma do inciso III do § 1º.
+>
+> Art. 566. A verificação da mercadoria, no curso da conferência aduaneira ou em outra ocasião, será realizada por Auditor-Fiscal da Receita Federal do Brasil, ou sob a sua supervisão, por Analista-Tributário, na presença do viajante, do importador ou de seus representantes (Decreto-Lei nº 37, de 1966, art. 50, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 1º Na hipótese de mercadoria depositada em recinto alfandegado, a verificação poderá ser realizada na presença do depositário ou de seus prepostos, dispensada a exigência da presença do importador (Decreto-Lei nº 37, de 1966, art. 50, § 1º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> § 2º A verificação de bagagem ou de outra mercadoria que esteja sob a responsabilidade do transportador poderá ser realizada na presença deste ou de seus prepostos, dispensada a exigência da presença do viajante ou do importador (Decreto-Lei nº 37, de 1966, art. 50, § 2º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> § 3º Nas hipóteses dos §§ 1º e 2o, o depositário e o transportador, ou seus prepostos, representam o viajante ou o importador, para efeitos de identificação, quantificação e descrição da mercadoria verificada (Decreto-Lei nº 37, de 1966, art. 50, § 3º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> Art. 567. A bagagem dos integrantes de missões diplomáticas e de repartições consulares de caráter permanente não está sujeita a verificação, salvo se existirem fundadas razões para se supor que contenha bens (Convenção de Viena sobre Relações Diplomáticas, Artigo 36, parágrafo 2, promulgada pelo Decreto nº 56.435, de 1965, e Convenção de Viena sobre Relações Consulares, Artigo 50, parágrafo 3, promulgada pelo Decreto nº 61.078, de 1967):
+>
+> I - destinados a uso diverso do previsto nas respectivas Convenções de Viena sobre Relações Diplomáticas e Consulares; ou
+>
+> II - de importação proibida.
+>
+> Parágrafo único. A verificação da bagagem, havendo as fundadas razões a que se refere o caput, deverá ser realizada na presença do interessado ou de seu representante formalmente autorizado.
+>
+> Art. 568. Na verificação da mercadoria, poderão ser adotados critérios de seleção e amostragem, conforme o estabelecido em ato normativo da Secretaria da Receita Federal do Brasil (Decreto-Lei nº 37, de 1966, art. 50, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Art. 569. Na quantificação ou identificação da mercadoria, a fiscalização aduaneira poderá solicitar perícia, observado o disposto no art. 813 e na legislação específica.
+
+> [!tip]- Lupa: os quatro canais e quem verifica
+> **A ideia em uma frase:** cada canal acrescenta uma camada: verde nada, amarelo papel, vermelho papel + mercadoria, cinza papel + mercadoria + investigação de fraude.
+> **Passo a passo:** (1) a banca descreveu só exame de documentos? amarelo. (2) Falou em verificação física sem fraude? vermelho. (3) Falou em indícios de fraude (subfaturamento, falsa origem)? cinza. (4) Quem verifica? AFRFB, ou ATRFB **sob supervisão** do AFRFB; o depositário pode substituir o importador na presença.
+> **Na prova:** item do AFRFB 2014 adaptado: "no canal cinza, será realizado o exame documental, a verificação da mercadoria e a apuração de elementos indiciários de fraude" = **certo** (p. 40).
+> **O erro clássico:** dizer que o canal verde impede qualquer conferência (o chefe pode mandar conferir), que o Analista verifica sozinho, ou que a mala diplomática pode ser verificada com fundadas razões (isso é a **bagagem**; a mala é inviolável).
+
+> [!info]- Ponte
+> - [[#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]]: os poderes da fiscalização que apoiam a conferência.
+
+### Interrupção do despacho e exigência fiscal (RA, art. 570; Tema 1.042 do STF)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Interrupção:** constatada na conferência ocorrência que impeça o prosseguimento, o despacho é <mark>interrompido depois do registro da exigência</mark> pelo AFRFB responsável (art. 570), formalizada no SISCOMEX (p. 20).
+  - Exemplos do § 1º: não apresentar documento **indispensável**; o importador **não comparecer** à verificação quando sua presença for obrigatória.
+  - **Extravio ou avaria:** a autoridade pode deixar o despacho seguir, se não houver inconveniente (§ 1º-A).
+  - Depósito, ônus financeiro ou cambial: o despacho fica interrompido até a satisfação (§ 4º).
+- **Exigência de crédito tributário** (ou de direito antidumping ou compensatório): o importador pode <mark>pagar independentemente de processo</mark> (§ 2º). Se manifestar **inconformidade**, o AFRFB faz o **lançamento** pelo Decreto 70.235/1972 (§ 3º), e o importador discute no PAF.
+- ⚠️ **Súmula 323 do STF × despacho:** a súmula proíbe apreender mercadoria como meio de cobrar tributo, mas o STF entendeu que ela <mark style="background:rgba(255,0,0,0.25)">não se aplica à retenção no despacho aduaneiro</mark> (RE 1.005.563/PR). Tese do **Tema 1.042** (RE 1.090.591/SC): "É constitucional vincular o despacho aduaneiro ao recolhimento de diferença tributária apurada mediante arbitramento da autoridade fiscal" (segundo o PDF, p. 21-22). A SV 48 vai na mesma linha: o ICMS é cobrado no desembaraço.
+- Interrupção por **60 dias** por ação ou omissão do importador = mercadoria **abandonada** (art. 642, § 1º, II).
+
+> [!quote]- Texto literal: RA, art. 570 (Planalto)
+> Art. 570. Constatada, durante a conferência aduaneira, ocorrência que impeça o prosseguimento do despacho, este terá seu curso interrompido após o registro da exigência correspondente, pelo Auditor-Fiscal da Receita Federal do Brasil responsável.
+>
+> § 1º Caracterizam a interrupção do curso do despacho, entre outras ocorrências:
+>
+> I - a não-apresentação de documentos exigidos pela autoridade aduaneira, desde que indispensáveis ao prosseguimento do despacho; e
+>
+> II - o não-comparecimento do importador para assistir à verificação da mercadoria, quando sua presença for obrigatória.
+>
+> § 1-A. Quando for constatado extravio ou avaria, a autoridade aduaneira poderá, não havendo inconveniente, permitir o prosseguimento do despacho da mercadoria avariada ou da partida com extravio, observado o disposto nos arts. 89 e 660. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º Na hipótese de a exigência referir-se a crédito tributário ou a direito antidumping ou compensatório, o importador poderá efetuar o pagamento correspondente, independente de processo. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 3º Havendo manifestação de inconformidade, por parte do importador, em relação à exigência de que trata o § 2º, o Auditor-Fiscal da Receita Federal do Brasil deverá efetuar o respectivo lançamento, na forma prevista no Decreto nº 70.235, de 6 de março de 1972.
+>
+> § 4º Quando exigível o depósito ou o pagamento de quaisquer ônus financeiros ou cambiais ou o cumprimento de obrigações semelhantes, o despacho será interrompido até a satisfação da exigência.
+
+> [!tip]- Lupa: a mercadoria fica presa até pagar?
+> **A ideia em uma frase:** no despacho, sim: a mercadoria só é desembaraçada depois de atendida a exigência de crédito (ou com garantia, se o Ministro autorizar), e o STF diz que isso não é a apreensão coercitiva da Súmula 323.
+> **Passo a passo:** (1) a fiscalização registra a exigência → despacho interrompido. (2) O importador concorda → paga sem processo e o despacho segue. (3) Discorda → o AFRFB lança (auto de infração, Decreto 70.235) e a mercadoria só sai com garantia nas hipóteses autorizadas (art. 571, § 1º, I). (4) Fica parado 60 dias por culpa do importador → abandono.
+> **Na prova:** a FGV gosta de testar súmula × tese. "A retenção da mercadoria até o pagamento da diferença arbitrada viola a Súmula 323" = **errado** (Tema 1.042).
+> **O erro clássico:** achar que a inconformidade do importador obriga a liberar a mercadoria, ou que o pagamento da diferença depende de processo administrativo.
+
+> [!info]- Ponte
+> - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: o lançamento e a impugnação depois da inconformidade.
+
+### Desembaraço, entrega da mercadoria e cancelamento da declaração (RA, arts. 571 a 577)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Desembaraço aduaneiro na importação:** o <mark>ato pelo qual é registrada a conclusão da conferência</mark> (art. 571); é o ato final do despacho, depois do qual sai eletronicamente o comprovante de importação (§ 2º) (p. 23). É o **fato gerador do IPI** na importação.
+- **Não será desembaraçada** a mercadoria (art. 571, § 1º):
+  - com **exigência de crédito tributário pendente**, salvo hipóteses autorizadas pelo **Ministro da Fazenda**, mediante **garantia**;
+  - sem os documentos do art. 553 (conhecimento, fatura, comprovante dos tributos).
+- **Outros condicionantes do desembaraço:**
+  - **controle especial, depósito ou ônus financeiro ou cambial**: cumprir antes (art. 572);
+  - **apreensão anulada** por decisão judicial **não transitada em julgado**: garantia (depósito ou fiança) das multas e despesas cambiais, além do pagamento dos tributos (art. 573);
+  - **AFRMM:** informação do pagamento ou da isenção (art. 575).
+- **Mercadoria nociva** à saúde, ao meio ambiente ou à segurança, ou que descumpra controle sanitário, fito ou zoossanitário (mesmo por avaria): <mark>não é desembaraçada</mark>; tem de ser **devolvida ao exterior** ou, se a lei permitir, **destruída**, às expensas do obrigado (art. 574), mesmo sem declaração registrada (§ 2º). Quem é obrigado, nesta ordem (§ 3º):
+  1. o **importador**;
+  2. o **transportador**, se o importador não for identificado;
+  3. o **depositário**, se os dois não cumprirem em **30 dias** da determinação.
+- **Entrega ao importador:** depois do desembaraço, <mark>mediante comprovação do pagamento do ICMS</mark>, salvo disposição em contrário; vale também na entrega antes do desembaraço (art. 576).
+- Segundo o PDF (IN, p. 23-24):
+  - **entrega antes de concluída a conferência**, a pedido do importador e com autorização do responsável pelo despacho, quando manter a carga no recinto for inviável (falta de estrutura, montagem complexa etc.); pode ser condicionada a documentos, verificação, amostras e ao compromisso de não usar a mercadoria até o desembaraço, e é **negada ao inadimplente**;
+  - quando a conferência depende **só de análise laboratorial**, pode haver desembaraço com Termo de Entrega e revisão interna, salvo indício de mercadoria proibida ou de licenciamento novo.
+- **Cancelamento** da declaração registrada: de ofício ou a pedido, nas condições da RFB (art. 577). ⚠️ <mark style="background:rgba(255,0,0,0.25)">Não exime o importador da responsabilidade por infrações</mark> (§ único).
+
+> [!quote]- Texto literal: RA, arts. 571 a 577 (Planalto)
+> Art. 571. Desembaraço aduaneiro na importação é o ato pelo qual é registrada a conclusão da conferência aduaneira (Decreto-Lei nº 37, de 1966, art. 51, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> § 1º Não será desembaraçada a mercadoria: (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - cuja exigência de crédito tributário no curso da conferência aduaneira esteja pendente de atendimento, salvo nas hipóteses autorizadas pelo Ministro de Estado da Fazenda, mediante a prestação de garantia (Decreto-Lei nº 37, de 1966, art. 51, § 1º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º; e Decreto-Lei nº 1.455, de 1976, art. 39); e (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> II - enquanto não apresentados os documentos referidos nos incisos I a III do caput do art. 553. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 2º Após o desembaraço aduaneiro de mercadoria cuja declaração tenha sido registrada no SISCOMEX, será emitido eletronicamente o documento comprobatório da importação.
+>
+> Art. 572. Quando se tratar de mercadoria sujeita a controle especial, a depósito ou a pagamento de qualquer ônus financeiro ou cambial, o desembaraço aduaneiro dependerá do prévio cumprimento dessas exigências (Decreto-Lei nº 37, de 1966, arts. 47 e 48, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> Art. 573. O eventual desembaraço de mercadoria objeto de apreensão anulada por decisão judicial não transitada em julgado dependerá, sempre, da prestação prévia de garantia, na forma de depósito ou fiança idônea, do valor das multas e das despesas de regularização cambial emitidas pela autoridade aduaneira, além do pagamento dos tributos devidos (Decreto-Lei nº 37, de 1966, art. 165, caput).
+>
+> Art. 574. Não serão desembaraçadas mercadorias que sejam consideradas, pelos órgãos competentes, nocivas à saúde, ao meio ambiente ou à segurança pública, ou que descumpram controles sanitários, fitossanitários ou zoossanitários, ainda que em decorrência de avaria, devendo tais mercadorias ser obrigatoriamente devolvidas ao exterior ou, caso a legislação permita, destruídas, sob controle aduaneiro, às expensas do obrigado. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 1º O descumprimento da obrigação de que trata o caput será punido com a sanção administrativa de suspensão que trata a alínea “f” do inciso II do caput do art. 735. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º A obrigação de devolver ou destruir, nos termos deste artigo, aplica-se também a mercadorias para as quais não tenha havido registro de declaração de importação. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 3º A obrigação a que se refere o caput é do: (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> I - importador; (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - transportador, se não identificado o importador; ou (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> III - depositário, se o transportador ou o importador não cumprir a obrigação no prazo de trinta dias da determinação efetuada pela autoridade aduaneira. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 4º Os procedimentos referidos neste artigo não prejudicam a aplicação do disposto no art. 636-A. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> (...)
+>
+> Art. 575. O desembaraço aduaneiro fica condicionado ainda à informação do pagamento do adicional ao frete para renovação da marinha mercante, ou de sua isenção, pelo Ministério dos Transportes (Lei nº 10.893, de 2004, art. 12, caput, com a redação dada pela Lei nº 11.434, de 2006, art. 3º).
+>
+> (...)
+>
+> Art. 576. Após o desembaraço aduaneiro, será autorizada a entrega da mercadoria ao importador, mediante a comprovação do pagamento do ICMS, salvo disposição em contrário (Decreto-Lei nº 37, de 1966, art. 51, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º; e Lei Complementar nº 87, de 1996, art. 12, inciso IX, com a redação dada pela Lei Complementar nº 114, de 16 de dezembro de 2002, art. 1º, e § 2º).
+>
+> § 1º Deverá ainda ser comprovado o pagamento a que se refere o caput, na hipótese de entrega de mercadoria antes do desembaraço aduaneiro, salvo disposição em contrário (Lei Complementar nº 87, de 1996, art. 12, § 3º, com a redação dada pela Lei Complementar nº 114, de 2002, art. 1º).
+>
+> § 2º A comprovação referida neste artigo poderá ser efetuada eletronicamente.
+>
+> Art. 577. A autoridade aduaneira poderá cancelar declaração de importação já registrada, de ofício ou a pedido do importador, observadas as condições estabelecidas em ato normativo da Secretaria da Receita Federal do Brasil (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigo 32, item 1, aprovada pela Decisão CMC nº 50, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Parágrafo único. O cancelamento da declaração não exime o importador da responsabilidade por eventuais infrações (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigo 32, item 2, aprovada pela Decisão CMC nº 50, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
+
+> [!tip]- Lupa: desembaraço × entrega
+> **A ideia em uma frase:** desembaraçar é **registrar o fim da conferência**; entregar é **soltar a mercadoria** ao importador, o que ainda depende do ICMS (e do AFRMM).
+> **Passo a passo:** (1) conferência terminou sem pendência? → desembaraço. (2) Há crédito exigido sem pagamento? → só com garantia, se o Ministro autorizar. (3) Desembaraçou → entrega com prova do ICMS. (4) Mercadoria nociva → nunca desembaraça: devolve ou destrói (importador → transportador → depositário).
+> **Na prova:** itens inéditos e da ESAF: "desembaraço aduaneiro na importação é o ato pelo qual é registrada a conclusão da conferência aduaneira" = **certo**; "o cancelamento da declaração exime o importador da responsabilidade por infrações" = **errado** (p. 40-41).
+> **O erro clássico:** confundir o desembaraço (fato gerador do IPI) com o registro da declaração (fato gerador do II), ou pôr o depositário como primeiro obrigado a devolver a mercadoria nociva.
+
+> [!info]- Ponte
+> - [[#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: o desembaraço como fato gerador do IPI.
+> - [[#AFRMM: natureza, fato gerador, alíquotas e contribuinte (Lei 10.893/2004, arts. 3º a 11)]]: a informação do pagamento do AFRMM exigida para desembaraçar.
+
+### Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- A RFB pode criar <mark>procedimentos simplificados</mark> de despacho, que podem ser **suspensos ou extintos por conveniência administrativa** (art. 578, § 1º); quem descumpre as regras sofre as sanções administrativas do art. 735 (§ 2º).
+- **Por ato normativo, a RFB pode autorizar** (art. 579):
+  - o **início do despacho antes da chegada** da mercadoria;
+  - a **entrega antes de iniciado o despacho**;
+  - **faixas** de procedimento, com entrega antes da conferência, com conferência parcial ou só depois de conferida toda a carga.
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">As facilidades dos incisos I e II não são concedidas a inadimplente</mark> em casos anteriores (§ único).
+- **Pesquisa científica e inovação:** importação e desembaraço com tratamento **prioritário** e procedimento simplificado, <mark>equivalente ao das mercadorias perecíveis</mark> (art. 579-A, § 1º); a fiscalização da isenção é feita de preferência **pós-despacho** (§ 3º).
+- **Espécies de declaração** (segundo o PDF, p. 24-27):
+  - **DSI eletrônica** (IN SRF 611/2006, art. 3º): pessoa física sem destinação comercial ou pessoa jurídica até <mark>US$ 3.000</mark>; doação de governo ou organismo estrangeiro a órgão público ou instituição de assistência social; admissão temporária; retorno de mercadoria exportada (consignação não vendida, defeito, mudança de norma no país importador, guerra ou calamidade); remessa postal e encomenda aérea expressa até US$ 3.000; bagagem desacompanhada; internação da ZFM até US$ 3.000 ou por pessoa física sem fim comercial; **CNPq** e pesquisadores credenciados até <mark>US$ 10.000</mark>; doação para calamidade pública.
+  - **DSI formulário** (fora do SISCOMEX, art. 4º da IN 611): amostras sem valor comercial; pessoa física sem fim comercial até US$ 500; órgãos e tecidos para transplante; animais domésticos; medicamentos com receita.
+  - **DIR** (Sistema REMESSA, remessa expressa) e **NTS** (remessa postal até US$ 500).
+- **Operador Econômico Autorizado (OEA)** (segundo o PDF, IN RFB 2.318/2026, p. 27-29):
+  - É o interveniente certificado pela RFB. A adesão é <mark>voluntária</mark> e podem aderir importador, exportador, transportador, agente de carga, agência marítima, depositário e outros.
+  - **Modalidades:** **OEA-Segurança** (segurança da cadeia de suprimentos) e **OEA-Conformidade** (obrigações tributárias e aduaneiras), esta com três níveis (Essencial, Qualificado e Referência).
+  - **Benefícios do OEA-S**, por exemplo: menos seleção da exportação para conferência; trânsito aduaneiro **sem garantia** para o transportador OEA; fruição dos ARM (acordos de reconhecimento mútuo entre aduanas).
+  - **Certificação:** <mark>em caráter precário</mark> (revogável a qualquer tempo), por prazo **indeterminado**, por Ato Declaratório Executivo do AFRFB.
+- **OEA na LC 225/2026 (arts. 33 a 39, vigentes desde a publicação; Planalto):** o programa passou a ter base em **lei complementar**; a IN RFB 2.318/2026 detalha critérios e modalidades (art. 37, I).
+  - **Critérios** (art. 33, parágrafo único): histórico de cumprimento da legislação aduaneira, gestão de registros, solvência financeira e regularidade fiscal, segurança da cadeia de suprimentos e gestão de riscos de conformidade. <mark style="background:rgba(255,0,0,0.25)">Devedor contumaz não pode aderir</mark> (inciso VI) e, se virar contumaz, <mark>deve ser excluído</mark> (art. 36, § 9º).
+  - **Adesão** (art. 34): voluntária, por autorização, <mark>em caráter precário e por prazo indeterminado</mark>, o mesmo que o PDF já dizia.
+  - **Medidas de facilitação previstas em lei** (art. 37, § 1º): menor índice de verificação no despacho; liberação mais célere; <mark>pagamento diferido</mark> dos tributos da importação.
+  - **Pagamento diferido** (art. 38): II, IPI-importação, PIS/Pasep-Importação, Cofins-Importação, Cide-Combustíveis e Taxa Siscomex, pagos <mark>até o 20º dia do mês subsequente ao do registro da declaração de importação</mark> (ou no dia útil imediatamente posterior) (§ 2º). A RFB **pode estender** ao AFRMM, à taxa do AFRMM e aos direitos *antidumping*, medidas compensatórias e salvaguardas (§ 1º). Sem pagamento no prazo, fica vedado o diferimento para todas as declarações até a regularização (§ 3º).
+  - **Monitoramento e exclusão** (arts. 35 e 36): ações corretivas com prazo máximo de <mark>60 dias</mark>; não atendidas, abre-se processo de exclusão, e <mark>desde a ciência</mark> a empresa não usa mais as facilidades (§ 3º). Ciência presumida em 15 dias da entrega da comunicação eletrônica; impugnação em <mark>30 dias</mark> (sem ela, revelia e exclusão); recurso da decisão de 1ª instância em <mark>20 dias, sem efeito suspensivo</mark>; regularizando-se antes da ciência da decisão do recurso, o processo é arquivado por perda de objeto. A exclusão pode ser de ofício ou a pedido (§ 10).
+  - **Estímulo à conformidade** (art. 39): pedidos de esclarecimento e comunicação de indícios para **autorregularização**, que <mark>não inicia procedimento fiscal nem tira a espontaneidade</mark>; vedada se houver intuito doloso.
+
+> [!quote]- Texto literal: RA, arts. 578, 579 e 579-A (Planalto)
+> Art. 578. A Secretaria da Receita Federal do Brasil poderá estabelecer procedimentos para simplificação do despacho de importação (Decreto-Lei nº 37, de 1966, art. 52, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
+>
+> § 1º Os procedimentos de que trata o caput poderão ser suspensos ou extintos, por conveniência administrativa (Decreto-Lei nº 37, de 1966, art. 52, parágrafo único, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º):
+>
+> § 2º Na hipótese de inobservância das regras estabelecidas para os procedimentos de que trata o caput, aplica-se o disposto no art. 735 (Decreto-Lei nº 37, de 1966, art. 52, parágrafo único, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º; e Lei nº 10.833, de 2003, art. 76).
+>
+> Art. 579. A Secretaria da Receita Federal do Brasil poderá, em ato normativo, autorizar:
+>
+> I - o início do despacho aduaneiro antes da chegada da mercadoria;
+>
+> II - a entrega da mercadoria antes de iniciado o despacho; e
+>
+> III - a adoção de faixas diferenciadas de procedimentos, em que a mercadoria possa ser entregue (Decreto-Lei nº 37, de 1966, art. 51, § 2º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º):
+>
+> a) antes da conferência aduaneira;
+>
+> b) mediante conferência aduaneira feita parcialmente; ou
+>
+> c) somente depois de concluída a conferência aduaneira de toda a carga.
+>
+> Parágrafo único. As facilidades previstas nos incisos I e II não serão concedidas a pessoa inadimplente em relação a casos anteriores.
+>
+> Art. 579-A Os processos de importação e de desembaraço aduaneiro de bens, insumos, reagentes, peças e componentes utilizados em pesquisa científica e tecnológica ou em projetos de inovação terão tratamento prioritário e procedimentos simplificados, conforme disciplinado em ato da Secretaria da Receita Federal do Brasil do Ministério da Fazenda e observado o disposto no art. 1º da Lei nº 8.010, de 29 de março de 1990, e nas alíneas “e” a “g” do inciso I do caput do art. 2º da Lei nº 8.032, de 12 de abril de 1990. (Incluído pelo Decreto nº 9.283, de 2018)
+>
+> § 1º Os processos de importação e desembaraço aduaneiro de que trata o caput terão tratamento equivalente àquele previsto para mercadorias perecíveis. (Incluído pelo Decreto nº 9.283, de 2018)
+>
+> § 2º Os órgãos da administração pública federal intervenientes na importação adotarão procedimentos de gestão de riscos com a participação das instituições de pesquisa científica e tecnológica, de modo a minimizar os controles durante os processos de importação e despacho aduaneiro, inclusive para os importadores pessoas físicas. (Incluído pelo Decreto nº 9.283, de 2018)
+>
+> § 3º A fiscalização de condição de isenção tributária reconhecida na forma estabelecida no § 2º do art. 1º da Lei nº 8.010, de 1990, será efetuada prioritariamente em controle pós-despacho aduaneiro. (Incluído pelo Decreto nº 9.283, de 2018)
+
+> [!tip]- Lupa: qual declaração usar
+> **A ideia em uma frase:** a DI ou a DUIMP é a regra; a DSI é a via simplificada para operações pequenas ou especiais, e algumas remessas nem passam pelo SISCOMEX.
+> **Passo a passo:** (1) valor até US$ 3.000 ou caso da lista do art. 3º da IN 611? → DSI eletrônica. (2) Amostra sem valor, até US$ 500 de pessoa física, órgão para transplante, animal doméstico, remédio com receita? → DSI formulário. (3) Remessa expressa → DIR; remessa postal até US$ 500 → NTS. (4) CNPq e pesquisador credenciado: o teto sobe a US$ 10.000.
+> **Na prova:** "o despacho de importação sempre se processa com DI ou DUIMP" = **errado** (p. 8). "A certificação OEA tem prazo de validade determinado" = **errado** (é indeterminado e precária).
+> **O erro clássico:** dar a entrega antes do despacho a quem está inadimplente, ou achar que o OEA é obrigatório para operar no comércio exterior.
+
+> [!tip]- Lupa: o OEA depois da LC 225/2026
+> **A ideia:** nada do que o PDF ensinava caiu (voluntário, precário, prazo indeterminado); a LC 225 subiu o programa para lei complementar e acrescentou a vedação do devedor contumaz e o pagamento diferido.
+>
+> **O passo a passo:** (1) quem é devedor contumaz não entra, e quem vira contumaz sai; (2) o diferimento vai até o **20º dia do mês seguinte ao registro da DI**; (3) na exclusão, as facilidades acabam **já na ciência** da abertura do processo; (4) impugnação 30 dias, recurso 20 dias, sem efeito suspensivo.
+>
+> **O erro clássico:** dar efeito suspensivo ao recurso contra a exclusão; contar o diferimento a partir do desembaraço; dizer que o AFRMM e o *antidumping* são diferidos por lei (a lei só **autoriza** a RFB a estender).
+
+> [!info]- Ponte
+> - [[#II: regimes de tributação simplificada, especial e unificada]]: os regimes de tributação de remessa e bagagem que andam com a DSI e a NTS.
+> - [[#Trânsito aduaneiro: despacho, garantia, responsabilidade e conclusão (RA, arts. 325 a 345)]]: a dispensa de garantia do transportador OEA.
+> - [[P2 - Direito Tributário#Código de Defesa do Contribuinte: programas Confia, Sintonia e OEA (LC 225/2026, arts. 18 a 39)]]: o texto literal dos arts. 33, 36 e 38 e o confronto Confia × Sintonia × OEA.
+> - [[#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]]: o art. 814-A do RA, base regulamentar do Programa OEA.
+
+### Despacho de exportação: conceito, DU-E, documentos e locais (RA, arts. 580 a 588)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Despacho de exportação:** verifica a exatidão dos dados declarados pelo exportador quanto à mercadoria, aos documentos e à legislação, <mark>com vistas ao desembaraço e à saída para o exterior</mark> (art. 580).
+- **Universalidade:** <mark>toda mercadoria destinada ao exterior, inclusive a reexportada</mark>, passa por despacho, salvo exceções da legislação (art. 581). Mercadoria nacional ou nacionalizada, a título definitivo ou não (p. 73).
+  - Pode ser **dispensada** a mercadoria **devolvida ao exterior antes do despacho de importação** (§ único).
+  - **Mala diplomática ou consular:** dispensada (art. 582). **Urna funerária:** prioritário e rito sumário, antes da saída (art. 583).
+- **DU-E** (segundo o PDF, IN RFB 1.702/2017, p. 73-75): obrigatória desde **outubro de 2018**, no **Portal Único** (PUCOMEX), no lugar da DE, da DSE e do **RE**. Documento eletrônico com informações de natureza <mark>aduaneira, administrativa, comercial, financeira, tributária, fiscal e logística</mark>.
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Os arts. 584 e 585 do RA (Registro de Exportação, de natureza "comercial, financeira, cambial e fiscal") estão superados</mark> pela DU-E. Item adaptado do despachante aduaneiro de 2012: "DU-E de natureza exclusivamente cambial" = **errado** (p. 83).
+  - **Declarante:** o próprio exportador (**exportação própria** ou direta) ou pessoa jurídica contratada (**por conta e ordem**, indireta, como a trading).
+- **Documento base:** a declaração de exportação (art. 586); retificação de ofício ou a pedido do exportador (art. 587).
+- **Instrução** (art. 588): <mark>1ª via da nota fiscal</mark>; via original do conhecimento e do manifesto internacional de carga <mark>só nas vias terrestre, fluvial ou lacustre</mark>; outros documentos da legislação.
+- **Locais** (segundo o PDF, p. 76): recinto alfandegado de zona primária ou secundária (porto seco); local de zona primária sob responsabilidade de operador portuário, transportador ou RFB; qualquer local autorizado, sob responsabilidade do exportador: o **despacho domiciliar**, fora de recinto aduaneiro, seguido de **trânsito aduaneiro** até a saída.
+- **Apresentação da carga** (segundo o PDF, p. 77): o registro da DU-E vincula os bens a uma **RUC** (Referência Única de Carga, <mark>única e irrepetível</mark>), controlada no módulo **CCT**. Só com a recepção da carga registrada a DU-E é apresentada para despacho. A apresentação marca o **início do procedimento fiscal** e o <mark>fim da espontaneidade</mark>: depois dela, retificar ou cancelar exige autorização da fiscalização.
+
+> [!quote]- Texto literal: RA, arts. 580 a 583 e 586 a 588 (Planalto)
+> Art. 580. Despacho de exportação é o procedimento mediante o qual é verificada a exatidão dos dados declarados pelo exportador em relação à mercadoria, aos documentos apresentados e à legislação específica, com vistas a seu desembaraço aduaneiro e a sua saída para o exterior.
+>
+> Art. 581. Toda mercadoria destinada ao exterior, inclusive a reexportada, está sujeita a despacho de exportação, com as exceções estabelecidas na legislação específica.
+>
+> Parágrafo único. A mercadoria a ser devolvida ao exterior antes de submetida a despacho de importação poderá ser dispensada do despacho de exportação, conforme disposto em ato editado pela Secretaria da Receita Federal do Brasil.
+>
+> Art. 582. Será dispensada de despacho de exportação a saída, do País, de mala diplomática ou consular, observado o disposto no art. 547 (Convenção de Viena sobre Relações Diplomáticas, Artigo 27, promulgada pelo Decreto nº 56.435, de 1965, e Convenção de Viena sobre Relações Consulares, Artigo 35, promulgada pelo Decreto nº 61.078, de 1967).
+>
+> Art. 583. O despacho de exportação de urna funerária será realizado em caráter prioritário e mediante rito sumário, antes de sua saída para o exterior, com base no respectivo conhecimento de carga ou em documento de efeito equivalente, observado, ainda, o disposto no parágrafo único do art. 548.
+>
+> (...)
+>
+> Art. 586. O documento base do despacho de exportação é a declaração de exportação.
+>
+> Parágrafo único. A Secretaria da Receita Federal do Brasil poderá estabelecer diferentes tipos e formas de apresentação da declaração de exportação, apropriados à natureza dos despachos, ou a situações específicas em relação à mercadoria ou a seu tratamento tributário.
+>
+> Art. 587. A retificação da declaração de exportação, mediante alteração das informações prestadas, ou a inclusão de outras, será feita pela autoridade aduaneira, de ofício ou a requerimento do exportador, na forma estabelecida pela Secretaria da Receita Federal do Brasil.
+>
+> Art. 588. A declaração de exportação será instruída com:
+>
+> I - a primeira via da nota fiscal;
+>
+> II - a via original do conhecimento e do manifesto internacional de carga, nas exportações por via terrestre, fluvial ou lacustre; e
+>
+> III - outros documentos exigidos na legislação específica.
+>
+> Parágrafo único. Os documentos instrutivos da declaração de exportação serão entregues à autoridade aduaneira, na forma, no prazo e nas condições estabelecidos pela Secretaria da Receita Federal do Brasil.
+
+> [!info]- Ponte
+> - [[#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: a trading que exporta por conta e ordem.
+> - [[#Imposto de Exportação (RA, arts. 212 a 217)]]: o IE pago em 15 dias do registro da DU-E.
+> - [[#Trânsito aduaneiro: conceito, modalidades e beneficiários (RA, arts. 315 a 324)]]: o trânsito depois do despacho domiciliar.
+
+### Exportação: canais, conferência, desembaraço, averbação e cancelamento (RA, arts. 589 a 596)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conferência na exportação:** identificar o **exportador**, verificar a mercadoria e a correção das informações sobre natureza, classificação fiscal, quantificação e <mark>preço</mark>, e confirmar as obrigações (art. 589). Na importação, o RA fala em **valor** (art. 564). Item inédito: dar esse conceito como "despacho de exportação" = **errado**: é a **conferência** (p. 82-83).
+- **Canais da DU-E** (segundo o PDF, p. 77-78):
+
+| Canal | O que se faz |
+| --- | --- |
+| **Verde** | desembaraço automático; nenhum documento é recebido |
+| **Laranja** | exame **documental** |
+| **Vermelho** | exame documental + **verificação física** |
+
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Na exportação não há canal cinza nem amarelo</mark>. Com indício de irregularidade, o AFRFB pode **bloquear** a DU-E para verificação ou análise documental em qualquer fase e qualquer canal (IN 1.702, art. 58, § 2º).
+- **Verificação:** AFRFB, ou ATRFB sob supervisão dele; depositário ou transportador podem substituir o exportador (art. 590), e o acompanhamento pode ser remoto (p. 79).
+- **Desembaraço na exportação:** registro da conclusão da conferência <mark>e autorização do embarque ou da transposição de fronteira</mark> (art. 591). Divergência ou infração que **não impeça a saída** não impede o desembaraço, desde que asseguradas as provas (§ único). **Reexportação:** só depois de pagas as multas (art. 592).
+- **Averbação do embarque:** <mark>confirmação da saída</mark> da mercadoria do País (art. 593). É o **ato final** do despacho de exportação; o desembaraço é só a autorização para embarcar (p. 80).
+- **Cancelamento:** de ofício ou a pedido; <mark style="background:rgba(255,0,0,0.25)">não exime o exportador das infrações</mark> (art. 594). Pela IN 1.702, art. 69 (segundo o PDF, p. 81-82): **automático** se passarem **15 dias** do registro sem apresentação da carga; pelo declarante ou exportador, na desistência ou em erro insanável; pela fiscalização, de ofício ou a pedido.
+- **Simplificação:** a RFB pode autorizar procedimentos simplificados e o **embarque antes do registro** da declaração (art. 595). As normas da importação aplicam-se, no que couber, à exportação (art. 596).
+- **Situações especiais** (segundo o PDF, IN 1.702, arts. 83 e 95 a 106, p. 80-81):
+  - **despacho fracionado:** carga grande dividida em lotes, com <mark>uma única DU-E</mark>, desembaraço ao final e um registro no CCT por embarque. "Tantas DU-E quanto os embarques" = **errado** (p. 83-84);
+  - **embarque antecipado** (embarque parcelado de longa duração; granel aquaviário fora de contêiner);
+  - **despacho posterior à saída** (ex.: combustível para embarcação);
+  - **exportação de bem que fica no País** (exportação ficta e depósito alfandegado certificado).
+
+> [!quote]- Texto literal: RA, arts. 589 a 596 (Planalto)
+> Art.589. A conferência aduaneira na exportação tem por finalidade identificar o exportador, verificar a mercadoria e a correção das informações relativas a sua natureza, classificação fiscal, quantificação e preço, e confirmar o cumprimento de todas as obrigações, fiscais e outras, exigíveis em razão da exportação.
+>
+> Parágrafo único. A fim de determinar o tipo e a amplitude do controle a ser efetuado na conferência aduaneira, serão adotados canais de seleção (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigos 64 e 65, aprovada pela Decisão CMC n 50, de 2004, e internalizada pelo Decreto n 6.870, de 2009). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 590. A verificação da mercadoria, no curso da conferência aduaneira ou em outra ocasião, será realizada por Auditor-Fiscal da Receita Federal do Brasil, ou sob a sua supervisão, por Analista-Tributário, na presença do viajante, do exportador ou de seus representantes (Decreto-Lei nº 37, de 1966, art. 50, caput, com a redação dada pela Lei n 12.350, de 2010, art. 40).
+>
+> § 1º Na hipótese de mercadoria depositada em recinto alfandegado, a verificação poderá ser realizada na presença do depositário ou de seus prepostos, dispensada a exigência da presença do exportador (Decreto-Lei nº 37, de 1966, art. 50, § 1º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> § 2º A verificação de bagagem ou de outra mercadoria que esteja sob a responsabilidade do transportador poderá ser realizada na presença deste ou de seus prepostos, dispensada a exigência da presença do viajante ou do exportador (Decreto-Lei nº 37, de 1966, art. 50, § 2º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> § 3º Nas hipóteses dos §§ 1º e 2o, o depositário e o transportador, ou seus prepostos, representam o viajante ou o exportador, para efeitos de identificação, quantificação e descrição da mercadoria verificada (Decreto-Lei nº 37, de 1966, art. 50, § 3º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+>
+> Art. 591. Desembaraço aduaneiro na exportação é o ato pelo qual é registrada a conclusão da conferência aduaneira, e autorizado o embarque ou a transposição de fronteira da mercadoria.
+>
+> Parágrafo único. Constatada divergência ou infração que não impeça a saída da mercadoria do País, o desembaraço será realizado, sem prejuízo da formalização de exigências, desde que assegurados os meios de prova necessários.
+>
+> Art. 592. A mercadoria a ser reexportada somente será desembaraçada após o pagamento das multas a que estiver sujeita (Decreto-Lei nº 37, de 1966, art. 71, § 6º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
+>
+> Art. 593. A averbação do embarque consiste na confirmação da saída da mercadoria do País.
+>
+> Art. 594. A autoridade aduaneira poderá cancelar declaração de exportação já registrada, de ofício ou a pedido do exportador, observadas as condições estabelecidas em ato normativo da Secretaria da Receita Federal do Brasil (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigo 54, item 1, aprovada pela Decisão CMC nº 50, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Parágrafo único. O cancelamento da declaração não exime o exportador da responsabilidade por eventuais infrações (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigo 54, item 2, aprovada pela Decisão CMC nº 50, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> Art. 595. Poderá ser autorizado, em ato normativo da Secretaria da Receita Federal do Brasil (Decreto-Lei nº 37, de 1966, art. 52, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º):
+>
+> I - a adoção de procedimentos para simplificação do despacho de exportação; e
+>
+> II - o embarque da mercadoria ou a sua saída do território aduaneiro antes do registro da declaração de exportação.
+>
+> Art. 596. Aplicam-se ao despacho de exportação, no que couber, as normas estabelecidas para o despacho de importação (Decreto-Lei nº 1.578, de 1977, art. 8º).
+
+> [!tip]- Lupa: importação × exportação no despacho
+>
+> | | Importação | Exportação |
+> | --- | --- | --- |
+> | Declaração | DI / DUIMP | DU-E |
+> | Início | registro da declaração | registro da DU-E; procedimento fiscal com a apresentação da carga |
+> | Canais | verde, amarelo, vermelho, cinza | verde, laranja, vermelho |
+> | Conferência verifica | ... valor | ... **preço** |
+> | Desembaraço | registra a conclusão da conferência | idem **+ autoriza o embarque** |
+> | Ato final | **desembaraço** | **averbação** (confirmação da saída) |
+>
+> **Na prova:** AFRFB 2000 (ESAF): ato final da importação e da exportação = "desembaraço aduaneiro (1) e averbação de embarque ou de transposição de fronteira (2)" (p. 84). Ajudante de despachante 2018: declarante, despacho domiciliar e averbação certos; "RUC **reutilizável**" errado (é única e irrepetível) (p. 88).
+> **O erro clássico:** dizer que a mercadoria está exportada com o desembaraço, trazer o canal cinza (ou o amarelo) para a DU-E, ou registrar uma DU-E por lote no despacho fracionado.
+
+> [!info]- Ponte
+> - [[#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]: os quatro canais da importação.
+> - [[#Depósito alfandegado certificado (RA, arts. 493 a 498)]]: mercadoria considerada exportada sem sair do País.
+
+### Casos especiais I: entorpecentes, fumo, marcas, direito autoral e simulacros de armas (RA, arts. 597 a 611 e 637)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Ideia geral:** os arts. 597 a 636-A do RA trazem controles **extrafiscais** sobre mercadorias específicas, quase sempre com **anuência de outro órgão** (p. 95). Não precisa decorar todos; a banca cobra o detalhe proibido e o órgão.
+- **Entorpecentes:** importação, exportação, reexportação, transporte e cessão de **produtos químicos** que sirvam de insumo para drogas ficam sob controle; as partes precisam de **licença de funcionamento** e, nos casos da portaria, de <mark>autorização prévia da Polícia Federal</mark> (art. 597). Drogas sob controle do Ministério da Saúde dependem de licença (art. 598).
+- **Cigarros** (NCM 2402.20.00):
+  - importação <mark>só por empresa com registro especial na RFB</mark> (art. 599, § único); a RFB pode exigir o mesmo registro para outros produtos (art. 637);
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">vedada a importação de marca que não seja comercializada no país de origem</mark> (art. 600);
+  - no desembaraço, confere-se marca, selo com CNPJ e preço de varejo, quantidade autorizada e informações em português (art. 601);
+  - os destinados à **exportação** <mark>não podem ser vendidos nem expostos à venda no País</mark> e levam o CNPJ do fabricante na embalagem; para a América do Sul e a América Central (inclusive Caribe), a expressão "Somente para exportação - proibida a venda no Brasil" (art. 603).
+- **Marcas falsificadas** (Lei 9.279/1996): produtos com marca **falsificada, alterada ou imitada**, ou com **falsa indicação de procedência**, podem ser <mark>retidos de ofício ou a requerimento</mark> na conferência (art. 605). O titular é notificado e tem <mark>10 dias úteis</mark> para apresentar queixa e pedir a **apreensão judicial** (art. 606).
+  - ⚠️ Sem notícia de medida judicial nesse prazo, o <mark style="background:rgba(255,0,0,0.25)">despacho pode prosseguir</mark>, cumpridas as demais condições (art. 607).
+  - O titular que suspeitar de importação ou exportação de contrafeito pode pedir a retenção (art. 608).
+  - Segundo o PDF, na prática a RFB costuma aplicar o **perdimento** por característica essencial falsificada (RA, art. 689, VIII e XIX) (p. 96).
+- **Direito autoral:** fonogramas, livros e obras audiovisuais, importados ou a exportar, devem ter <mark>selos ou sinais de identificação</mark> (art. 609); havendo indício de violação, aplica-se o rito dos arts. 606 a 608 (art. 610).
+- **Brinquedos, réplicas e simulacros de armas de fogo** que com elas se possam confundir: <mark>importação vedada</mark>, salvo para instrução, adestramento ou coleção de usuário autorizado, nas condições do Comando do Exército (art. 611).
+
+> [!quote]- Texto literal: RA, arts. 597, 599, 600, 603, 605 a 607 e 611 (Planalto)
+> Art. 597. Estão sujeitos a controle e fiscalização, na forma prevista neste artigo, observado o disposto na legislação específica, a importação, a exportação, a reexportação, o transporte, a distribuição, a transferência e a cessão de produtos químicos que possam ser utilizados como insumo na elaboração de substâncias entorpecentes, psicotrópicas ou que determinem dependência física ou psíquica (Lei nº 10.357, de 27 de dezembro de 2001, art. 1º, caput).
+>
+> (...)
+>
+> Art. 599. A importação de cigarros classificados no código 2402.20.00 da Nomenclatura Comum do Mercosul será efetuada com observância do disposto nesta Seção, sem prejuízo de outras exigências, inclusive quanto à comercialização do produto, previstas em legislação específica (Lei nº 9.532, de 1997, art. 45).
+>
+> Parágrafo único. A importação a que se refere o caput será efetuada exclusivamente por empresas que mantiverem registro especial na Secretaria da Receita Federal do Brasil (Decreto-Lei nº 1.593, de 21 de dezembro de 1977, art. 1º, caput e § 3º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
+>
+> Art. 600. É vedada a importação de cigarros de marca que não seja comercializada no país de origem (Lei nº 9.532, de 1997, art. 46).
+>
+> (...)
+>
+> Art. 603. Os cigarros destinados à exportação não poderão ser vendidos nem expostos à venda no País, sendo o fabricante obrigado a imprimir, tipograficamente ou por meio de etiqueta, nas embalagens de cada maço ou carteira de vinte unidades, bem como nos pacotes e em outros envoltórios que as contenham, em caracteres visíveis, o número do Cadastro Nacional da Pessoa Jurídica (Decreto-Lei nº 1.593, de 1977, art. 12, caput, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
+>
+> § 1º As embalagens de apresentação dos cigarros destinados a países da América do Sul e da América Central, inclusive Caribe, deverão conter, sem prejuízo da exigência de que trata o caput, a expressão “Somente para exportação - proibida a venda no Brasil”, admitida sua substituição por dizeres com exata correspondência em outro idioma (Decreto-Lei nº 1.593, de 1977, art. 12, § 1º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
+>
+> § 2º O disposto no § 1º também se aplica às embalagens destinadas a venda, para consumo ou revenda, em embarcações ou aeronaves em tráfego internacional, inclusive por meio de ship´s chandler (Decreto-Lei nº 1.593, de 1977, art. 12, § 2º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
+>
+> § 3º As disposições relativas à rotulagem ou marcação de produtos previstas na legislação específica não se aplicam aos cigarros destinados à exportação (Decreto-Lei nº 1.593, de 1977, art. 12, § 3º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
+>
+> § 4º O disposto neste artigo não exclui as exigências referentes a selo de controle (Decreto-Lei nº 1.593, de 1977, art. 12, § 4º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
+>
+> (...)
+>
+> Art. 605. Poderão ser retidos, de ofício ou a requerimento do interessado, pela autoridade aduaneira, no curso da conferência aduaneira, os produtos assinalados com marcas falsificadas, alteradas ou imitadas, ou que apresentem falsa indicação de procedência (Lei nº 9.279, de 14 de maio de 1996, art. 198).
+>
+> Art. 606. Após a retenção de que trata o art. 605, a autoridade aduaneira notificará o titular dos direitos da marca para que, no prazo de dez dias úteis da ciência, promova, se for o caso, a correspondente queixa e solicite a apreensão judicial das mercadorias (Lei nº 9.279, de 1996, art. 199, e Acordo sobre Aspectos dos Direitos de Propriedade Intelectual Relacionados ao Comércio, Artigo 55, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994).
+>
+> § 1º O titular dos direitos da marca poderá, em casos justificados, solicitar que seja prorrogado o prazo estabelecido no caput uma única vez, por igual período (Acordo sobre Aspectos dos Direitos de Propriedade Intelectual Relacionados ao Comércio, Artigo 55, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994).
+>
+> § 2º No caso de falsificação, alteração ou imitação de armas, brasões ou distintivos oficiais nacionais, estrangeiros ou internacionais, sem a necessária autorização, a autoridade aduaneira promoverá a devida representação fiscal para fins penais, conforme modelo estabelecido pela Secretaria da Receita Federal do Brasil (Lei nº 9.279, de 1996, art. 191).
+>
+> Art. 607. Se a autoridade aduaneira não tiver sido informada, no prazo a que se refere o art. 606, de que foram tomadas pelo titular da marca as medidas cabíveis para apreensão judicial das mercadorias, o despacho aduaneiro destas poderá ter prosseguimento, desde que cumpridas as demais condições para a importação ou exportação (Acordo sobre Aspectos dos Direitos de Propriedade Intelectual Relacionados ao Comércio, Artigo 55, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994).
+>
+> (...)
+>
+> Art. 611. É vedada a importação de brinquedos, réplicas e simulacros de armas de fogo, que com estas se possam confundir (Lei nº 10.826, de 22 de dezembro de 2003, art. 26, caput).
+>
+> Parágrafo único. Excetuam-se da proibição referida no caput as réplicas e os simulacros destinados à instrução, ao adestramento, ou à coleção de usuário autorizado, nas condições fixadas pelo Comando do Exército (Lei nº 10.826, de 2003, art. 26, parágrafo único).
+
+> [!info]- Ponte
+> - [[#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]: a retenção acontece no curso da conferência.
+> - [[#Desembaraço, entrega da mercadoria e cancelamento da declaração (RA, arts. 571 a 577)]]: mercadoria sob controle especial só é desembaraçada depois de cumprida a exigência (art. 572).
+
+### Casos especiais II: bens sensíveis, saúde, energia, fauna, patrimônio cultural, diamantes e resíduos (RA, arts. 612 a 636-A)
+- [ ] status [dom:: 0] [peso:: 2]
+
+| Mercadoria | Regra | Órgão / consequência |
+| --- | --- | --- |
+| **Bens sensíveis** (uso duplo; área nuclear, química e biológica) | **exportação** depende de autorização prévia (art. 612) | Ministério da Ciência e Tecnologia |
+| **Materiais nucleares** | importação e exportação dependem de autorização (art. 613); idem a exportação de produto com elemento nuclear junto de substância de maior valor (art. 614) | **CNEN** |
+| **Medicamentos, insumos farmacêuticos, cosméticos, saneantes** | só empresas autorizadas pelo Ministério da Saúde e licenciadas pelo órgão sanitário (art. 615) | Ministério da Saúde |
+| **OGM** | importação e exportação após autorização ou nas normas (art. 616) | **CTNBio** |
+| **Biodiesel** | importação só por sociedade brasileira autorizada pela ANP **e** com **registro especial** na RFB (art. 617), cancelável (art. 618) | ANP + RFB |
+| **Gás natural** | empresa ou consórcio brasileiro com sede no País, com autorização (art. 618-A) | RA: Ministério de Minas e Energia; PDF: ANP |
+| **Agrotóxicos** | só com registro prévio em órgão federal (art. 619); <mark style="background:rgba(255,0,0,0.25)">DDT: importação, exportação e armazenamento proibidos</mark> (art. 619-A) | saúde, meio ambiente e agricultura |
+| **Fauna silvestre** | introdução no País só com parecer técnico e licença (art. 620); <mark style="background:rgba(255,0,0,0.25)">exportação de peles e couros de anfíbios e répteis em bruto proibida</mark> (art. 621); transporte de animais silvestres para o exterior com guia de trânsito (art. 622) | Ministério do Meio Ambiente |
+| **Espécies aquáticas** (ornamentais e aquicultura) | importação depende de permissão (art. 623); segundo o PDF, do IBAMA no licenciamento | órgão competente |
+| **Cavalos reprodutores importados** | exportação proibida, <mark>salvo 3 anos consecutivos</mark> no País como reprodutores (art. 624) | — |
+| **Equídeos temporários** (turfe, hipismo, polo, feiras, circo) | saem em até <mark>60 dias</mark> do fim do evento; podem ficar por importação regular (art. 625) | — |
+| **Objetos arqueológicos, pré-históricos, numismáticos ou artísticos** | saída só com licença expressa (art. 626); sem ela, **apreensão sumária** (art. 627) | **IPHAN** |
+| **Obras de arte e ofícios até o fim da monarquia** (e as de Portugal incorporadas no período colonial e imperial; e as estrangeiras que retratem o Brasil) | saída proibida, salvo autorização excepcional (art. 628); tentativa → **apreensão** em nome da União (art. 629) | Ministério da Cultura |
+| **Livros e acervos dos séculos XVI a XIX** sobre o Brasil; periódicos com mais de **10 anos**; partituras antigas | saída proibida, salvo autorização (art. 631); infração → apreensão (art. 632) | Ministério da Cultura |
+| **Diamantes brutos** (SH 7102.10, 7102.21 e 7102.31, segundo o PDF) | importação e exportação dependem do <mark>Certificado do Processo de Kimberley</mark> (art. 633); proibidas com país não participante (art. 634); a RFB examina e manuseia os lotes (art. 636) | certificado: RA diz **DNPM**, hoje **ANM** (segundo o PDF) |
+| **Resíduos sólidos perigosos e rejeitos** | <mark style="background:rgba(255,0,0,0.25)">importação proibida</mark>, ainda que para tratamento, reforma, reúso ou recuperação (art. 636-A) | — |
+
+- O controle sobre diamantes brutos visa impedir o financiamento de grupos rebeldes em países africanos (Serra Leoa, Angola, Libéria, segundo o PDF, p. 99).
+
+> [!quote]- Texto literal: RA, arts. 612 a 614, 619-A, 621, 624 a 627, 633, 634 e 636-A (Planalto)
+> Art. 612. Dependerá de prévia autorização do Ministério da Ciência e Tecnologia a exportação de bem constante das listas de bens sensíveis (Lei nº 9.112, de 10 de outubro de 1995, art. 3º, inciso I; Lei nº 9.649, de 27 de maio de 1998, art. 14, inciso II, alínea “g”, com a redação dada pela Medida Provisória nº 2.216-37, de 31 de agosto de 2001, art. 1º; e Lei nº 10.683, de 28 de maio de 2003, art. 27, inciso IV, alínea “g”).
+>
+> Art. 613. A importação e a exportação de materiais nucleares dependerá de autorização da Comissão Nacional de Energia Nuclear (Lei nº 6.189, de 16 de dezembro de 1974, art. 11).
+>
+> Art. 614. A exportação de produtos que contenham elementos nucleares em coexistência com outros elementos ou substâncias de maior valor econômico dependerá de autorização da Comissão Nacional de Energia Nuclear (Lei nº 6.189, de 1974, art. 17).
+>
+> (...)
+>
+> Art. 619-A. É proibida a importação, a exportação e o armazenamento de diclorodifeniltricloretano (DDT) (Lei nº 11.936, de 14 de maio de 2009, art. 1º). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> (...)
+>
+> Art. 621. É proibida a exportação de peles e couros de anfíbios e répteis, em bruto (Lei nº 5.197, de 1967, art. 18).
+>
+> (...)
+>
+> Art. 624. É proibida a exportação de cavalos importados para fins de reprodução, salvo quando tiverem permanecido no País, como reprodutores, durante o prazo mínimo de três anos consecutivos (Lei nº 7.291, de 19 de dezembro de 1984, art. 20, § 1º).
+>
+> Art. 625. Os eqüídeos importados, em caráter temporário, para participação em competições turfísticas, de hipismo e pólo, exposições e feiras, e espetáculos circenses, deixarão o País no prazo máximo de sessenta dias, contados do término do respectivo evento, sendo facultada sua permanência definitiva, mediante processo regular de importação (Lei nº 7.291, de 1984, art. 20, § 2º).
+>
+> (...)
+>
+> Art. 626. Nenhum objeto que apresente interesse arqueológico ou pré-histórico, numismático ou artístico poderá ser transferido para o exterior, sem licença expressa do Instituto do Patrimônio Histórico e Artístico Nacional (Lei nº 3.924, de 26 de julho de 1961, art. 20).
+>
+> Art. 627. A inobservância do previsto no art. 626 implicará apreensão sumária do objeto a ser transferido, sem prejuízo das demais penalidades a que estiver sujeito o responsável (Lei nº 3.924, de 1961, art. 21, caput).
+>
+> (...)
+>
+> Art. 633. A importação e a exportação de diamantes brutos dependem de apresentação do Certificado do Processo de Kimberley, em conformidade com as exigências estabelecidas no Processo de Kimberley (Lei nº 10.743, de 9 de outubro de 2003, arts. 1o, caput, 6º, caput, e 7º).
+>
+> Art. 634. São proibidas as atividades de importação e exportação de diamantes brutos originários de países não-participantes do Processo de Kimberley (Lei nº 10.743, de 2003, art. 3º, caput).
+>
+> (...)
+>
+> Art. 636-A. É proibida a importação de resíduos sólidos perigosos e rejeitos, bem como de resíduos sólidos cujas características causem dano ao meio ambiente, à saúde pública e animal ou à sanidade vegetal, ainda que para tratamento, reforma, reuso, reutilização ou recuperação (Lei nº 12.305, de 2 de agosto de 2010, art. 49). (Incluído pelo Decreto nº 8.010, de 2013)
+
+> [!tip]- Lupa: o que a banca troca nos casos especiais
+> **A ideia em uma frase:** cada caso tem um **verbo** (importar, exportar, sair) e um **órgão**; a pegadinha troca um deles ou inverte a exceção.
+> **Passo a passo:** (1) o controle é na entrada, na saída ou nas duas? Bens sensíveis: só **exportação**; fauna silvestre: **introdução**; patrimônio cultural: **saída**; diamantes e nucleares: as duas. (2) Quem autoriza? MCT, CNEN, CTNBio, IPHAN, Ministério da Cultura, PF. (3) Qual a exceção? Cavalos: 3 anos; equídeos de evento: 60 dias; couros: proibido **em bruto**.
+> **Na prova:** inéditas do PDF: "é proibida a exportação de peles e couros de anfíbios e répteis, **exceto** em bruto" = **errado**; "importação e exportação de diamantes brutos dependem do Certificado de Kimberley" = **certo** (p. 101).
+> **O erro clássico:** pôr o IPHAN no lugar do Ministério da Cultura (obras até a monarquia e livros antigos) ou vice-versa; achar que o DDT só não pode ser importado (também não pode ser exportado nem armazenado).
+
+> [!info]- Ponte
+> - [[#Desembaraço, entrega da mercadoria e cancelamento da declaração (RA, arts. 571 a 577)]]: devolução ou destruição de mercadoria nociva (art. 574), ao lado da proibição de resíduos (art. 636-A).
+
+### Revisão aduaneira (RA, art. 638)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito:** ato pelo qual se apura, <mark>após o desembaraço aduaneiro</mark>, a regularidade do pagamento dos impostos e demais gravames, da aplicação de **benefício fiscal** e da exatidão das informações do importador (declaração de importação) ou do exportador (declaração de exportação) (art. 638).
+- **Por que existe:** o II e o IE são lançados **por homologação**; o fisco tem 5 anos para revisar e, se for o caso, lançar a diferença (p. 102-103).
+- **Prazos:**
+  - o crédito apurado na revisão segue os prazos de decadência (art. 752) e de penalidade (art. 753) (§ 1º);
+  - a revisão deve estar concluída em <mark>5 anos contados do registro da declaração</mark> de importação ou do registro de exportação (hoje, da DU-E) (§ 2º);
+  - considera-se concluída na data da <mark>ciência ao interessado</mark> da exigência do crédito (§ 3º).
+- ⚠️ <mark style="background:rgba(255,0,0,0.25)">O prazo conta do registro, não do desembaraço</mark>. A penalidade apurada na revisão segue os 5 anos **da infração** (art. 753) (p. 103).
+
+> [!quote]- Texto literal: RA, art. 638 (Planalto)
+> Art. 638. Revisão aduaneira é o ato pelo qual é apurada, após o desembaraço aduaneiro, a regularidade do pagamento dos impostos e dos demais gravames devidos à Fazenda Nacional, da aplicação de benefício fiscal e da exatidão das informações prestadas pelo importador na declaração de importação, ou pelo exportador na declaração de exportação (Decreto-Lei nº 37, de 1966, art. 54, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º; e Decreto-Lei nº 1.578, de 1977, art. 8º).
+>
+> § 1º Para a constituição do crédito tributário, apurado na revisão, a autoridade aduaneira deverá observar os prazos referidos nos arts. 752 e 753.
+>
+> § 2º A revisão aduaneira deverá estar concluída no prazo de cinco anos, contados da data:
+>
+> I - do registro da declaração de importação correspondente (Decreto-Lei nº 37, de 1966, art. 54, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º); e
+>
+> II - do registro de exportação.
+>
+> § 3º Considera-se concluída a revisão aduaneira na data da ciência, ao interessado, da exigência do crédito tributário apurado.
+
+> [!tip]- Lupa: revisão × conferência
+> **A ideia em uma frase:** a conferência acontece **durante** o despacho e termina no desembaraço; a revisão acontece **depois** do desembaraço, dentro dos 5 anos.
+> **Passo a passo:** (1) a mercadoria já foi desembaraçada? Sim → revisão. (2) Achou diferença de tributo? → lançamento de ofício, com multa de ofício. (3) Prazo: 5 anos do registro da declaração; a revisão termina quando o interessado toma ciência da exigência.
+> **Na prova:** inédita do PDF: "a revisão aduaneira deve estar concluída no prazo de cinco anos contados do **desembaraço** da DUIMP" = **errado** (conta do **registro**) (p. 103).
+> **O erro clássico:** contar do desembaraço, ou achar que a revisão só alcança tributos (alcança também benefício fiscal e exatidão das informações).
+
+> [!info]- Ponte
+> - [[#Decadência, prescrição e restituição (RA, arts. 752 a 757)]]: os prazos que o § 1º manda observar.
+> - [[#Lançamento dos tributos na importação (RA, arts. 744 e 745)]]: a diferença apurada na revisão é lançada de ofício.
+
+### Atividades relacionadas ao despacho, representação e despachante aduaneiro (RA, arts. 808 a 810)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Atividades relacionadas ao despacho** (art. 808), na importação, na exportação ou na internação, inclusive bagagem, por qualquer via:
+  - I. preparar, dar entrada, acompanhar e apresentar documentos;
+  - II. **subscrever** documentos, inclusive termos de responsabilidade;
+  - III. tomar ciência e receber intimações, autos de infração, decisões e outros atos;
+  - IV. <mark>acompanhar a verificação</mark> na conferência, inclusive a retirada de amostras;
+  - V. <mark>receber mercadorias desembaraçadas</mark>.
+  - O mandatário só assina **termo de responsabilidade** em garantia de obrigação tributária ou pedido de **restituição ou compensação** com <mark>cláusula expressa específica</mark> do mandato (§ 1º).
+- **Quem pode representar** o importador, o exportador ou outro interessado (art. 809):
+  - **pessoa jurídica de direito privado:** dirigente ou empregado com **vínculo exclusivo**, <mark>munido de mandato com plenos poderes</mark>, sem cláusula que exclua a responsabilidade do outorgante;
+  - **órgão público, missão diplomática, repartição consular ou organismo internacional:** funcionário ou servidor especialmente designado;
+  - **Regime de Tributação Unificada:** empresário, sócio ou pessoa física nomeada pelo habilitado;
+  - **pessoa física:** o próprio interessado; na remessa postal ou bens de viajante, mandatário de pessoa física residente;
+  - **despachante aduaneiro:** <mark>em qualquer caso</mark>.
+  - No trânsito aduaneiro, o transportador ou o operador de transporte beneficiário equipara-se a interessado (§ 1º). Importar e exportar exige **habilitação** prévia do responsável legal da PJ e **credenciamento** das pessoas físicas que atuam em nome dela (§ 2º).
+- **Despachante aduaneiro** (art. 810): só a **pessoa física** inscrita no Registro de Despachantes Aduaneiros da RFB. Requisitos (§ 1º):
+  - <mark>2 anos de inscrição no Registro de Ajudantes</mark>;
+  - nenhuma condenação transitada em julgado a pena privativa de liberdade;
+  - quitação eleitoral e, se for o caso, militar;
+  - maioridade civil e **nacionalidade brasileira**;
+  - nível médio;
+  - aprovação em exame de qualificação técnica.
+  - O **ajudante** cumpre os mesmos requisitos, menos os 2 anos e o exame (§ 4º).
+- **Outras regras do art. 810:**
+  - **honorários:** contratados livremente (§ 2º);
+  - **inscrição:** pelo chefe da unidade da RFB com jurisdição aduaneira sobre o **domicílio do requerente** (§ 3º);
+  - **sem vínculo funcional** com a administração (§ 9º);
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">vedado a quem exerce cargo, emprego ou função pública</mark> (§ 10).
+- **Ajudante de despachante:** pode estar tecnicamente subordinado a um despachante. O RA lista os incisos **I, IV, V e VI** do art. 808 (§ 5º), mas o VI foi revogado; o PDF fala em **I, IV e V** (p. 106). Não pode subscrever documentos (II) nem receber intimações (III).
+
+> [!quote]- Texto literal: RA, arts. 808 a 810 (Planalto)
+> Art. 808. São atividades relacionadas ao despacho aduaneiro de mercadorias, inclusive bagagem de viajante, na importação, na exportação ou na internação, transportadas por qualquer via, as referentes a:
+>
+> I - preparação, entrada e acompanhamento da tramitação e apresentação de documentos relativos ao despacho aduaneiro;
+>
+> II - subscrição de documentos relativos ao despacho aduaneiro, inclusive termos de responsabilidade;
+>
+> III - ciência e recebimento de intimações, de notificações, de autos de infração, de despachos, de decisões e de outros atos e termos processuais relacionados com o procedimento de despacho aduaneiro;
+>
+> IV - acompanhamento da verificação da mercadoria na conferência aduaneira, inclusive da retirada de amostras para assistência técnica e perícia;
+>
+> V - recebimento de mercadorias desembaraçadas;
+>
+> § 1º Somente mediante cláusula expressa específica do mandato poderá o mandatário subscrever termo de responsabilidade em garantia do cumprimento de obrigação tributária, ou pedidos de restituição de indébito ou de compensação. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 2º A Secretaria da Receita Federal do Brasil poderá dispor sobre outras atividades relacionadas ao despacho aduaneiro de mercadorias.
+>
+> Art. 809. Poderá representar o importador, o exportador ou outro interessado, no exercício das atividades referidas no art. 808, bem assim em outras operações de comércio exterior (Decreto-Lei nº 2.472, de 1988, art. 5º, caput e § 1º):
+>
+> I - o dirigente ou empregado com vínculo empregatício exclusivo com o interessado, munido de mandato que lhe outorgue plenos poderes para o mister, sem cláusulas excludentes da responsabilidade do outorgante mediante ato ou omissão do outorgado, no caso de operações efetuadas por pessoas jurídicas de direito privado;
+>
+> II - o funcionário ou servidor, especialmente designado, no caso de operações efetuadas por órgão da administração pública direta ou autárquica, federal, estadual ou municipal, missão diplomática ou repartição consular de país estrangeiro ou representação de órgãos internacionais;
+>
+> II-A - o empresário, o sócio da sociedade empresária ou pessoa física nomeada pelo habilitado, nos casos de importações ao amparo do regime de que trata o art. 102-A (Lei nº 11.898, de 2009, art. 7º, § 2º); (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> III - o próprio interessado, no caso de operações efetuadas por pessoas físicas; (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III-A - o mandatário de pessoa física residente no País, nos casos de remessa postal internacional, ou bens de viajante; e (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> IV - o despachante aduaneiro, em qualquer caso.
+>
+> § 1º Nos despachos relativos ao regime de trânsito aduaneiro, o transportador ou o operador de transporte, quando forem beneficiários, equiparam-se a interessado. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 2º As operações de importação e exportação dependem de prévia habilitação do responsável legal da pessoa jurídica interessada, bem como do credenciamento das pessoas físicas que atuarão em seu nome no exercício dessas atividades, de conformidade com o estabelecido pela Secretaria da Receita Federal do Brasil. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 810. O exercício da profissão de despachante aduaneiro somente será permitido à pessoa física inscrita no Registro de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil (Decreto-Lei nº 2.472, de 1988, art. 5º, § 3º).
+>
+> § 1º A inscrição no registro a que se refere o caput será feita, a pedido do interessado, atendidos os seguintes requisitos:
+>
+> I - comprovação de inscrição há pelo menos dois anos no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil;
+>
+> II - ausência de condenação, por decisão transitada em julgado, à pena privativa de liberdade;
+>
+> III - inexistência de pendências em relação a obrigações eleitorais e, se for o caso, militares;
+>
+> IV - maioridade civil;
+>
+> IV-A - nacionalidade brasileira; (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> V - formação de nível médio; e
+>
+> VI - aprovação em exame de qualificação técnica.
+>
+> § 2º Na execução das atividades referidas no art. 809, o despachante aduaneiro poderá contratar livremente seus honorários profissionais (Decreto-Lei nº 2.472, de 1988, art. 5º, § 2º).
+>
+> § 3º A competência para a inscrição nos registros a que se referem o caput e o inciso I do § 1º será do chefe da unidade da Secretaria da Receita Federal do Brasil com jurisdição aduaneira sobre o domicílio do requerente. (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> § 4º Para inscrição no Registro de Ajudante de Despachantes Aduaneiros, o interessado deverá atender somente os requisitos estabelecidos nos incisos II a V do § 1º.
+>
+> § 5º Os ajudantes de despachantes aduaneiros poderão estar tecnicamente subordinados a um despachante aduaneiro e exercer as atividades relacionadas nos incisos I, IV, V e VI do art. 808.
+>
+> § 6º Compete à Secretaria da Receita Federal do Brasil: (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> I - editar as normas necessárias à implementação do disposto neste artigo; e (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> II - dar publicidade, em relação aos despachantes aduaneiros e ajudantes inscritos, das seguintes informações: (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 9º A aplicação do disposto neste artigo não caracterizará, em nenhuma hipótese, qualquer vinculação funcional entre os despachantes aduaneiros, ajudantes de despachante aduaneiro e a administração pública. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 10. É vedado, a quem exerce cargo, emprego ou função pública, o exercício da atividade de despachante ou ajudante de despachante aduaneiro. (Incluído pelo Decreto nº 7.213, de 2010).
+
+> [!tip]- Lupa: quem pode o quê
+> **A ideia em uma frase:** o despachante representa qualquer um e faz tudo do art. 808; o empregado só representa a PJ com **mandato de plenos poderes**; o ajudante só prepara documentos, acompanha a verificação e recebe a mercadoria.
+> **Passo a passo:** (1) quem é o interessado? PJ privada → dirigente/empregado com mandato; órgão público ou missão → servidor designado; pessoa física → ela mesma. (2) Despachante cabe sempre. (3) A atividade envolve assinar termo de responsabilidade, restituição ou compensação? → mandato com cláusula expressa.
+> **Na prova:** TTN 1998: atividade relacionada ao despacho = "assistir à verificação de mercadorias nos recintos alfandegados e seu recebimento após desembaraçadas" (B; art. 808, IV e V). Inédita do PDF: "o empregado com vínculo exclusivo pode representar o importador **independentemente de mandato**" = **errado** (p. 111-113).
+> **O erro clássico:** pedir nacionalidade brasileira só ao despachante (o § 4º manda o ajudante cumprir os incisos II a V, que incluem o IV-A) ou achar que servidor público pode ser despachante.
+
+> [!info]- Ponte
+> - [[#II: regimes de tributação simplificada, especial e unificada]]: o Regime de Tributação Unificada do inciso II-A.
+> - [[#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]]: o despachante também guarda e exibe documentos (art. 18, § 5º).
+
+### Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Transporte multimodal de cargas:** <mark>um único contrato</mark>, **duas ou mais modalidades** de transporte, da origem ao destino, sob **responsabilidade única** do OTM. É nacional, se embarque e destino estão no País, ou internacional, se um deles está fora (Lei 9.611, art. 2º).
+  - Compreende, além do transporte, <mark>coleta, unitização e desunitização, movimentação, armazenagem e entrega</mark>, e os serviços correlatos contratados, <mark>inclusive consolidação e desconsolidação documental</mark> (art. 3º).
+- **OTM:** a **pessoa jurídica** contratada como principal, por meios próprios ou de terceiros; pode ser transportador ou não (art. 5º). Emite o **Conhecimento de Transporte Multimodal de Cargas** (art. 7º).
+- **Responsabilidade do OTM:**
+
+| Perante | Período |
+| --- | --- |
+| o **contratante** | do <mark>recebimento da carga até a entrega ao destinatário</mark> (Lei 9.611, art. 13); cessa com o recebimento sem protestos ou ressalvas |
+| os **órgãos fazendários** | da <mark>concessão do trânsito aduaneiro até a entrega no recinto alfandegado de destino</mark> (segundo o PDF, p. 108) |
+
+  - Responde pelos atos de empregados, prepostos e subcontratados como se fossem seus, com direito de regresso (art. 12).
+  - **Tributos:** expedidor, OTM e subcontratados são <mark>responsáveis solidários</mark>; o OTM é **solidário preferencial**, com direito de regresso (art. 28; RA, art. 106, V). No **dano ao erário** provado contra o OTM, o perdimento converte-se em multa equivalente ao valor do bem (art. 29). Cláusula que exclua ou restrinja a responsabilidade tributária é **nula** (art. 30).
+  - No transporte multimodal internacional com desembaraço fora do ponto de entrada ou saída, um só **trânsito aduaneiro** vale para todos os percursos, e o **beneficiário é o OTM** (art. 27).
+- **Habilitação na RFB** (RA, art. 811): exigida para fins de controle aduaneiro; concedida por <mark>10 anos, prorrogável por igual período</mark>. Requisitos:
+  - registro no órgão de transportes;
+  - compromisso de **garantia** igual ao crédito suspenso, <mark>dispensada se o patrimônio líquido passar de R$ 2.000.000</mark> (para representante de empresa estrangeira, pode ser carta de crédito);
+  - acesso ao SISCOMEX.
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">O RA fala em registro na Secretaria-Executiva do Ministério dos Transportes</mark>; o PDF e o Decreto 3.411/2000 falam em registro na **ANTT**, com duas abrangências: nacional e internacional, ou Mercosul (p. 107). Inédita do PDF: a habilitação na RFB depende de comprovar a inscrição na ANTT = **certo** (p. 112).
+- **Unitização e desunitização** (ova/estufagem e desova de contêiner) em local ou recinto alfandegado: <mark>só por agentes credenciados pela RFB</mark> (RA, art. 812).
+- **Perícia** (RA, art. 813): identificação e quantificação de mercadoria, avaliação de equipamentos de segurança e sistemas informatizados, laudos sobre estado e **valor residual**. Quem faz:
+  - os **laboratórios da RFB**;
+  - órgãos ou entidades da administração pública;
+  - entidades privadas e técnicos especializados <mark>previamente credenciados</mark>.
+  - Quem comprovar **legítimo interesse** pode indicar **assistente técnico** para acompanhar (art. 814), escolhido livremente e pago por contrato (segundo o PDF, p. 111).
+
+> [!quote]- Texto literal: Lei 9.611/1998, arts. 2º, 3º, 5º, 13, 27 (caput e § 1º) e 28; RA, arts. 811 a 814 (Planalto)
+> Art. 2º Transporte Multimodal de Cargas é aquele que, regido por um único contrato, utiliza duas ou mais modalidades de transporte, desde a origem até o destino, e é executado sob a responsabilidade única de um Operador de Transporte Multimodal.
+>
+> Parágrafo único. O Transporte Multimodal de Cargas é:
+>
+> I - nacional, quando os pontos de embarque e de destino estiverem situados no território nacional;
+>
+> II - internacional, quando o ponto de embarque ou de destino estiver situado fora do território nacional.
+>
+> Art. 3º O Transporte Multimodal de Cargas compreende, além do transporte em si, os serviços de coleta, unitização desunitização, movimentação, armazenagem e entrega de carga ao destinatário, bem como a realização dos serviços correlatos que forem contratados entre a origem e o destino, inclusive os de consolidação e desconsolidação documental de cargas.
+>
+> (...)
+>
+> Art. 5º O Operador de Transporte Multimodal é a pessoa jurídica contratada como principal para a realização do Transporte Multimodal de Cargas da origem até o destino, por meios próprios ou por intermédio de terceiros.
+>
+> Parágrafo único. O Operador de Transporte Multimodal poderá ser transportador ou não transportador
+>
+> (...)
+>
+> Art. 13. A responsabilidade do Operador de Transporte Multimodal cobre o período compreendido entre o instante do recebimento da carga e a ocasião da sua entrega ao destinatário.
+>
+> Parágrafo único. A responsabilidade do Operador de Transporte Multimodal cessa quando do recebimento da carga pelo destinatário, sem protestos ou ressalvas.
+>
+> (...)
+>
+> Art. 27. No caso de transporte multimodal de carga internacional, na importação ou na exportação, quando o desembaraço não for realizado nos pontos de entrada ou saída do País, a concessão do regime especial de trânsito aduaneiro será considerada válida para todos os percursos no território nacional, independentemente de novas concessões.
+>
+> § 1º O beneficiário do regime será o Operador de Transporte Multimodal.
+>
+> Art 28. O expedidor, o operador de transporte multimodal a qualquer subcontratado para a realização do transporte multimodal são responsáveis solidários, perante a Fazenda Nacional, pelo crédito tributário exigível.
+>
+> Parágrafo único. O Operador de Transporte Multimodal será responsável solidário preferencial, cabendo-lhe direito de regresso.
+>
+> (...)
+>
+> Art. 811. O exercício da atividade de operador de transporte multimodal, no transporte multimodal internacional de cargas, depende de habilitação pela Secretaria da Receita Federal do Brasil, para fins de controle aduaneiro (Lei nº 9.611, de 1998, art. 6º, caput, regulamentado pelo Decreto nº 3.411, de 12 de abril de 2000, art. 5º).
+>
+> § 1º Para a habilitação, que será concedida pelo prazo de dez anos, prorrogável por igual período, será exigido do interessado o cumprimento dos seguintes requisitos, sem prejuízo de outros que venham a ser estabelecidos pela Secretaria da Receita Federal do Brasil:
+>
+> I - comprovação de registro na Secretaria-Executiva do Ministério dos Transportes;
+>
+> II - compromisso da prestação de garantia em valor equivalente ao do crédito tributário suspenso, conforme determinação da Secretaria da Receita Federal do Brasil, mediante depósito em moeda, fiança idônea, inclusive bancária, ou seguro aduaneiro em favor da União, a ser efetivada quando da solicitação de operação de trânsito aduaneiro; e
+>
+> III - acesso ao SISCOMEX e a outros sistemas informatizados de controle de carga ou de despacho aduaneiro.
+>
+> § 2º Está dispensada de apresentar a garantia a que se refere o inciso II do § 1º a empresa cujo patrimônio líquido, comprovado anualmente, por ocasião do balanço, exceder R$ 2.000.000,00 (dois milhões de reais).
+>
+> § 3º Na hipótese de representação legal de empresa estrangeira, o patrimônio líquido do representante, para efeito do disposto no § 2º, poderá ser substituído por carta de crédito de valor equivalente.
+>
+> Art. 812. A unitização e a desunitização de cargas, quando realizadas em locais e recintos alfandegados, serão feitas somente por agentes previamente credenciados pela Secretaria da Receita Federal do Brasil.
+>
+> Parágrafo único. A Secretaria da Receita Federal do Brasil estabelecerá os termos, requisitos e condições para o credenciamento dos agentes referidos no caput.
+>
+> Art. 813. A perícia para identificação e quantificação de mercadoria importada ou a exportar, bem como a avaliação de equipamentos de segurança e sistemas informatizados, e a emissão de laudos periciais sobre o estado e o valor residual de bens, será proporcionada:
+>
+> I - pelos laboratórios da Secretaria da Receita Federal do Brasil;
+>
+> II - por órgãos ou entidades da administração pública; ou
+>
+> III - por entidades privadas e técnicos, especializados, previamente credenciados.
+>
+> Parágrafo único. A Secretaria da Receita Federal do Brasil expedirá ato normativo em que:
+>
+> I - regulará o processo de credenciamento dos órgãos, das entidades e dos técnicos a que se referem os incisos II e III do caput; e
+>
+> II - estabelecerá o responsável, o valor e a forma de retribuição pelos serviços prestados.
+>
+> Art. 814. Para fins de acompanhamento da perícia referida no art. 813, a pessoa que comprove legítimo interesse no caso poderá utilizar assistência técnica.
+>
+> Parágrafo único. O assistente técnico será indicado livremente, sendo sua remuneração estabelecida em contrato.
+>
+> (Incluído pelo Decreto nº 10.550, de 2020).
+>
+> Art. 814-A. Os intervenientes nas operações de comércio exterior que satisfaçam critérios relacionados à segurança da cadeia logística ou ao histórico de cumprimento da legislação aduaneira, dentre outros, poderão requerer a certificação do Programa Brasileiro de Operador Econômico Autorizado - Programa OEA. (Incluído pelo Decreto nº 10.550, de 2020).
+>
+> § 1º O Programa OEA consiste na concessão de medidas de facilitação de comércio exterior específicas para os intervenientes nele certificados. (Incluído pelo Decreto nº 10.550, de 2020).
+>
+> § 2º A certificação a que se refere o caput será concedida em caráter precário e a sua manutenção estará vinculada ao cumprimento dos requisitos e critérios estabelecidos em legislação específica. (Incluído pelo Decreto nº 10.550, de 2020).
+>
+> § 3º A Secretaria Especial da Receita Federal do Brasil do Ministério da Economia poderá, no âmbito de suas competências, editar atos normativos para disciplinar o disposto neste artigo e estender as medidas a que se refere o § 1º a procedimentos disciplinados por órgãos ou entidades anuentes, por meio de ato normativo conjunto. (Incluído pelo Decreto nº 10.550, de 2020).
+
+> [!tip]- Lupa: o que o OTM faz e por quanto tempo responde (Q44)
+> **A ideia em uma frase:** o OTM faz o caminho inteiro com um só contrato, incluindo unitizar e consolidar; responde ao cliente do recebimento à entrega, e ao fisco durante o trânsito aduaneiro.
+> **Passo a passo:** (1) há um contrato e duas ou mais modalidades? → multimodal. (2) Que serviços entram? Transporte + coleta, unitização/desunitização, movimentação, armazenagem, entrega + consolidação/desconsolidação documental. (3) Responsabilidade: contratante, do recebimento à entrega; fisco, da concessão do trânsito à entrega no recinto de destino.
+> **Na prova:** **Q44 do AFRFB 2023 (FGV)**, de Comércio Internacional: gabarito (C), dois ou mais meios de transporte, com o OTM responsável pela unitização e desunitização **e também** pela consolidação e desconsolidação (Lei 9.611, art. 3º). (A) e (B) tiram uma das duas; (D) fala em "qualquer modalidade"; (E) limita a responsabilidade a cada transportador. No **AFRFB 2000 (ESAF)**, o gabarito (A) foi o par contratante (recebimento → entrega) e fisco (concessão do trânsito → recinto de destino) (p. 113-114).
+> **O erro clássico:** tirar a consolidação documental do OTM, dizer que ele responde só pelo trecho que ele mesmo transporta, ou trocar o prazo da habilitação (10 anos prorrogáveis por igual período).
+
+> [!info]- Ponte
+> - [[#II: sujeitos e mercadoria não identificada]]: OTM e expedidor como responsáveis solidários (RA, art. 106, V).
+> - [[#Trânsito aduaneiro: conceito, modalidades e beneficiários (RA, arts. 315 a 324)]]: o OTM e o agente de unitização como beneficiários do trânsito.
+> - [[#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]: a perícia pedida na conferência (art. 569).
+> - [[P2 - Comércio Internacional#Logística internacional]]: onde a prova resolvida pendura a Q44.
+
+### Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Dois regimes de abandono:**
+  - **art. 642** (prazos comuns de 90, 45 e 60 dias): mercadoria abandonada → <mark>dano ao Erário</mark> → processo de **perdimento** (art. 689, XXI). Os prazos e o direito de iniciar o despacho (art. 643) estão em [[#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]].
+  - **art. 644** (casos especiais): os bens são só **declarados abandonados**; <mark>não configuram dano ao Erário</mark> (§ 4º) e ficam disponíveis para destinação (p. 6–7).
+- **Hipóteses do art. 644:**
+  - **90 dias da descarga**: importação de órgão da **administração direta** ou autarquia, missão diplomática, repartição consular, organismo internacional ou seus funcionários, peritos, técnicos e consultores **estrangeiros** (I);
+  - **90 dias do aviso de chegada** da remessa postal do **regime de tributação simplificada** caída em refugo, com instrução do remetente de **não devolver** (II); sem instrução, a remessa volta à origem pelos Correios (§ 3º);
+  - **30 dias**: bens comprados em **licitação** e não retirados (§ 1º, I); bens do **RTU** (art. 102-A) parados no recinto ou com despacho interrompido pelo habilitado (§ 1º, II); multa da reexportação da admissão temporária (art. 367, § 10) não paga (§ 1º, III).
+- **Órgão público que não despacha:** a autoridade comunica o órgão; sem providência em **30 dias**, representa ao **Ministério Público** (§ 2º). Perecível pode ser destinado mesmo assim (§ 2º-A).
+- **Volta atrás no art. 644:** enquanto não consumada a destinação, a mercadoria pode ser despachada se a Fazenda for **indenizada das despesas**, <mark>salvo os bens do RTU</mark> (art. 645).
+- **Comunicação do depositário:** vencido o prazo dos arts. 642 ou 644, o depositário comunica a RFB em <mark>5 dias</mark> (art. 647). No prazo → a RFB paga a armazenagem **até retirar** a mercadoria (com recursos do FUNDAF); fora do prazo → paga só **até o fim do prazo**, mesmo que a mercadoria seja alienada depois (§§ 1º e 2º) (p. 7–8).
+- **Veículo abandonado:** multa do art. 731 não paga em <mark>45 dias</mark> da aplicação ou da ciência da decisão que julgou improcedente a impugnação (art. 648) → perdimento do veículo (art. 688, VII).
+
+> [!quote]- Texto literal: RA, arts. 644, 645, 647 e 648 (Planalto)
+> Art. 644. Serão declarados abandonados os bens que permanecerem em recinto alfandegado sem que o seu despacho de importação seja iniciado em noventa dias:
+>
+> I - da descarga, quando importados por órgãos da administração pública direta, de qualquer nível, ou suas autarquias, missões diplomáticas, repartições consulares ou representações de organismos internacionais, ou por seus funcionários, peritos, técnicos e consultores, estrangeiros; ou (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> II - do recebimento do aviso de chegada da remessa postal sujeita ao regime de tributação simplificada, quando caída em refugo e com instruções do remetente de não-devolução ao exterior.
+>
+> § 1º Serão também declarados abandonados os bens:
+>
+> I - adquiridos em licitação e que não forem retirados no prazo de trinta dias da data de sua aquisição; (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> II - ingressados no recinto alfandegado, ao amparo do regime de que trata o art. 102-A, decorrido o prazo de trinta dias (Lei nº 11.898, de 2009, art. 8º, § 3º): (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> a) de sua permanência no recinto, sem que tenha sido iniciado o respectivo despacho aduaneiro; ou (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> b) da interrupção do curso do despacho, por ação ou por omissão do habilitado; ou (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> III - na hipótese a que se refere o § 10º do art. 367, se não for efetuado o pagamento da multa exigida no prazo de trinta dias da interrupção do curso do despacho de reexportação. (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> § 2º Tratando-se de importação realizada por órgãos da administração pública direta, de qualquer nível, ou suas autarquias, se não for promovido o despacho de importação, nos termos do art. 546, ou se ocorrer a interrupção deste por mais de sessenta dias, a autoridade aduaneira (Decreto-Lei nº 1.455, de 1976, art. 34, § 3º): (Redação dada pelo Decreto nº 7.213, de 2010).
+>
+> I - comunicará o fato ao órgão importador, para início ou retomada do respectivo despacho aduaneiro; e
+>
+> II - encaminhará representação ao Ministério Público, se não for adotada a providência prevista no inciso I, no prazo de trinta dias, contados da ciência da comunicação.
+>
+> § 2º-A. O disposto no § 2º não impede a destinação de mercadorias perecíveis, em conformidade com o estabelecido em ato do Ministro de Estado da Fazenda. (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> § 3º A remessa postal sujeita ao regime de tributação simplificada, caída em refugo, na forma da legislação específica, e sem instruções do remetente, será devolvida à origem pela administração postal.
+>
+> § 4º As hipóteses de abandono referidas neste artigo não configuram dano ao Erário, e sujeitam-se tão-somente a declaração de abandono por parte da autoridade aduaneira.
+>
+> § 5º O Ministro de Estado da Fazenda regulará o processo de declaração de abandono dos bens a que se refere este artigo.
+>
+> Art. 645. Nas hipóteses do art. 644, enquanto não consumada a destinação, a mercadoria poderá ser despachada ou desembaraçada, desde que indenizada previamente a Fazenda Nacional pelas despesas realizadas. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Parágrafo único. O disposto no caput não se aplica na hipótese referida no inciso II do § 1º do art. 644 (Lei nº 11.898, de 2009, art. 16). (Incluído pelo Decreto nº 7.213, de 2010).
+>
+> Art. 647. Decorridos os prazos previstos nos arts. 642 e 644, sem que tenha sido iniciado o despacho de importação, o depositário fará, em cinco dias, comunicação à unidade da Secretaria da Receita Federal do Brasil com jurisdição sobre o recinto alfandegado, relacionando as mercadorias e mencionando todos os elementos necessários à identificação dos volumes e do veículo transportador (Decreto-Lei nº 1.455, de 1976, art. 31, caput).
+>
+> § 1º Feita a comunicação dentro do prazo previsto, a Secretaria da Receita Federal do Brasil, com os recursos provenientes do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização, efetuará o pagamento, ao depositário, da tarifa de armazenagem devida até a data em que retirar a mercadoria (Decreto-Lei nº 1.455, de 1976, art. 31, § 1º).
+>
+> § 2º Caso a comunicação não seja efetuada no prazo estipulado, somente será paga pela Secretaria da Receita Federal do Brasil a armazenagem devida até o término do referido prazo, ainda que a mercadoria venha a ser posteriormente alienada (Decreto-Lei nº 1.455, de 1976, art. 31, § 2º).
+>
+> Art. 648. Considera-se abandonado o veículo, de passageiro ou de carga, em viagem doméstica ou internacional, quando não houver sido recolhida a multa prevista no art. 731, decorrido o prazo de quarenta e cinco dias de sua aplicação ou da ciência da decisão que julgou improcedente a impugnação (Lei nº 10.833, de 2003, art. 75, § 4º).
+
+> [!tip]- Lupa: art. 642 × art. 644
+> **A ideia em uma frase:** no art. 642 o abandono é **infração** (dano ao Erário → perdimento); no art. 644 é só uma **declaração** de abandono, sem dano ao Erário.
+> **Passo a passo:** (1) quem importou? Órgão público, missão diplomática, organismo internacional, licitação, RTU → art. 644. (2) Importador comum → art. 642 (90/45/60 dias). (3) Venceu o prazo → o depositário avisa a RFB em 5 dias, ou paga a conta da armazenagem que passar disso.
+> **Na prova:** inédita do PDF: "considera-se abandonada a mercadoria [...] em 45 dias do aviso de chegada da remessa postal sujeita à importação comum" = **errado** (são **90**) (p. 9).
+> **O erro clássico:** achar que o abandono já é o perdimento. O abandono **abre** o processo; até a pena ser aplicada, o importador ainda pode despachar (art. 643).
+
+> [!info]- Ponte
+> - [[#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]]: os prazos do art. 642 e o direito de iniciar ou retomar o despacho.
+> - [[#Interrupção do despacho e exigência fiscal (RA, art. 570; Tema 1.042 do STF)]]: a exigência que, sem resposta em 60 dias, vira abandono.
+> - [[#Admissão temporária: extinção, descumprimento e multa (RA, arts. 367 a 372 e 709)]]: a multa do art. 367, § 10.
+
+### Mercadorias presumidas idênticas (RA, art. 667)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra** (art. 667): mercadorias descritas de forma **semelhante** em declarações diferentes do **mesmo contribuinte** são <mark>presumidas idênticas</mark> para o tratamento tributário ou aduaneiro, **salvo prova em contrário** (presunção relativa).
+- **Identificação** (par. ún.): no curso do despacho <mark>ou em outro momento</mark>, por documentos (inclusive de clientes ou fornecedores) ou pelo processo produtivo.
+- **Para que serve** (segundo o PDF, p. 111–112):
+  - impedir que o importador mude a descrição para fugir de alíquota maior, de LI ou de medida de defesa comercial, sobretudo nos canais verde e amarelo;
+  - no **extravio**: aplicar à mercadoria sumida o tratamento da operação anterior, em vez do regime de mercadoria não identificada (alíquota única de **80%**; 70% a partir de 1º/1/2027; Lei 10.833, art. 67);
+  - na **revisão aduaneira**: identificar produto desembaraçado em canal verde ou amarelo e já consumido.
+
+> [!quote]- Texto literal: RA, art. 667 (Planalto)
+> Art. 667. As mercadorias descritas de forma semelhante em diferentes declarações aduaneiras do mesmo contribuinte, salvo prova em contrário, são presumidas idênticas para fins de determinação do tratamento tributário ou aduaneiro (Lei nº 10.833, de 2003, art. 68, caput).
+>
+> Parágrafo único. Para efeito do disposto no caput, a identificação das mercadorias poderá ser realizada, no curso do despacho aduaneiro ou em outro momento, com base em documentos, inclusive obtidos junto a clientes ou fornecedores, ou no processo produtivo em que tenham sido ou venham a ser utilizadas (Lei nº 10.833, de 2003, art. 68, parágrafo único).
+
+> [!tip]- Lupa: presunção relativa, a qualquer tempo
+> **A ideia em uma frase:** o fisco pode usar a DI anterior do mesmo importador para identificar a mercadoria de hoje, durante ou depois do despacho, e o importador pode provar o contrário.
+> **Na prova:** inédita do PDF: a identificação por presunção de identidade "só pode ser feita no curso do despacho" = **errado** (no curso **ou em outro momento**, notadamente na revisão aduaneira) (p. 113–114).
+> **O erro clássico:** tratar a presunção como absoluta, ou estendê-la a declarações de **outro** contribuinte.
+
+> [!info]- Ponte
+> - [[#II: sujeitos e mercadoria não identificada]]: a mercadoria não identificada.
+> - [[#Avaria, extravio e acréscimo; responsável pelo extravio (RA, arts. 89, 110, 649 e 660 a 664)]]: o extravio.
+> - [[#Revisão aduaneira (RA, art. 638)]]: a revisão depois do desembaraço.
+
+### Tráfego postal e remessas internacionais (RA, art. 668)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **RA:** um artigo só: <mark>compete à RFB o controle aduaneiro de malas e remessas postais internacionais</mark> (art. 668). O resto está em norma da RFB, sobretudo a **IN RFB 1.737/2017** (segundo o PDF, p. 114).
+- **Duas espécies** (segundo o PDF, p. 115):
+  - **Remessa Postal Internacional (RPI)**, pelos **Correios** (ECT): objeto de correspondência, **Mala M** (só impressos, de um remetente a um destinatário), encomenda e remessa expressa postal;
+  - **Remessa Expressa Internacional (REI)**, por **empresa de courier**, via aérea e "porta a porta".
+- **Despacho de importação** (segundo o PDF, p. 116–121):
+  - feito pela **ECT ou pelo courier**, em recinto alfandegado, com **DIR** (Declaração de Importação de Remessa) no Siscomex Remessa, para bens de até <mark>US$ 3.000</mark>;
+  - sem despacho: mala **diplomática** ou consular; desembaraço sem despacho para remessas só de documentos, cartas, cartões, impressos e a Mala M;
+  - DIR sem limite de valor para documentos, retornos alheios à vontade do remetente, missões diplomáticas, entes públicos com isenção ou imunidade e outros casos;
+  - pessoa jurídica que revende ou industrializa só usa DIR sem LI e até **US$ 150.000** por ano; pessoa física **não** importa para revenda (salvo produtor rural, artesão, artista ou assemelhado);
+  - prazos: exigência a cumprir em **30 dias**; vencido, a ECT ou o courier pede em **15 dias** o cancelamento e a devolução; prazo de guarda de **20 dias** depois da liberação com tributo a pagar;
+  - a remessa **não pode ser desmembrada** nem desembaraçada em parte (salvo retenção ou apreensão de parte); o **fracionamento** para iludir tributo ou controle dá **perdimento** (art. 689, XVI).
+- **Tributação:** RTS, só II, com isenção de IPI, PIS e COFINS, até US$ 3.000; fora do RTS: bebida alcoólica, fumo e tabacaria. Medicamento acabado para pessoa física, até **US$ 10.000**: alíquota **zero**.
+  - ⚠️ **Remessa Conforme:** este PDF (p. 119–120) dá **20% até US$ 50** e dedução de **US$ 20**; o PDF da Nota 02 dá **zero até US$ 50** e dedução de **US$ 30**. Divergência resolvida em 13/12/2026: os dois estão certos, cada um num período (20%/US$ 20 até 11/5/2026; 0%/US$ 30 desde 12/5/2026, Portaria MF 1.342/2026). Valores e fonte em [[#II: regimes de tributação simplificada, especial e unificada]].
+- **Exportação** (segundo o PDF, p. 122–123): **DRE** até **US$ 1.000** por remessa (pessoa jurídica, produtor rural, artesão ou pessoa física sem fim comercial); **DSE** formulário; **DU-E** obrigatória se houver anuência ou IE. Não se exportam por remessa: cigarros (salvo fabricante com registro especial), moeda corrente (salvo comemorativa) e o que a legislação postal ou aérea proíbe.
+
+> [!quote]- Texto literal: RA, art. 668 (Planalto)
+> Art. 668. Compete à Secretaria da Receita Federal do Brasil o controle aduaneiro de malas e remessas postais internacionais (Decreto-Lei nº 37, de 1966, art. 61).
+
+> [!tip]- Lupa: RPI × REI, DIR × DSI × DUIMP
+> **A ideia em uma frase:** Correios → remessa **postal**; courier → remessa **expressa**; e o tipo de declaração depende de valor e de quem importa.
+> **Passo a passo:** (1) até US$ 3.000, sem vedação → DIR. (2) Não cabe DIR, mas está até US$ 3.000 → DSI (com ou sem RTS). (3) Nada disso → DI ou DUIMP, no regime comum, e o destinatário tem de ser pessoa jurídica.
+> **O erro clássico:** pôr o despacho da remessa na mão do destinatário. Quem promove o despacho é a ECT ou o courier.
+
+> [!info]- Ponte
+> - [[#II: regimes de tributação simplificada, especial e unificada]]: o RTS e o Remessa Conforme.
+> - [[#Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)]]: DSI, DIR e NTS.
+> - [[#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]]: incisos XV e XVI (falsa declaração e fracionamento de remessas).
+> - [[#Verificação de origem não preferencial: país de origem, transformação substancial, competência e multas (Lei 12.546/2011, arts. 28 a 45)]]: a origem da mercadoria importada, inclusive por remessa, quando há medida de defesa comercial.
+
 ## Tributos incidentes sobre o comércio exterior
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - Ficha RFB/FGV (`parcial`): [[02 - Tributos Incidentes sobre o Comércio Exterior (II, IE, IPI, CIDE e Taxa Siscomex)]]
@@ -1021,6 +2177,91 @@ cssclasses:
 
 > [!info]- Ponte
 > - [[#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]]: é na conferência final de manifesto que o extravio aparece e vira exigência contra o transportador.
+
+### Avaria, extravio e acréscimo; responsável pelo extravio (RA, arts. 89, 110, 649 e 660 a 664)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceitos (art. 649):**
+  - **avaria**: qualquer prejuízo à mercadoria ou ao envoltório; é **total** a que descaracteriza a mercadoria;
+  - **extravio**: <mark>toda e qualquer falta de mercadoria</mark>, salvo erro inequívoco ou comprovado de expedição;
+  - **acréscimo**: excesso de volume ou de mercadoria em relação ao manifesto (p. 14–15).
+- **Avaria → base menor:** a pedido do interessado, o valor aduaneiro cai **proporcionalmente ao prejuízo** para o cálculo do II (art. 89). Exemplo do PDF: máquina de R$ 100 mil com avaria de R$ 30 mil paga II sobre R$ 70 mil (p. 15).
+- **Extravio → tributo do responsável:** o II e os demais tributos, **inclusive multas**, são exigidos do responsável por **lançamento de ofício em auto de infração**, no rito do Decreto 70.235/1972 (art. 660). A antiga **vistoria aduaneira** foi revogada (Decreto 8.010/2013) (p. 15–16).
+- **Quem responde:**
+
+| Momento / fato | Responsável |
+| --- | --- |
+| Extravio constatado **até a conclusão da descarga** | **transportador** (art. 660, § 1º, I) |
+| Substituição de mercadoria após o embarque; volume descarregado **com indícios de violação**; volume com **peso ou dimensão inferior** ao do conhecimento ou manifesto | **transportador** (art. 661) |
+| Extravio de mercadoria **sob custódia**, depois da descarga | **depositário** (arts. 660, § 1º, II, e 662) |
+| Volumes recebidos **sem ressalva ou protesto** | <mark>presume-se o depositário</mark> (art. 662, par. ún.) |
+| Entidade da administração indireta, concessionária ou permissionária que seja depositária ou transportadora | responde também (art. 663) |
+
+- **Exclusão:** <mark>caso fortuito ou força maior</mark> (art. 664); protesto formado a bordo só vale se **ratificado pelo juiz** (par. ún.). Segundo o PDF, roubo de carga pode ser força maior se houve as cautelas devidas (p. 17).
+- **Dispensa do lançamento:** se o importador ou o responsável **assumir espontaneamente** o pagamento (art. 660, § 2º).
+- **Restituição ao importador:** extravio ou avaria dão restituição do II (art. 110, II): na avaria, proporcional; no extravio, **integral**, e <mark>não depende de o responsável pagar antes</mark> (§ 1º) (p. 17–18).
+
+> [!quote]- Texto literal: RA, arts. 89, 110, 649 e 660 a 664 (Planalto)
+> Art. 89. No caso de avaria, o valor aduaneiro da mercadoria será reduzido proporcionalmente ao prejuízo, para efeito de cálculo do imposto, a pedido do interessado (Decreto-Lei nº 37, de 1966, art. 25, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Art. 110. Caberá restituição total ou parcial do imposto pago indevidamente, nos seguintes casos:
+>
+> (...)
+>
+> II - verificação de extravio ou de avaria (Decreto-Lei nº 37, de 1966, art. 28, caput, inciso II); (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> (...)
+>
+> § 1º Na hipótese de que trata o inciso II, a restituição independerá de prévia indenização, por parte do responsável, da importância devida à Fazenda Nacional.
+>
+> Art. 649. Para os fins deste Decreto, considera-se (Decreto-Lei nº 37, de 1966, art. 60, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 40): (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - avaria, qualquer prejuízo que sofrer a mercadoria ou o seu envoltório;
+>
+> II - extravio - toda e qualquer falta de mercadoria, ressalvados os casos de erro inequívoco ou comprovado de expedição; e (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III - acréscimo, qualquer excesso de volume ou de mercadoria, em relação à quantidade registrada em manifesto ou em declaração de efeito equivalente.
+>
+> Parágrafo único. Será considerada total a avaria que acarrete a descaracterização da mercadoria.
+>
+> Art. 660. Os créditos relativos aos tributos e direitos correspondentes às mercadorias extraviadas na importação, inclusive multas, serão exigidos do responsável por meio de lançamento de ofício, formalizado em auto de infração, observado o disposto no Decreto nº 70.235, de 1972 (Decreto-Lei nº 37, de 1966, art. 60, § 1º, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> § 1º Para os efeitos do disposto no caput, considera-se responsável (Decreto-Lei nº 37, de 1966, art. 60, § 2º, com a redação dada pela Lei nº 12.350, de 2010, art. 40): (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> I - o transportador, quando constatado o extravio até a conclusão da descarga da mercadoria no local ou recinto alfandegado, observado o disposto no art. 661; ou (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> II - o depositário, quando o extravio for constatado em mercadoria sob sua custódia, em momento posterior ao referido no inciso I. (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> § 2º Fica dispensado o lançamento de ofício de que trata o caput na hipótese de o importador ou de o responsável assumir espontaneamente o pagamento dos créditos (Decreto-Lei nº 37, de 1966, art. 60, § 3º, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Incluído pelo Decreto nº 8.010, de 2013)
+>
+> Art. 661. Para efeitos fiscais, é responsável o transportador quando (Decreto-Lei nº 37, de 1966, art. 41): (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> I - constatado que houve, após o embarque, substituição de mercadoria; (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> II - houver extravio de mercadoria em volume descarregado com indícios de violação; ou (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> III - o volume for descarregado com peso ou dimensão inferior ao constante no conhecimento de carga, no manifesto ou em documento de efeito equivalente. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Art. 662. Para efeitos fiscais, o depositário responde por extravio de mercadoria sob sua custódia. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Parágrafo único. Presume-se a responsabilidade do depositário no caso de volumes recebidos sem ressalva ou sem protesto.
+>
+> Art. 663. Para efeitos fiscais, as entidades da administração pública indireta e as empresas concessionárias ou permissionárias de serviço público, quando depositárias ou transportadoras, respondem por extravio de mercadoria sob sua custódia. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Art. 664. A responsabilidade a que se refere o art. 660 pode ser excluída nas hipóteses de caso fortuito ou força maior. (Redação dada pelo Decreto nº 8.010, de 2013)
+>
+> Parágrafo único. Para os fins de que trata o caput, os protestos formados a bordo de navio ou de aeronave somente produzirão efeito se ratificados pela autoridade judiciária competente. (Incluído pelo Decreto nº 8.010, de 2013)
+
+> [!tip]- Lupa: transportador × depositário
+> **A ideia em uma frase:** a responsabilidade passa do transportador para o depositário no momento da **entrega sem ressalva**.
+> **Passo a passo:** (1) o volume chegou violado, mais leve, menor ou trocado? → transportador. (2) O depositário recebeu sem ressalva e depois sumiu? → depositário (presunção). (3) Força maior comprovada → ninguém responde pelo tributo do extravio. (4) O importador que já pagou pede restituição integral, sem esperar o responsável.
+> **Na prova:** inédita do PDF: "o **depositário** será responsável quando houver extravio em volume descarregado com indícios de violação" = **errado** (é o **transportador**) (p. 18). Na **Q57** do AFRFB 2023, a mercadoria em trânsito extraviada pagava II.
+> **O erro clássico:** pensar que extravio apaga o tributo. O tributo continua; só muda de devedor.
+
+> [!info]- Ponte
+> - [[#II: não ocorrência e não incidência]]: o extravio como fato gerador e a Q57.
+> - [[#II: restituição e compensação]]: o art. 110 inteiro.
+> - [[#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]]: a conferência final do manifesto, onde a falta aparece.
 
 ### II: sujeitos e mercadoria não identificada
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -2208,486 +3449,6 @@ cssclasses:
 > **Exemplo do PDF (p. 210):** EPP com R$ 1.000.000 de receita de exportação apura **R$ 30.000** (3%); empresa grande, **R$ 1.000** (0,1%). Desse valor, 17,84% é PIS e 82,16% é COFINS.
 > **O erro clássico:** atrelar os 3% à opção pelo Simples (o critério é o **porte**), dar o Reintegra à trading (é de quem vende a ela) ou negar o ressarcimento em dinheiro (ele existe, ao lado da compensação).
 
-## Controle aduaneiro de mercadorias, decadência e prescrição
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`fichado`): [[03 - Controle Aduaneiro de Mercadorias, Revisão Aduaneira, Decadência e Prescrição]]
-
-> [!info] Fonte e data do texto
-> **Lastro:** Prof. Ricardo Vale, *Legislação Aduaneira para Receita Federal (Auditor Fiscal)*, aula 3 (Estratégia, PDF de 122 págs: `inbox/RFB/Legislacao-Aduaneira/3. Controle Aduaneiro de Mercadorias.pdf`); as páginas desta seção são as desse PDF. Lote A: controle aduaneiro e despacho de importação (p. 3-29). Lote B: lançamento, acréscimos, decadência e prescrição, conta e ordem × encomenda (p. 29-38) e despacho de exportação (p. 73-83). Lote C: casos especiais (p. 95-101), revisão aduaneira (p. 102-104) e atividades relacionadas aos serviços aduaneiros (p. 104-122).
-> **Texto literal:** Regulamento Aduaneiro (**Decreto 6.759/2009**), **Lei 9.430/1996** (multa de ofício) e **Lei 9.611/1998** (transporte multimodal), páginas compiladas do Planalto baixadas em **05/12/2026** (cópias em `.vault-meta/leis/`), só a redação vigente (ordinais "1o" normalizados para "1º").
-> ⚠️ **RA desatualizado:** o art. 725 ainda traz 150% para a multa qualificada (a Lei 14.689/2023 baixou para 100%) e os arts. 584 e 585 tratam do Registro de Exportação, substituído pela **DU-E** (IN RFB 1.702/2017). Órgãos com nome antigo no RA: DNPM (hoje ANM, art. 635), Ministério dos Transportes no registro do OTM (hoje ANTT, art. 811) e Ministério de Minas e Energia no gás natural (o PDF fala em ANP, art. 618-A).
-> ⚠️ **DI × DUIMP:** o RA ainda fala em **declaração de importação (DI)**, registrada no SISCOMEX. O Novo Processo de Importação troca a DI pela **DUIMP**, registrada no Portal Único; os dois fluxos convivem enquanto a DI é desligada. As regras gerais do RA valem para os dois; o fluxo da DI está na IN SRF 680/2006 e o da DUIMP na Portaria COANA 165/2024 (segundo o PDF, p. 5).
-> **Só pelo PDF, sem conferência na fonte oficial:** regras de IN e portaria (licenciamento pela Portaria SECEX 249/2023, canais da DUIMP, prazo de 16 dias para apurar fraude, entrega antes da conclusão da conferência, desembaraço que só depende de laudo, hipóteses da DSI da IN SRF 611/2006, NTS, OEA da IN RFB 2.318/2026) e a tese do Tema 1.042 do STF; no lote B, Tema 863, IN RFB 1.861/2018 (conta e ordem e encomenda) e IN RFB 1.702/2017 (DU-E, canais, RUC/CCT, despacho fracionado, cancelamento automático); no lote C, o perdimento de produto com marca falsificada na prática, a ANTT no registro do OTM (Decreto 3.411/2000) e a responsabilidade fiscal do OTM durante o trânsito.
-
-> [!example]- Cobrado em prova
-> - **RFB 2023 (FGV):** nenhuma questão de despacho de importação na prova de AFRFB (Q51 a Q60 de Aduaneira).
-> - **RFB 2023, Q44 (AFRFB, FGV, Comércio Internacional):** transporte multimodal; o OTM responde por unitização/desunitização **e** consolidação/desconsolidação (Lei 9.611, art. 3º) → [[#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]] (p. 113)
-> - **RFB 2023, Analista Tributário (FGV):** gabarito (A), "toda mercadoria procedente do exterior, importada a título definitivo ou não, sujeita ou não ao II" passa por despacho (art. 543). Erradas: despacho só em zona primária; declarações sem efeito fiscal no abandono (art. 549 diz o contrário); conhecimento de carga sem documento equivalente (art. 553, I) → [[#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]] (p. 42-43)
-> - **AFRFB 2014 (ESAF), adaptadas pelo PDF:** canal cinza = exame documental + verificação + apuração de indícios de fraude → [[#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]; o cancelamento da declaração **não** exime o importador das infrações → [[#Desembaraço, entrega da mercadoria e cancelamento da declaração (RA, arts. 571 a 577)]] (p. 40-41)
-> - **AFRFB 2010 (curso de formação):** conta e ordem, importador como mero mandatário → [[#Importação por conta e ordem × por encomenda]] (p. 50)
-> - **AFRFB 2000 (ESAF):** ato final = desembaraço (importação) e averbação (exportação); **Ajudante de despachante 2018 (ESAF):** DU-E, despacho domiciliar e RUC → [[#Exportação: canais, conferência, desembaraço, averbação e cancelamento (RA, arts. 589 a 596)]] (p. 84, 88)
-> - **AFRFB 2000 (ESAF):** responsabilidade do OTM perante o contratante e o fisco → [[#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]] (p. 114)
-> - **TTN 1998:** atividades do art. 808 (acompanhar a verificação e receber a mercadoria desembaraçada) → [[#Atividades relacionadas ao despacho, representação e despachante aduaneiro (RA, arts. 808 a 810)]] (p. 113)
-> - **Inéditas do PDF:** cigarro de exportação, marca falsificada, couros em bruto, Kimberley, revisão contada do registro (p. 100-103); irregularidade cadastral do importador impede o registro da DUIMP (p. 40); desembaraço = registro da conclusão da conferência (p. 40)
->
-> Prova resolvida: [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]
-
-### Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **Controle aduaneiro:** competência da RFB sobre tudo o que entra e sai do território aduaneiro. Tem finalidade <mark>extrafiscal</mark> (segurança, saúde, combate a contrabando, descaminho, fraude e **concorrência desleal**); a arrecadação é finalidade <mark style="background:rgba(255,0,0,0.25)">subsidiária</mark> (p. 3-5).
-- **Despacho de importação:** procedimento que verifica a <mark>exatidão dos dados declarados</mark> pelo importador em relação à mercadoria, aos documentos e à legislação (art. 542).
-- **Universalidade:** <mark>toda mercadoria</mark> procedente do exterior, a título definitivo ou não, **<mark style="background:rgba(255,0,0,0.25)">sujeita ou não ao II</mark>**, passa por despacho, com base em declaração à unidade sob cujo controle ela estiver (art. 543), inclusive a **reimportada** (§ único). Pode ser feito em zona primária ou secundária (art. 544).
-  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Mala diplomática (e consular) é dispensada de despacho</mark> (art. 547): só documentos diplomáticos e objetos de uso oficial, com sinais exteriores visíveis, entregue a pessoa credenciada. A **bagagem** do diplomata passa por despacho; só a verificação física é que, em regra, não ocorre (art. 567) (p. 7, 22).
-  - **Urna funerária:** despacho **prioritário** e em **rito sumário**, logo após a descarga, com base no conhecimento de carga; o desembaraço espera a autoridade **sanitária** (art. 548). Vale para a urna com restos mortais; urna como simples mercadoria segue o trâmite normal (p. 27).
-- **Modalidades** (p. 8-9): **consumo** (importação definitiva; também o **drawback**, o único regime especial despachado para consumo, a entrada em área especial **sem** isenção e a nacionalização de mercadoria admitida em regime especial), **admissão** (regimes especiais e áreas especiais **com** isenção) e **internação** (saída da ZFM ou de ALC para o resto do país). Pela IN SRF 680/2006 são só duas (consumo e admissão); a internação tem norma própria (IN SRF 242/2002).
-- **Início:** <mark>na data do registro da declaração</mark>, que é a sua numeração pela RFB no SISCOMEX (art. 545). O registro é o momento do **fato gerador do II**, do débito dos tributos e da **perda da espontaneidade** (p. 14). As declarações do importador **subsistem** mesmo se o despacho for interrompido e a mercadoria abandonada (art. 549).
-  - Na **DUIMP**, o registro **antecipado** (antes da chegada da carga) virou a **regra**; na DI era exceção. Com registro antecipado, o desembaraço só vem depois de complementar os dados após a descarga e pagar eventual diferença, mas os tributos seguem a legislação da **data do registro** (segundo o PDF, p. 15).
-- **Prazos para iniciar o despacho** (art. 546; abandono pelo art. 642):
-
-| Situação | Prazo |
-| --- | --- |
-| Recinto alfandegado de **zona primária** | <mark>90 dias da descarga</mark> |
-| Remessa postal (importação comum) | 90 dias do aviso de chegada |
-| Recinto alfandegado de **zona secundária** | 45 dias depois de esgotada a permanência, que é de **75 dias** da entrada (art. 642, § 2º) |
-| Entreposto aduaneiro | 45 dias depois de esgotado o prazo do regime |
-| **Bagagem** (acompanhada ou desacompanhada) | 45 dias da chegada ao país |
-| Naufrágio e outros acidentes | 60 dias da notificação (art. 640) |
-| Relevação do perdimento ou reconhecimento do direito de despachar | 30 dias da ciência |
-| Despacho **interrompido** por ação ou omissão do importador | abandono após **60 dias** |
-
-- Passado o prazo, a mercadoria é **abandonada** e abre-se o processo de perdimento. Mas, <mark>antes de aplicada a pena de perdimento</mark>, o importador ainda pode iniciar o despacho pagando os tributos com **juros e multa de mora** e as despesas de armazenagem (art. 643).
-
-> [!quote]- Texto literal: RA, arts. 542 a 549, 642 e 643 (Planalto)
-> Art. 542. Despacho de importação é o procedimento mediante o qual é verificada a exatidão dos dados declarados pelo importador em relação à mercadoria importada, aos documentos apresentados e à legislação específica.
->
-> Art. 543. Toda mercadoria procedente do exterior, importada a título definitivo ou não, sujeita ou não ao pagamento do imposto de importação, deverá ser submetida a despacho de importação, que será realizado com base em declaração apresentada à unidade aduaneira sob cujo controle estiver a mercadoria (Decreto-Lei nº 37, de 1966, art. 44, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
->
-> Parágrafo único. O disposto no caput aplica-se inclusive às mercadorias reimportadas e às referidas nos incisos I a V do art. 70.
->
-> Art. 544. O despacho de importação poderá ser efetuado em zona primária ou em zona secundária (Decreto-Lei nº 37, de 1966, art. 49, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
->
-> Art. 545. Tem-se por iniciado o despacho de importação na data do registro da declaração de importação.
->
-> § 1º O registro da declaração de importação consiste em sua numeração pela Secretaria da Receita Federal do Brasil, por meio do SISCOMEX.
->
-> § 2º A Secretaria da Receita Federal do Brasil disporá sobre as condições necessárias ao registro da declaração de importação e sobre a dispensa de seu registro no SISCOMEX.
->
-> Art. 546. O despacho de importação deverá ser iniciado em (Decreto-Lei nº 37, de 1966, art. 44, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º):
->
-> I - até noventa dias da descarga, se a mercadoria estiver em recinto alfandegado de zona primária;
->
-> II - até quarenta e cinco dias após esgotar-se o prazo de permanência da mercadoria em recinto alfandegado de zona secundária; e
->
-> III - até noventa dias, contados do recebimento do aviso de chegada da remessa postal.
->
-> Art. 547. Está dispensada de despacho de importação a entrada, no País, de mala diplomática, assim considerada a que contenha tão-somente documentos diplomáticos e objetos destinados a uso oficial (Convenção de Viena sobre Relações Diplomáticas, Artigo 27, promulgada pelo Decreto nº 56.435, de 1965).
->
-> § 1º A mala diplomática deverá conter sinais exteriores visíveis que indiquem seu caráter e ser entregue a pessoa formalmente credenciada pela Missão Diplomática.
->
-> § 2º Aplica-se o disposto neste artigo à mala consular (Convenção de Viena sobre Relações Consulares, Artigo 35, promulgada pelo Decreto nº 61.078, de 1967).
->
-> Art. 548. O despacho de importação de urna funerária será realizado em caráter prioritário e mediante rito sumário, logo após a sua descarga, com base no respectivo conhecimento de carga ou em documento de efeito equivalente.
->
-> Parágrafo único. O desembaraço aduaneiro da urna somente será efetuado após a manifestação da autoridade sanitária competente.
->
-> Art. 549. As declarações do importador subsistem para quaisquer efeitos fiscais, ainda que o despacho de importação seja interrompido e a mercadoria abandonada (Decreto-Lei nº 37, de 1966, art. 45, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
->
-> (...)
->
-> Art. 642. Considera-se abandonada a mercadoria que permanecer em recinto alfandegado sem que o seu despacho de importação seja iniciado no decurso dos seguintes prazos (Decreto-Lei nº 1.455, de 1976, art. 23, incisos II e III):
->
-> I - noventa dias:
->
-> a) da sua descarga; e
->
-> b) do recebimento do aviso de chegada da remessa postal internacional sujeita ao regime de importação comum;
->
-> II - quarenta e cinco dias:
->
-> a) após esgotar-se o prazo de sua permanência em regime de entreposto aduaneiro;
->
-> b) após esgotar-se o prazo de sua permanência em recinto alfandegado de zona secundária; e
->
-> c) da sua chegada ao País, trazida do exterior como bagagem, acompanhada ou desacompanhada; e
->
-> III - sessenta dias da notificação a que se refere o art. 640.
->
-> § 1º Considera-se também abandonada a mercadoria que permaneça em recinto alfandegado, e cujo despacho de importação:
->
-> I - não seja iniciado ou retomado no prazo de trinta dias da ciência (Decreto-Lei nº 1.455, de 1976, art. 23, inciso II; e Lei nº 9.779, de 1999, art. 18, caput):
->
-> a) da relevação da pena de perdimento aplicada; ou
->
-> b) do reconhecimento do direito de iniciar ou de retomar o despacho; ou
->
-> II - tenha seu curso interrompido durante sessenta dias, por ação ou por omissão do importador (Decreto-Lei nº 1.455, de 1976, art. 23, inciso II, alínea “b”).
->
-> § 2º O prazo a que se refere a alínea “b” do inciso II do caput é de setenta e cinco dias, contados da data de entrada da mercadoria no recinto.
->
-> Art. 643. Nas hipóteses a que se refere o art. 642, o importador, antes de aplicada a pena de perdimento, poderá iniciar o respectivo despacho de importação, mediante o cumprimento das formalidades exigíveis e o pagamento dos tributos incidentes na importação, acrescidos de juros e de multa de mora, e das despesas decorrentes da permanência da mercadoria em recinto alfandegado (Lei nº 9.779, de 1999, art. 18, caput).
-
-> [!tip]- Lupa: quando começa, até quando dá e o que está fora
-> **A ideia em uma frase:** o despacho começa no **registro** da declaração; se ninguém registrar no prazo, a mercadoria vira **abandonada**, e o importador só se salva enquanto o perdimento não for aplicado.
-> **Passo a passo:** (1) onde a mercadoria está? Zona primária → 90 dias da descarga; zona secundária → 75 de permanência + 45; bagagem → 45 da chegada. (2) Venceu? Abandono (art. 642). (3) Perdimento ainda não aplicado? Pode despachar pagando tributos + juros + multa de mora + armazenagem (art. 643).
-> **Na prova:** "toda mercadoria, **sujeita ou não ao II**, passa por despacho"; "mala diplomática é dispensada"; "o despacho se inicia na data do registro".
-> **O erro clássico:** dizer que a bagagem do diplomata é dispensada de despacho (é a **mala** que é); que o despacho sempre se processa com DI ou DUIMP (há a **DSI**, p. 8); ou que o drawback é despachado para admissão (é para **consumo**).
-> **Exemplo ilustrativo (sem lastro):** contêiner descarregado em Santos em 1º/3 → a DUIMP precisa ser registrada até 30/5; sem registro, abandono e processo de perdimento.
-
-> [!info]- Ponte
-> - [[#II: fato gerador e seu momento]]: o registro da declaração como fato gerador do II.
-> - [[#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]]: o registro tira a espontaneidade até o desembaraço.
-> - [[#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]]: os recintos de zona primária e secundária dos prazos.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q70 (gab. A · oficial)
-> **Trecho usado:** "Toda mercadoria procedente do exterior, importada a título definitivo ou não, sujeita ou não ao pagamento do imposto de importação, deverá ser submetida a despacho de importação"
-> **Como cobrou:** literalidade — princípio da universalidade do despacho aduaneiro de importação (RA art. 543)
-> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q70]]
-
-### Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Licenciamento** pelo SISCOMEX, na forma da legislação específica; os órgãos anuentes também se manifestam por ele (art. 550). É **controle administrativo**, anterior ao despacho (p. 12).
-  - Segundo o PDF (Portaria SECEX 249/2023, arts. 20 e 21): a <mark>regra é a importação dispensada de licenciamento</mark>; há licenciamento **automático** (ex.: drawback) e **não automático** (cotas, exame de similaridade, material usado, restrições do Conselho de Segurança da ONU). Na DI o licenciamento é a **LI**; na DUIMP, o **LPCO** (p. 12-13).
-- **Declaração de importação:** <mark>documento base do despacho</mark> (art. 551). Contém a identificação do **importador** e a identificação, **classificação, valor aduaneiro e origem** da mercadoria (§ 1º); a RFB pode exigir outras informações e criar tipos de declaração (§ 2º). A **retificação** é feita pelo importador ou pela autoridade (art. 552).
-- **Instrução** (art. 553): (I) via original do **conhecimento de carga**; (II) via original da **fatura comercial, assinada pelo exportador**; (III) comprovante de pagamento dos tributos, **se exigível**; outros documentos por acordo internacional, lei, regulamento ou ato normativo (§ único), como o certificado de origem do Mercosul (p. 12).
-- **Conhecimento de carga:** prova de <mark>posse ou propriedade</mark> da mercadoria (art. 554); <mark>a cada conhecimento, uma única declaração</mark>, salvo exceções da RFB (art. 555).
-- **Fatura comercial** (art. 557), com a tríade que a banca troca:
-  - **país de origem**: onde foi produzida ou onde houve a **última transformação substancial**;
-  - **país de aquisição**: de onde foi **comprada** para vir ao Brasil, qualquer que seja a origem;
-  - **país de procedência**: onde a mercadoria **estava** no momento da aquisição.
-  - Emendas, ressalvas ou entrelinhas valem se <mark>autenticadas pelo exportador</mark> (§ único). A primeira via é sempre a original, por qualquer processo (art. 559).
-  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">O conhecimento de carga aéreo equipara-se à fatura</mark> se trouxer quantidade, espécie e valor (art. 560). O **visto consular** só é exigido por ato da RFB a pedido da CAMEX (art. 561).
-- **Origem favorecida:** comprovada por qualquer meio idôneo, conforme o acordo internacional (art. 563).
-
-> [!quote]- Texto literal: RA, arts. 550, 551, 553 a 555, 557, 560, 561 e 563 (Planalto)
-> Art. 550. A importação de mercadoria está sujeita, na forma da legislação específica, a licenciamento, por meio do SISCOMEX.
->
-> § 1º A manifestação de outros órgãos, a cujo controle a mercadoria importada estiver sujeita, também ocorrerá por meio do SISCOMEX.
->
-> (...)
->
-> Art. 551. A declaração de importação é o documento base do despacho de importação (Decreto-Lei nº 37, de 1966, art. 44, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
->
-> § 1º A declaração de importação deverá conter:
->
-> I - a identificação do importador; e
->
-> II - a identificação, a classificação, o valor aduaneiro e a origem da mercadoria.
->
-> § 2º A Secretaria da Receita Federal do Brasil poderá:
->
-> I - exigir, na declaração de importação, outras informações, inclusive as destinadas a estatísticas de comércio exterior; e
->
-> II - estabelecer diferentes tipos de apresentação da declaração de importação, apropriados à natureza dos despachos, ou a situações específicas em relação à mercadoria ou a seu tratamento tributário.
->
-> (...)
->
-> Art. 553. A declaração de importação será obrigatoriamente instruída com (Decreto-Lei nº 37, de 1966, art. 46, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º): (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> I - a via original do conhecimento de carga ou documento de efeito equivalente;
->
-> II - a via original da fatura comercial, assinada pelo exportador; e (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> III - o comprovante de pagamento dos tributos, se exigível. (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> Parágrafo único. Poderão ser exigidos outros documentos instrutivos da declaração aduaneira em decorrência de acordos internacionais ou por força de lei, de regulamento ou de outro ato normativo. (Incluído pelo Decreto nº 8.010, de 2013)
->
-> Art. 554. O conhecimento de carga original, ou documento de efeito equivalente, constitui prova de posse ou de propriedade da mercadoria (Decreto-Lei nº 37, de 1966, art. 46, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
->
-> Parágrafo único. A Secretaria da Receita Federal do Brasil poderá dispor sobre hipóteses de não-exigência do conhecimento de carga para instrução da declaração de importação.
->
-> Art. 555. A cada conhecimento de carga deverá corresponder uma única declaração de importação, salvo exceções estabelecidas pela Secretaria da Receita Federal do Brasil.
->
-> (...)
->
-> Art. 557. A fatura comercial deverá conter as seguintes indicações:
->
-> VIII - país de origem, como tal entendido aquele onde houver sido produzida a mercadoria ou onde tiver ocorrido a última transformação substancial;
->
-> IX - país de aquisição, assim considerado aquele do qual a mercadoria foi adquirida para ser exportada para o Brasil, independentemente do país de origem da mercadoria ou de seus insumos;
->
-> X - país de procedência, assim considerado aquele onde se encontrava a mercadoria no momento de sua aquisição;
->
-> Parágrafo único. As emendas, ressalvas ou entrelinhas feitas na fatura deverão ser autenticadas pelo exportador.
->
-> (...)
->
-> Art. 560. Equipara-se à fatura comercial, para todos os efeitos, o conhecimento de carga aéreo, desde que nele constem as indicações de quantidade, espécie e valor das mercadorias que lhe correspondam (Decreto-Lei nº 37, de 1966, art. 46, § 1º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
->
-> Art. 561. Poderá ser estabelecida, por ato normativo da Secretaria da Receita Federal do Brasil, à vista de solicitação da Câmara de Comércio Exterior, a exigência de visto consular em fatura comercial (Decreto-Lei nº 37, de 1966, art. 46, § 2º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
->
-> Parágrafo único. O visto a que se refere o caput poderá ser substituído por declaração de órgão público ou de entidade representativa de exportadores, no país de procedência ou na comunidade econômica a que pertencerem.
->
-> (...)
->
-> Art. 563. No caso de mercadoria que goze de tratamento tributário favorecido em razão de sua origem, a comprovação desta será feita por qualquer meio julgado idôneo, em conformidade com o estabelecido no correspondente acordo internacional, atendido o disposto no art. 117.
-
-> [!info]- Ponte
-> - [[#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]]: o conhecimento de carga no controle do veículo.
-> - [[#II: imunidades e exame de similaridade]]: o exame de similaridade que leva ao licenciamento não automático.
-
-### Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Finalidade:** <mark>identificar o importador</mark>, verificar a mercadoria e a correção das informações sobre **natureza, classificação fiscal, quantificação e valor**, e confirmar o cumprimento das obrigações fiscais e outras (art. 564). A conferência é **uma etapa** do despacho, não o despacho inteiro (p. 18).
-- **Canais de seleção** definem o tipo e a amplitude do controle (art. 564, § único). Segundo o PDF (p. 16-17):
-
-| Canal | O que se faz |
-| --- | --- |
-| **Verde** | desembaraço automático, sem exame documental nem físico |
-| **Amarelo** | só exame **documental** |
-| **Vermelho** | exame documental + **verificação física** |
-| **Cinza** | documental + física + <mark>apuração de elementos indiciários de fraude</mark> |
-
-  - A seleção sai do **gerenciamento de riscos** (regularidade fiscal, habitualidade, natureza, volume e valor, origem, procedência, capacidade do importador, histórico), não é aleatória nem discricionária. Na **DUIMP** há **duas** parametrizações (riscos aduaneiros, com 4 canais, e riscos administrativos dos anuentes, com 3) e vale o canal de <mark>maior amplitude</mark>. Mesmo no verde, o chefe da unidade pode mandar conferir se souber de indício (segundo o PDF, p. 17).
-  - O prazo para apurar indícios de fraude no curso da conferência, em qualquer canal, é de **16 dias** da distribuição da declaração ao AFRFB (segundo o PDF, p. 20).
-- **Onde:** zona primária ou secundária (art. 565). Na secundária: recinto alfandegado; **estabelecimento do importador** (em ato de fiscalização ou para completar a conferência iniciada na primária); ou, excepcionalmente, outro local com anuência prévia (§ 1º).
-- **Verificação física:** feita pelo <mark>Auditor-Fiscal</mark> ou, **sob a supervisão dele, pelo Analista-Tributário**, na presença do viajante, do importador ou de representantes (art. 566). Em recinto alfandegado basta a presença do **depositário**; com mercadoria sob responsabilidade do transportador, a do **transportador**, que passam a representar o importador (§§ 1º a 3º). Admite **seleção e amostragem** (art. 568) e **perícia** (art. 569). É agendada, e o importador pode acompanhar de forma remota (segundo o PDF, p. 19).
-- **Bagagem diplomática e consular** (missões permanentes): <mark style="background:rgba(255,0,0,0.25)">não está sujeita a verificação, salvo fundadas razões</mark> de que contenha bens para uso diverso das Convenções de Viena ou de importação proibida; aí a verificação é feita na presença do interessado ou de representante autorizado (art. 567) (p. 22-23).
-
-> [!quote]- Texto literal: RA, arts. 564 a 569 (Planalto)
-> Art. 564. A conferência aduaneira na importação tem por finalidade identificar o importador, verificar a mercadoria e a correção das informações relativas a sua natureza, classificação fiscal, quantificação e valor, e confirmar o cumprimento de todas as obrigações, fiscais e outras, exigíveis em razão da importação.
->
-> Parágrafo único. A fim de determinar o tipo e a amplitude do controle a ser efetuado na conferência aduaneira, serão adotados canais de seleção (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigos 64 e 65, aprovada pela Decisão do Conselho do Mercado Comum - CMC n 50, aprovada no âmbito do Mercosul, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Incluído pelo Decreto nº 8.010, de 2013)
->
-> Art. 565. A conferência aduaneira poderá ser realizada na zona primária ou na zona secundária (Decreto-Lei nº 37, de 1966, art. 49, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
->
-> § 1º A conferência aduaneira, quando realizada na zona secundária, poderá ser feita:
->
-> I - em recintos alfandegados;
->
-> II - no estabelecimento do importador:
->
-> a) em ato de fiscalização; ou
->
-> b) como complementação da iniciada na zona primária; ou
->
-> III - excepcionalmente, em outros locais, mediante prévia anuência da autoridade aduaneira.
->
-> § 2º A Secretaria da Receita Federal do Brasil estabelecerá termos e condições para a realização da conferência aduaneira em recinto não-alfandegado de zona secundária, na forma do inciso III do § 1º.
->
-> Art. 566. A verificação da mercadoria, no curso da conferência aduaneira ou em outra ocasião, será realizada por Auditor-Fiscal da Receita Federal do Brasil, ou sob a sua supervisão, por Analista-Tributário, na presença do viajante, do importador ou de seus representantes (Decreto-Lei nº 37, de 1966, art. 50, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> § 1º Na hipótese de mercadoria depositada em recinto alfandegado, a verificação poderá ser realizada na presença do depositário ou de seus prepostos, dispensada a exigência da presença do importador (Decreto-Lei nº 37, de 1966, art. 50, § 1º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
->
-> § 2º A verificação de bagagem ou de outra mercadoria que esteja sob a responsabilidade do transportador poderá ser realizada na presença deste ou de seus prepostos, dispensada a exigência da presença do viajante ou do importador (Decreto-Lei nº 37, de 1966, art. 50, § 2º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
->
-> § 3º Nas hipóteses dos §§ 1º e 2o, o depositário e o transportador, ou seus prepostos, representam o viajante ou o importador, para efeitos de identificação, quantificação e descrição da mercadoria verificada (Decreto-Lei nº 37, de 1966, art. 50, § 3º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
->
-> Art. 567. A bagagem dos integrantes de missões diplomáticas e de repartições consulares de caráter permanente não está sujeita a verificação, salvo se existirem fundadas razões para se supor que contenha bens (Convenção de Viena sobre Relações Diplomáticas, Artigo 36, parágrafo 2, promulgada pelo Decreto nº 56.435, de 1965, e Convenção de Viena sobre Relações Consulares, Artigo 50, parágrafo 3, promulgada pelo Decreto nº 61.078, de 1967):
->
-> I - destinados a uso diverso do previsto nas respectivas Convenções de Viena sobre Relações Diplomáticas e Consulares; ou
->
-> II - de importação proibida.
->
-> Parágrafo único. A verificação da bagagem, havendo as fundadas razões a que se refere o caput, deverá ser realizada na presença do interessado ou de seu representante formalmente autorizado.
->
-> Art. 568. Na verificação da mercadoria, poderão ser adotados critérios de seleção e amostragem, conforme o estabelecido em ato normativo da Secretaria da Receita Federal do Brasil (Decreto-Lei nº 37, de 1966, art. 50, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> Art. 569. Na quantificação ou identificação da mercadoria, a fiscalização aduaneira poderá solicitar perícia, observado o disposto no art. 813 e na legislação específica.
-
-> [!tip]- Lupa: os quatro canais e quem verifica
-> **A ideia em uma frase:** cada canal acrescenta uma camada: verde nada, amarelo papel, vermelho papel + mercadoria, cinza papel + mercadoria + investigação de fraude.
-> **Passo a passo:** (1) a banca descreveu só exame de documentos? amarelo. (2) Falou em verificação física sem fraude? vermelho. (3) Falou em indícios de fraude (subfaturamento, falsa origem)? cinza. (4) Quem verifica? AFRFB, ou ATRFB **sob supervisão** do AFRFB; o depositário pode substituir o importador na presença.
-> **Na prova:** item do AFRFB 2014 adaptado: "no canal cinza, será realizado o exame documental, a verificação da mercadoria e a apuração de elementos indiciários de fraude" = **certo** (p. 40).
-> **O erro clássico:** dizer que o canal verde impede qualquer conferência (o chefe pode mandar conferir), que o Analista verifica sozinho, ou que a mala diplomática pode ser verificada com fundadas razões (isso é a **bagagem**; a mala é inviolável).
-
-> [!info]- Ponte
-> - [[#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]]: os poderes da fiscalização que apoiam a conferência.
-
-### Interrupção do despacho e exigência fiscal (RA, art. 570; Tema 1.042 do STF)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Interrupção:** constatada na conferência ocorrência que impeça o prosseguimento, o despacho é <mark>interrompido depois do registro da exigência</mark> pelo AFRFB responsável (art. 570), formalizada no SISCOMEX (p. 20).
-  - Exemplos do § 1º: não apresentar documento **indispensável**; o importador **não comparecer** à verificação quando sua presença for obrigatória.
-  - **Extravio ou avaria:** a autoridade pode deixar o despacho seguir, se não houver inconveniente (§ 1º-A).
-  - Depósito, ônus financeiro ou cambial: o despacho fica interrompido até a satisfação (§ 4º).
-- **Exigência de crédito tributário** (ou de direito antidumping ou compensatório): o importador pode <mark>pagar independentemente de processo</mark> (§ 2º). Se manifestar **inconformidade**, o AFRFB faz o **lançamento** pelo Decreto 70.235/1972 (§ 3º), e o importador discute no PAF.
-- ⚠️ **Súmula 323 do STF × despacho:** a súmula proíbe apreender mercadoria como meio de cobrar tributo, mas o STF entendeu que ela <mark style="background:rgba(255,0,0,0.25)">não se aplica à retenção no despacho aduaneiro</mark> (RE 1.005.563/PR). Tese do **Tema 1.042** (RE 1.090.591/SC): "É constitucional vincular o despacho aduaneiro ao recolhimento de diferença tributária apurada mediante arbitramento da autoridade fiscal" (segundo o PDF, p. 21-22). A SV 48 vai na mesma linha: o ICMS é cobrado no desembaraço.
-- Interrupção por **60 dias** por ação ou omissão do importador = mercadoria **abandonada** (art. 642, § 1º, II).
-
-> [!quote]- Texto literal: RA, art. 570 (Planalto)
-> Art. 570. Constatada, durante a conferência aduaneira, ocorrência que impeça o prosseguimento do despacho, este terá seu curso interrompido após o registro da exigência correspondente, pelo Auditor-Fiscal da Receita Federal do Brasil responsável.
->
-> § 1º Caracterizam a interrupção do curso do despacho, entre outras ocorrências:
->
-> I - a não-apresentação de documentos exigidos pela autoridade aduaneira, desde que indispensáveis ao prosseguimento do despacho; e
->
-> II - o não-comparecimento do importador para assistir à verificação da mercadoria, quando sua presença for obrigatória.
->
-> § 1-A. Quando for constatado extravio ou avaria, a autoridade aduaneira poderá, não havendo inconveniente, permitir o prosseguimento do despacho da mercadoria avariada ou da partida com extravio, observado o disposto nos arts. 89 e 660. (Incluído pelo Decreto nº 8.010, de 2013)
->
-> § 2º Na hipótese de a exigência referir-se a crédito tributário ou a direito antidumping ou compensatório, o importador poderá efetuar o pagamento correspondente, independente de processo. (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> § 3º Havendo manifestação de inconformidade, por parte do importador, em relação à exigência de que trata o § 2º, o Auditor-Fiscal da Receita Federal do Brasil deverá efetuar o respectivo lançamento, na forma prevista no Decreto nº 70.235, de 6 de março de 1972.
->
-> § 4º Quando exigível o depósito ou o pagamento de quaisquer ônus financeiros ou cambiais ou o cumprimento de obrigações semelhantes, o despacho será interrompido até a satisfação da exigência.
-
-> [!tip]- Lupa: a mercadoria fica presa até pagar?
-> **A ideia em uma frase:** no despacho, sim: a mercadoria só é desembaraçada depois de atendida a exigência de crédito (ou com garantia, se o Ministro autorizar), e o STF diz que isso não é a apreensão coercitiva da Súmula 323.
-> **Passo a passo:** (1) a fiscalização registra a exigência → despacho interrompido. (2) O importador concorda → paga sem processo e o despacho segue. (3) Discorda → o AFRFB lança (auto de infração, Decreto 70.235) e a mercadoria só sai com garantia nas hipóteses autorizadas (art. 571, § 1º, I). (4) Fica parado 60 dias por culpa do importador → abandono.
-> **Na prova:** a FGV gosta de testar súmula × tese. "A retenção da mercadoria até o pagamento da diferença arbitrada viola a Súmula 323" = **errado** (Tema 1.042).
-> **O erro clássico:** achar que a inconformidade do importador obriga a liberar a mercadoria, ou que o pagamento da diferença depende de processo administrativo.
-
-> [!info]- Ponte
-> - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: o lançamento e a impugnação depois da inconformidade.
-
-### Desembaraço, entrega da mercadoria e cancelamento da declaração (RA, arts. 571 a 577)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Desembaraço aduaneiro na importação:** o <mark>ato pelo qual é registrada a conclusão da conferência</mark> (art. 571); é o ato final do despacho, depois do qual sai eletronicamente o comprovante de importação (§ 2º) (p. 23). É o **fato gerador do IPI** na importação.
-- **Não será desembaraçada** a mercadoria (art. 571, § 1º):
-  - com **exigência de crédito tributário pendente**, salvo hipóteses autorizadas pelo **Ministro da Fazenda**, mediante **garantia**;
-  - sem os documentos do art. 553 (conhecimento, fatura, comprovante dos tributos).
-- **Outros condicionantes do desembaraço:**
-  - **controle especial, depósito ou ônus financeiro ou cambial**: cumprir antes (art. 572);
-  - **apreensão anulada** por decisão judicial **não transitada em julgado**: garantia (depósito ou fiança) das multas e despesas cambiais, além do pagamento dos tributos (art. 573);
-  - **AFRMM:** informação do pagamento ou da isenção (art. 575).
-- **Mercadoria nociva** à saúde, ao meio ambiente ou à segurança, ou que descumpra controle sanitário, fito ou zoossanitário (mesmo por avaria): <mark>não é desembaraçada</mark>; tem de ser **devolvida ao exterior** ou, se a lei permitir, **destruída**, às expensas do obrigado (art. 574), mesmo sem declaração registrada (§ 2º). Quem é obrigado, nesta ordem (§ 3º):
-  1. o **importador**;
-  2. o **transportador**, se o importador não for identificado;
-  3. o **depositário**, se os dois não cumprirem em **30 dias** da determinação.
-- **Entrega ao importador:** depois do desembaraço, <mark>mediante comprovação do pagamento do ICMS</mark>, salvo disposição em contrário; vale também na entrega antes do desembaraço (art. 576).
-- Segundo o PDF (IN, p. 23-24):
-  - **entrega antes de concluída a conferência**, a pedido do importador e com autorização do responsável pelo despacho, quando manter a carga no recinto for inviável (falta de estrutura, montagem complexa etc.); pode ser condicionada a documentos, verificação, amostras e ao compromisso de não usar a mercadoria até o desembaraço, e é **negada ao inadimplente**;
-  - quando a conferência depende **só de análise laboratorial**, pode haver desembaraço com Termo de Entrega e revisão interna, salvo indício de mercadoria proibida ou de licenciamento novo.
-- **Cancelamento** da declaração registrada: de ofício ou a pedido, nas condições da RFB (art. 577). ⚠️ <mark style="background:rgba(255,0,0,0.25)">Não exime o importador da responsabilidade por infrações</mark> (§ único).
-
-> [!quote]- Texto literal: RA, arts. 571 a 577 (Planalto)
-> Art. 571. Desembaraço aduaneiro na importação é o ato pelo qual é registrada a conclusão da conferência aduaneira (Decreto-Lei nº 37, de 1966, art. 51, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
->
-> § 1º Não será desembaraçada a mercadoria: (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> I - cuja exigência de crédito tributário no curso da conferência aduaneira esteja pendente de atendimento, salvo nas hipóteses autorizadas pelo Ministro de Estado da Fazenda, mediante a prestação de garantia (Decreto-Lei nº 37, de 1966, art. 51, § 1º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º; e Decreto-Lei nº 1.455, de 1976, art. 39); e (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> II - enquanto não apresentados os documentos referidos nos incisos I a III do caput do art. 553. (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> § 2º Após o desembaraço aduaneiro de mercadoria cuja declaração tenha sido registrada no SISCOMEX, será emitido eletronicamente o documento comprobatório da importação.
->
-> Art. 572. Quando se tratar de mercadoria sujeita a controle especial, a depósito ou a pagamento de qualquer ônus financeiro ou cambial, o desembaraço aduaneiro dependerá do prévio cumprimento dessas exigências (Decreto-Lei nº 37, de 1966, arts. 47 e 48, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
->
-> Art. 573. O eventual desembaraço de mercadoria objeto de apreensão anulada por decisão judicial não transitada em julgado dependerá, sempre, da prestação prévia de garantia, na forma de depósito ou fiança idônea, do valor das multas e das despesas de regularização cambial emitidas pela autoridade aduaneira, além do pagamento dos tributos devidos (Decreto-Lei nº 37, de 1966, art. 165, caput).
->
-> Art. 574. Não serão desembaraçadas mercadorias que sejam consideradas, pelos órgãos competentes, nocivas à saúde, ao meio ambiente ou à segurança pública, ou que descumpram controles sanitários, fitossanitários ou zoossanitários, ainda que em decorrência de avaria, devendo tais mercadorias ser obrigatoriamente devolvidas ao exterior ou, caso a legislação permita, destruídas, sob controle aduaneiro, às expensas do obrigado. (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> § 1º O descumprimento da obrigação de que trata o caput será punido com a sanção administrativa de suspensão que trata a alínea “f” do inciso II do caput do art. 735. (Incluído pelo Decreto nº 8.010, de 2013)
->
-> § 2º A obrigação de devolver ou destruir, nos termos deste artigo, aplica-se também a mercadorias para as quais não tenha havido registro de declaração de importação. (Incluído pelo Decreto nº 8.010, de 2013)
->
-> § 3º A obrigação a que se refere o caput é do: (Incluído pelo Decreto nº 8.010, de 2013)
->
-> I - importador; (Incluído pelo Decreto nº 8.010, de 2013)
->
-> II - transportador, se não identificado o importador; ou (Incluído pelo Decreto nº 8.010, de 2013)
->
-> III - depositário, se o transportador ou o importador não cumprir a obrigação no prazo de trinta dias da determinação efetuada pela autoridade aduaneira. (Incluído pelo Decreto nº 8.010, de 2013)
->
-> § 4º Os procedimentos referidos neste artigo não prejudicam a aplicação do disposto no art. 636-A. (Incluído pelo Decreto nº 8.010, de 2013)
->
-> (...)
->
-> Art. 575. O desembaraço aduaneiro fica condicionado ainda à informação do pagamento do adicional ao frete para renovação da marinha mercante, ou de sua isenção, pelo Ministério dos Transportes (Lei nº 10.893, de 2004, art. 12, caput, com a redação dada pela Lei nº 11.434, de 2006, art. 3º).
->
-> (...)
->
-> Art. 576. Após o desembaraço aduaneiro, será autorizada a entrega da mercadoria ao importador, mediante a comprovação do pagamento do ICMS, salvo disposição em contrário (Decreto-Lei nº 37, de 1966, art. 51, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º; e Lei Complementar nº 87, de 1996, art. 12, inciso IX, com a redação dada pela Lei Complementar nº 114, de 16 de dezembro de 2002, art. 1º, e § 2º).
->
-> § 1º Deverá ainda ser comprovado o pagamento a que se refere o caput, na hipótese de entrega de mercadoria antes do desembaraço aduaneiro, salvo disposição em contrário (Lei Complementar nº 87, de 1996, art. 12, § 3º, com a redação dada pela Lei Complementar nº 114, de 2002, art. 1º).
->
-> § 2º A comprovação referida neste artigo poderá ser efetuada eletronicamente.
->
-> Art. 577. A autoridade aduaneira poderá cancelar declaração de importação já registrada, de ofício ou a pedido do importador, observadas as condições estabelecidas em ato normativo da Secretaria da Receita Federal do Brasil (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigo 32, item 1, aprovada pela Decisão CMC nº 50, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
->
-> Parágrafo único. O cancelamento da declaração não exime o importador da responsabilidade por eventuais infrações (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigo 32, item 2, aprovada pela Decisão CMC nº 50, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
-
-> [!tip]- Lupa: desembaraço × entrega
-> **A ideia em uma frase:** desembaraçar é **registrar o fim da conferência**; entregar é **soltar a mercadoria** ao importador, o que ainda depende do ICMS (e do AFRMM).
-> **Passo a passo:** (1) conferência terminou sem pendência? → desembaraço. (2) Há crédito exigido sem pagamento? → só com garantia, se o Ministro autorizar. (3) Desembaraçou → entrega com prova do ICMS. (4) Mercadoria nociva → nunca desembaraça: devolve ou destrói (importador → transportador → depositário).
-> **Na prova:** itens inéditos e da ESAF: "desembaraço aduaneiro na importação é o ato pelo qual é registrada a conclusão da conferência aduaneira" = **certo**; "o cancelamento da declaração exime o importador da responsabilidade por infrações" = **errado** (p. 40-41).
-> **O erro clássico:** confundir o desembaraço (fato gerador do IPI) com o registro da declaração (fato gerador do II), ou pôr o depositário como primeiro obrigado a devolver a mercadoria nociva.
-
-> [!info]- Ponte
-> - [[#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]]: o desembaraço como fato gerador do IPI.
-> - [[#AFRMM: natureza, fato gerador, alíquotas e contribuinte (Lei 10.893/2004, arts. 3º a 11)]]: a informação do pagamento do AFRMM exigida para desembaraçar.
-
-### Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- A RFB pode criar <mark>procedimentos simplificados</mark> de despacho, que podem ser **suspensos ou extintos por conveniência administrativa** (art. 578, § 1º); quem descumpre as regras sofre as sanções administrativas do art. 735 (§ 2º).
-- **Por ato normativo, a RFB pode autorizar** (art. 579):
-  - o **início do despacho antes da chegada** da mercadoria;
-  - a **entrega antes de iniciado o despacho**;
-  - **faixas** de procedimento, com entrega antes da conferência, com conferência parcial ou só depois de conferida toda a carga.
-  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">As facilidades dos incisos I e II não são concedidas a inadimplente</mark> em casos anteriores (§ único).
-- **Pesquisa científica e inovação:** importação e desembaraço com tratamento **prioritário** e procedimento simplificado, <mark>equivalente ao das mercadorias perecíveis</mark> (art. 579-A, § 1º); a fiscalização da isenção é feita de preferência **pós-despacho** (§ 3º).
-- **Espécies de declaração** (segundo o PDF, p. 24-27):
-  - **DSI eletrônica** (IN SRF 611/2006, art. 3º): pessoa física sem destinação comercial ou pessoa jurídica até <mark>US$ 3.000</mark>; doação de governo ou organismo estrangeiro a órgão público ou instituição de assistência social; admissão temporária; retorno de mercadoria exportada (consignação não vendida, defeito, mudança de norma no país importador, guerra ou calamidade); remessa postal e encomenda aérea expressa até US$ 3.000; bagagem desacompanhada; internação da ZFM até US$ 3.000 ou por pessoa física sem fim comercial; **CNPq** e pesquisadores credenciados até <mark>US$ 10.000</mark>; doação para calamidade pública.
-  - **DSI formulário** (fora do SISCOMEX, art. 4º da IN 611): amostras sem valor comercial; pessoa física sem fim comercial até US$ 500; órgãos e tecidos para transplante; animais domésticos; medicamentos com receita.
-  - **DIR** (Sistema REMESSA, remessa expressa) e **NTS** (remessa postal até US$ 500).
-- **Operador Econômico Autorizado (OEA)** (segundo o PDF, IN RFB 2.318/2026, p. 27-29):
-  - É o interveniente certificado pela RFB. A adesão é <mark>voluntária</mark> e podem aderir importador, exportador, transportador, agente de carga, agência marítima, depositário e outros.
-  - **Modalidades:** **OEA-Segurança** (segurança da cadeia de suprimentos) e **OEA-Conformidade** (obrigações tributárias e aduaneiras), esta com três níveis (Essencial, Qualificado e Referência).
-  - **Benefícios do OEA-S**, por exemplo: menos seleção da exportação para conferência; trânsito aduaneiro **sem garantia** para o transportador OEA; fruição dos ARM (acordos de reconhecimento mútuo entre aduanas).
-  - **Certificação:** <mark>em caráter precário</mark> (revogável a qualquer tempo), por prazo **indeterminado**, por Ato Declaratório Executivo do AFRFB.
-- **OEA na LC 225/2026 (arts. 33 a 39, vigentes desde a publicação; Planalto):** o programa passou a ter base em **lei complementar**; a IN RFB 2.318/2026 detalha critérios e modalidades (art. 37, I).
-  - **Critérios** (art. 33, parágrafo único): histórico de cumprimento da legislação aduaneira, gestão de registros, solvência financeira e regularidade fiscal, segurança da cadeia de suprimentos e gestão de riscos de conformidade. <mark style="background:rgba(255,0,0,0.25)">Devedor contumaz não pode aderir</mark> (inciso VI) e, se virar contumaz, <mark>deve ser excluído</mark> (art. 36, § 9º).
-  - **Adesão** (art. 34): voluntária, por autorização, <mark>em caráter precário e por prazo indeterminado</mark>, o mesmo que o PDF já dizia.
-  - **Medidas de facilitação previstas em lei** (art. 37, § 1º): menor índice de verificação no despacho; liberação mais célere; <mark>pagamento diferido</mark> dos tributos da importação.
-  - **Pagamento diferido** (art. 38): II, IPI-importação, PIS/Pasep-Importação, Cofins-Importação, Cide-Combustíveis e Taxa Siscomex, pagos <mark>até o 20º dia do mês subsequente ao do registro da declaração de importação</mark> (ou no dia útil imediatamente posterior) (§ 2º). A RFB **pode estender** ao AFRMM, à taxa do AFRMM e aos direitos *antidumping*, medidas compensatórias e salvaguardas (§ 1º). Sem pagamento no prazo, fica vedado o diferimento para todas as declarações até a regularização (§ 3º).
-  - **Monitoramento e exclusão** (arts. 35 e 36): ações corretivas com prazo máximo de <mark>60 dias</mark>; não atendidas, abre-se processo de exclusão, e <mark>desde a ciência</mark> a empresa não usa mais as facilidades (§ 3º). Ciência presumida em 15 dias da entrega da comunicação eletrônica; impugnação em <mark>30 dias</mark> (sem ela, revelia e exclusão); recurso da decisão de 1ª instância em <mark>20 dias, sem efeito suspensivo</mark>; regularizando-se antes da ciência da decisão do recurso, o processo é arquivado por perda de objeto. A exclusão pode ser de ofício ou a pedido (§ 10).
-  - **Estímulo à conformidade** (art. 39): pedidos de esclarecimento e comunicação de indícios para **autorregularização**, que <mark>não inicia procedimento fiscal nem tira a espontaneidade</mark>; vedada se houver intuito doloso.
-
-> [!quote]- Texto literal: RA, arts. 578, 579 e 579-A (Planalto)
-> Art. 578. A Secretaria da Receita Federal do Brasil poderá estabelecer procedimentos para simplificação do despacho de importação (Decreto-Lei nº 37, de 1966, art. 52, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º).
->
-> § 1º Os procedimentos de que trata o caput poderão ser suspensos ou extintos, por conveniência administrativa (Decreto-Lei nº 37, de 1966, art. 52, parágrafo único, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º):
->
-> § 2º Na hipótese de inobservância das regras estabelecidas para os procedimentos de que trata o caput, aplica-se o disposto no art. 735 (Decreto-Lei nº 37, de 1966, art. 52, parágrafo único, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º; e Lei nº 10.833, de 2003, art. 76).
->
-> Art. 579. A Secretaria da Receita Federal do Brasil poderá, em ato normativo, autorizar:
->
-> I - o início do despacho aduaneiro antes da chegada da mercadoria;
->
-> II - a entrega da mercadoria antes de iniciado o despacho; e
->
-> III - a adoção de faixas diferenciadas de procedimentos, em que a mercadoria possa ser entregue (Decreto-Lei nº 37, de 1966, art. 51, § 2º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º):
->
-> a) antes da conferência aduaneira;
->
-> b) mediante conferência aduaneira feita parcialmente; ou
->
-> c) somente depois de concluída a conferência aduaneira de toda a carga.
->
-> Parágrafo único. As facilidades previstas nos incisos I e II não serão concedidas a pessoa inadimplente em relação a casos anteriores.
->
-> Art. 579-A Os processos de importação e de desembaraço aduaneiro de bens, insumos, reagentes, peças e componentes utilizados em pesquisa científica e tecnológica ou em projetos de inovação terão tratamento prioritário e procedimentos simplificados, conforme disciplinado em ato da Secretaria da Receita Federal do Brasil do Ministério da Fazenda e observado o disposto no art. 1º da Lei nº 8.010, de 29 de março de 1990, e nas alíneas “e” a “g” do inciso I do caput do art. 2º da Lei nº 8.032, de 12 de abril de 1990. (Incluído pelo Decreto nº 9.283, de 2018)
->
-> § 1º Os processos de importação e desembaraço aduaneiro de que trata o caput terão tratamento equivalente àquele previsto para mercadorias perecíveis. (Incluído pelo Decreto nº 9.283, de 2018)
->
-> § 2º Os órgãos da administração pública federal intervenientes na importação adotarão procedimentos de gestão de riscos com a participação das instituições de pesquisa científica e tecnológica, de modo a minimizar os controles durante os processos de importação e despacho aduaneiro, inclusive para os importadores pessoas físicas. (Incluído pelo Decreto nº 9.283, de 2018)
->
-> § 3º A fiscalização de condição de isenção tributária reconhecida na forma estabelecida no § 2º do art. 1º da Lei nº 8.010, de 1990, será efetuada prioritariamente em controle pós-despacho aduaneiro. (Incluído pelo Decreto nº 9.283, de 2018)
-
-> [!tip]- Lupa: qual declaração usar
-> **A ideia em uma frase:** a DI ou a DUIMP é a regra; a DSI é a via simplificada para operações pequenas ou especiais, e algumas remessas nem passam pelo SISCOMEX.
-> **Passo a passo:** (1) valor até US$ 3.000 ou caso da lista do art. 3º da IN 611? → DSI eletrônica. (2) Amostra sem valor, até US$ 500 de pessoa física, órgão para transplante, animal doméstico, remédio com receita? → DSI formulário. (3) Remessa expressa → DIR; remessa postal até US$ 500 → NTS. (4) CNPq e pesquisador credenciado: o teto sobe a US$ 10.000.
-> **Na prova:** "o despacho de importação sempre se processa com DI ou DUIMP" = **errado** (p. 8). "A certificação OEA tem prazo de validade determinado" = **errado** (é indeterminado e precária).
-> **O erro clássico:** dar a entrega antes do despacho a quem está inadimplente, ou achar que o OEA é obrigatório para operar no comércio exterior.
-
-> [!tip]- Lupa: o OEA depois da LC 225/2026
-> **A ideia:** nada do que o PDF ensinava caiu (voluntário, precário, prazo indeterminado); a LC 225 subiu o programa para lei complementar e acrescentou a vedação do devedor contumaz e o pagamento diferido.
->
-> **O passo a passo:** (1) quem é devedor contumaz não entra, e quem vira contumaz sai; (2) o diferimento vai até o **20º dia do mês seguinte ao registro da DI**; (3) na exclusão, as facilidades acabam **já na ciência** da abertura do processo; (4) impugnação 30 dias, recurso 20 dias, sem efeito suspensivo.
->
-> **O erro clássico:** dar efeito suspensivo ao recurso contra a exclusão; contar o diferimento a partir do desembaraço; dizer que o AFRMM e o *antidumping* são diferidos por lei (a lei só **autoriza** a RFB a estender).
-
-> [!info]- Ponte
-> - [[#II: regimes de tributação simplificada, especial e unificada]]: os regimes de tributação de remessa e bagagem que andam com a DSI e a NTS.
-> - [[#Trânsito aduaneiro: despacho, garantia, responsabilidade e conclusão (RA, arts. 325 a 345)]]: a dispensa de garantia do transportador OEA.
-> - [[P2 - Direito Tributário#Código de Defesa do Contribuinte: programas Confia, Sintonia e OEA (LC 225/2026, arts. 18 a 39)]]: o texto literal dos arts. 33, 36 e 38 e o confronto Confia × Sintonia × OEA.
-> - [[#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]]: o art. 814-A do RA, base regulamentar do Programa OEA.
-
 ### Lançamento dos tributos na importação (RA, arts. 744 e 745)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -2870,551 +3631,6 @@ cssclasses:
 > - [[#II: restituição e compensação]]: os casos de restituição do II.
 > - [[#Drawback: prazo, fungibilidade, extinção e ICMS (RA, arts. 388 a 390 e 402-A)]]: a data-limite para exportar no drawback suspensão.
 > - [[P2 - Direito Tributário#Lançamento]]: decadência e prescrição no CTN.
-
-### Importação por conta e ordem × por encomenda
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Traço comum:** quem registra a declaração (o **importador**, pessoa jurídica) não é o destinatário final da mercadoria. Importador, **adquirente** e **encomendante** precisam de habilitação no SISCOMEX (segundo o PDF, IN RFB 1.861/2018, p. 36).
-- **Por conta e ordem:** a importadora é contratada para fazer, em seu nome, o despacho de mercadoria **comprada no exterior por outra pessoa** (o adquirente, o "importador de fato", física ou jurídica). O importador é <mark>mero mandatário, prestador de serviço</mark>; quem negocia a compra e precisa ter **capacidade econômica** é o <mark>adquirente</mark> (p. 37).
-  - Conhecimento de carga **consignado ao importador**; **fatura** identifica o **adquirente**.
-  - O importador emite nota de **entrada**, registra que a mercadoria é de terceiro e, na saída para o adquirente (destinatário obrigatório), nota de **saída** (que não é venda) e nota de **serviço** (p. 37-38).
-- **Por encomenda:** a importadora compra no exterior <mark>com recursos próprios</mark> para **revender** a encomendante predeterminado, por contrato prévio. É **revendedora**, e tanto ela quanto o encomendante precisam de capacidade econômica. O pagamento ao fornecedor é feito **só pelo importador**; adiantamentos do encomendante contam como recursos próprios (p. 38).
-- **Sujeição passiva do II:** contribuinte = **importador** (RA, art. 104, I); responsáveis solidários = adquirente (art. 106, III) e encomendante (art. 106, IV). ⚠️ <mark style="background:rgba(255,0,0,0.25)">Na CBS e no IBS a regra muda</mark>: na conta e ordem, quem promove a entrada é o **adquirente** (LC 214, art. 72, § único).
-
-
-> [!tip]- Lupa: quem compra e com que dinheiro
-> **A ideia em uma frase:** na conta e ordem, o dinheiro e a compra são do **adquirente** e o importador só presta o serviço do despacho; na encomenda, a importadora compra com **o próprio dinheiro** e depois revende.
-> **Na prova:** AFRFB 2010 (curso de formação): gabarito (E), "importador atua como mero mandatário do adquirente, sendo que este último pactua a compra internacional e dispõe de capacidade econômica". Erradas: adquirente dispensado de habilitação; adquirente tem de controlar o importador; importador é "laranja" (isso pressupõe fraude); adquirente é contribuinte do II (p. 50).
-> **O erro clássico:** chamar o adquirente ou o encomendante de **contribuinte** do II (são responsáveis solidários) ou dizer que, na encomenda, o encomendante paga o fornecedor estrangeiro.
-
-> [!info]- Ponte
-> - [[#II: sujeitos e mercadoria não identificada]]: o literal do RA, arts. 104 a 106, e as presunções de conta e ordem por uso de recursos de terceiro.
-> - [[#CBS e IBS na importação de bens materiais (LC 214/2025, arts. 63 e 65 a 78)]]: o adquirente como contribuinte na conta e ordem.
-> - [[#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]]: a guarda de documentos pelo adquirente por conta e ordem.
-
-### Despacho de exportação: conceito, DU-E, documentos e locais (RA, arts. 580 a 588)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Despacho de exportação:** verifica a exatidão dos dados declarados pelo exportador quanto à mercadoria, aos documentos e à legislação, <mark>com vistas ao desembaraço e à saída para o exterior</mark> (art. 580).
-- **Universalidade:** <mark>toda mercadoria destinada ao exterior, inclusive a reexportada</mark>, passa por despacho, salvo exceções da legislação (art. 581). Mercadoria nacional ou nacionalizada, a título definitivo ou não (p. 73).
-  - Pode ser **dispensada** a mercadoria **devolvida ao exterior antes do despacho de importação** (§ único).
-  - **Mala diplomática ou consular:** dispensada (art. 582). **Urna funerária:** prioritário e rito sumário, antes da saída (art. 583).
-- **DU-E** (segundo o PDF, IN RFB 1.702/2017, p. 73-75): obrigatória desde **outubro de 2018**, no **Portal Único** (PUCOMEX), no lugar da DE, da DSE e do **RE**. Documento eletrônico com informações de natureza <mark>aduaneira, administrativa, comercial, financeira, tributária, fiscal e logística</mark>.
-  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Os arts. 584 e 585 do RA (Registro de Exportação, de natureza "comercial, financeira, cambial e fiscal") estão superados</mark> pela DU-E. Item adaptado do despachante aduaneiro de 2012: "DU-E de natureza exclusivamente cambial" = **errado** (p. 83).
-  - **Declarante:** o próprio exportador (**exportação própria** ou direta) ou pessoa jurídica contratada (**por conta e ordem**, indireta, como a trading).
-- **Documento base:** a declaração de exportação (art. 586); retificação de ofício ou a pedido do exportador (art. 587).
-- **Instrução** (art. 588): <mark>1ª via da nota fiscal</mark>; via original do conhecimento e do manifesto internacional de carga <mark>só nas vias terrestre, fluvial ou lacustre</mark>; outros documentos da legislação.
-- **Locais** (segundo o PDF, p. 76): recinto alfandegado de zona primária ou secundária (porto seco); local de zona primária sob responsabilidade de operador portuário, transportador ou RFB; qualquer local autorizado, sob responsabilidade do exportador: o **despacho domiciliar**, fora de recinto aduaneiro, seguido de **trânsito aduaneiro** até a saída.
-- **Apresentação da carga** (segundo o PDF, p. 77): o registro da DU-E vincula os bens a uma **RUC** (Referência Única de Carga, <mark>única e irrepetível</mark>), controlada no módulo **CCT**. Só com a recepção da carga registrada a DU-E é apresentada para despacho. A apresentação marca o **início do procedimento fiscal** e o <mark>fim da espontaneidade</mark>: depois dela, retificar ou cancelar exige autorização da fiscalização.
-
-> [!quote]- Texto literal: RA, arts. 580 a 583 e 586 a 588 (Planalto)
-> Art. 580. Despacho de exportação é o procedimento mediante o qual é verificada a exatidão dos dados declarados pelo exportador em relação à mercadoria, aos documentos apresentados e à legislação específica, com vistas a seu desembaraço aduaneiro e a sua saída para o exterior.
->
-> Art. 581. Toda mercadoria destinada ao exterior, inclusive a reexportada, está sujeita a despacho de exportação, com as exceções estabelecidas na legislação específica.
->
-> Parágrafo único. A mercadoria a ser devolvida ao exterior antes de submetida a despacho de importação poderá ser dispensada do despacho de exportação, conforme disposto em ato editado pela Secretaria da Receita Federal do Brasil.
->
-> Art. 582. Será dispensada de despacho de exportação a saída, do País, de mala diplomática ou consular, observado o disposto no art. 547 (Convenção de Viena sobre Relações Diplomáticas, Artigo 27, promulgada pelo Decreto nº 56.435, de 1965, e Convenção de Viena sobre Relações Consulares, Artigo 35, promulgada pelo Decreto nº 61.078, de 1967).
->
-> Art. 583. O despacho de exportação de urna funerária será realizado em caráter prioritário e mediante rito sumário, antes de sua saída para o exterior, com base no respectivo conhecimento de carga ou em documento de efeito equivalente, observado, ainda, o disposto no parágrafo único do art. 548.
->
-> (...)
->
-> Art. 586. O documento base do despacho de exportação é a declaração de exportação.
->
-> Parágrafo único. A Secretaria da Receita Federal do Brasil poderá estabelecer diferentes tipos e formas de apresentação da declaração de exportação, apropriados à natureza dos despachos, ou a situações específicas em relação à mercadoria ou a seu tratamento tributário.
->
-> Art. 587. A retificação da declaração de exportação, mediante alteração das informações prestadas, ou a inclusão de outras, será feita pela autoridade aduaneira, de ofício ou a requerimento do exportador, na forma estabelecida pela Secretaria da Receita Federal do Brasil.
->
-> Art. 588. A declaração de exportação será instruída com:
->
-> I - a primeira via da nota fiscal;
->
-> II - a via original do conhecimento e do manifesto internacional de carga, nas exportações por via terrestre, fluvial ou lacustre; e
->
-> III - outros documentos exigidos na legislação específica.
->
-> Parágrafo único. Os documentos instrutivos da declaração de exportação serão entregues à autoridade aduaneira, na forma, no prazo e nas condições estabelecidos pela Secretaria da Receita Federal do Brasil.
-
-> [!info]- Ponte
-> - [[#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]: a trading que exporta por conta e ordem.
-> - [[#Imposto de Exportação (RA, arts. 212 a 217)]]: o IE pago em 15 dias do registro da DU-E.
-> - [[#Trânsito aduaneiro: conceito, modalidades e beneficiários (RA, arts. 315 a 324)]]: o trânsito depois do despacho domiciliar.
-
-### Exportação: canais, conferência, desembaraço, averbação e cancelamento (RA, arts. 589 a 596)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Conferência na exportação:** identificar o **exportador**, verificar a mercadoria e a correção das informações sobre natureza, classificação fiscal, quantificação e <mark>preço</mark>, e confirmar as obrigações (art. 589). Na importação, o RA fala em **valor** (art. 564). Item inédito: dar esse conceito como "despacho de exportação" = **errado**: é a **conferência** (p. 82-83).
-- **Canais da DU-E** (segundo o PDF, p. 77-78):
-
-| Canal | O que se faz |
-| --- | --- |
-| **Verde** | desembaraço automático; nenhum documento é recebido |
-| **Laranja** | exame **documental** |
-| **Vermelho** | exame documental + **verificação física** |
-
-  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Na exportação não há canal cinza nem amarelo</mark>. Com indício de irregularidade, o AFRFB pode **bloquear** a DU-E para verificação ou análise documental em qualquer fase e qualquer canal (IN 1.702, art. 58, § 2º).
-- **Verificação:** AFRFB, ou ATRFB sob supervisão dele; depositário ou transportador podem substituir o exportador (art. 590), e o acompanhamento pode ser remoto (p. 79).
-- **Desembaraço na exportação:** registro da conclusão da conferência <mark>e autorização do embarque ou da transposição de fronteira</mark> (art. 591). Divergência ou infração que **não impeça a saída** não impede o desembaraço, desde que asseguradas as provas (§ único). **Reexportação:** só depois de pagas as multas (art. 592).
-- **Averbação do embarque:** <mark>confirmação da saída</mark> da mercadoria do País (art. 593). É o **ato final** do despacho de exportação; o desembaraço é só a autorização para embarcar (p. 80).
-- **Cancelamento:** de ofício ou a pedido; <mark style="background:rgba(255,0,0,0.25)">não exime o exportador das infrações</mark> (art. 594). Pela IN 1.702, art. 69 (segundo o PDF, p. 81-82): **automático** se passarem **15 dias** do registro sem apresentação da carga; pelo declarante ou exportador, na desistência ou em erro insanável; pela fiscalização, de ofício ou a pedido.
-- **Simplificação:** a RFB pode autorizar procedimentos simplificados e o **embarque antes do registro** da declaração (art. 595). As normas da importação aplicam-se, no que couber, à exportação (art. 596).
-- **Situações especiais** (segundo o PDF, IN 1.702, arts. 83 e 95 a 106, p. 80-81):
-  - **despacho fracionado:** carga grande dividida em lotes, com <mark>uma única DU-E</mark>, desembaraço ao final e um registro no CCT por embarque. "Tantas DU-E quanto os embarques" = **errado** (p. 83-84);
-  - **embarque antecipado** (embarque parcelado de longa duração; granel aquaviário fora de contêiner);
-  - **despacho posterior à saída** (ex.: combustível para embarcação);
-  - **exportação de bem que fica no País** (exportação ficta e depósito alfandegado certificado).
-
-> [!quote]- Texto literal: RA, arts. 589 a 596 (Planalto)
-> Art.589. A conferência aduaneira na exportação tem por finalidade identificar o exportador, verificar a mercadoria e a correção das informações relativas a sua natureza, classificação fiscal, quantificação e preço, e confirmar o cumprimento de todas as obrigações, fiscais e outras, exigíveis em razão da exportação.
->
-> Parágrafo único. A fim de determinar o tipo e a amplitude do controle a ser efetuado na conferência aduaneira, serão adotados canais de seleção (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigos 64 e 65, aprovada pela Decisão CMC n 50, de 2004, e internalizada pelo Decreto n 6.870, de 2009). (Incluído pelo Decreto nº 8.010, de 2013)
->
-> Art. 590. A verificação da mercadoria, no curso da conferência aduaneira ou em outra ocasião, será realizada por Auditor-Fiscal da Receita Federal do Brasil, ou sob a sua supervisão, por Analista-Tributário, na presença do viajante, do exportador ou de seus representantes (Decreto-Lei nº 37, de 1966, art. 50, caput, com a redação dada pela Lei n 12.350, de 2010, art. 40).
->
-> § 1º Na hipótese de mercadoria depositada em recinto alfandegado, a verificação poderá ser realizada na presença do depositário ou de seus prepostos, dispensada a exigência da presença do exportador (Decreto-Lei nº 37, de 1966, art. 50, § 1º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
->
-> § 2º A verificação de bagagem ou de outra mercadoria que esteja sob a responsabilidade do transportador poderá ser realizada na presença deste ou de seus prepostos, dispensada a exigência da presença do viajante ou do exportador (Decreto-Lei nº 37, de 1966, art. 50, § 2º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
->
-> § 3º Nas hipóteses dos §§ 1º e 2o, o depositário e o transportador, ou seus prepostos, representam o viajante ou o exportador, para efeitos de identificação, quantificação e descrição da mercadoria verificada (Decreto-Lei nº 37, de 1966, art. 50, § 3º, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
->
-> Art. 591. Desembaraço aduaneiro na exportação é o ato pelo qual é registrada a conclusão da conferência aduaneira, e autorizado o embarque ou a transposição de fronteira da mercadoria.
->
-> Parágrafo único. Constatada divergência ou infração que não impeça a saída da mercadoria do País, o desembaraço será realizado, sem prejuízo da formalização de exigências, desde que assegurados os meios de prova necessários.
->
-> Art. 592. A mercadoria a ser reexportada somente será desembaraçada após o pagamento das multas a que estiver sujeita (Decreto-Lei nº 37, de 1966, art. 71, § 6º, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º).
->
-> Art. 593. A averbação do embarque consiste na confirmação da saída da mercadoria do País.
->
-> Art. 594. A autoridade aduaneira poderá cancelar declaração de exportação já registrada, de ofício ou a pedido do exportador, observadas as condições estabelecidas em ato normativo da Secretaria da Receita Federal do Brasil (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigo 54, item 1, aprovada pela Decisão CMC nº 50, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
->
-> Parágrafo único. O cancelamento da declaração não exime o exportador da responsabilidade por eventuais infrações (Norma Relativa ao Despacho Aduaneiro de Mercadorias, Artigo 54, item 2, aprovada pela Decisão CMC nº 50, de 2004, e internalizada pelo Decreto nº 6.870, de 2009). (Redação dada pelo Decreto nº 7.213, de 2010).
->
-> Art. 595. Poderá ser autorizado, em ato normativo da Secretaria da Receita Federal do Brasil (Decreto-Lei nº 37, de 1966, art. 52, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º):
->
-> I - a adoção de procedimentos para simplificação do despacho de exportação; e
->
-> II - o embarque da mercadoria ou a sua saída do território aduaneiro antes do registro da declaração de exportação.
->
-> Art. 596. Aplicam-se ao despacho de exportação, no que couber, as normas estabelecidas para o despacho de importação (Decreto-Lei nº 1.578, de 1977, art. 8º).
-
-> [!tip]- Lupa: importação × exportação no despacho
->
-> | | Importação | Exportação |
-> | --- | --- | --- |
-> | Declaração | DI / DUIMP | DU-E |
-> | Início | registro da declaração | registro da DU-E; procedimento fiscal com a apresentação da carga |
-> | Canais | verde, amarelo, vermelho, cinza | verde, laranja, vermelho |
-> | Conferência verifica | ... valor | ... **preço** |
-> | Desembaraço | registra a conclusão da conferência | idem **+ autoriza o embarque** |
-> | Ato final | **desembaraço** | **averbação** (confirmação da saída) |
->
-> **Na prova:** AFRFB 2000 (ESAF): ato final da importação e da exportação = "desembaraço aduaneiro (1) e averbação de embarque ou de transposição de fronteira (2)" (p. 84). Ajudante de despachante 2018: declarante, despacho domiciliar e averbação certos; "RUC **reutilizável**" errado (é única e irrepetível) (p. 88).
-> **O erro clássico:** dizer que a mercadoria está exportada com o desembaraço, trazer o canal cinza (ou o amarelo) para a DU-E, ou registrar uma DU-E por lote no despacho fracionado.
-
-> [!info]- Ponte
-> - [[#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]: os quatro canais da importação.
-> - [[#Depósito alfandegado certificado (RA, arts. 493 a 498)]]: mercadoria considerada exportada sem sair do País.
-
-### Casos especiais I: entorpecentes, fumo, marcas, direito autoral e simulacros de armas (RA, arts. 597 a 611 e 637)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Ideia geral:** os arts. 597 a 636-A do RA trazem controles **extrafiscais** sobre mercadorias específicas, quase sempre com **anuência de outro órgão** (p. 95). Não precisa decorar todos; a banca cobra o detalhe proibido e o órgão.
-- **Entorpecentes:** importação, exportação, reexportação, transporte e cessão de **produtos químicos** que sirvam de insumo para drogas ficam sob controle; as partes precisam de **licença de funcionamento** e, nos casos da portaria, de <mark>autorização prévia da Polícia Federal</mark> (art. 597). Drogas sob controle do Ministério da Saúde dependem de licença (art. 598).
-- **Cigarros** (NCM 2402.20.00):
-  - importação <mark>só por empresa com registro especial na RFB</mark> (art. 599, § único); a RFB pode exigir o mesmo registro para outros produtos (art. 637);
-  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">vedada a importação de marca que não seja comercializada no país de origem</mark> (art. 600);
-  - no desembaraço, confere-se marca, selo com CNPJ e preço de varejo, quantidade autorizada e informações em português (art. 601);
-  - os destinados à **exportação** <mark>não podem ser vendidos nem expostos à venda no País</mark> e levam o CNPJ do fabricante na embalagem; para a América do Sul e a América Central (inclusive Caribe), a expressão "Somente para exportação - proibida a venda no Brasil" (art. 603).
-- **Marcas falsificadas** (Lei 9.279/1996): produtos com marca **falsificada, alterada ou imitada**, ou com **falsa indicação de procedência**, podem ser <mark>retidos de ofício ou a requerimento</mark> na conferência (art. 605). O titular é notificado e tem <mark>10 dias úteis</mark> para apresentar queixa e pedir a **apreensão judicial** (art. 606).
-  - ⚠️ Sem notícia de medida judicial nesse prazo, o <mark style="background:rgba(255,0,0,0.25)">despacho pode prosseguir</mark>, cumpridas as demais condições (art. 607).
-  - O titular que suspeitar de importação ou exportação de contrafeito pode pedir a retenção (art. 608).
-  - Segundo o PDF, na prática a RFB costuma aplicar o **perdimento** por característica essencial falsificada (RA, art. 689, VIII e XIX) (p. 96).
-- **Direito autoral:** fonogramas, livros e obras audiovisuais, importados ou a exportar, devem ter <mark>selos ou sinais de identificação</mark> (art. 609); havendo indício de violação, aplica-se o rito dos arts. 606 a 608 (art. 610).
-- **Brinquedos, réplicas e simulacros de armas de fogo** que com elas se possam confundir: <mark>importação vedada</mark>, salvo para instrução, adestramento ou coleção de usuário autorizado, nas condições do Comando do Exército (art. 611).
-
-> [!quote]- Texto literal: RA, arts. 597, 599, 600, 603, 605 a 607 e 611 (Planalto)
-> Art. 597. Estão sujeitos a controle e fiscalização, na forma prevista neste artigo, observado o disposto na legislação específica, a importação, a exportação, a reexportação, o transporte, a distribuição, a transferência e a cessão de produtos químicos que possam ser utilizados como insumo na elaboração de substâncias entorpecentes, psicotrópicas ou que determinem dependência física ou psíquica (Lei nº 10.357, de 27 de dezembro de 2001, art. 1º, caput).
->
-> (...)
->
-> Art. 599. A importação de cigarros classificados no código 2402.20.00 da Nomenclatura Comum do Mercosul será efetuada com observância do disposto nesta Seção, sem prejuízo de outras exigências, inclusive quanto à comercialização do produto, previstas em legislação específica (Lei nº 9.532, de 1997, art. 45).
->
-> Parágrafo único. A importação a que se refere o caput será efetuada exclusivamente por empresas que mantiverem registro especial na Secretaria da Receita Federal do Brasil (Decreto-Lei nº 1.593, de 21 de dezembro de 1977, art. 1º, caput e § 3º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
->
-> Art. 600. É vedada a importação de cigarros de marca que não seja comercializada no país de origem (Lei nº 9.532, de 1997, art. 46).
->
-> (...)
->
-> Art. 603. Os cigarros destinados à exportação não poderão ser vendidos nem expostos à venda no País, sendo o fabricante obrigado a imprimir, tipograficamente ou por meio de etiqueta, nas embalagens de cada maço ou carteira de vinte unidades, bem como nos pacotes e em outros envoltórios que as contenham, em caracteres visíveis, o número do Cadastro Nacional da Pessoa Jurídica (Decreto-Lei nº 1.593, de 1977, art. 12, caput, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
->
-> § 1º As embalagens de apresentação dos cigarros destinados a países da América do Sul e da América Central, inclusive Caribe, deverão conter, sem prejuízo da exigência de que trata o caput, a expressão “Somente para exportação - proibida a venda no Brasil”, admitida sua substituição por dizeres com exata correspondência em outro idioma (Decreto-Lei nº 1.593, de 1977, art. 12, § 1º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
->
-> § 2º O disposto no § 1º também se aplica às embalagens destinadas a venda, para consumo ou revenda, em embarcações ou aeronaves em tráfego internacional, inclusive por meio de ship´s chandler (Decreto-Lei nº 1.593, de 1977, art. 12, § 2º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
->
-> § 3º As disposições relativas à rotulagem ou marcação de produtos previstas na legislação específica não se aplicam aos cigarros destinados à exportação (Decreto-Lei nº 1.593, de 1977, art. 12, § 3º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
->
-> § 4º O disposto neste artigo não exclui as exigências referentes a selo de controle (Decreto-Lei nº 1.593, de 1977, art. 12, § 4º, com a redação dada pela Medida Provisória nº 2.158-35, de 2001, art. 32).
->
-> (...)
->
-> Art. 605. Poderão ser retidos, de ofício ou a requerimento do interessado, pela autoridade aduaneira, no curso da conferência aduaneira, os produtos assinalados com marcas falsificadas, alteradas ou imitadas, ou que apresentem falsa indicação de procedência (Lei nº 9.279, de 14 de maio de 1996, art. 198).
->
-> Art. 606. Após a retenção de que trata o art. 605, a autoridade aduaneira notificará o titular dos direitos da marca para que, no prazo de dez dias úteis da ciência, promova, se for o caso, a correspondente queixa e solicite a apreensão judicial das mercadorias (Lei nº 9.279, de 1996, art. 199, e Acordo sobre Aspectos dos Direitos de Propriedade Intelectual Relacionados ao Comércio, Artigo 55, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994).
->
-> § 1º O titular dos direitos da marca poderá, em casos justificados, solicitar que seja prorrogado o prazo estabelecido no caput uma única vez, por igual período (Acordo sobre Aspectos dos Direitos de Propriedade Intelectual Relacionados ao Comércio, Artigo 55, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994).
->
-> § 2º No caso de falsificação, alteração ou imitação de armas, brasões ou distintivos oficiais nacionais, estrangeiros ou internacionais, sem a necessária autorização, a autoridade aduaneira promoverá a devida representação fiscal para fins penais, conforme modelo estabelecido pela Secretaria da Receita Federal do Brasil (Lei nº 9.279, de 1996, art. 191).
->
-> Art. 607. Se a autoridade aduaneira não tiver sido informada, no prazo a que se refere o art. 606, de que foram tomadas pelo titular da marca as medidas cabíveis para apreensão judicial das mercadorias, o despacho aduaneiro destas poderá ter prosseguimento, desde que cumpridas as demais condições para a importação ou exportação (Acordo sobre Aspectos dos Direitos de Propriedade Intelectual Relacionados ao Comércio, Artigo 55, aprovado pelo Decreto Legislativo nº 30, de 1994, e promulgado pelo Decreto nº 1.355, de 1994).
->
-> (...)
->
-> Art. 611. É vedada a importação de brinquedos, réplicas e simulacros de armas de fogo, que com estas se possam confundir (Lei nº 10.826, de 22 de dezembro de 2003, art. 26, caput).
->
-> Parágrafo único. Excetuam-se da proibição referida no caput as réplicas e os simulacros destinados à instrução, ao adestramento, ou à coleção de usuário autorizado, nas condições fixadas pelo Comando do Exército (Lei nº 10.826, de 2003, art. 26, parágrafo único).
-
-> [!info]- Ponte
-> - [[#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]: a retenção acontece no curso da conferência.
-> - [[#Desembaraço, entrega da mercadoria e cancelamento da declaração (RA, arts. 571 a 577)]]: mercadoria sob controle especial só é desembaraçada depois de cumprida a exigência (art. 572).
-
-### Casos especiais II: bens sensíveis, saúde, energia, fauna, patrimônio cultural, diamantes e resíduos (RA, arts. 612 a 636-A)
-- [ ] status [dom:: 0] [peso:: 2]
-
-| Mercadoria | Regra | Órgão / consequência |
-| --- | --- | --- |
-| **Bens sensíveis** (uso duplo; área nuclear, química e biológica) | **exportação** depende de autorização prévia (art. 612) | Ministério da Ciência e Tecnologia |
-| **Materiais nucleares** | importação e exportação dependem de autorização (art. 613); idem a exportação de produto com elemento nuclear junto de substância de maior valor (art. 614) | **CNEN** |
-| **Medicamentos, insumos farmacêuticos, cosméticos, saneantes** | só empresas autorizadas pelo Ministério da Saúde e licenciadas pelo órgão sanitário (art. 615) | Ministério da Saúde |
-| **OGM** | importação e exportação após autorização ou nas normas (art. 616) | **CTNBio** |
-| **Biodiesel** | importação só por sociedade brasileira autorizada pela ANP **e** com **registro especial** na RFB (art. 617), cancelável (art. 618) | ANP + RFB |
-| **Gás natural** | empresa ou consórcio brasileiro com sede no País, com autorização (art. 618-A) | RA: Ministério de Minas e Energia; PDF: ANP |
-| **Agrotóxicos** | só com registro prévio em órgão federal (art. 619); <mark style="background:rgba(255,0,0,0.25)">DDT: importação, exportação e armazenamento proibidos</mark> (art. 619-A) | saúde, meio ambiente e agricultura |
-| **Fauna silvestre** | introdução no País só com parecer técnico e licença (art. 620); <mark style="background:rgba(255,0,0,0.25)">exportação de peles e couros de anfíbios e répteis em bruto proibida</mark> (art. 621); transporte de animais silvestres para o exterior com guia de trânsito (art. 622) | Ministério do Meio Ambiente |
-| **Espécies aquáticas** (ornamentais e aquicultura) | importação depende de permissão (art. 623); segundo o PDF, do IBAMA no licenciamento | órgão competente |
-| **Cavalos reprodutores importados** | exportação proibida, <mark>salvo 3 anos consecutivos</mark> no País como reprodutores (art. 624) | — |
-| **Equídeos temporários** (turfe, hipismo, polo, feiras, circo) | saem em até <mark>60 dias</mark> do fim do evento; podem ficar por importação regular (art. 625) | — |
-| **Objetos arqueológicos, pré-históricos, numismáticos ou artísticos** | saída só com licença expressa (art. 626); sem ela, **apreensão sumária** (art. 627) | **IPHAN** |
-| **Obras de arte e ofícios até o fim da monarquia** (e as de Portugal incorporadas no período colonial e imperial; e as estrangeiras que retratem o Brasil) | saída proibida, salvo autorização excepcional (art. 628); tentativa → **apreensão** em nome da União (art. 629) | Ministério da Cultura |
-| **Livros e acervos dos séculos XVI a XIX** sobre o Brasil; periódicos com mais de **10 anos**; partituras antigas | saída proibida, salvo autorização (art. 631); infração → apreensão (art. 632) | Ministério da Cultura |
-| **Diamantes brutos** (SH 7102.10, 7102.21 e 7102.31, segundo o PDF) | importação e exportação dependem do <mark>Certificado do Processo de Kimberley</mark> (art. 633); proibidas com país não participante (art. 634); a RFB examina e manuseia os lotes (art. 636) | certificado: RA diz **DNPM**, hoje **ANM** (segundo o PDF) |
-| **Resíduos sólidos perigosos e rejeitos** | <mark style="background:rgba(255,0,0,0.25)">importação proibida</mark>, ainda que para tratamento, reforma, reúso ou recuperação (art. 636-A) | — |
-
-- O controle sobre diamantes brutos visa impedir o financiamento de grupos rebeldes em países africanos (Serra Leoa, Angola, Libéria, segundo o PDF, p. 99).
-
-> [!quote]- Texto literal: RA, arts. 612 a 614, 619-A, 621, 624 a 627, 633, 634 e 636-A (Planalto)
-> Art. 612. Dependerá de prévia autorização do Ministério da Ciência e Tecnologia a exportação de bem constante das listas de bens sensíveis (Lei nº 9.112, de 10 de outubro de 1995, art. 3º, inciso I; Lei nº 9.649, de 27 de maio de 1998, art. 14, inciso II, alínea “g”, com a redação dada pela Medida Provisória nº 2.216-37, de 31 de agosto de 2001, art. 1º; e Lei nº 10.683, de 28 de maio de 2003, art. 27, inciso IV, alínea “g”).
->
-> Art. 613. A importação e a exportação de materiais nucleares dependerá de autorização da Comissão Nacional de Energia Nuclear (Lei nº 6.189, de 16 de dezembro de 1974, art. 11).
->
-> Art. 614. A exportação de produtos que contenham elementos nucleares em coexistência com outros elementos ou substâncias de maior valor econômico dependerá de autorização da Comissão Nacional de Energia Nuclear (Lei nº 6.189, de 1974, art. 17).
->
-> (...)
->
-> Art. 619-A. É proibida a importação, a exportação e o armazenamento de diclorodifeniltricloretano (DDT) (Lei nº 11.936, de 14 de maio de 2009, art. 1º). (Incluído pelo Decreto nº 7.213, de 2010).
->
-> (...)
->
-> Art. 621. É proibida a exportação de peles e couros de anfíbios e répteis, em bruto (Lei nº 5.197, de 1967, art. 18).
->
-> (...)
->
-> Art. 624. É proibida a exportação de cavalos importados para fins de reprodução, salvo quando tiverem permanecido no País, como reprodutores, durante o prazo mínimo de três anos consecutivos (Lei nº 7.291, de 19 de dezembro de 1984, art. 20, § 1º).
->
-> Art. 625. Os eqüídeos importados, em caráter temporário, para participação em competições turfísticas, de hipismo e pólo, exposições e feiras, e espetáculos circenses, deixarão o País no prazo máximo de sessenta dias, contados do término do respectivo evento, sendo facultada sua permanência definitiva, mediante processo regular de importação (Lei nº 7.291, de 1984, art. 20, § 2º).
->
-> (...)
->
-> Art. 626. Nenhum objeto que apresente interesse arqueológico ou pré-histórico, numismático ou artístico poderá ser transferido para o exterior, sem licença expressa do Instituto do Patrimônio Histórico e Artístico Nacional (Lei nº 3.924, de 26 de julho de 1961, art. 20).
->
-> Art. 627. A inobservância do previsto no art. 626 implicará apreensão sumária do objeto a ser transferido, sem prejuízo das demais penalidades a que estiver sujeito o responsável (Lei nº 3.924, de 1961, art. 21, caput).
->
-> (...)
->
-> Art. 633. A importação e a exportação de diamantes brutos dependem de apresentação do Certificado do Processo de Kimberley, em conformidade com as exigências estabelecidas no Processo de Kimberley (Lei nº 10.743, de 9 de outubro de 2003, arts. 1o, caput, 6º, caput, e 7º).
->
-> Art. 634. São proibidas as atividades de importação e exportação de diamantes brutos originários de países não-participantes do Processo de Kimberley (Lei nº 10.743, de 2003, art. 3º, caput).
->
-> (...)
->
-> Art. 636-A. É proibida a importação de resíduos sólidos perigosos e rejeitos, bem como de resíduos sólidos cujas características causem dano ao meio ambiente, à saúde pública e animal ou à sanidade vegetal, ainda que para tratamento, reforma, reuso, reutilização ou recuperação (Lei nº 12.305, de 2 de agosto de 2010, art. 49). (Incluído pelo Decreto nº 8.010, de 2013)
-
-> [!tip]- Lupa: o que a banca troca nos casos especiais
-> **A ideia em uma frase:** cada caso tem um **verbo** (importar, exportar, sair) e um **órgão**; a pegadinha troca um deles ou inverte a exceção.
-> **Passo a passo:** (1) o controle é na entrada, na saída ou nas duas? Bens sensíveis: só **exportação**; fauna silvestre: **introdução**; patrimônio cultural: **saída**; diamantes e nucleares: as duas. (2) Quem autoriza? MCT, CNEN, CTNBio, IPHAN, Ministério da Cultura, PF. (3) Qual a exceção? Cavalos: 3 anos; equídeos de evento: 60 dias; couros: proibido **em bruto**.
-> **Na prova:** inéditas do PDF: "é proibida a exportação de peles e couros de anfíbios e répteis, **exceto** em bruto" = **errado**; "importação e exportação de diamantes brutos dependem do Certificado de Kimberley" = **certo** (p. 101).
-> **O erro clássico:** pôr o IPHAN no lugar do Ministério da Cultura (obras até a monarquia e livros antigos) ou vice-versa; achar que o DDT só não pode ser importado (também não pode ser exportado nem armazenado).
-
-> [!info]- Ponte
-> - [[#Desembaraço, entrega da mercadoria e cancelamento da declaração (RA, arts. 571 a 577)]]: devolução ou destruição de mercadoria nociva (art. 574), ao lado da proibição de resíduos (art. 636-A).
-
-### Revisão aduaneira (RA, art. 638)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Conceito:** ato pelo qual se apura, <mark>após o desembaraço aduaneiro</mark>, a regularidade do pagamento dos impostos e demais gravames, da aplicação de **benefício fiscal** e da exatidão das informações do importador (declaração de importação) ou do exportador (declaração de exportação) (art. 638).
-- **Por que existe:** o II e o IE são lançados **por homologação**; o fisco tem 5 anos para revisar e, se for o caso, lançar a diferença (p. 102-103).
-- **Prazos:**
-  - o crédito apurado na revisão segue os prazos de decadência (art. 752) e de penalidade (art. 753) (§ 1º);
-  - a revisão deve estar concluída em <mark>5 anos contados do registro da declaração</mark> de importação ou do registro de exportação (hoje, da DU-E) (§ 2º);
-  - considera-se concluída na data da <mark>ciência ao interessado</mark> da exigência do crédito (§ 3º).
-- ⚠️ <mark style="background:rgba(255,0,0,0.25)">O prazo conta do registro, não do desembaraço</mark>. A penalidade apurada na revisão segue os 5 anos **da infração** (art. 753) (p. 103).
-
-> [!quote]- Texto literal: RA, art. 638 (Planalto)
-> Art. 638. Revisão aduaneira é o ato pelo qual é apurada, após o desembaraço aduaneiro, a regularidade do pagamento dos impostos e dos demais gravames devidos à Fazenda Nacional, da aplicação de benefício fiscal e da exatidão das informações prestadas pelo importador na declaração de importação, ou pelo exportador na declaração de exportação (Decreto-Lei nº 37, de 1966, art. 54, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º; e Decreto-Lei nº 1.578, de 1977, art. 8º).
->
-> § 1º Para a constituição do crédito tributário, apurado na revisão, a autoridade aduaneira deverá observar os prazos referidos nos arts. 752 e 753.
->
-> § 2º A revisão aduaneira deverá estar concluída no prazo de cinco anos, contados da data:
->
-> I - do registro da declaração de importação correspondente (Decreto-Lei nº 37, de 1966, art. 54, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 2º); e
->
-> II - do registro de exportação.
->
-> § 3º Considera-se concluída a revisão aduaneira na data da ciência, ao interessado, da exigência do crédito tributário apurado.
-
-> [!tip]- Lupa: revisão × conferência
-> **A ideia em uma frase:** a conferência acontece **durante** o despacho e termina no desembaraço; a revisão acontece **depois** do desembaraço, dentro dos 5 anos.
-> **Passo a passo:** (1) a mercadoria já foi desembaraçada? Sim → revisão. (2) Achou diferença de tributo? → lançamento de ofício, com multa de ofício. (3) Prazo: 5 anos do registro da declaração; a revisão termina quando o interessado toma ciência da exigência.
-> **Na prova:** inédita do PDF: "a revisão aduaneira deve estar concluída no prazo de cinco anos contados do **desembaraço** da DUIMP" = **errado** (conta do **registro**) (p. 103).
-> **O erro clássico:** contar do desembaraço, ou achar que a revisão só alcança tributos (alcança também benefício fiscal e exatidão das informações).
-
-> [!info]- Ponte
-> - [[#Decadência, prescrição e restituição (RA, arts. 752 a 757)]]: os prazos que o § 1º manda observar.
-> - [[#Lançamento dos tributos na importação (RA, arts. 744 e 745)]]: a diferença apurada na revisão é lançada de ofício.
-
-### Atividades relacionadas ao despacho, representação e despachante aduaneiro (RA, arts. 808 a 810)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Atividades relacionadas ao despacho** (art. 808), na importação, na exportação ou na internação, inclusive bagagem, por qualquer via:
-  - I. preparar, dar entrada, acompanhar e apresentar documentos;
-  - II. **subscrever** documentos, inclusive termos de responsabilidade;
-  - III. tomar ciência e receber intimações, autos de infração, decisões e outros atos;
-  - IV. <mark>acompanhar a verificação</mark> na conferência, inclusive a retirada de amostras;
-  - V. <mark>receber mercadorias desembaraçadas</mark>.
-  - O mandatário só assina **termo de responsabilidade** em garantia de obrigação tributária ou pedido de **restituição ou compensação** com <mark>cláusula expressa específica</mark> do mandato (§ 1º).
-- **Quem pode representar** o importador, o exportador ou outro interessado (art. 809):
-  - **pessoa jurídica de direito privado:** dirigente ou empregado com **vínculo exclusivo**, <mark>munido de mandato com plenos poderes</mark>, sem cláusula que exclua a responsabilidade do outorgante;
-  - **órgão público, missão diplomática, repartição consular ou organismo internacional:** funcionário ou servidor especialmente designado;
-  - **Regime de Tributação Unificada:** empresário, sócio ou pessoa física nomeada pelo habilitado;
-  - **pessoa física:** o próprio interessado; na remessa postal ou bens de viajante, mandatário de pessoa física residente;
-  - **despachante aduaneiro:** <mark>em qualquer caso</mark>.
-  - No trânsito aduaneiro, o transportador ou o operador de transporte beneficiário equipara-se a interessado (§ 1º). Importar e exportar exige **habilitação** prévia do responsável legal da PJ e **credenciamento** das pessoas físicas que atuam em nome dela (§ 2º).
-- **Despachante aduaneiro** (art. 810): só a **pessoa física** inscrita no Registro de Despachantes Aduaneiros da RFB. Requisitos (§ 1º):
-  - <mark>2 anos de inscrição no Registro de Ajudantes</mark>;
-  - nenhuma condenação transitada em julgado a pena privativa de liberdade;
-  - quitação eleitoral e, se for o caso, militar;
-  - maioridade civil e **nacionalidade brasileira**;
-  - nível médio;
-  - aprovação em exame de qualificação técnica.
-  - O **ajudante** cumpre os mesmos requisitos, menos os 2 anos e o exame (§ 4º).
-- **Outras regras do art. 810:**
-  - **honorários:** contratados livremente (§ 2º);
-  - **inscrição:** pelo chefe da unidade da RFB com jurisdição aduaneira sobre o **domicílio do requerente** (§ 3º);
-  - **sem vínculo funcional** com a administração (§ 9º);
-  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">vedado a quem exerce cargo, emprego ou função pública</mark> (§ 10).
-- **Ajudante de despachante:** pode estar tecnicamente subordinado a um despachante. O RA lista os incisos **I, IV, V e VI** do art. 808 (§ 5º), mas o VI foi revogado; o PDF fala em **I, IV e V** (p. 106). Não pode subscrever documentos (II) nem receber intimações (III).
-
-> [!quote]- Texto literal: RA, arts. 808 a 810 (Planalto)
-> Art. 808. São atividades relacionadas ao despacho aduaneiro de mercadorias, inclusive bagagem de viajante, na importação, na exportação ou na internação, transportadas por qualquer via, as referentes a:
->
-> I - preparação, entrada e acompanhamento da tramitação e apresentação de documentos relativos ao despacho aduaneiro;
->
-> II - subscrição de documentos relativos ao despacho aduaneiro, inclusive termos de responsabilidade;
->
-> III - ciência e recebimento de intimações, de notificações, de autos de infração, de despachos, de decisões e de outros atos e termos processuais relacionados com o procedimento de despacho aduaneiro;
->
-> IV - acompanhamento da verificação da mercadoria na conferência aduaneira, inclusive da retirada de amostras para assistência técnica e perícia;
->
-> V - recebimento de mercadorias desembaraçadas;
->
-> § 1º Somente mediante cláusula expressa específica do mandato poderá o mandatário subscrever termo de responsabilidade em garantia do cumprimento de obrigação tributária, ou pedidos de restituição de indébito ou de compensação. (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> § 2º A Secretaria da Receita Federal do Brasil poderá dispor sobre outras atividades relacionadas ao despacho aduaneiro de mercadorias.
->
-> Art. 809. Poderá representar o importador, o exportador ou outro interessado, no exercício das atividades referidas no art. 808, bem assim em outras operações de comércio exterior (Decreto-Lei nº 2.472, de 1988, art. 5º, caput e § 1º):
->
-> I - o dirigente ou empregado com vínculo empregatício exclusivo com o interessado, munido de mandato que lhe outorgue plenos poderes para o mister, sem cláusulas excludentes da responsabilidade do outorgante mediante ato ou omissão do outorgado, no caso de operações efetuadas por pessoas jurídicas de direito privado;
->
-> II - o funcionário ou servidor, especialmente designado, no caso de operações efetuadas por órgão da administração pública direta ou autárquica, federal, estadual ou municipal, missão diplomática ou repartição consular de país estrangeiro ou representação de órgãos internacionais;
->
-> II-A - o empresário, o sócio da sociedade empresária ou pessoa física nomeada pelo habilitado, nos casos de importações ao amparo do regime de que trata o art. 102-A (Lei nº 11.898, de 2009, art. 7º, § 2º); (Incluído pelo Decreto nº 7.213, de 2010).
->
-> III - o próprio interessado, no caso de operações efetuadas por pessoas físicas; (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> III-A - o mandatário de pessoa física residente no País, nos casos de remessa postal internacional, ou bens de viajante; e (Incluído pelo Decreto nº 8.010, de 2013)
->
-> IV - o despachante aduaneiro, em qualquer caso.
->
-> § 1º Nos despachos relativos ao regime de trânsito aduaneiro, o transportador ou o operador de transporte, quando forem beneficiários, equiparam-se a interessado. (Incluído pelo Decreto nº 7.213, de 2010).
->
-> § 2º As operações de importação e exportação dependem de prévia habilitação do responsável legal da pessoa jurídica interessada, bem como do credenciamento das pessoas físicas que atuarão em seu nome no exercício dessas atividades, de conformidade com o estabelecido pela Secretaria da Receita Federal do Brasil. (Incluído pelo Decreto nº 7.213, de 2010).
->
-> Art. 810. O exercício da profissão de despachante aduaneiro somente será permitido à pessoa física inscrita no Registro de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil (Decreto-Lei nº 2.472, de 1988, art. 5º, § 3º).
->
-> § 1º A inscrição no registro a que se refere o caput será feita, a pedido do interessado, atendidos os seguintes requisitos:
->
-> I - comprovação de inscrição há pelo menos dois anos no Registro de Ajudantes de Despachantes Aduaneiros, mantido pela Secretaria da Receita Federal do Brasil;
->
-> II - ausência de condenação, por decisão transitada em julgado, à pena privativa de liberdade;
->
-> III - inexistência de pendências em relação a obrigações eleitorais e, se for o caso, militares;
->
-> IV - maioridade civil;
->
-> IV-A - nacionalidade brasileira; (Incluído pelo Decreto nº 7.213, de 2010).
->
-> V - formação de nível médio; e
->
-> VI - aprovação em exame de qualificação técnica.
->
-> § 2º Na execução das atividades referidas no art. 809, o despachante aduaneiro poderá contratar livremente seus honorários profissionais (Decreto-Lei nº 2.472, de 1988, art. 5º, § 2º).
->
-> § 3º A competência para a inscrição nos registros a que se referem o caput e o inciso I do § 1º será do chefe da unidade da Secretaria da Receita Federal do Brasil com jurisdição aduaneira sobre o domicílio do requerente. (Redação dada pelo Decreto nº 7.213, de 2010).
->
-> § 4º Para inscrição no Registro de Ajudante de Despachantes Aduaneiros, o interessado deverá atender somente os requisitos estabelecidos nos incisos II a V do § 1º.
->
-> § 5º Os ajudantes de despachantes aduaneiros poderão estar tecnicamente subordinados a um despachante aduaneiro e exercer as atividades relacionadas nos incisos I, IV, V e VI do art. 808.
->
-> § 6º Compete à Secretaria da Receita Federal do Brasil: (Redação dada pelo Decreto nº 7.213, de 2010).
->
-> I - editar as normas necessárias à implementação do disposto neste artigo; e (Incluído pelo Decreto nº 7.213, de 2010).
->
-> II - dar publicidade, em relação aos despachantes aduaneiros e ajudantes inscritos, das seguintes informações: (Incluído pelo Decreto nº 7.213, de 2010).
->
-> § 9º A aplicação do disposto neste artigo não caracterizará, em nenhuma hipótese, qualquer vinculação funcional entre os despachantes aduaneiros, ajudantes de despachante aduaneiro e a administração pública. (Incluído pelo Decreto nº 7.213, de 2010).
->
-> § 10. É vedado, a quem exerce cargo, emprego ou função pública, o exercício da atividade de despachante ou ajudante de despachante aduaneiro. (Incluído pelo Decreto nº 7.213, de 2010).
-
-> [!tip]- Lupa: quem pode o quê
-> **A ideia em uma frase:** o despachante representa qualquer um e faz tudo do art. 808; o empregado só representa a PJ com **mandato de plenos poderes**; o ajudante só prepara documentos, acompanha a verificação e recebe a mercadoria.
-> **Passo a passo:** (1) quem é o interessado? PJ privada → dirigente/empregado com mandato; órgão público ou missão → servidor designado; pessoa física → ela mesma. (2) Despachante cabe sempre. (3) A atividade envolve assinar termo de responsabilidade, restituição ou compensação? → mandato com cláusula expressa.
-> **Na prova:** TTN 1998: atividade relacionada ao despacho = "assistir à verificação de mercadorias nos recintos alfandegados e seu recebimento após desembaraçadas" (B; art. 808, IV e V). Inédita do PDF: "o empregado com vínculo exclusivo pode representar o importador **independentemente de mandato**" = **errado** (p. 111-113).
-> **O erro clássico:** pedir nacionalidade brasileira só ao despachante (o § 4º manda o ajudante cumprir os incisos II a V, que incluem o IV-A) ou achar que servidor público pode ser despachante.
-
-> [!info]- Ponte
-> - [[#II: regimes de tributação simplificada, especial e unificada]]: o Regime de Tributação Unificada do inciso II-A.
-> - [[#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]]: o despachante também guarda e exibe documentos (art. 18, § 5º).
-
-### Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Transporte multimodal de cargas:** <mark>um único contrato</mark>, **duas ou mais modalidades** de transporte, da origem ao destino, sob **responsabilidade única** do OTM. É nacional, se embarque e destino estão no País, ou internacional, se um deles está fora (Lei 9.611, art. 2º).
-  - Compreende, além do transporte, <mark>coleta, unitização e desunitização, movimentação, armazenagem e entrega</mark>, e os serviços correlatos contratados, <mark>inclusive consolidação e desconsolidação documental</mark> (art. 3º).
-- **OTM:** a **pessoa jurídica** contratada como principal, por meios próprios ou de terceiros; pode ser transportador ou não (art. 5º). Emite o **Conhecimento de Transporte Multimodal de Cargas** (art. 7º).
-- **Responsabilidade do OTM:**
-
-| Perante | Período |
-| --- | --- |
-| o **contratante** | do <mark>recebimento da carga até a entrega ao destinatário</mark> (Lei 9.611, art. 13); cessa com o recebimento sem protestos ou ressalvas |
-| os **órgãos fazendários** | da <mark>concessão do trânsito aduaneiro até a entrega no recinto alfandegado de destino</mark> (segundo o PDF, p. 108) |
-
-  - Responde pelos atos de empregados, prepostos e subcontratados como se fossem seus, com direito de regresso (art. 12).
-  - **Tributos:** expedidor, OTM e subcontratados são <mark>responsáveis solidários</mark>; o OTM é **solidário preferencial**, com direito de regresso (art. 28; RA, art. 106, V). No **dano ao erário** provado contra o OTM, o perdimento converte-se em multa equivalente ao valor do bem (art. 29). Cláusula que exclua ou restrinja a responsabilidade tributária é **nula** (art. 30).
-  - No transporte multimodal internacional com desembaraço fora do ponto de entrada ou saída, um só **trânsito aduaneiro** vale para todos os percursos, e o **beneficiário é o OTM** (art. 27).
-- **Habilitação na RFB** (RA, art. 811): exigida para fins de controle aduaneiro; concedida por <mark>10 anos, prorrogável por igual período</mark>. Requisitos:
-  - registro no órgão de transportes;
-  - compromisso de **garantia** igual ao crédito suspenso, <mark>dispensada se o patrimônio líquido passar de R$ 2.000.000</mark> (para representante de empresa estrangeira, pode ser carta de crédito);
-  - acesso ao SISCOMEX.
-  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">O RA fala em registro na Secretaria-Executiva do Ministério dos Transportes</mark>; o PDF e o Decreto 3.411/2000 falam em registro na **ANTT**, com duas abrangências: nacional e internacional, ou Mercosul (p. 107). Inédita do PDF: a habilitação na RFB depende de comprovar a inscrição na ANTT = **certo** (p. 112).
-- **Unitização e desunitização** (ova/estufagem e desova de contêiner) em local ou recinto alfandegado: <mark>só por agentes credenciados pela RFB</mark> (RA, art. 812).
-- **Perícia** (RA, art. 813): identificação e quantificação de mercadoria, avaliação de equipamentos de segurança e sistemas informatizados, laudos sobre estado e **valor residual**. Quem faz:
-  - os **laboratórios da RFB**;
-  - órgãos ou entidades da administração pública;
-  - entidades privadas e técnicos especializados <mark>previamente credenciados</mark>.
-  - Quem comprovar **legítimo interesse** pode indicar **assistente técnico** para acompanhar (art. 814), escolhido livremente e pago por contrato (segundo o PDF, p. 111).
-
-> [!quote]- Texto literal: Lei 9.611/1998, arts. 2º, 3º, 5º, 13, 27 (caput e § 1º) e 28; RA, arts. 811 a 814 (Planalto)
-> Art. 2º Transporte Multimodal de Cargas é aquele que, regido por um único contrato, utiliza duas ou mais modalidades de transporte, desde a origem até o destino, e é executado sob a responsabilidade única de um Operador de Transporte Multimodal.
->
-> Parágrafo único. O Transporte Multimodal de Cargas é:
->
-> I - nacional, quando os pontos de embarque e de destino estiverem situados no território nacional;
->
-> II - internacional, quando o ponto de embarque ou de destino estiver situado fora do território nacional.
->
-> Art. 3º O Transporte Multimodal de Cargas compreende, além do transporte em si, os serviços de coleta, unitização desunitização, movimentação, armazenagem e entrega de carga ao destinatário, bem como a realização dos serviços correlatos que forem contratados entre a origem e o destino, inclusive os de consolidação e desconsolidação documental de cargas.
->
-> (...)
->
-> Art. 5º O Operador de Transporte Multimodal é a pessoa jurídica contratada como principal para a realização do Transporte Multimodal de Cargas da origem até o destino, por meios próprios ou por intermédio de terceiros.
->
-> Parágrafo único. O Operador de Transporte Multimodal poderá ser transportador ou não transportador
->
-> (...)
->
-> Art. 13. A responsabilidade do Operador de Transporte Multimodal cobre o período compreendido entre o instante do recebimento da carga e a ocasião da sua entrega ao destinatário.
->
-> Parágrafo único. A responsabilidade do Operador de Transporte Multimodal cessa quando do recebimento da carga pelo destinatário, sem protestos ou ressalvas.
->
-> (...)
->
-> Art. 27. No caso de transporte multimodal de carga internacional, na importação ou na exportação, quando o desembaraço não for realizado nos pontos de entrada ou saída do País, a concessão do regime especial de trânsito aduaneiro será considerada válida para todos os percursos no território nacional, independentemente de novas concessões.
->
-> § 1º O beneficiário do regime será o Operador de Transporte Multimodal.
->
-> Art 28. O expedidor, o operador de transporte multimodal a qualquer subcontratado para a realização do transporte multimodal são responsáveis solidários, perante a Fazenda Nacional, pelo crédito tributário exigível.
->
-> Parágrafo único. O Operador de Transporte Multimodal será responsável solidário preferencial, cabendo-lhe direito de regresso.
->
-> (...)
->
-> Art. 811. O exercício da atividade de operador de transporte multimodal, no transporte multimodal internacional de cargas, depende de habilitação pela Secretaria da Receita Federal do Brasil, para fins de controle aduaneiro (Lei nº 9.611, de 1998, art. 6º, caput, regulamentado pelo Decreto nº 3.411, de 12 de abril de 2000, art. 5º).
->
-> § 1º Para a habilitação, que será concedida pelo prazo de dez anos, prorrogável por igual período, será exigido do interessado o cumprimento dos seguintes requisitos, sem prejuízo de outros que venham a ser estabelecidos pela Secretaria da Receita Federal do Brasil:
->
-> I - comprovação de registro na Secretaria-Executiva do Ministério dos Transportes;
->
-> II - compromisso da prestação de garantia em valor equivalente ao do crédito tributário suspenso, conforme determinação da Secretaria da Receita Federal do Brasil, mediante depósito em moeda, fiança idônea, inclusive bancária, ou seguro aduaneiro em favor da União, a ser efetivada quando da solicitação de operação de trânsito aduaneiro; e
->
-> III - acesso ao SISCOMEX e a outros sistemas informatizados de controle de carga ou de despacho aduaneiro.
->
-> § 2º Está dispensada de apresentar a garantia a que se refere o inciso II do § 1º a empresa cujo patrimônio líquido, comprovado anualmente, por ocasião do balanço, exceder R$ 2.000.000,00 (dois milhões de reais).
->
-> § 3º Na hipótese de representação legal de empresa estrangeira, o patrimônio líquido do representante, para efeito do disposto no § 2º, poderá ser substituído por carta de crédito de valor equivalente.
->
-> Art. 812. A unitização e a desunitização de cargas, quando realizadas em locais e recintos alfandegados, serão feitas somente por agentes previamente credenciados pela Secretaria da Receita Federal do Brasil.
->
-> Parágrafo único. A Secretaria da Receita Federal do Brasil estabelecerá os termos, requisitos e condições para o credenciamento dos agentes referidos no caput.
->
-> Art. 813. A perícia para identificação e quantificação de mercadoria importada ou a exportar, bem como a avaliação de equipamentos de segurança e sistemas informatizados, e a emissão de laudos periciais sobre o estado e o valor residual de bens, será proporcionada:
->
-> I - pelos laboratórios da Secretaria da Receita Federal do Brasil;
->
-> II - por órgãos ou entidades da administração pública; ou
->
-> III - por entidades privadas e técnicos, especializados, previamente credenciados.
->
-> Parágrafo único. A Secretaria da Receita Federal do Brasil expedirá ato normativo em que:
->
-> I - regulará o processo de credenciamento dos órgãos, das entidades e dos técnicos a que se referem os incisos II e III do caput; e
->
-> II - estabelecerá o responsável, o valor e a forma de retribuição pelos serviços prestados.
->
-> Art. 814. Para fins de acompanhamento da perícia referida no art. 813, a pessoa que comprove legítimo interesse no caso poderá utilizar assistência técnica.
->
-> Parágrafo único. O assistente técnico será indicado livremente, sendo sua remuneração estabelecida em contrato.
->
-> (Incluído pelo Decreto nº 10.550, de 2020).
->
-> Art. 814-A. Os intervenientes nas operações de comércio exterior que satisfaçam critérios relacionados à segurança da cadeia logística ou ao histórico de cumprimento da legislação aduaneira, dentre outros, poderão requerer a certificação do Programa Brasileiro de Operador Econômico Autorizado - Programa OEA. (Incluído pelo Decreto nº 10.550, de 2020).
->
-> § 1º O Programa OEA consiste na concessão de medidas de facilitação de comércio exterior específicas para os intervenientes nele certificados. (Incluído pelo Decreto nº 10.550, de 2020).
->
-> § 2º A certificação a que se refere o caput será concedida em caráter precário e a sua manutenção estará vinculada ao cumprimento dos requisitos e critérios estabelecidos em legislação específica. (Incluído pelo Decreto nº 10.550, de 2020).
->
-> § 3º A Secretaria Especial da Receita Federal do Brasil do Ministério da Economia poderá, no âmbito de suas competências, editar atos normativos para disciplinar o disposto neste artigo e estender as medidas a que se refere o § 1º a procedimentos disciplinados por órgãos ou entidades anuentes, por meio de ato normativo conjunto. (Incluído pelo Decreto nº 10.550, de 2020).
-
-> [!tip]- Lupa: o que o OTM faz e por quanto tempo responde (Q44)
-> **A ideia em uma frase:** o OTM faz o caminho inteiro com um só contrato, incluindo unitizar e consolidar; responde ao cliente do recebimento à entrega, e ao fisco durante o trânsito aduaneiro.
-> **Passo a passo:** (1) há um contrato e duas ou mais modalidades? → multimodal. (2) Que serviços entram? Transporte + coleta, unitização/desunitização, movimentação, armazenagem, entrega + consolidação/desconsolidação documental. (3) Responsabilidade: contratante, do recebimento à entrega; fisco, da concessão do trânsito à entrega no recinto de destino.
-> **Na prova:** **Q44 do AFRFB 2023 (FGV)**, de Comércio Internacional: gabarito (C), dois ou mais meios de transporte, com o OTM responsável pela unitização e desunitização **e também** pela consolidação e desconsolidação (Lei 9.611, art. 3º). (A) e (B) tiram uma das duas; (D) fala em "qualquer modalidade"; (E) limita a responsabilidade a cada transportador. No **AFRFB 2000 (ESAF)**, o gabarito (A) foi o par contratante (recebimento → entrega) e fisco (concessão do trânsito → recinto de destino) (p. 113-114).
-> **O erro clássico:** tirar a consolidação documental do OTM, dizer que ele responde só pelo trecho que ele mesmo transporta, ou trocar o prazo da habilitação (10 anos prorrogáveis por igual período).
-
-> [!info]- Ponte
-> - [[#II: sujeitos e mercadoria não identificada]]: OTM e expedidor como responsáveis solidários (RA, art. 106, V).
-> - [[#Trânsito aduaneiro: conceito, modalidades e beneficiários (RA, arts. 315 a 324)]]: o OTM e o agente de unitização como beneficiários do trânsito.
-> - [[#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]: a perícia pedida na conferência (art. 569).
-> - [[P2 - Comércio Internacional#Logística internacional]]: onde a prova resolvida pendura a Q44.
 
 ## Regimes aduaneiros especiais
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -6067,162 +6283,6 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 >
 > Prova resolvida: [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]
 
-### Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Dois regimes de abandono:**
-  - **art. 642** (prazos comuns de 90, 45 e 60 dias): mercadoria abandonada → <mark>dano ao Erário</mark> → processo de **perdimento** (art. 689, XXI). Os prazos e o direito de iniciar o despacho (art. 643) estão em [[#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]].
-  - **art. 644** (casos especiais): os bens são só **declarados abandonados**; <mark>não configuram dano ao Erário</mark> (§ 4º) e ficam disponíveis para destinação (p. 6–7).
-- **Hipóteses do art. 644:**
-  - **90 dias da descarga**: importação de órgão da **administração direta** ou autarquia, missão diplomática, repartição consular, organismo internacional ou seus funcionários, peritos, técnicos e consultores **estrangeiros** (I);
-  - **90 dias do aviso de chegada** da remessa postal do **regime de tributação simplificada** caída em refugo, com instrução do remetente de **não devolver** (II); sem instrução, a remessa volta à origem pelos Correios (§ 3º);
-  - **30 dias**: bens comprados em **licitação** e não retirados (§ 1º, I); bens do **RTU** (art. 102-A) parados no recinto ou com despacho interrompido pelo habilitado (§ 1º, II); multa da reexportação da admissão temporária (art. 367, § 10) não paga (§ 1º, III).
-- **Órgão público que não despacha:** a autoridade comunica o órgão; sem providência em **30 dias**, representa ao **Ministério Público** (§ 2º). Perecível pode ser destinado mesmo assim (§ 2º-A).
-- **Volta atrás no art. 644:** enquanto não consumada a destinação, a mercadoria pode ser despachada se a Fazenda for **indenizada das despesas**, <mark>salvo os bens do RTU</mark> (art. 645).
-- **Comunicação do depositário:** vencido o prazo dos arts. 642 ou 644, o depositário comunica a RFB em <mark>5 dias</mark> (art. 647). No prazo → a RFB paga a armazenagem **até retirar** a mercadoria (com recursos do FUNDAF); fora do prazo → paga só **até o fim do prazo**, mesmo que a mercadoria seja alienada depois (§§ 1º e 2º) (p. 7–8).
-- **Veículo abandonado:** multa do art. 731 não paga em <mark>45 dias</mark> da aplicação ou da ciência da decisão que julgou improcedente a impugnação (art. 648) → perdimento do veículo (art. 688, VII).
-
-> [!quote]- Texto literal: RA, arts. 644, 645, 647 e 648 (Planalto)
-> Art. 644. Serão declarados abandonados os bens que permanecerem em recinto alfandegado sem que o seu despacho de importação seja iniciado em noventa dias:
->
-> I - da descarga, quando importados por órgãos da administração pública direta, de qualquer nível, ou suas autarquias, missões diplomáticas, repartições consulares ou representações de organismos internacionais, ou por seus funcionários, peritos, técnicos e consultores, estrangeiros; ou (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> II - do recebimento do aviso de chegada da remessa postal sujeita ao regime de tributação simplificada, quando caída em refugo e com instruções do remetente de não-devolução ao exterior.
->
-> § 1º Serão também declarados abandonados os bens:
->
-> I - adquiridos em licitação e que não forem retirados no prazo de trinta dias da data de sua aquisição; (Redação dada pelo Decreto nº 7.213, de 2010).
->
-> II - ingressados no recinto alfandegado, ao amparo do regime de que trata o art. 102-A, decorrido o prazo de trinta dias (Lei nº 11.898, de 2009, art. 8º, § 3º): (Incluído pelo Decreto nº 7.213, de 2010).
->
-> a) de sua permanência no recinto, sem que tenha sido iniciado o respectivo despacho aduaneiro; ou (Incluído pelo Decreto nº 7.213, de 2010).
->
-> b) da interrupção do curso do despacho, por ação ou por omissão do habilitado; ou (Incluído pelo Decreto nº 7.213, de 2010).
->
-> III - na hipótese a que se refere o § 10º do art. 367, se não for efetuado o pagamento da multa exigida no prazo de trinta dias da interrupção do curso do despacho de reexportação. (Redação dada pelo Decreto nº 7.213, de 2010).
->
-> § 2º Tratando-se de importação realizada por órgãos da administração pública direta, de qualquer nível, ou suas autarquias, se não for promovido o despacho de importação, nos termos do art. 546, ou se ocorrer a interrupção deste por mais de sessenta dias, a autoridade aduaneira (Decreto-Lei nº 1.455, de 1976, art. 34, § 3º): (Redação dada pelo Decreto nº 7.213, de 2010).
->
-> I - comunicará o fato ao órgão importador, para início ou retomada do respectivo despacho aduaneiro; e
->
-> II - encaminhará representação ao Ministério Público, se não for adotada a providência prevista no inciso I, no prazo de trinta dias, contados da ciência da comunicação.
->
-> § 2º-A. O disposto no § 2º não impede a destinação de mercadorias perecíveis, em conformidade com o estabelecido em ato do Ministro de Estado da Fazenda. (Incluído pelo Decreto nº 7.213, de 2010).
->
-> § 3º A remessa postal sujeita ao regime de tributação simplificada, caída em refugo, na forma da legislação específica, e sem instruções do remetente, será devolvida à origem pela administração postal.
->
-> § 4º As hipóteses de abandono referidas neste artigo não configuram dano ao Erário, e sujeitam-se tão-somente a declaração de abandono por parte da autoridade aduaneira.
->
-> § 5º O Ministro de Estado da Fazenda regulará o processo de declaração de abandono dos bens a que se refere este artigo.
->
-> Art. 645. Nas hipóteses do art. 644, enquanto não consumada a destinação, a mercadoria poderá ser despachada ou desembaraçada, desde que indenizada previamente a Fazenda Nacional pelas despesas realizadas. (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> Parágrafo único. O disposto no caput não se aplica na hipótese referida no inciso II do § 1º do art. 644 (Lei nº 11.898, de 2009, art. 16). (Incluído pelo Decreto nº 7.213, de 2010).
->
-> Art. 647. Decorridos os prazos previstos nos arts. 642 e 644, sem que tenha sido iniciado o despacho de importação, o depositário fará, em cinco dias, comunicação à unidade da Secretaria da Receita Federal do Brasil com jurisdição sobre o recinto alfandegado, relacionando as mercadorias e mencionando todos os elementos necessários à identificação dos volumes e do veículo transportador (Decreto-Lei nº 1.455, de 1976, art. 31, caput).
->
-> § 1º Feita a comunicação dentro do prazo previsto, a Secretaria da Receita Federal do Brasil, com os recursos provenientes do Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização, efetuará o pagamento, ao depositário, da tarifa de armazenagem devida até a data em que retirar a mercadoria (Decreto-Lei nº 1.455, de 1976, art. 31, § 1º).
->
-> § 2º Caso a comunicação não seja efetuada no prazo estipulado, somente será paga pela Secretaria da Receita Federal do Brasil a armazenagem devida até o término do referido prazo, ainda que a mercadoria venha a ser posteriormente alienada (Decreto-Lei nº 1.455, de 1976, art. 31, § 2º).
->
-> Art. 648. Considera-se abandonado o veículo, de passageiro ou de carga, em viagem doméstica ou internacional, quando não houver sido recolhida a multa prevista no art. 731, decorrido o prazo de quarenta e cinco dias de sua aplicação ou da ciência da decisão que julgou improcedente a impugnação (Lei nº 10.833, de 2003, art. 75, § 4º).
-
-> [!tip]- Lupa: art. 642 × art. 644
-> **A ideia em uma frase:** no art. 642 o abandono é **infração** (dano ao Erário → perdimento); no art. 644 é só uma **declaração** de abandono, sem dano ao Erário.
-> **Passo a passo:** (1) quem importou? Órgão público, missão diplomática, organismo internacional, licitação, RTU → art. 644. (2) Importador comum → art. 642 (90/45/60 dias). (3) Venceu o prazo → o depositário avisa a RFB em 5 dias, ou paga a conta da armazenagem que passar disso.
-> **Na prova:** inédita do PDF: "considera-se abandonada a mercadoria [...] em 45 dias do aviso de chegada da remessa postal sujeita à importação comum" = **errado** (são **90**) (p. 9).
-> **O erro clássico:** achar que o abandono já é o perdimento. O abandono **abre** o processo; até a pena ser aplicada, o importador ainda pode despachar (art. 643).
-
-> [!info]- Ponte
-> - [[#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]]: os prazos do art. 642 e o direito de iniciar ou retomar o despacho.
-> - [[#Interrupção do despacho e exigência fiscal (RA, art. 570; Tema 1.042 do STF)]]: a exigência que, sem resposta em 60 dias, vira abandono.
-> - [[#Admissão temporária: extinção, descumprimento e multa (RA, arts. 367 a 372 e 709)]]: a multa do art. 367, § 10.
-
-### Avaria, extravio e acréscimo; responsável pelo extravio (RA, arts. 89, 110, 649 e 660 a 664)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Conceitos (art. 649):**
-  - **avaria**: qualquer prejuízo à mercadoria ou ao envoltório; é **total** a que descaracteriza a mercadoria;
-  - **extravio**: <mark>toda e qualquer falta de mercadoria</mark>, salvo erro inequívoco ou comprovado de expedição;
-  - **acréscimo**: excesso de volume ou de mercadoria em relação ao manifesto (p. 14–15).
-- **Avaria → base menor:** a pedido do interessado, o valor aduaneiro cai **proporcionalmente ao prejuízo** para o cálculo do II (art. 89). Exemplo do PDF: máquina de R$ 100 mil com avaria de R$ 30 mil paga II sobre R$ 70 mil (p. 15).
-- **Extravio → tributo do responsável:** o II e os demais tributos, **inclusive multas**, são exigidos do responsável por **lançamento de ofício em auto de infração**, no rito do Decreto 70.235/1972 (art. 660). A antiga **vistoria aduaneira** foi revogada (Decreto 8.010/2013) (p. 15–16).
-- **Quem responde:**
-
-| Momento / fato | Responsável |
-| --- | --- |
-| Extravio constatado **até a conclusão da descarga** | **transportador** (art. 660, § 1º, I) |
-| Substituição de mercadoria após o embarque; volume descarregado **com indícios de violação**; volume com **peso ou dimensão inferior** ao do conhecimento ou manifesto | **transportador** (art. 661) |
-| Extravio de mercadoria **sob custódia**, depois da descarga | **depositário** (arts. 660, § 1º, II, e 662) |
-| Volumes recebidos **sem ressalva ou protesto** | <mark>presume-se o depositário</mark> (art. 662, par. ún.) |
-| Entidade da administração indireta, concessionária ou permissionária que seja depositária ou transportadora | responde também (art. 663) |
-
-- **Exclusão:** <mark>caso fortuito ou força maior</mark> (art. 664); protesto formado a bordo só vale se **ratificado pelo juiz** (par. ún.). Segundo o PDF, roubo de carga pode ser força maior se houve as cautelas devidas (p. 17).
-- **Dispensa do lançamento:** se o importador ou o responsável **assumir espontaneamente** o pagamento (art. 660, § 2º).
-- **Restituição ao importador:** extravio ou avaria dão restituição do II (art. 110, II): na avaria, proporcional; no extravio, **integral**, e <mark>não depende de o responsável pagar antes</mark> (§ 1º) (p. 17–18).
-
-> [!quote]- Texto literal: RA, arts. 89, 110, 649 e 660 a 664 (Planalto)
-> Art. 89. No caso de avaria, o valor aduaneiro da mercadoria será reduzido proporcionalmente ao prejuízo, para efeito de cálculo do imposto, a pedido do interessado (Decreto-Lei nº 37, de 1966, art. 25, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> Art. 110. Caberá restituição total ou parcial do imposto pago indevidamente, nos seguintes casos:
->
-> (...)
->
-> II - verificação de extravio ou de avaria (Decreto-Lei nº 37, de 1966, art. 28, caput, inciso II); (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> (...)
->
-> § 1º Na hipótese de que trata o inciso II, a restituição independerá de prévia indenização, por parte do responsável, da importância devida à Fazenda Nacional.
->
-> Art. 649. Para os fins deste Decreto, considera-se (Decreto-Lei nº 37, de 1966, art. 60, caput, com a redação dada pela Lei nº 12.350, de 2010, art. 40): (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> I - avaria, qualquer prejuízo que sofrer a mercadoria ou o seu envoltório;
->
-> II - extravio - toda e qualquer falta de mercadoria, ressalvados os casos de erro inequívoco ou comprovado de expedição; e (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> III - acréscimo, qualquer excesso de volume ou de mercadoria, em relação à quantidade registrada em manifesto ou em declaração de efeito equivalente.
->
-> Parágrafo único. Será considerada total a avaria que acarrete a descaracterização da mercadoria.
->
-> Art. 660. Os créditos relativos aos tributos e direitos correspondentes às mercadorias extraviadas na importação, inclusive multas, serão exigidos do responsável por meio de lançamento de ofício, formalizado em auto de infração, observado o disposto no Decreto nº 70.235, de 1972 (Decreto-Lei nº 37, de 1966, art. 60, § 1º, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> § 1º Para os efeitos do disposto no caput, considera-se responsável (Decreto-Lei nº 37, de 1966, art. 60, § 2º, com a redação dada pela Lei nº 12.350, de 2010, art. 40): (Incluído pelo Decreto nº 8.010, de 2013)
->
-> I - o transportador, quando constatado o extravio até a conclusão da descarga da mercadoria no local ou recinto alfandegado, observado o disposto no art. 661; ou (Incluído pelo Decreto nº 8.010, de 2013)
->
-> II - o depositário, quando o extravio for constatado em mercadoria sob sua custódia, em momento posterior ao referido no inciso I. (Incluído pelo Decreto nº 8.010, de 2013)
->
-> § 2º Fica dispensado o lançamento de ofício de que trata o caput na hipótese de o importador ou de o responsável assumir espontaneamente o pagamento dos créditos (Decreto-Lei nº 37, de 1966, art. 60, § 3º, com a redação dada pela Lei nº 12.350, de 2010, art. 40). (Incluído pelo Decreto nº 8.010, de 2013)
->
-> Art. 661. Para efeitos fiscais, é responsável o transportador quando (Decreto-Lei nº 37, de 1966, art. 41): (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> I - constatado que houve, após o embarque, substituição de mercadoria; (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> II - houver extravio de mercadoria em volume descarregado com indícios de violação; ou (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> III - o volume for descarregado com peso ou dimensão inferior ao constante no conhecimento de carga, no manifesto ou em documento de efeito equivalente. (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> Art. 662. Para efeitos fiscais, o depositário responde por extravio de mercadoria sob sua custódia. (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> Parágrafo único. Presume-se a responsabilidade do depositário no caso de volumes recebidos sem ressalva ou sem protesto.
->
-> Art. 663. Para efeitos fiscais, as entidades da administração pública indireta e as empresas concessionárias ou permissionárias de serviço público, quando depositárias ou transportadoras, respondem por extravio de mercadoria sob sua custódia. (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> Art. 664. A responsabilidade a que se refere o art. 660 pode ser excluída nas hipóteses de caso fortuito ou força maior. (Redação dada pelo Decreto nº 8.010, de 2013)
->
-> Parágrafo único. Para os fins de que trata o caput, os protestos formados a bordo de navio ou de aeronave somente produzirão efeito se ratificados pela autoridade judiciária competente. (Incluído pelo Decreto nº 8.010, de 2013)
-
-> [!tip]- Lupa: transportador × depositário
-> **A ideia em uma frase:** a responsabilidade passa do transportador para o depositário no momento da **entrega sem ressalva**.
-> **Passo a passo:** (1) o volume chegou violado, mais leve, menor ou trocado? → transportador. (2) O depositário recebeu sem ressalva e depois sumiu? → depositário (presunção). (3) Força maior comprovada → ninguém responde pelo tributo do extravio. (4) O importador que já pagou pede restituição integral, sem esperar o responsável.
-> **Na prova:** inédita do PDF: "o **depositário** será responsável quando houver extravio em volume descarregado com indícios de violação" = **errado** (é o **transportador**) (p. 18). Na **Q57** do AFRFB 2023, a mercadoria em trânsito extraviada pagava II.
-> **O erro clássico:** pensar que extravio apaga o tributo. O tributo continua; só muda de devedor.
-
-> [!info]- Ponte
-> - [[#II: não ocorrência e não incidência]]: o extravio como fato gerador e a Q57.
-> - [[#II: restituição e compensação]]: o art. 110 inteiro.
-> - [[#Manifesto e conhecimento de carga; conferência final de manifesto (RA, arts. 41 a 49, 63, 554 e 658)]]: a conferência final do manifesto, onde a falta aparece.
-
 ### Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
@@ -7701,63 +7761,6 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > [!info]- Ponte
 > - [[#Controle administrativo das importações: licença de importação (RA, arts. 706 a 708)]]: a multa de 30% para os demais importadores.
 > - [[#Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)]]: o art. 644, § 2º.
-
-### Mercadorias presumidas idênticas (RA, art. 667)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Regra** (art. 667): mercadorias descritas de forma **semelhante** em declarações diferentes do **mesmo contribuinte** são <mark>presumidas idênticas</mark> para o tratamento tributário ou aduaneiro, **salvo prova em contrário** (presunção relativa).
-- **Identificação** (par. ún.): no curso do despacho <mark>ou em outro momento</mark>, por documentos (inclusive de clientes ou fornecedores) ou pelo processo produtivo.
-- **Para que serve** (segundo o PDF, p. 111–112):
-  - impedir que o importador mude a descrição para fugir de alíquota maior, de LI ou de medida de defesa comercial, sobretudo nos canais verde e amarelo;
-  - no **extravio**: aplicar à mercadoria sumida o tratamento da operação anterior, em vez do regime de mercadoria não identificada (alíquota única de **80%**; 70% a partir de 1º/1/2027; Lei 10.833, art. 67);
-  - na **revisão aduaneira**: identificar produto desembaraçado em canal verde ou amarelo e já consumido.
-
-> [!quote]- Texto literal: RA, art. 667 (Planalto)
-> Art. 667. As mercadorias descritas de forma semelhante em diferentes declarações aduaneiras do mesmo contribuinte, salvo prova em contrário, são presumidas idênticas para fins de determinação do tratamento tributário ou aduaneiro (Lei nº 10.833, de 2003, art. 68, caput).
->
-> Parágrafo único. Para efeito do disposto no caput, a identificação das mercadorias poderá ser realizada, no curso do despacho aduaneiro ou em outro momento, com base em documentos, inclusive obtidos junto a clientes ou fornecedores, ou no processo produtivo em que tenham sido ou venham a ser utilizadas (Lei nº 10.833, de 2003, art. 68, parágrafo único).
-
-> [!tip]- Lupa: presunção relativa, a qualquer tempo
-> **A ideia em uma frase:** o fisco pode usar a DI anterior do mesmo importador para identificar a mercadoria de hoje, durante ou depois do despacho, e o importador pode provar o contrário.
-> **Na prova:** inédita do PDF: a identificação por presunção de identidade "só pode ser feita no curso do despacho" = **errado** (no curso **ou em outro momento**, notadamente na revisão aduaneira) (p. 113–114).
-> **O erro clássico:** tratar a presunção como absoluta, ou estendê-la a declarações de **outro** contribuinte.
-
-> [!info]- Ponte
-> - [[#II: sujeitos e mercadoria não identificada]]: a mercadoria não identificada.
-> - [[#Avaria, extravio e acréscimo; responsável pelo extravio (RA, arts. 89, 110, 649 e 660 a 664)]]: o extravio.
-> - [[#Revisão aduaneira (RA, art. 638)]]: a revisão depois do desembaraço.
-
-### Tráfego postal e remessas internacionais (RA, art. 668)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **RA:** um artigo só: <mark>compete à RFB o controle aduaneiro de malas e remessas postais internacionais</mark> (art. 668). O resto está em norma da RFB, sobretudo a **IN RFB 1.737/2017** (segundo o PDF, p. 114).
-- **Duas espécies** (segundo o PDF, p. 115):
-  - **Remessa Postal Internacional (RPI)**, pelos **Correios** (ECT): objeto de correspondência, **Mala M** (só impressos, de um remetente a um destinatário), encomenda e remessa expressa postal;
-  - **Remessa Expressa Internacional (REI)**, por **empresa de courier**, via aérea e "porta a porta".
-- **Despacho de importação** (segundo o PDF, p. 116–121):
-  - feito pela **ECT ou pelo courier**, em recinto alfandegado, com **DIR** (Declaração de Importação de Remessa) no Siscomex Remessa, para bens de até <mark>US$ 3.000</mark>;
-  - sem despacho: mala **diplomática** ou consular; desembaraço sem despacho para remessas só de documentos, cartas, cartões, impressos e a Mala M;
-  - DIR sem limite de valor para documentos, retornos alheios à vontade do remetente, missões diplomáticas, entes públicos com isenção ou imunidade e outros casos;
-  - pessoa jurídica que revende ou industrializa só usa DIR sem LI e até **US$ 150.000** por ano; pessoa física **não** importa para revenda (salvo produtor rural, artesão, artista ou assemelhado);
-  - prazos: exigência a cumprir em **30 dias**; vencido, a ECT ou o courier pede em **15 dias** o cancelamento e a devolução; prazo de guarda de **20 dias** depois da liberação com tributo a pagar;
-  - a remessa **não pode ser desmembrada** nem desembaraçada em parte (salvo retenção ou apreensão de parte); o **fracionamento** para iludir tributo ou controle dá **perdimento** (art. 689, XVI).
-- **Tributação:** RTS, só II, com isenção de IPI, PIS e COFINS, até US$ 3.000; fora do RTS: bebida alcoólica, fumo e tabacaria. Medicamento acabado para pessoa física, até **US$ 10.000**: alíquota **zero**.
-  - ⚠️ **Remessa Conforme:** este PDF (p. 119–120) dá **20% até US$ 50** e dedução de **US$ 20**; o PDF da Nota 02 dá **zero até US$ 50** e dedução de **US$ 30**. Divergência resolvida em 13/12/2026: os dois estão certos, cada um num período (20%/US$ 20 até 11/5/2026; 0%/US$ 30 desde 12/5/2026, Portaria MF 1.342/2026). Valores e fonte em [[#II: regimes de tributação simplificada, especial e unificada]].
-- **Exportação** (segundo o PDF, p. 122–123): **DRE** até **US$ 1.000** por remessa (pessoa jurídica, produtor rural, artesão ou pessoa física sem fim comercial); **DSE** formulário; **DU-E** obrigatória se houver anuência ou IE. Não se exportam por remessa: cigarros (salvo fabricante com registro especial), moeda corrente (salvo comemorativa) e o que a legislação postal ou aérea proíbe.
-
-> [!quote]- Texto literal: RA, art. 668 (Planalto)
-> Art. 668. Compete à Secretaria da Receita Federal do Brasil o controle aduaneiro de malas e remessas postais internacionais (Decreto-Lei nº 37, de 1966, art. 61).
-
-> [!tip]- Lupa: RPI × REI, DIR × DSI × DUIMP
-> **A ideia em uma frase:** Correios → remessa **postal**; courier → remessa **expressa**; e o tipo de declaração depende de valor e de quem importa.
-> **Passo a passo:** (1) até US$ 3.000, sem vedação → DIR. (2) Não cabe DIR, mas está até US$ 3.000 → DSI (com ou sem RTS). (3) Nada disso → DI ou DUIMP, no regime comum, e o destinatário tem de ser pessoa jurídica.
-> **O erro clássico:** pôr o despacho da remessa na mão do destinatário. Quem promove o despacho é a ECT ou o courier.
-
-> [!info]- Ponte
-> - [[#II: regimes de tributação simplificada, especial e unificada]]: o RTS e o Remessa Conforme.
-> - [[#Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)]]: DSI, DIR e NTS.
-> - [[#Perdimento da mercadoria: as 22 hipóteses de dano ao Erário (RA, art. 689)]]: incisos XV e XVI (falsa declaração e fracionamento de remessas).
-> - [[#Verificação de origem não preferencial: país de origem, transformação substancial, competência e multas (Lei 12.546/2011, arts. 28 a 45)]]: a origem da mercadoria importada, inclusive por remessa, quando há medida de defesa comercial.
 
 ## Contencioso aduaneiro
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]

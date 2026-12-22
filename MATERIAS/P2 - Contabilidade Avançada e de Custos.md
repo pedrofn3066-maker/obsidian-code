@@ -2515,48 +2515,6 @@ A apresentação no balanço patrimonial obedece à cronologia entre a execuçã
 
 ### - Disponibilidades;
 - [ ] status [dom:: 2] [peso:: 3]
-### - Ativo Realizável a Longo Prazo - ARLP;
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
-
-O **Ativo Realizável a Longo Prazo (ARLP)** compreende duas ordens de direitos (Lei 6.404/76, art. 179, II):
-
-1. **Regra temporal ordinária:** os direitos realizáveis após o término do exercício social subsequente (prazo superior ao do Ativo Circulante).
-2. ⚠️ **Regra imperativa de partes relacionadas (fora do negócio usual):** os direitos derivados de vendas, adiantamentos ou empréstimos a **sociedades coligadas ou controladas, diretores, acionistas ou participantes no lucro da companhia**, que **NÃO constituírem negócios usuais** na exploração do objeto da companhia.
-   - <mark>Esses direitos são SEMPRE classificados no ARLP, independentemente do prazo de vencimento</mark> (mesmo que vençam em 15 ou 60 dias).
-   - Se decorrerem dos negócios habituais da empresa (ex.: venda usual de mercadorias no curso normal das operações nas mesmas condições dos clientes terceiros), segue-se o prazo ordinário (Ativo Circulante se vencer até o término do exercício seguinte).
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q46 (gab. C · oficial)
-> **Trecho usado:** "Esses direitos são SEMPRE classificados no ARLP, independentemente do prazo de vencimento (mesmo que vençam em 15 ou 60 dias)."
-> **Como cobrou:** cálculo — Saldo do realizável a longo prazo; a certa é "(C) R$ 47.000"
-> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q46]]
-
-**Crédito tributário diferido (IR/CSLL sobre prejuízo fiscal e diferenças temporárias):**
-- **Resolução definitiva da classificação:** o CPC 26 (R1), item 56, e o CPC 32 (Tributos sobre o Lucro), item 70, estabelecem expressamente que a entidade **não deve classificar ativos (passivos) fiscais diferidos como ativos (passivos) circulantes**.
-- Portanto, o crédito tributário diferido é **obrigatoriamente classificado no Não Circulante (ARLP no ativo, Passivo Não Circulante no passivo)**, qualquer que seja o prazo estimado de realização ou compensação. Fica superada qualquer classificação em Ativo Circulante.
-
-> [!quote]- Texto literal: Art. 179, II da Lei 6.404/76 (LDI Contabilidade Aula 07, p. 51-53)
-> "Art. 179. As contas serão classificadas do seguinte modo:
-> (...)
-> II – no ativo realizável a longo prazo: os direitos realizáveis após o término do exercício seguinte, assim como os derivados de vendas, adiantamentos ou empréstimos a sociedades coligadas ou controladas (artigo 243), diretores, acionistas ou participantes no lucro da companhia, que não constituírem negócios usuais na exploração do objeto da companhia;
-
-> [!quote]- Resumo (sem conferência literal): CPC 26 (R1), item 56 (Classificação de Impostos Diferidos)
-> "56. Quando uma entidade apresentar ativos e passivos circulantes e não circulantes como classificações separadas no balanço patrimonial, ela não deve classificar ativos (passivos) fiscais diferidos como ativos (passivos) circulantes."
-
-> [!tip]- Lupa: A Pegadinha de Partes Relacionadas no ARLP (Negócio Usual × Fora do Negócio Usual)
-> **A ideia em uma frase:** Direitos contra coligadas, controladas, diretores, acionistas e sócios só vão para o Circulante se decorrerem das operações normais do negócio; empréstimos, mútuos ou vendas extraordinárias vão **obrigatoriamente para o ARLP**, mesmo que o vencimento seja em curto prazo.
-> **Passo a passo com exemplo:**
-> 1. *Passo 1 (Identifique o devedor):* Verifique se o devedor é coligada, controlada, diretor, acionista ou participante nos lucros. Se for cliente ou fornecedor comum (terceiro), a regra imperativa NÃO se aplica (usa-se o prazo ordinário de vencimento).
-> 2. *Passo 2 (Analise a natureza da transação):*
->    - *Negócio usual:* Exemplo: Indústria farmacêutica vende medicamentos a prazo de 60 dias para sua subsidiária/controlada revender no varejo (mesmo produto e condições habituais de mercado). $\rightarrow$ **Ativo Circulante (Clientes)**.
->    - *Fora do negócio usual:* Exemplo: Empresa industrial concede mútuo em dinheiro (empréstimo financeiro) de R$ 500.000 a um diretor ou a uma coligada, para quitação em 90 dias. $\rightarrow$ **Ativo Realizável a Longo Prazo (ARLP)**.
-> 3. *Passo 3 (Aplicação no balanço):* O vencimento de 90 dias é irrelevante. O art. 179, II impõe a classificação no ARLP para dar transparência contábil e evitar desvio de capital de giro em favor de controladores e administradores.
-> **Onde todo mundo erra (e como a banca cobra):** A banca diz: "A Cia. Alfa emprestou R$ 100.000 ao seu diretor-presidente com promessa de devolução em 4 meses. Classifique no balanço." O candidato desatento calcula 4 meses $\le$ 12 meses e marca "Ativo Circulante". **Gabarito FCC/FGV: Ativo Realizável a Longo Prazo (ARLP)**, por força expressa do art. 179, II, 2ª parte da Lei 6.404/76.
-
-> [!info]- Ponte
-> - [[#- Balanço Patrimonial;|Balanço Patrimonial]]: a estrutura geral dos grupos do Ativo Circulante e Não Circulante.
-> - [[#- Investimentos MEP (CPC 18);|Coligadas e MEP]]: definição jurídica e operacional de coligadas e controladas.
-> - [[#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]]: regra cogente do item 56 que proíbe ativos fiscais diferidos no Circulante.
-
 ### - Contas a Receber (Clientes)
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -2670,261 +2628,47 @@ A empresa tem R$ 400.000 em Clientes e espera recuperar R$ 390.000. As regras le
 > - [[P1 - Contabilidade Geral#Balanço patrimonial e DRE|Balanço patrimonial e DRE]]: onde a PECLD aparece abaixo de Clientes.
 
 
-### - Redução ao Valor Recuperável (CPC 01);
-- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
-
-**A ideia em uma frase:** o ativo não pode ficar no balanço por mais do que vale a sua recuperação; <mark style="background:#fff88f">o que passar do valor recuperável é perda</mark>.
-
-**1. Definições** :: ?
-📌 **Unidade Geradora de Caixa (UGCX)** ⇒ É o <font color="#c0504d">Menor</font> **Grupo Identificável de Ativos que Gera Entradas de Caixa,** entradas essas que são em **grande parte independentes** das entradas de caixa de outros ativos ou outros grupos de ativos.
-
-- **Ativos Corporativos** → São ativos, **exceto o Goodwill,** que **contribuem** (mesmo indiretamente) para os **Fluxos de Caixa Futuros da UGCX.**
-
-📌 **Valor Contábil** **(VCONTÁBIL)** ⇒ É o montante pelo qual o ativo está reconhecido no balanço depois da dedução de toda respectiva depreciação, amortização ou exaustão acumulada e ajuste para perdas.
-
-📌 **Valor Justo (VJUSTO)** ⇒ É o preço que seria recebido pela **venda de um ativo ou** que seria pago pela **transferência de um passivo** em uma **transação não forçada** entre participantes do mercado na data de mensuração.
-
-📌 **Valor em Uso (VUSO)** ⇒ É o **Valor Presente de Fluxos de Caixa** Futuros esperados que devem advir de um Ativo ou de UGCX.
-
-📌 **Valor Recuperável** **(VRECUPERÁVEL)** ⇒ É o <mark style="background:#40a9ff"><font color="#000000">Maior</font></mark> montante entre o seu **Valor Justo Líquido de Despesa de Venda (VJLIQUIDO_VENDA)** e o seu **Valor em Uso.**
-
-- **Despesas de Venda ou de Baixa** → São Despesas Incrementais **Diretamente** Atribuíveis à Venda ou à Baixa de um Ativo ou de uma UGCX, **Excluindo** as Despesas Financeiras e de Impostos sobre o Resultado Gerado.
-
-📌 **Perda por Desvalorização** ⇒ ? É o Montante pelo qual o **Valor Contábil** de um ativo ou de unidade geradora de caixa **Excede** seu **Valor Recuperável.** #flashcard 
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q67 (gab. B · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Redução ao valor recuperável; a certa é "(B) R$9.000 e R$2.000."
-> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q67]]
-
-#### 2.1. Indicadores de Desvalorização do Ativo  
+### - Ativo Realizável a Longo Prazo - ARLP;
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
-- **Fontes Externas de Informação:**
-    - Indicações observáveis de que o **valor do ativo diminuiu significativamente** durante o período, mais do que seria de se esperar como resultado da passagem do tempo ou do uso normal (ex.: cotação de um veículo caindo muito além da desvalorização comum).
-    - **Mudanças significativas (efeito adverso)** ocorreram/ocorrerão no ambiente tecnológico, de mercado, econômico ou legal (ex.: máquinas de datilografar perderam valor com a difusão dos computadores).
-    - **Taxas Aumentaram** durante o período, e esses aumentos **afetarão a taxa de desconto** utilizada no cálculo **do valor em uso** de um ativo **e diminuirão materialmente o valor recuperável** do ativo.
-    - O **Valor Contábil do PL** da entidade é **Maior** do que o **Valor de Suas Ações** no mercado.
+O **Ativo Realizável a Longo Prazo (ARLP)** compreende duas ordens de direitos (Lei 6.404/76, art. 179, II):
 
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q42 (gab. C · oficial)
-> **Trecho usado:** "Indicações observáveis de que o valor do ativo diminuiu significativamente durante o período, mais do que seria de se esperar como resultado da passagem do…"
-> **Como cobrou:** rol/lista fechada — Fontes externas de impairment; a certa é "(C) I e II, somente."
-> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q42]]
+1. **Regra temporal ordinária:** os direitos realizáveis após o término do exercício social subsequente (prazo superior ao do Ativo Circulante).
+2. ⚠️ **Regra imperativa de partes relacionadas (fora do negócio usual):** os direitos derivados de vendas, adiantamentos ou empréstimos a **sociedades coligadas ou controladas, diretores, acionistas ou participantes no lucro da companhia**, que **NÃO constituírem negócios usuais** na exploração do objeto da companhia.
+   - <mark>Esses direitos são SEMPRE classificados no ARLP, independentemente do prazo de vencimento</mark> (mesmo que vençam em 15 ou 60 dias).
+   - Se decorrerem dos negócios habituais da empresa (ex.: venda usual de mercadorias no curso normal das operações nas mesmas condições dos clientes terceiros), segue-se o prazo ordinário (Ativo Circulante se vencer até o término do exercício seguinte).
 
-- **Fontes Internas de Informação:**
-    - Evidência disponível de **obsolescência ou de dano físico de um ativo**.
-    - **Mudanças significativas (efeito adverso)** ocorreram/ocorrerão na maneira na qual um ativo é ou será utilizado (Ex.: reavaliação da vida útil de ativo como finita em vez de indefinida; ativo se torna ocioso; planos para descontinuidade).
-    - Evidência disponível, de relatório interno, que **desempenho econômico de um ativo é ou será pior que o esperado**.
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q46 (gab. C · oficial)
+> **Trecho usado:** "Esses direitos são SEMPRE classificados no ARLP, independentemente do prazo de vencimento (mesmo que vençam em 15 ou 60 dias)."
+> **Como cobrou:** cálculo — Saldo do realizável a longo prazo; a certa é "(C) R$ 47.000"
+> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q46]]
 
-- **Dividendo de Controlada, Empreendimento Controlado em Conjunto ou Coligada:**
-    - Para um investimento em controlada, empreendimento controlado em conjunto ou coligada, a investidora reconhece dividendo advindo desse investimento e **existe evidência disponível de que:**
-        - **O Valor Contábil do Investimento** nas demonstrações contábeis separadas **Excede** **os Valores Contábeis dos Ativos Líquidos da Investida** reconhecidos nas demonstrações consolidadas, incluindo eventual Goodwill. ou
-        - **O Dividendo Excede o total de Lucro Abrangente** da controlada, empreendimento controlado em conjunto ou coligada no período em que o dividendo é declarado.
+**Crédito tributário diferido (IR/CSLL sobre prejuízo fiscal e diferenças temporárias):**
+- **Resolução definitiva da classificação:** o CPC 26 (R1), item 56, e o CPC 32 (Tributos sobre o Lucro), item 70, estabelecem expressamente que a entidade **não deve classificar ativos (passivos) fiscais diferidos como ativos (passivos) circulantes**.
+- Portanto, o crédito tributário diferido é **obrigatoriamente classificado no Não Circulante (ARLP no ativo, Passivo Não Circulante no passivo)**, qualquer que seja o prazo estimado de realização ou compensação. Fica superada qualquer classificação em Ativo Circulante.
 
-🚨 **Se Há Indicação** de Desvalorização → **Pode Indicar Revisão / Ajuste (mesmo que** **nenhuma perda** por desvalorização seja **reconhecida**):
-- da Vida Útil Remanescente
-- do Método de Depreciação, Amortização e Exaustão
-- do Valor Residual
+> [!quote]- Texto literal: Art. 179, II da Lei 6.404/76 (LDI Contabilidade Aula 07, p. 51-53)
+> "Art. 179. As contas serão classificadas do seguinte modo:
+> (...)
+> II – no ativo realizável a longo prazo: os direitos realizáveis após o término do exercício seguinte, assim como os derivados de vendas, adiantamentos ou empréstimos a sociedades coligadas ou controladas (artigo 243), diretores, acionistas ou participantes no lucro da companhia, que não constituírem negócios usuais na exploração do objeto da companhia;
 
-#### 2.2. Teste Anual Obrigatório (independente de indicação)
-- [ ] status [dom:: 2] [peso:: 3]
+> [!quote]- Resumo (sem conferência literal): CPC 26 (R1), item 56 (Classificação de Impostos Diferidos)
+> "56. Quando uma entidade apresentar ativos e passivos circulantes e não circulantes como classificações separadas no balanço patrimonial, ela não deve classificar ativos (passivos) fiscais diferidos como ativos (passivos) circulantes."
 
-<mark style="background:#fff88f">Três casos exigem o teste ao menos anualmente, mesmo sem qualquer indicação de desvalorização:</mark>
-- ativo intangível com vida útil **indefinida**;
-- ativo intangível **ainda não disponível para uso**;
-- **goodwill** (ágio por expectativa de rentabilidade futura) adquirido em combinação de negócios — não sofre amortização, mas segue sujeito ao teste anual.
-
-**Quando fazer o teste, na prática:** pode ser realizado **a qualquer momento** do período anual, desde que seja **sempre no mesmo período**, ano após ano; intangíveis **diferentes** podem ser testados em momentos diferentes entre si. No **ano em que o intangível é reconhecido**, o teste deve ser feito **antes do fim** daquele ano corrente — não pode ser empurrado pro ano seguinte.
-
-#### 2.3. Roteiro de Cálculo e Reconhecimento da Perda
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 5]
-
-**A ideia em uma frase:** primeiro ache o valor contábil, depois o recuperável; se o contábil for maior, a diferença é perda, e a volta <mark style="background:#fff88f">para no teto</mark>.
-
-Sequência que evita comparar grandezas incompatíveis:
-1. **Valor contábil** → custo menos depreciação/amortização/exaustão acumulada e perdas por desvalorização já registradas.
-2. **Valor recuperável** → maior entre valor em uso e valor justo líquido de despesas de venda.
-3. **Comparação** → <mark class="prova" style="background:rgba(0,170,170,0.28)">contábil > recuperável: reconhece perda pela diferença</mark>; contábil = recuperável: sem ajuste; contábil < recuperável: sem nova perda; havendo perda anterior e requisitos de reversão atendidos, <mark style="background:rgba(255,0,0,0.25)">avalia a reversão dentro do teto normativo</mark>.
-4. **Atualização prospectiva** → <mark class="prova" style="background:rgba(0,170,170,0.28)">após perda ou reversão, recalcula a depreciação/amortização/exaustão futura</mark> pelo valor contábil revisado, líquido do residual, ao longo da vida útil remanescente.
-
-**Lançamento da perda:** `D Perda por Redução ao Valor Recuperável (Despesa) / C Perdas Acumuladas (Retificadora do Ativo)`.
-**Lançamento da reversão:** `D Perdas Acumuladas (Retificadora do Ativo) / C Reversão de Perda por Redução ao Valor Recuperável (Receita)`.
-
-<mark style="background:#fff88f">O "teto normativo" da reversão citado no item 3 são **dois limites**, e vale o **menor** dos dois:</mark>
-(a) até o limite da **perda já reconhecida** anteriormente para aquele ativo;
-(b) até o **valor contábil líquido de depreciação/amortização/exaustão** <mark style="background:rgba(255,0,0,0.25)">que o ativo teria se nenhuma perda tivesse sido reconhecida</mark> nos anos anteriores.
-
-**Ativo com reserva de reavaliação:** se o ativo desvalorizado tiver [[#- Reserva de Reavaliação (Extinta)|reserva de reavaliação]] constituída, a perda é **descontada dessa reserva** (lançada no PL) em vez de ir direto ao resultado; só o que **exceder** o saldo da reserva vai para o Resultado. Mesma lógica de assimetria da Reavaliação do Imobilizado, no sentido inverso: lá o aumento não passa pelo resultado, aqui a perda "consome" o que o aumento já havia constituído.
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q32 (gab. D · oficial)
-> **Trecho usado:** "(b) até o valor contábil líquido de depreciação/amortização/exaustão que o ativo teria se nenhuma perda tivesse sido reconhecida nos anos anteriores."
-> **Como cobrou:** cálculo — Impairment com reversão limitada; a certa é "(D) R$ 180.000"
-> **Lastro:** PDF p. 9 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q32]]
-
-> [!tip]- Lupa de prova: Reversão de impairment com teto
-> **O padrão:** o teto da reversão caiu em 5 concursos: SEFAZ-ES 2021 Q32, ATRFB 2023 Q37, SEFAZ-SP 2025 (Q62 e Q67), SEFAZ-GO 2026 Q70 e SEFAZ-CE 2026 Q66.
-> **A armadilha:** levar o ativo ao recuperável de 210.000, sem olhar o teto.
-> **Como resolver:** calcule quanto o ativo valeria sem a perda: a reversão para ali.
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q37 (gab. A · oficial)
-> **Trecho usado:** "Lançamento da reversão: `D Perdas Acumuladas (Retificadora do Ativo) / C Reversão de Perda por Redução ao Valor Recuperável (Receita)`"
-> **Como cobrou:** cálculo — CPC 01 itens 117/119: teto = valor contábil sem perda (terreno 100k) ⇒ reversão 20k como Receita (não 'Reversão de Despesa')
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q37]]
-
-> [!tip]- Lupa de prova: Reversão de impairment — teto e nomenclatura na DRE (CPC 01)
-> **O padrão:** o teto da reversão caiu em 5 concursos: SEFAZ-ES 2021 Q32, ATRFB 2023 Q37, SEFAZ-SP 2025 (Q62 e Q67), SEFAZ-GO 2026 Q70 e SEFAZ-CE 2026 Q66.
-> **A armadilha:** Ultrapassar o valor contábil sem perda (Q37 B/E: levar terreno a 120k) ou marcar 'Reversão de Despesa' (Q37 C) em vez de 'Receita'.
-> **Como resolver:** Trave no menor entre Valor Recuperável e valor contábil sem a perda (terreno não deprecia); lance o crédito como Receita na DRE.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q70 (gab. E · preliminar)
-> **Trecho usado:** "após perda ou reversão, recalcula a depreciação/amortização/exaustão futura pelo valor contábil revisado, líquido do residual, ao longo da vida útil remanescente."
-> **Como cobrou:** cálculo — intangível com impairment em 2023 e novo teste em 2024 (valor em uso 820.000 e valor justo líquido 780.000); a certa é "(E) reconhecer uma despesa de amortização no valor de R$ 48.000 e uma receita de reversão do \"impairment\" no valor de R$ 4.000"
-> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q70]]
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q66 (gab. D · preliminar)
-> **Trecho usado:** "Atualização prospectiva → após perda ou reversão, recalcula a depreciação/amortização/exaustão futura"
-> **Como cobrou:** cálculo — intangível de R$ 6.912.000 (vida remanescente de 18 anos), valor em uso de R$ 6.560.000 e valor justo líquido de R$ 6.240.000; a certa é "(D) R$ 384.000 e uma receita de reversão do impairment no valor de R$ 32.000"
-> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q66]]
-
-> [!tip]- Lupa de prova: Impairment — duas etapas
-> **O padrão:** a conta tem dois degraus: amortizar sobre o saldo já reduzido e só depois comparar com o valor recuperável (padrão de 1 prova, não confirmado).
-> **A armadilha:** (A) e (B) amortizam R$ 400.000 (custo original ÷ 20) e (C) reverte os R$ 288.000 da perda anterior inteira.
-> **Como resolver:** a nota diz que, após perda ou reversão, a amortização futura é recalculada pelo valor contábil revisado (CAC:694) e que o valor recuperável é o maior entre valor em uso e valor justo líquido (CAC:647).
-
-> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q62 (Básicos)
-> **Q62 (Básicos, gab. D · oficial, definitivo)**
-> **Trecho usado:** "3. Comparação → contábil > recuperável: reconhece perda pela diferença; contábil = recuperável: sem ajuste; contábil < recuperável: sem nova perda; havendo perda anterior e"
-> **Como cobrou:** cálculo — a certa diz: "reverteu a perda por impairment no valor de R$ 80.000."
-> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q62]]
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q130 (gab. C · preliminar)
-> **Trecho usado:** "contábil > recuperável: reconhece perda pela diferença; contábil = recuperável: sem ajuste; contábil < recuperável: sem nova perda"
-> **Como cobrou:** conceito — o valor recuperável é inferior ao valor contábil do ativo; a certa é "(C) reduzir o valor contábil do ativo até seu valor recuperável, reconhecendo a perda conforme os critérios contábeis aplicáveis." e as erradas trocam por "(A) manter o ativo pelo valor contábil original até sua baixa definitiva", "(B) transferir automaticamente o ativo para o ativo circulante", "(D) reconhecer imediatamente uma reserva de lucros" e "(E) reclassificar o ativo como despesa antecipada".
-> **Lastro:** PDF p. 17 · Q130
-
-#### 2.4. Estimativa de Fluxos de Caixa no Valor em Uso e Taxa de Desconto (itens 30 a 57)
-
-O **Valor em Uso** é o valor presente dos fluxos de caixa futuros estimados que se espera obter de um ativo ou Unidade Geradora de Caixa (UGCX).
-
-- **Horizonte de Projeção (item 35):**
-  - As projeções de fluxo de caixa devem se basear nos mais recentes orçamentos/previsões financeiras aprovados pela administração para um **período máximo de 5 anos** (salvo se a administração puder demonstrar que projeções para prazo maior são confiáveis).
-- **Composição dos Fluxos de Caixa Futuros (item 39):**
-  - **O que ENTRA nas estimativas:**
-    1. Projeções de **entradas de caixa** decorrentes do uso contínuo do ativo;
-    2. Projeções de **saídas de caixa** necessariamente incorridas para gerar as entradas (inclusive despesas de manutenção diária e custos operacionais diretos);
-    3. Fluxos de caixa líquidos a serem recebidos (ou pagos) pela **alienação do ativo no fim de sua vida útil**.
-  - ⚠️ **O que NÃO ENTRA nas estimativas (Pegadinhas clássicas da FCC/FGV - itens 44 e 50):**
-    1. **Entradas ou saídas de atividades de financiamento** (empréstimos, juros de financiamento bancário);
-    2. **Recebimentos ou pagamentos de tributos sobre o lucro** (o fluxo de caixa projetado deve ser estritamente **ANTES dos tributos**);
-    3. **Desembolsos futuros para melhorar ou aprimorar o desempenho do ativo** (só entram gastos para manter o nível atual de desempenho; melhorias ainda não realizadas são desconsideradas até que ocorram);
-    4. **Fluxos de caixa decorrentes de reestruturações futuras** com as quais a entidade ainda não esteja formalmente comprometida.
-- **Taxa de Desconto (item 55):**
-  - Deve ser uma taxa **antes dos tributos** que reflita as avaliações atuais de mercado do valor do dinheiro no tempo e dos riscos específicos do ativo (não se utiliza taxa líquida de impostos).
-
-> [!tip]- Lupa: Fluxos de Caixa no Valor em Uso — O que Entra e as Pegadinhas de Financiamento/Tributos
-> **A ideia em uma frase:** O fluxo de caixa do Valor em Uso é estritamente operacional e antes dos impostos: juros de empréstimos, IRPJ/CSLL futuros e investimentos em melhorias futuras são terminantemente excluídos da conta.
+> [!tip]- Lupa: A Pegadinha de Partes Relacionadas no ARLP (Negócio Usual × Fora do Negócio Usual)
+> **A ideia em uma frase:** Direitos contra coligadas, controladas, diretores, acionistas e sócios só vão para o Circulante se decorrerem das operações normais do negócio; empréstimos, mútuos ou vendas extraordinárias vão **obrigatoriamente para o ARLP**, mesmo que o vencimento seja em curto prazo.
 > **Passo a passo com exemplo:**
-> 1. *Cenário:* Uma máquina industrial tem vida remanescente de 3 anos. A empresa estima: receitas operacionais de R$ 500k/ano; custos operacionais e manutenção de R$ 200k/ano; juros de R$ 30k/ano do financiamento da máquina; IRPJ estimado de R$ 50k/ano; e um projeto de reforma futura de R$ 80k para aumentar a velocidade em 20%.
-> 2. *Passo 1 (Filtrar as entradas/saídas válidas):*
->    - Entradas operacionais: (+) R$ 500k.
->    - Custos operacionais e manutenção: (−) R$ 200k.
->    - Fluxo anual líquido válido: R$ 500k − R$ 200k = **R$ 300k/ano**.
-> 3. *Passo 2 (Expurgar as pegadinhas):*
->    - Juros do empréstimo (R$ 30k) $\rightarrow$ **Exclui!** (Atividade de financiamento).
->    - IRPJ estimado (R$ 50k) $\rightarrow$ **Exclui!** (O CPC 01 exige fluxo e taxa antes dos tributos).
->    - Reforma de melhoria futura (R$ 80k) $\rightarrow$ **Exclui!** (Só entram gastos para manter a capacidade atual).
-> 4. *Passo 3 (Calcular o Valor em Uso):* Aplica-se a taxa de desconto antes dos tributos sobre o fluxo operacional de R$ 300k/ano.
-> **Onde todo mundo erra (e como a banca cobra):** A FCC coloca uma tabela com receitas operacionais, custos de produção, juros de dívida, IRPJ e despesas de melhoria do equipamento. A armadilha é deduzir juros e impostos para achar um "fluxo líquido". **Erro fatal!** Pelo CPC 01, o fluxo do valor em uso desconsidera fluxo financeiro e tributos sobre o lucro.
-
----
-
-#### 2.5. Unidade Geradora de Caixa (UGCX) e Ordem de Alocação da Perda (itens 65 a 108)
-
-Quando não for possível estimar o valor recuperável para um ativo individualmente (porque ele não gera entradas de caixa em grande parte independentes), a entidade determina o valor recuperável da **Unidade Geradora de Caixa (UGCX)** à qual ele pertence.
-
-- **Ordem de Alocação da Perda por Desvalorização da UGCX (item 104):**
-  - A perda por desvalorização apurada para a UGCX como um todo deve ser alocada para reduzir o valor contábil dos ativos da unidade na seguinte ordem estrita:
-    1. **1º: Reduzir o valor contábil de qualquer Goodwill (ágio por expectativa de rentabilidade futura)** alocado à UGCX;
-    2. **2º: Distribuir o saldo remanescente da perda *pro rata*** entre os demais ativos da unidade, com base no valor contábil relativo de cada um.
-- ⚠️ **Piso Individual de Redução de Cada Ativo (item 105):**
-  - Ao alocar a perda pro rata, o valor contábil de nenhum ativo individual pode ser reduzido abaixo do **MAIOR** entre:
-    (a) seu **valor justo líquido de despesas de venda** (se mensurável);
-    (b) seu **valor em uso** (se determinável); e
-    (c) **zero**.
-  - Se a aplicação desse piso impedir a alocação total da perda a determinado ativo, o montante excedente deve ser **redistribuído pro rata aos outros ativos da UGCX**.
-
----
-
-#### 2.6. Vedação Absoluta à Reversão de Perda por Desvalorização de Goodwill (item 124)
-
-- **Regra de Ouro do Goodwill:**
-  - <mark class="prova" style="background:rgba(0,170,170,0.28)">A perda por desvalorização reconhecida para o Goodwill (ágio por rentabilidade futura) NÃO PODE SER REVERTIDA em período subsequente</mark> (CPC 01, item 124).
-  - *Fundamento:* qualquer aumento posterior no valor recuperável do Goodwill não decorre da recuperação do ágio original adquirido, mas sim de **goodwill gerado internamente** ao longo do tempo — e o CPC 04 (Intangível) proíbe expressamente o reconhecimento de goodwill gerado internamente.
-- **Demais ativos:** para qualquer outro ativo (imobilizado, outros intangíveis ou ativos da UGCX), a perda por desvalorização pode ser revertida se houver alteração favorável nas estimativas, respeitado o teto normativo do valor contábil depreciado histórico.
-
-> [!tip]- Lupa: Alocação de Perda em UGCX e a Vedação Absoluta de Reversão de Goodwill
-> **A ideia em uma frase:** Numa UGCX, a perda por impairment queima primeiro todo o Goodwill e só depois atinge os outros ativos pro rata; e se a situação melhorar no futuro, os outros ativos podem ter sua perda revertida, mas o Goodwill **nunca** pode ser revertido.
-> **Passo a passo com exemplo:**
-> 1. *Cenário de Perda:* Uma UGCX tem Valor Contábil de R$ 1.000.000, composto por: Goodwill R$ 200.000; Máquinas R$ 500.000; e Edificações R$ 300.000. Teste de recuperabilidade aponta Valor Recuperável de R$ 700.000 $\rightarrow$ Perda total de R$ 300.000.
-> 2. *Passo 1 (Alocar no Goodwill):* Os primeiros R$ 200.000 de perda reduzem o Goodwill a **zero** (`D Despesa de Impairment / C Goodwill 200.000`).
-> 3. *Passo 2 (Alocar o saldo pro rata):* Restam R$ 100.000 de perda a distribuir entre Máquinas (R$ 500k = 62,5%) e Edificações (R$ 300k = 37,5%):
->    - Máquinas absorve: R$ 62.500 $\rightarrow$ novo saldo R$ 437.500.
->    - Edificações absorve: R$ 37.500 $\rightarrow$ novo saldo R$ 262.500.
-> 4. *Cenário Futuro (Recuperação):* Dois anos depois, o mercado aquece e o valor recuperável da UGCX dispara para R$ 1.200.000. A empresa pode reverter a perda de Máquinas e Edificações (respeitando a depreciação acumulada que teriam sem a perda). **E o Goodwill de R$ 200.000? Continua ZERO! Não reverte nem R$ 1!**
-> **Onde todo mundo erra (e como a banca cobra):** A FCC pergunta: "O valor recuperável de uma UGCX aumentou substancialmente após anos de crise; assinale o ativo cuja reversão da perda por impairment é vedada pelas normas contábeis." **Gabarito: Ágio por expectativa de rentabilidade futura (Goodwill)**, por força taxativa do item 124 do CPC 01.
-
-> [!quote]- Resumo (sem conferência literal): CPC 01 (R1), itens 33, 44 e 50 (Fluxos de Caixa e Taxa no Valor em Uso)
-> "33. A estimativa do valor em uso de um ativo envolve os seguintes passos:
-> (a) estimar as entradas e saídas de caixa futuras a serem derivadas do uso contínuo do ativo e da sua alienação final; e
-> (b) aplicar a taxa de desconto adequada a esses fluxos de caixa futuros.
-> 44. As estimativas de fluxos de caixa futuros não devem incluir:
-> (a) entradas ou saídas de caixa de atividades de financiamento; ou
-> (b) recebimentos ou pagamentos de impostos sobre a renda.
-> 50. As estimativas de fluxos de caixa futuros não devem incluir entradas ou saídas de caixa estimadas que se espera que advenham de:
-> (a) reestruturação futura com a qual a entidade ainda não esteja comprometida; ou
-> (b) melhoria ou aprimoramento do desempenho do ativo."
-
-> [!quote]- Resumo (sem conferência literal): CPC 01 (R1), itens 104 e 124 (Alocação em UGCX e Vedação de Reversão de Goodwill)
-> "104. A perda por desvalorização deve ser alocada para reduzir o valor contábil dos ativos da unidade (...) na seguinte ordem:
-> (a) primeiramente, para reduzir o valor contábil de qualquer ágio por expectativa de rentabilidade futura (goodwill) alocado à unidade geradora de caixa (...); e
-> (b) a seguir, aos outros ativos da unidade pro rata, com base no valor contábil de cada ativo na unidade.
-> 124. A perda por desvalorização reconhecida para o ágio por expectativa de rentabilidade futura (goodwill) não deve ser revertida em período subsequente."
+> 1. *Passo 1 (Identifique o devedor):* Verifique se o devedor é coligada, controlada, diretor, acionista ou participante nos lucros. Se for cliente ou fornecedor comum (terceiro), a regra imperativa NÃO se aplica (usa-se o prazo ordinário de vencimento).
+> 2. *Passo 2 (Analise a natureza da transação):*
+>    - *Negócio usual:* Exemplo: Indústria farmacêutica vende medicamentos a prazo de 60 dias para sua subsidiária/controlada revender no varejo (mesmo produto e condições habituais de mercado). $\rightarrow$ **Ativo Circulante (Clientes)**.
+>    - *Fora do negócio usual:* Exemplo: Empresa industrial concede mútuo em dinheiro (empréstimo financeiro) de R$ 500.000 a um diretor ou a uma coligada, para quitação em 90 dias. $\rightarrow$ **Ativo Realizável a Longo Prazo (ARLP)**.
+> 3. *Passo 3 (Aplicação no balanço):* O vencimento de 90 dias é irrelevante. O art. 179, II impõe a classificação no ARLP para dar transparência contábil e evitar desvio de capital de giro em favor de controladores e administradores.
+> **Onde todo mundo erra (e como a banca cobra):** A banca diz: "A Cia. Alfa emprestou R$ 100.000 ao seu diretor-presidente com promessa de devolução em 4 meses. Classifique no balanço." O candidato desatento calcula 4 meses $\le$ 12 meses e marca "Ativo Circulante". **Gabarito FCC/FGV: Ativo Realizável a Longo Prazo (ARLP)**, por força expressa do art. 179, II, 2ª parte da Lei 6.404/76.
 
 > [!info]- Ponte
-> - [[#- Intangível (CPC 04);|Intangível (CPC 04)]]: ativos com vida útil indefinida e teste obrigatório anual; vedação de ativação de goodwill interno.
-> - [[#- Investimentos MEP (CPC 18);|MEP e Coligadas (CPC 18)]]: teste de impairment sobre o valor contábil do investimento e decomposição do goodwill.
-> - [[#- Demonstração de Fluxo de Caixa (CPC 03)|DFC (CPC 03)]]: ajuste de despesa de desvalorização e receita de reversão no método indireto do FCO.
-> - [[#- Demonstração do Resultado do Exercício;|DRE]]: evidenciação das perdas e reversões nas outras receitas e despesas operacionais.
-
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 01)
-> - FGV, DPE-RO 2025 (Técnico) → avaliar se há indicação de desvalorização **ao fim de cada período de reporte** (gab. A, PDF 22 p. 33).
-> - FGV, SEFAZ-ES 2021 (Auditor) → queda de valor acima do esperado e mudança adversa no ambiente são **fontes externas (I e II)**; o relatório da controladoria é fonte interna (gab. C, PDF 22 p. 44).
-> - FGV, CFC 2025 (Perito) → goodwill e marca de vida útil indefinida: **testar anualmente, haja ou não indício de perda** (gab. C, PDF 22 p. 31).
-> - FGV, MPE-SC 2022 (Analista) → **o goodwill de combinação de negócios é testado anualmente** (gab. B, PDF 22 p. 42).
-> - FGV, TJ-GO 2014 (Técnico) → UGC com valor acima do de mercado: antes de reconhecer perda, **verificar o valor em uso** (gab. C, PDF 22 p. 52).
-> - FGV, CFC 2025 (Perito) → valor líquido de venda R$ 65.000 e valor em uso R$ 68.000: valor recuperável de **R$ 68.000** (o maior) (gab. B, PDF 22 p. 36).
-> - FGV, CFC 2025 (Perito) → UGC com valor contábil de R$ 12 milhões, valor justo líquido de R$ 8,5 milhões e valor em uso de R$ 9,2 milhões: **perda de R$ 2,8 milhões**, porque o recuperável é o maior dos dois (gab. E, PDF 22 p. 36).
-> - FGV, CFC 2025.2 (Exame) → terreno de R$ 80.000 com valor em uso de R$ 75.000: sem perda só se o valor justo líquido for **maior que R$ 79.999,99** (gab. B, PDF 22 p. 35).
-> - FGV, IMBEL 2021 (Contador) → não é preciso estimar o valor justo líquido quando **o valor em uso já supera o valor contábil** (gab. A, PDF 22 p. 46).
-> - FGV, AMAZUL 2026 (Contador) → máquina sem valor justo mensurável: **o valor em uso é o recuperável e a perda é de R$ 2.000** (gab. A, PDF 22 p. 30).
-> - FGV, AMAZUL 2026 (Técnico) → terreno de R$ 250.000 com valor justo líquido de R$ 258.000: perda **zero** (gab. A, PDF 22 p. 31).
-> - FGV, DPE-RO 2025 (Analista) → terreno de R$ 150.000, valor em uso R$ 140.000 e valor justo líquido R$ 155.000: fica em **R$ 150.000** (gab. B, PDF 22 p. 32).
-> - FGV, SEFAZ-AM 2022 (Assistente) → terreno de R$ 100.000 com valor em uso de R$ 110.000: **não há impacto** (gab. E, PDF 22 p. 41).
-> - FGV, Pref. São José dos Campos 2024 (Auditor) → terreno de R$ 120.000, valor justo líquido R$ 100.000 e valor em uso R$ 90.000: **perda por desvalorização de R$ 20.000** (gab. D, PDF 22 p. 38).
-> - FGV, ALE-GO 2026 (Contador) → câmeras sem valor em uso, valor contábil R$ 4.000 e valor justo líquido R$ 3.500: **reconhecer a perda contra o resultado** (gab. D, PDF 22 p. 28).
-> - FGV, ALE-RO 2026 (Analista) → computadores de R$ 48.000 com valor em uso de R$ 50.000 (licença gratuita e antivírus fora): ficam em **R$ 48.000**, sem perda (gab. C, PDF 22 p. 27).
-> - FGV, TCM-SP 2015 (Agente) → lançamento da perda de R$ 12.000: **D Perda por desvalorização (resultado) e C Perdas estimadas por valor não recuperável (redutora do ativo)** (gab. A, PDF 22 p. 47).
-> - FGV, TCM-SP 2015 (Agente) → instalação com valor contábil de R$ 46 milhões, valor justo de R$ 47 milhões menos R$ 3 milhões de venda e valor em uso de R$ 40 milhões: apresentada por **R$ 44.000.000** (gab. C, PDF 22 p. 48).
-> - FGV, TJ-RJ 2026 → usina com valor contábil de R$ 250.000 reduzida a R$ 210.000 (valor justo acima do valor em uso de R$ 200.000), 4 anos restantes: nova depreciação de **R$ 52.500** (gab. C, PDF 22 p. 26). ⚠️ O enunciado traz valor justo de R$ 210.000.000; a resolução usa R$ 210.000.
-> - FGV, SEFAZ-ES 2021 (Auditor) → máquina de R$ 400.000 em 10 anos com teste anual: depreciação acumulada em 31/12/X5 de **R$ 180.000** (gab. D, PDF 22 p. 43). ⚠️ A tabela do teste não veio no texto do PDF.
-> - FGV, CGE-SC 2023 (Auditor) → goodwill de R$ 20.000 reduzido a R$ 18.000 e depois recuperável de R$ 22.000: **não há reconhecimento** (a perda do goodwill não se reverte) (gab. E, PDF 22 p. 38).
-> - FGV, PGM Niterói 2023 (Analista) → com indício de perda num ativo da UGC que tem goodwill: **testar primeiro o ativo e só depois a UGC** (gab. E, PDF 22 p. 39).
-> - FGV, CFC 2025.2 (Exame) → o valor em uso reflete **as variações esperadas dos fluxos, as estimativas de fluxos e o valor do dinheiro no tempo (II, III e IV)**, não o valor pago na aquisição (gab. D, PDF 22 p. 34).
-> - FGV, Pref. Paulínia 2021 (Auditor Fiscal) → os fluxos incluem **entradas do uso contínuo e saídas necessárias para gerá-las (I e IV)** (gab. C, PDF 22 p. 45).
-> - FGV, DPE-MT 2015 (Analista) → os fluxos incluem **as saídas necessariamente incorridas para gerar as entradas do uso contínuo** (tributos sobre a renda, financiamento e passivos já reconhecidos ficam fora) (gab. E, PDF 22 p. 51).
-> - FGV, Pref. Rio de Janeiro 2023 (Auditor) → sem taxa específica do ativo no mercado, **usam-se substitutos para estimar a taxa de desconto** (gab. C, PDF 22 p. 40).
-> - FGV, DPE-RO 2015 (Analista) → concessão com balsas em três rios, todas com valor contábil abaixo do recuperável: perda **zero** (gab. A, PDF 22 p. 49).
+> - [[#- Balanço Patrimonial;|Balanço Patrimonial]]: a estrutura geral dos grupos do Ativo Circulante e Não Circulante.
+> - [[#- Investimentos MEP (CPC 18);|Coligadas e MEP]]: definição jurídica e operacional de coligadas e controladas.
+> - [[#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]]: regra cogente do item 56 que proíbe ativos fiscais diferidos no Circulante.
 
 ### - Instrumentos Financeiros (CPC 48);
 - [x] status [dom:: 1] [peso:: 3] [prova:: 4] ✅ 2026-11-11
@@ -3424,6 +3168,136 @@ Depreciação do imobilizado: [[#- Depreciação, Amortização e Exaustão;|se�
 > - FGV, Pref. São José dos Campos 2024 (Auditor) → é imobilizado em andamento: **bens em uso na fase pré-operacional, ligados ao desenvolvimento de um projeto** (gab. E, PDF 20 p. 20).
 > - FGV, RFB 2023 (Analista Tributário) → divulgação obrigatória pela NBC TG 27: **gastos reconhecidos no valor contábil do item durante a construção** (os demais itens são divulgação incentivada) (gab. B, PDF 20 p. 27).
 
+### - Depreciação, Amortização e Exaustão;
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+
+#### Depreciação (CPC 27)
+
+**A ideia em uma frase:** depreciar é <mark style="background:#fff88f">distribuir o valor depreciável</mark> (custo menos residual) ao longo da vida útil do bem.
+
+**Conceito:** alocação sistemática do valor depreciável de um ativo corpóreo ao longo da sua vida útil estimada.
+
+```
+Valor Depreciável = Custo de Aquisição/Produção − Valor Residual Estimado
+```
+
+**Início e Término da Depreciação (CPC 27, item 55):**
+- <mark style="background:#fff88f">**Início:**</mark> quando o ativo está **disponível para uso**, ou seja, quando está no local e nas condições necessárias para funcionar da maneira pretendida pela administração — **não quando o uso efetivamente se inicia**!
+- <mark style="background:#fff88f">**Término:**</mark> na data em que o ativo for classificado como mantido para venda (CPC 31) ou na data em que for baixado, o que ocorrer primeiro.
+- ⚠️ **Ociosidade e paralisação:** a depreciação **NÃO CESSA** quando o ativo se torna ocioso ou é retirado do uso temporariamente, a menos que o ativo já esteja totalmente depreciado. Todavia, sob o método de unidades produzidas, a despesa de depreciação pode ser zero se não houver nenhuma produção.
+
+**Componentes separados (CPC 27, itens 43 e 44):** cada componente de um item do imobilizado com custo significativo em relação ao custo total do item **deve ser depreciado separadamente** — ex.: a turbina e a fuselagem de um avião; o motor e a estrutura de um navio.
+
+**Métodos de Depreciação:**
+
+| Método | Fórmula da Quota Periódica | Características Principais |
+| --- | --- | --- |
+| **Linear (Cotas Constantes)** | $\text{Quota} = \frac{\text{Custo} − \text{Valor Residual}}{\text{Vida Útil}}$ | Quotas iguais ano a ano. É o método padrão quando não há padrão claro de consumo. |
+| **Soma dos Dígitos (Cole - Decrescente)** | $\text{Quota}_t = (\text{Custo} − \text{Residual}) \times \frac{n − t + 1}{\sum_{i=1}^n i}$ | Quotas maiores nos primeiros anos e decrescentes ao longo do tempo. Reflete maior produtividade inicial. |
+| **Soma dos Dígitos (Crescente)** | $\text{Quota}_t = (\text{Custo} − \text{Residual}) \times \frac{t}{\sum_{i=1}^n i}$ | Quotas menores no início e maiores no final. Raro na prática, mas admitido em teoria. |
+| **Unidades Produzidas / Horas de Trabalho** | $\text{Quota} = (\text{Custo} − \text{Residual}) \times \frac{\text{Produção do Período}}{\text{Capacidade Total}}$ | Variável conforme uso. Se a máquina ficar parada no mês, a despesa de depreciação é zero. |
+| **Acelerada Fiscal (RIR)** | $\text{Quota} = \frac{\text{Custo} − \text{Residual}}{\text{Vida Útil}} \times K$ | $K=1,0$ (1 turno de 8h); $K=1,5$ (2 turnos / 16h); $K=2,0$ (3 turnos / 24h contínuos). Só se aplica na esfera fiscal! |
+
+**Regra de Ouro do Valor Residual (CPC 27, item 54):**
+- Se o **valor residual** de um ativo aumentar a ponto de se igualar ou superar o seu valor contábil, a **despesa de depreciação é ZERO**, até que o valor residual volte a ficar inferior ao valor contábil.
+- ⚠️ **Atenção à pegadinha de prova:** se o **valor justo de mercado** do bem subir acima do seu valor contábil, a depreciação **CONTINUA NORMALMENTE**! Somente o aumento do *valor residual estimado* suspende a despesa de depreciação.
+
+> [!quote]- Resumo (sem conferência literal): CPC 27, item 54
+> O valor residual de um ativo pode aumentar até um montante igual ou superior ao seu valor contábil. Se isso ocorrer, a despesa de depreciação do ativo é zero, a menos e até que o seu valor residual subsequentemente diminua para um montante abaixo do seu valor contábil.
+
+**Revisão anual de estimativas (CPC 27, item 51 c/c CPC 23):**
+- O valor residual e a vida útil de um ativo devem ser revisados **pelo menos ao final de cada exercício financeiro**.
+- Se as expectativas diferirem das estimativas anteriores, a alteração é contabilizada prospectivamente como **mudança de estimativa contábil** (CPC 23) — recalcula-se a quota nos anos futuros sobre o novo valor contábil líquido remanescente, sem ajuste retrospectivo em lucros acumulados.
+
+> [!quote]- Texto literal — CPC 27, item 51
+> O valor residual e a vida útil de um ativo devem ser revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil, segundo o CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.
+
+**Onde entra no resultado:**
+- Depreciação de bens usados **diretamente na produção** (máquinas de fábrica): entra como **custo indireto de fabricação** no estoque de produtos em elaboração (ativação via CPC 16). Só impacta a DRE via CPV quando os produtos forem vendidos.
+- Depreciação de bens da administração, vendas ou diretoria: **despesa operacional imediata na DRE**.
+
+**Bens usados adquiridos:** vida útil contábil é a **maior** entre a vida útil restante estimada e metade da vida útil admissível para o bem novo.
+
+**Benfeitorias em imóvel de terceiros (CPC 06 / CPC 27):**
+- Se a vida útil da benfeitoria for **menor** que o prazo do contrato de locação, ou se a locação for por tempo **indeterminado**: **deprecia** pela vida útil da benfeitoria.
+- Se a vida útil da benfeitoria for **maior** que o prazo do contrato de locação com prazo determinado (e sem indenização prevista): **amortiza** pelo prazo do contrato de locação.
+
+Prazos fiscais tabelados pela Receita Federal (**aplicáveis unicamente quando a prova omitir a estimativa econômica contábil**):
+- Veículos: 5 anos (20% a.a.)
+- Móveis, utensílios, máquinas e equipamentos industriais: 10 anos (10% a.a.)
+- Edificações e imóveis: 25 anos (4% a.a.)
+- Terrenos: **não depreciam** (vida útil indefinida).
+
+⚠️ **Regra de preferência em prova:** havendo tanto a vida útil fiscal quanto a vida útil econômica informadas no enunciado, **adota-se sempre a vida útil econômica contábil** para as demonstrações financeiras.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q66 (gab. B · preliminar)
+> **Trecho usado:** "Início: quando o ativo está disponível para uso, no local e nas condições pretendidas — não quando o uso começa. Término: quando classificado como mantido…"
+> **Como cobrou:** cálculo — equipamento comprado em 30/11/2022 e usado em 02/01/2023, vida útil redefinida no fim de 2023; a certa é "(B) 2.130.000" (a depreciação começa quando o bem fica disponível para uso)
+> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q66]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q75 (gab. D · preliminar)
+> **Trecho usado:** "Unidades produzidas | (Custo − Residual) × Produção realizada ÷ Produção total"
+> **Como cobrou:** cálculo — caminhão depreciado por quilômetros rodados e vendido em 2024; a certa é "(D) lucro de R$ 150.000" (depreciação de 400.000 km × R$ 1,00 por km)
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q75]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q140 (gab. E · preliminar)
+> **Trecho usado:** "Linear | (Custo − Residual) × Período ÷ Vida útil"
+> **Como cobrou:** cálculo — máquina de R$ 500.000,00, vida útil de 10 anos e valor residual de R$ 50.000,00, método linear; a certa é "(E) R$ 45.000,00." ((500.000 − 50.000) ÷ 10) e as erradas usam o custo "(A) R$ 500.000,00", o valor depreciável "(B) R$ 450.000,00" e o residual "(C) R$ 50.000,00".
+> **Lastro:** PDF p. 18 · Q140
+
+#### Exaustão (Lei 6.404/1976, art. 183, § 2º, "c")
+
+**Conceito:** corresponde à perda do valor decorrente da sua exploração de direitos cujo objeto sejam **recursos minerais ou florestais**, ou bens aplicados nessa exploração.
+
+```
+Taxa de Exaustão do Período = Quantidade Extraída no Período ÷ Potencial Estimado da Jazida/Floresta
+Quota de Exaustão = Custo Contábil da Jazida/Reserva × Taxa de Exaustão
+```
+
+**Regras específicas de exaustão em provas:**
+1. **Florestas nativas exploradas:** sofrem **exaustão** à medida que a madeira é derrubada. Se for floresta plantada destinada a corte contínuo ou reflorestamento (ativo biológico), aplica-se o CPC 29 (Valor Justo líquido de despesas de venda).
+2. **Equipamentos e benfeitorias fixas na mina:** instalações pesadas erguidas exclusivamente no local da mina (que não tenham utilidade econômica após o término da jazida) devem ser amortizadas/depreciadas no **mesmo prazo da exaustão da mina**, mesmo que sua vida útil mecânica nominal fosse maior.
+3. Se a estimativa da capacidade restante da jazida for recalculada por laudo geológico, o ajuste na taxa de exaustão é prospectivo (**mudança de estimativa contábil - CPC 23**).
+
+> [!quote]- Texto literal — Lei 6.404/1976, art. 183, § 2º, "c"
+> c) a exaustão, que corresponde à perda do valor, decorrente da sua exploração, de direitos cujo objeto sejam recursos minerais ou florestais, ou bens aplicados nessa exploração.
+
+> [!tip]- Lupa Didática: Depreciação — Valor Residual $\ge$ Valor Contábil e a Mecânica da Exaustão de Jazidas
+> **1. A ideia central:**
+> Duas situações extremas costumam derrubar candidatos:
+> - Na depreciação: achar que valor de mercado valorizado interrompe depreciação (falso) ou esquecer que se o *residual estimado* passar o contábil a quota anual vira **R$ 0,00** (CPC 27, item 54).
+> - Na exaustão: confundir com depreciação linear. A exaustão é fundamentalmente proporcional à extração física (análoga a unidades produzidas).
+>
+> **2. Passo a passo com números práticos:**
+> **Cenário A (Suspensão de Depreciação):**
+> Máquina comprada por R$ 100.000, vida útil 10 anos, valor residual inicial R$ 20.000.
+> Depreciação anual = (100.000 − 20.000) / 10 = R$ 8.000/ano.
+> No fim do 3º ano: Depreciação Acumulada = R$ 24.000 $\rightarrow$ Valor Contábil = R$ 76.000.
+> Na revisão anual de estimativas (CPC 23), por escassez mundial de peças, o valor residual de venda da máquina no fim da vida útil é reavaliado para **R$ 80.000**.
+> - Como o Valor Residual (R$ 80.000) é **superior** ao Valor Contábil (R$ 76.000), o valor depreciável é negativo/nulo:
+> - **Quota de depreciação do 4º ano = R$ 0,00**!
+>
+> **Cenário B (Exaustão Mineral):**
+> Mineradora compra direito de lavra de uma mina de minério de ferro por R$ 20.000.000.
+> Estudo geológico comprova reserva lavrável de 5.000.000 de toneladas.
+> Custo unitário de exaustão = R$ 20.000.000 / 5.000.000 ton = R$ 4,00 por tonelada.
+> No ano 1 extrai 600.000 toneladas.
+> - Quota de exaustão do ano 1 = 600.000 ton × R$ 4,00 = **R$ 2.400.000**.
+> - Lançamento contábil:
+>   `D – Custo de Produção do Minério (Estoques via CPC 16) = R$ 2.400.000`
+>   `C – Exaustão Acumulada (Retificadora do Imobilizado) = R$ 2.400.000`
+>
+> **3. Onde o candidato erra e como a banca cobra:**
+> - Confundir "Valor Justo de Mercado aumentou" com "Valor Residual aumentou": se o examinador disser "o valor justo da máquina subiu para R$ 120.000 no mercado de usados", a depreciação **continua normalmente** sobre o custo original. Somente a elevação do valor residual esperado ao final da vida útil zera a depreciação.
+> - Lançar exaustão diretamente como despesa do exercício: se a empresa extraiu minério e guardou no pátio para venda futura, a exaustão compõe o **custo dos estoques** produzidos, só transitando para a DRE quando o minério for vendido (CPV).
+
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, depreciação)
+> - FGV, CGE-PB 2024 (Auditor) → jato, motor e pneus com vidas úteis diferentes: **5 anos para o motor, 2 para os pneus e 7 para o jato** (gab. B, PDF 20 p. 23).
+> - FGV, Pref. Caraguatatuba 2024 (Controlador) → informação nova permite rever **vida útil, valor residual e método de depreciação** (gab. E, PDF 20 p. 24).
+> - FGV, SEFIN-RO 2017 (Técnico Tributário) → veículo com nova vida útil e sem valor residual a partir de 31/12/2015 (a taxa fiscal de 20% não vale): valor em 31/12/2016 de **R$ 25.750** (gab. B, PDF 20 p. 36).
+> - FGV, DPE-RJ 2014 (Técnico Superior) → depreciação começa quando a máquina fica **pronta para uso (12/05)** e para quando é **classificada como mantida para venda (15/08)** (gab. C, PDF 20 p. 38).
+
 ### - Intangível (CPC 04);
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 4]
 
@@ -3615,136 +3489,625 @@ A entidade avalia se a vida útil do ativo intangível é definida ou indefinida
 > - FGV, MP-GO 2022 (Analista) → direito sobre a folha de pagamento (publicidade fora) com perda e recuperação: **R$ 160.000 e R$ 100.000** (gab. B, PDF 21 p. 66).
 > - FGV, CM Caruaru 2015 (Analista) → direito sobre a folha com dois estudos de retorno: valor contábil em 31/12/2014 de **R$ 53.333,00** (gab. B, PDF 21 p. 76).
 
-### - Depreciação, Amortização e Exaustão;
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+### - Redução ao Valor Recuperável (CPC 01);
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
 
-#### Depreciação (CPC 27)
+**A ideia em uma frase:** o ativo não pode ficar no balanço por mais do que vale a sua recuperação; <mark style="background:#fff88f">o que passar do valor recuperável é perda</mark>.
 
-**A ideia em uma frase:** depreciar é <mark style="background:#fff88f">distribuir o valor depreciável</mark> (custo menos residual) ao longo da vida útil do bem.
+**1. Definições** :: ?
+📌 **Unidade Geradora de Caixa (UGCX)** ⇒ É o <font color="#c0504d">Menor</font> **Grupo Identificável de Ativos que Gera Entradas de Caixa,** entradas essas que são em **grande parte independentes** das entradas de caixa de outros ativos ou outros grupos de ativos.
 
-**Conceito:** alocação sistemática do valor depreciável de um ativo corpóreo ao longo da sua vida útil estimada.
+- **Ativos Corporativos** → São ativos, **exceto o Goodwill,** que **contribuem** (mesmo indiretamente) para os **Fluxos de Caixa Futuros da UGCX.**
 
-```
-Valor Depreciável = Custo de Aquisição/Produção − Valor Residual Estimado
-```
+📌 **Valor Contábil** **(VCONTÁBIL)** ⇒ É o montante pelo qual o ativo está reconhecido no balanço depois da dedução de toda respectiva depreciação, amortização ou exaustão acumulada e ajuste para perdas.
 
-**Início e Término da Depreciação (CPC 27, item 55):**
-- <mark style="background:#fff88f">**Início:**</mark> quando o ativo está **disponível para uso**, ou seja, quando está no local e nas condições necessárias para funcionar da maneira pretendida pela administração — **não quando o uso efetivamente se inicia**!
-- <mark style="background:#fff88f">**Término:**</mark> na data em que o ativo for classificado como mantido para venda (CPC 31) ou na data em que for baixado, o que ocorrer primeiro.
-- ⚠️ **Ociosidade e paralisação:** a depreciação **NÃO CESSA** quando o ativo se torna ocioso ou é retirado do uso temporariamente, a menos que o ativo já esteja totalmente depreciado. Todavia, sob o método de unidades produzidas, a despesa de depreciação pode ser zero se não houver nenhuma produção.
+📌 **Valor Justo (VJUSTO)** ⇒ É o preço que seria recebido pela **venda de um ativo ou** que seria pago pela **transferência de um passivo** em uma **transação não forçada** entre participantes do mercado na data de mensuração.
 
-**Componentes separados (CPC 27, itens 43 e 44):** cada componente de um item do imobilizado com custo significativo em relação ao custo total do item **deve ser depreciado separadamente** — ex.: a turbina e a fuselagem de um avião; o motor e a estrutura de um navio.
+📌 **Valor em Uso (VUSO)** ⇒ É o **Valor Presente de Fluxos de Caixa** Futuros esperados que devem advir de um Ativo ou de UGCX.
 
-**Métodos de Depreciação:**
+📌 **Valor Recuperável** **(VRECUPERÁVEL)** ⇒ É o <mark style="background:#40a9ff"><font color="#000000">Maior</font></mark> montante entre o seu **Valor Justo Líquido de Despesa de Venda (VJLIQUIDO_VENDA)** e o seu **Valor em Uso.**
 
-| Método | Fórmula da Quota Periódica | Características Principais |
-| --- | --- | --- |
-| **Linear (Cotas Constantes)** | $\text{Quota} = \frac{\text{Custo} − \text{Valor Residual}}{\text{Vida Útil}}$ | Quotas iguais ano a ano. É o método padrão quando não há padrão claro de consumo. |
-| **Soma dos Dígitos (Cole - Decrescente)** | $\text{Quota}_t = (\text{Custo} − \text{Residual}) \times \frac{n − t + 1}{\sum_{i=1}^n i}$ | Quotas maiores nos primeiros anos e decrescentes ao longo do tempo. Reflete maior produtividade inicial. |
-| **Soma dos Dígitos (Crescente)** | $\text{Quota}_t = (\text{Custo} − \text{Residual}) \times \frac{t}{\sum_{i=1}^n i}$ | Quotas menores no início e maiores no final. Raro na prática, mas admitido em teoria. |
-| **Unidades Produzidas / Horas de Trabalho** | $\text{Quota} = (\text{Custo} − \text{Residual}) \times \frac{\text{Produção do Período}}{\text{Capacidade Total}}$ | Variável conforme uso. Se a máquina ficar parada no mês, a despesa de depreciação é zero. |
-| **Acelerada Fiscal (RIR)** | $\text{Quota} = \frac{\text{Custo} − \text{Residual}}{\text{Vida Útil}} \times K$ | $K=1,0$ (1 turno de 8h); $K=1,5$ (2 turnos / 16h); $K=2,0$ (3 turnos / 24h contínuos). Só se aplica na esfera fiscal! |
+- **Despesas de Venda ou de Baixa** → São Despesas Incrementais **Diretamente** Atribuíveis à Venda ou à Baixa de um Ativo ou de uma UGCX, **Excluindo** as Despesas Financeiras e de Impostos sobre o Resultado Gerado.
 
-**Regra de Ouro do Valor Residual (CPC 27, item 54):**
-- Se o **valor residual** de um ativo aumentar a ponto de se igualar ou superar o seu valor contábil, a **despesa de depreciação é ZERO**, até que o valor residual volte a ficar inferior ao valor contábil.
-- ⚠️ **Atenção à pegadinha de prova:** se o **valor justo de mercado** do bem subir acima do seu valor contábil, a depreciação **CONTINUA NORMALMENTE**! Somente o aumento do *valor residual estimado* suspende a despesa de depreciação.
+📌 **Perda por Desvalorização** ⇒ ? É o Montante pelo qual o **Valor Contábil** de um ativo ou de unidade geradora de caixa **Excede** seu **Valor Recuperável.** #flashcard 
 
-> [!quote]- Resumo (sem conferência literal): CPC 27, item 54
-> O valor residual de um ativo pode aumentar até um montante igual ou superior ao seu valor contábil. Se isso ocorrer, a despesa de depreciação do ativo é zero, a menos e até que o seu valor residual subsequentemente diminua para um montante abaixo do seu valor contábil.
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q67 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Redução ao valor recuperável; a certa é "(B) R$9.000 e R$2.000."
+> **Lastro:** PDF p. 15 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q67]]
 
-**Revisão anual de estimativas (CPC 27, item 51 c/c CPC 23):**
-- O valor residual e a vida útil de um ativo devem ser revisados **pelo menos ao final de cada exercício financeiro**.
-- Se as expectativas diferirem das estimativas anteriores, a alteração é contabilizada prospectivamente como **mudança de estimativa contábil** (CPC 23) — recalcula-se a quota nos anos futuros sobre o novo valor contábil líquido remanescente, sem ajuste retrospectivo em lucros acumulados.
+#### 2.1. Indicadores de Desvalorização do Ativo  
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
-> [!quote]- Texto literal — CPC 27, item 51
-> O valor residual e a vida útil de um ativo devem ser revisados pelo menos ao final de cada exercício e, se as expectativas diferirem das estimativas anteriores, a mudança deve ser contabilizada como mudança de estimativa contábil, segundo o CPC 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro.
+- **Fontes Externas de Informação:**
+    - Indicações observáveis de que o **valor do ativo diminuiu significativamente** durante o período, mais do que seria de se esperar como resultado da passagem do tempo ou do uso normal (ex.: cotação de um veículo caindo muito além da desvalorização comum).
+    - **Mudanças significativas (efeito adverso)** ocorreram/ocorrerão no ambiente tecnológico, de mercado, econômico ou legal (ex.: máquinas de datilografar perderam valor com a difusão dos computadores).
+    - **Taxas Aumentaram** durante o período, e esses aumentos **afetarão a taxa de desconto** utilizada no cálculo **do valor em uso** de um ativo **e diminuirão materialmente o valor recuperável** do ativo.
+    - O **Valor Contábil do PL** da entidade é **Maior** do que o **Valor de Suas Ações** no mercado.
 
-**Onde entra no resultado:**
-- Depreciação de bens usados **diretamente na produção** (máquinas de fábrica): entra como **custo indireto de fabricação** no estoque de produtos em elaboração (ativação via CPC 16). Só impacta a DRE via CPV quando os produtos forem vendidos.
-- Depreciação de bens da administração, vendas ou diretoria: **despesa operacional imediata na DRE**.
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q42 (gab. C · oficial)
+> **Trecho usado:** "Indicações observáveis de que o valor do ativo diminuiu significativamente durante o período, mais do que seria de se esperar como resultado da passagem do…"
+> **Como cobrou:** rol/lista fechada — Fontes externas de impairment; a certa é "(C) I e II, somente."
+> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q42]]
 
-**Bens usados adquiridos:** vida útil contábil é a **maior** entre a vida útil restante estimada e metade da vida útil admissível para o bem novo.
+- **Fontes Internas de Informação:**
+    - Evidência disponível de **obsolescência ou de dano físico de um ativo**.
+    - **Mudanças significativas (efeito adverso)** ocorreram/ocorrerão na maneira na qual um ativo é ou será utilizado (Ex.: reavaliação da vida útil de ativo como finita em vez de indefinida; ativo se torna ocioso; planos para descontinuidade).
+    - Evidência disponível, de relatório interno, que **desempenho econômico de um ativo é ou será pior que o esperado**.
 
-**Benfeitorias em imóvel de terceiros (CPC 06 / CPC 27):**
-- Se a vida útil da benfeitoria for **menor** que o prazo do contrato de locação, ou se a locação for por tempo **indeterminado**: **deprecia** pela vida útil da benfeitoria.
-- Se a vida útil da benfeitoria for **maior** que o prazo do contrato de locação com prazo determinado (e sem indenização prevista): **amortiza** pelo prazo do contrato de locação.
+- **Dividendo de Controlada, Empreendimento Controlado em Conjunto ou Coligada:**
+    - Para um investimento em controlada, empreendimento controlado em conjunto ou coligada, a investidora reconhece dividendo advindo desse investimento e **existe evidência disponível de que:**
+        - **O Valor Contábil do Investimento** nas demonstrações contábeis separadas **Excede** **os Valores Contábeis dos Ativos Líquidos da Investida** reconhecidos nas demonstrações consolidadas, incluindo eventual Goodwill. ou
+        - **O Dividendo Excede o total de Lucro Abrangente** da controlada, empreendimento controlado em conjunto ou coligada no período em que o dividendo é declarado.
 
-Prazos fiscais tabelados pela Receita Federal (**aplicáveis unicamente quando a prova omitir a estimativa econômica contábil**):
-- Veículos: 5 anos (20% a.a.)
-- Móveis, utensílios, máquinas e equipamentos industriais: 10 anos (10% a.a.)
-- Edificações e imóveis: 25 anos (4% a.a.)
-- Terrenos: **não depreciam** (vida útil indefinida).
+🚨 **Se Há Indicação** de Desvalorização → **Pode Indicar Revisão / Ajuste (mesmo que** **nenhuma perda** por desvalorização seja **reconhecida**):
+- da Vida Útil Remanescente
+- do Método de Depreciação, Amortização e Exaustão
+- do Valor Residual
 
-⚠️ **Regra de preferência em prova:** havendo tanto a vida útil fiscal quanto a vida útil econômica informadas no enunciado, **adota-se sempre a vida útil econômica contábil** para as demonstrações financeiras.
+#### 2.2. Teste Anual Obrigatório (independente de indicação)
+- [ ] status [dom:: 2] [peso:: 3]
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q66 (gab. B · preliminar)
-> **Trecho usado:** "Início: quando o ativo está disponível para uso, no local e nas condições pretendidas — não quando o uso começa. Término: quando classificado como mantido…"
-> **Como cobrou:** cálculo — equipamento comprado em 30/11/2022 e usado em 02/01/2023, vida útil redefinida no fim de 2023; a certa é "(B) 2.130.000" (a depreciação começa quando o bem fica disponível para uso)
-> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q66]]
+<mark style="background:#fff88f">Três casos exigem o teste ao menos anualmente, mesmo sem qualquer indicação de desvalorização:</mark>
+- ativo intangível com vida útil **indefinida**;
+- ativo intangível **ainda não disponível para uso**;
+- **goodwill** (ágio por expectativa de rentabilidade futura) adquirido em combinação de negócios — não sofre amortização, mas segue sujeito ao teste anual.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q75 (gab. D · preliminar)
-> **Trecho usado:** "Unidades produzidas | (Custo − Residual) × Produção realizada ÷ Produção total"
-> **Como cobrou:** cálculo — caminhão depreciado por quilômetros rodados e vendido em 2024; a certa é "(D) lucro de R$ 150.000" (depreciação de 400.000 km × R$ 1,00 por km)
-> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q75]]
+**Quando fazer o teste, na prática:** pode ser realizado **a qualquer momento** do período anual, desde que seja **sempre no mesmo período**, ano após ano; intangíveis **diferentes** podem ser testados em momentos diferentes entre si. No **ano em que o intangível é reconhecido**, o teste deve ser feito **antes do fim** daquele ano corrente — não pode ser empurrado pro ano seguinte.
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q140 (gab. E · preliminar)
-> **Trecho usado:** "Linear | (Custo − Residual) × Período ÷ Vida útil"
-> **Como cobrou:** cálculo — máquina de R$ 500.000,00, vida útil de 10 anos e valor residual de R$ 50.000,00, método linear; a certa é "(E) R$ 45.000,00." ((500.000 − 50.000) ÷ 10) e as erradas usam o custo "(A) R$ 500.000,00", o valor depreciável "(B) R$ 450.000,00" e o residual "(C) R$ 50.000,00".
-> **Lastro:** PDF p. 18 · Q140
+#### 2.3. Roteiro de Cálculo e Reconhecimento da Perda
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 5]
 
-#### Exaustão (Lei 6.404/1976, art. 183, § 2º, "c")
+**A ideia em uma frase:** primeiro ache o valor contábil, depois o recuperável; se o contábil for maior, a diferença é perda, e a volta <mark style="background:#fff88f">para no teto</mark>.
 
-**Conceito:** corresponde à perda do valor decorrente da sua exploração de direitos cujo objeto sejam **recursos minerais ou florestais**, ou bens aplicados nessa exploração.
+Sequência que evita comparar grandezas incompatíveis:
+1. **Valor contábil** → custo menos depreciação/amortização/exaustão acumulada e perdas por desvalorização já registradas.
+2. **Valor recuperável** → maior entre valor em uso e valor justo líquido de despesas de venda.
+3. **Comparação** → <mark class="prova" style="background:rgba(0,170,170,0.28)">contábil > recuperável: reconhece perda pela diferença</mark>; contábil = recuperável: sem ajuste; contábil < recuperável: sem nova perda; havendo perda anterior e requisitos de reversão atendidos, <mark style="background:rgba(255,0,0,0.25)">avalia a reversão dentro do teto normativo</mark>.
+4. **Atualização prospectiva** → <mark class="prova" style="background:rgba(0,170,170,0.28)">após perda ou reversão, recalcula a depreciação/amortização/exaustão futura</mark> pelo valor contábil revisado, líquido do residual, ao longo da vida útil remanescente.
 
-```
-Taxa de Exaustão do Período = Quantidade Extraída no Período ÷ Potencial Estimado da Jazida/Floresta
-Quota de Exaustão = Custo Contábil da Jazida/Reserva × Taxa de Exaustão
-```
+**Lançamento da perda:** `D Perda por Redução ao Valor Recuperável (Despesa) / C Perdas Acumuladas (Retificadora do Ativo)`.
+**Lançamento da reversão:** `D Perdas Acumuladas (Retificadora do Ativo) / C Reversão de Perda por Redução ao Valor Recuperável (Receita)`.
 
-**Regras específicas de exaustão em provas:**
-1. **Florestas nativas exploradas:** sofrem **exaustão** à medida que a madeira é derrubada. Se for floresta plantada destinada a corte contínuo ou reflorestamento (ativo biológico), aplica-se o CPC 29 (Valor Justo líquido de despesas de venda).
-2. **Equipamentos e benfeitorias fixas na mina:** instalações pesadas erguidas exclusivamente no local da mina (que não tenham utilidade econômica após o término da jazida) devem ser amortizadas/depreciadas no **mesmo prazo da exaustão da mina**, mesmo que sua vida útil mecânica nominal fosse maior.
-3. Se a estimativa da capacidade restante da jazida for recalculada por laudo geológico, o ajuste na taxa de exaustão é prospectivo (**mudança de estimativa contábil - CPC 23**).
+<mark style="background:#fff88f">O "teto normativo" da reversão citado no item 3 são **dois limites**, e vale o **menor** dos dois:</mark>
+(a) até o limite da **perda já reconhecida** anteriormente para aquele ativo;
+(b) até o **valor contábil líquido de depreciação/amortização/exaustão** <mark style="background:rgba(255,0,0,0.25)">que o ativo teria se nenhuma perda tivesse sido reconhecida</mark> nos anos anteriores.
 
-> [!quote]- Texto literal — Lei 6.404/1976, art. 183, § 2º, "c"
-> c) a exaustão, que corresponde à perda do valor, decorrente da sua exploração, de direitos cujo objeto sejam recursos minerais ou florestais, ou bens aplicados nessa exploração.
+**Ativo com reserva de reavaliação:** se o ativo desvalorizado tiver [[#- Reserva de Reavaliação (Extinta)|reserva de reavaliação]] constituída, a perda é **descontada dessa reserva** (lançada no PL) em vez de ir direto ao resultado; só o que **exceder** o saldo da reserva vai para o Resultado. Mesma lógica de assimetria da Reavaliação do Imobilizado, no sentido inverso: lá o aumento não passa pelo resultado, aqui a perda "consome" o que o aumento já havia constituído.
 
-> [!tip]- Lupa Didática: Depreciação — Valor Residual $\ge$ Valor Contábil e a Mecânica da Exaustão de Jazidas
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q32 (gab. D · oficial)
+> **Trecho usado:** "(b) até o valor contábil líquido de depreciação/amortização/exaustão que o ativo teria se nenhuma perda tivesse sido reconhecida nos anos anteriores."
+> **Como cobrou:** cálculo — Impairment com reversão limitada; a certa é "(D) R$ 180.000"
+> **Lastro:** PDF p. 9 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q32]]
+
+> [!tip]- Lupa de prova: Reversão de impairment com teto
+> **O padrão:** o teto da reversão caiu em 5 concursos: SEFAZ-ES 2021 Q32, ATRFB 2023 Q37, SEFAZ-SP 2025 (Q62 e Q67), SEFAZ-GO 2026 Q70 e SEFAZ-CE 2026 Q66.
+> **A armadilha:** levar o ativo ao recuperável de 210.000, sem olhar o teto.
+> **Como resolver:** calcule quanto o ativo valeria sem a perda: a reversão para ali.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q37 (gab. A · oficial)
+> **Trecho usado:** "Lançamento da reversão: `D Perdas Acumuladas (Retificadora do Ativo) / C Reversão de Perda por Redução ao Valor Recuperável (Receita)`"
+> **Como cobrou:** cálculo — CPC 01 itens 117/119: teto = valor contábil sem perda (terreno 100k) ⇒ reversão 20k como Receita (não 'Reversão de Despesa')
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q37]]
+
+> [!tip]- Lupa de prova: Reversão de impairment — teto e nomenclatura na DRE (CPC 01)
+> **O padrão:** o teto da reversão caiu em 5 concursos: SEFAZ-ES 2021 Q32, ATRFB 2023 Q37, SEFAZ-SP 2025 (Q62 e Q67), SEFAZ-GO 2026 Q70 e SEFAZ-CE 2026 Q66.
+> **A armadilha:** Ultrapassar o valor contábil sem perda (Q37 B/E: levar terreno a 120k) ou marcar 'Reversão de Despesa' (Q37 C) em vez de 'Receita'.
+> **Como resolver:** Trave no menor entre Valor Recuperável e valor contábil sem a perda (terreno não deprecia); lance o crédito como Receita na DRE.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q70 (gab. E · preliminar)
+> **Trecho usado:** "após perda ou reversão, recalcula a depreciação/amortização/exaustão futura pelo valor contábil revisado, líquido do residual, ao longo da vida útil remanescente."
+> **Como cobrou:** cálculo — intangível com impairment em 2023 e novo teste em 2024 (valor em uso 820.000 e valor justo líquido 780.000); a certa é "(E) reconhecer uma despesa de amortização no valor de R$ 48.000 e uma receita de reversão do \"impairment\" no valor de R$ 4.000"
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q70]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q66 (gab. D · preliminar)
+> **Trecho usado:** "Atualização prospectiva → após perda ou reversão, recalcula a depreciação/amortização/exaustão futura"
+> **Como cobrou:** cálculo — intangível de R$ 6.912.000 (vida remanescente de 18 anos), valor em uso de R$ 6.560.000 e valor justo líquido de R$ 6.240.000; a certa é "(D) R$ 384.000 e uma receita de reversão do impairment no valor de R$ 32.000"
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q66]]
+
+> [!tip]- Lupa de prova: Impairment — duas etapas
+> **O padrão:** a conta tem dois degraus: amortizar sobre o saldo já reduzido e só depois comparar com o valor recuperável (padrão de 1 prova, não confirmado).
+> **A armadilha:** (A) e (B) amortizam R$ 400.000 (custo original ÷ 20) e (C) reverte os R$ 288.000 da perda anterior inteira.
+> **Como resolver:** a nota diz que, após perda ou reversão, a amortização futura é recalculada pelo valor contábil revisado (CAC:694) e que o valor recuperável é o maior entre valor em uso e valor justo líquido (CAC:647).
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q62 (Básicos)
+> **Q62 (Básicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "3. Comparação → contábil > recuperável: reconhece perda pela diferença; contábil = recuperável: sem ajuste; contábil < recuperável: sem nova perda; havendo perda anterior e"
+> **Como cobrou:** cálculo — a certa diz: "reverteu a perda por impairment no valor de R$ 80.000."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q62]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q130 (gab. C · preliminar)
+> **Trecho usado:** "contábil > recuperável: reconhece perda pela diferença; contábil = recuperável: sem ajuste; contábil < recuperável: sem nova perda"
+> **Como cobrou:** conceito — o valor recuperável é inferior ao valor contábil do ativo; a certa é "(C) reduzir o valor contábil do ativo até seu valor recuperável, reconhecendo a perda conforme os critérios contábeis aplicáveis." e as erradas trocam por "(A) manter o ativo pelo valor contábil original até sua baixa definitiva", "(B) transferir automaticamente o ativo para o ativo circulante", "(D) reconhecer imediatamente uma reserva de lucros" e "(E) reclassificar o ativo como despesa antecipada".
+> **Lastro:** PDF p. 17 · Q130
+
+#### 2.4. Estimativa de Fluxos de Caixa no Valor em Uso e Taxa de Desconto (itens 30 a 57)
+
+O **Valor em Uso** é o valor presente dos fluxos de caixa futuros estimados que se espera obter de um ativo ou Unidade Geradora de Caixa (UGCX).
+
+- **Horizonte de Projeção (item 35):**
+  - As projeções de fluxo de caixa devem se basear nos mais recentes orçamentos/previsões financeiras aprovados pela administração para um **período máximo de 5 anos** (salvo se a administração puder demonstrar que projeções para prazo maior são confiáveis).
+- **Composição dos Fluxos de Caixa Futuros (item 39):**
+  - **O que ENTRA nas estimativas:**
+    1. Projeções de **entradas de caixa** decorrentes do uso contínuo do ativo;
+    2. Projeções de **saídas de caixa** necessariamente incorridas para gerar as entradas (inclusive despesas de manutenção diária e custos operacionais diretos);
+    3. Fluxos de caixa líquidos a serem recebidos (ou pagos) pela **alienação do ativo no fim de sua vida útil**.
+  - ⚠️ **O que NÃO ENTRA nas estimativas (Pegadinhas clássicas da FCC/FGV - itens 44 e 50):**
+    1. **Entradas ou saídas de atividades de financiamento** (empréstimos, juros de financiamento bancário);
+    2. **Recebimentos ou pagamentos de tributos sobre o lucro** (o fluxo de caixa projetado deve ser estritamente **ANTES dos tributos**);
+    3. **Desembolsos futuros para melhorar ou aprimorar o desempenho do ativo** (só entram gastos para manter o nível atual de desempenho; melhorias ainda não realizadas são desconsideradas até que ocorram);
+    4. **Fluxos de caixa decorrentes de reestruturações futuras** com as quais a entidade ainda não esteja formalmente comprometida.
+- **Taxa de Desconto (item 55):**
+  - Deve ser uma taxa **antes dos tributos** que reflita as avaliações atuais de mercado do valor do dinheiro no tempo e dos riscos específicos do ativo (não se utiliza taxa líquida de impostos).
+
+> [!tip]- Lupa: Fluxos de Caixa no Valor em Uso — O que Entra e as Pegadinhas de Financiamento/Tributos
+> **A ideia em uma frase:** O fluxo de caixa do Valor em Uso é estritamente operacional e antes dos impostos: juros de empréstimos, IRPJ/CSLL futuros e investimentos em melhorias futuras são terminantemente excluídos da conta.
+> **Passo a passo com exemplo:**
+> 1. *Cenário:* Uma máquina industrial tem vida remanescente de 3 anos. A empresa estima: receitas operacionais de R$ 500k/ano; custos operacionais e manutenção de R$ 200k/ano; juros de R$ 30k/ano do financiamento da máquina; IRPJ estimado de R$ 50k/ano; e um projeto de reforma futura de R$ 80k para aumentar a velocidade em 20%.
+> 2. *Passo 1 (Filtrar as entradas/saídas válidas):*
+>    - Entradas operacionais: (+) R$ 500k.
+>    - Custos operacionais e manutenção: (−) R$ 200k.
+>    - Fluxo anual líquido válido: R$ 500k − R$ 200k = **R$ 300k/ano**.
+> 3. *Passo 2 (Expurgar as pegadinhas):*
+>    - Juros do empréstimo (R$ 30k) $\rightarrow$ **Exclui!** (Atividade de financiamento).
+>    - IRPJ estimado (R$ 50k) $\rightarrow$ **Exclui!** (O CPC 01 exige fluxo e taxa antes dos tributos).
+>    - Reforma de melhoria futura (R$ 80k) $\rightarrow$ **Exclui!** (Só entram gastos para manter a capacidade atual).
+> 4. *Passo 3 (Calcular o Valor em Uso):* Aplica-se a taxa de desconto antes dos tributos sobre o fluxo operacional de R$ 300k/ano.
+> **Onde todo mundo erra (e como a banca cobra):** A FCC coloca uma tabela com receitas operacionais, custos de produção, juros de dívida, IRPJ e despesas de melhoria do equipamento. A armadilha é deduzir juros e impostos para achar um "fluxo líquido". **Erro fatal!** Pelo CPC 01, o fluxo do valor em uso desconsidera fluxo financeiro e tributos sobre o lucro.
+
+---
+
+#### 2.5. Unidade Geradora de Caixa (UGCX) e Ordem de Alocação da Perda (itens 65 a 108)
+
+Quando não for possível estimar o valor recuperável para um ativo individualmente (porque ele não gera entradas de caixa em grande parte independentes), a entidade determina o valor recuperável da **Unidade Geradora de Caixa (UGCX)** à qual ele pertence.
+
+- **Ordem de Alocação da Perda por Desvalorização da UGCX (item 104):**
+  - A perda por desvalorização apurada para a UGCX como um todo deve ser alocada para reduzir o valor contábil dos ativos da unidade na seguinte ordem estrita:
+    1. **1º: Reduzir o valor contábil de qualquer Goodwill (ágio por expectativa de rentabilidade futura)** alocado à UGCX;
+    2. **2º: Distribuir o saldo remanescente da perda *pro rata*** entre os demais ativos da unidade, com base no valor contábil relativo de cada um.
+- ⚠️ **Piso Individual de Redução de Cada Ativo (item 105):**
+  - Ao alocar a perda pro rata, o valor contábil de nenhum ativo individual pode ser reduzido abaixo do **MAIOR** entre:
+    (a) seu **valor justo líquido de despesas de venda** (se mensurável);
+    (b) seu **valor em uso** (se determinável); e
+    (c) **zero**.
+  - Se a aplicação desse piso impedir a alocação total da perda a determinado ativo, o montante excedente deve ser **redistribuído pro rata aos outros ativos da UGCX**.
+
+---
+
+#### 2.6. Vedação Absoluta à Reversão de Perda por Desvalorização de Goodwill (item 124)
+
+- **Regra de Ouro do Goodwill:**
+  - <mark class="prova" style="background:rgba(0,170,170,0.28)">A perda por desvalorização reconhecida para o Goodwill (ágio por rentabilidade futura) NÃO PODE SER REVERTIDA em período subsequente</mark> (CPC 01, item 124).
+  - *Fundamento:* qualquer aumento posterior no valor recuperável do Goodwill não decorre da recuperação do ágio original adquirido, mas sim de **goodwill gerado internamente** ao longo do tempo — e o CPC 04 (Intangível) proíbe expressamente o reconhecimento de goodwill gerado internamente.
+- **Demais ativos:** para qualquer outro ativo (imobilizado, outros intangíveis ou ativos da UGCX), a perda por desvalorização pode ser revertida se houver alteração favorável nas estimativas, respeitado o teto normativo do valor contábil depreciado histórico.
+
+> [!tip]- Lupa: Alocação de Perda em UGCX e a Vedação Absoluta de Reversão de Goodwill
+> **A ideia em uma frase:** Numa UGCX, a perda por impairment queima primeiro todo o Goodwill e só depois atinge os outros ativos pro rata; e se a situação melhorar no futuro, os outros ativos podem ter sua perda revertida, mas o Goodwill **nunca** pode ser revertido.
+> **Passo a passo com exemplo:**
+> 1. *Cenário de Perda:* Uma UGCX tem Valor Contábil de R$ 1.000.000, composto por: Goodwill R$ 200.000; Máquinas R$ 500.000; e Edificações R$ 300.000. Teste de recuperabilidade aponta Valor Recuperável de R$ 700.000 $\rightarrow$ Perda total de R$ 300.000.
+> 2. *Passo 1 (Alocar no Goodwill):* Os primeiros R$ 200.000 de perda reduzem o Goodwill a **zero** (`D Despesa de Impairment / C Goodwill 200.000`).
+> 3. *Passo 2 (Alocar o saldo pro rata):* Restam R$ 100.000 de perda a distribuir entre Máquinas (R$ 500k = 62,5%) e Edificações (R$ 300k = 37,5%):
+>    - Máquinas absorve: R$ 62.500 $\rightarrow$ novo saldo R$ 437.500.
+>    - Edificações absorve: R$ 37.500 $\rightarrow$ novo saldo R$ 262.500.
+> 4. *Cenário Futuro (Recuperação):* Dois anos depois, o mercado aquece e o valor recuperável da UGCX dispara para R$ 1.200.000. A empresa pode reverter a perda de Máquinas e Edificações (respeitando a depreciação acumulada que teriam sem a perda). **E o Goodwill de R$ 200.000? Continua ZERO! Não reverte nem R$ 1!**
+> **Onde todo mundo erra (e como a banca cobra):** A FCC pergunta: "O valor recuperável de uma UGCX aumentou substancialmente após anos de crise; assinale o ativo cuja reversão da perda por impairment é vedada pelas normas contábeis." **Gabarito: Ágio por expectativa de rentabilidade futura (Goodwill)**, por força taxativa do item 124 do CPC 01.
+
+> [!quote]- Resumo (sem conferência literal): CPC 01 (R1), itens 33, 44 e 50 (Fluxos de Caixa e Taxa no Valor em Uso)
+> "33. A estimativa do valor em uso de um ativo envolve os seguintes passos:
+> (a) estimar as entradas e saídas de caixa futuras a serem derivadas do uso contínuo do ativo e da sua alienação final; e
+> (b) aplicar a taxa de desconto adequada a esses fluxos de caixa futuros.
+> 44. As estimativas de fluxos de caixa futuros não devem incluir:
+> (a) entradas ou saídas de caixa de atividades de financiamento; ou
+> (b) recebimentos ou pagamentos de impostos sobre a renda.
+> 50. As estimativas de fluxos de caixa futuros não devem incluir entradas ou saídas de caixa estimadas que se espera que advenham de:
+> (a) reestruturação futura com a qual a entidade ainda não esteja comprometida; ou
+> (b) melhoria ou aprimoramento do desempenho do ativo."
+
+> [!quote]- Resumo (sem conferência literal): CPC 01 (R1), itens 104 e 124 (Alocação em UGCX e Vedação de Reversão de Goodwill)
+> "104. A perda por desvalorização deve ser alocada para reduzir o valor contábil dos ativos da unidade (...) na seguinte ordem:
+> (a) primeiramente, para reduzir o valor contábil de qualquer ágio por expectativa de rentabilidade futura (goodwill) alocado à unidade geradora de caixa (...); e
+> (b) a seguir, aos outros ativos da unidade pro rata, com base no valor contábil de cada ativo na unidade.
+> 124. A perda por desvalorização reconhecida para o ágio por expectativa de rentabilidade futura (goodwill) não deve ser revertida em período subsequente."
+
+> [!info]- Ponte
+> - [[#- Intangível (CPC 04);|Intangível (CPC 04)]]: ativos com vida útil indefinida e teste obrigatório anual; vedação de ativação de goodwill interno.
+> - [[#- Investimentos MEP (CPC 18);|MEP e Coligadas (CPC 18)]]: teste de impairment sobre o valor contábil do investimento e decomposição do goodwill.
+> - [[#- Demonstração de Fluxo de Caixa (CPC 03)|DFC (CPC 03)]]: ajuste de despesa de desvalorização e receita de reversão no método indireto do FCO.
+> - [[#- Demonstração do Resultado do Exercício;|DRE]]: evidenciação das perdas e reversões nas outras receitas e despesas operacionais.
+
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 01)
+> - FGV, DPE-RO 2025 (Técnico) → avaliar se há indicação de desvalorização **ao fim de cada período de reporte** (gab. A, PDF 22 p. 33).
+> - FGV, SEFAZ-ES 2021 (Auditor) → queda de valor acima do esperado e mudança adversa no ambiente são **fontes externas (I e II)**; o relatório da controladoria é fonte interna (gab. C, PDF 22 p. 44).
+> - FGV, CFC 2025 (Perito) → goodwill e marca de vida útil indefinida: **testar anualmente, haja ou não indício de perda** (gab. C, PDF 22 p. 31).
+> - FGV, MPE-SC 2022 (Analista) → **o goodwill de combinação de negócios é testado anualmente** (gab. B, PDF 22 p. 42).
+> - FGV, TJ-GO 2014 (Técnico) → UGC com valor acima do de mercado: antes de reconhecer perda, **verificar o valor em uso** (gab. C, PDF 22 p. 52).
+> - FGV, CFC 2025 (Perito) → valor líquido de venda R$ 65.000 e valor em uso R$ 68.000: valor recuperável de **R$ 68.000** (o maior) (gab. B, PDF 22 p. 36).
+> - FGV, CFC 2025 (Perito) → UGC com valor contábil de R$ 12 milhões, valor justo líquido de R$ 8,5 milhões e valor em uso de R$ 9,2 milhões: **perda de R$ 2,8 milhões**, porque o recuperável é o maior dos dois (gab. E, PDF 22 p. 36).
+> - FGV, CFC 2025.2 (Exame) → terreno de R$ 80.000 com valor em uso de R$ 75.000: sem perda só se o valor justo líquido for **maior que R$ 79.999,99** (gab. B, PDF 22 p. 35).
+> - FGV, IMBEL 2021 (Contador) → não é preciso estimar o valor justo líquido quando **o valor em uso já supera o valor contábil** (gab. A, PDF 22 p. 46).
+> - FGV, AMAZUL 2026 (Contador) → máquina sem valor justo mensurável: **o valor em uso é o recuperável e a perda é de R$ 2.000** (gab. A, PDF 22 p. 30).
+> - FGV, AMAZUL 2026 (Técnico) → terreno de R$ 250.000 com valor justo líquido de R$ 258.000: perda **zero** (gab. A, PDF 22 p. 31).
+> - FGV, DPE-RO 2025 (Analista) → terreno de R$ 150.000, valor em uso R$ 140.000 e valor justo líquido R$ 155.000: fica em **R$ 150.000** (gab. B, PDF 22 p. 32).
+> - FGV, SEFAZ-AM 2022 (Assistente) → terreno de R$ 100.000 com valor em uso de R$ 110.000: **não há impacto** (gab. E, PDF 22 p. 41).
+> - FGV, Pref. São José dos Campos 2024 (Auditor) → terreno de R$ 120.000, valor justo líquido R$ 100.000 e valor em uso R$ 90.000: **perda por desvalorização de R$ 20.000** (gab. D, PDF 22 p. 38).
+> - FGV, ALE-GO 2026 (Contador) → câmeras sem valor em uso, valor contábil R$ 4.000 e valor justo líquido R$ 3.500: **reconhecer a perda contra o resultado** (gab. D, PDF 22 p. 28).
+> - FGV, ALE-RO 2026 (Analista) → computadores de R$ 48.000 com valor em uso de R$ 50.000 (licença gratuita e antivírus fora): ficam em **R$ 48.000**, sem perda (gab. C, PDF 22 p. 27).
+> - FGV, TCM-SP 2015 (Agente) → lançamento da perda de R$ 12.000: **D Perda por desvalorização (resultado) e C Perdas estimadas por valor não recuperável (redutora do ativo)** (gab. A, PDF 22 p. 47).
+> - FGV, TCM-SP 2015 (Agente) → instalação com valor contábil de R$ 46 milhões, valor justo de R$ 47 milhões menos R$ 3 milhões de venda e valor em uso de R$ 40 milhões: apresentada por **R$ 44.000.000** (gab. C, PDF 22 p. 48).
+> - FGV, TJ-RJ 2026 → usina com valor contábil de R$ 250.000 reduzida a R$ 210.000 (valor justo acima do valor em uso de R$ 200.000), 4 anos restantes: nova depreciação de **R$ 52.500** (gab. C, PDF 22 p. 26). ⚠️ O enunciado traz valor justo de R$ 210.000.000; a resolução usa R$ 210.000.
+> - FGV, SEFAZ-ES 2021 (Auditor) → máquina de R$ 400.000 em 10 anos com teste anual: depreciação acumulada em 31/12/X5 de **R$ 180.000** (gab. D, PDF 22 p. 43). ⚠️ A tabela do teste não veio no texto do PDF.
+> - FGV, CGE-SC 2023 (Auditor) → goodwill de R$ 20.000 reduzido a R$ 18.000 e depois recuperável de R$ 22.000: **não há reconhecimento** (a perda do goodwill não se reverte) (gab. E, PDF 22 p. 38).
+> - FGV, PGM Niterói 2023 (Analista) → com indício de perda num ativo da UGC que tem goodwill: **testar primeiro o ativo e só depois a UGC** (gab. E, PDF 22 p. 39).
+> - FGV, CFC 2025.2 (Exame) → o valor em uso reflete **as variações esperadas dos fluxos, as estimativas de fluxos e o valor do dinheiro no tempo (II, III e IV)**, não o valor pago na aquisição (gab. D, PDF 22 p. 34).
+> - FGV, Pref. Paulínia 2021 (Auditor Fiscal) → os fluxos incluem **entradas do uso contínuo e saídas necessárias para gerá-las (I e IV)** (gab. C, PDF 22 p. 45).
+> - FGV, DPE-MT 2015 (Analista) → os fluxos incluem **as saídas necessariamente incorridas para gerar as entradas do uso contínuo** (tributos sobre a renda, financiamento e passivos já reconhecidos ficam fora) (gab. E, PDF 22 p. 51).
+> - FGV, Pref. Rio de Janeiro 2023 (Auditor) → sem taxa específica do ativo no mercado, **usam-se substitutos para estimar a taxa de desconto** (gab. C, PDF 22 p. 40).
+> - FGV, DPE-RO 2015 (Analista) → concessão com balsas em três rios, todas com valor contábil abaixo do recuperável: perda **zero** (gab. A, PDF 22 p. 49).
+
+## Operações com Mercadoria(CMV, RCM, Tributos, Frete, etc.)
+- [ ] status [dom:: 4] [peso:: 3] [prova:: 1]
+
+As operações com mercadorias abrangem o ciclo de compra, estocagem, devolução, abatimento e venda das mercadorias, determinando a parcela inicial da Demonstração do Resultado do Exercício (Receita Líquida, CMV e Resultado com Mercadorias - RCM).
+
+#### Dinâmica Contábil: Inventário Permanente × Periódico
+
+1. **Inventário Permanente:**
+   - Controle contínuo das entradas e saídas em fichas de estoque.
+   - A cada venda, realizam-se simultaneamente dois lançamentos:
+     - Faturamento: `D – Clientes ou Caixa / C – Receita Bruta de Vendas (DRE)`
+     - Baixa do Estoque: `D – Custo das Mercadorias Vendidas - CMV (DRE) / C – Estoque de Mercadorias (Ativo)`
+2. **Inventário Periódico:**
+   - Não há controle a cada venda; os estoques são apurados fisicamente ao fim do período.
+   - Utilização da **Conta Mista de Mercadorias**: recebe o <mark style="background:rgba(255,0,0,0.25)">Estoque Inicial e Compras a débito e as Vendas a crédito</mark>.
+   - Fórmula geral do CMV:
+     $$\text{CMV} = \text{Estoque Inicial (EI)} + \text{Compras Líquidas (CL)} − \text{Estoque Final (EF)}$$
+   - Resultado com Mercadorias (Lucro Bruto):
+     $$\text{RCM} = \text{Vendas Líquidas} − \text{CMV}$$
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q74 (gab. A · preliminar)
+> **Trecho usado:** "As mercadorias ingressam no estoque pelo seu valor de custo. Esse custo representa o total de gastos necessários para que a mercadoria esteja disponível para…"
+> **Como cobrou:** cálculo — lote comprado com frete, seguro e tributos recuperáveis e não recuperáveis; a certa é "(A) 192.000" (custo de 960.000, dos quais ficam 20%)
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q74]]
+
+#### Mecânica dos Tributos sobre Compras e Vendas
+
+A correta mensuração do estoque depende da distinção entre **tributos por dentro** vs **tributos por fora** e da sua condição de **recuperabilidade**:
+
+| Tributo | Mecânica de Cálculo | Destinação na Compra Comercial | Destinação na Compra Fabril |
+| --- | --- | --- | --- |
+| **ICMS** | **Por dentro** (incluso no preço da mercadoria). | **Recuperável** (crédito no Ativo), <mark style="background:rgba(255,0,0,0.25)">deduzido do custo do estoque</mark>. | **Recuperável** para matéria-prima; não recuperável se for uso/consumo. |
+| **IPI** | **Por fora** (adicionado ao valor da nota fiscal). | **Não recuperável** $\rightarrow$ integra o custo de aquisição do estoque! | **Recuperável** para indústria adquirente de matéria-prima. |
+| **PIS e COFINS** | **Por dentro** (regime cumulativo ou não cumulativo). | Não cumulativo: **recuperável** (crédito). Cumulativo: **custo do estoque**. | Não cumulativo: **recuperável** (crédito). Cumulativo: **custo do estoque**. |
+| **CBS e IBS (Reforma Tributária)** | **Por fora** (modelo IVA dual com não cumulatividade plena). | **Recuperável** $\rightarrow$ crédito no ativo circulante; não integra o custo. | **Recuperável** em todas as operações de insumos e bens; não integra o custo. |
+
+> [!quote]- Mecânica de Cálculo dos Tributos na Compra:
+> - **Preço de Compra com ICMS (por dentro) e IPI (por fora):**
+>   - Valor da Mercadoria (com ICMS de 18%) = R$ 10.000
+>   - IPI (10% por fora) = R$ 1.000
+>   - Total da Nota Fiscal = R$ 10.000 + R$ 1.000 = **R$ 11.000**
+> - **Contabilização em Comércio (IPI não recuperável, ICMS recuperável):**
+>   `D – ICMS a Recuperar (Ativo) = R$ 1.800`
+>   `D – Estoque de Mercadorias (Ativo) = R$ 9.200` (R$ 10.000 − 1.800 ICMS + 1.000 IPI)
+>   `C – Fornecedores / Caixa (Passivo/Ativo) = R$ 11.000`
+> - **Contabilização em Indústria (ambos recuperáveis):**
+>   `D – ICMS a Recuperar (Ativo) = R$ 1.800`
+>   `D – IPI a Recuperar (Ativo) = R$ 1.000`
+>   `D – Estoque de Matéria-Prima (Ativo) = R$ 8.200` (R$ 10.000 − 1.800 ICMS)
+>   `C – Fornecedores / Caixa = R$ 11.000`
+
+⚠️ **Exclusão do ICMS da base de PIS e COFINS (Tema 69 STF):** o ICMS destacado na nota fiscal não integra a base de cálculo de PIS e COFINS nas operações de venda.
+
+#### Novos Tributos da Reforma Tributária (CBS e IBS — EC 132/2023)
+
+A Reforma Tributária institui o modelo de IVA dual neutro e não cumulativo:
+- **CBS (federal):** substitui PIS, COFINS e IPI residual.
+- **IBS (estados e municípios):** substitui ICMS e ISS.
+- Ambos são calculados **"por fora"** com **não cumulatividade plena**. Nas compras, o CBS e o IBS destacados geram créditos tributários imediatos (`D – CBS a Recuperar` e `D – IBS a Recuperar`), não integrando em nenhuma hipótese o custo do estoque.
+- Nas vendas, as receitas são registradas e a CBS/IBS incidentes são contabilizadas como obrigações tributárias (`C – CBS a Recolher / C – IBS a Recolher`) deduzidas da receita bruta na apuração da receita líquida. A empresa recolhe ao fisco apenas o saldo líquido apurado entre os débitos de saída e os créditos de entrada.
+
+#### Devoluções, Abatimentos, Descontos e Fretes
+
+A correta contabilização desses eventos exige confronto sistemático:
+
+| Evento | Momento da Ocorrência | Consta na Nota Fiscal? | Impacto no Estoque e no CMV | Impacto na DRE |
+| --- | --- | --- | --- | --- |
+| **Devolução de Vendas** | Posterior à entrega ao cliente (recusa/defeito). | Não na original; emite-se NF de entrada. | **Reintegra o estoque físico** pelo CMV original (`D Estoque / C CMV`). | **Redutora da Receita Bruta** (`D Devoluções de Vendas`). <mark style="background:rgba(255,0,0,0.25)">Estornam-se os tributos sobre vendas</mark>. |
+| **Devolução de Compras** | Posterior ao recebimento de mercadorias. | NF de devolução. | **Diminui o estoque** pelo custo de entrada (`C Estoque`). | Anula a compra; estornam-se os créditos de tributos a recuperar. |
+| **Abatimento sobre Vendas** | Posterior à venda (concedido para evitar devolução). | **Não consta** na NF original. | **Nenhum** impacto no estoque físico nem no CMV. | **Redutora da Receita Bruta** (`D Abatimentos sobre Vendas`). Não altera a base tributária original. |
+| **Desconto Comercial (Incondicional)** | No **ato da negociação / faturamento**. | <mark style="background:#fff88f">**Consta na Nota Fiscal**</mark>. | No comprador: **reduz diretamente o custo do estoque**. | No vendedor: **dedução da Receita Bruta**. Reduz a base do ICMS, PIS/COFINS e IPI. |
+| **Desconto Financeiro (Condicional)** | Na **data da liquidação** financeira (pontualidade). | **Não consta** na Nota Fiscal. | **Nenhum** efeito sobre estoques ou CMV. | No vendedor: <mark style="background:#fff88f">**Despesa Financeira**</mark> (abaixo do Lucro Operacional). No comprador: **Receita Financeira**. |
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q68 (gab. E · preliminar)
+> **Trecho usado:** "O desconto incondicional recebe este nome porque não depende das condições de pagamento. O desconto incondicional é dado sempre no momento da venda das mercadorias,…"
+> **Como cobrou:** cálculo — vendas com desconto comercial por quantidade e impostos de 10% sobre o líquido; a certa é "(E) 1.465.200" (o desconto incondicional reduz a receita; tributo recuperável sai do custo; comissão e frete na venda ficam abaixo do lucro bruto)
+> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q68]]
+
+#### Tratamento do Frete e Seguro de Transporte
+
+1. **Frete sobre Compras:**
+   - **Cláusula FOB (Free on Board):** responsabilidade e custo por conta do **comprador**. O frete e seguro **integram o custo de aquisição dos estoques** (CPC 16, item 10).
+   - **Cláusula CIF (Cost, Insurance and Freight):** custo por conta do **vendedor**. Para o comprador, o frete já está embutido no preço da compra; para o vendedor, é **despesa de comercialização / distribuição (DRE)**.
+2. **Frete sobre Vendas:**
+   - Se pago pelo vendedor (CIF), é reconhecido como **despesa operacional de comercialização/venda na DRE**, não deduzindo a receita bruta nem integrando o CMV.
+3. **Frete na Devolução de Mercadorias:**
+   - Havendo devolução de parcela das compras efetuadas com frete CIF pago pelo adquirente, a parcela proporcional do frete ativada no estoque que se refere aos bens devolvidos deve ser desreconhecida do estoque e reconhecida como **despesa operacional na DRE**.
+
+> [!tip]- Lupa Didática: Operações Comerciais — Descontos Comerciais vs Financeiros e Devoluções com Tributos
 > **1. A ideia central:**
-> Duas situações extremas costumam derrubar candidatos:
-> - Na depreciação: achar que valor de mercado valorizado interrompe depreciação (falso) ou esquecer que se o *residual estimado* passar o contábil a quota anual vira **R$ 0,00** (CPC 27, item 54).
-> - Na exaustão: confundir com depreciação linear. A exaustão é fundamentalmente proporcional à extração física (análoga a unidades produzidas).
+> O candidato perde questões fáceis por misturar **desconto comercial (incondicional)** com **desconto financeiro (condicional)**:
+> - Se o desconto está na nota fiscal e foi concedido no fechamento do negócio (ex.: "10% por comprar 1.000 peças"): é comercial $\rightarrow$ reduz o faturamento bruto, reduz o custo do estoque e reduz a base dos tributos.
+> - Se o desconto depende de pagar antes do vencimento (ex.: "5% se pagar em 10 dias"): é financeiro $\rightarrow$ não mexe no estoque, não mexe na receita líquida, não altera os tributos da venda. É despesa financeira (vendedor) ou receita financeira (comprador).
 >
 > **2. Passo a passo com números práticos:**
-> **Cenário A (Suspensão de Depreciação):**
-> Máquina comprada por R$ 100.000, vida útil 10 anos, valor residual inicial R$ 20.000.
-> Depreciação anual = (100.000 − 20.000) / 10 = R$ 8.000/ano.
-> No fim do 3º ano: Depreciação Acumulada = R$ 24.000 $\rightarrow$ Valor Contábil = R$ 76.000.
-> Na revisão anual de estimativas (CPC 23), por escassez mundial de peças, o valor residual de venda da máquina no fim da vida útil é reavaliado para **R$ 80.000**.
-> - Como o Valor Residual (R$ 80.000) é **superior** ao Valor Contábil (R$ 76.000), o valor depreciável é negativo/nulo:
-> - **Quota de depreciação do 4º ano = R$ 0,00**!
->
-> **Cenário B (Exaustão Mineral):**
-> Mineradora compra direito de lavra de uma mina de minério de ferro por R$ 20.000.000.
-> Estudo geológico comprova reserva lavrável de 5.000.000 de toneladas.
-> Custo unitário de exaustão = R$ 20.000.000 / 5.000.000 ton = R$ 4,00 por tonelada.
-> No ano 1 extrai 600.000 toneladas.
-> - Quota de exaustão do ano 1 = 600.000 ton × R$ 4,00 = **R$ 2.400.000**.
-> - Lançamento contábil:
->   `D – Custo de Produção do Minério (Estoques via CPC 16) = R$ 2.400.000`
->   `C – Exaustão Acumulada (Retificadora do Imobilizado) = R$ 2.400.000`
+> Venda de R$ 100.000 a prazo com 10% de desconto comercial destacado na NF e ICMS de 18%. Prevê-se desconto adicional de 5% se o cliente pagar em 10 dias. O cliente paga no 8º dia.
+> - **Na emissão da Nota Fiscal (Faturamento):**
+>   - Faturamento Bruto da Mercadoria = R$ 100.000
+>   - Desconto Comercial (Incondicional) = (−) R$ 10.000
+>   - Valor da Operação / Nota Fiscal = **R$ 90.000**
+>   - Base de Cálculo do ICMS = R$ 90.000 $\rightarrow$ ICMS (18%) = **R$ 16.200**
+>   - Receita Líquida na DRE = R$ 90.000 − R$ 16.200 = **R$ 73.800**.
+> - **No recebimento antecipado (8º dia):**
+>   - Desconto Financeiro de 5% sobre R$ 90.000 = **R$ 4.500**
+>   - Valor recebido em conta corrente = R$ 90.000 − R$ 4.500 = **R$ 85.500**
+>   - Lançamento contábil no vendedor:
+>     `D – Banco Conta Movimento = R$ 85.500`
+>     `D – Despesa Financeira com Descontos Concedidos (DRE) = R$ 4.500`
+>     `C – Clientes (Ativo) = R$ 90.000`
+>   - *Repare:* o desconto de R$ 4.500 **não alterou a Receita Líquida nem o ICMS**!
 >
 > **3. Onde o candidato erra e como a banca cobra:**
-> - Confundir "Valor Justo de Mercado aumentou" com "Valor Residual aumentou": se o examinador disser "o valor justo da máquina subiu para R$ 120.000 no mercado de usados", a depreciação **continua normalmente** sobre o custo original. Somente a elevação do valor residual esperado ao final da vida útil zera a depreciação.
-> - Lançar exaustão diretamente como despesa do exercício: se a empresa extraiu minério e guardou no pátio para venda futura, a exaustão compõe o **custo dos estoques** produzidos, só transitando para a DRE quando o minério for vendido (CPV).
+> - Deduzir o desconto financeiro da base de cálculo do ICMS ou da receita bruta de vendas (a banca tenta somar os dois descontos no início da DRE).
+> - Na devolução de vendas: esquecer que deve haver estorno proporcional do ICMS sobre vendas (`D – ICMS a Recolher / C – Despesa de ICMS`) e reversão do CMV contra o estoque (`D – Estoque / C – CMV`).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, operações com mercadorias)
+> - FGV, SEFAZ-AM 2022 (Técnico) → compra à vista de R$ 50.000 com ICMS de 18%: **D Estoque R$ 41.000, D ICMS a recuperar R$ 9.000, C Caixa R$ 50.000** (gab. D, PDF 19 p. 43).
+> - FGV, PC-PI 2026 (Perito) → compra de R$ 80.000 com ICMS de 12%: estoque de **R$ 70.400** (gab. C, PDF 19 p. 20).
+> - FGV, IMBEL 2021 (Comprador) → desconto de 10% à vista, frete pago pelo fornecedor, seguro pago pela empresa e armário fora: custo de **R$ 59.000** (gab. A, PDF 19 p. 25).
+> - FGV, CGE-SC 2023 (Auditor) → compra à vista de R$ 5.000 paga por R$ 4.800: **estoques R$ 4.800**, sem conta de desconto (gab. A, PDF 19 p. 33).
+
+## - Estoques (CPC 16)
+- [ ] status [dom:: 4] [peso:: 3] [prova:: 5]
+
+**A ideia em uma frase:** estoque é o que a empresa <mark style="background:#fff88f">vende, está produzindo para vender ou vai consumir</mark> na produção ou no serviço.
+
+**Conceito (CPC 16, item 6).** Os estoques são ativos:
+- (a) Mantidos para **venda no curso normal dos negócios** (mercadorias de revenda e produtos acabados);
+- (b) Em **processo de produção para venda** (produtos em elaboração / fabricação); ou
+- (c) Na forma de **materiais ou suprimentos a serem consumidos ou transformados** no processo de produção ou na prestação de serviços (matérias-primas, embalagens e materiais de consumo).
+
+Os estoques integram o **Ativo Circulante**, pois destinam-se à realização dentro do ciclo operacional da entidade. 
+
+⚠️ **Reclassificação para Imobilizado (CPC 16, item 35):** quando materiais adquiridos para revenda ou estocados são utilizados na construção de bens para uso próprio da empresa (ex.: cimento e tijolos usados na ampliação da fábrica), deixam de ser estoques e integram o custo do imobilizado construído ([[#- Imobilizado (CPC 27);|CPC 27]]), sendo apropriados como despesa via depreciação ao longo da vida útil do bem.
+
+**Identificação específica (CPC 16 R1, itens 23–24):** obrigatória não apenas para itens não intercambiáveis, mas também para <mark style="background:#fff88f">bens ou serviços produzidos e segregados para projetos específicos</mark>, independentemente de terem sido comprados ou produzidos.
+
+> [!quote]- Texto literal — CPC 16 (R1), item 6
+> Estoques são ativos:
+> (a) mantidos para venda no curso normal dos negócios;
+> (b) em processo de produção para venda; ou
+> (c) na forma de materiais ou suprimentos a serem consumidos ou transformados no processo de produção ou na prestação de serviços.
+
+> [!quote]- Texto literal: CPC 16 (R1, rev 13), itens 23 e 24 (CPC, baixado 2026-12-17)
+> **23.** O custo dos estoques de itens que não são normalmente intercambiáveis e de bens ou serviços produzidos e segregados para projetos específicos deve ser atribuído pelo uso da identificação específica dos seus custos individuais.
+> **24.** A identificação específica do custo significa que são atribuídos custos específicos a itens identificados do estoque. Este é o tratamento apropriado para itens que sejam segregados para um projeto específico, independentemente de eles terem sido comprados ou produzidos. Porém, quando há grandes quantidades de itens de estoque que sejam geralmente intercambiáveis, a identificação específica de custos não é apropriada. Em tais circunstâncias, um critério de valoração dos itens que permanecem nos estoques deve ser usado.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q69 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Custo do estoque e perda anormal; a certa é "(C) R$7.650."
+> **Lastro:** PDF p. 16 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q69]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q72 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Lucro bruto com redução ao valor realizável; a certa é "(E) R$ 634,00. Economia e Matemática Financeira"
+> **Lastro:** PDF p. 18 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q72]]
+
+> [!tip]- Lupa de prova: Custo do estoque e valor realizável
+> **O padrão:** Conta longa de lucro bruto com desconto, frete, armazenagem e quedas de preço ao longo do ano. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Incluir a armazenagem no custo e misturar a perda por valor realizável no CMV (a FGV a deixou fora do lucro bruto).
+> **Como resolver:** Custo = compra líquida de desconto + frete; armazenagem é despesa; trate a perda e a reversão à parte.
+
+#### Mensuração Inicial e Subsequente: Regra de Ouro (Custo × VRL)
+
+<mark style="background:#fff88f">Os estoques devem ser mensurados pelo **menor valor entre o custo e o valor realizável líquido (VRL)**</mark> (CPC 16, item 9; Lei 6.404/1976, art. 183, II).
+
+| Grandeza | Definição Normativa | Abrangência |
+| --- | --- | --- |
+| **Custo Histórico** | Preço de aquisição ou custos de transformação incorridos para trazer o estoque ao local e condição atuais. | Valor incorrido no passado pela entidade. |
+| **Valor Realizável Líquido (VRL)** | Preço de venda estimado no curso normal dos negócios **(−)** custos estimados para conclusão **(−)** despesas necessárias para concretizar a venda (comissões, frete de entrega). | **Específico da entidade** (valor líquido que a empresa espera obter). |
+| **Valor Justo (CPC 46)** | Preço que seria recebido pela venda do ativo em uma transação não forçada entre participantes do mercado na data de mensuração. | **Geral de mercado** (independe de particularidades da empresa). |
+
+![[Captura de Tela 2026-08-31 às 12.06.15.png|803]]
+
+![[Captura de Tela 2026-08-31 às 12.08.57.png|726]]
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q84 (gab. B · preliminar)
+> **Trecho usado:** "Mensuração: o menor entre valor de custo e valor realizável líquido (VRL). A Lei das S/A fala em valor de mercado; o CPC 16 em…"
+> **Como cobrou:** cálculo — a certa é "(B) R$ 9.450,00"; a (C) usa o VRL, que é maior que o custo
+> **Lastro:** PDF p. 25 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q84]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q70 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Valor Realizável Líquido (VRL) | Preço de venda estimado no curso normal dos negócios (−) custos estimados para conclusão (−) despesas necessárias para concretizar a…"
+> **Como cobrou:** Estoques (CPC 16) — mensuração pelo menor entre Custo e VRL — Esquecer de deduzir a comissão ou o frete de entrega no cálculo do VRL, ou elevar o estoque acima do custo em junho (daria R$ 2.050); a certa é "(A) R$ 2.000 e R$ 1.950"
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q70]]
+
+#### Componentes do Custo e Gastos Excluídos
+
+<mark style="background:#fff88f">A banca cobra rigorosamente a separação entre gastos ativáveis no estoque versus despesas da DRE imediata:</mark>
+
+| Compõe o Custo do Estoque (Ativado) | É Despesa do Período na DRE (Não Ativável) |
+| --- | --- |
+| Preço de compra / fatura do fornecedor | Tributos **recuperáveis** junto ao fisco (créditos de ICMS, PIS/COFINS, IPI, CBS, IBS) |
+| Impostos de importação e tributos **não recuperáveis** | Desperdício **anormal** de matérias-primas, mão de obra ou outros insumos |
+| Frete e seguro de transporte **pagos pelo comprador** (cláusula FOB) | Gastos com **armazenamento**, salvo se indispensáveis entre fases do processo produtivo |
+| Custos de manuseio, carga e descarga na aquisição | Despesas **administrativas gerais** que não contribuam para a estocagem |
+| Matéria-prima e mão de obra direta (MOD) | Despesas de **comercialização e vendas** (comissões, frete de entrega aos clientes) |
+| Custos Indiretos de Fabricação (CIF) fixos e variáveis | Juros e despesas financeiras (regra geral; exceção: estoques qualificáveis via CPC 20) |
+| Gastos com testes para assegurar condição de venda | Variação cambial de importação incorrida **após** o desembaraço aduaneiro |
+| **(−)** Descontos comerciais / incondicionais e abatimentos | Descontos financeiros / condicionais concedidos por pagamento pontual (DRE financeira) |
+
+> [!quote]- Texto literal — CPC 16 (R1), itens 10 e 16
+> 10. O custo de aquisição dos estoques compreende o preço de compra, os impostos de importação e outros tributos (exceto os recuperáveis junto ao fisco), bem como os custos de transporte, seguro, manuseio e outros diretamente atribuíveis à aquisição de produtos acabados, materiais e serviços. Descontos comerciais, abatimentos e outros itens semelhantes devem ser deduzidos na determinação do custo de aquisição.
+> 16. Exemplos de itens não incluídos no custo dos estoques e reconhecidos como despesa do período em que são incorridos:
+> (a) valor anormal de desperdício de materiais, mão de obra ou outros insumos de produção;
+> (b) gastos com armazenamento, a menos que sejam necessários ao processo produtivo entre uma e outra fase de produção;
+> (c) despesas administrativas que não contribuem para trazer o estoque ao seu local e condição atuais; e
+> (d) despesas de comercialização, incluindo a venda e a entrega dos bens e serviços aos clientes.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q66 (Básicos)
+> **Q66 (Básicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "(+) preço de compra · (+) imposto de importação e outros tributos não recuperáveis · (+) fretes, seguros e manuseio · (+) outros custos diretamente"
+> **Como cobrou:** cálculo — a certa diz: "2.192.000."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q66]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q44 (gab. D · oficial)
+> **Trecho usado:** "(b) gastos com armazenamento, a menos que sejam necessários ao processo produtivo entre uma e outra fase"
+> **Como cobrou:** exceção — literalidade do CPC 16, item 16(b)
+> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q44]]
+
+#### Custos de Transformação e a Capacidade Normal de Produção (CPC 16, itens 12 a 14)
+
+Na fabricação própria, os custos de transformação englobam insumos diretos (matéria-prima, embalagem, MOD) e a alocação sistemática dos Custos Indiretos de Fabricação (CIF) fixos e variáveis:
+- **Custos fixos indiretos:** aluguel da fábrica, depreciação de máquinas e salários da supervisão fabril. São alocados com base na **capacidade normal de produção**.
+- **Capacidade normal:** produção média que se espera atingir ao longo de vários períodos sob condições normais, levando em conta paradas programadas de manutenção.
+- <mark style="background:#fff88f">**Ociosidade (Baixa Produção):**</mark> o montante de custo fixo alocado a cada unidade produzida **não pode aumentar** como consequência de baixa produção ou planta ociosa. Os custos fixos não alocados devem ser reconhecidos **diretamente como despesa do período na DRE**.
+- <mark style="background:#fff88f">**Superprodução (Volume Anormalmente Elevado):**</mark> quando a produção real supera amplamente a normal, o montante de custo fixo alocado a cada unidade **deve diminuir**, para que os estoques não sejam mensurados acima do custo real.
+- **Perdas Normais vs Anormais:**
+  - Perdas normais e inerentes ao processo produtivo (aparas, sobras técnicas) são incorporadas ao custo dos produtos acabados.
+  - Perdas anormais/excepcionais (incêndio, quebra acidental de lote) vão direto para a DRE.
+  - ⚠️ **Perdas em produtos acabados:** qualquer perda de produto acabado (inclusive normal, como evaporação de combustível no posto) é **baixada do estoque diretamente para a DRE**, jamais ativada!
+
+> [!quote]- Resumo (sem conferência literal): CPC 16 (R1), item 13
+> A alocação de custos indiretos fixos de fabricação às unidades produzidas deve ser baseada na capacidade normal de produção. A capacidade normal é a produção média que se espera atingir ao longo de vários períodos ou temporadas em circunstâncias normais, levando em consideração a perda de capacidade resultante de manutenção planejada (...) O valor de custo fixo alocado a cada unidade produzida não é aumentado por causa de uma baixa produção ou ociosidade da fábrica. Os custos fixos não alocados são reconhecidos como despesa no período em que são incorridos. Em períodos de produção anormalmente alta, o montante de custo fixo alocado a cada unidade produzida é diminuído, de tal forma que os estoques não são mensurados acima do custo.
+
+> [!tip]- Lupa Didática: Capacidade Normal de Produção — Ociosidade vs Superprodução (CPC 16, Item 13)
+> **1. A ideia central:**
+> A empresa incorre em custos fixos de fábrica (ex.: aluguel fabril de R$ 100.000). A banca tenta induzir o candidato a dividir os R$ 100.000 pela produção real, qualquer que seja o volume. Isso é **erro fatal**: na ociosidade, o custo fixo unitário padrão é travado pela capacidade normal, e a sobra vai para a DRE como despesa. Na superprodução, divide-se pelo volume real para não superfaturar o estoque.
+>
+> **2. Passo a passo com números práticos:**
+> Capacidade Normal = 100.000 unidades/mês. Custos Fixos Fabris = R$ 100.000/mês (Custo Fixo Normal = R$ 1,00/unidade).
+> - **Cenário A — Queda de Produção (Ociosidade):**
+>   A fábrica produz apenas 20.000 unidades no mês.
+>   - Custo fixo ativado nos estoques = 20.000 un × R$ 1,00 = **R$ 20.000**.
+>   - Ociosidade da fábrica = 80.000 un × R$ 1,00 = **R$ 80.000 $\rightarrow$ Despesa imediata na DRE** ("Custos Indiretos Fixos Não Alocados / Ociosidade").
+>   - O custo unitário do produto continua sendo R$ 1,00 (não sobe para R$ 5,00).
+> - **Cenário B — Superprodução:**
+>   A fábrica opera em turno extra e produz 200.000 unidades.
+>   - O custo fixo unitário diminui = R$ 100.000 ÷ 200.000 un = **R$ 0,50/unidade**.
+>   - Custo total ativado no estoque = 200.000 un × R$ 0,50 = **R$ 100.000**.
+>   - Nenhum valor é reconhecido na DRE como despesa de ociosidade.
+>
+> **3. Onde o candidato erra e como a banca cobra:**
+> - Dividir o custo fixo total pela produção reduzida (achar que produzir 20.000 un gera custo fixo de R$ 5,00/un ativado no estoque). A regra do CPC 16 impede que a ociosidade infle o ativo circulante.
+> - Se a questão disser que a fábrica operou com 30% de capacidade ociosa, 30% do custo fixo vai imediatamente para despesa na DRE, e 70% compõe o estoque.
+
+#### Regra Especial de Avaliação de Matérias-Primas e Commodities Fungíveis
+
+1. **Matérias-Primas para Produção (CPC 16, item 32):**
+   - Os estoques de insumos e matérias-primas mantidos para uso produtivo <mark style="background:#fff88f">**NÃO SÃO REDUZIDOS ABAIXO DO CUSTO** se for previsível que os produtos acabados nos quais serão incorporados sejam vendidos pelo custo ou acima do custo!</mark>
+   - Somente se a queda no preço da matéria-prima for acompanhada por uma queda no preço do produto acabado que torne a venda do produto final deficitária é que a matéria-prima é ajustada ao seu VRL (com o custo de reposição sendo a melhor métrica prática).
+
+2. **Commodities e Mercadorias Fungíveis (Lei 6.404/1976, art. 183, § 4º):**
+   - Os estoques de mercadorias fungíveis destinadas à venda imediata (commodities agrícolas e minerais: café, soja, milho, minério) podem ser avaliados pelo **valor de mercado (cotação de bolsa)**, quando esse for o costume mercantil aceito pela técnica contábil.
+   - Dispensa-se a regra do "menor entre custo e VRL" porque a liquidez é imediata na bolsa de mercadorias.
+
+> [!quote]- Texto literal — CPC 16 (R1), item 32 c/c Lei 6.404/1976, art. 183, § 4º
+> **CPC 16, item 32:** Os materiais e os outros bens de consumo mantidos para uso na produção de estoques ou na prestação de serviços não serão reduzidos abaixo do custo se for previsível que os produtos acabados em que eles devem ser incorporados ou os serviços em que serão utilizados sejam vendidos pelo custo ou acima do custo. Porém, quando a diminuição no preço dos produtos acabados ou no preço dos serviços prestados indicar que o custo de elaboração desses produtos ou serviços excederá seu valor realizável líquido, os materiais e os outros bens de consumo devem ser reduzidos ao valor realizável líquido. Em tais circunstâncias, o custo de reposição dos materiais pode ser a melhor medida disponível do seu valor realizável líquido.
+> **Lei 6.404/1976, art. 183, § 4º:** Os estoques de mercadorias fungíveis destinadas à venda poderão ser avaliados pelo valor de mercado, quando esse for o costume mercantil aceito pela técnica contábil.
+
+> [!tip]- Lupa Didática: Avaliação de Matérias-Primas quando o Preço do Produto Acabado Varia (CPC 16, Item 32)
+> **1. A ideia central:**
+> A matéria-prima não tem vida própria: ela existe para gerar um produto acabado. Mesmo que o preço de mercado da matéria-prima despenque, a empresa **não reconhece perda contábil** se o produto final mantiver margem positiva de venda.
+>
+> **2. Passo a passo com números práticos:**
+> A Indústria Alfa possui em estoque couro adquirido por R$ 50/unidade para fabricar sapatos.
+> O custo de fabricação do sapato é: R$ 50 (couro) + R$ 30 (mão de obra e outros) = R$ 80 total.
+> No fim do ano, o preço de mercado do couro cai para R$ 35/unidade (custo de reposição).
+> - **Hipótese 1 (Sapato continua lucrativo):**
+>   O par de sapatos é vendido por R$ 110 (acima do custo total de R$ 80).
+>   - **Tratamento:** O couro permanece registrado pelo custo original de **R$ 50/unidade**. Nenhuma perda é lançada!
+> - **Hipótese 2 (Sapato entra em prejuízo):**
+>   O preço de venda do sapato cai no mercado para R$ 70 (abaixo do custo de R$ 80).
+>   - **Tratamento:** A matéria-prima agora deve ser reduzida ao VRL (custo de reposição de R$ 35). Reconhece-se perda de R$ 15/unidade na DRE.
+>
+> **3. Onde o candidato erra e como a banca cobra:**
+> O examinador dá o custo da matéria-prima (R$ 50) e o custo de reposição dela no mercado (R$ 35) e pergunta o valor do estoque no Balanço. O candidato apressado compara R$ 50 com R$ 35 e reduz para R$ 35. Mas se o enunciado disser que "o produto acabado será vendido com lucro", a resposta certa é manter os **R$ 50 originais**!
+
+#### Provisão para Redução ao VRL e Reversão Limitada (CPC 16, itens 33 e 34)
+
+Quando o VRL for inferior ao custo histórico:
+1. **Constituição da Perda:**
+   `D – Despesa com Ajuste a Valor Realizável Líquido (DRE)`
+   `C – Perdas Estimadas por Redução ao VRL (Conta Retificadora do Estoque no Ativo Circulante)`
+2. **Reversão Subsequente de Perda:**
+   - Se nos períodos seguintes as circunstâncias econômicas melhorarem e o VRL subir, a perda anterior é estornada na DRE.
+   - <mark style="background:#fff88f">**Limite estrito da reversão:**</mark> a reversão é **limitada à quantia da redução originalmente reconhecida**. O novo valor contábil não pode jamais superar o custo histórico original de aquisição!
+
+> [!quote]- Resumo (sem conferência literal): CPC 16 (R1), item 33
+> Quando as circunstâncias que provocaram a redução dos estoques abaixo do custo deixarem de existir ou quando houver uma clara evidência de um aumento no valor realizável líquido em virtude de uma alteração nas circunstâncias econômicas, a quantia da redução deve ser revertida (...) de modo que o novo valor contábil seja o menor entre o custo e o valor realizável líquido revisto.
+
+#### Critérios de Valoração de Estoques (Inventário Permanente e Periódico)
+
+O CPC 16 disciplina os métodos de atribuição de custos a serem seguidos de forma consistente para estoques de mesma natureza:
+
+| Método | Funcionamento Operacional | Efeito em Cenário Inflacionário (Preços Crescentes) | Admissibilidade Normativa |
+| --- | --- | --- | --- |
+| **PEPS (FIFO)** | Primeiro que entra, primeiro que sai. As saídas são valoradas pelos custos mais antigos. | **Menor CMV** · **Maior Lucro Bruto** · **Maior Estoque Final** (valorado pelas compras recentes mais caras). | **Permitido** pelo CPC 16 e legislação fiscal (RIR). |
+| **Média Ponderada Móvel** | Custo médio recalculado a cada nova aquisição de mercadorias. | Valores intermediários de CMV, Lucro e Estoque Final. | **Permitido** (método padrão de prova quando omissa). |
+| **Média Ponderada Fixa** | Custo médio calculado uma única vez ao final do período (mês). | Valores intermediários, calculado periodicamente. | **Permitido** em controles periódicos. |
+| **Custo Específico** | Cada unidade física possui identificação e custo individualizados. | Espelha a transação real exata de cada item. | **Obrigatório** para itens não intercambiáveis (aviões, navios, joias, imóveis). |
+| **Método do Varejo** | Preço de venda deduzido da margem bruta média setorial. | Prático para grande volume de itens com margens semelhantes. | **Permitido** pelo CPC 16, item 22 (supermercados, lojas de departamentos). |
+| **UEPS (LIFO)** | Último que entra, primeiro que sai. Saídas valoradas pelas compras mais recentes. | **Maior CMV** · **Menor Lucro Bruto** · **Menor Estoque Final** (subavaliado a custos antigos). | <mark style="background:#fff88f">**VEDADO no Brasil**</mark> pelo CPC 16 (item 25) e pelo RIR (reduz artificialmente a base do IRPJ/CSLL). |
+
+> [!info]- Resumo mnemônico em cenário inflacionário:
+> - **Estoque Final:** $\text{PEPS} > \text{Média Ponderada} > \text{UEPS}$
+> - **Custo das Mercadorias Vendidas (CMV):** $\text{UEPS} > \text{Média Ponderada} > \text{PEPS}$
+> - **Lucro Bruto e Carga Tributária do Período:** $\text{PEPS} > \text{Média Ponderada} > \text{UEPS}$
+
+> [!info]- Ponte
+> - [[#Custeio por Absorção: Caso Geral sem Departamentalização|Custeio por Absorção]]: aprofundamento do custeio fabril, método de absorção e departamentalização dos CIF.
+> - [[#- Demonstração do Resultado do Exercício;|DRE]]: evidenciação do CMV e impacto do Lucro Bruto.
+> - [[#- Demonstração de Fluxo de Caixa (CPC 03)|DFC]]: variação de estoques no fluxo operacional pelo método indireto.
 
 
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, depreciação)
-> - FGV, CGE-PB 2024 (Auditor) → jato, motor e pneus com vidas úteis diferentes: **5 anos para o motor, 2 para os pneus e 7 para o jato** (gab. B, PDF 20 p. 23).
-> - FGV, Pref. Caraguatatuba 2024 (Controlador) → informação nova permite rever **vida útil, valor residual e método de depreciação** (gab. E, PDF 20 p. 24).
-> - FGV, SEFIN-RO 2017 (Técnico Tributário) → veículo com nova vida útil e sem valor residual a partir de 31/12/2015 (a taxa fiscal de 20% não vale): valor em 31/12/2016 de **R$ 25.750** (gab. B, PDF 20 p. 36).
-> - FGV, DPE-RJ 2014 (Técnico Superior) → depreciação começa quando a máquina fica **pronta para uso (12/05)** e para quando é **classificada como mantida para venda (15/08)** (gab. C, PDF 20 p. 38).
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 16)
+> - FGV, Pref. Niterói 2018 (Auditor) → estoque com preço de venda abaixo do custo: **D despesa operacional e C conta redutora do ativo** (gab. A, PDF 19 p. 26).
+> - FGV, AMAZUL 2026 (Auditor) → valor de mercado abaixo do custo: **reconhecer provisão para perdas e ajustar o estoque ao valor recuperável** (gab. C, PDF 19 p. 19).
+> - FGV, TJ-SE 2023 (Analista) → custo R$ 100.000 e VRL R$ 90.000 (custo de reposição e valor justo não servem): estoque de **R$ 90.000** (gab. C, PDF 19 p. 30).
+> - FGV, ALE-GO 2026 (Contador) → estoque em elaboração: VRL = 100 × (R$ 500 − R$ 100) − R$ 8.000 de custo para concluir = **R$ 32.000** (gab. C, PDF 19 p. 19).
+> - FGV, Pref. Rio de Janeiro 2023 (Analista) → custo R$ 50, venda R$ 40 e conserto de R$ 15: **VRL R$ 25 e perda R$ 25** (gab. E, PDF 19 p. 38).
+> - FGV, CM Caruaru 2015 (Analista) → bonecas com preço reduzido depois do lançamento de um concorrente: estoque final de **R$ 480,00** (gab. B, PDF 19 p. 11; repetida no PDF 8 p. 6).
+> - FGV, IMBEL 2021 (Comprador) → bolsas em promoção abaixo do custo: estoque final de **R$ 1.350,00** (gab. C, PDF 19 p. 29).
+> - FGV, IMBEL 2021 (Analista) → caixas a R$ 25 de custo (com frete) e venda a R$ 22: estoque de **R$ 110** (gab. B, PDF 19 p. 23).
+> - FGV, SMF Cuiabá 2016 (Auditor Fiscal) → custo unitário R$ 21 (MP, MOD, CIF e depreciação ÷ 200) e venda a R$ 22: valor unitário de **R$ 21,00** (gab. B, PDF 19 p. 30).
+> - FGV, MP-GO 2022 (Analista) → estoque com transporte e seguro (móvel e comissão fora) e queda de preço: **R$ 5.400** (gab. A, PDF 19 p. 40).
+> - FGV, Pref. Caraguatatuba 2024 (Contador) → aluguel do veículo, motorista e gasolina do trajeto entram no custo: **R$ 105,00 por relógio** (gab. E, PDF 19 p. 21).
+> - FGV, IMBEL 2021 (Contador) → entra no custo do estoque: **imposto de importação e tributos não recuperáveis** (gab. A, PDF 19 p. 21).
+> - FGV, IMBEL 2021 (Supervisor) → das opções, a única que **não** é despesa do período: **imposto de importação e tributos não recuperáveis** (gab. B, PDF 19 p. 28).
+> - FGV, MP-GO 2022 (Analista) → **não** entra no custo: **valor anormal de desperdício de materiais** (gab. D, PDF 19 p. 44).
+> - FGV, RFB 2023 (Analista Tributário) → armazenagem incluída no estoque da indústria só se **necessária ao processo produtivo entre uma fase e outra** (gab. D, PDF 19 p. 32).
+> - FGV, TCE-BA 2023 (Auditor) → transferência entre armazéns internos entra no custo; entre lojas, não: **custo +R$ 100.000 e despesa +R$ 20.000** (gab. E, PDF 19 p. 39).
+> - FGV, IMBEL 2021 (Analista de Custos) → metade das 200 camisetas saiu com defeito: **estoque R$ 1.600 e despesa R$ 1.600** (gab. C, PDF 19 p. 24).
+> - FGV, IMBEL 2021 (Comprador) → estoque destruído em incêndio: **despesa na DRE** (gab. C, PDF 19 p. 25).
+> - FGV, RFB 2023 (Analista Tributário) → bens produzidos e segregados para projetos específicos: **identificação específica dos custos individuais** (gab. E, PDF 19 p. 35).
+> - FGV, IMBEL 2021 (Analista) → custo pela redução do preço de venda na margem bruta: **método do varejo** (gab. D, PDF 19 p. 22).
+> - FGV, PC-RN 2020 (Agente) → estoque adquirido para venda: **ativo circulante** (gab. A, PDF 19 p. 45).
 
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q45 (gab. E · oficial)
+> **Trecho usado:** "Custo Específico | Obrigatório para itens não intercambiáveis"
+> **Como cobrou:** literalidade — CPC 16, item 23: identificação específica para bens/serviços segregados para projetos específicos
+> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q45]]
+
+## - Operações com Receitas e Despesas Antecipadas
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+(https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4706?indice=1&materia=)
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q2 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Lucro de janeiro com PECLD, depreciação e aluguel; a certa é "(B) R$22.417."
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q2]]
+    
 # Bloco C:
 
 ## - Fornecedores;
@@ -4004,6 +4367,349 @@ Historicamente, o ágio na emissão de debêntures era creditado diretamente no 
 
 O tratamento contábil completo de provisões, passivos contingentes, ativos contingentes, mensuração por valor esperado e reembolsos de seguros está consolidado no bloco principal de CPCs:
 👉 [[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|Provisões, Passivos e Ativos Contingentes (CPC 25)]].
+
+## - Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 3]
+
+**A ideia em uma frase:** provisão é <mark style="background:#fff88f">passivo de prazo ou valor incertos</mark>, e só se registra quando as três condições aparecem juntas.
+
+**<mark class="prova" style="background:rgba(0,170,170,0.28)">Passivo de prazo ou valor incertos</mark>.** <mark class="prova" style="background:rgba(0,170,170,0.28)">Três condições, todas exigidas ao mesmo tempo, para registrar uma **provisão**</mark>:
+
+1. **Obrigação presente**, derivada de evento **passado** — legal (contrato ou lei) ou **não formalizada** (práticas passadas, políticas publicadas, declaração de responsabilidade que criam expectativa válida de que a empresa cumprirá);
+2. **Provável** (>50%) que haverá saída de recursos;
+3. **Estimativa confiável** do valor.
+
+<mark style="background:#fff88f">Roteiro de identificação:</mark> houve evento passado? Ele gerou obrigação presente (venda → garantia; acidente de trabalho → processo)? O prazo ou valor são incertos? Dá para estimar com confiabilidade? **Sim para tudo → registra provisão.**
+
+Se o efeito do valor do dinheiro no tempo for material, a provisão é o **valor presente** dos desembolsos. Se não for possível estimar com confiança, **não se constitui** — só se **divulga** em Notas Explicativas.
+
+**Provisão × contas a pagar e apropriações por competência (CPC 25, itens 7, 11 e 18).** O CPC 25 só trata do passivo de prazo ou valor incertos: a "provisão" redutora de ativo (depreciação, impairment, créditos de liquidação duvidosa) fica fora dele (item 7). Serviço já recebido e a pagar é **conta a pagar** ou apropriação por competência, não provisão, porque a incerteza é muito menor (item 11). E nenhuma provisão se reconhece para gasto de operar no futuro (item 18) (PDF 23, p. 50–51 e 77).
+
+**Responsabilidade conjunta e solidária (CPC 25, item 29):**
+- Quando a entidade for responsável conjunta e solidariamente por uma obrigação com terceiros (ex.: coobrigada em dívida ou ré conjunta em processo):
+  - A parte da obrigação que se **espera seja liquidada por terceiros** é tratada como **passivo contingente** (não se registra no balanço; apenas se divulga em Notas Explicativas).
+  - A entidade reconhece a **provisão apenas para a parcela da obrigação que lhe cabe**, salvo se houver evidência consistente de que os outros coobrigados não honrarão sua quota-parte (hipótese em que a entidade provisiona o total).
+
+> [!quote]- Texto literal: CPC 25, itens 7, 11 e 18 (PDF 23, p. 50–51 e 77)
+> 7. Este pronunciamento define provisão como passivo de prazo ou valor incertos. Em alguns países o termo "provisão" é também usado no contexto de itens tais como depreciação, redução ao valor recuperável de ativos e créditos de liquidação duvidosa: estes são ajustes dos valores contábeis de ativos e não são tratados neste Pronunciamento Técnico.
+> 11. As provisões podem ser distintas de outros passivos tais como contas a pagar e passivos derivados de apropriações por competência (accruals) porque há incerteza sobre o prazo ou o valor do desembolso futuro necessário para a sua liquidação. Por contraste:
+> (a) as contas a pagar são passivos a pagar por conta de bens ou serviços fornecidos ou recebidos e que tenham sido faturados ou formalmente acordados com o fornecedor
+> (b) os passivos derivados de apropriações por competência (accruals) são passivos a pagar por bens ou serviços fornecidos ou recebidos, mas que não tenham sido pagos, faturados ou formalmente acordados com o fornecedor, incluindo valores devidos a empregados (por exemplo, valores relacionados com pagamento de férias). Embora algumas vezes seja necessário estimar o valor ou prazo desses passivos, a incerteza é geralmente muito menor do que nas provisões. Os passivos derivados de apropriação por competência (accruals) são frequentemente divulgados como parte das contas a pagar, enquanto as provisões são divulgadas separadamente.
+> 18. As demonstrações contábeis tratam da posição financeira da entidade no fim do seu período de divulgação e não da sua possível posição no futuro. Por isso, nenhuma provisão é reconhecida para despesas que necessitam ser incorridas para operar no futuro. Os únicos passivos reconhecidos no balanço da entidade são os que já existem na data do balanço.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
+> - FGV, AGENERSA 2023 (Assistente Técnico de Regulação) e SEFAZ-AM 2022 (Assistente Administrativo) → provisões têm **prazo ou valor incertos**; as erradas dizem que derivam de eventos futuros, que são redutoras do ativo ou que só se divulgam (gab. A, p. 58; gab. A, p. 77).
+> - FGV, ALE-RO 2026 (Analista Legislativo) → das três condições, só "estimativa confiável" está certa; saída **possível** não basta e o prazo de extinção não é requisito (gab. A, p. 38).
+> - FGV, Pref. Manaus 2021 (Contador) → não é provisão do CPC 25: a **PCLD** (gab. C, p. 70).
+> - FGV, TRT-24 2025 (Analista Judiciário, Contabilidade) → treinamento já feito e a pagar é conta a pagar, e treinamento programado para o ano seguinte não gera provisão: saldo de "Provisão para Treinamento" **zero** (gab. A, p. 50–51).
+> - FGV, TJ-GO 2014 (Contador) → perda provável desde 2013 exige provisão (passivo não circulante) já em **2013**; a esperança de ganhar uma licitação para pagar não muda nada (gab. E, p. 72).
+> - FGV, Nittrans 2025 (Contador) → perda provável de 200.000, com 20% de responsabilidade da companhia aérea: provisão de **40.000** (gab. B, p. 48).
+> - FGV, SEFAZ-BA 2022 (Agente de Tributos) → responsabilidade conjunta e solidária, metade para cada: **provisão de 20.000, apenas** (gab. E, p. 66).
+> - FGV, SEFAZ-PR 2025 (Auditor Fiscal) → garantia solidária loja 40% × fornecedor 60% sobre valor esperado de 24.000: **provisão de 9.600 e passivo contingente de 14.400** (gab. C, p. 52).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q77 (gab. A · preliminar) e FCC 2026 · SEFAZ-GO (Básicos) · Q71 (gab. D · preliminar)
+> **Trecho usado:** "Passivo de prazo ou valor incertos. Três condições, todas exigidas ao mesmo tempo, para registrar uma provisão:"
+> **Q77 (ISS Manaus, 2026) — como cobrou:** conceito — quatro contas chamadas "provisão"; a certa é "(A) III e IV"; I (férias) e II (PCLD) não são provisões do CPC 25
+> **Como cobrou:** cálculo — quatro processos, dois prováveis e dois possíveis; a certa é "(D) um ganho de 480.000 e um saldo de 1.920.000" (só perda provável gera provisão; a redução é reversão)
+> **Lastro:** Q77: PDF p. 22 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q77]] · PDF p. 18 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q71]]
+
+> [!tip]- Lupa de prova: - Provisões, Passivos e Ativos Contingentes
+> **O padrão:** o enunciado traz provisão anterior e a nova probabilidade de cada processo; é preciso comparar o saldo final com o inicial. (3 provas já absorvidas na mesma regra)
+> **A armadilha:** (A) e (B) usam o saldo de 2.940.000, que soma processos possíveis.
+> **Como resolver:** só perda provável vira provisão (possível só se divulga); o resultado é a diferença entre o saldo final e o inicial, e a redução é ganho por reversão.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q126 e Q128 (gab. E e D · preliminar)
+> **Trecho usado:** "Três condições, todas exigidas ao mesmo tempo, para registrar uma provisão"
+> **Q126 — como cobrou:** conceito — obrigação presente de evento passado, saída de recursos provável e estimativa confiável; a certa é "(E) reconhecer uma provisão." e as erradas trocam por "(B) classificar automaticamente como passivo contingente" e "(C) não reconhecer qualquer valor, apenas divulgar em notas explicativas".
+> **Q128 — como cobrou:** literalidade — o item I ("Uma provisão corresponde a um passivo de prazo ou valor incertos") repete a definição que abre esta seção; o item III é tratado no callout e na lupa de [[#Provisão × passivo contingente × ativo contingente]]. A certa é "(D) I e II, apenas."
+> **Lastro:** Q126: PDF p. 16 · Q126 · Q128: PDF p. 16 · Q128
+
+#### Provisão × passivo contingente × ativo contingente
+
+**A ideia em uma frase:** no passivo, o <mark style="background:#fff88f">provável</mark> se registra e o possível só se divulga; no ativo a régua é mais alta, e só o praticamente certo se registra.
+
+<mark class="prova" style="background:rgba(0,170,170,0.28)">A única variável que muda entre as três é a **probabilidade**</mark>:
+
+| Probabilidade | Registro contábil | Notas explicativas |
+| --- | --- | --- |
+| **Provável** (>50%) | **SIM** | SIM |
+| **Possível** | NÃO | SIM |
+| **Remota** | NÃO | NÃO |
+
+Isso vale tanto para o lado do **passivo** (provisão × passivo contingente) quanto do **ativo**: ativo contingente só é **reconhecido** quando **praticamente certo**; quando apenas **provável**, só se divulga; possível/remoto nem isso.
+
+⚠️ Ativo contingente **nunca** se registra pelo simples fato de ser "provável" — o reconhecimento exige um grau acima: **praticamente certo**. É a assimetria clássica entre ativo e passivo contingente.
+
+**Ativo contingente provável: o que se divulga (CPC 25, itens 35 e 89).** Os ativos contingentes são reavaliados periodicamente; se a entrada ficar praticamente certa, o ativo e o ganho são reconhecidos no período da mudança. Quando a entrada é provável, a nota explicativa traz **breve descrição da natureza** e, quando praticável, estimativa dos efeitos financeiros (PDF 23, p. 33 e 36). Decisão favorável sem mais recurso é o caso de entrada **praticamente certa** (PDF 23, p. 75).
+
+> [!quote]- Texto literal: CPC 25, itens 35 e 89 (PDF 23, p. 21 e 33)
+> 35. Os ativos contingentes são avaliados periodicamente para garantir que os desenvolvimentos sejam apropriadamente refletidos nas demonstrações contábeis. Se for praticamente certo que ocorrerá uma entrada de benefícios econômicos, o ativo e o correspondente ganho são reconhecidos nas demonstrações contábeis do período em que ocorrer a mudança de estimativa. Se a entrada de benefícios econômicos se tornar provável, a entidade divulga o ativo contingente.
+> 89. Quando for provável a entrada de benefícios econômicos, a entidade deve divulgar breve descrição da natureza dos ativos contingentes na data do balanço e, quando praticável, uma estimativa dos seus efeitos financeiros, mensurada usando os princípios estabelecidos para as provisões nos itens 36 a 52.
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q30 (gab. D · oficial, definitivo)
+> **Trecho usado:** "Isso vale tanto para o lado do passivo (provisão × passivo contingente) quanto do ativo: ativo contingente só é reconhecido quando praticamente certo; quando apenas…"
+> **Como cobrou:** Provisão indedutível (CPC 25) + IR/CSLL corrente (CPC 32) — Abater o Ativo Fiscal Diferido (R$ 5.100) do passivo tributário (daria R$ 23.500 — alternativa B!) ou incluir a causa possível (daria R$ 38.600 — alternativa E!); a certa é "(D) R$ 28.600."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q30]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
+> - FGV, ALE-RO 2026 (Analista Legislativo) → ganho judicial provável: não reconhece; divulga **breve descrição da natureza do ativo contingente** (item 89). A alternativa "detalhes sobre a transação e os ganhos" é a armadilha (gab. E, p. 33).
+> - FGV, Pref. São José dos Campos 2024 (Auditor Tributário) → ativos contingentes **são avaliados periodicamente**; as erradas dizem que vêm de eventos futuros, de evento planejado, ou que o provável se reconhece (gab. E, p. 36).
+> - FGV, BANESTES 2023 (Analista Econômico Financeiro) → ativo contingente não é reconhecido porque **pode nunca ser realizado**, e não porque o valor não é estimável (gab. E, p. 39).
+> - FGV, DPE-RO 2025 (Analista Contábil) → ativo contingente registrado no ARLP pelo valor estimado: errado, **não deve ser reconhecido** (gab. A, p. 54).
+> - FGV, MPU 2025 (Perito em Contabilidade) → crédito judicial provável, ainda com recurso: **divulga** com a melhor estimativa de 6 milhões, sem reconhecer (gab. B, p. 49).
+> - FGV, SUDENE 2013 (Contador) → decisão favorável sem mais recurso: entrada **praticamente certa** (gab. D, p. 75).
+> - FGV, Nittrans 2025 (Contador) → ativos e passivos contingentes divulgados e não reconhecidos: entrada **provável** e saída **possível** (gab. D, p. 45).
+> - FGV, AMAZUL 2026 (Técnico em Contabilidade) → saída remota: **nem reconhece, nem divulga** (gab. E, p. 37).
+> - FGV, DPE-RO 2025 (Analista Contábil) → três causas, possível 10.000, provável 12.000 e remota 15.000: provisão de **12.000** (gab. B, p. 53).
+> - FGV, Pref. Recife 2014 (Analista de Controle Interno) → perda possível, mesmo com depósito judicial: **não provisiona e divulga** (gab. A, p. 73).
+> - FGV, PC-AM 2021 (Perito Criminal) e TJDFT 2022 (Analista Judiciário) → perda provável sem estimativa confiável: **passivo contingente** (divulga) (gab. A, p. 64; gab. D, p. 68).
+> - FGV, CGM Rio 2023 (Contador) → ação remota sem divulgação, ação provável provisionada pela melhor estimativa (**30 milhões**, não os 50 pedidos) e obrigação não formalizada sem estimativa confiável divulgada (gab. D, p. 57).
+> - FGV, PGM Niterói 2023 (Analista Contábil) → montante a divulgar soma possível (100.000 e 200.000), provável sem confiabilidade (300.000) e provável reconhecida (28.000): **628.000**; o remoto fica fora (gab. D, p. 58–60).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q72 (gab. B · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q69 (gab. C · preliminar)
+> **Trecho usado:** "A única variável que muda entre as três é a probabilidade:"
+> **Como cobrou:** conceito — a certa é "(B) III e IV" (provisão se reconhece com perda provável; ativo contingente não se reconhece); a I manda reconhecer todo ativo contingente e a II, todo passivo contingente
+> **Como cobrou:** conceito — provável, mas sem estimativa confiável; a certa é «(C) não deve reconhecer uma provisão … mas deve divulgar … como passivo contingente»
+> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q72]] · PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q69]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q65 (gab. B · preliminar)
+> **Trecho usado:** "Provável (>50%) | SIM | SIM"
+> **Como cobrou:** cálculo — quatro processos com probabilidades provável e possível entre 2024 e 2025; a certa é "(B) Resultado positivo de 2.400.000 e um saldo de 9.600.000"
+> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q65]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q128 (gab. D · preliminar)
+> **Trecho usado:** "A única variável que muda entre as três é a probabilidade"
+> **Como cobrou:** literalidade — item III: "Todo passivo contingente deve ser reconhecido no balanço patrimonial pelo seu valor máximo estimado." (falso: passivo contingente possível só se divulga, como diz a tabela acima); o item I repete a definição de provisão ("passivo de prazo ou valor incertos") e o II descreve passivo contingente ("obrigação possível, cuja existência será confirmada apenas pela ocorrência ou não de eventos futuros incertos"). A certa é "(D) I e II, apenas."
+> **Lastro:** PDF p. 16 · Q128
+
+> [!tip]- Lupa de prova: passivo contingente: divulgar ou reconhecer
+> **O padrão:** a prova dá três afirmações sobre provisão e passivo contingente; a certa junta a definição de provisão (passivo de prazo ou valor incertos) e a de passivo contingente (obrigação possível, confirmada só por eventos futuros incertos, definição que a nota ainda não traz), e o item errado troca o que se faz com o passivo contingente. (padrão de 1 prova, não confirmado)
+> **A armadilha:** item III: "Todo passivo contingente deve ser reconhecido no balanço patrimonial pelo seu valor máximo estimado." — troca "divulgar" por "reconhecer" e põe "todo" e "valor máximo" onde a regra depende da probabilidade.
+> **Como resolver:** use a tabela de probabilidade da nota: só o provável tem registro contábil; o possível não se registra e é divulgado em notas explicativas; o remoto nem isso. Passivo contingente possível nunca entra no balanço.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q69 (Básicos)
+> **Q69 (Básicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "Isso vale tanto para o lado do passivo (provisão × passivo contingente) quanto do ativo: ativo contingente só é reconhecido quando praticamente certo; quando apenas"
+> **Como cobrou:** cálculo — a certa diz: "490.000 negativos e 1.790.000."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q69]]
+
+#### Lançamentos
+
+```
+Constituição          D – Despesa com Provisão / C – Provisão para XYZ
+Reversão (deixa        C – Reversão (receita) / D – Provisão para XYZ
+  de ser provável)
+```
+
+As provisões **devem ser reavaliadas em toda data de balanço**.
+
+> [!warning] Pegadinha de quadro comparativo — comum na FCC
+> Quando a questão dá uma tabela com o valor provisionado num ano e a reestimativa no ano seguinte, a reação **não é revertir a diferença** — é revertida **a provisão inteira** se a probabilidade deixou de ser provável, mesmo que o novo valor estimado seja maior que zero.
+>
+> | Processo | Provisão em T0 | Probabilidade em T1 | Reestimativa em T1 | Ação |
+> | --- | --- | --- | --- | --- |
+> | A1 | 100.000 | Provável | 80.000 | reverte **20.000** (ajusta ao novo valor) |
+> | A2 | 180.000 | **Possível** | 100.000 | reverte os **180.000 inteiros** — não os 100.000 |
+> | A3 | 0 | Possível | 50.000 | nada — possível não registra |
+> | A4 | 0 | Provável | 40.000 | **constitui** 40.000 |
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
+> - FGV, MP-GO 2022 (Analista Contábil) → perda provável de 10.000: **D Despesa operacional / C Provisão para contingências 10.000** (gab. B, p. 66).
+> - FGV, ALE-RO 2026 (Técnico em Contabilidade) → causa ganha: a baixa da provisão tem contrapartida em **reversão da despesa, no resultado**; as erradas mandam para ativo contingente, reserva ou ajuste de avaliação patrimonial (gab. A, p. 35).
+> - FGV, DPE-RO 2025 (Técnico em Contabilidade) → garantia provisionada sem gasto no ano seguinte: **reversão da provisão**, e não ajuste de exercícios anteriores (gab. D, p. 55).
+
+#### Métodos de Mensuração da Provisão (itens 36 a 41)
+
+O valor reconhecido como provisão deve ser a **melhor estimativa** do desembolso exigido para liquidar a obrigação presente na data do balanço:
+
+1. **População grande de itens (Método do Valor Esperado):**
+   - Quando a provisão envolver uma população extensa de itens (ex.: garantias de produtos vendidos ou carteiras de pequenos litígios padronizados), a obrigação é estimada ponderando-se todos os possíveis desfechos pelas suas respectivas probabilidades:
+   $$\text{Valor Esperado} = \sum (\text{Desembolso}_i \times \text{Probabilidade}_i)$$
+   - *Exemplo clássico da garantia (Apêndice CPC 25):* se 75% dos produtos não têm defeito (custo 0), 20% têm defeito menor (custo R$ 1M) e 5% têm defeito maior (custo R$ 4M), a provisão será:
+   $$(75\% \times 0) + (20\% \times 1.000.000) + (5\% \times 4.000.000) = 200.000 + 200.000 = \text{R\$ } 400.000$$
+2. **Obrigação individual única (Método do Desfecho Mais Provável):**
+   - Quando uma única obrigação estiver sendo mensurada (ex.: um grande processo judicial tributário ou ambiental isolado), o desfecho individual **mais provável** é a melhor estimativa do passivo.
+   - *Ajuste:* se outros desfechos possíveis forem predominantemente mais altos ou predominantemente mais baixos que o mais provável, a melhor estimativa pode ser um valor superior ou inferior a ele.
+
+**Desconto a valor presente e despesa financeira (CPC 25, itens 46 e 60).** Quando o efeito é material, a provisão é descontada. A cada período o saldo aumenta pela passagem do tempo, e esse aumento é **despesa financeira**, não despesa com provisão nem custo (PDF 23, p. 42). Na prova: provisão de 620 milhões a valor presente, taxa de 10% a.a.; no primeiro ano, `D Despesa financeira / C Provisão para contingências 62.000.000` (PDF 23, p. 42–45).
+
+> [!quote]- Texto literal: CPC 25, itens 46 e 60 (PDF 23, p. 42)
+> 46. Em virtude do valor do dinheiro no tempo, as provisões relacionadas com saídas de caixa que surgem logo após a data do balanço são mais onerosas do que aquelas em que as saídas de caixa de mesmo valor surgem mais tarde. Em função disso, as provisões são descontadas, quando o efeito é material.
+> 60. Quando for utilizado o desconto a valor presente, o valor contábil da provisão aumenta a cada período para refletir a passagem do tempo. Esse aumento deve ser reconhecido como despesa financeira.
+
+> [!tip]- Lupa: a provisão descontada "cresce" sozinha
+> **A ideia em uma frase:** a provisão a valor presente é como uma dívida que vence lá na frente; a cada ano ela se aproxima do valor cheio, e essa aproximação é juro, logo despesa financeira.
+> **Passo a passo (números do PDF, p. 42–45):** (1) constituição: `D Despesa com provisão / C Provisão 620.000.000` (valor presente); (2) fim do ano 1: 620.000.000 × 10% = 62.000.000, lançado como `D Despesa financeira / C Provisão`; (3) o saldo passa a 682.000.000, base do ano seguinte.
+> **O erro clássico:** a banca oferece 68.200.000 (juro do ano 2 aplicado já no ano 1), débito em custo dos serviços ou despesa operacional, crédito em "passivo financeiro", ou "manter 620 milhões sem efeito no resultado". Todas erradas: é o saldo inicial × taxa, em despesa financeira, contra a própria provisão.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
+> - FGV, TJ-RJ 2026 (Analista Judiciário, Contador) → provisão de 620 milhões a valor presente, 10% a.a.: no 1º ano, **D Despesa financeira / C Provisão para contingências 62 milhões** (gab. A, p. 42 e 44).
+> - FGV, DPE-RS 2023 (Analista, Contabilidade) → 70% sem defeito, 25% menores (100.000) e 5% maiores (300.000): valor esperado de **40.000** (gab. B, p. 59–60).
+> - FGV, BANESTES 2023 (Analista Econômico Financeiro) → de 50 bicicletas, 10 com defeitos maiores (180.000 se todas) e 25 com menores (100.000 se todas): 20% × 180.000 + 50% × 100.000 = **86.000** (gab. B, p. 43).
+> - FGV, Pref. Recife 2014 (Auditor do Tesouro) → 30 celulares, 20% com defeito maior (800 cada) e 40% com menor (300 cada): **8.400**; a forma de recebimento da venda é distração (gab. C, p. 74).
+> - FGV, Pref. Manaus 2021 (Contador) → garantia de dois anos sobre vendas de dez/2020: a despesa com provisão vai toda para **2020**, o ano da venda (gab. A, p. 69).
+> - FGV, ALE-RO 2026 (Técnico em Contabilidade) → política de reembolso a cliente insatisfeito, mas sem saída provável no mês: despesa com provisão **zero** (gab. A, p. 34).
+
+---
+
+#### Reembolso por Terceiros ou Seguradora (itens 53 a 58)
+
+Quando se espera que parte ou a totalidade do desembolso necessário para liquidar uma provisão seja reembolsada por terceiro (ex.: indenização coberta por contrato de seguro):
+
+- **Ativo separado (Regra de Ouro do Balanço):**
+  - O reembolso <mark>deve ser tratado como um ATIVO SEPARADO</mark>. É terminantemente **<mark style="background:rgba(255,0,0,0.25)">vedado deduzir o reembolso diretamente da conta de Provisão no Passivo</mark>** (obediência ao princípio da não compensação do CPC 26).
+  - O reembolso só pode ser registrado no ativo se o seu recebimento for **praticamente certo** (caso a entidade liquide a obrigação).
+- **Teto do reembolso:** o valor do ativo reconhecido para o reembolso **não pode ultrapassar o valor da provisão**.
+- **Apresentação na Demonstração do Resultado (DRE):**
+  - Diferentemente do balanço, <mark>na DRE a despesa com a provisão PODE ser apresentada LÍQUIDA do reembolso</mark>.
+
+> [!tip]- Lupa: Reembolso de Provisão por Seguradora (Ativo Separado × Compensação Líquida na DRE)
+> **A ideia em uma frase:** O seguro a receber por um sinistro provisionado entra no Ativo como conta separada (e só se for praticamente certo); nunca compense no Passivo, mas na DRE é permitido compensar a despesa.
+> **Passo a passo com exemplo:**
+> 1. *Passo 1 (No Passivo):* A empresa causa danos ambientais de R$ 1.000.000 (perda provável). Ela reconhece a **Provisão integral no Passivo**: `D Despesa com Provisão (Resultado) 1.000.000 / C Provisão para Danos Ambientais (Passivo) 1.000.000`.
+> 2. *Passo 2 (No Ativo — se praticamente certo):* A empresa aciona a seguradora, que formalmente confirma a cobertura de R$ 800.000. Como o recebimento é praticamente certo: `D Contas a Receber / Indenizações de Seguros (Ativo) 800.000 / C Receita de Reembolso (Resultado) 800.000`.
+> 3. *Passo 3 (Apresentação comparada):*
+>    - *No Balanço:* Passivo = Provisão de R$ 1.000.000; Ativo = Seguro a Receber de R$ 800.000 (NÃO mostre Passivo líquido de R$ 200.000).
+>    - *Na DRE:* A entidade pode apresentar Despesa Líquida de Provisão de R$ 200.000 (R$ 1.000.000 − R$ 800.000).
+> **Onde todo mundo erra (e como a banca cobra):** A banca afirma: "A empresa deve registrar no Passivo uma Provisão líquida de R$ 200.000 deduzida da indenização da seguradora." **Errado!** O reembolso é um ativo separado; deduzir no balanço viola o item 53 do CPC 25. Além disso, a banca diz que o ativo de seguro pode ser de R$ 1.200.000: errado, o ativo de reembolso é limitado ao valor da provisão reconhecida (R$ 1.000.000).
+
+---
+
+#### Casos Peculiares e Exemplos Oficiais do Apêndice do CPC 25
+
+O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma recorrente pela FCC e FGV:
+
+1. **Garantias de produtos vendidos (Exemplo 1):**
+   - Evento que gera obrigação: a **venda do produto** com garantia contratual ou implícita.
+   - Tratamento: reconhece-se **Provisão para Garantias** no momento da venda pelo método do **Valor Esperado**.
+2. **Grandes Manutenções Periódicas / Vistorias Obrigatórias (Exemplos 11 e 12):**
+   - Casos: revisão trienal obrigatória de aeronaves, reformas quinquenais de revestimento de fornos industriais ou docagem a seco de navios, **<mark style="background:rgba(255,0,0,0.25)">mesmo quando exigidas por lei</mark>**.
+   - ⚠️ **NÃO se constitui provisão!**
+   - *Fundamento:* não há obrigação presente resultante de evento passado, pois a entidade pode evitar o desembolso futuro por suas ações futuras (ex.: vendendo a aeronave ou desativando o forno).
+   - *Tratamento contábil:* o custo estimado dessas revisões é segregado e **depreciado separadamente por componentes** ao longo do intervalo entre revisões (CPC 27). Quando a reforma é realizada, o custo novo é capitalizado no Imobilizado.
+3. **Reestruturação e Fechamento de Unidade (Exemplos 5 e 6 c/c itens 70 a 83):**
+   - *Decisão interna de diretoria (Exemplo 5):* a diretoria decide em reunião fechar uma fábrica, mas antes da data do balanço a decisão **não foi comunicada** aos afetados $\rightarrow$ **NÃO reconhece provisão** (a empresa pode mudar de ideia; não gerou expectativa válida).
+   - *Comunicação formal prévia (Exemplo 6):* plano detalhado aprovado E formalmente comunicado aos empregados/clientes **antes da data do balanço** $\rightarrow$ **Reconhece Provisão para Reestruturação** (gerou obrigação não formalizada).
+   - *Gastos que NÃO entram na provisão de reestruturação (item 81):* custos com treinamento ou remanejamento de pessoal remanescente, investimentos em novos sistemas e despesas de marketing/comercialização (beneficiam o negócio futuro).
+4. **Contratos Onerosos (itens 66 a 69):**
+   - Contrato em que os custos inevitáveis para satisfazer as obrigações excedem os benefícios econômicos esperados.
+   - Tratamento: a obrigação presente **deve ser reconhecida como provisão**.
+   - Mensuração: pelo **menor valor** entre o custo de cumprimento do contrato e qualquer compensação ou penalidade decorrente de seu descumprimento (rescisão).
+   - ⚠️ **Regra de precedência:** antes de constituir a provisão para contrato oneroso, a entidade deve reconhecer qualquer perda por desvalorização (impairment) nos ativos dedicados à execução do contrato.
+5. **Treinamento de Pessoal decorrente de Lei Nova (Exemplo 8):**
+   - Nova legislação exige que os funcionários bancários passem por curso de reciclagem obrigatório.
+   - ⚠️ **NÃO se constitui provisão** na data do balanço se o treinamento ainda não foi realizado. A lei cria a exigência para operações futuras, não decorrendo de evento passado consumado.
+6. **Legislação Ambiental Posterior (Exemplo 2):**
+   - Empresa polui terreno em país sem lei ambiental. Surge projeto de lei que obrigará a descontaminação.
+   - Se a aprovação da lei for **praticamente certa**: reconhece **Provisão**.
+   - Se for apenas **possível**: divulga como **Passivo Contingente**.
+7. **Perdas Operacionais Futuras (item 63):**
+   - ⚠️ **NÃO se reconhecem provisões para perdas operacionais futuras**, pois não satisfazem a definição de passivo nem os critérios de reconhecimento. A expectativa de perdas futuras indica necessidade de teste de recuperabilidade dos ativos (impairment - CPC 01).
+
+8. **Garantia coberta pelo fabricante:** a provisão é do fabricante; o **varejista** que só revende não reconhece provisão para garantia (PDF 23, p. 41).
+9. **Exigência legal ainda não cumprida (Exemplo 6, filtros de fumaça):** a lei exige instalar filtros até certa data; antes disso, não há provisão nem para os filtros nem para multas, porque não houve o evento que gera a obrigação (PDF 23, p. 17–18). Descumprido o prazo e com autuação provável, provisiona-se **a multa**, não o custo do equipamento (questão da SEFIN-RO 2017, PDF 23, p. 72).
+10. **Custo de desmontagem e restauração:** a estimativa (no exemplo, 980) é provisionada e somada ao custo do ativo (10.000 + 980 = 10.980), que se deprecia pela vida útil (10.980 ÷ 25 = 439,20); o dano que ainda vai ocorrer com a operação futura não é provisionado agora (PDF 23, p. 61–62).
+11. **Reestruturação: o que é, o que entra e o ganho esperado.**
+   - Exemplos de reestruturação (item 70): venda ou extinção de linha de negócios; fechamento de locais de negócio num país ou região, ou realocação de atividades entre eles; mudança na estrutura da administração (ex.: eliminar um nível de gerência); reorganização fundamental com efeito material na natureza e no foco das operações (PDF 23, p. 69).
+   - Entra na provisão só o desembolso **direto** que seja, ao mesmo tempo, necessariamente causado pela reestruturação e não associado às atividades em andamento: ex.: indenização dos empregados desligados (PDF 23, p. 24 e 75–76). Ficam fora treinamento ou remanejamento da equipe que fica, marketing e investimento em novos sistemas e redes de distribuição (item 81).
+   - ⚠️ Ganho esperado na venda de ativos **não reduz** a provisão, mesmo que a venda faça parte da reestruturação (itens 51, 52 e 83) (PDF 23, p. 47).
+
+> [!quote]- Texto literal: CPC 25, itens 51, 52, 70, 81 e 83 (PDF 23, p. 47, 63 e 69)
+> 51. Os ganhos da alienação esperada de ativos não devem ser levados em consideração ao mensurar a provisão.
+> 52. Os ganhos na alienação esperada de ativos não devem ser levados em consideração ao mensurar a provisão, mesmo se a alienação esperada estiver intimamente ligada ao evento que dá origem à provisão. Em vez disso, a entidade deve reconhecer ganhos nas alienações esperadas de ativos no momento determinado pelo Pronunciamento Técnico que trata dos respectivos ativos.
+> 70. Exemplos de eventos que podem se enquadrar na definição de reestruturação são:
+> (a) venda ou extinção de linha de negócios;
+> (b) fechamento de locais de negócios de um país ou região ou a realocação das atividades de negócios de um país ou região para outro;
+> (c) mudanças na estrutura da administração, por exemplo, eliminação de um nível de gerência; e
+> (d) reorganizações fundamentais que tenham efeito material na natureza e no foco das operações da entidade.
+> 81. A provisão para reestruturação não inclui custos como:
+> (a) novo treinamento ou remanejamento da equipe permanente;
+> (b) marketing; ou
+> (c) investimento em novos sistemas e redes de distribuição.
+> 83. Conforme exigido pelo item 51, os ganhos na alienação esperada de ativos não devem ser levados em consideração ao mensurar uma provisão para reestruturação, mesmo que a venda de ativos seja vista como parte da reestruturação.
+
+> [!quote]- Texto do PDF (paráfrase do item 80, sem o texto da norma): o que entra na provisão de reestruturação (PDF 23, p. 24 e 75)
+> A provisão para reestruturação deve incluir somente os desembolsos diretos decorrentes da reestruturação, que simultaneamente sejam:
+> a) necessariamente ocasionados pela reestruturação; e
+> b) não associados às atividades em andamento da entidade.
+
+> [!quote]- Texto literal: CPC 25, Apêndice, Exemplo 6 (filtros de fumaça), letra (a) (PDF 23, p. 17–18)
+> De acordo com a nova legislação, a entidade é requerida a instalar filtros de fumaça nas suas fábricas até 30 de junho de 20X1. A entidade não fez a instalação dos filtros de fumaça.
+> (a) Em 31 de dezembro de 20X0, na data do balanço.
+> Há obrigação presente como resultado de evento passado que gera obrigação?
+> Não há obrigação porque não há o evento que gera a obrigação mesmo para os custos de instalação dos filtros de fumaça ou para as multas de acordo com a nova legislação.
+> Conclusão: Nenhuma provisão é reconhecida para os custos de instalação dos filtros de fumaça.
+
+> [!warning]- Pendência de fonte
+> O PDF só traz a letra (a) do Exemplo 6. A provisão para a multa depois do prazo vem da questão da SEFIN-RO 2017 e do comentário do professor (p. 72); conferir a letra (b) no texto oficial do CPC 25.
+
+> [!quote]- Resumo (sem conferência literal): CPC 25, itens 10, 14, 27 e 29 (Definições, Reconhecimento e Solidariedade)
+> "10. Provisão é um passivo de prazo ou de valor incertos.
+> Passivo contingente é:
+> (a) uma obrigação possível que resulta de eventos passados e cuja existência será confirmada apenas pela ocorrência ou não de um ou mais eventos futuros incertos não totalmente sob controle da entidade; ou
+> (b) uma obrigação presente que resulta de eventos passados, mas que não é reconhecida porque:
+> (i) não é provável que uma saída de recursos que incorporam benefícios econômicos seja exigida para liquidar a obrigação; ou
+> (ii) o valor da obrigação não pode ser mensurado com suficiente confiabilidade.
+> 14. Uma provisão deve ser reconhecida quando:
+> (a) a entidade tem uma obrigação presente (legal ou não formalizada) como resultado de evento passado;
+> (b) seja provável que será necessária uma saída de recursos que incorporam benefícios econômicos para liquidar a obrigação; e
+> (c) possa ser feita uma estimativa confiável do valor da obrigação. Se essas condições não forem satisfeitas, nenhuma provisão deve ser reconhecida.
+> 27. A entidade não deve reconhecer um passivo contingente. Um passivo contingente é divulgado (...) a menos que seja remota a possibilidade de uma saída de recursos.
+> 29. Quando a entidade for conjunta e solidariamente responsável por uma obrigação, a parte da obrigação que se espera que seja liquidada pelas outras partes é tratada como um passivo contingente. A entidade reconhece a provisão para a parte da obrigação para a qual é provável uma saída de recursos que incorporam benefícios econômicos, a não ser nas circunstâncias extremamente raras em que nenhuma estimativa suficientemente confiável possa ser feita."
+
+> [!quote]- Resumo (sem conferência literal): CPC 25, itens 36, 40 e 53-54 (Mensuração e Reembolso)
+> "36. O valor reconhecido como provisão deve ser a melhor estimativa do desembolso exigido para liquidar a obrigação presente na data do balanço.
+> 40. Quando a provisão que estiver sendo mensurada envolver uma grande população de itens, a obrigação é estimada ponderando-se todos os possíveis desfechos pelas suas probabilidades associadas. O nome para esse método estatístico de estimativa é 'valor esperado'.
+> 53. Quando se espera que algum ou todos os desembolsos necessários para liquidar uma provisão sejam reembolsados por outra parte, o reembolso deve ser reconhecido quando, e somente quando, for praticamente certo que o reembolso será recebido se a entidade liquidar a obrigação. O reembolso deve ser tratado como ativo separado. O valor reconhecido para o reembolso não deve ultrapassar o valor da provisão.
+> 54. Na demonstração do resultado, a despesa relativa à provisão <mark style="background:rgba(255,0,0,0.25)">pode ser apresentada líquida do valor reconhecido do reembolso</mark>."
+
+> [!quote]- Resumo (sem conferência literal): CPC 25, Apêndice C (Exemplos 1, 6, 11 e 12 — Garantias, Reestruturação e Manutenção)
+> "Exemplo 1: Garantias. O evento que gera a obrigação é a venda do produto com a garantia, o que dá origem a uma obrigação legal. Saída de recursos: provável para as garantias como um todo. Conclusão: a provisão é reconhecida pela melhor estimativa dos custos de conserto (...).
+> Exemplo 6: Fechamento de Divisão - Comunicação antes do Balanço. Um plano detalhado para o fechamento foi aprovado pelo conselho; cartas foram enviadas aos clientes e comunicações sobre demissões enviadas ao pessoal. O evento que gera a obrigação é a comunicação aos clientes e empregados (...). Conclusão: uma provisão é reconhecida em 31 de dezembro pela melhor estimativa dos custos de fechamento.
+> Exemplo 11: Custo de Reforma - Sem Requisito Legal. Na data do balanço, não há obrigação de substituir o revestimento existente independentemente das ações futuras da companhia (...). Ao invés de uma provisão ser reconhecida, a depreciação do revestimento leva em consideração o seu consumo (...).
+> Exemplo 12: Custo de Reforma - Com Requisito Legal. Uma companhia aérea é requerida por lei a vistoriar as suas aeronaves a cada três anos. Não há obrigação presente. Nenhuma provisão é reconhecida. Mesmo o requisito legal (...) não torna os custos de vistoria um passivo, porque nenhuma obrigação existe para vistoriar a aeronave independentemente das ações futuras da entidade (...)."
+
+> [!tip]- Lupa: As 4 Pegadinhas Clássicas do CPC 25 (Reforma de Aeronave, Treinamento, Reestruturação e Garantia)
+> **A ideia em uma frase:** Só existe provisão se houver evento passado que gere obrigação presente inescapável; se o gasto futuro puder ser evitado vendendo o bem ou cancelando a decisão interna, **não há provisão**.
+> **Passo a passo com exemplo:**
+> 1. *Pegadinha 1 (Revisão Periódica Legal de Aeronaves/Fornos):* A lei exige vistoria de aviões a cada 3 anos a um custo de R$ 3.000.000. A empresa deve provisionar R$ 1.000.000 por ano? **NÃO!** A empresa não tem obrigação no balanço porque pode vender a aeronave antes do terceiro ano. O tratamento é a **depreciação por componentes** separada (CPC 27).
+> 2. *Pegadinha 2 (Treinamento Obrigatório de Empregados):* Banco obrigado por nova norma do BACEN a treinar todos os gerentes no ano seguinte. Provisiona no balanço atual? **NÃO!** O treinamento ainda não ocorreu e beneficia o período futuro; não há evento passado.
+> 3. *Pegadinha 3 (Reestruturação em Reunião de Diretoria):* A diretoria aprovou em ata em 15/12 o fechamento de uma fábrica, mas guardou segredo e não avisou ninguém até janeiro. Provisiona em 31/12? **NÃO!** Mera decisão interna não comunicada não cria expectativa válida em terceiros; a empresa poderia revogar a decisão. Só provisiona se houver comunicação aos clientes/empregados ou execução iniciada antes de 31/12.
+> 4. *Pegadinha 4 (Garantias a Clientes):* Loja vende 10.000 computadores com garantia de 1 ano. Individualmente, é incerto qual computador falhará. Provisiona? **SIM!** Pelo método do **Valor Esperado**, considera-se a população como um todo; o evento passado foi a venda.
+> **Onde todo mundo erra (e como a banca cobra):** A FCC coloca uma questão com 4 itens perguntando quais eventos exigem reconhecimento de provisão. As opções trazem: (I) revisão obrigatória de aeronave por lei; (II) treinamento de funcionários por nova norma fiscal; (III) reestruturação decidida internamente sem comunicação; (IV) garantia de produtos vendidos. O candidato desavisado marca que todas exigem provisão por haver "lei" ou "decisão". **Gabarito FCC: Apenas o item IV (Garantias) é provisão!** Os itens I, II e III NÃO geram provisão.
+
+> [!info]- Ponte
+> - [[#- Imobilizado (CPC 27);|Imobilizado (CPC 27)]]: depreciação de componentes significativos que substitui provisões em reformas periódicas de navios e aviões.
+> - [[#- Demonstração do Resultado do Exercício;|DRE]]: compensação líquida autorizada entre a despesa de provisão e a receita de reembolso de seguros.
+> - [[#- Redução ao Valor Recuperável (CPC 01);|Impairment (CPC 01)]]: aplicação prioritária de desvalorização de ativos antes do reconhecimento de provisão para contratos onerosos e perdas operacionais futuras.
+> - [[#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]]: regra cogente da não compensação de contas patrimoniais (ativo de reembolso separado do passivo).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
+> - FGV, ALE-RO 2026 (Consultor Legislativo) → garantia coberta pelo fabricante, do ponto de vista do varejista: **não há provisão** (gab. E, p. 41).
+> - FGV, SEFIN-RO 2017 (Técnico Tributário) → troca de máquinas exigida por lei não feita, multa anual de 100.000 e autuação muito provável: provisão de **100.000** (a multa), não o valor das máquinas (gab. B, p. 72).
+> - FGV, TJ-TO 2022 (Contador) → treinamento exigido por mudança tributária, ainda não realizado: **nenhuma provisão** (Exemplo 7 do apêndice no PDF) (gab. E, p. 71).
+> - FGV, Pref. Rio 2023 (Fiscal de Rendas) → usina: provisão de desmontagem de **980**; a depreciação é 439,20 (10.980 ÷ 25), e o dano contínuo futuro não se provisiona agora (gab. D, p. 61–62).
+> - FGV, Pref. Rio 2023 (Analista de Planejamento e Orçamento) → depois do impairment da frota, o contrato oneroso de 20 milhões vira **provisão no passivo** (gab. C, p. 60).
+> - FGV, DPE-RO 2025 (Técnico em Contabilidade) → extinção de linha de negócios, mudança na estrutura da administração e fechamento de locais numa região: **todos** são exemplos de reestruturação (gab. E, p. 56).
+> - FGV, MP-SC 2022 (Analista em Contabilidade) → não é reestruturação: **intenção de venda** de unidade operacional (gab. C, p. 69).
+> - FGV, ALBA 2014 (Técnico Superior) → entra na provisão de reestruturação a **indenização dos empregados desligados**; remanejamento, novos sistemas, treinamento e marketing ficam fora (gab. B, p. 76).
+> - FGV, TCE-BA 2023 (Auditor de Controle Externo) → plano detalhado e comunicado em dezembro: dos 675 mil estimados, só **300.000** entram na provisão (gab. C, p. 63–64).
+> - FGV, DPE-RO 2015 (Analista Contábil) → plano com fechamento de unidades deficitárias, demissão de executivos, prédio novo e fim do aluguel: provisiona **só a demissão** (gab. C, p. 75).
+> - FGV, ALE-AM 2025 (Contador) → provisão de reestruturação de 50.000 e lucro esperado de 30.000 na venda de ativos: **mantém 50.000** (gab. A, p. 47).
+> - FGV, Pref. Cuiabá 2014 (Auditor Fiscal) → encerramento de unidade decidido em dezembro e mantido em sigilo (só diretores e contador sabiam): **não contabilizar a provisão**, porque não há expectativa válida criada nos afetados (gab. E, PDF 23 p. 24).
+
+#### Provisão para contingência × Reserva de contingência
+
+<mark style="background:#fff88f">Nomes parecidos, fato gerador oposto.</mark>
+
+| | Fato gerador | Lançamento |
+| --- | --- | --- |
+| **Provisão** para contingência | **PASSADO** — já ocorreu | `C Provisão para Contingência (passivo) / D Despesa com Provisão (adição no LALUR)` |
+| **Reserva** de contingência | **FUTURO** — perda ainda não ocorreu, só é provável | `C Reserva de Contingência — destinação do lucro (exclusão no LALUR) / D Lucros Acumulados` |
+
+(https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4724?indice=1&materia=)
+
+
 
 ## - Tributos sobre Lucro (CPC 32); e
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 3]
@@ -5270,358 +5976,6 @@ Nível P2: em que ordem o resultado é reduzido até o lucro líquido e quem abs
 - [ ] status [dom:: 2] [peso:: 3]
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4737?indice=1&materia=4726)
 
-## - Operações com Receitas e Despesas Antecipadas
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4706?indice=1&materia=)
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q2 (gab. B · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Lucro de janeiro com PECLD, depreciação e aluguel; a certa é "(B) R$22.417."
-> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q2]]
-    
-## - Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)
-- [ ] status [dom:: 3] [peso:: 3] [prova:: 3]
-
-**A ideia em uma frase:** provisão é <mark style="background:#fff88f">passivo de prazo ou valor incertos</mark>, e só se registra quando as três condições aparecem juntas.
-
-**<mark class="prova" style="background:rgba(0,170,170,0.28)">Passivo de prazo ou valor incertos</mark>.** <mark class="prova" style="background:rgba(0,170,170,0.28)">Três condições, todas exigidas ao mesmo tempo, para registrar uma **provisão**</mark>:
-
-1. **Obrigação presente**, derivada de evento **passado** — legal (contrato ou lei) ou **não formalizada** (práticas passadas, políticas publicadas, declaração de responsabilidade que criam expectativa válida de que a empresa cumprirá);
-2. **Provável** (>50%) que haverá saída de recursos;
-3. **Estimativa confiável** do valor.
-
-<mark style="background:#fff88f">Roteiro de identificação:</mark> houve evento passado? Ele gerou obrigação presente (venda → garantia; acidente de trabalho → processo)? O prazo ou valor são incertos? Dá para estimar com confiabilidade? **Sim para tudo → registra provisão.**
-
-Se o efeito do valor do dinheiro no tempo for material, a provisão é o **valor presente** dos desembolsos. Se não for possível estimar com confiança, **não se constitui** — só se **divulga** em Notas Explicativas.
-
-**Provisão × contas a pagar e apropriações por competência (CPC 25, itens 7, 11 e 18).** O CPC 25 só trata do passivo de prazo ou valor incertos: a "provisão" redutora de ativo (depreciação, impairment, créditos de liquidação duvidosa) fica fora dele (item 7). Serviço já recebido e a pagar é **conta a pagar** ou apropriação por competência, não provisão, porque a incerteza é muito menor (item 11). E nenhuma provisão se reconhece para gasto de operar no futuro (item 18) (PDF 23, p. 50–51 e 77).
-
-**Responsabilidade conjunta e solidária (CPC 25, item 29):**
-- Quando a entidade for responsável conjunta e solidariamente por uma obrigação com terceiros (ex.: coobrigada em dívida ou ré conjunta em processo):
-  - A parte da obrigação que se **espera seja liquidada por terceiros** é tratada como **passivo contingente** (não se registra no balanço; apenas se divulga em Notas Explicativas).
-  - A entidade reconhece a **provisão apenas para a parcela da obrigação que lhe cabe**, salvo se houver evidência consistente de que os outros coobrigados não honrarão sua quota-parte (hipótese em que a entidade provisiona o total).
-
-> [!quote]- Texto literal: CPC 25, itens 7, 11 e 18 (PDF 23, p. 50–51 e 77)
-> 7. Este pronunciamento define provisão como passivo de prazo ou valor incertos. Em alguns países o termo "provisão" é também usado no contexto de itens tais como depreciação, redução ao valor recuperável de ativos e créditos de liquidação duvidosa: estes são ajustes dos valores contábeis de ativos e não são tratados neste Pronunciamento Técnico.
-> 11. As provisões podem ser distintas de outros passivos tais como contas a pagar e passivos derivados de apropriações por competência (accruals) porque há incerteza sobre o prazo ou o valor do desembolso futuro necessário para a sua liquidação. Por contraste:
-> (a) as contas a pagar são passivos a pagar por conta de bens ou serviços fornecidos ou recebidos e que tenham sido faturados ou formalmente acordados com o fornecedor
-> (b) os passivos derivados de apropriações por competência (accruals) são passivos a pagar por bens ou serviços fornecidos ou recebidos, mas que não tenham sido pagos, faturados ou formalmente acordados com o fornecedor, incluindo valores devidos a empregados (por exemplo, valores relacionados com pagamento de férias). Embora algumas vezes seja necessário estimar o valor ou prazo desses passivos, a incerteza é geralmente muito menor do que nas provisões. Os passivos derivados de apropriação por competência (accruals) são frequentemente divulgados como parte das contas a pagar, enquanto as provisões são divulgadas separadamente.
-> 18. As demonstrações contábeis tratam da posição financeira da entidade no fim do seu período de divulgação e não da sua possível posição no futuro. Por isso, nenhuma provisão é reconhecida para despesas que necessitam ser incorridas para operar no futuro. Os únicos passivos reconhecidos no balanço da entidade são os que já existem na data do balanço.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
-> - FGV, AGENERSA 2023 (Assistente Técnico de Regulação) e SEFAZ-AM 2022 (Assistente Administrativo) → provisões têm **prazo ou valor incertos**; as erradas dizem que derivam de eventos futuros, que são redutoras do ativo ou que só se divulgam (gab. A, p. 58; gab. A, p. 77).
-> - FGV, ALE-RO 2026 (Analista Legislativo) → das três condições, só "estimativa confiável" está certa; saída **possível** não basta e o prazo de extinção não é requisito (gab. A, p. 38).
-> - FGV, Pref. Manaus 2021 (Contador) → não é provisão do CPC 25: a **PCLD** (gab. C, p. 70).
-> - FGV, TRT-24 2025 (Analista Judiciário, Contabilidade) → treinamento já feito e a pagar é conta a pagar, e treinamento programado para o ano seguinte não gera provisão: saldo de "Provisão para Treinamento" **zero** (gab. A, p. 50–51).
-> - FGV, TJ-GO 2014 (Contador) → perda provável desde 2013 exige provisão (passivo não circulante) já em **2013**; a esperança de ganhar uma licitação para pagar não muda nada (gab. E, p. 72).
-> - FGV, Nittrans 2025 (Contador) → perda provável de 200.000, com 20% de responsabilidade da companhia aérea: provisão de **40.000** (gab. B, p. 48).
-> - FGV, SEFAZ-BA 2022 (Agente de Tributos) → responsabilidade conjunta e solidária, metade para cada: **provisão de 20.000, apenas** (gab. E, p. 66).
-> - FGV, SEFAZ-PR 2025 (Auditor Fiscal) → garantia solidária loja 40% × fornecedor 60% sobre valor esperado de 24.000: **provisão de 9.600 e passivo contingente de 14.400** (gab. C, p. 52).
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q77 (gab. A · preliminar) e FCC 2026 · SEFAZ-GO (Básicos) · Q71 (gab. D · preliminar)
-> **Trecho usado:** "Passivo de prazo ou valor incertos. Três condições, todas exigidas ao mesmo tempo, para registrar uma provisão:"
-> **Q77 (ISS Manaus, 2026) — como cobrou:** conceito — quatro contas chamadas "provisão"; a certa é "(A) III e IV"; I (férias) e II (PCLD) não são provisões do CPC 25
-> **Como cobrou:** cálculo — quatro processos, dois prováveis e dois possíveis; a certa é "(D) um ganho de 480.000 e um saldo de 1.920.000" (só perda provável gera provisão; a redução é reversão)
-> **Lastro:** Q77: PDF p. 22 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q77]] · PDF p. 18 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q71]]
-
-> [!tip]- Lupa de prova: - Provisões, Passivos e Ativos Contingentes
-> **O padrão:** o enunciado traz provisão anterior e a nova probabilidade de cada processo; é preciso comparar o saldo final com o inicial. (3 provas já absorvidas na mesma regra)
-> **A armadilha:** (A) e (B) usam o saldo de 2.940.000, que soma processos possíveis.
-> **Como resolver:** só perda provável vira provisão (possível só se divulga); o resultado é a diferença entre o saldo final e o inicial, e a redução é ganho por reversão.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q126 e Q128 (gab. E e D · preliminar)
-> **Trecho usado:** "Três condições, todas exigidas ao mesmo tempo, para registrar uma provisão"
-> **Q126 — como cobrou:** conceito — obrigação presente de evento passado, saída de recursos provável e estimativa confiável; a certa é "(E) reconhecer uma provisão." e as erradas trocam por "(B) classificar automaticamente como passivo contingente" e "(C) não reconhecer qualquer valor, apenas divulgar em notas explicativas".
-> **Q128 — como cobrou:** literalidade — o item I ("Uma provisão corresponde a um passivo de prazo ou valor incertos") repete a definição que abre esta seção; o item III é tratado no callout e na lupa de [[#Provisão × passivo contingente × ativo contingente]]. A certa é "(D) I e II, apenas."
-> **Lastro:** Q126: PDF p. 16 · Q126 · Q128: PDF p. 16 · Q128
-
-#### Provisão × passivo contingente × ativo contingente
-
-**A ideia em uma frase:** no passivo, o <mark style="background:#fff88f">provável</mark> se registra e o possível só se divulga; no ativo a régua é mais alta, e só o praticamente certo se registra.
-
-<mark class="prova" style="background:rgba(0,170,170,0.28)">A única variável que muda entre as três é a **probabilidade**</mark>:
-
-| Probabilidade | Registro contábil | Notas explicativas |
-| --- | --- | --- |
-| **Provável** (>50%) | **SIM** | SIM |
-| **Possível** | NÃO | SIM |
-| **Remota** | NÃO | NÃO |
-
-Isso vale tanto para o lado do **passivo** (provisão × passivo contingente) quanto do **ativo**: ativo contingente só é **reconhecido** quando **praticamente certo**; quando apenas **provável**, só se divulga; possível/remoto nem isso.
-
-⚠️ Ativo contingente **nunca** se registra pelo simples fato de ser "provável" — o reconhecimento exige um grau acima: **praticamente certo**. É a assimetria clássica entre ativo e passivo contingente.
-
-**Ativo contingente provável: o que se divulga (CPC 25, itens 35 e 89).** Os ativos contingentes são reavaliados periodicamente; se a entrada ficar praticamente certa, o ativo e o ganho são reconhecidos no período da mudança. Quando a entrada é provável, a nota explicativa traz **breve descrição da natureza** e, quando praticável, estimativa dos efeitos financeiros (PDF 23, p. 33 e 36). Decisão favorável sem mais recurso é o caso de entrada **praticamente certa** (PDF 23, p. 75).
-
-> [!quote]- Texto literal: CPC 25, itens 35 e 89 (PDF 23, p. 21 e 33)
-> 35. Os ativos contingentes são avaliados periodicamente para garantir que os desenvolvimentos sejam apropriadamente refletidos nas demonstrações contábeis. Se for praticamente certo que ocorrerá uma entrada de benefícios econômicos, o ativo e o correspondente ganho são reconhecidos nas demonstrações contábeis do período em que ocorrer a mudança de estimativa. Se a entrada de benefícios econômicos se tornar provável, a entidade divulga o ativo contingente.
-> 89. Quando for provável a entrada de benefícios econômicos, a entidade deve divulgar breve descrição da natureza dos ativos contingentes na data do balanço e, quando praticável, uma estimativa dos seus efeitos financeiros, mensurada usando os princípios estabelecidos para as provisões nos itens 36 a 52.
-
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q30 (gab. D · oficial, definitivo)
-> **Trecho usado:** "Isso vale tanto para o lado do passivo (provisão × passivo contingente) quanto do ativo: ativo contingente só é reconhecido quando praticamente certo; quando apenas…"
-> **Como cobrou:** Provisão indedutível (CPC 25) + IR/CSLL corrente (CPC 32) — Abater o Ativo Fiscal Diferido (R$ 5.100) do passivo tributário (daria R$ 23.500 — alternativa B!) ou incluir a causa possível (daria R$ 38.600 — alternativa E!); a certa é "(D) R$ 28.600."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q30]]
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
-> - FGV, ALE-RO 2026 (Analista Legislativo) → ganho judicial provável: não reconhece; divulga **breve descrição da natureza do ativo contingente** (item 89). A alternativa "detalhes sobre a transação e os ganhos" é a armadilha (gab. E, p. 33).
-> - FGV, Pref. São José dos Campos 2024 (Auditor Tributário) → ativos contingentes **são avaliados periodicamente**; as erradas dizem que vêm de eventos futuros, de evento planejado, ou que o provável se reconhece (gab. E, p. 36).
-> - FGV, BANESTES 2023 (Analista Econômico Financeiro) → ativo contingente não é reconhecido porque **pode nunca ser realizado**, e não porque o valor não é estimável (gab. E, p. 39).
-> - FGV, DPE-RO 2025 (Analista Contábil) → ativo contingente registrado no ARLP pelo valor estimado: errado, **não deve ser reconhecido** (gab. A, p. 54).
-> - FGV, MPU 2025 (Perito em Contabilidade) → crédito judicial provável, ainda com recurso: **divulga** com a melhor estimativa de 6 milhões, sem reconhecer (gab. B, p. 49).
-> - FGV, SUDENE 2013 (Contador) → decisão favorável sem mais recurso: entrada **praticamente certa** (gab. D, p. 75).
-> - FGV, Nittrans 2025 (Contador) → ativos e passivos contingentes divulgados e não reconhecidos: entrada **provável** e saída **possível** (gab. D, p. 45).
-> - FGV, AMAZUL 2026 (Técnico em Contabilidade) → saída remota: **nem reconhece, nem divulga** (gab. E, p. 37).
-> - FGV, DPE-RO 2025 (Analista Contábil) → três causas, possível 10.000, provável 12.000 e remota 15.000: provisão de **12.000** (gab. B, p. 53).
-> - FGV, Pref. Recife 2014 (Analista de Controle Interno) → perda possível, mesmo com depósito judicial: **não provisiona e divulga** (gab. A, p. 73).
-> - FGV, PC-AM 2021 (Perito Criminal) e TJDFT 2022 (Analista Judiciário) → perda provável sem estimativa confiável: **passivo contingente** (divulga) (gab. A, p. 64; gab. D, p. 68).
-> - FGV, CGM Rio 2023 (Contador) → ação remota sem divulgação, ação provável provisionada pela melhor estimativa (**30 milhões**, não os 50 pedidos) e obrigação não formalizada sem estimativa confiável divulgada (gab. D, p. 57).
-> - FGV, PGM Niterói 2023 (Analista Contábil) → montante a divulgar soma possível (100.000 e 200.000), provável sem confiabilidade (300.000) e provável reconhecida (28.000): **628.000**; o remoto fica fora (gab. D, p. 58–60).
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q72 (gab. B · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q69 (gab. C · preliminar)
-> **Trecho usado:** "A única variável que muda entre as três é a probabilidade:"
-> **Como cobrou:** conceito — a certa é "(B) III e IV" (provisão se reconhece com perda provável; ativo contingente não se reconhece); a I manda reconhecer todo ativo contingente e a II, todo passivo contingente
-> **Como cobrou:** conceito — provável, mas sem estimativa confiável; a certa é «(C) não deve reconhecer uma provisão … mas deve divulgar … como passivo contingente»
-> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q72]] · PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q69]]
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q65 (gab. B · preliminar)
-> **Trecho usado:** "Provável (>50%) | SIM | SIM"
-> **Como cobrou:** cálculo — quatro processos com probabilidades provável e possível entre 2024 e 2025; a certa é "(B) Resultado positivo de 2.400.000 e um saldo de 9.600.000"
-> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q65]]
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q128 (gab. D · preliminar)
-> **Trecho usado:** "A única variável que muda entre as três é a probabilidade"
-> **Como cobrou:** literalidade — item III: "Todo passivo contingente deve ser reconhecido no balanço patrimonial pelo seu valor máximo estimado." (falso: passivo contingente possível só se divulga, como diz a tabela acima); o item I repete a definição de provisão ("passivo de prazo ou valor incertos") e o II descreve passivo contingente ("obrigação possível, cuja existência será confirmada apenas pela ocorrência ou não de eventos futuros incertos"). A certa é "(D) I e II, apenas."
-> **Lastro:** PDF p. 16 · Q128
-
-> [!tip]- Lupa de prova: passivo contingente: divulgar ou reconhecer
-> **O padrão:** a prova dá três afirmações sobre provisão e passivo contingente; a certa junta a definição de provisão (passivo de prazo ou valor incertos) e a de passivo contingente (obrigação possível, confirmada só por eventos futuros incertos, definição que a nota ainda não traz), e o item errado troca o que se faz com o passivo contingente. (padrão de 1 prova, não confirmado)
-> **A armadilha:** item III: "Todo passivo contingente deve ser reconhecido no balanço patrimonial pelo seu valor máximo estimado." — troca "divulgar" por "reconhecer" e põe "todo" e "valor máximo" onde a regra depende da probabilidade.
-> **Como resolver:** use a tabela de probabilidade da nota: só o provável tem registro contábil; o possível não se registra e é divulgado em notas explicativas; o remoto nem isso. Passivo contingente possível nunca entra no balanço.
-
-> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q69 (Básicos)
-> **Q69 (Básicos, gab. E · oficial, definitivo)**
-> **Trecho usado:** "Isso vale tanto para o lado do passivo (provisão × passivo contingente) quanto do ativo: ativo contingente só é reconhecido quando praticamente certo; quando apenas"
-> **Como cobrou:** cálculo — a certa diz: "490.000 negativos e 1.790.000."
-> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q69]]
-
-#### Lançamentos
-
-```
-Constituição          D – Despesa com Provisão / C – Provisão para XYZ
-Reversão (deixa        C – Reversão (receita) / D – Provisão para XYZ
-  de ser provável)
-```
-
-As provisões **devem ser reavaliadas em toda data de balanço**.
-
-> [!warning] Pegadinha de quadro comparativo — comum na FCC
-> Quando a questão dá uma tabela com o valor provisionado num ano e a reestimativa no ano seguinte, a reação **não é revertir a diferença** — é revertida **a provisão inteira** se a probabilidade deixou de ser provável, mesmo que o novo valor estimado seja maior que zero.
->
-> | Processo | Provisão em T0 | Probabilidade em T1 | Reestimativa em T1 | Ação |
-> | --- | --- | --- | --- | --- |
-> | A1 | 100.000 | Provável | 80.000 | reverte **20.000** (ajusta ao novo valor) |
-> | A2 | 180.000 | **Possível** | 100.000 | reverte os **180.000 inteiros** — não os 100.000 |
-> | A3 | 0 | Possível | 50.000 | nada — possível não registra |
-> | A4 | 0 | Provável | 40.000 | **constitui** 40.000 |
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
-> - FGV, MP-GO 2022 (Analista Contábil) → perda provável de 10.000: **D Despesa operacional / C Provisão para contingências 10.000** (gab. B, p. 66).
-> - FGV, ALE-RO 2026 (Técnico em Contabilidade) → causa ganha: a baixa da provisão tem contrapartida em **reversão da despesa, no resultado**; as erradas mandam para ativo contingente, reserva ou ajuste de avaliação patrimonial (gab. A, p. 35).
-> - FGV, DPE-RO 2025 (Técnico em Contabilidade) → garantia provisionada sem gasto no ano seguinte: **reversão da provisão**, e não ajuste de exercícios anteriores (gab. D, p. 55).
-
-#### Métodos de Mensuração da Provisão (itens 36 a 41)
-
-O valor reconhecido como provisão deve ser a **melhor estimativa** do desembolso exigido para liquidar a obrigação presente na data do balanço:
-
-1. **População grande de itens (Método do Valor Esperado):**
-   - Quando a provisão envolver uma população extensa de itens (ex.: garantias de produtos vendidos ou carteiras de pequenos litígios padronizados), a obrigação é estimada ponderando-se todos os possíveis desfechos pelas suas respectivas probabilidades:
-   $$\text{Valor Esperado} = \sum (\text{Desembolso}_i \times \text{Probabilidade}_i)$$
-   - *Exemplo clássico da garantia (Apêndice CPC 25):* se 75% dos produtos não têm defeito (custo 0), 20% têm defeito menor (custo R$ 1M) e 5% têm defeito maior (custo R$ 4M), a provisão será:
-   $$(75\% \times 0) + (20\% \times 1.000.000) + (5\% \times 4.000.000) = 200.000 + 200.000 = \text{R\$ } 400.000$$
-2. **Obrigação individual única (Método do Desfecho Mais Provável):**
-   - Quando uma única obrigação estiver sendo mensurada (ex.: um grande processo judicial tributário ou ambiental isolado), o desfecho individual **mais provável** é a melhor estimativa do passivo.
-   - *Ajuste:* se outros desfechos possíveis forem predominantemente mais altos ou predominantemente mais baixos que o mais provável, a melhor estimativa pode ser um valor superior ou inferior a ele.
-
-**Desconto a valor presente e despesa financeira (CPC 25, itens 46 e 60).** Quando o efeito é material, a provisão é descontada. A cada período o saldo aumenta pela passagem do tempo, e esse aumento é **despesa financeira**, não despesa com provisão nem custo (PDF 23, p. 42). Na prova: provisão de 620 milhões a valor presente, taxa de 10% a.a.; no primeiro ano, `D Despesa financeira / C Provisão para contingências 62.000.000` (PDF 23, p. 42–45).
-
-> [!quote]- Texto literal: CPC 25, itens 46 e 60 (PDF 23, p. 42)
-> 46. Em virtude do valor do dinheiro no tempo, as provisões relacionadas com saídas de caixa que surgem logo após a data do balanço são mais onerosas do que aquelas em que as saídas de caixa de mesmo valor surgem mais tarde. Em função disso, as provisões são descontadas, quando o efeito é material.
-> 60. Quando for utilizado o desconto a valor presente, o valor contábil da provisão aumenta a cada período para refletir a passagem do tempo. Esse aumento deve ser reconhecido como despesa financeira.
-
-> [!tip]- Lupa: a provisão descontada "cresce" sozinha
-> **A ideia em uma frase:** a provisão a valor presente é como uma dívida que vence lá na frente; a cada ano ela se aproxima do valor cheio, e essa aproximação é juro, logo despesa financeira.
-> **Passo a passo (números do PDF, p. 42–45):** (1) constituição: `D Despesa com provisão / C Provisão 620.000.000` (valor presente); (2) fim do ano 1: 620.000.000 × 10% = 62.000.000, lançado como `D Despesa financeira / C Provisão`; (3) o saldo passa a 682.000.000, base do ano seguinte.
-> **O erro clássico:** a banca oferece 68.200.000 (juro do ano 2 aplicado já no ano 1), débito em custo dos serviços ou despesa operacional, crédito em "passivo financeiro", ou "manter 620 milhões sem efeito no resultado". Todas erradas: é o saldo inicial × taxa, em despesa financeira, contra a própria provisão.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
-> - FGV, TJ-RJ 2026 (Analista Judiciário, Contador) → provisão de 620 milhões a valor presente, 10% a.a.: no 1º ano, **D Despesa financeira / C Provisão para contingências 62 milhões** (gab. A, p. 42 e 44).
-> - FGV, DPE-RS 2023 (Analista, Contabilidade) → 70% sem defeito, 25% menores (100.000) e 5% maiores (300.000): valor esperado de **40.000** (gab. B, p. 59–60).
-> - FGV, BANESTES 2023 (Analista Econômico Financeiro) → de 50 bicicletas, 10 com defeitos maiores (180.000 se todas) e 25 com menores (100.000 se todas): 20% × 180.000 + 50% × 100.000 = **86.000** (gab. B, p. 43).
-> - FGV, Pref. Recife 2014 (Auditor do Tesouro) → 30 celulares, 20% com defeito maior (800 cada) e 40% com menor (300 cada): **8.400**; a forma de recebimento da venda é distração (gab. C, p. 74).
-> - FGV, Pref. Manaus 2021 (Contador) → garantia de dois anos sobre vendas de dez/2020: a despesa com provisão vai toda para **2020**, o ano da venda (gab. A, p. 69).
-> - FGV, ALE-RO 2026 (Técnico em Contabilidade) → política de reembolso a cliente insatisfeito, mas sem saída provável no mês: despesa com provisão **zero** (gab. A, p. 34).
-
----
-
-#### Reembolso por Terceiros ou Seguradora (itens 53 a 58)
-
-Quando se espera que parte ou a totalidade do desembolso necessário para liquidar uma provisão seja reembolsada por terceiro (ex.: indenização coberta por contrato de seguro):
-
-- **Ativo separado (Regra de Ouro do Balanço):**
-  - O reembolso <mark>deve ser tratado como um ATIVO SEPARADO</mark>. É terminantemente **<mark style="background:rgba(255,0,0,0.25)">vedado deduzir o reembolso diretamente da conta de Provisão no Passivo</mark>** (obediência ao princípio da não compensação do CPC 26).
-  - O reembolso só pode ser registrado no ativo se o seu recebimento for **praticamente certo** (caso a entidade liquide a obrigação).
-- **Teto do reembolso:** o valor do ativo reconhecido para o reembolso **não pode ultrapassar o valor da provisão**.
-- **Apresentação na Demonstração do Resultado (DRE):**
-  - Diferentemente do balanço, <mark>na DRE a despesa com a provisão PODE ser apresentada LÍQUIDA do reembolso</mark>.
-
-> [!tip]- Lupa: Reembolso de Provisão por Seguradora (Ativo Separado × Compensação Líquida na DRE)
-> **A ideia em uma frase:** O seguro a receber por um sinistro provisionado entra no Ativo como conta separada (e só se for praticamente certo); nunca compense no Passivo, mas na DRE é permitido compensar a despesa.
-> **Passo a passo com exemplo:**
-> 1. *Passo 1 (No Passivo):* A empresa causa danos ambientais de R$ 1.000.000 (perda provável). Ela reconhece a **Provisão integral no Passivo**: `D Despesa com Provisão (Resultado) 1.000.000 / C Provisão para Danos Ambientais (Passivo) 1.000.000`.
-> 2. *Passo 2 (No Ativo — se praticamente certo):* A empresa aciona a seguradora, que formalmente confirma a cobertura de R$ 800.000. Como o recebimento é praticamente certo: `D Contas a Receber / Indenizações de Seguros (Ativo) 800.000 / C Receita de Reembolso (Resultado) 800.000`.
-> 3. *Passo 3 (Apresentação comparada):*
->    - *No Balanço:* Passivo = Provisão de R$ 1.000.000; Ativo = Seguro a Receber de R$ 800.000 (NÃO mostre Passivo líquido de R$ 200.000).
->    - *Na DRE:* A entidade pode apresentar Despesa Líquida de Provisão de R$ 200.000 (R$ 1.000.000 − R$ 800.000).
-> **Onde todo mundo erra (e como a banca cobra):** A banca afirma: "A empresa deve registrar no Passivo uma Provisão líquida de R$ 200.000 deduzida da indenização da seguradora." **Errado!** O reembolso é um ativo separado; deduzir no balanço viola o item 53 do CPC 25. Além disso, a banca diz que o ativo de seguro pode ser de R$ 1.200.000: errado, o ativo de reembolso é limitado ao valor da provisão reconhecida (R$ 1.000.000).
-
----
-
-#### Casos Peculiares e Exemplos Oficiais do Apêndice do CPC 25
-
-O Apêndice C do CPC 25 elenca situações práticas que são cobradas de forma recorrente pela FCC e FGV:
-
-1. **Garantias de produtos vendidos (Exemplo 1):**
-   - Evento que gera obrigação: a **venda do produto** com garantia contratual ou implícita.
-   - Tratamento: reconhece-se **Provisão para Garantias** no momento da venda pelo método do **Valor Esperado**.
-2. **Grandes Manutenções Periódicas / Vistorias Obrigatórias (Exemplos 11 e 12):**
-   - Casos: revisão trienal obrigatória de aeronaves, reformas quinquenais de revestimento de fornos industriais ou docagem a seco de navios, **<mark style="background:rgba(255,0,0,0.25)">mesmo quando exigidas por lei</mark>**.
-   - ⚠️ **NÃO se constitui provisão!**
-   - *Fundamento:* não há obrigação presente resultante de evento passado, pois a entidade pode evitar o desembolso futuro por suas ações futuras (ex.: vendendo a aeronave ou desativando o forno).
-   - *Tratamento contábil:* o custo estimado dessas revisões é segregado e **depreciado separadamente por componentes** ao longo do intervalo entre revisões (CPC 27). Quando a reforma é realizada, o custo novo é capitalizado no Imobilizado.
-3. **Reestruturação e Fechamento de Unidade (Exemplos 5 e 6 c/c itens 70 a 83):**
-   - *Decisão interna de diretoria (Exemplo 5):* a diretoria decide em reunião fechar uma fábrica, mas antes da data do balanço a decisão **não foi comunicada** aos afetados $\rightarrow$ **NÃO reconhece provisão** (a empresa pode mudar de ideia; não gerou expectativa válida).
-   - *Comunicação formal prévia (Exemplo 6):* plano detalhado aprovado E formalmente comunicado aos empregados/clientes **antes da data do balanço** $\rightarrow$ **Reconhece Provisão para Reestruturação** (gerou obrigação não formalizada).
-   - *Gastos que NÃO entram na provisão de reestruturação (item 81):* custos com treinamento ou remanejamento de pessoal remanescente, investimentos em novos sistemas e despesas de marketing/comercialização (beneficiam o negócio futuro).
-4. **Contratos Onerosos (itens 66 a 69):**
-   - Contrato em que os custos inevitáveis para satisfazer as obrigações excedem os benefícios econômicos esperados.
-   - Tratamento: a obrigação presente **deve ser reconhecida como provisão**.
-   - Mensuração: pelo **menor valor** entre o custo de cumprimento do contrato e qualquer compensação ou penalidade decorrente de seu descumprimento (rescisão).
-   - ⚠️ **Regra de precedência:** antes de constituir a provisão para contrato oneroso, a entidade deve reconhecer qualquer perda por desvalorização (impairment) nos ativos dedicados à execução do contrato.
-5. **Treinamento de Pessoal decorrente de Lei Nova (Exemplo 8):**
-   - Nova legislação exige que os funcionários bancários passem por curso de reciclagem obrigatório.
-   - ⚠️ **NÃO se constitui provisão** na data do balanço se o treinamento ainda não foi realizado. A lei cria a exigência para operações futuras, não decorrendo de evento passado consumado.
-6. **Legislação Ambiental Posterior (Exemplo 2):**
-   - Empresa polui terreno em país sem lei ambiental. Surge projeto de lei que obrigará a descontaminação.
-   - Se a aprovação da lei for **praticamente certa**: reconhece **Provisão**.
-   - Se for apenas **possível**: divulga como **Passivo Contingente**.
-7. **Perdas Operacionais Futuras (item 63):**
-   - ⚠️ **NÃO se reconhecem provisões para perdas operacionais futuras**, pois não satisfazem a definição de passivo nem os critérios de reconhecimento. A expectativa de perdas futuras indica necessidade de teste de recuperabilidade dos ativos (impairment - CPC 01).
-
-8. **Garantia coberta pelo fabricante:** a provisão é do fabricante; o **varejista** que só revende não reconhece provisão para garantia (PDF 23, p. 41).
-9. **Exigência legal ainda não cumprida (Exemplo 6, filtros de fumaça):** a lei exige instalar filtros até certa data; antes disso, não há provisão nem para os filtros nem para multas, porque não houve o evento que gera a obrigação (PDF 23, p. 17–18). Descumprido o prazo e com autuação provável, provisiona-se **a multa**, não o custo do equipamento (questão da SEFIN-RO 2017, PDF 23, p. 72).
-10. **Custo de desmontagem e restauração:** a estimativa (no exemplo, 980) é provisionada e somada ao custo do ativo (10.000 + 980 = 10.980), que se deprecia pela vida útil (10.980 ÷ 25 = 439,20); o dano que ainda vai ocorrer com a operação futura não é provisionado agora (PDF 23, p. 61–62).
-11. **Reestruturação: o que é, o que entra e o ganho esperado.**
-   - Exemplos de reestruturação (item 70): venda ou extinção de linha de negócios; fechamento de locais de negócio num país ou região, ou realocação de atividades entre eles; mudança na estrutura da administração (ex.: eliminar um nível de gerência); reorganização fundamental com efeito material na natureza e no foco das operações (PDF 23, p. 69).
-   - Entra na provisão só o desembolso **direto** que seja, ao mesmo tempo, necessariamente causado pela reestruturação e não associado às atividades em andamento: ex.: indenização dos empregados desligados (PDF 23, p. 24 e 75–76). Ficam fora treinamento ou remanejamento da equipe que fica, marketing e investimento em novos sistemas e redes de distribuição (item 81).
-   - ⚠️ Ganho esperado na venda de ativos **não reduz** a provisão, mesmo que a venda faça parte da reestruturação (itens 51, 52 e 83) (PDF 23, p. 47).
-
-> [!quote]- Texto literal: CPC 25, itens 51, 52, 70, 81 e 83 (PDF 23, p. 47, 63 e 69)
-> 51. Os ganhos da alienação esperada de ativos não devem ser levados em consideração ao mensurar a provisão.
-> 52. Os ganhos na alienação esperada de ativos não devem ser levados em consideração ao mensurar a provisão, mesmo se a alienação esperada estiver intimamente ligada ao evento que dá origem à provisão. Em vez disso, a entidade deve reconhecer ganhos nas alienações esperadas de ativos no momento determinado pelo Pronunciamento Técnico que trata dos respectivos ativos.
-> 70. Exemplos de eventos que podem se enquadrar na definição de reestruturação são:
-> (a) venda ou extinção de linha de negócios;
-> (b) fechamento de locais de negócios de um país ou região ou a realocação das atividades de negócios de um país ou região para outro;
-> (c) mudanças na estrutura da administração, por exemplo, eliminação de um nível de gerência; e
-> (d) reorganizações fundamentais que tenham efeito material na natureza e no foco das operações da entidade.
-> 81. A provisão para reestruturação não inclui custos como:
-> (a) novo treinamento ou remanejamento da equipe permanente;
-> (b) marketing; ou
-> (c) investimento em novos sistemas e redes de distribuição.
-> 83. Conforme exigido pelo item 51, os ganhos na alienação esperada de ativos não devem ser levados em consideração ao mensurar uma provisão para reestruturação, mesmo que a venda de ativos seja vista como parte da reestruturação.
-
-> [!quote]- Texto do PDF (paráfrase do item 80, sem o texto da norma): o que entra na provisão de reestruturação (PDF 23, p. 24 e 75)
-> A provisão para reestruturação deve incluir somente os desembolsos diretos decorrentes da reestruturação, que simultaneamente sejam:
-> a) necessariamente ocasionados pela reestruturação; e
-> b) não associados às atividades em andamento da entidade.
-
-> [!quote]- Texto literal: CPC 25, Apêndice, Exemplo 6 (filtros de fumaça), letra (a) (PDF 23, p. 17–18)
-> De acordo com a nova legislação, a entidade é requerida a instalar filtros de fumaça nas suas fábricas até 30 de junho de 20X1. A entidade não fez a instalação dos filtros de fumaça.
-> (a) Em 31 de dezembro de 20X0, na data do balanço.
-> Há obrigação presente como resultado de evento passado que gera obrigação?
-> Não há obrigação porque não há o evento que gera a obrigação mesmo para os custos de instalação dos filtros de fumaça ou para as multas de acordo com a nova legislação.
-> Conclusão: Nenhuma provisão é reconhecida para os custos de instalação dos filtros de fumaça.
-
-> [!warning]- Pendência de fonte
-> O PDF só traz a letra (a) do Exemplo 6. A provisão para a multa depois do prazo vem da questão da SEFIN-RO 2017 e do comentário do professor (p. 72); conferir a letra (b) no texto oficial do CPC 25.
-
-> [!quote]- Resumo (sem conferência literal): CPC 25, itens 10, 14, 27 e 29 (Definições, Reconhecimento e Solidariedade)
-> "10. Provisão é um passivo de prazo ou de valor incertos.
-> Passivo contingente é:
-> (a) uma obrigação possível que resulta de eventos passados e cuja existência será confirmada apenas pela ocorrência ou não de um ou mais eventos futuros incertos não totalmente sob controle da entidade; ou
-> (b) uma obrigação presente que resulta de eventos passados, mas que não é reconhecida porque:
-> (i) não é provável que uma saída de recursos que incorporam benefícios econômicos seja exigida para liquidar a obrigação; ou
-> (ii) o valor da obrigação não pode ser mensurado com suficiente confiabilidade.
-> 14. Uma provisão deve ser reconhecida quando:
-> (a) a entidade tem uma obrigação presente (legal ou não formalizada) como resultado de evento passado;
-> (b) seja provável que será necessária uma saída de recursos que incorporam benefícios econômicos para liquidar a obrigação; e
-> (c) possa ser feita uma estimativa confiável do valor da obrigação. Se essas condições não forem satisfeitas, nenhuma provisão deve ser reconhecida.
-> 27. A entidade não deve reconhecer um passivo contingente. Um passivo contingente é divulgado (...) a menos que seja remota a possibilidade de uma saída de recursos.
-> 29. Quando a entidade for conjunta e solidariamente responsável por uma obrigação, a parte da obrigação que se espera que seja liquidada pelas outras partes é tratada como um passivo contingente. A entidade reconhece a provisão para a parte da obrigação para a qual é provável uma saída de recursos que incorporam benefícios econômicos, a não ser nas circunstâncias extremamente raras em que nenhuma estimativa suficientemente confiável possa ser feita."
-
-> [!quote]- Resumo (sem conferência literal): CPC 25, itens 36, 40 e 53-54 (Mensuração e Reembolso)
-> "36. O valor reconhecido como provisão deve ser a melhor estimativa do desembolso exigido para liquidar a obrigação presente na data do balanço.
-> 40. Quando a provisão que estiver sendo mensurada envolver uma grande população de itens, a obrigação é estimada ponderando-se todos os possíveis desfechos pelas suas probabilidades associadas. O nome para esse método estatístico de estimativa é 'valor esperado'.
-> 53. Quando se espera que algum ou todos os desembolsos necessários para liquidar uma provisão sejam reembolsados por outra parte, o reembolso deve ser reconhecido quando, e somente quando, for praticamente certo que o reembolso será recebido se a entidade liquidar a obrigação. O reembolso deve ser tratado como ativo separado. O valor reconhecido para o reembolso não deve ultrapassar o valor da provisão.
-> 54. Na demonstração do resultado, a despesa relativa à provisão <mark style="background:rgba(255,0,0,0.25)">pode ser apresentada líquida do valor reconhecido do reembolso</mark>."
-
-> [!quote]- Resumo (sem conferência literal): CPC 25, Apêndice C (Exemplos 1, 6, 11 e 12 — Garantias, Reestruturação e Manutenção)
-> "Exemplo 1: Garantias. O evento que gera a obrigação é a venda do produto com a garantia, o que dá origem a uma obrigação legal. Saída de recursos: provável para as garantias como um todo. Conclusão: a provisão é reconhecida pela melhor estimativa dos custos de conserto (...).
-> Exemplo 6: Fechamento de Divisão - Comunicação antes do Balanço. Um plano detalhado para o fechamento foi aprovado pelo conselho; cartas foram enviadas aos clientes e comunicações sobre demissões enviadas ao pessoal. O evento que gera a obrigação é a comunicação aos clientes e empregados (...). Conclusão: uma provisão é reconhecida em 31 de dezembro pela melhor estimativa dos custos de fechamento.
-> Exemplo 11: Custo de Reforma - Sem Requisito Legal. Na data do balanço, não há obrigação de substituir o revestimento existente independentemente das ações futuras da companhia (...). Ao invés de uma provisão ser reconhecida, a depreciação do revestimento leva em consideração o seu consumo (...).
-> Exemplo 12: Custo de Reforma - Com Requisito Legal. Uma companhia aérea é requerida por lei a vistoriar as suas aeronaves a cada três anos. Não há obrigação presente. Nenhuma provisão é reconhecida. Mesmo o requisito legal (...) não torna os custos de vistoria um passivo, porque nenhuma obrigação existe para vistoriar a aeronave independentemente das ações futuras da entidade (...)."
-
-> [!tip]- Lupa: As 4 Pegadinhas Clássicas do CPC 25 (Reforma de Aeronave, Treinamento, Reestruturação e Garantia)
-> **A ideia em uma frase:** Só existe provisão se houver evento passado que gere obrigação presente inescapável; se o gasto futuro puder ser evitado vendendo o bem ou cancelando a decisão interna, **não há provisão**.
-> **Passo a passo com exemplo:**
-> 1. *Pegadinha 1 (Revisão Periódica Legal de Aeronaves/Fornos):* A lei exige vistoria de aviões a cada 3 anos a um custo de R$ 3.000.000. A empresa deve provisionar R$ 1.000.000 por ano? **NÃO!** A empresa não tem obrigação no balanço porque pode vender a aeronave antes do terceiro ano. O tratamento é a **depreciação por componentes** separada (CPC 27).
-> 2. *Pegadinha 2 (Treinamento Obrigatório de Empregados):* Banco obrigado por nova norma do BACEN a treinar todos os gerentes no ano seguinte. Provisiona no balanço atual? **NÃO!** O treinamento ainda não ocorreu e beneficia o período futuro; não há evento passado.
-> 3. *Pegadinha 3 (Reestruturação em Reunião de Diretoria):* A diretoria aprovou em ata em 15/12 o fechamento de uma fábrica, mas guardou segredo e não avisou ninguém até janeiro. Provisiona em 31/12? **NÃO!** Mera decisão interna não comunicada não cria expectativa válida em terceiros; a empresa poderia revogar a decisão. Só provisiona se houver comunicação aos clientes/empregados ou execução iniciada antes de 31/12.
-> 4. *Pegadinha 4 (Garantias a Clientes):* Loja vende 10.000 computadores com garantia de 1 ano. Individualmente, é incerto qual computador falhará. Provisiona? **SIM!** Pelo método do **Valor Esperado**, considera-se a população como um todo; o evento passado foi a venda.
-> **Onde todo mundo erra (e como a banca cobra):** A FCC coloca uma questão com 4 itens perguntando quais eventos exigem reconhecimento de provisão. As opções trazem: (I) revisão obrigatória de aeronave por lei; (II) treinamento de funcionários por nova norma fiscal; (III) reestruturação decidida internamente sem comunicação; (IV) garantia de produtos vendidos. O candidato desavisado marca que todas exigem provisão por haver "lei" ou "decisão". **Gabarito FCC: Apenas o item IV (Garantias) é provisão!** Os itens I, II e III NÃO geram provisão.
-
-> [!info]- Ponte
-> - [[#- Imobilizado (CPC 27);|Imobilizado (CPC 27)]]: depreciação de componentes significativos que substitui provisões em reformas periódicas de navios e aviões.
-> - [[#- Demonstração do Resultado do Exercício;|DRE]]: compensação líquida autorizada entre a despesa de provisão e a receita de reembolso de seguros.
-> - [[#- Redução ao Valor Recuperável (CPC 01);|Impairment (CPC 01)]]: aplicação prioritária de desvalorização de ativos antes do reconhecimento de provisão para contratos onerosos e perdas operacionais futuras.
-> - [[#- Apresentação das Demonstrações Contábeis (CPC 26);|Apresentação das DC's (CPC 26)]]: regra cogente da não compensação de contas patrimoniais (ativo de reembolso separado do passivo).
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 25)
-> - FGV, ALE-RO 2026 (Consultor Legislativo) → garantia coberta pelo fabricante, do ponto de vista do varejista: **não há provisão** (gab. E, p. 41).
-> - FGV, SEFIN-RO 2017 (Técnico Tributário) → troca de máquinas exigida por lei não feita, multa anual de 100.000 e autuação muito provável: provisão de **100.000** (a multa), não o valor das máquinas (gab. B, p. 72).
-> - FGV, TJ-TO 2022 (Contador) → treinamento exigido por mudança tributária, ainda não realizado: **nenhuma provisão** (Exemplo 7 do apêndice no PDF) (gab. E, p. 71).
-> - FGV, Pref. Rio 2023 (Fiscal de Rendas) → usina: provisão de desmontagem de **980**; a depreciação é 439,20 (10.980 ÷ 25), e o dano contínuo futuro não se provisiona agora (gab. D, p. 61–62).
-> - FGV, Pref. Rio 2023 (Analista de Planejamento e Orçamento) → depois do impairment da frota, o contrato oneroso de 20 milhões vira **provisão no passivo** (gab. C, p. 60).
-> - FGV, DPE-RO 2025 (Técnico em Contabilidade) → extinção de linha de negócios, mudança na estrutura da administração e fechamento de locais numa região: **todos** são exemplos de reestruturação (gab. E, p. 56).
-> - FGV, MP-SC 2022 (Analista em Contabilidade) → não é reestruturação: **intenção de venda** de unidade operacional (gab. C, p. 69).
-> - FGV, ALBA 2014 (Técnico Superior) → entra na provisão de reestruturação a **indenização dos empregados desligados**; remanejamento, novos sistemas, treinamento e marketing ficam fora (gab. B, p. 76).
-> - FGV, TCE-BA 2023 (Auditor de Controle Externo) → plano detalhado e comunicado em dezembro: dos 675 mil estimados, só **300.000** entram na provisão (gab. C, p. 63–64).
-> - FGV, DPE-RO 2015 (Analista Contábil) → plano com fechamento de unidades deficitárias, demissão de executivos, prédio novo e fim do aluguel: provisiona **só a demissão** (gab. C, p. 75).
-> - FGV, ALE-AM 2025 (Contador) → provisão de reestruturação de 50.000 e lucro esperado de 30.000 na venda de ativos: **mantém 50.000** (gab. A, p. 47).
-> - FGV, Pref. Cuiabá 2014 (Auditor Fiscal) → encerramento de unidade decidido em dezembro e mantido em sigilo (só diretores e contador sabiam): **não contabilizar a provisão**, porque não há expectativa válida criada nos afetados (gab. E, PDF 23 p. 24).
-
-#### Provisão para contingência × Reserva de contingência
-
-<mark style="background:#fff88f">Nomes parecidos, fato gerador oposto.</mark>
-
-| | Fato gerador | Lançamento |
-| --- | --- | --- |
-| **Provisão** para contingência | **PASSADO** — já ocorreu | `C Provisão para Contingência (passivo) / D Despesa com Provisão (adição no LALUR)` |
-| **Reserva** de contingência | **FUTURO** — perda ainda não ocorreu, só é provável | `C Reserva de Contingência — destinação do lucro (exclusão no LALUR) / D Lucros Acumulados` |
-
-(https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4724?indice=1&materia=)
-
-
-
 # Bloco D:
 
 ## - Propriedades para Investimento
@@ -6246,106 +6600,603 @@ Quando os ativos biológicos estiverem fisicamente agregados ao solo (ex.: flore
 > - [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|CPC 26 / DRE]]: lançamento obrigatório das variações no valor justo de ativos biológicos diretamente no resultado do exercício, sem trânsito pelo PL em AAP.
 
 
-## - Ajustes de Conversão de Câmbio (CPC 02);
-- [ ] status [dom:: 1] [peso:: 3]
+## - Arrendamento (CPC 06);
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
-Uma entidade mantém atividades em moeda estrangeira de duas formas: **transações** em moeda estrangeira (empréstimos, importações, exportações) ou **operações** no exterior (matriz, filial, sucursal).
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q14 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Arrendamento de curto prazo; a certa é "(E) Despesa, com base no prazo de duração do contrato."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q14]]
 
-**Moeda funcional** é a do ambiente econômico **principal** em que a entidade opera — a administração pode usar julgamento para determiná-la, e é raro mas possível que uma empresa no Brasil tenha o dólar como funcional. Havendo alteração da moeda funcional, o impacto é **prospectivo**, convertendo-se os itens pela taxa da data da alteração.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q28 (gab. D · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Arrendador em arrendamento operacional de imóvel (CPC 06 × CPC 28) — A FGV inseriu a divisão dos andares da escola (1º andar secretaria, 3 andares aulas) como distrator para induzir rateio 1/4 × 3/4 — quem define a classificação é o arrendador, não o uso interno da arrendatária; a certa é "(D) R$ 800.000 em ativo imobilizado."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q28]]
 
-**Taxas a usar no fechamento:**
+### Alcance e isenções de reconhecimento (itens 3 a 8, B3 a B8)
 
-| O que | Taxa |
-| --- | --- |
-| Resultados (receitas e despesas) | da <mark style="background:rgba(255,0,0,0.25)">**transação**</mark>, se houver, ou a **média** do período — inadequada se as taxas flutuarem demais |
-| Conversão das DC (ativo, passivo e PL) | de **fechamento**, na data do balanço |
-| **Capital social** | **histórica** — a do dia da integralização |
+- Vale para **todos os arrendamentos**, inclusive subarrendamento, menos cinco exceções: exploração de minerais, petróleo e gás; ativo biológico do CPC 29 mantido por arrendatário; concessão da ICPC 01; licença de propriedade intelectual dada pelo arrendador (CPC 47); e direitos de licenciamento do CPC 04 (filmes, patentes, direitos autorais). Para outros intangíveis, o arrendatário **pode, mas não é obrigado** a aplicar o CPC 06 (CPC 06 R2, itens 3 e 4, p. 2).
+- <mark style="background:#fff88f">Isenção opcional do arrendatário</mark>: **arrendamento de curto prazo** e **ativo subjacente de baixo valor** podem ficar fora do BP. Os pagamentos vão para <mark style="background:#fff88f">despesa em base linear</mark> ao longo do prazo (ou outra base sistemática que represente melhor o benefício) (itens 5 e 6, p. 3).
+- **Curto prazo** = prazo de <mark style="background:#fff88f">12 meses ou menos</mark> na data de início. ⚠️ Contrato com **opção de compra nunca é de curto prazo** (Apêndice A, p. 18).
+- A escolha do curto prazo é feita **por classe de ativo subjacente**; a de baixo valor, **arrendamento por arrendamento** (item 8, p. 3). Modificação ou mudança de prazo num contrato de curto prazo faz dele um **novo arrendamento** (item 7, p. 3).
+- **Baixo valor**: mede-se pelo valor do ativo <mark style="background:#fff88f">quando novo</mark>, independentemente da idade do bem arrendado, em **base absoluta** (não importa o porte do arrendatário nem a materialidade). ⚠️ Veículo não se qualifica (o carro novo não é de baixo valor); ativo que será subarrendado também não. Exemplos do pronunciamento: computadores pessoais, tablets, pequenos móveis de escritório e telefones (itens B3 a B8, p. 21).
 
-**Ajuste Acumulado de Conversão (AAC)** é a diferença originada entre a taxa de fechamento e a histórica na conversão do **capital social**, e entre a taxa de fechamento e a média na conversão dos **lucros acumulados**.
+> [!quote]- Texto literal: CPC 06 (R2), itens 3 a 8, Apêndice A (curto prazo) e B3 a B8 (CPC 06 R2)
+>
+> 3. A entidade deve aplicar este pronunciamento a todos os arrendamentos, incluindo arrendamentos de ativos de direito de uso em subarrendamento, exceto para: (a) arrendamentos para explorar ou usar minerais, petróleo, gás natural e recursos não renováveis similares; (b) arrendamentos de ativos biológicos dentro do alcance do CPC 29 – Ativo Biológico e Produto Agrícola mantidos por arrendatário; (c) acordos de concessão de serviço dentro do alcance da ICPC 01 – Contratos de Concessão; (d) licenças de propriedade intelectual concedidas por arrendador dentro do alcance do CPC 47 – Receita de Contrato com Cliente; e (e) direitos detidos por arrendatário previstos em contratos de licenciamento dentro do alcance do CPC 04 – Ativo Intangível para itens como: filmes, gravações de vídeo, reproduções, manuscritos, patentes e direitos autorais. (p. 2)
+>
+> 4. O arrendatário pode, mas não é obrigado a, aplicar este pronunciamento a arrendamentos de ativos intangíveis que não sejam aqueles descritos no item 3(e). (p. 2)
+>
+> 5. O arrendatário pode decidir não aplicar os requisitos dos itens 22 a 49 a: (a) arrendamentos de curto prazo; e (b) arrendamentos para os quais o ativo subjacente é de baixo valor (conforme descrito nos itens B3 a B8). 6. Se o arrendatário decidir não aplicar os requisitos dos itens 22 a 49 a arrendamentos de curto prazo ou a arrendamentos para os quais o ativo subjacente é de baixo valor, o arrendatário deve reconhecer os pagamentos de arrendamento associados a esses arrendamentos como despesa em base linear ao longo do prazo do arrendamento ou em outra base sistemática. O arrendatário deve aplicar outra base sistemática se essa base representar melhor o padrão do benefício do arrendatário. 7. Se o arrendatário contabilizar arrendamentos de curto prazo aplicando o item 6, o arrendatário deve considerar o arrendamento como novo arrendamento para as finalidades deste pronunciamento se: (a) houver modificação do arrendamento; ou (b) houver qualquer alteração no prazo do arrendamento (por exemplo, o arrendatário exercer uma opção não incluída anteriormente em sua determinação do prazo do arrendamento). 8. A escolha de arrendamentos de curto prazo deve ser feita por classe de ativo subjacente ao qual se refere o direito de uso. Uma classe de ativo subjacente é o agrupamento de ativos subjacentes de natureza e uso similares nas operações da entidade. A escolha de arrendamentos para os quais o ativo subjacente é de baixo valor pode ser feita na base de arrendamento por arrendamento. (p. 3)
+>
+> Arrendamento de curto prazo é o arrendamento que, na data de início, possui o prazo de arrendamento de 12 meses ou menos. O arrendamento que contém opção de compra não é arrendamento de curto prazo. (p. 18)
+>
+> B3. Exceto conforme especificado no item B7, este pronunciamento permite que o arrendatário aplique o item 6 para contabilizar arrendamentos para os quais o ativo subjacente é de baixo valor. O arrendatário deve avaliar o valor do ativo subjacente com base no valor do ativo quando este é novo, independentemente da idade do ativo que está sendo arrendado. B4. A avaliação sobre se o ativo subjacente é de baixo valor deve ser realizada em base absoluta. Os arrendamentos de ativos de baixo valor qualificam-se para o tratamento contábil descrito no item 6, independentemente de se esses arrendamentos são materiais para o arrendatário. A avaliação não é afetada pelo porte, natureza ou circunstâncias do arrendatário. Consequentemente, espera-se que diferentes arrendatários cheguem às mesmas conclusões sobre se o ativo subjacente específico é de baixo valor. B5. O ativo subjacente pode ser de baixo valor somente se: (a) o arrendatário puder beneficiar-se do uso do ativo subjacente por si só ou juntamente com outros recursos que estiverem imediatamente disponíveis ao arrendatário; e (b) o ativo subjacente não for altamente dependente de outros ativos ou não estiver altamente inter-relacionado a outros ativos. B6. O arrendamento do ativo subjacente não se qualifica como arrendamento de baixo valor se a natureza do ativo é tal que, quando novo, o ativo não é normalmente de baixo valor. Por exemplo, arrendamentos de veículos não se qualificariam como arrendamentos de ativos de baixo valor porque o veículo novo normalmente não seria de baixo valor. B7. Se o arrendatário subarrenda o ativo, ou espera subarrendar o ativo, o arrendamento principal não se qualifica como arredamento de ativo de baixo valor. B8. Exemplos de ativos subjacentes de baixo valor podem incluir computadores pessoais, tablets, pequenos itens de mobiliário de escritório e telefones. (p. 21)
 
-⚠️ O ajuste de um investimento no exterior por variação cambial **<mark style="background:rgba(255,0,0,0.25)">não transita pelo resultado</mark>** — vai direto ao PL, em Ajuste Acumulado de Conversão.
-
-**Transação em moeda estrangeira, passo a passo (CPC 02 R2)**
-
-- **Moeda funcional** é a do ambiente econômico principal em que a entidade opera, normalmente aquele em que ela <mark style="background:#fff88f">gera e despende caixa</mark>; pesam a moeda que mais influencia os preços de venda e a que mais influencia os custos (mão de obra, matéria-prima) (definições, p. 4; item 9, p. 5).
-- **Itens monetários** são dinheiro em caixa e ativos e passivos a receber ou pagar em <mark style="background:#fff88f">número fixo ou determinável de unidades de moeda</mark> (clientes, fornecedores, empréstimos). O resto (estoque, imobilizado, adiantamentos em bens) é não monetário (definições, p. 4).
-- **Reconhecimento inicial:** pela taxa de câmbio **<mark style="background:rgba(255,0,0,0.25)">à vista da data da transação</mark>** (item 21, p. 9).
-
-**No fechamento de cada período (item 23, p. 9)**
-
-| Item | Taxa |
-| --- | --- |
-| Monetário | <mark style="background:#fff88f">fechamento</mark> |
-| Não monetário mensurado a custo histórico | **histórica** (data da transação) |
-| Não monetário mensurado a valor justo | da data em que o valor justo foi mensurado |
-
-- Variação cambial de **item monetário** (na liquidação ou na conversão) vai para o <mark style="background:#fff88f">resultado do período</mark> (item 28, p. 11). Na de **item não monetário**, a variação acompanha o ganho ou a perda do item: se o ganho vai a ORA, a variação vai a ORA; se vai ao resultado, ao resultado (item 30, p. 11).
-- **Conversão para a moeda de apresentação** (entidade no exterior): ativos e passivos pela taxa de **fechamento**; receitas e despesas pelas taxas das **datas das transações**; <mark style="background:#fff88f">todas as diferenças em ORA</mark> (item 39, p. 13–14).
-- **Baixa da entidade no exterior:** o montante acumulado em ORA é <mark style="background:#fff88f">transferido para o resultado</mark> (ajuste de reclassificação) quando se reconhece o ganho ou a perda na baixa (item 48, p. 17). ⚠️ Não reciclar seria o erro: essa é uma das ORA que voltam ao resultado.
-
-> [!quote]- Texto literal: CPC 02 (R2), definições, itens 9, 21, 23, 28, 30, 39 e 48 (CPC 02 R2)
+> [!tip]- Lupa: quando o arrendatário pode lançar direto em despesa
+> **A ideia:** o CPC 06 põe quase todo arrendamento no balanço do arrendatário; as duas isenções existem para poupar trabalho em contratos curtos ou bens baratos, e são **opção**, não obrigação.
 >
-> Moeda funcional é a moeda do ambiente econômico principal no qual a entidade opera. (p. 4)
+> **Passo a passo:**
+> 1. O contrato tem opção de compra? Se sim, **não** é curto prazo, mesmo que dure 6 meses.
+> 2. Prazo do arrendamento (com as prorrogações razoavelmente certas, item 18) ≤ 12 meses na data de início? É curto prazo.
+> 3. O bem, **novo**, é de baixo valor em termos absolutos (computador, telefone)? É baixo valor, ainda que a empresa seja pequena e o contrato seja relevante para ela.
+> 4. Usou a isenção: `D Despesa de arrendamento / C Caixa`, linear no prazo. Não nasce ativo de direito de uso nem passivo de arrendamento.
 >
-> Itens monetários são unidades de moeda mantidas em caixa e ativos e passivos a serem recebidos ou pagos em um número fixo ou determinado de unidades de moeda. (p. 4)
+> Na FGV 2022 (SEFAZ-AM, Q14), o contrato de sete meses era de curto prazo e a resposta certa foi "despesa, com base no prazo de duração do contrato".
 >
-> 9. O ambiente econômico principal no qual a entidade opera é normalmente aquele em que principalmente ela gera e despende caixa. A entidade deve considerar os seguintes fatores na determinação de sua moeda funcional: (c) a moeda: (i) que mais influencia os preços de venda de bens e serviços (geralmente é a moeda na qual os preços de venda para seus bens e serviços estão expressos e são liquidados); e (ii) do país cujas forças competitivas e regulações mais influenciam na determinação dos preços de venda para seus bens e serviços; (d) a moeda que mais influencia fatores como mão de obra, matéria-prima e outros custos para o fornecimento de bens ou serviços (geralmente é a moeda na qual tais custos estão expressos e são liquidados). (p. 5)
->
-> 21. Uma transação em moeda estrangeira deve ser reconhecida contabilmente, no momento inicial, pela moeda funcional, mediante a aplicação da taxa de câmbio à vista entre a moeda funcional e a moeda estrangeira, na data da transação, sobre o montante em moeda estrangeira. (p. 9)
->
-> 23. Ao término da cada período de reporte: (a) os itens monetários em moeda estrangeira devem ser convertidos, usando-se a taxa de câmbio de fechamento; (b) os itens não monetários que são mensurados pelo custo histórico em moeda estrangeira devem ser convertidos, usando-se a taxa de câmbio vigente na data da transação; e (c) os itens não monetários que são mensurados pelo valor justo em moeda estrangeira devem ser convertidos, usando-se as taxas de câmbio vigentes nas datas em que o valor justo tiver sido mensurado. (Alterada pela Revisão CPC 03) (p. 9)
->
-> 28. As variações cambiais advindas da liquidação de itens monetários ou da conversão de itens monetários por taxas diferentes daquelas pelas quais foram convertidos quando da mensuração inicial, durante o período ou em demonstrações contábeis anteriores, devem ser reconhecidas na demonstração do resultado no período em que surgirem, com exceção daquelas descritas no item 32. (p. 11)
->
-> 30. Quando um ganho ou uma perda sobre itens não monetários for reconhecido em conta específica de outros resultados abrangentes, qualquer variação cambial atribuída a esse componente de ganho ou perda deve ser também reconhecida em conta específica de outros resultados abrangentes. Por outro lado, quando um ganho ou uma perda sobre item não monetário for reconhecido na demonstração do resultado do período, qualquer variação cambial atribuída a esse ganho ou perda deve ser também reconhecida na demonstração do resultado do período. (p. 11)
->
-> 39. Os resultados e a posição financeira da entidade, cuja moeda funcional não é moeda de economia hiperinflacionária, devem ser convertidos para moeda de apresentação diferente, adotando-se os seguintes procedimentos: (a) ativos e passivos para cada balanço patrimonial apresentado (incluindo os balanços comparativos) devem ser convertidos, utilizando-se a taxa de câmbio de fechamento na data do respectivo balanço; (b) receitas e despesas para cada demonstração do resultado abrangente ou demonstração do resultado apresentada (incluindo as demonstrações comparativas) devem ser convertidas pelas taxas de câmbio vigentes nas datas de ocorrência das transações; e (c) todas as variações cambiais resultantes devem ser reconhecidas em outros resultados abrangentes. (p. 13–14)
->
-> 48. Na baixa de entidade no exterior, o montante acumulado de variações cambiais relacionadas a essa entidade no exterior, reconhecido em outros resultados abrangentes e registrado em conta específica do patrimônio líquido, deve ser transferido do patrimônio líquido para a demonstração do resultado (como ajuste de reclassificação) quando o ganho ou a perda na baixa for reconhecido (a esse respeito ver Pronunciamento Técnico CPC 26 − Apresentação das Demonstrações Contábeis). (p. 17)
->
-> *(No item 9, o PDF compilado traz só as alíneas (c) e (d), sem (a) e (b); transcrito como está.)*
->
-> *(No item 23(c), mantida só a redação dada pela Revisão CPC 03; a anterior, que o PDF ainda mostra, foi omitida.)*
-
-> [!tip]- Lupa: item monetário × não monetário no fechamento
-> **A ideia:** só o que vai virar uma quantia fixa de moeda estrangeira (receber ou pagar) é reavaliado pelo câmbio do fechamento; o bem comprado fica pelo câmbio do dia da compra.
->
-> **Passo a passo** (exemplo ilustrativo (sem lastro)): empresa com moeda funcional real compra estoque por US$ 10.000 a prazo, em 01/11, com dólar a R$ 5,00. Em 31/12 o dólar está a R$ 5,20.
-> 1. Na compra: `D Estoque 50.000 / C Fornecedores estrangeiros 50.000` (taxa à vista, item 21).
-> 2. Em 31/12, o estoque (não monetário, a custo) **continua 50.000**: taxa histórica.
-> 3. O fornecedor (monetário) vai a 10.000 × 5,20 = 52.000: `D Despesa de variação cambial 2.000 / C Fornecedores estrangeiros 2.000`, no resultado (item 28).
-> 4. Se a subsidiária no exterior for convertida para reais, a diferença de conversão vai para ORA (item 39) e só passa ao resultado na baixa do investimento (item 48).
->
-> **O erro clássico:** atualizar o estoque ou o imobilizado pelo câmbio de fechamento; mandar a variação de fornecedor ou empréstimo para ORA; ou dizer que o ajuste acumulado de conversão nunca volta ao resultado.
+> **O erro clássico:** tratar a isenção como obrigatória ("deve reconhecer como despesa"), aplicar baixo valor a veículo, ou medir o "baixo valor" pelo bem usado ou pelo porte da empresa.
 
 > [!info]- Ponte
-> - [[#Variações Cambiais em Moeda Estrangeira (CPC 02)]]: a Lei 6.404 (art. 184, II) manda converter as obrigações em moeda estrangeira pela taxa da data do balanço, o mesmo resultado do item 23(a).
-> - [[#- Ajustes Acumulados de Conversão]]: a conta do PL onde ficam as diferenças do item 39.
-> - [[#- Demonstração do Resultado Abrangente (DRA); e]]: a diferença de conversão é ORA que se recicla na baixa.
+> - [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q14]]: a FGV cobrou exatamente a isenção de curto prazo (despesa pelo prazo do contrato).
 
+### Identificação, componentes e prazo do arrendamento (itens 9 a 21)
 
--Resumo tec:
-(https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4747).  #tec/resumo 
+- O contrato é (ou contém) arrendamento se <mark style="background:#fff88f">transmite o direito de controlar o uso de ativo identificado por um período, em troca de contraprestação</mark>. O período pode ser medido em quantidade de uso (ex.: unidades produzidas). Só se reavalia se os termos do contrato mudarem (itens 9 a 11, p. 3).
+- Componentes de arrendamento e de não arrendamento (ex.: manutenção) são separados; a contraprestação é alocada pelo preço individual relativo. **Expediente prático do arrendatário:** por classe de ativo, pode não separar e tratar tudo como um único componente de arrendamento (itens 12 a 16, p. 3–4).
+- **Prazo do arrendamento** = período não cancelável + períodos de <mark style="background:#fff88f">opção de prorrogar</mark> que o arrendatário esteja **razoavelmente certo de exercer** + períodos de <mark style="background:#fff88f">opção de rescindir</mark> que esteja **razoavelmente certo de não exercer** (item 18, p. 4).
 
-![[Pasted image 20260820104358.png|880]]
+> [!quote]- Texto literal: CPC 06 (R2), itens 9, 12, 15 e 18 (CPC 06 R2)
+>
+> 9. Na celebração de contrato, a entidade deve avaliar se o contrato é, ou contém, um arrendamento. O contrato é, ou contém, um arrendamento se ele transmite o direito de controlar o uso de ativo identificado por um período de tempo em troca de contraprestação. Os itens B9 a B31 estabelecem orientação sobre a avaliação se o contrato é, ou contém, um arrendamento. (p. 3)
+>
+> 12. Para o contrato que é, ou contém, um arrendamento, a entidade deve contabilizar cada componente do arrendamento dentro do contrato como arrendamento separadamente de componentes de não arrendamento do contrato, salvo se a entidade aplicar o expediente prático do item 15. Os itens B32 e B33 estabelecem orientação sobre como separar componentes do contrato. (p. 3)
+>
+> 15. Como expediente prático, o arrendatário pode escolher, por classe de ativo subjacente, não separar componentes de não arrendamento de componentes de arrendamento e, em vez disso, contabilizar cada componente de arrendamento e quaisquer componentes de não arrendamento associados como um único componente de arrendamento. O arrendatário não deve aplicar esse expediente prático a derivativos embutidos que atendem aos critérios no item 4.3.3 do CPC 48 – Instrumentos Financeiros. (p. 4)
+>
+> 18. A entidade deve determinar o prazo do arrendamento como o prazo não cancelável do arrendamento, juntamente com: (a) períodos cobertos por opção de prorrogar o arrendamento, se o arrendatário estiver razoavelmente certo de exercer essa opção; e (b) períodos cobertos por opção de rescindir o arrendamento, se o arrendatário estiver razoavelmente certo de não exercer essa opção. (p. 4)
 
+### Arrendatário: reconhecimento e mensuração inicial (itens 22 a 28)
 
-### Ágio de controlada no exterior — conversão cambial
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+- Na data de início, o arrendatário reconhece <mark style="background:#fff88f">ativo de direito de uso</mark> e <mark style="background:#fff88f">passivo de arrendamento</mark> (item 22, p. 5). É o **modelo único**: para o arrendatário não existe mais a divisão financeiro × operacional.
+- **Passivo de arrendamento** = <mark style="background:#fff88f">valor presente dos pagamentos ainda não efetuados</mark>, descontados pela **taxa implícita** no arrendamento; se ela não puder ser determinada imediatamente, pela **taxa incremental sobre empréstimo** do arrendatário (item 26, p. 5).
+- Pagamentos que entram no passivo: (a) fixos (menos incentivos a receber); (b) variáveis que dependem de **índice ou taxa** (pelo índice da data de início); (c) valores esperados por **garantia de valor residual**; (d) preço da **opção de compra** razoavelmente certa; (e) **multa de rescisão**, se o prazo considerar a rescisão (item 27, p. 5–6). ⚠️ Variável que **não** depende de índice ou taxa (ex.: % das vendas) fica fora do passivo e vai ao resultado quando ocorre (item 38(b), p. 7).
+- **Ativo de direito de uso** = <mark style="background:#fff88f">custo</mark> (item 23), formado por: (a) passivo inicial; (b) pagamentos feitos até a data de início, menos incentivos recebidos; (c) custos diretos iniciais do arrendatário; (d) estimativa de custos de desmontagem, remoção e restauração (item 24, p. 5). A obrigação de desmontagem é mensurada pelo CPC 25 (item 25, p. 5).
 
-O ágio (goodwill) apurado na aquisição de controlada/coligada no exterior é <mark style="background:#fff88f">tratado como ativo da entidade no exterior</mark>, <mark style="background:rgba(255,0,0,0.25)">não da investidora</mark> — por isso é expresso na **moeda funcional** de lá, não em Reais.
+> [!quote]- Texto literal: CPC 06 (R2), itens 22 a 27 (CPC 06 R2)
+>
+> 22. Na data de início, o arrendatário deve reconhecer o ativo de direito de uso e o passivo de arrendamento. (p. 5)
+>
+> 23. Na data de início, o arrendatário deve mensurar o ativo de direito de uso ao custo. (p. 5)
+>
+> 24. O custo do ativo de direito de uso deve compreender: (a) o valor da mensuração inicial do passivo de arrendamento, conforme descrito no item 26; (b) quaisquer pagamentos de arrendamento efetuados até a data de início, menos quaisquer incentivos de arrendamento recebidos; (c) quaisquer custos diretos iniciais incorridos pelo arrendatário; e (d) a estimativa de custos a serem incorridos pelo arrendatário na desmontagem e remoção do ativo subjacente, restaurando o local em que está localizado ou restaurando o ativo subjacente à condição requerida pelos termos e condições do arrendamento, salvo se esses custos forem incorridos para produzir estoques. O arrendatário incorre na obrigação por esses custos seja na data de início ou como consequência de ter usado o ativo subjacente durante um período específico. (p. 5)
+>
+> 26. Na data de início, o arrendatário deve mensurar o passivo de arrendamento ao valor presente dos pagamentos do arrendamento que não são efetuados nessa data. Os pagamentos do arrendamento devem ser descontados, utilizando a taxa de juros implícita no arrendamento, se essa taxa puder ser determinada imediatamente. Se essa taxa não puder ser determinada imediatamente, o arrendatário deve utilizar a taxa incremental sobre empréstimo do arrendatário. (p. 5)
+>
+> 27. Na data de início, os pagamentos do arrendamento incluídos na mensuração do passivo de arrendamento compreendem os seguintes pagamentos, para o direito de utilizar o ativo subjacente durante o prazo do arrendamento, os quais não são efetuados na data de início: (a) pagamentos fixos (incluindo pagamentos fixos na essência, conforme descrito no item B42), menos quaisquer incentivos de arrendamento a receber; (b) pagamentos variáveis de arrendamento, que dependem de índice ou de taxa, inicialmente mensurados utilizando o índice ou a taxa da data de início (conforme descrito no item 28); (c) valores que se espera que sejam pagos pelo arrendatário, de acordo com as garantias de valor residual; (d) o preço de exercício da opção de compra se o arrendatário estiver razoavelmente certo de exercer essa opção (avaliado considerando os fatores descritos nos itens B37 a B40); e (e) pagamentos de multas por rescisão do arrendamento, se o prazo do arrendamento refletir o arrendatário exercendo a opção de rescindir o arrendamento. (p. 5–6)
 
-Na conversão para o Balanço Patrimonial consolidado, usa-se a **taxa de câmbio de fechamento** (é item patrimonial).
+> [!tip]- Lupa: o lançamento inicial do arrendatário
+> **A ideia:** o arrendatário passa a mostrar no BP o que de fato tem: o direito de usar o bem (ativo) e a dívida dos aluguéis futuros a valor presente (passivo).
+>
+> **Passo a passo** (exemplo ilustrativo (sem lastro)): 3 parcelas anuais postecipadas de 10.000, taxa incremental de 10% a.a., custo direto inicial de 500 pago à vista.
+> 1. Passivo = 10.000/1,1 + 10.000/1,1² + 10.000/1,1³ ≈ 24.869.
+> 2. Ativo de direito de uso = 24.869 + 500 (custo direto) = 25.369.
+> 3. `D Ativo de direito de uso 25.369 / C Passivo de arrendamento 24.869 / C Caixa 500`.
+> 4. Se houvesse obrigação de desmontar o bem ao final, o valor presente dessa estimativa entraria a débito no ativo e a crédito numa provisão (CPC 25).
+>
+> **O erro clássico:** pôr no passivo a soma nominal das parcelas (30.000), somar o custo direto inicial ao **passivo** em vez do ativo, ou incluir pagamento variável por % de vendas no passivo.
 
-⚠️ **Pegadinha FCC:** a variação cambial resultante da conversão do ágio **<mark style="background:rgba(255,0,0,0.25)">não vai para a DRE</mark>** — é ganho/perda teórico, sem entrada de caixa. Vai para **Outros Resultados Abrangentes (ORA)**, dentro do PL, na conta *Ajuste Acumulado de Conversão*.
+> [!info]- Ponte
+> - [[#- Ajuste a Valor Presente (CPC 12); e]]: o passivo de arrendamento é um caso de valor presente de fluxo futuro.
+> - [[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]]: a estimativa de desmontagem do item 24(d) é mensurada pelo CPC 25.
 
-Combo de prova: (1) ativo da entidade no exterior — (2) moeda funcional de lá — (3) taxa de fechamento — (4) diferença cambial → ORA/PL, nunca DRE.
+### Arrendatário: mensuração subsequente (itens 29 a 38)
 
-> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q53 (Específicos)
-> **Q53 (Específicos, gab. C · oficial, definitivo)**
-> **Trecho usado:** "Combo de prova: (1) ativo da entidade no exterior — (2) moeda funcional de lá — (3) taxa de fechamento — (4) diferença cambial →"
-> **Como cobrou:** conceito — a certa diz: "o ágio por expectativa de rentabilidade futura (goodwill) originado da aquisição de entidade no exterior deve ser tratado como ativo da entidade no exterior. Assim, …"
-> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q53]]
+- **Ativo:** pelo <mark style="background:#fff88f">método de custo</mark> (custo − depreciação − perda por impairment ± remensuração do passivo) (itens 29 e 30, p. 6). Se a entidade usa **valor justo** para propriedade para investimento, aplica-o também ao direito de uso que seja propriedade para investimento; se usa reavaliação numa classe do imobilizado (se permitido por lei), pode aplicá-la aos direitos de uso dessa classe (itens 34 e 35, p. 6–7).
+- **Depreciação** (CPC 27): se o contrato <mark style="background:#fff88f">transfere a propriedade</mark> ao final ou a opção de compra é razoavelmente certa → até o fim da **vida útil do ativo subjacente**; nos demais casos → até o **menor** entre o fim da vida útil do direito de uso e o fim do prazo do arrendamento (item 32, p. 6). Impairment pelo CPC 01 (item 33).
+- **Passivo:** <mark style="background:#fff88f">aumenta pelos juros</mark>, diminui pelos pagamentos e é remensurado nas reavaliações e modificações (item 36, p. 7). Os juros produzem **taxa periódica constante** sobre o saldo remanescente (item 37, p. 7).
+- Vão ao resultado: os juros do passivo e os pagamentos variáveis que não entraram no passivo (item 38, p. 7).
+
+> [!quote]- Texto literal: CPC 06 (R2), itens 29 a 38 (CPC 06 R2)
+>
+> 29. Após a data de início, o arrendatário deve mensurar o ativo de direito de uso, utilizando o método de custo, salvo se utilizar um dos modelos de mensuração descritos nos itens 34 e 35. (p. 6)
+>
+> 30. Para aplicar o método de custo, o arrendatário deve mensurar o ativo de direito de uso ao custo: (a) menos qualquer depreciação acumulada e quaisquer perdas acumuladas por redução ao valor recuperável; e (b) corrigido por qualquer remensuração do passivo de arrendamento especificada no item 36(c). (p. 6)
+>
+> 32. Se o arrendamento transferir a propriedade do ativo subjacente ao arrendatário ao fim do prazo do arrendamento, ou se o custo do ativo de direito de uso refletir que o arrendatário exercerá a opção de compra, o arrendatário deve depreciar o ativo de direito de uso desde a data de início até o fim da vida útil do ativo subjacente. De outro modo, o arrendatário deve depreciar o ativo de direito de uso desde a data de início até o que ocorrer primeiro entre o fim da vida útil do ativo de direito de uso ou o fim do prazo de arrendamento. (p. 6)
+>
+> 34. Se o arrendatário aplicar o método de valor justo no CPC 28 – Propriedade para Investimento à sua propriedade para investimento, o arrendatário também deve aplicar esse método de valor justo aos ativos de direito de uso que atendem à definição de propriedade para investimento no CPC 28. (p. 6)
+>
+> 36. Após a data de início, o arrendatário deve mensurar o passivo de arrendamento: (a) aumentando o valor contábil para refletir os juros sobre o passivo de arrendamento; (b) reduzindo o valor contábil para refletir os pagamentos do arrendamento efetuados; e (c) remensurando o valor contábil para refletir qualquer reavaliação ou modificações do arrendamento, especificadas nos itens 39 a 46, ou para refletir pagamentos fixos na essência revisados (ver item B42). (p. 7)
+>
+> 37. Os juros sobre o passivo de arrendamento em cada período, durante o prazo do arrendamento, deve ser o valor que produz a taxa de juros periódica constante sobre o saldo remanescente do passivo de arrendamento. A taxa de juros periódica é a taxa de desconto descrita no item 26 ou, se aplicável, a taxa de desconto revisada, descrita nos itens 41, 43 ou 45(c). (p. 7)
+>
+> 38. Após a data de início, o arrendatário deve reconhecer no resultado, salvo se os custos forem incluídos no valor contábil de outro ativo mediante utilização de outros pronunciamentos aplicáveis: (a) juros sobre o passivo de arrendamento; e (b) pagamentos variáveis de arrendamento não incluídos na mensuração do passivo de arrendamento no período em que ocorre o evento ou a condição que gera esses pagamentos. (p. 7)
+
+> [!tip]- Lupa: depreciação do direito de uso e juros do passivo
+> **A ideia:** depois do lançamento inicial, o ativo e o passivo seguem caminhos separados. O ativo se deprecia como imobilizado; o passivo se comporta como um empréstimo.
+>
+> **Passo a passo** (continua o exemplo ilustrativo (sem lastro) da lupa anterior: ativo 25.369, passivo 24.869, 3 anos, 10%; sem opção de compra; vida útil do bem 8 anos):
+> 1. Prazo da depreciação: não há transferência nem opção de compra → menor entre 3 anos (prazo) e 8 anos (vida útil) = 3 anos. Depreciação anual = 25.369/3 ≈ 8.456.
+> 2. Ano 1, juros = 24.869 × 10% ≈ 2.487. `D Despesa financeira 2.487 / C Passivo de arrendamento 2.487`.
+> 3. Pagamento: `D Passivo de arrendamento 10.000 / C Caixa 10.000`. Saldo ≈ 24.869 + 2.487 − 10.000 = 17.356.
+> 4. Na DRE do ano 1: depreciação 8.456 + juros 2.487 = 10.943, mais que o aluguel de 10.000. A despesa total é **maior no início** e cai com os juros.
+>
+> **O erro clássico:** depreciar pela vida útil do bem quando não há opção de compra nem transferência; lançar o pagamento inteiro como despesa; ou achar que a despesa total é linear como o aluguel antigo.
+
+> [!info]- Ponte
+> - [[#- Imobilizado (CPC 27);]]: a depreciação do direito de uso segue o CPC 27.
+> - [[#- Redução ao Valor Recuperável (CPC 01);]]: o direito de uso faz teste de impairment.
+> - [[#- Propriedades para Investimento]]: direito de uso que é propriedade para investimento segue o método de valor justo da entidade (item 34).
+
+### Arrendatário: remensuração e modificação (itens 39 a 46)
+
+- A remensuração do passivo **ajusta o ativo de direito de uso**; se o ativo chegar a zero, o excesso vai ao resultado (item 39, p. 7).
+
+| Evento | Taxa de desconto | Item |
+| --- | --- | --- |
+| Mudança no **prazo** ou na avaliação da **opção de compra** | **revisada** | 40 e 41 (p. 7) |
+| Mudança na **garantia de valor residual** ou em **índice/taxa** dos pagamentos | **inalterada** (salvo juros flutuantes) | 42 e 43 (p. 7–8) |
+| **Modificação** que não é arrendamento separado | **revisada** | 45 (p. 8) |
+
+- Modificação vira **arrendamento separado** quando acrescenta o direito de usar mais ativos **e** a contraprestação aumenta de forma compatível com o preço individual (item 44, p. 8). Modificação que **reduz o alcance** reduz o ativo, e o ganho ou perda da rescisão parcial vai ao resultado (item 46, p. 8).
+
+> [!quote]- Texto literal: CPC 06 (R2), itens 39, 40, 43, 44 e 46 (CPC 06 R2)
+>
+> 39. Após a data de início, o arrendatário deve aplicar os itens 40 a 43 para remensurar o passivo de arrendamento para refletir as alterações nos pagamentos do arrendamento. O arrendatário deve reconhecer o valor da remensuração do passivo de arrendamento como ajuste ao ativo de direito de uso. Contudo, se o valor contábil do ativo de direito de uso for reduzido a zero e houver uma redução adicional na mensuração do passivo de arrendamento, o arrendatário deve reconhecer qualquer valor remanescente da remensuração no resultado. (p. 7)
+>
+> 40. O arrendatário deve remensurar o passivo de arrendamento descontando os pagamentos de arrendamento revisados, utilizando a taxa de desconto revisada, se: (a) houver alteração no prazo do arrendamento, conforme descrito nos itens 20 e 21. O arrendatário deve determinar os pagamentos de arrendamento revisados com base no prazo do arrendamento revisado; ou (b) houver alteração na avaliação da opção de compra do ativo subjacente, avaliada considerando os eventos e circunstâncias descritos nos itens 20 e 21 no contexto da opção de compra. O arrendatário deve determinar os pagamentos de arrendamento revisados para refletir a alteração nos valores a pagar previstos na opção de compra. (p. 7)
+>
+> 43. Ao aplicar o item 42, o arrendatário deve utilizar a taxa de desconto inalterada, salvo se a alteração nos pagamentos de arrendamento resultar de alteração nas taxas de juros flutuantes. Nesse caso, o arrendatário deve utilizar a taxa de desconto revisada que reflita as alterações na taxa de juros. (p. 8)
+>
+> 44. O arrendatário deve contabilizar a modificação do arrendamento como arrendamento separado se: (a) a modificação aumentar o alcance do arrendamento ao acrescentar o direito de utilizar um ou mais ativos subjacentes; e (b) a contraprestação pelo arrendamento aumentar em valor compatível com o preço individual para o aumento no alcance e quaisquer ajustes apropriados a esse preço individual para refletir as circunstâncias do contrato específico. (p. 8)
+>
+> 46. Para a modificação do arrendamento que não seja contabilizada como arrendamento separado, o arrendatário deve contabilizar a remensuração do passivo de arrendamento: (a) reduzindo o valor contábil do ativo de direito de uso para refletir a rescisão parcial ou total do arrendamento para modificações do arrendamento que reduzam o alcance do arrendamento. O arrendatário deve reconhecer no resultado qualquer ganho ou perda referente à rescisão parcial ou total do arrendamento; (b) realizando o ajuste correspondente ao ativo de direito de uso para todas as outras modificações do arrendamento. (p. 8)
+
+### Arrendatário: apresentação (itens 47 a 50)
+
+- **BP:** direito de uso e passivo de arrendamento separados dos demais, no balanço ou nas notas. Se não separar, o direito de uso fica na mesma rubrica em que estaria o bem se fosse próprio, com divulgação das rubricas; direito de uso que é propriedade para investimento aparece como propriedade para investimento (itens 47 e 48, p. 9).
+- **DRE:** <mark style="background:#fff88f">juros do passivo separados da depreciação</mark> do direito de uso; os juros são despesa financeira (item 49, p. 9).
+
+**DFC do arrendatário (item 50, p. 9)**
+
+| Pagamento | Atividade |
+| --- | --- |
+| Principal do passivo de arrendamento | **financiamento** |
+| Juros do passivo de arrendamento | conforme o CPC 03 para juros pagos |
+| Curto prazo, baixo valor e variáveis fora do passivo | **operacional** |
+
+> [!quote]- Texto literal: CPC 06 (R2), itens 47 a 50 (CPC 06 R2)
+>
+> 47. O arrendatário deve apresentar no balanço patrimonial ou divulgar nas notas explicativas: (a) ativos de direito de uso separadamente de outros ativos. Se o arrendatário não apresentar ativos de direito de uso separadamente no balanço patrimonial, o arrendatário deve: (i) incluir ativos de direito de uso na mesma rubrica que aquela em que os ativos subjacentes correspondentes seriam apresentados se fossem próprios; e (ii) divulgar quais rubricas no balanço patrimonial incluem esses ativos de direito de uso; (b) passivos de arrendamento separadamente de outros passivos. Se o arrendatário não apresentar passivos de arrendamento separadamente no balanço patrimonial, o arrendatário deve divulgar quais rubricas no balanço patrimonial incluem esses passivos. (p. 9)
+>
+> 48. O requisito do item 47(a) não se aplica a ativos de direito de uso que atendem à definição de propriedade para investimento, que devem ser apresentados no balanço patrimonial como propriedade para investimento. (p. 9)
+>
+> 49. Na demonstração do resultado e de outros resultados abrangentes, o arrendatário deve apresentar despesas de juros sobre o passivo de arrendamento separadamente do encargo de depreciação para o ativo de direito de uso. Despesas de juros sobre o passivo de arrendamento são um componente de despesas financeiras, em que o item 82(b) do CPC 26 – Apresentação de Demonstrações Contábeis requer que seja apresentado separadamente na demonstração do resultado e de outros resultados abrangentes. (p. 9)
+>
+> 50. Na demonstração dos fluxos de caixa, o arrendatário deve classificar: (a) pagamentos à vista para a parcela do principal do passivo de arrendamento dentro de atividades de financiamento; (b) pagamentos à vista para a parcela dos juros do passivo de arrendamento, aplicando os requisitos do CPC 03 – Demonstração dos Fluxos de Caixa para juros pagos; e (c) pagamentos do arrendamento de curto prazo, pagamentos de arrendamentos de ativos de baixo valor e pagamentos variáveis de arrendamento não incluídos na mensuração do passivo de arrendamento dentro de atividades operacionais. (p. 9–10)
+
+> [!info]- Ponte
+> - [[#- Demonstração de Fluxo de Caixa (CPC 03)]]: a classificação dos juros pagos segue a opção do CPC 03; o principal vai sempre para financiamento.
+
+### Arrendador: financeiro × operacional (itens 61 a 97)
+
+- O arrendador <mark style="background:#fff88f">continua classificando</mark> cada arrendamento: **financeiro** se transfere substancialmente todos os riscos e benefícios da propriedade; **operacional** se não transfere (itens 61 e 62, p. 11). Decide a **essência**, não a forma do contrato (item 63).
+- Situações que normalmente levam ao financeiro (item 63, p. 11–12): (a) transferência da propriedade ao final; (b) opção de compra por preço bem abaixo do valor justo, razoavelmente certa; (c) prazo equivalente à **maior parte da vida econômica**; (d) valor presente dos recebimentos ≈ **totalidade do valor justo**; (e) bem tão especializado que só o arrendatário usa sem grandes modificações. Indicadores adicionais no item 64 (perdas do cancelamento arcadas pelo arrendatário; ganho ou perda no residual com o arrendatário; período secundário com aluguel bem abaixo do mercado).
+- A classificação é feita na **celebração** e só se reavalia se houver **modificação**; mudança de estimativa (vida econômica, residual) ou de circunstância (inadimplência) não reclassifica (item 66, p. 12).
+- **Financeiro:** o arrendador reconhece um <mark style="background:#fff88f">recebível pelo investimento líquido</mark> no arrendamento, pela taxa implícita, com os custos diretos iniciais já incluídos (itens 67 a 69, p. 12). Receita financeira à taxa de retorno periódica constante (item 75, p. 14).
+- **Fabricante ou revendedor** (financeiro): reconhece na data de início a receita (valor justo do bem ou, se menor, o valor presente dos recebimentos à taxa de mercado), o custo de venda e o resultado, como numa venda direta; com taxa artificialmente baixa, limita o ganho ao da taxa de mercado; os custos de obter o contrato vão para despesa (itens 71 a 74, p. 13).
+- **Operacional:** o bem <mark style="background:#fff88f">fica no BP do arrendador</mark>, conforme sua natureza, e é depreciado normalmente; os recebimentos são **receita linear** (ou outra base sistemática); custos diretos iniciais somam-se ao bem e viram despesa ao longo do prazo; fabricante ou revendedor **não** reconhece ganho de venda (itens 81 a 88, p. 14–15).
+
+> [!quote]- Texto literal: CPC 06 (R2), itens 61 a 63, 66, 67, 75, 81 e 86 (CPC 06 R2)
+>
+> 61. O arrendador deve classificar cada um de seus arrendamentos como arrendamento operacional ou arrendamento financeiro. (p. 11)
+>
+> 62. O arrendamento é classificado como arrendamento financeiro se transferir substancialmente todos os riscos e benefícios inerentes à propriedade do ativo subjacente. O arrendamento é classificado como arrendamento operacional se não transferir substancialmente todos os riscos e benefícios inerentes à propriedade do ativo subjacente. (p. 11)
+>
+> 63. O fato de o arrendamento ser arrendamento financeiro ou arrendamento operacional depende da essência da transação, em vez da forma do contrato. A seguir, exemplos de situações que, individualmente ou em combinação, normalmente levariam o arredamento a ser classificado como arrendamento financeiro: (a) o arrendamento transfere a propriedade do ativo subjacente ao arrendatário ao final do prazo do arrendamento; (b) o arrendatário tem a opção de comprar o ativo subjacente a preço que se espera que seja suficientemente mais baixo do que o valor justo na data em que a opção se tornar exercível, para que seja razoavelmente certo, na data de celebração do arrendamento, que a opção será exercida; (c) o prazo do arrendamento é equivalente à maior parte da vida econômica do ativo subjacente, mesmo se a propriedade não for transferida; (d) na data da celebração do arrendamento, o valor presente dos recebimentos do arrendamento equivale substancialmente à totalidade do valor justo do ativo subjacente; e (e) o ativo subjacente é de natureza tão especializada que somente o arrendatário pode usá-lo sem modificações importantes. (p. 11–12)
+>
+> 66. A classificação do arrendamento é feita na data de celebração do arrendamento e é reavaliada somente se houver modificação do arrendamento. Alterações nas estimativas (por exemplo, alterações nas estimativas da vida econômica ou do valor residual do ativo subjacente) ou alterações nas circunstâncias (por exemplo, inadimplência por parte do arrendatário) não originam nova classificação do arrendamento para fins contábeis. (p. 12)
+>
+> 67. Na data de início, o arrendador deve reconhecer os ativos mantidos em arrendamento financeiro em seu balanço patrimonial e deve apresentá-los como recebível ao valor equivalente ao investimento líquido no arrendamento. (p. 12)
+>
+> 75. O arrendador deve reconhecer a receita financeira ao longo do prazo do arrendamento, com base em padrão que reflita a taxa de retorno periódica constante sobre o investimento líquido do arrendador no arrendamento. (p. 14)
+>
+> 81. O arrendador deve reconhecer os recebimentos de arrendamento decorrentes de arrendamentos operacionais como receita pelo método linear ou em outra base sistemática. O arrendador deve aplicar outra base sistemática, se essa base representar melhor o padrão em que o benefício do uso do ativo subjacente é diminuído. (p. 14)
+>
+> 86. O arrendador fabricante ou revendedor não deve reconhecer nenhum ganho na venda na celebração de arrendamento operacional, pois essa operação não é equivalente a uma venda. (p. 15)
+
+> [!tip]- Lupa: a assimetria arrendatário × arrendador
+> **A ideia:** o CPC 06 (R2) mudou só um lado. O arrendatário tem modelo único (tudo no BP, salvo as isenções); o arrendador manteve a divisão antiga entre financeiro e operacional.
+>
+> **Passo a passo para classificar no arrendador:**
+> 1. Procure os sinais do item 63: transferência da propriedade, opção de compra barata, prazo ≈ vida econômica, VP ≈ valor justo, bem especializado.
+> 2. Algum deles, na essência, transfere riscos e benefícios? Financeiro: sai o bem e entra o recebível (investimento líquido); a receita é financeira, pela taxa constante.
+> 3. Nenhum transfere? Operacional: o bem continua no ativo do arrendador e é depreciado; o aluguel é receita linear.
+>
+> **O erro clássico:** dizer que o arrendatário classifica o contrato como operacional e lança aluguel em despesa (só cabe nas isenções); dizer que o arrendador também usa modelo único; ou reclassificar por mudança de estimativa.
+
+> [!info]- Ponte
+> - [[#- Receita com Contrato com Cliente (CPC 47)]]: fabricante ou revendedor reconhece o resultado na venda pela mesma política das vendas diretas (item 71(c)).
+
+### Venda e retroarrendamento (sale and leaseback) (itens 98 a 103)
+
+- Primeiro se pergunta se a transferência é **venda pelo CPC 47** (obrigação de performance satisfeita) (item 99, p. 16).
+- **É venda:** o vendedor-arrendatário mede o direito de uso pela proporção do valor contábil anterior que reteve e <mark style="background:#fff88f">reconhece ganho ou perda só sobre os direitos transferidos</mark>; o comprador-arrendador contabiliza a compra e aplica as regras do arrendador (item 100, p. 16–17). Preço ou aluguel fora de mercado: termos abaixo do mercado = pagamento antecipado; acima = financiamento adicional (item 101, p. 17).
+- **Não é venda:** o vendedor <mark style="background:#fff88f">mantém o ativo</mark> e reconhece **passivo financeiro** pelo valor recebido; o comprador reconhece **ativo financeiro**, ambos pelo CPC 48 (item 103, p. 17).
+
+> [!quote]- Texto literal: CPC 06 (R2), itens 99 a 101 e 103 (CPC 06 R2)
+>
+> 99. A entidade deve aplicar os requisitos para determinar quando a obrigação de performance estará satisfeita com base no CPC 47, para determinar se a transferência do ativo deve ser contabilizada como venda desse ativo. (p. 16)
+>
+> 100. Se a transferência do ativo pelo vendedor-arrendatário satisfizer aos requisitos do CPC 47 para ser contabilizada como venda do ativo: (a) o vendedor-arrendatário deve mensurar o ativo de direito de uso resultante do retroarrendamento proporcionalmente ao valor contábil anterior do ativo referente ao direito de uso retido pelo vendedor-arrendatário. Consequentemente, o vendedorarrendatário deve reconhecer somente o valor de qualquer ganho ou perda referente aos direitos transferidos ao comprador-arrendador; (b) o comprador-arrendador deve contabilizar a compra do ativo utilizando os pronunciamentos aplicáveis, e o arrendamento, aplicando os requisitos de contabilização do arrendador deste pronunciamento. 101. Se o valor justo da contraprestação pela venda do ativo não equivale ao valor justo do ativo, ou se os pagamentos pelo arrendamento não são a taxas de mercado, a entidade deve fazer os seguintes ajustes para mensurar os rendimentos da venda ao valor justo: (a) quaisquer termos abaixo do mercado devem ser contabilizados como pagamentos antecipados de pagamentos do arrendamento; e (b) quaisquer condições acima do mercado devem ser contabilizadas como financiamento adicional fornecido pelo comprador-arrendador ao vendedor-arrendatário. (p. 16–17)
+>
+> 103. Se a transferência do ativo pelo vendedor-arrendatário não satisfizer aos requisitos do CPC 47 para ser contabilizado como venda do ativo: (a) o vendedor-arrendatário deve continuar a reconhecer o ativo transferido e deve reconhecer o passivo financeiro equivalente aos rendimentos da transferência. Ele deve contabilizar o passivo financeiro, aplicando o CPC 48; (b) o comprador-arrendador não deve reconhecer o ativo transferido e deve reconhecer o ativo financeiro equivalente aos rendimentos da transferência. Ele deve contabilizar o ativo financeiro, aplicando o CPC 48. (p. 17)
+
+> [!info]- Ponte
+> - [[#- Instrumentos Financeiros (CPC 48);]]: quando não há venda, a operação vira passivo e ativo financeiros pelo CPC 48.
+> - [[#- Receita com Contrato com Cliente (CPC 47)]]: o teste de "é venda?" é o da transferência de controle do CPC 47.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 06)
+> - FGV, PGM Niterói 2023 (Analista Contábil) → para o arrendatário, o modelo é **único**: arrendamento operacional e financeiro têm o mesmo tratamento contábil (gab. C, PDF 31 p. 26).
+> - FGV, TCE-TO 2022 (Auditor) → ser arrendamento financeiro ou operacional **depende da essência da transação, não da forma do contrato** (gab. B, PDF 31 p. 28).
+> - FGV, MP-SC 2022 (Analista) → a entidade avalia se o contrato **transmite o direito de controlar o uso de ativo identificado por um período, em troca de contraprestação** (gab. A, PDF 31 p. 32).
+> - FGV, TJ-RO 2021 (Analista) → o único critério irrelevante para saber se há arrendamento: **o cliente ser parte relacionada do fornecedor** (gab. A, PDF 31 p. 33).
+> - FGV, CM Recife 2014 (Gestor) → registrar no ativo o bem de arrendamento financeiro se baseia na **primazia da essência sobre a forma** (gab. A, PDF 31 p. 35).
+> - FGV, SEFAZ-ES 2021 (Consultor) → imóvel alugado por 24 parcelas de R$ 3.000 com R$ 5.000 de encargos: **aumento de R$ 67.000 no ativo e no passivo** (gab. B, PDF 31 p. 29).
+> - FGV, ALE-RO 2018 (Analista) → caminhão com valor justo de R$ 180.000 e parcelas com valor presente de R$ 165.000: reconhece **R$ 165.000** (gab. C, PDF 31 p. 34).
+> - FGV, SEFAZ-ES 2021 (Consultor) → custo de reconfigurar a aeronave para devolução entra no direito de uso a valor presente, **R$ 10.000**; a manutenção anual não (gab. B, PDF 31 p. 30).
+> - FGV, Pref. Rio de Janeiro 2023 (Fiscal de Rendas) → com a taxa implícita conhecida (4%), não a incremental (5%): o direito de uso é **depreciado pelo prazo do arrendamento de cinco anos (R$ 95.890,35 ÷ 5)** (gab. D, PDF 31 p. 27).
+
+## - Subvenções (CPC 07);
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
+
+**A ideia em uma frase:** a ajuda do governo <mark style="background:#fff88f">vira receita aos poucos</mark>, junto com as despesas que ela veio cobrir, e nunca vai direto para o PL.
+
+Subvenção governamental é assistência do governo, em regra pecuniária, geralmente condicionada ao cumprimento passado ou futuro de alguma condição.
+
+<mark style="background:#fff88f">Deve ser reconhecida como **receita** ao longo do período necessário, confrontada com as despesas correspondentes pelo regime de competência — em "Outras Receitas Operacionais".</mark>
+
+⚠️ **A subvenção <mark style="background:rgba(255,0,0,0.25)">jamais pode ser creditada diretamente no PL</mark>.** É a pegadinha mais direta do tópico.
+
+**Reconhecimento** — não se reconhece receita até que seja razoável que a entidade cumprirá **todas** as condições e que a subvenção **será** recebida. O simples recebimento não prova que as condições foram ou serão cumpridas.
+
+| Tipo | Tratamento |
+| --- | --- |
+| **Incondicionada** | Receita reconhecida **imediatamente**: `D Caixa ou outro ativo / C Receita com Subvenção` (direto na DRE) |
+| **Condicionada** | Enquanto os requisitos não são atendidos, a contrapartida vai para **Receita Diferida** no passivo |
+
+Na condicionada, o ativo **não monetário** deve ser reconhecido pelo **valor justo** — regra. **Exceção:** na impossibilidade de mensurar o valor justo, registra-se pelo **valor nominal**. A receita diferida **pode** retificar o valor contábil do próprio ativo — caso em que o ativo pode iniciar com valor contábil zero. A baixa ocorre ao longo do tempo: `D Receita Diferida (P) / C Receita com Subvenção (R)`.
+
+**Sequência completa de lançamentos — subvenção sujeita a condição (ex.: recebimento de imobilizado):**
+```
+1) No recebimento:              D Imobilizado (ANC)         / C Doação e Subvenções (Passivo)
+2) Na implementação da condição: D Doação e Subvenções (P)   / C Receita Diferida (PNC)
+3) Na apropriação (competência): D Receita Diferida (PNC)    / C Outras Receitas (Resultado)
+```
+A forma de recebimento (dinheiro ou redução de passivo) **não** influencia o método de contabilização a ser adotado.
+
+**Base para reconhecer a receita:** em **ativo depreciável**, ao longo da vida útil do bem e na **mesma proporção da depreciação**. Se a receita diferida foi lançada como retificadora do ativo, a depreciação registrada será menor.
+
+![[Captura de Tela 2026-08-30 às 11.29.49.png|472]]
+
+**Complementos do CPC 07 (R1), como transcritos no PDF Aud. 19 (Estratégia RFB, Auditoria), p. 21–28 e 44–45:**
+- **Assistência governamental:** ação do governo que dá benefício econômico **específico** a uma entidade ou grupo que atenda a critérios. **Não** inclui benefícios indiretos de ações sobre as condições comerciais gerais (infraestrutura, restrição a concorrentes, irrigação ou rede de águas para a comunidade). **Não é subvenção** a assistência que não pode ter valor razoavelmente atribuído (assistência técnica gratuita, concessão de garantias) nem a que não se distingue das operações normais (política de compras do governo); se for material, divulga-se a natureza, extensão e duração (p. 22, 27–28).
+- **Subsídio em empréstimo:** reconhecido como subvenção quando há segurança de cumprir os compromissos, o que em geral só se demonstra quando eles dependem de **providências internas** da entidade; se dependem de fatores externos (volume de vendas, nível de emprego), só quando cumpridos (p. 22, 24).
+- **Sem despesa futura:** subvenção para compensar gastos ou perdas **já incorridos** ou dar suporte financeiro imediato é receita **no período em que se torna recebível**, com divulgação (p. 25–26).
+- **Devolução:** contabilizada como **revisão de estimativa** (CPC 23); o reembolso abate primeiro o crédito diferido não amortizado e o excesso vai a despesa; em subvenção de ativo, aumenta o ativo ou reduz a receita diferida, e a depreciação adicional acumulada vai a despesa de imediato; pode exigir teste de recuperabilidade (CPC 01) (p. 27).
+- **Isenção ou redução de IR em área incentivada (38D e 38E):** atende ao conceito de subvenção; registra-se o imposto total como se devido fosse, em contrapartida à receita de subvenção, um deduzido do outro (p. 28, 45).
+- **Retenção:** quando a subvenção não pode ser distribuída, após transitar pelo resultado vai à **reserva de incentivos fiscais**, a partir de lucros ou prejuízos acumulados (p. 25).
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q38 (gab. A · oficial)
+> **Trecho usado:** "Deve ser reconhecida como receita ao longo do período necessário, confrontada com as despesas correspondentes pelo regime de competência — em "Outras Receitas Operacionais"."
+> **Como cobrou:** cálculo — Subvenção para ativo depreciável; a certa é "(A) Reconhecimento de Receita de R$ 20.000 durante cinco anos, a partir de X0."
+> **Lastro:** PDF p. 11 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q38]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q16 (gab. D · oficial)
+> **Trecho usado:** "Na condicionada, o ativo não monetário deve ser reconhecido pelo valor justo — regra. Exceção: na impossibilidade de mensurar o valor justo, registra-se pelo valor…"
+> **Como cobrou:** literalidade — Subvenção em ativo não monetário; a certa é "(D) redutor da conta do ativo relacionado ou da receita diferida no passivo."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q16]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q26 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Na condicionada, o ativo não monetário deve ser reconhecido pelo valor justo — regra. Exceção: na impossibilidade de mensurar o valor justo, registra-se pelo valor…"
+> **Como cobrou:** Subvenção governamental em ativo depreciável (CPC 07) — Clássica troca do CPC 07: reconhecer subvenção ligada a ativo depreciável imediatamente no resultado ou baixar o valor do bem para o desembolso líquido; a certa é "(A) I."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q26]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 07)
+> - FGV, MP-AL 2018 (Contador) → terreno recebido como subvenção: reconhecido pelo **valor justo** (gab. D, PDF 30 p. 20).
+> - FGV, ALE 2018 → terreno subvencionado de valor justo R$ 500.000: **Ativo Imobilizado por R$ 500.000**, sem atualizar para R$ 700.000 no fim do ano (gab. B, PDF 30 p. 21).
+> - FGV, ALE 2018 (Assistente Legislativo) → subvenção que a entidade não vai distribuir como dividendo: **reserva de lucros** (de incentivos fiscais) (gab. C, PDF 30 p. 20).
+> - FGV, TJ 2014 (Analista Judiciário) → subvenção não monetária a valor justo: no balanço, **em passivo, como receita diferida** (gab. D, PDF 30 p. 26).
+> - FGV, DPE 2014 (Técnico Superior) → recurso recebido com condição a cumprir: **passivo não circulante, ajustado a valor presente** (gab. C, PDF 30 p. 10).
+> - FGV, 2015 (Analista de Desenvolvimento) → terreno de valor justo R$ 8 milhões para fábrica de 25 anos: **receita de R$ 8 milhões ao longo da operação** (gab. C, PDF 30 p. 27).
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q63 (Específicos)
+> **Q63 (Específicos, gab. B · oficial, definitivo)**
+> **Trecho usado:** "Condicionada | Enquanto os requisitos não são atendidos, a contrapartida vai para Receita Diferida no passivo |"
+> **Como cobrou:** rol/lista fechada — a certa diz: "II, III e IV."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q63]]
+
+> [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 19)
+> - VUNESP, Campinas 2019 → na auditoria das subvenções para investimento, a contrapartida do aumento do ativo é **receita, diferida ou não** (gab. B) (p. 44–45).
+> - FCC, SEFAZ-SC 2018 → a reserva de incentivos fiscais é auditada no **Patrimônio Líquido** (gab. E) (p. 28–30).
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#Reserva de Incentivos Fiscais (RIF) e RPED]]: o art. 195-A da Lei 6.404 e a reserva.
+
+## - Investimentos MEP (CPC 18);
+- [x] status [dom:: 3] [peso:: 3] [prova:: 2] ✅ 2026-09-17
+- Resumo Tec
+(https://www.tecconcursos.com.br/aulas/materias/21/assuntos/674). 
+
+> [!warning]- Gabarito × nota
+> **Gabarito:** FGV 2022 · SEFAZ-AM (Prova II) · Q10, gab. B (oficial, definitivo): "(B) R$19.200."
+> **Nota:** a tabela de vendas downstream × upstream manda ratear o lucro não realizado das vendas ascendentes pela participação (R$19.840 neste caso).
+> **Pendência:** conferir no CPC 18 e na ICPC 09 qual eliminação vale no balanço individual da investidora; a questão fica fora do simulado. · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q10]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q11 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** caso concreto — Resultado da compradora na venda entre coligadas; a certa é "(A) Zero."
+> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q11]]
+
+**Classificação (Art. 179, III, Lei 6.404/76)** — participações permanentes em outras sociedades, não classificáveis no ativo circulante e não destinadas à manutenção da atividade da companhia, entram no Ativo Não Circulante – Investimentos, avaliadas por MEP.
+
+- **O que entra em Investimentos e o que não entra:** participação permanente em outras sociedades e imóvel para renda ficam no grupo Investimentos; aplicação financeira de longo prazo é ativo financeiro do **Realizável a Longo Prazo**. Na prova: 20.000 em aplicação de longo prazo, 30.000 em participação permanente e 50.000 em imóvel para aluguel dão Investimentos de **80.000** (PDF 26, p. 32).
+
+> [!quote]- Texto literal: Lei 6.404/1976, art. 179, III (PDF 26, p. 32)
+> III – em investimentos: as participações permanentes em outras sociedades e os direitos de qualquer natureza, não classificáveis no ativo circulante, e que não se destinem à manutenção da atividade da companhia ou empresa;
+
+**CPC 18 (R2)** - <mark style="background:#fff88f">Perda de influência significativa e a alienação de investimentos.</mark>
+**Valor do ganho:** **Valor recebido pela venda** +  **valor justo do que sobrou** +/- **Ajustes Acumulados de Conversão.**
+Valor da venda (75%): R$ 4.800.000
+Valor justo da participação remanescente (25%): R$ 1.500.000
++/- Ajustes Acumulados de Conversão: R$ 200.000
+**Total:** R$ 4.800.000 + R$ 1.500.000 + R$ 200.000 = **R$ 6.500.000**
+**Agora é só fazer a diferença Valor do Ganho** **e Valor Contábil:**
+R$ 6.500.000 - R$ 4.600.000 = **R$ 1.900.000**
+
+**Método de Custo (Lei 6.404/76 × Normas Internacionais / CPC 48)**:
+- **Lei 6.404/76 (art. 183, III e IV c/c art. 248):** o custo de aquisição é o critério residual para participações societárias permanentes fora do alcance do MEP. Deduz-se provisão para perdas prováveis se a perda for comprovada como permanente `(CPC 18, p. 6–7)`.
+- **Bonificações em ações/quotas sem custo adicional:** <mark style="background:#fff88f">não alteram o valor contábil do investimento</mark> (art. 183, III); alteram unicamente a quantidade de ações detidas e diminuem o custo médio unitário `(CPC 18, p. 6)`.
+- ⚠️ **Tratamento dos dividendos no método de custo (art. 416 do RIR/Decreto 9.580/2018):**
+  - *<mark style="background:rgba(255,0,0,0.25)">Recebidos até 6 meses após a aquisição</mark> (ou se a distribuição já estava deliberada/acordada na compra):* são registrados como **<mark style="background:rgba(255,0,0,0.25)">redução do custo do investimento</mark>** (`D Dividendos a Receber / C Investimento`), pois o preço pago já embutia esse resultado `(CPC 18, p. 8–9)`.
+  - *Recebidos após 6 meses (regra geral):* são reconhecidos como **receita de dividendos na DRE** (`D Dividendos a Receber / C Receita de Dividendos - Resultado`) na data da distribuição formal `(CPC 18, p. 9–10)`.
+- **Normas Internacionais / CPC 48:** investimentos permanentes em instrumentos patrimoniais devem ser mensurados a **Valor Justo** (CPC 48); o método de custo é estritamente excepcional, admitido apenas quando não houver mensuração confiável a valor justo `(CPC 18, p. 35–37)`.
+
+> [!quote]- Texto literal: Art. 183, III e IV da Lei 6.404/76 (CPC 18, p. 6)
+> Art. 183. No balanço, os elementos do ativo serão avaliados segundo os seguintes critérios:
+> III - os investimentos em participação no capital social de outras sociedades, ressalvado o disposto nos artigos 248 a 250, pelo custo de aquisição, deduzido de provisão para perdas prováveis na realização do seu valor, quando essa perda estiver comprovada como permanente, e que não será modificado em razão do recebimento, sem custo para a companhia, de ações ou quotas bonificadas;
+> IV - os demais investimentos, pelo custo de aquisição, deduzido de provisão para atender às perdas prováveis na realização do seu valor, ou para redução do custo de aquisição ao valor de mercado, quando este for inferior;
+
+> [!quote]- Texto literal: Art. 416 do Decreto nº 9.580/2018 - RIR (CPC 18, p. 8)
+> Art. 416. Os lucros ou os dividendos recebidos pela pessoa jurídica, em decorrência de participação societária avaliada pelo custo de aquisição, <mark style="background:rgba(255,0,0,0.25)">adquirida até seis meses antes da data da sua percepção</mark>, serão registrados pelo contribuinte como diminuição do valor do custo e não influenciarão as contas de resultado.
+
+> [!quote]- Texto literal: Item B5.2.3 do CPC 48 - Instrumentos Financeiros (CPC 18, p. 37)
+> B5.2.3 Todos os investimentos em instrumentos patrimoniais e contratos relativos a esses instrumentos devem ser mensurados ao valor justo. Contudo, em circunstâncias limitadas, o custo pode ser uma estimativa apropriada do valor justo. Esse pode ser o caso se não houver informações suficientes mais recentes disponíveis para mensurar o valor justo, ou se houver ampla gama de mensurações ao valor justo possíveis e o custo representar a melhor estimativa do valor justo nessa gama.
+
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Instrumentos Financeiros (CPC 48);|Instrumentos Financeiros (CPC 48)]] — mensuração residual a custo quando valor justo for inviável.
+
+**Conceito de Coligada e Influência Significativa (Art. 243 Lei 6.404/76 e CPC 18 R3)**:
+- **Coligada:** entidade sobre a qual o investidor detém <mark style="background:#fff88f">influência significativa</mark>, sem controlá-la (art. 243, § 1º Lei 6.404 e item 3 CPC 18 R3) `(CPC 18, p. 26, 46)`.
+- **Presunção relativa de 20%:** presume-se influência significativa quando o investidor detém direta ou indiretamente <mark style="background:#fff88f">20% ou mais do capital votante</mark> da investida (art. 243, § 5º da Lei 6.404 e item 5 do CPC 18 R3). Menos de 20% presume ausência de influência, salvo se claramente demonstrada. Admite prova em contrário (presunção *juris tantum*). A propriedade majoritária por terceiro não impede que o investidor minoritário tenha influência significativa `(CPC 18, p. 26–27, 47)`.
+- **Rol de 5 evidências da influência significativa (item 6 CPC 18 R3):**
+  1. Representação no conselho de administração ou na diretoria;
+  2. Participação nos processos de elaboração de políticas, inclusive decisões sobre dividendos e distribuições;
+  3. Operações materiais entre o investidor e a investida;
+  4. Intercâmbio de diretores ou gerentes;
+  5. Fornecimento de informação técnica essencial `(CPC 18, p. 27, 48–49)`.
+  ⚠️ Banca tenta induzir a erro incluindo "posse de ações preferenciais sem voto" ou "fazer parte do quadro de acionistas" como presunção legal (falso: a presunção legal é restrita ao capital votante, e as evidências qualitativas exigem efetiva atuação nas políticas e gestão).
+
+> [!quote]- Texto literal: Art. 243, §§ 1º, 4º e 5º da Lei 6.404/76 (CPC 18, p. 26, 47)
+> Art. 243. § 1º São coligadas as sociedades nas quais a investidora tenha influência significativa.
+> § 4º Considera-se que há influência significativa quando a investidora detém ou exerce o poder de participar nas decisões das políticas financeira ou operacional da investida, sem controlá-la.
+> § 5º É presumida influência significativa quando a investidora for titular de 20% (vinte por cento) ou mais do capital votante da investida, sem controlá-la.
+
+> [!quote]- Texto literal: Itens 5 e 6 do CPC 18 (R3) - Evidências de Influência Significativa (CPC 18, p. 47, 48)
+> 5. Se o investidor mantém direta ou indiretamente (por meio de controladas, por exemplo), vinte por cento ou mais do poder de voto da investida, presume-se que ele tenha influência significativa, a menos que possa ser claramente demonstrado o contrário. Por outro lado, se o investidor detém, direta ou indiretamente (por meio de controladas, por exemplo), menos de vinte por cento do poder de voto da investida, presume-se que ele não tenha influência significativa, a menos que essa influência possa ser claramente demonstrada. A propriedade substancial ou majoritária da investida por outro investidor não necessariamente impede que um investidor tenha influência significativa sobre ela.
+> 6. A existência de influência significativa por investidor geralmente é evidenciada por um ou mais das seguintes formas:
+> (a) representação no conselho de administração ou na diretoria da investida;
+> (b) participação nos processos de elaboração de políticas, inclusive em decisões sobre dividendos e outras distribuições;
+> (c) operações materiais entre o investidor e a investida;
+> (d) intercâmbio de diretores ou gerentes; ou
+> (e) fornecimento de informação técnica essencial.
+
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#4.2. Controle Direto e Indireto|Controle Direto e Indireto]] — fronteira entre influência significativa (coligada) e preponderância permanente (controlada).
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 18)
+> - FGV, ALE-RO 2026 (Técnico em Contabilidade) → grupo Investimentos com participação permanente (30.000) e imóvel para aluguel (50.000), sem a aplicação de longo prazo: **80.000** (gab. D, p. 32).
+> - FGV, RFB 2023 (Analista Tributário) → há influência significativa quando a investidora tem o **poder de participar das decisões financeiras ou operacionais** da investida, sem controlá-la (gab. E, p. 52).
+> - FGV, CFC 2026 (Perito Contábil) → investidor que participa das decisões financeiras e operacionais relevantes: **MEP** (gab. C, p. 33).
+> - FGV, CFC 2026 (Bacharel) → presunção de 20% e representação no conselho como evidência: certas; "abaixo de 20% nunca há influência" está errada (gab. D, p. 36).
+> - FGV, CFC 2025 (Bacharel) e CGE-SC 2023 (Auditor do Estado) → não é evidência de influência significativa: **indicação de funcionários** / **intercâmbio frequente de empregados**; a lista do CPC fala em intercâmbio de **diretores ou gerentes** (gab. A, p. 42; gab. A, p. 49).
+> - FGV, TCE-TO 2022 (Auditor de Controle Externo) → dois membros no conselho de administração e preferência na distribuição dos produtos: **equivalência patrimonial** (gab. C, p. 56).
+> - FGV, Nittrans 2025 (Contador) → controladas com 100% e 80% e coligada com influência: MEP nas **três** (gab. E, p. 44).
+> - FGV, CFC 2025 (Perito) → 18% do capital votante, com conselheiro indicado, participação nas decisões estratégicas e tecnologia exclusiva: **há influência significativa** (os 20% são presunção relativa) (gab. C, PDF 26 p. 42).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q43 (gab. E · oficial)
+> **Trecho usado:** "§ 4º Considera-se que há influência significativa quando a investidora detém ou exerce o poder de participar…"
+> **Como cobrou:** literalidade — Lei 6.404 art. 243, §§ 1º e 4º (distratoras usam critérios revogados 'relevância'/10% PL e trocam 20% votante por 15% preferenciais)
+> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q43]]
+
+### 4.2. Controle Direto e Indireto
+- [ ] status [dom:: 3] [peso:: 3]
+O controle pode ser exercido direta ou indiretamente:
+- **Controle direto:** a própria investidora possui os direitos que lhe asseguram poder sobre a investida;
+- **Controle indireto:** o poder é exercido por intermédio de uma ou mais sociedades controladas.
+Considere que a empresa A controle a empresa B e que a empresa B controle a empresa C. Nesse caso:
+- B controla C **diretamente**;
+- A controla B **diretamente**;
+- A controla C **indiretamente**, por intermédio de B.
+![[Pasted image 20260820102949.png|582]]
+
+**Definição Societária de Controle (Art. 243, § 2º Lei 6.404/76)**:
+- Considera-se controlada a sociedade na qual a controladora, diretamente ou por meio de outras controladas, é titular de direitos de sócio que lhe assegurem, de modo permanente:
+  1. <mark style="background:#fff88f">Preponderância nas deliberações sociais</mark> (Assembleia Geral); e
+  2. <mark style="background:#fff88f">Poder de eleger a maioria dos administradores</mark> `(CPC 18, p. 23–24)`.
+- ⚠️ **Limite societário de ações e capital votante mínimo para controle (art. 15, § 2º Lei 6.404/76):**
+  - O número de ações preferenciais sem direito a voto (ou com voto restrito) não pode ultrapassar **50% do total de ações emitidas**.
+  - Para obter e manter o controle desembolsando o capital mínimo estritamente necessário, a companhia precisa deter <mark style="background:#fff88f">50% das ações ordinárias + 1 ação</mark> (o que equivale a apenas **25% do capital social total + 1 ação ordinária**, quando a companhia emitir o teto de 50% em ações preferenciais sem voto) `(CPC 18, p. 24–25)`.
+
+> [!quote]- Texto literal: Art. 15, § 2º e Art. 243, § 2º da Lei 6.404/76 (CPC 18, p. 23, 25)
+> Art. 15. § 2º O número de ações preferenciais sem direito a voto, ou sujeitas a restrição no exercício desse direito, não pode ultrapassar 50% (cinquenta por cento) do total das ações emitidas.
+> Art. 243. § 2º Considera-se controlada a sociedade na qual a controladora, diretamente ou através de outras controladas, é titular de direitos de sócio que lhe assegurem, de modo permanente, preponderância nas deliberações sociais e o poder de eleger a maioria dos administradores.
+
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#CPC 36 - Demonstrações Consolidadas;|CPC 36 - Demonstrações Consolidadas]] — requisitos cumulativos de controle no CPC 36 (poder sobre a investida + exposição a retornos variáveis + capacidade de usar poder para afetar retornos).
+
+### 5. Aplicação do MEP
+- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
+
+**5.1. Mudanças na Participação Societária**
+
+Se a **participação societária** de entidade em coligada ou em ECC **for reduzida** → O Investimento **continuar a ser classificado como em coligada ou ECC:**
+
+- Investidora deve **reclassificar para DRE** a proporção da **receita ou despesa previamente reconhecida em Outros Resultados Abrangentes** que esteja relacionada com a redução na participação societária, caso referido ganho ou perda tivesse que ser reclassificado para a demonstração do resultado, como receita ou despesa, na eventual baixa e liquidação dos ativos e passivos relacionados.
+
+- **Diluição sem perda de controle vai para o PL, não para o resultado.** Quando a controlada aumenta o capital sem a participação da controladora e o percentual dela cai, mas o controle continua, a variação do investimento é transação de capital (transação entre sócios) e vai **<mark style="background:rgba(255,0,0,0.25)">direto ao patrimônio líquido</mark>**. Se houvesse perda de controle, o investimento seria baixado, a parte que sobrou remensurada a valor justo e o ganho ou a perda iriam para o resultado (CPC 36, itens 23 e 25) (PDF 26, p. 26).
+
+> [!quote]- Texto literal: CPC 36 (R3), item 23 (PDF 26, p. 26)
+> Mudanças na participação relativa da controladora sobre uma controlada que não resultem em perda de controle devem ser contabilizadas como transações de capital (ou seja, transações com sócios, na qualidade de proprietários).
+
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#CPC 36 - Demonstrações Consolidadas;|CPC 36 - Demonstrações Consolidadas]] — a mesma regra de transação de capital vale para a participação de não controladores no consolidado.
+
+**5.2. Lucro Não Realizado (LÑR)**  
+**Transações Intragrupo:**
+
+- Transação Ascendente **(Upstream)** → Da Investida para o Investidor.
+- Transação Descendente **(Downstream)** → Do Investidor para a Investida.
+
+📌 **LÑR** ⇒ Decorre da venda de ativos envolvendo Investidor e Investida.
+
+- O Lucro só será considerado **Realizado** quando os ativos forem **revendidos para terceiros.**
+- Em suma, o **LÑR** é o valor dos ativos que **ainda** **não foi revendido para terceiros.**
+
+**5.3. Exemplo — aquisição de controle sem mais-valia nem goodwill**
+
+Investidura adquire 80% da Investida (controlada, MEP). PL da investida = 300.000 → 80% = 240.000, valor exatamente pago: sem reconhecimento de valor justo dos ativos/passivos identificáveis (não há mais-valia) e sem diferença entre preço pago e PL adquirido (não há goodwill nem ganho por compra vantajosa).
+
+`D Investimento – Participação Societária 240.000 / C Caixa 240.000`
+
+Fatos subsequentes, aplicando os 80%:
+- Lucro líquido de 90.000 → `D Investimento 72.000 / C Resultado de Equivalência Patrimonial 72.000`
+- Dividendos de 22.500 → `D Dividendos a Receber 18.000 / C Investimento 18.000`
+
+Saldo do investimento no balanço individual: 240.000 + 72.000 − 18.000 = **294.000**.
+
+**Eventos que também alteram o Investimento pelo MEP, além de lucro/prejuízo/dividendos** — o [[#- Ajustes de Conversão de Câmbio (CPC 02);\|Ajuste Acumulado de Conversão (AAC)]] da investida no exterior, <mark style="background:rgba(255,0,0,0.25)">na proporção da participação</mark>:
+```
+AAC credor na investida (↑ Investimento)  D Investimento em Coligadas/Controladas/ECC / C AAC (PL)
+AAC devedor na investida (↓ Investimento) D AAC (PL) / C Investimento em Coligadas/Controladas/ECC
+```
+
+**Dinâmica Reflexa do MEP: Segregação DRE × PL/ORA × Ativo (Item 10 CPC 18 R3)**:
+O investimento é reconhecido inicialmente pelo custo e ajustado periodicamente pelas mutações do PL da investida `(CPC 18, p. 12, 50)`.
+
+| Evento na Investida | Reflexo no Balanço Individual da Investidora | Conta Contábil / Grupo | Trânsito na DRE? |
+| :--- | :--- | :--- | :--- |
+| **Lucro Líquido do exercício** | Aumenta o investimento (`% part. × Lucro`) | `D Investimentos / C Receita de REP` | **SIM (DRE)** |
+| **Prejuízo Líquido do exercício** | Reduz o investimento (`% part. × Prejuízo`) | `D Despesa/Perda de REP / C Investimentos` | **SIM (DRE)** |
+| **Outros Resultados Abrangentes (ORA/AAP/AAC)** | <mark style="background:rgba(255,0,0,0.25)">Ajusta o investimento na proporção detida</mark> | `D/C Investimentos / C/D ORA (PL da investidora)` | **NÃO (<mark style="background:rgba(255,0,0,0.25)">vai direto ao PL</mark>)** |
+| **Dividendos declarados/distribuídos** | Reduz o investimento (`% part. × Dividendos`) | `D Dividendos a Receber / C Investimentos` | **NÃO (reduz Ativo)** |
+
+> [!quote]- Texto literal: Item 10 do CPC 18 (R3) - Definição do Método da Equivalência Patrimonial (CPC 18, p. 12, 50)
+> 10. Pelo método da equivalência patrimonial, o investimento em coligada ou em empreendimento controlado em conjunto deve ser <mark style="background:rgba(255,0,0,0.25)">inicialmente reconhecido pelo custo</mark> e o seu valor contábil será aumentado ou diminuído pelo reconhecimento da participação do investidor nos lucros ou prejuízos do período, gerados pela investida após a aquisição. A participação do investidor no lucro ou prejuízo do período da investida deve ser reconhecida no resultado do investidor. As distribuições recebidas da investida reduzem o valor contábil do investimento. Ajustes no valor contábil do investimento também são necessários pelo reconhecimento da participação proporcional do investidor nas variações de saldo dos componentes dos outros resultados abrangentes da investida. Tais variações incluem aquelas decorrentes da reavaliação de ativos imobilizados, e das diferenças de conversão em moeda estrangeira, quando aplicável. A participação do investidor nessas mudanças deve ser reconhecida em outros resultados abrangentes do investidor.
+
+> [!tip]- Lupa: Segregação Reflexa no MEP (DRE × PL/ORA × Ativo)
+> **A ideia em uma frase:** O MEP espelha na investidora a exata natureza contábil da mutação na investida: <mark style="background:rgba(255,0,0,0.25)">o que foi resultado passa pela DRE</mark>; o que foi mutação direta de PL vai para ORA no PL; e dividendo é mera conversão interna do ativo que baixa o investimento sem gerar receita.
+> **O passo a passo com exemplo:** Cia Alfa adquire 50% da Cia Beta por R$ 100.000. No exercício, Beta apura: Lucro Líquido de R$ 40.000, destina R$ 10.000 para dividendos a pagar e reconhece R$ 5.000 em Ajuste de Avaliação Patrimonial / ORA credor (PL final = R$ 235.000) `(CPC 18, p. 51–55)`.
+> 1. *DRE (REP):* `R$ 40.000 × 50% = R$ 20.000` → `D Investimento 20.000 / C Receita com Equivalência Patrimonial (DRE) 20.000`.
+> 2. *PL da Investidora (ORA reflexo):* `R$ 5.000 × 50% = R$ 2.500` → `D Investimento 2.500 / C Outros Resultados Abrangentes (PL de Alfa) 2.500`. NÃO passa pela DRE!
+> 3. *Ativo (Dividendos):* `R$ 10.000 × 50% = R$ 5.000` → `D Dividendos a Receber (AC) 5.000 / C Investimento (ANC) 5.000`. Baixa o ativo; ZERO impacto no resultado.
+> - *Saldo final do Investimento:* 100.000 + 20.000 (REP) + 2.500 (ORA) − 5.000 (Dividendos) = **R$ 117.500** (= exatamente 50% do PL final de R$ 235.000).
+> **O erro clássico:** A banca soma a fatia de ORA (ou Ajuste de Conversão Cambial do CPC 02) dentro da "Receita com Equivalência Patrimonial" na DRE, quando ela deve transitar exclusivamente pelo patrimônio líquido via DRA; ou contabiliza dividendos recebidos no MEP como "Receita de Dividendos" (o que tributaria e duplicaria indevidamente o lucro já reconhecido pelo MEP).
+
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);|Ajustes de Conversão de Câmbio (CPC 02)]] — AAC compõe ORA e altera investimento sem transitar pela DRE; errou em 09/10 e 27/10.
+
+**Descontinuidade do MEP (Itens 20 e 22 do CPC 18 R3)**:
+A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0.25)">a partir da data em que o investimento deixar de ser coligada</mark> ou joint venture `(CPC 18, p. 58–59)`:
+- **Classificação como mantido para venda (CPC 31):** o investimento deixa de ser avaliado pelo MEP na data em que atender aos critérios do CPC 31 `(CPC 18, p. 58–59)`.
+- **Evolução para Controlada:** aplicam-se os procedimentos de combinação de negócios (CPC 15) e demonstrações consolidadas (CPC 36).
+- **Redução para Ativo Financeiro (CPC 48):** a participação remanescente é mensurada ao <mark style="background:#fff88f">valor justo</mark> na data da descontinuidade; a diferença entre o valor justo e o valor contábil anterior é reconhecida diretamente na DRE do período `(CPC 18, p. 59)`.
+- <mark style="background:#fff88f">Reclassificação compulsória de ORA para DRE:</mark> todo saldo previamente acumulado em Outros Resultados Abrangentes referente àquele investimento <mark style="background:rgba(255,0,0,0.25)">deve ser transferido para o resultado do exercício</mark> (reciclagem de ORA), na mesma proporção em que seria exigido se a investida tivesse alienado diretamente os ativos e passivos que originaram o ajuste `(CPC 18, p. 59)`.
+
+> [!quote]- Resumo (sem conferência literal): Itens 20 e 22 do CPC 18 (R3) - Descontinuidade do MEP (CPC 18, p. 58, 59)
+> 20. A entidade deve aplicar o Pronunciamento Técnico CPC 31 ao investimento, ou parcela de investimento, em coligada ou empreendimento controlado em conjunto que atenda aos critérios para ser classificado como mantido para venda.
+> 22. A entidade deve descontinuar o uso do método da equivalência patrimonial a partir da data em que seu investimento deixar de ser coligada ou empreendimento controlado em conjunto, como segue:
+> (a) se o investimento se tornar uma controlada, a entidade deve contabilizar seu investimento de acordo com o Pronunciamento Técnico CPC 15 e com o Pronunciamento Técnico CPC 36;
+> (b) se a participação remanescente na antiga coligada ou empreendimento controlado em conjunto for um ativo financeiro, a entidade deve mensurar a participação remanescente ao valor justo (...) e reconhecer no resultado a diferença entre esse valor justo e o valor contábil anterior;
+> (c) quando a entidade descontinuar o uso do método da equivalência patrimonial, a entidade deve contabilizar todos os montantes previamente reconhecidos em outros resultados abrangentes em relação àquele investimento na mesma base que seria exigida se a investida tivesse alienado diretamente os ativos ou passivos relacionados.
+
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Instrumentos Financeiros (CPC 48);|Instrumentos Financeiros (CPC 48)]] — mensuração a valor justo da fatia remanescente e reciclagem de ORA.
+
+**Requisitos das Demonstrações Contábeis para Aplicação do MEP (Itens 33 a 36 CPC 18 R3)**:
+- **Data das demonstrações e defasagem máxima:** utiliza-se a demonstração mais recente da coligada/controlada. Se o término do exercício for divergente, a investida elabora demonstrações na mesma data da investidora, salvo impraticabilidade, hipótese em que a defasagem máxima permitida é de <mark style="background:#fff88f">até 2 meses (60 dias)</mark>. Havendo defasagem, ajustam-se obrigatoriamente eventos relevantes ocorridos no intervalo `(CPC 18, p. 83–84, 92)`.
+- **Duração dos períodos:** os períodos contábeis cobertos nos relatórios da investidora e da investida devem possuir rigorosamente a **mesma duração** (ex.: 12 meses) `(CPC 18, p. 84, 92)`.
+- **Políticas e critérios contábeis uniformes:** as demonstrações contábeis devem ser preparadas sob políticas contábeis uniformes para eventos e transações similares. Se a investida adotar políticas divergentes das da investidora, <mark style="background:#fff88f">seus demonstrativos devem ser compulsoriamente ajustados antes de calcular o MEP</mark> `(CPC 18, p. 84, 92)`.
+
+> [!quote]- Texto literal: Itens 33, 34, 35 e 36 do CPC 18 (R3) - Demonstrações Contábeis para MEP (transcrição da aula 26, CPC 18, p. 83, 84)
+> 33. Deve ser utilizada a demonstração contábil mais recente da coligada ou do empreendimento controlado em conjunto para aplicação do método da equivalência patrimonial. Quando o término do exercício social do investidor for diferente daquele da investida, esta deve elaborar, para utilização por parte do investidor, demonstrações contábeis na mesma data das demonstrações do investidor, a menos que isso seja impraticável.
+> 34. De acordo com o disposto no item 33, quando as demonstrações contábeis da investida utilizadas para aplicação do método da equivalência patrimonial forem de data diferente da data usada pelo investidor, ajustes pertinentes devem ser feitos em decorrência dos efeitos de transações e eventos significativos que ocorrerem entre aquela data e a data das demonstrações contábeis do investidor. Independentemente disso, a defasagem máxima entre as datas de encerramento das demonstrações da investida e do investidor não deve ser superior a três meses. A duração dos períodos abrangidos nas demonstrações contábeis e qualquer diferença entre as respectivas datas de encerramento devem ser as mesmas de um período para outro.
+> 35. As demonstrações contábeis do investidor devem ser elaboradas utilizando práticas contábeis uniformes para eventos e transações de mesma natureza em circunstâncias semelhantes.
+> 36. Exceto pelo descrito no item 36A, se a investida utilizar práticas contábeis diferentes daquelas adotadas pelo investidor em eventos e transações de mesma natureza em circunstâncias semelhantes, devem ser efetuados ajustes necessários para adequar as demonstrações contábeis da investida às práticas contábeis do investidor quando da utilização destas para aplicação do método da equivalência patrimonial.
+> ⚠️ Auditoria de 27/11: a versão de 11/11 trocava a numeração (35 = ajustes, 36 = práticas uniformes) e dizia defasagem máxima de **dois meses**. A transcrição acima diz **três meses**; o CPC 36 (item B93) diz dois meses para a consolidação. Prazo do CPC 18 pendente de conferência no texto oficial.
+
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);|Políticas Contábeis (CPC 23)]] — necessidade de conciliação e harmonização de critérios antes do cálculo do MEP.
+
+**Prejuízos Apurados pela Investida que Superam o Investimento (Itens 38, 39 e 39A CPC 18 R3)**:
+- **Coligadas (itens 38 e 39):**
+  - Quando a parcela da investidora nos prejuízos igualar ou superar o valor contábil da sua participação, o investidor <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">descontinua o reconhecimento de perdas adicionais</mark></mark> (o saldo do investimento zera no balanço) `(CPC 18, p. 85, 87)`.
+  - Componentes de longo prazo que configurem extensão do investimento líquido (ex.: empréstimos subordinados sem intenção de liquidação, ações preferenciais): o prejuízo excedente é alocado a esses componentes na **ordem inversa de preferência na liquidação (*seniority*)** `(CPC 18, p. 85–86, 89)`.
+  - Perdas além de zero (e passivo): **somente** são reconhecidas na extensão em que o investidor tiver incorrido em obrigações legais ou construtivas (avales, garantias, compromissos formais) ou efetuado desembolsos em nome da investida `(CPC 18, p. 86, 89)`.
+  - Retomada do MEP: se a coligada voltar a apurar lucros, a investidora só retoma o reconhecimento de receitas de equivalência após a sua fatia nos lucros superar integralmente o saldo de perdas não reconhecidas `(CPC 18, p. 86)`.
+- **Controladas:**
+  - O prejuízo da controlada <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">continua sendo reconhecido integralmente</mark></mark> pela investidora no balanço individual, mesmo após o investimento ter sido reduzido a zero `(CPC 18, p. 89–91)`.
+  - A controladora reconhece uma **provisão para perdas (passivo a descoberto)** no passivo não circulante, garantindo que o patrimônio líquido e o resultado líquido do balanço individual sejam rigorosamente iguais aos obtidos no balanço consolidado `(CPC 18, p. 89–90)`.
+
+> [!quote]- Texto literal: Itens 38 e 39 do CPC 18 (R3) - Prejuízos da Investida Além do Investimento (CPC 18, p. 85, 86)
+> 38. Quando a participação do investidor nos prejuízos da coligada ou do empreendimento controlado em conjunto se igualar ou exceder o saldo contábil de sua participação na investida, o investidor deve descontinuar o reconhecimento de sua participação em perdas adicionais. A participação na investida deve ser o valor contábil do investimento nessa investida, avaliado pelo método da equivalência patrimonial, juntamente com alguma participação de longo prazo que, em essência, constitui parte do investimento líquido total do investidor na investida (...) O prejuízo reconhecido pelo método da equivalência patrimonial que exceda o investimento em ações ordinárias do investidor deve ser aplicado aos demais componentes que constituem a participação do investidor na investida em ordem inversa de interesse residual - seniority (isto é, prioridade na liquidação).
+> 39. Após reduzir, até zero, o saldo contábil da participação do investidor, perdas adicionais devem ser consideradas, e um passivo deve ser reconhecido, somente na extensão em que o investidor tiver incorrido em obrigações legais ou construtivas (não formalizadas) ou tiver feito pagamentos em nome da investida. Se a investida subsequentemente apurar lucros, o investidor deve retomar o reconhecimento de sua participação nesses lucros somente após o ponto em que a parte que lhe cabe nesses lucros posteriores se igualar à sua participação nas perdas não reconhecidas.
+> ⚠️ Auditoria de 27/11: saiu daqui um "item 39A" que não está na transcrição do CPC 18. A regra (no balanço individual, a controladora continua reconhecendo os prejuízos da controlada depois de zerar o investimento, com passivo, para o individual bater com o consolidado) aparece na aula 26 ligada ao art. 248 da Lei 6.404 e à ICPC 09, **sem número de item conferido**.
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q39 (gab. A · oficial)
+> **Trecho usado:** "Quando a parcela da investidora nos prejuízos igualar ou superar o valor contábil da sua participação, o investidor descontinua o reconhecimento de perdas adicionais (o…"
+> **Como cobrou:** cálculo — Prejuízo maior que o investimento no controle conjunto; a certa é "(A) D- Despesa de Equivalência Patrimonial - R$ 50.000; C- Investimentos - R$ 50.000."
+> **Lastro:** PDF p. 11 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q39]]
+
+> [!tip]- Lupa de prova: Prejuízo além do investimento
+> **O padrão:** prejuízo maior que o saldo, com a informação de que a investidora não responde pelos passivos. (padrão de 1 prova, não confirmado)
+> **A armadilha:** "Provisão para passivo a descoberto", que só cabe quando há obrigação assumida.
+> **Como resolver:** sem obrigação, a perda para no zero do investimento.
+
+> [!tip]- Lupa: Prejuízos Acumulados da Investida Além do Investimento (Coligada × Controlada)
+> **A ideia em uma frase:** O sócio de coligada tem responsabilidade limitada e cessa perdas no zero para não registrar passivo que não deve; já a controladora responde integralmente pelo grupo e provisiona passivo a descoberto no individual para espelhar o consolidado.
+> **O passo a passo com exemplo:** Cia Investidora detém participação com valor contábil de R$ 80.000. No período, a investida apura prejuízo gigantesco, e a cota-parte proporcional da investidora é de R$ 120.000 (excesso de R$ 40.000) `(CPC 18, p. 87–91)`.
+> 1. *Se for Coligada:* reconhece perda de MEP limitada a R$ 80.000 (`D Perda com MEP (Resultado) 80.000 / C Investimento 80.000`). O investimento fica com saldo ZERO. Os R$ 40.000 excedentes são anotados em notas explicativas/memória; nenhum passivo é lançado (salvo se houver garantia/aval formalizado). Se no ano seguinte a coligada lucrar R$ 50.000 (cota-parte R$ 20.000), a investidora não reconhece nada, restando R$ 20.000 de perdas a compensar.
+> 2. *Se for Controlada:* reconhece os R$ 120.000 de prejuízo integralmente (`D Perda com MEP (Resultado) 120.000 / C Investimento 80.000 / C Provisão para Perdas em Controladas (Passivo) 40.000`). O balanço individual assume o passivo a descoberto para que o seu PL individual coincida perfeitamente com o PL do balanço consolidado.
+> **O erro clássico:** A banca generaliza dizendo que "em qualquer aplicação do MEP o reconhecimento de perdas é limitado ao valor contábil do investimento". Falso: isso é regra de coligada e joint venture; para controladas, o reconhecimento de perdas é ilimitado e gera provisão passiva no balanço individual.
+
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Provisões (CPC 25);|Provisões (CPC 25)]] — provisão para perdas e passivo a descoberto por garantias e avais assumidos.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 18)
+> - FGV, ALE-GO 2026 (Analista de Controle Interno) → diluição da participação sem perda de controle lançada em "Outros Resultados" na DRE: incorreto, vai **direto ao patrimônio líquido** (gab. E, p. 26).
+> - FGV, CFC 2026 (Bacharel) → 70% de participação e lucro de 1.000.000, com 800.000 para reservas e 200.000 em dividendos: REP de **700.000**; a destinação do lucro não importa (gab. C, p. 35).
+> - FGV, CPRM 2025 (Analista em Geociências) → controlada 100% com lucro de 40.000 e dividendos de 10.000: receita de equivalência de **40.000**; dividendo não é receita (gab. D, p. 45).
+> - FGV, SEFAZ-MG 2023 (Auditor Fiscal) → 80% de participação, lucro de 10.000 e dividendos de 2.000: investimento sobe 8.000 e desce 1.600, saldo de **54.400** (gab. B, p. 48).
+> - FGV, Pref. São José dos Campos 2024 (Auditor Tributário), ALE-MA 2023 (Contador) → dividendos recebidos de investida pelo MEP: **redução em Investimentos** (gab. D, p. 47; gab. B, p. 55).
+> - FGV, AMAZUL 2026 (Contador) → DRE individual da controladora = resultado próprio (50.000) + equivalência (12.000) = **62.000**; somar receitas das duas é consolidar (gab. B, p. 24–25).
+> - FGV, AMAZUL 2026 (Contador) → prejuízo da investida gera resultado de equivalência **negativo**, na DRE (gab. D, p. 23).
+> - FGV, IMBEL 2021 (Analista Contábil) → resultado de equivalência é a **parcela dos resultados das investidas** reconhecida pelo MEP; não é dividendo, ganho na venda nem bonificação (gab. D, p. 58).
+> - FGV, ALE-AM 2025 (Contador) → impairment reconhecido na investida reduz, no balanço individual da investidora, a conta **Investimentos** (gab. A, p. 46).
+> - FGV, TCE-RR 2025 (Auditor de Controle Externo) → controlada 90%, investimento de 18.000 zerado pelos prejuízos e PL da investida negativo em 5.000: **passivo de 5.000** (a banca usou o passivo a descoberto inteiro) (gab. C, p. 37–38).
+> - FGV, SEFAZ-ES 2021 (Consultor do Tesouro) → prejuízo da controlada além do investimento: despesa de equivalência e **provisão para passivo a descoberto de 10.000** (gab. D, p. 57).
 
 ### 5. Resultado da Equivalência Patrimonial (REP)
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-27
@@ -6369,6 +7220,68 @@ Combo de prova: (1) ativo da entidade no exterior — (2) moeda funcional de lá
 - **Controlada**
     - O **Resultado Negativo** de Equivalência Patrimonial será reconhecido pelo **Valor Integral.**
 
+### 6. Resultado da Equivalência Patrimonial (REP)
+- [ ] status [dom:: 3.5] [peso:: 3]
+
+**No Cálculo da Equivalência Patrimonial:**
+- **Coligada** → **Eliminação do LÑR é Proporcional** à participação
+    - **1º** é deduzido o **LÑR**
+    - **2°** aplica-se o **% de Participação** da investidora.
+
+- **Controlada** → **Eliminação do LÑR é Integral**
+    - **1°** aplica-se o **% de Participação** da investidora.
+    - **2°** é deduzido todo o **LÑR.**
+
+<mark style="background:#fff88f">Em fórmula, a mesma ordem de operações acima:</mark>
+
+```
+Equivalência Patrimonial = Resultado da Investida × (% Participação)
+
+Coligada:   (Lucro da Coligada − LÑR) × (% Participação)
+Controlada: (Lucro da Controlada × % Participação) − LÑR
+
+LÑR = (Lucro da Operação Intragrupo) × (% de Mercadorias em Estoque)
+```
+
+![[Captura de Tela 2026-08-20 às 10.37.50.png|1182]]
+
+**Lucros Não Realizados em Transações Upstream e Downstream (Item 28 CPC 18 R3)**:
+- **Transação ascendente (*upstream*):** a investida vende para a investidora. O lucro fica no PL da investida.
+- **Transação descendente (*downstream*):** a investidora vende para a investida. O lucro fica no resultado da investidora.
+- **Tratamento por tipo de sociedade `(CPC 18, p. 60–63, 78–80)`:**
+  - *Coligadas:* elimina-se o lucro não realizado **proporcionalmente à participação** da investidora (a parcela de terceiros independentes é considerada realizada).
+  - *Controladas:* elimina-se **100% (integralmente)** o lucro não realizado nas operações entre controladora e controlada.
+- ⚠️ <mark style="background:#fff88f">Impacto dos Tributos sobre o Lucro Não Realizado (IRPJ e CSLL):</mark> o lucro não realizado a ser eliminado do cálculo do MEP é **sempre o valor líquido dos tributos incidentes** sobre a operação intragrupo!
+  $$\text{LÑR Líquido} = \text{LÑR Bruto} \times (1 - \text{Alíquota de Tributos})$$
+  Exemplo: lucro bruto de R$ 100.000 sob alíquota de 34% de IR/CSLL gera LÑR líquido de R$ 66.000 `(CPC 18, p. 74–76)`.
+- **Venda de ativo imobilizado entre companhias:** o LÑR é realizado gradualmente conforme o ativo adquirente for depreciado, amortizado ou alienado a terceiros:
+  $$\text{Ganho Não Realizado Líquido} = \text{Ganho na Venda} - \text{Depreciação Acumulada do Período}$$
+- **Prejuízos Não Realizados (item 29 CPC 18 R3):** prejuízos em transações intragrupo **não são eliminados** se a transação fornecer evidência de perda por redução ao valor recuperável (impairment) no ativo transferido `(CPC 18, p. 82–83)`.
+- **Ações Preferenciais com Dividendos Cumulativos (item 37 CPC 18 R3):** se terceiros detiverem ações preferenciais com dividendos cumulativos, o investidor deduz essa parcela do resultado da investida **antes** de aplicar o MEP, tenham os dividendos sido declarados ou não `(CPC 18, p. 85–86)`.
+
+> [!quote]- Resumo (sem conferência literal): Art. 248, I da Lei 6.404/76 e Itens 28, 29 e 37 do CPC 18 (R3) - Lucros Não Realizados (CPC 18, p. 60, 78, 82, 85)
+> Lei 6.404/76, art. 248, I: do valor do patrimônio líquido não serão computados os resultados não realizados decorrentes de negócios com a companhia, ou com outras sociedades coligadas à companhia, ou por ela controladas.
+> CPC 18, item 28: Os resultados decorrentes de transações ascendentes (upstream) e descendentes (downstream) (...) entre o investidor (incluindo suas controladas consolidadas) e a coligada ou o empreendimento controlado em conjunto devem ser reconhecidos nas demonstrações contábeis do investidor somente na extensão da participação de outros investidores sobre essa coligada ou empreendimento controlado em conjunto (...). A participação do investidor no resultado de coligada ou empreendimento controlado em conjunto resultante dessas transações deve ser eliminada.
+> CPC 18, item 29: Os prejuízos não realizados não devem ser eliminados se a transação fornecer evidência de perda por redução ao valor recuperável do ativo transferido.
+> CPC 18, item 37: Se a investida tiver ações preferenciais com direito a dividendo cumulativo em circulação que estiverem em poder de outras partes que não o investidor (...) o investidor deve calcular sua participação nos resultados do período da investida após ajustá-lo pela dedução dos dividendos pertinentes a essas ações, independentemente de eles terem sido declarados ou não.
+
+> [!tip]- Lupa: Cálculo do REP com Tributos e Transações Upstream/Downstream
+> **A ideia em uma frase:** Transação entre empresas do grupo não gera lucro para a entidade econômica enquanto o bem não sair para terceiros, mas o fisco já tributa o vendedor no momento da nota fiscal, gerando crédito tributário diferido que reduz o lucro a expurgar.
+> **O passo a passo com exemplo:** Cia Alfa possui 40% da Cia Beta (coligada). Beta teve lucro líquido de R$ 500.000. Durante o ano, Beta vendeu estoques para Alfa por R$ 100.000 com margem de lucro de 50% (lucro da venda = R$ 50.000). A mercadoria permaneceu 100% no estoque de Alfa ao final do exercício. Alíquota de IR/CSLL = 34% `(CPC 18, p. 74–76)`.
+> 1. *Lucro da operação intragrupo:* R$ 50.000.
+> 2. *Lucro não realizado líquido dos tributos:* $\text{R\$} 50.000 \times (1 - 0,34) = \text{R\$} 33.000$.
+> 3. *Lucro da investida ajustado para o MEP:* $\text{R\$} 500.000 - \text{R\$} 33.000 = \text{R\$} 467.000$.
+> 4. *Resultado da Equivalência Patrimonial (DRE de Alfa):* $\text{R\$} 467.000 \times 40\% = \mathbf{\text{R\$} 186.800}$.
+> *(Cálculo alternativo equivalente: $(500.000 \times 40\%) - (33.000 \times 40\%) = 200.000 - 13.200 = \text{R\$} 186.800$)*.
+> **O erro clássico:** Deduzir o lucro não realizado bruto (sem descontar os 34% de IR/CSLL), encontrando erradamente $\text{R\$} 500.000 - 50.000 = 450.000 \times 40\% = \text{R\$} 180.000$ (alternativa com pegadinha da FCC/FGV), ou eliminar 100% do lucro em coligadas em vez de eliminar apenas a parcela proporcional à participação detida.
+
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e|Tributos sobre Lucro (CPC 32)]] — tributos incidentes sobre lucros não realizados constituem ativos fiscais diferidos.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 18)
+> - FGV, SEFAZ-PR 2025 (Auditor Fiscal) → controlada vende veículo com lucro para a controladora (upstream): o lucro não realizado sai do REP, que fica em **−6.000** (gab. B, p. 39).
+> - FGV, CGE-SC 2023 (Auditor do Estado) → REP da controlada ajustado pela realização da mais-valia (depreciação dos veículos e impairment da marca, ambos a valor justo): **38.000** (gab. B, p. 50).
+> - FGV, SEFAZ-MT 2023 (Fiscal de Tributos) → REP de 80% ajustado pela realização da mais-valia dos estoques e do terreno vendidos: **23.200** (gab. C, p. 54).
+
 ### 7. Método do Custo
 - [ ] status [dom:: 4] [peso:: 3]
 
@@ -6386,6 +7299,45 @@ Combo de prova: (1) ativo da entidade no exterior — (2) moeda funcional de lá
         -   D – Dividendos a Receber  
               C – Investimento
 
+
+## - Goodwill
+- [ ] status [dom:: 3] [peso:: 3]
+
+<mark style="background:#fff88f">Goodwill × fundo de comércio × capital humano — a banca mistura as três definições numa questão de alternativas:</mark>
+- Localização estratégica do estabelecimento + carteira de clientes → **fundo de comércio** (valor do estabelecimento, capacidade de atrair freguesia), não goodwill.
+- Conjunto de capacidades técnicas e intelectuais dos empregados → **capital humano** (subconjunto do capital intelectual).
+- Soma dos bens incorpóreos ligados ao funcionamento da empresa (segurança, freguesia) → também **fundo de comércio**.
+- Elementos incorpóreos + boa reputação + capacidade de gerar lucros futuros + expectativa de rentabilidade **acima** do que os ativos identificáveis explicam sozinhos → **goodwill**.
+
+⚠️ O traço distintivo do goodwill não é "ter reputação" — é a expectativa de rentabilidade **superior** à explicada pelos ativos identificáveis.
+
+**Decomposição do Custo de Aquisição no MEP (CPC 18 R3 e CPC 15 R1)**:
+Ao adquirir participação avaliada por MEP com valor desembolsado superior ao patrimônio líquido contábil, o custo total de aquisição é decomposto em três parcelas `(CPC 18, p. 28–35)`:
+1. **Valor contábil do PL adquirido:** `% participação × PL Contábil da investida`.
+2. **Mais-valia dos ativos líquidos identificáveis:** `% participação × (Valor Justo dos Ativos e Passivos Identificáveis − PL Contábil)`.
+3. **Goodwill (ágio por expectativa de rentabilidade futura):** $\text{Valor Pago} - [\% \text{ participação} \times \text{Valor Justo dos Ativos Líquidos}]$.
+- <mark style="background:#fff88f">Compra Vantajosa (antigo deságio):</mark> ocorre quando o valor pago é inferior à participação no valor justo líquido dos ativos identificáveis. É reconhecida **imediatamente como receita no resultado do período (DRE)** na data da aquisição `(CPC 18, p. 31–32)`.
+- **Tratamento contábil no Balanço Individual vs Consolidado `(CPC 18, p. 30, 32–33)`:**
+  - *No Balanço Individual da investidora:* todo o valor pago permanece classificado em **Ativo Não Circulante – Investimentos** (controlado internamente em subcontas: Investimento em Coligadas/Controladas – Valor Patrimonial, Mais-Valia e Goodwill).
+  - *No Balanço Consolidado:* a Mais-valia é incorporada diretamente aos ativos e passivos correspondentes (ex.: Imobilizado), e o Goodwill é reclassificado para o **Ativo Intangível Consolidado**.
+- **Realização e Baixa:**
+  - A Mais-valia é realizada (reduzida contra o resultado da equivalência) na medida em que os ativos que a originaram forem depreciados, amortizados ou baixados/vendidos `(CPC 18, p. 31)`.
+  - O Goodwill <mark style="background:#fff88f">não é amortizável</mark>; submete-se exclusivamente ao teste anual de redução ao valor recuperável (*impairment test*, CPC 01) `(CPC 18, p. 31)`.
+
+> [!quote]- Resumo (sem conferência literal): Itens 10, 23 e 24 do CPC 18 (R3) c/c CPC 15 (R1) - Mais-Valia e Goodwill (CPC 18, p. 28, 30, 31)
+> 10. O investimento em coligada ou em empreendimento controlado em conjunto deve ser inicialmente reconhecido pelo custo (...).
+> 23. Na aquisição do investimento, qualquer diferença entre o custo do investimento e a parte do investidor no valor justo líquido dos ativos e passivos identificáveis da investida deve ser contabilizada como segue:
+> (a) o ágio por rentabilidade futura (goodwill) relativo a uma coligada ou a um empreendimento controlado em conjunto deve ser incluído no valor contábil do investimento. A amortização desse ágio não é permitida;
+> (b) qualquer parcela da participação do investidor no valor justo líquido dos ativos e passivos identificáveis da investida que exceder o custo do investimento (ganho por compra vantajosa) deve ser incluída como receita na determinação da participação do investidor no lucro ou prejuízo da investida no período em que o investimento for adquirido.
+> 24. Devem ser feitos ajustes apropriados na participação do investidor nos lucros ou prejuízos da investida após a aquisição para considerar, por exemplo, a depreciação dos ativos depreciáveis com base em seus valores justos na data da aquisição. Similarmente, devem ser feitos ajustes apropriados na participação do investidor nos lucros ou prejuízos da investida decorrentes de perdas por redução ao valor recuperável reconhecidas pela coligada ou pelo empreendimento controlado em conjunto, como no caso do ágio por expectativa de rentabilidade futura (goodwill) ou do ativo imobilizado.
+
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Combinação de Negócios (CPC 15);|Combinação de Negócios (CPC 15)]] — alocação do preço de compra e mensuração a valor justo; [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);|Redução ao Valor Recuperável (CPC 01)]] — teste anual obrigatório de impairment sobre o goodwill.
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 18)
+> - FGV, ALE-GO 2026 (Contador) → no balanço individual, o investimento entra pelo **custo pago**, com mais-valia e goodwill: 54.000 + 80.000 = **134.000** (gab. D, p. 27).
+> - FGV, Pref. São José dos Campos 2025 (Analista em Gestão Municipal) → 80% pagos por 8.000 sobre PL a valor justo de 10.000, sem ágio: **8.000 em Investimentos** no individual; participação de não controladores é coisa do consolidado (gab. A, p. 40).
+> - FGV, ALE-RO 2026 (Analista Legislativo) → preço pago = PL contábil (30.000) + mais-valia do terreno (2.000) + intangíveis (12.000) + goodwill (8.000) = **52.000** (gab. C, p. 30).
+> - FGV, ALE-GO 2026 (Contador) → despesa de amortização do goodwill: incorreta, **o goodwill não é amortizado**; só o impairment passa pelo resultado (gab. A, p. 29).
 
 ## - Combinação de Negócios (CPC 15);
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
@@ -6893,371 +7845,106 @@ $$\text{Lucro Não Realizado (LNR)} = \text{Lucro Bruto da Operação Intercompa
 > - [[#- Investimentos MEP (CPC 18);]]: a *joint venture* é avaliada pelo MEP do CPC 18.
 > - [[#- Partes Relacionadas (CPC 05);]]: dois empreendedores não são partes relacionadas só por compartilharem o controle de uma *joint venture* (CPC 05, item 11(b)).
 
-## - Investimentos MEP (CPC 18);
-- [x] status [dom:: 3] [peso:: 3] [prova:: 2] ✅ 2026-09-17
-- Resumo Tec
-(https://www.tecconcursos.com.br/aulas/materias/21/assuntos/674). 
-
-> [!warning]- Gabarito × nota
-> **Gabarito:** FGV 2022 · SEFAZ-AM (Prova II) · Q10, gab. B (oficial, definitivo): "(B) R$19.200."
-> **Nota:** a tabela de vendas downstream × upstream manda ratear o lucro não realizado das vendas ascendentes pela participação (R$19.840 neste caso).
-> **Pendência:** conferir no CPC 18 e na ICPC 09 qual eliminação vale no balanço individual da investidora; a questão fica fora do simulado. · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q10]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q11 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** caso concreto — Resultado da compradora na venda entre coligadas; a certa é "(A) Zero."
-> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q11]]
-
-**Classificação (Art. 179, III, Lei 6.404/76)** — participações permanentes em outras sociedades, não classificáveis no ativo circulante e não destinadas à manutenção da atividade da companhia, entram no Ativo Não Circulante – Investimentos, avaliadas por MEP.
-
-- **O que entra em Investimentos e o que não entra:** participação permanente em outras sociedades e imóvel para renda ficam no grupo Investimentos; aplicação financeira de longo prazo é ativo financeiro do **Realizável a Longo Prazo**. Na prova: 20.000 em aplicação de longo prazo, 30.000 em participação permanente e 50.000 em imóvel para aluguel dão Investimentos de **80.000** (PDF 26, p. 32).
-
-> [!quote]- Texto literal: Lei 6.404/1976, art. 179, III (PDF 26, p. 32)
-> III – em investimentos: as participações permanentes em outras sociedades e os direitos de qualquer natureza, não classificáveis no ativo circulante, e que não se destinem à manutenção da atividade da companhia ou empresa;
-
-**CPC 18 (R2)** - <mark style="background:#fff88f">Perda de influência significativa e a alienação de investimentos.</mark>
-**Valor do ganho:** **Valor recebido pela venda** +  **valor justo do que sobrou** +/- **Ajustes Acumulados de Conversão.**
-Valor da venda (75%): R$ 4.800.000
-Valor justo da participação remanescente (25%): R$ 1.500.000
-+/- Ajustes Acumulados de Conversão: R$ 200.000
-**Total:** R$ 4.800.000 + R$ 1.500.000 + R$ 200.000 = **R$ 6.500.000**
-**Agora é só fazer a diferença Valor do Ganho** **e Valor Contábil:**
-R$ 6.500.000 - R$ 4.600.000 = **R$ 1.900.000**
-
-**Método de Custo (Lei 6.404/76 × Normas Internacionais / CPC 48)**:
-- **Lei 6.404/76 (art. 183, III e IV c/c art. 248):** o custo de aquisição é o critério residual para participações societárias permanentes fora do alcance do MEP. Deduz-se provisão para perdas prováveis se a perda for comprovada como permanente `(CPC 18, p. 6–7)`.
-- **Bonificações em ações/quotas sem custo adicional:** <mark style="background:#fff88f">não alteram o valor contábil do investimento</mark> (art. 183, III); alteram unicamente a quantidade de ações detidas e diminuem o custo médio unitário `(CPC 18, p. 6)`.
-- ⚠️ **Tratamento dos dividendos no método de custo (art. 416 do RIR/Decreto 9.580/2018):**
-  - *<mark style="background:rgba(255,0,0,0.25)">Recebidos até 6 meses após a aquisição</mark> (ou se a distribuição já estava deliberada/acordada na compra):* são registrados como **<mark style="background:rgba(255,0,0,0.25)">redução do custo do investimento</mark>** (`D Dividendos a Receber / C Investimento`), pois o preço pago já embutia esse resultado `(CPC 18, p. 8–9)`.
-  - *Recebidos após 6 meses (regra geral):* são reconhecidos como **receita de dividendos na DRE** (`D Dividendos a Receber / C Receita de Dividendos - Resultado`) na data da distribuição formal `(CPC 18, p. 9–10)`.
-- **Normas Internacionais / CPC 48:** investimentos permanentes em instrumentos patrimoniais devem ser mensurados a **Valor Justo** (CPC 48); o método de custo é estritamente excepcional, admitido apenas quando não houver mensuração confiável a valor justo `(CPC 18, p. 35–37)`.
-
-> [!quote]- Texto literal: Art. 183, III e IV da Lei 6.404/76 (CPC 18, p. 6)
-> Art. 183. No balanço, os elementos do ativo serão avaliados segundo os seguintes critérios:
-> III - os investimentos em participação no capital social de outras sociedades, ressalvado o disposto nos artigos 248 a 250, pelo custo de aquisição, deduzido de provisão para perdas prováveis na realização do seu valor, quando essa perda estiver comprovada como permanente, e que não será modificado em razão do recebimento, sem custo para a companhia, de ações ou quotas bonificadas;
-> IV - os demais investimentos, pelo custo de aquisição, deduzido de provisão para atender às perdas prováveis na realização do seu valor, ou para redução do custo de aquisição ao valor de mercado, quando este for inferior;
-
-> [!quote]- Texto literal: Art. 416 do Decreto nº 9.580/2018 - RIR (CPC 18, p. 8)
-> Art. 416. Os lucros ou os dividendos recebidos pela pessoa jurídica, em decorrência de participação societária avaliada pelo custo de aquisição, <mark style="background:rgba(255,0,0,0.25)">adquirida até seis meses antes da data da sua percepção</mark>, serão registrados pelo contribuinte como diminuição do valor do custo e não influenciarão as contas de resultado.
-
-> [!quote]- Texto literal: Item B5.2.3 do CPC 48 - Instrumentos Financeiros (CPC 18, p. 37)
-> B5.2.3 Todos os investimentos em instrumentos patrimoniais e contratos relativos a esses instrumentos devem ser mensurados ao valor justo. Contudo, em circunstâncias limitadas, o custo pode ser uma estimativa apropriada do valor justo. Esse pode ser o caso se não houver informações suficientes mais recentes disponíveis para mensurar o valor justo, ou se houver ampla gama de mensurações ao valor justo possíveis e o custo representar a melhor estimativa do valor justo nessa gama.
-
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Instrumentos Financeiros (CPC 48);|Instrumentos Financeiros (CPC 48)]] — mensuração residual a custo quando valor justo for inviável.
-
-**Conceito de Coligada e Influência Significativa (Art. 243 Lei 6.404/76 e CPC 18 R3)**:
-- **Coligada:** entidade sobre a qual o investidor detém <mark style="background:#fff88f">influência significativa</mark>, sem controlá-la (art. 243, § 1º Lei 6.404 e item 3 CPC 18 R3) `(CPC 18, p. 26, 46)`.
-- **Presunção relativa de 20%:** presume-se influência significativa quando o investidor detém direta ou indiretamente <mark style="background:#fff88f">20% ou mais do capital votante</mark> da investida (art. 243, § 5º da Lei 6.404 e item 5 do CPC 18 R3). Menos de 20% presume ausência de influência, salvo se claramente demonstrada. Admite prova em contrário (presunção *juris tantum*). A propriedade majoritária por terceiro não impede que o investidor minoritário tenha influência significativa `(CPC 18, p. 26–27, 47)`.
-- **Rol de 5 evidências da influência significativa (item 6 CPC 18 R3):**
-  1. Representação no conselho de administração ou na diretoria;
-  2. Participação nos processos de elaboração de políticas, inclusive decisões sobre dividendos e distribuições;
-  3. Operações materiais entre o investidor e a investida;
-  4. Intercâmbio de diretores ou gerentes;
-  5. Fornecimento de informação técnica essencial `(CPC 18, p. 27, 48–49)`.
-  ⚠️ Banca tenta induzir a erro incluindo "posse de ações preferenciais sem voto" ou "fazer parte do quadro de acionistas" como presunção legal (falso: a presunção legal é restrita ao capital votante, e as evidências qualitativas exigem efetiva atuação nas políticas e gestão).
-
-> [!quote]- Texto literal: Art. 243, §§ 1º, 4º e 5º da Lei 6.404/76 (CPC 18, p. 26, 47)
-> Art. 243. § 1º São coligadas as sociedades nas quais a investidora tenha influência significativa.
-> § 4º Considera-se que há influência significativa quando a investidora detém ou exerce o poder de participar nas decisões das políticas financeira ou operacional da investida, sem controlá-la.
-> § 5º É presumida influência significativa quando a investidora for titular de 20% (vinte por cento) ou mais do capital votante da investida, sem controlá-la.
-
-> [!quote]- Texto literal: Itens 5 e 6 do CPC 18 (R3) - Evidências de Influência Significativa (CPC 18, p. 47, 48)
-> 5. Se o investidor mantém direta ou indiretamente (por meio de controladas, por exemplo), vinte por cento ou mais do poder de voto da investida, presume-se que ele tenha influência significativa, a menos que possa ser claramente demonstrado o contrário. Por outro lado, se o investidor detém, direta ou indiretamente (por meio de controladas, por exemplo), menos de vinte por cento do poder de voto da investida, presume-se que ele não tenha influência significativa, a menos que essa influência possa ser claramente demonstrada. A propriedade substancial ou majoritária da investida por outro investidor não necessariamente impede que um investidor tenha influência significativa sobre ela.
-> 6. A existência de influência significativa por investidor geralmente é evidenciada por um ou mais das seguintes formas:
-> (a) representação no conselho de administração ou na diretoria da investida;
-> (b) participação nos processos de elaboração de políticas, inclusive em decisões sobre dividendos e outras distribuições;
-> (c) operações materiais entre o investidor e a investida;
-> (d) intercâmbio de diretores ou gerentes; ou
-> (e) fornecimento de informação técnica essencial.
-
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#4.2. Controle Direto e Indireto|Controle Direto e Indireto]] — fronteira entre influência significativa (coligada) e preponderância permanente (controlada).
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 18)
-> - FGV, ALE-RO 2026 (Técnico em Contabilidade) → grupo Investimentos com participação permanente (30.000) e imóvel para aluguel (50.000), sem a aplicação de longo prazo: **80.000** (gab. D, p. 32).
-> - FGV, RFB 2023 (Analista Tributário) → há influência significativa quando a investidora tem o **poder de participar das decisões financeiras ou operacionais** da investida, sem controlá-la (gab. E, p. 52).
-> - FGV, CFC 2026 (Perito Contábil) → investidor que participa das decisões financeiras e operacionais relevantes: **MEP** (gab. C, p. 33).
-> - FGV, CFC 2026 (Bacharel) → presunção de 20% e representação no conselho como evidência: certas; "abaixo de 20% nunca há influência" está errada (gab. D, p. 36).
-> - FGV, CFC 2025 (Bacharel) e CGE-SC 2023 (Auditor do Estado) → não é evidência de influência significativa: **indicação de funcionários** / **intercâmbio frequente de empregados**; a lista do CPC fala em intercâmbio de **diretores ou gerentes** (gab. A, p. 42; gab. A, p. 49).
-> - FGV, TCE-TO 2022 (Auditor de Controle Externo) → dois membros no conselho de administração e preferência na distribuição dos produtos: **equivalência patrimonial** (gab. C, p. 56).
-> - FGV, Nittrans 2025 (Contador) → controladas com 100% e 80% e coligada com influência: MEP nas **três** (gab. E, p. 44).
-> - FGV, CFC 2025 (Perito) → 18% do capital votante, com conselheiro indicado, participação nas decisões estratégicas e tecnologia exclusiva: **há influência significativa** (os 20% são presunção relativa) (gab. C, PDF 26 p. 42).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q43 (gab. E · oficial)
-> **Trecho usado:** "§ 4º Considera-se que há influência significativa quando a investidora detém ou exerce o poder de participar…"
-> **Como cobrou:** literalidade — Lei 6.404 art. 243, §§ 1º e 4º (distratoras usam critérios revogados 'relevância'/10% PL e trocam 20% votante por 15% preferenciais)
-> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q43]]
-
-### 4.2. Controle Direto e Indireto
-- [ ] status [dom:: 3] [peso:: 3]
-O controle pode ser exercido direta ou indiretamente:
-- **Controle direto:** a própria investidora possui os direitos que lhe asseguram poder sobre a investida;
-- **Controle indireto:** o poder é exercido por intermédio de uma ou mais sociedades controladas.
-Considere que a empresa A controle a empresa B e que a empresa B controle a empresa C. Nesse caso:
-- B controla C **diretamente**;
-- A controla B **diretamente**;
-- A controla C **indiretamente**, por intermédio de B.
-![[Pasted image 20260820102949.png|582]]
-
-**Definição Societária de Controle (Art. 243, § 2º Lei 6.404/76)**:
-- Considera-se controlada a sociedade na qual a controladora, diretamente ou por meio de outras controladas, é titular de direitos de sócio que lhe assegurem, de modo permanente:
-  1. <mark style="background:#fff88f">Preponderância nas deliberações sociais</mark> (Assembleia Geral); e
-  2. <mark style="background:#fff88f">Poder de eleger a maioria dos administradores</mark> `(CPC 18, p. 23–24)`.
-- ⚠️ **Limite societário de ações e capital votante mínimo para controle (art. 15, § 2º Lei 6.404/76):**
-  - O número de ações preferenciais sem direito a voto (ou com voto restrito) não pode ultrapassar **50% do total de ações emitidas**.
-  - Para obter e manter o controle desembolsando o capital mínimo estritamente necessário, a companhia precisa deter <mark style="background:#fff88f">50% das ações ordinárias + 1 ação</mark> (o que equivale a apenas **25% do capital social total + 1 ação ordinária**, quando a companhia emitir o teto de 50% em ações preferenciais sem voto) `(CPC 18, p. 24–25)`.
-
-> [!quote]- Texto literal: Art. 15, § 2º e Art. 243, § 2º da Lei 6.404/76 (CPC 18, p. 23, 25)
-> Art. 15. § 2º O número de ações preferenciais sem direito a voto, ou sujeitas a restrição no exercício desse direito, não pode ultrapassar 50% (cinquenta por cento) do total das ações emitidas.
-> Art. 243. § 2º Considera-se controlada a sociedade na qual a controladora, diretamente ou através de outras controladas, é titular de direitos de sócio que lhe assegurem, de modo permanente, preponderância nas deliberações sociais e o poder de eleger a maioria dos administradores.
-
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#CPC 36 - Demonstrações Consolidadas;|CPC 36 - Demonstrações Consolidadas]] — requisitos cumulativos de controle no CPC 36 (poder sobre a investida + exposição a retornos variáveis + capacidade de usar poder para afetar retornos).
-
-### 5. Aplicação do MEP
-- [ ] status [dom:: 3] [peso:: 3] [prova:: 1]
-
-**5.1. Mudanças na Participação Societária**
-
-Se a **participação societária** de entidade em coligada ou em ECC **for reduzida** → O Investimento **continuar a ser classificado como em coligada ou ECC:**
-
-- Investidora deve **reclassificar para DRE** a proporção da **receita ou despesa previamente reconhecida em Outros Resultados Abrangentes** que esteja relacionada com a redução na participação societária, caso referido ganho ou perda tivesse que ser reclassificado para a demonstração do resultado, como receita ou despesa, na eventual baixa e liquidação dos ativos e passivos relacionados.
-
-- **Diluição sem perda de controle vai para o PL, não para o resultado.** Quando a controlada aumenta o capital sem a participação da controladora e o percentual dela cai, mas o controle continua, a variação do investimento é transação de capital (transação entre sócios) e vai **<mark style="background:rgba(255,0,0,0.25)">direto ao patrimônio líquido</mark>**. Se houvesse perda de controle, o investimento seria baixado, a parte que sobrou remensurada a valor justo e o ganho ou a perda iriam para o resultado (CPC 36, itens 23 e 25) (PDF 26, p. 26).
-
-> [!quote]- Texto literal: CPC 36 (R3), item 23 (PDF 26, p. 26)
-> Mudanças na participação relativa da controladora sobre uma controlada que não resultem em perda de controle devem ser contabilizadas como transações de capital (ou seja, transações com sócios, na qualidade de proprietários).
-
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#CPC 36 - Demonstrações Consolidadas;|CPC 36 - Demonstrações Consolidadas]] — a mesma regra de transação de capital vale para a participação de não controladores no consolidado.
-
-**5.2. Lucro Não Realizado (LÑR)**  
-**Transações Intragrupo:**
-
-- Transação Ascendente **(Upstream)** → Da Investida para o Investidor.
-- Transação Descendente **(Downstream)** → Do Investidor para a Investida.
-
-📌 **LÑR** ⇒ Decorre da venda de ativos envolvendo Investidor e Investida.
-
-- O Lucro só será considerado **Realizado** quando os ativos forem **revendidos para terceiros.**
-- Em suma, o **LÑR** é o valor dos ativos que **ainda** **não foi revendido para terceiros.**
-
-**5.3. Exemplo — aquisição de controle sem mais-valia nem goodwill**
-
-Investidura adquire 80% da Investida (controlada, MEP). PL da investida = 300.000 → 80% = 240.000, valor exatamente pago: sem reconhecimento de valor justo dos ativos/passivos identificáveis (não há mais-valia) e sem diferença entre preço pago e PL adquirido (não há goodwill nem ganho por compra vantajosa).
-
-`D Investimento – Participação Societária 240.000 / C Caixa 240.000`
-
-Fatos subsequentes, aplicando os 80%:
-- Lucro líquido de 90.000 → `D Investimento 72.000 / C Resultado de Equivalência Patrimonial 72.000`
-- Dividendos de 22.500 → `D Dividendos a Receber 18.000 / C Investimento 18.000`
-
-Saldo do investimento no balanço individual: 240.000 + 72.000 − 18.000 = **294.000**.
-
-**Eventos que também alteram o Investimento pelo MEP, além de lucro/prejuízo/dividendos** — o [[#- Ajustes de Conversão de Câmbio (CPC 02);\|Ajuste Acumulado de Conversão (AAC)]] da investida no exterior, <mark style="background:rgba(255,0,0,0.25)">na proporção da participação</mark>:
-```
-AAC credor na investida (↑ Investimento)  D Investimento em Coligadas/Controladas/ECC / C AAC (PL)
-AAC devedor na investida (↓ Investimento) D AAC (PL) / C Investimento em Coligadas/Controladas/ECC
-```
-
-**Dinâmica Reflexa do MEP: Segregação DRE × PL/ORA × Ativo (Item 10 CPC 18 R3)**:
-O investimento é reconhecido inicialmente pelo custo e ajustado periodicamente pelas mutações do PL da investida `(CPC 18, p. 12, 50)`.
-
-| Evento na Investida | Reflexo no Balanço Individual da Investidora | Conta Contábil / Grupo | Trânsito na DRE? |
-| :--- | :--- | :--- | :--- |
-| **Lucro Líquido do exercício** | Aumenta o investimento (`% part. × Lucro`) | `D Investimentos / C Receita de REP` | **SIM (DRE)** |
-| **Prejuízo Líquido do exercício** | Reduz o investimento (`% part. × Prejuízo`) | `D Despesa/Perda de REP / C Investimentos` | **SIM (DRE)** |
-| **Outros Resultados Abrangentes (ORA/AAP/AAC)** | <mark style="background:rgba(255,0,0,0.25)">Ajusta o investimento na proporção detida</mark> | `D/C Investimentos / C/D ORA (PL da investidora)` | **NÃO (<mark style="background:rgba(255,0,0,0.25)">vai direto ao PL</mark>)** |
-| **Dividendos declarados/distribuídos** | Reduz o investimento (`% part. × Dividendos`) | `D Dividendos a Receber / C Investimentos` | **NÃO (reduz Ativo)** |
-
-> [!quote]- Texto literal: Item 10 do CPC 18 (R3) - Definição do Método da Equivalência Patrimonial (CPC 18, p. 12, 50)
-> 10. Pelo método da equivalência patrimonial, o investimento em coligada ou em empreendimento controlado em conjunto deve ser <mark style="background:rgba(255,0,0,0.25)">inicialmente reconhecido pelo custo</mark> e o seu valor contábil será aumentado ou diminuído pelo reconhecimento da participação do investidor nos lucros ou prejuízos do período, gerados pela investida após a aquisição. A participação do investidor no lucro ou prejuízo do período da investida deve ser reconhecida no resultado do investidor. As distribuições recebidas da investida reduzem o valor contábil do investimento. Ajustes no valor contábil do investimento também são necessários pelo reconhecimento da participação proporcional do investidor nas variações de saldo dos componentes dos outros resultados abrangentes da investida. Tais variações incluem aquelas decorrentes da reavaliação de ativos imobilizados, e das diferenças de conversão em moeda estrangeira, quando aplicável. A participação do investidor nessas mudanças deve ser reconhecida em outros resultados abrangentes do investidor.
-
-> [!tip]- Lupa: Segregação Reflexa no MEP (DRE × PL/ORA × Ativo)
-> **A ideia em uma frase:** O MEP espelha na investidora a exata natureza contábil da mutação na investida: <mark style="background:rgba(255,0,0,0.25)">o que foi resultado passa pela DRE</mark>; o que foi mutação direta de PL vai para ORA no PL; e dividendo é mera conversão interna do ativo que baixa o investimento sem gerar receita.
-> **O passo a passo com exemplo:** Cia Alfa adquire 50% da Cia Beta por R$ 100.000. No exercício, Beta apura: Lucro Líquido de R$ 40.000, destina R$ 10.000 para dividendos a pagar e reconhece R$ 5.000 em Ajuste de Avaliação Patrimonial / ORA credor (PL final = R$ 235.000) `(CPC 18, p. 51–55)`.
-> 1. *DRE (REP):* `R$ 40.000 × 50% = R$ 20.000` → `D Investimento 20.000 / C Receita com Equivalência Patrimonial (DRE) 20.000`.
-> 2. *PL da Investidora (ORA reflexo):* `R$ 5.000 × 50% = R$ 2.500` → `D Investimento 2.500 / C Outros Resultados Abrangentes (PL de Alfa) 2.500`. NÃO passa pela DRE!
-> 3. *Ativo (Dividendos):* `R$ 10.000 × 50% = R$ 5.000` → `D Dividendos a Receber (AC) 5.000 / C Investimento (ANC) 5.000`. Baixa o ativo; ZERO impacto no resultado.
-> - *Saldo final do Investimento:* 100.000 + 20.000 (REP) + 2.500 (ORA) − 5.000 (Dividendos) = **R$ 117.500** (= exatamente 50% do PL final de R$ 235.000).
-> **O erro clássico:** A banca soma a fatia de ORA (ou Ajuste de Conversão Cambial do CPC 02) dentro da "Receita com Equivalência Patrimonial" na DRE, quando ela deve transitar exclusivamente pelo patrimônio líquido via DRA; ou contabiliza dividendos recebidos no MEP como "Receita de Dividendos" (o que tributaria e duplicaria indevidamente o lucro já reconhecido pelo MEP).
-
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Ajustes de Conversão de Câmbio (CPC 02);|Ajustes de Conversão de Câmbio (CPC 02)]] — AAC compõe ORA e altera investimento sem transitar pela DRE; errou em 09/10 e 27/10.
-
-**Descontinuidade do MEP (Itens 20 e 22 do CPC 18 R3)**:
-A entidade deve descontinuar o uso do MEP <mark style="background:rgba(255,0,0,0.25)">a partir da data em que o investimento deixar de ser coligada</mark> ou joint venture `(CPC 18, p. 58–59)`:
-- **Classificação como mantido para venda (CPC 31):** o investimento deixa de ser avaliado pelo MEP na data em que atender aos critérios do CPC 31 `(CPC 18, p. 58–59)`.
-- **Evolução para Controlada:** aplicam-se os procedimentos de combinação de negócios (CPC 15) e demonstrações consolidadas (CPC 36).
-- **Redução para Ativo Financeiro (CPC 48):** a participação remanescente é mensurada ao <mark style="background:#fff88f">valor justo</mark> na data da descontinuidade; a diferença entre o valor justo e o valor contábil anterior é reconhecida diretamente na DRE do período `(CPC 18, p. 59)`.
-- <mark style="background:#fff88f">Reclassificação compulsória de ORA para DRE:</mark> todo saldo previamente acumulado em Outros Resultados Abrangentes referente àquele investimento <mark style="background:rgba(255,0,0,0.25)">deve ser transferido para o resultado do exercício</mark> (reciclagem de ORA), na mesma proporção em que seria exigido se a investida tivesse alienado diretamente os ativos e passivos que originaram o ajuste `(CPC 18, p. 59)`.
-
-> [!quote]- Resumo (sem conferência literal): Itens 20 e 22 do CPC 18 (R3) - Descontinuidade do MEP (CPC 18, p. 58, 59)
-> 20. A entidade deve aplicar o Pronunciamento Técnico CPC 31 ao investimento, ou parcela de investimento, em coligada ou empreendimento controlado em conjunto que atenda aos critérios para ser classificado como mantido para venda.
-> 22. A entidade deve descontinuar o uso do método da equivalência patrimonial a partir da data em que seu investimento deixar de ser coligada ou empreendimento controlado em conjunto, como segue:
-> (a) se o investimento se tornar uma controlada, a entidade deve contabilizar seu investimento de acordo com o Pronunciamento Técnico CPC 15 e com o Pronunciamento Técnico CPC 36;
-> (b) se a participação remanescente na antiga coligada ou empreendimento controlado em conjunto for um ativo financeiro, a entidade deve mensurar a participação remanescente ao valor justo (...) e reconhecer no resultado a diferença entre esse valor justo e o valor contábil anterior;
-> (c) quando a entidade descontinuar o uso do método da equivalência patrimonial, a entidade deve contabilizar todos os montantes previamente reconhecidos em outros resultados abrangentes em relação àquele investimento na mesma base que seria exigida se a investida tivesse alienado diretamente os ativos ou passivos relacionados.
-
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Instrumentos Financeiros (CPC 48);|Instrumentos Financeiros (CPC 48)]] — mensuração a valor justo da fatia remanescente e reciclagem de ORA.
-
-**Requisitos das Demonstrações Contábeis para Aplicação do MEP (Itens 33 a 36 CPC 18 R3)**:
-- **Data das demonstrações e defasagem máxima:** utiliza-se a demonstração mais recente da coligada/controlada. Se o término do exercício for divergente, a investida elabora demonstrações na mesma data da investidora, salvo impraticabilidade, hipótese em que a defasagem máxima permitida é de <mark style="background:#fff88f">até 2 meses (60 dias)</mark>. Havendo defasagem, ajustam-se obrigatoriamente eventos relevantes ocorridos no intervalo `(CPC 18, p. 83–84, 92)`.
-- **Duração dos períodos:** os períodos contábeis cobertos nos relatórios da investidora e da investida devem possuir rigorosamente a **mesma duração** (ex.: 12 meses) `(CPC 18, p. 84, 92)`.
-- **Políticas e critérios contábeis uniformes:** as demonstrações contábeis devem ser preparadas sob políticas contábeis uniformes para eventos e transações similares. Se a investida adotar políticas divergentes das da investidora, <mark style="background:#fff88f">seus demonstrativos devem ser compulsoriamente ajustados antes de calcular o MEP</mark> `(CPC 18, p. 84, 92)`.
-
-> [!quote]- Texto literal: Itens 33, 34, 35 e 36 do CPC 18 (R3) - Demonstrações Contábeis para MEP (transcrição da aula 26, CPC 18, p. 83, 84)
-> 33. Deve ser utilizada a demonstração contábil mais recente da coligada ou do empreendimento controlado em conjunto para aplicação do método da equivalência patrimonial. Quando o término do exercício social do investidor for diferente daquele da investida, esta deve elaborar, para utilização por parte do investidor, demonstrações contábeis na mesma data das demonstrações do investidor, a menos que isso seja impraticável.
-> 34. De acordo com o disposto no item 33, quando as demonstrações contábeis da investida utilizadas para aplicação do método da equivalência patrimonial forem de data diferente da data usada pelo investidor, ajustes pertinentes devem ser feitos em decorrência dos efeitos de transações e eventos significativos que ocorrerem entre aquela data e a data das demonstrações contábeis do investidor. Independentemente disso, a defasagem máxima entre as datas de encerramento das demonstrações da investida e do investidor não deve ser superior a três meses. A duração dos períodos abrangidos nas demonstrações contábeis e qualquer diferença entre as respectivas datas de encerramento devem ser as mesmas de um período para outro.
-> 35. As demonstrações contábeis do investidor devem ser elaboradas utilizando práticas contábeis uniformes para eventos e transações de mesma natureza em circunstâncias semelhantes.
-> 36. Exceto pelo descrito no item 36A, se a investida utilizar práticas contábeis diferentes daquelas adotadas pelo investidor em eventos e transações de mesma natureza em circunstâncias semelhantes, devem ser efetuados ajustes necessários para adequar as demonstrações contábeis da investida às práticas contábeis do investidor quando da utilização destas para aplicação do método da equivalência patrimonial.
-> ⚠️ Auditoria de 27/11: a versão de 11/11 trocava a numeração (35 = ajustes, 36 = práticas uniformes) e dizia defasagem máxima de **dois meses**. A transcrição acima diz **três meses**; o CPC 36 (item B93) diz dois meses para a consolidação. Prazo do CPC 18 pendente de conferência no texto oficial.
-
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Políticas, erros e estimativas contábeis (CPC 23);|Políticas Contábeis (CPC 23)]] — necessidade de conciliação e harmonização de critérios antes do cálculo do MEP.
-
-**Prejuízos Apurados pela Investida que Superam o Investimento (Itens 38, 39 e 39A CPC 18 R3)**:
-- **Coligadas (itens 38 e 39):**
-  - Quando a parcela da investidora nos prejuízos igualar ou superar o valor contábil da sua participação, o investidor <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">descontinua o reconhecimento de perdas adicionais</mark></mark> (o saldo do investimento zera no balanço) `(CPC 18, p. 85, 87)`.
-  - Componentes de longo prazo que configurem extensão do investimento líquido (ex.: empréstimos subordinados sem intenção de liquidação, ações preferenciais): o prejuízo excedente é alocado a esses componentes na **ordem inversa de preferência na liquidação (*seniority*)** `(CPC 18, p. 85–86, 89)`.
-  - Perdas além de zero (e passivo): **somente** são reconhecidas na extensão em que o investidor tiver incorrido em obrigações legais ou construtivas (avales, garantias, compromissos formais) ou efetuado desembolsos em nome da investida `(CPC 18, p. 86, 89)`.
-  - Retomada do MEP: se a coligada voltar a apurar lucros, a investidora só retoma o reconhecimento de receitas de equivalência após a sua fatia nos lucros superar integralmente o saldo de perdas não reconhecidas `(CPC 18, p. 86)`.
-- **Controladas:**
-  - O prejuízo da controlada <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">continua sendo reconhecido integralmente</mark></mark> pela investidora no balanço individual, mesmo após o investimento ter sido reduzido a zero `(CPC 18, p. 89–91)`.
-  - A controladora reconhece uma **provisão para perdas (passivo a descoberto)** no passivo não circulante, garantindo que o patrimônio líquido e o resultado líquido do balanço individual sejam rigorosamente iguais aos obtidos no balanço consolidado `(CPC 18, p. 89–90)`.
-
-> [!quote]- Texto literal: Itens 38 e 39 do CPC 18 (R3) - Prejuízos da Investida Além do Investimento (CPC 18, p. 85, 86)
-> 38. Quando a participação do investidor nos prejuízos da coligada ou do empreendimento controlado em conjunto se igualar ou exceder o saldo contábil de sua participação na investida, o investidor deve descontinuar o reconhecimento de sua participação em perdas adicionais. A participação na investida deve ser o valor contábil do investimento nessa investida, avaliado pelo método da equivalência patrimonial, juntamente com alguma participação de longo prazo que, em essência, constitui parte do investimento líquido total do investidor na investida (...) O prejuízo reconhecido pelo método da equivalência patrimonial que exceda o investimento em ações ordinárias do investidor deve ser aplicado aos demais componentes que constituem a participação do investidor na investida em ordem inversa de interesse residual - seniority (isto é, prioridade na liquidação).
-> 39. Após reduzir, até zero, o saldo contábil da participação do investidor, perdas adicionais devem ser consideradas, e um passivo deve ser reconhecido, somente na extensão em que o investidor tiver incorrido em obrigações legais ou construtivas (não formalizadas) ou tiver feito pagamentos em nome da investida. Se a investida subsequentemente apurar lucros, o investidor deve retomar o reconhecimento de sua participação nesses lucros somente após o ponto em que a parte que lhe cabe nesses lucros posteriores se igualar à sua participação nas perdas não reconhecidas.
-> ⚠️ Auditoria de 27/11: saiu daqui um "item 39A" que não está na transcrição do CPC 18. A regra (no balanço individual, a controladora continua reconhecendo os prejuízos da controlada depois de zerar o investimento, com passivo, para o individual bater com o consolidado) aparece na aula 26 ligada ao art. 248 da Lei 6.404 e à ICPC 09, **sem número de item conferido**.
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q39 (gab. A · oficial)
-> **Trecho usado:** "Quando a parcela da investidora nos prejuízos igualar ou superar o valor contábil da sua participação, o investidor descontinua o reconhecimento de perdas adicionais (o…"
-> **Como cobrou:** cálculo — Prejuízo maior que o investimento no controle conjunto; a certa é "(A) D- Despesa de Equivalência Patrimonial - R$ 50.000; C- Investimentos - R$ 50.000."
-> **Lastro:** PDF p. 11 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q39]]
-
-> [!tip]- Lupa de prova: Prejuízo além do investimento
-> **O padrão:** prejuízo maior que o saldo, com a informação de que a investidora não responde pelos passivos. (padrão de 1 prova, não confirmado)
-> **A armadilha:** "Provisão para passivo a descoberto", que só cabe quando há obrigação assumida.
-> **Como resolver:** sem obrigação, a perda para no zero do investimento.
-
-> [!tip]- Lupa: Prejuízos Acumulados da Investida Além do Investimento (Coligada × Controlada)
-> **A ideia em uma frase:** O sócio de coligada tem responsabilidade limitada e cessa perdas no zero para não registrar passivo que não deve; já a controladora responde integralmente pelo grupo e provisiona passivo a descoberto no individual para espelhar o consolidado.
-> **O passo a passo com exemplo:** Cia Investidora detém participação com valor contábil de R$ 80.000. No período, a investida apura prejuízo gigantesco, e a cota-parte proporcional da investidora é de R$ 120.000 (excesso de R$ 40.000) `(CPC 18, p. 87–91)`.
-> 1. *Se for Coligada:* reconhece perda de MEP limitada a R$ 80.000 (`D Perda com MEP (Resultado) 80.000 / C Investimento 80.000`). O investimento fica com saldo ZERO. Os R$ 40.000 excedentes são anotados em notas explicativas/memória; nenhum passivo é lançado (salvo se houver garantia/aval formalizado). Se no ano seguinte a coligada lucrar R$ 50.000 (cota-parte R$ 20.000), a investidora não reconhece nada, restando R$ 20.000 de perdas a compensar.
-> 2. *Se for Controlada:* reconhece os R$ 120.000 de prejuízo integralmente (`D Perda com MEP (Resultado) 120.000 / C Investimento 80.000 / C Provisão para Perdas em Controladas (Passivo) 40.000`). O balanço individual assume o passivo a descoberto para que o seu PL individual coincida perfeitamente com o PL do balanço consolidado.
-> **O erro clássico:** A banca generaliza dizendo que "em qualquer aplicação do MEP o reconhecimento de perdas é limitado ao valor contábil do investimento". Falso: isso é regra de coligada e joint venture; para controladas, o reconhecimento de perdas é ilimitado e gera provisão passiva no balanço individual.
-
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Provisões (CPC 25);|Provisões (CPC 25)]] — provisão para perdas e passivo a descoberto por garantias e avais assumidos.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 18)
-> - FGV, ALE-GO 2026 (Analista de Controle Interno) → diluição da participação sem perda de controle lançada em "Outros Resultados" na DRE: incorreto, vai **direto ao patrimônio líquido** (gab. E, p. 26).
-> - FGV, CFC 2026 (Bacharel) → 70% de participação e lucro de 1.000.000, com 800.000 para reservas e 200.000 em dividendos: REP de **700.000**; a destinação do lucro não importa (gab. C, p. 35).
-> - FGV, CPRM 2025 (Analista em Geociências) → controlada 100% com lucro de 40.000 e dividendos de 10.000: receita de equivalência de **40.000**; dividendo não é receita (gab. D, p. 45).
-> - FGV, SEFAZ-MG 2023 (Auditor Fiscal) → 80% de participação, lucro de 10.000 e dividendos de 2.000: investimento sobe 8.000 e desce 1.600, saldo de **54.400** (gab. B, p. 48).
-> - FGV, Pref. São José dos Campos 2024 (Auditor Tributário), ALE-MA 2023 (Contador) → dividendos recebidos de investida pelo MEP: **redução em Investimentos** (gab. D, p. 47; gab. B, p. 55).
-> - FGV, AMAZUL 2026 (Contador) → DRE individual da controladora = resultado próprio (50.000) + equivalência (12.000) = **62.000**; somar receitas das duas é consolidar (gab. B, p. 24–25).
-> - FGV, AMAZUL 2026 (Contador) → prejuízo da investida gera resultado de equivalência **negativo**, na DRE (gab. D, p. 23).
-> - FGV, IMBEL 2021 (Analista Contábil) → resultado de equivalência é a **parcela dos resultados das investidas** reconhecida pelo MEP; não é dividendo, ganho na venda nem bonificação (gab. D, p. 58).
-> - FGV, ALE-AM 2025 (Contador) → impairment reconhecido na investida reduz, no balanço individual da investidora, a conta **Investimentos** (gab. A, p. 46).
-> - FGV, TCE-RR 2025 (Auditor de Controle Externo) → controlada 90%, investimento de 18.000 zerado pelos prejuízos e PL da investida negativo em 5.000: **passivo de 5.000** (a banca usou o passivo a descoberto inteiro) (gab. C, p. 37–38).
-> - FGV, SEFAZ-ES 2021 (Consultor do Tesouro) → prejuízo da controlada além do investimento: despesa de equivalência e **provisão para passivo a descoberto de 10.000** (gab. D, p. 57).
-
-### 6. Resultado da Equivalência Patrimonial (REP)
-- [ ] status [dom:: 3.5] [peso:: 3]
-
-**No Cálculo da Equivalência Patrimonial:**
-- **Coligada** → **Eliminação do LÑR é Proporcional** à participação
-    - **1º** é deduzido o **LÑR**
-    - **2°** aplica-se o **% de Participação** da investidora.
-
-- **Controlada** → **Eliminação do LÑR é Integral**
-    - **1°** aplica-se o **% de Participação** da investidora.
-    - **2°** é deduzido todo o **LÑR.**
-
-<mark style="background:#fff88f">Em fórmula, a mesma ordem de operações acima:</mark>
-
-```
-Equivalência Patrimonial = Resultado da Investida × (% Participação)
-
-Coligada:   (Lucro da Coligada − LÑR) × (% Participação)
-Controlada: (Lucro da Controlada × % Participação) − LÑR
-
-LÑR = (Lucro da Operação Intragrupo) × (% de Mercadorias em Estoque)
-```
-
-![[Captura de Tela 2026-08-20 às 10.37.50.png|1182]]
-
-**Lucros Não Realizados em Transações Upstream e Downstream (Item 28 CPC 18 R3)**:
-- **Transação ascendente (*upstream*):** a investida vende para a investidora. O lucro fica no PL da investida.
-- **Transação descendente (*downstream*):** a investidora vende para a investida. O lucro fica no resultado da investidora.
-- **Tratamento por tipo de sociedade `(CPC 18, p. 60–63, 78–80)`:**
-  - *Coligadas:* elimina-se o lucro não realizado **proporcionalmente à participação** da investidora (a parcela de terceiros independentes é considerada realizada).
-  - *Controladas:* elimina-se **100% (integralmente)** o lucro não realizado nas operações entre controladora e controlada.
-- ⚠️ <mark style="background:#fff88f">Impacto dos Tributos sobre o Lucro Não Realizado (IRPJ e CSLL):</mark> o lucro não realizado a ser eliminado do cálculo do MEP é **sempre o valor líquido dos tributos incidentes** sobre a operação intragrupo!
-  $$\text{LÑR Líquido} = \text{LÑR Bruto} \times (1 - \text{Alíquota de Tributos})$$
-  Exemplo: lucro bruto de R$ 100.000 sob alíquota de 34% de IR/CSLL gera LÑR líquido de R$ 66.000 `(CPC 18, p. 74–76)`.
-- **Venda de ativo imobilizado entre companhias:** o LÑR é realizado gradualmente conforme o ativo adquirente for depreciado, amortizado ou alienado a terceiros:
-  $$\text{Ganho Não Realizado Líquido} = \text{Ganho na Venda} - \text{Depreciação Acumulada do Período}$$
-- **Prejuízos Não Realizados (item 29 CPC 18 R3):** prejuízos em transações intragrupo **não são eliminados** se a transação fornecer evidência de perda por redução ao valor recuperável (impairment) no ativo transferido `(CPC 18, p. 82–83)`.
-- **Ações Preferenciais com Dividendos Cumulativos (item 37 CPC 18 R3):** se terceiros detiverem ações preferenciais com dividendos cumulativos, o investidor deduz essa parcela do resultado da investida **antes** de aplicar o MEP, tenham os dividendos sido declarados ou não `(CPC 18, p. 85–86)`.
-
-> [!quote]- Resumo (sem conferência literal): Art. 248, I da Lei 6.404/76 e Itens 28, 29 e 37 do CPC 18 (R3) - Lucros Não Realizados (CPC 18, p. 60, 78, 82, 85)
-> Lei 6.404/76, art. 248, I: do valor do patrimônio líquido não serão computados os resultados não realizados decorrentes de negócios com a companhia, ou com outras sociedades coligadas à companhia, ou por ela controladas.
-> CPC 18, item 28: Os resultados decorrentes de transações ascendentes (upstream) e descendentes (downstream) (...) entre o investidor (incluindo suas controladas consolidadas) e a coligada ou o empreendimento controlado em conjunto devem ser reconhecidos nas demonstrações contábeis do investidor somente na extensão da participação de outros investidores sobre essa coligada ou empreendimento controlado em conjunto (...). A participação do investidor no resultado de coligada ou empreendimento controlado em conjunto resultante dessas transações deve ser eliminada.
-> CPC 18, item 29: Os prejuízos não realizados não devem ser eliminados se a transação fornecer evidência de perda por redução ao valor recuperável do ativo transferido.
-> CPC 18, item 37: Se a investida tiver ações preferenciais com direito a dividendo cumulativo em circulação que estiverem em poder de outras partes que não o investidor (...) o investidor deve calcular sua participação nos resultados do período da investida após ajustá-lo pela dedução dos dividendos pertinentes a essas ações, independentemente de eles terem sido declarados ou não.
-
-> [!tip]- Lupa: Cálculo do REP com Tributos e Transações Upstream/Downstream
-> **A ideia em uma frase:** Transação entre empresas do grupo não gera lucro para a entidade econômica enquanto o bem não sair para terceiros, mas o fisco já tributa o vendedor no momento da nota fiscal, gerando crédito tributário diferido que reduz o lucro a expurgar.
-> **O passo a passo com exemplo:** Cia Alfa possui 40% da Cia Beta (coligada). Beta teve lucro líquido de R$ 500.000. Durante o ano, Beta vendeu estoques para Alfa por R$ 100.000 com margem de lucro de 50% (lucro da venda = R$ 50.000). A mercadoria permaneceu 100% no estoque de Alfa ao final do exercício. Alíquota de IR/CSLL = 34% `(CPC 18, p. 74–76)`.
-> 1. *Lucro da operação intragrupo:* R$ 50.000.
-> 2. *Lucro não realizado líquido dos tributos:* $\text{R\$} 50.000 \times (1 - 0,34) = \text{R\$} 33.000$.
-> 3. *Lucro da investida ajustado para o MEP:* $\text{R\$} 500.000 - \text{R\$} 33.000 = \text{R\$} 467.000$.
-> 4. *Resultado da Equivalência Patrimonial (DRE de Alfa):* $\text{R\$} 467.000 \times 40\% = \mathbf{\text{R\$} 186.800}$.
-> *(Cálculo alternativo equivalente: $(500.000 \times 40\%) - (33.000 \times 40\%) = 200.000 - 13.200 = \text{R\$} 186.800$)*.
-> **O erro clássico:** Deduzir o lucro não realizado bruto (sem descontar os 34% de IR/CSLL), encontrando erradamente $\text{R\$} 500.000 - 50.000 = 450.000 \times 40\% = \text{R\$} 180.000$ (alternativa com pegadinha da FCC/FGV), ou eliminar 100% do lucro em coligadas em vez de eliminar apenas a parcela proporcional à participação detida.
-
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Tributos sobre Lucro (CPC 32); e|Tributos sobre Lucro (CPC 32)]] — tributos incidentes sobre lucros não realizados constituem ativos fiscais diferidos.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 18)
-> - FGV, SEFAZ-PR 2025 (Auditor Fiscal) → controlada vende veículo com lucro para a controladora (upstream): o lucro não realizado sai do REP, que fica em **−6.000** (gab. B, p. 39).
-> - FGV, CGE-SC 2023 (Auditor do Estado) → REP da controlada ajustado pela realização da mais-valia (depreciação dos veículos e impairment da marca, ambos a valor justo): **38.000** (gab. B, p. 50).
-> - FGV, SEFAZ-MT 2023 (Fiscal de Tributos) → REP de 80% ajustado pela realização da mais-valia dos estoques e do terreno vendidos: **23.200** (gab. C, p. 54).
-
-## - Goodwill
-- [ ] status [dom:: 3] [peso:: 3]
-
-<mark style="background:#fff88f">Goodwill × fundo de comércio × capital humano — a banca mistura as três definições numa questão de alternativas:</mark>
-- Localização estratégica do estabelecimento + carteira de clientes → **fundo de comércio** (valor do estabelecimento, capacidade de atrair freguesia), não goodwill.
-- Conjunto de capacidades técnicas e intelectuais dos empregados → **capital humano** (subconjunto do capital intelectual).
-- Soma dos bens incorpóreos ligados ao funcionamento da empresa (segurança, freguesia) → também **fundo de comércio**.
-- Elementos incorpóreos + boa reputação + capacidade de gerar lucros futuros + expectativa de rentabilidade **acima** do que os ativos identificáveis explicam sozinhos → **goodwill**.
-
-⚠️ O traço distintivo do goodwill não é "ter reputação" — é a expectativa de rentabilidade **superior** à explicada pelos ativos identificáveis.
-
-**Decomposição do Custo de Aquisição no MEP (CPC 18 R3 e CPC 15 R1)**:
-Ao adquirir participação avaliada por MEP com valor desembolsado superior ao patrimônio líquido contábil, o custo total de aquisição é decomposto em três parcelas `(CPC 18, p. 28–35)`:
-1. **Valor contábil do PL adquirido:** `% participação × PL Contábil da investida`.
-2. **Mais-valia dos ativos líquidos identificáveis:** `% participação × (Valor Justo dos Ativos e Passivos Identificáveis − PL Contábil)`.
-3. **Goodwill (ágio por expectativa de rentabilidade futura):** $\text{Valor Pago} - [\% \text{ participação} \times \text{Valor Justo dos Ativos Líquidos}]$.
-- <mark style="background:#fff88f">Compra Vantajosa (antigo deságio):</mark> ocorre quando o valor pago é inferior à participação no valor justo líquido dos ativos identificáveis. É reconhecida **imediatamente como receita no resultado do período (DRE)** na data da aquisição `(CPC 18, p. 31–32)`.
-- **Tratamento contábil no Balanço Individual vs Consolidado `(CPC 18, p. 30, 32–33)`:**
-  - *No Balanço Individual da investidora:* todo o valor pago permanece classificado em **Ativo Não Circulante – Investimentos** (controlado internamente em subcontas: Investimento em Coligadas/Controladas – Valor Patrimonial, Mais-Valia e Goodwill).
-  - *No Balanço Consolidado:* a Mais-valia é incorporada diretamente aos ativos e passivos correspondentes (ex.: Imobilizado), e o Goodwill é reclassificado para o **Ativo Intangível Consolidado**.
-- **Realização e Baixa:**
-  - A Mais-valia é realizada (reduzida contra o resultado da equivalência) na medida em que os ativos que a originaram forem depreciados, amortizados ou baixados/vendidos `(CPC 18, p. 31)`.
-  - O Goodwill <mark style="background:#fff88f">não é amortizável</mark>; submete-se exclusivamente ao teste anual de redução ao valor recuperável (*impairment test*, CPC 01) `(CPC 18, p. 31)`.
-
-> [!quote]- Resumo (sem conferência literal): Itens 10, 23 e 24 do CPC 18 (R3) c/c CPC 15 (R1) - Mais-Valia e Goodwill (CPC 18, p. 28, 30, 31)
-> 10. O investimento em coligada ou em empreendimento controlado em conjunto deve ser inicialmente reconhecido pelo custo (...).
-> 23. Na aquisição do investimento, qualquer diferença entre o custo do investimento e a parte do investidor no valor justo líquido dos ativos e passivos identificáveis da investida deve ser contabilizada como segue:
-> (a) o ágio por rentabilidade futura (goodwill) relativo a uma coligada ou a um empreendimento controlado em conjunto deve ser incluído no valor contábil do investimento. A amortização desse ágio não é permitida;
-> (b) qualquer parcela da participação do investidor no valor justo líquido dos ativos e passivos identificáveis da investida que exceder o custo do investimento (ganho por compra vantajosa) deve ser incluída como receita na determinação da participação do investidor no lucro ou prejuízo da investida no período em que o investimento for adquirido.
-> 24. Devem ser feitos ajustes apropriados na participação do investidor nos lucros ou prejuízos da investida após a aquisição para considerar, por exemplo, a depreciação dos ativos depreciáveis com base em seus valores justos na data da aquisição. Similarmente, devem ser feitos ajustes apropriados na participação do investidor nos lucros ou prejuízos da investida decorrentes de perdas por redução ao valor recuperável reconhecidas pela coligada ou pelo empreendimento controlado em conjunto, como no caso do ágio por expectativa de rentabilidade futura (goodwill) ou do ativo imobilizado.
-
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Combinação de Negócios (CPC 15);|Combinação de Negócios (CPC 15)]] — alocação do preço de compra e mensuração a valor justo; [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);|Redução ao Valor Recuperável (CPC 01)]] — teste anual obrigatório de impairment sobre o goodwill.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 18)
-> - FGV, ALE-GO 2026 (Contador) → no balanço individual, o investimento entra pelo **custo pago**, com mais-valia e goodwill: 54.000 + 80.000 = **134.000** (gab. D, p. 27).
-> - FGV, Pref. São José dos Campos 2025 (Analista em Gestão Municipal) → 80% pagos por 8.000 sobre PL a valor justo de 10.000, sem ágio: **8.000 em Investimentos** no individual; participação de não controladores é coisa do consolidado (gab. A, p. 40).
-> - FGV, ALE-RO 2026 (Analista Legislativo) → preço pago = PL contábil (30.000) + mais-valia do terreno (2.000) + intangíveis (12.000) + goodwill (8.000) = **52.000** (gab. C, p. 30).
-> - FGV, ALE-GO 2026 (Contador) → despesa de amortização do goodwill: incorreta, **o goodwill não é amortizado**; só o impairment passa pelo resultado (gab. A, p. 29).
+## - Ajustes de Conversão de Câmbio (CPC 02);
+- [ ] status [dom:: 1] [peso:: 3]
+
+Uma entidade mantém atividades em moeda estrangeira de duas formas: **transações** em moeda estrangeira (empréstimos, importações, exportações) ou **operações** no exterior (matriz, filial, sucursal).
+
+**Moeda funcional** é a do ambiente econômico **principal** em que a entidade opera — a administração pode usar julgamento para determiná-la, e é raro mas possível que uma empresa no Brasil tenha o dólar como funcional. Havendo alteração da moeda funcional, o impacto é **prospectivo**, convertendo-se os itens pela taxa da data da alteração.
+
+**Taxas a usar no fechamento:**
+
+| O que | Taxa |
+| --- | --- |
+| Resultados (receitas e despesas) | da <mark style="background:rgba(255,0,0,0.25)">**transação**</mark>, se houver, ou a **média** do período — inadequada se as taxas flutuarem demais |
+| Conversão das DC (ativo, passivo e PL) | de **fechamento**, na data do balanço |
+| **Capital social** | **histórica** — a do dia da integralização |
+
+**Ajuste Acumulado de Conversão (AAC)** é a diferença originada entre a taxa de fechamento e a histórica na conversão do **capital social**, e entre a taxa de fechamento e a média na conversão dos **lucros acumulados**.
+
+⚠️ O ajuste de um investimento no exterior por variação cambial **<mark style="background:rgba(255,0,0,0.25)">não transita pelo resultado</mark>** — vai direto ao PL, em Ajuste Acumulado de Conversão.
+
+**Transação em moeda estrangeira, passo a passo (CPC 02 R2)**
+
+- **Moeda funcional** é a do ambiente econômico principal em que a entidade opera, normalmente aquele em que ela <mark style="background:#fff88f">gera e despende caixa</mark>; pesam a moeda que mais influencia os preços de venda e a que mais influencia os custos (mão de obra, matéria-prima) (definições, p. 4; item 9, p. 5).
+- **Itens monetários** são dinheiro em caixa e ativos e passivos a receber ou pagar em <mark style="background:#fff88f">número fixo ou determinável de unidades de moeda</mark> (clientes, fornecedores, empréstimos). O resto (estoque, imobilizado, adiantamentos em bens) é não monetário (definições, p. 4).
+- **Reconhecimento inicial:** pela taxa de câmbio **<mark style="background:rgba(255,0,0,0.25)">à vista da data da transação</mark>** (item 21, p. 9).
+
+**No fechamento de cada período (item 23, p. 9)**
+
+| Item | Taxa |
+| --- | --- |
+| Monetário | <mark style="background:#fff88f">fechamento</mark> |
+| Não monetário mensurado a custo histórico | **histórica** (data da transação) |
+| Não monetário mensurado a valor justo | da data em que o valor justo foi mensurado |
+
+- Variação cambial de **item monetário** (na liquidação ou na conversão) vai para o <mark style="background:#fff88f">resultado do período</mark> (item 28, p. 11). Na de **item não monetário**, a variação acompanha o ganho ou a perda do item: se o ganho vai a ORA, a variação vai a ORA; se vai ao resultado, ao resultado (item 30, p. 11).
+- **Conversão para a moeda de apresentação** (entidade no exterior): ativos e passivos pela taxa de **fechamento**; receitas e despesas pelas taxas das **datas das transações**; <mark style="background:#fff88f">todas as diferenças em ORA</mark> (item 39, p. 13–14).
+- **Baixa da entidade no exterior:** o montante acumulado em ORA é <mark style="background:#fff88f">transferido para o resultado</mark> (ajuste de reclassificação) quando se reconhece o ganho ou a perda na baixa (item 48, p. 17). ⚠️ Não reciclar seria o erro: essa é uma das ORA que voltam ao resultado.
+
+> [!quote]- Texto literal: CPC 02 (R2), definições, itens 9, 21, 23, 28, 30, 39 e 48 (CPC 02 R2)
+>
+> Moeda funcional é a moeda do ambiente econômico principal no qual a entidade opera. (p. 4)
+>
+> Itens monetários são unidades de moeda mantidas em caixa e ativos e passivos a serem recebidos ou pagos em um número fixo ou determinado de unidades de moeda. (p. 4)
+>
+> 9. O ambiente econômico principal no qual a entidade opera é normalmente aquele em que principalmente ela gera e despende caixa. A entidade deve considerar os seguintes fatores na determinação de sua moeda funcional: (c) a moeda: (i) que mais influencia os preços de venda de bens e serviços (geralmente é a moeda na qual os preços de venda para seus bens e serviços estão expressos e são liquidados); e (ii) do país cujas forças competitivas e regulações mais influenciam na determinação dos preços de venda para seus bens e serviços; (d) a moeda que mais influencia fatores como mão de obra, matéria-prima e outros custos para o fornecimento de bens ou serviços (geralmente é a moeda na qual tais custos estão expressos e são liquidados). (p. 5)
+>
+> 21. Uma transação em moeda estrangeira deve ser reconhecida contabilmente, no momento inicial, pela moeda funcional, mediante a aplicação da taxa de câmbio à vista entre a moeda funcional e a moeda estrangeira, na data da transação, sobre o montante em moeda estrangeira. (p. 9)
+>
+> 23. Ao término da cada período de reporte: (a) os itens monetários em moeda estrangeira devem ser convertidos, usando-se a taxa de câmbio de fechamento; (b) os itens não monetários que são mensurados pelo custo histórico em moeda estrangeira devem ser convertidos, usando-se a taxa de câmbio vigente na data da transação; e (c) os itens não monetários que são mensurados pelo valor justo em moeda estrangeira devem ser convertidos, usando-se as taxas de câmbio vigentes nas datas em que o valor justo tiver sido mensurado. (Alterada pela Revisão CPC 03) (p. 9)
+>
+> 28. As variações cambiais advindas da liquidação de itens monetários ou da conversão de itens monetários por taxas diferentes daquelas pelas quais foram convertidos quando da mensuração inicial, durante o período ou em demonstrações contábeis anteriores, devem ser reconhecidas na demonstração do resultado no período em que surgirem, com exceção daquelas descritas no item 32. (p. 11)
+>
+> 30. Quando um ganho ou uma perda sobre itens não monetários for reconhecido em conta específica de outros resultados abrangentes, qualquer variação cambial atribuída a esse componente de ganho ou perda deve ser também reconhecida em conta específica de outros resultados abrangentes. Por outro lado, quando um ganho ou uma perda sobre item não monetário for reconhecido na demonstração do resultado do período, qualquer variação cambial atribuída a esse ganho ou perda deve ser também reconhecida na demonstração do resultado do período. (p. 11)
+>
+> 39. Os resultados e a posição financeira da entidade, cuja moeda funcional não é moeda de economia hiperinflacionária, devem ser convertidos para moeda de apresentação diferente, adotando-se os seguintes procedimentos: (a) ativos e passivos para cada balanço patrimonial apresentado (incluindo os balanços comparativos) devem ser convertidos, utilizando-se a taxa de câmbio de fechamento na data do respectivo balanço; (b) receitas e despesas para cada demonstração do resultado abrangente ou demonstração do resultado apresentada (incluindo as demonstrações comparativas) devem ser convertidas pelas taxas de câmbio vigentes nas datas de ocorrência das transações; e (c) todas as variações cambiais resultantes devem ser reconhecidas em outros resultados abrangentes. (p. 13–14)
+>
+> 48. Na baixa de entidade no exterior, o montante acumulado de variações cambiais relacionadas a essa entidade no exterior, reconhecido em outros resultados abrangentes e registrado em conta específica do patrimônio líquido, deve ser transferido do patrimônio líquido para a demonstração do resultado (como ajuste de reclassificação) quando o ganho ou a perda na baixa for reconhecido (a esse respeito ver Pronunciamento Técnico CPC 26 − Apresentação das Demonstrações Contábeis). (p. 17)
+>
+> *(No item 9, o PDF compilado traz só as alíneas (c) e (d), sem (a) e (b); transcrito como está.)*
+>
+> *(No item 23(c), mantida só a redação dada pela Revisão CPC 03; a anterior, que o PDF ainda mostra, foi omitida.)*
+
+> [!tip]- Lupa: item monetário × não monetário no fechamento
+> **A ideia:** só o que vai virar uma quantia fixa de moeda estrangeira (receber ou pagar) é reavaliado pelo câmbio do fechamento; o bem comprado fica pelo câmbio do dia da compra.
+>
+> **Passo a passo** (exemplo ilustrativo (sem lastro)): empresa com moeda funcional real compra estoque por US$ 10.000 a prazo, em 01/11, com dólar a R$ 5,00. Em 31/12 o dólar está a R$ 5,20.
+> 1. Na compra: `D Estoque 50.000 / C Fornecedores estrangeiros 50.000` (taxa à vista, item 21).
+> 2. Em 31/12, o estoque (não monetário, a custo) **continua 50.000**: taxa histórica.
+> 3. O fornecedor (monetário) vai a 10.000 × 5,20 = 52.000: `D Despesa de variação cambial 2.000 / C Fornecedores estrangeiros 2.000`, no resultado (item 28).
+> 4. Se a subsidiária no exterior for convertida para reais, a diferença de conversão vai para ORA (item 39) e só passa ao resultado na baixa do investimento (item 48).
+>
+> **O erro clássico:** atualizar o estoque ou o imobilizado pelo câmbio de fechamento; mandar a variação de fornecedor ou empréstimo para ORA; ou dizer que o ajuste acumulado de conversão nunca volta ao resultado.
+
+> [!info]- Ponte
+> - [[#Variações Cambiais em Moeda Estrangeira (CPC 02)]]: a Lei 6.404 (art. 184, II) manda converter as obrigações em moeda estrangeira pela taxa da data do balanço, o mesmo resultado do item 23(a).
+> - [[#- Ajustes Acumulados de Conversão]]: a conta do PL onde ficam as diferenças do item 39.
+> - [[#- Demonstração do Resultado Abrangente (DRA); e]]: a diferença de conversão é ORA que se recicla na baixa.
+
+
+-Resumo tec:
+(https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4747).  #tec/resumo 
+
+![[Pasted image 20260820104358.png|880]]
+
+
+### Ágio de controlada no exterior — conversão cambial
+- [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+
+O ágio (goodwill) apurado na aquisição de controlada/coligada no exterior é <mark style="background:#fff88f">tratado como ativo da entidade no exterior</mark>, <mark style="background:rgba(255,0,0,0.25)">não da investidora</mark> — por isso é expresso na **moeda funcional** de lá, não em Reais.
+
+Na conversão para o Balanço Patrimonial consolidado, usa-se a **taxa de câmbio de fechamento** (é item patrimonial).
+
+⚠️ **Pegadinha FCC:** a variação cambial resultante da conversão do ágio **<mark style="background:rgba(255,0,0,0.25)">não vai para a DRE</mark>** — é ganho/perda teórico, sem entrada de caixa. Vai para **Outros Resultados Abrangentes (ORA)**, dentro do PL, na conta *Ajuste Acumulado de Conversão*.
+
+Combo de prova: (1) ativo da entidade no exterior — (2) moeda funcional de lá — (3) taxa de fechamento — (4) diferença cambial → ORA/PL, nunca DRE.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q53 (Específicos)
+> **Q53 (Específicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "Combo de prova: (1) ativo da entidade no exterior — (2) moeda funcional de lá — (3) taxa de fechamento — (4) diferença cambial →"
+> **Como cobrou:** conceito — a certa diz: "o ágio por expectativa de rentabilidade futura (goodwill) originado da aquisição de entidade no exterior deve ser tratado como ativo da entidade no exterior. Assim, …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q53]]
 
 ## - Dividendos e Juros sobre Capital Próprio; e
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
@@ -8307,215 +8994,115 @@ O CPC 26 concede à entidade a faculdade de classificar suas despesas operaciona
 > - FGV, ALE-RO 2018 (Assistente) → lucro com venda a prazo, venda de imobilizado e perdas estimadas: **R$ 42.000** (gab. B, PDF 7 p. 61).
 > - FGV, COMPESA 2018 (Técnico) → resultado de 2017 com venda à vista do estoque e despesas gerais: **R$ 37.000** (gab. A, PDF 7 p. 63).
 
-## - Demonstração do Valor Adicionado (CPC 09);
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
+## - Demonstração do Resultado Abrangente (DRA); e
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
-**A ideia em uma frase:** a DVA mostra <mark style="background:#fff88f">quanta riqueza a empresa gerou</mark> e com quem ela foi dividida: empregados, governo, financiadores e sócios.
+**A ideia em uma frase:** resultado abrangente é tudo o que mudou no PL <mark style="background:#fff88f">sem vir de transação com os sócios</mark>: o lucro da DRE mais os outros resultados abrangentes.
 
-Demonstração contábil de base **macroeconômica** que evidencia a **riqueza gerada** pela entidade ao longo do exercício social (sua contribuição para o Produto Interno Bruto - PIB) e a forma como essa riqueza foi **distribuída** entre os quatro fatores que contribuíram para sua formação: empregados (trabalho), governo (sociedade/tributos), financiadores (capital de terceiros) e acionistas/sócios (capital próprio), além da parcela retida (Lei 6.404/76, art. 188, II e CPC 09 (R1)).
+Demonstração contábil introduzida no Brasil pelo CPC 26 (convergência às normas internacionais IAS 1) que apresenta a variação total do patrimônio líquido decorrente de receitas e despesas reconhecidas no período, distinguindo o resultado que transitou pela DRE do resultado reconhecido diretamente no PL (CPC 26 (R1), itens 7 e 10A).
 
-**Obrigatoriedade e Normativo:**
-- **Obrigatória** pela Lei 6.404/76 (art. 176, V e art. 188, II) exclusivamente para as **companhias de capital aberto**.
-- **Dispensada** para as companhias fechadas (para estas, sua elaboração é meramente recomendada ou facultativa).
-- ⚠️ **Peculiaridade Brasileira:** a DVA **não é exigida pelas normas internacionais de contabilidade (IFRS / IASB)**. Trata-se de uma exigência societária brasileira e do Pronunciamento Técnico CPC 09.
-- **DVA Consolidada:** deve ser elaborada a partir das demonstrações consolidadas, evidenciando separadamente a parcela da riqueza atribuível à participação dos sócios não controladores.
+**Conceito Fundamental de Resultado Abrangente (CPC 26, item 7):**
+> **Resultado abrangente** é a mutação que ocorre no patrimônio líquido durante um período que resulta de transações e outros eventos que **<mark style="background:rgba(255,0,0,0.25)">não sejam derivados de transações com os sócios na sua qualidade de proprietários</mark>**.
 
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q6 (gab. D · oficial)
-> **Trecho usado:** "= VALOR ADICIONADO TOTAL A DISTRIBUIR (5 + 6)"
-> **Como cobrou:** cálculo — DVA: distribuição percentual; a certa é "(D) 20,41%; 10,29%; 36,73%; 32,57%."
-> **Lastro:** PDF p. 4 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q6]]
+Portanto, toda a mutação do PL no exercício divide-se em apenas dois grandes blocos:
+1. **Transações de capital com os sócios:** integralização de capital, custos de emissão de ações, compra/venda de ações em tesouraria e distribuição de dividendos/JCP.
+2. **Resultado Abrangente Total:** <mark style="background:rgba(255,0,0,0.25)">compreende todos os componentes da DRE e dos Outros Resultados Abrangentes</mark>.
 
-> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q56 (gab. C · oficial, definitivo)
-> **Trecho usado:** "Demonstração contábil de base macroeconômica que evidencia a riqueza gerada pela entidade ao longo do exercício social (sua contribuição para o Produto Interno Bruto -…"
-> **Como cobrou:** DVA (CPC 09) — Distribuição do Valor Adicionado ao Governo — Esquecer a perda na venda do terreno (10k) ou o rendimento financeiro (600) na apuração do IR; a certa é "(C) O governo recebeu R$ 81.464."
-> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q56]]
+$$\text{Resultado Abrangente Total} = \text{Lucro Líquido do Exercício (DRE)} \pm \text{Outros Resultados Abrangentes (ORA)}$$
 
-(https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3858?indice=1&materia=4726)
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q54 (gab. E · oficial, definitivo)
+> **Trecho usado:** "$$\text{Resultado Abrangente Total} = \text{Lucro Líquido do Exercício (DRE)} \pm \text{Outros Resultados Abrangentes (ORA)}$$"
+> **Como cobrou:** DRA (CPC 26) — Outros Resultados Abrangentes (ORA) — Confundir hedge de valor justo (DRE) com hedge de fluxo de caixa (ORA); a certa é "(E) Os ganhos e as perdas atuariais em planos de pensão com benefícios definidos reconhecidos."
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q54]]
 
-#### Fundamento Macroeconômico e a Convergência com o PIB
+(https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3857?indice=1&materia=4726)
 
-A DVA mensura a parcela de contribuição da entidade para o Produto Interno Bruto (PIB):
-- **Diferença conceitual entre Economia e Contabilidade:**
-  - A **ciência econômica** mensura o PIB com base no momento da **produção**;
-  - A **contabilidade** mensura o valor adicionado com base na realização da receita (**regime de competência / momento da venda**).
-- ⚠️ **Regra de Ouro (Convergência Contabilidade × Economia):**
-  - Existindo estoques, os valores contábeis e econômicos diferem, pois mercadorias produzidas mas não vendidas ficam estocadas (não geram receita contábil no período).
-  - Em uma situação hipotética de **inexistência de estoques iniciais e finais (EI = EF = 0)**, toda a produção é vendida no próprio período e os conceitos de **Valor Adicionado contábil e de Produto Interno Bruto (PIB) convergem exatamente**.
+#### Outros Resultados Abrangentes (ORA)
 
-#### Estrutura Completa da DVA (CPC 09 (R1))
+São itens de receita e despesa (incluindo ajustes de reclassificação/reciclagem) que **não transitam pela DRE** no exercício corrente, mas são lançados diretamente no Patrimônio Líquido em contas de [[#- Ajuste de Avaliação Patrimonial|Ajuste de Avaliação Patrimonial (AAP)]], conforme expressamente exigido ou permitido pelos Pronunciamentos Técnicos do CPC.
 
-A DVA é estruturada em duas partes rigorosamente balanceadas: **1 a 7: Formação da Riqueza** e **8: Distribuição da Riqueza** (a soma do item 8 deve ser exatamente igual ao item 7).
+**Rol dos Componentes de ORA (CPC 26 (R1), item 7):**
+1. **Variações na Reserva de Reavaliação:** de ativo imobilizado ou intangível, quando permitidas legalmente (CPC 27 e CPC 04; permitida em demonstrações consolidadas no exterior ou se autorizada em lei futura).
+2. **Ganhos e Perdas Atuariais:** em planos de previdência pós-emprego com benefício definido (CPC 33).
+3. **Ganhos e Perdas de Conversão Cambial (AAC):** decorrentes de conversão de demonstrações contábeis de entidades com moeda funcional diferente ou investimentos no exterior (CPC 02).
+4. **Instrumentos Financeiros mensurados a Valor Justo por Meio de ORA (VJORA):** títulos da dívida e investimentos em instrumentos patrimoniais designados irrevogavelmente no VJORA (CPC 48).
+5. **Hedge de Fluxo de Caixa:** parcela efetiva dos ganhos ou perdas do instrumento de derivativo de hedge (CPC 48).
+6. **Equivalência Patrimonial sobre ORA:** participação da investidora nos outros resultados abrangentes apurados pelas investidas (coligadas/controladas) avaliadas pelo MEP (CPC 18).
 
+#### Estrutura da DRA e Regras de Apresentação no Brasil vs IFRS
+
+| Aspecto de Apresentação | Padrão Internacional (IFRS / IAS 1) | Padrão Brasileiro (CPC 26 / Lei 6.404) |
+| :--- | :--- | :--- |
+| **Apresentação Conjunta com a DRE** | Permitida em demonstração única de duas seções contínuas | **VEDADA** (item 10B): a Lei 6.404 exige que a DRE seja autônoma |
+| **Autonomia da DRA** | Demonstração separada ou unificada | **Demonstração OBRIGATORIAMENTE SEPARADA** |
+| **Ponto de Partida da DRA** | Lucro Líquido do Período | **Lucro Líquido do Exercício (última linha da DRE)** |
+| **Apresentação apenas na DMPL** | Vedada | **VEDADA** (Apêndice A): não pode constar apenas na DMPL |
+| **Tratamento Tributário dos ORA** | Líquido de tributos ou Bruto com IR/CSLL em linha única | Líquido de tributos ou Bruto com IR/CSLL em linha única (item 90) |
+
+**Estrutura Padrão da DRA:**
 ```
-1. RECEITAS (pelos valores brutos, com tributos inclusos)
-   1.1) Vendas de mercadorias, produtos e serviços (faturamento bruto)
-        (−) Devoluções de vendas, descontos incondicionais e abatimentos
-   1.2) Outras receitas (inclui ganho/perda na alienação de imobilizado/intangível e VJ de PIV)
-   1.3) Receitas relativas à construção de ativos próprios (custo contábil total)
-   1.4) Perdas estimadas em créditos de liquidação duvidosa (PECLD) — Reversão / (Constituição)
-
-2. (−) INSUMOS ADQUIRIDOS DE TERCEIROS (valores com tributos inclusos, recuperáveis ou não)
-   2.1) Custos dos produtos, mercadorias e serviços vendidos (CPV / CMV / CSP)
-   2.2) Materiais, energia, serviços de terceiros e outros consumidos no período
-   2.3) Perda e recuperação de valores ativos (impairment CPC 01 — constituição reduz, reversão soma)
-
-3. = VALOR ADICIONADO BRUTO PRODUZIDO PELA ENTIDADE (1 − 2)
-
-4. (−) RETENÇÕES
-   4.1) Depreciação, amortização e exaustão (reconhecidas no resultado do período)
-
-5. = VALOR ADICIONADO LÍQUIDO PRODUZIDO PELA ENTIDADE (3 − 4)
-
-6. (+) VALOR ADICIONADO RECEBIDO EM TRANSFERÊNCIA
-   6.1) Resultado de equivalência patrimonial (MEP) — receita soma / despesa deduz
-   6.2) Receitas financeiras (juros e variações cambiais ativas)
-   6.3) Outras receitas em transferência (dividendos ao custo, aluguéis recebidos, royalties, franquias)
-
-7. = VALOR ADICIONADO TOTAL A DISTRIBUIR (5 + 6)
-
-8. DISTRIBUIÇÃO DO VALOR ADICIONADO (Item 8 = Item 7)
-   8.1) Pessoal e Encargos:
-        - Remuneração direta: salários, férias, 13º, comissões, horas extras, honorários da diretoria, PLR
-        - Benefícios: assistência médica, alimentação, transporte, previdência privada
-        - FGTS: depósitos em conta vinculada dos empregados
-        ⚠️ O INSS retido do empregado compõe a remuneração bruta (fica em Pessoal!)
-   8.2) Impostos, Taxas e Contribuições (ônus próprio da empresa):
-        - Federais: IRPJ, CSLL, PIS, COFINS, IPI, CIDE e INSS patronal (+ SAT e Sistema S)
-        - Estaduais: ICMS e IPVA
-        - Municipais: ISS e IPTU
-        ⚠️ Para tributos compensáveis (ICMS, IPI, PIS, COFINS), considera-se apenas o valor DEVIDO (tributo sobre vendas − crédito sobre insumos)
-   8.3) Remuneração de Capitais de Terceiros:
-        - Juros e despesas financeiras (inclusive variações cambiais passivas e juros capitalizados em ativos próprios)
-        - Aluguéis pagos a terceiros (aluguéis operacionais não capitalizados pelo CPC 06)
-        - Royalties, taxas de franquia e direitos autorais pagos
-   8.4) Remuneração de Capitais Próprios:
-        - Dividendos propostos / distribuídos do exercício
-        - Juros sobre o Capital Próprio (JCP)
-        - Lucros retidos (reservas de lucros do exercício)
-        - Prejuízo do exercício (computado com SINAL NEGATIVO na distribuição!)
-        - Participação de não controladores em lucros retidos (na DVA consolidada)
+Resultado Líquido do Período (Lucro ou Prejuízo vindo da DRE)
+(±) Outros Resultados Abrangentes:
+    (±) Ajustes de conversão cambial de operações no exterior (CPC 02)
+    (±) Variação a valor justo de ativos financeiros VJORA (CPC 48)
+    (±) Parcela efetiva de hedge de fluxo de caixa (CPC 48)
+    (±) Ganhos / perdas atuariais em planos de pensão (CPC 33)
+    (±) Equivalência patrimonial em ORA de coligadas/controladas (CPC 18)
+    (−) Efeito tributário incidente sobre os outros resultados abrangentes
+(=) Resultado Abrangente Total do Período
+    (→) Atribuível aos acionistas/proprietários da controladora
+    (→) Atribuível à participação de não controladores
 ```
 
-#### Tratamento dos Tributos na DVA: Bruto vs Líquido
+#### Reclassificação (Reciclagem) para a DRE
 
-Diferentemente da DRE, onde receitas e custos são registrados líquidos dos tributos sobre o consumo:
-1. **Receitas (Item 1):** são informadas pelo **faturamento bruto**, incluindo os tributos faturados contra os clientes (ICMS, IPI, PIS e COFINS).
-2. **Insumos Adquiridos de Terceiros (Item 2):** são informados pelos **valores totais das compras com impostos incluídos**, <mark style="background:rgba(255,0,0,0.25)">independentemente de os tributos serem recuperáveis ou não</mark> (CPC 09, item 11).
-3. **Se o enunciado der o CMV da DRE (líquido):** na DRE, o CMV foi apurado deduzindo-se os tributos recuperáveis das compras. Logo, para fins de DVA:
-   $$\text{Insumo CMV (DVA)} = \text{CMV da DRE} + \text{Tributos Recuperáveis incidentes sobre as compras/insumos}$$
-4. **Fechamento em Impostos (Item 8.2):** na distribuição da riqueza, o Governo recebe o valor **líquido devido** ($\text{Débito na Venda} - \text{Crédito nas Compras}$). Como a receita bruta embutiu o débito e o insumo bruto embutiu o crédito, a equação fecha com precisão matemática!
+O CPC 26 classifica os ORA em dois grupos com base na possibilidade de futura transferência para o resultado:
+- **Itens que SERÃO reclassificados subsequentemente para a DRE:**
+  - Variação a valor justo de instrumentos de dívida mensurados a VJORA (ao serem alienados ou baixados);
+  - Ganhos e perdas de conversão de operações no exterior (na baixa ou alienação do investimento);
+  - Hedge de fluxo de caixa (quando o fluxo previsto afetar o resultado).
+- **Itens que NUNCA serão reclassificados para a DRE:**
+  - <mark style="background:rgba(255,0,0,0.25)">Ganhos e perdas atuariais em planos de benefícios definidos</mark> (CPC 33);
+  - Investimentos em instrumentos patrimoniais (ações) designados ao VJORA (CPC 48) — seus dividendos vão para a DRE, mas a variação de valor justo acumulada no AAP é reclassificada na alienação diretamente para Lucros/Prejuízos Acumulados.
 
-#### Casos Especiais de Alta Cobrança
+> [!quote]- Resumo (sem conferência literal): CPC 26 (R1), Itens 7, 10A, 10B e 82A
+> 7. Resultado abrangente é a mutação que ocorre no patrimônio líquido durante um período que resulta de transações e outros eventos que não sejam derivados de transações com os sócios na sua qualidade de proprietários.
+> O resultado abrangente compreende todos os componentes da demonstração do resultado e da demonstração dos outros resultados abrangentes.
+> Outros resultados abrangentes compreendem itens de receita e despesa (incluindo ajustes de reclassificação) que não são reconhecidos na demonstração do resultado como requerido ou permitido pelos Pronunciamentos, Interpretações e Orientações emitidos pelo CPC.
+> 10A. A entidade pode, se permitido legalmente, apresentar uma única demonstração do resultado do período e outros resultados abrangentes, com a demonstração do resultado e outros resultados abrangentes apresentados em duas seções.
+> 10B. Quando da aprovação deste Pronunciamento Técnico, deve atentar-se para o fato importante de que a legislação societária brasileira requer que seja apresentada a demonstração do resultado do período como uma demonstração separada.
+> 82A. A demonstração dos outros resultados abrangentes deve apresentar as rubricas para os montantes de outros resultados abrangentes do período, classificadas por natureza (incluindo a parcela de outros resultados abrangentes de coligadas e empreendimentos controlados em conjunto contabilizada pelo método da equivalência patrimonial) e agrupadas de acordo com outros Pronunciamentos do CPC em:
+> (a) que não serão reclassificados subsequentemente para a demonstração do resultado; e
+> (b) que serão reclassificados subsequentemente para a demonstração do resultado, quando forem preenchidas condições específicas.
 
-**A ideia em uma frase:** em cada caso, pergunte <mark style="background:#fff88f">onde a riqueza nasceu</mark>: obra própria é venda para si mesma, valor justo de imóvel é outras receitas, e dividendo de lucro antigo já foi contado antes.
-
-1. **Ativo Construído pela Empresa para Uso Próprio (CPC 09, item 19):**
-   - A construção de ativo imobilizado pela própria entidade equivale, para a DVA, a uma **venda para si mesma**:
-   - **Receita (Item 1.3):** lança-se o **custo contábil total** ativado do bem;
-   - **Insumos de Terceiros (Item 2):** lançam-se as matérias-primas e serviços terceirizados consumidos;
-   - **Retenções (Item 4):** lança-se a depreciação das máquinas utilizadas na construção;
-   - **Pessoal (Item 8.1):** lança-se a mão de obra própria alocada na construção;
-   - **Capitais de Terceiros (Item 8.3):** lançam-se os eventuais juros capitalizados no ativo qualificável (CPC 20).
-2. **Propriedade para Investimento avaliada a Valor Justo (CPC 28):**
-   - Variações positivas ou negativas no valor justo de propriedades para investimento afetam a DRE e entram na DVA no item **1.2 (Outras Receitas)**, e não em receitas de transferência.
-3. **Dividendos de Anos Anteriores:**
-   - Se a empresa distribuir dividendos utilizando a conta de Reservas de Lucros ou Lucros Acumulados de exercícios anteriores, esses dividendos **NÃO entram na DVA do exercício atual**, pois essa riqueza já foi demonstrada como "lucro retido" no exercício em que foi gerada!
-
-⚠️ Devolvido na auditoria de 27/11 (estava na nota até 10/11).
-
-⚠️ **CMV entra bruto, com os tributos da compra, recuperáveis ou não** (CPC 09 R1). Na DRE ele está líquido dos recuperáveis; se o enunciado der o CMV da DRE, <mark>some de volta os tributos recuperáveis</mark>.
-
-A soma da distribuição (item 8) precisa **fechar** com o valor adicionado total a distribuir (item 7) — é o teste de consistência mais comum em questão de cálculo.
-
-> [!tip]- Lupa: DVA — Reconciliação dos Tributos e o Teste das 4 Distribuições
-> **A ideia:** a DVA é o espelho da riqueza da empresa. Na primeira parte calcula-se quanto sobrou após pagar terceiros (`Vendas Brutas − Insumos Brutos − Depreciação + Transferências = Valor a Distribuir`). Na segunda parte, verifica-se para quem foi cada centavo.
+> [!tip]- Lupa: Cálculo do Resultado Abrangente Total e os Intrusos de Prova
+> **A ideia:** a banca dá uma tabela misturando contas da DRE, transações de capital com sócios e contas patrimoniais do Balanço, pedindo o "Resultado Abrangente Total" ou o valor dos "Outros Resultados Abrangentes".
 >
 > **Passo a passo com números:**
-> - Uma empresa vendeu mercadorias por R$ 1.500 bruto (com ICMS de 20% = R$ 300).
-> - Comprou mercadorias por R$ 1.000 bruto (com ICMS recuperável de 20% = R$ 200). Todas foram vendidas (CMV líquido na DRE = R$ 800).
-> - Despesas operacionais: Salários brutos de R$ 100 (com R$ 11 retido de INSS do funcionário); INSS patronal de R$ 20; Despesa de juros de R$ 30; Depreciação de R$ 50.
-> - **Montagem da DVA:**
->   - `1. Receita Bruta de Vendas ............... R$ 1.500`
->   - `2. (−) Insumos de Terceiros (CMV Bruto) ... (R$ 1.000)` *(CMV líquido 800 + ICMS 200)*
->   - `3. (=) Valor Adicionado Bruto ............. R$   500`
->   - `4. (−) Depreciação ........................ (R$    50)`
->   - `5. (=) Valor Adicionado Líquido ........... R$   450`
->   - `6. (+) Recebidos em Transferência ......... R$     0`
->   - `7. (=) Valor Adicionado a Distribuir ...... R$   450`
-> - **Distribuição da Riqueza (Item 8):**
->   - `8.1 Pessoal (Salário Bruto integral) ...... R$   100` *(o INSS do empregado de R$ 11 fica aqui!)*
->   - `8.2 Governo:`
->     - `ICMS devido (300 − 200) ................. R$   100`
->     - `INSS patronal ........................... R$    20`
->     - `Total Governo ........................... R$   120`
->   - `8.3 Capitais de Terceiros (Juros) ........ R$    30`
->   - `8.4 Capitais Próprios (Lucro Líquido) ..... R$   200` *(LLE = 1.200 RL − 800 CMV − 100 Sal − 20 INSS − 30 Jur − 50 Dep = 200)*
->   - `Total Distribuído: 100 + 120 + 30 + 200 = R$ 450` *(bate 100% com o item 7!)*
+> - Uma sociedade apresenta no ano de 2025:
+>   - Lucro Líquido do Exercício: R$ 200.000;
+>   - Aumento de Capital em dinheiro: R$ 50.000 *(sócio na condição de sócio → NUNCA entra na DRA!)*;
+>   - Ganho na venda de Imobilizado: R$ 30.000 *(já está dentro do Lucro Líquido → NÃO somar de novo!)*;
+>   - Ganho na mensuração de TVM classificado como VJORA: + R$ 40.000 *(entra em ORA)*;
+>   - Perda cambial em conversão de investida no exterior: − R$ 15.000 *(entra em ORA)*;
+>   - Efeito fiscal sobre os ORA: − R$ 8.500 *(deduz do ORA)*;
+>   - Dividendos propostos pela administração: R$ 45.000 *(transação com sócios → NUNCA entra na DRA!)*.
+> - **Cálculos:**
+>   - $\text{ORA Líquido} = + 40.000 - 15.000 - 8.500 = + \mathbf{R\$ 16.500}$.
+>   - $\text{Resultado Abrangente Total} = 200.000 (\text{LLE}) + 16.500 (\text{ORA}) = + \mathbf{R\$ 216.500}$.
 >
 > **Onde erra / como a banca cobra:**
-> 1. A banca coloca o INSS retido do funcionário como tributo em "Governo". **ERRADO: o INSS retido faz parte da remuneração direta do trabalhador (Pessoal)! Apenas a cota patronal vai para Governo.**
-> 2. A banca manda deduzir o ICMS das receitas na linha 1 da DVA. **ERRADO: as receitas entram pelo valor bruto de faturamento.**
-> 3. A banca pergunta se prejuízo do exercício entra na DVA: **SIM, entra no item 8.4 (Capitais Próprios) com sinal negativo.**
-> 4. A banca diz que S.A. de capital fechado é obrigada a publicar DVA. **ERRADO: a Lei 6.404 só obriga companhias abertas.**
+> 1. A banca inclui Capital Social, Ações em Tesouraria ou Dividendos na DRA. **ERRADO: transações com os donos na condição de donos estão expressamente excluídas do resultado abrangente!**
+> 2. A banca diz que a DRA substitui a DRE. **ERRADO: a DRE continua obrigatória e a DRA começa pelo lucro líquido apurado na DRE.**
+> 3. A banca afirma que no Brasil a empresa pode optar por juntar DRE e DRA numa demonstração única. **ERRADO: no Brasil a apresentação separada é obrigatória por força da Lei 6.404.**
 
-> [!quote]- Texto literal: Lei 6.404/1976, art. 188, II
-> Art. 188. As demonstrações referidas nos incisos IV e V do caput do art. 176 desta Lei indicarão, no mínimo:
-> II – demonstração do valor adicionado: o valor da riqueza gerada pela companhia, a sua distribuição entre os elementos que contribuíram para a geração dessa riqueza, tais como empregados, financiadores, acionistas, governo e outros, bem como a parcela da riqueza não distribuída.
+![[Pasted image 20260827164840.png|941]]
 
-> [!quote]- Resumo (sem conferência literal): CPC 09 (R1), Itens 11, 14, 16 e 19
-> 11. Nos valores dos custos dos produtos e mercadorias vendidos, materiais, serviços, energia etc. consumidos, devem ser considerados os tributos incluídos no momento das compras (por exemplo, ICMS, IPI, PIS e COFINS), <mark style="background:rgba(255,0,0,0.25)">recuperáveis ou não</mark>. Esse procedimento é diferente das práticas utilizadas na Demonstração do Resultado do Período.
-> 14. O valor adicionado recebido em transferência representa a riqueza que não tenha sido criada pela própria entidade, e sim por terceiros, e que a ela é transferida, como por exemplo receitas financeiras, de equivalência patrimonial, dividendos, aluguel, royalties, etc. Precisa ficar destacado, inclusive para evitar dupla-contagem em certas agregações.
-> 16. Impostos, taxas e contribuições – valores relativos ao imposto de renda, contribuição social sobre o lucro, contribuições ao INSS (incluídos aqui os valores do Seguro de Acidentes do Trabalho e ao Sistema "S") que sejam ônus do empregador, bem como os demais impostos e contribuições a que a empresa esteja sujeita. Para os impostos compensáveis, tais como ICMS, IPI, PIS e COFINS, devem ser considerados apenas os valores devidos ou já recolhidos.
-> 19. A construção de ativos dentro da própria empresa para seu próprio uso é procedimento comum. (...) Para elaboração da DVA, essa construção equivale a produção vendida para a própria empresa, e por isso seu valor contábil integral precisa ser considerado como receita. A mão-de-obra própria alocada é considerada como distribuição dessa riqueza criada, e eventuais juros ativados e tributos também recebem esse mesmo tratamento. Os gastos com serviços de terceiros e materiais são apropriados como insumos.
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|DRE]] — ponto de partida do resultado abrangente; [[P2 - Contabilidade Avançada e de Custos#- Ajuste de Avaliação Patrimonial|AAP]] — conta do PL que acolhe os outros resultados abrangentes; [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);|DMPL]] — demonstração que evidencia todas as mutações.
 
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q47 (gab. A · oficial)
-> **Trecho usado:** "Variações positivas ou negativas no valor justo de propriedades para investimento afetam a DRE e entram na DVA no item 1.2 (Outras Receitas), e não…"
-> **Como cobrou:** conceito — Valor justo na DVA; a certa é "(A) Outras Receitas."
-> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q47]]
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, DVA)
-> - FGV, RFB 2023 (Auditor Fiscal) → afirmativas corretas sobre a DVA: **impostos, taxas e contribuições de R$ 61.880 e capitais de terceiros de R$ 48.000 (III e V)** (gab. C, PDF 14 p. 32).
-> - FGV, SEAD-AP 2010 (Auditor) → a DVA é **obrigatória para as companhias abertas** (gab. A, PDF 14 p. 4).
-> - FGV, ALEP 2024 (Técnico) → perda e recuperação de valores ativos fica na **primeira parte** (riqueza criada) (gab. B, PDF 14 p. 28).
-> - FGV, PC-AM 2021 (Perito) → item considerado para o valor adicionado bruto: **perda e recuperação de valores ativos** (gab. C, PDF 14 p. 36).
-> - FGV, FunSaúde-CE 2021 (Analista) → item pedido: reconhecido como **insumos adquiridos de terceiros** (gab. B, PDF 14 p. 40).
-> - FGV, IMBEL 2021 (Contador) → tributos sobre vendas: ficam **dentro das receitas de vendas** (a DVA parte da receita bruta) (gab. A, PDF 14 p. 23).
-> - FGV, SEFAZ-ES 2021 (Auditor) → ganho de valor justo do terreno para valorização: **outras receitas** (gab. A, PDF 14 p. 22).
-> - FGV, BANESTES 2018 (Analista) → item pedido no enunciado: **ajustes que aumentam a receita** (gab. A, PDF 14 p. 45).
-> - FGV, IMBEL 2021 (Contador) → máquina construída para uso próprio: **insumos de terceiros R$ 45.000** (materiais e mão de obra terceirizada) e **R$ 48.000 na distribuição** (juros e mão de obra própria) (gab. C, PDF 14 p. 22).
-> - FGV, MP-AL 2018 (Contador) → valor adicionado recebido em transferência: **receita ou despesa de equivalência patrimonial** (gab. B, PDF 14 p. 43).
-> - FGV, CGE-MA 2013 (Auditor) → recebido em transferência: **juros de aplicações e resultado de equivalência patrimonial** (gab. E, PDF 14 p. 47).
-> - FGV, CM Fortaleza 2024 (Contador) → valor adicionado recebido em transferência: **R$ 150.000** (gab. E, PDF 14 p. 27).
-> - FGV, TCE-ES 2022 (Auditor) → valor adicionado recebido em transferência a partir da DRE: **R$ 68.000** (gab. D, PDF 14 p. 31).
-> - FGV, CM São Paulo 2024 (Consultor) → valor pedido da DVA: **R$ 161.000** (gab. B, PDF 14 p. 25).
-> - FGV, IMBEL 2021 (Analista) → valor pedido com serviços, venda de imobilizado, equivalência, financeiras e aluguel: **R$ 100.000** (gab. C, PDF 14 p. 40).
-> - FGV, FunSaúde-CE 2021 (Analista) → valor pedido com venda de mercadorias e de imobilizado: **R$ 50.000** (gab. D, PDF 14 p. 43).
-> - FGV, FunSaúde-CE 2021 (Analista) → dividendos do caso, em 31/12/X1: **não são contabilizados** na DVA do período (gab. E, PDF 14 p. 41).
-> - FGV, SES-MT 2024 (Contador) → trocar professores terceirizados por contratados: muda **a DVA** (de insumos para pessoal) (gab. B, PDF 14 p. 30).
-> - FGV, FHEMIG 2023 (Analista) → distribuição: PLR é pessoal, contribuição sindical patronal é imposto, direitos autorais são capital de terceiros e JCP é capital próprio: **4 – 3 – 1 – 2** (gab. A, PDF 14 p. 34).
-> - FGV, BANESTES 2023 (Analista) → remuneração de capitais de terceiros: **despesas de juros e de aluguel** (gab. A, PDF 14 p. 19).
-> - FGV, DPE-RJ 2014 (Técnico Superior) → itens da distribuição: **remuneração direta dos empregados, FGTS, IPTU, aluguéis e lucros retidos** (gab. A, PDF 14 p. 46).
-> - FGV, SEFAZ-ES 2021 (Consultor) → o conceito econômico e o contábil convergem quando **não há estoques inicial e final** (gab. A, PDF 14 p. 36).
-> - FGV, IMBEL 2021 (Contador) → afirmativa correta: **a remuneração do capital próprio é 41,56% do valor adicionado a distribuir** (gab. E, PDF 14 p. 20).
-> - FGV, SEFAZ-AM 2022 (Técnico) → percentuais da distribuição: **20,41%; 10,29%; 36,73%; 32,57%** (gab. D, PDF 14 p. 38).
-> - FGV, SEFIN-RO 2017 (Auditor Fiscal) → na distribuição, **o governo recebeu R$ 81.464** (gab. A, PDF 14 p. 44).
-> - FGV, ALBA 2014 (Técnico) → valor pedido da DVA: **R$ 165.000** (gab. C, PDF 14 p. 48).
-> - FGV, SEFAZ-AP 2010 (Auditor) → valor pedido da DVA: **R$ 2.000.000** (gab. A, PDF 14 p. 49).
-> - FGV, SEFAZ-AP 2010 (Auditor) → outro valor da mesma DVA: **R$ 2.120.000** (gab. D, PDF 14 p. 50).
-> - FGV, SEFAZ-RJ 2010 (Auditor Fiscal) → valor adicionado a distribuir da Cia Petrópolis: **R$ 760** (gab. E, PDF 14 p. 51).
-> - FGV, SEFAZ-RJ 2009 (Auditor Fiscal) → valor pedido com vendas e materiais de terceiros: **R$ 65.000** (gab. A, PDF 14 p. 52).
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q28 (gab. C · preliminar)
-> **Trecho usado:** "Pessoal — remuneração, benefícios, FGTS"
-> **Como cobrou:** cálculo — DRE de Vendas Baratas com tributos recuperáveis de R$ 54.000; a certa é "(C) 536.000 e 43.200" (valor adicionado líquido e pessoal com salários e FGTS, sem o INSS patronal)
-> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q28]]
-
-> [!tip]- Lupa de prova: - Demonstração do Valor Adicionado (CPC 09)
-> **O padrão:** o enunciado dá a DRE e um dado extra (tributos recuperáveis do CMV) e pede dois valores; o INSS patronal aparece junto de salários e FGTS. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) e (D) param no valor adicionado bruto (606.000); (A) e (D) tiram o FGTS do pessoal.
-> **Como resolver:** insumos = CMV + tributos recuperáveis; menos depreciação dá o valor adicionado líquido; na distribuição, pessoal = remuneração direta e FGTS, e o INSS patronal vai para impostos e contribuições.
-
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|DRE]] — confronto entre o modelo bruto da DVA e o líquido da DRE; [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|Ativo Imobilizado]] — construção de ativos próprios (CPC 09, item 19); [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);|MEP]] — receita recebida em transferência.
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, resultado abrangente)
+> - FGV, SEFIN-RO 2017 (Auditor Fiscal) → item da DRA: **ganhos e perdas atuariais em planos de benefício definido** (gab. E, PDF 12 p. 54).
+> - FGV, CGE-MA 2013 (Auditor) → exemplos de resultado abrangente: **efeito cambial sobre investimento no exterior e valor de mercado de instrumentos disponíveis para venda** (gab. A, PDF 12 p. 55).
 
 ## - Demonstração de Mudança do Patrimônio Líquido (DMPL);
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
@@ -8693,121 +9280,6 @@ Demonstração contábil que evidencia a evolução e a destinação da conta **
 > - FGV, Pref. Manaus 2021 (Especialista) → demonstração que permite averiguar o montante do enunciado: **DLPA** (gab. E, PDF 10 p. 12).
 > - FGV, FunSaúde 2021 (Analista) → a DLPA pode ser incluída na **DMPL** (Lei 6.404, art. 186, § 2º) (PDF 10 p. 13). ⚠️ O PDF marca gab. C (resultado abrangente), mas o próprio comentário cita o art. 186, § 2º, que leva à D (DMPL); vale a lei.
 > - FGV, IMBEL 2021 (Supervisor) → demonstração que substitui a DLPA: **DMPL** (gab. D, PDF 10 p. 13).
-
-## - Demonstração do Resultado Abrangente (DRA); e
-- [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
-
-**A ideia em uma frase:** resultado abrangente é tudo o que mudou no PL <mark style="background:#fff88f">sem vir de transação com os sócios</mark>: o lucro da DRE mais os outros resultados abrangentes.
-
-Demonstração contábil introduzida no Brasil pelo CPC 26 (convergência às normas internacionais IAS 1) que apresenta a variação total do patrimônio líquido decorrente de receitas e despesas reconhecidas no período, distinguindo o resultado que transitou pela DRE do resultado reconhecido diretamente no PL (CPC 26 (R1), itens 7 e 10A).
-
-**Conceito Fundamental de Resultado Abrangente (CPC 26, item 7):**
-> **Resultado abrangente** é a mutação que ocorre no patrimônio líquido durante um período que resulta de transações e outros eventos que **<mark style="background:rgba(255,0,0,0.25)">não sejam derivados de transações com os sócios na sua qualidade de proprietários</mark>**.
-
-Portanto, toda a mutação do PL no exercício divide-se em apenas dois grandes blocos:
-1. **Transações de capital com os sócios:** integralização de capital, custos de emissão de ações, compra/venda de ações em tesouraria e distribuição de dividendos/JCP.
-2. **Resultado Abrangente Total:** <mark style="background:rgba(255,0,0,0.25)">compreende todos os componentes da DRE e dos Outros Resultados Abrangentes</mark>.
-
-$$\text{Resultado Abrangente Total} = \text{Lucro Líquido do Exercício (DRE)} \pm \text{Outros Resultados Abrangentes (ORA)}$$
-
-> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q54 (gab. E · oficial, definitivo)
-> **Trecho usado:** "$$\text{Resultado Abrangente Total} = \text{Lucro Líquido do Exercício (DRE)} \pm \text{Outros Resultados Abrangentes (ORA)}$$"
-> **Como cobrou:** DRA (CPC 26) — Outros Resultados Abrangentes (ORA) — Confundir hedge de valor justo (DRE) com hedge de fluxo de caixa (ORA); a certa é "(E) Os ganhos e as perdas atuariais em planos de pensão com benefícios definidos reconhecidos."
-> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q54]]
-
-(https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3857?indice=1&materia=4726)
-
-#### Outros Resultados Abrangentes (ORA)
-
-São itens de receita e despesa (incluindo ajustes de reclassificação/reciclagem) que **não transitam pela DRE** no exercício corrente, mas são lançados diretamente no Patrimônio Líquido em contas de [[#- Ajuste de Avaliação Patrimonial|Ajuste de Avaliação Patrimonial (AAP)]], conforme expressamente exigido ou permitido pelos Pronunciamentos Técnicos do CPC.
-
-**Rol dos Componentes de ORA (CPC 26 (R1), item 7):**
-1. **Variações na Reserva de Reavaliação:** de ativo imobilizado ou intangível, quando permitidas legalmente (CPC 27 e CPC 04; permitida em demonstrações consolidadas no exterior ou se autorizada em lei futura).
-2. **Ganhos e Perdas Atuariais:** em planos de previdência pós-emprego com benefício definido (CPC 33).
-3. **Ganhos e Perdas de Conversão Cambial (AAC):** decorrentes de conversão de demonstrações contábeis de entidades com moeda funcional diferente ou investimentos no exterior (CPC 02).
-4. **Instrumentos Financeiros mensurados a Valor Justo por Meio de ORA (VJORA):** títulos da dívida e investimentos em instrumentos patrimoniais designados irrevogavelmente no VJORA (CPC 48).
-5. **Hedge de Fluxo de Caixa:** parcela efetiva dos ganhos ou perdas do instrumento de derivativo de hedge (CPC 48).
-6. **Equivalência Patrimonial sobre ORA:** participação da investidora nos outros resultados abrangentes apurados pelas investidas (coligadas/controladas) avaliadas pelo MEP (CPC 18).
-
-#### Estrutura da DRA e Regras de Apresentação no Brasil vs IFRS
-
-| Aspecto de Apresentação | Padrão Internacional (IFRS / IAS 1) | Padrão Brasileiro (CPC 26 / Lei 6.404) |
-| :--- | :--- | :--- |
-| **Apresentação Conjunta com a DRE** | Permitida em demonstração única de duas seções contínuas | **VEDADA** (item 10B): a Lei 6.404 exige que a DRE seja autônoma |
-| **Autonomia da DRA** | Demonstração separada ou unificada | **Demonstração OBRIGATORIAMENTE SEPARADA** |
-| **Ponto de Partida da DRA** | Lucro Líquido do Período | **Lucro Líquido do Exercício (última linha da DRE)** |
-| **Apresentação apenas na DMPL** | Vedada | **VEDADA** (Apêndice A): não pode constar apenas na DMPL |
-| **Tratamento Tributário dos ORA** | Líquido de tributos ou Bruto com IR/CSLL em linha única | Líquido de tributos ou Bruto com IR/CSLL em linha única (item 90) |
-
-**Estrutura Padrão da DRA:**
-```
-Resultado Líquido do Período (Lucro ou Prejuízo vindo da DRE)
-(±) Outros Resultados Abrangentes:
-    (±) Ajustes de conversão cambial de operações no exterior (CPC 02)
-    (±) Variação a valor justo de ativos financeiros VJORA (CPC 48)
-    (±) Parcela efetiva de hedge de fluxo de caixa (CPC 48)
-    (±) Ganhos / perdas atuariais em planos de pensão (CPC 33)
-    (±) Equivalência patrimonial em ORA de coligadas/controladas (CPC 18)
-    (−) Efeito tributário incidente sobre os outros resultados abrangentes
-(=) Resultado Abrangente Total do Período
-    (→) Atribuível aos acionistas/proprietários da controladora
-    (→) Atribuível à participação de não controladores
-```
-
-#### Reclassificação (Reciclagem) para a DRE
-
-O CPC 26 classifica os ORA em dois grupos com base na possibilidade de futura transferência para o resultado:
-- **Itens que SERÃO reclassificados subsequentemente para a DRE:**
-  - Variação a valor justo de instrumentos de dívida mensurados a VJORA (ao serem alienados ou baixados);
-  - Ganhos e perdas de conversão de operações no exterior (na baixa ou alienação do investimento);
-  - Hedge de fluxo de caixa (quando o fluxo previsto afetar o resultado).
-- **Itens que NUNCA serão reclassificados para a DRE:**
-  - <mark style="background:rgba(255,0,0,0.25)">Ganhos e perdas atuariais em planos de benefícios definidos</mark> (CPC 33);
-  - Investimentos em instrumentos patrimoniais (ações) designados ao VJORA (CPC 48) — seus dividendos vão para a DRE, mas a variação de valor justo acumulada no AAP é reclassificada na alienação diretamente para Lucros/Prejuízos Acumulados.
-
-> [!quote]- Resumo (sem conferência literal): CPC 26 (R1), Itens 7, 10A, 10B e 82A
-> 7. Resultado abrangente é a mutação que ocorre no patrimônio líquido durante um período que resulta de transações e outros eventos que não sejam derivados de transações com os sócios na sua qualidade de proprietários.
-> O resultado abrangente compreende todos os componentes da demonstração do resultado e da demonstração dos outros resultados abrangentes.
-> Outros resultados abrangentes compreendem itens de receita e despesa (incluindo ajustes de reclassificação) que não são reconhecidos na demonstração do resultado como requerido ou permitido pelos Pronunciamentos, Interpretações e Orientações emitidos pelo CPC.
-> 10A. A entidade pode, se permitido legalmente, apresentar uma única demonstração do resultado do período e outros resultados abrangentes, com a demonstração do resultado e outros resultados abrangentes apresentados em duas seções.
-> 10B. Quando da aprovação deste Pronunciamento Técnico, deve atentar-se para o fato importante de que a legislação societária brasileira requer que seja apresentada a demonstração do resultado do período como uma demonstração separada.
-> 82A. A demonstração dos outros resultados abrangentes deve apresentar as rubricas para os montantes de outros resultados abrangentes do período, classificadas por natureza (incluindo a parcela de outros resultados abrangentes de coligadas e empreendimentos controlados em conjunto contabilizada pelo método da equivalência patrimonial) e agrupadas de acordo com outros Pronunciamentos do CPC em:
-> (a) que não serão reclassificados subsequentemente para a demonstração do resultado; e
-> (b) que serão reclassificados subsequentemente para a demonstração do resultado, quando forem preenchidas condições específicas.
-
-> [!tip]- Lupa: Cálculo do Resultado Abrangente Total e os Intrusos de Prova
-> **A ideia:** a banca dá uma tabela misturando contas da DRE, transações de capital com sócios e contas patrimoniais do Balanço, pedindo o "Resultado Abrangente Total" ou o valor dos "Outros Resultados Abrangentes".
->
-> **Passo a passo com números:**
-> - Uma sociedade apresenta no ano de 2025:
->   - Lucro Líquido do Exercício: R$ 200.000;
->   - Aumento de Capital em dinheiro: R$ 50.000 *(sócio na condição de sócio → NUNCA entra na DRA!)*;
->   - Ganho na venda de Imobilizado: R$ 30.000 *(já está dentro do Lucro Líquido → NÃO somar de novo!)*;
->   - Ganho na mensuração de TVM classificado como VJORA: + R$ 40.000 *(entra em ORA)*;
->   - Perda cambial em conversão de investida no exterior: − R$ 15.000 *(entra em ORA)*;
->   - Efeito fiscal sobre os ORA: − R$ 8.500 *(deduz do ORA)*;
->   - Dividendos propostos pela administração: R$ 45.000 *(transação com sócios → NUNCA entra na DRA!)*.
-> - **Cálculos:**
->   - $\text{ORA Líquido} = + 40.000 - 15.000 - 8.500 = + \mathbf{R\$ 16.500}$.
->   - $\text{Resultado Abrangente Total} = 200.000 (\text{LLE}) + 16.500 (\text{ORA}) = + \mathbf{R\$ 216.500}$.
->
-> **Onde erra / como a banca cobra:**
-> 1. A banca inclui Capital Social, Ações em Tesouraria ou Dividendos na DRA. **ERRADO: transações com os donos na condição de donos estão expressamente excluídas do resultado abrangente!**
-> 2. A banca diz que a DRA substitui a DRE. **ERRADO: a DRE continua obrigatória e a DRA começa pelo lucro líquido apurado na DRE.**
-> 3. A banca afirma que no Brasil a empresa pode optar por juntar DRE e DRA numa demonstração única. **ERRADO: no Brasil a apresentação separada é obrigatória por força da Lei 6.404.**
-
-![[Pasted image 20260827164840.png|941]]
-
-> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|DRE]] — ponto de partida do resultado abrangente; [[P2 - Contabilidade Avançada e de Custos#- Ajuste de Avaliação Patrimonial|AAP]] — conta do PL que acolhe os outros resultados abrangentes; [[P2 - Contabilidade Avançada e de Custos#- Demonstração de Mudança do Patrimônio Líquido (DMPL);|DMPL]] — demonstração que evidencia todas as mutações.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, resultado abrangente)
-> - FGV, SEFIN-RO 2017 (Auditor Fiscal) → item da DRA: **ganhos e perdas atuariais em planos de benefício definido** (gab. E, PDF 12 p. 54).
-> - FGV, CGE-MA 2013 (Auditor) → exemplos de resultado abrangente: **efeito cambial sobre investimento no exterior e valor de mercado de instrumentos disponíveis para venda** (gab. A, PDF 12 p. 55).
-
-## - Demonstrações Consolidadas
-- [ ] status [dom:: 2] [peso:: 3]
-
-# Bloco F:
 
 ## - Demonstração de Fluxo de Caixa (CPC 03)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-11-25
@@ -9164,262 +9636,220 @@ ETAPA 3: VARIAÇÃO DO CAPITAL DE GIRO OPERACIONAL (Ativo e Passivo Circulante)
 
 A definição de equivalentes de caixa está no parágrafo acima. Relacionado: CMV em [[#- Estoques (CPC 16)\|Estoques]]; MEP em [[#- Investimentos MEP (CPC 18);\|Investimentos]].
 
-## - Arrendamento (CPC 06);
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
+## - Demonstração do Valor Adicionado (CPC 09);
+- [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
 
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q14 (gab. E · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Arrendamento de curto prazo; a certa é "(E) Despesa, com base no prazo de duração do contrato."
-> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q14]]
+**A ideia em uma frase:** a DVA mostra <mark style="background:#fff88f">quanta riqueza a empresa gerou</mark> e com quem ela foi dividida: empregados, governo, financiadores e sócios.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q28 (gab. D · oficial, definitivo)
-> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
-> **Como cobrou:** Arrendador em arrendamento operacional de imóvel (CPC 06 × CPC 28) — A FGV inseriu a divisão dos andares da escola (1º andar secretaria, 3 andares aulas) como distrator para induzir rateio 1/4 × 3/4 — quem define a classificação é o arrendador, não o uso interno da arrendatária; a certa é "(D) R$ 800.000 em ativo imobilizado."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q28]]
+Demonstração contábil de base **macroeconômica** que evidencia a **riqueza gerada** pela entidade ao longo do exercício social (sua contribuição para o Produto Interno Bruto - PIB) e a forma como essa riqueza foi **distribuída** entre os quatro fatores que contribuíram para sua formação: empregados (trabalho), governo (sociedade/tributos), financiadores (capital de terceiros) e acionistas/sócios (capital próprio), além da parcela retida (Lei 6.404/76, art. 188, II e CPC 09 (R1)).
 
-### Alcance e isenções de reconhecimento (itens 3 a 8, B3 a B8)
+**Obrigatoriedade e Normativo:**
+- **Obrigatória** pela Lei 6.404/76 (art. 176, V e art. 188, II) exclusivamente para as **companhias de capital aberto**.
+- **Dispensada** para as companhias fechadas (para estas, sua elaboração é meramente recomendada ou facultativa).
+- ⚠️ **Peculiaridade Brasileira:** a DVA **não é exigida pelas normas internacionais de contabilidade (IFRS / IASB)**. Trata-se de uma exigência societária brasileira e do Pronunciamento Técnico CPC 09.
+- **DVA Consolidada:** deve ser elaborada a partir das demonstrações consolidadas, evidenciando separadamente a parcela da riqueza atribuível à participação dos sócios não controladores.
 
-- Vale para **todos os arrendamentos**, inclusive subarrendamento, menos cinco exceções: exploração de minerais, petróleo e gás; ativo biológico do CPC 29 mantido por arrendatário; concessão da ICPC 01; licença de propriedade intelectual dada pelo arrendador (CPC 47); e direitos de licenciamento do CPC 04 (filmes, patentes, direitos autorais). Para outros intangíveis, o arrendatário **pode, mas não é obrigado** a aplicar o CPC 06 (CPC 06 R2, itens 3 e 4, p. 2).
-- <mark style="background:#fff88f">Isenção opcional do arrendatário</mark>: **arrendamento de curto prazo** e **ativo subjacente de baixo valor** podem ficar fora do BP. Os pagamentos vão para <mark style="background:#fff88f">despesa em base linear</mark> ao longo do prazo (ou outra base sistemática que represente melhor o benefício) (itens 5 e 6, p. 3).
-- **Curto prazo** = prazo de <mark style="background:#fff88f">12 meses ou menos</mark> na data de início. ⚠️ Contrato com **opção de compra nunca é de curto prazo** (Apêndice A, p. 18).
-- A escolha do curto prazo é feita **por classe de ativo subjacente**; a de baixo valor, **arrendamento por arrendamento** (item 8, p. 3). Modificação ou mudança de prazo num contrato de curto prazo faz dele um **novo arrendamento** (item 7, p. 3).
-- **Baixo valor**: mede-se pelo valor do ativo <mark style="background:#fff88f">quando novo</mark>, independentemente da idade do bem arrendado, em **base absoluta** (não importa o porte do arrendatário nem a materialidade). ⚠️ Veículo não se qualifica (o carro novo não é de baixo valor); ativo que será subarrendado também não. Exemplos do pronunciamento: computadores pessoais, tablets, pequenos móveis de escritório e telefones (itens B3 a B8, p. 21).
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q6 (gab. D · oficial)
+> **Trecho usado:** "= VALOR ADICIONADO TOTAL A DISTRIBUIR (5 + 6)"
+> **Como cobrou:** cálculo — DVA: distribuição percentual; a certa é "(D) 20,41%; 10,29%; 36,73%; 32,57%."
+> **Lastro:** PDF p. 4 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q6]]
 
-> [!quote]- Texto literal: CPC 06 (R2), itens 3 a 8, Apêndice A (curto prazo) e B3 a B8 (CPC 06 R2)
->
-> 3. A entidade deve aplicar este pronunciamento a todos os arrendamentos, incluindo arrendamentos de ativos de direito de uso em subarrendamento, exceto para: (a) arrendamentos para explorar ou usar minerais, petróleo, gás natural e recursos não renováveis similares; (b) arrendamentos de ativos biológicos dentro do alcance do CPC 29 – Ativo Biológico e Produto Agrícola mantidos por arrendatário; (c) acordos de concessão de serviço dentro do alcance da ICPC 01 – Contratos de Concessão; (d) licenças de propriedade intelectual concedidas por arrendador dentro do alcance do CPC 47 – Receita de Contrato com Cliente; e (e) direitos detidos por arrendatário previstos em contratos de licenciamento dentro do alcance do CPC 04 – Ativo Intangível para itens como: filmes, gravações de vídeo, reproduções, manuscritos, patentes e direitos autorais. (p. 2)
->
-> 4. O arrendatário pode, mas não é obrigado a, aplicar este pronunciamento a arrendamentos de ativos intangíveis que não sejam aqueles descritos no item 3(e). (p. 2)
->
-> 5. O arrendatário pode decidir não aplicar os requisitos dos itens 22 a 49 a: (a) arrendamentos de curto prazo; e (b) arrendamentos para os quais o ativo subjacente é de baixo valor (conforme descrito nos itens B3 a B8). 6. Se o arrendatário decidir não aplicar os requisitos dos itens 22 a 49 a arrendamentos de curto prazo ou a arrendamentos para os quais o ativo subjacente é de baixo valor, o arrendatário deve reconhecer os pagamentos de arrendamento associados a esses arrendamentos como despesa em base linear ao longo do prazo do arrendamento ou em outra base sistemática. O arrendatário deve aplicar outra base sistemática se essa base representar melhor o padrão do benefício do arrendatário. 7. Se o arrendatário contabilizar arrendamentos de curto prazo aplicando o item 6, o arrendatário deve considerar o arrendamento como novo arrendamento para as finalidades deste pronunciamento se: (a) houver modificação do arrendamento; ou (b) houver qualquer alteração no prazo do arrendamento (por exemplo, o arrendatário exercer uma opção não incluída anteriormente em sua determinação do prazo do arrendamento). 8. A escolha de arrendamentos de curto prazo deve ser feita por classe de ativo subjacente ao qual se refere o direito de uso. Uma classe de ativo subjacente é o agrupamento de ativos subjacentes de natureza e uso similares nas operações da entidade. A escolha de arrendamentos para os quais o ativo subjacente é de baixo valor pode ser feita na base de arrendamento por arrendamento. (p. 3)
->
-> Arrendamento de curto prazo é o arrendamento que, na data de início, possui o prazo de arrendamento de 12 meses ou menos. O arrendamento que contém opção de compra não é arrendamento de curto prazo. (p. 18)
->
-> B3. Exceto conforme especificado no item B7, este pronunciamento permite que o arrendatário aplique o item 6 para contabilizar arrendamentos para os quais o ativo subjacente é de baixo valor. O arrendatário deve avaliar o valor do ativo subjacente com base no valor do ativo quando este é novo, independentemente da idade do ativo que está sendo arrendado. B4. A avaliação sobre se o ativo subjacente é de baixo valor deve ser realizada em base absoluta. Os arrendamentos de ativos de baixo valor qualificam-se para o tratamento contábil descrito no item 6, independentemente de se esses arrendamentos são materiais para o arrendatário. A avaliação não é afetada pelo porte, natureza ou circunstâncias do arrendatário. Consequentemente, espera-se que diferentes arrendatários cheguem às mesmas conclusões sobre se o ativo subjacente específico é de baixo valor. B5. O ativo subjacente pode ser de baixo valor somente se: (a) o arrendatário puder beneficiar-se do uso do ativo subjacente por si só ou juntamente com outros recursos que estiverem imediatamente disponíveis ao arrendatário; e (b) o ativo subjacente não for altamente dependente de outros ativos ou não estiver altamente inter-relacionado a outros ativos. B6. O arrendamento do ativo subjacente não se qualifica como arrendamento de baixo valor se a natureza do ativo é tal que, quando novo, o ativo não é normalmente de baixo valor. Por exemplo, arrendamentos de veículos não se qualificariam como arrendamentos de ativos de baixo valor porque o veículo novo normalmente não seria de baixo valor. B7. Se o arrendatário subarrenda o ativo, ou espera subarrendar o ativo, o arrendamento principal não se qualifica como arredamento de ativo de baixo valor. B8. Exemplos de ativos subjacentes de baixo valor podem incluir computadores pessoais, tablets, pequenos itens de mobiliário de escritório e telefones. (p. 21)
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q56 (gab. C · oficial, definitivo)
+> **Trecho usado:** "Demonstração contábil de base macroeconômica que evidencia a riqueza gerada pela entidade ao longo do exercício social (sua contribuição para o Produto Interno Bruto -…"
+> **Como cobrou:** DVA (CPC 09) — Distribuição do Valor Adicionado ao Governo — Esquecer a perda na venda do terreno (10k) ou o rendimento financeiro (600) na apuração do IR; a certa é "(C) O governo recebeu R$ 81.464."
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q56]]
 
-> [!tip]- Lupa: quando o arrendatário pode lançar direto em despesa
-> **A ideia:** o CPC 06 põe quase todo arrendamento no balanço do arrendatário; as duas isenções existem para poupar trabalho em contratos curtos ou bens baratos, e são **opção**, não obrigação.
->
-> **Passo a passo:**
-> 1. O contrato tem opção de compra? Se sim, **não** é curto prazo, mesmo que dure 6 meses.
-> 2. Prazo do arrendamento (com as prorrogações razoavelmente certas, item 18) ≤ 12 meses na data de início? É curto prazo.
-> 3. O bem, **novo**, é de baixo valor em termos absolutos (computador, telefone)? É baixo valor, ainda que a empresa seja pequena e o contrato seja relevante para ela.
-> 4. Usou a isenção: `D Despesa de arrendamento / C Caixa`, linear no prazo. Não nasce ativo de direito de uso nem passivo de arrendamento.
->
-> Na FGV 2022 (SEFAZ-AM, Q14), o contrato de sete meses era de curto prazo e a resposta certa foi "despesa, com base no prazo de duração do contrato".
->
-> **O erro clássico:** tratar a isenção como obrigatória ("deve reconhecer como despesa"), aplicar baixo valor a veículo, ou medir o "baixo valor" pelo bem usado ou pelo porte da empresa.
+(https://www.tecconcursos.com.br/aulas/materias/21/assuntos/3858?indice=1&materia=4726)
 
-> [!info]- Ponte
-> - [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q14]]: a FGV cobrou exatamente a isenção de curto prazo (despesa pelo prazo do contrato).
+#### Fundamento Macroeconômico e a Convergência com o PIB
 
-### Identificação, componentes e prazo do arrendamento (itens 9 a 21)
+A DVA mensura a parcela de contribuição da entidade para o Produto Interno Bruto (PIB):
+- **Diferença conceitual entre Economia e Contabilidade:**
+  - A **ciência econômica** mensura o PIB com base no momento da **produção**;
+  - A **contabilidade** mensura o valor adicionado com base na realização da receita (**regime de competência / momento da venda**).
+- ⚠️ **Regra de Ouro (Convergência Contabilidade × Economia):**
+  - Existindo estoques, os valores contábeis e econômicos diferem, pois mercadorias produzidas mas não vendidas ficam estocadas (não geram receita contábil no período).
+  - Em uma situação hipotética de **inexistência de estoques iniciais e finais (EI = EF = 0)**, toda a produção é vendida no próprio período e os conceitos de **Valor Adicionado contábil e de Produto Interno Bruto (PIB) convergem exatamente**.
 
-- O contrato é (ou contém) arrendamento se <mark style="background:#fff88f">transmite o direito de controlar o uso de ativo identificado por um período, em troca de contraprestação</mark>. O período pode ser medido em quantidade de uso (ex.: unidades produzidas). Só se reavalia se os termos do contrato mudarem (itens 9 a 11, p. 3).
-- Componentes de arrendamento e de não arrendamento (ex.: manutenção) são separados; a contraprestação é alocada pelo preço individual relativo. **Expediente prático do arrendatário:** por classe de ativo, pode não separar e tratar tudo como um único componente de arrendamento (itens 12 a 16, p. 3–4).
-- **Prazo do arrendamento** = período não cancelável + períodos de <mark style="background:#fff88f">opção de prorrogar</mark> que o arrendatário esteja **razoavelmente certo de exercer** + períodos de <mark style="background:#fff88f">opção de rescindir</mark> que esteja **razoavelmente certo de não exercer** (item 18, p. 4).
+#### Estrutura Completa da DVA (CPC 09 (R1))
 
-> [!quote]- Texto literal: CPC 06 (R2), itens 9, 12, 15 e 18 (CPC 06 R2)
->
-> 9. Na celebração de contrato, a entidade deve avaliar se o contrato é, ou contém, um arrendamento. O contrato é, ou contém, um arrendamento se ele transmite o direito de controlar o uso de ativo identificado por um período de tempo em troca de contraprestação. Os itens B9 a B31 estabelecem orientação sobre a avaliação se o contrato é, ou contém, um arrendamento. (p. 3)
->
-> 12. Para o contrato que é, ou contém, um arrendamento, a entidade deve contabilizar cada componente do arrendamento dentro do contrato como arrendamento separadamente de componentes de não arrendamento do contrato, salvo se a entidade aplicar o expediente prático do item 15. Os itens B32 e B33 estabelecem orientação sobre como separar componentes do contrato. (p. 3)
->
-> 15. Como expediente prático, o arrendatário pode escolher, por classe de ativo subjacente, não separar componentes de não arrendamento de componentes de arrendamento e, em vez disso, contabilizar cada componente de arrendamento e quaisquer componentes de não arrendamento associados como um único componente de arrendamento. O arrendatário não deve aplicar esse expediente prático a derivativos embutidos que atendem aos critérios no item 4.3.3 do CPC 48 – Instrumentos Financeiros. (p. 4)
->
-> 18. A entidade deve determinar o prazo do arrendamento como o prazo não cancelável do arrendamento, juntamente com: (a) períodos cobertos por opção de prorrogar o arrendamento, se o arrendatário estiver razoavelmente certo de exercer essa opção; e (b) períodos cobertos por opção de rescindir o arrendamento, se o arrendatário estiver razoavelmente certo de não exercer essa opção. (p. 4)
+A DVA é estruturada em duas partes rigorosamente balanceadas: **1 a 7: Formação da Riqueza** e **8: Distribuição da Riqueza** (a soma do item 8 deve ser exatamente igual ao item 7).
 
-### Arrendatário: reconhecimento e mensuração inicial (itens 22 a 28)
+```
+1. RECEITAS (pelos valores brutos, com tributos inclusos)
+   1.1) Vendas de mercadorias, produtos e serviços (faturamento bruto)
+        (−) Devoluções de vendas, descontos incondicionais e abatimentos
+   1.2) Outras receitas (inclui ganho/perda na alienação de imobilizado/intangível e VJ de PIV)
+   1.3) Receitas relativas à construção de ativos próprios (custo contábil total)
+   1.4) Perdas estimadas em créditos de liquidação duvidosa (PECLD) — Reversão / (Constituição)
 
-- Na data de início, o arrendatário reconhece <mark style="background:#fff88f">ativo de direito de uso</mark> e <mark style="background:#fff88f">passivo de arrendamento</mark> (item 22, p. 5). É o **modelo único**: para o arrendatário não existe mais a divisão financeiro × operacional.
-- **Passivo de arrendamento** = <mark style="background:#fff88f">valor presente dos pagamentos ainda não efetuados</mark>, descontados pela **taxa implícita** no arrendamento; se ela não puder ser determinada imediatamente, pela **taxa incremental sobre empréstimo** do arrendatário (item 26, p. 5).
-- Pagamentos que entram no passivo: (a) fixos (menos incentivos a receber); (b) variáveis que dependem de **índice ou taxa** (pelo índice da data de início); (c) valores esperados por **garantia de valor residual**; (d) preço da **opção de compra** razoavelmente certa; (e) **multa de rescisão**, se o prazo considerar a rescisão (item 27, p. 5–6). ⚠️ Variável que **não** depende de índice ou taxa (ex.: % das vendas) fica fora do passivo e vai ao resultado quando ocorre (item 38(b), p. 7).
-- **Ativo de direito de uso** = <mark style="background:#fff88f">custo</mark> (item 23), formado por: (a) passivo inicial; (b) pagamentos feitos até a data de início, menos incentivos recebidos; (c) custos diretos iniciais do arrendatário; (d) estimativa de custos de desmontagem, remoção e restauração (item 24, p. 5). A obrigação de desmontagem é mensurada pelo CPC 25 (item 25, p. 5).
+2. (−) INSUMOS ADQUIRIDOS DE TERCEIROS (valores com tributos inclusos, recuperáveis ou não)
+   2.1) Custos dos produtos, mercadorias e serviços vendidos (CPV / CMV / CSP)
+   2.2) Materiais, energia, serviços de terceiros e outros consumidos no período
+   2.3) Perda e recuperação de valores ativos (impairment CPC 01 — constituição reduz, reversão soma)
 
-> [!quote]- Texto literal: CPC 06 (R2), itens 22 a 27 (CPC 06 R2)
->
-> 22. Na data de início, o arrendatário deve reconhecer o ativo de direito de uso e o passivo de arrendamento. (p. 5)
->
-> 23. Na data de início, o arrendatário deve mensurar o ativo de direito de uso ao custo. (p. 5)
->
-> 24. O custo do ativo de direito de uso deve compreender: (a) o valor da mensuração inicial do passivo de arrendamento, conforme descrito no item 26; (b) quaisquer pagamentos de arrendamento efetuados até a data de início, menos quaisquer incentivos de arrendamento recebidos; (c) quaisquer custos diretos iniciais incorridos pelo arrendatário; e (d) a estimativa de custos a serem incorridos pelo arrendatário na desmontagem e remoção do ativo subjacente, restaurando o local em que está localizado ou restaurando o ativo subjacente à condição requerida pelos termos e condições do arrendamento, salvo se esses custos forem incorridos para produzir estoques. O arrendatário incorre na obrigação por esses custos seja na data de início ou como consequência de ter usado o ativo subjacente durante um período específico. (p. 5)
->
-> 26. Na data de início, o arrendatário deve mensurar o passivo de arrendamento ao valor presente dos pagamentos do arrendamento que não são efetuados nessa data. Os pagamentos do arrendamento devem ser descontados, utilizando a taxa de juros implícita no arrendamento, se essa taxa puder ser determinada imediatamente. Se essa taxa não puder ser determinada imediatamente, o arrendatário deve utilizar a taxa incremental sobre empréstimo do arrendatário. (p. 5)
->
-> 27. Na data de início, os pagamentos do arrendamento incluídos na mensuração do passivo de arrendamento compreendem os seguintes pagamentos, para o direito de utilizar o ativo subjacente durante o prazo do arrendamento, os quais não são efetuados na data de início: (a) pagamentos fixos (incluindo pagamentos fixos na essência, conforme descrito no item B42), menos quaisquer incentivos de arrendamento a receber; (b) pagamentos variáveis de arrendamento, que dependem de índice ou de taxa, inicialmente mensurados utilizando o índice ou a taxa da data de início (conforme descrito no item 28); (c) valores que se espera que sejam pagos pelo arrendatário, de acordo com as garantias de valor residual; (d) o preço de exercício da opção de compra se o arrendatário estiver razoavelmente certo de exercer essa opção (avaliado considerando os fatores descritos nos itens B37 a B40); e (e) pagamentos de multas por rescisão do arrendamento, se o prazo do arrendamento refletir o arrendatário exercendo a opção de rescindir o arrendamento. (p. 5–6)
+3. = VALOR ADICIONADO BRUTO PRODUZIDO PELA ENTIDADE (1 − 2)
 
-> [!tip]- Lupa: o lançamento inicial do arrendatário
-> **A ideia:** o arrendatário passa a mostrar no BP o que de fato tem: o direito de usar o bem (ativo) e a dívida dos aluguéis futuros a valor presente (passivo).
->
-> **Passo a passo** (exemplo ilustrativo (sem lastro)): 3 parcelas anuais postecipadas de 10.000, taxa incremental de 10% a.a., custo direto inicial de 500 pago à vista.
-> 1. Passivo = 10.000/1,1 + 10.000/1,1² + 10.000/1,1³ ≈ 24.869.
-> 2. Ativo de direito de uso = 24.869 + 500 (custo direto) = 25.369.
-> 3. `D Ativo de direito de uso 25.369 / C Passivo de arrendamento 24.869 / C Caixa 500`.
-> 4. Se houvesse obrigação de desmontar o bem ao final, o valor presente dessa estimativa entraria a débito no ativo e a crédito numa provisão (CPC 25).
->
-> **O erro clássico:** pôr no passivo a soma nominal das parcelas (30.000), somar o custo direto inicial ao **passivo** em vez do ativo, ou incluir pagamento variável por % de vendas no passivo.
+4. (−) RETENÇÕES
+   4.1) Depreciação, amortização e exaustão (reconhecidas no resultado do período)
 
-> [!info]- Ponte
-> - [[#- Ajuste a Valor Presente (CPC 12); e]]: o passivo de arrendamento é um caso de valor presente de fluxo futuro.
-> - [[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)]]: a estimativa de desmontagem do item 24(d) é mensurada pelo CPC 25.
+5. = VALOR ADICIONADO LÍQUIDO PRODUZIDO PELA ENTIDADE (3 − 4)
 
-### Arrendatário: mensuração subsequente (itens 29 a 38)
+6. (+) VALOR ADICIONADO RECEBIDO EM TRANSFERÊNCIA
+   6.1) Resultado de equivalência patrimonial (MEP) — receita soma / despesa deduz
+   6.2) Receitas financeiras (juros e variações cambiais ativas)
+   6.3) Outras receitas em transferência (dividendos ao custo, aluguéis recebidos, royalties, franquias)
 
-- **Ativo:** pelo <mark style="background:#fff88f">método de custo</mark> (custo − depreciação − perda por impairment ± remensuração do passivo) (itens 29 e 30, p. 6). Se a entidade usa **valor justo** para propriedade para investimento, aplica-o também ao direito de uso que seja propriedade para investimento; se usa reavaliação numa classe do imobilizado (se permitido por lei), pode aplicá-la aos direitos de uso dessa classe (itens 34 e 35, p. 6–7).
-- **Depreciação** (CPC 27): se o contrato <mark style="background:#fff88f">transfere a propriedade</mark> ao final ou a opção de compra é razoavelmente certa → até o fim da **vida útil do ativo subjacente**; nos demais casos → até o **menor** entre o fim da vida útil do direito de uso e o fim do prazo do arrendamento (item 32, p. 6). Impairment pelo CPC 01 (item 33).
-- **Passivo:** <mark style="background:#fff88f">aumenta pelos juros</mark>, diminui pelos pagamentos e é remensurado nas reavaliações e modificações (item 36, p. 7). Os juros produzem **taxa periódica constante** sobre o saldo remanescente (item 37, p. 7).
-- Vão ao resultado: os juros do passivo e os pagamentos variáveis que não entraram no passivo (item 38, p. 7).
+7. = VALOR ADICIONADO TOTAL A DISTRIBUIR (5 + 6)
 
-> [!quote]- Texto literal: CPC 06 (R2), itens 29 a 38 (CPC 06 R2)
->
-> 29. Após a data de início, o arrendatário deve mensurar o ativo de direito de uso, utilizando o método de custo, salvo se utilizar um dos modelos de mensuração descritos nos itens 34 e 35. (p. 6)
->
-> 30. Para aplicar o método de custo, o arrendatário deve mensurar o ativo de direito de uso ao custo: (a) menos qualquer depreciação acumulada e quaisquer perdas acumuladas por redução ao valor recuperável; e (b) corrigido por qualquer remensuração do passivo de arrendamento especificada no item 36(c). (p. 6)
->
-> 32. Se o arrendamento transferir a propriedade do ativo subjacente ao arrendatário ao fim do prazo do arrendamento, ou se o custo do ativo de direito de uso refletir que o arrendatário exercerá a opção de compra, o arrendatário deve depreciar o ativo de direito de uso desde a data de início até o fim da vida útil do ativo subjacente. De outro modo, o arrendatário deve depreciar o ativo de direito de uso desde a data de início até o que ocorrer primeiro entre o fim da vida útil do ativo de direito de uso ou o fim do prazo de arrendamento. (p. 6)
->
-> 34. Se o arrendatário aplicar o método de valor justo no CPC 28 – Propriedade para Investimento à sua propriedade para investimento, o arrendatário também deve aplicar esse método de valor justo aos ativos de direito de uso que atendem à definição de propriedade para investimento no CPC 28. (p. 6)
->
-> 36. Após a data de início, o arrendatário deve mensurar o passivo de arrendamento: (a) aumentando o valor contábil para refletir os juros sobre o passivo de arrendamento; (b) reduzindo o valor contábil para refletir os pagamentos do arrendamento efetuados; e (c) remensurando o valor contábil para refletir qualquer reavaliação ou modificações do arrendamento, especificadas nos itens 39 a 46, ou para refletir pagamentos fixos na essência revisados (ver item B42). (p. 7)
->
-> 37. Os juros sobre o passivo de arrendamento em cada período, durante o prazo do arrendamento, deve ser o valor que produz a taxa de juros periódica constante sobre o saldo remanescente do passivo de arrendamento. A taxa de juros periódica é a taxa de desconto descrita no item 26 ou, se aplicável, a taxa de desconto revisada, descrita nos itens 41, 43 ou 45(c). (p. 7)
->
-> 38. Após a data de início, o arrendatário deve reconhecer no resultado, salvo se os custos forem incluídos no valor contábil de outro ativo mediante utilização de outros pronunciamentos aplicáveis: (a) juros sobre o passivo de arrendamento; e (b) pagamentos variáveis de arrendamento não incluídos na mensuração do passivo de arrendamento no período em que ocorre o evento ou a condição que gera esses pagamentos. (p. 7)
+8. DISTRIBUIÇÃO DO VALOR ADICIONADO (Item 8 = Item 7)
+   8.1) Pessoal e Encargos:
+        - Remuneração direta: salários, férias, 13º, comissões, horas extras, honorários da diretoria, PLR
+        - Benefícios: assistência médica, alimentação, transporte, previdência privada
+        - FGTS: depósitos em conta vinculada dos empregados
+        ⚠️ O INSS retido do empregado compõe a remuneração bruta (fica em Pessoal!)
+   8.2) Impostos, Taxas e Contribuições (ônus próprio da empresa):
+        - Federais: IRPJ, CSLL, PIS, COFINS, IPI, CIDE e INSS patronal (+ SAT e Sistema S)
+        - Estaduais: ICMS e IPVA
+        - Municipais: ISS e IPTU
+        ⚠️ Para tributos compensáveis (ICMS, IPI, PIS, COFINS), considera-se apenas o valor DEVIDO (tributo sobre vendas − crédito sobre insumos)
+   8.3) Remuneração de Capitais de Terceiros:
+        - Juros e despesas financeiras (inclusive variações cambiais passivas e juros capitalizados em ativos próprios)
+        - Aluguéis pagos a terceiros (aluguéis operacionais não capitalizados pelo CPC 06)
+        - Royalties, taxas de franquia e direitos autorais pagos
+   8.4) Remuneração de Capitais Próprios:
+        - Dividendos propostos / distribuídos do exercício
+        - Juros sobre o Capital Próprio (JCP)
+        - Lucros retidos (reservas de lucros do exercício)
+        - Prejuízo do exercício (computado com SINAL NEGATIVO na distribuição!)
+        - Participação de não controladores em lucros retidos (na DVA consolidada)
+```
 
-> [!tip]- Lupa: depreciação do direito de uso e juros do passivo
-> **A ideia:** depois do lançamento inicial, o ativo e o passivo seguem caminhos separados. O ativo se deprecia como imobilizado; o passivo se comporta como um empréstimo.
->
-> **Passo a passo** (continua o exemplo ilustrativo (sem lastro) da lupa anterior: ativo 25.369, passivo 24.869, 3 anos, 10%; sem opção de compra; vida útil do bem 8 anos):
-> 1. Prazo da depreciação: não há transferência nem opção de compra → menor entre 3 anos (prazo) e 8 anos (vida útil) = 3 anos. Depreciação anual = 25.369/3 ≈ 8.456.
-> 2. Ano 1, juros = 24.869 × 10% ≈ 2.487. `D Despesa financeira 2.487 / C Passivo de arrendamento 2.487`.
-> 3. Pagamento: `D Passivo de arrendamento 10.000 / C Caixa 10.000`. Saldo ≈ 24.869 + 2.487 − 10.000 = 17.356.
-> 4. Na DRE do ano 1: depreciação 8.456 + juros 2.487 = 10.943, mais que o aluguel de 10.000. A despesa total é **maior no início** e cai com os juros.
->
-> **O erro clássico:** depreciar pela vida útil do bem quando não há opção de compra nem transferência; lançar o pagamento inteiro como despesa; ou achar que a despesa total é linear como o aluguel antigo.
+#### Tratamento dos Tributos na DVA: Bruto vs Líquido
 
-> [!info]- Ponte
-> - [[#- Imobilizado (CPC 27);]]: a depreciação do direito de uso segue o CPC 27.
-> - [[#- Redução ao Valor Recuperável (CPC 01);]]: o direito de uso faz teste de impairment.
-> - [[#- Propriedades para Investimento]]: direito de uso que é propriedade para investimento segue o método de valor justo da entidade (item 34).
+Diferentemente da DRE, onde receitas e custos são registrados líquidos dos tributos sobre o consumo:
+1. **Receitas (Item 1):** são informadas pelo **faturamento bruto**, incluindo os tributos faturados contra os clientes (ICMS, IPI, PIS e COFINS).
+2. **Insumos Adquiridos de Terceiros (Item 2):** são informados pelos **valores totais das compras com impostos incluídos**, <mark style="background:rgba(255,0,0,0.25)">independentemente de os tributos serem recuperáveis ou não</mark> (CPC 09, item 11).
+3. **Se o enunciado der o CMV da DRE (líquido):** na DRE, o CMV foi apurado deduzindo-se os tributos recuperáveis das compras. Logo, para fins de DVA:
+   $$\text{Insumo CMV (DVA)} = \text{CMV da DRE} + \text{Tributos Recuperáveis incidentes sobre as compras/insumos}$$
+4. **Fechamento em Impostos (Item 8.2):** na distribuição da riqueza, o Governo recebe o valor **líquido devido** ($\text{Débito na Venda} - \text{Crédito nas Compras}$). Como a receita bruta embutiu o débito e o insumo bruto embutiu o crédito, a equação fecha com precisão matemática!
 
-### Arrendatário: remensuração e modificação (itens 39 a 46)
+#### Casos Especiais de Alta Cobrança
 
-- A remensuração do passivo **ajusta o ativo de direito de uso**; se o ativo chegar a zero, o excesso vai ao resultado (item 39, p. 7).
+**A ideia em uma frase:** em cada caso, pergunte <mark style="background:#fff88f">onde a riqueza nasceu</mark>: obra própria é venda para si mesma, valor justo de imóvel é outras receitas, e dividendo de lucro antigo já foi contado antes.
 
-| Evento | Taxa de desconto | Item |
-| --- | --- | --- |
-| Mudança no **prazo** ou na avaliação da **opção de compra** | **revisada** | 40 e 41 (p. 7) |
-| Mudança na **garantia de valor residual** ou em **índice/taxa** dos pagamentos | **inalterada** (salvo juros flutuantes) | 42 e 43 (p. 7–8) |
-| **Modificação** que não é arrendamento separado | **revisada** | 45 (p. 8) |
+1. **Ativo Construído pela Empresa para Uso Próprio (CPC 09, item 19):**
+   - A construção de ativo imobilizado pela própria entidade equivale, para a DVA, a uma **venda para si mesma**:
+   - **Receita (Item 1.3):** lança-se o **custo contábil total** ativado do bem;
+   - **Insumos de Terceiros (Item 2):** lançam-se as matérias-primas e serviços terceirizados consumidos;
+   - **Retenções (Item 4):** lança-se a depreciação das máquinas utilizadas na construção;
+   - **Pessoal (Item 8.1):** lança-se a mão de obra própria alocada na construção;
+   - **Capitais de Terceiros (Item 8.3):** lançam-se os eventuais juros capitalizados no ativo qualificável (CPC 20).
+2. **Propriedade para Investimento avaliada a Valor Justo (CPC 28):**
+   - Variações positivas ou negativas no valor justo de propriedades para investimento afetam a DRE e entram na DVA no item **1.2 (Outras Receitas)**, e não em receitas de transferência.
+3. **Dividendos de Anos Anteriores:**
+   - Se a empresa distribuir dividendos utilizando a conta de Reservas de Lucros ou Lucros Acumulados de exercícios anteriores, esses dividendos **NÃO entram na DVA do exercício atual**, pois essa riqueza já foi demonstrada como "lucro retido" no exercício em que foi gerada!
 
-- Modificação vira **arrendamento separado** quando acrescenta o direito de usar mais ativos **e** a contraprestação aumenta de forma compatível com o preço individual (item 44, p. 8). Modificação que **reduz o alcance** reduz o ativo, e o ganho ou perda da rescisão parcial vai ao resultado (item 46, p. 8).
+⚠️ Devolvido na auditoria de 27/11 (estava na nota até 10/11).
 
-> [!quote]- Texto literal: CPC 06 (R2), itens 39, 40, 43, 44 e 46 (CPC 06 R2)
->
-> 39. Após a data de início, o arrendatário deve aplicar os itens 40 a 43 para remensurar o passivo de arrendamento para refletir as alterações nos pagamentos do arrendamento. O arrendatário deve reconhecer o valor da remensuração do passivo de arrendamento como ajuste ao ativo de direito de uso. Contudo, se o valor contábil do ativo de direito de uso for reduzido a zero e houver uma redução adicional na mensuração do passivo de arrendamento, o arrendatário deve reconhecer qualquer valor remanescente da remensuração no resultado. (p. 7)
->
-> 40. O arrendatário deve remensurar o passivo de arrendamento descontando os pagamentos de arrendamento revisados, utilizando a taxa de desconto revisada, se: (a) houver alteração no prazo do arrendamento, conforme descrito nos itens 20 e 21. O arrendatário deve determinar os pagamentos de arrendamento revisados com base no prazo do arrendamento revisado; ou (b) houver alteração na avaliação da opção de compra do ativo subjacente, avaliada considerando os eventos e circunstâncias descritos nos itens 20 e 21 no contexto da opção de compra. O arrendatário deve determinar os pagamentos de arrendamento revisados para refletir a alteração nos valores a pagar previstos na opção de compra. (p. 7)
->
-> 43. Ao aplicar o item 42, o arrendatário deve utilizar a taxa de desconto inalterada, salvo se a alteração nos pagamentos de arrendamento resultar de alteração nas taxas de juros flutuantes. Nesse caso, o arrendatário deve utilizar a taxa de desconto revisada que reflita as alterações na taxa de juros. (p. 8)
->
-> 44. O arrendatário deve contabilizar a modificação do arrendamento como arrendamento separado se: (a) a modificação aumentar o alcance do arrendamento ao acrescentar o direito de utilizar um ou mais ativos subjacentes; e (b) a contraprestação pelo arrendamento aumentar em valor compatível com o preço individual para o aumento no alcance e quaisquer ajustes apropriados a esse preço individual para refletir as circunstâncias do contrato específico. (p. 8)
->
-> 46. Para a modificação do arrendamento que não seja contabilizada como arrendamento separado, o arrendatário deve contabilizar a remensuração do passivo de arrendamento: (a) reduzindo o valor contábil do ativo de direito de uso para refletir a rescisão parcial ou total do arrendamento para modificações do arrendamento que reduzam o alcance do arrendamento. O arrendatário deve reconhecer no resultado qualquer ganho ou perda referente à rescisão parcial ou total do arrendamento; (b) realizando o ajuste correspondente ao ativo de direito de uso para todas as outras modificações do arrendamento. (p. 8)
+⚠️ **CMV entra bruto, com os tributos da compra, recuperáveis ou não** (CPC 09 R1). Na DRE ele está líquido dos recuperáveis; se o enunciado der o CMV da DRE, <mark>some de volta os tributos recuperáveis</mark>.
 
-### Arrendatário: apresentação (itens 47 a 50)
+A soma da distribuição (item 8) precisa **fechar** com o valor adicionado total a distribuir (item 7) — é o teste de consistência mais comum em questão de cálculo.
 
-- **BP:** direito de uso e passivo de arrendamento separados dos demais, no balanço ou nas notas. Se não separar, o direito de uso fica na mesma rubrica em que estaria o bem se fosse próprio, com divulgação das rubricas; direito de uso que é propriedade para investimento aparece como propriedade para investimento (itens 47 e 48, p. 9).
-- **DRE:** <mark style="background:#fff88f">juros do passivo separados da depreciação</mark> do direito de uso; os juros são despesa financeira (item 49, p. 9).
+> [!tip]- Lupa: DVA — Reconciliação dos Tributos e o Teste das 4 Distribuições
+> **A ideia:** a DVA é o espelho da riqueza da empresa. Na primeira parte calcula-se quanto sobrou após pagar terceiros (`Vendas Brutas − Insumos Brutos − Depreciação + Transferências = Valor a Distribuir`). Na segunda parte, verifica-se para quem foi cada centavo.
+>
+> **Passo a passo com números:**
+> - Uma empresa vendeu mercadorias por R$ 1.500 bruto (com ICMS de 20% = R$ 300).
+> - Comprou mercadorias por R$ 1.000 bruto (com ICMS recuperável de 20% = R$ 200). Todas foram vendidas (CMV líquido na DRE = R$ 800).
+> - Despesas operacionais: Salários brutos de R$ 100 (com R$ 11 retido de INSS do funcionário); INSS patronal de R$ 20; Despesa de juros de R$ 30; Depreciação de R$ 50.
+> - **Montagem da DVA:**
+>   - `1. Receita Bruta de Vendas ............... R$ 1.500`
+>   - `2. (−) Insumos de Terceiros (CMV Bruto) ... (R$ 1.000)` *(CMV líquido 800 + ICMS 200)*
+>   - `3. (=) Valor Adicionado Bruto ............. R$   500`
+>   - `4. (−) Depreciação ........................ (R$    50)`
+>   - `5. (=) Valor Adicionado Líquido ........... R$   450`
+>   - `6. (+) Recebidos em Transferência ......... R$     0`
+>   - `7. (=) Valor Adicionado a Distribuir ...... R$   450`
+> - **Distribuição da Riqueza (Item 8):**
+>   - `8.1 Pessoal (Salário Bruto integral) ...... R$   100` *(o INSS do empregado de R$ 11 fica aqui!)*
+>   - `8.2 Governo:`
+>     - `ICMS devido (300 − 200) ................. R$   100`
+>     - `INSS patronal ........................... R$    20`
+>     - `Total Governo ........................... R$   120`
+>   - `8.3 Capitais de Terceiros (Juros) ........ R$    30`
+>   - `8.4 Capitais Próprios (Lucro Líquido) ..... R$   200` *(LLE = 1.200 RL − 800 CMV − 100 Sal − 20 INSS − 30 Jur − 50 Dep = 200)*
+>   - `Total Distribuído: 100 + 120 + 30 + 200 = R$ 450` *(bate 100% com o item 7!)*
+>
+> **Onde erra / como a banca cobra:**
+> 1. A banca coloca o INSS retido do funcionário como tributo em "Governo". **ERRADO: o INSS retido faz parte da remuneração direta do trabalhador (Pessoal)! Apenas a cota patronal vai para Governo.**
+> 2. A banca manda deduzir o ICMS das receitas na linha 1 da DVA. **ERRADO: as receitas entram pelo valor bruto de faturamento.**
+> 3. A banca pergunta se prejuízo do exercício entra na DVA: **SIM, entra no item 8.4 (Capitais Próprios) com sinal negativo.**
+> 4. A banca diz que S.A. de capital fechado é obrigada a publicar DVA. **ERRADO: a Lei 6.404 só obriga companhias abertas.**
 
-**DFC do arrendatário (item 50, p. 9)**
+> [!quote]- Texto literal: Lei 6.404/1976, art. 188, II
+> Art. 188. As demonstrações referidas nos incisos IV e V do caput do art. 176 desta Lei indicarão, no mínimo:
+> II – demonstração do valor adicionado: o valor da riqueza gerada pela companhia, a sua distribuição entre os elementos que contribuíram para a geração dessa riqueza, tais como empregados, financiadores, acionistas, governo e outros, bem como a parcela da riqueza não distribuída.
 
-| Pagamento | Atividade |
-| --- | --- |
-| Principal do passivo de arrendamento | **financiamento** |
-| Juros do passivo de arrendamento | conforme o CPC 03 para juros pagos |
-| Curto prazo, baixo valor e variáveis fora do passivo | **operacional** |
+> [!quote]- Resumo (sem conferência literal): CPC 09 (R1), Itens 11, 14, 16 e 19
+> 11. Nos valores dos custos dos produtos e mercadorias vendidos, materiais, serviços, energia etc. consumidos, devem ser considerados os tributos incluídos no momento das compras (por exemplo, ICMS, IPI, PIS e COFINS), <mark style="background:rgba(255,0,0,0.25)">recuperáveis ou não</mark>. Esse procedimento é diferente das práticas utilizadas na Demonstração do Resultado do Período.
+> 14. O valor adicionado recebido em transferência representa a riqueza que não tenha sido criada pela própria entidade, e sim por terceiros, e que a ela é transferida, como por exemplo receitas financeiras, de equivalência patrimonial, dividendos, aluguel, royalties, etc. Precisa ficar destacado, inclusive para evitar dupla-contagem em certas agregações.
+> 16. Impostos, taxas e contribuições – valores relativos ao imposto de renda, contribuição social sobre o lucro, contribuições ao INSS (incluídos aqui os valores do Seguro de Acidentes do Trabalho e ao Sistema "S") que sejam ônus do empregador, bem como os demais impostos e contribuições a que a empresa esteja sujeita. Para os impostos compensáveis, tais como ICMS, IPI, PIS e COFINS, devem ser considerados apenas os valores devidos ou já recolhidos.
+> 19. A construção de ativos dentro da própria empresa para seu próprio uso é procedimento comum. (...) Para elaboração da DVA, essa construção equivale a produção vendida para a própria empresa, e por isso seu valor contábil integral precisa ser considerado como receita. A mão-de-obra própria alocada é considerada como distribuição dessa riqueza criada, e eventuais juros ativados e tributos também recebem esse mesmo tratamento. Os gastos com serviços de terceiros e materiais são apropriados como insumos.
 
-> [!quote]- Texto literal: CPC 06 (R2), itens 47 a 50 (CPC 06 R2)
->
-> 47. O arrendatário deve apresentar no balanço patrimonial ou divulgar nas notas explicativas: (a) ativos de direito de uso separadamente de outros ativos. Se o arrendatário não apresentar ativos de direito de uso separadamente no balanço patrimonial, o arrendatário deve: (i) incluir ativos de direito de uso na mesma rubrica que aquela em que os ativos subjacentes correspondentes seriam apresentados se fossem próprios; e (ii) divulgar quais rubricas no balanço patrimonial incluem esses ativos de direito de uso; (b) passivos de arrendamento separadamente de outros passivos. Se o arrendatário não apresentar passivos de arrendamento separadamente no balanço patrimonial, o arrendatário deve divulgar quais rubricas no balanço patrimonial incluem esses passivos. (p. 9)
->
-> 48. O requisito do item 47(a) não se aplica a ativos de direito de uso que atendem à definição de propriedade para investimento, que devem ser apresentados no balanço patrimonial como propriedade para investimento. (p. 9)
->
-> 49. Na demonstração do resultado e de outros resultados abrangentes, o arrendatário deve apresentar despesas de juros sobre o passivo de arrendamento separadamente do encargo de depreciação para o ativo de direito de uso. Despesas de juros sobre o passivo de arrendamento são um componente de despesas financeiras, em que o item 82(b) do CPC 26 – Apresentação de Demonstrações Contábeis requer que seja apresentado separadamente na demonstração do resultado e de outros resultados abrangentes. (p. 9)
->
-> 50. Na demonstração dos fluxos de caixa, o arrendatário deve classificar: (a) pagamentos à vista para a parcela do principal do passivo de arrendamento dentro de atividades de financiamento; (b) pagamentos à vista para a parcela dos juros do passivo de arrendamento, aplicando os requisitos do CPC 03 – Demonstração dos Fluxos de Caixa para juros pagos; e (c) pagamentos do arrendamento de curto prazo, pagamentos de arrendamentos de ativos de baixo valor e pagamentos variáveis de arrendamento não incluídos na mensuração do passivo de arrendamento dentro de atividades operacionais. (p. 9–10)
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q47 (gab. A · oficial)
+> **Trecho usado:** "Variações positivas ou negativas no valor justo de propriedades para investimento afetam a DRE e entram na DVA no item 1.2 (Outras Receitas), e não…"
+> **Como cobrou:** conceito — Valor justo na DVA; a certa é "(A) Outras Receitas."
+> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q47]]
 
-> [!info]- Ponte
-> - [[#- Demonstração de Fluxo de Caixa (CPC 03)]]: a classificação dos juros pagos segue a opção do CPC 03; o principal vai sempre para financiamento.
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, DVA)
+> - FGV, RFB 2023 (Auditor Fiscal) → afirmativas corretas sobre a DVA: **impostos, taxas e contribuições de R$ 61.880 e capitais de terceiros de R$ 48.000 (III e V)** (gab. C, PDF 14 p. 32).
+> - FGV, SEAD-AP 2010 (Auditor) → a DVA é **obrigatória para as companhias abertas** (gab. A, PDF 14 p. 4).
+> - FGV, ALEP 2024 (Técnico) → perda e recuperação de valores ativos fica na **primeira parte** (riqueza criada) (gab. B, PDF 14 p. 28).
+> - FGV, PC-AM 2021 (Perito) → item considerado para o valor adicionado bruto: **perda e recuperação de valores ativos** (gab. C, PDF 14 p. 36).
+> - FGV, FunSaúde-CE 2021 (Analista) → item pedido: reconhecido como **insumos adquiridos de terceiros** (gab. B, PDF 14 p. 40).
+> - FGV, IMBEL 2021 (Contador) → tributos sobre vendas: ficam **dentro das receitas de vendas** (a DVA parte da receita bruta) (gab. A, PDF 14 p. 23).
+> - FGV, SEFAZ-ES 2021 (Auditor) → ganho de valor justo do terreno para valorização: **outras receitas** (gab. A, PDF 14 p. 22).
+> - FGV, BANESTES 2018 (Analista) → item pedido no enunciado: **ajustes que aumentam a receita** (gab. A, PDF 14 p. 45).
+> - FGV, IMBEL 2021 (Contador) → máquina construída para uso próprio: **insumos de terceiros R$ 45.000** (materiais e mão de obra terceirizada) e **R$ 48.000 na distribuição** (juros e mão de obra própria) (gab. C, PDF 14 p. 22).
+> - FGV, MP-AL 2018 (Contador) → valor adicionado recebido em transferência: **receita ou despesa de equivalência patrimonial** (gab. B, PDF 14 p. 43).
+> - FGV, CGE-MA 2013 (Auditor) → recebido em transferência: **juros de aplicações e resultado de equivalência patrimonial** (gab. E, PDF 14 p. 47).
+> - FGV, CM Fortaleza 2024 (Contador) → valor adicionado recebido em transferência: **R$ 150.000** (gab. E, PDF 14 p. 27).
+> - FGV, TCE-ES 2022 (Auditor) → valor adicionado recebido em transferência a partir da DRE: **R$ 68.000** (gab. D, PDF 14 p. 31).
+> - FGV, CM São Paulo 2024 (Consultor) → valor pedido da DVA: **R$ 161.000** (gab. B, PDF 14 p. 25).
+> - FGV, IMBEL 2021 (Analista) → valor pedido com serviços, venda de imobilizado, equivalência, financeiras e aluguel: **R$ 100.000** (gab. C, PDF 14 p. 40).
+> - FGV, FunSaúde-CE 2021 (Analista) → valor pedido com venda de mercadorias e de imobilizado: **R$ 50.000** (gab. D, PDF 14 p. 43).
+> - FGV, FunSaúde-CE 2021 (Analista) → dividendos do caso, em 31/12/X1: **não são contabilizados** na DVA do período (gab. E, PDF 14 p. 41).
+> - FGV, SES-MT 2024 (Contador) → trocar professores terceirizados por contratados: muda **a DVA** (de insumos para pessoal) (gab. B, PDF 14 p. 30).
+> - FGV, FHEMIG 2023 (Analista) → distribuição: PLR é pessoal, contribuição sindical patronal é imposto, direitos autorais são capital de terceiros e JCP é capital próprio: **4 – 3 – 1 – 2** (gab. A, PDF 14 p. 34).
+> - FGV, BANESTES 2023 (Analista) → remuneração de capitais de terceiros: **despesas de juros e de aluguel** (gab. A, PDF 14 p. 19).
+> - FGV, DPE-RJ 2014 (Técnico Superior) → itens da distribuição: **remuneração direta dos empregados, FGTS, IPTU, aluguéis e lucros retidos** (gab. A, PDF 14 p. 46).
+> - FGV, SEFAZ-ES 2021 (Consultor) → o conceito econômico e o contábil convergem quando **não há estoques inicial e final** (gab. A, PDF 14 p. 36).
+> - FGV, IMBEL 2021 (Contador) → afirmativa correta: **a remuneração do capital próprio é 41,56% do valor adicionado a distribuir** (gab. E, PDF 14 p. 20).
+> - FGV, SEFAZ-AM 2022 (Técnico) → percentuais da distribuição: **20,41%; 10,29%; 36,73%; 32,57%** (gab. D, PDF 14 p. 38).
+> - FGV, SEFIN-RO 2017 (Auditor Fiscal) → na distribuição, **o governo recebeu R$ 81.464** (gab. A, PDF 14 p. 44).
+> - FGV, ALBA 2014 (Técnico) → valor pedido da DVA: **R$ 165.000** (gab. C, PDF 14 p. 48).
+> - FGV, SEFAZ-AP 2010 (Auditor) → valor pedido da DVA: **R$ 2.000.000** (gab. A, PDF 14 p. 49).
+> - FGV, SEFAZ-AP 2010 (Auditor) → outro valor da mesma DVA: **R$ 2.120.000** (gab. D, PDF 14 p. 50).
+> - FGV, SEFAZ-RJ 2010 (Auditor Fiscal) → valor adicionado a distribuir da Cia Petrópolis: **R$ 760** (gab. E, PDF 14 p. 51).
+> - FGV, SEFAZ-RJ 2009 (Auditor Fiscal) → valor pedido com vendas e materiais de terceiros: **R$ 65.000** (gab. A, PDF 14 p. 52).
 
-### Arrendador: financeiro × operacional (itens 61 a 97)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q28 (gab. C · preliminar)
+> **Trecho usado:** "Pessoal — remuneração, benefícios, FGTS"
+> **Como cobrou:** cálculo — DRE de Vendas Baratas com tributos recuperáveis de R$ 54.000; a certa é "(C) 536.000 e 43.200" (valor adicionado líquido e pessoal com salários e FGTS, sem o INSS patronal)
+> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q28]]
 
-- O arrendador <mark style="background:#fff88f">continua classificando</mark> cada arrendamento: **financeiro** se transfere substancialmente todos os riscos e benefícios da propriedade; **operacional** se não transfere (itens 61 e 62, p. 11). Decide a **essência**, não a forma do contrato (item 63).
-- Situações que normalmente levam ao financeiro (item 63, p. 11–12): (a) transferência da propriedade ao final; (b) opção de compra por preço bem abaixo do valor justo, razoavelmente certa; (c) prazo equivalente à **maior parte da vida econômica**; (d) valor presente dos recebimentos ≈ **totalidade do valor justo**; (e) bem tão especializado que só o arrendatário usa sem grandes modificações. Indicadores adicionais no item 64 (perdas do cancelamento arcadas pelo arrendatário; ganho ou perda no residual com o arrendatário; período secundário com aluguel bem abaixo do mercado).
-- A classificação é feita na **celebração** e só se reavalia se houver **modificação**; mudança de estimativa (vida econômica, residual) ou de circunstância (inadimplência) não reclassifica (item 66, p. 12).
-- **Financeiro:** o arrendador reconhece um <mark style="background:#fff88f">recebível pelo investimento líquido</mark> no arrendamento, pela taxa implícita, com os custos diretos iniciais já incluídos (itens 67 a 69, p. 12). Receita financeira à taxa de retorno periódica constante (item 75, p. 14).
-- **Fabricante ou revendedor** (financeiro): reconhece na data de início a receita (valor justo do bem ou, se menor, o valor presente dos recebimentos à taxa de mercado), o custo de venda e o resultado, como numa venda direta; com taxa artificialmente baixa, limita o ganho ao da taxa de mercado; os custos de obter o contrato vão para despesa (itens 71 a 74, p. 13).
-- **Operacional:** o bem <mark style="background:#fff88f">fica no BP do arrendador</mark>, conforme sua natureza, e é depreciado normalmente; os recebimentos são **receita linear** (ou outra base sistemática); custos diretos iniciais somam-se ao bem e viram despesa ao longo do prazo; fabricante ou revendedor **não** reconhece ganho de venda (itens 81 a 88, p. 14–15).
+> [!tip]- Lupa de prova: - Demonstração do Valor Adicionado (CPC 09)
+> **O padrão:** o enunciado dá a DRE e um dado extra (tributos recuperáveis do CMV) e pede dois valores; o INSS patronal aparece junto de salários e FGTS. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (B) e (D) param no valor adicionado bruto (606.000); (A) e (D) tiram o FGTS do pessoal.
+> **Como resolver:** insumos = CMV + tributos recuperáveis; menos depreciação dá o valor adicionado líquido; na distribuição, pessoal = remuneração direta e FGTS, e o INSS patronal vai para impostos e contribuições.
 
-> [!quote]- Texto literal: CPC 06 (R2), itens 61 a 63, 66, 67, 75, 81 e 86 (CPC 06 R2)
->
-> 61. O arrendador deve classificar cada um de seus arrendamentos como arrendamento operacional ou arrendamento financeiro. (p. 11)
->
-> 62. O arrendamento é classificado como arrendamento financeiro se transferir substancialmente todos os riscos e benefícios inerentes à propriedade do ativo subjacente. O arrendamento é classificado como arrendamento operacional se não transferir substancialmente todos os riscos e benefícios inerentes à propriedade do ativo subjacente. (p. 11)
->
-> 63. O fato de o arrendamento ser arrendamento financeiro ou arrendamento operacional depende da essência da transação, em vez da forma do contrato. A seguir, exemplos de situações que, individualmente ou em combinação, normalmente levariam o arredamento a ser classificado como arrendamento financeiro: (a) o arrendamento transfere a propriedade do ativo subjacente ao arrendatário ao final do prazo do arrendamento; (b) o arrendatário tem a opção de comprar o ativo subjacente a preço que se espera que seja suficientemente mais baixo do que o valor justo na data em que a opção se tornar exercível, para que seja razoavelmente certo, na data de celebração do arrendamento, que a opção será exercida; (c) o prazo do arrendamento é equivalente à maior parte da vida econômica do ativo subjacente, mesmo se a propriedade não for transferida; (d) na data da celebração do arrendamento, o valor presente dos recebimentos do arrendamento equivale substancialmente à totalidade do valor justo do ativo subjacente; e (e) o ativo subjacente é de natureza tão especializada que somente o arrendatário pode usá-lo sem modificações importantes. (p. 11–12)
->
-> 66. A classificação do arrendamento é feita na data de celebração do arrendamento e é reavaliada somente se houver modificação do arrendamento. Alterações nas estimativas (por exemplo, alterações nas estimativas da vida econômica ou do valor residual do ativo subjacente) ou alterações nas circunstâncias (por exemplo, inadimplência por parte do arrendatário) não originam nova classificação do arrendamento para fins contábeis. (p. 12)
->
-> 67. Na data de início, o arrendador deve reconhecer os ativos mantidos em arrendamento financeiro em seu balanço patrimonial e deve apresentá-los como recebível ao valor equivalente ao investimento líquido no arrendamento. (p. 12)
->
-> 75. O arrendador deve reconhecer a receita financeira ao longo do prazo do arrendamento, com base em padrão que reflita a taxa de retorno periódica constante sobre o investimento líquido do arrendador no arrendamento. (p. 14)
->
-> 81. O arrendador deve reconhecer os recebimentos de arrendamento decorrentes de arrendamentos operacionais como receita pelo método linear ou em outra base sistemática. O arrendador deve aplicar outra base sistemática, se essa base representar melhor o padrão em que o benefício do uso do ativo subjacente é diminuído. (p. 14)
->
-> 86. O arrendador fabricante ou revendedor não deve reconhecer nenhum ganho na venda na celebração de arrendamento operacional, pois essa operação não é equivalente a uma venda. (p. 15)
+> [!info]- Ponte: [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado do Exercício;|DRE]] — confronto entre o modelo bruto da DVA e o líquido da DRE; [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);|Ativo Imobilizado]] — construção de ativos próprios (CPC 09, item 19); [[P2 - Contabilidade Avançada e de Custos#- Investimentos MEP (CPC 18);|MEP]] — receita recebida em transferência.
 
-> [!tip]- Lupa: a assimetria arrendatário × arrendador
-> **A ideia:** o CPC 06 (R2) mudou só um lado. O arrendatário tem modelo único (tudo no BP, salvo as isenções); o arrendador manteve a divisão antiga entre financeiro e operacional.
->
-> **Passo a passo para classificar no arrendador:**
-> 1. Procure os sinais do item 63: transferência da propriedade, opção de compra barata, prazo ≈ vida econômica, VP ≈ valor justo, bem especializado.
-> 2. Algum deles, na essência, transfere riscos e benefícios? Financeiro: sai o bem e entra o recebível (investimento líquido); a receita é financeira, pela taxa constante.
-> 3. Nenhum transfere? Operacional: o bem continua no ativo do arrendador e é depreciado; o aluguel é receita linear.
->
-> **O erro clássico:** dizer que o arrendatário classifica o contrato como operacional e lança aluguel em despesa (só cabe nas isenções); dizer que o arrendador também usa modelo único; ou reclassificar por mudança de estimativa.
+## - Demonstrações Consolidadas
+- [ ] status [dom:: 2] [peso:: 3]
 
-> [!info]- Ponte
-> - [[#- Receita com Contrato com Cliente (CPC 47)]]: fabricante ou revendedor reconhece o resultado na venda pela mesma política das vendas diretas (item 71(c)).
-
-### Venda e retroarrendamento (sale and leaseback) (itens 98 a 103)
-
-- Primeiro se pergunta se a transferência é **venda pelo CPC 47** (obrigação de performance satisfeita) (item 99, p. 16).
-- **É venda:** o vendedor-arrendatário mede o direito de uso pela proporção do valor contábil anterior que reteve e <mark style="background:#fff88f">reconhece ganho ou perda só sobre os direitos transferidos</mark>; o comprador-arrendador contabiliza a compra e aplica as regras do arrendador (item 100, p. 16–17). Preço ou aluguel fora de mercado: termos abaixo do mercado = pagamento antecipado; acima = financiamento adicional (item 101, p. 17).
-- **Não é venda:** o vendedor <mark style="background:#fff88f">mantém o ativo</mark> e reconhece **passivo financeiro** pelo valor recebido; o comprador reconhece **ativo financeiro**, ambos pelo CPC 48 (item 103, p. 17).
-
-> [!quote]- Texto literal: CPC 06 (R2), itens 99 a 101 e 103 (CPC 06 R2)
->
-> 99. A entidade deve aplicar os requisitos para determinar quando a obrigação de performance estará satisfeita com base no CPC 47, para determinar se a transferência do ativo deve ser contabilizada como venda desse ativo. (p. 16)
->
-> 100. Se a transferência do ativo pelo vendedor-arrendatário satisfizer aos requisitos do CPC 47 para ser contabilizada como venda do ativo: (a) o vendedor-arrendatário deve mensurar o ativo de direito de uso resultante do retroarrendamento proporcionalmente ao valor contábil anterior do ativo referente ao direito de uso retido pelo vendedor-arrendatário. Consequentemente, o vendedorarrendatário deve reconhecer somente o valor de qualquer ganho ou perda referente aos direitos transferidos ao comprador-arrendador; (b) o comprador-arrendador deve contabilizar a compra do ativo utilizando os pronunciamentos aplicáveis, e o arrendamento, aplicando os requisitos de contabilização do arrendador deste pronunciamento. 101. Se o valor justo da contraprestação pela venda do ativo não equivale ao valor justo do ativo, ou se os pagamentos pelo arrendamento não são a taxas de mercado, a entidade deve fazer os seguintes ajustes para mensurar os rendimentos da venda ao valor justo: (a) quaisquer termos abaixo do mercado devem ser contabilizados como pagamentos antecipados de pagamentos do arrendamento; e (b) quaisquer condições acima do mercado devem ser contabilizadas como financiamento adicional fornecido pelo comprador-arrendador ao vendedor-arrendatário. (p. 16–17)
->
-> 103. Se a transferência do ativo pelo vendedor-arrendatário não satisfizer aos requisitos do CPC 47 para ser contabilizado como venda do ativo: (a) o vendedor-arrendatário deve continuar a reconhecer o ativo transferido e deve reconhecer o passivo financeiro equivalente aos rendimentos da transferência. Ele deve contabilizar o passivo financeiro, aplicando o CPC 48; (b) o comprador-arrendador não deve reconhecer o ativo transferido e deve reconhecer o ativo financeiro equivalente aos rendimentos da transferência. Ele deve contabilizar o ativo financeiro, aplicando o CPC 48. (p. 17)
-
-> [!info]- Ponte
-> - [[#- Instrumentos Financeiros (CPC 48);]]: quando não há venda, a operação vira passivo e ativo financeiros pelo CPC 48.
-> - [[#- Receita com Contrato com Cliente (CPC 47)]]: o teste de "é venda?" é o da transferência de controle do CPC 47.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 06)
-> - FGV, PGM Niterói 2023 (Analista Contábil) → para o arrendatário, o modelo é **único**: arrendamento operacional e financeiro têm o mesmo tratamento contábil (gab. C, PDF 31 p. 26).
-> - FGV, TCE-TO 2022 (Auditor) → ser arrendamento financeiro ou operacional **depende da essência da transação, não da forma do contrato** (gab. B, PDF 31 p. 28).
-> - FGV, MP-SC 2022 (Analista) → a entidade avalia se o contrato **transmite o direito de controlar o uso de ativo identificado por um período, em troca de contraprestação** (gab. A, PDF 31 p. 32).
-> - FGV, TJ-RO 2021 (Analista) → o único critério irrelevante para saber se há arrendamento: **o cliente ser parte relacionada do fornecedor** (gab. A, PDF 31 p. 33).
-> - FGV, CM Recife 2014 (Gestor) → registrar no ativo o bem de arrendamento financeiro se baseia na **primazia da essência sobre a forma** (gab. A, PDF 31 p. 35).
-> - FGV, SEFAZ-ES 2021 (Consultor) → imóvel alugado por 24 parcelas de R$ 3.000 com R$ 5.000 de encargos: **aumento de R$ 67.000 no ativo e no passivo** (gab. B, PDF 31 p. 29).
-> - FGV, ALE-RO 2018 (Analista) → caminhão com valor justo de R$ 180.000 e parcelas com valor presente de R$ 165.000: reconhece **R$ 165.000** (gab. C, PDF 31 p. 34).
-> - FGV, SEFAZ-ES 2021 (Consultor) → custo de reconfigurar a aeronave para devolução entra no direito de uso a valor presente, **R$ 10.000**; a manutenção anual não (gab. B, PDF 31 p. 30).
-> - FGV, Pref. Rio de Janeiro 2023 (Fiscal de Rendas) → com a taxa implícita conhecida (4%), não a incremental (5%): o direito de uso é **depreciado pelo prazo do arrendamento de cinco anos (R$ 95.890,35 ÷ 5)** (gab. D, PDF 31 p. 27).
+# Bloco F:
 
 ## - Partes Relacionadas (CPC 05);
 - [ ] status [dom:: 2] [peso:: 3]
@@ -9463,435 +9893,6 @@ A definição de equivalentes de caixa está no parágrafo acima. Relacionado: C
 > [!info]- Ponte
 > - [[#- Ativo Realizável a Longo Prazo - ARLP;]]: créditos com coligadas, controladas e administradores fora do negócio usual vão para o ARLP (Lei 6.404, art. 179, II).
 > - [[#- Ajuste a Valor Presente (CPC 12); e]]: venda a parte relacionada com juros subsidiados (exemplo na nota).
-## - Subvenções (CPC 07);
-- [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
-
-**A ideia em uma frase:** a ajuda do governo <mark style="background:#fff88f">vira receita aos poucos</mark>, junto com as despesas que ela veio cobrir, e nunca vai direto para o PL.
-
-Subvenção governamental é assistência do governo, em regra pecuniária, geralmente condicionada ao cumprimento passado ou futuro de alguma condição.
-
-<mark style="background:#fff88f">Deve ser reconhecida como **receita** ao longo do período necessário, confrontada com as despesas correspondentes pelo regime de competência — em "Outras Receitas Operacionais".</mark>
-
-⚠️ **A subvenção <mark style="background:rgba(255,0,0,0.25)">jamais pode ser creditada diretamente no PL</mark>.** É a pegadinha mais direta do tópico.
-
-**Reconhecimento** — não se reconhece receita até que seja razoável que a entidade cumprirá **todas** as condições e que a subvenção **será** recebida. O simples recebimento não prova que as condições foram ou serão cumpridas.
-
-| Tipo | Tratamento |
-| --- | --- |
-| **Incondicionada** | Receita reconhecida **imediatamente**: `D Caixa ou outro ativo / C Receita com Subvenção` (direto na DRE) |
-| **Condicionada** | Enquanto os requisitos não são atendidos, a contrapartida vai para **Receita Diferida** no passivo |
-
-Na condicionada, o ativo **não monetário** deve ser reconhecido pelo **valor justo** — regra. **Exceção:** na impossibilidade de mensurar o valor justo, registra-se pelo **valor nominal**. A receita diferida **pode** retificar o valor contábil do próprio ativo — caso em que o ativo pode iniciar com valor contábil zero. A baixa ocorre ao longo do tempo: `D Receita Diferida (P) / C Receita com Subvenção (R)`.
-
-**Sequência completa de lançamentos — subvenção sujeita a condição (ex.: recebimento de imobilizado):**
-```
-1) No recebimento:              D Imobilizado (ANC)         / C Doação e Subvenções (Passivo)
-2) Na implementação da condição: D Doação e Subvenções (P)   / C Receita Diferida (PNC)
-3) Na apropriação (competência): D Receita Diferida (PNC)    / C Outras Receitas (Resultado)
-```
-A forma de recebimento (dinheiro ou redução de passivo) **não** influencia o método de contabilização a ser adotado.
-
-**Base para reconhecer a receita:** em **ativo depreciável**, ao longo da vida útil do bem e na **mesma proporção da depreciação**. Se a receita diferida foi lançada como retificadora do ativo, a depreciação registrada será menor.
-
-![[Captura de Tela 2026-08-30 às 11.29.49.png|472]]
-
-**Complementos do CPC 07 (R1), como transcritos no PDF Aud. 19 (Estratégia RFB, Auditoria), p. 21–28 e 44–45:**
-- **Assistência governamental:** ação do governo que dá benefício econômico **específico** a uma entidade ou grupo que atenda a critérios. **Não** inclui benefícios indiretos de ações sobre as condições comerciais gerais (infraestrutura, restrição a concorrentes, irrigação ou rede de águas para a comunidade). **Não é subvenção** a assistência que não pode ter valor razoavelmente atribuído (assistência técnica gratuita, concessão de garantias) nem a que não se distingue das operações normais (política de compras do governo); se for material, divulga-se a natureza, extensão e duração (p. 22, 27–28).
-- **Subsídio em empréstimo:** reconhecido como subvenção quando há segurança de cumprir os compromissos, o que em geral só se demonstra quando eles dependem de **providências internas** da entidade; se dependem de fatores externos (volume de vendas, nível de emprego), só quando cumpridos (p. 22, 24).
-- **Sem despesa futura:** subvenção para compensar gastos ou perdas **já incorridos** ou dar suporte financeiro imediato é receita **no período em que se torna recebível**, com divulgação (p. 25–26).
-- **Devolução:** contabilizada como **revisão de estimativa** (CPC 23); o reembolso abate primeiro o crédito diferido não amortizado e o excesso vai a despesa; em subvenção de ativo, aumenta o ativo ou reduz a receita diferida, e a depreciação adicional acumulada vai a despesa de imediato; pode exigir teste de recuperabilidade (CPC 01) (p. 27).
-- **Isenção ou redução de IR em área incentivada (38D e 38E):** atende ao conceito de subvenção; registra-se o imposto total como se devido fosse, em contrapartida à receita de subvenção, um deduzido do outro (p. 28, 45).
-- **Retenção:** quando a subvenção não pode ser distribuída, após transitar pelo resultado vai à **reserva de incentivos fiscais**, a partir de lucros ou prejuízos acumulados (p. 25).
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q38 (gab. A · oficial)
-> **Trecho usado:** "Deve ser reconhecida como receita ao longo do período necessário, confrontada com as despesas correspondentes pelo regime de competência — em "Outras Receitas Operacionais"."
-> **Como cobrou:** cálculo — Subvenção para ativo depreciável; a certa é "(A) Reconhecimento de Receita de R$ 20.000 durante cinco anos, a partir de X0."
-> **Lastro:** PDF p. 11 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q38]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q16 (gab. D · oficial)
-> **Trecho usado:** "Na condicionada, o ativo não monetário deve ser reconhecido pelo valor justo — regra. Exceção: na impossibilidade de mensurar o valor justo, registra-se pelo valor…"
-> **Como cobrou:** literalidade — Subvenção em ativo não monetário; a certa é "(D) redutor da conta do ativo relacionado ou da receita diferida no passivo."
-> **Lastro:** PDF p. 5 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q16]]
-
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q26 (gab. A · oficial, definitivo)
-> **Trecho usado:** "Na condicionada, o ativo não monetário deve ser reconhecido pelo valor justo — regra. Exceção: na impossibilidade de mensurar o valor justo, registra-se pelo valor…"
-> **Como cobrou:** Subvenção governamental em ativo depreciável (CPC 07) — Clássica troca do CPC 07: reconhecer subvenção ligada a ativo depreciável imediatamente no resultado ou baixar o valor do bem para o desembolso líquido; a certa é "(A) I."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q26]]
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 07)
-> - FGV, MP-AL 2018 (Contador) → terreno recebido como subvenção: reconhecido pelo **valor justo** (gab. D, PDF 30 p. 20).
-> - FGV, ALE 2018 → terreno subvencionado de valor justo R$ 500.000: **Ativo Imobilizado por R$ 500.000**, sem atualizar para R$ 700.000 no fim do ano (gab. B, PDF 30 p. 21).
-> - FGV, ALE 2018 (Assistente Legislativo) → subvenção que a entidade não vai distribuir como dividendo: **reserva de lucros** (de incentivos fiscais) (gab. C, PDF 30 p. 20).
-> - FGV, TJ 2014 (Analista Judiciário) → subvenção não monetária a valor justo: no balanço, **em passivo, como receita diferida** (gab. D, PDF 30 p. 26).
-> - FGV, DPE 2014 (Técnico Superior) → recurso recebido com condição a cumprir: **passivo não circulante, ajustado a valor presente** (gab. C, PDF 30 p. 10).
-> - FGV, 2015 (Analista de Desenvolvimento) → terreno de valor justo R$ 8 milhões para fábrica de 25 anos: **receita de R$ 8 milhões ao longo da operação** (gab. C, PDF 30 p. 27).
-
-> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q63 (Específicos)
-> **Q63 (Específicos, gab. B · oficial, definitivo)**
-> **Trecho usado:** "Condicionada | Enquanto os requisitos não são atendidos, a contrapartida vai para Receita Diferida no passivo |"
-> **Como cobrou:** rol/lista fechada — a certa diz: "II, III e IV."
-> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q63]]
-
-> [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 19)
-> - VUNESP, Campinas 2019 → na auditoria das subvenções para investimento, a contrapartida do aumento do ativo é **receita, diferida ou não** (gab. B) (p. 44–45).
-> - FCC, SEFAZ-SC 2018 → a reserva de incentivos fiscais é auditada no **Patrimônio Líquido** (gab. E) (p. 28–30).
-
-> [!info]- Ponte
-> - [[P2 - Contabilidade Avançada e de Custos#Reserva de Incentivos Fiscais (RIF) e RPED]]: o art. 195-A da Lei 6.404 e a reserva.
-
-## - Estoques (CPC 16)
-- [ ] status [dom:: 4] [peso:: 3] [prova:: 5]
-
-**A ideia em uma frase:** estoque é o que a empresa <mark style="background:#fff88f">vende, está produzindo para vender ou vai consumir</mark> na produção ou no serviço.
-
-**Conceito (CPC 16, item 6).** Os estoques são ativos:
-- (a) Mantidos para **venda no curso normal dos negócios** (mercadorias de revenda e produtos acabados);
-- (b) Em **processo de produção para venda** (produtos em elaboração / fabricação); ou
-- (c) Na forma de **materiais ou suprimentos a serem consumidos ou transformados** no processo de produção ou na prestação de serviços (matérias-primas, embalagens e materiais de consumo).
-
-Os estoques integram o **Ativo Circulante**, pois destinam-se à realização dentro do ciclo operacional da entidade. 
-
-⚠️ **Reclassificação para Imobilizado (CPC 16, item 35):** quando materiais adquiridos para revenda ou estocados são utilizados na construção de bens para uso próprio da empresa (ex.: cimento e tijolos usados na ampliação da fábrica), deixam de ser estoques e integram o custo do imobilizado construído ([[#- Imobilizado (CPC 27);|CPC 27]]), sendo apropriados como despesa via depreciação ao longo da vida útil do bem.
-
-**Identificação específica (CPC 16 R1, itens 23–24):** obrigatória não apenas para itens não intercambiáveis, mas também para <mark style="background:#fff88f">bens ou serviços produzidos e segregados para projetos específicos</mark>, independentemente de terem sido comprados ou produzidos.
-
-> [!quote]- Texto literal — CPC 16 (R1), item 6
-> Estoques são ativos:
-> (a) mantidos para venda no curso normal dos negócios;
-> (b) em processo de produção para venda; ou
-> (c) na forma de materiais ou suprimentos a serem consumidos ou transformados no processo de produção ou na prestação de serviços.
-
-> [!quote]- Texto literal: CPC 16 (R1, rev 13), itens 23 e 24 (CPC, baixado 2026-12-17)
-> **23.** O custo dos estoques de itens que não são normalmente intercambiáveis e de bens ou serviços produzidos e segregados para projetos específicos deve ser atribuído pelo uso da identificação específica dos seus custos individuais.
-> **24.** A identificação específica do custo significa que são atribuídos custos específicos a itens identificados do estoque. Este é o tratamento apropriado para itens que sejam segregados para um projeto específico, independentemente de eles terem sido comprados ou produzidos. Porém, quando há grandes quantidades de itens de estoque que sejam geralmente intercambiáveis, a identificação específica de custos não é apropriada. Em tais circunstâncias, um critério de valoração dos itens que permanecem nos estoques deve ser usado.
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q69 (gab. C · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Custo do estoque e perda anormal; a certa é "(C) R$7.650."
-> **Lastro:** PDF p. 16 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q69]]
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q72 (gab. E · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Lucro bruto com redução ao valor realizável; a certa é "(E) R$ 634,00. Economia e Matemática Financeira"
-> **Lastro:** PDF p. 18 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q72]]
-
-> [!tip]- Lupa de prova: Custo do estoque e valor realizável
-> **O padrão:** Conta longa de lucro bruto com desconto, frete, armazenagem e quedas de preço ao longo do ano. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Incluir a armazenagem no custo e misturar a perda por valor realizável no CMV (a FGV a deixou fora do lucro bruto).
-> **Como resolver:** Custo = compra líquida de desconto + frete; armazenagem é despesa; trate a perda e a reversão à parte.
-
-#### Mensuração Inicial e Subsequente: Regra de Ouro (Custo × VRL)
-
-<mark style="background:#fff88f">Os estoques devem ser mensurados pelo **menor valor entre o custo e o valor realizável líquido (VRL)**</mark> (CPC 16, item 9; Lei 6.404/1976, art. 183, II).
-
-| Grandeza | Definição Normativa | Abrangência |
-| --- | --- | --- |
-| **Custo Histórico** | Preço de aquisição ou custos de transformação incorridos para trazer o estoque ao local e condição atuais. | Valor incorrido no passado pela entidade. |
-| **Valor Realizável Líquido (VRL)** | Preço de venda estimado no curso normal dos negócios **(−)** custos estimados para conclusão **(−)** despesas necessárias para concretizar a venda (comissões, frete de entrega). | **Específico da entidade** (valor líquido que a empresa espera obter). |
-| **Valor Justo (CPC 46)** | Preço que seria recebido pela venda do ativo em uma transação não forçada entre participantes do mercado na data de mensuração. | **Geral de mercado** (independe de particularidades da empresa). |
-
-![[Captura de Tela 2026-08-31 às 12.06.15.png|803]]
-
-![[Captura de Tela 2026-08-31 às 12.08.57.png|726]]
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q84 (gab. B · preliminar)
-> **Trecho usado:** "Mensuração: o menor entre valor de custo e valor realizável líquido (VRL). A Lei das S/A fala em valor de mercado; o CPC 16 em…"
-> **Como cobrou:** cálculo — a certa é "(B) R$ 9.450,00"; a (C) usa o VRL, que é maior que o custo
-> **Lastro:** PDF p. 25 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q84]]
-
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q70 (gab. A · oficial, definitivo)
-> **Trecho usado:** "Valor Realizável Líquido (VRL) | Preço de venda estimado no curso normal dos negócios (−) custos estimados para conclusão (−) despesas necessárias para concretizar a…"
-> **Como cobrou:** Estoques (CPC 16) — mensuração pelo menor entre Custo e VRL — Esquecer de deduzir a comissão ou o frete de entrega no cálculo do VRL, ou elevar o estoque acima do custo em junho (daria R$ 2.050); a certa é "(A) R$ 2.000 e R$ 1.950"
-> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q70]]
-
-#### Componentes do Custo e Gastos Excluídos
-
-<mark style="background:#fff88f">A banca cobra rigorosamente a separação entre gastos ativáveis no estoque versus despesas da DRE imediata:</mark>
-
-| Compõe o Custo do Estoque (Ativado) | É Despesa do Período na DRE (Não Ativável) |
-| --- | --- |
-| Preço de compra / fatura do fornecedor | Tributos **recuperáveis** junto ao fisco (créditos de ICMS, PIS/COFINS, IPI, CBS, IBS) |
-| Impostos de importação e tributos **não recuperáveis** | Desperdício **anormal** de matérias-primas, mão de obra ou outros insumos |
-| Frete e seguro de transporte **pagos pelo comprador** (cláusula FOB) | Gastos com **armazenamento**, salvo se indispensáveis entre fases do processo produtivo |
-| Custos de manuseio, carga e descarga na aquisição | Despesas **administrativas gerais** que não contribuam para a estocagem |
-| Matéria-prima e mão de obra direta (MOD) | Despesas de **comercialização e vendas** (comissões, frete de entrega aos clientes) |
-| Custos Indiretos de Fabricação (CIF) fixos e variáveis | Juros e despesas financeiras (regra geral; exceção: estoques qualificáveis via CPC 20) |
-| Gastos com testes para assegurar condição de venda | Variação cambial de importação incorrida **após** o desembaraço aduaneiro |
-| **(−)** Descontos comerciais / incondicionais e abatimentos | Descontos financeiros / condicionais concedidos por pagamento pontual (DRE financeira) |
-
-> [!quote]- Texto literal — CPC 16 (R1), itens 10 e 16
-> 10. O custo de aquisição dos estoques compreende o preço de compra, os impostos de importação e outros tributos (exceto os recuperáveis junto ao fisco), bem como os custos de transporte, seguro, manuseio e outros diretamente atribuíveis à aquisição de produtos acabados, materiais e serviços. Descontos comerciais, abatimentos e outros itens semelhantes devem ser deduzidos na determinação do custo de aquisição.
-> 16. Exemplos de itens não incluídos no custo dos estoques e reconhecidos como despesa do período em que são incorridos:
-> (a) valor anormal de desperdício de materiais, mão de obra ou outros insumos de produção;
-> (b) gastos com armazenamento, a menos que sejam necessários ao processo produtivo entre uma e outra fase de produção;
-> (c) despesas administrativas que não contribuem para trazer o estoque ao seu local e condição atuais; e
-> (d) despesas de comercialização, incluindo a venda e a entrega dos bens e serviços aos clientes.
-
-> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q66 (Básicos)
-> **Q66 (Básicos, gab. D · oficial, definitivo)**
-> **Trecho usado:** "(+) preço de compra · (+) imposto de importação e outros tributos não recuperáveis · (+) fretes, seguros e manuseio · (+) outros custos diretamente"
-> **Como cobrou:** cálculo — a certa diz: "2.192.000."
-> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q66]]
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q44 (gab. D · oficial)
-> **Trecho usado:** "(b) gastos com armazenamento, a menos que sejam necessários ao processo produtivo entre uma e outra fase"
-> **Como cobrou:** exceção — literalidade do CPC 16, item 16(b)
-> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q44]]
-
-#### Custos de Transformação e a Capacidade Normal de Produção (CPC 16, itens 12 a 14)
-
-Na fabricação própria, os custos de transformação englobam insumos diretos (matéria-prima, embalagem, MOD) e a alocação sistemática dos Custos Indiretos de Fabricação (CIF) fixos e variáveis:
-- **Custos fixos indiretos:** aluguel da fábrica, depreciação de máquinas e salários da supervisão fabril. São alocados com base na **capacidade normal de produção**.
-- **Capacidade normal:** produção média que se espera atingir ao longo de vários períodos sob condições normais, levando em conta paradas programadas de manutenção.
-- <mark style="background:#fff88f">**Ociosidade (Baixa Produção):**</mark> o montante de custo fixo alocado a cada unidade produzida **não pode aumentar** como consequência de baixa produção ou planta ociosa. Os custos fixos não alocados devem ser reconhecidos **diretamente como despesa do período na DRE**.
-- <mark style="background:#fff88f">**Superprodução (Volume Anormalmente Elevado):**</mark> quando a produção real supera amplamente a normal, o montante de custo fixo alocado a cada unidade **deve diminuir**, para que os estoques não sejam mensurados acima do custo real.
-- **Perdas Normais vs Anormais:**
-  - Perdas normais e inerentes ao processo produtivo (aparas, sobras técnicas) são incorporadas ao custo dos produtos acabados.
-  - Perdas anormais/excepcionais (incêndio, quebra acidental de lote) vão direto para a DRE.
-  - ⚠️ **Perdas em produtos acabados:** qualquer perda de produto acabado (inclusive normal, como evaporação de combustível no posto) é **baixada do estoque diretamente para a DRE**, jamais ativada!
-
-> [!quote]- Resumo (sem conferência literal): CPC 16 (R1), item 13
-> A alocação de custos indiretos fixos de fabricação às unidades produzidas deve ser baseada na capacidade normal de produção. A capacidade normal é a produção média que se espera atingir ao longo de vários períodos ou temporadas em circunstâncias normais, levando em consideração a perda de capacidade resultante de manutenção planejada (...) O valor de custo fixo alocado a cada unidade produzida não é aumentado por causa de uma baixa produção ou ociosidade da fábrica. Os custos fixos não alocados são reconhecidos como despesa no período em que são incorridos. Em períodos de produção anormalmente alta, o montante de custo fixo alocado a cada unidade produzida é diminuído, de tal forma que os estoques não são mensurados acima do custo.
-
-> [!tip]- Lupa Didática: Capacidade Normal de Produção — Ociosidade vs Superprodução (CPC 16, Item 13)
-> **1. A ideia central:**
-> A empresa incorre em custos fixos de fábrica (ex.: aluguel fabril de R$ 100.000). A banca tenta induzir o candidato a dividir os R$ 100.000 pela produção real, qualquer que seja o volume. Isso é **erro fatal**: na ociosidade, o custo fixo unitário padrão é travado pela capacidade normal, e a sobra vai para a DRE como despesa. Na superprodução, divide-se pelo volume real para não superfaturar o estoque.
->
-> **2. Passo a passo com números práticos:**
-> Capacidade Normal = 100.000 unidades/mês. Custos Fixos Fabris = R$ 100.000/mês (Custo Fixo Normal = R$ 1,00/unidade).
-> - **Cenário A — Queda de Produção (Ociosidade):**
->   A fábrica produz apenas 20.000 unidades no mês.
->   - Custo fixo ativado nos estoques = 20.000 un × R$ 1,00 = **R$ 20.000**.
->   - Ociosidade da fábrica = 80.000 un × R$ 1,00 = **R$ 80.000 $\rightarrow$ Despesa imediata na DRE** ("Custos Indiretos Fixos Não Alocados / Ociosidade").
->   - O custo unitário do produto continua sendo R$ 1,00 (não sobe para R$ 5,00).
-> - **Cenário B — Superprodução:**
->   A fábrica opera em turno extra e produz 200.000 unidades.
->   - O custo fixo unitário diminui = R$ 100.000 ÷ 200.000 un = **R$ 0,50/unidade**.
->   - Custo total ativado no estoque = 200.000 un × R$ 0,50 = **R$ 100.000**.
->   - Nenhum valor é reconhecido na DRE como despesa de ociosidade.
->
-> **3. Onde o candidato erra e como a banca cobra:**
-> - Dividir o custo fixo total pela produção reduzida (achar que produzir 20.000 un gera custo fixo de R$ 5,00/un ativado no estoque). A regra do CPC 16 impede que a ociosidade infle o ativo circulante.
-> - Se a questão disser que a fábrica operou com 30% de capacidade ociosa, 30% do custo fixo vai imediatamente para despesa na DRE, e 70% compõe o estoque.
-
-#### Regra Especial de Avaliação de Matérias-Primas e Commodities Fungíveis
-
-1. **Matérias-Primas para Produção (CPC 16, item 32):**
-   - Os estoques de insumos e matérias-primas mantidos para uso produtivo <mark style="background:#fff88f">**NÃO SÃO REDUZIDOS ABAIXO DO CUSTO** se for previsível que os produtos acabados nos quais serão incorporados sejam vendidos pelo custo ou acima do custo!</mark>
-   - Somente se a queda no preço da matéria-prima for acompanhada por uma queda no preço do produto acabado que torne a venda do produto final deficitária é que a matéria-prima é ajustada ao seu VRL (com o custo de reposição sendo a melhor métrica prática).
-
-2. **Commodities e Mercadorias Fungíveis (Lei 6.404/1976, art. 183, § 4º):**
-   - Os estoques de mercadorias fungíveis destinadas à venda imediata (commodities agrícolas e minerais: café, soja, milho, minério) podem ser avaliados pelo **valor de mercado (cotação de bolsa)**, quando esse for o costume mercantil aceito pela técnica contábil.
-   - Dispensa-se a regra do "menor entre custo e VRL" porque a liquidez é imediata na bolsa de mercadorias.
-
-> [!quote]- Texto literal — CPC 16 (R1), item 32 c/c Lei 6.404/1976, art. 183, § 4º
-> **CPC 16, item 32:** Os materiais e os outros bens de consumo mantidos para uso na produção de estoques ou na prestação de serviços não serão reduzidos abaixo do custo se for previsível que os produtos acabados em que eles devem ser incorporados ou os serviços em que serão utilizados sejam vendidos pelo custo ou acima do custo. Porém, quando a diminuição no preço dos produtos acabados ou no preço dos serviços prestados indicar que o custo de elaboração desses produtos ou serviços excederá seu valor realizável líquido, os materiais e os outros bens de consumo devem ser reduzidos ao valor realizável líquido. Em tais circunstâncias, o custo de reposição dos materiais pode ser a melhor medida disponível do seu valor realizável líquido.
-> **Lei 6.404/1976, art. 183, § 4º:** Os estoques de mercadorias fungíveis destinadas à venda poderão ser avaliados pelo valor de mercado, quando esse for o costume mercantil aceito pela técnica contábil.
-
-> [!tip]- Lupa Didática: Avaliação de Matérias-Primas quando o Preço do Produto Acabado Varia (CPC 16, Item 32)
-> **1. A ideia central:**
-> A matéria-prima não tem vida própria: ela existe para gerar um produto acabado. Mesmo que o preço de mercado da matéria-prima despenque, a empresa **não reconhece perda contábil** se o produto final mantiver margem positiva de venda.
->
-> **2. Passo a passo com números práticos:**
-> A Indústria Alfa possui em estoque couro adquirido por R$ 50/unidade para fabricar sapatos.
-> O custo de fabricação do sapato é: R$ 50 (couro) + R$ 30 (mão de obra e outros) = R$ 80 total.
-> No fim do ano, o preço de mercado do couro cai para R$ 35/unidade (custo de reposição).
-> - **Hipótese 1 (Sapato continua lucrativo):**
->   O par de sapatos é vendido por R$ 110 (acima do custo total de R$ 80).
->   - **Tratamento:** O couro permanece registrado pelo custo original de **R$ 50/unidade**. Nenhuma perda é lançada!
-> - **Hipótese 2 (Sapato entra em prejuízo):**
->   O preço de venda do sapato cai no mercado para R$ 70 (abaixo do custo de R$ 80).
->   - **Tratamento:** A matéria-prima agora deve ser reduzida ao VRL (custo de reposição de R$ 35). Reconhece-se perda de R$ 15/unidade na DRE.
->
-> **3. Onde o candidato erra e como a banca cobra:**
-> O examinador dá o custo da matéria-prima (R$ 50) e o custo de reposição dela no mercado (R$ 35) e pergunta o valor do estoque no Balanço. O candidato apressado compara R$ 50 com R$ 35 e reduz para R$ 35. Mas se o enunciado disser que "o produto acabado será vendido com lucro", a resposta certa é manter os **R$ 50 originais**!
-
-#### Provisão para Redução ao VRL e Reversão Limitada (CPC 16, itens 33 e 34)
-
-Quando o VRL for inferior ao custo histórico:
-1. **Constituição da Perda:**
-   `D – Despesa com Ajuste a Valor Realizável Líquido (DRE)`
-   `C – Perdas Estimadas por Redução ao VRL (Conta Retificadora do Estoque no Ativo Circulante)`
-2. **Reversão Subsequente de Perda:**
-   - Se nos períodos seguintes as circunstâncias econômicas melhorarem e o VRL subir, a perda anterior é estornada na DRE.
-   - <mark style="background:#fff88f">**Limite estrito da reversão:**</mark> a reversão é **limitada à quantia da redução originalmente reconhecida**. O novo valor contábil não pode jamais superar o custo histórico original de aquisição!
-
-> [!quote]- Resumo (sem conferência literal): CPC 16 (R1), item 33
-> Quando as circunstâncias que provocaram a redução dos estoques abaixo do custo deixarem de existir ou quando houver uma clara evidência de um aumento no valor realizável líquido em virtude de uma alteração nas circunstâncias econômicas, a quantia da redução deve ser revertida (...) de modo que o novo valor contábil seja o menor entre o custo e o valor realizável líquido revisto.
-
-#### Critérios de Valoração de Estoques (Inventário Permanente e Periódico)
-
-O CPC 16 disciplina os métodos de atribuição de custos a serem seguidos de forma consistente para estoques de mesma natureza:
-
-| Método | Funcionamento Operacional | Efeito em Cenário Inflacionário (Preços Crescentes) | Admissibilidade Normativa |
-| --- | --- | --- | --- |
-| **PEPS (FIFO)** | Primeiro que entra, primeiro que sai. As saídas são valoradas pelos custos mais antigos. | **Menor CMV** · **Maior Lucro Bruto** · **Maior Estoque Final** (valorado pelas compras recentes mais caras). | **Permitido** pelo CPC 16 e legislação fiscal (RIR). |
-| **Média Ponderada Móvel** | Custo médio recalculado a cada nova aquisição de mercadorias. | Valores intermediários de CMV, Lucro e Estoque Final. | **Permitido** (método padrão de prova quando omissa). |
-| **Média Ponderada Fixa** | Custo médio calculado uma única vez ao final do período (mês). | Valores intermediários, calculado periodicamente. | **Permitido** em controles periódicos. |
-| **Custo Específico** | Cada unidade física possui identificação e custo individualizados. | Espelha a transação real exata de cada item. | **Obrigatório** para itens não intercambiáveis (aviões, navios, joias, imóveis). |
-| **Método do Varejo** | Preço de venda deduzido da margem bruta média setorial. | Prático para grande volume de itens com margens semelhantes. | **Permitido** pelo CPC 16, item 22 (supermercados, lojas de departamentos). |
-| **UEPS (LIFO)** | Último que entra, primeiro que sai. Saídas valoradas pelas compras mais recentes. | **Maior CMV** · **Menor Lucro Bruto** · **Menor Estoque Final** (subavaliado a custos antigos). | <mark style="background:#fff88f">**VEDADO no Brasil**</mark> pelo CPC 16 (item 25) e pelo RIR (reduz artificialmente a base do IRPJ/CSLL). |
-
-> [!info]- Resumo mnemônico em cenário inflacionário:
-> - **Estoque Final:** $\text{PEPS} > \text{Média Ponderada} > \text{UEPS}$
-> - **Custo das Mercadorias Vendidas (CMV):** $\text{UEPS} > \text{Média Ponderada} > \text{PEPS}$
-> - **Lucro Bruto e Carga Tributária do Período:** $\text{PEPS} > \text{Média Ponderada} > \text{UEPS}$
-
-> [!info]- Ponte
-> - [[#Custeio por Absorção: Caso Geral sem Departamentalização|Custeio por Absorção]]: aprofundamento do custeio fabril, método de absorção e departamentalização dos CIF.
-> - [[#- Demonstração do Resultado do Exercício;|DRE]]: evidenciação do CMV e impacto do Lucro Bruto.
-> - [[#- Demonstração de Fluxo de Caixa (CPC 03)|DFC]]: variação de estoques no fluxo operacional pelo método indireto.
-
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, CPC 16)
-> - FGV, Pref. Niterói 2018 (Auditor) → estoque com preço de venda abaixo do custo: **D despesa operacional e C conta redutora do ativo** (gab. A, PDF 19 p. 26).
-> - FGV, AMAZUL 2026 (Auditor) → valor de mercado abaixo do custo: **reconhecer provisão para perdas e ajustar o estoque ao valor recuperável** (gab. C, PDF 19 p. 19).
-> - FGV, TJ-SE 2023 (Analista) → custo R$ 100.000 e VRL R$ 90.000 (custo de reposição e valor justo não servem): estoque de **R$ 90.000** (gab. C, PDF 19 p. 30).
-> - FGV, ALE-GO 2026 (Contador) → estoque em elaboração: VRL = 100 × (R$ 500 − R$ 100) − R$ 8.000 de custo para concluir = **R$ 32.000** (gab. C, PDF 19 p. 19).
-> - FGV, Pref. Rio de Janeiro 2023 (Analista) → custo R$ 50, venda R$ 40 e conserto de R$ 15: **VRL R$ 25 e perda R$ 25** (gab. E, PDF 19 p. 38).
-> - FGV, CM Caruaru 2015 (Analista) → bonecas com preço reduzido depois do lançamento de um concorrente: estoque final de **R$ 480,00** (gab. B, PDF 19 p. 11; repetida no PDF 8 p. 6).
-> - FGV, IMBEL 2021 (Comprador) → bolsas em promoção abaixo do custo: estoque final de **R$ 1.350,00** (gab. C, PDF 19 p. 29).
-> - FGV, IMBEL 2021 (Analista) → caixas a R$ 25 de custo (com frete) e venda a R$ 22: estoque de **R$ 110** (gab. B, PDF 19 p. 23).
-> - FGV, SMF Cuiabá 2016 (Auditor Fiscal) → custo unitário R$ 21 (MP, MOD, CIF e depreciação ÷ 200) e venda a R$ 22: valor unitário de **R$ 21,00** (gab. B, PDF 19 p. 30).
-> - FGV, MP-GO 2022 (Analista) → estoque com transporte e seguro (móvel e comissão fora) e queda de preço: **R$ 5.400** (gab. A, PDF 19 p. 40).
-> - FGV, Pref. Caraguatatuba 2024 (Contador) → aluguel do veículo, motorista e gasolina do trajeto entram no custo: **R$ 105,00 por relógio** (gab. E, PDF 19 p. 21).
-> - FGV, IMBEL 2021 (Contador) → entra no custo do estoque: **imposto de importação e tributos não recuperáveis** (gab. A, PDF 19 p. 21).
-> - FGV, IMBEL 2021 (Supervisor) → das opções, a única que **não** é despesa do período: **imposto de importação e tributos não recuperáveis** (gab. B, PDF 19 p. 28).
-> - FGV, MP-GO 2022 (Analista) → **não** entra no custo: **valor anormal de desperdício de materiais** (gab. D, PDF 19 p. 44).
-> - FGV, RFB 2023 (Analista Tributário) → armazenagem incluída no estoque da indústria só se **necessária ao processo produtivo entre uma fase e outra** (gab. D, PDF 19 p. 32).
-> - FGV, TCE-BA 2023 (Auditor) → transferência entre armazéns internos entra no custo; entre lojas, não: **custo +R$ 100.000 e despesa +R$ 20.000** (gab. E, PDF 19 p. 39).
-> - FGV, IMBEL 2021 (Analista de Custos) → metade das 200 camisetas saiu com defeito: **estoque R$ 1.600 e despesa R$ 1.600** (gab. C, PDF 19 p. 24).
-> - FGV, IMBEL 2021 (Comprador) → estoque destruído em incêndio: **despesa na DRE** (gab. C, PDF 19 p. 25).
-> - FGV, RFB 2023 (Analista Tributário) → bens produzidos e segregados para projetos específicos: **identificação específica dos custos individuais** (gab. E, PDF 19 p. 35).
-> - FGV, IMBEL 2021 (Analista) → custo pela redução do preço de venda na margem bruta: **método do varejo** (gab. D, PDF 19 p. 22).
-> - FGV, PC-RN 2020 (Agente) → estoque adquirido para venda: **ativo circulante** (gab. A, PDF 19 p. 45).
-
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q45 (gab. E · oficial)
-> **Trecho usado:** "Custo Específico | Obrigatório para itens não intercambiáveis"
-> **Como cobrou:** literalidade — CPC 16, item 23: identificação específica para bens/serviços segregados para projetos específicos
-> **Lastro:** PDF p. 11 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q45]]
-## Operações com Mercadoria(CMV, RCM, Tributos, Frete, etc.)
-- [ ] status [dom:: 4] [peso:: 3] [prova:: 1]
-
-As operações com mercadorias abrangem o ciclo de compra, estocagem, devolução, abatimento e venda das mercadorias, determinando a parcela inicial da Demonstração do Resultado do Exercício (Receita Líquida, CMV e Resultado com Mercadorias - RCM).
-
-#### Dinâmica Contábil: Inventário Permanente × Periódico
-
-1. **Inventário Permanente:**
-   - Controle contínuo das entradas e saídas em fichas de estoque.
-   - A cada venda, realizam-se simultaneamente dois lançamentos:
-     - Faturamento: `D – Clientes ou Caixa / C – Receita Bruta de Vendas (DRE)`
-     - Baixa do Estoque: `D – Custo das Mercadorias Vendidas - CMV (DRE) / C – Estoque de Mercadorias (Ativo)`
-2. **Inventário Periódico:**
-   - Não há controle a cada venda; os estoques são apurados fisicamente ao fim do período.
-   - Utilização da **Conta Mista de Mercadorias**: recebe o <mark style="background:rgba(255,0,0,0.25)">Estoque Inicial e Compras a débito e as Vendas a crédito</mark>.
-   - Fórmula geral do CMV:
-     $$\text{CMV} = \text{Estoque Inicial (EI)} + \text{Compras Líquidas (CL)} − \text{Estoque Final (EF)}$$
-   - Resultado com Mercadorias (Lucro Bruto):
-     $$\text{RCM} = \text{Vendas Líquidas} − \text{CMV}$$
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q74 (gab. A · preliminar)
-> **Trecho usado:** "As mercadorias ingressam no estoque pelo seu valor de custo. Esse custo representa o total de gastos necessários para que a mercadoria esteja disponível para…"
-> **Como cobrou:** cálculo — lote comprado com frete, seguro e tributos recuperáveis e não recuperáveis; a certa é "(A) 192.000" (custo de 960.000, dos quais ficam 20%)
-> **Lastro:** PDF p. 19 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q74]]
-
-#### Mecânica dos Tributos sobre Compras e Vendas
-
-A correta mensuração do estoque depende da distinção entre **tributos por dentro** vs **tributos por fora** e da sua condição de **recuperabilidade**:
-
-| Tributo | Mecânica de Cálculo | Destinação na Compra Comercial | Destinação na Compra Fabril |
-| --- | --- | --- | --- |
-| **ICMS** | **Por dentro** (incluso no preço da mercadoria). | **Recuperável** (crédito no Ativo), <mark style="background:rgba(255,0,0,0.25)">deduzido do custo do estoque</mark>. | **Recuperável** para matéria-prima; não recuperável se for uso/consumo. |
-| **IPI** | **Por fora** (adicionado ao valor da nota fiscal). | **Não recuperável** $\rightarrow$ integra o custo de aquisição do estoque! | **Recuperável** para indústria adquirente de matéria-prima. |
-| **PIS e COFINS** | **Por dentro** (regime cumulativo ou não cumulativo). | Não cumulativo: **recuperável** (crédito). Cumulativo: **custo do estoque**. | Não cumulativo: **recuperável** (crédito). Cumulativo: **custo do estoque**. |
-| **CBS e IBS (Reforma Tributária)** | **Por fora** (modelo IVA dual com não cumulatividade plena). | **Recuperável** $\rightarrow$ crédito no ativo circulante; não integra o custo. | **Recuperável** em todas as operações de insumos e bens; não integra o custo. |
-
-> [!quote]- Mecânica de Cálculo dos Tributos na Compra:
-> - **Preço de Compra com ICMS (por dentro) e IPI (por fora):**
->   - Valor da Mercadoria (com ICMS de 18%) = R$ 10.000
->   - IPI (10% por fora) = R$ 1.000
->   - Total da Nota Fiscal = R$ 10.000 + R$ 1.000 = **R$ 11.000**
-> - **Contabilização em Comércio (IPI não recuperável, ICMS recuperável):**
->   `D – ICMS a Recuperar (Ativo) = R$ 1.800`
->   `D – Estoque de Mercadorias (Ativo) = R$ 9.200` (R$ 10.000 − 1.800 ICMS + 1.000 IPI)
->   `C – Fornecedores / Caixa (Passivo/Ativo) = R$ 11.000`
-> - **Contabilização em Indústria (ambos recuperáveis):**
->   `D – ICMS a Recuperar (Ativo) = R$ 1.800`
->   `D – IPI a Recuperar (Ativo) = R$ 1.000`
->   `D – Estoque de Matéria-Prima (Ativo) = R$ 8.200` (R$ 10.000 − 1.800 ICMS)
->   `C – Fornecedores / Caixa = R$ 11.000`
-
-⚠️ **Exclusão do ICMS da base de PIS e COFINS (Tema 69 STF):** o ICMS destacado na nota fiscal não integra a base de cálculo de PIS e COFINS nas operações de venda.
-
-#### Novos Tributos da Reforma Tributária (CBS e IBS — EC 132/2023)
-
-A Reforma Tributária institui o modelo de IVA dual neutro e não cumulativo:
-- **CBS (federal):** substitui PIS, COFINS e IPI residual.
-- **IBS (estados e municípios):** substitui ICMS e ISS.
-- Ambos são calculados **"por fora"** com **não cumulatividade plena**. Nas compras, o CBS e o IBS destacados geram créditos tributários imediatos (`D – CBS a Recuperar` e `D – IBS a Recuperar`), não integrando em nenhuma hipótese o custo do estoque.
-- Nas vendas, as receitas são registradas e a CBS/IBS incidentes são contabilizadas como obrigações tributárias (`C – CBS a Recolher / C – IBS a Recolher`) deduzidas da receita bruta na apuração da receita líquida. A empresa recolhe ao fisco apenas o saldo líquido apurado entre os débitos de saída e os créditos de entrada.
-
-#### Devoluções, Abatimentos, Descontos e Fretes
-
-A correta contabilização desses eventos exige confronto sistemático:
-
-| Evento | Momento da Ocorrência | Consta na Nota Fiscal? | Impacto no Estoque e no CMV | Impacto na DRE |
-| --- | --- | --- | --- | --- |
-| **Devolução de Vendas** | Posterior à entrega ao cliente (recusa/defeito). | Não na original; emite-se NF de entrada. | **Reintegra o estoque físico** pelo CMV original (`D Estoque / C CMV`). | **Redutora da Receita Bruta** (`D Devoluções de Vendas`). <mark style="background:rgba(255,0,0,0.25)">Estornam-se os tributos sobre vendas</mark>. |
-| **Devolução de Compras** | Posterior ao recebimento de mercadorias. | NF de devolução. | **Diminui o estoque** pelo custo de entrada (`C Estoque`). | Anula a compra; estornam-se os créditos de tributos a recuperar. |
-| **Abatimento sobre Vendas** | Posterior à venda (concedido para evitar devolução). | **Não consta** na NF original. | **Nenhum** impacto no estoque físico nem no CMV. | **Redutora da Receita Bruta** (`D Abatimentos sobre Vendas`). Não altera a base tributária original. |
-| **Desconto Comercial (Incondicional)** | No **ato da negociação / faturamento**. | <mark style="background:#fff88f">**Consta na Nota Fiscal**</mark>. | No comprador: **reduz diretamente o custo do estoque**. | No vendedor: **dedução da Receita Bruta**. Reduz a base do ICMS, PIS/COFINS e IPI. |
-| **Desconto Financeiro (Condicional)** | Na **data da liquidação** financeira (pontualidade). | **Não consta** na Nota Fiscal. | **Nenhum** efeito sobre estoques ou CMV. | No vendedor: <mark style="background:#fff88f">**Despesa Financeira**</mark> (abaixo do Lucro Operacional). No comprador: **Receita Financeira**. |
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q68 (gab. E · preliminar)
-> **Trecho usado:** "O desconto incondicional recebe este nome porque não depende das condições de pagamento. O desconto incondicional é dado sempre no momento da venda das mercadorias,…"
-> **Como cobrou:** cálculo — vendas com desconto comercial por quantidade e impostos de 10% sobre o líquido; a certa é "(E) 1.465.200" (o desconto incondicional reduz a receita; tributo recuperável sai do custo; comissão e frete na venda ficam abaixo do lucro bruto)
-> **Lastro:** PDF p. 17 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q68]]
-
-#### Tratamento do Frete e Seguro de Transporte
-
-1. **Frete sobre Compras:**
-   - **Cláusula FOB (Free on Board):** responsabilidade e custo por conta do **comprador**. O frete e seguro **integram o custo de aquisição dos estoques** (CPC 16, item 10).
-   - **Cláusula CIF (Cost, Insurance and Freight):** custo por conta do **vendedor**. Para o comprador, o frete já está embutido no preço da compra; para o vendedor, é **despesa de comercialização / distribuição (DRE)**.
-2. **Frete sobre Vendas:**
-   - Se pago pelo vendedor (CIF), é reconhecido como **despesa operacional de comercialização/venda na DRE**, não deduzindo a receita bruta nem integrando o CMV.
-3. **Frete na Devolução de Mercadorias:**
-   - Havendo devolução de parcela das compras efetuadas com frete CIF pago pelo adquirente, a parcela proporcional do frete ativada no estoque que se refere aos bens devolvidos deve ser desreconhecida do estoque e reconhecida como **despesa operacional na DRE**.
-
-> [!tip]- Lupa Didática: Operações Comerciais — Descontos Comerciais vs Financeiros e Devoluções com Tributos
-> **1. A ideia central:**
-> O candidato perde questões fáceis por misturar **desconto comercial (incondicional)** com **desconto financeiro (condicional)**:
-> - Se o desconto está na nota fiscal e foi concedido no fechamento do negócio (ex.: "10% por comprar 1.000 peças"): é comercial $\rightarrow$ reduz o faturamento bruto, reduz o custo do estoque e reduz a base dos tributos.
-> - Se o desconto depende de pagar antes do vencimento (ex.: "5% se pagar em 10 dias"): é financeiro $\rightarrow$ não mexe no estoque, não mexe na receita líquida, não altera os tributos da venda. É despesa financeira (vendedor) ou receita financeira (comprador).
->
-> **2. Passo a passo com números práticos:**
-> Venda de R$ 100.000 a prazo com 10% de desconto comercial destacado na NF e ICMS de 18%. Prevê-se desconto adicional de 5% se o cliente pagar em 10 dias. O cliente paga no 8º dia.
-> - **Na emissão da Nota Fiscal (Faturamento):**
->   - Faturamento Bruto da Mercadoria = R$ 100.000
->   - Desconto Comercial (Incondicional) = (−) R$ 10.000
->   - Valor da Operação / Nota Fiscal = **R$ 90.000**
->   - Base de Cálculo do ICMS = R$ 90.000 $\rightarrow$ ICMS (18%) = **R$ 16.200**
->   - Receita Líquida na DRE = R$ 90.000 − R$ 16.200 = **R$ 73.800**.
-> - **No recebimento antecipado (8º dia):**
->   - Desconto Financeiro de 5% sobre R$ 90.000 = **R$ 4.500**
->   - Valor recebido em conta corrente = R$ 90.000 − R$ 4.500 = **R$ 85.500**
->   - Lançamento contábil no vendedor:
->     `D – Banco Conta Movimento = R$ 85.500`
->     `D – Despesa Financeira com Descontos Concedidos (DRE) = R$ 4.500`
->     `C – Clientes (Ativo) = R$ 90.000`
->   - *Repare:* o desconto de R$ 4.500 **não alterou a Receita Líquida nem o ICMS**!
->
-> **3. Onde o candidato erra e como a banca cobra:**
-> - Deduzir o desconto financeiro da base de cálculo do ICMS ou da receita bruta de vendas (a banca tenta somar os dois descontos no início da DRE).
-> - Na devolução de vendas: esquecer que deve haver estorno proporcional do ICMS sobre vendas (`D – ICMS a Recolher / C – Despesa de ICMS`) e reversão do CMV contra o estoque (`D – Estoque / C – CMV`).
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, operações com mercadorias)
-> - FGV, SEFAZ-AM 2022 (Técnico) → compra à vista de R$ 50.000 com ICMS de 18%: **D Estoque R$ 41.000, D ICMS a recuperar R$ 9.000, C Caixa R$ 50.000** (gab. D, PDF 19 p. 43).
-> - FGV, PC-PI 2026 (Perito) → compra de R$ 80.000 com ICMS de 12%: estoque de **R$ 70.400** (gab. C, PDF 19 p. 20).
-> - FGV, IMBEL 2021 (Comprador) → desconto de 10% à vista, frete pago pelo fornecedor, seguro pago pela empresa e armário fora: custo de **R$ 59.000** (gab. A, PDF 19 p. 25).
-> - FGV, CGE-SC 2023 (Auditor) → compra à vista de R$ 5.000 paga por R$ 4.800: **estoques R$ 4.800**, sem conta de desconto (gab. A, PDF 19 p. 33).
-
 ## - Eventos Subsequentes (CPC 24)
 - [ ] status [dom:: 2] [peso:: 3]
 

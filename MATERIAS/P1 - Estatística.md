@@ -848,301 +848,6 @@ Mede o grau de achatamento ou afilamento de uma distribuição em relação à *
 > - #674219 · FCC TRT 14ª Região 2018 · gab. a conferir (TEC sem gabarito confiável)
 > - #2872909 · FCC MPE AM 2024 · gab. a conferir (TEC sem gabarito confiável)
 
-# - Análise Bidimensional
-    
-### Análise Bidimensional: Introdução, Tabelas de Dupla Entrada, Diagrama de Dispersão
-- [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/5957?indice=1&materia=982)
-        
-### Coeficiente de Correlação Linear entre Dois Conjuntos de Dados
-- [ ] status [dom:: 2] [peso:: 2]
-
-**A ideia em uma frase:** o coeficiente de Pearson diz se duas variáveis <mark style="background:#fff88f">andam juntas em linha reta</mark>, em que sentido e com que força.
-
-O **coeficiente de correlação de Pearson (r)** mede a força e o sentido da relação **linear** entre duas variáveis X e Y: **r = Cov(X,Y) / (σ_X × σ_Y)** — a covariância entre as duas, dividida pelo produto dos desvios padrão de cada uma. Sempre entre <mark style="background:#fff88f">-1 e +1</mark>.
-
-| Valor de r | Interpretação |
-| --- | --- |
-| r = 1 | correlação linear positiva perfeita |
-| 0 < r < 1 | correlação positiva (X e Y crescem juntos) |
-| r = 0 | sem correlação **linear** (não descarta relação não linear, ex.: parábola) |
-| -1 < r < 0 | correlação negativa (um cresce, o outro cai) |
-| r = -1 | correlação linear negativa perfeita |
-
-**Propriedades:** somar/subtrair uma constante de X ou Y **não muda** r (desloca a nuvem de pontos, não a forma dela). Multiplicar X ou Y por uma constante positiva **não muda** r; por uma constante **negativa**, r **inverte o sinal** (a força continua a mesma, só o sentido troca).
-
-**As fórmulas para a conta**
-
-- **Fórmula computacional de Pearson (prática para prova):**
-
-$$r = \frac{n\sum X_i Y_i - \left(\sum X_i\right)\left(\sum Y_i\right)}{\sqrt{\left[n\sum X_i^2 - \left(\sum X_i\right)^2\right]\left[n\sum Y_i^2 - \left(\sum Y_i\right)^2\right]}}$$
-
-**Complementos do curso RFB e recalibração FGV — Correlação Linear** *(Estratégia RFB · Estatística, PDF 15 — Correlação e Regressão Linear Simples, p. 3–40)*
-
-- **Invariância afim e sinal** *(p. 35–37)*: se $Y = aX + b$ com $a > 0$, então <mark>$r(X, Y) = +1$</mark> (e se $a < 0$, $r(X, Y) = -1$); somar constante não altera $r$ e multiplicar por constante positiva não altera $r$ (CGE-SP 2025).
-- **Cálculo via momentos populacionais** *(p. 36–40)*: $\text{Cov}(X, Y) = E[XY] - E[X]E[Y]$ e $\rho_{XY} = \frac{\text{Cov}(X, Y)}{\sqrt{\text{Var}(X)\,\text{Var}(Y)}}$ (STN 2024; SEFAZ-MG 2023; TRT-13 PB 2022).
-
-**Correlação parcial e autocorrelação**
-
-- **Correlação Parcial ($r_{XY,Z}$):** mede a relação linear direta entre $X$ e $Y$ **controlando (removendo) o efeito** de uma terceira variável confundidora $Z$:
-
-$$r_{XY,Z} = \frac{r_{XY} - r_{XZ} \cdot r_{YZ}}{\sqrt{(1 - r_{XZ}^2)(1 - r_{YZ}^2)}}$$
-
-- **Autocorrelação (correlação serial):** mede a correlação de uma mesma variável $X$ consigo mesma ao longo do tempo ou do espaço. Em regressão, autocorrelação nos resíduos viola o pressuposto de independência dos erros (comum em séries temporais).
-
-> [!example] 📊 Figura: diagramas de dispersão e padrões do coeficiente de Pearson ($r$)
-> Figura ilustrativa (sem lastro). Destaque para o 4º quadro: relação quadrática forte (parábola) com $r = 0$ — $r = 0$ significa ausência de relação **linear**, nunca independência.
-> ![[Grafico - correlacao dispersao.svg]]
-
-> [!warning]- Lupa: correlação alta não prova causalidade (efeito de $Z$)
-> Se $r_{XY}$ muda bastante quando calculamos $r_{XY,Z}$, a relação inicial entre $X$ e $Y$ estava distorcida pela variável $Z$ (relação espúria ou confundida).
-
-> [!question]- Cobrado em prova (FGV, 5 questões do PDF Est. 15 — Correlação Linear)
-> - **CGE-SP 2025** ($Y = 2X + 3 \implies r = 1$, gab. D, p. 35) · **STN 2024** ($\rho$ via $E[XY] - E[X]E[Y]$, gab. B, p. 36) · **Câmara dos Deputados 2023** (propriedades do coeficiente de correlação linear, gab. D, p. 37) · **SEFAZ-MG 2023** (tabela de probabilidade conjunta e $\rho$, gab. A, p. 38) · **TRT-13 PB 2022** ($\rho$ via $E[X], E[Y], \text{Var}(X), \text{Var}(Y)$, gab. A, p. 40).
-
-*Fonte: Estratégia Concursos, "Resumo sobre Correlação Linear e Regressão" (ISS-BH).*
-
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/870?indice=1&materia=982)
-
-### Coeficiente de Correlação Ordinal de Spearman
-- [ ] status [dom:: 2] [peso:: 2]
-
-**A ideia em uma frase:** Spearman compara a <mark style="background:#fff88f">posição de cada par no ranking</mark>, e não o valor bruto; por isso serve para dados ordinais e resiste a *outliers*.
-
-Medida **não paramétrica** de associação entre duas variáveis baseada nos **postos (rankings)** atribuídos às observações, em vez dos valores brutos. Varia de **$-1$ a $+1$**, como Pearson, mas avalia qualquer relação **monótona** (crescente ou decrescente), mesmo que **não linear**.
-
-- **Fórmula (sem empates nos postos):**
-  $$r_s = 1 - \frac{6 \sum_{i=1}^n d_i^2}{n(n^2 - 1)}$$
-  onde $d_i = \text{posto}(x_i) - \text{posto}(y_i)$ é a diferença entre os postos de cada par e $n$ é o número de pares observados.
-
-| Critério | Pearson ($r$) | Spearman ($r_s$) |
-| --- | --- | --- |
-| **Tipo de relação** | Apenas **linear** | Qualquer relação **monótona** (linear ou curva crescente/decrescente) |
-| **Escala de dados** | Quantitativa (intervalar/razão) | **Ordinal** (rankings) ou quantitativa convertida em postos |
-| **Sensibilidade a *outliers*** | **Alta** (muito afetado por extremos) | **Baixa** (robusto, pois usa apenas a ordem) |
-| **Pressuposto de normalidade** | Exigido nos testes paramétricos | **Não** exige normalidade (não paramétrico) |
-
-> [!tip]- Foco FCC (SEFAZ-RS): quando escolher Spearman em vez de Pearson
-> Se o enunciado trouxer **ranking de auditores/contribuintes**, escala **ordinal** (baixo/médio/alto), presença de ***outliers* fortes** ou uma curva sempre crescente (ex.: exponencial) sem linearidade, a resposta da banca é **Spearman** (e não Pearson). Na prática, $r_s$ nada mais é do que o próprio Pearson aplicado aos postos.
-
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/1969?indice=1&materia=982)
-
-### Regressão Linear Simples
-- [ ] status [dom:: 2] [peso:: 14.0] [prova:: 4]
-
-**A ideia em uma frase:** a regressão simples <mark style="background:#fff88f">ajusta uma reta aos pontos</mark> para estimar quanto Y muda quando X muda; o R² diz quanto dessa variação a reta explica.
-
-**1. A reta e os coeficientes**
-
-A regressão linear simples estima **como Y varia em função de X**, <mark class="prova" style="background:rgba(0,170,170,0.28)">ajustando uma reta: **Yᵢ = α + β·Xᵢ + εᵢ**</mark>, onde α é o coeficiente **linear** (intercepto, valor de Y quando X=0), β é o coeficiente **angular** (quanto Y varia para cada unidade de X) e εᵢ é o erro/resíduo de cada ponto em relação à reta.
-
-**Método dos mínimos quadrados** — a reta "que melhor ajusta" é a que **minimiza a soma dos quadrados dos resíduos** (as distâncias verticais entre os pontos observados e a reta). Fórmulas dos coeficientes:
-- β (angular) = Cov(X,Y) / Var(X) — covariância de X e Y dividida pela variância de X (repare a semelhança com o r de Pearson: aqui a razão não é normalizada pelos dois desvios padrão, só pelo de X).
-- α (linear) = ȳ − β·x̄ — a reta sempre passa pelo ponto (x̄, ȳ), a média das duas variáveis.
-
-**2. A qualidade do ajuste**
-
-**Coeficiente de determinação (R²)** — mede **<mark class="prova" style="background:rgba(0,170,170,0.28)">quanto da variação de Y o modelo explica</mark>**, de 0 a 1 (ou 0% a 100%): **R² = SQM/SQT**, soma dos quadrados do modelo dividida pela soma dos quadrados totais (SQT = SQM + SQR, sendo SQR a soma dos quadrados dos resíduos — o que o modelo **não** explica). R² = 1 → ajuste perfeito, todos os pontos na reta; R² = 0 → o modelo não explica nada da variação de Y. Numa regressão **simples** (uma só variável X), R² = r² (o quadrado do coeficiente de correlação de Pearson).
-
-**3. Variância dos erros, reta pela origem e máxima verossimilhança**
-
-- **Variância dos erros e dos estimadores (MQO):**
-
-$$s^2 = \hat{\sigma}^2 = QMR = \frac{SQR}{n - 2} = \frac{\sum (Y_i - \hat{Y}_i)^2}{n - 2}$$
-
-$$\text{Var}(\hat{\beta}) = \frac{\sigma^2}{\sum (X_i - \bar{X})^2}, \qquad \text{Var}(\hat{\alpha}) = \sigma^2 \left(\frac{1}{n} + \frac{\bar{X}^2}{\sum (X_i - \bar{X})^2}\right)$$
-
-  - O **erro padrão da estimativa** (muito cobrado em interpretação de saída de regressão) é $s_e = \sqrt{QMR} = \sqrt{\frac{SQR}{n-2}}$.
-- **Reta passando pela origem ($\alpha = 0 \implies Y_i = \beta X_i + \varepsilon_i$):**
-
-$$b = \frac{\sum X_i Y_i}{\sum X_i^2}$$
-
-  - **Pegadinha:** no modelo sem intercepto, **não há garantia** de que $\sum e_i = 0$ (diferente do modelo com intercepto $\hat{\alpha}$, em que $\sum e_i = 0$ sempre vale).
-- **Estimativa por Máxima Verossimilhança (EMV):** assumindo $\varepsilon_i \stackrel{\text{iid}}{\sim} N(0, \sigma^2)$, os estimadores $\hat{a}$ e $\hat{b}$ da EMV **coincidem** com os do MQO, mas o estimador da variância dos erros difere no denominador:
-
-$$\hat{\sigma}^2_{\text{EMV}} = \frac{\sum (Y_i - \hat{Y}_i)^2}{n} = \frac{SQR}{n} \quad (\text{viesado, ao contrário do } \frac{SQR}{n-2} \text{ do MQO})$$
-
-> [!tip]- Lupa: β não é o mesmo r — cuidado ao trocar as fórmulas
-> **A ideia em uma frase:** r (correlação) é **simétrico** entre X e Y e sempre fica entre -1 e 1; β (coeficiente angular da regressão) **não é simétrico** (depende de qual variável é X e qual é Y) e pode assumir qualquer valor.
->
-> **O erro clássico:** usar a fórmula de β (Cov/Var(X)) achando que é r, ou vice-versa — r divide pelos dois desvios padrão (σ_X e σ_Y), β divide só pela variância de X. Também é comum trocar o sinal: se r é negativo, β também é negativo (mesmo sinal sempre, mas magnitudes diferentes).
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q32 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Coeficiente de determinação; a certa é "(D) 0,57."
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]]
-
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q36 (gab. A · oficial, definitivo)
-> **Trecho usado:** "Coeficiente de determinação (R²) — mede quanto da variação de Y o modelo explica, de 0 a 1 (ou 0% a 100%): R² = SQM/SQT,…"
-> **Como cobrou:** Regressão Linear Simples — mínimos quadrados — Errar o denominador $n\sum x^2 - (\sum x)^2$ ou esquecer de calcular o intercepto $a = \bar{y} - b\bar{x}$; a certa é "(A) y = 45 + 2,5x."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q36]]
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q19 (gab. D · preliminar)
-> **Trecho usado:** "mede quanto da variação de Y o modelo explica"
-> **Como cobrou:** interpretação de modelo — regressão com R² = 0,92 e erro padrão de R$ 10.000,00; o gabarito é "(D) Como as vendas declaradas estão dentro de dois erros padrão da estimativa, o auditor deve aceitar o valor sem realizar testes adicionais" (por eliminação); (B) chama de outlier um resíduo de 1 erro padrão, (C) inverte X e Y, (E) erra o r (≈ 0,96)
-> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q19]]
-
-> [!warning]- Gabarito × nota
-> **Gabarito:** (D), preliminar, FCC 2026 · SEFAZ-CE (Gerais) · Q19.
-> **Nota:** define R² como "quanto da variação de Y o modelo explica"; não autoriza concluir que o auditor pode aceitar o valor "sem realizar testes adicionais".
-> **Pendência:** conferir se o gabarito definitivo mantém a D · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q19]]
-
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q19 (gab. A · preliminar)
-> **Trecho usado:** "A regressão linear simples estima como Y varia em função de X, ajustando uma reta: Yᵢ = α + β·Xᵢ + εᵢ"
-> **Como cobrou:** cálculo — os pares (2, 40), (4, 52), (6, 64), (8, 76) e (10, 88) seguem y = 6x + 28: a certa é "(A) V, V, F, V" (tendência linear crescente; +12 mil a cada 2 ações; correlação positiva, não negativa).
-> **Lastro:** PDF p. 10 · Q19
-
-*Fonte: Estratégia Concursos, "Resumo sobre Correlação Linear e Regressão" (ISS-BH) — tópico "Regressão" do VINTEUM (14,0%, o maior peso individual da matéria) não tinha conteúdo no cofre até agora.*
-
-#### Tabela ANOVA da Regressão e R² Ajustado
-
-Partição da variabilidade total: $SQT = SQM + SQR$.
-
-| Fonte de Variação | GL | Soma dos Quadrados | Quadrado Médio | Estatística $F$ |
-|---|---|---|---|---|
-| Modelo (Regressão) | $1$ | $SQM = \sum (\hat{Y}_i - \bar{Y})^2$ | $QMM = \frac{SQM}{1}$ | $F^* = \frac{QMM}{QMR} \sim F_{1,\, n-2}$ |
-| Resíduos (Erro) | $n - 2$ | $SQR = \sum (Y_i - \hat{Y}_i)^2$ | $QMR = \frac{SQR}{n - 2}$ | — |
-| Total | $n - 1$ | $SQT = \sum (Y_i - \bar{Y})^2$ | $QMT = \frac{SQT}{n - 1}$ | — |
-
-- **Teste $F$ da regressão:** testa $H_0: \beta = 0$ contra $H_1: \beta \ne 0$. Se $F^* > F_{\text{crítico}}(1,\, n-2)$, rejeita-se $H_0$ (há relação linear significativa). Na regressão simples, $F^* = t^2$ do teste para $\beta$.
-- **Coeficiente de Determinação Ajustado ($R^2_{\text{aj}}$):** ajusta $R^2$ pelos graus de liberdade:
-
-$$R^2_{\text{aj}} = 1 - \frac{SQR/(n - 2)}{SQT/(n - 1)} = 1 - \frac{QMR}{QMT} = 1 - \frac{n - 1}{n - 2}(1 - R^2)$$
-
-> [!warning]- Lupa: por que usar $R^2_{\text{aj}}$ em regressão múltipla?
-> O $R^2$ comum **nunca diminui** quando se adicionam novas variáveis explicativas ao modelo (mesmo variáveis irrelevantes). O $R^2_{\text{aj}}$ penaliza a inclusão de regressores que não reduzem suficientemente o $QMR$, sendo a métrica correta para comparar modelos com quantidades diferentes de variáveis.
-
-#### Análise de Resíduos e Diagnóstico dos Pressupostos
-
-Os resíduos $e_i = y_i - \hat{y}_i$ servem para diagnosticar as 4 suposições do modelo linear clássico:
-
-| Pressuposto | O que é esperado no gráfico | Sinal de violação e correção |
-|---|---|---|
-| **Linearidade** | Resíduos $e_i \times X_i$ (ou $\hat{y}_i$) dispersos aleatoriamente em torno de $0$ | Padrão **curvilíneo / parabólico** $\implies$ falta termo quadrático ($X^2$) ou transformação |
-| **Independência** | Resíduos $\times$ tempo/ordem sem tendência | Padrão oscilatório ou persistência de sinais $\implies$ **autocorrelação** (comum em séries temporais) |
-| **Normalidade** | Pontos alinhados na diagonal do gráfico **Q-Q** (ou P-P) normal | Desvios sistemáticos da diagonal (caudas pesadas/assimetria); ~95% dos resíduos padronizados $d_i = e_i/\sqrt{\hat{\sigma}^2}$ devem estar em $(-2, +2)$ |
-| **Homocedasticidade** | Faixa horizontal (retangular) de dispersão constante | Formato **triangular / funil** $\implies$ **heterocedasticidade**; corrigir via **Mínimos Quadrados Ponderados** ou transformações ($\ln(y)$, $1/y$) |
-
-> [!example] 📊 Figura: reta de MQO, resíduos ($e_i$) e diagnóstico visual dos 4 pressupostos
-> Figura ilustrativa (sem lastro). À esquerda: a reta sempre passa por $(\bar{X}, \bar{Y})$ e minimiza $\sum e_i^2$. À direita: compare o gráfico ideal (faixa horizontal) com as três violações clássicas cobradas em prova.
-> ![[Grafico - regressao mqo e residuos.svg]]
-
-> [!tip]- Foco FCC (SEFAZ-RS): leitura rápida de saídas de regressão em auditoria fiscal
-> Em provas fiscais recentes da FCC (como SEFAZ-CE 2026), a banca entrega os números prontos ($R^2$, $s_e$, $\hat{\alpha}$, $\hat{\beta}$) e cobra interpretação:
-> - **Não inverta $X$ e $Y$:** $\hat{\beta}$ mede a variação média de **$Y$** para cada $+1$ unidade de **$X$** (não o contrário).
-> - **Sinal de $r$:** na regressão simples, $r = \pm\sqrt{R^2}$ — o sinal de $r$ é **sempre o mesmo sinal de $\hat{\beta}$**.
-> - **Erro padrão da estimativa ($s_e = \sqrt{QMR}$):** mede o desvio típico dos resíduos em torno da reta; resíduos dentro de $\pm 2 s_e$ são esperados (~95% sob normalidade), enquanto desvios além de $\pm 2 s_e$ ou $\pm 3 s_e$ sinalizam *outliers* / indícios para malha fiscal.
-
-> [!tip]- Ponte com o cofre
-> A estatística $F = QMM/QMR$ da tabela ANOVA usa diretamente a distribuição F, em [[#Distribuições Contínuas]].
-
-
-**Complementos do curso RFB e recalibração FGV — Regressão Linear Simples e ANOVA** *(Estratégia RFB · Estatística, PDF 15 — Correlação e Regressão Linear Simples, p. 41–105)*
-
-- **Propriedades algébricas dos resíduos no MQO com intercepto** *(p. 64–72)*: <mark>$\sum e_i = 0$</mark>, $\sum X_i e_i = 0$, $\sum \hat{Y}_i e_i = 0$ e $\bar{\hat{Y}} = \bar{Y}$ (a reta ajustada passa obrigatoriamente por $(\bar{X}, \bar{Y})$).
-- **Relação entre $r$, $\hat{\beta}$ e $R^2$ (padrão AFRFB/ATRFB 2023)** *(p. 66–68, 100–105)*: na regressão simples, $\hat{\beta} = r \cdot \frac{s_Y}{s_X}$ e <mark>$R^2 = r^2 = \frac{SQM}{SQT} = 1 - \frac{SQR}{SQT}$</mark>. Em **AFRFB 2023 Q32** ([[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]]), dado $r$ ou as somas de quadrados, calcula-se diretamente $R^2 = 0{,}57$; em **ATRFB 2023** (p. 67), $r = 0{,}9 \implies R^2 = 0{,}81 > 60\%$ (e o intercepto $a = 3{,}4$ não mede associação positiva — quem mede é o sinal de $b$).
-- **Consistência entre MQO e EMV** *(p. 60–61)*: sob $\varepsilon_i \stackrel{\text{iid}}{\sim} N(0, \sigma^2)$, os estimadores de $\alpha$ e $\beta$ por EMV coincidem com MQO, mas $\hat{\sigma}^2_{\text{EMV}} = \frac{SQR}{n}$ é viesado, enquanto $QMR = \frac{SQR}{n-2}$ é não viesado (TJ-MS 2024).
-
-> [!tip]- Lupa FGV: fechando Q32/AFRFB 2023 e pegadinhas clássicas de Regressão Simples
-> **A ideia em uma frase:** na FGV, quase toda questão de regressão simples gira em torno de três identidades: $\hat{\beta} = r \cdot \frac{s_Y}{s_X}$, $\hat{\alpha} = \bar{Y} - \hat{\beta}\bar{X}$ e $R^2 = r^2 = \frac{SQM}{SQT}$.
->
-> **O passo a passo:**
-> 1. **Achar $\text{Cov}(X, Y)$ a partir de $r$ (CGE-SC 2023, p. 65–66):** $\text{Cov}(X, Y) = r \cdot s_X \cdot s_Y$; depois $\hat{\beta} = \frac{\text{Cov}(X, Y)}{s_X^2}$ e $\hat{\alpha} = \bar{Y} - \hat{\beta}\bar{X}$.
-> 2. **Achar $R^2$ na ANOVA (TJ-AP 2024, AFRFB 2023 Q32):** $SQT = SQM + SQR \implies R^2 = \frac{SQM}{SQT} = 1 - \frac{SQR}{SQT}$.
-> 3. **Checar sinal de $r$:** $r = \pm \sqrt{R^2}$, sempre com o **mesmo sinal de $\hat{\beta}$**.
->
-> **O erro clássico:** confundir o intercepto $\hat{\alpha}$ com inclinação $\hat{\beta}$ (ATRFB 2023), esquecer de elevar $r$ ao quadrado para obter $R^2$, ou dividir $\text{Cov}(X,Y)$ por $s_Y^2$ em vez de $s_X^2$.
-
-> [!question]- Cobrado em prova (FGV, 23 questões do PDF Est. 15 — Regressão Linear Simples e ANOVA)
-> - **Regressão Linear Simples (16):** TJ-MS 2024 (EMV na regressão simples, gab. E, p. 61) · TJ-AP 2024 (cilindrada × potência, gab. C, p. 62) · TJ-AP 2024 (propriedades MQO/resíduos, gab. A, p. 64) · BANESTES 2023 (interpretação RLS, gab. E, p. 65) · **CGE-SC 2023** ($a=10, b=1$ via $r, s_X, s_Y$, gab. D, p. 65) · **ATRFB 2023** ($r=0{,}9 \implies R^2=81\%$, intercepto × inclinação, gab. B, p. 66) · **AFRFB 2023 (Q32)** (coeficiente de determinação $R^2 = 0{,}57$, gab. D, p. 68) · **TCE-ES 2022** ($n=30$, RLS, gab. C, p. 68) · EPE 2022 (RLS, gab. B, p. 70) · ALE-RO 2018 (estimativas MQO, gab. D, p. 71) · ALE-RO 2018 (propriedades dos resíduos, gab. E, p. 72) · MP-BA 2017 (projeção linear, gab. C, p. 74) · DPE-RJ 2014 (equação de regressão, gab. B, p. 75) · Senado 2011 (modelo linear 1ª ordem, gab. B, p. 77) · **SEFAZ-RJ 2011** (cálculo reta MQO, gab. C, p. 77) · Senado 2008 (diagrama de dispersão e reta, gab. B, p. 79).
-> - **Análise de Variância da Regressão e $R^2$ (7):** TJ-AP 2024 ($SQT, SQM, SQR$, gab. B, p. 100) · EPE 2022 (propriedades de $R^2$, gab. E, p. 101) · MP-SC 2022 (regressão e $R^2$, gab. C, p. 102) · FUNSAÚDE-CE 2021 (afirmativas sobre $R^2$, gab. D, p. 102) · IBGE 2017 (ANOVA da regressão, gab. A, p. 103) · Pref. Recife 2014 ($r \implies R^2$, gab. D, p. 104) · **SEAD-AP 2010** (ajuste RLS e $R^2$, gab. E, p. 105).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q35 (gab. B · oficial)
-> **Trecho usado:** "$R^2 = r^2 = \frac{SQM}{SQT} = 1 - \frac{SQR}{SQT}$"
-> **Como cobrou:** troca de termo — R² = 0,9² = 81% (> 60%); inversão de notação Y = αX + β + e faz a = 3,4 ser inclinação, não intercepto
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q35]]
-
-> [!tip]- Lupa de prova: Notação invertida na reta de regressão (FGV)
-> **O padrão:** a FGV cobrou o coeficiente de determinação nas duas provas da RFB de 2023 (AFRFB Q32 e ATRFB Q35). A notação invertida da reta só apareceu na ATRFB (padrão de 1 prova, não confirmado).
-> **A armadilha:** A banca escreveu `Y = αX + β + e` (invertendo o usual `α + βX`) e chamou `a = 3,4` de 'intercepto' na afirmativa III.
-> **Como resolver:** Olhe sempre qual coeficiente multiplica `X` na equação do enunciado (esse é a inclinação); o termo isolado é o intercepto.
-
-### Regressão Linear Múltipla, Variáveis Dummy e Regressão Logística
-- [ ] status [dom:: 0] [peso:: 2]
-
-*Fonte: Estratégia RFB · Estatística, PDF 16 — Regressão Linear Múltipla e Regressão Logística (p. 3–75).*
-
-- **Regressão Linear Múltipla (RLM)** *(p. 3–29)*: modela $Y$ em função de $k$ variáveis explicativas ($p = k + 1$ parâmetros contando o intercepto):
-
-$$Y_i = \beta_0 + \beta_1 X_{1i} + \beta_2 X_{2i} + \dots + \beta_k X_{ki} + \varepsilon_i$$
-
-  - **Interpretação *ceteris paribus*:** $\beta_j$ mede a variação média de $Y$ para $+1$ unidade em $X_j$, **mantendo todas as demais explicativas constantes**.
-  - **Graus de liberdade e variância dos resíduos** *(p. 14–16)*: $GL_{\text{modelo}} = k$, $GL_{\text{resíduo}} = n - k - 1$ (ou $n - p$), $GL_{\text{total}} = n - 1$; $QMR = \frac{SQR}{n - k - 1}$ é estimador não viesado de $\sigma^2$, enquanto $\hat{\sigma}^2_{\text{EMV}} = \frac{SQR}{n}$ é viesado.
-  - **Coeficiente de Determinação Ajustado ($R^2_{\text{aj}}$):** penaliza a inclusão de variáveis irrelevantes:
-
-$$R^2_{\text{aj}} = 1 - \frac{SQR/(n - k - 1)}{SQT/(n - 1)} = 1 - \frac{n - 1}{n - k - 1}(1 - R^2)$$
-
-  - **Teste $F$ global × Teste $t$ individual** *(p. 21–25)*: o **Teste $F$** testa a significância **conjunta** ($H_0: \beta_1 = \beta_2 = \dots = \beta_k = 0$) com $F \sim F_{k,\, n-k-1}$; o **Teste $t$** testa a significância **individual** de cada $\beta_j$ ($H_0: \beta_j = 0$) com $t \sim t_{n-k-1}$ (TJ-AP 2024).
-  - **Multicolinearidade** *(p. 4–6, 24, 52)*: alta correlação linear entre variáveis explicativas ($X_i$ e $X_j$). **Não** causa viés nos estimadores de MQO, mas **infla as variâncias e erros padrão** dos coeficientes $\hat{\beta}_j$, tornando testes $t$ individualmente não significativos mesmo com $R^2$ alto e Teste $F$ significativo (BANESTES 2023). ⚠️ Se houver multicolinearidade **perfeita**, a matriz $(X'X)$ torna-se singular (não invertível) e o MQO não tem solução única.
-
-- **Variáveis Binárias (Dummy) e Armadilha das Dummies** *(p. 30–41)*:
-  - Variável **dummy** assume valores $0$ (categoria de referência/base) ou $1$ (presença do atributo qualitativo), evitando ponderação numérica arbitrária de categorias.
-  - <mark>**Regra $m - 1$ (armadilha da variável dummy)**</mark> *(p. 36–37)*: se um atributo qualitativo possui **$m$ categorias** e o modelo tem **intercepto $\beta_0$**, incluem-se no máximo **$m - 1$ variáveis dummy**. Incluir todas as $m$ dummies junto com o intercepto gera **multicolinearidade perfeita** ($\sum_{j=1}^m D_j = 1$). A categoria omitida é a **categoria de referência**, absorvida no intercepto $\beta_0$.
-  - **Dummy aditiva** ($\beta_0 + \delta D_i + \beta_1 X_i$): desloca o **intercepto** (retas paralelas). **Dummy interativa** ($\gamma D_i X_i$): altera a **inclinação** (coeficiente angular) entre os grupos.
-
-- **Problema da Especificação e Elasticidade Log-Log** *(p. 42–48)*: escolha da forma funcional adequada entre $Y$ e $X$.
-
-| Modelo | Equação | Interpretação de $\beta$ |
-|---|---|---|
-| **Linear (Lin-Lin)** | $Y = \alpha + \beta X$ | $\Delta Y = \beta\,\Delta X$ (variação absoluta em $Y$ por $+1$ unidade de $X$) |
-| **Log-Log (Potência)** | $\ln Y = \alpha + \beta \ln X$ (de $Y = e^\alpha X^\beta$) | <mark>**Elasticidade constante**</mark>: $+1\%$ em $X \implies +\beta\%$ em $Y$ |
-| **Log-Lin (Exponencial)** | $\ln Y = \alpha + \beta X$ | Taxa de crescimento relativa: $+1$ unidade em $X \implies \approx (100\beta)\%$ em $Y$ |
-| **Lin-Log** | $Y = \alpha + \beta \ln X$ | $+1\%$ em $X \implies \Delta Y \approx \beta / 100$ unidades |
-
-- **Transformação de Box-Cox** *(p. 49–55)*: família de transformações de potência aplicada à variável resposta $Y > 0$ para corrigir **heterocedasticidade**, **não normalidade** e **linearizar** relações não lineares:
-
-$$Y^{(\lambda)} = \begin{cases} \dfrac{Y^\lambda - 1}{\lambda}, & \text{se } \lambda \ne 0 \\ \ln(Y), & \text{se } \lambda = 0 \end{cases}$$
-
-  - Casos particulares cobrados: $\lambda = 1$ (sem transformação, linear), $\lambda = 0{,}5$ (raiz quadrada), <mark>$\lambda = 0$ (logaritmo natural $\ln Y$)</mark>, $\lambda = -1$ (inverso $1/Y$) (IBGE 2017, p. 50).
-
-- **Regressão Logística** *(p. 55–75)*: usada quando a variável dependente $Y$ é **qualitativa binária** ($Y \in \{0, 1\}$, ex.: inadimplência, fraude fiscal, doença), modelando a probabilidade de sucesso $p = P(Y = 1 \mid X) \in (0, 1)$.
-  - **Função logística (sigmoide):** garante previsão sempre entre $0$ e $1$:
-
-$$p(X) = \frac{1}{1 + e^{-Z}} = \frac{e^Z}{1 + e^Z}, \qquad Z = \beta_0 + \beta_1 X_1 + \dots + \beta_k X_k$$
-
-  - **Chance (*Odds*):** razão entre a probabilidade de ocorrência e a de não ocorrência:
-
-$$\text{Odds} = c = \frac{p}{1 - p} = e^Z \iff p = \frac{c}{1 + c}$$
-
-  - **Logito (*Logit*):** logaritmo natural da chance — é a transformação que **lineariza** o modelo nos parâmetros:
-
-$$\text{logit}(p) = \ln\!\left(\frac{p}{1 - p}\right) = \beta_0 + \beta_1 X_1 + \dots + \beta_k X_k$$
-
-  - **Razão de Chances (*Odds Ratio*, $OR$):** aumento de $+1$ unidade em $X_j$ (mantendo demais constantes) **multiplica a chance** por <mark>$OR_j = e^{\beta_j}$</mark> (se $\beta_j > 0 \implies OR > 1$, aumenta a chance; se $\beta_j < 0 \implies OR < 1$, reduz a chance; se $\beta_j = 0 \implies OR = 1$, sem efeito).
-  - **Estimação:** feita por <mark>**Máxima Verossimilhança (EMV)**</mark> — **não** por MQO (pois os erros são binomiais/heterocedásticos e o modelo linear direto poderia prever $p < 0$ ou $p > 1$).
-
-> [!tip]- Lupa FGV: armadilha das dummies, Box-Cox e Logit/Odds Ratio
-> **A ideia em uma frase:** em RLM e Logística, a FGV testa quatro pontos secos — $m-1$ dummies, efeito da multicolinearidade, $\lambda = 0$ no Box-Cox ($\ln Y$) e a conversão entre probabilidade $p$, chance $c = \frac{p}{1-p}$ e $OR = e^{\beta}$.
->
-> **O passo a passo:**
-> 1. **Dummies (TJ-MS 2024):** $3$ tratamentos + intercepto $\implies 3 - 1 = 2$ dummies; nunca $3$.
-> 2. **Box-Cox (IBGE 2017):** perguntou $\lambda = 0$? É **$\ln(Y)$**; perguntou para que serve? Corrigir **heterocedasticidade** e **falta de normalidade** (e linearizar).
-> 3. **Logística (TJDFT 2022, CGE-SC 2023, TJ-AP 2024):** $c = \frac{p}{1-p} \implies p = \frac{c}{1+c}$; o coeficiente $\beta_j$ atua linearmente sobre o **logito** $\ln(c)$ e multiplicativamente ($e^{\beta_j}$) sobre a **chance** $c$; estimação por **EMV**.
->
-> **O erro clássico:** achar que multicolinearidade torna o MQO **viesado** (não torna — só infla a variância dos estimadores), usar $m$ dummies com intercepto, ou dizer que a regressão logística é estimada por MQO.
-
-> [!info]- Ponte
-> Liga-se a [[P2 - Estatística Aplicada#Correlação e regressão]], [[#Estimação Pontual: Propriedades e Métodos]] (EMV e propriedades dos estimadores), [[#Análise de Variância (ANOVA — 1 Fator)]] (teste $F$ global) e [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]].
-
-> [!question]- Cobrado em prova (FGV, 12 questões do PDF Est. 16 — Regressão Múltipla, Box-Cox e Logística)
-> - **Regressão Linear Múltipla e Dummies (8):** TJ-AP 2024 (Teste $F$ para significância conjunta de parâmetros, gab. D, p. 21) · TJ-MS 2024 (RLM: interpretação de parâmetros/ajuste, gab. D, p. 22) · TJ-MS 2024 (três tratamentos / variáveis dummy $m-1$, gab. A, p. 23) · BANESTES 2023 (pressupostos e multicolinearidade na RLM, gab. B, p. 24) · BANESTES 2023 (termo de erro na RLM, gab. E, p. 25) · MP-BA 2017 (RLM pós-estimação, gab. E, p. 25) · IBGE 2016 (RLM por MQO, gab. E, p. 27) · SEDUC-AM 2014 ($SQT, SQM, SQR$ em RLM, gab. D, p. 29).
-> - **Transformação de Box-Cox (1):** IBGE 2017 (forma funcional / transformação Box-Cox com $\lambda = 0 \implies \ln$, gab. C, p. 50).
-> - **Regressão Logística (3):** TJ-AP 2024 (probabilidade em estudo de RH / regressão logística, gab. E, p. 73) · **CGE-SC 2023** (modelo estimado com dummy/logística, gab. B, p. 74) · TJDFT 2022 (definição de chance $c = p/(1-p)$ e logito, gab. A, p. 75).
-
-### Análise Bidimensional: Outros Temas
-- [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/5956?indice=1&materia=982)
-        
 ## Medidas de Desigualdade e Concentração
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -1205,68 +910,6 @@ O índice de **preços** de Fischer fica:
 ![[Captura de Tela 2026-09-02 às 11.10.02.png]]
 
 (https://www.tecconcursos.com.br/aulas/materias/61/assuntos/871?indice=1&materia=982)
-
-## Séries Temporais
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-*Fonte: Estratégia RFB · Estatística, PDF 17 — Séries Temporais (p. 3–109).*
-
-- **Modelo Clássico de Decomposição** *(p. 6–16)*: uma série temporal $Z_t$ combina 4 componentes: **Tendência ($T_t$)** (movimento de longo prazo), **Ciclo ($C_t$)** (oscilações plurianuais de médio/longo prazo sem período fixo), **Sazonalidade ($S_t$)** (flutuações periódicas regulares de curto prazo, ex.: meses/trimestres) e **Componente Irregular / Ruído ($a_t$)**.
-  - **Modelo Aditivo:** $Z_t = T_t + C_t + S_t + a_t$ — adequado quando a amplitude sazonal é **constante** ao longo do tempo.
-  - **Modelo Multiplicativo:** $Z_t = T_t \cdot C_t \cdot S_t \cdot a_t$ — adequado quando a amplitude sazonal cresce/decresce **proporcionalmente ao nível** da série (linearizável via $\ln Z_t$) (IBGE 2016).
-- **Tendência e Suavização** *(p. 17–38)*:
-  - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Médias Móveis (MM):** substituem cada observação pela média de uma janela de $k$ períodos</mark> (reduzem ruído e eliminam sazonalidade de período $k$; perdem observações nas extremidades; **ATRFB 2023**, **TCU 2021**).
-  - **Suavização Exponencial Simples (SES):** pondera observações com pesos que decaem exponencialmente no passado:
-
-$$\hat{Z}_{t+1} = \alpha Z_t + (1 - \alpha)\hat{Z}_t, \qquad 0 < \alpha < 1$$
-
-    - Quanto maior $\alpha$ (próximo de $1$), maior o peso do dado mais recente (reage rápido a mudanças); quanto menor $\alpha$ (próximo de $0$), maior a suavização. Extensões: **Holt** (adiciona tendência) e **Holt-Winters** (adiciona tendência + sazonalidade).
-- **Operadores de Defasagem ($B$) e Diferença ($\Delta$)** *(p. 39–41)*:
-  - **Retardo/Defasagem ($B$ ou $L$):** $B Z_t = Z_{t-1}$ e $B^k Z_t = Z_{t-k}$.
-  - **Diferença ($\Delta = 1 - B$):** $\Delta Z_t = Z_t - Z_{t-1}$. A 1ª diferença remove tendência linear; $\Delta^d = (1-B)^d$ remove tendência polinomial de grau $d$; a diferença sazonal $\Delta_s = 1 - B^s$ remove sazonalidade de período $s$.
-- **Estacionariedade (Fraca / de 2ª Ordem) e Ruído Branco** *(p. 42–47)*:
-  - Uma série $Z_t$ é **fracamente estacionária** se satisfaz simultaneamente: (1) <mark>$E[Z_t] = \mu$ constante</mark>, (2) <mark>$\text{Var}(Z_t) = \sigma^2 < \infty$ constante</mark>, e (3) <mark>$\text{Cov}(Z_t, Z_{t+k}) = \gamma_k$ depende apenas da defasagem $k$</mark> (e não do tempo $t$).
-  - **Ruído Branco ($\varepsilon_t$):** $E[\varepsilon_t] = 0$, $\text{Var}(\varepsilon_t) = \sigma^2$ constante e $\gamma_k = 0$ para todo $k \ne 0$ (sem autocorrelação).
-  - **Passeio Aleatório (*Random Walk*, $Z_t = Z_{t-1} + \varepsilon_t$):** **não estacionário** ($\text{Var}(Z_t) = t\sigma^2$ cresce com o tempo; possui raiz unitária), mas sua 1ª diferença $\Delta Z_t = \varepsilon_t$ é ruído branco estacionário $\implies$ série integrada de ordem 1, $I(1)$ (TRT-16 MA 2022; CGE-SC 2023).
-- **Autocovariância ($\gamma_k$), Autocorrelação (FAC, $\rho_k = \gamma_k/\gamma_0$) e Modelos $ARIMA(p, d, q)$** *(p. 48–106)*:
-  - $p$: ordem **Autorregressiva ($AR$)** — dependência em $p$ valores passados $Z_{t-1}, \dots, Z_{t-p}$ (estacionariedade do $AR(1)$: $|\phi_1| < 1$).
-  - $d$: ordem de **Integração ($I$)** — número de diferenciações $\Delta^d$ para tornar a série estacionária.
-  - $q$: ordem de **Médias Móveis ($MA$)** — dependência em $q$ choques passados $\varepsilon_{t-1}, \dots, \varepsilon_{t-q}$ (invertibilidade do $MA(1)$: $|\theta_1| < 1$; todo $MA(q)$ finito é sempre estacionário).
-
-Identificação Box-Jenkins pela FAC e FACP:
-
-| Modelo | Comportamento da FAC ($\rho_k$) | Comportamento da FACP ($\phi_{kk}$) |
-|---|---|---|
-| **$AR(p)$** | Decai exponencialmente ou em ondas senoidais | <mark>**Corta (zera) após a defasagem $p$**</mark> |
-| **$MA(q)$** | <mark>**Corta (zera) após a defasagem $q$**</mark> | Decai exponencialmente ou em ondas senoidais |
-| **$ARMA(p, q)$** | Decai gradualmente (infinita) | Decai gradualmente (infinita) |
-
-> [!tip]- Lupa FGV: quadro FAC × FACP e pegadinha do Passeio Aleatório
-> **A ideia em uma frase:** para identificar $AR(p)$ vs $MA(q)$ na FGV, decore a simetria — **FAC corta no $MA(q)$** e **FACP corta no $AR(p)$** — e lembre que $MA(q)$ é sempre estacionário, enquanto $AR(1)$ exige $|\phi_1| < 1$.
->
-> **O passo a passo:**
-> 1. **Olhou o correlograma (CVM 2024, TJDFT 2022, DPE-RJ 2018):** pico significativo só até o lag $q$ na FAC + decaimento na FACP $\implies MA(q)$; pico só até o lag $p$ na FACP + decaimento na FAC $\implies AR(p)$.
-> 2. **Checou estacionariedade de $Z_t = c + \phi Z_{t-1} + \varepsilon_t$ (CGE-SC 2023):** $|\phi| < 1 \implies$ estacionário com média $\mu = \frac{c}{1 - \phi}$ e $\text{Var}(Z_t) = \frac{\sigma^2}{1 - \phi^2}$; $|\phi| = 1 \implies$ passeio aleatório (**não estacionário**, precisa de $d = 1$).
->
-> **O erro clássico:** inverter FAC e FACP (achar que FAC corta em $AR(p)$), ou achar que passeio aleatório é estacionário só porque tem média constante (sua variância explode com $t$).
-
-> [!info]- Ponte
-> Liga-se a [[P2 - Estatística Aplicada#Números-índice e séries temporais]], [[#Números Índices]] e [[#Coeficiente de Correlação Linear entre Dois Conjuntos de Dados]] (autocorrelação serial nos resíduos).
-
-> [!question]- Cobrado em prova (FGV, 15 questões únicas do PDF Est. 17 — Séries Temporais)
-> - **Modelo Clássico e Tendência / Médias Móveis (3):** IBGE 2016 (componentes da série temporal, gab. E, p. 16) · **ATRFB 2023** (tendência / médias móveis, gab. B, p. 29) · **TCU 2021** (médias móveis / tendência, gab. A, p. 30).
-> - **Autocovariância e Autocorrelação (1):** TRT-16 MA 2022 (FAC / estacionariedade, gab. A, p. 46).
-> - **Modelos ARIMA, FAC × FACP e Estacionariedade (11):** DPE-RJ 2018 (ARIMA / correlograma, gab. E, p. 64) · **CVM 2024** (ARIMA — estudo de caso 1, gab. B, p. 83) · **CVM 2024** (ARIMA — estudo de caso 2, gab. E, p. 85) · **CVM 2024** (ARIMA — estudo de caso 3, gab. E, p. 88) · **CGE-SC 2023** (estacionariedade / $AR(1)$, gab. A, p. 90) · TJDFT 2022 (ARIMA — bloco 1, gab. B, p. 92) · TJDFT 2022 (ARIMA — bloco 2, gab. D, p. 95) · TJDFT 2022 (ARIMA — bloco 3, gab. A, p. 99) · EPE 2022 (modelos ARIMA, gab. C, p. 102) · FEMPAR 2021 (média móvel de 7 dias / série temporal, gab. D, p. 103) · MP-BA 2017 (ARIMA, gab. D, p. 106).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q58 (gab. B · oficial)
-> **Trecho usado:** "Médias Móveis (MM): substituem cada observação pela média de uma janela de k períodos"
-> **Como cobrou:** cálculo — média móvel simples k=2 sobre os 2 termos imediatamente anteriores: (148 + 144)/2 = 146
-> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q58]]
-
-> [!tip]- Lupa de prova: Médias móveis simples de janela k (padrão de 1 prova)
-> **O padrão:** ATRFB 2023 Q58, projeção do próximo período com janela `k = 2`; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado).
-> **A armadilha:** Usar toda a série ou deslocar a janela em vez de pegar os `k` termos imediatamente anteriores ao valor previsto.
-> **Como resolver:** Para prever o termo `t` com média móvel de `k` pontos, faça a média aritmética exata dos `k` termos anteriores (`t-1` até `t-k`).
 
 # Probabilidade
 - [ ] status [dom:: 2] [peso:: 20.1]
@@ -2041,6 +1684,44 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
   - **Ótima de Neyman:** minimiza a variância de $\bar{x}_{\text{est}}$ para $n$ fixo alocando mais unidades nos estratos **maiores e mais heterogêneos**: $n_i = n \cdot \frac{N_i S_i}{\sum_{j=1}^L N_j S_j}$ (com custos distintos $c_i$, divide-se por $\sqrt{c_i}$).
 - **Lei dos Grandes Números (LGN)** *(p. 3–13)*: para variáveis aleatórias i.i.d. com média $\mu$, à medida que $n \to \infty$, a média amostral $\bar{X}_n$ converge para $\mu$ — **em probabilidade** (LGN Fraca: $\lim_{n\to\infty} P(|\bar{X}_n - \mu| > \varepsilon) = 0$) e **quase certamente** (LGN Forte). ⚠️ Não confundir **LGN** (diz que $\bar{X}_n$ converge para o **valor** $\mu$) com **TCL** (diz que a **distribuição** padronizada de $\bar{X}_n$ converge para a **Normal**).
 
+## Distribuições Amostrais: Fator de Correção e Variância
+
+- **Fator de correção para população finita (amostragem sem reposição):** quando a população tem tamanho $N$ finito (regra prática: $n/N > 5\%$), multiplica-se a variância da média (ou proporção) amostral por $\frac{N - n}{N - 1}$:
+
+$$\text{Var}(\bar{X}) = \frac{\sigma^2}{n} \cdot \frac{N - n}{N - 1}, \qquad EP(\bar{X}) = \frac{\sigma}{\sqrt{n}} \cdot \sqrt{\frac{N - n}{N - 1}}$$
+
+  - Como $\frac{N - n}{N - 1} < 1$, a correção **reduz** a variância e o erro padrão (aumenta a precisão).
+- **Distribuição amostral da variância ($S^2$):** para amostra de uma população normal, o estimador não viesado é:
+
+$$s^2 = \frac{\sum_{i=1}^n (X_i - \bar{X})^2}{n - 1}, \qquad \frac{(n - 1)S^2}{\sigma^2} \sim \chi^2_{n - 1}$$
+
+## Estimação Pontual: Propriedades e Métodos
+
+| Propriedade | Definição / Critério | Observação de prova |
+|---|---|---|
+| **Suficiência** | O estimador utiliza **toda** a informação da amostra sobre $\theta$ | Condição necessária para eficiência máxima |
+| **Não viés (Não tendencioso)** | $E(\hat{\theta}) = \theta$ (viés $b(\hat{\theta}) = E(\hat{\theta}) - \theta = 0$) | $s^2$ com $n-1$ é não viesado; com $n$ é viesado |
+| **Eficiência** | Entre os não viesados, possui a **menor variância** possível | Limite inferior de Cramér-Rao: $\text{Var}(\hat{\theta}) \ge \frac{1}{I(\theta)}$ |
+| **Consistência** | $\lim_{n \to \infty} P(\|\hat{\theta}_n - \theta\| > \varepsilon) = 0$ (converge em probabilidade) | $\bar{X}$, $\hat{p}$ e $s^2$ são todos consistentes |
+
+- **Erro Quadrático Médio (EQM):** mede a qualidade global combinando variância e viés:
+
+$$EQM(\hat{\theta}) = E\big[(\hat{\theta} - \theta)^2\big] = \text{Var}(\hat{\theta}) + \big[b(\hat{\theta})\big]^2$$
+
+  - Para estimador não viesado ($b = 0$), $EQM(\hat{\theta}) = \text{Var}(\hat{\theta})$.
+
+- **Métodos de Estimação (comparativo direto):**
+  - **Método dos Momentos:** iguala momentos amostrais aos populacionais. Gera $\bar{X}$ para $\mu$ e $\frac{\sum(X_i - \bar{X})^2}{n}$ para $\sigma^2$ (**viesado**).
+  - **Método da Máxima Verossimilhança (EMV):** maximiza $L(\theta)$ / $\ln L(\theta)$. Gera $\hat{p}$ para proporção; na Normal, gera $\bar{X}$ para $\mu$ e $\frac{\sum(X_i - \bar{X})^2}{n}$ para $\sigma^2$ (**viesado**, mas consistente e assintoticamente eficiente).
+  - **Método dos Mínimos Quadrados (MQO):** minimiza a soma dos quadrados dos desvios; gera $\bar{X}$ para $\mu$ e $\hat{p}$ para $p$.
+
+> [!warning]- Lupa: eficiência e EMV da variância
+> - **Eficiência:** só compare eficiência entre estimadores **com mesmo viés** (em regra, ambos não viesados). Se um estimador tiver viés menor/maior, compara-se pelo **EQM**.
+> - **EMV da variância:** divide por $n$ (não por $n-1$), logo é **viesado**, porém **consistente** (o viés desaparece quando $n \to \infty$).
+
+## Intervalo de confiança: da amostra para a população
+- [ ] status [dom:: 2] [peso:: 3]
+
 **2. Da amostra para a população: a distribuição da média e da proporção**
 
 **Distribuição amostral da média:** se tiramos várias amostras de tamanho n de uma população com média μ e variância σ², a média de cada amostra (x̄) também é uma variável aleatória, com **E(X̄) = μ** e **Var(X̄) = σ²/n** (população infinita, ou amostragem com reposição) — o **erro padrão** da média é √(σ²/n) = σ/√n. Quanto maior n, menor a dispersão de x̄ em torno de μ.
@@ -2120,41 +1801,6 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 > Liga-se a [[P2 - Estatística Aplicada#Amostragem aplicada à seleção de contribuintes]], [[#Estimação Pontual: Propriedades e Métodos]] (consistência via LGN) e [[#Dimensionamento da Amostra e ICs Complementares]] (cálculo de $n$ mínimo).
 
 *Fonte: Estratégia Concursos, "Resumo sobre Distribuição Amostral" (ISS-BH), mais fórmulas-padrão de intervalo de confiança.*
-
-## Distribuições Amostrais: Fator de Correção e Variância
-
-- **Fator de correção para população finita (amostragem sem reposição):** quando a população tem tamanho $N$ finito (regra prática: $n/N > 5\%$), multiplica-se a variância da média (ou proporção) amostral por $\frac{N - n}{N - 1}$:
-
-$$\text{Var}(\bar{X}) = \frac{\sigma^2}{n} \cdot \frac{N - n}{N - 1}, \qquad EP(\bar{X}) = \frac{\sigma}{\sqrt{n}} \cdot \sqrt{\frac{N - n}{N - 1}}$$
-
-  - Como $\frac{N - n}{N - 1} < 1$, a correção **reduz** a variância e o erro padrão (aumenta a precisão).
-- **Distribuição amostral da variância ($S^2$):** para amostra de uma população normal, o estimador não viesado é:
-
-$$s^2 = \frac{\sum_{i=1}^n (X_i - \bar{X})^2}{n - 1}, \qquad \frac{(n - 1)S^2}{\sigma^2} \sim \chi^2_{n - 1}$$
-
-## Estimação Pontual: Propriedades e Métodos
-
-| Propriedade | Definição / Critério | Observação de prova |
-|---|---|---|
-| **Suficiência** | O estimador utiliza **toda** a informação da amostra sobre $\theta$ | Condição necessária para eficiência máxima |
-| **Não viés (Não tendencioso)** | $E(\hat{\theta}) = \theta$ (viés $b(\hat{\theta}) = E(\hat{\theta}) - \theta = 0$) | $s^2$ com $n-1$ é não viesado; com $n$ é viesado |
-| **Eficiência** | Entre os não viesados, possui a **menor variância** possível | Limite inferior de Cramér-Rao: $\text{Var}(\hat{\theta}) \ge \frac{1}{I(\theta)}$ |
-| **Consistência** | $\lim_{n \to \infty} P(\|\hat{\theta}_n - \theta\| > \varepsilon) = 0$ (converge em probabilidade) | $\bar{X}$, $\hat{p}$ e $s^2$ são todos consistentes |
-
-- **Erro Quadrático Médio (EQM):** mede a qualidade global combinando variância e viés:
-
-$$EQM(\hat{\theta}) = E\big[(\hat{\theta} - \theta)^2\big] = \text{Var}(\hat{\theta}) + \big[b(\hat{\theta})\big]^2$$
-
-  - Para estimador não viesado ($b = 0$), $EQM(\hat{\theta}) = \text{Var}(\hat{\theta})$.
-
-- **Métodos de Estimação (comparativo direto):**
-  - **Método dos Momentos:** iguala momentos amostrais aos populacionais. Gera $\bar{X}$ para $\mu$ e $\frac{\sum(X_i - \bar{X})^2}{n}$ para $\sigma^2$ (**viesado**).
-  - **Método da Máxima Verossimilhança (EMV):** maximiza $L(\theta)$ / $\ln L(\theta)$. Gera $\hat{p}$ para proporção; na Normal, gera $\bar{X}$ para $\mu$ e $\frac{\sum(X_i - \bar{X})^2}{n}$ para $\sigma^2$ (**viesado**, mas consistente e assintoticamente eficiente).
-  - **Método dos Mínimos Quadrados (MQO):** minimiza a soma dos quadrados dos desvios; gera $\bar{X}$ para $\mu$ e $\hat{p}$ para $p$.
-
-> [!warning]- Lupa: eficiência e EMV da variância
-> - **Eficiência:** só compare eficiência entre estimadores **com mesmo viés** (em regra, ambos não viesados). Se um estimador tiver viés menor/maior, compara-se pelo **EQM**.
-> - **EMV da variância:** divide por $n$ (não por $n-1$), logo é **viesado**, porém **consistente** (o viés desaparece quando $n \to \infty$).
 
 ## Dimensionamento da Amostra e ICs Complementares
 
@@ -2497,3 +2143,360 @@ Partição da variabilidade total: $SQ_{\text{Total}} = SQ_{\text{Trat}} + SQ_{\
 > [!tip]- Ponte com o cofre — ANOVA e Teste $t$ na Regressão
 > Na [[#Regressão Linear Simples]], além da ANOVA global ($F^* = QMM/QMR$), avalia-se a significância individual de cada coeficiente $\hat{\beta}_i$ via **teste $t$**: $t = \frac{\hat{\beta}_i - \beta_0}{s_{\hat{\beta}_i}}$ (sob $H_0: \beta_i = 0$, $t = \frac{\hat{\beta}_i}{s_{\hat{\beta}_i}}$), com $F^* = t^2$ na regressão simples.
 
+
+# - Análise Bidimensional
+    
+### Análise Bidimensional: Introdução, Tabelas de Dupla Entrada, Diagrama de Dispersão
+- [ ] status [dom:: 2] [peso:: 2]
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/5957?indice=1&materia=982)
+        
+### Coeficiente de Correlação Linear entre Dois Conjuntos de Dados
+- [ ] status [dom:: 2] [peso:: 2]
+
+**A ideia em uma frase:** o coeficiente de Pearson diz se duas variáveis <mark style="background:#fff88f">andam juntas em linha reta</mark>, em que sentido e com que força.
+
+O **coeficiente de correlação de Pearson (r)** mede a força e o sentido da relação **linear** entre duas variáveis X e Y: **r = Cov(X,Y) / (σ_X × σ_Y)** — a covariância entre as duas, dividida pelo produto dos desvios padrão de cada uma. Sempre entre <mark style="background:#fff88f">-1 e +1</mark>.
+
+| Valor de r | Interpretação |
+| --- | --- |
+| r = 1 | correlação linear positiva perfeita |
+| 0 < r < 1 | correlação positiva (X e Y crescem juntos) |
+| r = 0 | sem correlação **linear** (não descarta relação não linear, ex.: parábola) |
+| -1 < r < 0 | correlação negativa (um cresce, o outro cai) |
+| r = -1 | correlação linear negativa perfeita |
+
+**Propriedades:** somar/subtrair uma constante de X ou Y **não muda** r (desloca a nuvem de pontos, não a forma dela). Multiplicar X ou Y por uma constante positiva **não muda** r; por uma constante **negativa**, r **inverte o sinal** (a força continua a mesma, só o sentido troca).
+
+**As fórmulas para a conta**
+
+- **Fórmula computacional de Pearson (prática para prova):**
+
+$$r = \frac{n\sum X_i Y_i - \left(\sum X_i\right)\left(\sum Y_i\right)}{\sqrt{\left[n\sum X_i^2 - \left(\sum X_i\right)^2\right]\left[n\sum Y_i^2 - \left(\sum Y_i\right)^2\right]}}$$
+
+**Complementos do curso RFB e recalibração FGV — Correlação Linear** *(Estratégia RFB · Estatística, PDF 15 — Correlação e Regressão Linear Simples, p. 3–40)*
+
+- **Invariância afim e sinal** *(p. 35–37)*: se $Y = aX + b$ com $a > 0$, então <mark>$r(X, Y) = +1$</mark> (e se $a < 0$, $r(X, Y) = -1$); somar constante não altera $r$ e multiplicar por constante positiva não altera $r$ (CGE-SP 2025).
+- **Cálculo via momentos populacionais** *(p. 36–40)*: $\text{Cov}(X, Y) = E[XY] - E[X]E[Y]$ e $\rho_{XY} = \frac{\text{Cov}(X, Y)}{\sqrt{\text{Var}(X)\,\text{Var}(Y)}}$ (STN 2024; SEFAZ-MG 2023; TRT-13 PB 2022).
+
+**Correlação parcial e autocorrelação**
+
+- **Correlação Parcial ($r_{XY,Z}$):** mede a relação linear direta entre $X$ e $Y$ **controlando (removendo) o efeito** de uma terceira variável confundidora $Z$:
+
+$$r_{XY,Z} = \frac{r_{XY} - r_{XZ} \cdot r_{YZ}}{\sqrt{(1 - r_{XZ}^2)(1 - r_{YZ}^2)}}$$
+
+- **Autocorrelação (correlação serial):** mede a correlação de uma mesma variável $X$ consigo mesma ao longo do tempo ou do espaço. Em regressão, autocorrelação nos resíduos viola o pressuposto de independência dos erros (comum em séries temporais).
+
+> [!example] 📊 Figura: diagramas de dispersão e padrões do coeficiente de Pearson ($r$)
+> Figura ilustrativa (sem lastro). Destaque para o 4º quadro: relação quadrática forte (parábola) com $r = 0$ — $r = 0$ significa ausência de relação **linear**, nunca independência.
+> ![[Grafico - correlacao dispersao.svg]]
+
+> [!warning]- Lupa: correlação alta não prova causalidade (efeito de $Z$)
+> Se $r_{XY}$ muda bastante quando calculamos $r_{XY,Z}$, a relação inicial entre $X$ e $Y$ estava distorcida pela variável $Z$ (relação espúria ou confundida).
+
+> [!question]- Cobrado em prova (FGV, 5 questões do PDF Est. 15 — Correlação Linear)
+> - **CGE-SP 2025** ($Y = 2X + 3 \implies r = 1$, gab. D, p. 35) · **STN 2024** ($\rho$ via $E[XY] - E[X]E[Y]$, gab. B, p. 36) · **Câmara dos Deputados 2023** (propriedades do coeficiente de correlação linear, gab. D, p. 37) · **SEFAZ-MG 2023** (tabela de probabilidade conjunta e $\rho$, gab. A, p. 38) · **TRT-13 PB 2022** ($\rho$ via $E[X], E[Y], \text{Var}(X), \text{Var}(Y)$, gab. A, p. 40).
+
+*Fonte: Estratégia Concursos, "Resumo sobre Correlação Linear e Regressão" (ISS-BH).*
+
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/870?indice=1&materia=982)
+
+### Coeficiente de Correlação Ordinal de Spearman
+- [ ] status [dom:: 2] [peso:: 2]
+
+**A ideia em uma frase:** Spearman compara a <mark style="background:#fff88f">posição de cada par no ranking</mark>, e não o valor bruto; por isso serve para dados ordinais e resiste a *outliers*.
+
+Medida **não paramétrica** de associação entre duas variáveis baseada nos **postos (rankings)** atribuídos às observações, em vez dos valores brutos. Varia de **$-1$ a $+1$**, como Pearson, mas avalia qualquer relação **monótona** (crescente ou decrescente), mesmo que **não linear**.
+
+- **Fórmula (sem empates nos postos):**
+  $$r_s = 1 - \frac{6 \sum_{i=1}^n d_i^2}{n(n^2 - 1)}$$
+  onde $d_i = \text{posto}(x_i) - \text{posto}(y_i)$ é a diferença entre os postos de cada par e $n$ é o número de pares observados.
+
+| Critério | Pearson ($r$) | Spearman ($r_s$) |
+| --- | --- | --- |
+| **Tipo de relação** | Apenas **linear** | Qualquer relação **monótona** (linear ou curva crescente/decrescente) |
+| **Escala de dados** | Quantitativa (intervalar/razão) | **Ordinal** (rankings) ou quantitativa convertida em postos |
+| **Sensibilidade a *outliers*** | **Alta** (muito afetado por extremos) | **Baixa** (robusto, pois usa apenas a ordem) |
+| **Pressuposto de normalidade** | Exigido nos testes paramétricos | **Não** exige normalidade (não paramétrico) |
+
+> [!tip]- Foco FCC (SEFAZ-RS): quando escolher Spearman em vez de Pearson
+> Se o enunciado trouxer **ranking de auditores/contribuintes**, escala **ordinal** (baixo/médio/alto), presença de ***outliers* fortes** ou uma curva sempre crescente (ex.: exponencial) sem linearidade, a resposta da banca é **Spearman** (e não Pearson). Na prática, $r_s$ nada mais é do que o próprio Pearson aplicado aos postos.
+
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/1969?indice=1&materia=982)
+
+### Regressão Linear Simples
+- [ ] status [dom:: 2] [peso:: 14.0] [prova:: 4]
+
+**A ideia em uma frase:** a regressão simples <mark style="background:#fff88f">ajusta uma reta aos pontos</mark> para estimar quanto Y muda quando X muda; o R² diz quanto dessa variação a reta explica.
+
+**1. A reta e os coeficientes**
+
+A regressão linear simples estima **como Y varia em função de X**, <mark class="prova" style="background:rgba(0,170,170,0.28)">ajustando uma reta: **Yᵢ = α + β·Xᵢ + εᵢ**</mark>, onde α é o coeficiente **linear** (intercepto, valor de Y quando X=0), β é o coeficiente **angular** (quanto Y varia para cada unidade de X) e εᵢ é o erro/resíduo de cada ponto em relação à reta.
+
+**Método dos mínimos quadrados** — a reta "que melhor ajusta" é a que **minimiza a soma dos quadrados dos resíduos** (as distâncias verticais entre os pontos observados e a reta). Fórmulas dos coeficientes:
+- β (angular) = Cov(X,Y) / Var(X) — covariância de X e Y dividida pela variância de X (repare a semelhança com o r de Pearson: aqui a razão não é normalizada pelos dois desvios padrão, só pelo de X).
+- α (linear) = ȳ − β·x̄ — a reta sempre passa pelo ponto (x̄, ȳ), a média das duas variáveis.
+
+**2. A qualidade do ajuste**
+
+**Coeficiente de determinação (R²)** — mede **<mark class="prova" style="background:rgba(0,170,170,0.28)">quanto da variação de Y o modelo explica</mark>**, de 0 a 1 (ou 0% a 100%): **R² = SQM/SQT**, soma dos quadrados do modelo dividida pela soma dos quadrados totais (SQT = SQM + SQR, sendo SQR a soma dos quadrados dos resíduos — o que o modelo **não** explica). R² = 1 → ajuste perfeito, todos os pontos na reta; R² = 0 → o modelo não explica nada da variação de Y. Numa regressão **simples** (uma só variável X), R² = r² (o quadrado do coeficiente de correlação de Pearson).
+
+**3. Variância dos erros, reta pela origem e máxima verossimilhança**
+
+- **Variância dos erros e dos estimadores (MQO):**
+
+$$s^2 = \hat{\sigma}^2 = QMR = \frac{SQR}{n - 2} = \frac{\sum (Y_i - \hat{Y}_i)^2}{n - 2}$$
+
+$$\text{Var}(\hat{\beta}) = \frac{\sigma^2}{\sum (X_i - \bar{X})^2}, \qquad \text{Var}(\hat{\alpha}) = \sigma^2 \left(\frac{1}{n} + \frac{\bar{X}^2}{\sum (X_i - \bar{X})^2}\right)$$
+
+  - O **erro padrão da estimativa** (muito cobrado em interpretação de saída de regressão) é $s_e = \sqrt{QMR} = \sqrt{\frac{SQR}{n-2}}$.
+- **Reta passando pela origem ($\alpha = 0 \implies Y_i = \beta X_i + \varepsilon_i$):**
+
+$$b = \frac{\sum X_i Y_i}{\sum X_i^2}$$
+
+  - **Pegadinha:** no modelo sem intercepto, **não há garantia** de que $\sum e_i = 0$ (diferente do modelo com intercepto $\hat{\alpha}$, em que $\sum e_i = 0$ sempre vale).
+- **Estimativa por Máxima Verossimilhança (EMV):** assumindo $\varepsilon_i \stackrel{\text{iid}}{\sim} N(0, \sigma^2)$, os estimadores $\hat{a}$ e $\hat{b}$ da EMV **coincidem** com os do MQO, mas o estimador da variância dos erros difere no denominador:
+
+$$\hat{\sigma}^2_{\text{EMV}} = \frac{\sum (Y_i - \hat{Y}_i)^2}{n} = \frac{SQR}{n} \quad (\text{viesado, ao contrário do } \frac{SQR}{n-2} \text{ do MQO})$$
+
+> [!tip]- Lupa: β não é o mesmo r — cuidado ao trocar as fórmulas
+> **A ideia em uma frase:** r (correlação) é **simétrico** entre X e Y e sempre fica entre -1 e 1; β (coeficiente angular da regressão) **não é simétrico** (depende de qual variável é X e qual é Y) e pode assumir qualquer valor.
+>
+> **O erro clássico:** usar a fórmula de β (Cov/Var(X)) achando que é r, ou vice-versa — r divide pelos dois desvios padrão (σ_X e σ_Y), β divide só pela variância de X. Também é comum trocar o sinal: se r é negativo, β também é negativo (mesmo sinal sempre, mas magnitudes diferentes).
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q32 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Coeficiente de determinação; a certa é "(D) 0,57."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q36 (gab. A · oficial, definitivo)
+> **Trecho usado:** "Coeficiente de determinação (R²) — mede quanto da variação de Y o modelo explica, de 0 a 1 (ou 0% a 100%): R² = SQM/SQT,…"
+> **Como cobrou:** Regressão Linear Simples — mínimos quadrados — Errar o denominador $n\sum x^2 - (\sum x)^2$ ou esquecer de calcular o intercepto $a = \bar{y} - b\bar{x}$; a certa é "(A) y = 45 + 2,5x."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q36]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q19 (gab. D · preliminar)
+> **Trecho usado:** "mede quanto da variação de Y o modelo explica"
+> **Como cobrou:** interpretação de modelo — regressão com R² = 0,92 e erro padrão de R$ 10.000,00; o gabarito é "(D) Como as vendas declaradas estão dentro de dois erros padrão da estimativa, o auditor deve aceitar o valor sem realizar testes adicionais" (por eliminação); (B) chama de outlier um resíduo de 1 erro padrão, (C) inverte X e Y, (E) erra o r (≈ 0,96)
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q19]]
+
+> [!warning]- Gabarito × nota
+> **Gabarito:** (D), preliminar, FCC 2026 · SEFAZ-CE (Gerais) · Q19.
+> **Nota:** define R² como "quanto da variação de Y o modelo explica"; não autoriza concluir que o auditor pode aceitar o valor "sem realizar testes adicionais".
+> **Pendência:** conferir se o gabarito definitivo mantém a D · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q19]]
+
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q19 (gab. A · preliminar)
+> **Trecho usado:** "A regressão linear simples estima como Y varia em função de X, ajustando uma reta: Yᵢ = α + β·Xᵢ + εᵢ"
+> **Como cobrou:** cálculo — os pares (2, 40), (4, 52), (6, 64), (8, 76) e (10, 88) seguem y = 6x + 28: a certa é "(A) V, V, F, V" (tendência linear crescente; +12 mil a cada 2 ações; correlação positiva, não negativa).
+> **Lastro:** PDF p. 10 · Q19
+
+*Fonte: Estratégia Concursos, "Resumo sobre Correlação Linear e Regressão" (ISS-BH) — tópico "Regressão" do VINTEUM (14,0%, o maior peso individual da matéria) não tinha conteúdo no cofre até agora.*
+
+#### Tabela ANOVA da Regressão e R² Ajustado
+
+Partição da variabilidade total: $SQT = SQM + SQR$.
+
+| Fonte de Variação | GL | Soma dos Quadrados | Quadrado Médio | Estatística $F$ |
+|---|---|---|---|---|
+| Modelo (Regressão) | $1$ | $SQM = \sum (\hat{Y}_i - \bar{Y})^2$ | $QMM = \frac{SQM}{1}$ | $F^* = \frac{QMM}{QMR} \sim F_{1,\, n-2}$ |
+| Resíduos (Erro) | $n - 2$ | $SQR = \sum (Y_i - \hat{Y}_i)^2$ | $QMR = \frac{SQR}{n - 2}$ | — |
+| Total | $n - 1$ | $SQT = \sum (Y_i - \bar{Y})^2$ | $QMT = \frac{SQT}{n - 1}$ | — |
+
+- **Teste $F$ da regressão:** testa $H_0: \beta = 0$ contra $H_1: \beta \ne 0$. Se $F^* > F_{\text{crítico}}(1,\, n-2)$, rejeita-se $H_0$ (há relação linear significativa). Na regressão simples, $F^* = t^2$ do teste para $\beta$.
+- **Coeficiente de Determinação Ajustado ($R^2_{\text{aj}}$):** ajusta $R^2$ pelos graus de liberdade:
+
+$$R^2_{\text{aj}} = 1 - \frac{SQR/(n - 2)}{SQT/(n - 1)} = 1 - \frac{QMR}{QMT} = 1 - \frac{n - 1}{n - 2}(1 - R^2)$$
+
+> [!warning]- Lupa: por que usar $R^2_{\text{aj}}$ em regressão múltipla?
+> O $R^2$ comum **nunca diminui** quando se adicionam novas variáveis explicativas ao modelo (mesmo variáveis irrelevantes). O $R^2_{\text{aj}}$ penaliza a inclusão de regressores que não reduzem suficientemente o $QMR$, sendo a métrica correta para comparar modelos com quantidades diferentes de variáveis.
+
+#### Análise de Resíduos e Diagnóstico dos Pressupostos
+
+Os resíduos $e_i = y_i - \hat{y}_i$ servem para diagnosticar as 4 suposições do modelo linear clássico:
+
+| Pressuposto | O que é esperado no gráfico | Sinal de violação e correção |
+|---|---|---|
+| **Linearidade** | Resíduos $e_i \times X_i$ (ou $\hat{y}_i$) dispersos aleatoriamente em torno de $0$ | Padrão **curvilíneo / parabólico** $\implies$ falta termo quadrático ($X^2$) ou transformação |
+| **Independência** | Resíduos $\times$ tempo/ordem sem tendência | Padrão oscilatório ou persistência de sinais $\implies$ **autocorrelação** (comum em séries temporais) |
+| **Normalidade** | Pontos alinhados na diagonal do gráfico **Q-Q** (ou P-P) normal | Desvios sistemáticos da diagonal (caudas pesadas/assimetria); ~95% dos resíduos padronizados $d_i = e_i/\sqrt{\hat{\sigma}^2}$ devem estar em $(-2, +2)$ |
+| **Homocedasticidade** | Faixa horizontal (retangular) de dispersão constante | Formato **triangular / funil** $\implies$ **heterocedasticidade**; corrigir via **Mínimos Quadrados Ponderados** ou transformações ($\ln(y)$, $1/y$) |
+
+> [!example] 📊 Figura: reta de MQO, resíduos ($e_i$) e diagnóstico visual dos 4 pressupostos
+> Figura ilustrativa (sem lastro). À esquerda: a reta sempre passa por $(\bar{X}, \bar{Y})$ e minimiza $\sum e_i^2$. À direita: compare o gráfico ideal (faixa horizontal) com as três violações clássicas cobradas em prova.
+> ![[Grafico - regressao mqo e residuos.svg]]
+
+> [!tip]- Foco FCC (SEFAZ-RS): leitura rápida de saídas de regressão em auditoria fiscal
+> Em provas fiscais recentes da FCC (como SEFAZ-CE 2026), a banca entrega os números prontos ($R^2$, $s_e$, $\hat{\alpha}$, $\hat{\beta}$) e cobra interpretação:
+> - **Não inverta $X$ e $Y$:** $\hat{\beta}$ mede a variação média de **$Y$** para cada $+1$ unidade de **$X$** (não o contrário).
+> - **Sinal de $r$:** na regressão simples, $r = \pm\sqrt{R^2}$ — o sinal de $r$ é **sempre o mesmo sinal de $\hat{\beta}$**.
+> - **Erro padrão da estimativa ($s_e = \sqrt{QMR}$):** mede o desvio típico dos resíduos em torno da reta; resíduos dentro de $\pm 2 s_e$ são esperados (~95% sob normalidade), enquanto desvios além de $\pm 2 s_e$ ou $\pm 3 s_e$ sinalizam *outliers* / indícios para malha fiscal.
+
+> [!tip]- Ponte com o cofre
+> A estatística $F = QMM/QMR$ da tabela ANOVA usa diretamente a distribuição F, em [[#Distribuições Contínuas]].
+
+
+**Complementos do curso RFB e recalibração FGV — Regressão Linear Simples e ANOVA** *(Estratégia RFB · Estatística, PDF 15 — Correlação e Regressão Linear Simples, p. 41–105)*
+
+- **Propriedades algébricas dos resíduos no MQO com intercepto** *(p. 64–72)*: <mark>$\sum e_i = 0$</mark>, $\sum X_i e_i = 0$, $\sum \hat{Y}_i e_i = 0$ e $\bar{\hat{Y}} = \bar{Y}$ (a reta ajustada passa obrigatoriamente por $(\bar{X}, \bar{Y})$).
+- **Relação entre $r$, $\hat{\beta}$ e $R^2$ (padrão AFRFB/ATRFB 2023)** *(p. 66–68, 100–105)*: na regressão simples, $\hat{\beta} = r \cdot \frac{s_Y}{s_X}$ e <mark>$R^2 = r^2 = \frac{SQM}{SQT} = 1 - \frac{SQR}{SQT}$</mark>. Em **AFRFB 2023 Q32** ([[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]]), dado $r$ ou as somas de quadrados, calcula-se diretamente $R^2 = 0{,}57$; em **ATRFB 2023** (p. 67), $r = 0{,}9 \implies R^2 = 0{,}81 > 60\%$ (e o intercepto $a = 3{,}4$ não mede associação positiva — quem mede é o sinal de $b$).
+- **Consistência entre MQO e EMV** *(p. 60–61)*: sob $\varepsilon_i \stackrel{\text{iid}}{\sim} N(0, \sigma^2)$, os estimadores de $\alpha$ e $\beta$ por EMV coincidem com MQO, mas $\hat{\sigma}^2_{\text{EMV}} = \frac{SQR}{n}$ é viesado, enquanto $QMR = \frac{SQR}{n-2}$ é não viesado (TJ-MS 2024).
+
+> [!tip]- Lupa FGV: fechando Q32/AFRFB 2023 e pegadinhas clássicas de Regressão Simples
+> **A ideia em uma frase:** na FGV, quase toda questão de regressão simples gira em torno de três identidades: $\hat{\beta} = r \cdot \frac{s_Y}{s_X}$, $\hat{\alpha} = \bar{Y} - \hat{\beta}\bar{X}$ e $R^2 = r^2 = \frac{SQM}{SQT}$.
+>
+> **O passo a passo:**
+> 1. **Achar $\text{Cov}(X, Y)$ a partir de $r$ (CGE-SC 2023, p. 65–66):** $\text{Cov}(X, Y) = r \cdot s_X \cdot s_Y$; depois $\hat{\beta} = \frac{\text{Cov}(X, Y)}{s_X^2}$ e $\hat{\alpha} = \bar{Y} - \hat{\beta}\bar{X}$.
+> 2. **Achar $R^2$ na ANOVA (TJ-AP 2024, AFRFB 2023 Q32):** $SQT = SQM + SQR \implies R^2 = \frac{SQM}{SQT} = 1 - \frac{SQR}{SQT}$.
+> 3. **Checar sinal de $r$:** $r = \pm \sqrt{R^2}$, sempre com o **mesmo sinal de $\hat{\beta}$**.
+>
+> **O erro clássico:** confundir o intercepto $\hat{\alpha}$ com inclinação $\hat{\beta}$ (ATRFB 2023), esquecer de elevar $r$ ao quadrado para obter $R^2$, ou dividir $\text{Cov}(X,Y)$ por $s_Y^2$ em vez de $s_X^2$.
+
+> [!question]- Cobrado em prova (FGV, 23 questões do PDF Est. 15 — Regressão Linear Simples e ANOVA)
+> - **Regressão Linear Simples (16):** TJ-MS 2024 (EMV na regressão simples, gab. E, p. 61) · TJ-AP 2024 (cilindrada × potência, gab. C, p. 62) · TJ-AP 2024 (propriedades MQO/resíduos, gab. A, p. 64) · BANESTES 2023 (interpretação RLS, gab. E, p. 65) · **CGE-SC 2023** ($a=10, b=1$ via $r, s_X, s_Y$, gab. D, p. 65) · **ATRFB 2023** ($r=0{,}9 \implies R^2=81\%$, intercepto × inclinação, gab. B, p. 66) · **AFRFB 2023 (Q32)** (coeficiente de determinação $R^2 = 0{,}57$, gab. D, p. 68) · **TCE-ES 2022** ($n=30$, RLS, gab. C, p. 68) · EPE 2022 (RLS, gab. B, p. 70) · ALE-RO 2018 (estimativas MQO, gab. D, p. 71) · ALE-RO 2018 (propriedades dos resíduos, gab. E, p. 72) · MP-BA 2017 (projeção linear, gab. C, p. 74) · DPE-RJ 2014 (equação de regressão, gab. B, p. 75) · Senado 2011 (modelo linear 1ª ordem, gab. B, p. 77) · **SEFAZ-RJ 2011** (cálculo reta MQO, gab. C, p. 77) · Senado 2008 (diagrama de dispersão e reta, gab. B, p. 79).
+> - **Análise de Variância da Regressão e $R^2$ (7):** TJ-AP 2024 ($SQT, SQM, SQR$, gab. B, p. 100) · EPE 2022 (propriedades de $R^2$, gab. E, p. 101) · MP-SC 2022 (regressão e $R^2$, gab. C, p. 102) · FUNSAÚDE-CE 2021 (afirmativas sobre $R^2$, gab. D, p. 102) · IBGE 2017 (ANOVA da regressão, gab. A, p. 103) · Pref. Recife 2014 ($r \implies R^2$, gab. D, p. 104) · **SEAD-AP 2010** (ajuste RLS e $R^2$, gab. E, p. 105).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q35 (gab. B · oficial)
+> **Trecho usado:** "$R^2 = r^2 = \frac{SQM}{SQT} = 1 - \frac{SQR}{SQT}$"
+> **Como cobrou:** troca de termo — R² = 0,9² = 81% (> 60%); inversão de notação Y = αX + β + e faz a = 3,4 ser inclinação, não intercepto
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q35]]
+
+> [!tip]- Lupa de prova: Notação invertida na reta de regressão (FGV)
+> **O padrão:** a FGV cobrou o coeficiente de determinação nas duas provas da RFB de 2023 (AFRFB Q32 e ATRFB Q35). A notação invertida da reta só apareceu na ATRFB (padrão de 1 prova, não confirmado).
+> **A armadilha:** A banca escreveu `Y = αX + β + e` (invertendo o usual `α + βX`) e chamou `a = 3,4` de 'intercepto' na afirmativa III.
+> **Como resolver:** Olhe sempre qual coeficiente multiplica `X` na equação do enunciado (esse é a inclinação); o termo isolado é o intercepto.
+
+### Regressão Linear Múltipla, Variáveis Dummy e Regressão Logística
+- [ ] status [dom:: 0] [peso:: 2]
+
+*Fonte: Estratégia RFB · Estatística, PDF 16 — Regressão Linear Múltipla e Regressão Logística (p. 3–75).*
+
+- **Regressão Linear Múltipla (RLM)** *(p. 3–29)*: modela $Y$ em função de $k$ variáveis explicativas ($p = k + 1$ parâmetros contando o intercepto):
+
+$$Y_i = \beta_0 + \beta_1 X_{1i} + \beta_2 X_{2i} + \dots + \beta_k X_{ki} + \varepsilon_i$$
+
+  - **Interpretação *ceteris paribus*:** $\beta_j$ mede a variação média de $Y$ para $+1$ unidade em $X_j$, **mantendo todas as demais explicativas constantes**.
+  - **Graus de liberdade e variância dos resíduos** *(p. 14–16)*: $GL_{\text{modelo}} = k$, $GL_{\text{resíduo}} = n - k - 1$ (ou $n - p$), $GL_{\text{total}} = n - 1$; $QMR = \frac{SQR}{n - k - 1}$ é estimador não viesado de $\sigma^2$, enquanto $\hat{\sigma}^2_{\text{EMV}} = \frac{SQR}{n}$ é viesado.
+  - **Coeficiente de Determinação Ajustado ($R^2_{\text{aj}}$):** penaliza a inclusão de variáveis irrelevantes:
+
+$$R^2_{\text{aj}} = 1 - \frac{SQR/(n - k - 1)}{SQT/(n - 1)} = 1 - \frac{n - 1}{n - k - 1}(1 - R^2)$$
+
+  - **Teste $F$ global × Teste $t$ individual** *(p. 21–25)*: o **Teste $F$** testa a significância **conjunta** ($H_0: \beta_1 = \beta_2 = \dots = \beta_k = 0$) com $F \sim F_{k,\, n-k-1}$; o **Teste $t$** testa a significância **individual** de cada $\beta_j$ ($H_0: \beta_j = 0$) com $t \sim t_{n-k-1}$ (TJ-AP 2024).
+  - **Multicolinearidade** *(p. 4–6, 24, 52)*: alta correlação linear entre variáveis explicativas ($X_i$ e $X_j$). **Não** causa viés nos estimadores de MQO, mas **infla as variâncias e erros padrão** dos coeficientes $\hat{\beta}_j$, tornando testes $t$ individualmente não significativos mesmo com $R^2$ alto e Teste $F$ significativo (BANESTES 2023). ⚠️ Se houver multicolinearidade **perfeita**, a matriz $(X'X)$ torna-se singular (não invertível) e o MQO não tem solução única.
+
+- **Variáveis Binárias (Dummy) e Armadilha das Dummies** *(p. 30–41)*:
+  - Variável **dummy** assume valores $0$ (categoria de referência/base) ou $1$ (presença do atributo qualitativo), evitando ponderação numérica arbitrária de categorias.
+  - <mark>**Regra $m - 1$ (armadilha da variável dummy)**</mark> *(p. 36–37)*: se um atributo qualitativo possui **$m$ categorias** e o modelo tem **intercepto $\beta_0$**, incluem-se no máximo **$m - 1$ variáveis dummy**. Incluir todas as $m$ dummies junto com o intercepto gera **multicolinearidade perfeita** ($\sum_{j=1}^m D_j = 1$). A categoria omitida é a **categoria de referência**, absorvida no intercepto $\beta_0$.
+  - **Dummy aditiva** ($\beta_0 + \delta D_i + \beta_1 X_i$): desloca o **intercepto** (retas paralelas). **Dummy interativa** ($\gamma D_i X_i$): altera a **inclinação** (coeficiente angular) entre os grupos.
+
+- **Problema da Especificação e Elasticidade Log-Log** *(p. 42–48)*: escolha da forma funcional adequada entre $Y$ e $X$.
+
+| Modelo | Equação | Interpretação de $\beta$ |
+|---|---|---|
+| **Linear (Lin-Lin)** | $Y = \alpha + \beta X$ | $\Delta Y = \beta\,\Delta X$ (variação absoluta em $Y$ por $+1$ unidade de $X$) |
+| **Log-Log (Potência)** | $\ln Y = \alpha + \beta \ln X$ (de $Y = e^\alpha X^\beta$) | <mark>**Elasticidade constante**</mark>: $+1\%$ em $X \implies +\beta\%$ em $Y$ |
+| **Log-Lin (Exponencial)** | $\ln Y = \alpha + \beta X$ | Taxa de crescimento relativa: $+1$ unidade em $X \implies \approx (100\beta)\%$ em $Y$ |
+| **Lin-Log** | $Y = \alpha + \beta \ln X$ | $+1\%$ em $X \implies \Delta Y \approx \beta / 100$ unidades |
+
+- **Transformação de Box-Cox** *(p. 49–55)*: família de transformações de potência aplicada à variável resposta $Y > 0$ para corrigir **heterocedasticidade**, **não normalidade** e **linearizar** relações não lineares:
+
+$$Y^{(\lambda)} = \begin{cases} \dfrac{Y^\lambda - 1}{\lambda}, & \text{se } \lambda \ne 0 \\ \ln(Y), & \text{se } \lambda = 0 \end{cases}$$
+
+  - Casos particulares cobrados: $\lambda = 1$ (sem transformação, linear), $\lambda = 0{,}5$ (raiz quadrada), <mark>$\lambda = 0$ (logaritmo natural $\ln Y$)</mark>, $\lambda = -1$ (inverso $1/Y$) (IBGE 2017, p. 50).
+
+- **Regressão Logística** *(p. 55–75)*: usada quando a variável dependente $Y$ é **qualitativa binária** ($Y \in \{0, 1\}$, ex.: inadimplência, fraude fiscal, doença), modelando a probabilidade de sucesso $p = P(Y = 1 \mid X) \in (0, 1)$.
+  - **Função logística (sigmoide):** garante previsão sempre entre $0$ e $1$:
+
+$$p(X) = \frac{1}{1 + e^{-Z}} = \frac{e^Z}{1 + e^Z}, \qquad Z = \beta_0 + \beta_1 X_1 + \dots + \beta_k X_k$$
+
+  - **Chance (*Odds*):** razão entre a probabilidade de ocorrência e a de não ocorrência:
+
+$$\text{Odds} = c = \frac{p}{1 - p} = e^Z \iff p = \frac{c}{1 + c}$$
+
+  - **Logito (*Logit*):** logaritmo natural da chance — é a transformação que **lineariza** o modelo nos parâmetros:
+
+$$\text{logit}(p) = \ln\!\left(\frac{p}{1 - p}\right) = \beta_0 + \beta_1 X_1 + \dots + \beta_k X_k$$
+
+  - **Razão de Chances (*Odds Ratio*, $OR$):** aumento de $+1$ unidade em $X_j$ (mantendo demais constantes) **multiplica a chance** por <mark>$OR_j = e^{\beta_j}$</mark> (se $\beta_j > 0 \implies OR > 1$, aumenta a chance; se $\beta_j < 0 \implies OR < 1$, reduz a chance; se $\beta_j = 0 \implies OR = 1$, sem efeito).
+  - **Estimação:** feita por <mark>**Máxima Verossimilhança (EMV)**</mark> — **não** por MQO (pois os erros são binomiais/heterocedásticos e o modelo linear direto poderia prever $p < 0$ ou $p > 1$).
+
+> [!tip]- Lupa FGV: armadilha das dummies, Box-Cox e Logit/Odds Ratio
+> **A ideia em uma frase:** em RLM e Logística, a FGV testa quatro pontos secos — $m-1$ dummies, efeito da multicolinearidade, $\lambda = 0$ no Box-Cox ($\ln Y$) e a conversão entre probabilidade $p$, chance $c = \frac{p}{1-p}$ e $OR = e^{\beta}$.
+>
+> **O passo a passo:**
+> 1. **Dummies (TJ-MS 2024):** $3$ tratamentos + intercepto $\implies 3 - 1 = 2$ dummies; nunca $3$.
+> 2. **Box-Cox (IBGE 2017):** perguntou $\lambda = 0$? É **$\ln(Y)$**; perguntou para que serve? Corrigir **heterocedasticidade** e **falta de normalidade** (e linearizar).
+> 3. **Logística (TJDFT 2022, CGE-SC 2023, TJ-AP 2024):** $c = \frac{p}{1-p} \implies p = \frac{c}{1+c}$; o coeficiente $\beta_j$ atua linearmente sobre o **logito** $\ln(c)$ e multiplicativamente ($e^{\beta_j}$) sobre a **chance** $c$; estimação por **EMV**.
+>
+> **O erro clássico:** achar que multicolinearidade torna o MQO **viesado** (não torna — só infla a variância dos estimadores), usar $m$ dummies com intercepto, ou dizer que a regressão logística é estimada por MQO.
+
+> [!info]- Ponte
+> Liga-se a [[P2 - Estatística Aplicada#Correlação e regressão]], [[#Estimação Pontual: Propriedades e Métodos]] (EMV e propriedades dos estimadores), [[#Análise de Variância (ANOVA — 1 Fator)]] (teste $F$ global) e [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]].
+
+> [!question]- Cobrado em prova (FGV, 12 questões do PDF Est. 16 — Regressão Múltipla, Box-Cox e Logística)
+> - **Regressão Linear Múltipla e Dummies (8):** TJ-AP 2024 (Teste $F$ para significância conjunta de parâmetros, gab. D, p. 21) · TJ-MS 2024 (RLM: interpretação de parâmetros/ajuste, gab. D, p. 22) · TJ-MS 2024 (três tratamentos / variáveis dummy $m-1$, gab. A, p. 23) · BANESTES 2023 (pressupostos e multicolinearidade na RLM, gab. B, p. 24) · BANESTES 2023 (termo de erro na RLM, gab. E, p. 25) · MP-BA 2017 (RLM pós-estimação, gab. E, p. 25) · IBGE 2016 (RLM por MQO, gab. E, p. 27) · SEDUC-AM 2014 ($SQT, SQM, SQR$ em RLM, gab. D, p. 29).
+> - **Transformação de Box-Cox (1):** IBGE 2017 (forma funcional / transformação Box-Cox com $\lambda = 0 \implies \ln$, gab. C, p. 50).
+> - **Regressão Logística (3):** TJ-AP 2024 (probabilidade em estudo de RH / regressão logística, gab. E, p. 73) · **CGE-SC 2023** (modelo estimado com dummy/logística, gab. B, p. 74) · TJDFT 2022 (definição de chance $c = p/(1-p)$ e logito, gab. A, p. 75).
+
+### Análise Bidimensional: Outros Temas
+- [ ] status [dom:: 2] [peso:: 2]
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/5956?indice=1&materia=982)
+        
+## Séries Temporais
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+*Fonte: Estratégia RFB · Estatística, PDF 17 — Séries Temporais (p. 3–109).*
+
+- **Modelo Clássico de Decomposição** *(p. 6–16)*: uma série temporal $Z_t$ combina 4 componentes: **Tendência ($T_t$)** (movimento de longo prazo), **Ciclo ($C_t$)** (oscilações plurianuais de médio/longo prazo sem período fixo), **Sazonalidade ($S_t$)** (flutuações periódicas regulares de curto prazo, ex.: meses/trimestres) e **Componente Irregular / Ruído ($a_t$)**.
+  - **Modelo Aditivo:** $Z_t = T_t + C_t + S_t + a_t$ — adequado quando a amplitude sazonal é **constante** ao longo do tempo.
+  - **Modelo Multiplicativo:** $Z_t = T_t \cdot C_t \cdot S_t \cdot a_t$ — adequado quando a amplitude sazonal cresce/decresce **proporcionalmente ao nível** da série (linearizável via $\ln Z_t$) (IBGE 2016).
+- **Tendência e Suavização** *(p. 17–38)*:
+  - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Médias Móveis (MM):** substituem cada observação pela média de uma janela de $k$ períodos</mark> (reduzem ruído e eliminam sazonalidade de período $k$; perdem observações nas extremidades; **ATRFB 2023**, **TCU 2021**).
+  - **Suavização Exponencial Simples (SES):** pondera observações com pesos que decaem exponencialmente no passado:
+
+$$\hat{Z}_{t+1} = \alpha Z_t + (1 - \alpha)\hat{Z}_t, \qquad 0 < \alpha < 1$$
+
+    - Quanto maior $\alpha$ (próximo de $1$), maior o peso do dado mais recente (reage rápido a mudanças); quanto menor $\alpha$ (próximo de $0$), maior a suavização. Extensões: **Holt** (adiciona tendência) e **Holt-Winters** (adiciona tendência + sazonalidade).
+- **Operadores de Defasagem ($B$) e Diferença ($\Delta$)** *(p. 39–41)*:
+  - **Retardo/Defasagem ($B$ ou $L$):** $B Z_t = Z_{t-1}$ e $B^k Z_t = Z_{t-k}$.
+  - **Diferença ($\Delta = 1 - B$):** $\Delta Z_t = Z_t - Z_{t-1}$. A 1ª diferença remove tendência linear; $\Delta^d = (1-B)^d$ remove tendência polinomial de grau $d$; a diferença sazonal $\Delta_s = 1 - B^s$ remove sazonalidade de período $s$.
+- **Estacionariedade (Fraca / de 2ª Ordem) e Ruído Branco** *(p. 42–47)*:
+  - Uma série $Z_t$ é **fracamente estacionária** se satisfaz simultaneamente: (1) <mark>$E[Z_t] = \mu$ constante</mark>, (2) <mark>$\text{Var}(Z_t) = \sigma^2 < \infty$ constante</mark>, e (3) <mark>$\text{Cov}(Z_t, Z_{t+k}) = \gamma_k$ depende apenas da defasagem $k$</mark> (e não do tempo $t$).
+  - **Ruído Branco ($\varepsilon_t$):** $E[\varepsilon_t] = 0$, $\text{Var}(\varepsilon_t) = \sigma^2$ constante e $\gamma_k = 0$ para todo $k \ne 0$ (sem autocorrelação).
+  - **Passeio Aleatório (*Random Walk*, $Z_t = Z_{t-1} + \varepsilon_t$):** **não estacionário** ($\text{Var}(Z_t) = t\sigma^2$ cresce com o tempo; possui raiz unitária), mas sua 1ª diferença $\Delta Z_t = \varepsilon_t$ é ruído branco estacionário $\implies$ série integrada de ordem 1, $I(1)$ (TRT-16 MA 2022; CGE-SC 2023).
+- **Autocovariância ($\gamma_k$), Autocorrelação (FAC, $\rho_k = \gamma_k/\gamma_0$) e Modelos $ARIMA(p, d, q)$** *(p. 48–106)*:
+  - $p$: ordem **Autorregressiva ($AR$)** — dependência em $p$ valores passados $Z_{t-1}, \dots, Z_{t-p}$ (estacionariedade do $AR(1)$: $|\phi_1| < 1$).
+  - $d$: ordem de **Integração ($I$)** — número de diferenciações $\Delta^d$ para tornar a série estacionária.
+  - $q$: ordem de **Médias Móveis ($MA$)** — dependência em $q$ choques passados $\varepsilon_{t-1}, \dots, \varepsilon_{t-q}$ (invertibilidade do $MA(1)$: $|\theta_1| < 1$; todo $MA(q)$ finito é sempre estacionário).
+
+Identificação Box-Jenkins pela FAC e FACP:
+
+| Modelo | Comportamento da FAC ($\rho_k$) | Comportamento da FACP ($\phi_{kk}$) |
+|---|---|---|
+| **$AR(p)$** | Decai exponencialmente ou em ondas senoidais | <mark>**Corta (zera) após a defasagem $p$**</mark> |
+| **$MA(q)$** | <mark>**Corta (zera) após a defasagem $q$**</mark> | Decai exponencialmente ou em ondas senoidais |
+| **$ARMA(p, q)$** | Decai gradualmente (infinita) | Decai gradualmente (infinita) |
+
+> [!tip]- Lupa FGV: quadro FAC × FACP e pegadinha do Passeio Aleatório
+> **A ideia em uma frase:** para identificar $AR(p)$ vs $MA(q)$ na FGV, decore a simetria — **FAC corta no $MA(q)$** e **FACP corta no $AR(p)$** — e lembre que $MA(q)$ é sempre estacionário, enquanto $AR(1)$ exige $|\phi_1| < 1$.
+>
+> **O passo a passo:**
+> 1. **Olhou o correlograma (CVM 2024, TJDFT 2022, DPE-RJ 2018):** pico significativo só até o lag $q$ na FAC + decaimento na FACP $\implies MA(q)$; pico só até o lag $p$ na FACP + decaimento na FAC $\implies AR(p)$.
+> 2. **Checou estacionariedade de $Z_t = c + \phi Z_{t-1} + \varepsilon_t$ (CGE-SC 2023):** $|\phi| < 1 \implies$ estacionário com média $\mu = \frac{c}{1 - \phi}$ e $\text{Var}(Z_t) = \frac{\sigma^2}{1 - \phi^2}$; $|\phi| = 1 \implies$ passeio aleatório (**não estacionário**, precisa de $d = 1$).
+>
+> **O erro clássico:** inverter FAC e FACP (achar que FAC corta em $AR(p)$), ou achar que passeio aleatório é estacionário só porque tem média constante (sua variância explode com $t$).
+
+> [!info]- Ponte
+> Liga-se a [[P2 - Estatística Aplicada#Números-índice e séries temporais]], [[#Números Índices]] e [[#Coeficiente de Correlação Linear entre Dois Conjuntos de Dados]] (autocorrelação serial nos resíduos).
+
+> [!question]- Cobrado em prova (FGV, 15 questões únicas do PDF Est. 17 — Séries Temporais)
+> - **Modelo Clássico e Tendência / Médias Móveis (3):** IBGE 2016 (componentes da série temporal, gab. E, p. 16) · **ATRFB 2023** (tendência / médias móveis, gab. B, p. 29) · **TCU 2021** (médias móveis / tendência, gab. A, p. 30).
+> - **Autocovariância e Autocorrelação (1):** TRT-16 MA 2022 (FAC / estacionariedade, gab. A, p. 46).
+> - **Modelos ARIMA, FAC × FACP e Estacionariedade (11):** DPE-RJ 2018 (ARIMA / correlograma, gab. E, p. 64) · **CVM 2024** (ARIMA — estudo de caso 1, gab. B, p. 83) · **CVM 2024** (ARIMA — estudo de caso 2, gab. E, p. 85) · **CVM 2024** (ARIMA — estudo de caso 3, gab. E, p. 88) · **CGE-SC 2023** (estacionariedade / $AR(1)$, gab. A, p. 90) · TJDFT 2022 (ARIMA — bloco 1, gab. B, p. 92) · TJDFT 2022 (ARIMA — bloco 2, gab. D, p. 95) · TJDFT 2022 (ARIMA — bloco 3, gab. A, p. 99) · EPE 2022 (modelos ARIMA, gab. C, p. 102) · FEMPAR 2021 (média móvel de 7 dias / série temporal, gab. D, p. 103) · MP-BA 2017 (ARIMA, gab. D, p. 106).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q58 (gab. B · oficial)
+> **Trecho usado:** "Médias Móveis (MM): substituem cada observação pela média de uma janela de k períodos"
+> **Como cobrou:** cálculo — média móvel simples k=2 sobre os 2 termos imediatamente anteriores: (148 + 144)/2 = 146
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q58]]
+
+> [!tip]- Lupa de prova: Médias móveis simples de janela k (padrão de 1 prova)
+> **O padrão:** ATRFB 2023 Q58, projeção do próximo período com janela `k = 2`; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado).
+> **A armadilha:** Usar toda a série ou deslocar a janela em vez de pegar os `k` termos imediatamente anteriores ao valor previsto.
+> **Como resolver:** Para prever o termo `t` com média móvel de `k` pontos, faça a média aritmética exata dos `k` termos anteriores (`t-1` até `t-k`).

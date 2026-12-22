@@ -1117,6 +1117,92 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > - [[#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]: o rito arbitral completo que o Estado aciona se a reclamação não for corrigida em 15 dias.
 > - [[#Mercosul: Parlamento do Mercosul (Parlasul), Foro Consultivo Econômico-Social (FCES) e Secretaria do Mercosul]]: petições de particulares ao Parlasul (contra órgãos do Mercosul) e guarda das listas de árbitros/especialistas pela SM.
 
+## Políticas de comércio exterior do Brasil e financiamento às exportações
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lote único): [[09 - Políticas de Comércio Exterior do Brasil e Financiamento às Exportações]]
+- Controles do comércio exterior (SECEX, RFB, BACEN e a CAMEX), Siscomex, Portal Único e habilitação: fichados na Aduaneira (06/12/2026), em [[P2 - Legislação Aduaneira#Comércio exterior e os três controles: administrativo, aduaneiro e cambial]] e nos dois `###` seguintes.
+
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Celso Natale (*et al.*), *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 11 (Estratégia, PDF de 73 págs: `inbox/RFB/Comercio-Internacional/11. Políticas de Comércio Exterior d.pdf`). **Lote único (06/12/2026):** `11.2` Políticas de Comércio Exterior / CAMEX (p. 4–6), `11.3` Contratação de Câmbio — complemento à Nota 08 (p. 7–31), `11.4` Financiamento às Exportações (p. 31–33), `11.5` Capitais Internacionais (p. 33–35), `11.6` Riscos e garantias em pagamentos (p. 35–39), `11.7` Seguros Internacionais (p. 39–40) e 37 questões comentadas (`11.10`, incluindo **2 FGV 2023**: RFB Q50 e Câmara dos Deputados).
+> **Conferidos no Planalto em 13/12/2026:** `Decreto 11.428/2023` (CAMEX) e `Lei 10.184/2001` (PROEX, só a base legal: os números do PROEX vêm de regulamento e seguem só pelo PDF). **Conferidos em 14/12/2026:** `Lei 4.595/1964` (art. 4º, V e VIII; o XXXI foi **revogado** pela `Lei 14.286/2021`), `Lei 9.481/1997` (art. 1º, II), `Decreto 6.761/2009` (art. 1º, III) e `Decreto 12.499/2025` (RIOF, art. 15-B, XX), no Planalto, e `Resolução BCB 277/2022` (arts. 29, 30 e 34), na API de normativos do BCB. A `Resolução CMN 3.568/2008`, citada pelo PDF, foi **revogada** pela `Resolução BCB 277/2022` (art. 86). `Resolução BCB 279/2022` (capitais brasileiros no exterior, arts. 2º, 3º e 10 a 15) conferida na API do BCB em 14/12/2026; a `Resolução CMN 3.854/2010`, citada pelo PDF, foi **revogada** por ela (art. 19, I). Sem fontes normativas pendentes nesta parte; o que não for indicado como conferido segue **só pelo PDF** (o `RIOF` já foi conferido na Nota 08 e em LTF).
+
+> [!example]- Cobrado em prova
+> - **FGV 2023, Câmara dos Deputados (Consultor Legislativo):** ao **GECEX (CAMEX)** compete formular orientações/regras para a política tarifária na importação e exportação (I) e estabelecer alíquotas do II nos limites da lei (III), mas **NÃO** formular a política de câmbio (II — intruso, pois câmbio é competência do **CMN e do BACEN**) (certa, D — I e III, apenas) → [[#Câmara de Comércio Exterior (CAMEX): estrutura atual (Decreto 11.428/2023), Conselho Estratégico e competências do GECEX]].
+> - **FGV 2023, RFB (Q50):** entrega de moeda estrangeira em pagamento de importação/exportação = operação de câmbio sujeita a **IOF** (certa, A — I, apenas; alíquota zero na exportação não se confunde com não incidência; IPI e ICMS incidem sobre a mercadoria, não sobre a moeda) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q50]], [[#Câmbio, pagamentos e seguros no comércio internacional]].
+> - **CAMEX e órgãos (`11.10` — CESGRANRIO 2009/2018, CEBRASPE 2008/2021, ESAF 2002/2005):** CAMEX/GECEX define alíquotas do II e IE (CESGRANRIO 2018) e fixa direitos antidumping, compensatórios e salvaguardas (ESAF 2002 MRE); **NÃO** gerencia política cambial (CESGRANRIO 2009; ESAF 2002 AFRFB: órgão executivo regulador/fiscalizador do câmbio é o **BACEN**); SISCOMEX é sistema de registro, não instância colegiada (ESAF 2005); CAMEX formula políticas/programas (propostas vêm dos comitês — CEBRASPE 2008) → [[#Câmara de Comércio Exterior (CAMEX): estrutura atual (Decreto 11.428/2023), Conselho Estratégico e competências do GECEX]].
+> - **Regulação cambial, posição e operações (`11.10` — EXATUS 2015, FCC 2006/2012, Makiyama 2015 ×3, CEBRASPE 2010, CESGRANRIO 2010/2018, INAZ 2014):** mercado inclui cartões internacionais e transferências postais internacionais, e operações ≤ US$ 10 mil dispensam contrato formal mas **exigem registro** no Sistema Câmbio (EXATUS 2015; regra antiga: hoje a forma é livre, Res. BCB 277/2022, art. 2º); autorização do BCB exige projeto antilavagem (`Lei 9.613/1998`) + diretor responsável (CEBRASPE 2010; regra da época, não consta da Res. BCB 277); **bancos múltiplos** podem operar câmbio (FCC 2012); aumento de demanda por exportações em câmbio flutuante **valoriza** a moeda doméstica (CESGRANRIO 2010); **posição vendida** = vendas > compras (Makiyama 2015 ×2); **PTAX** = média diária apurada pelo BCB (INAZ 2014); **arbitragem** busca lucro na diferença de preços entre mercados (FCC 2006, CESGRANRIO 2018) → [[#Contratação de câmbio (complemento): autorizações do BCB, limites por instituição, posição cambial, interbancárias, trava/deságio/desconto, VET e aspectos fiscais]].
+> - **Financiamento às exportações (`11.10` — IADES 2018, CEBRASPE 2003 ×2 / 2008 ×3 / 2022, ESAF 1998/2002, REAL CONCURSOS 2013):** **ACC** = antecipação parcial ou total (não unicamente total!) em reais **antes do embarque** para **capital de giro** (sem IOF, taxa não lastreada na Selic, prazo até **1.500 dias** — IADES 2018, CEBRASPE 2003/2008/2022, ESAF 2002); **ACE** = após o embarque; **BNDES-Exim** atua em **pré-embarque E pós-embarque** (CEBRASPE 2008 MDIC — erra quem o limita ao pré-embarque!); **PROEX** foca no **pós-embarque** (Financiamento hoje ≤ R$ 1,3 bi, antes R$ 600 mi, e Equalização para qualquer porte — CEBRASPE 2008 MDIC), com taxa de referência atual **CIRR** (substituiu LIBOR — ESAF 1998 adaptada) → [[#Financiamento às exportações: Registro de Crédito (RC), ACC × ACE, BNDES-Exim e PROEX (Financiamento × Equalização)]].
+> - **Capitais internacionais, garantias e seguros (`11.10` — CEBRASPE 1997, Consulplan 2008 ×4, Inéditas ×2):** BACEN controla capitais estrangeiros (CEP = registro declaratório **individualizado**; CBE = declaração periódica: anual ≥ US$ 1 mi, trimestral + anual ≥ US$ 100 mi; guarda de documentos por **10 anos**, Res. BCB 279/2022); **garantia de reembolso / antecipação de pagamento** protege o importador no pagamento antecipado (Consulplan 2008); ranking decrescente de garantia para o exportador = **pagamento antecipado > carta de crédito > cobrança à vista > remessa sem saque** (Consulplan 2008); **SCE** indeniza o **exportador** (não o importador!), cobre riscos comerciais/políticos/extraordinários, tem lastro no **FGE** e análise pela **ABGF** → [[#Capitais internacionais (CEP e CBE), garantias nos pagamentos e seguros internacionais (Transporte e SCE / FGE / ABGF)]].
+>
+> ⚠️ **Alertas e atualizações do PDF 11 (registrados aqui):**
+> - **PROEX Financiamento (p. 33):** o PDF escreve *"Para os financiamentos com prazo de até 2 anos, o percentual financiado pode chegar a 100% (...). Nas operações com prazo **inferior**, a parcela financiada fica limitada a 85%"* — lapso redacional provável (sentido esperado: prazo **superior** a 2 anos; pendente conferência na norma oficial do PROEX).
+> - **Q#02 (`CEBRASPE 2021` APEX, p. 57):** cobra o antigo *Conselho de Estratégia Comercial* (presidido pelo Presidente da República, estrutura de 2019–2022), hoje substituído pelo **Conselho Estratégico** (presidido pelo **Vice-Presidente da República**, `Decreto 11.428/2023`, p. 5).
+> - **SCE/FGE (p. 40):** o texto menciona o antigo *"Ministério da Economia"* (extinto em 2023); pendente conferência na estrutura ministerial atual.
+
+### Câmara de Comércio Exterior (CAMEX): estrutura atual (Decreto 11.428/2023), Conselho Estratégico e competências do GECEX
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito e localização institucional (`11.2`, p. 4–5; conferido no Planalto em 13/12/2026: `Decreto 11.428/2023`, arts. 1º e 14):** criada em **1995** e hoje organizada pelo **`Decreto 11.428/2023`**, a **CAMEX** voltou à **Presidência da República** com **Secretaria-Executiva exercida pelo MDIC** (depois de passar por Casa Civil, MRE, MDIC e Ministério da Economia).
+  - **Objetivo:** formular, adotar, implementar e coordenar políticas e atividades relativas a: *(i)* comércio exterior de bens e serviços; *(ii)* investimentos estrangeiros diretos (IED); *(iii)* investimentos brasileiros no exterior; e *(iv)* financiamento às exportações.
+  - ⚠️ **Exclusão campeã da FGV (`FGV 2023 Câmara dos Deputados`):** <mark>ficam FORA da competência da CAMEX as matérias do CMN e do BACEN — política cambial NÃO é assunto da CAMEX!</mark>
+- **Estrutura de colegiados da CAMEX (10 colegiados — foco nos 2 deliberativos principais, p. 5–6):**
+  - *Demais colegiados:* Conselho Consultivo do Setor Privado, Comitê de Financiamento e Garantia das Exportações, Comitê de Alterações Tarifárias, Comitê de Defesa Comercial e Interesse Público, Comitê Nacional de Facilitação de Comércio, Comitê Nacional de Investimentos, Ombudsman de Investimentos Diretos ("janela única" de apoio ao investidor estrangeiro) e Ponto de Contato Nacional para as Diretrizes da OCDE.
+
+| Colegiado principal | Presidência e composição | Competências-chave de prova |
+|---|---|---|
+| **Conselho Estratégico** *(antes: Conselho de Estratégia Comercial)* | **Vice-Presidente da República** + 10 Ministros de Estado (Casa Civil, MDIC, MRE, Fazenda, Agricultura, Planejamento, Gestão, Defesa, Minas e Energia e Desenvolvimento Agrário, este incluído pelo Decreto 11.524/2023). O **Ministro da Casa Civil** substitui o Presidente; sem os dois, **não há reunião** (art. 4º, §§ 1º e 2º) | Define estratégia e grandes orientações da política comercial; concede **mandato para negociação de acordos comerciais**; julga em **última instância** recursos em matéria de **defesa comercial**. |
+| **Comitê-Executivo de Gestão — GECEX** | **Ministro do MDIC** + secretários-executivos dos ministérios do Conselho Estratégico (pelo MRE, o **Secretário-Geral** das Relações Exteriores); o **Secretário-Executivo da CAMEX** participa **sem voto**, e a **Apex-Brasil** é convidada e pode se manifestar, **sem voto** (art. 7º, X e § 3º) | Decisões do dia a dia (17 competências): orientar política aduaneira (respeitada competência da Fazenda); editar regras de **política tarifária**; fixar alíquotas do **II** e do **IE**; alterar a **NCM** (conforme atos do Mercosul); fixar **direitos antidumping, compensatórios e salvaguardas** (provisórios/definitivos), suspender exigibilidade de provisórios e homologar **compromissos de preços**; internalizar regras de origem preferenciais; estabelecer diretrizes de financiamento às exportações e **SCE**; orientar o Ombudsman de Investimentos Diretos; aprovar regimento interno da CAMEX. |
+
+> [!quote]- Texto literal: Decreto 11.428/2023, arts. 1º, 3º, 4º, 7º e 14 (Planalto, 13/12/2026)
+> Art. 1º A Câmara de Comércio Exterior - CAMEX, da Presidência da República, tem por objetivo a formulação, a adoção, a implementação e a coordenação de políticas e de atividades relativas ao comércio exterior de bens e serviços, aos investimentos estrangeiros diretos, aos investimentos brasileiros no exterior e ao financiamento às exportações, com vistas a promover o aumento da produtividade da economia brasileira e da competitividade internacional do País.
+> (...) § 3º Não se aplica o disposto neste Decreto às matérias de competência do Conselho Monetário Nacional e do Banco Central do Brasil.
+> Art. 3º O Conselho Estratégico é órgão deliberativo ao qual compete: (...) II - conceder mandato negociador e estabelecer orientações para as negociações de acordos e convênios relativos ao comércio exterior, aos investimentos estrangeiros diretos e aos investimentos brasileiros no exterior, de natureza bilateral, regional ou multilateral, e acompanhar o andamento e monitorar os resultados dessas negociações; (...) VII - decidir, em última instância, acerca de recursos administrativos interpostos em face de decisões do Comitê Executivo de Gestão em matéria de defesa comercial.
+> Art. 4º O Conselho Estratégico é composto pelos seguintes membros: I - Vice-Presidente da República, que o presidirá; (...)
+> § 1º O Presidente do Conselho Estratégico será substituído pelo Ministro de Estado da Casa Civil da Presidência da República em suas ausências e seus impedimentos.
+> § 2º Não se realizará reunião na hipótese da ausência de ambos os membros de que tratam os incisos I e II do caput.
+> Art. 7º O Comitê-Executivo de Gestão é composto pelos seguintes membros: I - Ministro de Estado do Desenvolvimento, Indústria, Comércio e Serviços, que o presidirá; (...) III - Secretário-Geral das Relações Exteriores do Ministério das Relações Exteriores; (...) X - Secretário-Executivo da CAMEX, que não terá direito a voto.
+> (...) § 3º A Agência Brasileira de Promoção de Exportações - Apex-Brasil será convidada para participar das reuniões do Comitê-Executivo de Gestão e poderá se manifestar, sem direito a voto.
+> Art. 14. A Secretaria-Executiva da CAMEX será exercida pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços.
+
+> [!abstract] Pontes
+> - [[P2 - Legislação Aduaneira#Comércio exterior e os três controles: administrativo, aduaneiro e cambial]]: divisão dos três controles (SECEX, RFB e BACEN) e coordenação da CAMEX.
+> - [[#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]]: atuação do GECEX na fixação de medidas e do Conselho Estratégico em grau recursal.
+
+### Financiamento às exportações: Registro de Crédito (RC), ACC × ACE, BNDES-Exim e PROEX (Financiamento × Equalização)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Registro de Crédito — RC (`11.4`, p. 31, `só pelo PDF`):** exportações financiadas com **prazo > 360 dias** ou **incidência de juros** devem ser registradas no Siscomex via **RC**, com deferimento **antes do RE e do embarque** (exceções: vendas em **consignação** ou mercadorias para **feiras/eventos**).
+- **Quadro comparativo dos 5 mecanismos de financiamento às exportações (`11.4`, p. 19–20, 31–33, 54–55, `só pelo PDF`):**
+
+| Mecanismo | Momento | Quem opera / financia | Regras-chave e pegadinhas |
+|---|---|---|---|
+| **ACC** (*Adiantamento sobre Contrato de Câmbio*) | **Pré-embarque** (antes do embarque/serviço) | Bancos autorizados a operar câmbio | Antecipação **parcial ou total** em reais para **capital de giro** (produção); **sem IOF**; taxa não lastreada na Selic; prazo máximo ampliado de 750 para **1.500 dias**. |
+| **ACE** (*Adiantamento sobre Cambiais Entregues*) | **Pós-embarque** (após embarque/serviço) | Bancos autorizados a operar câmbio | Igual ao ACC, mas o banco só libera o adiantamento **depois do embarque** da mercadoria (ou prestação do serviço). |
+| **BNDES-Exim** | **Pré-embarque E Pós-embarque** | **BNDES**, via instituições credenciadas ("repasses", ex.: BB) | Recursos **sempre desembolsados em reais no Brasil** ao exportador (não há saída de recursos!). Pré-embarque: exportador paga; Pós-embarque: **importador/país estrangeiro** paga em moeda forte ao BNDES (ex.: aviões, engenharia). Na **importação**, BNDES só financia bens **sem similar nacional**. |
+| **PROEX Financiamento** (`Lei 10.184/2001`, art. 1º, conferido) | Foco no **pós-embarque** | **Banco do Brasil** (agente exclusivo) com recursos do **Tesouro Nacional** (condições pela **CAMEX**, observando CMN) | Financiamento direto ao exportador ou importador; empresas com faturamento bruto anual **≤ R$ 1,3 bilhão** (Res. Gecex 166/2021, art. 11, redação da Res. Gecex 469/2023; antes, R$ 600 milhões); prazo **60 dias a 10 anos**; taxa de referência = **CIRR** (substituiu LIBOR); até **100%** em prazos até 2 anos / **85%** nos demais *(⚠️ ver alerta de lapso redacional no PDF p. 33)*. Porte, prazos e percentuais vêm de regulamento (condições da CAMEX, art. 3º): só pelo PDF. |
+| **PROEX Equalização** (`Lei 10.184/2001`, art. 2º, conferido) | Foco no **pós-embarque** | Bancos no País/exterior + **Tesouro Nacional** via **BB** | Tesouro assume parte dos juros (diferença entre taxa interna e internacional); empresas de **qualquer porte**; prazo **60 dias a 15 anos**; até **100%** equalizável. |
+
+- **Crédito à exportação do BNDES (`Lei 15.359/2026`, DOU de 25/3/2026, que incluiu os arts. 3º-A e 3º-B na `Lei 10.184`; conferido no Planalto em 13/12/2026):** é a base legal do BNDES-Exim. Financia **(I)** as atividades produtivas das exportadoras e **(II)** a comercialização no exterior (art. 3º-A). Na exportação de **serviços**, é <mark>proibida operação nova com PJ de direito público externo inadimplente com o Brasil</mark>, salvo renegociação formalizada (§ 4º); o BNDES publica a carteira com entes estrangeiros (§ 5º) e manda relatório anual à **CAE do Senado** (§ 6º). Custos no país do importador e exportações a partir de terceiros países podem ser financiados, nos limites do regulamento (art. 3º-B). A mesma lei criou o **sistema brasileiro de apoio oficial ao crédito à exportação**, com operadores privados habilitados nas modalidades indiretas (arts. 1º a 3º).
+
+> [!quote]- Texto literal: Lei 10.184/2001, arts. 1º, 2º, 3º, 3º-A (caput e § 4º) e 3º-B (Planalto, 13/12/2026)
+> Art. 1º Nas operações de financiamento com recursos da Programação Especial das Operações Oficiais de Crédito, vinculadas à exportação de bens ou serviços nacionais, o Tesouro Nacional poderá pactuar encargos financeiros compatíveis com os praticados no mercado internacional, no âmbito do Programa de Financiamento às Exportações - PROEX.
+> Art. 2º Nas operações de financiamento vinculadas à exportação de bens ou serviços nacionais não abrangidas pelo disposto no artigo anterior, bem como nos financiamentos à produção de bens destinados à exportação, o Tesouro Nacional poderá conceder ao financiador equalização suficiente para tornar os encargos financeiros compatíveis com os praticados no mercado internacional.
+> Art. 3º A Câmara de Comércio Exterior - CAMEX, do Conselho de Governo, estabelecerá as condições para a aplicação do disposto nesta Lei, observadas, ainda, as disposições do Conselho Monetário Nacional. (Redação dada pela Lei nº 11.499, de 2007)
+> Art. 3º-A. As operações de crédito à exportação do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e de suas subsidiárias têm por finalidade financiar: I – as atividades produtivas das empresas brasileiras exportadoras de bens e serviços; II – a comercialização no exterior de bens e serviços realizada por empresa brasileira exportadora. (Incluído pela Lei nº 15.359, de 2026)
+> (...) § 4º É proibida, nos financiamentos à exportação de serviços, a concessão de novas operações de crédito entre o BNDES e as pessoas jurídicas de direito público externo inadimplentes com a República Federativa do Brasil, exceto nas hipóteses em que houver a formalização da renegociação da dívida.
+> Art. 3º-B. Os custos incorridos pelo exportador com bens e serviços adquiridos no país do importador e as exportações realizadas a partir de países terceiros poderão ser financiados, conforme diretrizes e limites estabelecidos em regulamento do Poder Executivo federal, em consonância com as melhores práticas internacionais.
+
+> [!tip]- Lupa — ACC × ACE × BNDES-Exim × PROEX (as 3 trocas mais comuns em prova)
+> - **Ideia em uma frase:** **ACC** = antes do embarque; **ACE** = depois do embarque; **BNDES-Exim** = antes **e** depois; **PROEX** = depois (e só o **PROEX Equalização** aceita empresa de **qualquer porte**!).
+> - **Passo a passo:**
+>   1. Enunciado pede capital de giro para produzir **antes do embarque** → **ACC** (ou BNDES-Exim pré-embarque); nunca ACE nem PROEX!
+>   2. Enunciado diz que "o BNDES-Exim só atua no pré-embarque e o PROEX no pós-embarque" → **ERRADO** (`CEBRASPE 2008 MDIC`): BNDES-Exim atua nos **dois**!
+>   3. **PROEX Financiamento × Equalização:** Financiamento = dinheiro direto do Tesouro, faturamento **≤ R$ 1,3 bi**, **60d–10 anos**, taxa **CIRR**; Equalização = subsídio de juros de empréstimo bancário, **qualquer porte**, **60d–15 anos**. Em ambos, agente exclusivo = **Banco do Brasil** e condições = **CAMEX**.
+> - **Erro clássico:** achar que ACC só pode ser antecipação *total* (`CEBRASPE 2003` — pode ser **parcial ou total**!), ou que no BNDES-Exim pós-embarque o dinheiro sai do Brasil em dólares (o desembolso ao exportador é **em reais no Brasil**!).
+
+> [!abstract] Pontes
+> - [[#Operações cambiais: arbitragem (direta × indireta) e swap cambial (hedge, depósito, investimento e exportação)]]: o *swap* de exportação complementa os mecanismos privados de financiamento.
+
 ## Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A, B e C): [[05 - Defesa Comercial - Antidumping, Subsídios e Salvaguardas (Art. VI do GATT)]]
@@ -1838,131 +1924,400 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 >
 > **O erro clássico:** achar que a salvaguarda, por ser não seletiva, nunca poupa ninguém. Ela poupa o país em desenvolvimento pequeno (art. 12) e, no passado, admitiu as transitórias seletivas (têxteis e China).
 
-## Termos comerciais internacionais (Incoterms)
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–B): [[06 - Incoterms 2020]]
+## Barreiras técnicas ao comércio
+- [ ] status [dom:: 0] [peso:: 2]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–D): [[11 - Acordos OMC - TBT, Inspeção Pré-Embarque, Licenciamento e Facilitação (AFC)]]
 
 > [!info] Fonte e data do texto
-> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 7 (Estratégia, PDF de 56 págs: `inbox/RFB/Comercio-Internacional/7. Termos Comerciais Internacionais.pdf`). **Lotes A–B (06/12/2026):** `7.1` Aspectos Gerais (p. 3–6), `7.2` Incoterms 2020 (p. 18–26), `7.3` O Brasil e os Incoterms 2020 (p. 49–50) e 84 questões comentadas (`7.1.1`: 27, `7.2.1`: 47, `7.3`: 5, `7.3.1`: 5; 2 ESAF, 15 CEBRASPE, 5 SELECON, 1 IADES, 33 Adaptadas, 28 Inéditas).
-> **Fontes oficiais pendentes:** `Incoterms 2020` (CCI — norma privada) e `Resolução CAMEX 16/2020` não constam em `.vault-meta/leis/`; todas as regras abaixo constam **só pelo PDF** até conferência nas fontes oficiais.
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 13 (Estratégia, PDF de 131 págs: `inbox/RFB/Comercio-Internacional/13. Acordo sobre Barreiras Técnicas.pdf`). **Lotes A–D (06/12/2026):** panorama (p. 3–6), TBT (p. 5–37), Inspeção Pré-Embarque (p. 37–52), Licenciamento de Importações (p. 52–62), AFC (p. 63–101) e 33 questões comentadas (8 na teoria + 25 na seção 13.6 + Q48 FGV 2023).
+> **Conferido em 14/12/2026:** TBT, Inspeção Pré-Embarque e Licenciamento de Importações (`Decreto 1.355/1994`) pelos textos consolidados do Siscomex/gov.br (cópias em `.vault-meta/leis/`; o anexo do Decreto no Planalto é PDF escaneado), e o AFC pelo `Decreto 9.326/2018` (Planalto). Os callouts literais abaixo batem com esses textos; o texto oficial traz erros de digitação ("comprimento" no TBT, Anexo 1, item 1; "prego" no PSI, art. 2.20, e), que a nota grafa corrigidos.
 
 > [!example]- Cobrado em prova
-> - **Cobertura no PDF (84 questões únicas: `7.1.1`: 27, `7.2.1`: 47, `7.3`: 5, `7.3.1`: 5 — 2 ESAF, 15 CEBRASPE, 5 SELECON, 1 IADES, 33 Adaptadas, 28 Inéditas; 0 FGV):** tema clássico de provas fiscais e de comércio exterior; na AFRFB 2023 (FGV) não houve questão direta, mas dialoga diretamente com base CIF / valor aduaneiro e logística multimodal.
-> - **Aspectos gerais (`7.1.1` + `7.3` — 32 questões):** criados e administrados pela **CCI** desde 1936 (nunca pela OMC — AFRF 2000/2003); uso **facultativo**, mas vinculam as partes quando incorporados ao contrato (*pacta sunt servanda* e *lex inter partes* — CEBRASPE 2004/2008/2021, AFTN 1996); aplicam-se **apenas a mercadorias (bens tangíveis)**, nunca a serviços (AFRF 2000/2002.2); **não interferem** nos contratos com terceiros (transportadores, seguradoras, despachantes — CEBRASPE 2004/2021); **não regulam** forma de pagamento, operação cambial nem responsabilidade por violações contratuais (SELECON 2021, AFTN 1996/1998), mas definem os **documentos de transporte** a fornecer pelo vendedor (SELECON 2021) e a distribuição de custos de entrega (ESAF 2012 AFRFB); versão nova **não revoga** a anterior e as partes podem fazer aditamentos/exclusões respeitando a lei interna (AFRF 2003); estatísticas comerciais adotam **exportações em FOB** e **importações em CIF** (CEBRASPE 2011) → [[#Incoterms: natureza jurídica (CCI), escopo, força contratual, versões e estatísticas FOB × CIF]].
-> - **Incoterms 2020 — Grupos E, F, C e D (`7.2.1` — 47 questões):** **EXW** = compromisso mínimo do vendedor ("chão da fábrica", não estabelecimento do comprador — ESAF 2012 MDIC, CEBRASPE 2004/2007/2011) × **DDP** = máximo do vendedor (entregue **desembaraçada** na importação, mas **não descarregada** — CODEVASF 2003, AFRF 2000); **FAS** = ao lado do navio (carregamento é do comprador — CEBRASPE 2004/2007, CODEVASF 2003); **FOB** = a bordo do navio escolhido pelo **comprador** no porto de embarque (desembaraço de exportação = vendedor; frete = comprador — IADES 2018, SELECON 2021, CODESP 2011, CEBRASPE 2007, ACE 1997); **CFR** = a bordo + frete até destino, **sem seguro** (Petrobras 2018, CEBRASPE 2007, ACE 1997); **CIF** = a bordo + frete + seguro (cobertura restrita / Cláusulas C; risco transfere **a bordo** na origem, não no destino; desembaraço de importação continua do comprador — SELECON 2021 ×2, CEBRASPE 2007/2011, CODEVASF 2003); **novidades 2010/2020:** `DPU` substituiu `DAT`; `DAP` substituiu `DAF/DES/DDU` (não há `DDU` nem `DAT` em 2020); `FCA/DPU/DAP/DDP` dispensam transportador profissional (meios próprios); **4 aquaviários** (`FAS, FOB, CFR, CIF`) × **7 multimodais**; Grupo D = contratos de **chegada** (não partida — AFRF 2002.2) → [[#Incoterms 2020 — Grupos E, F e C: EXW, FCA, FAS, FOB, CPT, CIP, CFR e CIF (riscos × custos e seguro)]], [[#Incoterms 2020 — Grupo D e classificações dos 11 termos: DPU (ex-DAT), DAP, DDP, modais e seguro]].
-> - **Brasil (`7.3.1` — 5 questões):** pela `Resolução CAMEX 16/2020`, **DDP é vedado** nas importações brasileiras (CODESP 2011); **EXW na exportação** subentende desembaraço pelo vendedor brasileiro; Incoterms não alteram responsabilidades legais perante autoridades administrativas (art. 3º); Brasil reconhece **C+F**, **C+I** e **OCV** → [[#Aplicação dos Incoterms 2020 no Brasil (Resolução CAMEX 16/2020): vedação ao DDP, EXW adaptado e C+F / C+I / OCV]].
+> - **FGV 2023, RFB (Q48):** reduzir procedimentos pouco eficientes, coordenar órgãos de governo, usar **gerenciamento de riscos** e empregar tecnologias e padrões internacionais são objetivos do **Acordo sobre Facilitação do Comércio (AFC)** (certa, A; distratores: TBT, GATT geral, Protocolo de Ouro Preto e art. VII/valoração aduaneira) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q48]], [[#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]], lupa em [[#AFC: liberação e despacho aduaneiro — processamento antecipado, gestão de risco, pós-despacho, operadores autorizados (OEA), remessas expressas e perecíveis (art. 7º)]].
+> - **Panorama e TBT (questões da teoria p. 4–5, 35–37 + 13.6 Q1–Q4, Q16–Q19, Q25):** CODEVASF 2021 (OMC e acordos da Rodada Uruguai internalizados pelo `Decreto 1.355/1994`: certa); AFRFB 2014 (reunião ministerial de **Bali** alcançou o AFC: certa); CEBRASPE 2010 (ponto focal brasileiro do TBT = **INMETRO**, D); MDIC 2012 (TBT é multilateral obrigatório a todos da OMC, inclusive Mercosul: certa); FUNDEP 2018 e INMETRO 2010 (nem toda norma/certificado é barreira — só obstáculos **desnecessários**, não transparentes ou arbitrários); inéditas Q1–Q4 e Q16–Q19 (exceções a PEDs são **facultadas** ao Comitê e limitadas no tempo; compras governamentais e SPS ficam fora do TBT; equivalência é examinada favoravelmente, não obrigatória; urgência dispensa notificação prévia; regulamento não pode ser mantido se o objetivo cessou; Comitê TBT = representante de cada Membro, ≥ **1×/ano**; "preservação de direitos humanos" não está no rol expresso do art. 2.2; **Norma** = cumprimento **não obrigatório**; traduções de países desenvolvidos em **inglês, francês ou espanhol**) → [[#Acordos multilaterais da OMC sobre barreiras técnicas, inspeção, licenciamento e facilitação (panorama)]], [[#Acordo TBT: âmbito de aplicação, exclusões e definições-chave (art. 1º e Anexo 1)]], [[#Acordo TBT: regulamentos técnicos — não discriminação, objetivos legítimos, normas internacionais, transparência e urgência (arts. 2º e 3º)]], [[#Acordo TBT: centros de informação, assistência técnica, tratamento especial (PED), Comitê TBT, controvérsias e reservas (arts. 10 a 15 e Anexo 2)]].
+> - **Inspeção Pré-Embarque — PSI (13.6 Q5–Q10, Q20–Q23):** PSI abrange qualidade, quantidade, preço/câmbio, termos financeiros e classificação, tanto governamental quanto contratada; local = território exportador (ou fabricação em casos complexos/acordo); sigilo não protege info pública, mas **proíbe exigir níveis de lucro, custos de fabricação e processos patenteados** (Q6, Q20); conflitos de interesses excetuam a entidade governamental contratante (Q8); Relatório de Liberação ou nota escrita em **5 dias úteis** (enviado ao **exportador**, não ao importador; erro escritural corrigido "na maior brevidade", sem prazo fixo — Q7, Q21); verificação de preços **proíbe** custo de produção e preço interno de bens produzidos no país importador (Q9); exportador tem 3 obrigações (não discriminação, transparência e assistência técnica — Q22); Exame Independente acionável **2 dias** (corridos, não "úteis"!) após queixa por exportador ou entidade de inspeção (sem importadores na lista de peritos — Q10); Conferência Ministerial revisa a cada **3 anos** (Q23) → [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]], [[#Acordo sobre Inspeção Pré-Embarque (PSI): obrigações dos exportadores, exame independente, notificação e revisão (arts. 3º a 9º)]].
+> - **Licenciamento de Importações (teoria p. 62–63 + 13.6 Q11–Q12, Q24):** publicação prévia de **21 dias** (não 30); não se recusa importação por variações insignificantes de valor, quantidade ou peso; **automático** = aprovado em **todos os casos** (não "boa parte") e não tem efeito restritivo (Q11, Q24); notificação ao Comitê: finalidade administrativa é informada nos procedimentos **automáticos**, enquanto nos **não automáticos** indica-se a medida implementada (Q12) → [[#Acordo sobre Procedimentos para o Licenciamento de Importações: conceito, regras gerais e prazos (art. 1º)]], [[#Acordo sobre Procedimentos para o Licenciamento de Importações: licenciamento automático × não automático, Comitê, notificações e exame (arts. 2º a 8º)]].
+> - **Facilitação do Comércio — AFC (13.6 Q13–Q15):** soluções antecipadas cobrem classificação e origem, podem ser recusadas se pendentes em órgão/tribunal (com notificação escrita fundamentada), e podem ser pedidas por exportador, importador, representantes ou qualquer pessoa com motivo justificável (Q13); auditoria é **posterior** ao despacho; comboios/acompanhamento fiscal são permitidos em **risco elevado**; trânsito não se condiciona a taxas salvo transporte/despesas administrativas/serviços (Q14); cooperação aduaneira exige sigilo e uso exclusivo para o fim declarado e **não obriga** o Membro solicitado a iniciar investigações (Q15) → [[#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]], [[#AFC: cooperação de fronteira, guichê único, proibição de PSI/despachante obrigatório, regimes aduaneiros, trânsito e cooperação aduaneira (arts. 8º a 12)]].
 >
-> ⚠️ **Alertas sobre as questões do PDF 7 (corrigidos aqui):**
-> - **`7.2.1` Q#43 (`SELECON 2021` EMGEPRON, p. 33–34):** a banca usou a redação antiga de 2000 (*"quando a mercadoria transpõe a amurada do navio"*) no FOB; desde os **Incoterms 2010/2020**, a entrega no FOB/CFR/CIF ocorre **a bordo do navio** no porto de embarque.
-> - **`7.3` Q#75 (`CEBRASPE 2008` MDIC, p. 50):** a banca deu como certa menção à "transferência de propriedade" da mercadoria; rigorosamente, os Incoterms regulam a transferência de **riscos e custos**, e não a transferência de propriedade jurídica.
-> - **`7.3.1` Q#83 (p. 54):** o comentário escreve por lapso *"INCOTERMS 2010"* ao mencionar a `Resolução CAMEX 16/2020` (que dispõe sobre **Incoterms 2020**).
+> ⚠️ **Imprecisões do PDF nas questões (corrigidas aqui):**
+> - **13.6 Q2, c (p. 104):** o comentário resume o art. 2.5 do TBT mencionando apenas os objetivos legítimos, mas a presunção refutável exige **dois requisitos cumulativos** (p. 9): objetivo legítimo explícito do art. 2.2 **+** conformidade com **normas internacionais pertinentes**.
+> - **13.6 Q12 (p. 114):** o comentário cita "parágrafo 2º do art. 2º" do Licenciamento, mas a lista de informações da notificação ao Comitê está no **art. 5º, parágrafo 2º** (p. 60).
+> - **13.6 Q11, c (p. 114):** o comentário escreve "10 dias", mas o art. 2.2, a, iii (p. 56) especifica **10 dias úteis** para aprovação no licenciamento automático.
+> - **EMGEPRON 2021 (p. 62–63):** o comentário trata a DUIMP como facultativa (cenário de 2021); no Novo Processo de Importação (fichado em [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]]), o cronograma prevê substituição progressiva da DI pela DUIMP.
 
-### Incoterms: natureza jurídica (CCI), escopo, força contratual, versões e estatísticas FOB × CIF
+### Acordos multilaterais da OMC sobre barreiras técnicas, inspeção, licenciamento e facilitação (panorama)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Origem e administração (`7.1`, p. 3–5, `só pelo PDF`):** os **INCOTERMS** (*International Commercial Terms*) foram criados em **1936** pela **Câmara de Comércio Internacional (CCI)** — organização **não governamental (privada)**, e **não** pela OMC! Passaram por **9 versões**: `1936, 1953, 1967, 1976, 1980, 1990, 2000, 2010 e 2020`.
-- **Natureza jurídica e vinculação:**
-  - **Não são normas públicas nem tratados internacionais** (nem fonte de direito internacional privado); constituem usos e costumes padronizados de utilização **facultativa**.
-  - Uma vez **incorporados ao contrato internacional de compra e venda**, adquirem **força contratual e validade jurídica**, vinculando as partes pelos princípios ***pacta sunt servanda*** e ***lex inter partes***.
-  - **Versão nova NÃO revoga a anterior:** qualquer versão (inclusive antigas) pode ser adotada, desde que expressamente indicada no contrato.
-  - **Flexibilidade:** as partes podem pactuar **adições ou exclusões** de obrigações às fórmulas originais da CCI, sempre observando a **legislação interna** de seus países.
-- **O que os Incoterms regulam × o que NÃO regulam (p. 3–6, 9–17):**
-  - **Regulam:** exclusivamente a relação entre **vendedor (exportador) e comprador (importador)** em contratos de **compra e venda de mercadorias (bens tangíveis)** — distribuindo obrigações de **entrega**, **transferência de riscos**, **custos** (frete, seguro, carga/descarga, desembaraço aduaneiro) e **documentos** (inclusive de transporte) a fornecer pelo vendedor. Por indicarem os custos que compõem o preço, são conhecidos como **cláusulas de preço**.
-  - **NÃO regulam:** *(i)* **contratos de prestação de serviços** (bens intangíveis); *(ii)* contratos com **terceiros** (transportadores, seguradoras, despachantes); *(iii)* **formas/condições de pagamento** ou **contratação e liquidação de câmbio**; *(iv)* consequências jurídicas de **violações contratuais** (responsabilidade civil).
-- **Transferência de riscos × custos (p. 5):**
-  - **Riscos:** transferem-se no momento da **entrega** da mercadoria no local acordado.
-  - **Custos:** transferem-se quando cessam as obrigações de custeio do vendedor.
-  - ⚠️ Nem sempre coincidem! Nos termos do **Grupo C (`CPT`, `CIP`, `CFR`, `CIF`)**, o risco transfere-se na **origem**, mas os custos do vendedor vão até o **destino**.
-- **Estatísticas de comércio exterior (p. 4):** para evitar dupla contagem global de frete e seguro, as estatísticas padronizam <mark>exportações em base FOB</mark> (sem frete/seguro internacionais) e <mark>importações em base CIF</mark> (com frete e seguro internacionais).
+- **Os 4 acordos da aula e seus decretos no Brasil (PDF 13, p. 3–5):**
+  - **Rodada Uruguai (Anexo 1A, adesão obrigatória — `Decreto 1.355/1994`, eficácia em 1º/01/1995):** (1) **Acordo sobre Barreiras Técnicas ao Comércio (TBT)**; (2) **Acordo sobre Inspeção Pré-Embarque (PSI)**; (3) **Acordo sobre Procedimentos para o Licenciamento de Importações**.
+  - **Pós-Rodada Uruguai:** (4) **Acordo sobre a Facilitação do Comércio (AFC / TFA)** — adotado na <mark>IX Conferência Ministerial de Bali (dezembro/2013)</mark> e promulgado no Brasil pelo <mark>Decreto 9.326/2018</mark> (objetivo: reformar, modernizar, simplificar e agilizar procedimentos aduaneiros).
+- **O que é barreira técnica (p. 5–6):** nem todo regulamento técnico ou norma é barreira ao comércio — para o Acordo TBT, só constituem barreiras as medidas que criam <mark>obstáculos desnecessários ao comércio</mark> (não transparentes, arbitrárias ou sem base em normas internacionais). Exemplos típicos de excesso: registros excessivamente custosos, avaliação de conformidade morosa/onerosa e exigências inúteis de rotulagem.
+- **Transparência e ponto focal no Brasil (p. 6):** Membros notificam regulamentos técnicos e projetos com impacto comercial (~1.000/ano); a OMC oferece a ferramenta **ePing**. No Brasil, o <mark>INMETRO</mark> é a **Autoridade Notificadora Nacional** e o **Ponto Focal** junto ao Acordo TBT (mantendo o portal *Alerta Exportador*).
+- **Estrutura do Acordo TBT (p. 6):** Preâmbulo + **15 artigos** + **3 Anexos** (**Anexo 1:** termos e definições; **Anexo 2:** grupos de especialistas técnicos; **Anexo 3:** Código de Boa Conduta para elaboração, adoção e aplicação de normas).
 
-> [!abstract] Pontes
-> - [[#Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)]]: no Brasil, o valor aduaneiro segue lógica CIF até a entrada no território aduaneiro (mas não se confunde com CIF puro por causa dos ajustes do art. 8º e da exclusão da capatazia nacional destacada).
-> - [[#Câmbio, pagamentos e seguros no comércio internacional]] e [[#Pagamentos internacionais e mercado de câmbio]]: Incoterms **não** definem forma de pagamento nem operação cambial.
+> [!info]- Ponte
+> - [[#Os anexos do Acordo de Marrakesh, single undertaking e GATT 1994 × GATT 1947 (Acordo Constitutivo, arts. II e XVI)]]: o enquadramento dos acordos da Rodada Uruguai no Anexo 1A (multilaterais obrigatórios).
+> - [[#Conferências Ministeriais da OMC: de Singapura (1996) a Yaoundé (2026)]]: a IX Conferência Ministerial de Bali (2013), onde nasceu o AFC.
 
-### Incoterms 2020 — Grupos E, F e C: EXW, FCA, FAS, FOB, CPT, CIP, CFR e CIF (riscos × custos e seguro)
+### Acordo TBT: âmbito de aplicação, exclusões e definições-chave (art. 1º e Anexo 1)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Novidades gerais da versão 2020 (`7.2`, p. 19–25, `só pelo PDF`):**
-  1. Inclusão de **Notas Explicativas para os Usuários** (*Explanatory Notes for Users*) em cada termo;
-  2. **Flexibilização do transporte por meios próprios** (sem obrigar contratação de transportador profissional) nos termos **`FCA`, `DPU`, `DAP` e `DDP`**;
-  3. **Substituição do `DAT` pelo `DPU`** (*Delivered at Place Unloaded*);
-  4. **Diferenciação da cobertura mínima de seguro:** **`CIP`** passou a exigir **cobertura ampla (Cláusulas A)** das *Institute Cargo Clauses* (110%), enquanto **`CIF`** manteve **cobertura restrita (Cláusulas C)** (110%).
-- **Grupo E (contrato de partida — 1 termo):**
-  - **`EXW` (*Ex Works* — local de entrega na origem | qualquer modal):** <mark>mínimo de obrigações para o vendedor e máximo para o comprador</mark>. Entrega "no chão da fábrica" (acondicionada na embalagem de transporte); **comprador** paga até o carregamento do veículo e é o <mark>único Incoterm em que o comprador realiza o desembaraço aduaneiro de exportação</mark>.
-- **Grupo F (transporte principal NÃO pago pelo vendedor — 3 termos):**
-  - **`FCA` (*Free Carrier* — local de entrega | qualquer modal | meios próprios permitidos em 2020):** vendedor faz desembaraço de exportação e entrega ao transportador: *(a)* no **estabelecimento do vendedor** → vendedor carrega o veículo; *(b)* em **outro local designado** → vendedor leva e entrega pronta para descarga (comprador descarrega).
-  - **`FAS` (*Free Alongside Ship* — porto de embarque | só aquaviário):** vendedor faz desembaraço de exportação e entrega **ao lado do navio** no porto de embarque; carregamento no navio já é do comprador.
-  - **`FOB` (*Free on Board* — porto de embarque | só aquaviário):** desde 2010 (mantido em 2020), vendedor faz desembaraço de exportação e entrega <mark>a bordo do navio designado pelo comprador</mark>, no porto de embarque *(⚠️ nos Incoterms 2000 era "transpor a amurada do navio" — expressão superada!)*.
-- **Grupo C (transporte principal PAGO pelo vendedor — 4 termos; risco ≠ custo!):**
-  - **Regra do Grupo C:** **risco** transfere-se na **origem** (entrega ao transportador ou a bordo do navio); **custo** persiste com o vendedor até o **destino**; o **local nomeado é sempre o destino** (ex.: `CFR Porto de Santos` = **importação** brasileira × `FOB Porto de Santos` = **exportação** brasileira); desembaraço de exportação = vendedor; de importação = comprador.
-  - **`CPT` (*Carriage Paid To* — local de destino | qualquer modal):** entrega ao transportador na origem (transfere risco) + paga **frete** até o local de destino (sem obrigação de seguro).
-  - **`CIP` (*Carriage and Insurance Paid To* — local de destino | qualquer modal):** igual ao `CPT` + vendedor contrata **seguro internacional em favor do comprador** (prova de que o risco já é do comprador!) — em 2020, <mark>cobertura ampla (Cláusulas A, 110% do valor)</mark>, salvo negociação de cobertura mais restrita.
-  - **`CFR` (*Cost and Freight* — porto de destino | só aquaviário):** desde 2010, entrega **a bordo do navio** no porto de embarque (transfere risco) + paga **frete** até o porto de destino (sem obrigação de seguro).
-  - **`CIF` (*Cost, Insurance and Freight* — porto de destino | só aquaviário):** igual ao `CFR` + vendedor contrata **seguro internacional** — em 2020, <mark>cobertura restrita (Cláusulas C, 110% do valor)</mark>, podendo as partes pactuar cobertura mais ampla ou complementar.
+- **Abrangência e exclusões expressas (art. 1º, p. 7–8 e 29):**
+  - **Aplica-se a:** <mark>todos os produtos, incluindo os industriais e agropecuários</mark> (art. 1.3), bem como emendas/adições (salvo as de natureza insignificante, art. 1.6).
+  - **NÃO se aplica a (pegadinhas clássicas):** (1) **serviços** (excluídos no caput do Anexo 1); (2) **especificações de compras governamentais** para produção/consumo de órgãos governamentais (art. 1.4 — cobertas pelo Acordo de Compras Governamentais); (3) **medidas sanitárias e fitossanitárias** (art. 1.5 — regidas pelo Acordo SPS).
+- **As 8 definições do Anexo 1 (p. 29–30):**
 
-> [!tip]- Lupa — As 3 pegadinhas mais cobradas do Grupo C (CPT, CIP, CFR, CIF)
-> - **Ideia em uma frase:** no Grupo C, o vendedor **paga** o caminho até o destino, mas o **risco** já passou para o comprador na **origem**!
-> - **Passo a passo:**
->   1. **Risco × Custo:** em `CIF` e `CIP`, o fato de o vendedor pagar o seguro **não** mantém o risco com ele — ao contrário, o beneficiário da apólice é o **comprador** justamente porque o risco transferiu-se na origem (a bordo no `CIF`; ao transportador no `CIP`).
->   2. **Cobertura do seguro nos Incoterms 2020:** **`CIP` = Ampla (Cláusulas A)** × **`CIF` = Restrita (Cláusulas C)** — ambos por **110%** do valor da operação. *(Macete: **CIP** tem **P** de **P**lena/Ampla; **CIF** tem **F** de **F**echada/Restrita, ou Cláusula **C** de **C**IF!)*
->   3. **Local nomeado:** `FOB Santos` = Santos é o porto de **embarque** (exportação brasileira); `CFR Santos` ou `CIF Santos` = Santos é o porto de **destino** (importação brasileira).
-> - **Erro clássico:** marcar que no `CIF` o risco só se transfere no porto de destino, ou que no `FOB`/`CIF` 2020 a entrega ainda ocorre ao "cruzar a amurada do navio" (era da versão 2000!).
+| Termo (Anexo 1) | Definição essencial |
+| --- | --- |
+| **Regulamento Técnico** | Características de produto ou processos/métodos de produção relacionados (incluindo disposições administrativas, terminologia, símbolos, embalagem, marcação ou rotulagem), cujo cumprimento é <mark>obrigatório</mark> |
+| **Norma** | Documento aprovado por instituição reconhecida, de uso comum e repetido, com regras/diretrizes/características (inclusive terminologia, embalagem, rotulagem), cujo cumprimento <mark>não é obrigatório</mark> (voluntária) |
+| **Procedimento de Avaliação de Conformidade** | Qualquer procedimento usado direta ou indiretamente para determinar o cumprimento de regulamento técnico ou norma |
+| **Instituição/Sistema Internacional** | Aberto à participação das instituições pertinentes de **pelo menos todos os Membros** |
+| **Instituição/Sistema Regional** | Aberto à participação das instituições pertinentes de **apenas alguns** Membros |
+| **Instituição do Governo Central** | Governo central, ministérios/departamentos ou instituição sob controle do governo central |
+| **Instituição Pública Local** | Poderes públicos distintos do governo central (estados, províncias, *Länder*, cantões, municípios etc.) |
+| **Instituição Não Governamental** | Não é do governo central nem pública local — inclusive entidade privada legalmente habilitada para fazer cumprir regulamento técnico |
 
-> [!abstract] Pontes
-> - [[#Logística internacional]]: escolha dos termos aquaviários × multimodais conforme a cadeia logística.
-> - [[#Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)]]: no cálculo do 1º método com fatura CIF, frete e seguro internacionais já estão embutidos.
+> [!quote]- Texto literal: Acordo TBT, art. 1º (1.3 a 1.5) e Anexo 1 (itens 1 a 3) (Siscomex, conferido em 14/12/2026)
+> **1.3** - Todos os produtos, incluindo os industriais e agropecuários, estarão sujeitos às disposições deste Acordo.
+> **1.4** - As especificações de compra estabelecidas pelos órgãos governamentais para requisitos de produção e consumo de órgãos governamentais não estarão sujeitas às disposições deste Acordo, mas estarão cobertas pelo Acordo de Compras Governamentais, conforme a abrangência do mesmo.
+> **1.5** - As disposições deste Acordo não se aplicam a medidas sanitárias e fitossanitárias tal como definidas no Anexo A do Acordo sobre a Aplicação de Medidas Sanitárias e Fitossanitárias.
+>
+> **Anexo 1 — 1. Regulamento Técnico:** Documento que enuncia as características de um produto ou os processos e métodos de produção a ele relacionados, incluídas as disposições administrativas aplicáveis, cujo cumprimento é obrigatório. Poderá também tratar parcial ou exclusivamente de terminologia, símbolos e requisitos de embalagem, marcação ou rotulagem aplicáveis a um produto, processo ou método de produção.
+> **2. Norma:** Documento aprovado por uma instituição reconhecida, que fornece, para uso comum e repetido, regras, diretrizes ou características para produtos ou processos e métodos de produção conexos, cujo cumprimento não é obrigatório. Poderá também tratar parcial ou exclusivamente de terminologia, símbolos, requisitos de embalagem, marcação ou rotulagem aplicáveis a um produto, processo ou método de produção.
+> **3. Procedimentos de Avaliação de Conformidade:** Qualquer procedimento utilizado, direta ou indiretamente, para determinar que as prescrições pertinentes de regulamentos técnicos ou normas são cumpridos.
 
-### Incoterms 2020 — Grupo D e classificações dos 11 termos: DPU (ex-DAT), DAP, DDP, modais e seguro
+> [!tip]- Lupa: Regulamento Técnico × Norma × SPS × Compras Governamentais
+> **A ideia em uma frase:** no TBT, **Regulamento Técnico é obrigatório** e **Norma é voluntária**; ambos cobrem **bens (industriais e agropecuários)**, mas deixam de fora **serviços, SPS e compras governamentais**.
+> **O passo a passo:** (1) Pergunte se o cumprimento é obrigatório (Regulamento Técnico → arts. 2º–3º) ou voluntário (Norma → art. 4º + Anexo 3); (2) Verifique se trata de pragas/doenças/aditivos alimentares (Acordo SPS → fora do TBT, art. 1.5) ou compras do governo para uso próprio (Compras Governamentais → fora do TBT, art. 1.4); (3) Lembre que ambos (regulamento e norma) podem tratar **exclusivamente** de embalagem, marcação ou rotulagem.
+> **O erro clássico:** achar que o TBT se aplica só a produtos industriais (abrange **agropecuários** também), confundir a obrigatoriedade de Regulamento Técnico com Norma, ou incluir medidas sanitárias/fitossanitárias dentro do TBT.
+
+> [!info]- Ponte
+> - [[#Exceções gerais e de segurança (GATT, arts. XX e XXI)]]: as exceções gerais de saúde, vida e segurança do GATT que dialogam com os objetivos legítimos do TBT.
+
+### Acordo TBT: regulamentos técnicos — não discriminação, objetivos legítimos, normas internacionais, transparência e urgência (arts. 2º e 3º)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Grupo D (contratos de chegada — 3 termos; todos servem a qualquer modal/multimodal e admitem meios próprios em 2020 — `7.2`, p. 24–25, `só pelo PDF`):**
-  - **`DPU` (*Delivered at Place Unloaded* — local de destino):** **novidade dos Incoterms 2020**, substituiu o antigo **`DAT`** (*Delivered at Terminal*) ampliando o destino para **qualquer local** (inclusive estabelecimento do comprador, não apenas terminal). Vendedor entrega no local de destino **já descarregada** do veículo transportador, **não desembaraçada** na importação.
-  - **`DAP` (*Delivered at Place* — local de destino):** criado em **2010** substituindo os antigos **`DAF`** (fronteira), **`DES`** (a bordo no porto de destino) e **`DDU`** (estabelecimento do comprador sem impostos). Vendedor entrega no local de destino **ainda embarcada** no veículo transportador e **não desembaraçada** na importação. *(Única diferença frente ao `DPU`: no `DPU` o vendedor descarrega; no `DAP` o comprador descarrega.)*
-  - **`DDP` (*Delivered Duty Paid* — local de destino):** <mark>máximo de obrigações para o vendedor e mínimo para o comprador</mark>. Vendedor entrega no local de destino (inclusive estabelecimento do comprador), embarcada no veículo transportador, **já desembaraçada na importação** e com direitos aduaneiros pagos (<mark>único Incoterm em que o vendedor faz o desembaraço de importação</mark>; único gasto restante do comprador = descarga).
-- **Tabela mestra e as 3 classificações oficiais dos 11 Incoterms 2020 (p. 25–26):**
+- **Não discriminação — TN + NMF (art. 2.1, p. 8 e 10–11):** produtos importados de qualquer Membro devem receber tratamento **não menos favorável** que o concedido a **produtos similares nacionais** (Tratamento Nacional) e a **produtos similares de qualquer outro país** (NMF). Os **4 critérios de similaridade** (*GATT Working Party on Border Tax Adjustments*, p. 11): (I) propriedades, natureza e qualidade; (II) usos finais; (III) preferências dos consumidores; (IV) classificação tarifária.
+- **Proibição de obstáculos desnecessários e objetivos legítimos (art. 2.2, p. 9 e 11):** regulamentos técnicos não podem ser mais restritivos ao comércio do que o necessário para atingir um **objetivo legítimo**, considerando os riscos da não realização. Lista **exemplificativa (*inter alia*)**: (1) segurança nacional; (2) prevenção de práticas enganosas; (3) proteção da saúde ou segurança humana; (4) proteção da saúde ou vida animal ou vegetal; (5) proteção do meio ambiente. O **ônus da prova** de violação ao art. 2.2 é do <mark>demandante</mark> (p. 11).
+- **Normas internacionais, equivalência e desempenho (arts. 2.3 a 2.8, p. 9):**
+  - **Revisão (art. 2.3):** não manter regulamento se as circunstâncias/objetivos deixaram de existir ou puderem ser atendidos de forma menos restritiva.
+  - **Base em normas internacionais (art. 2.4 e 2.5):** obrigatória quando existirem ou forem iminentes, salvo se inadequadas/ineficazes (ex.: fatores geográficos/climáticos ou tecnológicos fundamentais). Se o regulamento atende a um objetivo legítimo explícito do art. 2.2 **e** está conforme norma internacional, <mark>presume-se (salvo refutação) que não cria obstáculo desnecessário</mark> (art. 2.5).
+  - **Equivalência (art. 2.7):** examinar favoravelmente aceitar regulamentos técnicos de outros Membros como equivalentes, mesmo diferentes, se realizam adequadamente os mesmos objetivos.
+  - **Desempenho > desenho (art. 2.8):** sempre que apropriado, especificar requisitos em termos de <mark>desempenho</mark> em vez de desenho ou características descritivas.
+- **Transparência, urgência e entrada em vigor (arts. 2.9 a 2.12, p. 9–10):**
+  - **Regra (art. 2.9):** se não há norma internacional (ou o projeto difere dela) **e** pode ter efeito significativo no comércio → publicar aviso prévio, notificar via Secretariado com antecedência para emendas, fornecer cópias a pedido e dar **prazo razoável** para comentários escritos e discussão.
+  - **Exceção de urgência (art. 2.10):** problemas urgentes (ou ameaça) de segurança, saúde, meio ambiente ou segurança nacional permitem **omitir passos prévios**, mas obrigam a notificar **imediatamente na adoção**, fornecer cópias e aceitar/discutir comentários.
+  - **Publicação e *vacatio* (arts. 2.11 e 2.12):** publicar prontamente e deixar <mark>intervalo razoável</mark> entre publicação e entrada em vigor (salvo urgência do 2.10), especialmente para produtores de países em desenvolvimento se adaptarem.
+- **Instituições públicas locais e não governamentais (art. 3º, p. 12):** Membros tomam medidas razoáveis para que cumpram o art. 2º e são **inteiramente responsáveis** por sua observância (art. 3.5). A obrigação de notificar alcança governos locais de **nível imediatamente inferior ao governo central** (ex.: Estados), dispensada se o conteúdo técnico for substancialmente igual ao já notificado pelo governo central (art. 3.2).
 
-| Grupo | Termo | Modal | Risco transfere | Custo do vendedor vai até | Seguro obrigatório? | Desembaraço Exp / Imp |
-|---|---|---|---|---|---|---|
-| **E** (Partida) | **EXW** | Qualquer | Origem (estabelecimento vendedor) | Estabelecimento vendedor | Não | **Comprador** / Comprador |
-| **F** (Frete principal não pago) | **FCA** | Qualquer *(meios próprios)* | Origem (entrega ao transportador) | Entrega ao transportador | Não | Vendedor / Comprador |
-| **F** | **FAS** | **Só aquaviário** | Origem (ao lado do navio) | Ao lado do navio | Não | Vendedor / Comprador |
-| **F** | **FOB** | **Só aquaviário** | Origem (**a bordo** do navio) | A bordo do navio | Não | Vendedor / Comprador |
-| **C** (Frete principal pago) | **CPT** | Qualquer | Origem (ao transportador) | **Destino** (frete) | Não | Vendedor / Comprador |
-| **C** | **CIP** | Qualquer | Origem (ao transportador) | **Destino** (frete + seguro) | **Sim — Cláusula A (110%)** | Vendedor / Comprador |
-| **C** | **CFR** | **Só aquaviário** | Origem (**a bordo** do navio) | **Destino** (frete) | Não | Vendedor / Comprador |
-| **C** | **CIF** | **Só aquaviário** | Origem (**a bordo** do navio) | **Destino** (frete + seguro) | **Sim — Cláusula C (110%)** | Vendedor / Comprador |
-| **D** (Chegada) | **DPU** *(ex-DAT)* | Qualquer *(meios próprios)* | Destino (**descarregada**) | Destino (descarregada) | Não | Vendedor / Comprador |
-| **D** | **DAP** *(ex-DAF/DES/DDU)* | Qualquer *(meios próprios)* | Destino (**embarcada**) | Destino (embarcada) | Não | Vendedor / Comprador |
-| **D** | **DDP** | Qualquer *(meios próprios)* | Destino (embarcada + desembaraçada) | Destino (embarcada + impostos) | Não | Vendedor / **Vendedor** |
+> [!quote]- Texto literal: Acordo TBT, arts. 2.1, 2.2 e 2.8 (Siscomex, conferido em 14/12/2026)
+> **2.1** - Os Membros assegurarão, a respeito de regulamentos técnicos, que os produtos importados do território de qualquer Membro recebam tratamento não menos favorável que aquele concedido aos produtos similares de origem nacional e a produtos similares originários de qualquer outro país.
+> **2.2** - Os Membros assegurarão que os regulamentos técnicos não sejam elaborados, adotados ou aplicados com a finalidade ou o efeito de criar obstáculos técnicos ao comércio internacional. Para este fim, os regulamentos técnicos não serão mais restritivos ao comércio do que o necessário para realizar um objetivo legítimo, tendo em conta os riscos que a não realização criaria. Tais objetivos legítimos são, inter alia: imperativos de segurança nacional; a prevenção de práticas enganosas; a proteção da saúde ou segurança humana, da saúde ou vida animal ou vegetal, ou do meio ambiente.
+> **2.8** - Sempre que apropriado, os Membros especificarão os regulamentos técnicos baseados em prescrições relativas a produtos antes em termos de desempenho do que em termos de desenho ou características descritivas.
 
-> [!tip]- Lupa — 4 números-âncora para matar qualquer questão de Incoterms 2020 em 10 segundos
-> - **Ideia em uma frase:** memorize as exceções (`4` aquaviários, `2` seguros obrigatórios, `1` EXW / `1` DDP no desembaraço e `4` termos com meios próprios) e você deduz todo o resto sem decorar 11 textos.
-> - **Passo a passo:**
->   1. **Só aquaviários (4):** `FAS`, `FOB`, `CFR`, `CIF` — os outros **7** aceitam **qualquer modal (inclusive multimodal)**.
->   2. **Seguro obrigatório (2):** apenas **`CIF`** (Cláusula **C** — restrita) e **`CIP`** (Cláusula **A** — ampla); nos outros **9**, seguro é facultativo.
->   3. **Desembaraço (regra geral = Vendedor exporta / Comprador importa):** só **2 extremos** quebram a regra — **`EXW`** (comprador faz exportação) e **`DDP`** (vendedor faz importação).
->   4. **Novidades 2020:** **`DAT → DPU`** (descarregada em qualquer local, não só terminal) e **meios próprios** liberados nos **4** termos `FCA`, `DPU`, `DAP` e `DDP`.
-> - **Erro clássico:** achar que `DAT` ou `DDU` ainda existem nos Incoterms 2020 (`DDU/DAF/DES` saíram em **2010** → `DAP`; `DAT` saiu em **2020** → `DPU`), ou dizer que no `DDP` o vendedor também descarrega no destino (quem descarrega no destino é só o **`DPU`**!).
+> [!info]- Ponte
+> - [[#Tratamento nacional: produto similar, diretamente concorrente e regulamentos (GATT, art. III e nota interpretativa)]]: os mesmos conceitos de produto similar e tratamento não menos favorável do art. III:4 do GATT.
+> - [[#Cláusula da nação mais favorecida (GATT, art. I)]]: o braço de não discriminação externa presente no art. 2.1 do TBT.
 
-> [!abstract] Pontes
-> - [[#Logística internacional]]: interface entre transporte multimodal e os 7 Incoterms multimodais.
-
-### Aplicação dos Incoterms 2020 no Brasil (Resolução CAMEX 16/2020): vedação ao DDP, EXW adaptado e C+F / C+I / OCV
+### Acordo TBT: normas (Código de Boa Conduta) e avaliação de conformidade (arts. 4º a 9º e Anexo 3)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Regra geral (`Resolução CAMEX 16/2020` — `7.3`, p. 49–50, `só pelo PDF`):** nas exportações e importações brasileiras, aceitam-se quaisquer condições de venda praticadas no comércio internacional, **desde que compatíveis com o ordenamento jurídico nacional**.
-- **2 especificidades obrigatórias no Brasil:**
-  1. **Vedação ao `DDP` nas importações brasileiras:** o **`DDP` NÃO pode ser utilizado** na importação para o Brasil, porque o vendedor estrangeiro **<mark style="background:rgba(255,0,0,0.25)">não dispõe de condições legais</mark>** para promover o desembaraço aduaneiro de importação no País.
-  2. **`EXW` nas exportações brasileiras:** como o comprador estrangeiro não tem condições legais para realizar o despacho de exportação no Brasil, fica **subentendido** que o **desembaraço aduaneiro de exportação será realizado pelo vendedor brasileiro** (sob suas expensas e riscos — aditamento ao termo original).
-- **Responsabilidades perante o Fisco (`Resolução CAMEX 16/2020`, art. 3º):** a adoção de qualquer condição de venda **não modifica as responsabilidades legais** das pessoas envolvidas nas operações de importação e exportação perante as autoridades administrativas.
-- **3 condições extras reconhecidas no Brasil (além dos 11 Incoterms 2020):**
-  - **`C+F` (*Cost Plus Freight* — Custo Mais Frete):** vendedor arca com custos/riscos no país de exportação + contrata e paga o transporte internacional convencional (qualquer modal);
-  - **`C+I` (*Cost Plus Insurance* — Custo Mais Seguro):** vendedor arca com custos/riscos no país de exportação + contrata e paga o seguro de transporte internacional convencional (qualquer modal);
-  - **`OCV` (*Outra Condição de Venda*):** operações que não se enquadrem nas demais hipóteses da Resolução.
+- **Normas — art. 4º e Anexo 3 (Código de Boa Conduta, p. 12–14 e 32–35):**
+  - Membros asseguram que instituições de normalização do governo central aceitem e cumpram o Código de Boa Conduta (e tomam medidas razoáveis para locais, não governamentais e regionais); a obrigação do Membro vale **mesmo que a instituição não tenha aceito o Código** (art. 4.1).
+  - **Regras substantivas do Anexo 3:** TN e NMF (D); sem obstáculos desnecessários (E); uso de normas internacionais como base (F); evitar duplicações e buscar consenso nacional (H); prescrições em termos de **desempenho** (I); notificar aceitação/denúncia e programa de trabalho ao **Centro de Informações da ISO/IEC em Genebra** (C, J); publicar programa de trabalho ao menos <mark>1× a cada 6 meses</mark> (J); conceder prazo mínimo de <mark>60 dias</mark> para comentários antes de adotar a norma (encurtável em urgência de segurança, saúde ou meio ambiente, L); publicar prontamente após adoção (O); cópias com taxas iguais para nacionais e estrangeiros, à parte o custo real do envio (M, P).
+- **Avaliação de conformidade — governo central (art. 5º, p. 14–18):** quando exigida declaração positiva de conformidade, valem: acesso em condições não menos favoráveis (5.1.1 — inclusive avaliação *in loco* e uso da marca do sistema); proporcionalidade sem obstáculos desnecessários (5.1.2); celeridade e ordem não menos favorável (5.2.1); informar prazo normal, deficiências e andamento, prosseguindo até onde possível mesmo com deficiências se o solicitante pedir (5.2.2); confidencialidade igual à de nacionais (5.2.4); <mark>taxas equitativas</mark> levando em conta custos de distância/comunicação/transporte (5.2.5); verificações razoáveis por **amostragem** permitidas (5.3); uso de guias/recomendações internacionais (5.4); transparência, urgência, publicação e intervalo razoável (5.6–5.9, espelho do art. 2º).
+- **Reconhecimento e demais instituições (arts. 6º a 9º, p. 18–21):**
+  - **Reconhecimento (art. 6º):** aceitar sempre que possível resultados de avaliação de outros Membros (mesmo com procedimentos diferentes) se garantirem conformidade equivalente (competência técnica comprovada, ex. acreditação); encorajamento a **acordos de reconhecimento mútuo** (6.3) e à participação de organismos de outros Membros em condições não menos favoráveis (6.4).
+  - **Instituições públicas locais (art. 7º):** espelho do art. 3º (notificação obrigatória para nível imediatamente inferior ao governo central, salvo conteúdo igual).
+  - **Instituições não governamentais (art. 8º):** cumprem arts. 5º e 6º, <mark>com exceção da obrigação de notificar projetos</mark>; governo central só pode confiar em organismos privados que cumpram arts. 5º e 6º (8.2).
+  - **Sistemas internacionais e regionais (art. 9º):** adotá-los/participar sempre que possível, exigindo observância dos arts. 5º e 6º.
+
+> [!tip]- Lupa: espelho de deveres e prazos no TBT (Regulamento × Norma × Avaliação de Conformidade)
+> **A ideia em uma frase:** os 3 pilares do TBT seguem a mesma coluna vertebral (**NMF + TN + sem obstáculos desnecessários + base internacional + transparência**), mas mudam os **prazos** e **quem notifica**.
+> **O passo a passo:** (1) **Regulamentos técnicos (arts. 2º–3º)** e **Avaliação de conformidade (arts. 5º–8º)**: notificação via Secretariado da OMC; exige "prazo razoável" para comentários e "intervalo razoável" antes de vigorar; governos locais de nível imediatamente inferior notificam, mas **ONGs não notificam projetos**; (2) **Normas (Anexo 3)**: notificação ao **Centro de Informações da ISO/IEC em Genebra**; prazos numéricos explícitos = programa de trabalho **a cada 6 meses** e comentários por **pelo menos 60 dias**.
+> **O erro clássico:** trocar o prazo de **60 dias** das **normas** (Anexo 3, L) para regulamentos técnicos (art. 2.9 fala apenas em "prazo razoável"), ou exigir que instituições **não governamentais** notifiquem projetos de avaliação de conformidade (art. 8º excepciona expressamente).
+
+> [!info]- Ponte
+> - [[#Acordo TBT: regulamentos técnicos — não discriminação, objetivos legítimos, normas internacionais, transparência e urgência (arts. 2º e 3º)]]: o regime espelho de transparência e urgência dos regulamentos técnicos.
+
+### Acordo TBT: centros de informação, assistência técnica, tratamento especial (PED), Comitê TBT, controvérsias e reservas (arts. 10 a 15 e Anexo 2)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Centros de informação e idiomas (art. 10, p. 21–24):** cada Membro deve manter **centro de informação** capaz de responder consultas razoáveis e fornecer documentos (se houver mais de um por razões legais/administrativas, esclarecer o escopo e redirecionar prontamente consultas enviadas ao centro errado, 10.2). Cópias a preço equitativo igual para nacionais e estrangeiros (exceto envio, 10.4). **Idiomas:** notificações ao Secretariado em <mark>inglês, francês ou espanhol</mark> (10.9); países desenvolvidos fornecem traduções (ou resumos, se volumosos) nesses 3 idiomas a pedido (10.5). **O que o Acordo NÃO obriga (art. 10.8):** publicar textos em língua diversa da do Membro; fornecer projetos noutra língua (salvo 10.5); revelar informação contrária a **imperativos essenciais de segurança**. Cada Membro designa **uma única autoridade do governo central** para notificações (10.10 — no Brasil, o INMETRO).
+- **Assistência técnica e Tratamento Especial e Diferenciado — PED (arts. 11 e 12, p. 24–27):**
+  - **Art. 11:** assistência técnica a pedido (em termos mutuamente acordados), dando prioridade aos <mark>países de menor desenvolvimento relativo (PMDRs)</mark> (11.8).
+  - **Art. 12:** PEDs não são obrigados a adotar normas internacionais inadequadas às suas necessidades e podem preservar **tecnologia autóctone** e métodos de produção compatíveis (12.4). O **Comitê TBT** pode conceder a PEDs, sob solicitação, <mark>exceções específicas limitadas no tempo, totais ou parciais</mark>, às obrigações do Acordo (12.8).
+- **Comitê TBT e revisões periódicas (arts. 13 e 15, p. 27–29):** composto por representantes de todos os Membros; reúne-se conforme necessário, mas <mark>não menos que 1× ao ano</mark> (13.1); evita duplicação com outros organismos técnicos (13.3). Faz **exame anual** de implementação/funcionamento (15.3) e **exame trienal** (a cada 3 anos) podendo propor emendas ao **Conselho para o Comércio de Bens** (15.4).
+- **Solução de controvérsias e grupos de especialistas técnicos (art. 14 e Anexo 2, p. 28 e 31):** sob o **Órgão de Solução de Controvérsias (OSC)** (arts. XXII e XXIII do GATT + ESC). O grupo especial (a pedido ou de ofício) pode criar **grupo de especialistas técnicos** (Anexo 2): sob autoridade do painel; cidadãos das partes só com **consentimento conjunto** (salvo necessidade científica excepcional); **agentes governamentais das partes são proibidos**; servem em **capacidade pessoal** (sem instruções de governos/organizações); informação confidencial exige autorização formal para revelação (senão fornece-se resumo não confidencial).
+- **Reservas e anexos (art. 15.1 e 15.5, p. 29):** <mark>não poderão ser feitas reservas</mark> a quaisquer disposições do Acordo **sem o consentimento dos demais Membros** (15.1). Os 3 Anexos são **parte integral** do Acordo (15.5).
+
+> [!info]- Ponte
+> - [[#Estrutura institucional e processo decisório da OMC (Acordo Constitutivo, arts. IV, VI, VIII e IX)]]: o Conselho para o Comércio de Bens (a quem o Comitê TBT propõe emendas) e o Órgão de Solução de Controvérsias (OSC).
+
+### Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Cobertura e definições (art. 1º, p. 37–39):** aplica-se a todas as atividades de inspeção pré-embarque desempenhadas no território dos Membros, **contratadas ou determinadas** por governo/órgão governamental. **Membro usuário** = o que contrata ou determina a inspeção (usada sobretudo por países em desenvolvimento). **Atividades de inspeção pré-embarque** = verificação de <mark>qualidade, quantidade, preço (incluindo taxa de câmbio e termos financeiros) e/ou classificação aduaneira</mark> de mercadorias a serem exportadas para o Membro usuário.
+- **Obrigações dos Membros usuários (art. 2º, p. 39–47):**
+  - **Não discriminação e exigências governamentais (2.1 e 2.2):** critérios objetivos em bases iguais a todos os exportadores, desempenho uniforme dos inspetores e observância do **art. III:4 do GATT** (tratamento nacional).
+  - **Local da inspeção (2.3):** via de regra no <mark>território aduaneiro exportador</mark> (incluindo emissão do Relatório de Liberação ou nota de não emissão); excepcionalmente no **território de fabricação**, se a natureza complexa dos produtos impedir ou se ambas as partes concordarem.
+  - **Normas (2.4):** quantidade e qualidade conforme padrões definidos no **contrato de compra** entre vendedor e comprador; na ausência, aplicam-se **normas internacionais pertinentes**.
+  - **Transparência (2.5–2.8):** fornecer lista de informações/leis/critérios no primeiro contato; vedado impor exigências processuais novas após acordada a data da inspeção (salvo emergência dos arts. XX e XXI do GATT); escritórios de inspeção atuam como centros de informação; publicação pronta de leis/regulamentos.
+  - **Sigilo comercial (2.9–2.13):** informações não públicas são confidenciais (só compartilháveis com o governo contratante nos limites necessários a cartas de crédito, aduana, licenças ou controle de divisas). **5 informações que a entidade NÃO pode exigir** (2.12, salvo fornecimento voluntário pelo exportador, 2.13): (a) dados de fabricação patenteados, licenciados, não públicos ou com patente pendente; (b) dados técnicos não publicados além do necessário; (c) **preços internos e custos de fabricação**; (d) **níveis de lucro**; (e) termos de contratos entre exportadores e fornecedores (salvo impossibilidade de inspecionar de outra forma).
+  - **Conflitos de interesses (2.14):** vedados com entidades vinculadas com interesse financeiro/comercial, outras entidades sujeitas à inspeção (exceto o governo contratante) e divisões próprias dedicadas a atividades distintas.
+  - **Atrasos e prazos (2.15–2.19):** respeitar a data acordada (salvo novo acordo, impedimento pelo exportador ou força maior). Após documentos finais e conclusão da inspeção, emitir **Relatório de Liberação (*Clean Report of Findings*)** ou explicação escrita da não emissão em <mark>5 dias úteis</mark> (2.16). A pedido do exportador, fazer **verificação preliminar** de preço/câmbio antes da inspeção física (se aceita, não pode ser rejeitada se a mercadoria bater com os documentos, 2.17).
+  - **Verificação de preços (2.20):** visa evitar superfaturamento, subfaturamento e fraudes, comparando com mercadorias idênticas ou similares do **mesmo país de exportação** na mesma época em condições competitivas e dando chance ao exportador de explicar seu preço. **4 fatores PROIBIDOS na verificação de preços (2.20, e):** (i) preço de venda no país de importação de bens ali produzidos; (ii) preço de mercadorias exportadas de país diverso; (iii) **custo de produção**; (iv) **preços ou valores arbitrários ou fictícios**.
+  - **Apelação interna e derrogação (2.21–2.22):** designar funcionários disponíveis em horário comercial em cada cidade/porto para receber queixas escritas e decidir rapidamente. **Derrogação (2.22):** embarques abaixo de um **valor mínimo** definido pelo Membro usuário **não são inspecionados**, salvo embarques de peças ou circunstâncias excepcionais.
+
+> [!quote]- Texto literal: Acordo PSI, arts. 1.3, 2.12 e 2.20, e (Siscomex, conferido em 14/12/2026)
+> **Art. 1.3:** Atividades de inspeção pré-embarque são todas as atividades relacionadas à verificação da qualidade, quantidade, preço, incluindo a taxa de câmbio, e termos financeiros e/ou à classificação aduaneira de mercadorias a serem exportadas para o território do Membro usuário.
+> **Art. 2.12:** Os Membros usuários assegurarão que as entidades de inspeção pré-embarque não exigirão que os exportadores forneçam informações sobre: a. dados de fabricação relativos a processos patenteados, licenciados ou não revelados publicamente, ou a processos cuja patente esteja pendente; b. dados técnicos não publicados além daqueles necessários para demonstrar a observância de regulamentos ou normas técnicas; c. preços internos, incluindo custos de fabricação; d. níveis de lucro; e. os termos de contratos entre exportadores e seus fornecedores, a menos que a entidade não possa fazer a inspeção em questão de outra forma.
+> **Art. 2.20, e:** os seguintes fatores não serão levados em consideração para fins de verificação de preços: i. o preço de venda no país de importação das mercadorias produzidas nesse país; ii. o preço de mercadorias a serem exportadas de um país diferente do país de exportação; iii. o custo de produção; iv. preços ou valores arbitrários ou fictícios.
+
+> [!info]- Ponte
+> - [[#Tratamento nacional: produto similar, diretamente concorrente e regulamentos (GATT, art. III e nota interpretativa)]]: o art. III:4 do GATT expressamente invocado pelo art. 2.2 do PSI.
+> - [[#Valoração aduaneira (Artigo VII do GATT) e incentivos à exportação]]: os critérios proibidos na verificação de preços do PSI espelham as vedações clássicas do Acordo de Valoração Aduaneira.
+
+### Acordo sobre Inspeção Pré-Embarque (PSI): obrigações dos exportadores, exame independente, notificação e revisão (arts. 3º a 9º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Obrigações dos Membros exportadores (art. 3º, p. 47–48):** (1) **não discriminação** na aplicação de suas leis/regulamentos sobre PSI; (2) **transparência** (publicar sem demora todas as leis/regulamentos aplicáveis); (3) **assistência técnica** aos Membros usuários, mediante solicitação e em termos mutuamente acordados.
+- **Procedimentos independentes de exame — controvérsia exportador × entidade de inspeção (art. 4º, p. 48–50):**
+  - Passados <mark>2 dias</mark> da apresentação da queixa interna (art. 2.21), **qualquer das partes** pode submeter a controvérsia a exame independente.
+  - Administrado por uma **entidade independente** constituída conjuntamente por organização das entidades de inspeção + organização dos exportadores, que mantém **relação de peritos** (atualizada **anualmente**, notificada à Secretaria da OMC) em **3 seções**: (i) entidades de inspeção; (ii) exportadores; (iii) peritos comerciais independentes.
+  - **Grupo especial:** **3 membros** — 1 da seção (i) escolhido pela entidade de inspeção (não associado a ela), 1 da seção (ii) escolhido pelo exportador (não associado a ele) e 1 da seção (iii) designado pela entidade independente como **presidente** (sem objeções). Por acordo das partes, pode decidir **1 único perito** da seção (iii).
+  - **Decisão:** por <mark>voto majoritário</mark>, em <mark>8 dias úteis</mark> da solicitação (prorrogável por acordo), **obrigatória** para a entidade de inspeção e para o exportador (art. 4º, g–h).
+- **Notificação, revisão, OSC e disposições finais (arts. 5º a 9º, p. 50–52):**
+  - **Notificação (art. 5º):** enviar leis/regulamentos à Secretaria da OMC; mudanças **não vigoram antes da publicação oficial** e são comunicadas imediatamente após publicação.
+  - **Exame periódico (art. 6º):** a **Conferência Ministerial** examina ao fim do 2º ano e, depois, <mark>a cada 3 anos</mark> (podendo introduzir **emendas**).
+  - **Consultas e solução de controvérsias entre Membros (arts. 7º e 8º):** arts. XXII e XXIII do GATT 1994 + ESC (OSC).
+  - **Conformidade interna (art. 9º):** legislações e regulamentos internos não podem contrariar o Acordo.
+
+> [!tip]- Lupa: prazos e dois níveis de controvérsia no PSI
+> **A ideia em uma frase:** no PSI, conflito **privado** (exportador × empresa de inspeção) vai ao **Exame Independente (2 dias → 8 dias úteis)**; conflito **entre Estados** vai ao **OSC da OMC**.
+> **O passo a passo:** decore os 4 números do PSI em sequência cronológica: (1) **5 dias úteis** → emissão do Relatório de Liberação (ou nota escrita) após inspeção e documentos finais; (2) **2 dias** → espera após a queixa interna para acionar o Exame Independente; (3) **8 dias úteis** → prazo para o painel de 3 membros (voto majoritário, vinculante) decidir; (4) **3 anos** → periodicidade do exame pela Conferência Ministerial.
+> **O erro clássico:** achar que o **Exame Independente** do art. 4º é conduzido pelo OSC da OMC (é entidade conjunta privada de exportadores e entidades de inspeção) ou que a decisão do painel é meramente consultiva (é **obrigatória** para as partes).
+
+> [!info]- Ponte
+> - [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]]: o procedimento de queixa interna do art. 2.21 que antecede o exame independente.
+
+### Acordo sobre Procedimentos para o Licenciamento de Importações: conceito, regras gerais e prazos (art. 1º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Definição (art. 1.1, p. 53–55):** procedimentos administrativos usados na operação de regimes de licenciamento que envolvem apresentar pedido ou documentação **diferente da necessária para fins aduaneiros** ao órgão administrativo competente, como <mark>condição prévia para a autorização de importações</mark> no território aduaneiro.
+- **Regras gerais de simplificação, transparência e prazos (art. 1º, p. 54–56):**
+  - **Neutralidade e equidade (1.3):** regras neutras na aplicação e administradas de forma justa e equitativa.
+  - **Publicação prévia (1.4.a — numerado 3.a no PDF):** publicar regras, qualificação de requerentes, órgãos e listas de produtos sempre que possível <mark>21 dias antes</mark> da data efetiva de vigência do requisito — e **nunca após** essa data (enviando cópias à Secretaria da OMC).
+  - **Formulários, prazo de pedido e limite de órgãos (1.5 e 1.6):** formulários e procedimentos os mais simples possíveis, exigindo só o estritamente necessário. Se houver prazo para apresentar pedidos, será de <mark>pelo menos 21 dias</mark> (prorrogável para pedidos incompletos recebidos no prazo). Requerente contata apenas **1 órgão** administrativo — se estritamente necessário mais de um, <mark>no máximo 3 órgãos</mark>.
+  - **Erros insignificantes e variações de embarque (1.7 e 1.8):** nenhum pedido será rejeitado por erros insignificantes que não alterem os dados básicos; sem fraude ou negligência patente, a penalidade não excederá o necessário para uma <mark>advertência</mark>. Importações licenciadas **não serão recusadas** por variações insignificantes de valor, quantidade ou peso inerentes ao embarque ou carga a granel.
+  - **Divisas, segurança e sigilo (1.9 a 1.11):** divisas disponíveis nas mesmas bases de mercadorias não licenciadas; exceções de segurança seguem o **art. XXI do GATT**; não obriga revelar informações confidenciais contrárias à lei, interesse público ou legítimos interesses comerciais.
+
+> [!quote]- Texto literal: Acordo sobre Licenciamento de Importações, arts. 1.1 e 1.7 (Siscomex, conferido em 14/12/2026)
+> **Art. 1.1:** Para os fins do presente Acordo, o licenciamento de importações será definido como os procedimentos administrativos utilizados na operação de regimes de licenciamento de importações que envolvem a apresentação de um pedido ou de outra documentação (diferente daquela necessária para fins aduaneiros) ao órgão administrativo competente, como condição prévia para a autorização de importações para o território aduaneiro do Membro importador.
+> **Art. 1.7:** Nenhum pedido será rejeitado por erros insignificantes na documentação que não alterem os dados básicos contidos no mesmo. Não será aplicada qualquer penalidade mais severa do que a necessária para conformar uma advertência no caso de serem detectadas omissões ou erros na documentação ou nos procedimentos que tenham sido obviamente cometidos sem intenção fraudulenta ou patente negligência.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: como o licenciamento de importações opera na prática no despacho aduaneiro brasileiro.
+> - [[P2 - Legislação Aduaneira#Controle administrativo das importações: licença de importação (RA, arts. 706 a 708)]]: infrações e multas brasileiras ligadas à licença de importação.
+
+### Acordo sobre Procedimentos para o Licenciamento de Importações: licenciamento automático × não automático, Comitê, notificações e exame (arts. 2º a 8º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro comparativo — Automático (art. 2º) × Não Automático (art. 3º) (p. 56–59):**
+
+| Critério | Licenciamento Automático (art. 2º) | Licenciamento Não Automático (art. 3º) |
+| --- | --- | --- |
+| **Conceito** | Pedido de licença é <mark>aprovado em todos os casos</mark> (cumpridas as exigências legais) | Todo licenciamento que **não** se enquadra no automático (usado ex. para administrar quotas/restrições permitidas) |
+| **Efeito comercial** | **Não** pode ter efeitos restritivos sobre importações; mantido apenas enquanto durarem as circunstâncias e não houver outro meio | Não pode gerar efeitos restritivos/distorcivos **adicionais** à medida que implementa; carga administrativa estritamente necessária |
+| **Prazo de aprovação / tramitação** | Pedido em qualquer dia útil antes da liberação aduaneira; aprovação **imediata** ou em até <mark>10 dias úteis</mark> | Até <mark>30 dias</mark> (exame por **ordem de chegada**) ou até <mark>60 dias</mark> (exame **simultâneo**, contados do dia seguinte ao encerramento do prazo de pedidos) |
+| **Recusa e apelação** | Aprovação garantida se completo e regular | Se indeferido, informar **razões** mediante solicitação + direito de **apelação ou novo exame** (art. 3.5, e) |
+| **Quotas e alocação** | Não se destina a racionar quotas | Publicar volume/valor e datas de abertura/fechamento; considerar desempenho prévio, **novos importadores** e importadores de produtos de PEDs/PMDRs; permitir escolha livre da fonte se quota não for alocada por país |
+
+- **Instituições, notificações, controvérsias, exame e reservas (arts. 4º a 8º, p. 59–62):**
+  - **Comitê sobre Licenciamento de Importações (art. 4º):** representantes de todos os Membros, elege Presidente e Vice-Presidente, reúne-se sempre que necessário.
+  - **Notificação ao Comitê (art. 5º):** instituir ou alterar procedimentos → notificar o Comitê em até <mark>60 dias a contar da publicação</mark> (5.1). **Contranotificação (5.5):** se outro Membro não notificar mesmo após contato, qualquer Membro interessado pode **ele mesmo notificar** o procedimento ao Comitê.
+  - **Consultas e controvérsias (art. 6º):** arts. XXII e XXIII do GATT 1994 + ESC (OSC).
+  - **Exame periódico (art. 7º):** Comitê examina implementação/operação ao menos <mark>1× a cada 2 anos</mark> (com relatório factual da Secretaria baseado nas notificações e no **questionário anual** obrigatório dos Membros) e informa ao **Conselho para o Comércio de Bens**.
+  - **Reservas e legislação interna (art. 8º):** **vedadas reservas** sem consentimento dos demais Membros (8.1); harmonizar legislação interna até a entrada em vigor da OMC e informar mudanças ao Comitê (8.2).
+
+> [!tip]- Lupa: quadro-relâmpago de prazos dos 3 acordos da Rodada Uruguai (TBT × PSI × Licenciamento)
+> **A ideia em uma frase:** as bancas misturam os prazos de **exame periódico** e de **tramitação/notificação** entre os 3 acordos — decore os números em bloco.
+> **O passo a passo:**
+> - **Exames periódicos:** **TBT** = anual + **trienal (3 anos)** pelo Comitê TBT; **PSI** = **a cada 3 anos** pela **Conferência Ministerial**; **Licenciamento** = **a cada 2 anos** pelo Comitê (com questionário **anual**).
+> - **Prazos operacionais:** **TBT (Normas, Anexo 3)** = programa a cada **6 meses**, comentários por **≥ 60 dias**; **PSI** = **5 dias úteis** (Relatório de Liberação), **2 dias** (abrir exame independente), **8 dias úteis** (decisão vinculante); **Licenciamento** = **21 dias** (publicação prévia e prazo mínimo de pedido), **1 a 3 órgãos**, **10 dias úteis** (automático), **30 dias / 60 dias** (não automático: chegada / simultâneo), **60 dias** (notificação ao Comitê).
+> **O erro clássico:** trocar **10 dias úteis** (licenciamento automático) por **30/60 dias** (não automático), achar que o exame do PSI é feito por um Comitê (é pela **Conferência Ministerial**), ou confundir o teto de **3 órgãos** do licenciamento.
+
+> [!info]- Ponte
+> - [[#Restrições quantitativas: a proibição do art. XI e as exceções, inclusive balanço de pagamentos (GATT, arts. XI e XII)]]: o uso excepcional do licenciamento não automático para administrar quotas permitidas no GATT.
+> - [[#Acordo TBT: centros de informação, assistência técnica, tratamento especial (PED), Comitê TBT, controvérsias e reservas (arts. 10 a 15 e Anexo 2)]]: comparação direta entre os exames periódicos e a vedação de reservas sem consentimento dos demais Membros.
+
+### Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Marco e propósito (p. 63–64):** **primeiro acordo multilateral celebrado pela OMC desde 1995**; adotado em Bali em **7/12/2013**, entrou em vigor em <mark>22/02/2017</mark> (com 112 dos 164 membros, segundo o PDF), data que o **Decreto 9.326/2018** (que o promulgou no Brasil) registra como a da vigência do Protocolo de Emenda para o Brasil no plano externo. Visa esclarecer e aperfeiçoar os <mark>arts. V, VIII e X do GATT 1994</mark> (liberdade de trânsito, taxas/formalidades e publicação/administração) para agilizar a circulação, a liberação e o despacho aduaneiro de bens, inclusive em trânsito, e reduzir burocracia.
+- **Art. 1º — Publicação, internet e centros de informação (p. 64–66):** publicar imediatamente, de forma não discriminatória e acessível, 10 itens-chave (procedimentos e formulários; alíquotas aplicadas; taxas e encargos; classificação e valoração; regras de origem; restrições/proibições; penalidades; recursos/revisões; acordos comerciais; gestão de quotas tarifárias). Disponibilizar pela **internet** a descrição prática (sempre que viável em um dos idiomas oficiais da OMC), formulários e contatos dos **centros de informação** (inclusive regionais em uniões aduaneiras; incentivo à gratuidade — se cobrados, limitados ao custo aproximado). Não obriga publicar em outro idioma salvo o item 2.2.
+- **Art. 2º — Comentários prévios, publicação antecipada e consultas (p. 66–67):** dar oportunidade de comentários e publicar leis/regulamentos de aplicação geral antes da entrada em vigor — **excluídas** (2.1.3) alterações de alíquotas tarifárias, medidas mitigatórias, medidas cuja eficácia seria prejudicada, medidas urgentes e alterações menores. Estabelecer consultas regulares entre órgãos de fronteira e operadores.
+- **Art. 3º — Soluções antecipadas (p. 67–69):** decisão **escrita** emitida **antes da importação** em prazo pré-determinado:
+  - **Escopo obrigatório (3.9, a):** <mark>classificação tarifária</mark> e <mark>origem do bem</mark>. **Escopo incentivado (3.9, b):** métodos de valoração aduaneira, requisitos de isenção/redução, quotas e outras matérias.
+  - **Vinculação e revogação (3.4 e 3.5):** **vinculante para o Membro** em relação ao requerente (pode ser vinculante também para o requerente). Revogação/modificação/invalidação **com efeito retroativo** só é permitida se a decisão baseou-se em <mark>informações incompletas, incorretas, falsas ou que induzam a erro</mark>. Recusa permitida se a questão estiver pendente ou já decidida em órgão governamental ou tribunal (3.2). Requerente tem direito a **revisão** (3.7).
+- **Art. 4º — Procedimentos de recurso ou revisão (p. 69–70):** contra decisão administrativa da Aduana, direito a recurso/revisão **administrativo** (autoridade superior ou independente) **e/ou judicial** (a lei interna pode exigir iniciar a via administrativa antes da judicial, 4.2); informar razões da decisão; demora injustificada ou fora do prazo legal garante direito a novo recurso; incentivo a estender a outros órgãos de fronteira.
+- **Art. 5º — Imparcialidade, retenção e segundo teste (p. 70):** notificações de controles/inspeções reforçadas (alimentos, bebidas, rações) baseadas em risco, restritas aos pontos pertinentes e revogadas imediatamente quando cessar a causa. Informar imediatamente o transportador ou importador em caso de **retenção** para inspeção (5.2). Possibilidade de **segundo teste** de amostra quando o primeiro for desfavorável (5.3).
+- **Art. 6º — Taxas, encargos e penalidades (p. 71–72):**
+  - **Taxas de processamento aduaneiro (6.1 e 6.2):** não abrange direitos aduaneiros nem tributos internos do art. III do GATT; exige publicação prévia e intervalo adequado (salvo urgência); limitadas ao <mark>custo aproximado dos serviços prestados</mark> (não precisam vincular-se a operação específica se estreitamente relacionadas ao processamento aduaneiro); revisão periódica para reduzir número e diversidade.
+  - **Penalidades aduaneiras (6.3):** impostas **unicamente sobre os responsáveis** pela infração; proporcionais ao grau e gravidade; evitar conflitos de interesse ou incentivos à aplicação excessiva; explicação por escrito da infração e da base legal; **revelação espontânea** antes da descoberta incentivada como atenuante (6.3.6); aplica-se também ao trânsito de passagem.
+
+> [!quote]- Texto literal: AFC, arts. 3.4, 3.5 e 3.9, a (Decreto 9.326/2018, Planalto, conferido em 14/12/2026)
+> **Art. 3.4:** Quando um Membro revogar, modificar ou invalidar uma solução antecipada, este Membro notificará por escrito o requerente, expondo os fatos pertinentes e o fundamento para sua decisão. Um Membro só poderá revogar, modificar ou invalidar soluções antecipadas, com efeitos retroativos, se a decisão houver sido baseada em informações incompletas, incorretas, falsas ou que induzam a erro.
+> **Art. 3.5:** Uma solução antecipada emitida por um Membro será vinculante para tal Membro no que diz respeito ao requerente que a solicitou. O Membro poderá determinar que a solução antecipada seja vinculante também para o requerente.
+> **Art. 3.9 (a):** uma solução antecipada é uma decisão por escrito fornecida por um Membro a um requerente antes da importação de um bem abrangido pelo requerimento, que estabelece o tratamento que tal Membro concederá ao bem no momento da sua importação, em relação: (i) à classificação tarifária do bem; (ii) à origem do bem.
+
+> [!info]- Ponte
+> - [[#Transparência, câmbio, subvenções e indústria nascente (GATT, arts. X, XV, XVI e XVIII)]]: o art. X do GATT que o AFC esclarece e aperfeiçoa.
+> - [[P2 - Legislação Aduaneira#Consulta: legitimados, forma, objeto e efeitos (Decreto 70.235, arts. 46 a 51; RA, art. 790, §§ 2º e 3º; Lei 9.430, arts. 49 e 50)]]: o paralelo nacional das soluções antecipadas (consulta de classificação fiscal e legislação aduaneira na RFB).
+
+### AFC: liberação e despacho aduaneiro — processamento antecipado, gestão de risco, pós-despacho, operadores autorizados (OEA), remessas expressas e perecíveis (art. 7º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Os 9 pilares operacionais do art. 7º do AFC (p. 73–78):**
+  1. **Processamento antecipado (7.1):** permitir entrega antecipada de documentos e manifestos (inclusive eletrônicos) antes da chegada da carga para agilizar a liberação.
+  2. **Pagamento eletrônico (7.2):** opção de pagamento eletrônico de direitos, tributos e encargos aduaneiros.
+  3. **Separação entre liberação e determinação final dos tributos (7.3):** liberar bens antes da determinação final mediante **garantia** (fiança, depósito etc.) limitada ao montante final devido (podendo cobrir multas se houver infração) e liberada quando não mais necessária.
+  4. **Gestão de risco (7.4):** concentrar controles em cargas de <mark>alto risco</mark>, agilizar <mark>baixo risco</mark> (+ seleção aleatória), sem discriminação arbitrária ou restrição disfarçada (critérios: SH, natureza, origem, procedência, valor, histórico, modal).
+  5. **Auditoria pós-despacho (7.5):** seleção baseada em risco, condução transparente, notificação de resultados/razões, uso em processos administrativos ou judiciais e retroalimentação da gestão de risco.
+  6. **Tempo médio de liberação (7.6):** incentivo a calcular e publicar periodicamente (ex.: *Estudo sobre o Tempo de Liberação* da **OMA**).
+  7. **Operadores autorizados — base do OEA (7.7):** qualificação por critérios publicados (histórico de cumprimento, gestão de registros, solvência financeira, segurança da cadeia — sem discriminar PMEs). Deve conceder <mark>pelo menos 3 das 7 medidas</mark>: (a) menor documentação; (b) menos inspeções físicas; (c) liberação agilizada; (d) pagamento diferido; (e) garantias globais ou reduzidas; (f) declaração aduaneira única periódica; (g) despacho nas instalações do operador. Facultar negociação de **reconhecimento mútuo** (7.7.5).
+  8. **Remessas expressas (7.8):** ao menos para carga aérea sob controle aduaneiro; documentação mínima, liberação rápida e esforço para fixar limite *de minimis* sem cobrança de direitos (⚠️ não alcança tributos internos do art. III do GATT, como IVA e seletivos, 7.8.2.d).
+  9. **Bens perecíveis (7.9):** liberação no menor tempo possível (inclusive **fora do expediente** em casos excepcionais), prioridade em exames, armazenamento adequado (inclusive do importador aprovado) e comunicação escrita dos motivos em atraso significativo.
+
+> [!tip]- Lupa: o art. 7º do AFC e o DNA da Q48 (AFRFB 2023)
+> **A ideia em uma frase:** o AFC moderniza o despacho em 3 movimentos — **antes** (antecipado + solução antecipada), **na fronteira** (gestão de risco + OEA + separação da garantia + perecíveis) e **depois** (auditoria pós-despacho).
+> **O passo a passo:** associe cada expressão que a FGV usa em enunciado ao artigo certo: (1) "gerenciamento de riscos" → art. 7.4; (2) "coordenação entre órgãos de governo" → art. 8º; (3) "tecnologias e padrões internacionais / guichê único" → art. 10.3 e 10.4; (4) "operador autorizado" → art. 7.7 (mínimo **3 de 7** benefícios).
+> **O erro clássico:** achar que o limite *de minimis* das remessas expressas (art. 7.8.2.d) isenta também tributos internos como IVA/ICMS/IBS (o texto exclui expressamente tributos internos compatíveis com o art. III do GATT), ou exigir todos os 7 benefícios para o operador autorizado (basta pelo menos **3**).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]: parametrização (canais verde/amarelo/vermelho/cinza) como expressão da gestão de risco do art. 7.4.
+> - [[P2 - Legislação Aduaneira#Tráfego postal e remessas internacionais (RA, art. 668)]]: o tratamento das remessas expressas/internacionais no Brasil.
+
+### AFC: cooperação de fronteira, guichê único, proibição de PSI/despachante obrigatório, regimes aduaneiros, trânsito e cooperação aduaneira (arts. 8º a 12)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Art. 8º — Cooperação entre órgãos de fronteira (p. 78):** (1) **interna** (autoridades/órgãos do próprio país cooperam e coordenam controles); (2) **externa** (com países de fronteira comum: alinhamento de dias úteis/horários, procedimentos, instalações comuns, controles conjuntos e ponto único de controle).
+- **Art. 9º — Circulação sob controle aduaneiro (p. 79):** permitir circulação de bens destinados à importação de uma unidade aduaneira de entrada para outra no território para liberação/despacho.
+- **Art. 10 — Formalidades de importação, exportação e trânsito (p. 79–83):**
+  - **Simplificação e cópias (10.1–10.2):** revisar formalidades para reduzir tempo/custo; aceitar cópias (inclusive se outro órgão nacional já tem o original); <mark>vedado exigir original ou cópia de declarações de exportação</mark> apresentadas à aduana do país exportador como requisito para importação (10.2.3).
+  - **Normas internacionais e Guichê Único (10.3–10.4):** usar normas internacionais; buscar estabelecer **Guichê Único** (ponto único de entrada de documentos — o já entregue ao guichê único não deve ser pedido de novo por órgão participante, salvo exceções urgentes/limitadas públicas).
+  - **Proibição de PSI para classificação e valoração (10.5):** <mark>Membros NÃO exigirão inspeção pré-embarque em relação à classificação tarifária e valoração aduaneira</mark> (incentivados a não criar novas exigências de outros tipos de PSI).
+    - **Ressalva de rodapé (p. 129):** o art. 10.5 refere-se às inspeções abrangidas pelo Acordo PSI e **não impede inspeções pré-embarque para fins sanitários e fitossanitários (SPS)**.
+  - **Uso de despachantes aduaneiros (10.6):** a partir da entrada em vigor do AFC, <mark>vedado introduzir o uso obrigatório de despachantes aduaneiros</mark> (quem já exige pode manter, com notificação e regras transparentes/objetivas de licenciamento).
+  - **Uniformidade, bens rejeitados e regimes especiais (10.7–10.9):** procedimentos uniformes no território (admitida diferenciação por risco, tipo de bem, modal, isenção ou SPS); **bens rejeitados** por SPS/TBT podem ser reembarcados/devolvidos ao exportador ou terceiro indicado; previsão de **admissão temporária**, **aperfeiçoamento ativo** (entrada desonerada p/ industrialização/processamento/reparo e posterior exportação) e **aperfeiçoamento passivo** (exportação temporária p/ industrialização/reparo e reimportação desonerada).
+- **Art. 11 — Liberdade de trânsito (p. 83–85):** sem encargos exceto taxas de transporte ou proporcionais às despesas administrativas/custo do serviço; proibidas restrições voluntárias; tratamento não menos favorável; infraestrutura separada incentivada; <mark>vedado aplicar regulamentos técnicos ou avaliação de conformidade do Acordo TBT a bens em trânsito</mark> (11.8); processamento antecipado; garantias globais/renováveis; **comboios aduaneiros ou acompanhamento fiscal** só em **riscos elevados** ou quando garantia não assegurar cumprimento (11.15); incentivo a nomear **coordenador nacional de trânsito** (11.17).
+- **Art. 12 — Cooperação aduaneira / troca de informações (p. 85–89):** troca a pedido escrito em casos concretos com **dúvida razoável** sobre veracidade/exatidão de declaração, **após verificação prévia** pelo solicitante; estrito **sigilo** (mesmo nível do solicitado; uso exclusivo para a finalidade declarada; sem autorização escrita não se divulga nem se usa em processo criminal/judicial se exigido compromisso); resposta na medida do possível em <mark>90 dias</mark> (12.6.1, e), abrangendo declaração + fatura comercial, romaneio, certificado de origem e conhecimento de carga. Possibilidade de adiamento/recusa (12.7), reciprocidade (12.8) e limitações (não obriga iniciar investigações, traduzir, mudar formato ou período de guarda, 12.10); violação de sigilo permite suspender cooperação (12.11).
+
+> [!tip]- Lupa: as 4 proibições literais dos arts. 10 e 11 do AFC
+> **A ideia em uma frase:** o AFC não é só "boas intenções" — nos arts. 10 e 11 há **4 proibições duras** que caem como pegadinha literal.
+> **O passo a passo:** (1) **Não exigir declaração de exportação** entregue ao país exportador como requisito para importar (10.2.3); (2) **Não exigir PSI para classificação tarifária e valoração aduaneira** (10.5.1 — note que o Acordo PSI de 1994 permitia, mas o AFC de 2017 baniu essas duas finalidades!); (3) **Não introduzir obrigatoriedade nova de despachante aduaneiro** (10.6.1 — cláusula de *standstill*); (4) **Não aplicar regulamentos técnicos nem avaliação de conformidade do TBT a bens em trânsito** (11.8).
+> **O erro clássico:** dizer que o AFC **extinguiu** o uso obrigatório de despachantes aduaneiros em todos os países (ele proíbe **introduzir** nova obrigatoriedade), ou dizer que o AFC baniu **toda** inspeção pré-embarque (baniu para **classificação tarifária e valoração aduaneira**).
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]]: o Portal Único Siscomex como concretização do Guichê Único (art. 10.4).
+> - [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]]: contraste direto entre o PSI (1994) e a vedação do art. 10.5 do AFC.
+
+### AFC: Seção II — Tratamento Especial e Diferenciado (Categorias A, B e C, alerta antecipado, Grupo de Peritos e carência no OSC) (arts. 13 a 22)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Princípio (art. 13, p. 89):** a implementação da Seção I (arts. 1º–12) por **PEDs** e **PMDRs** vincula-se à sua **capacidade de implementação** — enquanto faltar capacidade, a implementação não será exigida. Cada PED e PMDR **autodesigna individualmente** suas disciplinas nas **3 Categorias** (art. 14, p. 90):
+
+| Categoria / Mecanismo | Regra geral | PED (País em Desenvolvimento) | PMDR (Menor Desenv. Relativo) |
+| --- | --- | --- | --- |
+| **Categoria A** (art. 14–15) | Implementação imediata (sem transição) | Na **entrada em vigor** do AFC | Em até **1 ano** após a entrada em vigor |
+| **Categoria B** (art. 14, 16) | Após **período de transição** (sem assistência externa) | Notifica lista/datas indicativas na vigência; datas definitivas em **1 ano** | Notifica lista em **1 ano**; confirma/datas definitivas em **+2 anos** |
+| **Categoria C** (art. 14, 16) | Após transição **+ assistência e capacitação** | Notifica lista/necessidades na vigência; arranjos em **1 ano**; datas definitivas em **+18 meses** | Lista em **1 ano**; necessidades em **+1 ano**; arranjos/indicativas em **+2 anos**; definitivas em **+18 meses** |
+| **Alerta antecipado** (art. 17.1) | Aviso ao Comitê antes do vencimento da data definitiva | Até <mark>120 dias</mark> antes | Até <mark>90 dias</mark> antes |
+| **Prorrogação automática** (art. 17.2) | Direito sem ação suplementar do Comitê | Até <mark>18 meses</mark> | Até <mark>3 anos</mark> |
+| **Carência no OSC** (art. 20) | Inaplicabilidade dos arts. XXII/XXIII GATT e ESC | Cat. A: <mark>2 anos</mark> da vigência | Cat. A: <mark>6 anos</mark> da vigência; Cat. B ou C: <mark>8 anos</mark> da implementação |
+
+- **Incapacidade persistente na Categoria C e Grupo de Peritos (art. 18, p. 94–95):** se o PED/PMDR continuar sem capacidade para Cat. C, notifica o Comitê → Comitê cria **Grupo de Peritos** em até **60 dias** (**5 indivíduos independentes** equilibrados entre PEDs e desenvolvidos; ao menos 1 de PMDR se o caso envolver PMDR; se não houver consenso em 20 dias, o Diretor-Geral decide) → recomendação em **120 dias**. Durante o rito, o ESC fica suspenso (para PED: até a 1ª reunião do Comitê após a recomendação; para PMDR: até decisão do Comitê ou **24 meses**, o que ocorrer primeiro).
+- **Transferência entre Categorias B e C (art. 19, p. 95–96):** permitida por notificação ao Comitê (de B → C exige informar assistência necessária; para PMDR, nova data > **4 anos** após a data original de B exige aprovação do Comitê).
+- **Assistência e relatórios de doadores (arts. 21 e 22, p. 97–99):** doadores facilitam assistência/capacitação em termos acordados (Comitê realiza ≥ **1 sessão específica/ano**); doadores reportam **anualmente** montantes desembolsados nos últimos 12 meses e empenhados para os próximos 12 meses.
+
+> [!info]- Ponte
+> - [[#Acordo TBT: centros de informação, assistência técnica, tratamento especial (PED), Comitê TBT, controvérsias e reservas (arts. 10 a 15 e Anexo 2)]]: enquanto o TBT prevê exceções pontuais pelo Comitê (art. 12.8), o AFC inovou com autodesignação em Categorias A/B/C e carência no OSC.
+
+### AFC: Seção III — Comitê de Facilitação, Comitê Nacional, disposições finais, OSC e reservas (arts. 23 e 24)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Comitê de Facilitação do Comércio (art. 23.1, p. 99–100):** aberto a todos os Membros, elege presidente, reúne-se ao menos <mark>1× ao ano</mark>; articulação estreita com a **OMA** e outras organizações; examina funcionamento e implementação <mark>4 anos após a entrada em vigor</mark> e periodicamente a partir de então (23.1.6).
+- **Comitê Nacional de Facilitação do Comércio (art. 23.2, p. 100):** cada Membro **estabelecerá e/ou manterá** um Comitê Nacional (ou designará mecanismo existente) para coordenação nacional e implementação do AFC.
+- **Disposições finais (art. 24, p. 100–101):** todas as disposições são **vinculantes** para todos os Membros (24.2); abordagens regionais em uniões aduaneiras admitidas (24.5); **não limita** o GATT 1994 nem menoscaba TBT ou SPS (24.6); exceções/isenções do GATT aplicam-se (24.7); consultas e controvérsias sob arts. XXII/XXIII do GATT e ESC, salvo regra expressa em contrário (como o art. 20) (24.8); <mark>vedadas reservas sem consentimento dos demais Membros</mark> (24.9); anexos das Categorias A, B e C são parte integrante do Acordo (24.10–24.11).
+
+> [!info]- Ponte
+> - [[#Acordo sobre Procedimentos para o Licenciamento de Importações: licenciamento automático × não automático, Comitê, notificações e exame (arts. 2º a 8º)]]: comparação dos prazos de revisão dos 4 acordos — TBT (anual + 3 anos), PSI (3 anos, Conferência Ministerial), Licenciamento (2 anos) e AFC (4 anos + periodicamente).
+
+## Convenção de Quioto Revisada e Marco SAFE (OMA)
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
+
+> [!info] Fonte e data do texto
+> **Lastro `[externa]` (18/12/2026):** itens `2.4.2` (Convenção de Quioto Revisada) e `2.4.3` (Marco SAFE) do conteúdo programático provisório RFB (retificado em 30/11/2026), ausentes no pacote original de Comércio Internacional.
+> **Fontes consultadas:** `Decreto 10.276/2020` ([Planalto](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/D10276.htm)) e diretrizes do Marco SAFE da OMA / Programa OEA ([Portal Gov.br — Receita Federal](https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/importacao-e-exportacao/oea)).
+
+> [!warning]- Pendência de texto literal oficial
+> O download direto de `D10276.htm` no Planalto retornou bloqueio de rede no terminal em 18/12/2026; falta salvar o HTML em `.vault-meta/leis/` e colar o callout `[!quote]- Texto literal` dos arts. 2º, 4º, 6º, 8º, 12 e 13 da Convenção de Quioto Revisada.
+
+### Convenção de Quioto Revisada — CQR (OMA; Decreto 10.276/2020)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que é (`[externa]` — Planalto, `Decreto 10.276/2020`):** é o *Protocolo de Revisão da Convenção Internacional para a Simplificação e a Harmonização dos Regimes Aduaneiros*, concluído em Bruxelas em **26/06/1999** sob os auspícios da **Organização Mundial das Aduanas (OMA)** e promulgado no Brasil pelo <mark>Decreto nº 10.276, de 13/03/2020</mark>.
+- **Objetivo central:** modernizar, simplificar e harmonizar procedimentos aduaneiros entre países, equilibrando **facilitação do comércio** e **controle aduaneiro eficaz** (uso de gestão de riscos, transparência, tecnologia da informação e previsibilidade).
+- **Estrutura normativa em 3 partes:**
+
+| Parte | Caráter e adesão | Conteúdo |
+| --- | --- | --- |
+| **Corpo da Convenção** | Obrigatório | Cláusulas gerais de governança, adesão, vigência, emendas e **Comitê de Gestão** (`art. 6º`) |
+| **Anexo Geral** | <mark>Vinculativo e obrigatório</mark> para todas as Partes (`art. 12`) | Princípios e regras essenciais aplicáveis a **todos** os regimes aduaneiros; contém **Definições**, **Normas** e **Normas Transitórias** |
+| **Anexos Específicos** | **Adesão modular** (a Parte escolhe quais Anexos ou Capítulos aceitar) | Regimes e procedimentos específicos (chegada, depósito, trânsito, exportação etc.); contêm **Definições**, **Normas** e **Práticas Recomendadas** |
+
+- **Hierarquia das disposições e Diretrizes:**
+  - **Normas:** aplicação essencial e obrigatória para a harmonização e simplificação;
+  - **Normas Transitórias (no Anexo Geral):** normas obrigatórias com prazo mais longo para adaptação das legislações internas;
+  - **Práticas Recomendadas (nos Anexos Específicos):** padrões desejáveis de excelência; <mark>admitem formulação de reservas</mark> pela Parte que não puder aplicá-las integralmente (`art. 12`);
+  - **Diretrizes (*Guidelines*):** textos explicativos que acompanham cada Anexo, <mark>sem caráter vinculante</mark> para as Partes Contratantes.
+- **Prazos de implementação (`art. 13`):** <mark>36 meses</mark> para aplicar as Normas do Anexo Geral, dos Anexos Específicos/Capítulos aceitos e das Práticas Recomendadas aceitas; <mark>60 meses</mark> para aplicar as **Normas Transitórias** do Anexo Geral (contados da entrada em vigor para a Parte).
+- **Comitê de Gestão (`art. 6º`):** composto por todas as Partes Contratantes; acompanha a aplicação da CQR, promove uniformidade de interpretação, analisa propostas de emenda e avalia pedidos de prorrogação de prazos.
 
 > [!abstract] Pontes
-> - [[P2 - Legislação Aduaneira#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]]: habilitação legal do importador brasileiro para promover o despacho (razão da vedação ao DDP na importação).
-> - [[P2 - Legislação Aduaneira#Despacho de exportação: conceito, DU-E, documentos e locais (RA, arts. 580 a 588)]]: responsabilidade legal do exportador brasileiro pelo despacho de exportação (razão da adaptação do EXW).
+> - [[#Sistema Harmonizado (SH): Convenção de Bruxelas (OMA), funções e estrutura de 6 dígitos (21 seções e 96 capítulos)]]: outro grande tratado administrado pela **OMA** (não confundir com a OMC!).
+> - [[#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]]: o AFC é da **OMC** (Decreto 9.326/2018) e dialoga diretamente com os princípios de simplificação da CQR.
+
+### Marco SAFE (OMA): 4 elementos básicos, 3 pilares e OEA
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **O que é (`[externa]` — OMA / Portal Gov.br RFB):** *Framework of Standards to Secure and Facilitate Global Trade* (Estrutura Normativa para Assegurar e Facilitar o Comércio Global), adotado em **2005** pela **Organização Mundial das Aduanas (OMA)** para proteger a cadeia logística internacional contra ameaças (terrorismo, tráfico, ilícitos) sem travar o comércio legítimo.
+- **Os 4 elementos básicos (centrais) do Marco SAFE:**
+  1. **Informação eletrônica antecipada:** harmonizar a transmissão prévia de dados eletrônicos das cargas (importação, exportação e trânsito) para análise de risco antes da chegada/saída;
+  2. **Gerenciamento de riscos coerente:** adotar metodologia consistente para identificar remessas de alto risco;
+  3. **Inspeção na origem (equipamentos não intrusivos):** mediante solicitação fundamentada do país de destino, a aduana de origem inspeciona cargas/contêineres de alto risco usando preferencialmente equipamentos de detecção não intrusiva (*scanners*, detectores de radiação);
+  4. **Benefícios tangíveis às empresas:** conceder facilidades aduaneiras concretas aos operadores privados que cumpram padrões de segurança e conformidade.
+- **Os 3 Pilares de cooperação do Marco SAFE:**
+
+| Pilar | Relação | Foco e reflexo no Brasil |
+| --- | --- | --- |
+| **Pilar 1 (2005)** | **Aduana–Aduana (`C2C`)** | Cooperação mútua entre aduanas, intercâmbio automatizado de informações, gestão coordenada de riscos e **Acordos de Reconhecimento Mútuo (ARM)** de OEA |
+| **Pilar 2 (2005)** | **Aduana–Empresa (`C2B`)** | Parceria público-privada que fundamenta o programa **Operador Econômico Autorizado (OEA)**: conformidade + segurança física em troca de agilidade no despacho |
+| **Pilar 3 (incluído em 2015)** | **Aduana–Outras Agências Governamentais (`C2G`)** | Integração da aduana com demais órgãos intervenientes (Anvisa, Mapa/Vigiagro, Inmetro etc.), **Gestão Coordenada de Fronteiras**, **Janela Única** (*Single Window* → Portal Único) e **OEA-Integrado** |
+
+> [!tip]- Lupa: Confronto rápido — CQR × Marco SAFE × AFC (OMA vs. OMC)
+> - **A ideia:** a banca mistura o órgão (OMA × OMC) e o foco principal (simplificação de regimes × segurança da cadeia/OEA × facilitação multilateral vinculada ao GATT).
+> - **Passo a passo para não trocar:**
+>   1. **CQR (1999 / Decreto 10.276/2020) → OMA:** foco em **simplificação e harmonização de regimes aduaneiros**; tem Anexo Geral obrigatório (36/60 meses) e Anexos Específicos modulares.
+>   2. **Marco SAFE (2005; Pilar 3 em 2015) → OMA:** foco em **segurança + facilitação da cadeia logística**; é o berço do **OEA** (Pilar 2) e do **OEA-Integrado** (Pilar 3).
+>   3. **AFC (2013 / Decreto 9.326/2018) → OMC:** acordo multilateral da **OMC** (não da OMA!) que torna vinculantes medidas de transparência, soluções antecipadas, liberação rápida e cooperação aduaneira.
+> - **O erro clássico:** atribuir a CQR ou o Marco SAFE à **OMC**, ou dizer que o Marco SAFE tem apenas 2 pilares (eram 2 em 2005; desde **2015** são **3 pilares**, com a entrada do `C2G`).
+
+> [!abstract] Pontes
+> - [[P2 - Legislação Aduaneira#Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)]]: disciplina interna do **OEA** no Brasil (RA, art. 814-A e LC 225/2026, arts. 33 a 39).
+> - [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]]: expressão brasileira da Janela Única (*Single Window*) e do Pilar 3 (`C2G`).
+> - [[#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]]: facilitação comercial no âmbito da **OMC**.
 
 ## Classificação fiscal de mercadorias
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
@@ -2106,511 +2461,290 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > **Como cobrou:** Consulta de classificação fiscal NCM à RFB (Decreto 70.235/1972) — Dizer que não há previsão legal de consulta sobre classificação de mercadorias na NCM; a certa é "(D) I e III, apenas."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q59]]
 
-## Convenção de Quioto Revisada e Marco SAFE (OMA)
+## Termos comerciais internacionais (Incoterms)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–B): [[06 - Incoterms 2020]]
 
 > [!info] Fonte e data do texto
-> **Lastro `[externa]` (18/12/2026):** itens `2.4.2` (Convenção de Quioto Revisada) e `2.4.3` (Marco SAFE) do conteúdo programático provisório RFB (retificado em 30/11/2026), ausentes no pacote original de Comércio Internacional.
-> **Fontes consultadas:** `Decreto 10.276/2020` ([Planalto](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/D10276.htm)) e diretrizes do Marco SAFE da OMA / Programa OEA ([Portal Gov.br — Receita Federal](https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/importacao-e-exportacao/oea)).
-
-> [!warning]- Pendência de texto literal oficial
-> O download direto de `D10276.htm` no Planalto retornou bloqueio de rede no terminal em 18/12/2026; falta salvar o HTML em `.vault-meta/leis/` e colar o callout `[!quote]- Texto literal` dos arts. 2º, 4º, 6º, 8º, 12 e 13 da Convenção de Quioto Revisada.
-
-### Convenção de Quioto Revisada — CQR (OMA; Decreto 10.276/2020)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **O que é (`[externa]` — Planalto, `Decreto 10.276/2020`):** é o *Protocolo de Revisão da Convenção Internacional para a Simplificação e a Harmonização dos Regimes Aduaneiros*, concluído em Bruxelas em **26/06/1999** sob os auspícios da **Organização Mundial das Aduanas (OMA)** e promulgado no Brasil pelo <mark>Decreto nº 10.276, de 13/03/2020</mark>.
-- **Objetivo central:** modernizar, simplificar e harmonizar procedimentos aduaneiros entre países, equilibrando **facilitação do comércio** e **controle aduaneiro eficaz** (uso de gestão de riscos, transparência, tecnologia da informação e previsibilidade).
-- **Estrutura normativa em 3 partes:**
-
-| Parte | Caráter e adesão | Conteúdo |
-| --- | --- | --- |
-| **Corpo da Convenção** | Obrigatório | Cláusulas gerais de governança, adesão, vigência, emendas e **Comitê de Gestão** (`art. 6º`) |
-| **Anexo Geral** | <mark>Vinculativo e obrigatório</mark> para todas as Partes (`art. 12`) | Princípios e regras essenciais aplicáveis a **todos** os regimes aduaneiros; contém **Definições**, **Normas** e **Normas Transitórias** |
-| **Anexos Específicos** | **Adesão modular** (a Parte escolhe quais Anexos ou Capítulos aceitar) | Regimes e procedimentos específicos (chegada, depósito, trânsito, exportação etc.); contêm **Definições**, **Normas** e **Práticas Recomendadas** |
-
-- **Hierarquia das disposições e Diretrizes:**
-  - **Normas:** aplicação essencial e obrigatória para a harmonização e simplificação;
-  - **Normas Transitórias (no Anexo Geral):** normas obrigatórias com prazo mais longo para adaptação das legislações internas;
-  - **Práticas Recomendadas (nos Anexos Específicos):** padrões desejáveis de excelência; <mark>admitem formulação de reservas</mark> pela Parte que não puder aplicá-las integralmente (`art. 12`);
-  - **Diretrizes (*Guidelines*):** textos explicativos que acompanham cada Anexo, <mark>sem caráter vinculante</mark> para as Partes Contratantes.
-- **Prazos de implementação (`art. 13`):** <mark>36 meses</mark> para aplicar as Normas do Anexo Geral, dos Anexos Específicos/Capítulos aceitos e das Práticas Recomendadas aceitas; <mark>60 meses</mark> para aplicar as **Normas Transitórias** do Anexo Geral (contados da entrada em vigor para a Parte).
-- **Comitê de Gestão (`art. 6º`):** composto por todas as Partes Contratantes; acompanha a aplicação da CQR, promove uniformidade de interpretação, analisa propostas de emenda e avalia pedidos de prorrogação de prazos.
-
-> [!abstract] Pontes
-> - [[#Sistema Harmonizado (SH): Convenção de Bruxelas (OMA), funções e estrutura de 6 dígitos (21 seções e 96 capítulos)]]: outro grande tratado administrado pela **OMA** (não confundir com a OMC!).
-> - [[#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]]: o AFC é da **OMC** (Decreto 9.326/2018) e dialoga diretamente com os princípios de simplificação da CQR.
-
-### Marco SAFE (OMA): 4 elementos básicos, 3 pilares e OEA
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **O que é (`[externa]` — OMA / Portal Gov.br RFB):** *Framework of Standards to Secure and Facilitate Global Trade* (Estrutura Normativa para Assegurar e Facilitar o Comércio Global), adotado em **2005** pela **Organização Mundial das Aduanas (OMA)** para proteger a cadeia logística internacional contra ameaças (terrorismo, tráfico, ilícitos) sem travar o comércio legítimo.
-- **Os 4 elementos básicos (centrais) do Marco SAFE:**
-  1. **Informação eletrônica antecipada:** harmonizar a transmissão prévia de dados eletrônicos das cargas (importação, exportação e trânsito) para análise de risco antes da chegada/saída;
-  2. **Gerenciamento de riscos coerente:** adotar metodologia consistente para identificar remessas de alto risco;
-  3. **Inspeção na origem (equipamentos não intrusivos):** mediante solicitação fundamentada do país de destino, a aduana de origem inspeciona cargas/contêineres de alto risco usando preferencialmente equipamentos de detecção não intrusiva (*scanners*, detectores de radiação);
-  4. **Benefícios tangíveis às empresas:** conceder facilidades aduaneiras concretas aos operadores privados que cumpram padrões de segurança e conformidade.
-- **Os 3 Pilares de cooperação do Marco SAFE:**
-
-| Pilar | Relação | Foco e reflexo no Brasil |
-| --- | --- | --- |
-| **Pilar 1 (2005)** | **Aduana–Aduana (`C2C`)** | Cooperação mútua entre aduanas, intercâmbio automatizado de informações, gestão coordenada de riscos e **Acordos de Reconhecimento Mútuo (ARM)** de OEA |
-| **Pilar 2 (2005)** | **Aduana–Empresa (`C2B`)** | Parceria público-privada que fundamenta o programa **Operador Econômico Autorizado (OEA)**: conformidade + segurança física em troca de agilidade no despacho |
-| **Pilar 3 (incluído em 2015)** | **Aduana–Outras Agências Governamentais (`C2G`)** | Integração da aduana com demais órgãos intervenientes (Anvisa, Mapa/Vigiagro, Inmetro etc.), **Gestão Coordenada de Fronteiras**, **Janela Única** (*Single Window* → Portal Único) e **OEA-Integrado** |
-
-> [!tip]- Lupa: Confronto rápido — CQR × Marco SAFE × AFC (OMA vs. OMC)
-> - **A ideia:** a banca mistura o órgão (OMA × OMC) e o foco principal (simplificação de regimes × segurança da cadeia/OEA × facilitação multilateral vinculada ao GATT).
-> - **Passo a passo para não trocar:**
->   1. **CQR (1999 / Decreto 10.276/2020) → OMA:** foco em **simplificação e harmonização de regimes aduaneiros**; tem Anexo Geral obrigatório (36/60 meses) e Anexos Específicos modulares.
->   2. **Marco SAFE (2005; Pilar 3 em 2015) → OMA:** foco em **segurança + facilitação da cadeia logística**; é o berço do **OEA** (Pilar 2) e do **OEA-Integrado** (Pilar 3).
->   3. **AFC (2013 / Decreto 9.326/2018) → OMC:** acordo multilateral da **OMC** (não da OMA!) que torna vinculantes medidas de transparência, soluções antecipadas, liberação rápida e cooperação aduaneira.
-> - **O erro clássico:** atribuir a CQR ou o Marco SAFE à **OMC**, ou dizer que o Marco SAFE tem apenas 2 pilares (eram 2 em 2005; desde **2015** são **3 pilares**, com a entrada do `C2G`).
-
-> [!abstract] Pontes
-> - [[P2 - Legislação Aduaneira#Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)]]: disciplina interna do **OEA** no Brasil (RA, art. 814-A e LC 225/2026, arts. 33 a 39).
-> - [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]]: expressão brasileira da Janela Única (*Single Window*) e do Pilar 3 (`C2G`).
-> - [[#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]]: facilitação comercial no âmbito da **OMC**.
-
-## Câmbio, pagamentos e seguros no comércio internacional
-- [ ] status [dom:: 0] [peso:: 2]
-- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–B): [[08 - Mercado de Câmbio e Pagamentos Internacionais]]
-
-> [!info] Fonte e data do texto
-> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 9 (Estratégia, PDF de 31 págs: `inbox/RFB/Comercio-Internacional/9. Câmbio, Pagamento e Seguros no Co.pdf`). **Lote A (06/12/2026):** seções `9.1` a `9.5` (p. 3–25), 35 questões comentadas (`9.1.1`–`9.5.1`: 1 ESAF, 4 CESPE/CEBRASPE, 30 Adaptadas) e **Q50 (FGV 2023, RFB)**. *(Obs.: apesar do título da seção e do PDF, o PDF 9 trata apenas de câmbio — não traz capítulo específico sobre seguros.)*
-> **Fonte oficial conferida em `.vault-meta/leis/`:** `Decreto 6.306/2007` (`RIOF`, Planalto, baixado 06/12/2026), arts. 11 e 12 (lastro da Q50 FGV 2023).
-> **Fontes oficiais pendentes (`⚠️` atenção normativa):** o PDF 9 referencia `Resolução CMN 3.568/2008`, `Circular BACEN 3.691/2013` e `Circular BACEN 4.002/2020`, normas anteriores ao Novo Marco Legal do Câmbio (`Lei 14.286/2021` e `Resolução BCB 277/2022`). **Atualização (14/12/2026):** a Lei 14.286 foi conferida no Planalto e a Res. BCB 277 na API de normativos do BCB; os itens conferidos trazem a marca "conferido" (liberdade, taxa e responsabilidade, contrato, cancelamento e receita de exportação nesta seção; autorização, limites por instituição, IOF e IRRF em [[#Contratação de câmbio (complemento): autorizações do BCB, limites por instituição, posição cambial, interbancárias, trava/deságio/desconto, VET e aspectos fiscais]]; pagamento antecipado em [[#Modalidades de pagamento internacional: visão geral, SWIFT e pagamento antecipado (prazos e marcos)]]). O que não tiver essa marca segue **só pelo PDF**. ⚠️ **Revogação confirmada (13/12/2026):** a `Resolução BCB 277/2022`, art. 86 (texto da API de normativos do BCB), revogou a `Resolução CMN 3.568/2008` e as `Circulares BACEN 3.691/2013` e `4.002/2020`; o que a nota traz delas é regra antiga até ser conferido no Novo Marco.
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 7 (Estratégia, PDF de 56 págs: `inbox/RFB/Comercio-Internacional/7. Termos Comerciais Internacionais.pdf`). **Lotes A–B (06/12/2026):** `7.1` Aspectos Gerais (p. 3–6), `7.2` Incoterms 2020 (p. 18–26), `7.3` O Brasil e os Incoterms 2020 (p. 49–50) e 84 questões comentadas (`7.1.1`: 27, `7.2.1`: 47, `7.3`: 5, `7.3.1`: 5; 2 ESAF, 15 CEBRASPE, 5 SELECON, 1 IADES, 33 Adaptadas, 28 Inéditas).
+> **Fontes oficiais pendentes:** `Incoterms 2020` (CCI — norma privada) e `Resolução CAMEX 16/2020` não constam em `.vault-meta/leis/`; todas as regras abaixo constam **só pelo PDF** até conferência nas fontes oficiais.
 
 > [!example]- Cobrado em prova
-> - **FGV 2023, RFB (Q50):** na entrega de moeda específica de um país como pagamento de importação ou exportação (negócio jurídico bilateral no mercado internacional), ocorre operação de câmbio sujeita à incidência de **IOF** (certa, A — I, apenas; IPI e ICMS incidem sobre produto/mercadoria, não sobre a moeda usada no pagamento) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q50]], [[#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]].
-> - **Funcionamento e taxas (`9.1.1` + `9.2.1` — 13 questões: 2 CEBRASPE, 11 Adaptadas):** exportadores integram o grupo **vendedor** de divisas e importadores o grupo **comprador** (TRF 2005); Brasil adota **flutuação suja** (*dirty floating*), não câmbio fixo nem taxa comercial determinada pelo BACEN (CODESP 2011; CEBRASPE 2011); desvalorização cambial estimula **exportações** (não importações — TRF 2005); operação **pronta** = liquidação em **até 2 dias úteis** (não D+3 — CODESP 2011; CEBRASPE 2011); taxa de câmbio é definida na **contratação**, tanto em operações prontas quanto futuras (ACE 1997); prazo máximo na exportação = **1.500 dias**, não 360 (CODESP 2011, `só pelo PDF`); **repasse** = BACEN compra divisas dos bancos; **taxas cruzadas** = comparação de duas moedas; **taxa estável** = taxa fixa com variação em pequenos limites; **taxas livres** admitem intervenção governamental contra oscilações exageradas; ***crawling peg*** = taxas flexíveis com reajustes periódicos em pequenos intervalos (AFTN 1998) → [[#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]].
-> - **Mercado cambial brasileiro (`9.3.1` — 6 questões: 2 CEBRASPE, 4 Adaptadas):** exportações **não** precisam obrigatoriamente estar vinculadas a contrato de câmbio — o exportador pode manter **100%** (não 30%) dos recursos no exterior (CEBRASPE 2011; CODESP 2011); Banco do Brasil **não** é o único autorizado (CEBRASPE 2011), mas a intervenção de instituição autorizada pelo BACEN é **obrigatória** (não facultativa — TRF 2005); **Ptax não é obrigatória** (taxa é livremente pactuada — CODESP 2011); no contrato de câmbio, o **prazo de liquidação PODE ser alterado** (são inalteráveis comprador, vendedor, valor em ME, valor em MN, código da ME e taxa — CODESP 2011) → [[#Mercado cambial brasileiro: CMN/BACEN, instituições autorizadas, contrato de câmbio e hipóteses sem contrato]].
-> - **Tipos de mercado (`9.4.1` — 7 questões Adaptadas):** bancos não são obrigados a vender espécie sem limite (no PDF, espécie só até R$ 10.000,00 — CODESP 2011); **prêmio ou bonificação** só cabe em operações **futuras**, não prontas (CODESP 2011); no mercado a termo/futuro (> 2 dias úteis), a taxa **não coincide necessariamente** com a taxa atual (AFTN 1998); **paralelo** = agentes não autorizados; **primário** = bancos × clientes não bancários; **à vista** = operações prontas ≤ 2 dias úteis; **manual** = moeda em espécie ou *traveller checks* (AFTN 1998) → [[#Tipos de mercado de câmbio: sacado × manual, paralelo, primário × interbancário e à vista × futuro (a termo)]].
-> - **Operações cambiais (`9.5.1` — 9 questões: 1 ESAF 2005 TRT-7, 8 Adaptadas de AFRF/TRF/ACE):** campeã de cobrança é separar **arbitragem** (remessa de moedas entre praças para lucrar com diferença temporária de taxas/preços — AFRF 2003 ×2, TRF 2005, ACE 2002, ACE 1997) de **swap** (dois contratos simultâneos — usualmente pronto + futuro — para **hedge cambial** contra oscilações e financiamento de exportações, não *spread* bancário nem regularização de créditos não remetidos — ESAF 2005, TRF 2005, AFRF 2002.2 ×2) → [[#Operações cambiais: arbitragem (direta × indireta) e swap cambial (hedge, depósito, investimento e exportação)]].
+> - **Cobertura no PDF (84 questões únicas: `7.1.1`: 27, `7.2.1`: 47, `7.3`: 5, `7.3.1`: 5 — 2 ESAF, 15 CEBRASPE, 5 SELECON, 1 IADES, 33 Adaptadas, 28 Inéditas; 0 FGV):** tema clássico de provas fiscais e de comércio exterior; na AFRFB 2023 (FGV) não houve questão direta, mas dialoga diretamente com base CIF / valor aduaneiro e logística multimodal.
+> - **Aspectos gerais (`7.1.1` + `7.3` — 32 questões):** criados e administrados pela **CCI** desde 1936 (nunca pela OMC — AFRF 2000/2003); uso **facultativo**, mas vinculam as partes quando incorporados ao contrato (*pacta sunt servanda* e *lex inter partes* — CEBRASPE 2004/2008/2021, AFTN 1996); aplicam-se **apenas a mercadorias (bens tangíveis)**, nunca a serviços (AFRF 2000/2002.2); **não interferem** nos contratos com terceiros (transportadores, seguradoras, despachantes — CEBRASPE 2004/2021); **não regulam** forma de pagamento, operação cambial nem responsabilidade por violações contratuais (SELECON 2021, AFTN 1996/1998), mas definem os **documentos de transporte** a fornecer pelo vendedor (SELECON 2021) e a distribuição de custos de entrega (ESAF 2012 AFRFB); versão nova **não revoga** a anterior e as partes podem fazer aditamentos/exclusões respeitando a lei interna (AFRF 2003); estatísticas comerciais adotam **exportações em FOB** e **importações em CIF** (CEBRASPE 2011) → [[#Incoterms: natureza jurídica (CCI), escopo, força contratual, versões e estatísticas FOB × CIF]].
+> - **Incoterms 2020 — Grupos E, F, C e D (`7.2.1` — 47 questões):** **EXW** = compromisso mínimo do vendedor ("chão da fábrica", não estabelecimento do comprador — ESAF 2012 MDIC, CEBRASPE 2004/2007/2011) × **DDP** = máximo do vendedor (entregue **desembaraçada** na importação, mas **não descarregada** — CODEVASF 2003, AFRF 2000); **FAS** = ao lado do navio (carregamento é do comprador — CEBRASPE 2004/2007, CODEVASF 2003); **FOB** = a bordo do navio escolhido pelo **comprador** no porto de embarque (desembaraço de exportação = vendedor; frete = comprador — IADES 2018, SELECON 2021, CODESP 2011, CEBRASPE 2007, ACE 1997); **CFR** = a bordo + frete até destino, **sem seguro** (Petrobras 2018, CEBRASPE 2007, ACE 1997); **CIF** = a bordo + frete + seguro (cobertura restrita / Cláusulas C; risco transfere **a bordo** na origem, não no destino; desembaraço de importação continua do comprador — SELECON 2021 ×2, CEBRASPE 2007/2011, CODEVASF 2003); **novidades 2010/2020:** `DPU` substituiu `DAT`; `DAP` substituiu `DAF/DES/DDU` (não há `DDU` nem `DAT` em 2020); `FCA/DPU/DAP/DDP` dispensam transportador profissional (meios próprios); **4 aquaviários** (`FAS, FOB, CFR, CIF`) × **7 multimodais**; Grupo D = contratos de **chegada** (não partida — AFRF 2002.2) → [[#Incoterms 2020 — Grupos E, F e C: EXW, FCA, FAS, FOB, CPT, CIP, CFR e CIF (riscos × custos e seguro)]], [[#Incoterms 2020 — Grupo D e classificações dos 11 termos: DPU (ex-DAT), DAP, DDP, modais e seguro]].
+> - **Brasil (`7.3.1` — 5 questões):** pela `Resolução CAMEX 16/2020`, **DDP é vedado** nas importações brasileiras (CODESP 2011); **EXW na exportação** subentende desembaraço pelo vendedor brasileiro; Incoterms não alteram responsabilidades legais perante autoridades administrativas (art. 3º); Brasil reconhece **C+F**, **C+I** e **OCV** → [[#Aplicação dos Incoterms 2020 no Brasil (Resolução CAMEX 16/2020): vedação ao DDP, EXW adaptado e C+F / C+I / OCV]].
+>
+> ⚠️ **Alertas sobre as questões do PDF 7 (corrigidos aqui):**
+> - **`7.2.1` Q#43 (`SELECON 2021` EMGEPRON, p. 33–34):** a banca usou a redação antiga de 2000 (*"quando a mercadoria transpõe a amurada do navio"*) no FOB; desde os **Incoterms 2010/2020**, a entrega no FOB/CFR/CIF ocorre **a bordo do navio** no porto de embarque.
+> - **`7.3` Q#75 (`CEBRASPE 2008` MDIC, p. 50):** a banca deu como certa menção à "transferência de propriedade" da mercadoria; rigorosamente, os Incoterms regulam a transferência de **riscos e custos**, e não a transferência de propriedade jurídica.
+> - **`7.3.1` Q#83 (p. 54):** o comentário escreve por lapso *"INCOTERMS 2010"* ao mencionar a `Resolução CAMEX 16/2020` (que dispõe sobre **Incoterms 2020**).
 
-### Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos
+### Incoterms: natureza jurídica (CCI), escopo, força contratual, versões e estatísticas FOB × CIF
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Origem e administração (`7.1`, p. 3–5, `só pelo PDF`):** os **INCOTERMS** (*International Commercial Terms*) foram criados em **1936** pela **Câmara de Comércio Internacional (CCI)** — organização **não governamental (privada)**, e **não** pela OMC! Passaram por **9 versões**: `1936, 1953, 1967, 1976, 1980, 1990, 2000, 2010 e 2020`.
+- **Natureza jurídica e vinculação:**
+  - **Não são normas públicas nem tratados internacionais** (nem fonte de direito internacional privado); constituem usos e costumes padronizados de utilização **facultativa**.
+  - Uma vez **incorporados ao contrato internacional de compra e venda**, adquirem **força contratual e validade jurídica**, vinculando as partes pelos princípios ***pacta sunt servanda*** e ***lex inter partes***.
+  - **Versão nova NÃO revoga a anterior:** qualquer versão (inclusive antigas) pode ser adotada, desde que expressamente indicada no contrato.
+  - **Flexibilidade:** as partes podem pactuar **adições ou exclusões** de obrigações às fórmulas originais da CCI, sempre observando a **legislação interna** de seus países.
+- **O que os Incoterms regulam × o que NÃO regulam (p. 3–6, 9–17):**
+  - **Regulam:** exclusivamente a relação entre **vendedor (exportador) e comprador (importador)** em contratos de **compra e venda de mercadorias (bens tangíveis)** — distribuindo obrigações de **entrega**, **transferência de riscos**, **custos** (frete, seguro, carga/descarga, desembaraço aduaneiro) e **documentos** (inclusive de transporte) a fornecer pelo vendedor. Por indicarem os custos que compõem o preço, são conhecidos como **cláusulas de preço**.
+  - **NÃO regulam:** *(i)* **contratos de prestação de serviços** (bens intangíveis); *(ii)* contratos com **terceiros** (transportadores, seguradoras, despachantes); *(iii)* **formas/condições de pagamento** ou **contratação e liquidação de câmbio**; *(iv)* consequências jurídicas de **violações contratuais** (responsabilidade civil).
+- **Transferência de riscos × custos (p. 5):**
+  - **Riscos:** transferem-se no momento da **entrega** da mercadoria no local acordado.
+  - **Custos:** transferem-se quando cessam as obrigações de custeio do vendedor.
+  - ⚠️ Nem sempre coincidem! Nos termos do **Grupo C (`CPT`, `CIP`, `CFR`, `CIF`)**, o risco transfere-se na **origem**, mas os custos do vendedor vão até o **destino**.
+- **Estatísticas de comércio exterior (p. 4):** para evitar dupla contagem global de frete e seguro, as estatísticas padronizam <mark>exportações em base FOB</mark> (sem frete/seguro internacionais) e <mark>importações em base CIF</mark> (com frete e seguro internacionais).
+
+> [!abstract] Pontes
+> - [[#Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)]]: no Brasil, o valor aduaneiro segue lógica CIF até a entrada no território aduaneiro (mas não se confunde com CIF puro por causa dos ajustes do art. 8º e da exclusão da capatazia nacional destacada).
+> - [[#Câmbio, pagamentos e seguros no comércio internacional]] e [[#Pagamentos internacionais e mercado de câmbio]]: Incoterms **não** definem forma de pagamento nem operação cambial.
+
+### Incoterms 2020 — Grupos E, F e C: EXW, FCA, FAS, FOB, CPT, CIP, CFR e CIF (riscos × custos e seguro)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Novidades gerais da versão 2020 (`7.2`, p. 19–25, `só pelo PDF`):**
+  1. Inclusão de **Notas Explicativas para os Usuários** (*Explanatory Notes for Users*) em cada termo;
+  2. **Flexibilização do transporte por meios próprios** (sem obrigar contratação de transportador profissional) nos termos **`FCA`, `DPU`, `DAP` e `DDP`**;
+  3. **Substituição do `DAT` pelo `DPU`** (*Delivered at Place Unloaded*);
+  4. **Diferenciação da cobertura mínima de seguro:** **`CIP`** passou a exigir **cobertura ampla (Cláusulas A)** das *Institute Cargo Clauses* (110%), enquanto **`CIF`** manteve **cobertura restrita (Cláusulas C)** (110%).
+- **Grupo E (contrato de partida — 1 termo):**
+  - **`EXW` (*Ex Works* — local de entrega na origem | qualquer modal):** <mark>mínimo de obrigações para o vendedor e máximo para o comprador</mark>. Entrega "no chão da fábrica" (acondicionada na embalagem de transporte); **comprador** paga até o carregamento do veículo e é o <mark>único Incoterm em que o comprador realiza o desembaraço aduaneiro de exportação</mark>.
+- **Grupo F (transporte principal NÃO pago pelo vendedor — 3 termos):**
+  - **`FCA` (*Free Carrier* — local de entrega | qualquer modal | meios próprios permitidos em 2020):** vendedor faz desembaraço de exportação e entrega ao transportador: *(a)* no **estabelecimento do vendedor** → vendedor carrega o veículo; *(b)* em **outro local designado** → vendedor leva e entrega pronta para descarga (comprador descarrega).
+  - **`FAS` (*Free Alongside Ship* — porto de embarque | só aquaviário):** vendedor faz desembaraço de exportação e entrega **ao lado do navio** no porto de embarque; carregamento no navio já é do comprador.
+  - **`FOB` (*Free on Board* — porto de embarque | só aquaviário):** desde 2010 (mantido em 2020), vendedor faz desembaraço de exportação e entrega <mark>a bordo do navio designado pelo comprador</mark>, no porto de embarque *(⚠️ nos Incoterms 2000 era "transpor a amurada do navio" — expressão superada!)*.
+- **Grupo C (transporte principal PAGO pelo vendedor — 4 termos; risco ≠ custo!):**
+  - **Regra do Grupo C:** **risco** transfere-se na **origem** (entrega ao transportador ou a bordo do navio); **custo** persiste com o vendedor até o **destino**; o **local nomeado é sempre o destino** (ex.: `CFR Porto de Santos` = **importação** brasileira × `FOB Porto de Santos` = **exportação** brasileira); desembaraço de exportação = vendedor; de importação = comprador.
+  - **`CPT` (*Carriage Paid To* — local de destino | qualquer modal):** entrega ao transportador na origem (transfere risco) + paga **frete** até o local de destino (sem obrigação de seguro).
+  - **`CIP` (*Carriage and Insurance Paid To* — local de destino | qualquer modal):** igual ao `CPT` + vendedor contrata **seguro internacional em favor do comprador** (prova de que o risco já é do comprador!) — em 2020, <mark>cobertura ampla (Cláusulas A, 110% do valor)</mark>, salvo negociação de cobertura mais restrita.
+  - **`CFR` (*Cost and Freight* — porto de destino | só aquaviário):** desde 2010, entrega **a bordo do navio** no porto de embarque (transfere risco) + paga **frete** até o porto de destino (sem obrigação de seguro).
+  - **`CIF` (*Cost, Insurance and Freight* — porto de destino | só aquaviário):** igual ao `CFR` + vendedor contrata **seguro internacional** — em 2020, <mark>cobertura restrita (Cláusulas C, 110% do valor)</mark>, podendo as partes pactuar cobertura mais ampla ou complementar.
+
+> [!tip]- Lupa — As 3 pegadinhas mais cobradas do Grupo C (CPT, CIP, CFR, CIF)
+> - **Ideia em uma frase:** no Grupo C, o vendedor **paga** o caminho até o destino, mas o **risco** já passou para o comprador na **origem**!
+> - **Passo a passo:**
+>   1. **Risco × Custo:** em `CIF` e `CIP`, o fato de o vendedor pagar o seguro **não** mantém o risco com ele — ao contrário, o beneficiário da apólice é o **comprador** justamente porque o risco transferiu-se na origem (a bordo no `CIF`; ao transportador no `CIP`).
+>   2. **Cobertura do seguro nos Incoterms 2020:** **`CIP` = Ampla (Cláusulas A)** × **`CIF` = Restrita (Cláusulas C)** — ambos por **110%** do valor da operação. *(Macete: **CIP** tem **P** de **P**lena/Ampla; **CIF** tem **F** de **F**echada/Restrita, ou Cláusula **C** de **C**IF!)*
+>   3. **Local nomeado:** `FOB Santos` = Santos é o porto de **embarque** (exportação brasileira); `CFR Santos` ou `CIF Santos` = Santos é o porto de **destino** (importação brasileira).
+> - **Erro clássico:** marcar que no `CIF` o risco só se transfere no porto de destino, ou que no `FOB`/`CIF` 2020 a entrega ainda ocorre ao "cruzar a amurada do navio" (era da versão 2000!).
+
+> [!abstract] Pontes
+> - [[#Logística internacional]]: escolha dos termos aquaviários × multimodais conforme a cadeia logística.
+> - [[#Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)]]: no cálculo do 1º método com fatura CIF, frete e seguro internacionais já estão embutidos.
+
+### Incoterms 2020 — Grupo D e classificações dos 11 termos: DPU (ex-DAT), DAP, DDP, modais e seguro
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Grupo D (contratos de chegada — 3 termos; todos servem a qualquer modal/multimodal e admitem meios próprios em 2020 — `7.2`, p. 24–25, `só pelo PDF`):**
+  - **`DPU` (*Delivered at Place Unloaded* — local de destino):** **novidade dos Incoterms 2020**, substituiu o antigo **`DAT`** (*Delivered at Terminal*) ampliando o destino para **qualquer local** (inclusive estabelecimento do comprador, não apenas terminal). Vendedor entrega no local de destino **já descarregada** do veículo transportador, **não desembaraçada** na importação.
+  - **`DAP` (*Delivered at Place* — local de destino):** criado em **2010** substituindo os antigos **`DAF`** (fronteira), **`DES`** (a bordo no porto de destino) e **`DDU`** (estabelecimento do comprador sem impostos). Vendedor entrega no local de destino **ainda embarcada** no veículo transportador e **não desembaraçada** na importação. *(Única diferença frente ao `DPU`: no `DPU` o vendedor descarrega; no `DAP` o comprador descarrega.)*
+  - **`DDP` (*Delivered Duty Paid* — local de destino):** <mark>máximo de obrigações para o vendedor e mínimo para o comprador</mark>. Vendedor entrega no local de destino (inclusive estabelecimento do comprador), embarcada no veículo transportador, **já desembaraçada na importação** e com direitos aduaneiros pagos (<mark>único Incoterm em que o vendedor faz o desembaraço de importação</mark>; único gasto restante do comprador = descarga).
+- **Tabela mestra e as 3 classificações oficiais dos 11 Incoterms 2020 (p. 25–26):**
+
+| Grupo | Termo | Modal | Risco transfere | Custo do vendedor vai até | Seguro obrigatório? | Desembaraço Exp / Imp |
+|---|---|---|---|---|---|---|
+| **E** (Partida) | **EXW** | Qualquer | Origem (estabelecimento vendedor) | Estabelecimento vendedor | Não | **Comprador** / Comprador |
+| **F** (Frete principal não pago) | **FCA** | Qualquer *(meios próprios)* | Origem (entrega ao transportador) | Entrega ao transportador | Não | Vendedor / Comprador |
+| **F** | **FAS** | **Só aquaviário** | Origem (ao lado do navio) | Ao lado do navio | Não | Vendedor / Comprador |
+| **F** | **FOB** | **Só aquaviário** | Origem (**a bordo** do navio) | A bordo do navio | Não | Vendedor / Comprador |
+| **C** (Frete principal pago) | **CPT** | Qualquer | Origem (ao transportador) | **Destino** (frete) | Não | Vendedor / Comprador |
+| **C** | **CIP** | Qualquer | Origem (ao transportador) | **Destino** (frete + seguro) | **Sim — Cláusula A (110%)** | Vendedor / Comprador |
+| **C** | **CFR** | **Só aquaviário** | Origem (**a bordo** do navio) | **Destino** (frete) | Não | Vendedor / Comprador |
+| **C** | **CIF** | **Só aquaviário** | Origem (**a bordo** do navio) | **Destino** (frete + seguro) | **Sim — Cláusula C (110%)** | Vendedor / Comprador |
+| **D** (Chegada) | **DPU** *(ex-DAT)* | Qualquer *(meios próprios)* | Destino (**descarregada**) | Destino (descarregada) | Não | Vendedor / Comprador |
+| **D** | **DAP** *(ex-DAF/DES/DDU)* | Qualquer *(meios próprios)* | Destino (**embarcada**) | Destino (embarcada) | Não | Vendedor / Comprador |
+| **D** | **DDP** | Qualquer *(meios próprios)* | Destino (embarcada + desembaraçada) | Destino (embarcada + impostos) | Não | Vendedor / **Vendedor** |
+
+> [!tip]- Lupa — 4 números-âncora para matar qualquer questão de Incoterms 2020 em 10 segundos
+> - **Ideia em uma frase:** memorize as exceções (`4` aquaviários, `2` seguros obrigatórios, `1` EXW / `1` DDP no desembaraço e `4` termos com meios próprios) e você deduz todo o resto sem decorar 11 textos.
+> - **Passo a passo:**
+>   1. **Só aquaviários (4):** `FAS`, `FOB`, `CFR`, `CIF` — os outros **7** aceitam **qualquer modal (inclusive multimodal)**.
+>   2. **Seguro obrigatório (2):** apenas **`CIF`** (Cláusula **C** — restrita) e **`CIP`** (Cláusula **A** — ampla); nos outros **9**, seguro é facultativo.
+>   3. **Desembaraço (regra geral = Vendedor exporta / Comprador importa):** só **2 extremos** quebram a regra — **`EXW`** (comprador faz exportação) e **`DDP`** (vendedor faz importação).
+>   4. **Novidades 2020:** **`DAT → DPU`** (descarregada em qualquer local, não só terminal) e **meios próprios** liberados nos **4** termos `FCA`, `DPU`, `DAP` e `DDP`.
+> - **Erro clássico:** achar que `DAT` ou `DDU` ainda existem nos Incoterms 2020 (`DDU/DAF/DES` saíram em **2010** → `DAP`; `DAT` saiu em **2020** → `DPU`), ou dizer que no `DDP` o vendedor também descarrega no destino (quem descarrega no destino é só o **`DPU`**!).
+
+> [!abstract] Pontes
+> - [[#Logística internacional]]: interface entre transporte multimodal e os 7 Incoterms multimodais.
+
+### Aplicação dos Incoterms 2020 no Brasil (Resolução CAMEX 16/2020): vedação ao DDP, EXW adaptado e C+F / C+I / OCV
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Regra geral (`Resolução CAMEX 16/2020` — `7.3`, p. 49–50, `só pelo PDF`):** nas exportações e importações brasileiras, aceitam-se quaisquer condições de venda praticadas no comércio internacional, **desde que compatíveis com o ordenamento jurídico nacional**.
+- **2 especificidades obrigatórias no Brasil:**
+  1. **Vedação ao `DDP` nas importações brasileiras:** o **`DDP` NÃO pode ser utilizado** na importação para o Brasil, porque o vendedor estrangeiro **<mark style="background:rgba(255,0,0,0.25)">não dispõe de condições legais</mark>** para promover o desembaraço aduaneiro de importação no País.
+  2. **`EXW` nas exportações brasileiras:** como o comprador estrangeiro não tem condições legais para realizar o despacho de exportação no Brasil, fica **subentendido** que o **desembaraço aduaneiro de exportação será realizado pelo vendedor brasileiro** (sob suas expensas e riscos — aditamento ao termo original).
+- **Responsabilidades perante o Fisco (`Resolução CAMEX 16/2020`, art. 3º):** a adoção de qualquer condição de venda **não modifica as responsabilidades legais** das pessoas envolvidas nas operações de importação e exportação perante as autoridades administrativas.
+- **3 condições extras reconhecidas no Brasil (além dos 11 Incoterms 2020):**
+  - **`C+F` (*Cost Plus Freight* — Custo Mais Frete):** vendedor arca com custos/riscos no país de exportação + contrata e paga o transporte internacional convencional (qualquer modal);
+  - **`C+I` (*Cost Plus Insurance* — Custo Mais Seguro):** vendedor arca com custos/riscos no país de exportação + contrata e paga o seguro de transporte internacional convencional (qualquer modal);
+  - **`OCV` (*Outra Condição de Venda*):** operações que não se enquadrem nas demais hipóteses da Resolução.
+
+> [!abstract] Pontes
+> - [[P2 - Legislação Aduaneira#Despacho de importação: conceito, universalidade, início e prazos (RA, arts. 542 a 549, 642 e 643)]]: habilitação legal do importador brasileiro para promover o despacho (razão da vedação ao DDP na importação).
+> - [[P2 - Legislação Aduaneira#Despacho de exportação: conceito, DU-E, documentos e locais (RA, arts. 580 a 588)]]: responsabilidade legal do exportador brasileiro pelo despacho de exportação (razão da adaptação do EXW).
+
+## Logística internacional
+- [ ] status [dom:: 0] [peso:: 2]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–C): [[12 - Logística Internacional, Supply Chain e Multimodalidade]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 14 (Estratégia, PDF de 141 págs: `inbox/RFB/Comercio-Internacional/14. Logística Internacional. Integra.pdf`). **Lotes A–C (06/12/2026):** logística integrada, SCM, tipos de carga, 5 modais, custos logísticos, multimodalidade (`Lei 9.611/1998` pelo Planalto), operadores logísticos e 81 questões comentadas (seções 14.8–14.10 + Q44 FGV 2023).
+> **Texto literal conferido:** `Lei 9.611/1998` (`.vault-meta/leis/Lei 9.611-1998.html`, Planalto). `Lei 12.305/2010` (art. 3º, XII) conferida no Planalto em 13/12/2026.
+
+> [!example]- Cobrado em prova
+> - **FGV 2023, RFB (Q44):** **transporte multimodal** = ≥ 2 meios distintos de transporte, podendo atribuir ao **OTM** responsabilidade por **unitização/desunitização E consolidação/desconsolidação** da carga (certa, C — `Lei 9.611/1998`, arts. 2º e 3º; distratores: excluir um dos dois pares, admitir "qualquer modalidade" ou limitar a responsabilidade do OTM à entrega a cada transportador) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q44]], lupa em [[#Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)]].
+> - **FGV em Logística e SCM (15 questões no PDF 14 — 2 na teoria + 13 na seção 14.8):**
+>   - **Atividades primárias × apoio (Ballou):** FUNSAÚDE-CE 2021 (transporte e manutenção de estoques são primárias; processamento de pedidos NÃO é apoio; armazenagem e informações não apoiam a mesma primária: A, p. 8–9); SUDENE 2013 (3 primárias = processamento de pedidos, transporte e manutenção de estoques: E, p. 92); ALE-RO 2018 (visão ampliada com padrões de serviço e fluxo de informações, excluindo armazenagem/compras/embalagem: C, p. 86–87) → [[#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]].
+>   - **Conceito, ciclos e estratégia:** ALE-RO 2018 (logística planeja/implementa/controla fluxo e estocagem; desenvolvimento/transformação ficam fora; logística integrada une 3 fluxos — suprimentos, informações e capital: B, p. 85–86); CODEBA 2015 (**3 ciclos de Moura**: aprovisionamento, apoio à produção e distribuição física: D, p. 93–94); PRODEPA 2014 (análise logística tem caráter **estratégico**, não mero suporte tático: C, p. 94–95); DPE-RJ 2018 (ambiente **estável e previsível** → baixos estoques e redução de custos de produção: A, p. 64); ALE-RO 2018 (**TGE** de 12 → 24 com vendas constantes = reduzir estoque médio à **metade**: B, p. 88); COMPESA 2014 (SCM satisfaz cliente no **curto**, médio e longo prazos, reduz custos financeiros/capital de giro e **minimiza** desperdício: C, p. 96–97); Paulínia 2016 e SUDENE 2013 (benefícios da gestão de materiais e coordenação com fornecedores/clientes); INEA 2013 (gestão de contratos: garantia, qualidade, informação e redução de custos: D, p. 97–98) → [[#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]], [[#Supply Chain Management (SCM): visão integrada, objetivos e cadeias direta, reversa e de ciclo fechado]].
+>   - **Logística reversa, modais e operadores:** IBGE 2017 (logística reversa prevê retorno dos produtos à cadeia produtiva, não torna necessariamente mais caro nem se limita a reuso: A, p. 89–90); FUNSAÚDE-CE 2021 (grande volume + sem urgência + baixo custo = **aquaviário**: A, p. 35) e FGV (vantagem do **rodoviário** = agilidade na entrega: C, p. 31–32); IBGE 2017 (**operadores logísticos** oferecem serviços **sob medida** com análise e planejamento: C, p. 60) → [[#Sistema de transporte internacional: frota própria × terceirizada e os 5 modais básicos (rodoviário, ferroviário, aquaviário, aéreo e dutoviário)]], [[#Operadores logísticos internacionais, manufatura ágil e empresas estendidas]].
+> - **Outras bancas (68 questões na 14.8–14.10 + teoria):** CESGRANRIO 2018 Petrobras e FEPESE 2017 UFS (intermodal = integração física/documentos por modal × multimodal = **contrato único**, p. 38–39 e 49); CESPE FUB 2013 (**cabotagem** = portos nacionais × longo curso = internacional, p. 43); CESPE EBSERH 2018 (infraestrutura da malha **é relevante** porque determina custos, p. 46); QUADRIX 2018 (ferroviário = baixa flexibilidade; hidroviário = baixo custo de implantação; dutoviário = baixa flexibilidade, competitivo para fluidos); AOCP IBGE 2019 (4 áreas-problema de Ballou; *trade-off* logístico; *sourcing*; SCM); NEC UFMA 2019 (*cross-docking* = sem estocagem); VUNESP 2014/2018 (4 estágios da cadeia; efeito chicote; Lei 12.305/2010, art. 3º, XII) → [[#Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)]].
+>
+> ⚠️ **Falhas e lapsos do PDF 14 (corrigidos aqui):**
+> - **VUNESP 2018 TJ-SP (`219765094`, p. 22–23):** gabarito oficial é **A (logística reversa)**, mas o comentário trocou as letras (chamou A de "incorreta" e C de "correta — logística reversa").
+> - **FUNDEP 2018 Pref. Lagoa Santa (`354158413`, p. 62):** cabeçalho marca `Gabarito: D)`, porém o próprio comentário aponta **C (característica do veículo)** como a exceção correta e D como incorreta.
+> - **Sigla tributária (p. 46):** o PDF escreveu "Imposto de Importação (IPI)"; o correto é **II** (Imposto de Importação) e **IPI** (Imposto sobre Produtos Industrializados).
+
+### Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito e cadeia de valor (PDF 14, p. 3–4 e 15):** visão sistêmica de toda a cadeia (suprimento físico + distribuição física + fluxo de informações) para otimizar custos, prazos, qualidade e **nível de serviço** ao cliente. Para **Martin Christopher**, gestão estratégica de aquisição, movimentação e armazenagem (e fluxos de informação) para maximizar rentabilidade via execução de pedidos; para **Chiavenato**, fluxo ininterrupto na *value chain* (eliminar tudo o que não agrega valor); para **Ballou**, agrupar e administrar coletivamente as atividades ligadas ao fluxo de produtos/serviços.
+- **Classificação de Ronald Ballou — Atividades Primárias (3) × de Apoio (6) (p. 5–11):**
+
+| Atividade Primária (3) | Atividades de Apoio associadas (6) | Definição das atividades de apoio |
+| --- | --- | --- |
+| <mark>Processamento de Pedidos</mark> (gestão de compras) | **Obtenção** e **Armazenagem** | Obtenção = seleção das fontes e aquisição de suprimentos; <mark style="background:rgba(255,0,0,0.25)">Armazenagem = administração do</mark> espaço para manutenção de estoques |
+| <mark>Manutenção de Estoques</mark> (gestão de estoques) | **Manutenção de Informações** e **Programação do Produto** | Manutenção de Informações = base de dados que suporta o fluxo; Programação do Produto = volumes a produzir para atender à demanda |
+| <mark>Transporte</mark> (distribuição/CDs) | **Manuseio de Materiais** e **Embalagem de Proteção** | Manuseio = movimentação interna (associada à armazenagem); Embalagem = proteção dos bens ao longo do deslocamento |
+
+- **Sistema de logística integrada e 3 Dimensões Logísticas — Martins e Alt (p. 11–14):** o ciclo envolve 8 elementos (cliente → área comercial → fábrica → administração → mercado → fornecedor → transportadora → cliente novamente retroalimentando). As **3 dimensões logísticas** são:
+  1. **Dimensão de fluxo:** suprimentos, transformação, distribuição e serviço ao cliente (o percurso do produto/serviço).
+  2. **Dimensão de atividade:** processos operacional, administrativo, de gerenciamento e de engenharia.
+  3. **Dimensão de domínios:** gestão de fluxos, tomada de decisão, gestão de recursos e modelo organizacional.
+- **Conceitos recorrentes em questões FGV e multibancas (p. 62–97):**
+  - **3 ciclos do sistema logístico (Moura — FGV CODEBA 2015, p. 93–94):** (1) **ciclo de aprovisionamento** (abastecimento); (2) **ciclo de apoio à produção**; (3) **ciclo de distribuição física**.
+  - **4 áreas-problema do planejamento logístico (Ballou — AOCP IBGE 2019, p. 62–63):** níveis de serviço ao cliente, localização das instalações, decisões sobre estoques e decisões sobre transportes.
+  - **3 fluxos da logística integrada (FGV ALE-RO 2018, p. 86):** integração de **suprimentos, informações e capital** (desenvolvimento e transformação de produtos não integram a logística).
+  - **Taxa de Giro do Estoque (TGE — FGV ALE-RO 2018, p. 88):** `TGE = Consumido no período ÷ Estoque médio` (com vendas constantes, dobrar a TGE exige **reduzir à metade** o estoque médio).
+  - ***Trade-off* logístico (AOCP 2019, p. 63–64):** princípio das compensações (aceitar perda localizada num componente para otimizar o sistema como um todo). ***Cross-docking* (p. 71):** operação de depósito sem estocagem (recebe e redistribui imediatamente). **Efeito chicote (p. 138):** falta de integração na cadeia provoca amplificação das oscilações de estoque entre elos.
+
+> [!tip]- Lupa: pegadinhas da FGV nas atividades de Ballou (FUNSAÚDE-CE 2021)
+> **A ideia em uma frase:** só há **3 atividades primárias** (T-M-P: **Transporte**, **Manutenção de Estoques**, **Processamento de Pedidos**); todo o resto (**armazenagem**, obtenção, informação, programação, manuseio, embalagem) é **de apoio**.
+> **O passo a passo:** (1) Na hora da prova, separe **Manutenção de Estoques** (primária) de **Armazenagem** (apoio — administração do espaço físico); (2) Separe **Processamento de Pedidos** (primária) de **Obtenção** (apoio); (3) Memorize os 3 pares do quadro de Ballou — na FGV/FUNSAÚDE 2021, a banca tentou jogar *Processamento de Pedidos* para apoio e juntar *Armazenagem* + *Manutenção de Informações* na mesma atividade primária (errado: Armazenagem apoia Processamento de Pedido e Manutenção de Informações apoia Manutenção de Estoque).
+> **O erro clássico:** achar que **Armazenagem** é atividade primária (primária é **Manutenção de Estoques**; armazenagem é de apoio).
+
+### Supply Chain Management (SCM): visão integrada, objetivos e cadeias direta, reversa e de ciclo fechado
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito de SCM (p. 14–17):** integração dos processos de negócio desde os **fornecedores originais até o usuário final** (rede de organizações dispersas geograficamente, substituindo a verticalização e a visão linear/conflitante onde cada elo só olha o parceiro imediato). Corresponde à **4ª fase** da evolução da logística segundo **Novaes (2015)**: integração plena, estratégica e flexível com ênfase absoluta na satisfação do consumidor final.
+- **Objetivos do SCM (p. 16–18):**
+  - **5 objetivos específicos:** (1) formação de **parcerias**; (2) **compartilhamento de riscos**; (3) **distribuição dos resultados** (ganhos da racionalização); (4) **tráfego irrestrito de informações**; (5) **eliminação de diferenças** (evitar que um elo acumule perdas).
+  - **Objetivos gerais:** reduzir custos de fornecimento e tempo total, aumentar eficiência/produção, elevar margens e retorno sobre investimento (ROI) atendendo ao cliente final.
+- **Três modelos de cadeia de suprimentos (p. 4 e 19–23):**
+  - **Cadeia direta (*a jusante*):** fluxo do fornecedor/produtor até o cliente final.
+  - **Cadeia reversa / logística reversa (*a montante*):** fluxo contrário, do cliente de volta ao produtor/ponto adequado (reciclagem, descarte ambientalmente adequado, remanufatura, devoluções, *recalls*, consignação). Segundo **Leite (2009)**, divide-se em duas categorias: <mark>pós-venda</mark> e <mark>pós-consumo</mark> (motivações: consciência ecológica + diferenciação estratégica/redução de custos — **não** o aumento do tempo de vida útil do produto).
+  - **Cadeia de ciclo fechado (*closed-loop supply chain* / economia circular):** integra continuamente logística direta e reversa num *loop* sem início nem fim (produto consumido retorna como resíduo/componente e volta ao processo produtivo).
+
+> [!quote]- Texto literal: Lei 12.305/2010 (PNRS), art. 3º, XII (Planalto, conferido em 13/12/2026)
+> **Art. 3º** Para os efeitos desta Lei, entende-se por: (...) **XII - logística reversa:** instrumento de desenvolvimento econômico e social caracterizado por um conjunto de ações, procedimentos e meios destinados a viabilizar a coleta e a restituição dos resíduos sólidos ao setor empresarial, para reaproveitamento, em seu ciclo ou em outros ciclos produtivos, ou outra destinação final ambientalmente adequada;
+
+> [!info]- Ponte
+> - [[#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]: a espinha dorsal das atividades que o SCM integra entre empresas distintas.
+
+### Tipos de carga no transporte nacional e internacional (e ponte com Incoterms)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Classificação genérica de cargas (p. 27):** (1) **carga geral** (deve ser consolidada para materiais com peso individual de até **4 toneladas**); (2) **carga a granel líquida e sólida** (sem embalagem, em grandes quantidades); (3) **carga semi-especial** (dimensões/peso exigem licença especial, mas com tráfego permitido em qualquer estrada); (4) **carga especial** (exige estudo de rota: largura e capacidade de avenidas, pontes e viadutos); (5) **carga perigosa** (~3 mil itens codificados em <mark>9 classes</mark>).
+- **Classificação específica do comércio internacional (p. 27–29):**
+  - **Frigoríficas:** subdividem-se em **perecíveis** (frutas/legumes — refrigeração que reduz temperatura **sem formar gelo**) e **congeladas** (carnes e industrializados — já resfriados antes, equipamento mantém o congelamento).
+  - **A granel (sem embalagem):** subdividem-se em **sólidas** (grãos) e **líquidas** (leite, sucos, água potável — exige controle de temperatura, mas não é carga perigosa). ⚠️ **Pegadinha (p. 28–29):** nessa classificação de cargas a granel, divide-se em **sólidas e líquidas** — **não** em "gasosas".
+  - **Vivas:** animais sob fiscalização rigorosa (segurança, sem sofrimento, baixas perdas).
+  - **Indivisíveis, excepcionais e de grande porte:** máquinas, vagões — dividem-se em **especiais** (estudo de rota) e **semi-especiais** (licença com trânsito livre).
+  - **Secas:** industrializados não perecíveis (sem cuidados térmicos especiais; qualquer clima/temperatura).
+  - **Perigosas:** oferecem risco à saúde, ambiente ou segurança (explosivos, gases inflamáveis/tóxicos etc.).
+- **Conexão com Incoterms 2020 (p. 23–26):** regulam apenas a alocação de riscos, custos e obrigações entre **comprador e vendedor** (podem ser usados também no mercado interno; não alteram contratos de transporte, seguro ou carta de crédito). Na prática brasileira (Siscomex): **DDP** não pode ser usado na importação brasileira (vendedor estrangeiro não pode desembaraçar entrada no Brasil → usar DAP/DPU); no **EXW** de exportação brasileira, subentende-se que o vendedor providencia o desembaraço de saída. Os 11 Incoterms detalhados ficam em [[#Termos comerciais internacionais (Incoterms)]].
+
+> [!info]- Ponte
+> - [[#Termos comerciais internacionais (Incoterms)]]: estudo completo dos 11 Incoterms 2020 (Ficha 06).
+
+### Sistema de transporte internacional: frota própria × terceirizada e os 5 modais básicos (rodoviário, ferroviário, aquaviário, aéreo e dutoviário)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Frota própria × terceirizada e os 3 pilares críticos (PDF 14, p. 29–30):** no transporte internacional, o uso de **frota própria** é quase sempre inviável (complexidade, custos de aquisição/manutenção, roteirização). O gestor de transportes busca equilibrar **3 pilares competitivos**: (1) **custos** (frete + adicionais), (2) **prazos** (críticos para perecíveis/fármacos/periódicos) e (3) **qualidade** (embalagem protegendo contra avarias em carga/descarga, transbordos e balanço marítimo). A função transporte pode representar até **dois terços** dos custos operacionais logísticos (p. 41).
+- **Os 5 modais básicos de transporte (p. 31–43):**
+
+| Modal | Flexibilidade | Custos | Velocidade / Prazo | Carga típica e observações |
+| --- | --- | --- | --- | --- |
+| **Rodoviário** | <mark>Mais flexível</mark> (*door-to-door* / porta a porta) | Operacional/frete **elevado** (pouca carga por veículo, pedágio, combustível, roubo) | **Ágil** em trajetos curtos (FGV) | Volumes menores, entregas fracionadas e prazos curtos; dependente da malha viária |
+| **Ferroviário** | <mark>Baixa</mark> (preso a trilhos e estações) | Implantação **alta**, operacional **reduzido** (muitos vagões por composição) | Velocidade homogênea e **mais baixa** | Grandes volumes e grande peso com prazos dilatados |
+| **Aquaviário** (marítimo, fluvial e lacustre) | Limitada a portos/vias naturais perenes; dependente de **clima** | Implantação **baixa** (via natural) e **<mark style="background:rgba(255,0,0,0.25)">menor custo unitário</mark>** (FGV FUNSAÚDE 2021) | **Muito lento** (tempo secundário) | Grandes volumes e longas distâncias (mais usado no comércio internacional). **Marítimo:** <mark>cabotagem</mark> (portos nacionais) × <mark>longo curso</mark> (internacional: importação/exportação) |
+| **Aéreo** | Dependente de aeroportos; vence **difícil acesso terrestre** | <mark>Mais caro</mark> | <mark>Maior agilidade</mark> | Pequeno volume/peso, **alto valor** (cargas nobres) e **urgência**; seguro contra perdas/danos |
+| **Dutoviário** | **Baixíssima** (dutos fixos) | Investimento inicial e custo de capital **altos**; operação simples e **baixo custo operacional** | Contínuo | Apenas **materiais específicos / fluidos** (petróleo, derivados, gás) |
+
+### Custos logísticos: aquisição, estoque (armazenagem e pedido), embalagem, transporte, tributação, tecnologia e pessoas
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Os 7 subgrupos do custo logístico total (p. 43–47):**
+  1. **Aquisição:** compra de matérias-primas e insumos.
+  2. **Estoque** — divide-se tradicionalmente em dois componentes:
+     - **Custos de armazenagem (*carrying costs* / carregamento):** proporcionais à quantidade e ao tempo em estoque; têm **parte fixa** (estrutura de galpões/equipamentos, independe do volume) e **parte variável** (depende do volume armazenado). Agrupam-se em 4 grupos: **capital** (juros e depreciação), **pessoal**, **edificação** (aluguel, impostos, luz, conservação) e **manutenção** (deterioração, obsolescência, equipamento).
+     - **Custos de pedido:** ligados à transação de compra (**mão de obra**, **material** de confecção e **custos indiretos**). Quanto **maior** o pedido, mais o custo unitário é **diluído**.
+  3. **Embalagem:** proteger o produto conforme o modal ao menor custo possível (equilíbrio proteção × custo; engenharia de embalagem atua junto à de produto — às vezes compensa alterar o produto a fazer embalagem cara).
+  4. **Transporte:** combustível, pedágio, manutenção, terceiros e, no internacional, **fretes e seguros** (variam por distância, carga, veículo e rota). **Distribuição física (Marco Aurélio Dias, p. 46):** uso de canais existentes e facilidades operacionais para maximizar a lucratividade equilibrando atendimento ao cliente e custo incorrido.
+  5. **Tributação:** impacto direto de tributos como **II**, **IPI** e **ICMS** (⚠️ lapso tipográfico no PDF, p. 46: escreveu "Imposto de Importação (IPI)").
+  6. **Investimento em novas tecnologias:** pesquisa e emprego de tecnologia na gestão logística (menos visível, mas gera ganhos no médio/longo prazo).
+  7. **Pessoas:** salários, encargos, férias, afastamentos e benefícios.
+- ⚠️ **Pegadinha de classificação (p. 47):** em questão inédita sobre os 7 subgrupos, o PDF excluiu **"custo financeiro"** da lista de custos logísticos principais (apesar de juros constarem como item de custo de capital dentro da armazenagem).
+
+> [!info]- Ponte
+> - [[#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]: a integração das atividades que gera e otimiza o custo logístico total.
+
+### Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Operação cambial e incidência de IOF (**Q50 FGV 2023**):** o pagamento internacional entre moedas distintas realiza-se mediante operação cambial, formalizada por **contrato de câmbio** (compra e venda de moeda estrangeira — p. 3). A entrega de moeda nacional ou estrangeira (ou documento representativo) em troca de outra moeda é o <mark>fato gerador do IOF-Câmbio</mark>, devido no ato da **liquidação** (`RIOF`, art. 11) — **não** incidem IPI nem ICMS sobre a entrega de moeda para pagar importação ou exportação (`FGV 2023, RFB Q50`).
-- **Agentes do mercado de câmbio (p. 3–4):**
-  - **Grupo vendedor (oferta divisas):** **exportadores** de bens/serviços (recebem ME e vendem por reais), tomadores de empréstimos no exterior, investidores, turistas e especuladores.
-  - **Grupo comprador (demanda divisas):** **importadores** de bens/serviços (precisam de ME para pagar o exterior), devedores de empréstimos, investidores, turistas e especuladores. *(Investidores, turistas e especuladores atuam nos dois grupos conforme o momento.)*
-  - **Intermediários e controle:** bancos comerciais, bancos múltiplos, corretoras de câmbio etc., autorizados e controlados pelo **Banco Central (BACEN)**.
-- **Cotação do incerto × cotação do certo (p. 5–6, 30):**
-  - **Cotação do incerto (adotada no Brasil):** expressa 1 unidade de moeda estrangeira em termos de moeda nacional (`US$ 1,00 = R$ 5,00`). Nela, <mark>alta da taxa de câmbio = desvalorização do real</mark> (`US$ 1 = R$ 5 → R$ 6`) → exportações ficam **mais baratas em dólares** (mais competitivas, corrigindo déficits da balança comercial); queda da taxa = valorização do real → importações ficam mais baratas.
-  - **Cotação do certo:** expressa 1 unidade de moeda nacional em termos de moeda estrangeira (`R$ 1,00 = US$ 0,20`).
-- **6 classificações das taxas de câmbio (p. 6–8):**
+- **Seleção da modalidade (p. 48):** depende da diferença de preço origem × destino e do custo de transporte (características da **carga** + características do **modal**, incluindo infraestrutura, tempo, manuseio e roteirização — infraestrutura **não** é irrelevante, pois determina o custo, CESPE EBSERH 2018).
+- **Intermodalidade × Multimodalidade (p. 38–39 e 48–50):** ambas conjugam **2 ou mais modais** da origem ao destino, mas diferem em contrato e responsabilidade:
 
-| Critério | Tipos | Conceito e pegadinhas |
-|---|---|---|
-| **I. Grau de variação** | **Fixa**, **Estável**, **Flexível** (*crawling peg*), **Flutuante** | **Fixa:** invariável por ato/intervenção do governo (se a taxa sobe/real desvaloriza, o governo **vende** dólares para derrubar a taxa). **Estável:** espécie de fixa que varia dentro de pequenos limites (banda). **Flexível (*crawling peg*):** reajustada periodicamente pelo governo em pequenos intervalos (é variável). **Flutuante:** oferta e procura (variável). **Brasil = flutuação suja (*dirty floating*)**: flutuante com intervenção do BACEN contra oscilações desordenadas. |
-| **II. Agentes negociadores** | **Primária** × **Interbancária** (secundária) | **Primária:** banco × clientes (PF/PJ). **Interbancária (secundária):** entre dois bancos. |
-| **III. Operação com o BACEN** | **Repasse** × **Cobertura** | **Repasse:** BACEN **compra** ME dos bancos. **Cobertura:** BACEN **vende** ME aos bancos. |
-| **IV. Determinação** | **Livre** × **Oficial** | **Livre:** definida pelo mercado (admite intervenção contra oscilações excessivas). **Oficial:** fixada pela autoridade monetária. |
-| **V. Prazo de liquidação** | **Pronta** × **Futura** | **Contratação** = fechamento do contrato (<mark>momento em que a taxa de câmbio é definida</mark>, tanto na pronta quanto na futura). **Liquidação** = entrega efetiva das moedas. **Pronta:** liquidação em **até 2 dias úteis** (≤ D+2). **Futura:** liquidação **após 2 dias úteis** (> D+2 — trava taxa para *hedge*). **Prazo máximo da futura: <mark>1.500 dias</mark>** da contratação, sem ressalva para a importação (`Res. BCB 277/2022`, art. 38, II). Na exportação liquidada após o embarque, também até **1.500 dias** entre o embarque e a liquidação (art. 38, § 4º). ⚠️ O PDF usa a `Circular 4.002/2020`, anterior, que não punha prazo na importação. |
-| **VI. Comparação indireta** | **Taxas cruzadas** (*cross rates*) | Resultam da comparação das cotações de duas moedas em uma terceira moeda (ex.: R$/US$ e €/US$ → R$/€). |
+| Critério | Transporte Intermodal | Transporte Multimodal (`Lei 9.611/1998`) |
+| --- | --- | --- |
+| **Integração** | Apenas **física e operacional** | Física, operacional, **documental e de responsabilidade** |
+| **Contrato / documento** | <mark style="background:rgba(255,0,0,0.25)">Documento individual emitido para</mark> **cada modal** | <mark>Um único contrato</mark> — **CTMC** (Conhecimento de Transporte Multimodal de Cargas, arts. 7º e 8º; negociável ou não negociável, a critério do expedidor) |
+| **Responsabilidade** | **Dividida** entre cada transportador | <mark>Responsabilidade única</mark> do **OTM** (da origem ao destino, por meios próprios ou de terceiros) |
 
-> [!tip]- Lupa — Cotação do incerto, repasse × cobertura e contratação × liquidação
-> - **Ideia em uma frase:** no Brasil (cotação do incerto), **taxa maior = real mais fraco = exportador feliz**; e a taxa é sempre travada na **contratação**, nunca na liquidação.
-> - **Passo a passo nas 3 pegadinhas clássicas:**
->   1. **Desvalorização cambial:** se o dólar vai de R$ 5 para R$ 6, um produto de R$ 2.000 cai de US$ 400 para US$ 333,33 → **aumenta exportações** (e encarece importações). Para conter a alta do dólar, o BACEN **vende** dólares.
->   2. **Repasse × cobertura (olhando do lado do BACEN):** **RE**passe = BACEN **RE**cebe/compra moeda estrangeira; **CO**bertura = BACEN **CO**bre a falta / **vende** moeda estrangeira ao mercado.
->   3. **Pronta × futura:** conta-se **2 dias úteis** da contratação — **≤ 2 dias úteis = pronta** (<mark style="background:rgba(255,0,0,0.25)">D+3 já é futura!</mark>); em ambas, a taxa é fixada na **contratação**, mas o **IOF-Câmbio** ocorre no ato da **liquidação** (`RIOF`, art. 11, parágrafo único).
-> - **Erro clássico:** achar que na operação futura a taxa só é definida na liquidação, ou confundir D+3 com operação pronta.
+- **Regras legais do Transporte Multimodal e do OTM (`Lei 9.611/1998`, Planalto):**
+  - **Nacional × Internacional (art. 2º, p. u.):** **nacional** = embarque e destino no território nacional; **internacional** = embarque **ou** destino fora do território nacional.
+  - **Serviços compreendidos (art. 3º):** além do transporte em si, compreende coleta, <mark>unitização e desunitização</mark>, movimentação, armazenagem, entrega ao destinatário e serviços correlatos contratados, inclusive <mark>consolidação e desconsolidação documental de cargas</mark>.
+  - **Quem é o OTM e habilitação (arts. 5º e 6º):** **pessoa jurídica** contratada como principal (pode ser **transportadora ou não transportadora**), dependente de **prévia habilitação e registro** (ANTT — Decretos 3.411/2000, 5.276/2004 e Res. ANTT 794/2004, p. 50).
+  - **Responsabilidade e direito de regresso (arts. 11 e 12):** com a emissão do CTMC, o OTM responde pela execução dos serviços (próprios ou de terceiros), por perda, dano/avaria (lavra-se **Termo de Avaria** com direito de vistoria) e atraso com prazo acordado; responde por empregados, prepostos e subcontratados como se fossem atos próprios, com **ação regressiva** contra terceiros.
+  - **5 excludentes de responsabilidade (art. 16):** (I) ato/fato do expedidor ou destinatário; (II) inadequação de embalagem imputável ao expedidor; (III) vício próprio ou oculto da carga; (IV) manuseio/embarque/estiva/descarga feitos diretamente pelo expedidor, destinatário, consignatário ou seus prepostos; (V) força maior ou caso fortuito — **mas** OTM e subcontratados respondem pela **agravação** das perdas/danos a que derem causa (p. u.).
+  - **Limites e solidariedade (art. 17):** perda/dano limitado ao **valor declarado no CTMC + frete + seguro** (atraso ou dano indireto limitado ao **equivalente ao frete**, § 2º). Se a perda/dano/atraso ocorrer em segmento claramente identificado, o operador desse segmento é **solidariamente responsável** com o OTM, cabendo regresso (§ 5º).
 
-> [!quote]- Texto literal — Decreto 6.306/2007 (RIOF), arts. 11 e 12 (Planalto — lastro da Q50 FGV 2023)
-> Art. 11. O fato gerador do IOF é a entrega de moeda nacional ou estrangeira, ou de documento que a represente, ou sua colocação à disposição do interessado, em montante equivalente à moeda estrangeira ou nacional entregue ou posta à disposição por este (Lei nº 5.172, de 1966, art. 63, inciso II).
-> Parágrafo único. Ocorre o fato gerador e torna-se devido o IOF no ato da liquidação da operação de câmbio.
-> Art. 12. São contribuintes do IOF os compradores ou vendedores de moeda estrangeira nas operações referentes às transferências financeiras para o ou do exterior, respectivamente (Lei no 8.894, de 1994, art. 6o).
-> Parágrafo único. As transferências financeiras compreendem os pagamentos e recebimentos em moeda estrangeira, independentemente da forma de entrega e da natureza das operações.
+> [!quote]- Texto literal: Lei 9.611/1998, arts. 2º, 3º e 5º (Planalto, `.vault-meta/leis/Lei 9.611-1998.html`)
+> Art. 2º Transporte Multimodal de Cargas é aquele que, regido por um único contrato, utiliza duas ou mais modalidades de transporte, desde a origem até o destino, e é executado sob a responsabilidade única de um Operador de Transporte Multimodal. Parágrafo único. O Transporte Multimodal de Cargas é: I - nacional, quando os pontos de embarque e de destino estiverem situados no território nacional; II - internacional, quando o ponto de embarque ou de destino estiver situado fora do território nacional.
+> Art. 3º O Transporte Multimodal de Cargas compreende, além do transporte em si, os serviços de coleta, unitização desunitização, movimentação, armazenagem e entrega de carga ao destinatário, bem como a realização dos serviços correlatos que forem contratados entre a origem e o destino, inclusive os de consolidação e desconsolidação documental de cargas.
+> Art. 5º O Operador de Transporte Multimodal é a pessoa jurídica contratada como principal para a realização do Transporte Multimodal de Cargas da origem até o destino, por meios próprios ou por intermédio de terceiros. Parágrafo único. O Operador de Transporte Multimodal poderá ser transportador ou não transportador
 
-> [!abstract] Pontes
-> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q50]]: operação de câmbio no pagamento de importação/exportação sofre IOF (não IPI/ICMS).
-> - [[P2 - Legislação Tributária Federal#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]]: detalhamento tributário completo do IOF-Câmbio.
-> - [[P2 - Legislação Tributária Federal#IOF-câmbio: alíquotas do art. 15-B e isenções do art. 16]]: alíquotas e isenções (incl. exportação).
-> - [[P1 - Macro Economia#- Regimes Cambiais;]]: análise macroeconômica dos regimes cambiais.
+> [!tip]- Lupa: Intermodal × Multimodal e as pegadinhas da Q44 (AFRFB 2023)
+> **A ideia em uma frase:** **Multimodal** = ≥ 2 modais + **1 contrato único (CTMC)** + **1 responsável único (OTM)**, que pode assumir **tanto unitização/desunitização quanto consolidação/desconsolidação**.
+> **O passo a passo:** (1) Se o enunciado diz "documento para cada modal" ou "simples integração física" → **Intermodal**; (2) Se diz "único contrato", "responsabilidade única" ou cita o **OTM** → **Multimodal**; (3) Na Q44 da AFRFB 2023, a FGV testou a letra seca do **art. 3º** da Lei 9.611/1998: incluiu **os dois pares** (unitização/desunitização **E** consolidação/desconsolidação) na correta (C) e excluiu um dos pares nas erradas (A e B).
+> **O erro clássico:** achar que o OTM precisa obrigatoriamente ser transportador (o art. 5º, p. u., admite **não transportador**), que o OTM só responde até entregar a carga ao próximo transportador (responde **ponta a ponta**, art. 11), ou excluir a consolidação documental do art. 3º.
 
-### Mercado cambial brasileiro: CMN/BACEN, instituições autorizadas, contrato de câmbio e hipóteses sem contrato
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]]: os aspectos aduaneiros do OTM e da unitização no Regulamento Aduaneiro.
+
+### Operadores logísticos internacionais, manufatura ágil e empresas estendidas
 - [ ] status [dom:: 0] [peso:: 2]
 
-- ⚠️ **Aviso de fonte (`só pelo PDF`):** os itens abaixo vêm de `9.3` (p. 13–15), que cita `Resolução CMN 3.568/2008` e `Circular BACEN 3.691/2013` — normas anteriores ao Novo Marco Legal do Câmbio (`Lei 14.286/2021` e `Resolução BCB 277/2022`), pendente conferência em `.vault-meta/leis/`. ⚠️ **Revogação confirmada (13/12/2026):** a `Resolução BCB 277/2022`, art. 86 (texto da API de normativos do BCB), revogou a `Resolução CMN 3.568/2008` e as `Circulares BACEN 3.691/2013` e `4.002/2020`; o que a nota traz delas é regra antiga até ser conferido no Novo Marco. **Conferido em parte (13/12/2026):** liberdade, taxa, intervenção obrigatória e responsabilidade pela `Lei 14.286`, arts. 2º a 4º (Planalto); contrato, cancelamento e receita de exportação em reais pela `Res. BCB 277`, arts. 40, 41 e 46 (BCB). Seguem **só pelo PDF:** as hipóteses 1 e 2 de operação sem contrato de câmbio. A lista de instituições autorizadas abaixo é **histórica** (Circular 3.691, art. 33, revogada); a regra atual, com os grupos e limites da `Res. BCB 277`, art. 29, está em [[#Contratação de câmbio (complemento): autorizações do BCB, limites por instituição, posição cambial, interbancárias, trava/deságio/desconto, VET e aspectos fiscais]].
-- **Governança (p. 13):** **CMN** define as diretrizes; **BACEN** executa a política cambial, regulamenta o mercado e autoriza as instituições financeiras.
-- **4 operações abrangidas pelo mercado de câmbio brasileiro (p. 14):**
-  1. compra e venda de moeda estrangeira e operações com **ouro-instrumento cambial**, via instituições autorizadas pelo BACEN;
-  2. operações em **moeda nacional** entre residentes/domiciliados/sediados no País e no exterior;
-  3. pagamentos e transferências internacionais por serviço de pagamento ou transferência internacional;
-  4. transferências postais internacionais.
-- **Liberdade de valor e responsabilidade (p. 14):** PF e PJ podem comprar/vender ME ou fazer transferências internacionais em reais de qualquer natureza, **sem limitação de valor**, observados a legislação, as diretrizes do CMN e o regulamento do BCB (`Lei 14.286`, art. 2º). A **instituição** autorizada responde pela identificação e qualificação do cliente e pelo processamento lícito das operações (art. 4º). ⚠️ *Histórico:* o PDF diz que a formalização implica assunção **pelo cliente** da responsabilidade pela documentação (`Circular 3.691/2013`, art. 5º, revogada).
-- **Intervenção obrigatória e instituições autorizadas (`Lei 14.286`, art. 3º, conferido; a lista de instituições vem da `Circular 3.691/2013`, art. 33, revogada, e é histórica: a regra atual é a da `Res. BCB 277`, art. 29 (bancos e Caixa; corretoras, distribuidoras, financeiras e agências de fomento até US$ 500 mil; instituições de pagamento até US$ 100 mil) — p. 14):** compra e venda de ME exige instituição autorizada pelo BACEN (não é facultativa, nem monopólio do Banco do Brasil): bancos múltiplos, bancos comerciais, caixas econômicas, bancos de investimento, bancos de desenvolvimento, bancos de câmbio, agências de fomento, sociedades de crédito/financiamento/investimento, CTVM, DTVM e corretoras de câmbio.
-- **Contrato de câmbio — taxa, alteração e cancelamento (p. 14, 16–17):**
-  - **Taxa livremente pactuada** entre agentes autorizados ou entre estes e clientes (`Lei 14.286`, art. 2º, parágrafo único) (**Ptax** é taxa média de referência — **não é obrigatória**).
-  - **6 elementos INALTERÁVEIS** após formalizado o contrato (`Res. BCB 277`, art. 40; os demais mudam com a concordância comprovada do cliente): <mark>comprador, vendedor, valor em ME, valor em MN, código da ME e taxa de câmbio</mark>. **Atenção:** o **prazo de liquidação PODE ser alterado**!
-  - **Cancelamento:** mediante **consenso das partes**, que declaram o desfazimento da relação anterior (`Res. BCB 277`, art. 41). **Sem consenso**, o banco pode fazer a <mark>baixa</mark> da operação na sua posição de câmbio: operação **contábil**, que não rescinde o negócio nem altera o contrato (art. 41, parágrafo único).
-- **Operações no mercado cambial SEM contrato de câmbio — 3 hipóteses clássicas (p. 15):**
-  1. **Manutenção de 100% da receita de exportação no exterior:** o exportador de mercadorias ou serviços pode manter a **integralidade** (não apenas 30%) dos recursos no exterior → exportação não exige vinculação obrigatória a contrato de câmbio;
-  2. **Pagamento com disponibilidades próprias no exterior:** PF e PJ podem pagar obrigações externas (ex.: importações) com recursos já mantidos fora do País;
-  3. **Recebimento de exportação em reais (`Res. BCB 277`, art. 46, conferido; antes `Circular 3.691/2013`, art. 95):** a receita de exportação pode ser recebida **em reais ou em moeda estrangeira**, independentemente da moeda da negociação comercial, antes ou depois do embarque ou da prestação do serviço (sem contrato de câmbio se paga em reais).
-- **Conta em moeda estrangeira do exportador (`Res. BCB 277`, art. 75-A, incluído pela `Res. BCB 575/2026`, desde <mark>1º/10/2026</mark>):** a **PJ exportadora de bens** pode ser titular de conta de depósito em moeda estrangeira no Brasil. Os créditos vêm **só** de receitas de exportação e de outros valores do exterior; a conversão para reais exige **operação de câmbio**; são **vedados** saques e depósitos em espécie e movimentação por cheque.
+- **Operador logístico (p. 50–52):** fornecedor especializado em gerenciar e executar todas ou parte das atividades da cadeia de abastecimento de clientes, agregando valor, com competência para prestar simultaneamente **no mínimo 3 atividades básicas**: <mark>controle de estoques, armazenagem e gestão de transportes</mark>. No âmbito internacional, realiza recebimento, expedição, distribuição, armazenamento e **rastreamento das rotas de entrega** (⚠️ **não** lhe compete elaborar/melhorar instrumentos internos de governança corporativa do contratante — inédita p. 52).
+  - **Tendência cobrada pela FGV (IBGE 2017, p. 60):** operadores logísticos modernos oferecem serviços <mark>sob medida</mark>, com capacidade de análise e planejamento logístico, em **contratos de longo prazo** (não serviços genéricos/padronizados nem de curto prazo).
+- **Manufatura ágil — 4 pilares (p. 50–51):** foco contínuo no consumidor (em vez da produção em massa olhando só para dentro), sustentada em: (1) entrega de valor ao cliente; (2) prontidão para a mudança; (3) valorização de conhecimentos e habilidades; (4) formação de parcerias/integração virtual.
+- **Empresas virtuais ou estendidas (p. 51–52):** redes globais de empresas distintas interligadas virtualmente com objetivo comum de atender ao consumidor final — deslocando a lógica do **processo para o consumidor** e da **tarefa para a geração de valor** (logística como vantagem competitiva, não mera atividade-meio geradora de custos).
 
-> [!quote]- Texto literal: Lei 14.286/2021, arts. 2º e 3º; Resolução BCB 277/2022, arts. 40, 41, 46 e 75-A (Planalto e BCB, 13/12/2026)
-> **Lei 14.286**, Art. 2º As operações no mercado de câmbio podem ser realizadas livremente, sem limitação de valor, observados a legislação, as diretrizes estabelecidas pelo Conselho Monetário Nacional e o regulamento a ser editado pelo Banco Central do Brasil.
-> Parágrafo único. A taxa de câmbio é livremente pactuada entre as instituições autorizadas a operar no mercado de câmbio e entre as referidas instituições e seus clientes.
-> Art. 3º As operações no mercado de câmbio podem ser realizadas somente por meio de instituições autorizadas a operar nesse mercado pelo Banco Central do Brasil, na forma do regulamento a ser editado por essa autarquia.
->
-> **Res. BCB 277**, Art. 40. A instituição autorizada a operar no mercado de câmbio deve poder comprovar a concordância do cliente para alteração de condição pactuada em operação de câmbio, observado que é vedada a alteração do comprador, do vendedor, do valor em moeda estrangeira, do valor em moeda nacional, da moeda estrangeira e da taxa de câmbio.
-> Art. 41. O cancelamento da operação de câmbio ocorre mediante consenso das partes, que devem declarar o desfazimento da relação jurídica anterior, com a observância aos princípios de ordem legal e regulamentar aplicáveis.
-> Parágrafo único. Nos casos em que não houver consenso para o cancelamento, a instituição autorizada a operar no mercado de câmbio pode proceder à baixa da operação de câmbio de sua posição cambial, que representa operação contábil e não implica rescisão unilateral do negócio nem alteração da relação contratual existente entre as partes (...).
-> Art. 46. As receitas de exportação podem ser ingressadas ou recebidas no Brasil em reais ou em moeda estrangeira, independentemente da moeda constante da negociação comercial, prévia ou posteriormente ao embarque da mercadoria ou à prestação dos serviços, observadas as disposições gerais sobre o ingresso e o recebimento de recursos no Brasil.
-> Art. 75-A. As pessoas jurídicas exportadoras de bens podem ser titulares de conta de depósito em moeda estrangeira, devendo ser observado que: I - os créditos nessas contas sejam decorrentes exclusivamente de receitas de exportação e de outros valores oriundos do exterior; II - a conversão para reais dos valores nela mantidos deve ser efetuada mediante contratação de operação de câmbio, na forma da regulamentação em vigor; e III - são vedados os saques e os depósitos em espécie e a movimentação por cheques. (Incluído, a partir de 1º/10/2026, pela Resolução BCB nº 575, de 18/6/2026.)
-
-> [!abstract] Pontes
-> - [[#Pagamentos internacionais e mercado de câmbio]]: contas de não residentes em reais e modalidades de pagamento internacional.
-> - [[P1 - Macro Economia#- Balanço de Pagamentos;]]: reflexo das operações cambiais e da balança comercial nas contas externas.
-
-### Tipos de mercado de câmbio: sacado × manual, paralelo, primário × interbancário e à vista × futuro (a termo)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- Embora o mercado cambial brasileiro seja **unificado**, a doutrina e as bancas classificam-no em **7 pares/tipos** (`9.4`, p. 18–19, `só pelo PDF`):
-
-| Tipo de mercado | Característica central | Pegadinha de prova |
-|---|---|---|
-| **Sacado** | Liquidação mediante movimentação de **contas bancárias**. | Regra geral do comércio exterior. |
-| **Manual** ("câmbio turismo") | Liquidação com **dinheiro em espécie** ou ***traveller checks***. | No PDF: espécie somente quando o contravalor em reais **≤ R$ 10.000,00** (bancos não são obrigados a vender espécie acima disso) e liquidação **pronta no mesmo dia** *(pendente conferência na `Lei 14.286/2021`)*. |
-| **Paralelo** | Operações por PF/PJ **sem autorização do BACEN**. | Mercado não oficial/irregular. |
-| **Primário** | Bancos × **clientes não bancários**. | Não confundir com interbancário. |
-| **Interbancário** | Entre **bancos**, ou entre bancos e o **BACEN**. | Onde se apura a Ptax. |
-| **À vista** | Operações **prontas** (liquidação em **≤ 2 dias úteis**). | Não comporta prêmio/bonificação. |
-| **Futuro (ou a termo)** | Operações **futuras** (liquidação **> 2 dias úteis**). | Taxa é fixada na contratação, mas **não coincide necessariamente com a taxa atual** — pode ter **prêmio** (taxa futura > pronta) ou **desconto** (taxa futura < pronta); **prêmio/bonificação só existe em operações futuras**. |
-
-> [!abstract] Pontes
-> - [[#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]: prazos de liquidação pronta (≤ 2 dias úteis) e futura (> 2 dias úteis).
-
-### Operações cambiais: arbitragem (direta × indireta) e swap cambial (hedge, depósito, investimento e exportação)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Arbitragem cambial (`9.5`, p. 22–23, `só pelo PDF` — Bruno Ratti):** operação de <mark>remeter moedas de uma praça para outra com o objetivo de auferir lucro a partir de diferenças temporárias nas taxas cambiais</mark> (compra onde a moeda está mais barata e vende onde está mais cara).
-  - **Arbitragem direta (2 pontos / 2 praças):** duas praças em países distintos arbitrando **suas próprias moedas nacionais** (ex.: EUA e Alemanha arbitrando dólar e euro).
-  - **Arbitragem indireta (3 pontos / 3 praças):** duas praças em países distintos arbitrando uma **terceira moeda** (ex.: Brasil e Inglaterra arbitrando o **euro**, via cotação-base pelo dólar).
-- **Swap cambial (`9.5`, p. 23–25, `só pelo PDF` — Bruno Ratti):** <mark>celebração simultânea de dois contratos de câmbio em direções opostas</mark> — em regra, **um pronto** (compra ou venda) **contra um futuro** (venda ou compra), admitindo-se também **dois contratos futuros** com intervalo entre as datas de entrega.
-  - **Objetivo central:** promover ***hedge* cambial** (proteção contra risco de oscilações na taxa de câmbio).
-  - **3 custos do swap:** *(i)* eventual diferença entre taxa pronta e futura; *(ii)* juros pagos a terceiros para obter os recursos; *(iii)* custo de oportunidade da aplicação dos recursos.
-  - **3 modalidades clássicas de swap:**
-    1. **Swap e depósito:** banco brasileiro compra dólares pronto do banco americano e vende dólares futuro; o banco americano deixa os reais depositados no Brasil rendendo juros.
-    2. **Swap e investimento:** empresa compra dólares pronto (para aplicar financeiramente no exterior) e simultaneamente vende dólares futuro.
-    3. **Swap de exportação:** empresa compra dólares pronto para adquirir insumos externos de um bem a exportar e vende dólares futuro (liquidado após receber a receita da exportação) → funciona como **mecanismo de financiamento às exportações**.
-
-> [!tip]- Lupa — Arbitragem × Swap × Spread (a confusão nº 1 das provas de câmbio)
-> - **Ideia em uma frase:** **arbitragem** busca **lucro** na diferença de cotação entre praças; **swap** busca **proteção (*hedge*)** combinando dois contratos (compra + venda em datas distintas).
-> - **Passo a passo na questão:**
->   1. Enunciado fala em *"remeter moedas de uma praça para outra para lucrar com diferença temporária de taxas/preços"* → **ARBITRAGEM** (nunca *swap* nem *hedging*!).
->   2. Enunciado fala em *"proteger-se do risco de variação cambial (*hedge*)"* ou *"compra/venda pronta simultânea à venda/compra futura"* (ou financiamento de exportação com dois contratos) → **SWAP** (nunca arbitragem!).
->   3. Enunciado fala em *"diferença entre preço de compra e venda da moeda que representa o ganho do banco"* → isso é ***spread* bancário**, **NÃO** é swap (`TRF 2005`).
-> - **Erro clássico:** marcar que empresa que quer se proteger de oscilação cambial faz "arbitragem" (`ESAF 2005`, errada), ou que remessa entre praças para lucrar é "swap" (`AFRF 2003`, errada) ou "*hedging*" (`ACE 1997`, errada).
-
-> [!abstract] Pontes
-> - [[#Políticas de comércio exterior do Brasil e financiamento às exportações]]: o swap de exportação dialoga com os mecanismos de financiamento às exportações.
-
-## Pagamentos internacionais e mercado de câmbio
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–B): [[08 - Mercado de Câmbio e Pagamentos Internacionais]]
-
-> [!info] Fonte e data do texto
-> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 10 (Estratégia, PDF de 31 págs: `inbox/RFB/Comercio-Internacional/10. Pagamentos Internacionais e Merc.pdf`). **Lote B (06/12/2026):** seções `10.1` a `10.7` (p. 3–30) e 43 blocos / 42 questões únicas (`10.1.1`–`10.6.1`: 7 CESPE/CEBRASPE, 28 Adaptadas, 8 Inéditas [7 únicas]; `4001347899` duplicada).
-> **Conferido (13 e 14/12/2026):** as normas cambiais sobre **pagamento e recebimento antecipados** (`Res. BCB 277`, arts. 21 e 47) e sobre **contas de não residentes** (`Res. BCB 277`, arts. 67 a 68-A, e `Lei 14.286`, art. 6º), pela API de normativos do BCB e pelo Planalto. **Fonte pendente:** `UCP 600` (CCI — norma privada de uso facultativo), cujos dispositivos seguem **só pelo PDF**, como tudo que não tiver a marca "conferido".
-
-> [!example]- Cobrado em prova
-> - **FGV 2023, RFB (Q49 — anulada):** questão sobre definição de balanço de pagamentos (mapeada para esta seção sem marca de `[prova:: N]`, pois foi anulada pela banca) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q49]], [[P1 - Macro Economia#- Balanço de Pagamentos;]].
-> - **SWIFT e Pagamento antecipado (`10.1.1` + `10.2.1` — 4 questões: 1 CEBRASPE, 3 Adaptadas):** ordem de pagamento via **SWIFT** dispensa autenticação por chave (*test key*) e reduz erros/custos (AFRF 2002.2); remessa antecipada envia valor parcial ou total antes do embarque (AFRF 2005) e implica **maiores riscos para o importador** — não é coberta por seguro de crédito (AFTN 1998); em bem admitido em **entreposto aduaneiro** (regime especial fora de drawback/RECOF), considera-se antecipado o pagamento feito **antes do desembaraço aduaneiro** (CEBRASPE 2011) → [[#Modalidades de pagamento internacional: visão geral, SWIFT e pagamento antecipado (prazos e marcos)]].
-> - **Remessa sem saque e Cobrança documentária (`10.3.1` + `10.4.1` — 14 questões: 5 CEBRASPE, 8 Adaptadas, 1 Inédita):** remessa sem saque = documentos enviados **diretamente ao importador sem intermediação bancária** e sem título → **maior risco para o exportador** (CEBRASPE 2011 ×2, AFRF 2002.1, AFRF 2005 ×3); à vista = pago até o desembaraço aduaneiro, a prazo = após o desembaraço (CEBRASPE 2011); intervenção bancária não se limita a contratação/liquidação de câmbio — inclui cobrança e carta de crédito (CEBRASPE 2008 MDIC); cobrança documentária envolve **maiores riscos que carta de crédito** (CEBRASPE 2008 MDIC); **caso clássico AFRF 2003:** partes tradicionais que querem minimizar riscos **e** custos com urgência de caixa → escolha ideal é **cobrança à vista** (não crédito documentário, que é caro, nem cobrança a prazo, que exige desconto com deságio); na cobrança o cliente do banco é o **exportador**, na carta de crédito é o **importador** (AFTN 1996 ×2, AFTN 1998) → [[#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]].
-> - **Carta de crédito, Red Clause e Back-to-Back (`10.5.1` + `10.6.1` — 25 blocos / 24 questões únicas: 1 CEBRASPE, 17 Adaptadas, 6 Inéditas únicas):** mais segura para ambas as partes (AFTN 1998, AFRF 2002.2, ACE 2002); **autônoma** frente ao contrato de compra e venda — subsiste mesmo se o contrato for questionado judicialmente e exige **exame documental minucioso** (AFRF 2003 ×4); **UCP 600** só se aplica se expressamente indicada na carta, e sob ela as cartas são **irrevogáveis** (AFRF 2003, Inéditas); **Banco Emitente** é o responsável pela liquidação (não o importador — ACE 1997 ×2) e pode pagar direto ou designar banco (CEBRASPE 2011); **Banco Designado** verifica documentos, nunca mercadorias (Inédita); carta de crédito **não obriga** o exportador a contratar câmbio com o emitente nem envia crédito ao importador (ACE 1997 ×2); ***Red Clause*** = pagamento antecipado total ou parcial **antes do embarque** (sem documentos) para financiar produção, e não "50% no embarque" (AFRF 2002.1, AFTN 1996, Inédita); ***back-to-back*** = operação baseada em **duas cartas de crédito** (Inédita) → [[#Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause]], [[#Créditos back-to-back e contas de não residentes em reais (ex-CC5)]].
->
-> ⚠️ **Alertas sobre o PDF 10 (corrigidos aqui):**
-> - **Contradição interna sobre o Banco Confirmador (`10.5` p. 17 × `10.5.1` Q#4001347911 p. 20–21):** na teoria (p. 17), o PDF afirma corretamente que o compromisso do Banco Confirmador **não é subsidiário** (é obrigação própria e independente); porém no comentário da questão `4001347911` (p. 20–21), escreve que ele paga *"caso o Banco Emitente não honre sua palavra"*. Prevalece a regra da `UCP 600` exposta na teoria (obrigação **própria e independente**, não subsidiária).
-> - **Questão duplicada no PDF 10:** a questão `4001347899` (créditos *back-to-back*) aparece repetida no final de `10.5.1` (p. 28–29) e em `10.6.1` (p. 29–30).
-
-### Modalidades de pagamento internacional: visão geral, SWIFT e pagamento antecipado (prazos e marcos)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **As 4 modalidades de pagamento internacional (`10.1`, p. 3, `só pelo PDF`):** *(i)* **pagamento antecipado** (ou remessa antecipada); *(ii)* **remessa sem saque**; *(iii)* **cobrança documentária** (ou cobrança); e *(iv)* **carta de crédito** (ou crédito documentário).
-- **Sistema SWIFT (p. 3–4):** sociedade criada em **1973** para telecomunicações financeiras interbancárias internacionais; sistema padronizado caracterizado por **velocidade, confidencialidade e autenticidade**, que dispensa autenticação por chave (*test key*) e reduz erros e custos (usado em ordens de pagamento, empréstimos, depósitos e créditos documentários).
-- **Pagamento antecipado / remessa antecipada (`10.2`, p. 4–5, `só pelo PDF`):**
-  - **Conceito e risco:** o importador remete o valor **total ou parcial antes do embarque** da mercadoria no exterior; somente após receber o pagamento o exportador embarca e envia os documentos. É a modalidade de <mark>maior risco para o importador</mark> (e não conta com seguro de crédito automático).
-  - **Marcos temporais e prazos no Brasil (`Resolução BCB 277/2022`, arts. 21 e 47, conferidos na API do BCB em 14/12/2026):**
-
-| Operação | Marco temporal que define se é antecipado | Prazo máximo de antecipação |
-|---|---|---|
-| **Importação definitiva** | Data do **embarque** (o PDF a iguala à data de emissão do conhecimento de carga; o art. 47 não define embarque, e a Res. 277 só o define para exportação, art. 39, § 5º) | Até **360 dias** antes do embarque |
-| **Drawback, ZFM, ALC e Entreposto Industrial (RECOF)** | Data do **embarque** | Até **360 dias** antes do embarque |
-| **Demais regimes aduaneiros especiais** (ex.: entreposto aduaneiro) | Data da **nacionalização** (= **desembaraço aduaneiro**) | Até **360 dias** antes da nacionalização |
-| **Máquinas e equipamentos de longo ciclo de produção ou sob encomenda** | Compatível com o ciclo de produção/comercialização | Até **1.800 dias** |
-| **Impossibilidade de embarque ou de nacionalização por fatores alheios à vontade do importador** (comprovada) | Data do embarque ou da nacionalização | Até **1.800 dias** (art. 47, parágrafo único, II) |
-| **Recebimento antecipado de exportação brasileira não concretizada** | — | O valor <mark>pode ser devolvido ao exterior em até 360 dias</mark> ou, com **anuência prévia do pagador no exterior**, ser **convertido para outra finalidade**, observada a regulamentação tributária (art. 21, II) |
-
-  - **Pagamento antecipado de importação não concretizada (art. 21, I):** a instituição deve informar o cliente de que, se a operação não se concretizar, o comprador da moeda estrangeira deve **providenciar o retorno ao País** dos recursos.
-  - ⚠️ **Regra antiga (só pelo PDF):** no recebimento antecipado de exportação, o PDF dá três saídas em até 360 dias: embarcar a mercadoria, converter em investimento direto ou empréstimo em moeda, ou devolver os recursos ao exterior. A Res. BCB 277 fala só em devolução em 360 dias ou conversão para outra finalidade, com anuência do pagador.
-
-> [!quote]- Texto literal: Res. BCB 277/2022, arts. 21 e 47 (API de normativos do BCB, conferido em 14/12/2026)
-> **Art. 21.** Para a operação de câmbio referente a pagamento ou a recebimento antecipado: I - no caso de pagamento antecipado, a instituição autorizada a operar no mercado de câmbio deve informar o cliente de que, caso não venha a se concretizar a operação que respaldou a transferência, o comprador da moeda estrangeira deve providenciar o retorno ao País dos recursos correspondentes; II - no caso de recebimento antecipado relativo a negócio não concretizado de acordo com a finalidade originalmente indicada, a instituição autorizada a operar no mercado de câmbio deve informar o cliente de que o valor pode ser devolvido para o exterior em até trezentos e sessenta dias ou, mediante anuência prévia do pagador no exterior, ser convertido para outra finalidade, observada a regulamentação tributária aplicável.
-> **Art. 47.** O pagamento de importação pode ser realizado em reais ou em moeda estrangeira, observado que a antecipação desse pagamento pode ocorrer em até trezentos e sessenta dias anteriores à data prevista para: I - o embarque, nos casos de mercadorias importadas diretamente do exterior em caráter definitivo, inclusive sob o regime de drawback, ou quando destinadas a admissão na Zona Franca de Manaus, em Área de Livre Comércio ou em Entreposto Industrial; II - a nacionalização de mercadorias que tenham sido admitidas sob outros regimes aduaneiros especiais ou atípicos. Parágrafo único. O pagamento antecipado de importação pode ser efetuado com antecipação de até mil e oitocentos dias em relação às datas indicadas nos incisos I e II do caput nos casos de: I - máquinas e equipamentos com longo ciclo de produção ou de fabricação sob encomenda, desde que compatível com o ciclo de produção ou de comercialização do bem; ou II - comprovação de impossibilidade de embarque ou de nacionalização do bem por fatores alheios à vontade do importador.
-
-> [!abstract] Pontes
-> - [[#Câmbio, pagamentos e seguros no comércio internacional]]: contratação e liquidação do contrato de câmbio que viabiliza as remessas.
-> - [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)]]: diferença entre drawback/RECOF e demais regimes especiais como entreposto aduaneiro.
-
-### Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Remessa sem saque (`10.3`, p. 7–8, `só pelo PDF`):**
-  - **Fluxo:** após o acordo, o exportador embarca a mercadoria e envia os documentos originais **diretamente ao importador** (pelos correios), **sem intermediação bancária** e sem emissão de título de crédito. Com os documentos, o importador promove o desembaraço aduaneiro e depois remete o pagamento.
-  - **Risco × vantagem:** <mark>maior risco para o exportador</mark> (fica sem título de crédito nem retenção documental); em compensação, oferece **celeridade** e **menores despesas bancárias** (muito usada entre partes de alta confiança, como matriz e filial).
-  - **Marco à vista × a prazo** *(vale tanto para remessa sem saque quanto para cobrança documentária)*: pagamento efetuado **antes / até o desembaraço aduaneiro** = **à vista**; pagamento efetuado **após o desembaraço aduaneiro** = **a prazo**.
-- **Cobrança documentária ou cobrança (`10.4`, p. 10–11, `só pelo PDF`):**
-  - **Fluxo:** há intervenção bancária no **manuseio de documentos** (além do câmbio). O **exportador** (cliente do banco) embarca a mercadoria e entrega os documentos a um banco em sua praça, que os remete a um banco correspondente na praça do importador. O banco correspondente **só entrega os documentos ao importador** (indispensáveis ao desembaraço) após:
-    - **pagamento** (cobrança **à vista**); ou
-    - **<mark style="background:rgba(255,0,0,0.25)">aceite da cambial</mark>** (cobrança **a prazo**).
-  - Em seguida, o banco na praça do importador envia ordem de pagamento ao banco do exportador, que paga ao exportador.
-  - **Risco × custo:** mais segura para o exportador do que a remessa sem saque, porém **mais arriscada que a carta de crédito** (<mark style="background:rgba(255,0,0,0.25)">os bancos atuam como meros cobradores</mark> — não garantem o pagamento se o importador desistir/inadimplir); em contrapartida, é **mais barata** que a carta de crédito.
-
-> [!tip]- Lupa — Quadro comparativo das 4 modalidades de pagamento (como nunca errar questão situacional)
-> - **Ideia em uma frase:** escolha a modalidade cruzando **quem corre o maior risco**, **quem é o cliente do banco** e o **equilíbrio custo × urgência de caixa**.
-> - **Passo a passo (tabela-resumo):**
->   - **Pagamento antecipado:** maior risco do **importador** | paga antes do embarque | baixo custo.
->   - **Remessa sem saque:** maior risco do **exportador** | documentos diretos sem banco | mais rápida e barata.
->   - **Cobrança documentária:** cliente do banco = **exportador** (banco "cobra" e retém documentos até pagamento ou aceite) | risco intermediário, custo moderado.
->   - **Carta de crédito (crédito documentário):** cliente do banco = **importador** (banco garante pagamento ao exportador contra documentos) | **mais segura para ambos**, **maior custo**.
-> - **Erro clássico (AFRF 2003):** partes tradicionais que querem **minimizar riscos E custos** com **urgência de caixa** do exportador → a resposta é **cobrança à vista** (descarta antecipado/sem saque pelo risco, carta de crédito pelo custo alto e cobrança a prazo pelo deságio ao descontar cambiais).
-
-> [!abstract] Pontes
-> - [[P2 - Legislação Aduaneira#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: sem os documentos originais (retidos pelo banco na cobrança), o importador não consegue concluir o despacho/desembaraço.
-
-### Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Conceito, segurança e custo (`10.5`, p. 15–19, `só pelo PDF`):** é a modalidade **mais segura** tanto para o exportador quanto para o importador e a de **custos mais elevados** (pela forte intervenção bancária). O **importador** (cliente do banco) pede ao Banco Emitente que emita um compromisso de pagamento em favor do **exportador** (beneficiário), condicionado ao cumprimento rigoroso dos termos e apresentação de documentos conformes.
-- **Princípios estruturais da carta de crédito:**
-  1. **Autonomia:** <mark style="background:rgba(255,0,0,0.25)">é independente do contrato comercial de compra e venda subjacente</mark> — <mark>subsiste mesmo se o contrato comercial estiver sendo questionado judicialmente</mark>.
-  2. **Formalidade documental:** o pagamento é feito **contra documentos conformes** (nunca contra mercadorias/serviços); **os bancos não inspecionam mercadorias**, apenas examinam minuciosamente os documentos.
-  3. **Regime da `UCP 600` (Câmara de Comércio Internacional — CCI):** como a CCI é entidade privada, a `UCP 600` tem aplicação **facultativa** — só rege a carta de crédito se houver **menção expressa** no texto (uma vez mencionada, vincula as partes salvo modificação/exclusão expressa). Sob a `UCP 600`, as cartas de crédito são <mark>sempre compromissos irrevogáveis</mark>, mesmo sem indicação expressa.
-- **Os 7 atores da carta de crédito sob a `UCP 600` (p. 16–18):**
-
-| Ator | Papel na operação | Obrigação de pagar? |
-|---|---|---|
-| **Requerente** | Importador que solicita a emissão da carta. | Paga ao Banco Emitente ao receber os documentos (não liquida a carta perante o exportador). |
-| **Beneficiário** | Exportador em favor de quem o crédito é emitido. | Recebe contra apresentação conforme de documentos. |
-| **Banco Emitente** | Emite a carta a pedido do requerente. | **SIM — obrigado desde a emissão.** Assume o risco de inadimplência do importador e deve reembolsar o Banco Designado (ou pagar diretamente ao beneficiário). |
-| **Banco Avisador** | Verifica a autenticidade aparente do crédito e comunica/entrega ao beneficiário. | **NÃO** assume obrigação de pagamento (pode acumular com Designado). |
-| **Banco Designado** | Autorizado pelo Emitente a analisar documentos e efetuar o pagamento. | **NÃO é obrigado** (designação = autorização, não obrigação — salvo se também for Confirmador). |
-| **Banco Confirmador** *(opcional)* | Agrega sua confirmação ao crédito (usado quando há risco do Emitente ou do país do importador). | **SIM — obrigação própria e independente (NÃO subsidiária).** Diante de apresentação conforme, paga diretamente ao exportador (carta de crédito **confirmada**). |
-| **Banco Reembolsador** *(opcional)* | Por conveniência operacional, reembolsa o Designado em nome do Emitente. | Se falhar no reembolso, o **Banco Emitente continua responsável**. |
-
-- ***Red Clause* (cláusula vermelha — p. 18–19):** cláusula especial inserida na carta de crédito que permite <mark>pagamento antecipado total ou parcial ao exportador antes mesmo do embarque</mark> (sem apresentação de documentos), para fornecer capital/suporte financeiro à aquisição ou fabricação do produto a exportar. *(⚠️ Não é "50% no ato do embarque"!)*
-
-> [!tip]- Lupa — Quem É obrigado a pagar na carta de crédito? (e a armadilha do Banco Confirmador)
-> - **Ideia em uma frase:** dos 5 bancos possíveis na `UCP 600`, apenas **Emitente** (sempre) e **Confirmador** (quando existe) têm **obrigação jurídica de pagar** — e ambos respondem de forma **própria e independente**.
-> - **Passo a passo:**
->   1. **Emitente:** obrigado desde o nascimento da carta; o risco de calote do importador é **dele**.
->   2. **Avisador:** só confere autenticidade aparente e entrega o aviso → **zero obrigação de pagar**.
->   3. **Designado:** recebe **autorização** para conferir documentos e pagar → **não é obrigado** (a menos que confirme).
->   4. **Confirmador (opcional):** adiciona garantia própria → obrigação **independente, NÃO subsidiária** (o exportador pode cobrar dele direto com apresentação conforme, sem esperar calote do Emitente!).
->   5. **Reembolsador (opcional):** mero pagador operacional entre bancos; se falhar, o Emitente responde.
-> - **Erro clássico:** confundir carta de crédito (cliente = **importador**) com cobrança documentária (cliente = **exportador**), ou dizer que a liquidação da carta é responsabilidade do importador (`ACE 1997`, errada), ou que a `UCP 600` incide automaticamente sem menção expressa (`AFRF 2003`, errada).
-
-> [!abstract] Pontes
-> - [[#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]]: confronto direto entre cobrança documentária e crédito documentário.
-
-### Créditos back-to-back e contas de não residentes em reais (ex-CC5)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Créditos *back-to-back* (`10.6`, p. 29, `só pelo PDF`):**
-  - Não são uma modalidade autônoma de pagamento nem "um tipo de carta de crédito", mas sim uma <mark>forma de financiamento baseada em duas cartas de crédito</mark> em operação triangular.
-  - **Mecânica:** o importador obtém uma **1ª carta de crédito** em favor do exportador; este, precisando comprar a mercadoria de um produtor local, usa a 1ª carta como **garantia** junto a um banco em sua praça para emitir uma **2ª carta de crédito** em favor do produtor local.
-- **Contas de não residentes em reais (`10.7`, p. 30; conferido em 13/12/2026 na `Lei 14.286/2021`, art. 6º (Planalto), e na `Resolução BCB 277/2022`, arts. 67 a 68-A (API de normativos do BCB)):**
-  - **Abertura (art. 67):** banco autorizado a operar câmbio abre, mantém e encerra conta de depósito ou de pagamento em reais de não residente <mark>nas mesmas condições da conta de residente</mark>. Na conta de pagamento **pré-paga**, cada movimentação vai até **R$ 100.000,00**, salvo a que tiver como contrapartida compra ou venda de moeda estrangeira.
-  - **Interesse de terceiro (art. 68; Lei 14.286, art. 6º):** <mark>só é permitido se a conta for de instituição domiciliada ou com sede no exterior, sujeita a regulação e supervisão financeira no país de origem, mantida em banco autorizado a operar câmbio</mark>. Fora disso, a conta só movimenta recursos do próprio titular. Nesse caso, o banco pode pedir ou dispensar documentos conforme sua avaliação e os guarda por **10 anos** contados do fim do exercício. Acima de **R$ 10.000,00**, a contrapartida tem de ser conta em instituição autorizada pelo BCB ou instituição de pagamento do Pix (cheque permitido; conta pós-paga não); até R$ 10.000,00, qualquer meio, inclusive espécie. A finalidade da movimentação é informada quando o Anexo II exige (art. 68-A).
-  - **Histórico:** até **1996** essas contas eram chamadas de **"contas CC5"** (nomenclatura em desuso). ⚠️ O **cadastro obrigatório no SISBACEN** e as características de "pronta identificação" que o PDF traz vinham da `Circular 3.691/2013`, revogada pela `Res. BCB 277/2022` (art. 86), e não aparecem no texto atual.
-
-> [!quote]- Texto literal: Lei 14.286/2021, art. 6º; Resolução BCB 277/2022, arts. 67 e 68 (Planalto e BCB, 13/12/2026)
-> **Lei 14.286**, Art. 6º Na forma do regulamento a ser editado pelo Banco Central do Brasil, os bancos autorizados a operar no mercado de câmbio poderão dar cumprimento a ordens de pagamento em reais recebidas do exterior ou enviadas para o exterior, por meio da utilização de contas em reais mantidas nos bancos, de titularidade de instituições domiciliadas ou com sede no exterior e que estejam sujeitas à regulação e à supervisão financeira em seu país de origem.
->
-> **Res. BCB 277**, Art. 67. As instituições autorizadas a operar no mercado de câmbio podem abrir, manter e encerrar contas de depósito e contas de pagamento em reais tituladas por não residentes nas mesmas condições nas quais podem abrir e manter tais contas tituladas por residentes, ressalvadas as disposições deste Título.
-> Parágrafo único. Cada movimentação em conta de pagamento pré-paga em reais de que trata este Título é limitada a R$100.000,00 (cem mil reais), excetuada movimentação em contrapartida a operação de compra ou de venda de moeda estrangeira.
-> Art. 68. A movimentação de recurso de interesse de terceiro em conta de que trata este Título somente é permitida se a conta for titulada por instituição domiciliada ou com sede no exterior sujeita à regulação e à supervisão financeira em seu país de origem e mantida em banco autorizado a operar no mercado de câmbio, observado que, neste caso, a instituição mantenedora da conta: I - pode requisitar ou dispensar, conforme sua avaliação, informações e documentos comprobatórios, considerando a avaliação do cliente e as características da operação; e II - deve manter à disposição do Banco Central do Brasil e conservar pelo período mínimo de dez anos, contados do término do exercício em que ocorra a movimentação, as informações e documentos comprobatórios que tenham sido coletados. (Redação dada pela Resolução BCB nº 337, de 22/8/2023)
-> § 1º A movimentação de que trata o caput de valor superior a R$10.000,00 (dez mil reais) deve ter como contrapartida crédito ou débito à conta de depósito ou de pagamento mantida em instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil ou em instituições de pagamento que, em virtude de sua adesão ao Pix, integrem o SPB, observado que referida movimentação: I - também pode ser realizada por meio de cheque de emissão do pagador, na forma de sua regulamentação; II - não é permitida em contrapartida a crédito à conta de pagamento pós-paga.
-> § 2º A movimentação de que trata o caput de até R$10.000,00 (dez mil reais) pode ser realizada com qualquer meio de pagamento em uso no mercado financeiro, inclusive espécie, observado o inciso II do § 1º.
-
-> [!abstract] Pontes
-> - [[#Mercado cambial brasileiro: CMN/BACEN, instituições autorizadas, contrato de câmbio e hipóteses sem contrato]]: operações em reais entre residentes e não residentes integram o mercado cambial brasileiro e dispensam contrato de câmbio.
-
-## Políticas de comércio exterior do Brasil e financiamento às exportações
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
-- Ficha RFB/FGV (`fichado` em 06/12/2026, lote único): [[09 - Políticas de Comércio Exterior do Brasil e Financiamento às Exportações]]
-- Controles do comércio exterior (SECEX, RFB, BACEN e a CAMEX), Siscomex, Portal Único e habilitação: fichados na Aduaneira (06/12/2026), em [[P2 - Legislação Aduaneira#Comércio exterior e os três controles: administrativo, aduaneiro e cambial]] e nos dois `###` seguintes.
-
-> [!info] Fonte e data do texto
-> **Lastro:** Prof. Celso Natale (*et al.*), *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 11 (Estratégia, PDF de 73 págs: `inbox/RFB/Comercio-Internacional/11. Políticas de Comércio Exterior d.pdf`). **Lote único (06/12/2026):** `11.2` Políticas de Comércio Exterior / CAMEX (p. 4–6), `11.3` Contratação de Câmbio — complemento à Nota 08 (p. 7–31), `11.4` Financiamento às Exportações (p. 31–33), `11.5` Capitais Internacionais (p. 33–35), `11.6` Riscos e garantias em pagamentos (p. 35–39), `11.7` Seguros Internacionais (p. 39–40) e 37 questões comentadas (`11.10`, incluindo **2 FGV 2023**: RFB Q50 e Câmara dos Deputados).
-> **Conferidos no Planalto em 13/12/2026:** `Decreto 11.428/2023` (CAMEX) e `Lei 10.184/2001` (PROEX, só a base legal: os números do PROEX vêm de regulamento e seguem só pelo PDF). **Conferidos em 14/12/2026:** `Lei 4.595/1964` (art. 4º, V e VIII; o XXXI foi **revogado** pela `Lei 14.286/2021`), `Lei 9.481/1997` (art. 1º, II), `Decreto 6.761/2009` (art. 1º, III) e `Decreto 12.499/2025` (RIOF, art. 15-B, XX), no Planalto, e `Resolução BCB 277/2022` (arts. 29, 30 e 34), na API de normativos do BCB. A `Resolução CMN 3.568/2008`, citada pelo PDF, foi **revogada** pela `Resolução BCB 277/2022` (art. 86). `Resolução BCB 279/2022` (capitais brasileiros no exterior, arts. 2º, 3º e 10 a 15) conferida na API do BCB em 14/12/2026; a `Resolução CMN 3.854/2010`, citada pelo PDF, foi **revogada** por ela (art. 19, I). Sem fontes normativas pendentes nesta parte; o que não for indicado como conferido segue **só pelo PDF** (o `RIOF` já foi conferido na Nota 08 e em LTF).
-
-> [!example]- Cobrado em prova
-> - **FGV 2023, Câmara dos Deputados (Consultor Legislativo):** ao **GECEX (CAMEX)** compete formular orientações/regras para a política tarifária na importação e exportação (I) e estabelecer alíquotas do II nos limites da lei (III), mas **NÃO** formular a política de câmbio (II — intruso, pois câmbio é competência do **CMN e do BACEN**) (certa, D — I e III, apenas) → [[#Câmara de Comércio Exterior (CAMEX): estrutura atual (Decreto 11.428/2023), Conselho Estratégico e competências do GECEX]].
-> - **FGV 2023, RFB (Q50):** entrega de moeda estrangeira em pagamento de importação/exportação = operação de câmbio sujeita a **IOF** (certa, A — I, apenas; alíquota zero na exportação não se confunde com não incidência; IPI e ICMS incidem sobre a mercadoria, não sobre a moeda) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q50]], [[#Câmbio, pagamentos e seguros no comércio internacional]].
-> - **CAMEX e órgãos (`11.10` — CESGRANRIO 2009/2018, CEBRASPE 2008/2021, ESAF 2002/2005):** CAMEX/GECEX define alíquotas do II e IE (CESGRANRIO 2018) e fixa direitos antidumping, compensatórios e salvaguardas (ESAF 2002 MRE); **NÃO** gerencia política cambial (CESGRANRIO 2009; ESAF 2002 AFRFB: órgão executivo regulador/fiscalizador do câmbio é o **BACEN**); SISCOMEX é sistema de registro, não instância colegiada (ESAF 2005); CAMEX formula políticas/programas (propostas vêm dos comitês — CEBRASPE 2008) → [[#Câmara de Comércio Exterior (CAMEX): estrutura atual (Decreto 11.428/2023), Conselho Estratégico e competências do GECEX]].
-> - **Regulação cambial, posição e operações (`11.10` — EXATUS 2015, FCC 2006/2012, Makiyama 2015 ×3, CEBRASPE 2010, CESGRANRIO 2010/2018, INAZ 2014):** mercado inclui cartões internacionais e transferências postais internacionais, e operações ≤ US$ 10 mil dispensam contrato formal mas **exigem registro** no Sistema Câmbio (EXATUS 2015; regra antiga: hoje a forma é livre, Res. BCB 277/2022, art. 2º); autorização do BCB exige projeto antilavagem (`Lei 9.613/1998`) + diretor responsável (CEBRASPE 2010; regra da época, não consta da Res. BCB 277); **bancos múltiplos** podem operar câmbio (FCC 2012); aumento de demanda por exportações em câmbio flutuante **valoriza** a moeda doméstica (CESGRANRIO 2010); **posição vendida** = vendas > compras (Makiyama 2015 ×2); **PTAX** = média diária apurada pelo BCB (INAZ 2014); **arbitragem** busca lucro na diferença de preços entre mercados (FCC 2006, CESGRANRIO 2018) → [[#Contratação de câmbio (complemento): autorizações do BCB, limites por instituição, posição cambial, interbancárias, trava/deságio/desconto, VET e aspectos fiscais]].
-> - **Financiamento às exportações (`11.10` — IADES 2018, CEBRASPE 2003 ×2 / 2008 ×3 / 2022, ESAF 1998/2002, REAL CONCURSOS 2013):** **ACC** = antecipação parcial ou total (não unicamente total!) em reais **antes do embarque** para **capital de giro** (sem IOF, taxa não lastreada na Selic, prazo até **1.500 dias** — IADES 2018, CEBRASPE 2003/2008/2022, ESAF 2002); **ACE** = após o embarque; **BNDES-Exim** atua em **pré-embarque E pós-embarque** (CEBRASPE 2008 MDIC — erra quem o limita ao pré-embarque!); **PROEX** foca no **pós-embarque** (Financiamento hoje ≤ R$ 1,3 bi, antes R$ 600 mi, e Equalização para qualquer porte — CEBRASPE 2008 MDIC), com taxa de referência atual **CIRR** (substituiu LIBOR — ESAF 1998 adaptada) → [[#Financiamento às exportações: Registro de Crédito (RC), ACC × ACE, BNDES-Exim e PROEX (Financiamento × Equalização)]].
-> - **Capitais internacionais, garantias e seguros (`11.10` — CEBRASPE 1997, Consulplan 2008 ×4, Inéditas ×2):** BACEN controla capitais estrangeiros (CEP = registro declaratório **individualizado**; CBE = declaração periódica: anual ≥ US$ 1 mi, trimestral + anual ≥ US$ 100 mi; guarda de documentos por **10 anos**, Res. BCB 279/2022); **garantia de reembolso / antecipação de pagamento** protege o importador no pagamento antecipado (Consulplan 2008); ranking decrescente de garantia para o exportador = **pagamento antecipado > carta de crédito > cobrança à vista > remessa sem saque** (Consulplan 2008); **SCE** indeniza o **exportador** (não o importador!), cobre riscos comerciais/políticos/extraordinários, tem lastro no **FGE** e análise pela **ABGF** → [[#Capitais internacionais (CEP e CBE), garantias nos pagamentos e seguros internacionais (Transporte e SCE / FGE / ABGF)]].
->
-> ⚠️ **Alertas e atualizações do PDF 11 (registrados aqui):**
-> - **PROEX Financiamento (p. 33):** o PDF escreve *"Para os financiamentos com prazo de até 2 anos, o percentual financiado pode chegar a 100% (...). Nas operações com prazo **inferior**, a parcela financiada fica limitada a 85%"* — lapso redacional provável (sentido esperado: prazo **superior** a 2 anos; pendente conferência na norma oficial do PROEX).
-> - **Q#02 (`CEBRASPE 2021` APEX, p. 57):** cobra o antigo *Conselho de Estratégia Comercial* (presidido pelo Presidente da República, estrutura de 2019–2022), hoje substituído pelo **Conselho Estratégico** (presidido pelo **Vice-Presidente da República**, `Decreto 11.428/2023`, p. 5).
-> - **SCE/FGE (p. 40):** o texto menciona o antigo *"Ministério da Economia"* (extinto em 2023); pendente conferência na estrutura ministerial atual.
-
-### Câmara de Comércio Exterior (CAMEX): estrutura atual (Decreto 11.428/2023), Conselho Estratégico e competências do GECEX
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Conceito e localização institucional (`11.2`, p. 4–5; conferido no Planalto em 13/12/2026: `Decreto 11.428/2023`, arts. 1º e 14):** criada em **1995** e hoje organizada pelo **`Decreto 11.428/2023`**, a **CAMEX** voltou à **Presidência da República** com **Secretaria-Executiva exercida pelo MDIC** (depois de passar por Casa Civil, MRE, MDIC e Ministério da Economia).
-  - **Objetivo:** formular, adotar, implementar e coordenar políticas e atividades relativas a: *(i)* comércio exterior de bens e serviços; *(ii)* investimentos estrangeiros diretos (IED); *(iii)* investimentos brasileiros no exterior; e *(iv)* financiamento às exportações.
-  - ⚠️ **Exclusão campeã da FGV (`FGV 2023 Câmara dos Deputados`):** <mark>ficam FORA da competência da CAMEX as matérias do CMN e do BACEN — política cambial NÃO é assunto da CAMEX!</mark>
-- **Estrutura de colegiados da CAMEX (10 colegiados — foco nos 2 deliberativos principais, p. 5–6):**
-  - *Demais colegiados:* Conselho Consultivo do Setor Privado, Comitê de Financiamento e Garantia das Exportações, Comitê de Alterações Tarifárias, Comitê de Defesa Comercial e Interesse Público, Comitê Nacional de Facilitação de Comércio, Comitê Nacional de Investimentos, Ombudsman de Investimentos Diretos ("janela única" de apoio ao investidor estrangeiro) e Ponto de Contato Nacional para as Diretrizes da OCDE.
-
-| Colegiado principal | Presidência e composição | Competências-chave de prova |
-|---|---|---|
-| **Conselho Estratégico** *(antes: Conselho de Estratégia Comercial)* | **Vice-Presidente da República** + 10 Ministros de Estado (Casa Civil, MDIC, MRE, Fazenda, Agricultura, Planejamento, Gestão, Defesa, Minas e Energia e Desenvolvimento Agrário, este incluído pelo Decreto 11.524/2023). O **Ministro da Casa Civil** substitui o Presidente; sem os dois, **não há reunião** (art. 4º, §§ 1º e 2º) | Define estratégia e grandes orientações da política comercial; concede **mandato para negociação de acordos comerciais**; julga em **última instância** recursos em matéria de **defesa comercial**. |
-| **Comitê-Executivo de Gestão — GECEX** | **Ministro do MDIC** + secretários-executivos dos ministérios do Conselho Estratégico (pelo MRE, o **Secretário-Geral** das Relações Exteriores); o **Secretário-Executivo da CAMEX** participa **sem voto**, e a **Apex-Brasil** é convidada e pode se manifestar, **sem voto** (art. 7º, X e § 3º) | Decisões do dia a dia (17 competências): orientar política aduaneira (respeitada competência da Fazenda); editar regras de **política tarifária**; fixar alíquotas do **II** e do **IE**; alterar a **NCM** (conforme atos do Mercosul); fixar **direitos antidumping, compensatórios e salvaguardas** (provisórios/definitivos), suspender exigibilidade de provisórios e homologar **compromissos de preços**; internalizar regras de origem preferenciais; estabelecer diretrizes de financiamento às exportações e **SCE**; orientar o Ombudsman de Investimentos Diretos; aprovar regimento interno da CAMEX. |
-
-> [!quote]- Texto literal: Decreto 11.428/2023, arts. 1º, 3º, 4º, 7º e 14 (Planalto, 13/12/2026)
-> Art. 1º A Câmara de Comércio Exterior - CAMEX, da Presidência da República, tem por objetivo a formulação, a adoção, a implementação e a coordenação de políticas e de atividades relativas ao comércio exterior de bens e serviços, aos investimentos estrangeiros diretos, aos investimentos brasileiros no exterior e ao financiamento às exportações, com vistas a promover o aumento da produtividade da economia brasileira e da competitividade internacional do País.
-> (...) § 3º Não se aplica o disposto neste Decreto às matérias de competência do Conselho Monetário Nacional e do Banco Central do Brasil.
-> Art. 3º O Conselho Estratégico é órgão deliberativo ao qual compete: (...) II - conceder mandato negociador e estabelecer orientações para as negociações de acordos e convênios relativos ao comércio exterior, aos investimentos estrangeiros diretos e aos investimentos brasileiros no exterior, de natureza bilateral, regional ou multilateral, e acompanhar o andamento e monitorar os resultados dessas negociações; (...) VII - decidir, em última instância, acerca de recursos administrativos interpostos em face de decisões do Comitê Executivo de Gestão em matéria de defesa comercial.
-> Art. 4º O Conselho Estratégico é composto pelos seguintes membros: I - Vice-Presidente da República, que o presidirá; (...)
-> § 1º O Presidente do Conselho Estratégico será substituído pelo Ministro de Estado da Casa Civil da Presidência da República em suas ausências e seus impedimentos.
-> § 2º Não se realizará reunião na hipótese da ausência de ambos os membros de que tratam os incisos I e II do caput.
-> Art. 7º O Comitê-Executivo de Gestão é composto pelos seguintes membros: I - Ministro de Estado do Desenvolvimento, Indústria, Comércio e Serviços, que o presidirá; (...) III - Secretário-Geral das Relações Exteriores do Ministério das Relações Exteriores; (...) X - Secretário-Executivo da CAMEX, que não terá direito a voto.
-> (...) § 3º A Agência Brasileira de Promoção de Exportações - Apex-Brasil será convidada para participar das reuniões do Comitê-Executivo de Gestão e poderá se manifestar, sem direito a voto.
-> Art. 14. A Secretaria-Executiva da CAMEX será exercida pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços.
-
-> [!abstract] Pontes
-> - [[P2 - Legislação Aduaneira#Comércio exterior e os três controles: administrativo, aduaneiro e cambial]]: divisão dos três controles (SECEX, RFB e BACEN) e coordenação da CAMEX.
-> - [[#Defesa comercial: antidumping, subsídios e salvaguardas (Artigo VI do GATT)]]: atuação do GECEX na fixação de medidas e do Conselho Estratégico em grau recursal.
-
-### Contratação de câmbio (complemento): autorizações do BCB, limites por instituição, posição cambial, interbancárias, trava/deságio/desconto, VET e aspectos fiscais
-- [ ] status [dom:: 0] [peso:: 2]
-
-- ⚠️ **Complemento à Nota 08 (`11.3`, p. 7–31, `só pelo PDF`):** abaixo constam os tópicos exclusivos do PDF 11 que complementam [[#Câmbio, pagamentos e seguros no comércio internacional]] (conferidos em 14/12/2026 no Novo Marco Legal, `Lei 14.286/2021` e `Resolução BCB 277/2022`: autorização e cancelamento, limites por instituição, IOF em espécie, IRRF sobre comissões e CBE, cada um com a marca "conferido"; o resto segue só pelo PDF).
-- **CMN e autorização / desautorização pelo BCB (`Lei 4.595/1964`, art. 4º, V e VIII; `Resolução BCB 277/2022`, arts. 29, 30 e 34 — conferidos em 14/12/2026; o PDF, p. 7–9, cita a `Resolução CMN 3.568/2008`, revogada):**
-  - **Base legal (Lei 4.595, art. 4º):** compete ao **CMN** fixar as diretrizes e normas da **política cambial** (V) e regular a constituição, o funcionamento e a fiscalização dos que exercem atividades subordinadas à lei (VIII). O inciso **XXXI**, citado pelo PDF, foi **revogado** pela `Lei 14.286/2021`.
-  - **Requisitos para autorização (Res. BCB 277, art. 30):** *(i)* **viabilidade econômico-financeira** do empreendimento (o BCB pode exigir **plano de negócio**); *(ii)* requerimentos mínimos de **capital e patrimônio**; e, desde <mark>2/2/2026</mark> (Res. BCB 521/2025), *(iii)* infraestrutura de **TI** e *(iv)* estrutura de **governança** compatíveis com a complexidade e os riscos do negócio. A instituição autorizada deve indicar **diretor responsável** pelas operações de câmbio (art. 29, § 2º).
-  - **Cancelamento da autorização (art. 34):** *(i)* **a pedido** da instituição (o BCB pode condicioná-lo à liquidação ou transferência das operações); ou *(ii)* **de ofício**, pelo BCB, quando constatar <mark>falta de prática habitual</mark> de operações no mercado de câmbio ou descumprimento do plano de negócio sem justificativa suficiente, com **notificação prévia** para a instituição se manifestar. O BCB também pode **rever** a autorização por falsidade ou omissão na instrução ou por circunstância preexistente (art. 33).
-  - ⚠️ **Regra antiga (`Resolução CMN 3.568/2008`, art. 7º, só pelo PDF, revogada):** *revogação ou suspensão temporária* por conveniência e oportunidade; *cassação ou suspensão cautelar* por irregularidade apurada em processo administrativo; *cancelamento* por **não realizar operação de câmbio por mais de 180 dias**. Os 180 dias e essa tríade **não constam** da Res. BCB 277; os requisitos antigos (projeto com ações contra lavagem de dinheiro) também não. Questão antiga que cobre esses pontos está desatualizada.
-
-> [!quote]- Texto literal: Res. BCB 277/2022, arts. 30 e 34, e Lei 9.481/1997, art. 1º, II (BCB e Planalto, conferidos em 14/12/2026)
-> **Res. BCB 277, art. 30.** São requisitos para as autorizações de que trata o art. 29: I - viabilidade econômico-financeira do empreendimento; II - atendimento aos requerimentos mínimos de capital e de patrimônio previstos na regulamentação em vigor; III - compatibilidade da infraestrutura de tecnologia da informação com a complexidade e os riscos do negócio; e IV - compatibilidade da estrutura de governança corporativa com a complexidade e os riscos do negócio. (incisos III e IV incluídos, a partir de 2/2/2026, pela Resolução BCB nº 521/2025)
-> **Art. 34.** O cancelamento de autorização ocorrerá nas seguintes hipóteses: I - a pedido da instituição; e II - de ofício, pelo Banco Central do Brasil. [...] § 2º O Banco Central do Brasil poderá efetuar o cancelamento de que trata o inciso II do caput quando constatada, a qualquer tempo, uma ou mais das seguintes situações: I - falta de prática habitual da realização de operações no mercado de câmbio; II - descumprimento do plano de negócio durante o seu período de abrangência, de forma insuficientemente justificada, a critério do Banco Central do Brasil. § 3º O Banco Central do Brasil, previamente ao cancelamento previsto no inciso II do caput, deverá notificar a instituição para se manifestar sobre a intenção de cancelamento.
-> **Lei 9.481, art. 1º.** A alíquota do imposto de renda na fonte incidente sobre os rendimentos auferidos no País, por residentes ou domiciliados no exterior, fica reduzida para zero, nas seguintes hipóteses: [...] II - comissões pagas por exportadores a seus agentes no exterior;
-- **Limites de operação por tipo de instituição (p. 11–13, 24):**
-  - **Bancos (exceto de desenvolvimento) e Caixa Econômica Federal:** **todas** as operações previstas na legislação;
-  - **Bancos de desenvolvimento (públicos estaduais — BNDES é instituição única federal!), financeiras (SCFI) e agências de fomento:** apenas operações **específicas autorizadas pelo BCB** *(PDF; ⚠️ na Res. BCB 277, art. 29, II, **SCFI e agências de fomento** estão no mesmo grupo das corretoras e distribuidoras, com o limite de US$ 500 mil abaixo)*;
-  - **CTVMs, DTVMs e corretoras de câmbio:** apenas operações com clientes para **liquidação pronta de até <mark>US$ 500.000,00</mark>** (ou equivalente; Res. BCB 277, art. 29, II, a, redação da Res. BCB 401/2024, desde 2/9/2024; o PDF traz o limite antigo de **US$ 300.000,00**), operações no **interbancário**, arbitragem no País e com o exterior. **Instituições de pagamento** autorizadas: até **US$ 100.000,00**, vedados correspondentes e moeda em espécie (art. 29, III). Os limites não barram parcelas de negócio maior previstas em programação de desembolso (art. 29, § 1º, I).
-- **Operações básicas complementares e Sistema Câmbio (p. 14–19):**
-  - Inclui **cartões de crédito/débito de uso internacional** e **transferências financeiras postais internacionais** (pelos **Correios**, cunho social, teto de **US$ 50.000,00**, apenas países conveniados).
-  - **Formalização × registro:** a <mark>forma de celebração é livre</mark>, desde que a instituição comprove o consentimento das partes (`Res. BCB 277/2022`, art. 2º). ⚠️ **Regra antiga (só pelo PDF):** acima de US$ 10.000 exigia-se contrato formal; até esse valor, só o **registro no Sistema Câmbio**. Os US$ 10.000 hoje aparecem no art. 12 (entrada ou saída de moeda em espécie).
-  - **Swap comum × swap reverso (p. 16–18):** **swap cambial comum** troca variação do **câmbio** por variação de **juros** (ex.: Selic — usado pelo BCB quando o dólar está muito alto, ofertando *hedge*); **swap cambial reverso** troca **juros** por **câmbio** (usado pelo BCB quando o dólar está muito baixo).
-- **Alteração, cancelamento e baixa — Não interbancárias × Interbancárias (p. 21–23):**
-  - **Não interbancárias:** podem alterar **prazo de liquidação** (prorrogação dentro do limite; liquidação antecipada dispensa alteração), forma de entrega, natureza e percentual de adiantamento; **inalteráveis** = comprador, vendedor, valor ME, valor MN, código ME e taxa. **Cancelamento** exige **consenso** via novo contrato; sem consenso, o banco pode fazer **baixa** na posição cambial (<mark>operação meramente contábil bancária — NÃO rescinde unilateralmente o contrato!</mark>).
-  - **Interbancárias:** <mark>são VEDADOS cancelamento, baixa, prorrogação, adiantamento e liquidação antecipada</mark> (além dos mesmos 6 campos inalteráveis).
-- **Posição cambial e taxas (p. 24–26):**
-  - **Posição cambial** = saldo líquido acumulado das operações (`compras` × `vendas`), apurado diariamente: **nivelada** (compras = vendas), **comprada** (compras > vendas) ou **vendida** (vendas > compras).
-  - **Posição do SFN:** soma todas as instituições autorizadas, **excluído o próprio BCB**. Operações entre dois bancos **não alteram** a posição do SFN (uma compensa a outra); apenas operações **com o BCB** alteram a posição do SFN (venda pelo BCB aumenta posição comprada / reduz vendida do sistema).
-  - **PTAX:** média diária de compra e venda do dólar no mercado interbancário, apurada pelo BCB junto aos ***dealers*** credenciados. **Dólar Cabo** (evasão via transferência direta) e **Dólar Paralelo** (doleiros) são mercados **ilegais**.
-- **Trava, deságio, desconto e VET (p. 26–31):**
-  - **Trava cambial:** exportador fecha câmbio futuro antes do embarque **sem receber adiantamento imediato** (diferente do ACC); trava a taxa futura e pode receber **prêmio** + correção por indexador (ex.: Selic).
-  - **Deságio × Desconto:** **deságio** = diferença abaixo do nominal (usado no mercado marginal/doleiros: compram com deságio e vendem com ágio); **desconto** = mercado **oficial**, cobrado pelos bancos em adiantamentos (ex.: carta de crédito, ACC, ACE).
-  - **VET (Valor Efetivo Total):** custo real da operação em R$/ME incluindo taxa + tarifas + tributos (`compra: soma IOF e tarifa`; `venda: subtrai IOF e tarifa`). Obrigatório informar **antes** da operação em liquidação pronta **≤ US$ 100.000,00** e constar no contrato/recibo. *(IOF na compra de moeda estrangeira **em espécie**: <mark>3,5%</mark>, RIOF, art. 15-B, XX, redação do `Decreto 12.499/2025`, conferido no Planalto em 14/12/2026; o 1,1% anterior segue só pelo PDF. Literal do art. 15-B em [[P2 - Legislação Tributária Federal]].)*
-- **Aspectos fiscais complementares (p. 27–30):**
-  - **IOF-Câmbio:** base de cálculo exclui despesas bancárias e comissões de agentes; cobrança na data da liquidação, e a instituição recolhe ao Tesouro até o **3º dia útil subsequente ao decêndio** da cobrança (RIOF, art. 17); **alíquota zero** (ex.: ingresso de receitas de exportação, interbancário, JCP/dividendos a investidor estrangeiro) **não equivale a não incidência**; isenções diplomáticas e Itaipu.
-  - **IRRF e comissão de agentes:** não incide IR sobre a operação de câmbio em si, mas incide IRRF sobre remessas para cobertura de gastos pessoais de residentes no exterior; porém há <mark>alíquota zero de IRRF sobre comissões pagas por exportadores a seus agentes no exterior</mark> (`Lei 9.481/1997`, art. 1º, II, e `Decreto 6.761/2009`, art. 1º, III, conferidos no Planalto em 14/12/2026), mediante preenchimento de campo específico na **DU-E** (este último detalhe só pelo PDF).
-
-> [!tip]- Lupa — 4 confusões clássicas de câmbio operacional (revogação/cassação/cancelamento/baixa + trava/deságio/desconto)
-> - **Ideia em uma frase:** separe o **motivo** do fim da autorização no BCB, o **efeito contábil** da baixa e o **mercado** (oficial × marginal) de desconto × deságio.
-> - **Passo a passo:**
->   1. **Fim da autorização no BCB (`Res. BCB 277/2022`, art. 34):** só **cancelamento**, *a pedido* ou *de ofício* (falta de prática habitual ou descumprimento do plano de negócio, com notificação prévia). ⚠️ Revogação, cassação e os 180 dias eram da Res. CMN 3.568/2008, revogada.
->   2. **Cancelamento × Baixa do contrato de câmbio:** **cancelamento** exige **consenso** (desfaz o contrato); **baixa** ocorre **sem consenso** e é **só contábil** (o vínculo contratual continua vivo!) — e **ambos são proibidos em operações interbancárias**.
->   3. **ACC × Trava:** no **ACC** o exportador recebe dinheiro **agora** (empréstimo/capital de giro); na **trava** o exportador só trava a taxa futura **sem receber adiantamento**.
->   4. **Desconto × Deságio:** **desconto** = cobrança bancária no mercado **oficial** por antecipação; **deságio** = compra abaixo do valor nominal no mercado **marginal** (doleiros).
-> - **Erro clássico:** achar que operação entre dois bancos altera a posição cambial do SFN (não altera — só operação com o BCB altera!), ou que operação ≤ US$ 10 mil dispensa registro no Sistema Câmbio (nas questões antigas, dispensava *contrato formal*, mas **exigia registro**; hoje a forma é livre em qualquer valor).
-
-> [!abstract] Pontes
-> - [[#Câmbio, pagamentos e seguros no comércio internacional]]: fundamentos do mercado cambial, agentes, regimes, cotações e Q50 (FGV 2023).
-> - [[P2 - Legislação Tributária Federal#IOF-câmbio: alíquotas do art. 15-B e isenções do art. 16]]: tabela completa de alíquotas e isenções do RIOF.
-
-### Financiamento às exportações: Registro de Crédito (RC), ACC × ACE, BNDES-Exim e PROEX (Financiamento × Equalização)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Registro de Crédito — RC (`11.4`, p. 31, `só pelo PDF`):** exportações financiadas com **prazo > 360 dias** ou **incidência de juros** devem ser registradas no Siscomex via **RC**, com deferimento **antes do RE e do embarque** (exceções: vendas em **consignação** ou mercadorias para **feiras/eventos**).
-- **Quadro comparativo dos 5 mecanismos de financiamento às exportações (`11.4`, p. 19–20, 31–33, 54–55, `só pelo PDF`):**
-
-| Mecanismo | Momento | Quem opera / financia | Regras-chave e pegadinhas |
-|---|---|---|---|
-| **ACC** (*Adiantamento sobre Contrato de Câmbio*) | **Pré-embarque** (antes do embarque/serviço) | Bancos autorizados a operar câmbio | Antecipação **parcial ou total** em reais para **capital de giro** (produção); **sem IOF**; taxa não lastreada na Selic; prazo máximo ampliado de 750 para **1.500 dias**. |
-| **ACE** (*Adiantamento sobre Cambiais Entregues*) | **Pós-embarque** (após embarque/serviço) | Bancos autorizados a operar câmbio | Igual ao ACC, mas o banco só libera o adiantamento **depois do embarque** da mercadoria (ou prestação do serviço). |
-| **BNDES-Exim** | **Pré-embarque E Pós-embarque** | **BNDES**, via instituições credenciadas ("repasses", ex.: BB) | Recursos **sempre desembolsados em reais no Brasil** ao exportador (não há saída de recursos!). Pré-embarque: exportador paga; Pós-embarque: **importador/país estrangeiro** paga em moeda forte ao BNDES (ex.: aviões, engenharia). Na **importação**, BNDES só financia bens **sem similar nacional**. |
-| **PROEX Financiamento** (`Lei 10.184/2001`, art. 1º, conferido) | Foco no **pós-embarque** | **Banco do Brasil** (agente exclusivo) com recursos do **Tesouro Nacional** (condições pela **CAMEX**, observando CMN) | Financiamento direto ao exportador ou importador; empresas com faturamento bruto anual **≤ R$ 1,3 bilhão** (Res. Gecex 166/2021, art. 11, redação da Res. Gecex 469/2023; antes, R$ 600 milhões); prazo **60 dias a 10 anos**; taxa de referência = **CIRR** (substituiu LIBOR); até **100%** em prazos até 2 anos / **85%** nos demais *(⚠️ ver alerta de lapso redacional no PDF p. 33)*. Porte, prazos e percentuais vêm de regulamento (condições da CAMEX, art. 3º): só pelo PDF. |
-| **PROEX Equalização** (`Lei 10.184/2001`, art. 2º, conferido) | Foco no **pós-embarque** | Bancos no País/exterior + **Tesouro Nacional** via **BB** | Tesouro assume parte dos juros (diferença entre taxa interna e internacional); empresas de **qualquer porte**; prazo **60 dias a 15 anos**; até **100%** equalizável. |
-
-- **Crédito à exportação do BNDES (`Lei 15.359/2026`, DOU de 25/3/2026, que incluiu os arts. 3º-A e 3º-B na `Lei 10.184`; conferido no Planalto em 13/12/2026):** é a base legal do BNDES-Exim. Financia **(I)** as atividades produtivas das exportadoras e **(II)** a comercialização no exterior (art. 3º-A). Na exportação de **serviços**, é <mark>proibida operação nova com PJ de direito público externo inadimplente com o Brasil</mark>, salvo renegociação formalizada (§ 4º); o BNDES publica a carteira com entes estrangeiros (§ 5º) e manda relatório anual à **CAE do Senado** (§ 6º). Custos no país do importador e exportações a partir de terceiros países podem ser financiados, nos limites do regulamento (art. 3º-B). A mesma lei criou o **sistema brasileiro de apoio oficial ao crédito à exportação**, com operadores privados habilitados nas modalidades indiretas (arts. 1º a 3º).
-
-> [!quote]- Texto literal: Lei 10.184/2001, arts. 1º, 2º, 3º, 3º-A (caput e § 4º) e 3º-B (Planalto, 13/12/2026)
-> Art. 1º Nas operações de financiamento com recursos da Programação Especial das Operações Oficiais de Crédito, vinculadas à exportação de bens ou serviços nacionais, o Tesouro Nacional poderá pactuar encargos financeiros compatíveis com os praticados no mercado internacional, no âmbito do Programa de Financiamento às Exportações - PROEX.
-> Art. 2º Nas operações de financiamento vinculadas à exportação de bens ou serviços nacionais não abrangidas pelo disposto no artigo anterior, bem como nos financiamentos à produção de bens destinados à exportação, o Tesouro Nacional poderá conceder ao financiador equalização suficiente para tornar os encargos financeiros compatíveis com os praticados no mercado internacional.
-> Art. 3º A Câmara de Comércio Exterior - CAMEX, do Conselho de Governo, estabelecerá as condições para a aplicação do disposto nesta Lei, observadas, ainda, as disposições do Conselho Monetário Nacional. (Redação dada pela Lei nº 11.499, de 2007)
-> Art. 3º-A. As operações de crédito à exportação do Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e de suas subsidiárias têm por finalidade financiar: I – as atividades produtivas das empresas brasileiras exportadoras de bens e serviços; II – a comercialização no exterior de bens e serviços realizada por empresa brasileira exportadora. (Incluído pela Lei nº 15.359, de 2026)
-> (...) § 4º É proibida, nos financiamentos à exportação de serviços, a concessão de novas operações de crédito entre o BNDES e as pessoas jurídicas de direito público externo inadimplentes com a República Federativa do Brasil, exceto nas hipóteses em que houver a formalização da renegociação da dívida.
-> Art. 3º-B. Os custos incorridos pelo exportador com bens e serviços adquiridos no país do importador e as exportações realizadas a partir de países terceiros poderão ser financiados, conforme diretrizes e limites estabelecidos em regulamento do Poder Executivo federal, em consonância com as melhores práticas internacionais.
-
-> [!tip]- Lupa — ACC × ACE × BNDES-Exim × PROEX (as 3 trocas mais comuns em prova)
-> - **Ideia em uma frase:** **ACC** = antes do embarque; **ACE** = depois do embarque; **BNDES-Exim** = antes **e** depois; **PROEX** = depois (e só o **PROEX Equalização** aceita empresa de **qualquer porte**!).
-> - **Passo a passo:**
->   1. Enunciado pede capital de giro para produzir **antes do embarque** → **ACC** (ou BNDES-Exim pré-embarque); nunca ACE nem PROEX!
->   2. Enunciado diz que "o BNDES-Exim só atua no pré-embarque e o PROEX no pós-embarque" → **ERRADO** (`CEBRASPE 2008 MDIC`): BNDES-Exim atua nos **dois**!
->   3. **PROEX Financiamento × Equalização:** Financiamento = dinheiro direto do Tesouro, faturamento **≤ R$ 1,3 bi**, **60d–10 anos**, taxa **CIRR**; Equalização = subsídio de juros de empréstimo bancário, **qualquer porte**, **60d–15 anos**. Em ambos, agente exclusivo = **Banco do Brasil** e condições = **CAMEX**.
-> - **Erro clássico:** achar que ACC só pode ser antecipação *total* (`CEBRASPE 2003` — pode ser **parcial ou total**!), ou que no BNDES-Exim pós-embarque o dinheiro sai do Brasil em dólares (o desembolso ao exportador é **em reais no Brasil**!).
-
-> [!abstract] Pontes
-> - [[#Operações cambiais: arbitragem (direta × indireta) e swap cambial (hedge, depósito, investimento e exportação)]]: o *swap* de exportação complementa os mecanismos privados de financiamento.
-
-### Capitais internacionais (CEP e CBE), garantias nos pagamentos e seguros internacionais (Transporte e SCE / FGE / ABGF)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Capitais Internacionais (`11.5`, p. 33–35, `só pelo PDF` — competência privativa do BACEN):**
-  - **CEP (Capitais Estrangeiros no País):** registrados no BCB de forma **declaratória e individualizada** (não agregada!), em moeda estrangeira ou nacional.
-  - **CBE (Capitais Brasileiros no Exterior / Disponibilidades no Exterior):** aplicações por residentes no Brasil são **livres** (cumpridas as exigências legais e observada a fundamentação econômica, art. 3º) e sujeitam-se a **declaração periódica** ao BCB (`Resolução BCB 279/2022`, conferida em 14/12/2026; o PDF cita a `Resolução CMN 3.854/2010`, revogada):
-    - Montante **≥ US$ 1.000.000,00** na data-base de **31/12** → declaração **anual** (art. 10);
-    - Montante **≥ US$ 100.000.000,00** nas datas-base de **31/3, 30/6 e 30/9** → declaração **trimestral** (art. 11; **sem dispensar** a declaração anual, que cobre 31/12!);
-    - **Prazos de envio:** anual de <mark>15/2 a 5/4</mark> do ano seguinte à data-base (art. 13); trimestrais de 30/4 a 5/6 (data-base 31/3), de 31/7 a 5/9 (30/6) e de 31/10 a 5/12 (30/9) (art. 14);
-    - **Conta conjunta ou condomínio:** cada titular considera o **valor integral** do ativo para saber se é obrigado a declarar, mas declara **só a sua parcela**, mesmo que ela fique abaixo do piso (art. 12, parágrafo único);
-    - **Modalidades:** a Res. BCB 279 admite **qualquer modalidade regularmente praticada no mercado internacional** (art. 2º). A lista de **8 modalidades** do PDF (depósito, empréstimo em moeda, financiamento, arrendamento mercantil financeiro, investimento direto, investimento em portfólio, derivativos e outros investimentos, incl. imóveis) segue **só pelo PDF**;
-    - **Guarda de documentos:** <mark>10 anos</mark> contados da **data-base da declaração** (art. 15); a documentação dos fluxos e estoques também, por **10 anos** contados da conclusão da operação (art. 3º, parágrafo único). ⚠️ O PDF traz **5 anos**, pela norma revogada.
-
-> [!quote]- Texto literal: Res. BCB 279/2022, arts. 10, 11, 13 e 15 (API de normativos do BCB, conferido em 14/12/2026)
-> **Art. 10.** A declaração anual deve ser enviada quando os capitais brasileiros no exterior, na data-base anual, totalizarem quantia igual ou superior a US$1.000.000,00 (um milhão de dólares dos Estados Unidos da América) ou seu equivalente em outras moedas. Parágrafo único. A data-base da declaração anual é 31 de dezembro.
-> **Art. 11.** A declaração trimestral deve ser enviada quando os capitais brasileiros no exterior, na data-base trimestral, totalizarem quantia igual ou superior a US$100.000.000,00 (cem milhões de dólares dos Estados Unidos da América) ou seu equivalente em outras moedas. Parágrafo único. As datas-bases das declarações trimestrais são 31 de março, 30 de junho e 30 de setembro.
-> **Art. 13.** O período para o envio da declaração anual é de 15 de fevereiro a 5 de abril do ano subsequente à data-base.
-> **Art. 15.** O responsável pela prestação de informações nos termos deste Capítulo deve manter, pelo prazo de 10 (dez) anos contados a partir da data-base da declaração, a documentação comprobatória utilizada para respaldar as informações prestadas, para apresentação ao Banco Central do Brasil, quando solicitada.
-
-- **Riscos e garantias em pagamentos internacionais (`11.6`, p. 35–39, complemento à Nota 08):**
-  - Pagamentos ocorrem sem movimentação física de moeda, via **contas recíprocas** entre bancos correspondentes.
-  - **3 riscos específicos:** **financeiros** (atraso/não pagamento), **operacionais** (entrega da mercadoria) e **políticos** (instabilidades/mudanças cambiais ou conflitos).
-  - **Instrumentos atenuantes:** *inspeção pré-embarque*; **garantia de antecipação de pagamento (ou garantia de reembolso)** (garante devolução do valor pago pelo comprador no pagamento antecipado); e **garantia de desempenho** (paga quantia ao comprador em caso de falha do vendedor).
-  - **Saque / cambial:** na linguagem bancária, designa a **letra de câmbio** (ordem de pagamento à vista ou a prazo; sacador → sacado/aceitante → beneficiário).
-  - **Ranking decrescente de garantia financeira para o exportador (`Consulplan 2008`):** `1º Pagamento antecipado` > `2º Carta de crédito` > `3º Cobrança à vista` > `4º Remessa sem saque`.
-- **Seguros Internacionais (`11.7`, p. 39–40, `só pelo PDF`):**
-
-| Modalidade | O que cobre | Regulação / Operação |
-|---|---|---|
-| **Seguro Transporte Internacional** | Cobertura básica: perdas/danos por acidentes durante o transporte. Cobertura ampla: inclui operações de **carga e descarga**. | Oferecido por seguradoras privadas; regulado por **SUSEP** e **CNSP**. |
-| **SCE — Seguro de Crédito à Exportação** | Indeniza o <mark>exportador</mark> (nunca o importador!) por **perdas líquidas definitivas** pelo não recebimento de crédito concedido a cliente no exterior; cobre **riscos comerciais, políticos e extraordinários**. | **Menor custo** entre garantias às vendas externas; aceito por bancos para facilitar **ACE, BNDES-Exim e PROEX**; contratado pelo exportador ou pela instituição financeira; garantia concedida pela **União** com lastro no **FGE** (Fundo de Garantia à Exportação) e análise operacional pela **ABGF** (Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A.). |
-
-> [!abstract] Pontes
-> - [[#Pagamentos internacionais e mercado de câmbio]]: fluxo completo das 4 modalidades (pagamento antecipado, remessa sem saque, cobrança documentária e carta de crédito / UCP 600).
-> - [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]]: regramento OMC da inspeção pré-embarque.
+> [!info]- Ponte
+> - [[#Supply Chain Management (SCM): visão integrada, objetivos e cadeias direta, reversa e de ciclo fechado]]: as redes virtuais que materializam o SCM.
 
 ## Valoração aduaneira (Artigo VII do GATT) e incentivos à exportação
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
@@ -3020,491 +3154,357 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > - [[P2 - Legislação Aduaneira#Multas proporcionais ao imposto na importação (RA, art. 702)]]: as multas por falta de recolhimento.
 > - [[P2 - Legislação Aduaneira#Subfaturamento, mercadoria clandestina consumida, RTU e REPORTO (RA, arts. 703 a 705)]]: a multa de 100% sobre a diferença de preço do art. 703.
 
-## Barreiras técnicas ao comércio
+## Câmbio, pagamentos e seguros no comércio internacional
 - [ ] status [dom:: 0] [peso:: 2]
-- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–D): [[11 - Acordos OMC - TBT, Inspeção Pré-Embarque, Licenciamento e Facilitação (AFC)]]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–B): [[08 - Mercado de Câmbio e Pagamentos Internacionais]]
 
 > [!info] Fonte e data do texto
-> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 13 (Estratégia, PDF de 131 págs: `inbox/RFB/Comercio-Internacional/13. Acordo sobre Barreiras Técnicas.pdf`). **Lotes A–D (06/12/2026):** panorama (p. 3–6), TBT (p. 5–37), Inspeção Pré-Embarque (p. 37–52), Licenciamento de Importações (p. 52–62), AFC (p. 63–101) e 33 questões comentadas (8 na teoria + 25 na seção 13.6 + Q48 FGV 2023).
-> **Conferido em 14/12/2026:** TBT, Inspeção Pré-Embarque e Licenciamento de Importações (`Decreto 1.355/1994`) pelos textos consolidados do Siscomex/gov.br (cópias em `.vault-meta/leis/`; o anexo do Decreto no Planalto é PDF escaneado), e o AFC pelo `Decreto 9.326/2018` (Planalto). Os callouts literais abaixo batem com esses textos; o texto oficial traz erros de digitação ("comprimento" no TBT, Anexo 1, item 1; "prego" no PSI, art. 2.20, e), que a nota grafa corrigidos.
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 9 (Estratégia, PDF de 31 págs: `inbox/RFB/Comercio-Internacional/9. Câmbio, Pagamento e Seguros no Co.pdf`). **Lote A (06/12/2026):** seções `9.1` a `9.5` (p. 3–25), 35 questões comentadas (`9.1.1`–`9.5.1`: 1 ESAF, 4 CESPE/CEBRASPE, 30 Adaptadas) e **Q50 (FGV 2023, RFB)**. *(Obs.: apesar do título da seção e do PDF, o PDF 9 trata apenas de câmbio — não traz capítulo específico sobre seguros.)*
+> **Fonte oficial conferida em `.vault-meta/leis/`:** `Decreto 6.306/2007` (`RIOF`, Planalto, baixado 06/12/2026), arts. 11 e 12 (lastro da Q50 FGV 2023).
+> **Fontes oficiais pendentes (`⚠️` atenção normativa):** o PDF 9 referencia `Resolução CMN 3.568/2008`, `Circular BACEN 3.691/2013` e `Circular BACEN 4.002/2020`, normas anteriores ao Novo Marco Legal do Câmbio (`Lei 14.286/2021` e `Resolução BCB 277/2022`). **Atualização (14/12/2026):** a Lei 14.286 foi conferida no Planalto e a Res. BCB 277 na API de normativos do BCB; os itens conferidos trazem a marca "conferido" (liberdade, taxa e responsabilidade, contrato, cancelamento e receita de exportação nesta seção; autorização, limites por instituição, IOF e IRRF em [[#Contratação de câmbio (complemento): autorizações do BCB, limites por instituição, posição cambial, interbancárias, trava/deságio/desconto, VET e aspectos fiscais]]; pagamento antecipado em [[#Modalidades de pagamento internacional: visão geral, SWIFT e pagamento antecipado (prazos e marcos)]]). O que não tiver essa marca segue **só pelo PDF**. ⚠️ **Revogação confirmada (13/12/2026):** a `Resolução BCB 277/2022`, art. 86 (texto da API de normativos do BCB), revogou a `Resolução CMN 3.568/2008` e as `Circulares BACEN 3.691/2013` e `4.002/2020`; o que a nota traz delas é regra antiga até ser conferido no Novo Marco.
 
 > [!example]- Cobrado em prova
-> - **FGV 2023, RFB (Q48):** reduzir procedimentos pouco eficientes, coordenar órgãos de governo, usar **gerenciamento de riscos** e empregar tecnologias e padrões internacionais são objetivos do **Acordo sobre Facilitação do Comércio (AFC)** (certa, A; distratores: TBT, GATT geral, Protocolo de Ouro Preto e art. VII/valoração aduaneira) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q48]], [[#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]], lupa em [[#AFC: liberação e despacho aduaneiro — processamento antecipado, gestão de risco, pós-despacho, operadores autorizados (OEA), remessas expressas e perecíveis (art. 7º)]].
-> - **Panorama e TBT (questões da teoria p. 4–5, 35–37 + 13.6 Q1–Q4, Q16–Q19, Q25):** CODEVASF 2021 (OMC e acordos da Rodada Uruguai internalizados pelo `Decreto 1.355/1994`: certa); AFRFB 2014 (reunião ministerial de **Bali** alcançou o AFC: certa); CEBRASPE 2010 (ponto focal brasileiro do TBT = **INMETRO**, D); MDIC 2012 (TBT é multilateral obrigatório a todos da OMC, inclusive Mercosul: certa); FUNDEP 2018 e INMETRO 2010 (nem toda norma/certificado é barreira — só obstáculos **desnecessários**, não transparentes ou arbitrários); inéditas Q1–Q4 e Q16–Q19 (exceções a PEDs são **facultadas** ao Comitê e limitadas no tempo; compras governamentais e SPS ficam fora do TBT; equivalência é examinada favoravelmente, não obrigatória; urgência dispensa notificação prévia; regulamento não pode ser mantido se o objetivo cessou; Comitê TBT = representante de cada Membro, ≥ **1×/ano**; "preservação de direitos humanos" não está no rol expresso do art. 2.2; **Norma** = cumprimento **não obrigatório**; traduções de países desenvolvidos em **inglês, francês ou espanhol**) → [[#Acordos multilaterais da OMC sobre barreiras técnicas, inspeção, licenciamento e facilitação (panorama)]], [[#Acordo TBT: âmbito de aplicação, exclusões e definições-chave (art. 1º e Anexo 1)]], [[#Acordo TBT: regulamentos técnicos — não discriminação, objetivos legítimos, normas internacionais, transparência e urgência (arts. 2º e 3º)]], [[#Acordo TBT: centros de informação, assistência técnica, tratamento especial (PED), Comitê TBT, controvérsias e reservas (arts. 10 a 15 e Anexo 2)]].
-> - **Inspeção Pré-Embarque — PSI (13.6 Q5–Q10, Q20–Q23):** PSI abrange qualidade, quantidade, preço/câmbio, termos financeiros e classificação, tanto governamental quanto contratada; local = território exportador (ou fabricação em casos complexos/acordo); sigilo não protege info pública, mas **proíbe exigir níveis de lucro, custos de fabricação e processos patenteados** (Q6, Q20); conflitos de interesses excetuam a entidade governamental contratante (Q8); Relatório de Liberação ou nota escrita em **5 dias úteis** (enviado ao **exportador**, não ao importador; erro escritural corrigido "na maior brevidade", sem prazo fixo — Q7, Q21); verificação de preços **proíbe** custo de produção e preço interno de bens produzidos no país importador (Q9); exportador tem 3 obrigações (não discriminação, transparência e assistência técnica — Q22); Exame Independente acionável **2 dias** (corridos, não "úteis"!) após queixa por exportador ou entidade de inspeção (sem importadores na lista de peritos — Q10); Conferência Ministerial revisa a cada **3 anos** (Q23) → [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]], [[#Acordo sobre Inspeção Pré-Embarque (PSI): obrigações dos exportadores, exame independente, notificação e revisão (arts. 3º a 9º)]].
-> - **Licenciamento de Importações (teoria p. 62–63 + 13.6 Q11–Q12, Q24):** publicação prévia de **21 dias** (não 30); não se recusa importação por variações insignificantes de valor, quantidade ou peso; **automático** = aprovado em **todos os casos** (não "boa parte") e não tem efeito restritivo (Q11, Q24); notificação ao Comitê: finalidade administrativa é informada nos procedimentos **automáticos**, enquanto nos **não automáticos** indica-se a medida implementada (Q12) → [[#Acordo sobre Procedimentos para o Licenciamento de Importações: conceito, regras gerais e prazos (art. 1º)]], [[#Acordo sobre Procedimentos para o Licenciamento de Importações: licenciamento automático × não automático, Comitê, notificações e exame (arts. 2º a 8º)]].
-> - **Facilitação do Comércio — AFC (13.6 Q13–Q15):** soluções antecipadas cobrem classificação e origem, podem ser recusadas se pendentes em órgão/tribunal (com notificação escrita fundamentada), e podem ser pedidas por exportador, importador, representantes ou qualquer pessoa com motivo justificável (Q13); auditoria é **posterior** ao despacho; comboios/acompanhamento fiscal são permitidos em **risco elevado**; trânsito não se condiciona a taxas salvo transporte/despesas administrativas/serviços (Q14); cooperação aduaneira exige sigilo e uso exclusivo para o fim declarado e **não obriga** o Membro solicitado a iniciar investigações (Q15) → [[#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]], [[#AFC: cooperação de fronteira, guichê único, proibição de PSI/despachante obrigatório, regimes aduaneiros, trânsito e cooperação aduaneira (arts. 8º a 12)]].
->
-> ⚠️ **Imprecisões do PDF nas questões (corrigidas aqui):**
-> - **13.6 Q2, c (p. 104):** o comentário resume o art. 2.5 do TBT mencionando apenas os objetivos legítimos, mas a presunção refutável exige **dois requisitos cumulativos** (p. 9): objetivo legítimo explícito do art. 2.2 **+** conformidade com **normas internacionais pertinentes**.
-> - **13.6 Q12 (p. 114):** o comentário cita "parágrafo 2º do art. 2º" do Licenciamento, mas a lista de informações da notificação ao Comitê está no **art. 5º, parágrafo 2º** (p. 60).
-> - **13.6 Q11, c (p. 114):** o comentário escreve "10 dias", mas o art. 2.2, a, iii (p. 56) especifica **10 dias úteis** para aprovação no licenciamento automático.
-> - **EMGEPRON 2021 (p. 62–63):** o comentário trata a DUIMP como facultativa (cenário de 2021); no Novo Processo de Importação (fichado em [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]]), o cronograma prevê substituição progressiva da DI pela DUIMP.
-
-### Acordos multilaterais da OMC sobre barreiras técnicas, inspeção, licenciamento e facilitação (panorama)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Os 4 acordos da aula e seus decretos no Brasil (PDF 13, p. 3–5):**
-  - **Rodada Uruguai (Anexo 1A, adesão obrigatória — `Decreto 1.355/1994`, eficácia em 1º/01/1995):** (1) **Acordo sobre Barreiras Técnicas ao Comércio (TBT)**; (2) **Acordo sobre Inspeção Pré-Embarque (PSI)**; (3) **Acordo sobre Procedimentos para o Licenciamento de Importações**.
-  - **Pós-Rodada Uruguai:** (4) **Acordo sobre a Facilitação do Comércio (AFC / TFA)** — adotado na <mark>IX Conferência Ministerial de Bali (dezembro/2013)</mark> e promulgado no Brasil pelo <mark>Decreto 9.326/2018</mark> (objetivo: reformar, modernizar, simplificar e agilizar procedimentos aduaneiros).
-- **O que é barreira técnica (p. 5–6):** nem todo regulamento técnico ou norma é barreira ao comércio — para o Acordo TBT, só constituem barreiras as medidas que criam <mark>obstáculos desnecessários ao comércio</mark> (não transparentes, arbitrárias ou sem base em normas internacionais). Exemplos típicos de excesso: registros excessivamente custosos, avaliação de conformidade morosa/onerosa e exigências inúteis de rotulagem.
-- **Transparência e ponto focal no Brasil (p. 6):** Membros notificam regulamentos técnicos e projetos com impacto comercial (~1.000/ano); a OMC oferece a ferramenta **ePing**. No Brasil, o <mark>INMETRO</mark> é a **Autoridade Notificadora Nacional** e o **Ponto Focal** junto ao Acordo TBT (mantendo o portal *Alerta Exportador*).
-- **Estrutura do Acordo TBT (p. 6):** Preâmbulo + **15 artigos** + **3 Anexos** (**Anexo 1:** termos e definições; **Anexo 2:** grupos de especialistas técnicos; **Anexo 3:** Código de Boa Conduta para elaboração, adoção e aplicação de normas).
-
-> [!info]- Ponte
-> - [[#Os anexos do Acordo de Marrakesh, single undertaking e GATT 1994 × GATT 1947 (Acordo Constitutivo, arts. II e XVI)]]: o enquadramento dos acordos da Rodada Uruguai no Anexo 1A (multilaterais obrigatórios).
-> - [[#Conferências Ministeriais da OMC: de Singapura (1996) a Yaoundé (2026)]]: a IX Conferência Ministerial de Bali (2013), onde nasceu o AFC.
-
-### Acordo TBT: âmbito de aplicação, exclusões e definições-chave (art. 1º e Anexo 1)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Abrangência e exclusões expressas (art. 1º, p. 7–8 e 29):**
-  - **Aplica-se a:** <mark>todos os produtos, incluindo os industriais e agropecuários</mark> (art. 1.3), bem como emendas/adições (salvo as de natureza insignificante, art. 1.6).
-  - **NÃO se aplica a (pegadinhas clássicas):** (1) **serviços** (excluídos no caput do Anexo 1); (2) **especificações de compras governamentais** para produção/consumo de órgãos governamentais (art. 1.4 — cobertas pelo Acordo de Compras Governamentais); (3) **medidas sanitárias e fitossanitárias** (art. 1.5 — regidas pelo Acordo SPS).
-- **As 8 definições do Anexo 1 (p. 29–30):**
-
-| Termo (Anexo 1) | Definição essencial |
-| --- | --- |
-| **Regulamento Técnico** | Características de produto ou processos/métodos de produção relacionados (incluindo disposições administrativas, terminologia, símbolos, embalagem, marcação ou rotulagem), cujo cumprimento é <mark>obrigatório</mark> |
-| **Norma** | Documento aprovado por instituição reconhecida, de uso comum e repetido, com regras/diretrizes/características (inclusive terminologia, embalagem, rotulagem), cujo cumprimento <mark>não é obrigatório</mark> (voluntária) |
-| **Procedimento de Avaliação de Conformidade** | Qualquer procedimento usado direta ou indiretamente para determinar o cumprimento de regulamento técnico ou norma |
-| **Instituição/Sistema Internacional** | Aberto à participação das instituições pertinentes de **pelo menos todos os Membros** |
-| **Instituição/Sistema Regional** | Aberto à participação das instituições pertinentes de **apenas alguns** Membros |
-| **Instituição do Governo Central** | Governo central, ministérios/departamentos ou instituição sob controle do governo central |
-| **Instituição Pública Local** | Poderes públicos distintos do governo central (estados, províncias, *Länder*, cantões, municípios etc.) |
-| **Instituição Não Governamental** | Não é do governo central nem pública local — inclusive entidade privada legalmente habilitada para fazer cumprir regulamento técnico |
-
-> [!quote]- Texto literal: Acordo TBT, art. 1º (1.3 a 1.5) e Anexo 1 (itens 1 a 3) (Siscomex, conferido em 14/12/2026)
-> **1.3** - Todos os produtos, incluindo os industriais e agropecuários, estarão sujeitos às disposições deste Acordo.
-> **1.4** - As especificações de compra estabelecidas pelos órgãos governamentais para requisitos de produção e consumo de órgãos governamentais não estarão sujeitas às disposições deste Acordo, mas estarão cobertas pelo Acordo de Compras Governamentais, conforme a abrangência do mesmo.
-> **1.5** - As disposições deste Acordo não se aplicam a medidas sanitárias e fitossanitárias tal como definidas no Anexo A do Acordo sobre a Aplicação de Medidas Sanitárias e Fitossanitárias.
->
-> **Anexo 1 — 1. Regulamento Técnico:** Documento que enuncia as características de um produto ou os processos e métodos de produção a ele relacionados, incluídas as disposições administrativas aplicáveis, cujo cumprimento é obrigatório. Poderá também tratar parcial ou exclusivamente de terminologia, símbolos e requisitos de embalagem, marcação ou rotulagem aplicáveis a um produto, processo ou método de produção.
-> **2. Norma:** Documento aprovado por uma instituição reconhecida, que fornece, para uso comum e repetido, regras, diretrizes ou características para produtos ou processos e métodos de produção conexos, cujo cumprimento não é obrigatório. Poderá também tratar parcial ou exclusivamente de terminologia, símbolos, requisitos de embalagem, marcação ou rotulagem aplicáveis a um produto, processo ou método de produção.
-> **3. Procedimentos de Avaliação de Conformidade:** Qualquer procedimento utilizado, direta ou indiretamente, para determinar que as prescrições pertinentes de regulamentos técnicos ou normas são cumpridos.
-
-> [!tip]- Lupa: Regulamento Técnico × Norma × SPS × Compras Governamentais
-> **A ideia em uma frase:** no TBT, **Regulamento Técnico é obrigatório** e **Norma é voluntária**; ambos cobrem **bens (industriais e agropecuários)**, mas deixam de fora **serviços, SPS e compras governamentais**.
-> **O passo a passo:** (1) Pergunte se o cumprimento é obrigatório (Regulamento Técnico → arts. 2º–3º) ou voluntário (Norma → art. 4º + Anexo 3); (2) Verifique se trata de pragas/doenças/aditivos alimentares (Acordo SPS → fora do TBT, art. 1.5) ou compras do governo para uso próprio (Compras Governamentais → fora do TBT, art. 1.4); (3) Lembre que ambos (regulamento e norma) podem tratar **exclusivamente** de embalagem, marcação ou rotulagem.
-> **O erro clássico:** achar que o TBT se aplica só a produtos industriais (abrange **agropecuários** também), confundir a obrigatoriedade de Regulamento Técnico com Norma, ou incluir medidas sanitárias/fitossanitárias dentro do TBT.
-
-> [!info]- Ponte
-> - [[#Exceções gerais e de segurança (GATT, arts. XX e XXI)]]: as exceções gerais de saúde, vida e segurança do GATT que dialogam com os objetivos legítimos do TBT.
-
-### Acordo TBT: regulamentos técnicos — não discriminação, objetivos legítimos, normas internacionais, transparência e urgência (arts. 2º e 3º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Não discriminação — TN + NMF (art. 2.1, p. 8 e 10–11):** produtos importados de qualquer Membro devem receber tratamento **não menos favorável** que o concedido a **produtos similares nacionais** (Tratamento Nacional) e a **produtos similares de qualquer outro país** (NMF). Os **4 critérios de similaridade** (*GATT Working Party on Border Tax Adjustments*, p. 11): (I) propriedades, natureza e qualidade; (II) usos finais; (III) preferências dos consumidores; (IV) classificação tarifária.
-- **Proibição de obstáculos desnecessários e objetivos legítimos (art. 2.2, p. 9 e 11):** regulamentos técnicos não podem ser mais restritivos ao comércio do que o necessário para atingir um **objetivo legítimo**, considerando os riscos da não realização. Lista **exemplificativa (*inter alia*)**: (1) segurança nacional; (2) prevenção de práticas enganosas; (3) proteção da saúde ou segurança humana; (4) proteção da saúde ou vida animal ou vegetal; (5) proteção do meio ambiente. O **ônus da prova** de violação ao art. 2.2 é do <mark>demandante</mark> (p. 11).
-- **Normas internacionais, equivalência e desempenho (arts. 2.3 a 2.8, p. 9):**
-  - **Revisão (art. 2.3):** não manter regulamento se as circunstâncias/objetivos deixaram de existir ou puderem ser atendidos de forma menos restritiva.
-  - **Base em normas internacionais (art. 2.4 e 2.5):** obrigatória quando existirem ou forem iminentes, salvo se inadequadas/ineficazes (ex.: fatores geográficos/climáticos ou tecnológicos fundamentais). Se o regulamento atende a um objetivo legítimo explícito do art. 2.2 **e** está conforme norma internacional, <mark>presume-se (salvo refutação) que não cria obstáculo desnecessário</mark> (art. 2.5).
-  - **Equivalência (art. 2.7):** examinar favoravelmente aceitar regulamentos técnicos de outros Membros como equivalentes, mesmo diferentes, se realizam adequadamente os mesmos objetivos.
-  - **Desempenho > desenho (art. 2.8):** sempre que apropriado, especificar requisitos em termos de <mark>desempenho</mark> em vez de desenho ou características descritivas.
-- **Transparência, urgência e entrada em vigor (arts. 2.9 a 2.12, p. 9–10):**
-  - **Regra (art. 2.9):** se não há norma internacional (ou o projeto difere dela) **e** pode ter efeito significativo no comércio → publicar aviso prévio, notificar via Secretariado com antecedência para emendas, fornecer cópias a pedido e dar **prazo razoável** para comentários escritos e discussão.
-  - **Exceção de urgência (art. 2.10):** problemas urgentes (ou ameaça) de segurança, saúde, meio ambiente ou segurança nacional permitem **omitir passos prévios**, mas obrigam a notificar **imediatamente na adoção**, fornecer cópias e aceitar/discutir comentários.
-  - **Publicação e *vacatio* (arts. 2.11 e 2.12):** publicar prontamente e deixar <mark>intervalo razoável</mark> entre publicação e entrada em vigor (salvo urgência do 2.10), especialmente para produtores de países em desenvolvimento se adaptarem.
-- **Instituições públicas locais e não governamentais (art. 3º, p. 12):** Membros tomam medidas razoáveis para que cumpram o art. 2º e são **inteiramente responsáveis** por sua observância (art. 3.5). A obrigação de notificar alcança governos locais de **nível imediatamente inferior ao governo central** (ex.: Estados), dispensada se o conteúdo técnico for substancialmente igual ao já notificado pelo governo central (art. 3.2).
-
-> [!quote]- Texto literal: Acordo TBT, arts. 2.1, 2.2 e 2.8 (Siscomex, conferido em 14/12/2026)
-> **2.1** - Os Membros assegurarão, a respeito de regulamentos técnicos, que os produtos importados do território de qualquer Membro recebam tratamento não menos favorável que aquele concedido aos produtos similares de origem nacional e a produtos similares originários de qualquer outro país.
-> **2.2** - Os Membros assegurarão que os regulamentos técnicos não sejam elaborados, adotados ou aplicados com a finalidade ou o efeito de criar obstáculos técnicos ao comércio internacional. Para este fim, os regulamentos técnicos não serão mais restritivos ao comércio do que o necessário para realizar um objetivo legítimo, tendo em conta os riscos que a não realização criaria. Tais objetivos legítimos são, inter alia: imperativos de segurança nacional; a prevenção de práticas enganosas; a proteção da saúde ou segurança humana, da saúde ou vida animal ou vegetal, ou do meio ambiente.
-> **2.8** - Sempre que apropriado, os Membros especificarão os regulamentos técnicos baseados em prescrições relativas a produtos antes em termos de desempenho do que em termos de desenho ou características descritivas.
-
-> [!info]- Ponte
-> - [[#Tratamento nacional: produto similar, diretamente concorrente e regulamentos (GATT, art. III e nota interpretativa)]]: os mesmos conceitos de produto similar e tratamento não menos favorável do art. III:4 do GATT.
-> - [[#Cláusula da nação mais favorecida (GATT, art. I)]]: o braço de não discriminação externa presente no art. 2.1 do TBT.
-
-### Acordo TBT: normas (Código de Boa Conduta) e avaliação de conformidade (arts. 4º a 9º e Anexo 3)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Normas — art. 4º e Anexo 3 (Código de Boa Conduta, p. 12–14 e 32–35):**
-  - Membros asseguram que instituições de normalização do governo central aceitem e cumpram o Código de Boa Conduta (e tomam medidas razoáveis para locais, não governamentais e regionais); a obrigação do Membro vale **mesmo que a instituição não tenha aceito o Código** (art. 4.1).
-  - **Regras substantivas do Anexo 3:** TN e NMF (D); sem obstáculos desnecessários (E); uso de normas internacionais como base (F); evitar duplicações e buscar consenso nacional (H); prescrições em termos de **desempenho** (I); notificar aceitação/denúncia e programa de trabalho ao **Centro de Informações da ISO/IEC em Genebra** (C, J); publicar programa de trabalho ao menos <mark>1× a cada 6 meses</mark> (J); conceder prazo mínimo de <mark>60 dias</mark> para comentários antes de adotar a norma (encurtável em urgência de segurança, saúde ou meio ambiente, L); publicar prontamente após adoção (O); cópias com taxas iguais para nacionais e estrangeiros, à parte o custo real do envio (M, P).
-- **Avaliação de conformidade — governo central (art. 5º, p. 14–18):** quando exigida declaração positiva de conformidade, valem: acesso em condições não menos favoráveis (5.1.1 — inclusive avaliação *in loco* e uso da marca do sistema); proporcionalidade sem obstáculos desnecessários (5.1.2); celeridade e ordem não menos favorável (5.2.1); informar prazo normal, deficiências e andamento, prosseguindo até onde possível mesmo com deficiências se o solicitante pedir (5.2.2); confidencialidade igual à de nacionais (5.2.4); <mark>taxas equitativas</mark> levando em conta custos de distância/comunicação/transporte (5.2.5); verificações razoáveis por **amostragem** permitidas (5.3); uso de guias/recomendações internacionais (5.4); transparência, urgência, publicação e intervalo razoável (5.6–5.9, espelho do art. 2º).
-- **Reconhecimento e demais instituições (arts. 6º a 9º, p. 18–21):**
-  - **Reconhecimento (art. 6º):** aceitar sempre que possível resultados de avaliação de outros Membros (mesmo com procedimentos diferentes) se garantirem conformidade equivalente (competência técnica comprovada, ex. acreditação); encorajamento a **acordos de reconhecimento mútuo** (6.3) e à participação de organismos de outros Membros em condições não menos favoráveis (6.4).
-  - **Instituições públicas locais (art. 7º):** espelho do art. 3º (notificação obrigatória para nível imediatamente inferior ao governo central, salvo conteúdo igual).
-  - **Instituições não governamentais (art. 8º):** cumprem arts. 5º e 6º, <mark>com exceção da obrigação de notificar projetos</mark>; governo central só pode confiar em organismos privados que cumpram arts. 5º e 6º (8.2).
-  - **Sistemas internacionais e regionais (art. 9º):** adotá-los/participar sempre que possível, exigindo observância dos arts. 5º e 6º.
-
-> [!tip]- Lupa: espelho de deveres e prazos no TBT (Regulamento × Norma × Avaliação de Conformidade)
-> **A ideia em uma frase:** os 3 pilares do TBT seguem a mesma coluna vertebral (**NMF + TN + sem obstáculos desnecessários + base internacional + transparência**), mas mudam os **prazos** e **quem notifica**.
-> **O passo a passo:** (1) **Regulamentos técnicos (arts. 2º–3º)** e **Avaliação de conformidade (arts. 5º–8º)**: notificação via Secretariado da OMC; exige "prazo razoável" para comentários e "intervalo razoável" antes de vigorar; governos locais de nível imediatamente inferior notificam, mas **ONGs não notificam projetos**; (2) **Normas (Anexo 3)**: notificação ao **Centro de Informações da ISO/IEC em Genebra**; prazos numéricos explícitos = programa de trabalho **a cada 6 meses** e comentários por **pelo menos 60 dias**.
-> **O erro clássico:** trocar o prazo de **60 dias** das **normas** (Anexo 3, L) para regulamentos técnicos (art. 2.9 fala apenas em "prazo razoável"), ou exigir que instituições **não governamentais** notifiquem projetos de avaliação de conformidade (art. 8º excepciona expressamente).
-
-> [!info]- Ponte
-> - [[#Acordo TBT: regulamentos técnicos — não discriminação, objetivos legítimos, normas internacionais, transparência e urgência (arts. 2º e 3º)]]: o regime espelho de transparência e urgência dos regulamentos técnicos.
-
-### Acordo TBT: centros de informação, assistência técnica, tratamento especial (PED), Comitê TBT, controvérsias e reservas (arts. 10 a 15 e Anexo 2)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Centros de informação e idiomas (art. 10, p. 21–24):** cada Membro deve manter **centro de informação** capaz de responder consultas razoáveis e fornecer documentos (se houver mais de um por razões legais/administrativas, esclarecer o escopo e redirecionar prontamente consultas enviadas ao centro errado, 10.2). Cópias a preço equitativo igual para nacionais e estrangeiros (exceto envio, 10.4). **Idiomas:** notificações ao Secretariado em <mark>inglês, francês ou espanhol</mark> (10.9); países desenvolvidos fornecem traduções (ou resumos, se volumosos) nesses 3 idiomas a pedido (10.5). **O que o Acordo NÃO obriga (art. 10.8):** publicar textos em língua diversa da do Membro; fornecer projetos noutra língua (salvo 10.5); revelar informação contrária a **imperativos essenciais de segurança**. Cada Membro designa **uma única autoridade do governo central** para notificações (10.10 — no Brasil, o INMETRO).
-- **Assistência técnica e Tratamento Especial e Diferenciado — PED (arts. 11 e 12, p. 24–27):**
-  - **Art. 11:** assistência técnica a pedido (em termos mutuamente acordados), dando prioridade aos <mark>países de menor desenvolvimento relativo (PMDRs)</mark> (11.8).
-  - **Art. 12:** PEDs não são obrigados a adotar normas internacionais inadequadas às suas necessidades e podem preservar **tecnologia autóctone** e métodos de produção compatíveis (12.4). O **Comitê TBT** pode conceder a PEDs, sob solicitação, <mark>exceções específicas limitadas no tempo, totais ou parciais</mark>, às obrigações do Acordo (12.8).
-- **Comitê TBT e revisões periódicas (arts. 13 e 15, p. 27–29):** composto por representantes de todos os Membros; reúne-se conforme necessário, mas <mark>não menos que 1× ao ano</mark> (13.1); evita duplicação com outros organismos técnicos (13.3). Faz **exame anual** de implementação/funcionamento (15.3) e **exame trienal** (a cada 3 anos) podendo propor emendas ao **Conselho para o Comércio de Bens** (15.4).
-- **Solução de controvérsias e grupos de especialistas técnicos (art. 14 e Anexo 2, p. 28 e 31):** sob o **Órgão de Solução de Controvérsias (OSC)** (arts. XXII e XXIII do GATT + ESC). O grupo especial (a pedido ou de ofício) pode criar **grupo de especialistas técnicos** (Anexo 2): sob autoridade do painel; cidadãos das partes só com **consentimento conjunto** (salvo necessidade científica excepcional); **agentes governamentais das partes são proibidos**; servem em **capacidade pessoal** (sem instruções de governos/organizações); informação confidencial exige autorização formal para revelação (senão fornece-se resumo não confidencial).
-- **Reservas e anexos (art. 15.1 e 15.5, p. 29):** <mark>não poderão ser feitas reservas</mark> a quaisquer disposições do Acordo **sem o consentimento dos demais Membros** (15.1). Os 3 Anexos são **parte integral** do Acordo (15.5).
-
-> [!info]- Ponte
-> - [[#Estrutura institucional e processo decisório da OMC (Acordo Constitutivo, arts. IV, VI, VIII e IX)]]: o Conselho para o Comércio de Bens (a quem o Comitê TBT propõe emendas) e o Órgão de Solução de Controvérsias (OSC).
-
-### Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Cobertura e definições (art. 1º, p. 37–39):** aplica-se a todas as atividades de inspeção pré-embarque desempenhadas no território dos Membros, **contratadas ou determinadas** por governo/órgão governamental. **Membro usuário** = o que contrata ou determina a inspeção (usada sobretudo por países em desenvolvimento). **Atividades de inspeção pré-embarque** = verificação de <mark>qualidade, quantidade, preço (incluindo taxa de câmbio e termos financeiros) e/ou classificação aduaneira</mark> de mercadorias a serem exportadas para o Membro usuário.
-- **Obrigações dos Membros usuários (art. 2º, p. 39–47):**
-  - **Não discriminação e exigências governamentais (2.1 e 2.2):** critérios objetivos em bases iguais a todos os exportadores, desempenho uniforme dos inspetores e observância do **art. III:4 do GATT** (tratamento nacional).
-  - **Local da inspeção (2.3):** via de regra no <mark>território aduaneiro exportador</mark> (incluindo emissão do Relatório de Liberação ou nota de não emissão); excepcionalmente no **território de fabricação**, se a natureza complexa dos produtos impedir ou se ambas as partes concordarem.
-  - **Normas (2.4):** quantidade e qualidade conforme padrões definidos no **contrato de compra** entre vendedor e comprador; na ausência, aplicam-se **normas internacionais pertinentes**.
-  - **Transparência (2.5–2.8):** fornecer lista de informações/leis/critérios no primeiro contato; vedado impor exigências processuais novas após acordada a data da inspeção (salvo emergência dos arts. XX e XXI do GATT); escritórios de inspeção atuam como centros de informação; publicação pronta de leis/regulamentos.
-  - **Sigilo comercial (2.9–2.13):** informações não públicas são confidenciais (só compartilháveis com o governo contratante nos limites necessários a cartas de crédito, aduana, licenças ou controle de divisas). **5 informações que a entidade NÃO pode exigir** (2.12, salvo fornecimento voluntário pelo exportador, 2.13): (a) dados de fabricação patenteados, licenciados, não públicos ou com patente pendente; (b) dados técnicos não publicados além do necessário; (c) **preços internos e custos de fabricação**; (d) **níveis de lucro**; (e) termos de contratos entre exportadores e fornecedores (salvo impossibilidade de inspecionar de outra forma).
-  - **Conflitos de interesses (2.14):** vedados com entidades vinculadas com interesse financeiro/comercial, outras entidades sujeitas à inspeção (exceto o governo contratante) e divisões próprias dedicadas a atividades distintas.
-  - **Atrasos e prazos (2.15–2.19):** respeitar a data acordada (salvo novo acordo, impedimento pelo exportador ou força maior). Após documentos finais e conclusão da inspeção, emitir **Relatório de Liberação (*Clean Report of Findings*)** ou explicação escrita da não emissão em <mark>5 dias úteis</mark> (2.16). A pedido do exportador, fazer **verificação preliminar** de preço/câmbio antes da inspeção física (se aceita, não pode ser rejeitada se a mercadoria bater com os documentos, 2.17).
-  - **Verificação de preços (2.20):** visa evitar superfaturamento, subfaturamento e fraudes, comparando com mercadorias idênticas ou similares do **mesmo país de exportação** na mesma época em condições competitivas e dando chance ao exportador de explicar seu preço. **4 fatores PROIBIDOS na verificação de preços (2.20, e):** (i) preço de venda no país de importação de bens ali produzidos; (ii) preço de mercadorias exportadas de país diverso; (iii) **custo de produção**; (iv) **preços ou valores arbitrários ou fictícios**.
-  - **Apelação interna e derrogação (2.21–2.22):** designar funcionários disponíveis em horário comercial em cada cidade/porto para receber queixas escritas e decidir rapidamente. **Derrogação (2.22):** embarques abaixo de um **valor mínimo** definido pelo Membro usuário **não são inspecionados**, salvo embarques de peças ou circunstâncias excepcionais.
-
-> [!quote]- Texto literal: Acordo PSI, arts. 1.3, 2.12 e 2.20, e (Siscomex, conferido em 14/12/2026)
-> **Art. 1.3:** Atividades de inspeção pré-embarque são todas as atividades relacionadas à verificação da qualidade, quantidade, preço, incluindo a taxa de câmbio, e termos financeiros e/ou à classificação aduaneira de mercadorias a serem exportadas para o território do Membro usuário.
-> **Art. 2.12:** Os Membros usuários assegurarão que as entidades de inspeção pré-embarque não exigirão que os exportadores forneçam informações sobre: a. dados de fabricação relativos a processos patenteados, licenciados ou não revelados publicamente, ou a processos cuja patente esteja pendente; b. dados técnicos não publicados além daqueles necessários para demonstrar a observância de regulamentos ou normas técnicas; c. preços internos, incluindo custos de fabricação; d. níveis de lucro; e. os termos de contratos entre exportadores e seus fornecedores, a menos que a entidade não possa fazer a inspeção em questão de outra forma.
-> **Art. 2.20, e:** os seguintes fatores não serão levados em consideração para fins de verificação de preços: i. o preço de venda no país de importação das mercadorias produzidas nesse país; ii. o preço de mercadorias a serem exportadas de um país diferente do país de exportação; iii. o custo de produção; iv. preços ou valores arbitrários ou fictícios.
-
-> [!info]- Ponte
-> - [[#Tratamento nacional: produto similar, diretamente concorrente e regulamentos (GATT, art. III e nota interpretativa)]]: o art. III:4 do GATT expressamente invocado pelo art. 2.2 do PSI.
-> - [[#Valoração aduaneira (Artigo VII do GATT) e incentivos à exportação]]: os critérios proibidos na verificação de preços do PSI espelham as vedações clássicas do Acordo de Valoração Aduaneira.
-
-### Acordo sobre Inspeção Pré-Embarque (PSI): obrigações dos exportadores, exame independente, notificação e revisão (arts. 3º a 9º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Obrigações dos Membros exportadores (art. 3º, p. 47–48):** (1) **não discriminação** na aplicação de suas leis/regulamentos sobre PSI; (2) **transparência** (publicar sem demora todas as leis/regulamentos aplicáveis); (3) **assistência técnica** aos Membros usuários, mediante solicitação e em termos mutuamente acordados.
-- **Procedimentos independentes de exame — controvérsia exportador × entidade de inspeção (art. 4º, p. 48–50):**
-  - Passados <mark>2 dias</mark> da apresentação da queixa interna (art. 2.21), **qualquer das partes** pode submeter a controvérsia a exame independente.
-  - Administrado por uma **entidade independente** constituída conjuntamente por organização das entidades de inspeção + organização dos exportadores, que mantém **relação de peritos** (atualizada **anualmente**, notificada à Secretaria da OMC) em **3 seções**: (i) entidades de inspeção; (ii) exportadores; (iii) peritos comerciais independentes.
-  - **Grupo especial:** **3 membros** — 1 da seção (i) escolhido pela entidade de inspeção (não associado a ela), 1 da seção (ii) escolhido pelo exportador (não associado a ele) e 1 da seção (iii) designado pela entidade independente como **presidente** (sem objeções). Por acordo das partes, pode decidir **1 único perito** da seção (iii).
-  - **Decisão:** por <mark>voto majoritário</mark>, em <mark>8 dias úteis</mark> da solicitação (prorrogável por acordo), **obrigatória** para a entidade de inspeção e para o exportador (art. 4º, g–h).
-- **Notificação, revisão, OSC e disposições finais (arts. 5º a 9º, p. 50–52):**
-  - **Notificação (art. 5º):** enviar leis/regulamentos à Secretaria da OMC; mudanças **não vigoram antes da publicação oficial** e são comunicadas imediatamente após publicação.
-  - **Exame periódico (art. 6º):** a **Conferência Ministerial** examina ao fim do 2º ano e, depois, <mark>a cada 3 anos</mark> (podendo introduzir **emendas**).
-  - **Consultas e solução de controvérsias entre Membros (arts. 7º e 8º):** arts. XXII e XXIII do GATT 1994 + ESC (OSC).
-  - **Conformidade interna (art. 9º):** legislações e regulamentos internos não podem contrariar o Acordo.
-
-> [!tip]- Lupa: prazos e dois níveis de controvérsia no PSI
-> **A ideia em uma frase:** no PSI, conflito **privado** (exportador × empresa de inspeção) vai ao **Exame Independente (2 dias → 8 dias úteis)**; conflito **entre Estados** vai ao **OSC da OMC**.
-> **O passo a passo:** decore os 4 números do PSI em sequência cronológica: (1) **5 dias úteis** → emissão do Relatório de Liberação (ou nota escrita) após inspeção e documentos finais; (2) **2 dias** → espera após a queixa interna para acionar o Exame Independente; (3) **8 dias úteis** → prazo para o painel de 3 membros (voto majoritário, vinculante) decidir; (4) **3 anos** → periodicidade do exame pela Conferência Ministerial.
-> **O erro clássico:** achar que o **Exame Independente** do art. 4º é conduzido pelo OSC da OMC (é entidade conjunta privada de exportadores e entidades de inspeção) ou que a decisão do painel é meramente consultiva (é **obrigatória** para as partes).
-
-> [!info]- Ponte
-> - [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]]: o procedimento de queixa interna do art. 2.21 que antecede o exame independente.
-
-### Acordo sobre Procedimentos para o Licenciamento de Importações: conceito, regras gerais e prazos (art. 1º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Definição (art. 1.1, p. 53–55):** procedimentos administrativos usados na operação de regimes de licenciamento que envolvem apresentar pedido ou documentação **diferente da necessária para fins aduaneiros** ao órgão administrativo competente, como <mark>condição prévia para a autorização de importações</mark> no território aduaneiro.
-- **Regras gerais de simplificação, transparência e prazos (art. 1º, p. 54–56):**
-  - **Neutralidade e equidade (1.3):** regras neutras na aplicação e administradas de forma justa e equitativa.
-  - **Publicação prévia (1.4.a — numerado 3.a no PDF):** publicar regras, qualificação de requerentes, órgãos e listas de produtos sempre que possível <mark>21 dias antes</mark> da data efetiva de vigência do requisito — e **nunca após** essa data (enviando cópias à Secretaria da OMC).
-  - **Formulários, prazo de pedido e limite de órgãos (1.5 e 1.6):** formulários e procedimentos os mais simples possíveis, exigindo só o estritamente necessário. Se houver prazo para apresentar pedidos, será de <mark>pelo menos 21 dias</mark> (prorrogável para pedidos incompletos recebidos no prazo). Requerente contata apenas **1 órgão** administrativo — se estritamente necessário mais de um, <mark>no máximo 3 órgãos</mark>.
-  - **Erros insignificantes e variações de embarque (1.7 e 1.8):** nenhum pedido será rejeitado por erros insignificantes que não alterem os dados básicos; sem fraude ou negligência patente, a penalidade não excederá o necessário para uma <mark>advertência</mark>. Importações licenciadas **não serão recusadas** por variações insignificantes de valor, quantidade ou peso inerentes ao embarque ou carga a granel.
-  - **Divisas, segurança e sigilo (1.9 a 1.11):** divisas disponíveis nas mesmas bases de mercadorias não licenciadas; exceções de segurança seguem o **art. XXI do GATT**; não obriga revelar informações confidenciais contrárias à lei, interesse público ou legítimos interesses comerciais.
-
-> [!quote]- Texto literal: Acordo sobre Licenciamento de Importações, arts. 1.1 e 1.7 (Siscomex, conferido em 14/12/2026)
-> **Art. 1.1:** Para os fins do presente Acordo, o licenciamento de importações será definido como os procedimentos administrativos utilizados na operação de regimes de licenciamento de importações que envolvem a apresentação de um pedido ou de outra documentação (diferente daquela necessária para fins aduaneiros) ao órgão administrativo competente, como condição prévia para a autorização de importações para o território aduaneiro do Membro importador.
-> **Art. 1.7:** Nenhum pedido será rejeitado por erros insignificantes na documentação que não alterem os dados básicos contidos no mesmo. Não será aplicada qualquer penalidade mais severa do que a necessária para conformar uma advertência no caso de serem detectadas omissões ou erros na documentação ou nos procedimentos que tenham sido obviamente cometidos sem intenção fraudulenta ou patente negligência.
-
-> [!info]- Ponte
-> - [[P2 - Legislação Aduaneira#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: como o licenciamento de importações opera na prática no despacho aduaneiro brasileiro.
-> - [[P2 - Legislação Aduaneira#Controle administrativo das importações: licença de importação (RA, arts. 706 a 708)]]: infrações e multas brasileiras ligadas à licença de importação.
-
-### Acordo sobre Procedimentos para o Licenciamento de Importações: licenciamento automático × não automático, Comitê, notificações e exame (arts. 2º a 8º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Quadro comparativo — Automático (art. 2º) × Não Automático (art. 3º) (p. 56–59):**
-
-| Critério | Licenciamento Automático (art. 2º) | Licenciamento Não Automático (art. 3º) |
-| --- | --- | --- |
-| **Conceito** | Pedido de licença é <mark>aprovado em todos os casos</mark> (cumpridas as exigências legais) | Todo licenciamento que **não** se enquadra no automático (usado ex. para administrar quotas/restrições permitidas) |
-| **Efeito comercial** | **Não** pode ter efeitos restritivos sobre importações; mantido apenas enquanto durarem as circunstâncias e não houver outro meio | Não pode gerar efeitos restritivos/distorcivos **adicionais** à medida que implementa; carga administrativa estritamente necessária |
-| **Prazo de aprovação / tramitação** | Pedido em qualquer dia útil antes da liberação aduaneira; aprovação **imediata** ou em até <mark>10 dias úteis</mark> | Até <mark>30 dias</mark> (exame por **ordem de chegada**) ou até <mark>60 dias</mark> (exame **simultâneo**, contados do dia seguinte ao encerramento do prazo de pedidos) |
-| **Recusa e apelação** | Aprovação garantida se completo e regular | Se indeferido, informar **razões** mediante solicitação + direito de **apelação ou novo exame** (art. 3.5, e) |
-| **Quotas e alocação** | Não se destina a racionar quotas | Publicar volume/valor e datas de abertura/fechamento; considerar desempenho prévio, **novos importadores** e importadores de produtos de PEDs/PMDRs; permitir escolha livre da fonte se quota não for alocada por país |
-
-- **Instituições, notificações, controvérsias, exame e reservas (arts. 4º a 8º, p. 59–62):**
-  - **Comitê sobre Licenciamento de Importações (art. 4º):** representantes de todos os Membros, elege Presidente e Vice-Presidente, reúne-se sempre que necessário.
-  - **Notificação ao Comitê (art. 5º):** instituir ou alterar procedimentos → notificar o Comitê em até <mark>60 dias a contar da publicação</mark> (5.1). **Contranotificação (5.5):** se outro Membro não notificar mesmo após contato, qualquer Membro interessado pode **ele mesmo notificar** o procedimento ao Comitê.
-  - **Consultas e controvérsias (art. 6º):** arts. XXII e XXIII do GATT 1994 + ESC (OSC).
-  - **Exame periódico (art. 7º):** Comitê examina implementação/operação ao menos <mark>1× a cada 2 anos</mark> (com relatório factual da Secretaria baseado nas notificações e no **questionário anual** obrigatório dos Membros) e informa ao **Conselho para o Comércio de Bens**.
-  - **Reservas e legislação interna (art. 8º):** **vedadas reservas** sem consentimento dos demais Membros (8.1); harmonizar legislação interna até a entrada em vigor da OMC e informar mudanças ao Comitê (8.2).
-
-> [!tip]- Lupa: quadro-relâmpago de prazos dos 3 acordos da Rodada Uruguai (TBT × PSI × Licenciamento)
-> **A ideia em uma frase:** as bancas misturam os prazos de **exame periódico** e de **tramitação/notificação** entre os 3 acordos — decore os números em bloco.
-> **O passo a passo:**
-> - **Exames periódicos:** **TBT** = anual + **trienal (3 anos)** pelo Comitê TBT; **PSI** = **a cada 3 anos** pela **Conferência Ministerial**; **Licenciamento** = **a cada 2 anos** pelo Comitê (com questionário **anual**).
-> - **Prazos operacionais:** **TBT (Normas, Anexo 3)** = programa a cada **6 meses**, comentários por **≥ 60 dias**; **PSI** = **5 dias úteis** (Relatório de Liberação), **2 dias** (abrir exame independente), **8 dias úteis** (decisão vinculante); **Licenciamento** = **21 dias** (publicação prévia e prazo mínimo de pedido), **1 a 3 órgãos**, **10 dias úteis** (automático), **30 dias / 60 dias** (não automático: chegada / simultâneo), **60 dias** (notificação ao Comitê).
-> **O erro clássico:** trocar **10 dias úteis** (licenciamento automático) por **30/60 dias** (não automático), achar que o exame do PSI é feito por um Comitê (é pela **Conferência Ministerial**), ou confundir o teto de **3 órgãos** do licenciamento.
-
-> [!info]- Ponte
-> - [[#Restrições quantitativas: a proibição do art. XI e as exceções, inclusive balanço de pagamentos (GATT, arts. XI e XII)]]: o uso excepcional do licenciamento não automático para administrar quotas permitidas no GATT.
-> - [[#Acordo TBT: centros de informação, assistência técnica, tratamento especial (PED), Comitê TBT, controvérsias e reservas (arts. 10 a 15 e Anexo 2)]]: comparação direta entre os exames periódicos e a vedação de reservas sem consentimento dos demais Membros.
-
-### Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Marco e propósito (p. 63–64):** **primeiro acordo multilateral celebrado pela OMC desde 1995**; adotado em Bali em **7/12/2013**, entrou em vigor em <mark>22/02/2017</mark> (com 112 dos 164 membros, segundo o PDF), data que o **Decreto 9.326/2018** (que o promulgou no Brasil) registra como a da vigência do Protocolo de Emenda para o Brasil no plano externo. Visa esclarecer e aperfeiçoar os <mark>arts. V, VIII e X do GATT 1994</mark> (liberdade de trânsito, taxas/formalidades e publicação/administração) para agilizar a circulação, a liberação e o despacho aduaneiro de bens, inclusive em trânsito, e reduzir burocracia.
-- **Art. 1º — Publicação, internet e centros de informação (p. 64–66):** publicar imediatamente, de forma não discriminatória e acessível, 10 itens-chave (procedimentos e formulários; alíquotas aplicadas; taxas e encargos; classificação e valoração; regras de origem; restrições/proibições; penalidades; recursos/revisões; acordos comerciais; gestão de quotas tarifárias). Disponibilizar pela **internet** a descrição prática (sempre que viável em um dos idiomas oficiais da OMC), formulários e contatos dos **centros de informação** (inclusive regionais em uniões aduaneiras; incentivo à gratuidade — se cobrados, limitados ao custo aproximado). Não obriga publicar em outro idioma salvo o item 2.2.
-- **Art. 2º — Comentários prévios, publicação antecipada e consultas (p. 66–67):** dar oportunidade de comentários e publicar leis/regulamentos de aplicação geral antes da entrada em vigor — **excluídas** (2.1.3) alterações de alíquotas tarifárias, medidas mitigatórias, medidas cuja eficácia seria prejudicada, medidas urgentes e alterações menores. Estabelecer consultas regulares entre órgãos de fronteira e operadores.
-- **Art. 3º — Soluções antecipadas (p. 67–69):** decisão **escrita** emitida **antes da importação** em prazo pré-determinado:
-  - **Escopo obrigatório (3.9, a):** <mark>classificação tarifária</mark> e <mark>origem do bem</mark>. **Escopo incentivado (3.9, b):** métodos de valoração aduaneira, requisitos de isenção/redução, quotas e outras matérias.
-  - **Vinculação e revogação (3.4 e 3.5):** **vinculante para o Membro** em relação ao requerente (pode ser vinculante também para o requerente). Revogação/modificação/invalidação **com efeito retroativo** só é permitida se a decisão baseou-se em <mark>informações incompletas, incorretas, falsas ou que induzam a erro</mark>. Recusa permitida se a questão estiver pendente ou já decidida em órgão governamental ou tribunal (3.2). Requerente tem direito a **revisão** (3.7).
-- **Art. 4º — Procedimentos de recurso ou revisão (p. 69–70):** contra decisão administrativa da Aduana, direito a recurso/revisão **administrativo** (autoridade superior ou independente) **e/ou judicial** (a lei interna pode exigir iniciar a via administrativa antes da judicial, 4.2); informar razões da decisão; demora injustificada ou fora do prazo legal garante direito a novo recurso; incentivo a estender a outros órgãos de fronteira.
-- **Art. 5º — Imparcialidade, retenção e segundo teste (p. 70):** notificações de controles/inspeções reforçadas (alimentos, bebidas, rações) baseadas em risco, restritas aos pontos pertinentes e revogadas imediatamente quando cessar a causa. Informar imediatamente o transportador ou importador em caso de **retenção** para inspeção (5.2). Possibilidade de **segundo teste** de amostra quando o primeiro for desfavorável (5.3).
-- **Art. 6º — Taxas, encargos e penalidades (p. 71–72):**
-  - **Taxas de processamento aduaneiro (6.1 e 6.2):** não abrange direitos aduaneiros nem tributos internos do art. III do GATT; exige publicação prévia e intervalo adequado (salvo urgência); limitadas ao <mark>custo aproximado dos serviços prestados</mark> (não precisam vincular-se a operação específica se estreitamente relacionadas ao processamento aduaneiro); revisão periódica para reduzir número e diversidade.
-  - **Penalidades aduaneiras (6.3):** impostas **unicamente sobre os responsáveis** pela infração; proporcionais ao grau e gravidade; evitar conflitos de interesse ou incentivos à aplicação excessiva; explicação por escrito da infração e da base legal; **revelação espontânea** antes da descoberta incentivada como atenuante (6.3.6); aplica-se também ao trânsito de passagem.
-
-> [!quote]- Texto literal: AFC, arts. 3.4, 3.5 e 3.9, a (Decreto 9.326/2018, Planalto, conferido em 14/12/2026)
-> **Art. 3.4:** Quando um Membro revogar, modificar ou invalidar uma solução antecipada, este Membro notificará por escrito o requerente, expondo os fatos pertinentes e o fundamento para sua decisão. Um Membro só poderá revogar, modificar ou invalidar soluções antecipadas, com efeitos retroativos, se a decisão houver sido baseada em informações incompletas, incorretas, falsas ou que induzam a erro.
-> **Art. 3.5:** Uma solução antecipada emitida por um Membro será vinculante para tal Membro no que diz respeito ao requerente que a solicitou. O Membro poderá determinar que a solução antecipada seja vinculante também para o requerente.
-> **Art. 3.9 (a):** uma solução antecipada é uma decisão por escrito fornecida por um Membro a um requerente antes da importação de um bem abrangido pelo requerimento, que estabelece o tratamento que tal Membro concederá ao bem no momento da sua importação, em relação: (i) à classificação tarifária do bem; (ii) à origem do bem.
-
-> [!info]- Ponte
-> - [[#Transparência, câmbio, subvenções e indústria nascente (GATT, arts. X, XV, XVI e XVIII)]]: o art. X do GATT que o AFC esclarece e aperfeiçoa.
-> - [[P2 - Legislação Aduaneira#Consulta: legitimados, forma, objeto e efeitos (Decreto 70.235, arts. 46 a 51; RA, art. 790, §§ 2º e 3º; Lei 9.430, arts. 49 e 50)]]: o paralelo nacional das soluções antecipadas (consulta de classificação fiscal e legislação aduaneira na RFB).
-
-### AFC: liberação e despacho aduaneiro — processamento antecipado, gestão de risco, pós-despacho, operadores autorizados (OEA), remessas expressas e perecíveis (art. 7º)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Os 9 pilares operacionais do art. 7º do AFC (p. 73–78):**
-  1. **Processamento antecipado (7.1):** permitir entrega antecipada de documentos e manifestos (inclusive eletrônicos) antes da chegada da carga para agilizar a liberação.
-  2. **Pagamento eletrônico (7.2):** opção de pagamento eletrônico de direitos, tributos e encargos aduaneiros.
-  3. **Separação entre liberação e determinação final dos tributos (7.3):** liberar bens antes da determinação final mediante **garantia** (fiança, depósito etc.) limitada ao montante final devido (podendo cobrir multas se houver infração) e liberada quando não mais necessária.
-  4. **Gestão de risco (7.4):** concentrar controles em cargas de <mark>alto risco</mark>, agilizar <mark>baixo risco</mark> (+ seleção aleatória), sem discriminação arbitrária ou restrição disfarçada (critérios: SH, natureza, origem, procedência, valor, histórico, modal).
-  5. **Auditoria pós-despacho (7.5):** seleção baseada em risco, condução transparente, notificação de resultados/razões, uso em processos administrativos ou judiciais e retroalimentação da gestão de risco.
-  6. **Tempo médio de liberação (7.6):** incentivo a calcular e publicar periodicamente (ex.: *Estudo sobre o Tempo de Liberação* da **OMA**).
-  7. **Operadores autorizados — base do OEA (7.7):** qualificação por critérios publicados (histórico de cumprimento, gestão de registros, solvência financeira, segurança da cadeia — sem discriminar PMEs). Deve conceder <mark>pelo menos 3 das 7 medidas</mark>: (a) menor documentação; (b) menos inspeções físicas; (c) liberação agilizada; (d) pagamento diferido; (e) garantias globais ou reduzidas; (f) declaração aduaneira única periódica; (g) despacho nas instalações do operador. Facultar negociação de **reconhecimento mútuo** (7.7.5).
-  8. **Remessas expressas (7.8):** ao menos para carga aérea sob controle aduaneiro; documentação mínima, liberação rápida e esforço para fixar limite *de minimis* sem cobrança de direitos (⚠️ não alcança tributos internos do art. III do GATT, como IVA e seletivos, 7.8.2.d).
-  9. **Bens perecíveis (7.9):** liberação no menor tempo possível (inclusive **fora do expediente** em casos excepcionais), prioridade em exames, armazenamento adequado (inclusive do importador aprovado) e comunicação escrita dos motivos em atraso significativo.
-
-> [!tip]- Lupa: o art. 7º do AFC e o DNA da Q48 (AFRFB 2023)
-> **A ideia em uma frase:** o AFC moderniza o despacho em 3 movimentos — **antes** (antecipado + solução antecipada), **na fronteira** (gestão de risco + OEA + separação da garantia + perecíveis) e **depois** (auditoria pós-despacho).
-> **O passo a passo:** associe cada expressão que a FGV usa em enunciado ao artigo certo: (1) "gerenciamento de riscos" → art. 7.4; (2) "coordenação entre órgãos de governo" → art. 8º; (3) "tecnologias e padrões internacionais / guichê único" → art. 10.3 e 10.4; (4) "operador autorizado" → art. 7.7 (mínimo **3 de 7** benefícios).
-> **O erro clássico:** achar que o limite *de minimis* das remessas expressas (art. 7.8.2.d) isenta também tributos internos como IVA/ICMS/IBS (o texto exclui expressamente tributos internos compatíveis com o art. III do GATT), ou exigir todos os 7 benefícios para o operador autorizado (basta pelo menos **3**).
-
-> [!info]- Ponte
-> - [[P2 - Legislação Aduaneira#Conferência aduaneira: finalidade, canais, locais e verificação (RA, arts. 564 a 569)]]: parametrização (canais verde/amarelo/vermelho/cinza) como expressão da gestão de risco do art. 7.4.
-> - [[P2 - Legislação Aduaneira#Tráfego postal e remessas internacionais (RA, art. 668)]]: o tratamento das remessas expressas/internacionais no Brasil.
-
-### AFC: cooperação de fronteira, guichê único, proibição de PSI/despachante obrigatório, regimes aduaneiros, trânsito e cooperação aduaneira (arts. 8º a 12)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Art. 8º — Cooperação entre órgãos de fronteira (p. 78):** (1) **interna** (autoridades/órgãos do próprio país cooperam e coordenam controles); (2) **externa** (com países de fronteira comum: alinhamento de dias úteis/horários, procedimentos, instalações comuns, controles conjuntos e ponto único de controle).
-- **Art. 9º — Circulação sob controle aduaneiro (p. 79):** permitir circulação de bens destinados à importação de uma unidade aduaneira de entrada para outra no território para liberação/despacho.
-- **Art. 10 — Formalidades de importação, exportação e trânsito (p. 79–83):**
-  - **Simplificação e cópias (10.1–10.2):** revisar formalidades para reduzir tempo/custo; aceitar cópias (inclusive se outro órgão nacional já tem o original); <mark>vedado exigir original ou cópia de declarações de exportação</mark> apresentadas à aduana do país exportador como requisito para importação (10.2.3).
-  - **Normas internacionais e Guichê Único (10.3–10.4):** usar normas internacionais; buscar estabelecer **Guichê Único** (ponto único de entrada de documentos — o já entregue ao guichê único não deve ser pedido de novo por órgão participante, salvo exceções urgentes/limitadas públicas).
-  - **Proibição de PSI para classificação e valoração (10.5):** <mark>Membros NÃO exigirão inspeção pré-embarque em relação à classificação tarifária e valoração aduaneira</mark> (incentivados a não criar novas exigências de outros tipos de PSI).
-    - **Ressalva de rodapé (p. 129):** o art. 10.5 refere-se às inspeções abrangidas pelo Acordo PSI e **não impede inspeções pré-embarque para fins sanitários e fitossanitários (SPS)**.
-  - **Uso de despachantes aduaneiros (10.6):** a partir da entrada em vigor do AFC, <mark>vedado introduzir o uso obrigatório de despachantes aduaneiros</mark> (quem já exige pode manter, com notificação e regras transparentes/objetivas de licenciamento).
-  - **Uniformidade, bens rejeitados e regimes especiais (10.7–10.9):** procedimentos uniformes no território (admitida diferenciação por risco, tipo de bem, modal, isenção ou SPS); **bens rejeitados** por SPS/TBT podem ser reembarcados/devolvidos ao exportador ou terceiro indicado; previsão de **admissão temporária**, **aperfeiçoamento ativo** (entrada desonerada p/ industrialização/processamento/reparo e posterior exportação) e **aperfeiçoamento passivo** (exportação temporária p/ industrialização/reparo e reimportação desonerada).
-- **Art. 11 — Liberdade de trânsito (p. 83–85):** sem encargos exceto taxas de transporte ou proporcionais às despesas administrativas/custo do serviço; proibidas restrições voluntárias; tratamento não menos favorável; infraestrutura separada incentivada; <mark>vedado aplicar regulamentos técnicos ou avaliação de conformidade do Acordo TBT a bens em trânsito</mark> (11.8); processamento antecipado; garantias globais/renováveis; **comboios aduaneiros ou acompanhamento fiscal** só em **riscos elevados** ou quando garantia não assegurar cumprimento (11.15); incentivo a nomear **coordenador nacional de trânsito** (11.17).
-- **Art. 12 — Cooperação aduaneira / troca de informações (p. 85–89):** troca a pedido escrito em casos concretos com **dúvida razoável** sobre veracidade/exatidão de declaração, **após verificação prévia** pelo solicitante; estrito **sigilo** (mesmo nível do solicitado; uso exclusivo para a finalidade declarada; sem autorização escrita não se divulga nem se usa em processo criminal/judicial se exigido compromisso); resposta na medida do possível em <mark>90 dias</mark> (12.6.1, e), abrangendo declaração + fatura comercial, romaneio, certificado de origem e conhecimento de carga. Possibilidade de adiamento/recusa (12.7), reciprocidade (12.8) e limitações (não obriga iniciar investigações, traduzir, mudar formato ou período de guarda, 12.10); violação de sigilo permite suspender cooperação (12.11).
-
-> [!tip]- Lupa: as 4 proibições literais dos arts. 10 e 11 do AFC
-> **A ideia em uma frase:** o AFC não é só "boas intenções" — nos arts. 10 e 11 há **4 proibições duras** que caem como pegadinha literal.
-> **O passo a passo:** (1) **Não exigir declaração de exportação** entregue ao país exportador como requisito para importar (10.2.3); (2) **Não exigir PSI para classificação tarifária e valoração aduaneira** (10.5.1 — note que o Acordo PSI de 1994 permitia, mas o AFC de 2017 baniu essas duas finalidades!); (3) **Não introduzir obrigatoriedade nova de despachante aduaneiro** (10.6.1 — cláusula de *standstill*); (4) **Não aplicar regulamentos técnicos nem avaliação de conformidade do TBT a bens em trânsito** (11.8).
-> **O erro clássico:** dizer que o AFC **extinguiu** o uso obrigatório de despachantes aduaneiros em todos os países (ele proíbe **introduzir** nova obrigatoriedade), ou dizer que o AFC baniu **toda** inspeção pré-embarque (baniu para **classificação tarifária e valoração aduaneira**).
-
-> [!info]- Ponte
-> - [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]]: o Portal Único Siscomex como concretização do Guichê Único (art. 10.4).
-> - [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]]: contraste direto entre o PSI (1994) e a vedação do art. 10.5 do AFC.
-
-### AFC: Seção II — Tratamento Especial e Diferenciado (Categorias A, B e C, alerta antecipado, Grupo de Peritos e carência no OSC) (arts. 13 a 22)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Princípio (art. 13, p. 89):** a implementação da Seção I (arts. 1º–12) por **PEDs** e **PMDRs** vincula-se à sua **capacidade de implementação** — enquanto faltar capacidade, a implementação não será exigida. Cada PED e PMDR **autodesigna individualmente** suas disciplinas nas **3 Categorias** (art. 14, p. 90):
-
-| Categoria / Mecanismo | Regra geral | PED (País em Desenvolvimento) | PMDR (Menor Desenv. Relativo) |
-| --- | --- | --- | --- |
-| **Categoria A** (art. 14–15) | Implementação imediata (sem transição) | Na **entrada em vigor** do AFC | Em até **1 ano** após a entrada em vigor |
-| **Categoria B** (art. 14, 16) | Após **período de transição** (sem assistência externa) | Notifica lista/datas indicativas na vigência; datas definitivas em **1 ano** | Notifica lista em **1 ano**; confirma/datas definitivas em **+2 anos** |
-| **Categoria C** (art. 14, 16) | Após transição **+ assistência e capacitação** | Notifica lista/necessidades na vigência; arranjos em **1 ano**; datas definitivas em **+18 meses** | Lista em **1 ano**; necessidades em **+1 ano**; arranjos/indicativas em **+2 anos**; definitivas em **+18 meses** |
-| **Alerta antecipado** (art. 17.1) | Aviso ao Comitê antes do vencimento da data definitiva | Até <mark>120 dias</mark> antes | Até <mark>90 dias</mark> antes |
-| **Prorrogação automática** (art. 17.2) | Direito sem ação suplementar do Comitê | Até <mark>18 meses</mark> | Até <mark>3 anos</mark> |
-| **Carência no OSC** (art. 20) | Inaplicabilidade dos arts. XXII/XXIII GATT e ESC | Cat. A: <mark>2 anos</mark> da vigência | Cat. A: <mark>6 anos</mark> da vigência; Cat. B ou C: <mark>8 anos</mark> da implementação |
-
-- **Incapacidade persistente na Categoria C e Grupo de Peritos (art. 18, p. 94–95):** se o PED/PMDR continuar sem capacidade para Cat. C, notifica o Comitê → Comitê cria **Grupo de Peritos** em até **60 dias** (**5 indivíduos independentes** equilibrados entre PEDs e desenvolvidos; ao menos 1 de PMDR se o caso envolver PMDR; se não houver consenso em 20 dias, o Diretor-Geral decide) → recomendação em **120 dias**. Durante o rito, o ESC fica suspenso (para PED: até a 1ª reunião do Comitê após a recomendação; para PMDR: até decisão do Comitê ou **24 meses**, o que ocorrer primeiro).
-- **Transferência entre Categorias B e C (art. 19, p. 95–96):** permitida por notificação ao Comitê (de B → C exige informar assistência necessária; para PMDR, nova data > **4 anos** após a data original de B exige aprovação do Comitê).
-- **Assistência e relatórios de doadores (arts. 21 e 22, p. 97–99):** doadores facilitam assistência/capacitação em termos acordados (Comitê realiza ≥ **1 sessão específica/ano**); doadores reportam **anualmente** montantes desembolsados nos últimos 12 meses e empenhados para os próximos 12 meses.
-
-> [!info]- Ponte
-> - [[#Acordo TBT: centros de informação, assistência técnica, tratamento especial (PED), Comitê TBT, controvérsias e reservas (arts. 10 a 15 e Anexo 2)]]: enquanto o TBT prevê exceções pontuais pelo Comitê (art. 12.8), o AFC inovou com autodesignação em Categorias A/B/C e carência no OSC.
-
-### AFC: Seção III — Comitê de Facilitação, Comitê Nacional, disposições finais, OSC e reservas (arts. 23 e 24)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Comitê de Facilitação do Comércio (art. 23.1, p. 99–100):** aberto a todos os Membros, elege presidente, reúne-se ao menos <mark>1× ao ano</mark>; articulação estreita com a **OMA** e outras organizações; examina funcionamento e implementação <mark>4 anos após a entrada em vigor</mark> e periodicamente a partir de então (23.1.6).
-- **Comitê Nacional de Facilitação do Comércio (art. 23.2, p. 100):** cada Membro **estabelecerá e/ou manterá** um Comitê Nacional (ou designará mecanismo existente) para coordenação nacional e implementação do AFC.
-- **Disposições finais (art. 24, p. 100–101):** todas as disposições são **vinculantes** para todos os Membros (24.2); abordagens regionais em uniões aduaneiras admitidas (24.5); **não limita** o GATT 1994 nem menoscaba TBT ou SPS (24.6); exceções/isenções do GATT aplicam-se (24.7); consultas e controvérsias sob arts. XXII/XXIII do GATT e ESC, salvo regra expressa em contrário (como o art. 20) (24.8); <mark>vedadas reservas sem consentimento dos demais Membros</mark> (24.9); anexos das Categorias A, B e C são parte integrante do Acordo (24.10–24.11).
-
-> [!info]- Ponte
-> - [[#Acordo sobre Procedimentos para o Licenciamento de Importações: licenciamento automático × não automático, Comitê, notificações e exame (arts. 2º a 8º)]]: comparação dos prazos de revisão dos 4 acordos — TBT (anual + 3 anos), PSI (3 anos, Conferência Ministerial), Licenciamento (2 anos) e AFC (4 anos + periodicamente).
-
-## Logística internacional
-- [ ] status [dom:: 0] [peso:: 2]
-- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–C): [[12 - Logística Internacional, Supply Chain e Multimodalidade]]
-
-> [!info] Fonte e data do texto
-> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 14 (Estratégia, PDF de 141 págs: `inbox/RFB/Comercio-Internacional/14. Logística Internacional. Integra.pdf`). **Lotes A–C (06/12/2026):** logística integrada, SCM, tipos de carga, 5 modais, custos logísticos, multimodalidade (`Lei 9.611/1998` pelo Planalto), operadores logísticos e 81 questões comentadas (seções 14.8–14.10 + Q44 FGV 2023).
-> **Texto literal conferido:** `Lei 9.611/1998` (`.vault-meta/leis/Lei 9.611-1998.html`, Planalto). `Lei 12.305/2010` (art. 3º, XII) conferida no Planalto em 13/12/2026.
-
-> [!example]- Cobrado em prova
-> - **FGV 2023, RFB (Q44):** **transporte multimodal** = ≥ 2 meios distintos de transporte, podendo atribuir ao **OTM** responsabilidade por **unitização/desunitização E consolidação/desconsolidação** da carga (certa, C — `Lei 9.611/1998`, arts. 2º e 3º; distratores: excluir um dos dois pares, admitir "qualquer modalidade" ou limitar a responsabilidade do OTM à entrega a cada transportador) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q44]], lupa em [[#Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)]].
-> - **FGV em Logística e SCM (15 questões no PDF 14 — 2 na teoria + 13 na seção 14.8):**
->   - **Atividades primárias × apoio (Ballou):** FUNSAÚDE-CE 2021 (transporte e manutenção de estoques são primárias; processamento de pedidos NÃO é apoio; armazenagem e informações não apoiam a mesma primária: A, p. 8–9); SUDENE 2013 (3 primárias = processamento de pedidos, transporte e manutenção de estoques: E, p. 92); ALE-RO 2018 (visão ampliada com padrões de serviço e fluxo de informações, excluindo armazenagem/compras/embalagem: C, p. 86–87) → [[#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]].
->   - **Conceito, ciclos e estratégia:** ALE-RO 2018 (logística planeja/implementa/controla fluxo e estocagem; desenvolvimento/transformação ficam fora; logística integrada une 3 fluxos — suprimentos, informações e capital: B, p. 85–86); CODEBA 2015 (**3 ciclos de Moura**: aprovisionamento, apoio à produção e distribuição física: D, p. 93–94); PRODEPA 2014 (análise logística tem caráter **estratégico**, não mero suporte tático: C, p. 94–95); DPE-RJ 2018 (ambiente **estável e previsível** → baixos estoques e redução de custos de produção: A, p. 64); ALE-RO 2018 (**TGE** de 12 → 24 com vendas constantes = reduzir estoque médio à **metade**: B, p. 88); COMPESA 2014 (SCM satisfaz cliente no **curto**, médio e longo prazos, reduz custos financeiros/capital de giro e **minimiza** desperdício: C, p. 96–97); Paulínia 2016 e SUDENE 2013 (benefícios da gestão de materiais e coordenação com fornecedores/clientes); INEA 2013 (gestão de contratos: garantia, qualidade, informação e redução de custos: D, p. 97–98) → [[#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]], [[#Supply Chain Management (SCM): visão integrada, objetivos e cadeias direta, reversa e de ciclo fechado]].
->   - **Logística reversa, modais e operadores:** IBGE 2017 (logística reversa prevê retorno dos produtos à cadeia produtiva, não torna necessariamente mais caro nem se limita a reuso: A, p. 89–90); FUNSAÚDE-CE 2021 (grande volume + sem urgência + baixo custo = **aquaviário**: A, p. 35) e FGV (vantagem do **rodoviário** = agilidade na entrega: C, p. 31–32); IBGE 2017 (**operadores logísticos** oferecem serviços **sob medida** com análise e planejamento: C, p. 60) → [[#Sistema de transporte internacional: frota própria × terceirizada e os 5 modais básicos (rodoviário, ferroviário, aquaviário, aéreo e dutoviário)]], [[#Operadores logísticos internacionais, manufatura ágil e empresas estendidas]].
-> - **Outras bancas (68 questões na 14.8–14.10 + teoria):** CESGRANRIO 2018 Petrobras e FEPESE 2017 UFS (intermodal = integração física/documentos por modal × multimodal = **contrato único**, p. 38–39 e 49); CESPE FUB 2013 (**cabotagem** = portos nacionais × longo curso = internacional, p. 43); CESPE EBSERH 2018 (infraestrutura da malha **é relevante** porque determina custos, p. 46); QUADRIX 2018 (ferroviário = baixa flexibilidade; hidroviário = baixo custo de implantação; dutoviário = baixa flexibilidade, competitivo para fluidos); AOCP IBGE 2019 (4 áreas-problema de Ballou; *trade-off* logístico; *sourcing*; SCM); NEC UFMA 2019 (*cross-docking* = sem estocagem); VUNESP 2014/2018 (4 estágios da cadeia; efeito chicote; Lei 12.305/2010, art. 3º, XII) → [[#Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)]].
->
-> ⚠️ **Falhas e lapsos do PDF 14 (corrigidos aqui):**
-> - **VUNESP 2018 TJ-SP (`219765094`, p. 22–23):** gabarito oficial é **A (logística reversa)**, mas o comentário trocou as letras (chamou A de "incorreta" e C de "correta — logística reversa").
-> - **FUNDEP 2018 Pref. Lagoa Santa (`354158413`, p. 62):** cabeçalho marca `Gabarito: D)`, porém o próprio comentário aponta **C (característica do veículo)** como a exceção correta e D como incorreta.
-> - **Sigla tributária (p. 46):** o PDF escreveu "Imposto de Importação (IPI)"; o correto é **II** (Imposto de Importação) e **IPI** (Imposto sobre Produtos Industrializados).
-
-### Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Conceito e cadeia de valor (PDF 14, p. 3–4 e 15):** visão sistêmica de toda a cadeia (suprimento físico + distribuição física + fluxo de informações) para otimizar custos, prazos, qualidade e **nível de serviço** ao cliente. Para **Martin Christopher**, gestão estratégica de aquisição, movimentação e armazenagem (e fluxos de informação) para maximizar rentabilidade via execução de pedidos; para **Chiavenato**, fluxo ininterrupto na *value chain* (eliminar tudo o que não agrega valor); para **Ballou**, agrupar e administrar coletivamente as atividades ligadas ao fluxo de produtos/serviços.
-- **Classificação de Ronald Ballou — Atividades Primárias (3) × de Apoio (6) (p. 5–11):**
-
-| Atividade Primária (3) | Atividades de Apoio associadas (6) | Definição das atividades de apoio |
-| --- | --- | --- |
-| <mark>Processamento de Pedidos</mark> (gestão de compras) | **Obtenção** e **Armazenagem** | Obtenção = seleção das fontes e aquisição de suprimentos; <mark style="background:rgba(255,0,0,0.25)">Armazenagem = administração do</mark> espaço para manutenção de estoques |
-| <mark>Manutenção de Estoques</mark> (gestão de estoques) | **Manutenção de Informações** e **Programação do Produto** | Manutenção de Informações = base de dados que suporta o fluxo; Programação do Produto = volumes a produzir para atender à demanda |
-| <mark>Transporte</mark> (distribuição/CDs) | **Manuseio de Materiais** e **Embalagem de Proteção** | Manuseio = movimentação interna (associada à armazenagem); Embalagem = proteção dos bens ao longo do deslocamento |
-
-- **Sistema de logística integrada e 3 Dimensões Logísticas — Martins e Alt (p. 11–14):** o ciclo envolve 8 elementos (cliente → área comercial → fábrica → administração → mercado → fornecedor → transportadora → cliente novamente retroalimentando). As **3 dimensões logísticas** são:
-  1. **Dimensão de fluxo:** suprimentos, transformação, distribuição e serviço ao cliente (o percurso do produto/serviço).
-  2. **Dimensão de atividade:** processos operacional, administrativo, de gerenciamento e de engenharia.
-  3. **Dimensão de domínios:** gestão de fluxos, tomada de decisão, gestão de recursos e modelo organizacional.
-- **Conceitos recorrentes em questões FGV e multibancas (p. 62–97):**
-  - **3 ciclos do sistema logístico (Moura — FGV CODEBA 2015, p. 93–94):** (1) **ciclo de aprovisionamento** (abastecimento); (2) **ciclo de apoio à produção**; (3) **ciclo de distribuição física**.
-  - **4 áreas-problema do planejamento logístico (Ballou — AOCP IBGE 2019, p. 62–63):** níveis de serviço ao cliente, localização das instalações, decisões sobre estoques e decisões sobre transportes.
-  - **3 fluxos da logística integrada (FGV ALE-RO 2018, p. 86):** integração de **suprimentos, informações e capital** (desenvolvimento e transformação de produtos não integram a logística).
-  - **Taxa de Giro do Estoque (TGE — FGV ALE-RO 2018, p. 88):** `TGE = Consumido no período ÷ Estoque médio` (com vendas constantes, dobrar a TGE exige **reduzir à metade** o estoque médio).
-  - ***Trade-off* logístico (AOCP 2019, p. 63–64):** princípio das compensações (aceitar perda localizada num componente para otimizar o sistema como um todo). ***Cross-docking* (p. 71):** operação de depósito sem estocagem (recebe e redistribui imediatamente). **Efeito chicote (p. 138):** falta de integração na cadeia provoca amplificação das oscilações de estoque entre elos.
-
-> [!tip]- Lupa: pegadinhas da FGV nas atividades de Ballou (FUNSAÚDE-CE 2021)
-> **A ideia em uma frase:** só há **3 atividades primárias** (T-M-P: **Transporte**, **Manutenção de Estoques**, **Processamento de Pedidos**); todo o resto (**armazenagem**, obtenção, informação, programação, manuseio, embalagem) é **de apoio**.
-> **O passo a passo:** (1) Na hora da prova, separe **Manutenção de Estoques** (primária) de **Armazenagem** (apoio — administração do espaço físico); (2) Separe **Processamento de Pedidos** (primária) de **Obtenção** (apoio); (3) Memorize os 3 pares do quadro de Ballou — na FGV/FUNSAÚDE 2021, a banca tentou jogar *Processamento de Pedidos* para apoio e juntar *Armazenagem* + *Manutenção de Informações* na mesma atividade primária (errado: Armazenagem apoia Processamento de Pedido e Manutenção de Informações apoia Manutenção de Estoque).
-> **O erro clássico:** achar que **Armazenagem** é atividade primária (primária é **Manutenção de Estoques**; armazenagem é de apoio).
-
-### Supply Chain Management (SCM): visão integrada, objetivos e cadeias direta, reversa e de ciclo fechado
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Conceito de SCM (p. 14–17):** integração dos processos de negócio desde os **fornecedores originais até o usuário final** (rede de organizações dispersas geograficamente, substituindo a verticalização e a visão linear/conflitante onde cada elo só olha o parceiro imediato). Corresponde à **4ª fase** da evolução da logística segundo **Novaes (2015)**: integração plena, estratégica e flexível com ênfase absoluta na satisfação do consumidor final.
-- **Objetivos do SCM (p. 16–18):**
-  - **5 objetivos específicos:** (1) formação de **parcerias**; (2) **compartilhamento de riscos**; (3) **distribuição dos resultados** (ganhos da racionalização); (4) **tráfego irrestrito de informações**; (5) **eliminação de diferenças** (evitar que um elo acumule perdas).
-  - **Objetivos gerais:** reduzir custos de fornecimento e tempo total, aumentar eficiência/produção, elevar margens e retorno sobre investimento (ROI) atendendo ao cliente final.
-- **Três modelos de cadeia de suprimentos (p. 4 e 19–23):**
-  - **Cadeia direta (*a jusante*):** fluxo do fornecedor/produtor até o cliente final.
-  - **Cadeia reversa / logística reversa (*a montante*):** fluxo contrário, do cliente de volta ao produtor/ponto adequado (reciclagem, descarte ambientalmente adequado, remanufatura, devoluções, *recalls*, consignação). Segundo **Leite (2009)**, divide-se em duas categorias: <mark>pós-venda</mark> e <mark>pós-consumo</mark> (motivações: consciência ecológica + diferenciação estratégica/redução de custos — **não** o aumento do tempo de vida útil do produto).
-  - **Cadeia de ciclo fechado (*closed-loop supply chain* / economia circular):** integra continuamente logística direta e reversa num *loop* sem início nem fim (produto consumido retorna como resíduo/componente e volta ao processo produtivo).
-
-> [!quote]- Texto literal: Lei 12.305/2010 (PNRS), art. 3º, XII (Planalto, conferido em 13/12/2026)
-> **Art. 3º** Para os efeitos desta Lei, entende-se por: (...) **XII - logística reversa:** instrumento de desenvolvimento econômico e social caracterizado por um conjunto de ações, procedimentos e meios destinados a viabilizar a coleta e a restituição dos resíduos sólidos ao setor empresarial, para reaproveitamento, em seu ciclo ou em outros ciclos produtivos, ou outra destinação final ambientalmente adequada;
-
-> [!info]- Ponte
-> - [[#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]: a espinha dorsal das atividades que o SCM integra entre empresas distintas.
-
-### Tipos de carga no transporte nacional e internacional (e ponte com Incoterms)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Classificação genérica de cargas (p. 27):** (1) **carga geral** (deve ser consolidada para materiais com peso individual de até **4 toneladas**); (2) **carga a granel líquida e sólida** (sem embalagem, em grandes quantidades); (3) **carga semi-especial** (dimensões/peso exigem licença especial, mas com tráfego permitido em qualquer estrada); (4) **carga especial** (exige estudo de rota: largura e capacidade de avenidas, pontes e viadutos); (5) **carga perigosa** (~3 mil itens codificados em <mark>9 classes</mark>).
-- **Classificação específica do comércio internacional (p. 27–29):**
-  - **Frigoríficas:** subdividem-se em **perecíveis** (frutas/legumes — refrigeração que reduz temperatura **sem formar gelo**) e **congeladas** (carnes e industrializados — já resfriados antes, equipamento mantém o congelamento).
-  - **A granel (sem embalagem):** subdividem-se em **sólidas** (grãos) e **líquidas** (leite, sucos, água potável — exige controle de temperatura, mas não é carga perigosa). ⚠️ **Pegadinha (p. 28–29):** nessa classificação de cargas a granel, divide-se em **sólidas e líquidas** — **não** em "gasosas".
-  - **Vivas:** animais sob fiscalização rigorosa (segurança, sem sofrimento, baixas perdas).
-  - **Indivisíveis, excepcionais e de grande porte:** máquinas, vagões — dividem-se em **especiais** (estudo de rota) e **semi-especiais** (licença com trânsito livre).
-  - **Secas:** industrializados não perecíveis (sem cuidados térmicos especiais; qualquer clima/temperatura).
-  - **Perigosas:** oferecem risco à saúde, ambiente ou segurança (explosivos, gases inflamáveis/tóxicos etc.).
-- **Conexão com Incoterms 2020 (p. 23–26):** regulam apenas a alocação de riscos, custos e obrigações entre **comprador e vendedor** (podem ser usados também no mercado interno; não alteram contratos de transporte, seguro ou carta de crédito). Na prática brasileira (Siscomex): **DDP** não pode ser usado na importação brasileira (vendedor estrangeiro não pode desembaraçar entrada no Brasil → usar DAP/DPU); no **EXW** de exportação brasileira, subentende-se que o vendedor providencia o desembaraço de saída. Os 11 Incoterms detalhados ficam em [[#Termos comerciais internacionais (Incoterms)]].
-
-> [!info]- Ponte
-> - [[#Termos comerciais internacionais (Incoterms)]]: estudo completo dos 11 Incoterms 2020 (Ficha 06).
-
-### Sistema de transporte internacional: frota própria × terceirizada e os 5 modais básicos (rodoviário, ferroviário, aquaviário, aéreo e dutoviário)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Frota própria × terceirizada e os 3 pilares críticos (PDF 14, p. 29–30):** no transporte internacional, o uso de **frota própria** é quase sempre inviável (complexidade, custos de aquisição/manutenção, roteirização). O gestor de transportes busca equilibrar **3 pilares competitivos**: (1) **custos** (frete + adicionais), (2) **prazos** (críticos para perecíveis/fármacos/periódicos) e (3) **qualidade** (embalagem protegendo contra avarias em carga/descarga, transbordos e balanço marítimo). A função transporte pode representar até **dois terços** dos custos operacionais logísticos (p. 41).
-- **Os 5 modais básicos de transporte (p. 31–43):**
-
-| Modal | Flexibilidade | Custos | Velocidade / Prazo | Carga típica e observações |
-| --- | --- | --- | --- | --- |
-| **Rodoviário** | <mark>Mais flexível</mark> (*door-to-door* / porta a porta) | Operacional/frete **elevado** (pouca carga por veículo, pedágio, combustível, roubo) | **Ágil** em trajetos curtos (FGV) | Volumes menores, entregas fracionadas e prazos curtos; dependente da malha viária |
-| **Ferroviário** | <mark>Baixa</mark> (preso a trilhos e estações) | Implantação **alta**, operacional **reduzido** (muitos vagões por composição) | Velocidade homogênea e **mais baixa** | Grandes volumes e grande peso com prazos dilatados |
-| **Aquaviário** (marítimo, fluvial e lacustre) | Limitada a portos/vias naturais perenes; dependente de **clima** | Implantação **baixa** (via natural) e **<mark style="background:rgba(255,0,0,0.25)">menor custo unitário</mark>** (FGV FUNSAÚDE 2021) | **Muito lento** (tempo secundário) | Grandes volumes e longas distâncias (mais usado no comércio internacional). **Marítimo:** <mark>cabotagem</mark> (portos nacionais) × <mark>longo curso</mark> (internacional: importação/exportação) |
-| **Aéreo** | Dependente de aeroportos; vence **difícil acesso terrestre** | <mark>Mais caro</mark> | <mark>Maior agilidade</mark> | Pequeno volume/peso, **alto valor** (cargas nobres) e **urgência**; seguro contra perdas/danos |
-| **Dutoviário** | **Baixíssima** (dutos fixos) | Investimento inicial e custo de capital **altos**; operação simples e **baixo custo operacional** | Contínuo | Apenas **materiais específicos / fluidos** (petróleo, derivados, gás) |
-
-### Custos logísticos: aquisição, estoque (armazenagem e pedido), embalagem, transporte, tributação, tecnologia e pessoas
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Os 7 subgrupos do custo logístico total (p. 43–47):**
-  1. **Aquisição:** compra de matérias-primas e insumos.
-  2. **Estoque** — divide-se tradicionalmente em dois componentes:
-     - **Custos de armazenagem (*carrying costs* / carregamento):** proporcionais à quantidade e ao tempo em estoque; têm **parte fixa** (estrutura de galpões/equipamentos, independe do volume) e **parte variável** (depende do volume armazenado). Agrupam-se em 4 grupos: **capital** (juros e depreciação), **pessoal**, **edificação** (aluguel, impostos, luz, conservação) e **manutenção** (deterioração, obsolescência, equipamento).
-     - **Custos de pedido:** ligados à transação de compra (**mão de obra**, **material** de confecção e **custos indiretos**). Quanto **maior** o pedido, mais o custo unitário é **diluído**.
-  3. **Embalagem:** proteger o produto conforme o modal ao menor custo possível (equilíbrio proteção × custo; engenharia de embalagem atua junto à de produto — às vezes compensa alterar o produto a fazer embalagem cara).
-  4. **Transporte:** combustível, pedágio, manutenção, terceiros e, no internacional, **fretes e seguros** (variam por distância, carga, veículo e rota). **Distribuição física (Marco Aurélio Dias, p. 46):** uso de canais existentes e facilidades operacionais para maximizar a lucratividade equilibrando atendimento ao cliente e custo incorrido.
-  5. **Tributação:** impacto direto de tributos como **II**, **IPI** e **ICMS** (⚠️ lapso tipográfico no PDF, p. 46: escreveu "Imposto de Importação (IPI)").
-  6. **Investimento em novas tecnologias:** pesquisa e emprego de tecnologia na gestão logística (menos visível, mas gera ganhos no médio/longo prazo).
-  7. **Pessoas:** salários, encargos, férias, afastamentos e benefícios.
-- ⚠️ **Pegadinha de classificação (p. 47):** em questão inédita sobre os 7 subgrupos, o PDF excluiu **"custo financeiro"** da lista de custos logísticos principais (apesar de juros constarem como item de custo de capital dentro da armazenagem).
-
-> [!info]- Ponte
-> - [[#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]: a integração das atividades que gera e otimiza o custo logístico total.
-
-### Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)
+> - **FGV 2023, RFB (Q50):** na entrega de moeda específica de um país como pagamento de importação ou exportação (negócio jurídico bilateral no mercado internacional), ocorre operação de câmbio sujeita à incidência de **IOF** (certa, A — I, apenas; IPI e ICMS incidem sobre produto/mercadoria, não sobre a moeda usada no pagamento) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q50]], [[#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]].
+> - **Funcionamento e taxas (`9.1.1` + `9.2.1` — 13 questões: 2 CEBRASPE, 11 Adaptadas):** exportadores integram o grupo **vendedor** de divisas e importadores o grupo **comprador** (TRF 2005); Brasil adota **flutuação suja** (*dirty floating*), não câmbio fixo nem taxa comercial determinada pelo BACEN (CODESP 2011; CEBRASPE 2011); desvalorização cambial estimula **exportações** (não importações — TRF 2005); operação **pronta** = liquidação em **até 2 dias úteis** (não D+3 — CODESP 2011; CEBRASPE 2011); taxa de câmbio é definida na **contratação**, tanto em operações prontas quanto futuras (ACE 1997); prazo máximo na exportação = **1.500 dias**, não 360 (CODESP 2011, `só pelo PDF`); **repasse** = BACEN compra divisas dos bancos; **taxas cruzadas** = comparação de duas moedas; **taxa estável** = taxa fixa com variação em pequenos limites; **taxas livres** admitem intervenção governamental contra oscilações exageradas; ***crawling peg*** = taxas flexíveis com reajustes periódicos em pequenos intervalos (AFTN 1998) → [[#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]].
+> - **Mercado cambial brasileiro (`9.3.1` — 6 questões: 2 CEBRASPE, 4 Adaptadas):** exportações **não** precisam obrigatoriamente estar vinculadas a contrato de câmbio — o exportador pode manter **100%** (não 30%) dos recursos no exterior (CEBRASPE 2011; CODESP 2011); Banco do Brasil **não** é o único autorizado (CEBRASPE 2011), mas a intervenção de instituição autorizada pelo BACEN é **obrigatória** (não facultativa — TRF 2005); **Ptax não é obrigatória** (taxa é livremente pactuada — CODESP 2011); no contrato de câmbio, o **prazo de liquidação PODE ser alterado** (são inalteráveis comprador, vendedor, valor em ME, valor em MN, código da ME e taxa — CODESP 2011) → [[#Mercado cambial brasileiro: CMN/BACEN, instituições autorizadas, contrato de câmbio e hipóteses sem contrato]].
+> - **Tipos de mercado (`9.4.1` — 7 questões Adaptadas):** bancos não são obrigados a vender espécie sem limite (no PDF, espécie só até R$ 10.000,00 — CODESP 2011); **prêmio ou bonificação** só cabe em operações **futuras**, não prontas (CODESP 2011); no mercado a termo/futuro (> 2 dias úteis), a taxa **não coincide necessariamente** com a taxa atual (AFTN 1998); **paralelo** = agentes não autorizados; **primário** = bancos × clientes não bancários; **à vista** = operações prontas ≤ 2 dias úteis; **manual** = moeda em espécie ou *traveller checks* (AFTN 1998) → [[#Tipos de mercado de câmbio: sacado × manual, paralelo, primário × interbancário e à vista × futuro (a termo)]].
+> - **Operações cambiais (`9.5.1` — 9 questões: 1 ESAF 2005 TRT-7, 8 Adaptadas de AFRF/TRF/ACE):** campeã de cobrança é separar **arbitragem** (remessa de moedas entre praças para lucrar com diferença temporária de taxas/preços — AFRF 2003 ×2, TRF 2005, ACE 2002, ACE 1997) de **swap** (dois contratos simultâneos — usualmente pronto + futuro — para **hedge cambial** contra oscilações e financiamento de exportações, não *spread* bancário nem regularização de créditos não remetidos — ESAF 2005, TRF 2005, AFRF 2002.2 ×2) → [[#Operações cambiais: arbitragem (direta × indireta) e swap cambial (hedge, depósito, investimento e exportação)]].
+
+### Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Seleção da modalidade (p. 48):** depende da diferença de preço origem × destino e do custo de transporte (características da **carga** + características do **modal**, incluindo infraestrutura, tempo, manuseio e roteirização — infraestrutura **não** é irrelevante, pois determina o custo, CESPE EBSERH 2018).
-- **Intermodalidade × Multimodalidade (p. 38–39 e 48–50):** ambas conjugam **2 ou mais modais** da origem ao destino, mas diferem em contrato e responsabilidade:
+- **Operação cambial e incidência de IOF (**Q50 FGV 2023**):** o pagamento internacional entre moedas distintas realiza-se mediante operação cambial, formalizada por **contrato de câmbio** (compra e venda de moeda estrangeira — p. 3). A entrega de moeda nacional ou estrangeira (ou documento representativo) em troca de outra moeda é o <mark>fato gerador do IOF-Câmbio</mark>, devido no ato da **liquidação** (`RIOF`, art. 11) — **não** incidem IPI nem ICMS sobre a entrega de moeda para pagar importação ou exportação (`FGV 2023, RFB Q50`).
+- **Agentes do mercado de câmbio (p. 3–4):**
+  - **Grupo vendedor (oferta divisas):** **exportadores** de bens/serviços (recebem ME e vendem por reais), tomadores de empréstimos no exterior, investidores, turistas e especuladores.
+  - **Grupo comprador (demanda divisas):** **importadores** de bens/serviços (precisam de ME para pagar o exterior), devedores de empréstimos, investidores, turistas e especuladores. *(Investidores, turistas e especuladores atuam nos dois grupos conforme o momento.)*
+  - **Intermediários e controle:** bancos comerciais, bancos múltiplos, corretoras de câmbio etc., autorizados e controlados pelo **Banco Central (BACEN)**.
+- **Cotação do incerto × cotação do certo (p. 5–6, 30):**
+  - **Cotação do incerto (adotada no Brasil):** expressa 1 unidade de moeda estrangeira em termos de moeda nacional (`US$ 1,00 = R$ 5,00`). Nela, <mark>alta da taxa de câmbio = desvalorização do real</mark> (`US$ 1 = R$ 5 → R$ 6`) → exportações ficam **mais baratas em dólares** (mais competitivas, corrigindo déficits da balança comercial); queda da taxa = valorização do real → importações ficam mais baratas.
+  - **Cotação do certo:** expressa 1 unidade de moeda nacional em termos de moeda estrangeira (`R$ 1,00 = US$ 0,20`).
+- **6 classificações das taxas de câmbio (p. 6–8):**
 
-| Critério | Transporte Intermodal | Transporte Multimodal (`Lei 9.611/1998`) |
-| --- | --- | --- |
-| **Integração** | Apenas **física e operacional** | Física, operacional, **documental e de responsabilidade** |
-| **Contrato / documento** | <mark style="background:rgba(255,0,0,0.25)">Documento individual emitido para</mark> **cada modal** | <mark>Um único contrato</mark> — **CTMC** (Conhecimento de Transporte Multimodal de Cargas, arts. 7º e 8º; negociável ou não negociável, a critério do expedidor) |
-| **Responsabilidade** | **Dividida** entre cada transportador | <mark>Responsabilidade única</mark> do **OTM** (da origem ao destino, por meios próprios ou de terceiros) |
+| Critério | Tipos | Conceito e pegadinhas |
+|---|---|---|
+| **I. Grau de variação** | **Fixa**, **Estável**, **Flexível** (*crawling peg*), **Flutuante** | **Fixa:** invariável por ato/intervenção do governo (se a taxa sobe/real desvaloriza, o governo **vende** dólares para derrubar a taxa). **Estável:** espécie de fixa que varia dentro de pequenos limites (banda). **Flexível (*crawling peg*):** reajustada periodicamente pelo governo em pequenos intervalos (é variável). **Flutuante:** oferta e procura (variável). **Brasil = flutuação suja (*dirty floating*)**: flutuante com intervenção do BACEN contra oscilações desordenadas. |
+| **II. Agentes negociadores** | **Primária** × **Interbancária** (secundária) | **Primária:** banco × clientes (PF/PJ). **Interbancária (secundária):** entre dois bancos. |
+| **III. Operação com o BACEN** | **Repasse** × **Cobertura** | **Repasse:** BACEN **compra** ME dos bancos. **Cobertura:** BACEN **vende** ME aos bancos. |
+| **IV. Determinação** | **Livre** × **Oficial** | **Livre:** definida pelo mercado (admite intervenção contra oscilações excessivas). **Oficial:** fixada pela autoridade monetária. |
+| **V. Prazo de liquidação** | **Pronta** × **Futura** | **Contratação** = fechamento do contrato (<mark>momento em que a taxa de câmbio é definida</mark>, tanto na pronta quanto na futura). **Liquidação** = entrega efetiva das moedas. **Pronta:** liquidação em **até 2 dias úteis** (≤ D+2). **Futura:** liquidação **após 2 dias úteis** (> D+2 — trava taxa para *hedge*). **Prazo máximo da futura: <mark>1.500 dias</mark>** da contratação, sem ressalva para a importação (`Res. BCB 277/2022`, art. 38, II). Na exportação liquidada após o embarque, também até **1.500 dias** entre o embarque e a liquidação (art. 38, § 4º). ⚠️ O PDF usa a `Circular 4.002/2020`, anterior, que não punha prazo na importação. |
+| **VI. Comparação indireta** | **Taxas cruzadas** (*cross rates*) | Resultam da comparação das cotações de duas moedas em uma terceira moeda (ex.: R$/US$ e €/US$ → R$/€). |
 
-- **Regras legais do Transporte Multimodal e do OTM (`Lei 9.611/1998`, Planalto):**
-  - **Nacional × Internacional (art. 2º, p. u.):** **nacional** = embarque e destino no território nacional; **internacional** = embarque **ou** destino fora do território nacional.
-  - **Serviços compreendidos (art. 3º):** além do transporte em si, compreende coleta, <mark>unitização e desunitização</mark>, movimentação, armazenagem, entrega ao destinatário e serviços correlatos contratados, inclusive <mark>consolidação e desconsolidação documental de cargas</mark>.
-  - **Quem é o OTM e habilitação (arts. 5º e 6º):** **pessoa jurídica** contratada como principal (pode ser **transportadora ou não transportadora**), dependente de **prévia habilitação e registro** (ANTT — Decretos 3.411/2000, 5.276/2004 e Res. ANTT 794/2004, p. 50).
-  - **Responsabilidade e direito de regresso (arts. 11 e 12):** com a emissão do CTMC, o OTM responde pela execução dos serviços (próprios ou de terceiros), por perda, dano/avaria (lavra-se **Termo de Avaria** com direito de vistoria) e atraso com prazo acordado; responde por empregados, prepostos e subcontratados como se fossem atos próprios, com **ação regressiva** contra terceiros.
-  - **5 excludentes de responsabilidade (art. 16):** (I) ato/fato do expedidor ou destinatário; (II) inadequação de embalagem imputável ao expedidor; (III) vício próprio ou oculto da carga; (IV) manuseio/embarque/estiva/descarga feitos diretamente pelo expedidor, destinatário, consignatário ou seus prepostos; (V) força maior ou caso fortuito — **mas** OTM e subcontratados respondem pela **agravação** das perdas/danos a que derem causa (p. u.).
-  - **Limites e solidariedade (art. 17):** perda/dano limitado ao **valor declarado no CTMC + frete + seguro** (atraso ou dano indireto limitado ao **equivalente ao frete**, § 2º). Se a perda/dano/atraso ocorrer em segmento claramente identificado, o operador desse segmento é **solidariamente responsável** com o OTM, cabendo regresso (§ 5º).
+> [!tip]- Lupa — Cotação do incerto, repasse × cobertura e contratação × liquidação
+> - **Ideia em uma frase:** no Brasil (cotação do incerto), **taxa maior = real mais fraco = exportador feliz**; e a taxa é sempre travada na **contratação**, nunca na liquidação.
+> - **Passo a passo nas 3 pegadinhas clássicas:**
+>   1. **Desvalorização cambial:** se o dólar vai de R$ 5 para R$ 6, um produto de R$ 2.000 cai de US$ 400 para US$ 333,33 → **aumenta exportações** (e encarece importações). Para conter a alta do dólar, o BACEN **vende** dólares.
+>   2. **Repasse × cobertura (olhando do lado do BACEN):** **RE**passe = BACEN **RE**cebe/compra moeda estrangeira; **CO**bertura = BACEN **CO**bre a falta / **vende** moeda estrangeira ao mercado.
+>   3. **Pronta × futura:** conta-se **2 dias úteis** da contratação — **≤ 2 dias úteis = pronta** (<mark style="background:rgba(255,0,0,0.25)">D+3 já é futura!</mark>); em ambas, a taxa é fixada na **contratação**, mas o **IOF-Câmbio** ocorre no ato da **liquidação** (`RIOF`, art. 11, parágrafo único).
+> - **Erro clássico:** achar que na operação futura a taxa só é definida na liquidação, ou confundir D+3 com operação pronta.
 
-> [!quote]- Texto literal: Lei 9.611/1998, arts. 2º, 3º e 5º (Planalto, `.vault-meta/leis/Lei 9.611-1998.html`)
-> Art. 2º Transporte Multimodal de Cargas é aquele que, regido por um único contrato, utiliza duas ou mais modalidades de transporte, desde a origem até o destino, e é executado sob a responsabilidade única de um Operador de Transporte Multimodal. Parágrafo único. O Transporte Multimodal de Cargas é: I - nacional, quando os pontos de embarque e de destino estiverem situados no território nacional; II - internacional, quando o ponto de embarque ou de destino estiver situado fora do território nacional.
-> Art. 3º O Transporte Multimodal de Cargas compreende, além do transporte em si, os serviços de coleta, unitização desunitização, movimentação, armazenagem e entrega de carga ao destinatário, bem como a realização dos serviços correlatos que forem contratados entre a origem e o destino, inclusive os de consolidação e desconsolidação documental de cargas.
-> Art. 5º O Operador de Transporte Multimodal é a pessoa jurídica contratada como principal para a realização do Transporte Multimodal de Cargas da origem até o destino, por meios próprios ou por intermédio de terceiros. Parágrafo único. O Operador de Transporte Multimodal poderá ser transportador ou não transportador
+> [!quote]- Texto literal — Decreto 6.306/2007 (RIOF), arts. 11 e 12 (Planalto — lastro da Q50 FGV 2023)
+> Art. 11. O fato gerador do IOF é a entrega de moeda nacional ou estrangeira, ou de documento que a represente, ou sua colocação à disposição do interessado, em montante equivalente à moeda estrangeira ou nacional entregue ou posta à disposição por este (Lei nº 5.172, de 1966, art. 63, inciso II).
+> Parágrafo único. Ocorre o fato gerador e torna-se devido o IOF no ato da liquidação da operação de câmbio.
+> Art. 12. São contribuintes do IOF os compradores ou vendedores de moeda estrangeira nas operações referentes às transferências financeiras para o ou do exterior, respectivamente (Lei no 8.894, de 1994, art. 6o).
+> Parágrafo único. As transferências financeiras compreendem os pagamentos e recebimentos em moeda estrangeira, independentemente da forma de entrega e da natureza das operações.
 
-> [!tip]- Lupa: Intermodal × Multimodal e as pegadinhas da Q44 (AFRFB 2023)
-> **A ideia em uma frase:** **Multimodal** = ≥ 2 modais + **1 contrato único (CTMC)** + **1 responsável único (OTM)**, que pode assumir **tanto unitização/desunitização quanto consolidação/desconsolidação**.
-> **O passo a passo:** (1) Se o enunciado diz "documento para cada modal" ou "simples integração física" → **Intermodal**; (2) Se diz "único contrato", "responsabilidade única" ou cita o **OTM** → **Multimodal**; (3) Na Q44 da AFRFB 2023, a FGV testou a letra seca do **art. 3º** da Lei 9.611/1998: incluiu **os dois pares** (unitização/desunitização **E** consolidação/desconsolidação) na correta (C) e excluiu um dos pares nas erradas (A e B).
-> **O erro clássico:** achar que o OTM precisa obrigatoriamente ser transportador (o art. 5º, p. u., admite **não transportador**), que o OTM só responde até entregar a carga ao próximo transportador (responde **ponta a ponta**, art. 11), ou excluir a consolidação documental do art. 3º.
+> [!abstract] Pontes
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q50]]: operação de câmbio no pagamento de importação/exportação sofre IOF (não IPI/ICMS).
+> - [[P2 - Legislação Tributária Federal#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]]: detalhamento tributário completo do IOF-Câmbio.
+> - [[P2 - Legislação Tributária Federal#IOF-câmbio: alíquotas do art. 15-B e isenções do art. 16]]: alíquotas e isenções (incl. exportação).
+> - [[P1 - Macro Economia#- Regimes Cambiais;]]: análise macroeconômica dos regimes cambiais.
 
-> [!info]- Ponte
-> - [[P2 - Legislação Aduaneira#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]]: os aspectos aduaneiros do OTM e da unitização no Regulamento Aduaneiro.
-
-### Operadores logísticos internacionais, manufatura ágil e empresas estendidas
+### Mercado cambial brasileiro: CMN/BACEN, instituições autorizadas, contrato de câmbio e hipóteses sem contrato
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Operador logístico (p. 50–52):** fornecedor especializado em gerenciar e executar todas ou parte das atividades da cadeia de abastecimento de clientes, agregando valor, com competência para prestar simultaneamente **no mínimo 3 atividades básicas**: <mark>controle de estoques, armazenagem e gestão de transportes</mark>. No âmbito internacional, realiza recebimento, expedição, distribuição, armazenamento e **rastreamento das rotas de entrega** (⚠️ **não** lhe compete elaborar/melhorar instrumentos internos de governança corporativa do contratante — inédita p. 52).
-  - **Tendência cobrada pela FGV (IBGE 2017, p. 60):** operadores logísticos modernos oferecem serviços <mark>sob medida</mark>, com capacidade de análise e planejamento logístico, em **contratos de longo prazo** (não serviços genéricos/padronizados nem de curto prazo).
-- **Manufatura ágil — 4 pilares (p. 50–51):** foco contínuo no consumidor (em vez da produção em massa olhando só para dentro), sustentada em: (1) entrega de valor ao cliente; (2) prontidão para a mudança; (3) valorização de conhecimentos e habilidades; (4) formação de parcerias/integração virtual.
-- **Empresas virtuais ou estendidas (p. 51–52):** redes globais de empresas distintas interligadas virtualmente com objetivo comum de atender ao consumidor final — deslocando a lógica do **processo para o consumidor** e da **tarefa para a geração de valor** (logística como vantagem competitiva, não mera atividade-meio geradora de custos).
+- ⚠️ **Aviso de fonte (`só pelo PDF`):** os itens abaixo vêm de `9.3` (p. 13–15), que cita `Resolução CMN 3.568/2008` e `Circular BACEN 3.691/2013` — normas anteriores ao Novo Marco Legal do Câmbio (`Lei 14.286/2021` e `Resolução BCB 277/2022`), pendente conferência em `.vault-meta/leis/`. ⚠️ **Revogação confirmada (13/12/2026):** a `Resolução BCB 277/2022`, art. 86 (texto da API de normativos do BCB), revogou a `Resolução CMN 3.568/2008` e as `Circulares BACEN 3.691/2013` e `4.002/2020`; o que a nota traz delas é regra antiga até ser conferido no Novo Marco. **Conferido em parte (13/12/2026):** liberdade, taxa, intervenção obrigatória e responsabilidade pela `Lei 14.286`, arts. 2º a 4º (Planalto); contrato, cancelamento e receita de exportação em reais pela `Res. BCB 277`, arts. 40, 41 e 46 (BCB). Seguem **só pelo PDF:** as hipóteses 1 e 2 de operação sem contrato de câmbio. A lista de instituições autorizadas abaixo é **histórica** (Circular 3.691, art. 33, revogada); a regra atual, com os grupos e limites da `Res. BCB 277`, art. 29, está em [[#Contratação de câmbio (complemento): autorizações do BCB, limites por instituição, posição cambial, interbancárias, trava/deságio/desconto, VET e aspectos fiscais]].
+- **Governança (p. 13):** **CMN** define as diretrizes; **BACEN** executa a política cambial, regulamenta o mercado e autoriza as instituições financeiras.
+- **4 operações abrangidas pelo mercado de câmbio brasileiro (p. 14):**
+  1. compra e venda de moeda estrangeira e operações com **ouro-instrumento cambial**, via instituições autorizadas pelo BACEN;
+  2. operações em **moeda nacional** entre residentes/domiciliados/sediados no País e no exterior;
+  3. pagamentos e transferências internacionais por serviço de pagamento ou transferência internacional;
+  4. transferências postais internacionais.
+- **Liberdade de valor e responsabilidade (p. 14):** PF e PJ podem comprar/vender ME ou fazer transferências internacionais em reais de qualquer natureza, **sem limitação de valor**, observados a legislação, as diretrizes do CMN e o regulamento do BCB (`Lei 14.286`, art. 2º). A **instituição** autorizada responde pela identificação e qualificação do cliente e pelo processamento lícito das operações (art. 4º). ⚠️ *Histórico:* o PDF diz que a formalização implica assunção **pelo cliente** da responsabilidade pela documentação (`Circular 3.691/2013`, art. 5º, revogada).
+- **Intervenção obrigatória e instituições autorizadas (`Lei 14.286`, art. 3º, conferido; a lista de instituições vem da `Circular 3.691/2013`, art. 33, revogada, e é histórica: a regra atual é a da `Res. BCB 277`, art. 29 (bancos e Caixa; corretoras, distribuidoras, financeiras e agências de fomento até US$ 500 mil; instituições de pagamento até US$ 100 mil) — p. 14):** compra e venda de ME exige instituição autorizada pelo BACEN (não é facultativa, nem monopólio do Banco do Brasil): bancos múltiplos, bancos comerciais, caixas econômicas, bancos de investimento, bancos de desenvolvimento, bancos de câmbio, agências de fomento, sociedades de crédito/financiamento/investimento, CTVM, DTVM e corretoras de câmbio.
+- **Contrato de câmbio — taxa, alteração e cancelamento (p. 14, 16–17):**
+  - **Taxa livremente pactuada** entre agentes autorizados ou entre estes e clientes (`Lei 14.286`, art. 2º, parágrafo único) (**Ptax** é taxa média de referência — **não é obrigatória**).
+  - **6 elementos INALTERÁVEIS** após formalizado o contrato (`Res. BCB 277`, art. 40; os demais mudam com a concordância comprovada do cliente): <mark>comprador, vendedor, valor em ME, valor em MN, código da ME e taxa de câmbio</mark>. **Atenção:** o **prazo de liquidação PODE ser alterado**!
+  - **Cancelamento:** mediante **consenso das partes**, que declaram o desfazimento da relação anterior (`Res. BCB 277`, art. 41). **Sem consenso**, o banco pode fazer a <mark>baixa</mark> da operação na sua posição de câmbio: operação **contábil**, que não rescinde o negócio nem altera o contrato (art. 41, parágrafo único).
+- **Operações no mercado cambial SEM contrato de câmbio — 3 hipóteses clássicas (p. 15):**
+  1. **Manutenção de 100% da receita de exportação no exterior:** o exportador de mercadorias ou serviços pode manter a **integralidade** (não apenas 30%) dos recursos no exterior → exportação não exige vinculação obrigatória a contrato de câmbio;
+  2. **Pagamento com disponibilidades próprias no exterior:** PF e PJ podem pagar obrigações externas (ex.: importações) com recursos já mantidos fora do País;
+  3. **Recebimento de exportação em reais (`Res. BCB 277`, art. 46, conferido; antes `Circular 3.691/2013`, art. 95):** a receita de exportação pode ser recebida **em reais ou em moeda estrangeira**, independentemente da moeda da negociação comercial, antes ou depois do embarque ou da prestação do serviço (sem contrato de câmbio se paga em reais).
+- **Conta em moeda estrangeira do exportador (`Res. BCB 277`, art. 75-A, incluído pela `Res. BCB 575/2026`, desde <mark>1º/10/2026</mark>):** a **PJ exportadora de bens** pode ser titular de conta de depósito em moeda estrangeira no Brasil. Os créditos vêm **só** de receitas de exportação e de outros valores do exterior; a conversão para reais exige **operação de câmbio**; são **vedados** saques e depósitos em espécie e movimentação por cheque.
 
-> [!info]- Ponte
-> - [[#Supply Chain Management (SCM): visão integrada, objetivos e cadeias direta, reversa e de ciclo fechado]]: as redes virtuais que materializam o SCM.
+> [!quote]- Texto literal: Lei 14.286/2021, arts. 2º e 3º; Resolução BCB 277/2022, arts. 40, 41, 46 e 75-A (Planalto e BCB, 13/12/2026)
+> **Lei 14.286**, Art. 2º As operações no mercado de câmbio podem ser realizadas livremente, sem limitação de valor, observados a legislação, as diretrizes estabelecidas pelo Conselho Monetário Nacional e o regulamento a ser editado pelo Banco Central do Brasil.
+> Parágrafo único. A taxa de câmbio é livremente pactuada entre as instituições autorizadas a operar no mercado de câmbio e entre as referidas instituições e seus clientes.
+> Art. 3º As operações no mercado de câmbio podem ser realizadas somente por meio de instituições autorizadas a operar nesse mercado pelo Banco Central do Brasil, na forma do regulamento a ser editado por essa autarquia.
+>
+> **Res. BCB 277**, Art. 40. A instituição autorizada a operar no mercado de câmbio deve poder comprovar a concordância do cliente para alteração de condição pactuada em operação de câmbio, observado que é vedada a alteração do comprador, do vendedor, do valor em moeda estrangeira, do valor em moeda nacional, da moeda estrangeira e da taxa de câmbio.
+> Art. 41. O cancelamento da operação de câmbio ocorre mediante consenso das partes, que devem declarar o desfazimento da relação jurídica anterior, com a observância aos princípios de ordem legal e regulamentar aplicáveis.
+> Parágrafo único. Nos casos em que não houver consenso para o cancelamento, a instituição autorizada a operar no mercado de câmbio pode proceder à baixa da operação de câmbio de sua posição cambial, que representa operação contábil e não implica rescisão unilateral do negócio nem alteração da relação contratual existente entre as partes (...).
+> Art. 46. As receitas de exportação podem ser ingressadas ou recebidas no Brasil em reais ou em moeda estrangeira, independentemente da moeda constante da negociação comercial, prévia ou posteriormente ao embarque da mercadoria ou à prestação dos serviços, observadas as disposições gerais sobre o ingresso e o recebimento de recursos no Brasil.
+> Art. 75-A. As pessoas jurídicas exportadoras de bens podem ser titulares de conta de depósito em moeda estrangeira, devendo ser observado que: I - os créditos nessas contas sejam decorrentes exclusivamente de receitas de exportação e de outros valores oriundos do exterior; II - a conversão para reais dos valores nela mantidos deve ser efetuada mediante contratação de operação de câmbio, na forma da regulamentação em vigor; e III - são vedados os saques e os depósitos em espécie e a movimentação por cheques. (Incluído, a partir de 1º/10/2026, pela Resolução BCB nº 575, de 18/6/2026.)
+
+> [!abstract] Pontes
+> - [[#Pagamentos internacionais e mercado de câmbio]]: contas de não residentes em reais e modalidades de pagamento internacional.
+> - [[P1 - Macro Economia#- Balanço de Pagamentos;]]: reflexo das operações cambiais e da balança comercial nas contas externas.
+
+### Tipos de mercado de câmbio: sacado × manual, paralelo, primário × interbancário e à vista × futuro (a termo)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- Embora o mercado cambial brasileiro seja **unificado**, a doutrina e as bancas classificam-no em **7 pares/tipos** (`9.4`, p. 18–19, `só pelo PDF`):
+
+| Tipo de mercado | Característica central | Pegadinha de prova |
+|---|---|---|
+| **Sacado** | Liquidação mediante movimentação de **contas bancárias**. | Regra geral do comércio exterior. |
+| **Manual** ("câmbio turismo") | Liquidação com **dinheiro em espécie** ou ***traveller checks***. | No PDF: espécie somente quando o contravalor em reais **≤ R$ 10.000,00** (bancos não são obrigados a vender espécie acima disso) e liquidação **pronta no mesmo dia** *(pendente conferência na `Lei 14.286/2021`)*. |
+| **Paralelo** | Operações por PF/PJ **sem autorização do BACEN**. | Mercado não oficial/irregular. |
+| **Primário** | Bancos × **clientes não bancários**. | Não confundir com interbancário. |
+| **Interbancário** | Entre **bancos**, ou entre bancos e o **BACEN**. | Onde se apura a Ptax. |
+| **À vista** | Operações **prontas** (liquidação em **≤ 2 dias úteis**). | Não comporta prêmio/bonificação. |
+| **Futuro (ou a termo)** | Operações **futuras** (liquidação **> 2 dias úteis**). | Taxa é fixada na contratação, mas **não coincide necessariamente com a taxa atual** — pode ter **prêmio** (taxa futura > pronta) ou **desconto** (taxa futura < pronta); **prêmio/bonificação só existe em operações futuras**. |
+
+> [!abstract] Pontes
+> - [[#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]: prazos de liquidação pronta (≤ 2 dias úteis) e futura (> 2 dias úteis).
+
+### Operações cambiais: arbitragem (direta × indireta) e swap cambial (hedge, depósito, investimento e exportação)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Arbitragem cambial (`9.5`, p. 22–23, `só pelo PDF` — Bruno Ratti):** operação de <mark>remeter moedas de uma praça para outra com o objetivo de auferir lucro a partir de diferenças temporárias nas taxas cambiais</mark> (compra onde a moeda está mais barata e vende onde está mais cara).
+  - **Arbitragem direta (2 pontos / 2 praças):** duas praças em países distintos arbitrando **suas próprias moedas nacionais** (ex.: EUA e Alemanha arbitrando dólar e euro).
+  - **Arbitragem indireta (3 pontos / 3 praças):** duas praças em países distintos arbitrando uma **terceira moeda** (ex.: Brasil e Inglaterra arbitrando o **euro**, via cotação-base pelo dólar).
+- **Swap cambial (`9.5`, p. 23–25, `só pelo PDF` — Bruno Ratti):** <mark>celebração simultânea de dois contratos de câmbio em direções opostas</mark> — em regra, **um pronto** (compra ou venda) **contra um futuro** (venda ou compra), admitindo-se também **dois contratos futuros** com intervalo entre as datas de entrega.
+  - **Objetivo central:** promover ***hedge* cambial** (proteção contra risco de oscilações na taxa de câmbio).
+  - **3 custos do swap:** *(i)* eventual diferença entre taxa pronta e futura; *(ii)* juros pagos a terceiros para obter os recursos; *(iii)* custo de oportunidade da aplicação dos recursos.
+  - **3 modalidades clássicas de swap:**
+    1. **Swap e depósito:** banco brasileiro compra dólares pronto do banco americano e vende dólares futuro; o banco americano deixa os reais depositados no Brasil rendendo juros.
+    2. **Swap e investimento:** empresa compra dólares pronto (para aplicar financeiramente no exterior) e simultaneamente vende dólares futuro.
+    3. **Swap de exportação:** empresa compra dólares pronto para adquirir insumos externos de um bem a exportar e vende dólares futuro (liquidado após receber a receita da exportação) → funciona como **mecanismo de financiamento às exportações**.
+
+> [!tip]- Lupa — Arbitragem × Swap × Spread (a confusão nº 1 das provas de câmbio)
+> - **Ideia em uma frase:** **arbitragem** busca **lucro** na diferença de cotação entre praças; **swap** busca **proteção (*hedge*)** combinando dois contratos (compra + venda em datas distintas).
+> - **Passo a passo na questão:**
+>   1. Enunciado fala em *"remeter moedas de uma praça para outra para lucrar com diferença temporária de taxas/preços"* → **ARBITRAGEM** (nunca *swap* nem *hedging*!).
+>   2. Enunciado fala em *"proteger-se do risco de variação cambial (*hedge*)"* ou *"compra/venda pronta simultânea à venda/compra futura"* (ou financiamento de exportação com dois contratos) → **SWAP** (nunca arbitragem!).
+>   3. Enunciado fala em *"diferença entre preço de compra e venda da moeda que representa o ganho do banco"* → isso é ***spread* bancário**, **NÃO** é swap (`TRF 2005`).
+> - **Erro clássico:** marcar que empresa que quer se proteger de oscilação cambial faz "arbitragem" (`ESAF 2005`, errada), ou que remessa entre praças para lucrar é "swap" (`AFRF 2003`, errada) ou "*hedging*" (`ACE 1997`, errada).
+
+> [!abstract] Pontes
+> - [[#Políticas de comércio exterior do Brasil e financiamento às exportações]]: o swap de exportação dialoga com os mecanismos de financiamento às exportações.
+
+### Contratação de câmbio (complemento): autorizações do BCB, limites por instituição, posição cambial, interbancárias, trava/deságio/desconto, VET e aspectos fiscais
+- [ ] status [dom:: 0] [peso:: 2]
+
+- ⚠️ **Complemento à Nota 08 (`11.3`, p. 7–31, `só pelo PDF`):** abaixo constam os tópicos exclusivos do PDF 11 que complementam [[#Câmbio, pagamentos e seguros no comércio internacional]] (conferidos em 14/12/2026 no Novo Marco Legal, `Lei 14.286/2021` e `Resolução BCB 277/2022`: autorização e cancelamento, limites por instituição, IOF em espécie, IRRF sobre comissões e CBE, cada um com a marca "conferido"; o resto segue só pelo PDF).
+- **CMN e autorização / desautorização pelo BCB (`Lei 4.595/1964`, art. 4º, V e VIII; `Resolução BCB 277/2022`, arts. 29, 30 e 34 — conferidos em 14/12/2026; o PDF, p. 7–9, cita a `Resolução CMN 3.568/2008`, revogada):**
+  - **Base legal (Lei 4.595, art. 4º):** compete ao **CMN** fixar as diretrizes e normas da **política cambial** (V) e regular a constituição, o funcionamento e a fiscalização dos que exercem atividades subordinadas à lei (VIII). O inciso **XXXI**, citado pelo PDF, foi **revogado** pela `Lei 14.286/2021`.
+  - **Requisitos para autorização (Res. BCB 277, art. 30):** *(i)* **viabilidade econômico-financeira** do empreendimento (o BCB pode exigir **plano de negócio**); *(ii)* requerimentos mínimos de **capital e patrimônio**; e, desde <mark>2/2/2026</mark> (Res. BCB 521/2025), *(iii)* infraestrutura de **TI** e *(iv)* estrutura de **governança** compatíveis com a complexidade e os riscos do negócio. A instituição autorizada deve indicar **diretor responsável** pelas operações de câmbio (art. 29, § 2º).
+  - **Cancelamento da autorização (art. 34):** *(i)* **a pedido** da instituição (o BCB pode condicioná-lo à liquidação ou transferência das operações); ou *(ii)* **de ofício**, pelo BCB, quando constatar <mark>falta de prática habitual</mark> de operações no mercado de câmbio ou descumprimento do plano de negócio sem justificativa suficiente, com **notificação prévia** para a instituição se manifestar. O BCB também pode **rever** a autorização por falsidade ou omissão na instrução ou por circunstância preexistente (art. 33).
+  - ⚠️ **Regra antiga (`Resolução CMN 3.568/2008`, art. 7º, só pelo PDF, revogada):** *revogação ou suspensão temporária* por conveniência e oportunidade; *cassação ou suspensão cautelar* por irregularidade apurada em processo administrativo; *cancelamento* por **não realizar operação de câmbio por mais de 180 dias**. Os 180 dias e essa tríade **não constam** da Res. BCB 277; os requisitos antigos (projeto com ações contra lavagem de dinheiro) também não. Questão antiga que cobre esses pontos está desatualizada.
+
+> [!quote]- Texto literal: Res. BCB 277/2022, arts. 30 e 34, e Lei 9.481/1997, art. 1º, II (BCB e Planalto, conferidos em 14/12/2026)
+> **Res. BCB 277, art. 30.** São requisitos para as autorizações de que trata o art. 29: I - viabilidade econômico-financeira do empreendimento; II - atendimento aos requerimentos mínimos de capital e de patrimônio previstos na regulamentação em vigor; III - compatibilidade da infraestrutura de tecnologia da informação com a complexidade e os riscos do negócio; e IV - compatibilidade da estrutura de governança corporativa com a complexidade e os riscos do negócio. (incisos III e IV incluídos, a partir de 2/2/2026, pela Resolução BCB nº 521/2025)
+> **Art. 34.** O cancelamento de autorização ocorrerá nas seguintes hipóteses: I - a pedido da instituição; e II - de ofício, pelo Banco Central do Brasil. [...] § 2º O Banco Central do Brasil poderá efetuar o cancelamento de que trata o inciso II do caput quando constatada, a qualquer tempo, uma ou mais das seguintes situações: I - falta de prática habitual da realização de operações no mercado de câmbio; II - descumprimento do plano de negócio durante o seu período de abrangência, de forma insuficientemente justificada, a critério do Banco Central do Brasil. § 3º O Banco Central do Brasil, previamente ao cancelamento previsto no inciso II do caput, deverá notificar a instituição para se manifestar sobre a intenção de cancelamento.
+> **Lei 9.481, art. 1º.** A alíquota do imposto de renda na fonte incidente sobre os rendimentos auferidos no País, por residentes ou domiciliados no exterior, fica reduzida para zero, nas seguintes hipóteses: [...] II - comissões pagas por exportadores a seus agentes no exterior;
+- **Limites de operação por tipo de instituição (p. 11–13, 24):**
+  - **Bancos (exceto de desenvolvimento) e Caixa Econômica Federal:** **todas** as operações previstas na legislação;
+  - **Bancos de desenvolvimento (públicos estaduais — BNDES é instituição única federal!), financeiras (SCFI) e agências de fomento:** apenas operações **específicas autorizadas pelo BCB** *(PDF; ⚠️ na Res. BCB 277, art. 29, II, **SCFI e agências de fomento** estão no mesmo grupo das corretoras e distribuidoras, com o limite de US$ 500 mil abaixo)*;
+  - **CTVMs, DTVMs e corretoras de câmbio:** apenas operações com clientes para **liquidação pronta de até <mark>US$ 500.000,00</mark>** (ou equivalente; Res. BCB 277, art. 29, II, a, redação da Res. BCB 401/2024, desde 2/9/2024; o PDF traz o limite antigo de **US$ 300.000,00**), operações no **interbancário**, arbitragem no País e com o exterior. **Instituições de pagamento** autorizadas: até **US$ 100.000,00**, vedados correspondentes e moeda em espécie (art. 29, III). Os limites não barram parcelas de negócio maior previstas em programação de desembolso (art. 29, § 1º, I).
+- **Operações básicas complementares e Sistema Câmbio (p. 14–19):**
+  - Inclui **cartões de crédito/débito de uso internacional** e **transferências financeiras postais internacionais** (pelos **Correios**, cunho social, teto de **US$ 50.000,00**, apenas países conveniados).
+  - **Formalização × registro:** a <mark>forma de celebração é livre</mark>, desde que a instituição comprove o consentimento das partes (`Res. BCB 277/2022`, art. 2º). ⚠️ **Regra antiga (só pelo PDF):** acima de US$ 10.000 exigia-se contrato formal; até esse valor, só o **registro no Sistema Câmbio**. Os US$ 10.000 hoje aparecem no art. 12 (entrada ou saída de moeda em espécie).
+  - **Swap comum × swap reverso (p. 16–18):** **swap cambial comum** troca variação do **câmbio** por variação de **juros** (ex.: Selic — usado pelo BCB quando o dólar está muito alto, ofertando *hedge*); **swap cambial reverso** troca **juros** por **câmbio** (usado pelo BCB quando o dólar está muito baixo).
+- **Alteração, cancelamento e baixa — Não interbancárias × Interbancárias (p. 21–23):**
+  - **Não interbancárias:** podem alterar **prazo de liquidação** (prorrogação dentro do limite; liquidação antecipada dispensa alteração), forma de entrega, natureza e percentual de adiantamento; **inalteráveis** = comprador, vendedor, valor ME, valor MN, código ME e taxa. **Cancelamento** exige **consenso** via novo contrato; sem consenso, o banco pode fazer **baixa** na posição cambial (<mark>operação meramente contábil bancária — NÃO rescinde unilateralmente o contrato!</mark>).
+  - **Interbancárias:** <mark>são VEDADOS cancelamento, baixa, prorrogação, adiantamento e liquidação antecipada</mark> (além dos mesmos 6 campos inalteráveis).
+- **Posição cambial e taxas (p. 24–26):**
+  - **Posição cambial** = saldo líquido acumulado das operações (`compras` × `vendas`), apurado diariamente: **nivelada** (compras = vendas), **comprada** (compras > vendas) ou **vendida** (vendas > compras).
+  - **Posição do SFN:** soma todas as instituições autorizadas, **excluído o próprio BCB**. Operações entre dois bancos **não alteram** a posição do SFN (uma compensa a outra); apenas operações **com o BCB** alteram a posição do SFN (venda pelo BCB aumenta posição comprada / reduz vendida do sistema).
+  - **PTAX:** média diária de compra e venda do dólar no mercado interbancário, apurada pelo BCB junto aos ***dealers*** credenciados. **Dólar Cabo** (evasão via transferência direta) e **Dólar Paralelo** (doleiros) são mercados **ilegais**.
+- **Trava, deságio, desconto e VET (p. 26–31):**
+  - **Trava cambial:** exportador fecha câmbio futuro antes do embarque **sem receber adiantamento imediato** (diferente do ACC); trava a taxa futura e pode receber **prêmio** + correção por indexador (ex.: Selic).
+  - **Deságio × Desconto:** **deságio** = diferença abaixo do nominal (usado no mercado marginal/doleiros: compram com deságio e vendem com ágio); **desconto** = mercado **oficial**, cobrado pelos bancos em adiantamentos (ex.: carta de crédito, ACC, ACE).
+  - **VET (Valor Efetivo Total):** custo real da operação em R$/ME incluindo taxa + tarifas + tributos (`compra: soma IOF e tarifa`; `venda: subtrai IOF e tarifa`). Obrigatório informar **antes** da operação em liquidação pronta **≤ US$ 100.000,00** e constar no contrato/recibo. *(IOF na compra de moeda estrangeira **em espécie**: <mark>3,5%</mark>, RIOF, art. 15-B, XX, redação do `Decreto 12.499/2025`, conferido no Planalto em 14/12/2026; o 1,1% anterior segue só pelo PDF. Literal do art. 15-B em [[P2 - Legislação Tributária Federal]].)*
+- **Aspectos fiscais complementares (p. 27–30):**
+  - **IOF-Câmbio:** base de cálculo exclui despesas bancárias e comissões de agentes; cobrança na data da liquidação, e a instituição recolhe ao Tesouro até o **3º dia útil subsequente ao decêndio** da cobrança (RIOF, art. 17); **alíquota zero** (ex.: ingresso de receitas de exportação, interbancário, JCP/dividendos a investidor estrangeiro) **não equivale a não incidência**; isenções diplomáticas e Itaipu.
+  - **IRRF e comissão de agentes:** não incide IR sobre a operação de câmbio em si, mas incide IRRF sobre remessas para cobertura de gastos pessoais de residentes no exterior; porém há <mark>alíquota zero de IRRF sobre comissões pagas por exportadores a seus agentes no exterior</mark> (`Lei 9.481/1997`, art. 1º, II, e `Decreto 6.761/2009`, art. 1º, III, conferidos no Planalto em 14/12/2026), mediante preenchimento de campo específico na **DU-E** (este último detalhe só pelo PDF).
+
+> [!tip]- Lupa — 4 confusões clássicas de câmbio operacional (revogação/cassação/cancelamento/baixa + trava/deságio/desconto)
+> - **Ideia em uma frase:** separe o **motivo** do fim da autorização no BCB, o **efeito contábil** da baixa e o **mercado** (oficial × marginal) de desconto × deságio.
+> - **Passo a passo:**
+>   1. **Fim da autorização no BCB (`Res. BCB 277/2022`, art. 34):** só **cancelamento**, *a pedido* ou *de ofício* (falta de prática habitual ou descumprimento do plano de negócio, com notificação prévia). ⚠️ Revogação, cassação e os 180 dias eram da Res. CMN 3.568/2008, revogada.
+>   2. **Cancelamento × Baixa do contrato de câmbio:** **cancelamento** exige **consenso** (desfaz o contrato); **baixa** ocorre **sem consenso** e é **só contábil** (o vínculo contratual continua vivo!) — e **ambos são proibidos em operações interbancárias**.
+>   3. **ACC × Trava:** no **ACC** o exportador recebe dinheiro **agora** (empréstimo/capital de giro); na **trava** o exportador só trava a taxa futura **sem receber adiantamento**.
+>   4. **Desconto × Deságio:** **desconto** = cobrança bancária no mercado **oficial** por antecipação; **deságio** = compra abaixo do valor nominal no mercado **marginal** (doleiros).
+> - **Erro clássico:** achar que operação entre dois bancos altera a posição cambial do SFN (não altera — só operação com o BCB altera!), ou que operação ≤ US$ 10 mil dispensa registro no Sistema Câmbio (nas questões antigas, dispensava *contrato formal*, mas **exigia registro**; hoje a forma é livre em qualquer valor).
+
+> [!abstract] Pontes
+> - [[#Câmbio, pagamentos e seguros no comércio internacional]]: fundamentos do mercado cambial, agentes, regimes, cotações e Q50 (FGV 2023).
+> - [[P2 - Legislação Tributária Federal#IOF-câmbio: alíquotas do art. 15-B e isenções do art. 16]]: tabela completa de alíquotas e isenções do RIOF.
+
+## Pagamentos internacionais e mercado de câmbio
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
+- Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A–B): [[08 - Mercado de Câmbio e Pagamentos Internacionais]]
+
+> [!info] Fonte e data do texto
+> **Lastro:** Profs. Celso Natale, Ricardo Campanario, Ricardo Vale e Felipe Luccas, *Comércio Internacional para Receita Federal (Auditor Fiscal)*, aula 10 (Estratégia, PDF de 31 págs: `inbox/RFB/Comercio-Internacional/10. Pagamentos Internacionais e Merc.pdf`). **Lote B (06/12/2026):** seções `10.1` a `10.7` (p. 3–30) e 43 blocos / 42 questões únicas (`10.1.1`–`10.6.1`: 7 CESPE/CEBRASPE, 28 Adaptadas, 8 Inéditas [7 únicas]; `4001347899` duplicada).
+> **Conferido (13 e 14/12/2026):** as normas cambiais sobre **pagamento e recebimento antecipados** (`Res. BCB 277`, arts. 21 e 47) e sobre **contas de não residentes** (`Res. BCB 277`, arts. 67 a 68-A, e `Lei 14.286`, art. 6º), pela API de normativos do BCB e pelo Planalto. **Fonte pendente:** `UCP 600` (CCI — norma privada de uso facultativo), cujos dispositivos seguem **só pelo PDF**, como tudo que não tiver a marca "conferido".
+
+> [!example]- Cobrado em prova
+> - **FGV 2023, RFB (Q49 — anulada):** questão sobre definição de balanço de pagamentos (mapeada para esta seção sem marca de `[prova:: N]`, pois foi anulada pela banca) → [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q49]], [[P1 - Macro Economia#- Balanço de Pagamentos;]].
+> - **SWIFT e Pagamento antecipado (`10.1.1` + `10.2.1` — 4 questões: 1 CEBRASPE, 3 Adaptadas):** ordem de pagamento via **SWIFT** dispensa autenticação por chave (*test key*) e reduz erros/custos (AFRF 2002.2); remessa antecipada envia valor parcial ou total antes do embarque (AFRF 2005) e implica **maiores riscos para o importador** — não é coberta por seguro de crédito (AFTN 1998); em bem admitido em **entreposto aduaneiro** (regime especial fora de drawback/RECOF), considera-se antecipado o pagamento feito **antes do desembaraço aduaneiro** (CEBRASPE 2011) → [[#Modalidades de pagamento internacional: visão geral, SWIFT e pagamento antecipado (prazos e marcos)]].
+> - **Remessa sem saque e Cobrança documentária (`10.3.1` + `10.4.1` — 14 questões: 5 CEBRASPE, 8 Adaptadas, 1 Inédita):** remessa sem saque = documentos enviados **diretamente ao importador sem intermediação bancária** e sem título → **maior risco para o exportador** (CEBRASPE 2011 ×2, AFRF 2002.1, AFRF 2005 ×3); à vista = pago até o desembaraço aduaneiro, a prazo = após o desembaraço (CEBRASPE 2011); intervenção bancária não se limita a contratação/liquidação de câmbio — inclui cobrança e carta de crédito (CEBRASPE 2008 MDIC); cobrança documentária envolve **maiores riscos que carta de crédito** (CEBRASPE 2008 MDIC); **caso clássico AFRF 2003:** partes tradicionais que querem minimizar riscos **e** custos com urgência de caixa → escolha ideal é **cobrança à vista** (não crédito documentário, que é caro, nem cobrança a prazo, que exige desconto com deságio); na cobrança o cliente do banco é o **exportador**, na carta de crédito é o **importador** (AFTN 1996 ×2, AFTN 1998) → [[#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]].
+> - **Carta de crédito, Red Clause e Back-to-Back (`10.5.1` + `10.6.1` — 25 blocos / 24 questões únicas: 1 CEBRASPE, 17 Adaptadas, 6 Inéditas únicas):** mais segura para ambas as partes (AFTN 1998, AFRF 2002.2, ACE 2002); **autônoma** frente ao contrato de compra e venda — subsiste mesmo se o contrato for questionado judicialmente e exige **exame documental minucioso** (AFRF 2003 ×4); **UCP 600** só se aplica se expressamente indicada na carta, e sob ela as cartas são **irrevogáveis** (AFRF 2003, Inéditas); **Banco Emitente** é o responsável pela liquidação (não o importador — ACE 1997 ×2) e pode pagar direto ou designar banco (CEBRASPE 2011); **Banco Designado** verifica documentos, nunca mercadorias (Inédita); carta de crédito **não obriga** o exportador a contratar câmbio com o emitente nem envia crédito ao importador (ACE 1997 ×2); ***Red Clause*** = pagamento antecipado total ou parcial **antes do embarque** (sem documentos) para financiar produção, e não "50% no embarque" (AFRF 2002.1, AFTN 1996, Inédita); ***back-to-back*** = operação baseada em **duas cartas de crédito** (Inédita) → [[#Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause]], [[#Créditos back-to-back e contas de não residentes em reais (ex-CC5)]].
+>
+> ⚠️ **Alertas sobre o PDF 10 (corrigidos aqui):**
+> - **Contradição interna sobre o Banco Confirmador (`10.5` p. 17 × `10.5.1` Q#4001347911 p. 20–21):** na teoria (p. 17), o PDF afirma corretamente que o compromisso do Banco Confirmador **não é subsidiário** (é obrigação própria e independente); porém no comentário da questão `4001347911` (p. 20–21), escreve que ele paga *"caso o Banco Emitente não honre sua palavra"*. Prevalece a regra da `UCP 600` exposta na teoria (obrigação **própria e independente**, não subsidiária).
+> - **Questão duplicada no PDF 10:** a questão `4001347899` (créditos *back-to-back*) aparece repetida no final de `10.5.1` (p. 28–29) e em `10.6.1` (p. 29–30).
+
+### Modalidades de pagamento internacional: visão geral, SWIFT e pagamento antecipado (prazos e marcos)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **As 4 modalidades de pagamento internacional (`10.1`, p. 3, `só pelo PDF`):** *(i)* **pagamento antecipado** (ou remessa antecipada); *(ii)* **remessa sem saque**; *(iii)* **cobrança documentária** (ou cobrança); e *(iv)* **carta de crédito** (ou crédito documentário).
+- **Sistema SWIFT (p. 3–4):** sociedade criada em **1973** para telecomunicações financeiras interbancárias internacionais; sistema padronizado caracterizado por **velocidade, confidencialidade e autenticidade**, que dispensa autenticação por chave (*test key*) e reduz erros e custos (usado em ordens de pagamento, empréstimos, depósitos e créditos documentários).
+- **Pagamento antecipado / remessa antecipada (`10.2`, p. 4–5, `só pelo PDF`):**
+  - **Conceito e risco:** o importador remete o valor **total ou parcial antes do embarque** da mercadoria no exterior; somente após receber o pagamento o exportador embarca e envia os documentos. É a modalidade de <mark>maior risco para o importador</mark> (e não conta com seguro de crédito automático).
+  - **Marcos temporais e prazos no Brasil (`Resolução BCB 277/2022`, arts. 21 e 47, conferidos na API do BCB em 14/12/2026):**
+
+| Operação | Marco temporal que define se é antecipado | Prazo máximo de antecipação |
+|---|---|---|
+| **Importação definitiva** | Data do **embarque** (o PDF a iguala à data de emissão do conhecimento de carga; o art. 47 não define embarque, e a Res. 277 só o define para exportação, art. 39, § 5º) | Até **360 dias** antes do embarque |
+| **Drawback, ZFM, ALC e Entreposto Industrial (RECOF)** | Data do **embarque** | Até **360 dias** antes do embarque |
+| **Demais regimes aduaneiros especiais** (ex.: entreposto aduaneiro) | Data da **nacionalização** (= **desembaraço aduaneiro**) | Até **360 dias** antes da nacionalização |
+| **Máquinas e equipamentos de longo ciclo de produção ou sob encomenda** | Compatível com o ciclo de produção/comercialização | Até **1.800 dias** |
+| **Impossibilidade de embarque ou de nacionalização por fatores alheios à vontade do importador** (comprovada) | Data do embarque ou da nacionalização | Até **1.800 dias** (art. 47, parágrafo único, II) |
+| **Recebimento antecipado de exportação brasileira não concretizada** | — | O valor <mark>pode ser devolvido ao exterior em até 360 dias</mark> ou, com **anuência prévia do pagador no exterior**, ser **convertido para outra finalidade**, observada a regulamentação tributária (art. 21, II) |
+
+  - **Pagamento antecipado de importação não concretizada (art. 21, I):** a instituição deve informar o cliente de que, se a operação não se concretizar, o comprador da moeda estrangeira deve **providenciar o retorno ao País** dos recursos.
+  - ⚠️ **Regra antiga (só pelo PDF):** no recebimento antecipado de exportação, o PDF dá três saídas em até 360 dias: embarcar a mercadoria, converter em investimento direto ou empréstimo em moeda, ou devolver os recursos ao exterior. A Res. BCB 277 fala só em devolução em 360 dias ou conversão para outra finalidade, com anuência do pagador.
+
+> [!quote]- Texto literal: Res. BCB 277/2022, arts. 21 e 47 (API de normativos do BCB, conferido em 14/12/2026)
+> **Art. 21.** Para a operação de câmbio referente a pagamento ou a recebimento antecipado: I - no caso de pagamento antecipado, a instituição autorizada a operar no mercado de câmbio deve informar o cliente de que, caso não venha a se concretizar a operação que respaldou a transferência, o comprador da moeda estrangeira deve providenciar o retorno ao País dos recursos correspondentes; II - no caso de recebimento antecipado relativo a negócio não concretizado de acordo com a finalidade originalmente indicada, a instituição autorizada a operar no mercado de câmbio deve informar o cliente de que o valor pode ser devolvido para o exterior em até trezentos e sessenta dias ou, mediante anuência prévia do pagador no exterior, ser convertido para outra finalidade, observada a regulamentação tributária aplicável.
+> **Art. 47.** O pagamento de importação pode ser realizado em reais ou em moeda estrangeira, observado que a antecipação desse pagamento pode ocorrer em até trezentos e sessenta dias anteriores à data prevista para: I - o embarque, nos casos de mercadorias importadas diretamente do exterior em caráter definitivo, inclusive sob o regime de drawback, ou quando destinadas a admissão na Zona Franca de Manaus, em Área de Livre Comércio ou em Entreposto Industrial; II - a nacionalização de mercadorias que tenham sido admitidas sob outros regimes aduaneiros especiais ou atípicos. Parágrafo único. O pagamento antecipado de importação pode ser efetuado com antecipação de até mil e oitocentos dias em relação às datas indicadas nos incisos I e II do caput nos casos de: I - máquinas e equipamentos com longo ciclo de produção ou de fabricação sob encomenda, desde que compatível com o ciclo de produção ou de comercialização do bem; ou II - comprovação de impossibilidade de embarque ou de nacionalização do bem por fatores alheios à vontade do importador.
+
+> [!abstract] Pontes
+> - [[#Câmbio, pagamentos e seguros no comércio internacional]]: contratação e liquidação do contrato de câmbio que viabiliza as remessas.
+> - [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)]]: diferença entre drawback/RECOF e demais regimes especiais como entreposto aduaneiro.
+
+### Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Remessa sem saque (`10.3`, p. 7–8, `só pelo PDF`):**
+  - **Fluxo:** após o acordo, o exportador embarca a mercadoria e envia os documentos originais **diretamente ao importador** (pelos correios), **sem intermediação bancária** e sem emissão de título de crédito. Com os documentos, o importador promove o desembaraço aduaneiro e depois remete o pagamento.
+  - **Risco × vantagem:** <mark>maior risco para o exportador</mark> (fica sem título de crédito nem retenção documental); em compensação, oferece **celeridade** e **menores despesas bancárias** (muito usada entre partes de alta confiança, como matriz e filial).
+  - **Marco à vista × a prazo** *(vale tanto para remessa sem saque quanto para cobrança documentária)*: pagamento efetuado **antes / até o desembaraço aduaneiro** = **à vista**; pagamento efetuado **após o desembaraço aduaneiro** = **a prazo**.
+- **Cobrança documentária ou cobrança (`10.4`, p. 10–11, `só pelo PDF`):**
+  - **Fluxo:** há intervenção bancária no **manuseio de documentos** (além do câmbio). O **exportador** (cliente do banco) embarca a mercadoria e entrega os documentos a um banco em sua praça, que os remete a um banco correspondente na praça do importador. O banco correspondente **só entrega os documentos ao importador** (indispensáveis ao desembaraço) após:
+    - **pagamento** (cobrança **à vista**); ou
+    - **<mark style="background:rgba(255,0,0,0.25)">aceite da cambial</mark>** (cobrança **a prazo**).
+  - Em seguida, o banco na praça do importador envia ordem de pagamento ao banco do exportador, que paga ao exportador.
+  - **Risco × custo:** mais segura para o exportador do que a remessa sem saque, porém **mais arriscada que a carta de crédito** (<mark style="background:rgba(255,0,0,0.25)">os bancos atuam como meros cobradores</mark> — não garantem o pagamento se o importador desistir/inadimplir); em contrapartida, é **mais barata** que a carta de crédito.
+
+> [!tip]- Lupa — Quadro comparativo das 4 modalidades de pagamento (como nunca errar questão situacional)
+> - **Ideia em uma frase:** escolha a modalidade cruzando **quem corre o maior risco**, **quem é o cliente do banco** e o **equilíbrio custo × urgência de caixa**.
+> - **Passo a passo (tabela-resumo):**
+>   - **Pagamento antecipado:** maior risco do **importador** | paga antes do embarque | baixo custo.
+>   - **Remessa sem saque:** maior risco do **exportador** | documentos diretos sem banco | mais rápida e barata.
+>   - **Cobrança documentária:** cliente do banco = **exportador** (banco "cobra" e retém documentos até pagamento ou aceite) | risco intermediário, custo moderado.
+>   - **Carta de crédito (crédito documentário):** cliente do banco = **importador** (banco garante pagamento ao exportador contra documentos) | **mais segura para ambos**, **maior custo**.
+> - **Erro clássico (AFRF 2003):** partes tradicionais que querem **minimizar riscos E custos** com **urgência de caixa** do exportador → a resposta é **cobrança à vista** (descarta antecipado/sem saque pelo risco, carta de crédito pelo custo alto e cobrança a prazo pelo deságio ao descontar cambiais).
+
+> [!abstract] Pontes
+> - [[P2 - Legislação Aduaneira#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]]: sem os documentos originais (retidos pelo banco na cobrança), o importador não consegue concluir o despacho/desembaraço.
+
+### Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito, segurança e custo (`10.5`, p. 15–19, `só pelo PDF`):** é a modalidade **mais segura** tanto para o exportador quanto para o importador e a de **custos mais elevados** (pela forte intervenção bancária). O **importador** (cliente do banco) pede ao Banco Emitente que emita um compromisso de pagamento em favor do **exportador** (beneficiário), condicionado ao cumprimento rigoroso dos termos e apresentação de documentos conformes.
+- **Princípios estruturais da carta de crédito:**
+  1. **Autonomia:** <mark style="background:rgba(255,0,0,0.25)">é independente do contrato comercial de compra e venda subjacente</mark> — <mark>subsiste mesmo se o contrato comercial estiver sendo questionado judicialmente</mark>.
+  2. **Formalidade documental:** o pagamento é feito **contra documentos conformes** (nunca contra mercadorias/serviços); **os bancos não inspecionam mercadorias**, apenas examinam minuciosamente os documentos.
+  3. **Regime da `UCP 600` (Câmara de Comércio Internacional — CCI):** como a CCI é entidade privada, a `UCP 600` tem aplicação **facultativa** — só rege a carta de crédito se houver **menção expressa** no texto (uma vez mencionada, vincula as partes salvo modificação/exclusão expressa). Sob a `UCP 600`, as cartas de crédito são <mark>sempre compromissos irrevogáveis</mark>, mesmo sem indicação expressa.
+- **Os 7 atores da carta de crédito sob a `UCP 600` (p. 16–18):**
+
+| Ator | Papel na operação | Obrigação de pagar? |
+|---|---|---|
+| **Requerente** | Importador que solicita a emissão da carta. | Paga ao Banco Emitente ao receber os documentos (não liquida a carta perante o exportador). |
+| **Beneficiário** | Exportador em favor de quem o crédito é emitido. | Recebe contra apresentação conforme de documentos. |
+| **Banco Emitente** | Emite a carta a pedido do requerente. | **SIM — obrigado desde a emissão.** Assume o risco de inadimplência do importador e deve reembolsar o Banco Designado (ou pagar diretamente ao beneficiário). |
+| **Banco Avisador** | Verifica a autenticidade aparente do crédito e comunica/entrega ao beneficiário. | **NÃO** assume obrigação de pagamento (pode acumular com Designado). |
+| **Banco Designado** | Autorizado pelo Emitente a analisar documentos e efetuar o pagamento. | **NÃO é obrigado** (designação = autorização, não obrigação — salvo se também for Confirmador). |
+| **Banco Confirmador** *(opcional)* | Agrega sua confirmação ao crédito (usado quando há risco do Emitente ou do país do importador). | **SIM — obrigação própria e independente (NÃO subsidiária).** Diante de apresentação conforme, paga diretamente ao exportador (carta de crédito **confirmada**). |
+| **Banco Reembolsador** *(opcional)* | Por conveniência operacional, reembolsa o Designado em nome do Emitente. | Se falhar no reembolso, o **Banco Emitente continua responsável**. |
+
+- ***Red Clause* (cláusula vermelha — p. 18–19):** cláusula especial inserida na carta de crédito que permite <mark>pagamento antecipado total ou parcial ao exportador antes mesmo do embarque</mark> (sem apresentação de documentos), para fornecer capital/suporte financeiro à aquisição ou fabricação do produto a exportar. *(⚠️ Não é "50% no ato do embarque"!)*
+
+> [!tip]- Lupa — Quem É obrigado a pagar na carta de crédito? (e a armadilha do Banco Confirmador)
+> - **Ideia em uma frase:** dos 5 bancos possíveis na `UCP 600`, apenas **Emitente** (sempre) e **Confirmador** (quando existe) têm **obrigação jurídica de pagar** — e ambos respondem de forma **própria e independente**.
+> - **Passo a passo:**
+>   1. **Emitente:** obrigado desde o nascimento da carta; o risco de calote do importador é **dele**.
+>   2. **Avisador:** só confere autenticidade aparente e entrega o aviso → **zero obrigação de pagar**.
+>   3. **Designado:** recebe **autorização** para conferir documentos e pagar → **não é obrigado** (a menos que confirme).
+>   4. **Confirmador (opcional):** adiciona garantia própria → obrigação **independente, NÃO subsidiária** (o exportador pode cobrar dele direto com apresentação conforme, sem esperar calote do Emitente!).
+>   5. **Reembolsador (opcional):** mero pagador operacional entre bancos; se falhar, o Emitente responde.
+> - **Erro clássico:** confundir carta de crédito (cliente = **importador**) com cobrança documentária (cliente = **exportador**), ou dizer que a liquidação da carta é responsabilidade do importador (`ACE 1997`, errada), ou que a `UCP 600` incide automaticamente sem menção expressa (`AFRF 2003`, errada).
+
+> [!abstract] Pontes
+> - [[#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]]: confronto direto entre cobrança documentária e crédito documentário.
+
+### Créditos back-to-back e contas de não residentes em reais (ex-CC5)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Créditos *back-to-back* (`10.6`, p. 29, `só pelo PDF`):**
+  - Não são uma modalidade autônoma de pagamento nem "um tipo de carta de crédito", mas sim uma <mark>forma de financiamento baseada em duas cartas de crédito</mark> em operação triangular.
+  - **Mecânica:** o importador obtém uma **1ª carta de crédito** em favor do exportador; este, precisando comprar a mercadoria de um produtor local, usa a 1ª carta como **garantia** junto a um banco em sua praça para emitir uma **2ª carta de crédito** em favor do produtor local.
+- **Contas de não residentes em reais (`10.7`, p. 30; conferido em 13/12/2026 na `Lei 14.286/2021`, art. 6º (Planalto), e na `Resolução BCB 277/2022`, arts. 67 a 68-A (API de normativos do BCB)):**
+  - **Abertura (art. 67):** banco autorizado a operar câmbio abre, mantém e encerra conta de depósito ou de pagamento em reais de não residente <mark>nas mesmas condições da conta de residente</mark>. Na conta de pagamento **pré-paga**, cada movimentação vai até **R$ 100.000,00**, salvo a que tiver como contrapartida compra ou venda de moeda estrangeira.
+  - **Interesse de terceiro (art. 68; Lei 14.286, art. 6º):** <mark>só é permitido se a conta for de instituição domiciliada ou com sede no exterior, sujeita a regulação e supervisão financeira no país de origem, mantida em banco autorizado a operar câmbio</mark>. Fora disso, a conta só movimenta recursos do próprio titular. Nesse caso, o banco pode pedir ou dispensar documentos conforme sua avaliação e os guarda por **10 anos** contados do fim do exercício. Acima de **R$ 10.000,00**, a contrapartida tem de ser conta em instituição autorizada pelo BCB ou instituição de pagamento do Pix (cheque permitido; conta pós-paga não); até R$ 10.000,00, qualquer meio, inclusive espécie. A finalidade da movimentação é informada quando o Anexo II exige (art. 68-A).
+  - **Histórico:** até **1996** essas contas eram chamadas de **"contas CC5"** (nomenclatura em desuso). ⚠️ O **cadastro obrigatório no SISBACEN** e as características de "pronta identificação" que o PDF traz vinham da `Circular 3.691/2013`, revogada pela `Res. BCB 277/2022` (art. 86), e não aparecem no texto atual.
+
+> [!quote]- Texto literal: Lei 14.286/2021, art. 6º; Resolução BCB 277/2022, arts. 67 e 68 (Planalto e BCB, 13/12/2026)
+> **Lei 14.286**, Art. 6º Na forma do regulamento a ser editado pelo Banco Central do Brasil, os bancos autorizados a operar no mercado de câmbio poderão dar cumprimento a ordens de pagamento em reais recebidas do exterior ou enviadas para o exterior, por meio da utilização de contas em reais mantidas nos bancos, de titularidade de instituições domiciliadas ou com sede no exterior e que estejam sujeitas à regulação e à supervisão financeira em seu país de origem.
+>
+> **Res. BCB 277**, Art. 67. As instituições autorizadas a operar no mercado de câmbio podem abrir, manter e encerrar contas de depósito e contas de pagamento em reais tituladas por não residentes nas mesmas condições nas quais podem abrir e manter tais contas tituladas por residentes, ressalvadas as disposições deste Título.
+> Parágrafo único. Cada movimentação em conta de pagamento pré-paga em reais de que trata este Título é limitada a R$100.000,00 (cem mil reais), excetuada movimentação em contrapartida a operação de compra ou de venda de moeda estrangeira.
+> Art. 68. A movimentação de recurso de interesse de terceiro em conta de que trata este Título somente é permitida se a conta for titulada por instituição domiciliada ou com sede no exterior sujeita à regulação e à supervisão financeira em seu país de origem e mantida em banco autorizado a operar no mercado de câmbio, observado que, neste caso, a instituição mantenedora da conta: I - pode requisitar ou dispensar, conforme sua avaliação, informações e documentos comprobatórios, considerando a avaliação do cliente e as características da operação; e II - deve manter à disposição do Banco Central do Brasil e conservar pelo período mínimo de dez anos, contados do término do exercício em que ocorra a movimentação, as informações e documentos comprobatórios que tenham sido coletados. (Redação dada pela Resolução BCB nº 337, de 22/8/2023)
+> § 1º A movimentação de que trata o caput de valor superior a R$10.000,00 (dez mil reais) deve ter como contrapartida crédito ou débito à conta de depósito ou de pagamento mantida em instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil ou em instituições de pagamento que, em virtude de sua adesão ao Pix, integrem o SPB, observado que referida movimentação: I - também pode ser realizada por meio de cheque de emissão do pagador, na forma de sua regulamentação; II - não é permitida em contrapartida a crédito à conta de pagamento pós-paga.
+> § 2º A movimentação de que trata o caput de até R$10.000,00 (dez mil reais) pode ser realizada com qualquer meio de pagamento em uso no mercado financeiro, inclusive espécie, observado o inciso II do § 1º.
+
+> [!abstract] Pontes
+> - [[#Mercado cambial brasileiro: CMN/BACEN, instituições autorizadas, contrato de câmbio e hipóteses sem contrato]]: operações em reais entre residentes e não residentes integram o mercado cambial brasileiro e dispensam contrato de câmbio.
+
+### Capitais internacionais (CEP e CBE), garantias nos pagamentos e seguros internacionais (Transporte e SCE / FGE / ABGF)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Capitais Internacionais (`11.5`, p. 33–35, `só pelo PDF` — competência privativa do BACEN):**
+  - **CEP (Capitais Estrangeiros no País):** registrados no BCB de forma **declaratória e individualizada** (não agregada!), em moeda estrangeira ou nacional.
+  - **CBE (Capitais Brasileiros no Exterior / Disponibilidades no Exterior):** aplicações por residentes no Brasil são **livres** (cumpridas as exigências legais e observada a fundamentação econômica, art. 3º) e sujeitam-se a **declaração periódica** ao BCB (`Resolução BCB 279/2022`, conferida em 14/12/2026; o PDF cita a `Resolução CMN 3.854/2010`, revogada):
+    - Montante **≥ US$ 1.000.000,00** na data-base de **31/12** → declaração **anual** (art. 10);
+    - Montante **≥ US$ 100.000.000,00** nas datas-base de **31/3, 30/6 e 30/9** → declaração **trimestral** (art. 11; **sem dispensar** a declaração anual, que cobre 31/12!);
+    - **Prazos de envio:** anual de <mark>15/2 a 5/4</mark> do ano seguinte à data-base (art. 13); trimestrais de 30/4 a 5/6 (data-base 31/3), de 31/7 a 5/9 (30/6) e de 31/10 a 5/12 (30/9) (art. 14);
+    - **Conta conjunta ou condomínio:** cada titular considera o **valor integral** do ativo para saber se é obrigado a declarar, mas declara **só a sua parcela**, mesmo que ela fique abaixo do piso (art. 12, parágrafo único);
+    - **Modalidades:** a Res. BCB 279 admite **qualquer modalidade regularmente praticada no mercado internacional** (art. 2º). A lista de **8 modalidades** do PDF (depósito, empréstimo em moeda, financiamento, arrendamento mercantil financeiro, investimento direto, investimento em portfólio, derivativos e outros investimentos, incl. imóveis) segue **só pelo PDF**;
+    - **Guarda de documentos:** <mark>10 anos</mark> contados da **data-base da declaração** (art. 15); a documentação dos fluxos e estoques também, por **10 anos** contados da conclusão da operação (art. 3º, parágrafo único). ⚠️ O PDF traz **5 anos**, pela norma revogada.
+
+> [!quote]- Texto literal: Res. BCB 279/2022, arts. 10, 11, 13 e 15 (API de normativos do BCB, conferido em 14/12/2026)
+> **Art. 10.** A declaração anual deve ser enviada quando os capitais brasileiros no exterior, na data-base anual, totalizarem quantia igual ou superior a US$1.000.000,00 (um milhão de dólares dos Estados Unidos da América) ou seu equivalente em outras moedas. Parágrafo único. A data-base da declaração anual é 31 de dezembro.
+> **Art. 11.** A declaração trimestral deve ser enviada quando os capitais brasileiros no exterior, na data-base trimestral, totalizarem quantia igual ou superior a US$100.000.000,00 (cem milhões de dólares dos Estados Unidos da América) ou seu equivalente em outras moedas. Parágrafo único. As datas-bases das declarações trimestrais são 31 de março, 30 de junho e 30 de setembro.
+> **Art. 13.** O período para o envio da declaração anual é de 15 de fevereiro a 5 de abril do ano subsequente à data-base.
+> **Art. 15.** O responsável pela prestação de informações nos termos deste Capítulo deve manter, pelo prazo de 10 (dez) anos contados a partir da data-base da declaração, a documentação comprobatória utilizada para respaldar as informações prestadas, para apresentação ao Banco Central do Brasil, quando solicitada.
+
+- **Riscos e garantias em pagamentos internacionais (`11.6`, p. 35–39, complemento à Nota 08):**
+  - Pagamentos ocorrem sem movimentação física de moeda, via **contas recíprocas** entre bancos correspondentes.
+  - **3 riscos específicos:** **financeiros** (atraso/não pagamento), **operacionais** (entrega da mercadoria) e **políticos** (instabilidades/mudanças cambiais ou conflitos).
+  - **Instrumentos atenuantes:** *inspeção pré-embarque*; **garantia de antecipação de pagamento (ou garantia de reembolso)** (garante devolução do valor pago pelo comprador no pagamento antecipado); e **garantia de desempenho** (paga quantia ao comprador em caso de falha do vendedor).
+  - **Saque / cambial:** na linguagem bancária, designa a **letra de câmbio** (ordem de pagamento à vista ou a prazo; sacador → sacado/aceitante → beneficiário).
+  - **Ranking decrescente de garantia financeira para o exportador (`Consulplan 2008`):** `1º Pagamento antecipado` > `2º Carta de crédito` > `3º Cobrança à vista` > `4º Remessa sem saque`.
+- **Seguros Internacionais (`11.7`, p. 39–40, `só pelo PDF`):**
+
+| Modalidade | O que cobre | Regulação / Operação |
+|---|---|---|
+| **Seguro Transporte Internacional** | Cobertura básica: perdas/danos por acidentes durante o transporte. Cobertura ampla: inclui operações de **carga e descarga**. | Oferecido por seguradoras privadas; regulado por **SUSEP** e **CNSP**. |
+| **SCE — Seguro de Crédito à Exportação** | Indeniza o <mark>exportador</mark> (nunca o importador!) por **perdas líquidas definitivas** pelo não recebimento de crédito concedido a cliente no exterior; cobre **riscos comerciais, políticos e extraordinários**. | **Menor custo** entre garantias às vendas externas; aceito por bancos para facilitar **ACE, BNDES-Exim e PROEX**; contratado pelo exportador ou pela instituição financeira; garantia concedida pela **União** com lastro no **FGE** (Fundo de Garantia à Exportação) e análise operacional pela **ABGF** (Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A.). |
+
+> [!abstract] Pontes
+> - [[#Pagamentos internacionais e mercado de câmbio]]: fluxo completo das 4 modalidades (pagamento antecipado, remessa sem saque, cobrança documentária e carta de crédito / UCP 600).
+> - [[#Acordo sobre Inspeção Pré-Embarque (PSI): conceito, obrigações dos Membros usuários e verificação de preços (arts. 1º e 2º)]]: regramento OMC da inspeção pré-embarque.

@@ -64,10 +64,14 @@ Facilitadores de leitura da lei seca: [[Resumo EC 132-2023 Reforma Tributaria (V
 |   3   | LC 214: Modalidades de Extinção, Pagamento Indevido, Ressarcimento, Não Cumulatividade e Regimes de Apuração                                                                       |
 |   4   | LC 214: Operacionalização, Cashback, Cesta Básica Nacional, <mark style="background:rgba(255,0,0,0.25)">Importações e Exportações</mark>                                                                                              |
 |   5   | LC 214: <mark style="background:rgba(255,0,0,0.25)">Administração do IBS e da CBS e Imposto Seletivo</mark>                                                                                                                           |
-|   6   | LC 214: Regimes Diferenciados e Específicos                                                                                                                                        |
 |   7   | LC 214: Regimes Aduaneiros Especiais, ZPE, Regime dos Bens de Capital, Regimes Diferenciados da CBS, ZFM e ALC                                                                     |
-|   8   | LC 214: Devolução ao Turista Estrangeiro, PNCT, Penalidades do Split Payment, Compras Governamentais, Avaliação Quinquenal, Compensação de Eventual Redução e Comitê Gestor do IBS |
 |   9   | EC 132: Demais Disposições (regime de transição, ITCMD, IPVA, contribuições, etc.)                                                                                                 |
+
+> [!info] Por onde estudar
+> 1. [[P2 - Direito Tributário]]: tributo, competência, limitações, legislação, obrigação e crédito.
+> 2. Tributos da União em [[P2 - Legislação Tributária Federal]]: IR, CSLL, PIS/COFINS, IPI, IOF, ITR e CIDE.
+> 3. CBS e Imposto Seletivo em [[P2 - Reforma Tributária]], pelo índice em [[P2 - Legislação Tributária Federal#CBS e Imposto Seletivo (itens 8 e 9 do programa da RFB)]].
+> 4. Por último: Comitê Gestor, ITCMD e distribuição do IBS, que não aparecem pelo nome no edital.
 
 # BLOCO 1 . EC 132: IBS, CBS e Comitê Gestor
 
@@ -1124,6 +1128,90 @@ O inciso VIII do § 1º do art. 225 manda <mark style="background:#fff88f">mante
 > - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]] — a tributação de bens prejudiciais ao meio ambiente, no outro extremo.
 
 
+## ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)
+- [ ] status [dom:: 2] [peso:: 3]
+
+**A ideia em uma frase:** a troca é <mark style="background:#fff88f">gradual</mark>: teste em 2026, CBS e Imposto Seletivo em 2027, queda do ICMS e do ISS de 2029 a 2032 e fim dos dois em 2033.
+
+**Art. 124:** a transição para IBS e CBS segue os arts. 125 a 133 do ADCT; a CBS é instituída pela <mark style="background:#fff88f">mesma LC</mark> do IBS.
+
+| Quando | O que acontece |
+| --- | --- |
+| <mark style="background:#fff88f">2026</mark> | IBS à alíquota estadual de <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">0,1%</mark></mark> e CBS de <mark style="background:#fff88f">0,9%</mark> (art. 125) |
+| <mark style="background:#fff88f">2027</mark> | Cobram-se <mark style="background:#fff88f">CBS</mark> e <mark style="background:#fff88f">Imposto Seletivo</mark>; extintos <mark style="background:#fff88f">PIS, COFINS e PIS/COFINS-Importação</mark> (desde que instituída a CBS); <mark style="background:#fff88f">IPI</mark> com alíquotas reduzidas a zero, exceto produtos com industrialização incentivada na ZFM, e sem incidir cumulativamente com o Imposto Seletivo (art. 126). ⚠️ As alíquotas do Seletivo produzem efeitos a partir de **2/2/2027** (Lei 15.588/2026, art. 40, III) |
+| <mark style="background:#fff88f">2027 e 2028</mark> | IBS: <mark style="background:#fff88f">0,05%</mark> estadual + <mark style="background:#fff88f">0,05%</mark> municipal; CBS reduzida em <mark style="background:#fff88f">0,1 ponto percentual</mark> (art. 127) |
+| <mark style="background:#fff88f">2029 a 2032</mark> | Alíquotas de <mark style="background:#fff88f">ICMS e ISS</mark> fixadas em <mark style="background:#fff88f">9/10</mark> (2029), <mark style="background:#fff88f">8/10</mark> (2030), <mark style="background:#fff88f">7/10</mark> (2031) e <mark style="background:#fff88f">6/10</mark> (2032) das fixadas nas respectivas legislações (art. 128) |
+| <mark style="background:#fff88f">2033</mark> | <mark style="background:#fff88f">Extintos ICMS e ISS</mark> (art. 129) |
+
+**2026 (art. 125):**
+- o valor recolhido é <mark style="background:#fff88f">compensado</mark> <mark class="prova" style="background:rgba(0,170,170,0.28)">com COFINS (art. 195, I, "b"), PIS/COFINS-Importação (art. 195, IV) e PIS (art. 239); sem débitos suficientes, compensa com qualquer outro tributo federal ou é</mark> <mark style="background:#fff88f">ressarcido em até 60 dias</mark>, mediante requerimento;
+- a arrecadação do IBS de 2026 <mark style="background:#fff88f">não observa vinculações, repartições e destinações</mark> da Constituição e é aplicada integral e sucessivamente: (I) no financiamento do Comitê Gestor (art. 156-B, § 2º, III); (II) na composição do Fundo de Compensação de Benefícios Fiscais;
+- quem cumprir as obrigações acessórias pode ser <mark style="background:#fff88f">dispensado do recolhimento</mark>, nos termos de LC.
+
+**2029 a 2032 (art. 128):** benefícios e incentivos de ICMS e ISS não alcançados pelo caput são reduzidos na mesma proporção (§ 1º); os benefícios do art. 3º da LC 160/2017 são reduzidos nessa forma, <mark style="background:#fff88f">sem</mark> a redução do § 2º-A (§ 2º); ficam mantidos até 31/12/2032 os percentuais já reduzidos (§ 3º).
+
+> [!quote]- Texto literal: Art. 125 (Resumo EC 132, p. 43)
+>
+> Art. 125. Em 2026, o IBS será cobrado à alíquota estadual de 0,1% e a CBS, ambos da Constituição Federal, será cobrada à alíquota de 0,9%.
+>
+> §1º O montante recolhido na forma do caput será compensado com o valor devido das contribuições previstas no art. 195, I, "b" (COFINS), e IV (PIS/COFINS-Importação), e da contribuição para o Programa de Integração Social a que se refere o art. 239 (PIS), ambos da Constituição Federal.
+>
+> §2º Caso o contribuinte não possua débitos suficientes para efetuar a compensação de que trata o § 1º, o valor recolhido poderá ser compensado com qualquer outro tributo federal ou ser ressarcido em até 60 (sessenta) dias, mediante requerimento.
+>
+> §3º A arrecadação do IBS da Constituição Federal decorrente do disposto no caput deste artigo não observará as vinculações, repartições e destinações previstas na Constituição Federal, devendo ser aplicada, integral e sucessivamente, para:
+>
+> I - o financiamento do Comitê Gestor do Imposto sobre Bens e Serviços, nos termos do art. 156-B, § 2º, III, da Constituição Federal;
+>
+> II - compor o Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscais do imposto de que trata o art. 155, II, da Constituição Federal.
+>
+> §4º Durante o período de que trata o caput, os sujeitos passivos que cumprirem as obrigações acessórias relativas aos tributos referidos no caput poderão ser dispensados do seu recolhimento, nos termos de lei complementar.
+
+> [!quote]- Texto literal: Arts. 126 a 129 (IMPORTANTE no art. 126) (Resumo EC 132, pp. 44–45)
+>
+> Art. 126. A partir de 2027:
+>
+> I - serão cobrados:
+>
+> a) a CBS;
+>
+> b) o Imposto Seletivo;
+>
+> II - serão extintas as contribuições: PIS, COFINS) e PIS/COFINS Importação, desde que instituída a contribuição referida na alínea "a" do inciso I (CBS);
+>
+> III - o IPI:
+>
+> a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e b) <mark style="background:#fff88f">não incidirá de forma cumulativa com o Imposto Seletivo</mark>.
+>
+> Art. 127. Em 2027 e 2028, o IBS será cobrado à <mark style="background:rgba(255,0,0,0.25)">alíquota estadual de 0,05% e à alíquota municipal de 0,05%</mark>. Parágrafo único. No período referido no caput, a alíquota da CBS será <mark style="background:rgba(255,0,0,0.25)">reduzida em 0,1 ponto percentual</mark>.
+>
+> Art. 128. De 2029 a 2032, as alíquotas do ICMS e ISS, serão fixadas nas seguintes proporções das alíquotas fixadas nas respectivas legislações: - 9/10 em 2029; - 8/10 em 2030; - 7/10 em 2031; - 6/10 em 2032.
+>
+> § 1º Os benefícios ou os incentivos fiscais ou financeiros relativos ao ICMS e ISS não alcançados pelo disposto no caput deste artigo serão reduzidos na mesma proporção.
+>
+> § 2º Os benefícios e incentivos fiscais ou financeiros referidos no art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017, serão reduzidos na forma deste artigo, não se aplicando a redução prevista no § 2º-A do art. 3º da referida Lei Complementar.
+>
+> § 3º Ficam mantidos em sua integralidade, até 31 de dezembro de 2032, os percentuais utilizados para calcular os benefícios ou incentivos fiscais ou financeiros já reduzidos por força da redução das alíquotas, em decorrência do disposto no caput.
+>
+> Art. 129. Ficam extintos, a partir de 2033, o ICMS e ISS.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q111 (gab. A · preliminar) e IBAM 2026 · Bragança Paulista · Q36 (gab. C · oficial)
+> **Trecho usado:** "2029 a 2032 | Alíquotas de ICMS e ISS fixadas em 9/10 (2029), 8/10 (2030), 7/10 (2031) e 6/10 (2032)"
+> **Q111 (Guarulhos, 2026) — como cobrou:** conceito — a certa é "(A) ela será gradativa, com redução dos tributos atuais e aumento progressivo do novo IBS."; as erradas trocam o ritmo e quem o fixa: "gradativa em relação ao ISS e imediata em relação ao ICMS" (B), "cronograma a ser fixado pelos Estados e Municípios" (C), "de forma imediata a partir de janeiro de 2.027" (D) e "apenas em relação às obrigações acessórias" (E).
+> **Q36 (Bragança, 2026) — como cobrou:** conceito — V/F sobre a transição (gab. C: V, V, V, F). O item I (fiscalizar ISSQN, "gradualmente extinto", e IBS, "implementado de forma progressiva") é o que a nota cobre. Dívida Ativa de ISSQN após a extinção (II) e Certidão Negativa depois da extinção (III) não estão na nota.
+> **Lastro:** Q111: PDF p. 13 · Q111 · Q36: Caderno tipo 3, p. 18 · Q36
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q125 (gab. D · preliminar)
+> **Trecho usado:** "sem débitos suficientes, compensa com qualquer outro tributo federal ou é ressarcido em até 60 dias"
+> **Como cobrou:** conceito — a certa é "(D) o montante recolhido do IBS e da CBS será compensado com o valor devido, no mesmo período de apuração, a título de PIS e de COFINS ou compensado com débitos de outro tributo federal na hipótese de o contribuinte não apurar valor a recolher"; as erradas trocam quem recolhe ou fecham as saídas: "somente as empresas optantes pelo simples nacional" (A), "exclusivamente pela modalidade de ressarcimento" (B), "somente as empresas tributadas pelo regime do lucro real" (C) e "em hipótese alguma" (E).
+> **Lastro:** PDF p. 16 · Q125
+
+> [!tip]- Lupa de prova: 2026: compensar ou ressarcir, sem "exclusivamente"
+> **O padrão:** a certa descreve a compensação do valor recolhido em 2026 (PIS e COFINS e, sem débitos, outro tributo federal); as erradas restringem quem recolhe ou fecham uma saída só. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (B) "exclusivamente pela modalidade de ressarcimento"; (E) "não será objeto de ressarcimento ou compensação a favor do contribuinte em hipótese alguma"; (A) "somente as empresas optantes pelo simples nacional"; (C) "somente as empresas tributadas pelo regime do lucro real".
+> **Como resolver:** em 2026 o valor recolhido é compensado com COFINS, PIS/COFINS-Importação e PIS; sem débitos suficientes, compensa com qualquer outro tributo federal ou é ressarcido em até 60 dias, mediante requerimento (ADCT, art. 125, §§1º e 2º). "Exclusivamente", "somente" e "em hipótese alguma" não cabem nessa regra.
+
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 42–45.*
+
 ## Disposições Preliminares. IBS/CBS sobre Operações I
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1280,98 +1368,10 @@ Uma única lei complementar institui IBS e CBS — LC nº 214/2025, promulgada e
 
 | Pergunta | Onde está no bloco |
 | --- | --- |
-| Incide ou não? | arts. 5º e 6º, com a regra das doações |
-| Onde? | art. 11, § 3º |
-| Sobre quanto? | arts. 12 e 13 |
-| Quem responde? | art. 22 (plataformas digitais) |
-
-		Art. 5º O IBS e a CBS também **incidem** sobre as seguintes operações:
-(...)
-II - **fornecimento** de brindes e **bonificações;**
-(...)
-§ 1º O disposto no inciso II do caput deste artigo:
-**I -** não se aplica à**s bonificações que constem do respectivo documento fiscal e que não dependam de evento posterior**; e
-**II - aplica-se ao bem dado em bonificação sujeito a alíquota específica por unidade de medida, inclusive na hipótese do inciso I deste parágrafo.**
-
-	Então, quanto às doações sem contraprestação em benefício do doador:
-- **Regra geral:** **Não incide IBS e CBS**
-	**Ressalva:** Caso a <font color="#ff0000">doação</font> 
-	tenha por **objeto** bens ou serviços que 
-	tenham **permitido** a apropriação de créditos pelo **doador**
-	**Inclusive** na produção
-	Será **tributada** com basenNo **valor de mercado** do bem ou serviço doado;
-	**OU**
-	**Por opção do contribuinte**, **os créditos serão anulados**
-
-	Art. 6º, LC 214/25
-**Não incidência** ocorre quando determinado fato encontra-se fora do campo de incidência do tributo. Difere da imunidade (limitação constitucional) e da isenção (dispensa legal).
-O IBS e a CBS **não incidem** sobre:
-
-- Fornecimento de serviços por pessoas físicas em decorrência de **relação de emprego** ou de sua **atuação como administradores ou membros de conselhos** de administração e fiscal e **comitês de assessoramento** do conselho de administração do contribuinte previstos em lei
-- <mark class="prova" style="background:rgba(0,170,170,0.28)">Transferências de bens entre **estabelecimentos do mesmo contribuinte**</mark>
-- **Operações societárias**: baixa, liquidação e transmissão de participações; fusão, cisão e incorporação; integralização e devolução de capital
-    - **Exceção**: transferências de bens adquiridos com crédito a sócios não contribuintes regulares (norma antielisiva)
-- **Rendimentos financeiros** <mark style="background:rgba(240, 200, 0, 0.2)">(exceto quando incluídos no regime específico de serviços financeiros ou na regra de juros, multas, acréscimos e encargos)</mark>
-- Recebimento de **dividendos e de juros sobre capital próprio**, de **juros** ou **remuneração ao capital pagos pelas cooperativas** e os **resultados de avaliação de participações societárias** <mark style="background:rgba(240, 200, 0, 0.2)">(exceto transmissão com crédito)</mark>
-- Demais operações com **(TVM) títulos ou valores mobiliários** (exceto regime específico de serviços financeiros e previsões expressas na LC 214)
-- Transferências de **recursos públicos e demais bens públicos** para organizações da sociedade civil sem fins lucrativos
-- **Destinação de recursos por sociedade cooperativa** para os fundos previstos em lei e reversão dos recursos dessas reservas
-- **Repasses da cooperativa para os seus associados** e **distribuição em dinheiro das sobras** apuradas em demonstração de resultado
-
-		Art. 11. Considera-se local da operação com:
-(...)
-§ 3º Para fins desta Lei Complementar, **considera-se local do domicílio principal do adquirente** **ou, conforme o caso, do destinatário**:
-I - **o local constante do cadastro com identificação única de que trata o art. 59 desta Lei Complementar, que deverá considerar:**
-a) **para as pessoas físicas**, **o local da sua habitação permanente ou, na hipótese de inexistência** ou de mais de uma habitação permanente**, o local onde as suas relações econômicas forem mais relevantes**; e
-b) **para as pessoas jurídicas e entidades sem personalidade jurídica,** conforme aplicável, o local de cada estabelecimento para o qual seja fornecido o bem ou serviço;
-
-	Art. 12. A base de cálculo do IBS e da CBS é o valor da operação, salvo disposição em contrário prevista nesta Lei Complementar:
-§ 1º **O valor da operação compreende o valor integral cobrado pelo fornecedor a qualquer título, inclusive os valores correspondentes a:**
-I - acréscimos decorrentes de ajuste do valor da operação;
-(...)
-**§ 2º Não integram a base de cálculo do IBS e da CBS:**
-(...)
-IV - os reembolsos ou ressarcimentos recebidos por valores pagos relativos a operações por <font color="#ff0000">conta e ordem ou em nome de terceiros</font>, desde que a documentação fiscal relativa a essas operações <mark style="background:#d3f8b6">seja emitida em nome do terceiro</mark>; e
-
-	Art. 13. O valor da operação será arbitrado pela administração tributária quando:
-(...)
-Parágrafo único. **Para fins do arbitramento** de que trata este artigo, a base de cálculo do IBS e da CBS **será**:
-I - **o valor de mercado dos bens ou serviços fornecidos**, entendido como o valor praticado em operações comparáveis entre partes não relacionadas; **ou**
-	**II - quando não estiver disponível o valor de que trata o inciso I deste parágrafo, aquela calculada:**
-	a) com base no custo do bem ou serviço, acrescido das despesas indispensáveis à manutenção das atividades do sujeito passivo ou do lucro bruto apurado com base na escrita contábil ou fiscal; **ou**
-	b) **pelo valor fixado por órgão competente, pelo preço final a consumidor sugerido pelo fabricante ou importador ou pelo preço divulgado ou fornecido** **por entidades representativas dos respectivos setores, conforme o caso**
-
-![[Pasted image 20260822151717.png]]
-
-	Art. 22. As plataformas digitais, ainda que domiciliadas no exterior, são responsáveis pelo pagamento do IBS e da CBS relativos às operações e importações realizadas por seu intermédio, nas seguintes hipóteses:
-(...)
-§ 1º Considera-se <mark style="background:rgba(240, 200, 0, 0.2)">plataforma digital</mark> aquela que ? 
-I - **atua como intermediária entre fornecedores e adquirentes nas operações e importações realizadas de forma não presencial ou por meio eletrônico**; **E**
-II - **controla um ou mais dos seguintes elementos essenciais à operação**:
-**a) cobrança;**
-**b) pagamento;**
-**c) definição dos termos e condições; ou**
-**d) entrega.**  #flashcard 
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q36 (gab. C · preliminar)
-> **Trecho usado:** "Fornecimento de serviços por pessoas físicas em decorrência de relação de emprego ou de sua atuação como administradores"
-> **Como cobrou:** rol — a certa é «(C) sobre o fornecimento de serviços, realizado por pessoa física, em decorrência de sua atuação como administrador ou membro de conselhos de administração e fiscal»; (B), (D) e (E) tratam como não incidência o que é operação onerosa
-> **Lastro:** PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q36]]
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q36 (gab. B · preliminar)
-> **Trecho usado:** "Então, quanto às doações sem contraprestação em benefício do doador:"
-> **Como cobrou:** literalidade — a certa é "(B) na doação com contraprestação em benefício do doador"
-> **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q36]]
-
-> [!tip]- Lupa de prova: doação só entra com contraprestação
-> **O padrão:** o art. 5º da LC 214 (fornecimentos não onerosos que entram) voltou em mais de uma prova
-> **A armadilha:** (E) "na renúncia pura e simples à herança, em favor do monte"
-> **Como resolver:** a doação sem contraprestação está fora; com contraprestação em benefício do doador, incide (art. 5º)
-
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q24 (gab. B · preliminar)
-> **Trecho usado:** "Transferências de bens entre estabelecimentos do mesmo contribuinte"
-> **Como cobrou:** rol — soma de sentenças sobre o art. 6º: I (serviços de PF por relação de emprego ou como administradores) e IV (transferência entre estabelecimentos; fusão, cisão e incorporação) são verdadeiras; a II erra ao dizer que a doação sem contraprestação não incide "mesmo que" os bens tenham dado crédito ao doador; a III erra em "sempre isentos". A certa é "(B) As afirmações I e IV são verdadeiras e a afirmação III é falsa".
-> **Lastro:** PDF p. 12 · Q24
+| Incide ou não? | [[#Hipóteses de incidência: operação onerosa (art. 4º)\|art. 4º]], [[#Fornecimento não oneroso e partes relacionadas (art. 5º)\|5º]] (doações) e [[#Não incidência: complementos (art. 6º)\|6º]] |
+| Onde? | [[#Local da operação (art. 11)\|art. 11]] |
+| Sobre quanto? | [[#Base de cálculo: complementos (arts. 12 e 13)\|arts. 12 e 13]] |
+| Quem responde? | [[#Sujeição passiva: contribuintes e plataformas digitais (arts. 21 a 23)\|arts. 21 a 23]] (plataformas: art. 22) |
 
 ## Hipóteses de incidência: operação onerosa (art. 4º)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1405,7 +1405,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 ## Fornecimento não oneroso e partes relacionadas (art. 5º)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-22
 
-> O inciso II (**brindes e bonificações**) e o §1º já estão acima, no texto colado do BLOCO 2. Aqui, o restante.
+> O inciso II (**brindes e bonificações**) e o §1º estão no fim deste tópico. Antes, o restante.
 
 - Incidem também sobre o **fornecimento não oneroso ou a valor inferior ao de mercado** (inciso I): (a) de bens e serviços **adquiridos** pelo contribuinte que tenham permitido crédito, para o próprio contribuinte PF, para PF sócia, acionista, administradora ou membro de conselho ou comitê, para empregados e para cônjuges, companheiros ou parentes até o 3º grau dessas pessoas; (b) de bens e serviços **produzidos ou prestados** pelo contribuinte para sócios, administradores, conselheiros e empregados, e para os cônjuges e parentes até o 3º grau; (c) demais hipóteses da LC. *(Resumo LC 214 Tít. I, p. 10)*
 - Inciso III: **transmissão** a sócio ou acionista que não seja contribuinte do regime regular, por devolução de capital, dividendos *in natura* ou de outra forma, de bens cuja aquisição permitiu crédito, inclusive na produção. Inciso IV: demais fornecimentos não onerosos ou a valor inferior ao de mercado por contribuinte a **parte relacionada**. *(Resumo LC 214 Tít. I, p. 10)*
@@ -1414,14 +1414,71 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - §4º: *entidade* compreende PF, PJ e entidades sem personalidade jurídica. **Controle** (§5º): (I) direitos que assegurem preponderância nas deliberações ou o poder de eleger ou destituir a maioria dos administradores; (II) participação em <mark>mais de 50%</mark> do capital social; (III) poder de administrar ou gerenciar. §6º: **coligada** é a que detém influência significativa (Lei 6.404/76, art. 243, §§ 1º, 4º e 5º). §7º: o regulamento **poderá flexibilizar** a verificação do valor de mercado entre partes relacionadas, se não houver vedação de crédito, em programas de conformidade fiscal. *(Resumo LC 214 Tít. I, p. 12–13)*
 
 
+**Brindes, bonificações e doações (art. 5º, II e § 1º)**
+
+Art. 5º O IBS e a CBS também **incidem** sobre as seguintes operações:
+(...)
+II - **fornecimento** de brindes e **bonificações;**
+(...)
+§ 1º O disposto no inciso II do caput deste artigo:
+**I -** não se aplica à**s bonificações que constem do respectivo documento fiscal e que não dependam de evento posterior**; e
+**II - aplica-se ao bem dado em bonificação sujeito a alíquota específica por unidade de medida, inclusive na hipótese do inciso I deste parágrafo.**
+
+Então, quanto às doações sem contraprestação em benefício do doador:
+- **Regra geral:** **Não incide IBS e CBS**
+**Ressalva:** Caso a <font color="#ff0000">doação</font> 
+tenha por **objeto** bens ou serviços que 
+tenham **permitido** a apropriação de créditos pelo **doador**
+**Inclusive** na produção
+Será **tributada** com base no **valor de mercado** do bem ou serviço doado;
+**OU**
+**Por opção do contribuinte**, **os créditos serão anulados**
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q36 (gab. B · preliminar)
+> **Trecho usado:** "Então, quanto às doações sem contraprestação em benefício do doador:"
+> **Como cobrou:** literalidade — a certa é "(B) na doação com contraprestação em benefício do doador"
+> **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q36]]
+
+> [!tip]- Lupa de prova: doação só entra com contraprestação
+> **O padrão:** o art. 5º da LC 214 (fornecimentos não onerosos que entram) voltou em mais de uma prova
+> **A armadilha:** (E) "na renúncia pura e simples à herança, em favor do monte"
+> **Como resolver:** a doação sem contraprestação está fora; com contraprestação em benefício do doador, incide (art. 5º)
+
 ## Não incidência: complementos (art. 6º)
 - [ ] status [dom:: 2] [peso:: 3]
 
-> O rol dos incisos I a XI já está no texto colado acima. Complementos:
+> O rol dos incisos I a XI está no fim deste tópico. Antes, os complementos:
 
 - Inciso **XII**: não incidem sobre as **contribuições associativas estatutárias**, de natureza não contraprestacional e destinadas à manutenção das associações civis sem fins econômicos que atendam ao art. 14 do CTN. *(Resumo LC 214 Tít. I, p. 14)*
 - Nos incisos **III, IV, VI e XI** vale a **ressalva do art. 5º, III** (transmissão a sócio não contribuinte de bens cuja aquisição gerou crédito). §1º: IBS e CBS incidem sobre o conjunto de atos ou negócios dos incisos III a VII que constituam, <mark>na essência, operação onerosa</mark> com bem ou serviço. *(Resumo LC 214 Tít. I, p. 14–15)*
 
+
+**O rol do art. 6º**
+
+Art. 6º, LC 214/25
+**Não incidência** ocorre quando determinado fato encontra-se fora do campo de incidência do tributo. Difere da imunidade (limitação constitucional) e da isenção (dispensa legal).
+O IBS e a CBS **não incidem** sobre:
+
+- Fornecimento de serviços por pessoas físicas em decorrência de **relação de emprego** ou de sua **atuação como administradores ou membros de conselhos** de administração e fiscal e **comitês de assessoramento** do conselho de administração do contribuinte previstos em lei
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">Transferências de bens entre **estabelecimentos do mesmo contribuinte**</mark>
+- **Operações societárias**: baixa, liquidação e transmissão de participações; fusão, cisão e incorporação; integralização e devolução de capital
+    - **Exceção**: transferências de bens adquiridos com crédito a sócios não contribuintes regulares (norma antielisiva)
+- **Rendimentos financeiros** <mark style="background:rgba(240, 200, 0, 0.2)">(exceto quando incluídos no regime específico de serviços financeiros ou na regra de juros, multas, acréscimos e encargos)</mark>
+- Recebimento de **dividendos e de juros sobre capital próprio**, de **juros** ou **remuneração ao capital pagos pelas cooperativas** e os **resultados de avaliação de participações societárias** <mark style="background:rgba(240, 200, 0, 0.2)">(exceto transmissão com crédito)</mark>
+- Demais operações com **(TVM) títulos ou valores mobiliários** (exceto regime específico de serviços financeiros e previsões expressas na LC 214)
+- Transferências de **recursos públicos e demais bens públicos** para organizações da sociedade civil sem fins lucrativos
+- **Destinação de recursos por sociedade cooperativa** para os fundos previstos em lei e reversão dos recursos dessas reservas
+- **Repasses da cooperativa para os seus associados** e **distribuição em dinheiro das sobras** apuradas em demonstração de resultado
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q36 (gab. C · preliminar)
+> **Trecho usado:** "Fornecimento de serviços por pessoas físicas em decorrência de relação de emprego ou de sua atuação como administradores"
+> **Como cobrou:** rol — a certa é «(C) sobre o fornecimento de serviços, realizado por pessoa física, em decorrência de sua atuação como administrador ou membro de conselhos de administração e fiscal»; (B), (D) e (E) tratam como não incidência o que é operação onerosa
+> **Lastro:** PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q36]]
+
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q24 (gab. B · preliminar)
+> **Trecho usado:** "Transferências de bens entre estabelecimentos do mesmo contribuinte"
+> **Como cobrou:** rol — soma de sentenças sobre o art. 6º: I (serviços de PF por relação de emprego ou como administradores) e IV (transferência entre estabelecimentos; fusão, cisão e incorporação) são verdadeiras; a II erra ao dizer que a doação sem contraprestação não incide "mesmo que" os bens tenham dado crédito ao doador; a III erra em "sempre isentos". A certa é "(B) As afirmações I e IV são verdadeiras e a afirmação III é falsa".
+> **Lastro:** PDF p. 12 · Q24
 
 ## Fornecimentos diversos na mesma operação e ordem dos institutos (arts. 7º e 7º-A)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1653,7 +1710,16 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **A armadilha:** (E) "cada um dos três Municípios, proporcionalmente à área"
 > **Como resolver:** art. 11, § 2º: imóvel em mais de um Município → maior parte da área; sem rateio
 
-> O §3º (domicílio principal) já está no texto colado acima. Aqui, os incisos e os demais parágrafos.
+> O §3º (domicílio principal) está no fim deste tópico. Antes, os incisos e os demais parágrafos.
+
+**Domicílio principal do adquirente (art. 11, § 3º)**
+
+Art. 11. Considera-se local da operação com:
+(...)
+§ 3º Para fins desta Lei Complementar, **considera-se local do domicílio principal do adquirente** **ou, conforme o caso, do destinatário**:
+I - **o local constante do cadastro com identificação única de que trata o art. 59 desta Lei Complementar, que deverá considerar:**
+a) **para as pessoas físicas**, **o local da sua habitação permanente ou, na hipótese de inexistência** ou de mais de uma habitação permanente**, o local onde as suas relações econômicas forem mais relevantes**; e
+b) **para as pessoas jurídicas e entidades sem personalidade jurídica,** conforme aplicável, o local de cada estabelecimento para o qual seja fornecido o bem ou serviço;
 
 ## Base de cálculo: complementos (arts. 12 e 13)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-22
@@ -1764,7 +1830,27 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **A armadilha:** (A) tributos e preços públicos "excluídos" (entram); (B) descontos incondicionais "integram" (não integram); (D) IBS, CBS e IPI "integram" (não integram).
 > **Como resolver:** entram: juros, multas, descontos condicionais, tributos e preços públicos (com as exceções do §2º); saem: IBS e CBS incidentes, IPI, descontos incondicionais, reembolsos de terceiros e a COSIP.
 
-> A regra geral (art. 12, caput), parte do §1º, o §2º, IV e o parágrafo único do art. 13 já estão no texto colado acima. Aqui, o restante.
+> A regra geral (art. 12, caput), parte do §1º, o §2º, IV e o parágrafo único do art. 13 estão no fim deste tópico. Antes, o restante.
+
+**Resumo dos arts. 12 e 13**
+
+Art. 12. A base de cálculo do IBS e da CBS é o valor da operação, salvo disposição em contrário prevista nesta Lei Complementar:
+§ 1º **O valor da operação compreende o valor integral cobrado pelo fornecedor a qualquer título, inclusive os valores correspondentes a:**
+I - acréscimos decorrentes de ajuste do valor da operação;
+(...)
+**§ 2º Não integram a base de cálculo do IBS e da CBS:**
+(...)
+IV - os reembolsos ou ressarcimentos recebidos por valores pagos relativos a operações por <font color="#ff0000">conta e ordem ou em nome de terceiros</font>, desde que a documentação fiscal relativa a essas operações <mark style="background:#d3f8b6">seja emitida em nome do terceiro</mark>; e
+
+Art. 13. O valor da operação será arbitrado pela administração tributária quando:
+(...)
+Parágrafo único. **Para fins do arbitramento** de que trata este artigo, a base de cálculo do IBS e da CBS **será**:
+I - **o valor de mercado dos bens ou serviços fornecidos**, entendido como o valor praticado em operações comparáveis entre partes não relacionadas; **ou**
+**II - quando não estiver disponível o valor de que trata o inciso I deste parágrafo, aquela calculada:**
+a) com base no custo do bem ou serviço, acrescido das despesas indispensáveis à manutenção das atividades do sujeito passivo ou do lucro bruto apurado com base na escrita contábil ou fiscal; **ou**
+b) **pelo valor fixado por órgão competente, pelo preço final a consumidor sugerido pelo fabricante ou importador ou pelo preço divulgado ou fornecido** **por entidades representativas dos respectivos setores, conforme o caso**
+
+![[Pasted image 20260822151717.png]]
 
 ## Alíquotas padrão (arts. 14 a 17)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
@@ -2090,7 +2176,19 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **A armadilha:** o item (8): plataforma que "atua como intermediária em operações não presenciais e controla a cobrança ou o pagamento, mas… executa apenas serviços de publicidade, não é considerada plataforma digital".
 > **Como resolver:** só deixa de ser plataforma quem executa somente uma das atividades do §2º (acesso à internet, pagamentos, publicidade, busca ou comparação sem cobrar sobre as vendas); quem também controla cobrança ou pagamento continua sendo plataforma.
 
-> O conceito de **plataforma digital** (art. 22, §1º) já está no texto colado acima. Aqui, o restante.
+> O conceito de **plataforma digital** (art. 22, §1º) está no fim deste tópico. Antes, o restante.
+
+**Plataformas digitais (art. 22)**
+
+Art. 22. As plataformas digitais, ainda que domiciliadas no exterior, são responsáveis pelo pagamento do IBS e da CBS relativos às operações e importações realizadas por seu intermédio, nas seguintes hipóteses:
+(...)
+§ 1º Considera-se <mark style="background:rgba(240, 200, 0, 0.2)">plataforma digital</mark> aquela que:
+I - **atua como intermediária entre fornecedores e adquirentes nas operações e importações realizadas de forma não presencial ou por meio eletrônico**; **E**
+II - **controla um ou mais dos seguintes elementos essenciais à operação**:
+**a) cobrança;**
+**b) pagamento;**
+**c) definição dos termos e condições; ou**
+**d) entrega.**
 
 ## Responsabilidade solidária (arts. 24 e 25)
 - [ ] status [dom:: 1] [peso:: 3]
@@ -3608,62 +3706,6 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 # BLOCO 5 . LC 214: Administração do IBS e da CBS e Imposto Seletivo
 
-## Contencioso administrativo: Comitê de Harmonização e delegação do julgamento
-- [ ] status [dom:: 3.5] [peso:: 3]
-
-LC nº 214/2025, arts. 326 e ss. (contencioso administrativo do IBS/CBS).
-
-<mark style="background:#fff88f">Comitê de Harmonização das Administrações Tributárias</mark> e <mark style="background:#fff88f">Fórum de Harmonização Jurídica das Procuradorias</mark>: reuniões periódicas, quórum mínimo de <mark style="background:#fff88f">3/4 dos representantes</mark>; decisão por <mark style="background:#fff88f">unanimidade dos presentes</mark>, na forma do regimento.
-
-Convênio de delegação recíproca do julgamento do contencioso administrativo do lançamento de ofício do IBS e da CBS (art. 326): celebrado entre <mark style="background:#fff88f">Ministério da Fazenda e Comitê Gestor do IBS</mark>, limitado ao lançamento de ofício de <mark style="background:#fff88f">pequeno valor</mark>.
-⚠️ Banca troca os polos do convênio — não é entre RFB e administrações tributárias estaduais/municipais.
-
-## Representação administrativa e judicial do IBS (art. 156-B, § 2º, V, CF)
-- [ ] status [dom:: 1] [peso:: 3]
-
-Fiscalização, lançamento, cobrança, representação administrativa e representação judicial relativos ao IBS são exercidos, no âmbito de suas competências, <mark style="background:#fff88f">pelas administrações tributárias e procuradorias dos Estados, DF e Municípios</mark> — não por órgão federal ou pelo próprio Comitê Gestor.
-> Art. 156-B, § 2º, V, CF. [...] a fiscalização, o lançamento, a cobrança, a representação administrativa e a representação judicial relativos ao imposto serão realizados, no âmbito de suas respectivas competências, pelas administrações tributárias e procuradorias dos Estados, do Distrito Federal e dos Municípios, que poderão definir hipóteses de delegação ou de compartilhamento de competências, cabendo ao Comitê Gestor a coordenação dessas atividades administrativas com vistas à integração entre os entes federativos.
-
-## Fiscalização: omissão de receita e presunções (art. 335)
-- [ ] status [dom:: 1] [peso:: 3]
-
-**A ideia em uma frase:** diante de certos sinais na contabilidade, a lei <mark style="background:#fff88f">presume a omissão de receita</mark>, e é o sujeito passivo quem tem de provar o contrário.
-
-<mark style="background:#fff88f">Caracteriza omissão de receita</mark> e ocorrência de operações sujeitas à incidência da CBS e do IBS:
-I - operação com bens materiais ou imateriais, inclusive direitos, ou com serviços sem emissão de documento fiscal ou com documento fiscal inidôneo;
-II - <mark class="prova" style="background:rgba(0,170,170,0.28)">saldo credor na conta caixa, apresentado na escrituração ou apurado em procedimento fiscal</mark>;
-III - <mark class="prova" style="background:rgba(0,170,170,0.28)">manutenção, no passivo, de obrigações já pagas ou cuja exigibilidade não seja comprovada</mark>;
-IV - falta de escrituração de pagamentos efetuados pela pessoa jurídica;
-V - <mark style="background:rgba(255,0,0,0.25)">ativo oculto</mark>, cujo registro não consta na contabilidade no período do procedimento fiscal;
-VI - falta de registro contábil de documento relativo a operações com bens ou serviços;
-VII - valores creditados em conta de depósito ou investimento <mark style="background:#fff88f">sem comprovação da origem, mediante documentação idônea</mark>, pelo titular regularmente intimado;
-VIII - <mark class="prova" style="background:rgba(0,170,170,0.28)">suprimento de caixa por administrador, sócio, titular ou acionista controlador (inclusive por terceiros) sem comprovação satisfatória de efetividade da entrega e origem dos recursos</mark>;
-IX - <mark class="prova" style="background:rgba(0,170,170,0.28)">diferença apurada no controle quantitativo de entradas e saídas de bens/serviços em determinado período, considerados os saldos inicial e final</mark>;
-X - estoque avaliado em desacordo com a legislação tributária, para fins de inventário;
-XI - baixa de exigibilidades sem contrapartida de efetiva quitação, reversão de provisão, permuta de valores no passivo, ou conversão da obrigação em receita/transferência para o patrimônio líquido conforme normas contábeis;
-XII - valores recebidos pelo contribuinte, informados por instituições financeiras, administradoras de cartão, arranjos de pagamento, intermediação comercial virtual/e-commerce, condomínios comerciais ou outra PJ detentora de informações financeiras, <mark style="background:rgba(255,0,0,0.25)">superiores</mark> ao valor das operações declaradas;
-XIII - receita líquida inferior ao custo dos produtos/mercadorias vendidos ou dos serviços prestados no período analisado.
-
-§ 1º Valor da receita omitida (inclusive por presunções legais específicas) <mark style="background:#fff88f">integra a BC para lançamento da CBS e do IBS</mark> — considerado também para tributos federais.
-§ 2º Ônus da prova de desconstituição das presunções é do <mark style="background:#fff88f">sujeito passivo</mark>.
-§ 3º Momento do fato gerador não identificável → presume-se ocorrido no último dia, na ordem: <mark style="background:rgba(255,0,0,0.25)">(I) período de apuração; (II) exercício; (III) período fiscalizado</mark>.
-§ 4º Local da operação não identificável → domicílio principal do sujeito passivo.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q141, Q144, Q150 e Q153 (gab. C, E, A e C · preliminar)
-> **Trecho usado:** "II - saldo credor na conta caixa · III - manutenção, no passivo, de obrigações já pagas ou cuja exigibilidade não seja comprovada · VIII - suprimento de caixa por administrador, sócio · IX - diferença apurada no controle quantitativo"
-> **Q141 (inciso III) — como cobrou:** conceito — caso de obrigações com fornecedores sem documentação e sem pagamentos: a certa é "(C) passivo fictício, sujeito à realização de procedimentos adicionais de auditoria e fiscalização"; as erradas trocam por "reserva de lucros subavaliada" (A), "ajuste obrigatório de avaliação patrimonial" (B), "despesa antecipada" (D) e "aumento regular de capital social" (E).
-> **Q144 (inciso VIII) — como cobrou:** conceito — aportes de sócios registrados como empréstimos, sem origem nem efetiva realização comprovadas: a certa é "(E) aprofundar os procedimentos de auditoria, buscando evidências sobre a origem e efetiva disponibilidade dos recursos"; as erradas: "aumento de capital social" (A), "reserva de capital" (B), "desconsiderar a contabilidade integralmente" (C) e "presunção absoluta de veracidade" (D).
-> **Q150 (inciso IX) — como cobrou:** conceito — aquisições crescentes, estoques incompatíveis e receitas baixas: a certa é "(A) realizar levantamento e conciliação das entradas, saídas, estoques, valores e demais elementos relevantes"; as erradas: "examinar exclusivamente as notas fiscais de aquisição" (B), "considerar como receita omitida todo valor correspondente ao estoque final" (C), "presumir a existência de omissão de receitas sem realizar qualquer procedimento adicional" (D) e "utilizar apenas os valores declarados pelo contribuinte" (E). A nota traz só a hipótese IX; o procedimento de conciliação não está escrito nela.
-> **Q153 (inciso II) — como cobrou:** conceito — saldo credor de R$ 120.000,00 na conta Caixa: a certa é "(C) pode constituir indício de inconsistência na escrituração e justificar procedimentos adicionais"; as erradas: "comprova, isoladamente e de forma definitiva" (A), "patrimônio líquido negativo" (B), "a conta Caixa possui natureza credora" (D) e "lançamento contra o capital social" (E).
-> **Lastro:** Q141: PDF p. 18 · Q141 · Q144: PDF p. 19 · Q144 · Q150: PDF p. 20 · Q150 · Q153: PDF p. 20 · Q153
-
-> [!tip]- Lupa de prova: Passivo fictício: presunção, com ônus do contribuinte
-> **O padrão:** a prova cobrou quatro questões de auditoria sobre as presunções de omissão de receita do art. 335, todas pedindo o procedimento adicional, não a conclusão automática. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (Q141) "reserva de lucros subavaliada", "ajuste obrigatório de avaliação patrimonial", "despesa antecipada" e "aumento regular de capital social" no lugar de passivo fictício.
-> **Como resolver:** inciso III: manter no passivo obrigações já pagas ou sem exigibilidade comprovada caracteriza omissão de receita; § 2º: o ônus de desconstituir a presunção é do sujeito passivo.
-
-LC nº 214/2025, art. 335.
-
 ## Imposto Seletivo: bens e serviços alcançados e administração (arts. 409 a 411)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -4289,6 +4331,62 @@ Exceção: comercialização permitida entre estabelecimentos que exerçam ativi
 >
 > Art. 438. O regulamento do Imposto Seletivo de que trata este Livro será editado pelo chefe do Poder Executivo da União.
 
+
+## Contencioso administrativo: Comitê de Harmonização e delegação do julgamento
+- [ ] status [dom:: 3.5] [peso:: 3]
+
+LC nº 214/2025, arts. 326 e ss. (contencioso administrativo do IBS/CBS).
+
+<mark style="background:#fff88f">Comitê de Harmonização das Administrações Tributárias</mark> e <mark style="background:#fff88f">Fórum de Harmonização Jurídica das Procuradorias</mark>: reuniões periódicas, quórum mínimo de <mark style="background:#fff88f">3/4 dos representantes</mark>; decisão por <mark style="background:#fff88f">unanimidade dos presentes</mark>, na forma do regimento.
+
+Convênio de delegação recíproca do julgamento do contencioso administrativo do lançamento de ofício do IBS e da CBS (art. 326): celebrado entre <mark style="background:#fff88f">Ministério da Fazenda e Comitê Gestor do IBS</mark>, limitado ao lançamento de ofício de <mark style="background:#fff88f">pequeno valor</mark>.
+⚠️ Banca troca os polos do convênio — não é entre RFB e administrações tributárias estaduais/municipais.
+
+## Representação administrativa e judicial do IBS (art. 156-B, § 2º, V, CF)
+- [ ] status [dom:: 1] [peso:: 3]
+
+Fiscalização, lançamento, cobrança, representação administrativa e representação judicial relativos ao IBS são exercidos, no âmbito de suas competências, <mark style="background:#fff88f">pelas administrações tributárias e procuradorias dos Estados, DF e Municípios</mark> — não por órgão federal ou pelo próprio Comitê Gestor.
+> Art. 156-B, § 2º, V, CF. [...] a fiscalização, o lançamento, a cobrança, a representação administrativa e a representação judicial relativos ao imposto serão realizados, no âmbito de suas respectivas competências, pelas administrações tributárias e procuradorias dos Estados, do Distrito Federal e dos Municípios, que poderão definir hipóteses de delegação ou de compartilhamento de competências, cabendo ao Comitê Gestor a coordenação dessas atividades administrativas com vistas à integração entre os entes federativos.
+
+## Fiscalização: omissão de receita e presunções (art. 335)
+- [ ] status [dom:: 1] [peso:: 3]
+
+**A ideia em uma frase:** diante de certos sinais na contabilidade, a lei <mark style="background:#fff88f">presume a omissão de receita</mark>, e é o sujeito passivo quem tem de provar o contrário.
+
+<mark style="background:#fff88f">Caracteriza omissão de receita</mark> e ocorrência de operações sujeitas à incidência da CBS e do IBS:
+I - operação com bens materiais ou imateriais, inclusive direitos, ou com serviços sem emissão de documento fiscal ou com documento fiscal inidôneo;
+II - <mark class="prova" style="background:rgba(0,170,170,0.28)">saldo credor na conta caixa, apresentado na escrituração ou apurado em procedimento fiscal</mark>;
+III - <mark class="prova" style="background:rgba(0,170,170,0.28)">manutenção, no passivo, de obrigações já pagas ou cuja exigibilidade não seja comprovada</mark>;
+IV - falta de escrituração de pagamentos efetuados pela pessoa jurídica;
+V - <mark style="background:rgba(255,0,0,0.25)">ativo oculto</mark>, cujo registro não consta na contabilidade no período do procedimento fiscal;
+VI - falta de registro contábil de documento relativo a operações com bens ou serviços;
+VII - valores creditados em conta de depósito ou investimento <mark style="background:#fff88f">sem comprovação da origem, mediante documentação idônea</mark>, pelo titular regularmente intimado;
+VIII - <mark class="prova" style="background:rgba(0,170,170,0.28)">suprimento de caixa por administrador, sócio, titular ou acionista controlador (inclusive por terceiros) sem comprovação satisfatória de efetividade da entrega e origem dos recursos</mark>;
+IX - <mark class="prova" style="background:rgba(0,170,170,0.28)">diferença apurada no controle quantitativo de entradas e saídas de bens/serviços em determinado período, considerados os saldos inicial e final</mark>;
+X - estoque avaliado em desacordo com a legislação tributária, para fins de inventário;
+XI - baixa de exigibilidades sem contrapartida de efetiva quitação, reversão de provisão, permuta de valores no passivo, ou conversão da obrigação em receita/transferência para o patrimônio líquido conforme normas contábeis;
+XII - valores recebidos pelo contribuinte, informados por instituições financeiras, administradoras de cartão, arranjos de pagamento, intermediação comercial virtual/e-commerce, condomínios comerciais ou outra PJ detentora de informações financeiras, <mark style="background:rgba(255,0,0,0.25)">superiores</mark> ao valor das operações declaradas;
+XIII - receita líquida inferior ao custo dos produtos/mercadorias vendidos ou dos serviços prestados no período analisado.
+
+§ 1º Valor da receita omitida (inclusive por presunções legais específicas) <mark style="background:#fff88f">integra a BC para lançamento da CBS e do IBS</mark> — considerado também para tributos federais.
+§ 2º Ônus da prova de desconstituição das presunções é do <mark style="background:#fff88f">sujeito passivo</mark>.
+§ 3º Momento do fato gerador não identificável → presume-se ocorrido no último dia, na ordem: <mark style="background:rgba(255,0,0,0.25)">(I) período de apuração; (II) exercício; (III) período fiscalizado</mark>.
+§ 4º Local da operação não identificável → domicílio principal do sujeito passivo.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q141, Q144, Q150 e Q153 (gab. C, E, A e C · preliminar)
+> **Trecho usado:** "II - saldo credor na conta caixa · III - manutenção, no passivo, de obrigações já pagas ou cuja exigibilidade não seja comprovada · VIII - suprimento de caixa por administrador, sócio · IX - diferença apurada no controle quantitativo"
+> **Q141 (inciso III) — como cobrou:** conceito — caso de obrigações com fornecedores sem documentação e sem pagamentos: a certa é "(C) passivo fictício, sujeito à realização de procedimentos adicionais de auditoria e fiscalização"; as erradas trocam por "reserva de lucros subavaliada" (A), "ajuste obrigatório de avaliação patrimonial" (B), "despesa antecipada" (D) e "aumento regular de capital social" (E).
+> **Q144 (inciso VIII) — como cobrou:** conceito — aportes de sócios registrados como empréstimos, sem origem nem efetiva realização comprovadas: a certa é "(E) aprofundar os procedimentos de auditoria, buscando evidências sobre a origem e efetiva disponibilidade dos recursos"; as erradas: "aumento de capital social" (A), "reserva de capital" (B), "desconsiderar a contabilidade integralmente" (C) e "presunção absoluta de veracidade" (D).
+> **Q150 (inciso IX) — como cobrou:** conceito — aquisições crescentes, estoques incompatíveis e receitas baixas: a certa é "(A) realizar levantamento e conciliação das entradas, saídas, estoques, valores e demais elementos relevantes"; as erradas: "examinar exclusivamente as notas fiscais de aquisição" (B), "considerar como receita omitida todo valor correspondente ao estoque final" (C), "presumir a existência de omissão de receitas sem realizar qualquer procedimento adicional" (D) e "utilizar apenas os valores declarados pelo contribuinte" (E). A nota traz só a hipótese IX; o procedimento de conciliação não está escrito nela.
+> **Q153 (inciso II) — como cobrou:** conceito — saldo credor de R$ 120.000,00 na conta Caixa: a certa é "(C) pode constituir indício de inconsistência na escrituração e justificar procedimentos adicionais"; as erradas: "comprova, isoladamente e de forma definitiva" (A), "patrimônio líquido negativo" (B), "a conta Caixa possui natureza credora" (D) e "lançamento contra o capital social" (E).
+> **Lastro:** Q141: PDF p. 18 · Q141 · Q144: PDF p. 19 · Q144 · Q150: PDF p. 20 · Q150 · Q153: PDF p. 20 · Q153
+
+> [!tip]- Lupa de prova: Passivo fictício: presunção, com ônus do contribuinte
+> **O padrão:** a prova cobrou quatro questões de auditoria sobre as presunções de omissão de receita do art. 335, todas pedindo o procedimento adicional, não a conclusão automática. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (Q141) "reserva de lucros subavaliada", "ajuste obrigatório de avaliação patrimonial", "despesa antecipada" e "aumento regular de capital social" no lugar de passivo fictício.
+> **Como resolver:** inciso III: manter no passivo obrigações já pagas ou sem exigibilidade comprovada caracteriza omissão de receita; § 2º: o ônus de desconstituir a presunção é do sujeito passivo.
+
+LC nº 214/2025, art. 335.
 
 # BLOCO 7 . LC 214: Regimes Aduaneiros Especiais, ZPE e Regime dos Bens de Capital
 
@@ -5007,90 +5105,6 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 > - [[P2 - Reforma Tributária#Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)]] — o Fundo de Combate à Pobreza na lei complementar.
 > - [[P2 - Reforma Tributária#Disposições finais da EC 132 (arts. 6º, 11, 16 a 23)]] — tabela de vigência das versões do art. 2º e do art. 5º da EC.
 
-
-## ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)
-- [ ] status [dom:: 2] [peso:: 3]
-
-**A ideia em uma frase:** a troca é <mark style="background:#fff88f">gradual</mark>: teste em 2026, CBS e Imposto Seletivo em 2027, queda do ICMS e do ISS de 2029 a 2032 e fim dos dois em 2033.
-
-**Art. 124:** a transição para IBS e CBS segue os arts. 125 a 133 do ADCT; a CBS é instituída pela <mark style="background:#fff88f">mesma LC</mark> do IBS.
-
-| Quando | O que acontece |
-| --- | --- |
-| <mark style="background:#fff88f">2026</mark> | IBS à alíquota estadual de <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">0,1%</mark></mark> e CBS de <mark style="background:#fff88f">0,9%</mark> (art. 125) |
-| <mark style="background:#fff88f">2027</mark> | Cobram-se <mark style="background:#fff88f">CBS</mark> e <mark style="background:#fff88f">Imposto Seletivo</mark>; extintos <mark style="background:#fff88f">PIS, COFINS e PIS/COFINS-Importação</mark> (desde que instituída a CBS); <mark style="background:#fff88f">IPI</mark> com alíquotas reduzidas a zero, exceto produtos com industrialização incentivada na ZFM, e sem incidir cumulativamente com o Imposto Seletivo (art. 126). ⚠️ As alíquotas do Seletivo produzem efeitos a partir de **2/2/2027** (Lei 15.588/2026, art. 40, III) |
-| <mark style="background:#fff88f">2027 e 2028</mark> | IBS: <mark style="background:#fff88f">0,05%</mark> estadual + <mark style="background:#fff88f">0,05%</mark> municipal; CBS reduzida em <mark style="background:#fff88f">0,1 ponto percentual</mark> (art. 127) |
-| <mark style="background:#fff88f">2029 a 2032</mark> | Alíquotas de <mark style="background:#fff88f">ICMS e ISS</mark> fixadas em <mark style="background:#fff88f">9/10</mark> (2029), <mark style="background:#fff88f">8/10</mark> (2030), <mark style="background:#fff88f">7/10</mark> (2031) e <mark style="background:#fff88f">6/10</mark> (2032) das fixadas nas respectivas legislações (art. 128) |
-| <mark style="background:#fff88f">2033</mark> | <mark style="background:#fff88f">Extintos ICMS e ISS</mark> (art. 129) |
-
-**2026 (art. 125):**
-- o valor recolhido é <mark style="background:#fff88f">compensado</mark> <mark class="prova" style="background:rgba(0,170,170,0.28)">com COFINS (art. 195, I, "b"), PIS/COFINS-Importação (art. 195, IV) e PIS (art. 239); sem débitos suficientes, compensa com qualquer outro tributo federal ou é</mark> <mark style="background:#fff88f">ressarcido em até 60 dias</mark>, mediante requerimento;
-- a arrecadação do IBS de 2026 <mark style="background:#fff88f">não observa vinculações, repartições e destinações</mark> da Constituição e é aplicada integral e sucessivamente: (I) no financiamento do Comitê Gestor (art. 156-B, § 2º, III); (II) na composição do Fundo de Compensação de Benefícios Fiscais;
-- quem cumprir as obrigações acessórias pode ser <mark style="background:#fff88f">dispensado do recolhimento</mark>, nos termos de LC.
-
-**2029 a 2032 (art. 128):** benefícios e incentivos de ICMS e ISS não alcançados pelo caput são reduzidos na mesma proporção (§ 1º); os benefícios do art. 3º da LC 160/2017 são reduzidos nessa forma, <mark style="background:#fff88f">sem</mark> a redução do § 2º-A (§ 2º); ficam mantidos até 31/12/2032 os percentuais já reduzidos (§ 3º).
-
-> [!quote]- Texto literal: Art. 125 (Resumo EC 132, p. 43)
->
-> Art. 125. Em 2026, o IBS será cobrado à alíquota estadual de 0,1% e a CBS, ambos da Constituição Federal, será cobrada à alíquota de 0,9%.
->
-> §1º O montante recolhido na forma do caput será compensado com o valor devido das contribuições previstas no art. 195, I, "b" (COFINS), e IV (PIS/COFINS-Importação), e da contribuição para o Programa de Integração Social a que se refere o art. 239 (PIS), ambos da Constituição Federal.
->
-> §2º Caso o contribuinte não possua débitos suficientes para efetuar a compensação de que trata o § 1º, o valor recolhido poderá ser compensado com qualquer outro tributo federal ou ser ressarcido em até 60 (sessenta) dias, mediante requerimento.
->
-> §3º A arrecadação do IBS da Constituição Federal decorrente do disposto no caput deste artigo não observará as vinculações, repartições e destinações previstas na Constituição Federal, devendo ser aplicada, integral e sucessivamente, para:
->
-> I - o financiamento do Comitê Gestor do Imposto sobre Bens e Serviços, nos termos do art. 156-B, § 2º, III, da Constituição Federal;
->
-> II - compor o Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscais do imposto de que trata o art. 155, II, da Constituição Federal.
->
-> §4º Durante o período de que trata o caput, os sujeitos passivos que cumprirem as obrigações acessórias relativas aos tributos referidos no caput poderão ser dispensados do seu recolhimento, nos termos de lei complementar.
-
-> [!quote]- Texto literal: Arts. 126 a 129 (IMPORTANTE no art. 126) (Resumo EC 132, pp. 44–45)
->
-> Art. 126. A partir de 2027:
->
-> I - serão cobrados:
->
-> a) a CBS;
->
-> b) o Imposto Seletivo;
->
-> II - serão extintas as contribuições: PIS, COFINS) e PIS/COFINS Importação, desde que instituída a contribuição referida na alínea "a" do inciso I (CBS);
->
-> III - o IPI:
->
-> a) terá suas alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e b) <mark style="background:#fff88f">não incidirá de forma cumulativa com o Imposto Seletivo</mark>.
->
-> Art. 127. Em 2027 e 2028, o IBS será cobrado à <mark style="background:rgba(255,0,0,0.25)">alíquota estadual de 0,05% e à alíquota municipal de 0,05%</mark>. Parágrafo único. No período referido no caput, a alíquota da CBS será <mark style="background:rgba(255,0,0,0.25)">reduzida em 0,1 ponto percentual</mark>.
->
-> Art. 128. De 2029 a 2032, as alíquotas do ICMS e ISS, serão fixadas nas seguintes proporções das alíquotas fixadas nas respectivas legislações: - 9/10 em 2029; - 8/10 em 2030; - 7/10 em 2031; - 6/10 em 2032.
->
-> § 1º Os benefícios ou os incentivos fiscais ou financeiros relativos ao ICMS e ISS não alcançados pelo disposto no caput deste artigo serão reduzidos na mesma proporção.
->
-> § 2º Os benefícios e incentivos fiscais ou financeiros referidos no art. 3º da Lei Complementar nº 160, de 7 de agosto de 2017, serão reduzidos na forma deste artigo, não se aplicando a redução prevista no § 2º-A do art. 3º da referida Lei Complementar.
->
-> § 3º Ficam mantidos em sua integralidade, até 31 de dezembro de 2032, os percentuais utilizados para calcular os benefícios ou incentivos fiscais ou financeiros já reduzidos por força da redução das alíquotas, em decorrência do disposto no caput.
->
-> Art. 129. Ficam extintos, a partir de 2033, o ICMS e ISS.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q111 (gab. A · preliminar) e IBAM 2026 · Bragança Paulista · Q36 (gab. C · oficial)
-> **Trecho usado:** "2029 a 2032 | Alíquotas de ICMS e ISS fixadas em 9/10 (2029), 8/10 (2030), 7/10 (2031) e 6/10 (2032)"
-> **Q111 (Guarulhos, 2026) — como cobrou:** conceito — a certa é "(A) ela será gradativa, com redução dos tributos atuais e aumento progressivo do novo IBS."; as erradas trocam o ritmo e quem o fixa: "gradativa em relação ao ISS e imediata em relação ao ICMS" (B), "cronograma a ser fixado pelos Estados e Municípios" (C), "de forma imediata a partir de janeiro de 2.027" (D) e "apenas em relação às obrigações acessórias" (E).
-> **Q36 (Bragança, 2026) — como cobrou:** conceito — V/F sobre a transição (gab. C: V, V, V, F). O item I (fiscalizar ISSQN, "gradualmente extinto", e IBS, "implementado de forma progressiva") é o que a nota cobre. Dívida Ativa de ISSQN após a extinção (II) e Certidão Negativa depois da extinção (III) não estão na nota.
-> **Lastro:** Q111: PDF p. 13 · Q111 · Q36: Caderno tipo 3, p. 18 · Q36
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q125 (gab. D · preliminar)
-> **Trecho usado:** "sem débitos suficientes, compensa com qualquer outro tributo federal ou é ressarcido em até 60 dias"
-> **Como cobrou:** conceito — a certa é "(D) o montante recolhido do IBS e da CBS será compensado com o valor devido, no mesmo período de apuração, a título de PIS e de COFINS ou compensado com débitos de outro tributo federal na hipótese de o contribuinte não apurar valor a recolher"; as erradas trocam quem recolhe ou fecham as saídas: "somente as empresas optantes pelo simples nacional" (A), "exclusivamente pela modalidade de ressarcimento" (B), "somente as empresas tributadas pelo regime do lucro real" (C) e "em hipótese alguma" (E).
-> **Lastro:** PDF p. 16 · Q125
-
-> [!tip]- Lupa de prova: 2026: compensar ou ressarcir, sem "exclusivamente"
-> **O padrão:** a certa descreve a compensação do valor recolhido em 2026 (PIS e COFINS e, sem débitos, outro tributo federal); as erradas restringem quem recolhe ou fecham uma saída só. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) "exclusivamente pela modalidade de ressarcimento"; (E) "não será objeto de ressarcimento ou compensação a favor do contribuinte em hipótese alguma"; (A) "somente as empresas optantes pelo simples nacional"; (C) "somente as empresas tributadas pelo regime do lucro real".
-> **Como resolver:** em 2026 o valor recolhido é compensado com COFINS, PIS/COFINS-Importação e PIS; sem débitos suficientes, compensa com qualquer outro tributo federal ou é ressarcido em até 60 dias, mediante requerimento (ADCT, art. 125, §§1º e 2º). "Exclusivamente", "somente" e "em hipótese alguma" não cabem nessa regra.
-
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 42–45.*
 
 ## ADCT: alíquotas de referência e Teto de Referência (art. 130)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]

@@ -937,328 +937,6 @@ cssclasses:
 
 - **Pontes:** [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q12]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q13]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q18]] · [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]].
 
-## Verbos frasais e conjunções
-- [ ] status [dom:: 0] [peso:: 2]
-- Fichas RFB/FGV: [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] (`fichado` — 136/136 p. absorvidas) · [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] (`fichado` — `3.1` Conjunções absorvida)
-
-### Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **1. Conjunções coordenativas (`FANBOYS`, p. 3–4):** ligam duas orações independentes ou termos equivalentes em lista — <mark>`For` (pois/para), `And` (e — lista), `Nor` (nem), `But` (mas — contraste), `Or` (ou — alternativa), `Yet` (no entanto — contraste), `So` (então — conclusão)</mark>.
-- **2. Conjunções subordinativas (iniciam a oração dependente, p. 4, 6–7):**
-
-| Conjunção subordinativa | Tradução | Função lógica |
-|---|---|---|
-| `although` / `though` / `even though` | embora, apesar de | **contraste** / concessão |
-| `as` | como, à medida que, porque | **razão ou tempo** |
-| `as if` | como se | **comparação**, concessão (*AOCP 2023 PM-DF*: *"It's as if I don't exist"* = `comparison`, gabarito C) |
-| `because` | porque | **razão / causa** |
-| `if` | se | **condicional** |
-| `since` | desde, já que | **razão ou tempo** |
-| `when` / `whenever` | quando / sempre que | **tempo** |
-| `while` | enquanto, embora | **tempo ou contraste** |
-
-- **3. Conjunções correlativas (atuam em pares, p. 5–6):**
-  - `Both ... and` (ambos... e) · `Either ... or` (ou... ou) · `Neither ... nor` (nem... nem) · `Not ... but` (não... mas) · `Not only ... but also` (= `as well as` — não apenas... mas também).
-  - ⚠️ **Inversão verbal obrigatória:** quando expressão com palavra negativa (`Not only...`) abre a frase, <mark>inverte-se auxiliar e sujeito</mark> (*"**Not only had I** read the newspaper but also a book"*, p. 5).
-  - ⚠️ **Dupla pegadinha de `as well as` (p. 5–6):**
-    1. **Não equivale exatamente a `and`:** `as well as` **destaca o primeiro termo** como mais importante (*"understand the meaning of the words **as well as** their interactions"*), enquanto `and` coloca os dois no mesmo patamar.
-    2. **Valor comparativo (não aditivo):** quando `well` é advérbio de modo irregular dentro de `as + well + as`, expressa **comparativo de igualdade** (*"John can sing **as well as** Mary can"* = tão bem quanto, p. 6).
-- **Aplicação direta — [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]]:**
-  - Em *"regardless of who those people are"*, `regardless of` ("independentemente de / apesar de") equivale a <mark>**`despite`**</mark> (gabarito B), distinguindo-se de `whereas` (contraste "ao passo que"), `however` (adversativa "porém"), `alike` (igualmente) e `concerning` (a respeito de).
-
-> [!tip]- Lupa — Três gatilhos de conectivos que a FGV explora
-> 1. **`as well as`:** confira se soma com foco no 1º termo ("bem como") ou se compara modo ("tão bem quanto").
-> 2. **Conectivos polivalentes:** `as` e `since` podem ser **causa ou tempo**; `while` pode ser **tempo ou contraste**; `yet` pode ser **advérbio ("ainda") ou conjunção adversativa ("mas/contudo")**.
-> 3. **Concessão/contraste na RFB 2023 (Q14):** `regardless of` ≈ `despite` = `in spite of` (regência nominal/preposicional) ≠ `although`/`though`/`even though` (seguidos de oração com verbo) ≠ `however`/`nevertheless` (advérbios conjuntivos entre períodos).
-
-- **Pontes:** [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[P1 - Língua Inglesa#Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of]].
-
-### Marcadores de discurso (so, well, anyway, by the way, on the other hand, moreover): organizar, contrastar, mostrar atitude e ordenar
-- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-
-- **O que são (`7. Expressões (Idioms).md`, p. 25):** "placas de sinalização" do discurso: <mark>organizam o texto em segmentos, conectam o que se diz ou se escreve e expressam atitude</mark>. Alguns são mais de diálogo ou entrevista; outros, mais formais, de texto escrito. Na escrita, guiam o leitor, destacam o mais importante e fazem a frase seguinte **retomar** algo já citado.
-
-| Marcador | Função (PDF) | Exemplo do PDF |
-|---|---|---|
-| `so` | indica conversa em andamento e abre novo segmento | *So, I heard your boyfriend upset you.* |
-| `well` | mudança de foco (do negativo ou inesperado para o usual) | *Well, it happens sometimes in relationships, right?* |
-| `right` | concordância com o interlocutor | *Right.* |
-| `anyway` | mudar de tópico, voltar ao tópico original ou concluir | *Anyway, he said he's sorry.* |
-| `in addition` / `moreover` / `furthermore` | acrescentar, retomando o que foi dito | *rural firms struggle... **Moreover**, rural areas have lost out...* (*The Economist*) |
-| `by the way` | mudar para assunto **não conectado** ao principal (a propósito, aliás); no início ou entre vírgulas | *By the way, I forgot my keys on your table.* · *What do you have for dinner, by the way?* |
-| `on the other hand` | contraste com o que foi dito antes | *On the other hand, some mothers work... for self-fulfillment.* |
-| `fortunately` · `I'm afraid` / `I'm sorry` · `if you ask me` / `in my opinion` · `of course` | **atitude**: satisfação, arrependimento, opinião | *Fortunately, his sense of humor helped him cope.* |
-| `the first ... the second ... third` | **ordem ou sequência** (em lista ou espalhada por parágrafos) | *The first was his mocking of a reporter... The second was...* (CNN) |
-
-- ⚠️ **`by the way` nem sempre é marcador (p. 26):** com sentido de "pelo modo", não é: *She was impressed **by the way** they treated her* = pelo modo como a trataram.
-- **Cobrado em prova:**
-  - *CESGRANRIO 2023 (BB, Agente de Tecnologia, `4001849729`, p. 27–30):* *"One of the problems, **though**, was that counterfeiters had great success with paper bills"*: `though` = <mark>`opposition`</mark> (gab. E). Os distratores trazem um exemplo de cada categoria: tempo `as soon as`, adição `moreover`, condição `if`, ênfase `so`.
-  - *FGV 2023 (ATRFB, `4001335309`, p. 30–31; texto "Trust and audit"):* *"<mark class="prova" style="background:rgba(0,170,170,0.28)">**unless** it can stake a stronger claim</mark> to supporting improvement"* introduz <mark>`condition`</mark> (gab. E). Os distratores trocam a função: `plea` (apelo: `please`), `averral` (afirmação: `indeed`, `certainly`), `account` (explicação: `because`) e `foresight` (previsão: `will`).
-
-> [!tip]- Lupa — `by the way`: marcador ou "pelo modo"?
-> **A ideia:** a mesma sequência de palavras tem duas leituras, e a FGV cobra a função da palavra no texto.
-> **O passo a passo:** `by the way` **solto**, no início ou entre vírgulas, sem nada que dependa dele → marcador ("a propósito"). Seguido de uma oração que descreve **como** algo foi feito (*by the way they treated her*) → preposição + substantivo ("pelo modo como"). Teste: tire a expressão; se a frase fica inteira, era marcador.
-> **O erro clássico:** traduzir sempre como "a propósito". Na mesma linha, marcar `account` ou `averral` para `unless` (ATRFB 2023): a pergunta é qual relação a palavra cria (aqui, condição), não o tom do parágrafo.
-
-- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão]] (`though`, `if`) · [[P1 - Língua Inglesa#Formação de frases, substantivos, pronomes e preposições: mapa de cobrança (43 questões do PDF 2 — 36 FGV)]] (a mesma ATRFB 2023, `unless` = condição) · [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDFs 5 e 6: 53 verbetes + 27 pares de prova)]] (`furthermore = moreover`, `however = contrast`).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q19 (gab. E · oficial)
-> **Trecho usado:** "'unless it can stake a stronger claim…' introduz condition"
-> **Como cobrou:** conceito — conectivo subordinativo 'unless' (a menos que) introduz condição negativa
-> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q19]]
-
-### Infinitivo × gerúndio: verbos seguidos de -ING (avoid, enjoy, suggest) × de to + verbo (want, agree, decide)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Gerúndio (`7. Expressões (Idioms).md`, p. 34–35):** verbo com `-ing` no papel de **substantivo**. Depois de preposição, vira substantivo e se traduz pelo infinitivo em português (*She is tired of **walking***); também pode ser **sujeito** (*Walking in the morning is a nice exercise*). O infinitivo inglês é `to` + verbo (*He asked me **to drive** his car*).
-- **Alguns verbos só aceitam gerúndio, outros só infinitivo, e outros os dois (p. 35):**
-
-| Só com gerúndio (`-ing`) | Só com infinitivo (`to` + verbo) |
-|---|---|
-| `avoid` (*avoids walking too fast*) · `stop` (*stopped running*) · `enjoy` (*enjoy going to the movies*) · `admit` · `advise` · `consider` · `discuss` · `dislike` · `finish` · `suggest` | `want` (*wants to study English*) · `agree` (*agree to meet tomorrow*) · `appear` · `choose` · `decide` · `expect` · `hope` · `seem` · `wait` |
-
-> [!tip]- Lupa — As duas listas que a banca troca
-> **A ideia:** o verbo de fora decide a forma do verbo de dentro.
-> **O passo a passo:** decore pelos grupos do PDF. Verbos de **evitar, parar, gostar e discutir** (`avoid`, `stop`, `enjoy`, `dislike`, `discuss`, `consider`, `admit`, `finish`, `suggest`, `advise`) → `-ing`. Verbos de **querer, decidir, esperar e parecer** (`want`, `decide`, `choose`, `expect`, `hope`, `wait`, `seem`, `appear`, `agree`) → `to` + verbo.
-> **O erro clássico:** *She avoids to walk* ou *They enjoy to go* (o certo é `-ing`), e *She wants studying* (o certo é `to study`). `suggest` pede `-ing` (*suggest going*), e a construção do [[P1 - Língua Inglesa#Subjuntivo: it is + adjetivo + that, recommend/suggest e 3ª pessoa sem -s|subjuntivo]] é outra (*suggest that you concentrate*).
-
-- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]] (gerúndio = substantivo, `to garnering`) · [[P1 - Língua Inglesa#Subjuntivo: it is + adjetivo + that, recommend/suggest e 3ª pessoa sem -s]].
-
-### Orações condicionais: zero, first, second, third e mista (if + tempo verbal → grau de probabilidade)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Conceito (`7. Expressões (Idioms).md`, p. 35–36):** as *conditional sentences* (*if sentences*) expressam que a ação da oração principal (sem `if`) <mark>só ocorre se a condição da oração com `if` for cumprida</mark>. São cinco tipos:
-
-| Tipo | Formato (PDF) | Quando se usa | Exemplo do PDF |
-|---|---|---|---|
-| **Zero** | `if` + presente / presente | condição geral, algo que costuma acontecer | *If I go to the movies, I take my glasses.* |
-| **First** | `if` + presente simples / `will`, `going to`, `might` ou `may` + verbo | condição **possível e muito provável** | *If they find his address, they'll send him an invitation.* |
-| **Second** | `if` + passado simples / `would`, `could` ou `might` + verbo | possível, mas **muito improvável** (futuro irreal) | *If they found his address, they would send him an invitation.* |
-| **Third** | `if` + Past Perfect / `would have` + particípio | **impossível**, porque se refere ao passado | *If they had found his address, they would have sent him an invitation.* |
-| **Mista** | `if` + Past Perfect ou passado simples / condicional presente ou perfeito | passado + situação em andamento no presente; os fatos são o oposto do que se diz | *If we had looked at the map, we wouldn't be lost.* |
-
-- **First conditional com modais (p. 36):** no lugar de `will`, o modal na oração principal expressa conselho, possibilidade futura, permissão etc.
-
-> [!tip]- Lupa — O tipo de condicional pelo par de tempos
-> **A ideia:** quanto mais "para trás" o verbo da oração com `if`, menos provável (ou mais impossível) é a condição.
-> **O passo a passo:** olhe o verbo da oração com `if` e o da principal. Presente + presente → zero (regra geral). Presente + `will` → first (provável). Passado + `would` → second (improvável, irreal). `had` + particípio + `would have` + particípio → third (passado, já não dá). `had` + particípio + `would` + verbo → mista (passado que afeta o agora). Exemplo: *If they **found** ..., they **would send*** → second.
-> **O erro clássico:** ler *If they found* como passado real ("se eles acharam"). No second conditional, o passado é **irreal** ("se eles achassem"). Também confundir `would have sent` (third) com o Future Perfect (`will have`), cuja fórmula está no heading de Past e Future Perfect.
-
-- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão]] (`if`, `unless`) · [[P1 - Língua Inglesa#Past Perfect, Future Perfect e Future Perfect Continuous: sequência de ações e prazo no futuro]] · [[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova]] (`might`, `could`, `would`).
-
-### Orações relativas (restritivas × explicativas) e aposto: a vírgula decide
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Relativas (`7. Expressões (Idioms).md`, p. 37–38):** dividem-se em *non-defining* (**explicativas**) e *defining* ou *restrictive* (**restritivas**).
-
-| Tipo | Vírgula | Função | Exemplo do PDF |
-|---|---|---|---|
-| **Explicativa** (*non-defining*) | **com** vírgulas | acrescenta uma explicação; <mark>se for retirada, não causa prejuízo</mark> | *Tom's sister, **who lives in London**, is an actress.* · *His suitcases, **which he left outside**, were stolen.* |
-| **Restritiva** (*defining*) | **sem** vírgulas | indica exatamente de que pessoa ou coisa se fala | *Tom's sister **who lives in London** is an actress.* · *He is the man **who sold me the book**.* |
-
-- **Pronomes (p. 37–38):** pessoas → `who`, `whom` ou `that`; coisas e situações → `which` ou `that`; `whose` (cujo, de quem) → pessoas e coisas. ⚠️ O PDF glosa `whom` como "cujo, quem"; "cujo" é `whose`, conforme a própria p. 38 e o heading de Pronomes da nota.
-- **Aposto (*appositive*, p. 38–39):** substantivo ou pronome que segue (ou precede) outro para explicá-lo.
-  - **Entre vírgulas** quando a informação não é essencial: *Jeannette Rankin, **the first woman to hold national office in the United States**, was born in 1880* (sem ele, ainda se sabe quem é o sujeito).
-  - **Sem vírgulas** quando é essencial: *The first woman to hold national office in the United States Jeannette Rankin was born in 1880* (sem ele, não se saberia quem é a mulher).
-
-> [!tip]- Lupa — Com vírgula × sem vírgula
-> **A ideia:** a vírgula marca o trecho que dá para tirar sem perder a identificação.
-> **O passo a passo:** tire o trecho e releia. Se ainda se sabe de quem ou de que se fala, era **explicativo** (vai entre vírgulas). Se a referência some ou muda, era **restritivo** (sem vírgulas). *Tom's sister, who lives in London,* → Tom tem uma irmã, que mora em Londres. *Tom's sister who lives in London* → entre as irmãs, a que mora em Londres.
-> **O erro clássico:** achar que a vírgula é só estilo. Ela muda o sentido: a restritiva pressupõe mais de um (mais de uma irmã).
-
-- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação)]] (`who`, `whom`, `whose`, `which`, `that` e omissão do relativo) · [[P1 - Língua Inglesa#Formação de frases: ordem canônica (SVO/SVC), orações compostas (FANBOYS) e 4 inversões]].
-
-### Verbos frasais (phrasal verbs): estrutura, 35 equivalências formais e famílias de to be e to do
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Estrutura e comportamento (`4. Verbos Frasais, Auxiliares e Moda.md`, p. 3–5):**
-  - Verbo principal seguido de partícula preposicional ou adverbial (`in, on, out, up, away, off, down` etc.), que modifica parcial ou completamente o sentido original (*break up* = separar-se, *break off* = romper noivado, *break down* = ficar arrasado).
-  - **Separáveis:** o objeto pode vir depois ou no meio (*Take off that black dress* = *Take that black dress off*; *drop me off*, *pick me up*, *let the guy down*).
-  - **Intransitivos (sem objeto):** *The plane took off*; *The bomb blew up*.
-  - **Tripartidos (verbo + advérbio + preposição + objeto):** `find out about` (descobrir sobre), `look forward to` (estar na expectativa de), `put up with` (tolerar), `get away with` (escapar impune de), `get along with` (dar-se bem com).
-- **Quadro completo dos 35 verbos frasais parecidos com seus equivalentes formais (p. 6–7):**
-
-| Phrasal verb | Verbo formal | Significado | Phrasal verb | Verbo formal | Significado |
-|---|---|---|---|---|---|
-| `back up` | `support` | apoiar | `go on` | `continue` | continuar, prosseguir |
-| `back out` | `abandon`, `withdraw` | desistir, recuar | `go out` | `go outdoors` | sair, passear |
-| `blow out` | `extinguish` | soprar, apagar | `hold on` | `wait` | esperar um instante |
-| `blow up` | `explode` | explodir, detonar | `hold back` | `repress feelings` | reprimir sentimentos |
-| `break in` | `interrupt` | interromper | `let down` | `delude` | decepcionar, desiludir |
-| `break out` | `escape` | fugir | `let on` | `reveal`, `indicate` | revelar, deixar escapar |
-| `call off` | <mark>`cancel`</mark> | cancelar | `look into` | <mark>`investigate`</mark> | investigar, examinar |
-| `call out` | `order` | ordenar, chamar/gritar | `look forward to` | `await with excitement` | esperar ansiosamente |
-| `come across` | `encounter` | deparar-se | `put up with` | <mark>`tolerate`</mark> | suportar, tolerar |
-| `come up with` | `invent` | inventar, propor | `put away` | `save` / guardar | guardar; economizar |
-| `fill in` | `write`; `substitute` | preencher; substituir | `take over` | <mark>`assume control`</mark> | dominar, assumir controle |
-| `fill up` | `make full` | encher | `take (sth) from (sb)` *(⚠️ p. 7: `form`)* | <mark>`confiscate`</mark> | confiscar |
-| `find out` | `discover`, `locate` | descobrir, localizar | `think over` | `consider` | considerar, refletir |
-| `find against` | `judge to be wrong` | decidir contra | `think ahead` | `prepare for future` | planejar o futuro |
-| `get away` | `escape` | escapar, fugir | `turn down` | <mark>`decline`, `refuse`</mark> | recusar, rejeitar |
-| `get away with` | `escape punishment` | safar-se impune | `turn away` | `move away from` | afastar-se |
-| `get over` | `recover`; `forget` | recuperar-se; superar | `get together` | `meet` | reunir-se |
-| `get up` | `stand`; `awake` | levantar-se; acordar | — | — | — |
-
-- **Família `TO BE` (20 formas, p. 8–9):** `be about / around` (estar por perto), `be after` (estar atrás de), `be against` (ser contra), `be at` (importunar), `be away` (estar ausente), `be back` (regressar), `be down with` (estar de cama), `be in` (estar em casa / participar), `be in for` (estar para sofrer algo desagradável), `be in on` (estar envolvido em), `be in with` (estar em boas relações com), `be off` (ir embora / desligado / de folga), `be on` (ligado / em exibição), `be on to` (suspeitar / descobrir), `be out` (fora de casa), `be out of` (sem estoque / não possuir), `be over` (terminar), `be up` (acordado / tempo esgotado), `be up for` (disponível para venda), `be up to` (<mark>caber a / decidir / tramar</mark>: *It is up to you*).
-- **Família `TO DO` (7 formas, p. 9–10):** `do away with` (eliminar, acabar com), `do down` (criticar, rebaixar), `do in` (esgotar, machucar), `do out` (limpar, decorar), `do over` (refazer), `do up` (fechar, arrumar), `do without` (passar sem, dispensar).
-- **Cobrado em prova (4 questões da parte teórica, p. 10–18):**
-  - *CESGRANRIO 2011 (BNDES):* `pitching in` = **`contributing to`** e `come up` = **`arise`** (surgir — gabarito A).
-  - *CPCON 2023:* `to take over` = **`to get control of something`** (gabarito D; diferencia de `take on` = adquirir qualidade, `take down` = anotar, `take for granted` = dar como certo, `take into account` = levar em conta).
-  - *IVIN 2023:* `call out`, `look at` e `go over` (revisar) são *phrasal verbs*; `how come` ("como assim / por quê") é expressão idiomática/interjeição (gabarito B).
-  - *FUNCERN 2024:* `call off` = **`cancel`** (cancelar entrevista/evento — gabarito D; ≠ `hang up` desligar telefone, ≠ `tell off` dar bronca, ≠ `end it`).
-
-> [!tip]- Lupa — Estratégia FGV para phrasal verbs
-> A FGV testa *phrasal verbs* em dois sentidos: dá o *phrasal verb* no texto e pede o **verbo formal latino** nas alternativas (`take over` → *assume control*, `put up with` → *tolerate*, `look into` → *investigate*, `call off` → *cancel*), ou dá o verbo formal no texto e pede o *phrasal verb* equivalente (`mitigate` → `play down`, Seplag Niterói 2024).
-
-- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[P1 - Língua Inglesa#Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of]].
-
-### Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Auxiliares comuns (`be`, `have`, `do`, p. 18–21):** apoiam o verbo principal na formação de tempos verbais, interrogativas e negativas **sem alterar o sentido lexical** do principal (ao contrário dos modais).
-- **`DO` / `DOES` (Presente Simples — exceto *to be*, p. 19–20):**
-  - `does` = 3ª pessoa do singular (`he, she, it`); `do` = demais pessoas (`I, you, we, they`).
-  - **Interrogativa:** antes do sujeito (*Do you like music?*; *What kinds of music does he like?*).
-  - **Negativa:** `don't` / `doesn't` antes do verbo principal (*She doesn't know*).
-  - **Uso enfático (em afirmativas):** reforça emoção ou contraste (*He **does** love her* = Ele realmente a ama; *You **do** look pretty!*).
-- **`DID` (Passado Simples — invariável para todas as pessoas, p. 20):**
-  - Na interrogativa (*Did you visit...?*), negativa (*They didn't look back*) e **enfática** (*I **did** call you last night* = Eu liguei sim!), <mark>o verbo principal volta ao infinitivo sem `to`</mark>, pois `did` já marca o passado.
-- **`HAVE` auxiliar × `HAVE` principal (p. 21):**
-  - Como **auxiliar** (ex.: *Present Perfect* = `have/has + particípio`): faz interrogativa/negativa sozinho (*Have you invited...?*; *She has not delivered...*).
-  - Como **verbo principal** ("ter/possuir"): exige `do/does/did` (*Do you have a pen?*; *I don't have a clue*).
-- **Contração `ain't` (p. 21–22):** forma **informal/coloquial (gíria)** usada para negar `to be`, `to have` ou `to do` (`am/is/are not`, `have/has not`, `do/does/did not`) — **não aceita na escrita formal ou acadêmica** (*They ain't happy* = *They aren't happy*).
-
-> [!tip]- Lupa — Pegadinha do `do`/`does`/`did` em frase afirmativa
-> Quando `do`, `does` ou `did` aparece antes do verbo principal numa **afirmativa** (*He does love her*, *I did call you*), trata-se de **uso enfático** ("realmente / de fato / sim"), nunca de erro gramatical — e o verbo principal permanece na forma base sem flexão.
-
-- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[P1 - Língua Inglesa#Tempos verbais]].
-
-### Question tags, respostas curtas e WH-questions: tag com o auxiliar da frase e polaridade invertida
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Question tag (`7. Expressões (Idioms).md`, p. 32–33):** pergunta de confirmação no fim da frase. <mark>Frase positiva → tag negativa; frase negativa → tag positiva.</mark>
-  - Com auxiliar na frase, a tag usa **o mesmo auxiliar**: *You haven't called your boss, **have you**?* · *She will travel with us, **won't she**?*
-  - Afirmativa sem auxiliar e sem `to be` como verbo principal → **`do/does`** (presente) ou **`did`** (passado): *He likes his new house, **doesn't he**?* · *The plane arrived on time, **didn't it**?*
-  - Com `to be`: *You are studying every day, **aren't you**? – Yes, I am.* · *It isn't that difficult to understand, **is it**? – No, it isn't.*
-- **Respostas curtas (p. 33):** `yes`/`no` + sujeito + auxiliar, respondendo a tags e a perguntas curtas: *She can't play the piano, can she? – No, she can't.* · *Has Mark come? – Yes, he has. / No, he hasn't.*
-- **WH-questions (p. 33–34):** `who` (quem), `what` (o que), `where` (onde), `when` (quando), `why` (por que), `which` (que, qual), `whose` (de quem) e `how` (como); **não** se respondem só com `yes`/`no` (*Why is the sky blue? – Because of Rayleigh scattering*; *Whose house is this? – It's Vicent's*).
-  - Presente/passado simples: `wh` + **`do/does/did`** + sujeito + infinitivo sem `to` (*Why did she buy a new car?*).
-  - Presente contínuo: `wh` + **`am/is/are`** + sujeito + verbo`-ing` (*What are they doing?*).
-
-> [!tip]- Lupa — Montar a question tag em dois passos
-> **A ideia:** a tag repete o auxiliar da frase com o sinal trocado.
-> **O passo a passo:** (1) ache o auxiliar (`be`, `have`, modal, `will`); se não houver, use `do`/`does`/`did` conforme o tempo. (2) inverta a polaridade e use o pronome do sujeito: *He likes* → `does` → **`doesn't he?`**; *She can't* → `can` → **`can she?`**.
-> **O erro clássico:** repetir o verbo principal (*He likes ..., likes he?*) ou manter a mesma polaridade (*You are studying, are you?*).
-
-- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't]] · [[P1 - Língua Inglesa#Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação)]] (interrogativos: `what` × `which`, `whose`).
-
-### Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Inventário dos modais e semi-modais (`4. Verbos Frasais, Auxiliares e Moda.md`, p. 22–23):**
-  - **9 verbos modais:** `can` (`cannot/can't`), `could` (`couldn't`), `may` (`may not/mayn't`), `might` (`mightn't`), `must` (`mustn't`), `shall` (`shan't`), `should` (`shouldn't`), `will` (`won't`), `would` (`wouldn't`).
-  - **4 verbos semi-modais** *(⚠️ o texto da p. 22 diz "três", mas a tabela da p. 23 lista 4)*: `dare` (`daren't`), `need` (`needn't`, auxiliar só na negativa/interrogativa), `ought to` (`oughtn't to`), `used to` (`didn't use to`).
-  - **Regras estruturais (p. 27–28):** no presente/futuro, `modal + verbo base` **sem `to`** (única exceção: **`ought to`**); para eventos **passados**, usa-se <mark>**`Modal + have + past participle`**</mark> (*must have left*, *can't have left*, *might/may/could have stolen*; nunca `can` para passado — usa-se `could`).
-- **Os 6 confrontos essenciais de prova (p. 24–31):**
-
-| Confronto | Regra decisiva | Exemplo / questão do PDF 4 |
-|---|---|---|
-| **`must` × `have to`** | **Afirmativa:** equivalentes (*must* = obrigação interna do falante; *have to* = obrigação imposta externamente; passado `had to`; futuro `will have to`) · **Negativa = OPOSTOS:** <mark>`mustn't` = proibição/obrigação negativa</mark> × <mark>`don't have to` = opcional (sem obrigação)</mark> *(⚠️ typo p. 24: `tmustn't`)* | *CESGRANRIO BNDES:* `have to` = **`must`** (gabarito C) · *You don't have to pay* (não precisa pagar) ≠ *We mustn't let...* |
-| **Escala de dedução / possibilidade** | `must be` = quase certeza positiva · `may / might / could be` = **~50% de possibilidade** · `can't be` = **99% de impossibilidade** (presente) · `couldn't be` = impossibilidade no passado | *FGV 2023 (BB Tecnologia, `4001379306`):* `might well be` = **`possibility`** (gabarito E) |
-| **`can` × `could`** | `can` = possibilidade geral/específica, habilidade presente, permissão informal · `could` = passado, possibilidade condicional ou pedido polido — **não intercambiáveis** em habilidade/possibilidade passada | *That church can hold 500* (real) × *could hold 1,000* (condicional) |
-| **`didn't need to` × `needn't have + particípio`** | `didn't need to prepare` = não precisou e **não fez** · <mark>`needn't have prepared` = **fez**, mas não era necessário</mark> | Interr. semi-modal: *Need we study every day?* |
-| **`should` = `ought to`** | Conselho/ação desejável, forte probabilidade, necessidade lógica, pedido de sugestão (`I/We`) e arrependimento no passado (`should have + particípio`); `ought to` é mais formal e **único com `to`** | *CESGRANRIO 2023 (Transpetro):* `should` = **`a desirable action`** (gabarito A) · **Ponte [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]]:** `must` → `ought to` |
-| **`would` × `used to` · `will` × `shall` · `dare`** | `would` = pedidos formais, futuro do pretérito (`'d like`) e **hábitos passados** (= `used to`, que só existe no passado e cobre também estados permanentes) · `will` (todas as pessoas) × `shall` (britânico `I/We`, convite formal *Shall we dance?*; contração `'ll`) · `dare` semi-modal (neg./interr. sem `to` e sem `-s`: *Dare she tell him? She daren't say...*) | *Consulplan 2024:* humor de cartum baseado em trocadilho com **`contractions`** (contrações gramaticais `can't/won't/couldn't/ain't` × parto) |
-
-> [!tip]- Lupa — Três pegadinhas campeãs em verbos modais
-> 1. **Negativa invertida:** na afirmativa `must ≈ have to`, mas na negativa **`mustn't` (proibido) ≠ `don't have to` (facultativo)**.
-> 2. **Ação feita à toa:** `needn't have + particípio` indica que a ação **foi realizada** desnecessariamente (≠ `didn't need to`, em que não se fez).
-> 3. **Dedo da FGV na RFB 2023 (Q17):** a banca parafraseou *"We must immediately rethink"* usando o semi-modal formal **`ought to`** (*"ought to shift promptly"*).
-
-- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]] · [[P1 - Língua Inglesa#Tempos verbais]].
-
-### Vocabulário, sinônimos e equivalências FGV (PDF 4: 20 verbetes + 18 pares de prova)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Quadro completo dos 20 verbetes de `4.6` (`4. Verbos Frasais, Auxiliares e Moda.md`, p. 132–133):**
-
-| Vocabulário | Sinônimo FGV (p. 133) | Tradução (p. 132) |
-|---|---|---|
-| `accomplish` | `achieve` | realizar, atingir |
-| `act` | <mark>`law`, `statute`</mark> | **lei, decreto, estatuto** |
-| `advantage` | `benefit` | vantagem, benefício |
-| `allow` | `authorize` | permitir, autorizar |
-| `bill` | `proposed legislation` | **projeto de lei** |
-| `bond` | `union` | vínculo, ligação |
-| `curb` | `stop` | parar, desacelerar, conter |
-| `damage` | `spoil`, `harm` | estrago, prejuízo, dano; danificar |
-| `environmental` | `of surroundings` | ambiental |
-| `grow` | `go up`, `increase` | crescer, desenvolver |
-| `improve` | `increase`, `progress` | melhorar, aprimorar |
-| `issue` | `question`, `problem`, `subject` | questão, problema, assunto |
-| `management` | `supervision` | gestão, administração |
-| `manager` | `boss`, `supervisor` | gestor, administrador |
-| `outcome` | `result` | resultado, desfecho |
-| `overcome` | `surpass` | vencer, superar |
-| `schedule` | `timetable` | agenda, horário, programação |
-| `skills` | `ability`, `expertise` | habilidade, competência, aptidão |
-| `struck` | `hit`, `reached` | atingiu, atingido |
-| `trigger` | `prompt`, `provoke` | desencadear; gatilho |
-
-- **18 equivalências, plurais latinos/gregos e expressões cobrados na bateria FGV `4.5` e no Resumo `4.7` (p. 42–134):**
-
-| Expressão / termo no texto | Equivalente / função FGV (gabarito) | Prova / fonte no PDF 4 |
-|---|---|---|
-| `dearth` (*no dearth of studies*) | <mark>`shortage`</mark> (escassez) | Câmara 2023 (Téc. Leg.) |
-| `corpora` / `fora` / `criterion` | `corpora` (pl. de *corpus*) = `head lice` (plural) · `fora` (pl. de *forum*) ≠ `criterion` (singular) | Câmara 2023 · MRE 2015 |
-| `hence` / `in this way` | <mark>`thus`</mark> / `hence` (portanto, assim) | Câmara 2023 · MRE 2015 |
-| `despite` | <mark>`notwithstanding`</mark> (apesar de / não obstante) | Senado 2022 |
-| `tackling` | `dealing with` (*phrasal verb* = enfrentar/lidar com) | Senado 2022 |
-| `stunting` (*stunting economic growth*) | `hindering` (prejudicar, entravar) | Senado 2022 |
-| `skills mismatch` | `imbalance` (desequilíbrio/descompasso) | Senado 2022 |
-| `backlash` | `negative reaction` (reação negativa/retaliação) | Senado 2008 · `4.7` |
-| `smoking gun` | `vestige` / prova irrefutável | Senado 2008 · `4.7` |
-| `germane` | `relevant` (pertinente, relevante) | Senado 2008 · `4.7` |
-| `outweighs` | `more significant` (supera em peso/importância) | Senado 2008 |
-| `mitigate` | `lessen` (reduzir/atenuar — na Seplag 2024: `play down`) | TCU 2021/2022 · `4.7` |
-| `sounding the death knell` | `tolling` (anunciar o fim / dobrar os sinos) | Câmara Contador 2023 |
-| `greater technical acumen` | `sharp` (perspicácia/agudeza técnica) | Câmara Contador 2023 |
-| `dim future` | `pretty despondent` (visão desanimadora/pessimista) | Câmara Contador 2023 |
-| `foreseeable future` | `can be predicted` (previsível) | CGE-PB 2024 |
-| `take into account` / `choose` | `contemplate` / `pick out` | Resumo FGV `4.7` |
-| `used to be` / collocation `make` | `was once` / **`made the right choice`** (`make` × `do`) | `4.7` · SEDUC-MT 2025 |
-
-> [!tip]- Lupa — Quatro destaques FGV de alto nível (PDF 4)
-> 1. **`act` em texto jurídico/fiscal = lei/estatuto (`law, statute`)** — não "ato" genérico.
-> 2. **Quarteto concessivo FGV completo:** `despite` = `in spite of` = `regardless of` (Q14 AFRFB 2023) = **`notwithstanding`** (Senado 2022).
-> 3. **Plurais eruditos (latim/grego) que a FGV adora:** `corpus → corpora` (plural), `forum → fora` (plural), `criterion → criteria` (singular → plural).
-> 4. **Collocation `make` × `do` (SEDUC-MT 2025):** usa-se **`make a choice`** (nunca *do a choice*).
-
-- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[P1 - Língua Inglesa#Substantivos: classificação, contáveis × incontáveis, formação do plural e gênero]].
-
-### Verbos frasais, auxiliares e modais: mapa de cobrança (47 questões do PDF 4 — 40 FGV)
-- [ ] status [dom:: 0] [peso:: 2]
-
-- **Inventário integral do PDF 4 (`4. Verbos Frasais, Auxiliares e Moda.md`, 136 p.): 47 questões distintas** (0 duplicatas):
-  - **Parte teórica (`4.1`–`4.3`, p. 10–40) — 8 questões:** 3 CESGRANRIO (BNDES 2×: `pitching in`/`come up`, `have to = must`; Transpetro 2023: `should` = `a desirable action`), 1 CPCON 2023 (`take over`), 1 IVIN 2023 (identificação de *phrasal verbs*), 1 FUNCERN 2024 (`call off`), 1 Consulplan 2024 (cartum *contractions*) e **1 FGV 2023** (BB Tecnologia: `might well be` = `possibility`).
-  - **Bateria comentada FGV (`4.5`, p. 42–130) — 39 questões (100% FGV, 2008–2025) em 8 provas:**
-
-| Prova FGV | Tema / fonte do texto | Qtd. | Itens cobrados |
-|---|---|---:|---|
-| Câmara dos Deputados 2023 (Técnica Legislativa) | *Nature* (estudos jurídicos empíricos e ciência de dados) | 5 | V/F (`T–F–F`), `dearth = shortage`, assertivas (`I e II`), plural irregular (`corpora = head lice`), `hence = thus` |
-| MRE 2015 (Oficial de Chancelaria) | Diplomacia e linguagem | 6 | Inferência, V/F (`F–F–T`), modal `should` (sugestão), singular × plural (`fora` vs. `criterion`), `in this way = hence`, referenciação (`one → tongue`) |
-| Senado Federal 2008 (Análise de Sistemas) | *Financial Times* (privacidade/servidores) | 5 | Interpretação (`double effect`), `backlash`, `smoking gun`, `germane = relevant`, `outweighs` |
-| **TCU 2021/2022 (Auditor Federal de Controle Externo)** | *IIA* (Auditoria e ESG) | **5** | V/F (`F–F–T`), paráfrase, `C-suite executives`, `mitigate = lessen`, função esclarecedora |
-| Senado Federal 2022 (Analista Legislativo) | *UNICEF* (mercado de trabalho e competências) | 5 | V/F (`F–F–T`), `tackling = dealing with`, `skills mismatch = imbalance`, `stunting = hindering`, `despite = notwithstanding` |
-| **Câmara dos Deputados 2023 (Contador)** | *Forbes* (impacto da automação na Contabilidade) | **5** | V/F (`F–F–T`), `dim future → pretty despondent`, perspectiva `bright`, `sounding the death knell = tolling`, `technical acumen = sharp` |
-| **CGE-PB 2024 (Auditoria)** | *ScienceDirect* (RPA e teste integral × amostragem) | **5** | V/F (`F–F–T`), referenciação (`they → companies`), `like` (`similarity`), `foreseeable future = can be predicted`, `has been criticized` (*present perfect, passive voice*) |
-| SEDUC-MT 2025 (Professor de Inglês) | Collocations, verbos e tirinha | 3 | Collocation (`made the right choice`), `warned`, discurso indireto imperativo negativo (`told the boy not to worry`) |
-
-- **Raio-X FGV (TCU + Câmara Contador + CGE-PB 2024):** em três provas de **Controle, Auditoria e Contabilidade** irmãs da RFB, os textos trataram de **ESG na auditoria**, **automação na contabilidade** e **teste integral × amostragem**, replicando exatamente a fórmula RFB: V/F + léxico formal (`dearth`, `despondent`, `acumen`, `foreseeable`) + modais/conectivos (`should`, `hence`, `despite = notwithstanding`) + voz passiva (`has been criticized`).
-
-- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]].
-
 ## Tempos verbais
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
 - Ficha RFB/FGV (`fichado` — PDFs 5 e 6 integrais: teoria, baterias FGV, quadros de vocabulário e resumos): [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]]
@@ -1691,6 +1369,328 @@ cssclasses:
 - **Raio-X FGV:** os textos de **auditoria** (CGE-MA 2013), **Judiciário** (TJDFT 2022, raciocínio judicial do Senado 2008) e **IA e direito autoral** (Câmara 2023) seguem a fórmula das provas de controle irmãs da RFB: V/F + sinônimo em contexto + conectivo + modal parafraseado.
 
 - **Pontes:** [[05 - Tempos Verbais, Voz Passiva, Imperativo e Subjuntivo]] · [[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova]] (`should`, `must`, `might`) · [[P1 - Língua Inglesa#Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação)]] (as 6 de referência) · [[P1 - Língua Inglesa#Interpretação de textos (FGV): mapa de cobrança (39 questões do PDF 1 — 33 FGV)]] · [[P1 - Língua Inglesa#Voz ativa e voz passiva: to be + particípio, agente, quadro por tempo verbal e identificação em texto (FGV)]].
+
+## Verbos frasais e conjunções
+- [ ] status [dom:: 0] [peso:: 2]
+- Fichas RFB/FGV: [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] (`fichado` — 136/136 p. absorvidas) · [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] (`fichado` — `3.1` Conjunções absorvida)
+
+### Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **1. Conjunções coordenativas (`FANBOYS`, p. 3–4):** ligam duas orações independentes ou termos equivalentes em lista — <mark>`For` (pois/para), `And` (e — lista), `Nor` (nem), `But` (mas — contraste), `Or` (ou — alternativa), `Yet` (no entanto — contraste), `So` (então — conclusão)</mark>.
+- **2. Conjunções subordinativas (iniciam a oração dependente, p. 4, 6–7):**
+
+| Conjunção subordinativa | Tradução | Função lógica |
+|---|---|---|
+| `although` / `though` / `even though` | embora, apesar de | **contraste** / concessão |
+| `as` | como, à medida que, porque | **razão ou tempo** |
+| `as if` | como se | **comparação**, concessão (*AOCP 2023 PM-DF*: *"It's as if I don't exist"* = `comparison`, gabarito C) |
+| `because` | porque | **razão / causa** |
+| `if` | se | **condicional** |
+| `since` | desde, já que | **razão ou tempo** |
+| `when` / `whenever` | quando / sempre que | **tempo** |
+| `while` | enquanto, embora | **tempo ou contraste** |
+
+- **3. Conjunções correlativas (atuam em pares, p. 5–6):**
+  - `Both ... and` (ambos... e) · `Either ... or` (ou... ou) · `Neither ... nor` (nem... nem) · `Not ... but` (não... mas) · `Not only ... but also` (= `as well as` — não apenas... mas também).
+  - ⚠️ **Inversão verbal obrigatória:** quando expressão com palavra negativa (`Not only...`) abre a frase, <mark>inverte-se auxiliar e sujeito</mark> (*"**Not only had I** read the newspaper but also a book"*, p. 5).
+  - ⚠️ **Dupla pegadinha de `as well as` (p. 5–6):**
+    1. **Não equivale exatamente a `and`:** `as well as` **destaca o primeiro termo** como mais importante (*"understand the meaning of the words **as well as** their interactions"*), enquanto `and` coloca os dois no mesmo patamar.
+    2. **Valor comparativo (não aditivo):** quando `well` é advérbio de modo irregular dentro de `as + well + as`, expressa **comparativo de igualdade** (*"John can sing **as well as** Mary can"* = tão bem quanto, p. 6).
+- **Aplicação direta — [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]]:**
+  - Em *"regardless of who those people are"*, `regardless of` ("independentemente de / apesar de") equivale a <mark>**`despite`**</mark> (gabarito B), distinguindo-se de `whereas` (contraste "ao passo que"), `however` (adversativa "porém"), `alike` (igualmente) e `concerning` (a respeito de).
+
+> [!tip]- Lupa — Três gatilhos de conectivos que a FGV explora
+> 1. **`as well as`:** confira se soma com foco no 1º termo ("bem como") ou se compara modo ("tão bem quanto").
+> 2. **Conectivos polivalentes:** `as` e `since` podem ser **causa ou tempo**; `while` pode ser **tempo ou contraste**; `yet` pode ser **advérbio ("ainda") ou conjunção adversativa ("mas/contudo")**.
+> 3. **Concessão/contraste na RFB 2023 (Q14):** `regardless of` ≈ `despite` = `in spite of` (regência nominal/preposicional) ≠ `although`/`though`/`even though` (seguidos de oração com verbo) ≠ `however`/`nevertheless` (advérbios conjuntivos entre períodos).
+
+- **Pontes:** [[03 - Conjunções, Adjetivos, Advérbios, Prefixos e Sufixos]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[P1 - Língua Inglesa#Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of]].
+
+### Marcadores de discurso (so, well, anyway, by the way, on the other hand, moreover): organizar, contrastar, mostrar atitude e ordenar
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+- **O que são (`7. Expressões (Idioms).md`, p. 25):** "placas de sinalização" do discurso: <mark>organizam o texto em segmentos, conectam o que se diz ou se escreve e expressam atitude</mark>. Alguns são mais de diálogo ou entrevista; outros, mais formais, de texto escrito. Na escrita, guiam o leitor, destacam o mais importante e fazem a frase seguinte **retomar** algo já citado.
+
+| Marcador | Função (PDF) | Exemplo do PDF |
+|---|---|---|
+| `so` | indica conversa em andamento e abre novo segmento | *So, I heard your boyfriend upset you.* |
+| `well` | mudança de foco (do negativo ou inesperado para o usual) | *Well, it happens sometimes in relationships, right?* |
+| `right` | concordância com o interlocutor | *Right.* |
+| `anyway` | mudar de tópico, voltar ao tópico original ou concluir | *Anyway, he said he's sorry.* |
+| `in addition` / `moreover` / `furthermore` | acrescentar, retomando o que foi dito | *rural firms struggle... **Moreover**, rural areas have lost out...* (*The Economist*) |
+| `by the way` | mudar para assunto **não conectado** ao principal (a propósito, aliás); no início ou entre vírgulas | *By the way, I forgot my keys on your table.* · *What do you have for dinner, by the way?* |
+| `on the other hand` | contraste com o que foi dito antes | *On the other hand, some mothers work... for self-fulfillment.* |
+| `fortunately` · `I'm afraid` / `I'm sorry` · `if you ask me` / `in my opinion` · `of course` | **atitude**: satisfação, arrependimento, opinião | *Fortunately, his sense of humor helped him cope.* |
+| `the first ... the second ... third` | **ordem ou sequência** (em lista ou espalhada por parágrafos) | *The first was his mocking of a reporter... The second was...* (CNN) |
+
+- ⚠️ **`by the way` nem sempre é marcador (p. 26):** com sentido de "pelo modo", não é: *She was impressed **by the way** they treated her* = pelo modo como a trataram.
+- **Cobrado em prova:**
+  - *CESGRANRIO 2023 (BB, Agente de Tecnologia, `4001849729`, p. 27–30):* *"One of the problems, **though**, was that counterfeiters had great success with paper bills"*: `though` = <mark>`opposition`</mark> (gab. E). Os distratores trazem um exemplo de cada categoria: tempo `as soon as`, adição `moreover`, condição `if`, ênfase `so`.
+  - *FGV 2023 (ATRFB, `4001335309`, p. 30–31; texto "Trust and audit"):* *"<mark class="prova" style="background:rgba(0,170,170,0.28)">**unless** it can stake a stronger claim</mark> to supporting improvement"* introduz <mark>`condition`</mark> (gab. E). Os distratores trocam a função: `plea` (apelo: `please`), `averral` (afirmação: `indeed`, `certainly`), `account` (explicação: `because`) e `foresight` (previsão: `will`).
+
+> [!tip]- Lupa — `by the way`: marcador ou "pelo modo"?
+> **A ideia:** a mesma sequência de palavras tem duas leituras, e a FGV cobra a função da palavra no texto.
+> **O passo a passo:** `by the way` **solto**, no início ou entre vírgulas, sem nada que dependa dele → marcador ("a propósito"). Seguido de uma oração que descreve **como** algo foi feito (*by the way they treated her*) → preposição + substantivo ("pelo modo como"). Teste: tire a expressão; se a frase fica inteira, era marcador.
+> **O erro clássico:** traduzir sempre como "a propósito". Na mesma linha, marcar `account` ou `averral` para `unless` (ATRFB 2023): a pergunta é qual relação a palavra cria (aqui, condição), não o tom do parágrafo.
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão]] (`though`, `if`) · [[P1 - Língua Inglesa#Formação de frases, substantivos, pronomes e preposições: mapa de cobrança (43 questões do PDF 2 — 36 FGV)]] (a mesma ATRFB 2023, `unless` = condição) · [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDFs 5 e 6: 53 verbetes + 27 pares de prova)]] (`furthermore = moreover`, `however = contrast`).
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q19 (gab. E · oficial)
+> **Trecho usado:** "'unless it can stake a stronger claim…' introduz condition"
+> **Como cobrou:** conceito — conectivo subordinativo 'unless' (a menos que) introduz condição negativa
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q19]]
+
+### Infinitivo × gerúndio: verbos seguidos de -ING (avoid, enjoy, suggest) × de to + verbo (want, agree, decide)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Gerúndio (`7. Expressões (Idioms).md`, p. 34–35):** verbo com `-ing` no papel de **substantivo**. Depois de preposição, vira substantivo e se traduz pelo infinitivo em português (*She is tired of **walking***); também pode ser **sujeito** (*Walking in the morning is a nice exercise*). O infinitivo inglês é `to` + verbo (*He asked me **to drive** his car*).
+- **Alguns verbos só aceitam gerúndio, outros só infinitivo, e outros os dois (p. 35):**
+
+| Só com gerúndio (`-ing`) | Só com infinitivo (`to` + verbo) |
+|---|---|
+| `avoid` (*avoids walking too fast*) · `stop` (*stopped running*) · `enjoy` (*enjoy going to the movies*) · `admit` · `advise` · `consider` · `discuss` · `dislike` · `finish` · `suggest` | `want` (*wants to study English*) · `agree` (*agree to meet tomorrow*) · `appear` · `choose` · `decide` · `expect` · `hope` · `seem` · `wait` |
+
+> [!tip]- Lupa — As duas listas que a banca troca
+> **A ideia:** o verbo de fora decide a forma do verbo de dentro.
+> **O passo a passo:** decore pelos grupos do PDF. Verbos de **evitar, parar, gostar e discutir** (`avoid`, `stop`, `enjoy`, `dislike`, `discuss`, `consider`, `admit`, `finish`, `suggest`, `advise`) → `-ing`. Verbos de **querer, decidir, esperar e parecer** (`want`, `decide`, `choose`, `expect`, `hope`, `wait`, `seem`, `appear`, `agree`) → `to` + verbo.
+> **O erro clássico:** *She avoids to walk* ou *They enjoy to go* (o certo é `-ing`), e *She wants studying* (o certo é `to study`). `suggest` pede `-ing` (*suggest going*), e a construção do [[P1 - Língua Inglesa#Subjuntivo: it is + adjetivo + that, recommend/suggest e 3ª pessoa sem -s|subjuntivo]] é outra (*suggest that you concentrate*).
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]] (gerúndio = substantivo, `to garnering`) · [[P1 - Língua Inglesa#Subjuntivo: it is + adjetivo + that, recommend/suggest e 3ª pessoa sem -s]].
+
+### Orações condicionais: zero, first, second, third e mista (if + tempo verbal → grau de probabilidade)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Conceito (`7. Expressões (Idioms).md`, p. 35–36):** as *conditional sentences* (*if sentences*) expressam que a ação da oração principal (sem `if`) <mark>só ocorre se a condição da oração com `if` for cumprida</mark>. São cinco tipos:
+
+| Tipo | Formato (PDF) | Quando se usa | Exemplo do PDF |
+|---|---|---|---|
+| **Zero** | `if` + presente / presente | condição geral, algo que costuma acontecer | *If I go to the movies, I take my glasses.* |
+| **First** | `if` + presente simples / `will`, `going to`, `might` ou `may` + verbo | condição **possível e muito provável** | *If they find his address, they'll send him an invitation.* |
+| **Second** | `if` + passado simples / `would`, `could` ou `might` + verbo | possível, mas **muito improvável** (futuro irreal) | *If they found his address, they would send him an invitation.* |
+| **Third** | `if` + Past Perfect / `would have` + particípio | **impossível**, porque se refere ao passado | *If they had found his address, they would have sent him an invitation.* |
+| **Mista** | `if` + Past Perfect ou passado simples / condicional presente ou perfeito | passado + situação em andamento no presente; os fatos são o oposto do que se diz | *If we had looked at the map, we wouldn't be lost.* |
+
+- **First conditional com modais (p. 36):** no lugar de `will`, o modal na oração principal expressa conselho, possibilidade futura, permissão etc.
+
+> [!tip]- Lupa — O tipo de condicional pelo par de tempos
+> **A ideia:** quanto mais "para trás" o verbo da oração com `if`, menos provável (ou mais impossível) é a condição.
+> **O passo a passo:** olhe o verbo da oração com `if` e o da principal. Presente + presente → zero (regra geral). Presente + `will` → first (provável). Passado + `would` → second (improvável, irreal). `had` + particípio + `would have` + particípio → third (passado, já não dá). `had` + particípio + `would` + verbo → mista (passado que afeta o agora). Exemplo: *If they **found** ..., they **would send*** → second.
+> **O erro clássico:** ler *If they found* como passado real ("se eles acharam"). No second conditional, o passado é **irreal** ("se eles achassem"). Também confundir `would have sent` (third) com o Future Perfect (`will have`), cuja fórmula está no heading de Past e Future Perfect.
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Conjunções coordenativas (FANBOYS), subordinativas, correlativas e armadilhas de as well as e inversão]] (`if`, `unless`) · [[P1 - Língua Inglesa#Past Perfect, Future Perfect e Future Perfect Continuous: sequência de ações e prazo no futuro]] · [[P1 - Língua Inglesa#Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova]] (`might`, `could`, `would`).
+
+### Orações relativas (restritivas × explicativas) e aposto: a vírgula decide
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Relativas (`7. Expressões (Idioms).md`, p. 37–38):** dividem-se em *non-defining* (**explicativas**) e *defining* ou *restrictive* (**restritivas**).
+
+| Tipo | Vírgula | Função | Exemplo do PDF |
+|---|---|---|---|
+| **Explicativa** (*non-defining*) | **com** vírgulas | acrescenta uma explicação; <mark>se for retirada, não causa prejuízo</mark> | *Tom's sister, **who lives in London**, is an actress.* · *His suitcases, **which he left outside**, were stolen.* |
+| **Restritiva** (*defining*) | **sem** vírgulas | indica exatamente de que pessoa ou coisa se fala | *Tom's sister **who lives in London** is an actress.* · *He is the man **who sold me the book**.* |
+
+- **Pronomes (p. 37–38):** pessoas → `who`, `whom` ou `that`; coisas e situações → `which` ou `that`; `whose` (cujo, de quem) → pessoas e coisas. ⚠️ O PDF glosa `whom` como "cujo, quem"; "cujo" é `whose`, conforme a própria p. 38 e o heading de Pronomes da nota.
+- **Aposto (*appositive*, p. 38–39):** substantivo ou pronome que segue (ou precede) outro para explicá-lo.
+  - **Entre vírgulas** quando a informação não é essencial: *Jeannette Rankin, **the first woman to hold national office in the United States**, was born in 1880* (sem ele, ainda se sabe quem é o sujeito).
+  - **Sem vírgulas** quando é essencial: *The first woman to hold national office in the United States Jeannette Rankin was born in 1880* (sem ele, não se saberia quem é a mulher).
+
+> [!tip]- Lupa — Com vírgula × sem vírgula
+> **A ideia:** a vírgula marca o trecho que dá para tirar sem perder a identificação.
+> **O passo a passo:** tire o trecho e releia. Se ainda se sabe de quem ou de que se fala, era **explicativo** (vai entre vírgulas). Se a referência some ou muda, era **restritivo** (sem vírgulas). *Tom's sister, who lives in London,* → Tom tem uma irmã, que mora em Londres. *Tom's sister who lives in London* → entre as irmãs, a que mora em Londres.
+> **O erro clássico:** achar que a vírgula é só estilo. Ela muda o sentido: a restritiva pressupõe mais de um (mais de uma irmã).
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação)]] (`who`, `whom`, `whose`, `which`, `that` e omissão do relativo) · [[P1 - Língua Inglesa#Formação de frases: ordem canônica (SVO/SVC), orações compostas (FANBOYS) e 4 inversões]].
+
+### Verbos frasais (phrasal verbs): estrutura, 35 equivalências formais e famílias de to be e to do
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Estrutura e comportamento (`4. Verbos Frasais, Auxiliares e Moda.md`, p. 3–5):**
+  - Verbo principal seguido de partícula preposicional ou adverbial (`in, on, out, up, away, off, down` etc.), que modifica parcial ou completamente o sentido original (*break up* = separar-se, *break off* = romper noivado, *break down* = ficar arrasado).
+  - **Separáveis:** o objeto pode vir depois ou no meio (*Take off that black dress* = *Take that black dress off*; *drop me off*, *pick me up*, *let the guy down*).
+  - **Intransitivos (sem objeto):** *The plane took off*; *The bomb blew up*.
+  - **Tripartidos (verbo + advérbio + preposição + objeto):** `find out about` (descobrir sobre), `look forward to` (estar na expectativa de), `put up with` (tolerar), `get away with` (escapar impune de), `get along with` (dar-se bem com).
+- **Quadro completo dos 35 verbos frasais parecidos com seus equivalentes formais (p. 6–7):**
+
+| Phrasal verb | Verbo formal | Significado | Phrasal verb | Verbo formal | Significado |
+|---|---|---|---|---|---|
+| `back up` | `support` | apoiar | `go on` | `continue` | continuar, prosseguir |
+| `back out` | `abandon`, `withdraw` | desistir, recuar | `go out` | `go outdoors` | sair, passear |
+| `blow out` | `extinguish` | soprar, apagar | `hold on` | `wait` | esperar um instante |
+| `blow up` | `explode` | explodir, detonar | `hold back` | `repress feelings` | reprimir sentimentos |
+| `break in` | `interrupt` | interromper | `let down` | `delude` | decepcionar, desiludir |
+| `break out` | `escape` | fugir | `let on` | `reveal`, `indicate` | revelar, deixar escapar |
+| `call off` | <mark>`cancel`</mark> | cancelar | `look into` | <mark>`investigate`</mark> | investigar, examinar |
+| `call out` | `order` | ordenar, chamar/gritar | `look forward to` | `await with excitement` | esperar ansiosamente |
+| `come across` | `encounter` | deparar-se | `put up with` | <mark>`tolerate`</mark> | suportar, tolerar |
+| `come up with` | `invent` | inventar, propor | `put away` | `save` / guardar | guardar; economizar |
+| `fill in` | `write`; `substitute` | preencher; substituir | `take over` | <mark>`assume control`</mark> | dominar, assumir controle |
+| `fill up` | `make full` | encher | `take (sth) from (sb)` *(⚠️ p. 7: `form`)* | <mark>`confiscate`</mark> | confiscar |
+| `find out` | `discover`, `locate` | descobrir, localizar | `think over` | `consider` | considerar, refletir |
+| `find against` | `judge to be wrong` | decidir contra | `think ahead` | `prepare for future` | planejar o futuro |
+| `get away` | `escape` | escapar, fugir | `turn down` | <mark>`decline`, `refuse`</mark> | recusar, rejeitar |
+| `get away with` | `escape punishment` | safar-se impune | `turn away` | `move away from` | afastar-se |
+| `get over` | `recover`; `forget` | recuperar-se; superar | `get together` | `meet` | reunir-se |
+| `get up` | `stand`; `awake` | levantar-se; acordar | — | — | — |
+
+- **Família `TO BE` (20 formas, p. 8–9):** `be about / around` (estar por perto), `be after` (estar atrás de), `be against` (ser contra), `be at` (importunar), `be away` (estar ausente), `be back` (regressar), `be down with` (estar de cama), `be in` (estar em casa / participar), `be in for` (estar para sofrer algo desagradável), `be in on` (estar envolvido em), `be in with` (estar em boas relações com), `be off` (ir embora / desligado / de folga), `be on` (ligado / em exibição), `be on to` (suspeitar / descobrir), `be out` (fora de casa), `be out of` (sem estoque / não possuir), `be over` (terminar), `be up` (acordado / tempo esgotado), `be up for` (disponível para venda), `be up to` (<mark>caber a / decidir / tramar</mark>: *It is up to you*).
+- **Família `TO DO` (7 formas, p. 9–10):** `do away with` (eliminar, acabar com), `do down` (criticar, rebaixar), `do in` (esgotar, machucar), `do out` (limpar, decorar), `do over` (refazer), `do up` (fechar, arrumar), `do without` (passar sem, dispensar).
+- **Cobrado em prova (4 questões da parte teórica, p. 10–18):**
+  - *CESGRANRIO 2011 (BNDES):* `pitching in` = **`contributing to`** e `come up` = **`arise`** (surgir — gabarito A).
+  - *CPCON 2023:* `to take over` = **`to get control of something`** (gabarito D; diferencia de `take on` = adquirir qualidade, `take down` = anotar, `take for granted` = dar como certo, `take into account` = levar em conta).
+  - *IVIN 2023:* `call out`, `look at` e `go over` (revisar) são *phrasal verbs*; `how come` ("como assim / por quê") é expressão idiomática/interjeição (gabarito B).
+  - *FUNCERN 2024:* `call off` = **`cancel`** (cancelar entrevista/evento — gabarito D; ≠ `hang up` desligar telefone, ≠ `tell off` dar bronca, ≠ `end it`).
+
+> [!tip]- Lupa — Estratégia FGV para phrasal verbs
+> A FGV testa *phrasal verbs* em dois sentidos: dá o *phrasal verb* no texto e pede o **verbo formal latino** nas alternativas (`take over` → *assume control*, `put up with` → *tolerate*, `look into` → *investigate*, `call off` → *cancel*), ou dá o verbo formal no texto e pede o *phrasal verb* equivalente (`mitigate` → `play down`, Seplag Niterói 2024).
+
+- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[P1 - Língua Inglesa#Preposições: for × to, above × over, in × on × at, lugar/movimento e despite × in spite of]].
+
+### Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Auxiliares comuns (`be`, `have`, `do`, p. 18–21):** apoiam o verbo principal na formação de tempos verbais, interrogativas e negativas **sem alterar o sentido lexical** do principal (ao contrário dos modais).
+- **`DO` / `DOES` (Presente Simples — exceto *to be*, p. 19–20):**
+  - `does` = 3ª pessoa do singular (`he, she, it`); `do` = demais pessoas (`I, you, we, they`).
+  - **Interrogativa:** antes do sujeito (*Do you like music?*; *What kinds of music does he like?*).
+  - **Negativa:** `don't` / `doesn't` antes do verbo principal (*She doesn't know*).
+  - **Uso enfático (em afirmativas):** reforça emoção ou contraste (*He **does** love her* = Ele realmente a ama; *You **do** look pretty!*).
+- **`DID` (Passado Simples — invariável para todas as pessoas, p. 20):**
+  - Na interrogativa (*Did you visit...?*), negativa (*They didn't look back*) e **enfática** (*I **did** call you last night* = Eu liguei sim!), <mark>o verbo principal volta ao infinitivo sem `to`</mark>, pois `did` já marca o passado.
+- **`HAVE` auxiliar × `HAVE` principal (p. 21):**
+  - Como **auxiliar** (ex.: *Present Perfect* = `have/has + particípio`): faz interrogativa/negativa sozinho (*Have you invited...?*; *She has not delivered...*).
+  - Como **verbo principal** ("ter/possuir"): exige `do/does/did` (*Do you have a pen?*; *I don't have a clue*).
+- **Contração `ain't` (p. 21–22):** forma **informal/coloquial (gíria)** usada para negar `to be`, `to have` ou `to do` (`am/is/are not`, `have/has not`, `do/does/did not`) — **não aceita na escrita formal ou acadêmica** (*They ain't happy* = *They aren't happy*).
+
+> [!tip]- Lupa — Pegadinha do `do`/`does`/`did` em frase afirmativa
+> Quando `do`, `does` ou `did` aparece antes do verbo principal numa **afirmativa** (*He does love her*, *I did call you*), trata-se de **uso enfático** ("realmente / de fato / sim"), nunca de erro gramatical — e o verbo principal permanece na forma base sem flexão.
+
+- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[P1 - Língua Inglesa#Tempos verbais]].
+
+### Question tags, respostas curtas e WH-questions: tag com o auxiliar da frase e polaridade invertida
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Question tag (`7. Expressões (Idioms).md`, p. 32–33):** pergunta de confirmação no fim da frase. <mark>Frase positiva → tag negativa; frase negativa → tag positiva.</mark>
+  - Com auxiliar na frase, a tag usa **o mesmo auxiliar**: *You haven't called your boss, **have you**?* · *She will travel with us, **won't she**?*
+  - Afirmativa sem auxiliar e sem `to be` como verbo principal → **`do/does`** (presente) ou **`did`** (passado): *He likes his new house, **doesn't he**?* · *The plane arrived on time, **didn't it**?*
+  - Com `to be`: *You are studying every day, **aren't you**? – Yes, I am.* · *It isn't that difficult to understand, **is it**? – No, it isn't.*
+- **Respostas curtas (p. 33):** `yes`/`no` + sujeito + auxiliar, respondendo a tags e a perguntas curtas: *She can't play the piano, can she? – No, she can't.* · *Has Mark come? – Yes, he has. / No, he hasn't.*
+- **WH-questions (p. 33–34):** `who` (quem), `what` (o que), `where` (onde), `when` (quando), `why` (por que), `which` (que, qual), `whose` (de quem) e `how` (como); **não** se respondem só com `yes`/`no` (*Why is the sky blue? – Because of Rayleigh scattering*; *Whose house is this? – It's Vicent's*).
+  - Presente/passado simples: `wh` + **`do/does/did`** + sujeito + infinitivo sem `to` (*Why did she buy a new car?*).
+  - Presente contínuo: `wh` + **`am/is/are`** + sujeito + verbo`-ing` (*What are they doing?*).
+
+> [!tip]- Lupa — Montar a question tag em dois passos
+> **A ideia:** a tag repete o auxiliar da frase com o sinal trocado.
+> **O passo a passo:** (1) ache o auxiliar (`be`, `have`, modal, `will`); se não houver, use `do`/`does`/`did` conforme o tempo. (2) inverta a polaridade e use o pronome do sujeito: *He likes* → `does` → **`doesn't he?`**; *She can't* → `can` → **`can she?`**.
+> **O erro clássico:** repetir o verbo principal (*He likes ..., likes he?*) ou manter a mesma polaridade (*You are studying, are you?*).
+
+- **Pontes:** [[06 - Expressões Idiomáticas, Discurso Indireto, Marcadores e Período Composto]] · [[P1 - Língua Inglesa#Verbos auxiliares (be, have, do/does/did): interrogativa, negativa, uso enfático e ain't]] · [[P1 - Língua Inglesa#Pronomes pessoais, reflexivos, possessivos, demonstrativos, interrogativos e relativos (referenciação)]] (interrogativos: `what` × `which`, `whose`).
+
+### Verbos modais e semi-modais: obrigação, possibilidade/dedução, passado (modal + have + particípio) e confrontos de prova
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Inventário dos modais e semi-modais (`4. Verbos Frasais, Auxiliares e Moda.md`, p. 22–23):**
+  - **9 verbos modais:** `can` (`cannot/can't`), `could` (`couldn't`), `may` (`may not/mayn't`), `might` (`mightn't`), `must` (`mustn't`), `shall` (`shan't`), `should` (`shouldn't`), `will` (`won't`), `would` (`wouldn't`).
+  - **4 verbos semi-modais** *(⚠️ o texto da p. 22 diz "três", mas a tabela da p. 23 lista 4)*: `dare` (`daren't`), `need` (`needn't`, auxiliar só na negativa/interrogativa), `ought to` (`oughtn't to`), `used to` (`didn't use to`).
+  - **Regras estruturais (p. 27–28):** no presente/futuro, `modal + verbo base` **sem `to`** (única exceção: **`ought to`**); para eventos **passados**, usa-se <mark>**`Modal + have + past participle`**</mark> (*must have left*, *can't have left*, *might/may/could have stolen*; nunca `can` para passado — usa-se `could`).
+- **Os 6 confrontos essenciais de prova (p. 24–31):**
+
+| Confronto | Regra decisiva | Exemplo / questão do PDF 4 |
+|---|---|---|
+| **`must` × `have to`** | **Afirmativa:** equivalentes (*must* = obrigação interna do falante; *have to* = obrigação imposta externamente; passado `had to`; futuro `will have to`) · **Negativa = OPOSTOS:** <mark>`mustn't` = proibição/obrigação negativa</mark> × <mark>`don't have to` = opcional (sem obrigação)</mark> *(⚠️ typo p. 24: `tmustn't`)* | *CESGRANRIO BNDES:* `have to` = **`must`** (gabarito C) · *You don't have to pay* (não precisa pagar) ≠ *We mustn't let...* |
+| **Escala de dedução / possibilidade** | `must be` = quase certeza positiva · `may / might / could be` = **~50% de possibilidade** · `can't be` = **99% de impossibilidade** (presente) · `couldn't be` = impossibilidade no passado | *FGV 2023 (BB Tecnologia, `4001379306`):* `might well be` = **`possibility`** (gabarito E) |
+| **`can` × `could`** | `can` = possibilidade geral/específica, habilidade presente, permissão informal · `could` = passado, possibilidade condicional ou pedido polido — **não intercambiáveis** em habilidade/possibilidade passada | *That church can hold 500* (real) × *could hold 1,000* (condicional) |
+| **`didn't need to` × `needn't have + particípio`** | `didn't need to prepare` = não precisou e **não fez** · <mark>`needn't have prepared` = **fez**, mas não era necessário</mark> | Interr. semi-modal: *Need we study every day?* |
+| **`should` = `ought to`** | Conselho/ação desejável, forte probabilidade, necessidade lógica, pedido de sugestão (`I/We`) e arrependimento no passado (`should have + particípio`); `ought to` é mais formal e **único com `to`** | *CESGRANRIO 2023 (Transpetro):* `should` = **`a desirable action`** (gabarito A) · **Ponte [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]]:** `must` → `ought to` |
+| **`would` × `used to` · `will` × `shall` · `dare`** | `would` = pedidos formais, futuro do pretérito (`'d like`) e **hábitos passados** (= `used to`, que só existe no passado e cobre também estados permanentes) · `will` (todas as pessoas) × `shall` (britânico `I/We`, convite formal *Shall we dance?*; contração `'ll`) · `dare` semi-modal (neg./interr. sem `to` e sem `-s`: *Dare she tell him? She daren't say...*) | *Consulplan 2024:* humor de cartum baseado em trocadilho com **`contractions`** (contrações gramaticais `can't/won't/couldn't/ain't` × parto) |
+
+> [!tip]- Lupa — Três pegadinhas campeãs em verbos modais
+> 1. **Negativa invertida:** na afirmativa `must ≈ have to`, mas na negativa **`mustn't` (proibido) ≠ `don't have to` (facultativo)**.
+> 2. **Ação feita à toa:** `needn't have + particípio` indica que a ação **foi realizada** desnecessariamente (≠ `didn't need to`, em que não se fez).
+> 3. **Dedo da FGV na RFB 2023 (Q17):** a banca parafraseou *"We must immediately rethink"* usando o semi-modal formal **`ought to`** (*"ought to shift promptly"*).
+
+- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]] · [[P1 - Língua Inglesa#Tempos verbais]].
+
+### Vocabulário, sinônimos e equivalências FGV (PDF 4: 20 verbetes + 18 pares de prova)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Quadro completo dos 20 verbetes de `4.6` (`4. Verbos Frasais, Auxiliares e Moda.md`, p. 132–133):**
+
+| Vocabulário | Sinônimo FGV (p. 133) | Tradução (p. 132) |
+|---|---|---|
+| `accomplish` | `achieve` | realizar, atingir |
+| `act` | <mark>`law`, `statute`</mark> | **lei, decreto, estatuto** |
+| `advantage` | `benefit` | vantagem, benefício |
+| `allow` | `authorize` | permitir, autorizar |
+| `bill` | `proposed legislation` | **projeto de lei** |
+| `bond` | `union` | vínculo, ligação |
+| `curb` | `stop` | parar, desacelerar, conter |
+| `damage` | `spoil`, `harm` | estrago, prejuízo, dano; danificar |
+| `environmental` | `of surroundings` | ambiental |
+| `grow` | `go up`, `increase` | crescer, desenvolver |
+| `improve` | `increase`, `progress` | melhorar, aprimorar |
+| `issue` | `question`, `problem`, `subject` | questão, problema, assunto |
+| `management` | `supervision` | gestão, administração |
+| `manager` | `boss`, `supervisor` | gestor, administrador |
+| `outcome` | `result` | resultado, desfecho |
+| `overcome` | `surpass` | vencer, superar |
+| `schedule` | `timetable` | agenda, horário, programação |
+| `skills` | `ability`, `expertise` | habilidade, competência, aptidão |
+| `struck` | `hit`, `reached` | atingiu, atingido |
+| `trigger` | `prompt`, `provoke` | desencadear; gatilho |
+
+- **18 equivalências, plurais latinos/gregos e expressões cobrados na bateria FGV `4.5` e no Resumo `4.7` (p. 42–134):**
+
+| Expressão / termo no texto | Equivalente / função FGV (gabarito) | Prova / fonte no PDF 4 |
+|---|---|---|
+| `dearth` (*no dearth of studies*) | <mark>`shortage`</mark> (escassez) | Câmara 2023 (Téc. Leg.) |
+| `corpora` / `fora` / `criterion` | `corpora` (pl. de *corpus*) = `head lice` (plural) · `fora` (pl. de *forum*) ≠ `criterion` (singular) | Câmara 2023 · MRE 2015 |
+| `hence` / `in this way` | <mark>`thus`</mark> / `hence` (portanto, assim) | Câmara 2023 · MRE 2015 |
+| `despite` | <mark>`notwithstanding`</mark> (apesar de / não obstante) | Senado 2022 |
+| `tackling` | `dealing with` (*phrasal verb* = enfrentar/lidar com) | Senado 2022 |
+| `stunting` (*stunting economic growth*) | `hindering` (prejudicar, entravar) | Senado 2022 |
+| `skills mismatch` | `imbalance` (desequilíbrio/descompasso) | Senado 2022 |
+| `backlash` | `negative reaction` (reação negativa/retaliação) | Senado 2008 · `4.7` |
+| `smoking gun` | `vestige` / prova irrefutável | Senado 2008 · `4.7` |
+| `germane` | `relevant` (pertinente, relevante) | Senado 2008 · `4.7` |
+| `outweighs` | `more significant` (supera em peso/importância) | Senado 2008 |
+| `mitigate` | `lessen` (reduzir/atenuar — na Seplag 2024: `play down`) | TCU 2021/2022 · `4.7` |
+| `sounding the death knell` | `tolling` (anunciar o fim / dobrar os sinos) | Câmara Contador 2023 |
+| `greater technical acumen` | `sharp` (perspicácia/agudeza técnica) | Câmara Contador 2023 |
+| `dim future` | `pretty despondent` (visão desanimadora/pessimista) | Câmara Contador 2023 |
+| `foreseeable future` | `can be predicted` (previsível) | CGE-PB 2024 |
+| `take into account` / `choose` | `contemplate` / `pick out` | Resumo FGV `4.7` |
+| `used to be` / collocation `make` | `was once` / **`made the right choice`** (`make` × `do`) | `4.7` · SEDUC-MT 2025 |
+
+> [!tip]- Lupa — Quatro destaques FGV de alto nível (PDF 4)
+> 1. **`act` em texto jurídico/fiscal = lei/estatuto (`law, statute`)** — não "ato" genérico.
+> 2. **Quarteto concessivo FGV completo:** `despite` = `in spite of` = `regardless of` (Q14 AFRFB 2023) = **`notwithstanding`** (Senado 2022).
+> 3. **Plurais eruditos (latim/grego) que a FGV adora:** `corpus → corpora` (plural), `forum → fora` (plural), `criterion → criteria` (singular → plural).
+> 4. **Collocation `make` × `do` (SEDUC-MT 2025):** usa-se **`make a choice`** (nunca *do a choice*).
+
+- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q14]] · [[P1 - Língua Inglesa#Substantivos: classificação, contáveis × incontáveis, formação do plural e gênero]].
+
+### Verbos frasais, auxiliares e modais: mapa de cobrança (47 questões do PDF 4 — 40 FGV)
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Inventário integral do PDF 4 (`4. Verbos Frasais, Auxiliares e Moda.md`, 136 p.): 47 questões distintas** (0 duplicatas):
+  - **Parte teórica (`4.1`–`4.3`, p. 10–40) — 8 questões:** 3 CESGRANRIO (BNDES 2×: `pitching in`/`come up`, `have to = must`; Transpetro 2023: `should` = `a desirable action`), 1 CPCON 2023 (`take over`), 1 IVIN 2023 (identificação de *phrasal verbs*), 1 FUNCERN 2024 (`call off`), 1 Consulplan 2024 (cartum *contractions*) e **1 FGV 2023** (BB Tecnologia: `might well be` = `possibility`).
+  - **Bateria comentada FGV (`4.5`, p. 42–130) — 39 questões (100% FGV, 2008–2025) em 8 provas:**
+
+| Prova FGV | Tema / fonte do texto | Qtd. | Itens cobrados |
+|---|---|---:|---|
+| Câmara dos Deputados 2023 (Técnica Legislativa) | *Nature* (estudos jurídicos empíricos e ciência de dados) | 5 | V/F (`T–F–F`), `dearth = shortage`, assertivas (`I e II`), plural irregular (`corpora = head lice`), `hence = thus` |
+| MRE 2015 (Oficial de Chancelaria) | Diplomacia e linguagem | 6 | Inferência, V/F (`F–F–T`), modal `should` (sugestão), singular × plural (`fora` vs. `criterion`), `in this way = hence`, referenciação (`one → tongue`) |
+| Senado Federal 2008 (Análise de Sistemas) | *Financial Times* (privacidade/servidores) | 5 | Interpretação (`double effect`), `backlash`, `smoking gun`, `germane = relevant`, `outweighs` |
+| **TCU 2021/2022 (Auditor Federal de Controle Externo)** | *IIA* (Auditoria e ESG) | **5** | V/F (`F–F–T`), paráfrase, `C-suite executives`, `mitigate = lessen`, função esclarecedora |
+| Senado Federal 2022 (Analista Legislativo) | *UNICEF* (mercado de trabalho e competências) | 5 | V/F (`F–F–T`), `tackling = dealing with`, `skills mismatch = imbalance`, `stunting = hindering`, `despite = notwithstanding` |
+| **Câmara dos Deputados 2023 (Contador)** | *Forbes* (impacto da automação na Contabilidade) | **5** | V/F (`F–F–T`), `dim future → pretty despondent`, perspectiva `bright`, `sounding the death knell = tolling`, `technical acumen = sharp` |
+| **CGE-PB 2024 (Auditoria)** | *ScienceDirect* (RPA e teste integral × amostragem) | **5** | V/F (`F–F–T`), referenciação (`they → companies`), `like` (`similarity`), `foreseeable future = can be predicted`, `has been criticized` (*present perfect, passive voice*) |
+| SEDUC-MT 2025 (Professor de Inglês) | Collocations, verbos e tirinha | 3 | Collocation (`made the right choice`), `warned`, discurso indireto imperativo negativo (`told the boy not to worry`) |
+
+- **Raio-X FGV (TCU + Câmara Contador + CGE-PB 2024):** em três provas de **Controle, Auditoria e Contabilidade** irmãs da RFB, os textos trataram de **ESG na auditoria**, **automação na contabilidade** e **teste integral × amostragem**, replicando exatamente a fórmula RFB: V/F + léxico formal (`dearth`, `despondent`, `acumen`, `foreseeable`) + modais/conectivos (`should`, `hence`, `despite = notwithstanding`) + voz passiva (`has been criticized`).
+
+- **Pontes:** [[04 - Verbos Frasais (Phrasal Verbs), Auxiliares e Modais]] · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q17]].
 
 ## Expressões idiomáticas
 - [ ] status [dom:: 0] [peso:: 2]
