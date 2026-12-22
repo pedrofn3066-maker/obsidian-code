@@ -249,3 +249,27 @@ A ponte faz o resto. Ela aponta o outro lugar do cofre em que a mesma regra apar
 **Story** (uma linha, se quiser escrever por cima)
 
 Era janeiro. A partir de 2027, setembro. A nota guarda os dois.
+
+---
+
+## Mais questão não destrava.
+
+Carrossel de 6 (`materias-carrossel.py Destravar`): `Destravar - 1 Capa` → `2 O sinal` → `3 Quatro peças` → `4 Duas perguntas` → `5 A lógica` → `6 Sem olhar`.
+
+**Feed**
+
+Existe um erro que não se resolve com treino. É aquele que volta com outra roupa: muda o enunciado, muda o nome da empresa, e eu caio no mesmo lugar.
+
+Por muito tempo a minha resposta foi fazer mais uma questão. Só que questão mede. Se a ideia está torta, a próxima só confirma que ela continua torta.
+
+Hoje o cofre percebe antes de mim. Três erros nas últimas seis respostas de um tópico, e o Claude propõe parar. O assunto sai da bateria e eu recebo uma página com quatro peças: o que não confundir, a lógica, o bizu e algumas perguntas para responder sem olhar.
+
+O exemplo do carrossel é real: a habilitação para operar no comércio exterior. Eu misturava duas perguntas. A primeira é se preciso me habilitar. A segunda é até quanto posso importar. A autarquia para na primeira, porque é dispensada. A empresa pública passa por ela, se habilita na modalidade Expressa e não tem limite. Separadas as perguntas, a tabela inteira ficou óbvia.
+
+Depois disso, duas questões novas, por ângulos diferentes. Se eu acertar as duas com firmeza, o tópico volta para a fila normal.
+
+#obsidian #claudecode #receitafederal #legislacaoaduaneira #diariodeestudos
+
+**Story** (uma linha, se quiser escrever por cima)
+
+Errar de novo não pede mais uma questão. Pede outra explicação.

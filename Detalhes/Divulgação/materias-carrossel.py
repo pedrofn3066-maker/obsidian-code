@@ -1,11 +1,13 @@
-"""Três carrosséis de feed (4:5, 1080x1350) sobre como a matéria entra e vive no cofre:
+"""Carrosséis de feed (4:5, 1080x1350) sobre como a matéria entra e vive no cofre:
   Subsolo  — a nota em camadas: resumo em cima, callouts recolhidos embaixo
   PDF      — a absorção: o PDF é lido em blocos, comparado com a nota e só entra depois de aprovado
   Janeiro  — a lei mudou de mês: a redação antiga fica guardada ao lado da nova
-Uso: python3 materias-carrossel.py [Subsolo|PDF|Janeiro]  →  "<série> - <n> <slide> (claro|escuro).png"
+  Destravar — erro repetido: parar as questões, entender por outro caminho e só então provar
+Uso: python3 materias-carrossel.py [Subsolo|PDF|Janeiro|Destravar]  →  "<série> - <n> <slide> (claro|escuro).png"
 Paleta, fontes, grão e janela vêm do questoes-carrossel.py (tudo menos os slides e o laço final).
 Fatos: .agents/skills/absorver-pdf/SKILL.md; MATERIAS/P2 - Direito Tributário (LC 123, art. 16; Res. CGSN 140, art. 15);
-cores dos grifos em .obsidian/snippets/grifos.css."""
+cores dos grifos em .obsidian/snippets/grifos.css;
+Destravar: .agents/skills/_shared/destravar.md e MATERIAS/P2 - Legislação Aduaneira (IN RFB 1.984/2020, arts. 16, 17 e 19)."""
 import sys,pathlib
 _d=pathlib.Path(__file__).resolve().parent
 _b=(_d/'questoes-carrossel.py').read_text()
@@ -145,9 +147,77 @@ def jan4():
         o+=f'<div class="cx" style="left:{x}px;top:384px;width:434px;height:380px;padding:36px 38px;border-top:9px solid {c}"><p class="mini" style="font-size:18px">{k}</p><p class="sr" style="font-size:34px;line-height:1.25;margin-top:24px">A opção pelo Simples Nacional é feita em…</p><p class="sr" style="font-size:62px;margin-top:22px;color:{c}">{m}.</p><p style="font-size:23px;color:var(--mudo);margin-top:8px">{d}</p></div>'
     return o+fig('Claude - 19 ilusao',96,806,196)+mao(330,850,640,'se eu guardasse só a versão nova, acharia que a questão antiga errou.',38)+cap(1052,'Estudar por prova antiga sem a data da lei <br>ensina o errado com convicção. <em>A gaveta existe para isso.</em>')
 
+# ---------------------------------------------------------------- Destravar
+import math
+DES=('prints/obsidian-destravar.png',1436,1464); LAR='#E5683A'; TD='quando eu travo'
+def des1():
+    # o fio entra, embola e sai reto
+    pts=[]
+    for i in range(1201):
+        u=i/1200; a=math.sin(math.pi*u)**1.25*225
+        pts.append((300+400*u+a*1.1*math.sin(2*math.pi*6*u),520-a*math.sin(2*math.pi*8.5*u+.4*math.sin(math.pi*u))))
+    a='<path d="M0 520 H300" stroke="var(--texto)" stroke-width="4"/><path d="M'+' L'.join(f'{x:.1f} {y:.1f}' for x,y in pts)+'" fill="none" stroke="var(--texto)" stroke-width="4" stroke-linejoin="round"/>'
+    a+='<path d="M700 520 H1080" stroke="var(--ouro)" stroke-width="6"/><circle cx="700" cy="520" r="11" fill="var(--ouro)"/>'
+    return svg(a)+mao(96,452,200,'errei.',38)+mao(850,452,200,'entendi.',38)+capa(TD,'Mais questão','não destrava.',1010)+fig('Claude - 2 pensando',790,790,190)
+def des2():
+    o=topo(TD,'Três erros em seis.','Eu paro.',2,6); a=''
+    for i,e in enumerate((1,0,1,0,0,1)):
+        x=166+i*150; y=500
+        a+=f'<circle cx="{x}" cy="{y}" r="54" fill="{LAR if e else "var(--papel)"}" stroke="{LAR if e else "var(--mudo)"}" stroke-width="3"/>'
+        a+=(f'<path d="M{x-17} {y-17} l34 34 M{x+17} {y-17} l-34 34" stroke="#FBFAF7" stroke-width="6" stroke-linecap="round"/>' if e else f'<path d="M{x-20} {y+1} l14 15 26 -31" fill="none" stroke="var(--mudo)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>')
+    o+=svg(a)+'<p class="mini" style="position:absolute;left:96px;top:384px">as últimas seis respostas do tópico</p>'
+    for i,(t,d) in enumerate((('o tópico sai da bateria','nenhuma questão nova dele até eu entender'),('o resto continua','os outros assuntos seguem normalmente'),('eu ganho outra explicação','uma página, por um caminho diferente'))):
+        y=640+i*122
+        o+=f'<div class="cx" style="left:96px;top:{y}px;width:888px;height:104px;border-left:9px solid var(--ouro);border-radius:6px 18px 18px 6px;padding:0 34px;display:flex;flex-direction:column;justify-content:center"><p class="sr" style="font-size:36px;line-height:1.15">{t}</p><p style="font-size:24px;color:var(--mudo);margin-top:5px">{d}</p></div>'
+    return o+cap(1060,'A questão seguinte só mediria o mesmo erro. <br><em>Quem ensina é a explicação.</em>',36)
+def des3():
+    X,Y,W=96,352,700; reg=(10,50,1400,1464); s=W/(reg[2]-reg[0]); yy=lambda p:Y+34+(p-reg[1])*s
+    j,h=janela(reg,X,Y,W,'Destravar',DES)
+    o=topo(TD,'Uma página,','quatro peças.',3,6)+j
+    P=((219,'Não confunda','lado a lado'),(730,'A lógica','o porquê'),(1226,'Bizu','a frase da prova'))
+    o+=svg(''.join(num(X+W,yy(p),i+1,22) for i,(p,_,_) in enumerate(P)))
+    for p,t,d in P: o+=f'<div style="position:absolute;left:836px;top:{yy(p)-22:.0f}px;width:200px"><p class="sr" style="font-size:31px;line-height:1.1;white-space:nowrap">{t}</p><p style="font-size:22px;color:var(--mudo);margin-top:6px">{d}</p></div>'
+    return o+cap(int(Y+h+34),'A quarta fica no fim: <em>perguntas para responder sem olhar.</em>',34)
+def des4():
+    o=topo(TD,'A banca mistura','duas perguntas.',4,6)
+    def cx(x,y,w,h,t,d,cor='var(--linha)',fs=33): return f'<div class="cx" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;border-top:8px solid {cor};padding:22px 28px"><p class="sr" style="font-size:{fs}px;line-height:1.15">{t}</p><p style="font-size:23px;line-height:1.35;color:var(--mudo);margin-top:10px">{d}</p></div>'
+    a='<path d="M330 482 V560 M330 520 H770 V560 M770 758 V806" fill="none" stroke="var(--ouro)" stroke-width="3"/><path d="M770 806 V910 M770 890 H330 V910" fill="none" stroke="var(--ouro)" stroke-width="3"/>'
+    o+=svg(a)
+    q=lambda x,y,w,n,t:f'<div style="position:absolute;left:{x}px;top:{y}px;width:{w}px;height:84px;border-radius:42px;background:var(--acao);color:var(--fundo);display:flex;align-items:center;justify-content:center"><p class="sr" style="font-size:36px;font-style:italic">{n}. {t}</p></div>'
+    o+=q(96,398,660,1,'preciso me habilitar?')
+    o+=cx(96,560,434,198,'Não: dispensada','administração direta, autarquia <br>e fundação, entre outros','var(--ouro)')+cx(550,560,434,198,'Sim','quem não está dispensado <br>segue para a pergunta 2','var(--acao)')
+    o+=q(440,788,544,2,'até quanto importo?')
+    o+=cx(96,910,434,226,'Sem limite','Expressa: empresa pública, economia mista e S.A. aberta. Ilimitada: acima de US$ 150 mil','var(--ouro)')+cx(550,910,434,226,'Com limite','Limitada: até US$ 50 mil <br>ou até US$ 150 mil, por período <br>de 6 meses consecutivos','#E5683A')
+    return o+f'<p class="sr" style="position:absolute;left:96px;top:1166px;font-size:32px">Autarquia e empresa pública <em style="color:var(--acao)">param em perguntas diferentes.</em></p>'
+def des5():
+    o=topo(TD,'O limite vigia','dinheiro saindo.',5,6)
+    L=(('exportação','o dinheiro entra',-1),('sem cobertura cambial','não há pagamento ao exterior',0),('conta e ordem','quem paga é o adquirente: o limite é dele',2),('importação própria','o meu dinheiro sai: conta no limite',1))
+    a=''
+    for i,(t,d,m) in enumerate(L):
+        y=376+i*154; c=LAR if m==1 else 'var(--ouro)'
+        o+=f'<div class="cx" style="left:96px;top:{y}px;width:888px;height:136px;{"border:3px solid "+LAR if m==1 else ""}"><p class="sr" style="position:absolute;left:270px;top:26px;font-size:38px;line-height:1.1">{t}</p><p style="position:absolute;left:270px;top:80px;font-size:25px;color:var(--mudo)">{d}</p></div>'
+        cy=y+68; a+=f'<circle cx="166" cy="{cy}" r="30" fill="none" stroke="{c}" stroke-width="3.5"/><text x="166" y="{cy+10}" text-anchor="middle" font-family="NY,Georgia,serif" font-size="28" fill="{c}">$</text>'
+        if m==1: a+=f'<path d="M210 {cy} H318 M302 {cy-12} L318 {cy} L302 {cy+12}" stroke="{c}" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+        elif m==-1: a+=f'<path d="M318 {cy} H210 M226 {cy-12} L210 {cy} L226 {cy+12}" stroke="{c}" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+        elif m==0: a+=f'<path d="M214 {cy} H314" stroke="{c}" stroke-width="4" stroke-dasharray="3 11" stroke-linecap="round"/>'
+        else: a+=f'<circle cx="290" cy="{cy-9}" r="10" fill="none" stroke="{c}" stroke-width="3.5"/><path d="M270 {cy+22} a20 20 0 0 1 40 0" fill="none" stroke="{c}" stroke-width="3.5" stroke-linecap="round"/><path d="M212 {cy} H254" stroke="{c}" stroke-width="4" stroke-linecap="round"/>'
+    o=o.replace('left:270px','left:262px')
+    return o+svg(f'<g transform="translate(0 0)">{a}</g>').replace('viewBox','data-v="1" viewBox')+cap(1018,'Três exceções para decorar, <br><em>ou uma ideia para entender.</em>',35)+'<p style="position:absolute;left:96px;top:1160px;width:888px;font-size:21px;line-height:1.4;color:var(--mudo)">Leitura didática, para lembrar. A IN RFB 1.984/2020 dá a lista, não o motivo.</p>'
+def des6():
+    o=topo(TD,'Sem olhar,','eu respondo.',6,6)
+    o+='<div class="cx" style="left:96px;top:376px;width:888px;height:178px;padding:32px 40px"><p class="mini" style="font-size:18px">a pergunta</p><p class="sr" style="font-size:36px;line-height:1.25;margin-top:14px">Uma autarquia e uma empresa pública vão importar. O que muda entre elas?</p></div>'
+    o+='<div class="cx" style="left:96px;top:574px;width:888px;height:178px;padding:32px 40px;border-left:9px solid var(--acao);border-radius:6px 18px 18px 6px"><p class="mini" style="font-size:18px">a resposta, de cabeça</p><p class="sr" style="font-size:36px;line-height:1.25;margin-top:14px;font-style:italic;color:var(--acao)">A autarquia é dispensada. A empresa pública se habilita, na Expressa, sem limite.</p></div>'
+    a='<path d="M216 880 H570" stroke="var(--ouro)" stroke-width="3"/>'
+    for x in (170,396): a+=f'<circle cx="{x}" cy="880" r="46" fill="var(--papel)" stroke="var(--ouro)" stroke-width="3.5"/><path d="M{x-17} 881 l12 13 23 -27" fill="none" stroke="var(--ouro)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+    o+=svg(a)
+    for x,t in ((170,'no ponto <br>que eu errava'),(396,'por outro <br>ângulo')): o+=f'<p class="rot" style="left:{x}px;top:942px;font-size:23px">{t}</p>'
+    o+=mao(580,858,240,'destravou.',44)+fig('5 acertei',796,772,206)
+    return o+cap(1062,'Só então as questões voltam, e são duas. <br><em>Acertei as duas com firmeza, sigo em frente.</em>',34)
+
 SERIES={'Subsolo':{'1 Capa':sub1,'2 Fechada':sub2,'3 Aberta':sub3,'4 As cores':sub4},
         'PDF':{'1 Capa':pdf1,'2 Eu aprovo':pdf2,'3 Três coisas':pdf3,'4 Quatro linhas':pdf4},
-        'Janeiro':{'1 Capa':jan1,'2 Antes e agora':jan2,'3 A ponte':jan3,'4 Duas respostas':jan4}}
+        'Janeiro':{'1 Capa':jan1,'2 Antes e agora':jan2,'3 A ponte':jan3,'4 Duas respostas':jan4},
+        'Destravar':{'1 Capa':des1,'2 O sinal':des2,'3 Quatro peças':des3,'4 Duas perguntas':des4,'5 A lógica':des5,'6 Sem olhar':des6}}
 for serie in (sys.argv[1:] or SERIES):
     for nome,fn in SERIES[serie].items():
         corpo=fn()
