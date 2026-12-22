@@ -54,12 +54,14 @@ const ilu = linhas(sec("🎯"));
 // ② Reler / ③ Refazer / ④ Esquecimento
 const reler = linhas(sec("1."));
 const refazer = linhas(sec("2."));
+// a fila corta cada seção em 25 linhas e diz quantas ficaram de fora: "(+3 tópico(s); rode com …)"
+const cortados = (ini) => +((sec(ini).match(/\(\+(\d+) tópico\(s\)/) || [])[1] || 0);
 const esq = linhas(sec("3.")).sort((a, b) => parseFloat(b.peso) - parseFloat(a.peso));
 
 const MAX = 6; // ③ mostra os primeiros; o resto fica fechado e volta nos próximos dias
 const total = Math.min(2, trav.length) * 10 + ilu.length * 2 + reler.length * 5 + Math.min(MAX, refazer.length) * 5;
 const card = (n, rot, alerta) => `<div class="nx-card"><div class="nx-num ${alerta && n ? "alerta" : ""}">${n}</div><div class="nx-rot">${rot}</div></div>`;
-el(`<div class="nx-cards">${trav.length ? card(trav.length, "🧱 Travados", true) : ""}${card(ilu.length, "① Ilusões de saber", true)}${card(reler.length, "② Reler antes")}${card(refazer.length, "③ Refazer questões")}${card("~" + total + " min", "hoje, até o ③")}</div>`);
+el(`<div class="nx-cards">${trav.length ? card(trav.length, "🧱 Travados", true) : ""}${card(ilu.length, "① Ilusões de saber", true)}${card(reler.length, "② Reler antes")}${card(refazer.length + cortados("2."), "③ Refazer questões")}${card("~" + total + " min", "hoje, até o ③")}</div>`);
 
 if (trav.length) {
   const nota = "Painel/Dia/Destravar " + hojeD.toFormat("yyyy-MM-dd");
@@ -86,7 +88,7 @@ if (refazer.length) {
   const resto = refazer.slice(MAX);
   md.push(`> [!passo|agora] ③ Refazer questões · ~${Math.min(MAX, refazer.length) * 5} min · no \`/slot\` ou no TEC\n> O erro foi de atenção e a correção já está escrita. Só refazer.\n>\n` +
     refazer.slice(0, MAX).map((r) => `> - ${link(r.alvo)}`).join("\n") +
-    (resto.length ? `\n>\n> > [!passo|ignorar]- Mais ${resto.length}, para os próximos dias\n` + resto.map((r) => `> > - ${link(r.alvo)}`).join("\n") : ""));
+    (resto.length ? `\n>\n> > [!passo|ignorar]- Mais ${resto.length + cortados("2.")}, para os próximos dias\n` + resto.map((r) => `> > - ${link(r.alvo)}`).join("\n") : ""));
 }
 
 // ④ Flashcards vencidos (Flashcards.md: baralhos .json de Detalhes/Anki e o estado-flashcards.json)
@@ -112,7 +114,7 @@ if (fcVenc) {
 
 if (esq.length) {
   const top = esq.slice(0, 5);
-  md.push(`> [!passo|depois]- ⑤ Se sobrar tempo: tópicos esfriando (${esq.length})\n> Os 5 de maior peso. O resto o \`/slot\` puxa aos poucos.\n>\n` +
+  md.push(`> [!passo|depois]- ⑤ Se sobrar tempo: tópicos esfriando (${esq.length + cortados("3.")})\n> Os 5 de maior peso. O resto o \`/slot\` puxa aos poucos.\n>\n` +
     top.map((r) => `> - ${link(r.alvo)}`).join("\n"));
 }
 

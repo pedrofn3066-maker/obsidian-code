@@ -68,6 +68,8 @@ a.tag[href="#s/dominado"] { background: var(--gu-ok); color: #fff; border-radius
 .nx-sens .m { display: none; color: var(--text-faint); letter-spacing: 0.08em; }
 body.nx-oculto .nx-sens .v { display: none; }
 body.nx-oculto .nx-sens .m { display: inline; }
+/* o número do meio herdava duas vezes o tamanho de .kpi .v (22/12/2026) */
+body .rfb .nx-sens .v { font-size: 1em !important; margin: 0 !important; }
 body.nx-oculto .nx-card .nx-num.alerta { color: var(--nx-forte); }
 
 .nx-alerta { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: var(--nx-fundo-alerta); border: 1px solid var(--nx-borda-alerta); border-radius: 14px; padding: 12px 18px; margin: 0.4em 0 0.8em; }

@@ -28,3 +28,11 @@ body .markdown-rendered.estudo mark.prova { background: transparent !important; 
 .markdown-preview-view.estudo .el-table { overflow-x: auto; }
 /* última linha de tabela sem negrito automático (o painel.css trata toda última linha como total) */
 .markdown-rendered.estudo tr:last-child td, .leitura .markdown-embed tr:last-child td { font-weight: 400; }
+/* tabela com texto corrido: tudo à esquerda e no topo (o tabelas-bonitas centraliza da 3ª coluna em diante). 22/12/2026 */
+body .markdown-rendered.estudo :is(th, td):not([align]), body .leitura :is(th, td):not([align]) { text-align: left !important; }
+body .markdown-rendered.estudo td, body .leitura td { vertical-align: top !important; }
+/* h4 menor que o h3 e sem a linha do tema (22/12/2026) */
+body .markdown-rendered.estudo h4 { font-size: 1.08em !important; border-bottom: 0 !important; padding-bottom: 0 !important; }
+/* contraste no tema claro (22/12/2026) */
+body.theme-light .markdown-rendered.estudo h5 { color: #8F6208 !important; }
+body.theme-light .markdown-rendered.estudo a.internal-link { color: color-mix(in srgb, var(--link-color) 86%, black) !important; }
