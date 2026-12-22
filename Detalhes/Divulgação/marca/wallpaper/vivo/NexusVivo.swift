@@ -147,17 +147,24 @@ final class App: NSObject, NSApplicationDelegate {
         relogio = Timer.scheduledTimer(withTimeInterval: r ? 1.0 / 30 : 0.15, repeats: true) { [weak self] _ in self?.bater() }
         relogio!.tolerance = r ? 0.004 : 0.05
     }
+    /// --passeio: cursor simulado em círculo, que anima até com a tela coberta, para medir o consumo sem mexer no cursor real
+    var passeio: CGPoint? {
+        guard CommandLine.arguments.contains("--passeio"), let f = NSScreen.main?.frame else { return nil }
+        let t = Date().timeIntervalSinceReferenceDate
+        return CGPoint(x: f.midX + cos(t) * f.width * 0.4, y: f.midY + sin(t) * f.height * 0.35)
+    }
     func bater() {
-        let q = NSEvent.mouseLocation, mexeu = hypot(q.x - ultimo.x, q.y - ultimo.y) > 0.5; ultimo = q
+        let q = passeio ?? NSEvent.mouseLocation, mexeu = hypot(q.x - ultimo.x, q.y - ultimo.y) > 0.5; ultimo = q
         let cint = Date() > proximo && !ProcessInfo.processInfo.isLowPowerModeEnabled
         if cint { proximo = Date().addingTimeInterval(.random(in: 5...10)) }
         var vivo = false
-        for (w, c, s) in telas where w.occlusionState.contains(.visible) {
+        for (w, c, s) in telas where w.occlusionState.contains(.visible) || passeio != nil {
             c.apontar(s.frame.contains(q) ? CGPoint(x: q.x - s.frame.minX, y: q.y - s.frame.minY) : nil)
             if cint { c.cintilar() }
             if c.passo(mexeu: mexeu) { vivo = true }
         }
         if vivo != rapido { marcar(vivo) }
+        if passeio != nil, Int.random(in: 0..<60) == 0 { print("visíveis:", telas.filter { $0.0.occlusionState.contains(.visible) }.count, "rápido:", rapido); fflush(stdout) }
     }
     @objc func pausar(_ i: NSMenuItem) {
         pausado.toggle(); i.title = pausado ? "Continuar" : "Pausar"
