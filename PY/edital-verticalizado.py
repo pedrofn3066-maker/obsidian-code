@@ -286,7 +286,8 @@ def casar(item, ancestrais, heads, df, n_docs, nota_pai=None):
     idf = {t: math.log(1 + n_docs / (1 + df.get(t, 0))) for t in alvo | pai_tok}
     total = sum(idf[t] for t in alvo) or 1
     palavras = [t for t in alvo if not t.isdigit()] or list(alvo)
-    rara = max(palavras, key=lambda t: idf[t])
+    # empate de idf resolvido pelo texto do termo: sem isso a ordem do set muda o heading (e o nível) a cada rodada
+    rara = max(palavras, key=lambda t: (idf[t], t))
     ausente = df.get(rara, 0) == 0   # o termo mais raro do item não aparece em heading nenhum da disciplina
     conhecido = sum(idf[t] for t in alvo if df.get(t)) or 1
     curto = len(alvo) <= 3
@@ -299,7 +300,7 @@ def casar(item, ancestrais, heads, df, n_docs, nota_pai=None):
     if pai_conh:
         idf_p = {t: math.log(1 + n_docs / (1 + df[t])) for t in pai_conh}
         familia = [t for t in pai_conh if df[t] >= 3] or pai_conh   # termo que define uma família de headings
-        chave_pai = max(familia, key=idf_p.get)
+        chave_pai = max(familia, key=lambda t: (idf_p[t], t))
         restritos = [h for h in heads if chave_pai in h["tok"] or chave_pai in h["tok_pai"]]
     def melhor_em(cands):
         melhor, ms = None, 0.0

@@ -76,7 +76,7 @@ Facilitadores de leitura da lei seca: [[Resumo EC 132-2023 Reforma Tributaria (V
 ### Por que a reforma: o modelo pré-reforma e os pilares do IVA-dual
 - [ ] status [dom:: 0] [peso:: 2]
 
-*Fonte: PDF 1 da ficha 03 (Estratégia, EC 132/23), p. 6–37. Heading de **conceito**: a lei está nos headings seguintes; aqui fica o porquê, que a FGV cobra em afirmativas.*
+**A ideia em uma frase:** a reforma troca um sistema fragmentado e em cascata por um <mark style="background:#fff88f">IVA dividido em dois</mark>, o IBS e a CBS, com as mesmas regras e crédito amplo.
 
 - **Cinco defeitos do modelo antigo (p. 6–15):** (1) **base fragmentada**: vários tributos sobre o consumo (IPI, ICMS, ISS, PIS/Cofins), a indústria sujeita a três deles; (2) **complexidade**: 27 leis de ICMS com seus regulamentos e cerca de 5 mil leis de ISS; (3) **incerteza** quanto ao valor real do tributo embutido no preço; (4) **neutralidade afetada**: onde há cascata, encurtar a cadeia reduz o tributo, o que estimula a **verticalização**; (5) **não cumulatividade limitada**: no ICMS, o crédito de material de uso e consumo foi adiado repetidamente (último adiamento para 1º/1/2033); e (6) **cobrança mista** origem/destino, que alimenta a **guerra fiscal**. *(PDF 1, p. 6–15)*
 - **A promessa e o resultado (p. 16–24):** a ideia era trocar 5 tributos (PIS, Cofins, IPI, ICMS, ISS) por 3 (CBS, IBS, IS). Saíram PIS, Cofins, ICMS e ISS (com transição), mas o **IPI ficou** (para os produtos concorrentes dos fabricados na Zona Franca) e **surgiu** a contribuição estadual sobre produtos primários e semielaborados (ADCT, art. 136). O **PASEP não foi extinto**, porque não onera o consumo (sua receita vem dos tributos e transferências do próprio ente). O IOF continua sobre crédito, câmbio e títulos; o **seguro** sai do IOF e passa ao IBS/CBS em regime específico *(PDF 1, p. 24; dispositivo não citado pela fonte)*. *(PDF 1, p. 16–24)*
@@ -111,17 +111,23 @@ Facilitadores de leitura da lei seca: [[Resumo EC 132-2023 Reforma Tributaria (V
 > - [[P2 - Reforma Tributária#Disposições finais da EC 132 (arts. 6º, 11, 16 a 23)]]: o PASEP mantido (art. 20).
 > - [[P2 - Reforma Tributária#Não cumulatividade: apropriação de créditos (arts. 47 e 48)]]: o crédito financeiro na LC 214.
 
+*Fonte: PDF 1 da ficha 03 (Estratégia, EC 132/23), p. 6–37. Heading de **conceito**: a lei está nos headings seguintes; aqui fica o porquê, que a FGV cobra em afirmativas.*
+
 ### Art. 156-A: princípios e características do IBS
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 12–14.*
+**A ideia em uma frase:** o IBS é um imposto só, com <mark style="background:#fff88f">regras iguais no País inteiro</mark>, dividido entre Estados, DF e Municípios; o que cada ente escolhe é a própria alíquota.
 
 LC institui o IBS (<mark class="prova" style="background:rgba(0,170,170,0.28)">competência compartilhada entre Estados, DF e Municípios</mark>) e a CBS: as duas pela <mark style="background:#fff88f">mesma lei complementar</mark> (art. 156-A, caput; ADCT, art. 124, parágrafo único).
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q113 (gab. B · preliminar)
-> **Trecho usado:** "LC institui o IBS (competência compartilhada entre Estados, DF e Municípios) e a CBS"
-> **Como cobrou:** troca de termo — pede a norma que não consta do art. 156-A; a "(B)" diz "O IBS terá competência compartilhada exclusivamente entre o Distrito Federal e os Municípios", sem os Estados. A, C, D e E repetem o §1º (incidência, radiodifusão, legislação única, exportações).
-> **Lastro:** PDF p. 13 · Q113
+**Como ler os 13 incisos** *(leitura didática)*:
+
+| Pergunta | Incisos |
+| --- | --- |
+| Incide ou não incide? | I, II (sim); III, XI (não) |
+| Qual alíquota? | V, VI, VII, XII |
+| Como se calcula? | VIII, IX |
+| Quais são as travas? | IV (legislação única), X (sem favores), XIII (valor no documento fiscal) |
 
 O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralidade</mark> (§ 1º):
 
@@ -141,41 +147,11 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 | XII | <mark style="background:#fff88f">Resolução do Senado</mark> fixa a <mark style="background:#fff88f">alíquota de referência</mark> por esfera federativa, nos termos de LC; ela vale se o ente não fixar outra |
 | XIII | Sempre que possível, o valor é informado de forma específica no documento fiscal |
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q114 (gab. C · preliminar)
-> **Trecho usado:** "VII | Cobrado pelo somatório das alíquotas do Estado e do Município de destino"
-> **Como cobrou:** troca de termo — pede a que não corresponde à Reforma: "(C) A tributação pelo IBS e CBS sobre operações com bens e serviços será concentrada na origem em detrimento do destino." A nota (inciso VII) diz destino, com o somatório das alíquotas do Estado e do Município. A, B, D e E são as corretas.
-> **Lastro:** PDF p. 13 · Q114
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q118 (gab. A · preliminar)
-> **Trecho usado:** "VIII | Não cumulativo: compensa-se o devido com o cobrado nas operações em que seja adquirente, exceto uso ou consumo pessoal (definido em LC) e hipóteses da Constituição"
-> **Como cobrou:** literalidade — a certa é "(A)": compensa-se o devido "sobre todas as operações nas quais seja adquirente de bem material ou imaterial, inclusive direito, ou de serviço, excetuadas exclusivamente as consideradas de uso ou consumo pessoal especificadas em lei complementar e as hipóteses previstas nesta Constituição". As erradas incluem o uso e consumo no crédito: "incluídos os de uso e consumo em se tratando de pessoa jurídica" (B), "bens de uso e de consumo, inclusive importados" (C), "independentemente de ser pessoa física ou jurídica" (D) e "bens de uso e consumo" (E).
-> **Lastro:** PDF p. 14 · Q118
-
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q56 e Q57 (gab. A e B · preliminar)
-> **Trecho usado:** "IX | Não integra sua própria base nem a do Imposto Seletivo, COFINS, PIS/COFINS-Importação, CBS e PIS"
-> **Q56 — como cobrou:** conceito — V/F: o item IV diz que o IBS "mantém a autonomia municipal para definir as alíquotas aplicáveis aos serviços prestados em seu território"; a nota (inciso VI) diz que a alíquota do ente é a mesma para todas as operações. O item I ("arrecadado e fiscalizado diretamente por cada Município") contraria o art. 156-B. A certa é "(A) F, V, V, F".
-> **Q57 — como cobrou:** literalidade — pede a incorreta: "(B) O IBS não integrará sua própria base de cálculo, mas integrará a base de cálculo de outros tributos, como o Imposto sobre Produtos Industrializados (IPI) e as contribuições sociais". O rol do inciso IX não inclui o IPI.
-> **Lastro:** Q56: PDF p. 29 · Q56 · Q57: PDF p. 30 · Q57
-
 - § 2º: o DF exerce as competências estadual e municipal na fixação de suas alíquotas.
 - § 3º: <mark class="prova" style="background:rgba(0,170,170,0.28)">LC pode definir como sujeito passivo quem concorrer para a realização, a execução ou o pagamento da operação, ainda que residente ou domiciliado no exterior</mark>.
 - § 4º: para distribuir o produto da arrecadação, o Comitê Gestor (I) <mark style="background:#fff88f">retém</mark> montante equivalente ao saldo acumulado de créditos não compensados nem ressarcidos ao fim de cada período e aos valores da devolução do § 5º, VIII; e (II) <mark style="background:#fff88f">distribui</mark> o produto, deduzida a retenção, ao ente de destino das operações que não tenham gerado creditamento. Ver também `Comitê Gestor do IBS: distribuição do produto da arrecadação`.
 
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q21 (gab. B · preliminar)
-> **Trecho usado:** "§ 3º: LC pode definir como sujeito passivo quem concorrer para a realização, a execução ou o pagamento da operação, ainda que residente ou domiciliado no exterior"
-> **Como cobrou:** troca de termo — o item I diz que a LC "poderá definir como sujeito passivo do imposto apenas a pessoa física ou jurídica que seja sujeito passivo habitual do imposto, excluindo-se os residentes ou domiciliados no exterior"; a certa é "(B) Somente a afirmação I é falsa". II, III e IV repetem o §1º, III, VII, X e XII.
-> **Lastro:** PDF p. 11 · Q21
-
-> [!tip]- Lupa de prova: Não cumulatividade: o uso e consumo pessoal é a única exceção
-> **O padrão:** as quatro erradas dizem que o uso e consumo entram no crédito; a certa é a literal do §1º, VIII. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) "incluídos os de uso e consumo em se tratando de pessoa jurídica"; (D) "incluídos os de uso e consumo independentemente de ser pessoa física ou jurídica"; (E) "bens de uso e consumo" no lugar de "excetuadas exclusivamente as consideradas de uso ou consumo pessoal".
-> **Como resolver:** inciso VIII: compensa-se o devido com o cobrado nas operações em que seja adquirente, exceto uso ou consumo pessoal (definido em LC) e as hipóteses da Constituição.
-
-> [!tip]- Lupa de prova: Art. 156-A: a banca troca o alcance da regra
-> **O padrão:** a prova cobrou o art. 156-A em três questões (Q21, Q56, Q57), cada uma com um distrator que troca o alcance de uma regra do §1º ou do §3º. (padrão de 1 prova, não confirmado)
-> **A armadilha:** Q21: "apenas… sujeito passivo habitual, excluindo-se os residentes ou domiciliados no exterior" (o §3º alcança o residente no exterior); Q56: "autonomia municipal para definir as alíquotas… em seu território" (alíquota única por ente); Q57: "integrará a base… do IPI" (o rol do inciso IX não tem o IPI).
-> **Como resolver:** releia o inciso ou o parágrafo: o sujeito passivo vai além do habitual (§3º); a alíquota do ente é a mesma para todas as operações (§1º, VI); o IBS não integra a própria base nem a do IS, COFINS, PIS/COFINS-Importação, CBS e PIS (§1º, IX).
-
+**Anterioridade do IBS (consolidado):** a instituição do imposto e a <mark style="background:#fff88f">majoração de suas alíquotas não têm exceção</mark> — sujeitam-se à anterioridade de exercício (art. 150, III, "b") e à nonagesimal (art. 150, III, "c"), valendo para Estados <mark style="background:#fff88f">e</mark> Municípios. Só as <mark style="background:#fff88f">alíquotas de referência</mark> escapam: são fixadas no ano anterior ao de sua vigência, <mark style="background:#fff88f">sem a noventena</mark> (ADCT, art. 130, § 1º). ⚠️ O Comitê Gestor <mark style="background:#fff88f">não pode flexibilizar</mark> nem dispensar essas garantias — sua competência é só administrativa/regulamentar, não legislativa. *(Resumo EC 132, pp. 3–4 e 86–88)*
 
 > [!quote]- Texto literal: Art. 156-A, caput e §§ 1º a 4º (EC 132/2023, art. 1º, PDF pp. 12-15)
 > Art. 156-A. Lei complementar instituirá imposto sobre bens e serviços de competência compartilhada entre Estados, Distrito Federal e Municípios.
@@ -218,34 +194,6 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 >
 > II - distribuirá o produto da arrecadação do imposto, deduzida a retenção de que trata o inciso I deste parágrafo, ao ente federativo de destino das operações que não tenham gerado creditamento.
 
-> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q37 (Básicos), Q16 (Específicos)
-> **Q37 (Básicos, gab. C · oficial, definitivo)**
-> **Trecho usado:** "I - incidirá sobre operações com bens materiais ou imateriais, inclusive direitos, ou com serviços;"
-> **Como cobrou:** literalidade — a certa diz: "operações com bens materiais ou imateriais, inclusive direitos, ou com serviços."
-> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q37]]
-> **Q16 (Específicos, gab. C · oficial, definitivo)**
-> **Trecho usado:** "VII - será cobrado pelo somatório das alíquotas do Estado e do Município de destino da operação;"
-> **Como cobrou:** rol/lista fechada — a certa diz: "será informado pelo princípio da neutralidade, terá legislação única e uniforme em todo o território nacional, ressalvada a competência de cada ente federativo, terá sua …"
-> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q16]]
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q31 (gab. C · preliminar)
-> **Trecho usado:** "X - não será objeto de concessão de incentivos e benefícios financeiros ou fiscais relativos ao imposto ou de regimes específicos, diferenciados ou favorecidos de tributação"
-> **Como cobrou:** literalidade — a certa repete o art. 156-A, § 1º, X; as erradas trocam a compensação «em cada Estado» (D) e a «alíquota única» (E)
-> **Lastro:** PDF p. 9 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q31]]
-
-**Anterioridade do IBS (consolidado):** a instituição do imposto e a <mark style="background:#fff88f">majoração de suas alíquotas não têm exceção</mark> — sujeitam-se à anterioridade de exercício (art. 150, III, "b") e à nonagesimal (art. 150, III, "c"), valendo para Estados <mark style="background:#fff88f">e</mark> Municípios. Só as <mark style="background:#fff88f">alíquotas de referência</mark> escapam: são fixadas no ano anterior ao de sua vigência, <mark style="background:#fff88f">sem a noventena</mark> (ADCT, art. 130, § 1º). ⚠️ O Comitê Gestor <mark style="background:#fff88f">não pode flexibilizar</mark> nem dispensar essas garantias — sua competência é só administrativa/regulamentar, não legislativa. *(Resumo EC 132, pp. 3–4 e 86–88)*
-
-> [!info]- Ponte
-> - [[P2 - Reforma Tributária#ADCT: alíquotas de referência e Teto de Referência (art. 130)]] — o § 1º já registra "sem observar a anterioridade nonagesimal".
-> - [[P2 - Reforma Tributária#Alíquotas padrão (arts. 14 a 17)]] — a LC 214 já registra a nonagesimal e, para o IBS, também a anual.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-SP (AFRE TIC) · Q4002463384 (gab. A) e questão de características (gab. C)
-> **Q4002463384 — Trecho usado:** "I - incidirá sobre operações com bens materiais ou imateriais, inclusive direitos, ou com serviços"
-> **Como cobrou:** literalidade — a certa (A) repete o inciso I; a (B) inverte o inciso II (exige sujeito passivo habitual + finalidade econômica); a (D) troca a imunidade da radiodifusão livre e gratuita por "quaisquer meios, com recepção gratuita ou onerosa".
-> **Questão de características — Trecho usado:** neutralidade (caput do §1º) + legislação única e uniforme (IV) + alíquota própria por lei específica (V) + somatório no destino (VII)
-> **Como cobrou:** combinação de incisos — a certa (C) reúne as quatro características; a (A) erra ao dizer "alíquota única" fixada pelo Senado; a (D) troca "neutralidade" por "universalidade".
-> **Lastro:** PDF pp. 76–82 · questões TIC SEFAZ-SP 2026 (prova ainda não absorvida no cofre).
-
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q41 (gab. A · oficial, definitivo)
 > **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
 > **Como cobrou:** Proposta reitora da Reforma Tributária (EC 132/2023) — Inverter os 4 pilares da EC 132: por fora (não por dentro), destino (não origem), IVA dual (não unitário), transição gradual (não imediata); a certa é "(A) Busca de atenuação dos efeitos regressivos dos tributos incidentes sobre o consumo."
@@ -261,10 +209,74 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > **Como cobrou:** Sujeito passivo do IBS (CF, art. 156-A, § 3º) — Trocar LC por lei ordinária no cashback do IBS e isentar importação por PF não habitual; a certa é "(D) Lei complementar poderá definir como sujeito passivo do IBS a pessoa que concorrer para a realização, a execução ou o pagamento da operação, ainda que residente ou domiciliada no exterior."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q50]]
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q37 (Básicos), Q16 (Específicos)
+> **Q37 (Básicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "I - incidirá sobre operações com bens materiais ou imateriais, inclusive direitos, ou com serviços;"
+> **Como cobrou:** literalidade — a certa diz: "operações com bens materiais ou imateriais, inclusive direitos, ou com serviços."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q37]]
+> **Q16 (Específicos, gab. C · oficial, definitivo)**
+> **Trecho usado:** "VII - será cobrado pelo somatório das alíquotas do Estado e do Município de destino da operação;"
+> **Como cobrou:** rol/lista fechada — a certa diz: "será informado pelo princípio da neutralidade, terá legislação única e uniforme em todo o território nacional, ressalvada a competência de cada ente federativo, terá sua …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q16]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q31 (gab. C · preliminar)
+> **Trecho usado:** "X - não será objeto de concessão de incentivos e benefícios financeiros ou fiscais relativos ao imposto ou de regimes específicos, diferenciados ou favorecidos de tributação"
+> **Como cobrou:** literalidade — a certa repete o art. 156-A, § 1º, X; as erradas trocam a compensação «em cada Estado» (D) e a «alíquota única» (E)
+> **Lastro:** PDF p. 9 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q31]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-SP (AFRE TIC) · Q4002463384 (gab. A) e questão de características (gab. C)
+> **Q4002463384 — Trecho usado:** "I - incidirá sobre operações com bens materiais ou imateriais, inclusive direitos, ou com serviços"
+> **Como cobrou:** literalidade — a certa (A) repete o inciso I; a (B) inverte o inciso II (exige sujeito passivo habitual + finalidade econômica); a (D) troca a imunidade da radiodifusão livre e gratuita por "quaisquer meios, com recepção gratuita ou onerosa".
+> **Questão de características — Trecho usado:** neutralidade (caput do §1º) + legislação única e uniforme (IV) + alíquota própria por lei específica (V) + somatório no destino (VII)
+> **Como cobrou:** combinação de incisos — a certa (C) reúne as quatro características; a (A) erra ao dizer "alíquota única" fixada pelo Senado; a (D) troca "neutralidade" por "universalidade".
+> **Lastro:** PDF pp. 76–82 · questões TIC SEFAZ-SP 2026 (prova ainda não absorvida no cofre).
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q113 (gab. B · preliminar)
+> **Trecho usado:** "LC institui o IBS (competência compartilhada entre Estados, DF e Municípios) e a CBS"
+> **Como cobrou:** troca de termo — pede a norma que não consta do art. 156-A; a "(B)" diz "O IBS terá competência compartilhada exclusivamente entre o Distrito Federal e os Municípios", sem os Estados. A, C, D e E repetem o §1º (incidência, radiodifusão, legislação única, exportações).
+> **Lastro:** PDF p. 13 · Q113
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q114 (gab. C · preliminar)
+> **Trecho usado:** "VII | Cobrado pelo somatório das alíquotas do Estado e do Município de destino"
+> **Como cobrou:** troca de termo — pede a que não corresponde à Reforma: "(C) A tributação pelo IBS e CBS sobre operações com bens e serviços será concentrada na origem em detrimento do destino." A nota (inciso VII) diz destino, com o somatório das alíquotas do Estado e do Município. A, B, D e E são as corretas.
+> **Lastro:** PDF p. 13 · Q114
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q118 (gab. A · preliminar)
+> **Trecho usado:** "VIII | Não cumulativo: compensa-se o devido com o cobrado nas operações em que seja adquirente, exceto uso ou consumo pessoal (definido em LC) e hipóteses da Constituição"
+> **Como cobrou:** literalidade — a certa é "(A)": compensa-se o devido "sobre todas as operações nas quais seja adquirente de bem material ou imaterial, inclusive direito, ou de serviço, excetuadas exclusivamente as consideradas de uso ou consumo pessoal especificadas em lei complementar e as hipóteses previstas nesta Constituição". As erradas incluem o uso e consumo no crédito: "incluídos os de uso e consumo em se tratando de pessoa jurídica" (B), "bens de uso e de consumo, inclusive importados" (C), "independentemente de ser pessoa física ou jurídica" (D) e "bens de uso e consumo" (E).
+> **Lastro:** PDF p. 14 · Q118
+
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q56 e Q57 (gab. A e B · preliminar)
+> **Trecho usado:** "IX | Não integra sua própria base nem a do Imposto Seletivo, COFINS, PIS/COFINS-Importação, CBS e PIS"
+> **Q56 — como cobrou:** conceito — V/F: o item IV diz que o IBS "mantém a autonomia municipal para definir as alíquotas aplicáveis aos serviços prestados em seu território"; a nota (inciso VI) diz que a alíquota do ente é a mesma para todas as operações. O item I ("arrecadado e fiscalizado diretamente por cada Município") contraria o art. 156-B. A certa é "(A) F, V, V, F".
+> **Q57 — como cobrou:** literalidade — pede a incorreta: "(B) O IBS não integrará sua própria base de cálculo, mas integrará a base de cálculo de outros tributos, como o Imposto sobre Produtos Industrializados (IPI) e as contribuições sociais". O rol do inciso IX não inclui o IPI.
+> **Lastro:** Q56: PDF p. 29 · Q56 · Q57: PDF p. 30 · Q57
+
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q21 (gab. B · preliminar)
+> **Trecho usado:** "§ 3º: LC pode definir como sujeito passivo quem concorrer para a realização, a execução ou o pagamento da operação, ainda que residente ou domiciliado no exterior"
+> **Como cobrou:** troca de termo — o item I diz que a LC "poderá definir como sujeito passivo do imposto apenas a pessoa física ou jurídica que seja sujeito passivo habitual do imposto, excluindo-se os residentes ou domiciliados no exterior"; a certa é "(B) Somente a afirmação I é falsa". II, III e IV repetem o §1º, III, VII, X e XII.
+> **Lastro:** PDF p. 11 · Q21
+
+> [!tip]- Lupa de prova: Não cumulatividade: o uso e consumo pessoal é a única exceção
+> **O padrão:** as quatro erradas dizem que o uso e consumo entram no crédito; a certa é a literal do §1º, VIII. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (B) "incluídos os de uso e consumo em se tratando de pessoa jurídica"; (D) "incluídos os de uso e consumo independentemente de ser pessoa física ou jurídica"; (E) "bens de uso e consumo" no lugar de "excetuadas exclusivamente as consideradas de uso ou consumo pessoal".
+> **Como resolver:** inciso VIII: compensa-se o devido com o cobrado nas operações em que seja adquirente, exceto uso ou consumo pessoal (definido em LC) e as hipóteses da Constituição.
+
+> [!tip]- Lupa de prova: Art. 156-A: a banca troca o alcance da regra
+> **O padrão:** a prova cobrou o art. 156-A em três questões (Q21, Q56, Q57), cada uma com um distrator que troca o alcance de uma regra do §1º ou do §3º. (padrão de 1 prova, não confirmado)
+> **A armadilha:** Q21: "apenas… sujeito passivo habitual, excluindo-se os residentes ou domiciliados no exterior" (o §3º alcança o residente no exterior); Q56: "autonomia municipal para definir as alíquotas… em seu território" (alíquota única por ente); Q57: "integrará a base… do IPI" (o rol do inciso IX não tem o IPI).
+> **Como resolver:** releia o inciso ou o parágrafo: o sujeito passivo vai além do habitual (§3º); a alíquota do ente é a mesma para todas as operações (§1º, VI); o IBS não integra a própria base nem a do IS, COFINS, PIS/COFINS-Importação, CBS e PIS (§1º, IX).
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#ADCT: alíquotas de referência e Teto de Referência (art. 130)]] — o § 1º já registra "sem observar a anterioridade nonagesimal".
+> - [[P2 - Reforma Tributária#Alíquotas padrão (arts. 14 a 17)]] — a LC 214 já registra a nonagesimal e, para o IBS, também a anual.
+
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 12–14.*
+
 ### Art. 156-A, § 5º: reservas de lei complementar
 - [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-11-25
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 14–16.*
+**A ideia em uma frase:** a Constituição cria o IBS, mas deixa para a <mark style="background:#fff88f">lei complementar</mark> nove pontos do seu funcionamento, da distribuição do dinheiro ao cashback.
 
 <mark style="background:#fff88f">Lei complementar disporá sobre</mark>:
 
@@ -279,7 +291,6 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 | VII | <mark style="background:#fff88f">Processo administrativo fiscal</mark> do imposto |
 | VIII | <mark style="background:#fff88f">Devolução do imposto a pessoas físicas</mark> (cashback), com limites e beneficiários, para reduzir desigualdades de renda |
 | IX | Critérios das obrigações acessórias, visando à simplificação |
-
 
 > [!quote]- Texto literal: Art. 156-A, § 5º (EC 132/2023, art. 1º, PDF pp. 15-16)
 > § 5º Lei complementar disporá sobre:
@@ -334,10 +345,12 @@ O IBS é informado pelo <mark style="background:#fff88f">princípio da neutralid
 > **Como cobrou:** literalidade — a certa (C) diz que "lei complementar disporá sobre a forma de desoneração da aquisição de bens de capital…, inclusive, por meio da redução em 100% das alíquotas do IBS"; a (A) troca "destino" por "origem", a (D) diz que a instituição depende de lei ordinária de cada ente.
 > **Lastro:** PDF pp. 92–93 · questão 4002313395 (prova ainda não absorvida no cofre).
 
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 14–16.*
+
 ### Art. 156-A, § 6º: regimes específicos de tributação
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 17–19.*
+**A ideia em uma frase:** alguns setores não seguem a regra geral do IBS: a lei complementar pode dar a eles <mark style="background:#fff88f">regime próprio</mark>, e o que ela pode mudar varia de setor para setor.
 
 LC disporá sobre regimes específicos para:
 
@@ -351,7 +364,6 @@ LC disporá sobre regimes específicos para:
 | VI | Transporte coletivo de passageiros <mark style="background:#fff88f">rodoviário intermunicipal e interestadual, ferroviário e hidroviário</mark> | Alterar alíquotas e regras de creditamento; admitida a não aplicação do § 1º, V a VIII |
 
 ⚠️ Nos incisos IV e VI o resumo alerta: é possível não aplicar a fixação de alíquota por cada ente e/ou a não cumulatividade.
-
 
 > [!quote]- Texto literal: Art. 156-A, § 6º (EC 132/2023, art. 1º, PDF pp. 16-18)
 > § 6º Lei complementar disporá sobre regimes específicos de tributação para:
@@ -386,6 +398,8 @@ LC disporá sobre regimes específicos para:
 > **Trecho usado:** "II | Serviços financeiros, operações com bens imóveis, planos de assistência à saúde e concursos de prognósticos | Alterar alíquotas, regras de creditamento e base…"
 > **Como cobrou:** EC 132/2023: monofasia, regimes diferenciados e lei ordinária da CBS — Pegadinha clássica da Reforma: regras gerais da CBS/IBS vêm em LC, mas a fixação da **alíquota** de cada ente (inclusive CBS da União) é por **lei ordinária**!; a certa é "(E) V – V – F."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q67]]
+
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 17–19.*
 
 ### Art. 156-A, §§ 7º a 13: isenção, imunidade, alíquotas de referência e cashback
 - [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-11-25
@@ -432,7 +446,7 @@ LC disporá sobre regimes específicos para:
 ### Art. 156-B: Comitê Gestor do IBS
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 21–23.*
+**A ideia em uma frase:** Estados, DF e Municípios administram o IBS <mark style="background:#fff88f">juntos, por meio de um só órgão</mark>, o Comitê Gestor; mas quem fiscaliza, lança e cobra continua sendo cada ente, com o Comitê na coordenação.
 
 Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma integrada e exclusivamente por meio do Comitê Gestor</mark>, <mark class="prova" style="background:rgba(0,170,170,0.28)">as competências administrativas do IBS</mark>:
 
@@ -440,13 +454,11 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 2. <mark style="background:#fff88f">arrecadar</mark> o imposto, efetuar as compensações e <mark style="background:#fff88f">distribuir</mark> o produto entre Estados, DF e Municípios;
 3. decidir o <mark style="background:#fff88f">contencioso administrativo</mark>.
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q117 (gab. A · preliminar)
-> **Trecho usado:** "Estados, DF e Municípios exercem, de forma integrada e exclusivamente por meio do Comitê Gestor, as competências administrativas do IBS"
-> **Como cobrou:** literalidade — pergunta o que os entes devem fazer "exclusivamente por meio do Comitê Gestor do IBS (CGIBS)"; a certa é a "(A)": regulamento único e uniformização, "arrecadar o imposto, efetuar as compensações, realizar as retenções" e "decidir o contencioso administrativo". As erradas trocam a repartição por "número de habitantes" (B), a compensação de ofício de ISS e ICMS (C, D) e a "fiscalização dos lançamentos por homologação" (E), que não são as competências 1 a 3 do artigo.
-> **Lastro:** PDF p. 14 · Q117
-> **Ponte:** [[P2 - Reforma Tributária#Competências administrativas do CGIBS (art. 2º)]] — a LC 227/26, art. 2º, caput, é o texto de lei desta mesma questão.
-
 ⚠️ § 1º O Comitê Gestor é <mark style="background:#fff88f">entidade pública sob regime especial</mark>, com independência técnica, administrativa, orçamentária e financeira.
+
+> [!quote]- Texto literal: Art. 156-B, § 1º (IMPORTANTE no resumo) (Resumo EC 132, p. 21)
+>
+> §1º O Comitê Gestor do Imposto sobre Bens e Serviços, entidade pública sob regime especial, terá independência técnica, administrativa, orçamentária e financeira.
 
 **§ 2º, na forma da LC:**
 - I: Estados, DF e Municípios representados <mark style="background:#fff88f">de forma paritária</mark> na instância máxima de deliberação;
@@ -456,19 +468,6 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 - V: <mark class="prova" style="background:rgba(0,170,170,0.28)">fiscalização, lançamento, cobrança, representação administrativa e judicial feitos pelas </mark><mark style="background:#fff88f">administrações tributárias e procuradorias</mark> dos entes, que podem definir delegação ou compartilhamento de competências, cabendo ao Comitê a coordenação;
 - VI: as competências exclusivas das carreiras de administração tributária e procuradoria são exercidas, no Comitê e na representação dele, por servidores dessas carreiras;
 - VII: estrutura e gestão fixadas em LC, com o regimento interno dispondo sobre organização e funcionamento.
-
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q40, Q56 e Q58 (gab. C, A e D · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q32 (gab. E · preliminar)
-> **Trecho usado:** "V: fiscalização, lançamento, cobrança, representação administrativa e judicial feitos pelas administrações tributárias e procuradorias dos entes, que podem definir delegação ou compartilhamento de competências, cabendo ao Comitê a coordenação"
-> **Q40 — como cobrou:** conceito — soma 24 (8 + 16): o item (16) diz que a gestão centralizada resulta na "perda da autonomia dos municípios para fiscalizar, arrecadar e julgar administrativamente o imposto"; a nota mantém a fiscalização e a cobrança com os entes. Ver o aviso abaixo.
-> **Q56 — como cobrou:** conceito — o item I ("arrecadado e fiscalizado diretamente por cada Município") contraria o art. 156-B, que concentra as competências administrativas do IBS no Comitê Gestor.
-> **Q58 — como cobrou:** literalidade — a certa é "(D) A fiscalização, o lançamento, a cobrança e a representação judicial do IBS serão realizadas pelas administrações tributárias e procuradorias dos Estados, do Distrito Federal e dos Municípios, cabendo ao Comitê Gestor a coordenação dessas atividades". As erradas trocam a competência exclusiva do CG (A), o controle externo pelo TCU (B) e a paridade "entre a União, os Estados e os Municípios" (C).
-> **Como cobrou:** literalidade — a certa é «(E) será fiscalizado, lançado e cobrado, no âmbito de suas respectivas competências, pelas Administrações Tributárias e procuradorias dos Estados, do Distrito Federal e dos Municípios»; (D) diz «exclusivamente por meio do Comitê Gestor»
-> **Lastro:** Q40: PDF p. 21 · Q40 · Q56: PDF p. 29 · Q56 · Q58: PDF p. 30 · Q58 · PDF p. 9 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q32]]
-
-> [!warning]- Gabarito × nota
-> **Gabarito:** Q40, alternativa C (24 = 8 + 16), dá como verdadeiro o item 16 ("perda da autonomia dos municípios para fiscalizar, arrecadar e julgar administrativamente o imposto").
-> **Nota:** o §2º, V, diz que fiscalização, lançamento, cobrança e representação são feitos pelas administrações tributárias e procuradorias dos entes, cabendo ao Comitê a coordenação; com o item 16 falso, a soma dá 8, que não existe entre as opções. Em tensão com a Q58 da mesma prova (gab. D).
-> **Pendência:** conferir a grade definitiva do IBAM e a redação do item no PDF (p. 21); a nota não é corrigida.
 
 **§ 3º Composição da instância máxima:**
 
@@ -483,31 +482,6 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 - § 6º Comitê Gestor, administração tributária da União e PGFN compartilham informações fiscais de IBS e CBS e atuam para harmonizar normas, interpretações, obrigações acessórias e procedimentos.
 - § 7º Podem implementar soluções integradas de administração e cobrança de IBS e CBS.
 - § 8º LC pode prever a integração do contencioso administrativo de IBS e CBS.
-
-> [!quote]- Texto literal: Art. 156-B, § 1º (IMPORTANTE no resumo) (Resumo EC 132, p. 21)
->
-> §1º O Comitê Gestor do Imposto sobre Bens e Serviços, entidade pública sob regime especial, terá independência técnica, administrativa, orçamentária e financeira.
-
-> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q40 (Básicos)
-> **Q40 (Básicos, gab. D · oficial, definitivo)**
-> **Trecho usado:** "1. editar o regulamento único e uniformizar a interpretação e a aplicação da legislação do imposto;"
-> **Como cobrou:** rol/lista fechada — a certa diz: "do Comitê Gestor do IBS editar regulamento único, uniformizar a interpretação da legislação do imposto e decidir o contencioso administrativo."
-> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q40]]
-
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-SP (AFRE TIC e Gestão) · Q4002463387 (gab. B), Q4002467825 (gab. C) e questão do §2º, V (gab. E)
-> **Q4002463387 — Trecho usado:** "1. editar o regulamento único e uniformizar a interpretação e a aplicação da legislação do imposto; 3. decidir o contencioso administrativo"
-> **Como cobrou:** atribuições do Comitê Gestor — a certa (B) junta editar regulamento único + uniformizar + decidir contencioso; a (D) erra ao usar "cobrar, dividir e distribuir".
-> **Q4002467825 — Trecho usado:** "§ 4º, I: reterá montante equivalente ao saldo acumulado de créditos não compensados nem ressarcidos"
-> **Como cobrou:** a certa (C) reproduz o § 4º, I; a (A) acrescenta indevidamente "independência política" e cobrança administrativa pelo CG; a (B) estende o contencioso do CG à CBS; a (D) veda qualquer retenção.
-> **Questão do §2º, V — Trecho usado:** "fiscalização, lançamento, cobrança… pelas administrações tributárias e procuradorias dos entes, cabendo ao Comitê a coordenação"
-> **Como cobrou:** a certa (E) diz que a fiscalização/lançamento/cobrança são feitos pelas administrações tributárias e procuradorias dos entes; a (A) restringe a imunidade à radiodifusão; a (D) diz "exclusivamente por meio do Comitê Gestor".
-> **Lastro:** PDF pp. 79–85 · questões 4002463387 e 4002467825 (prova ainda não absorvida no cofre).
-
-> [!example]- Prova anterior: FCC 2024 · Jaboatão dos Guararapes (PE) · Q4002386479 (gab. C) e FCC 2024 · MP-AM · Q4002362797 (gab. E)
-> **Trecho usado:** "1. editar o regulamento único e uniformizar… 2. arrecadar, compensar e distribuir… 3. decidir o contencioso administrativo" (art. 156-B, I a III)
-> **Como cobrou:** competências do Comitê Gestor — a certa (C, Jaboatão) junta "distribuir o produto da arrecadação… e uniformizar a aplicação da legislação"; a (A/D) erram ao dar ao CG a edição de isenção e a definição de responsáveis tributários (matéria de lei). A certa (E, MP-AM) é "I, II e III" (as três competências).
-> **Lastro:** PDF pp. 117–119 · questões 4002386479 e 4002362797 (prova ainda não absorvida no cofre).
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q68 (gab. E · oficial, definitivo)
 > **Trecho usado:** "⚠️ § 1º O Comitê Gestor é entidade pública sob regime especial, com independência técnica, administrativa, orçamentária e financeira."
@@ -529,28 +503,55 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > **Como cobrou:** Composição e presidência do CG-IBS (CF, art. 156-B, §§ 2º a 4º) — Trocas numéricas/literais clássicas: 27 → 14 membros; maioria absoluta → simples; administração tributária → economia; a certa é "(B) Na forma da lei complementar, será assegurada a alternância na presidência do Comitê Gestor entre o conjunto dos Estados e o Distrito Federal e o conjunto dos Municípios e o Distrito Federal."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q52]]
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q40 (Básicos)
+> **Q40 (Básicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "1. editar o regulamento único e uniformizar a interpretação e a aplicação da legislação do imposto;"
+> **Como cobrou:** rol/lista fechada — a certa diz: "do Comitê Gestor do IBS editar regulamento único, uniformizar a interpretação da legislação do imposto e decidir o contencioso administrativo."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q40]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-SP (AFRE TIC e Gestão) · Q4002463387 (gab. B), Q4002467825 (gab. C) e questão do §2º, V (gab. E)
+> **Q4002463387 — Trecho usado:** "1. editar o regulamento único e uniformizar a interpretação e a aplicação da legislação do imposto; 3. decidir o contencioso administrativo"
+> **Como cobrou:** atribuições do Comitê Gestor — a certa (B) junta editar regulamento único + uniformizar + decidir contencioso; a (D) erra ao usar "cobrar, dividir e distribuir".
+> **Q4002467825 — Trecho usado:** "§ 4º, I: reterá montante equivalente ao saldo acumulado de créditos não compensados nem ressarcidos"
+> **Como cobrou:** a certa (C) reproduz o § 4º, I; a (A) acrescenta indevidamente "independência política" e cobrança administrativa pelo CG; a (B) estende o contencioso do CG à CBS; a (D) veda qualquer retenção.
+> **Questão do §2º, V — Trecho usado:** "fiscalização, lançamento, cobrança… pelas administrações tributárias e procuradorias dos entes, cabendo ao Comitê a coordenação"
+> **Como cobrou:** a certa (E) diz que a fiscalização/lançamento/cobrança são feitos pelas administrações tributárias e procuradorias dos entes; a (A) restringe a imunidade à radiodifusão; a (D) diz "exclusivamente por meio do Comitê Gestor".
+> **Lastro:** PDF pp. 79–85 · questões 4002463387 e 4002467825 (prova ainda não absorvida no cofre).
+
+> [!example]- Prova anterior: FCC 2024 · Jaboatão dos Guararapes (PE) · Q4002386479 (gab. C) e FCC 2024 · MP-AM · Q4002362797 (gab. E)
+> **Trecho usado:** "1. editar o regulamento único e uniformizar… 2. arrecadar, compensar e distribuir… 3. decidir o contencioso administrativo" (art. 156-B, I a III)
+> **Como cobrou:** competências do Comitê Gestor — a certa (C, Jaboatão) junta "distribuir o produto da arrecadação… e uniformizar a aplicação da legislação"; a (A/D) erram ao dar ao CG a edição de isenção e a definição de responsáveis tributários (matéria de lei). A certa (E, MP-AM) é "I, II e III" (as três competências).
+> **Lastro:** PDF pp. 117–119 · questões 4002386479 e 4002362797 (prova ainda não absorvida no cofre).
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q117 (gab. A · preliminar)
+> **Trecho usado:** "Estados, DF e Municípios exercem, de forma integrada e exclusivamente por meio do Comitê Gestor, as competências administrativas do IBS"
+> **Como cobrou:** literalidade — pergunta o que os entes devem fazer "exclusivamente por meio do Comitê Gestor do IBS (CGIBS)"; a certa é a "(A)": regulamento único e uniformização, "arrecadar o imposto, efetuar as compensações, realizar as retenções" e "decidir o contencioso administrativo". As erradas trocam a repartição por "número de habitantes" (B), a compensação de ofício de ISS e ICMS (C, D) e a "fiscalização dos lançamentos por homologação" (E), que não são as competências 1 a 3 do artigo.
+> **Lastro:** PDF p. 14 · Q117
+> **Ponte:** [[P2 - Reforma Tributária#Competências administrativas do CGIBS (art. 2º)]] — a LC 227/26, art. 2º, caput, é o texto de lei desta mesma questão.
+
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q40, Q56 e Q58 (gab. C, A e D · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q32 (gab. E · preliminar)
+> **Trecho usado:** "V: fiscalização, lançamento, cobrança, representação administrativa e judicial feitos pelas administrações tributárias e procuradorias dos entes, que podem definir delegação ou compartilhamento de competências, cabendo ao Comitê a coordenação"
+> **Q40 — como cobrou:** conceito — soma 24 (8 + 16): o item (16) diz que a gestão centralizada resulta na "perda da autonomia dos municípios para fiscalizar, arrecadar e julgar administrativamente o imposto"; a nota mantém a fiscalização e a cobrança com os entes. Ver o aviso abaixo.
+> **Q56 — como cobrou:** conceito — o item I ("arrecadado e fiscalizado diretamente por cada Município") contraria o art. 156-B, que concentra as competências administrativas do IBS no Comitê Gestor.
+> **Q58 — como cobrou:** literalidade — a certa é "(D) A fiscalização, o lançamento, a cobrança e a representação judicial do IBS serão realizadas pelas administrações tributárias e procuradorias dos Estados, do Distrito Federal e dos Municípios, cabendo ao Comitê Gestor a coordenação dessas atividades". As erradas trocam a competência exclusiva do CG (A), o controle externo pelo TCU (B) e a paridade "entre a União, os Estados e os Municípios" (C).
+> **Como cobrou:** literalidade — a certa é «(E) será fiscalizado, lançado e cobrado, no âmbito de suas respectivas competências, pelas Administrações Tributárias e procuradorias dos Estados, do Distrito Federal e dos Municípios»; (D) diz «exclusivamente por meio do Comitê Gestor»
+> **Lastro:** Q40: PDF p. 21 · Q40 · Q56: PDF p. 29 · Q56 · Q58: PDF p. 30 · Q58 · PDF p. 9 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q32]]
+
+> [!warning]- Gabarito × nota
+> **Gabarito:** Q40, alternativa C (24 = 8 + 16), dá como verdadeiro o item 16 ("perda da autonomia dos municípios para fiscalizar, arrecadar e julgar administrativamente o imposto").
+> **Nota:** o §2º, V, diz que fiscalização, lançamento, cobrança e representação são feitos pelas administrações tributárias e procuradorias dos entes, cabendo ao Comitê a coordenação; com o item 16 falso, a soma dá 8, que não existe entre as opções. Em tensão com a Q58 da mesma prova (gab. D).
+> **Pendência:** conferir a grade definitiva do IBAM e a redação do item no PDF (p. 21); a nota não é corrigida.
+
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 21–23.*
+
 ## EC nº 132/2023 (geral)
 
 ### Princípios gerais do Sistema Tributário e LC (arts. 145 e 146)
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 5–6.*
+**A ideia em uma frase:** a EC 132 pôs <mark style="background:#fff88f">cinco princípios expressos</mark> no Sistema Tributário (art. 145, § 3º), mandou atenuar efeitos regressivos (§ 4º) e deu à lei complementar o tratamento das cooperativas e do Simples diante do IBS e da CBS (art. 146).
 
 **Art. 145, § 3º:** o Sistema Tributário Nacional observa os princípios da <mark style="background:#fff88f">simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente</mark>. Bizú do resumo: *STJ Coopera para a Defesa do Meio Ambiente*.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q93 e Q121 (gab. C e D · preliminar) e IBAM 2026 · São Vicente · Q59 (gab. D · preliminar) e IBAM 2025 · Arraial do Cabo · Q2 (gab. C · oficial)
-> **Trecho usado:** "Art. 145, § 3º: o Sistema Tributário Nacional observa os princípios da simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente"
-> **Q93 (Guarulhos, 2026) — como cobrou:** rol/lista fechada — a certa é "(C) O Sistema Tributário Nacional deve observar, dentre outros, os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente."; as erradas trocam outras regras da CF: "sendo-lhe vedada, contudo, a regulamentação das limitações constitucionais ao poder de tributar" (A), "mediante lei ordinária" para o empréstimo compulsório (B), a extensão da imunidade dos livros ao "valor adicionado das operações com bens de capital importados" (D) e "CIDE incidem sobre as receitas decorrentes de exportação" (E).
-> **Q121 (Guarulhos, 2026) — como cobrou:** rol/lista fechada — a certa é "(D) simplicidade, transparência, cooperação, justiça tributária e defesa do meio ambiente."; as erradas trocam "justiça tributária" por "justiça fiscal" (B, C, E) e inventam "eficiência tributária", "isonomia", "celeridade", "anterioridade anual", "proporcionalidade" e "estrita legalidade".
-> **Q59 (São Vicente, 2026) — como cobrou:** troca de termo — a certa é "(D) O princípio da defesa do meio ambiente, agora expresso no § 3º do Art. 145 da CF/88, legitima a instituição de tributos com função extrafiscal…". A "(B)" troca o §4º ("atenuar efeitos regressivos") por "priorizar a tributação sobre a renda e o patrimônio em detrimento do consumo".
-> **Q2 (Arraial do Cabo, 2025) — como cobrou:** literalidade — "Além de simplicidade, transparência e justiça tributária, são eles:". A certa é "(C) cooperação e defesa do meio ambiente"; as erradas trocam por "capacidade contributiva", "anterioridade nonagesimal", "eficiência tributária" e "legalidade".
-> **Lastro:** Q93: PDF p. 8 · Q93 · Q121: PDF p. 15 · Q121 · Q59: PDF p. 31 · Q59 · Q2: PDF p. 3 · Q2
-> **Ponte:** [[ERRO DIREITO TRIBUTÁRIO#27/09]] guarda o seu erro na Q59 (marcou B; certa D).
-
-> [!tip]- Lupa de prova: Art. 145, §§3º e 4º: o princípio e o verbo
-> **O padrão:** a EC 132 (art. 145, §§3º e 4º) foi cobrada em três provas do IBAM absorvidas (Arraial Q2, São Vicente Q59 e Guarulhos Q93 e Q121), com distratores que trocam o princípio, o verbo do §4º ou outras regras da CF (Q93). (padrão de 3 provas da mesma banca)
-> **A armadilha:** Arraial Q2: "capacidade contributiva", "anterioridade nonagesimal", "eficiência tributária" e "legalidade" no lugar de "cooperação e defesa do meio ambiente"; São Vicente Q59 (B): "priorizar a tributação sobre a renda e o patrimônio em detrimento do consumo" no lugar de "atenuar efeitos regressivos"; Guarulhos Q121: "justiça fiscal" no lugar de "justiça tributária" (B e C).
-> **Como resolver:** o §3º lista simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente (a neutralidade é do IBS); o §4º manda atenuar efeitos regressivos, sem eleger renda e patrimônio.
 
 ⚠️ O princípio da <mark style="background:#fff88f">neutralidade</mark> não está no rol do § 3º: é do IBS (art. 156-A, § 1º).
 
@@ -608,10 +609,26 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > **Como cobrou:** Fundo Nacional de Desenvolvimento Regional — FNDR (CF, art. 159-A) — Achar que subvenções econômicas/financeiras não são admitidas no FNDR; a certa é "(E) I, II e III."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q48]]
 
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q93 e Q121 (gab. C e D · preliminar) e IBAM 2026 · São Vicente · Q59 (gab. D · preliminar) e IBAM 2025 · Arraial do Cabo · Q2 (gab. C · oficial)
+> **Trecho usado:** "Art. 145, § 3º: o Sistema Tributário Nacional observa os princípios da simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente"
+> **Q93 (Guarulhos, 2026) — como cobrou:** rol/lista fechada — a certa é "(C) O Sistema Tributário Nacional deve observar, dentre outros, os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente."; as erradas trocam outras regras da CF: "sendo-lhe vedada, contudo, a regulamentação das limitações constitucionais ao poder de tributar" (A), "mediante lei ordinária" para o empréstimo compulsório (B), a extensão da imunidade dos livros ao "valor adicionado das operações com bens de capital importados" (D) e "CIDE incidem sobre as receitas decorrentes de exportação" (E).
+> **Q121 (Guarulhos, 2026) — como cobrou:** rol/lista fechada — a certa é "(D) simplicidade, transparência, cooperação, justiça tributária e defesa do meio ambiente."; as erradas trocam "justiça tributária" por "justiça fiscal" (B, C, E) e inventam "eficiência tributária", "isonomia", "celeridade", "anterioridade anual", "proporcionalidade" e "estrita legalidade".
+> **Q59 (São Vicente, 2026) — como cobrou:** troca de termo — a certa é "(D) O princípio da defesa do meio ambiente, agora expresso no § 3º do Art. 145 da CF/88, legitima a instituição de tributos com função extrafiscal…". A "(B)" troca o §4º ("atenuar efeitos regressivos") por "priorizar a tributação sobre a renda e o patrimônio em detrimento do consumo".
+> **Q2 (Arraial do Cabo, 2025) — como cobrou:** literalidade — "Além de simplicidade, transparência e justiça tributária, são eles:". A certa é "(C) cooperação e defesa do meio ambiente"; as erradas trocam por "capacidade contributiva", "anterioridade nonagesimal", "eficiência tributária" e "legalidade".
+> **Lastro:** Q93: PDF p. 8 · Q93 · Q121: PDF p. 15 · Q121 · Q59: PDF p. 31 · Q59 · Q2: PDF p. 3 · Q2
+> **Ponte:** [[ERRO DIREITO TRIBUTÁRIO#27/09]] guarda o seu erro na Q59 (marcou B; certa D).
+
+> [!tip]- Lupa de prova: Art. 145, §§3º e 4º: o princípio e o verbo
+> **O padrão:** a EC 132 (art. 145, §§3º e 4º) foi cobrada em três provas do IBAM absorvidas (Arraial Q2, São Vicente Q59 e Guarulhos Q93 e Q121), com distratores que trocam o princípio, o verbo do §4º ou outras regras da CF (Q93). (padrão de 3 provas da mesma banca)
+> **A armadilha:** Arraial Q2: "capacidade contributiva", "anterioridade nonagesimal", "eficiência tributária" e "legalidade" no lugar de "cooperação e defesa do meio ambiente"; São Vicente Q59 (B): "priorizar a tributação sobre a renda e o patrimônio em detrimento do consumo" no lugar de "atenuar efeitos regressivos"; Guarulhos Q121: "justiça fiscal" no lugar de "justiça tributária" (B e C).
+> **Como resolver:** o §3º lista simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente (a neutralidade é do IBS); o §4º manda atenuar efeitos regressivos, sem eleger renda e patrimônio.
+
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 5–6.*
+
 ### Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 4]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 6–7.*
+**A ideia em uma frase:** são três regras diferentes: a contribuição de iluminação pública passou a custear também o <mark style="background:#fff88f">monitoramento</mark> (149-A), IBS e CBS seguem as mesmas regras (149-B) e, na compra pública, o imposto fica com o ente que contratou (149-C).
 
 **Art. 149-A (iluminação pública):** Municípios e DF podem instituir contribuição para o custeio, a expansão e a melhoria do serviço de <mark style="background:#fff88f">iluminação pública</mark> **e de sistemas de monitoramento para segurança e preservação de logradouros públicos**, observado o art. 150, I e III. Parágrafo único: pode ser cobrada na fatura de energia elétrica.
 
@@ -621,23 +638,6 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 
 **Art. 149-B:** <mark class="prova" style="background:rgba(0,170,170,0.28)">IBS e CBS seguem as mesmas regras quanto a</mark> (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (II) imunidades; (III) regimes específicos, diferenciados ou favorecidos; (IV) não cumulatividade e creditamento.
 - Parágrafo único: observam as imunidades do <mark style="background:#fff88f">art. 150, VI</mark> (impostos); **não** se aplica a elas o <mark style="background:#fff88f">art. 195, § 7º</mark> (isenção de contribuição para a seguridade social das entidades beneficentes de assistência social).
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q25 (gab. B · preliminar) e FCC 2026 · SEFAZ-GO (Específicos) · Q49 (gab. B · preliminar) e FCC 2026 · SEFAZ-CE · Q8 (gab. E · preliminar)
-> **Trecho usado:** "Art. 149-B: IBS e CBS seguem as mesmas regras quanto a (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (II) imunidades; (III) regimes específicos, diferenciados ou favorecidos"
-> **Q25 (ISS Manaus, 2026) — como cobrou:** literalidade — a certa é "(B) IBS e a CBS"; as erradas põem ICMS e IPI no mesmo regime
-> **Q49 (SEFAZ-GO, 2026) — como cobrou:** rol/lista fechada — as mesmas regras do IBS e da CBS; a certa é "(B) fatos geradores, bases de cálculo, hipóteses de não incidência e imunidades"; as erradas acrescentam "prazo de pagamento e de parcelamento" (C), "fiscalização" (D) e "contencioso" (E), que o art. 149-B não lista
-> **Q8 (SEFAZ-CE, 2026) — como cobrou:** troca de termo — soma de cinco afirmativas (gab. E: II e III); a I cria exceção na imunidade para exportação, a IV põe a isenção das beneficentes (o parágrafo único afasta o art. 195, §7º) e a V acrescenta uma ressalva de depósito fechado
-> **Lastro:** Q25: PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q25]] · Q49: PDF p. 14 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q49]] · Q8: PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q8]]
-
-> [!tip]- Lupa de prova: Contribuições e Administração Pública
-> **O padrão:** a pergunta pede o rol exato de regras comuns e cada alternativa mistura itens do art. 149-B com itens de fora. (2 provas já absorvidas na mesma regra)
-> **A armadilha:** (C) "regras de prazo de pagamento e de parcelamento do tributo", (D) "procedimento de fiscalização", (E) "julgamento no contencioso tributário".
-> **Como resolver:** art. 149-B: fatos geradores, bases, não incidência e sujeitos passivos; imunidades; regimes específicos; não cumulatividade e creditamento. Nada de prazo, fiscalização ou contencioso.
-
-> [!tip]- Lupa de prova: CF 149-B: o "exceto" que a banca acrescenta
-> **O padrão:** cinco afirmativas sobre as regras comuns de IBS e CBS, com três acréscimos falsos. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (I) imunidades "exceto nos casos de exportação"; (IV) "forma de aplicação" da isenção das entidades beneficentes; (V) "exceto… depósito fechado ou armazém geral".
-> **Como resolver:** a nota lista os incisos do art. 149-B sem essas exceções, e o parágrafo único afasta o art. 195, §7º; desconfie de qualquer "exceto" que a nota não traz.
 
 **Art. 149-C:** <mark class="prova" style="background:rgba(0,170,170,0.28)">o produto de IBS e CBS sobre operações contratadas pela administração direta</mark>, autarquias e fundações públicas (inclusive importações) vai <mark style="background:#fff88f">integralmente ao ente contratante</mark>, mediante redução a zero das alíquotas devidas aos demais entes e equivalente elevação da alíquota do tributo devido ao contratante.
 - § 1º: as operações podem ter alíquotas reduzidas de modo uniforme, nos termos de LC.
@@ -656,14 +656,31 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 >
 > Antes da alteração promovida pela Reforma Tributária, o art. 149-A previa que Municípios e o Distrito Federal poderiam instituir contribuição, na forma das respectivas leis, para o custeio do serviço de iluminação pública. Portanto, fique atento a eventuais questões que tentem induzir a erro, indicando na alternativa a antiga disposição do art. 149-A da CF 1988.
 
+> [!quote]- Texto literal: Art. 149-B, parágrafo único (ATENÇÃO no resumo) (Resumo EC 132, p. 7)
+>
+> Parágrafo único. Os tributos de que trata o caput (IBS e CBS) observarão as imunidades previstas no art. 150, VI (relativa a impostos), não se aplicando a ambos os tributos o disposto no art. 195, §7º (regras de imunidade para contribuições). art. 195, §7º: São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q25 (gab. B · preliminar) e FCC 2026 · SEFAZ-GO (Específicos) · Q49 (gab. B · preliminar) e FCC 2026 · SEFAZ-CE · Q8 (gab. E · preliminar)
+> **Trecho usado:** "Art. 149-B: IBS e CBS seguem as mesmas regras quanto a (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (II) imunidades; (III) regimes específicos, diferenciados ou favorecidos"
+> **Q25 (ISS Manaus, 2026) — como cobrou:** literalidade — a certa é "(B) IBS e a CBS"; as erradas põem ICMS e IPI no mesmo regime
+> **Q49 (SEFAZ-GO, 2026) — como cobrou:** rol/lista fechada — as mesmas regras do IBS e da CBS; a certa é "(B) fatos geradores, bases de cálculo, hipóteses de não incidência e imunidades"; as erradas acrescentam "prazo de pagamento e de parcelamento" (C), "fiscalização" (D) e "contencioso" (E), que o art. 149-B não lista
+> **Q8 (SEFAZ-CE, 2026) — como cobrou:** troca de termo — soma de cinco afirmativas (gab. E: II e III); a I cria exceção na imunidade para exportação, a IV põe a isenção das beneficentes (o parágrafo único afasta o art. 195, §7º) e a V acrescenta uma ressalva de depósito fechado
+> **Lastro:** Q25: PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q25]] · Q49: PDF p. 14 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q49]] · Q8: PDF p. 4 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q8]]
+
+> [!tip]- Lupa de prova: Contribuições e Administração Pública
+> **O padrão:** a pergunta pede o rol exato de regras comuns e cada alternativa mistura itens do art. 149-B com itens de fora. (2 provas já absorvidas na mesma regra)
+> **A armadilha:** (C) "regras de prazo de pagamento e de parcelamento do tributo", (D) "procedimento de fiscalização", (E) "julgamento no contencioso tributário".
+> **Como resolver:** art. 149-B: fatos geradores, bases, não incidência e sujeitos passivos; imunidades; regimes específicos; não cumulatividade e creditamento. Nada de prazo, fiscalização ou contencioso.
+
+> [!tip]- Lupa de prova: CF 149-B: o "exceto" que a banca acrescenta
+> **O padrão:** cinco afirmativas sobre as regras comuns de IBS e CBS, com três acréscimos falsos. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (I) imunidades "exceto nos casos de exportação"; (IV) "forma de aplicação" da isenção das entidades beneficentes; (V) "exceto… depósito fechado ou armazém geral".
+> **Como resolver:** a nota lista os incisos do art. 149-B sem essas exceções, e o parágrafo único afasta o art. 195, §7º; desconfie de qualquer "exceto" que a nota não traz.
+
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q52 (gab. A · preliminar)
 > **Trecho usado:** "o produto de IBS e CBS sobre operações contratadas pela administração direta, autarquias e fundações públicas (inclusive importações) vai integralmente ao ente contratante, mediante redução…"
 > **Como cobrou:** conceito — destino do IBS e da CBS nas compras públicas; a certa é "(A) será integralmente destinado ao ente federativo contratante, mediante redução a zero das alíquotas dos tributos devidos aos demais entes e equivalente elevação da alíquota do tributo devido ao ente contratante"
 > **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q52]]
-
-> [!quote]- Texto literal: Art. 149-B, parágrafo único (ATENÇÃO no resumo) (Resumo EC 132, p. 7)
->
-> Parágrafo único. Os tributos de que trata o caput (IBS e CBS) observarão as imunidades previstas no art. 150, VI (relativa a impostos), não se aplicando a ambos os tributos o disposto no art. 195, §7º (regras de imunidade para contribuições). art. 195, §7º: São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q39 (Básicos)
 > **Q39 (Básicos, gab. E · oficial, definitivo)**
@@ -675,6 +692,8 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 > **Trecho usado:** "Art. 149-B: IBS e CBS seguem as mesmas regras quanto a (I) fatos geradores, bases de cálculo, não incidência e sujeitos passivos; (IV) não cumulatividade e creditamento"
 > **Como cobrou:** rol taxativo — a certa (C) reúne "fatos geradores, bases de cálculo, hipóteses de não incidência, sujeitos passivos e não cumulatividade"; as erradas acrescentam parcelamento/penalidades (A), prazos/transação (B), isenções/multas (D) e alíquotas/obrigações acessórias/julgamento (E), que não constam do art. 149-B.
 > **Lastro:** PDF pp. 77–79 · questão 4002463386 (prova ainda não absorvida no cofre).
+
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 6–7.*
 
 ### Imunidades (art. 150, VI, "b" e § 2º)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -697,15 +716,9 @@ Estados, DF e Municípios exercem, <mark style="background:#fff88f">de forma int
 ### Imposto Seletivo (art. 153, VIII e § 6º)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 8–9.*
+**A ideia em uma frase:** o Imposto Seletivo é um imposto <mark style="background:#fff88f">federal</mark> sobre o que faz mal à saúde ou ao meio ambiente, cobrado uma única vez sobre cada bem ou serviço.
 
 Art. 153, VIII: compete à União instituir imposto sobre <mark style="background:#fff88f">produção, extração, comercialização ou importação</mark> (PECI) <mark class="prova" style="background:rgba(0,170,170,0.28)">de bens e serviços prejudiciais à saúde ou ao meio ambiente</mark>, nos termos de LC.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q20 (gab. C · preliminar) e IBAM 2026 · Guarulhos · Q119 (gab. A · preliminar)
-> **Trecho usado:** "Art. 153, VIII: compete à União instituir imposto sobre produção, extração, comercialização ou importação (PECI) de bens e serviços prejudiciais à saúde ou ao meio ambiente"
-> **Q20 (SEFAZ-CE, 2026) — como cobrou:** conceito — a certa é "(C) atribuição de competência para se instituir um tributo novo, sobre produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente"; as erradas trocam a natureza do IBS e da CBS (A), o critério de repartição (B), os tributos extintos (D: IPI e IOF seguem) e a origem dos recursos do fundo regional (E)
-> **Q119 (Guarulhos, 2026) — como cobrou:** conceito — pede a finalidade do imposto seletivo; a certa é "(A) desestimular o consumo de bens e serviços prejudiciais à saúde e ao meio ambiente." As erradas trocam o destinatário e a função: "financiar exclusivamente os Municípios" (B), "financiar exclusivamente os Estados" (C), "substituir o imposto de renda sobre o ganho de capital" (D) e "onerar de forma mais robusta as grandes rendas" (E). A nota dá o objeto (bens e serviços prejudiciais) e a competência da União; a finalidade de desestimular o consumo é a leitura extrafiscal desse objeto.
-> **Lastro:** Q20: PDF p. 7 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q20]] · Q119: PDF p. 15 · Q119
 
 **§ 6º:**
 
@@ -718,7 +731,6 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 | V | <mark style="background:#fff88f">Pode ter o mesmo fato gerador e base de cálculo</mark> de outros tributos |
 | VI | Alíquotas fixadas em <mark style="background:#fff88f">lei ordinária</mark>, específicas (por unidade de medida) ou ad valorem |
 | VII | Na <mark style="background:#fff88f">extração</mark>, cobrado independentemente da destinação; alíquota máxima de <mark style="background:#fff88f">1%</mark> do valor de mercado do produto |
-
 
 > [!quote]- Texto literal: Art. 153, VIII e § 6º (EC 132/2023, art. 1º, PDF pp. 9-10)
 > "Art. 153. […]
@@ -744,10 +756,18 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 > [!example]- Cobrado em prova: FGV, Câmara dos Deputados 2023 (questão do PDF Const. 22, p. 24–25)
 > - V-F-V (gab. A): a reforma **simplifica** extinguindo tributos sem tirar a autonomia de Estados e Municípios (V); o foco é **consumo e renda juntos** (F: o foco é o **consumo**); cria um **imposto seletivo federal** sobre bens e serviços com externalidades negativas (V).
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q20 (gab. C · preliminar) e IBAM 2026 · Guarulhos · Q119 (gab. A · preliminar)
+> **Trecho usado:** "Art. 153, VIII: compete à União instituir imposto sobre produção, extração, comercialização ou importação (PECI) de bens e serviços prejudiciais à saúde ou ao meio ambiente"
+> **Q20 (SEFAZ-CE, 2026) — como cobrou:** conceito — a certa é "(C) atribuição de competência para se instituir um tributo novo, sobre produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente"; as erradas trocam a natureza do IBS e da CBS (A), o critério de repartição (B), os tributos extintos (D: IPI e IOF seguem) e a origem dos recursos do fundo regional (E)
+> **Q119 (Guarulhos, 2026) — como cobrou:** conceito — pede a finalidade do imposto seletivo; a certa é "(A) desestimular o consumo de bens e serviços prejudiciais à saúde e ao meio ambiente." As erradas trocam o destinatário e a função: "financiar exclusivamente os Municípios" (B), "financiar exclusivamente os Estados" (C), "substituir o imposto de renda sobre o ganho de capital" (D) e "onerar de forma mais robusta as grandes rendas" (E). A nota dá o objeto (bens e serviços prejudiciais) e a competência da União; a finalidade de desestimular o consumo é a leitura extrafiscal desse objeto.
+> **Lastro:** Q20: PDF p. 7 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q20]] · Q119: PDF p. 15 · Q119
+
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 8–9.*
+
 ### Impostos dos Estados e DF: ITCMD, energia e telecomunicações, IPVA (art. 155)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 9–11.*
+**A ideia em uma frase:** três assuntos dos impostos estaduais depois da EC 132: o <mark style="background:#fff88f">ITCMD</mark> (domicílio e progressividade), os impostos que podem incidir sobre energia, telecomunicações e combustíveis, e o alcance do IPVA.
 
 **ITCMD (§ 1º):**
 - I: bens imóveis e respectivos direitos → Estado da situação do bem, ou DF;
@@ -755,7 +775,8 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 
 ⚠️ Antes da EC 132 a regra era o Estado onde se processasse o <mark style="background:#fff88f">inventário ou arrolamento</mark>. Alternativa com a redação antiga é armadilha.
 
-- V: <mark style="background:#fff88f">não incide</mark> sobre doações destinadas, no âmbito do Poder Executivo da União, a projetos socioambientais ou destinados a mitigar os efeitos das mudanças climáticas **e** às instituições beneficentes de entidades religiosas e institutos científicos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições da LC.
+- V: <mark style="background:#fff88f">não incide</mark> sobre doações destinadas, no âmbito do Poder Executivo da União, a projetos socioambientais ou destinados a mitigar os efeitos das mudanças climáticas **e** às <mark>instituições federais de ensino</mark> (incluído pela EC 126/2022).
+- VII: <mark style="background:#fff88f">não incide</mark> sobre as transmissões e as doações para as **instituições sem fins lucrativos** com finalidade de relevância pública e social, inclusive as organizações assistenciais e beneficentes de entidades religiosas e institutos científicos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições da LC (incluído pela EC 132/2023).
 - VI: <mark style="background:#fff88f">será progressivo</mark> em razão do valor do quinhão, do legado ou da doação (art. 155, § 1º, VI, incluído pela EC 132/23). ⚠️ A progressividade do ITCMD tornou-se **obrigatória** após a Reforma Tributária (antes da EC 132/23 era apenas facultativa pelo STF no RE 562.045 / Tema 29) (Aula 00 - LC 227/26, pp. 10–11).
 - **Alíquota aplicável no tempo (Súmula 112/STF):** O imposto de transmissão causa mortis é devido pela alíquota vigente <mark style="background:#fff88f">ao tempo da abertura da sucessão (óbito)</mark>, e não da partilha ou homologação (Aula 00 - LC 227/26, pp. 12, 45).
 
@@ -770,17 +791,6 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 - I: alíquotas mínimas fixadas pelo <mark style="background:#fff88f">Senado Federal</mark>;
 - II: pode ter alíquotas <mark style="background:#fff88f">diferenciadas</mark> <mark class="prova" style="background:rgba(0,170,170,0.28)">em função do tipo, do valor, da utilização e do impacto ambiental</mark>;
 - III: incide sobre a propriedade de veículos automotores <mark style="background:#fff88f">terrestres, aquáticos e aéreos</mark>, **excetuados**: a) aeronaves agrícolas e de operador certificado para prestar serviços aéreos a terceiros; b) embarcações de PJ com outorga para transporte aquaviário **ou** de PF/PJ que pratique pesca industrial, artesanal, científica ou de subsistência; c) plataformas que se locomovem na água por meios próprios (inclusive as de exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva) e embarcações com essa mesma finalidade principal; d) tratores e máquinas agrícolas.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q13 (gab. E · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q57 (gab. B · preliminar)
-> **Trecho usado:** "II: pode ter alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto ambiental"
-> **Como cobrou:** rol/lista fechada — soma de cinco afirmativas (gab. E: I e V); a II diz "exceto aéreos", a III põe as alíquotas mínimas no Congresso (são do Senado) e a IV faz da diferenciação um dever ("deverá")
-> **Como cobrou:** conceito — a certa é «(B) esse imposto poderá ter alíquotas diferenciadas em função do impacto ambiental, mas não incidirá sobre plataformas … suscetíveis de se locomoverem na água, por meios próprios»; (D) põe a fixação das alíquotas máxima e mínima no Senado
-> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q13]] · PDF p. 15 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q57]]
-
-> [!tip]- Lupa de prova: IPVA na CF: três trocas clássicas
-> **O padrão:** cinco afirmativas sobre o §6º do art. 155, com três trocas no texto constitucional. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (II) "exceto aéreos"; (III) alíquotas mínimas "fixadas pelo Congresso Nacional"; (IV) "deverá ter alíquotas diferenciadas em função da capacidade contributiva".
-> **Como resolver:** no quadro do §6º: mínimas pelo Senado, diferenciação facultativa ("pode") por tipo, valor, utilização e impacto ambiental, e incidência sobre veículos terrestres, aquáticos e aéreos, menos as exceções.
 
 > [!quote]- Texto literal: Art. 155, § 1º, VI (CF/88, EC 132/23) e Súmula 112/STF (Aula 00 - LC 227/26, pp. 11-12)
 > Art. 155, § 1º O imposto previsto no inciso I:
@@ -799,6 +809,19 @@ Art. 153, VIII: compete à União instituir imposto sobre <mark style="backgroun
 >
 > §3º À exceção dos impostos ICMS, II, IE, e IBS, nenhum outro imposto poderá incidir sobre operações relativas a energia elétrica e serviços de telecomunicações e, à exceção destes e do previsto no art. 153, VIII (Imposto Seletivo), nenhum outro imposto poderá incidir sobre operações relativas a derivados de petróleo, combustíveis e minerais do País. - À exceção dos impostos ICMS, II, IE e IBS, nenhum outro imposto poderá incidir sobre operações relativas à energia elétrica e serviços de telecomunicações. - À exceção dos impostos ICMS, II, IE, IBS e Imposto Seletivo, nenhum outro imposto poderá incidir sobre operações relativas a derivados de petróleo, combustíveis e minerais do País.
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q13 (gab. E · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q57 (gab. B · preliminar)
+> **Trecho usado:** "II: pode ter alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto ambiental"
+> **Como cobrou:** rol/lista fechada — soma de cinco afirmativas (gab. E: I e V); a II diz "exceto aéreos", a III põe as alíquotas mínimas no Congresso (são do Senado) e a IV faz da diferenciação um dever ("deverá")
+> **Como cobrou:** conceito — a certa é «(B) esse imposto poderá ter alíquotas diferenciadas em função do impacto ambiental, mas não incidirá sobre plataformas … suscetíveis de se locomoverem na água, por meios próprios»; (D) põe a fixação das alíquotas máxima e mínima no Senado
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q13]] · PDF p. 15 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q57]]
+
+> [!tip]- Lupa de prova: IPVA na CF: três trocas clássicas
+> **O padrão:** cinco afirmativas sobre o §6º do art. 155, com três trocas no texto constitucional. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (II) "exceto aéreos"; (III) alíquotas mínimas "fixadas pelo Congresso Nacional"; (IV) "deverá ter alíquotas diferenciadas em função da capacidade contributiva".
+> **Como resolver:** no quadro do §6º: mínimas pelo Senado, diferenciação facultativa ("pode") por tipo, valor, utilização e impacto ambiental, e incidência sobre veículos terrestres, aquáticos e aéreos, menos as exceções.
+
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 9–11.*
+
 ### Impostos dos Municípios: IPTU (art. 156, § 1º)
 - [ ] status [dom:: 2] [peso:: 3]
 
@@ -816,7 +839,14 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 ### Repartição das receitas tributárias (arts. 158 a 162)
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 23–28.*
+**A ideia em uma frase:** repartir é <mark style="background:#fff88f">passar parte do que um ente arrecada a outro</mark>.
+
+| Artigo | O que trata |
+| --- | --- |
+| 158 | o que pertence aos Municípios |
+| 159 | o que a União entrega |
+| 159-A | o fundo de desenvolvimento regional (FNDR) |
+| 161 e 162 | cálculo das quotas e divulgação dos valores |
 
 **Art. 158 (pertencem aos Municípios):**
 
@@ -826,17 +856,6 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 | II | <mark style="background:#fff88f">50%</mark> do ITR dos imóveis neles situados (totalidade se optarem por fiscalizar e cobrar, art. 153, § 4º, III) |
 | III | <mark style="background:#fff88f">50%</mark> do IPVA dos veículos licenciados em seus territórios (aquáticos e aéreos: proprietários domiciliados neles) |
 | IV | <mark style="background:#fff88f">25%</mark> (a) do ICMS; (b) do IBS distribuído aos Estados |
-
-> [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q6 (gab. D · oficial)
-> **Trecho usado:** "IV | 25% (a) do ICMS; (b) do IBS distribuído aos Estados"
-> **Como cobrou:** rol — "pertencem aos Municípios as receitas de arrecadação de": a certa é "(D) 25% do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias" (ICMS). A "(A)" diz 25% do IPVA (é 50%); a "(B)", 50% do imposto seletivo; a "(C)", 35% do IBS.
-> **Lastro:** PDF p. 4 · Q6
-> **Ponte:** [[ERRO DIREITO CONSTITUCIONAL]] guarda o seu erro de 25/09 (Saquarema 2023) sobre o mesmo art. 158.
-
-> [!tip]- Lupa de prova: Art. 158: os percentuais trocados entre tributos
-> **O padrão:** cobra o percentual de cada tributo que cabe ao Município; o heading já foi cobrado em 2 provas (Bragança Q30, Arraial Q6). (padrão de 2 provas da mesma banca) A FCC 2026 SEFAZ-CE Q4 cobrou o §2º, III (5% por indicadores ambientais) com os percentuais dos outros critérios trocados nas erradas.
-> **A armadilha:** a "(A)" põe o percentual do ICMS (25%) no IPVA, que é 50%; a "(B)" e a "(C)" inventam 50% do imposto seletivo e 35% do IBS.
-> **Como resolver:** o quadro do art. 158 na nota: ITR 50%, IPVA 50% (veículos licenciados no território), ICMS 25% e IBS 25% do que é distribuído aos Estados.
 
 - § 1º, critérios do ICMS (IV, "a"): (I) <mark style="background:#fff88f">65%, no mínimo,</mark> pelo valor adicionado nas operações e prestações realizadas no território; (II) até <mark style="background:#fff88f">35%</mark> conforme lei estadual, obrigatoriamente com no mínimo <mark style="background:#fff88f">10 pontos percentuais</mark> por indicadores de melhoria nos resultados de aprendizagem e aumento da equidade, considerado o nível socioeconômico dos educandos.
 - § 2º, critérios do IBS (IV, "b") — IMPORTANTE no resumo:
@@ -848,45 +867,17 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 | III | <mark style="background:#fff88f">5%</mark> | indicadores de preservação ambiental, conforme lei estadual |
 | IV | <mark style="background:#fff88f">5%</mark> | montantes iguais para todos os Municípios do Estado |
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q4 (gab. D · preliminar)
-> **Trecho usado:** "III | 5% | indicadores de preservação ambiental, conforme lei estadual"
-> **Como cobrou:** rol/lista fechada — a certa é "(D) 5% com base em indicadores de preservação ambiental, de acordo com o que dispuser lei estadual"; as erradas trocam critério e percentual: 80% por área (A), 15% por frequência às aulas (B), 20% pelo PIB (C) e 10% em montantes iguais (E)
-> **Lastro:** PDF p. 3 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q4]]
-
 **Art. 159 (a União entrega):**
 - I: do produto de <mark style="background:#fff88f">IR, IPI e Imposto Seletivo</mark>, 50% assim: a) <mark style="background:#fff88f">21,5%</mark> ao FPE; b) <mark style="background:#fff88f">22,5%</mark> ao FPM; c) <mark style="background:#fff88f">3%</mark> a programas de financiamento do setor produtivo do Norte, Nordeste e Centro-Oeste (metade dos recursos da região ao semiárido do Nordeste); d) <mark style="background:#fff88f">1%</mark> ao FPM, entregue no primeiro decêndio de <mark style="background:#fff88f">dezembro</mark>; e) <mark style="background:#fff88f">1%</mark> ao FPM em <mark style="background:#fff88f">julho</mark>; f) <mark style="background:#fff88f">1%</mark> ao FPM em <mark style="background:#fff88f">setembro</mark>.
 - II (ATENÇÃO do resumo): do produto de IPI e Imposto Seletivo, <mark style="background:#fff88f">10% aos Estados e DF</mark>, <mark style="background:rgba(255,0,0,0.25)">proporcionalmente ao valor das exportações</mark> de produtos industrializados.
 - III: da CIDE-combustíveis (art. 177, § 4º), <mark style="background:#fff88f">29%</mark> aos Estados e DF.
 - § 1º: no cálculo do inciso I exclui-se a parcela do IR pertencente aos entes (arts. 157, I e 158, I). § 2º: nenhuma unidade recebe mais de <mark style="background:#fff88f">20%</mark> do montante do inciso II, e o excedente é redistribuído. § 3º: os Estados entregam <mark style="background:#fff88f">25%</mark> do inciso II aos Municípios. § 4º: <mark style="background:#fff88f">25%</mark> do montante do inciso III cabem aos Municípios.
 
-> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q30 (gab. A · oficial)
-> **Trecho usado:** "do produto de IR, IPI e Imposto Seletivo, 50% assim: a) 21,5% ao FPE; b) 22,5% ao FPM"
-> **Como cobrou:** troca de termo — pede a sentença incorreta; é a "(A)": o Imposto Seletivo seria de competência da União e sua arrecadação iria "aos cofres federais, sem qualquer participação dos municípios".
-> **Lastro:** Caderno tipo 3, p. 15 · Q30
-
-> [!tip]- Lupa de prova: Imposto Seletivo: federal, mas repartido
-> **O padrão:** pede a sentença incorreta e esconde o erro numa expressão absoluta: "sem qualquer participação". (padrão de 1 prova, não confirmado)
-> **A armadilha:** a competência do IS é da União (o que a "(A)" acerta), e isso puxa o candidato a aceitar o resto da frase.
-> **Como resolver:** competência e destino do produto são coisas separadas: a nota lista o Imposto Seletivo no produto que compõe FPE e FPM (art. 159, I) e no repasse de 10% aos Estados e ao DF (art. 159, II).
-
 <mark class="prova" style="background:rgba(0,170,170,0.28)">**Art. 159-A: Fundo Nacional de Desenvolvimento Regional (FNDR).** Objetivo</mark>: reduzir as desigualdades regionais e sociais (art. 3º, III), mediante entrega de recursos da União a Estados e DF para: estudos, projetos e obras de infraestrutura; fomento a atividades produtivas de elevado potencial de emprego e renda (inclusive subvenções); desenvolvimento científico e tecnológico e inovação.
 - § 1º vedada a retenção ou restrição ao recebimento; § 2º Estados e DF <mark style="background:#fff88f">priorizam</mark> projetos de sustentabilidade ambiental e redução de emissões de carbono; § 3º cabe a eles decidir a aplicação.
 - § 4º coeficientes individuais: <mark style="background:#fff88f">população 30%</mark> + <mark style="background:#fff88f">coeficiente do FPE (art. 159, I, "a") 70%</mark>. § 5º o <mark style="background:#fff88f">TCU</mark> regulamenta e calcula os coeficientes.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q54 (gab. A · preliminar)
-> **Trecho usado:** "Art. 159-A: Fundo Nacional de Desenvolvimento Regional (FNDR). Objetivo: reduzir as desigualdades regionais e sociais (art. 3º, III), mediante entrega de recursos da União a…"
-> **Como cobrou:** troca de termo — objetivos do FNDR; a certa é "(A) tem o objetivo de reduzir as desigualdades regionais e sociais, mediante a entrega de recursos da União aos Estados e ao Distrito Federal"; a (C) troca "emprego e renda" por "lucros e ganhos"
-> **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q54]]
-
-> [!tip]- Lupa de prova: Repartição das receitas tributárias
-> **O padrão:** a pergunta descreve o fundo e as alternativas inventam objetivos ou beneficiários. (3 provas já absorvidas no mesmo heading)
-> **A armadilha:** (C) "fomento das atividades produtivas, com elevado potencial de geração de lucros e ganhos"; (E) "financiar, diretamente, investidores e empresários".
-> **Como resolver:** FNDR: recursos da União a Estados e DF para estudos e obras de infraestrutura, fomento a atividades com potencial de emprego e renda e desenvolvimento científico e tecnológico; sem financiar investidores.
-
 **Arts. 161 e 162:** LC (I) define <mark style="background:#fff88f">valor adicionado</mark> para o art. 158, § 1º, I; (II) fixa normas sobre a entrega dos recursos do art. 159; (III) dispõe sobre o acompanhamento, pelos beneficiários, do cálculo das quotas e da liberação das participações. O TCU calcula as quotas dos fundos de participação. Art. 162: os entes divulgam, até o último dia do mês seguinte ao da arrecadação, os tributos arrecadados, recursos recebidos, valores de origem tributária entregues e a entregar e a expressão numérica dos critérios de rateio (dados da União discriminados por Estado e Município; os dos Estados, por Município).
-
-> [!warning]- Pendência: figura da repartição
-> A página 26 do resumo ("ESQUEMA 1") é uma imagem e não foi extraída. Ler o esquema direto no PDF e, se agregar, incluí-lo aqui.
 
 > [!quote]- Texto literal: Art. 158, § 2º (IMPORTANTE no resumo) (Resumo EC 132, p. 24)
 >
@@ -910,22 +901,57 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > **Como cobrou:** prazo/número — a certa diz: "5%, 80%, 5%, 10%"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q11]]
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q4 (gab. D · preliminar)
+> **Trecho usado:** "III | 5% | indicadores de preservação ambiental, conforme lei estadual"
+> **Como cobrou:** rol/lista fechada — a certa é "(D) 5% com base em indicadores de preservação ambiental, de acordo com o que dispuser lei estadual"; as erradas trocam critério e percentual: 80% por área (A), 15% por frequência às aulas (B), 20% pelo PIB (C) e 10% em montantes iguais (E)
+> **Lastro:** PDF p. 3 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q4]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q54 (gab. A · preliminar)
+> **Trecho usado:** "Art. 159-A: Fundo Nacional de Desenvolvimento Regional (FNDR). Objetivo: reduzir as desigualdades regionais e sociais (art. 3º, III), mediante entrega de recursos da União a…"
+> **Como cobrou:** troca de termo — objetivos do FNDR; a certa é "(A) tem o objetivo de reduzir as desigualdades regionais e sociais, mediante a entrega de recursos da União aos Estados e ao Distrito Federal"; a (C) troca "emprego e renda" por "lucros e ganhos"
+> **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q54]]
+
+> [!tip]- Lupa de prova: Repartição das receitas tributárias
+> **O padrão:** a pergunta descreve o fundo e as alternativas inventam objetivos ou beneficiários. (3 provas já absorvidas no mesmo heading)
+> **A armadilha:** (C) "fomento das atividades produtivas, com elevado potencial de geração de lucros e ganhos"; (E) "financiar, diretamente, investidores e empresários".
+> **Como resolver:** FNDR: recursos da União a Estados e DF para estudos e obras de infraestrutura, fomento a atividades com potencial de emprego e renda e desenvolvimento científico e tecnológico; sem financiar investidores.
+
+> [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q6 (gab. D · oficial)
+> **Trecho usado:** "IV | 25% (a) do ICMS; (b) do IBS distribuído aos Estados"
+> **Como cobrou:** rol — "pertencem aos Municípios as receitas de arrecadação de": a certa é "(D) 25% do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias" (ICMS). A "(A)" diz 25% do IPVA (é 50%); a "(B)", 50% do imposto seletivo; a "(C)", 35% do IBS.
+> **Lastro:** PDF p. 4 · Q6
+> **Ponte:** [[ERRO DIREITO CONSTITUCIONAL]] guarda o seu erro de 25/09 (Saquarema 2023) sobre o mesmo art. 158.
+
+> [!tip]- Lupa de prova: Art. 158: os percentuais trocados entre tributos
+> **O padrão:** cobra o percentual de cada tributo que cabe ao Município; o heading já foi cobrado em 2 provas (Bragança Q30, Arraial Q6). (padrão de 2 provas da mesma banca) A FCC 2026 SEFAZ-CE Q4 cobrou o §2º, III (5% por indicadores ambientais) com os percentuais dos outros critérios trocados nas erradas.
+> **A armadilha:** a "(A)" põe o percentual do ICMS (25%) no IPVA, que é 50%; a "(B)" e a "(C)" inventam 50% do imposto seletivo e 35% do IBS.
+> **Como resolver:** o quadro do art. 158 na nota: ITR 50%, IPVA 50% (veículos licenciados no território), ICMS 25% e IBS 25% do que é distribuído aos Estados.
+
+> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q30 (gab. A · oficial)
+> **Trecho usado:** "do produto de IR, IPI e Imposto Seletivo, 50% assim: a) 21,5% ao FPE; b) 22,5% ao FPM"
+> **Como cobrou:** troca de termo — pede a sentença incorreta; é a "(A)": o Imposto Seletivo seria de competência da União e sua arrecadação iria "aos cofres federais, sem qualquer participação dos municípios".
+> **Lastro:** Caderno tipo 3, p. 15 · Q30
+
+> [!tip]- Lupa de prova: Imposto Seletivo: federal, mas repartido
+> **O padrão:** pede a sentença incorreta e esconde o erro numa expressão absoluta: "sem qualquer participação". (padrão de 1 prova, não confirmado)
+> **A armadilha:** a competência do IS é da União (o que a "(A)" acerta), e isso puxa o candidato a aceitar o resto da frase.
+> **Como resolver:** competência e destino do produto são coisas separadas: a nota lista o Imposto Seletivo no produto que compõe FPE e FPM (art. 159, I) e no repasse de 10% aos Estados e ao DF (art. 159, II).
+
+> [!warning]- Pendência: figura da repartição
+> A página 26 do resumo ("ESQUEMA 1") é uma imagem e não foi extraída. Ler o esquema direto no PDF e, se agregar, incluí-lo aqui.
+
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 23–28.*
+
 ### CBS (art. 195, V e §§ 15 a 18)
 - [ ] status [dom:: 1] [peso:: 3]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 28.*
+**A ideia em uma frase:** a CBS é a <mark style="background:#fff88f">irmã federal do IBS</mark>: segue quase todas as regras dele, menos as que dependem de Estado, Município ou Comitê Gestor.
 
 - Art. 195, V: contribuição social <mark style="background:#fff88f">sobre bens e serviços</mark>, nos termos de LC (CBS).
 - § 15: a alíquota da CBS pode ser fixada em <mark style="background:#fff88f">lei ordinária</mark>.
 - § 16: aplica-se à CBS o art. 156-A, § 1º, I a VI, VIII, X a XIII; § 3º; § 5º, II a VI e IX; e §§ 6º a 11 e 13.
 - § 17: a CBS <mark style="background:#fff88f">não integra</mark> sua própria base de cálculo nem a dos tributos dos arts. 153, VIII, 156-A e 195, I, "b" e IV, nem a do PIS (art. 239).
 - § 18: lei estabelece as hipóteses de <mark style="background:#fff88f">devolução da CBS a pessoas físicas</mark>, com limites e beneficiários, para reduzir desigualdades de renda.
-
-> [!quote]- Texto literal: Art. 195, V (IMPORTANTE no resumo) (Resumo EC 132, p. 28)
->
-> V – Sobre bens e serviços, nos termos de lei complementar (CBS).
-
-
 
 **O que NÃO se aplica à CBS** (a CBS segue as regras do IBS, mas estas seis ficam de fora — é onde a banca troca):
 
@@ -939,6 +965,10 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 | Processo administrativo fiscal do IBS (§ 5º, VII) | a CBS é da União, com <mark style="background:#fff88f">PAF próprio</mark> |
 
 ⚠️ **Cashback — instrumento diferente:** o cashback do IBS sai por <mark style="background:#fff88f">lei complementar</mark> (art. 156-A, § 5º, VIII); o da CBS, por <mark style="background:#fff88f">lei ordinária</mark> (art. 195, § 18). *(Resumo EC 132, pp. 44–46)*
+
+> [!quote]- Texto literal: Art. 195, V (IMPORTANTE no resumo) (Resumo EC 132, p. 28)
+>
+> V – Sobre bens e serviços, nos termos de lei complementar (CBS).
 
 > [!quote]- Texto literal: Art. 195, §§ 15 a 19 (EC 132/2023) (Resumo EC 132, p. 4)
 >
@@ -962,13 +992,15 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 > **O passo a passo:** IBS → art. 156-A, § 5º, VIII (lei complementar); CBS → art. 195, § 18 (lei ordinária).
 > **O erro clássico:** a banca troca o instrumento — "cashback da CBS por lei complementar" (errado) ou "cashback do IBS por lei ordinária" (errado).
 
-> [!warning]- Pendência: divergência interna do resumo (pp. 4 × 44)
-> A p. 44 do PDF traz redações diferentes da teoria (p. 4) e da nota: (1) o § 16 inclui o inciso "VIII" do § 5º ("II a VI, VIII e IX"); (2) o § 17 acrescenta "155, II" e "156, III" ao rol de tributos. A p. 4 e a nota trazem, respectivamente, "II a VI e IX" e "153, VIII, 156-A e 195, I, 'b', e IV". Não corrigi a nota — conferir a redação da CF/EC 132 antes de decidir.
-
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS]] — o inciso VII (somatório), o § 2º (DF) e o § 4º (Comitê Gestor) de onde saem as diferenças.
 > - [[P2 - Reforma Tributária#Art. 156-A, § 5º: reservas de lei complementar]] — o inciso VIII (cashback do IBS) e o inciso VII (PAF do IBS).
 > - [[P2 - Reforma Tributária#EC art. 3º: CF arts. 37, §§ 17 e 18, 195, §§ 9º e 19, e 239]] — o § 19 e a redação 2027 do § 17 moram lá.
+
+> [!warning]- Pendência: divergência interna do resumo (pp. 4 × 44)
+> A p. 44 do PDF traz redações diferentes da teoria (p. 4) e da nota: (1) o § 16 inclui o inciso "VIII" do § 5º ("II a VI, VIII e IX"); (2) o § 17 acrescenta "155, II" e "156, III" ao rol de tributos. A p. 4 e a nota trazem, respectivamente, "II a VI e IX" e "153, VIII, 156-A e 195, I, 'b', e IV". Não corrigi a nota — conferir a redação da CF/EC 132 antes de decidir.
+
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 28.*
 
 ### Arts. 43 (§ 4º), 50 e 105, I, j (CF, EC 132)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1093,8 +1125,7 @@ O inciso VIII do § 1º do art. 225 manda <mark style="background:#fff88f">mante
 ## Disposições Preliminares. IBS/CBS sobre Operações I
 - [ ] status [dom:: 0] [peso:: 2]
 
-> [!info] Fonte e data do texto
-> **Lastro:** Prof. Eduardo da Rocha, *LTC – Reforma Tributária para Receita Federal*, aula 2 (Estratégia, PDF de 105 págs.: `inbox/RFB/LTC-Reforma-Consumo/2. IBS e CBS - LC 214-25 - Atualizad.pdf`), p. 3–13 ("PDF 2"). Os arts. 4º a 10 do mesmo PDF já estão no Bloco 2, com as mudanças da LC 227. **Texto literal:** LC 214/2025, arts. 1º a 3º, Planalto (já com a LC 227/2026), baixado em 05/12/2026. Ficha: [[04 - IBS e CBS - Incidência, Fato Gerador, Local, Base, Alíquotas e Sujeição Passiva (LC 214-25)]].
+**A ideia em uma frase:** a LC 214 cria o IBS e a CBS e define as palavras que o resto da lei usa; a que mais importa é <mark style="background:#fff88f">fornecimento</mark>, que inclui a simples disponibilização.
 
 - **Instituição** (art. 1º): a LC 214 <mark>institui</mark> o **IBS**, de competência **compartilhada** entre Estados, Municípios e DF (CF, art. 156-A), e a **CBS**, de competência da **União** (CF, art. 195, V). A CF só outorga a competência; o ADCT (art. 124, parágrafo único, segundo o PDF) exigiu **lei complementar única**, e o art. 149-B da CF dá aos dois a mesma regra-matriz, salvo alíquotas (PDF 2, p. 5–6).
 - **Neutralidade** (art. 2º): o IBS e a CBS devem <mark>evitar distorcer as decisões de consumo e de organização da atividade econômica</mark>, observadas as exceções da CF e da LC (PDF 2, p. 6–7).
@@ -1112,6 +1143,21 @@ O inciso VIII do § 1º do art. 225 manda <mark style="background:#fff88f">mante
 
 - ⚠️ **Disponibilização já é fornecimento:** a academia paga e nunca usada foi fornecida (PDF 2, p. 8).
 - ⚠️ **Fornecedor não é sinônimo de contribuinte:** o conceito de fornecedor não exige habitualidade; o art. 26 tira condomínio edilício, consórcio e SCP do rol de contribuintes, salvo importação ou opção (PDF 2, p. 8–9).
+
+**Regra-matriz de incidência (RMIT) e onde cada critério está nesta nota (PDF 2, p. 12–13)**
+
+| Critério | Pergunta | No IBS e na CBS | Heading |
+| --- | --- | --- | --- |
+| material | o quê? | operação onerosa com bem ou serviço | [[P2 - Reforma Tributária#Hipóteses de incidência: operação onerosa (art. 4º)]] |
+| espacial | onde? | local da operação | [[P2 - Reforma Tributária#Local da operação (art. 11)]] |
+| temporal | quando? | momento do fornecimento | [[P2 - Reforma Tributária#Momento de ocorrência do fato gerador (art. 10)]] |
+| pessoal | quem? | ativo: União (CBS), Estados, DF e Municípios (IBS); passivo: em regra o fornecedor | [[P2 - Reforma Tributária#Sujeição passiva: contribuintes e plataformas digitais (arts. 21 a 23)]] |
+| quantitativo | quanto? | base (valor da operação) × alíquota | [[P2 - Reforma Tributária#Base de cálculo: complementos (arts. 12 e 13)]] e [[P2 - Reforma Tributária#Alíquotas padrão (arts. 14 a 17)]] |
+
+> [!tip]- Lupa: adquirente × destinatário
+> **A ideia em uma frase:** quem paga é o adquirente, quem recebe é o destinatário, e o IBS segue, em regra, o **destinatário**; na CBS a distinção quase não importa, porque ela é toda da União (PDF 2, p. 10).
+> **Passo a passo (exemplos do PDF, p. 10–11), fornecedor em São Paulo:** (1) Dimulé, de Curitiba, compra um notebook e manda entregar à mãe em Niterói → adquirente Dimulé, destinatária a mãe, IBS para **Niterói e RJ**. (2) Dimulé compra outro para si → adquirente e destinatário Dimulé, IBS para **Curitiba e PR**. (3) A irmã reserva o notebook e Dimulé só faz o PIX → adquirente e destinatária a **irmã** (quem é obrigado a pagar, não quem transfere o dinheiro), IBS para Curitiba e PR.
+> **O erro clássico:** chamar de adquirente quem fez o pagamento por outro, ou mandar o IBS para o domicílio de quem paga.
 
 > [!quote]- Texto literal: LC 214/2025, arts. 1º a 3º (Planalto, baixado em 05/12/2026; § 3º do art. 3º incluído pela LC 227/2026)
 > Art. 1º Ficam instituídos:
@@ -1154,27 +1200,14 @@ O inciso VIII do § 1º do art. 225 manda <mark style="background:#fff88f">mante
 >
 > § 3º Incluem-se nas operações de que trata a alínea “a” do inciso I do caput deste artigo a locação, o arrendamento e a cessão temporária do bem.
 
-> [!tip]- Lupa: adquirente × destinatário
-> **A ideia em uma frase:** quem paga é o adquirente, quem recebe é o destinatário, e o IBS segue, em regra, o **destinatário**; na CBS a distinção quase não importa, porque ela é toda da União (PDF 2, p. 10).
-> **Passo a passo (exemplos do PDF, p. 10–11), fornecedor em São Paulo:** (1) Dimulé, de Curitiba, compra um notebook e manda entregar à mãe em Niterói → adquirente Dimulé, destinatária a mãe, IBS para **Niterói e RJ**. (2) Dimulé compra outro para si → adquirente e destinatário Dimulé, IBS para **Curitiba e PR**. (3) A irmã reserva o notebook e Dimulé só faz o PIX → adquirente e destinatária a **irmã** (quem é obrigado a pagar, não quem transfere o dinheiro), IBS para Curitiba e PR.
-> **O erro clássico:** chamar de adquirente quem fez o pagamento por outro, ou mandar o IBS para o domicílio de quem paga.
-
-**Regra-matriz de incidência (RMIT) e onde cada critério está nesta nota (PDF 2, p. 12–13)**
-
-| Critério | Pergunta | No IBS e na CBS | Heading |
-| --- | --- | --- | --- |
-| material | o quê? | operação onerosa com bem ou serviço | [[P2 - Reforma Tributária#Hipóteses de incidência: operação onerosa (art. 4º)]] |
-| espacial | onde? | local da operação | [[P2 - Reforma Tributária#Local da operação (art. 11)]] |
-| temporal | quando? | momento do fornecimento | [[P2 - Reforma Tributária#Momento de ocorrência do fato gerador (art. 10)]] |
-| pessoal | quem? | ativo: União (CBS), Estados, DF e Municípios (IBS); passivo: em regra o fornecedor | [[P2 - Reforma Tributária#Sujeição passiva: contribuintes e plataformas digitais (arts. 21 a 23)]] |
-| quantitativo | quanto? | base (valor da operação) × alíquota | [[P2 - Reforma Tributária#Base de cálculo: complementos (arts. 12 e 13)]] e [[P2 - Reforma Tributária#Alíquotas padrão (arts. 14 a 17)]] |
-
 > [!info]- Ponte
 > - Competências do IBS e da CBS (heading logo abaixo) — o quadro compartilhada × exclusiva que o art. 1º repete.
 > - [[P2 - Reforma Tributária#Art. 156-A: princípios e características do IBS]] — a neutralidade na CF (§ 1º) e a pegadinha de pô-la no rol do art. 145, § 3º.
 > - [[P2 - Reforma Tributária#Local da operação (art. 11)]] — onde o destinatário decide o ente do IBS.
 > - [[P2 - Reforma Tributária#Não contribuintes (art. 26)]] — condomínio, consórcio e SCP: fornecedores que não são contribuintes.
 
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Eduardo da Rocha, *LTC – Reforma Tributária para Receita Federal*, aula 2 (Estratégia, PDF de 105 págs.: `inbox/RFB/LTC-Reforma-Consumo/2. IBS e CBS - LC 214-25 - Atualizad.pdf`), p. 3–13 ("PDF 2"). Os arts. 4º a 10 do mesmo PDF já estão no Bloco 2, com as mudanças da LC 227. **Texto literal:** LC 214/2025, arts. 1º a 3º, Planalto (já com a LC 227/2026), baixado em 05/12/2026. Ficha: [[04 - IBS e CBS - Incidência, Fato Gerador, Local, Base, Alíquotas e Sujeição Passiva (LC 214-25)]].
 
 ## Competências do IBS e da CBS (**GURUJA**)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1189,6 +1222,14 @@ CF/88, art. 156-A e art. 195; LC nº 214/25, art. 1º.
 ## Comitê Gestor do IBS: distribuição do produto da arrecadação (**GURUJA**)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
+**A ideia em uma frase:** antes de repartir o IBS, o Comitê Gestor <mark style="background:#fff88f">separa o que vai devolver</mark> (créditos das empresas e cashback); só o que sobra vai para o ente de destino.
+
+**Distribuição do produto da arrecadação (art. 156-A, § 4º, CF)** — o Comitê Gestor do IBS:
+> I - reterá montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos contribuintes e não ressarcidos ao final de cada período de apuração e aos valores decorrentes do cumprimento do § 5º, VIII (cashback);
+> II - distribuirá o produto da arrecadação do imposto, deduzida a retenção do inciso I, ao ente federativo de destino das operações que não tenham gerado creditamento.
+
+Mecânica da distribuição: (+) total arrecadado de IBS no período (-) reserva para saldo credor/ressarcimento das empresas (-) reserva para cashback da população (=) saldo distribuído a Estados e Municípios.
+
 **Papel da lei complementar (LC nº 214/2025)** — para o IBS, cabe à LC dispor sobre:
 1. distribuição do produto da arrecadação: forma de cálculo, tratamento de operações com imposto não recolhido, distribuição em regimes favorecidos/específicos/diferenciados;
 2. processo administrativo fiscal;
@@ -1196,28 +1237,21 @@ CF/88, art. 156-A e art. 195; LC nº 214/25, art. 1º.
 
 Uma única lei complementar institui IBS e CBS — LC nº 214/2025, promulgada em 16/01/2025.
 
-**Distribuição do produto da arrecadação (art. 156-A, § 4º, CF)** — o Comitê Gestor do IBS:
-> I - reterá montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos contribuintes e não ressarcidos ao final de cada período de apuração e aos valores decorrentes do cumprimento do § 5º, VIII (cashback);
-> II - distribuirá o produto da arrecadação do imposto, deduzida a retenção do inciso I, ao ente federativo de destino das operações que não tenham gerado creditamento.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q53 (gab. B · preliminar)
-> **Trecho usado:** "I - reterá montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos contribuintes e não ressarcidos ao final de cada período de…"
-> **Como cobrou:** conceito — o Comitê Gestor ao distribuir o IBS; a certa é "(B) reterá montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos contribuintes e não ressarcidos ao final de cada período de apuração, e o equivalente aos valores decorrentes das hipóteses de devolução do imposto a pessoas físicas"; a (C) e a (E) vedam qualquer retenção
-> **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q53]]
-
-Mecânica da distribuição: (+) total arrecadado de IBS no período (-) reserva para saldo credor/ressarcimento das empresas (-) reserva para cashback da população (=) saldo distribuído a Estados e Municípios.
-
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q21 (Específicos)
 > **Q21 (Específicos, gab. C · oficial, definitivo)**
 > **Trecho usado:** "I - reterá montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos contribuintes e não ressarcidos ao final de cada período de"
 > **Como cobrou:** conceito — a certa diz: "reterá, antes de fazer a distribuição do produto da arrecadação do IBS, o montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q21]]
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q53 (gab. B · preliminar)
+> **Trecho usado:** "I - reterá montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos contribuintes e não ressarcidos ao final de cada período de…"
+> **Como cobrou:** conceito — o Comitê Gestor ao distribuir o IBS; a certa é "(B) reterá montante equivalente ao saldo acumulado de créditos do imposto não compensados pelos contribuintes e não ressarcidos ao final de cada período de apuração, e o equivalente aos valores decorrentes das hipóteses de devolução do imposto a pessoas físicas"; a (C) e a (E) vedam qualquer retenção
+> **Lastro:** PDF p. 15 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q53]]
+
 ## Neutralidade e definições (LC 214, arts. 2º e 3º)
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
-> [!info]- Sinalização do PDF
-> No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
+**A ideia em uma frase:** a lei dá nome a cada papel: o fornecedor entrega, o <mark style="background:#fff88f">adquirente paga e o destinatário recebe</mark>, e os dois últimos podem ou não ser a mesma pessoa.
 
 - <mark>Princípio da neutralidade</mark> (art. 2º, IMPORTANTE): IBS e CBS devem evitar distorcer as decisões de consumo e de organização da atividade econômica, observadas as exceções da CF e da LC. *(Resumo LC 214 Tít. I, p. 7)*
 - **Operações com bens:** todas as que envolvam bens móveis ou imóveis, materiais ou imateriais, inclusive direitos. **Serviços:** todas as demais (art. 3º, I). *(Resumo LC 214 Tít. I, p. 7)*
@@ -1235,8 +1269,28 @@ Mecânica da distribuição: (+) total arrecadado de IBS no período (-) reserva
 > **Como cobrou:** literalidade — a certa é «(B) são consideradas operações com bens: todas e quaisquer que envolvam bens móveis ou imóveis, materiais ou imateriais, inclusive direitos»; (D) põe bens imateriais e direitos em serviços
 > **Lastro:** PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q35]]
 
+> [!info]- Sinalização do PDF
+> No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
 
 # BLOCO 2.  LC 214: Regra-Matriz de Incidência Tributária (RMIT) (IBS/CBS sobre Operações II)
+
+**A ideia em uma frase:** este bloco segue a ordem da regra-matriz: <mark style="background:#fff88f">o que é tributado</mark>, onde, sobre quanto e quem responde.
+
+| Pergunta | Onde está no bloco |
+| --- | --- |
+| Incide ou não? | arts. 5º e 6º, com a regra das doações |
+| Onde? | art. 11, § 3º |
+| Sobre quanto? | arts. 12 e 13 |
+| Quem responde? | art. 22 (plataformas digitais) |
+
+		Art. 5º O IBS e a CBS também **incidem** sobre as seguintes operações:
+(...)
+II - **fornecimento** de brindes e **bonificações;**
+(...)
+§ 1º O disposto no inciso II do caput deste artigo:
+**I -** não se aplica à**s bonificações que constem do respectivo documento fiscal e que não dependam de evento posterior**; e
+**II - aplica-se ao bem dado em bonificação sujeito a alíquota específica por unidade de medida, inclusive na hipótese do inciso I deste parágrafo.**
+
 	Então, quanto às doações sem contraprestação em benefício do doador:
 - **Regra geral:** **Não incide IBS e CBS**
 	**Ressalva:** Caso a <font color="#ff0000">doação</font> 
@@ -1246,24 +1300,6 @@ Mecânica da distribuição: (+) total arrecadado de IBS no período (-) reserva
 	Será **tributada** com basenNo **valor de mercado** do bem ou serviço doado;
 	**OU**
 	**Por opção do contribuinte**, **os créditos serão anulados**
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q36 (gab. B · preliminar)
-> **Trecho usado:** "Então, quanto às doações sem contraprestação em benefício do doador:"
-> **Como cobrou:** literalidade — a certa é "(B) na doação com contraprestação em benefício do doador"
-> **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q36]]
-
-> [!tip]- Lupa de prova: doação só entra com contraprestação
-> **O padrão:** o art. 5º da LC 214 (fornecimentos não onerosos que entram) voltou em mais de uma prova
-> **A armadilha:** (E) "na renúncia pura e simples à herança, em favor do monte"
-> **Como resolver:** a doação sem contraprestação está fora; com contraprestação em benefício do doador, incide (art. 5º)
-
-		Art. 5º O IBS e a CBS também **incidem** sobre as seguintes operações:
-(...)
-II - **fornecimento** de brindes e **bonificações;**
-(...)
-§ 1º O disposto no inciso II do caput deste artigo:
-**I -** não se aplica à**s bonificações que constem do respectivo documento fiscal e que não dependam de evento posterior**; e
-**II - aplica-se ao bem dado em bonificação sujeito a alíquota específica por unidade de medida, inclusive na hipótese do inciso I deste parágrafo.**
 
 	Art. 6º, LC 214/25
 **Não incidência** ocorre quando determinado fato encontra-se fora do campo de incidência do tributo. Difere da imunidade (limitação constitucional) e da isenção (dispensa legal).
@@ -1279,16 +1315,6 @@ O IBS e a CBS **não incidem** sobre:
 - Transferências de **recursos públicos e demais bens públicos** para organizações da sociedade civil sem fins lucrativos
 - **Destinação de recursos por sociedade cooperativa** para os fundos previstos em lei e reversão dos recursos dessas reservas
 - **Repasses da cooperativa para os seus associados** e **distribuição em dinheiro das sobras** apuradas em demonstração de resultado
-
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q24 (gab. B · preliminar)
-> **Trecho usado:** "Transferências de bens entre estabelecimentos do mesmo contribuinte"
-> **Como cobrou:** rol — soma de sentenças sobre o art. 6º: I (serviços de PF por relação de emprego ou como administradores) e IV (transferência entre estabelecimentos; fusão, cisão e incorporação) são verdadeiras; a II erra ao dizer que a doação sem contraprestação não incide "mesmo que" os bens tenham dado crédito ao doador; a III erra em "sempre isentos". A certa é "(B) As afirmações I e IV são verdadeiras e a afirmação III é falsa".
-> **Lastro:** PDF p. 12 · Q24
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q36 (gab. C · preliminar)
-> **Trecho usado:** "Fornecimento de serviços por pessoas físicas em decorrência de relação de emprego ou de sua atuação como administradores"
-> **Como cobrou:** rol — a certa é «(C) sobre o fornecimento de serviços, realizado por pessoa física, em decorrência de sua atuação como administrador ou membro de conselhos de administração e fiscal»; (B), (D) e (E) tratam como não incidência o que é operação onerosa
-> **Lastro:** PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q36]]
 
 		Art. 11. Considera-se local da operação com:
 (...)
@@ -1325,11 +1351,30 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 **c) definição dos termos e condições; ou**
 **d) entrega.**  #flashcard 
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q36 (gab. C · preliminar)
+> **Trecho usado:** "Fornecimento de serviços por pessoas físicas em decorrência de relação de emprego ou de sua atuação como administradores"
+> **Como cobrou:** rol — a certa é «(C) sobre o fornecimento de serviços, realizado por pessoa física, em decorrência de sua atuação como administrador ou membro de conselhos de administração e fiscal»; (B), (D) e (E) tratam como não incidência o que é operação onerosa
+> **Lastro:** PDF p. 10 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q36]]
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q36 (gab. B · preliminar)
+> **Trecho usado:** "Então, quanto às doações sem contraprestação em benefício do doador:"
+> **Como cobrou:** literalidade — a certa é "(B) na doação com contraprestação em benefício do doador"
+> **Lastro:** PDF p. 12 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q36]]
+
+> [!tip]- Lupa de prova: doação só entra com contraprestação
+> **O padrão:** o art. 5º da LC 214 (fornecimentos não onerosos que entram) voltou em mais de uma prova
+> **A armadilha:** (E) "na renúncia pura e simples à herança, em favor do monte"
+> **Como resolver:** a doação sem contraprestação está fora; com contraprestação em benefício do doador, incide (art. 5º)
+
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q24 (gab. B · preliminar)
+> **Trecho usado:** "Transferências de bens entre estabelecimentos do mesmo contribuinte"
+> **Como cobrou:** rol — soma de sentenças sobre o art. 6º: I (serviços de PF por relação de emprego ou como administradores) e IV (transferência entre estabelecimentos; fusão, cisão e incorporação) são verdadeiras; a II erra ao dizer que a doação sem contraprestação não incide "mesmo que" os bens tenham dado crédito ao doador; a III erra em "sempre isentos". A certa é "(B) As afirmações I e IV são verdadeiras e a afirmação III é falsa".
+> **Lastro:** PDF p. 12 · Q24
+
 ## Hipóteses de incidência: operação onerosa (art. 4º)
 - [ ] status [dom:: 2] [peso:: 3]
 
-> [!info]- Sinalização do PDF
-> No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
+**A ideia em uma frase:** a regra é tributar a <mark style="background:#fff88f">operação onerosa</mark>, com qualquer nome ou forma jurídica; a não onerosa só entra quando a LC diz.
 
 - **Regra:** IBS e CBS incidem sobre <mark>operações onerosas</mark> com bens ou com serviços. As não onerosas só são tributadas nas hipóteses expressamente previstas na LC (§1º). *(Resumo LC 214 Tít. I, p. 8)*
 - **Operação onerosa** (§2º): qualquer fornecimento <mark>com contraprestação</mark>, inclusive compra e venda, troca ou permuta, dação em pagamento e demais alienações; locação; licenciamento, concessão, cessão; mútuo oneroso; doação com contraprestação em benefício do doador; instituição onerosa de direitos reais; arrendamento, inclusive mercantil; prestação de serviços. *(Resumo LC 214 Tít. I, p. 8–9)*
@@ -1352,6 +1397,8 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **Como cobrou:** conceito — pede a incorreta: "(C) o IBS e a CBS não incidem, em hipótese alguma, sobre a locação de bens". As demais (neutralidade; operações onerosas; "qualquer operação… incluindo aquelas realizadas com ativo não circulante ou no exercício de atividade econômica não habitual") estão certas.
 > **Lastro:** PDF p. 4 · Q11
 
+> [!info]- Sinalização do PDF
+> No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
 
 ## Fornecimento não oneroso e partes relacionadas (art. 5º)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-22
@@ -1406,8 +1453,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 ## Momento de ocorrência do fato gerador (art. 10)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 3] ✅ 2026-09-22
 
-> [!example]- 🗺️ Mapa mental: Transporte: momento e local (ICMS × IBS/CBS)
-> ![[Mapa - Transporte, momento e local (ICMS × IBS-CBS).excalidraw]]
+**A ideia em uma frase:** o fato gerador nasce no <mark style="background:#fff88f">fornecimento</mark>; o que muda de um caso para outro é o momento em que a lei considera o fornecimento ocorrido.
 
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Regra (IMPORTANTE):** o fato gerador ocorre no momento do **fornecimento**</mark>, ainda que de execução continuada ou fracionada. *(Resumo LC 214 Tít. I, p. 19)*
 - **§1º — considera-se ocorrido o fornecimento** no momento: <mark class="prova" style="background:rgba(0,170,170,0.28)">(I) do **início do transporte**, no serviço de transporte iniciado no País</mark>; (II) do **término do transporte**, <mark style="background:rgba(255,0,0,0.25)">no transporte de carga iniciado no exterior</mark>; (III) do **término do fornecimento**, nos demais serviços; (IV) em que o bem for **encontrado** desacobertado de documentação fiscal idônea; (V) da **aquisição do bem** em licitação pública de bem apreendido ou abandonado ou em leilão judicial. *(Resumo LC 214 Tít. I, p. 19)*
@@ -1430,6 +1476,12 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **A armadilha:** (A) "mas não no caso de execução fracionada" e (C) "exceto no caso de execução continuada ou fracionada".
 > **Como resolver:** art. 10: fornecimento, ainda que continuada ou fracionada; nas compras da administração direta o marco é o pagamento (§2º).
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q22 (Específicos)
+> **Q22 (Específicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "§2º: nas aquisições pela administração pública direta, autarquias e fundações sujeitas ao art. 473, o fato gerador ocorre no momento do pagamento. §3º: na execução"
+> **Como cobrou:** exceção — a certa diz: "no momento em que se realizar o pagamento da compra, quando se tratar de aquisições de bens e serviços pela administração pública direta, por autarquias …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q22]]
+
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q38 (gab. C · preliminar)
 > **Trecho usado:** "§1º — considera-se ocorrido o fornecimento no momento: (I) do início do transporte, no serviço de transporte iniciado no País; (II) do término do transporte, no transporte de carga iniciado no exterior"
 > **Como cobrou:** troca de termo — pede a incorreta: "(C) … na prestação de serviço de transporte iniciado no País, o fato gerador se dá no término do transporte". A, B e D repetem o §4º, I, o §3º e o §2º.
@@ -1440,17 +1492,13 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > **A armadilha:** "no término do transporte" para o serviço de transporte iniciado no País.
 > **Como resolver:** início: transporte iniciado no País; término: transporte de carga iniciado no exterior (§1º, I e II).
 
-> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q22 (Específicos)
-> **Q22 (Específicos, gab. D · oficial, definitivo)**
-> **Trecho usado:** "§2º: nas aquisições pela administração pública direta, autarquias e fundações sujeitas ao art. 473, o fato gerador ocorre no momento do pagamento. §3º: na execução"
-> **Como cobrou:** exceção — a certa diz: "no momento em que se realizar o pagamento da compra, quando se tratar de aquisições de bens e serviços pela administração pública direta, por autarquias …"
-> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q22]]
-
+> [!example]- 🗺️ Mapa mental: Transporte: momento e local (ICMS × IBS/CBS)
+> ![[Mapa - Transporte, momento e local (ICMS × IBS-CBS).excalidraw]]
 
 ## Local da operação (art. 11)
 - [x] status [dom:: 1] [peso:: 3] [prova:: 4] ✅ 2026-09-22
 
-> O §3º (domicílio principal) já está no texto colado acima. Aqui, os incisos e os demais parágrafos.
+**A ideia em uma frase:** cada tipo de operação tem o seu <mark style="background:#fff88f">local</mark>; o que não couber nos incisos I a IX cai no X, a regra residual do domicílio principal.
 
 | Operação | Local |
 | --- | --- |
@@ -1466,36 +1514,9 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 | X. Bem ou serviço não abrangido pelos demais | onerosa: domicílio principal do **adquirente** residente no País ou, se o adquirente não for residente, do **destinatário** residente; não onerosa: domicílio principal do **destinatário** residente |
  *(Resumo LC 214 Tít. I, p. 21–23)*
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q57 (gab. E · preliminar) e FCC 2026 · SEFAZ-CE · Q16 (gab. B · preliminar)
-> **Trecho usado:** "I. Bem móvel material | entrega ou disponibilização ao destinatário"
-> **Q57 (SEFAZ-GO, 2026) — como cobrou:** caso concreto — compra na loja (retirada pelo cliente) e compra com entrega em casa; a certa é "(E) na primeira compra, o endereço da loja de Bernardo e, na segunda compra, o endereço da residência de Antônio"; a (B) e a (C) separam IBS e CBS, que têm a mesma regra
-> **Q16 (SEFAZ-CE, 2026) — como cobrou:** rol/lista fechada — a certa é "(B) bem material, em operação realizada de forma presencial, o local da entrega ou disponibilização do bem ao destinatário"; as erradas trocam o local por domicílio do prestador (A), por destinatário de bem imaterial (C), por desembarque (D) e por domicílio na telefonia móvel (E)
-> **Lastro:** Q57: PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q57]] · Q16: PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q16]]
-
-> [!tip]- Lupa de prova: Local da operação (art. 11)
-> **O padrão:** o caso narra duas compras do mesmo comprador e a banca oferece alternativas que misturam o endereço da loja e o da residência, e os dois tributos. (2 provas já absorvidas no mesmo heading)
-> **A armadilha:** (B) "para o IBS [...] para a CBS" e (C) "o IBS adota o princípio de destino, [...] a CBS, o da origem".
-> **Como resolver:** bem móvel material: local da entrega ou disponibilização ao destinatário; operação não presencial: o destino final indicado pelo adquirente; IBS e CBS seguem a mesma regra.
-
 - **§1º:** (I) operação **não presencial**: local da entrega é o destino final indicado pelo adquirente, ao fornecedor (se o transporte é dele) ou ao terceiro responsável pelo transporte (se é do adquirente); (II) **veículo automotor** terrestre, aquático ou aéreo: domicílio principal do destinatário; (III) local onde se encontra o bem móvel material: aquisição em licitação de bem apreendido ou abandonado, leilão judicial, ou irregularidade por falta de documentação ou documentação inidônea. *(Resumo LC 214 Tít. I, p. 23)*
 - §2º: imóvel em mais de um Município: o **<mark class="prova" style="background:rgba(0,170,170,0.28)">Município onde está a maior parte da área</mark>**. §4º: aquisições **centralizadas** por contribuinte do regime regular com mais de um estabelecimento e sem vedação de crédito: os serviços do inciso IX e a locação de bem móvel material são fornecidos no domicílio principal do adquirente, considerado o **estabelecimento matriz**. §5º: os serviços do inciso III prestados à distância, ainda que parcialmente, seguem o inciso X. §6º: se as informações do adquirente estiverem incorretas e resultarem em pagamento a menor, a diferença é exigida do **adquirente**, com acréscimos. *(Resumo LC 214 Tít. I, p. 24)*
 - **§7º — água, gás canalizado e energia elétrica:** para consumo, o local da entrega ou disponibilização; sem efetivo consumo (transmissão; geração, distribuição ou comercialização), o **estabelecimento principal do adquirente** (§4º). §9º: aquisição multilateral de energia: estabelecimento do agente na posição devedora da liquidação financeira apurada pela **CCEE**. §10: **transporte dutoviário de gás natural**: estabelecimento principal do fornecedor (contratação de capacidade de entrada) e do adquirente (capacidade de saída). §11: cessão de espaço para serviços publicitários segue o inciso X. *(Resumo LC 214 Tít. I, p. 25)*
-
-> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q38 (Básicos)
-> **Q38 (Básicos, gab. A · oficial, definitivo)**
-> **Trecho usado:** "§1º: (I) operação não presencial: local da entrega é o destino final indicado pelo adquirente, ao fornecedor (se o transporte é dele) ou ao terceiro"
-> **Como cobrou:** conceito — a certa diz: "local do estabelecimento do fornecedor; quando se tratar de venda de bem móvel material, ocorrida dentro do estabelecimento do fornecedor, estando presentes, no ato da …"
-> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q38]]
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q31 (gab. C · preliminar)
-> **Trecho usado:** "§2º: imóvel em mais de um Município: o Município onde está a maior parte da área. §4º: aquisições centralizadas por contribuinte do regime regular com…"
-> **Como cobrou:** literalidade — a certa é "(C) o Município onde estiver situada a maior parte da sua área"; a (E) rateia pela área
-> **Lastro:** PDF p. 10 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q31]]
-
-> [!tip]- Lupa de prova: local da operação: imóvel em vários Municípios
-> **O padrão:** o art. 11 da LC 214 já caiu em mais de uma prova (mais de uma no heading)
-> **A armadilha:** (E) "cada um dos três Municípios, proporcionalmente à área"
-> **Como resolver:** art. 11, § 2º: imóvel em mais de um Município → maior parte da área; sem rateio
 
 > [!quote]- Texto literal: LC 214/2025, art. 11 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
 > Art. 11. Considera-se local da operação com:
@@ -1602,42 +1623,45 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 >
 > § 11. Aplica-se o disposto no inciso X do caput deste artigo às operações de cessão de espaço para prestação de serviços publicitários.
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q57 (gab. E · preliminar) e FCC 2026 · SEFAZ-CE · Q16 (gab. B · preliminar)
+> **Trecho usado:** "I. Bem móvel material | entrega ou disponibilização ao destinatário"
+> **Q57 (SEFAZ-GO, 2026) — como cobrou:** caso concreto — compra na loja (retirada pelo cliente) e compra com entrega em casa; a certa é "(E) na primeira compra, o endereço da loja de Bernardo e, na segunda compra, o endereço da residência de Antônio"; a (B) e a (C) separam IBS e CBS, que têm a mesma regra
+> **Q16 (SEFAZ-CE, 2026) — como cobrou:** rol/lista fechada — a certa é "(B) bem material, em operação realizada de forma presencial, o local da entrega ou disponibilização do bem ao destinatário"; as erradas trocam o local por domicílio do prestador (A), por destinatário de bem imaterial (C), por desembarque (D) e por domicílio na telefonia móvel (E)
+> **Lastro:** Q57: PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q57]] · Q16: PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q16]]
+
+> [!tip]- Lupa de prova: Local da operação (art. 11)
+> **O padrão:** o caso narra duas compras do mesmo comprador e a banca oferece alternativas que misturam o endereço da loja e o da residência, e os dois tributos. (2 provas já absorvidas no mesmo heading)
+> **A armadilha:** (B) "para o IBS [...] para a CBS" e (C) "o IBS adota o princípio de destino, [...] a CBS, o da origem".
+> **Como resolver:** bem móvel material: local da entrega ou disponibilização ao destinatário; operação não presencial: o destino final indicado pelo adquirente; IBS e CBS seguem a mesma regra.
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q38 (Básicos)
+> **Q38 (Básicos, gab. A · oficial, definitivo)**
+> **Trecho usado:** "§1º: (I) operação não presencial: local da entrega é o destino final indicado pelo adquirente, ao fornecedor (se o transporte é dele) ou ao terceiro"
+> **Como cobrou:** conceito — a certa diz: "local do estabelecimento do fornecedor; quando se tratar de venda de bem móvel material, ocorrida dentro do estabelecimento do fornecedor, estando presentes, no ato da …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q38]]
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q31 (gab. C · preliminar)
+> **Trecho usado:** "§2º: imóvel em mais de um Município: o Município onde está a maior parte da área. §4º: aquisições centralizadas por contribuinte do regime regular com…"
+> **Como cobrou:** literalidade — a certa é "(C) o Município onde estiver situada a maior parte da sua área"; a (E) rateia pela área
+> **Lastro:** PDF p. 10 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q31]]
+
+> [!tip]- Lupa de prova: local da operação: imóvel em vários Municípios
+> **O padrão:** o art. 11 da LC 214 já caiu em mais de uma prova (mais de uma no heading)
+> **A armadilha:** (E) "cada um dos três Municípios, proporcionalmente à área"
+> **Como resolver:** art. 11, § 2º: imóvel em mais de um Município → maior parte da área; sem rateio
+
+> O §3º (domicílio principal) já está no texto colado acima. Aqui, os incisos e os demais parágrafos.
 
 ## Base de cálculo: complementos (arts. 12 e 13)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-09-22
 
-> A regra geral (art. 12, caput), parte do §1º, o §2º, IV e o parágrafo único do art. 13 já estão no texto colado acima. Aqui, o restante.
+**A ideia em uma frase:** a base é <mark style="background:#fff88f">tudo o que o fornecedor cobra</mark>, menos o que o § 2º manda tirar; se o valor falta, usa-se o de mercado, e se não merece fé, o Fisco arbitra.
 
 - **Art. 12, §1º — o valor da operação compreende** <mark class="prova" style="background:rgba(0,170,170,0.28)">o valor integral cobrado pelo fornecedor a qualquer título, inclusive: acréscimos por ajuste do valor; juros, multas, acréscimos e encargos</mark>; <mark>descontos condicionais</mark>; transporte cobrado como parte da operação (pelo próprio fornecedor ou por sua conta e ordem); tributos e preços públicos, inclusive tarifas, incidentes sobre a operação ou suportados pelo fornecedor (exceto os do §2º); demais importâncias, inclusive seguros e taxas. *(Resumo LC 214 Tít. I, p. 25–26)*
 - **<mark class="prova" style="background:rgba(0,170,170,0.28)">§2º — não integram:** IBS e CBS incidentes</mark>; IPI; <mark>descontos incondicionais</mark>; reembolsos por conta e ordem de terceiros (documento em nome do terceiro); **de 1º/1/2026 a 31/12/2032**, o montante dos tributos dos arts. 155, II, 156, III, 195, I, "b" e IV, e do PIS/Pasep (art. 239); a **COSIP** (art. 149-A). *(Resumo LC 214 Tít. I, p. 26)*
 - §3º: **desconto incondicional** é a parcela redutora do preço que consta do documento fiscal e não depende de evento posterior, inclusive em programa de fidelidade concedido de forma não onerosa pelo fornecedor. §4º: <mark class="prova" style="background:rgba(0,170,170,0.28)">a base é o **valor de mercado** quando faltar o valor da operação, for sem valor determinado, não representado em dinheiro, ou entre partes relacionadas</mark> (art. 5º, IV). *(Resumo LC 214 Tít. I, p. 26–27)*
 - §5º: valor em moeda estrangeira: taxa de câmbio apurada pelo Banco Central. §6º: **derivativos** fora das condições de mercado que ocultem o valor da operação: o ganho no derivativo <mark>compõe a base</mark>. §7º: devolução ou cancelamento: mesma base da operação original. §8º: transporte internacional de passageiros com ida e volta vendidas em conjunto: base = <mark>metade</mark> do valor cobrado. §9º: energia elétrica em aquisição multilateral: valor da liquidação financeira apurada pela CCEE, observada a participação proporcional dos estabelecimentos. *(Resumo LC 214 Tít. I, p. 27)*
 - **Art. 13 — o valor da operação é arbitrado** quando: (I) não exibidos à fiscalização os elementos que comprovem o valor (inclusive por perda, extravio, desaparecimento ou sinistro), nos casos de (a) operação sem documento fiscal ou com documentação inidônea ou (b) valor declarado notoriamente inferior ao de mercado; (II) em qualquer outra hipótese em que as declarações, informações ou documentos forem omissos, conflitantes ou não merecerem fé. *(Resumo LC 214 Tít. I, p. 27)*
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q124 (gab. C · preliminar)
-> **Trecho usado:** "o valor da operação compreende o valor integral cobrado pelo fornecedor a qualquer título, inclusive: acréscimos por ajuste do valor; juros, multas, acréscimos e encargos"
-> **Como cobrou:** literalidade — a certa é "(C) Correspondem ao valor da operação assim compreendida como o valor total cobrado pelo fornecedor do cliente a título de bens e serviços, podendo incluir, juros, multas e encargos, além de outros custos previstos em lei, como os seguros, por exemplo." As erradas trocam o que entra e o que sai: "excetuados os descontos condicionais ou incondicionais e eventuais penalidades ou juros" (B), "sendo vedada a inclusão do valor do transporte" (D) e "incluídos o IBS e a CBS incidentes na operação" (E).
-> **Lastro:** PDF p. 15 · Q124
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q58 (gab. C · preliminar)
-> **Trecho usado:** "§2º — não integram: IBS e CBS incidentes; IPI; descontos incondicionais; reembolsos por conta e ordem de terceiros (documento em nome do terceiro); de 1º/1/2026…"
-> **Como cobrou:** cálculo — venda de R$ 8.000 com ICMS de 960, PIS/COFINS de 400 e alíquotas de IBS 15% e CBS 10% já incluídas; a certa é "(C) R$ 5.312,00 e R$ 5.312,00" (8.000 − 960 − 400 = 6.640, dividido por 1,25)
-> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q58]]
-
-> [!tip]- Lupa de prova: Base de cálculo: complementos
-> **O padrão:** o enunciado dá desconto de quantidade, tributos antigos embutidos e alíquotas "já incluídas"; quatro das cinco alternativas calculam duas bases diferentes. (2 provas já absorvidas no mesmo heading)
-> **A armadilha:** (A) e (D) dividem por alíquotas separadas; (B) "6.400,00" e (E) "8.640,00" somam ou subtraem sem tirar IBS e CBS.
-> **Como resolver:** de 2026 a 2032 ICMS e PIS/COFINS ficam fora da base, e o IBS e a CBS também (por fora): base = (valor − ICMS − PIS/COFINS) ÷ (1 + soma das alíquotas).
-
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q34 (gab. C · preliminar)
-> **Trecho usado:** "§4º: a base é o valor de mercado quando faltar o valor da operação, for sem valor determinado, não representado em dinheiro, ou entre partes relacionadas"
-> **Como cobrou:** literalidade — a certa é "(C) A base de cálculo do IBS e da CBS corresponderá ao valor de mercado dos bens ou serviços em situações como a falta de valor da operação, operações sem valor determinado ou operações entre partes relacionadas". As erradas invertem o §1º e o §2º: tributos e preços públicos "excluídos" (A), descontos incondicionais "integram" (B), IBS, CBS e IPI "integram" (D).
-> **Lastro:** PDF p. 18 · Q34
-
-> [!tip]- Lupa de prova: Base de cálculo: o que entra e o que sai
-> **O padrão:** as alternativas trocam a lista do que entra (§1º) e do que não entra (§2º) na base. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) tributos e preços públicos "excluídos" (entram); (B) descontos incondicionais "integram" (não integram); (D) IBS, CBS e IPI "integram" (não integram).
-> **Como resolver:** entram: juros, multas, descontos condicionais, tributos e preços públicos (com as exceções do §2º); saem: IBS e CBS incidentes, IPI, descontos incondicionais, reembolsos de terceiros e a COSIP.
 
 > [!quote]- Texto literal: LC 214/2025, arts. 12 e 13 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
 > Art. 12. A base de cálculo do IBS e da CBS é o valor da operação, salvo disposição em contrário prevista nesta Lei Complementar.
@@ -1712,6 +1736,32 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 >
 > b) pelo valor fixado por órgão competente, pelo preço final a consumidor sugerido pelo fabricante ou importador ou pelo preço divulgado ou fornecido por entidades representativas dos respectivos setores, conforme o caso.
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q58 (gab. C · preliminar)
+> **Trecho usado:** "§2º — não integram: IBS e CBS incidentes; IPI; descontos incondicionais; reembolsos por conta e ordem de terceiros (documento em nome do terceiro); de 1º/1/2026…"
+> **Como cobrou:** cálculo — venda de R$ 8.000 com ICMS de 960, PIS/COFINS de 400 e alíquotas de IBS 15% e CBS 10% já incluídas; a certa é "(C) R$ 5.312,00 e R$ 5.312,00" (8.000 − 960 − 400 = 6.640, dividido por 1,25)
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q58]]
+
+> [!tip]- Lupa de prova: Base de cálculo: complementos
+> **O padrão:** o enunciado dá desconto de quantidade, tributos antigos embutidos e alíquotas "já incluídas"; quatro das cinco alternativas calculam duas bases diferentes. (2 provas já absorvidas no mesmo heading)
+> **A armadilha:** (A) e (D) dividem por alíquotas separadas; (B) "6.400,00" e (E) "8.640,00" somam ou subtraem sem tirar IBS e CBS.
+> **Como resolver:** de 2026 a 2032 ICMS e PIS/COFINS ficam fora da base, e o IBS e a CBS também (por fora): base = (valor − ICMS − PIS/COFINS) ÷ (1 + soma das alíquotas).
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q124 (gab. C · preliminar)
+> **Trecho usado:** "o valor da operação compreende o valor integral cobrado pelo fornecedor a qualquer título, inclusive: acréscimos por ajuste do valor; juros, multas, acréscimos e encargos"
+> **Como cobrou:** literalidade — a certa é "(C) Correspondem ao valor da operação assim compreendida como o valor total cobrado pelo fornecedor do cliente a título de bens e serviços, podendo incluir, juros, multas e encargos, além de outros custos previstos em lei, como os seguros, por exemplo." As erradas trocam o que entra e o que sai: "excetuados os descontos condicionais ou incondicionais e eventuais penalidades ou juros" (B), "sendo vedada a inclusão do valor do transporte" (D) e "incluídos o IBS e a CBS incidentes na operação" (E).
+> **Lastro:** PDF p. 15 · Q124
+
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q34 (gab. C · preliminar)
+> **Trecho usado:** "§4º: a base é o valor de mercado quando faltar o valor da operação, for sem valor determinado, não representado em dinheiro, ou entre partes relacionadas"
+> **Como cobrou:** literalidade — a certa é "(C) A base de cálculo do IBS e da CBS corresponderá ao valor de mercado dos bens ou serviços em situações como a falta de valor da operação, operações sem valor determinado ou operações entre partes relacionadas". As erradas invertem o §1º e o §2º: tributos e preços públicos "excluídos" (A), descontos incondicionais "integram" (B), IBS, CBS e IPI "integram" (D).
+> **Lastro:** PDF p. 18 · Q34
+
+> [!tip]- Lupa de prova: Base de cálculo: o que entra e o que sai
+> **O padrão:** as alternativas trocam a lista do que entra (§1º) e do que não entra (§2º) na base. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (A) tributos e preços públicos "excluídos" (entram); (B) descontos incondicionais "integram" (não integram); (D) IBS, CBS e IPI "integram" (não integram).
+> **Como resolver:** entram: juros, multas, descontos condicionais, tributos e preços públicos (com as exceções do §2º); saem: IBS e CBS incidentes, IPI, descontos incondicionais, reembolsos de terceiros e a COSIP.
+
+> A regra geral (art. 12, caput), parte do §1º, o §2º, IV e o parágrafo único do art. 13 já estão no texto colado acima. Aqui, o restante.
 
 ## Alíquotas padrão (arts. 14 a 17)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
@@ -1872,35 +1922,20 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 ## Sujeição passiva: contribuintes e plataformas digitais (arts. 21 a 23)
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
-> O conceito de **plataforma digital** (art. 22, §1º) já está no texto colado acima. Aqui, o restante.
+**A ideia em uma frase:** contribuinte é, em regra, <mark style="background:#fff88f">quem fornece</mark> em atividade econômica; a plataforma digital não toma esse lugar, mas responde pelo imposto nas hipóteses do art. 22.
+
+| Fornecedor | Plataforma responde |
+| --- | --- |
+| no exterior | junto com o adquirente ou destinatário, no lugar do fornecedor |
+| no País | só nas falhas do inciso II, junto com o fornecedor |
 
 - **Art. 21 — é contribuinte:** (I) o **fornecedor** que realizar operações (a) no desenvolvimento de atividade econômica, (b) de modo habitual ou em volume que a caracterize, ou (c) <mark class="prova" style="background:rgba(0,170,170,0.28)">de forma profissional, ainda que a profissão não seja regulamentada</mark>; (II) o **adquirente**, ainda que não enquadrado no inciso I, na aquisição de <mark style="background:#fff88f">bem apreendido ou abandonado em licitação pública ou em leilão judicial</mark>; (III) o **importador**; (IV) quem a LC previr expressamente. *(Resumo LC 214 Tít. I, p. 32)*
 - §1º: o contribuinte é obrigado a se inscrever nos cadastros. §2º: o fornecedor no exterior deve se cadastrar como **contribuinte**, se realizar operações no País, ou como **responsável**, no caso de importações. §4º: na importação de bens materiais, o §2º só vale para remessas internacionais em **tributação simplificada** (art. 95). *(Resumo LC 214 Tít. I, p. 32–33)*
-- **Art. 22 — a plataforma digital, ainda que no exterior, é responsável** (I) <mark class="prova" style="background:rgba(0,170,170,0.28)">**solidariamente com o adquirente ou destinatário e em substituição ao fornecedor**, se este for residente ou domiciliado no exterior</mark>; (II) **solidariamente com o fornecedor residente no País** se (a) não prestar as informações do §5º, (b) o fornecedor for contribuinte, ainda que não inscrito, e não emitir DF-e no valor da operação, ou (c) a operação não for registrada em DF-e. *(Resumo LC 214 Tít. I, p. 33)*
+- **Art. 22 — a plataforma digital, ainda que no exterior, é responsável** (I) <mark class="prova" style="background:rgba(0,170,170,0.28)">**solidariamente com o adquirente ou destinatário e em substituição ao fornecedor**, se este for residente ou domiciliado no exterior</mark>; (II) **solidariamente com o fornecedor residente no País** se (a) não prestar as informações do §5º, ou (b) o fornecedor for contribuinte, ainda que não inscrito, e não emitir DF-e no valor da operação (redação da LC 227/2026). *(Resumo LC 214 Tít. I, p. 33)*
 - §2º (IMPORTANTE): **não é plataforma digital** quem executa **somente uma** destas atividades: acesso à internet; pagamentos por instituições autorizadas pelo Banco Central; publicidade; busca ou comparação de fornecedores, <mark>desde que não cobre com base nas vendas</mark>. §11: a plataforma **não responde** nas operações em que não controle nenhum dos elementos essenciais. §3º: o fornecedor no exterior é dispensado de inscrição se atua exclusivamente por plataforma inscrita no regime regular. *(Resumo LC 214 Tít. I, p. 33–35)*
 - §§4º a 7º: CGIBS e RFB informam à plataforma a condição de contribuinte do fornecedor não inscrito; a plataforma informa as operações ao CGIBS e à RFB e, se iniciar o pagamento, as informações para o **split payment**. §7º: a plataforma <mark>não responde pelas diferenças</mark> se o split for possível e ela apresentou as informações dos §§5º e 6º. §10: se responsável, é **solidária** pelos débitos do fornecedor residente inscrito; nos demais casos, calculam-se pelo **regime regular**. *(Resumo LC 214 Tít. I, p. 34–35)*
 - §§12 e 13: com anuência do fornecedor residente, a plataforma pode **optar** por emitir DF-e em seu nome e pagar o tributo ou por ser **substituta tributária** (emitir DF-e, apurar e pagar). §14: se a plataforma emitir o DF-e em até <mark>30 dias</mark> do prazo devido e pagar, os acréscimos e a penalidade recaem só sobre o fornecedor. §15: indisponível a informação sobre as regras do fornecedor, pode usar as **alíquotas de referência**; a diferença é paga pelo fornecedor (alíquota maior) ou devolvida (menor). *(Resumo LC 214 Tít. I, p. 35–36)*
 - **Art. 23:** a plataforma, inclusive a do exterior, deve se inscrever no regime regular. Se o fornecedor ou a plataforma no exterior **não** se inscrever: o IBS e a CBS são segregados e recolhidos, pelas **alíquotas de referência**, nas remessas, pela **instituição que realiza o câmbio**; a diferença é paga pelo adquirente ou importador (alíquota maior) ou devolvida (menor). *(Resumo LC 214 Tít. I, p. 36)*
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q17 (gab. A · preliminar)
-> **Trecho usado:** "(c) de forma profissional, ainda que a profissão não seja regulamentada"
-> **Como cobrou:** literalidade — a certa é "(A) o fornecedor que realizar operações, de forma profissional, ainda que a profissão não seja regulamentada"; a (B) restringe o importador com "apenas", a (C) e a (E) inventam critérios (regulamento, cadastro) e a (D) faz do adquirente sem documento fiscal um contribuinte
-> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q17]]
-
-> [!tip]- Lupa de prova: IBS: quem é contribuinte (art. 21)
-> **O padrão:** o heading de sujeição passiva já foi cobrado na São Vicente Q31 (art. 22, plataformas) e agora na FCC Q17 (art. 21, contribuinte). (padrão de 2 provas, bancas diferentes)
-> **A armadilha:** (B) "apenas" o importador pessoa jurídica que revende; (D) o adquirente de bem sem documento fiscal; (C) e (E) pessoas "previstas no Regulamento" ou "inscritas no Cadastro".
-> **Como resolver:** art. 21, I: fornecedor com atividade econômica, habitualidade ou volume, ou forma profissional; o adquirente só é contribuinte nas hipóteses do inciso II (bem apreendido ou abandonado em licitação ou leilão).
-
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q31 (gab. C · preliminar)
-> **Trecho usado:** "Art. 22 — a plataforma digital, ainda que no exterior, é responsável (I) solidariamente com o adquirente ou destinatário e em substituição ao fornecedor, se este for residente ou domiciliado no exterior"
-> **Como cobrou:** literalidade — soma 22 (2 + 4 + 16): o item 16 repete o art. 22, I; o 4, o art. 21, I; o 2, o §3º. O item 8 é falso: "controla a cobrança ou o pagamento, mas… executa apenas serviços de publicidade, não é considerada plataforma digital" mistura o §2º (só deixa de ser plataforma quem executa somente uma das atividades).
-> **Lastro:** PDF p. 16 · Q31
-
-> [!tip]- Lupa de prova: Plataforma digital: o §2º e o "somente"
-> **O padrão:** soma de sentenças sobre plataformas digitais em que uma sentença mistura o conceito do §2º. (padrão de 1 prova, não confirmado)
-> **A armadilha:** o item (8): plataforma que "atua como intermediária em operações não presenciais e controla a cobrança ou o pagamento, mas… executa apenas serviços de publicidade, não é considerada plataforma digital".
-> **Como resolver:** só deixa de ser plataforma quem executa somente uma das atividades do §2º (acesso à internet, pagamentos, publicidade, busca ou comparação sem cobrar sobre as vendas); quem também controla cobrança ou pagamento continua sendo plataforma.
 
 > [!quote]- Texto literal: LC 214/2025, arts. 21 a 23 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
 > Art. 21. É contribuinte do IBS e da CBS:
@@ -2032,6 +2067,27 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > [!warning]- Alínea omitida no art. 22, II
 > A página do Planalto (05/12/2026) mantém sem marcação de revogada a alínea "c) não registre a operação em documento fiscal eletrônico", que era da redação original do inciso II. A LC 227 reescreveu o inciso em "a" e "b" (com os itens 1 e 2, que já cobrem a falta de documento fiscal), e o PDF 3 da ficha 04 não traz essa alínea. Ela foi omitida acima.
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q17 (gab. A · preliminar)
+> **Trecho usado:** "(c) de forma profissional, ainda que a profissão não seja regulamentada"
+> **Como cobrou:** literalidade — a certa é "(A) o fornecedor que realizar operações, de forma profissional, ainda que a profissão não seja regulamentada"; a (B) restringe o importador com "apenas", a (C) e a (E) inventam critérios (regulamento, cadastro) e a (D) faz do adquirente sem documento fiscal um contribuinte
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q17]]
+
+> [!tip]- Lupa de prova: IBS: quem é contribuinte (art. 21)
+> **O padrão:** o heading de sujeição passiva já foi cobrado na São Vicente Q31 (art. 22, plataformas) e agora na FCC Q17 (art. 21, contribuinte). (padrão de 2 provas, bancas diferentes)
+> **A armadilha:** (B) "apenas" o importador pessoa jurídica que revende; (D) o adquirente de bem sem documento fiscal; (C) e (E) pessoas "previstas no Regulamento" ou "inscritas no Cadastro".
+> **Como resolver:** art. 21, I: fornecedor com atividade econômica, habitualidade ou volume, ou forma profissional; o adquirente só é contribuinte nas hipóteses do inciso II (bem apreendido ou abandonado em licitação ou leilão).
+
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q31 (gab. C · preliminar)
+> **Trecho usado:** "Art. 22 — a plataforma digital, ainda que no exterior, é responsável (I) solidariamente com o adquirente ou destinatário e em substituição ao fornecedor, se este for residente ou domiciliado no exterior"
+> **Como cobrou:** literalidade — soma 22 (2 + 4 + 16): o item 16 repete o art. 22, I; o 4, o art. 21, I; o 2, o §3º. O item 8 é falso: "controla a cobrança ou o pagamento, mas… executa apenas serviços de publicidade, não é considerada plataforma digital" mistura o §2º (só deixa de ser plataforma quem executa somente uma das atividades).
+> **Lastro:** PDF p. 16 · Q31
+
+> [!tip]- Lupa de prova: Plataforma digital: o §2º e o "somente"
+> **O padrão:** soma de sentenças sobre plataformas digitais em que uma sentença mistura o conceito do §2º. (padrão de 1 prova, não confirmado)
+> **A armadilha:** o item (8): plataforma que "atua como intermediária em operações não presenciais e controla a cobrança ou o pagamento, mas… executa apenas serviços de publicidade, não é considerada plataforma digital".
+> **Como resolver:** só deixa de ser plataforma quem executa somente uma das atividades do §2º (acesso à internet, pagamentos, publicidade, busca ou comparação sem cobrar sobre as vendas); quem também controla cobrança ou pagamento continua sendo plataforma.
+
+> O conceito de **plataforma digital** (art. 22, §1º) já está no texto colado acima. Aqui, o restante.
 
 ## Responsabilidade solidária (arts. 24 e 25)
 - [ ] status [dom:: 1] [peso:: 3]
@@ -2225,28 +2281,16 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 ## Modalidades de extinção dos débitos (arts. 27 e 28)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
-> [!info]- Sinalização do PDF
-> No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
+**A ideia em uma frase:** o débito se extingue por <mark style="background:#fff88f">cinco caminhos</mark>; o que muda entre eles é se o valor abate os débitos do período ou fica preso à própria operação.
 
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Art. 27 — os débitos são extintos por:**</mark> (I) **compensação** com créditos de IBS e de CBS apropriados; (II) **pagamento pelo contribuinte**; (III) **recolhimento na liquidação financeira** (*split payment*); (IV) **recolhimento pelo adquirente**; (V) **pagamento pelo responsável**. *(Resumo LC 214 Tít. I, p. 43)*
 - **Imputação** (parágrafo único): nos incisos **I e II**, aos débitos não extintos do período, em <mark>ordem cronológica do documento fiscal</mark>; nos **III e IV**, <mark>vinculada à respectiva operação</mark>; no **V**, vinculada à operação específica ou, se não houver, imputada como nos incisos I e II. *(Resumo LC 214 Tít. I, p. 44)*
 - **Art. 28 — energia elétrica (IMPORTANTE):** o recolhimento relativo a importação, geração, comercialização, distribuição e transmissão é feito **exclusivamente** (I) pela **distribuidora**, no ambiente de contratação regulada e na cobrança pelo uso dos sistemas de distribuição no ambiente livre; (II) pelo **alienante**, na compra no ambiente livre para consumo ou quando o adquirente não é do regime regular; (III) na aquisição multilateral para consumo, pelo **comercializador varejista** (unidades representadas) ou pelo **estabelecimento consumidor**; (IV) pela **transmissora**, na transmissão e conexão à rede básica. *(Resumo LC 214 Tít. I, p. 44)*
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q55 (gab. B · preliminar)
-> **Trecho usado:** "Art. 27 — os débitos são extintos por: (I) compensação com créditos de IBS e de CBS apropriados; (II) pagamento pelo contribuinte; (III) recolhimento na…"
-> **Como cobrou:** rol/lista fechada — modalidades de pagamento do IBS e da CBS; a certa é "(B) o recolhimento, pelo adquirente, por opção deste, que será exercida exclusivamente mediante o recolhimento do IBS e da CBS incidentes sobre a operação"; a (C) acrescenta créditos de ICMS, ISS, IPI e COFINS à compensação
-> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q55]]
-
 > [!tip]- Lupa: split payment como modalidade de extinção — ineditismo frente à substituição tributária e à retenção na fonte
 > **A ideia em uma frase:** o split payment (art. 27, III) não cria mais uma hipótese de responsabilidade tributária de terceiro, como a substituição tributária do ICMS ou a retenção na fonte do ISS/IRRF — ele segrega, em tempo real, o valor do imposto já embutido no preço, no exato instante em que o dinheiro troca de mãos.
 > **O passo a passo:** (1) nas modalidades tradicionais — ICMS-ST, IRRF, ISS retido — a lei atribui a um terceiro (substituto/fonte pagadora) o dever de recolher tributo de outrem, tornando esse terceiro **responsável tributário**, com patrimônio próprio em risco; (2) no split payment, o prestador de serviço de pagamento eletrônico apenas **segrega e recolhe** o valor destacado no documento fiscal, mas o art. 34, V, afasta expressamente sua responsabilidade tributária — ele é um duto de arrecadação, não sujeito passivo; (3) quem continua respondendo pelo eventual saldo a recolher é o próprio contribuinte (art. 34, IV), o split apenas antecipa a extinção de parte da dívida; (4) tecnicamente, isso só é possível porque o valor do IBS/CBS é sempre "por fora" e destacado no DF-e — o sistema de pagamentos consegue isolar esse valor operação a operação, algo que a infraestrutura de meios de pagamento brasileira não permitia fazer em tempo real antes da Reforma.
 > **O erro clássico:** confundir "quem segrega e recolhe o valor" com "quem responde pelo tributo" — a lei separa as duas coisas de propósito (art. 34, V), justamente para não sobrecarregar o sistema financeiro com responsabilidade tributária.
-
-> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q24 (Específicos)
-> **Q24 (Específicos, gab. E · oficial, definitivo)**
-> **Trecho usado:** "Imputação (parágrafo único): nos incisos I e II, aos débitos não extintos do período, em ordem cronológica do documento fiscal; nos III e IV, vinculada"
-> **Como cobrou:** rol/lista fechada — a certa diz: "serão extintos por compensação com créditos, respectivamente, de IBS e de CBS, apropriados pelo contribuinte, sendo imputados os valores dos créditos aos valores dos débitos …"
-> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q24]]
 
 > [!quote]- Texto literal: LC 214/2025, arts. 27 e 28 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
 > Art. 27. Os débitos do IBS e da CBS decorrentes da incidência sobre operações com bens ou com serviços serão extintos mediante as seguintes modalidades:
@@ -2300,6 +2344,20 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > II - aplica-se somente à compensação de energia elétrica produzida por microgeração e minigeração, cuja potência instalada seja, respectivamente, menor ou igual a 75 kW e superior a 75 kW e menor ou igual a 1 MW; e
 >
 > III - não se aplica ao custo de disponibilidade, à energia reativa, à demanda de potência, aos encargos de conexão ou uso do sistema de distribuição, aos componentes tarifárias não associadas ao custo da energia e a quaisquer outros valores cobrados pela distribuidora.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q55 (gab. B · preliminar)
+> **Trecho usado:** "Art. 27 — os débitos são extintos por: (I) compensação com créditos de IBS e de CBS apropriados; (II) pagamento pelo contribuinte; (III) recolhimento na…"
+> **Como cobrou:** rol/lista fechada — modalidades de pagamento do IBS e da CBS; a certa é "(B) o recolhimento, pelo adquirente, por opção deste, que será exercida exclusivamente mediante o recolhimento do IBS e da CBS incidentes sobre a operação"; a (C) acrescenta créditos de ICMS, ISS, IPI e COFINS à compensação
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q55]]
+
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q24 (Específicos)
+> **Q24 (Específicos, gab. E · oficial, definitivo)**
+> **Trecho usado:** "Imputação (parágrafo único): nos incisos I e II, aos débitos não extintos do período, em ordem cronológica do documento fiscal; nos III e IV, vinculada"
+> **Como cobrou:** rol/lista fechada — a certa diz: "serão extintos por compensação com créditos, respectivamente, de IBS e de CBS, apropriados pelo contribuinte, sendo imputados os valores dos créditos aos valores dos débitos …"
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q24]]
+
+> [!info]- Sinalização do PDF
+> No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
 
 ## Energia elétrica: recolhimento e exclusão da base (art. 28, §§ 1º a 4º)
 - [ ] status [dom:: 2] [peso:: 3]
@@ -2412,37 +2470,12 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 ## Split payment: procedimento simplificado e regras gerais (arts. 33 a 35)
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-27
 
+**A ideia em uma frase:** no simplificado, recolhe-se um <mark style="background:#fff88f">percentual fixado antes</mark>, sem relação com o imposto da operação; por isso o valor abate débitos do fornecedor e não gera crédito ao adquirente do regime regular.
+
 - **Art. 33 — simplificado (<mark style="background:rgba(255,0,0,0.25)">opcional</mark>):** os valores são calculados com base em <mark>percentual preestabelecido</mark> do valor das operações. §2º: o percentual é fixado pelo **CGIBS** (IBS) e pela **RFB** (CBS), <mark>vedado aplicar o procedimento a apenas um dos tributos</mark>; pode variar por setor ou contribuinte, a partir de metodologia uniforme divulgada; **<mark style="background:rgba(255,0,0,0.25)">não guarda relação</mark>** com o débito efetivamente incidente. <mark class="prova" style="background:rgba(0,170,170,0.28)">§2º-A: originar a transação **sem identificar** os valores de IBS e CBS **implica opção** pelo simplificado.</mark> *(Resumo LC 214 Tít. I, p. 48–49)*
 - §3º: o valor recolhido paga, **<mark style="background:rgba(255,0,0,0.25)">em ordem cronológica do documento fiscal</mark>**: <mark style="background:rgba(255,0,0,0.25)">(I) débitos do período das operações em que o adquirente **não** é contribuinte do regime regular</mark>; (II) outros débitos não extintos, ao final do período. §4º: o não utilizado é transferido ao fornecedor em até <mark>3 dias úteis</mark> da conclusão da apuração. §6º: <mark style="background:rgba(255,0,0,0.25)">ato conjunto pode impor o simplificado</mark>, quando o adquirente não é contribuinte do regime regular, enquanto o padrão não funcionar adequadamente. **§7º:** o simplificado (I) extingue débitos **só** nos termos do §3º; (II) <mark><mark style="background:rgba(255,0,0,0.25)">não gera crédito</mark></mark> ao adquirente contribuinte do regime regular. *(Resumo LC 214 Tít. I, p. 49–50)*
 - **Art. 34 — regras gerais:** (I) segregação e recolhimento **na data da liquidação financeira**; (II) pagamento **parcelado**: de forma <mark>proporcional em todas as parcelas</mark>; (III) a **liquidação antecipada de recebíveis** não altera a obrigação; (IV) o split <mark>não afasta a responsabilidade do sujeito passivo</mark> pelo eventual saldo a recolher; (V) os prestadores **segregam e recolhem**, mas **não são responsáveis tributários** pelo IBS e CBS das operações que liquidam. *(Resumo LC 214 Tít. I, p. 50–51)*
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q116 (gab. D · preliminar)
-> **Trecho usado:** "(II) pagamento parcelado: de forma proporcional em todas as parcelas"
-> **Como cobrou:** troca de termo — pede o "incorreto"; a "(D)" diz que, no pagamento parcelado pelo fornecedor, a segregação e o recolhimento "deverão ser efetuados de forma antecipada na primeira parcela paga pelo adquirente", e o art. 34, II manda proporcional em todas as parcelas. A, B, C e E são as corretas. A ⚠️ Pegadinha de prova logo abaixo guarda a captura desta mesma questão (e a dúvida sobre a E); não repito o fato aqui.
-> **Lastro:** PDF p. 14 · Q116
-
-> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q31 (gab. A · oficial)
-> **Trecho usado:** "§2º-A: originar a transação sem identificar os valores de IBS e CBS implica opção pelo simplificado. · §7º: o simplificado… (II) não gera crédito ao adquirente contribuinte do regime regular."
-> **Como cobrou:** troca de termo — a certa é "(A) O procedimento simplificado do split payment é acionado automaticamente quando faltam dados fiscais… o adquirente contribuinte fica impedido de apropriar os valores como crédito". Cada errada contradiz um dispositivo: "(B)" prestadores como "responsáveis tributários solidários" (art. 34, V), "(C)" cálculo da alíquota "sem necessidade de consulta prévia" (art. 32), "(D)" liquidação "bloqueada" (§2º-A: implica opção).
-> **Lastro:** Caderno tipo 3, p. 15 · Q31
-> **Ponte:** [[ERRO REFORMA TRIBUTÁRIA]] tem 4 erros seus em split payment; a "Pegadinha de prova" do art. 34 (ISS Guarulhos, Q116) já está logo abaixo.
-
-> [!tip]- Lupa de prova: Split payment: primeira parcela × todas as parcelas
-> **O padrão:** questão "incorreto afirmar" com quatro alternativas que reproduzem o split e uma que troca o momento no pagamento parcelado. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (D) "a segregação e o recolhimento do IBS e da CBS deverão ser efetuados de forma antecipada na primeira parcela paga pelo adquirente" no lugar de "proporcional em todas as parcelas".
-> **Como resolver:** art. 34, II: no pagamento parcelado, a segregação e o recolhimento são proporcionais em todas as parcelas; art. 34, V: os prestadores segregam e recolhem, mas não são responsáveis tributários (por isso a alternativa E está correta).
-
-> [!tip]- Lupa de prova: Split payment simplificado: quatro dispositivos numa questão
-> **O padrão:** uma única questão testa o mecanismo do split por inteiro: as quatro alternativas apontam para quatro dispositivos diferentes. (padrão de 1 prova, não confirmado)
-> **A armadilha:** cada errada nega um efeito que a lei prevê: "bloqueia a liquidação" em vez de "implica opção pelo simplificado"; "responsáveis solidários" em vez de "segregam e recolhem, sem serem responsáveis"; "sem consulta prévia" em vez de consulta ao sistema.
-> **Como resolver:** sem identificação dos valores, vale o simplificado (§2º-A); o simplificado não gera crédito ao adquirente (§7º, II); os prestadores segregam e recolhem, mas não são responsáveis tributários (art. 34, V); o padrão consulta o CGIBS e a RFB antes de liberar (art. 32).
-
-⚠️ **Pegadinha de prova** (captura 20/09, ISS Guarulhos, Q116, "é incorreto afirmar"): o gabarito é a alternativa que manda segregar e recolher, no pagamento parcelado pelo fornecedor, <mark>antecipadamente na primeira parcela</mark>. A dúvida do Pedro era se a alternativa "prestadores de pagamento não serão responsáveis tributários" também estaria errada.
-
-> [!info]- Ponte
-> - Este heading, art. 34, II — o certo é <mark>proporcional em todas as parcelas</mark>; por isso a alternativa da primeira parcela é a incorreta.
-> - Este heading, art. 34, V — os prestadores segregam e recolhem, mas <mark>não são responsáveis tributários</mark>: a alternativa E está **correta**, logo não é a resposta de uma questão "incorreto".
-> - Este heading, art. 33, § 6º e art. 35, § 2º — reproduzem as alternativas A (ato conjunto pode impor o simplificado) e C (implementação gradual por ato conjunto). [[P2 - Reforma Tributária#Split payment (arts. 31 a 35)]], art. 31 — reproduz a B (segregar e recolher na liquidação financeira).
 - **Art. 35:** Executivo e CGIBS aprovam orçamento para o sistema. §1º: o split deve entrar em funcionamento **simultaneamente**, nas operações com adquirentes que não são contribuintes do regime regular, para os principais instrumentos de pagamento (os preponderantes no varejo, §3º). §2º: ato conjunto CGIBS/RFB estabelece a **implementação gradual** e pode prever hipóteses de adoção **facultativa**. *(Resumo LC 214 Tít. I, p. 51)*
 
 > [!quote]- Texto literal: LC 214/2025, arts. 33 a 35 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
@@ -2506,6 +2539,33 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 >
 > § 3º São instrumentos de pagamento eletrônico principais, para fins do disposto no § 1º deste artigo, aqueles preponderantemente utilizados no setor de varejo.
 
+> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q31 (gab. A · oficial)
+> **Trecho usado:** "§2º-A: originar a transação sem identificar os valores de IBS e CBS implica opção pelo simplificado. · §7º: o simplificado… (II) não gera crédito ao adquirente contribuinte do regime regular."
+> **Como cobrou:** troca de termo — a certa é "(A) O procedimento simplificado do split payment é acionado automaticamente quando faltam dados fiscais… o adquirente contribuinte fica impedido de apropriar os valores como crédito". Cada errada contradiz um dispositivo: "(B)" prestadores como "responsáveis tributários solidários" (art. 34, V), "(C)" cálculo da alíquota "sem necessidade de consulta prévia" (art. 32), "(D)" liquidação "bloqueada" (§2º-A: implica opção).
+> **Lastro:** Caderno tipo 3, p. 15 · Q31
+> **Ponte:** [[ERRO REFORMA TRIBUTÁRIA]] tem 4 erros seus em split payment; a "Pegadinha de prova" do art. 34 (ISS Guarulhos, Q116) já está logo abaixo.
+
+> [!tip]- Lupa de prova: Split payment simplificado: quatro dispositivos numa questão
+> **O padrão:** uma única questão testa o mecanismo do split por inteiro: as quatro alternativas apontam para quatro dispositivos diferentes. (padrão de 1 prova, não confirmado)
+> **A armadilha:** cada errada nega um efeito que a lei prevê: "bloqueia a liquidação" em vez de "implica opção pelo simplificado"; "responsáveis solidários" em vez de "segregam e recolhem, sem serem responsáveis"; "sem consulta prévia" em vez de consulta ao sistema.
+> **Como resolver:** sem identificação dos valores, vale o simplificado (§2º-A); o simplificado não gera crédito ao adquirente (§7º, II); os prestadores segregam e recolhem, mas não são responsáveis tributários (art. 34, V); o padrão consulta o CGIBS e a RFB antes de liberar (art. 32).
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q116 (gab. D · preliminar)
+> **Trecho usado:** "(II) pagamento parcelado: de forma proporcional em todas as parcelas"
+> **Como cobrou:** troca de termo — pede o "incorreto"; a "(D)" diz que, no pagamento parcelado pelo fornecedor, a segregação e o recolhimento "deverão ser efetuados de forma antecipada na primeira parcela paga pelo adquirente", e o art. 34, II manda proporcional em todas as parcelas. A, B, C e E são as corretas. A ⚠️ Pegadinha de prova logo abaixo guarda a captura desta mesma questão (e a dúvida sobre a E); não repito o fato aqui.
+> **Lastro:** PDF p. 14 · Q116
+
+> [!tip]- Lupa de prova: Split payment: primeira parcela × todas as parcelas
+> **O padrão:** questão "incorreto afirmar" com quatro alternativas que reproduzem o split e uma que troca o momento no pagamento parcelado. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (D) "a segregação e o recolhimento do IBS e da CBS deverão ser efetuados de forma antecipada na primeira parcela paga pelo adquirente" no lugar de "proporcional em todas as parcelas".
+> **Como resolver:** art. 34, II: no pagamento parcelado, a segregação e o recolhimento são proporcionais em todas as parcelas; art. 34, V: os prestadores segregam e recolhem, mas não são responsáveis tributários (por isso a alternativa E está correta).
+
+⚠️ **Pegadinha de prova** (captura 20/09, ISS Guarulhos, Q116, "é incorreto afirmar"): o gabarito é a alternativa que manda segregar e recolher, no pagamento parcelado pelo fornecedor, <mark>antecipadamente na primeira parcela</mark>. A dúvida do Pedro era se a alternativa "prestadores de pagamento não serão responsáveis tributários" também estaria errada.
+
+> [!info]- Ponte
+> - Este heading, art. 34, II — o certo é <mark>proporcional em todas as parcelas</mark>; por isso a alternativa da primeira parcela é a incorreta.
+> - Este heading, art. 34, V — os prestadores segregam e recolhem, mas <mark>não são responsáveis tributários</mark>: a alternativa E está **correta**, logo não é a resposta de uma questão "incorreto".
+> - Este heading, art. 33, § 6º e art. 35, § 2º — reproduzem as alternativas A (ato conjunto pode impor o simplificado) e C (implementação gradual por ato conjunto). [[P2 - Reforma Tributária#Split payment (arts. 31 a 35)]], art. 31 — reproduz a B (segregar e recolher na liquidação financeira).
 
 ## Recolhimento pelo adquirente e pelo responsável (arts. 36 e 37)
 - [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-11-20
@@ -2629,8 +2689,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 ## Ressarcimento: prazos (art. 39, §§ 3º a 11)
 - [ ] status [dom:: 1] [peso:: 3]
 
-> [!example]- 🗺️ Mapa mental: Erros nos prazos do ressarcimento (art. 39)
-> ![[Mapa de erros - Ressarcimento, prazos (04-11).excalidraw]]
+**A ideia em uma frase:** o prazo para apreciar o pedido <mark style="background:#fff88f">depende de quem pede e do que se pede</mark>: 30, 60 ou 180 dias; se o prazo passa sem resposta, o crédito é ressarcido nos 15 dias seguintes.
 
 | Prazo para apreciar o pedido | Quando |
 | --- | --- |
@@ -2643,6 +2702,8 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - §9º: o saldo credor é corrigido pela **Selic** acumulada mensalmente, <mark style="background:rgba(255,0,0,0.25)">se o pagamento ocorrer a partir do 1º dia do **segundo mês** seguinte ao do pedido</mark>, mais <mark>1% no mês do pagamento</mark>. §11: descumpridos os prazos, a Selic corre **diariamente** desde o início do prazo de apreciação. §10: os prazos ficam **suspensos por até 5 anos**, sem a correção do §9º, se o contribuinte optar pelo **Simples ou MEI** ou por **não ser contribuinte**. *(Resumo LC 214 Tít. I, p. 54)*
 - **Art. 40 — aplicam-se os prazos de 30 e 60 dias** (I) aos créditos de bens e serviços incorporados ao <mark style="background:rgba(255,0,0,0.25)">**ativo imobilizado**</mark>; (II) aos pedidos de valor **igual ou inferior a <mark>150%</mark>** do valor médio mensal da diferença entre créditos apropriados e débitos, calculado sobre os <mark style="background:rgba(255,0,0,0.25)">**24 meses anteriores**</mark>, excluídos os créditos do ativo imobilizado. §2º: o regulamento pode prever **estimativas** nos anos iniciais e **ajuste** pela elevação da alíquota do IBS entre <mark>2029 e 2033</mark>. §3º: ajuste por sazonalidade e expansão de empreendimento. §4º: bens de **ativo de contrato, intangível ou financeiro** de concessionárias contam como ativo imobilizado. *(Resumo LC 214 Tít. I, p. 54–55)*
 
+> [!example]- 🗺️ Mapa mental: Erros nos prazos do ressarcimento (art. 39)
+> ![[Mapa de erros - Ressarcimento, prazos (04-11).excalidraw]]
 
 ## Regimes de apuração (arts. 41 a 46)
 - [ ] status [dom:: 1] [peso:: 3]
@@ -2994,8 +3055,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 ## Operacionalização: plataforma, cadastro e documento fiscal (arts. 58 a 62)
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-27
 
-> [!info]- Sinalização do PDF
-> No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
+**A ideia em uma frase:** IBS e CBS funcionam com <mark style="background:#fff88f">uma plataforma, um cadastro e um padrão de documento fiscal</mark>, compartilhados entre todos os entes.
 
 - **Art. 58:** CGIBS e RFB atuam **em conjunto**; o contribuinte acessa apuração e pagamento em **plataforma eletrônica unificada** (gestão compartilhada), com canal de atendimento. §4º: é assegurada a **gratuidade** dos mecanismos de integração sistêmica para os dados e transações mínimos de apuração e obrigações acessórias; o que extrapolar pode ser fornecido **mediante ressarcimento dos custos** (§5º). *(Resumo LC 214 Tít. I, p. 65–66)*
 - **Art. 59 — cadastro com identificação única:** PFs, PJs e entidades sem personalidade sujeitas a IBS e CBS registram-se em cadastro único: **CPF** (PF), **CNPJ** (PJ e entidades) e **CIB** (imóveis rurais e urbanos), administrados pela RFB. §2º: integração, sincronização, cooperação e **compartilhamento obrigatório e tempestivo** entre as administrações tributárias de todos os entes; §3º: gestão compartilhada pelo **CGSIM**. §5º: o **Domicílio Tributário Eletrônico (DTE)** é **unificado** no âmbito do IBS e <mark>obrigatório para todas as PJs sujeitas à inscrição no CNPJ</mark>. *(Resumo LC 214 Tít. I, p. 66–67)*
@@ -3086,6 +3146,8 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 >
 > § 7º O não atendimento ao disposto no caput deste artigo implicará a suspensão temporária das transferências voluntárias.
 
+> [!info]- Sinalização do PDF
+> No resumo VINTEUM, os dispositivos alterados pela LC 227/26 aparecem em verde; esta nota não reproduz essa marcação dispositivo a dispositivo, conferir no PDF.
 
 ## Importações: incidência e bens imateriais e serviços (arts. 63 e 64)
 - [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-27
@@ -3559,7 +3621,7 @@ Fiscalização, lançamento, cobrança, representação administrativa e represe
 ## Fiscalização: omissão de receita e presunções (art. 335)
 - [ ] status [dom:: 1] [peso:: 3]
 
-LC nº 214/2025, art. 335.
+**A ideia em uma frase:** diante de certos sinais na contabilidade, a lei <mark style="background:#fff88f">presume a omissão de receita</mark>, e é o sujeito passivo quem tem de provar o contrário.
 
 <mark style="background:#fff88f">Caracteriza omissão de receita</mark> e ocorrência de operações sujeitas à incidência da CBS e do IBS:
 I - operação com bens materiais ou imateriais, inclusive direitos, ou com serviços sem emissão de documento fiscal ou com documento fiscal inidôneo;
@@ -3576,6 +3638,11 @@ XI - baixa de exigibilidades sem contrapartida de efetiva quitação, reversão 
 XII - valores recebidos pelo contribuinte, informados por instituições financeiras, administradoras de cartão, arranjos de pagamento, intermediação comercial virtual/e-commerce, condomínios comerciais ou outra PJ detentora de informações financeiras, <mark style="background:rgba(255,0,0,0.25)">superiores</mark> ao valor das operações declaradas;
 XIII - receita líquida inferior ao custo dos produtos/mercadorias vendidos ou dos serviços prestados no período analisado.
 
+§ 1º Valor da receita omitida (inclusive por presunções legais específicas) <mark style="background:#fff88f">integra a BC para lançamento da CBS e do IBS</mark> — considerado também para tributos federais.
+§ 2º Ônus da prova de desconstituição das presunções é do <mark style="background:#fff88f">sujeito passivo</mark>.
+§ 3º Momento do fato gerador não identificável → presume-se ocorrido no último dia, na ordem: <mark style="background:rgba(255,0,0,0.25)">(I) período de apuração; (II) exercício; (III) período fiscalizado</mark>.
+§ 4º Local da operação não identificável → domicílio principal do sujeito passivo.
+
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q141, Q144, Q150 e Q153 (gab. C, E, A e C · preliminar)
 > **Trecho usado:** "II - saldo credor na conta caixa · III - manutenção, no passivo, de obrigações já pagas ou cuja exigibilidade não seja comprovada · VIII - suprimento de caixa por administrador, sócio · IX - diferença apurada no controle quantitativo"
 > **Q141 (inciso III) — como cobrou:** conceito — caso de obrigações com fornecedores sem documentação e sem pagamentos: a certa é "(C) passivo fictício, sujeito à realização de procedimentos adicionais de auditoria e fiscalização"; as erradas trocam por "reserva de lucros subavaliada" (A), "ajuste obrigatório de avaliação patrimonial" (B), "despesa antecipada" (D) e "aumento regular de capital social" (E).
@@ -3589,18 +3656,12 @@ XIII - receita líquida inferior ao custo dos produtos/mercadorias vendidos ou d
 > **A armadilha:** (Q141) "reserva de lucros subavaliada", "ajuste obrigatório de avaliação patrimonial", "despesa antecipada" e "aumento regular de capital social" no lugar de passivo fictício.
 > **Como resolver:** inciso III: manter no passivo obrigações já pagas ou sem exigibilidade comprovada caracteriza omissão de receita; § 2º: o ônus de desconstituir a presunção é do sujeito passivo.
 
-§ 1º Valor da receita omitida (inclusive por presunções legais específicas) <mark style="background:#fff88f">integra a BC para lançamento da CBS e do IBS</mark> — considerado também para tributos federais.
-§ 2º Ônus da prova de desconstituição das presunções é do <mark style="background:#fff88f">sujeito passivo</mark>.
-§ 3º Momento do fato gerador não identificável → presume-se ocorrido no último dia, na ordem: <mark style="background:rgba(255,0,0,0.25)">(I) período de apuração; (II) exercício; (III) período fiscalizado</mark>.
-§ 4º Local da operação não identificável → domicílio principal do sujeito passivo.
+LC nº 214/2025, art. 335.
 
 ## Imposto Seletivo: bens e serviços alcançados e administração (arts. 409 a 411)
 - [ ] status [dom:: 0] [peso:: 2]
 
-> [!info] Fonte e data do texto
-> **Lastro:** Prof. Eduardo da Rocha, *LTC – Reforma Tributária para Receita Federal*, aula 7 (Estratégia, PDF de 74 págs.: `inbox/RFB/LTC-Reforma-Consumo/7. Imposto Seletivo - LC 214-25 - At.pdf`), teoria lida inteira (p. 3–44); as páginas citadas nos headings do IS da LC 214 são as desse PDF ("PDF 7"). Questões: só 1 do CEBRASPE, nenhuma da FGV.
-> **Texto literal:** LC 214/2025, arts. 409 a 438, pela página compilada do Planalto (já com a LC 227/2026), baixada em 05/12/2026 (`.vault-meta/leis/`), sem as redações anteriores.
-> **LC 227/2026 no IS (PDF 7, p. 3–4):** art. 414, III, "c" (importação de fumígenos) e VI (valor de mercado); art. 422, §§ 2º (redação) e 5º (bebidas açucaradas no escalonamento); art. 424, I ("primeiro fornecimento"); art. 434, § 2º-A. Ficha: [[02 - Imposto Seletivo (LC 214-25 e LC 227-26)]].
+**A ideia em uma frase:** o Imposto Seletivo incide <mark style="background:#fff88f">uma única vez</mark> sobre sete grupos de bens e serviços prejudiciais à saúde ou ao meio ambiente, e quem o administra é a RFB.
 
 - **Incidência** (art. 409): produção, extração, comercialização ou importação de bens e serviços **prejudiciais à saúde ou ao meio ambiente**: os bens da NCM/SH e o **carvão mineral**, e os serviços do **Anexo XVII**, de sete grupos (§ 1º): (I) veículos; (II) embarcações e aeronaves; (III) produtos fumígenos; (IV) bebidas alcoólicas; (V) bebidas açucaradas; (VI) bens minerais; (VII) concursos de prognósticos e *fantasy sport* (PDF 7, p. 5–6).
 - ⚠️ **Embalagem primária** (§ 2º): só os <mark>fumígenos e as bebidas alcoólicas</mark> (incisos III e IV) exigem estar em embalagem primária, a que tem contato direto com o produto e vai ao consumidor final. O esquema do próprio PDF (p. 44) põe a embalagem nas bebidas **açucaradas**: é erro, vale a lei.
@@ -3639,11 +3700,15 @@ XIII - receita líquida inferior ao custo dos produtos/mercadorias vendidos ou d
 > - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]] — a competência da União e as sete regras do § 6º que a LC 214 executa.
 > - [[P2 - Reforma Tributária#Imposto Seletivo: incidência única, fato gerador e base de cálculo]] — quando o IS nasce e sobre quanto incide.
 
+> [!info] Fonte e data do texto
+> **Lastro:** Prof. Eduardo da Rocha, *LTC – Reforma Tributária para Receita Federal*, aula 7 (Estratégia, PDF de 74 págs.: `inbox/RFB/LTC-Reforma-Consumo/7. Imposto Seletivo - LC 214-25 - At.pdf`), teoria lida inteira (p. 3–44); as páginas citadas nos headings do IS da LC 214 são as desse PDF ("PDF 7"). Questões: só 1 do CEBRASPE, nenhuma da FGV.
+> **Texto literal:** LC 214/2025, arts. 409 a 438, pela página compilada do Planalto (já com a LC 227/2026), baixada em 05/12/2026 (`.vault-meta/leis/`), sem as redações anteriores.
+> **LC 227/2026 no IS (PDF 7, p. 3–4):** art. 414, III, "c" (importação de fumígenos) e VI (valor de mercado); art. 422, §§ 2º (redação) e 5º (bebidas açucaradas no escalonamento); art. 424, I ("primeiro fornecimento"); art. 434, § 2º-A. Ficha: [[02 - Imposto Seletivo (LC 214-25 e LC 227-26)]].
 
 ## Imposto Seletivo: incidência única, fato gerador e base de cálculo
 - [ ] status [dom:: 1] [peso:: 3]
 
-LC nº 214/2025, arts. 412 e 415; EC nº 132/2023.
+**A ideia em uma frase:** o Imposto Seletivo é cobrado <mark style="background:#fff88f">uma única vez</mark>, sem crédito para trás nem para a frente; a base depende de a alíquota ser um percentual do valor ou um valor fixo por quantidade.
 
 IS incide <mark style="background:#fff88f">uma única vez</mark> sobre o bem ou serviço: veda aproveitamento de crédito de operações anteriores e geração de créditos para operações posteriores.
 ⚠️ Ao contrário do ICMS e do IPI, o IS não opera na lógica débito/crédito.
@@ -3730,6 +3795,8 @@ Não integram a BC do IS: IBS e CBS; bonificações e descontos incondicionais q
 > II - Imposto sobre Serviços de Qualquer Natureza (ISS), previsto no inciso III do art. 156 da Constituição Federal.
 >
 > Art. 418. As devoluções de bens vendidos geram direito ao abatimento do valor do Imposto Seletivo cobrado na respectiva operação no período de apuração em que ocorreu a devolução ou nos subsequentes.
+
+LC nº 214/2025, arts. 412 e 415; EC nº 132/2023.
 
 ## Imposto Seletivo: não incidência (art. 413)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4546,14 +4613,9 @@ Exceção: comercialização permitida entre estabelecimentos que exerçam ativi
 ## Cesta Básica Nacional e regimes diferenciados (EC 132, arts. 8º e 9º)
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 30–34.*
+**A ideia em uma frase:** a regra é a alíquota cheia, com três descontos principais: <mark style="background:#fff88f">zero</mark> para a Cesta Básica, redução de 60% para os grupos do § 1º e de 30% para profissões intelectuais fiscalizadas por conselho.
 
 **Art. 8º:** fica criada a <mark style="background:#fff88f">Cesta Básica Nacional de Alimentos</mark>, que considera a diversidade regional e cultural da alimentação e garante alimentação saudável e nutricionalmente adequada (art. 6º da CF). LC define os produtos; sobre eles, IBS e CBS têm <mark style="background:#fff88f">alíquota reduzida a zero</mark>.
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q28 (gab. A · preliminar)
-> **Trecho usado:** "Art. 8º: fica criada a Cesta Básica Nacional de Alimentos, que considera a diversidade regional e cultural da alimentação e garante alimentação saudável e nutricionalmente…"
-> **Como cobrou:** literalidade — a certa é "(A) Complementar, e as alíquotas do IBS e da CBS aplicáveis aos produtos dela constantes serão reduzidas a zero"
-> **Lastro:** PDF p. 10 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q28]]
 
 **Art. 9º:** LC pode prever regimes diferenciados, desde que <mark style="background:#fff88f">uniformes em todo o território nacional</mark> e com ajuste das alíquotas de referência para reequilibrar a arrecadação da esfera federativa.
 
@@ -4580,8 +4642,18 @@ Exceção: comercialização permitida entre estabelecimentos que exerçam ativi
 - § 10 (IMPORTANTE no resumo): os regimes diferenciados passam por <mark style="background:#fff88f">avaliação quinquenal</mark> de custo-benefício; lei pode fixar regime de transição para a alíquota padrão (sem observar o § 2º), garantidos os ajustes nas alíquotas de referência. § 11: a avaliação examina o impacto na <mark style="background:#fff88f">igualdade entre homens e mulheres</mark>.
 - § 12: redução de <mark style="background:#fff88f">30%</mark> <mark class="prova" style="background:rgba(0,170,170,0.28)">para serviços de profissão intelectual, de natureza científica, literária ou artística,</mark> <mark style="background:#fff88f">submetidos a fiscalização por conselho profissional</mark>.
 
-⚠️ **Pegadinha de prova** (captura 20/09, ISS Guarulhos): o gabarito juntou o § 12 (<mark>30%</mark> para profissões intelectuais sob conselho profissional, "tais como advogados ou contabilistas") ao § 1º (<mark>60%</mark> para saúde e educação). A alternativa em que ficou a dúvida (30% + <mark>40%</mark> para insumos agropecuários e agrícolas) erra o percentual: insumos agropecuários estão no § 1º, item 11 da tabela, com 60%. As demais trocavam o percentual das profissões (40%, 50%, 20%) e davam 70% a alimentação e higiene pessoal, que estão no § 1º com 60%.
 - § 13: incluem-se (I) entre os medicamentos, composições para nutrição enteral ou parenteral e fórmulas nutricionais para erros inatos do metabolismo; (II) entre os alimentos, sucos naturais sem adição de açúcares e conservantes.
+
+> [!quote]- Texto literal: Art. 9º, § 10 (IMPORTANTE no resumo) (Resumo EC 132, p. 34)
+>
+> §10. Os regimes diferenciados de que trata este artigo serão submetidos a avaliação quinquenal de custo-benefício, podendo a lei fixar regime de transição para a alíquota padrão, não observado o disposto no § 2º, garantidos os respectivos ajustes nas alíquotas de referência.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q28 (gab. A · preliminar)
+> **Trecho usado:** "Art. 8º: fica criada a Cesta Básica Nacional de Alimentos, que considera a diversidade regional e cultural da alimentação e garante alimentação saudável e nutricionalmente…"
+> **Como cobrou:** literalidade — a certa é "(A) Complementar, e as alíquotas do IBS e da CBS aplicáveis aos produtos dela constantes serão reduzidas a zero"
+> **Lastro:** PDF p. 10 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q28]]
+
+⚠️ **Pegadinha de prova** (captura 20/09, ISS Guarulhos): o gabarito juntou o § 12 (<mark>30%</mark> para profissões intelectuais sob conselho profissional, "tais como advogados ou contabilistas") ao § 1º (<mark>60%</mark> para saúde e educação). A alternativa em que ficou a dúvida (30% + <mark>40%</mark> para insumos agropecuários e agrícolas) erra o percentual: insumos agropecuários estão no § 1º, item 11 da tabela, com 60%. As demais trocavam o percentual das profissões (40%, 50%, 20%) e davam 70% a alimentação e higiene pessoal, que estão no § 1º com 60%.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q112 (gab. B · preliminar)
 > **Trecho usado:** "§ 12: redução de 30% para serviços de profissão intelectual, de natureza científica, literária ou artística, submetidos a fiscalização por conselho profissional"
@@ -4594,9 +4666,7 @@ Exceção: comercialização permitida entre estabelecimentos que exerçam ativi
 > **A armadilha:** (A) "em 40% as operações com insumos agropecuários e agrícolas"; (D) "em 70%, as operações com alimentação para humanos e produtos de higiene pessoal".
 > **Como resolver:** § 12: 30% para serviços de profissão intelectual sob conselho profissional; § 1º: 60% para saúde, educação, alimentos, higiene pessoal e insumos agropecuários (itens 1, 2, 8, 9 e 11 da tabela).
 
-> [!quote]- Texto literal: Art. 9º, § 10 (IMPORTANTE no resumo) (Resumo EC 132, p. 34)
->
-> §10. Os regimes diferenciados de que trata este artigo serão submetidos a avaliação quinquenal de custo-benefício, podendo a lei fixar regime de transição para a alíquota padrão, não observado o disposto no § 2º, garantidos os respectivos ajustes nas alíquotas de referência.
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 30–34.*
 
 ## Serviços financeiros e operações com bens imóveis (EC 132, art. 10)
 - [ ] status [dom:: 1] [peso:: 3]
@@ -4644,7 +4714,7 @@ Definições para o art. 156-A, § 6º, II:
 ## Compensações e fundos (EC 132, arts. 7º, 12 a 15)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 30, 35–38.*
+**A ideia em uma frase:** a União põe dinheiro na transição por três vias: compensa a perda com a troca do IPI pelo Imposto Seletivo, banca um <mark style="background:#fff88f">fundo temporário</mark> para os benefícios de ICMS e abastece um fundo permanente, o FNDR.
 
 **Art. 7º (compensação pela troca IPI → Imposto Seletivo):** a partir de <mark style="background:#fff88f">2027</mark> a União compensa eventual redução dos valores entregues pelo art. 159, I e II. Referência: <mark style="background:#fff88f">média de 2022 a 2026</mark> das transferências do IPI, atualizada até 2027 na forma da LC e, a partir de <mark style="background:#fff88f">2028</mark>, pela variação da arrecadação da CBS (alíquota de referência do art. 130 do ADCT); mesmos critérios, prazos e garantias do art. 159, I e II.
 
@@ -4691,10 +4761,12 @@ Definições para o art. 156-A, § 6º, II:
 > **Como cobrou:** conceito — a certa diz: "Nacional de Desenvolvimento Regional, que promoverá a entrega de recursos da União aos Estados e ao Distrito Federal para que, dentre outras ações, promovam ações …"
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q29]]
 
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 30, 35–38.*
+
 ## Disposições finais da EC 132 (arts. 6º, 11, 16 a 23)
 - [ ] status [dom:: 2] [peso:: 3]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 29, 35, 39–41.*
+**A ideia em uma frase:** são as <mark style="background:#fff88f">regras de passagem</mark> da emenda: o que vale até a lei complementar sair, quais projetos o Executivo deve enviar, o que é revogado e quando cada parte entra em vigor.
 
 **Art. 6º (até que LC disponha):** (I) o crédito das parcelas do art. 158, IV, "b" segue critérios e prazos da <mark style="background:#fff88f">LC 63/1990</mark>; (II) a entrega dos recursos do Imposto Seletivo (art. 159, I) segue a <mark style="background:#fff88f">LC 62/1989</mark>; (III) a entrega pelo art. 159, II segue a <mark style="background:#fff88f">LC 61/1989</mark>; (IV) as bases de cálculo da <mark style="background:#fff88f">LC 141/2012</mark> passam a incluir as parcelas do IBS (com acréscimos e deduções do crédito do art. 158, IV, "b") e os valores dos arts. 131 e 132 do ADCT.
 - § 1º: as vinculações de receita de <mark style="background:#fff88f">ICMS e ISS</mark> previstas em legislação até a promulgação passam a valer, no mesmo percentual, sobre a receita do IBS do ente. § 2º: enquanto a legislação dessas vinculações não for alterada.
@@ -4743,6 +4815,8 @@ Definições para o art. 156-A, § 6º, II:
 > II - em 2033, em relação aos arts. 4º e 5º; e
 >
 > III - na data de sua publicação, em relação aos demais dispositivos.
+
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 29, 35, 39–41.*
 
 ## ADCT: Zona Franca de Manaus (art. 92-B)
 - [ ] status [dom:: 1] [peso:: 3]
@@ -4831,7 +4905,7 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 ## ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)
 - [ ] status [dom:: 2] [peso:: 3]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 42–45.*
+**A ideia em uma frase:** a troca é <mark style="background:#fff88f">gradual</mark>: teste em 2026, CBS e Imposto Seletivo em 2027, queda do ICMS e do ISS de 2029 a 2032 e fim dos dois em 2033.
 
 **Art. 124:** a transição para IBS e CBS segue os arts. 125 a 133 do ADCT; a CBS é instituída pela <mark style="background:#fff88f">mesma LC</mark> do IBS.
 
@@ -4842,12 +4916,6 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 | <mark style="background:#fff88f">2027 e 2028</mark> | IBS: <mark style="background:#fff88f">0,05%</mark> estadual + <mark style="background:#fff88f">0,05%</mark> municipal; CBS reduzida em <mark style="background:#fff88f">0,1 ponto percentual</mark> (art. 127) |
 | <mark style="background:#fff88f">2029 a 2032</mark> | Alíquotas de <mark style="background:#fff88f">ICMS e ISS</mark> fixadas em <mark style="background:#fff88f">9/10</mark> (2029), <mark style="background:#fff88f">8/10</mark> (2030), <mark style="background:#fff88f">7/10</mark> (2031) e <mark style="background:#fff88f">6/10</mark> (2032) das fixadas nas respectivas legislações (art. 128) |
 | <mark style="background:#fff88f">2033</mark> | <mark style="background:#fff88f">Extintos ICMS e ISS</mark> (art. 129) |
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q111 (gab. A · preliminar) e IBAM 2026 · Bragança Paulista · Q36 (gab. C · oficial)
-> **Trecho usado:** "2029 a 2032 | Alíquotas de ICMS e ISS fixadas em 9/10 (2029), 8/10 (2030), 7/10 (2031) e 6/10 (2032)"
-> **Q111 (Guarulhos, 2026) — como cobrou:** conceito — a certa é "(A) ela será gradativa, com redução dos tributos atuais e aumento progressivo do novo IBS."; as erradas trocam o ritmo e quem o fixa: "gradativa em relação ao ISS e imediata em relação ao ICMS" (B), "cronograma a ser fixado pelos Estados e Municípios" (C), "de forma imediata a partir de janeiro de 2.027" (D) e "apenas em relação às obrigações acessórias" (E).
-> **Q36 (Bragança, 2026) — como cobrou:** conceito — V/F sobre a transição (gab. C: V, V, V, F). O item I (fiscalizar ISSQN, "gradualmente extinto", e IBS, "implementado de forma progressiva") é o que a nota cobre. Dívida Ativa de ISSQN após a extinção (II) e Certidão Negativa depois da extinção (III) não estão na nota.
-> **Lastro:** Q111: PDF p. 13 · Q111 · Q36: Caderno tipo 3, p. 18 · Q36
 
 **2026 (art. 125):**
 - o valor recolhido é <mark style="background:#fff88f">compensado</mark> <mark class="prova" style="background:rgba(0,170,170,0.28)">com COFINS (art. 195, I, "b"), PIS/COFINS-Importação (art. 195, IV) e PIS (art. 239); sem débitos suficientes, compensa com qualquer outro tributo federal ou é</mark> <mark style="background:#fff88f">ressarcido em até 60 dias</mark>, mediante requerimento;
@@ -4871,16 +4939,6 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 > II - compor o Fundo de Compensação de Benefícios Fiscais ou Financeiro-Fiscais do imposto de que trata o art. 155, II, da Constituição Federal.
 >
 > §4º Durante o período de que trata o caput, os sujeitos passivos que cumprirem as obrigações acessórias relativas aos tributos referidos no caput poderão ser dispensados do seu recolhimento, nos termos de lei complementar.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q125 (gab. D · preliminar)
-> **Trecho usado:** "sem débitos suficientes, compensa com qualquer outro tributo federal ou é ressarcido em até 60 dias"
-> **Como cobrou:** conceito — a certa é "(D) o montante recolhido do IBS e da CBS será compensado com o valor devido, no mesmo período de apuração, a título de PIS e de COFINS ou compensado com débitos de outro tributo federal na hipótese de o contribuinte não apurar valor a recolher"; as erradas trocam quem recolhe ou fecham as saídas: "somente as empresas optantes pelo simples nacional" (A), "exclusivamente pela modalidade de ressarcimento" (B), "somente as empresas tributadas pelo regime do lucro real" (C) e "em hipótese alguma" (E).
-> **Lastro:** PDF p. 16 · Q125
-
-> [!tip]- Lupa de prova: 2026: compensar ou ressarcir, sem "exclusivamente"
-> **O padrão:** a certa descreve a compensação do valor recolhido em 2026 (PIS e COFINS e, sem débitos, outro tributo federal); as erradas restringem quem recolhe ou fecham uma saída só. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (B) "exclusivamente pela modalidade de ressarcimento"; (E) "não será objeto de ressarcimento ou compensação a favor do contribuinte em hipótese alguma"; (A) "somente as empresas optantes pelo simples nacional"; (C) "somente as empresas tributadas pelo regime do lucro real".
-> **Como resolver:** em 2026 o valor recolhido é compensado com COFINS, PIS/COFINS-Importação e PIS; sem débitos suficientes, compensa com qualquer outro tributo federal ou é ressarcido em até 60 dias, mediante requerimento (ADCT, art. 125, §§1º e 2º). "Exclusivamente", "somente" e "em hipótese alguma" não cabem nessa regra.
 
 > [!quote]- Texto literal: Arts. 126 a 129 (IMPORTANTE no art. 126) (Resumo EC 132, pp. 44–45)
 >
@@ -4910,10 +4968,28 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 >
 > Art. 129. Ficam extintos, a partir de 2033, o ICMS e ISS.
 
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q111 (gab. A · preliminar) e IBAM 2026 · Bragança Paulista · Q36 (gab. C · oficial)
+> **Trecho usado:** "2029 a 2032 | Alíquotas de ICMS e ISS fixadas em 9/10 (2029), 8/10 (2030), 7/10 (2031) e 6/10 (2032)"
+> **Q111 (Guarulhos, 2026) — como cobrou:** conceito — a certa é "(A) ela será gradativa, com redução dos tributos atuais e aumento progressivo do novo IBS."; as erradas trocam o ritmo e quem o fixa: "gradativa em relação ao ISS e imediata em relação ao ICMS" (B), "cronograma a ser fixado pelos Estados e Municípios" (C), "de forma imediata a partir de janeiro de 2.027" (D) e "apenas em relação às obrigações acessórias" (E).
+> **Q36 (Bragança, 2026) — como cobrou:** conceito — V/F sobre a transição (gab. C: V, V, V, F). O item I (fiscalizar ISSQN, "gradualmente extinto", e IBS, "implementado de forma progressiva") é o que a nota cobre. Dívida Ativa de ISSQN após a extinção (II) e Certidão Negativa depois da extinção (III) não estão na nota.
+> **Lastro:** Q111: PDF p. 13 · Q111 · Q36: Caderno tipo 3, p. 18 · Q36
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q125 (gab. D · preliminar)
+> **Trecho usado:** "sem débitos suficientes, compensa com qualquer outro tributo federal ou é ressarcido em até 60 dias"
+> **Como cobrou:** conceito — a certa é "(D) o montante recolhido do IBS e da CBS será compensado com o valor devido, no mesmo período de apuração, a título de PIS e de COFINS ou compensado com débitos de outro tributo federal na hipótese de o contribuinte não apurar valor a recolher"; as erradas trocam quem recolhe ou fecham as saídas: "somente as empresas optantes pelo simples nacional" (A), "exclusivamente pela modalidade de ressarcimento" (B), "somente as empresas tributadas pelo regime do lucro real" (C) e "em hipótese alguma" (E).
+> **Lastro:** PDF p. 16 · Q125
+
+> [!tip]- Lupa de prova: 2026: compensar ou ressarcir, sem "exclusivamente"
+> **O padrão:** a certa descreve a compensação do valor recolhido em 2026 (PIS e COFINS e, sem débitos, outro tributo federal); as erradas restringem quem recolhe ou fecham uma saída só. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (B) "exclusivamente pela modalidade de ressarcimento"; (E) "não será objeto de ressarcimento ou compensação a favor do contribuinte em hipótese alguma"; (A) "somente as empresas optantes pelo simples nacional"; (C) "somente as empresas tributadas pelo regime do lucro real".
+> **Como resolver:** em 2026 o valor recolhido é compensado com COFINS, PIS/COFINS-Importação e PIS; sem débitos suficientes, compensa com qualquer outro tributo federal ou é ressarcido em até 60 dias, mediante requerimento (ADCT, art. 125, §§1º e 2º). "Exclusivamente", "somente" e "em hipótese alguma" não cabem nessa regra.
+
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 42–45.*
+
 ## ADCT: alíquotas de referência e Teto de Referência (art. 130)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 45–47.*
+**A ideia em uma frase:** a alíquota de referência é calibrada para <mark style="background:#fff88f">repor a receita</mark> dos tributos que saem; se a arrecadação passar do teto, a alíquota baixa.
 
 **Resolução do Senado** fixa, para todas as esferas, as <mark style="background:#fff88f">alíquotas de referência</mark> de IBS e CBS, observados a forma de cálculo e os limites da LC, para assegurar:
 
@@ -4942,9 +5018,6 @@ Fator de correção aplicado à Receita-Base dos Entes: <mark style="background:
 - § 5º: as alíquotas de referência de <mark style="background:#fff88f">CBS e IBS</mark> são reduzidas se a média da Receita-Base Total entre <mark style="background:#fff88f">2029 e 2033</mark> exceder o Teto de Referência Total.
 - § 6º: as reduções serão definidas de forma que a Receita-Base seja igual ao respectivo Teto de Referência.
 - § 7º: a revisão <mark style="background:#fff88f">não implica</mark> cobrança ou restituição de anos anteriores nem transferência de recursos entre entes. § 8º: entes e Comitê Gestor fornecem informações ao TCU. § 9º: no cálculo, considera-se a arrecadação de IBS e CBS iniciada antes dos períodos dos incisos I a III. § 10: cálculo com base em propostas do Executivo da União e do Comitê Gestor, com compartilhamento de dados.
-
-> [!warning]- Pendência: § 6º
-> O resumo reproduz só o inciso I do § 6º ("definidas de forma a que a Receita-Base seja igual ao respectivo Teto de Referência"). Conferir na CF/ADCT se há incisos seguintes.
 
 > [!quote]- Texto literal: Art. 130, caput e §§ 1º a 6º (ATENÇÃO no § 1º) (Resumo EC 132, pp. 45–47)
 >
@@ -4994,10 +5067,15 @@ Fator de correção aplicado à Receita-Base dos Entes: <mark style="background:
 > **Como cobrou:** Cronograma de transição da Reforma Tributária (ADCT, EC 132/2023) — Trocar o ano de extinção de ICMS/ISS (2033 → 2034) e a data de início efetivo do IS (2027); a certa é "(E) A partir de 2027, será cobrado o novo Imposto Seletivo sobre produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q55]]
 
+> [!warning]- Pendência: § 6º
+> O resumo reproduz só o inciso I do § 6º ("definidas de forma a que a Receita-Base seja igual ao respectivo Teto de Referência"). Conferir na CF/ADCT se há incisos seguintes.
+
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 45–47.*
+
 ## ADCT: distribuição do IBS de 2029 a 2077 (arts. 131 e 132)
 - [ ] status [dom:: 1] [peso:: 3]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 47–49.*
+**A ideia em uma frase:** por quase cinquenta anos, parte do IBS <mark style="background:#fff88f">não vai direto ao destino</mark>: fica retida e é repartida conforme a receita média que cada ente tinha antes.
 
 **Art. 131:** de <mark style="background:#fff88f">2029 a 2077</mark> o produto do IBS é distribuído conforme este artigo.
 
@@ -5034,10 +5112,12 @@ Fator de correção aplicado à Receita-Base dos Entes: <mark style="background:
 >
 > § 3º Lei complementar estabelecerá os critérios para a redução gradativa, entre 2078 e 2097, do percentual de que trata o caput, até a sua extinção.
 
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 47–49.*
+
 ## ADCT: base de cálculo, saldos credores e demais transições (arts. 133 a 137)
 - [ ] status [dom:: 2] [peso:: 3]
 
-*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 50–51.*
+**A ideia em uma frase:** aqui estão os acertos do fim do sistema antigo; o principal é o <mark style="background:#fff88f">saldo credor de ICMS</mark>, que não se perde: depois de homologado, é compensado com IBS.
 
 ⚠️ **Art. 133 (ATENÇÃO do resumo):** IPI, ICMS, ISS, PIS, COFINS e PIS/COFINS-Importação <mark style="background:#fff88f">não integram</mark> a base de cálculo de IBS e CBS.
 
@@ -5089,6 +5169,7 @@ Fator de correção aplicado à Receita-Base dos Entes: <mark style="background:
 > - [[P2 - Reforma Tributária#Saldo credor do ICMS: caracterização e homologação (arts. 132 a 134)]] — a LC 227/26 detalha o procedimento (prazos de pedido/resposta, os dois regimes de homologação) que cumpre esta regra constitucional.
 > - [[P2 - Reforma Tributária#Saldo credor do ICMS: compensação, transferência e ressarcimento (arts. 135 a 141)]] — o detalhe operacional de compensação, transferência e ressarcimento (arts. 135 a 141) que cumpre o § 6º deste artigo.
 
+*Fonte: Resumo EC 132/2023 (VINTEUM Fiscal 4.0), pp. 50–51.*
 
 # LC 227/26 . Comitê Gestor do IBS (CGIBS)
 
@@ -5111,15 +5192,11 @@ Fator de correção aplicado à Receita-Base dos Entes: <mark style="background:
 ## Instituição e natureza jurídica do CGIBS (art. 1º)
 - [x] status [dom:: 5] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo I (Disposições Gerais), art. 1º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.7.
+**A ideia em uma frase:** o CGIBS é uma entidade pública própria, <mark style="background:#fff88f">sem chefe acima dela</mark>: administra o IBS para Estados, DF e Municípios, mas não se subordina a nenhum órgão.
 
 Art. 1º institui o CGIBS como <mark>entidade pública com caráter técnico e operacional, sob regime especial</mark>, com sede e foro no Distrito Federal, dotado de independência técnica, administrativa, orçamentária e financeira, para administrar o IBS (art. 156-A, CF) em competência compartilhada entre Estados, DF e Municípios. Parágrafo único: o CGIBS (I) define diretrizes e coordena, de forma integrada, a atuação das administrações tributárias e Procuradorias dos entes, observadas as competências de cada um; e (II) atua com <mark>ausência de vinculação, tutela ou subordinação hierárquica</mark> a qualquer órgão da administração pública.
 
 ⚠️ Pegadinha de banca: o CGIBS não é órgão de nenhum ente federativo nem "subordinado" a eles — é entidade pública autônoma, de regime especial, compartilhada pelos três níveis.
-
-
-> [!info]- Ponte
-> - [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS]] — mesma entidade e mesma base constitucional (art. 156-B, CF), aqui detalhada pela LC 227/26.
 
 > [!quote]- Texto literal — Art. 1º, caput e parágrafo único (Instituição, regime especial e ausência de subordinação)
 > "Art. 1º É instituído o Comitê Gestor do Imposto sobre Bens e Serviços (CGIBS), entidade pública com caráter técnico e operacional sob regime especial, com sede e foro no Distrito Federal, dotado de independência técnica, administrativa, orçamentária e financeira, relativamente à competência compartilhada para administrar o Imposto sobre Bens e Serviços (IBS), de que trata o art. 156-A da Constituição Federal.
@@ -5127,27 +5204,19 @@ Art. 1º institui o CGIBS como <mark>entidade pública com caráter técnico e o
 > I - definirá as diretrizes e coordenará a atuação, de forma integrada, das administrações tributárias e das Procuradorias dos Estados, do Distrito Federal e dos Municípios, observadas as respectivas competências; e
 > II - terá sua atuação caracterizada pela ausência de vinculação, tutela ou subordinação hierárquica a qualquer órgão da administração pública."
 
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Art. 156-B: Comitê Gestor do IBS]] — mesma entidade e mesma base constitucional (art. 156-B, CF), aqui detalhada pela LC 227/26.
+
+LC nº 227/2026, Título I, Capítulo I (Disposições Gerais), art. 1º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.7.
 
 ---
 
 ## Competências administrativas do CGIBS (art. 2º)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 1] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo II, Seção I (Das Competências do CGIBS), art. 2º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.7-14.
+**A ideia em uma frase:** o CGIBS tem um <mark style="background:#fff88f">núcleo exclusivo</mark> (as 3 competências do caput e a do § 8º) e uma lista ampla de outras 24 atribuições, que não levam esse rótulo.
 
 O caput do art. 2º dá aos Estados, DF e Municípios <mark>3 competências exclusivas</mark>, <mark class="prova" style="background:rgba(0,170,170,0.28)">exercidas de forma integrada só por meio do CGIBS: (I) editar regulamento único e uniformizar a interpretação/aplicação da legislação do IBS; (II) arrecadar, compensar, reter e distribuir o produto da arrecadação; (III) decidir o contencioso administrativo</mark>. O § 8º acrescenta, à parte, uma quarta: <mark>cabe exclusivamente ao CGIBS criar obrigações acessórias do IBS</mark> — os entes federativos não podem fazê-lo.
-
-```flashcard
-front: Quais as 3 competências exercidas exclusivamente por meio do CGIBS (art. 2º)? A fiscalização está entre elas?
-back: (I) regulamento único e uniformização da interpretação da legislação do IBS; (II) arrecadar, compensar, reter e distribuir o produto da arrecadação; (III) decidir o contencioso administrativo. ==A fiscalização não está==: é executada pelos entes e só coordenada pelo CGIBS (art. 4º).
-```
-**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Competências administrativas do CGIBS (art. 2º)" · bizu Guruja RETRI.4632 (05/10/2026)
-
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q117 (gab. A · preliminar)
-> **Trecho usado:** "3 competências exclusivas, exercidas de forma integrada só por meio do CGIBS: (I) editar regulamento único e uniformizar a interpretação/aplicação da legislação do IBS"
-> **Como cobrou:** literalidade — a certa é a "(A)": editar regulamento único e uniformizar a interpretação; "arrecadar o imposto, efetuar as compensações, realizar as retenções"; e "decidir o contencioso administrativo". As erradas inventam atribuições: "dividir a receita arrecadada de acordo com o número de habitantes" e contencioso "conjuntamente com o Conselho Municipal de Tributos" (B), "compensação de ofício" de débitos "nos últimos cinco anos" e contencioso "em caso de empate nos Conselhos" (C, D) e "efetuar a fiscalização dos lançamentos por homologação" (E). A Pegadinha de banca logo abaixo separa as 3 competências exclusivas do caput das 24 do §1º.
-> **Lastro:** PDF p. 14 · Q117
 
 O § 1º acrescenta outras 24 competências, sem repetir a ressalva de exclusividade do caput:
 
@@ -5178,38 +5247,44 @@ O § 1º acrescenta outras 24 competências, sem repetir a ressalva de exclusivi
 | XXIII | instituir programas de incentivo à cidadania e à educação fiscal |
 | XXIV | exercer outras competências conferidas em lei complementar |
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q18 (gab. C · preliminar)
-> **Trecho usado:** "I | harmonizar normas, interpretações, obrigações acessórias e procedimentos com o Executivo federal (regras comuns IBS/CBS)"
-> **Como cobrou:** literalidade — a certa é "(C) atuar, juntamente com o Poder Executivo federal, com vistas a harmonizar normas, interpretações, obrigações acessórias e procedimentos" (§1º, I); a (E) troca "coordenar" por "realizar" fiscalização e cobrança, a (A) põe a inscrição em dívida ativa e a cobrança com o CGIBS e a (B) estende a criação de acessórias a ICMS, IPI e ISS
-> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q18]]
-
 Entre os demais parágrafos: § 3º — controle centralizado das inscrições em dívida ativa, por sistema único. § 4º — o regulamento único define o prazo máximo de cobrança administrativa, <mark>não superior a 12 meses</mark>, contado da constituição definitiva do crédito. § 5º — exaurido esse prazo, a administração tributária encaminha o expediente à procuradoria para cobrança judicial ou extrajudicial. § 7º — CGIBS, RFB e PGFN podem implementar soluções integradas de administração e cobrança (não confundir com o § 8º).
 
 ⚠️ Pegadinha de banca: só as 3 competências do caput (I-III) — mais a do § 8º, isolada — são rotuladas "exclusivas" e exercidas "só por meio do CGIBS"; as 24 do § 1º não repetem essa ressalva.
-
-> [!quote]- Texto literal — Art. 2º, § 4º e § 8º (p.14)
-> "§ 4º O regulamento único do IBS definirá o prazo máximo para a realização das atividades de cobrança administrativa, desde que não superior a 12 (doze) meses, contado da constituição definitiva do crédito tributário." (...) "§ 8º Cabe exclusivamente ao CGIBS a criação de obrigações acessórias relativas ao IBS."
 
 > [!tip]- Lupa: competência exclusiva × competência do § 1º
 > **A ideia em uma frase:** o art. 2º tem dois "andares" de competência — um núcleo duro e exclusivo (caput + § 8º) e uma lista ampla de atribuições operacionais (§ 1º) que não carrega o mesmo rótulo.
 > **O passo a passo:** (1) o caput fixa 3 competências como exclusivas dos entes exercidas só via CGIBS — regulamento único/uniformização, arrecadação/compensação/retenção/distribuição, contencioso administrativo; (2) o § 8º isola uma quarta exclusividade, a criação de obrigações acessórias; (3) o § 1º lista mais 24 atribuições (harmonização, cessão de servidores, Escola Nacional de Tributação, avaliação quinquenal etc.) sem repetir a palavra "exclusivamente".
 > **O erro clássico:** afirmar que qualquer competência do § 1º é "exclusiva do CGIBS" nos mesmos termos do caput — a lei reserva esse rótulo só para I-III do caput e para o § 8º.
 
+> [!quote]- Texto literal — Art. 2º, § 4º e § 8º (p.14)
+> "§ 4º O regulamento único do IBS definirá o prazo máximo para a realização das atividades de cobrança administrativa, desde que não superior a 12 (doze) meses, contado da constituição definitiva do crédito tributário." (...) "§ 8º Cabe exclusivamente ao CGIBS a criação de obrigações acessórias relativas ao IBS."
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q18 (gab. C · preliminar)
+> **Trecho usado:** "I | harmonizar normas, interpretações, obrigações acessórias e procedimentos com o Executivo federal (regras comuns IBS/CBS)"
+> **Como cobrou:** literalidade — a certa é "(C) atuar, juntamente com o Poder Executivo federal, com vistas a harmonizar normas, interpretações, obrigações acessórias e procedimentos" (§1º, I); a (E) troca "coordenar" por "realizar" fiscalização e cobrança, a (A) põe a inscrição em dívida ativa e a cobrança com o CGIBS e a (B) estende a criação de acessórias a ICMS, IPI e ISS
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q18]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q117 (gab. A · preliminar)
+> **Trecho usado:** "3 competências exclusivas, exercidas de forma integrada só por meio do CGIBS: (I) editar regulamento único e uniformizar a interpretação/aplicação da legislação do IBS"
+> **Como cobrou:** literalidade — a certa é a "(A)": editar regulamento único e uniformizar a interpretação; "arrecadar o imposto, efetuar as compensações, realizar as retenções"; e "decidir o contencioso administrativo". As erradas inventam atribuições: "dividir a receita arrecadada de acordo com o número de habitantes" e contencioso "conjuntamente com o Conselho Municipal de Tributos" (B), "compensação de ofício" de débitos "nos últimos cinco anos" e contencioso "em caso de empate nos Conselhos" (C, D) e "efetuar a fiscalização dos lançamentos por homologação" (E). A Pegadinha de banca logo abaixo separa as 3 competências exclusivas do caput das 24 do §1º.
+> **Lastro:** PDF p. 14 · Q117
+
+```flashcard
+front: Quais as 3 competências exercidas exclusivamente por meio do CGIBS (art. 2º)? A fiscalização está entre elas?
+back: (I) regulamento único e uniformização da interpretação da legislação do IBS; (II) arrecadar, compensar, reter e distribuir o produto da arrecadação; (III) decidir o contencioso administrativo. ==A fiscalização não está==: é executada pelos entes e só coordenada pelo CGIBS (art. 4º).
+```
+**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Competências administrativas do CGIBS (art. 2º)" · bizu Guruja RETRI.4632 (05/10/2026)
+
+LC nº 227/2026, Título I, Capítulo II, Seção I (Das Competências do CGIBS), art. 2º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.7-14.
+
 ---
 
 ## Diretrizes de fiscalização compartilhada e delegação (arts. 3º a 6º)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo II, Seção II (Das Diretrizes para a Fiscalização e a Cobrança Compartilhadas e Coordenadas do IBS), arts. 3º a 6º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.19-24.
+**A ideia em uma frase:** cada ente pode fiscalizar quem está no seu território ou lhe destina operações; quando mais de um quer fiscalizar, o CGIBS coordena e só <mark style="background:#fff88f">um titular e um cotitular</mark> conduzem.
 
 Art. 3º: a administração tributária de cada ente pode fiscalizar sujeitos passivos (I) situados no seu território, ainda que realizem operações destinadas a outros entes; ou (II) em qualquer localidade, se a operação for destinada ao seu território (ou houver indício disso) ou por <mark>delegação</mark> do ente competente.
-
-```flashcard
-front: Quando uma administração tributária pode fiscalizar sujeito passivo fora do seu território?
-back: Quando a operação é **destinada ao seu território** (inclusive se houver só **indício** disso) ou por **delegação** do ente competente (art. 3º, II).
-```
-**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Diretrizes de fiscalização compartilhada e delegação (arts. 3º a 6º)" · bizu Guruja RETRI.4632 (05/10/2026)
-
 
 Art. 4º: o CGIBS coordena a fiscalização entre os entes, <mark>vedada a segregação de fiscalização por atividade econômica, porte do sujeito passivo ou outro critério</mark>. § 1º: multa punitiva e juros de mora sobre ela pertencem ao ente que promoveu a fiscalização. §§ 2º-3º tratam da fiscalização concomitante por 2 ou mais entes — regime de <mark>titular, cotitular e participante</mark>: regra geral, 1 titular e 1 cotitular de esferas federativas diversas; exceção, se for o DF ou não houver interessado de esfera diversa, titular e cotitular podem ser da mesma esfera; as demais administrações que se habilitarem viram "participantes", e há <mark>delegação presumida</mark> para quem não se habilitar, salvo manifestação em contrário no prazo regulamentar. O lançamento é feito pelo somatório das alíquotas do Município e do Estado de destino, com créditos individualizados por ente, desde que ao menos um titular/cotitular tenha se habilitado ou recebido delegação.
 
@@ -5219,20 +5294,28 @@ Art. 6º: as regras dos arts. 3º a 5º aplicam-se também aos créditos do IBS 
 
 ⚠️ Pegadinha de banca: a regra geral é 1 titular + 1 cotitular de esferas **diversas**; só na exceção (DF, ou ausência de interessado de esfera diversa) é que titular e cotitular podem ser da **mesma** esfera.
 
-> [!quote]- Texto literal — Art. 4º, § 3º, I (p.21)
-> "em relação a cada procedimento fiscalizatório, haverá somente uma administração tributária titular e uma cotitular, de esferas federativas diversas, exceto quando se tratar do Distrito Federal ou não houver administrações tributárias de esferas diversas interessadas em participar do procedimento."
-
 > [!tip]- Lupa: titular, cotitular e participante na fiscalização compartilhada
 > **A ideia em uma frase:** quando mais de um ente quer fiscalizar o mesmo sujeito passivo pelos mesmos fatos, a lei elege só 2 "donos" do procedimento e trata o resto como coadjuvante.
 > **O passo a passo:** (1) regra geral — 1 administração titular + 1 cotitular, de esferas diferentes; (2) exceção — se for o DF, ou não houver interessado de esfera diversa, titular e cotitular podem ser da mesma esfera; (3) quem mais se habilitar vira "participante", sem status de titular/cotitular; (4) quem não se habilitar tem delegação presumida aos titular/cotitular, salvo manifestação expressa em contrário; (5) o lançamento final soma as alíquotas do Município e do Estado de destino, com créditos individualizados por ente.
 > **O erro clássico:** achar que "participante" também lança tributo — só titular e cotitular lançam; os demais, se não se habilitarem, são só considerados como tendo delegado a competência.
+
+> [!quote]- Texto literal — Art. 4º, § 3º, I (p.21)
+> "em relação a cada procedimento fiscalizatório, haverá somente uma administração tributária titular e uma cotitular, de esferas federativas diversas, exceto quando se tratar do Distrito Federal ou não houver administrações tributárias de esferas diversas interessadas em participar do procedimento."
+
+```flashcard
+front: Quando uma administração tributária pode fiscalizar sujeito passivo fora do seu território?
+back: Quando a operação é **destinada ao seu território** (inclusive se houver só **indício** disso) ou por **delegação** do ente competente (art. 3º, II).
+```
+**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Diretrizes de fiscalização compartilhada e delegação (arts. 3º a 6º)" · bizu Guruja RETRI.4632 (05/10/2026)
+
+LC nº 227/2026, Título I, Capítulo II, Seção II (Das Diretrizes para a Fiscalização e a Cobrança Compartilhadas e Coordenadas do IBS), arts. 3º a 6º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.19-24.
 
 ---
 
 ## Órgãos do CGIBS, sigilo e conflito de interesses (art. 7º)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo III, Seção I (Dos Órgãos do CGIBS), art. 7º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.24-28.
+**A ideia em uma frase:** o CGIBS tem <mark style="background:#fff88f">sete órgãos</mark>, com o Conselho Superior no topo, e quem trabalha nele deve sigilo fiscal e responde por conflito de interesses durante e depois do cargo.
 
 Art. 7º define os <mark>7 órgãos da estrutura básica</mark> do CGIBS: Conselho Superior; Presidência e Vice-Presidência; Diretoria Executiva e suas diretorias; Secretaria-Geral; Assessoria de Relações Institucionais e Interfederativas; Corregedoria; e Auditoria Interna. §§ 1º-2º: sigilo fiscal obrigatório a membros, empregados e servidores do CGIBS, inclusive <mark>após o desligamento</mark>, sob pena de responsabilização civil, administrativa, tributária e penal.
 
@@ -5276,26 +5359,42 @@ Os §§ 3º a 6º tratam de <mark>conflito de interesses</mark> em dois blocos t
 
 § 6º: o conflito de interesses é precedido de manifestação de comissão de ética (regimento interno); enquanto não instituída, aplica-se a Lei nº 12.813/2013, sem prejuízo de compensação remuneratória em quarentena.
 
-> [!quote]- Texto literal — Art. 7º, §§ 1º e 2º (sigilo, p.24)
-> "§ 1º Os membros dos órgãos indicados no caput deste artigo, os empregados contratados e os servidores em exercício no CGIBS deverão resguardar o sigilo fiscal e adotar medidas de segurança adequadas para proteger as informações fiscais sob sua responsabilidade (...). § 2º O disposto no § 1º deste artigo aplica-se, inclusive, após o desligamento das pessoas nele indicadas do CGIBS, sob pena de responsabilização civil, administrativa, tributária e penal."
-
 > [!tip]- Lupa: conflito de interesses — durante × após o exercício
 > **A ideia em uma frase:** a lei protege o CGIBS tanto de quem já está lá quanto de quem acabou de sair, com regras e prazos diferentes para cada momento.
 > **O passo a passo:** (1) durante o cargo, § 3º, 7 vedações amplas; (2) ao sair, só a vedação de usar informação privilegiada "sobrevive" sem prazo (§ 5º, I — a qualquer tempo); (3) as demais 3 hipóteses do § 5º valem só nos 6 meses seguintes à saída (prestar serviço a quem teve relação relevante, assumir cargo/vínculo em área relacionada, contratar ou intervir perante quem teve relação relevante); (4) ambos os blocos ressalvam a docência.
 > **O erro clássico:** aplicar o prazo de 6 meses do § 5º também à vedação de divulgar informação privilegiada — essa é vedada a qualquer tempo, sem prazo.
 
+> [!quote]- Texto literal — Art. 7º, §§ 1º e 2º (sigilo, p.24)
+> "§ 1º Os membros dos órgãos indicados no caput deste artigo, os empregados contratados e os servidores em exercício no CGIBS deverão resguardar o sigilo fiscal e adotar medidas de segurança adequadas para proteger as informações fiscais sob sua responsabilidade (...). § 2º O disposto no § 1º deste artigo aplica-se, inclusive, após o desligamento das pessoas nele indicadas do CGIBS, sob pena de responsabilização civil, administrativa, tributária e penal."
+
 > [!info]- Ponte
 > - [[Claude - P2 - Reforma Tributária#05/10]] — aula do tutor sobre os órgãos (analogia da S.A., Palácio da Memória e pegadinhas).
 > - [[2026-09-15 Reforma Tributária]] — caderno testou "Estrutura Organizacional do CGIBS (arts. 7º a 39)" e errou 15/21 (71%), a maior massa de erro do caderno.
+
+LC nº 227/2026, Título I, Capítulo III, Seção I (Dos Órgãos do CGIBS), art. 7º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.24-28.
 
 ---
 
 ## Conselho Superior do CGIBS: composição e eleições (arts. 8º e 9º)
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do CGIBS), arts. 8º e 9º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.29-34.
+**A ideia em uma frase:** o Conselho Superior tem 54 membros, <mark style="background:#fff88f">metade dos Estados e metade dos Municípios</mark>; os Estados indicam os seus, e os Municípios elegem os deles em duas eleições.
 
 Art. 8º: composição de <mark>54 membros</mark> titulares (+ suplentes) em 2 grupos — <mark>27</mark> representantes de cada Estado e do DF (indicados pelo chefe do Executivo) e <mark>27</mark> representantes do conjunto dos Municípios e do DF, eleitos: <mark>14</mark> por voto igual de cada Município (chapas da <mark>CNM</mark>) e <mark>13</mark> por voto ponderado pela população (chapas da <mark>FNP</mark>). O DF tem assento nos <mark>dois</mark> grupos.
+
+Mecânica eleitoral (§§ 2º a 11): eleições distintas e eletrônicas (só o chefe do Executivo municipal em exercício vota); garantida representação mínima de <mark>1 Município por região</mark> do País (DF pode representar o Centro-Oeste); processo eleitoral único, organizado pela CNM (14 membros) e pela FNP (13 membros); cada Município só indica 1 membro; chapas em número mínimo de <mark>2</mark>, cada titular com <mark>2 suplentes de Municípios distintos</mark>; vence quem obtiver mais de <mark>50%</mark> dos votos válidos, senão 2º turno entre as 2 mais votadas; § 8º — o DF <mark>não</mark> vota nessas eleições municipais; acompanhamento por 4 membros do próprio Conselho, escolhidos pelos 27 representantes municipais; foro: circunscrição judiciária de Brasília/DF.
+
+*Chapa = lista fechada de candidatos que concorre em bloco. <mark>CNM</mark> = Confederação Nacional de Municípios (<span class="g-num">14</span> titulares, voto igual); <mark>FNP</mark> = Frente Nacional de Prefeitas e Prefeitos (<span class="g-num">13</span> titulares, voto ponderado pela população). Cada titular tem <span class="g-num">2 suplentes</span> de Municípios distintos (§ 5º, II). <span class="g-cond">O DF não vota</span> nessa eleição (§ 8º).* — LC 227/2026, art. 8º, §§ 5º a 8º (PDF p. 30–31)
+
+Art. 9º: membros escolhidos entre cidadãos de reputação ilibada e notório conhecimento em administração tributária. Estados/DF: quem ocupa, na indicação, o cargo de Secretário de Fazenda/Finanças/Tributação (ou similar, autoridade máxima da administração tributária do ente). Municípios/DF: vínculo de subordinação hierárquica ao ente + ao menos 1 de 3 requisitos — Secretário/cargo similar; ou <mark>10 anos</mark> em cargo efetivo de autoridade fiscal; ou <mark>4 anos</mark> em cargos de direção/chefia/assessoramento superior. § 1º: cumulativamente, formação superior compatível + não inelegibilidade (LC 64/1990, art. 1º, I). § 2º: mandato de <mark>2 anos</mark>; perda do cargo só por renúncia, condenação transitada em julgado (pena privativa de liberdade ou improbidade administrativa), pena demissória em PAD no ente de origem, sanção disciplinar no CGIBS (conflito de interesses do art. 7º ou falta grave tipificada em resolução) ou perda de vínculo com a esfera representada.
+
+> [!tip]- Lupa: fluxo eleitoral dos representantes municipais (CNM × FNP)
+> **A ideia em uma frase:** os 27 assentos municipais se dividem em duas eleições paralelas, cada uma com sua associação organizadora e seu critério de voto.
+> **O passo a passo:** (1) CNM organiza a eleição dos 14 membros por voto igual (1 Município = 1 voto); (2) FNP organiza a eleição dos 13 membros por voto ponderado pela população; (3) em cada eleição, chapas (mín. 2) disputam mais de 50% dos votos válidos, com 2º turno se ninguém atingir esse percentual; (4) se a chapa vencedora não atingir o piso de representatividade, reabre-se a eleição para a outra associação também apresentar chapa.
+> **O erro clássico:** trocar o critério do piso entre as duas eleições — <mark>30% dos Municípios</mark> é o piso da eleição da CNM (voto igual); <mark>30% da população</mark> é o piso da eleição da FNP (voto ponderado) — não são intercambiáveis.
+
+> [!quote]- Texto literal — Art. 8º, caput, e § 7º (composição e quórum eleitoral, p.29-31)
+> "I - 27 (vinte e sete) membros e respectivos suplentes, representantes de cada Estado e do Distrito Federal; e II - 27 (vinte e sete) membros e respectivos suplentes, representantes do conjunto dos Municípios e do Distrito Federal." (...) "§ 7º Na hipótese de a chapa mais bem votada nas eleições de que tratam os §§ 5º e 6º deste artigo não angariar votos correspondentes a pelo menos 30% (trinta por cento) do total de Municípios do País ou 30% (trinta por cento) da população do País, respectivamente, será reaberto o prazo e facultada a apresentação de uma chapa também pela outra associação, procedendo-se a nova eleição."
 
 ```flashcard
 front: O Conselho Superior do CGIBS tem 54 membros. Como são escolhidos os 27 representantes dos Municípios?
@@ -5303,30 +5402,17 @@ back: **14** por voto **igualitário** (chapas da CNM) e **13** por voto **ponde
 ```
 **Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Conselho Superior do CGIBS: composição e eleições (arts. 8º e 9º)" · bizu Guruja RETRI.4632 (05/10/2026)
 
-
-Mecânica eleitoral (§§ 2º a 11): eleições distintas e eletrônicas (só o chefe do Executivo municipal em exercício vota); garantida representação mínima de <mark>1 Município por região</mark> do País (DF pode representar o Centro-Oeste); processo eleitoral único, organizado pela CNM (14 membros) e pela FNP (13 membros); cada Município só indica 1 membro; chapas em número mínimo de <mark>2</mark>, cada titular com <mark>2 suplentes de Municípios distintos</mark>; vence quem obtiver mais de <mark>50%</mark> dos votos válidos, senão 2º turno entre as 2 mais votadas; § 8º — o DF <mark>não</mark> vota nessas eleições municipais; acompanhamento por 4 membros do próprio Conselho, escolhidos pelos 27 representantes municipais; foro: circunscrição judiciária de Brasília/DF.
-
-Art. 9º: membros escolhidos entre cidadãos de reputação ilibada e notório conhecimento em administração tributária. Estados/DF: quem ocupa, na indicação, o cargo de Secretário de Fazenda/Finanças/Tributação (ou similar, autoridade máxima da administração tributária do ente). Municípios/DF: vínculo de subordinação hierárquica ao ente + ao menos 1 de 3 requisitos — Secretário/cargo similar; ou <mark>10 anos</mark> em cargo efetivo de autoridade fiscal; ou <mark>4 anos</mark> em cargos de direção/chefia/assessoramento superior. § 1º: cumulativamente, formação superior compatível + não inelegibilidade (LC 64/1990, art. 1º, I). § 2º: mandato de <mark>2 anos</mark>; perda do cargo só por renúncia, condenação transitada em julgado (pena privativa de liberdade ou improbidade administrativa), pena demissória em PAD no ente de origem, sanção disciplinar no CGIBS (conflito de interesses do art. 7º ou falta grave tipificada em resolução) ou perda de vínculo com a esfera representada.
-
-> [!quote]- Texto literal — Art. 8º, caput, e § 7º (composição e quórum eleitoral, p.29-31)
-> "I - 27 (vinte e sete) membros e respectivos suplentes, representantes de cada Estado e do Distrito Federal; e II - 27 (vinte e sete) membros e respectivos suplentes, representantes do conjunto dos Municípios e do Distrito Federal." (...) "§ 7º Na hipótese de a chapa mais bem votada nas eleições de que tratam os §§ 5º e 6º deste artigo não angariar votos correspondentes a pelo menos 30% (trinta por cento) do total de Municípios do País ou 30% (trinta por cento) da população do País, respectivamente, será reaberto o prazo e facultada a apresentação de uma chapa também pela outra associação, procedendo-se a nova eleição."
-
-> [!tip]- Lupa: fluxo eleitoral dos representantes municipais (CNM × FNP)
-> **A ideia em uma frase:** os 27 assentos municipais se dividem em duas eleições paralelas, cada uma com sua associação organizadora e seu critério de voto.
-> **O passo a passo:** (1) CNM organiza a eleição dos 14 membros por voto igual (1 Município = 1 voto); (2) FNP organiza a eleição dos 13 membros por voto ponderado pela população; (3) em cada eleição, chapas (mín. 2) disputam mais de 50% dos votos válidos, com 2º turno se ninguém atingir esse percentual; (4) se a chapa vencedora não atingir o piso de representatividade, reabre-se a eleição para a outra associação também apresentar chapa.
-> **O erro clássico:** trocar o critério do piso entre as duas eleições — <mark>30% dos Municípios</mark> é o piso da eleição da CNM (voto igual); <mark>30% da população</mark> é o piso da eleição da FNP (voto ponderado) — não são intercambiáveis.
-
-*Chapa = lista fechada de candidatos que concorre em bloco. <mark>CNM</mark> = Confederação Nacional de Municípios (<span class="g-num">14</span> titulares, voto igual); <mark>FNP</mark> = Frente Nacional de Prefeitas e Prefeitos (<span class="g-num">13</span> titulares, voto ponderado pela população). Cada titular tem <span class="g-num">2 suplentes</span> de Municípios distintos (§ 5º, II). <span class="g-cond">O DF não vota</span> nessa eleição (§ 8º).* — LC 227/2026, art. 8º, §§ 5º a 8º (PDF p. 30–31)
-
 > [!info]- Ponte
 > - [[ERRO REFORMA TRIBUTÁRIA#CEBRASPE]] — erro já registrado: a exigência de "notórios conhecimentos de administração tributária" (art. 9º, caput) vale para a composição do Conselho Superior como um todo, não é uma exigência isolada do cargo de Presidente.
+
+LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do CGIBS), arts. 8º e 9º. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.29-34.
 
 ---
 
 ## Conselho Superior do CGIBS: deliberações e competências (arts. 10 e 11)
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do CGIBS), arts. 10 e 11. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.36-38.
+**A ideia em uma frase:** nada passa no Conselho Superior sem o sim dos <mark style="background:#fff88f">dois conjuntos</mark>, o dos Estados e o dos Municípios, e só no dos Estados a população também conta.
 
 Art. 10: a aprovação das deliberações do Conselho Superior exige, <mark>cumulativamente</mark>, dois quóruns: (I) do conjunto Estados+DF — maioria absoluta dos representantes **e** representantes que somem mais de <mark>50% da população</mark> do País; (II) do conjunto Municípios+DF — maioria absoluta dos representantes.
 
@@ -5337,12 +5423,14 @@ Art. 11 lista 22 competências do Conselho Superior — destaque para: eleger/de
 > [!quote]- Texto literal — Art. 10 (p.36)
 > "A aprovação das deliberações do Conselho Superior do CGIBS dar-se-á, cumulativamente, pelos votos: I - em relação ao conjunto dos Estados e do Distrito Federal: a) da maioria absoluta de seus representantes; e b) de representantes de Estados e do Distrito Federal que correspondam a mais de 50% (cinquenta por cento) da população do País; e II - em relação ao conjunto dos Municípios e do Distrito Federal, da maioria absoluta de seus representantes."
 
+LC nº 227/2026, Título I, Capítulo III, Seção II (Do Conselho Superior do CGIBS), arts. 10 e 11. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.36-38.
+
 ---
 
 ## Presidência e Vice-Presidência do CGIBS (arts. 12 a 17)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções I e II (Da Presidência, da Vice-Presidência e da Eleição do Presidente e dos Vice-Presidentes), arts. 12 a 17. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.39-42.
+**A ideia em uma frase:** a Presidência <mark style="background:#fff88f">alterna</mark> entre Estados e Municípios, e os dois Vices se equilibram com ela: o 1º é da esfera diversa, o 2º é da mesma esfera do Presidente.
 
 Art. 12: competências do Presidente — presidir o Conselho Superior (I); coordenar a implantação do CGIBS (II); convocar/presidir as sessões (IV); dar posse aos titulares da Diretoria Executiva, Corregedoria e Auditoria Interna (VI); proclamar o resultado das votações (VII); promulgar as resoluções do Conselho Superior (VIII); representar legalmente o CGIBS (IX); prestar informações à Câmara/Senado/comissões quando convocado (X) e responder pedidos escritos das Mesas dessas Casas (XI); apresentar a anteproposta de orçamento anual (XII).
 
@@ -5354,23 +5442,25 @@ Art. 17: alternância assegurada para a Presidência entre o conjunto Estados+DF
 
 ⚠️ Pegadinha de banca: 1º Vice = esfera **diversa** do Presidente; 2º Vice = **mesma** esfera do Presidente — fácil de trocar.
 
-> [!quote]- Texto literal — Art. 16, § 2º (p.40-41)
-> "É vedada a reeleição para o mesmo cargo na eleição imediatamente subsequente, ressalvada a hipótese de a eleição anterior ter ocorrido para o exercício de mandato com período igual ou inferior a 12 (doze) meses."
-
 > [!tip]- Lupa: perda do cargo do Presidente/Vices — automática × por deliberação
 > **A ideia em uma frase:** nem toda causa de perda do mandato do art. 9º, § 2º opera do mesmo jeito para o Presidente e os Vices — a lei separa o que é automático do que depende de voto do Conselho.
 > **O passo a passo:** (1) renúncia e condenação transitada em julgado (privativa de liberdade ou improbidade) → perda automática; (2) pena demissória em PAD, sanção disciplinar do CGIBS (conflito de interesses ou falta grave) e perda de vínculo com o ente → só operam mediante decisão da maioria absoluta do Conselho Superior.
 > **O erro clássico:** achar que qualquer sanção disciplinar do CGIBS já derruba automaticamente o Presidente — essa hipótese depende da manifestação do Conselho.
 
+> [!quote]- Texto literal — Art. 16, § 2º (p.40-41)
+> "É vedada a reeleição para o mesmo cargo na eleição imediatamente subsequente, ressalvada a hipótese de a eleição anterior ter ocorrido para o exercício de mandato com período igual ou inferior a 12 (doze) meses."
+
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Conselho Superior do CGIBS: composição e eleições (arts. 8º e 9º)]] — os mesmos incisos de perda de cargo (art. 9º, § 2º) reaparecem aqui, para Presidente e Vices.
+
+LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções I e II (Da Presidência, da Vice-Presidência e da Eleição do Presidente e dos Vice-Presidentes), arts. 12 a 17. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.39-42.
 
 ---
 
 ## Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções III e IV (Da Secretaria-Geral e Da Assessoria de Relações Institucionais e Interfederativas), arts. 18 a 20. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.42-44.
+**A ideia em uma frase:** a Secretaria-Geral cuida <mark style="background:#fff88f">da casa por dentro</mark> e é dirigida pelo 2º Vice; a Assessoria cuida da relação com quem está fora e é dirigida pelo 1º Vice.
 
 Art. 18: a Secretaria-Geral, subordinada ao Conselho Superior e <mark>dirigida pelo <mark style="background:rgba(255,0,0,0.25)">2º Vice-Presidente</mark></mark>, cuida do apoio técnico-administrativo ao Conselho Superior e da integração dos órgãos do CGIBS.
 
@@ -5386,12 +5476,14 @@ Art. 20: competências da Assessoria — planejar/coordenar/supervisionar progra
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Diretoria Executiva do CGIBS: competências (art. 27)]] — o art. 20, VII, "a" ressalva expressamente a competência de interlocução da Diretoria Executiva (art. 27, XXIII); mesma pegadinha registrada nos dois headings.
 
+LC nº 227/2026, Título I, Capítulo III, Seção III, Subseções III e IV (Da Secretaria-Geral e Da Assessoria de Relações Institucionais e Interfederativas), arts. 18 a 20. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.42-44.
+
 ---
 
 ## Corregedoria do CGIBS (arts. 21 e 22)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo III, Seção III, Subseção V (Da Corregedoria), arts. 21 e 22. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.44-45.
+**A ideia em uma frase:** a Corregedoria apura a conduta de quem trabalha no CGIBS, e o regime disciplinar <mark style="background:#fff88f">depende do vínculo</mark>: CLT para o empregado próprio, regime do ente de origem para o servidor cedido.
 
 Art. 21: a Corregedoria, subordinada ao Conselho Superior, é responsável pela orientação, apuração e correição disciplinar dos servidores cedidos e dos empregados públicos do CGIBS, por ações preventivas, sindicância e processo administrativo disciplinar (PAD). § 1º: dirigida pelo Corregedor-Geral. § 3º: o cargo de Corregedor-Geral, os cargos diretivos e as estruturas da Corregedoria observam paridade e, nos termos do regimento interno, <mark>alternância</mark> entre os representantes dos dois conjuntos (Estados+DF / Municípios+DF).
 
@@ -5402,12 +5494,14 @@ Art. 22 lista as competências da Corregedoria — instaurar sindicância/PAD, d
 > [!quote]- Texto literal — Art. 22, VII e VIII (p.44-45)
 > "VII - realizar sindicâncias e instaurar processos administrativos disciplinares dos empregados públicos próprios, conforme disposições e procedimentos estabelecidos no regimento interno editado pelo CGIBS, adotando-se o regime disciplinar da Consolidação das Leis do Trabalho (CLT) (...); VIII - determinar a instauração de processos administrativos disciplinares contra servidores públicos cedidos ao CGIBS, que serão processados e julgados por comissão processante integrada por servidores do ente de origem, especialmente convocados pelo Conselho Superior do CGIBS para esse fim, adotando-se o regime disciplinar a que o servidor esteja vinculado no ente de origem."
 
+LC nº 227/2026, Título I, Capítulo III, Seção III, Subseção V (Da Corregedoria), arts. 21 e 22. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.44-45.
+
 ---
 
 ## Auditoria Interna do CGIBS (arts. 23 e 24)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-10-05
 
-LC nº 227/2026, Título I, Capítulo III, Seção III, Subseção VI (Da Auditoria Interna), arts. 23 e 24. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.45-46.
+**A ideia em uma frase:** a Auditoria Interna faz o <mark style="background:#fff88f">controle interno</mark> do CGIBS: fiscaliza os administradores e, se a chefia não age diante de um ilícito, leva o caso ao Conselho Superior.
 
 Art. 23: a Auditoria Interna, subordinada ao Conselho Superior, é responsável pelo controle interno do CGIBS. § 1º: dirigida pelo Auditor Interno-Geral. § 2º: paridade e alternância entre os dois conjuntos (Estados+DF / Municípios+DF). § 3º: <mark>ao menos 30% das vagas ocupadas por mulheres</mark>.
 
@@ -5417,6 +5511,8 @@ Art. 24 lista as competências: fiscalizar os atos dos administradores e o cumpr
 
 > [!quote]- Texto literal — Art. 23, § 3º (p.45)
 > "No preenchimento dos cargos da Auditoria Interna, pelo menos 30% (trinta por cento) das vagas serão ocupadas por mulheres."
+
+LC nº 227/2026, Título I, Capítulo III, Seção III, Subseção VI (Da Auditoria Interna), arts. 23 e 24. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.45-46.
 
 ---
 
@@ -5438,7 +5534,7 @@ Art. 29: incumbências do Diretor-Executivo — convocar/presidir as reuniões d
 ## Diretoria Executiva do CGIBS: competências (art. 27)
 - [ ] status [dom:: 1] [peso:: 3]
 
-LC nº 227/2026, Título I, Capítulo III, Seção IV, Subseção II (Das Competências da Diretoria Executiva), art. 27. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.47-49.
+**A ideia em uma frase:** a Diretoria Executiva é quem <mark style="background:#fff88f">planeja, gere e supervisiona</mark> o dia a dia do IBS, e várias de suas propostas ainda sobem ao Conselho Superior.
 
 Art. 27 lista <mark>27 competências</mark> da Diretoria Executiva, todas "conforme disposto no regimento interno". O verbo predominante é <mark>planejar, gerir e supervisionar</mark> a execução das atividades relativas a: elaboração/divulgação da legislação do IBS, inclusive regulamento único (I); arrecadação, retenções, compensações e distribuição do produto (II); cadastro de contribuintes e documentos fiscais, podendo integrar sistemas com a RFB (III); contencioso administrativo do IBS (IV); atendimento ao público externo (VI); controle centralizado das inscrições em dívida ativa (IX); sistemas de informática do CGIBS (X); intercâmbios com administrações tributárias/Procuradorias e órgãos externos (Ministério Público, União, Judiciário) no combate a crimes contra a ordem tributária (XIV); uniformização da interpretação e aplicação da legislação do IBS (XV). Também: propor diretrizes de registro/controle de informações (V), de cobrança (VII) e de suspensão/extinção/exclusão do crédito tributário (VIII); coordenar a padronização de procedimentos de fiscalização e de análise de restituições (XIII); supervisionar e submeter ao Conselho Superior a estimativa de receita anual do IBS (XVII), os planos nacionais/regionais de ações integradas (XVIII) e a prestação de contas (XX); propor manifestação sobre proposições legislativas de interesse do CGIBS (XXII); definir estratégias de melhoria de resultados (XXIV); e, sobre a <mark>devolução do IBS a pessoas físicas de baixa renda</mark> (cashback), normatizar/coordenar/supervisionar a execução, definir procedimentos de cálculo e pagamento, e elaborar relatórios (XXVI, "a" a "c").
 
@@ -5450,12 +5546,14 @@ Art. 27 lista <mark>27 competências</mark> da Diretoria Executiva, todas "confo
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Secretaria-Geral e Assessoria de Relações Institucionais (arts. 18 a 20)]] — mesma pegadinha em espelho (art. 20, VII, "a" ressalva o art. 27, XXIII).
 
+LC nº 227/2026, Título I, Capítulo III, Seção IV, Subseção II (Das Competências da Diretoria Executiva), art. 27. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.47-49.
+
 ---
 
 ## As diretorias do CGIBS (arts. 30 a 39)
 - [ ] status [dom:: 1] [peso:: 3]
 
-LC nº 227/2026, Título I, Capítulo III, Seção IV, Subseção IV (Das Diretorias), arts. 30 a 39. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.52-58.
+**A ideia em uma frase:** são nove diretorias, cada uma com uma função; a troca mais fácil é a da cobrança: a <mark style="background:#fff88f">administrativa</mark> é da Arrecadação, a judicial é das Procuradorias.
 
 Art. 30 lista as <mark>9 diretorias</mark> que integram a Diretoria Executiva. § 1º: devem manter integração constante com as administrações tributárias e Procuradorias dos entes. § 2º: o Conselho Superior pode redistribuir competências entre elas ou atribuir novas, não previstas expressamente na lei.
 
@@ -5492,12 +5590,14 @@ Art. 30 lista as <mark>9 diretorias</mark> que integram a Diretoria Executiva. �
 > § 1º As diretorias deverão manter constante integração com as administrações tributárias e as Procuradorias dos Estados, do Distrito Federal e dos Municípios, no âmbito de suas competências.
 > § 2º O Conselho Superior do CGIBS poderá redistribuir as competências entre as diretorias previstas nos incisos I a IX do caput deste artigo ou atribuir a elas novas competências não previstas expressamente nesta Lei Complementar nos termos do regimento interno."
 
+LC nº 227/2026, Título I, Capítulo III, Seção IV, Subseção IV (Das Diretorias), arts. 30 a 39. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.52-58.
+
 ---
 
 ## Controle Externo do CGIBS (art. 40)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título I, Capítulo IV (Do Controle Externo do CGIBS), art. 40. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.59-60.
+**A ideia em uma frase:** quem controla o CGIBS por fora são os Tribunais de Contas dos Estados, do DF e dos Municípios, <mark style="background:#fff88f">todos juntos</mark>, em decisão colegiada.
 
 Art. 40: a fiscalização contábil, financeira, orçamentária, operacional e patrimonial do CGIBS (art. 156-B, § 2º, IV, CF) é exercida de forma <mark>coordenada, compartilhada e colegiada pelos Tribunais de Contas dos Estados, do Distrito Federal e dos Municípios</mark> — reunião preferencialmente virtual.
 
@@ -5511,12 +5611,14 @@ Art. 40: a fiscalização contábil, financeira, orçamentária, operacional e p
 > [!info]- Ponte
 > - [[2026-09-15 Reforma Tributária]] — errou 2/3 (67%) nesse tema no caderno de 15/09; até esta rodada, não havia heading correspondente na nota.
 
+LC nº 227/2026, Título I, Capítulo IV (Do Controle Externo do CGIBS), art. 40. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.59-60.
+
 ---
 
 ## Execução orçamentária e gestão fiscal do CGIBS (art. 42 e correlatos)
 - [ ] status [dom:: 1] [peso:: 3]
 
-LC nº 227/2026, Título I, Capítulo V (Dos Instrumentos de Transparência do CGIBS), arts. 41 a 44. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.61-67.
+**A ideia em uma frase:** o CGIBS presta contas em <mark style="background:#fff88f">quatro ritmos</mark>: a cada bimestre, a cada quadrimestre, todo mês e todo ano.
 
 Art. 41: <mark>Relatório Resumido da Execução Orçamentária (RREO)</mark>, elaborado até <mark>30 dias</mark> após o encerramento de cada bimestre (LRF, arts. 52-53, adaptados). Composto de: balanço orçamentário por categoria econômica (I); demonstrativos da execução de receitas — por categoria econômica e fonte, com previsão inicial, previsão atualizada, receita realizada no bimestre e no exercício, e previsão a realizar (II, "a") —, de despesas (II, "b") e por função/subfunção (II, "c"); demonstrativos dos restos a pagar (III).
 
@@ -5526,20 +5628,22 @@ Art. 43: <mark>relatórios mensais</mark>, com no mínimo: recursos efetivamente
 
 Art. 44: <mark>demonstrativos anuais</mark> — balanço patrimonial, demonstração das variações patrimoniais (DVP), demonstração dos fluxos de caixa (DFC), balanço orçamentário e balanço financeiro. Parágrafo único: prestação de contas anual até <mark>30 de abril</mark>, disponibilizada no sítio eletrônico do CGIBS.
 
-> [!quote]- Texto literal — Art. 41, II, "a" (p.61)
-> "demonstrativos da execução das: a) receitas, por categoria econômica e fonte, especificando a previsão inicial, a previsão atualizada para o exercício, a receita realizada no bimestre, a receita realizada no exercício e a previsão da receita a realizar;"
-
 > [!tip]- Lupa: RREO × RGF × relatórios mensais × demonstrativos anuais — periodicidade
 > **A ideia em uma frase:** o CGIBS presta contas em 4 cadências diferentes, cada uma com seu prazo e conteúdo — a banca gosta de trocar o prazo de um instrumento pelo de outro.
 > **O passo a passo:** <mark>bimestral</mark> → RREO (art. 41), publicado em até 30 dias; <mark>quadrimestral</mark> → RGF (art. 42), publicado em até 30 dias; <mark>mensal</mark> → relatório de arrecadação/distribuição (art. 43), sem prazo de publicação fixado na lei; <mark>anual</mark> → demonstrativos contábeis + prestação de contas (art. 44), até 30/04.
 > **O erro clássico:** aplicar o prazo de "30 dias" do RREO/RGF ao relatório mensal (art. 43) — este só tem periodicidade mensal de conteúdo, sem prazo de publicação fixado no texto.
+
+> [!quote]- Texto literal — Art. 41, II, "a" (p.61)
+> "demonstrativos da execução das: a) receitas, por categoria econômica e fonte, especificando a previsão inicial, a previsão atualizada para o exercício, a receita realizada no bimestre, a receita realizada no exercício e a previsão da receita a realizar;"
+
+LC nº 227/2026, Título I, Capítulo V (Dos Instrumentos de Transparência do CGIBS), arts. 41 a 44. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.61-67.
 
 ---
 
 ## Orçamento do CGIBS: receitas, proposta e financiamento (arts. 45 a 48)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título I, Capítulo VI (Do Orçamento do CGIBS), arts. 45 a 48. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.67-70.
+**A ideia em uma frase:** o CGIBS vive de um <mark style="background:#fff88f">percentual do próprio IBS</mark>, retido de cada ente; o Conselho Superior propõe, e os Legislativos podem rejeitar.
 
 Art. 45: receitas/despesas orçamentárias do CGIBS constam de demonstrativos próprios, sujeitos ao Conselho Superior e ao controle interno/externo. § 1º: a receita orçamentária <mark>não inclui</mark> a parcela das receitas custodiadas pelo CGIBS que pertence aos sujeitos passivos ou aos entes. § 2º: as despesas do CGIBS <mark>não entram</mark> nos demonstrativos/relatórios dos entes (Lei nº 4.320/1964 e LRF).
 
@@ -5557,12 +5661,14 @@ Art. 48: financiamento — retenção do percentual do art. 47, I, sobre a arrec
 > [!info]- Ponte
 > - [[2026-09-15 Reforma Tributária]] — o caderno testou "Orçamento (arts. 45-48)" e acertou 100%, mas a nota, até esta rodada, só cobria o art. 42 (heading vizinho) — o acerto merece ser conferido de novo agora que o conteúdo certo está escrito.
 
+LC nº 227/2026, Título I, Capítulo VI (Do Orçamento do CGIBS), arts. 45 a 48. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.67-70.
+
 ---
 
 ## Contratações, publicidade e disposições transitórias do CGIBS (arts. 49 a 53)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título I, Capítulos VII e VIII (Das Contratações e da Publicidade dos Atos Normativos do CGIBS; Disposições Transitórias), arts. 49 a 53. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.70-74.
+**A ideia em uma frase:** enquanto se instala, o CGIBS tem <mark style="background:#fff88f">regras provisórias</mark>: financiamento maior, que cai ano a ano até o teto definitivo, dinheiro da União no começo e servidores requisitados.
 
 Art. 49: licitações e contratações do CGIBS seguem as <mark>normas gerais de licitação e contratação aplicáveis às administrações públicas diretas, autárquicas e fundacionais</mark> de todos os entes. Art. 50: o CGIBS observa o <mark>princípio da publicidade</mark>, veiculando seus atos normativos, inclusive por meio eletrônico.
 
@@ -5574,46 +5680,25 @@ Art. 53: na instituição do órgão, a <mark>Presidência do Conselho Superior 
 
 ⚠️ Pegadinha de banca: o escalonamento do art. 51 não é linear — cai de "até 100%" para "até 50%" e só depois vira um teto fixo por ano (2%→1%→0,67%→0,5%), convergindo para o teto definitivo de 0,2% do art. 47 a partir de 2033.
 
-> [!quote]- Texto literal — Art. 53 (p.74)
-> "Na instituição do órgão, o cargo de Presidente do Conselho Superior do CGIBS caberá a representante do conjunto dos Estados e do Distrito Federal. Parágrafo único. Independentemente de cessão, o CGIBS poderá solicitar a disponibilização imediata de servidores das carreiras de que trata o inciso XVI do § 1º do art. 2º desta Lei Complementar para atuarem provisoriamente na entidade até 30 de junho de 2026, permanecendo o servidor, para todos os efeitos funcionais, vinculado ao ente de origem, inclusive no que tange ao ônus remuneratório e demais encargos legais."
-
 > [!tip]- Lupa: escalonamento do financiamento do CGIBS (2026-2032)
 > **A ideia em uma frase:** o teto de 0,2% do art. 47 só vale em regime de cruzeiro (a partir de 2033) — até lá, a lei dá uma rampa maior para o CGIBS se instalar e depois convergir.
 > **O passo a passo:** 2026 → até 100% do orçamento aprovado; 2027-2028 → até 50%; 2029 → no máximo 2%; 2030 → no máximo 1%; 2031 → no máximo 0,67%; 2032 → no máximo 0,5%; 2033 em diante → teto definitivo de 0,2% (art. 47, I).
 > **O erro clássico:** aplicar o teto de 0,2% (art. 47) já em 2026 — no período de instalação, os limites são os, bem mais altos, do art. 51.
 
+> [!quote]- Texto literal — Art. 53 (p.74)
+> "Na instituição do órgão, o cargo de Presidente do Conselho Superior do CGIBS caberá a representante do conjunto dos Estados e do Distrito Federal. Parágrafo único. Independentemente de cessão, o CGIBS poderá solicitar a disponibilização imediata de servidores das carreiras de que trata o inciso XVI do § 1º do art. 2º desta Lei Complementar para atuarem provisoriamente na entidade até 30 de junho de 2026, permanecendo o servidor, para todos os efeitos funcionais, vinculado ao ente de origem, inclusive no que tange ao ônus remuneratório e demais encargos legais."
+
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Orçamento do CGIBS: receitas, proposta e financiamento (arts. 45 a 48)]] — o art. 51 é a regra de transição do teto de 0,2% fixado no art. 47, I.
 
+LC nº 227/2026, Título I, Capítulos VII e VIII (Das Contratações e da Publicidade dos Atos Normativos do CGIBS; Disposições Transitórias), arts. 49 a 53. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.70-74.
 
 ## Processo administrativo tributário do IBS (LC 227/26)
 - [x] status [dom:: 2] [peso:: 3] [prova:: 2] ✅ 2026-09-22
 
-*Fonte: captura de questão (ISS Guarulhos, Q122, 20/09/2026) e caderno de Reforma de 21/09/2026 (Inéditas AFRFB e FCC SEFAZ CE).*
+**A ideia em uma frase:** no processo do IBS, os prazos correm <mark style="background:#fff88f">só em dias úteis</mark>: 20 dias para impugnar e 10 dias quando a lei não fixa prazo; o que a banca troca são os prazos especiais, os tipos de recurso e quem julga.
 
 <mark class="prova" style="background:rgba(0,170,170,0.28)">Princípios que o processo administrativo tributário do IBS observa, segundo o gabarito:</mark> <mark>simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé</mark>, dentre outros.
-
-⚠️ Alternativas que o gabarito deu como erradas: (A) <mark class="prova" style="background:rgba(0,170,170,0.28)">formação, tramitação e julgamento por sistema eletrônico</mark> <mark>e-CAC da Receita Federal</mark>; (B) intervenção pelo <mark>tomador de serviços ou adquirente</mark> como substituto processual; (C) prazos em <mark>dias corridos</mark>, incluindo o dia da intimação e excluindo o do vencimento; (D) sujeito passivo intimado <mark>15 dias</mark> após a data do comprovante de entrega no DTE ou no sistema de comunicação eletrônica.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q19 (gab. E · preliminar)
-> **Trecho usado:** "Alternativas que o gabarito deu como erradas: (A) formação, tramitação e julgamento por sistema eletrônico e-CAC da Receita Federal"
-> **Como cobrou:** troca de termo — a certa é "(E) o processo terá sua formação, sua tramitação e seu julgamento realizados mediante utilização de sistema eletrônico" (art. 57); a (C) usa dias corridos (são dias úteis, art. 62), a (A) presume a veracidade do documento eletrônico e a (D) fala em recibo de juntada, quando o ato vale pelo protocolo eletrônico
-> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q19]]
-
-> [!tip]- Lupa de prova: PAT do IBS: o art. 57 é a certa, os arts. 58 a 63 são as erradas
-> **O padrão:** duas provas usam o art. 57 (sistema eletrônico do CGIBS): a FCC Q19 como a certa e a Guarulhos Q122 como distrator (e-CAC). As erradas são fabricadas sobre os arts. 58 a 63. (padrão de 2 provas, bancas diferentes)
-> **A armadilha:** (A) "presunção de autoria, de veracidade, de integridade" (o art. 58 só dá valor de original); (B) "áudio visual" e "pré-gravada"; (C) "dias corridos"; (D) "recibo de juntada".
-> **Como resolver:** o texto genérico "sistema eletrônico" é o art. 57; prazo é em dias úteis; o ato eletrônico vale no dia e na hora do envio, comprovado por protocolo (registro de 21/09 em [[ERRO REFORMA TRIBUTÁRIA]]).
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q122 (gab. E · preliminar)
-> **Trecho usado:** "Princípios que o processo administrativo tributário do IBS observa, segundo o gabarito: simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé"
-> **Como cobrou:** rol/lista fechada — a certa é "(E) serão observados diversos princípios, como os da simplicidade, verdade material, ampla defesa, contraditório, publicidade, lealdade e boa-fé, dentre outros." As quatro erradas (A a D) estão no ⚠️ "Alternativas que o gabarito deu como erradas" logo acima; não repito o fato aqui.
-> **Lastro:** PDF p. 15 · Q122
-
-> [!tip]- Lupa de prova: PAT do IBS: cinco alternativas, cinco artigos
-> **O padrão:** cada alternativa aponta para um ponto diferente do PAT (princípios do art. 55, sistema eletrônico, intervenção, prazos, intimação); a certa é a dos princípios. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "e-cac, disponibilizado pela Receita Federal do Brasil" no lugar do sistema do CGIBS; (C) "dias corridos" no lugar de dias úteis; (D) "15 (quinze) dias" no lugar de 10.
-> **Como resolver:** art. 57: sistema eletrônico implementado e gerido pelo CGIBS; art. 62: só dias úteis; LC 214, art. 333, § 2º: intimado após 10 dias; art. 55: o rol dos princípios.
 
 LC nº 227/2026, Título II (Do Processo Administrativo Tributário do IBS), arts. 56 a 102. Abaixo, os artigos onde errei ou fiquei em dúvida no caderno de 21/09/2026, com <mark>o ponto da pegadinha marcado</mark> para a releitura. Fonte do texto: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`.
 
@@ -5627,16 +5712,16 @@ Art. 61 A errônea denominação dada à defesa ou ao recurso <mark>não prejudi
 Art. 62 Na contagem dos prazos processuais previstos neste Título, serão considerados <mark>somente os dias úteis</mark>, excluído o dia do começo e incluído o dia do vencimento, exceto se houver expressa disposição em contrário nesta Lei Complementar ou na Lei Complementar nº 214, de 16 de janeiro de 2025.
 § 4º Se não houver prazo expressamente previsto para a prática do ato a cargo da parte, o prazo será de <mark>10 (dez) dias</mark>.
 
+Art. 63 Consideram-se realizados os atos processuais por meio eletrônico <mark>no dia e na hora do seu envio ao sistema</mark>, o que deverá ser comprovado ao interessado mediante fornecimento de <mark>protocolo eletrônico</mark>.
+LC nº 214/2025, art. 333, § 2º (reproduzido no PDF): Considera-se intimado o sujeito passivo após <mark>10 (dez) dias</mark> contados da data registrada no comprovante de entrega no DTE ou no sistema de comunicação eletrônica, caso o sujeito passivo não efetue a consulta durante esse prazo.
+
+⚠️ Pegadinhas de banca: inventar "presunção de veracidade" dos documentos (art. 58), defesa "em áudio visual" ou sustentação "pré-gravada" (art. 60), <mark>dias corridos</mark> (é dia útil), "recibo de juntada" (o marco é o envio ao sistema, art. 63) e prazo de intimação de 15 dias (são 10).
+
 ```flashcard
 front: Como se contam os prazos do PAT do IBS e qual o prazo supletivo?
 back: Só em **dias úteis**, excluído o dia do começo e incluído o do vencimento; sem prazo expresso para o ato da parte, o prazo é de ==10 dias== (art. 62, caput e § 4º).
 ```
 **Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Processo administrativo tributário do IBS (LC 227/26)" · bizu Guruja RETRI.4632 (05/10/2026)
-
-Art. 63 Consideram-se realizados os atos processuais por meio eletrônico <mark>no dia e na hora do seu envio ao sistema</mark>, o que deverá ser comprovado ao interessado mediante fornecimento de <mark>protocolo eletrônico</mark>.
-LC nº 214/2025, art. 333, § 2º (reproduzido no PDF): Considera-se intimado o sujeito passivo após <mark>10 (dez) dias</mark> contados da data registrada no comprovante de entrega no DTE ou no sistema de comunicação eletrônica, caso o sujeito passivo não efetue a consulta durante esse prazo.
-
-⚠️ Pegadinhas de banca: inventar "presunção de veracidade" dos documentos (art. 58), defesa "em áudio visual" ou sustentação "pré-gravada" (art. 60), <mark>dias corridos</mark> (é dia útil), "recibo de juntada" (o marco é o envio ao sistema, art. 63) e prazo de intimação de 15 dias (são 10).
 
 **Impugnação, tempestividade e diligência (arts. 67 a 71)**
 
@@ -5660,16 +5745,6 @@ Parágrafo único. <mark style="background:rgba(18, 123, 223, 0.55)">Ressalvado 
 
 ⚠️ Pegadinha de banca: controle difuso só vincula o PAT com <mark>trânsito em julgado e resolução do Senado</mark> (inciso III). Mesmo que o STF já trate a decisão difusa como erga omnes (abstrativização), a LC 227 exige a resolução: responder pela letra da lei.
 
-> [!quote]- Texto literal — Art. 74 (Provimentos vinculantes e reserva de jurisdição no PAT)
-> "Art. 74. No âmbito do processo administrativo tributário, serão observados, desde que ausentes fundamentos relevantes para distinção:
-> I - os enunciados das súmulas vinculantes do Supremo Tribunal Federal, na forma do art. 103-A da Constituição Federal;
-> II - as decisões transitadas em julgado proferidas pelo Supremo Tribunal Federal em sede de controle concentrado de constitucionalidade, na forma do § 2º do art. 102 da Constituição Federal;
-> III - as decisões transitadas em julgado proferidas pelo Supremo Tribunal Federal em sede de controle difuso que tenham declarado inconstitucional dispositivo legal cuja execução tenha sido suspensa por resolução do Senado Federal, na forma do inciso X do caput do art. 52 da Constituição Federal;
-> IV - as decisões transitadas em julgado do Supremo Tribunal Federal ou do Superior Tribunal de Justiça proferidas na sistemática da repercussão geral ou dos recursos repetitivos, na forma do inciso III, in fine, do art. 927 e dos arts. 928 e 1.036 a 1.041 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil);
-> V - as súmulas editadas pelo CGIBS, nos termos do § 1º do art. 81 desta Lei Complementar; e
-> VI - as decisões da Câmara Nacional de Integração do Contencioso Administrativo do IBS e da CBS de que trata o art. 323-G da Lei Complementar nº 214, de 16 de janeiro de 2025.
-> Parágrafo único. Ressalvado o disposto neste artigo, é vedado às autoridades julgadoras, no âmbito do processo administrativo tributário, afastar a aplicação ou deixar de observar a legislação tributária sob o fundamento de inconstitucionalidade ou ilegalidade."
-
 **Recursos (arts. 75 a 80)**
 
 Art. 75 [...] poderão ser interpostos os seguintes recursos no âmbito do contencioso administrativo: I - recurso de ofício; II - recurso voluntário; III - recurso de uniformização; e IV - recurso especial, na forma do art. 323-G da Lei Complementar nº 214, de 16 de janeiro de 2025.
@@ -5690,19 +5765,13 @@ Art. 79. Caberá recurso de uniformização, dirigido à <mark>Câmara Superior 
 LC nº 214/2025, art. 323-G. Cabe <mark>recurso especial</mark>, no prazo de <mark>10 (dez) dias úteis</mark>, contra decisão do CGIBS proferida por Câmara Recursal de Julgamento ou por Câmara de Julgamento de primeira instância no rito sumário, ou contra decisão de Câmara, turma de Câmara, turma extraordinária ou turma especial do Conselho Administrativo de Recursos Fiscais (Carf), que conferir à <mark>legislação comum do IBS e da CBS</mark> interpretação do direito divergente [...]. § 1º O recurso de que trata o caput será apreciado pela <mark>Câmara Nacional de Integração do Contencioso Administrativo do IBS e da CBS</mark>.
 Art. 80 Da decisão de qualquer instância administrativa, caberá pedido de retificação para a própria Câmara que a proferiu [...], no prazo de <mark>5 (cinco) dias</mark>, contado da intimação da decisão, exclusivamente para corrigir erro de fato, eliminar contradição ou obscuridade ou suprir omissão [...].
 
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q40 (gab. A · preliminar)
-> **Trecho usado:** "§ 3º Não caberá recurso de ofício: [...] VI - no processo administrativo sujeito ao rito sumário, nos termos do art. 76 desta Lei Complementar."
-> **Como cobrou:** exceção — a certa é "(A) de decisão que aplicar penalidade mais benéfica à conduta infracional… decorrente exclusivamente de alteração superveniente na legislação"
-> **Lastro:** PDF p. 13 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q40]]
+⚠️ Pegadinhas de banca: (1) <mark>uniformização x especial</mark>: o da legislação <mark>específica do IBS</mark> (Câmara Superior, 10 dias) é a uniformização; o da legislação <mark>comum IBS + CBS</mark> (Câmara Nacional, 10 dias úteis) é o especial; (2) o rol de não cabimento do recurso de ofício se amplia por <mark>ato do CGIBS</mark>, não só por lei complementar; (3) o rito sumário não comporta recurso de ofício.
 
 ```flashcard
 front: PAT do IBS: prazos de impugnação, recurso, contrarrazões, retificação e uniformização.
 back: Impugnação **20 dias**; recurso e contrarrazões **20 dias** (em dobro se a vencida for a Fazenda); pedido de retificação **5 dias** (art. 80); recurso de uniformização e contrarrazões **10 dias** (arts. 79 e 80). Todos em dias úteis.
 ```
 **Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Processo administrativo tributário do IBS (LC 227/26)" · bizu Guruja RETRI.4632 (05/10/2026)
-
-
-⚠️ Pegadinhas de banca: (1) <mark>uniformização x especial</mark>: o da legislação <mark>específica do IBS</mark> (Câmara Superior, 10 dias) é a uniformização; o da legislação <mark>comum IBS + CBS</mark> (Câmara Nacional, 10 dias úteis) é o especial; (2) o rol de não cabimento do recurso de ofício se amplia por <mark>ato do CGIBS</mark>, não só por lei complementar; (3) o rito sumário não comporta recurso de ofício.
 
 **Julgadores: requisitos, mandato e perda (arts. 89, 90 e 100 a 101)**
 
@@ -5722,7 +5791,6 @@ Art. 101 Perderá o mandato o membro julgador que: I - empregar meios ilícitos 
 Art. 97 A representação e a defesa jurídica da Fazenda Pública perante as Câmaras de Julgamento serão exercidas por <mark>procuradores dos Estados, do Distrito Federal e dos Municípios ou por autoridade fiscal integrante das administrações tributárias</mark>, nos termos de lei do respectivo ente federativo.
 
 ⚠️ Pegadinha de banca: a palavra <mark>"exclusivamente"</mark> (só procuradores) torna o item errado.
-
 
 > [!tip]- Macetes do PAT do IBS (LC 227/26)
 > **Prazos.** Regra: **20 dias** (impugnação, recurso voluntário, contrarrazões, manifestação após diligência), sempre em **dias úteis** (art. 62). Exceções curtas: **10 dias** (uniformização e contrarrazões, especial em 10 dias úteis, prazo residual sem previsão, intimação presumida no DTE, antecedência da pauta) e **5 dias** (retificação, sanar representação). Fazenda vencida: prazo do recurso **em dobro**.
@@ -5745,10 +5813,39 @@ Art. 97 A representação e a defesa jurídica da Fazenda Pública perante as C�
 > - [[P2 - Reforma Tributária#Órgãos do CGIBS, sigilo e conflito de interesses (art. 7º)]] — o CGIBS, cujo processo a LC 227 disciplina.
 > - [[ERRO REFORMA TRIBUTÁRIA]] — errou em 20/09 (marcou D; gabarito E).
 
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q40 (gab. A · preliminar)
+> **Trecho usado:** "§ 3º Não caberá recurso de ofício: [...] VI - no processo administrativo sujeito ao rito sumário, nos termos do art. 76 desta Lei Complementar."
+> **Como cobrou:** exceção — a certa é "(A) de decisão que aplicar penalidade mais benéfica à conduta infracional… decorrente exclusivamente de alteração superveniente na legislação"
+> **Lastro:** PDF p. 13 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q40]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q19 (gab. E · preliminar)
+> **Trecho usado:** "Alternativas que o gabarito deu como erradas: (A) formação, tramitação e julgamento por sistema eletrônico e-CAC da Receita Federal"
+> **Como cobrou:** troca de termo — a certa é "(E) o processo terá sua formação, sua tramitação e seu julgamento realizados mediante utilização de sistema eletrônico" (art. 57); a (C) usa dias corridos (são dias úteis, art. 62), a (A) presume a veracidade do documento eletrônico e a (D) fala em recibo de juntada, quando o ato vale pelo protocolo eletrônico
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q19]]
+
+> [!tip]- Lupa de prova: PAT do IBS: o art. 57 é a certa, os arts. 58 a 63 são as erradas
+> **O padrão:** duas provas usam o art. 57 (sistema eletrônico do CGIBS): a FCC Q19 como a certa e a Guarulhos Q122 como distrator (e-CAC). As erradas são fabricadas sobre os arts. 58 a 63. (padrão de 2 provas, bancas diferentes)
+> **A armadilha:** (A) "presunção de autoria, de veracidade, de integridade" (o art. 58 só dá valor de original); (B) "áudio visual" e "pré-gravada"; (C) "dias corridos"; (D) "recibo de juntada".
+> **Como resolver:** o texto genérico "sistema eletrônico" é o art. 57; prazo é em dias úteis; o ato eletrônico vale no dia e na hora do envio, comprovado por protocolo (registro de 21/09 em [[ERRO REFORMA TRIBUTÁRIA]]).
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q122 (gab. E · preliminar)
+> **Trecho usado:** "Princípios que o processo administrativo tributário do IBS observa, segundo o gabarito: simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé"
+> **Como cobrou:** rol/lista fechada — a certa é "(E) serão observados diversos princípios, como os da simplicidade, verdade material, ampla defesa, contraditório, publicidade, lealdade e boa-fé, dentre outros." As quatro erradas (A a D) estão no ⚠️ "Alternativas que o gabarito deu como erradas" logo acima; não repito o fato aqui.
+> **Lastro:** PDF p. 15 · Q122
+
+⚠️ Alternativas que o gabarito deu como erradas: (A) <mark class="prova" style="background:rgba(0,170,170,0.28)">formação, tramitação e julgamento por sistema eletrônico</mark> <mark>e-CAC da Receita Federal</mark>; (B) intervenção pelo <mark>tomador de serviços ou adquirente</mark> como substituto processual; (C) prazos em <mark>dias corridos</mark>, incluindo o dia da intimação e excluindo o do vencimento; (D) sujeito passivo intimado <mark>15 dias</mark> após a data do comprovante de entrega no DTE ou no sistema de comunicação eletrônica.
+
+> [!tip]- Lupa de prova: PAT do IBS: cinco alternativas, cinco artigos
+> **O padrão:** cada alternativa aponta para um ponto diferente do PAT (princípios do art. 55, sistema eletrônico, intervenção, prazos, intimação); a certa é a dos princípios. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (A) "e-cac, disponibilizado pela Receita Federal do Brasil" no lugar do sistema do CGIBS; (C) "dias corridos" no lugar de dias úteis; (D) "15 (quinze) dias" no lugar de 10.
+> **Como resolver:** art. 57: sistema eletrônico implementado e gerido pelo CGIBS; art. 62: só dias úteis; LC 214, art. 333, § 2º: intimado após 10 dias; art. 55: o rol dos princípios.
+
+*Fonte: captura de questão (ISS Guarulhos, Q122, 20/09/2026) e caderno de Reforma de 21/09/2026 (Inéditas AFRFB e FCC SEFAZ CE).*
+
 ## Princípios do processo administrativo tributário (art. 55)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo I, Seção I (Disposições Preliminares), art. 55. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.75-76.
+**A ideia em uma frase:** o processo do IBS busca o que <mark style="background:#fff88f">de fato aconteceu</mark>, com defesa garantida à parte e sem formalismo em excesso; são 16 princípios.
 
 Art. 55 lista <mark>16 princípios</mark> <mark class="prova" style="background:rgba(0,170,170,0.28)">do PAT do IBS: simplicidade (I), verdade material (II), ampla defesa (III), contraditório (IV), publicidade (V), transparência (VI), lealdade e boa-fé (VII)</mark>, motivação (VIII), oficialidade (IX), cooperação (X), eficiência (XI), formalismo moderado (XII), razoável duração do processo (XIII), segurança jurídica (XIV), devido processo legal (XV) e celeridade da tramitação (XVI).
 
@@ -5780,12 +5877,14 @@ O próprio material organiza os 16 em <mark>4 grupos de 4</mark> — útil para 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — a questão do ISS Guarulhos (Q122) já testou 8 desses 16 princípios (simplicidade, verdade material, ampla defesa, contraditório, publicidade, transparência, lealdade e boa-fé) como gabarito.
 
+LC nº 227/2026, Título II, Capítulo I, Seção I (Disposições Preliminares), art. 55. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.75-76.
+
 ---
 
 ## Forma dos atos, escopo do Título e intimação — complementos (arts. 54, 56, 59, 62 e 64)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
-LC nº 227/2026, Título II, Capítulo I, Seções I e II (Disposições Preliminares; Dos Atos e dos Termos Processuais), arts. 54, 56, 59, 62 e 64. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.75-79.
+**A ideia em uma frase:** no PAT do IBS <mark style="background:#fff88f">a finalidade vale mais que a forma</mark>, tudo corre em meio eletrônico, e os prazos param entre 20 de dezembro e 20 de janeiro.
 
 Art. 54: o Título II trata do PAT relativo ao lançamento de ofício (I), a penalidades por descumprimento/atraso de obrigações acessórias (II), ao indeferimento de restituição/ressarcimento (III) e a outros casos previstos no regulamento único do IBS (IV).
 
@@ -5806,21 +5905,22 @@ Art. 64: a intimação das partes segue ato do CGIBS, por <mark>Domicílio Tribu
 > "Art. 57. O processo administrativo tributário terá sua formação, sua tramitação e seu julgamento realizados mediante utilização de sistema eletrônico.
 > Parágrafo único. Competem ao CGIBS a implementação e a gestão do sistema eletrônico referido no caput deste artigo, que será utilizado pelas administrações tributárias dos Estados, do Distrito Federal e dos Municípios."
 
-
-> [!info]- Ponte
-> - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — complementa o § 4º do art. 62 (prazo residual de 10 dias) já registrado lá.
-
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q23 (gab. E · preliminar)
 > **Trecho usado:** ""Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive.""
 > **Como cobrou:** literalidade — a certa é "(E) o curso dos prazos processuais é suspenso nos dias compreendidos entre 20 de dezembro e 20 de janeiro de cada ano, inclusive"; a (C) põe 5 dias no prazo residual
 > **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q23]]
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — complementa o § 4º do art. 62 (prazo residual de 10 dias) já registrado lá.
+
+LC nº 227/2026, Título II, Capítulo I, Seções I e II (Disposições Preliminares; Dos Atos e dos Termos Processuais), arts. 54, 56, 59, 62 e 64. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.75-79.
 
 ---
 
 ## Nulidades e impedimento do julgador (arts. 65 e 66)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo I, Seção II, Subseção IV (Dos Vícios e das Nulidades), arts. 65 e 66. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.79-84.
+**A ideia em uma frase:** só é nulo o ato com um dos <mark style="background:#fff88f">defeitos listados</mark> no art. 66; os outros defeitos são irregularidades, que em regra só se corrigem quando prejudicam o sujeito passivo.
 
 Art. 65: a administração tributária <mark>deve anular</mark> seus próprios atos eivados de vício de legalidade.
 
@@ -5832,20 +5932,22 @@ Regras gerais de nulidade: § 2º o comparecimento do interessado supre falta/ir
 
 <mark>Impedimento do julgador</mark> (§ 9º, complementa o inciso I): considera-se impedido quem foi autuante, autor da manifestação fiscal ou responsável pelo controle de qualidade da autuação — ou teve essas funções exercidas por cônjuge/parente até o 3º grau (I); participou de diligência (II); subscreveu resposta a consulta do sujeito passivo sobre a mesma matéria (III); tem interesse econômico/financeiro, próprio ou de cônjuge/parente até 3º grau (IV); foi ou é contabilista/advogado/consultor/empregado do sujeito passivo (V); tem vínculo societário/empregatício com escritório/empresa de assessoria vinculada ao mandatário da parte (VI); ou tem vínculo como sócio/conselheiro/diretor de PJ parte no processo (VII). § 10: o julgador apresenta lista de empresas com as quais teve relação, a cada novo mandato. § 11: o impedimento pode ser declarado durante a sessão, e o processo é redistribuído a outra Câmara/Turma.
 
-> [!quote]- Texto literal — Art. 66, § 13 (p.84)
-> "Na hipótese de ocorrer erro na identificação do sujeito passivo em lançamento de ofício que contenha múltiplos autuados, não será declarada a nulidade da exigência fiscal se pelo menos um deles estiver corretamente identificado, excluindo-se do polo passivo aquele erroneamente qualificado."
-
 > [!tip]- Lupa: nulidade × irregularidade sanável
 > **A ideia em uma frase:** nem todo defeito do processo é nulidade — só os do rol do art. 66; o resto é irregularidade, corrigível.
 > **O passo a passo:** (1) checar se o defeito está no rol taxativo do art. 66 (incompetência/impedimento, preterição de defesa, decisão não fundamentada, erro de identificação do SP, intimação irregular); (2) se estiver, é nulidade, mas só contamina os atos posteriores diretamente dependentes; (3) se não estiver no rol, é mera irregularidade — só é sanada (corrigida) se prejudicar o SP, e nem isso se ele mesmo deu causa ou se não influir no resultado do litígio.
 > **O erro clássico:** tratar qualquer defeito processual como nulidade automática — a lei reserva esse efeito para o rol do art. 66 e ainda impõe limites (comparecimento supre falta de intimação, quem deu causa não pode arguir, mérito favorável ao SP dispensa a declaração).
+
+> [!quote]- Texto literal — Art. 66, § 13 (p.84)
+> "Na hipótese de ocorrer erro na identificação do sujeito passivo em lançamento de ofício que contenha múltiplos autuados, não será declarada a nulidade da exigência fiscal se pelo menos um deles estiver corretamente identificado, excluindo-se do polo passivo aquele erroneamente qualificado."
+
+LC nº 227/2026, Título II, Capítulo I, Seção II, Subseção IV (Dos Vícios e das Nulidades), arts. 65 e 66. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.79-84.
 
 ---
 
 ## Provas, diligências e classificação de vícios processuais (art. 67, §§ 2º a 7º; art. 68, §§ 1º e 2º; e art. 69)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo II, Seção I (Disposições Gerais) e Seção II (Das Diligências), arts. 67, 68 e 69. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.85-87.
+**A ideia em uma frase:** a prova vem <mark style="background:#fff88f">junto com a impugnação</mark>, sob pena de preclusão, salvo exceções; e a defesa pode falhar por três motivos diferentes: prazo, parte ou conteúdo.
 
 Art. 67, § 2º: as provas devem vir <mark>junto com a impugnação</mark>, sob pena de preclusão — exceto se (I) a apresentação oportuna era impossível por justa causa/força maior/fato ou direito superveniente, ou (II) a prova se destina a contrapor alegação posterior nos autos. §§ 3º-4º: nesses casos, a prova é apreciada diretamente pela instância onde o processo estiver, com intimação da parte contrária. § 5º: reconhecimento parcial do crédito na impugnação → o montante incontroverso <mark>vai direto para a cobrança administrativa</mark>. §§ 6º-7º: diligências/perícias podem ser requeridas junto com as provas, com os pontos a esclarecer indicados expressamente (senão preclusão); em perícia, o sujeito passivo indica nome/endereço/qualificação do assistente técnico.
 
@@ -5858,12 +5960,14 @@ Art. 69: no exame do litígio, a autoridade julgadora <mark>não fica presa</mar
 > [!quote]- Texto literal — Art. 67, § 5º (p.85)
 > "Na impugnação, caso o sujeito passivo reconheça parcialmente o crédito tributário lançado, o montante incontroverso será encaminhado à cobrança administrativa."
 
+LC nº 227/2026, Título II, Capítulo II, Seção I (Disposições Gerais) e Seção II (Das Diligências), arts. 67, 68 e 69. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.85-87.
+
 ---
 
 ## Desistência e revelia (arts. 72 e 73)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo II, Seção III (Da Desistência e da Revelia), arts. 72 e 73. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.87-88.
+**A ideia em uma frase:** desistir é <mark style="background:#fff88f">sair do litígio</mark>, por pedido ou por uma conduta que a lei trata como desistência; ser revel é nem cumprir a exigência nem se defender no prazo.
 
 Art. 72: opera-se a <mark>desistência</mark> do litígio administrativo (I) expressamente, por pedido do sujeito passivo, ou (II) tacitamente — pelo pagamento/parcelamento/compensação do crédito em litígio (a); pela propositura de ação judicial sobre a mesma matéria (b — reconhecida pela autoridade julgadora); ou pela <mark>não apresentação tempestiva do recurso</mark> (c). § 1º: havendo vários interessados, a desistência só atinge quem a formulou/nela incorreu. § 2º: se a ação judicial tratar de matéria <mark>distinta</mark> da do processo administrativo, não há desistência tácita quanto à parte diferente, que segue tramitando.
 
@@ -5874,12 +5978,14 @@ Art. 73: não cumprida a exigência nem apresentada defesa no prazo, o sujeito p
 > [!quote]- Texto literal — Art. 72, II, "c" (p.87)
 > "Opera-se a desistência do litígio na esfera administrativa: (...) II - tacitamente: (...) c) pela não apresentação tempestiva do recurso."
 
+LC nº 227/2026, Título II, Capítulo II, Seção III (Da Desistência e da Revelia), arts. 72 e 73. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.87-88.
+
 ---
 
 ## Recursos — complementos: voluntário, ofício e uniformização (art. 77, §§ 1º, 2º, 4º e 5º; art. 78; e art. 79, §§ 1º a 5º)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo II, Seção V (Das Espécies Recursais), Subseções II, III e IV, arts. 77, 78 e 79. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.94-96.
+**A ideia em uma frase:** o recurso de ofício existe <mark style="background:#fff88f">por força da lei</mark>, o voluntário parte do sujeito passivo, e o de uniformização cabe aos dois lados, com prova da divergência.
 
 Art. 77, § 1º: o recurso de ofício se formaliza <mark>na própria decisão</mark>. § 2º: é <mark>interposto ex lege</mark> (por força da lei), independentemente disso — a instância superior avoca os autos e conhece o recurso, se presentes os pressupostos. § 4º: o valor-limite para não cabimento (inciso I do § 3º, já registrado no heading "Processo administrativo tributário do IBS") deve ser <mark>único e nacional</mark>. § 5º: no caso de cancelamento por remissão (inciso III do § 3º), a representação fazendária deve se manifestar <mark>antes</mark> da decisão.
 
@@ -5895,12 +6001,14 @@ Art. 79 (complementa o § 6º já registrado lá): § 1º pode interpor o recurs
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — complementa os arts. 75-80 já registrados lá (recurso de ofício, §§ 3º e 6º; recurso de uniformização, § 6º).
 
+LC nº 227/2026, Título II, Capítulo II, Seção V (Das Espécies Recursais), Subseções II, III e IV, arts. 77, 78 e 79. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.94-96.
+
 ---
 
 ## Incidente de uniformização (arts. 81 a 87)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo II, Seção VII (Do Incidente de Uniformização Relativo à Legislação Específica do IBS), arts. 81 a 87. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.100-102.
+**A ideia em uma frase:** o incidente serve para <mark style="background:#fff88f">fixar uma tese única</mark> sobre a legislação do IBS, em dois casos: questão que se repete ou provimento vinculante que não foi aplicado.
 
 Art. 81: cabe <mark>incidente de uniformização</mark> perante a Câmara Superior do IBS, sobre a legislação específica do IBS, em duas hipóteses: (I) matérias repetitivas, com julgamentos reiterados sobre a mesma questão; ou (II) decisão de segunda instância que deixa de aplicar provimento vinculante do art. 74. § 1º: o julgamento fixa <mark>tese</mark>, e a Câmara Superior edita <mark>súmula</mark> com efeito de provimento vinculante, a partir da publicação no Diário Eletrônico do CGIBS. § 2º: o efeito vinculante alcança impugnações e recursos <mark>pendentes ou futuros</mark> sobre a mesma questão. § 3º: cabe revisão da tese, de ofício ou a pedido dos legitimados dos arts. 84/87.
 
@@ -5914,20 +6022,22 @@ Duas subespécies, com requisitos e efeitos distintos:
 
 ⚠️ Pegadinha de banca: as duas subespécies têm legitimados e efeitos opostos sobre a exigibilidade do crédito — troca comum da banca é inverter "suspende"/"não suspende" entre elas.
 
-> [!quote]- Texto literal — Art. 83 e Art. 87, parágrafo único (p.101-102)
-> "A suscitação do incidente de uniformização previsto nesta Subseção deverá estar acompanhada de 5 (cinco) decisões definitivas proferidas por Câmara de Julgamento de segunda instância ou por 3 (três) decisões proferidas pela Câmara Superior do IBS, por, no mínimo, maioria de votos, em sessões de julgamento distintas, sob pena de não conhecimento." (...) "O incidente de uniformização previsto nesta Subseção suspenderá a exigibilidade do crédito tributário."
-
 > [!tip]- Lupa: as duas portas do incidente de uniformização
 > **A ideia em uma frase:** o incidente de uniformização serve tanto para consolidar jurisprudência repetida quanto para forçar o cumprimento de uma tese já vinculante que uma Câmara ignorou — e a lei trata cada situação de um jeito.
 > **O passo a passo:** (1) matérias repetitivas — precisa de um "volume" de decisões no mesmo sentido (5 de 2ª instância ou 3 da Câmara Superior) para provar que a questão já se repete; suscitada só pela Fazenda ou pelos Presidentes das Câmaras; não trava a cobrança; (2) inobservância de provimento vinculante — não precisa de volume nenhum, só apontar que uma decisão ignorou uma tese já vinculante; suscitada pela Fazenda ou pelo próprio sujeito passivo; trava a cobrança (suspende a exigibilidade), porque a decisão contestada já deveria ter seguido a tese.
 > **O erro clássico:** achar que o sujeito passivo pode suscitar o incidente por matérias repetitivas — só a Fazenda e os Presidentes das Câmaras podem; o SP só entra na segunda modalidade (inobservância de provimento vinculante).
+
+> [!quote]- Texto literal — Art. 83 e Art. 87, parágrafo único (p.101-102)
+> "A suscitação do incidente de uniformização previsto nesta Subseção deverá estar acompanhada de 5 (cinco) decisões definitivas proferidas por Câmara de Julgamento de segunda instância ou por 3 (três) decisões proferidas pela Câmara Superior do IBS, por, no mínimo, maioria de votos, em sessões de julgamento distintas, sob pena de não conhecimento." (...) "O incidente de uniformização previsto nesta Subseção suspenderá a exigibilidade do crédito tributário."
+
+LC nº 227/2026, Título II, Capítulo II, Seção VII (Do Incidente de Uniformização Relativo à Legislação Específica do IBS), arts. 81 a 87. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.100-102.
 
 ---
 
 ## Órgãos de julgamento: estrutura, sessões e composição das Câmaras (art. 88; art. 89, § 1º; e arts. 91 a 96)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo III (Dos Órgãos de Julgamento), Seções I a IV, arts. 88, 89 (§ 1º) e 91 a 96. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.103-111.
+**A ideia em uma frase:** o processo sobe três degraus, e os <mark style="background:#fff88f">contribuintes só entram a partir do segundo</mark>: a 1ª instância é só de servidores.
 
 Art. 88: o contencioso administrativo do IBS é decidido, de forma integrada, só via CGIBS. § 1º: as sessões de julgamento são <mark>virtuais e síncronas</mark>, com audiências, sustentações orais e memoriais assegurados em todas as instâncias. § 2º: as partes são intimadas da inclusão em pauta com <mark>ao menos 10 dias de antecedência</mark>.
 
@@ -5947,20 +6057,22 @@ Competências: 1ª instância julga o lançamento impugnado e o pedido de retifi
 
 ⚠️ Pegadinha de banca: só a 2ª instância e a Câmara Superior têm <mark>representantes dos contribuintes</mark> na composição (4 e 8, respectivamente) — a 1ª instância é <mark>exclusivamente de servidores</mark> de carreira dos Estados/Municípios/DF.
 
-> [!quote]- Texto literal — Art. 92, caput, e Art. 96, § 1º (p.104 e 107)
-> "A primeira instância de julgamento será composta de 27 (vinte e sete) Câmaras de Julgamento virtuais, integradas, de forma colegiada e paritária, exclusivamente por servidores de carreira dos Estados e dos respectivos Municípios, ou do Distrito Federal, com competência para a realização do lançamento tributário ou julgamento tributário." (...) "§1º A Câmara Superior do IBS será integrada (...): I - por 4 (quatro) servidores indicados pelas administrações tributárias dos Estados e do Distrito Federal; II - por 4 (quatro) servidores indicados pelas administrações tributárias dos Municípios e do Distrito Federal; III - por 8 (oito) representantes dos contribuintes; e IV - pelo Presidente, que votará apenas em caso de empate."
-
 > [!tip]- Lupa: a escada de composição das Câmaras (2+2 → 2+2+4 → 4+4+8)
 > **A ideia em uma frase:** cada instância dobra de tamanho e ganha um novo tipo de integrante — a estrutura cresce à medida que o processo sobe.
 > **O passo a passo:** (1) 1ª instância — 2 servidores do Estado + 2 dos Municípios (ou 4 do DF sozinho, já que ele soma as duas bases), só servidores; (2) 2ª instância — os mesmos 2+2 (ou 4 do DF) de servidores, mas soma 4 representantes dos contribuintes; (3) Câmara Superior — dobra os servidores para 4+4 (Estados+DF e Municípios+DF) e dobra os contribuintes para 8; (4) em todas, o Presidente só vota para desempatar.
 > **O erro clássico:** dar direito a voto a representante de contribuinte na 1ª instância — ela é toda de servidores; contribuintes só entram a partir da 2ª instância.
+
+> [!quote]- Texto literal — Art. 92, caput, e Art. 96, § 1º (p.104 e 107)
+> "A primeira instância de julgamento será composta de 27 (vinte e sete) Câmaras de Julgamento virtuais, integradas, de forma colegiada e paritária, exclusivamente por servidores de carreira dos Estados e dos respectivos Municípios, ou do Distrito Federal, com competência para a realização do lançamento tributário ou julgamento tributário." (...) "§1º A Câmara Superior do IBS será integrada (...): I - por 4 (quatro) servidores indicados pelas administrações tributárias dos Estados e do Distrito Federal; II - por 4 (quatro) servidores indicados pelas administrações tributárias dos Municípios e do Distrito Federal; III - por 8 (oito) representantes dos contribuintes; e IV - pelo Presidente, que votará apenas em caso de empate."
+
+LC nº 227/2026, Título II, Capítulo III (Dos Órgãos de Julgamento), Seções I a IV, arts. 88, 89 (§ 1º) e 91 a 96. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.103-111.
 
 ---
 
 ## Disposições finais do PAT: publicidade, imunidade dos julgadores e casos omissos (arts. 98, 99 e 102)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título II, Capítulo V (Disposições Finais), arts. 98, 99 e 102. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.112-114.
+**A ideia em uma frase:** a decisão tem de ser clara e pública, e o julgador é <mark style="background:#fff88f">livre para decidir</mark>, salvo dolo ou excesso de linguagem.
 
 Art. 98: as decisões e acórdãos devem indicar <mark>com clareza</mark> os pressupostos de fato e de direito que os determinaram; cabe ao CGIBS assegurar sua publicidade.
 
@@ -5973,10 +6085,12 @@ Art. 102: compete ao CGIBS resolver <mark>os casos omissos</mark> e editar os at
 > [!quote]- Texto literal — Art. 99 (p.113)
 > "Exceto nos casos de dolo ou de excesso de linguagem, os julgadores não poderão ser punidos ou prejudicados pelas opiniões que manifestarem ou pelo teor das decisões que proferirem."
 
+LC nº 227/2026, Título II, Capítulo V (Disposições Finais), arts. 98, 99 e 102. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.112-114.
+
 ## Distribuição do IBS: disposições preliminares (arts. 103-104)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-27
 
-LC nº 227/2026, Título III (Da Distribuição do Produto da Arrecadação do IBS), Capítulo I (Disposições Preliminares), arts. 103 e 104. Fonte do texto: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.114-115.
+**A ideia em uma frase:** o CGIBS reparte o IBS em <mark style="background:#fff88f">ciclos curtos</mark>, os períodos de determinação, e transfere o dinheiro em até 3 dias úteis depois de cada um; os rendimentos das aplicações seguem à parte.
 
 Art. 103 Os <mark>rendimentos de aplicações financeiras</mark> do produto da arrecadação do IBS são distribuídos <mark>integral e diretamente</mark> aos Estados, ao DF e aos Municípios, proporcionalmente à participação de cada ente na receita do IBS apurada com base nas alíquotas de referência, nos <mark>12 meses imediatamente anteriores</mark>. § 2º: são <mark>receitas patrimoniais</mark> dos entes e **não** integram a base de cálculo das vinculações constitucionais de saúde, educação, Fundeb e cultura (arts. 158, IV; 198, §2º; 204, § único; 212; 212-A, II; 216, §6º, CF).
 
@@ -5999,13 +6113,14 @@ Art. 104 A distribuição geral do produto da arrecadação pelo CGIBS observa "
 > § 1º (...) caberá: I - ao Presidente da Câmara Superior submeter a proposta de perda de mandato (...) ao Presidente do CGIBS; II - ao Presidente do CGIBS decidir (...).
 > § 2º Não caberá recurso da decisão a que se refere o inciso II do § 1º deste artigo."
 
+LC nº 227/2026, Título III (Da Distribuição do Produto da Arrecadação do IBS), Capítulo I (Disposições Preliminares), arts. 103 e 104. Fonte do texto: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.114-115.
 
 ---
 
 ## Receita Inicial e Receita-Base: composição e ajustes (arts. 105-113)
 - [ ] status [dom:: 1] [peso:: 3]
 
-LC nº 227/2026, Título III, Capítulo II (Da Receita-Base dos Entes Federativos), arts. 105 a 113. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.115-137.
+**A ideia em uma frase:** a Receita-Base é o que sobra da Receita Inicial <mark style="background:#fff88f">depois dos ajustes e das retenções</mark>; é dela que parte a destinação do dinheiro a cada ente.
 
 **O pipeline (arts. 105 a 111)**
 
@@ -6022,10 +6137,6 @@ Art. 109 — <mark>retenção temporal para transição</mark> (financia o Cap. 
 Art. 110 — <mark>retenção adicional para transição complementar</mark> (financia o Cap. IV, art. 117), de **2029 a 2096**, incidindo **após** a retenção do art. 109: <mark>5%</mark> (2029-2077) → reduzido à razão de <mark>1/20 por ano</mark> (2078-2096).
 
 Art. 111 — Receita-Base final: valor apurado nos termos do art. 108, **após** as retenções dos arts. 109 e 110, reajustado pelo mesmo mecanismo de alíquota do art. 107, II (acréscimo/dedução conforme a alíquota fixada pelo ente).
-
-> [!quote]- Texto literal — Retenções dos arts. 109 e 110 (p.125-126)
-> Art. 109, caput: "**de 2029 a 2032, 80%** (...); **em 2033, 90%** (...); **de 2034 a 2077**, percentual correspondente ao aplicado em 2033, **reduzido à razão de 1/45 (...) por ano**."
-> Art. 110, caput: "**de 2029 a 2077, 5%** (...); **de 2078 a 2096**, o percentual (...) reduzido à razão de **1/20 (...) por ano**."
 
 Art. 112 — competência do CGIBS para apurar e ajustar (arts. 106 a 111); item de receita/redução **não alocável diretamente** a um ente é rateado entre **todos** os Estados, DF e Municípios, proporcionalmente à participação de cada um na arrecadação por alíquotas de referência, nos 12 meses anteriores. Excepcionalmente em 2027-2028, o CGIBS pode apurar por receita agregada (sem apuração por operação) e usar estimativas próprias.
 
@@ -6062,21 +6173,24 @@ Art. 113 detalha, para cada regime específico, como se apura o IBS extinto que 
 > **O passo a passo:** (1) Receita Inicial (art. 106) — o dinheiro bruto que entrou, já na alíquota real de cada ente; (2) art. 107 — ajusta pelo cashback e por alíquota (gera uma base "padronizada" pela alíquota de referência); (3) art. 108 — sobre essa base padronizada, desconta créditos presumidos e soma multas/juros; (4) arts. 109-110 — retém percentuais (80-90%→0 e depois +5%→0) pra financiar os capítulos de transição (114 e 117); (5) art. 111 — Receita-Base final, já devolvendo o ajuste de alíquota real do ente (deixa de ser "padronizada" e volta a ser o valor que o ente efetivamente recebe).
 > **O erro clássico:** achar que a Receita-Base (art. 111) é só a Receita Inicial menos retenções — ela também reincorpora o ajuste de alíquota do art. 107, II, que tinha sido usado só para padronizar o cálculo dos arts. 107-108, não para reduzir de fato o que o ente recebe.
 
+> [!quote]- Texto literal — Retenções dos arts. 109 e 110 (p.125-126)
+> Art. 109, caput: "**de 2029 a 2032, 80%** (...); **em 2033, 90%** (...); **de 2034 a 2077**, percentual correspondente ao aplicado em 2033, **reduzido à razão de 1/45 (...) por ano**."
+> Art. 110, caput: "**de 2029 a 2077, 5%** (...); **de 2078 a 2096**, o percentual (...) reduzido à razão de **1/20 (...) por ano**."
+
+LC nº 227/2026, Título III, Capítulo II (Da Receita-Base dos Entes Federativos), arts. 105 a 113. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.115-137.
+
 ---
 
 ## Distribuição da receita retida para transição: coeficiente de participação (arts. 114-116)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título III, Capítulo III (Da Distribuição da Receita Retida para Fins de Transição), arts. 114 a 116. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.137-143.
+**A ideia em uma frase:** o dinheiro retido para a transição é dividido pelo <mark style="background:#fff88f">peso histórico</mark> de cada ente na arrecadação de ICMS e ISS.
 
 Art. 114: de 2029 a 2077, o valor retido pelo art. 109 é distribuído a cada período de determinação, proporcionalmente ao <mark>coeficiente de participação</mark> de cada ente = razão entre a receita média de referência do ente e a receita média de referência do conjunto dos Estados, DF e Municípios.
 
 Art. 115 — cálculo da <mark>receita média de referência</mark>: para Estados, arrecadação com ICMS (após a fatia de 25% que é dos Municípios) + receita de contribuições a fundos estaduais em funcionamento em 30/04/2023; para o DF, ICMS + ISSQN; para Municípios, ISSQN + parcela de ICMS entregue pelo Estado. Considera valores anuais de <mark>2019 a 2026</mark>, corrigidos pela variação nominal da arrecadação total de ICMS+ISSQN até 2026; inclui receita do Simples Nacional, do Fundo de Combate à Pobreza (art. 82 ADCT) e o montante total arrecadado (com juros/multas, inscrito ou não em dívida ativa). §7º: a parcela distribuída deve ser **segregada por componente** (ICMS "puro" vs. fundo estadual; ICMS vs. ISSQN no DF; ISSQN vs. parcela de ICMS no Município) — essa segregação reaparece no art. 121 (Seção II do Cap. V).
 
 Art. 116 — o CGIBS calcula e divulga o coeficiente de participação de cada ente **até 31/08/2027**, usando dados do Siconfi (podendo usar outras fontes uniformes: Simples Nacional, cota-parte municipal, relatórios da LRF) e podendo estimar valores de ente que não prestou contas ou cujos dados sejam inconsistentes (desde que critérios objetivos tenham sido divulgados previamente). Contestação do coeficiente: <mark>30 dias</mark> da publicação; resposta do CGIBS: <mark>90 dias</mark> do recebimento da última contestação, com republicação se houver alteração.
-
-> [!quote]- Texto literal — Art. 116, §§ 7º-8º (p.142-143)
-> "os Estados, o Distrito Federal ou os Municípios poderão apresentar contestação (...) no prazo de **30 (trinta) dias** (...). Se houver contestação (...), o CGIBS deverá, no prazo de **90 (noventa) dias** (...): I - divulgar as respostas fundamentadas a todas as contestações apresentadas, **não cabendo nova contestação ou recurso administrativo**."
 
 ⚠️ Pegadinha de banca: dizer que cabe recurso da resposta do CGIBS à contestação do coeficiente — **não cabe** (art. 116, §8º, I, fecha a via administrativa nesse ponto).
 
@@ -6085,37 +6199,44 @@ Art. 116 — o CGIBS calcula e divulga o coeficiente de participação de cada e
 > **O passo a passo:** coeficiente do ente = receita média de referência do ente (2019-2026, corrigida) ÷ receita média de referência de todos os entes somados; o valor retido pelo art. 109 é rateado exatamente nessa proporção.
 > **O erro clássico:** confundir a receita média de referência (histórico, base do art. 115) com a Receita-Base do período corrente (art. 111) — são grandezas diferentes usadas em momentos diferentes do sistema.
 
+> [!quote]- Texto literal — Art. 116, §§ 7º-8º (p.142-143)
+> "os Estados, o Distrito Federal ou os Municípios poderão apresentar contestação (...) no prazo de **30 (trinta) dias** (...). Se houver contestação (...), o CGIBS deverá, no prazo de **90 (noventa) dias** (...): I - divulgar as respostas fundamentadas a todas as contestações apresentadas, **não cabendo nova contestação ou recurso administrativo**."
+
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#ADCT: distribuição do IBS de 2029 a 2077 (arts. 131 e 132)]] — mesma janela de transição 2029-2077/2096 no plano constitucional.
+
+LC nº 227/2026, Título III, Capítulo III (Da Distribuição da Receita Retida para Fins de Transição), arts. 114 a 116. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.137-143.
 
 ---
 
 ## Distribuição complementar por perda de participação (art. 117)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título III, Capítulo IV (Da Distribuição Complementar para os Entes Federativos com Maior Perda de Participação Relativa na Receita), art. 117. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.143-146.
+**A ideia em uma frase:** uma segunda retenção vai para <mark style="background:#fff88f">quem mais perdeu</mark> em relação à própria receita histórica, com um teto ligado à população.
 
 Art. 117: de 2029 a 2096, o valor retido pelo art. 110 é distribuído **mensalmente** aos entes com as **menores razões** entre: (I) a média, nos 12 meses anteriores, da receita mensal do IBS por alíquotas de referência; e (II) a <mark>receita média de referência ajustada</mark> do ente. §1º: a distribuição é sequencial — vai equalizando a razão dos entes que recebem, até que todos os beneficiados fiquem com a mesma razão entre (receita atual + valor recebido) e a receita média de referência ajustada.
 
 §§3º-6º: <mark>receita média de referência ajustada</mark> = **o menor valor** entre (i) a receita média de referência do ente (art. 115) e (ii) um **teto populacional** — 3 vezes o produto entre a receita média de referência per capita do conjunto (Estados, Municípios ou DF conforme o caso) e a população do próprio ente (médias do IBGE, 2019-2026). Mesma regra para Estado, Município e DF, mudando só a base de cálculo (DF soma as duas bases, estadual e municipal). §8º: revisão de estimativa populacional não retroage sobre valores já distribuídos.
-
-> [!quote]- Texto literal — Art. 117, caput (p.143-144)
-> "De 1º de janeiro de 2029 a 31 de dezembro de 2096, o valor retido nos termos do art. 110 desta Lei Complementar será **distribuído mensalmente** aos Estados, ao Distrito Federal ou aos Municípios com as **menores razões** entre: I - a média, nos 12 (doze) meses anteriores, da receita mensal do IBS (...); e II - a receita média de referência ajustada (...)."
 
 > [!tip]- Lupa: o mecanismo do "menor valor" e da "menor razão"
 > **A ideia em uma frase:** o Capítulo IV é um seguro contra perdas muito grandes na transição — quem está mais "atrás" da sua própria média histórica é atendido primeiro, mas com um teto para não distorcer o sistema.
 > **O passo a passo:** (1) calcula-se a razão "receita atual ÷ receita histórica ajustada" de cada ente; (2) quem tem a menor razão (maior perda relativa) recebe primeiro; (3) a distribuição continua, sequencialmente, até equalizar essa razão entre os entes atendidos; (4) a "receita histórica ajustada" nunca pode passar de um teto populacional (3x a média per capita nacional × a população do ente) — isso evita que um ente pequeno ou com receita histórica atípica capture a maior parte do fundo.
 > **O erro clássico:** achar que o teto populacional **substitui** a receita histórica real — ele só entra se for **menor** que ela (é um limitador, não um valor automático).
 
+> [!quote]- Texto literal — Art. 117, caput (p.143-144)
+> "De 1º de janeiro de 2029 a 31 de dezembro de 2096, o valor retido nos termos do art. 110 desta Lei Complementar será **distribuído mensalmente** aos Estados, ao Distrito Federal ou aos Municípios com as **menores razões** entre: I - a média, nos 12 (doze) meses anteriores, da receita mensal do IBS (...); e II - a receita média de referência ajustada (...)."
+
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#ADCT: transição do IBS e da CBS e extinção do ICMS e do ISS (arts. 124 a 129)]] — errou 50% no caderno de 21/09; a distribuição complementar do art. 117 é o mecanismo compensatório dessa mesma transição.
+
+LC nº 227/2026, Título III, Capítulo IV (Da Distribuição Complementar para os Entes Federativos com Maior Perda de Participação Relativa na Receita), art. 117. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.143-146.
 
 ---
 
 ## Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)
 - [ ] status [dom:: 1] [peso:: 3]
 
-LC nº 227/2026, Título III, Capítulo V (Da Destinação da Receita dos Entes Federativos), Seções I a IV, arts. 118 a 131. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.146-160.
+**A ideia em uma frase:** antes de chegar ao caixa do ente, o dinheiro passa por uma <mark style="background:#fff88f">fila de descontos</mark>, e a fila muda conforme seja Estado, Município ou DF.
 
 **Seção I — destinação da Receita-Base (arts. 118 a 120, espelhados para Estado/Município/DF)**
 
@@ -6125,25 +6246,11 @@ A Receita-Base de cada ente (art. 111) é **acrescida** das multas punitivas e j
 
 Art. 121: a receita transferida nos termos dos arts. 114 e 117 (já deduzido o excedente da Seção I, quando houver) é **segregada pelos mesmos componentes** do art. 115 — Estado: (a) parcela ICMS "puro", (b) parcela de contribuições a fundos estaduais; DF: (a) ICMS, (b) ISSQN; Município: (a) ISSQN, (b) parcela de ICMS entregue pelo Estado. Cada componente (arts. 122 a 127, dois artigos espelhados por ente) sofre a **mesma cadeia de deduções**: Fundo de Combate à Pobreza → <mark style="background:#fff88f">Fundeb (<span class="g-cond">só no componente ligado a ICMS/imposto equivalente</span>)</mark> → financiamento do CGIBS. Transferência no mesmo prazo do art. 104, §3º.
 
-```flashcard
-front: A parcela municipal do IBS originada do ISS sofre dedução para o Fundeb?
-back: **Não.** Só a parcela originada da cota-parte do **ICMS** tem dedução de Fundeb (art. 127); a do **ISS** (art. 126) só deduz o financiamento do CGIBS (além do Fundo de Combate à Pobreza).
-```
-**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Destinação da receita aos entes federativos (arts. 118-131)" · bizu Guruja RETRI.4632 (05/10/2026)
-
-
 **Seção III — destinação da parcela municipal do art. 158, IV, "b", CF (art. 128)**
 
 O CGIBS transfere aos Municípios o valor retido pelo art. 118, §3º, nos critérios do art. 158, §2º, CF: <mark>80%</mark> na proporção da população; <mark>10%</mark> por indicadores de aprendizagem/equidade (lei estadual); <mark>5%</mark> por indicadores ambientais (lei estadual); <mark>5%</mark> em montantes iguais para todos os Municípios do Estado. Descontam-se, também aqui, Fundeb e financiamento do CGIBS.
 
 ⚠️ Pegadinha de banca e erro do bizu do Guruja: o item 15 do bizu (RETRI.4632) diz que, na cota-parte municipal do IBS, os **80%** seguem o **VAF** (valor adicionado fiscal). Está **errado**: o art. 128, I, da LC 227/2026 (e o art. 158, § 2º, I, da CF) manda distribuir **80% na proporção da população** (conferido no PDF, p.156). Os outros critérios são 10% (aprendizagem e equidade), 5% (preservação ambiental) e 5% em partes iguais.
-
-```flashcard
-front: Quem distribui aos Municípios a parcela do IBS-Estadual que lhes cabe, e por quais critérios?
-back: O **CGIBS**, e não o Estado (art. 118, § 3º, c/c art. 128). Critérios: ==80% população==, 10% aprendizagem e equidade (lei estadual), 5% preservação ambiental (lei estadual) e 5% em montantes iguais para todos os Municípios do Estado.
-```
-**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Destinação da receita aos entes federativos (arts. 118-131)" · bizu Guruja RETRI.4632 (05/10/2026)
-
 
 **Seção IV — Disposições Finais (arts. 129 a 131)**
 
@@ -6152,10 +6259,6 @@ Art. 129 — o percentual do IBS destinado ao **Fundo de Combate à Pobreza** (a
 Art. 130 — os Estados informam ao CGIBS os coeficientes de participação de cada Município na distribuição do art. 128.
 
 Art. 131 — o CGIBS envia aos entes as informações de classificação dos créditos transferidos e os dados de cálculo dos valores distribuídos, e mantém **portal público** com o detalhamento do cálculo da receita de IBS de cada ente.
-
-> [!quote]- Texto literal — Art. 128, incisos (p.157) e Art. 129, §2º (p.158)
-> Art. 128: "I - **80%** (...) na proporção da população; II - **10%** (...) indicadores de melhoria (...) aprendizagem e (...) equidade (...); III - **5%** (...) indicadores de preservação ambiental (...); IV - **5%** (...) em montantes iguais para todos os Municípios do Estado."
-> Art. 129, §2º: "I - **3/4** (...) no período de 2033 a 2040; II - **metade** (...) no período de 2041 a 2048; III - **1/4** (...) no período de 2049 a 2056; IV - **1%** a partir de 2057."
 
 ⚠️ Pegadinha de banca: dizer que o limite do Fundo de Combate à Pobreza é sempre 1% a partir de 2033 — isso só vale para o ente que **não** tinha fundo antes da EC 132/2023; quem já tinha, segue a escala decrescente (3/4 → 1/2 → 1/4 → 1%) até 2057, e vale sempre o **menor** valor entre a escala e o percentual fixado em lei do ente.
 
@@ -6175,14 +6278,32 @@ Art. 131 — o CGIBS envia aos entes as informações de classificação dos cr�
 >
 > *Conferido no PDF da LC 227/2026 (`MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`): Seção I nas p.147-151 e Seção II (tabela) nas p.153-156.*
 
+> [!quote]- Texto literal — Art. 128, incisos (p.157) e Art. 129, §2º (p.158)
+> Art. 128: "I - **80%** (...) na proporção da população; II - **10%** (...) indicadores de melhoria (...) aprendizagem e (...) equidade (...); III - **5%** (...) indicadores de preservação ambiental (...); IV - **5%** (...) em montantes iguais para todos os Municípios do Estado."
+> Art. 129, §2º: "I - **3/4** (...) no período de 2033 a 2040; II - **metade** (...) no período de 2041 a 2048; III - **1/4** (...) no período de 2049 a 2056; IV - **1%** a partir de 2057."
+
+```flashcard
+front: A parcela municipal do IBS originada do ISS sofre dedução para o Fundeb?
+back: **Não.** Só a parcela originada da cota-parte do **ICMS** tem dedução de Fundeb (art. 127); a do **ISS** (art. 126) só deduz o financiamento do CGIBS (além do Fundo de Combate à Pobreza).
+```
+**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Destinação da receita aos entes federativos (arts. 118-131)" · bizu Guruja RETRI.4632 (05/10/2026)
+
+```flashcard
+front: Quem distribui aos Municípios a parcela do IBS-Estadual que lhes cabe, e por quais critérios?
+back: O **CGIBS**, e não o Estado (art. 118, § 3º, c/c art. 128). Critérios: ==80% população==, 10% aprendizagem e equidade (lei estadual), 5% preservação ambiental (lei estadual) e 5% em montantes iguais para todos os Municípios do Estado.
+```
+**Fonte:** MATERIAS/P2 - Reforma Tributária.md, heading "Destinação da receita aos entes federativos (arts. 118-131)" · bizu Guruja RETRI.4632 (05/10/2026)
+
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Execução orçamentária e gestão fiscal do CGIBS (art. 42 e correlatos)]] — a dedução "financiamento do CGIBS" (arts. 118 a 128) alimenta esse orçamento.
 > - [[P2 - Reforma Tributária#ADCT: base de cálculo, saldos credores e demais transições (arts. 133 a 137)]] — o saldo credor de ICMS deduzido no art. 118, II, "a".
 
+LC nº 227/2026, Título III, Capítulo V (Da Destinação da Receita dos Entes Federativos), Seções I a IV, arts. 118 a 131. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.146-160.
+
 ## Saldo credor do ICMS: caracterização e homologação (arts. 132 a 134)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título IV, Capítulo I (Da Caracterização, da Homologação e da Utilização do Saldo Credor do ICMS), Seções I e II (Dos Saldos Credores; Do Pedido de Homologação), arts. 132 a 134. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.160-163.
+**A ideia em uma frase:** o crédito de ICMS que sobrar em 31/12/2032 não se perde, mas precisa ser <mark style="background:#fff88f">homologado</mark> pelo Estado ou DF; se ele não responde no prazo, a homologação é tácita.
 
 Art. 132: os saldos credores de ICMS <mark>existentes em 31 de dezembro de 2032</mark> (data da extinção definitiva do ICMS) são reconhecidos pelos Estados e pelo DF e utilizados pelos contribuintes nos termos deste Capítulo. § 1º: considera-se saldo credor o valor que (I) seja admitido pela legislação estadual/distrital vigente em 31/12/2032, decorrente de operações até essa data; (II) esteja regularmente apurado na escrituração fiscal, ainda que escriturado depois; (III) não tenha sido compensado/utilizado até 31/12/2032; e (IV) tenha sido <mark>homologado</mark> nos termos do art. 134. § 2º: também são homologados os créditos reconhecidos após o prazo, inclusive por decisão administrativa definitiva ou judicial transitada em julgado favorável ao sujeito passivo.
 
@@ -6192,23 +6313,25 @@ Art. 134: regime de homologação — regra geral: o contribuinte protocola o pe
 
 ⚠️ Pegadinha de banca: não confundir os três prazos — <mark>5 anos</mark> é o prazo do contribuinte para pedir (regra geral); <mark>24 meses</mark> é o prazo do Estado/DF para responder (regra geral); <mark>60 dias</mark> (prorrogável 1x) é o prazo do Estado/DF só no regime especial do ativo permanente, cujo pedido não segue o prazo de 5 anos — segue o próprio período de apuração do início do aproveitamento.
 
-> [!quote]- Texto literal — Art. 134, caput, I e II (p.161)
-> "Para efeito de homologação dos saldos credores a que se refere o art. 132 desta Lei Complementar, ressalvado o disposto no § 1º deste artigo, será observado o seguinte: I - o interessado deverá protocolar o pedido no prazo máximo de 5 (cinco) anos, contado do dia 1º de janeiro de 2033; e II - o Estado ou o Distrito Federal deverá pronunciar-se no prazo máximo de 24 (vinte e quatro) meses, contado da data do respectivo protocolo."
-
 > [!tip]- Lupa: os dois regimes de homologação do saldo credor
 > **A ideia em uma frase:** o saldo credor "comum" segue um relógio de anos; o saldo do ativo permanente, que já tinha seu próprio cronograma de apropriação na Lei Kandir (1/48 avos), segue um relógio mais curto e amarrado a esse cronograma.
 > **O passo a passo:** (1) regime geral — pedido em até 5 anos (a partir de 1/1/2033), resposta do Estado em até 24 meses; (2) regime do ativo permanente — só vale para bens que entraram no estabelecimento a partir de 1/1/2029; o pedido é protocolado já no período em que começa o aproveitamento do crédito (não espera os 5 anos), e a resposta do Estado é rápida, 60 dias, prorrogável 1 vez se houver fiscalização em curso; (3) em ambos, silêncio do Estado dentro do prazo = homologação tácita, que não impede fiscalização posterior enquanto não decair o direito da Fazenda.
 > **O erro clássico:** aplicar o prazo de 5 anos também ao pedido de crédito de ativo permanente — esse pedido é atrelado ao período de apuração do início do aproveitamento, não a um prazo fixo de anos.
 
+> [!quote]- Texto literal — Art. 134, caput, I e II (p.161)
+> "Para efeito de homologação dos saldos credores a que se refere o art. 132 desta Lei Complementar, ressalvado o disposto no § 1º deste artigo, será observado o seguinte: I - o interessado deverá protocolar o pedido no prazo máximo de 5 (cinco) anos, contado do dia 1º de janeiro de 2033; e II - o Estado ou o Distrito Federal deverá pronunciar-se no prazo máximo de 24 (vinte e quatro) meses, contado da data do respectivo protocolo."
+
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#ADCT: base de cálculo, saldos credores e demais transições (arts. 133 a 137)]] — a regra-mãe constitucional (ADCT, art. 134) já registrada lá; esta nota detalha o procedimento que a LC 227/26 criou para cumpri-la (prazos de pedido/resposta, os dois regimes de homologação).
+
+LC nº 227/2026, Título IV, Capítulo I (Da Caracterização, da Homologação e da Utilização do Saldo Credor do ICMS), Seções I e II (Dos Saldos Credores; Do Pedido de Homologação), arts. 132 a 134. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.160-163.
 
 ---
 
 ## Saldo credor do ICMS: compensação, transferência e ressarcimento (arts. 135 a 141)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título IV, Capítulo I, Seções III a VII (Da Compensação do Saldo Credor do ICMS com o ICMS; com o IBS; Da Transferência; Do Ressarcimento; Disposições Finais), arts. 135 a 141. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.163-167.
+**A ideia em uma frase:** homologado o saldo, o caminho normal é <mark style="background:#fff88f">compensar</mark>, com ICMS ou com IBS; também dá para transferir, e o dinheiro em espécie só vem se a compensação for impossível.
 
 Art. 135: havendo <mark>concordância entre o Estado/DF e o sujeito passivo</mark>, o saldo credor homologado pode ser usado para compensar crédito tributário de <mark>ICMS</mark> (constituído ou não).
 
@@ -6233,12 +6356,14 @@ Art. 141: o CGIBS deduz da arrecadação do IBS do Estado/DF o valor compensado/
 > - [[P2 - Reforma Tributária#ADCT: base de cálculo, saldos credores e demais transições (arts. 133 a 137)]] — o § 3º do art. 134 do ADCT já anunciava os 240 parcelas × prazo remanescente; aqui está o detalhe operacional (compensação, transferência, ressarcimento) que a LC 227/26 criou para cumprir o § 6º daquele artigo.
 > - [[P2 - Reforma Tributária#Destinação da receita aos entes federativos: deduções, FCP e transparência (arts. 118-131)]] — a "compensação/ressarcimento do saldo credor de ICMS" já aparece lá como dedução da Receita-Base (art. 118, II, "a").
 
+LC nº 227/2026, Título IV, Capítulo I, Seções III a VII (Da Compensação do Saldo Credor do ICMS com o ICMS; com o IBS; Da Transferência; Do Ressarcimento; Disposições Finais), arts. 135 a 141. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.163-167.
+
 ---
 
 ## Aproveitamento do ICMS-ST sobre estoque em 31/12/2032 (arts. 142 a 145)
 - [ ] status [dom:: 2] [peso:: 3]
 
-LC nº 227/2026, Título IV, Capítulo II (Do Aproveitamento do ICMS Incidente por Substituição Tributária Relativo às Mercadorias em Estoque em 31 de Dezembro de 2032), arts. 142 a 145. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.167-169.
+**A ideia em uma frase:** quem tinha mercadoria em estoque com ICMS-ST já pago em 31/12/2032 <mark style="background:#fff88f">recupera esse imposto</mark> em 12 parcelas compensadas com o IBS; o optante do Simples pede restituição ao Estado ou DF.
 
 Art. 142: o contribuinte com mercadoria em <mark>estoque em 31/12/2032</mark> sujeita ao regime de <mark>substituição tributária</mark> do ICMS pode se creditar do valor do imposto retido.
 
@@ -6255,6 +6380,8 @@ Art. 145: essa compensação <mark>não se aplica ao optante do Simples Nacional
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Saldo credor do ICMS: compensação, transferência e ressarcimento (arts. 135 a 141)]] — mesma pegadinha em espelho: 240 parcelas (saldo credor geral) × 12 parcelas (estoque de ICMS-ST).
+
+LC nº 227/2026, Título IV, Capítulo II (Do Aproveitamento do ICMS Incidente por Substituição Tributária Relativo às Mercadorias em Estoque em 31 de Dezembro de 2032), arts. 142 a 145. Fonte: `MATERIAL/Reforma Tributária/LC_227-2026_1col_6a83c7.pdf`, p.167-169.
 
 ## ITCMD: conceitos do Livro II (arts. 146 e 147)
 - [ ] status [dom:: 2] [peso:: 3]

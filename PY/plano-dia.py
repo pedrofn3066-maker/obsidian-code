@@ -703,6 +703,7 @@ class Nota:
             j += 1
         return range(i + 1, j)
 
+    # -M1 --minimal: linha só mudada de lugar mantém a data em que foi escrita (reorganizar a nota não é conteúdo novo)
     def blame(self):
         if self._blame is None:
             self._blame = {}
@@ -710,7 +711,7 @@ class Nota:
             if out is None:
                 try:
                     out = subprocess.run(
-                        ["git", "blame", "--line-porcelain", "--", self.path.relative_to(VAULT).as_posix()],
+                        ["git", "blame", "-M1", "--minimal", "--line-porcelain", "--", self.path.relative_to(VAULT).as_posix()],
                         cwd=VAULT, capture_output=True, check=True,
                     ).stdout.decode("utf-8", errors="replace")
                 except (subprocess.CalledProcessError, FileNotFoundError):
@@ -741,7 +742,7 @@ def adiantar_blame(stems, paralelos=8):
     def um(path):
         try:
             return path, subprocess.run(
-                ["git", "blame", "--line-porcelain", "--", path.relative_to(VAULT).as_posix()],
+                ["git", "blame", "-M1", "--minimal", "--line-porcelain", "--", path.relative_to(VAULT).as_posix()],
                 cwd=VAULT, capture_output=True, check=True,
             ).stdout.decode("utf-8", errors="replace")
         except (subprocess.CalledProcessError, FileNotFoundError):
