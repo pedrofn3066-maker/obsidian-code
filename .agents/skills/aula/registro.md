@@ -32,7 +32,7 @@ Se sair `ERRO: …`, nada foi gravado: corrija o JSON e rode de novo. Lote repet
 | `estilo` | `FGV` (padrão desde 05/12/2026, a banca-alvo de `PY/banca_alvo.py`), `FCC` nos logs antigos, ou `drill`. |
 | `conf` | `!` certeza, `?` sem certeza (dúvida ou chute), vazio se ele não marcou (o relato avisa: lembre-o numa linha). |
 | `nivel` | `iniciante`, `intermediário` ou `avançado`. |
-| `questao` | só em questão leve de banco (`/caderno` e `/slot`): `<idCaderno>:Q<n>` (caderno do TEC) ou `<prova>#Q<n>` (prova resolvida, nome do arquivo sem `.md`), várias separadas por vírgula. |
+| `questao` | em toda questão que veio do banco, também reescrita ou encurtada, em qualquer skill: `<idCaderno>:Q<n>` (caderno do TEC) ou `<prova>#Q<n>` (prova resolvida, nome do arquivo sem `.md`), várias separadas por vírgula. |
 
 **Item combinado:** em vez de `heading`/`conceito`/`resultado`, use `"pontos": [{heading, conceito, resultado}, …]`, um por ponto, cada um no seu heading. `errada` só no ponto que o Pedro errou (a alternativa marcada veio dele, ou a certa veio dele e ele não a marcou); os outros ficam `certa`. Vira uma linha de log por ponto.
 
@@ -59,6 +59,8 @@ Texto com várias linhas usa `\n`; aspas dentro do texto, `\"`.
 **Padrão comportamental** repetido na sessão (ex.: marcar Errado em item literal por desconfiança) não vai em cada entrada: acrescente **uma vez**, à mão, em "🎯 Mapeamento de Pontos Cegos" do caderno.
 
 ## Relato
+
+Linha `🧱 DESTRAVAR`: tópico com erro repetido, siga `_shared/destravar.md`. Linha `Questões reais do banco … abaixo da meta`: corrija no próximo lote. As duas são para você, não para colar.
 
 Cole na mensagem da correção, em até 3 linhas, o que o script imprimiu: itens gravados, entradas no caderno, grifos, Diario e headings que receberam item.
 

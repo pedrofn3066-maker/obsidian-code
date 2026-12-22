@@ -32,11 +32,13 @@ Tabela curta: ação, tópico `→` heading, faixa `⏱`, quantas questões da b
 - **Caderno do slot** (bloco do QuestFlow, desde 01/12/2026) se resolve no **TEC**, não na bateria: fica fora das cotas. Diga em uma linha o bloco, o link e o fecho: baixar com o 📚 e mandar no chat o JSON e só as exceções (`Q3 ?, Q7 d, Q12 !`), que vão para `python3 PY/qf-diario.py <json> "<exceções>" --slot <slot>` (prévia; `--gravar` depois do "sim"; regras em `Questoes/LEIA-ME.md`). Os itens de *Fazer questões* que o caderno substituiu não aparecem e não entram na bateria.
 - **Cotas:** as questões da bateria se dividem pelos itens na proporção da faixa `⏱`, no mínimo 2 por item. Não cabe tudo numa bateria: o que sobra vai para a próxima, na ordem do plano.
 
+- **Travas:** `python3 PY/destravar.py --notas "<matérias do slot>"`. Item da lista com trava aberta: ofereça destravar **antes** da bateria (`_shared/destravar.md`), numa linha junto da tabela.
+
 **Concluído** quando todo item pendente do slot tem heading e cota (ou ficou para a bateria seguinte, dito na tabela).
 
 ## Passo 2 — montar a bateria
 
-Para cada item, monte o **território** (Passo 0 da `/aula`) a partir do heading do item e preencha a cota nesta ordem de fontes. Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklists); índice: `python3 PY/banco-questoes.py --bateria <N> --materias "<matérias do slot>"` (o índice, o sorteio e o `bloco-banco.py` só trazem questão com lastro: citada na nota, ligada ao heading por `Questoes/Pontos/` ou pela tabela do caderno do Estratégia (curadoria, ID, página, órgão+ano+p.), ou de prova resolvida; o `pontos-heading.py` marca ⚠ as outras; `--incluir-sem-lastro` traz de volta). Item gerado: rode antes `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>` (seção 10 de `_shared/busca-questoes.md`) e cite na ficha o que veio de caderno, prova, nota e externa. **Bancos reais entram sempre, em pelo menos 1 de cada 3 questões**, na ordem prova fiscal (FGV, depois FCC reescrita) → TEC fiscal (FGV, depois FCC) → outros:
+Para cada item, monte o **território** (Passo 0 da `/aula`) a partir do heading do item e preencha a cota nesta ordem de fontes. Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklists); índice: `python3 PY/banco-questoes.py --bateria <N> --headings "<Nota#H1>; <Nota#H2>"` com os headings dos itens do slot, e `--materias "<matérias do slot>"` só para completar (o índice, o sorteio e o `bloco-banco.py` só trazem questão com lastro: citada na nota, ligada ao heading por `Questoes/Pontos/` ou pela tabela do caderno do Estratégia (curadoria, ID, página, órgão+ano+p.), ou de prova resolvida; o `pontos-heading.py` marca ⚠ as outras; `--incluir-sem-lastro` traz de volta). Item gerado: rode antes `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>` (seção 10 de `_shared/busca-questoes.md`) e cite na ficha o que veio de caderno, prova, nota e externa. **Bancos reais entram sempre, em pelo menos 1 de cada 3 questões**, na ordem prova fiscal (FGV, depois FCC reescrita) → TEC fiscal (FGV, depois FCC) → outros:
 
 1. **O que o plano manda**, pelo tipo do item:
    - **Fazer questões** (lido e nunca testado, ou reescrito depois): uma questão por sub-heading do território, de `dom` mais baixo e sem item no log primeiro, lida da nota. Heading nunca treinado começa no iniciante.
@@ -75,6 +77,7 @@ Aceite também tudo numa linha (`1 A! 2 D 3 B?`). Nunca mostre gabarito no molde
 - **Registro:** `registro.md`, um comando para a bateria inteira, cada linha no heading mais específico do território. Questão leve de caderno leva o campo `questao` (`<idCaderno>:Q<n>`), que conta para a cobertura da `/caderno`.
 - **Placar por matéria** na tabela, mais ilusões de saber (`!` errado) e chutes certos (`?` certo).
 - **Triagem para a `/aula`:** vai para a lista *→ /aula* o heading com erro por **desconhecimento**, ilusão de saber, 2 erros ou mais na bateria, ou matéria abaixo de 60%. Não há aula longa aqui: o ponto ganha 3 linhas na correção e o heading anotado.
+- **Travou (`🧱 DESTRAVAR` no relato):** é o erro que as 3 linhas não resolveram. Siga `_shared/destravar.md`: ofereça a nota com lógica, bizu, confronto e trecho, e continue a bateria seguinte pelos outros itens. O tópico volta com 2 questões depois da explicação.
 - **✓:** rode de novo `python3 PY/plano-dia.py --texto` e confira o ✓ de cada item. Se não veio (conceito gravado num vizinho fora do heading do item), diga e lembre que a caixinha manual do HTML resolve.
 - **Próximo passo** em texto, recomendação primeiro: outra bateria (os itens que sobraram e os erros desta voltam com ângulo novo, no máximo 1 em cada 4 questões), `/aula` no primeiro heading da lista, ou fechar o slot.
 
@@ -82,7 +85,7 @@ Aceite também tudo numa linha (`1 A! 2 D 3 B?`). Nunca mostre gabarito no molde
 
 ## Passo 4 — fechar o slot
 
-Ficha curta com a linha **Ficha da bateria** (seção 9 do protocolo): tabela por item (tópico, questões, placar, ✓), placar por matéria, questões de cadernos usadas (quantas e de quais), sub-headings do território que ficaram sem questão, ilusões de saber, o que foi adiado com o motivo, a lista *→ /aula* e **uma ação**: o próximo slot ou a `/aula` no ponto mais fraco. Os 5 min de registro do plano (classificar o erro e mandar o resto pelo `/triar-inbox`) ficam com o Pedro.
+Ficha curta com a linha **Ficha da bateria** (seção 9 do protocolo): tabela por item (tópico, questões, placar, ✓), placar por matéria, questões de cadernos usadas (quantas e de quais), sub-headings do território que ficaram sem questão, ilusões de saber, o que foi adiado com o motivo, os tópicos destravados, em teste e adiados, a lista *→ /aula* e **uma ação**: o próximo slot ou a `/aula` no ponto mais fraco. Os 5 min de registro do plano (classificar o erro e mandar o resto pelo `/triar-inbox`) ficam com o Pedro.
 
 ## Regras
 

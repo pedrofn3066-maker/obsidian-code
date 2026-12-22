@@ -6,6 +6,10 @@ Para `/simulado`, `/slot`, `/caderno`, `/revisao` e `/vespera`. Onde essas skill
 
 Questão de banco (sorteio do `simulado-banco.py`, `bloco-banco.py`, `pontos-heading.py`): **não leia o bloco `### Q<n>` na mão**. Rode `python3 PY/questao-compacta.py <saída do sorteio> --itens 1-10` (ou `"<arquivo>:<linha>" --nota "<Nota#Heading>"`). Ele traz enunciado, alternativas, gabarito, 3 linhas do comentário e o **LASTRO** (linha do heading e linha da nota que cita a questão). `indireto` (prova resolvida, linha de `Questoes/Pontos/` ou tabela do caderno do Estratégia) vale como lastro: confira o gabarito no heading. `⚠ sem lastro direto` = confira o heading na nota; se não dá para apontar a linha, troque a questão.
 
+## Banco antes de questão inventada
+
+Antes de escrever item, rode **uma vez** por lote `python3 PY/banco-questoes.py --bateria <N> --headings "<Nota#H1>; <Nota#H2>"` com os tópicos do lote: ele traz as questões reais ainda não vistas do tópico e dos sub-headings dele e diz qual tópico esgotou. Metas: 1 em 3 na `/slot` e na `/caderno`, 1 em 5 na `/revisao`, pelo menos 1 por lote na `/aula` a partir do intermediário. O registro confere pela coluna `questao`, então **mande a chave também na questão reescrita ou encurtada**. Tópico esgotado: diga numa linha e gere o item pelos insumos.
+
 ## Níveis
 
 | Nível | Item | Tamanho |
@@ -39,6 +43,10 @@ Cada item aponta para uma linha lida da nota e do dispositivo (`nota:linha`, `PD
 ## Layout e confiança
 
 Cabeçalho, enunciado, linha em branco, alternativas em lista (`- **A)** texto`), termo-chave do comando em negrito, `---` entre itens. Toda resposta leva marca: `!` = certeza, `?` = dúvida ou chute; sem marca, corrija assim mesmo, com `conf` vazio, e lembre numa linha quais ficaram sem marca. O exemplo da linha de resposta nunca traz letras reais.
+
+## Travou no tópico
+
+O relato do registro trouxe `🧱 DESTRAVAR`? Leia `_shared/destravar.md` (uma vez na sessão) e ofereça a saída no fim da correção. Não mande mais questão do mesmo tópico antes disso.
 
 ## Correção (a vez depois da resposta)
 

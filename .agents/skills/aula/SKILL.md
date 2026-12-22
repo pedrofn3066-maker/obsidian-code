@@ -75,6 +75,8 @@ Três levantamentos:
 - **Reincidentes:** `python3 PY/erros-recentes.py "<caderno de erros>" --dias 60` (lei seca: leia também `.agents/skills/treino/PERFIL-DE-ERRO.md`). Reincidente = o mesmo conceito em 2 ou mais erros (ou 1 erro mais 1 prova). Anote o que ele troca (os distratores que escolheu) e a direção LITERAL × TROCADO.
 - **Provas:** `python3 PY/risco-heading.py "<nota>" "<heading>"`: provas que marcaram o heading (por banca), erros do Pedro ali e tabela por sub-heading. É evidência, não nota: `dom:: 0` é neutro e erro sem wikilink não aparece (o número é piso). Mostre no alvo a **faixa de ano das provas fiscais (FGV e FCC)** que cobraram o heading (`python3 PY/banco-questoes.py --buscar --heading "<heading>" --banca FCC --fonte prova`), para saber se a cobrança é recente.
 
+- **Travas:** `python3 PY/destravar.py --notas "<nota>"`. Trava aberta no território muda a aula: comece pela causa comum dos erros (`python3 PY/destravar.py --insumos "<Nota#Heading>"`), não pela explicação padrão do Passo 3.
+
 Ordem do alvo:
 1. **Voltam hoje**, 🎯certeza primeiro; dominados fora.
 2. **Território:** comece pelo sub-heading com mais provas e erros e, entre iguais, pelo de `dom` mais baixo sem item no log; entre lotes, avance de sub-heading em vez de esgotar um só.
@@ -103,7 +105,7 @@ Sem Palácio da Memória, a menos que ele peça (isso é do `/tutor`).
 
 **3 questões** por padrão, **no chat, numeradas, sem gabarito**; a resposta dele é a próxima mensagem. Nada de Artifact nem arquivo.
 
-**O que entra.** Siga o alvo: pelo menos **2 dos 3 itens** são de conceito **reincidente**, quando há. Reincidente que volta usa **outro ângulo** (definição, caso prático, exceção, comparação, sequência) e outra redação; o erro dele vira o distrator mais tentador, e a direção LITERAL × TROCADO decide se o item é cópia fiel ou detalhe trocado. Cada lote cobre pontos diferentes dos anteriores. Alvo esgotado: conceitos, números e prazos, listas e sujeitos, exceções, comparações, sequência. Pelo menos **1 item por lote** sobre algo que a nota omitiu ou resumiu, quando houver. A partir do intermediário, pelo menos 1 item usa ponto de caderno, quando o território tem.
+**O que entra.** Siga o alvo: pelo menos **2 dos 3 itens** são de conceito **reincidente**, quando há. Reincidente que volta usa **outro ângulo** (definição, caso prático, exceção, comparação, sequência) e outra redação; o erro dele vira o distrator mais tentador, e a direção LITERAL × TROCADO decide se o item é cópia fiel ou detalhe trocado. Cada lote cobre pontos diferentes dos anteriores. Alvo esgotado: conceitos, números e prazos, listas e sujeitos, exceções, comparações, sequência. Pelo menos **1 item por lote** sobre algo que a nota omitiu ou resumiu, quando houver. A partir do intermediário, pelo menos 1 item sai de questão real do território (`python3 PY/banco-questoes.py --bateria 5 --headings "<Nota#Heading>"`), com a chave em `questao`, quando o território tem.
 
 **Banco de questões.** Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklist). Estilo de referência: `_shared/banca-alvo.md` e `Questoes/Provas/FGV*.md`; prova FCC (`Questoes/Provas/FCC*.md`) é fonte de conteúdo, reescrita em estilo FGV; passe os dois checklists antes de enviar. Índice: `python3 PY/banco-questoes.py --buscar --heading "<heading>" --banca FGV --fiscal` (depois `--banca FCC`, reescrita em estilo FGV). Item **gerado** (inédito ou combinado): rode antes `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>` e siga a seção 10 de `_shared/busca-questoes.md`; cite na ficha o que veio de caderno, prova, nota e externa.
 
@@ -169,6 +171,8 @@ Abaixo, o placar (`2 de 3`) e uma a duas linhas de **diagnóstico**: o que os er
 ## Passo 6 — próximo passo (uma ação recomendada)
 
 No fim da mensagem da correção, em texto, abrindo com o placar (`Lote 3: 2 de 3.`), recomendação primeiro, para ele responder "sim" ou o número:
+
+**Travou** (`🧱 DESTRAVAR` no relato): antes das opções abaixo, a oferta de `_shared/destravar.md`. Aqui a explicação já foi dada uma vez, então a saída é **outro caminho**, não a mesma aula mais devagar.
 
 1. **Novo lote:** houve erro, só o que errou, com outra redação, um nível abaixo (ilusões de saber primeiro); tudo certo, um nível acima.
 2. **Próximo trecho/heading.**

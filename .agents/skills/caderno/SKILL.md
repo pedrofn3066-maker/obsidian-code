@@ -35,6 +35,8 @@ Rode `python3 PY/bloco-banco.py "<nota>" "<bloco>"` uma vez na sessão (`--pende
 
 **Cotas:** cada tópico recebe pelo menos 2 questões por bateria; o resto se divide pelo peso de ameaça, nesta ordem: fila (volta hoje e ilusão de saber), erro no caderno de erros ou no TEC, tópico `NUNCA TREINADO`, mais questões de banco não cobertas.
 
+- **Travas:** `python3 PY/destravar.py --notas "<matéria>"`. Tópico do bloco com trava aberta: ofereça destravar antes da bateria (`_shared/destravar.md`).
+
 **Concluído** quando todo tópico do bloco tem cota e toda questão de banco listada tem um sub-heading ou motivo de fora (`outro bloco`, `anulada`, `sem lastro no cofre`).
 
 ## Passo 2 — montar a bateria
@@ -98,6 +100,7 @@ Aceite também tudo numa linha (`1 A! 2 D 3 B?`). Nunca mostre gabarito no molde
 
   Erros e chutes desta bateria voltam na próxima, no máximo 1 em cada 4 questões; o resto são questões de banco ainda não cobertas.
   - **→ /aula:** tópico com 2 erros ou mais, erro por desconhecimento ou ilusão de saber. Ganha 3 linhas na correção e o heading anotado; a aula longa não é aqui.
+  - **Travou (`🧱 DESTRAVAR` no relato):** siga `_shared/destravar.md`. O tópico sai do rodízio até a explicação e volta com 2 questões; a regra de passar por todos os tópicos cede a isso.
   - **Cobertura:** `x de N questões de banco` e os tópicos ainda sem item certo.
 - **Próximo passo** em texto, recomendação primeiro: a próxima bateria (já descrita), `/aula` no primeiro heading da lista, ou fechar.
 

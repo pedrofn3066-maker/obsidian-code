@@ -37,6 +37,8 @@ MATERIAL/**/*.pdf
 
 # Leitura do dia: nota temporária (PY/leitura-dia.py), desde 11/12/2026
 Painel/Dia/Leitura *.md
+# Destravar: nota temporária (PY/destravar.py), desde 21/12/2026; o conteúdo fica em Painel/dados/destravar.json
+Painel/Dia/Destravar *.md
 
 # LearnKit: bancos locais do plugin (fora do git desde 11/12/2026)
 LearnKit/*.db

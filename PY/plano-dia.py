@@ -217,6 +217,13 @@ JANELA_ERRO = 30          # dias em que um erro de caderno ainda puxa revisão
 CORTE_ERRO = 0.70         # acerto abaixo disso no tópico conta como erro (Fila de reforço)
 CORTE_RELEITURA = 0.60    # abaixo disso o protocolo manda reler antes de refazer
 INTERVALO_POR_DOM = {d: esp.dias(esp.nivel_por_dom(d)) for d in range(6)}  # 7/7/7/15/30/60, escada de PY/espacamento.py
+# Desde 21/12/2026 o `dom` do VINTEUM (calculado em 06/09) só vale para tópico nunca testado no Diario. Testado, vale o
+# acerto dos últimos 3 dias de teste, suavizado com 2 dias fantasma de 75%: no teste retroativo por tópico (559 casos
+# desde 15/10) erra menos que o dom antigo (MAE 0,244 × 0,265; MSE 0,091 × 0,098), também desde 15/11 e desde 05/12.
+DIAS_ACERTO, K_ACERTO, BASE_ACERTO = 3, 2, 0.75
+LACUNA_MIN_DOM = 0.4      # tópico nunca testado no Diario: o dom antigo não derruba a lacuna abaixo disto
+FRACAO_NOVA = 0.20        # "conteúdo novo" só com esta fração das linhas escrita depois do último teste
+MIN_REVISOES_ERRO = 2     # vagas garantidas no slot para revisar erro recente
 # Fechamento de domingo (PY/fechamento-semana.py): a grade continua mandando na matéria de cada slot;
 # o fechamento só entra nestes três pontos.
 FORCA_GANHO = 0.5   # nota mais necessitada (peso_ordem = 1) ganha até +50% no score dos tópicos
@@ -1009,6 +1016,8 @@ class Unidade:
         self.de_hoje = []  # (caderno, assunto) de hoje que caíram neste tópico: marcam o item do plano como feito
         self.conteudo, self.escrito_ult, self.prox_vencido = 0, None, None
         self.tec_link = None  # 1º link do TEC sob o heading ("Resumo tec: (…)")
+        self.datas = []       # data do commit de cada linha de conteúdo do heading
+        self.filhos = []      # capítulo: tópicos do plano que moram dentro deste heading (só notas sem checklist)
         # modo Santos: heading do edital de Santos que este item cobre, peso do bloco, foco e dica da banca
         self.santos, self.bloco_peso, self.foco, self.ibam = None, None, 1.0, ""
 
@@ -1030,12 +1039,40 @@ class Unidade:
                 self.conteudo += 1
                 if j in blame:
                     datas.append(blame[j])
+        self.datas = datas
         self.escrito_ult = max(datas) if datas else None
         vencidas = [p for p in proxs if p <= hoje]
         self.prox_vencido = min(vencidas) if vencidas else None
 
     def ultimo_teste(self):
         return max((d for d, *_ in self.ocorrencias), default=None)
+
+    def acerto_recente(self):
+        """Acerto suavizado dos últimos DIAS_ACERTO dias de teste do tópico; None se nunca foi testado."""
+        dias = {}
+        for d, erro, pct, _ in self.ocorrencias:
+            dias.setdefault(d, []).append(pct if pct is not None else (0.0 if erro else 1.0))
+        if not dias:
+            return None
+        medias = [sum(dias[d]) / len(dias[d]) for d in sorted(dias)[-DIAS_ACERTO:]]
+        return (sum(medias) + K_ACERTO * BASE_ACERTO) / (len(medias) + K_ACERTO)
+
+    def lacuna(self):
+        """Quanto falta no tópico (0,1 a 1): pelo acerto recente ou, sem teste no Diario, pelo dom do VINTEUM."""
+        p = self.acerto_recente()
+        if p is not None:
+            return max(0.1, min(1.0, 2 * (1 - p)))
+        return 1.0 if not self.dom else max(LACUNA_MIN_DOM, (5 - self.dom) / 5)
+
+    def intervalo(self, hoje):
+        """Dias até a revisão, na escada única, sem passar de um terço do que falta para a prova."""
+        p = self.acerto_recente()
+        d = esp.dias(esp.nivel_por_acerto(p)) if p is not None else INTERVALO_POR_DOM.get(self.dom, 7)
+        return esp.limitar(d, (PROVA_RFB - hoje).days) if foco(hoje) == "rfb" else d
+
+    def fracao_nova(self, ult):
+        """Fração das linhas do heading escrita depois do último teste (grifo ou acerto de uma linha não conta)."""
+        return sum(1 for d in self.datas if d > ult) / len(self.datas) if self.datas else 0.0
 
     def erro_recente(self, hoje):
         ult = self.ultimo_teste()
@@ -1112,6 +1149,14 @@ def montar_unidades(pares):
                 u.dist = dist[limpar_titulo(txt)]
                 u.heading, u.score = (n, i, nivel, txt), 1.0
                 unidades.append(u)
+    # capítulo que contém outros tópicos ("IPI" com 28 dentro): a questão é creditada ao subtópico, e o capítulo
+    # ficava "nunca testado" para sempre, no topo do plano. Quem entra no plano são os filhos (21/12/2026).
+    for u in unidades:
+        if u.fonte == "heading":
+            n, i, nivel, _ = u.heading
+            esc = n.escopo(i, nivel)
+            u.filhos = [v for v in unidades if v is not u and v.fonte == "heading"
+                        and v.heading[0] is n and v.heading[1] in esc]
     return unidades
 
 
@@ -1287,8 +1332,10 @@ def associar(unidades, pares, cadernos, hoje):
 
 
 def classificar(u, hoje):
-    lacuna = 1.0 if not u.dom else (5 - u.dom) / 5
+    lacuna = u.lacuna()
     erro = u.erro_recente(hoje)
+    if u.filhos and not erro:
+        return None  # capítulo: o plano trabalha com os subtópicos
 
     if u.conteudo < MIN_CONTEUDO:
         ult = u.ultimo_teste()
@@ -1325,17 +1372,16 @@ def classificar(u, hoje):
     if ult is None:
         return "questoes", u.peso * lacuna * 1.5, [
             f"lido (escrito até {data_txt(u.escrito_ult)}) e nunca testado em caderno"]
-    if u.escrito_ult and ult < u.escrito_ult:
+    if u.escrito_ult and ult < u.escrito_ult and u.fracao_nova(ult) >= FRACAO_NOVA:
         return "questoes", u.peso * lacuna * 1.5, [
             f"conteúdo novo ({data_txt(u.escrito_ult)}) depois do último caderno ({data_txt(ult)})"]
 
-    contato = max(ult, u.escrito_ult or ult)
-    intervalo = INTERVALO_POR_DOM.get(u.dom, 7) if u.dom is not None else 7
-    dias = (hoje - contato).days
+    intervalo = u.intervalo(hoje)
+    dias = (hoje - ult).days  # conta do último teste: editar a nota não é revisar
     if dias >= intervalo:
         return "revisar", u.peso * lacuna * min(2.0, dias / intervalo), [
-            f"último contato {data_txt(contato)} ({dias} dias) · intervalo de {intervalo}d "
-            f"para dom {u.dom if u.dom is not None else '—'}"]
+            f"último contato {data_txt(ult)} ({dias} dias) · intervalo de {intervalo}d "
+            f"para acerto recente de {pct_txt(u.acerto_recente())}"]
     return None
 
 
@@ -1481,7 +1527,7 @@ def dicas(acao, u, razoes, hoje):
     elif acao == "questoes":
         como = (f"~{QUESTOES_POR_ITEM} questões do assunto. Ao errar, anote na hora se foi leitura, "
                 "lacuna ou exceção e corrija no heading no mesmo dia.")
-        if u.escrito_ult and u.ultimo_teste() and u.ultimo_teste() < u.escrito_ult:
+        if u.escrito_ult and u.ultimo_teste() and u.fracao_nova(u.ultimo_teste()) >= FRACAO_NOVA:
             como = "Teste o que você acabou de escrever, sem consultar a nota. " + como
     elif razoes and razoes[0].startswith("errou"):
         como = {
@@ -1653,6 +1699,49 @@ def fator_incidencia(u, hoje=None):
             return 1.0, None
         return 0.5, f"{BANCA_ALVO} não cobrou (peso 1: fica atrás do que foi cobrado)"
     return min(4.0, 1 + 0.75 * math.log2(1 + n)), f"{BANCA_ALVO} cobrou {n}× (prova da RFB pesa 3; peso 1: só o cobrado)"
+
+
+_EDITAL = None
+
+
+def edital_sem_teste():
+    """{(nota, chave_heading): itens do edital ainda sem questão}, gravado por PY/edital-verticalizado.py."""
+    global _EDITAL
+    if _EDITAL is None:
+        try:
+            d = json.loads((VAULT / "Painel" / "dados" / "edital-rfb.json").read_text(encoding="utf-8"))
+            _EDITAL = {(nfc(n), k): q for n, k, q in d.get("sem_teste", [])}
+        except (FileNotFoundError, ValueError):
+            _EDITAL = {}
+    return _EDITAL
+
+
+def fator_edital(u):
+    """(multiplicador, razão): 1 item do edital sem teste dentro do heading ×1,25; 4 ou mais ×2. É o que separa os
+    tópicos das específicas, em que a FGV quase não tem questão ligada a heading (desde 21/12/2026)."""
+    if not u.heading:
+        return 1.0, None
+    n, i, nivel, txt = u.heading
+    dentro = {chave_heading(txt)} | {chave_heading(t) for j, _, t in n.headings if j in n.escopo(i, nivel)}
+    q = sum(edital_sem_teste().get((n.stem, k), 0) for k in dentro)
+    if not q:
+        return 1.0, None
+    return 1 + 0.25 * min(q, 4), f"{q} {'item' if q == 1 else 'itens'} do edital sem teste"
+
+
+def reservar_revisao(secoes, orcamento, hoje):
+    """Tira as últimas baterias de "Fazer questões" (deixa ao menos uma) até caberem MIN_REVISOES_ERRO revisões de
+    erro recente. Sem isso o +1 do Ganho potencial empurrava para fora do slot os erros dos blocos mais fracos."""
+    por = dict(secoes)
+    com_erro = [x for x in por.get("revisar", []) if x[0].erro_recente(hoje)]
+    vagas = min(MIN_REVISOES_ERRO, len(com_erro)) * MIN_ACAO["revisar"]
+    if not vagas:
+        return
+    por["revisar"].sort(key=lambda x: not x[0].erro_recente(hoje))  # estável: os erros primeiro, na ordem do score
+    outros = len(por.get("ler", [])) * MIN_ACAO["ler"]
+    q = por.get("questoes", [])
+    while len(q) > 1 and outros + len(q) * MIN_ACAO["questoes"] + vagas > orcamento:
+        q.pop()
 
 
 def completar(pares, secoes, sobra, hoje, cota_nunca=1):
@@ -2534,8 +2623,9 @@ def plano(hoje, refazer=False):
                         r = ("revisar", u.peso * 0.4, [f"roteiro da reta final (dia {fase_rf[0]}): {fase_rf[1]}"])
                     if r:
                         fi, razao_fi = fator_incidencia(u, hoje)
-                        razoes = r[2] + [razao_fi] if razao_fi else r[2]
-                        por_acao[r[0]].append((r[1] * fator_nota(fech, u.nota) * boost_fase(u, fase_rf) * fi,
+                        fe, razao_fe = fator_edital(u) if r[0] != "revisar" else (1.0, None)
+                        razoes = r[2] + [x for x in (razao_fe, razao_fi) if x]
+                        por_acao[r[0]].append((r[1] * fator_nota(fech, u.nota) * boost_fase(u, fase_rf) * fi * fe,
                                                u, razoes))
                 congelado = (foto or {}).get(slot)
                 if congelado and congelado["rotulo"] == rotulo:
@@ -2549,6 +2639,7 @@ def plano(hoje, refazer=False):
                         itens = sorted(por_acao[acao], key=lambda x: -x[0])[:n]
                         s["secoes"].append((acao, [(u, razoes, dicas(acao, u, razoes, hoje))
                                                    for _, u, razoes in itens]))
+                    reservar_revisao(s["secoes"], minutos - meta_min - MIN_REGISTRO, hoje)
                 nova_foto[slot] = {"rotulo": rotulo, "secoes": [
                     [acao, [{"nota": u.nota.stem, "topico": u.topico, "razoes": razoes} for u, razoes, _ in its]]
                     for acao, its in s["secoes"]]}
@@ -3581,6 +3672,12 @@ def atualizar_paineis(hoje):
             print("Painel do INÍCIO: " + ("atualizado" if r.returncode == 0 else f"falhou ({r.stderr.strip()[-200:]})"))
     except Exception as e:
         print(f"Painel do INÍCIO: não atualizado ({e})", file=sys.stderr)
+    # Trechos marcados na leitura do dia (desde 21/12/2026): Painel/dados/leituras.json, antes de a nota ser apagada.
+    try:
+        subprocess.run([sys.executable, str(Path(__file__).with_name("leitura-dia.py")), "--colher"], cwd=VAULT,
+                       capture_output=True, text=True, timeout=60)
+    except Exception as e:
+        print(f"Leituras: não guardadas ({e})", file=sys.stderr)
     # Edital verticalizado (desde 20/12/2026): RFB/Edital verticalizado.md, de PY/edital-verticalizado.py.
     dados = VAULT / "Painel" / "dados" / "edital-rfb.json"
     try:
@@ -3618,9 +3715,9 @@ def main():
     if a.diag:
         diagnostico(a.diag, hoje)
         return
-    p = plano(hoje, refazer=a.refazer)
     if not a.texto and hoje == date.today():
-        atualizar_paineis(hoje)
+        atualizar_paineis(hoje)  # antes do plano: ele lê os itens do edital sem teste
+    p = plano(hoje, refazer=a.refazer)
     if a.texto:
         print(render_texto(p))
         return

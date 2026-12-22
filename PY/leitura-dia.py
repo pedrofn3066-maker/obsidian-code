@@ -6,6 +6,10 @@ Junta, numa única nota, o texto dos headings que o plano do dia manda LER e REV
 cada trecho é uma linha fechada (título, minutos, quantas vezes errou); abrir mostra só o texto
 (embed ![[Nota#Heading]]) e, no fim, "Sem olhar", com os pontos errados recolhidos. Motivos, contagem
 de palavras, causas e avisos do script não vão para a nota (os avisos saem no terminal).
+Desde 21/12/2026: "Sem olhar" vem antes do texto (tentar lembrar, depois ler); heading com mais de TETO_TRECHO minutos
+entra só pelos subtópicos errados (ou pelos mais cobrados pela FGV); o slot embute até TETO_SLOT minutos, e o resto
+fica em links no "Se sobrar tempo"; erro de desatenção não embute texto (o plano manda não reler).
+O que foi marcado em "Li este trecho" é guardado em Painel/dados/leituras.json (o edital mostra "lido").
 Regerar no mesmo dia mantém as caixinhas marcadas e o que foi escrito em Anotações.
 Usa o matcher do PY/plano-dia.py (tópico do checklist -> heading), importando o próprio módulo.
 
@@ -13,12 +17,14 @@ Usa o matcher do PY/plano-dia.py (tópico do checklist -> heading), importando o
     python3 PY/leitura-dia.py --data 2026-12-10
     python3 PY/leitura-dia.py --incluir-questoes # também embute os headings de "Fazer questões"
     python3 PY/leitura-dia.py --sem-completar    # sem a seção "Completar o slot"
+    python3 PY/leitura-dia.py --colher           # só guarda os trechos marcados (o plano-dia.py roda isto)
     python3 PY/leitura-dia.py --saida <pasta> --abrir
 
 Padrão de saída: Painel/Dia/Leitura AAAA-MM-DD.md (nota temporária, gitignorada; apague no fim do dia).
 Atenção: chamar plano() de hoje sem foto grava a foto do dia, como o próprio plano-dia.py faz.
 """
 import argparse
+import json
 import re
 import sys
 import unicodedata
@@ -29,6 +35,8 @@ from urllib.parse import quote
 
 PPM = 200  # palavras por minuto de leitura técnica (ajuste a gosto)
 MIN_PALAVRAS = 25  # heading com menos que isto só tem o título: vai para "Ainda sem texto"
+TETO_TRECHO = 12   # minutos por trecho; acima disto entram só os subtópicos que importam (é o tempo de Revisar)
+TETO_SLOT = 25     # minutos de leitura embutida por slot; o resto vira link
 SECOES_LEITURA = ("ler", "revisar")
 
 
@@ -98,14 +106,37 @@ def ja_escrito(alvo):
     return feitos, "\n".join(x for x in notas if x.strip("- \n"))
 
 
-def carregar_plano_dia(vault, dia):
-    """importa PY/plano-dia.py (matcher oficial topico -> heading) e devolve o plano do dia."""
+def colher(vault, chave_heading):
+    """Guarda em Painel/dados/leituras.json os trechos marcados nas notas de leitura: {"nota#chave": "AAAA-MM-DD"}."""
+    arq = vault / "Painel" / "dados" / "leituras.json"
+    try:
+        lidos = json.loads(arq.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        lidos = {}
+    antes = dict(lidos)
+    for f in sorted((vault / "Painel" / "Dia").glob("Leitura *.md")):
+        for k in ja_escrito(f)[0]:
+            stem, _, head = k.partition("#")
+            lidos[f"{stem}#{chave_heading(head.rpartition('#')[2])}"] = f.stem.split()[-1]
+    if lidos != antes:
+        arq.write_text(json.dumps(lidos, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    return lidos
+
+
+def carregar_modulo(vault):
+    """importa PY/plano-dia.py (matcher oficial topico -> heading)."""
     import importlib.util
     py = vault / "PY"
     sys.path.insert(0, str(py))
     spec = importlib.util.spec_from_file_location("plano_dia", py / "plano-dia.py")
     pd = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(pd)
+    return pd
+
+
+def carregar_plano_dia(vault, dia):
+    """módulo do plano e o plano do dia."""
+    pd = carregar_modulo(vault)
     return pd, pd.plano(dia, refazer=False)
 
 
@@ -123,24 +154,60 @@ def itens_do_slot(slot, secoes_ok, com_completar):
     return out
 
 
+def texto_cru(txt):
+    return re.sub(r"[|\[\]]", " ", re.sub(r"^#+\s*", "", txt)).strip()  # texto exato do heading, como o _wikilink do plano
+
+
+def endereco(n, i, nivel, txt):
+    """Texto do link: o heading; se o título se repete na nota ("Resumo do capítulo"), "pai#heading", senão abre o 1º."""
+    cru = texto_cru(txt)
+    if sum(texto_cru(t) == cru for _, _, t in n.headings) < 2:
+        return cru
+    pai = next((t for j, nv, t in reversed(n.headings) if j < i and nv < nivel), None)
+    return f"{texto_cru(pai)}#{cru}" if pai else cru
+
+
+def palavras_de(n, i, nivel):
+    return sum(len(re.findall(r"\w+", n.linhas[j])) for j in n.escopo(i, nivel))
+
+
 def resolver(item, pd):
-    """(nota_stem, topico, titulo_heading, palavras) ou None."""
-    nome, obj, razoes = item
+    """(nota, linha, nível, texto do heading, tópico) ou None."""
+    nome, obj, _razoes = item
     if nome == "completar":
-        n = obj["nota"]
         i, nivel, txt = obj["heading"]
-        titulo = pd.limpar_titulo(txt)
-        topico = titulo
-        cru = txt
-    else:
-        if not obj.heading:
-            return None
-        n, i, nivel, txt = obj.heading
-        titulo, topico = obj.heading_txt(), obj.topico
-        cru = txt
-    palavras = sum(len(re.findall(r"\w+", n.linhas[j])) for j in n.escopo(i, nivel))
-    cru = re.sub(r"[|\[\]]", " ", re.sub(r"^#+\s*", "", cru)).strip()  # texto exato do heading, como o _wikilink do plano
-    return n.stem, topico, titulo, cru, palavras
+        return obj["nota"], i, nivel, txt, pd.limpar_titulo(txt)
+    if not obj.heading:
+        return None
+    n, i, nivel, txt = obj.heading
+    return n, i, nivel, txt, obj.topico
+
+
+def recortar(n, i, nivel, txt, erros_de, incid, pd):
+    """[(linha, nível, texto)] a embutir: o heading inteiro se couber em TETO_TRECHO; senão os subtópicos com erro
+    pendente (ou, sem nenhum, os que a banca mais cobrou), do mais importante para o menos, até o teto."""
+    if palavras_de(n, i, nivel) <= TETO_TRECHO * PPM:
+        return [(i, nivel, txt)]
+    esc = n.escopo(i, nivel)
+    subs = [(j, nv, tx) for j, nv, tx in n.headings if j in esc and palavras_de(n, j, nv) >= MIN_PALAVRAS]
+    if not subs:
+        return [(i, nivel, txt)]
+    def nota_sub(h):
+        es = erros_de(n.stem, h[2])
+        pend = sum(e.get("situacao") in ("ainda errando", "sem retreino") for e in es)
+        return pend, len(es), incid.get((n.stem, pd.chave_heading(h[2])), 0)
+    ordem = sorted(subs, key=lambda h: tuple(-x for x in nota_sub(h)))
+    if nota_sub(ordem[0])[0]:
+        ordem = [h for h in ordem if nota_sub(h)[0]]
+    out, usado = [], 0
+    for j, nv, tx in ordem:
+        w = palavras_de(n, j, nv)
+        if any(j in n.escopo(a, b) or a in n.escopo(j, nv) for a, b, _ in out):
+            continue  # um já contém o outro
+        if usado + w <= TETO_TRECHO * PPM:
+            out.append((j, nv, tx))
+            usado += w
+    return sorted(out) or [min(ordem, key=lambda h: palavras_de(n, h[0], h[1]))]
 
 
 def main():
@@ -150,12 +217,22 @@ def main():
     ap.add_argument("--saida", help="pasta de saida (padrao: <vault>/Painel/Dia)")
     ap.add_argument("--incluir-questoes", action="store_true")
     ap.add_argument("--sem-completar", action="store_true")
+    ap.add_argument("--colher", action="store_true", help="só guarda os trechos marcados em Painel/dados/leituras.json")
     ap.add_argument("--abrir", action="store_true", help="abre a nota no Obsidian")
     a = ap.parse_args()
     vault = Path(a.vault).expanduser().resolve()
     dia = date.fromisoformat(a.data) if a.data else date.today()
+    if a.colher:
+        print(f"{len(colher(vault, carregar_modulo(vault).chave_heading))} trechos lidos guardados")
+        return
     pd, plano = carregar_plano_dia(vault, dia)
+    colher(vault, pd.chave_heading)
+    incid = pd.incidencia_banca()
     por_heading, por_nota = carregar_erros(vault)
+
+    def erros_de(stem, *textos):
+        return next((por_heading[(stem, norm(x))] for tx in textos for x in (texto_cru(tx), pd.limpar_titulo(tx), tx)
+                     if por_heading.get((stem, norm(x)))), [])
     secoes_ok = SECOES_LEITURA + (("questoes",) if a.incluir_questoes else ())
 
     saida = Path(a.saida).expanduser() if a.saida else vault / "Painel" / "Dia"
@@ -165,37 +242,55 @@ def main():
 
     L, total_min, n_itens, avisos, vistos, vazios = [], 0, 0, [], set(), []
     for slot in plano["slots"]:
-        corpo, min_slot = [], 0
+        trechos, sobra = [], []
         for item in itens_do_slot(slot, secoes_ok, not a.sem_completar):
-            nome, obj, _razoes = item
             r = resolver(item, pd)
             if r is None:
-                vazios.append(getattr(obj, "topico", "?"))
+                vazios.append(getattr(item[1], "topico", "?"))
                 continue
-            stem, top, titulo, cru, palavras = r
-            if (stem, norm(titulo)) in vistos:
-                continue
-            vistos.add((stem, norm(titulo)))
-            if palavras < MIN_PALAVRAS:  # só o título: não há o que ler
-                vazios.append(f"[[{stem}#{cru}|{curto(titulo)}]]")
+            n, i0, nv0, txt0, topico = r
+            nao_reler = any("não releia" in x for x in item[2])
+            for i, nivel, txt in recortar(n, i0, nv0, txt0, erros_de, incid, pd):
+                cru, titulo, palavras = endereco(n, i, nivel, txt), pd.limpar_titulo(txt), palavras_de(n, i, nivel)
+                if (n.stem, norm(cru)) in vistos:
+                    continue
+                vistos.add((n.stem, norm(cru)))
+                if palavras < MIN_PALAVRAS:  # só o título: não há o que ler
+                    vazios.append(f"[[{n.stem}#{cru}|{curto(titulo)}]]")
+                    continue
+                es = erros_de(n.stem, txt, *([topico] if i == i0 else []))
+                pend = [e for e in es if e.get("situacao") in ("ainda errando", "sem retreino")]
+                trechos.append((n.stem, cru, titulo, 0 if nao_reler else max(1, round(palavras / PPM)), es, pend, nao_reler))
+        # cabe no teto do slot: primeiro o que tem erro pendente, depois o que já errou; a ordem do plano desempata
+        min_slot, dentro = 0, set()
+        for k in sorted(range(len(trechos)), key=lambda k: (not trechos[k][5], not trechos[k][4])):
+            if not dentro or min_slot + trechos[k][3] <= TETO_SLOT:
+                dentro.add(k)
+                min_slot += trechos[k][3]
+        corpo = []
+        for k, (stem, cru, titulo, minutos, es, pend, nao_reler) in enumerate(trechos):
+            chave = f"{stem}#{cru}"
+            if k not in dentro:
+                sobra.append(f"[[{chave}|{curto(titulo)}]] · {minutos} min")
                 continue
             n_itens += 1
-            minutos = max(1, round(palavras / PPM))
-            min_slot += minutos
-            if re.search(r"[#^]", cru):
+            if re.search(r"[#^]", cru.rpartition("#")[2]):
                 avisos.append(f"{slot['slot']}: heading com caractere que pode quebrar o embed: {titulo}")
-            es = next((por_heading[(stem, norm(x))] for x in (cru, titulo, top) if por_heading.get((stem, norm(x)))), [])
-            pend = [e for e in es if e.get("situacao") in ("ainda errando", "sem retreino")]
             pontos = sem_olhar(pend or es)
-            chave = f"{stem}#{cru}"
             extra = f" · errei {len(es)}×" if es else ""
-            corpo += [f"> [!trecho{'|errei' if pend else ''}]- {curto(titulo)} *{minutos} min{extra}*",
-                      f"> ![[{chave}]]", ">"]
+            tempo = "não reler" if nao_reler else f"{minutos} min"
+            corpo.append(f"> [!trecho{'|errei' if pend else ''}]- {curto(titulo)} *{tempo}{extra}*")
             if pontos:
-                corpo += ["> > [!semolhar]- Sem olhar: que ponto eu errei aqui?" if len(pontos) == 1 else
-                          f"> > [!semolhar]- Sem olhar: quais {len(pontos)} pontos eu errei aqui?"]
+                corpo += ["> > [!semolhar]- Antes de ler: que ponto eu errei aqui?" if len(pontos) == 1 else
+                          f"> > [!semolhar]- Antes de ler: quais {len(pontos)} pontos eu errei aqui?"]
                 corpo += [f"> > - {p}" for p in pontos] + [">"]
-            corpo += [f"> - [{'x' if chave in feitos else ' '}] Li este trecho %%{chave}%%", ""]
+            if nao_reler:
+                corpo += [f"> Erro de desatenção: refaça as questões sem reler. [[{chave}|Abrir o texto]]", ""]
+                continue
+            corpo += [f"> ![[{chave}]]", ">",
+                      f"> - [{'x' if chave in feitos else ' '}] Li este trecho %%{chave}%%", ""]
+        if sobra:
+            corpo += [f"> [!semolhar]- Se sobrar tempo ({len(sobra)})"] + [f"> - {x}" for x in sobra] + [""]
         if corpo:
             total_min += min_slot
             L += [f"## {slot['slot']} · {slot.get('rotulo', '')} *{duracao(min_slot)}*", ""] + corpo

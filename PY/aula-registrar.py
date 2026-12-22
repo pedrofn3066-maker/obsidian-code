@@ -351,6 +351,26 @@ def rodar(args):
     return r.returncode, (r.stdout + r.stderr).strip()
 
 
+def avisar_trava(lote, data):
+    """Tópicos do lote com erro repetido e não recuperado (PY/destravar.py); vazio se não há nenhum."""
+    rc, out = rodar([str(PY / "destravar.py"), "--lote", lote, "--data", data])
+    if rc != 0:
+        return f"ATENÇÃO destravar.py falhou: {out[-200:]}"
+    return f"🧱 DESTRAVAR (siga .agents/skills/_shared/destravar.md):\n{out}" if out else ""
+
+
+def uso_do_banco(lote, itens):
+    """Quantas questões do lote vieram do banco, contra a meta da skill (1 em 3; na /revisao, 1 em 5)."""
+    letra = re.match(r"[A-Z]*", lote).group()
+    meta = {"P": 3, "CD": 3, "R": 5}.get(letra)
+    if not meta or len(itens) < 5:
+        return ""
+    n, alvo = sum(bool(str(i.get("questao") or "").strip()) for i in itens), -(-len(itens) // meta)
+    return f"Questões reais do banco: {n} de {len(itens)}" + (
+        f" · abaixo da meta de {alvo}: no próximo lote, comece pelo banco-questoes.py --headings, ou diga que o banco do tópico esgotou"
+        if n < alvo else "")
+
+
 def causa_item(item, resultado):
     if resultado == "certa":
         return ""
@@ -409,6 +429,8 @@ def gravar_causa(data, lote, causas, dry=False):
     print(f"Causa gravada no lote {lote} de {data}: {resumo}"
           + ("" if rc1 == 0 else " · ATENÇÃO aula-diario falhou") + ("" if rc2 == 0 else " · ATENÇÃO erros-banco falhou")
           + ("" if rc3 == 0 else " · ATENÇÃO learnkit-erros falhou"))
+    trava = avisar_trava(lote, data)               # a causa pode tirar (desatenção) ou confirmar a trava
+    print(trava or "Sem tópico travado neste lote.")
 
 
 def main():
@@ -616,6 +638,7 @@ def main():
             relato.append("LearnKit: " + tot + ("" if rc == 0 else " · ATENÇÃO: falhou"))
     hs = sorted({ln[1] for ln in linhas_log})
     relato.append("headings: " + ", ".join(hs))
+    relato += [x for x in (uso_do_banco(lote, dados["itens"]), "" if a.dry else avisar_trava(lote, data_iso)) if x]
     print(("(dry: nada gravado)\n" if a.dry else "") + "\n".join(relato))
 
 

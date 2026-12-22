@@ -17,7 +17,9 @@ Preencha a bateria na ordem abaixo até bater as cotas da seção 3.
 5. **Outras bancas** (CEBRASPE, VUNESP): entram só como conteúdo, rotuladas e **reescritas em estilo FGV**.
 6. **Questão de nota (inédita)**: só quando as fontes 1 a 5 não têm nada para o sub-heading. Diga a falta numa linha. Como montar o item gerado, com que insumos: seção 10.
 
-Quando `PY/banco-questoes.py` existir, use o índice dele em vez de abrir arquivos um a um. Até lá, use `pontos-heading.py`, `bloco-banco.py`, `simulado-banco.py` e `grep -l "Nota#Heading" Questoes/Provas/FGV*.md Questoes/Provas/FCC*.md`.
+Use o índice do `PY/banco-questoes.py`, não arquivos um a um. **Pelo tópico primeiro:** `--bateria <N> --headings "<Nota#H1>; <Nota#H2>"` procura no heading e em todos os sub-headings dele, reparte as vagas entre os tópicos e diz qual esgotou. `--materias` serve para completar.
+
+**Caderno novo (AFRFB, VINTEUM):** resolva primeiro no TEC, porque a questão vista aqui deixa de medir lá. Depois 📚 → `qf-diario.py` (se for bloco do QuestFlow) → `/absorver-caderno`, que grava o caderno e liga cada questão a um heading. **Sem essa ligação a questão não é sorteada.** Confira com `python3 PY/banco-questoes.py --saldo`: a coluna *sem heading* da matéria não pode crescer.
 
 ## 2. Filtros
 

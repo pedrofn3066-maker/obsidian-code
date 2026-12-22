@@ -17,7 +17,7 @@ Grade padrão: 6h/dia, 42h/semana. Na RFB, desde 18/12/2026, 7h/dia de segunda a
 
 > [!info] Grade ativa desde 05/12/2026
 > Grade do foco atual, **Auditor-Fiscal da Receita Federal (FGV)**. O `PY/plano-dia.py` e o bloco "Hoje" do [[00 INÍCIO]] leem esta tabela. Mantenha o formato (cabeçalho `Dia`, colunas `S2`…`S5`) e o "RFB" no título da seção.
-> Desde 18/12/2026 a grade segue os **pesos do edital de 2026** (objetiva de 220 pontos: as 7 específicas têm peso 2 e somam 160; discursiva de 60 pontos, uma questão de Direito Tributário e uma de Legislação Aduaneira). Direito Tributário e Legislação Aduaneira (54 pontos cada, com a discursiva) têm 3 slots de 90 min; Auditoria (20) subiu para 150 min; Fluência (10) e as básicas de 6 questões desceram. O **S6 (60 min, questões)** reforça as específicas de peso 2 (na quinta, desde 18/12/2026, é a **discursiva curta**, com a matéria oposta à do sábado; o nível sobe por fase: iniciante até 25/12, intermediário até 31/01, avançado até 12/02 e cronometrado até a prova): com ele a semana tem 39 h e cada específica fica entre 7 e 10 min por ponto. A prova é em **21/03/2027**. Pontos por nota em [[RFB#2. Matriz de cobertura]].
+> Desde 18/12/2026 a grade segue os **pesos do edital de 2026** (objetiva de 220 pontos: as 7 específicas têm peso 2 e somam 160; discursiva de 60 pontos, uma questão de Direito Tributário e uma de Legislação Aduaneira). Direito Tributário e Legislação Aduaneira (54 pontos cada, com a discursiva) têm 3 slots de 90 min; Auditoria (20) subiu para 150 min; Fluência (10) e as básicas de 6 questões desceram. Desde 21/12/2026 o S6 de sexta é de Legislação Tributária Federal (era de Contabilidade): a LTF tinha 180 min para 24 pontos, com 70% de acerto e o edital mais atrasado; Contabilidade, com 80%, ficou com 180. O **S6 (60 min, questões)** reforça as específicas de peso 2 (na quinta, desde 18/12/2026, é a **discursiva curta**, com a matéria oposta à do sábado; o nível sobe por fase: iniciante até 25/12, intermediário até 31/01, avançado até 12/02 e cronometrado até a prova): com ele a semana tem 39 h e cada específica fica entre 7 e 10 min por ponto. A prova é em **21/03/2027**. Pontos por nota em [[RFB#2. Matriz de cobertura]].
 
 | Dia     | S2 · 90min                    | S3 · 90min                      | S4 · 60min                       | S5 · 90min                       | S6 · 60min                    |
 | ------- | ----------------------------- | ------------------------------- | -------------------------------- | -------------------------------- | ----------------------------- |
@@ -25,7 +25,7 @@ Grade padrão: 6h/dia, 42h/semana. Na RFB, desde 18/12/2026, 7h/dia de segunda a
 | Terça   | Legislação Aduaneira          | Contabilidade Geral e Avançada  | Direito Previdenciário           | Português e Inglês               | Auditoria                     |
 | Quarta  | Direito Tributário            | Comércio Internacional          | Auditoria                        | Fluência de Dados e TI           | Legislação Aduaneira          |
 | Quinta  | Legislação Aduaneira          | Legislação Tributária Federal   | Economia e Finanças Públicas     | Constitucional e Administrativo  | Discursiva curta (DT e LA)    |
-| Sexta   | Direito Tributário            | Comércio Internacional          | Estatística e RLM                | Direito Previdenciário           | Contabilidade Geral e Avançada |
+| Sexta   | Direito Tributário            | Comércio Internacional          | Estatística e RLM                | Direito Previdenciário           | Legislação Tributária Federal |
 | Sábado  | Legislação Aduaneira          | Contabilidade Geral e Avançada  | Administração Geral e Pública    | Discursiva (DT e LA alternadas)  | Direito Previdenciário        |
 | Domingo | Simulado FGV                  | Simulado FGV                 | Correção com caderno de erros — 2h | Fechamento da semana — 1h      |
 
@@ -35,7 +35,7 @@ Domingo: simulado com a prova da FGV de 2023 (manhã ou tarde, alternando) e, de
 
 - **Início do ciclo da RFB**: 05/12/2026 (`RFB_DESDE` e `INICIO_CICLO_RFB` em `PY/plano-dia.py`).
 - **Fases**: as de `FASES_RFB` em `PY/plano-dia.py`.
-- **Fim**: em aberto até o edital sair. Quando houver data de prova, ajustar as fases.
+- **Fim**: prova em 21/03/2027 (`PROVA_RFB`).
 
 ## Protocolo de revisão espaçada (por tópico)
 
@@ -47,4 +47,4 @@ Domingo: simulado com a prova da FGV de 2023 (manhã ou tarde, alternando) e, de
 | 30 dias | 10 questões e caderno de erros. 80% libera para 60 dias. |
 | 60 dias | Bateria mista intercalada. Abaixo de 75%, retorna para a fila de 7 dias. |
 
-Os intervalos do plano (7, 15, 30 e 60 dias, por nível de `dom`) vêm da escada única de `PY/espacamento.py`, a mesma da fila da `/aula` e da [[Agenda de releitura]].
+Os intervalos do plano (pelo acerto recente do tópico, no máximo um terço dos dias que faltam para a prova) vêm da escada única de `PY/espacamento.py`, a mesma da fila da `/aula` e da [[Agenda de releitura]].

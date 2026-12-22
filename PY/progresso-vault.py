@@ -96,6 +96,8 @@ def coletar(hoje):
         vistas = {}
         topicos = []
         for u in unidades:
+            if u.filhos:
+                continue  # capítulo: contam os subtópicos dele (desde 21/12/2026)
             r = pd.classificar(u, hoje)
             acao, score, razoes = r if r else (None, 0.0, [])
             ult = u.ultimo_teste()

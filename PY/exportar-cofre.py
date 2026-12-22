@@ -248,6 +248,8 @@ def _resto(V):
     # painéis gerados de novo, já sem dados (fechamento sem o histórico de rodízios)
     (V / "Painel/Fechamento da semana.md").unlink(missing_ok=True)
     (V / "Painel/dados/painel-rfb.json").unlink(missing_ok=True)  # acerto do dono (painel do 00 INÍCIO)
+    for x in ("destravar.json", "leituras.json"):  # travas e trechos lidos do dono (desde 21/12/2026)
+        (V / "Painel/dados" / x).unlink(missing_ok=True)
     for script in ("fechamento-semana.py", "revisao-fila.py", "agenda-releitura.py", "painel-rfb.py"):
         r = subprocess.run([sys.executable, str(V / "PY" / script)], cwd=V,
                            capture_output=True, text=True)

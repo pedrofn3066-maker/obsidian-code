@@ -4,22 +4,26 @@ edital-verticalizado.py — o edital da RFB (Auditor-Fiscal) item a item, pintad
 
     python3 PY/edital-verticalizado.py            # grava RFB/Edital verticalizado.md e a linha do dia no JSON
     python3 PY/edital-verticalizado.py --dry      # só o resumo no terminal
+    python3 PY/edital-verticalizado.py --reconstruir   # refaz o histórico desde 05/12/2026 com o critério e as notas de hoje
     python3 PY/edital-verticalizado.py --casamentos "Auditoria"   # mostra item → heading de uma disciplina
 
 Lê:
   RFB/Edital 2026 - Conteúdo programático.md   itens do Anexo I (um por linha, "- **1.2.3** texto")
   RFB/Edital - domínio manual.md                ajustes à mão (tabela Disciplina | Item | Nível), vencem o automático
   MATERIAS/ + Questoes/Diario                    pelo PY/plano-dia.py (mesmo casamento de heading e de caderno)
-Escreve só RFB/Edital verticalizado.md e Painel/dados/edital-rfb.json (histórico, uma linha por dia).
+Escreve só RFB/Edital verticalizado.md e Painel/dados/edital-rfb.json (`historico`, uma linha por dia, e `sem_teste`,
+os headings com item do edital ainda sem questão, que o PY/plano-dia.py usa para ordenar os tópicos).
 
-Nível de cada item (o do tópico do checklist que contém o heading que casou com o item):
-  0 não estudado    heading sem conteúdo escrito, ou nenhum heading casou
-  1 lido            tem conteúdo, nunca testado em caderno ou /aula
+Nível de cada item (critério de 21/12/2026: a prova vem do heading que casou com o item, não do tópico inteiro):
+  0 sem texto       heading sem conteúdo escrito, ou nenhum heading casou
+  1 sem questões    tem texto na nota, nenhuma questão da /aula no heading (ou dentro dele) nem caderno do TEC no tópico
   2 fraco           acerto < 60% nos últimos 3 dias de teste
-  3 regular         60% a 79%
-  4 bom             80% ou mais
-  5 dominado        80% ou mais em 2 dias diferentes e nada pendente no plano
+  3 regular         60% a 79%, ou 80%+ com menos de MIN_BOM questões, ou capítulo com menos da metade dos subtópicos testada
+  4 bom             80% ou mais, com pelo menos MIN_BOM questões
+  5 dominado        80% ou mais em 2 dias diferentes no próprio heading e nada pendente no plano
 Item sem casamento próprio herda o do item-pai. "revisar" (revisão vencida ou erro recente) vira um anel no item.
+Cota da semana: itens sem questão ÷ semanas até o fim da fase de amplitude (depois dela, até o da consolidação). Peso 2
+conta o edital inteiro; peso 1, só os itens que a FGV já cobrou (mesma regra do plano).
 Relevância: peso da disciplina (Módulo II pesa 2) e incidência FGV do heading (PY/plano-dia.py, incidencia_banca).
 """
 import argparse
@@ -30,7 +34,7 @@ import math
 import re
 import sys
 import unicodedata
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -41,9 +45,14 @@ FONTE = RAIZ / "RFB" / "Edital 2026 - Conteúdo programático.md"
 MANUAL = RAIZ / "RFB" / "Edital - domínio manual.md"
 SAIDA = RAIZ / "RFB" / "Edital verticalizado.md"
 DADOS = RAIZ / "Painel" / "dados" / "edital-rfb.json"
+PAINEL = RAIZ / "Painel" / "dados" / "painel-rfb.json"
+LIDOS = RAIZ / "Painel" / "dados" / "leituras.json"   # trechos marcados "Li este trecho" (PY/leitura-dia.py)
+MIN_BOM = 3          # questões para um item poder ser "bom"
+JANELA_RITMO = 14    # dias do ritmo real
+MINIMO = {1: 30, 2: 80}   # pontos mínimos por módulo (edital, 9.6.12)
 INICIO_RFB = date(2026, 12, 5)   # início do foco na RFB (memória do projeto)
 NIVEIS = [
-    ("nao", "Não estudado"), ("lido", "Lido, sem questões"), ("fraco", "Fraco (<60%)"),
+    ("nao", "Sem texto na nota"), ("lido", "Com texto, sem questões"), ("fraco", "Fraco (<60%)"),
     ("regular", "Regular (60–79%)"), ("bom", "Bom (≥80%)"), ("dominado", "Dominado"),
 ]
 STOP = set("""a o e é de do da dos das em no na nos nas um uma por para com sem sua seu suas seus ao aos à às
@@ -158,26 +167,39 @@ def ler_manual():
 
 
 # ---------------------------------------------------------------- cofre
-def nivel_da_unidade(u, estado):
-    if u is None:
-        return 0, None
+def provas_da_aula(pd, hoje):
+    """{(nota, chave_heading): [(dia, acertou)]} do log da /aula até `hoje`. Acerto marcado `?` não conta como acerto."""
+    out = {}
+    for c in pd.fila_aula(hoje):
+        k = (nfc(c["nota_txt"]), pd.chave_heading(c["head_txt"]))
+        for r in c["hist"]:
+            d = date.fromisoformat(r["arq"][:10])
+            if d <= hoje:
+                out.setdefault(k, []).append((d, r["res"] == "certa" and (r.get("conf") or "").strip() != "?"))
+    return out
+
+
+def nivel_do_heading(proprias, tec, tem_texto, pendente, cobertura):
+    """(nível, acerto). proprias: [(dia, acertou)] do heading e do que está dentro dele; tec: [(dia, acerto, peso)] dos
+    cadernos do TEC no tópico; cobertura: fração dos subtópicos com texto já testada (None se não é capítulo)."""
     dias = {}
-    for d, erro, pct, _ in u.ocorrencias:
-        v = pct if pct is not None else (0.0 if erro else 1.0)
-        dias.setdefault(d, []).append(v)
+    for d, ok in proprias:
+        x = dias.setdefault(d, [0.0, 0.0]); x[0] += ok; x[1] += 1
+    so_aula = {d: a / n for d, (a, n) in dias.items()}
+    for d, pct, n in tec:
+        x = dias.setdefault(d, [0.0, 0.0]); x[0] += pct * n; x[1] += n
     if not dias:
-        return (1 if u.conteudo else 0), None
+        return (1 if tem_texto else 0), None
     ult = sorted(dias)[-3:]
-    acerto = sum(sum(dias[d]) / len(dias[d]) for d in ult) / len(ult)
-    bons = sum(1 for d in dias if sum(dias[d]) / len(dias[d]) >= 0.80)
+    acerto = sum(dias[d][0] for d in ult) / sum(dias[d][1] for d in ult)
     if acerto < 0.60:
         return 2, acerto
-    if acerto < 0.80:
+    if acerto < 0.80 or sum(n for _, n in dias.values()) < MIN_BOM or (cobertura is not None and cobertura < 0.5):
         return 3, acerto
-    return (5 if bons >= 2 and estado == "em_dia" else 4), acerto
+    return (5 if sum(1 for v in so_aula.values() if v >= 0.80) >= 2 and not pendente else 4), acerto
 
 
-def headings_da_disciplina(pd, notas, cadernos, hoje):
+def headings_da_disciplina(pd, notas, cadernos, hoje, provas):
     """Lista de headings (nota, título, nível, chave, unidade, tokens) das notas da disciplina."""
     fluencia = {s for s, _ in pd.FLUENCIA}
     pares_vistos, out = set(), []
@@ -198,8 +220,9 @@ def headings_da_disciplina(pd, notas, cadernos, hoje):
         for u in unidades:
             r = pd.classificar(u, hoje)
             estado = {"ler": "nao_visto", "questoes": "sem_teste", "revisar": "revisar", None: "em_dia"}[r[0] if r else None]
-            nv, ac = nivel_da_unidade(u, estado)
-            info[id(u)] = (nv, ac, estado)
+            tec = [(d, pct if pct is not None else 0.0, max(1, min(10, c.total / max(1, len(c.itens)))))
+                   for d, erro, pct, c in u.ocorrencias if c.origem != "aula" and c.total]
+            info[id(u)] = (tec, estado)
         for s, _ in pares:
             if not pd.existe_nota(s):
                 continue
@@ -211,6 +234,7 @@ def headings_da_disciplina(pd, notas, cadernos, hoje):
                     _, i, nivel, _ = u.heading
                     donos.append((i, i + 1 + len(nota.escopo(i, nivel)), nivel, u))
             pilha = []
+            com_texto = {h[0] for h in pd.folhas_com_texto(nota, nota.headings)}
             for i, nivel, txt in nota.headings:
                 if i < nota.fim_cabecalho or any(a0 <= i < b0 for a0, b0 in nota.meta) or \
                         re.search(r"(?i)checklist|vinteum", txt):
@@ -221,9 +245,14 @@ def headings_da_disciplina(pd, notas, cadernos, hoje):
                 pilha.append((txt, nivel))
                 dentro = [d for d in donos if d[0] <= i < d[1]]
                 u = max(dentro, key=lambda d: d[2])[3] if dentro else None
-                nv, ac, est = info.get(id(u), (0, None, "nao_visto")) if u else (0, None, "nao_visto")
-                if u is None and nota.tem_conteudo(i, nivel):
-                    nv = 1
+                tec, est = info.get(id(u), ([], "nao_visto")) if u else ([], "nao_visto")
+                esc = nota.escopo(i, nivel)
+                subs = [(j, pd.chave_heading(tx)) for j, _, tx in nota.headings if j in esc]
+                chaves = {pd.chave_heading(txt)} | {k for _, k in subs}
+                proprias = [q for k in chaves for q in provas.get((nota.stem, k), [])]
+                folhas = [k for j, k in subs if j in com_texto]
+                cobertura = sum(1 for k in folhas if provas.get((nota.stem, k))) / len(folhas) if len(folhas) >= 3 else None
+                nv, ac = nivel_do_heading(proprias, tec, nota.tem_conteudo(i, nivel), est == "revisar", cobertura)
                 limpo = re.sub(r"\[\[[^\]|]*\|([^\]]*)\]\]|\[\[([^\]]*)\]\]", lambda m: m.group(1) or m.group(2), txt)
                 limpo = re.sub(r"[*_`]|\^[\w-]+$", "", limpo).strip()
                 out.append({
@@ -318,7 +347,7 @@ def linhas_tempo(historico):
     n = len(historico)
     def xy(i, v):
         return f"{P + i * (W - 2 * P) / (n - 1):.1f},{H - P - v * (H - 2 * P):.1f}"
-    series = [("tempo", "Tempo"), ("estudado", "Estudado"), ("dominio", "Bom ou dominado")]
+    series = [("tempo", "Tempo"), ("estudado", "Com texto"), ("dominio", "Bom ou dominado")]
     polis = "".join(f'<polyline class="ev-l-{k}" points="{" ".join(xy(i, h[k]) for i, h in enumerate(historico))}"/>'
                     for k, _ in series)
     grade = "".join(f'<line class="ev-grade" x1="{P}" x2="{W - P}" y1="{H - P - g * (H - 2 * P):.1f}" '
@@ -330,26 +359,15 @@ def linhas_tempo(historico):
             f'<div class="ev-legenda">{leg}</div>')
 
 
-def main():
-    ap = argparse.ArgumentParser(description="Edital da RFB pintado pelo domínio")
-    ap.add_argument("--data")
-    ap.add_argument("--dry", action="store_true")
-    ap.add_argument("--casamentos", metavar="DISCIPLINA")
-    a = ap.parse_args()
-    hoje = date.fromisoformat(a.data) if a.data else date.today()
-
-    pd = carregar("plano_dia", "plano-dia.py")
-    pr = carregar("painel_rfb", "painel-rfb.py")
-    cadernos = pd.ler_cadernos()
-    incid = pd.incidencia_banca()
-    manual = ler_manual()
+def calcular(pd, pr, hoje, cadernos, incid, manual, casamentos=None):
+    """[(disciplina com itens pintados, contagem por nível)] em `hoje`."""
+    provas = provas_da_aula(pd, hoje)
     discs = ler_edital()
     if len(discs) != len(pr.DISCIPLINAS):
         sys.exit(f"edital com {len(discs)} disciplinas, painel-rfb.py com {len(pr.DISCIPLINAS)}: alinhe as duas listas")
-
     resumo = []
     for d, (nome_pr, modulo, notas) in zip(discs, pr.DISCIPLINAS):
-        heads = headings_da_disciplina(pd, notas + EXTRAS.get(nome_pr, []), cadernos, hoje)
+        heads = headings_da_disciplina(pd, notas + EXTRAS.get(nome_pr, []), cadernos, hoje, provas)
         df = {}
         for h in heads:
             for t in h["tok"]:
@@ -364,6 +382,13 @@ def main():
                 p_ = pais.get(p_["num"].rsplit(".", 1)[0]) if "." in p_["num"] else None
             h, s = casar(it, ancestrais, heads, df, len(heads) or 1,
                          pai["heading"]["nota"] if pai and pai["heading"] else None)
+            nucleo = re.split(r"[:,;(]", it["texto"])[0].strip(" .")
+            if h is None and nucleo != it["texto"].strip(" ."):
+                # item longo dilui o termo central ("Debêntures, conceito, avaliação…"): tenta só o começo dele
+                h, s = casar(dict(it, texto=nucleo), ancestrais, heads, df, len(heads) or 1,
+                             pai["heading"]["nota"] if pai and pai["heading"] else None)
+                if s < 0.7:
+                    h, s = None, 0.0   # "Participações Societárias" não é "Participações Estatutárias nos Lucros"
             it["heading"], it["score"], it["herdado"] = h, s, False
             if h is None and pai and pai["heading"]:
                 it["heading"], it["herdado"] = pai["heading"], True
@@ -378,7 +403,7 @@ def main():
                     it["nivel"], it["manual"] = nv, True
             pais[it["num"]] = it
         d["modulo"] = modulo
-        if a.casamentos and nfc(a.casamentos).lower() in nfc(d["nome"]).lower():
+        if casamentos and nfc(casamentos).lower() in nfc(d["nome"]).lower():
             for it in d["itens"]:
                 hh = it["heading"]
                 alvo = f"{hh['nota']} › {hh['titulo']}" if hh else "—"
@@ -386,26 +411,82 @@ def main():
                       f"{it['texto'][:55]:<55} → {alvo[:80]}")
         cont = [sum(1 for it in d["itens"] if it["nivel"] == k) for k in range(6)]
         resumo.append((d, cont))
+    return resumo
 
+
+def geral(resumo):
+    """(com texto, testado, bom ou dominado), ponderado por pontos: cada item vale pontos da disciplina ÷ itens dela."""
+    pts_total = sum(d["questoes"] * d["peso"] for d, _ in resumo)
+    return tuple(sum(d["questoes"] * d["peso"] * sum(cont[k:]) / len(d["itens"]) for d, cont in resumo) / pts_total
+                 for k in (1, 2, 4))
+
+
+def conta_na_cota(d, it):
+    return d["peso"] == 2 or bool(it["fgv"])
+
+
+def linha_historico(hoje, resumo, tempo):
+    e, t, b = geral(resumo)
+    return {"data": hoje.isoformat(), "estudado": round(e, 4), "testado": round(t, 4), "dominio": round(b, 4),
+            "tempo": round(tempo, 4),
+            "sem_teste": {d["nome"]: sum(1 for it in d["itens"] if it["nivel"] < 2 and conta_na_cota(d, it)) for d, _ in resumo}}
+
+
+def prazo_da_cota(pd, hoje):
+    """(fase, último dia dela) em que a cobertura tem de fechar: amplitude; passada, consolidação; depois, a prova."""
+    for semana, fase in pd.FASES_RFB:
+        fim = pd.INICIO_CICLO_RFB + timedelta(weeks=semana) - timedelta(days=1) if semana < 1000 else pd.PROVA_RFB
+        if fase != "núcleo" and hoje < fim:
+            return fase, min(fim, pd.PROVA_RFB)
+    return "reta final", pd.PROVA_RFB
+
+
+def cotas(resumo, historico, hoje, prazo):
+    """[(disciplina, pontos, peso, sem teste, cota/semana, ritmo/semana ou None, dia em que fecha ou None)]."""
+    semanas = max(1.0, (prazo - hoje).days / 7)
+    base = [h for h in historico if h.get("sem_teste") and h["data"] < hoje.isoformat()
+            and date.fromisoformat(h["data"]) >= hoje - timedelta(days=JANELA_RITMO)]
+    out = []
+    for d, _ in resumo:
+        falta = sum(1 for it in d["itens"] if it["nivel"] < 2 and conta_na_cota(d, it))
+        ritmo = fecha = None
+        if base:
+            dd = (hoje - date.fromisoformat(base[0]["data"])).days
+            ritmo = max(0.0, (base[0]["sem_teste"].get(d["nome"], falta) - falta) / dd * 7)
+            if falta and ritmo:
+                fecha = hoje + timedelta(days=math.ceil(falta / ritmo * 7))
+        out.append((d["nome"], d["questoes"] * d["peso"], d["peso"], falta, falta / semanas, ritmo, fecha))
+    return sorted(out, key=lambda x: (-x[2], -x[4]))
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Edital da RFB pintado pelo domínio")
+    ap.add_argument("--data")
+    ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--casamentos", metavar="DISCIPLINA")
+    ap.add_argument("--reconstruir", action="store_true", help="refaz o histórico desde 05/12/2026")
+    a = ap.parse_args()
+    hoje = date.fromisoformat(a.data) if a.data else date.today()
+
+    pd = carregar("plano_dia", "plano-dia.py")
+    pr = carregar("painel_rfb", "painel-rfb.py")
+    cadernos = pd.ler_cadernos()
+    incid = pd.incidencia_banca()
+    manual = ler_manual()
+    resumo = calcular(pd, pr, hoje, cadernos, incid, manual, a.casamentos)
     if a.casamentos:
         return
 
     # ---- números gerais (cada item vale os pontos da disciplina divididos pelos itens dela)
     pts_total = sum(d["questoes"] * d["peso"] for d, _ in resumo)
-    def frac(cond):
-        return sum(d["questoes"] * d["peso"] * sum(1 for it in d["itens"] if cond(it)) / len(d["itens"])
-                   for d, _ in resumo) / pts_total
-    estudado, testado, dominio = frac(lambda i: i["nivel"] >= 1), frac(lambda i: i["nivel"] >= 2), \
-        frac(lambda i: i["nivel"] >= 4)
+    estudado, testado, dominio = geral(resumo)
     n_itens = sum(len(d["itens"]) for d, _ in resumo)
     prova = pd.PROVA_RFB if hasattr(pd, "PROVA_RFB") else date(2027, 3, 21)
     dias_total = (prova - INICIO_RFB).days
     dias_pass = max(0, min(dias_total, (hoje - INICIO_RFB).days))
     tempo = dias_pass / dias_total
     faltam = (prova - hoje).days
-    sem_dom = sum(1 for d, _ in resumo for it in d["itens"] if it["nivel"] < 4)
-
-    print(f"{hoje:%d/%m/%Y}: {n_itens} itens; estudado {estudado:.0%}, testado {testado:.0%}, bom/dominado {dominio:.0%} "
+    print(f"{hoje:%d/%m/%Y}: {n_itens} itens; com texto {estudado:.0%}, testado {testado:.0%}, bom/dominado {dominio:.0%} "
           f"(ponderado por pontos); tempo decorrido {tempo:.0%}, faltam {faltam} dias")
     for d, cont in resumo:
         print(f"  {d['nome'][:34]:<34} P{d['modulo']} {d['questoes']:>2}q  " + " ".join(f"{c:>3}" for c in cont))
@@ -419,11 +500,23 @@ def main():
             hist = {h["data"]: h for h in json.loads(DADOS.read_text(encoding="utf-8")).get("historico", [])}
         except (ValueError, KeyError):
             hist = {}
-    hist[hoje.isoformat()] = {"data": hoje.isoformat(), "estudado": round(estudado, 4), "testado": round(testado, 4),
-                              "dominio": round(dominio, 4), "tempo": round(tempo, 4)}
+    if a.reconstruir:
+        hist, dia = {}, INICIO_RFB
+        while dia < hoje:
+            hist[dia.isoformat()] = linha_historico(dia, calcular(pd, pr, dia, cadernos, incid, manual),
+                                                    (dia - INICIO_RFB).days / dias_total)
+            dia += timedelta(days=1)
+    hist[hoje.isoformat()] = linha_historico(hoje, resumo, tempo)
     historico = [hist[k] for k in sorted(hist)]
+    sem_teste = {}
+    for d, _ in resumo:
+        for it in d["itens"]:
+            if it["heading"] and it["nivel"] < 2:
+                k = (it["heading"]["nota"], it["heading"]["chave"])
+                sem_teste[k] = sem_teste.get(k, 0) + 1
     DADOS.parent.mkdir(parents=True, exist_ok=True)
-    DADOS.write_text(json.dumps({"gerado": hoje.isoformat(), "historico": historico}, ensure_ascii=False, indent=1),
+    DADOS.write_text(json.dumps({"gerado": hoje.isoformat(), "sem_teste": [[n, k, q] for (n, k), q in sorted(sem_teste.items())],
+                                 "historico": historico}, ensure_ascii=False, indent=1),
                      encoding="utf-8")
 
     # ---- nota
@@ -431,7 +524,12 @@ def main():
         return d["questoes"] * d["peso"]
     por_nivel = [sum(pts(d) * cont[k] / len(d["itens"]) for d, cont in resumo) / pts_total for k in range(6)]
     ordem = (5, 4, 3, 2, 1, 0)
-    ritmo = f"{sem_dom / faltam:.1f}".replace(".", ",") if faltam > 0 else "—"
+    fase_cota, prazo = prazo_da_cota(pd, hoje)
+    tab = cotas(resumo, historico, hoje, prazo)
+    num = lambda x: f"{x:.1f}".replace(".", ",")
+    falta2, cota2 = sum(x[3] for x in tab if x[2] == 2), sum(x[4] for x in tab if x[2] == 2)
+    ritmo2 = sum(x[5] or 0 for x in tab if x[2] == 2) if any(x[5] is not None for x in tab) else None
+    lidos = set(json.loads(LIDOS.read_text(encoding="utf-8"))) if LIDOS.exists() else set()
     L = ["---", "tipo: painel", "cssclasses: [edital-v]", "---", ""]
 
     L.append('<div class="ev-hero">')
@@ -441,8 +539,16 @@ def main():
     L.append(f'<div class="ev-sub">até a prova · {tempo:.0%} do tempo de preparo já passou</div>')
     L.append('<div class="ev-stats">' + "".join(
         f'<div><b>{v:.0%}</b><span>{r}</span></div>'
-        for r, v in (("estudado", estudado), ("testado", testado), ("bom ou dominado", dominio))) + "</div>")
-    L.append(f'<div class="ev-sub">{sem_dom} itens abaixo de bom: {ritmo} por dia até a prova</div>')
+        for r, v in (("com texto na nota", estudado), ("testado", testado), ("bom ou dominado", dominio))) + "</div>")
+    L.append(f'<div class="ev-sub">Peso 2: {falta2} itens sem questão · cota de {math.ceil(cota2)} por semana até {prazo:%d/%m}'
+             + (f' · ritmo de {num(ritmo2)}' if ritmo2 is not None else "") + "</div>")
+    try:
+        prov = {m: sum(d["provaveis"] for d in json.loads(PAINEL.read_text(encoding="utf-8"))["disciplinas"]
+                       if d["modulo"] == m) for m in (1, 2)}
+        L.append('<div class="ev-sub">Pelo acerto em treino (otimista): ' + " · ".join(
+            f'Módulo {"I" * m} {prov[m]:.0f} pts, mínimo {MINIMO[m]}' for m in (1, 2)) + "</div>")
+    except (FileNotFoundError, ValueError, KeyError):
+        pass
     L.append("</div></div>")
     L.append("")
 
@@ -463,6 +569,17 @@ def main():
     L.append('<div class="ev-legenda">' + "".join(f'<span><i class="ev-{k}"></i>{r}</span>' for k, r in NIVEIS) + "</div>")
     L.append("")
 
+    L += ["## Cota da semana", "",
+          f"Itens sem questão, para testar todos até o fim da {fase_cota} ({prazo:%d/%m}). Peso 1: só o que a FGV já cobrou.", "",
+          "| Disciplina | Sem questão | Cota/semana | Ritmo/semana | Fecha em |", "| --- | ---: | ---: | ---: | --- |"]
+    sem_texto = {d["nome"]: sum(1 for it in d["itens"] if it["nivel"] == 0 and conta_na_cota(d, it)) for d, _ in resumo}
+    for nome, _, _, falta, cota, rit, fecha in tab:
+        if falta:
+            quando = "—" if rit is None else ("não fecha" if not fecha or fecha >= prova else f"{fecha:%d/%m}")
+            L.append(f"| {nome} | {falta}{f' ({sem_texto[nome]} sem heading)' if sem_texto[nome] else ''} | {math.ceil(cota)} | {num(rit) if rit is not None else '—'} | "
+                     f"{'**' + quando + '**' if quando == 'não fecha' or (fecha and fecha > prazo) else quando} |")
+    L.append("")
+
     if len(historico) > 1:
         L += ["## Ritmo", "", linhas_tempo(historico), ""]
 
@@ -481,6 +598,8 @@ def main():
                 fim += '<span class="ev-man" title="nível ajustado à mão">✎</span>'
             if it["acerto"] is not None:
                 fim += f'<span class="ev-ac">{it["acerto"]:.0%}</span>'
+            if it["nivel"] == 1 and it["heading"] and f"{it['heading']['nota']}#{it['heading']['chave']}" in lidos:
+                fim += '<span class="ev-ac">lido</span>'
             if it["heading"]:
                 fim += link(it["heading"])
             dica = NIVEIS[it["nivel"]][1] + (" · revisar" if it["revisar"] else "")

@@ -10,6 +10,10 @@ a ferramenta do protocolo `.agents/skills/_shared/busca-questoes.md` (seções 2
     python3 PY/banco-questoes.py --buscar --nao-vista-dias 30 --limite 20     # nunca vista ou vista há mais de 30 dias
     python3 PY/banco-questoes.py --bateria 20 --materias "Tributário,CASP"   # bateria com as cotas (seção 3) e a diversificação (seção 5)
     python3 PY/banco-questoes.py --bateria 20 --materias "Auditoria" --so-gabarito --semente 3
+    python3 PY/banco-questoes.py --bateria 15 --headings "P1 - Auditoria#H1; P2 - Direito Tributário#H2"   # pelos tópicos do slot
+    python3 PY/banco-questoes.py --saldo                               # o que falta sortear e o que está sem heading
+
+Questão anulada nunca sai na busca nem na bateria (desde 21/12/2026).
 
 Campos por questão: chave (`<idCaderno>:Q<n>` ou `<prova>#Q<n>`, a mesma da coluna Questão do log em
 Questoes/Aula/), fonte (prova|tec), banca, ano, orgao, cargo, cargo_fiscal, materia, heading (`Nota#Heading`
@@ -36,6 +40,7 @@ Só lê (o --json grava só o arquivo de índice).
 import argparse
 import importlib.util
 import json
+import math
 import random
 import re
 import unicodedata
@@ -197,6 +202,7 @@ def ler_provas():
             link = link_da_prova(bloco)
             t, n = tam(texto)
             out.append(dict(
+                anulada=bool((g and g.group(1) == "ANULADA") or re.search(r"anulad", cab + gl, re.I)),
                 chave=f"{stem}#Q{mc.group(1)}", fonte="prova", banca=banca, ano=ano, orgao=orgao, cargo=cargo,
                 nota=link[0] if link else "", heading=f"{link[0]}#{link[1]}" if link else "",
                 materia=materia_da_nota(link[0] if link else "", disc), tamanho=t, gabarito=gab,
@@ -245,6 +251,7 @@ def ler_tec():
             nota, h = mapa.get(m.group(2), ("", ""))
             t, n = tam(texto)
             out.append(dict(
+                anulada=bool(re.search(r"anulad", f"{res} {hdr} {gl}", re.I)),
                 chave=f"{idc.group(1)}:Q{m.group(1)}", fonte="tec", banca=banca, ano=ano, orgao=orgao, cargo=cargo,
                 nota=nota, heading=f"{nota}#{h}" if nota else "",
                 materia=materia_da_nota(nota, mat or ""), tamanho=t,
@@ -354,7 +361,7 @@ def com_lastro(q, a):
 def filtrar(banco, a):
     out = []
     for q in banco:
-        if q["fora"] and not a.incluir_fora:
+        if q["anulada"] or q["fora"] and not a.incluir_fora:
             continue
         if getattr(a, "materia", None) and not any(f in norm(f"{q['materia']} {q['nota']}") for f in termos_materia(a.materia)):
             continue
@@ -505,13 +512,145 @@ def intercalar(escolha):
     return seq
 
 
+def territorios(texto):
+    """[(rótulo, {headings normalizados "nota#heading" do tópico e dos sub-headings})] de "Nota#H1; Nota#H2"."""
+    IQ = _importar("insumos-questao.py", "insumos_questao")
+    out = []
+    # o próprio heading pode ter ";": só separa onde começa outra nota
+    for p in re.split(r";\s*(?=\[*P\d - |\[\[)", texto):
+        p = p.strip().strip("[]; ")
+        if not p:
+            continue
+        nota, _, head = p.partition("#")
+        arq = IQ.achar_nota(nota)
+        if not arq or not head:
+            raise SystemExit(f"ERRO: use 'Nota#Heading' ({p[:80]})")
+        terr = IQ.territorio(nfc(arq.read_text(encoding="utf-8")).split("\n"), nfc(head))[0]
+        if not terr:
+            raise SystemExit(f"ERRO: heading não achado em {arq.name}: {head[:80]}")
+        out.append((f"{arq.stem}#{head}", {f"{norm(arq.stem)}#{h}" for h in terr}))
+    return out
+
+
+def _termos(txt):
+    return [w[:7] for w in re.findall(r"[a-z]{4,}", norm(re.sub(r"<[^>]+>|\[\[|\]\]", "", txt)))]
+
+
+def candidatas(banco, rot, maximo=5):
+    """Questões da matéria ainda sem heading, pela semelhança do texto (TF-IDF) com o tópico da nota.
+    Medido em 21/12/2026 nas questões já ligadas: acerta o tópico em ~6 de 10 nas jurídicas e em Auditoria e em
+    ~4 de 10 em Contabilidade. Por isso é candidata: só entra depois de achar a linha do lastro na nota."""
+    IQ = _importar("insumos-questao.py", "insumos_questao")
+    nota, _, head = rot.partition("#")
+    L = nfc(IQ.achar_nota(nota).read_text(encoding="utf-8")).split("\n")
+    _, ini, nivel, _ = IQ.territorio(L, nfc(head))
+    fim = next((i for i, nv, _ in IQ.headings(L) if i > ini and nv <= nivel), len(L))
+    mat = materia_canonica(re.sub(r"^P\d - ", "", nota)) or re.sub(r"^P\d - ", "", nota)
+    daqui = [q for q in banco if norm(q["materia"]) == norm(mat) and not q["fora"]]
+    termos = {q["chave"]: _termos(q["_texto"]) for q in daqui}
+    df = {}
+    for ws in termos.values():
+        for w in set(ws):
+            df[w] = df.get(w, 0) + 1
+
+    def vetor(ws, titulo=()):
+        c = {}
+        for w in ws:
+            c[w] = c.get(w, 0) + 1
+        topo = max(c.values(), default=1)
+        for w in titulo:
+            c[w] = c.get(w, 0) + topo
+        v = {w: (1 + math.log(x)) * math.log((len(daqui) + 1) / (df[w] + 1)) for w, x in c.items() if w in df}
+        z = math.sqrt(sum(x * x for x in v.values())) or 1
+        return {w: x / z for w, x in v.items()}
+    alvo = vetor(_termos("\n".join(L[ini:fim])), _termos(re.sub(r"\([^)]*\)", "", head)))
+    notas = []
+    for q in daqui:
+        if q["heading"] or q["anulada"] or q["gabarito"] == "sem" or not elegivel(q)[0]:
+            continue
+        v = vetor(termos[q["chave"]])
+        s = sum(x * alvo.get(w, 0) for w, x in v.items())
+        if s >= 0.18:
+            notas.append((s, q))
+    return [q for _, q in sorted(notas, key=lambda x: -x[0])[:maximo]]
+
+
+def bateria_topicos(banco, n, texto, a):
+    """Questões reais dos tópicos pedidos, uma de cada tópico por vez, com o que ainda há de inédito em cada um."""
+    ters = territorios(texto)
+    filas, saldo = [], []
+    for rot, terr in ters:
+        todas = [q for q in banco if not q["anulada"] and not q["fora"] and norm(q["heading"]) in terr
+                 and not (a.so_gabarito and q["gabarito"] == "sem") and com_lastro(q, a)]
+        pool = []
+        for q in todas:
+            ok, rep = elegivel(q)
+            if ok:
+                q["_reprise"] = rep
+                q["_cat"] = categoria(q, None)
+                pool.append(q)
+        filas.append(sorted(pool, key=chave_ordem))
+        saldo.append((rot, len(todas), len(pool)))
+    # um tópico farto não ocupa a vaga dos outros; dentro dele, um sub-heading por vez
+    teto = n if len(ters) == 1 else -(-n // len(ters)) + 1
+    escolha, por_top = [], [0] * len(ters)
+    while len(escolha) < n:
+        antes = len(escolha)
+        for k, f in enumerate(filas):
+            f[:] = [q for q in f if q not in escolha]
+            if f and por_top[k] < teto and len(escolha) < n:
+                usos = {}
+                for q in escolha:
+                    usos[q["heading"]] = usos.get(q["heading"], 0) + 1
+                # outra banca só quando FGV e FCC acabam; empate: a ordem de prioridade da fila
+                q = min(f, key=lambda q: (q["banca"].upper() not in BANCAS_BANCO, usos.get(q["heading"], 0)))
+                escolha.append(q)
+                por_top[k] += 1
+        if len(escolha) == antes:
+            break
+    print(f"BATERIA POR TÓPICO — {len(escolha)} de {n} questões")
+    for i, q in enumerate(escolha, 1):
+        extra = "" if q["banca"].upper() == BANCA_ALVO else f" · [{q['banca']}, reescrita em estilo {BANCA_ALVO}]"
+        print(f"\n{i}. {linha(q, extra + (' · (reprise)' if q['_reprise'] else ''))}")
+    print("\nSaldo por tópico (disponíveis agora / no banco):")
+    for rot, tot, disp in saldo:
+        print(f"  {disp:3d} / {tot:3d}  {rot}")
+    for rot, tot, disp in saldo:
+        if disp >= 3:
+            continue
+        cand = candidatas(banco, rot)
+        print(f"\n{rot}\n  " + ("CANDIDATAS sem heading (umas 4 em 10 são de outro tópico: ache a linha do lastro na nota antes de usar):"
+                                 if cand else "ESGOTADO: gere pelos insumos (insumos-questao.py) e avise o Pedro."))
+        for q in cand:
+            print(f"  - {q['chave']} · {q['banca']} {q['ano'] or '?'} {q['orgao']} · {q['tamanho']} · {q['onde']}")
+
+
+def saldo_materias(banco, a):
+    """O que ainda pode ser sorteado em cada matéria do cofre, e o que está parado por falta de heading."""
+    ativas = {norm(re.sub(r"^P\d - ", "", f.stem)) for f in (VAULT / "MATERIAS").glob("P*.md")}
+    d = {}
+    for q in banco:
+        if q["fora"] or q["anulada"] or norm(q["materia"]) not in ativas:
+            continue
+        r = d.setdefault(q["materia"], [0, 0, 0, 0])
+        r[0] += 1
+        if not q["heading"]:
+            r[3] += 1
+        elif com_lastro(q, a) and elegivel(q)[0]:
+            r[1] += 1
+            r[2] += q["banca"].upper() == BANCA_ALVO
+    print("| Matéria | No banco | Prontas para sortear | Das prontas, FGV | Sem heading (paradas) |\n| --- | ---: | ---: | ---: | ---: |")
+    for m, r in sorted(d.items(), key=lambda x: x[1][1]):
+        print(f"| {m} | " + " | ".join(str(x) for x in r) + " |")
+
+
 def bateria(banco, n, materias, a):
     rnd_sem = a.semente
     random.seed(f"{HOJE.isoformat()}-{rnd_sem}")
     filtro = [termos_materia(x) for x in materias.split(",") if x.strip()] if materias else None
     pool, faltas_materia = [], []
     for q in banco:
-        if q["fora"] and not a.incluir_fora:
+        if q["anulada"] or q["fora"] and not a.incluir_fora:
             continue
         if filtro and not any(f in norm(f"{q['materia']} {q['nota']}") for fs in filtro for f in fs):
             continue
@@ -626,6 +765,8 @@ def main():
     ap.add_argument("--limite", type=int, default=20)
     ap.add_argument("--bateria", type=int)
     ap.add_argument("--materias")
+    ap.add_argument("--headings", help='com --bateria: "Nota#H1; Nota#H2" (cada tópico inclui os sub-headings)')
+    ap.add_argument("--saldo", action="store_true", help="questões prontas para sortear e paradas sem heading, por matéria")
     ap.add_argument("--so-gabarito", action="store_true", help="só gabarito oficial ou confiável (/simulado)")
     ap.add_argument("--incluir-fora", action="store_true")
     ap.add_argument("--incluir-sem-lastro", action="store_true",
@@ -647,10 +788,14 @@ def main():
         for q in achadas[:a.limite]:
             print(linha(q) + "\n")
         print(f"{min(len(achadas), a.limite)} de {len(achadas)} que casam.")
-    if a.bateria:
+    if a.saldo:
+        saldo_materias(banco, a)
+    if a.bateria and a.headings:
+        bateria_topicos(banco, a.bateria, a.headings, a)
+    elif a.bateria:
         escolha, quota, faltas = bateria(banco, a.bateria, a.materias, a)
         imprimir_bateria(escolha, a.bateria, quota, faltas)
-    if not (a.json or a.resumo or a.buscar or a.bateria):
+    if not (a.json or a.resumo or a.buscar or a.bateria or a.saldo):
         resumo(banco)
 
 

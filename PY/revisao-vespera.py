@@ -163,7 +163,9 @@ def indexar_aula():
                           "res": cel[i_res].lower(), "conceito": limpa(cell("conceito", 2), 120),
                           "lote": cell("lote", 0), "estilo": cell("estilo", 3),
                           "angulo": cell("angulo").strip().lower(),
-                          "conf": cell("conf").strip()})
+                          "conf": cell("conf").strip(),
+                          "causa": cell("causa").strip().lower(),
+                          "marcou": cell("marcou").strip(), "gab": cell("gab").strip()})
     return saida
 
 

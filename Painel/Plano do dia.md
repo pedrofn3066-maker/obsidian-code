@@ -39,7 +39,22 @@ Cada execução lê o estado atual das notas, do Diario e da grade, com duas exc
 
 **Foto do dia e ✓ automático (desde 30/10/2026).** A 1ª geração do dia grava os tópicos de cada slot em `.vault-meta/plano/AAAA-MM-DD.json` (fora do git). As gerações seguintes do mesmo dia mostram **os mesmos tópicos**, com os motivos da manhã; `--refazer` descarta a foto e escolhe de novo. Um item fica marcado sozinho (✓, com a fonte) quando entra no Diario, com a data de hoje, um caderno do **TEC** ou uma **/aula** naquele heading (*Fazer questões* e *Revisar*), ou quando o heading recebe texto hoje (*Ler*). Questões de outro heading não marcam nada: aparecem no fim, em "Fora do plano hoje". A caixinha manual continua valendo. A /aula casa pelo **heading exato** que treinou (o item conta para o tópico cujo heading é ele ou o contém); o TEC continua casando pelo nome do assunto.
 
+## Como o plano escolhe (mudanças de 21/12/2026)
+
+Onde este texto divergir das seções mais antigas abaixo, vale o que está aqui.
+
+- **Capítulo não é tópico.** Nas notas sem checklist, um heading que contém outros tópicos ("IPI", com 28 dentro) saía sempre como "nunca testado", porque a questão é creditada ao subtópico. Agora só entram os subtópicos; o capítulo aparece apenas se o erro foi nele.
+- **Edital desempata.** *Ler* e *Fazer questões* sobem com o número de itens do edital ainda sem questão dentro do heading (1 item ×1,25, 4 ou mais ×2). Vem de `Painel/dados/edital-rfb.json`.
+- **Erro recente tem vaga.** Até 2 revisões de erro cabem no slot; se preciso, sai uma bateria de *Fazer questões* (fica ao menos uma). Exceção: slot de 60 min com caderno do QuestFlow, em que o caderno de 45 min ocupa o tempo.
+- **Acerto recente no lugar do `dom`.** Tópico já testado no Diario usa o acerto dos últimos 3 dias de teste, suavizado; o `dom` do VINTEUM (06/09) só vale para o nunca testado. No teste retroativo por tópico (559 casos) o erro médio caiu de 0,265 para 0,244.
+- **Intervalo com data de prova.** Nenhuma revisão passa de um terço dos dias que faltam. O prazo conta do último teste, não da última edição da nota.
+- **"Conteúdo novo"** exige 20% das linhas do heading escritas depois do último teste (grifo e correção de uma linha não contam).
+
 ## Leitura do dia (desde 11/12/2026)
+
+> [!info] Desde 21/12/2026
+> "Antes de ler" (os pontos que você errou) vem **antes** do texto. Heading com mais de 12 min entra só pelos subtópicos errados, ou pelos mais cobrados pela FGV. Cada slot embute até 25 min; o resto fica em links em *Se sobrar tempo*. Erro de desatenção não traz texto. O que você marca em "Li este trecho" é guardado em `Painel/dados/leituras.json` e aparece como *lido* no [[Edital verticalizado]].
+
 
 **[📖 Gerar a leitura de hoje](obsidian://shell-commands/?vault=nexus&execute=leitura01)**, ou `Cmd+P` → *Execute: Leitura do dia*, ou `python3 PY/plano-dia.py --leitura` (que chama `PY/leitura-dia.py --abrir`). Grava `Painel/Dia/Leitura AAAA-MM-DD.md` (fora do git) e abre no Obsidian; o topo traz o tempo total estimado. A nota é **temporária**: apague ao fechar o dia.
 
