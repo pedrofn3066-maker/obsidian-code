@@ -183,3 +183,69 @@ E a próxima questão já mira o que eu errei. A revisão segue uma escada de 1,
 **Story** (uma linha, se quiser escrever por cima)
 
 Eu respondo com ! ou ?. O cofre decide o que volta amanhã.
+
+---
+
+## Toda nota minha tem subsolo.
+
+Carrossel de 4 (`materias-carrossel.py Subsolo`): `Subsolo - 1 Capa` → `2 Fechada` → `3 Aberta` → `4 As cores`.
+
+**Feed**
+
+Uma nota de estudo tem dois trabalhos que brigam entre si: ser curta o bastante para reler e completa o bastante para confiar.
+
+A minha resolve isso em andares. Em cima fica o resumo, com o que eu preciso saber. Embaixo, recolhido, fica o que sustenta o resumo: o texto literal do artigo, a redação que a lei tinha antes e a ponte para o lugar do cofre onde o mesmo assunto aparece de novo. Quando o tópico é difícil, entra também uma lupa, com a explicação em passos.
+
+No dia a dia eu leio só o térreo. Quando desconfio de uma palavra, desço um andar e confiro na lei, sem sair da página.
+
+O marca-texto segue a mesma lógica. Verde é prazo, azul é condição, amarelo pontilhado é competência, lilás é número. São os quatro pontos em que uma alternativa costuma ser trocada.
+
+#obsidian #claudecode #receitafederal #metododeestudo #diariodeestudos
+
+**Story** (uma linha, se quiser escrever por cima)
+
+Em cima, o resumo. Embaixo, a lei.
+
+---
+
+## Nenhum PDF entra inteiro.
+
+Carrossel de 4 (`materias-carrossel.py PDF`): `PDF - 1 Capa` → `2 Eu aprovo` → `3 Três coisas` → `4 Quatro linhas`.
+
+**Feed**
+
+Guardar PDF dá a sensação de ter estudado. Por isso, no meu cofre, nenhum entra inteiro.
+
+O Claude lê o material em blocos de 10 a 15 páginas e compara cada ponto com o que a nota já tem. O que é novo ou complementa vai para uma tabela, com a página, o assunto, a matéria de destino e a ligação com o resto do cofre. O que já existe fica de fora. Aí ele para e espera. Sem o meu sim, nada é escrito.
+
+E só três coisas podem entrar: o lastro, que é o que o PDF diz, com a página; a ponte, que liga ao que o cofre já sabia; e a lupa, que explica o que é difícil.
+
+O resultado aparece em casos como o art. 15 da Resolução CGSN 140. São 27 incisos de vedação ao Simples Nacional. Na nota, viraram quatro grupos: vínculos e receita, forma jurídica, atividade e situação. A lista literal continua guardada logo abaixo.
+
+#obsidian #claudecode #receitafederal #direitotributario #diariodeestudos
+
+**Story** (uma linha, se quiser escrever por cima)
+
+O Claude lê e propõe. Quem aprova sou eu.
+
+---
+
+## A lei mudou. A nota lembra.
+
+Carrossel de 4 (`materias-carrossel.py Janeiro`): `Janeiro - 1 Capa` → `2 Antes e agora` → `3 A ponte` → `4 Duas respostas`.
+
+**Feed**
+
+Durante anos, a opção pelo Simples Nacional foi feita em janeiro. A LC 214/2025 mudou o § 2º do art. 16 da LC 123: com efeitos a partir de 2027, o mês passa a ser setembro, com efeitos no ano seguinte.
+
+O caminho óbvio seria apagar janeiro e escrever setembro. Eu guardo os dois. A redação nova fica no corpo da nota, e a antiga vai para uma gaveta recolhida, com a etiqueta de até quando valeu.
+
+Isso importa porque eu treino com prova antiga. Nela, janeiro está certo. Sem a gaveta, eu acharia que o gabarito errou, ou pior, desaprenderia a regra nova.
+
+A ponte faz o resto. Ela aponta o outro lugar do cofre em que a mesma regra aparecia com o mês antigo, na Resolução CGSN 140. Quando a lei muda, eu sei onde mais procurar.
+
+#obsidian #claudecode #receitafederal #simplesnacional #diariodeestudos
+
+**Story** (uma linha, se quiser escrever por cima)
+
+Era janeiro. A partir de 2027, setembro. A nota guarda os dois.

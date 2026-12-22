@@ -1,0 +1,158 @@
+"""Três carrosséis de feed (4:5, 1080x1350) sobre como a matéria entra e vive no cofre:
+  Subsolo  — a nota em camadas: resumo em cima, callouts recolhidos embaixo
+  PDF      — a absorção: o PDF é lido em blocos, comparado com a nota e só entra depois de aprovado
+  Janeiro  — a lei mudou de mês: a redação antiga fica guardada ao lado da nova
+Uso: python3 materias-carrossel.py [Subsolo|PDF|Janeiro]  →  "<série> - <n> <slide> (claro|escuro).png"
+Paleta, fontes, grão e janela vêm do questoes-carrossel.py (tudo menos os slides e o laço final).
+Fatos: .agents/skills/absorver-pdf/SKILL.md; MATERIAS/P2 - Direito Tributário (LC 123, art. 16; Res. CGSN 140, art. 15);
+cores dos grifos em .obsidian/snippets/grifos.css."""
+import sys,pathlib
+_d=pathlib.Path(__file__).resolve().parent
+_b=(_d/'questoes-carrossel.py').read_text()
+exec(_b.split('\nSL=')[0]+'\ndef shot('+_b.split('\ndef shot(')[1].split('\nfor nome,fn')[0])
+FEC=('prints/obsidian-nota-fechada.png',1034,1258); LIT=('prints/obsidian-nota-texto-literal.png',1028,1390); RED=('prints/obsidian-nota-redacao-tabela.png',1010,1480)
+CSS+=f'''.fig{{position:absolute;background-size:contain;background-repeat:no-repeat;background-position:center}}
+.cx{{position:absolute;background:var(--papel);border:1.5px solid var(--linha);border-radius:18px}}
+.sr{{font-family:{SER}}}.mini{{font-size:19px;letter-spacing:.2em;text-transform:uppercase;color:var(--mudo)}}
+.gr{{padding:3px 10px 1px;border-radius:4px 4px 0 0;color:#101629}}'''
+def topo(tema,t1,t2,n,N): return f'<p class="k">Bastidores <b>· {tema}</b></p><h1>{t1}<em>{t2}</em></h1><p class="ass">NEXUS · DIÁRIO DE ESTUDOS</p><p class="pg">{n} / {N}</p>'
+def capa(tema,t1,t2,y=1030): return f'<p class="k">Bastidores <b>· {tema}</b></p><h1 class="t" style="left:92px;top:{y}px">{t1}<em>{t2}</em></h1>'
+def fig(nome,x,y,w,rot=0): return f'<div class="fig" style="left:{x}px;top:{y}px;width:{w}px;height:{w*500/420:.0f}px;background-image:url(\'marca/figurinhas/{nome}.png\');transform:rotate({rot}deg)"></div>'
+def svg(x): return f'<svg class="art" viewBox="0 0 1080 1350">{x}</svg>'
+def num(x,y,n,r=17): return f'<circle cx="{x}" cy="{y}" r="{r}" fill="var(--ouro)"/><text x="{x}" y="{y+(7 if r>14 else 5)}" text-anchor="middle" font-family="NY,Georgia,serif" font-size="{20 if r>14 else 16}" fill="var(--fundo)">{n}</text>'
+def cap(y,t,fs=34): return f'<div class="cap" style="top:{y}px"><p style="font-size:{fs}px">{t}</p></div>'
+def mao(x,y,w,t,fs=34): return f'<p class="mao" style="left:{x}px;top:{y}px;width:{w}px;font-size:{fs}px">{t}</p>'
+def barras(x,y,ws,h=11,g=28,op=.25,cor='var(--mudo)'): return ''.join(f'<rect x="{x}" y="{y+i*g}" width="{w}" height="{h}" rx="{h/2}" fill="{cor}" opacity="{op}"/>' for i,w in enumerate(ws))
+
+# ---------------------------------------------------------------- Subsolo
+QT,WR,IN,TP='#8A8374','#E5683A','#6E8FB5','#2E9DB5'
+def sub1():
+    # corte de uma casa: o resumo é o térreo, os callouts são os andares de baixo
+    a=f'<path d="M96 470 H984" stroke="var(--texto)" stroke-width="3"/>'
+    a+='<rect x="300" y="214" width="480" height="256" rx="6" fill="var(--papel)" stroke="var(--texto)" stroke-width="3"/>'
+    a+='<path d="M270 218 L540 158 L810 218" fill="none" stroke="var(--texto)" stroke-width="3" stroke-linejoin="round"/>'
+    a+=barras(340,262,(300,250,280,190))+'<rect x="340" y="290" width="150" height="13" rx="6" fill="var(--ouro)" opacity=".75"/>'
+    for i,(c,_) in enumerate(((QT,0),(WR,0),(IN,0))):
+        y=470+i*150
+        a+=f'<rect x="300" y="{y}" width="480" height="150" fill="{c}" opacity=".13"/><path d="M300 {y} V{y+150} H780 V{y}" fill="none" stroke="var(--texto)" stroke-width="3"/><rect x="300" y="{y}" width="9" height="150" fill="{c}"/>'
+    a+=f'<path d="M716 470 V920" stroke="var(--ouro)" stroke-width="2.5"/><path d="M748 470 V920" stroke="var(--ouro)" stroke-width="2.5"/>'+''.join(f'<path d="M716 {y} H748" stroke="var(--ouro)" stroke-width="2.5"/>' for y in range(488,920,24))
+    # terra e raízes
+    for x,y in ((150,540),(210,640),(130,760),(225,850),(850,560),(930,680),(860,800),(960,880)): a+=f'<circle cx="{x}" cy="{y}" r="4" fill="var(--mudo)" opacity=".5"/>'
+    r=svg(a)
+    for i,t in enumerate(('a lei, inteira','como era antes','onde mais cai')): r+=f'<p class="sr" style="position:absolute;left:338px;top:{522+i*150}px;font-size:36px">{t}</p>'
+    r+=mao(96,410,200,'o resumo',38)+mao(96,490,190,'o resto',38)
+    return r+fig('Claude - 13 lei',800,232,196)+capa('como é uma nota','Toda nota minha','tem subsolo.',1010)
+def sub2():
+    X,Y,W=96,356,888; reg=(10,455,1024,1095); s=W/(reg[2]-reg[0]); yy=lambda p:Y+34+(p-reg[1])*s
+    j,h=janela(reg,X,Y,W,'Direito Tributário',FEC)
+    o=topo('como é uma nota','Fechada,','cabe numa leitura.',2,4)+j
+    o+=svg(''.join(num(X+W,yy(p),i+1,13) for i,p in enumerate((988,1027,1066))))
+    y0=Y+h+44
+    for i,(b,t) in enumerate((('Texto literal','o artigo, palavra por palavra.'),('Redação antiga','o que a lei dizia antes.'),('Ponte','onde o mesmo assunto aparece.'))):
+        y=y0+i*62; o+=svg(num(114,y+20,i+1))+f'<p class="sr" style="position:absolute;left:152px;top:{y}px;font-size:33px">{b}: <span style="font-style:italic;color:var(--acao)">{t}</span></p>'
+    return o
+def sub3():
+    X,Y,W=96,356,888
+    j,h=janela((20,5,1010,429),X,Y,W,'Texto literal',LIT); o=topo('como é uma nota','Aberta,','mostra a fonte.',3,4)+j
+    y2=Y+h+34; j2,h2=janela((15,15,1000,166),X,int(y2),W,'Redação antiga',RED); o+=j2
+    return o+cap(int(y2+h2+44),'O resumo é para estudar. A lei embaixo é para conferir. <br><em>Se eu duvidar do resumo, a resposta está a um clique.</em>')
+def sub4():
+    o=topo('como é uma nota','Cada cor faz','um serviço.',4,4)
+    for i,(c,t,d) in enumerate(((QT,'Texto literal','a lei, sem resumo'),(WR,'Redação antiga','o que mudou, e o que falta conferir'),(IN,'Ponte','o link para a outra matéria'),(TP,'Lupa','a explicação, só no que é difícil'))):
+        y=368+i*118
+        o+=f'<div class="cx" style="left:96px;top:{y}px;width:888px;height:100px;border-left:9px solid {c};border-radius:6px 18px 18px 6px;padding:0 34px;display:flex;align-items:center"><p class="sr" style="font-size:38px;width:330px">{t}</p><p style="font-size:25px;color:var(--mudo)">{d}</p></div>'
+    o+='<p class="mini" style="position:absolute;left:96px;top:872px">e o marca-texto também fala</p>'
+    for i,(t,bg,bd,st,d) in enumerate((('45 dias','#d8e9cf','#6f9a5e','3px solid','prazo'),('salvo se','#d3deec','#5b7fa8','3px dashed','condição'),('compete ao','#f7e2a4','#c4961a','4px dotted','competência'),('27 incisos','#e8d7ec','#9a6aa8','5px double','número'))):
+        o+=f'<div style="position:absolute;left:{96+i*226}px;top:924px;width:210px"><span class="gr sr" style="font-size:32px;background:{bg};border-bottom:{st} {bd}">{t}</span><p style="font-size:23px;color:var(--mudo);margin-top:20px">{d}</p></div>'
+    return o+cap(1066,'Bato o olho e já sei o que a banca <br>pode trocar: <em>o prazo, a exceção, <br>quem decide ou o número.</em>')+fig('Claude - 14 certeza',800,1030,170)
+
+# ---------------------------------------------------------------- PDF
+def pdf1():
+    # o PDF entra no cristal e sai em feixes, cada um para a sua matéria
+    a='<g transform="rotate(-7 230 480)"><path d="M120 330 h170 l60 60 v290 h-230z" fill="var(--papel)" stroke="var(--texto)" stroke-width="3" stroke-linejoin="round"/><path d="M290 330 v60 h60" fill="none" stroke="var(--texto)" stroke-width="3"/>'
+    a+=barras(150,440,(150,165,120,160,140,165,90),10,30)+'<text x="150" y="400" font-family="Helvetica Neue" font-weight="700" font-size="30" fill="#E5683A">PDF</text></g>'
+    a+='<path d="M362 505 H470" stroke="var(--texto)" stroke-width="3" stroke-dasharray="4 9" stroke-linecap="round"/>'
+    m=(('Direito Tributário',250,'var(--acao)'),('Legislação Tributária',375,'var(--ouro)'),('Reforma Tributária',500,'#E5683A'),('Aduaneira',625,'var(--acao)'),('Contabilidade',750,'var(--ouro)'))
+    for t,y,c in m: a+=f'<path d="M620 500 C 670 500, 680 {y}, 730 {y}" fill="none" stroke="{c}" stroke-width="4"/><circle cx="730" cy="{y}" r="8" fill="{c}"/>'
+    r=svg(a)+''.join(f'<p class="sr" style="position:absolute;left:752px;top:{y-20}px;font-size:28px;white-space:nowrap">{t}</p>' for t,y,_ in m)
+    r+=fig('1 nexus',412,350,262)
+    return r+mao(110,760,460,'cada linha, na matéria certa.',38)+capa('como a matéria entra','Nenhum PDF','entra inteiro.',1010)
+def pdf2():
+    o=topo('como a matéria entra','O Claude propõe.','Eu aprovo.',2,4)
+    a='<path d="M126 400 V870" stroke="var(--ouro)" stroke-width="2.5"/>'
+    P=(('lê em blocos','10 a 15 páginas por vez'),('compara com a nota','novo, complementa ou já existe'),('monta a tabela','página, assunto, destino e ponte'),('para e espera','sem o meu sim, nada é escrito'))
+    for i in range(4): a+=num(126,400+i*156,i+1,22)
+    for i,(t,s) in enumerate(P): o+=f'<div style="position:absolute;left:176px;top:{370+i*156}px;width:420px"><p class="sr" style="font-size:40px;line-height:1.1">{t}</p><p style="font-size:24px;color:var(--mudo);margin-top:8px">{s}</p></div>'
+    # a tabela de distribuição (desenho) com carimbo
+    a+='<rect x="610" y="380" width="374" height="440" rx="16" fill="var(--papel)" stroke="var(--linha)" stroke-width="2"/><path d="M610 436 H984" stroke="var(--ouro)" stroke-width="3"/>'
+    for x,t in ((632,'pág.'),(706,'assunto'),(868,'destino')): a+=f'<text x="{x}" y="417" font-family="Helvetica Neue" font-size="20" fill="var(--mudo)">{t}</text>'
+    for i in range(6):
+        y=466+i*58; a+=barras(632,y,(36,))+barras(706,y,((130,110,136,96,124,104)[i],))+f'<rect x="868" y="{y-5}" width="{(92,74,92,66,84,92)[i]}" height="21" rx="10" fill="{("var(--acao)","var(--ouro)")[i%2]}" opacity=".55"/>'
+        if i<5: a+=f'<path d="M610 {y+34} H984" stroke="var(--linha)" stroke-width="1.5"/>'
+    a+='<g transform="rotate(-11 800 690)"><rect x="672" y="652" width="260" height="78" rx="10" fill="var(--papel)" stroke="#E5683A" stroke-width="5"/><text x="802" y="705" text-anchor="middle" font-family="Helvetica Neue" font-weight="700" letter-spacing="3" font-size="34" fill="#E5683A">APROVADO</text></g>'
+    return o+svg(a)+fig('Claude - 2 pensando',800,850,180)+cap(1050,'O que a nota já tem não entra de novo. <br><em>O cofre cresce sem virar pilha.</em>')
+def pdf3():
+    o=topo('como a matéria entra','Só três coisas','podem entrar.',3,4)
+    D=(('Lastro','o que o PDF diz, com a página.','fato, artigo e número só daqui','<path d="M10 54h44M16 54V26M28 54V26M40 54V26M52 54V26M8 26L32 10L56 26z"/>','var(--ouro)'),
+       ('Ponte','o que o cofre já sabia.','liga dois assuntos, sem fato novo','<path d="M4 46h56M12 46V20M52 46V20M12 20Q32 50 52 20M4 34L12 20M60 34L52 20M22 32v14M32 35v11M42 32v14"/>',IN),
+       ('Lupa','a explicação do que é difícil.','exemplo inventado vem com etiqueta','<circle cx="27" cy="27" r="16"/><path d="M39 39l15 15M20 27h14M27 20v14"/>','var(--acao)'))
+    for i,(t,s,d,p,c) in enumerate(D):
+        y=366+i*216
+        o+=f'<div class="cx" style="left:96px;top:{y}px;width:888px;height:194px"><svg style="position:absolute;left:40px;top:42px" width="108" height="108" viewBox="0 0 64 64" fill="none" stroke="{c}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">{p}</svg><div style="position:absolute;left:196px;top:26px"><p class="sr" style="font-size:52px;line-height:1.05">{t}</p><p class="sr" style="font-size:30px;font-style:italic;color:var(--acao);margin-top:6px">{s}</p><p style="font-size:23px;color:var(--mudo);margin-top:8px">{d}</p></div></div>'
+    return o+cap(1052,'Se uma frase não cabe em nenhuma das três, <br><em>ela não entra na nota.</em>')
+def pdf4():
+    X,Y,W=96,352,800; j,h=janela((15,600,995,1475),X,Y,W,'Direito Tributário',RED)
+    o=topo('como a matéria entra','27 incisos.','Quatro linhas.',4,4)+j
+    return o+fig('Claude - 22 cofre',806,122,182)+cap(int(Y+h+32),'A lista literal continua guardada logo abaixo. <em>Mas é por estes quatro grupos que eu lembro dela.</em>',31)
+
+# ---------------------------------------------------------------- Janeiro
+def folha(x,y,mes,rot,cor,risco=False):
+    g=f'<g transform="rotate({rot} {x+190} {y+210})"><rect x="{x}" y="{y}" width="380" height="420" rx="20" fill="var(--papel)" stroke="var(--texto)" stroke-width="3"/><path d="M{x} {y+110} V{y+20} a20 20 0 0 1 20 -20 H{x+360} a20 20 0 0 1 20 20 V{y+110}z" fill="{cor}"/>'
+    g+=f'<text x="{x+190}" y="{y+76}" text-anchor="middle" font-family="NY,Georgia,serif" font-size="54" fill="#FBFAF7">{mes}</text>'
+    for k in (90,290): g+=f'<path d="M{x+k} {y-22} v44" stroke="var(--texto)" stroke-width="9" stroke-linecap="round"/>'
+    for i in range(30):
+        cx=x+52+(i%6)*55; cy=y+152+(i//6)*54; ult=i==29
+        g+=f'<rect x="{cx-15}" y="{cy-15}" width="30" height="30" rx="7" fill="{cor if ult else "var(--mudo)"}" opacity="{1 if ult else .16}"/>'
+    if risco: g+=f'<path d="M{x-14} {y+392} C {x+120} {y+300}, {x+240} {y+150}, {x+398} {y+34}" fill="none" stroke="#E5683A" stroke-width="9" stroke-linecap="round"/>'
+    return g+'</g>'
+def jan1():
+    a=folha(130,270,'janeiro',-7,'#8B8FA0',True)+folha(560,400,'setembro',5,'#6F3BD0')
+    a+='<path d="M430 236 C 540 170, 690 210, 742 340" fill="none" stroke="var(--ouro)" stroke-width="3"/><path d="M724 326 L744 346 L756 320" fill="none" stroke="var(--ouro)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
+    return svg(a)+mao(110,770,420,'a opção pelo Simples mudou de mês.',38)+capa('quando a lei muda','A lei mudou.','A nota lembra.',1010)
+def jan2():
+    X,W=96,888; o=topo('quando a lei muda','Antes e depois,','na mesma nota.',2,4)
+    j,h=janela((15,15,1000,166),X,430,W,'como era',RED); o+='<p class="mini" style="position:absolute;left:96px;top:384px">antes</p>'+j
+    y=int(430+h+96); j2,h2=janela((20,1172,1010,1312),X,y,W,'como ficou',LIT)
+    o+=f'<p class="mini" style="position:absolute;left:96px;top:{y-46}px;color:var(--ourotx)">a partir de 2027</p>'+j2
+    s=W/985; yy=430+34
+    o+=svg(f'<path d="M712 {yy+(84-15)*s:.0f} H826" stroke="#E5683A" stroke-width="4" stroke-linecap="round"/>')
+    return o+cap(int(y+h2+50),'O § 2º do art. 16 da LC 123 mudou com a LC 214/2025, com efeitos a partir de 2027. <em>A versão velha não foi apagada: foi para a gaveta, com etiqueta.</em>')+fig('Claude - 3 corrigindo',806,1012,176)
+def jan3():
+    X,W=96,888; o=topo('quando a lei muda','A ponte avisa','onde mais mexer.',3,4)
+    j,h=janela((15,188,1000,398),X,380,W,'Ponte',RED); o+=j
+    y=380+h; s=W/985
+    # dois lugares do cofre ligados
+    a='<path d="M300 760 C 420 680, 660 680, 780 760" fill="none" stroke="var(--ouro)" stroke-width="3" stroke-dasharray="9 8"/>'
+    for x in (300,780): a+=f'<rect x="{x-150}" y="764" width="300" height="186" rx="16" fill="var(--papel)" stroke="var(--linha)" stroke-width="2"/>'+barras(x-116,850,(230,190,214),10,26)+f'<circle cx="{x}" cy="764" r="9" fill="var(--ouro)"/>'
+    a+='<rect x="184" y="874" width="110" height="14" rx="6" fill="#6F9A5E" opacity=".7"/><rect x="664" y="874" width="110" height="14" rx="6" fill="#E5683A" opacity=".7"/>'
+    o+=svg(a)+'<p class="sr" style="position:absolute;left:184px;top:790px;font-size:32px">LC 123, art. 16</p><p class="sr" style="position:absolute;left:664px;top:790px;font-size:32px">Res. 140, art. 6º</p>'
+    o+=mao(184,962,260,'setembro.',34)+f'<p class="mao" style="left:664px;top:962px;width:300px;font-size:34px;color:#E5683A">repetia janeiro.</p>'
+    return o+cap(1056,'A mesma regra morava em outro artigo, ainda com o mês antigo. <em>Sem o link, eu decoraria as duas.</em>')
+def jan4():
+    o=topo('quando a lei muda','Duas questões,','duas respostas.',4,4)
+    for i,(k,m,d,c) in enumerate((('questão antiga','janeiro','certa na época dela','#8B8FA0'),('a partir de 2027','setembro','a redação da LC 214/2025','var(--acao)'))):
+        x=96+i*454
+        o+=f'<div class="cx" style="left:{x}px;top:384px;width:434px;height:380px;padding:36px 38px;border-top:9px solid {c}"><p class="mini" style="font-size:18px">{k}</p><p class="sr" style="font-size:34px;line-height:1.25;margin-top:24px">A opção pelo Simples Nacional é feita em…</p><p class="sr" style="font-size:62px;margin-top:22px;color:{c}">{m}.</p><p style="font-size:23px;color:var(--mudo);margin-top:8px">{d}</p></div>'
+    return o+fig('Claude - 19 ilusao',96,806,196)+mao(330,850,640,'se eu guardasse só a versão nova, acharia que a questão antiga errou.',38)+cap(1052,'Estudar por prova antiga sem a data da lei <br>ensina o errado com convicção. <em>A gaveta existe para isso.</em>')
+
+SERIES={'Subsolo':{'1 Capa':sub1,'2 Fechada':sub2,'3 Aberta':sub3,'4 As cores':sub4},
+        'PDF':{'1 Capa':pdf1,'2 Eu aprovo':pdf2,'3 Três coisas':pdf3,'4 Quatro linhas':pdf4},
+        'Janeiro':{'1 Capa':jan1,'2 Antes e agora':jan2,'3 A ponte':jan3,'4 Duas respostas':jan4}}
+for serie in (sys.argv[1:] or SERIES):
+    for nome,fn in SERIES[serie].items():
+        corpo=fn()
+        for n,c in PAL.items():
+            f=f'{serie} - {nome} ({n})'; v=';'.join(f'--{k}:{x}' for k,x in c.items())
+            (d/(f+'.html')).write_text(f'<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>{f}</title><style>:root{{{v}}}{CSS}</style><body>{corpo}</body></html>')
+            shot(f+'.html',f+'.png')
+    print(serie)
