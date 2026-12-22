@@ -7264,6 +7264,93 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > **Como cobrou:** literalidade — RIPI/2010 art. 194: base de cálculo no recondicionamento de usados = diferença aquisição × revenda
 > **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q45]]
 
+### IPI: créditos básicos, crédito presumido e estorno (RIPI, arts. 225 a 227, 241 e 254)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**A ideia em uma frase:** o IPI pago nas <mark>entradas</mark> vira crédito e abate o IPI devido nas <mark>saídas</mark>; se o insumo não vai gerar saída que dê direito ao crédito, o crédito é estornado.
+
+- **Como a não cumulatividade funciona** (art. 225): sistema de crédito do imposto dos produtos **entrados** no estabelecimento, abatido do devido pelos produtos **saídos**, <mark>num mesmo período</mark>. Também há crédito para anular o débito de produto **devolvido ou retornado** (§ 1º).
+- **Créditos básicos** (art. 226), para industriais e equiparados:
+
+| O que dá crédito | Detalhe que a banca troca |
+| --- | --- |
+| Matéria-prima (MP), produto intermediário (PI) e material de embalagem (ME) para industrializar **produtos tributados** (I) | inclui o que é <mark>consumido no processo</mark> sem se integrar ao produto; <mark style="background:rgba(255,0,0,0.25)">exclui bens do ativo permanente</mark> |
+| MP, PI e ME na industrialização **por encomenda** (II e III) | vale para quem remete, mesmo sem o insumo passar pelo estabelecimento, e para quem recebe, se o imposto estiver destacado ou indicado na nota |
+| Imposto pago no **desembaraço aduaneiro** (V) | o importador credita-se do IPI-importação |
+| **Bens de produção** recebidos por comerciante equiparado (VII) | o crédito não é só da indústria |
+| Produto adquirido com imunidade, isenção ou suspensão, quando **descumprida a condição** e pago o imposto (IX) | só em operação que dê direito ao crédito |
+
+- **Compra de atacadista não contribuinte** (art. 227): o próprio adquirente calcula o crédito, aplicando a alíquota do produto sobre <mark>50% do valor da nota</mark>.
+- **Crédito presumido do exportador** (art. 241; Lei 9.363/1996): a empresa **produtora e exportadora** recebe crédito de IPI como **ressarcimento das contribuições ao PIS e da COFINS** pagas nas compras internas de MP, PI e ME.
+  - Vale também na venda a **comercial exportadora** com o fim específico de exportação (§ 1º).
+  - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Não se aplica</mark> à produtora sujeita à **incidência não cumulativa** dessas contribuições (§ 5º).
+- **Estorno do crédito** (art. 254), feito no período em que ocorre o fato (§ 5º), quando o insumo:
+  - foi empregado em **produto não tributado** (I, a), <mark>inclusive o destinado ao exterior</mark> (§ 2º);
+  - foi usado em **conserto, restauração, recondicionamento ou reparo** dos arts. 5º, XI e XII (I, e);
+  - foi **vendido a quem não é industrial nem revendedor** (I, f);
+  - foi **furtado, roubado, inutilizado ou deteriorado**, ele ou o produto em que entrou (IV).
+
+> [!quote]- Texto literal: RIPI, arts. 225, 226, I, 227 e 254, § 5º (Decreto 7.212/2010, Planalto, consultado em 22/12/2026)
+> Art. 225. A não cumulatividade é efetivada pelo sistema de crédito do imposto relativo a produtos entrados no estabelecimento do contribuinte, para ser abatido do que for devido pelos produtos dele saídos, num mesmo período, conforme estabelecido neste Capítulo (Lei nº 5.172, de 1966, art. 49).
+>
+> Art. 226. Os estabelecimentos industriais e os que lhes são equiparados poderão creditar-se (Lei nº 4.502, de 1964, art. 25):
+> I - do imposto relativo a matéria-prima, produto intermediário e material de embalagem, adquiridos para emprego na industrialização de produtos tributados, incluindo-se, entre as matérias-primas e os produtos intermediários, aqueles que, embora não se integrando ao novo produto, forem consumidos no processo de industrialização, salvo se compreendidos entre os bens do ativo permanente;
+>
+> Art. 227. Os estabelecimentos industriais, e os que lhes são equiparados, poderão, ainda, creditar-se do imposto relativo a matéria-prima, produto intermediário e material de embalagem, adquiridos de comerciante atacadista não contribuinte, calculado pelo adquirente, mediante aplicação da alíquota a que estiver sujeito o produto, sobre cinquenta por cento do seu valor, constante da respectiva nota fiscal (Decreto-Lei nº 400, de 1968, art. 6º).
+>
+> Art. 254, § 5º Anular-se-á o crédito no período de apuração do imposto em que ocorrer ou se verificar o fato determinante da anulação.
+
+> [!tip]- Lupa: crédito ou estorno?
+> **A ideia em uma frase:** olhe o destino do insumo, não a compra.
+> **Passo a passo:** (1) É MP, PI ou ME, ou é máquina do ativo permanente? Máquina não dá crédito. (2) O insumo entrou em produto **tributado**? Crédito mantido. (3) Entrou em produto **não tributado (NT)**, foi roubado ou estragou? Estorno, no período do fato.
+> **Exemplo ilustrativo (sem lastro):** compra de R$ 10.000 em MP a 10% dá crédito de R$ 1.000. Se 20% da MP for roubada, estornam-se R$ 200. A mesma compra feita de atacadista não contribuinte daria crédito de 10% sobre R$ 5.000, ou seja, R$ 500.
+> **O erro clássico:** exigir que o insumo se **integre** ao produto (basta ser consumido no processo) e dar crédito da máquina.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#IPI: seletividade e não cumulatividade]]: a regra constitucional que estes créditos executam.
+> - [[P2 - Legislação Tributária Federal#IPI: campo de incidência, NT, alíquota zero e isenção (RIPI, art. 2º)]]: a diferença entre NT e alíquota zero decide o estorno.
+
+### IPI: período de apuração, saldo credor e prazo de recolhimento (RIPI, arts. 183, 256, 259, 262, 268 e 269)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**A ideia em uma frase:** o IPI das saídas é apurado <mark>por mês</mark>, débitos menos créditos; sobrou crédito, passa para o mês seguinte; faltou, paga-se até o dia 25 do mês seguinte.
+
+- **Lançamento por homologação** (art. 183): o contribuinte apura e antecipa o pagamento. Para esse fim também contam como pagamento o recolhimento do **saldo devedor** depois dos créditos e a **dedução dos débitos sem saldo a recolher**.
+- **Período de apuração** (art. 259): <mark>mensal</mark>. A regra **não** se aplica ao IPI do **desembaraço aduaneiro** (§ 1º) e **vale** para ME e EPP **não optantes** pelo Simples Nacional (§ 2º).
+- **Saldo credor** (art. 256):
+  - passa para o **período seguinte** (§ 1º);
+  - o acumulado no <mark>trimestre-calendário</mark>, vindo de MP, PI e ME, inclusive de produto **isento**, de **alíquota zero** ou **imune por exportação**, pode ser usado em **compensação** (art. 268) ou **ressarcimento** (art. 269) (§ 2º).
+- **Prazo de recolhimento** (art. 262):
+
+| Situação | Prazo |
+| --- | --- |
+| Importação | <mark>antes da saída</mark> do produto da repartição que processa o despacho |
+| Cigarros (2402.20.00) e cigarrilhas (Ex 01 do 2402.10.00) | até o <mark>10º dia</mark> do mês seguinte |
+| Demais produtos | até o <mark>25º dia</mark> do mês seguinte |
+
+- ⚠️ Vencimento em dia não útil <mark style="background:rgba(255,0,0,0.25)">antecipa</mark> para o primeiro dia útil **anterior** (art. 262, p. u.).
+
+> [!quote]- Texto literal: RIPI, arts. 256, §§ 1º e 2º, 259 e 262 (Decreto 7.212/2010, Planalto, consultado em 22/12/2026)
+> Art. 256, § 1º Quando, do confronto dos débitos e créditos, num período de apuração do imposto, resultar saldo credor, será este transferido para o período seguinte, observado o disposto no § 2º.
+> § 2º O saldo credor de que trata o § 1º, acumulado em cada trimestre-calendário, decorrente de aquisição de matéria-prima, produto intermediário e material de embalagem, aplicados na industrialização, inclusive de produto isento, tributado à alíquota zero, ou ao abrigo da imunidade em virtude de se tratar de operação de exportação, nos termos do inciso II do art. 18, que o contribuinte não puder deduzir do imposto devido na saída de outros produtos, poderá ser utilizado de conformidade com o disposto nos arts. 268 e 269, observadas as normas expedidas pela Secretaria da Receita Federal do Brasil (Lei nº 9.779, de 1999, art. 11).
+>
+> Art. 259. O período de apuração do imposto incidente nas saídas dos produtos do estabelecimento industrial ou equiparado a industrial é mensal (...).
+>
+> Art. 262. O imposto será recolhido:
+> I - antes da saída do produto da repartição que processar o despacho, nos casos de importação;
+> II - até o décimo dia do mês subsequente ao de ocorrência dos fatos geradores, em relação aos cigarros classificados no Código 2402.20.00 e às cigarrilhas classificadas no Ex 01 do Código 2402.10.00 da TIPI (...); (Redação dada pelo Decreto nº 10.668, de 2021)
+> III - até o vigésimo quinto dia do mês subsequente ao de ocorrência dos fatos geradores, no caso dos demais produtos (...);
+> Parágrafo único. Se o dia do vencimento de que tratam os incisos II e III não for dia útil, considerar-se-á antecipado o prazo para o primeiro dia útil que o anteceder (...).
+
+> [!tip]- Lupa: a conta do mês
+> **A ideia em uma frase:** débito das saídas menos crédito das entradas, sempre do mesmo mês, mais o saldo credor que veio de trás.
+> **Exemplo ilustrativo (sem lastro):** em março, débitos de R$ 8.000 e créditos de R$ 10.000: saldo credor de R$ 2.000 vai para abril. Em abril, débitos de R$ 9.000 e créditos de R$ 4.000: 9.000 − 4.000 − 2.000 = R$ 3.000, a pagar até 25 de maio, ou no dia útil anterior.
+> **O erro clássico:** prorrogar o vencimento que cai no fim de semana e aplicar a apuração mensal ao IPI da importação.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Tributária Federal#PIS e COFINS: apuração mensal, prazo de recolhimento (25º dia) e dedução de retenções (Lei 10.833, art. 11; IN RFB 2.121/2022, arts. 113, 114 e 120)]]: o mesmo dia 25 nas contribuições.
+> - [[P2 - Legislação Tributária Federal#IPI: o importador e os seus dois fatos geradores]]: por que o IPI do desembaraço fica fora da apuração mensal.
+
 ## IOF
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 - Ficha RFB/FGV (`fichado`): [[07 - IOF (Decreto 6.306-2007)]]

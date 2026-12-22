@@ -2801,6 +2801,36 @@ cssclasses:
 
 - **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q22]] · [[P2 - Direito Previdenciário#Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)]]
 
+### Prescrição e decadência das contribuições previdenciárias (Súmula Vinculante 8; CTN, arts. 150, § 4º, 173 e 174)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**A ideia em uma frase:** contribuição previdenciária é tributo; por isso o prazo é o do <mark>CTN, 5 anos</mark>, e não os 10 anos que estavam na Lei 8.212.
+
+- **Por que 5 anos:** a **SV 8** declarou inconstitucionais os <mark>arts. 45 e 46 da Lei 8.212/1991</mark>. Prescrição e decadência tributárias são matéria de **lei complementar** (CF, art. 146, III, b), e a Lei 8.212 é ordinária.
+
+| | Decadência | Prescrição |
+| --- | --- | --- |
+| O que se perde | o direito de **constituir** o crédito (lançar) | a ação de **cobrar** o crédito já constituído |
+| Prazo | <mark>5 anos</mark> | <mark>5 anos</mark> |
+| Início | regra: 1º dia do **exercício seguinte** àquele em que se podia lançar (art. 173, I); pagamento parcial sem fraude: **fato gerador** (art. 150, §§ 4º e 6º) | **constituição definitiva** do crédito (art. 174) |
+
+- Com **dolo, fraude ou simulação**, a contagem volta para a do art. 173, I (art. 150, § 5º, incluído pela LC 236/2026).
+
+> [!quote]- Texto literal: Súmula Vinculante 8 e CTN, arts. 173, I, e 174, caput
+> **SV 8:** São inconstitucionais o parágrafo único do artigo 5º do Decreto-Lei nº 1.569/1977 e os artigos 45 e 46 da Lei nº 8.212/1991, que tratam de prescrição e decadência de crédito tributário.
+>
+> Art. 173. O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados:
+> I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado;
+>
+> Art. 174. A ação para a cobrança do crédito tributário prescreve em cinco anos, contados da data da sua constituição definitiva.
+
+> [!tip]- Lupa: custeio × benefício
+> **A ideia em uma frase:** os prazos deste heading são os da **contribuição** (custeio), que é tributo.
+> **O erro clássico:** marcar os 10 anos dos antigos arts. 45 e 46, ou misturar com os prazos para rever ou cobrar **benefício**, que seguem a Lei 8.213, não o CTN.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]: o assunto completo, com interrupção, suspensão e questões.
+
 ## Crimes contra a Seguridade Social
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]
 - Ficha RFB/FGV (`fichado`): [[08 - Crimes contra a Seguridade Social e Infrações Previdenciárias]]

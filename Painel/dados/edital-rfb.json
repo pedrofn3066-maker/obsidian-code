@@ -1,10 +1,10 @@
 {
  "gerado": "2026-12-22",
  "cota": {
-  "falta": 199,
-  "cota": 27,
+  "falta": 205,
+  "cota": 28,
   "prazo": "2027-02-12",
-  "ritmo": 42,
+  "ritmo": 38,
   "atrasadas": [
    "Legislação Tributária",
    "Direito Tributário",
@@ -81,7 +81,7 @@
   [
    "P1 - Administração Geral",
    "melhoria continua: lean, tqm, pdca, seis sigma e mamp",
-   1
+   2
   ],
   [
    "P1 - Administração Geral",
@@ -135,12 +135,12 @@
   ],
   [
    "P1 - Administração e Governança Pública",
-   "administracao e governanca publica",
-   7
+   "diretrizes e mecanismos da governanca",
+   1
   ],
   [
    "P1 - Administração e Governança Pública",
-   "diretrizes e mecanismos da governanca",
+   "do governo eletronico ao digital: egd, e-digital e decretos",
    1
   ],
   [
@@ -150,8 +150,23 @@
   ],
   [
    "P1 - Administração e Governança Pública",
-   "governo digital e inovacao no setor publico",
-   7
+   "governabilidade × governanca",
+   1
+  ],
+  [
+   "P1 - Administração e Governança Pública",
+   "governanca: conceito e aspectos",
+   1
+  ],
+  [
+   "P1 - Administração e Governança Pública",
+   "inovacao, helice triplice e manual de oslo",
+   1
+  ],
+  [
+   "P1 - Administração e Governança Pública",
+   "lei 14.129/2021: principios do governo digital",
+   4
   ],
   [
    "P1 - Administração e Governança Pública",
@@ -161,11 +176,6 @@
   [
    "P1 - Administração e Governança Pública",
    "reformas de 1808 a 1930: patrimonialismo e coronelismo",
-   1
-  ],
-  [
-   "P1 - Direito Administrativo",
-   "administracao publica na cf/88 e principios",
    1
   ],
   [
@@ -245,7 +255,7 @@
   ],
   [
    "P1 - Direito Administrativo",
-   "poderes e deveres administrativos; poder de policia",
+   "principios: nocoes gerais, expressos e implicitos",
    1
   ],
   [
@@ -356,6 +366,11 @@
   [
    "P1 - Estatística",
    "estimacao pontual: propriedades e metodos",
+   1
+  ],
+  [
+   "P1 - Estatística",
+   "intervalo de confianca: da amostra para a populacao",
    1
   ],
   [
@@ -501,6 +516,26 @@
   [
    "P1 - Raciocínio Lógico",
    "proporcionalidade",
+   2
+  ],
+  [
+   "P1 - Raciocínio Lógico",
+   "teoria dos conjuntos",
+   2
+  ],
+  [
+   "P1 - Raciocínio Lógico",
+   "unidades de medida",
+   3
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "acordo mercosul–uniao europeia: dois instrumentos, aplicacao provisoria e regras de origem",
+   1
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "acordo sobre regras de origem da omc: alcance, disciplinas e harmonizacao (arts. 1o a 9o)",
    1
   ],
   [
@@ -515,7 +550,17 @@
   ],
   [
    "P2 - Comércio Internacional",
+   "desafios institucionais da omc: orgao de apelacao parado, mpia e reforma",
+   1
+  ],
+  [
+   "P2 - Comércio Internacional",
    "efeitos economicos e politicos da integracao regional: dinamicos, estaticos (criacao × desvio de comercio) e regionalismo aberto",
+   1
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "evolucao do sistema monetario internacional: padrao-ouro, bretton woods, fim da conversibilidade e taxas flutuantes",
    1
   ],
   [
@@ -536,7 +581,12 @@
   [
    "P2 - Comércio Internacional",
    "mercosul: parlamento do mercosul (parlasul), foro consultivo economico-social (fces) e secretaria do mercosul",
-   2
+   1
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "mercosul: regime de origem (decreto 12.058/2024; decisao cmc 05/2023)",
+   1
   ],
   [
    "P2 - Comércio Internacional",
@@ -625,12 +675,22 @@
   ],
   [
    "P2 - Direito Previdenciário",
+   "origem e evolucao legislativa da seguridade social no brasil",
+   1
+  ],
+  [
+   "P2 - Direito Previdenciário",
    "periodo de carencia: prazos, isencoes, contagem e perda da qualidade (lei 8.213/1991, arts. 24 a 27-a)",
    1
   ],
   [
    "P2 - Direito Previdenciário",
    "prazos de recolhimento, antecipacao × prorrogacao, recolhimento trimestral e valor minimo (lei 8.212/1991, art. 30; lei 14.438/2022)",
+   1
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "prescricao e decadencia das contribuicoes previdenciarias (sumula vinculante 8; ctn, arts. 150, § 4o, 173 e 174)",
    1
   ],
   [
@@ -745,12 +805,7 @@
   ],
   [
    "P2 - Direito Tributário",
-   "processo administrativo fiscal (arts. 208-a a 208-j do ctn)",
-   1
-  ],
-  [
-   "P2 - Estatística Aplicada",
-   "estimacao e intervalos de confianca",
+   "processo administrativo fiscal federal (decreto 70.235/1972): do inicio da fiscalizacao a decisao definitiva",
    1
   ],
   [
@@ -775,6 +830,11 @@
   ],
   [
    "P2 - Fluência de Dados BD",
+   "fundamentos: atribuicao, operadores e variaveis",
+   1
+  ],
+  [
+   "P2 - Fluência de Dados BD",
    "git: estados, comandos, branches e reversao",
    1
   ],
@@ -795,12 +855,12 @@
   ],
   [
    "P2 - Fluência de Dados BD",
-   "seguranca em banco de dados",
+   "principais sgbds: oracle, postgresql, mongodb e cassandra",
    1
   ],
   [
    "P2 - Fluência de Dados BD",
-   "sgbd",
+   "sublinguagens sql (ddl, dml, dql, dcl e dtl)",
    1
   ],
   [
@@ -816,6 +876,11 @@
   [
    "P2 - Fluência de Dados CD",
    "engenharia de prompt",
+   1
+  ],
+  [
+   "P2 - Fluência de Dados CD",
+   "fluencia em dados: tipos de dados, atributos e metricas",
    1
   ],
   [
@@ -1046,7 +1111,7 @@
   [
    "P2 - Legislação Aduaneira",
    "verificacao de origem nao preferencial: pais de origem, transformacao substancial, competencia e multas (lei 12.546/2011, arts. 28 a 45)",
-   2
+   1
   ],
   [
    "P2 - Legislação Aduaneira",
@@ -1101,6 +1166,11 @@
   [
    "P2 - Legislação Tributária Federal",
    "iof: extrafiscalidade, principios e incidencias (cf, art. 153, v e § 1o; ctn, art. 63; riof, art. 2o)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "ipi: periodo de apuracao, saldo credor e prazo de recolhimento (ripi, arts. 183, 256, 259, 262, 268 e 269)",
    1
   ],
   [
@@ -1266,11 +1336,6 @@
   [
    "P2 - Reforma Tributária",
    "permanencia temporaria e utilizacao economica (arts. 88 e 89)",
-   1
-  ],
-  [
-   "P2 - Tecnologia da Informação",
-   "banco de dados e nocoes de sql",
    1
   ]
  ],
@@ -1685,25 +1750,25 @@
   },
   {
    "data": "2026-12-22",
-   "estudado": 0.9817,
-   "testado": 0.6137,
-   "dominio": 0.1561,
+   "estudado": 0.9994,
+   "testado": 0.6113,
+   "dominio": 0.1588,
    "tempo": 0.1604,
    "sem_teste": {
     "Língua Portuguesa": 8,
     "Língua Inglesa": 1,
-    "Raciocínio Lógico-Matemático e Estatística": 17,
+    "Raciocínio Lógico-Matemático e Estatística": 23,
     "Direito Constitucional": 9,
-    "Direito Administrativo": 32,
+    "Direito Administrativo": 33,
     "Economia e Finanças Públicas": 2,
-    "Administração Geral e Pública": 17,
-    "Fluência em Dados": 7,
+    "Administração Geral e Pública": 18,
+    "Fluência em Dados": 9,
     "Contabilidade Geral e Avançada": 5,
     "Auditoria": 4,
     "Direito Tributário": 16,
-    "Direito Previdenciário": 27,
-    "Legislação Tributária": 63,
-    "Comércio Internacional": 23,
+    "Direito Previdenciário": 29,
+    "Legislação Tributária": 64,
+    "Comércio Internacional": 26,
     "Legislação Aduaneira": 61
    }
   }

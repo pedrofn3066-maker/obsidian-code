@@ -190,6 +190,35 @@ cssclasses:
 > [!abstract] Pontes
 > - [[#Logística internacional]]: gestão global da cadeia de suprimentos (*supply chain*) viabilizando o comércio intrafirma.
 
+### Evolução do sistema monetário internacional: padrão-ouro, Bretton Woods, fim da conversibilidade e taxas flutuantes
+- [ ] status [dom:: 0] [peso:: 2]
+
+**A ideia em uma frase:** o mundo saiu do câmbio preso ao **ouro**, passou pelo câmbio fixo preso ao **dólar** (que era preso ao ouro) e chegou ao arranjo atual, em que <mark>cada país escolhe o seu regime</mark>.
+
+| Fase | Como funcionava | Como acabou |
+| --- | --- | --- |
+| **Padrão-ouro clássico** | moedas ligadas ao ouro | abandonado depois da 1ª Guerra |
+| **Entreguerras** | <mark>desvalorizações competitivas</mark> e restrições ao comércio, que agravaram a Grande Depressão | Conferência de Bretton Woods |
+| **Bretton Woods** (acordo de julho de 1944) | câmbio <mark>fixo, mas ajustável</mark>: moedas fixas ao dólar (banda de 1%) e dólar fixo ao ouro, a **US$ 35 a onça** | 15/08/1971: os EUA suspendem a conversibilidade do dólar em ouro |
+| **Transição** (1971 a 1973) | Acordo Smithsoniano (dez/1971): novas taxas fixas, com dólar desvalorizado | março de 1973: moedas europeias passam a flutuar em conjunto contra o dólar |
+| **Arranjo atual** | cada membro do FMI escolhe o regime de câmbio; o FMI faz <mark>supervisão firme</mark> das políticas cambiais | em vigor |
+
+- **Keynes × White em 1944:** Keynes propôs uma câmara de compensação com moeda própria, o *bancor*; White, um fundo de recursos limitados. Prevaleceu algo próximo do <mark>plano White</mark>, que deu origem ao **FMI**. Junto nasceu o **BIRD**.
+- **Por que o sistema caiu:** os déficits dos EUA puseram no exterior mais dólares do que o ouro americano podia cobrir a US$ 35.
+- **DES (direito especial de saque):** ativo de reserva criado pelo FMI em <mark>1969</mark>. <mark style="background:rgba(255,0,0,0.25)">Não é moeda</mark>; o valor segue uma **cesta de cinco moedas**: dólar, euro, renminbi, iene e libra.
+- **Hoje, no Convênio Constitutivo do FMI** (art. IV, seção 2, b): o país pode fixar o valor da moeda em DES ou em outro denominador, <mark style="background:rgba(255,0,0,0.25)">menos o ouro</mark>, vincular-se à moeda de outro membro ou adotar outro regime da sua escolha.
+
+> [!tip]- Lupa: 1971 não é 1973
+> **A ideia em uma frase:** em 1971 caiu a ligação do dólar com o **ouro**; em 1973 caiu o **câmbio fixo**.
+> **O erro clássico:** dizer que Bretton Woods era câmbio fixo e imutável (era fixo, porém **ajustável**), que todas as moedas eram conversíveis em ouro (só o dólar, e as outras em dólar) ou que hoje o FMI impõe câmbio flutuante.
+
+> [!info] Fonte
+> Consultadas em 22/12/2026: FMI, [Convênio Constitutivo](https://www.imf.org/external/pubs/ft/aa/index.htm), art. IV, e página sobre o [DES](https://www.imf.org/en/About/Factsheets/Sheets/2023/special-drawing-rights-sdr); [Federal Reserve History](https://www.federalreservehistory.org/essays/bretton-woods-created); [Departamento de Estado dos EUA](https://history.state.gov/milestones/1969-1976/nixon-shock). O PDF do curso não traz este item.
+
+> [!info]- Ponte
+> - [[#Do Bretton Woods ao GATT 1947: a OIC que não nasceu, o GATT como acordo e as rodadas de negociação]]: o lado comercial da mesma conferência.
+> - [[#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]: câmbio fixo, flutuante e bandas.
+
 ## GATT e OMC
 - [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A, B e C): [[02 - GATT, OMC e Acordos da Rodada Uruguai]]
@@ -683,6 +712,60 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 >
 > **O erro clássico:** pôr a Cláusula de Habilitação na Rodada Uruguai (é de **Tóquio, 1979**) ou dizer que o SGP exige reciprocidade.
 
+### Acordo sobre Regras de Origem da OMC: alcance, disciplinas e harmonização (arts. 1º a 9º)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**A ideia em uma frase:** é o acordo que disciplina como cada país define a origem da mercadoria para fins <mark>não preferenciais</mark>, para que a regra de origem não vire barreira disfarçada.
+
+- **Alcance** (art. 1º): nação mais favorecida, **antidumping** e **direitos compensatórios**, **salvaguardas**, marcação de origem, restrições quantitativas e quotas tarifárias, compras governamentais e estatísticas. <mark style="background:rgba(255,0,0,0.25)">Ficam fora</mark> as regras dos regimes que dão **preferência tarifária**, como o Mercosul.
+- **Critério de origem** (arts. 3º, b, e 9º): país onde a mercadoria foi <mark>totalmente produzida</mark> ou, se houver mais de um, onde ocorreu a <mark>última transformação substancial</mark>.
+- **Como medir a transformação** (arts. 2º, a, e 9º): mudança de **classificação tarifária**; de modo suplementar, **percentagem *ad valorem*** ou **operação de fabricação**.
+- **Disciplinas dos membros** (art. 2º):
+  - não usar a regra de origem para perseguir objetivos comerciais (b) nem criar efeito restritivo ao comércio (c);
+  - não ser mais rigoroso com o importado do que ao dizer se um produto é nacional, nem discriminar entre membros (d);
+  - usar **regra positiva** (o que confere origem); a negativa serve para esclarecer (f);
+  - mudança **não retroage** (i), e a decisão administrativa tem **revisão independente** (j).
+- **Consulta sobre origem** (art. 2º, h): resposta em até <mark>150 dias</mark>, válida por <mark>3 anos</mark> se fatos e regras não mudarem.
+- **Instituições** (art. 4º): **Comitê** de Regras de Origem, na OMC, e **Comitê Técnico**, sob os auspícios do Conselho de Cooperação Aduaneira (hoje OMA).
+- **Harmonização** (art. 9º): o programa de trabalho deveria terminar em **três anos** do seu início. Até ele se concluir, valem as disciplinas do art. 2º.
+
+> [!quote]- Texto literal: Acordo sobre Regras de Origem, art. 3º, b (texto em português do Siscomex)
+> (b) no âmbito de suas regras de origem, o país a ser identificado como a origem de uma determinada mercadoria seja o país onde a mercadoria em questão tenha sido produzida em sua totalidade ou, quando mais de um país estiver envolvido na produção da mercadoria, o país onde a última transformação substancial tenha sido efetuada;
+
+> [!tip]- Lupa: preferencial × não preferencial
+> **A ideia em uma frase:** a preferencial serve para **pagar menos** imposto; a não preferencial serve para **aplicar uma medida** contra (ou sobre) o país certo.
+> **O erro clássico:** dizer que o Acordo da OMC regula a origem do Mercosul ou que ele já harmonizou as regras no mundo.
+
+> [!info] Fonte
+> [Acordo sobre Regras de Origem, texto em português, Siscomex](https://www.gov.br/siscomex/pt-br/arquivos-e-imagens/2021/05/omc_regras_origem.pdf), consultado em 22/12/2026.
+
+> [!info]- Ponte
+> - [[P2 - Legislação Aduaneira#Verificação de origem não preferencial: país de origem, transformação substancial, competência e multas (Lei 12.546/2011, arts. 28 a 45)]]: como o Brasil aplica (posição do SH, 50% do FOB, Secex × RFB).
+> - [[#Mercosul: Regime de Origem (Decreto 12.058/2024; Decisão CMC 05/2023)]]: a origem **preferencial**.
+
+### Desafios institucionais da OMC: Órgão de Apelação parado, MPIA e reforma
+- [ ] status [dom:: 0] [peso:: 2]
+
+**A ideia em uma frase:** a OMC continua recebendo disputas, mas perdeu a **segunda instância**: sem novos membros, o Órgão de Apelação <mark>não funciona desde 11/12/2019</mark>.
+
+- **Por que parou:** a nomeação exige **consenso**, e os <mark>Estados Unidos</mark> bloqueiam. Alegam que o Órgão de Apelação criou direitos e obrigações que não estão nos acordos.
+- **O que ainda funciona:** consultas e painéis. Em 2025 houve 13 casos novos, o maior número desde o impasse. Em 17/12/2026, o OSC criou painel **a pedido do Brasil** contra tarifas adicionais dos EUA (DS646).
+- **O efeito prático:** um recurso apresentado hoje não tem quem o julgue.
+- **MPIA** (arranjo multipartidário de arbitragem de apelação provisória): entre os membros que aderem, a apelação vira <mark>arbitragem do art. 25 do ESC</mark>. É plurilateral e voluntário, e <mark style="background:rgba(255,0,0,0.25)">não substitui</mark> o Órgão de Apelação para os demais.
+- **Pressão pela volta:** 132 membros apresentaram, pela 103ª vez, a proposta de iniciar a seleção (dezembro de 2026). Os EUA não a apoiaram.
+- **Reforma:** na MC14 (Yaoundé, março de 2026) a declaração e o plano de trabalho sobre a reforma <mark>não foram aprovados</mark>; o texto voltou a Genebra. Temas iniciais: processo decisório, desenvolvimento e tratamento especial e diferenciado, e condições equitativas de concorrência.
+
+> [!tip]- Lupa: parou a apelação, não a OMC
+> **A ideia em uma frase:** o que travou foi a última etapa da solução de controvérsias.
+> **O erro clássico:** dizer que a OMC deixou de solucionar disputas, que os painéis pararam ou que a MPIA obriga todos os membros.
+
+> [!info] Fonte
+> OMC, consultada em 22/12/2026: [reunião do OSC de 17/12/2026](https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm), [nota sobre a reforma depois da MC14](https://www.wto.org/english/thewto_e/minist_e/mc14_e/briefing_notes_e/wtoreform_e.htm) e [encerramento da MC14](https://www.wto.org/english/news_e/news26_e/mc14_30mar26_354_e.htm). Assunto em movimento: confira perto da prova.
+
+> [!info]- Ponte
+> - [[#Estrutura institucional e processo decisório da OMC (Acordo Constitutivo, arts. IV, VI, VIII e IX)]]: por que o consenso permite o bloqueio.
+> - [[#Conferências Ministeriais da OMC: de Singapura (1996) a Yaoundé (2026)]]: o histórico das conferências.
+
 ## Integração comercial: zona de preferência, área de livre comércio, união aduaneira
 - [ ] status [dom:: 0] [peso:: 2]
 - Ficha RFB/FGV (`fichado` em 06/12/2026, lotes A e B): [[03 - Integração Comercial Regional (ZPT, ALC, União Aduaneira, ALADI e CAN)]]
@@ -1064,6 +1147,50 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > - [[#Mercosul: incorporação e entrada em vigor simultânea das normas (Protocolo de Ouro Preto, arts. 40 e 42; Decisão CMC 23/2000, art. 5º)]]: por que Decisões já aprovadas (17/1996, 17/2009, 18/2009 e 27/2010) ainda não vigoram sem a internalização de todos.
 > - [[P2 - Legislação Aduaneira#Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)]]: conceito de território aduaneiro no direito brasileiro.
 
+### Mercosul: Regime de Origem (Decreto 12.058/2024; Decisão CMC 05/2023)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**A ideia em uma frase:** só circula com a preferência do bloco o produto que **prova** ser originário do Mercosul: feito aqui, feito só com material originário ou <mark>suficientemente transformado</mark> aqui.
+
+- **Quem é originário** (art. 4º):
+  1. o **totalmente obtido** no território dos Estados Partes (art. 5º: colhido, nascido e criado, extraído, pescado);
+  2. o elaborado **só com materiais originários**;
+  3. o que usa material de fora, mas cumpre o **requisito específico de origem** do Apêndice II (art. 6º).
+- ***De minimis*** (art. 6º): se o requisito é a mudança de classificação tarifária, tolera-se material não originário da mesma classificação do produto até <mark>10% do valor FOB</mark>. <mark style="background:rgba(255,0,0,0.25)">Não vale</mark> para os capítulos 50 a 63 do SH.
+- **Operações insuficientes** (art. 8º): só com materiais de fora, não dão origem a mera montagem, embalagem, fracionamento, seleção, classificação, marcação, composição de sortimentos ou simples diluição.
+- **Acumulação** (arts. 11 e 12): material originário de um Estado Parte conta como originário do outro. Com condições, contam também materiais da **Bolívia (ACE 36), Peru (ACE 58), Comunidade Andina (ACE 59) e Colômbia (ACE 72)**.
+- **Expedição direta** (art. 18): do exportador ao importador. Passar por terceiro país é possível, sob controle aduaneiro e sem operação além de carga, descarga e conservação.
+- **Produto de fora que cumpre a Política Tarifária Comum** (arts. 7º e 21): recebe <mark>tratamento de originário</mark>, com a identificação CCPTC.
+
+**Prova de origem**
+
+| Ponto | Regra |
+| --- | --- |
+| Modalidades (art. 26) | **certificado de origem** (entidade habilitada) ou **declaração de origem** (autocertificação do exportador ou produtor), à escolha do Estado exportador |
+| Emissão (art. 27) | até <mark>180 dias</mark> da fatura comercial |
+| Validade (art. 27) | <mark>12 meses</mark> da emissão; suspensa em regime suspensivo ou zona franca, por no máximo 5 anos |
+| Guarda dos registros (art. 32) | <mark>5 anos</mark> da emissão |
+| Verificação pelo importador (art. 47) | conclusão em até <mark>12 meses</mark> da abertura |
+
+> [!quote]- Texto literal: Regime de Origem Mercosul, arts. 4º e 27 (anexo do Decreto 12.058/2024, Planalto)
+> Artigo 4º Consideram-se originários do MERCOSUL os seguintes produtos, sempre que cumpram todos os demais requisitos aplicáveis no ROM:
+> a) os produtos totalmente elaborados ou obtidos no território de um ou mais Estados Partes, em conformidade com o Artigo 5º (...);
+> b) os produtos elaborados no território de um ou mais Estados Partes, exclusivamente a partir de materiais originários; ou
+> c) os produtos em cuja elaboração se utilizam materiais não originários dos Estados Partes, sempre que os referidos produtos tenham cumprido as condições estabelecidas no artigo 6º (...).
+>
+> Artigo 27 A prova de origem deve ser emitida no prazo de cento e oitenta (180) dias, contados a partir da data de emissão da fatura comercial.
+> A prova de origem tem um prazo de validade de doze (12) meses, contados a partir da data de sua emissão.
+
+> [!tip]- Lupa: passo a passo da origem
+> **A ideia em uma frase:** siga a escada e pare no primeiro degrau que servir.
+> **Passo a passo:** (1) Tudo do bloco? Originário. (2) Tem material de fora? Veja se só houve operação mínima: se sim, não é originário. (3) Cumpre o requisito do Apêndice II? Originário. (4) Falhou só a mudança de classificação? Teste os 10% do FOB.
+> **O erro clássico:** achar que montar ou embalar no Brasil dá origem, e aplicar os 50% do FOB da Lei 12.546, que é regra **não preferencial**.
+
+> [!info]- Ponte
+> - [[#Mercosul: território aduaneiro único — dupla cobrança da TEC, CCPTC, defesa comercial extrabloco e Código Aduaneiro do Mercosul]]: o CCPTC em detalhe.
+> - [[#ALADI: regras de origem preferenciais, estrutura institucional e Convênio de Pagamentos e Créditos Recíprocos (CCR)]]: a origem na ALADI.
+> - [[#Acordo sobre Regras de Origem da OMC: alcance, disciplinas e harmonização (arts. 1º a 9º)]]: a origem **não preferencial**.
+
 ### Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -1116,6 +1243,37 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > [!info]- Ponte
 > - [[#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]: o rito arbitral completo que o Estado aciona se a reclamação não for corrigida em 15 dias.
 > - [[#Mercosul: Parlamento do Mercosul (Parlasul), Foro Consultivo Econômico-Social (FCES) e Secretaria do Mercosul]]: petições de particulares ao Parlasul (contra órgãos do Mercosul) e guarda das listas de árbitros/especialistas pela SM.
+
+### Acordo Mercosul–União Europeia: dois instrumentos, aplicação provisória e regras de origem
+- [ ] status [dom:: 0] [peso:: 2]
+
+**A ideia em uma frase:** foram assinados **dois** textos em 17/01/2026, e só o <mark>comercial</mark> já se aplica, de forma <mark>provisória, desde 1º/05/2026</mark>.
+
+| | EMPA (Acordo de Parceria) | ITA (Acordo Provisório de Comércio) |
+| --- | --- | --- |
+| Conteúdo | três pilares: **político**, de **cooperação** e **comercial** | só o pilar comercial, replicado |
+| Situação | depende dos procedimentos internos, inclusive dos **parlamentos dos Estados-membros** da UE e dos Estados Partes | <mark>aplicação provisória</mark>; a vigência definitiva depende do **Parlamento Europeu** |
+
+- **Tarifas** (dados da Comissão Europeia): a UE elimina aos poucos o imposto sobre 92% das importações vindas do Mercosul; o Mercosul, sobre mais de 91% das vindas da UE. Há prazos longos (até 15 anos) para sensíveis e <mark>cotas</mark> em vez de tarifa zero plena para parte dos agrícolas, como a carne bovina.
+- **Salvaguarda bilateral:** a concessão pode ser revertida em caso de prejuízo grave ou ameaça.
+- **Não extingue a TEC:** a preferência vale entre os dois blocos; para terceiros, a tarifa externa continua.
+
+**Regras de origem** (capítulo 3 do ITA; manual do MDIC)
+- Mesma escada: totalmente obtido, só com materiais originários ou com insumo de fora que cumpra a **regra específica** do Anexo 3-B. <mark style="background:rgba(255,0,0,0.25)">Não há regra geral</mark>: cada produto tem a sua.
+- **Acumulação bilateral** (art. 3.3): insumo originário da UE conta como originário no Mercosul, e o inverso.
+- **Prova:** a principal é a <mark>declaração de origem</mark> feita pelo próprio exportador. Do lado do Mercosul, o certificado de origem também é aceito em período transitório de 3 anos, prorrogável por mais 2. A UE só emite declaração.
+- A origem declarada é <mark>"Mercosul"</mark>, nunca "Brasil".
+
+> [!tip]- Lupa: o que já vale e o que não vale
+> **A ideia em uma frase:** ITA aplica-se já; EMPA ainda espera ratificação.
+> **O erro clássico:** dizer que o acordo de parceria inteiro está em vigor, que o Mercosul passou a formar união aduaneira com a UE ou que tudo foi a tarifa zero no primeiro dia.
+
+> [!info] Fonte
+> Consultadas em 22/12/2026: [Siscomex, página do acordo](https://www.gov.br/siscomex/pt-br/acordos-comerciais/mercosul-uniao-europeia) e [manual de regras de origem do MDIC](https://www.gov.br/siscomex/pt-br/acordos-comerciais/arquivos/2026/acordo-mercosul-uniao-europeia/manual-de-regras-de-origem-defeso); [Comissão Europeia](https://trade.ec.europa.eu/access-to-markets/pt/news/aplicacao-do-acordo-comercial-provisorio-ue-mercosul-em-1-de-maio-de-2026). Não localizei o decreto presidencial de promulgação. Assunto em movimento: confira perto da prova.
+
+> [!info]- Ponte
+> - [[#Mercosul: formação histórica, Tratado de Assunção (ACE 18), membros, denúncia e acordos externos]]: a negociação em bloco e os outros acordos.
+> - [[#Integração regional e Cláusula de Habilitação: as exceções à nação mais favorecida (GATT, art. XXIV; Decisão de 1979)]]: a base no GATT para a preferência.
 
 ## Políticas de comércio exterior do Brasil e financiamento às exportações
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 0]

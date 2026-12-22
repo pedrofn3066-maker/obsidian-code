@@ -4101,6 +4101,17 @@ O CPC 16 disciplina os métodos de atribuição de custos a serem seguidos de fo
 
 ## - Operações com Receitas e Despesas Antecipadas
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
+
+**A ideia em uma frase:** dinheiro que se move antes do fato gerador **não é resultado**: pago antes, é <mark>ativo</mark>; recebido antes, é <mark>passivo</mark>.
+
+| | No pagamento ou recebimento | Quando o tempo passa ou o serviço é prestado |
+| --- | --- | --- |
+| **Despesa antecipada** (ex.: seguro) | D Despesa antecipada (ativo) / C Bancos | D Despesa / C Despesa antecipada |
+| **Receita antecipada** (ex.: adiantamento de cliente) | D Bancos / C Adiantamento de clientes (passivo) | D Adiantamento de clientes / C Receita |
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#Apuração do Resultado do Exercício (ARE) e Ajustes de Competência]]: a regra completa, com o cálculo *pro rata* do seguro.
+
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4706?indice=1&materia=)
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q2 (gab. B · oficial)

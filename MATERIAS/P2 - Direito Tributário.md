@@ -5862,6 +5862,72 @@ Os prazos são contados em <mark>dias úteis</mark>, excluindo o dia de início 
 > - [[P2 - Reforma Tributária#Processo administrativo tributário do IBS (LC 227/26)]] — comparação completa do regime específico do IBS (arts. 56 a 102), inclusive o prazo em dobro do art. 75, §2º, que o CTN geral não repete.
 > - [[P2 - Direito Tributário#Suspensão do Crédito tributário]] — o art. 208-C, I remete expressamente ao art. 151, III, do próprio CTN (impugnação suspende a exigibilidade).
 
+### Processo Administrativo Fiscal federal (Decreto 70.235/1972): do início da fiscalização à decisão definitiva
+- [ ] status [dom:: 0] [peso:: 3]
+
+**A ideia em uma frase:** é o processo pelo qual a RFB **exige** o crédito e o contribuinte se **defende**: auto de infração, impugnação à DRJ, recurso voluntário ao CARF e, em caso de divergência, recurso especial à CSRF.
+
+O texto abaixo é o vigente, já com a <mark>LC 227/2026</mark>. Artigo por artigo: [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]].
+
+**O caminho e os prazos**
+
+| Etapa | Regra | Prazo |
+| --- | --- | --- |
+| Início do procedimento (art. 7º) | primeiro ato de ofício escrito com ciência, apreensão ou começo do despacho aduaneiro; <mark>exclui a espontaneidade</mark> (§ 1º) | os dois primeiros valem <mark>90 dias</mark>, prorrogáveis (§ 2º) |
+| Exigência (art. 9º) | auto de infração ou notificação de lançamento, distintos para cada tributo ou penalidade | — |
+| Impugnação (arts. 14 e 15) | <mark>instaura a fase litigiosa</mark> | <mark>20 dias úteis</mark> da intimação |
+| Não pagou nem impugnou (art. 21) | **revelia** e cobrança amigável; depois, cobrança executiva | 30 dias |
+| 1ª instância (art. 25, I) | **DRJ**, órgão colegiado interno da RFB | — |
+| Recurso voluntário (art. 33) | ao **CARF**, com <mark>efeito suspensivo</mark> | <mark>20 dias úteis</mark> da ciência |
+| Recurso de ofício (art. 34) | a própria autoridade de 1ª instância recorre, na decisão, se exonerar valor acima do limite do Ministro ou afastar pena de perda de bens | — |
+| Recurso especial (art. 37, § 2º, II) | à **CSRF**, só por <mark>interpretação divergente</mark> | <mark>15 dias</mark>; na **CBS**, <mark>10 dias úteis</mark> (§ 5º) |
+
+**Contagem** (arts. 5º a 5º-B): dias <mark>corridos</mark>, salvo disposição em contrário; exclui o início e inclui o vencimento; curso suspenso de <mark>20/12 a 20/01</mark>; sem prazo expresso, <mark>10 dias úteis</mark>.
+
+**Impugnação** (arts. 16 e 17)
+- A **prova documental** vem com a impugnação, sob pena de preclusão, salvo força maior, fato ou direito superveniente, ou para contrapor fatos ou razões trazidos depois (art. 16, § 4º).
+- Matéria não contestada **expressamente** considera-se <mark>não impugnada</mark> (art. 17). Na impugnação parcial, a parte não contestada segue para cobrança em autos apartados (art. 21, § 1º).
+
+**Intimação** (art. 23)
+- Pessoal, postal ou eletrônica, <mark style="background:rgba(255,0,0,0.25)">sem ordem de preferência</mark> (§ 3º). O **edital** cabe quando **um** desses meios for improfícuo ou a inscrição estiver inapta (§ 1º).
+- Eletrônica: vale em 15 dias do registro da entrega ou na data da consulta, se anterior. Edital: 15 dias da publicação (§ 2º).
+
+**CARF** (art. 25)
+- Órgão **paritário**. No empate decide o <mark>voto de qualidade</mark> do presidente, representante da Fazenda (§ 9º).
+- Fazenda vence pelo voto de qualidade: <mark>multas excluídas</mark> e representação penal cancelada (§ 9º-A). Se o contribuinte se manifestar para pagar em 90 dias, saem também os **juros de mora** (art. 25-A).
+
+**Decisão definitiva** (arts. 42 a 45)
+- 1ª instância sem recurso voluntário no prazo, 2ª instância sem recurso cabível ou não interposto, e instância especial.
+- É definitiva desde logo a parte da decisão de 1ª instância que não foi objeto de recurso voluntário nem está sujeita a recurso de ofício.
+- Contrária ao contribuinte: 30 dias de cobrança amigável. Favorável: a autoridade o exonera **de ofício**.
+
+> [!quote]- Texto literal: Decreto 70.235/1972, arts. 5º, 5º-A, 5º-B, 14, 15, 17 e 33 (Planalto, redação da LC 227/2026)
+> Art. 5º Na contagem dos prazos previstos neste Decreto:
+> I - serão considerados os dias corridos, salvo se houver disposição em contrário; e
+> II - será excluído da contagem o dia do início e incluído o dia do vencimento.
+>
+> Art. 5º-A. Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive.
+>
+> Art. 5º-B. Se não houver prazo expressamente previsto neste Decreto, será de 10 (dez) dias úteis o prazo para a realização de ato a cargo do sujeito passivo ou da Fazenda Pública.
+>
+> Art. 14. A impugnação da exigência instaura a fase litigiosa do procedimento.
+>
+> Art. 15. A impugnação, formalizada por escrito e instruída com os documentos em que se fundamentar, será apresentada ao órgão preparador no prazo de 20 (vinte) dias úteis, contado da data em que for feita a intimação da exigência.
+>
+> Art. 17. Considerar-se-á não impugnada a matéria que não tenha sido expressamente contestada pelo impugnante.
+>
+> Art. 33. Da decisão caberá recurso voluntário, total ou parcial, com efeito suspensivo, dentro dos 20 (vinte) dias úteis seguintes à ciência da decisão.
+
+> [!tip]- Lupa: quais prazos são em dias úteis
+> **A ideia em uma frase:** a regra é dia corrido; dia útil só onde o Decreto escreve.
+> **Passo a passo:** (1) Impugnação e recurso voluntário: 20 dias **úteis**. (2) Recurso especial comum: 15 dias, sem "úteis", logo **corridos**. (3) Recurso especial da CBS e prazo sem previsão: 10 dias **úteis**. (4) Cobrança amigável: 30 dias, corridos.
+> **O erro clássico:** responder com os 30 dias antigos da impugnação e do recurso voluntário, ou com os 60 dias antigos do art. 7º, § 2º.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Processo Administrativo Fiscal (arts. 208-A a 208-J do CTN)]]: as normas gerais do CTN para todos os entes; aqui está o rito **federal**.
+> - [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]]: a prescrição só começa com a constituição **definitiva** do crédito.
+> - [[P1 - Direito Administrativo#Motivação, contraditório e ampla defesa]]: os princípios que o rito concretiza.
+
 ### Disposições Finais e Transitórias (arts. 209 a 218 do CTN)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 

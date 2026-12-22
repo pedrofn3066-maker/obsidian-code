@@ -81,7 +81,7 @@ Onde está cada item cujo título na nota não se parece com o texto do edital. 
 | Direito Prev | 5.6 | [[P2 - Direito Previdenciário#Segurados obrigatórios, filiação e inscrição]] |
 | Direito Prev | 5.8 | [[P2 - Direito Previdenciário#Dependentes do RGPS: as três classes, equiparados a filho, dependência econômica e prova (Lei 8.213/1991, art. 16)]] |
 | Direito Prev | 8 | [[P2 - Direito Previdenciário#Financiamento constitucional da Seguridade Social: proibições, contribuições residuais, imunidade EBAS, diferenciações, tempo mínimo e CBS (CF, art. 195)]] |
-| Direito Prev | 8.4 | [[P2 - Direito Tributário#Decadência e prescrição (arts. 173 e 174)]] |
+| Direito Prev | 8.4 | [[P2 - Direito Previdenciário#Prescrição e decadência das contribuições previdenciárias (Súmula Vinculante 8; CTN, arts. 150, § 4º, 173 e 174)]] |
 | Direito Prev | 8.5 | [[P2 - Direito Previdenciário#Salário de contribuição]] |
 | Direito Prev | 8.5.1 | [[P2 - Direito Previdenciário#Salário de contribuição: conceito, diferença para a remuneração e base de cada segurado (Lei 8.212/1991, art. 28, I a IV e § 10; RPS, art. 214, I a VI)]] |
 | Direito Prev | 10 | [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] |
@@ -92,7 +92,7 @@ Onde está cada item cujo título na nota não se parece com o texto do edital. 
 | Comércio | 2.1.2 | [[P2 - Comércio Internacional#Fundamentos do comércio internacional, Mercantilismo e Teoria das Vantagens Absolutas (Adam Smith)]] |
 | Comércio | 2.2 | [[P2 - Comércio Internacional#Integração comercial: zona de preferência, área de livre comércio, união aduaneira]] |
 | Comércio | 2.3.2 | [[P2 - Comércio Internacional#GATT e OMC]] |
-| Comércio | 2.3.7 | [[P2 - Legislação Aduaneira#Verificação de origem não preferencial: país de origem, transformação substancial, competência e multas (Lei 12.546/2011, arts. 28 a 45)]] |
+| Comércio | 2.3.7 | [[P2 - Comércio Internacional#Acordo sobre Regras de Origem da OMC: alcance, disciplinas e harmonização (arts. 1º a 9º)]] |
 | Comércio | 2.3.9 | [[P2 - Comércio Internacional#Subsídio: conceito, contribuição financeira e o que não conta (Decreto 10.839/2021, arts. 7º e 9º)]] |
 | Comércio | 2.3.10 | [[P2 - Comércio Internacional#Salvaguarda no GATT: surto de importações, evolução imprevista, prejuízo grave e investigação (GATT, art. XIX; Decreto 1.488/1995, arts. 1º, 3º, 6º e 7º)]] |
 | Comércio | 5.2 | [[P2 - Comércio Internacional#Termos comerciais internacionais (Incoterms)]] |
@@ -153,3 +153,48 @@ Onde está cada item cujo título na nota não se parece com o texto do edital. 
 | Administração Ger | 1.3.2.3 | [[P1 - Administração Geral#Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP]] |
 | Economia | 2.2 | [[P1 - Macro Economia#- Balanço de Pagamentos;]] |
 | Economia | 1.2 | [[P1 - Micro e Finanças Públicas#Oferta, demanda e elasticidades]] |
+| Legislação Trib | 4.1 | [[P2 - Legislação Tributária Federal#IPI: seletividade e não cumulatividade]] |
+| Legislação Trib | 4.3 | [[P2 - Legislação Tributária Federal#IPI: contribuintes e autonomia dos estabelecimentos (RIPI, arts. 24 e 609, IV)]] |
+| Legislação Trib | 4.5 | [[P2 - Legislação Tributária Federal#IPI: período de apuração, saldo credor e prazo de recolhimento (RIPI, arts. 183, 256, 259, 262, 268 e 269)]] |
+| Direito Trib | 19 | [[P2 - Direito Tributário#Processo Administrativo Fiscal federal (Decreto 70.235/1972): do início da fiscalização à decisão definitiva]] |
+| Direito Prev | 2.1 | [[P2 - Direito Previdenciário#Origem e evolução legislativa da seguridade social no Brasil]] |
+| Comércio | 1.5 | [[P2 - Comércio Internacional#Evolução do sistema monetário internacional: padrão-ouro, Bretton Woods, fim da conversibilidade e taxas flutuantes]] |
+| Comércio | 2.2.3.6 | [[P2 - Comércio Internacional#Mercosul: Regime de Origem (Decreto 12.058/2024; Decisão CMC 05/2023)]] |
+| Comércio | 2.2.4 | [[P2 - Comércio Internacional#Acordo Mercosul–União Europeia: dois instrumentos, aplicação provisória e regras de origem]] |
+| Comércio | 2.3.12 | [[P2 - Comércio Internacional#Desafios institucionais da OMC: Órgão de Apelação parado, MPIA e reforma]] |
+| Língua Port | 3 | [[P1 - Língua Portuguesa#Coesão, coerência]] |
+| Raciocínio | 1 | [[P1 - Raciocínio Lógico#- Lógica de Proposição e Lógica de Argumentação.]] |
+| Raciocínio | 1.2 | [[P1 - Raciocínio Lógico#- Teoria dos Conjuntos;]] |
+| Raciocínio | 1.2.1 | [[P1 - Raciocínio Lógico#- Teoria dos Conjuntos;]] |
+| Raciocínio | 1.4 | [[P1 - Raciocínio Lógico#- Proporcionalidade.]] |
+| Raciocínio | 1.5 | [[P1 - Raciocínio Lógico#Unidades de Medida]] |
+| Raciocínio | 1.5.2 | [[P1 - Raciocínio Lógico#Unidades de Medida]] |
+| Raciocínio | 1.5.3 | [[P1 - Raciocínio Lógico#Unidades de Medida]] |
+| Raciocínio | 1.13 | [[P1 - Raciocínio Lógico#- Problemas diversos de lógica;]] |
+| Raciocínio | 2.3.3 | [[P1 - Estatística#Intervalo de confiança: da amostra para a população]] |
+| Direito Adm | 1 | [[P1 - Direito Administrativo#Princípios: noções gerais, expressos e implícitos]] |
+| Direito Adm | 2.4 | [[P1 - Direito Administrativo#Poder de polícia: conceito, competência e polícia administrativa × judiciária]] |
+| Direito Adm | 11 | [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]] |
+| Economia | 1 | [[P1 - Micro e Finanças Públicas#- Conceitos básicos: Economia, escassez, escolha e custo de oportunidade;]] |
+| Administração Ger | 2 | [[P1 - Administração e Governança Pública#Estado, Governo e Administração Pública; modelos de Estado]] |
+| Administração Ger | 2.1 | [[P1 - Administração e Governança Pública#Estado, Governo e Administração Pública; modelos de Estado]] |
+| Administração Ger | 2.1.1 | [[P1 - Administração e Governança Pública#2. REFORMAS NO BRASIL]] |
+| Administração Ger | 2.1.1.2 | [[P1 - Administração e Governança Pública#Burocracia: princípios, controle a priori e disfunções]] |
+| Administração Ger | 2.1.1.3 | [[P1 - Administração e Governança Pública#Paradigma pós-burocrático e administração gerencial]] |
+| Administração Ger | 2.1.2 | [[P1 - Administração e Governança Pública#Governança: conceito e aspectos]] |
+| Administração Ger | 2.1.2.1 | [[P1 - Administração e Governança Pública#Governabilidade × governança]] |
+| Administração Ger | 2.2 | [[P1 - Administração e Governança Pública#Do governo eletrônico ao digital: EGD, E-Digital e decretos]] |
+| Administração Ger | 2.2.1 | [[P1 - Administração e Governança Pública#Lei 14.129/2021: princípios do Governo Digital]] |
+| Administração Ger | 2.2.3 | [[P1 - Administração e Governança Pública#Lei 14.129/2021: princípios do Governo Digital]] |
+| Administração Ger | 2.2.3.1 | [[P1 - Administração e Governança Pública#Lei 14.129/2021: princípios do Governo Digital]] |
+| Administração Ger | 2.2.3.2 | [[P1 - Administração e Governança Pública#Lei 14.129/2021: princípios do Governo Digital]] |
+| Administração Ger | 2.2.4 | [[P1 - Administração e Governança Pública#Inovação, Hélice Tríplice e Manual de Oslo]] |
+| Administração Ger | 2.2.4.1 | [[P1 - Administração Geral#Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP]] |
+| Fluência | 1 | [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] |
+| Fluência | 7 | [[P2 - Fluência de Dados BD#- Sublinguagens SQL (DDL, DML, DQL, DCL e DTL)]] |
+| Fluência | 7.1 | [[P2 - Fluência de Dados BD#- Consultas e Comandos em SQL]] |
+| Fluência | 7.3 | [[P2 - Fluência de Dados BD#Fundamentos: atribuição, operadores e variáveis]] |
+| Fluência | 8 | [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] |
+| Fluência | 8.4 | [[P2 - Fluência de Dados BD#Principais SGBDs: Oracle, PostgreSQL, MongoDB e Cassandra]] |
+| Fluência | 10 | [[P2 - Fluência de Dados BD#- Cloud Computing (Computação em Nuvem)]] |
+| Fluência | 17.1 | [[P2 - Tecnologia da Informação#Criptografia: algoritmos, garantias e sentido das chaves]] |
