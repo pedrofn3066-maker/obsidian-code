@@ -1,10 +1,10 @@
 {
  "gerado": "2026-12-22",
  "cota": {
-  "falta": 196,
+  "falta": 198,
   "cota": 27,
   "prazo": "2027-02-12",
-  "ritmo": 43,
+  "ritmo": 42,
   "atrasadas": [
    "Legislação Tributária",
    "Direito Tributário",
@@ -13,11 +13,6 @@
   ]
  },
  "sem_teste": [
-  [
-   "P1 - Administração Geral",
-   "abordagens para administrar conflitos",
-   3
-  ],
   [
    "P1 - Administração Geral",
    "canais de atendimento",
@@ -30,18 +25,28 @@
   ],
   [
    "P1 - Administração Geral",
-   "controle por nivel: estrategico, tatico e operacional",
-   2
+   "comunicacao",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "conceito de processo e gestao por processos",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "conceito, componentes e sistemas da estrutura",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "controle e avaliacao",
+   1
   ],
   [
    "P1 - Administração Geral",
    "direcao",
-   1
-  ],
-  [
-   "P1 - Administração Geral",
-   "equilibrio organizacional",
-   1
+   2
   ],
   [
    "P1 - Administração Geral",
@@ -55,18 +60,38 @@
   ],
   [
    "P1 - Administração Geral",
+   "gestao de desempenho",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
    "gestao de pessoas",
-   4
+   3
+  ],
+  [
+   "P1 - Administração Geral",
+   "gestao de processos",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "mapeamento e modelagem; fluxogramas",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "melhoria continua: lean, tqm, pdca, seis sigma e mamp",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "okr (objectives and key results)",
+   1
   ],
   [
    "P1 - Administração Geral",
    "processo organizacional e funcao administrativa",
    4
-  ],
-  [
-   "P1 - Administração Geral",
-   "resumo processo organizacional e funcao administrativa",
-   3
   ],
   [
    "P1 - Administração Geral",
@@ -76,7 +101,17 @@
   [
    "P1 - Administração Geral",
    "teoria comportamental (behaviorista)",
-   2
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "teoria da burocracia (weber)",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "teoria da contingencia",
+   1
   ],
   [
    "P1 - Administração Geral",
@@ -85,8 +120,18 @@
   ],
   [
    "P1 - Administração Geral",
-   "vantagens, etapas e niveis do planejamento",
+   "teoria dos sistemas",
    1
+  ],
+  [
+   "P1 - Administração Geral",
+   "teorias administrativas",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "vantagens, etapas e niveis do planejamento",
+   4
   ],
   [
    "P1 - Administração e Governança Pública",
@@ -110,17 +155,7 @@
   ],
   [
    "P1 - Administração e Governança Pública",
-   "mudancas institucionais e da administracao gerencial: conselhos, organizacoes sociais, oscips, agencia reguladora, agencia executiva, consorcios publicos",
-   8
-  ],
-  [
-   "P1 - Administração e Governança Pública",
    "objetivos da gpr e valor publico",
-   1
-  ],
-  [
-   "P1 - Administração e Governança Pública",
-   "planejamento estrategico e indicadores de desempenho",
    1
   ],
   [
@@ -405,6 +440,11 @@
   ],
   [
    "P1 - Macro Economia",
+   "is/lm bp",
+   1
+  ],
+  [
+   "P1 - Macro Economia",
    "mecanismos de transmissao da politica monetaria",
    1
   ],
@@ -426,11 +466,6 @@
   [
    "P1 - Micro e Finanças Públicas",
    "efeitos economicos da tributacao sobre o consumo",
-   1
-  ],
-  [
-   "P1 - Micro e Finanças Públicas",
-   "setor externo e cambio",
    1
   ],
   [
@@ -475,18 +510,13 @@
   ],
   [
    "P2 - Comércio Internacional",
-   "aladi: regras de origem preferenciais, estrutura institucional e convenio de pagamentos e creditos reciprocos (ccr)",
-   1
-  ],
-  [
-   "P2 - Comércio Internacional",
    "convencao de quioto revisada e marco safe (oma)",
    3
   ],
   [
    "P2 - Comércio Internacional",
    "efeitos economicos e politicos da integracao regional: dinamicos, estaticos (criacao × desvio de comercio) e regionalismo aberto",
-   2
+   1
   ],
   [
    "P2 - Comércio Internacional",
@@ -511,17 +541,12 @@
   [
    "P2 - Comércio Internacional",
    "mercosul: tarifa externa comum (tec) e suas excecoes (letec, desabastecimento, ex-tarifarios, desequilibrios, automotivo, omc e perfuracoes)",
-   2
+   1
   ],
   [
    "P2 - Comércio Internacional",
    "politicas de comercio exterior do brasil e financiamento as exportacoes",
    4
-  ],
-  [
-   "P2 - Comércio Internacional",
-   "restricoes quantitativas: a proibicao do art. xi e as excecoes, inclusive balanco de pagamentos (gatt, arts. xi e xii)",
-   1
   ],
   [
    "P2 - Comércio Internacional",
@@ -531,7 +556,7 @@
   [
    "P2 - Comércio Internacional",
    "tipos de carga no transporte nacional e internacional (e ponte com incoterms)",
-   2
+   1
   ],
   [
    "P2 - Contabilidade Avançada e de Custos",
@@ -565,28 +590,23 @@
   ],
   [
    "P2 - Direito Previdenciário",
-   "contribuicao previdenciaria dos segurados: tabela progressiva, contribuinte individual (11% × 20% × 5%), facultativo, segurado especial e clausula de arrependimento (lei 8.212/1991, arts. 20, 21 e 25; ec 103/2019)",
-   1
-  ],
-  [
-   "P2 - Direito Previdenciário",
    "contribuicoes sociais nao previdenciarias (cofins, csll, pis/pasep, importacao e prognosticos) e receitas de outras fontes (lei 8.212/1991, art. 27; cf, art. 243, paragrafo unico)",
    3
   ],
   [
    "P2 - Direito Previdenciário",
    "crimes contra a seguridade social",
-   2
+   1
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "dependentes do rgps: as tres classes, equiparados a filho, dependencia economica e prova (lei 8.213/1991, art. 16)",
+   1
   ],
   [
    "P2 - Direito Previdenciário",
    "financiamento constitucional da seguridade social: proibicoes, contribuicoes residuais, imunidade ebas, diferenciacoes, tempo minimo e cbs (cf, art. 195)",
-   1
-  ],
-  [
-   "P2 - Direito Previdenciário",
-   "inscricao no rgps: quem inscreve cada segurado, cnis, inscricao post mortem e dependente (rps, arts. 18, 19 e 22; lei 8.213/1991, art. 17)",
-   1
+   3
   ],
   [
    "P2 - Direito Previdenciário",
@@ -606,7 +626,7 @@
   [
    "P2 - Direito Previdenciário",
    "periodo de carencia: prazos, isencoes, contagem e perda da qualidade (lei 8.213/1991, arts. 24 a 27-a)",
-   2
+   1
   ],
   [
    "P2 - Direito Previdenciário",
@@ -631,7 +651,7 @@
   [
    "P2 - Direito Previdenciário",
    "salario de contribuicao: conceito, diferenca para a remuneracao e base de cada segurado (lei 8.212/1991, art. 28, i a iv e § 10; rps, art. 214, i a vi)",
-   1
+   2
   ],
   [
    "P2 - Direito Previdenciário",
@@ -731,11 +751,6 @@
   [
    "P2 - Estatística Aplicada",
    "estimacao e intervalos de confianca",
-   1
-  ],
-  [
-   "P2 - Estatística Aplicada",
-   "testes de hipoteses",
    1
   ],
   [
@@ -851,7 +866,7 @@
   [
    "P2 - Legislação Aduaneira",
    "atividades relacionadas ao despacho, representacao e despachante aduaneiro (ra, arts. 808 a 810)",
-   4
+   1
   ],
   [
    "P2 - Legislação Aduaneira",
@@ -860,13 +875,28 @@
   ],
   [
    "P2 - Legislação Aduaneira",
-   "cbs e ibs na importacao de bens materiais (lc 214/2025, arts. 63 e 65 a 78)",
+   "casos especiais i: entorpecentes, fumo, marcas, direito autoral e simulacros de armas (ra, arts. 597 a 611 e 637)",
    1
   ],
   [
    "P2 - Legislação Aduaneira",
+   "cbs e ibs na importacao de bens materiais (lc 214/2025, arts. 63 e 65 a 78)",
+   6
+  ],
+  [
+   "P2 - Legislação Aduaneira",
    "cide-combustiveis na importacao (cf, art. 177, § 4o; ra, arts. 299 a 304)",
-   4
+   5
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "consulta: legitimados, forma, objeto e efeitos (decreto 70.235, arts. 46 a 51; ra, art. 790, §§ 2o e 3o; lei 9.430, arts. 49 e 50)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "contencioso aduaneiro",
+   1
   ],
   [
    "P2 - Legislação Aduaneira",
@@ -890,18 +920,23 @@
   ],
   [
    "P2 - Legislação Aduaneira",
-   "exigencia do credito no processo aduaneiro: remessa ao paf (ra, arts. 768 e 769)",
-   6
+   "direitos antidumping e compensatorios: conceito, natureza e quem faz o que (ra, arts. 784 e 785; lei 9.019/1995, arts. 1o e 4o a 6o)",
+   1
   ],
   [
    "P2 - Legislação Aduaneira",
    "exportacao temporaria para aperfeicoamento passivo (ra, arts. 449 a 457)",
-   3
+   2
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "exportacao temporaria: conceito, bens e concessao (ra, arts. 431 a 441)",
+   1
   ],
   [
    "P2 - Legislação Aduaneira",
    "ibs e cbs na zpe (lc 214/2025, arts. 99 a 104)",
-   4
+   2
   ],
   [
    "P2 - Legislação Aduaneira",
@@ -911,7 +946,7 @@
   [
    "P2 - Legislação Aduaneira",
    "imposto seletivo na importacao (lc 214/2025, arts. 409, 412, 424, 434 e 435)",
-   2
+   5
   ],
   [
    "P2 - Legislação Aduaneira",
@@ -931,11 +966,21 @@
   [
    "P2 - Legislação Aduaneira",
    "ipi na importacao: isencoes, imunidade e suspensao (ra, arts. 243 a 247)",
-   4
+   3
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "loja franca: conceito, habilitacao e tributacao (ra, arts. 476 a 479)",
+   1
   ],
   [
    "P2 - Legislação Aduaneira",
    "mercadorias presumidas identicas (ra, art. 667)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "multa do transportador e retencao do veiculo (lei 10.833/2003, art. 75; ra, arts. 731 e 781)",
    1
   ],
   [
@@ -950,7 +995,22 @@
   ],
   [
    "P2 - Legislação Aduaneira",
+   "processo das sancoes administrativas aos intervenientes (ra, arts. 782 e 783; lei 10.833/2003, art. 76, §§ 8o a 13)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "processo de perdimento de mercadoria e de veiculo: auto de infracao, intimacao, revelia e duas instancias (dl 1.455, arts. 27 a 27-f; ra, arts. 774 a 776)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
    "relevacao da pena de perdimento (ra, arts. 698, 712 e 736 a 739)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "repetro (ra, arts. 458 a 461-a)",
    1
   ],
   [
@@ -961,6 +1021,11 @@
   [
    "P2 - Legislação Aduaneira",
    "revisao aduaneira (ra, art. 638)",
+   2
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "salvaguardas: conceito, provisoria × definitiva, forma, prazo e natureza (ra, arts. 770 a 773; decreto 1.488/1995, arts. 1o, 4o e 9o)",
    1
   ],
   [
@@ -981,12 +1046,7 @@
   [
    "P2 - Legislação Aduaneira",
    "verificacao de origem nao preferencial: pais de origem, transformacao substancial, competencia e multas (lei 12.546/2011, arts. 28 a 45)",
-   1
-  ],
-  [
-   "P2 - Legislação Aduaneira",
-   "zfm: exportacao, saida temporaria, remessas postais e entreposto internacional (ra, arts. 515, 517 a 523; dl 288, art. 39)",
-   1
+   2
   ],
   [
    "P2 - Legislação Aduaneira",
@@ -996,11 +1056,6 @@
   [
    "P2 - Legislação Aduaneira",
    "zpe: conceito, criacao, czpe e funcionamento (lei 11.508/2007, arts. 1o a 5o, 8o, 9o e 12)",
-   1
-  ],
-  [
-   "P2 - Legislação Aduaneira",
-   "zpe: suspensoes, venda no mercado interno e perdimento (lei 11.508/2007, arts. 6o-a a 6o-f, 18-b e 23)",
    1
   ],
   [
@@ -1020,11 +1075,6 @@
   ],
   [
    "P2 - Legislação Tributária Federal",
-   "cide-combustiveis: repasse trimestral, cronograma do tcu, programa de trabalho e frota rodante (lei 10.336, arts. 1o-a e 1o-b)",
-   1
-  ],
-  [
-   "P2 - Legislação Tributária Federal",
    "csll: ajustes legais do resultado, eventos societarios e disciplina da lei 9.430 (lei 7.689/1988, arts. 2o, § 1o, e 5o, § 2o; lei 9.430/1996, arts. 28 a 30)",
    1
   ],
@@ -1036,17 +1086,12 @@
   [
    "P2 - Legislação Tributária Federal",
    "csll: base constitucional, principios, contribuintes e imunidades (cf, art. 195, i, c, §§ 6o e 7o; lei 7.689/1988, arts. 1o, 4o e 6o)",
-   2
+   3
   ],
   [
    "P2 - Legislação Tributária Federal",
    "csll: base de calculo - lucro real, base negativa, presumido e arbitrado (lei 7.689/1988, art. 2o; lei 9.065/1995, arts. 15 e 16; lei 9.249/1995, art. 20; lc 224/2025; lc 239/2026)",
-   1
-  ],
-  [
-   "P2 - Legislação Tributária Federal",
-   "iof-cambio: fato gerador na liquidacao, contribuinte, responsavel, base e cobranca (riof, arts. 11 a 14 e 17)",
-   1
+   2
   ],
   [
    "P2 - Legislação Tributária Federal",
@@ -1061,7 +1106,7 @@
   [
    "P2 - Legislação Tributária Federal",
    "irpf: base de calculo anual, pensao, dependentes e contribuicoes previdenciarias (lei 9.250/1995, arts. 8o e 35; rir/2018, arts. 66, 71, 75 e 76)",
-   1
+   2
   ],
   [
    "P2 - Legislação Tributária Federal",
@@ -1071,16 +1116,21 @@
   [
    "P2 - Legislação Tributária Federal",
    "irpf: tabelas progressivas de 2026, retencao por antecipacao e deducoes da base mensal (lei 9.250/1995, art. 4o; rir/2018, art. 67)",
-   1
+   2
   ],
   [
    "P2 - Legislação Tributária Federal",
    "irpf: tributacao definitiva - ganhos de capital e ganhos liquidos (rir/2018, art. 153)",
-   5
+   1
   ],
   [
    "P2 - Legislação Tributária Federal",
    "irpf: tributacao exclusiva na fonte - 13o, plr, aplicacoes, premios, jcp e nao residentes (lei 9.250/1995, art. 3o-a, § 3o; in srf 208/2002, arts. 35 e 36)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: contribuintes, pessoas juridicas e equiparadas (rir/2018, arts. 158 a 167)",
    1
   ],
   [
@@ -1105,13 +1155,8 @@
   ],
   [
    "P2 - Legislação Tributária Federal",
-   "irpj: ganhos e perdas de capital e venda a longo prazo (rir/2018, arts. 501 a 503)",
-   1
-  ],
-  [
-   "P2 - Legislação Tributária Federal",
    "irpj: investimentos avaliados pelo mep - desdobramento do custo, ajustes e baixa (rir/2018, arts. 420 a 426 e 507 a 509)",
-   2
+   1
   ],
   [
    "P2 - Legislação Tributária Federal",
@@ -1136,17 +1181,12 @@
   [
    "P2 - Legislação Tributária Federal",
    "irpj: lucros no exterior - regra geral, filiais e sucursais (rir/2018, art. 446; lei 9.532/1997, art. 1o)",
-   1
+   2
   ],
   [
    "P2 - Legislação Tributária Federal",
    "irpj: precos de transferencia - documentacao e multas (lei 14.596/2023, arts. 34 e 35)",
    1
-  ],
-  [
-   "P2 - Legislação Tributária Federal",
-   "irpj: provisoes, perdas no recebimento de creditos, tributos e multas (rir/2018, arts. 339 a 352)",
-   2
   ],
   [
    "P2 - Legislação Tributária Federal",
@@ -1175,13 +1215,28 @@
   ],
   [
    "P2 - Legislação Tributária Federal",
-   "pis e cofins: creditos no regime nao cumulativo - regras gerais, vedacoes, icms pos-lei 14.592/2023 e manutencao (lei 10.833, arts. 3o, §§ 1o a 3o e 10, e 13; lei 11.033, art. 17)",
+   "pis e cofins: apuracao mensal, prazo de recolhimento (25o dia) e deducao de retencoes (lei 10.833, art. 11; in rfb 2.121/2022, arts. 113, 114 e 120)",
    2
   ],
   [
    "P2 - Legislação Tributária Federal",
+   "pis e cofins: base constitucional, destino (art. 239), regimes, aliquotas e extincao pela cbs (cf, arts. 195 e 239; adct, art. 126)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "pis e cofins: creditos no regime nao cumulativo - regras gerais, vedacoes, icms pos-lei 14.592/2023 e manutencao (lei 10.833, arts. 3o, §§ 1o a 3o e 10, e 13; lei 11.033, art. 17)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "pis e cofins: fato gerador, base de calculo (faturamento × total das receitas) e tema 69 do stf (lei 10.833, art. 1o; dl 1.598, art. 12)",
+   4
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
    "pis e cofins: sujeicao ao regime cumulativo × nao cumulativo, excecoes por sujeito e por receita e regime de caixa (lei 10.833, art. 10; in rfb 2.121/2022, arts. 122 a 126 e 145 a 147)",
-   2
+   4
   ],
   [
    "P2 - Reforma Tributária",
@@ -1190,23 +1245,13 @@
   ],
   [
    "P2 - Reforma Tributária",
-   "aperfeicoamento: drawback, recof e exportacao temporaria (arts. 90 a 92)",
-   2
-  ],
-  [
-   "P2 - Reforma Tributária",
    "bens e servicos de uso ou consumo pessoal (art. 57)",
    1
   ],
   [
    "P2 - Reforma Tributária",
-   "bloco 7 . lc 214: regimes aduaneiros especiais, zpe e regime dos bens de capital",
-   1
-  ],
-  [
-   "P2 - Reforma Tributária",
    "imposto seletivo: apuracao e pagamento (arts. 430 a 433)",
-   2
+   1
   ],
   [
    "P2 - Reforma Tributária",
@@ -1221,11 +1266,6 @@
   [
    "P2 - Reforma Tributária",
    "permanencia temporaria e utilizacao economica (arts. 88 e 89)",
-   1
-  ],
-  [
-   "P2 - Reforma Tributária",
-   "transito, deposito e loja franca (arts. 84 a 87)",
    1
   ],
   [
@@ -1645,26 +1685,26 @@
   },
   {
    "data": "2026-12-22",
-   "estudado": 0.9793,
-   "testado": 0.6115,
-   "dominio": 0.1572,
+   "estudado": 0.9841,
+   "testado": 0.6151,
+   "dominio": 0.1581,
    "tempo": 0.1604,
    "sem_teste": {
     "Língua Portuguesa": 8,
     "Língua Inglesa": 1,
-    "Raciocínio Lógico-Matemático e Estatística": 18,
+    "Raciocínio Lógico-Matemático e Estatística": 17,
     "Direito Constitucional": 9,
     "Direito Administrativo": 32,
     "Economia e Finanças Públicas": 2,
-    "Administração Geral e Pública": 7,
+    "Administração Geral e Pública": 17,
     "Fluência em Dados": 7,
     "Contabilidade Geral e Avançada": 5,
     "Auditoria": 4,
     "Direito Tributário": 15,
     "Direito Previdenciário": 27,
-    "Legislação Tributária": 59,
-    "Comércio Internacional": 26,
-    "Legislação Aduaneira": 60
+    "Legislação Tributária": 63,
+    "Comércio Internacional": 23,
+    "Legislação Aduaneira": 61
    }
   }
  ]
