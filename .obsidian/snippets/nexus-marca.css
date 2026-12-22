@@ -10,10 +10,12 @@
    laranja mais vivo na aba, na nota aberta, no cursor e no número de alerta.
 
    v6 (21/12, noite): cada cor com uma função. Off-white em dois tons
-   (moldura única em cima e dos lados; a nota mais clara), preto no texto e
+   (laterais em areia; a nota mais clara), faixa de cima em dourado suave, preto no texto e
    no bloco dos dias, roxo só em ação e progresso, dourado na estrutura
    (aba ativa, linha da tabela, grifo), laranja só em atenção. Sai a faixa
    lavanda. Prévia: Detalhes/Tema do cofre/.
+
+   v8: tudo um degrau mais escuro (o Pedro achou a v7 clara demais, doía a vista).
 
    Como funciona: o tema AnuPpuccin tira as cores de poucos tokens --ctp-*
    (triplas RGB); o painel do 00 INÍCIO usa --rfb-* e --nx-* do painel.css.
@@ -42,22 +44,22 @@ body {
 
 /* ---------- Modo claro ---------- */
 body.theme-light.theme-light.theme-light {
-  --ctp-base: 248, 247, 242 !important;      /* #F8F7F2  fundo da nota */
-  --ctp-mantle: 236, 234, 226 !important;    /* #ECEAE2  barras laterais */
-  --ctp-crust: 228, 225, 216 !important;
-  --ctp-surface0: 222, 218, 207 !important;  /* #DEDACF  bordas */
-  --ctp-surface1: 233, 230, 222 !important;
-  --ctp-surface2: 214, 209, 198 !important;
+  --ctp-base: 238, 234, 223 !important;
+  --ctp-mantle: 226, 221, 207 !important;
+  --ctp-crust: 216, 210, 194 !important;
+  --ctp-surface0: 207, 200, 182 !important;
+  --ctp-surface1: 220, 214, 199 !important;
+  --ctp-surface2: 198, 191, 173 !important;
   --ctp-overlay0: 186, 183, 175 !important;
   --ctp-overlay1: 142, 144, 153 !important;
-  --ctp-overlay2: 92, 96, 114 !important;
-  --ctp-text: 16, 22, 41 !important;         /* #101629 */
-  --ctp-subtext0: 92, 96, 114 !important;    /* #5C6072 */
+  --ctp-overlay2: 80, 84, 101 !important;
+  --ctp-text: 27, 33, 54 !important;
+  --ctp-subtext0: 80, 84, 101 !important;
   --ctp-subtext1: 58, 63, 85 !important;
   --ctp-accent: 111, 59, 208 !important;     /* #6F3BD0 */
 
-  /* moldura (faixa de cima) no mesmo tom das laterais */
-  --anp-colorful-frame-color: 236, 234, 226 !important;
+  /* faixa de cima em dourado suave */
+  --anp-colorful-frame-color: 217, 194, 138 !important;
   --colorful-icon-color: #101629 !important;
   --colorful-icon-color-alt: #5C6072 !important;
 
@@ -71,34 +73,34 @@ body.theme-light.theme-light.theme-light {
 
   /* negrito e tabelas (foco-energia.css) */
   --fe-bold: var(--nxm-noite);
-  --fe-t-border: #DEDACF;
+  --fe-t-border: #CFC8B6;
   --fe-t-head-bg: transparent;
-  --fe-t-head-text: #5C6072;
+  --fe-t-head-text: #505465;
   --fe-t-head-line: #C9A44C;
-  --fe-t-sep: #DEDACF;
+  --fe-t-sep: #CFC8B6;
   --fe-t-text: #1E2438;
   --fe-t-first-bg: transparent;
   --fe-t-first-text: #101629;
   --fe-t-first-line: #E3D9F8;
   --fe-t-row: transparent;
   --fe-t-row-alt: transparent;
-  --fe-t-hover: #F2EFE5;
+  --fe-t-hover: #E6E1D2;
 
   /* painel do 00 INÍCIO (painel.css) */
-  --nx-card: #FFFEFB;
-  --nx-borda: #DEDACF;
+  --nx-card: #F5F2E9;
+  --nx-borda: #D3CCBB;
   --nx-forte: #101629;
   --nx-cheio: #6F3BD0;
-  --nx-vazio: #E2DED2;
+  --nx-vazio: #D8D2C1;
   --rfb-acento: #6F3BD0;
   --rfb-acento-suave: #EFE9FC;
   --rfb-alerta: #E5683A;
   --rfb-ambar: #C9A44C;
-  --rfb-trilho: #E2DED2;
-  --rfb-texto2: #5C6072;
+  --rfb-trilho: #D8D2C1;
+  --rfb-texto2: #505465;
 
-  --nxm-grifo: #F3E6BF;
-  --nxm-grifo-alerta: #FADFD2;
+  --nxm-grifo: #EBD699;
+  --nxm-grifo-alerta: #F2CDBB;
   --nxm-estrutura: var(--nxm-ouro);
   --nxm-estrutura-texto: var(--nxm-ouro-texto);
   --nxm-ponto: var(--nxm-laranja);
@@ -221,20 +223,22 @@ body .rfb a.kpi:hover { border-color: var(--nxm-acao) !important; color: var(--n
 body .rfb-fases .seg.atual span { color: var(--nxm-acao-forte); }
 body .rfb .dias span.hoje { outline-color: var(--nxm-estrutura); }
 
-/* ---------- Moldura única (v6) ----------
-   Faixa de cima e laterais no mesmo tom; a nota é a folha clara. */
+/* ---------- Faixa de cima em dourado suave (v7) ----------
+   Atravessa a janela toda; laterais em areia e a nota como folha clara. */
 body.theme-light {
-  --nxm-faixa: #ECEAE2;
-  --nxm-faixa-texto: #5C6072;
+  --nxm-faixa: #D9C28A;        /* dourado suave */
+  --nxm-faixa-texto: #4A3A10;
+  --nxm-faixa-borda: #C4AB6C;
 }
 body.theme-light .workspace-tab-header-container,
 body.theme-light .titlebar {
   --tab-container-background: var(--nxm-faixa);
   --titlebar-background: var(--nxm-faixa);
   background-color: var(--nxm-faixa) !important;
-  border-bottom: 1px solid #DEDACF !important;
+  border-bottom: 1px solid var(--nxm-faixa-borda) !important;
 }
-body.theme-light :is(.mod-left-split, .mod-right-split) .workspace-tab-header-container { border-bottom-color: transparent !important; }
+/* sobre o dourado, o traço da aba ativa é roxo */
+body.theme-light .mod-root .workspace-tab-header.is-active { box-shadow: inset 0 3px 0 var(--nxm-roxo) !important; }
 body.theme-light .workspace-tab-header-container .clickable-icon,
 body.theme-light .workspace-tab-header-container .workspace-tab-header:not(.is-active) .workspace-tab-header-inner-title,
 body.theme-light .workspace-tab-header-container .workspace-tab-header:not(.is-active) .workspace-tab-header-inner-icon,
@@ -266,6 +270,8 @@ body:is(.theme-light, .theme-dark) :is(.markdown-rendered, .markdown-source-view
 /* notas de matéria e leitura do dia: texto à esquerda e no topo, 1ª coluna em serifa.
    Painéis com números seguem centralizados; alinhamento escrito no Markdown é respeitado. */
 body :is(.estudo, .leitura) :is(th, td):not([align]) { text-align: left !important; }
+body .markdown-source-view.mod-cm6:is(.estudo, .leitura) .cm-table-widget :is(th, td):not([align]):not([style*="text-align"]) { text-align: left !important; }
+body .markdown-source-view.mod-cm6:is(.estudo, .leitura) .cm-table-widget td { vertical-align: top !important; }
 body :is(.estudo, .leitura) td { vertical-align: top !important; }
 body :is(.estudo, .leitura) :is(th, td):first-child { padding-left: 2px !important; }
 body :is(.estudo, .leitura) td:first-child { font-family: var(--nxm-serifa); font-size: 1.05em; line-height: 1.4 !important; }
@@ -342,3 +348,10 @@ body.theme-light .workspace-tab-header-container .sidebar-toggle-button { backgr
 /* apoios (Ponte, Lupa…) dentro da leitura: só o traço lateral, como nas notas de matéria */
 body .leitura .markdown-embed .callout:not([data-callout="trecho"]):not([data-callout="semolhar"]) { background: transparent !important; border: 0 !important; border-left: 2px solid rgba(var(--callout-color), 0.5) !important; border-radius: 0 !important; box-shadow: none !important; }
 body .leitura .markdown-embed .callout:not([data-callout="trecho"]):not([data-callout="semolhar"]) > .callout-title { background: transparent !important; }
+
+/* o contador com olho repete a classe .v por dentro e dobrava de tamanho */
+body .rfb .nx-sens .v { font-size: 1em !important; margin: 0 !important; line-height: inherit; }
+/* linhas da tabela na areia da marca (o tema punha um azul no <tr>) e 1ª coluna sem peso preto */
+body:is(.theme-light, .theme-dark) :is(.markdown-rendered, .markdown-source-view.mod-cm6 .cm-table-widget) :is(table, thead, tbody, tr) { border-color: var(--fe-t-sep) !important; outline: 0 !important; }
+body:is(.theme-light, .theme-dark) :is(.markdown-rendered, .markdown-source-view.mod-cm6 .cm-table-widget) td { border-bottom: 1px solid var(--fe-t-sep) !important; border-top: 0 !important; }
+body :is(.estudo, .leitura) td:first-child :is(strong, b) { font-weight: 700 !important; }
