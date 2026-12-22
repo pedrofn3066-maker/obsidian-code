@@ -77,7 +77,18 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
 ## - Teoria Geral do Direito Constitucional;
 ### Direito Constitucional: Conceito e Fontes. Estado, Povo, Território, etc.
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/6052?indice=1&materia=15225)
+
+**A ideia em uma frase:** cada autor responde de um jeito diferente à pergunta "o que é a Constituição?", e a banca <mark style="background:#fff88f">troca o autor pelo sentido</mark>.
+
+**Os cinco sentidos** *(os três primeiros vêm do esquema abaixo)*:
+
+| Sentido | Autor | A Constituição é… |
+| --- | --- | --- |
+| Sociológico | Lassalle | a soma dos fatores reais de poder |
+| Político | Schmitt | uma decisão política fundamental |
+| Jurídico | Kelsen | a norma pura e originária |
+| Força normativa | Konrad Hesse | texto com força para mudar a realidade social |
+| Culturalista | Meirelles Teixeira | síntese dos sentidos sociológico, político e jurídico |
 
 ![[Pasted image 20260901165228.png]]
 
@@ -90,7 +101,7 @@ Para ele, **o texto constitucional tem força para mudar a realidade social**. 
 
 Este conceito busca o equilíbrio. Para o autor, a Constituição ideal é uma síntese que reúne os sentidos sociológico, político e jurídico. É o Direito visto como um fato cultural, que deve respeitar a realidade, a política e a técnica jurídica ao mesmo tempo.
 
-
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/6052?indice=1&materia=15225)
 
 ### Formas de Estado e Governo, Sistemas de Governo, Separação de Poderes. Freio e Contrapesos
 - [ ] status [dom:: 2] [peso:: 2]
@@ -158,7 +169,18 @@ d. **Regime de Governo**: _Democracia Participativa_.
 
 ### Constitucionalismo e Neoconstitucionalismo
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1948?indice=1&materia=15225)
+
+**A ideia em uma frase:** constitucionalismo é o movimento que limita o poder do Estado por uma Constituição; neoconstitucionalismo é a <mark style="background:#fff88f">fase mais recente dele</mark>, depois da Segunda Guerra, e muda o modo de ler e aplicar a Constituição.
+
+**As fases, em ordem** *(resumo da lupa abaixo)*:
+
+| Fase | O que marca |
+| --- | --- |
+| Antigo | limites religiosos e costumeiros ao poder |
+| Medieval | pactos entre rei e nobreza (Magna Carta de 1215) |
+| Moderno ou Liberal | Constituições escritas, separação de poderes, Estado mínimo |
+| Contemporâneo ou Social | direitos sociais, Estado prestacional (México 1917, Weimar 1919) |
+| Neoconstitucionalismo | princípios com força normativa, direitos fundamentais no centro, ponderação |
 
 > [!tip]- Lupa: constitucionalismo é o movimento; neoconstitucionalismo é a "virada" pós-1945
 > **A ideia em uma frase:** **constitucionalismo** é o movimento histórico de limitar o poder do Estado por meio de uma Constituição (existe desde a Antiguidade, em sentido amplo); **neoconstitucionalismo** é a **fase mais recente** desse movimento, a partir do pós-Segunda Guerra, que muda **como** a Constituição é lida e aplicada.
@@ -170,6 +192,8 @@ d. **Regime de Governo**: _Democracia Participativa_.
 > **Trecho usado:** "ponderação/proporcionalidade como técnica de decisão nos casos de colisão entre normas"
 > **Como cobrou:** conceito — a certa (E) diz que as normas constitucionais são "regras e princípios jurídicos" e que, "mediante colisões" em casos concretos, os princípios "podem ser, sobretudo judicialmente, sopesados e ponderados" sem comprometer "a existência e estabilidade da Constituição". (A) troca o conceito: "o neoconstitucionalismo representa um fenômeno similar ao positivismo jurídico, contrapondo-se ao chamado pós-positivismo"; (D) diz que sobre os princípios "sempre se aplica a técnica da ponderação, independente de qualquer colisão entre normas".
 > **Lastro:** PDF p. 19 · Q57
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1948?indice=1&materia=15225)
 
 #### Normas Jurídicas: Regras vs. Princípios (Dworkin e Alexy), Subsunção vs. Ponderação e Jurisprudência do STF *(1. Aula 00 - Princípios Fundamentais, pp. 3–7 e 43–44)*
 
@@ -559,15 +583,13 @@ QUANTO À EXTENSÃO:
 ## - Eficácia, Aplicação e Interpretação das normas constitucionais;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q31 (gab. B · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Eficácia limitada institutiva × contida; a certa é "(B) limitada e de princípio institutivo, enquanto Antônio analisou uma norma de eficácia contida e de aplicabilidade imediata."
-> **Lastro:** PDF p. 8 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q31]]
+**A ideia em uma frase:** toda norma constitucional produz algum efeito; o que muda é <mark style="background:#fff88f">o papel da lei</mark>: ela é dispensável (plena), pode restringir (contida) ou precisa completar (limitada).
 
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q31 (gab. E · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Força normativa das normas programáticas; a certa é "(E) possuem eficácia, mas de modo limitado, devendo direcionar a interpretação dos demais comandos da ordem jurídica, além de revogar as normas infraconstitucionais preexistentes que se mostrem incompatíveis com elas."
-> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q31]]
+**Como classificar em duas perguntas** *(leitura didática)*:
+1. A norma depende de regulamentação para produzir todos os seus efeitos? **Sim:** limitada.
+2. Se já produz todos os efeitos, a lei pode restringi-los? **Sim:** contida. **Não:** plena.
+
+⚠️ Mesmo sem a lei, a norma limitada já orienta a interpretação e já revoga a legislação anterior incompatível (ver as provas da FGV abaixo).
 
 **3. Eficácia e Aplicabilidade das Normas Constitucionais** 🔥🔥
 
@@ -588,7 +610,6 @@ QUANTO À EXTENSÃO:
         - São divididas em Normas Declaratórias de: **Princípios Institutivos e Princípios Programáticos**;
         - Aplicabilidade **Indireta, Mediata e Reduzida.**
         - **Eficácia Limitada (RIM) => Reduzida, Indireta e Mediata.**
-            
 
 **VEJA O QUADRO:**
 
@@ -610,6 +631,16 @@ A pirâmide representa bem como funciona a hierarquia das normas.
     - **2ª Normas supralegais:** tratados internacionais sobre direitos humanos aprovados pelo rito ordinário.
     - **3ª Normas infraconstitucionais:** leis, medidas provisórias, decretos legislativos, resoluções legislativas, tratados internacionais não referente a direitos humanos, decretos autônomos (geram direitos ou deveres).
     - **4ª Normas infralegais:** instruções normativas, decretos regulamentares (não geram direitos ou deveres).
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q31 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Eficácia limitada institutiva × contida; a certa é "(B) limitada e de princípio institutivo, enquanto Antônio analisou uma norma de eficácia contida e de aplicabilidade imediata."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q31]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q31 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Força normativa das normas programáticas; a certa é "(E) possuem eficácia, mas de modo limitado, devendo direcionar a interpretação dos demais comandos da ordem jurídica, além de revogar as normas infraconstitucionais preexistentes que se mostrem incompatíveis com elas."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q31]]
 
 > [!example]- Questões FGV — Eficácia e aplicabilidade (PDF 1, cap. 1.9 e 1.11 — 25 questões FGV)
 > - **FGV (2021 · adaptada · ID 4001379734 · Gab Certo · p. 58):** art. 26, I (águas, ressalvadas *na forma da lei* as decorrentes de obras da União): eficácia **contida** e aplicabilidade imediata.
@@ -926,6 +957,24 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 ## Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 3] ✅ 2026-10-05
 
+**A ideia em uma frase:** o art. 5º lista as liberdades e garantias da pessoa diante do Estado; quase todas <mark style="background:#fff88f">admitem limite</mark>, e a banca cobra justamente a condição ou a exceção escrita no inciso.
+
+**Mapa do que vem abaixo** *(agrupamento didático)*:
+
+| Bloco | Incisos |
+| --- | --- |
+| Igualdade, legalidade e vida | caput, I a III |
+| Pensamento, crença e expressão | IV a IX |
+| Intimidade, casa e sigilo | X a XII |
+| Trabalho, locomoção, reunião e associação | XIII a XXI |
+| Propriedade, autoria, herança e consumidor | XXII a XXXII |
+| Informação, petição e certidão | XXXIII e XXXIV |
+| Acesso ao Judiciário e segurança jurídica | XXXV a XXXVII |
+| Júri, crime e pena | XXXVIII a L |
+| Extradição, processo e prisão | LI a LXVII |
+| Gratuidade, duração do processo e dados | LXXIV a LXXIX |
+| Aplicação imediata, tratados e TPI | §§ 1º a 4º |
+
 **Isonomia** (art. 5º, caput): tem como fundamento a dignidade da pessoa humana — busca tratamento igualitário para os iguais e diferenciado para os desiguais, tanto na feitura quanto na aplicação do sistema normativo, até se alcançar a igualdade material.
 
 > [!quote]- Texto literal: art. 5º, caput (CF/88 EC 139, p. 13)
@@ -936,6 +985,9 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > [!quote]- Texto literal: reserva legal (Senado, Vocabulário Controlado Básico)
 > "É a exigência de lei formal para a regulamentação de determinadas matérias, como previsto no art. 150, inciso I, da Constituição Federal de 1988." Termos equivalentes no vocabulário: legalidade estrita, reserva de lei, reserva de parlamento. A "legalidade" aparece como termo relacionado, não como sinônimo. Fonte: https://adm.senado.leg.br/vcb/vocab/index.php?tema=22496
 
+> [!quote]- Texto literal: art. 5º, II (CF/88 EC 139, p. 13)
+> II – ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei;
+
 > [!tip]- Lupa: reserva legal absoluta × relativa × qualificada
 > **Doutrina, sem lastro oficial** (divisão não confirmada em fonte oficial; a atribuição a Alexandre de Moraes veio de busca na internet e não foi conferida na obra).
 > - **Absoluta:** a lei traz sozinha todos os requisitos; não há complemento por ato infralegal.
@@ -943,9 +995,6 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - **Qualificada:** a Constituição exige, além da lei, conteúdo ou finalidade específicos.
 > - Ligação com o Novelino acima: tudo isso é **dentro** da reserva legal, que já é o recorte (lei em sentido estrito); a legalidade continua sendo o gênero.
 > - Exemplo ilustrativo (sem lastro): lei que cria tributo e fixa todos os elementos = reserva absoluta; lei que fixa parâmetros e deixa o detalhe técnico para regulamento = reserva relativa.
-
-> [!quote]- Texto literal: art. 5º, II (CF/88 EC 139, p. 13)
-> II – ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei;
 
 → **Direito à Vida** - art. 5º, caput. Abrange vida intrauterina e extrauterina e o direito a uma vida digna; não é absoluto:
 - STF: possibilidade de aborto de feto anencéfalo.
@@ -1000,16 +1049,6 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > [!quote]- Texto literal: art. 5º, XII (CF/88 EC 139, p. 13)
 > XII – é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal;
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q59 (gab. C · preliminar)
-> **Trecho usado:** "Requisitos: ordem judicial, investigação criminal ou instrução processual penal em curso, e lei que preveja hipóteses e forma."
-> **Como cobrou:** literalidade — a certa (C) diz que "o sigilo das comunicações telefônicas encontra-se previsto no Art. 5º, inciso XII, da Constituição de 1988 e somente pode ser quebrado se ordenado judicialmente, para fins de investigação criminal ou instrução processual penal e nos termos da Lei 9.296/1996". As erradas mexem no inciso ou nas condições: (A) manda o sigilo de dados para o "inciso XIII" e o sujeita "somente" à ordem judicial; (B) junta "desespero psicossocial" e "ordem judicial, desde que durante o dia" ao desastre e ao flagrante; (D) recorta a escusa de consciência do inciso VIII.
-> **Lastro:** PDF p. 20 · Q59
-
-> [!tip]- Lupa de prova: art. 5º, XII: a banca mexe no número do inciso e nas condições
-> **O padrão:** a certa copia o art. 5º, XII quase palavra por palavra e os distratores trocam o inciso ou misturam condições de outro inciso (padrão de 1 prova, não confirmado).
-> **A armadilha:** (A) "o sigilo de dados, entre os quais se destacam o sigilo bancário, o sigilo fiscal, o sigilo de dados eleitorais e o sigilo de dados pessoais sensíveis, é direito fundamental previsto no Art. 5º, inciso XIII, [...] e somente pode ser quebrado mediante ordem judicial" (o XIII é trabalho, e a ordem judicial é a exceção só das comunicações telefônicas, "no último caso"); (B) "desastre, flagrante delito, desespero psicossocial e mediante ordem judicial, desde que durante o dia" ("durante o dia" só vale para a determinação judicial, não para desastre ou flagrante); (D) "deixar declarar tal restrição nos atos declaratórios tributários, previstos em lei".
-> **Como resolver:** releia o texto literal do art. 5º, XII (logo acima): dos quatro objetos (correspondência, comunicações telegráficas, dados e comunicações telefônicas), só no último cabe quebra por ordem judicial, para investigação criminal ou instrução processual penal, na forma da lei. Para a alternativa (B), confira o art. 5º, XI: sem consentimento, só por ordem judicial durante o dia; em flagrante, desastre ou socorro, a qualquer hora.
-
 → **Trabalho, informação e locomoção** - art. 5º, XIII a XV. <mark>É livre o exercício de qualquer trabalho, ofício ou profissão</mark>, atendidas as qualificações profissionais que a lei estabelecer (XIII). É assegurado a todos o <mark>acesso à informação</mark> e resguardado o <mark>sigilo da fonte</mark>, quando necessário ao exercício profissional (XIV). É livre a <mark>locomoção no território nacional em tempo de paz</mark>: qualquer pessoa pode, nos termos da lei, nele entrar, permanecer ou dele sair com seus bens (XV). *(CF/88 EC 139, p. 13)*
 
 > [!quote]- Texto literal: art. 5º, XIII a XV (CF/88 EC 139, p. 13)
@@ -1023,11 +1062,6 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 
 > [!quote]- Texto literal: art. 5º, XVI (CF/88 EC 139, p. 13)
 > XVI – todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente;
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q25 (gab. B · preliminar)
-> **Trecho usado:** "Não exige autorização, apenas prévio aviso; fins pacíficos; local aberto ao público, sem atrapalhar reunião avisada antes. Elementos: pluralidade de participantes, tempo (duração limitada), finalidade…"
-> **Como cobrou:** conceito — ementa que fala em protesto e em atos inconvenientes aos não participantes; a certa é "(B) reunião"
-> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q25]]
 
 → **Liberdade de associação** - art. 5º, XVII a XXI. Independe de autorização estatal e de personalidade jurídica; ninguém é obrigado a se associar ou a permanecer associado; suspensão só por decisão judicial, dissolução só por decisão judicial transitada em julgado; vedada associação de caráter paramilitar.
 - Representação judicial (XXI): associação, em regra, precisa de autorização expressa dos associados para defender seus interesses em juízo — exceto o mandado de segurança coletivo (substituição processual, autorização genérica, Súmula 629/STF). Apenas os associados que autorizaram a representação ficam sujeitos à execução do título judicial.
@@ -1124,20 +1158,20 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 >
 > d) a competência para o julgamento dos crimes dolosos contra a vida;
 
-→ **Irretroatividade da lei** - art. 5º, XL. Leis penais incriminadoras não atingem fatos pretéritos; lei benéfica pode retroagir.
-
 → **Legalidade penal** - art. 5º, XXXIX: <mark>não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal</mark>. *(CF/88 EC 139, p. 14)*
+
+→ **Irretroatividade da lei** - art. 5º, XL. Leis penais incriminadoras não atingem fatos pretéritos; lei benéfica pode retroagir.
 
 > [!quote]- Texto literal: art. 5º, XXXIX e XL (CF/88 EC 139, p. 14–15)
 > XXXIX – não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal;
 >
 > XL – a lei penal não retroagirá, salvo para beneficiar o réu;
 
+→ **Discriminação** - art. 5º, XLI: a lei <mark>punirá</mark> qualquer discriminação atentatória dos direitos e liberdades fundamentais. *(CF/88 EC 139, p. 15)*
+
 → **Imprescritibilidade e inafiançabilidade** - art. 5º, XLII a XLIV. Inafiançáveis: racismo, ação de grupos armados, tráfico, terrorismo, tortura, crimes hediondos. Imprescritíveis: racismo e ação de grupos armados (bizu: RAÇÃO). Insuscetíveis de graça/anistia: tráfico, terrorismo, tortura, hediondos (bizu: 3TH não tem graça).
 - STF: omissão legislativa quanto à tipificação de homofobia e transfobia — até tipificação, aplicam-se as penas do crime de racismo.
 - STF: injúria racial é espécie do crime de racismo, também imprescritível.
-
-→ **Discriminação** - art. 5º, XLI: a lei <mark>punirá</mark> qualquer discriminação atentatória dos direitos e liberdades fundamentais. *(CF/88 EC 139, p. 15)*
 
 > [!quote]- Texto literal: art. 5º, XLI a XLIV (CF/88 EC 139, p. 15)
 > XLI – a lei punirá qualquer discriminação atentatória dos direitos e liberdades fundamentais;
@@ -1272,16 +1306,6 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 >
 > LXXIX – é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais.
 
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q32 (gab. E · preliminar)
-> **Trecho usado:** "A todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação (LXXVIII)."
-> **Como cobrou:** conceito — o trecho do acórdão define o princípio sem nomeá-lo; a certa é "(E) imediata, segundo a qual a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo"; (C) e (D) trocam a aplicabilidade por "mediata"
-> **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q32]]
-
-> [!tip]- Lupa de prova: princípio pelo efeito, aplicabilidade imediata
-> **O padrão:** a banca descreve o princípio pelo efeito e pede o dispositivo mais a aplicabilidade (mais de uma prova no heading)
-> **A armadilha:** (C)/(D) "mediata": todo direito fundamental do art. 5º tem aplicação imediata (§ 1º)
-> **Como resolver:** prazo razoável e celeridade = LXXVIII; direitos e garantias fundamentais têm aplicação imediata
-
 → **Aplicação imediata, rol aberto, tratados e TPI** - art. 5º, §§ 1º a 4º *(CF/88 EC 139, p. 16–17)*
 - As normas definidoras dos direitos e garantias fundamentais têm <mark>aplicação imediata</mark> (§ 1º).
 - Os direitos e garantias expressos <mark>não excluem outros</mark> decorrentes do regime e dos princípios da CF ou dos tratados internacionais de que o Brasil seja parte (§ 2º).
@@ -1309,6 +1333,31 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > **A armadilha:** **(A)** e **(B)** dão força de emenda a todos; **(D)** nega aplicação a todos; **(E)** trata os três como supralegais.
 > **Como resolver:** volte ao trecho da nota: "Tratados e convenções sobre direitos humanos aprovados em cada Casa do Congresso, em dois turnos, por três quintos".
 
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q32 (gab. E · preliminar)
+> **Trecho usado:** "A todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação (LXXVIII)."
+> **Como cobrou:** conceito — o trecho do acórdão define o princípio sem nomeá-lo; a certa é "(E) imediata, segundo a qual a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo"; (C) e (D) trocam a aplicabilidade por "mediata"
+> **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q32]]
+
+> [!tip]- Lupa de prova: princípio pelo efeito, aplicabilidade imediata
+> **O padrão:** a banca descreve o princípio pelo efeito e pede o dispositivo mais a aplicabilidade (mais de uma prova no heading)
+> **A armadilha:** (C)/(D) "mediata": todo direito fundamental do art. 5º tem aplicação imediata (§ 1º)
+> **Como resolver:** prazo razoável e celeridade = LXXVIII; direitos e garantias fundamentais têm aplicação imediata
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q25 (gab. B · preliminar)
+> **Trecho usado:** "Não exige autorização, apenas prévio aviso; fins pacíficos; local aberto ao público, sem atrapalhar reunião avisada antes. Elementos: pluralidade de participantes, tempo (duração limitada), finalidade…"
+> **Como cobrou:** conceito — ementa que fala em protesto e em atos inconvenientes aos não participantes; a certa é "(B) reunião"
+> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q25]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q59 (gab. C · preliminar)
+> **Trecho usado:** "Requisitos: ordem judicial, investigação criminal ou instrução processual penal em curso, e lei que preveja hipóteses e forma."
+> **Como cobrou:** literalidade — a certa (C) diz que "o sigilo das comunicações telefônicas encontra-se previsto no Art. 5º, inciso XII, da Constituição de 1988 e somente pode ser quebrado se ordenado judicialmente, para fins de investigação criminal ou instrução processual penal e nos termos da Lei 9.296/1996". As erradas mexem no inciso ou nas condições: (A) manda o sigilo de dados para o "inciso XIII" e o sujeita "somente" à ordem judicial; (B) junta "desespero psicossocial" e "ordem judicial, desde que durante o dia" ao desastre e ao flagrante; (D) recorta a escusa de consciência do inciso VIII.
+> **Lastro:** PDF p. 20 · Q59
+
+> [!tip]- Lupa de prova: art. 5º, XII: a banca mexe no número do inciso e nas condições
+> **O padrão:** a certa copia o art. 5º, XII quase palavra por palavra e os distratores trocam o inciso ou misturam condições de outro inciso (padrão de 1 prova, não confirmado).
+> **A armadilha:** (A) "o sigilo de dados, entre os quais se destacam o sigilo bancário, o sigilo fiscal, o sigilo de dados eleitorais e o sigilo de dados pessoais sensíveis, é direito fundamental previsto no Art. 5º, inciso XIII, [...] e somente pode ser quebrado mediante ordem judicial" (o XIII é trabalho, e a ordem judicial é a exceção só das comunicações telefônicas, "no último caso"); (B) "desastre, flagrante delito, desespero psicossocial e mediante ordem judicial, desde que durante o dia" ("durante o dia" só vale para a determinação judicial, não para desastre ou flagrante); (D) "deixar declarar tal restrição nos atos declaratórios tributários, previstos em lei".
+> **Como resolver:** releia o texto literal do art. 5º, XII (logo acima): dos quatro objetos (correspondência, comunicações telegráficas, dados e comunicações telefônicas), só no último cabe quebra por ordem judicial, para investigação criminal ou instrução processual penal, na forma da lei. Para a alternativa (B), confira o art. 5º, XI: sem consentimento, só por ordem judicial durante o dia; em flagrante, desastre ou socorro, a qualquer hora.
+
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: sigilo fiscal e intercâmbio de informações, que convivem com a intimidade e o sigilo de dados (X e XII).
 > - [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]]: as certidões do inciso XXXIV, "b", pelo lado tributário.
@@ -1321,20 +1370,8 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 
 ### Teoria Geral dos Direitos Fundamentais e Tratados Internacionais de Direitos Humanos (art. 5º, §§ 1º a 4º)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
-- **Limites dos limites:** a lei que restringe direito fundamental também tem limite. A restrição deve ser razoável, proporcional e não excessiva, e <mark style="background:#fff88f">preservar o núcleo essencial</mark> do direito (Passo Estratégico, PDF 2, p. 7).
-- **As duas faces da proporcionalidade:** nos mandados constitucionais de criminalização, o legislador fica preso à proibição de **excesso** e à proibição de **proteção insuficiente** (Passo Estratégico, PDF 32, p. 80).
 
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q35 (gab. B · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Fundamentos dos Direitos Humanos; a certa é "(B) todos os grupos estão errados."
-> **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q35]]
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q36 (gab. E · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** literalidade — Tratado de direitos humanos com status de emenda; a certa é "(E) os tratados de Direitos Humanos que venham a ser aprovados em cada casa do Congresso Nacional, em dois turnos de votação, por uma maioria qualificada de três quintos dos votos…"
-> **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q36]]
-
-*(4. Aula 03 - ireitos e garantias fun, pp. 3–48)*
+**A ideia em uma frase:** direito fundamental é o direito humano <mark style="background:#fff88f">escrito na Constituição de um Estado</mark>; ele vale contra o Estado e também entre particulares e, em regra, não é absoluto.
 
 - **Distinção terminológica e estrutural:**
   - **Direitos Humanos vs. Direitos Fundamentais:** ambos protegem a dignidade humana, mas diferem pelo **plano de positivação**: **Direitos Humanos** são os positivados em documentos e tratados de **Direito Internacional** (válidos para todos os povos em caráter supranacional); **Direitos Fundamentais** são os direitos humanos reconhecidos e positivados na **Constituição de um Estado determinado** (direito constitucional interno).
@@ -1378,6 +1415,18 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 - **As 4 Etapas do Iter de Incorporação de um Tratado Internacional no Brasil:** **(1) Assinatura/Celebração** internacional pelo **Presidente da República** (competência privativa como Chefe de Estado — art. 84, VIII); **(2) Aprovação (Referendo) pelo Congresso Nacional** mediante **Decreto Legislativo** (competência exclusiva — art. 49, I); **(3) Ratificação e Depósito** do instrumento internacional pelo Presidente da República; e **(4) Promulgação e Publicação interna** mediante **Decreto Presidencial (Executivo)** no Diário Oficial, momento em que passa a ter vigência e obrigatoriedade no plano interno.
 - **§ 4º (Tribunal Penal Internacional — TPI / Estatuto de Roma — EC 45/2004):** *"O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão."* O TPI (sede em Haia) julga **pessoas físicas (indivíduos)** (e não Estados, que são julgados pela Corte Internacional de Justiça ou pela Corte IDH) por **4 crimes graves contra a humanidade**: **genocídio, crimes contra a humanidade, crimes de guerra e crime de agressão**. Rege-se pelo **princípio da complementaridade** (só atua se a jurisdição nacional for inerte ou incapaz) e **entrega (*surrender*) ≠ extradição**: enquanto a CF veda a extradição de brasileiro nato a outro Estado soberano (art. 5º, LI), o instituto perante o TPI é a **entrega**, que pode alcançar inclusive brasileiro nato sem violar a CF/88.
 
+**Restrição a direito fundamental: até onde a lei pode ir**
+
+- **Teoria interna × externa das restrições:** na **interna**, o direito já nasce com seus limites (posição definitiva, sem restrição externa); na **externa**, prevalente no Brasil, o direito é **prima facie** e a restrição é algo distinto, que precisa ser justificada (proporcionalidade). Direitos fundamentais são inalienáveis, indisponíveis e aplicam-se também entre particulares (eficácia horizontal).
+
+- **Limites dos limites:** a lei que restringe direito fundamental também tem limite. A restrição deve ser razoável, proporcional e não excessiva, e <mark style="background:#fff88f">preservar o núcleo essencial</mark> do direito (Passo Estratégico, PDF 2, p. 7).
+- **As duas faces da proporcionalidade:** nos mandados constitucionais de criminalização, o legislador fica preso à proibição de **excesso** e à proibição de **proteção insuficiente** (Passo Estratégico, PDF 32, p. 80).
+
+> [!tip]- Lupa: Eficácia Horizontal Direta (UBC) vs. Diagonal e os 4 Tratados com Status de Emenda Constitucional
+> **A ideia em uma frase:** no Brasil, os direitos fundamentais aplicam-se **diretamente** às relações entre particulares (**eficácia horizontal imediata** — caso UBC, RE 201.819), e os tratados internacionais de direitos humanos possuem **duplo estatuto**: se aprovados em **2 turnos por 3/5 em cada Casa** (§ 3º), equivalem a **Emenda Constitucional**; se aprovados pelo rito comum (como o Pacto de São José da Costa Rica), têm status **supralegal** (acima das leis, abaixo da CF).
+>
+> **O erro clássico:** afirmar que o Pacto de São José da Costa Rica tem status de Emenda Constitucional (ele foi aprovado antes da EC 45/2004 pelo rito ordinário, tendo status **supralegal**) ou dizer que a Súmula Vinculante 25 revogou o texto do art. 5º, LXVII, da CF/88 (o texto constitucional continua intacto prevendo o depositário infiel, mas a **legislação infraconstitucional** que regulamentava essa prisão teve sua eficácia **paralisada** pela supralegalidade da CADH).
+
 > [!quote]- Texto literal: CF/88, art. 5º, *caput* e §§ 1º a 4º, e Súmula Vinculante 25 do STF *(4. Aula 03 - ireitos e garantias fun, pp. 26–44)*
 > Art. 5º Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes: [...]
 > § 1º As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.
@@ -1387,15 +1436,15 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 >
 > **Súmula Vinculante 25:** "É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito."
 
-> [!tip]- Lupa: Eficácia Horizontal Direta (UBC) vs. Diagonal e os 4 Tratados com Status de Emenda Constitucional
-> **A ideia em uma frase:** no Brasil, os direitos fundamentais aplicam-se **diretamente** às relações entre particulares (**eficácia horizontal imediata** — caso UBC, RE 201.819), e os tratados internacionais de direitos humanos possuem **duplo estatuto**: se aprovados em **2 turnos por 3/5 em cada Casa** (§ 3º), equivalem a **Emenda Constitucional**; se aprovados pelo rito comum (como o Pacto de São José da Costa Rica), têm status **supralegal** (acima das leis, abaixo da CF).
->
-> **O erro clássico:** afirmar que o Pacto de São José da Costa Rica tem status de Emenda Constitucional (ele foi aprovado antes da EC 45/2004 pelo rito ordinário, tendo status **supralegal**) ou dizer que a Súmula Vinculante 25 revogou o texto do art. 5º, LXVII, da CF/88 (o texto constitucional continua intacto prevendo o depositário infiel, mas a **legislação infraconstitucional** que regulamentava essa prisão teve sua eficácia **paralisada** pela supralegalidade da CADH).
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q35 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Fundamentos dos Direitos Humanos; a certa é "(B) todos os grupos estão errados."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q35]]
 
-> [!info]- Ponte
-> - [[P1 - Direito Constitucional#Jurisprudência: Direitos e Garantias Fundamentais]]: reúne a tabela consolidada dos julgados do STF sobre o art. 5º.
-
-- **Teoria interna × externa das restrições:** na **interna**, o direito já nasce com seus limites (posição definitiva, sem restrição externa); na **externa**, prevalente no Brasil, o direito é **prima facie** e a restrição é algo distinto, que precisa ser justificada (proporcionalidade). Direitos fundamentais são inalienáveis, indisponíveis e aplicam-se também entre particulares (eficácia horizontal).
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q36 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Tratado de direitos humanos com status de emenda; a certa é "(E) os tratados de Direitos Humanos que venham a ser aprovados em cada casa do Congresso Nacional, em dois turnos de votação, por uma maioria qualificada de três quintos dos votos…"
+> **Lastro:** PDF p. 9 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q36]]
 
 > [!example]- Questões FGV — Teoria geral dos direitos fundamentais (PDF 3, cap. 3.5 — 3 questões FGV)
 > - **TCE-PI (2021 · Auditor de Controle Externo · ID 4000819016 · Gab A · p. 20):** Maria está certa: prevalece a **teoria externa**, porque direito e restrição são individualidades distintas.
@@ -1406,10 +1455,15 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - FGV, Pref. Cuiabá 2024 (Auditor Fiscal) → direitos fundamentais geram posições *prima facie*; o conflito se resolve na aplicação (gab. C, p. 3).
 > - FGV, TCE-PA 2024 (Auditor) → associada × associação: os direitos fundamentais incidem entre particulares, conforme a natureza do direito e da relação (eficácia horizontal) (gab. D, p. 11).
 
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Jurisprudência: Direitos e Garantias Fundamentais]]: reúne a tabela consolidada dos julgados do STF sobre o art. 5º.
+
+*(4. Aula 03 - ireitos e garantias fun, pp. 3–48)*
+
 ### Direitos Individuais e Coletivos em Espécie: Doutrina, Esquemas e Teses do STF (art. 5º, I a XXXIII)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-*(5. Direitos Individuais e Coletivos, pp. 3–81)*
+**A ideia em uma frase:** os direitos do art. 5º costumam ter uma regra e uma exceção, muitas delas julgadas pelo STF; <mark style="background:#fff88f">a prova cobra a exceção</mark>: quem pode quebrar o sigilo, quando se entra na casa, quem precisa de autorização.
 
 - **Direito à Vida (art. 5º, *caput* e XLVII, *a*) — Dupla Acepção (Existência Física/Biológica + Vida Digna):**
   - **Não é absoluto:** admite exceções constitucionais (**pena de morte em caso de guerra declarada**, nos termos do art. 84, XIX — art. 5º, XLVII, *a*) e legais (legítima defesa; aborto necessário para salvar a vida da gestante e aborto sentimental resultante de estupro — art. 128 do CP).
@@ -1423,7 +1477,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
     - **ADPF 186 e ADC 41 (Cotas raciais em universidades públicas e em concursos públicos — Lei 12.990/2014):** são **plenamente constitucionais** as políticas de reserva de vagas por critério étnico-racial, sendo legítima a utilização complementar de **comissões de heteroidentificação** (além da autodeclaração), desde que respeitados a dignidade humana e o contraditório.
     - **Lei Maria da Penha (ADC 19 e ADI 4.424):** é constitucional o tratamento protetivo diferenciado à mulher vítima de violência doméstica, sendo a ação penal de lesão corporal (mesmo leve) **pública incondicionada** (**Súmula 542/STJ**).
     - **ADO 26 e MI 4.733 (Criminalização da Homofobia e da Transfobia):** até que o Congresso Nacional edite lei específica, as condutas homofóbicas e transfóbicas enquadram-se nos crimes de **racismo** da Lei 7.716/1989 (conceito de **racismo social**), salvo quanto à liberdade religiosa de exposição pacífica de preceitos de fé em templos sem discurso de ódio.
-    - **ADI 5.617 (Financiamento eleitoral de candidaturas femininas):** é obrigatório destinar no mínimo **30%** dos recursos do Fundo Partidário e do FEFC (e do tempo de propaganda) às candidaturas femininas, na exata proporção do percentual de candidaturas (art. 17, § 7º, e EC 117/2022).
+    - **ADI 5.617 (Financiamento eleitoral de candidaturas femininas):** é obrigatório destinar no mínimo **30%** dos recursos do Fundo Partidário e do FEFC (e do tempo de propaganda) às candidaturas femininas, na exata proporção do percentual de candidaturas (art. 17, § 8º, e EC 117/2022; o § 7º é o dos 5% para programas de participação das mulheres).
 - **Princípio da Legalidade (art. 5º, II) vs. Reserva Legal:**
   - **Legalidade para o particular (autonomia da vontade):** pode fazer **tudo o que a lei não proíbe** (art. 5º, II). **Legalidade para a Administração Pública (art. 37, *caput*):** só pode fazer **o que a lei expressamente autoriza ou determina** (subordinação à lei).
   - **Princípio da Legalidade (amplo — art. 5º, II, *"em virtude de lei"*) vs. Princípio da Reserva Legal (estrito — *"a lei disporá / nos termos de lei complementar"*):** a **legalidade** é mais ampla e abrange qualquer espécie normativa primária; a **reserva legal** exige regulamentação por **ato legislativo formal específico** (Divide-se em **Reserva Legal Simples**, quando a CF exige lei mas não impõe condições materiais ao legislador, e **Reserva Legal Qualificada**, quando a própria CF já fixa os fins, meios ou condições que a lei deve observar — ex.: art. 5º, XII, sigilo telefônico *para fins de investigação criminal ou instrução processual penal*).
@@ -1502,6 +1556,11 @@ A pirâmide representa bem como funciona a hierarquia das normas.
   - **Encontro fortuito de prova:** a prova é **válida**, salvo vício que gere nulidade (PDF 32, p. 72).
   - **Profissão — anuidade de conselho:** é inconstitucional condicionar inscrição, segunda via ou renovação da carteira à quitação (meio coercitivo indireto); caso do Conselho Federal de Enfermagem (PDF 32, p. 15–16).
 
+> [!tip]- Lupa: Representação (art. 5º, XXI) vs. Substituição Processual (art. 5º, LXX, e art. 8º, III) e Quebra de Sigilo por CPI vs. Fisco/COAF
+> **A ideia em uma frase:** **Associação em ação ordinária (art. 5º, XXI)** atua por **representação** e **exige autorização expressa dos filiados** (Tema 82); já **Associação em Mandado de Segurança Coletivo (art. 5º, LXX, *b*)** e **Sindicato (art. 8º, III)** atuam por **substituição processual** e **não precisam de autorização** (Súmula 629). Quanto aos sigilos: **interceptação telefônica (escuta)** é **reserva absoluta de jurisdição (só Juiz, e só em matéria criminal)**; já **quebra de dados bancários/fiscais/telefônicos** pode ser feita pelo **Juiz** e por **CPI (federal, estadual ou distrital)**, e a **Receita Federal/Fisco** e o **COAF (UIF)** podem compartilhar relatórios fiscais e financeiros diretamente com o MP sem ordem judicial (Tema 990).
+>
+> **O erro clássico:** afirmar que CPI pode decretar interceptação telefônica ou busca e apreensão domiciliar (ambas exigem ordem judicial!), ou confundir a **dissolução compulsória** de associação (que exige **decisão judicial transitada em julgado** — inciso XIX) com a **suspensão de atividades** (que exige apenas **decisão judicial**, sem necessidade de trânsito em julgado).
+
 > [!quote]- Texto literal: CF/88, art. 5º, XI, XII, XVI, XIX, XXI, XXIV a XXVI e XXXI, e Súmula 629 do STF *(5. Direitos Individuais e Coletivos, pp. 31–76)*
 > XI – a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial;
 > XII – é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal;
@@ -1520,10 +1579,10 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 >
 > **Súmula 629/STF:** "A impetração de mandado de segurança coletivo por entidade de classe em favor dos associados independe da autorização destes."
 
-> [!tip]- Lupa: Representação (art. 5º, XXI) vs. Substituição Processual (art. 5º, LXX, e art. 8º, III) e Quebra de Sigilo por CPI vs. Fisco/COAF
-> **A ideia em uma frase:** **Associação em ação ordinária (art. 5º, XXI)** atua por **representação** e **exige autorização expressa dos filiados** (Tema 82); já **Associação em Mandado de Segurança Coletivo (art. 5º, LXX, *b*)** e **Sindicato (art. 8º, III)** atuam por **substituição processual** e **não precisam de autorização** (Súmula 629). Quanto aos sigilos: **interceptação telefônica (escuta)** é **reserva absoluta de jurisdição (só Juiz, e só em matéria criminal)**; já **quebra de dados bancários/fiscais/telefônicos** pode ser feita pelo **Juiz** e por **CPI (federal, estadual ou distrital)**, e a **Receita Federal/Fisco** e o **COAF (UIF)** podem compartilhar relatórios fiscais e financeiros diretamente com o MP sem ordem judicial (Tema 990).
->
-> **O erro clássico:** afirmar que CPI pode decretar interceptação telefônica ou busca e apreensão domiciliar (ambas exigem ordem judicial!), ou confundir a **dissolução compulsória** de associação (que exige **decisão judicial transitada em julgado** — inciso XIX) com a **suspensão de atividades** (que exige apenas **decisão judicial**, sem necessidade de trânsito em julgado).
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q10 (gab. A · oficial)
+> **Trecho usado:** "a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas *a posteriori*"
+> **Como cobrou:** jurisprudência — aparência/roupas não bastam; achado posterior de drogas não convalida invasão sem fundadas razões prévias
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q10]]
 
 > [!example]- Questões FGV — Direitos individuais e coletivos, art. 5º, I a XXXIII (PDF 4, cap. 4.3 — 70 questões FGV)
 > - **CAGE-RS (2025 · Auditor do Estado · ID 4001928520 · Gab C · p. 63):** uso de imóvel particular em iminente perigo público: **requisição administrativa**, com indenização ulterior se houver dano.
@@ -1597,10 +1656,7 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 > - **Senado (2008 · ID 4001375068 · adaptada · Gab Errado · p. 123):** ingresso na casa, de dia, por ordem do **Presidente de CPI**: errado, é reserva de jurisdição (só o juiz).
 > - **Senado (2008 · ID 4001389145 · adaptada · Gab Certo · p. 124):** assegurado o acesso à informação e resguardado o sigilo da fonte: certo.
 
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q10 (gab. A · oficial)
-> **Trecho usado:** "a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas *a posteriori*"
-> **Como cobrou:** jurisprudência — aparência/roupas não bastam; achado posterior de drogas não convalida invasão sem fundadas razões prévias
-> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q10]]
+*(5. Direitos Individuais e Coletivos, pp. 3–81)*
 
 ### Garantias Constitucionais Processuais e Penais (art. 5º, XXXIV a LXVII)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -1752,7 +1808,8 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 
 ### - Habeas Corpus
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/377?indice=1&materia=370)
+
+**A ideia em uma frase:** o *habeas corpus* protege a <mark style="background:#fff88f">liberdade de locomoção</mark>, contra violência ou coação que já existe (repressivo) ou que ameaça acontecer (preventivo).
 
 - Finalidade: proteger a liberdade de locomoção contra ilegalidade ou abuso de poder; formas repressiva (violência/coação em curso) ou preventiva (ameaça). Natureza penal.
 - Legitimidade ativa: qualquer pessoa física ou jurídica, MP, Defensoria Pública (legitimidade universal). Legitimidade passiva: autoridade pública ou privada responsável pela violência/coação. Sujeito paciente: apenas pessoa física — HC não pode ser impetrado em favor de pessoa jurídica, mas pessoa jurídica pode impetrar em favor de pessoa física.
@@ -1761,7 +1818,9 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 
 > [!quote]- Texto literal: art. 5º, LXVIII (CF/88 EC 139, p. 16)
 > LXVIII – conceder-se-á habeas corpus sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder;
-    
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/377?indice=1&materia=370)
+
 #### Complemento Doutrinário e Súmulas do STF sobre Habeas Corpus *(6. Garantias Fundamentais e Ações Co, pp. 34–38)*
 
 - **Espécies de Habeas Corpus:** **(a) Preventivo (*salvo-conduto*):** quando alguém sofre **ameaça concreta** de violência ou coação em sua liberdade de locomoção; **(b) Repressivo / Liberatório (*alvará de soltura*):** quando a coação ilegal à liberdade de ir e vir **já se consumou**; **(c) Trancamento de Inquérito Policial ou Ação Penal:** medida excepcionalíssima quando demonstrada de plano (sem necessidade de dilação probatória) a atipicidade da conduta, causa extintiva da punibilidade ou ausência absoluta de justa causa.
@@ -1789,15 +1848,17 @@ A pirâmide representa bem como funciona a hierarquia das normas.
 
 ### -Mandado de Segurança
 - [ ] status [dom:: 1] [peso:: 2]
-resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indice=1&materia=370)
+
+**A ideia em uma frase:** o mandado de segurança protege direito líquido e certo <mark style="background:#fff88f">que não cabe em *habeas corpus* nem em *habeas data*</mark>, contra ilegalidade ou abuso de poder de autoridade.
+
 - O mandado de segurança é um instrumento jurídico que visa proteger direitos líquidos e certos **que não podem ser amparados por habeas corpus ou habeas data**, quando o responsável pela ilegalidade ou pelo abuso de poder for autoridade pública ou **_agente de pessoa jurídica no exercício de atribuições do poder público_**. Ou seja, **não é qualquer direito líquido e certo**.
-• A) Correta: A CFl, no seu art. 7º, inciso XXI, estabelece como direito dos trabalhadores urbanos e rurais o "aviso prévio proporcional ao tempo de serviço, sendo no mínimo de trinta dias, nos termos da lei".
-- #jurisprudencia 
-- <mark style="background:rgba(240, 167, 216, 0.55)">Súmula 429/STF: a existência de recurso administrativo com efeito suspensivo não impede o uso do mandado de segurança contra omissão da autoridade</mark>. Não confundir com o art. 5º, I, da Lei nº 12.016/2009 (não cabe MS quando existir recurso administrativo com efeito suspensivo) — essa vedação é para **atos comissivos**; no caso de **omissão**, a suspensão de um ato que não existe não produz efeito algum, logo o MS continua cabível.
 
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">Prova pré-constituída</mark>; natureza civil; oneroso, mas sem condenação em honorários da parte vencida. Prazo: 120 dias da ciência do fato que obstou o direito líquido e certo — vencido o prazo, resta a via ordinária.
 - Legitimidade ativa: pessoa física ou jurídica, nacional ou estrangeira, universalidades (espólio, massa falida), alguns órgãos públicos, MP. Legitimidade passiva: autoridade pública, representantes de partidos políticos, administradores de autarquias, particulares no exercício de função pública (só quanto a essas atribuições).
 - Art. 21, Lei nº 12.016/09 — **Mandado de Segurança Coletivo**: pode ser impetrado por partido político com representação no Congresso Nacional (defesa de interesses legítimos relativos a seus integrantes ou à finalidade partidária) ou por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos 1 ano (defesa de direitos líquidos e certos da totalidade ou parte de seus membros/associados, conforme seus estatutos e pertinentes às suas finalidades), dispensada autorização especial. Natureza civil, oneroso. Marca-o o instituto da substituição processual — não há necessidade de autorização específica de cada membro. ⚠️ As associações, especificamente, precisam estar constituídas e em funcionamento há pelo menos 1 ano (item muito cobrado).
+
+**Jurisprudência**
+- <mark style="background:rgba(240, 167, 216, 0.55)">Súmula 429/STF: a existência de recurso administrativo com efeito suspensivo não impede o uso do mandado de segurança contra omissão da autoridade</mark>. Não confundir com o art. 5º, I, da Lei nº 12.016/2009 (não cabe MS quando existir recurso administrativo com efeito suspensivo) — essa vedação é para **atos comissivos**; no caso de **omissão**, a suspensão de um ato que não existe não produz efeito algum, logo o MS continua cabível.
 
 > [!quote]- Texto literal: art. 5º, LXIX e LXX (CF/88 EC 139, p. 16)
 > LXIX – conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público;
@@ -1812,7 +1873,13 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 > **Trecho usado:** "Prova pré-constituída; natureza civil; oneroso, mas sem condenação em honorários da parte vencida"
 > **Como cobrou:** exceção — a certa (A) diz que o mandado "objetiva sanar ilegalidade e abuso de poder, desde que o impetrante, apresentando prova pré-constituída, demonstre a certeza de seu direito". As erradas trocam o cabimento e o legitimado: (B) "cabível contra a decisão judicial proferida em qualquer Vara de Fazenda Pública, desde que ainda existam recursos"; (C) "pode ser impetrado por qualquer cidadão" e dá "24 (vinte e quatro) horas" à autoridade; (D) exige "pedido indenizatório" na inicial; (E) "cabível contra decisão judicial, com exceção para as decisões proferidas nas Varas de Execução Fiscal".
 > **Lastro:** PDF p. 16 · Q49
-    
+
+*Comentário solto que estava neste tópico; trata do aviso prévio (direitos dos trabalhadores), não de mandado de segurança:*
+• A) Correta: A CFl, no seu art. 7º, inciso XXI, estabelece como direito dos trabalhadores urbanos e rurais o "aviso prévio proporcional ao tempo de serviço, sendo no mínimo de trinta dias, nos termos da lei".
+
+resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indice=1&materia=370)
+- #jurisprudencia 
+
 #### Complemento: Prazo Decadencial, Direitos Protegidos no MS Coletivo e Súmulas do STF *(6. Garantias Fundamentais e Ações Co, pp. 39–46)*
 
 - **Natureza Subsidiária (Residual) e Direito Líquido e Certo (art. 5º, LXIX, e Lei 12.016/2009):** protege direito **líquido e certo** (aquele cujos fatos constitutivos são comprovados de plano por **prova pré-constituída documental** junto com a petição inicial, **sem admitir dilação probatória**; **Súmula 625/STF:** *"Controvérsia sobre matéria de direito não impede concessão de mandado de segurança"*), **não amparado por *habeas corpus* ou *habeas data***.
@@ -1852,18 +1919,23 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 
 ### -Mandado de Injunção
 - [ ] status [dom:: 1] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/379?indice=1&materia=370)
+
+**A ideia em uma frase:** o mandado de injunção serve quando <mark style="background:#fff88f">falta a norma regulamentadora</mark> e, por isso, a pessoa não consegue exercer um direito que a Constituição já lhe deu.
+
 - <mark style="background:rgba(240, 167, 216, 0.55)">Pressuposto indeclinável do MI (art. 5º, LXXI, CF)</mark>: a efetiva inviabilidade do exercício do direito fundamental por falta de regulamentação.
-- ⚠️ O direito à licença-paternidade (art. 7º, XIX, CF, complementado pelo art. 10, § 1º, ADCT, que fixa 5 dias até lei regulamentadora) já é **exercitável diretamente via ADCT** — logo, falta interesse processual para impetrar MI individual sobre ele.
 
 - Objetiva a regulamentação de normas constitucionais de eficácia limitada quando a falta de regulamentação inviabiliza direitos e liberdades constitucionais e prerrogativas de nacionalidade, soberania e cidadania. ⚠️ Normas de eficácia contida não cabem em MI, por já terem aplicabilidade direta e imediata. Omissão pode ser total ou parcial.
 - Legitimidade ativa: pessoa física ou jurídica inviabilizada de exercer direito constitucional por falta de norma. Legitimidade passiva: entidade responsável pela norma omitida.
 - **Mandado de Injunção Coletivo**: representa coletividade (classe, grupo, categoria); legitimados: os mesmos do mandado de segurança coletivo (partido político com representação no CN; organização sindical/entidade de classe/associação constituída há 1 ano), acrescidos de Ministério Público e Defensoria Pública.
 - STF adota a posição concretista: julgada a omissão, a Corte determina prazo para elaboração da norma e a forma de exercício do direito até a regulamentação, com efeito inter partes ou erga omnes.
 
+- ⚠️ O direito à licença-paternidade (art. 7º, XIX, CF, complementado pelo art. 10, § 1º, ADCT, que fixa 5 dias até lei regulamentadora) já é **exercitável diretamente via ADCT** — logo, falta interesse processual para impetrar MI individual sobre ele.
+
 > [!quote]- Texto literal: art. 5º, LXXI (CF/88 EC 139, p. 16)
 > LXXI – conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes <mark style="background:#fff88f">à nacionalidade, à soberania e à cidadania</mark>;
-    
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/379?indice=1&materia=370)
+
 #### Complemento: Correntes Concretistas vs. Não Concretista e a Lei 13.300/2016 *(6. Garantias Fundamentais e Ações Co, pp. 46–51)*
 
 - **Pressupostos Constitucionais (art. 5º, LXXI):** **(1) falta (total ou parcial) de norma regulamentadora** de uma **norma constitucional de eficácia limitada** (se já houver norma regulamentadora em vigor, não cabe MI); e **(2) inviabilização do exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania**.
@@ -1892,12 +1964,8 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 
 ### -Habeas Data
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/380?indice=1&materia=370)
 
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q32 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** literalidade — Retificação de dados: habeas data; a certa é "(D) o habeas data."
-> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q32]]
+**A ideia em uma frase:** o *habeas data* serve para <mark style="background:#fff88f">conhecer ou corrigir informação sobre o próprio impetrante</mark> em banco de dados governamental ou de caráter público.
 
 - Finalidade: conhecimento de informações relativas ao próprio impetrante em bancos de dados de entidades governamentais ou de caráter público, ou retificação desses dados quando não se prefira via sigilosa (judicial ou administrativa). Natureza civil; gratuito.
 - Legitimidade ativa: qualquer pessoa física ou jurídica, nacional ou estrangeira. Legitimidade passiva: autoridade pública ou privada detentora do banco de dados de caráter público.
@@ -1914,7 +1982,14 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 > [...]
 >
 > LXXVII – são gratuitas as ações de habeas corpus e habeas data, e, na forma da lei, os atos necessários ao exercício da cidadania;
-    
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q32 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Retificação de dados: habeas data; a certa é "(D) o habeas data."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q32]]
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/380?indice=1&materia=370)
+
 #### Complemento: As 3 Finalidades (Lei 9.507/1997), Súmula 2 do STJ e Tema 290 do STF *(6. Garantias Fundamentais e Ações Co, pp. 52–54)*
 
 - **As 3 Finalidades do Habeas Data (art. 5º, LXXII, *a* e *b*, + art. 7º, III, da Lei 9.507/1997):** **(1) Conhecimento** de informações relativas à **pessoa do impetrante**, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público *(considera-se de caráter público todo registro ou banco de dados contendo informações que sejam ou que possam ser transmitidas a terceiros ou que não sejam de uso privativo do órgão ou entidade produtora ou depositária — ex.: SPC e Serasa)*; **(2) Retificação** de dados inexatos, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo; e **(3) Anotação (Complementação) nos assentamentos do interessado** de contestação ou explicação sobre **dado verdadeiro mas justificável** e que esteja sob pendência judicial ou amigável (prevista no art. 7º, III, da Lei 9.507/1997).
@@ -1943,7 +2018,8 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 
 ### -Ação Popular
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2080?indice=1&materia=370)
+
+**A ideia em uma frase:** na ação popular, <mark style="background:#fff88f">o cidadão</mark> pede ao Judiciário a anulação de ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente ou ao patrimônio histórico e cultural.
 
 - Qualquer cidadão é parte legítima para anular ato lesivo ao patrimônio público (ou de entidade de que o Estado participe), à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural; autor isento de custas e do ônus da sucumbência, salvo má-fé comprovada.
 - Legitimidade passiva: administração pública, beneficiários do ato lesivo e pessoas jurídicas em cujo nome o ato foi praticado.
@@ -1959,6 +2035,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 > **Como cobrou:** Ação Popular — legitimidade dos analfabetos (CF, art. 5º, LXXIII) — Achar que analfabeto não pode propor ação popular (se tiver título de eleitor, é cidadão!); a certa é "(B) III, apenas."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q66]]
 
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2080?indice=1&materia=370)
 
 #### Complemento: Quadro Geral Comparativo dos 5 Remédios Constitucionais *(6. Garantias Fundamentais e Ações Co, pp. 55–58)*
 
@@ -2004,7 +2081,8 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/378?indic
 
 ### - Direitos Sociais e dos Trabalhadores (arts. 6º e 7º da CF/1988)]
 - [ ] status [dom:: 2] [peso:: 2]
-resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/374?indice=1&materia=370)
+
+**A ideia em uma frase:** direitos sociais pedem <mark style="background:#fff88f">prestação do Estado</mark>; a falta de recursos pode ser alegada, desde que demonstrada, mas não contra o mínimo existencial.
 
 - Direitos sociais são de 2ª geração e exigem prestação positiva do Estado. Reserva do possível: alegável pela Administração para justificar a falta de prestação, mediante demonstração objetiva de inexistência de recursos ou ausência de previsão orçamentária — tem como limite o mínimo existencial. STF: "a teoria da reserva do possível não é oponível ao mínimo existencial."
 - Direitos sociais do art. 6º: educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância, assistência aos desamparados.
@@ -2022,6 +2100,8 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/374?indic
 > - FGV, Câmara dos Deputados 2024 (Analista) → projeto que fixa 30 anos para cobrar FGTS não depositado: inconstitucional; vale o prazo do art. 7º, XXIX, de **5 anos** (Tema 608) (gab. B, p. 19).
 > - FGV, Pref. Macaé 2024 (Médico Perito) → art. 7º: redução dos riscos do trabalho por normas de saúde, higiene e segurança (gab. E, p. 21).
 > - FGV, CNU 2025 (Intermediário, Saúde) → com 13 anos não se trabalha nem como aprendiz (gab. A, p. 22).
+
+resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/374?indice=1&materia=370)
 
 #### Aprofundamento: Linha do Tempo das ECs do Art. 6º, Reserva do Possível × Mínimo Existencial e Direitos dos Trabalhadores (Art. 7º) *(7. Direitos Sociais e de Nacionalida, pp. 3–18)*
 
@@ -2207,28 +2287,32 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/375?indic
 
 #### Espécies de Nacionalidade (Brasileiros Natos e Naturalizados
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3247?indice=1&materia=370)
+
+**A ideia em uma frase:** é **nato** quem já nasce com vínculo com o Brasil (pelo solo ou por pai ou mãe brasileira) e **naturalizado** quem <mark style="background:#fff88f">pede a nacionalidade depois</mark>.
 
 Brasileiro nato:
 - Nascido na República Federativa do Brasil, <mark class="prova" style="background:rgba(0,170,170,0.28)">ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país</mark> (⚠️ se estiverem, o filho é estrangeiro mesmo nascendo em solo brasileiro).
-- **Filho adotivo nascido no exterior:** adotado por brasileiro e registrado no órgão consular competente, é **brasileiro nato** (art. 12, I, "c", com o art. 227, § 6º) (Passo Estratégico, PDF 6, p. 5).
-- **Naturalização extraordinária e posse em cargo:** <mark>basta o requerimento</mark>; o reconhecimento tem efeito **declaratório** e retroage à data do pedido (Passo Estratégico, PDF 32, p. 94).
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q43 (gab. D · preliminar)
-> **Trecho usado:** "Nascido na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país"
-> **Como cobrou:** conceito — filho de alemães nascido no Brasil enquanto os pais passeavam a turismo e irmã nascida na Alemanha; a certa é "(D) apenas Adamastor é brasileiro nato e somente ele poderá vir a exercer o cargo desejado"
-> **Lastro:** PDF p. 11 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q43]]
 - Nascido no estrangeiro, de pai ou mãe brasileira, desde que um deles esteja a serviço do Brasil (nesse caso, nato mesmo nascendo fora).
 - Nascido no estrangeiro, de pai ou mãe brasileira sem estarem a serviço do Brasil (nacionalidade potestativa) — nato se: registrado em repartição brasileira competente, ou vier residir no Brasil e optar pela nacionalidade brasileira a qualquer tempo após a maioridade (requisitos não cumulativos).
+- **Filho adotivo nascido no exterior:** adotado por brasileiro e registrado no órgão consular competente, é **brasileiro nato** (art. 12, I, "c", com o art. 227, § 6º) (Passo Estratégico, PDF 6, p. 5).
 
 Brasileiro naturalizado (nacionalidade secundária/derivada):
 - Naturalização ordinária: originários de países de língua portuguesa — residência de 1 ano ininterrupto + idoneidade moral.
 - Naturalização extraordinária: estrangeiros de qualquer nacionalidade, residentes há mais de 15 anos ininterruptos, sem condenação penal, mediante requerimento.
 - STF: cumpridos os requisitos, há direito subjetivo à nacionalidade; o reconhecimento tem efeito declaratório, não constitutivo.
 
+- **Naturalização extraordinária e posse em cargo:** <mark>basta o requerimento</mark>; o reconhecimento tem efeito **declaratório** e retroage à data do pedido (Passo Estratégico, PDF 32, p. 94).
+
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 6)
 > - FGV, TCE-RR 2025 (Auditor) → nascido no exterior, filho de brasileira naturalizada que não estava a serviço do Brasil: pode ser governador, desde que **opte** pela nacionalidade brasileira (gab. A, p. 10).
-        
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q43 (gab. D · preliminar)
+> **Trecho usado:** "Nascido na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país"
+> **Como cobrou:** conceito — filho de alemães nascido no Brasil enquanto os pais passeavam a turismo e irmã nascida na Alemanha; a certa é "(D) apenas Adamastor é brasileiro nato e somente ele poderá vir a exercer o cargo desejado"
+> **Lastro:** PDF p. 11 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q43]]
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3247?indice=1&materia=370)
+
 ##### Quadro Sistemático das Hipóteses de Brasileiro Nato (art. 12, I, *a*, *b* e *c*) e Naturalizado (art. 12, II, *a* e *b*) *(7. Direitos Sociais e de Nacionalida, pp. 24–35)*
 
 | Hipótese (Art. 12, I — Brasileiros Natos) | Critério (*Jus Soli* vs. *Jus Sanguinis*) | Condições Constitucionais Exigidas |
@@ -2285,10 +2369,11 @@ Brasileiro naturalizado (nacionalidade secundária/derivada):
 
 #### Distinções Constitucionais entre Brasileiros Natos e Naturalizados
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3248?indice=1&materia=370)
+
+**A ideia em uma frase:** nato e naturalizado são iguais, e <mark style="background:#fff88f">só a própria Constituição pode diferenciá-los</mark>; a lei não pode.
 
 Privativos de brasileiro nato: Presidente e Vice-Presidente da República; Presidente da Câmara dos Deputados; Presidente do Senado Federal; Ministro do STF; carreira diplomática; oficial das Forças Armadas; Ministro de Estado da Defesa — além do Presidente do CNJ e do TSE (por serem, respectivamente, o Presidente do STF e um ministro do STF). A CF veda que lei infraconstitucional crie outras distinções entre natos e naturalizados.
-        
+
 - **As 4 Únicas Exceções Constitucionais de Tratamento Diferenciado entre Brasileiro Nato e Naturalizado (vedada qualquer distinção por lei infraconstitucional — art. 12, § 2º):**
   1. **Cargos Privativos de Brasileiro Nato (art. 12, § 3º, I a VII — mnemônico *MP3.COM*):** **(M)** **M**inistro do STF *(todos os 11, e por consequência o Presidente do CNJ e os 3 Ministros do STF no TSE)*; **(P3)** os **4 da linha sucessória presidencial**: **P**residente e Vice-**P**residente da República, **P**residente da Câmara dos Deputados *(mas Deputado Federal comum pode ser naturalizado!)* e **P**residente do Senado Federal *(mas Senador comum pode ser naturalizado!)*; **(C)** **C**arreira diplomática; **(O)** **O**ficial das Forças Armadas *(Marinha, Exército e Aeronáutica — cuidado: praças das Forças Armadas e oficiais das Polícias Militares e Corpos de Bombeiros Militares estaduais **não** estão no § 3º)*; e **(M)** **M**inistro de Estado da **Defesa** *(os demais Ministros de Estado, inclusive o das Relações Exteriores/Chanceler se não for da carreira diplomática, podem ser naturalizados!)*.
   2. **Assentos no Conselho da República (art. 89, VII):** reserva de **6 (seis) vagas para cidadãos brasileiros NATOS**, com mais de **35 anos de idade** (sendo 2 nomeados pelo Presidente da República, 2 eleitos pelo Senado Federal e 2 eleitos pela Câmara dos Deputados, todos com mandato de 3 anos, vedada a recondução).
@@ -2311,19 +2396,19 @@ Privativos de brasileiro nato: Presidente e Vice-Presidente da República; Presi
 > - **TRE-PA (2010 · Analista · ID 4000438032 · Gab E · p. 63):** **Ministro do STJ** não é privativo de nato; é nato o nascido no exterior de pai/mãe brasileiro a serviço da RFB.
 > - **PC-AP (2010 · adaptada · ID 4001341369 · Gab C · p. 64):** cargo que **não é privativo de brasileiro nato**: **Ministro do STJ** (privativos: MP3.COM).
 
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3248?indice=1&materia=370)
+
 #### Perda da Nacionalidade
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3260?indice=1&materia=370)
 
-> [!warning]- Gabarito × nota
-> **Gabarito:** FGV 2023 · SEFAZ-MG (Gerais) · Q33, gab. E (oficial, definitivo): "(E) pode ser admitida, considerando que Ana perdeu a nacionalidade brasileira, o que deve ser declarado pela autoridade competente. "
-> **Nota:** traz a redação atual do art. 12 (EC 131/2023; quadro comparativo da reforma neste heading); por ela a resposta seria A.
-> **Pendência:** nenhuma na nota, que está atualizada; a questão é anterior à emenda e fica fora do simulado. · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q33]]
+**A ideia em uma frase:** hoje só se perde a nacionalidade brasileira por <mark style="background:#fff88f">sentença que cancela a naturalização ou por pedido expresso</mark>; adquirir outra nacionalidade não faz perder a brasileira.
 
-Art. 5º, § 4º: perda declarada quando o brasileiro (i) tiver a naturalização cancelada por sentença judicial, por fraude no processo ou atentado contra a ordem constitucional/Estado Democrático (EC 131/23); (ii) fizer pedido expresso de perda da nacionalidade perante autoridade competente, ressalvada situação de apatridia (EC 131/23). A perda não ocorre por ato do Presidente da República, só por sentença judicial (na hipótese de naturalização) ou pelo próprio pedido.
+Art. 12, § 4º: perda declarada quando o brasileiro (i) tiver a naturalização cancelada por sentença judicial, por fraude no processo ou atentado contra a ordem constitucional/Estado Democrático (EC 131/23); (ii) fizer pedido expresso de perda da nacionalidade perante autoridade competente, ressalvada situação de apatridia (EC 131/23). A perda não ocorre por ato do Presidente da República, só por sentença judicial (na hipótese de naturalização) ou pelo próprio pedido.
 - § 5º: a renúncia não impede readquirir a nacionalidade originária, nos termos da lei.
 - Reaquisição da nacionalidade por brasileiro nato que a perdeu: doutrina majoritária diz que volta como naturalizado; STF (desde 1986) entende que volta como nato.
-        
+
+O quadro antes e depois da EC 131/2023 e o texto literal do art. 12, §§ 4º e 5º, estão em [[P1 - Direito Constitucional#Extradição, Deportação, Expulsão e Banimento (da Nacionalidade)]].
+
 > [!example]- Questões FGV — Perda e reaquisição da nacionalidade (PDF 7, cap. 7.2 — 5 questões FGV)
 > - **PM-RJ (2024 · Oficial · ID 4001691944 · Gab C · p. 27):** brasileira nata sem outra nacionalidade pede renúncia expressa: **não é possível**, pois a CF ressalva situações que acarretem **apatridia** (art. 12, § 4º, II, EC 131/2023).
 > - **TRF-1 (2024 · Técnico · ID 4001782773 · Gab B · p. 28):** pedido de perda da nacionalidade por brasileiro nato que **só tem a nacionalidade brasileira**: **não pode ser acolhido** (vedação à apatridia, art. 12, § 4º, II).
@@ -2335,16 +2420,34 @@ Art. 5º, § 4º: perda declarada quando o brasileiro (i) tiver a naturalizaçã
 > - FGV, CGM Niterói 2024 (Auditor) → filha de brasileiros a serviço de empresa **privada**, nunca registrada nem residente: só depois de adquirir a nacionalidade pode renunciar, se tiver outra (gab. D, p. 12).
 > - FGV, CGM Niterói 2024 (Auditor) → nata e naturalizada que obtêm outra nacionalidade **não perdem** a brasileira (gab. E, p. 15).
 
+> [!warning]- Gabarito × nota
+> **Gabarito:** FGV 2023 · SEFAZ-MG (Gerais) · Q33, gab. E (oficial, definitivo): "(E) pode ser admitida, considerando que Ana perdeu a nacionalidade brasileira, o que deve ser declarado pela autoridade competente. "
+> **Nota:** traz a redação atual do art. 12 (EC 131/2023; quadro comparativo da reforma neste heading); por ela a resposta seria A.
+> **Pendência:** nenhuma na nota, que está atualizada; a questão é anterior à emenda e fica fora do simulado. · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q33]]
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3260?indice=1&materia=370)
+
 #### Extradição, Deportação, Expulsão e Banimento (da Nacionalidade)
 - [ ] status [dom:: 1] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1949?indice=1&materia=370)
-- #jurisprudencia 
-- STF, HC 101.269/DF: <mark style="background:rgba(240, 167, 216, 0.55)">não implica disposição de competência legal a delegação, pelo Presidente da República, do ato de expulsão de estrangeiro</mark> ao Ministro de Estado da Justiça — o STF sempre reputou válido o decreto de expulsão firmado por delegação. Cabe ao Judiciário apenas controlar a **legalidade** do ato, não sua oportunidade e conveniência.
+
+**A ideia em uma frase:** deportação e expulsão retiram **estrangeiro**; a extradição entrega a outro Estado quem lá é acusado ou condenado; o banimento, que atingiria o **nacional**, é proibido; e <mark style="background:#fff88f">o brasileiro nato nunca é extraditado</mark>.
+
+- **Distinções Clássicas: Deportação vs. Expulsão vs. Extradição vs. Entrega (TPI):**
+  - **Deportação:** medida administrativa compulsória de retirada de **estrangeiro em situação migratória irregular** (entrada ou estada clandestina/vencida), caso não se retire voluntariamente no prazo fixado (não decorre de prática de crime; regularizada a documentação, pode retornar ao País).
+  - **Expulsão:** retirada compulsória de **estrangeiro que cometeu crime grave/atentado no território nacional**, com impedimento de reingresso por prazo determinado (compete ao Presidente da República, delegável ao Ministro da Justiça — STF, HC 101.269).
+  - **Extradição:** ato de cooperação penal entre dois Estados soberanos pelo qual um Estado entrega indivíduo acusado ou condenado por crime cometido fora de seu território (julgada pelo **STF** — art. 102, I, *g*, cabendo ao **Presidente da República** a decisão final sobre a entrega efetiva após o deferimento pelo STF, vinculado aos compromissos do tratado de extradição).
+  - **Banimento:** expulsão de **nacional** (expressamente **PROIBIDO** pela CF/88 no art. 5º, XLVII, *d*).
+
+**Quem pode ser extraditado**
 - Brasileiro nato nunca é extraditado. Naturalizado só em duas hipóteses: crime comum antes da naturalização, ou envolvimento comprovado em tráfico de entorpecentes a qualquer tempo.
 - ⚠️ Quem perde a nacionalidade nata por pedido expresso (art. 12, § 4º, II) deixa de ser "brasileiro nato" para esse efeito e passa a estar sujeito à extradição (entendimento do STF).
 - Não cabe extradição por crime político ou de opinião — cabe ao STF definir o que é crime político.
+
+**Asilo e refúgio**
 - Asilo político (art. 4º, X): acolhimento de estrangeiro perseguido por seu país ou por terceiro. Refúgio: instituto mais amplo, por fundados temores de perseguição (raça, religião, nacionalidade, grupo social, opinião política).
-        
+
+**Perda da nacionalidade** *(o que mudou em 2023)*
+
 - **Quadro Comparativo da Reforma da Perda da Nacionalidade (EC 131/2023 — Art. 12, §§ 4º e 5º):**
 
 | Aspecto | ANTES da EC 131/2023 | DEPOIS da EC 131/2023 (Regra Vigente!) |
@@ -2353,11 +2456,13 @@ Art. 5º, § 4º: perda declarada quando o brasileiro (i) tiver a naturalizaçã
 | **Art. 12, § 4º, II — Aquisição de outra nacionalidade vs. Pedido Expresso de Perda (atinge NATO e NATURALIZADO)** | Regra geral: o brasileiro que adquirisse voluntariamente outra nacionalidade **perdia automaticamente a nacionalidade brasileira** (salvo reconhecimento de nacionalidade originária estrangeira ou imposição como condição para permanência/exercício de direitos civis — ex.: caso *Cláudia Sobral / HC 133.287*). | **FIM DA PERDA POR AQUISIÇÃO DE OUTRA NACIONALIDADE!** Agora, o brasileiro pode adquirir voluntariamente qualquer outra nacionalidade (passaporte estrangeiro por casamento, investimento ou residência) **SEM perder a nacionalidade brasileira**! A perda no inciso II só ocorre se o brasileiro **fizer PEDIDO EXPRESSO de perda da nacionalidade brasileira perante autoridade brasileira competente**, **ressalvadas situações que acarretem APATRIDIA**! |
 | **Art. 12, § 5º — Reaquisição da Nacionalidade Originária** | Não havia previsão expressa na CF (dependia da Lei de Migração). | **Art. 12, § 5º:** *"A renúncia da nacionalidade, nos termos do inciso II do § 4º deste artigo, **não impede o interessado de readquirir sua nacionalidade brasileira originária**, nos termos da lei."* (Reaquisição no mesmo status anterior!). |
 
-- **Distinções Clássicas: Deportação vs. Expulsão vs. Extradição vs. Entrega (TPI):**
-  - **Deportação:** medida administrativa compulsória de retirada de **estrangeiro em situação migratória irregular** (entrada ou estada clandestina/vencida), caso não se retire voluntariamente no prazo fixado (não decorre de prática de crime; regularizada a documentação, pode retornar ao País).
-  - **Expulsão:** retirada compulsória de **estrangeiro que cometeu crime grave/atentado no território nacional**, com impedimento de reingresso por prazo determinado (compete ao Presidente da República, delegável ao Ministro da Justiça — STF, HC 101.269).
-  - **Extradição:** ato de cooperação penal entre dois Estados soberanos pelo qual um Estado entrega indivíduo acusado ou condenado por crime cometido fora de seu território (julgada pelo **STF** — art. 102, I, *g*, cabendo ao **Presidente da República** a decisão final sobre a entrega efetiva após o deferimento pelo STF, vinculado aos compromissos do tratado de extradição).
-  - **Banimento:** expulsão de **nacional** (expressamente **PROIBIDO** pela CF/88 no art. 5º, XLVII, *d*).
+**Jurisprudência**
+- STF, HC 101.269/DF: <mark style="background:rgba(240, 167, 216, 0.55)">não implica disposição de competência legal a delegação, pelo Presidente da República, do ato de expulsão de estrangeiro</mark> ao Ministro de Estado da Justiça — o STF sempre reputou válido o decreto de expulsão firmado por delegação. Cabe ao Judiciário apenas controlar a **legalidade** do ato, não sua oportunidade e conveniência.
+
+> [!tip]- Lupa: O que mudou com a EC 131/2023 na perda da nacionalidade (art. 12, §§ 4º e 5º)
+> **A ideia em uma frase:** desde a **EC 131/2023**, adquirir outra nacionalidade por naturalização voluntária no exterior **NÃO causa mais perda da nacionalidade brasileira**; o brasileiro nato só perde a nacionalidade se fizer **pedido expresso de renúncia** perante autoridade brasileira (e desde que isso **não gere apatridia**), podendo **readquirir sua nacionalidade originária** depois (§ 5º).
+>
+> **O erro clássico:** cair em alternativa que repete a redação antiga do art. 12, § 4º (falando em *"atividade nociva ao interesse nacional"* ou em *"aquisição de outra nacionalidade, salvo reconhecimento de nacionalidade originária ou imposição para exercício de direitos civis"*), ou esquecer que os cargos de **Ministro do STJ/TST/TSE (advogados)**, **Senador**, **Deputado Federal**, **Governador** e **Prefeito** **NÃO são privativos de brasileiro nato** (só os **Presidentes** da Câmara e do Senado, os Ministros do **STF** e o Ministro de Estado da **Defesa** o são!).
 
 > [!quote]- Texto literal: CF/88, art. 12, §§ 4º e 5º (com a redação da EC 131/2023) *(7. Direitos Sociais e de Nacionalida, pp. 38–42)*
 > § 4º Será declarada a perda da nacionalidade do brasileiro que:
@@ -2365,43 +2470,37 @@ Art. 5º, § 4º: perda declarada quando o brasileiro (i) tiver a naturalizaçã
 > II – fizer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente, ressalvadas situações que acarretem apatridia.
 > § 5º A renúncia da nacionalidade, nos termos do inciso II do § 4º deste artigo, não impede o interessado de readquirir sua nacionalidade brasileira originária, nos termos da lei.
 
-> [!tip]- Lupa: O que mudou com a EC 131/2023 na perda da nacionalidade (art. 12, §§ 4º e 5º)
-> **A ideia em uma frase:** desde a **EC 131/2023**, adquirir outra nacionalidade por naturalização voluntária no exterior **NÃO causa mais perda da nacionalidade brasileira**; o brasileiro nato só perde a nacionalidade se fizer **pedido expresso de renúncia** perante autoridade brasileira (e desde que isso **não gere apatridia**), podendo **readquirir sua nacionalidade originária** depois (§ 5º).
->
-> **O erro clássico:** cair em alternativa que repete a redação antiga do art. 12, § 4º (falando em *"atividade nociva ao interesse nacional"* ou em *"aquisição de outra nacionalidade, salvo reconhecimento de nacionalidade originária ou imposição para exercício de direitos civis"*), ou esquecer que os cargos de **Ministro do STJ/TST/TSE (advogados)**, **Senador**, **Deputado Federal**, **Governador** e **Prefeito** **NÃO são privativos de brasileiro nato** (só os **Presidentes** da Câmara e do Senado, os Ministros do **STF** e o Ministro de Estado da **Defesa** o são!).
-
 > [!example]- Questões FGV — Extradição e nacionalidade (PDF 7, cap. 7.2 — 4 questões FGV)
 > - **PC-MG (2025 · Delegado · ID 4001946082 · Gab C · p. 21):** nascido no Brasil de pai italiano e mãe espanhola a serviço da embaixada da Espanha, condenado por tráfico na Itália: a FGV deu gabarito **C** (indeferida a extradição por ser nato pelo *jus soli*) — ⚠️ **pegadinha/polêmica de banca** anotada no PDF: a mãe estava a serviço de seu país de origem, mas o gabarito definitivo considerou a imunidade de extradição do nato.
 > - **EPE (2024 · Advogado · ID 4001756951 · Gab C · p. 25):** filha de franceses naturalizados brasileiros (que depois perderam a naturalização), nascida na Bélgica a serviço de fábrica chinesa: **caso opte pela nacionalidade brasileira** (nata, art. 12, I, *c*), **não poderá ser extraditada**.
 > - **TRF-1 (2024 · Analista · ID 4001786969 · Gab A · p. 29):** nascida no Brasil de espanhóis a serviço da **embaixada espanhola**: é **estrangeira**, sendo **possível o deferimento da extradição** (art. 5º, LI).
 > - **TJ-MS (2024 · Analista · ID 4001629181 · Gab A · p. 37):** nascida no Brasil de pais paraguaio e argentino em férias, naturalizou-se mexicana na maioridade: **não perdeu a nacionalidade nata** (EC 131/2023) e **não pode ser extraditada**.
 
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1949?indice=1&materia=370)
+- #jurisprudencia 
+
 #### Dos Símbolos e Idioma da República (art. 13 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/6022?indice=1&materia=370)
+
+**A ideia em uma frase:** o idioma oficial é um só (português), os símbolos da República são <mark style="background:#fff88f">quatro</mark> (bandeira, hino, armas e selo nacionais) e os símbolos dos Estados, do DF e dos Municípios são faculdade.
+
+> [!tip]- Lupa: 4 símbolos nacionais fixos, símbolos locais facultativos
+> **A ideia em uma frase:** artigo curto, mas a banca gosta de testar a lista **fechada e literal** do § 1º — são exatamente **4** símbolos da República: **bandeira, hino, armas e selo** nacionais (⚠️ não inclui "brasão" como termo — o texto usa "armas nacionais"). O § 2º é uma **faculdade**, não uma obrigação: Estados/DF/Municípios **podem** ter símbolos próprios (bandeira e hino estaduais/municipais, por exemplo), mas isso não é imposto pela CF.
+> **Um só idioma oficial:** a CF não reconhece línguas indígenas ou de comunidades imigrantes como "co-oficiais" a nível nacional — mas isso não impede que Municípios, por lei própria, oficializem outras línguas em seu território (o que já ocorre em municípios com forte presença indígena ou de colonização alemã/italiana, sem violar o art. 13 — a oficialização municipal soma-se à nacional, não a substitui).
 
 > [!quote]- Texto literal: art. 13, caput e §§ 1º e 2º (Planalto)
 > Art. 13. A língua portuguesa é o idioma oficial da República Federativa do Brasil.
 > § 1º São símbolos da República Federativa do Brasil a bandeira, o hino, as armas e o selo nacionais.
 > § 2º Os Estados, o Distrito Federal e os Municípios poderão ter símbolos próprios.
 
-> [!tip]- Lupa: 4 símbolos nacionais fixos, símbolos locais facultativos
-> **A ideia em uma frase:** artigo curto, mas a banca gosta de testar a lista **fechada e literal** do § 1º — são exatamente **4** símbolos da República: **bandeira, hino, armas e selo** nacionais (⚠️ não inclui "brasão" como termo — o texto usa "armas nacionais"). O § 2º é uma **faculdade**, não uma obrigação: Estados/DF/Municípios **podem** ter símbolos próprios (bandeira e hino estaduais/municipais, por exemplo), mas isso não é imposto pela CF.
-> **Um só idioma oficial:** a CF não reconhece línguas indígenas ou de comunidades imigrantes como "co-oficiais" a nível nacional — mas isso não impede que Municípios, por lei própria, oficializem outras línguas em seu território (o que já ocorre em municípios com forte presença indígena ou de colonização alemã/italiana, sem violar o art. 13 — a oficialização municipal soma-se à nacional, não a substitui).
-        
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/6022?indice=1&materia=370)
+
 ### Direitos Políticos (arts. 14 a 16 da CF/1988)
 
 #### Soberania Popular (Voto, Plebiscito, Referendo, Iniciativa Popular), Alistamento e Elegibilidade
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
-resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1878?indice=1&materia=370)
-        
-> As idades mínimas para se candidatar a cargos eletivos no Brasil são:  
-- **18** anos: Vereador
-- **21** anos: <font color="#ff0000">Deputado federal</font>, estadual ou distrital; prefeito; vice-prefeito; e <mark style="background:rgba(240, 200, 0, 0.2)"><font color="#76923c">juiz de paz</font></mark>
-- **30** anos: Governador e vice-governador de estado e do Distrito Federal
-- **35** anos: Presidente da República, vice-presidente da República e <font color="#ff0000">senador</font>
 
-> **Art. 14, § 5º** O Presidente da República, os Governadores de Estado e do Distrito Federal, os Prefeitos e quem os houver sucedido, ou substituído no curso dos mandatos poderão ser reeleitos para um único período subsequente.
+**A ideia em uma frase:** o povo exerce a soberania votando, sendo votado e decidindo direto (plebiscito, referendo e iniciativa popular); <mark style="background:#fff88f">poder votar não garante poder ser votado</mark>.
 
 - Direitos políticos positivos: participação ativa via plebiscito, referendo, iniciativa popular. Negativos: inelegibilidade, perda e suspensão dos direitos políticos.
 - Plebiscito: consulta antes da edição da norma. Referendo: consulta depois. Iniciativa popular (art. 61, § 2º): projeto de lei subscrito por no mínimo 1% do eleitorado nacional, distribuído por pelo menos 5 Estados, com não menos de 0,3% dos eleitores em cada um (bizu: 1 – 5 – 0,3).
@@ -2410,18 +2509,17 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1878?indi
   - TSE: médicos, dentistas, farmacêuticos e veterinários em serviço militar obrigatório são considerados conscritos.
   - TSE: pessoa com deficiência que não possa cumprir as obrigações eleitorais não se sujeita a sanção.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q44 (gab. C · preliminar)
-> **Trecho usado:** "obrigatório para maiores de 18 anos; facultativo para analfabetos, maiores de 70 anos e maiores de 16 e menores de 18; vedado a estrangeiros"
-> **Como cobrou:** rol — quatro pessoas (61 anos, 16 anos, naturalizada de 30 anos, francesa de 40 anos analfabeta); a certa é "(C) Aloísio e Adalgisa, sendo facultativos para Martin e proibidos para Branca"
-> **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q44]]
 - § 4º: são inelegíveis os inalistáveis e os analfabetos — analfabetos são alistáveis (podem votar) mas não elegíveis (não podem ser votados).
 - Domicílio eleitoral (onde está o título) é diferente de domicílio civil.
 - STF: desfiliação e infidelidade partidária geram perda de mandato apenas no sistema proporcional.
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q56 (gab. B · preliminar)
-> **Trecho usado:** "Sufrágio = capacidade ativa (alistabilidade, votar) + capacidade passiva (elegibilidade, ser votado)."
-> **Como cobrou:** conceito — a certa (B) diz que o sufrágio é "a possibilidade de cada pessoa participar passiva ou ativamente de eleições típicas, exercendo o direito de voto ou se candidatando a cargo público eletivo, além de ativamente também poder participar de plebiscitos e referendos". As erradas inventam: (D) põe "o veto" entre as características do voto; (E) prevê voto "por e-mail institucional junto à Plataforma SouGov"; (C) exige que a pessoa não seja "parte de ação judicial criminal ou de inquérito policial".
-> **Lastro:** PDF p. 19 · Q56
+> As idades mínimas para se candidatar a cargos eletivos no Brasil são:  
+- **18** anos: Vereador
+- **21** anos: <font color="#ff0000">Deputado federal</font>, estadual ou distrital; prefeito; vice-prefeito; e <mark style="background:rgba(240, 200, 0, 0.2)"><font color="#76923c">juiz de paz</font></mark>
+- **30** anos: Governador e vice-governador de estado e do Distrito Federal
+- **35** anos: Presidente da República, vice-presidente da República e <font color="#ff0000">senador</font>
+
+> **Art. 14, § 5º** O Presidente da República, os Governadores de Estado e do Distrito Federal, os Prefeitos e quem os houver sucedido, ou substituído no curso dos mandatos poderão ser reeleitos para um único período subsequente.
 
 - **Aprofundamento: Democracia Semidireta (Lei 9.709/1998), Sistemas Eleitorais e Condições de Elegibilidade (Art. 14, §§ 1º a 3º)** *(8. Direitos Políticos e Partidos Pol, pp. 3–18)*:
   - **Plebiscito vs. Referendo (art. 14, I e II, e Lei 9.709/1998):** ambos são convocados mediante **Decreto Legislativo** do Congresso Nacional (competência exclusiva do art. 49, XV), por proposta de no mínimo **1/3 dos membros de qualquer das Casas**. **Diferença:** o **Plebiscito** é convocado **ANTES** da edição do ato legislativo ou administrativo (e na criação/incorporação/fusão/desmembramento de Estados e Municípios é requisito obrigatório prévio — art. 18, §§ 3º e 4º); o **Referendo** é convocado **DEPOIS** do ato legislativo ou administrativo, cumprindo ao povo ratificá-lo ou rejeitá-lo.
@@ -2456,17 +2554,38 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1878?indi
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 7)
 > - FGV, TCE-TO 2022 (Analista) → analfabeto é inelegível, mas tem direitos políticos (pode votar) (gab. B, p. 16).
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q44 (gab. C · preliminar)
+> **Trecho usado:** "obrigatório para maiores de 18 anos; facultativo para analfabetos, maiores de 70 anos e maiores de 16 e menores de 18; vedado a estrangeiros"
+> **Como cobrou:** rol — quatro pessoas (61 anos, 16 anos, naturalizada de 30 anos, francesa de 40 anos analfabeta); a certa é "(C) Aloísio e Adalgisa, sendo facultativos para Martin e proibidos para Branca"
+> **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q44]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q56 (gab. B · preliminar)
+> **Trecho usado:** "Sufrágio = capacidade ativa (alistabilidade, votar) + capacidade passiva (elegibilidade, ser votado)."
+> **Como cobrou:** conceito — a certa (B) diz que o sufrágio é "a possibilidade de cada pessoa participar passiva ou ativamente de eleições típicas, exercendo o direito de voto ou se candidatando a cargo público eletivo, além de ativamente também poder participar de plebiscitos e referendos". As erradas inventam: (D) põe "o veto" entre as características do voto; (E) prevê voto "por e-mail institucional junto à Plataforma SouGov"; (C) exige que a pessoa não seja "parte de ação judicial criminal ou de inquérito policial".
+> **Lastro:** PDF p. 19 · Q56
+
+resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1878?indice=1&materia=370)
+
 #### Inelegibilidades (Direitos Políticos)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-25
-resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1881?indice=1&materia=370)
 
+**A ideia em uma frase:** inelegibilidade é o impedimento de <mark style="background:#fff88f">ser votado</mark>, não de votar; pode valer para todos os cargos (absoluta) ou só para alguns (relativa).
+
+- Inelegibilidade absoluta: para todos os cargos (ex.: inalistáveis, analfabetos). Relativa: para alguns cargos.
+- Reeleição (§ 5º): Presidente, Governadores, Prefeitos e quem os houver sucedido/substituído no curso do mandato podem se reeleger para um único período subsequente. STF veda o "prefeito itinerante" — impossibilidade de terceiro mandato consecutivo mesmo em Município diferente; quem exerceu dois mandatos consecutivos de chefe do Executivo não pode se candidatar a vice; vices que assumiram o mandato em curso podem se candidatar a mais um mandato.
+- Desincompatibilização (§ 6º): Presidente, Governadores e Prefeitos devem renunciar ao mandato até 6 meses antes do pleito para concorrer a outros cargos (não precisa se for para o mesmo cargo; vices não precisam se desincompatibilizar). Em desmembramento de municípios, exige-se desincompatibilização do município de origem para concorrer no derivado.
+- <mark class="prova" style="background:rgba(0,170,170,0.28)">Inelegibilidade reflexa (§ 7º)</mark>: cônjuge e parentes consanguíneos/afins <mark style="background:rgba(255,0,0,0.25)">até 2º grau</mark> (ou por adoção) do Presidente, Governador ou Prefeito são inelegíveis no território de jurisdição do titular, <mark style="background:rgba(255,0,0,0.25)">salvo se já titulares de mandato eletivo e candidatos à reeleição</mark>. Restrita aos cargos de chefe do Executivo. STF: atinge relações homoafetivas; não se aplica em caso de falecimento. Súmula Vinculante 18: dissolução do vínculo conjugal <mark style="background:rgba(255,0,0,0.25)">no curso do mandato não afasta</mark> a inelegibilidade reflexa.
+- Inelegibilidade do militar (§ 8º): com menos de 10 anos de serviço, deve se afastar da atividade; com mais de 10 anos, é agregado e, se eleito, passa à inatividade na diplomação.
+- Só lei complementar nacional cria novas hipóteses de inelegibilidade (condições de elegibilidade podem vir de lei ordinária federal).
+- Mandato impugnado: Justiça Eleitoral, 15 dias da diplomação, em segredo de justiça.
+- Sucessão x substituição no Executivo, e efeito sobre a reeleição:
 
 | **Tipo de Assunção**                     | **Momento** <br><br>**(em relação ao pleito)** | **Configura 1º mandato de titular?**                   | **Quantas eleições ao cargo de titular ainda poderá disputar?** |
 | ---------------------------------------- | ---------------------------------------------- | ------------------------------------------------------ | --------------------------------------------------------------- |
 | **SUCESSÃO**<br><br>**(Definitiva)**     | Qualquer período (> ou < 6 meses)              | SIM                                                    | 1 vez (apenas no pleito imediato)                               |
 | **SUBSTITUIÇÃO**<br><br>**(Temporária)** | Mais de 6 meses                                | NÃO                                                    | 2 (eleição + reeleição)                                         |
 | **SUBSTITUIÇÃO**<br><br>**(Temporária)** | Menos de 6 meses                               | SIM<br><br>(efeitos de 1º mandato por ficção jurídica) | 1 (apenas a eleição imediata)                                   |
-        
+
 > De acordo com a afirmativa, Selma era Vice-Governadora e **sucedeu** o titular. Ao se tornar Governadora definitiva, ela está exercendo o que a sistemática constitucional considera seu primeiro mandato como titular. Assim, ela pode concorrer em 2026 para um período subsequente, apenas.
  **LEMBRE-SE:**
 
@@ -2479,25 +2598,10 @@ Em resumo, considerando a substituição ou sucessão para o cargo de titular do
 - <mark style="background:rgba(240, 167, 216, 0.55)">Súmula Vinculante 18</mark>: a dissolução do vínculo conjugal no curso do mandato <mark style="background:rgba(255,0,0,0.25)">não afasta</mark> a inelegibilidade reflexa (art. 14, § 7º, CF), **exceto** no caso de falecimento do chefe do Executivo.
 - ⚠️ Vedação à segunda reeleição de Prefeito mesmo que para **Município diverso** ("Prefeito itinerante") — a jurisprudência do STF veda a itinerância para impedir uma terceira eleição consecutiva ao mesmo tipo de cargo.
 
-- Inelegibilidade absoluta: para todos os cargos (ex.: inalistáveis, analfabetos). Relativa: para alguns cargos.
-- Reeleição (§ 5º): Presidente, Governadores, Prefeitos e quem os houver sucedido/substituído no curso do mandato podem se reeleger para um único período subsequente. STF veda o "prefeito itinerante" — impossibilidade de terceiro mandato consecutivo mesmo em Município diferente; quem exerceu dois mandatos consecutivos de chefe do Executivo não pode se candidatar a vice; vices que assumiram o mandato em curso podem se candidatar a mais um mandato.
-- Desincompatibilização (§ 6º): Presidente, Governadores e Prefeitos devem renunciar ao mandato até 6 meses antes do pleito para concorrer a outros cargos (não precisa se for para o mesmo cargo; vices não precisam se desincompatibilizar). Em desmembramento de municípios, exige-se desincompatibilização do município de origem para concorrer no derivado.
-- <mark class="prova" style="background:rgba(0,170,170,0.28)">Inelegibilidade reflexa (§ 7º)</mark>: cônjuge e parentes consanguíneos/afins <mark style="background:rgba(255,0,0,0.25)">até 2º grau</mark> (ou por adoção) do Presidente, Governador ou Prefeito são inelegíveis no território de jurisdição do titular, <mark style="background:rgba(255,0,0,0.25)">salvo se já titulares de mandato eletivo e candidatos à reeleição</mark>. Restrita aos cargos de chefe do Executivo. STF: atinge relações homoafetivas; não se aplica em caso de falecimento. Súmula Vinculante 18: dissolução do vínculo conjugal <mark style="background:rgba(255,0,0,0.25)">no curso do mandato não afasta</mark> a inelegibilidade reflexa.
-- Inelegibilidade do militar (§ 8º): com menos de 10 anos de serviço, deve se afastar da atividade; com mais de 10 anos, é agregado e, se eleito, passa à inatividade na diplomação.
-- Só lei complementar nacional cria novas hipóteses de inelegibilidade (condições de elegibilidade podem vir de lei ordinária federal).
-- Mandato impugnado: Justiça Eleitoral, 15 dias da diplomação, em segredo de justiça.
-- Sucessão x substituição no Executivo, e efeito sobre a reeleição:
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q27 (gab. C · preliminar)
-> **Trecho usado:** "Inelegibilidade reflexa (§ 7º): cônjuge e parentes consanguíneos/afins até 2º grau (ou por adoção) do Presidente, Governador ou Prefeito são inelegíveis no território de jurisdição…"
-> **Como cobrou:** conceito — a (B) diz que o cônjuge e o parente por afinidade de segundo grau de chefe do Executivo são inelegíveis para a Assembleia; a certa (C) trata só a candidatura da servidora, pois a inelegibilidade reflexa vale no território do titular
-> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q27]]
-
-| Assunção | Momento (em relação ao pleito) | Configura 1º mandato de titular? | Eleições ao cargo que ainda pode disputar |
-| --- | --- | --- | --- |
-| Sucessão (definitiva) | qualquer período | Sim | 1 (pleito imediato) |
-| Substituição (temporária) | mais de 6 meses | Não | 2 (eleição + reeleição) |
-| Substituição (temporária) | menos de 6 meses | Sim (ficção jurídica) | 1 (pleito imediato) |
+- **Complemento sobre Elegibilidade dos Militares (art. 14, § 8º, c/c EC 101/2019), Lei da Ficha Limpa (ADC 29 e 30) e AIME (art. 14, §§ 9º a 11)** *(8. Direitos Políticos e Partidos Pol, pp. 18–34)*:
+  - **Elegibilidade do Militar (art. 14, § 8º):** o militar alistável (ou seja, que **não seja conscrito**) é elegível, atendidas duas regras conforme o tempo de serviço: **(I) Se contar MENOS de 10 (dez) anos de serviço:** deverá **afastar-se definitivamente da atividade** (demissão/exoneração no momento do registro da candidatura — TSE); **(II) Se contar MAIS de 10 (dez) anos de serviço:** será **agregado** pela autoridade superior (afastamento temporário remunerado durante a campanha) e, **se eleito, passará automaticamente, no ato da DIPLOMAÇÃO, para a inatividade (reserva remunerada)**! *(Nota: o militar na ativa não pode estar filiado a partido político — art. 142, § 3º, V —, bastando o registro da candidatura após escolha em convenção partidária, salvo se já estiver na reserva/inatividade)*.
+  - **Inelegibilidades Infraconstitucionais (art. 14, § 9º — LC 64/1990 e LC 135/2010, "Lei da Ficha Limpa"):** só **Lei Complementar** pode estabelecer outros casos de inelegibilidade e os prazos de sua cessação, a fim de proteger a probidade administrativa, a moralidade para exercício de mandato considerada a vida pregressa do candidato, e a normalidade e legitimidade das eleições contra a influência do poder econômico ou o abuso do exercício de função, cargo ou emprego na administração direta ou indireta. **Julgados essenciais do STF:** **(1) ADCs 29 e 30 e Tema 387:** a **Lei da Ficha Limpa (LC 135/2010)** é **integralmente constitucional**, aplica-se a fatos anteriores à sua vigência sem violar a irretroatividade e **não ofende a presunção de inocência** ao tornar inelegível por 8 anos quem for condenado por **órgão judicial colegiado** (2ª instância), mesmo antes do trânsito em julgado; **(2) Súmula Vinculante 18:** a dissolução da sociedade ou do vínculo conjugal, **no curso do mandato**, **não afasta a inelegibilidade reflexa** do art. 14, § 7º (salvo morte do titular — Tema 678 / RE 758.461); **(3) Rejeição de contas de Prefeito (Tema 157 / RE 848.826 e Tema 835 / RE 729.744):** compete **exclusivamente à Câmara Municipal** (e não ao Tribunal de Contas, cujo parecer prévio só deixa de prevalecer por decisão de **2/3 dos Vereadores** — art. 31, § 2º) o julgamento tanto das **contas anuais de governo** quanto das **contas de gestão (prefeito ordenador de despesas)** para fins da inelegibilidade do art. 1º, I, *g*, da LC 64/1990, e a mera **decisão do Legislativo por decurso de prazo (aprovação ficta)** não afasta o parecer do TC nem gera inelegibilidade automática!
+  - **Ação de Impugnação de Mandato Eletivo — AIME (art. 14, §§ 10 e 11):** **(a) Prazo decadencial:** **15 (quinze) dias contados da DIPLOMAÇÃO**; **(b) Fundamentos taxativos (3):** **abuso do poder econômico**, **corrupção** ou **fraude**; **(c) Tramitação:** corre em **segredo de justiça** (mas o **julgamento é público**, segundo o STF/TSE), instruída a ação com provas das hipóteses, respondendo o autor, na forma da lei, se temerária ou de manifesta má-fé.
 
 **Inelegibilidade reflexa na jurisprudência do TSE** *(TSE, Coletânea de Entendimentos Jurisprudenciais, "Inelegibilidade reflexa › Generalidades", atualizada em 12/8/2025, p. 1)*
 
@@ -2508,6 +2612,29 @@ Em resumo, considerando a substituição ou sucessão para o cargo de titular do
 - **Casamento posterior não retroage:** o casamento da filha do prefeito reeleito com o prefeito imediatamente anterior, no curso do 1º mandato dele, não atrai a inelegibilidade para o pai, <mark style="background:rgba(240, 200, 0, 0.2)">só para familiares em candidatura posterior</mark>; o contrário seria projetar os efeitos do casamento para o passado. *(AgR-REspEl 060008295, 22/4/2021)*
 - **Vice também conta:** os §§ 5º e 7º alcançam candidatos a vice-presidente, vice-governador e vice-prefeito; é impossível a <mark style="background:rgba(240, 200, 0, 0.2)">alternância de membros do mesmo grupo familiar por três mandatos consecutivos</mark>, mesmo sem suceder o titular. *(AgR-REspe 128, 7/11/2018)*
 - **Três situações do § 7º:** impossibilidade de reeleição dos parentes para o cargo do titular; inelegibilidade dos parentes para disputar outros cargos; e possibilidade de reeleição quando já detentor de mandato. *(AgR-RESPE 20143, 10/11/2016, citando a CTA 24546)*
+
+> [!tip]- Lupa: quando a inelegibilidade reflexa não pega
+> **A ideia em uma frase:** a regra mira o continuísmo de um grupo familiar no comando do Executivo; por isso ela cede quando o vínculo acaba (morte), quando o mandato nunca foi exercido de fato, ou quando o parente já é titular e quer a reeleição.
+>
+> **O passo a passo** (três perguntas, na ordem):
+> 1. **O vínculo ainda existe e o titular exerceu o mandato?** Morte do titular rompe o vínculo (a SV 18 só vale para divórcio no curso do mandato). Mandato que o prefeito nunca assumiu, nem por um dia, não conta como exercido.
+> 2. **O parente concorre no território do titular a cargo que o § 7º alcança?** Cônjuge e parentes até 2º grau são inelegíveis no território do titular; vale para o cargo dele (sem reeleição) e para outros cargos, e o vice também entra na conta de três mandatos seguidos.
+> 3. **Ele já é titular de mandato e candidato à reeleição?** Então a ressalva final do § 7º o livra, inclusive o suplente que já exercia o mandato havia anos.
+>
+> *(exemplo ilustrativo, sem lastro: o prefeito de Vila Nova morre no 2º ano do 2º mandato e a filha quer sucedê-lo. A pergunta não é "houve divórcio?", e sim se a morte rompeu o vínculo e o continuísmo, o que os julgados avaliam pela distância até o pleito.)*
+>
+> **O erro clássico:** aplicar a SV 18 também à morte (ela cede justamente aí); tratar mandato nunca exercido como se fosse mandato cumprido; ou esquecer que a ressalva só protege quem já é titular e candidato à reeleição. Os julgados citados da morte trazem sempre o contexto de tempo e ausência de continuísmo.
+
+> [!quote]- Texto literal: CF/88, art. 14, §§ 5º a 11, e Súmula Vinculante 18 do STF *(8. Direitos Políticos e Partidos Pol, pp. 18–34)*
+> § 5º O Presidente da República, os Governadores de Estado e do Distrito Federal, os Prefeitos e quem os houver sucedido, ou substituído no curso dos mandatos poderão ser reeleitos para um único período subseqüente.
+> § 6º Para concorrerem a outros cargos, o Presidente da República, os Governadores de Estado e do Distrito Federal e os Prefeitos devem renunciar aos respectivos mandatos até seis meses antes do pleito.
+> § 7º São inelegíveis, no território de jurisdição do titular, o cônjuge e os parentes consangüíneos ou afins, até o segundo grau ou por adoção, do Presidente da República, de Governador de Estado ou Território, do Distrito Federal, de Prefeito ou de quem os haja substituído dentro dos seis meses anteriores ao pleito, salvo se já titular de mandato eletivo e candidato à reeleição.
+> § 8º O militar alistável é elegível, atendidas as seguintes condições: I – se contar menos de dez anos de serviço, deverá afastar-se da atividade; II – se contar mais de dez anos de serviço, será agregado pela autoridade superior e, se eleito, passará automaticamente, no ato da diplomação, para a inatividade.
+> § 9º Lei complementar estabelecerá outros casos de inelegibilidade e os prazos de sua cessação, a fim de proteger a probidade administrativa, a moralidade para exercício de mandato considerada vida pregressa do candidato, e a normalidade e legitimidade das eleições contra a influência do poder econômico ou o abuso do exercício de função, cargo ou emprego na administração direta ou indireta.
+> § 10. O mandato eletivo poderá ser impugnado ante a Justiça Eleitoral no prazo de quinze dias contados da diplomação, instruída a ação com provas de abuso do poder econômico, corrupção ou fraude.
+> § 11. A ação de impugnação de mandato tramitará em segredo de justiça, respondendo o autor, na forma da lei, se temerária ou de manifesta má-fé.
+>
+> **Súmula Vinculante 18:** "A dissolução da sociedade ou do vínculo conjugal, no curso do mandato, não afasta a inelegibilidade prevista no § 7º do artigo 14 da Constituição Federal."
 
 > [!quote]- Texto literal: trechos dos acórdãos do TSE (Coletânea, p. 1)
 > **Ratio e interpretação restrita** (AgR-REspEl 060036382): "3. A hipótese de inelegibilidade reflexa tem por objetivo impedir que se formem grupos familiares hegemônicos nas instâncias políticas locais, e as regras que estabelecem tal restrição devem ser interpretadas de maneira restrita, por estarem vinculadas ao exercício de direito fundamental." / "5. O falecimento do mandatário do Poder Executivo extingue os vínculos familiares para fins do disposto no art. 14, § 7º, da Constituição da República, na linha da jurisprudência do Supremo Tribunal Federal, bem como do Tribunal Superior Eleitoral [...]"
@@ -2523,38 +2650,6 @@ Em resumo, considerando a substituição ou sucessão para o cargo de titular do
 > **Vice** (AgR-REspe 128): "Ante a interpretação sistemática dos §§ 5º e 7º do art. 14 da Constituição Federal, verifica-se a impossibilidade de alternância de membros de um mesmo grupo familiar no exercício de cargo majoritário por três mandatos consecutivos. Tais postulados, a toda evidência, alcançam os candidatos aos cargos de vice-presidente, vice-governador e vice-prefeito [...]"
 >
 > **Três situações** (AgR-RESPE 20143): "A regra insculpida no aludido dispositivo constitucional tem aplicação em três situações distintas: 'impossibilidade de reeleição dos parentes para o cargo do titular; inelegibilidade dos parentes para disputar outros cargos; e possibilidade de reeleição quando já detentor de mandato'" (CTA nº 24546).
-
-> [!tip]- Lupa: quando a inelegibilidade reflexa não pega
-> **A ideia em uma frase:** a regra mira o continuísmo de um grupo familiar no comando do Executivo; por isso ela cede quando o vínculo acaba (morte), quando o mandato nunca foi exercido de fato, ou quando o parente já é titular e quer a reeleição.
->
-> **O passo a passo** (três perguntas, na ordem):
-> 1. **O vínculo ainda existe e o titular exerceu o mandato?** Morte do titular rompe o vínculo (a SV 18 só vale para divórcio no curso do mandato). Mandato que o prefeito nunca assumiu, nem por um dia, não conta como exercido.
-> 2. **O parente concorre no território do titular a cargo que o § 7º alcança?** Cônjuge e parentes até 2º grau são inelegíveis no território do titular; vale para o cargo dele (sem reeleição) e para outros cargos, e o vice também entra na conta de três mandatos seguidos.
-> 3. **Ele já é titular de mandato e candidato à reeleição?** Então a ressalva final do § 7º o livra, inclusive o suplente que já exercia o mandato havia anos.
->
-> *(exemplo ilustrativo, sem lastro: o prefeito de Vila Nova morre no 2º ano do 2º mandato e a filha quer sucedê-lo. A pergunta não é "houve divórcio?", e sim se a morte rompeu o vínculo e o continuísmo, o que os julgados avaliam pela distância até o pleito.)*
->
-> **O erro clássico:** aplicar a SV 18 também à morte (ela cede justamente aí); tratar mandato nunca exercido como se fosse mandato cumprido; ou esquecer que a ressalva só protege quem já é titular e candidato à reeleição. Os julgados citados da morte trazem sempre o contexto de tempo e ausência de continuísmo.
-
-> [!info]- Ponte
-> - Neste mesmo heading: a SV 18 e o § 7º já estão nos bullets acima da tabela de sucessão × substituição ([[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]]) e a ressalva da reeleição, que você errou em 24/10 e 23/10 ([[ERRO DIREITO CONSTITUCIONAL#💭 Dúvidas respondidas]]).
-> - [[P1 - Direito Constitucional#Jurisprudência: Executivo, Judiciário e Funções Essenciais]]: o Tema 1.229 (chefia por decisão judicial não transitada em julgado não conta como mandato para a reeleição) segue o mesmo fio do mandato exercido de fato, só que para o § 5º.
-
-- **Complemento sobre Elegibilidade dos Militares (art. 14, § 8º, c/c EC 101/2019), Lei da Ficha Limpa (ADC 29 e 30) e AIME (art. 14, §§ 9º a 11)** *(8. Direitos Políticos e Partidos Pol, pp. 18–34)*:
-  - **Elegibilidade do Militar (art. 14, § 8º):** o militar alistável (ou seja, que **não seja conscrito**) é elegível, atendidas duas regras conforme o tempo de serviço: **(I) Se contar MENOS de 10 (dez) anos de serviço:** deverá **afastar-se definitivamente da atividade** (demissão/exoneração no momento do registro da candidatura — TSE); **(II) Se contar MAIS de 10 (dez) anos de serviço:** será **agregado** pela autoridade superior (afastamento temporário remunerado durante a campanha) e, **se eleito, passará automaticamente, no ato da DIPLOMAÇÃO, para a inatividade (reserva remunerada)**! *(Nota: o militar na ativa não pode estar filiado a partido político — art. 142, § 3º, V —, bastando o registro da candidatura após escolha em convenção partidária, salvo se já estiver na reserva/inatividade)*.
-  - **Inelegibilidades Infraconstitucionais (art. 14, § 9º — LC 64/1990 e LC 135/2010, "Lei da Ficha Limpa"):** só **Lei Complementar** pode estabelecer outros casos de inelegibilidade e os prazos de sua cessação, a fim de proteger a probidade administrativa, a moralidade para exercício de mandato considerada a vida pregressa do candidato, e a normalidade e legitimidade das eleições contra a influência do poder econômico ou o abuso do exercício de função, cargo ou emprego na administração direta ou indireta. **Julgados essenciais do STF:** **(1) ADCs 29 e 30 e Tema 387:** a **Lei da Ficha Limpa (LC 135/2010)** é **integralmente constitucional**, aplica-se a fatos anteriores à sua vigência sem violar a irretroatividade e **não ofende a presunção de inocência** ao tornar inelegível por 8 anos quem for condenado por **órgão judicial colegiado** (2ª instância), mesmo antes do trânsito em julgado; **(2) Súmula Vinculante 18:** a dissolução da sociedade ou do vínculo conjugal, **no curso do mandato**, **não afasta a inelegibilidade reflexa** do art. 14, § 7º (salvo morte do titular — Tema 678 / RE 758.461); **(3) Rejeição de contas de Prefeito (Tema 157 / RE 848.826 e Tema 835 / RE 729.744):** compete **exclusivamente à Câmara Municipal** (e não ao Tribunal de Contas, cujo parecer prévio só deixa de prevalecer por decisão de **2/3 dos Vereadores** — art. 31, § 2º) o julgamento tanto das **contas anuais de governo** quanto das **contas de gestão (prefeito ordenador de despesas)** para fins da inelegibilidade do art. 1º, I, *g*, da LC 64/1990, e a mera **decisão do Legislativo por decurso de prazo (aprovação ficta)** não afasta o parecer do TC nem gera inelegibilidade automática!
-  - **Ação de Impugnação de Mandato Eletivo — AIME (art. 14, §§ 10 e 11):** **(a) Prazo decadencial:** **15 (quinze) dias contados da DIPLOMAÇÃO**; **(b) Fundamentos taxativos (3):** **abuso do poder econômico**, **corrupção** ou **fraude**; **(c) Tramitação:** corre em **segredo de justiça** (mas o **julgamento é público**, segundo o STF/TSE), instruída a ação com provas das hipóteses, respondendo o autor, na forma da lei, se temerária ou de manifesta má-fé.
-
-> [!quote]- Texto literal: CF/88, art. 14, §§ 5º a 11, e Súmula Vinculante 18 do STF *(8. Direitos Políticos e Partidos Pol, pp. 18–34)*
-> § 5º O Presidente da República, os Governadores de Estado e do Distrito Federal, os Prefeitos e quem os houver sucedido, ou substituído no curso dos mandatos poderão ser reeleitos para um único período subseqüente.
-> § 6º Para concorrerem a outros cargos, o Presidente da República, os Governadores de Estado e do Distrito Federal e os Prefeitos devem renunciar aos respectivos mandatos até seis meses antes do pleito.
-> § 7º São inelegíveis, no território de jurisdição do titular, o cônjuge e os parentes consangüíneos ou afins, até o segundo grau ou por adoção, do Presidente da República, de Governador de Estado ou Território, do Distrito Federal, de Prefeito ou de quem os haja substituído dentro dos seis meses anteriores ao pleito, salvo se já titular de mandato eletivo e candidato à reeleição.
-> § 8º O militar alistável é elegível, atendidas as seguintes condições: I – se contar menos de dez anos de serviço, deverá afastar-se da atividade; II – se contar mais de dez anos de serviço, será agregado pela autoridade superior e, se eleito, passará automaticamente, no ato da diplomação, para a inatividade.
-> § 9º Lei complementar estabelecerá outros casos de inelegibilidade e os prazos de sua cessação, a fim de proteger a probidade administrativa, a moralidade para exercício de mandato considerada vida pregressa do candidato, e a normalidade e legitimidade das eleições contra a influência do poder econômico ou o abuso do exercício de função, cargo ou emprego na administração direta ou indireta.
-> § 10. O mandato eletivo poderá ser impugnado ante a Justiça Eleitoral no prazo de quinze dias contados da diplomação, instruída a ação com provas de abuso do poder econômico, corrupção ou fraude.
-> § 11. A ação de impugnação de mandato tramitará em segredo de justiça, respondendo o autor, na forma da lei, se temerária ou de manifesta má-fé.
->
-> **Súmula Vinculante 18:** "A dissolução da sociedade ou do vínculo conjugal, no curso do mandato, não afasta a inelegibilidade prevista no § 7º do artigo 14 da Constituição Federal."
 
 > [!example]- Questões FGV — Inelegibilidades, reeleição, militares e AIME (PDF 8, cap. 8.3 — 15 questões FGV)
 > - **TCE-RR (2025 · Auditor de Controle Externo · ID 4001987401 · Gab D · p. 31):** Governador em 1º mandato: pode se reeleger sem renunciar, mas **para concorrer a outro cargo eletivo deve se desincompatibilizar** (renunciar até 6 meses antes do pleito, art. 14, § 6º).
@@ -2578,13 +2673,21 @@ Em resumo, considerando a substituição ou sucessão para o cargo de titular do
 > - FGV, CGM Cuiabá 2025 (Auditor) → quem não tem mandato só fica inelegível em parte dos entes por **parentesco** (inelegibilidade reflexa) (gab. A, p. 13).
 > - FGV, TCE-TO 2022 (Auditor) → prefeito reeleito não disputa terceiro mandato seguido de prefeito, **nem em outro Município** (gab. C, p. 17).
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q27 (gab. C · preliminar)
+> **Trecho usado:** "Inelegibilidade reflexa (§ 7º): cônjuge e parentes consanguíneos/afins até 2º grau (ou por adoção) do Presidente, Governador ou Prefeito são inelegíveis no território de jurisdição…"
+> **Como cobrou:** conceito — a (B) diz que o cônjuge e o parente por afinidade de segundo grau de chefe do Executivo são inelegíveis para a Assembleia; a certa (C) trata só a candidatura da servidora, pois a inelegibilidade reflexa vale no território do titular
+> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q27]]
+
+> [!info]- Ponte
+> - Neste mesmo heading: a SV 18 e o § 7º já estão nos bullets acima da tabela de sucessão × substituição ([[P1 - Direito Constitucional#Inelegibilidades (Direitos Políticos)]]) e a ressalva da reeleição, que você errou em 24/10 e 23/10 ([[ERRO DIREITO CONSTITUCIONAL#💭 Dúvidas respondidas]]).
+> - [[P1 - Direito Constitucional#Jurisprudência: Executivo, Judiciário e Funções Essenciais]]: o Tema 1.229 (chefia por decisão judicial não transitada em julgado não conta como mandato para a reeleição) segue o mesmo fio do mandato exercido de fato, só que para o § 5º.
+
+resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1881?indice=1&materia=370)
+
 #### Perda e Suspensão dos Direitos Políticos
 - [ ] status [dom:: 2] [peso:: 2]
-resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1882?indice=1&materia=370)
 
-> **Sumula 9 do TSE**: **A suspensão de direitos políticos decorrente de condenação criminal transitada em julgado cessa com o cumprimento ou a extinção da pena, independente de reabilitação ou de prova de reparação dos danos**. 
-
-Ou seja, **ao cumprir sua pena, João recuperou seus direitos políticos**, o que, obviamente, inclui sua capacidade eleitoral passiva, de modo que **poderá concorrer às eleições, desde que observadas as condições de elegibilidade previstas no  §3°, do art. 14, da Constituição Federal.**
+**A ideia em uma frase:** ninguém tem os direitos políticos cassados; eles podem ser <mark style="background:#fff88f">perdidos ou suspensos</mark>, e só nos casos do art. 15.
 
 - Art. 15: veda a cassação de direitos políticos; perda ou suspensão só nos casos do artigo.
 - Perda: cancelamento de naturalização por sentença transitada em julgado; recusa de cumprir obrigação a todos imposta ou prestação alternativa (art. 5º, VIII).
@@ -2592,13 +2695,19 @@ Ou seja, **ao cumprir sua pena, João recuperou seus direitos políticos**, o q
 - Perda tem prazo indeterminado e reaquisição não automática; suspensão tem prazo determinado ou indeterminado e reaquisição automática.
 - Súmula 9/TSE: a suspensão por condenação criminal transitada em julgado cessa com o cumprimento ou extinção da pena, independentemente de reabilitação ou reparação do dano.
 - Art. 16 (anterioridade eleitoral): lei que altera o processo eleitoral entra em vigor na publicação, mas não se aplica a eleição ocorrida até um ano da data de sua vigência.
-        
+
 - **Aprofundamento sobre o Art. 15 (Perda e Suspensão de Direitos Políticos) e o Art. 16 (Anterioridade Eleitoral / Anualidade)** *(8. Direitos Políticos e Partidos Pol, pp. 34–39)*:
   - **Condenação Criminal Transitada em Julgado (art. 15, III — Tema 370 do STF / RE 601.182):** a suspensão dos direitos políticos decorrente de condenação criminal transitada em julgado é **efeito automático da condenação** e **independe da natureza da pena aplicada** — incide **mesmo quando a pena privativa de liberdade é substituída por pena restritiva de direitos** ou beneficiada por suspensão condicional da pena (*sursis*), enquanto durarem seus efeitos! *(Contudo, quanto aos **Deputados Federais e Senadores**, a perda do mandato parlamentar nos termos do art. 55, VI e § 2º, submete-se à decisão da respectiva Casa pela maioria absoluta)*.
   - **Improbidade Administrativa (art. 15, V, c/c art. 37, § 4º):** gera **SUSPENSÃO** (e **nunca** perda ou cassação!) dos direitos políticos (até 14 anos, na Lei 8.429/1992 reformada pela Lei 14.230/2021), exigindo trânsito em julgado.
   - **Princípio da Anterioridade (ou Anualidade) Eleitoral (art. 16 — redação da EC 4/1993):** *"A lei que alterar o processo eleitoral entrará em vigor na data de sua publicação, não se aplicando à eleição que ocorra até um ano da data de sua vigência."*
     - **Cláusula Pétrea Individual (STF, ADI 3.685):** o STF fixou que o art. 16 consagra a **garantia fundamental do devido processo legal eleitoral** e da proteção das minorias contra casuísmos da maioria parlamentar às vésperas do pleito, sendo **cláusula pétrea** (art. 60, § 4º, IV) que **vincula inclusive as Emendas Constitucionais** (e também as **viradas jurisprudenciais do TSE/STF** que alterem regras do processo eleitoral — **Tema 564 / RE 637.485**)!
     - **Vigência imediata × Eficácia diferida (1 ano e 1 dia antes da eleição):** a lei eleitoral **entra em vigor imediatamente na data de sua publicação** (não tem *vacatio legis*), mas sua **eficácia fica suspensa/inaplicável** para qualquer eleição que ocorra dentro de **1 ano** contado de sua vigência.
+
+**Jurisprudência: fim da suspensão depois da pena**
+
+> **Sumula 9 do TSE**: **A suspensão de direitos políticos decorrente de condenação criminal transitada em julgado cessa com o cumprimento ou a extinção da pena, independente de reabilitação ou de prova de reparação dos danos**. 
+
+Ou seja, **ao cumprir sua pena, João recuperou seus direitos políticos**, o que, obviamente, inclui sua capacidade eleitoral passiva, de modo que **poderá concorrer às eleições, desde que observadas as condições de elegibilidade previstas no  §3°, do art. 14, da Constituição Federal.**
 
 > [!quote]- Texto literal: CF/88, arts. 15 e 16 *(8. Direitos Políticos e Partidos Pol, pp. 34–39)*
 > Art. 15. É vedada a cassação de direitos políticos, cuja perda ou suspensão só se dará nos casos de: I – cancelamento da naturalização por sentença transitada em julgado; II – incapacidade civil absoluta; III – condenação criminal transitada em julgado, enquanto durarem seus efeitos; IV – recusa de cumprir obrigação a todos imposta ou prestação alternativa, nos termos do art. 5º, VIII; V – improbidade administrativa, nos termos do art. 37, § 4º.
@@ -2619,22 +2728,12 @@ Ou seja, **ao cumprir sua pena, João recuperou seus direitos políticos**, o q
 > - **TJ-AM (2013 · Analista · ID 1570078470 · Gab A · p. 72):** hipótese de **suspensão** dos direitos políticos: **incapacidade civil absoluta** (art. 15, II); prisão cautelar e ação popular não suspendem.
 > - **TJ-AM (2013 · Analista · ID 1671587902 · Gab C · p. 74):** incorreta (art. 16 — anterioridade eleitoral): lei que altera processo eleitoral entra em vigor na publicação, mas **não se aplica à eleição que ocorra até 1 ano de sua vigência** (e não "somente às já em curso").
 
+resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1882?indice=1&materia=370)
+
 #### Partidos Políticos (art. 17 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
-resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indice=1&materia=370)
-- A formação de **coligação** é faculdade dos partidos políticos para a disputa do pleito (art. 6º, caput, Lei nº 9.504/97), com existência **temporária**, restrita ao processo eleitoral.
-- **Partidos e eleições no STF (Passo Estratégico, PDFs 9 e 32):**
-  - **Candidatura nata:** **não existe**; fere a isonomia entre candidatos e a autonomia partidária (PDF 9, p. 6).
-  - **Doação oculta** (sem individualizar o doador): **inconstitucional** (PDF 9, p. 11; PDF 32, p. 22).
-  - **Votação nominal mínima de 10% do quociente eleitoral** para ocupar vaga proporcional: **constitucional** (PDF 32, p. 110).
-  - **Sobras de vagas:** é constitucional dispensar o partido de ter atingido o quociente eleitoral (PDF 32, p. 110).
-  - **Criação e fusão:** é constitucional não contar assinatura de eleitor filiado a outra legenda e proibir fusão ou incorporação de partido com **menos de 5 anos** (PDF 32, p. 110).
-  - **Federações:** a Lei 14.208/2021 é constitucional, com registro no **mesmo prazo dos partidos**. As formadas em 2022 podem mudar para as eleições de 2026 antes dos 4 anos, sem sanção (PDF 32, p. 110).
 
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q34 (gab. B · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** literalidade — Personalidade jurídica dos partidos; a certa é "(B) adquirem personalidade jurídica na forma da lei civil, devendo posteriormente registrar seus estatutos no Tribunal Superior Eleitoral, sendo a filiação partidária uma condição de elegibilidade."
-> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q34]]
+**A ideia em uma frase:** partido é pessoa jurídica de direito privado, de criação livre: <mark style="background:#fff88f">primeiro o registro civil, depois o estatuto no TSE</mark>.
 
 - Livre criação, fusão, incorporação e extinção, respeitados soberania nacional, regime democrático, pluripartidarismo e direitos fundamentais; pessoas jurídicas de direito privado, com liberdade para estruturação interna.
 - Requisitos (art. 17): caráter nacional; proibição de recursos de entidade ou governo estrangeiro, ou subordinação a estes; prestação de contas à Justiça Eleitoral; funcionamento parlamentar conforme a lei.
@@ -2643,11 +2742,7 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indi
 - Cláusula de barreira (EC 97/2017): acesso gratuito a rádio e TV condicionado a mínimo de 3% dos votos válidos, distribuídos em pelo menos 1/3 dos Estados com no mínimo 2% em cada um, ou eleição de ao menos 15 deputados distribuídos em 1/3 dos Estados.
 - **Janela partidária** (EC 91/2016, regulamentada pela Lei 13.165/15): permite ao detentor de mandato eletivo desligar-se do partido pelo qual foi eleito, em prazo de 30 dias, sem prejuízo do mandato — a desfiliação nesse prazo não conta para a distribuição dos recursos do Fundo Partidário nem para o acesso gratuito a rádio e TV (art. 1º da EC 91).
 
-
-
----
-
-
+- A formação de **coligação** é faculdade dos partidos políticos para a disputa do pleito (art. 6º, caput, Lei nº 9.504/97), com existência **temporária**, restrita ao processo eleitoral.
 
 - **Aprofundamento: Partidos Políticos (Art. 17, §§ 1º a 9º — EC 97/2017, EC 111/2021, EC 117/2022 e EC 133/2024) e Federações Partidárias** *(8. Direitos Políticos e Partidos Pol, pp. 111–125)*:
   - **Aquisição de Personalidade Jurídica (Direito Civil) vs. Registro no TSE (Capacidade Eleitoral/Política — art. 17, § 2º):** os partidos políticos são **pessoas jurídicas de direito privado** (CC, art. 44, V); adquirem **personalidade jurídica na forma da lei civil** (inscrição no Registro Civil das Pessoas Jurídicas) e, **APÓS** adquirirem personalidade jurídica, **registram seus estatutos no Tribunal Superior Eleitoral (TSE)**!
@@ -2663,6 +2758,24 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indi
     - **Candidaturas de Pessoas Pretas e Pardas (art. 17, § 9º — EC 133/2024):** dos recursos oriundos do **FEFC** e da parcela do **fundo partidário** destinada às campanhas eleitorais, **deverá ser destinado o percentual de 30% (trinta por cento) às candidaturas de pessoas pretas e pardas** nos circunscrições que melhor atendam aos interesses e às estratégias partidárias! *(A EC 133/2024 fixou o percentual constitucional unificado de **30%** para candidaturas de pessoas pretas e pardas)*.
   - **Financiamento Eleitoral (STF, ADI 4.650):** é **inconstitucional o financiamento de campanhas eleitorais e partidos políticos por pessoas jurídicas (empresas privadas)**; apenas **pessoas físicas** e os fundos públicos (Fundo Partidário e FEFC) podem financiar campanhas eleitorais no Brasil.
 
+- **Incorporação de partidos (EC 111/2021, art. 3º) e prazo mínimo para fusão/incorporação (STF)** *(PDF 9, p. 3)*:
+  - **EC 111/2021, art. 3º:** nos processos de **incorporação de partidos políticos**, as sanções eventualmente aplicadas aos órgãos partidários regionais e municipais do partido incorporado (inclusive decorrentes de prestações de contas) e a responsabilização de seus antigos dirigentes **não serão aplicadas ao partido incorporador nem a seus novos dirigentes**, **exceto** aos que já integravam o partido incorporado.
+  - **Restrição temporal (STF):** é constitucional norma legal que exige **prazo mínimo de 5 anos de existência** dos partidos para que haja fusão ou incorporação partidária.
+
+**Jurisprudência**
+- **Partidos e eleições no STF (Passo Estratégico, PDFs 9 e 32):**
+  - **Candidatura nata:** **não existe**; fere a isonomia entre candidatos e a autonomia partidária (PDF 9, p. 6).
+  - **Doação oculta** (sem individualizar o doador): **inconstitucional** (PDF 9, p. 11; PDF 32, p. 22).
+  - **Votação nominal mínima de 10% do quociente eleitoral** para ocupar vaga proporcional: **constitucional** (PDF 32, p. 110).
+  - **Sobras de vagas:** é constitucional dispensar o partido de ter atingido o quociente eleitoral (PDF 32, p. 110).
+  - **Criação e fusão:** é constitucional não contar assinatura de eleitor filiado a outra legenda e proibir fusão ou incorporação de partido com **menos de 5 anos** (PDF 32, p. 110).
+  - **Federações:** a Lei 14.208/2021 é constitucional, com registro no **mesmo prazo dos partidos**. As formadas em 2022 podem mudar para as eleições de 2026 antes dos 4 anos, sem sanção (PDF 32, p. 110).
+
+> [!tip]- Lupa: Como não cair nas pegadinhas de Perda vs. Suspensão (art. 15) e Fidelidade Partidária / Coligações (art. 17)
+> **A ideia em uma frase:** no **art. 15**, a cassação de direitos políticos é **absolutamente proibida**, e a **improbidade administrativa (V)**, a **condenação criminal transitada em julgado (III)** e a **incapacidade civil absoluta (II)** geram apenas **SUSPENSÃO** (só geram **PERDA** o cancelamento judicial definitivo da naturalização e a dupla recusa da escusa de consciência do art. 5º, VIII); já no **art. 17**, **coligações só cabem em eleições MAJORITÁRIAS** (nas proporcionais só cabe **Federação Partidária**, com vínculo mínimo de 4 anos), e a **perda de mandato por infidelidade partidária (§ 6º) só atinge os cargos PROPORCIONAIS** (Deputados e Vereadores — **Senador não perde**!).
+>
+> **O erro clássico:** marcar que a improbidade administrativa causa "perda" dos direitos políticos (causa **suspensão**, enquanto causa **perda** da função pública — art. 37, § 4º!), ou dizer que o partido político adquire personalidade jurídica com o registro no TSE (ele adquire personalidade jurídica de direito privado **no cartório civil** e **depois** registra o estatuto no TSE — art. 17, § 2º).
+
 > [!quote]- Texto literal: CF/88, art. 17, *caput*, incisos I a IV e §§ 1º a 9º *(8. Direitos Políticos e Partidos Pol, pp. 111–125)*
 > Art. 17. É livre a criação, fusão, incorporação e extinção de partidos políticos, resguardados a soberania nacional, o regime democrático, o pluripartidarismo, os direitos fundamentais da pessoa humana e observados os seguintes preceitos: I – caráter nacional; II – proibição de recebimento de recursos financeiros de entidade ou governo estrangeiros ou de subordinação a estes; III – prestação de contas à Justiça Eleitoral; IV – funcionamento parlamentar de acordo com a lei.
 > § 1º É assegurada aos partidos políticos autonomia para definir sua estrutura interna e estabelecer regras sobre escolha, formação e duração de seus órgãos permanentes e provisórios e sobre sua organização e funcionamento e para adotar os critérios de escolha e o regime de suas coligações nas eleições majoritárias, vedada a sua celebração nas eleições proporcionais, sem obrigatoriedade de vinculação entre as candidaturas em âmbito nacional, estadual, distrital ou municipal, devendo seus estatutos estabelecer normas de disciplina e fidelidade partidária.
@@ -2674,15 +2787,6 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indi
 > § 7º Os partidos políticos devem aplicar no mínimo 5% (cinco por cento) dos recursos do fundo partidário na criação e na manutenção de programas de promoção e difusão da participação política das mulheres, de acordo com os interesses intrapartidários.
 > § 8º O montante do Fundo Especial de Financiamento de Campanha e da parcela do fundo partidário destinada a campanhas eleitorais, bem como o tempo de propaganda gratuita no rádio e na televisão a ser distribuído pelos partidos às respectivas candidatas, deverão ser de no mínimo 30% (trinta por cento), proporcional ao número de candidatas, e a distribuição deverá ser realizada conforme critérios definidos pelos respectivos órgãos de direção e pelas normas estatutárias, considerados a autonomia e o interesse partidário.
 > § 9º Dos recursos oriundos do Fundo Especial de Financiamento de Campanha e da parcela do fundo partidário destinada às campanhas eleitorais, deverá ser destinado o percentual de 30% (trinta por cento) às candidaturas de pessoas pretas e pardas, nas circunscrições que melhor atendam aos interesses e às estratégias partidárias.
-
-> [!tip]- Lupa: Como não cair nas pegadinhas de Perda vs. Suspensão (art. 15) e Fidelidade Partidária / Coligações (art. 17)
-> **A ideia em uma frase:** no **art. 15**, a cassação de direitos políticos é **absolutamente proibida**, e a **improbidade administrativa (V)**, a **condenação criminal transitada em julgado (III)** e a **incapacidade civil absoluta (II)** geram apenas **SUSPENSÃO** (só geram **PERDA** o cancelamento judicial definitivo da naturalização e a dupla recusa da escusa de consciência do art. 5º, VIII); já no **art. 17**, **coligações só cabem em eleições MAJORITÁRIAS** (nas proporcionais só cabe **Federação Partidária**, com vínculo mínimo de 4 anos), e a **perda de mandato por infidelidade partidária (§ 6º) só atinge os cargos PROPORCIONAIS** (Deputados e Vereadores — **Senador não perde**!).
->
-> **O erro clássico:** marcar que a improbidade administrativa causa "perda" dos direitos políticos (causa **suspensão**, enquanto causa **perda** da função pública — art. 37, § 4º!), ou dizer que o partido político adquire personalidade jurídica com o registro no TSE (ele adquire personalidade jurídica de direito privado **no cartório civil** e **depois** registra o estatuto no TSE — art. 17, § 2º).
-
-- **Incorporação de partidos (EC 111/2021, art. 3º) e prazo mínimo para fusão/incorporação (STF)** *(PDF 9, p. 3)*:
-  - **EC 111/2021, art. 3º:** nos processos de **incorporação de partidos políticos**, as sanções eventualmente aplicadas aos órgãos partidários regionais e municipais do partido incorporado (inclusive decorrentes de prestações de contas) e a responsabilização de seus antigos dirigentes **não serão aplicadas ao partido incorporador nem a seus novos dirigentes**, **exceto** aos que já integravam o partido incorporado.
-  - **Restrição temporal (STF):** é constitucional norma legal que exige **prazo mínimo de 5 anos de existência** dos partidos para que haja fusão ou incorporação partidária.
 
 > [!example]- Questões FGV — Partidos políticos, art. 17 (PDF 9, cap. 9.3 — 4 questões FGV)
 > - **PC-RJ (2021 · Oficial · ID 4000963441 · Gab B · p. 17):** cláusula de barreira para fundo partidário (art. 17, § 3º, II): eleger, nas eleições para a **Câmara dos Deputados**, pelo menos **15 deputados federais** (distribuídos em ao menos 1/3 das UFs).
@@ -2696,6 +2800,13 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indi
 > - FGV, TJ-MT 2024 (Analista) → partido não pode ser regional nem fazer coligação proporcional; pode disciplinar os órgãos provisórios (gab. C, p. 15).
 > - FGV, TJ-AP 2024 (Analista) → coligação cabe para senador (majoritária), sem vinculação com as candidaturas estaduais (gab. A, p. 16).
 > - FGV, Câmara de Fortaleza 2024 (Consultor) → F, V, F: a criação é livre; a autonomia é assegurada; organização paramilitar é vedada (gab. D, p. 17).
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q34 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Personalidade jurídica dos partidos; a certa é "(B) adquirem personalidade jurídica na forma da lei civil, devendo posteriormente registrar seus estatutos no Tribunal Superior Eleitoral, sendo a filiação partidária uma condição de elegibilidade."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q34]]
+
+resumo tec: (https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3187?indice=1&materia=370)
 
 # Bloco B:
 ## - Organização do Estado (arts. 18 a 33);
@@ -2984,10 +3095,7 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 ### Estados Federados - Organização, Competências, Bens (arts. 25 a 28 da CF/1988)
 - [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-23
 
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q32 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** competência — Terras devolutas dos Estados; a certa é "(D) pertencem ao Estado, excluídas apenas aquelas que, por imperativo constitucional e legal, pertencem à União."
-> **Lastro:** PDF p. 8 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q32]]
+**A ideia em uma frase:** o Estado-membro se organiza por Constituição própria e fica com <mark style="background:#fff88f">o que a CF não lhe proíbe</mark> (competência remanescente).
 
 - **Art. 25, caput:** os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios da CF. **§ 1º:** <mark>são reservadas aos Estados as competências que não lhes sejam vedadas</mark> pela CF (competência remanescente). *(p. 28)*
 - **§ 2º:** cabe aos Estados explorar diretamente, ou mediante concessão, os **serviços locais de gás canalizado**, na forma da lei, <mark>vedada a edição de medida provisória</mark> para a sua regulamentação. *(p. 28)*
@@ -2998,11 +3106,6 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 - **Art. 28 — Governador e Vice:** mandato de **4 anos**; eleição no **1º domingo de outubro** (1º turno) e no **último domingo de outubro** (2º turno, se houver) do ano anterior ao término do mandato dos antecessores; <mark>posse em 6 de janeiro</mark> do ano subsequente; no mais, art. 77. *(p. 29)*
 - ⚠️ Nota do PDF: a **EC 111/2021** mudou a posse de 1º para **6 de janeiro**, com aplicação **só a partir das eleições de 2026**. Os eleitos em 2022 tomaram posse em 1º/1/2023 e ficam até a posse dos sucessores, em 6/1/2027. *(p. 29)*
 - **§ 1º:** <mark>perde o mandato o Governador que assumir outro cargo ou função na administração pública direta ou indireta</mark>, ressalvada a posse em virtude de **concurso público** e observado o art. 38, I, IV e V. **§ 2º:** subsídios do Governador, do Vice e dos Secretários de Estado fixados por **lei de iniciativa da Assembleia Legislativa**. *(p. 29)*
-
-> [!quote]- Texto literal: art. 27, caput e § 2º (CF/88 EC 139, p. 28)
-> Art. 27. O número de Deputados à Assembleia Legislativa corresponderá ao triplo da representação do Estado na Câmara dos Deputados e, atingido o número de trinta e seis, será acrescido de tantos quantos forem os Deputados Federais acima de doze.
->
-> § 2º O subsídio dos Deputados Estaduais será fixado por lei de iniciativa da Assembleia Legislativa, na razão de, no máximo, setenta e cinco por cento daquele estabelecido, em espécie, para os Deputados Federais, observado o que dispõem os arts. 39, § 4º, 57, § 7º, 150, II, 153, III, e 153, § 2º, I.
 
 > [!tip]- Lupa: contar deputados estaduais (art. 27)
 > **A ideia em uma frase:** a regra do triplo vale só até 36 cadeiras. Dali em diante o crescimento é de **um por um**, para Assembleias de Estados grandes não explodirem.
@@ -3015,9 +3118,15 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 >
 > **O erro clássico:** triplicar tudo (70 × 3 = 210); somar a partir de 36 **todos** os federais (36 + 70); confundir o limite de 75% do subsídio (estadual sobre federal, art. 27, § 2º) com as faixas de 20% a 75% do vereador sobre o estadual (art. 29, VI).
 
-> [!info]- Ponte
-> - [[P1 - Direito Constitucional#- Poder Executivo (arts. 76 a 91);]]: o art. 28 remete ao **art. 77** (eleição do Presidente) para o resto das regras de eleição do Governador.
-> - [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]: o conceito de regiões metropolitanas, aglomerações urbanas e microrregiões formadas por Municípios limítrofes (art. 25, § 3º) reaparece na exceção do Simples para transporte intermunicipal.
+> [!quote]- Texto literal: art. 27, caput e § 2º (CF/88 EC 139, p. 28)
+> Art. 27. O número de Deputados à Assembleia Legislativa corresponderá ao triplo da representação do Estado na Câmara dos Deputados e, atingido o número de trinta e seis, será acrescido de tantos quantos forem os Deputados Federais acima de doze.
+>
+> § 2º O subsídio dos Deputados Estaduais será fixado por lei de iniciativa da Assembleia Legislativa, na razão de, no máximo, setenta e cinco por cento daquele estabelecido, em espécie, para os Deputados Federais, observado o que dispõem os arts. 39, § 4º, 57, § 7º, 150, II, 153, III, e 153, § 2º, I.
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q32 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** competência — Terras devolutas dos Estados; a certa é "(D) pertencem ao Estado, excluídas apenas aquelas que, por imperativo constitucional e legal, pertencem à União."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q32]]
 
 > [!example]- Questões FGV — Estados Federados e DF: organização, bens e competências, arts. 25 a 28 e 32 (PDF 10, caps. 10.14 e 10.22 — 15 questões FGV)
 > - **TCE-PI (2021 · Auditor de Controle Externo · ID 4000819077 · Gab B · p. 82):** participação estadual na exploração de petróleo/gás (royalties, art. 20, § 1º): são **receitas originárias do Estado**, fiscalizadas pelo **respectivo TCE** (STF).
@@ -3036,8 +3145,23 @@ Bens da União × bens dos Estados (arts. 20 e 26, p. 24–25 e 28)
 > - **TJDFT (2022 · Analista · ID 4001069875 · Gab C · p. 210):** lei estadual autorizando farmácias a vender **artigos de conveniência** (STF, ADI 4.954): **constitucional**, observadas as normas gerais federais (consumo/saúde, art. 24).
 > - **ALE-RJ (2016 · Especialista · ID 1653217142 · Gab D · p. 224):** literalidade do art. 25, § 1º: **são reservadas aos Estados as competências que não lhes sejam vedadas** pela CF (competência residual/remanescente).
 
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#- Poder Executivo (arts. 76 a 91);]]: o art. 28 remete ao **art. 77** (eleição do Presidente) para o resto das regras de eleição do Governador.
+> - [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]]: o conceito de regiões metropolitanas, aglomerações urbanas e microrregiões formadas por Municípios limítrofes (art. 25, § 3º) reaparece na exceção do Simples para transporte intermunicipal.
+
 ### Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-09-23
+
+**A ideia em uma frase:** o Município se organiza por lei orgânica própria, cuida do <mark style="background:#fff88f">interesse local</mark> e é fiscalizado pela Câmara, com auxílio do tribunal de contas.
+
+**Onde está cada assunto:**
+
+| Artigo | Assunto |
+| --- | --- |
+| 29 | lei orgânica, eleição, posse, número e subsídio dos Vereadores |
+| 29-A | teto de despesa da Câmara e crimes de responsabilidade |
+| 30 | competências do Município |
+| 31 | controle externo e contas do Prefeito |
 
 - **Art. 29, caput — lei orgânica:** <mark>votada em dois turnos, com <mark style="background:rgba(255,0,0,0.25)">interstício mínimo de dez dias</mark>, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará</mark>, atendidos os princípios da CF e da Constituição do Estado. *(p. 29)*
 - (I) Prefeito, Vice e Vereadores: mandato de **4 anos**, pleito direto e **simultâneo em todo o País**. (II) Eleição de Prefeito e Vice no **1º domingo de outubro** do ano anterior ao término do mandato; regras do art. 77 (2º turno) nos <mark>Municípios com mais de 200 mil eleitores</mark>. (III) <mark>Posse de Prefeito e Vice em 1º de janeiro</mark> do ano subsequente ao da eleição. *(p. 29)*
@@ -3260,28 +3384,24 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 >
 > IX – promover a proteção do patrimônio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e estadual.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q22 (gab. B · preliminar) e IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q24 (gab. B · oficial)
-> **Trecho usado:** "legislar sobre assuntos de interesse local; (II) suplementar a legislação federal e a estadual no que couber"
-> **Q22 (SEFAZ-GO, 2026) — como cobrou:** troca de termo — voto sobre lei de relicitação de contratos de parceria; a certa é "(B) constitucional, por se tratar de exercício regular de competência suplementar do Município para legislar com vistas a atender ao interesse local"; a (A) e a (D) trocam o ente por "Estado"
-> **Q24 (Guarulhos (Agente de Fiscalização G), 2026) — como cobrou:** conceito — quatro itens V/F (gab. B: V, F, F, V). O primeiro repete o art. 30, I e II: "Compete ao Município legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber". Os outros três são de outros dispositivos (concurso, política urbana, perda do cargo).
-> **Lastro:** Q22: PDF p. 7 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q22]] · Q24: PDF p. 15 · Q24
-
-> [!tip]- Lupa de prova: Municípios - Organização e Competências
-> **O padrão:** o caso pede identificar o ente pela expressão "interesse local", que o texto do voto traz sem dizer o nome. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "competência própria do Estado" e (D) "competência suplementar do Estado"; (E) dá ao Município competência para "editar normas gerais".
-> **Como resolver:** interesse local + suplementar a lei federal e estadual é o art. 30, I e II (Município); as normas gerais de licitação são da União (art. 22, XXVII).
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q48 (gab. D · oficial)
-> **Trecho usado:** "ordenamento territorial, mediante planejamento e controle do uso, parcelamento e ocupação do solo urbano"
-> **Como cobrou:** conceito — a certa (D): "O Município exerce o poder de polícia sobre matérias de interesse local, incluindo posturas e uso do solo"; as erradas exigem autorização da União (A), delegam a particulares por contrato verbal (B), reservam o uso do solo ao governo estadual (C) ou o delegam ao Estado por comunicação verbal (E).
-> **Lastro:** PDF p. 24 · Q48
-
 **Fiscalização do Município (art. 31)** *(p. 32)*
 - **Caput:** <mark>controle externo pelo Poder Legislativo Municipal</mark> e controle interno pelos sistemas do Executivo Municipal, na forma da lei.
 - **§ 1º:** o controle externo da Câmara conta com o auxílio dos **Tribunais de Contas dos Estados ou do Município ou dos Conselhos ou Tribunais de Contas dos Municípios, onde houver**, <mark>vedada sua extinção, criação ou instalação</mark>.
 - **§ 2º:** o **parecer prévio** sobre as contas anuais do Prefeito <mark>só deixa de prevalecer por decisão de dois terços dos membros da Câmara Municipal</mark>.
 - **§ 3º:** as contas ficam, **durante 60 dias**, anualmente, à disposição de **qualquer contribuinte**, que pode questionar-lhes a legitimidade, nos termos da lei.
 - **§ 4º:** <mark>é vedada a criação de Tribunais, Conselhos ou órgãos de Contas Municipais</mark>.
+
+> [!tip]- Lupa: art. 31, quem julga e o que está congelado
+> **A ideia em uma frase:** quem julga as contas do Prefeito é a **Câmara**. O tribunal de contas só **auxilia** com parecer prévio, e o mapa desses órgãos ficou congelado: os que existem ("onde houver") ficam, e novos não podem surgir.
+>
+> **Passo a passo:**
+> 1. O Prefeito presta contas anuais → o órgão de contas competente emite **parecer prévio**.
+> 2. A Câmara julga. O parecer **prevalece**, a menos que **2/3 dos membros** votem contra ele.
+> 3. Paralelamente, as contas ficam **60 dias** abertas a **qualquer contribuinte** (§ 3º).
+> 4. O órgão de contas que auxilia a Câmara é o que já existe (§ 1º, "onde houver"): a CF veda extingui-lo, criá-lo ou instalá-lo (§ 1º) e veda criar novos órgãos municipais de contas (§ 4º).
+> 5. *Exemplo ilustrativo (sem lastro):* Câmara de 15 vereadores. Para derrubar o parecer prévio, são precisos 10 votos. Com 9 votos contra o parecer, ele prevalece.
+>
+> **O erro clássico:** "o Tribunal de Contas julga as contas do Prefeito" (emite parecer; quem julga é a Câmara); "maioria absoluta derruba o parecer" (são 2/3); "o Município pode criar seu Tribunal de Contas" (§ 4º veda); "as contas ficam 30 dias à disposição apenas dos eleitores" (são **60 dias**, para **qualquer contribuinte**).
 
 > [!quote]- Texto literal: art. 31, caput e § 3º (CF/88 EC 139, p. 32)
 > Art. 31. A fiscalização do Município será exercida pelo Poder Legislativo Municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo Municipal, na forma da lei.
@@ -3297,26 +3417,6 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 >
 > § 4º É vedada a criação de Tribunais, Conselhos ou órgãos de Contas Municipais.
 
-> [!tip]- Lupa: art. 31, quem julga e o que está congelado
-> **A ideia em uma frase:** quem julga as contas do Prefeito é a **Câmara**. O tribunal de contas só **auxilia** com parecer prévio, e o mapa desses órgãos ficou congelado: os que existem ("onde houver") ficam, e novos não podem surgir.
->
-> **Passo a passo:**
-> 1. O Prefeito presta contas anuais → o órgão de contas competente emite **parecer prévio**.
-> 2. A Câmara julga. O parecer **prevalece**, a menos que **2/3 dos membros** votem contra ele.
-> 3. Paralelamente, as contas ficam **60 dias** abertas a **qualquer contribuinte** (§ 3º).
-> 4. O órgão de contas que auxilia a Câmara é o que já existe (§ 1º, "onde houver"): a CF veda extingui-lo, criá-lo ou instalá-lo (§ 1º) e veda criar novos órgãos municipais de contas (§ 4º).
-> 5. *Exemplo ilustrativo (sem lastro):* Câmara de 15 vereadores. Para derrubar o parecer prévio, são precisos 10 votos. Com 9 votos contra o parecer, ele prevalece.
->
-> **O erro clássico:** "o Tribunal de Contas julga as contas do Prefeito" (emite parecer; quem julga é a Câmara); "maioria absoluta derruba o parecer" (são 2/3); "o Município pode criar seu Tribunal de Contas" (§ 4º veda); "as contas ficam 30 dias à disposição apenas dos eleitores" (são **60 dias**, para **qualquer contribuinte**).
-
-> [!info]- Ponte
-> - [[P1 - Direito Constitucional#Estados Federados - Organização, Competências, Bens (arts. 25 a 28 da CF/1988)]]: posse de Governador em 6/jan × de Prefeito em 1º/jan; teto de 75% do deputado estadual sobre o federal × faixas de 20–75% do vereador sobre o estadual.
-> - [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]]: o Município está no art. 23 (comum), fora do art. 24 (concorrente), e suplementa pelo art. 30, II.
-> - [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]]: o art. 31 é a versão municipal do controle externo com auxílio de tribunal de contas.
-> - [[P2 - Reforma Tributária#ADCT: distribuição do IBS de 2029 a 2077 (arts. 131 e 132)]]: os recursos do IBS distribuídos nesse período compõem a base de cálculo do art. 29-A.
-> - [[ERRO DIREITO CONSTITUCIONAL#22/09]]: errou em 22/09 (IBAM, Câmara de Paraíba do Sul) a iniciativa da lei de subsídios de Prefeito, Vice e Secretários (art. 29, V).
-> - [[P2 - Direito Tributário#Competência Tributária;]]: o art. 30, III (instituir e arrecadar os tributos do Município) pelo lado tributário.
-> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: a base do teto do art. 29-A (receita tributária e transferências dos arts. 153, § 5º, 158 e 159) pelo lado da repartição.
 > [!example]- Questões FGV — Municípios: Lei Orgânica, Vereadores, interesse local e contas, arts. 29 a 31 (PDF 10, caps. 10.14 e 10.22 — 28 questões FGV)
 > - **TJ-AP (2024 · Analista · ID 4001566653 · Gab D · p. 67):** Lei Orgânica Municipal (art. 29): certas 1 e 2 (**dois turnos**, interstício mínimo de 10 dias, aprovação por **2/3**); errada 3 (é promulgada pela **própria Câmara**, sem sanção do Prefeito).
 > - **Câmara dos Deputados (2023 · Analista · ID 4001486265 · Gab A · p. 70):** organização das funções legislativas e fiscalizadoras da Câmara Municipal: deve constar da **Lei Orgânica**, e não do Regimento Interno (art. 29, XI).
@@ -3346,6 +3446,31 @@ Teto do subsídio do Vereador (art. 29, VI, p. 30)
 > - **CM Salvador (2017 · Tramitação · ID 234143429 · Gab A · p. 223):** lei municipal fixando **tempo máximo em fila de banco**: **constitucional** (assunto de **interesse local**, não se confunde com atividade-fim bancária).
 > - **TCM-SP (2015 · Agente de Fiscalização · ID 1535628968 · Gab E · p. 228):** indeferimento de licença de funcionamento com base em lei de zoneamento municipal: regular exercício do **poder de polícia** (art. 30, VIII); Judiciário controla só legalidade.
 > - **Pref. Cuiabá (2014 · Auditor Fiscal · ID 4000314045 · Gab D · p. 230):** corretas II e III (Municípios suplementam legislação federal/estadual no que couber, art. 30, II); errada I (**não há hierarquia** entre entes federativos).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q22 (gab. B · preliminar) e IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q24 (gab. B · oficial)
+> **Trecho usado:** "legislar sobre assuntos de interesse local; (II) suplementar a legislação federal e a estadual no que couber"
+> **Q22 (SEFAZ-GO, 2026) — como cobrou:** troca de termo — voto sobre lei de relicitação de contratos de parceria; a certa é "(B) constitucional, por se tratar de exercício regular de competência suplementar do Município para legislar com vistas a atender ao interesse local"; a (A) e a (D) trocam o ente por "Estado"
+> **Q24 (Guarulhos (Agente de Fiscalização G), 2026) — como cobrou:** conceito — quatro itens V/F (gab. B: V, F, F, V). O primeiro repete o art. 30, I e II: "Compete ao Município legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber". Os outros três são de outros dispositivos (concurso, política urbana, perda do cargo).
+> **Lastro:** Q22: PDF p. 7 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q22]] · Q24: PDF p. 15 · Q24
+
+> [!tip]- Lupa de prova: Municípios - Organização e Competências
+> **O padrão:** o caso pede identificar o ente pela expressão "interesse local", que o texto do voto traz sem dizer o nome. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (A) "competência própria do Estado" e (D) "competência suplementar do Estado"; (E) dá ao Município competência para "editar normas gerais".
+> **Como resolver:** interesse local + suplementar a lei federal e estadual é o art. 30, I e II (Município); as normas gerais de licitação são da União (art. 22, XXVII).
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q48 (gab. D · oficial)
+> **Trecho usado:** "ordenamento territorial, mediante planejamento e controle do uso, parcelamento e ocupação do solo urbano"
+> **Como cobrou:** conceito — a certa (D): "O Município exerce o poder de polícia sobre matérias de interesse local, incluindo posturas e uso do solo"; as erradas exigem autorização da União (A), delegam a particulares por contrato verbal (B), reservam o uso do solo ao governo estadual (C) ou o delegam ao Estado por comunicação verbal (E).
+> **Lastro:** PDF p. 24 · Q48
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Estados Federados - Organização, Competências, Bens (arts. 25 a 28 da CF/1988)]]: posse de Governador em 6/jan × de Prefeito em 1º/jan; teto de 75% do deputado estadual sobre o federal × faixas de 20–75% do vereador sobre o estadual.
+> - [[P1 - Direito Constitucional#União: Bens e Competências Exclusivas, Privativas, Comuns e Concorrentes (arts. 20 a 24 da CF/1988)]]: o Município está no art. 23 (comum), fora do art. 24 (concorrente), e suplementa pelo art. 30, II.
+> - [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]]: o art. 31 é a versão municipal do controle externo com auxílio de tribunal de contas.
+> - [[P2 - Reforma Tributária#ADCT: distribuição do IBS de 2029 a 2077 (arts. 131 e 132)]]: os recursos do IBS distribuídos nesse período compõem a base de cálculo do art. 29-A.
+> - [[ERRO DIREITO CONSTITUCIONAL#22/09]]: errou em 22/09 (IBAM, Câmara de Paraíba do Sul) a iniciativa da lei de subsídios de Prefeito, Vice e Secretários (art. 29, V).
+> - [[P2 - Direito Tributário#Competência Tributária;]]: o art. 30, III (instituir e arrecadar os tributos do Município) pelo lado tributário.
+> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: a base do teto do art. 29-A (receita tributária e transferências dos arts. 153, § 5º, 158 e 159) pelo lado da repartição.
 
 ## - Intervenção Federal e Estadual (arts. 34 a 36 da CF/1988);
 - [ ] status [dom:: 2] [peso:: 2]
@@ -3441,6 +3566,21 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 ### Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
+**A ideia em uma frase:** o art. 37 diz como a Administração deve agir: segue <mark style="background:#fff88f">cinco princípios expressos</mark> (legalidade, impessoalidade, moralidade, publicidade e eficiência) e regras sobre pessoal, remuneração e contratação.
+
+**Incisos que abaixo aparecem só no texto literal ou na lupa, em linguagem direta:**
+
+| Inciso | Regra |
+| --- | --- |
+| III e IV | concurso vale até 2 anos, prorrogável uma vez por igual período; no prazo do edital, o aprovado tem prioridade sobre novos concursados |
+| X | remuneração só muda por lei específica; revisão geral anual na mesma data e sem distinção de índices |
+| XII | vencimentos do Legislativo e do Judiciário não superam os pagos pelo Executivo |
+| XIII | proibido vincular ou equiparar remunerações |
+| XVIII | administração fazendária e seus servidores fiscais têm, na sua área de competência, precedência sobre os demais setores administrativos |
+| XIX | lei específica **cria** autarquia e **autoriza** empresa pública, sociedade de economia mista e fundação |
+| XXI | licitação é a regra, salvo os casos da legislação |
+| XXII | administrações tributárias têm recursos prioritários e atuam de forma integrada |
+
 *Concurso público (inciso I e jurisprudência), acumulação (XVI-XVII) e responsabilidade civil (§ 6º) já estão detalhados nos headings abaixo ("Agentes Públicos", "Acumulação Remunerada", "Responsabilidade Civil"); o mandato eletivo do servidor (art. 38) já está resumido no heading "Dos Servidores Públicos". Aqui vai o texto literal do caput e o restante dos incisos.*
 
 > [!quote]- Texto literal: art. 37, caput, incisos III a IV, X a XIII, XVIII, XIX, XXI e XXII (Planalto)
@@ -3455,19 +3595,6 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > XIX - somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, definir as áreas de sua atuação;
 > XXI - ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes [...], o qual somente permitirá as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações;
 > XXII - as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, atividades essenciais ao funcionamento do Estado, exercidas por servidores de carreiras específicas, terão recursos prioritários para a realização de suas atividades e atuarão de forma integrada, inclusive com o compartilhamento de cadastros e de informações fiscais, na forma da lei ou convênio.
-
-> [!quote]- Texto literal: STF, RE 905.357, revisão geral anual (art. 37, X) (tese citada no comentário do TEC; sem fonte oficial lida)
-> "A revisão geral anual da remuneração dos servidores públicos depende, cumulativamente, de dotação na Lei Orçamentária Anual e de previsão na Lei de Diretrizes Orçamentárias."
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q30 (gab. D · preliminar)
-> **Trecho usado:** "XVIII - a administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na…"
-> **Como cobrou:** literalidade — a certa é "(D) a administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na forma da lei"
-> **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q30]]
-
-> [!tip]- Lupa de prova: art. 37, XVIII: precedência do fisco
-> **O padrão:** o inciso XVIII volta como a alternativa certa entre trocas de outros incisos do art. 37 (mais de uma prova no heading)
-> **A armadilha:** (C) junta funções de confiança e cargos em comissão no mesmo percentual mínimo; (E) diz que a vedação de acumular não alcança cargo político
-> **Como resolver:** XVIII: precedência da administração fazendária; V: funções de confiança só para efetivos, cargos em comissão com percentual mínimo de carreira
 
 **Incisos que o callout acima não traz** *(CF/88 EC 139, p. 34–35)*
 - **I:** cargos, empregos e funções públicas acessíveis aos brasileiros que preencham os requisitos legais e, na forma da lei, aos estrangeiros. **II:** a investidura depende de <mark>aprovação prévia em concurso público</mark>, de provas ou de provas e títulos, conforme a natureza e a complexidade do cargo, ressalvadas as nomeações para <mark>cargo em comissão declarado em lei de livre nomeação e exoneração</mark>.
@@ -3517,45 +3644,6 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 > [...]
 >
 > XX – depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada;
-
-> [!tip]- Lupa: LIMPE, o teto (XI) e a "escada" salarial que ele cria
-> **A ideia em uma frase:** o caput do art. 37 abre com os **5 princípios expressos** da Administração Pública — mnemônico **LIMPE**: **L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade, **E**ficiência (este último só desde a EC 19/1998). ⚠️ Eficiência **não estava** no texto original de 1988 — é um acréscimo posterior, ponto clássico de pegadinha histórica.
-> - **Impessoalidade** tem duplo sentido: **(1)** a Administração trata a todos sem favoritismo, e **(2)** os atos são imputados ao **órgão**, não à pessoa do agente (é por isso que o § 1º veda nomes/símbolos de autoridades em publicidade institucional — a publicidade é do órgão, não promoção pessoal).
-> - **Teto remuneratório (XI) — uma "escada" de subtetos:** o teto geral é o **subsídio dos Ministros do STF**. Dentro de cada Estado/DF, porém, há subtetos: no Executivo, o subsídio do **Governador**; no Legislativo, o subsídio dos **Deputados Estaduais/Distritais**; no Judiciário (e, por extensão, MP/Procuradorias/Defensoria), o subsídio dos **Desembargadores do TJ**, limitado a **90,25%** do subsídio dos Ministros do STF. Nos Municípios, o subteto único é o subsídio do **Prefeito**.
-> - **XII — vencimentos do Legislativo/Judiciário não superam o Executivo:** regra de **hierarquia interna** de cada ente, diferente do teto do XI (que é um limite **absoluto**, entre entes).
-> - **XIII — vedação de vinculação/equiparação:** a remuneração de um cargo não pode ser definida "por referência" a outro cargo (ex.: "o servidor X ganha o mesmo que o servidor Y, sempre que o Y tiver reajuste") — cada carreira precisa de lei específica própria (inciso X).
-> - **XXI — licitação:** regra, não exceção — "ressalvados os casos especificados em lei" é a única brecha (dispensa/inexigibilidade, tratadas em lei infraconstitucional, não na própria CF).
-> - **XVIII e XXII — precedência da administração fazendária:** dois dispositivos sobre a mesma ideia em momentos diferentes — o fisco tem prioridade administrativa (XVIII, texto original) e, desde a EC 42/2003, também prioridade de **recursos** e dever de **atuação integrada** entre os fiscos dos diferentes entes (XXII) — é a base constitucional do compartilhamento de cadastros entre Receita Federal, Sefaz estaduais e Secretarias municipais de Fazenda.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q34 (gab. E · oficial)
-> **Trecho usado:** "o caput do art. 37 abre com os 5 princípios expressos da Administração Pública — mnemônico LIMPE"
-> **Como cobrou:** rol — a certa (E): "Legalidade, impessoalidade, moralidade, publicidade e eficiência"; as erradas misturam princípios que não estão no caput (hierarquia, oralidade, celeridade, autonomia, oficialidade; comutatividade, gratuidade, provisoriedade; discricionariedade, sigilo, autotutela, supremacia; subsidiariedade, cooperação, informalidade).
-> **Lastro:** PDF p. 19 · Q34
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q50 (gab. A · preliminar)
-> **Trecho usado:** "obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência"
-> **Como cobrou:** conceito — a certa (A) descreve a legalidade administrativa: "enquanto o cidadão comum pode praticar, isento, a priori, de quaisquer sanções, atos livremente e desde que não defesos por lei, o administrador público somente pode fazer o que está previsto nas normas jurídicas brasileiras". As erradas atribuem a outros princípios um conteúdo alheio: (E) eficiência como "compliance"; (D) moralidade unida à "vulnerabilidade"; (C) "reserva legal administrativa" sobre a igualdade. A nota traz aqui os cinco princípios do caput; o sentido de cada um fica fora desta seção.
-> **Lastro:** PDF p. 17 · Q50
-
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q53 (gab. D · preliminar)
-> **Trecho usado:** "o caput do art. 37 abre com os 5 princípios expressos da Administração Pública — mnemônico LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência"
-> **Como cobrou:** conceito — associa cada afirmação ao princípio, "nessa ordem": a certa é "(D) Eficiência, Moralidade, Impessoalidade e Legalidade" (metas e indicadores; uso de bens públicos para fins particulares; publicidade sem promoção pessoal; multa só com lei prévia).
-> **Lastro:** PDF p. 28 · Q53
-
-> [!tip]- Lupa de prova: o que cada princípio do caput significa
-> **O padrão:** pergunta o sentido de um princípio do art. 37, caput (aqui, legalidade) e as demais alternativas põem em outros princípios um conteúdo que não é o deles; a São Vicente Q53 também pedia associar afirmações a princípios (padrão de 2 provas, não confirmado).
-> **A armadilha:** (E) "o princípio da eficiência, relacionado à imprescindibilidade de se agir em conformidade com a lei e com normas de conduta e boas práticas, retrata o compliance" (é conteúdo de legalidade posto na eficiência); (D) moralidade "unindo-se ao princípio da boa-fé objetiva e ao princípio da vulnerabilidade"; (C) "o princípio da reserva legal administrativa sobrepõe-se ao princípio da igualdade".
-> **Como resolver:** recite os cinco do caput (LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência; a eficiência entrou pela EC 19/1998) e desconfie de alternativa que coloque um princípio fora do caput ou o sentido de um princípio em outro. O sentido da legalidade que a certa descreve (particular faz o que a lei não veda; administrador só o que a lei autoriza) não está neste heading da nota; o art. 5º, II tem texto literal na seção de direitos individuais desta nota.
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q18 (gab. B · oficial)
-> **Trecho usado:** "XIII - é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público;"
-> **Como cobrou:** jurisprudência — Subsídio de deputado estadual vinculado ao federal; a certa é "(B) inconstitucional, pois a Constituição da República estabelece que é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público."
-> **Lastro:** PDF p. 5 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q18]]
-
-> [!tip]- Lupa de prova: Vinculação remuneratória
-> **O padrão:** Caso de lei que amarra a remuneração de um agente à de outro, com a pergunta 'constitucional ou não'. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Alternativas que dão a lei como válida pelo teto (art. 37, XI) ou pela irredutibilidade, que não tratam de vinculação.
-> **Como resolver:** Lembre do art. 37, XIII: vincular ou equiparar espécies remuneratórias é vedado.
 
 **Publicidade e transparência (§§ 1º a 3º):** publicidade institucional deve ter caráter **educativo, informativo ou de orientação social** — vedada promoção pessoal (§ 1º); a lei disciplina a participação do usuário (reclamações, acesso a registros administrativos, representação contra abuso — § 3º).
 
@@ -3614,6 +3702,18 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 >
 > § 16. Os órgãos e entidades da administração pública, individual ou conjuntamente, devem realizar avaliação das políticas públicas, inclusive com divulgação do objeto a ser avaliado e dos resultados alcançados, na forma da lei.
 
+> [!quote]- Texto literal: STF, RE 905.357, revisão geral anual (art. 37, X) (tese citada no comentário do TEC; sem fonte oficial lida)
+> "A revisão geral anual da remuneração dos servidores públicos depende, cumulativamente, de dotação na Lei Orçamentária Anual e de previsão na Lei de Diretrizes Orçamentárias."
+
+> [!tip]- Lupa: LIMPE, o teto (XI) e a "escada" salarial que ele cria
+> **A ideia em uma frase:** o caput do art. 37 abre com os **5 princípios expressos** da Administração Pública — mnemônico **LIMPE**: **L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade, **E**ficiência (este último só desde a EC 19/1998). ⚠️ Eficiência **não estava** no texto original de 1988 — é um acréscimo posterior, ponto clássico de pegadinha histórica.
+> - **Impessoalidade** tem duplo sentido: **(1)** a Administração trata a todos sem favoritismo, e **(2)** os atos são imputados ao **órgão**, não à pessoa do agente (é por isso que o § 1º veda nomes/símbolos de autoridades em publicidade institucional — a publicidade é do órgão, não promoção pessoal).
+> - **Teto remuneratório (XI) — uma "escada" de subtetos:** o teto geral é o **subsídio dos Ministros do STF**. Dentro de cada Estado/DF, porém, há subtetos: no Executivo, o subsídio do **Governador**; no Legislativo, o subsídio dos **Deputados Estaduais/Distritais**; no Judiciário (e, por extensão, MP/Procuradorias/Defensoria), o subsídio dos **Desembargadores do TJ**, limitado a **90,25%** do subsídio dos Ministros do STF. Nos Municípios, o subteto único é o subsídio do **Prefeito**.
+> - **XII — vencimentos do Legislativo/Judiciário não superam o Executivo:** regra de **hierarquia interna** de cada ente, diferente do teto do XI (que é um limite **absoluto**, entre entes).
+> - **XIII — vedação de vinculação/equiparação:** a remuneração de um cargo não pode ser definida "por referência" a outro cargo (ex.: "o servidor X ganha o mesmo que o servidor Y, sempre que o Y tiver reajuste") — cada carreira precisa de lei específica própria (inciso X).
+> - **XXI — licitação:** regra, não exceção — "ressalvados os casos especificados em lei" é a única brecha (dispensa/inexigibilidade, tratadas em lei infraconstitucional, não na própria CF).
+> - **XVIII e XXII — precedência da administração fazendária:** dois dispositivos sobre a mesma ideia em momentos diferentes — o fisco tem prioridade administrativa (XVIII, texto original) e, desde a EC 42/2003, também prioridade de **recursos** e dever de **atuação integrada** entre os fiscos dos diferentes entes (XXII) — é a base constitucional do compartilhamento de cadastros entre Receita Federal, Sefaz estaduais e Secretarias municipais de Fazenda.
+
 > [!tip]- Lupa: teto remuneratório (art. 37, XI), os §§ 9º a 12
 > **A ideia em uma frase:** o inciso XI cria o teto, e os §§ 9º a 12 dizem quem mais entra nele, o que fica de fora e como Estados e DF podem trocar os subtetos por um limite único.
 >
@@ -3627,14 +3727,54 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 >
 > **O erro clássico:** dizer que a estatal nunca se submete ao teto (o § 9º submete a que recebe recursos para pessoal ou custeio); tratar qualquer verba como fora do teto (só a indenizatória prevista em lei nacional, § 11); estender o limite único do § 12 aos Vereadores e Deputados, ou aos Municípios (nos Municípios o limite do inciso XI é o subsídio do Prefeito).
 
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q18 (gab. B · oficial)
+> **Trecho usado:** "XIII - é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público;"
+> **Como cobrou:** jurisprudência — Subsídio de deputado estadual vinculado ao federal; a certa é "(B) inconstitucional, pois a Constituição da República estabelece que é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q18]]
+
+> [!tip]- Lupa de prova: Vinculação remuneratória
+> **O padrão:** Caso de lei que amarra a remuneração de um agente à de outro, com a pergunta 'constitucional ou não'. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Alternativas que dão a lei como válida pelo teto (art. 37, XI) ou pela irredutibilidade, que não tratam de vinculação.
+> **Como resolver:** Lembre do art. 37, XIII: vincular ou equiparar espécies remuneratórias é vedado.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 12)
+> - FGV, TCE-PA 2024 (Auditor) → princípio implícito que limita a autotutela e embasa o fato consumado: **segurança jurídica** (gab. C, p. 47).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q30 (gab. D · preliminar)
+> **Trecho usado:** "XVIII - a administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na…"
+> **Como cobrou:** literalidade — a certa é "(D) a administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na forma da lei"
+> **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q30]]
+
+> [!tip]- Lupa de prova: art. 37, XVIII: precedência do fisco
+> **O padrão:** o inciso XVIII volta como a alternativa certa entre trocas de outros incisos do art. 37 (mais de uma prova no heading)
+> **A armadilha:** (C) junta funções de confiança e cargos em comissão no mesmo percentual mínimo; (E) diz que a vedação de acumular não alcança cargo político
+> **Como resolver:** XVIII: precedência da administração fazendária; V: funções de confiança só para efetivos, cargos em comissão com percentual mínimo de carreira
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q34 (gab. E · oficial)
+> **Trecho usado:** "o caput do art. 37 abre com os 5 princípios expressos da Administração Pública — mnemônico LIMPE"
+> **Como cobrou:** rol — a certa (E): "Legalidade, impessoalidade, moralidade, publicidade e eficiência"; as erradas misturam princípios que não estão no caput (hierarquia, oralidade, celeridade, autonomia, oficialidade; comutatividade, gratuidade, provisoriedade; discricionariedade, sigilo, autotutela, supremacia; subsidiariedade, cooperação, informalidade).
+> **Lastro:** PDF p. 19 · Q34
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q50 (gab. A · preliminar)
+> **Trecho usado:** "obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência"
+> **Como cobrou:** conceito — a certa (A) descreve a legalidade administrativa: "enquanto o cidadão comum pode praticar, isento, a priori, de quaisquer sanções, atos livremente e desde que não defesos por lei, o administrador público somente pode fazer o que está previsto nas normas jurídicas brasileiras". As erradas atribuem a outros princípios um conteúdo alheio: (E) eficiência como "compliance"; (D) moralidade unida à "vulnerabilidade"; (C) "reserva legal administrativa" sobre a igualdade. A nota traz aqui os cinco princípios do caput; o sentido de cada um fica fora desta seção.
+> **Lastro:** PDF p. 17 · Q50
+
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q53 (gab. D · preliminar)
+> **Trecho usado:** "o caput do art. 37 abre com os 5 princípios expressos da Administração Pública — mnemônico LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência"
+> **Como cobrou:** conceito — associa cada afirmação ao princípio, "nessa ordem": a certa é "(D) Eficiência, Moralidade, Impessoalidade e Legalidade" (metas e indicadores; uso de bens públicos para fins particulares; publicidade sem promoção pessoal; multa só com lei prévia).
+> **Lastro:** PDF p. 28 · Q53
+
+> [!tip]- Lupa de prova: o que cada princípio do caput significa
+> **O padrão:** pergunta o sentido de um princípio do art. 37, caput (aqui, legalidade) e as demais alternativas põem em outros princípios um conteúdo que não é o deles; a São Vicente Q53 também pedia associar afirmações a princípios (padrão de 2 provas, não confirmado).
+> **A armadilha:** (E) "o princípio da eficiência, relacionado à imprescindibilidade de se agir em conformidade com a lei e com normas de conduta e boas práticas, retrata o compliance" (é conteúdo de legalidade posto na eficiência); (D) moralidade "unindo-se ao princípio da boa-fé objetiva e ao princípio da vulnerabilidade"; (C) "o princípio da reserva legal administrativa sobrepõe-se ao princípio da igualdade".
+> **Como resolver:** recite os cinco do caput (LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência; a eficiência entrou pela EC 19/1998) e desconfie de alternativa que coloque um princípio fora do caput ou o sentido de um princípio em outro. O sentido da legalidade que a certa descreve (particular faz o que a lei não veda; administrador só o que a lei autoriza) não está neste heading da nota; o art. 5º, II tem texto literal na seção de direitos individuais desta nota.
+
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Agentes Públicos e Concurso Público (art. 37)]] e [[P1 - Direito Constitucional#Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)]]: concurso, incisos XVI e XVII e perda do cargo, já resumidos, agora com o texto literal dos incisos ao lado.
 > - [[P1 - Direito Constitucional#Responsabilidade Civil do Estado (art. 37, § 6º)]]: o § 6º, com o restante dos parágrafos aqui.
 > - [[P1 - Direito Constitucional#Dos Servidores Públicos (arts. 39 a 41 da CF/1988)]]: o art. 40 (RPPS) e o art. 41, citados nos §§ 10 a 15.
 > - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: o inciso XXII (administrações tributárias) convive com o sigilo do art. 198 do CTN.
-
-> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 12)
-> - FGV, TCE-PA 2024 (Auditor) → princípio implícito que limita a autotutela e embasa o fato consumado: **segurança jurídica** (gab. C, p. 47).
 
 #### Complemento Jurisprudencial: Nepotismo (SV 13 e Cargos Políticos — Tema 1.000), Prescrição de Ressarcimento ao Erário (Temas 666, 897 e 899) e Teto em Acumulação Lícita (Temas 377 e 384) *(10. Aula 05 - Administração Pública, pp. 3–37)*
 
@@ -3710,22 +3850,14 @@ No caso de **desobediência a ordem ou decisão judiciária** (art. 34, VI), g
 
 ### Dos Servidores Públicos (arts. 39 a 41 da CF/1988)
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
-Resumo tec:
-- #tec/resumo 
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2981).
 
-![[Pasted image 20260820121822.png|957]]
+**A ideia em uma frase:** servidor efetivo ganha <mark style="background:#fff88f">estabilidade após três anos de exercício e avaliação especial</mark> e, depois disso, só perde o cargo nos casos do art. 41; o art. 39 cuida da remuneração e o art. 38, de quem assume mandato eletivo.
 
-- #jurisprudencia 
-**Pontos importantes a serem destacados sobre os cargos em comissão:**
-1. Natureza: Os cargos em comissão são de livre nomeação e exoneração, destinados às atribuições de direção, chefia e assessoramento (Art. 37, V, CF/88).
-2. Proporcionalidade: O STF tem entendido que deve haver proporcionalidade entre o número de cargos efetivos e comissionados. O número de cargos em comissão não pode superar o de cargos efetivos.
-3. Percentual mínimo: A Constituição estabelece que um percentual mínimo dos cargos em comissão deve ser preenchido por servidores de carreira (Art. 37, V, CF/88).
-4. Criação por lei: Os cargos em comissão devem ser criados por lei, que deve especificar suas atribuições e responsabilidades.
-5. Limitação de funções: O STF tem reiteradamente decidido que cargos em comissão não podem ser criados para o desempenho de funções meramente técnicas ou operacionais.
-6. Ausência de estabilidade: Os ocupantes de cargos em comissão não adquirem estabilidade, podendo ser exonerados a qualquer momento.
-7. Controle jurisdicional: O STF tem exercido controle sobre a criação indiscriminada de cargos em comissão, exigindo que haja justificativa plausível para sua existência e que suas atribuições sejam compatíveis com a natureza do cargo.
+**Art. 38 (mandato eletivo), Art. 39 (sistema remuneratório) e Art. 41 (estabilidade)**
 
+- **Art. 39** *(CF/88 EC 139, p. 37–38)*: cada ente institui <mark>conselho de política de administração e remuneração de pessoal</mark> (caput). A fixação dos padrões de vencimento observa a natureza, o grau de responsabilidade e a complexidade dos cargos, os requisitos de investidura e as peculiaridades dos cargos (§ 1º). ⚠️ As escolas de governo do § 2º são da União, dos Estados e do DF; o texto não cita os Municípios. Aplicam-se aos servidores ocupantes de cargo público os incisos IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX do art. 7º (§ 3º).
+- **§§ 4º, 5º, 6º e 8º:** membro de Poder, detentor de mandato eletivo, Ministros de Estado e <mark>Secretários Estaduais e Municipais</mark> são remunerados <mark>exclusivamente por subsídio em parcela única</mark>, sem gratificação, adicional, abono, prêmio ou verba de representação, observado o art. 37, X e XI (§ 4º); lei pode estabelecer a relação entre a maior e a menor remuneração (§ 5º); os Poderes publicam anualmente os valores de subsídio e de remuneração (§ 6º); a remuneração de servidores em carreira pode ser fixada por subsídio (§ 8º).
+- **Art. 41** *(CF/88 EC 139, p. 40–41)*: são estáveis <mark>após três anos de efetivo exercício</mark> os nomeados para cargo de provimento efetivo por concurso; é condição a <mark>avaliação especial de desempenho</mark> por comissão instituída para essa finalidade (§ 4º). O estável só perde o cargo por <mark>sentença judicial transitada em julgado</mark>, <mark>processo administrativo com ampla defesa</mark> ou <mark>avaliação periódica de desempenho</mark>, na forma de lei complementar e com ampla defesa (§ 1º). Demissão invalidada por sentença: <mark>reintegração</mark>; o eventual ocupante da vaga, se estável, é reconduzido ao cargo de origem sem indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço (§ 2º). Cargo extinto ou declarado desnecessário: <mark>disponibilidade com remuneração proporcional</mark> ao tempo de serviço, até o adequado aproveitamento (§ 3º).
 
 - Art. 39, § 7º: os entes (inclusive Municípios) podem usar a economia de despesas correntes em cada esfera de governo para aplicar em programas de qualidade e produtividade, incluindo prêmios ou incentivos.
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">Art. 39, § 9º (EC 103/2019): proíbe a incorporação de vantagens de caráter temporário</mark> ou vinculadas ao exercício de cargo em comissão ou de função de confiança à remuneração do cargo efetivo.
@@ -3740,36 +3872,32 @@ Resumo tec:
   - ⚠️ **Não se estende** às outras carreiras, nem por analogia: elas seguem seu estatuto ou a CLT até a lei nacional.
 - **Concurso, teto, acumulação e fato consumado:** a jurisprudência do mesmo caderno está em [[P1 - Direito Administrativo#Acesso a cargos e concurso público (art. 37, I a IV e VIII)]].
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q11 (gab. E · oficial)
-> **Trecho usado:** "Mandato eletivo do servidor (art. 38)"
-> **Como cobrou:** literalidade — Servidor efetivo eleito para cargo municipal (art. 38 da CF); a certa é "(E) Poder Executivo ou do Poder Legislativo municipal, neste último caso se não houver compatibilidade de horários, será afastada do cargo efetivo, mas pode optar pela remuneração."
-> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q11]]
+> [!important] Atualização Jurisprudencial Obrigatória (STF, ADI 2.135 — Julgamento de Mérito em 2024): Fim da Obrigatoriedade Constitucional do Regime Jurídico Único (RJU) a partir da EC 19/1998!
+> Em 2007, o STF havia deferido medida cautelar na **ADI 2.135** para suspender, por aparente vício formal, a redação dada pela **EC 19/1998** ao *caput* do **art. 39 da CF/88** (que extinguia a obrigatoriedade do Regime Jurídico Único — RJU — e criava os conselhos de política de administração e remuneração de pessoal). Contudo, no **julgamento definitivo de mérito da ADI 2.135 (concluído em novembro de 2024)**, o Plenário do STF **julgou IMPROCEDENTE a ação (revogando a liminar de 2007)** e declarou **CONSTITUCIONAL a redação dada pela EC 19/1998 ao art. 39, *caput*, da CF/88** (modulando os efeitos para preservar os vínculos anteriores)!
+> - **Como responder na prova:** **(1) Redação constitucional vigente do art. 39, *caput* (EC 19/1998, validada pelo mérito da ADI 2.135):** *"A União, os Estados, o Distrito Federal e os Municípios instituirão conselho de política de administração e remuneração de pessoal, integrado por servidores designados pelos respectivos Poderes"* — **não há mais obrigatoriedade constitucional de Regime Jurídico Único (RJU)** para novas contratações na Administração direta, autárquica e fundacional (desde que previsto em lei do ente e respeitado o concurso público); **(2) Se a questão cobrar expressamente o texto originário de 1988 ou a antiga cautelar da ADI 2.135:** mencionava a instituição de *"regime jurídico único e planos de carreira para os servidores da administração pública direta, das autarquias e das fundações públicas"*. *(10. Aula 05 - Administração Pública, pp. 29–31)*
 
-> [!tip]- Lupa de prova: Servidor efetivo eleito para cargo municipal (art. 38 da CF)
-> **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 3 prova(s) de outras bancas e tem 2 entrada(s) suas no caderno de erros.
-> **A armadilha:** **(A)** dispensa o afastamento no Executivo; **(B)** e **(C)** negam a opção; **(D)** diz que o Vereador é **sempre** afastado.
-> **Como resolver:** volte ao trecho da nota: "Mandato eletivo do servidor (art. 38)".
+- #jurisprudencia 
+**Pontos importantes a serem destacados sobre os cargos em comissão:**
+1. Natureza: Os cargos em comissão são de livre nomeação e exoneração, destinados às atribuições de direção, chefia e assessoramento (Art. 37, V, CF/88).
+2. Proporcionalidade: O STF tem entendido que deve haver proporcionalidade entre o número de cargos efetivos e comissionados. O número de cargos em comissão não pode superar o de cargos efetivos.
+3. Percentual mínimo: A Constituição estabelece que um percentual mínimo dos cargos em comissão deve ser preenchido por servidores de carreira (Art. 37, V, CF/88).
+4. Criação por lei: Os cargos em comissão devem ser criados por lei, que deve especificar suas atribuições e responsabilidades.
+5. Limitação de funções: O STF tem reiteradamente decidido que cargos em comissão não podem ser criados para o desempenho de funções meramente técnicas ou operacionais.
+6. Ausência de estabilidade: Os ocupantes de cargos em comissão não adquirem estabilidade, podendo ser exonerados a qualquer momento.
+7. Controle jurisdicional: O STF tem exercido controle sobre a criação indiscriminada de cargos em comissão, exigindo que haja justificativa plausível para sua existência e que suas atribuições sejam compatíveis com a natureza do cargo.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q27 (gab. C · preliminar)
-> **Trecho usado:** "Mandato eletivo do servidor (art. 38): mandato eletivo federal, estadual ou distrital afasta o servidor do cargo, que passa a receber a remuneração do mandato.…"
-> **Como cobrou:** conceito — servidora cônjuge de prefeito candidata a deputada estadual; a certa é "(C) apenas ela poderá se filiar e se candidatar ao mandato pretendido; se eleita, ficará afastada do cargo efetivo e seu tempo de serviço será contado para todos os efeitos legais, exceto para promoção por merecimento"; a (D) é a regra do vereador
-> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q27]]
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q9 (gab. A · oficial)
-> **Trecho usado:** "Art. 39, § 9º (EC 103/2019): proíbe a incorporação de vantagens de caráter temporário…"
-> **Como cobrou:** literalidade — vedação constitucional absoluta à incorporação de função de confiança/cargo em comissão ao cargo efetivo
-> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q9]]
-
-> [!tip]- Lupa de prova: Vedação à incorporação de função/cargo em comissão (art. 39, § 9º)
-> **O padrão:** ATRFB 2023 Q9, literalidade do art. 39, § 9º (EC 103/2019); esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). O heading dos servidores tem 5 provas, as outras sobre outros pontos.
-> **A armadilha:** Admitir incorporação mediante lei complementar, lei ordinária ou previsão no regime jurídico da categoria.
-> **Como resolver:** O art. 39, § 9º proíbe expressamente a incorporação de vantagens temporárias ou de função/comissão à remuneração do cargo efetivo — sem exceção legal.
-
-**Art. 38 (mandato eletivo), Art. 39 (sistema remuneratório) e Art. 41 (estabilidade)**
-
-- **Art. 39** *(CF/88 EC 139, p. 37–38)*: cada ente institui <mark>conselho de política de administração e remuneração de pessoal</mark> (caput). A fixação dos padrões de vencimento observa a natureza, o grau de responsabilidade e a complexidade dos cargos, os requisitos de investidura e as peculiaridades dos cargos (§ 1º). ⚠️ As escolas de governo do § 2º são da União, dos Estados e do DF; o texto não cita os Municípios. Aplicam-se aos servidores ocupantes de cargo público os incisos IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX do art. 7º (§ 3º).
-- **§§ 4º, 5º, 6º e 8º:** membro de Poder, detentor de mandato eletivo, Ministros de Estado e <mark>Secretários Estaduais e Municipais</mark> são remunerados <mark>exclusivamente por subsídio em parcela única</mark>, sem gratificação, adicional, abono, prêmio ou verba de representação, observado o art. 37, X e XI (§ 4º); lei pode estabelecer a relação entre a maior e a menor remuneração (§ 5º); os Poderes publicam anualmente os valores de subsídio e de remuneração (§ 6º); a remuneração de servidores em carreira pode ser fixada por subsídio (§ 8º).
-- **Art. 41** *(CF/88 EC 139, p. 40–41)*: são estáveis <mark>após três anos de efetivo exercício</mark> os nomeados para cargo de provimento efetivo por concurso; é condição a <mark>avaliação especial de desempenho</mark> por comissão instituída para essa finalidade (§ 4º). O estável só perde o cargo por <mark>sentença judicial transitada em julgado</mark>, <mark>processo administrativo com ampla defesa</mark> ou <mark>avaliação periódica de desempenho</mark>, na forma de lei complementar e com ampla defesa (§ 1º). Demissão invalidada por sentença: <mark>reintegração</mark>; o eventual ocupante da vaga, se estável, é reconduzido ao cargo de origem sem indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço (§ 2º). Cargo extinto ou declarado desnecessário: <mark>disponibilidade com remuneração proporcional</mark> ao tempo de serviço, até o adequado aproveitamento (§ 3º).
+> [!tip]- Lupa: art. 41, perder o cargo, reintegração e disponibilidade
+> **A ideia em uma frase:** a estabilidade protege o servidor efetivo contra demissão fora das três hipóteses do § 1º, e o art. 41 prevê o que acontece se a demissão for anulada (§ 2º) ou se o cargo acabar (§ 3º).
+>
+> **Passo a passo:**
+> 1. *Adquirir:* cargo de provimento efetivo, concurso público, três anos de efetivo exercício e avaliação especial de desempenho por comissão (caput e § 4º).
+> 2. *Perder:* só por sentença judicial transitada em julgado, por processo administrativo com ampla defesa ou por avaliação periódica de desempenho na forma de lei complementar, com ampla defesa (§ 1º, I a III).
+> 3. *Demissão anulada por sentença:* o servidor é reintegrado; quem ocupava a vaga, se estável, volta ao cargo de origem sem indenização, é aproveitado em outro cargo ou fica em disponibilidade com remuneração proporcional ao tempo de serviço (§ 2º).
+> 4. *Cargo extinto ou declarado desnecessário:* disponibilidade com remuneração proporcional ao tempo de serviço, até o adequado aproveitamento em outro cargo (§ 3º).
+>
+> *Exemplo ilustrativo (sem lastro):* um estável é demitido por PAD e a Justiça anula a demissão. Ele volta ao cargo (§ 2º); quem tinha sido nomeado para a vaga, se estável, é reconduzido, aproveitado em outro cargo ou posto em disponibilidade.
+>
+> **O erro clássico:** dizer que o estável só perde o cargo por sentença ou por processo administrativo e esquecer a avaliação periódica de desempenho (§ 1º, III), que foi o item que você errou no CEBRASPE; tratar a disponibilidade como remuneração integral (é proporcional ao tempo de serviço); e trocar os três anos de exercício por outro prazo.
 
 > [!quote]- Texto literal: art. 38, caput e incisos I a V (CF/88 EC 139, p. 37)
 > Art. 38. Ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplicam-se as seguintes disposições:
@@ -3783,16 +3911,6 @@ Resumo tec:
 > IV – em qualquer caso que exija o afastamento para o exercício de mandato eletivo, seu tempo de serviço será contado para todos os efeitos legais, exceto para promoção por merecimento;
 >
 > V – na hipótese de ser segurado de regime próprio de previdência social, permanecerá filiado a esse regime, no ente federativo de origem.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q41 (gab. D · preliminar)
-> **Trecho usado:** "Vereador acumula cargo e mandato se houver compatibilidade de horários (recebendo as duas remunerações) ou opta por uma, afastando-se do cargo, se não houver"
-> **Como cobrou:** exceção — pede a alternativa que não se aplica ao servidor com mandato eletivo; a certa é a (D): "Investido no mandato de Vereador, o servidor público perceberá as vantagens de seu cargo, emprego ou função, somada à do cargo eletivo, mas sem direito a férias e 13º (décimo terceiro) salário cumulativamente" (não menciona a compatibilidade de horários e acrescenta uma restrição que o inciso III não tem). A, B, C e E reproduzem os incisos V, II, IV e I.
-> **Lastro:** PDF p. 14 · Q41
-
-> [!tip]- Lupa de prova: mandato eletivo do servidor: só o inciso III pede compatibilidade de horários
-> **O padrão:** pede a exceção sobre o art. 38 e quatro alternativas repetem os incisos V, II, IV e I quase palavra por palavra; a errada mexe só no inciso do Vereador (padrão de 1 prova, não confirmado).
-> **A armadilha:** (D) "Investido no mandato de Vereador, o servidor público perceberá as vantagens de seu cargo, emprego ou função, somada à do cargo eletivo, mas sem direito a férias e 13º (décimo terceiro) salário cumulativamente" — tira a condição "havendo compatibilidade de horários" e põe uma restrição a férias e 13º que o inciso não traz.
-> **Como resolver:** confronte cada alternativa com o texto literal do art. 38 (logo acima): o Vereador só acumula as vantagens do cargo com a remuneração do mandato havendo compatibilidade de horários; sem ela, aplica-se a regra do Prefeito (inciso II: afasta-se do cargo e pode optar pela remuneração).
 
 > [!quote]- Texto literal: art. 39, caput e §§ 1º a 9º (CF/88 EC 139, p. 37–38)
 > Art. 39. A União, os Estados, o Distrito Federal e os Municípios instituirão conselho de política de administração e remuneração de pessoal, integrado por servidores designados pelos respectivos Poderes.
@@ -3840,31 +3958,25 @@ Resumo tec:
 >
 > (* NE do Senado, rodapé da p. 40: ver art. 36, II, da EC nº 103/2019.)
 
-> [!tip]- Lupa: art. 41, perder o cargo, reintegração e disponibilidade
-> **A ideia em uma frase:** a estabilidade protege o servidor efetivo contra demissão fora das três hipóteses do § 1º, e o art. 41 prevê o que acontece se a demissão for anulada (§ 2º) ou se o cargo acabar (§ 3º).
->
-> **Passo a passo:**
-> 1. *Adquirir:* cargo de provimento efetivo, concurso público, três anos de efetivo exercício e avaliação especial de desempenho por comissão (caput e § 4º).
-> 2. *Perder:* só por sentença judicial transitada em julgado, por processo administrativo com ampla defesa ou por avaliação periódica de desempenho na forma de lei complementar, com ampla defesa (§ 1º, I a III).
-> 3. *Demissão anulada por sentença:* o servidor é reintegrado; quem ocupava a vaga, se estável, volta ao cargo de origem sem indenização, é aproveitado em outro cargo ou fica em disponibilidade com remuneração proporcional ao tempo de serviço (§ 2º).
-> 4. *Cargo extinto ou declarado desnecessário:* disponibilidade com remuneração proporcional ao tempo de serviço, até o adequado aproveitamento em outro cargo (§ 3º).
->
-> *Exemplo ilustrativo (sem lastro):* um estável é demitido por PAD e a Justiça anula a demissão. Ele volta ao cargo (§ 2º); quem tinha sido nomeado para a vaga, se estável, é reconduzido, aproveitado em outro cargo ou posto em disponibilidade.
->
-> **O erro clássico:** dizer que o estável só perde o cargo por sentença ou por processo administrativo e esquecer a avaliação periódica de desempenho (§ 1º, III), que foi o item que você errou no CEBRASPE; tratar a disponibilidade como remuneração integral (é proporcional ao tempo de serviço); e trocar os três anos de exercício por outro prazo.
+> [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q11 (gab. E · oficial)
+> **Trecho usado:** "Mandato eletivo do servidor (art. 38)"
+> **Como cobrou:** literalidade — Servidor efetivo eleito para cargo municipal (art. 38 da CF); a certa é "(E) Poder Executivo ou do Poder Legislativo municipal, neste último caso se não houver compatibilidade de horários, será afastada do cargo efetivo, mas pode optar pela remuneração."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q11]]
 
-> [!info]- Ponte
-> - [[ERRO DIREITO CONSTITUCIONAL#CEBRASPE]]: seu erro registrado sobre a perda do cargo do estável e a avaliação periódica de desempenho (art. 41, § 1º, III).
-> - [[P1 - Direito Constitucional#Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)]]: o bullet sobre perda do cargo do estável, com a redução de despesa com pessoal, está nesse heading.
+> [!tip]- Lupa de prova: Servidor efetivo eleito para cargo municipal (art. 38 da CF)
+> **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 3 prova(s) de outras bancas e tem 2 entrada(s) suas no caderno de erros.
+> **A armadilha:** **(A)** dispensa o afastamento no Executivo; **(B)** e **(C)** negam a opção; **(D)** diz que o Vereador é **sempre** afastado.
+> **Como resolver:** volte ao trecho da nota: "Mandato eletivo do servidor (art. 38)".
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q24 (gab. B · oficial)
-> **Trecho usado:** "O estável só perde o cargo por sentença judicial transitada em julgado, processo administrativo com ampla defesa"
-> **Como cobrou:** conceito — quarto item de V/F (gab. B: V, F, F, V): "O servidor estável perde o cargo por sentença judicial transitada em julgado ou processo administrativo com ampla defesa" (V). Os outros itens são de outros dispositivos (art. 30, art. 37, II e art. 182).
-> **Lastro:** PDF p. 15 · Q24
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q9 (gab. A · oficial)
+> **Trecho usado:** "Art. 39, § 9º (EC 103/2019): proíbe a incorporação de vantagens de caráter temporário…"
+> **Como cobrou:** literalidade — vedação constitucional absoluta à incorporação de função de confiança/cargo em comissão ao cargo efetivo
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q9]]
 
-> [!important] Atualização Jurisprudencial Obrigatória (STF, ADI 2.135 — Julgamento de Mérito em 2024): Fim da Obrigatoriedade Constitucional do Regime Jurídico Único (RJU) a partir da EC 19/1998!
-> Em 2007, o STF havia deferido medida cautelar na **ADI 2.135** para suspender, por aparente vício formal, a redação dada pela **EC 19/1998** ao *caput* do **art. 39 da CF/88** (que extinguia a obrigatoriedade do Regime Jurídico Único — RJU — e criava os conselhos de política de administração e remuneração de pessoal). Contudo, no **julgamento definitivo de mérito da ADI 2.135 (concluído em novembro de 2024)**, o Plenário do STF **julgou IMPROCEDENTE a ação (revogando a liminar de 2007)** e declarou **CONSTITUCIONAL a redação dada pela EC 19/1998 ao art. 39, *caput*, da CF/88** (modulando os efeitos para preservar os vínculos anteriores)!
-> - **Como responder na prova:** **(1) Redação constitucional vigente do art. 39, *caput* (EC 19/1998, validada pelo mérito da ADI 2.135):** *"A União, os Estados, o Distrito Federal e os Municípios instituirão conselho de política de administração e remuneração de pessoal, integrado por servidores designados pelos respectivos Poderes"* — **não há mais obrigatoriedade constitucional de Regime Jurídico Único (RJU)** para novas contratações na Administração direta, autárquica e fundacional (desde que previsto em lei do ente e respeitado o concurso público); **(2) Se a questão cobrar expressamente o texto originário de 1988 ou a antiga cautelar da ADI 2.135:** mencionava a instituição de *"regime jurídico único e planos de carreira para os servidores da administração pública direta, das autarquias e das fundações públicas"*. *(10. Aula 05 - Administração Pública, pp. 29–31)*
+> [!tip]- Lupa de prova: Vedação à incorporação de função/cargo em comissão (art. 39, § 9º)
+> **O padrão:** ATRFB 2023 Q9, literalidade do art. 39, § 9º (EC 103/2019); esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). O heading dos servidores tem 5 provas, as outras sobre outros pontos.
+> **A armadilha:** Admitir incorporação mediante lei complementar, lei ordinária ou previsão no regime jurídico da categoria.
+> **Como resolver:** O art. 39, § 9º proíbe expressamente a incorporação de vantagens temporárias ou de função/comissão à remuneração do cargo efetivo — sem exceção legal.
 
 > [!example]- Questões FGV — Servidores públicos: regime, subsídio, incorporação e estabilidade, arts. 39 e 41 (PDF 11, cap. 11.10 — 15 questões FGV)
 > - **TRF-1 (2024 · Técnico · ID 4001782374 · Gab D · p. 103):** incorporação de função de confiança ou cargo em comissão à remuneração permanente: **vedada** tanto para efetivos quanto para comissionados (art. 39, § 9º, EC 103/2019).
@@ -3886,15 +3998,40 @@ Resumo tec:
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 12)
 > - FGV, Pref. Canaã dos Carajás 2025 (Analista) → cargo extinto: servidor estável em disponibilidade, com remuneração **proporcional ao tempo de serviço** (gab. C, p. 51).
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q27 (gab. C · preliminar)
+> **Trecho usado:** "Mandato eletivo do servidor (art. 38): mandato eletivo federal, estadual ou distrital afasta o servidor do cargo, que passa a receber a remuneração do mandato.…"
+> **Como cobrou:** conceito — servidora cônjuge de prefeito candidata a deputada estadual; a certa é "(C) apenas ela poderá se filiar e se candidatar ao mandato pretendido; se eleita, ficará afastada do cargo efetivo e seu tempo de serviço será contado para todos os efeitos legais, exceto para promoção por merecimento"; a (D) é a regra do vereador
+> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q27]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q41 (gab. D · preliminar)
+> **Trecho usado:** "Vereador acumula cargo e mandato se houver compatibilidade de horários (recebendo as duas remunerações) ou opta por uma, afastando-se do cargo, se não houver"
+> **Como cobrou:** exceção — pede a alternativa que não se aplica ao servidor com mandato eletivo; a certa é a (D): "Investido no mandato de Vereador, o servidor público perceberá as vantagens de seu cargo, emprego ou função, somada à do cargo eletivo, mas sem direito a férias e 13º (décimo terceiro) salário cumulativamente" (não menciona a compatibilidade de horários e acrescenta uma restrição que o inciso III não tem). A, B, C e E reproduzem os incisos V, II, IV e I.
+> **Lastro:** PDF p. 14 · Q41
+
+> [!tip]- Lupa de prova: mandato eletivo do servidor: só o inciso III pede compatibilidade de horários
+> **O padrão:** pede a exceção sobre o art. 38 e quatro alternativas repetem os incisos V, II, IV e I quase palavra por palavra; a errada mexe só no inciso do Vereador (padrão de 1 prova, não confirmado).
+> **A armadilha:** (D) "Investido no mandato de Vereador, o servidor público perceberá as vantagens de seu cargo, emprego ou função, somada à do cargo eletivo, mas sem direito a férias e 13º (décimo terceiro) salário cumulativamente" — tira a condição "havendo compatibilidade de horários" e põe uma restrição a férias e 13º que o inciso não traz.
+> **Como resolver:** confronte cada alternativa com o texto literal do art. 38 (logo acima): o Vereador só acumula as vantagens do cargo com a remuneração do mandato havendo compatibilidade de horários; sem ela, aplica-se a regra do Prefeito (inciso II: afasta-se do cargo e pode optar pela remuneração).
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q24 (gab. B · oficial)
+> **Trecho usado:** "O estável só perde o cargo por sentença judicial transitada em julgado, processo administrativo com ampla defesa"
+> **Como cobrou:** conceito — quarto item de V/F (gab. B: V, F, F, V): "O servidor estável perde o cargo por sentença judicial transitada em julgado ou processo administrativo com ampla defesa" (V). Os outros itens são de outros dispositivos (art. 30, art. 37, II e art. 182).
+> **Lastro:** PDF p. 15 · Q24
+
+> [!info]- Ponte
+> - [[ERRO DIREITO CONSTITUCIONAL#CEBRASPE]]: seu erro registrado sobre a perda do cargo do estável e a avaliação periódica de desempenho (art. 41, § 1º, III).
+> - [[P1 - Direito Constitucional#Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)]]: o bullet sobre perda do cargo do estável, com a redução de despesa com pessoal, está nesse heading.
+
+![[Pasted image 20260820121822.png|957]]
+
+Resumo tec:
+- #tec/resumo 
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2981).
+
 #### Art. 40 da CF/1988 (regime próprio de previdência social, RPPS)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q39 (gab. E · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** literalidade — Regime previdenciário de comissionado e temporário; a certa é "(E) regime geral de previdência social, em ambos os casos, o que não poderia ser excepcionado pelo Município Beta."
-> **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q39]]
-
-*(CF/88 EC 139, p. 38–40)*
+**A ideia em uma frase:** o regime próprio (RPPS) é só para o <mark style="background:#fff88f">servidor titular de cargo efetivo</mark>; quem ocupa apenas cargo em comissão, cargo temporário, mandato eletivo ou emprego público fica no Regime Geral.
 
 O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributivo e solidário</mark>, com contribuição do ente, dos servidores ativos, dos aposentados e dos pensionistas, e critérios que preservem o <mark>equilíbrio financeiro e atuarial</mark> (caput).
 
@@ -3991,18 +4128,17 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 >
 > X – parâmetros para apuração da base de cálculo e definição de alíquota de contribuições ordinárias e extraordinárias.
 
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: o art. 149, § 1º, é a base da contribuição do servidor para o RPPS (e o § 1º-A, o caso de déficit atuarial).
-> - [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]]: os §§ 10, 11, 14 e 15 do art. 37 remetem ao art. 40.
-> - [[P1 - Direito Constitucional#Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)]]: acumulação de proventos e aposentadorias pelo RGPS e pelo RPPS.
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q39 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Regime previdenciário de comissionado e temporário; a certa é "(E) regime geral de previdência social, em ambos os casos, o que não poderia ser excepcionado pelo Município Beta."
+> **Lastro:** PDF p. 9 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q39]]
 
 > [!example]- Cobrado em prova: FGV, TCE-ES 2023 (questão do PDF Const. 22, p. 22–23)
 > - Atuário de entidade fechada de previdência complementar que toma posse no TCE-ES em 2022, aos 50 anos: <mark>pode se aposentar voluntariamente aos 65</mark>, cumpridos os demais requisitos (gab. A). Distratores: continuar no RGPS por ser atividade técnica (vai para o regime próprio); contar o tempo na entidade fechada como serviço público (é atividade privada); exigir que ele prove os recolhimentos do ex-empregador (a obrigação é do empregador); inconstitucionalidade automática de ajuste local sem a lei complementar federal.
 
-
 > [!example]- Questões FGV — RPPS e aposentadoria do servidor, art. 40 (PDF 11, cap. 11.10 — 9 questões FGV)
 > - **PC-MG (2025 · Delegado · ID 4001946056 · Gab E · p. 86):** literalidade do art. 40, § 22 (EC 103/2019): **vedada a instituição de novos RPPS**; LC federal estabelecerá normas gerais para os já existentes.
-> - **Câmara dos Deputados (2023 · Técnico · ID 4001492389 · Gab B · p. 132):** agente socioeducativa estadual: embora não integre a segurança pública do art. 144, pode ter aposentadoria especial por **LC do próprio Estado** (art. 40, § 4º-C — risco/agentes químicos, físicos ou biológicos).
+> - **Câmara dos Deputados (2023 · Técnico · ID 4001492389 · Gab B · p. 132):** agente socioeducativa estadual: embora não integre a segurança pública do art. 144, pode ter aposentadoria especial por **LC do próprio Estado** (art. 40, § 4º-B; o § 4º-C é o dos expostos a agentes químicos, físicos e biológicos).
 > - **CGE-SC (2023 · Auditor do Estado · ID 4001321380 · Gab E · p. 134):** idade mínima de aposentadoria voluntária no RPPS (art. 40, § 1º, III, EC 103/2019): na **União, 62 anos (mulher) e 65 anos (homem)**; nos Estados/DF/Municípios, conforme **emenda às respectivas CE/LOM**.
 > - **ALE-RJ (2016 · Procurador · ID 36411965 · Gab D · p. 165):** **paridade** entre ativos e inativos: prevista apenas em **regras de transição** (EC 41/2003 e EC 47/2005), passível de alteração por emenda constitucional.
 > - **ALE-RJ (2016 · Procurador · ID 36438739 · Gab B · p. 166):** servidor que completa requisitos para aposentadoria voluntária e permanece na ativa faz jus ao **abono de permanência** (art. 40, § 19).
@@ -4013,6 +4149,13 @@ O RPPS dos servidores titulares de cargos efetivos tem caráter <mark>contributi
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 12)
 > - FGV, TCE-RR 2025 (Auditor) → lei municipal pode pôr comissionado no RGPS e dar critério próprio ao servidor com deficiência; **não** pode criar RPPS novo (gab. D, p. 44).
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: o art. 149, § 1º, é a base da contribuição do servidor para o RPPS (e o § 1º-A, o caso de déficit atuarial).
+> - [[P1 - Direito Constitucional#Disposições Gerais (Administração Pública - arts. 37 e 38 da CF/1988)]]: os §§ 10, 11, 14 e 15 do art. 37 remetem ao art. 40.
+> - [[P1 - Direito Constitucional#Acumulação Remunerada de Cargos, Empregos e Funções (art. 37, XVI e XVII)]]: acumulação de proventos e aposentadorias pelo RGPS e pelo RPPS.
+
+*(CF/88 EC 139, p. 38–40)*
 
 ### Organização da Administração Pública (Direta e Indireta)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -4166,13 +4309,17 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 
 ### Do Congresso Nacional (arts. 44 a 47 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/396?indice=1&materia=1951)
 
-> [!quote]- Texto literal: arts. 44 a 47 (Planalto)
-> Art. 44. O Poder Legislativo é exercido pelo Congresso Nacional, que se compõe da Câmara dos Deputados e do Senado Federal. Parágrafo único. Cada legislatura terá a duração de quatro anos.
-> Art. 45. A Câmara dos Deputados compõe-se de representantes do povo, eleitos, pelo sistema proporcional, em cada Estado, em cada Território e no Distrito Federal. § 1º O número total de Deputados, bem como a representação por Estado e pelo Distrito Federal, <mark style="background:rgba(255,0,0,0.25)">será estabelecido por lei complementar</mark>, proporcionalmente à população, procedendo-se aos ajustes necessários, no ano anterior às eleições, para que nenhuma daquelas unidades da Federação tenha menos de oito ou mais de setenta Deputados. § 2º Cada Território elegerá quatro Deputados.
-> Art. 46. O Senado Federal compõe-se de representantes dos Estados e do Distrito Federal, eleitos segundo o princípio majoritário. § 1º Cada Estado e o Distrito Federal elegerão três Senadores, com mandato de oito anos. § 2º A representação de cada Estado e do Distrito Federal será renovada de quatro em quatro anos, alternadamente, por um e dois terços. § 3º Cada Senador será eleito com dois suplentes.
-> Art. 47. Salvo disposição constitucional em contrário, as deliberações de cada Casa e de suas Comissões serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros.
+**A ideia em uma frase:** a Câmara representa <mark style="background:#fff88f">o povo</mark> e o Senado representa os Estados e o DF; por isso uma é proporcional à população e o outro tem número igual de cadeiras.
+
+| Ponto | Câmara dos Deputados | Senado Federal |
+| --- | --- | --- |
+| Sistema eleitoral | proporcional | majoritário |
+| Cadeiras | de 8 a 70 por Estado e DF, conforme lei complementar | 3 por Estado e DF |
+| Território | 4 Deputados | nenhum Senador |
+| Mandato | 4 anos | 8 anos, com renovação de um e dois terços a cada 4 anos; 2 suplentes por Senador |
+
+**Deliberação (art. 47):** salvo regra diferente na CF, decide a maioria dos votos, presente a maioria absoluta dos membros.
 
 > [!tip]- Lupa: proporcional × majoritário, e o piso/teto que a banca sempre testa
 > **A ideia em uma frase:** as duas Casas representam coisas diferentes, e é por isso que usam sistemas eleitorais diferentes — a Câmara representa **o povo** (por isso proporcional ao tamanho da população de cada Estado) e o Senado representa **os Estados como entes federados** (por isso todos têm o mesmo número de cadeiras, 3, independentemente do tamanho).
@@ -4182,27 +4329,43 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
 > - **Legislatura × mandato:** legislatura é o período de **4 anos** do Congresso como um todo (equivale a 1 mandato de Deputado, mas a **metade** de 1 mandato de Senador — daí por que a "legislatura" e o "mandato do Senador" nunca coincidem em duração).
 > - **Quórum do art. 47** é a regra **residual**: presença mínima de **maioria absoluta**, decisão por **maioria simples** dos presentes — só se aplica quando a CF não exigir quórum especial (2/3, 3/5 etc.) para aquela matéria específica.
 
+> [!quote]- Texto literal: arts. 44 a 47 (Planalto)
+> Art. 44. O Poder Legislativo é exercido pelo Congresso Nacional, que se compõe da Câmara dos Deputados e do Senado Federal. Parágrafo único. Cada legislatura terá a duração de quatro anos.
+> Art. 45. A Câmara dos Deputados compõe-se de representantes do povo, eleitos, pelo sistema proporcional, em cada Estado, em cada Território e no Distrito Federal. § 1º O número total de Deputados, bem como a representação por Estado e pelo Distrito Federal, <mark style="background:rgba(255,0,0,0.25)">será estabelecido por lei complementar</mark>, proporcionalmente à população, procedendo-se aos ajustes necessários, no ano anterior às eleições, para que nenhuma daquelas unidades da Federação tenha menos de oito ou mais de setenta Deputados. § 2º Cada Território elegerá quatro Deputados.
+> Art. 46. O Senado Federal compõe-se de representantes dos Estados e do Distrito Federal, eleitos segundo o princípio majoritário. § 1º Cada Estado e o Distrito Federal elegerão três Senadores, com mandato de oito anos. § 2º A representação de cada Estado e do Distrito Federal será renovada de quatro em quatro anos, alternadamente, por um e dois terços. § 3º Cada Senador será eleito com dois suplentes.
+> Art. 47. Salvo disposição constitucional em contrário, as deliberações de cada Casa e de suas Comissões serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros.
+
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q55 (gab. E · preliminar)
 > **Trecho usado:** "o Senado representa os Estados como entes federados (por isso todos têm o mesmo número de cadeiras, 3, independentemente do tamanho)"
 > **Como cobrou:** conceito — a certa (E) diz que o Estado federal brasileiro tem "o princípio da paritariedade da representação, aplicado ao Senado Federal enquanto casa legislativa representante dos interesses de cada Estado membro". As erradas tratam de federalismo em geral, que esta seção não desenvolve: (A) "conferência expressa, definida e listada de competências" a cada Estado; (B) simetria que obriga a "integralmente espelharem" a Constituição Federal; (C) federalismo que teria se originado em 1889 como o norte-americano; (D) "repartição de competência rígida e sem exceções".
 > **Lastro:** PDF p. 19 · Q55
 
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/396?indice=1&materia=1951)
+
 ### - Das Atribuições do Congresso Nacional (arts. 48 a 50 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/397?indice=1&materia=1951)
+
+**A ideia em uma frase:** o Congresso decide por dois caminhos: <mark style="background:#fff88f">por lei, com sanção do Presidente</mark>, ou sozinho, por decreto legislativo.
+
+**Os dois caminhos** *(exemplos tirados do esquema abaixo)*:
+
+| Caminho | Exemplos |
+| --- | --- |
+| **Lei com sanção do Presidente** | sistema tributário; PPA, LDO e LOA; criação e extinção de Ministérios; montante da dívida mobiliária federal; anistia; subsídio dos Ministros do STF |
+| **Decreto legislativo (competência exclusiva)** | tratados com compromissos gravosos; ausência do Presidente e do Vice por mais de 15 dias; julgar as contas do Presidente; sustar atos normativos que exorbitem; subsídio do Presidente, do Vice e dos Ministros; autorizar referendo e convocar plebiscito |
+
+![[Pasted image 20260822170658.png]]
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q30 (gab. A · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** competência — Decreto que exorbita o poder regulamentar; a certa é "(A) suspender a eficácia do Decreto nº YY."
 > **Lastro:** PDF p. 8 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q30]]
 
-
-
-![[Pasted image 20260822170658.png]]
-
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 14)
 > - FGV, MPU 2025 (Técnico) → subsídio do Presidente e do Vice: ato do Congresso, sem iniciativa nem sanção do Executivo (gab. E, p. 24).
 > - FGV, MPU 2025 (Técnico) → decreto que exorbita da LC regulamentada: o **Congresso** pode sustá-lo (gab. A, p. 26).
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/397?indice=1&materia=1951)
 
 #### Resumo do capítulo
 - [ ] status [dom:: 2] [peso:: 2]
@@ -4277,31 +4440,39 @@ Complementando o comentário do amigo: **Como será externalizada essa competê
     
 ### - Da Câmara dos Deputados (art. 51 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/399?indice=1&materia=1951)
 
-> [!quote]- Texto literal: art. 51, caput e incisos I a V (Planalto)
-> Art. 51. Compete privativamente à Câmara dos Deputados: I - autorizar, por dois terços de seus membros, a instauração de processo contra o Presidente e o Vice-Presidente da República e os Ministros de Estado; II - proceder à tomada de contas do Presidente da República, quando não apresentadas ao Congresso Nacional dentro de sessenta dias após a abertura da sessão legislativa; III - elaborar seu regimento interno; IV - dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, e a iniciativa de lei para fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias; V - eleger membros do Conselho da República, nos termos do art. 89, VII.
+**A ideia em uma frase:** no processo contra o Presidente, a Câmara <mark style="background:#fff88f">só autoriza</mark>, por dois terços de seus membros; quem processa e julga é o Senado.
+
+**O que é privativo da Câmara (art. 51):**
+
+| Inciso | Competência |
+| --- | --- |
+| I | autorizar, por 2/3, processo contra Presidente, Vice e Ministros de Estado |
+| II | tomar as contas do Presidente se não apresentadas ao Congresso em 60 dias da abertura da sessão legislativa |
+| III e IV | regimento interno, organização, polícia e cargos dos seus serviços; para a remuneração, só a **iniciativa** da lei |
+| V | eleger membros do Conselho da República |
 
 > [!tip]- Lupa: "autorizar" (Câmara) × "processar e julgar" (Senado) — a dupla que nunca se confunde
 > **A ideia em uma frase:** no rito de crime de responsabilidade do Presidente, a Câmara é o **juízo de admissibilidade** e o Senado é o **juízo de mérito** — a Câmara não julga, só **autoriza** (por 2/3) que o processo seja instaurado; quem efetivamente **processa e julga** é o Senado (art. 52, I), já detalhado no heading acima. ⚠️ Esse 2/3 é da Câmara **toda** (não é maioria absoluta, é quórum qualificado).
 > **Inciso II — tomada de contas por omissão do Executivo:** só existe se o Presidente **não apresentar** suas contas ao Congresso dentro do prazo (60 dias da abertura da sessão legislativa) — na hipótese normal (contas apresentadas em dia), quem aprecia é o **TCU** por parecer prévio (art. 71, I) e quem julga é o Congresso; a Câmara só "toma as contas" (função de cobrança/suprimento) na hipótese excepcional de omissão.
+
+> [!quote]- Texto literal: art. 51, caput e incisos I a V (Planalto)
+> Art. 51. Compete privativamente à Câmara dos Deputados: I - autorizar, por dois terços de seus membros, a instauração de processo contra o Presidente e o Vice-Presidente da República e os Ministros de Estado; II - proceder à tomada de contas do Presidente da República, quando não apresentadas ao Congresso Nacional dentro de sessenta dias após a abertura da sessão legislativa; III - elaborar seu regimento interno; IV - dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços, e a iniciativa de lei para fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias; V - eleger membros do Conselho da República, nos termos do art. 89, VII.
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 14)
+> - FGV, MPE-RJ 2025 (Analista) → Assembleia cria seus cargos por **resolução**: constitucional, por simetria com o modelo federal (gab. C, p. 27).
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q45 (gab. E · preliminar)
 > **Trecho usado:** "no rito de crime de responsabilidade do Presidente, a Câmara é o juízo de admissibilidade"
 > **Como cobrou:** quórum e rito — a certa é "(E) por dois terços da Câmara dos Deputados, será ele submetido a julgamento perante o Senado Federal, ficando suspenso de suas funções após a instauração do processo pelo Senado Federal e, se decorrido o prazo de cento e oitenta dias… sem prejuízo do regular prosseguimento do processo"; (A) a (D) trocam quórum, órgão julgador e efeito do prazo
 > **Lastro:** PDF p. 12 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q45]]
 
-> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 14)
-> - FGV, MPE-RJ 2025 (Analista) → Assembleia cria seus cargos por **resolução**: constitucional, por simetria com o modelo federal (gab. C, p. 27).
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/399?indice=1&materia=1951)
 
 ### - Do Senado Federal (art. 52 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/398?indice=1&materia=1951)
 
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q36 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** literalidade — Lei que exige aprovação do Senado para dirigentes; a certa é "(A) constitucional, pois a lei ordinária pode dispor sobre os cargos cujos titulares devem ser previamente aprovados pela referida Casa Legislativa."
-> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q36]]
+**A ideia em uma frase:** além de julgar o Presidente por crime de responsabilidade, o Senado <mark style="background:#fff88f">controla o endividamento da Federação</mark>: União, Estados, DF e Municípios.
 
 Bloco 3: Função Econômica e Federativa
 O Senado atua como o "**Conselho de Administração**" das finanças da Federação.
@@ -4312,7 +4483,12 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 -  Limitar a dívida mobiliária (títulos) de Estados e Municípios.
 - Avaliar a funcionalidade do Sistema Tributário Nacional.
 #dica/vespera
-    
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q36 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Lei que exige aprovação do Senado para dirigentes; a certa é "(A) constitucional, pois a lei ordinária pode dispor sobre os cargos cujos titulares devem ser previamente aprovados pela referida Casa Legislativa."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q36]]
+
 > [!example]- Questões FGV — Congresso Nacional, atribuições, Câmara e Senado, arts. 44 a 52 (PDF 12 — 9 questões FGV)
 > - **PC-AP (2010 · Delegado · ID 4001379116 · Gab B · p. 84):** incorreta: deliberações das Casas e Comissões exigem maioria de votos, **presente a maioria absoluta de seus membros** (art. 47 — e não "qualquer quantidade").
 > - **TJ-SC (2018 · Analista Jurídico · ID 1603815423 · Gab D · p. 77):** comissão parlamentar convocando Governador e Secretário de Estado (art. 50): **só válida quanto ao Secretário** (não pode convocar o Chefe do Executivo).
@@ -4324,9 +4500,45 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - **Senado Federal (2011 · Técnico · ID 4000656873 · Gab B · p. 89):** competência privativa do Senado (art. 52, VII): dispor sobre **limites globais e condições para operações de crédito externo e interno** da União, Estados, DF e Municípios.
 > - **Senado Federal (2008 · Advogado · ID 4000121241 · Gab E · p. 92):** todas corretas sobre composição e competência privativa do Senado Federal (art. 52, I — crimes de responsabilidade do Presidente, Vice, Ministros e Comandantes).
 
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/398?indice=1&materia=1951)
+
 ### - Dos Deputados e Senadores (arts. 53 a 56 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/400?indice=1&materia=1951)
+
+**A ideia em uma frase:** o parlamentar não responde pelo que diz e vota no exercício do mandato (imunidade **material**) e tem <mark style="background:#fff88f">proteção contra prisão e processo</mark> desde a diplomação (imunidade **formal**).
+
+**Imunidades e foro (art. 53):**
+
+| Proteção | Regra |
+| --- | --- |
+| Opiniões, palavras e votos | inviolável, civil e penalmente (caput) |
+| Prisão | só em flagrante de crime inafiançável; autos em 24 horas à Casa, que resolve por maioria (§ 2º) |
+| Processo por crime ocorrido após a diplomação | sem licença prévia; a Casa pode **sustar** o andamento, por iniciativa de partido e voto da maioria (§ 3º), em pedido apreciado em 45 dias (§ 4º) |
+| Foro | STF, desde a expedição do diploma (§ 1º) |
+
+**Perda do mandato (art. 55):**
+
+| Causa | Quem age |
+| --- | --- |
+| Infração às proibições do art. 54, falta de decoro, condenação criminal transitada em julgado (I, II e VI) | a Casa **decide**, por maioria absoluta |
+| Faltas a um terço das sessões ordinárias, direitos políticos perdidos ou suspensos, decreto da Justiça Eleitoral (III a V) | a Mesa **declara** |
+
+**Não perde o mandato (art. 56):** o Deputado/Senador investido em **<mark style="background:rgba(255,0,0,0.25)">Ministro de Estado</mark>, Governador de Território, Secretário de Estado/DF/Território/Prefeitura de Capital ou chefe de missão diplomática temporária**, nem quem estiver **licenciado por doença ou para tratar de interesse particular sem remuneração, até 120 dias por sessão legislativa** — nesses casos o suplente é convocado (§ 1º), e havendo vaga sem suplente com mais de 15 meses até o fim do mandato, faz-se **nova eleição** (§ 2º).
+
+> [!tip]- Lupa: imunidade material × formal, e a "sustação" que a EC 35/2001 criou
+> **A ideia em uma frase:** o art. 53 tem **duas imunidades diferentes**, e a banca adora testar a confusão entre elas.
+> - **Imunidade material (caput):** o parlamentar **nunca responde**, civil ou penalmente, por opinião/palavra/voto — não é isenção temporária, é **exclusão definitiva** da responsabilidade por aquele ato de fala. ⚠️ O STF exige nexo com o **exercício do mandato** — fora desse nexo (ex.: uma ofensa pessoal sem relação com a atuação parlamentar), não há imunidade.
+> - **Imunidade formal — prisão (§ 2º):** desde a diplomação, só pode ser presos em **flagrante de crime inafiançável**; nesse caso, os autos vão em 24h à Casa, que decide por **maioria** se mantém a prisão.
+> - **Imunidade formal — processo (§§ 3º-4º), pós-EC 35/2001:** o modelo mudou — **não existe mais licença prévia da Casa para processar**. O STF recebe a denúncia normalmente e **avisa** a Casa; é a Casa que pode, por iniciativa de **partido político** e voto da **maioria**, **sustar** o andamento (não "impedir de começar", e sim "paralisar o que já começou"), dentro do prazo improrrogável de **45 dias**. Se a Casa não se manifestar nesse prazo, o processo **segue seu curso normal** no STF.
+> - **Foro por prerrogativa de função:** desde a **expedição do diploma** (não da posse) — outro detalhe cobrado por antecipação de data.
+> - **§ 6º — sigilo de fonte parlamentar:** não precisa testemunhar sobre informação recebida/prestada no exercício do mandato, nem revelar quem lhe deu ou recebeu a informação — proteção equivalente ao sigilo profissional.
+
+> [!tip]- Lupa: quem decide a perda do mandato — o critério que separa os dois grupos
+> **A ideia em uma frase:** o art. 55 lista 6 hipóteses de perda de mandato, mas o § 2º e o § 3º dividem em dois procedimentos **totalmente diferentes**, e o critério é: **há juízo de mérito/valoração a fazer, ou é só constatar um fato objetivo?**
+> - **Incisos I, II e VI (quebra de decoro, infração às incompatibilidades, condenação criminal transitada em julgado) — decide o Plenário da Casa**, por **maioria absoluta**, mediante provocação da Mesa ou de partido político, com ampla defesa. Aqui há **juízo político/deliberativo**.
+> - **Incisos III, IV e V (falta a 1/3 das sessões, perda/suspensão de direitos políticos, decretação pela Justiça Eleitoral) — <mark style="background:rgba(255,0,0,0.25)">a Mesa apenas declara</mark>**, de ofício, porque são fatos **já certificados** por outro órgão ou objetivamente verificáveis — não há decisão de mérito a tomar, só reconhecer o que já ocorreu.
+> ⚠️ **Pegadinha:** condenação criminal transitada em julgado (VI) parece "fato objetivo" como os do § 3º, mas a CF a colocou no grupo do **§ 2º** — mesmo com sentença definitiva, ainda passa pelo crivo político do Plenário da Casa (não é automática a perda, precisa de deliberação da Câmara/Senado).
+> **Renúncia sob suspeita (§ 4º):** se o parlamentar renuncia depois de já estar em processo que pode levar à perda do mandato, a renúncia **não produz efeito imediato** — fica suspensa até a Casa concluir o julgamento (evita "renunciar pra escapar" da sanção formal, embora o mandato já se perca de todo jeito).
 
 > [!quote]- Texto literal: art. 53, caput e §§ 1º a 8º (redação da EC nº 35/2001, Planalto)
 > Art. 53. Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos.
@@ -4339,26 +4551,9 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > § 7º A incorporação às Forças Armadas de Deputados e Senadores, embora militares e ainda que em tempo de guerra, dependerá de prévia licença da Casa respectiva.
 > § 8º As imunidades de Deputados ou Senadores subsistirão durante o estado de sítio, só podendo ser suspensas mediante o voto de dois terços dos membros da Casa respectiva, nos casos de atos praticados fora do recinto do Congresso Nacional, que sejam incompatíveis com a execução da medida.
 
-> [!tip]- Lupa: imunidade material × formal, e a "sustação" que a EC 35/2001 criou
-> **A ideia em uma frase:** o art. 53 tem **duas imunidades diferentes**, e a banca adora testar a confusão entre elas.
-> - **Imunidade material (caput):** o parlamentar **nunca responde**, civil ou penalmente, por opinião/palavra/voto — não é isenção temporária, é **exclusão definitiva** da responsabilidade por aquele ato de fala. ⚠️ O STF exige nexo com o **exercício do mandato** — fora desse nexo (ex.: uma ofensa pessoal sem relação com a atuação parlamentar), não há imunidade.
-> - **Imunidade formal — prisão (§ 2º):** desde a diplomação, só pode ser presos em **flagrante de crime inafiançável**; nesse caso, os autos vão em 24h à Casa, que decide por **maioria** se mantém a prisão.
-> - **Imunidade formal — processo (§§ 3º-4º), pós-EC 35/2001:** o modelo mudou — **não existe mais licença prévia da Casa para processar**. O STF recebe a denúncia normalmente e **avisa** a Casa; é a Casa que pode, por iniciativa de **partido político** e voto da **maioria**, **sustar** o andamento (não "impedir de começar", e sim "paralisar o que já começou"), dentro do prazo improrrogável de **45 dias**. Se a Casa não se manifestar nesse prazo, o processo **segue seu curso normal** no STF.
-> - **Foro por prerrogativa de função:** desde a **expedição do diploma** (não da posse) — outro detalhe cobrado por antecipação de data.
-> - **§ 6º — sigilo de fonte parlamentar:** não precisa testemunhar sobre informação recebida/prestada no exercício do mandato, nem revelar quem lhe deu ou recebeu a informação — proteção equivalente ao sigilo profissional.
-
 > [!quote]- Texto literal: art. 54, incisos I e II, e art. 55, caput, incisos I a VI e §§ 2º e 3º (Planalto)
 > Art. 54. Os Deputados e Senadores não poderão: I - desde a expedição do diploma: a) firmar ou manter contrato com pessoa jurídica de direito público, autarquia, empresa pública, sociedade de economia mista ou empresa concessionária de serviço público, salvo quando o contrato obedecer a cláusulas uniformes; b) aceitar ou exercer cargo, função ou emprego remunerado nessas entidades; II - desde a posse: a) ser proprietários, controladores ou diretores de empresa que goze de favor decorrente de contrato com pessoa jurídica de direito público, ou nela exercer função remunerada; b) ocupar cargo ou função de que sejam demissíveis "ad nutum" nas entidades referidas no inciso I, "a"; c) patrocinar causa em que seja interessada qualquer das entidades a que se refere o inciso I, "a"; d) ser titulares de mais de um cargo ou mandato público eletivo.
 > Art. 55. Perderá o mandato o Deputado ou Senador: I - que infringir qualquer das proibições estabelecidas no artigo anterior; II - cujo procedimento for declarado incompatível com o decoro parlamentar; III - que deixar de comparecer, em cada sessão legislativa, à terça parte das sessões ordinárias da Casa a que pertencer, salvo licença ou missão por esta autorizada; IV - que perder ou tiver suspensos os direitos políticos; V - quando o decretar a Justiça Eleitoral, nos casos previstos nesta Constituição; VI - que sofrer condenação criminal em sentença transitada em julgado. § 2º Nos casos dos incisos I, II e VI, a perda do mandato será decidida pela Câmara dos Deputados ou pelo Senado Federal, por maioria absoluta, mediante provocação da respectiva Mesa ou de partido político representado no Congresso Nacional, assegurada ampla defesa. § 3º Nos casos previstos nos incisos III a V, <mark style="background:rgba(255,0,0,0.25)">a perda será declarada pela Mesa da Casa respectiva, de ofício ou mediante provocação</mark> de qualquer de seus membros, ou de partido político representado no Congresso Nacional, assegurada ampla defesa.
-
-> [!tip]- Lupa: quem decide a perda do mandato — o critério que separa os dois grupos
-> **A ideia em uma frase:** o art. 55 lista 6 hipóteses de perda de mandato, mas o § 2º e o § 3º dividem em dois procedimentos **totalmente diferentes**, e o critério é: **há juízo de mérito/valoração a fazer, ou é só constatar um fato objetivo?**
-> - **Incisos I, II e VI (quebra de decoro, infração às incompatibilidades, condenação criminal transitada em julgado) — decide o Plenário da Casa**, por **maioria absoluta**, mediante provocação da Mesa ou de partido político, com ampla defesa. Aqui há **juízo político/deliberativo**.
-> - **Incisos III, IV e V (falta a 1/3 das sessões, perda/suspensão de direitos políticos, decretação pela Justiça Eleitoral) — <mark style="background:rgba(255,0,0,0.25)">a Mesa apenas declara</mark>**, de ofício, porque são fatos **já certificados** por outro órgão ou objetivamente verificáveis — não há decisão de mérito a tomar, só reconhecer o que já ocorreu.
-> ⚠️ **Pegadinha:** condenação criminal transitada em julgado (VI) parece "fato objetivo" como os do § 3º, mas a CF a colocou no grupo do **§ 2º** — mesmo com sentença definitiva, ainda passa pelo crivo político do Plenário da Casa (não é automática a perda, precisa de deliberação da Câmara/Senado).
-> **Renúncia sob suspeita (§ 4º):** se o parlamentar renuncia depois de já estar em processo que pode levar à perda do mandato, a renúncia **não produz efeito imediato** — fica suspensa até a Casa concluir o julgamento (evita "renunciar pra escapar" da sanção formal, embora o mandato já se perca de todo jeito).
-
-**Não perde o mandato (art. 56):** o Deputado/Senador investido em **<mark style="background:rgba(255,0,0,0.25)">Ministro de Estado</mark>, Governador de Território, Secretário de Estado/DF/Território/Prefeitura de Capital ou chefe de missão diplomática temporária**, nem quem estiver **licenciado por doença ou para tratar de interesse particular sem remuneração, até 120 dias por sessão legislativa** — nesses casos o suplente é convocado (§ 1º), e havendo vaga sem suplente com mais de 15 meses até o fim do mandato, faz-se **nova eleição** (§ 2º).
 
 > [!example]- Questões FGV — Estatuto dos congressistas e imunidades parlamentares, arts. 53 a 56 (PDF 12 — 11 questões FGV)
 > - **TJDFT (2022 · Oficial de Justiça · ID 4001070719 · Gab B · p. 72):** deputado estadual entrevistado sobre organização criminosa: **não é obrigado a testemunhar** sobre informações recebidas/prestadas em razão do mandato nem sobre **quem as confiou** (art. 53, § 6º).
@@ -4376,9 +4571,29 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > [!warning]- Foro por prerrogativa: frase do Passo que não foi gravada
 > O Passo Estratégico (PDF 14, p. 16) diz que o foro alcança crimes cometidos "tanto antes como depois da diplomação". Não entrou como regra: diverge da exigência de crime cometido no cargo e ligado à função (AP 937). O próprio PDF só menciona esse vínculo ao tratar do foro que continua depois do mandato. ⚠️ Conferir no site do STF.
 
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/400?indice=1&materia=1951)
+
 ### - Das Reuniões (art. 57 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1883?indice=1&materia=1951)
+
+**A ideia em uma frase:** o Congresso trabalha em dois períodos por ano e <mark style="background:#fff88f">não entra em recesso sem aprovar a LDO</mark>.
+
+| Ponto | Regra |
+| --- | --- |
+| Períodos de reunião | 2/2 a 17/7 e 1º/8 a 22/12 (caput) |
+| Mesas das Casas | mandato de 2 anos, sem recondução ao mesmo cargo na eleição imediatamente subsequente (§ 4º) |
+| Mesa do Congresso | presidida pelo Presidente do Senado (§ 5º) |
+| Convocação extraordinária por urgência ou interesse público relevante | precisa da maioria absoluta de cada Casa (§ 6º, II) |
+| Pauta da convocação extraordinária | só a matéria da convocação, mais as medidas provisórias em vigor (§§ 7º e 8º); sem parcela indenizatória |
+
+> [!tip]- Lupa: sessão legislativa × legislatura × reunião — três palavras, três durações
+> **A ideia em uma frase:** não confundir os três períodos.
+> - **Legislatura:** 4 anos (art. 44, parágrafo único) — o "mandato" da Câmara/Senado como colegiado.
+> - **Sessão legislativa:** 1 ano, dividida em **dois períodos**: **2/fev a 17/jul** e **1º/ago a 22/dez** — dentro de uma legislatura de 4 anos, há 4 sessões legislativas **ordinárias**.
+> - **Recesso:** os intervalos entre os períodos (18/jul a 31/jul, e 23/dez a 1º/fev) — é quando pode haver convocação **extraordinária**.
+> - **A trava do § 2º:** a sessão legislativa **não pode ser interrompida** (ou seja, não entra em recesso) **sem que a LDO tenha sido votada** — trava para forçar o Congresso a não "sair de férias" deixando o orçamento do ano seguinte sem diretrizes.
+> - **Sessão conjunta (§ 3º) — as 4 hipóteses "clássicas" do caput, mais outras espalhadas na CF:** inaugurar a sessão legislativa, regimento comum, posse do PR/VPR, e **deliberar sobre veto**. ⚠️ Uma 5ª hipótese, fora do art. 57, é a **votação do orçamento** (PPA/LDO/LOA, via a Comissão Mista do art. 166) — mas a votação final de cada casa é separada; a hipótese "clássica" de sessão conjunta com votação **unificada** (uma só votação valendo para as duas Casas) é justamente o **veto** (IV).
+> - **Convocação extraordinária — quem pode e o que muda:** pelo Presidente do Senado (só nas 4 hipóteses gravíssimas do inciso I: defesa, intervenção, sítio, posse) ou pelo Presidente da República/Presidentes das Casas/maioria dos membros (inciso II, urgência ou interesse público relevante) — mas essa segunda via **sempre precisa** de aprovação por maioria absoluta de cada Casa. Na extraordinária, só se vota a matéria da convocação — **exceto** MPs em vigor, que entram automaticamente na pauta (§ 8º).
 
 > [!quote]- Texto literal: art. 57, caput e §§ 1º a 8º (redação da EC nº 50/2006, Planalto)
 > Art. 57. O Congresso Nacional reunir-se-á, anualmente, na Capital Federal, de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro.
@@ -4391,31 +4606,28 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > § 7º Na sessão legislativa extraordinária, o Congresso Nacional somente deliberará sobre a matéria para a qual foi convocado, ressalvada a hipótese do § 8º deste artigo, vedado o pagamento de parcela indenizatória, em razão da convocação.
 > § 8º Havendo medidas provisórias em vigor na data de convocação extraordinária do Congresso Nacional, serão elas automaticamente incluídas na pauta da convocação.
 
-> [!tip]- Lupa: sessão legislativa × legislatura × reunião — três palavras, três durações
-> **A ideia em uma frase:** não confundir os três períodos.
-> - **Legislatura:** 4 anos (art. 44, parágrafo único) — o "mandato" da Câmara/Senado como colegiado.
-> - **Sessão legislativa:** 1 ano, dividida em **dois períodos**: **2/fev a 17/jul** e **1º/ago a 22/dez** — dentro de uma legislatura de 4 anos, há 4 sessões legislativas **ordinárias**.
-> - **Recesso:** os intervalos entre os períodos (18/jul a 31/jul, e 23/dez a 1º/fev) — é quando pode haver convocação **extraordinária**.
-> - **A trava do § 2º:** a sessão legislativa **não pode ser interrompida** (ou seja, não entra em recesso) **sem que a LDO tenha sido votada** — trava para forçar o Congresso a não "sair de férias" deixando o orçamento do ano seguinte sem diretrizes.
-> - **Sessão conjunta (§ 3º) — as 4 hipóteses "clássicas" do caput, mais outras espalhadas na CF:** inaugurar a sessão legislativa, regimento comum, posse do PR/VPR, e **deliberar sobre veto**. ⚠️ Uma 5ª hipótese, fora do art. 57, é a **votação do orçamento** (PPA/LDO/LOA, via a Comissão Mista do art. 166) — mas a votação final de cada casa é separada; a hipótese "clássica" de sessão conjunta com votação **unificada** (uma só votação valendo para as duas Casas) é justamente o **veto** (IV).
-> - **Convocação extraordinária — quem pode e o que muda:** pelo Presidente do Senado (só nas 4 hipóteses gravíssimas do inciso I: defesa, intervenção, sítio, posse) ou pelo Presidente da República/Presidentes das Casas/maioria dos membros (inciso II, urgência ou interesse público relevante) — mas essa segunda via **sempre precisa** de aprovação por maioria absoluta de cada Casa. Na extraordinária, só se vota a matéria da convocação — **exceto** MPs em vigor, que entram automaticamente na pauta (§ 8º).
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1883?indice=1&materia=1951)
 
 ### - Das Comissões Parlamentares - Permanentes e Temporárias (art. 58 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2079?indice=1&materia=1951)
+
+**A ideia em uma frase:** as comissões, permanentes ou temporárias, discutem projetos e fiscalizam por matéria; a mais cobrada é a CPI, que <mark style="background:#fff88f">investiga, mas não pune</mark>.
+
+**CPI em um quadro (art. 58, § 3º):**
+
+| Ponto | Regra |
+| --- | --- |
+| Requisitos | requerimento de 1/3 dos membros, fato determinado e prazo certo |
+| Poderes | investigação própria das autoridades judiciais, além dos previstos no regimento |
+| Pode | quebrar sigilo bancário, fiscal e de dados telefônicos, com decisão fundamentada |
+| Não pode | interceptação telefônica nem busca domiciliar (só ordem judicial) |
+| Conclusões | vão, se for o caso, ao Ministério Público |
 
 - **CPI no STF (Passo Estratégico, PDF 32, p. 115–116):**
   - A maioria **não pode travar** a CPI deixando de indicar membros: a investigação é direito público subjetivo da **minoria**.
   - O regimento interno **pode fixar número máximo** de CPIs simultâneas.
   - Cabe mais de um fato, se todos forem determinados; fato novo entra por **aditamento**.
   - <mark>Magistrado não pode ser intimado</mark> para explicar **ato jurisdicional** (separação de poderes).
-
-> [!quote]- Texto literal: art. 58, caput e §§ 1º a 4º (Planalto)
-> Art. 58. O Congresso Nacional e suas Casas terão comissões permanentes e temporárias, constituídas na forma e com as atribuições previstas no respectivo regimento ou no ato de que resultar sua criação.
-> § 1º Na constituição das Mesas e de cada Comissão, é assegurada, tanto quanto possível, a representação proporcional dos partidos ou dos blocos parlamentares que participam da respectiva Casa.
-> § 2º Às comissões, em razão da matéria de sua competência, cabe: I - discutir e votar projeto de lei que dispensar, na forma do regimento, a competência do Plenário, salvo se houver recurso de um décimo dos membros da Casa; II - realizar audiências públicas com entidades da sociedade civil; III - convocar Ministros de Estado para prestar informações sobre assuntos inerentes a suas atribuições; IV - receber petições, reclamações, representações ou queixas de qualquer pessoa contra atos ou omissões das autoridades ou entidades públicas; V - solicitar depoimento de qualquer autoridade ou cidadão; VI - apreciar programas de obras, planos nacionais, regionais e setoriais de desenvolvimento e sobre eles emitir parecer.
-> § 3º As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos das respectivas Casas, serão criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores.
-> § 4º Durante o recesso, haverá uma Comissão representativa do Congresso Nacional, eleita por suas Casas na última sessão ordinária do período legislativo, com atribuições definidas no regimento comum, cuja composição reproduzirá, quanto possível, a proporcionalidade da representação partidária.
 
 > [!tip]- Lupa: CPI — os três requisitos que travam toda questão de prova
 > **A ideia em uma frase:** a CPI é o instrumento mais cobrado desse artigo, e a banca testa exatamente os **três requisitos cumulativos** do § 3º: **(1)** requerimento de **1/3** dos membros (da Casa isolada ou do Congresso, se conjunta); **(2)** **fato determinado** (não pode investigar "tudo sobre o governo", precisa de objeto específico); **(3)** **prazo certo** (tem data para acabar, ainda que prorrogável dentro da legislatura).
@@ -4425,9 +4637,12 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - **§ 2º, I — poder terminativo das comissões:** algumas matérias podem ser decididas **só na comissão**, sem ir ao Plenário — mas isso não é absoluto: **1/10** dos membros da Casa pode recorrer e levar a matéria ao Plenário.
 > - **§ 4º — Comissão Representativa do recesso:** garante que o Congresso continue "existindo" institucionalmente durante o recesso (não é uma CPI, é órgão de representação geral, com a mesma lógica de proporcionalidade partidária).
 
-> [!info]- Ponte
-> - [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]]: a Comissão Mista do art. 166, § 1º (que aparece no art. 72 fiscalizando despesa não autorizada) é distinta das comissões do art. 58 — vale reler os dois em conjunto para não confundir "Comissão Mista Permanente de Orçamento" com "comissão parlamentar" genérica.
-> - [[P1 - Direito Constitucional#- Poder Executivo (arts. 76 a 91);]]: a convocação extraordinária do § 6º, II, e a MP que entra automaticamente na pauta (§ 8º) se conectam com o regime de Medidas Provisórias tratado no Poder Executivo.
+> [!quote]- Texto literal: art. 58, caput e §§ 1º a 4º (Planalto)
+> Art. 58. O Congresso Nacional e suas Casas terão comissões permanentes e temporárias, constituídas na forma e com as atribuições previstas no respectivo regimento ou no ato de que resultar sua criação.
+> § 1º Na constituição das Mesas e de cada Comissão, é assegurada, tanto quanto possível, a representação proporcional dos partidos ou dos blocos parlamentares que participam da respectiva Casa.
+> § 2º Às comissões, em razão da matéria de sua competência, cabe: I - discutir e votar projeto de lei que dispensar, na forma do regimento, a competência do Plenário, salvo se houver recurso de um décimo dos membros da Casa; II - realizar audiências públicas com entidades da sociedade civil; III - convocar Ministros de Estado para prestar informações sobre assuntos inerentes a suas atribuições; IV - receber petições, reclamações, representações ou queixas de qualquer pessoa contra atos ou omissões das autoridades ou entidades públicas; V - solicitar depoimento de qualquer autoridade ou cidadão; VI - apreciar programas de obras, planos nacionais, regionais e setoriais de desenvolvimento e sobre eles emitir parecer.
+> § 3º As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos das respectivas Casas, serão criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores.
+> § 4º Durante o recesso, haverá uma Comissão representativa do Congresso Nacional, eleita por suas Casas na última sessão ordinária do período legislativo, com atribuições definidas no regimento comum, cuja composição reproduzirá, quanto possível, a proporcionalidade da representação partidária.
 
 > [!example]- Questões FGV — Comissões parlamentares e CPIs, art. 58 (PDF 12 — 12 questões FGV)
 > - **TJDFT (2022 · Analista · ID 4001069879 · Gab A · p. 69):** comissão permanente de orçamento (art. 58, § 2º): apenas o item 3 compatível com suas atribuições constitucionais.
@@ -4446,6 +4661,12 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 14)
 > - FGV, Pref. Niterói 2025 (Advogado) → comissão da Câmara convoca Ministro de Estado; não convoca governador nem Ministro do STJ (gab. E, p. 25).
 > - FGV, CVM 2024 (Analista) → CPI quebra sigilo de **dados** telefônicos e fiscal; **não** decreta interceptação telefônica (gab. E, p. 30).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]]: a Comissão Mista do art. 166, § 1º (que aparece no art. 72 fiscalizando despesa não autorizada) é distinta das comissões do art. 58 — vale reler os dois em conjunto para não confundir "Comissão Mista Permanente de Orçamento" com "comissão parlamentar" genérica.
+> - [[P1 - Direito Constitucional#- Poder Executivo (arts. 76 a 91);]]: a convocação extraordinária do § 6º, II, e a MP que entra automaticamente na pauta (§ 8º) se conectam com o regime de Medidas Provisórias tratado no Poder Executivo.
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2079?indice=1&materia=1951)
 
 ### Processo Legislativo Ordinário, Leis Complementares, Iniciativa e Veto (arts. 59, 61 e 63 a 69)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
@@ -4741,10 +4962,23 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 ## Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 1] ✅ 2026-10-02
 
-> [!quote]- Texto literal: art. 70, caput e parágrafo único (Planalto)
-> Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder.
->
-> Parágrafo único. Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda, ou que, em nome desta, assuma obrigações de natureza pecuniária. (Redação dada pela EC nº 19/1998)
+**A ideia em uma frase:** quem fiscaliza o dinheiro público de fora é o <mark style="background:#fff88f">Congresso Nacional, com o auxílio do TCU</mark>; por dentro, cada Poder mantém o seu próprio controle interno.
+
+| Pergunta | Resposta do art. 70 |
+| --- | --- |
+| Que tipo de fiscalização? | contábil, financeira, orçamentária, operacional e patrimonial |
+| Sob quais critérios? | legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas |
+| Quem presta contas? | qualquer pessoa física ou jurídica, pública ou privada, que lide com dinheiro, bem ou valor público |
+
+**Quem susta o quê:**
+
+<mark style="background:rgba(240, 200, 0, 0.2)">TCU susta atos administrativos</mark>
+<mark style="background:rgba(240, 200, 0, 0.2)">Congresso susta contratos (via comunicação do TCU)</mark>
+<mark style="background:rgba(240, 200, 0, 0.2)">Congresso susta atos que exorbitem do poder regulamentar</mark>
+
+**Congresso Nacional (art. 49, V, CF)** — <mark class="prova" style="background:rgba(0,170,170,0.28)">susta os atos normativos do Poder Executivo que exorbitem do poder regulamentar</mark> ou dos limites de delegação legislativa; em matéria de **contratos administrativos**, a sustação é adotada <mark style="background:#fff88f">diretamente pelo Congresso</mark>, que pede de imediato ao Executivo as medidas cabíveis (art. 71, § 1º); se nenhum dos dois agir em 90 dias, o TCU decide a respeito (§ 2º).
+
+- **Convênios e separação de Poderes (STF):** "É inconstitucional, por ofensa ao princípio da independência e harmonia entre os Poderes, norma que <mark style="background:rgba(255,0,0,0.25)">subordina acordos, convênios, contratos e atos de Secretários de Estado à aprovação da Assembleia Legislativa</mark>." (precedente do STF citado no PDF 13 de Direito Constitucional do Estratégia RFB, p. 101; o número do julgado não aparece no PDF). É a situação 1 da Q10. ⚠️ A situação 2 (recurso hierárquico do Executivo para o Legislativo) segue sem fonte no cofre.
 
 > [!tip]- Lupa: as cinco fiscalizações e os dois controles
 > **A ideia em uma frase:** um único caput do art. 70 concentra **cinco aspectos** fiscalizados (contábil, financeira, orçamentária, operacional e patrimonial) e **dois controles** que atuam em paralelo, não em sequência.
@@ -4753,35 +4987,58 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - **Quem presta contas** não é só o gestor público: **qualquer pessoa física ou jurídica**, pública ou privada, que utilize/arrecade/guarde/gerencie/administre dinheiro ou bem público, ou que assuma obrigação pecuniária em nome da União, cai na regra — inclusive um particular que recebeu convênio ou subvenção.
 > **O erro clássico:** achar que o TCU fiscaliza "por delegação" do Congresso (ele auxilia, não substitui) ou que o controle interno é um órgão único da Administração (é um sistema, um para cada Poder — art. 74).
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q36 (gab. E · oficial)
-> **Trecho usado:** "Controle externo: a cargo do Congresso Nacional, exercido com o auxílio do TCU"
-> **Como cobrou:** conceito — a certa (E): "O controle externo é exercido pelo Poder Legislativo com auxílio do Tribunal de Contas competente"; as erradas o atribuem a entidade privada contratada (A), organização internacional (B), ao próprio órgão controlado (C) e ao chefe do Executivo, sem auxílio técnico (D).
-> **Lastro:** PDF p. 19 · Q36
-
-**Congresso Nacional (art. 49, V, CF)** — <mark class="prova" style="background:rgba(0,170,170,0.28)">susta os atos normativos do Poder Executivo que exorbitem do poder regulamentar</mark> ou dos limites de delegação legislativa; em matéria de **contratos administrativos**, só age se o TCU apontar irregularidade e o Executivo não sanar no prazo.
+> [!quote]- Texto literal: art. 70, caput e parágrafo único (Planalto)
+> Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder.
+>
+> Parágrafo único. Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda, ou que, em nome desta, assuma obrigações de natureza pecuniária. (Redação dada pela EC nº 19/1998)
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q10 (gab. B · oficial)
 > **Trecho usado:** "susta os atos normativos do Poder Executivo que exorbitem do poder regulamentar"
 > **Como cobrou:** jurisprudência — Controle externo estadual: limites da Assembleia sobre o Executivo; a certa é "(B) apenas as situações 1 e 2 são inconstitucionais."
 > **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q10]]
 
-- **Convênios e separação de Poderes (STF):** "É inconstitucional, por ofensa ao princípio da independência e harmonia entre os Poderes, norma que <mark style="background:rgba(255,0,0,0.25)">subordina acordos, convênios, contratos e atos de Secretários de Estado à aprovação da Assembleia Legislativa</mark>." (precedente do STF citado no PDF 13 de Direito Constitucional do Estratégia RFB, p. 101; o número do julgado não aparece no PDF). É a situação 1 da Q10. ⚠️ A situação 2 (recurso hierárquico do Executivo para o Legislativo) segue sem fonte no cofre.
-
 > [!tip]- Lupa de prova: Controle externo estadual: limites da Assembleia sobre o Executivo
 > **O padrão:** a FGV cobrou por jurisprudência (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 1 entrada(s) suas no caderno de erros.
 > **A armadilha:** Exigir autorização da Assembleia para cada convênio (1) e criar recurso hierárquico do Executivo para o Legislativo (2) violam a separação de Poderes. Já a situação 3 reproduz, por simetria, o art. 49, V, da CF: o Legislativo pode sustar os atos normativos do Executivo que exorbitem do poder regulamentar. As demais alternativas incluem a 3 ou deixam de fora a 1 ou a 2.
 > **Como resolver:** volte ao trecho da nota: "susta os atos normativos do Poder Executivo que exorbitem do poder regulamentar".
 
-<mark style="background:rgba(240, 200, 0, 0.2)">TCU susta atos administrativos</mark>
-<mark style="background:rgba(240, 200, 0, 0.2)">Congresso susta contratos (via comunicação do TCU)</mark>
-<mark style="background:rgba(240, 200, 0, 0.2)">Congresso susta atos que exorbitem do poder regulamentar</mark>
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q36 (gab. E · oficial)
+> **Trecho usado:** "Controle externo: a cargo do Congresso Nacional, exercido com o auxílio do TCU"
+> **Como cobrou:** conceito — a certa (E): "O controle externo é exercido pelo Poder Legislativo com auxílio do Tribunal de Contas competente"; as erradas o atribuem a entidade privada contratada (A), organização internacional (B), ao próprio órgão controlado (C) e ao chefe do Executivo, sem auxílio técnico (D).
+> **Lastro:** PDF p. 19 · Q36
 
 ### - Competências para Fiscalização e Tribunal de Contas da União (arts. 70 a 73 da CF/1988)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 4] ✅ 2026-10-02
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/403?indice=1&materia=1951)
+
+**A ideia em uma frase:** o TCU <mark style="background:#fff88f">aprecia as contas do Presidente</mark>, que o Congresso julga, e ele próprio julga as contas dos demais responsáveis por dinheiro público.
+
+**As competências do art. 71, agrupadas pelo verbo** *(leitura didática)*:
+
+| O TCU… | O quê | Onde |
+| --- | --- | --- |
+| **aprecia**, com parecer prévio em 60 dias | contas anuais do Presidente da República | I |
+| **julga** | contas de administradores e de quem causar prejuízo ao erário | II |
+| **aprecia para registro** | admissões de pessoal (menos cargo em comissão), aposentadorias, reformas e pensões | III |
+| **inspeciona, audita e fiscaliza** | unidades dos três Poderes, empresas supranacionais e recursos repassados por convênio | IV a VI |
+| **informa e representa** | presta informações ao Congresso e representa sobre irregularidades | VII e XI |
+| **aplica sanção e assina prazo** | multa proporcional ao dano; prazo para cumprir a lei | VIII e IX |
+| **susta** | o **ato** impugnado, se o prazo não for atendido | X |
+
+⚠️ **Contrato é diferente de ato:** a sustação do contrato é adotada diretamente pelo Congresso (§ 1º). Se Congresso ou Executivo não agirem em 90 dias, o Tribunal decide a respeito (§ 2º).
+
+**Comissão mista permanente e o art. 72** — diante de indícios de despesa não autorizada (inclusive investimento não programado ou subsídio não aprovado), a Comissão mista (art. 166, § 1º) pode exigir esclarecimentos da autoridade em **5 dias**; se insuficientes, pede pronunciamento do TCU em **30 dias**; se o TCU considerar irregular e houver risco de dano irreparável, a Comissão propõe ao Congresso a **sustação**.
+
+**9 Ministros** (⚠️ não confundir com o **STJ**, que tem 33; nem com o TCE, que tem 7). Escolha: **1/3 pelo Presidente** (com aprovação do Senado — 2 desse terço alternam entre auditores e membros do MP junto ao Tribunal, em lista tríplice; o terceiro é de livre escolha do Presidente) e **2/3 pelo Congresso Nacional** diretamente. Garantias equiparadas às de Ministro do STJ.
 
 - **Súmula 347 do STF:** reafirmada como compatível com a CF/88. O Tribunal de Contas pode **afastar no caso concreto** (*incidenter tantum*) a norma inconstitucional, se imprescindível ao controle externo; <mark>não faz controle abstrato</mark> (Passo Estratégico, PDF 32, p. 91; PDF 15, p. 7). Ver [[P1 - Direito Administrativo#Tribunais de Contas: competências, registro e execução]].
 - **Convênio do Executivo:** é inconstitucional exigir **autorização prévia do Legislativo** (Passo Estratégico, PDF 32, p. 90).
+
+> [!tip]- Lupa: apreciar × julgar — o par que a banca mais confunde
+> **A ideia em uma frase:** o TCU **aprecia** as contas de quem não pode ser julgado por ele (o Presidente da República, porque é o Congresso quem julga — art. 49, IX), e **julga** as contas de todo o resto (administradores e responsáveis por dinheiro público).
+> - Inciso I — **contas do Presidente**: o TCU só emite **parecer prévio** (60 dias); quem **julga**, de fato, é o **Congresso Nacional**.
+> - Inciso II — **contas dos administradores/gestores**: aqui o TCU **julga** diretamente, com força de coisa julgada administrativa — não há homologação posterior pelo Legislativo.
+> - Inciso III — **admissão de pessoal**: o TCU aprecia a **legalidade**, "para fins de registro" — é controle de legalidade formal do ato, não órgão de composição da relação de trabalho. ⚠️ Exceção expressa: **não** alcança nomeação para **cargo em comissão**.
+> **O erro clássico:** dizer que o TCU "julga as contas do Presidente" (na verdade aprecia, mediante parecer prévio) ou que toda concessão de aposentadoria passa pelo TCU antes de produzir efeitos (a jurisprudência do STF — MS 24.268 e outros — distingue o ato inicial de concessão, sujeito a esse registro sem prazo decadencial pleno, das **melhorias posteriores** que não alteram o fundamento legal, essas sim fora do controle de registro).
 
 > [!quote]- Texto literal: art. 71, caput, incisos I a XI e §§ 1º a 4º (Planalto)
 > Art. 71. O controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do Tribunal de Contas da União, ao qual compete:
@@ -4801,15 +5058,6 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > § 3º As decisões do Tribunal de que resulte imputação de débito ou multa terão eficácia de título executivo.
 > § 4º O Tribunal encaminhará ao Congresso Nacional, trimestral e anualmente, relatório de suas atividades.
 
-> [!tip]- Lupa: apreciar × julgar — o par que a banca mais confunde
-> **A ideia em uma frase:** o TCU **aprecia** as contas de quem não pode ser julgado por ele (o Presidente da República, porque é o Congresso quem julga — art. 49, IX), e **julga** as contas de todo o resto (administradores e responsáveis por dinheiro público).
-> - Inciso I — **contas do Presidente**: o TCU só emite **parecer prévio** (60 dias); quem **julga**, de fato, é o **Congresso Nacional**.
-> - Inciso II — **contas dos administradores/gestores**: aqui o TCU **julga** diretamente, com força de coisa julgada administrativa — não há homologação posterior pelo Legislativo.
-> - Inciso III — **admissão de pessoal**: o TCU aprecia a **legalidade**, "para fins de registro" — é controle de legalidade formal do ato, não órgão de composição da relação de trabalho. ⚠️ Exceção expressa: **não** alcança nomeação para **cargo em comissão**.
-> **O erro clássico:** dizer que o TCU "julga as contas do Presidente" (na verdade aprecia, mediante parecer prévio) ou que toda concessão de aposentadoria passa pelo TCU antes de produzir efeitos (a jurisprudência do STF — MS 24.268 e outros — distingue o ato inicial de concessão, sujeito a esse registro sem prazo decadencial pleno, das **melhorias posteriores** que não alteram o fundamento legal, essas sim fora do controle de registro).
-
-**Comissão mista permanente e o art. 72** — diante de indícios de despesa não autorizada (inclusive investimento não programado ou subsídio não aprovado), a Comissão mista (art. 166, § 1º) pode exigir esclarecimentos da autoridade em **5 dias**; se insuficientes, pede pronunciamento do TCU em **30 dias**; se o TCU considerar irregular e houver risco de dano irreparável, a Comissão propõe ao Congresso a **sustação**.
-
 > [!quote]- Texto literal: art. 73, caput e §§ 1º a 4º (Planalto)
 > Art. 73. O Tribunal de Contas da União, integrado por nove Ministros, tem sede no Distrito Federal, quadro próprio de pessoal e jurisdição em todo o território nacional, exercendo, no que couber, as atribuições previstas no art. 96.
 > § 1º Os Ministros do Tribunal de Contas da União serão nomeados dentre brasileiros que satisfaçam os seguintes requisitos: I - mais de trinta e cinco e menos de setenta anos de idade (redação da EC nº 122/2022); II - idoneidade moral e reputação ilibada; III - notórios conhecimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública; IV - mais de dez anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados no inciso anterior.
@@ -4817,7 +5065,33 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > § 3º Os Ministros do Tribunal de Contas da União terão as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Ministros do Superior Tribunal de Justiça, aplicando-se-lhes, quanto à aposentadoria e pensão, as normas constantes do art. 40. (Redação dada pela EC nº 20/1998)
 > § 4º O auditor, quando em substituição a Ministro, terá as mesmas garantias e impedimentos do titular e, quando no exercício das demais atribuições da judicatura, as de juiz de Tribunal Regional Federal.
 
-**9 Ministros** (⚠️ não confundir com o **STJ**, que tem 33; nem com o TCE, que tem 7). Escolha: **1/3 pelo Presidente** (com aprovação do Senado — 2 desse terço alternam entre auditores e membros do MP junto ao Tribunal, em lista tríplice; o terceiro é de livre escolha do Presidente) e **2/3 pelo Congresso Nacional** diretamente. Garantias equiparadas às de Ministro do STJ.
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q5 (gab. E · oficial)
+> **Trecho usado:** "prazo de cinco anos… a contar da chegada do processo à respectiva Corte de Contas"
+> **Como cobrou:** jurisprudência — STF Tema 445 (RE 636.553): 5 anos contam da chegada do processo ao TCU, não da concessão inicial
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q5]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q51 (gab. E · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Poderes implícitos do TCU — indisponibilidade e desconsideração da PJ — Confundir quebra de sigilo bancário (que o TCU NÃO pode decretar sem Judiciário) com indisponibilidade cautelar de bens (que o TCU PODE decretar); a certa é "(E) a decretação da indisponibilidade de bens e a desconsideração da personalidade jurídica, nas circunstâncias indicadas, consubstanciam manifestação de poderes implícitos do TCU, de estatura constitucional."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q51]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q72 (gab. B · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Julgamento das contas dos Presidentes de Câmaras Municipais (TCE) — Confundir contas de governo do Prefeito (julgadas pela Câmara com parecer prévio do TCE) com contas de gestão do Presidente da Câmara (julgadas pelo TCE); a certa é "(B) inconstitucional, pois o julgamento das contas dos Presidentes das Câmaras de Vereadores compete ao Tribunal de Contas do Estado Alfa."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q72]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q35 (gab. E · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Tomada de Contas Especial de convênio estadual — julgamento pelo TCE — Confundir a competência da Câmara Municipal (contas anuais do Prefeito) com a competência julgadora direta do TCE em convênios estaduais; a certa é "(E) diversamente ao que se verifica em relação às contas de governo e de gestão, o TCEB deve julgar as contas do gestor, podendo condená-lo ao ressarcimento."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q35]]
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 15)
+> - FGV, TCE-RR 2025 (Auditor) → Tribunal de Contas faz inspeções e auditorias por **iniciativa própria** nos três Poderes (gab. D, p. 16).
+> - FGV, TCE-PA 2024 (Auditor) → depende do Legislativo: o julgamento das contas do **chefe do Executivo** (gab. A, p. 22).
+> - FGV, TCE-PA 2024 (Auditor) → aspectos do art. 70: legalidade, **legitimidade**, economicidade, subvenções e renúncia de receitas (gab. C, p. 24).
+> - FGV, TCE-PA 2024 (Auditor) → argumento pró "jurisdição de contas": a competência para **julgar** contas de administradores e de quem causa prejuízo (gab. D, p. 24).
+> - FGV, TCE-BA 2023 (Auditor) → registro de aposentadoria: passados 5 anos da chegada ao tribunal, não pode mais negar; dentro do prazo, pode negar sem contraditório prévio (gab. D, p. 25).
+> - FGV, RFB 2023 (Analista-Tributário) → mais de 5 anos da chegada ao TCU: ato considerado **registrado** (Tema 445); o prazo não corre da concessão (gab. E, p. 26).
 
 > [!example]- Questões FGV — Fiscalização contábil, financeira e orçamentária e TCU, arts. 70 a 73 (PDF 12 — 24 questões FGV)
 > - **Senado Federal (2008 · Consultor · ID 4001379120 · Gab C · p. 85):** incorreta: o TCU **não** integra o Poder Judiciário (auxilia o Legislativo), e a idade dos Ministros é **> 35 e < 70 anos** (EC 122/2022; antes < 65, nunca < 60).
@@ -4845,37 +5119,28 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - **SUDENE-PE (2013 · Analista · ID 1156177792 · Gab A · p. 121):** TC pode **imputar multa** com eficácia de **título executivo extrajudicial** (art. 71, VIII e § 3º).
 > - **INEA-RJ (2013 · Advogado · ID 1531986237 · Gab B · p. 122):** sustação de **contrato administrativo** (art. 71, § 1º): competência do **Congresso Nacional** (não diretamente do TCU, que só susta se o Congresso/Executivo ficarem inertes por 90 dias).
 
-> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 15)
-> - FGV, TCE-RR 2025 (Auditor) → Tribunal de Contas faz inspeções e auditorias por **iniciativa própria** nos três Poderes (gab. D, p. 16).
-> - FGV, TCE-PA 2024 (Auditor) → depende do Legislativo: o julgamento das contas do **chefe do Executivo** (gab. A, p. 22).
-> - FGV, TCE-PA 2024 (Auditor) → aspectos do art. 70: legalidade, **legitimidade**, economicidade, subvenções e renúncia de receitas (gab. C, p. 24).
-> - FGV, TCE-PA 2024 (Auditor) → argumento pró "jurisdição de contas": a competência para **julgar** contas de administradores e de quem causa prejuízo (gab. D, p. 24).
-> - FGV, TCE-BA 2023 (Auditor) → registro de aposentadoria: passados 5 anos da chegada ao tribunal, não pode mais negar; dentro do prazo, pode negar sem contraditório prévio (gab. D, p. 25).
-> - FGV, RFB 2023 (Analista-Tributário) → mais de 5 anos da chegada ao TCU: ato considerado **registrado** (Tema 445); o prazo não corre da concessão (gab. E, p. 26).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q5 (gab. E · oficial)
-> **Trecho usado:** "prazo de cinco anos… a contar da chegada do processo à respectiva Corte de Contas"
-> **Como cobrou:** jurisprudência — STF Tema 445 (RE 636.553): 5 anos contam da chegada do processo ao TCU, não da concessão inicial
-> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q5]]
-
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q51 (gab. E · oficial, definitivo)
-> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
-> **Como cobrou:** Poderes implícitos do TCU — indisponibilidade e desconsideração da PJ — Confundir quebra de sigilo bancário (que o TCU NÃO pode decretar sem Judiciário) com indisponibilidade cautelar de bens (que o TCU PODE decretar); a certa é "(E) a decretação da indisponibilidade de bens e a desconsideração da personalidade jurídica, nas circunstâncias indicadas, consubstanciam manifestação de poderes implícitos do TCU, de estatura constitucional."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q51]]
-
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q72 (gab. B · oficial, definitivo)
-> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
-> **Como cobrou:** Julgamento das contas dos Presidentes de Câmaras Municipais (TCE) — Confundir contas de governo do Prefeito (julgadas pela Câmara com parecer prévio do TCE) com contas de gestão do Presidente da Câmara (julgadas pelo TCE); a certa é "(B) inconstitucional, pois o julgamento das contas dos Presidentes das Câmaras de Vereadores compete ao Tribunal de Contas do Estado Alfa."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q72]]
-
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q35 (gab. E · oficial, definitivo)
-> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
-> **Como cobrou:** Tomada de Contas Especial de convênio estadual — julgamento pelo TCE — Confundir a competência da Câmara Municipal (contas anuais do Prefeito) com a competência julgadora direta do TCE em convênios estaduais; a certa é "(E) diversamente ao que se verifica em relação às contas de governo e de gestão, o TCEB deve julgar as contas do gestor, podendo condená-lo ao ressarcimento."
-> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q35]]
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/403?indice=1&materia=1951)
 
 ### - Sistema de Controle Interno (art. 74 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2635?indice=1&materia=1951)
+
+**A ideia em uma frase:** o controle interno vigia a gestão por dentro e apoia o controle externo; quem trabalha nele e <mark style="background:#fff88f">descobre irregularidade sem avisar o TCU responde solidariamente</mark>.
+
+**As quatro finalidades do art. 74:**
+
+| Verbo | Objeto | Inciso |
+| --- | --- | --- |
+| **avaliar** | metas do plano plurianual, programas de governo e orçamentos da União | I |
+| **comprovar e avaliar** | legalidade e resultados (eficácia e eficiência) da gestão, inclusive de recursos públicos aplicados por entidades privadas | II |
+| **controlar** | operações de crédito, avais, garantias, direitos e haveres da União | III |
+| **apoiar** | o controle externo | IV |
+
+⚠️ **Quem pode denunciar ao TCU (§ 2º):** cidadão, partido político, associação ou sindicato.
+
+> [!tip]- Lupa: por que "de forma integrada" e a responsabilidade solidária do § 1º
+> **A ideia em uma frase:** cada Poder tem o **seu** sistema de controle interno (não é um órgão único para toda a Administração), mas a CF exige que atuem **"de forma integrada"** porque a finalidade IV é **apoiar** o controle externo — ou seja, o controle interno é a primeira linha, e o TCU/Congresso são a segunda.
+> **O ponto mais cobrado:** o § 1º cria uma armadilha silenciosa — o agente do controle interno que **detecta** irregularidade e **não comunica** ao TCU responde **solidariamente** por ela, ainda que não tenha sido ele quem a cometeu. Omissão de comunicação gera corresponsabilidade.
+> **Legitimidade para denunciar (§ 2º):** qualquer **cidadão**, **partido político**, **associação** ou **sindicato** — rol taxativo e literal, cobrado ao pé da letra; não inclui "qualquer pessoa jurídica" genericamente, nem o Ministério Público (que fiscaliza por vias próprias).
 
 > [!quote]- Texto literal: art. 74, caput, incisos I a IV e §§ 1º e 2º (Planalto)
 > Art. 74. Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno com a finalidade de:
@@ -4886,39 +5151,43 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > § 1º Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, <mark style="background:rgba(255,0,0,0.25)">dela darão ciência ao Tribunal de Contas da União</mark>, sob pena de responsabilidade solidária.
 > § 2º Qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas da União.
 
-> [!tip]- Lupa: por que "de forma integrada" e a responsabilidade solidária do § 1º
-> **A ideia em uma frase:** cada Poder tem o **seu** sistema de controle interno (não é um órgão único para toda a Administração), mas a CF exige que atuem **"de forma integrada"** porque a finalidade IV é **apoiar** o controle externo — ou seja, o controle interno é a primeira linha, e o TCU/Congresso são a segunda.
-> **O ponto mais cobrado:** o § 1º cria uma armadilha silenciosa — o agente do controle interno que **detecta** irregularidade e **não comunica** ao TCU responde **solidariamente** por ela, ainda que não tenha sido ele quem a cometeu. Omissão de comunicação gera corresponsabilidade.
-> **Legitimidade para denunciar (§ 2º):** qualquer **cidadão**, **partido político**, **associação** ou **sindicato** — rol taxativo e literal, cobrado ao pé da letra; não inclui "qualquer pessoa jurídica" genericamente, nem o Ministério Público (que fiscaliza por vias próprias).
-
-> [!example]- Questões FGV — Sistema de Controle Interno, art. 74 (PDF 12 — 2 questões FGV)
-> - **PM-RJ (2021 · Oficial · ID 4000836585 · Gab A · p. 107):** controle interno ao tomar conhecimento de irregularidade/ilegalidade (art. 74, § 1º): deve dar ciência ao **Tribunal de Contas**, **sob pena de responsabilidade solidária**.
-> - **Hemocentro-SP (2013 · Auditor · ID 1572700812 · Gab E · p. 123):** finalidade do controle interno (art. 74, II): **comprovar a legalidade e avaliar resultados, quanto à eficácia e eficiência**, da gestão orçamentária, financeira e patrimonial.
-
-> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 15)
-> - FGV, STN 2024 (Auditor Federal) → controle interno que sabe da irregularidade e não avisa o externo responde **solidariamente** (gab. E, p. 18).
-
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q8 (gab. B · oficial)
 > **Trecho usado:** "II - comprovar a legalidade e avaliar os resultados… IV - apoiar o controle externo"
 > **Como cobrou:** competência — CF art. 74, II e IV × art. 71, X: controle interno apoia sem subordinação; sustar ato é do TCU
 > **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q8]]
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 15)
+> - FGV, STN 2024 (Auditor Federal) → controle interno que sabe da irregularidade e não avisa o externo responde **solidariamente** (gab. E, p. 18).
+
+> [!example]- Questões FGV — Sistema de Controle Interno, art. 74 (PDF 12 — 2 questões FGV)
+> - **PM-RJ (2021 · Oficial · ID 4000836585 · Gab A · p. 107):** controle interno ao tomar conhecimento de irregularidade/ilegalidade (art. 74, § 1º): deve dar ciência ao **Tribunal de Contas**, **sob pena de responsabilidade solidária**.
+> - **Hemocentro-SP (2013 · Auditor · ID 1572700812 · Gab E · p. 123):** finalidade do controle interno (art. 74, II): **comprovar a legalidade e avaliar resultados, quanto à eficácia e eficiência**, da gestão orçamentária, financeira e patrimonial.
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2635?indice=1&materia=1951)
+
 ### - Tribunais de Contas Estaduais, Distrital e Municipais
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-02
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/404?indice=1&materia=1951)
 
-> [!quote]- Texto literal: art. 75, caput e parágrafo único (redação dada pela EC nº 139/2026, Planalto)
-> Art. 75. Os Tribunais de Contas são instituições permanentes, essenciais ao exercício do controle externo, e as normas estabelecidas nesta Seção aplicam-se, no que couber, à organização, composição e fiscalização dos Tribunais de Contas dos Estados e do Distrito Federal, bem como dos Tribunais e Conselhos de Contas dos Municípios, **vedada sua extinção, criação ou instalação**.
+**A ideia em uma frase:** as regras do TCU valem, no que couber, para os demais Tribunais de Contas, e a EC 139/2026 <mark style="background:#fff88f">vedou extinguir, criar ou instalar</mark> esses tribunais.
+
+**Não confunda os órgãos:**
+
+| Órgão | De quem é | O que o distingue |
+| --- | --- | --- |
+| Tribunal de Contas do Estado | do Estado | 7 Conselheiros: 4 escolhidos pela Assembleia e 3 pelo Governador |
+| Tribunal ou Conselho de Contas **dos Municípios** | do Estado | fiscaliza vários Municípios (ex.: TCM-GO, TCM-PA, TCM-BA) |
+| Tribunal de Contas **do Município** | de um só Município | só os que já existiam: São Paulo e Rio de Janeiro |
+
+**Contas de governo do chefe do Executivo:** o Tribunal de Contas dá parecer prévio e o Legislativo julga. No caso do Prefeito, o parecer só deixa de prevalecer por **2/3 da Câmara Municipal** (art. 31, § 2º).
 
 > [!tip]- Lupa: o que mudou com a EC 139/2026 e a composição dos TCEs
 > **A ideia em uma frase:** a redação antiga do art. 75 só mandava aplicar "no que couber" as regras do TCU aos Tribunais de Contas estaduais/distritais/municipais; a **EC 139/2026** travou o desenho institucional existente, **vedando** criar, extinguir ou instalar novos Tribunais de Contas — uma cláusula de estabilização do arranjo federativo de controle externo.
-> - **Composição dos TCEs** (não está no texto do art. 75, mas é regra consolidada por simetria com o art. 73 e a regra de transição do art. 235, III, ADCT): **7 Conselheiros**, sendo **4 escolhidos pela Assembleia Legislativa** e **3 pelo Governador** — deste terço do Governador, 1 de livre escolha e os outros 2 alternando entre auditores e membros do MP junto ao Tribunal, indicados em lista tríplice (mesma lógica do 1/3 × 2/3 do TCU, adaptada à proporção de 7 membros).
+> - **Composição dos TCEs** (art. 75, parágrafo único: **7 Conselheiros**; a divisão da escolha segue a simetria com o art. 73): **4 escolhidos pela Assembleia Legislativa** e **3 pelo Governador** — deste terço do Governador, 1 de livre escolha e os outros 2 alternando entre auditores e membros do MP junto ao Tribunal, indicados em lista tríplice (mesma lógica do 1/3 × 2/3 do TCU, adaptada à proporção de 7 membros).
 > - **Tribunais e Conselhos de Contas dos Municípios** (órgãos estaduais que fiscalizam vários municípios, ex.: TCM-GO, TCM-PA, TCM-BA) são diferentes de "Tribunal de Contas do Município" (órgão de um único município — só existem os pré-existentes: São Paulo e Rio de Janeiro, art. 31, § 4º, que veda a criação de novos).
 > **O erro clássico:** achar que a EC 139/2026 criou Tribunais de Contas novos — é o oposto, ela **veda** movimento institucional (extinção, criação ou instalação) nesse desenho.
 
-> [!info]- Ponte
-> - [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]]: o art. 31 (auxílio dos tribunais de contas à Câmara Municipal, parecer prévio que só deixa de prevalecer por 2/3 dos vereadores, e a vedação de criar novos Tribunais de Contas do Município) está no heading de Municípios.
-> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o TCU calcula os coeficientes dos Fundos de Participação (art. 161, parágrafo único) — mesma lógica de controle técnico do TCU sobre repasses, aqui aplicada à fiscalização de convênios (art. 71, VI).
+> [!quote]- Texto literal: art. 75, caput e parágrafo único (redação dada pela EC nº 139/2026, Planalto)
+> Art. 75. Os Tribunais de Contas são instituições permanentes, essenciais ao exercício do controle externo, e as normas estabelecidas nesta Seção aplicam-se, no que couber, à organização, composição e fiscalização dos Tribunais de Contas dos Estados e do Distrito Federal, bem como dos Tribunais e Conselhos de Contas dos Municípios, **vedada sua extinção, criação ou instalação**.
 
 > [!example]- Questões FGV — Tribunais de Contas Estaduais, Distrital e Municipais, art. 75 e art. 31 (PDF 12 — 8 questões FGV)
 > - **DPE-RJ (2018 · Técnico Superior · ID 62127783 · Gab E · p. 108):** parecer prévio do TCE pela rejeição das contas de Prefeito: apreciado pela **Câmara Municipal**, que só o rejeita por **2/3 dos membros** (art. 31, § 2º).
@@ -4929,6 +5198,12 @@ O Senado atua como o "**Conselho de Administração**" das finanças da Federaç
 > - **SMF Cuiabá (2016 · Auditor Fiscal · ID 62023612 · Gab D · p. 115):** incorreta: o TCE **não julga** anualmente as contas do Prefeito (emite **parecer prévio**; quem julga é a Câmara Municipal).
 > - **TCM-SP (2015 · Agente de Fiscalização · ID 1638309857 · Gab D · p. 116):** Município **não pode criar** novo Tribunal/Conselho de Contas municipal — **vedado** pelo art. 31, § 4º (só permanecem os já existentes em SP e RJ).
 > - **TCE-RJ (2015 · Auditor · ID 48303253 · Gab E · p. 119):** fiscalização de **royalties** repassados pela União a Município: compete ao **TCE** (receitas originárias do ente beneficiário — STF).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Municípios - Organização e Competências (arts. 29 a 31 da CF/1988)]]: o art. 31 (auxílio dos tribunais de contas à Câmara Municipal, parecer prévio que só deixa de prevalecer por 2/3 dos vereadores, e a vedação de criar novos Tribunais de Contas do Município) está no heading de Municípios.
+> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: o TCU calcula os coeficientes dos Fundos de Participação (art. 161, parágrafo único) — mesma lógica de controle técnico do TCU sobre repasses, aqui aplicada à fiscalização de convênios (art. 71, VI).
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/404?indice=1&materia=1951)
 
 ## - Poder Executivo (arts. 76 a 91);
 - [ ] status [dom:: 2] [peso:: 2]
@@ -5853,7 +6128,7 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 #### ADCT, arts. 101 a 105 (regime especial de precatórios)
 - [ ] status [dom:: 2] [peso:: 2]
 
-*(CF/88 EC 139, p. 174–177)*
+**A ideia em uma frase:** o ente que estava em mora em 25/03/2015 quita os precatórios até 31/12/2029, com depósito mensal na conta do Tribunal de Justiça, e <mark style="background:#fff88f">enquanto paga não sofre sequestro</mark>.
 
 - **Art. 101, caput:** os Estados, o DF e os Municípios que, em <mark>25 de março de 2015</mark>, estavam em mora quitam, <mark>até 31 de dezembro de 2029</mark>, os débitos vencidos e os que vencerem no período, atualizados pelo IPCA-E (ou índice que o substitua), depositando mensalmente em <mark>conta especial do Tribunal de Justiça local</mark>, sob administração exclusiva deste, 1/12 do valor calculado percentualmente sobre a receita corrente líquida, nunca inferior ao percentual praticado na entrada do regime, conforme plano anual de pagamento.
 - **Art. 101, §§ 2º e 6º:** além da receita corrente líquida, podem entrar até <mark>75%</mark> dos depósitos judiciais e administrativos em dinheiro dos processos em que o ente seja parte (com fundo garantidor de 1/3); até <mark>30%</mark> dos demais depósitos judiciais da jurisdição do TJ (no caso dos Estados, 50% ao Estado e 50% aos Municípios); empréstimos fora dos limites de endividamento e da vedação do art. 167, IV; e depósitos em precatórios e RPV de até 31/12/2009 não levantados. O § 6º manda aplicar ao regime os §§ 23 a 30 do art. 100.
@@ -5861,6 +6136,19 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 - **Art. 103:** enquanto o ente paga a parcela mensal, ele e suas autarquias, fundações e empresas estatais dependentes <mark>não sofrem sequestro</mark>, exceto se não houver liberação tempestiva dos recursos. Parágrafo único: vedadas desapropriações pelos entes cujos estoques de precatórios superem <mark>70% da receita corrente líquida</mark>, exceto para saúde, educação, segurança pública, transporte público, saneamento básico e habitação de interesse social.
 - **Art. 104:** se os recursos não forem liberados no todo ou em parte: (I) o Presidente do TJ determina o <mark>sequestro</mark> das contas do ente; (II) o chefe do Executivo responde na forma da legislação de responsabilidade fiscal e de improbidade; (III) a União <mark>retém os repasses ao FPE e ao FPM</mark> e os deposita na conta especial; (IV) os Estados e o Comitê Gestor do IBS retêm os repasses dos §§ 1º e 2º do art. 158. Parágrafo único: o ente não contrai empréstimo (salvo os do art. 101, § 2º) e fica impedido de receber transferências voluntárias.
 - **Art. 105:** durante o regime, credores de precatórios podem <mark>compensar</mark> com débitos, tributários ou não, inscritos em dívida ativa do ente até 25/03/2015, nos termos de lei própria; a compensação não sofre vinculações (§ 1º); os entes regulamentam em até 120 dias a partir de 1º/01/2018 (§ 2º) e, sem a regulamentação, os credores ficam autorizados a exercer a faculdade (§ 3º).
+
+> [!tip]- Lupa: regime especial (ADCT 101 a 105), o que muda e o que acontece se o ente não liberar
+> **A ideia em uma frase:** quem estava em mora em 25/03/2015 paga por depósito mensal na conta do Tribunal de Justiça, com regras próprias enquanto paga e uma cascata de sanções se deixar de liberar.
+>
+> **Passo a passo:**
+> 1. *Quem entra:* os Estados, o DF e os Municípios em mora em 25/03/2015, com prazo até 31/12/2029 (art. 101, caput).
+> 2. *Como paga:* 1/12 mensal de um percentual da receita corrente líquida, nunca menor que o do início do regime, na conta especial do TJ, com fontes adicionais (depósitos judiciais, empréstimos) (art. 101, §§ 2º a 6º).
+> 3. *Enquanto paga:* sem sequestro (art. 103), pelo menos 50% dos recursos em ordem cronológica (art. 102) e preferências de idade, saúde e deficiência até o quíntuplo da RPV (art. 102, § 2º).
+> 4. *Se não libera no prazo:* sequestro pelo Presidente do TJ, responsabilização do chefe do Executivo, retenção de FPE/FPM pela União e dos repasses do art. 158 pelos Estados e pelo CGIBS, e proibição de novos empréstimos e de transferências voluntárias (art. 104).
+>
+> *Exemplo ilustrativo (sem lastro):* um Município em mora em 2015 deposita todo mês a parcela na conta do TJ. Enquanto o faz, não pode sofrer sequestro (art. 103); se atrasa um repasse, o Presidente do TJ pode sequestrar até o valor não liberado (art. 104, I).
+>
+> **O erro clássico:** aplicar o triplo do art. 100, § 2º, ao regime especial (o art. 102, § 2º, fala em quíntuplo); dizer que o sequestro é sempre possível (o art. 103 o afasta enquanto o ente paga); atribuir ao ente a retenção do FPM (é da União, art. 104, III); e esquecer o marco de 25/03/2015.
 
 > [!quote]- Texto literal: ADCT, art. 101, caput e §§ 1º a 6º (CF/88 EC 139, p. 174–175)
 > Art. 101. Os Estados, o Distrito Federal e os Municípios que, em 25 de março de 2015, se encontravam em mora no pagamento de seus precatórios quitarão, até 31 de dezembro de 2029, seus débitos vencidos e os que vencerão dentro desse período, atualizados pelo Índice Nacional de Preços ao Consumidor Amplo Especial (IPCA-E), ou por outro índice que venha a substituí-lo, depositando mensalmente em conta especial do Tribunal de Justiça local, sob única e exclusiva administração deste, 1/12 (um doze avos) do valor calculado percentualmente sobre suas receitas correntes líquidas apuradas no segundo mês anterior ao mês de pagamento, em percentual suficiente para a quitação de seus débitos e, ainda que variável, nunca inferior, em cada exercício, ao percentual praticado na data da entrada em vigor do regime especial a que se refere este artigo, em conformidade com plano de pagamento a ser anualmente apresentado ao Tribunal de Justiça local.
@@ -5933,24 +6221,13 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 >
 > § 3º Decorrido o prazo estabelecido no § 2º deste artigo sem a regulamentação nele prevista, ficam os credores de precatórios autorizados a exercer a faculdade a que se refere o caput deste artigo.
 
-> [!tip]- Lupa: regime especial (ADCT 101 a 105), o que muda e o que acontece se o ente não liberar
-> **A ideia em uma frase:** quem estava em mora em 25/03/2015 paga por depósito mensal na conta do Tribunal de Justiça, com regras próprias enquanto paga e uma cascata de sanções se deixar de liberar.
->
-> **Passo a passo:**
-> 1. *Quem entra:* os Estados, o DF e os Municípios em mora em 25/03/2015, com prazo até 31/12/2029 (art. 101, caput).
-> 2. *Como paga:* 1/12 mensal de um percentual da receita corrente líquida, nunca menor que o do início do regime, na conta especial do TJ, com fontes adicionais (depósitos judiciais, empréstimos) (art. 101, §§ 2º a 6º).
-> 3. *Enquanto paga:* sem sequestro (art. 103), pelo menos 50% dos recursos em ordem cronológica (art. 102) e preferências de idade, saúde e deficiência até o quíntuplo da RPV (art. 102, § 2º).
-> 4. *Se não libera no prazo:* sequestro pelo Presidente do TJ, responsabilização do chefe do Executivo, retenção de FPE/FPM pela União e dos repasses do art. 158 pelos Estados e pelo CGIBS, e proibição de novos empréstimos e de transferências voluntárias (art. 104).
->
-> *Exemplo ilustrativo (sem lastro):* um Município em mora em 2015 deposita todo mês a parcela na conta do TJ. Enquanto o faz, não pode sofrer sequestro (art. 103); se atrasa um repasse, o Presidente do TJ pode sequestrar até o valor não liberado (art. 104, I).
->
-> **O erro clássico:** aplicar o triplo do art. 100, § 2º, ao regime especial (o art. 102, § 2º, fala em quíntuplo); dizer que o sequestro é sempre possível (o art. 103 o afasta enquanto o ente paga); atribuir ao ente a retenção do FPM (é da União, art. 104, III); e esquecer o marco de 25/03/2015.
-
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Dos Precatórios (art. 100 da CF/1988)]]: o art. 101, § 6º, manda aplicar os §§ 23 a 30 do art. 100, resumidos nesse heading, e a lupa da fila (superpreferência de até 3× a RPV no regime comum).
 > - [[ERRO DIREITO CONSTITUCIONAL#22/09]]: errou em 22/09 três questões de precatórios (IBAM/Franca, CEBRASPE/TCE-RO e VUNESP/Santo André).
 > - [[P2 - Direito Tributário#Extinção do Crédito tributário]]: compensação do indébito × precatório; o ADCT 105 trata da compensação do precatório com a dívida ativa do ente.
 > - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: as retenções do art. 104, III e IV, atingem o FPE, o FPM e os repasses do art. 158, §§ 1º e 2º.
+
+*(CF/88 EC 139, p. 174–177)*
 
 ## - Funções Essenciais à Justiça (arts. 127 a 135);
 ### -  Ministério Público (arts. 127 a 130 da CF/1988)
@@ -5963,7 +6240,14 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 #### - Princípios Institucionais (Ministério Público)
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3210?indice=1&materia=1951)
+
+**A ideia em uma frase:** o Ministério Público é uma instituição só, mas <mark style="background:#fff88f">cada membro decide sozinho</mark> no que faz tecnicamente.
+
+| Princípio | O que garante |
+| --- | --- |
+| **Unidade** | um só órgão, sob a chefia de um só Procurador-Geral, dentro de cada ramo |
+| **Indivisibilidade** | um membro pode substituir o outro sem afetar o processo |
+| **Independência funcional** | ninguém dá ordem ao membro sobre o mérito da atuação |
 
 - **Avocação pelo Procurador-Geral:** só com a **aceitação do promotor natural**; sem ela, quebra-se a independência funcional (Passo Estratégico, PDF 32, p. 93).
 
@@ -5977,12 +6261,22 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 20)
 > - FGV, SEFAZ-AM 2024 (Auditor do Tesouro Estadual) → o MP participa da definição dos limites na LDO; **não** envia a proposta direto ao Legislativo; sem proposta no prazo, valem os valores da LOA vigente, ajustados aos limites da LDO (gab. A, p. 17).
 
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3210?indice=1&materia=1951)
+
 #### - Funções Institucionais (Ministério Público)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3212?indice=1&materia=1951)
 
-> [!quote]- Texto literal: art. 129, caput, incisos I a IX (Planalto)
-> Art. 129. São funções institucionais do Ministério Público: I - promover, privativamente, a ação penal pública, na forma da lei; II - zelar pelo efetivo respeito dos Poderes Públicos e dos serviços de relevância pública aos direitos assegurados nesta Constituição, promovendo as medidas necessárias a sua garantia; III - promover o inquérito civil e a ação civil pública, para a proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos e coletivos; IV - promover a ação de inconstitucionalidade ou representação para fins de intervenção da União e dos Estados, nos casos previstos nesta Constituição; V - defender judicialmente os direitos e interesses das populações indígenas; VI - expedir notificações nos procedimentos administrativos de sua competência, requisitando informações e documentos para instruí-los, na forma da lei complementar respectiva; VII - exercer o controle externo da atividade policial, na forma da lei complementar mencionada no artigo anterior; VIII - requisitar diligências investigatórias e a instauração de inquérito policial, indicados os fundamentos jurídicos de suas manifestações processuais; IX - exercer outras funções que lhe forem conferidas, desde que compatíveis com sua finalidade, sendo-lhe vedada a representação judicial e a consultoria jurídica de entidades públicas.
+**A ideia em uma frase:** o MP acusa, investiga e protege interesses da sociedade, mas <mark style="background:#fff88f">não defende nem assessora entidade pública</mark>.
+
+**As funções do art. 129, por área** *(leitura didática)*:
+
+| Área | Função | Inciso |
+| --- | --- | --- |
+| **Penal** | ação penal pública (privativa); controle externo da atividade policial; requisitar diligências e inquérito policial | I, VII e VIII |
+| **Coletiva** | inquérito civil e ação civil pública (patrimônio público e social, meio ambiente, interesses difusos e coletivos) | III |
+| **Constitucional** | zelar pelos direitos assegurados na CF; ação de inconstitucionalidade e representação para intervenção; defesa judicial das populações indígenas | II, IV e V |
+| **Meio de trabalho** | notificações e requisição de informações e documentos | VI |
+| **Limite** | outras funções só se compatíveis; vedadas a representação judicial e a consultoria jurídica de entidades públicas | IX |
 
 > [!tip]- Lupa: "privativamente" (I) × "vedada" (IX) — os dois extremos do art. 129
 > **A ideia em uma frase:** o inciso I e o inciso IX são o par que a banca mais explora, porque marcam os limites opostos da atuação do MP.
@@ -5991,26 +6285,34 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **Inciso III — inquérito civil e ação civil pública:** instrumento do MP pra tutela coletiva (patrimônio público, meio ambiente, interesses difusos/coletivos) — mas o § 1º deixa claro que a legitimação do MP **não impede** a de terceiros nas mesmas hipóteses (ex.: associações também podem propor ACP).
 > - **Inciso VII — controle externo da atividade policial:** não significa que o MP comande operações policiais — é controle de **legalidade** sobre a atuação da polícia (judiciária e investigativa), regulado por lei complementar.
 
-> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 20)
-> - FGV, CGM Niterói 2024 (Auditor) → o MP pode investigar crime e requisitar informação pública a secretaria municipal (gab. C, p. 19).
-> - FGV, Pref. Rio de Janeiro 2023 (Fiscal de Rendas) → ACP do MP sobre **FGTS**: cabe, pela relevância social, ainda que os titulares sejam determináveis (gab. C, p. 20).
-> - FGV, RFB 2023 (Analista-Tributário) → o MP atua em poluição e em desvio de recurso público; barulho que só atinge um vizinho, não (gab. B, p. 22).
+> [!quote]- Texto literal: art. 129, caput, incisos I a IX (Planalto)
+> Art. 129. São funções institucionais do Ministério Público: I - promover, privativamente, a ação penal pública, na forma da lei; II - zelar pelo efetivo respeito dos Poderes Públicos e dos serviços de relevância pública aos direitos assegurados nesta Constituição, promovendo as medidas necessárias a sua garantia; III - promover o inquérito civil e a ação civil pública, para a proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos e coletivos; IV - promover a ação de inconstitucionalidade ou representação para fins de intervenção da União e dos Estados, nos casos previstos nesta Constituição; V - defender judicialmente os direitos e interesses das populações indígenas; VI - expedir notificações nos procedimentos administrativos de sua competência, requisitando informações e documentos para instruí-los, na forma da lei complementar respectiva; VII - exercer o controle externo da atividade policial, na forma da lei complementar mencionada no artigo anterior; VIII - requisitar diligências investigatórias e a instauração de inquérito policial, indicados os fundamentos jurídicos de suas manifestações processuais; IX - exercer outras funções que lhe forem conferidas, desde que compatíveis com sua finalidade, sendo-lhe vedada a representação judicial e a consultoria jurídica de entidades públicas.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q7 (gab. B · oficial)
 > **Trecho usado:** "o § 1º deixa claro que a legitimação do MP não impede a de terceiros nas mesmas hipóteses"
 > **Como cobrou:** competência — CF art. 129, III e § 1º: MP atua em meio ambiente e improbidade sem impedir Ação Popular; fora de conflito individual disponível
 > **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q7]]
 
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 20)
+> - FGV, CGM Niterói 2024 (Auditor) → o MP pode investigar crime e requisitar informação pública a secretaria municipal (gab. C, p. 19).
+> - FGV, Pref. Rio de Janeiro 2023 (Fiscal de Rendas) → ACP do MP sobre **FGTS**: cabe, pela relevância social, ainda que os titulares sejam determináveis (gab. C, p. 20).
+> - FGV, RFB 2023 (Analista-Tributário) → o MP atua em poluição e em desvio de recurso público; barulho que só atinge um vizinho, não (gab. B, p. 22).
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3212?indice=1&materia=1951)
+
 #### - Composição do Ministério Público
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3211?indice=1&materia=1951)
 
-> [!quote]- Texto literal: art. 128, caput, incisos I e II, e §§ 1º a 4º (Planalto)
-> Art. 128. O Ministério Público abrange: I - o Ministério Público da União, que compreende: a) o Ministério Público Federal; b) o Ministério Público do Trabalho; c) o Ministério Público Militar; d) o Ministério Público do Distrito Federal e Territórios; II - os Ministérios Públicos dos Estados.
-> § 1º O Ministério Público da União tem por chefe o Procurador-Geral da República, nomeado pelo Presidente da República dentre integrantes da carreira, maiores de trinta e cinco anos, após a aprovação de seu nome pela maioria absoluta dos membros do Senado Federal, para mandato de dois anos, permitida a recondução.
-> § 2º A destituição do Procurador-Geral da República, por iniciativa do Presidente da República, deverá ser precedida de autorização da maioria absoluta do Senado Federal.
-> § 3º Os Ministérios Públicos dos Estados e o do Distrito Federal e Territórios formarão lista tríplice dentre integrantes da carreira, na forma da lei respectiva, para escolha de seu Procurador-Geral, que será nomeado pelo Chefe do Poder Executivo, para mandato de dois anos, permitida uma recondução.
-> § 4º Os Procuradores-Gerais nos Estados e no Distrito Federal e Territórios poderão ser destituídos por deliberação da maioria absoluta do Poder Legislativo, na forma da lei complementar respectiva.
+**A ideia em uma frase:** há dois blocos, o MP da União (com quatro ramos) e os MPs dos Estados, e o <mark style="background:#fff88f">MP do Distrito Federal e Territórios fica no bloco da União</mark>.
+
+**Os dois tipos de chefe:**
+
+| | Procurador-Geral da República | Procurador-Geral nos Estados e no DF e Territórios |
+| --- | --- | --- |
+| Quem nomeia | Presidente da República | Chefe do Poder Executivo |
+| Como se chega ao nome | integrante da carreira, maior de 35 anos, aprovado pela maioria absoluta do Senado | lista tríplice de integrantes da carreira |
+| Mandato | 2 anos, permitida **a** recondução | 2 anos, permitida **uma** recondução |
+| Destituição | iniciativa do Presidente, com autorização da maioria absoluta do Senado | deliberação da maioria absoluta do Poder Legislativo |
 
 > [!tip]- Lupa: o "MPU" tem 4 ramos, e o MPDFT é a pegadinha clássica
 > **A ideia em uma frase:** o Ministério Público brasileiro se divide em dois grandes blocos — o **MPU** (federal, art. 128, I) com **4 ramos**, e os **MPEs** (um por Estado, art. 128, II).
@@ -6019,12 +6321,27 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **PGR × PGJ:** o chefe do MPU é o **Procurador-Geral da República** (nomeado pelo Presidente, aprovado por maioria absoluta do Senado, mandato de 2 anos, recondução **sem limite** de vezes); o chefe de cada MP estadual é o **Procurador-Geral de Justiça** (escolhido pelo Governador a partir de **lista tríplice** formada pela própria carreira, mandato de 2 anos, **só uma** recondução).
 > - **Destituição — ambos exigem maioria absoluta do Legislativo,** mas por iniciativas diferentes: a do PGR é por iniciativa do **Presidente**, com autorização do **Senado**; a do PGJ estadual é por deliberação do **Poder Legislativo estadual**, na forma de LC própria.
 
+> [!quote]- Texto literal: art. 128, caput, incisos I e II, e §§ 1º a 4º (Planalto)
+> Art. 128. O Ministério Público abrange: I - o Ministério Público da União, que compreende: a) o Ministério Público Federal; b) o Ministério Público do Trabalho; c) o Ministério Público Militar; d) o Ministério Público do Distrito Federal e Territórios; II - os Ministérios Públicos dos Estados.
+> § 1º O Ministério Público da União tem por chefe o Procurador-Geral da República, nomeado pelo Presidente da República dentre integrantes da carreira, maiores de trinta e cinco anos, após a aprovação de seu nome pela maioria absoluta dos membros do Senado Federal, para mandato de dois anos, permitida a recondução.
+> § 2º A destituição do Procurador-Geral da República, por iniciativa do Presidente da República, deverá ser precedida de autorização da maioria absoluta do Senado Federal.
+> § 3º Os Ministérios Públicos dos Estados e o do Distrito Federal e Territórios formarão lista tríplice dentre integrantes da carreira, na forma da lei respectiva, para escolha de seu Procurador-Geral, que será nomeado pelo Chefe do Poder Executivo, para mandato de dois anos, permitida uma recondução.
+> § 4º Os Procuradores-Gerais nos Estados e no Distrito Federal e Territórios poderão ser destituídos por deliberação da maioria absoluta do Poder Legislativo, na forma da lei complementar respectiva.
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3211?indice=1&materia=1951)
+
 #### - Garantias e Vedações (Ministério Público)
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3213?indice=1&materia=1951)
 
-> [!quote]- Texto literal: art. 128, § 5º, incisos I e II (Planalto)
-> § 5º Leis complementares da União e dos Estados, cuja iniciativa é facultada aos respectivos Procuradores-Gerais, estabelecerão a organização, as atribuições e o estatuto de cada Ministério Público, observadas, relativamente a seus membros: I - as seguintes garantias: a) vitaliciedade, após dois anos de exercício, não podendo perder o cargo senão por sentença judicial transitada em julgado; b) inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente do Ministério Público, pelo voto da maioria absoluta de seus membros, assegurada ampla defesa; c) irredutibilidade de subsídio, fixado na forma do art. 39, § 4º, ressalvado o disposto nos arts. 37, X e XI, 150, II, 153, III, 153, § 2º, I; II - as seguintes vedações: a) receber, a qualquer título ou pretexto, honorários, percentagens ou custas processuais; b) exercer a advocacia; c) participar de sociedade comercial, na forma da lei; d) exercer, ainda que em disponibilidade, qualquer outra função pública, salvo uma de magistério; e) exercer atividade político-partidária; f) receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei.
+**A ideia em uma frase:** as garantias protegem o membro do MP de pressão, e as <mark style="background:#fff88f">vedações impedem que ele misture a função com outros interesses</mark>.
+
+| Garantia | Quando cede |
+| --- | --- |
+| **Vitaliciedade** (após 2 anos de exercício) | só por sentença judicial transitada em julgado |
+| **Inamovibilidade** | interesse público, por maioria absoluta do órgão colegiado do MP, com ampla defesa |
+| **Irredutibilidade de subsídio** | ressalvas da própria Constituição |
+
+**É vedado ao membro do MP:** receber honorários, percentagens ou custas; advogar; participar de sociedade comercial, na forma da lei; exercer outra função pública, **salvo uma de magistério**; ter atividade político-partidária; receber auxílios ou contribuições, **salvo as exceções da lei**.
 
 > [!tip]- Lupa: as mesmas 3 garantias da magistratura — e por quê
 > **A ideia em uma frase:** as garantias do MP (vitaliciedade, inamovibilidade, irredutibilidade de subsídio) são **as mesmas 3** da Magistratura (art. 95) — não é coincidência: ambas as carreiras precisam de blindagem contra pressão política para exercer funções de controle. A diferença fica nas vedações — o MP tem uma vedação a mais que o juiz não tem: **vedação de exercer advocacia** (o juiz também não pode, mas por razão diferente — incompatibilidade de função).
@@ -6033,40 +6350,66 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **Vedação de atividade político-partidária (alínea "e") é absoluta** desde a EC 45/2004 — a redação anterior admitia "exceções previstas em lei"; hoje não há mais essa ressalva no texto.
 > - **Exceção às vedações de função pública:** o membro do MP pode acumular **uma** função de magistério (alínea "d") — mesma lógica do professor-servidor em geral (art. 37, XVI, "b").
 
+> [!quote]- Texto literal: art. 128, § 5º, incisos I e II (Planalto)
+> § 5º Leis complementares da União e dos Estados, cuja iniciativa é facultada aos respectivos Procuradores-Gerais, estabelecerão a organização, as atribuições e o estatuto de cada Ministério Público, observadas, relativamente a seus membros: I - as seguintes garantias: a) vitaliciedade, após dois anos de exercício, não podendo perder o cargo senão por sentença judicial transitada em julgado; b) inamovibilidade, salvo por motivo de interesse público, mediante decisão do órgão colegiado competente do Ministério Público, pelo voto da maioria absoluta de seus membros, assegurada ampla defesa; c) irredutibilidade de subsídio, fixado na forma do art. 39, § 4º, ressalvado o disposto nos arts. 37, X e XI, 150, II, 153, III, 153, § 2º, I; II - as seguintes vedações: a) receber, a qualquer título ou pretexto, honorários, percentagens ou custas processuais; b) exercer a advocacia; c) participar de sociedade comercial, na forma da lei; d) exercer, ainda que em disponibilidade, qualquer outra função pública, salvo uma de magistério; e) exercer atividade político-partidária; f) receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei.
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3213?indice=1&materia=1951)
+
 #### - Ministério Público junto aos Tribunais de Contas
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3214?indice=1&materia=1951)
 
-> [!quote]- Texto literal: art. 130 (Planalto)
-> Art. 130. Aos membros do Ministério Público junto aos Tribunais de Contas aplicam-se as disposições desta seção pertinentes a direitos, vedações e forma de investidura.
+**A ideia em uma frase:** o Ministério Público de Contas <mark style="background:#fff88f">não faz parte do Ministério Público comum</mark>, mas seus membros seguem as mesmas regras em três pontos: direitos, vedações e forma de investidura.
 
 > [!tip]- Lupa: um MP "dentro" do Tribunal de Contas — e por que ele não é MP comum
 > **A ideia em uma frase:** o TCU (e cada TCE) tem seu próprio corpo de procuradores — o **Ministério Público de Contas** — que atua como fiscal da lei nos processos de contas, mas **não integra** o Ministério Público comum (MPU/MPE) nem se submete à chefia do PGR/PGJ. O art. 130 só manda aplicar a esses membros as **mesmas garantias, vedações e forma de investidura** (concurso público) do MP comum — por simetria, não por pertencimento à mesma carreira.
 > **Ponto mais cobrado:** por não integrar o MP comum, o Ministério Público de Contas **não está sujeito ao CNMP** (que só supervisiona MPU e MPEs) — é fiscalizado internamente pelo próprio Tribunal de Contas a que está vinculado.
 
+> [!quote]- Texto literal: art. 130 (Planalto)
+> Art. 130. Aos membros do Ministério Público junto aos Tribunais de Contas aplicam-se as disposições desta seção pertinentes a direitos, vedações e forma de investidura.
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3214?indice=1&materia=1951)
+
 #### - Conselho Nacional do Ministério Público - CNMP
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3222?indice=1&materia=1951)
+
+**A ideia em uma frase:** o CNMP controla a <mark style="background:#fff88f">atuação administrativa e financeira do MP e os deveres funcionais dos membros</mark>, não o mérito do que cada um decide no processo.
+
+**Os 14 membros:**
+
+| Origem | Quantos |
+| --- | --- |
+| Procurador-Geral da República, que preside | 1 |
+| Ministério Público da União, com cada carreira representada | 4 |
+| Ministério Público dos Estados | 3 |
+| Juízes (um indicado pelo STF, outro pelo STJ) | 2 |
+| Advogados (indicados pelo Conselho Federal da OAB) | 2 |
+| Cidadãos (um indicado pela Câmara, outro pelo Senado) | 2 |
+
+**Escolha e mandato:** nomeação pelo Presidente da República, depois da aprovação pela maioria absoluta do Senado; mandato de 2 anos, admitida uma recondução.
+
+> [!tip]- Lupa: 14 membros — decore pelo "espelho" do CNJ
+> **A ideia em uma frase:** o CNMP é o "CNJ do Ministério Público" — mesma lógica de controle externo/interno híbrido, números quase simétricos: **14 membros** (o CNJ tem 15), presidido pelo **PGR** (equivalente ao Presidente do STF no CNJ), com maioria de membros do **próprio MP** (8 no total: PGR + 4 do MPU + 3 dos MPEs — mais da metade dos 14) e uma minoria **externa**: 2 juízes (STF + STJ), 2 advogados (indicados pela OAB) e 2 cidadãos (1 pela Câmara, 1 pelo Senado).
+> **Competência central (§ 2º):** controle da atuação **administrativa e financeira** e do cumprimento dos **deveres funcionais** — é controle de **legalidade/correição**, não controle sobre o mérito das decisões funcionais de cada membro (isso protege a independência funcional do art. 127, § 1º). Também cabe ao CNMP **rever, de ofício ou por provocação, processos disciplinares julgados há menos de 1 ano** e **escolher um Corregedor Nacional** entre seus próprios membros do MP, vedada recondução do Corregedor.
 
 > [!quote]- Texto literal: art. 130-A, caput, incisos I a VI e § 2º (Planalto — Incluído pela EC nº 45/2004)
 > Art. 130-A. O Conselho Nacional do Ministério Público compõe-se de quatorze membros nomeados pelo Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal, para um mandato de dois anos, admitida uma recondução, sendo: I - o Procurador-Geral da República, que o preside; II - quatro membros do Ministério Público da União, assegurada a representação de cada uma de suas carreiras; III - três membros do Ministério Público dos Estados; IV - dois juízes, indicados um pelo Supremo Tribunal Federal e outro pelo Superior Tribunal de Justiça; V - dois advogados, indicados pelo Conselho Federal da Ordem dos Advogados do Brasil; VI - dois cidadãos de notável saber jurídico e reputação ilibada, indicados um pela Câmara dos Deputados e outro pelo Senado Federal.
 > § 2º Compete ao Conselho Nacional do Ministério Público o controle da atuação administrativa e financeira do Ministério Público e do cumprimento dos deveres funcionais de seus membros.
 
-> [!tip]- Lupa: 14 membros — decore pelo "espelho" do CNJ
-> **A ideia em uma frase:** o CNMP é o "CNJ do Ministério Público" — mesma lógica de controle externo/interno híbrido, números quase simétricos: **14 membros** (o CNJ tem 15), presidido pelo **PGR** (equivalente ao Presidente do STF no CNJ), com maioria de membros do **próprio MP** (7 no total: PGR + 4 do MPU + 3 dos MPEs — mais da metade dos 14) e uma minoria **externa**: 2 juízes (STF + STJ), 2 advogados (indicados pela OAB) e 2 cidadãos (1 pela Câmara, 1 pelo Senado).
-> **Competência central (§ 2º):** controle da atuação **administrativa e financeira** e do cumprimento dos **deveres funcionais** — é controle de **legalidade/correição**, não controle sobre o mérito das decisões funcionais de cada membro (isso protege a independência funcional do art. 127, § 1º). Também cabe ao CNMP **rever, de ofício ou por provocação, processos disciplinares julgados há menos de 1 ano** e **escolher um Corregedor Nacional** entre seus próprios membros do MP, vedada recondução do Corregedor.
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3222?indice=1&materia=1951)
 
 #### - Ministério Público dos Estados e Distrito Federal e Territórios
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3215?indice=1&materia=1951)
+
+**A ideia em uma frase:** cada Estado organiza o seu Ministério Público, mas o <mark style="background:#fff88f">MP do Distrito Federal e Territórios é da União</mark>.
 
 **MPEs (art. 128, II):** um Ministério Público por Estado, organizado por **lei complementar estadual** (iniciativa facultada ao próprio PGJ), com o mesmo regime de garantias/vedações do art. 128, § 5º e as mesmas funções institucionais do art. 129 — a diferença entre um MPE e o MPF não é de **atribuição-tipo**, é de **esfera de atuação** (Justiça Estadual × Justiça Federal).
 
 **MPDFT (art. 128, I, "d"):** repetindo o ponto da lupa de Composição — é **federal**, parte do MPU, mantido pela União, ainda que atue perante a Justiça do Distrito Federal. Não confundir com um eventual "MP do Estado do DF": o DF **não é Estado** (é ente federativo híbrido, art. 18, § 1º) e por isso seu MP segue o regime da União, não o regime estadual comum.
 
-> [!info]- Ponte
-> - [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]]: onde está o Tribunal de Contas ao qual o Ministério Público de Contas (art. 130) está vinculado.
-> - [[P1 - Direito Constitucional#Da Organização Político-Administrativa (arts. 18 e 19 da CF/1988)]]: o regime híbrido do Distrito Federal que explica por que seu MP e seu Judiciário são organizados pela União.
+> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q86 (gab. B · oficial, definitivo)
+> **Trecho usado:** "MPEs (art. 128, II): um Ministério Público por Estado, organizado por lei complementar estadual (iniciativa facultada ao próprio PGJ), com o mesmo regime de garantias/vedações…"
+> **Como cobrou:** Ministério Público — autonomia e legitimidade para ACP em defesa do erário — Subordinar o MP ao Poder Executivo ou excluir o patrimônio público/erário do alcance da ACP; a certa é "(B) teria legitimidade para ajuizar ação civil pública em defesa do erário, principalmente por ser autônoma em relação ao Poder Executivo."
+> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q86]]
 
 > [!example]- Questões FGV — Ministério Público e CNMP, arts. 127 a 130-A (PDF 16 — 24 questões FGV)
 > - **TJDFT (2022 · Analista · ID 4001064147 · Gab A · p. 38):** atribuição do MP (art. 127): defender a **ordem jurídica, o regime democrático e os interesses sociais e individuais indisponíveis**, independentemente de provocação.
@@ -6094,21 +6437,22 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **TJ-BA (2014 · Analista · ID 1540401452 · Gab E · p. 56):** garantias dos membros do MP (art. 128, § 5º, I): **vitaliciedade, inamovibilidade e irredutibilidade de subsídio**.
 > - **TJ-AM (2013 · Analista · ID 1569576448 · Gab C · p. 67):** **não** pode ser objeto de ação civil pública (art. 1º, p.ú., Lei 7.347/1985): pretensão que envolva **contribuições previdenciárias** (nem tributos, FGTS ou outros fundos de beneficiários determináveis).
 
-> [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q86 (gab. B · oficial, definitivo)
-> **Trecho usado:** "MPEs (art. 128, II): um Ministério Público por Estado, organizado por lei complementar estadual (iniciativa facultada ao próprio PGJ), com o mesmo regime de garantias/vedações…"
-> **Como cobrou:** Ministério Público — autonomia e legitimidade para ACP em defesa do erário — Subordinar o MP ao Poder Executivo ou excluir o patrimônio público/erário do alcance da ACP; a certa é "(B) teria legitimidade para ajuizar ação civil pública em defesa do erário, principalmente por ser autônoma em relação ao Poder Executivo."
-> **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q86]]
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]]: onde está o Tribunal de Contas ao qual o Ministério Público de Contas (art. 130) está vinculado.
+> - [[P1 - Direito Constitucional#Da Organização Político-Administrativa (arts. 18 e 19 da CF/1988)]]: o regime híbrido do Distrito Federal que explica por que seu MP e seu Judiciário são organizados pela União.
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3215?indice=1&materia=1951)
 
 ### - Da Advocacia Pública (arts. 131 e 132 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/454?indice=1&materia=1951)
 
-> [!quote]- Texto literal: art. 131, caput e §§ 1º a 3º, e art. 132, caput e parágrafo único (Planalto)
-> Art. 131. A Advocacia-Geral da União é a instituição que, diretamente ou através de órgão vinculado, representa a União, judicial e extrajudicialmente, cabendo-lhe, nos termos da lei complementar que dispuser sobre sua organização e funcionamento, as atividades de consultoria e assessoramento jurídico do Poder Executivo.
-> § 1º A Advocacia-Geral da União tem por chefe o Advogado-Geral da União, de livre nomeação pelo Presidente da República dentre cidadãos maiores de trinta e cinco anos, de notável saber jurídico e reputação ilibada.
-> § 2º O ingresso nas classes iniciais das carreiras da instituição de que trata este artigo far-se-á mediante concurso público de provas e títulos.
-> § 3º Na execução da dívida ativa de natureza tributária, a representação da União cabe à Procuradoria-Geral da Fazenda Nacional, observado o disposto em lei.
-> Art. 132. Os Procuradores dos Estados e do Distrito Federal, organizados em carreira, na qual o ingresso dependerá de concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as suas fases, exercerão a representação judicial e a consultoria jurídica das respectivas unidades federadas. Parágrafo único. Aos procuradores referidos neste artigo é assegurada estabilidade após três anos de efetivo exercício, mediante avaliação de desempenho perante os órgãos próprios, após relatório circunstanciado das corregedorias.
+**A ideia em uma frase:** a advocacia pública é a advogada do Estado: <mark style="background:#fff88f">representa o ente e lhe dá consultoria jurídica</mark>.
+
+| Quem | O que faz | Ponto de prova |
+| --- | --- | --- |
+| **AGU** | representa a União, em juízo e fora dele, e faz consultoria e assessoramento do Executivo | o chefe é de livre nomeação pelo Presidente, entre cidadãos maiores de 35 anos |
+| **PGFN** | representa a União na execução da dívida ativa **tributária** | tem previsão própria no art. 131, § 3º |
+| **Procuradores dos Estados e do DF** | representação judicial e consultoria jurídica da unidade federada | concurso com participação da OAB em todas as fases; **estabilidade** após 3 anos |
 
 > [!tip]- Lupa: duas funções da AGU, e por que a PGFN é destacada
 > **A ideia em uma frase:** a AGU acumula **duas funções**: representar a União em juízo (contencioso) **e** fazer consultoria/assessoramento jurídico do Poder Executivo (parecer, orientação normativa) — diferente do MP, que é **vedado** de fazer as duas coisas (art. 129, IX).
@@ -6116,6 +6460,13 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **PGFN — por que tem destaque próprio (§ 3º):** é o órgão da AGU especializado em **dívida ativa tributária** — a razão prática é que a cobrança de tributos exige conhecimento técnico específico (execução fiscal, parcelamento, prescrição/decadência tributária), então a CF já reserva essa fatia à PGFN dentro da estrutura da AGU.
 > - **Procuradores estaduais/distritais (art. 132):** mesma lógica da AGU, em escala estadual — representação judicial **e** consultoria jurídica do Estado/DF; estabilidade **diferenciada**: **3 anos** (não os 2 da vitaliciedade do MP/Magistratura), com avaliação de desempenho da corregedoria.
 > ⚠️ **O que falta na CF:** não há um artigo equivalente para **Procuradores Municipais** — a advocacia pública municipal (PGM) não tem section própria na Constituição; organiza-se por lei municipal, com base no regime geral de servidores públicos.
+
+> [!quote]- Texto literal: art. 131, caput e §§ 1º a 3º, e art. 132, caput e parágrafo único (Planalto)
+> Art. 131. A Advocacia-Geral da União é a instituição que, diretamente ou através de órgão vinculado, representa a União, judicial e extrajudicialmente, cabendo-lhe, nos termos da lei complementar que dispuser sobre sua organização e funcionamento, as atividades de consultoria e assessoramento jurídico do Poder Executivo.
+> § 1º A Advocacia-Geral da União tem por chefe o Advogado-Geral da União, de livre nomeação pelo Presidente da República dentre cidadãos maiores de trinta e cinco anos, de notável saber jurídico e reputação ilibada.
+> § 2º O ingresso nas classes iniciais das carreiras da instituição de que trata este artigo far-se-á mediante concurso público de provas e títulos.
+> § 3º Na execução da dívida ativa de natureza tributária, a representação da União cabe à Procuradoria-Geral da Fazenda Nacional, observado o disposto em lei.
+> Art. 132. Os Procuradores dos Estados e do Distrito Federal, organizados em carreira, na qual o ingresso dependerá de concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as suas fases, exercerão a representação judicial e a consultoria jurídica das respectivas unidades federadas. Parágrafo único. Aos procuradores referidos neste artigo é assegurada estabilidade após três anos de efetivo exercício, mediante avaliação de desempenho perante os órgãos próprios, após relatório circunstanciado das corregedorias.
 
 > [!example]- Questões FGV — Advocacia Pública (AGU, PGFN e PGEs), arts. 131 e 132 (PDF 16 — 6 questões FGV)
 > - **CM Caruaru (2015 · Analista · ID 1225310116 · Gab A · p. 54):** F–F–V sobre a AGU: AGU **não** tem autonomia funcional/administrativa/financeira (vinculada ao Executivo), e o Advogado-Geral da União é de **livre nomeação** pelo Presidente (não precisa ser da carreira).
@@ -6125,11 +6476,27 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **AL-MT (2013 · adaptada · ID 4001379716 · Gab Errado · p. 58):** errado: o Advogado-Geral da União é de **livre nomeação** pelo Presidente da República, **sem aprovação prévia do Senado** (art. 131, § 1º).
 > - **PGE-RO (2015 · Analista · ID 1687940586 · Gab D · p. 64):** ingresso na carreira de Procurador de Estado: **concurso público de provas e títulos com participação da OAB em todas as fases** (art. 132; estabilidade, não vitaliciedade).
 
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/454?indice=1&materia=1951)
+
 ### - Advocacia Privada e Defensoria Pública (arts. 133 a 135 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/456?indice=1&materia=1951)
+
+**A ideia em uma frase:** o advogado é indispensável à justiça, e a Defensoria Pública é a instituição que <mark style="background:#fff88f">garante defesa integral e gratuita a quem não pode pagar</mark>.
+
+| | Advogado (art. 133) | Defensoria Pública (art. 134) |
+| --- | --- | --- |
+| Papel | indispensável à administração da justiça | orientação jurídica, direitos humanos e defesa judicial e extrajudicial dos necessitados |
+| Proteção | inviolável por atos e manifestações no exercício da profissão, **nos limites da lei** | inamovibilidade dos membros e autonomia da instituição |
+| Limite | os da lei | vedada a advocacia fora das atribuições institucionais |
 
 - **Honorários sucumbenciais da Defensoria:** devidos quando vence **qualquer ente público**, <mark style="background:#fff88f">inclusive o que ela integra</mark>. Vão só para o **aparelhamento** da instituição, sem rateio entre os membros (Passo Estratégico, PDF 20, p. 15–16).
+
+> [!tip]- Lupa: por que a Defensoria "ganhou" os mesmos princípios do MP em 2014
+> **A ideia em uma frase:** até a EC 80/2014, a Defensoria Pública não tinha status constitucional tão robusto quanto o MP. A emenda reescreveu o art. 134 pra equipará-la em dignidade institucional: hoje ela também é "**instituição permanente, essencial**" (mesma fórmula do art. 127), e o § 4º importou os **mesmos 3 princípios** do Ministério Público — **unidade, indivisibilidade e independência funcional**. Isso significa que um Defensor Público também tem independência técnica pra decidir sua estratégia de atuação, sem ordem hierárquica sobre o mérito.
+> - **Autonomia (§§ 2º e 3º):** as Defensorias **Estaduais** e também a **da União/DF** (desde a EC 74/2013) têm autonomia funcional/administrativa e iniciativa de proposta orçamentária própria — mesma lógica do MP (art. 127, §§ 2º-3º) e do Judiciário (art. 99).
+> - **Vedação de advocacia fora da instituição (§ 1º):** o Defensor Público, mesmo sendo tecnicamente um "advogado" que atua em juízo, **não pode advogar particularmente** fora de suas atribuições institucionais — dedicação exclusiva à função pública.
+> - **Advogado (art. 133) — inviolabilidade "nos limites da lei":** ⚠️ não é imunidade penal absoluta — o STF já fixou que a inviolabilidade protege as **manifestações no exercício da profissão** (a tese jurídica sustentada, a crítica processual), mas não blinda excesso, calúnia ou ofensa sem relação com a causa. É garantia **funcional**, não pessoal irrestrita.
+> - **Remuneração por subsídio (art. 135):** tanto a Advocacia Pública quanto a Defensoria são remuneradas em **parcela única** (art. 39, § 4º) — sem outras verbas, gratificações ou adicionais, mesmo regime de Magistratura e MP.
 
 > [!quote]- Texto literal: art. 133, art. 134, caput e §§ 1º a 4º, e art. 135 (Planalto)
 > Art. 133. O advogado é indispensável à administração da justiça, sendo inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei.
@@ -6139,20 +6506,8 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > § 4º São princípios institucionais da Defensoria Pública a unidade, a indivisibilidade e a independência funcional.
 > Art. 135. Os servidores integrantes das carreiras disciplinadas nas Seções II e III deste Capítulo serão remunerados na forma do art. 39, § 4º. (subsídio)
 
-> [!tip]- Lupa: por que a Defensoria "ganhou" os mesmos princípios do MP em 2014
-> **A ideia em uma frase:** até a EC 80/2014, a Defensoria Pública não tinha status constitucional tão robusto quanto o MP. A emenda reescreveu o art. 134 pra equipará-la em dignidade institucional: hoje ela também é "**instituição permanente, essencial**" (mesma fórmula do art. 127), e o § 4º importou os **mesmos 3 princípios** do Ministério Público — **unidade, indivisibilidade e independência funcional**. Isso significa que um Defensor Público também tem independência técnica pra decidir sua estratégia de atuação, sem ordem hierárquica sobre o mérito.
-> - **Autonomia (§§ 2º e 3º):** as Defensorias **Estaduais** e também a **da União/DF** (desde a EC 74/2013) têm autonomia funcional/administrativa e iniciativa de proposta orçamentária própria — mesma lógica do MP (art. 127, §§ 2º-3º) e do Judiciário (art. 99).
-> - **Vedação de advocacia fora da instituição (§ 1º):** o Defensor Público, mesmo sendo tecnicamente um "advogado" que atua em juízo, **não pode advogar particularmente** fora de suas atribuições institucionais — dedicação exclusiva à função pública.
-> - **Advogado (art. 133) — inviolabilidade "nos limites da lei":** ⚠️ não é imunidade penal absoluta — o STF já fixou que a inviolabilidade protege as **manifestações no exercício da profissão** (a tese jurídica sustentada, a crítica processual), mas não blinda excesso, calúnia ou ofensa sem relação com a causa. É garantia **funcional**, não pessoal irrestrita.
-> - **Remuneração por subsídio (art. 135):** tanto a Advocacia Pública quanto a Defensoria são remuneradas em **parcela única** (art. 39, § 4º) — sem outras verbas, gratificações ou adicionais, mesmo regime de Magistratura e MP.
-
-> [!info]- Ponte
-> - [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]: o art. 5º, LXXIV (assistência jurídica gratuita aos que comprovarem insuficiência de recursos) é o fundamento que a Defensoria concretiza — já está detalhado nesse heading, no bloco de "Documentos gratuitos para a defesa do cidadão".
-> - [[P1 - Direito Constitucional#- Poder Judiciário (arts. 92 a 126);]]: o art. 93 e o art. 95, parágrafo único, V (aplicados por extensão ao MP e à Defensoria) estão detalhados no regime da Magistratura.
-
-        
-
-
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 20)
+> - FGV, CNU 2025 (Justiça e Defesa) → Defensoria: orientação e defesa integral e gratuita a quem comprova insuficiência de recursos (gab. A, p. 23).
 
 > [!example]- Questões FGV — Advocacia Privada e Defensoria Pública, arts. 133 a 135 (PDF 16 — 6 questões FGV)
 > - **DPE-RJ (2018 · Técnico · ID 62123633 · Gab D · p. 58):** atuação gratuita da Defensoria Pública aos necessitados estende-se tanto ao plano **judicial quanto ao extrajudicial** (orientação jurídica, art. 134).
@@ -6162,8 +6517,11 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **AL-MT (2013 · adaptada · ID 4001379718 · Gab Errado · p. 66):** errado: autonomia funcional, administrativa e iniciativa orçamentária alcançam **também a DPU e a DPDF** (art. 134, § 3º, EC 74/2013), não só as Estaduais.
 > - **DPE-RJ (2014 · Técnico Superior · ID 1500856534 · Gab C · p. 66):** literalidade do art. 133: o **advogado é indispensável à administração da justiça**, inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei.
 
-> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 20)
-> - FGV, CNU 2025 (Justiça e Defesa) → Defensoria: orientação e defesa integral e gratuita a quem comprova insuficiência de recursos (gab. A, p. 23).
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]: o art. 5º, LXXIV (assistência jurídica gratuita aos que comprovarem insuficiência de recursos) é o fundamento que a Defensoria concretiza — já está detalhado nesse heading, no bloco de "Documentos gratuitos para a defesa do cidadão".
+> - [[P1 - Direito Constitucional#- Poder Judiciário (arts. 92 a 126);]]: o art. 93 e o art. 95, parágrafo único, V (aplicados por extensão ao MP e à Defensoria) estão detalhados no regime da Magistratura.
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/456?indice=1&materia=1951)
 
 # Bloco D:
 
@@ -6272,20 +6630,31 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 ### Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 4]
+
+**A ideia em uma frase:** a ADI pede ao STF que declare uma lei inconstitucional; a ADC pede que confirme a constitucionalidade, e <mark style="background:#fff88f">só serve para lei federal</mark>.
+
+**ADI genérica × ADC — mesma legitimação, objetos diferentes:**
+- **ADI**: objeto é lei ou ato normativo **federal ou estadual** (nunca municipal — para isso existe a ADPF); cabível mesmo **sem** controvérsia judicial prévia.
+- **ADC**: objeto é **só** lei ou ato normativo **federal** (<mark style="background:rgba(255,0,0,0.25)">não alcança lei estadual</mark>); pressupõe **<mark style="background:rgba(255,0,0,0.25)">controvérsia judicial relevante</mark>** sobre sua validade (não cabe "no vácuo").
+- Ambas têm natureza **dúplice/ambivalente**: julgar procedente uma ADI equivale, em espelho, a julgar improcedente uma ADC sobre o mesmo objeto, e vice-versa.
+
+**Quem pode propor as duas (art. 103):**
+
+| Grupo | Quem | Precisa provar pertinência temática? |
+| --- | --- | --- |
+| **Universais** | Presidente da República, Mesas do Senado e da Câmara, PGR, Conselho Federal da OAB, partido com representação no Congresso | Não |
+| **Especiais** | Mesa de Assembleia ou da Câmara Legislativa do DF, Governador, confederação sindical ou entidade de classe nacional | **Sim** |
+
+**ADI por omissão (§ 2º):** quando o vício não é uma lei que existe e contraria a CF, e sim a **falta** de lei que a CF exige — a decisão **não pode obrigar o Legislativo a legislar** (não há prazo para o Congresso, sob pena de violar a separação de poderes), mas, se a omissão for de **órgão administrativo**, o STF fixa **30 dias** para saná-la.
+
 - **Regras processuais da ADI no STF (Passo Estratégico, PDFs 27 e 32):**
   - **Legitimidade:** aferida <mark style="background:#fff88f">na propositura</mark>; perder a representação parlamentar depois não exclui o partido (PDF 32, p. 11).
   - **Prazo:** não há prescrição nem decadência (PDF 32, p. 67).
   - **Recurso:** não cabe a terceiro prejudicado, nem a legitimado que não seja parte (PDF 32, p. 11).
   - ***Amicus curiae*:** o **relator** decide, por relevância da matéria, representatividade e pertinência temática (PDF 27, p. 16).
 
-> [!quote]- Texto literal: art. 102, caput e I, "a" (Planalto)
-> Art. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe: I - processar e julgar, originariamente: a) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal.
-
-> [!quote]- Texto literal: art. 103, caput, incisos I a IX e §§ 1º a 3º (Planalto)
-> Art. 103. Podem propor a ação direta de inconstitucionalidade e a ação declaratória de constitucionalidade: I - o Presidente da República; II - a Mesa do Senado Federal; III - a Mesa da Câmara dos Deputados; IV - <mark style="background:rgba(255,0,0,0.25)">a Mesa de Assembleia Legislativa</mark> ou da Câmara Legislativa do Distrito Federal; V - o Governador de Estado ou do Distrito Federal; VI - o Procurador-Geral da República; VII - o Conselho Federal da Ordem dos Advogados do Brasil; VIII - partido político com representação no Congresso Nacional; IX - confederação sindical ou entidade de classe de âmbito nacional.
-> § 1º O Procurador-Geral da República deverá ser previamente ouvido nas ações de inconstitucionalidade e em todos os processos de competência do Supremo Tribunal Federal.
-> § 2º Declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional, será dada ciência ao Poder competente para a adoção das providências necessárias e, <mark style="background:rgba(255,0,0,0.25)">em se tratando de órgão administrativo, para fazê-lo em trinta dias</mark>.
-> § 3º Quando o Supremo Tribunal Federal apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo, citará, previamente, o Advogado-Geral da União, que defenderá o ato ou texto impugnado.
+> [!warning]- Medida provisória convertida em lei: aditamento da ADI (conflito de fontes)
+> O PDF 23 de Direito Constitucional do Estratégia RFB (p. 47) diz que a ADI contra medida provisória "precisa ser aditada caso a medida provisória seja convertida em lei", e que fica prejudicada se a MP for rejeitada ou não apreciada. O gabarito oficial da [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q15]] (A) aceitou o julgamento do mérito **sem aditamento** quando a conversão se deu **sem alteração substancial**. O julgado do STF que sustenta essa ressalva não está no cofre. Em prova FGV, siga o gabarito de 2023; confira o precedente antes de usar.
 
 > [!tip]- Lupa: legitimados universais × especiais, e por que a ADC "nasceu" separada
 > **A ideia em uma frase:** os 9 incisos do art. 103 se dividem em dois grupos, e a banca cobra exatamente essa linha:
@@ -6296,10 +6665,14 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **§ 1º — PGR sempre ouvido:** mesmo quando ele próprio não é o autor da ação (é parte legítima igual às outras, mas também **atua como fiscal da ordem jurídica** em toda ADI/ADC/ADPF).
 > - **§ 3º — AGU como curador da norma:** ele defende o ato impugnado mesmo que o Presidente que ele representa tenha, por outro órgão, proposto a própria ADI contra essa norma — o papel do AGU aqui não é de advogado do governo, é de **defensor da presunção de constitucionalidade**. ⚠️ Evolução jurisprudencial: o STF já dispensou o AGU de defender lei cuja inconstitucionalidade **já esteja pacificada** pelo próprio Tribunal (ADI 5.104 e outros — não há dever de defender o indefensável).
 
-**ADI genérica × ADC — mesma legitimação, objetos diferentes:**
-- **ADI**: objeto é lei ou ato normativo **federal ou estadual** (nunca municipal — para isso existe a ADPF); cabível mesmo **sem** controvérsia judicial prévia.
-- **ADC**: objeto é **só** lei ou ato normativo **federal** (<mark style="background:rgba(255,0,0,0.25)">não alcança lei estadual</mark>); pressupõe **<mark style="background:rgba(255,0,0,0.25)">controvérsia judicial relevante</mark>** sobre sua validade (não cabe "no vácuo").
-- Ambas têm natureza **dúplice/ambivalente**: julgar procedente uma ADI equivale, em espelho, a julgar improcedente uma ADC sobre o mesmo objeto, e vice-versa.
+> [!quote]- Texto literal: art. 102, caput e I, "a" (Planalto)
+> Art. 102. Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe: I - processar e julgar, originariamente: a) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal.
+
+> [!quote]- Texto literal: art. 103, caput, incisos I a IX e §§ 1º a 3º (Planalto)
+> Art. 103. Podem propor a ação direta de inconstitucionalidade e a ação declaratória de constitucionalidade: I - o Presidente da República; II - a Mesa do Senado Federal; III - a Mesa da Câmara dos Deputados; IV - <mark style="background:rgba(255,0,0,0.25)">a Mesa de Assembleia Legislativa</mark> ou da Câmara Legislativa do Distrito Federal; V - o Governador de Estado ou do Distrito Federal; VI - o Procurador-Geral da República; VII - o Conselho Federal da Ordem dos Advogados do Brasil; VIII - partido político com representação no Congresso Nacional; IX - confederação sindical ou entidade de classe de âmbito nacional.
+> § 1º O Procurador-Geral da República deverá ser previamente ouvido nas ações de inconstitucionalidade e em todos os processos de competência do Supremo Tribunal Federal.
+> § 2º Declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional, será dada ciência ao Poder competente para a adoção das providências necessárias e, <mark style="background:rgba(255,0,0,0.25)">em se tratando de órgão administrativo, para fazê-lo em trinta dias</mark>.
+> § 3º Quando o Supremo Tribunal Federal apreciar a inconstitucionalidade, em tese, de norma legal ou ato normativo, citará, previamente, o Advogado-Geral da União, que defenderá o ato ou texto impugnado.
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q26 (gab. E · oficial)
 > **Trecho usado:** "ADC: objeto é só lei ou ato normativo federal (não alcança lei estadual); pressupõe controvérsia judicial relevante sobre sua validade (não cabe "no vácuo")."
@@ -6311,15 +6684,24 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > **A armadilha:** as erradas culpam a legitimidade ou a cautelar.
 > **Como resolver:** antes de tudo, veja de quem é a lei: ADC só alcança lei federal.
 
-> [!warning]- Medida provisória convertida em lei: aditamento da ADI (conflito de fontes)
-> O PDF 23 de Direito Constitucional do Estratégia RFB (p. 47) diz que a ADI contra medida provisória "precisa ser aditada caso a medida provisória seja convertida em lei", e que fica prejudicada se a MP for rejeitada ou não apreciada. O gabarito oficial da [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q15]] (A) aceitou o julgamento do mérito **sem aditamento** quando a conversão se deu **sem alteração substancial**. O julgado do STF que sustenta essa ressalva não está no cofre. Em prova FGV, siga o gabarito de 2023; confira o precedente antes de usar.
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q14 (gab. D · oficial)
+> **Trecho usado:** "alcança lei municipal e lei anterior à CF/88… Fungibilidade ADI × ADPF"
+> **Como cobrou:** jurisprudência — não cabe ADI contra lei municipal pré-constitucional (1987), mas STF admite recebimento como ADPF
+> **Lastro:** PDF p. 6 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q14]]
 
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q33 (gab. C · preliminar)
-> **Trecho usado:** "ADI: objeto é lei ou ato normativo federal ou estadual (nunca municipal — para isso existe a ADPF); cabível mesmo sem controvérsia judicial prévia."
-> **Como cobrou:** competência — lei municipal sobre arrecadação e multa das compensações; a certa é "(C) inconstitucional, no que se refere à arrecadação e à imposição de penalidades… cabendo… arguição de descumprimento de preceito fundamental"; a (D) troca a ADPF por ADI
-> **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q33]]
+> [!tip]- Lupa de prova: Lei municipal pré-constitucional — ADI × ADPF (fungibilidade)
+> **O padrão:** ATRFB 2023 Q14, lei municipal anterior à CF/88, que não cabe em ADI e cabe em ADPF; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). O ISS Manaus 2026 Q33 também deu ADPF contra lei municipal, mas por invasão de competência da União.
+> **A armadilha:** Admitir ADI por 'relevância social' ou inventar remessa do STF para o Tribunal de Justiça.
+> **Como resolver:** Lei municipal e lei anterior à CF/88 não cabem em ADI; cabem em ADPF, e o STF admite fungibilidade quando preenchidos os requisitos.
 
-**ADI por omissão (§ 2º):** quando o vício não é uma lei que existe e contraria a CF, e sim a **falta** de lei que a CF exige — a decisão **não pode obrigar o Legislativo a legislar** (não há prazo para o Congresso, sob pena de violar a separação de poderes), mas, se a omissão for de **órgão administrativo**, o STF fixa **30 dias** para saná-la.
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q70 (gab. C · oficial, definitivo)
+> **Trecho usado:** "ADC: objeto é só lei ou ato normativo federal (não alcança lei estadual); pressupõe controvérsia judicial relevante sobre sua validade (não cabe "no vácuo")."
+> **Como cobrou:** Controle concentrado (ADI) — imutabilidade e vedação de rescisória (Lei 9.868, art. 26) — Achar que cabe ação rescisória em ADI (A) ou que o efeito vinculante proíbe o Legislativo de editar nova lei (E); a certa é "(C) o acórdão se tornou imutável em razão do trânsito em julgado."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q70]]
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 27)
+> - FGV, ADAB 2024 (Técnico) → Mesa de Assembleia Legislativa pode propor ADI (gab. A, p. 27).
+> - FGV, TJ-RN 2023 (Analista) → quem tem legitimidade é o **governador**: assina a inicial sozinho ou com o procurador-geral do Estado (gab. E, p. 32).
 
 > [!example]- Questões FGV — ADI e ADC (PDF 23, cap. 23.18 — 18 questões FGV)
 > - **Pref. Niterói (2015 · Fiscal de Tributos · ID 2379469319 · Gab E · p. 101):** o STF conhece ADI contra lei de efeitos concretos: a exigência de generalidade não prevalece contra **lei em sentido formal**.
@@ -6341,24 +6723,10 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - **SEGEP-MA (2012 · Delegado · ID 1825587763 · Gab B · p. 139):** a cautelar em ADI tem efeito *ex nunc*, salvo se o STF der efeito retroativo.
 > - **ALE-MA (2013 · ID 4001385086 · Gab C · p. 140):** a controvérsia judicial é requisito da **ADC**, não da ADI.
 
-> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 27)
-> - FGV, ADAB 2024 (Técnico) → Mesa de Assembleia Legislativa pode propor ADI (gab. A, p. 27).
-> - FGV, TJ-RN 2023 (Analista) → quem tem legitimidade é o **governador**: assina a inicial sozinho ou com o procurador-geral do Estado (gab. E, p. 32).
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q14 (gab. D · oficial)
-> **Trecho usado:** "alcança lei municipal e lei anterior à CF/88… Fungibilidade ADI × ADPF"
-> **Como cobrou:** jurisprudência — não cabe ADI contra lei municipal pré-constitucional (1987), mas STF admite recebimento como ADPF
-> **Lastro:** PDF p. 6 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q14]]
-
-> [!tip]- Lupa de prova: Lei municipal pré-constitucional — ADI × ADPF (fungibilidade)
-> **O padrão:** ATRFB 2023 Q14, lei municipal anterior à CF/88, que não cabe em ADI e cabe em ADPF; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). O ISS Manaus 2026 Q33 também deu ADPF contra lei municipal, mas por invasão de competência da União.
-> **A armadilha:** Admitir ADI por 'relevância social' ou inventar remessa do STF para o Tribunal de Justiça.
-> **Como resolver:** Lei municipal e lei anterior à CF/88 não cabem em ADI; cabem em ADPF, e o STF admite fungibilidade quando preenchidos os requisitos.
-
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q70 (gab. C · oficial, definitivo)
-> **Trecho usado:** "ADC: objeto é só lei ou ato normativo federal (não alcança lei estadual); pressupõe controvérsia judicial relevante sobre sua validade (não cabe "no vácuo")."
-> **Como cobrou:** Controle concentrado (ADI) — imutabilidade e vedação de rescisória (Lei 9.868, art. 26) — Achar que cabe ação rescisória em ADI (A) ou que o efeito vinculante proíbe o Legislativo de editar nova lei (E); a certa é "(C) o acórdão se tornou imutável em razão do trânsito em julgado."
-> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q70]]
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q33 (gab. C · preliminar)
+> **Trecho usado:** "ADI: objeto é lei ou ato normativo federal ou estadual (nunca municipal — para isso existe a ADPF); cabível mesmo sem controvérsia judicial prévia."
+> **Como cobrou:** competência — lei municipal sobre arrecadação e multa das compensações; a certa é "(C) inconstitucional, no que se refere à arrecadação e à imposição de penalidades… cabendo… arguição de descumprimento de preceito fundamental"; a (D) troca a ADPF por ADI
+> **Lastro:** PDF p. 9 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q33]]
 
 ### ADPF — Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
@@ -6467,52 +6835,18 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 
 ### Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)
 - [ ] status [dom:: 1] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3216?indice=1&materia=457)
 
-> [!quote]- Texto literal: art. 145, caput e §§ 1º a 4º (Planalto)
-> Art. 145. A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:
-> I - impostos;
-> II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
-> III - contribuição de melhoria, decorrente de obras públicas.
-> § 1º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
-> § 2º As taxas não poderão ter base de cálculo própria de impostos.
-> § 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. (Incluído pela EC nº 132/2023)
-> § 4º As alterações na legislação tributária buscarão atenuar efeitos regressivos. (Incluído pela EC nº 132/2023)
+**A ideia em uma frase:** o art. 145 lista três tributos, mas são <mark style="background:#fff88f">cinco espécies</mark>, porque se somam os empréstimos compulsórios (art. 148) e as contribuições especiais (art. 149).
 
-> [!tip]- Lupa: teoria pentapartite — por que são 5 espécies, não 3
-> **A ideia em uma frase:** o art. 145 **só lista três** tributos (impostos, taxas, contribuição de melhoria), mas o STF (RE 146.733 e ADI 447) adota a **teoria pentapartite**: soma-se a esses três os **empréstimos compulsórios** (art. 148) e as **contribuições especiais** (art. 149), que têm regime jurídico próprio e não se reconduzem a nenhuma das três espécies do 145.
-> - **Imposto:** não vinculado a nenhuma atuação estatal específica (art. 16, CTN) — paga-se pela capacidade contributiva, não por uma contraprestação.
-> - **Taxa:** vinculada a poder de polícia **ou** serviço público específico e divisível; ⚠️ **não pode ter base de cálculo própria de imposto** (§ 2º) — mas a Súmula Vinculante 29 permite que a base de cálculo da taxa tenha **um ou mais elementos** da base de cálculo de imposto, desde que não haja identidade integral.
-> - **Contribuição de melhoria:** vinculada a obra pública **e** à valorização imobiliária dela decorrente — sem valorização, não há fato gerador (não basta a obra existir).
-> - **Empréstimo compulsório e contribuições especiais:** vinculados à **finalidade** (destinação do produto arrecadado), não à atuação estatal em si — é isso que os separa do imposto, embora não exijam contraprestação direta ao contribuinte.
-> **O erro clássico:** classificar o empréstimo compulsório como "imposto restituível" (tem regime próprio, exclusivo da União e por LC) ou esquecer que a taxa pode ter fato gerador vinculado ao **poder de polícia**, não só a serviço público.
-
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q59 (gab. D · preliminar)
-> **Trecho usado:** "não pode ter base de cálculo própria de imposto (§ 2º) — mas a Súmula Vinculante 29 permite que a base de cálculo da taxa tenha um ou mais elementos da base de cálculo de imposto"
-> **Como cobrou:** troca de termo — a "(C)" diz que o §2º "impede que o valor venal de um imóvel seja utilizado como critério para a determinação da base de cálculo de uma taxa de serviço público municipal, como a taxa de coleta de lixo, por configurar identidade com a base de cálculo do IPTU"; a certa é a "(D)" (defesa do meio ambiente, §3º).
-> **Lastro:** PDF p. 31 · Q59
-> **Ponte:** [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] traz a SV 29 com o texto literal e a lupa da Bragança (Q20 e Q32).
+| Espécie | O que a identifica | Quem institui |
+| --- | --- | --- |
+| **Imposto** | não depende de atuação do Estado | União, Estados, DF e Municípios |
+| **Taxa** | poder de polícia **ou** serviço público específico e divisível | União, Estados, DF e Municípios |
+| **Contribuição de melhoria** | obra pública com valorização do imóvel | União, Estados, DF e Municípios |
+| **Empréstimo compulsório** | destinação vinculada à despesa que o motivou, e o valor é restituível | só a União, por lei complementar |
+| **Contribuições especiais** | finalidade a que o dinheiro se destina | a União; exceções: a previdência dos próprios servidores, que os outros entes instituem, e a contribuição do art. 149-A (iluminação pública e monitoramento) |
 
 **Capacidade contributiva (§ 1º):** literalidade "sempre que possível" — não é cláusula meramente programática para o STF: <mark class="prova" style="background:rgba(0,170,170,0.28)">RE 562.045 fixou que **todos os impostos**, e não só os pessoais, sujeitam-se ao princípio</mark>, inclusive os classificados como reais (ex.: ITCMD progressivo).
-
-> [!quote]- Texto literal: art. 146, caput e incisos (Planalto; alíneas "c" e "d" do inciso III conforme o texto do Senado, ed. 2026, p. 87)
-> Art. 146. Cabe à lei complementar:
-> I - dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal e os Municípios;
-> II - regular as limitações constitucionais ao poder de tributar;
-> III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre: a) definição de tributos e de suas espécies, bem como, em relação aos impostos discriminados nesta Constituição, a dos respectivos fatos geradores, bases de cálculo e contribuintes; b) obrigação, lançamento, crédito, prescrição e decadência tributários; c) adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas, inclusive em relação aos tributos previstos nos arts. 156-A e 195, V; d) definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso dos impostos previstos nos arts. 155, II, e 156-A, das contribuições sociais previstas no art. 195, I e V, e § 12 e da contribuição a que se refere o art. 239.
-
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q35 (gab. A · preliminar)
-> **Trecho usado:** "RE 562.045 fixou que todos os impostos, e não só os pessoais, sujeitam-se ao princípio, inclusive os classificados como reais"
-> **Como cobrou:** jurisprudência — a certa é "(A) O princípio da capacidade contributiva, ao exigir a graduação dos impostos segundo a capacidade econômica, fundamenta a progressividade e a seletividade… mesmo que mitigada em impostos reais". A "(B)" restringe aos "impostos de caráter real" (o STF estendeu a todos); a "(C)" dispensa os direitos individuais e a reserva legal; a "(D)" condiciona a progressividade à lei complementar.
-> **Lastro:** PDF p. 18 · Q35
-
-> [!tip]- Lupa: a tríplice função da lei complementar tributária
-> **A ideia em uma frase:** o art. 146 dá à LC **três papéis diferentes**, e a banca gosta de testar se você sabe separá-los: (I) **árbitro** de conflitos de competência entre entes; (II) **regulamentador** das limitações ao poder de tributar (não cria limitação nova, só regula as que a CF já traçou); (III) **uniformizador** de normas gerais (é o papel do CTN, recepcionado como LC). O art. 146-A soma um quarto papel possível: critérios especiais de tributação para **prevenir desequilíbrios da concorrência**.
-
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q43 (gab. D · preliminar)
-> **Trecho usado:** "o art. 146 dá à LC três papéis diferentes"
-> **Como cobrou:** conceito — a certa é "(D) A Lei Complementar é o instrumento normativo adequado para instituir um novo imposto residual de competência da União, bem como para regulamentar as imunidades tributárias recíprocas entre os entes federativos". A "(A)" trata o ato cooperativo como imunidade; a "(B)" dá ao STF o papel de legislador positivo nos conflitos de competência (art. 146, I: cabe à LC).
-> **Lastro:** PDF p. 22 · Q43
 
 **Empréstimos compulsórios (art. 148)** — competência **exclusiva da União**, só por **lei complementar** (⚠️ não cabe MP), em duas hipóteses taxativas: **(I)** calamidade pública, guerra externa ou sua iminência (aqui foge à anterioridade anual e nonagesimal); **(II)** investimento público urgente e de relevante interesse nacional (aqui **respeita** a anterioridade anual, art. 150, III, "b"). A aplicação dos recursos é **vinculada** à despesa que fundamentou a instituição — e o produto é **restituível** ao contribuinte (é isso, mais que a vinculação, que o distingue do imposto).
 
@@ -6526,35 +6860,105 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - Art. 149-B, parágrafo único: IBS e CBS observam as imunidades do art. 150, VI; **não** se aplica o art. 195, § 7º.
 > Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
 
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: texto literal do art. 149 (caput e §§ 1º a 4º) e do art. 195, com lupa.
-> - [[P2 - Direito Tributário#Competência Tributária;]]: quadro "quem institui o quê" e o art. 24, I, com o texto literal.
+> [!tip]- Lupa: teoria pentapartite — por que são 5 espécies, não 3
+> **A ideia em uma frase:** o art. 145 **só lista três** tributos (impostos, taxas, contribuição de melhoria), mas o STF (RE 146.733 e ADI 447) adota a **teoria pentapartite**: soma-se a esses três os **empréstimos compulsórios** (art. 148) e as **contribuições especiais** (art. 149), que têm regime jurídico próprio e não se reconduzem a nenhuma das três espécies do 145.
+> - **Imposto:** não vinculado a nenhuma atuação estatal específica (art. 16, CTN) — paga-se pela capacidade contributiva, não por uma contraprestação.
+> - **Taxa:** vinculada a poder de polícia **ou** serviço público específico e divisível; ⚠️ **não pode ter base de cálculo própria de imposto** (§ 2º) — mas a Súmula Vinculante 29 permite que a base de cálculo da taxa tenha **um ou mais elementos** da base de cálculo de imposto, desde que não haja identidade integral.
+> - **Contribuição de melhoria:** vinculada a obra pública **e** à valorização imobiliária dela decorrente — sem valorização, não há fato gerador (não basta a obra existir).
+> - **Empréstimo compulsório e contribuições especiais:** vinculados à **finalidade** (destinação do produto arrecadado), não à atuação estatal em si — é isso que os separa do imposto, embora não exijam contraprestação direta ao contribuinte.
+> **O erro clássico:** classificar o empréstimo compulsório como "imposto restituível" (tem regime próprio, exclusivo da União e por LC) ou esquecer que a taxa pode ter fato gerador vinculado ao **poder de polícia**, não só a serviço público.
+
+> [!tip]- Lupa: a tríplice função da lei complementar tributária
+> **A ideia em uma frase:** o art. 146 dá à LC **três papéis diferentes**, e a banca gosta de testar se você sabe separá-los: (I) **árbitro** de conflitos de competência entre entes; (II) **regulamentador** das limitações ao poder de tributar (não cria limitação nova, só regula as que a CF já traçou); (III) **uniformizador** de normas gerais (é o papel do CTN, recepcionado como LC). O art. 146-A soma um quarto papel possível: critérios especiais de tributação para **prevenir desequilíbrios da concorrência**.
+
+> [!quote]- Texto literal: art. 145, caput e §§ 1º a 4º (Planalto)
+> Art. 145. A União, os Estados, o Distrito Federal e os Municípios poderão instituir os seguintes tributos:
+> I - impostos;
+> II - taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e divisíveis, prestados ao contribuinte ou postos a sua disposição;
+> III - contribuição de melhoria, decorrente de obras públicas.
+> § 1º Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte.
+> § 2º As taxas não poderão ter base de cálculo própria de impostos.
+> § 3º O Sistema Tributário Nacional deve observar os princípios da simplicidade, da transparência, da justiça tributária, da cooperação e da defesa do meio ambiente. (Incluído pela EC nº 132/2023)
+> § 4º As alterações na legislação tributária buscarão atenuar efeitos regressivos. (Incluído pela EC nº 132/2023)
+
+> [!quote]- Texto literal: art. 146, caput e incisos (Planalto; alíneas "c" e "d" do inciso III conforme o texto do Senado, ed. 2026, p. 87)
+> Art. 146. Cabe à lei complementar:
+> I - dispor sobre conflitos de competência, em matéria tributária, entre a União, os Estados, o Distrito Federal e os Municípios;
+> II - regular as limitações constitucionais ao poder de tributar;
+> III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre: a) definição de tributos e de suas espécies, bem como, em relação aos impostos discriminados nesta Constituição, a dos respectivos fatos geradores, bases de cálculo e contribuintes; b) obrigação, lançamento, crédito, prescrição e decadência tributários; c) adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas, inclusive em relação aos tributos previstos nos arts. 156-A e 195, V; d) definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso dos impostos previstos nos arts. 155, II, e 156-A, das contribuições sociais previstas no art. 195, I e V, e § 12 e da contribuição a que se refere o art. 239.
 
 > [!example]- Questões FGV — Princípios gerais e competência (PDF 18, cap. 18.15 — 7 questões FGV)
 > - **ALE-MA (2013 · ID 4001383961 · Gab C · p. 86):** Município não cria empréstimo compulsório: é da competência da **União** (art. 148).
-> - **SEAD-AP (2010 · Auditor da Receita · ID 4001383962 · Gab C · p. 87):** lei complementar pode instituir **regime único de arrecadação** de impostos e contribuições dos quatro entes (art. 146, parágrafo único).
+> - **SEAD-AP (2010 · Auditor da Receita · ID 4001383962 · Gab C · p. 87):** lei complementar pode instituir **regime único de arrecadação** de impostos e contribuições dos quatro entes (art. 146, § 1º; era o parágrafo único antes da EC 132/2023).
 > - **SEFAZ-RJ (2010 · Auditor Fiscal · ID 4000776512 · Gab C · p. 97):** regime único: **opcional** para o contribuinte (I) e arrecadação, fiscalização e cobrança **compartilhadas**, com cadastro único (III); errada a II (admite enquadramento diferenciado por Estado).
 > - **SEFAZ-RJ (2010 · Auditor Fiscal · ID 4000776484 · Gab E · p. 96):** corretas II (o **DF** pode instituir a contribuição de iluminação pública) e III (taxa nunca terá base de cálculo própria de imposto); errada a I (a União pode, na guerra, instituir imposto extraordinário com fato gerador estadual).
 > - **SMF Niterói (2015 · Fiscal de Tributos · ID 999645983 · Gab B · p. 90):** lei municipal sobre prescrição tributária é **inconstitucional**: prescrição e decadência são matéria de **lei complementar** (art. 146, III, *b*).
 > - **TCM-SP (2015 · Agente de Fiscalização · ID 1533746415 · Gab E · p. 91):** única proposta compatível: o serviço de **iluminação pública não pode ser remunerado por taxa** (SV 41; cabe a contribuição do art. 149-A).
 > - **TCE-AM (2021 · Auditor Técnico · ID 4000816746 · Gab C · p. 88):** taxa municipal de polícia sobre instalações de energia elétrica: **inconstitucional**, porque explorar e legislar sobre energia é da União.
 
-    
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q59 (gab. D · preliminar)
+> **Trecho usado:** "não pode ter base de cálculo própria de imposto (§ 2º) — mas a Súmula Vinculante 29 permite que a base de cálculo da taxa tenha um ou mais elementos da base de cálculo de imposto"
+> **Como cobrou:** troca de termo — a "(C)" diz que o §2º "impede que o valor venal de um imóvel seja utilizado como critério para a determinação da base de cálculo de uma taxa de serviço público municipal, como a taxa de coleta de lixo, por configurar identidade com a base de cálculo do IPTU"; a certa é a "(D)" (defesa do meio ambiente, §3º).
+> **Lastro:** PDF p. 31 · Q59
+> **Ponte:** [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]] traz a SV 29 com o texto literal e a lupa da Bragança (Q20 e Q32).
+
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q35 (gab. A · preliminar)
+> **Trecho usado:** "RE 562.045 fixou que todos os impostos, e não só os pessoais, sujeitam-se ao princípio, inclusive os classificados como reais"
+> **Como cobrou:** jurisprudência — a certa é "(A) O princípio da capacidade contributiva, ao exigir a graduação dos impostos segundo a capacidade econômica, fundamenta a progressividade e a seletividade… mesmo que mitigada em impostos reais". A "(B)" restringe aos "impostos de caráter real" (o STF estendeu a todos); a "(C)" dispensa os direitos individuais e a reserva legal; a "(D)" condiciona a progressividade à lei complementar.
+> **Lastro:** PDF p. 18 · Q35
+
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q43 (gab. D · preliminar)
+> **Trecho usado:** "o art. 146 dá à LC três papéis diferentes"
+> **Como cobrou:** conceito — a certa é "(D) A Lei Complementar é o instrumento normativo adequado para instituir um novo imposto residual de competência da União, bem como para regulamentar as imunidades tributárias recíprocas entre os entes federativos". A "(A)" trata o ato cooperativo como imunidade; a "(B)" dá ao STF o papel de legislador positivo nos conflitos de competência (art. 146, I: cabe à LC).
+> **Lastro:** PDF p. 22 · Q43
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]]: texto literal do art. 149 (caput e §§ 1º a 4º) e do art. 195, com lupa.
+> - [[P2 - Direito Tributário#Competência Tributária;]]: quadro "quem institui o quê" e o art. 24, I, com o texto literal.
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3216?indice=1&materia=457)
+
 ### Limitações do Poder de Tributar (arts. 150 a 152 da CF/1988)
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1963?indice=1&materia=457)
+
+**A ideia em uma frase:** a Constituição dá o poder de tributar e, nos arts. 150 a 152, <mark style="background:#fff88f">diz o que o Fisco não pode fazer</mark>.
+
+| O que é vedado | Dispositivo |
+| --- | --- |
+| exigir ou aumentar tributo sem lei | 150, I |
+| tratar de forma desigual contribuintes em situação equivalente | 150, II |
+| cobrar sobre fato gerador anterior à vigência da lei | 150, III, "a" |
+| cobrar no mesmo exercício da publicação (**anual**) | 150, III, "b" |
+| cobrar antes de 90 dias da publicação (**nonagesimal**) | 150, III, "c" |
+| usar tributo com efeito de confisco | 150, IV |
+| limitar o tráfego por tributo interestadual ou intermunicipal (pedágio pode) | 150, V |
+| instituir **impostos** sobre os imunes | 150, VI |
+| à União: tributo não uniforme no País e isenção de tributo alheio | 151, I e III |
+| à União: tributar a renda da dívida pública e a remuneração dos agentes dos outros entes acima do que cobra dos seus | 151, II |
+| a Estados, DF e Municípios: diferença tributária pela procedência ou destino | 152 |
+
+⚠️ As duas anterioridades se somam, salvo exceção expressa. O mapa das exceções está na lupa abaixo.
+
+**Isonomia (II):** veda distinção por ocupação profissional — "advogado paga menos IPTU que médico" seria inconstitucional, independentemente do nome dado ao rendimento.
+
+<mark class="prova" style="background:rgba(0,170,170,0.28)">**Vedação de confisco (IV):** aplica-se também às **multas** tributárias</mark>, por extensão jurisprudencial do STF (não só ao tributo em si); parâmetro qualitativo, aferido caso a caso pela razoabilidade/proporcionalidade, sem percentual fixo na CF.
+
+**Imunidades do inciso VI — quatro grupos, dois regimes distintos:**
+- **Recíproca (a):** entre os próprios entes federados — extensiva a autarquias e fundações públicas e à empresa pública prestadora de serviço postal (ECT), quanto a patrimônio/renda/serviços vinculados à finalidade essencial (§ 2º). Não alcança atividade econômica explorada em regime privado ou <mark style="background:rgba(255,0,0,0.25)">com contraprestação/tarifa (§ 3º)</mark> — nem exonera o promitente comprador do imposto sobre o imóvel.
+- **Templos (b):** alcança as organizações assistenciais e beneficentes das próprias entidades religiosas desde a EC 132/2023.
+- **Subjetiva (c):** partidos políticos e suas fundações, entidades sindicais **dos trabalhadores** (não dos empregadores), instituições de educação e assistência social sem fins lucrativos — condicionada aos requisitos de lei (hoje, art. 14 do CTN: não distribuir patrimônio/renda, aplicar integralmente os recursos no País, manter escrituração regular).
+- **Só a finalidade essencial (§ 4º):** as imunidades das alíneas **"b" e "c"** (templos; partidos, sindicatos de trabalhadores, educação e assistência social) compreendem **somente** o patrimônio, a renda e os serviços **relacionados com as finalidades essenciais** da entidade. ⚠️ A alínea "a" (recíproca) tem regra própria nos §§ 2º e 3º; a banca troca "b" por "a" no § 4º.
+- **Objetiva/cultural (d/e):** livros, jornais, periódicos e o papel — o STF estendeu por interpretação ao **livro eletrônico e e-readers** (Súmula Vinculante 57) e a filmes/papéis fotográficos para publicação de jornais (Súmula 657); fonogramas/videofonogramas nacionais desde a EC 75/2013, exceto na etapa industrial de replicação de mídia óptica.
+
+**Vedação de isenção heterônoma (art. 151, III):** a União não pode isentar tributo alheio — regra estrita, ressalvada apenas por norma constitucional expressa (ex.: tratados internacionais, onde a União atua como pessoa jurídica de direito público externo, não como ente federado — entendimento STF, RE 543.943 AgR).
+
+> [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
+> - Art. 150, VI, "b": templos e entidades religiosas, **inclusive suas organizações assistenciais e beneficentes**.
+> - Art. 150, § 2º: a imunidade recíproca vale também para a **empresa pública prestadora de serviço postal**.
+> Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
 
 - **Benefício de ICMS só para laticínio e carne do próprio Estado:** **inconstitucional**, por distinguir pela origem (art. 152) (Passo Estratégico, PDF 32, p. 53).
 - **Execução fiscal de baixo valor:** pode ser extinta por falta de interesse de agir (eficiência). Antes de ajuizar: (a) **conciliação ou solução administrativa** e (b) **protesto do título**, salvo se inadequado por eficiência (Passo Estratégico, PDF 32, p. 55).
-
-> [!quote]- Texto literal: art. 150, caput e incisos I a VI (Planalto)
-> Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
-> I - exigir ou aumentar tributo sem lei que o estabeleça;
-> II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
-> III - cobrar tributos: a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado; b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b;
-> IV - utilizar tributo com efeito de confisco;
-> V - estabelecer limitações ao tráfego de pessoas ou bens, por meio de tributos interestaduais ou intermunicipais, ressalvada a cobrança de pedágio pela utilização de vias conservadas pelo Poder Público;
-> VI - instituir impostos sobre: a) patrimônio, renda ou serviços, uns dos outros; b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes (redação da EC nº 132/2023); c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei; d) livros, jornais, periódicos e o papel destinado a sua impressão; e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras de autores brasileiros ou interpretadas por artistas brasileiros, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser.
 
 > [!tip]- Lupa: as alíneas "b" e "c" da anterioridade, e o mapa das exceções
 > **A ideia em uma frase:** a anterioridade não é uma regra só — são **duas regras cumulativas** (salvo exceção expressa): a **anual** (b — só cobra no exercício seguinte) e a **nonagesimal** (c — só cobra 90 dias depois da lei), e cada uma tem seu próprio rol de exceções, que **não coincidem**.
@@ -6565,6 +6969,40 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 >
 > **O que sai em ambas:** II, IE, IOF, extraordinário de guerra e empréstimo compulsório de calamidade/guerra — cobram-se **imediatamente**. **O que só sai de uma:** IPI foge só da anual (então respeita os 90 dias); IR foge só da nonagesimal (então respeita o exercício seguinte); IPVA/IPTU só na **base de cálculo**, não na alíquota.
 > **O erro clássico:** achar que toda contribuição social segue a regra geral do art. 150 — a seguridade social tem regra **própria e autônoma** no art. 195, § 6º (só nonagesimal, nem precisa da anual).
+
+> [!quote]- Texto literal: art. 150, caput e incisos I a VI (Planalto)
+> Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
+> I - exigir ou aumentar tributo sem lei que o estabeleça;
+> II - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+> III - cobrar tributos: a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado; b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b;
+> IV - utilizar tributo com efeito de confisco;
+> V - estabelecer limitações ao tráfego de pessoas ou bens, por meio de tributos interestaduais ou intermunicipais, ressalvada a cobrança de pedágio pela utilização de vias conservadas pelo Poder Público;
+> VI - instituir impostos sobre: a) patrimônio, renda ou serviços, uns dos outros; b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes (redação da EC nº 132/2023); c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei; d) livros, jornais, periódicos e o papel destinado a sua impressão; e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras de autores brasileiros ou interpretadas por artistas brasileiros, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser.
+
+> [!quote]- Texto literal: art. 151 e art. 152 (Planalto)
+> Art. 151. É vedado à União: I - instituir tributo que não seja uniforme em todo o território nacional ou que implique distinção ou preferência em relação a Estado, ao Distrito Federal ou a Município, em detrimento de outro, admitida a concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento socioeconômico entre as diferentes regiões do País; II - tributar a renda das obrigações da dívida pública dos Estados, do Distrito Federal e dos Municípios, bem como a remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar para suas obrigações e para seus agentes; III - instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.
+> Art. 152. É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino.
+
+> [!example]- Questões FGV — Limitações do poder de tributar (PDF 18, cap. 18.15 — 9 questões FGV)
+> - **TJDFT (2022 · ID 4001069887 · Gab C · p. 82):** IPTU repassado por contrato à organização religiosa locatária: para a banca, **inconstitucional**, porque, embora contribuinte de fato, ela é imune.
+> - **MP-GO (2022 · ID 4001032763 · Gab E · p. 84):** lei de 31/12 que majora a base do IPVA e decreto que só **atualiza monetariamente** a base do IPTU, ambos com efeito em 1º/1: nenhum violou a **noventena** (fixação de base de IPVA e IPTU é exceção) e o decreto não violou a **legalidade** (atualização monetária não é majoração).
+> - **SEFAZ-RJ (2009 · ID 4001383964 · Gab D · p. 87):** lei federal que isenta o ICMS de remédios é **inconstitucional**: vedação da **isenção heterônoma** (art. 151, III).
+> - **Hemocentro-SP (2013 · ID 1547696161 · Gab B · p. 93):** majorar tributo por decreto do Governador afronta a **legalidade**.
+> - **Hemocentro-SP (2013 · ID 1547884614 · Gab E · p. 94):** o pedágio é exceção ao princípio da **ilimitabilidade do tráfego de bens** (art. 150, V).
+> - **Hemocentro-SP (2013 · ID 1548109588 · Gab E · p. 94):** não pode incidir tributação federal sobre o patrimônio das **fundações vinculadas a partidos políticos** (art. 150, VI, *c*).
+> - **INEA-RJ (2013 · ID 1532088726 · Gab B · p. 95):** IPTU sobre a igreja e a habitação anexa do religioso: caso de **imunidade**.
+> - **OAB (2013 · adaptada · ID 4001381120 · Gab B · p. 95):** ICMS sobre **álbum de figurinhas** é inconstitucional: imunidade do art. 150, VI, *d*.
+> - **SEFAZ-RJ (2009 · Auditor Fiscal · ID 4000795433 · Gab B · p. 97):** emenda que autoriza tributo cobrado logo após a lei é **inconstitucional**: a anterioridade é **cláusula pétrea** (garantia individual do contribuinte).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q45 (gab. C · preliminar)
+> **Trecho usado:** "Vedação de confisco (IV): aplica-se também às multas tributárias, por extensão jurisprudencial do STF (não só ao tributo em si); parâmetro qualitativo, aferido caso a…"
+> **Como cobrou:** troca de termo — não confisco e penalidades por sonegação; a certa é "(C) tributo com efeito de confisco, sendo que o Supremo Tribunal Federal estendeu a aplicação dessa regra também às penalidades pecuniárias por sonegação de imposto"; as erradas trocam "tributo" por "imposto" e o órgão (STJ, Senado)
+> **Lastro:** PDF p. 13 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q45]]
+
+> [!tip]- Lupa de prova: Limitações do Poder de Tributar
+> **O padrão:** as cinco alternativas repetem a mesma frase com "imposto" ou "tributo" e atribuem a decisão a STF, STJ ou Senado. (2 provas já absorvidas no mesmo heading)
+> **A armadilha:** (A), (B) e (D) dizem "imposto" e (E) acerta o alcance, mas diz que o STF classifica as penalidades como tributo.
+> **Como resolver:** art. 150, IV, fala em "tributo"; o STF estendeu a vedação às multas, sem tratá-las como tributo (art. 3º, CTN).
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q89 (gab. C · preliminar)
 > **Trecho usado:** "são duas regras cumulativas (salvo exceção expressa): a anual (b — só cobra no exercício seguinte) e a nonagesimal (c — só cobra 90 dias depois da lei)"
@@ -6586,67 +7024,31 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > **A armadilha:** (D) "o ITCMD figura no rol de exceções constitucionais à anterioridade nonagesimal e à anterioridade de exercício" e (E) "vulnera o princípio da anterioridade anual, embora atenda integralmente ao princípio da anterioridade nonagesimal": cada uma põe o tributo numa exceção que ele não tem. (B) empurra a cobrança para "apenas a partir de 2027".
 > **Como resolver:** procure o tributo nas duas colunas do mapa de exceções da nota; se não está em nenhuma (o ITCMD não está), valem as duas anterioridades cumulativamente. Publicada em 17/11/2025, a lei já cumpre o exercício; falta a noventena: 17/11/2025 + 90 dias = 15/02/2026, então a majoração só pode ser cobrada depois disso (contagem feita na resolução da prova).
 
-**Isonomia (II):** veda distinção por ocupação profissional — "advogado paga menos IPTU que médico" seria inconstitucional, independentemente do nome dado ao rendimento.
-
-<mark class="prova" style="background:rgba(0,170,170,0.28)">**Vedação de confisco (IV):** aplica-se também às **multas** tributárias</mark>, por extensão jurisprudencial do STF (não só ao tributo em si); parâmetro qualitativo, aferido caso a caso pela razoabilidade/proporcionalidade, sem percentual fixo na CF.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q45 (gab. C · preliminar)
-> **Trecho usado:** "Vedação de confisco (IV): aplica-se também às multas tributárias, por extensão jurisprudencial do STF (não só ao tributo em si); parâmetro qualitativo, aferido caso a…"
-> **Como cobrou:** troca de termo — não confisco e penalidades por sonegação; a certa é "(C) tributo com efeito de confisco, sendo que o Supremo Tribunal Federal estendeu a aplicação dessa regra também às penalidades pecuniárias por sonegação de imposto"; as erradas trocam "tributo" por "imposto" e o órgão (STJ, Senado)
-> **Lastro:** PDF p. 13 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q45]]
-
-> [!tip]- Lupa de prova: Limitações do Poder de Tributar
-> **O padrão:** as cinco alternativas repetem a mesma frase com "imposto" ou "tributo" e atribuem a decisão a STF, STJ ou Senado. (2 provas já absorvidas no mesmo heading)
-> **A armadilha:** (A), (B) e (D) dizem "imposto" e (E) acerta o alcance, mas diz que o STF classifica as penalidades como tributo.
-> **Como resolver:** art. 150, IV, fala em "tributo"; o STF estendeu a vedação às multas, sem tratá-las como tributo (art. 3º, CTN).
-
-**Imunidades do inciso VI — quatro grupos, dois regimes distintos:**
-- **Recíproca (a):** entre os próprios entes federados — extensiva a autarquias e fundações públicas e à empresa pública prestadora de serviço postal (ECT), quanto a patrimônio/renda/serviços vinculados à finalidade essencial (§ 2º). Não alcança atividade econômica explorada em regime privado ou <mark style="background:rgba(255,0,0,0.25)">com contraprestação/tarifa (§ 3º)</mark> — nem exonera o promitente comprador do imposto sobre o imóvel.
-- **Templos (b):** alcança as organizações assistenciais e beneficentes das próprias entidades religiosas desde a EC 132/2023.
-- **Subjetiva (c):** partidos políticos e suas fundações, entidades sindicais **dos trabalhadores** (não dos empregadores), instituições de educação e assistência social sem fins lucrativos — condicionada aos requisitos de lei (hoje, art. 14 do CTN: não distribuir patrimônio/renda, aplicar integralmente os recursos no País, manter escrituração regular).
-- **Só a finalidade essencial (§ 4º):** as imunidades das alíneas **"b" e "c"** (templos; partidos, sindicatos de trabalhadores, educação e assistência social) compreendem **somente** o patrimônio, a renda e os serviços **relacionados com as finalidades essenciais** da entidade. ⚠️ A alínea "a" (recíproca) tem regra própria nos §§ 2º e 3º; a banca troca "b" por "a" no § 4º.
-- **Objetiva/cultural (d/e):** livros, jornais, periódicos e o papel — o STF estendeu por interpretação ao **livro eletrônico e e-readers** (Súmula Vinculante 57) e a filmes/papéis fotográficos para publicação de jornais (Súmula 657); fonogramas/videofonogramas nacionais desde a EC 75/2013, exceto na etapa industrial de replicação de mídia óptica.
-
-> [!quote]- Texto literal: art. 151 e art. 152 (Planalto)
-> Art. 151. É vedado à União: I - instituir tributo que não seja uniforme em todo o território nacional ou que implique distinção ou preferência em relação a Estado, ao Distrito Federal ou a Município, em detrimento de outro, admitida a concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento socioeconômico entre as diferentes regiões do País; II - tributar a renda das obrigações da dívida pública dos Estados, do Distrito Federal e dos Municípios, bem como a remuneração e os proventos dos respectivos agentes públicos, em níveis superiores aos que fixar para suas obrigações e para seus agentes; III - instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.
-> Art. 152. É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino.
-
 > [!example]- Prova anterior: IBAM 2026 · São Vicente · Q30 (gab. C · preliminar)
 > **Trecho usado:** "Art. 152. É vedado aos Estados, ao Distrito Federal e aos Municípios estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino."
 > **Como cobrou:** literalidade — soma 4: "A proibição de os Estados, o Distrito Federal e os Municípios estabelecerem diferença tributária entre bens em razão de sua procedência ou destino visa coibir a criação de barreiras fiscais internas". Os itens 2 ("absoluta e incondicional"), 8 (incentivos regionais) e 16 (anterioridade "sem exceção") negam as ressalvas.
 > **Lastro:** PDF p. 16 · Q30
 
-**Vedação de isenção heterônoma (art. 151, III):** a União não pode isentar tributo alheio — regra estrita, ressalvada apenas por norma constitucional expressa (ex.: tratados internacionais, onde a União atua como pessoa jurídica de direito público externo, não como ente federado — entendimento STF, RE 543.943 AgR).
-
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]: onde está o grosso da jurisprudência STF/STJ recente sobre cada imunidade e princípio (anterioridade sobre benefícios fiscais, CEBAS, Zona Franca de Manaus, imunidade recíproca de estatais, etc.) e o comparativo CTN × CF art. por art.
 > - [[P2 - Direito Tributário#Art. 150, §§ 1º a 7º (CF/88)]]: texto literal e lastro dos §§ 1º a 7º do art. 150 (exceções às anterioridades, alcance das imunidades, lei específica, substituição tributária).
 
-> [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
-> - Art. 150, VI, "b": templos e entidades religiosas, **inclusive suas organizações assistenciais e beneficentes**.
-> - Art. 150, § 2º: a imunidade recíproca vale também para a **empresa pública prestadora de serviço postal**.
-> Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/1963?indice=1&materia=457)
 
-> [!example]- Questões FGV — Limitações do poder de tributar (PDF 18, cap. 18.15 — 9 questões FGV)
-> - **TJDFT (2022 · ID 4001069887 · Gab C · p. 82):** IPTU repassado por contrato à organização religiosa locatária: para a banca, **inconstitucional**, porque, embora contribuinte de fato, ela é imune.
-> - **MP-GO (2022 · ID 4001032763 · Gab E · p. 84):** lei de 31/12 que majora a base do IPVA e decreto que só **atualiza monetariamente** a base do IPTU, ambos com efeito em 1º/1: nenhum violou a **noventena** (fixação de base de IPVA e IPTU é exceção) e o decreto não violou a **legalidade** (atualização monetária não é majoração).
-> - **SEFAZ-RJ (2009 · ID 4001383964 · Gab D · p. 87):** lei federal que isenta o ICMS de remédios é **inconstitucional**: vedação da **isenção heterônoma** (art. 151, III).
-> - **Hemocentro-SP (2013 · ID 1547696161 · Gab B · p. 93):** majorar tributo por decreto do Governador afronta a **legalidade**.
-> - **Hemocentro-SP (2013 · ID 1547884614 · Gab E · p. 94):** o pedágio é exceção ao princípio da **ilimitabilidade do tráfego de bens** (art. 150, V).
-> - **Hemocentro-SP (2013 · ID 1548109588 · Gab E · p. 94):** não pode incidir tributação federal sobre o patrimônio das **fundações vinculadas a partidos políticos** (art. 150, VI, *c*).
-> - **INEA-RJ (2013 · ID 1532088726 · Gab B · p. 95):** IPTU sobre a igreja e a habitação anexa do religioso: caso de **imunidade**.
-> - **OAB (2013 · adaptada · ID 4001381120 · Gab B · p. 95):** ICMS sobre **álbum de figurinhas** é inconstitucional: imunidade do art. 150, VI, *d*.
-> - **SEFAZ-RJ (2009 · Auditor Fiscal · ID 4000795433 · Gab B · p. 97):** emenda que autoriza tributo cobrado logo após a lei é **inconstitucional**: a anterioridade é **cláusula pétrea** (garantia individual do contribuinte).
-
-    
 ### Dos Impostos da União (arts. 153 e 154 da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3217?indice=1&materia=457)
 
-> [!quote]- Texto literal: art. 153, caput e incisos (Planalto)
-> Art. 153. Compete à União instituir impostos sobre: I - importação de produtos estrangeiros; II - exportação, para o exterior, de produtos nacionais ou nacionalizados; III - renda e proventos de qualquer natureza; IV - produtos industrializados; V - operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários; VI - propriedade territorial rural; VII - grandes fortunas, nos termos de lei complementar; VIII - produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar (Incluído pela EC nº 132/2023 — Imposto Seletivo).
+**A ideia em uma frase:** a União tem os impostos listados no art. 153 e ainda <mark style="background:#fff88f">pode criar outros por duas portas</mark>: a competência residual e o imposto extraordinário de guerra.
+
+| Caminho | Como cria | Condição |
+| --- | --- | --- |
+| **Lista do art. 153** | impostos já nomeados; grandes fortunas (VII) e Imposto Seletivo (VIII), nos termos de lei complementar | estar nos incisos I a VIII |
+| **Residual** (154, I) | lei complementar | não cumulativo e sem fato gerador ou base de cálculo próprios dos já discriminados na CF |
+| **Extraordinário** (154, II) | lei ordinária | guerra externa ou sua iminência; é suprimido aos poucos quando a causa cessa |
 
 **Mnemônico:** **II · IE · IR · IPI · IOF · ITR · IGF** (+ Imposto Seletivo, VIII). ⚠️ **IGF** (grandes fortunas) é o único imposto da União que a CF prevê mas que, até hoje, **nunca foi instituído** — depende de lei complementar que jamais foi editada.
+
+⚠️ **IOF a partir de 2027:** o inciso V passa a dizer "operações de crédito e câmbio ou relativas a títulos ou valores mobiliários". <mark style="background:#fff88f">O seguro sai da base do IOF</mark> (EC 132/2023, art. 3º). O texto literal abaixo ainda traz a redação anterior, com "seguro". Ver [[P2 - Reforma Tributária#EC art. 3º: CF arts. 37, §§ 17 e 18, 195, §§ 9º e 19, e 239]].
 
 **Regime de cada um (§§ 1º a 4º):**
 - **§ 1º — exceção à legalidade estrita:** <mark class="prova" style="background:rgba(0,170,170,0.28)">o Poder Executivo pode alterar **alíquotas** (nunca a base de cálculo) do **II, IE, IPI e IOF**, nos limites de lei</mark>. ⚠️ A exceção à anterioridade é regra à parte (art. 150, § 1º) e não é igual para os quatro: II, IE e IOF fogem das duas anterioridades; o IPI foge só da anual e respeita os 90 dias.
@@ -6656,22 +7058,17 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 - **§ 5º — Ouro:** quando definido em lei como **ativo financeiro ou instrumento cambial**, sujeita-se **exclusivamente ao IOF** (inciso V), devido na operação de origem; alíquota mínima de **1%**; a arrecadação é repartida 30% para o Estado/DF/Território de origem e 70% para o Município de origem.
 - **§ 6º — Imposto Seletivo (EC 132/2023):** não incide sobre exportações, energia elétrica nem telecomunicações; incide uma única vez; não integra a própria base, mas integra a de outros tributos (ICMS, ISS, IBS, CBS); alíquota máxima de 1% do valor de mercado na extração.
 
-> [!quote]- Texto literal: art. 154 (Planalto)
-> Art. 154. A União poderá instituir: I - mediante lei complementar, impostos não previstos no artigo anterior, desde que sejam não cumulativos e não tenham fato gerador ou base de cálculo próprios dos discriminados nesta Constituição; II - na iminência ou no caso de guerra externa, impostos extraordinários, compreendidos ou não em sua competência tributária, os quais serão suprimidos, gradativamente, cessadas as causas de sua criação.
-
 **Competência residual (I):** <mark class="prova" style="background:rgba(0,170,170,0.28)">só por **LC**, **não cumulativo**</mark>, e sem "bis in idem" de fato gerador/base de cálculo com os impostos já discriminados na CF — condição tripla, cobrada ao pé da letra. **Imposto extraordinário de guerra (II):** o único imposto que a União pode instituir **por lei ordinária mesmo invadindo competência alheia** (ex.: um "IEG sobre propriedade rural"), justamente porque é excepcional e temporário — some "gradativamente" quando cessar a causa.
-
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q43 (gab. D · preliminar)
-> **Trecho usado:** "Competência residual (I): só por LC, não cumulativo"
-> **Como cobrou:** literalidade — a certa é "(D) A Lei Complementar é o instrumento normativo adequado para instituir um novo imposto residual de competência da União…" (art. 154, I).
-> **Lastro:** PDF p. 22 · Q43
 
 > [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
 > - Imposto Seletivo (art. 153, VIII e § 6º): não incide sobre exportações nem sobre energia elétrica e telecomunicações; incide uma única vez; não integra a própria base, mas integra a de ICMS, ISS, IBS e CBS; alíquotas em lei ordinária (específicas ou ad valorem); na extração, alíquota máxima de 1% do valor de mercado.
 > Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
 
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: quadro e texto literal dos §§ 1º a 5º do art. 153 (Executivo e alíquotas, IR, IPI, ITR com Município que opta, ouro).
+> [!quote]- Texto literal: art. 153, caput e incisos (Planalto)
+> Art. 153. Compete à União instituir impostos sobre: I - importação de produtos estrangeiros; II - exportação, para o exterior, de produtos nacionais ou nacionalizados; III - renda e proventos de qualquer natureza; IV - produtos industrializados; V - operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários; VI - propriedade territorial rural; VII - grandes fortunas, nos termos de lei complementar; VIII - produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente, nos termos de lei complementar (Incluído pela EC nº 132/2023 — Imposto Seletivo).
+
+> [!quote]- Texto literal: art. 154 (Planalto)
+> Art. 154. A União poderá instituir: I - mediante lei complementar, impostos não previstos no artigo anterior, desde que sejam não cumulativos e não tenham fato gerador ou base de cálculo próprios dos discriminados nesta Constituição; II - na iminência ou no caso de guerra externa, impostos extraordinários, compreendidos ou não em sua competência tributária, os quais serão suprimidos, gradativamente, cessadas as causas de sua criação.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q1 (gab. D · oficial)
 > **Trecho usado:** "o Poder Executivo pode alterar alíquotas (nunca a base de cálculo) do II, IE, IPI e IOF, nos limites de lei"
@@ -6683,13 +7080,26 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > **A armadilha:** Restringir a alteração de alíquota do II/IE/IPI/IOF privativamente ao Presidente da República ou chamá-la de delegação legislativa.
 > **Como resolver:** A faculdade é do Poder Executivo como um todo (pode ser exercida por órgão colegiado como a CAMEX), dentro dos limites da lei.
 
-    
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q43 (gab. D · preliminar)
+> **Trecho usado:** "Competência residual (I): só por LC, não cumulativo"
+> **Como cobrou:** literalidade — a certa é "(D) A Lei Complementar é o instrumento normativo adequado para instituir um novo imposto residual de competência da União…" (art. 154, I).
+> **Lastro:** PDF p. 22 · Q43
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#9. Impostos da União na CF (art. 153, §§ 1º a 5º)]]: quadro e texto literal dos §§ 1º a 5º do art. 153 (Executivo e alíquotas, IR, IPI, ITR com Município que opta, ouro).
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3217?indice=1&materia=457)
+
 ### Dos Impostos dos Estados e Distrito Federal (art. 155 da CF/1988)
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3218?indice=1&materia=457)
 
-> [!quote]- Texto literal: art. 155, caput (Planalto)
-> Art. 155. Compete aos Estados e ao Distrito Federal instituir impostos sobre: I - transmissão causa mortis e doação, de quaisquer bens ou direitos; II - operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior; III - propriedade de veículos automotores.
+**A ideia em uma frase:** Estados e DF têm três impostos, e nos três a <mark style="background:#fff88f">Constituição dá ao Senado um papel na fixação das alíquotas</mark>.
+
+| Imposto | Sobre o quê | O que o Senado fixa |
+| --- | --- | --- |
+| **ITCMD** (I) | herança e doação de quaisquer bens ou direitos | alíquotas **máximas** |
+| **ICMS** (II) | circulação de mercadorias, transporte interestadual e intermunicipal e comunicação | alíquotas **interestaduais** e de exportação; nas internas, pode fixar mínimas e, em conflito específico, máximas |
+| **IPVA** (III) | propriedade de veículos automotores | alíquotas **mínimas** |
 
 **Mnemônico: ITCMD · ICMS · IPVA.**
 
@@ -6711,6 +7121,9 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > - IPVA (§ 6º): alíquotas mínimas fixadas pelo Senado; podem variar por tipo, valor, utilização e impacto ambiental; incide sobre veículos terrestres, aquáticos e aéreos, exceto aeronaves agrícolas, embarcações de transporte aquaviário ou de pesca, plataformas e tratores e máquinas agrícolas.
 > Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
 
+> [!quote]- Texto literal: art. 155, caput (Planalto)
+> Art. 155. Compete aos Estados e ao Distrito Federal instituir impostos sobre: I - transmissão causa mortis e doação, de quaisquer bens ou direitos; II - operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior; III - propriedade de veículos automotores.
+
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q9 (Específicos), Q18 (Específicos)
 > **Q9 (Específicos, gab. A · oficial, definitivo)**
 > **Trecho usado:** "IPVA (III) — regras da EC 132/2023 e EC 137/2025: alíquotas mínimas fixadas pelo Senado; pode variar por tipo, valor, utilização e impacto ambiental (redação"
@@ -6721,10 +7134,34 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > **Como cobrou:** conceito — a certa diz: "não há norma constitucional que impeça o legislador estadual de fixar alíquotas maiores para a referida motocicleta do que para o mencionado iate."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q18]]
 
-    
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3218?indice=1&materia=457)
+
 ### Dos Impostos dos Municípios (art. 156 da CF/1988)
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3219?indice=1&materia=457)
+
+**A ideia em uma frase:** o Município tem três impostos: <mark style="background:#fff88f">sobre ter imóvel urbano, sobre transmitir imóvel a título oneroso e sobre prestar serviço</mark>.
+
+| Imposto | Incide sobre | Fica de fora |
+| --- | --- | --- |
+| **IPTU** (I) | propriedade predial e territorial urbana | templos, ainda que a entidade seja só locatária (§ 1º-A) |
+| **ITBI** (II) | transmissão **inter vivos** e **onerosa** de imóvel ou de direito real sobre ele | direitos reais de garantia |
+| **ISS** (III) | serviços definidos em lei complementar | os serviços que estão na competência do ICMS (art. 155, II) |
+
+**Mnemônico: IPTU · ITBI · ISS.**
+
+**IPTU (I) — duas progressividades que a banca adora confundir:**
+- **Fiscal** (art. 156, § 1º): <mark class="prova" style="background:rgba(0,170,170,0.28)">progressiva **em razão do valor do imóvel**</mark> e com alíquotas diferentes por localização/uso — finalidade arrecadatória.
+- **Extrafiscal** (art. 182, § 4º, II): progressividade **no tempo**, como sanção ao proprietário de solo urbano não edificado/subutilizado/não utilizado que não cumpre a função social da propriedade, após notificação e prazo — finalidade de política urbana, não arrecadatória.
+- Desde a EC 132/2023, a **base de cálculo pode ser atualizada pelo Poder Executivo** (decreto), <mark style="background:#fff88f">conforme critérios estabelecidos em lei municipal</mark> (art. 156, § 1º, III). A mera atualização monetária já não era majoração de tributo (art. 97, § 2º, CTN); a **fixação inicial** de alíquotas e a progressividade dependem de lei.
+- **§ 1º-A:** não incide sobre templos de qualquer culto, ainda que a entidade seja apenas **locatária** do imóvel (incluído pela EC 116/2022 — supera a jurisprudência que antes exigia propriedade do bem pela entidade imune).
+
+**ITBI (II):** fato gerador é a transmissão **inter vivos**, **onerosa**, de bem imóvel ou direito real sobre imóvel (exceto os de garantia, como hipoteca); **não incide** sobre a transmissão de bens incorporados ao patrimônio de PJ em realização de capital, nem sobre fusão/incorporação/cisão/extinção — **salvo** se a atividade preponderante do adquirente for compra e venda desses bens, locação ou arrendamento mercantil (§ 2º, I — a chamada imunidade condicionada à atividade). Sujeito ativo: **Município da situação do bem** (§ 2º, II) — mesmo que o negócio jurídico tenha sido celebrado em outro lugar.
+
+**ISS (III):** definido em **lei complementar** (hoje, LC 116/2003), sobre serviços não compreendidos na competência do ICMS (art. 155, II); a LC fixa alíquotas **máximas e mínimas** (§ 3º, I), <mark style="background:rgba(255,0,0,0.25)">**exclui da incidência as exportações de serviços para o exterior**</mark> (§ 3º, II — ⚠️ aqui a exclusão não é imunidade direta da CF, como no ICMS e no IPI: a CF delega à LC) e regula isenções/incentivos (§ 3º, III), o que barra a "guerra fiscal" municipal do mesmo jeito que o CONFAZ barra a estadual.
+
+> [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
+> - IPTU (§ 1º, III): a base de cálculo pode ser atualizada pelo Poder Executivo, conforme critérios de lei municipal.
+> Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
 
 > [!quote]- Texto literal: art. 156, caput e § 1º (Planalto)
 > Art. 156. Compete aos Municípios instituir impostos sobre: I - propriedade predial e territorial urbana; II - transmissão "inter vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos a sua aquisição; III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar.
@@ -6734,14 +7171,6 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > **Trecho usado:** "Texto literal: art. 156, caput e § 1º (Planalto)"
 > **Como cobrou:** literalidade — a certa é "(D) ter diferentes alíquotas, de acordo com a localização do imóvel, e ter sua base de cálculo atualizada pelo Poder Executivo"
 > **Lastro:** PDF p. 11 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q32]]
-
-**Mnemônico: IPTU · ITBI · ISS.**
-
-**IPTU (I) — duas progressividades que a banca adora confundir:**
-- **Fiscal** (art. 156, § 1º): <mark class="prova" style="background:rgba(0,170,170,0.28)">progressiva **em razão do valor do imóvel**</mark> e com alíquotas diferentes por localização/uso — finalidade arrecadatória.
-- **Extrafiscal** (art. 182, § 4º, II): progressividade **no tempo**, como sanção ao proprietário de solo urbano não edificado/subutilizado/não utilizado que não cumpre a função social da propriedade, após notificação e prazo — finalidade de política urbana, não arrecadatória.
-- Desde a EC 132/2023, a **base de cálculo pode ser atualizada pelo Poder Executivo** (decreto), sem violar a legalidade — mera atualização monetária não é majoração de tributo (mesma lógica do art. 97, § 2º, CTN); mas a **fixação inicial** de alíquotas e a progressividade dependem de lei.
-- **§ 1º-A:** não incide sobre templos de qualquer culto, ainda que a entidade seja apenas **locatária** do imóvel (incluído pela EC 116/2022 — supera a jurisprudência que antes exigia propriedade do bem pela entidade imune).
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q101 (gab. B · preliminar)
 > **Trecho usado:** "Fiscal (art. 156, § 1º): progressiva em razão do valor do imóvel e com alíquotas diferentes por localização/uso — finalidade arrecadatória."
@@ -6753,40 +7182,49 @@ Teto anual de pagamento de precatórios por Estados, DF e Municípios (administr
 > **A armadilha:** (D) e (E) "Será progressivo exclusivamente em função do valor venal do imóvel"; (C) "Não será progressivo para fatos geradores ocorridos após a edição da Emenda Constitucional 132/23"; (D) "atualizada pelo Poder Executivo a cada cinco anos"; (A) "compete ao Município onde está domiciliado o seu proprietário".
 > **Como resolver:** a nota separa duas progressividades que convivem: a fiscal (em razão do valor do imóvel, art. 156, § 1º) e a extrafiscal (no tempo, art. 182, § 4º, II); por isso "exclusivamente" e "não será progressivo" erram. Desde a EC 132/2023 a base de cálculo pode ser atualizada pelo Poder Executivo, o que a nota liga à lei municipal; prazo de "cinco anos" ela não traz.
 
-**ITBI (II):** fato gerador é a transmissão **inter vivos**, **onerosa**, de bem imóvel ou direito real sobre imóvel (exceto os de garantia, como hipoteca); **não incide** sobre a transmissão de bens incorporados ao patrimônio de PJ em realização de capital, nem sobre fusão/incorporação/cisão/extinção — **salvo** se a atividade preponderante do adquirente for compra e venda desses bens, locação ou arrendamento mercantil (§ 2º, I — a chamada imunidade condicionada à atividade). Sujeito ativo: **Município da situação do bem** (§ 2º, II) — mesmo que o negócio jurídico tenha sido celebrado em outro lugar.
-
-**ISS (III):** definido em **lei complementar** (hoje, LC 116/2003), sobre serviços não compreendidos na competência do ICMS (art. 155, II); a LC fixa alíquotas **máximas e mínimas** (§ 3º, I), <mark style="background:rgba(255,0,0,0.25)">**exclui da incidência as exportações de serviços para o exterior**</mark> (§ 3º, II — ⚠️ aqui a exclusão não é imunidade direta da CF, como no ICMS e no IPI: a CF delega à LC) e regula isenções/incentivos (§ 3º, III), o que barra a "guerra fiscal" municipal do mesmo jeito que o CONFAZ barra a estadual.
-
-> [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
-> - IPTU (§ 1º, III): a base de cálculo pode ser atualizada pelo Poder Executivo, conforme critérios de lei municipal.
-> Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
-
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#7. Imposto sobre a Transmissão de Bens Imóveis — ITBI (arts. 35 a 42)]]: texto literal do art. 156, § 2º (ITBI).
 > - [[P2 - Direito Tributário#2. Imposto sobre Serviços - ISS]]: art. 156, III e § 3º, com o ADCT 88 (piso de 2%) e o ADCT 82, § 2º (adicional de meio ponto).
 
-    
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3219?indice=1&materia=457)
+
 ### Do Imposto de Competência Compartilhada entre Estados, Distrito Federal e Municípios (arts. 156-A e 156-B da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/16299?indice=1&materia=457)
+
+**A ideia em uma frase:** o IBS é um imposto só, de <mark style="background:#fff88f">competência compartilhada</mark>: cada ente fixa a sua alíquota e o contribuinte paga a soma das alíquotas do Estado e do Município de **destino**.
+
+**Quem faz o quê:**
+
+| Quem | Papel |
+| --- | --- |
+| Estado, DF e Município | alíquota própria, por lei específica, igual para todas as operações |
+| Senado | alíquota de **referência** |
+| Comitê Gestor | entidade pública sob regime especial, com 27 membros dos Estados e DF e 27 dos Municípios |
+| Lei complementar | entre outros pontos, a forma e o prazo para ressarcir créditos acumulados (art. 156-A, § 5º, III) |
 
 > [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
 > - IBS: competência compartilhada; neutralidade; alíquota própria de cada ente por lei específica, igual para todas as operações; cobrado pelo somatório das alíquotas do Estado e do Município de destino; não cumulativo; o Senado fixa a alíquota de referência.
 > - Comitê Gestor (art. 156-B): entidade pública sob regime especial; 27 membros dos Estados/DF + 27 dos Municípios (14 por voto igual, 13 ponderados pela população); aprova com maioria absoluta de cada bancada e, nos Estados, mais de 50% da população.
 > Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
 
+**Texto da Constituição sobre o ressarcimento de créditos:**
 
 Art. 156-A. [...]
 § 5º **Lei complementar disporá sobre**:
 [...]
 III - **a forma e o prazo para ressarcimento de créditos acumulados pelo contribuinte**;
 
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/16299?indice=1&materia=457)
+
 ### Da Repartição das Receitas Tributárias (arts. 157 a 162 da CF/1988)
 - [ ] status [dom:: 1] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2078?indice=1&materia=457)
+
+**A ideia em uma frase:** o dinheiro <mark style="background:#fff88f">só desce</mark>: da União para Estados, DF e Municípios, e do Estado para os seus Municípios.
+
+O mapa completo, com os percentuais, está na lupa a seguir.
 
 > [!tip]- Lupa: mapa da repartição — quem repassa o quê, pra quem
-> **A ideia em uma frase:** a repartição só existe **de cima para baixo** (União → Estados/Municípios; Estados → Municípios) e **nunca** ao contrário, e só incide sobre **impostos** (nunca taxas, contribuições de melhoria, contribuições especiais ou empréstimos compulsórios — art. 167, IV reforça isso na parte de finanças públicas).
+> **A ideia em uma frase:** a repartição só existe **de cima para baixo** (União → Estados/Municípios; Estados → Municípios) e **nunca** ao contrário, e incide, em regra, sobre **impostos** (nunca taxas, contribuições de melhoria ou empréstimos compulsórios; entre as contribuições, a exceção do mapa é a <mark style="background:#fff88f">CIDE-combustíveis</mark>, art. 159, III — art. 167, IV reforça isso na parte de finanças públicas).
 >
 > | Quem arrecada | O que repassa | Pra quem | % |
 > | --- | --- | --- | --- |
@@ -6797,58 +7235,84 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > | **União** | CIDE-combustíveis (art. 159, III) | Estados/DF | 29% |
 > | **União** | Fundo Nacional de Desenvolvimento Regional — FNDR (art. 159-A, EC 132/2023) | Estados/DF | por coeficiente: 30% população + 70% coeficiente do FPE (calculado pelo **TCU**) |
 > | **Estado** | ICMS (art. 158, IV, "a") | Municípios do Estado | 25% — desses, no mínimo 65% por valor adicionado fiscal (VAF) e até 35% por lei estadual (com piso de 10 p.p. para indicadores de aprendizagem) |
-> | **Estado** | IPVA (art. 158, III) | Município do licenciamento | 50% |
+> | **Estado** | IPVA (art. 158, III) | Município do licenciamento; se aquático ou aéreo, o do **domicílio do proprietário** (EC 132/2023) | 50% |
 > | **Estado** | Repasse do art. 159, II recebido da União | Municípios do Estado | 25% |
 >
 > **O erro clássico:** trocar o percentual do FPE (21,5%) com o do FPM (22,5%) — decore pela ordem alfabética inversa (Estados vem antes de Municípios no texto, e o percentual do Estado é **menor**). Outro erro comum: achar que o IOF-ouro (art. 153, § 5º) segue esse mesmo mapa — na verdade é regra **própria e apartada**: 30% ao Estado/DF de origem, 70% ao Município de origem.
 
-> [!quote]- Texto literal: art. 157, art. 160 e art. 162 (Planalto)
-> Art. 157. Pertencem aos Estados e ao Distrito Federal: I - o produto da arrecadação do imposto da União sobre renda e proventos, incidente na fonte, sobre rendimentos pagos por eles, suas autarquias e fundações; II - vinte por cento do produto da arrecadação do imposto residual que a União instituir (art. 154, I).
-> Art. 160. É vedada a retenção ou qualquer restrição à entrega e ao emprego dos recursos atribuídos, nesta seção, aos Estados, ao Distrito Federal e aos Municípios, neles compreendidos adicionais e acréscimos relativos a impostos. § 1º A vedação prevista neste artigo não impede a União e os Estados de condicionarem a entrega de recursos: I - ao pagamento de seus créditos, inclusive de suas autarquias; II - ao cumprimento do disposto no art. 198, § 2º, II e III (aplicação mínima em saúde).
-> Art. 162. A União, os Estados, o Distrito Federal e os Municípios divulgarão, até o último dia do mês subsequente ao da arrecadação, os montantes de cada um dos tributos arrecadados, os recursos recebidos, os valores de origem tributária entregues e a entregar e a expressão numérica dos critérios de rateio.
+**Duas parcelas que não aparecem no mapa:**
+- **Imposto residual da União (art. 154, I):** 20% pertencem aos Estados e ao DF (art. 157, II).
+- **IBS dos Estados:** 25% vão para os Municípios (art. 158, IV).
 
-> [!tip]- Lupa: a vedação do art. 160 e sua única exceção
-> **A ideia em uma frase:** a União (e o Estado, no seu nível) **não pode reter** o repasse constitucional como forma de pressionar o ente menor — é uma garantia do pacto federativo. A única brecha (§ 1º) é usar a entrega como **compensação de dívida** (condicionar ao pagamento de créditos que o ente devedor tenha com quem repassa) ou como instrumento de **cumprimento do piso de saúde** (art. 198, § 2º). Fora dessas duas hipóteses, reter FPM/FPE/cota de ICMS etc. é inconstitucional — inclusive por mero atraso administrativo ou disputa política.
-
-**Papel do TCU na repartição:** cabe a ele **calcular** os coeficientes dos Fundos de Participação (art. 161, parágrafo único) — mais um ponto de conexão entre esta seção e a de Fiscalização (arts. 70-75); o STF já invalidou norma de TC estadual que tentou usurpar essa competência de cálculo do FPM (matéria tratada com jurisprudência mais extensa em Direito Tributário).
-
-> [!info]- Ponte
-> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: mesma matéria, com a jurisprudência STF sobre ADI 3.837 (compensação/transação entram no cálculo da cota do ICMS), ADI 825 (TCE não pode homologar cálculo de cota do ICMS) e ADPF 1.043 (TCU não pode alterar coeficiente do FPM fora da LC 165/2019).
-> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: além do que já está ali, o texto literal dos arts. 158 (caput e § 1º), 159, III e §§, 159-A, 160, § 2º e 161, o art. 167, § 4º e a DRU (ADCT 76), com a lupa "retido, vinculado ou desvinculado?".
+⚠️ **Entrega sem retenção (art. 160):** a regra é a vedação de reter ou restringir o repasse. O § 1º permite condicionar a entrega ao pagamento de créditos de quem repassa e à aplicação mínima em saúde.
 
 > [!info]- EC 132/2023: pontos de prova (resumo VINTEUM)
 > - Art. 158, IV: 25% do ICMS e do IBS dos Estados. IBS: 80% população, 10% educação, 5% meio ambiente, 5% iguais entre os Municípios.
 > - Art. 159, II: 10% de IPI e Imposto Seletivo aos Estados e DF, por exportações. Art. 159-A: FNDR, 30% população e 70% coeficiente do FPE, calculado pelo TCU.
 > Texto completo e demais dispositivos em [[P2 - Reforma Tributária]].
 
-> [!example]- Questões FGV — Repartição de receitas (PDF 18, cap. 18.15 — 2 questões FGV)
-> - **SEFAZ-ES (2021 · Auditor Fiscal · ID 4000823914 · Gab E · p. 89):** imposto residual sobre movimentações financeiras: **20%** do produto pertence aos Estados e ao DF (art. 157, II).
-> - **TCE-AM (2021 · Auditor Técnico · ID 4000816736 · Gab D · p. 85):** IOF-ouro: o Município de origem recebe **70%** (art. 153, § 5º, II), e o valor integra a base de cálculo do limite de despesa do Legislativo municipal.
+**Papel do TCU na repartição:** cabe a ele **calcular** os coeficientes dos Fundos de Participação (art. 161, parágrafo único) — mais um ponto de conexão entre esta seção e a de Fiscalização (arts. 70-75); o STF já invalidou norma de TC estadual que tentou usurpar essa competência de cálculo do FPM (matéria tratada com jurisprudência mais extensa em Direito Tributário).
+
+> [!tip]- Lupa: a vedação do art. 160 e sua única exceção
+> **A ideia em uma frase:** a União (e o Estado, no seu nível) **não pode reter** o repasse constitucional como forma de pressionar o ente menor — é uma garantia do pacto federativo. A única brecha (§ 1º) é usar a entrega como **compensação de dívida** (condicionar ao pagamento de créditos que o ente devedor tenha com quem repassa) ou como instrumento de **cumprimento do piso de saúde** (art. 198, § 2º). No regime especial de precatórios há outra: se o ente não liberar os recursos, a União retém FPE e FPM e os deposita na conta especial (ADCT, art. 104, III). Fora dessas hipóteses, reter FPM/FPE/cota de ICMS etc. é inconstitucional — inclusive por mero atraso administrativo ou disputa política.
+
+> [!quote]- Texto literal: art. 157, art. 160 e art. 162 (Planalto)
+> Art. 157. Pertencem aos Estados e ao Distrito Federal: I - o produto da arrecadação do imposto da União sobre renda e proventos, incidente na fonte, sobre rendimentos pagos por eles, suas autarquias e fundações; II - vinte por cento do produto da arrecadação do imposto residual que a União instituir (art. 154, I).
+> Art. 160. É vedada a retenção ou qualquer restrição à entrega e ao emprego dos recursos atribuídos, nesta seção, aos Estados, ao Distrito Federal e aos Municípios, neles compreendidos adicionais e acréscimos relativos a impostos. § 1º A vedação prevista neste artigo não impede a União e os Estados de condicionarem a entrega de recursos: I - ao pagamento de seus créditos, inclusive de suas autarquias; II - ao cumprimento do disposto no art. 198, § 2º, II e III (aplicação mínima em saúde).
+> Art. 162. A União, os Estados, o Distrito Federal e os Municípios divulgarão, até o último dia do mês subsequente ao da arrecadação, os montantes de cada um dos tributos arrecadados, os recursos recebidos, os valores de origem tributária entregues e a entregar e a expressão numérica dos critérios de rateio.
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 22)
 > - FGV, Pref. Rio de Janeiro 2023 (Analista) → imposto novo da União (residual): **20%** para Estados e DF (gab. A, p. 26).
 > - FGV, TCE-PA 2024 (Auditor) → Municípios: **50% do IPVA** dos veículos licenciados no território (gab. B, p. 28).
 
+> [!example]- Questões FGV — Repartição de receitas (PDF 18, cap. 18.15 — 2 questões FGV)
+> - **SEFAZ-ES (2021 · Auditor Fiscal · ID 4000823914 · Gab E · p. 89):** imposto residual sobre movimentações financeiras: **20%** do produto pertence aos Estados e ao DF (art. 157, II).
+> - **TCE-AM (2021 · Auditor Técnico · ID 4000816736 · Gab D · p. 85):** IOF-ouro: o Município de origem recebe **70%** (art. 153, § 5º, II), e o valor integra a base de cálculo do limite de despesa do Legislativo municipal.
 
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: mesma matéria, com a jurisprudência STF sobre ADI 3.837 (compensação/transação entram no cálculo da cota do ICMS), ADI 825 (TCE não pode homologar cálculo de cota do ICMS) e ADPF 1.043 (TCU não pode alterar coeficiente do FPM fora da LC 165/2019).
+> - [[P2 - Direito Tributário#Repartição Constitucional de Receitas Tributárias.]]: além do que já está ali, o texto literal dos arts. 158 (caput e § 1º), 159, III e §§, 159-A, 160, § 2º e 161, o art. 167, § 4º e a DRU (ADCT 76), com a lupa "retido, vinculado ou desvinculado?".
+
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/2078?indice=1&materia=457)
 
 ## - Finanças Públicas (arts. 163 a 169)
 ### Normas Gerais (Finanças Públicas, arts. 163 e 164-A da CF/1988)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3220?indice=1&materia=457)
+
+**A ideia em uma frase:** a lei complementar dá as regras gerais das finanças públicas, e o <mark style="background:#fff88f">Banco Central emite a moeda, mas não empresta ao Tesouro</mark>.
+
+| Tema | Regra | Artigo |
+| --- | --- | --- |
+| Regras gerais | lei complementar: dívida, garantias, títulos, câmbio, sustentabilidade da dívida, benefícios tributários | 163 |
+| Dados fiscais | todos os entes divulgam, no padrão do órgão central de contabilidade da União | 163-A |
+| Moeda | emissão só pelo Banco Central | 164, caput |
+| Empréstimo do BC | **vedado** ao Tesouro e a quem não seja instituição financeira | 164, § 1º |
+| Títulos do Tesouro | o BC **pode** comprar e vender para regular moeda e juros | 164, § 2º |
+| Caixa | da União, no BC; dos demais, em instituição financeira oficial, salvo os casos da lei | 164, § 3º |
+| Dívida | todos os entes devem mantê-la em nível sustentável | 164-A |
+
+**A "LC das finanças públicas" hoje** é a **Lei nº 4.320/1964** (recepcionada como LC no que trata de normas gerais de direito financeiro) somada à **Lei Complementar nº 101/2000 (LRF)**, que deu concretude aos incisos II a VIII (dívida, garantias, sustentabilidade fiscal). O inciso IX é o mais recente (EC 135/2024): a concessão, a ampliação ou a prorrogação de incentivo ou benefício tributário passa a depender de condições e limites fixados em LC, e o texto não se limita à União — reforço do controle sobre renúncia de receita.
+
+> [!tip]- Lupa: o Banco Central não financia o Tesouro — o "artigo antifinanciamento inflacionário"
+> **A ideia em uma frase:** o art. 164, § 1º, é a trava constitucional contra a monetização de dívida — o BC **não pode** emprestar ao Tesouro (nem a nenhum órgão que não seja instituição financeira), sob pena de o governo financiar gasto público simplesmente "imprimindo dinheiro". O que o BC **pode** fazer é comprar/vender títulos **já emitidos** pelo Tesouro em operações de mercado aberto (§ 2º), para controlar juros/moeda — isso não é financiar o governo, é política monetária.
+> **Regra do caixa único (§ 3º):** a caixa da **União** vai para o próprio Banco Central; a de **Estados, DF, Municípios** (e suas empresas controladas) vai para **instituições financeiras oficiais** — não é livre escolha de banco privado, salvo exceção legal.
 
 > [!quote]- Texto literal: art. 163, caput e incisos (Planalto)
 > Art. 163. Lei complementar disporá sobre: I - finanças públicas; II - dívida pública externa e interna, incluída a das autarquias, fundações e demais entidades controladas pelo Poder Público; III - concessão de garantias pelas entidades públicas; IV - emissão e resgate de títulos da dívida pública; V - fiscalização financeira da administração pública direta e indireta (redação da EC nº 40/2003); VI - operações de câmbio realizadas por órgãos e entidades da União, dos Estados, do Distrito Federal e dos Municípios; VII - compatibilização das funções das instituições oficiais de crédito da União; VIII - sustentabilidade da dívida, especificando indicadores, níveis de compatibilidade dos resultados fiscais com a trajetória da dívida, trajetória de convergência, medidas de ajuste e planejamento de alienação de ativos (Incluído pela EC nº 109/2021); IX - condições e limites para concessão, ampliação ou prorrogação de incentivo ou benefício de natureza tributária (Incluído pela EC nº 135/2024).
-
-**A "LC das finanças públicas" hoje** é a **Lei nº 4.320/1964** (recepcionada como LC no que trata de normas gerais de direito financeiro) somada à **Lei Complementar nº 101/2000 (LRF)**, que deu concretude aos incisos II a VIII (dívida, garantias, sustentabilidade fiscal). O inciso IX é o mais recente (EC 135/2024): qualquer novo benefício tributário federal passa a depender de condições e limites fixados nessa LC — reforço do controle sobre renúncia de receita.
 
 > [!quote]- Texto literal: art. 163-A, art. 164 e art. 164-A (Planalto)
 > Art. 163-A. A União, os Estados, o Distrito Federal e os Municípios disponibilizarão suas informações e dados contábeis, orçamentários e fiscais, conforme periodicidade, formato e sistema estabelecidos pelo órgão central de contabilidade da União, de forma a garantir a rastreabilidade, a comparabilidade e a publicidade dos dados coletados, os quais deverão ser divulgados em meio eletrônico de amplo acesso público. (Incluído pela EC nº 108/2020)
 > Art. 164. A competência da União para emitir moeda será exercida exclusivamente pelo banco central. § 1º É vedado ao banco central conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional e a qualquer órgão ou entidade que não seja instituição financeira. § 2º O banco central poderá comprar e vender títulos de emissão do Tesouro Nacional, com o objetivo de regular a oferta de moeda ou a taxa de juros. § 3º As disponibilidades de caixa da União serão depositadas no banco central; as dos Estados, do Distrito Federal, dos Municípios e dos órgãos ou entidades do Poder Público e das empresas por ele controladas, em instituições financeiras oficiais, ressalvados os casos previstos em lei.
 > Art. 164-A. A União, os Estados, o Distrito Federal e os Municípios devem conduzir suas políticas fiscais de forma a manter a dívida pública em níveis sustentáveis, na forma da lei complementar referida no inciso VIII do art. 163. (Incluído pela EC nº 109/2021)
 
-> [!tip]- Lupa: o Banco Central não financia o Tesouro — o "artigo antifinanciamento inflacionário"
-> **A ideia em uma frase:** o art. 164, § 1º, é a trava constitucional contra a monetização de dívida — o BC **não pode** emprestar ao Tesouro (nem a nenhum órgão que não seja instituição financeira), sob pena de o governo financiar gasto público simplesmente "imprimindo dinheiro". O que o BC **pode** fazer é comprar/vender títulos **já emitidos** pelo Tesouro em operações de mercado aberto (§ 2º), para controlar juros/moeda — isso não é financiar o governo, é política monetária.
-> **Regra do caixa único (§ 3º):** a caixa da **União** vai para o próprio Banco Central; a de **Estados, DF, Municípios** (e suas empresas controladas) vai para **instituições financeiras oficiais** — não é livre escolha de banco privado, salvo exceção legal.
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q50 (gab. D · oficial, definitivo)
+> **Trecho usado:** "A "LC das finanças públicas" hoje é a Lei nº 4.320/1964 (recepcionada como LC no que trata de normas gerais de direito financeiro) somada à…"
+> **Como cobrou:** Trajetória de convergência da dívida pública (CF, arts. 163, VIII e 164-A) — Trocar lei complementar por lei ordinária ou restringir à União normas nacionais do art. 163, VIII; a certa é "(D) as medidas previstas na proposição são constitucionais, sendo que todos os entes federativos devem conduzir suas políticas fiscais de forma a atendê-las caso a proposição seja convertida em lei."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q50]]
+
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 23)
+> - FGV, Pref. Rio de Janeiro 2023 (Analista) → LC da sustentabilidade da dívida: traz o **planejamento** da alienação de ativos para reduzi-la (gab. B, p. 27).
+> - FGV, Pref. Rio de Janeiro 2023 (Analista) → o BC pode comprar e vender título do Tesouro para regular moeda e juros; **não** pode emprestar ao Tesouro (gab. B, p. 28).
 
 > [!example]- Questões FGV — Normas gerais de finanças públicas (PDF 19, cap. 19.5 — 8 questões FGV)
 > - **CAGE-RS (2025 · Auditor do Estado · ID 4001928539 · Gab D · p. 45):** trajetória de convergência da dívida com medidas de ajuste e vedações de pessoal: **constitucional**; todos os entes conduzem a política fiscal para manter a dívida sustentável (art. 164-A).
@@ -6860,18 +7324,46 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - **SEAD-AP (2010 · Auditor da Receita · ID 4001384750 · Gab A · p. 79):** corretas II (lei complementar sobre operações de câmbio de órgãos públicos) e III (caixa da União no BC; dos demais em instituição oficial); errada a I (o BC **não** pode emprestar ao Tesouro).
 > - **Senado (2008 · ID 4000656483 · Gab B · p. 84):** a Lei de Responsabilidade Fiscal tem natureza de lei **complementar**.
 
-> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 23)
-> - FGV, Pref. Rio de Janeiro 2023 (Analista) → LC da sustentabilidade da dívida: traz o **planejamento** da alienação de ativos para reduzi-la (gab. B, p. 27).
-> - FGV, Pref. Rio de Janeiro 2023 (Analista) → o BC pode comprar e vender título do Tesouro para regular moeda e juros; **não** pode emprestar ao Tesouro (gab. B, p. 28).
-
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q50 (gab. D · oficial, definitivo)
-> **Trecho usado:** "A "LC das finanças públicas" hoje é a Lei nº 4.320/1964 (recepcionada como LC no que trata de normas gerais de direito financeiro) somada à…"
-> **Como cobrou:** Trajetória de convergência da dívida pública (CF, arts. 163, VIII e 164-A) — Trocar lei complementar por lei ordinária ou restringir à União normas nacionais do art. 163, VIII; a certa é "(D) as medidas previstas na proposição são constitucionais, sendo que todos os entes federativos devem conduzir suas políticas fiscais de forma a atendê-las caso a proposição seja convertida em lei."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q50]]
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3220?indice=1&materia=457)
 
 ### Dos Orçamentos (Finanças Públicas, arts. 165 a 169 da CF/1988)
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3221?indice=1&materia=457)
+
+**A ideia em uma frase:** o orçamento sai em três leis de iniciativa do Executivo: <mark style="background:#fff88f">o PPA planeja, a LDO orienta e a LOA prevê a receita e fixa a despesa</mark>.
+
+| Lei | O que traz (art. 165) |
+| --- | --- |
+| **PPA** (§ 1º) | diretrizes, objetivos e metas, de forma regionalizada, para despesas de capital e programas de duração continuada |
+| **LDO** (§ 2º) | metas e prioridades, política fiscal em linha com a dívida sustentável, orientação da LOA, alterações na legislação tributária e política das agências de fomento |
+| **LOA** (§ 5º) | três orçamentos: fiscal, de investimento das estatais e da seguridade social |
+
+⚠️ **A LOA só trata de receita e despesa (§ 8º).** Podem entrar nela a autorização para créditos suplementares e a contratação de operações de crédito, ainda que por antecipação de receita.
+
+**Relatório resumido da execução orçamentária (§ 3º):** publicado pelo Executivo até **30 dias após o encerramento de cada bimestre** — é o instrumento que alimenta o controle da LRF (contingenciamento, limite de despesa com pessoal).
+
+**As duas vedações mais cobradas do art. 167** (detalhe na lupa abaixo):
+- **Regra de ouro (III):** as operações de crédito não podem superar as despesas de capital, salvo crédito suplementar ou especial com finalidade precisa, aprovado por maioria absoluta.
+- **Não vincular receita de impostos (IV)** a órgão, fundo ou despesa, salvo as exceções da própria Constituição.
+
+**Demais vedações do art. 167 (V a IX, cobradas em bloco, geralmente por eliminação):** abertura de crédito suplementar/especial sem prévia autorização legislativa (V); transposição/remanejamento/transferência de recursos entre categorias ou órgãos sem autorização legislativa (VI) — ressalvada, desde a EC 85/2015, a transposição em ciência/tecnologia/inovação por ato do Executivo (§ 5º); concessão de crédito ilimitado (VII); uso de recursos do orçamento fiscal/seguridade para cobrir déficit de empresas/fundos sem autorização específica (VIII); criação de fundo sem prévia autorização legislativa (IX).
+
+**Emendas parlamentares (art. 166, §§ 9º a 12):** individuais impositivas — execução obrigatória até **2% da RCL** do exercício anterior (metade para saúde), sendo 1,55% para Deputados e 0,45% para Senadores (§ 9º-A); emendas de bancada estadual — até **1% da RCL**. Ambas podem deixar de ser obrigatórias em caso de **impedimento técnico** devidamente justificado.
+
+**Duodécimos (art. 168):** garantia de **autonomia financeira** para Legislativo, Judiciário, MP e Defensoria — a dotação orçamentária desses órgãos não fica na mão do Executivo para liberar quando quiser; é repassada em parcelas mensais (1/12 do total) até o dia 20. Vedada a transferência desses repasses a fundos (§ 1º, EC 109/2021); saldo não usado retorna ao caixa único ou é deduzido do duodécimo seguinte (§ 2º).
+
+**Despesa com pessoal (art. 169):** os limites são fixados pela **LRF** (LC 101/2000) — 50% da RCL para a União, 60% para Estados/DF/Municípios, subdivididos por Poder. Descumprido o prazo de adaptação, suspendem-se <mark style="background:#fff88f">todos os repasses de verbas federais ou estaduais</mark> ao ente que não observar os limites (§ 2º); as providências de ajuste seguem ordem: primeiro reduzir cargos em comissão/funções de confiança em **pelo menos 20%** e exonerar não estáveis (§ 3º); só depois disso, se ainda insuficiente, o **servidor estável pode perder o cargo** (§ 4º), com indenização de um mês de remuneração por ano de serviço (§ 5º) e vedação de recriar o cargo extinto por **4 anos** (§ 6º).
+
+> [!tip]- Lupa: PPA → LDO → LOA — a cadeia de compatibilidade e o "orçamento tríplice"
+> **A ideia em uma frase:** os três instrumentos formam uma **cadeia hierárquica de planejamento**, todos de iniciativa **privativa do Executivo**: o **PPA** (4 anos, regionalizado, fixa diretrizes/objetivos/metas de médio prazo para despesas de capital e programas de duração continuada) → a **LDO** (metas fiscais anuais, orienta a LOA, dispõe sobre as alterações na legislação tributária, define a política das agências de fomento) → a **LOA** (executa, no ano seguinte, o que a LDO orientou e o PPA planejou). Uma lei orçamentária incompatível com a LDO, ou uma LDO incompatível com o PPA, é formalmente inconstitucional.
+> - **§ 5º — orçamento tríplice:** a LOA **não é uma peça só** — reúne **três orçamentos**: fiscal (Poderes/fundos/órgãos/entidades), de investimento (estatais com maioria de capital votante da União) e da seguridade social (saúde + previdência + assistência).
+> - **§ 8º — princípio da exclusividade:** a LOA só pode tratar de receita e despesa — **"contrabando legislativo"** orçamentário é vedado — com duas exceções expressas: autorização para crédito suplementar e contratação de **operações de crédito**, <mark style="background:#fff88f">ainda que</mark> por antecipação de receita (ARO).
+> **O erro clássico:** achar que a LDO só trata de "diretrizes" genéricas — desde a EC 109/2021 ela tem função fiscal reforçada (metas de resultado em consonância com a **sustentabilidade da dívida**, art. 165, § 2º).
+
+> [!tip]- Lupa: a "regra de ouro" (III) e a vedação de vincular imposto (IV)
+> **A ideia em uma frase:** dois dos doze incisos do art. 167 concentram praticamente toda a cobrança de prova.
+> - **Inciso III — regra de ouro:** o Estado não pode se endividar (operação de crédito) para pagar despesa **corrente** — o volume de operações de crédito no ano não pode superar o volume de despesas de **capital** (investimento). É a trava contra "rolar dívida para pagar salário". Exceção: crédito suplementar/especial com finalidade precisa, aprovado por maioria absoluta do Legislativo.
+> - **Inciso IV — vedação de vincular receita de imposto:** imposto é, por definição, não vinculado (art. 16, CTN) — vinculá-lo a um fundo ou despesa específica descaracterizaria essa não afetação. As exceções são **taxativas e memorizáveis**: repartição constitucional (arts. 158 e 159), saúde (art. 198, § 2º), educação (art. 212), administração tributária (art. 37, XXII) e garantia de ARO (art. 165, § 8º). ⚠️ Repare: a vedação é só sobre **imposto** — taxas, contribuições e empréstimos compulsórios já nascem vinculados por natureza, então essa regra não os alcança.
+> **O erro clássico:** achar que "nenhuma receita pode ser vinculada" — a vedação do IV é específica de **imposto**; e achar que a regra de ouro proíbe qualquer endividamento — ela só limita o **montante**, comparando operações de crédito com despesas de capital no mesmo exercício.
 
 > [!quote]- Texto literal: art. 165, caput e §§ 1º, 2º, 5º e 8º (Planalto)
 > Art. 165. Leis de iniciativa do Poder Executivo estabelecerão: I - o plano plurianual; II - as diretrizes orçamentárias; III - os orçamentos anuais.
@@ -6880,37 +7372,21 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > § 5º A lei orçamentária anual compreenderá: I - o orçamento fiscal referente aos Poderes da União, seus fundos, órgãos e entidades da administração direta e indireta, inclusive fundações instituídas e mantidas pelo Poder Público; II - o orçamento de investimento das empresas em que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto; III - o orçamento da seguridade social, abrangendo todas as entidades e órgãos a ela vinculados, da administração direta ou indireta, bem como os fundos e fundações instituídos e mantidos pelo Poder Público.
 > § 8º A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da despesa, não se incluindo na proibição a autorização para abertura de créditos suplementares e contratação de operações de crédito, ainda que por antecipação de receita, nos termos da lei.
 
-> [!tip]- Lupa: PPA → LDO → LOA — a cadeia de compatibilidade e o "orçamento tríplice"
-> **A ideia em uma frase:** os três instrumentos formam uma **cadeia hierárquica de planejamento**, todos de iniciativa **privativa do Executivo**: o **PPA** (4 anos, regionalizado, fixa diretrizes/objetivos/metas de médio prazo para despesas de capital e programas de duração continuada) → a **LDO** (metas fiscais anuais, orienta a LOA, autoriza alterações na legislação tributária, define a política das agências de fomento) → a **LOA** (executa, no ano seguinte, o que a LDO orientou e o PPA planejou). Uma lei orçamentária incompatível com a LDO, ou uma LDO incompatível com o PPA, é formalmente inconstitucional.
-> - **§ 5º — orçamento tríplice:** a LOA **não é uma peça só** — reúne **três orçamentos**: fiscal (Poderes/fundos/órgãos/entidades), de investimento (estatais com maioria de capital votante da União) e da seguridade social (saúde + previdência + assistência).
-> - **§ 8º — princípio da exclusividade:** a LOA só pode tratar de receita e despesa — **"contrabando legislativo"** orçamentário é vedado — com duas exceções expressas: crédito suplementar e operação de crédito por antecipação de receita (ARO).
-> **O erro clássico:** achar que a LDO só trata de "diretrizes" genéricas — desde a EC 109/2021 ela tem função fiscal reforçada (metas de resultado em consonância com a **sustentabilidade da dívida**, art. 165, § 2º).
-
-**Relatório resumido da execução orçamentária (§ 3º):** publicado pelo Executivo até **30 dias após o encerramento de cada bimestre** — é o instrumento que alimenta o controle da LRF (contingenciamento, limite de despesa com pessoal).
-
 > [!quote]- Texto literal: art. 167, caput, incisos I a IV (Planalto)
 > Art. 167. São vedados: I - o início de programas ou projetos não incluídos na lei orçamentária anual; II - a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou adicionais; III - a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo por maioria absoluta; IV - a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a repartição do produto da arrecadação dos impostos a que se referem os arts. 158 e 159, a destinação de recursos para as ações e serviços públicos de saúde, para manutenção e desenvolvimento do ensino e para atividades da administração tributária (arts. 198, § 2º, 212 e 37, XXII), e a prestação de garantias às operações de crédito por antecipação de receita (art. 165, § 8º).
-
-> [!tip]- Lupa: a "regra de ouro" (III) e a vedação de vincular imposto (IV)
-> **A ideia em uma frase:** dois dos doze incisos do art. 167 concentram praticamente toda a cobrança de prova.
-> - **Inciso III — regra de ouro:** o Estado não pode se endividar (operação de crédito) para pagar despesa **corrente** — o volume de operações de crédito no ano não pode superar o volume de despesas de **capital** (investimento). É a trava contra "rolar dívida para pagar salário". Exceção: crédito suplementar/especial com finalidade precisa, aprovado por maioria absoluta do Legislativo.
-> - **Inciso IV — vedação de vincular receita de imposto:** imposto é, por definição, não vinculado (art. 16, CTN) — vinculá-lo a um fundo ou despesa específica descaracterizaria essa não afetação. As exceções são **taxativas e memorizáveis**: repartição constitucional (arts. 157-159), saúde (art. 198, § 2º), educação (art. 212), administração tributária (art. 37, XXII) e garantia de ARO (art. 165, § 8º). ⚠️ Repare: a vedação é só sobre **imposto** — taxas, contribuições e empréstimos compulsórios já nascem vinculados por natureza, então essa regra não os alcança.
-> **O erro clássico:** achar que "nenhuma receita pode ser vinculada" — a vedação do IV é específica de **imposto**; e achar que a regra de ouro proíbe qualquer endividamento — ela só limita o **montante**, comparando operações de crédito com despesas de capital no mesmo exercício.
-
-**Demais vedações do art. 167 (V a IX, cobradas em bloco, geralmente por eliminação):** abertura de crédito suplementar/especial sem prévia autorização legislativa (V); transposição/remanejamento/transferência de recursos entre categorias ou órgãos sem autorização legislativa (VI) — ressalvada, desde a EC 85/2015, a transposição em ciência/tecnologia/inovação por ato do Executivo (§ 5º); concessão de crédito ilimitado (VII); uso de recursos do orçamento fiscal/seguridade para cobrir déficit de empresas/fundos sem autorização específica (VIII); criação de fundo sem prévia autorização legislativa (IX).
-
-**Emendas parlamentares (art. 166, §§ 9º a 12):** individuais impositivas — execução obrigatória até **2% da RCL** do exercício anterior (metade para saúde), sendo 1,55% para Deputados e 0,45% para Senadores (§ 9º-A); emendas de bancada estadual — até **1% da RCL**. Ambas podem deixar de ser obrigatórias em caso de **impedimento técnico** devidamente justificado.
 
 > [!quote]- Texto literal: art. 168 e art. 169, caput (Planalto)
 > Art. 168. Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos órgãos dos Poderes Legislativo e Judiciário, do Ministério Público e da Defensoria Pública, ser-lhes-ão entregues até o dia 20 de cada mês, em duodécimos, na forma da lei complementar a que se refere o art. 165, § 9º.
 > Art. 169. A despesa com pessoal ativo e inativo e pensionistas da União, dos Estados, do Distrito Federal e dos Municípios não pode exceder os limites estabelecidos em lei complementar. (Redação dada pela EC nº 109/2021)
 
-**Duodécimos (art. 168):** garantia de **autonomia financeira** para Legislativo, Judiciário, MP e Defensoria — a dotação orçamentária desses órgãos não fica na mão do Executivo para liberar quando quiser; é repassada em parcelas mensais (1/12 do total) até o dia 20. Vedada a transferência desses repasses a fundos (§ 1º, EC 109/2021); saldo não usado retorna ao caixa único ou é deduzido do duodécimo seguinte (§ 2º).
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q68 (gab. D · oficial, definitivo)
+> **Trecho usado:** "Despesa com pessoal (art. 169): os limites são fixados pela LRF (LC 101/2000) — 50% da RCL para a União, 60% para Estados/DF/Municípios, subdivididos por…"
+> **Como cobrou:** Princípio da exclusividade na LOA — exceção de ARO (CF, art. 165, § 8º) — Chamar autorização de ARO na LOA de 'cauda orçamentária' (A) ignorando a exceção expressa do art. 165, § 8º; a certa é "(D) se harmoniza com a ordem constitucional, por ser expressamente permitida a autorização dessa operação."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q68]]
 
-**Despesa com pessoal (art. 169):** os limites são fixados pela **LRF** (LC 101/2000) — 50% da RCL para a União, 60% para Estados/DF/Municípios, subdivididos por Poder. Descumprido o prazo de adaptação, suspendem-se repasses voluntários (§ 2º); as providências de ajuste seguem ordem: primeiro reduzir cargos em comissão/funções de confiança em **pelo menos 20%** e exonerar não estáveis (§ 3º); só depois disso, se ainda insuficiente, o **servidor estável pode perder o cargo** (§ 4º), com indenização de um mês de remuneração por ano de serviço (§ 5º) e vedação de recriar o cargo extinto por **4 anos** (§ 6º).
-
-> [!info]- Ponte
-> - [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]]: quem fiscaliza o cumprimento de tudo isso é o TCU (art. 71) e o controle interno (art. 74) — os dois blocos se leem em conjunto.
+> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 23)
+> - FGV, ALEP 2024 (Técnico) → transferência voluntária da União **não** paga pessoal ativo nem inativo do Estado (gab. D, p. 31).
+> - FGV, Pref. São José dos Campos 2024 (Técnico) → vincular imposto a programa assistencial é vedado; saúde, ensino, administração tributária e garantia de ARO são exceções (gab. C, p. 32).
 
 > [!example]- Questões FGV — Orçamentos (PDF 19, cap. 19.5 — 13 questões FGV)
 > - **TCE-PA (2024 · Auditor de Controle Externo · ID 4001719295 · Gab D · p. 49):** o projeto de LOA vem com **demonstrativo regionalizado** do efeito de isenções, anistias, remissões, subsídios e benefícios (art. 165, § 6º).
@@ -6927,15 +7403,10 @@ III - **a forma e o prazo para ressarcimento de créditos acumulados pelo c
 > - **Senado (2008 · Consultor de Orçamentos · ID 4001371506 · Gab E · p. 82):** incorreta: o orçamento fiscal **excluir** entidades da administração indireta (ele abrange administração direta e indireta).
 > - **TCM-RJ (2008 · Auditor · ID 4000398051 · Gab C · p. 83):** crédito extraordinário para comoção interna: por **medida provisória** (art. 167, § 3º).
 
-> [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 23)
-> - FGV, ALEP 2024 (Técnico) → transferência voluntária da União **não** paga pessoal ativo nem inativo do Estado (gab. D, p. 31).
-> - FGV, Pref. São José dos Campos 2024 (Técnico) → vincular imposto a programa assistencial é vedado; saúde, ensino, administração tributária e garantia de ARO são exceções (gab. C, p. 32).
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75 da CF/1988)]]: quem fiscaliza o cumprimento de tudo isso é o TCU (art. 71) e o controle interno (art. 74) — os dois blocos se leem em conjunto.
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q68 (gab. D · oficial, definitivo)
-> **Trecho usado:** "Despesa com pessoal (art. 169): os limites são fixados pela LRF (LC 101/2000) — 50% da RCL para a União, 60% para Estados/DF/Municípios, subdivididos por…"
-> **Como cobrou:** Princípio da exclusividade na LOA — exceção de ARO (CF, art. 165, § 8º) — Chamar autorização de ARO na LOA de 'cauda orçamentária' (A) ignorando a exceção expressa do art. 165, § 8º; a certa é "(D) se harmoniza com a ordem constitucional, por ser expressamente permitida a autorização dessa operação."
-> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q68]]
-
+(https://www.tecconcursos.com.br/aulas/materias/2/assuntos/3221?indice=1&materia=457)
 
 ### Emendas parlamentares impositivas e transferências especiais (art. 166, §§ 9º a 20, e art. 166-A)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]

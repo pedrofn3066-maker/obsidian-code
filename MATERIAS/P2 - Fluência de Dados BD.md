@@ -568,37 +568,7 @@ O **catálogo de dados** (ou **dicionário de dados**) é a estrutura do SGBD qu
 ## - Conceitos e Fundamentos de Modelo Relacional;
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
-- A principal diferença entre as restrições **PRIMARY KEY** e **UNIQUE** está no tratamento de valores NULL. Ambas impõem unicidade aos valores armazenados, impedindo a ocorrência de duplicidades. Entretanto, <mark class="prova" style="background:rgba(0,170,170,0.28)">a chave primária também exige que todos os seus atributos sejam obrigatoriamente preenchidos, ou seja, não admite valores NULL</mark>.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q37 (gab. A · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q31 (gab. D · preliminar)
-> **Trecho usado:** "a chave primária também exige que todos os seus atributos sejam obrigatoriamente preenchidos, ou seja, não admite valores NULL"
-> **Como cobrou:** troca de termo — a errada (D) "A chave primária admite valor nulo em uma de suas colunas, desde que outro atributo da tabela garanta a distinção inequívoca entre as tuplas armazenadas" contraria a nota; a certa é "(A) A chave estrangeira é o atributo, ou o conjunto de atributos, que referencia a chave primária de outra tabela, assegurando a integridade referencial entre elas" (a definição de chave estrangeira não está na nota).
-> **Como cobrou:** conceito — a certa é «(D) … estabelecer a Chave Primária para identificar cada registro de forma única, enquanto a Chave Estrangeira … garantir a Integridade Referencial»; (A) admite chave primária nula
-> **Lastro:** PDF p. 13 · Q37 · PDF p. 7 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q31]]
-
--- A Forma Normal Boyce-Codd **(FNBC)** é uma forma de normalização em bancos relacionais que busca eliminar problemas de atualização e garantir a integridade dos dados. É mais rigorosa do que a 3NF e se baseia nas dependências não triviais. Conforme a regra, uma tabela está na **FNBC** se, e somente se, para cada uma de suas dependências não triviais X → Y, X é uma superchave. **Segundo Silberschatz, Korth e Sudarshan:**
-
-> Uma relação de esquema R está na forma normal de Boyce-Codd (BCNF) se, e somente se, para cada uma de suas dependências X → Y que são não triviais (ou seja, Y ∉ X), X é uma superchave para R.
-> 
-> Uma superchave para uma relação é um conjunto de atributos tal que a relação não contém duas tuplas (ou linhas) com o mesmo valor para esses atributos. Ou seja, um conjunto de atributos X é uma superchave para uma relação R se a dependência funcional X → R é satisfeita pela relação R.
-> 
-> <mark class="prova" style="background:rgba(0,170,170,0.28)">A condição BCNF é mais forte que a condição 3NF.</mark> Em outras palavras, toda relação que está na BCNF também está na 3NF. No entanto, uma relação pode estar na 3NF, mas não na BCNF.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q35 (gab. B · preliminar)
-> **Trecho usado:** "A condição BCNF é mais forte que a condição 3NF. Em outras palavras, toda relação que está na BCNF também está na 3NF."
-> **Como cobrou:** conceito — ordem de aplicação das formas normais; a certa é "(B) 2, 4, 1, 3" (1FN, 2FN, 3FN, BCNF). O item (3) diz "Forma normal de Boyce-Codd, que trata das dependências funcionais cujo determinante não é chave candidata". A nota cobre só o BCNF; 1FN a 3FN não estão nela.
-> **Lastro:** PDF p. 13 · Q35
-- Dessa forma, considerando o comando SQL para criação da tabela, podemos identificar os seguintes atributos:  
->**A int not null UNIQUE,** 
-   **B int not null UNIQUE,** 
-  **C int**
-
-Onde,
-**A → B**  (B é determinado por A)
-**B → A**  (A é determinado por B)
-**A → C**  (C é determinado por A)
-**B → C**  (C é determinado por B)
-Assim, cada uma dessas dependências é "não trivial" pois não é uma repetição da mesma informação. Além disso, tanto **A** quanto **B** são superchaves, porque são únicos e não nulos. Logo, todas as quatro dependências atendem à condição da **FNBC**.
+**A ideia em uma frase:** o modelo relacional guarda os dados em tabelas ligadas por chaves, e <mark style="background:#fff88f">as restrições de integridade</mark> impedem linha sem identificador e referência a registro inexistente.
 
 **Chaves e restrições de integridade** *(Estratégia, Modelagem Relacional, p. 5-57, 106-110)*
 
@@ -617,6 +587,8 @@ O modelo relacional representa os dados por linguagem matemática (teoria dos co
 
 ⚠️ A definição genérica diz que a chave estrangeira referencia a chave **candidata**; o **Cebraspe** adota que referencia a chave **primária**. A chave estrangeira **pode ser nula** quando o relacionamento é opcional (cardinalidade mínima zero); a primária nunca. *(p. 64-65, 109)*
 
+- A principal diferença entre as restrições **PRIMARY KEY** e **UNIQUE** está no tratamento de valores NULL. Ambas impõem unicidade aos valores armazenados, impedindo a ocorrência de duplicidades. Entretanto, <mark class="prova" style="background:rgba(0,170,170,0.28)">a chave primária também exige que todos os seus atributos sejam obrigatoriamente preenchidos, ou seja, não admite valores NULL</mark>.
+
 | Restrição | Garante | Implementação |
 | --- | --- | --- |
 | **Domínio** | tipo, formato e valores válidos do atributo | CHECK |
@@ -633,6 +605,28 @@ Ao excluir um registro referenciado, o SGBD pode ser configurado para **proibir*
 - A relação é um **conjunto**: <mark>as tuplas não têm ordem</mark>, nem pela chave primária (p. 109 e 114).
 - **NULL** é ausência de valor, nunca zero (p. 114). O **estado** da relação são as tuplas de agora (a instância). O **grau** (aridade) é o número de colunas (p. 100).
 - **Restrições semânticas** (ou de regra de negócio): as que <mark>o modelo não consegue expressar</mark> e por isso são impostas pelos programas de aplicação (p. 122); correspondem à linha "definida pelo usuário" do quadro acima.
+
+**Forma normal de Boyce-Codd (FNBC)**
+
+-- A Forma Normal Boyce-Codd **(FNBC)** é uma forma de normalização em bancos relacionais que busca eliminar problemas de atualização e garantir a integridade dos dados. É mais rigorosa do que a 3NF e se baseia nas dependências não triviais. Conforme a regra, uma tabela está na **FNBC** se, e somente se, para cada uma de suas dependências não triviais X → Y, X é uma superchave. **Segundo Silberschatz, Korth e Sudarshan:**
+
+> Uma relação de esquema R está na forma normal de Boyce-Codd (BCNF) se, e somente se, para cada uma de suas dependências X → Y que são não triviais (ou seja, Y ∉ X), X é uma superchave para R.
+> 
+> Uma superchave para uma relação é um conjunto de atributos tal que a relação não contém duas tuplas (ou linhas) com o mesmo valor para esses atributos. Ou seja, um conjunto de atributos X é uma superchave para uma relação R se a dependência funcional X → R é satisfeita pela relação R.
+> 
+> <mark class="prova" style="background:rgba(0,170,170,0.28)">A condição BCNF é mais forte que a condição 3NF.</mark> Em outras palavras, toda relação que está na BCNF também está na 3NF. No entanto, uma relação pode estar na 3NF, mas não na BCNF.
+
+- Dessa forma, considerando o comando SQL para criação da tabela, podemos identificar os seguintes atributos:  
+>**A int not null UNIQUE,** 
+   **B int not null UNIQUE,** 
+  **C int**
+
+Onde,
+**A → B**  (B é determinado por A)
+**B → A**  (A é determinado por B)
+**A → C**  (C é determinado por A)
+**B → C**  (C é determinado por B)
+Assim, cada uma dessas dependências é "não trivial" pois não é uma repetição da mesma informação. Além disso, tanto **A** quanto **B** são superchaves, porque são únicos e não nulos. Logo, todas as quatro dependências atendem à condição da **FNBC**.
 
 > [!tip]- Lupa: qual restrição de integridade
 > **A ideia em uma frase:** cada restrição protege uma coisa diferente: o identificador, a ligação, o valor ou a regra de negócio.
@@ -653,6 +647,17 @@ Ao excluir um registro referenciado, o SGBD pode ser configurado para **proibir*
 > - FGV, INPE 2024 → erradas: só relacionamentos 1:1 e "I" do ACID = Insert, "D" = Delete (gab. D) (p. 119).
 > - FGV, TJ-SE 2023 → para os dados de processos, autores e advogados: esquema lógico de tabelas relacionadas, mantendo a integridade referencial (gab. E) (p. 120).
 > - FGV, Manaus 2021 → tabelas de associação (bar × cerveja, cliente × preferência): em cada tabela, as duas colunas juntas formam a chave primária (gab. B) (p. 123).
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q37 (gab. A · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q31 (gab. D · preliminar)
+> **Trecho usado:** "a chave primária também exige que todos os seus atributos sejam obrigatoriamente preenchidos, ou seja, não admite valores NULL"
+> **Como cobrou:** troca de termo — a errada (D) "A chave primária admite valor nulo em uma de suas colunas, desde que outro atributo da tabela garanta a distinção inequívoca entre as tuplas armazenadas" contraria a nota; a certa é "(A) A chave estrangeira é o atributo, ou o conjunto de atributos, que referencia a chave primária de outra tabela, assegurando a integridade referencial entre elas" (a definição de chave estrangeira não está na nota).
+> **Como cobrou:** conceito — a certa é «(D) … estabelecer a Chave Primária para identificar cada registro de forma única, enquanto a Chave Estrangeira … garantir a Integridade Referencial»; (A) admite chave primária nula
+> **Lastro:** PDF p. 13 · Q37 · PDF p. 7 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q31]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q35 (gab. B · preliminar)
+> **Trecho usado:** "A condição BCNF é mais forte que a condição 3NF. Em outras palavras, toda relação que está na BCNF também está na 3NF."
+> **Como cobrou:** conceito — ordem de aplicação das formas normais; a certa é "(B) 2, 4, 1, 3" (1FN, 2FN, 3FN, BCNF). O item (3) diz "Forma normal de Boyce-Codd, que trata das dependências funcionais cujo determinante não é chave candidata". A nota cobre só o BCNF; 1FN a 3FN não estão nela.
+> **Lastro:** PDF p. 13 · Q35
 
 ### 1.6 AS REGRAS DE CODD
 - [ ] status [dom:: 2] [peso:: 3]
@@ -829,6 +834,8 @@ Uma restrição **não substitui** a outra; as combinações são disjunção to
 ## - Modelagem e Mapeamento ER-relacional
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
+**A ideia em uma frase:** mapear é transformar o relacionamento em tabela, e <mark style="background:#fff88f">a cardinalidade decide onde a chave fica</mark>: do lado N no 1:N, em tabela nova no N:N.
+
 A **cardinalidade** indica quantas ocorrências de uma entidade podem ou devem associar-se a outra e define a estrutura física. A solução ideal de mapeamento depende do tipo de relacionamento (incidência média). *(Estratégia, Modelagem Relacional, p. 58-79, 111)*
 
 | Relacionamento | Solução ideal |
@@ -836,27 +843,6 @@ A **cardinalidade** indica quantas ocorrências de uma entidade podem ou devem a
 | **1:1** | depende da cardinalidade mínima, com três possibilidades (nova tabela, chave estrangeira ou fusão de tabelas); cai pouco em prova |
 | **1:N** | <mark>chave estrangeira do lado N</mark> (ex.: <mark style="background:rgba(255,0,0,0.25)">o cartão recebe a chave da pessoa</mark>) |
 | **N:N** | <mark>nova tabela</mark> (associativa), com as chaves primárias das duas tabelas e eventuais atributos do relacionamento |
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q5 (gab. A · preliminar)
-> **Trecho usado:** "N:N | nova tabela (associativa), com as chaves primárias das duas tabelas e eventuais atributos do relacionamento"
-> **Como cobrou:** conceito — a certa é a (A), PRIMARY KEY(id_funcionario, id_projeto) e uma FOREIGN KEY para cada tabela
-> **Lastro:** PDF p. 3 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q5]]
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q4 (gab. D · preliminar)
-> **Trecho usado:** "1:N | chave estrangeira do lado N (ex.: o cartão recebe a chave da pessoa)"
-> **Como cobrou:** conceito — a certa é a (D), PROCESSO(id_processo PK, situacao, id_departamento FK → DEPARTAMENTO); FK no lado N
-> **Lastro:** PDF p. 3 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q4]]
-
-⚠️ **SEFAZ-RS 2018 (CESPE, Assistente Administrativo Fazendário)**: o relacionamento que implica criar uma terceira tabela, para onde vão as chaves primárias e os atributos das duas originais, é o **N:N**. Os distratores eram 1:1, 1:N, autorrelacionamento 1:N e ternário. *(p. 63)*
-
-> [!tip]- Lupa: onde vai a chave?
-> **A ideia:** a chave estrangeira mora onde há "um só" do outro lado.
-> **Passo a passo:** (1) Pergunte, de cada lado, "quantos do outro lado, no máximo?". (2) Se um lado tem "muitos" e o outro "um" (1:N), a chave do lado 1 vai para a tabela do lado N: cada cartão tem uma pessoa, então o cartão guarda a chave da pessoa. (3) Se os dois lados têm "muitos" (N:N), nenhum dos dois consegue guardar uma lista de chaves: cria-se a tabela associativa. (4) 1:1: olhe a cardinalidade mínima.
-> **Erro clássico:** pôr a chave estrangeira no lado 1, ou achar que a chave estrangeira não pode ser nula. Pode, quando a participação é opcional (o aluno ainda não matriculado, p. 64).
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]: as cardinalidades vêm do diagrama ER.
-> - [[P2 - Fluência de Dados BD#- Conceitos e Fundamentos de Modelo Relacional;]]: chaves estrangeiras e integridade referencial.
 
 **Complemento do curso RFB: mapeamento 1:1 pela cardinalidade mínima** *(Estratégia RFB · Bancos de dados relacionais, p. 104)*
 
@@ -868,10 +854,31 @@ A **cardinalidade** indica quantas ocorrências de uma entidade podem ou devem a
 | 1:N | chave estrangeira do lado N |
 | N:N | nova tabela |
 
+⚠️ **SEFAZ-RS 2018 (CESPE, Assistente Administrativo Fazendário)**: o relacionamento que implica criar uma terceira tabela, para onde vão as chaves primárias e os atributos das duas originais, é o **N:N**. Os distratores eram 1:1, 1:N, autorrelacionamento 1:N e ternário. *(p. 63)*
+
+> [!tip]- Lupa: onde vai a chave?
+> **A ideia:** a chave estrangeira mora onde há "um só" do outro lado.
+> **Passo a passo:** (1) Pergunte, de cada lado, "quantos do outro lado, no máximo?". (2) Se um lado tem "muitos" e o outro "um" (1:N), a chave do lado 1 vai para a tabela do lado N: cada cartão tem uma pessoa, então o cartão guarda a chave da pessoa. (3) Se os dois lados têm "muitos" (N:N), nenhum dos dois consegue guardar uma lista de chaves: cria-se a tabela associativa. (4) 1:1: olhe a cardinalidade mínima.
+> **Erro clássico:** pôr a chave estrangeira no lado 1, ou achar que a chave estrangeira não pode ser nula. Pode, quando a participação é opcional (o aluno ainda não matriculado, p. 64).
+
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 14)
 > - FGV, MP-SC 2022 → em T2, a coluna A é UNIQUE, não nula e chave estrangeira para a chave primária de T1: o relacionamento é 1:1 (gab. A) (p. 125).
 > - FGV, IMBEL 2021 → o relacionamento M:N se implementa com tabela (gab. D) (p. 127).
 > - FGV, DPE-RS 2023 → vantagem do modelo E-R: identificar de imediato as chaves estrangeiras a estabelecer (gab. A) (p. 121).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q4 (gab. D · preliminar)
+> **Trecho usado:** "1:N | chave estrangeira do lado N (ex.: o cartão recebe a chave da pessoa)"
+> **Como cobrou:** conceito — a certa é a (D), PROCESSO(id_processo PK, situacao, id_departamento FK → DEPARTAMENTO); FK no lado N
+> **Lastro:** PDF p. 3 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q4]]
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q5 (gab. A · preliminar)
+> **Trecho usado:** "N:N | nova tabela (associativa), com as chaves primárias das duas tabelas e eventuais atributos do relacionamento"
+> **Como cobrou:** conceito — a certa é a (A), PRIMARY KEY(id_funcionario, id_projeto) e uma FOREIGN KEY para cada tabela
+> **Lastro:** PDF p. 3 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q5]]
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Modelo Entidade-Relacionamento (MER)]]: as cardinalidades vêm do diagrama ER.
+> - [[P2 - Fluência de Dados BD#- Conceitos e Fundamentos de Modelo Relacional;]]: chaves estrangeiras e integridade referencial.
 
 ### Notação IDEF1X
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1034,10 +1041,14 @@ As **chaves primárias** das tabelas <font color="#548dd4">Dimensão</font> s�
 ## - OLAP e suas diferenças com OLTP
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
 
+**A ideia em uma frase:** OLTP <mark style="background:#fff88f">registra a operação do dia a dia</mark>; OLAP analisa grandes volumes de dados, em cubos com dimensões e medidas, para apoiar a decisão.
+
 _O OLAP (On-Line Analytical Processing) é uma ferramenta de análise de dados usada para examinar grandes volumes de informações armazenadas em Data Warehouses → seu foco é permitir análises multidimensionais baseadas em **cubos de dados** → cada cubo contém **dimensões** (como tempo, produto, região) e **medidas** (como vendas ou lucro)._
 
 → Enquanto o **OLTP (On-Line Transaction Processing)** é voltado para **transações rotineiras** e rápidas, como inserir, atualizar ou excluir registros, o **OLAP** é voltado para **consultas e análises estratégicas**, sem alterar os dados originais.  
 → Assim, OLTP = operação do dia a dia; OLAP = tomada de decisão._
+
+Em resumo → **OLAP = análise estratégica, modelo multidimensional e foco gerencial** → **OLTP = execução operacional, modelo relacional e foco transacional.
 
 O OLAP se divide em três principais tipos quanto ao **armazenamento**:  
 → **MOLAP:** usa bancos multidimensionais → desempenho alto, mas pouca escalabilidade.  
@@ -1056,20 +1067,6 @@ As **operações OLAP** permitem explorar o cubo de dados de diferentes formas
 → **Drill Up (Roll Up):** reduz o detalhamento → aumenta a granularidade (ex.: de mês → ano).  
 → **Drill Across:** navega entre níveis da mesma dimensão (ex.: de região → município, sem passar por estado).  
 → **Drill Through:** muda de dimensão na análise (ex.: sair da dimensão região e analisar tempo)._
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q4 (gab. C · preliminar)
-> **Trecho usado:** "Drill Down (Roll Down): aumenta o detalhamento → reduz a granularidade (ex.: de ano → mês)."
-> **Como cobrou:** troca de termo — comparar ano → mês → dia; a certa é "(C) execução de drill-down na dimensão tempo, navegando de agregações anuais para mensais e diárias"; as erradas trocam a operação por roll-up (A), slice (D) e dice (E)
-> **Lastro:** PDF p. 2 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q4]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q28 (gab. C · oficial)
-> **Trecho usado:** "→ Drill Down (Roll Down): aumenta o detalhamento → reduz a granularidade (ex.: de ano → mês)."
-> **Como cobrou:** troca de termo — Drill-down no OLAP; a certa é "(C) drill-down."
-> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q28]]
-
-Em resumo → **OLAP = análise estratégica, modelo multidimensional e foco gerencial** → **OLTP = execução operacional, modelo relacional e foco transacional.
-
-A pergunta pede que se identifique, entre as opções, o tipo de aplicação que geralmente opera de forma predominante em _lote_ (batch). Em linhas gerais, processamento em lote se caracteriza por executar grandes quantidades de dados de forma programada, <mark style="background:#fff88f">sem a necessidade de interação imediata do usuário e sem exigir respostas em tempo real.</mark>
 
 **Complementos do PDF do Estratégia** *(Estratégia, Modelagem Multidimensional, p. 64-90, 122-127)*
 
@@ -1090,6 +1087,10 @@ A pergunta pede que se identifique, entre as opções, o tipo de aplicação que
 - **CESPE, TCE-MG 2018**: navegação em que os detalhes são recuperados de **outra estrutura** é o **drill-through**. *(p. 88)*
 - **Pivot (rotação)**: reorganiza as dimensões nos eixos, sem agregar, filtrar ou detalhar. Passar de produtos × municípios para estados × produtos é **roll-up + pivot** (CESGRANRIO, BASA 2021). *(p. 89-90)*
 
+**Processamento em lote (batch)**
+
+A pergunta pede que se identifique, entre as opções, o tipo de aplicação que geralmente opera de forma predominante em _lote_ (batch). Em linhas gerais, processamento em lote se caracteriza por executar grandes quantidades de dados de forma programada, <mark style="background:#fff88f">sem a necessidade de interação imediata do usuário e sem exigir respostas em tempo real.</mark>
+
 > [!tip]- Lupa: qual sentido de drill-across e drill-through usar?
 > **A ideia:** o PDF registra a polêmica; a prova costuma usar o sentido de "navegação".
 > **Passo a passo:** (1) O enunciado fala em pular um nível da mesma hierarquia? Drill-across (sentido de prova; FCC, DPE-SP 2009). (2) Fala em comparar fatos ou data marts diferentes por uma dimensão comum? Drill-across no sentido de Kimball. (3) Fala em sair do resumo para ver os registros de origem, ou recuperar detalhe de outra estrutura? Drill-through (CESPE, TCE-MG 2018). (4) Fala em ir de uma dimensão a outra? Drill-through, no sentido usado em prova. A nota acima já traz esse sentido.
@@ -1099,10 +1100,18 @@ A pergunta pede que se identifique, entre as opções, o tipo de aplicação que
 > Figura ilustrativa (sem lastro). Visualiza as operações do cubo multidimensional e o contraste estrutural OLTP × OLAP.
 > ![[Grafico - cubo olap e oltp.svg]]
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q28 (gab. C · oficial)
+> **Trecho usado:** "→ Drill Down (Roll Down): aumenta o detalhamento → reduz a granularidade (ex.: de ano → mês)."
+> **Como cobrou:** troca de termo — Drill-down no OLAP; a certa é "(C) drill-down."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q28]]
+
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 17)
 > - FGV, EPE 2024 → tecnologias de função analítica para grandes volumes e relatórios analíticos = OLAP (gab. D) (p. 145).
 
-
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q4 (gab. C · preliminar)
+> **Trecho usado:** "Drill Down (Roll Down): aumenta o detalhamento → reduz a granularidade (ex.: de ano → mês)."
+> **Como cobrou:** troca de termo — comparar ano → mês → dia; a certa é "(C) execução de drill-down na dimensão tempo, navegando de agregações anuais para mensais e diárias"; as erradas trocam a operação por roll-up (A), slice (D) e dice (E)
+> **Lastro:** PDF p. 2 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q4]]
 
 ## - Otimização (Tuning) em Banco de Dados
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
@@ -1283,6 +1292,8 @@ Armazenamento em nuvem é **armazenamento virtualizado**, um *backup online*: gu
 
 #### Apache Spark (RDDs e memória × Hadoop MapReduce)
 
+**A ideia em uma frase:** o Spark processa <mark style="background:#fff88f">em memória</mark> e por isso é mais rápido; o Hadoop MapReduce grava em disco os resultados de cada etapa.
+
 O **Apache Spark** é um motor distribuído baseado na abstração de **RDDs** (*Resilient Distributed Datasets* — coleções de elementos tolerantes a falhas particionadas pelos nós do cluster que podem ser operadas em paralelo — *Apache Spark RDD Programming Guide*, spark.apache.org). Seu diferencial central frente ao Hadoop MapReduce é o <mark style="background:#fff88f">processamento em memória (RAM)</mark>, evitando gravações intermediárias em disco a cada etapa.
 
 | Critério | Apache Hadoop (MapReduce) | Apache Spark (RDDs / DataFrames) |
@@ -1292,25 +1303,11 @@ O **Apache Spark** é um motor distribuído baseado na abstração de **RDDs** (
 | **Modelo de programação** | Map → Shuffle → Reduce rígido | DAG de transformações (*lazy*) e ações sobre **RDDs** |
 | **Relação entre ambos** | Armazenamento (HDFS) + processamento em lote | Pode rodar sobre o próprio HDFS/YARN (não substitui o HDFS como storage) |
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q28 (gab. E · preliminar)
-> **Trecho usado:** "Os 5 V's: Volume quantidade de dados gerados; Velocidade ritmo de geração e necessidade de processamento; Variedade estruturados, semiestruturados, não estruturados"
-> **Como cobrou:** conceito — V/F: "O Big Data costuma ser caracterizado por dimensões como volume, velocidade e variedade dos dados processados" é verdadeira (cita 3 dos 5 Vs); a certa é "(E) V, F, V, F". As alternativas (C) e (E) vêm idênticas no caderno.
-> **Lastro:** PDF p. 11 · Q28
+<mark style="background:#fff88f">Distinguir de conceitos vizinhos que a banca gosta de confundir:</mark>
 
-> [!tip]- Lupa de prova: Big Data: os Vs citados
-> **O padrão:** a prova deu como verdadeira uma frase que cita só três dos cinco Vs (volume, velocidade e variedade), com "dimensões como" abrindo uma lista exemplificativa. (padrão de 1 prova, não confirmado)
-> **A armadilha:** achar o item falso porque a nota traz 5 Vs. O item falso da mesma questão é outro: "A mineração de dados consiste na transferência de grandes volumes de dados brutos entre repositórios, sem a aplicação de algoritmos de descoberta de padrões" (mineração está na nota Fluência de Dados CD).
-> **Como resolver:** Big Data = Volume, Velocidade, Variedade, Veracidade e Valor. Citar só parte deles não torna a frase falsa; ela só erra se trocar o que um V mede.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q69 (gab. B · preliminar)
-> **Trecho usado:** "Conjunto de dados que supera a capacidade de processamento dos sistemas convencionais, com alta variedade (estruturados e não estruturados) e que exige escalabilidade horizontal."
-> **Como cobrou:** conceito — a certa é "(B) corresponde às tecnologias e abordagens voltadas ao processamento e armazenamento de grandes volumes de dados, enquanto o Data Warehouse consiste em um repositório destinado à consolidação de dados para a tomada de decisão"; as erradas igualam os conceitos (A e E) ou trocam Big Data por OLTP (C) e por modelagem dimensional (D)
-> **Lastro:** PDF p. 21 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q69]]
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q33 (gab. B · preliminar)
-> **Trecho usado:** "Variedade estruturados, semiestruturados, não estruturados"
-> **Como cobrou:** conceito — a certa é «(B) os dados estruturados possuem esquema rígido e organização tabular; os semiestruturados possuem metadados e organização hierárquica…»
-> **Lastro:** PDF p. 7 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q33]]
+- **Big Data ≠ BI.** BI trabalha dados estruturados e predefinidos, com foco em análise descritiva de eventos passados (KPIs). Big Data lida com volume e variedade que superam a capacidade dos sistemas convencionais.
+- **Big Data ≠ Streaming.** Streaming é o processamento de fluxos com alta velocidade, cujo valor depende de reagir em tempo (quase) real — é a dimensão "velocidade" do Big Data isolada como conceito próprio.
+- **Big Data ≠ Ciência de Dados.** Ciência de Dados usa métodos científicos, estatísticos e modelos computacionais para análise preditiva e prescritiva — descoberta de padrões, antecipação de tendências.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q63 (gab. A · oficial)
 > **Trecho usado:** "Primariamente em memória (RAM), com *spill* para disco se necessário"
@@ -1322,11 +1319,25 @@ O **Apache Spark** é um motor distribuído baseado na abstração de **RDDs** (
 > **A armadilha:** Inverter qual é mais rápido ou afirmar que ambos usam as mesmas técnicas de processamento.
 > **Como resolver:** Hadoop/MapReduce grava intermediários em disco (maior latência); Spark processa em memória com RDDs (mais rápido).
 
-<mark style="background:#fff88f">Distinguir de conceitos vizinhos que a banca gosta de confundir:</mark>
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q69 (gab. B · preliminar)
+> **Trecho usado:** "Conjunto de dados que supera a capacidade de processamento dos sistemas convencionais, com alta variedade (estruturados e não estruturados) e que exige escalabilidade horizontal."
+> **Como cobrou:** conceito — a certa é "(B) corresponde às tecnologias e abordagens voltadas ao processamento e armazenamento de grandes volumes de dados, enquanto o Data Warehouse consiste em um repositório destinado à consolidação de dados para a tomada de decisão"; as erradas igualam os conceitos (A e E) ou trocam Big Data por OLTP (C) e por modelagem dimensional (D)
+> **Lastro:** PDF p. 21 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q69]]
 
-- **Big Data ≠ BI.** BI trabalha dados estruturados e predefinidos, com foco em análise descritiva de eventos passados (KPIs). Big Data lida com volume e variedade que superam a capacidade dos sistemas convencionais.
-- **Big Data ≠ Streaming.** Streaming é o processamento de fluxos com alta velocidade, cujo valor depende de reagir em tempo (quase) real — é a dimensão "velocidade" do Big Data isolada como conceito próprio.
-- **Big Data ≠ Ciência de Dados.** Ciência de Dados usa métodos científicos, estatísticos e modelos computacionais para análise preditiva e prescritiva — descoberta de padrões, antecipação de tendências.
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q33 (gab. B · preliminar)
+> **Trecho usado:** "Variedade estruturados, semiestruturados, não estruturados"
+> **Como cobrou:** conceito — a certa é «(B) os dados estruturados possuem esquema rígido e organização tabular; os semiestruturados possuem metadados e organização hierárquica…»
+> **Lastro:** PDF p. 7 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q33]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q28 (gab. E · preliminar)
+> **Trecho usado:** "Os 5 V's: Volume quantidade de dados gerados; Velocidade ritmo de geração e necessidade de processamento; Variedade estruturados, semiestruturados, não estruturados"
+> **Como cobrou:** conceito — V/F: "O Big Data costuma ser caracterizado por dimensões como volume, velocidade e variedade dos dados processados" é verdadeira (cita 3 dos 5 Vs); a certa é "(E) V, F, V, F". As alternativas (C) e (E) vêm idênticas no caderno.
+> **Lastro:** PDF p. 11 · Q28
+
+> [!tip]- Lupa de prova: Big Data: os Vs citados
+> **O padrão:** a prova deu como verdadeira uma frase que cita só três dos cinco Vs (volume, velocidade e variedade), com "dimensões como" abrindo uma lista exemplificativa. (padrão de 1 prova, não confirmado)
+> **A armadilha:** achar o item falso porque a nota traz 5 Vs. O item falso da mesma questão é outro: "A mineração de dados consiste na transferência de grandes volumes de dados brutos entre repositórios, sem a aplicação de algoritmos de descoberta de padrões" (mineração está na nota Fluência de Dados CD).
+> **Como resolver:** Big Data = Volume, Velocidade, Variedade, Veracidade e Valor. Citar só parte deles não torna a frase falsa; ela só erra se trocar o que um V mede.
 
 #### Hadoop
 
@@ -1572,23 +1583,13 @@ O Google Cloud não tem seção no PDF; os serviços dele aparecem só na quest�
 ## - Business Intelligence e Analytics
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
+**A ideia em uma frase:** BI <mark style="background:#fff88f">transforma dados em informação para decidir</mark>; as análises de dados vão de "o que aconteceu?" até "o que devemos fazer?".
+
 <mark class="prova" style="background:rgba(0,170,170,0.28)">Conjunto de ferramentas, processos e aplicações que, a partir de um repositório de dados, extrai e apresenta informações úteis para suporte à análise e à tomada de decisão em ambientes organizacionais.</mark>
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q28 (gab. E · preliminar)
-> **Trecho usado:** "Conjunto de ferramentas, processos e aplicações que … extrai e apresenta informações úteis para suporte à análise e à tomada de decisão"
-> **Como cobrou:** conceito — V/F: "O Business Intelligence (BI) reúne processos e ferramentas que convertem dados em informações para apoiar a tomada de decisão gerencial" é verdadeira; o item falso é "O termo Analytics designa a produção de relatórios sobre eventos passados, deixando de abranger as análises preditivas de comportamento futuro" (a tabela de Tipos de Análise, abaixo, traz os quatro níveis). A certa é "(E) V, F, V, F"; as alternativas (C) e (E) vêm idênticas no caderno.
-> **Lastro:** PDF p. 11 · Q28
-
-> [!tip]- Lupa de prova: Analytics não é só relatório do passado
-> **O padrão:** a prova reduziu Analytics à análise descritiva e a banca esperava que o candidato reconhecesse a frase como falsa. (padrão de 1 prova, não confirmado)
-> **A armadilha:** "O termo Analytics designa a produção de relatórios sobre eventos passados, deixando de abranger as análises preditivas de comportamento futuro": a frase corta os tipos preditivo e prescritivo.
-> **Como resolver:** a nota traz quatro níveis de análise (descritiva: o que aconteceu; diagnóstica: por que aconteceu; preditiva: o que pode acontecer; prescritiva: o que devemos fazer). A descritiva é só o primeiro; frase que limita Analytics a ela é falsa.
 
 Via ferramentas como **OLAP**, transforma dados em relatórios, dashboards e análises que subsidiam decisão gerencial. Uma das qualidades centrais do BI atual é o **acesso interativo** aos dados — o usuário manipula os dados conforme a necessidade de análise, com painéis dinâmicos, filtros e análises multidimensionais (OLAP) em tempo real.
 
-⚠️ **BI ≠ Data Lake.** Armazenamento de dados brutos num repositório centralizado é [[#- Definições e Funções de Data Warehouse e Data Mart\|Data Lake]], não BI.
-
-⚠️ **Criptografia de dados confidenciais não é ferramenta de BI** — é campo de segurança da informação e governança de dados, sem relação direta com as ferramentas de Business Intelligence.
+O Gartner define Data and Analytics (D&A) como a forma como as organizações gerenciam e analisam dados para melhorar a tomada de decisão, otimizar processos e identificar novos desafios e oportunidades de negócio. Ferramentas como Qlik e Alteryx transformam dados brutos em informação estratégica para essa tomada de decisão.
 
 **Tipos de Análise de Dados** — quatro níveis, em ordem crescente de complexidade e de valor estratégico:
 
@@ -1598,6 +1599,10 @@ Via ferramentas como **OLAP**, transforma dados em relatórios, dashboards e an�
 | Diagnóstica | Por que isso aconteceu? | Causas e correlações | Análise do motivo de queda nas vendas |
 | Preditiva | O que pode acontecer? | Previsão de eventos futuros | Estimar o lucro do próximo trimestre |
 | Prescritiva | O que devemos fazer? | Recomendações e ações | Planejar estratégias para aumentar vendas |
+
+⚠️ **BI ≠ Data Lake.** Armazenamento de dados brutos num repositório centralizado é [[#- Definições e Funções de Data Warehouse e Data Mart\|Data Lake]], não BI.
+
+⚠️ **Criptografia de dados confidenciais não é ferramenta de BI** — é campo de segurança da informação e governança de dados, sem relação direta com as ferramentas de Business Intelligence.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q59 (gab. B · oficial)
 > **Trecho usado:** "Prescritiva | O que devemos fazer? | Recomendações e ações"
@@ -1609,7 +1614,15 @@ Via ferramentas como **OLAP**, transforma dados em relatórios, dashboards e an�
 > **A armadilha:** Confundir diagnóstica ('causas subjacentes', C) ou preditiva ('o que vai acontecer') com prescritiva ('o que fazer').
 > **Como resolver:** Descritiva = o que houve; Diagnóstica = por que houve; Preditiva = o que virá; Prescritiva = **recomendar a melhor ação/solução**.
 
-O Gartner define Data and Analytics (D&A) como a forma como as organizações gerenciam e analisam dados para melhorar a tomada de decisão, otimizar processos e identificar novos desafios e oportunidades de negócio. Ferramentas como Qlik e Alteryx transformam dados brutos em informação estratégica para essa tomada de decisão.
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q28 (gab. E · preliminar)
+> **Trecho usado:** "Conjunto de ferramentas, processos e aplicações que … extrai e apresenta informações úteis para suporte à análise e à tomada de decisão"
+> **Como cobrou:** conceito — V/F: "O Business Intelligence (BI) reúne processos e ferramentas que convertem dados em informações para apoiar a tomada de decisão gerencial" é verdadeira; o item falso é "O termo Analytics designa a produção de relatórios sobre eventos passados, deixando de abranger as análises preditivas de comportamento futuro" (a tabela de Tipos de Análise, acima, traz os quatro níveis). A certa é "(E) V, F, V, F"; as alternativas (C) e (E) vêm idênticas no caderno.
+> **Lastro:** PDF p. 11 · Q28
+
+> [!tip]- Lupa de prova: Analytics não é só relatório do passado
+> **O padrão:** a prova reduziu Analytics à análise descritiva e a banca esperava que o candidato reconhecesse a frase como falsa. (padrão de 1 prova, não confirmado)
+> **A armadilha:** "O termo Analytics designa a produção de relatórios sobre eventos passados, deixando de abranger as análises preditivas de comportamento futuro": a frase corta os tipos preditivo e prescritivo.
+> **Como resolver:** a nota traz quatro níveis de análise (descritiva: o que aconteceu; diagnóstica: por que aconteceu; preditiva: o que pode acontecer; prescritiva: o que devemos fazer). A descritiva é só o primeiro; frase que limita Analytics a ela é falsa.
 
 ### Componentes, capacidades e práticas de BI
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2396,19 +2409,20 @@ A **paginação de sombra** é uma técnica utilizada em sistemas de banco de 
 ## Banco de dados relacional; modelo entidade-relacionamento; normalização
 - [ ] status [dom:: 1] [peso:: 3]
 
+**A ideia em uma frase:** os modelos de banco mudam na forma de ligar os dados: <mark style="background:#fff88f">tabelas no relacional</mark>, registros ligados por ponteiros no de rede, árvore de pais e filhos no hierárquico.
 
 >O **modelo relacional** representa um banco de dados como uma **coleção de tabelas** **bidimensionais**(linhas x colunas), onde cada tabela pode ser armazenada como um arquivo separado. As tabelas (relações) representam tanto os dados como os relacionamentos entre esses dados.
- 
+
  >O **modelo de rede** é um modelo legado (mais antigo) que representa os dados como tipos de registro e também representa um tipo limitado de relacionamento **1:N**, chamado de tipo de conjunto. Um relacionamento 1:N (um-para-muitos) relaciona uma instância de um registro a muitas instâncias de registros usando algum mecanismo de ligação com ponteiros nesses modelos.
  O **modelo hierárquico** representa os dados como estruturas de árvore hierárquicas. Cada hierarquia simboliza uma série de registros relacionados em uma estrutura de **“pais” e “filhos”**. O registro principal é chamado de raiz (root). Cada registro tem um único “pai”, mas pode ter vários “filhos”. Um registro que não seja “pai” em nenhum relacionamento é denominado “folha” (leaf). Não existe uma linguagem padrão para o modelo hierárquico, mas uma linguagem hierárquica popular é a DL/1, que foi um padrão de fato na indústria por muito tempo.
+
+**Que mecanismo evita a leitura suja (*dirty read*)?** Comentário de questão, alternativa por alternativa:
 
 >**A)** **Trigger**: um gatilho é um procedimento que é executado automaticamente em resposta a determinados eventos em um banco de dados, como inserções, atualizações ou exclusões. Portanto, não é usado para controlar acessos concorrentes ou evitar dirty reads.
  **B)** **Shared lock**: um bloqueio compartilhado permite que vários usuários leiam (mas não modifiquem) um mesmo recurso simultaneamente. Assim, **<span style="color:rgb(216, 0, 219)">não evita dirty reads</span>, pois permite que outras transações leiam dados que podem estar em processo de alteração.
 C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de acessar o recurso bloqueado para qualquer operação, seja de leitura ou escrita. Isso garante o isolamento - nenhuma outra transação pode ler ou modificar os dados até que a transação atual seja concluída (commit) ou revertida (rollback), consequentemente previne dirty reads.
 **D)** **Two-phase commit**: é um protocolo de controle de transação distribuída que garante que todas as partes envolvidas em uma transação concordem com a sua conclusão antes de ser efetivamente concluída. Não é um mecanismo direto para evitar dirty reads, pois serve para garantir a atomicidade em transações distribuídas.
 **E)** **Three-phase commit**: é uma extensão do two-phase commit que visa reduzir o risco de bloqueio em caso de falhas. Assim como o two-phase commit, não é especificamente um mecanismo para evitar dirty reads, mas para gerenciar transações distribuídas.
-
-
 
 ## SQL: consulta, agregação, junção
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
@@ -2492,6 +2506,8 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 ## NoSQL
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
+**A ideia em uma frase:** há quatro tipos de banco NoSQL, e <mark style="background:#fff88f">a estrutura do dado indica o tipo</mark>: pares de chave e valor, documentos, famílias de colunas ou grafos.
+
 |Tipo de banco NoSQL|Estrutura|Melhor uso|
 |---|---|---|
 |**Chave/Valor**|Chave → Valor|Cache, sessões, alta velocidade|
@@ -2499,15 +2515,13 @@ C)** **Exclusive lock**: um bloqueio exclusivo previne outros usuários de aces
 |**Colunas (Column Family)**|Famílias de colunas|Big Data, analytics|
 |**Grafos**|Nós + arestas + propriedades|Redes sociais, fraude, recomendações|
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q29 (gab. E · preliminar)
-> **Trecho usado:** "Chave/Valor … Documentos … Colunas (Column Family) … Grafos"
-> **Como cobrou:** conceito — asserções: I "Os bancos de dados NoSQL são adequados a cenários com altíssimo volume de dados e necessidade de escalabilidade horizontal" PORQUE II "Esses bancos adotam modelos de dados flexíveis, como chave-valor, documento, coluna e grafo, que dispensam a adoção de um esquema relacional prévio e fixo"; a certa é "(E) As asserções I e II são verdadeiras, e a II é uma justificativa correta da I". A nota traz os quatro modelos; "esquema flexível" e "escalabilidade horizontal" do NoSQL não estão nela.
-> **Lastro:** PDF p. 12 · Q29
+**Chave-valor: rápido, mas com consulta simples** (comentário de questão)
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q1 (gab. B · preliminar)
-> **Trecho usado:** "Grafos|Nós + arestas + propriedades|Redes sociais, fraude, recomendações"
-> **Como cobrou:** conceito — vínculos entre empresas, sócios e notas com consultas de caminhos; a certa é "(B) banco de grafos com nós, relacionamentos e propriedades, com consultas orientadas a padrões e caminhos"
-> **Lastro:** PDF p. 2 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q1]]
+> A afirmativa está **CORRETA**, pois o armazenamentos **key–value** (pares chave-valor) são extremamente rápidos e escaláveis, mas oferecem apenas acesso simples, através da **recuperação direta pela chave**.
+Isso significa que não oferecem consultas complexas. Essas consultas simples não permitem junções complexas em diferentes locais de armazenamento contendo referências, como nos modelos relacionais, por exemplo. Além disso, não há filtragens por atributos internos (além da chave) e não há padronização entre diferentes bancos key–value.
+**Os armazenamentos de pares chave-valor são os menos adequados para uso em sistemas que precisam consultar dados em diferentes armazenamentos de pares chave-valor.**
+
+**Documentos: atributos aninhados**
 
 Como é possível notar nos exemplos acima, os dados em documentos podem conter **atributos aninhados e arrays**.  O **atributo aninhado** presente nesse exemplo é o campo:
 "preferencias": {
@@ -2515,15 +2529,21 @@ Como é possível notar nos exemplos acima, os dados em documentos podem conter
 "tema": "escuro"
 Mais especificamente, '`preferencias'` é um **atributo composto** (ou documento embutido). Dentro dele existem outros atributos: '`idioma'` e '`tema'`. Esses campos **não estão no mesmo nível** do atributo '`usuario'`, por isso são chamados de **aninhados** (_nested attributes_).
 
-> A afirmativa está **CORRETA**, pois o armazenamentos **key–value** (pares chave-valor) são extremamente rápidos e escaláveis, mas oferecem apenas acesso simples, através da **recuperação direta pela chave**.
-Isso significa que não oferecem consultas complexas. Essas consultas simples não permitem junções complexas em diferentes locais de armazenamento contendo referências, como nos modelos relacionais, por exemplo. Além disso, não há filtragens por atributos internos (além da chave) e não há padronização entre diferentes bancos key–value.
-**Os armazenamentos de pares chave-valor são os menos adequados para uso em sistemas que precisam consultar dados em diferentes armazenamentos de pares chave-valor.**
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q1 (gab. B · preliminar)
+> **Trecho usado:** "Grafos|Nós + arestas + propriedades|Redes sociais, fraude, recomendações"
+> **Como cobrou:** conceito — vínculos entre empresas, sócios e notas com consultas de caminhos; a certa é "(B) banco de grafos com nós, relacionamentos e propriedades, com consultas orientadas a padrões e caminhos"
+> **Lastro:** PDF p. 2 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q1]]
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q75 (Específicos)
 > **Q75 (Específicos, gab. A · oficial, definitivo)**
 > **Trecho usado:** "Chave/Valor|Chave → Valor|Cache, sessões, alta velocidade|"
 > **Como cobrou:** conceito — a certa diz: "Suporte para recuperação de valores por chave com latência muito baixa, adequado a leituras repetitivas."
 > **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q75]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q29 (gab. E · preliminar)
+> **Trecho usado:** "Chave/Valor … Documentos … Colunas (Column Family) … Grafos"
+> **Como cobrou:** conceito — asserções: I "Os bancos de dados NoSQL são adequados a cenários com altíssimo volume de dados e necessidade de escalabilidade horizontal" PORQUE II "Esses bancos adotam modelos de dados flexíveis, como chave-valor, documento, coluna e grafo, que dispensam a adoção de um esquema relacional prévio e fixo"; a certa é "(E) As asserções I e II são verdadeiras, e a II é uma justificativa correta da I". A nota traz os quatro modelos; "esquema flexível" e "escalabilidade horizontal" do NoSQL não estão nela.
+> **Lastro:** PDF p. 12 · Q29
 
 ### Conceitos e características
 - [ ] status [dom:: 0] [peso:: 2]

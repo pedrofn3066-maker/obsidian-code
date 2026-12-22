@@ -57,13 +57,15 @@ Matéria de **acúmulo lento** — a que mais se beneficia de tempo longo e a qu
 
 # Bloco A: Estatística Descritiva
 
+**A ideia em uma frase:** resumir os dados é escolher uma medida: a <mark style="background:#fff88f">média zera a soma dos desvios e minimiza os quadrados</mark>; a mediana minimiza os módulos.
+
+**1. De onde vem a medida: amostra ou população**
+
 ><font color="#00b050">A questão traz dois conceitos fundamentais referentes à amostras e populações:  </font>
 - **estatística** é <mark style="background:rgba(255,0,0,0.25)">qualquer medida descritiva dos dados coletados de uma</mark> _amostra_. Por exemplo, média amostral, variância amostral e mediana amostral são estatísticas;
 - **parâmetro** é uma medida de uma _população_: média populacional, variância populacional e mediana populacional são exemplos de parâmetros.
 
-**Correto:** Visualiza a relação (por exemplo, correlação linear) entre dois atributos.
-
-![[Pasted image 20260813143948.png|348]]
+**2. Os desvios em torno da média e da mediana**
 
 **Independentemente da assimetria**, a soma dos desvios quadrados é mínima quando feita com relação à **média aritmética da amostra**. Ou seja, o menor valor de ∑ni=1(xi−m)2 ocorre quando m=x¯.
 Assim, independente se moda < mediana < média, a resposta continua sendo a média aritmética.
@@ -71,20 +73,35 @@ Vale notar duas outras importantes relações:
 - a soma dos desvios **absolutos** é minimizada na **<font color="#f79646"><mark style="background:#fdbfff">mediana</mark></font>**: ∑ni=1|xi−md|
 - a soma dos desvios com relação à **<mark style="background:#fff88f">média</mark>** é, por construção, sempre zero: ∑ni=1(xi−x¯)=0.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q63 (gab. E · preliminar)
-> **Trecho usado:** "a soma dos desvios quadrados é mínima quando feita com relação à média aritmética da amostra"
-> **Como cobrou:** conceito — a certa é «(E) a média aritmética da amostra»; a condição moda < mediana < média é isca
-> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q63]]
+***Desvio absoluto médio = basicamente iremos calcular a média e subtrair cada elemento do rol pela média. Como trata do desvio absoluto, iremos considerar os valores em módulo. Basta somá-los e dividir por ‘n’, que é o número de elementos do rol.**
+**Média = (5 + 6 + 6 + 7 + 7 + 8 + 8 + 9 + 9 + 10)/10 = 7,5**
+**DAM = |5-7,5| + |6-7,5|+ |6-7,5|+ |7-7,5|+ |7-7,5|+ |8-7,5|+ |8-7,5|+ |9-7,5| + |9-7,5| + |10-7,5| / 10 = (2,5 + 1,5 + 1,5 + 0,5 + 0,5 + 0,5 + 0,5 + 1,5 + 1,5 + 2,5) / 10 = 13 / 10 = 1,3**
+
+**3. Os gráficos: dispersão e box plot**
+
+**Correto:** Visualiza a relação (por exemplo, correlação linear) entre dois atributos.
+
+![[Pasted image 20260813143948.png|348]]
 
 <center><p align="left"></p>BOX PLOT</center>
 
 ![[Pasted image 20260813151710.png|567]]![[Pasted image 20260813151730.png|605]]
 
-***Desvio absoluto médio = basicamente iremos calcular a média e subtrair cada elemento do rol pela média. Como trata do desvio absoluto, iremos considerar os valores em módulo. Basta somá-los e dividir por ‘n’, que é o número de elementos do rol.**
-**Média = (5 + 6 + 6 + 7 + 7 + 8 + 8 + 9 + 9 + 10)/10 = 7,5**
-**DAM = |5-7,5| + |6-7,5|+ |6-7,5|+ |7-7,5|+ |7-7,5|+ |8-7,5|+ |8-7,5|+ |9-7,5| + |9-7,5| + |10-7,5| / 10 = 0,5 + 1,5 + 1,5 + 0,5 + 0,5 + 0,5 + 0,5 + 1,5 + 2,5 / 10 = 1,3**
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q63 (gab. E · preliminar)
+> **Trecho usado:** "a soma dos desvios quadrados é mínima quando feita com relação à média aritmética da amostra"
+> **Como cobrou:** conceito — a certa é «(E) a média aritmética da amostra»; a condição moda < mediana < média é isca
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q63]]
 
 ## Conceitos iniciais, variáveis e séries
+
+**A ideia em uma frase:** antes de qualquer conta, identifique <mark style="background:#fff88f">de onde vêm os dados</mark> (população ou amostra) e de que tipo é a variável, porque é o tipo que diz se há ordem, distância e zero absoluto.
+
+**1. O vocabulário básico**
+
+> [!tip]- Bizu do Guruja: população, amostra, amostragem e censo
+> - **População:** é tudo. **Amostra:** parte da população. **Amostragem:** análise da amostra para saber o comportamento da população. **Censo:** considera todos os elementos da população.
+> - ⚠️ Amostra não é amostragem. (Ponte: a distinção estatística × parâmetro, no início do Bloco A, é o mesmo par população × amostra.)
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
 
 > [!tip]- Ramos da Estatística, Método Estatístico e Rol (Aula 1)
 > - **Os 3 ramos:** **Descritiva (ou dedutiva)** (coleta, organiza e resume dados); **Probabilística** (modela incerteza); **Inferencial (ou indutiva)** (generaliza conclusões da amostra para a população com margem de erro).
@@ -92,22 +109,13 @@ Vale notar duas outras importantes relações:
 > - **Dados brutos × Rol:** dados brutos são os valores na ordem original de coleta; **rol** é o conjunto após **ordenação** crescente ou decrescente (obrigatório antes de calcular mediana e separatrizes).
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 1 (Apresentação de Dados), p. 242–244.
 
-> [!tip]- Bizu do Guruja: população, amostra, amostragem e censo
-> - **População:** é tudo. **Amostra:** parte da população. **Amostragem:** análise da amostra para saber o comportamento da população. **Censo:** considera todos os elementos da população.
-> - ⚠️ Amostra não é amostragem. (Ponte: a distinção estatística × parâmetro, no início do Bloco A, é o mesmo par população × amostra.)
-> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+**2. As variáveis e as escalas de medida**
 
 > [!tip]- Bizu do Guruja: variáveis estatísticas
 > - **Quantitativa** (tem valor numérico): **discreta** (há saltos entre os valores, em geral inteiros; ex.: idades) ou **contínua** (sem saltos, infinitos valores; ex.: temperaturas).
 > - **Qualitativa** (sem valor numérico): **ordinal** (há ordem ou hierarquia; ex.: patentes militares) ou **nominal** (sem ordem).
 > - O bizu avisa que as bancas gostam de cobrar a diferença entre discreta e contínua.
 > **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
-
-> [!tip]- Bizu do Guruja: séries estatísticas
-> - **Série simples** (só um fator varia): **temporal** (varia o tempo), **geográfica** (varia o local) ou **específica** (varia o fato).
-> - **Série mista:** vários fatores variam ao mesmo tempo.
-> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
-
 
 **Complementos do curso RFB e recalibração FGV — Conceitos Iniciais, Variáveis e Escalas** *(Estratégia RFB · Estatística, PDF 2 — Apresentação de Dados, p. 3–31)*
 
@@ -118,6 +126,13 @@ Vale notar duas outras importantes relações:
   - **Razão** (quantitativa): possui **zero absoluto** (ausência da grandeza; razões fazem sentido — ex.: altura, renda, temperatura em Kelvin) (PC-PI 2026; TJ-MS 2024).
 - **Séries estatísticas — nomenclatura clássica** *(p. 27–31)*: **Histórica/Temporal/Cronológica** (varia o tempo), **Geográfica/Espacial/Territorial** (varia o local), **Específica/Categórica** (varia o fenômeno/espécie) e **Conjugada/Mista** (tabela de dupla entrada com dois ou mais fatores variando).
 
+**3. As séries**
+
+> [!tip]- Bizu do Guruja: séries estatísticas
+> - **Série simples** (só um fator varia): **temporal** (varia o tempo), **geográfica** (varia o local) ou **específica** (varia o fato).
+> - **Série mista:** vários fatores variam ao mesmo tempo.
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
 > [!question]- Cobrado em prova (FGV, 6 questões do PDF Est. 02 — Conceitos Iniciais e Variáveis)
 > - **Conceitos Iniciais (1):** TJ-AP 2024 (população, amostra e parâmetro no tempo de espera em fila, gab. C, p. 11).
 > - **Variáveis e Escalas (5):** PC-PI 2026 (temperatura em °C — quantitativa contínua/intervalar, gab. B, p. 22) · TJ-MS 2024 (relações entre variáveis quantitativas e qualitativas, gab. A, p. 23) · TJ-MS 2024 (identificação de variável qualitativa, gab. B, p. 24) · TJ-MS 2024 (classificação de altura — quantitativa contínua, gab. B, p. 25) · COMPESA 2018 (pesquisa de satisfação — qualitativa ordinal, gab. B, p. 25).
@@ -127,37 +142,16 @@ Vale notar duas outras importantes relações:
 
 ## Distribuição de frequências
 
+**A ideia em uma frase:** a distribuição de frequências conta quantos dados caem em cada valor ou classe; no histograma, <mark style="background:#fff88f">quem guarda essa contagem é a área</mark>, não a altura.
+
+**1. Os tipos de frequência e os elementos da tabela**
+
 > [!tip]- Bizu do Guruja: tipos de frequência
 > - **Absoluta:** contagem de quantas vezes a variável assume o valor.
 > - **Relativa:** proporção (percentual): frequência absoluta ÷ tamanho total do conjunto.
 > - **Acumulada:** proporção de vezes que a variável assume valor **igual ou menor** que o de referência; soma-se em ordem crescente ou decrescente.
 > - **Densidade de frequência:** compara classes de amplitudes diferentes: `DF = FRc / Hc` (FRc = frequência da classe; Hc = amplitude da classe).
 > **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
-
-> [!tip]- Bizu do Guruja: ramos e folhas e intervalo `⊢`
-> - **Diagrama de ramos e folhas:** o número da esquerda é a dezena (o "ramo") e os da direita são as unidades (as "folhas").
->
-> | Representação | Números |
-> | --- | --- |
-> | 1 \| 0 1 2 | 10, 11, 12 |
-> | 1 \| 5 6 7 | 15, 16, 17 |
-> | 2 \| 0 1 2 | 20, 21, 22 |
-> | 2 \| 5 6 7 | 25, 26, 27 |
-> | 3 \| 0 1 2 | 30, 31, 32 |
-> | 3 \| 5 6 7 | 35, 36, 37 |
->
-> - **Intervalo de classe com `⊢`:** fechado à esquerda e aberto à direita (inclui o limite inferior e exclui o superior). Ex.: 154 ≤ x < 158 inclui o 154 e deixa o 158 de fora. O bizu diz que a distribuição de frequências "precisa estar no sangue".
-> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
-
-> [!tip]- Bizu do Guruja: gráfico de barras × histograma (já cobrado)
-> - **Barras:** dados discretos ou categóricos; cada barra é uma categoria e a altura é a frequência. Serve para comparar quantidades entre categorias.
-> - **Histograma:** dados contínuos; as barras são intervalos (classes) e a altura é a frequência naquele intervalo. Serve para ver a forma da distribuição e os picos.
-> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q22 (gab. D · preliminar)
-> **Trecho usado:** "Bizu do Guruja: gráfico de barras × histograma (já cobrado)"
-> **Como cobrou:** cálculo — histograma de densidades 0,01/0,03/0,04/0,015/0,005 em classes de 10 kg; a certa é "(D) 22,5 kg"
-> **Lastro:** PDF p. 7 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q22]]
 
 > [!tip]- Elementos da Distribuição de Frequências e Gráficos Complementares (Aula 1)
 > | Elemento | Fórmula / Regra |
@@ -176,6 +170,29 @@ Vale notar duas outras importantes relações:
 > > [!example]- 📊 Gráfico: ogiva × polígono de frequências (exemplo ilustrativo, sem lastro)
 > > ![[Grafico - ogiva x poligono.excalidraw]]
 
+> [!tip]- Bizu do Guruja: ramos e folhas e intervalo `⊢`
+> - **Diagrama de ramos e folhas:** o número da esquerda é a dezena (o "ramo") e os da direita são as unidades (as "folhas").
+>
+> | Representação | Números |
+> | --- | --- |
+> | 1 \| 0 1 2 | 10, 11, 12 |
+> | 1 \| 5 6 7 | 15, 16, 17 |
+> | 2 \| 0 1 2 | 20, 21, 22 |
+> | 2 \| 5 6 7 | 25, 26, 27 |
+> | 3 \| 0 1 2 | 30, 31, 32 |
+> | 3 \| 5 6 7 | 35, 36, 37 |
+>
+> - **Intervalo de classe com `⊢`:** fechado à esquerda e aberto à direita (inclui o limite inferior e exclui o superior). Ex.: 154 ≤ x < 158 inclui o 154 e deixa o 158 de fora. O bizu diz que a distribuição de frequências "precisa estar no sangue".
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+**2. Os gráficos**
+
+> [!tip]- Bizu do Guruja: gráfico de barras × histograma (já cobrado)
+> - **Barras:** dados discretos ou categóricos; cada barra é uma categoria e a altura é a frequência. Serve para comparar quantidades entre categorias.
+> - **Histograma:** dados contínuos; as barras são intervalos (classes) e a altura é a frequência naquele intervalo. Serve para ver a forma da distribuição e os picos.
+> **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
+
+⚠️ Dizer que a altura do histograma é a frequência só serve para classes de **mesma amplitude**; com amplitudes diferentes, a altura é a **densidade**, como explicado a seguir.
 
 **Complementos do curso RFB e recalibração FGV — Distribuição de Frequências e Gráficos** *(Estratégia RFB · Estatística, PDF 2 — Apresentação de Dados, p. 32–120)*
 
@@ -194,18 +211,6 @@ Vale notar duas outras importantes relações:
 >
 > **O erro clássico:** ler a altura da barra como frequência quando as classes têm larguras diferentes, ou usar o ponto médio na ogiva (ponto médio é no **polígono de frequências**).
 
-> [!info]- Ponte
-> Liga-se a [[P2 - Estatística Aplicada#Estatística descritiva aplicada a dados fiscais]], [[#Médias]] (média para dados agrupados via ponto médio $PM_i$) e [[#Mediana e Separatrizes]] (interpolação linear na classe mediana e *box plot*).
-
-> [!question]- Cobrado em prova (FGV, 8 questões do PDF Est. 02 — Frequências, Histograma e Gráficos)
-> - **Distribuição de Frequências (3):** PC-PI 2026 (tabela de frequências / proficiência em inglês, gab. B, p. 56) · TRT-13 PB 2022 (distribuição do módulo da diferença de dois dados, gab. B, p. 58) · **ALBA 2014** (saldos de 200 contas-correntes em classes, gab. D, p. 59).
-> - **Histograma (1):** **TCU 2021** (histograma de faixas de preço de refeições, gab. D, p. 76).
-> - **Outros Gráficos e Representações (4):** IBGE 2017 (crítica de dados / representação gráfica, gab. E, p. 110) · **CGE-MA 2013** (auditoria de ligações — tabela/gráfico de frequências, gab. D, p. 113) · CODEBA 2010 (gráfico de setores/pizza com 20 mulheres, gab. C, p. 115) · Senado 2008 (representação gráfica incompatível com variável contínua, gab. C, p. 119).
-
-> [!question]- Cobrado nos cadernos do cofre (FCC 2): 2 questão(ões)
-> - #2872860 · FCC MPE AM 2024 · gab. a conferir (TEC sem gabarito confiável)
-> - #3407064 · FCC SEAD PI 2024 · gab. a conferir (TEC sem gabarito confiável)
-
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q33 (gab. E · oficial, definitivo)
 > **Trecho usado:** "Histograma com classes de amplitudes diferentes *(p. 65–76)*: a área do retângulo representa a frequência (absoluta ou relativa) e a altura representa a densidade de…"
 > **Como cobrou:** Tabela de distribuição de frequências — frequência relativa acumulada — Calcular apenas a frequência relativa da classe 31–40 ($4/30 = 13,33\%$, alternativa A) em vez da acumulada; a certa é "(E) 90,00%."
@@ -216,23 +221,41 @@ Vale notar duas outras importantes relações:
 > **Como cobrou:** Histograma e simetria unimodal — Trocar dados quantitativos contínuos (histograma) por dados qualitativos (gráfico de barras); a certa é "(D) F – V – V."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q35]]
 
+> [!question]- Cobrado em prova (FGV, 8 questões do PDF Est. 02 — Frequências, Histograma e Gráficos)
+> - **Distribuição de Frequências (3):** PC-PI 2026 (tabela de frequências / proficiência em inglês, gab. B, p. 56) · TRT-13 PB 2022 (distribuição do módulo da diferença de dois dados, gab. B, p. 58) · **ALBA 2014** (saldos de 200 contas-correntes em classes, gab. D, p. 59).
+> - **Histograma (1):** **TCU 2021** (histograma de faixas de preço de refeições, gab. D, p. 76).
+> - **Outros Gráficos e Representações (4):** IBGE 2017 (crítica de dados / representação gráfica, gab. E, p. 110) · **CGE-MA 2013** (auditoria de ligações — tabela/gráfico de frequências, gab. D, p. 113) · CODEBA 2010 (gráfico de setores/pizza com 20 mulheres, gab. C, p. 115) · Senado 2008 (representação gráfica incompatível com variável contínua, gab. C, p. 119).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q22 (gab. D · preliminar)
+> **Trecho usado:** "Bizu do Guruja: gráfico de barras × histograma (já cobrado)"
+> **Como cobrou:** cálculo — histograma de densidades 0,01/0,03/0,04/0,015/0,005 em classes de 10 kg; a certa é "(D) 22,5 kg"
+> **Lastro:** PDF p. 7 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q22]]
+
+> [!question]- Cobrado nos cadernos do cofre (FCC 2): 2 questão(ões)
+> - #2872860 · FCC MPE AM 2024 · gab. a conferir (TEC sem gabarito confiável)
+> - #3407064 · FCC SEAD PI 2024 · gab. a conferir (TEC sem gabarito confiável)
+
+> [!info]- Ponte
+> Liga-se a [[P2 - Estatística Aplicada#Estatística descritiva aplicada a dados fiscais]], [[#Médias]] (média para dados agrupados via ponto médio $PM_i$) e [[#Mediana e Separatrizes]] (interpolação linear na classe mediana e *box plot*).
+
 ## Medidas de Posição
+
+**A ideia em uma frase:** medida de posição mostra <mark style="background:#fff88f">onde os dados estão</mark>: ou aponta o centro (média, mediana, moda), ou corta a série em partes com a mesma quantidade de elementos (separatrizes).
 
 > [!tip]- Bizu do Guruja: tendência central × separatrizes
 > - **Tendência central:** buscam o centro ou valor típico: médias, mediana e moda.
 > - **Separatrizes:** separam a série em partes com a mesma quantidade de elementos: mediana, quartis, decis e percentis.
 > **Lastro:** bizu Guruja, atividade ESTAT.3749.107576 (Bloco A: Estatística Descritiva) · `inbox/guruja-meta-20261020-1648.md`
 
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q21 (gab. A · preliminar)
-> **Trecho usado:** "Tendência central: buscam o centro ou valor típico: médias, mediana e moda."
-> **Como cobrou:** cálculo — oito tempos; a certa é "(A) [12,0; 13,5]" (moda 12, mediana 12,5, média 13,5); a (E) [12,0; 13,0] deixa a média de fora
-> **Lastro:** PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q21]]
-
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q23 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** cálculo — Média, moda e mediana; a certa é "(C) 95."
 > **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q23]]
 
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q21 (gab. A · preliminar)
+> **Trecho usado:** "Tendência central: buscam o centro ou valor típico: médias, mediana e moda."
+> **Como cobrou:** cálculo — oito tempos; a certa é "(A) [12,0; 13,5]" (moda 12, mediana 12,5, média 13,5); a (E) [12,0; 13,0] deixa a média de fora
+> **Lastro:** PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q21]]
 
 > [!question]- Cobrado nos cadernos do cofre (FCC 10): 10 questão(ões)
 > - #3863449 · FCC MT 2026 · gab. a conferir (TEC sem gabarito confiável)
@@ -245,7 +268,21 @@ Vale notar duas outras importantes relações:
 > - #3170284 · FCC TRT 7ª Região 2024 · gab. a conferir (TEC sem gabarito confiável)
 > - #3932188 · FCC ALMS 2026 · gab. a conferir (TEC sem gabarito confiável)
 > - #3932192 · FCC ALMS 2026 · gab. a conferir (TEC sem gabarito confiável)
+
 ### Médias
+
+**A ideia em uma frase:** a média é a soma dividida pela quantidade; por isso, para juntar grupos ou trocar elementos, <mark style="background:#fff88f">volte primeiro à soma total</mark>.
+
+**Qual média usar** *(leitura didática)*:
+
+| O enunciado traz | Média |
+| --- | --- |
+| valores soltos, ou velocidades em **tempos iguais** | aritmética simples |
+| pesos, frequências ou grupos de tamanhos diferentes | ponderada |
+| taxas acumuladas e fatores multiplicativos | geométrica |
+| velocidades em **distâncias iguais** | harmônica |
+
+**1. Média aritmética**
 
 > [!tip]- Média Aritmética Simples: definição e propriedades operatórias
 > - **Definição:** Quociente entre a soma de todas as observações e o número total de observações:
@@ -280,19 +317,6 @@ Vale notar duas outras importantes relações:
 >   Como $f''(a) = 2n > 0$, trata-se de um ponto de mínimo global estrito.
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 12–16 e 34–36.
 
-> [!tip]- Lupa didática: soma quadrática vs. soma absoluta
-> - **Ideia central:** A média aritmética minimiza a soma dos desvios quadráticos ($\sum (x_i - a)^2$), enquanto a **mediana** minimiza a soma dos desvios absolutos ($\sum |x_i - a|$).
-> - **Pegadinha clássica de prova:**
->   - "A soma dos desvios absolutos é mínima na média": **ERRADO** (é mínima na mediana).
->   - "A soma dos desvios em relação à média é mínima": **ERRADO** (não é mínima, é **zero**; o que é mínima é a soma dos *quadrados* dos desvios!).
-> - **Passo a passo com somatórios:**
->   Ao aplicar $\sum (x_i + k)$, não esqueça que a constante é somada $n$ vezes: $\sum_{i=1}^n (x_i + k) = (\sum x_i) + n \cdot k$.
-> **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 30–37.
-
-> [!info]- Ponte do cofre: Mediana e Separatrizes
-> - A minimização dos desvios quadráticos pela média aritmética fundamenta o conceito de Variância e Desvio-Padrão em [[MATERIAS/P1 - Estatística#Medidas de Variabilidade ou Dispersão]].
-> - A minimização dos desvios absolutos pela mediana é detalhada em [[MATERIAS/P1 - Estatística#Mediana e Separatrizes]].
-
 > [!tip]- Média Ponderada e Agrupamento por Frequência
 > - **Média Ponderada:** cada elemento $x_i$ possui um peso $w_i$:
 >   $$\bar{x}_p = \frac{\sum_{i=1}^k x_i \cdot w_i}{\sum_{i=1}^k w_i} = \frac{x_1 w_1 + x_2 w_2 + \dots + x_k w_k}{w_1 + w_2 + \dots + w_k}$$
@@ -312,6 +336,8 @@ Vale notar duas outras importantes relações:
 >   $$\bar{x} \approx \frac{\sum_{i=1}^k PM_i \cdot f_i}{\sum_{i=1}^k f_i} = \frac{\sum_{i=1}^k PM_i \cdot f_i}{n}$$
 > - **Viés de Agrupamento:** o cálculo assume que os valores se distribuem de maneira simétrica ou uniforme ao redor do ponto médio de cada intervalo. Por ser uma simplificação, a média calculada por classes é uma aproximação e pode divergir ligeiramente da média real dos dados brutos.
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 270–276.
+
+**2. Média geométrica, média harmônica e a relação entre as três**
 
 > [!tip]- Média Geométrica ($G$)
 > - **Definição:** Raiz enésima do produto de $n$ termos estritamente positivos ($x_i > 0$):
@@ -352,6 +378,16 @@ Vale notar duas outras importantes relações:
 >   *A média geométrica entre dois números é a média geométrica entre a média aritmética e a média harmônica desses mesmos números.*
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 370–381.
 
+**3. Pegadinhas e atalhos**
+
+> [!tip]- Lupa didática: soma quadrática vs. soma absoluta
+> - **Ideia central:** A média aritmética minimiza a soma dos desvios quadráticos ($\sum (x_i - a)^2$), enquanto a **mediana** minimiza a soma dos desvios absolutos ($\sum |x_i - a|$).
+> - **Pegadinha clássica de prova:**
+>   - "A soma dos desvios absolutos é mínima na média": **ERRADO** (é mínima na mediana).
+>   - "A soma dos desvios em relação à média é mínima": **ERRADO** (não é mínima, é **zero**; o que é mínima é a soma dos *quadrados* dos desvios!).
+> - **Passo a passo com somatórios:**
+>   Ao aplicar $\sum (x_i + k)$, não esqueça que a constante é somada $n$ vezes: $\sum_{i=1}^n (x_i + k) = (\sum x_i) + n \cdot k$.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 2 (Médias), p. 30–37.
 
 **Complementos do curso RFB e recalibração FGV — Médias** *(Estratégia RFB · Estatística, PDF 3 — Médias, p. 3–125)*
 
@@ -366,6 +402,11 @@ Vale notar duas outras importantes relações:
 > 3. **Desigualdade das médias ($x_i > 0$):** $\bar{x} \ge G \ge H$ (igualdade só se todos os valores forem iguais).
 >
 > **O erro clássico:** tirar média aritmética simples das médias de dois subgrupos de tamanhos diferentes ($n_1 \ne n_2$), ou usar média aritmética em vez de geométrica para taxas percentuais acumuladas.
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q32 (gab. C · oficial)
+> **Trecho usado:** "Quociente entre a soma… / Dados não agrupados (sempre ordenar em rol primeiro!)"
+> **Como cobrou:** cálculo — média (2,5) − mediana ordenada (2,3) = 0,2 (armadilha D = 0,3 pega o 6º termo sem ordenar o rol)
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q32]]
 
 > [!question]- Cobrado em prova (FGV, 35 questões únicas do PDF Est. 03 — Médias)
 > - **Média Aritmética Simples (23):** AMAZUL 2026 (gab. C, p. 34) · **TCE-GO 2024** (gab. C, p. 34) · Câmara 2023 (gab. B, p. 35) · FUNSAÚDE-CE 2021 (gab. A, p. 36) · Pref. Paulínia 2021 (gab. E, p. 38) · IMBEL 2021 (gab. E, p. 39) · Pref. Angra dos Reis 2019 (gab. B, p. 40) · Pref. Salvador 2019 (gab. B, p. 40) · ALE-RO 2018 (gab. C, p. 41) · BANESTES 2018 (gab. A, p. 42) · COMPESA 2018 (gab. A, p. 44) · Pref. Niterói 2018 (gab. D, p. 45) · Pref. Boa Vista 2018 (gab. D, p. 46) · Pref. Salvador 2017 (gab. C, p. 46) · COMPESA 2016 (gab. D, p. 47) · Pref. Paulínia 2016 (gab. E, p. 48) · Pref. Paulínia 2016 (gab. B, p. 49) · SSP-AM 2015 (gab. A, p. 51) · SSP-AM 2015 (gab. D, p. 52) · **TCE-SE 2015** (gab. E, p. 53) · TJ-RO 2015 (gab. C, p. 54) · Pref. Osasco 2014 (gab. B, p. 55) · ALE-MA 2013 (gab. E, p. 56).
@@ -384,12 +425,15 @@ Vale notar duas outras importantes relações:
 > - #3218866 · FCC SEAD PI 2024 · gab. a conferir (TEC sem gabarito confiável)
 > - #3169683 · FCC TRT 7ª Região 2024 · gab. a conferir (TEC sem gabarito confiável)
 
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q32 (gab. C · oficial)
-> **Trecho usado:** "Quociente entre a soma… / Dados não agrupados (sempre ordenar em rol primeiro!)"
-> **Como cobrou:** cálculo — média (2,5) − mediana ordenada (2,3) = 0,2 (armadilha D = 0,3 pega o 6º termo sem ordenar o rol)
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q32]]
+> [!info]- Ponte do cofre: Mediana e Separatrizes
+> - A minimização dos desvios quadráticos pela média aritmética fundamenta o conceito de Variância e Desvio-Padrão em [[MATERIAS/P1 - Estatística#Medidas de Variabilidade ou Dispersão]].
+> - A minimização dos desvios absolutos pela mediana é detalhada em [[MATERIAS/P1 - Estatística#Mediana e Separatrizes]].
 
 ### Moda
+
+**A ideia em uma frase:** a moda é o <mark style="background:#fff88f">valor que mais aparece</mark>, e não a quantidade de vezes que ele aparece.
+
+**1. O conceito e as propriedades**
 
 > [!tip]- Moda: definição, classificação e dados sem intervalo de classe
 > - **Definição:** É o valor (ou valores) que ocorre com **maior frequência** no conjunto de observações.
@@ -401,6 +445,16 @@ Vale notar duas outras importantes relações:
 >   - **Bimodal / Multimodal (Plurimodal):** dois ou mais valores empatam com a maior frequência.
 > - **Dados agrupados sem intervalos de classe (discretos):** basta identificar o valor $x_i$ associado à maior frequência absoluta ($f_i$) na tabela ou à barra mais alta no gráfico de barras.
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 4 (Moda), p. 4–9 e 103–107 · bizu Guruja `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Propriedades da Moda (Robustez e Transformações Lineares)
+> - **Robustez a valores extremos (*outliers*):** a moda **não** é influenciada por valores discrepantes. Ex.: $\{1, 2, 3, 3, 3, 4\}$ e $\{1, 2, 3, 3, 3, 987.631\}$ possuem exatamente a mesma moda ($M_o = 3$).
+> - **Transformação linear ($y_i = a \cdot x_i + b$):**
+>   - **Soma/subtração de constante ($b$):** soma ou subtrai $b$ da moda.
+>   - **Multiplicação/divisão por constante ($a$):** multiplica ou divide a moda por $a$.
+>   - Em resumo: $M_{o(y)} = a \cdot M_{o(x)} + b$.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 4 (Moda), p. 256–257 · bizu Guruja `inbox/guruja-meta-20261020-1648.md`
+
+**2. O cálculo com dados em classes**
 
 > [!tip]- Moda para Dados Agrupados em Classes (Bruta, Pearson, Czuber e King)
 > Quando os dados estão agrupados em intervalos de classe $[l_i, L_i)$ de **mesma amplitude**, a **classe modal** é a de maior frequência absoluta ($f_{Mo}$). Métodos de cálculo:
@@ -438,19 +492,6 @@ Vale notar duas outras importantes relações:
 > - **Armadilha mortal (amplitudes diferentes):** Se a tabela tiver uma classe com largura $20$ e frequência $80$ ($d = 4$) e outra classe com largura $5$ e frequência $75$ ($d = 15$), a classe modal **não** é a de frequência $80$, mas sim a de maior **densidade** ($d = 15$). Só após achar a classe modal pela densidade aplica-se Czuber ou King com as densidades $d_i$.
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 4 (Moda), p. 208–211.
 
-> [!tip]- Propriedades da Moda (Robustez e Transformações Lineares)
-> - **Robustez a valores extremos (*outliers*):** a moda **não** é influenciada por valores discrepantes. Ex.: $\{1, 2, 3, 3, 3, 4\}$ e $\{1, 2, 3, 3, 3, 987.631\}$ possuem exatamente a mesma moda ($M_o = 3$).
-> - **Transformação linear ($y_i = a \cdot x_i + b$):**
->   - **Soma/subtração de constante ($b$):** soma ou subtrai $b$ da moda.
->   - **Multiplicação/divisão por constante ($a$):** multiplica ou divide a moda por $a$.
->   - Em resumo: $M_{o(y)} = a \cdot M_{o(x)} + b$.
-> **Lastro:** Estratégia Concursos LDI Estatística, Aula 4 (Moda), p. 256–257 · bizu Guruja `inbox/guruja-meta-20261020-1648.md`
-
-> [!info]- Ponte do cofre: Histograma, Densidade e Assimetria
-> - A regra de **densidade de frequência** ($d_i = f_i / h_i$) para classes de largura desigual é a mesma que rege a altura dos retângulos no **Histograma** em [[MATERIAS/P1 - Estatística#Apresentação de Dados]].
-> - A relação empírica de Pearson ($M_o = 3 M_d - 2 \bar{x}$) é a base para classificar a **Assimetria** de uma distribuição (positiva: $\bar{x} > M_d > M_o$; negativa: $\bar{x} < M_d < M_o$) em [[MATERIAS/P1 - Estatística#Assimetria e Curtose]].
-
-
 **Complementos do curso RFB e recalibração FGV — Moda** *(Estratégia RFB · Estatística, PDF 5 — Moda, p. 3–61)*
 
 - **Padrão FGV em Moda** *(p. 8–55)*: cobrança direta em conjuntos discretos combinada com média/mediana (**SEFAZ-MG 2023**, **SEFAZ-AM 2022 Q23** — [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q23]]) e aplicação de **Czuber/King** em tabelas com classes (AMAZUL 2026; IBGE 2017; MP-BA 2017; DPE-RJ 2014).
@@ -464,12 +505,15 @@ Vale notar duas outras importantes relações:
 > - #878019 · FCC SEFAZ BA 2019 · gab. a conferir (TEC sem gabarito confiável)
 > - #1600504100 · FGV DPE RJ 2014 · gab. D
 
+> [!info]- Ponte do cofre: Histograma, Densidade e Assimetria
+> - A regra de **densidade de frequência** ($d_i = f_i / h_i$) para classes de largura desigual é a mesma que rege a altura dos retângulos no **Histograma** em [[MATERIAS/P1 - Estatística#Apresentação de Dados]].
+> - A relação empírica de Pearson ($M_o = 3 M_d - 2 \bar{x}$) é a base para classificar a **Assimetria** de uma distribuição (positiva: $\bar{x} > M_d > M_o$; negativa: $\bar{x} < M_d < M_o$) em [[MATERIAS/P1 - Estatística#Assimetria e Curtose]].
+
 ### Mediana e Separatrizes
 
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q9 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Mediana de lista com quadrados; a certa é "(D) 91,5."
-> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q9]]
+**A ideia em uma frase:** separatrizes cortam a série <mark style="background:#fff88f">já ordenada</mark> em partes iguais: a mediana em 2, os quartis em 4, os decis em 10 e os percentis em 100.
+
+**1. As medidas e o cálculo**
 
 > [!tip]- Mediana ($M_d$): cálculo nos 3 tipos de dados e propriedades
 > É simultaneamente medida de posição, tendência central e separatriz (divide o **rol** ordenado em 50% / 50%).
@@ -495,6 +539,8 @@ Vale notar duas outras importantes relações:
 >   $$\text{Posição} = \frac{k \cdot \sum f_i}{M} \implies \text{Separatriz}_k = l_{\text{inf}} + \left(\frac{\frac{k \cdot \sum f_i}{M} - f_{\text{ac,ant}}}{f_k}\right) \cdot h$$
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 3 (Medidas Separatrizes), p. 347–351.
 
+**2. O box plot e os outliers**
+
 > [!tip]- Box Plot (Diagrama de Caixa) e Detecção de Outliers
 > Resume **5 medidas descritivas**: $\min$, $Q_1$, $M_d$ ($Q_2$), $Q_3$ e $\max$. A caixa concentra os **50% centrais** dos dados; cada bigode (*whisker*) representa ~25%.
 > - **Distância Interquartílica ($DIQ$ / Amplitude Interquartílica):**
@@ -509,7 +555,6 @@ Vale notar duas outras importantes relações:
 > 1. **Esquecer de ordenar o rol:** calcular mediana ou quartis diretamente na ordem em que os números vêm no enunciado invalida o resultado.
 > 2. **$DIQ \times D_q$:** a cerca de *outliers* usa $1{,}5 \times \mathbf{DIQ}$ ($Q_3 - Q_1$), e **não** $D_q$ ($rac{Q_3 - Q_1}{2}$)!
 
-
 **Complementos do curso RFB e recalibração FGV — Mediana, Separatrizes e Box Plot** *(Estratégia RFB · Estatística, PDF 4 — Medidas Separatrizes ou Quantis, p. 3–140)*
 
 - **Padrão FGV em Separatrizes e Box Plot** *(p. 45–138)*: a FGV testa com alta recorrência (i) **mediana em listas ordenadas e com frequências acumuladas** (SEFAZ-MG 2023 Q9 — [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q9]]; TCE-TO 2022; CGE-MA 2013), (ii) **interpolação linear de mediana/quartis em classes** (IBGE 2016; DPE-RJ 2014) e (iii) **leitura de Box Plot e detecção de *outliers*** via cercas $Q_1 - 1{,}5\cdot DIQ$ e $Q_3 + 1{,}5\cdot DIQ$ (**CGE-SP 2025**, **CVM 2024**, Câmara 2023, TRT-13 PB 2022).
@@ -523,15 +568,10 @@ Vale notar duas outras importantes relações:
 >
 > **O erro clássico:** achar que a linha no meio da caixa é a **média** (é a **mediana**), ou multiplicar $1{,}5$ pelo desvio quartílico ($DIQ/2$) em vez do $DIQ$ inteiro.
 
-> [!question]- Cobrado em prova (FGV, 30 questões únicas do PDF Est. 04 — Mediana, Separatrizes e Box Plot)
-> - **Mediana (22):** AMAZUL 2026 (gab. D, p. 45) · Tribunal de Contas do Estado do Pará 2024 (gab. C, p. 46) · TJ-AP 2024 (gab. D, p. 48) · Receita Federal do Brasil 2023 (gab. C, p. 48) · **SEFAZ-MG 2023** (gab. D, p. 49) · Tribunal de Contas do Estado do Espírito Santo 2022 (gab. B, p. 51) · CBM-AM 2021 (gab. B, p. 53) · Secretaria de Estado da Fazenda do Espírito Santo 2021 (gab. C, p. 53) · **TCE-TO 2022** (gab. B, p. 54) · TRT-16 MA 2022 (gab. ver PDF, p. 54) · TRT-13 PB 2022 (gab. B, p. 60) · TRT-13 PB 2022 (gab. B, p. 61) · IMBEL 2021 (gab. B, p. 62) · FUNSAÚDE-CE 2021 (gab. C, p. 63) · FUNSAÚDE-CE 2021 (gab. E, p. 64) · ALE-RO 2018 (gab. E, p. 65) · ALE-RO 2018 (gab. A, p. 66) · CODEBA 2015 (gab. B, p. 68) · IBGE 2016 (gab. E, p. 68) · **ALBA 2014** (gab. B, p. 69) · **CGE-MA 2013** (gab. B, p. 70) · Pref. Recife 2014 (gab. B, p. 71).
-> - **Quartis, Decis e Percentis (3):** DPE-RJ 2014 (gab. A, p. 105) · TJ-AL 2017 (gab. D, p. 107) · IBGE 2016 (gab. B, p. 109).
-> - **Box Plot e Outliers (5):** MP-BA 2017 (gab. E, p. 121) · **CGE-SP 2025** (gab. E, p. 131) · **CVM 2024** (gab. ver PDF, p. 132) · Câmara 2023 (gab. A, p. 137) · TRT-13 PB 2022 (gab. D, p. 138).
-
-> [!question]- Cobrado nos cadernos do cofre (FCC 3): 3 questão(ões)
-> - #3930592 · FCC ALMS 2026 · gab. a conferir (TEC sem gabarito confiável)
-> - #3681771 · FCC TRT 2ª Região 2025 · gab. a conferir (TEC sem gabarito confiável)
-> - #3113178 · FCC Pref J Guararapes 2024 · gab. a conferir (TEC sem gabarito confiável)
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q9 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Mediana de lista com quadrados; a certa é "(D) 91,5."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q9]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q32 (gab. C · oficial)
 > **Trecho usado:** "Quociente entre a soma… / Dados não agrupados (sempre ordenar em rol primeiro!)"
@@ -543,15 +583,20 @@ Vale notar duas outras importantes relações:
 > **A armadilha:** Pegar o 6º elemento na ordem em que veio no enunciado (2,8 → diferença 0,3, alternativa D) sem ordenar o rol (2,3 → diferença 0,2).
 > **Como resolver:** Sempre ordene os dados em rol crescente antes de localizar o termo central `(n+1)/2`.
 
+> [!question]- Cobrado em prova (FGV, 30 questões únicas do PDF Est. 04 — Mediana, Separatrizes e Box Plot)
+> - **Mediana (22):** AMAZUL 2026 (gab. D, p. 45) · Tribunal de Contas do Estado do Pará 2024 (gab. C, p. 46) · TJ-AP 2024 (gab. D, p. 48) · Receita Federal do Brasil 2023 (gab. C, p. 48) · **SEFAZ-MG 2023** (gab. D, p. 49) · Tribunal de Contas do Estado do Espírito Santo 2022 (gab. B, p. 51) · CBM-AM 2021 (gab. B, p. 53) · Secretaria de Estado da Fazenda do Espírito Santo 2021 (gab. C, p. 53) · **TCE-TO 2022** (gab. B, p. 54) · TRT-16 MA 2022 (gab. ver PDF, p. 54) · TRT-13 PB 2022 (gab. B, p. 60) · TRT-13 PB 2022 (gab. B, p. 61) · IMBEL 2021 (gab. B, p. 62) · FUNSAÚDE-CE 2021 (gab. C, p. 63) · FUNSAÚDE-CE 2021 (gab. E, p. 64) · ALE-RO 2018 (gab. E, p. 65) · ALE-RO 2018 (gab. A, p. 66) · CODEBA 2015 (gab. B, p. 68) · IBGE 2016 (gab. E, p. 68) · **ALBA 2014** (gab. B, p. 69) · **CGE-MA 2013** (gab. B, p. 70) · Pref. Recife 2014 (gab. B, p. 71).
+> - **Quartis, Decis e Percentis (3):** DPE-RJ 2014 (gab. A, p. 105) · TJ-AL 2017 (gab. D, p. 107) · IBGE 2016 (gab. B, p. 109).
+> - **Box Plot e Outliers (5):** MP-BA 2017 (gab. E, p. 121) · **CGE-SP 2025** (gab. E, p. 131) · **CVM 2024** (gab. ver PDF, p. 132) · Câmara 2023 (gab. A, p. 137) · TRT-13 PB 2022 (gab. D, p. 138).
+
+> [!question]- Cobrado nos cadernos do cofre (FCC 3): 3 questão(ões)
+> - #3930592 · FCC ALMS 2026 · gab. a conferir (TEC sem gabarito confiável)
+> - #3681771 · FCC TRT 2ª Região 2025 · gab. a conferir (TEC sem gabarito confiável)
+> - #3113178 · FCC Pref J Guararapes 2024 · gab. a conferir (TEC sem gabarito confiável)
+
 ## Medidas de Dispersão
 - [x] status [dom:: 1] [peso:: 0] [prova:: 3] ✅ 2026-09-26
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q27 (gab. C · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Desvio padrão: comparação sem conta; a certa é "(C) 3."
-> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q27]]
-
-*Fonte: Estratégia Concursos, "Resumo das Medidas de Dispersão" (ISS-BH) + LDI Estatística, Aula 5 (Medidas de Variabilidade ou Dispersão).*
+**A ideia em uma frase:** a dispersão mede <mark style="background:#fff88f">o quanto os dados se afastam do centro</mark>: somar uma constante não muda as medidas absolutas, multiplicar muda.
 
 As medidas de dispersão indicam **o quanto os dados se afastam** de uma medida de tendência central (geralmente a média). Dividem-se em duas famílias, e a diferença entre elas é justamente o que a banca testa com "somar/multiplicar uma constante":
 
@@ -559,6 +604,8 @@ As medidas de dispersão indicam **o quanto os dados se afastam** de uma medida 
 | --- | --- | --- | --- |
 | **Absoluta** | amplitude total, amplitude interquartílica, desvio médio, variância, desvio padrão | <mark style="background:#fff88f">não altera</mark> | altera (variância por k²; demais por \|k\|) |
 | **Relativa** | coeficiente de variação, variância relativa | altera | <mark style="background:#fff88f">não altera</mark> |
+
+**1. As amplitudes e o desvio médio**
 
 **Amplitude total:** $A_T = X_{\text{máx}} - X_{\text{mín}}$. Só usa os dois extremos — não olha o meio da distribuição, por isso é a mais sensível a *outlier*, tende a crescer com o tamanho da amostra e é a menos informativa das medidas de dispersão.
 
@@ -580,6 +627,8 @@ As medidas de dispersão indicam **o quanto os dados se afastam** de uma medida 
 > - Mais informativo que as amplitudes (usa todos os dados), mas o uso do módulo dificulta a manipulação algébrica, razão pela qual a variância (que eleva ao quadrado) é preferida na inferência.
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 5 (Medidas de Dispersão), p. 63–68 e 89–90.
 
+**2. Variância e desvio padrão**
+
 **Variância — populacional × amostral.** A variância mede a dispersão ao quadrado em torno da média; a pegadinha de prova é sempre o **denominador**:
 
 | | Fórmula | Denominador |
@@ -599,14 +648,13 @@ As medidas de dispersão indicam **o quanto os dados se afastam** de uma medida 
 
 **Desvio padrão** é a raiz quadrada da variância — devolve a dispersão à **mesma unidade dos dados** (a variância fica em unidade²): $\sigma = \sqrt{\sigma^2}$ (populacional), $s = \sqrt{s^2}$ (amostral). Sempre $\ge 0$; quanto mais perto de $0$, mais os dados se concentram na média (é $0$ se e somente se todos os elementos forem iguais).
 
+**3. Coeficiente de variação**
+
 <mark class="prova" style="background:rgba(0,170,170,0.28)">**Coeficiente de Variação (CV) = (desvio padrão / média) × 100%.**</mark>
 $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qquad CV = \frac{s}{\bar{x}} \times 100\% \quad (\text{amostra})$$
 É a medida de dispersão **relativa** — usada quando o enunciado pede para comparar a dispersão de **dois conjuntos com médias ou unidades diferentes**, porque variância e desvio padrão sozinhos não são comparáveis nesse caso (ex.: comparar a variabilidade de salários em reais com a de idades em anos). Leitura informal, mas cobrada como interpretação: $CV < 15\%$ = dispersão baixa · $15\%$ a $30\%$ = média · $> 30\%$ = alta (dados heterogêneos; homogêneos quando $< 30\%$). **Variância relativa:** $V_R = \frac{\sigma^2}{\mu^2} = CV^2$ (menos cobrada que o CV puro).
 
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q15 (gab. C · preliminar)
-> **Trecho usado:** "Coeficiente de Variação (CV) = (desvio padrão / média) × 100%"
-> **Como cobrou:** cálculo — equipe A: média R$ 50.000,00 e desvio-padrão R$ 7.500,00; equipe B: média R$ 60.000,00 e desvio-padrão R$ 9.000,00. CV de A = 15% e de B = 15%: a certa é "(C) I, II e III, apenas" (mesma dispersão relativa).
-> **Lastro:** PDF p. 8 · Q15
+**4. Exemplo resolvido (população × amostra)**
 
 > [!tip]- Lupa: o mesmo conjunto de dados, respostas diferentes conforme população ou amostra
 > **A ideia em uma frase:** trocar "população" por "amostra" no enunciado muda só o denominador (N vs n−1) — o resto da conta é igual.
@@ -619,6 +667,8 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 > 5. Coeficiente de variação (usando a versão amostral): CV = (3,16/4) × 100% ≈ 79% — dispersão bem alta para um conjunto tão pequeno e espalhado.
 >
 > **O erro clássico:** usar N no lugar de n−1 (ou o contrário) porque o enunciado não deixou claro se é população ou amostra. A IBAM costuma marcar isso de forma explícita ("foram coletados dados de uma amostra de..." × "todos os servidores do órgão") — leia essa palavra antes de bater a fórmula, e desconfie de tabelas/situações práticas que só fazem sentido lidas com atenção ao enunciado inteiro, não só aos números.
+
+**5. Somar ou multiplicar por uma constante**
 
 **Propriedades das medidas de dispersão** (o que a banca testa com "somando/multiplicando uma constante" em todos os valores do conjunto):
 - Somar ou subtrair uma constante $k$ de todos os valores: amplitude, amplitude interquartílica, desvio médio, variância e desvio padrão **não mudam** — a dispersão continua a mesma, só desloca a régua toda.
@@ -634,10 +684,6 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 > 1. **Ache $a$ primeiro pela variância (ou desvio padrão):** $s_y^2 = a^2 \cdot s_x^2 \implies |a| = \sqrt{s_y^2 / s_x^2}$ (o $+b$ some da variância!).
 > 2. **Ache $b$ depois pela média:** $\bar{y} = a \cdot \bar{x} + b \implies b = \bar{y} - a \cdot \bar{x}$.
 > 3. **Conferência de prova:** se o enunciado compara dois grupos deslocados ($B = A + k$), as variâncias do **mesmo tipo** são iguais, mas $s^2_{\text{amostral}} > \sigma^2_{\text{populacional}}$ sempre.
-
-> [!info]- Ponte do cofre: Medidas Separatrizes, Boxplot e Variância
-> - A **Amplitude Interquartílica ($A_{IQ} = Q_3 - Q_1$)** define a altura da caixa do **Boxplot** e a regra de detecção de *outliers* ($Q_1 - 1,5\cdot A_{IQ}$ e $Q_3 + 1,5\cdot A_{IQ}$) em [[MATERIAS/P1 - Estatística#Mediana e Separatrizes]].
-> - A soma dos desvios em relação à média ser nula ($\sum (x_i - \bar{x}) = 0$) e a minimização da soma dos desvios quadráticos na média são demonstradas em [[MATERIAS/P1 - Estatística#Médias]].
 
 **Complementos do curso RFB e recalibração FGV** *(Estratégia RFB · Estatística, PDF 6 — Medidas de Dispersão, p. 11, 28–38, 68–117)*
 
@@ -659,6 +705,21 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 >
 > **O erro clássico:** fazer conta braçal na Q27/RFB 2023, trocar soma dos módulos (Mediana) por soma dos quadrados (Média), ou esquecer que multiplicar por $k$ não altera o CV enquanto somar $b$ altera.
 
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q27 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Desvio padrão: comparação sem conta; a certa é "(C) 3."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q27]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q34 (gab. E · oficial, definitivo)
+> **Trecho usado:** "Essas duas regras valem só para as medidas absolutas. O coeficiente de variação (relativa) faz o oposto: soma/subtração de constante altera o CV (muda a…"
+> **Como cobrou:** Medidas de posição, dispersão e correlação de Pearson — Achar que correlação de Pearson igual a zero significa independência ou ausência de *qualquer* relação; a certa é "(E) F – F – F."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q34]]
+
+> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q11 (gab. B · oficial, definitivo)
+> **Trecho usado:** "3. $\sum |x_i - a|$ (soma dos módulos dos desvios) é mínima quando $a = \text{Mediana}$; se $n$ é par, o mínimo é atingido em…"
+> **Como cobrou:** Outliers (regra de Tukey) e média aritmética — Errar o cálculo de $Q_1/Q_3$ em rol de 12 elementos ou descartar também o 7; a certa é "(B) 12,0."
+> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q11]]
+
 > [!example]- Cobrado em prova (FGV, 28 questões do PDF Est. 6)
 > - **Amplitude Total (2):** Pref. SJC 2024 (IPCA mensal: mediana e amplitude, gab. C, p. 15) · DPE-RJ 2014 (amplitude e classificação de variáveis, gab. E, p. 16).
 > - **Amplitude Interquartílica / Boxplot (3):** STN 2024 (amostra ordenada de 52 idades, $A_{IQ} = 5$, gab. D, p. 22) · TRT-13 PB 2022 (turma mais homogênea pelo boxplot: turma 3, gab. C, p. 23) · IBGE 2017 (estratos de renda e mediana/quartis, gab. B, p. 25).
@@ -666,6 +727,11 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 > - **Variância (9):** AMAZUL 2026 (tabela de frequências, $n=15$, variância amostral = $1{,}495$, gab. B, p. 68) · CGE-SP 2025 (amostra de 5 salários, $s^2 = 0{,}78$, gab. B, p. 70) · TCE-GO 2024 (idades 20, 21, 19, 20, 20, $s^2 = 0{,}50$, gab. A, p. 72) · BANESTES 2023 (média, mediana e variância: só III, gab. B, p. 73) · Câmara dos Deputados 2023 ("média dos quadrados dos desvios" = denominador $N$: $3{,}2$, gab. C, p. 75) · SEFAZ-MG 2023 (amostra aleatória simples, variância = $5{,}1$, gab. B, p. 75) · TCE-ES 2022 (80 observações, variância = $0{,}75$, gab. B, p. 76) · CGU 2021 (ativo A tem menor média e menor variância, gab. D, p. 79) · TRT-16 MA 2022 (V.A. discreta, $Var = 8{,}8$, gab. E, p. 80).
 > - **Desvio-Padrão (8):** PC-PI 2026 (30 notas com média $M$ e desvio-padrão $D$, gab. A = 0, p. 95) · AMAZUL 2026 (comparação de 4 turmas, I, II e III corretas, gab. E, p. 96) · Pref. SJC 2024 (V.A. com momentos: $\sigma = \sqrt{E(X^2) - [E(X)]^2}$, gab. A, p. 98) · **AFRFB 2023 (Q27)** (menor desvio-padrão entre 5 amostras sem conta: amostra 3, gab. C, p. 99) · BANESTES 2023 (4 grupos de 4 crianças: II e III, gab. D, p. 101) · TRT-13 PB 2022 (amostra de idades, $s = 4$, gab. C, p. 102) · Pref. Paulínia 2021 (10 notas, $\sigma \approx 1{,}1$, gab. C, p. 104) · IMBEL 2021 (desvio-padrão $\approx 2{,}6$, gab. C, p. 105).
 > - **Coeficiente de Variação (4):** PC-PI 2026 (álcool na gasolina: $s = 0{,}79$ e $CV = 2{,}7\%$, gab. E, p. 113) · TJ-MS 2024 (amostra de pesos: média coincide com mediana, gab. C, p. 114) · TJ-AP 2024 (salários com $\sigma = 1$ mil + aumento linear de $2{,}5$ mil $\rightarrow$ CV anterior = $25\%$, gab. E, p. 116) · PC-AM 2021 ($\bar{x}=5$, $s^2=25$ $\rightarrow$ $CV = 1$, gab. A, p. 117).
+
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q15 (gab. C · preliminar)
+> **Trecho usado:** "Coeficiente de Variação (CV) = (desvio padrão / média) × 100%"
+> **Como cobrou:** cálculo — equipe A: média R$ 50.000,00 e desvio-padrão R$ 7.500,00; equipe B: média R$ 60.000,00 e desvio-padrão R$ 9.000,00. CV de A = 15% e de B = 15%: a certa é "(C) I, II e III, apenas" (mesma dispersão relativa).
+> **Lastro:** PDF p. 8 · Q15
 
 > [!question]- Cobrado nos cadernos do cofre (FCC 24): 24 questão(ões)
 > - #3362715 · FCC CGM SP 2025 · gab. a conferir (TEC sem gabarito confiável)
@@ -693,17 +759,11 @@ $$CV = \frac{\sigma}{\mu} \times 100\% \quad (\text{pop.}) \qquad \text{ou} \qqu
 > - #1240050 · FCC ALAP 2020 · gab. a conferir (TEC sem gabarito confiável)
 > - #687266 · FCC TRT 2ª Região 2018 · gab. a conferir (TEC sem gabarito confiável)
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q34 (gab. E · oficial, definitivo)
-> **Trecho usado:** "Essas duas regras valem só para as medidas absolutas. O coeficiente de variação (relativa) faz o oposto: soma/subtração de constante altera o CV (muda a…"
-> **Como cobrou:** Medidas de posição, dispersão e correlação de Pearson — Achar que correlação de Pearson igual a zero significa independência ou ausência de *qualquer* relação; a certa é "(E) F – F – F."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q34]]
+> [!info]- Ponte do cofre: Medidas Separatrizes, Boxplot e Variância
+> - A **Amplitude Interquartílica ($A_{IQ} = Q_3 - Q_1$)** define a altura da caixa do **Boxplot** e a regra de detecção de *outliers* ($Q_1 - 1,5\cdot A_{IQ}$ e $Q_3 + 1,5\cdot A_{IQ}$) em [[MATERIAS/P1 - Estatística#Mediana e Separatrizes]].
+> - A soma dos desvios em relação à média ser nula ($\sum (x_i - \bar{x}) = 0$) e a minimização da soma dos desvios quadráticos na média são demonstradas em [[MATERIAS/P1 - Estatística#Médias]].
 
-> [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q11 (gab. B · oficial, definitivo)
-> **Trecho usado:** "3. $\sum |x_i - a|$ (soma dos módulos dos desvios) é mínima quando $a = \text{Mediana}$; se $n$ é par, o mínimo é atingido em…"
-> **Como cobrou:** Outliers (regra de Tukey) e média aritmética — Errar o cálculo de $Q_1/Q_3$ em rol de 12 elementos ou descartar também o 7; a certa é "(B) 12,0."
-> **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q11]]
-
-
+*Fonte: Estratégia Concursos, "Resumo das Medidas de Dispersão" (ISS-BH) + LDI Estatística, Aula 5 (Medidas de Variabilidade ou Dispersão).*
 
 ## Assimetria e Curtose
 
@@ -797,9 +857,8 @@ Mede o grau de achatamento ou afilamento de uma distribuição em relação à *
         
 ### Coeficiente de Correlação Linear entre Dois Conjuntos de Dados
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/870?indice=1&materia=982)
 
-*Fonte: Estratégia Concursos, "Resumo sobre Correlação Linear e Regressão" (ISS-BH).*
+**A ideia em uma frase:** o coeficiente de Pearson diz se duas variáveis <mark style="background:#fff88f">andam juntas em linha reta</mark>, em que sentido e com que força.
 
 O **coeficiente de correlação de Pearson (r)** mede a força e o sentido da relação **linear** entre duas variáveis X e Y: **r = Cov(X,Y) / (σ_X × σ_Y)** — a covariância entre as duas, dividida pelo produto dos desvios padrão de cada uma. Sempre entre <mark style="background:#fff88f">-1 e +1</mark>.
 
@@ -813,9 +872,18 @@ O **coeficiente de correlação de Pearson (r)** mede a força e o sentido da re
 
 **Propriedades:** somar/subtrair uma constante de X ou Y **não muda** r (desloca a nuvem de pontos, não a forma dela). Multiplicar X ou Y por uma constante positiva **não muda** r; por uma constante **negativa**, r **inverte o sinal** (a força continua a mesma, só o sentido troca).
 
+**As fórmulas para a conta**
+
 - **Fórmula computacional de Pearson (prática para prova):**
 
 $$r = \frac{n\sum X_i Y_i - \left(\sum X_i\right)\left(\sum Y_i\right)}{\sqrt{\left[n\sum X_i^2 - \left(\sum X_i\right)^2\right]\left[n\sum Y_i^2 - \left(\sum Y_i\right)^2\right]}}$$
+
+**Complementos do curso RFB e recalibração FGV — Correlação Linear** *(Estratégia RFB · Estatística, PDF 15 — Correlação e Regressão Linear Simples, p. 3–40)*
+
+- **Invariância afim e sinal** *(p. 35–37)*: se $Y = aX + b$ com $a > 0$, então <mark>$r(X, Y) = +1$</mark> (e se $a < 0$, $r(X, Y) = -1$); somar constante não altera $r$ e multiplicar por constante positiva não altera $r$ (CGE-SP 2025).
+- **Cálculo via momentos populacionais** *(p. 36–40)*: $\text{Cov}(X, Y) = E[XY] - E[X]E[Y]$ e $\rho_{XY} = \frac{\text{Cov}(X, Y)}{\sqrt{\text{Var}(X)\,\text{Var}(Y)}}$ (STN 2024; SEFAZ-MG 2023; TRT-13 PB 2022).
+
+**Correlação parcial e autocorrelação**
 
 - **Correlação Parcial ($r_{XY,Z}$):** mede a relação linear direta entre $X$ e $Y$ **controlando (removendo) o efeito** de uma terceira variável confundidora $Z$:
 
@@ -823,25 +891,24 @@ $$r_{XY,Z} = \frac{r_{XY} - r_{XZ} \cdot r_{YZ}}{\sqrt{(1 - r_{XZ}^2)(1 - r_{YZ}
 
 - **Autocorrelação (correlação serial):** mede a correlação de uma mesma variável $X$ consigo mesma ao longo do tempo ou do espaço. Em regressão, autocorrelação nos resíduos viola o pressuposto de independência dos erros (comum em séries temporais).
 
-> [!warning]- Lupa: correlação alta não prova causalidade (efeito de $Z$)
-> Se $r_{XY}$ muda bastante quando calculamos $r_{XY,Z}$, a relação inicial entre $X$ e $Y$ estava distorcida pela variável $Z$ (relação espúria ou confundida).
-
 > [!example] 📊 Figura: diagramas de dispersão e padrões do coeficiente de Pearson ($r$)
 > Figura ilustrativa (sem lastro). Destaque para o 4º quadro: relação quadrática forte (parábola) com $r = 0$ — $r = 0$ significa ausência de relação **linear**, nunca independência.
 > ![[Grafico - correlacao dispersao.svg]]
 
-
-**Complementos do curso RFB e recalibração FGV — Correlação Linear** *(Estratégia RFB · Estatística, PDF 15 — Correlação e Regressão Linear Simples, p. 3–40)*
-
-- **Invariância afim e sinal** *(p. 35–37)*: se $Y = aX + b$ com $a > 0$, então <mark>$r(X, Y) = +1$</mark> (e se $a < 0$, $r(X, Y) = -1$); somar constante não altera $r$ e multiplicar por constante positiva não altera $r$ (CGE-SP 2025).
-- **Cálculo via momentos populacionais** *(p. 36–40)*: $\text{Cov}(X, Y) = E[XY] - E[X]E[Y]$ e $\rho_{XY} = \frac{\text{Cov}(X, Y)}{\sqrt{\text{Var}(X)\,\text{Var}(Y)}}$ (STN 2024; SEFAZ-MG 2023; TRT-13 PB 2022).
+> [!warning]- Lupa: correlação alta não prova causalidade (efeito de $Z$)
+> Se $r_{XY}$ muda bastante quando calculamos $r_{XY,Z}$, a relação inicial entre $X$ e $Y$ estava distorcida pela variável $Z$ (relação espúria ou confundida).
 
 > [!question]- Cobrado em prova (FGV, 5 questões do PDF Est. 15 — Correlação Linear)
 > - **CGE-SP 2025** ($Y = 2X + 3 \implies r = 1$, gab. D, p. 35) · **STN 2024** ($\rho$ via $E[XY] - E[X]E[Y]$, gab. B, p. 36) · **Câmara dos Deputados 2023** (propriedades do coeficiente de correlação linear, gab. D, p. 37) · **SEFAZ-MG 2023** (tabela de probabilidade conjunta e $\rho$, gab. A, p. 38) · **TRT-13 PB 2022** ($\rho$ via $E[X], E[Y], \text{Var}(X), \text{Var}(Y)$, gab. A, p. 40).
 
+*Fonte: Estratégia Concursos, "Resumo sobre Correlação Linear e Regressão" (ISS-BH).*
+
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/870?indice=1&materia=982)
+
 ### Coeficiente de Correlação Ordinal de Spearman
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/1969?indice=1&materia=982)
+
+**A ideia em uma frase:** Spearman compara a <mark style="background:#fff88f">posição de cada par no ranking</mark>, e não o valor bruto; por isso serve para dados ordinais e resiste a *outliers*.
 
 Medida **não paramétrica** de associação entre duas variáveis baseada nos **postos (rankings)** atribuídos às observações, em vez dos valores brutos. Varia de **$-1$ a $+1$**, como Pearson, mas avalia qualquer relação **monótona** (crescente ou decrescente), mesmo que **não linear**.
 
@@ -859,43 +926,26 @@ Medida **não paramétrica** de associação entre duas variáveis baseada nos *
 > [!tip]- Foco FCC (SEFAZ-RS): quando escolher Spearman em vez de Pearson
 > Se o enunciado trouxer **ranking de auditores/contribuintes**, escala **ordinal** (baixo/médio/alto), presença de ***outliers* fortes** ou uma curva sempre crescente (ex.: exponencial) sem linearidade, a resposta da banca é **Spearman** (e não Pearson). Na prática, $r_s$ nada mais é do que o próprio Pearson aplicado aos postos.
 
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/1969?indice=1&materia=982)
+
 ### Regressão Linear Simples
 - [ ] status [dom:: 2] [peso:: 14.0] [prova:: 4]
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q32 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Coeficiente de determinação; a certa é "(D) 0,57."
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]]
+**A ideia em uma frase:** a regressão simples <mark style="background:#fff88f">ajusta uma reta aos pontos</mark> para estimar quanto Y muda quando X muda; o R² diz quanto dessa variação a reta explica.
 
-*Fonte: Estratégia Concursos, "Resumo sobre Correlação Linear e Regressão" (ISS-BH) — tópico "Regressão" do VINTEUM (14,0%, o maior peso individual da matéria) não tinha conteúdo no cofre até agora.*
+**1. A reta e os coeficientes**
 
 A regressão linear simples estima **como Y varia em função de X**, <mark class="prova" style="background:rgba(0,170,170,0.28)">ajustando uma reta: **Yᵢ = α + β·Xᵢ + εᵢ**</mark>, onde α é o coeficiente **linear** (intercepto, valor de Y quando X=0), β é o coeficiente **angular** (quanto Y varia para cada unidade de X) e εᵢ é o erro/resíduo de cada ponto em relação à reta.
-
-> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q19 (gab. A · preliminar)
-> **Trecho usado:** "A regressão linear simples estima como Y varia em função de X, ajustando uma reta: Yᵢ = α + β·Xᵢ + εᵢ"
-> **Como cobrou:** cálculo — os pares (2, 40), (4, 52), (6, 64), (8, 76) e (10, 88) seguem y = 6x + 28: a certa é "(A) V, V, F, V" (tendência linear crescente; +12 mil a cada 2 ações; correlação positiva, não negativa).
-> **Lastro:** PDF p. 10 · Q19
 
 **Método dos mínimos quadrados** — a reta "que melhor ajusta" é a que **minimiza a soma dos quadrados dos resíduos** (as distâncias verticais entre os pontos observados e a reta). Fórmulas dos coeficientes:
 - β (angular) = Cov(X,Y) / Var(X) — covariância de X e Y dividida pela variância de X (repare a semelhança com o r de Pearson: aqui a razão não é normalizada pelos dois desvios padrão, só pelo de X).
 - α (linear) = ȳ − β·x̄ — a reta sempre passa pelo ponto (x̄, ȳ), a média das duas variáveis.
 
+**2. A qualidade do ajuste**
+
 **Coeficiente de determinação (R²)** — mede **<mark class="prova" style="background:rgba(0,170,170,0.28)">quanto da variação de Y o modelo explica</mark>**, de 0 a 1 (ou 0% a 100%): **R² = SQM/SQT**, soma dos quadrados do modelo dividida pela soma dos quadrados totais (SQT = SQM + SQR, sendo SQR a soma dos quadrados dos resíduos — o que o modelo **não** explica). R² = 1 → ajuste perfeito, todos os pontos na reta; R² = 0 → o modelo não explica nada da variação de Y. Numa regressão **simples** (uma só variável X), R² = r² (o quadrado do coeficiente de correlação de Pearson).
 
-> [!tip]- Lupa: β não é o mesmo r — cuidado ao trocar as fórmulas
-> **A ideia em uma frase:** r (correlação) é **simétrico** entre X e Y e sempre fica entre -1 e 1; β (coeficiente angular da regressão) **não é simétrico** (depende de qual variável é X e qual é Y) e pode assumir qualquer valor.
->
-> **O erro clássico:** usar a fórmula de β (Cov/Var(X)) achando que é r, ou vice-versa — r divide pelos dois desvios padrão (σ_X e σ_Y), β divide só pela variância de X. Também é comum trocar o sinal: se r é negativo, β também é negativo (mesmo sinal sempre, mas magnitudes diferentes).
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q19 (gab. D · preliminar)
-> **Trecho usado:** "mede quanto da variação de Y o modelo explica"
-> **Como cobrou:** interpretação de modelo — regressão com R² = 0,92 e erro padrão de R$ 10.000,00; o gabarito é "(D) Como as vendas declaradas estão dentro de dois erros padrão da estimativa, o auditor deve aceitar o valor sem realizar testes adicionais" (por eliminação); (B) chama de outlier um resíduo de 1 erro padrão, (C) inverte X e Y, (E) erra o r (≈ 0,96)
-> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q19]]
-
-> [!warning]- Gabarito × nota
-> **Gabarito:** (D), preliminar, FCC 2026 · SEFAZ-CE (Gerais) · Q19.
-> **Nota:** define R² como "quanto da variação de Y o modelo explica"; não autoriza concluir que o auditor pode aceitar o valor "sem realizar testes adicionais".
-> **Pendência:** conferir se o gabarito definitivo mantém a D · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q19]]
+**3. Variância dos erros, reta pela origem e máxima verossimilhança**
 
 - **Variância dos erros e dos estimadores (MQO):**
 
@@ -913,10 +963,37 @@ $$b = \frac{\sum X_i Y_i}{\sum X_i^2}$$
 
 $$\hat{\sigma}^2_{\text{EMV}} = \frac{\sum (Y_i - \hat{Y}_i)^2}{n} = \frac{SQR}{n} \quad (\text{viesado, ao contrário do } \frac{SQR}{n-2} \text{ do MQO})$$
 
+> [!tip]- Lupa: β não é o mesmo r — cuidado ao trocar as fórmulas
+> **A ideia em uma frase:** r (correlação) é **simétrico** entre X e Y e sempre fica entre -1 e 1; β (coeficiente angular da regressão) **não é simétrico** (depende de qual variável é X e qual é Y) e pode assumir qualquer valor.
+>
+> **O erro clássico:** usar a fórmula de β (Cov/Var(X)) achando que é r, ou vice-versa — r divide pelos dois desvios padrão (σ_X e σ_Y), β divide só pela variância de X. Também é comum trocar o sinal: se r é negativo, β também é negativo (mesmo sinal sempre, mas magnitudes diferentes).
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q32 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Coeficiente de determinação; a certa é "(D) 0,57."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q32]]
+
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q36 (gab. A · oficial, definitivo)
 > **Trecho usado:** "Coeficiente de determinação (R²) — mede quanto da variação de Y o modelo explica, de 0 a 1 (ou 0% a 100%): R² = SQM/SQT,…"
 > **Como cobrou:** Regressão Linear Simples — mínimos quadrados — Errar o denominador $n\sum x^2 - (\sum x)^2$ ou esquecer de calcular o intercepto $a = \bar{y} - b\bar{x}$; a certa é "(A) y = 45 + 2,5x."
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q36]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q19 (gab. D · preliminar)
+> **Trecho usado:** "mede quanto da variação de Y o modelo explica"
+> **Como cobrou:** interpretação de modelo — regressão com R² = 0,92 e erro padrão de R$ 10.000,00; o gabarito é "(D) Como as vendas declaradas estão dentro de dois erros padrão da estimativa, o auditor deve aceitar o valor sem realizar testes adicionais" (por eliminação); (B) chama de outlier um resíduo de 1 erro padrão, (C) inverte X e Y, (E) erra o r (≈ 0,96)
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q19]]
+
+> [!warning]- Gabarito × nota
+> **Gabarito:** (D), preliminar, FCC 2026 · SEFAZ-CE (Gerais) · Q19.
+> **Nota:** define R² como "quanto da variação de Y o modelo explica"; não autoriza concluir que o auditor pode aceitar o valor "sem realizar testes adicionais".
+> **Pendência:** conferir se o gabarito definitivo mantém a D · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q19]]
+
+> [!example]- Prova anterior: IBAM 2026 · São Vicente · Q19 (gab. A · preliminar)
+> **Trecho usado:** "A regressão linear simples estima como Y varia em função de X, ajustando uma reta: Yᵢ = α + β·Xᵢ + εᵢ"
+> **Como cobrou:** cálculo — os pares (2, 40), (4, 52), (6, 64), (8, 76) e (10, 88) seguem y = 6x + 28: a certa é "(A) V, V, F, V" (tendência linear crescente; +12 mil a cada 2 ações; correlação positiva, não negativa).
+> **Lastro:** PDF p. 10 · Q19
+
+*Fonte: Estratégia Concursos, "Resumo sobre Correlação Linear e Regressão" (ISS-BH) — tópico "Regressão" do VINTEUM (14,0%, o maior peso individual da matéria) não tinha conteúdo no cofre até agora.*
 
 #### Tabela ANOVA da Regressão e R² Ajustado
 
@@ -1069,7 +1146,8 @@ $$\text{logit}(p) = \ln\!\left(\frac{p}{1 - p}\right) = \beta_0 + \beta_1 X_1 + 
         
 ## Medidas de Desigualdade e Concentração
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/3337?indice=1&materia=982)
+
+**A ideia em uma frase:** mede-se a desigualdade pela distância entre a <mark style="background:#fff88f">curva de Lorenz</mark> e a diagonal da igualdade perfeita; o Gini transforma essa distância em um número de 0 a 1.
 
 Medem o grau de **concentração** de uma variável não negativa (como renda, patrimônio ou **arrecadação de ICMS por contribuinte**) — tema clássico de provas fiscais (Estatística e Finanças Públicas).
 
@@ -1085,15 +1163,19 @@ Medem o grau de **concentração** de uma variável não negativa (como renda, p
 > [!example] 📊 Figura: curva de Lorenz e Índice de Gini
 > Figura ilustrativa (sem lastro). Visualização das áreas $A$ e $B$ e interpretação fiscal do coeficiente de Gini.
 > ![[Grafico - curva de lorenz e gini.svg]]
-    
+
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/3337?indice=1&materia=982)
+
 ## Números Índices
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/871?indice=1&materia=982)
 
+**A ideia em uma frase:** Laspeyres e Paasche comparam o preço da <mark style="background:#fff88f">mesma cesta</mark> em dois períodos; o que muda entre eles é de qual período vêm as quantidades.
 
-
-
-____
+| Índice de preços | Quantidades usadas |
+| --- | --- |
+| **Laspeyres** | do período **base** |
+| **Paasche** | do período de **interesse** |
+| **Fisher** | média geométrica dos dois |
 
 Tanto o índice de Paasche quanto o de Laspeyres são dados justamente pela divisão do preço da cesta em X2 (ano de interesse) pelo preço da cesta em X0 (ano base).
 
@@ -1102,17 +1184,11 @@ O problema é que as quantidades comercializadas, de cada uma das mercadorias (A
 
 **No índice de Laspeyres, adotam-se as quantidades do período base.** *No índice de Paasche adotam-se as quantidades do período de interesse.*
 
-![](https://cdn.tecconcursos.com.br/img/teoria/tome-nota.png)
-Índice de Laspeyres: usar as quantidades do período base.
-
-Índice de Paasche: usar as quantidades do período de interesse.
+![[Captura de Tela 2026-09-02 às 11.07.27.png|752]]
 
 <mark style="background:rgba(163, 67, 31, 0.2)">Nenhum destes dois índices apresenta a propriedade circular.</mark>
 
-
-![[Captura de Tela 2026-09-02 às 11.07.27.png|752]]
-
-
+**Os índices de quantidade**
 
 ![[Captura de Tela 2026-09-02 às 11.08.37.png|814]]
 
@@ -1129,8 +1205,7 @@ Desse modo, foi criado o índice de Fischer, que é a média geométrica entre o
 O índice de **preços** de Fischer fica:
 ![[Captura de Tela 2026-09-02 às 11.10.02.png]]
 
-
-
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/871?indice=1&materia=982)
 
 ## Séries Temporais
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -1228,7 +1303,8 @@ Dessas três regras decorrem as propriedades operacionais:
 > [!tip] Ponte com o cofre
 > Os conceitos de espaço amostral, eventos e axiomas sustentam [[#Distribuições Discretas]] e [[#Distribuições Contínuas]].
 ## Problemas Introdutórios de Probabilidade: Eventos Equiprováveis e Abordagem Frequentista
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/885?indice=1&materia=882)
+
+**A ideia em uma frase:** probabilidade é uma fração: <mark style="background:#fff88f">casos favoráveis sobre casos possíveis</mark> quando tudo tem a mesma chance, ou a frequência observada quando se repete o experimento muitas vezes.
 
 - **Definição Clássica (Laplace — eventos equiprováveis):** quando todos os resultados elementares de $U$ têm a mesma chance de ocorrer:
 
@@ -1251,8 +1327,11 @@ $$P(A) = \lim_{N \to \infty} \frac{n}{N}$$
 > - **Conceitos e Definições de Probabilidade (18):** Pref. São Paulo 2022 (gab. D, p. 8) · Pref. Angra dos Reis 2019 (gab. D, p. 11) · PC-RJ 2021 (gab. C, p. 13) · Pref. Salvador 2019 (gab. D, p. 17) · **TCE-RR 2025** (gab. E, p. 24) · TRT-24 MS 2025 (gab. C, p. 25) · Pref. São José dos Campos 2024 (gab. C, p. 26) · TJ-SE 2023 (gab. D, p. 28) · **AFRFB 2023** (gab. B, p. 29) · MP-SC 2022 (gab. B, p. 30) · Pref. Manaus 2021 (gab. C, p. 30) · TRT-16 MA 2022 (gab. C, p. 31) · TRT-13 PB 2022 (gab. D, p. 33) · CBM-RJ 2022 (gab. A, p. 34) · CM Taubaté 2022 (gab. C, p. 35) · CM Taubaté 2022 (gab. B, p. 36) · **TCE-TO 2022** (gab. A, p. 37) · TRT-13 PB 2022 (gab. A, p. 38).
 > - **Combinações de Eventos e Axiomas (9):** ALE-RO 2018 (gab. B, p. 43) · SEPOG-RO 2017 (gab. D, p. 56) · Pref. São Paulo 2022 (gab. C, p. 60) · AGENERSA-RJ 2023 (gab. E, p. 61) · Polícia Civil do Estado do Amazonas 2021 (gab. C, p. 62) · Secretaria de Segurança Pública do Estado do Amazonas 2022 (gab. C, p. 63) · Pref. Manaus 2021 (gab. B, p. 64) · TRT-13 PB 2022 (gab. A, p. 65) · Secretaria de Estado de Educação do Rio Grande do Norte 2025 (gab. E, p. 73).
 
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/885?indice=1&materia=882)
+
 ## Probabilidade Condicional
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/886?indice=1&materia=882)
+
+**A ideia em uma frase:** saber que H ocorreu <mark style="background:#fff88f">encolhe o universo</mark>: a conta passa a ser feita só dentro de H.
 
 Calcula a probabilidade de um evento $E$ ocorrer **sabendo que** o evento $H$ já ocorreu (o que **reduz o espaço amostral** para $H$):
 
@@ -1268,10 +1347,20 @@ $$P(E^c \mid H) = 1 - P(E \mid H)$$
 
 > [!tip] Ponte com o cofre
 > Daqui saem diretamente o Teorema da Multiplicação em [[#Probabilidade da Intersecção]] e a partição do universo em [[#Teorema da Probabilidade Total]].
+
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/886?indice=1&materia=882)
+
 ## Probabilidade da Intersecção
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/887?indice=1&materia=882)
+
+**A ideia em uma frase:** para dois eventos ocorrerem, multiplique a chance do primeiro pela chance do segundo <mark style="background:#fff88f">já contando com o primeiro</mark>.
 
 **P(A∩B) = P(A) × P(B|A)** — fórmula geral da interseção para eventos dependentes.
+
+Generalização para n eventos, mesma lógica encadeada:
+- três eventos: P(A∩B∩C) = P(A) × P(B|A) × P(C|A,B)
+- quatro eventos: P(A∩B∩C∩D) = P(A) × P(B|A) × P(C|A,B) × P(D|A,B,C)
+
+**Exemplos resolvidos**
 
 Exemplo (sorteio sem reposição): urna com 2 bolas vermelhas e 3 pretas, duas sorteadas sem reposição. P(1ª vermelha e 2ª preta)?
 - P(A) = 2/5 (vermelha na 1ª extração)
@@ -1280,15 +1369,14 @@ Exemplo (sorteio sem reposição): urna com 2 bolas vermelhas e 3 pretas, duas s
 
 ⚠️ Sem reposição, a probabilidade da 2ª extração muda conforme o resultado da 1ª — eventos dependentes exigem condicionar (P(B|A)), não multiplicar P(A) por P(B) isolados.
 
-Generalização para n eventos, mesma lógica encadeada:
-- três eventos: P(A∩B∩C) = P(A) × P(B|A) × P(C|A,B)
-- quatro eventos: P(A∩B∩C∩D) = P(A) × P(B|A) × P(C|A,B) × P(D|A,B,C)
-
 Exemplo (3 eventos): Jorge viaja a trabalho. P(avião) = 0,6 (A); dado que vai de avião, P(escala) = 0,4 (B|A); dado que faz escala, P(escala em JK) = 0,3 (C|A,B).
 P(A∩B∩C) = 0,6 × 0,4 × 0,3 = 0,072 = 7,2%
-    
+
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/887?indice=1&materia=882)
+
 ## Probabilidade da União
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/889?indice=1&materia=882)
+
+**A ideia em uma frase:** na união, some as duas chances e <mark style="background:#fff88f">desconte uma vez o que foi contado em dobro</mark>.
 
 **P(A∪B) = P(A) + P(B) − P(A∩B)** — probabilidade de ocorrer A **ou** B (pelo menos um dos dois). O "ou" é inclusivo: vale A sozinho, B sozinho e os dois juntos.
 
@@ -1298,10 +1386,10 @@ Dois casos particulares:
 - **<mark class="prova" style="background:rgba(0,170,170,0.28)">Mutuamente excludentes** (A∩B = ∅, não ocorrem juntos)</mark>: P(A∩B) = 0, então P(A∪B) = P(A) + P(B).
 - **Independentes**: P(A∩B) = P(A) × P(B), então P(A∪B) = P(A) + P(B) − P(A)×P(B).
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q14 (gab. C · preliminar)
-> **Trecho usado:** "Mutuamente excludentes (A∩B = ∅, não ocorrem juntos): P(A∩B) = 0, então P(A∪B) = P(A) + P(B)."
-> **Como cobrou:** cálculo — A e B disjuntos, P(A∪C) = 2/3, P(B∪C) = 3/4 e P(A∪B∪C) = 11/12; a certa é "(C) 1/2"
-> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q14]]
+Três eventos (inclusão–exclusão, os sinais alternam):
+- P(A∪B∪C) = P(A) + P(B) + P(C) − P(A∩B) − P(A∩C) − P(B∩C) + P(A∩B∩C)
+
+**Exemplos resolvidos**
 
 Exemplo (dado): A = número par = {2, 4, 6}; B = número maior que 3 = {4, 5, 6}. A∩B = {4, 6}.
 P(A∪B) = 3/6 + 3/6 − 2/6 = 4/6 = 2/3
@@ -1310,13 +1398,27 @@ Exemplo (pesquisa): 60% leem o jornal A, 50% leem o B, 30% leem os dois.
 - P(A∪B) = 0,6 + 0,5 − 0,3 = 0,8 → 80% leem pelo menos um
 - P(nenhum) = 1 − 0,8 = 0,2 → 20% (atalho: o complementar de "A ou B" é "nem A nem B")
 
-Três eventos (inclusão–exclusão, os sinais alternam):
-- P(A∪B∪C) = P(A) + P(B) + P(C) − P(A∩B) − P(A∩C) − P(B∩C) + P(A∩B∩C)
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q14 (gab. C · preliminar)
+> **Trecho usado:** "Mutuamente excludentes (A∩B = ∅, não ocorrem juntos): P(A∩B) = 0, então P(A∪B) = P(A) + P(B)."
+> **Como cobrou:** cálculo — A e B disjuntos, P(A∪C) = 2/3, P(B∪C) = 3/4 e P(A∪B∪C) = 11/12; a certa é "(C) 1/2"
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q14]]
 
 Ver [[#Probabilidade da Intersecção]] (cálculo de P(A∩B)) e [[#Eventos Independentes e Eventos Mutuamente Excludentes]] (qual dos dois casos particulares usar).
-    
+
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/889?indice=1&materia=882)
+
 ## Eventos Independentes e Eventos Mutuamente Excludentes
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/888?indice=1&materia=882)
+
+**A ideia em uma frase:** independentes são eventos em que um <mark style="background:#fff88f">não muda a chance do outro</mark>; excludentes são eventos em que um impede o outro.
+
+| Critério | Eventos Independentes | Eventos Mutuamente Excludentes |
+|---|---|---|
+| **Definição** | $P(A \cap B) = P(A) \cdot P(B)$ | $A \cap B = \emptyset \implies P(A \cap B) = 0$ |
+| **Condicional** | $P(B \mid A) = P(B)$ | $P(B \mid A) = 0$ (se $P(A) > 0$) |
+| **União** | $P(A \cup B) = P(A) + P(B) - P(A)P(B)$ | $P(A \cup B) = P(A) + P(B)$ |
+| **Compatibilidade** | Se $P(A)>0$ e $P(B)>0$, **NUNCA** são mutuamente excludentes | Se $P(A)>0$ e $P(B)>0$, **NUNCA** <mark style="background:rgba(255,0,0,0.25)">são independentes</mark> |
+
+**A independência em detalhe**
 
 - **Eventos Independentes:** a ocorrência de um **não altera** a probabilidade do outro:
 
@@ -1330,16 +1432,6 @@ $$P(A \cap B) = P(A)P(B), \quad P(A \cap C) = P(A)P(C), \quad P(B \cap C) = P(B)
 
   - **Atenção:** saber apenas que $P(A \cap B \cap C) = P(A)P(B)P(C)$ **não** garante que $A, B, C$ sejam independentes (nem que sejam independentes dois a dois).
 
-| Critério | Eventos Independentes | Eventos Mutuamente Excludentes |
-|---|---|---|
-| **Definição** | $P(A \cap B) = P(A) \cdot P(B)$ | $A \cap B = \emptyset \implies P(A \cap B) = 0$ |
-| **Condicional** | $P(B \mid A) = P(B)$ | $P(B \mid A) = 0$ (se $P(A) > 0$) |
-| **União** | $P(A \cup B) = P(A) + P(B) - P(A)P(B)$ | $P(A \cup B) = P(A) + P(B)$ |
-| **Compatibilidade** | Se $P(A)>0$ e $P(B)>0$, **NUNCA** são mutuamente excludentes | Se $P(A)>0$ e $P(B)>0$, **NUNCA** <mark style="background:rgba(255,0,0,0.25)">são independentes</mark> |
-
-> [!warning]- Lupa: a pegadinha clássica de banca!
-> Se $P(A) > 0$ e $P(B) > 0$, eventos **mutuamente excludentes são fortemente dependentes**: se $A$ ocorre, a chance de $B$ cai a zero ($P(B \mid A) = 0 \ne P(B)$). Só poderiam ser ambos se pelo menos um deles tivesse probabilidade $0$.
-
 > [!example]- 📊 Gráfico: excludentes × independentes × nem um nem outro (um lançamento de dado)
 > Exemplo ilustrativo (sem lastro). Os números saem das fórmulas da tabela acima.
 > ![[Grafico - eventos excludentes x independentes.png]]
@@ -1348,10 +1440,17 @@ $$P(A \cap B) = P(A)P(B), \quad P(A \cap C) = P(A)P(C), \quad P(B \cap C) = P(B)
 > Exemplo ilustrativo (sem lastro). $P(A \cap B)$ é o retângulo de lados $P(A)$ e $P(B)$.
 > ![[Grafico - independencia como area.png]]
 
+> [!warning]- Lupa: a pegadinha clássica de banca!
+> Se $P(A) > 0$ e $P(B) > 0$, eventos **mutuamente excludentes são fortemente dependentes**: se $A$ ocorre, a chance de $B$ cai a zero ($P(B \mid A) = 0 \ne P(B)$). Só poderiam ser ambos se pelo menos um deles tivesse probabilidade $0$.
+
 > [!tip] Ponte com o cofre
 > A independência entre ensaios repetidos é a hipótese central de Bernoulli e Binomial em [[#Distribuições Discretas]].
+
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/888?indice=1&materia=882)
+
 ## Probabilidade do Evento Complementar
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/890?indice=1&materia=882)
+
+**A ideia em uma frase:** quando for mais fácil contar o que não se quer, calcule isso e <mark style="background:#fff88f">tire de 1</mark>.
 
 O evento complementar $A^c$ (ou $\bar{A}$) reúne todos os elementos de $U$ que **não** pertencem a $A$:
 
@@ -1367,14 +1466,14 @@ $$P(A^c \cap B^c) = P((A \cup B)^c) = 1 - P(A \cup B) \quad \text{("nem } A \tex
 
 $$P(A^c \cup B^c) = P((A \cap B)^c) = 1 - P(A \cap B) \quad \text{("não ocorrem ambos")}$$
 
+> [!example] 📊 Figura: Leis de De Morgan no Diagrama de Venn (as 4 frases-armadilha)
+> Figura ilustrativa (sem lastro). Compare os quadros (3) e (4) para não trocar "nem A nem B" por "não ocorrem ambos".
+> ![[Grafico - de morgan venn.svg]]
+
 > [!tip]- Lupa: atalho para "pelo menos um", "nem A nem B" e "não ocorrem ambos"
 > - **"Pelo menos um"** equivale à união ($A \cup B$) ou ao complementar de "nenhum": $P(\text{pelo menos um}) = 1 - P(\text{nenhum})$.
 > - **"Nem A nem B" (nenhum):** $(A \cup B)^c = A^c \cap B^c = 1 - P(A \cup B)$. Para eventos **independentes**, use $P(\text{nenhum}) = (1 - P(A))(1 - P(B))$ — **nunca** $1 - P(A) - P(B)$ (que só vale para excludentes!).
 > - **"Não ocorrem ambos":** $(A \cap B)^c = A^c \cup B^c = 1 - P(A \cap B)$ (inclui só $A$, só $B$ e nenhum; exclui apenas o miolo $A \cap B$).
-
-> [!example] 📊 Figura: Leis de De Morgan no Diagrama de Venn (as 4 frases-armadilha)
-> Figura ilustrativa (sem lastro). Compare os quadros (3) e (4) para não trocar "nem A nem B" por "não ocorrem ambos".
-> ![[Grafico - de morgan venn.svg]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q27 (gab. D · oficial)
 > **Trecho usado:** “$P(A^c \cup B^c) = P((A \cap B)^c) = 1 - P(A \cap B) \quad \text{("não ocorrem ambos")}$”
@@ -1385,38 +1484,22 @@ $$P(A^c \cup B^c) = P((A \cap B)^c) = 1 - P(A \cap B) \quad \text{("não ocorrem
 > **O padrão:** Na ATRFB 2023 Q27 (padrão de 1 prova, mas com 6 erros recentes no caderno), a banca pede 'pelo menos um dia sem chuva' com eventos independentes (0,3 e 0,4).
 > **A armadilha:** Trocar o par `1 − P(A∩B)` (0,88 = pelo menos um não ocorre) por `(1−P(A))(1−P(B))` (0,42 = nenhum dos dois ocorre).
 > **Como resolver:** Traduza a frase antes da conta: 'pelo menos um sem chuva' = complementar de 'chuva nos dois' = `1 − P(S)·P(D)`.
+
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/890?indice=1&materia=882)
+
 ## Teorema da Probabilidade Total
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q25 (gab. E · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Probabilidade total; a certa é "(E) 52%."
-> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q25]]
-
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q19 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Probabilidade total (tabela); a certa é "(D) 0,5 e 0,6."
-> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q19]]
-
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/892?indice=1&materia=882)
+**A ideia em uma frase:** quando A pode acontecer por vários caminhos, <mark style="background:#fff88f">multiplique dentro de cada caminho e some os caminhos</mark>.
 
 Serve para achar a probabilidade de um evento A <mark class="prova" style="background:rgba(0,170,170,0.28)">quando ele pode acontecer por **caminhos diferentes**</mark>, cada um com a sua probabilidade.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q15 (gab. A · preliminar)
-> **Trecho usado:** "quando ele pode acontecer por caminhos diferentes, cada um com a sua probabilidade."
-> **Como cobrou:** cálculo — árvore de chuva, trânsito e atraso; a certa é "(A) 11/48" (1/3·3/8 + 2/3·5/32)
-> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q15]]
-
-> [!tip]- Lupa de prova: Teorema da Probabilidade Total
-> **O padrão:** o enunciado dá probabilidades condicionais em quatro caminhos (chuva e trânsito, chuva sem trânsito, sem chuva com trânsito, sem chuva sem trânsito). (padrão de 1 prova, não confirmado)
-> **A armadilha:** as erradas vêm de somar só dois caminhos ou de esquecer o peso de cada ramo (1/3 e 2/3); a de 7/48 e a de 13/48 são parciais.
-> **Como resolver:** monte uma linha por caminho (probabilidade do ramo × probabilidade condicional) e some; confira que os pesos do ramo somam 1.
 
 **Condição:** os eventos B₁, B₂, …, Bₙ formam uma **partição** do espaço amostral: são mutuamente excludentes e juntos cobrem tudo, então **P(B₁) + … + P(Bₙ) = 1**.
 
 **P(A) = P(B₁)×P(A|B₁) + P(B₂)×P(A|B₂) + … + P(Bₙ)×P(A|Bₙ)**
 
 Em palavras: percorra cada caminho, multiplique a probabilidade de entrar nele pela probabilidade de A dentro dele (é a [[#Probabilidade da Intersecção]], P(Bᵢ∩A)) e some os caminhos. Na árvore de probabilidades, cada ramo é um produto e a resposta é a soma dos ramos que terminam em A.
+
+**Exemplo resolvido**
 
 Exemplo (fábrica): as máquinas X, Y e Z produzem 50%, 30% e 20% das peças, com 2%, 3% e 5% de defeito. P(peça defeituosa)?
 - X: 0,50 × 0,02 = 0,010
@@ -1428,6 +1511,16 @@ Exemplo (fábrica): as máquinas X, Y e Z produzem 50%, 30% e 20% das peças, co
 
 ⚠️ Não confundir com Bayes. A probabilidade total pergunta "qual a chance de A?" e a resposta é a soma acima. Bayes pergunta "sabendo que A ocorreu, qual a chance de ter vindo de Bᵢ?" e usa a probabilidade total como denominador. No exemplo, P(Z | defeito) = 0,010 / 0,029 ≈ 34,5%. Ver [[#Teorema de Bayes]].
 
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q25 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Probabilidade total; a certa é "(E) 52%."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q25]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q19 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Probabilidade total (tabela); a certa é "(D) 0,5 e 0,6."
+> **Lastro:** PDF p. 7 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q19]]
+
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q29 (gab. B · oficial)
 > **Trecho usado:** "P(A) = P(B₁)×P(A|B₁) + P(B₂)×P(A|B₂) + …"
 > **Como cobrou:** cálculo — Probabilidade Total com complementar por categoria em tabela = 0,41 (distratora C usa média simples 0,375)
@@ -1437,9 +1530,22 @@ Exemplo (fábrica): as máquinas X, Y e Z produzem 50%, 30% e 20% das peças, co
 > **O padrão:** a probabilidade total caiu em 3 provas: SEFAZ-GO 2026 Q15, AFRFB 2023 (Q19 e Q25) e ATRFB 2023 Q29. O padrão é ponderar as probabilidades condicionais pelo peso de cada grupo.
 > **A armadilha:** Fazer média aritmética simples das taxas (0,375 → faixa C) ignorando a participação de cada categoria.
 > **Como resolver:** Calcule primeiro o complementar dentro de cada linha (`1 − p1 − p2`) e multiplique pelo peso da respectiva categoria antes de somar.
-    
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q15 (gab. A · preliminar)
+> **Trecho usado:** "quando ele pode acontecer por caminhos diferentes, cada um com a sua probabilidade."
+> **Como cobrou:** cálculo — árvore de chuva, trânsito e atraso; a certa é "(A) 11/48" (1/3·3/8 + 2/3·5/32)
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q15]]
+
+> [!tip]- Lupa de prova: Teorema da Probabilidade Total
+> **O padrão:** o enunciado dá probabilidades condicionais em quatro caminhos (chuva e trânsito, chuva sem trânsito, sem chuva com trânsito, sem chuva sem trânsito). (padrão de 1 prova, não confirmado)
+> **A armadilha:** as erradas vêm de somar só dois caminhos ou de esquecer o peso de cada ramo (1/3 e 2/3); a de 7/48 e a de 13/48 são parciais.
+> **Como resolver:** monte uma linha por caminho (probabilidade do ramo × probabilidade condicional) e some; confira que os pesos do ramo somam 1.
+
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/892?indice=1&materia=882)
+
 ## Teorema de Bayes
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/891?indice=1&materia=882)
+
+**A ideia em uma frase:** Bayes responde de trás para a frente: <mark style="background:#fff88f">sabendo o resultado, qual a chance de cada causa</mark>.
 
 Usado quando a questão fornece as probabilidades condicionais na ordem $P(B \mid A_i)$ e pede a probabilidade **invertida** $P(A_i \mid B)$ — ou seja, **inverte eventos *a priori* e *a posteriori***:
 
@@ -1476,30 +1582,34 @@ $$P(A_i \mid B) = \frac{P(B \mid A_i) \cdot P(A_i)}{\sum_{j=1}^{n} P(B \mid A_j)
 > - **Eventos Independentes (5):** MP-SC 2022 (gab. E, p. 163) · CBM-AM 2021 (gab. D, p. 164) · FUNSAÚDE-CE 2021 (gab. C, p. 174) · FUNSAÚDE-CE 2021 (gab. A, p. 174) · FUNSAÚDE-CE 2021 (gab. A, p. 175).
 > - **Complemento de IDs distintos com enunciado compartilhado (2):** TRT-16 MA 2022 (gab. A, p. 141) · TRT-16 MA 2022 (gab. E, p. 143) *(total PDF Est. 08 = 65 FGV únicas)*.
 
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/891?indice=1&materia=882)
+
 ## Cálculo de Probabilidades Usando Análise Combinatória
+
+**A ideia em uma frase:** a combinatória entra só para <mark style="background:#fff88f">contar os casos favoráveis e os possíveis</mark>; a probabilidade continua sendo a divisão de um pelo outro.
+
+**<mark class="prova" style="background:rgba(0,170,170,0.28)">P = casos favoráveis / casos possíveis</mark>**, <mark style="background:rgba(255,0,0,0.25)">contando os dois por combinação quando a ordem não importa</mark>. As fórmulas de contagem estão em [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]].
+
+Exemplo: urna com 2 bolas vermelhas e 3 pretas; sorteiam-se 2 de uma vez. P(as duas pretas) = C(3,2) / C(5,2) = 3 / 10. Confere com o cálculo em cascata da [[#Probabilidade da Intersecção]]: 3/5 × 2/4 = 3/10.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q28 (gab. B · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** cálculo — Probabilidade com combinação; a certa é "(B) 0,5."
 > **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q28]]
 
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/893?indice=1&materia=882)
-
-**<mark class="prova" style="background:rgba(0,170,170,0.28)">P = casos favoráveis / casos possíveis</mark>**, <mark style="background:rgba(255,0,0,0.25)">contando os dois por combinação quando a ordem não importa</mark>. As fórmulas de contagem estão em [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]].
-
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q25 (gab. C · preliminar)
 > **Trecho usado:** "P = casos favoráveis / casos possíveis, contando os dois por combinação quando a ordem não importa. As fórmulas de contagem estão em P1 -…"
 > **Como cobrou:** cálculo — 5 relatórios, 2 com erro, os dois primeiros revisados; a certa é "(C) 0,10"
 > **Lastro:** PDF p. 7 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q25]]
 
-Exemplo: urna com 2 bolas vermelhas e 3 pretas; sorteiam-se 2 de uma vez. P(as duas pretas) = C(3,2) / C(5,2) = 3 / 10. Confere com o cálculo em cascata da [[#Probabilidade da Intersecção]]: 3/5 × 2/4 = 3/10.
-    
-
 > [!info]- Ponte (Análise Combinatória — PDF 7 centralizado em RLM)
 > Para evitar duplicação entre as fichas de Estatística (Ficha 04, PDF 7 — 55 FGV) e RLM (Ficha 09), a teoria completa de contagem (PFC, permutações, arranjos, combinações e combinações completas) e as respectivas questões FGV ficam concentradas em [[P1 - Raciocínio Lógico#Análise Combinatória (Princípio Fundamental da Contagem, Arranjos, Combinações, Permutações)]]. Aqui em Estatística fica o uso aplicado ao cálculo de probabilidades (como [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q28]]).
 
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/893?indice=1&materia=882)
+
 ## Cálculo de Probabilidade a Partir de Áreas
-(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/9328?indice=1&materia=882)
+
+**A ideia em uma frase:** quando os resultados são pontos de um segmento ou de uma região, <mark style="background:#fff88f">medir substitui contar</mark>: divide-se a medida favorável pela medida total.
 
 Quando o espaço amostral é **contínuo** (um segmento de reta, uma região plana ou um sólido) e todos os pontos têm a mesma chance de escolha (**distribuição uniforme** no domínio), a probabilidade é a razão entre a medida favorável e a medida total (**probabilidade geométrica**):
 
@@ -1507,6 +1617,8 @@ $$P(A) = \frac{\text{Comprimento / Área / Volume de } A}{\text{Comprimento / Á
 
 - **Consequência direta (ponte com contínuas):** um ponto isolado tem área zero, logo $P(X = x_0) = 0$ — mesmo que o ponto pertença ao espaço amostral (ver [[#Axiomas de Kolmogorov e Propriedades]] e [[#Distribuições Contínuas]]).
 - **Aplicação típica em prova:** problemas de encontro em intervalos de tempo (quadrado $[0, T] \times [0, T]$ com faixa $|x - y| \le d$) ou áreas sob funções densidade de probabilidade (f.d.p.) triangulares/retangulares, onde a área total sob o gráfico vale sempre **$1$**.
+
+(https://www.tecconcursos.com.br/aulas/materias/61/assuntos/9328?indice=1&materia=882)
 
 ---
 
@@ -1517,12 +1629,9 @@ $$P(A) = \frac{\text{Comprimento / Área / Volume de } A}{\text{Comprimento / Á
 
 ## Variáveis Aleatórias Discretas: Esperança, Variância e Covariância
 
-**Jogo honesto / justo:** um jogo é matematicamente honesto quando o <mark style="background:#fff88f">valor esperado (esperança) do ganho líquido é zero</mark>: $E(\text{ganho}) = 0 \implies p_{\text{ganhar}} \cdot V_{\text{ganho}} = p_{\text{perder}} \cdot V_{\text{perda}}$.
+**A ideia em uma frase:** variável discreta assume valores que dá para contar; a prova pede <mark style="background:#fff88f">a conta da média e da variância</mark> ou o reconhecimento da distribuição pelo enunciado.
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q29 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Binomial: mais de um sucesso; a certa é "(D) 0,6875."
-> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q29]]
+**1. Esperança, variância e covariância**
 
 - **Função de Distribuição Acumulada (FDA):** $F(x) = P(X \le x)$ (monótona não decrescente, de $0$ a $1$; mediana é o valor com $F(\text{Med}) \ge 0{,}5$ e $P(X \ge \text{Med}) \ge 0{,}5$).
 - **Esperança Matemática ($\mu = E(X) = \sum x \cdot P(X = x)$) e Variância ($\sigma^2 = \text{Var}(X) = E(X^2) - [E(X)]^2$):**
@@ -1543,6 +1652,10 @@ $$P(X_1 = n_1, \dots, X_k = n_k) = \frac{N!}{n_1!\,n_2!\dots n_k!}\,p_1^{n_1} p_
 > [!warning]- Lupa: independência $\implies \text{Cov}=0$, mas a recíproca é FALSA!
 > Se $X$ e $Y$ são independentes, $\text{Cov}(X, Y) = 0$. Porém, $\text{Cov}(X, Y) = 0$ indica apenas **ausência de relação linear** — $X$ e $Y$ ainda podem ser dependentes de forma não linear (ex.: $Y = X^2$ com $X$ simétrica em torno de $0$).
 
+**Jogo honesto / justo:** um jogo é matematicamente honesto quando o <mark style="background:#fff88f">valor esperado (esperança) do ganho líquido é zero</mark>: $E(\text{ganho}) = 0 \implies p_{\text{ganhar}} \cdot V_{\text{ganho}} = p_{\text{perder}} \cdot V_{\text{perda}}$.
+
+**2. Qual distribuição usar**
+
 Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 1, 2, 3…). O que a banca testa, além das fórmulas, é **reconhecer no enunciado qual distribuição se aplica** — a palavra-chave que aparece no texto é a pista.
 
 | Distribuição | Quando usar (palavra-chave do enunciado) | P(X=k) | E(X) | V(X) |
@@ -1554,66 +1667,15 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 | **Poisson** | nº de eventos **num intervalo fixo** (tempo/espaço), taxa média λ conhecida, sem n definido | e^(-λ)·λᵏ/k! | λ | λ |
 | **Uniforme discreta** | todos os valores de a a b <mark style="background:rgba(255,0,0,0.25)">**igualmente prováveis**</mark> | 1/(b-a+1) | (a+b)/2 | [(b-a+1)²-1]/12 |
 
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q20 (gab. E · preliminar) e FCC 2026 · SEFAZ-CE (Gerais) · Q18 (gab. C · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q65 (gab. D · preliminar)
-> **Trecho usado:** "Poisson | nº de eventos num intervalo fixo (tempo/espaço), taxa média λ conhecida, sem n definido"
-> **Q20 (ISS Manaus, 2026) — como cobrou:** cálculo — Poisson λ = 3, "crítico" com 4 ou mais, primeiro crítico na 3ª hora; a certa é "(E) 0,1479"; a (D) para em P(X ≥ 4) = 0,35
-> **Como cobrou:** cálculo — Poisson com média de 10 processos por turno e filtro de 20% de urgentes (exatamente três processos, dois urgentes); a certa é "(C) 16 × e^−10" (P(N=3) × C(3,2)·0,2²·0,8)
-> **Como cobrou:** cálculo — Poisson com média de 2 fraudes por mês; a certa é «(D) 1 − e⁻²»
-> **Lastro:** Q20: PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q20]] · PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q18]] · PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q65]]
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q19 (gab. D · preliminar)
-> **Trecho usado:** "Binomial | n ensaios independentes, com reposição, mesma probabilidade p | C(n,k)·pᵏ·q^(n-k) | n·p | n·p·q"
-> **Como cobrou:** cálculo — 4 requisições, p = 10%, exatamente 2 com erro; a certa é "(D) 0,0486"; a (C) desloca a vírgula
-> **Lastro:** PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q19]]
-
 (q = 1-p em todas as linhas que usam q.)
-
-**Poisson como limite da Binomial:** <mark style="background:rgba(255,0,0,0.25)">quando n é muito grande e p é muito pequeno</mark> (evento raro), mantendo n·p = λ constante, a Binomial se aproxima da Poisson — é por isso que Poisson não tem "número de tentativas" explícito, só a taxa média λ.
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q29 (gab. C · preliminar)
-> **Trecho usado:** "Poisson como limite da Binomial: quando n é muito grande e p é muito pequeno"
-> **Como cobrou:** conceito — a certa é «(C) … Distribuição Binomial, com parâmetros n = 500 e p = 0,02, … aproximado pela Distribuição de Poisson, com parâmetro λ = n·p = 10»; (E) usa a binomial para o tempo até o primeiro sucesso
-> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q29]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q24 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Média de variável discreta; a certa é "(D) 0,0."
-> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q24]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q25 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Variância de variável discreta; a certa é "(A) 1,8."
-> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q25]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q28 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Poisson em intervalo de 2 minutos; a certa é "(A) 0,09."
-> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q28]]
-
-> [!tip]- Lupa: qual distribuição usar — o teste da "reposição" e do "intervalo"
-> **A ideia em uma frase:** primeiro pergunte "tem número fixo de tentativas ou é uma taxa por intervalo?"; se tem tentativas fixas, pergunte "é com ou sem reposição".
->
-> **Passo a passo de decisão:**
-> 1. O enunciado fala em **taxa média por intervalo de tempo/espaço** ("em média 3 clientes por hora", "2 defeitos por metro") sem número máximo de ocorrências? → **Poisson**.
-> 2. Tem um número fixo de tentativas (n) e cada uma é sucesso/fracasso? Vá para o passo 3.
-> 3. As tentativas são **independentes** (com reposição, ou população tão grande que reposição não importa)? → **Binomial**. São **sem reposição** de um grupo pequeno e finito? → **Hipergeométrica**.
-> 4. A pergunta é "quantas tentativas até o primeiro sucesso"? → **Geométrica**.
->
-> **O erro clássico:** aplicar Binomial num sorteio <mark style="background:rgba(255,0,0,0.25)">**sem reposição** de uma amostra pequena</mark> (é Hipergeométrica) — quando N é muito maior que n, a diferença entre repor ou não é desprezível e a banca pode aceitar a aproximação binomial, mas se N e n forem próximos, o erro é grosseiro. Outro erro: esquecer que <mark style="background:rgba(255,0,0,0.25)">**Poisson tem sempre E(X) = V(X) = λ**</mark> — se a questão der médias e variâncias diferentes chamando de Poisson, ou o enunciado está mal formulado ou a resposta é "não é Poisson".
-
-> [!warning]- 🎯 Meus erros neste heading (12/11/2026) — reconhecer a distribuição
-> **O que eu troquei (P19, P21, P22):** usei o **N do lote** como número de ensaios (n é quantas eu tiro), li **contagem total** como **espera até o 1º sucesso**, chamei de binomial um **sorteio único equiprovável** e dei à Poisson a variância da exponencial (1/λ).
-> **As três perguntas, nesta ordem:** tem número fixo de tentativas? (não → **Poisson**, taxa por intervalo) → as tentativas repõem? (sim → **binomial**; não → **hipergeométrica**) → a pergunta é "quantas até o 1º sucesso"? (**geométrica**). Um sorteio com todos os valores de a a b igualmente prováveis é **uniforme discreta** — não passa pelas perguntas.
-> **Os números que eu troquei:** na hipergeométrica E(X) = **n·S/N**; na Poisson **E = V = λ**, então desvio padrão = **√λ**; na exponencial (vizinho `# Distribuições Contínuas`) média **1/λ** e variância **1/λ²**.
-> **Ainda sem item:** Bernoulli e a variância da hipergeométrica.
->
-> > [!example]- 📊 Gráfico: binomial(n = 20; p = 0,20) e Poisson(λ = n·p = 4)
-> > ![[Grafico - binomial x Poisson.png]]
 
 > [!example] 📊 Figura: mapa de decisão — qual distribuição discreta escolher pelo enunciado
 > Figura ilustrativa (sem lastro). Fluxograma com as 4 perguntas em ordem + lembrete dos pares que mais geram confusão (Poisson × Exponencial e Binomial × Hipergeométrica).
 > ![[Grafico - mapa decisao distribuicoes discretas.svg]]
 
+**Poisson como limite da Binomial:** <mark style="background:rgba(255,0,0,0.25)">quando n é muito grande e p é muito pequeno</mark> (evento raro), mantendo n·p = λ constante, a Binomial se aproxima da Poisson — é por isso que Poisson não tem "número de tentativas" explícito, só a taxa média λ.
+
+**3. As distribuições em detalhe**
 
 > [!tip]- Distribuição de Bernoulli ($X \sim \text{Ber}(p)$)
 > - **Estrutura:** um **único ensaio** com apenas 2 resultados possíveis: **sucesso ($X = 1$)** com probabilidade $p$, ou **fracasso ($X = 0$)** com probabilidade complementar $q = 1 - p$.
@@ -1657,6 +1719,28 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 - **Binomial pelo complementar ("mais de um sucesso" — padrão AFRFB 2023 Q29)** *(PDF 10, p. 44)*:
   $$P(X > 1) = 1 - P(X = 0) - P(X = 1) = 1 - q^n - n \cdot p \cdot q^{n-1}$$
 
+**4. Pegadinhas e lupas**
+
+> [!tip]- Lupa: qual distribuição usar — o teste da "reposição" e do "intervalo"
+> **A ideia em uma frase:** primeiro pergunte "tem número fixo de tentativas ou é uma taxa por intervalo?"; se tem tentativas fixas, pergunte "é com ou sem reposição".
+>
+> **Passo a passo de decisão:**
+> 1. O enunciado fala em **taxa média por intervalo de tempo/espaço** ("em média 3 clientes por hora", "2 defeitos por metro") sem número máximo de ocorrências? → **Poisson**.
+> 2. Tem um número fixo de tentativas (n) e cada uma é sucesso/fracasso? Vá para o passo 3.
+> 3. As tentativas são **independentes** (com reposição, ou população tão grande que reposição não importa)? → **Binomial**. São **sem reposição** de um grupo pequeno e finito? → **Hipergeométrica**.
+> 4. A pergunta é "quantas tentativas até o primeiro sucesso"? → **Geométrica**.
+>
+> **O erro clássico:** aplicar Binomial num sorteio <mark style="background:rgba(255,0,0,0.25)">**sem reposição** de uma amostra pequena</mark> (é Hipergeométrica) — quando N é muito maior que n, a diferença entre repor ou não é desprezível e a banca pode aceitar a aproximação binomial, mas se N e n forem próximos, o erro é grosseiro. Outro erro: esquecer que <mark style="background:rgba(255,0,0,0.25)">**Poisson tem sempre E(X) = V(X) = λ**</mark> — se a questão der médias e variâncias diferentes chamando de Poisson, ou o enunciado está mal formulado ou a resposta é "não é Poisson".
+
+> [!warning]- 🎯 Meus erros neste heading (12/11/2026) — reconhecer a distribuição
+> **O que eu troquei (P19, P21, P22):** usei o **N do lote** como número de ensaios (n é quantas eu tiro), li **contagem total** como **espera até o 1º sucesso**, chamei de binomial um **sorteio único equiprovável** e dei à Poisson a variância da exponencial (1/λ).
+> **As três perguntas, nesta ordem:** tem número fixo de tentativas? (não → **Poisson**, taxa por intervalo) → as tentativas repõem? (sim → **binomial**; não → **hipergeométrica**) → a pergunta é "quantas até o 1º sucesso"? (**geométrica**). Um sorteio com todos os valores de a a b igualmente prováveis é **uniforme discreta** — não passa pelas perguntas.
+> **Os números que eu troquei:** na hipergeométrica E(X) = **n·S/N**; na Poisson **E = V = λ**, então desvio padrão = **√λ**; na exponencial (vizinho `# Distribuições Contínuas`) média **1/λ** e variância **1/λ²**.
+> **Ainda sem item:** Bernoulli e a variância da hipergeométrica.
+>
+> > [!example]- 📊 Gráfico: binomial(n = 20; p = 0,20) e Poisson(λ = n·p = 4)
+> > ![[Grafico - binomial x Poisson.png]]
+
 > [!tip]- Lupa FGV: atalhos de cálculo em Discretas (Q29/RFB 2023 + ERRO 06/12)
 > **A ideia em uma frase:** na FGV, "mais de um sucesso" resolve-se pelo **complementar** ($1 - P(0) - P(1)$), soma/diferença de V.A.s exige checar o sinal de $\pm 2ab\,\text{Cov}(X,Y)$, e Poisson com variância maior que a média é **sobredispersão**.
 >
@@ -1668,23 +1752,10 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 >
 > **O erro clássico:** esquecer de elevar $a$ e $b$ ao quadrado em $\text{Var}(aX \pm bY)$, confundir Binomial ($n$ fixo) com Binomial Negativa ($k$ sucessos fixos), ou esquecer o fator $(N-n)/(N-1)$ na variância da Hipergeométrica.
 
-> [!example]- Cobrado em prova (FGV, 36 questões do PDF Est. 9 — Variáveis Discretas)
-> - **V.A. Discreta (1):** ATRFB 2023 (distribuição de probabilidade, gab. B = 20%, p. 18).
-> - **Esperança / Tendência Central (12):** ATRFB 2023 ($E = 30$ reais, gab. C, p. 45) · PC-AM 2022 (gab. E, p. 46) · SEFAZ-BA 2022 ($E = 6{,}2$, gab. D, p. 47) · **SEFAZ-AM 2022 (Q24)** ($E = 0{,}0$, gab. D, p. 48) · TCE-TO 2022 ($0{,}3$, gab. C, p. 49) · TRT-16 MA 2022 ($8{,}1$ e $10$, gab. A, p. 50) · TRT-13 PB 2022 (I e II, gab. B, p. 55) · Senado 2022 ($13$ reais, gab. B, p. 56) · TJDFT 2022 (decisão de produção por esperança, gab. C, p. 57) · ALE-RO 2018 ($0$, gab. D, p. 58) · COMPESA 2018 ($86{,}12$ L, gab. B, p. 59) · MP-BA 2017 (indiferente se $p=0{,}70$, gab. D, p. 60).
-> - **Variância e Desvio-Padrão (13):** TCE-PI 2025 ($4{,}2$, gab. E, p. 100) · Pref. SJC 2024 (momentos, gab. A, p. 101) · TJ-SE 2023 ($0$ e $100$, gab. C, p. 102) · Câmara 2023 (f.p. discreta, gab. A, p. 103) · Câmara 2023 ($3{,}2$, gab. C, p. 104) · **SEFAZ-AM 2022 (Q25)** ($1{,}8$, gab. A, p. 105) · TRT-16 MA 2022 ($8{,}8$, gab. E, p. 106) · TRT-13 PB 2022 ($45{,}8$, gab. D, p. 107) · TRT-13 PB 2022 ($150$, gab. A, p. 108) · FUNSAÚDE-CE 2021 ($3{,}2$, gab. D, p. 109) · IMBEL 2021 ($0{,}65$ e $0{,}1525$, gab. C, p. 110) · FUNSAÚDE-CE 2021 ($10$ e $98$, gab. D, p. 112) · ALE-RO 2018 ($1$, gab. C, p. 113).
-> - **Covariância e Correlação (3):** Câmara 2023 (afirmativas sobre correlação, gab. D, p. 137) · TCU 2021 ($\text{Cov} = 0$, gab. D, p. 139) · TJ-AL 2018 (variáveis $X, Y, W$, gab. B, p. 140).
-> - **Variância da Soma e Diferença (6):** TJ-SE 2023 ($5$, gab. D, p. 148) · MPE-SC 2022 ($12$, gab. E, p. 148) · IBGE 2017 ($X$ e $Y$ negativamente correlacionadas, gab. E, p. 149) · MP-BA 2017 ($306$, gab. C, p. 150) · IBGE 2016 (gab. B, p. 152) · TJ-BA 2014 ($\rho(X,Z)=0{,}75$ e $\text{Var}(Z+Y)=53$, gab. A, p. 154).
-> - **CV e Variância Relativa (1):** TJ-SE 2023 (coeficiente de variação, gab. C, p. 159).
-
-> [!example]- Cobrado em prova (FGV, 37 questões do PDF Est. 10 — Distribuições Discretas)
-> - **Uniforme Discreta (1):** FUNSAÚDE-CE 2021 (identificação da Uniforme, gab. B, p. 7).
-> - **Binomial (21):** TCE-PE 2025 ($4{,}9\%$, gab. C, p. 33) · CGE-SP 2025 ($0{,}25$, gab. C, p. 34) · TRT-24 MS 2025 ($18\%$, gab. B, p. 35) · CNU 2025 ($91/243$, gab. D, p. 37) · TCE-PI 2025 ($0{,}35$, gab. C, p. 39) · Pref. SJC 2024 (gab. C, p. 40) · TJ-SE 2023 ($25$, gab. B, p. 41) · TJ-SE 2023 Adaptada (Certo, p. 42) · Câmara 2023 ($0{,}20$, gab. E, p. 42) · BANESTES 2023 ($0{,}751$ e $0{,}839$, gab. C, p. 43) · **AFRFB 2023 (Q29)** ($P(X > 1) = 11/16 = 0{,}6875$, gab. D, p. 44) · SEFAZ-MG 2023 ($14\%$, gab. A, p. 45) · TRT-16 MA 2022 ($2{,}5$, gab. D, p. 46) · SEFAZ-ES 2021 ($0{,}34$, gab. A, p. 47) · EPE 2022 ($0{,}98$, gab. E, p. 48) · EPE 2022 ($14{,}5\%$, gab. A, p. 49) · TCU 2021 ($25$, gab. C, p. 50) · TJDFT 2022 (gab. A, p. 51) · FUNSAÚDE-CE 2021 ($np$ e $np(1-p)$, gab. A, p. 54) · ALE-RO 2018 ($18{,}75\%$, gab. D, p. 55) · TJ-AL 2018 (8 pessoas, gab. A, p. 56).
-> - **Geométrica (4):** DPE-RJ 2018 (falta de memória: $P(X=20 \mid X>18) = 0{,}16$, gab. D, p. 70) · SEFAZ-MT 2023 ($45\%$ e $50\%$, gab. D, p. 71) · TRT-16 MA 2022 (I, II e III, gab. E, p. 72) · FUNSAÚDE-CE 2021 (identificação da geométrica, gab. C, p. 74).
-> - **Hipergeométrica (1):** TJ-AL 2017 ($14/22$, gab. C, p. 89).
-> - **Poisson (10):** TRT-24 MS 2025 ($0{,}012$, gab. A, p. 107) · TCE-ES 2023 (anulada, p. 108) · TCE-ES 2022 ($1 - 5e^{-2}$, gab. A, p. 109) · TCE-ES 2022 (**sobredispersão** $R > 2$, gab. A, p. 110) · MPE-SC 2022 ($8{,}5e^{-3}$, gab. D, p. 111) · EPE 2022 (média igual à variância e modelo para eventos raros, gab. C, p. 112) · TRT-16 MA 2022 (identificação de Poisson, gab. E, p. 113) · TRT-16 MA 2022 ($0{,}195$, gab. B, p. 115) · Pref. Paulínia AFT 2021 ($30e^{-0{,}6}$, gab. E, p. 117) · MP-BA 2017 (gab. D, p. 117).
-
-
----
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q29 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Binomial: mais de um sucesso; a certa é "(D) 0,6875."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q29]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q26 (gab. C · oficial)
 > **Trecho usado:** "Esperança Matemática ($\mu = E(X) = \sum x \cdot P(X = x)$)"
@@ -1706,21 +1777,80 @@ Variável aleatória **discreta** assume valores **enumeráveis** (contagem: 0, 
 > **Como cobrou:** Distribuição Binomial — variância máxima — Não lembrar que o máximo de $p(1-p)$ ocorre sempre em $p = 1/2$ ($0,25$); a certa é "(B) 10."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q14]]
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q24 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Média de variável discreta; a certa é "(D) 0,0."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q24]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q25 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Variância de variável discreta; a certa é "(A) 1,8."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q25]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q28 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Poisson em intervalo de 2 minutos; a certa é "(A) 0,09."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q28]]
+
+> [!example]- Cobrado em prova (FGV, 36 questões do PDF Est. 9 — Variáveis Discretas)
+> - **V.A. Discreta (1):** ATRFB 2023 (distribuição de probabilidade, gab. B = 20%, p. 18).
+> - **Esperança / Tendência Central (12):** ATRFB 2023 ($E = 30$ reais, gab. C, p. 45) · PC-AM 2022 (gab. E, p. 46) · SEFAZ-BA 2022 ($E = 6{,}2$, gab. D, p. 47) · **SEFAZ-AM 2022 (Q24)** ($E = 0{,}0$, gab. D, p. 48) · TCE-TO 2022 ($0{,}3$, gab. C, p. 49) · TRT-16 MA 2022 ($8{,}1$ e $10$, gab. A, p. 50) · TRT-13 PB 2022 (I e II, gab. B, p. 55) · Senado 2022 ($13$ reais, gab. B, p. 56) · TJDFT 2022 (decisão de produção por esperança, gab. C, p. 57) · ALE-RO 2018 ($0$, gab. D, p. 58) · COMPESA 2018 ($86{,}12$ L, gab. B, p. 59) · MP-BA 2017 (indiferente se $p=0{,}70$, gab. D, p. 60).
+> - **Variância e Desvio-Padrão (13):** TCE-PI 2025 ($4{,}2$, gab. E, p. 100) · Pref. SJC 2024 (momentos, gab. A, p. 101) · TJ-SE 2023 ($0$ e $100$, gab. C, p. 102) · Câmara 2023 (f.p. discreta, gab. A, p. 103) · Câmara 2023 ($3{,}2$, gab. C, p. 104) · **SEFAZ-AM 2022 (Q25)** ($1{,}8$, gab. A, p. 105) · TRT-16 MA 2022 ($8{,}8$, gab. E, p. 106) · TRT-13 PB 2022 ($45{,}8$, gab. D, p. 107) · TRT-13 PB 2022 ($150$, gab. A, p. 108) · FUNSAÚDE-CE 2021 ($3{,}2$, gab. D, p. 109) · IMBEL 2021 ($0{,}65$ e $0{,}1525$, gab. C, p. 110) · FUNSAÚDE-CE 2021 ($10$ e $98$, gab. D, p. 112) · ALE-RO 2018 ($1$, gab. C, p. 113).
+> - **Covariância e Correlação (3):** Câmara 2023 (afirmativas sobre correlação, gab. D, p. 137) · TCU 2021 ($\text{Cov} = 0$, gab. D, p. 139) · TJ-AL 2018 (variáveis $X, Y, W$, gab. B, p. 140).
+> - **Variância da Soma e Diferença (6):** TJ-SE 2023 ($5$, gab. D, p. 148) · MPE-SC 2022 ($12$, gab. E, p. 148) · IBGE 2017 ($X$ e $Y$ negativamente correlacionadas, gab. E, p. 149) · MP-BA 2017 ($306$, gab. C, p. 150) · IBGE 2016 (gab. B, p. 152) · TJ-BA 2014 ($\rho(X,Z)=0{,}75$ e $\text{Var}(Z+Y)=53$, gab. A, p. 154).
+> - **CV e Variância Relativa (1):** TJ-SE 2023 (coeficiente de variação, gab. C, p. 159).
+
+> [!example]- Cobrado em prova (FGV, 37 questões do PDF Est. 10 — Distribuições Discretas)
+> - **Uniforme Discreta (1):** FUNSAÚDE-CE 2021 (identificação da Uniforme, gab. B, p. 7).
+> - **Binomial (21):** TCE-PE 2025 ($4{,}9\%$, gab. C, p. 33) · CGE-SP 2025 ($0{,}25$, gab. C, p. 34) · TRT-24 MS 2025 ($18\%$, gab. B, p. 35) · CNU 2025 ($91/243$, gab. D, p. 37) · TCE-PI 2025 ($0{,}35$, gab. C, p. 39) · Pref. SJC 2024 (gab. C, p. 40) · TJ-SE 2023 ($25$, gab. B, p. 41) · TJ-SE 2023 Adaptada (Certo, p. 42) · Câmara 2023 ($0{,}20$, gab. E, p. 42) · BANESTES 2023 ($0{,}751$ e $0{,}839$, gab. C, p. 43) · **AFRFB 2023 (Q29)** ($P(X > 1) = 11/16 = 0{,}6875$, gab. D, p. 44) · SEFAZ-MG 2023 ($14\%$, gab. A, p. 45) · TRT-16 MA 2022 ($2{,}5$, gab. D, p. 46) · SEFAZ-ES 2021 ($0{,}34$, gab. A, p. 47) · EPE 2022 ($0{,}98$, gab. E, p. 48) · EPE 2022 ($14{,}5\%$, gab. A, p. 49) · TCU 2021 ($25$, gab. C, p. 50) · TJDFT 2022 (gab. A, p. 51) · FUNSAÚDE-CE 2021 ($np$ e $np(1-p)$, gab. A, p. 54) · ALE-RO 2018 ($18{,}75\%$, gab. D, p. 55) · TJ-AL 2018 (8 pessoas, gab. A, p. 56).
+> - **Geométrica (4):** DPE-RJ 2018 (falta de memória: $P(X=20 \mid X>18) = 0{,}16$, gab. D, p. 70) · SEFAZ-MT 2023 ($45\%$ e $50\%$, gab. D, p. 71) · TRT-16 MA 2022 (I, II e III, gab. E, p. 72) · FUNSAÚDE-CE 2021 (identificação da geométrica, gab. C, p. 74).
+> - **Hipergeométrica (1):** TJ-AL 2017 ($14/22$, gab. C, p. 89).
+> - **Poisson (10):** TRT-24 MS 2025 ($0{,}012$, gab. A, p. 107) · TCE-ES 2023 (anulada, p. 108) · TCE-ES 2022 ($1 - 5e^{-2}$, gab. A, p. 109) · TCE-ES 2022 (**sobredispersão** $R > 2$, gab. A, p. 110) · MPE-SC 2022 ($8{,}5e^{-3}$, gab. D, p. 111) · EPE 2022 (média igual à variância e modelo para eventos raros, gab. C, p. 112) · TRT-16 MA 2022 (identificação de Poisson, gab. E, p. 113) · TRT-16 MA 2022 ($0{,}195$, gab. B, p. 115) · Pref. Paulínia AFT 2021 ($30e^{-0{,}6}$, gab. E, p. 117) · MP-BA 2017 (gab. D, p. 117).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q20 (gab. E · preliminar) e FCC 2026 · SEFAZ-CE (Gerais) · Q18 (gab. C · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q65 (gab. D · preliminar)
+> **Trecho usado:** "Poisson | nº de eventos num intervalo fixo (tempo/espaço), taxa média λ conhecida, sem n definido"
+> **Q20 (ISS Manaus, 2026) — como cobrou:** cálculo — Poisson λ = 3, "crítico" com 4 ou mais, primeiro crítico na 3ª hora; a certa é "(E) 0,1479"; a (D) para em P(X ≥ 4) = 0,35
+> **Como cobrou:** cálculo — Poisson com média de 10 processos por turno e filtro de 20% de urgentes (exatamente três processos, dois urgentes); a certa é "(C) 16 × e^−10" (P(N=3) × C(3,2)·0,2²·0,8)
+> **Como cobrou:** cálculo — Poisson com média de 2 fraudes por mês; a certa é «(D) 1 − e⁻²»
+> **Lastro:** Q20: PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q20]] · PDF p. 5 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q18]] · PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q65]]
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q19 (gab. D · preliminar)
+> **Trecho usado:** "Binomial | n ensaios independentes, com reposição, mesma probabilidade p | C(n,k)·pᵏ·q^(n-k) | n·p | n·p·q"
+> **Como cobrou:** cálculo — 4 requisições, p = 10%, exatamente 2 com erro; a certa é "(D) 0,0486"; a (C) desloca a vírgula
+> **Lastro:** PDF p. 6 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q19]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q29 (gab. C · preliminar)
+> **Trecho usado:** "Poisson como limite da Binomial: quando n é muito grande e p é muito pequeno"
+> **Como cobrou:** conceito — a certa é «(C) … Distribuição Binomial, com parâmetros n = 500 e p = 0,02, … aproximado pela Distribuição de Poisson, com parâmetro λ = n·p = 10»; (E) usa a binomial para o tempo até o primeiro sucesso
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q29]]
+
+---
+
 # Distribuições Contínuas
 - [ ] status [dom:: 2] [peso:: 9.9] [prova:: 2]
 
-*Fonte: Estratégia Concursos, "Resumo das Variáveis Aleatórias Contínuas" (ISS-BH).*
+**A ideia em uma frase:** em variável contínua, <mark style="background:#fff88f">probabilidade é área sob a curva</mark>; por isso um valor exato tem probabilidade zero e só interessa o intervalo.
 
 Variável aleatória **contínua** assume qualquer valor dentro de um intervalo (não dá pra enumerar). Usa **função densidade de probabilidade (f.d.p.)** em vez da função de probabilidade discreta — a f.d.p. nunca é negativa e a **área total sob a curva vale 1 (100%)**. Consequência importante: **P(X = um valor exato) = 0** sempre; só faz sentido calcular P(a < X < b), a área entre dois pontos.
+
+**1. Uniforme e exponencial**
 
 **Uniforme contínua:** f(x) = 1/(b-a) para a≤x≤b (densidade constante — mesma "altura" em todo o intervalo). E(X) = (a+b)/2, V(X) = (b-a)²/12. Probabilidade de um sub-intervalo = proporção do comprimento (ex.: X uniforme em [0,50], P(X>20) = 30/50 = 0,6).
 
 **Exponencial:** f(x) = λ·e^(-λx), x≥0; F(x) = 1 - e^(-λx) (função acumulada). E(X) = 1/λ, V(X) = 1/λ². <mark class="prova" style="background:rgba(0,170,170,0.28)">Modela **tempo até o próximo evento**</mark> (fila, falha de equipamento). Liga direto com a Poisson: se o número de eventos por intervalo segue Poisson(λ), o **tempo entre eventos** segue Exponencial(λ) — mesma taxa λ, duas perguntas diferentes (quantos eventos × quanto tempo até o próximo).
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q11 (gab. E · preliminar)
-> **Trecho usado:** "Modela tempo até o próximo evento (fila, falha de equipamento). Liga direto com a Poisson: se o número de eventos por intervalo segue Poisson(λ), o…"
-> **Como cobrou:** conceito — componente que já funciona 500 horas, com vida exponencial; a certa é "(E) é exatamente a mesma, pois a distribuição assume que a chance de falha futura não depende do tempo que já passou". A nota traz a exponencial (tempo até o próximo evento), não a falta de memória; as erradas falam em tempo máximo fixo (A), desgaste (C) e qualidade (D)
-> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q11]]
+> [!tip]- Exponencial: falta de memória, confiabilidade e propriedades
+> - **Propriedade da falta de memória (sem memória):** o tempo futuro de espera não depende do tempo que já decorreu sem falha:
+>   $$P(X > t + s \mid X > s) = P(X > t) = e^{-\lambda t}$$
+> - **Confiabilidade / Sobrevivência:** $R(x) = P(X \ge x) = 1 - F(x) = e^{-\lambda x}$. Para $n$ componentes **independentes e redundantes** (em paralelo — só falha se todos falharem), $F_{\text{sistema}}(x) = \prod_{i=1}^n F_i(x)$.
+> - **Identidade útil:** na Exponencial, $\sigma = \mu = \frac{1}{\lambda}$, logo o Coeficiente de Variação é sempre **$CV = 1$ ($100\%$)** para qualquer $\lambda > 0$.
+> - **Transformação de escala e mínimo:**
+>   - Se $X \sim \text{Exp}(\lambda)$ e $Y = k \cdot X$ ($k > 0$), então $Y \sim \text{Exp}(\lambda / k)$.
+>   - O **mínimo** de $n$ exponenciais independentes ($Z = \min\{X_1, \dots, X_n\}$) segue $\text{Exp}(\lambda_1 + \dots + \lambda_n)$.
+>   - **Pegadinha clássica:** a *soma* de exponenciais independentes **não** segue distribuição Exponencial (segue Erlang / Gama). Além disso, ajuste sempre $x$ e $\lambda$ para a **mesma unidade de tempo** antes de calcular $e^{-\lambda x}$.
+> **Lastro:** Estratégia Concursos LDI Estatística, Aula 12 (Distribuições Contínuas), p. 24–31 e 144.
+
+**2. Normal**
 
 **Normal (Gaussiana):** a distribuição contínua mais cobrada em prova. Simétrica em torno da média μ, parametrizada por μ e σ² (ou σ).
 
@@ -1742,18 +1872,6 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 >
 > **O erro clássico:** usar variância (σ²) no lugar de desvio padrão (σ) direto na fórmula de Z — Z = (X-μ)/σ, nunca /σ². Outro erro: esquecer que a tabela normal padrão geralmente só dá a área de 0 até Z (metade da curva) — para P(X>valor) ou P(a<X<b) é preciso somar/subtrair 0,5 (metade da curva) conforme o caso, olhando o desenho antes de decidir a conta.
 
-
-> [!tip]- Exponencial: falta de memória, confiabilidade e propriedades
-> - **Propriedade da falta de memória (sem memória):** o tempo futuro de espera não depende do tempo que já decorreu sem falha:
->   $$P(X > t + s \mid X > s) = P(X > t) = e^{-\lambda t}$$
-> - **Confiabilidade / Sobrevivência:** $R(x) = P(X \ge x) = 1 - F(x) = e^{-\lambda x}$. Para $n$ componentes **independentes e redundantes** (em paralelo — só falha se todos falharem), $F_{\text{sistema}}(x) = \prod_{i=1}^n F_i(x)$.
-> - **Identidade útil:** na Exponencial, $\sigma = \mu = \frac{1}{\lambda}$, logo o Coeficiente de Variação é sempre **$CV = 1$ ($100\%$)** para qualquer $\lambda > 0$.
-> - **Transformação de escala e mínimo:**
->   - Se $X \sim \text{Exp}(\lambda)$ e $Y = k \cdot X$ ($k > 0$), então $Y \sim \text{Exp}(\lambda / k)$.
->   - O **mínimo** de $n$ exponenciais independentes ($Z = \min\{X_1, \dots, X_n\}$) segue $\text{Exp}(\lambda_1 + \dots + \lambda_n)$.
->   - **Pegadinha clássica:** a *soma* de exponenciais independentes **não** segue distribuição Exponencial (segue Erlang / Gama). Além disso, ajuste sempre $x$ e $\lambda$ para a **mesma unidade de tempo** antes de calcular $e^{-\lambda x}$.
-> **Lastro:** Estratégia Concursos LDI Estatística, Aula 12 (Distribuições Contínuas), p. 24–31 e 144.
-
 > [!tip]- Normal: combinações lineares e Aproximação da Binomial
 > - **Soma e diferença de Normais independentes:** se $X_1 \sim N(\mu_1, \sigma_1^2)$ e $X_2 \sim N(\mu_2, \sigma_2^2)$ são independentes:
 >   - $X_1 + X_2 \sim N(\mu_1 + \mu_2,\ \sigma_1^2 + \sigma_2^2)$
@@ -1762,6 +1880,8 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 > - **Aproximação da Binomial pela Normal (via TCL):** para $X \sim B(n, p)$ com $n$ grande ($np \ge 5$ e $nq \ge 5$), aproxima-se por:
 >   $$Y \sim N\big(\mu = np,\ \sigma^2 = np(1-p)\big)$$
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 12 (Distribuições Contínuas), p. 98–106.
+
+**3. Distribuições derivadas da normal e resultados de amostra**
 
 > [!tip]- Distribuições derivadas da Normal: Qui-Quadrado ($\chi^2$), t de Student ($t$) e F de Snedecor ($F$)
 > | Distribuição | Construção | Forma e Suporte | Média e Variância | Relações-chave de prova |
@@ -1772,20 +1892,6 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 >
 > - **Lupa (Cebraspe/FGV):** Se $X, Y \sim N(0, 1)$ independentes, então $\frac{X}{Y} \sim t_1 \equiv \text{Cauchy}$ (não confundir com Normal!). E se a questão pedir a média de $F_{k_1, k_2}$, ignore $k_1$ — ela depende exclusivamente do grau de liberdade do **denominador** ($k_2$).
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 12 (Distribuições Contínuas), p. 121–125, 134–141 e 145–147.
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q30 (gab. C · oficial)
-> **Trecho usado:** o pivô (n−1)S²/σ² ~ qui-quadrado com n−1 g.l. (item III) e a média amostral normal com variância σ²/n (item I). ⚠️ A independência entre a média amostral e Q na população normal, que derruba o item II, não tem lastro no cofre.
-> **Como cobrou:** conceito — Distribuição da média e da variância amostral (normal); a certa é "(C) I e III, apenas."
-> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
-
-> [!tip]- Lupa de prova: Distribuição da média e da variância amostral (normal)
-> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 6 entrada(s) suas no caderno de erros.
-> **A armadilha:** I e III: X̄ é normal com variância σ²/n e Q/σ² é qui-quadrado com n − 1 g.l. II erra: na população normal, X̄ e Q são independentes.
-> **Como resolver:** volte ao trecho da nota: "Qui-Quadrado".
-
-> [!info]- Ponte do cofre: TCL, Binomial e Inferência
-> - A aproximação da Binomial pela Normal e o uso da tabela $t_{n-1}$ em amostras pequenas ($n < 30$, $\sigma$ desconhecido) conectam-se diretamente a [[MATERIAS/P1 - Estatística#Amostragem e Intervalos de Confiança]].
-> - A distribuição $F$ e a $\chi^2$ fundamentam os testes de variância e ANOVA em [[MATERIAS/P1 - Estatística#Testes de Hipóteses]].
 
 **Complementos do curso RFB e recalibração FGV** *(Estratégia RFB · Estatística, PDF 11 — Distribuições Contínuas, p. 15–144)*
 
@@ -1810,6 +1916,16 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 >
 > **O erro clássico:** dizer que $\bar{X}$ e $S^2$ são dependentes na Normal (Q30, falso), usar $n$ graus de liberdade em $Q/\sigma^2$ (o certo é $n-1$), ou esquecer de inverter $m/n$ ao simplificar $F$.
 
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q30 (gab. C · oficial)
+> **Trecho usado:** o pivô (n−1)S²/σ² ~ qui-quadrado com n−1 g.l. (item III) e a média amostral normal com variância σ²/n (item I). ⚠️ A independência entre a média amostral e Q na população normal, que derruba o item II, não tem lastro no cofre.
+> **Como cobrou:** conceito — Distribuição da média e da variância amostral (normal); a certa é "(C) I e III, apenas."
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q30]]
+
+> [!tip]- Lupa de prova: Distribuição da média e da variância amostral (normal)
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 6 entrada(s) suas no caderno de erros.
+> **A armadilha:** I e III: X̄ é normal com variância σ²/n e Q/σ² é qui-quadrado com n − 1 g.l. II erra: na população normal, X̄ e Q são independentes.
+> **Como resolver:** volte ao trecho da nota: "Qui-Quadrado".
+
 > [!example]- Cobrado em prova (FGV, 53 questões do PDF Est. 11 — Distribuições Contínuas)
 > - **Uniforme Contínua (9):** CGE-SC 2023 ($E=1/2$, $V=1/12$, gab. C, p. 15) · BANESTES 2023 ($1$, gab. A, p. 15) · TCE-ES 2022 (gab. A, p. 16) · EPE 2022 ($3{,}0$, gab. B, p. 17) · Pref. Manaus 2021 (I, II e III, gab. C, p. 18) · ALE-RO 2018 (I, II e III, gab. D, p. 19) · ALE-RO 2018 (uniforme em $(0,1)$, gab. A, p. 19) · FUNSAÚDE-CE 2021 (exponencial $\lambda=2$, gab. D, p. 33) · IBGE 2016 (gab. A, p. 36).
 > - **Exponencial (12):** TRT-24 MS 2025 (gab. C, p. 46) · TRT-24 MS 2025 (eventos em $t$ horas, gab. A, p. 47) · BANESTES 2023 ($29$ meses, gab. C, p. 49) · TJ-SE 2023 Adaptada (Errado, p. 50) · TCE-TO 2022 ($4$, gab. D, p. 50) · Pref. Manaus 2021 (I e II, gab. B, p. 51) · TCE-TO 2022 (Exponencial, gab. E, p. 52) · TRT-16 MA 2022 ($V = 1/\lambda^2$, gab. C, p. 52) · TRT-13 PB 2022 (V, V, V, gab. E, p. 53) · TRT-13 PB 2022 (soma de $n$ exponenciais $\sim$ **Gama($n, \lambda$)**, gab. B, p. 54) · AMAZUL 2026 ($0{,}162$, gab. A, p. 77) · EPE 2022 ($4960{,}00$, gab. C, p. 78).
@@ -1819,6 +1935,16 @@ Variável aleatória **contínua** assume qualquer valor dentro de um intervalo 
 > - **t de Student (4):** TJ-SE 2023 (gab. B, p. 131) · ALE-RO 2018 (gab. C, p. 132) · TJ-AL 2018 Adaptada (Errado, p. 133) · MPE-BA 2017 Adaptada (Errado, p. 134).
 > - **F de Snedecor (3):** TRT-16 MA 2022 ($mX/nY \sim F_{n,m}$, gab. D, p. 141) · TJ-AL 2017 ($3X_5 - 2X_2 \sim N(0, 13)$, gab. D, p. 143) · MPE-BA 2017 (gab. D, p. 144).
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q11 (gab. E · preliminar)
+> **Trecho usado:** "Modela tempo até o próximo evento (fila, falha de equipamento). Liga direto com a Poisson: se o número de eventos por intervalo segue Poisson(λ), o…"
+> **Como cobrou:** conceito — componente que já funciona 500 horas, com vida exponencial; a certa é "(E) é exatamente a mesma, pois a distribuição assume que a chance de falha futura não depende do tempo que já passou". A nota traz a exponencial (tempo até o próximo evento), não a falta de memória; as erradas falam em tempo máximo fixo (A), desgaste (C) e qualidade (D)
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q11]]
+
+> [!info]- Ponte do cofre: TCL, Binomial e Inferência
+> - A aproximação da Binomial pela Normal e o uso da tabela $t_{n-1}$ em amostras pequenas ($n < 30$, $\sigma$ desconhecido) conectam-se diretamente a [[MATERIAS/P1 - Estatística#Amostragem e Intervalos de Confiança]].
+> - A distribuição $F$ e a $\chi^2$ fundamentam os testes de variância e ANOVA em [[MATERIAS/P1 - Estatística#Testes de Hipóteses]].
+
+*Fonte: Estratégia Concursos, "Resumo das Variáveis Aleatórias Contínuas" (ISS-BH).*
 
 ## Variáveis Aleatórias Contínuas e Desigualdade de Chebyshev
 
@@ -1894,6 +2020,10 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 
 ### Amostragem Não Probabilística (escolha sem probabilidade conhecida de seleção)
 
+**A ideia em uma frase:** se não há sorteio com chance conhecida, a amostra é <mark style="background:#fff88f">não probabilística</mark>; com sorteio, dá para estimar a população com margem de erro.
+
+**1. Como escolher a amostra**
+
 - **Conveniência (acessibilidade):** seleciona quem está mais próximo/acessível; sem rigor estatístico.
 - **Julgamento (intencional):** pesquisador escolhe segundo **critério próprio**.
 - **Cotas:** respeita as **proporções** dos subgrupos da população (como na estratificada proporcional), **mas** a seleção final dentro de cada cota é **não probabilística**.
@@ -1904,16 +2034,15 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 > [!warning]- Lupa: pegadinha clássica de FGV e CESPE — Cotas é NÃO probabilística!
 > Embora a amostragem por **cotas** use proporções conhecidas da população, falta o sorteio aleatório dentro dos subgrupos. Portanto: AAS, Sistemática, Estratificada e Conglomerados = **probabilísticas**; Cotas = **NÃO probabilística**.
 
-> [!example] 📊 Figura: amostragem probabilística (4 técnicas) e interpretação frequentista do Intervalo de Confiança
-> Figura ilustrativa (sem lastro). À esquerda: contraste visual entre Estratificada (homogêneo dentro, sorteia de todos) e Conglomerados (heterogêneo dentro, sorteia alguns grupos inteiros). À direita: 95% dos ICs construídos capturam o $\mu$ fixo, e como $n$ e $(1-\alpha)$ alteram a largura do intervalo.
-> ![[Grafico - amostragem e intervalo confianca.svg]]
+**Complementos do curso RFB e recalibração FGV — Amostragem e Lei dos Grandes Números** *(Estratégia RFB · Estatística, PDF 12 — Amostragem e Lei dos Grandes Números, p. 3–76)*
 
-> [!tip]- Foco FCC (SEFAZ-RS): amostragem e IC na prática da auditoria fiscal
-> - **Estratificada na fiscalização:** dividir notas fiscais por **faixa de valor** (pequenas, médias, grandes) — cada faixa é homogênea por dentro e o auditor sorteia notas de **todas** as faixas (garantindo cobertura nas notas de alto valor).
-> - **Conglomerados na fiscalização:** escolher aleatoriamente **algumas filiais ou meses** (cada um contendo operações variadas) e auditar **100%** das notas daqueles grupos selecionados.
-> - **Relação quadrática no tamanho da amostra ($n \propto 1/e^2$):** para **reduzir a margem de erro pela metade** mantendo o mesmo nível de confiança, a FCC cobra direto que é preciso **quadruplicar ($4\times$)** o tamanho da amostra $n$ (não dobrar!).
+- **Alocação na Amostragem Estratificada** *(p. 20–30)*:
+  - **Uniforme:** $n_i = n / L$ (mesmo tamanho em todos os $L$ estratos).
+  - **Proporcional:** $n_i = n \cdot \frac{N_i}{N}$ (proporcional ao tamanho do estrato; amostra autoponderada).
+  - **Ótima de Neyman:** minimiza a variância de $\bar{x}_{\text{est}}$ para $n$ fixo alocando mais unidades nos estratos **maiores e mais heterogêneos**: $n_i = n \cdot \frac{N_i S_i}{\sum_{j=1}^L N_j S_j}$ (com custos distintos $c_i$, divide-se por $\sqrt{c_i}$).
+- **Lei dos Grandes Números (LGN)** *(p. 3–13)*: para variáveis aleatórias i.i.d. com média $\mu$, à medida que $n \to \infty$, a média amostral $\bar{X}_n$ converge para $\mu$ — **em probabilidade** (LGN Fraca: $\lim_{n\to\infty} P(|\bar{X}_n - \mu| > \varepsilon) = 0$) e **quase certamente** (LGN Forte). ⚠️ Não confundir **LGN** (diz que $\bar{X}_n$ converge para o **valor** $\mu$) com **TCL** (diz que a **distribuição** padronizada de $\bar{X}_n$ converge para a **Normal**).
 
-*Fonte: Estratégia Concursos, "Resumo sobre Distribuição Amostral" (ISS-BH), mais fórmulas-padrão de intervalo de confiança.*
+**2. Da amostra para a população: a distribuição da média e da proporção**
 
 **Distribuição amostral da média:** se tiramos várias amostras de tamanho n de uma população com média μ e variância σ², a média de cada amostra (x̄) também é uma variável aleatória, com **E(X̄) = μ** e **Var(X̄) = σ²/n** (população infinita, ou amostragem com reposição) — o **erro padrão** da média é √(σ²/n) = σ/√n. Quanto maior n, menor a dispersão de x̄ em torno de μ.
 
@@ -1921,32 +2050,13 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 
 **Distribuição amostral da proporção:** E(p̂) = p, Var(p̂) = p(1-p)/n — mesma lógica da média, aplicada a uma proporção amostral.
 
+**3. O intervalo de confiança**
+
 **Intervalo de Confiança (IC) para a média:**
 - σ **conhecido** (ou n≥30, usando s no lugar de σ pelo TCL): **<mark class="prova" style="background:rgba(0,170,170,0.28)">IC = x̄ ± z_(α/2) · (σ/√n)</mark>**
 - σ **desconhecido** e n<30 (população normal): **IC = x̄ ± t_(α/2, n-1) · (s/√n)**, com n-1 graus de liberdade
 
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q24 (gab. C · preliminar)
-> **Trecho usado:** "σ conhecido (ou n≥30, usando s no lugar de σ pelo TCL): IC = x̄ ± z(α/2) · (σ/√n)"
-> **Como cobrou:** cálculo — n = 400, x̄ = 100, σ = 20, z = 1,96; a certa é "(C) [98,04; 101,96]"; a (A) dobra a margem
-> **Lastro:** PDF p. 7 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q24]]
-
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q34 (gab. A · oficial)
-> **Trecho usado:** "IC = x̄ ± z_(α/2) · (σ/√n)"
-> **Como cobrou:** cálculo — σ² = 100 ⇒ σ = 10, n = 64, z = 1,96 ⇒ 44,65 ± 2,45 = (42,2; 47,1)
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q34]]
-
-> [!tip]- Lupa de prova: IC para média com variância populacional dada
-> **O padrão:** o intervalo para a média com variância conhecida caiu em 2 provas (ISS Manaus 2026 Q24 e ATRFB 2023 Q34). O heading tem 4 provas; as outras cobraram tamanho de amostra (SEFAZ-GO 2026 Q12) e margem de erro (SEFAZ-MT 2026 Q30).
-> **A armadilha:** Usar a variância `σ² = 100` direto na fórmula em vez de extrair o desvio padrão `σ = 10`.
-> **Como resolver:** Confira sempre se o enunciado deu variância (`σ²`) ou desvio padrão (`σ`) antes de dividir por `√n`.
-
 <mark class="prova" style="background:rgba(0,170,170,0.28)">**Margem de erro** = a metade do intervalo</mark> = z_(α/2)·(σ/√n) (ou o termo equivalente com t).
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q12 (gab. D · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q30 (gab. D · preliminar)
-> **Trecho usado:** "Margem de erro = a metade do intervalo = z_(α/2)·(σ/√n) (ou o termo equivalente com t)."
-> **Como cobrou:** cálculo — menor tamanho de amostra para estimar uma proporção com erro menor que 2% e confiança de 90% (Z = 1,64); a certa é "(D) 1681" (n = z²·p(1−p)/e² com p = 0,5). A nota traz a margem de erro, não o isolamento do n
-> **Como cobrou:** conceito — a certa é «(D) aumentar o tamanho da amostra … sem precisar abrir mão de um nível de confiança elevado»; (C) reduz a confiança de 99% para 90%
-> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q12]] · PDF p. 6 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q30]]
 
 **IC para proporção:** p̂ ± z_(α/2) · √[p̂(1-p̂)/n]
 
@@ -1958,19 +2068,19 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 | 95% | 0,05 | 1,96 |
 | 99% | 0,01 | 2,576 |
 
+> [!example] 📊 Figura: amostragem probabilística (4 técnicas) e interpretação frequentista do Intervalo de Confiança
+> Figura ilustrativa (sem lastro). À esquerda: contraste visual entre Estratificada (homogêneo dentro, sorteia de todos) e Conglomerados (heterogêneo dentro, sorteia alguns grupos inteiros). À direita: 95% dos ICs construídos capturam o $\mu$ fixo, e como $n$ e $(1-\alpha)$ alteram a largura do intervalo.
+> ![[Grafico - amostragem e intervalo confianca.svg]]
+
+> [!tip]- Foco FCC (SEFAZ-RS): amostragem e IC na prática da auditoria fiscal
+> - **Estratificada na fiscalização:** dividir notas fiscais por **faixa de valor** (pequenas, médias, grandes) — cada faixa é homogênea por dentro e o auditor sorteia notas de **todas** as faixas (garantindo cobertura nas notas de alto valor).
+> - **Conglomerados na fiscalização:** escolher aleatoriamente **algumas filiais ou meses** (cada um contendo operações variadas) e auditar **100%** das notas daqueles grupos selecionados.
+> - **Relação quadrática no tamanho da amostra ($n \propto 1/e^2$):** para **reduzir a margem de erro pela metade** mantendo o mesmo nível de confiança, a FCC cobra direto que é preciso **quadruplicar ($4\times$)** o tamanho da amostra $n$ (não dobrar!).
+
 > [!tip]- Lupa: mais confiança não é de graça — a troca entre confiança e precisão
 > **A ideia em uma frase:** aumentar n **encolhe** o intervalo (mais preciso); aumentar o nível de confiança (95%→99%) **alarga** o intervalo (menos preciso) — são efeitos opostos, e a banca gosta de misturar os dois numa mesma questão.
 >
 > **O erro clássico:** achar que 95% de confiança significa "95% de chance de o parâmetro estar dentro **deste** intervalo calculado". Tecnicamente errado: o parâmetro populacional é **fixo** (não é aleatório); o que varia é o intervalo, que muda a cada amostra nova. A leitura correta (frequentista): se o processo de amostragem fosse repetido muitas vezes, **95% dos intervalos construídos** conteriam o verdadeiro parâmetro. É sutil, mas é exatamente esse tipo de frase que a banca usa para testar (V/F) se o candidato decorou a fórmula sem entender o conceito.
-
-
-**Complementos do curso RFB e recalibração FGV — Amostragem e Lei dos Grandes Números** *(Estratégia RFB · Estatística, PDF 12 — Amostragem e Lei dos Grandes Números, p. 3–76)*
-
-- **Alocação na Amostragem Estratificada** *(p. 20–30)*:
-  - **Uniforme:** $n_i = n / L$ (mesmo tamanho em todos os $L$ estratos).
-  - **Proporcional:** $n_i = n \cdot \frac{N_i}{N}$ (proporcional ao tamanho do estrato; amostra autoponderada).
-  - **Ótima de Neyman:** minimiza a variância de $\bar{x}_{\text{est}}$ para $n$ fixo alocando mais unidades nos estratos **maiores e mais heterogêneos**: $n_i = n \cdot \frac{N_i S_i}{\sum_{j=1}^L N_j S_j}$ (com custos distintos $c_i$, divide-se por $\sqrt{c_i}$).
-- **Lei dos Grandes Números (LGN)** *(p. 3–13)*: para variáveis aleatórias i.i.d. com média $\mu$, à medida que $n \to \infty$, a média amostral $\bar{X}_n$ converge para $\mu$ — **em probabilidade** (LGN Fraca: $\lim_{n\to\infty} P(|\bar{X}_n - \mu| > \varepsilon) = 0$) e **quase certamente** (LGN Forte). ⚠️ Não confundir **LGN** (diz que $\bar{X}_n$ converge para o **valor** $\mu$) com **TCL** (diz que a **distribuição** padronizada de $\bar{X}_n$ converge para a **Normal**).
 
 > [!tip]- Lupa FGV: Estratificada × Conglomerados × Cotas e LGN × TCL
 > **A ideia em uma frase:** a FGV ama cobrar o contraste entre **estratificada** (homogênea por dentro, sorteia de todos), **conglomerados** (heterogênea por dentro, sorteia alguns grupos inteiros) e **cotas** (proporções fixadas, mas seleção **não probabilística**).
@@ -1982,12 +2092,35 @@ $$f_Y(y) = \frac{f_X(\sqrt{y}) + f_X(-\sqrt{y})}{2\sqrt{y}}, \quad y > 0$$
 >
 > **O erro clássico:** classificar **cotas** como probabilística ou inverter a homogeneidade interna/externa de estratos e conglomerados.
 
-> [!info]- Ponte
-> Liga-se a [[P2 - Estatística Aplicada#Amostragem aplicada à seleção de contribuintes]], [[#Estimação Pontual: Propriedades e Métodos]] (consistência via LGN) e [[#Dimensionamento da Amostra e ICs Complementares]] (cálculo de $n$ mínimo).
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q34 (gab. A · oficial)
+> **Trecho usado:** "IC = x̄ ± z_(α/2) · (σ/√n)"
+> **Como cobrou:** cálculo — σ² = 100 ⇒ σ = 10, n = 64, z = 1,96 ⇒ 44,65 ± 2,45 = (42,2; 47,1)
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q34]]
+
+> [!tip]- Lupa de prova: IC para média com variância populacional dada
+> **O padrão:** o intervalo para a média com variância conhecida caiu em 2 provas (ISS Manaus 2026 Q24 e ATRFB 2023 Q34). O heading tem 4 provas; as outras cobraram tamanho de amostra (SEFAZ-GO 2026 Q12) e margem de erro (SEFAZ-MT 2026 Q30).
+> **A armadilha:** Usar a variância `σ² = 100` direto na fórmula em vez de extrair o desvio padrão `σ = 10`.
+> **Como resolver:** Confira sempre se o enunciado deu variância (`σ²`) ou desvio padrão (`σ`) antes de dividir por `√n`.
 
 > [!question]- Cobrado em prova (FGV, 31 questões únicas do PDF Est. 12 — Amostragem)
 > - **Amostragem Probabilística (25):** DPE-RJ Adaptada 2019 (gab. B, p. 22) · TJDFT 2022 (gab. C, p. 27) · IBGE 2017 (gab. A, p. 43) · **TCE-RR 2025** (gab. A, p. 44) · TJ-AP 2024 (gab. B, p. 45) · EPE 2024 (gab. A, p. 46) · SES-MT 2024 (gab. C, p. 47) · **CVM 2024** (gab. E, p. 48) · TJ-SE 2023 (gab. E, p. 50) · TJ-SE 2023 (gab. B, p. 50) · TRT-13 PB 2022 (gab. D, p. 51) · TRT-16 MA 2022 (gab. C, p. 52) · MP-SC 2022 (gab. B, p. 54) · FUNSAÚDE-CE 2021 (gab. E, p. 54) · DPE-RJ 2018 (gab. B, p. 55) · ALE-RO 2018 (gab. A, p. 56) · ALE-RO 2018 (gab. D, p. 56) · TJ-AL 2017 (gab. B, p. 57) · TJ-AL 2017 (gab. E, p. 58) · MP-BA 2017 (gab. D, p. 59) · IBGE 2016 (gab. E, p. 60) · TJ-RO 2015 (gab. A, p. 61) · TJ-BA 2014 (gab. D, p. 61) · DPE-RJ 2014 (gab. B, p. 62) · DPE-RJ 2014 (gab. D, p. 63).
 > - **Amostragem Não Probabilística (6):** IBGE 2017 (gab. A, p. 69) · EPE 2024 (gab. B, p. 70) · TJ-AL 2018 (gab. C, p. 71) · MP-BA 2017 (gab. B, p. 72) · IBGE 2017 (gab. D, p. 73) · IBGE 2016 (gab. C, p. 74).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q24 (gab. C · preliminar)
+> **Trecho usado:** "σ conhecido (ou n≥30, usando s no lugar de σ pelo TCL): IC = x̄ ± z(α/2) · (σ/√n)"
+> **Como cobrou:** cálculo — n = 400, x̄ = 100, σ = 20, z = 1,96; a certa é "(C) [98,04; 101,96]"; a (A) dobra a margem
+> **Lastro:** PDF p. 7 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q24]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q12 (gab. D · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q30 (gab. D · preliminar)
+> **Trecho usado:** "Margem de erro = a metade do intervalo = z_(α/2)·(σ/√n) (ou o termo equivalente com t)."
+> **Como cobrou:** cálculo — menor tamanho de amostra para estimar uma proporção com erro menor que 2% e confiança de 90% (Z = 1,64); a certa é "(D) 1681" (n = z²·p(1−p)/e² com p = 0,5). A nota traz a margem de erro, não o isolamento do n
+> **Como cobrou:** conceito — a certa é «(D) aumentar o tamanho da amostra … sem precisar abrir mão de um nível de confiança elevado»; (C) reduz a confiança de 99% para 90%
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q12]] · PDF p. 6 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q30]]
+
+> [!info]- Ponte
+> Liga-se a [[P2 - Estatística Aplicada#Amostragem aplicada à seleção de contribuintes]], [[#Estimação Pontual: Propriedades e Métodos]] (consistência via LGN) e [[#Dimensionamento da Amostra e ICs Complementares]] (cálculo de $n$ mínimo).
+
+*Fonte: Estratégia Concursos, "Resumo sobre Distribuição Amostral" (ISS-BH), mais fórmulas-padrão de intervalo de confiança.*
 
 ## Distribuições Amostrais: Fator de Correção e Variância
 
@@ -2026,10 +2159,9 @@ $$EQM(\hat{\theta}) = E\big[(\hat{\theta} - \theta)^2\big] = \text{Var}(\hat{\th
 
 ## Dimensionamento da Amostra e ICs Complementares
 
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q26 (gab. E · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** cálculo — Intervalo de confiança para proporção; a certa é "(E) (0,475; 0,525)."
-> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q26]]
+**A ideia em uma frase:** quanto <mark style="background:#fff88f">menor o erro que se aceita, maior a amostra</mark>; e, como o erro entra ao quadrado, a amostra cresce rápido.
+
+**1. O tamanho da amostra**
 
 - **Tamanho mínimo da amostra ($n$) dado o erro máximo tolerado ($e$):**
   - **Para a média ($\sigma$ conhecido):**
@@ -2041,6 +2173,8 @@ $$n = \left(\frac{z_{\alpha/2} \cdot \sigma}{e}\right)^2$$
 $$n = \frac{z_{\alpha/2}^2 \cdot p(1 - p)}{e^2}$$
 
     - Sem estimativa prévia de $p$, adota-se o **pior caso (variância máxima)**: $p = 0{,}5 \implies p(1-p) = 0{,}25$ (sempre arredonde $n$ **para cima**).
+
+**2. Os outros intervalos de confiança**
 
 - **IC para diferença de médias (duas populações independentes, variâncias conhecidas):**
 
@@ -2055,8 +2189,7 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 > - O valor crítico **maior** ($\chi^2_{\text{sup}}$, cauda direita $\alpha/2$) produz o limite **inferior** do IC.
 > - O valor crítico **menor** ($\chi^2_{\text{inf}}$, cauda esquerda $\alpha/2$) produz o limite **superior** do IC.
 
-> [!tip] Ponte com o cofre
-> O pivô $\frac{(n-1)S^2}{\sigma^2} \sim \chi^2_{n-1}$ usa [[#Distribuições Contínuas]] e fundamenta o teste qui-quadrado de variância em [[#Testes de Hipóteses]].
+**3. Máxima verossimilhança e a ligação do intervalo com o teste**
 
 **Complementos do curso RFB e recalibração FGV — Estimação** *(Estratégia RFB · Estatística, PDF 13 — Estimação Pontual e Intervalar, p. 36–191)*
 
@@ -2073,28 +2206,30 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 >
 > **O erro clássico:** arredondar $n$ para baixo, usar $\hat{p}$ no denominador do teste de proporção (no IC é $\hat{p}$, no teste é $p_0$), ou esquecer que o EMV tem **invariância**.
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q26 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** cálculo — Intervalo de confiança para proporção; a certa é "(E) (0,475; 0,525)."
+> **Lastro:** PDF p. 6 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q26]]
+
 > [!example]- Cobrado em prova (FGV, 50 questões do PDF Est. 13 — Estimação Pontual e Intervalar)
 > - **Distribuição Amostral (7):** EPE 2024 (I e II, gab. D, p. 36) · TCE-PA 2024 ($8{,}91$, gab. A, p. 38) · TCE-ES 2022 ($E(\bar{X})=t$, $P \approx 2{,}5\%$, gab. E, p. 39) · SEFAZ-BA 2022 ($\mu$ e $\sigma^2/4$, gab. D, p. 40) · TRT-13 PB 2022 (V–V–V, gab. E, p. 41) · TRT-16 MA 2022 ($0{,}995$, gab. A, p. 42) · TRT-16 MA 2022 ($0$, gab. A, p. 44).
 > - **Estimação Pontual (23):** TCE-PI 2025 (não tendencioso e variância pequena, gab. C, p. 102) · SES-MT 2024 ($T_1, T_2, T_3$, gab. C, p. 102) · INPE 2024 (mínimos quadrados, gab. E, p. 104) · Pref. Vitória 2024 (V–F–F, gab. D, p. 104) · TCE-GO 2024 (II, gab. B, p. 105) · STN 2024 (I, II e III, gab. E, p. 106) · TJ-RR 2024 (V–F–V–V, gab. B, p. 107) · SES-MT 2024 (EMV: $\bar{X}$ e $(n-1)s^2/n$, gab. D, p. 108) · CVM 2024 ($0{,}91$, gab. D, p. 108) · TJ-RR 2024 ($0{,}48$, gab. D, p. 111) · Pref. Vitória 2024 (gab. E, p. 112) · INPE 2024 ($0{,}05$, gab. C, p. 113) · CVM 2024 ($1/200$, gab. D, p. 114) · INPE 2024 (EMV: **invariância** e **assintoticamente normal**, gab. B, p. 116) · TJ-AP 2024 ($5$, gab. E, p. 117) · TJ-AP 2024 (propriedades dos estimadores, gab. D, p. 118) · TJ-RR 2024 (I, II e III, gab. E, p. 119) · TJ-SE 2023 (gab. A, p. 120) · Câmara 2023 (I e II, gab. B, p. 121) · CGE-SC 2023 ($3$ e $4/3$, gab. B, p. 122) · TRT-16 MA 2022 ($(2X_3+3X_4)/5$, gab. C, p. 123) · PC-AM 2021 (gab. D, p. 125) · TRT-16 MA 2022 (gab. B, p. 127).
 > - **Estimação Intervalar e Dimensionamento (20):** TCE-PI 2025 ($\bar{x} \pm zs/\sqrt{n}$, gab. D, p. 171) · SES-MT 2024 ($(16{,}9;\, 24{,}7)$, gab. A, p. 172) · Pref. Vitória 2024 ($(4{,}70;\, 6{,}26)$, gab. A, p. 173) · Pref. Vitória 2024 ($(56{,}08;\, 63{,}92)$, gab. C, p. 174) · TJ-RR 2024 ($(5{,}7;\, 6{,}3)$, gab. C, p. 175) · TJ-MS 2024 ($n=666$, gab. E, p. 176) · SES-MT 2024 ($(0{,}51;\, 0{,}59)$, gab. B, p. 177) · Pref. Vitória 2024 ($(0{,}266;\, 0{,}454)$, gab. B, p. 178) · INPE 2024 ($2\%$, gab. B, p. 179) · SES-MT 2024 ($n=1067$, gab. C, p. 180) · CVM 2024 ($50$, gab. D, p. 180) · CVM 2024 ($28$, gab. D, p. 182) · TJ-SE 2023 ($n=1.537$, gab. E, p. 184) · TJ-SE 2023 (erro menor com $n$ maior, gab. D, p. 185) · **SEFAZ-MG 2023** ($n=16.642$, gab. D, p. 186) · TRT-13 PB 2022 ($n=4.160$, gab. E, p. 187) · **CGU 2021** ($n=1.537$, gab. E, p. 188) · **SEFAZ-ES 2021** ($(27{,}94;\, 28{,}46)$, gab. A, p. 188) · TRT-13 PB 2022 ($(19{,}43;\, 21{,}57)$, gab. A, p. 190) · **SEFAZ-AM 2022 (Q26)** ($(0{,}475;\, 0{,}525)$, gab. E, p. 191).
 
+> [!tip] Ponte com o cofre
+> O pivô $\frac{(n-1)S^2}{\sigma^2} \sim \chi^2_{n-1}$ usa [[#Distribuições Contínuas]] e fundamenta o teste qui-quadrado de variância em [[#Testes de Hipóteses]].
 
 ---
 
 # Testes de Hipóteses
 - [ ] status [dom:: 2] [peso:: 9.9] [prova:: 3]
 
-*Fonte: Estratégia Concursos, "Resumo sobre Teste de Hipóteses" (ISS-BH) — seção nova, era o principal ponto de dificuldade relatado.*
-
 **A ideia central:** parte de uma afirmação sobre um parâmetro populacional (**H0**) e usa os dados de uma amostra para decidir se há evidência estatística suficiente para **rejeitá-la**.
 
 **H0 (hipótese nula):** <mark class="prova" style="background:rgba(0,170,170,0.28)">a afirmação testada, assumida verdadeira até prova em contrário</mark> — geralmente vem com "=", "≤" ou "≥".
 **H1 (hipótese alternativa):** o que se aceita **se** H0 for rejeitada — é a negação de H0, com "≠", "<" ou ">".
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q22 (gab. E · preliminar)
-> **Trecho usado:** "a afirmação testada, assumida verdadeira até prova em contrário"
-> **Como cobrou:** conceito — H0 do teste "no máximo, 2 segundos"; "(A) A hipótese nula deve ser definida como o tempo médio de resposta sendo maior do que 2 segundos" inverte H0; a certa é "(E) O Erro Tipo I ocorreria se o auditor concluísse que o sistema é lento… quando na verdade o sistema opera dentro do tempo prometido"
-> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q22]]
+**1. Os tipos de teste e os dois erros**
 
 **Tipos de teste, conforme H1** (a palavra do enunciado que define o tipo):
 
@@ -2111,20 +2246,12 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 | **Rejeitar H0** | <mark style="background:rgba(255,0,0,0.25)">Erro Tipo I (α)</mark> | decisão correta |
 | **Não rejeitar H0** | decisão correta | <mark style="background:rgba(255,0,0,0.25)">Erro Tipo II (β)</mark> |
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q61 (gab. A · preliminar)
-> **Trecho usado:** "Rejeitar H0 Erro Tipo I (α) decisão correta"
-> **Como cobrou:** conceito — a certa é «(A) concluir que a política reduziu a inadimplência, quando na verdade ela não produziu efeito algum»; (C) e (E) descrevem o erro tipo II
-> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q61]]
-
 **α (nível de significância)** = P(erro tipo I) = <mark style="background:rgba(255,0,0,0.25)">probabilidade de rejeitar H0 sendo ela verdadeira</mark>. Fixado **antes** de olhar a amostra (valores usuais: 5% e 1%).
 **β** = P(erro tipo II) = <mark class="prova" style="background:rgba(0,170,170,0.28)">probabilidade de não rejeitar H0 sendo ela falsa</mark>. <mark style="background:rgba(255,0,0,0.25)">**Potência do teste = 1-β**</mark> = probabilidade de rejeitar H0 corretamente quando ela é de fato falsa.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q16 (gab. C · preliminar)
-> **Trecho usado:** "probabilidade de não rejeitar H0 sendo ela falsa. Potência do teste = 1-β = probabilidade de rejeitar H0 corretamente quando ela é de fato falsa."
-> **Como cobrou:** cálculo — erro tipo II de um teste (rejeita H0: p = 1/2 com 3 caras ou 3 coroas) quando p = 2/3; a certa é "(C) 2/3" (β = 1 − 1/3)
-> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q16]]
-
 ⚠️ α e β **não** têm relação direta simples (não somam 1) — para n fixo, reduzir um tende a aumentar o outro; a forma de reduzir os dois ao mesmo tempo é **aumentar o tamanho da amostra**.
+
+**2. As estatísticas de teste e o p-valor**
 
 **Estatística de teste para a média** (mesma lógica do IC, "de trás para frente"):
 - σ conhecido (ou n≥30, usa s): **Z = (x̄ - μ) / (σ/√n)**
@@ -2134,22 +2261,7 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 
 **p-valor:** probabilidade de obter uma estatística de teste **igual ou mais extrema** que a observada, assumindo H0 verdadeira. Regra de decisão equivalente à comparação com o valor crítico: **p-valor < α → rejeita H0**; **p-valor ≥ α → não rejeita H0**.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q27 (gab. E · preliminar)
-> **Trecho usado:** "p-valor: probabilidade de obter uma estatística de teste igual ou mais extrema que a observada, assumindo H0 verdadeira"
-> **Como cobrou:** conceito — a certa é «(E) a hipótese nula (H₀) é a afirmação de "não irregularidade" … o Erro Tipo I ocorre ao acusar indevidamente um contribuinte»; (C) inverte H₀ e H₁ e (D) diz que o p-valor é a probabilidade de inocência
-> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q27]]
-
-> [!tip]- Foco FCC (SEFAZ-RS): analogia da autuação fiscal (Erro Tipo I × Tipo II × p-valor)
-> Para nunca mais inverter os dois erros quando a banca escreve o caso como narrativa (padrão FCC em SEFAZ-CE e SEFAZ-MT 2026), traduza imediatamente para uma **auditoria fiscal**:
-> - **$H_0$ (presunção inicial):** contribuinte **regular** (sem irregularidade / sem efeito).
-> - **$H_1$ (suspeita do fisco):** contribuinte **irregular** (há sonegação / há efeito).
->
-> | Decisão do Auditor | Contribuinte Regular ($H_0$ verdadeira) | Contribuinte Irregular ($H_0$ falsa) |
-> | --- | --- | --- |
-> | **Autuar (Rejeitar $H_0$)** | **Erro Tipo I ($\alpha$)** — falso positivo: autua quem está regular | **Acerto — Potência ($1 - \beta$)** — pega o sonegador |
-> | **Não autuar (Não rejeitar $H_0$)** | **Acerto ($1 - \alpha$)** — libera quem está regular | **Erro Tipo II ($\beta$)** — falso negativo: deixa passar a sonegação |
->
-> - **Pegadinha nº 1 da FCC sobre o p-valor:** o p-valor **NÃO** é a probabilidade de $H_0$ ser verdadeira (nem a "probabilidade de inocência do contribuinte"). Ele é a probabilidade de observar dados tão ou mais extremos que os da amostra **assumindo que $H_0$ é verdadeira** — na prática, é o **menor nível de significância $\alpha$** com o qual ainda se rejeita $H_0$.
+**3. O passo a passo e um exemplo resolvido**
 
 **Passo a passo padrão de resolução:**
 1. Escrever H0 e H1 a partir do enunciado (a palavra-chave — "igual", "maior", "diferente" — define o tipo de teste).
@@ -2172,25 +2284,7 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 >
 > **Ponte com IC:** o intervalo de confiança (1-α) em torno do parâmetro corresponde à região de **não rejeição** de um teste **bilateral** com o mesmo α — se o valor de H0 cai **fora** do IC, o teste bilateral equivalente rejeitaria H0. É um atalho útil quando a questão já deu o IC pronto e só pergunta se "rejeitaria H0" para um valor específico.
 
-> [!warning]- 🎯 Meus erros neste heading (12/11/2026) — os quatro números do teste
-> **O que eu troquei (P16–P17):** chamei de **tipo I** o caso "não rejeitar H0 falsa" — que é **tipo II** — e troquei **potência** por **p-valor**. O mesmo nó voltou duas vezes no dia e só fechou no P18 (3/3, tudo com certeza).
-> **A régua:** o erro se nomeia pelo par **decisão + estado real do mundo**, nunca pelo que "deveria ter sido feito". A banca escreve o caso como narrativa justamente para tirar a pista do verbo.
->
-> > [!example]- 📊 Quadro: decisão × estado real
-> > | Decisão | H0 verdadeira | H0 falsa |
-> > | --- | --- | --- |
-> > | **Rejeitar H0** | erro tipo I (α) | acerto — potência (1 − β) |
-> > | **Não rejeitar H0** | acerto (1 − α) | **erro tipo II** (β) |
->
-> **Os quatro números:** α = P(rejeitar H0 verdadeira), fixado **antes** de olhar a amostra; β = P(não rejeitar H0 falsa); **potência = 1 − β**; **p-valor** = P(estatística igual ou mais extrema que a observada, sob H0), calculado com a amostra. Aumentar n reduz α e β ao mesmo tempo; α e β não somam 1.
->
-> **Ainda sem item neste heading:** estatística de teste **Z × t** e **teste para proporção**.
->
-> > [!example]- 📊 Gráfico: as regiões críticas (bilateral × unilateral)
-> > ![[Grafico - regioes criticas.png]]
->
-> > [!example]- 📊 Gráfico: α, β e potência na mesma figura
-> > ![[Grafico - alfa beta potencia.png]]
+**4. Os outros testes**
 
 > [!tip]- Testes paramétricos complementares: 2 médias, pareado, proporção e variância ($\chi^2$ e $F$)
 > - **Teste para 2 Médias Independentes:**
@@ -2228,6 +2322,40 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 > - **Lupa de prova:** **W**ilcoxon = **pareado**; **M**ann-Whitney = **independente**!
 > **Lastro:** Estratégia Concursos LDI Estatística, Aula 16 (Testes de Hipóteses), p. 177–192.
 
+**5. Pegadinhas e lupas**
+
+> [!tip]- Foco FCC (SEFAZ-RS): analogia da autuação fiscal (Erro Tipo I × Tipo II × p-valor)
+> Para nunca mais inverter os dois erros quando a banca escreve o caso como narrativa (padrão FCC em SEFAZ-CE e SEFAZ-MT 2026), traduza imediatamente para uma **auditoria fiscal**:
+> - **$H_0$ (presunção inicial):** contribuinte **regular** (sem irregularidade / sem efeito).
+> - **$H_1$ (suspeita do fisco):** contribuinte **irregular** (há sonegação / há efeito).
+>
+> | Decisão do Auditor | Contribuinte Regular ($H_0$ verdadeira) | Contribuinte Irregular ($H_0$ falsa) |
+> | --- | --- | --- |
+> | **Autuar (Rejeitar $H_0$)** | **Erro Tipo I ($\alpha$)** — falso positivo: autua quem está regular | **Acerto — Potência ($1 - \beta$)** — pega o sonegador |
+> | **Não autuar (Não rejeitar $H_0$)** | **Acerto ($1 - \alpha$)** — libera quem está regular | **Erro Tipo II ($\beta$)** — falso negativo: deixa passar a sonegação |
+>
+> - **Pegadinha nº 1 da FCC sobre o p-valor:** o p-valor **NÃO** é a probabilidade de $H_0$ ser verdadeira (nem a "probabilidade de inocência do contribuinte"). Ele é a probabilidade de observar dados tão ou mais extremos que os da amostra **assumindo que $H_0$ é verdadeira** — na prática, é o **menor nível de significância $\alpha$** com o qual ainda se rejeita $H_0$.
+
+> [!warning]- 🎯 Meus erros neste heading (12/11/2026) — os quatro números do teste
+> **O que eu troquei (P16–P17):** chamei de **tipo I** o caso "não rejeitar H0 falsa" — que é **tipo II** — e troquei **potência** por **p-valor**. O mesmo nó voltou duas vezes no dia e só fechou no P18 (3/3, tudo com certeza).
+> **A régua:** o erro se nomeia pelo par **decisão + estado real do mundo**, nunca pelo que "deveria ter sido feito". A banca escreve o caso como narrativa justamente para tirar a pista do verbo.
+>
+> > [!example]- 📊 Quadro: decisão × estado real
+> > | Decisão | H0 verdadeira | H0 falsa |
+> > | --- | --- | --- |
+> > | **Rejeitar H0** | erro tipo I (α) | acerto — potência (1 − β) |
+> > | **Não rejeitar H0** | acerto (1 − α) | **erro tipo II** (β) |
+>
+> **Os quatro números:** α = P(rejeitar H0 verdadeira), fixado **antes** de olhar a amostra; β = P(não rejeitar H0 falsa); **potência = 1 − β**; **p-valor** = P(estatística igual ou mais extrema que a observada, sob H0), calculado com a amostra. Aumentar n reduz α e β ao mesmo tempo; α e β não somam 1.
+>
+> **Ainda sem item neste heading:** estatística de teste **Z × t** e **teste para proporção**.
+>
+> > [!example]- 📊 Gráfico: as regiões críticas (bilateral × unilateral)
+> > ![[Grafico - regioes criticas.png]]
+>
+> > [!example]- 📊 Gráfico: α, β e potência na mesma figura
+> > ![[Grafico - alfa beta potencia.png]]
+
 > [!tip]- Lupa FGV: Testes de Hipóteses — $\alpha$ discreto, p-valor e g.l. em $t$ e $\chi^2$ (ERRO 12/11)
 > **A ideia em uma frase:** na FGV, $\alpha = P(\text{cair na região crítica} \mid H_0)$ vale até para Poisson/Binomial; não rejeitar a $5\%$ implica $\text{p-valor} > 5\%$; e os graus de liberdade decidem a alternativa em $t$ ($n-1$ ou $n_1+n_2-2$) e $\chi^2$ ($(L-1)(C-1)$).
 >
@@ -2249,11 +2377,32 @@ $$IC(\sigma^2) = \left[\frac{(n - 1)s^2}{\chi^2_{\text{sup}}} \; ; \; \frac{(n -
 > - **Testes Qui-Quadrado (9):** TJ-MS 2024 (seleção aleatória dos elementos, gab. C, p. 158) · TJ-RR 2024 ($10$, gab. C, p. 158) · SES-MT 2024 ($4$, gab. D, p. 159) · TJ-SE 2023 ($\chi^2$ com $20$ g.l., gab. A, p. 160) · **SEFAZ-AM 2022** ($\chi^2$ com $20$ g.l., gab. B, p. 161) · TJDFT 2022 (gab. E, p. 162) · TRT-16 MA 2022 ($1{,}07$, gab. A, p. 165) · TRT-13 PB 2022 ($44{,}4$, gab. D, p. 167) · FUNSAÚDE-CE 2021 ($20$, gab. C, p. 169).
 > - **Testes Não Paramétricos (1):** TJ-RR 2024 ($20$, gab. C, p. 190).
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q22 (gab. E · preliminar)
+> **Trecho usado:** "a afirmação testada, assumida verdadeira até prova em contrário"
+> **Como cobrou:** conceito — H0 do teste "no máximo, 2 segundos"; "(A) A hipótese nula deve ser definida como o tempo médio de resposta sendo maior do que 2 segundos" inverte H0; a certa é "(E) O Erro Tipo I ocorreria se o auditor concluísse que o sistema é lento… quando na verdade o sistema opera dentro do tempo prometido"
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q22]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q61 (gab. A · preliminar)
+> **Trecho usado:** "Rejeitar H0 Erro Tipo I (α) decisão correta"
+> **Como cobrou:** conceito — a certa é «(A) concluir que a política reduziu a inadimplência, quando na verdade ela não produziu efeito algum»; (C) e (E) descrevem o erro tipo II
+> **Lastro:** PDF p. 18 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q61]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q16 (gab. C · preliminar)
+> **Trecho usado:** "probabilidade de não rejeitar H0 sendo ela falsa. Potência do teste = 1-β = probabilidade de rejeitar H0 corretamente quando ela é de fato falsa."
+> **Como cobrou:** cálculo — erro tipo II de um teste (rejeita H0: p = 1/2 com 3 caras ou 3 coroas) quando p = 2/3; a certa é "(C) 2/3" (β = 1 − 1/3)
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q16]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q27 (gab. E · preliminar)
+> **Trecho usado:** "p-valor: probabilidade de obter uma estatística de teste igual ou mais extrema que a observada, assumindo H0 verdadeira"
+> **Como cobrou:** conceito — a certa é «(E) a hipótese nula (H₀) é a afirmação de "não irregularidade" … o Erro Tipo I ocorre ao acusar indevidamente um contribuinte»; (C) inverte H₀ e H₁ e (D) diz que o p-valor é a probabilidade de inocência
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q27]]
+
+*Fonte: Estratégia Concursos, "Resumo sobre Teste de Hipóteses" (ISS-BH) — seção nova, era o principal ponto de dificuldade relatado.*
 
 ## Poder do teste e função potência
 - [ ] status [dom:: 0] [peso:: 3]
 
-*(Item 2.3.6 do conteúdo programático provisório da RFB, 2026. Lastro: Estratégia, Estatística para Receita Federal, PDF 14 (Testes de Hipóteses), pp. 17–25, e questões FGV comentadas nas pp. 26–48; caderno [[Estratégia RFB - 14. Testes de Hipóteses]]. Gravado em 18/12/2026.)*
+**A ideia em uma frase:** o poder é a chance de o teste <mark style="background:#fff88f">rejeitar uma H0 que é mesmo falsa</mark>.
 
 **Definição:** <mark>poder do teste = 1 − β = P(rejeitar H0 | H0 falsa)</mark>, a decisão correta da célula "rejeitar H0 falsa" do quadro acima. O poder (e o β) **só se calcula com um valor verdadeiro do parâmetro**, diferente do de H0: a questão dá esse valor, ou ele é o da H1 quando a H1 é simples (ex.: H0: μ = 2 × H1: μ = 1,5) *(PDF 14, pp. 17–18 e 21)*.
 
@@ -2318,6 +2467,8 @@ O menor valor da curva fica no valor de H0 e é igual a <mark>α, também chamad
 > - [[P1 - Estatística#Testes de Hipóteses]]: o quadro decisão × estado real, o gráfico α, β e potência e os erros de 12/11 (tipo I × tipo II, potência × p-valor).
 > - [[P1 - Estatística#Amostragem e Intervalos de Confiança]]: o erro-padrão σ/√n, que cai com n, é o mesmo que estreita o intervalo e aumenta o poder.
 > - [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]]: analogia (sem lastro na fonte do teste) — poder = sensibilidade (recall), a fração de "positivos verdadeiros" detectada; α = taxa de falso positivo.
+
+*(Item 2.3.6 do conteúdo programático provisório da RFB, 2026. Lastro: Estratégia, Estatística para Receita Federal, PDF 14 (Testes de Hipóteses), pp. 17–25, e questões FGV comentadas nas pp. 26–48; caderno [[Estratégia RFB - 14. Testes de Hipóteses]]. Gravado em 18/12/2026.)*
 
 ## Análise de Variância (ANOVA — 1 Fator)
 

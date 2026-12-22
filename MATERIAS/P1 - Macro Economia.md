@@ -88,13 +88,10 @@ Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a an
 ### Conceitos e Identidades Macroeconômicos
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
-> [!example]- 🗺️ Mapa mental: Investimento
-> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=frfacf1f94aa|700]]
+**A ideia em uma frase:** tudo o que se produz vira renda de alguém e é despesa de alguém; <mark style="background:#fff88f">produto, renda e despesa são o mesmo valor</mark> visto de três lados.
 
+**1. O fluxo circular**
 
-(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1651?indice=1&materia=1648)
-    ![[Pasted image 20260830132042.png]]
-    
 **FAMÍLIAS**
 1. consomem bens e serviços finais produzidos pelo setor de empresas
 2. fornecem insumos produtivos às empresas
@@ -104,7 +101,10 @@ Cobertura preventiva. Priorize o recorte que sustenta Finanças Públicas e a an
 4. utilizam os recursos das famílias
 ![[Pasted image 20260830132744.png]]
 
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 11 "Contas Nacionais" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1651?indice=1&materia=1648)
+    ![[Pasted image 20260830132042.png]]
+
+**2. Os sete conceitos básicos**
 
 **Os 7 conceitos básicos (p. 11–19; incidência MÉDIA).** Toda a contabilidade nacional parte de sete conceitos (Simonsen e Cysne): produto, renda, consumo, poupança, investimento, absorção e despesa. Todos são variáveis <mark>fluxo</mark>.
 
@@ -144,8 +144,7 @@ Versão simplificada: todo o capital como um só, remunerado com lucro. <mark>Y 
 
 <mark>D = C + I + G + X − M</mark>. M entra com sinal negativo porque importação é produção do resto do mundo; <mark style="background:rgba(255,0,0,0.25)">X soma porque é despesa do resto do mundo com a nossa produção</mark>. Na economia fechada, absorção = despesa; na aberta, a diferença é X − M.
 
-> [!info]- Ponte
-> [[#PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)]] — produto medido a preços correntes × constantes. [[#Modelo Keynesiano.]] — D = C + I + G + X − M é a demanda agregada que esse modelo usa.
+**3. A identidade entre produto, renda e despesa**
 
 **Identidade fundamental P ≡ Y ≡ D (p. 20–25).** O símbolo ≡ é de identidade (tautologia: dois nomes para o mesmo fenômeno), como compra e venda. Não há produção que não seja também despesa e geração de renda. Exemplo do PDF (p. 21): picolé de R$ 10 → produção de R$ 10; renda de R$ 10 (R$ 7 de salário + R$ 3 de lucro); despesa de R$ 10. Se ninguém compra, equivale a estoque (investimento em estoques).
 
@@ -154,6 +153,8 @@ Fluxo circular da riqueza (p. 22–24): as famílias são donas dos fatores; fam
 **Economia fechada e sem governo (p. 25).** Y = C + S e D = C + I; como Y = D, <mark>S = I</mark>. Os gastos das empresas são financiados pela poupança das famílias, com o sistema financeiro como intermediador.
 
 ⚠️ FGV/Pref. Rio de Janeiro (p. 25–27): "demanda final = lucros + juros + aluguéis" está errado (demanda é C + G + I + X − M; renda soma também os salários). O dispêndio é que engloba todos os destinos do produto; a renda é a remuneração dos fatores. Gabarito: e.
+
+**4. Economia aberta e com governo: quem financia o investimento**
 
 > [!info]- Ponte
 > A figura do fluxo circular já está no início deste heading (famílias × empresas). [[#- Balanço de Pagamentos;]] — as variáveis X, M, RLEE e TUR usadas abaixo são as do BP.
@@ -165,16 +166,6 @@ Fluxo circular da riqueza (p. 22–24): as famílias são donas dos fatores; fam
 - **T − G** = poupança do governo (T = impostos líquidos de subsídios, que coincide com a Renda Líquida do Governo, RLG).
 - **M − X + RLEE − TUR** = poupança externa (poupança do resto do mundo).
 - **S** = poupança privada (famílias).
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q36 (gab. E · oficial)
-> **Trecho usado:** "M − X + RLEE − TUR = poupança externa"
-> **Como cobrou:** literalidade — Identidades das contas nacionais; a certa é "(E) I, II e III."
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
-
-> [!tip]- Lupa de prova: Identidades das contas nacionais
-> **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 9 entrada(s) suas no caderno de erros.
-> **A armadilha:** As três estão certas; a III é a poupança externa = M − X + RLEE.
-> **Como resolver:** volte ao trecho da nota: "M − X + RLEE − TUR = poupança externa".
 
 Portanto <mark>I = Sp + Sg + Sext</mark>. Governo que gasta mais do que arrecada tem poupança negativa: ou o investimento diminui, ou a poupança externa aumenta (governo financiado pelo resto do mundo, com mais dívida externa). Juntando privada e governo em poupança interna, <mark>I = Sint + Sext</mark>: com poupança interna negativa, o investimento é financiado por <mark style="background:rgba(255,0,0,0.25)">poupança externa positiva, isto é</mark>, importações > exportações, o que é um **déficit em transações correntes**.
 
@@ -194,8 +185,7 @@ Portanto <mark>I = Sp + Sg + Sext</mark>. Governo que gasta mais do que arrecada
 >
 > **O erro clássico.** Trocar poupança externa por reservas internacionais. Dentro do mesmo exemplo, a banca também testou: "superávit comercial deixa a demanda agregada maior que a oferta" (errado: é a oferta que supera a demanda, porque atendeu à demanda externa) e "exportações líquidas = renda líquida enviada ao exterior" (errado: X − M é fluxo de bens e serviços; RLEE é fluxo de rendas) (p. 120).
 
-> [!info]- Ponte
-> [[ERRO MACRO]] — a banca CEBRASPE já cobrou reservas internacionais × base monetária; a poupança externa não é reserva. [[#- Balanço de Pagamentos;]] — transações correntes. [[P2 - Finanças Públicas#Dívida pública e sustentabilidade fiscal]] — o Sg negativo (T − G < 0) é o déficit do governo que lá se financia com dívida.
+**5. Da Renda Nacional à renda disponível**
 
 **Renda Nacional e desdobramentos (p. 41–42, 46).**
 
@@ -207,6 +197,16 @@ Portanto <mark>I = Sp + Sg + Sext</mark>. Governo que gasta mais do que arrecada
 - Renda Privada Disponível (RPD) = RDB − RLG = C + S.
 
 Pela destinação (p. 46): Renda = C + S + T + RLEE − TUR; nesse caso temos a RDB. Se desconsiderarmos as TURs, teremos a RNB, ambas a preços de mercado.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q36 (gab. E · oficial)
+> **Trecho usado:** "M − X + RLEE − TUR = poupança externa"
+> **Como cobrou:** literalidade — Identidades das contas nacionais; a certa é "(E) I, II e III."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q36]]
+
+> [!tip]- Lupa de prova: Identidades das contas nacionais
+> **O padrão:** a FGV cobrou por literalidade (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 9 entrada(s) suas no caderno de erros.
+> **A armadilha:** As três estão certas; a III é a poupança externa = M − X + RLEE.
+> **Como resolver:** volte ao trecho da nota: "M − X + RLEE − TUR = poupança externa".
 
 > [!example]- Cobrado em prova — FGV (PDF 13, edição atual)
 > **Fluxo circular, estoque e fluxo**
@@ -232,7 +232,18 @@ Pela destinação (p. 46): Renda = C + S + T + RLEE − TUR; nesse caso temos a 
 > - **FGV 2023 · RFB · Auditor Fiscal (gab. E):** é a Q36 da prova RFB; ver o callout *Prova anterior* deste heading (p. 84).
 
 > [!info]- Ponte
+> [[#PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)]] — produto medido a preços correntes × constantes. [[#Modelo Keynesiano.]] — D = C + I + G + X − M é a demanda agregada que esse modelo usa.
+
+> [!info]- Ponte
+> [[ERRO MACRO]] — a banca CEBRASPE já cobrou reservas internacionais × base monetária; a poupança externa não é reserva. [[#- Balanço de Pagamentos;]] — transações correntes. [[P2 - Finanças Públicas#Dívida pública e sustentabilidade fiscal]] — o Sg negativo (T − G < 0) é o déficit do governo que lá se financia com dívida.
+
+> [!info]- Ponte
 > [[ERRO MACRO]] — errou (CEBRASPE) o PIB a custo de fatores; a Renda Nacional é a mesma conta levada ao grau mais "depurado" (PNLcf). A cadeia PIBpm → PNLcf está em [[#Medidas do produto (PIB, PNB, PIL e PNLcf)]].
+
+> [!example]- 🗺️ Mapa mental: Investimento
+> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=frfacf1f94aa|700]]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 11 "Contas Nacionais" (Prof. Celso Natale). As páginas citadas são as do PDF.*
 
 ### Medidas do produto (PIB, PNB, PIL e PNLcf)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -370,8 +381,12 @@ Componentes de cada medida (tabela da p. 47):
 
 ###  PRODUTO NOMINAL x PRODUTO REAL (DEFLATOR DO PIB)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1653?indice=1&materia=1648)
-Os preços de mercado fornecem um caminho enganoso ao comparar o produto nacional em dois anos diferentes, uma vez que o valor do dinheiro pode alterar-se no tempo como resultado da inflação. Um aumento no produto nacional a preços correntes pode refletir uma combinação de um incremento nos preços com um incremento na produção real. 
+
+**A ideia em uma frase:** o PIB nominal cresce com produção ou com preço; o real <mark style="background:#fff88f">congela os preços do ano-base</mark> para mostrar só a produção.
+
+**1. Nominal, real e deflator**
+
+**Nominal × real.** O PIB nominal soma a produção a preços vigentes (correntes) e cresce por <mark>dois motivos</mark>: mais produção ou preços maiores. A <mark>ilusão monetária</mark> é a tendência a considerar a moeda em termos nominais em vez de reais (valor nominal confundido com poder de compra). O PIB real (também PNB real, PIL real) fixa os preços de um ano-base: é medido a <mark>preços constantes</mark>.
 
 Para calcular o incremento na produção real, o PNB a preços correntes deve ser deflacionado por um incide de preços (um índice de preços é uma média ponderada de preços). Nesse sentido, o PIB nominal usa os preços correntes para avaliar a produção de bens e serviços da economia. Por sua vez, o PIB real usa preços constantes de um ano-base para avaliar a produção de bens e serviços da economia. 
 
@@ -379,32 +394,11 @@ Para calcular o incremento na produção real, o PNB a preços correntes deve se
 ![[Pasted image 20260819162402.png]]
 O PIB (real), sob a ótica da produção, corresponde ao produto entre preço (do ano base) e quantidade do período em questão.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q35 (gab. C · preliminar)
-> **Trecho usado:** "deflator implícito do PIB, que é calculado como a razão entre o PIB nominal e o PIB real"
-> **Como cobrou:** cálculo — "PIB nominal de R$ 5 trilhões e o PIB real (ano-base 2020) de R$ 4 trilhões"; a certa é "(C) 125%"
-> **Lastro:** PDF p. 9 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q35]]
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q64 (gab. D · preliminar)
-> **Trecho usado:** "Para fazermos esse ajuste, temos que utilizar o chamado “deflator implícito do PIB”, que é calculado como a razão entre o PIB nominal e o…"
-> **Como cobrou:** cálculo — deflator do PIB de 2024 com base em 2022 (PIB nominal 2.500 ÷ PIB real a preços de 2022 1.400); a certa é "(D) 178"
-> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q64]]
-
-Q20<mark style="background:#fff88f">24</mark>.P20<mark style="background:rgba(163, 67, 31, 0.2)">22</mark>=PIBr2024
-Cotonetes =300xR$2,00=R$600,00 (A)
-Lâmpadas =100xR$8,00=R$800,00 (B)
-
 A fórmula do deflator implícito do PIB é a seguinte:
 
 ![[Pasted image 20260819162426.png]]
 
-Para comparar valores ao longo do tempo de forma justa, é necessário converter preços **nominais** em **preços reais**, ou seja, **corrigir pela inflação** usando o Índice de Preços ao Consumidor (IPC).
-A fórmula padrão é:
-
-![[Captura de Tela 2026-08-19 às 16.30.32.png|596]]
-
-*Complemento (Estratégia, cap. 11, p. 35–37).*
-
-**Nominal × real.** O PIB nominal soma a produção a preços vigentes (correntes) e cresce por <mark>dois motivos</mark>: mais produção ou preços maiores. A <mark>ilusão monetária</mark> é a tendência a considerar a moeda em termos nominais em vez de reais (valor nominal confundido com poder de compra). O PIB real (também PNB real, PIL real) fixa os preços de um ano-base: é medido a <mark>preços constantes</mark>.
+**2. Exemplos resolvidos**
 
 Exemplo do PDF (livros de economia, ano-base 2017):
 
@@ -416,6 +410,19 @@ Exemplo do PDF (livros de economia, ano-base 2017):
 | 2020 | 105 | R$ 30 | R$ 3.150 | R$ 2.100 |
 
 O nominal cresce todos os anos por causa dos preços; o real só cresce em 2020. Deflator de 2018 = 2.046 ÷ 1.860 = 1,1 = 110%. Exemplo VUNESP/DESENVOLVE SP (p. 37): PIB real +10% e PIB nominal +65% → deflator = 1,65 ÷ 1,1 = 1,5, isto é, 50%. Gabarito: a.
+
+Q20<mark style="background:#fff88f">24</mark>.P20<mark style="background:rgba(163, 67, 31, 0.2)">22</mark>=PIBr2024
+Cotonetes =300xR$2,00=R$600,00 (A)
+Lâmpadas =100xR$8,00=R$800,00 (B)
+
+**3. Correção de preços pelo IPC**
+
+Para comparar valores ao longo do tempo de forma justa, é necessário converter preços **nominais** em **preços reais**, ou seja, **corrigir pela inflação** usando o Índice de Preços ao Consumidor (IPC).
+A fórmula padrão é:
+
+![[Captura de Tela 2026-08-19 às 16.30.32.png|596]]
+
+**4. PIB potencial, PIB efetivo e hiato**
 
 **Potencial × efetivo e hiato do produto (p. 36–37).** PIB potencial = nível mais alto de produção possível sem causar inflação; PIB efetivo = o observado. A inflação surge quando a demanda agregada excede o produto potencial. <mark>Hiato do produto = PIB efetivo − PIB potencial.</mark>
 
@@ -429,10 +436,23 @@ O PIB potencial tende a crescer com avanços tecnológicos; o efetivo flutua com
 > [!example]- Cobrado em prova — FGV (PDF 13, edição atual)
 > - **FGV 2011 · SEFAZ-RJ · Analista de Controle Interno (gab. C):** PIB real = nominal ÷ deflator: 3 ÷ 1,2 = 2,5 trilhões (p. 102).
 
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q35 (gab. C · preliminar)
+> **Trecho usado:** "deflator implícito do PIB, que é calculado como a razão entre o PIB nominal e o PIB real"
+> **Como cobrou:** cálculo — "PIB nominal de R$ 5 trilhões e o PIB real (ano-base 2020) de R$ 4 trilhões"; a certa é "(C) 125%"
+> **Lastro:** PDF p. 9 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q35]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q64 (gab. D · preliminar)
+> **Trecho usado:** "Para fazermos esse ajuste, temos que utilizar o chamado “deflator implícito do PIB”, que é calculado como a razão entre o PIB nominal e o…"
+> **Como cobrou:** cálculo — deflator do PIB de 2024 com base em 2022 (PIB nominal 2.500 ÷ PIB real a preços de 2022 1.400); a certa é "(D) 178"
+> **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q64]]
+
 > [!info]- Ponte
 > [[#- Inflação;]] e [[#- Oferta e Demanda Agregada.]] — headings ainda vazios, onde o hiato e a pressão sobre preços se desenvolvem. As provas FCC acima (SEFAZ-CE Q35 e SEFAZ-GO Q64) cobraram o deflator.
 
+*Complemento (Estratégia, cap. 11, p. 35–37).*
 
+(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1653?indice=1&materia=1648)
+Os preços de mercado fornecem um caminho enganoso ao comparar o produto nacional em dois anos diferentes, uma vez que o valor do dinheiro pode alterar-se no tempo como resultado da inflação. Um aumento no produto nacional a preços correntes pode refletir uma combinação de um incremento nos preços com um incremento na produção real. 
 
 ## - Balanço de Pagamentos;
 - [ ] status [dom:: 2] [peso:: 2]
@@ -665,7 +685,8 @@ O iPad (p. 49–50) não altera o saldo em transações correntes (a balança co
 
 ### Modelo Keynesiano.
 - [ ] status [dom:: 2] [peso:: 2]
-Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1655)
+
+**A ideia em uma frase:** no curto prazo, <mark style="background:#fff88f">é a demanda que determina a renda</mark>, e cada gasto novo se espalha pela economia por meio do multiplicador.
 
 No modelo keynesiano simples (curto prazo, preços rígidos e capacidade ociosa), é a **demanda agregada ($DA$)** que determina o nível de produto/renda ($Y$), invertendo a Lei de Say dos clássicos ("a oferta cria sua própria demanda").
 
@@ -711,6 +732,8 @@ No modelo keynesiano simples (curto prazo, preços rígidos e capacidade ociosa)
 > - [[P1 - Macro Economia#- Oferta e Demanda Agregada.]]: OA vertical no longo prazo e a OA de Lucas (preço flexível), que contrasta com a rigidez keynesiana.
 > - [[P1 - Macro Economia#Curva LM: demanda por moeda, inclinação e deslocamentos]]: a demanda por moeda e a armadilha da liquidez no IS-LM.
 > - [[P1 - Macro Economia#- Política Fiscal e Monetária;]]: estabilizadores automáticos e a equivalência ricardiana citados nas questões do Senado.
+
+Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1655)
 
 ### Ciclos econômicos: fases e indicadores
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1876,12 +1899,9 @@ A Phillips espelha a OA: movimentos **na** curva vêm da demanda; movimentos **d
 ## - Dívida Pública, NFSP e Tipos de Déficit Público no Brasil
 - [ ] status [dom:: 3] [peso:: 12.7]
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q37 (gab. C · oficial)
-> **Trecho usado:** a tabela de primário, operacional e nominal (A, B e E) e a das formas de financiar o déficit, emitir moeda **ou** vender títulos. Por dedução (sem lastro de fórmula no PDF), as duas fontes **somam**: NFSP nominal = ΔB + emissão monetária; a C, com o sinal de menos, é a incorreta.
-> **Como cobrou:** conceito — NFSP: conceitos (incorreta); a certa é "(C) NFSP nominal = Variação de B – Emissão Monetária."
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q37]]
+**A ideia em uma frase:** déficit é o que falta no ano (fluxo) e dívida é o que se acumulou (estoque); <mark style="background:#fff88f">cada conceito de déficit é o anterior com mais uma camada de juros</mark>.
 
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 19 "Déficit orçamentário e dívida pública, teto de gastos" (prof. Celso Natale). As páginas citadas são as do PDF.*
+**1. O déficit e quem o financia**
 
 **Identidade e financiamento do déficit (p. 9–13).** Na economia fechada, <mark>poupança = investimento</mark> (renda = C + S e renda = C + I). Na aberta, I = poupança interna + poupança externa. Separando público e privado: Ipub + Ipriv = Spriv + Spub + Sext, logo <mark>Ipub − Spub = Spriv − Ipriv + Sext</mark>. Como Ipub − Spub é o déficit público (DP), <mark>DP = Spriv − Ipriv + Sext</mark>: o déficit é financiado pela poupança privada e pela externa (p. 10).
 
@@ -1907,6 +1927,8 @@ O método tradicional apresenta incorreções, porque considera só a administra
 > **Passo a passo.** (1) Isole os termos públicos: Ipub − Spub, que é o déficit. (2) Do outro lado ficam Spriv − Ipriv + Sext. *Exemplo ilustrativo (sem lastro):* o setor privado poupa 16 e investe 15, e o governo está em equilíbrio (G = T, déficit zero). Então 0 = 16 − 15 + Sext e Sext = −1. O país está poupando 1 para o resto do mundo.
 >
 > **O erro clássico.** Ler "poupança externa negativa" como déficit externo. Poupança externa é o oposto do saldo em transações correntes: negativa significa saldo positivo. Foi o erro de 28/10 (#435911).
+
+**2. Déficit primário, operacional e nominal**
 
 **Déficits primário, operacional e nominal (p. 14–15, 18–21, 53).** Pelo critério acima da linha:
 
@@ -1935,6 +1957,8 @@ Os mesmos conceitos valem para superávit, e com superávit a NFSP é negativa (
 >
 > **O erro clássico.** Trocar o conceito pelo vizinho. A questão FUNIVERSA/COFECON de 2009 (p. 24–25) trazia "déficit operacional é a soma do primário com os juros nominais" (é o nominal) e "déficit nominal é o operacional menos a correção monetária e cambial" (é mais, não menos).
 
+**3. Acima e abaixo da linha**
+
 **Acima e abaixo da linha (p. 16–18, 21–25, 53–54).** <mark>Acima da linha</mark>: o déficit sai da execução orçamentária, receitas e despesas. <mark>Abaixo da linha</mark>: sai do financiamento, isto é, da <mark>variação da dívida líquida total</mark>: <mark style="background:rgba(255,0,0,0.25)">dívida líquida que sobe é déficit, a que cai é superávit</mark> (p. 16–17). Assim, NFSP = variação da dívida (p. 21). Exemplo do PDF (p. 17, 21): despesas de 2.600 e receitas de 2.300 dão necessidade de financiamento de 300, e a dívida varia 300. O dado oficial brasileiro é do Banco Central e usa o <mark>abaixo da linha</mark> (p. 17). ⚠️ Uma questão pode conceituar as NFSP "pelo critério acima da linha": é só forma de conceituar, não o método do BC (p. 18).
 
 Conceitos abaixo da linha, no Manual de Finanças Públicas do BCB, como o PDF os traz (p. 21–23; o PDF avisa que o examinador pode copiar e colar mudando palavras):
@@ -1957,6 +1981,8 @@ Conceitos abaixo da linha, no Manual de Finanças Públicas do BCB, como o PDF o
 > **Passo a passo.** Olhe os termos da questão. NFSP, resultado primário, dívida líquida e financiamento do déficit indicam o resultado fiscal. Transações correntes, conta capital e conta financeira indicam o balanço de pagamentos.
 >
 > **O erro clássico.** Levar a regra de uma conta para a outra. No resultado fiscal, abaixo da linha é a variação da dívida.
+
+**4. Setor público, governo geral e os conceitos de dívida**
 
 **Setor público, governo geral e dívida (p. 10, 26–30).** O setor público usado para medir dívida e déficit é o <mark>setor público não-financeiro mais o Banco Central</mark>. O BC <mark>não faz parte</mark> do não-financeiro: só o seu resultado entra na conta (p. 26–27).
 
@@ -1982,7 +2008,11 @@ Na dívida bruta do governo geral os débitos entram pelo valor bruto, e a dívi
 >
 > O PDF avisa que "as bancas, às vezes, gostam de cobrar estes conceitos de forma literal" (p. 26). As frases acima são a transcrição do PDF, e o PDF diz que as sistematizou; a fonte original é o Manual de Finanças Públicas do BCB, que não está no cofre.
 
+**5. Inflação e finanças públicas**
+
 **Inflação e finanças públicas (p. 30–32).** Três efeitos: <mark>Oliveira-Tanzi</mark>, a inflação corrói a arrecadação pela defasagem entre o fato gerador, o recolhimento e o uso da receita; <mark>Patinkin</mark> (também efeito Tanzi de despesa ou Bacha), despesa contratada num momento e paga depois perde valor real, o que reduz o gasto; e o <mark>imposto inflacionário</mark> (senhoriagem), a emissão de moeda para repor a quantidade de moeda numa economia inflacionária, que transfere renda da população ao governo (p. 30–31). Outra forma de escrever as NFSP: <mark>NFSP = ΔBM + Δ(dívida interna + externa)</mark>, a variação da base monetária mais a das dívidas; o PDF diz que é mais difícil de cair em prova (p. 32).
+
+**6. Quando a dívida é sustentável**
 
 **Sustentabilidade do endividamento (p. 24–25, 32–35, 54).** A sustentabilidade se avalia pela relação <mark>dívida/PIB</mark>: quanto menor, mais sustentável; ao subir, perde sustentabilidade (p. 33). Exemplo do PDF: dívida de R$ 1,5 trilhão com PIB de R$ 4,5 trilhões dá cerca de 33% (p. 33). O número sozinho não basta: conta se o país é bom pagador e quão fácil é obter financiamento, e um país de moeda e economia fortes com 100% preocupa menos que um instável com a mesma razão (p. 33).
 
@@ -2014,6 +2044,8 @@ Restrição orçamentária (questão FUNIVERSA/COFECON, p. 24–25): Bt − Bt�
 > - **Abaixo da linha (BCB / NFSP):** mede a variação da dívida líquida — **dívida sobe ($+$) = DÉFICIT**; **dívida cai ($-$) = SUPERÁVIT** (sinal invertido em relação ao critério acima da linha da STN).
 > - **Camadas da NFSP:** **Primário** (sem juros) $\xrightarrow{+\text{ juros reais}}$ **Operacional** $\xrightarrow{+\text{ correção monetária e cambial}}$ **Nominal**.
 > - **Estabilidade da Dívida/PIB:** $\Delta b = b(r - g) - s$ usa **juro real ($r$)** e **crescimento real ($g$)**; com $g = 0$, estabilizar $b$ exige superávit primário igual aos **juros reais** (déficit operacional zero).
+
+**7. A dívida brasileira em números**
 
 **Dívida pública no Brasil (p. 36–55).**
 
@@ -2077,6 +2109,11 @@ Instrumentos do arcabouço institucional (p. 52):
 | PRS 8/2025 | propõe limite para a DBGG, com base no art. 52 da CF (80% do PIB, excluídas as compromissadas) | em tramitação no Senado |
 | Reforma da Previdência (EC 103/2019) | endureceu aposentadoria e pensões | em vigor, com efeitos que se diluem |
 
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q37 (gab. C · oficial)
+> **Trecho usado:** a tabela de primário, operacional e nominal (A, B e E) e a das formas de financiar o déficit, emitir moeda **ou** vender títulos. Por dedução (sem lastro de fórmula no PDF), as duas fontes **somam**: NFSP nominal = ΔB + emissão monetária; a C, com o sinal de menos, é a incorreta.
+> **Como cobrou:** conceito — NFSP: conceitos (incorreta); a certa é "(C) NFSP nominal = Variação de B – Emissão Monetária."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q37]]
+
 > [!example]- Cobrado em prova — 35 questões FGV do PDF 22 (2017–2026), inclusive a RFB 2023
 > *Fonte: cap. 22 do Estratégia RFB (Celso Natale), 22.16 "Questões - FGV", p. 82–120. As de regra fiscal, Regra de Ouro e CAPAG estão em [[P2 - Finanças Públicas#Regras fiscais e regime fiscal sustentável]] e [[P2 - Finanças Públicas#Classificações da dívida e limites legais do endividamento]].*
 >
@@ -2130,3 +2167,5 @@ Instrumentos do arcabouço institucional (p. 52):
 > - [[P1 - Macro Economia#- Balanço de Pagamentos;]]: a lupa "acima e abaixo da linha" desse heading trata a "linha" do BP (saldo em transações correntes), que não é a do resultado fiscal.
 > - [[P1 - Macro Economia#Efeito Crowding Out (deslocamento)]]: o mecanismo teórico do crowding out (gasto sobe, juros sobem, investimento cai) que o PDF aplica à dívida (p. 50).
 > - Lei de Responsabilidade Fiscal (LRF) — Bloco VIII (transferências, dívida, gestão, transparência) e [[P2 - Finanças Públicas#Dívida pública e sustentabilidade fiscal]]: o lado jurídico da dívida e o heading de Finanças Públicas, ainda sem conteúdo, que hoje só liga à LRF.
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 19 "Déficit orçamentário e dívida pública, teto de gastos" (prof. Celso Natale). As páginas citadas são as do PDF.*

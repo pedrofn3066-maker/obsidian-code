@@ -412,10 +412,7 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
 ## - Poderes da Administração.
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q48 (gab. B · oficial)
-> **Trecho usado:** "É constitucional a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de direito privado integrantes da Administração Pública Indireta de capital…"
-> **Como cobrou:** jurisprudência — Delegação do poder de polícia a estatal; a certa é "(B) constitucional, inclusive no que tange à fase do ciclo de polícia de sanção de polícia."
-> **Lastro:** PDF p. 12 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q48]]
+**A ideia em uma frase:** os poderes são ferramentas que a lei dá ao agente para servir ao interesse público; por isso são <mark style="background:#fff88f">poder e também dever</mark>, e quem passa do limite ou muda a finalidade comete abuso.
 
 - **Poderes Administrativos**: instrumentos conferidos pelo ordenamento jurídico para que o Estado execute suas tarefas e satisfaça o interesse público coletivo. Têm a natureza de **poder-dever** (poderes instrumentais e irrenunciáveis; a autoridade não tem a faculdade de omitir seu exercício).
 - **Abuso de Poder (Gênero)**: subdivide-se em duas espécies clássicas:
@@ -454,6 +451,12 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
   - **Delegação a Pessoas Jurídicas de Direito Privado (STF — Tema 532 de Repercussão Geral)**:
     - É constitucional a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de direito privado integrantes da Administração Pública Indireta de capital majoritariamente público que prestem exclusivamente serviços públicos de atuação própria do Estado e em regime não concorrencial (abrangendo inclusive as fases de consentimento, fiscalização e sanção pecuniária/multa).
 
+**Avocação, dentro do poder hierárquico:**
+
+A avocação é o ato discricionário mediante o qual **o superior hierárquico traz para si o exercício temporário de determinada competência** atribuída por lei a um subordinado. De um modo geral, a doutrina enfatiza que a avocação de competência deve ser medida excepcional e devidamente fundamentada. Ainda, prelecionam os principais autores que a avocação não é possível quando se tratar de **competência exclusiva do subordinado**, o que nos parece irrefutavelmente lógico.
+
+![[Pasted image 20260817170833.png|788]]
+
 > [!tip]- Lupa: Ciclo de Polícia e Delegação a Estatais (Tema 532 STF)
 > - **A ideia em uma frase**: Apenas estatais não concorrenciais, de capital social majoritariamente público e prestadoras de serviço público exclusivo podem exercer fases do poder de polícia (consentimento, fiscalização e sanção).
 > - **Passo a passo / exemplo concreto**: A CET/SP ou BHTRANS (empresas públicas de controle de trânsito em regime não concorrencial) podem aplicar multas de trânsito válidas. Porém, estatais que exploram atividade econômica concorrencial (ex.: Petrobras, Banco do Brasil) jamais podem exercer poder de polícia.
@@ -464,14 +467,14 @@ Duas matérias grandes disputando quinze questões — o retorno marginal cai r�
 > Art. 84 (CF). Compete privativamente ao Presidente da República: VI - dispor, mediante decreto, sobre: a) organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos; b) extinção de funções ou cargos públicos, quando vagos.
 > STF Tema 532: É constitucional a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de direito privado integrantes da Administração Pública indireta de capital social majoritariamente público que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial.
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q48 (gab. B · oficial)
+> **Trecho usado:** "É constitucional a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de direito privado integrantes da Administração Pública Indireta de capital…"
+> **Como cobrou:** jurisprudência — Delegação do poder de polícia a estatal; a certa é "(B) constitucional, inclusive no que tange à fase do ciclo de polícia de sanção de polícia."
+> **Lastro:** PDF p. 12 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q48]]
+
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Poderes e deveres administrativos; poder de polícia]]: consolidação das questões jurisprudenciais da FGV sobre poder disciplinar e polícia.
 > - [[P1 - Direito Administrativo#Competência, delegação e avocação (arts. 11 a 17)]]: o detalhamento das regras da Lei 9.784/99 sobre delegação e avocação.
-
-
-A avocação é o ato discricionário mediante o qual **o superior hierárquico traz para si o exercício temporário de determinada competência** atribuída por lei a um subordinado. De um modo geral, a doutrina enfatiza que a avocação de competência deve ser medida excepcional e devidamente fundamentada. Ainda, prelecionam os principais autores que a avocação não é possível quando se tratar de **competência exclusiva do subordinado**, o que nos parece irrefutavelmente lógico.
-
-![[Pasted image 20260817170833.png|788]]
 
 ### Deveres administrativos e poder-dever
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1094,19 +1097,11 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 
 ### Agências reguladoras e agências executivas
 
+**A ideia em uma frase:** agência reguladora é <mark style="background:#fff88f">um tipo de autarquia</mark>; agência executiva é uma qualificação dada a autarquia ou fundação que já existe.
+
 **Agência reguladora**: <mark class="prova" style="background:rgba(0,170,170,0.28)">natureza jurídica de **autarquia de regime especial**</mark> (não é uma quinta espécie de entidade — é autarquia com atributos reforçados de autonomia), criada para regular e fiscalizar um setor específico (ANEEL, ANATEL, ANP, ANS, ANVISA etc.). O "regime especial" se traduz em: **mandato fixo** dos dirigentes (só perdem o cargo por renúncia, condenação judicial transitada em julgado ou PAD), **quarentena** após o fim do mandato (impedimento temporário de atuar no setor regulado ou para empresas reguladas), maior autonomia financeira e decisória (poder normativo técnico).
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q42 (gab. B · preliminar)
-> **Trecho usado:** "natureza jurídica de autarquia de regime especial (não é uma quinta espécie de entidade — é autarquia com atributos reforçados de autonomia)"
-> **Como cobrou:** troca de termo — a certa é "(B) decorrem da ideia de Estado gerencial, são parte da administração pública indireta e são categorizadas como autarquias." As erradas trocam a categoria por "fundações públicas" (A) e "empresas públicas" (C), ou a administração indireta por "administração pública direta" (D e E).
-> **Lastro:** PDF p. 15 · Q42
-
 **Agência executiva**: é uma **qualificação** (não uma nova entidade) que autarquias ou fundações públicas **já existentes** podem receber, <mark class="prova" style="background:rgba(0,170,170,0.28)">mediante **contrato de gestão** com o ministério supervisor e um plano de reestruturação, em troca de mais autonomia gerencial, orçamentária e financeira</mark> (Lei nº 9.649/1998, arts. 51 e 52; Decreto nº 2.487/1998).
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q29 (gab. A · preliminar)
-> **Trecho usado:** "mediante contrato de gestão com o ministério supervisor e um plano de reestruturação, em troca de mais autonomia gerencial, orçamentária e financeira"
-> **Como cobrou:** conceito — contrato de gestão na CF: a certa é "(A) propicia a ampliação da autonomia gerencial, orçamentária e financeira dos órgãos e entidades da administração direta e indireta, mediante a fixação de metas de desempenho"; (C) restringe às agências executivas
-> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q29]]
 
 ⚠️ Pegadinha recorrente: agência reguladora e agência executiva **não são categorias que se excluem** — uma autarquia pode, teoricamente, acumular status regulador **e** qualificação de agência executiva, mas na prática cada rótulo persegue objetivo diferente (regular um setor x ganhar eficiência gerencial via contrato de gestão).
 
@@ -1121,6 +1116,16 @@ A avocação é o ato discricionário mediante o qual **o superior hierárquico
 > **O padrão:** ATRFB 2023 Q51, agência executiva como qualificação dada a autarquia ou fundação, não entidade nova; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). No mesmo heading, por outro ângulo: contrato de gestão (SEFAZ-CE 2026 Q29) e agência reguladora (Guarulhos 2026 Q42).
 > **A armadilha:** Misturar Agência Executiva (autarquia/fundação estatal com contrato de gestão) com OS/OSCIP (entidades privadas do terceiro setor).
 > **Como resolver:** Autarquia/fundação preexistente + plano de reestruturação + contrato de gestão = Agência Executiva (Lei 9.649/98, arts. 51–52).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q29 (gab. A · preliminar)
+> **Trecho usado:** "mediante contrato de gestão com o ministério supervisor e um plano de reestruturação, em troca de mais autonomia gerencial, orçamentária e financeira"
+> **Como cobrou:** conceito — contrato de gestão na CF: a certa é "(A) propicia a ampliação da autonomia gerencial, orçamentária e financeira dos órgãos e entidades da administração direta e indireta, mediante a fixação de metas de desempenho"; (C) restringe às agências executivas
+> **Lastro:** PDF p. 8 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q29]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q42 (gab. B · preliminar)
+> **Trecho usado:** "natureza jurídica de autarquia de regime especial (não é uma quinta espécie de entidade — é autarquia com atributos reforçados de autonomia)"
+> **Como cobrou:** troca de termo — a certa é "(B) decorrem da ideia de Estado gerencial, são parte da administração pública indireta e são categorizadas como autarquias." As erradas trocam a categoria por "fundações públicas" (A) e "empresas públicas" (C), ou a administração indireta por "administração pública direta" (D e E).
+> **Lastro:** PDF p. 15 · Q42
 
 ### Agências reguladoras: regime especial (Leis 13.848/2019 e 9.986/2000)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1210,11 +1215,15 @@ Consórcio público é a pessoa jurídica formada por **dois ou mais entes feder
 > - [[P1 - Direito Administrativo#Consórcios públicos: conceito, entes e formação]] e os três `###` seguintes: formação, personalidade, rateio, programa, controle, retirada e extinção, com as questões FGV (Estratégia, Consórcios).
 ## - Ato administrativo e fatos da administração pública.
 - [ ] status [dom:: 1] [peso:: 2]
-resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 
+**A ideia em uma frase:** os atos administrativos se classificam pelo conteúdo, pelo número de vontades e pelos efeitos, e <mark style="background:#fff88f">cada classificação responde a uma pergunta diferente</mark>. *(leitura didática)*
+
+**Atributos do ato**
 
 >**imperatividade****:** Alguns atos são **impostos unilateralmente pela Administração**, independentemente da concordância do particular (ex: multa).
   **Autoexecutoriedade:** Permite que a Administração **execute diretamente** o ato, **sem necessidade de autorização judicial prévia**, <mark style="background:#fff88f">quando a lei o permite ou em casos de urgência</mark>.
+
+**Espécies: qual é o conteúdo?**
 
 A questão versa sobre a conceituação dos **atos administrativos ordinatórios**. A doutrina administrativista classifica os atos administrativos em **cinco categorias** distintas, considerando o conteúdo e a finalidade de cada manifestação administrativa. Essa classificação pode ser memorizada através do acrônimo **_NONEP_**, que representa:
 
@@ -1234,8 +1243,15 @@ _Dica:_
 _Atos normativos → Baseia-se no Poder regulamentar_
 _Atos ordinários  → Baseia-se no Poder hierárquico_
 
+**Atos negociais em detalhe:**
+
+![[Pasted image 20260823125124.png]]
+
+**Formação: quantas vontades?**
 
 ![[Pasted image 20260823124546.png]]
+
+**Aplicação: a concessão de aposentadoria é ato complexo**
 
 **Súmula vinculante 3 STF - 2007.**
 **Enunciado**
@@ -1243,9 +1259,11 @@ Nos processos perante o Tribunal de Contas da União asseguram-se o contraditór
 Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="background:rgba(240, 200, 0, 0.2)">O tribunal entendeu que a concessão de aposentadoria não é um ato composto, mas sim um ato complexo.</mark>
 #jurisprudencia 
 
+**Efeitos: o que o ato produz?**
+
 ![[Pasted image 20260823125023.png]]
 
-![[Pasted image 20260823125124.png]]
+resumo tec: (https://www.tecconcursos.com.br/aulas/materias/1/assuntos/504).
 
 ### Conceito, atos da administração, fatos administrativos e silêncio
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1709,6 +1727,8 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 ## - Controle da administração pública no direito brasileiro.
 - [x] status [dom:: 1] [peso:: 2] [prova:: 4] ✅ 2026-10-25
 
+**A ideia em uma frase:** controlar é conferir se a Administração respeitou a lei e o interesse público: ela mesma pode rever legalidade e mérito, enquanto <mark style="background:#fff88f">o Judiciário controla a legalidade, sem substituir o mérito</mark>.
+
 **Conceito**: conjunto de mecanismos jurídicos e administrativos de fiscalização e correção da atuação estatal, para assegurar que a Administração observe a **legalidade** (e a juridicidade, em sentido amplo — princípios) e persiga o **interesse público** (mérito).
 
 **Classificação**
@@ -1719,30 +1739,10 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 - **Quanto ao momento**: **prévio/preventivo** (antes da prática do ato — ex.: autorização legislativa prévia para operações de crédito), **concomitante** (durante a execução — acompanhamento de obra), **posterior/corretivo** (depois de praticado o ato — julgamento de contas, anulação).
 - **Quanto ao aspecto controlado**: **de legalidade/legitimidade** (confronto do ato com a lei e os princípios — pode ser exercido por qualquer dos três Poderes) x **de mérito** (conveniência e oportunidade — em regra, **só a própria Administração** pode rever o mérito de seus atos discricionários; o Judiciário não substitui o mérito, sob pena de violar a separação de poderes, salvo controle de proporcionalidade/razoabilidade como filtro de legalidade).
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q39 (gab. E · preliminar)
-> **Trecho usado:** "Controle interno — exercido pela própria Administração, dentro de sua estrutura (autotutela); no âmbito federal, centralizado no Sistema de Controle Interno (CF, art. 74), com…"
-> **Como cobrou:** conceito — controle interno e externo; a certa é "(E) interno realizado no âmbito da Administração Pública Direta pode ser exercido por órgão especificamente criado para essa finalidade, o qual poderá desempenhar a atribuição de exame de legalidade da atuação administrativa, mas também de resultados"; a (A) proíbe que um órgão fiscalize outro
-> **Lastro:** PDF p. 11 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q39]]
-
 **Autotutela (controle interno por excelência)**: <mark class="prova" style="background:rgba(0,170,170,0.28)">a Administração pode **rever seus próprios atos**, anulando os ilegais e revogando os inconvenientes/inoportunos, independentemente de provocação do Judiciário</mark>.
 
 > **Súmula 346, STF** — A Administração Pública pode declarar a nulidade dos seus próprios atos.
 > **Súmula 473, STF** — A Administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos; ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial.
-
-> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q24 (gab. B · oficial)
-> **Trecho usado:** "Súmula 473, STF — A Administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos"
-> **Como cobrou:** jurisprudência — a certa é "(B) A presunção de legitimidade dos atos administrativos, como o auto de infração tributário, não impede o controle judicial de sua legalidade e moralidade, sendo que a autotutela administrativa permite à própria Administração anular atos ilegais, independentemente de provocação do contribuinte, conforme entendimento sumulado do STF".
-> **Lastro:** Caderno tipo 3, p. 12 · Q24
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q156 (gab. C · preliminar)
-> **Trecho usado:** "a Administração pode rever seus próprios atos, anulando os ilegais e revogando os inconvenientes/inoportunos, independentemente de provocação do Judiciário"
-> **Como cobrou:** literalidade — a certa é "(C) a Administração deve observar a competência legal, a motivação do ato e o procedimento aplicável ao promover revisão ou correção de ato relacionado ao crédito tributário." A errada (B) troca a regra da nota por "a revisão de ofício somente poderá ocorrer mediante autorização judicial".
-> **Lastro:** PDF p. 21 · Q156
-
-> [!tip]- Lupa de prova: autotutela: poder-dever com limites
-> **O padrão:** autotutela cobrada em duas provas do IBAM já absorvidas (Bragança Q24 e Guarulhos Q156); em Guarulhos as erradas tiram ou exageram o limite da revisão feita pela própria Administração. (padrão de 2 provas da mesma banca)
-> **A armadilha:** (B) "somente poderá ocorrer mediante autorização judicial"; (A) "independentemente de fundamento legal ou observância das garantias processuais do interessado"; (D) "após a decisão de primeira instância, nenhum ato administrativo poderá ser objeto de reexame pela própria Administração"; (E) "qualquer servidor público poderá alterar livremente decisão tributária definitiva".
-> **Como resolver:** a Administração revê os próprios atos sem provocação do Judiciário (Súmulas 346 e 473), o que elimina B e D; o poder tem limite na Lei 9.784/1999, art. 54 (decadência de 5 anos para atos favoráveis, salvo má-fé). Competência, motivação e procedimento, que sustentam a certa (C), não estão nesta nota.
 
 ⚠️ A Lei nº 9.784/1999, art. 54, limita esse poder: a Administração **decai** do direito de anular atos administrativos favoráveis a destinatários, de que não decorram efeitos patrimoniais contínuos, em **5 anos**, contados da prática, salvo comprovada **má-fé**.
 
@@ -1764,9 +1764,6 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 >
 > **O erro clássico:** estender o prazo de 5 anos a quem agiu de má-fé, ou dizer que o decurso do tempo convalida qualquer ato ilegal (a inconstitucionalidade flagrante é a exceção que a banca explora). Atenção ao par 5 anos (atos favoráveis) × 10 anos (demais atos, Código Civil).
 
-> [!info]- Ponte
-> - Acima, neste heading: o art. 54 da Lei 9.784/1999 (5 anos, salvo má-fé) e a jurisprudência do STF sobre prazo decadencial estadual (em [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]]).
-
 **Instrumentos de controle administrativo** (Guruja Bizu, p. 3-4):
 
 | Instrumento | Descrição |
@@ -1775,9 +1772,6 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 | **Direito de petição** (CF, art. 5º, XXXIV, "a") | qualquer pessoa pode peticionar aos Poderes Públicos em defesa de direitos ou contra ilegalidades |
 | **Processo administrativo** | sucessão de atos que fundamenta e legitima a decisão administrativa; em sentido estrito, verifica a validade e a eficácia de atos específicos |
 | **Recursos administrativos** | mecanismos de reexame de decisões internas |
-
-> [!info]- Ponte
-> - [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]: o texto literal do art. 5º, XXXIV, "a" (linhas 617-622 da nota). O PDF cita o dispositivo sem a redação.
 
 **Recursos administrativos em sentido amplo** (Guruja Bizu, p. 4):
 
@@ -1813,9 +1807,6 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 > [!warning]- Não confundir: Súmula 430 do STF × Súmula 430 do STJ
 > Esta é do **STF** (prazo do mandado de segurança). A Súmula 430 do **STJ** trata do sócio-gerente e do inadimplemento da sociedade, e está em [[P2 - Direito Tributário#Responsabilidade Tributária]].
 
-> [!info]- Ponte
-> - [[P1 - Direito Administrativo#Impugnações, pedidos de esclarecimento e recursos (arts. 164 a 168)]]: os recursos e o pedido de reconsideração da Lei 14.133, com prazos próprios (tabela de recursos e prazos).
-
 **Controle externo pelo Legislativo, com auxílio do Tribunal de Contas** (CF, arts. 70 a 75)
 - O controle externo cabe ao **Congresso Nacional** (ou Assembleia/Câmara, nos demais entes), com o **auxílio** do Tribunal de Contas — o TCU **não é órgão do Judiciário nem subordinado ao Legislativo**: é **órgão auxiliar**, de natureza **administrativa**, com autonomia funcional própria.
 - **Competências do TCU** (CF, art. 71) — as mais cobradas: apreciar as **contas do Presidente da República**, mediante **parecer prévio** (quem **julga** essas contas é o **Congresso Nacional**, não o TCU); **julgar** as contas dos **administradores e demais responsáveis** por dinheiros, bens e valores públicos (aqui o TCU **julga diretamente**, decisão definitiva na esfera administrativa); apreciar a **legalidade dos atos de admissão de pessoal** e de concessão de aposentadorias, reformas e pensões, **para registro**; realizar **inspeções e auditorias**; fiscalizar as contas nacionais das empresas supranacionais; fiscalizar a aplicação de recursos repassados a Estados/DF/Municípios; <mark style="background:#fff88f">**sustar**, <mark style="background:rgba(255,0,0,0.25)">se não atendido</mark>, a **execução do ato impugnado**</mark> (comunicando à Câmara e ao Senado) e, no caso de **contrato**, comunicar ao Congresso, que **solicita** ao Executivo as medidas — se o Congresso ou o Executivo não agirem em 90 dias, **o próprio TCU decide** a respeito (art. 71, § 1º e § 2º).
@@ -1847,28 +1838,15 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 | **Ação de improbidade administrativa** | punição de agentes por enriquecimento ilícito, lesão ao erário ou violação de princípios |
 | **Mandado de segurança** | proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público |
 
-> [!info]- Ponte
-> - Remédios na nota de Constitucional: [[P1 - Direito Constitucional#-Mandado de Segurança]], [[P1 - Direito Constitucional#-Mandado de Injunção]], [[P1 - Direito Constitucional#-Habeas Data]] e [[P1 - Direito Constitucional#-Ação Popular]].
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q29 (gab. A · preliminar)
-> **Trecho usado:** "Ação civil pública | responsabilização por danos ao meio ambiente, consumidor, patrimônio público, ordem econômica etc."
-> **Como cobrou:** exceção — pede o que NÃO cabe; a certa é "(A) ação civil pública para veicular pretensões relativas a tributos"
-> **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]]
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q24 (gab. E · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Recurso hierárquico impróprio; a certa é "(E) hierárquico impróprio, em razão do controle finalístico, não havendo que se falar em exercício de poder hierárquico. "
-> **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q24]]
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q31 (gab. C · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Recurso de autarquia ao Secretário; a certa é "(C) recurso hierárquico impróprio."
-> **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q31]]
-
-> [!tip]- Lupa de prova: Recurso hierárquico impróprio
-> **O padrão:** A FGV narra recurso de decisão de autarquia (ou órgão de outra pessoa jurídica) dirigido ao Secretário e pede a classificação; caiu duas vezes na mesma prova (M24 e T31). (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** 'hierárquico próprio' ou 'decorrente do poder hierárquico'.
-> **Como resolver:** Se a autoridade que julga é de outra pessoa jurídica, o recurso é impróprio e nasce da tutela (controle finalístico), não da hierarquia.
+> [!tip]- Lupa: sistema de jurisdição una x dualidade de jurisdição
+> **A ideia em uma frase:** no sistema francês (dualidade), o próprio Judiciário administrativo julga em definitivo os litígios com a Administração; no sistema inglês/brasileiro (unicidade), só o Poder Judiciário comum tem a última palavra.
+>
+> **O passo a passo:**
+> 1. **Dualidade de jurisdição** (França): existe um contencioso administrativo **separado** do Judiciário comum, com força de coisa julgada própria — a Administração pode, em tese, "julgar" definitivamente certos litígios.
+> 2. **Jurisdição una** (Inglaterra, EUA, **Brasil**): mesmo que a Administração decida internamente (processo administrativo, julgamento do TCU), essa decisão **nunca é definitiva** — cabe sempre revisão pelo Judiciário (CF, art. 5º, XXXV).
+> 3. Isso não significa que o Judiciário decida tudo **de novo**: ele revisa **legalidade**, não substitui o **mérito** administrativo (ver o limite clássico acima).
+>
+> **O erro clássico:** achar que o Brasil adota "contencioso administrativo" só porque existe processo administrativo e TCU (esses são controles **internos/externos administrativos**, sempre revisáveis pelo Judiciário — a unicidade de jurisdição é sobre **quem tem a última palavra**, não sobre a existência de instâncias administrativas).
 
 - #jurisprudencia 
 - <mark style="background:rgba(240, 167, 216, 0.55)">A intervenção do Judiciário em políticas públicas de direitos fundamentais, havendo ausência ou deficiência grave do serviço, não viola a separação dos poderes</mark>. Em regra, a decisão judicial não deve determinar medidas pontuais, e sim fixar as finalidades a alcançar e determinar que a Administração apresente plano/meios adequados. *(RE 684.612, STF, Tema 698; o Guruja Bizu, p. 5, traz "Tema 220", número errado.)*
@@ -1886,21 +1864,65 @@ Entretanto, o STF não seguiu essa linha de raciocínio. <mark style="backgroun
 > [!warning]- Pendência: lista de exceções
 > No PDF a lista termina em ponto e vírgula depois de "benefícios previdenciários (STF, RE 631.240);". Pode haver mais itens cortados; conferir o PDF original.
 
+**Controle social**: mecanismos de participação direta da sociedade — **audiências e consultas públicas**, **ouvidorias**, **conselhos de política pública**, o direito de petição e de certidão (CF, art. 5º, XXXIV), a **Lei de Acesso à Informação** (já tratada em heading próprio) e a **ação popular** (CF, art. 5º, LXXIII — qualquer cidadão pode propor ação para anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, isento de custas e do ônus da sucumbência, salvo má-fé).
+
+**Provas**
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q24 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Recurso hierárquico impróprio; a certa é "(E) hierárquico impróprio, em razão do controle finalístico, não havendo que se falar em exercício de poder hierárquico. "
+> **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q24]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q31 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Recurso de autarquia ao Secretário; a certa é "(C) recurso hierárquico impróprio."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q31]]
+
+> [!tip]- Lupa de prova: Recurso hierárquico impróprio
+> **O padrão:** A FGV narra recurso de decisão de autarquia (ou órgão de outra pessoa jurídica) dirigido ao Secretário e pede a classificação; caiu duas vezes na mesma prova (M24 e T31). (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** 'hierárquico próprio' ou 'decorrente do poder hierárquico'.
+> **Como resolver:** Se a autoridade que julga é de outra pessoa jurídica, o recurso é impróprio e nasce da tutela (controle finalístico), não da hierarquia.
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q29 (gab. A · preliminar)
+> **Trecho usado:** "Ação civil pública | responsabilização por danos ao meio ambiente, consumidor, patrimônio público, ordem econômica etc."
+> **Como cobrou:** exceção — pede o que NÃO cabe; a certa é "(A) ação civil pública para veicular pretensões relativas a tributos"
+> **Lastro:** PDF p. 8 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q29]]
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q39 (gab. E · preliminar)
+> **Trecho usado:** "Controle interno — exercido pela própria Administração, dentro de sua estrutura (autotutela); no âmbito federal, centralizado no Sistema de Controle Interno (CF, art. 74), com…"
+> **Como cobrou:** conceito — controle interno e externo; a certa é "(E) interno realizado no âmbito da Administração Pública Direta pode ser exercido por órgão especificamente criado para essa finalidade, o qual poderá desempenhar a atribuição de exame de legalidade da atuação administrativa, mas também de resultados"; a (A) proíbe que um órgão fiscalize outro
+> **Lastro:** PDF p. 11 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q39]]
+
+> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q24 (gab. B · oficial)
+> **Trecho usado:** "Súmula 473, STF — A Administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos"
+> **Como cobrou:** jurisprudência — a certa é "(B) A presunção de legitimidade dos atos administrativos, como o auto de infração tributário, não impede o controle judicial de sua legalidade e moralidade, sendo que a autotutela administrativa permite à própria Administração anular atos ilegais, independentemente de provocação do contribuinte, conforme entendimento sumulado do STF".
+> **Lastro:** Caderno tipo 3, p. 12 · Q24
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q156 (gab. C · preliminar)
+> **Trecho usado:** "a Administração pode rever seus próprios atos, anulando os ilegais e revogando os inconvenientes/inoportunos, independentemente de provocação do Judiciário"
+> **Como cobrou:** literalidade — a certa é "(C) a Administração deve observar a competência legal, a motivação do ato e o procedimento aplicável ao promover revisão ou correção de ato relacionado ao crédito tributário." A errada (B) troca a regra da nota por "a revisão de ofício somente poderá ocorrer mediante autorização judicial".
+> **Lastro:** PDF p. 21 · Q156
+
+> [!tip]- Lupa de prova: autotutela: poder-dever com limites
+> **O padrão:** autotutela cobrada em duas provas do IBAM já absorvidas (Bragança Q24 e Guarulhos Q156); em Guarulhos as erradas tiram ou exageram o limite da revisão feita pela própria Administração. (padrão de 2 provas da mesma banca)
+> **A armadilha:** (B) "somente poderá ocorrer mediante autorização judicial"; (A) "independentemente de fundamento legal ou observância das garantias processuais do interessado"; (D) "após a decisão de primeira instância, nenhum ato administrativo poderá ser objeto de reexame pela própria Administração"; (E) "qualquer servidor público poderá alterar livremente decisão tributária definitiva".
+> **Como resolver:** a Administração revê os próprios atos sem provocação do Judiciário (Súmulas 346 e 473), o que elimina B e D; o poder tem limite na Lei 9.784/1999, art. 54 (decadência de 5 anos para atos favoráveis, salvo má-fé). Competência, motivação e procedimento, que sustentam a certa (C), não estão nesta nota.
+
+> [!info]- Ponte
+> - Acima, neste heading: o art. 54 da Lei 9.784/1999 (5 anos, salvo má-fé) e a jurisprudência do STF sobre prazo decadencial estadual (em [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]]).
+
+> [!info]- Ponte
+> - [[P1 - Direito Constitucional#Dos Direitos e Deveres Individuais e Coletivos (art. 5º CF/88)]]: o texto literal do art. 5º, XXXIV, "a" (linhas 617-622 da nota). O PDF cita o dispositivo sem a redação.
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Impugnações, pedidos de esclarecimento e recursos (arts. 164 a 168)]]: os recursos e o pedido de reconsideração da Lei 14.133, com prazos próprios (tabela de recursos e prazos).
+
+> [!info]- Ponte
+> - Remédios na nota de Constitucional: [[P1 - Direito Constitucional#-Mandado de Segurança]], [[P1 - Direito Constitucional#-Mandado de Injunção]], [[P1 - Direito Constitucional#-Habeas Data]] e [[P1 - Direito Constitucional#-Ação Popular]].
+
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).]]: onde o PAD é tratado (a Súmula 665 limita o controle judicial desse processo).
 > - [[P1 - Direito Constitucional#-Habeas Data]]: o *habeas data* é uma das exceções ao prévio requerimento.
-
-**Controle social**: mecanismos de participação direta da sociedade — **audiências e consultas públicas**, **ouvidorias**, **conselhos de política pública**, o direito de petição e de certidão (CF, art. 5º, XXXIV), a **Lei de Acesso à Informação** (já tratada em heading próprio) e a **ação popular** (CF, art. 5º, LXXIII — qualquer cidadão pode propor ação para anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, isento de custas e do ônus da sucumbência, salvo má-fé).
-
-> [!tip]- Lupa: sistema de jurisdição una x dualidade de jurisdição
-> **A ideia em uma frase:** no sistema francês (dualidade), o próprio Judiciário administrativo julga em definitivo os litígios com a Administração; no sistema inglês/brasileiro (unicidade), só o Poder Judiciário comum tem a última palavra.
->
-> **O passo a passo:**
-> 1. **Dualidade de jurisdição** (França): existe um contencioso administrativo **separado** do Judiciário comum, com força de coisa julgada própria — a Administração pode, em tese, "julgar" definitivamente certos litígios.
-> 2. **Jurisdição una** (Inglaterra, EUA, **Brasil**): mesmo que a Administração decida internamente (processo administrativo, julgamento do TCU), essa decisão **nunca é definitiva** — cabe sempre revisão pelo Judiciário (CF, art. 5º, XXXV).
-> 3. Isso não significa que o Judiciário decida tudo **de novo**: ele revisa **legalidade**, não substitui o **mérito** administrativo (ver o limite clássico acima).
->
-> **O erro clássico:** achar que o Brasil adota "contencioso administrativo" só porque existe processo administrativo e TCU (esses são controles **internos/externos administrativos**, sempre revisáveis pelo Judiciário — a unicidade de jurisdição é sobre **quem tem a última palavra**, não sobre a existência de instâncias administrativas).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: a LAI é o principal instrumento normativo do controle social tratado aqui.
@@ -2519,19 +2541,7 @@ Quadro: direitos do administrado (art. 3º) × deveres (art. 4º), item a item.
 ### Competência, delegação e avocação (arts. 11 a 17)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q41 (gab. A · oficial)
-> **Trecho usado:** "Não podem ser delegados (art. 13): a edição de atos normativos, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou…"
-> **Como cobrou:** troca de termo — Delegação de competência privativa; a certa é "(A) lícita, diante da inexistência de vedação legal de delegação de competência para prática de ato administrativo de competência privativa do agente."
-> **Lastro:** PDF p. 10 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q41]]
-
-- A competência é <mark style="background:#fff88f">irrenunciável</mark> e se exerce pelos órgãos a que foi atribuída como própria, <span class="g-cond">salvo delegação e avocação legalmente admitidas</span> (art. 11, PDF p. 16).
-- **Delegação** (art. 12): um órgão ou seu titular pode delegar **parte** da competência, se não houver impedimento legal, **mesmo a quem não lhe é subordinado**, quando conveniente por razões de índole **técnica, social, econômica, jurídica ou territorial**. Vale também de colegiado para seu presidente.
-- <span class="g-cond">Não podem ser delegados</span> (art. 13): a edição de **atos normativos**, a **decisão de recursos administrativos** e as matérias de **competência exclusiva** do órgão ou autoridade.
-- O ato de delegação e sua revogação são **publicados no meio oficial**. Deve especificar matérias e poderes, limites, duração, objetivos e recurso cabível, podendo ressalvar o exercício da atribuição. É <mark style="background:#fff88f">revogável a qualquer tempo</mark>. A decisão por delegação diz que é delegada e <span class="g-comp">considera-se editada pelo delegado</span> (art. 14).
-- **Avocação** (art. 15): <span class="g-cond">excepcional</span>, por motivos relevantes justificados, **temporária**, de competência de órgão **hierarquicamente inferior**.
-- Os órgãos divulgam publicamente a localização das sedes (art. 16). Sem competência legal específica, o processo começa perante a autoridade de **menor grau hierárquico** com competência para decidir (art. 17).
-- **Avocação de competência exclusiva é ilegal:** mesmo havendo subordinação hierárquica, não se admite avocação quando a lei atribuiu competência **exclusiva** ao órgão inferior (PDF 20, p. 69–70).
-- **Características gerais da competência:** **imprescritível** (não se perde pela inércia), **irrenunciável** (art. 11) e **improrrogável** (a prática reiterada por quem não é competente não a transfere) (PDF 20, p. 73–74).
+**A ideia em uma frase:** a competência é de quem a lei indicou e não se renuncia; o que a lei permite é <mark style="background:#fff88f">passar uma parte adiante (delegar) ou puxar para si (avocar)</mark>.
 
 Quadro: delegação × avocação.
 
@@ -2542,6 +2552,27 @@ Quadro: delegação × avocação.
 | Duração | pela duração fixada no ato; revogável a qualquer tempo | temporária |
 | Publicação | ato de delegação e revogação no meio oficial (o PDF, p. 19, destaca que a avocação não tem essa exigência) | — |
 | De quem é a decisão | do delegado (art. 14, § 3º) | — |
+
+- A competência é <mark style="background:#fff88f">irrenunciável</mark> e se exerce pelos órgãos a que foi atribuída como própria, <span class="g-cond">salvo delegação e avocação legalmente admitidas</span> (art. 11, PDF p. 16).
+- **Delegação** (art. 12): um órgão ou seu titular pode delegar **parte** da competência, se não houver impedimento legal, **mesmo a quem não lhe é subordinado**, quando conveniente por razões de índole **técnica, social, econômica, jurídica ou territorial**. Vale também de colegiado para seu presidente.
+- <span class="g-cond">Não podem ser delegados</span> (art. 13): a edição de **atos normativos**, a **decisão de recursos administrativos** e as matérias de **competência exclusiva** do órgão ou autoridade.
+- O ato de delegação e sua revogação são **publicados no meio oficial**. Deve especificar matérias e poderes, limites, duração, objetivos e recurso cabível, podendo ressalvar o exercício da atribuição. É <mark style="background:#fff88f">revogável a qualquer tempo</mark>. A decisão por delegação diz que é delegada e <span class="g-comp">considera-se editada pelo delegado</span> (art. 14).
+- **Avocação** (art. 15): <span class="g-cond">excepcional</span>, por motivos relevantes justificados, **temporária**, de competência de órgão **hierarquicamente inferior**.
+- Os órgãos divulgam publicamente a localização das sedes (art. 16). Sem competência legal específica, o processo começa perante a autoridade de **menor grau hierárquico** com competência para decidir (art. 17).
+- **Avocação de competência exclusiva é ilegal:** mesmo havendo subordinação hierárquica, não se admite avocação quando a lei atribuiu competência **exclusiva** ao órgão inferior (PDF 20, p. 69–70).
+- **Características gerais da competência:** **imprescritível** (não se perde pela inércia), **irrenunciável** (art. 11) e **improrrogável** (a prática reiterada por quem não é competente não a transfere) (PDF 20, p. 73–74).
+
+> [!tip]- Lupa: o que se pode delegar e como se avoca
+> **A ideia em uma frase:** a competência é de quem a lei indicou e não se abre mão dela, mas a lei admite dois desvios controlados: a delegação (passar uma parte adiante) e a avocação (puxar para si).
+>
+> **O passo a passo:**
+> 1. Pergunte primeiro **o que** se quer delegar: atos normativos, decisão de recursos e competência exclusiva **nunca** (art. 13). Fora disso, sim.
+> 2. Se pode, o ato de delegação precisa ser **publicado**, dizer o que vai, os limites, a duração e o recurso cabível.
+> 3. A decisão tomada por delegação **diz que é delegada** e vale como decisão do **delegado**; a delegação pode ser retirada **a qualquer tempo**.
+> 4. Já a avocação só é cabível sobre órgão **inferior**, em caso **excepcional**, **justificada** e **temporária**.
+> *(exemplo ilustrativo, sem lastro: um diretor delega a assinatura de certidões a um chefe de outro setor, que não é seu subordinado, mas não pode delegar a decisão de um recurso.)*
+>
+> **O erro clássico:** dizer que a delegação exige **subordinação** (o art. 12 diz "ainda que não subordinados"), que a decisão de **recurso** pode ser delegada, que a avocação é a regra, ou que a decisão por delegação é do **delegante**. O art. 13 apareceu no erro de 08/10 (#3337899).
 
 > [!quote]- Texto literal: arts. 11 a 17 (Lei 9.784/1999, PDF p. 16 a 22)
 > Art. 11. A competência é irrenunciável e se exerce pelos órgãos administrativos a que foi atribuída como própria, salvo os casos de delegação e avocação legalmente admitidos.
@@ -2565,21 +2596,10 @@ Quadro: delegação × avocação.
 >
 > Art. 17. Inexistindo competência legal específica, o processo administrativo deverá ser iniciado perante a autoridade de menor grau hierárquico para decidir.
 
-> [!tip]- Lupa: o que se pode delegar e como se avoca
-> **A ideia em uma frase:** a competência é de quem a lei indicou e não se abre mão dela, mas a lei admite dois desvios controlados: a delegação (passar uma parte adiante) e a avocação (puxar para si).
->
-> **O passo a passo:**
-> 1. Pergunte primeiro **o que** se quer delegar: atos normativos, decisão de recursos e competência exclusiva **nunca** (art. 13). Fora disso, sim.
-> 2. Se pode, o ato de delegação precisa ser **publicado**, dizer o que vai, os limites, a duração e o recurso cabível.
-> 3. A decisão tomada por delegação **diz que é delegada** e vale como decisão do **delegado**; a delegação pode ser retirada **a qualquer tempo**.
-> 4. Já a avocação só é cabível sobre órgão **inferior**, em caso **excepcional**, **justificada** e **temporária**.
-> *(exemplo ilustrativo, sem lastro: um diretor delega a assinatura de certidões a um chefe de outro setor, que não é seu subordinado, mas não pode delegar a decisão de um recurso.)*
->
-> **O erro clássico:** dizer que a delegação exige **subordinação** (o art. 12 diz "ainda que não subordinados"), que a decisão de **recurso** pode ser delegada, que a avocação é a regra, ou que a decisão por delegação é do **delegante**. O art. 13 apareceu no erro de 08/10 (#3337899).
-
-> [!info]- Ponte
-> - [[P1 - Direito Administrativo#- Poderes da Administração.]]: delegação e avocação decorrem da hierarquia administrativa.
-> - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: o erro #3337899 (IBAM) envolveu o art. 13 desta lei, que veda a delegação de atos normativos, decisão de recursos e competência exclusiva.
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q41 (gab. A · oficial)
+> **Trecho usado:** "Não podem ser delegados (art. 13): a edição de atos normativos, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou…"
+> **Como cobrou:** troca de termo — Delegação de competência privativa; a certa é "(A) lícita, diante da inexistência de vedação legal de delegação de competência para prática de ato administrativo de competência privativa do agente."
+> **Lastro:** PDF p. 10 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q41]]
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Processo Administrativo)
 > - FGV, PGM Macaé 2024 (Procurador) → delegação horizontal (mesmo nível hierárquico) é lícita (art. 12); o ato de delegação especifica matérias, limites, duração, objetivos e recurso cabível (art. 14, § 1º); erradas: revogação pelo delegado, delegar decisão de recurso (art. 13, II) e atribuir a decisão ao delegante (art. 14, § 3º) (gab. A, p. 51–52).
@@ -2587,6 +2607,10 @@ Quadro: delegação × avocação.
 > - FGV, CGU 2021 (Técnico Federal) → ministro avocando matéria de **competência exclusiva** de superintendente: **ilegal**, pois mesmo havendo hierarquia não cabe avocação de competência exclusiva do subordinado (gab. E, p. 69–70).
 > - FGV, TJ-SC 2018 (Analista Administrativo) → características gerais da competência: **imprescritibilidade, irrenunciabilidade e improrrogabilidade** (gab. C, p. 73–74).
 > - FGV, FIOCRUZ 2010 (Assistente Técnico) → requisitos da avocação (art. 15): excepcionalidade, relevância, motivação e transitoriedade; **não** inclui **perenidade** (gab. A, p. 87).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Poderes da Administração.]]: delegação e avocação decorrem da hierarquia administrativa.
+> - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: o erro #3337899 (IBAM) envolveu o art. 13 desta lei, que veda a delegação de atos normativos, decisão de recursos e competência exclusiva.
 
 ### Impedimento e suspeição (arts. 18 a 21)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -3092,39 +3116,193 @@ Quadro: art. 69-A, quem tem prioridade.
 
 ## - Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 3]
-- #status/1-leitura 
+
+**A ideia em uma frase:** quem decide no setor público olha as consequências, explica o que decidiu e respeita a orientação da época; e o agente só responde pessoalmente por <mark style="background:#fff88f">dolo ou erro grosseiro</mark>.
+
+**1. Os artigos da LINDB: dever, vedação ou faculdade**
+
+| Art. | Regra | Força |
+| --- | --- | --- |
+| **20** | não se decide com base em valores jurídicos abstratos sem considerar as **consequências práticas**; a motivação mostra necessidade e adequação, inclusive diante das alternativas | **vedação** |
+| **21** | quem invalida indica, de modo expresso, as **consequências jurídicas e administrativas** e, quando for o caso, as condições de regularização, sem ônus anormais ou excessivos | **dever** |
+| **22** | consideram-se os **obstáculos e as dificuldades reais do gestor**; a sanção já aplicada conta na dosimetria de outra da mesma natureza pelo mesmo fato | **dever** |
+| **23** | interpretação nova de norma de conteúdo indeterminado que cria dever pede **regime de transição**, quando indispensável | **dever** |
+| **24** | a revisão segue as **orientações gerais da época**; mudança posterior não invalida situação plenamente constituída | **vedação** |
+| **26** | **compromisso** com os interessados, ouvido o órgão jurídico; só produz efeitos com a publicação oficial | **faculdade** |
+| **27** | **compensação** por benefícios indevidos ou prejuízos anormais ou injustos, motivada e ouvidas antes as partes | **faculdade** |
+| **28** | o agente responde pessoalmente por decisões ou opiniões técnicas em caso de **dolo ou erro grosseiro** | **limite** |
+| **29** | **consulta pública** antes de ato normativo, salvo os de mera organização interna | **faculdade** |
+| **30** | regulamentos, súmulas administrativas e respostas a consultas aumentam a segurança jurídica e **vinculam o próprio órgão**, até ulterior revisão | **dever** de atuar; instrumento **vinculante** |
+
+O art. 25 foi vetado. Os arts. 20, 21, 23, 24 e 27 valem nas esferas **administrativa, controladora e judicial**.
+
+**2. O que o Decreto nº 9.830/2019 acrescenta**
+
+- **Motivação (art. 2º):** contextualiza os fatos, quando cabível, indica os fundamentos de mérito e jurídicos e mostra a <mark style="background:#fff88f">congruência entre as normas e os fatos</mark>, de forma argumentativa. Pode ser a **concordância com parecer, nota técnica ou decisão anterior** (§ 3º).
+- **Modulação na invalidação (art. 4º, § 4º):** o decisor **poderá** restringir os efeitos da declaração **ou** decidir que a eficácia começa em momento posterior.
+- **Mudança de orientação (art. 5º, §§ 1º e 2º):** a situação plenamente constituída não é invalidada, mas os <mark style="background:#fff88f">efeitos futuros de relação em curso</mark> podem ser suspensos.
+- **Termo de ajustamento de gestão (art. 11):** entre agentes públicos e órgãos de **controle interno**, para corrigir falhas. ⚠️ Não cabe se houve dano ao erário por dolo ou erro grosseiro (§ 2º).
+
+**3. Quando o agente responde (Decreto nº 9.830/2019, art. 12)**
+
+- **Erro grosseiro (§ 1º):** manifesto, evidente e inescusável, praticado com **culpa grave** (elevado grau de negligência, imprudência ou imperícia). O dolo pode ser direto ou eventual.
+- **Precisa de prova nos autos** do processo de responsabilização (§ 2º).
+- **Sozinhos não bastam:** o nexo de causalidade (§ 3º) nem o montante do dano, <mark style="background:#fff88f">ainda que expressivo</mark> (§ 5º).
+- **Pesam na análise:** a complexidade da matéria e das atribuições (§ 4º).
+- **Parecerista e decisor (§ 6º):** a responsabilidade pela opinião técnica não passa automaticamente a quem a adotou; é preciso que o decisor tivesse elementos para perceber o dolo ou o erro grosseiro, ou que houvesse conluio.
+- **Superior hierárquico (§ 7º):** só responde por culpa *in vigilando* se a omissão caracterizar erro grosseiro ou dolo.
+
+⚠️ **Consulta pública:** o art. 18 do Decreto nº 9.830/2019 foi revogado pelo Decreto nº 12.002/2024. Continua valendo o art. 29 da LINDB.
+
+**4. Jurisprudência**
+
+- **STF, ADI 6.421 (Plenário, sessão virtual de 1º a 8/3/2024):** mantidos o art. 28 da LINDB e os arts. 12 e 14 do Decreto nº 9.830/2019. Pela tese, o legislador ordinário pode dimensionar a culpa do art. 37, § 6º, da CF, respeitada a proporcionalidade, sobretudo a vedação à proteção insuficiente; e o erro grosseiro abrange imprudência, negligência e imperícia, <mark style="background:#fff88f">quando graves</mark>. *(decisão publicada na base de normas do Senado)*
+
+> [!tip]- Lupa: as trocas que a banca faz nos arts. 20 a 30
+> **A ideia em uma frase:** a letra da lei muda pouco na alternativa errada; quase sempre muda o **verbo**.
+>
+> 1. **"Poderá" vira "deverá":** compromisso (26), compensação (27) e consulta pública (29) são faculdades.
+> 2. **"Considerar" vira "desconsiderar":** consequências, obstáculos do gestor e sanções anteriores (20 a 22) sempre **entram** na conta.
+> 3. **O art. 24 ganha requisito inventado:** fraude, má-fé ou vantagem para a Administração. A lei só pergunta qual era a orientação geral da época.
+> 4. **O art. 28 ganha exceção inventada:** "salvo se o dano for expressivo". O tamanho do dano, sozinho, não prova erro grosseiro.
+>
+> **O erro clássico:** achar que proteger a situação constituída proíbe tudo. O decreto deixa suspender os efeitos **futuros** da relação em curso.
+
+> [!quote]- Texto literal: LINDB (Decreto-Lei nº 4.657/1942), arts. 20 a 30 (Planalto)
+> Art. 20. Nas esferas administrativa, controladora e judicial, não se decidirá com base em valores jurídicos abstratos sem que sejam consideradas as consequências práticas da decisão.
+>
+> Parágrafo único. A motivação demonstrará a necessidade e a adequação da medida imposta ou da invalidação de ato, contrato, ajuste, processo ou norma administrativa, inclusive em face das possíveis alternativas.
+>
+> Art. 21. A decisão que, nas esferas administrativa, controladora ou judicial, decretar a invalidação de ato, contrato, ajuste, processo ou norma administrativa deverá indicar de modo expresso suas consequências jurídicas e administrativas.
+>
+> Parágrafo único. A decisão a que se refere o caput deste artigo deverá, quando for o caso, indicar as condições para que a regularização ocorra de modo proporcional e equânime e sem prejuízo aos interesses gerais, não se podendo impor aos sujeitos atingidos ônus ou perdas que, em função das peculiaridades do caso, sejam anormais ou excessivos.
+>
+> Art. 22. Na interpretação de normas sobre gestão pública, serão considerados os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo, sem prejuízo dos direitos dos administrados.
+>
+> § 1º Em decisão sobre regularidade de conduta ou validade de ato, contrato, ajuste, processo ou norma administrativa, serão consideradas as circunstâncias práticas que houverem imposto, limitado ou condicionado a ação do agente.
+>
+> § 2º Na aplicação de sanções, serão consideradas a natureza e a gravidade da infração cometida, os danos que dela provierem para a administração pública, as circunstâncias agravantes ou atenuantes e os antecedentes do agente.
+>
+> § 3º As sanções aplicadas ao agente serão levadas em conta na dosimetria das demais sanções de mesma natureza e relativas ao mesmo fato.
+>
+> Art. 23. A decisão administrativa, controladora ou judicial que estabelecer interpretação ou orientação nova sobre norma de conteúdo indeterminado, impondo novo dever ou novo condicionamento de direito, deverá prever regime de transição quando indispensável para que o novo dever ou condicionamento de direito seja cumprido de modo proporcional, equânime e eficiente e sem prejuízo aos interesses gerais.
+>
+> Parágrafo único. (VETADO).
+>
+> Art. 24. A revisão, nas esferas administrativa, controladora ou judicial, quanto à validade de ato, contrato, ajuste, processo ou norma administrativa cuja produção já se houver completado levará em conta as orientações gerais da época, sendo vedado que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente constituídas.
+>
+> Parágrafo único. Consideram-se orientações gerais as interpretações e especificações contidas em atos públicos de caráter geral ou em jurisprudência judicial ou administrativa majoritária, e ainda as adotadas por prática administrativa reiterada e de amplo conhecimento público.
+>
+> Art. 25. (VETADO).
+>
+> Art. 26. Para eliminar irregularidade, incerteza jurídica ou situação contenciosa na aplicação do direito público, inclusive no caso de expedição de licença, a autoridade administrativa poderá, após oitiva do órgão jurídico e, quando for o caso, após realização de consulta pública, e presentes razões de relevante interesse geral, celebrar compromisso com os interessados, observada a legislação aplicável, o qual só produzirá efeitos a partir de sua publicação oficial.
+>
+> § 1º O compromisso referido no caput deste artigo:
+>
+> I - buscará solução jurídica proporcional, equânime, eficiente e compatível com os interesses gerais;
+>
+> II – (VETADO);
+>
+> III - não poderá conferir desoneração permanente de dever ou condicionamento de direito reconhecidos por orientação geral;
+>
+> IV - deverá prever com clareza as obrigações das partes, o prazo para seu cumprimento e as sanções aplicáveis em caso de descumprimento.
+>
+> § 2º (VETADO).
+>
+> Art. 27. A decisão do processo, nas esferas administrativa, controladora ou judicial, poderá impor compensação por benefícios indevidos ou prejuízos anormais ou injustos resultantes do processo ou da conduta dos envolvidos.
+>
+> § 1º A decisão sobre a compensação será motivada, ouvidas previamente as partes sobre seu cabimento, sua forma e, se for o caso, seu valor.
+>
+> § 2º Para prevenir ou regular a compensação, poderá ser celebrado compromisso processual entre os envolvidos.
+>
+> Art. 28. O agente público responderá pessoalmente por suas decisões ou opiniões técnicas em caso de dolo ou erro grosseiro.
+>
+> § 1º (VETADO).
+>
+> § 2º (VETADO).
+>
+> § 3º (VETADO).
+>
+> Art. 29. Em qualquer órgão ou Poder, a edição de atos normativos por autoridade administrativa, salvo os de mera organização interna, poderá ser precedida de consulta pública para manifestação de interessados, preferencialmente por meio eletrônico, a qual será considerada na decisão.
+>
+> § 1º A convocação conterá a minuta do ato normativo e fixará o prazo e demais condições da consulta pública, observadas as normas legais e regulamentares específicas, se houver.
+>
+> § 2º (VETADO).
+>
+> Art. 30. As autoridades públicas devem atuar para aumentar a segurança jurídica na aplicação das normas, inclusive por meio de regulamentos, súmulas administrativas e respostas a consultas.
+>
+> Parágrafo único. Os instrumentos previstos no caput deste artigo terão caráter vinculante em relação ao órgão ou entidade a que se destinam, até ulterior revisão.
+
+> [!quote]- Texto literal: Decreto nº 9.830/2019, arts. 2º, 4º, 5º, 11 e 12 (Planalto; trechos)
+> Art. 2º A decisão será motivada com a contextualização dos fatos, quando cabível, e com a indicação dos fundamentos de mérito e jurídicos.
+>
+> § 1º A motivação da decisão conterá os seus fundamentos e apresentará a congruência entre as normas e os fatos que a embasaram, de forma argumentativa.
+>
+> § 2º A motivação indicará as normas, a interpretação jurídica, a jurisprudência ou a doutrina que a embasaram.
+>
+> § 3º A motivação poderá ser constituída por declaração de concordância com o conteúdo de notas técnicas, pareceres, informações, decisões ou propostas que precederam a decisão.
+>
+> Art. 4º […] § 4º Na declaração de invalidade de atos, contratos, ajustes, processos ou normas administrativos, o decisor poderá, consideradas as consequências jurídicas e administrativas da decisão para a administração pública e para o administrado:
+>
+> I - restringir os efeitos da declaração; ou
+>
+> II - decidir que sua eficácia se iniciará em momento posteriormente definido.
+>
+> Art. 5º […] § 1º É vedado declarar inválida situação plenamente constituída devido à mudança posterior de orientação geral.
+>
+> § 2º O disposto no § 1º não exclui a possibilidade de suspensão de efeitos futuros de relação em curso.
+>
+> Art. 11. […] § 2º Não será celebrado termo de ajustamento de gestão na hipótese de ocorrência de dano ao erário praticado por agentes públicos que agirem com dolo ou erro grosseiro.
+>
+> Art. 12. O agente público somente poderá ser responsabilizado por suas decisões ou opiniões técnicas se agir ou se omitir com dolo, direto ou eventual, ou cometer erro grosseiro, no desempenho de suas funções.
+>
+> § 1º Considera-se erro grosseiro aquele manifesto, evidente e inescusável praticado com culpa grave, caracterizado por ação ou omissão com elevado grau de negligência, imprudência ou imperícia.
+>
+> § 2º Não será configurado dolo ou erro grosseiro do agente público se não restar comprovada, nos autos do processo de responsabilização, situação ou circunstância fática capaz de caracterizar o dolo ou o erro grosseiro.
+>
+> § 3º O mero nexo de causalidade entre a conduta e o resultado danoso não implica responsabilização, exceto se comprovado o dolo ou o erro grosseiro do agente público.
+>
+> § 4º A complexidade da matéria e das atribuições exercidas pelo agente público serão consideradas em eventual responsabilização do agente público.
+>
+> § 5º O montante do dano ao erário, ainda que expressivo, não poderá, por si só, ser elemento para caracterizar o erro grosseiro ou o dolo.
+>
+> § 6º A responsabilização pela opinião técnica não se estende de forma automática ao decisor que a adotou como fundamento de decidir e somente se configurará se estiverem presentes elementos suficientes para o decisor aferir o dolo ou o erro grosseiro da opinião técnica ou se houver conluio entre os agentes.
+>
+> § 7º No exercício do poder hierárquico, só responderá por culpa in vigilando aquele cuja omissão caracterizar erro grosseiro ou dolo.
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q21 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** — (a nota não trazia o ponto na época; hoje está acima)
 > **Como cobrou:** literalidade — Modulação de efeitos na invalidação administrativa; a certa é "(A) poderá restringir os efeitos da declaração ou decidir que sua eficácia se iniciará em momento posteriormente definido."
 > **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q21]]
-
-Comprovação fática de tais situações no bojo dos autos do processo de responsabilização. Fundamentação: **Art. 12, § 2º, do Decreto nº 9.830/2019**.
-**B) CORRETA.** O erro grosseiro é definido normativamente como aquele manifesto, evidente e inescusável, praticado com culpa grave, apresentando elevado grau de negligência, imprudência ou imperícia. Fundamentação: **Art. 12, § 1º, do Decreto nº 9.830/2019**.
-**C) CORRETA.** Conforme o decreto, no processo de responsabilização do agente público, o mero nexo de causalidade não fundamenta a responsabilização pessoal, sendo indispensável a presença do elemento subjetivo (dolo ou erro grosseiro) Fundamentação: **Art. 12, § 3º, do Decreto nº 9.830/2019**.
-**D) CORRETA.** A análise da responsabilidade deve levar em conta a realidade prática, incluindo a complexidade da matéria e as atribuições funcionais exercidas pelo agente. Fundamentação: **Art. 12, § 4º, do Decreto nº 9.830/2019**.
-**E) <font color="#c0504d">INCORRETA</font>**. **O Decreto veda que o montante do dano, **ainda que expressivo**, seja utilizado de forma isolada e autossuficiente para caracterizar dolo ou erro grosseiro; a alternativa erra ao inserir a ressalva "salvo se expressivo", criando exceção inexistente no texto legal. Fundamentação: **Art. 12, § 5º, do Decreto nº 9.830/2019**.
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q22 (gab. A · oficial, definitivo)
 > **Trecho usado:** "Comprovação fática de tais situações no bojo dos autos do processo de responsabilização. Fundamentação: Art. 12, § 2º, do Decreto nº 9.830/2019."
 > **Como cobrou:** literalidade — motivação das decisões (LINDB e Decreto 9.830/2019); a certa é "(A) A decisão será motivada com a contextualização dos fatos, quando cabível, e com a indicação dos fundamentos de mérito e jurídicos, devendo apresentar congruência entre as normas e os fatos que a embas"
-> **Pendência:** a nota só traz o erro grosseiro (Decreto 9.830, art. 12); falta a motivação.
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Manhã)#Q22]]
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Tarde) · Q65 (gab. E · oficial, definitivo)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Trecho usado:** — (a nota não trazia o ponto na época; hoje está acima)
 > **Como cobrou:** literalidade — LINDB, art. 24: não se invalidam situações plenamente constituídas por mudança de orientação; a certa é "(E) é vedado que a nova interpretação resulte na invalidação de situações plenamente constituídas com base nas orientações gerais da época de seu deferimento."
-> **Pendência:** a nota não traz o art. 24 da LINDB.
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q65]]
 
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Extinção: modalidades, autotutela e anulação]]: os arts. 21 e 24 aplicados à anulação do ato.
+> - [[P1 - Direito Administrativo#Decisão e motivação (arts. 48 a 50)]]: a motivação por concordância com parecer também está na Lei nº 9.784/1999.
+> - [[P1 - Direito Administrativo#Anulação, revogação e convalidação (arts. 53 a 55)]]: o prazo para anular, ao lado do limite do art. 24.
+> - [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]]: o Estado responde perante a vítima; dolo ou erro grosseiro só importam para o agente.
+> - [[ERRO DIREITO ADMINISTRATIVO#24/10]]: marcou que a revisão exige fraude ou má-fé (art. 24) e errou a consulta pública (art. 29).
+> - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: arts. 20 a 22 e 28. [[ERRO DIREITO ADMINISTRATIVO#29/09]]: arts. 21, 26 e 27, trocando "poderá" por dever.
 
+*(LINDB: Planalto, cópia de 06/12/2026; Decreto nº 9.830/2019: Planalto, lido em 22/12/2026)*
 
+- #status/1-leitura 
 
-****
 # Bloco B:
 
 ## - Responsabilidade Civil do Estado.
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 4]
+
+**A ideia em uma frase:** o Estado indeniza o dano que seus agentes causam <mark style="background:#fff88f">sem a vítima precisar provar culpa</mark>; a culpa só importa depois, quando o Estado cobra do agente.
 
 **Evolução histórica** — da irresponsabilidade à responsabilidade objetiva:
 1. **Teoria da irresponsabilidade** (Estado absolutista — "The King can do no wrong"): superada, incompatível com o Estado de Direito.
@@ -3162,9 +3340,6 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 >
 > **O erro clássico:** tratar toda omissão como objetiva (ou toda como subjetiva), ou cruzar os nomes ("omissão genérica é própria"). Os exemplos do bizu ajudam a fixar: segurança pública e fiscalização de trânsito ficam do lado genérico; detento e aluno, do lado específico.
 
-> [!info]- Ponte
-> - Neste heading: o caso do detento (Tema 592, acima) e a [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.|Lupa risco administrativo × risco integral]] (passo 3 trata a omissão genérica).
-
 **Excludentes e atenuantes da responsabilidade**
 - **Caso fortuito e força maior**: em regra excluem o nexo causal (salvo risco integral); se o dano decorreu de obra ou omissão estatal **conjugada** ao evento natural, a responsabilidade pode subsistir (ex.: enchente agravada por falta de manutenção do sistema de drenagem).
 - **Culpa exclusiva da vítima**: exclui a responsabilidade estatal — rompe o nexo causal.
@@ -3185,21 +3360,6 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 - #jurisprudencia
 - <mark style="background:rgba(240, 167, 216, 0.55)">São imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato **doloso** tipificado na Lei de Improbidade Administrativa</mark> — STF, RE 852.475 (Tema 897, repercussão geral). ⚠️ O próprio julgamento distinguiu dolo de culpa para esse efeito: se o ato for **culposo**, aplica-se a prescrição comum — atenção a esse recorte em prova.
 
-> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q26 (gab. C · oficial)
-> **Trecho usado:** "Ação de regresso (Estado contra o agente): natureza subjetiva — exige prova de dolo ou culpa do agente"
-> **Como cobrou:** conceito — a certa é "(C) O direito de regresso do Município contra o agente público fiscal que, com dolo ou culpa, causou danos a terceiros, é uma ação autônoma e prescinde da prévia condenação do agente em processo administrativo disciplinar". A nota cobre "dolo ou culpa"; "prescinde de processo administrativo disciplinar" e a responsabilidade de concessionária (D) não estão na nota.
-> **Lastro:** Caderno tipo 3, p. 13 · Q26
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q6 (gab. C · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Responsabilidade objetiva do Município por erro em hospital; a certa é "(C) Em razão da responsabilidade civil objetiva do Município de Belo Horizonte, deverá Suely demonstrar o nexo causal e o dano, não havendo necessidade de comprovação de dolo ou culpa dos…"
-> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q6]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q50 (gab. B · oficial)
-> **Trecho usado:** "“É objetiva a Responsabilidade Civil do Estado em relação à profissional da imprensa ferido por agentes policiais durante cobertura jornalística, em manifestações em que haja…"
-> **Como cobrou:** jurisprudência — Jornalista ferido em manifestação; a certa é "(B) objetiva do Estado, mas incide a excludente da responsabilidade da culpa exclusiva da vítima."
-> **Lastro:** PDF p. 13 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q50]]
-
 > [!quote]- Texto literal: tese da dupla garantia, RE 327.904 (STF, Rel. Min. Carlos Britto; Guruja Bizu, p. 2)
 > O § 6º do artigo 37 da Magna Carta autoriza a proposição de que somente as pessoas jurídicas de direito público, ou as pessoas jurídicas de direito privado que prestem serviços públicos, é que poderão responder, objetivamente, pela reparação de danos a terceiros. Isto por ato ou omissão dos respectivos agentes, agindo estes na qualidade de agentes públicos, e não como pessoas comuns. Esse mesmo dispositivo constitucional consagra, ainda, dupla garantia: uma, em favor do particular, possibilitando-lhe ação indenizatória contra a pessoa jurídica de direito público, ou de direito privado que preste serviço público, dado que bem maior, praticamente certa, a possibilidade de pagamento do dano objetivamente sofrido. Outra garantia, no entanto, em prol do servidor estatal, que somente responde administrativa e civilmente perante a pessoa jurídica a cujo quadro funcional se vincular. Recurso extraordinário a que se nega provimento. (RE 327904, CARLOS BRITTO, STF.)
 
@@ -3210,15 +3370,15 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 | Terceiro lesado contra o Estado | <mark style="background:#fff88f">5 anos</mark> | dano moral e patrimonial por atos de tortura durante o regime militar |
 | Ação regressiva contra o agente | <mark style="background:#fff88f">5 anos</mark> | ação dolosa de improbidade administrativa |
 
-> [!info]- Ponte
-> - Neste heading: a prova Bragança Q26 (acima), que cobrou o regresso como ação autônoma, e o Tema 897 (imprescritibilidade do ressarcimento ao erário por ato doloso de improbidade). O bizu resume esse ponto como "ação regressiva"; o precedente, como o cofre o registra, fala em ressarcimento ao erário.
-> - [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]]: onde a imprescritibilidade da ação dolosa se encaixa.
-> - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: a #3359033 errou a dupla garantia e o regime do agente (08/10).
-
 **Responsabilidade por atos legislativos e judiciais** (regra: **irresponsabilidade**, por exceção)
 - **Atos legislativos**: em regra o Estado não responde por lei geral e abstrata (risco inerente à vida em sociedade). Exceções: **lei declarada inconstitucional** pelo STF (após o reconhecimento da inconstitucionalidade, cabe responsabilização pelos danos); **leis de efeitos concretos** (que, embora com forma de lei, têm destinatário determinado — equiparam-se a ato administrativo).
 - **Atos judiciais**: em regra o Estado não responde pelo exercício regular da função jurisdicional (independência dos magistrados). Exceção expressa: **erro judiciário e prisão além do tempo fixado na sentença**, em matéria penal (CF, art. 5º, LXXV) — responsabilidade **objetiva** do Estado nesses casos.
 - **Prisão cautelar e absolvição** (Guruja Bizu, p. 3): segundo o STF, **não** cabe indenização por prisões temporárias ou preventivas determinadas em regular processo criminal pelo simples fato de o réu ser absolvido ao final (o PDF não traz o número do julgado).
+
+- #jurisprudencia 
+- “<mark style="background:rgba(240, 167, 216, 0.55)">É objetiva a Responsabilidade Civil do Estado</mark> em **relação à profissional da imprensa ferido por agentes policiais durante cobertura jornalística**, em manifestações em que haja tumulto ou conflitos entre policiais e manifestantes. <mark style="background:#d3f8b6">Cabe a excludente da responsabilidade por culpa exclusiva da vítima, nas hipóteses em que o profissional de imprensa descumprir ostensiva e clara advertência sobre acesso a áreas delimitadas, em que haja grave risco à sua integridade física.”</mark> _  
+    STF. Plenário. RE 1209429/SP, Rel. Min. Marco Aurélio, redator do acórdão Min. Alexandre de Moraes, julgado em 10/6/2021 (Repercussão Geral – Tema 1055) (Info 1021).
+- ⚠️ **Reserva do possível não é excludente de responsabilidade civil do Estado**: o dever de ressarcir danos (inclusive morais) efetivamente causados por agentes estatais decorre diretamente do art. 37, § 6º, CF — dispositivo **autoaplicável**, que não depende de intermediação legislativa/administrativa. Ocorrendo o dano e comprovado o nexo causal, nasce a responsabilidade civil do Estado; os recursos para o pagamento são providos na forma do art. 100 da CF (precatórios) — não antes, pela via da reserva do possível ou da insuficiência de recursos (STJ).
 
 > [!tip]- Lupa: risco administrativo x risco integral, na prática
 > **A ideia em uma frase:** o risco administrativo (a regra) admite defesa do Estado provando excludente; o risco integral (a exceção) não admite defesa nenhuma.
@@ -3230,14 +3390,15 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 >
 > **O erro clássico:** aplicar risco integral como regra geral (é exceção, prevista em lei específica); achar que a vítima pode acionar o agente público diretamente (a dupla garantia veda); achar que toda omissão segue o mesmo regime da conduta comissiva (a jurisprudência trata a omissão, em regra, sob culpa do serviço, salvo posição de garante — ex.: detento sob custódia).
 
-> [!info]- Ponte
-> - [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]]: o Tema 897 do STF (imprescritibilidade do ressarcimento por ato doloso de improbidade) conecta diretamente com essa nota.
-> - [[P1 - Direito Administrativo#- Serviço Público.]]: a responsabilidade objetiva das concessionárias e permissionárias, inclusive frente a terceiros não usuários (Tema 130), decorre da qualidade de prestadoras de serviço público tratada nessa nota.
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q6 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Responsabilidade objetiva do Município por erro em hospital; a certa é "(C) Em razão da responsabilidade civil objetiva do Município de Belo Horizonte, deverá Suely demonstrar o nexo causal e o dano, não havendo necessidade de comprovação de dolo ou culpa dos…"
+> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q6]]
 
-- #jurisprudencia 
-- “<mark style="background:rgba(240, 167, 216, 0.55)">É objetiva a Responsabilidade Civil do Estado</mark> em **relação à profissional da imprensa ferido por agentes policiais durante cobertura jornalística**, em manifestações em que haja tumulto ou conflitos entre policiais e manifestantes. <mark style="background:#d3f8b6">Cabe a excludente da responsabilidade por culpa exclusiva da vítima, nas hipóteses em que o profissional de imprensa descumprir ostensiva e clara advertência sobre acesso a áreas delimitadas, em que haja grave risco à sua integridade física.”</mark> _  
-    STF. Plenário. RE 1209429/SP, Rel. Min. Marco Aurélio, redator do acórdão Min. Alexandre de Moraes, julgado em 10/6/2021 (Repercussão Geral – Tema 1055) (Info 1021).
-- ⚠️ **Reserva do possível não é excludente de responsabilidade civil do Estado**: o dever de ressarcir danos (inclusive morais) efetivamente causados por agentes estatais decorre diretamente do art. 37, § 6º, CF — dispositivo **autoaplicável**, que não depende de intermediação legislativa/administrativa. Ocorrendo o dano e comprovado o nexo causal, nasce a responsabilidade civil do Estado; os recursos para o pagamento são providos na forma do art. 100 da CF (precatórios) — não antes, pela via da reserva do possível ou da insuficiência de recursos (STJ).
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q50 (gab. B · oficial)
+> **Trecho usado:** "“É objetiva a Responsabilidade Civil do Estado em relação à profissional da imprensa ferido por agentes policiais durante cobertura jornalística, em manifestações em que haja…"
+> **Como cobrou:** jurisprudência — Jornalista ferido em manifestação; a certa é "(B) objetiva do Estado, mas incide a excludente da responsabilidade da culpa exclusiva da vítima."
+> **Lastro:** PDF p. 13 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q50]]
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q21 (gab. D · oficial, definitivo)
 > **Trecho usado:** "Risco administrativo: responsabilidade objetiva — basta conduta, dano e nexo causal, sem discutir culpa ou dolo. É a teoria adotada pela CF, art. 37, §…"
@@ -3258,6 +3419,23 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 > **Trecho usado:** "A responsabilidade civil das pessoas jurídicas de direito privado prestadoras de serviço público é objetiva em relação a usuários e a não usuários do serviço…"
 > **Como cobrou:** Responsabilidade objetiva de concessionária perante não usuário (CF, art. 37, § 6º) — Achar que não usuário exige prova de culpa (responsabilidade subjetiva); a certa é "(A) é objetiva, apesar de o dano ter sido causado a um indivíduo que não era usuário do serviço."
 > **Lastro:** [[FGV 2018 - SEFIN-RO - Auditor Fiscal#Q83]]
+
+> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q26 (gab. C · oficial)
+> **Trecho usado:** "Ação de regresso (Estado contra o agente): natureza subjetiva — exige prova de dolo ou culpa do agente"
+> **Como cobrou:** conceito — a certa é "(C) O direito de regresso do Município contra o agente público fiscal que, com dolo ou culpa, causou danos a terceiros, é uma ação autônoma e prescinde da prévia condenação do agente em processo administrativo disciplinar". A nota cobre "dolo ou culpa"; "prescinde de processo administrativo disciplinar" e a responsabilidade de concessionária (D) não estão na nota.
+> **Lastro:** Caderno tipo 3, p. 13 · Q26
+
+> [!info]- Ponte
+> - Neste heading: o caso do detento (Tema 592, acima) e a [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.|Lupa risco administrativo × risco integral]] (passo 3 trata a omissão genérica).
+
+> [!info]- Ponte
+> - Neste heading: a prova Bragança Q26 (acima), que cobrou o regresso como ação autônoma, e o Tema 897 (imprescritibilidade do ressarcimento ao erário por ato doloso de improbidade). O bizu resume esse ponto como "ação regressiva"; o precedente, como o cofre o registra, fala em ressarcimento ao erário.
+> - [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]]: onde a imprescritibilidade da ação dolosa se encaixa.
+> - [[ERRO DIREITO ADMINISTRATIVO#08/10]]: a #3359033 errou a dupla garantia e o regime do agente (08/10).
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Improbidade administrativa (Lei nº 8.429/1992).]]: o Tema 897 do STF (imprescritibilidade do ressarcimento por ato doloso de improbidade) conecta diretamente com essa nota.
+> - [[P1 - Direito Administrativo#- Serviço Público.]]: a responsabilidade objetiva das concessionárias e permissionárias, inclusive frente a terceiros não usuários (Tema 130), decorre da qualidade de prestadoras de serviço público tratada nessa nota.
 
 ### Teorias e fundamento da responsabilidade
 - O art. 37, § 6º, da CF adota o **risco administrativo**: basta conduta, dano e nexo, sem dolo ou culpa, e o Estado se defende provando culpa exclusiva da vítima, caso fortuito ou força maior; a culpa concorrente só atenua. O fundamento é a **repartição dos ônus** sociais, para que alguns não suportem sozinhos o que a atuação estatal causa a todos (PDF 13, p. 6 e 19).
@@ -3354,27 +3532,10 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 ## - Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
+**A ideia em uma frase:** quem pede informação pública <mark style="background:#fff88f">se identifica, mas não precisa dizer o motivo</mark>; se o acesso for negado, há recurso.
+
 - **Qualquer interessado** poderá apresentar pedido de acesso a informações aos órgãos e entidades, por qualquer meio legítimo, devendo o pedido conter a **<mark class="prova" style="background:rgba(0,170,170,0.28)">identificação do requerente e a especificação da informação requerida.</mark>**
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q23 (gab. D · preliminar)
-> **Trecho usado:** "devendo o pedido conter a identificação do requerente e a especificação da informação requerida"
-> **Como cobrou:** literalidade — pedido apócrifo de relatórios de empresa contratada; a certa é "(D) informações produzidas por particulares em razão de vínculo com o Poder Público estão sujeitas ao acesso previsto na LAI, porém a identificação do requerente é condição para o atendimento"; a (B) diz que seria "lícito" não exigir identificação
-> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q23]]
-
-> [!tip]- Lupa de prova: LAI — sem motivo, mas com identificação
-> **O padrão:** o caso monta um pedido sem identificação e põe lado a lado "não exigir motivo" e "não exigir identificação" (padrão de 1 prova, não confirmado).
-> **A armadilha:** (B) "não sendo lícito, contudo, condicionar seu fornecimento à identificação do requerente": troca a regra, porque o pedido deve conter a identificação.
-> **Como resolver:** a nota diz que o pedido contém a identificação do requerente e a especificação da informação, e que não se exige motivação (DA:391-393).
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q19 (gab. C · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** troca de termo — Critério para classificar informação sigilosa; a certa é "(C) menos restritivo possível, considerados a gravidade do risco ou dano à segurança da sociedade e do Estado e o prazo máximo de restrição de acesso ou o evento que defina…"
-> **Lastro:** PDF p. 5 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q19]]
-
-> [!tip]- Lupa de prova: Classificação de sigilo
-> **O padrão:** A FGV cobra o critério de classificação da informação sigilosa. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Troca de 'menos restritivo possível' por 'mais restritivo' e a exigência de autorização para a informação voltar a ser pública.
-> **Como resolver:** O critério é sempre o menos restritivo; vencido o prazo, o acesso público é automático.
 - Qualquer **pessoa, natural ou jurídica,** poderá formular pedido de acesso à informação. - **Decreto 7.724.**
 - **Não** deve ser exigida **motivação para o acesso.**
 
@@ -3387,22 +3548,41 @@ Comprovação fática de tais situações no bojo dos autos do processo de respo
 - **Prazo** para interposição: **10 dias** a contar da ciência da decisão.
 - Será dirigido à **autoridade hierarquicamente superior** à que exarou a decisão impugnada. - **prazo** para manifestação: **5 dias.**
 - **Negado o acesso**, **o requerente pode recorrer à CGU** (tem que necessariamente ter sido submetido à apreciação de pelo menos 1 autoridade hierarquicamente superior), que deliberará no prazo de **5 dias** se:
-    
+
     1. o acesso à informação **não classificada como sigilosa for negado;**
     2. a **decisão de negativa de acesso à informação** total ou parcialmente classificada como sigilosa **não indicar a autoridade classificadora ou a hierarquicamente superior** a quem possa ser dirigido pedido de acesso ou desclassificação;
     3. os **procedimentos de classificação** de informação sigilosa estabelecidos na Lei **não tiverem sido observados;** e
     4. estiverem sendo **descumpridos prazos** ou outros procedimentos previstos na Lei.
 - Se a **CGU** negar o acesso à informação, pode ser interposto recurso à **Comissão Mista de Reavaliação de Informações.**
-    
+
 - No caso de **indeferimento** de pedido de desclassificação de informação protocolado em órgão da administração pública federal, poderá o requerente recorrer ao **Ministro de Estado** da área, sem prejuízo das competências da **Comissão Mista de Reavaliação de Informações.**
 - O recurso somente poderá ser dirigido às autoridades mencionadas depois de submetido à apreciação de pelo menos uma autoridade hierarquicamente superior à autoridade que exarou a decisão impugnada e, **no caso das Forças Armadas, ao respectivo Comando.**
 - **Indeferido** o pedido de desclassificação de informação secreta ou ultrassecreta = **caberá recurso à Comissão Mista de Reavaliação de Informações.**
-    
+
 ⚠️ _Os órgãos do Poder Judiciário e do Ministério Público informarão ao Conselho Nacional de Justiça e ao Conselho Nacional do Ministério Público, respectivamente, as decisões que, em grau de recurso, negarem acesso a informações de interesse público._
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q19 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Critério para classificar informação sigilosa; a certa é "(C) menos restritivo possível, considerados a gravidade do risco ou dano à segurança da sociedade e do Estado e o prazo máximo de restrição de acesso ou o evento que defina…"
+> **Lastro:** PDF p. 5 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q19]]
+
+> [!tip]- Lupa de prova: Classificação de sigilo
+> **O padrão:** A FGV cobra o critério de classificação da informação sigilosa. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Troca de 'menos restritivo possível' por 'mais restritivo' e a exigência de autorização para a informação voltar a ser pública.
+> **Como resolver:** O critério é sempre o menos restritivo; vencido o prazo, o acesso público é automático.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE (Gerais) · Q23 (gab. D · preliminar)
+> **Trecho usado:** "devendo o pedido conter a identificação do requerente e a especificação da informação requerida"
+> **Como cobrou:** literalidade — pedido apócrifo de relatórios de empresa contratada; a certa é "(D) informações produzidas por particulares em razão de vínculo com o Poder Público estão sujeitas ao acesso previsto na LAI, porém a identificação do requerente é condição para o atendimento"; a (B) diz que seria "lícito" não exigir identificação
+> **Lastro:** PDF p. 6 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q23]]
+
+> [!tip]- Lupa de prova: LAI — sem motivo, mas com identificação
+> **O padrão:** o caso monta um pedido sem identificação e põe lado a lado "não exigir motivo" e "não exigir identificação" (padrão de 1 prova, não confirmado).
+> **A armadilha:** (B) "não sendo lícito, contudo, condicionar seu fornecimento à identificação do requerente": troca a regra, porque o pedido deve conter a identificação.
+> **Como resolver:** a nota diz que o pedido contém a identificação do requerente e a especificação da informação, e que não se exige motivação (DA:391-393).
 
 > [!info]- Ponte
 > Conceitos, abrangência, transparência ativa × passiva, hipóteses e graus de sigilo, informação pessoal e sanções da LAI, pelo lado da gestão, em [[P1 - Administração e Governança Pública#LAI: conceitos, abrangência e diretrizes]], [[P1 - Administração e Governança Pública#Transparência ativa × passiva, SIC e e-SIC]], [[P1 - Administração e Governança Pública#Restrição de acesso: hipóteses, graus e prazos de sigilo]] e [[P1 - Administração e Governança Pública#Informação pessoal e responsabilidades]].
-
 
 ### Abrangência, diretrizes, alcance e transparência ativa (arts. 1º a 8º-B)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
@@ -3598,6 +3778,8 @@ Quadro: autoridades competentes para classificar sigilo na Administração Feder
 ## - Tratamento de dados pessoais pelo Poder Público: Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais - LGPD).
 - [x] status [dom:: 2] [peso:: 2] [prova:: 1] ✅ 2026-09-22
 
+**A ideia em uma frase:** a LGPD protege os dados da pessoa natural e só se entende separando três listas: <mark style="background:#fff88f">fundamentos (art. 2º), princípios (art. 6º) e hipóteses de tratamento (art. 7º)</mark>.
+
 **Alcance (art. 1º):** aplica-se ao tratamento de dados por pessoa natural ou jurídica, de direito público ou privado, inclusive nos meios digitais. Parágrafo único (EC 115/2022 + Lei nº 13.853): as normas gerais são de interesse nacional e devem ser observadas pela União, Estados, DF e Municípios.
 
 <mark style="background:#fff88f">Hipóteses de NÃO aplicação (art. 4º)</mark>:
@@ -3606,29 +3788,13 @@ Quadro: autoridades competentes para classificar sigilo na Administração Feder
 - fins exclusivos de segurança pública, defesa nacional, segurança do Estado, ou investigação e repressão de infrações penais — regidos por legislação específica (§1º); vedado o tratamento por pessoa de direito privado (§2º e §4º), salvo sob tutela de pessoa jurídica de direito público ou entidade com capital integralmente público;
 - dados provenientes de fora do território nacional, sem comunicação ou uso compartilhado com agentes de tratamento brasileiros, desde que o país de proveniência assegure grau de proteção adequado.
 
-⚠️ **FUNDAMENTOS** da disciplina (art. 2º) são sete incisos — não confundir com os **PRINCÍPIOS** do art. 6º (dez incisos) nem com os requisitos do art. 7º. A troca entre essas três listas é a pegadinha mais frequente da lei.
-
 **Aplicação extraterritorial (art. 3º)** — hipóteses alternativas (basta uma): a operação de tratamento ocorre no território nacional; ou a atividade tem por objetivo ofertar bens ou serviços a indivíduos no Brasil; ou os dados foram coletados no território nacional.
 
 **Glossário (art. 5º):** <mark style="background:rgba(240, 200, 0, 0.2)">dado pessoal</mark> — informação relacionada a pessoa natural identificada ou identificável; <mark style="background:rgba(240, 200, 0, 0.2)">dado pessoal sensível</mark> — origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico vinculado a pessoa natural; anonimização; <mark style="background:rgba(240, 200, 0, 0.2)">controlador</mark> (decide sobre o tratamento) × <mark style="background:rgba(240, 200, 0, 0.2)">operador</mark> (trata em nome do controlador) × <mark style="background:rgba(240, 200, 0, 0.2)">encarregado</mark> (canal de comunicação); consentimento deve ser livre, informado e inequívoco.
 
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q45 (gab. C · oficial)
-> **Trecho usado:** "Glossário (art. 5º): dado pessoal — informação relacionada a pessoa natural identificada ou identificável; dado pessoal sensível — origem racial ou étnica, convicção religiosa, opinião…"
-> **Como cobrou:** rol/lista fechada — O que não é dado sensível; a certa é "(C) Data de nascimento."
-> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q45]]
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q30 (gab. D · preliminar)
-> **Trecho usado:** "controlador (decide sobre o tratamento) × operador (trata em nome do controlador) × encarregado (canal de comunicação)"
-> **Como cobrou:** conceito — lacunas: "Denomina-se ________ a pessoa natural a quem se referem os dados pessoais objeto de tratamento"; "O ________ é a pessoa, natural ou jurídica, a quem competem as decisões referentes ao tratamento desses dados"; "Já o ________ é aquele que realiza o tratamento de dados pessoais em nome de quem detém o poder de decisão". A certa é "(D) titular; controlador; operador." (o titular, art. 5º, V, está em "Art. 5º — definições que faltam").
-> **Lastro:** PDF p. 12 · Q30
-
-> [!tip]- Lupa de prova: LGPD: titular, controlador e operador na ordem
-> **O padrão:** questão de lacunas que descreve três papéis do art. 5º e pede a ordem certa; as alternativas embaralham os mesmos termos. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (A) "titular; encarregado; operador", (B) "controlador; titular; operador", (C) "operador; controlador; titular" e (E) "titular; operador; controlador" trocam de lugar os termos que a descrição define.
-> **Como resolver:** titular é a pessoa natural a quem se referem os dados; controlador decide sobre o tratamento; operador trata em nome do controlador; o encarregado é o canal de comunicação, e não é agente de tratamento.
-
 **Dez princípios (art. 6º), além da boa-fé:** <mark class="prova" style="background:rgba(0,170,170,0.28)">finalidade</mark>, adequação, necessidade (limitação ao mínimo necessário), livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação e responsabilização e prestação de contas (accountability). ⚠️ Os três últimos são os mais esquecidos.
 
+⚠️ **FUNDAMENTOS** da disciplina (art. 2º) são sete incisos — não confundir com os **PRINCÍPIOS** do art. 6º (dez incisos) nem com os requisitos do art. 7º. A troca entre essas três listas é a pegadinha mais frequente da lei.
 
 **Complementos aos arts. 1º a 6º**
 
@@ -3685,9 +3851,29 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 >
 > **O erro clássico:** trocar **livre acesso** (consulta gratuita) por **transparência** (informação clara sobre tratamento e agentes); trocar **segurança** (proteger de acesso indevido) por **prevenção** (evitar dano); e misturar **fundamentos** (art. 2º, 7 incisos), **princípios** (art. 6º, 10 incisos) e **hipóteses de tratamento** (art. 7º), pegadinha já registrada acima nesta nota.
 
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.]]: o princípio da **responsabilização e prestação de contas** (X) é o *accountability* que a nota de Fluência de Dados trata na governança.
-> - [[P1 - Direito Constitucional#-Habeas Data]]: o art. 5º, LXXIX, é do mesmo art. 5º da CF em que a nota de Constitucional trata o habeas data.
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q45 (gab. C · oficial)
+> **Trecho usado:** "Glossário (art. 5º): dado pessoal — informação relacionada a pessoa natural identificada ou identificável; dado pessoal sensível — origem racial ou étnica, convicção religiosa, opinião…"
+> **Como cobrou:** rol/lista fechada — O que não é dado sensível; a certa é "(C) Data de nascimento."
+> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q45]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, LGPD — Conceitos, alcance e princípios)
+> - FGV, TJ-SC 2025 (Juiz Substituto) → dados genômicos usados pelo MP em **investigação criminal**: o tratamento para fins exclusivos de investigação e repressão de infrações penais **não é disciplinado pela LGPD** (art. 4º, III, "d") (gab. B, p. 113–114).
+> - FGV, TRT-24 2025 (Técnico Judiciário) → hipóteses de **não aplicação** da LGPD (art. 4º: fins particulares não econômicos, jornalísticos/artísticos/acadêmicos, segurança pública/defesa/investigação penal): todas corretas (gab. E, p. 116–117).
+> - FGV, TCE-RR 2025 (Analista TI) → princípio da **responsabilização e prestação de contas** (art. 6º, X): exige demonstrar a adoção de medidas eficazes e capazes de comprovar a observância da LGPD; adequação é compatibilidade com finalidades informadas ao titular (gab. B, p. 127).
+> - FGV, TCE-PA 2024 (Auditor) → utilização de meios técnicos razoáveis e disponíveis pelos quais um dado perde a possibilidade de associação direta ou indireta a um indivíduo: **anonimização** (art. 5º, XI) (gab. C, p. 36).
+> - FGV, ALE-PR 2024 (Técnico Legislativo) → definição de **encarregado** (art. 5º, VIII): pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre controlador, titulares e ANPD (gab. C, p. 39).
+> - FGV, MinC 2024 (Técnico) → garantia de informações claras, precisas e facilmente acessíveis, resguardados segredos comercial e industrial: princípio da **transparência** (art. 6º, VI) (gab. D, p. 126).
+> - FGV, TJ-TO 2022 (Técnico) → pessoa natural a quem se referem os dados pessoais objeto de tratamento: **titular** (art. 5º, V) (gab. A, p. 33).
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q30 (gab. D · preliminar)
+> **Trecho usado:** "controlador (decide sobre o tratamento) × operador (trata em nome do controlador) × encarregado (canal de comunicação)"
+> **Como cobrou:** conceito — lacunas: "Denomina-se ________ a pessoa natural a quem se referem os dados pessoais objeto de tratamento"; "O ________ é a pessoa, natural ou jurídica, a quem competem as decisões referentes ao tratamento desses dados"; "Já o ________ é aquele que realiza o tratamento de dados pessoais em nome de quem detém o poder de decisão". A certa é "(D) titular; controlador; operador." (o titular, art. 5º, V, está em "Art. 5º — definições que faltam").
+> **Lastro:** PDF p. 12 · Q30
+
+> [!tip]- Lupa de prova: LGPD: titular, controlador e operador na ordem
+> **O padrão:** questão de lacunas que descreve três papéis do art. 5º e pede a ordem certa; as alternativas embaralham os mesmos termos. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (A) "titular; encarregado; operador", (B) "controlador; titular; operador", (C) "operador; controlador; titular" e (E) "titular; operador; controlador" trocam de lugar os termos que a descrição define.
+> **Como resolver:** titular é a pessoa natural a quem se referem os dados; controlador decide sobre o tratamento; operador trata em nome do controlador; o encarregado é o canal de comunicação, e não é agente de tratamento.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q54 (gab. E · oficial)
 > **Trecho usado:** "finalidade, adequação, necessidade (limitação ao mínimo necessário), livre acesso, qualidade dos dados"
@@ -3700,19 +3886,16 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > **Como resolver:** a nota traz a finalidade como o primeiro princípio do art. 6º (propósitos legítimos, específicos, explícitos e informados) e a necessidade (mínimo necessário); desconfie de alternativa que dispense a finalidade ou abra o dado a quem não participa do processo. Você já errou finalidade × adequação em [[ERRO DIREITO ADMINISTRATIVO]] (29/09).
 
 > [!info]- Ponte
-> - [[P2 - Fluência de Dados SGE-C#- Lei Geral de Proteção de Dados Pessoais — LGPD]]: visão da LGPD em segurança da informação e governança de dados.
+> - [[P2 - Fluência de Dados CD#4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.]]: o princípio da **responsabilização e prestação de contas** (X) é o *accountability* que a nota de Fluência de Dados trata na governança.
+> - [[P1 - Direito Constitucional#-Habeas Data]]: o art. 5º, LXXIX, é do mesmo art. 5º da CF em que a nota de Constitucional trata o habeas data.
 
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, LGPD — Conceitos, alcance e princípios)
-> - FGV, TJ-SC 2025 (Juiz Substituto) → dados genômicos usados pelo MP em **investigação criminal**: o tratamento para fins exclusivos de investigação e repressão de infrações penais **não é disciplinado pela LGPD** (art. 4º, III, "d") (gab. B, p. 113–114).
-> - FGV, TRT-24 2025 (Técnico Judiciário) → hipóteses de **não aplicação** da LGPD (art. 4º: fins particulares não econômicos, jornalísticos/artísticos/acadêmicos, segurança pública/defesa/investigação penal): todas corretas (gab. E, p. 116–117).
-> - FGV, TCE-RR 2025 (Analista TI) → princípio da **responsabilização e prestação de contas** (art. 6º, X): exige demonstrar a adoção de medidas eficazes e capazes de comprovar a observância da LGPD; adequação é compatibilidade com finalidades informadas ao titular (gab. B, p. 127).
-> - FGV, TCE-PA 2024 (Auditor) → utilização de meios técnicos razoáveis e disponíveis pelos quais um dado perde a possibilidade de associação direta ou indireta a um indivíduo: **anonimização** (art. 5º, XI) (gab. C, p. 36).
-> - FGV, ALE-PR 2024 (Técnico Legislativo) → definição de **encarregado** (art. 5º, VIII): pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre controlador, titulares e ANPD (gab. C, p. 39).
-> - FGV, MinC 2024 (Técnico) → garantia de informações claras, precisas e facilmente acessíveis, resguardados segredos comercial e industrial: princípio da **transparência** (art. 6º, VI) (gab. D, p. 126).
-> - FGV, TJ-TO 2022 (Técnico) → pessoa natural a quem se referem os dados pessoais objeto de tratamento: **titular** (art. 5º, V) (gab. A, p. 33).
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados SGE-C#- Lei Geral de Proteção de Dados Pessoais — LGPD]]: visão da LGPD em segurança da informação e governança de dados.
 
 ## LGPD — Requisitos do tratamento (arts. 7º a 16)
 - [x] status [dom:: 3] [peso:: 2] [prova:: 1] ✅ 2026-09-22
+
+**A ideia em uma frase:** só se trata dado pessoal com uma das dez hipóteses do art. 7º, e <mark style="background:#fff88f">o consentimento é apenas uma delas</mark>; dado sensível tem lista própria, no art. 11.
 
 **Hipóteses de tratamento (art. 7º)** — rol de **dez** hipóteses. (LGPD, p. 11)
 
@@ -3727,16 +3910,6 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > VIII - para a tutela da saúde, exclusivamente, em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária;  
 > IX - quando necessário para atender aos interesses legítimos do controlador ou de terceiro, exceto no caso de prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados pessoais; ou  
 > X - para a proteção do crédito, inclusive quanto ao disposto na legislação pertinente.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q34 (gab. E · preliminar)
-> **Trecho usado:** "quando necessário para a execução de contrato ou de procedimentos preliminares relacionados a contrato do qual seja parte o titular"
-> **Como cobrou:** troca de termo — a certa é "(E) O consentimento do titular é uma das bases legais que autorizam o tratamento de dados pessoais, ao lado de outras hipóteses, como a execução de contrato." A errada (D) troca por "o consentimento prévio do titular a sua base legal primeira, da qual derivam as demais hipóteses de tratamento".
-> **Lastro:** PDF p. 13 · Q34
-
-> [!tip]- Lupa de prova: LGPD art. 7º: o consentimento é uma base entre as dez
-> **O padrão:** questão sobre as hipóteses do art. 7º e sobre o consentimento, com distratores que mudam o estatuto do consentimento. (padrão de 1 prova, não confirmado)
-> **A armadilha:** (D) "o consentimento prévio do titular a sua base legal primeira, da qual derivam as demais hipóteses"; (B) "o consentimento torna-se irrevogável e passa a autorizar o tratamento dos dados pessoais por prazo indeterminado"; (C) sensíveis "dispensam a observância de bases legais específicas".
-> **Como resolver:** o art. 7º lista dez hipóteses lado a lado (consentimento no inciso I, execução de contrato no V), sem apresentar uma como origem das outras; o consentimento pode ser revogado a qualquer momento (art. 8º, § 5º); os dados sensíveis têm as hipóteses próprias do art. 11.
 
 - **§ 3º:** o tratamento de dados pessoais de **acesso público** deve considerar a finalidade, a boa-fé e o interesse público que justificaram a disponibilização. **§ 4º:** é **dispensado o consentimento** para os dados **tornados manifestamente públicos pelo titular**, resguardados os direitos do titular e os princípios da Lei.
 - **§ 5º:** o controlador que obteve o consentimento e precisar **comunicar ou compartilhar** dados com outros controladores deve obter **consentimento específico** para esse fim, ressalvadas as dispensas. **§ 6º:** a dispensa do consentimento **não desobriga** as demais obrigações, em especial os princípios gerais e os direitos do titular. **§ 7º:** o tratamento posterior dos dados dos §§ 3º e 4º pode ter **novas finalidades**, desde que legítimos e específicos os propósitos e preservados os direitos do titular. Os §§ 1º e 2º estão revogados. (LGPD, p. 11-12)
@@ -3796,6 +3969,16 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 > **A armadilha:** Achar que o órgão pode transferir dados a terceiros em algum caso ou que a divulgação pode expor dados não sensíveis.
 > **Como resolver:** Art. 13, § 1º (divulgação nunca revela dado pessoal) e § 2º (vedada transferência a terceiro em circunstância alguma).
 
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q34 (gab. E · preliminar)
+> **Trecho usado:** "quando necessário para a execução de contrato ou de procedimentos preliminares relacionados a contrato do qual seja parte o titular"
+> **Como cobrou:** troca de termo — a certa é "(E) O consentimento do titular é uma das bases legais que autorizam o tratamento de dados pessoais, ao lado de outras hipóteses, como a execução de contrato." A errada (D) troca por "o consentimento prévio do titular a sua base legal primeira, da qual derivam as demais hipóteses de tratamento".
+> **Lastro:** PDF p. 13 · Q34
+
+> [!tip]- Lupa de prova: LGPD art. 7º: o consentimento é uma base entre as dez
+> **O padrão:** questão sobre as hipóteses do art. 7º e sobre o consentimento, com distratores que mudam o estatuto do consentimento. (padrão de 1 prova, não confirmado)
+> **A armadilha:** (D) "o consentimento prévio do titular a sua base legal primeira, da qual derivam as demais hipóteses"; (B) "o consentimento torna-se irrevogável e passa a autorizar o tratamento dos dados pessoais por prazo indeterminado"; (C) sensíveis "dispensam a observância de bases legais específicas".
+> **Como resolver:** o art. 7º lista dez hipóteses lado a lado (consentimento no inciso I, execução de contrato no V), sem apresentar uma como origem das outras; o consentimento pode ser revogado a qualquer momento (art. 8º, § 5º); os dados sensíveis têm as hipóteses próprias do art. 11.
+
 ## LGPD — Direitos do titular (arts. 17 a 22)
 - [ ] status [dom:: 2] [peso:: 2]
 
@@ -3827,6 +4010,8 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 ## LGPD — Poder Público (arts. 23 a 32)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
+**A ideia em uma frase:** o Poder Público trata dados para cumprir sua finalidade pública, e <mark style="background:#fff88f">passar esses dados a entidade privada é, em regra, vedado</mark>.
+
 **Regras (arts. 23 a 30)** (LGPD, p. 21-24):
 - **Art. 23, caput:** o tratamento por **pessoas jurídicas de direito público** do parágrafo único do art. 1º da **LAI** (Lei 12.527/2011) atende à **<mark class="prova" style="background:rgba(0,170,170,0.28)">finalidade pública</mark>**, na persecução do interesse público, para executar as competências legais ou cumprir as atribuições legais do serviço público, **desde que**: (I) informem as hipóteses em que tratam dados, com informações claras e atualizadas sobre previsão legal, finalidade, procedimentos e práticas, em veículos de fácil acesso, **preferencialmente nos sítios eletrônicos**; (III) indiquem um **encarregado**. Os incisos II e IV foram vetados.
 - **Quem a LAI abrange** (quadro da fonte, p. 21): órgãos públicos da administração direta dos Poderes Executivo, Legislativo (incluídas as Cortes de Contas), Judiciário e o Ministério Público; autarquias, fundações públicas, empresas públicas, sociedades de economia mista e demais entidades controladas direta ou indiretamente por União, Estados, DF e Municípios.
@@ -3835,21 +4020,6 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 - **Art. 24:** **empresas públicas e sociedades de economia mista** que atuam **em regime de concorrência** (CF, art. 173) têm o mesmo tratamento das **PJ de direito privado particulares**. **Parágrafo único:** quando **operacionalizarem políticas públicas**, no âmbito da execução delas, têm o mesmo tratamento dos órgãos e entidades do Poder Público.
 - **Art. 25:** os dados são mantidos em **formato interoperável e estruturado** para o uso compartilhado, com vistas à execução de políticas públicas, à prestação de serviços públicos, à descentralização da atividade pública e à disseminação e acesso às informações pelo público em geral.
 - **Art. 26:** o uso compartilhado pelo Poder Público atende a **finalidades específicas** de execução de políticas públicas e atribuição legal, respeitados os princípios do art. 6º. **§ 2º:** os contratos e convênios do § 1º são **comunicados à ANPD**.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q30 (gab. A · oficial)
-> **Trecho usado:** "o tratamento por pessoas jurídicas de direito público do parágrafo único do art. 1º da LAI (Lei 12.527/2011) atende à finalidade pública"
-> **Como cobrou:** conceito — três afirmativas (gab. A: I, II e III). A I cobra o art. 23, caput (tratamento pelo poder público observa princípios e finalidade pública); a II (consentimento como hipótese legal, art. 7º) e a III (encarregado, art. 41) estão em outros headings.
-> **Lastro:** PDF p. 17 · Q30
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q43 (gab. A · preliminar)
-> **Trecho usado:** "Art. 23, caput: o tratamento por pessoas jurídicas de direito público do parágrafo único do art. 1º da LAI (Lei 12.527/2011) atende à finalidade pública"
-> **Como cobrou:** conceito — a certa é «(A) o Poder Público pode tratar dados pessoais sem consentimento quando necessário para o cumprimento de obrigação legal ou para a execução de políticas públicas previstas em leis e regulamentos»
-> **Lastro:** PDF p. 11 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q43]]
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q23 (gab. B · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** rol/lista fechada — LGPD: finalidades do formato interoperável; a certa é "(B) Alimentação de sistemas gerais de informática."
-> **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q23]]
 
 > § 1º É vedado ao Poder Público transferir a entidades privadas dados pessoais constantes de bases de dados a que tenha acesso, exceto:  
 > I - em casos de execução descentralizada de atividade pública que exija a transferência, exclusivamente para esse fim específico e determinado, observado o disposto na Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação);  
@@ -3879,13 +4049,28 @@ O quadro da fonte traz o mnemônico <mark style="background:#fff88f">"FANTA e SP
 >
 > **O erro clássico:** (a) afirmar que o compartilhamento com privado **sempre** depende de consentimento (o art. 27 tem exceções); (b) dizer que a empresa estatal tem **sempre** o regime do Poder Público (o art. 24 dá regime de privado à que atua **em concorrência**); (c) achar que a LGPD **dispensa** as autoridades da LAI (o § 2º do art. 23 diz que **não**); (d) esquecer que os prazos do titular perante o Poder Público seguem a legislação específica (Habeas Data, Lei 9.784, LAI).
 
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q23 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** rol/lista fechada — LGPD: finalidades do formato interoperável; a certa é "(B) Alimentação de sistemas gerais de informática."
+> **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q23]]
+
+> [!example]- Cobrado em prova (FGV, questão do PDF Estratégia, LGPD — Poder Público)
+> - FGV, CGU 2021 (Técnico Federal) → comunicação ou uso compartilhado de dados pessoais de PJ de direito público a pessoa de direito privado (art. 27): será **informado à ANPD e dependerá de consentimento do titular**, exceto nas hipóteses legais de dispensa (gab. D, p. 80).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q43 (gab. A · preliminar)
+> **Trecho usado:** "Art. 23, caput: o tratamento por pessoas jurídicas de direito público do parágrafo único do art. 1º da LAI (Lei 12.527/2011) atende à finalidade pública"
+> **Como cobrou:** conceito — a certa é «(A) o Poder Público pode tratar dados pessoais sem consentimento quando necessário para o cumprimento de obrigação legal ou para a execução de políticas públicas previstas em leis e regulamentos»
+> **Lastro:** PDF p. 11 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q43]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q30 (gab. A · oficial)
+> **Trecho usado:** "o tratamento por pessoas jurídicas de direito público do parágrafo único do art. 1º da LAI (Lei 12.527/2011) atende à finalidade pública"
+> **Como cobrou:** conceito — três afirmativas (gab. A: I, II e III). A I cobra o art. 23, caput (tratamento pelo poder público observa princípios e finalidade pública); a II (consentimento como hipótese legal, art. 7º) e a III (encarregado, art. 41) estão em outros headings.
+> **Lastro:** PDF p. 17 · Q30
+
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#- Direito de acesso à informação: normas constitucionais, Lei nº 12.527/2011.]]: o art. 23 usa o **art. 1º, parágrafo único, da LAI** para definir quem é Poder Público, e o § 2º mantém as autoridades da LAI.
 > - [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]]: o § 3º do art. 23 remete a essa lei os prazos e procedimentos do titular perante o Poder Público.
 > - [[P1 - Direito Administrativo#- Empresas estatais: normas constitucionais, Lei nº 13.303/2016 e Decreto nº 8.945/2016.]]: o art. 24 aplica o critério do **art. 173 da CF** (atuação em regime de concorrência) a empresas públicas e sociedades de economia mista.
-
-> [!example]- Cobrado em prova (FGV, questão do PDF Estratégia, LGPD — Poder Público)
-> - FGV, CGU 2021 (Técnico Federal) → comunicação ou uso compartilhado de dados pessoais de PJ de direito público a pessoa de direito privado (art. 27): será **informado à ANPD e dependerá de consentimento do titular**, exceto nas hipóteses legais de dispensa (gab. D, p. 80).
 
 ## LGPD — Transferência internacional (arts. 33 a 36)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -4444,49 +4629,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 ## - Serviço Público.
 - [ ] status [dom:: 2] [peso:: 2]
 
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q46 (gab. A · oficial)
-> **Trecho usado:** [[P1 - Direito Administrativo#Encargos, intervenção e extinção da concessão (arts. 29 a 39)]] (intervenção, desde 11/12/2026)
-> **Como cobrou:** literalidade — Intervenção na concessão; a certa é "(A) não há ilegalidade, pois, declarada a intervenção, o poder concedente deverá, no prazo de trinta dias, instaurar procedimento administrativo para comprovar as causas determinantes da medida e apurar responsabilidades, assegurado…"
-> **Lastro:** PDF p. 12 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q46]]
-
-- **Serviço Público**: atividade material prestada pelo Estado ou por seus delegatários com o objetivo de satisfazer necessidades essenciais da coletividade sob regime jurídico de direito público.
-- **Princípios do Serviço Público (Lei nº 8.987/1995, art. 6º)**:
-  - Serviço adequado é o que satisfaz as condições de regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas.
-  - **Continuidade e Interrupção do Fornecimento (art. 6º, § 3º)**:
-    - O serviço não pode ser interrompido sem respaldo legal;
-    - É lícita a interrupção temporária em duas hipóteses: (I) em situações de emergência (acidente na rede); ou (II) após **prévio aviso formal ao usuário**, por razões de ordem técnica/segurança das instalações ou por **inadimplemento do usuário**;
-    - *Travas da Jurisprudência (STF e STJ)*: não se admite corte por dívida pretérita (exige cobrança judicial comum); é vedado o corte de energia ou água que atinja unidades de atendimento hospitalar, postos de saúde de emergência e estabelecimentos prisionais, em razão da prevalência da vida e segurança coletiva.
-- **Formas de Extinção da Concessão de Serviço Público (Lei nº 8.987/1995, art. 35)**:
-  - <mark style="background:rgba(240, 200, 0, 0.2)">Advento do Termo Contratual</mark>: término normal do prazo de vigência estipulado em contrato;
-  - <mark style="background:rgba(240, 167, 216, 0.55)">Encampação (ou Resgate)</mark>: retomada coativa do serviço pelo poder concedente antes do término do contrato, por **motivo de interesse público superveniente**. Requisitos indispensáveis: (1) **lei autorizativa específica** aprovada pelo Poder Legislativo; e (2) **prévio pagamento de indenização** das parcelas de investimentos ainda não amortizadas;
-  - <mark style="background:rgba(240, 167, 216, 0.55)">Caducidade</mark>: extinção unilateral decretada pelo poder concedente em razão da **inexecução total ou descumprimento culposo reiterado do contrato pela concessionária**; exige processo administrativo prévio com contraditório e ampla defesa; a indenização dos bens reversíveis não é prévia (desconta multas e prejuízos causados);
-  - <mark style="background:rgba(240, 200, 0, 0.2)">Rescisão</mark>: extinção postulada em **ação judicial movida pela concessionária** contra o Poder Público em caso de inadimplemento deste. A concessionária **não pode paralisar** a prestação dos serviços até a sentença judicial transitada em julgado;
-  - <mark style="background:rgba(240, 200, 0, 0.2)">Anulação</mark>: declaração de invalidade da licitação ou do contrato por vício de legalidade insanável;
-  - <mark style="background:rgba(240, 200, 0, 0.2)">Falência ou Extinção da Empresa Concessionária</mark>.
-- **Parcerias Público-Privadas (PPPs — Lei nº 11.079/2004)**:
-  - Modalidades contratuais de concessão especial:
-    - **Concessão Patrocinada**: concessão de serviços ou obras públicas que envolve, além da tarifa cobrada dos usuários, contraprestação pecuniária mensal/periódica do parceiro público ao parceiro privado;
-    - **Concessão Administrativa**: contrato de prestação de serviços de que a Administração Pública seja a usuária direta ou indireta, ainda que envolva execução de obra ou fornecimento de bens (o parceiro privado é remunerado exclusivamente pelos cofres públicos).
-  - **Vedações Expressas da Lei de PPP (art. 2º, § 4º)**:
-    - Contratos com valor total inferior a **R$ 10 milhões**;
-    - Contratos com período de vigência inferior a **5 anos** (e superior a 35 anos);
-    - Contratos que tenham como objeto único o fornecimento de mão de obra, instalação de equipamentos ou execução de obra pública isolada.
-
-> [!tip]- Lupa: Extinção da Concessão (Encampação vs. Caducidade)
-> - **A ideia em uma frase**: Encampação decorre de conveniência de interesse público e exige lei autorizativa e indenização prévia; Caducidade decorre de culpa/inadimplemento da concessionária e dispensa lei e prévia indenização.
-> - **Passo a passo / exemplo concreto**: O Estado que resolve reestatizar uma rodovia por motivos de interesse público antes do prazo precisa de lei aprovada na Assembleia Legislativa e depositar previamente a indenização dos investimentos não amortizados (encampação). Já se a concessionária abandona a manutenção da pista e descumpre o contrato, o governador instaura processo administrativo e declara a caducidade do contrato.
-> - **O erro clássico**: Dizer que a concessionária pode rescindir unilateralmente o contrato administrativo e paralisar a rodovia quando o Poder Público atrasar os pagamentos. A rescisão pela concessionária exige **ação judicial** prévia e não autoriza paralisação imediata até decisão judicial transitada em julgado.
-
-> [!quote]- Texto literal: Lei 8.987/95, arts. 6º, 35 a 40; Lei 11.079/04, arts. 2º e 4º (PDF Estratégia RFB, Serviços Públicos, p. 15 e 34–49)
-> Art. 6º (Lei 8.987/95). Toda concessão ou permissão pressupõe a prestação de serviço adequado ao pleno atendimento dos usuários, conforme estabelecido nesta Lei, nas normas pertinentes e no respectivo contrato. § 3º Não se caracteriza como descontinuidade do serviço a sua interrupção em situação de emergência ou após prévio aviso, quando: I - motivada por razões de ordem técnica ou de segurança das instalações; e, II - por inadimplemento do usuário, considerado o interesse da coletividade.
-> Art. 36 (Lei 8.987/95). A encampação é a retomada do serviço pelo poder concedente durante o prazo da concessão, por motivo de interesse público, mediante lei autorizativa específica e após prévio pagamento da indenização, na forma do artigo anterior.
-> Art. 38 (Lei 8.987/95). A inexecução total ou parcial do contrato acarretará, a critério do poder concedente, a declaração de caducidade da concessão ou a aplicação das sanções contratuais (...).
-> Art. 2º, § 4º (Lei 11.079/04). É vedada a celebração de contrato de parceria público-privada: I - cujo valor do contrato seja inferior a R$ 10.000.000,00 (dez milhões de reais); II - cujo período de prestação dos serviços seja inferior a 5 (cinco) anos; ou III - que tenha por objeto único o fornecimento de mão-de-obra, o fornecimento e instalação de equipamentos ou a execução de obra pública.
-
-> [!info]- Ponte
-> - [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]]: concessionárias respondem objetivamente inclusive por danos causados a terceiros não usuários (STF, Tema 130).
-> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] e [[P1 - Direito Administrativo#Concessão, permissão e autorização: modalidades e licitação (arts. 2º e 14 a 22)]]: as normas gerais de licitações aplicam-se subsidiariamente às concessões e PPPs (art. 186 da NLLC).
-
+**A ideia em uma frase:** o serviço público é sempre do Estado; ele pode <mark style="background:#fff88f">delegar a execução, nunca a titularidade</mark>.
 
 **Conceito**: atividade material que a lei atribui ao Estado para que a exerça diretamente ou por meio de seus delegatários, com o objetivo de satisfazer necessidades coletivas, sob regime predominantemente de **direito público**. Três elementos compõem o conceito clássico (Celso Antônio Bandeira de Mello): (i) elemento **material** (a própria atividade prestada); (ii) elemento **subjetivo** (o Estado, por si ou por delegação); (iii) elemento **formal** (regime jurídico de direito público, ainda que parcialmente derrogado por normas de direito privado).
 
@@ -4538,6 +4681,51 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 **Permissão de serviço público**: ato administrativo unilateral, discricionário e **precário**, mas a Lei 8.987/1995 (art. 40) exige que seja formalizada por **contrato de adesão**, precedida de licitação — por isso a doutrina moderna a trata como **"ato-contrato"**: precária na origem (pode ser revogada sem indenização, em tese), mas com feição contratual na prática. É outorgada, em regra, a **pessoa física ou jurídica** (a concessão só a pessoa jurídica ou consórcio).
 
 **Autorização de serviço público**: ato unilateral, discricionário e precário, para serviços de **menor relevância** ou situações **transitórias/emergenciais**, sem licitação obrigatória — ex.: autorização de táxi, de despachante aduaneiro, de transporte escolar. Não se confunde com "autorização" enquanto ato de polícia (essa é outro instituto, ligado ao poder de polícia, não à prestação de serviço público).
+
+**Resumo com princípios, extinção da concessão e PPP:**
+
+- **Serviço Público**: atividade material prestada pelo Estado ou por seus delegatários com o objetivo de satisfazer necessidades essenciais da coletividade sob regime jurídico de direito público.
+- **Princípios do Serviço Público (Lei nº 8.987/1995, art. 6º)**:
+  - Serviço adequado é o que satisfaz as condições de regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas.
+  - **Continuidade e Interrupção do Fornecimento (art. 6º, § 3º)**:
+    - O serviço não pode ser interrompido sem respaldo legal;
+    - É lícita a interrupção temporária em duas hipóteses: (I) em situações de emergência (acidente na rede); ou (II) após **prévio aviso formal ao usuário**, por razões de ordem técnica/segurança das instalações ou por **inadimplemento do usuário**;
+    - *Travas da Jurisprudência (STF e STJ)*: não se admite corte por dívida pretérita (exige cobrança judicial comum); é vedado o corte de energia ou água que atinja unidades de atendimento hospitalar, postos de saúde de emergência e estabelecimentos prisionais, em razão da prevalência da vida e segurança coletiva.
+- **Formas de Extinção da Concessão de Serviço Público (Lei nº 8.987/1995, art. 35)**:
+  - <mark style="background:rgba(240, 200, 0, 0.2)">Advento do Termo Contratual</mark>: término normal do prazo de vigência estipulado em contrato;
+  - <mark style="background:rgba(240, 167, 216, 0.55)">Encampação (ou Resgate)</mark>: retomada coativa do serviço pelo poder concedente antes do término do contrato, por **motivo de interesse público superveniente**. Requisitos indispensáveis: (1) **lei autorizativa específica** aprovada pelo Poder Legislativo; e (2) **prévio pagamento de indenização** das parcelas de investimentos ainda não amortizadas;
+  - <mark style="background:rgba(240, 167, 216, 0.55)">Caducidade</mark>: extinção unilateral decretada pelo poder concedente em razão da **inexecução total ou parcial do contrato pela concessionária** (Lei 8.987/95, art. 38); exige processo administrativo prévio com contraditório e ampla defesa; a indenização dos bens reversíveis não é prévia (desconta multas e prejuízos causados);
+  - <mark style="background:rgba(240, 200, 0, 0.2)">Rescisão</mark>: extinção postulada em **ação judicial movida pela concessionária** contra o Poder Público em caso de inadimplemento deste. A concessionária **não pode paralisar** a prestação dos serviços até a sentença judicial transitada em julgado;
+  - <mark style="background:rgba(240, 200, 0, 0.2)">Anulação</mark>: declaração de invalidade da licitação ou do contrato por vício de legalidade insanável;
+  - <mark style="background:rgba(240, 200, 0, 0.2)">Falência ou Extinção da Empresa Concessionária</mark>.
+- **Parcerias Público-Privadas (PPPs — Lei nº 11.079/2004)**:
+  - Modalidades contratuais de concessão especial:
+    - **Concessão Patrocinada**: concessão de serviços ou obras públicas que envolve, além da tarifa cobrada dos usuários, contraprestação pecuniária mensal/periódica do parceiro público ao parceiro privado;
+    - **Concessão Administrativa**: contrato de prestação de serviços de que a Administração Pública seja a usuária direta ou indireta, ainda que envolva execução de obra ou fornecimento de bens (o parceiro privado é remunerado exclusivamente pelos cofres públicos).
+  - **Vedações Expressas da Lei de PPP (art. 2º, § 4º)**:
+    - Contratos com valor total inferior a **R$ 10 milhões**;
+    - Contratos com período de vigência inferior a **5 anos** (e superior a 35 anos);
+    - Contratos que tenham como objeto único o fornecimento de mão de obra, instalação de equipamentos ou execução de obra pública isolada.
+
+> [!tip]- Lupa: Extinção da Concessão (Encampação vs. Caducidade)
+> - **A ideia em uma frase**: Encampação decorre de conveniência de interesse público e exige lei autorizativa e indenização prévia; Caducidade decorre de culpa/inadimplemento da concessionária e dispensa lei e prévia indenização.
+> - **Passo a passo / exemplo concreto**: O Estado que resolve reestatizar uma rodovia por motivos de interesse público antes do prazo precisa de lei aprovada na Assembleia Legislativa e depositar previamente a indenização dos investimentos não amortizados (encampação). Já se a concessionária abandona a manutenção da pista e descumpre o contrato, o governador instaura processo administrativo e declara a caducidade do contrato.
+> - **O erro clássico**: Dizer que a concessionária pode rescindir unilateralmente o contrato administrativo e paralisar a rodovia quando o Poder Público atrasar os pagamentos. A rescisão pela concessionária exige **ação judicial** prévia e não autoriza paralisação imediata até decisão judicial transitada em julgado.
+
+> [!quote]- Texto literal: Lei 8.987/95, arts. 6º, 35 a 40; Lei 11.079/04, arts. 2º e 4º (PDF Estratégia RFB, Serviços Públicos, p. 15 e 34–49)
+> Art. 6º (Lei 8.987/95). Toda concessão ou permissão pressupõe a prestação de serviço adequado ao pleno atendimento dos usuários, conforme estabelecido nesta Lei, nas normas pertinentes e no respectivo contrato. § 3º Não se caracteriza como descontinuidade do serviço a sua interrupção em situação de emergência ou após prévio aviso, quando: I - motivada por razões de ordem técnica ou de segurança das instalações; e, II - por inadimplemento do usuário, considerado o interesse da coletividade.
+> Art. 36 (Lei 8.987/95). A encampação é a retomada do serviço pelo poder concedente durante o prazo da concessão, por motivo de interesse público, mediante lei autorizativa específica e após prévio pagamento da indenização, na forma do artigo anterior.
+> Art. 38 (Lei 8.987/95). A inexecução total ou parcial do contrato acarretará, a critério do poder concedente, a declaração de caducidade da concessão ou a aplicação das sanções contratuais (...).
+> Art. 2º, § 4º (Lei 11.079/04). É vedada a celebração de contrato de parceria público-privada: I - cujo valor do contrato seja inferior a R$ 10.000.000,00 (dez milhões de reais); II - cujo período de prestação dos serviços seja inferior a 5 (cinco) anos; ou III - que tenha por objeto único o fornecimento de mão-de-obra, o fornecimento e instalação de equipamentos ou a execução de obra pública.
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q46 (gab. A · oficial)
+> **Trecho usado:** [[P1 - Direito Administrativo#Encargos, intervenção e extinção da concessão (arts. 29 a 39)]] (intervenção, desde 11/12/2026)
+> **Como cobrou:** literalidade — Intervenção na concessão; a certa é "(A) não há ilegalidade, pois, declarada a intervenção, o poder concedente deverá, no prazo de trinta dias, instaurar procedimento administrativo para comprovar as causas determinantes da medida e apurar responsabilidades, assegurado…"
+> **Lastro:** PDF p. 12 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q46]]
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Responsabilidade Civil do Estado.]]: concessionárias respondem objetivamente inclusive por danos causados a terceiros não usuários (STF, Tema 130).
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] e [[P1 - Direito Administrativo#Concessão, permissão e autorização: modalidades e licitação (arts. 2º e 14 a 22)]]: as normas gerais de licitações aplicam-se subsidiariamente às concessões e PPPs (art. 186 da NLLC).
 
 > [!info]- Ponte
 > - [[P1 - Direito Administrativo#Concessão, permissão e autorização: modalidades e licitação (arts. 2º e 14 a 22)]]: a PPP (concessão patrocinada ou administrativa) é uma espécie qualificada de concessão, com contraprestação pecuniária do parceiro público.
@@ -5010,6 +5198,8 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 ### Definições (art. 6º)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
+**A ideia em uma frase:** o art. 6º é o dicionário da lei: cada expressão tem sentido próprio, e <mark style="background:#fff88f">a prova troca a definição de uma pela de outra</mark>. *(leitura didática)*
+
 - **Art. 6º, I–IX — sujeitos:** (I) **órgão**: unidade de atuação integrante da estrutura da Administração Pública; (II) **entidade**: <mark style="background:#fff88f">unidade de atuação dotada de personalidade jurídica</mark>; (III) **Administração Pública**: administração direta e indireta de todos os entes, inclusive as entidades de direito privado sob controle do poder público e as fundações por ele instituídas ou mantidas; (IV) **Administração**: <mark style="background:#fff88f">órgão ou entidade por meio do qual a Administração Pública atua</mark>; (V) **agente público**: quem, por eleição, nomeação, designação, contratação ou outra forma de vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica da Administração Pública; (VI) **autoridade**: agente público com poder de decisão; (VII) **contratante**: pessoa jurídica da Administração Pública responsável pela contratação; (VIII) **contratado**: pessoa física ou jurídica, ou consórcio de pessoas jurídicas, signatária de contrato com a Administração; (IX) **licitante**: quem participa ou manifesta a intenção de participar da licitação (equiparado o fornecedor que, a pedido da Administração, oferece proposta). *(Lei 14.133/2021, PDF p.1)*
 - **Art. 6º, X–XII:** (X) **compra**: aquisição remunerada de bens, de uma só vez ou parcelada; <mark style="background:#fff88f">imediata é a de entrega em até 30 dias</mark> da ordem de fornecimento; (XI) **serviço**: atividade para obter utilidade, intelectual ou material, de interesse da Administração; (XII) **obra**: atividade <mark style="background:#fff88f">privativa, por lei, das profissões de arquiteto e engenheiro</mark> que implica intervenção no meio ambiente, inova o espaço físico ou altera substancialmente as características originais de bem imóvel. *(PDF p.1)*
 - **Art. 6º, XIII, XIV e XXI — comum × especial:** (XIII) **comuns**: padrões de desempenho e qualidade <mark style="background:#fff88f">objetivamente definidos pelo edital, por especificações usuais de mercado</mark>; (XIV) **especiais**: não se descrevem assim, por alta heterogeneidade ou complexidade, <span class="g-cond">exigida justificativa prévia</span> do contratante; (XXI) **serviço de engenharia**: o que não é obra e é privativo, por lei, de arquiteto, engenheiro ou técnicos especializados; (a) **comum**: ações objetivamente padronizáveis de manutenção, adequação e adaptação de bens móveis e imóveis, <span class="g-cond">com preservação das características originais</span>; (b) **especial**: alta heterogeneidade ou complexidade. *(PDF p.1)*
@@ -5052,16 +5242,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Art. 6º, LVI–LIX — preço, dano e equilíbrio:** (LVI) **sobrepreço**: preço orçado ou contratado <mark style="background:#fff88f">expressivamente superior aos preços referenciais de mercado</mark>, de 1 item (nos preços unitários) ou do valor global (tarefa, empreitada por preço global ou integral, semi-integrada ou integrada); (LVII) **superfaturamento**: <mark style="background:#fff88f">dano ao patrimônio da Administração</mark>, caracterizado, entre outras situações, por (a) medição de quantidades superiores às executadas ou fornecidas, (b) deficiência de obras e serviços que diminua qualidade, vida útil ou segurança, (c) alterações no orçamento que desequilibrem o contrato em favor do contratado, (d) alterações financeiras que gerem recebimentos antecipados, distorção do cronograma, prorrogação injustificada com custos adicionais ou reajuste irregular; (LVIII) **reajustamento em sentido estrito**: aplicação do índice de correção monetária previsto no contrato, que retrata a variação efetiva do custo de produção (admitidos índices específicos ou setoriais); (LIX) **repactuação**: para <span class="g-cond">serviços contínuos com dedicação exclusiva de mão de obra ou predominância de mão de obra</span>, por análise da variação dos custos contratuais, prevista no edital com data vinculada à proposta (custos de mercado) ou ao acordo, convenção ou dissídio coletivo (custos de mão de obra). *(PDF p.1)*
 - **Art. 6º, LX:** **agente de contratação**: pessoa designada pela autoridade competente, <mark style="background:#fff88f">entre servidores efetivos ou empregados públicos dos quadros permanentes</mark>, para decidir, acompanhar a licitação, dar impulso ao procedimento e executar o necessário até a homologação. *(PDF p.1)*
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q31 (gab. C · preliminar)
-> **Trecho usado:** "(XLI) pregão: obrigatório para bens e serviços comuns, por menor preço ou maior desconto; (XLII) diálogo competitivo: obras, serviços e compras em que a Administração…"
-> **Como cobrou:** conceito — fundação compra materiais de conservação e restauro de obras de arte; a certa é "(C) deve realizar pregão, já que os materiais necessários têm natureza comum, ainda que os serviços desenvolvidos sejam considerados especializados e apresentem singularidade"; a (A) usa credenciamento e a (D) contratação direta
-> **Lastro:** PDF p. 9 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q31]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q49 (gab. E · oficial)
-> **Trecho usado:** "Art. 6º, XXVIII–XXXIV — regimes de execução: (XXVIII) empreitada por preço unitário: preço certo de unidades determinadas; (XXIX) por preço global: preço certo e total;…"
-> **Como cobrou:** rol/lista fechada — Regimes de execução de obras; a certa é "(E) I, II e III."
-> **Lastro:** PDF p. 13 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q49]]
-
 **Quadro: regimes de execução de obras e serviços (art. 6º, XXVIII a XXXIV)**
 
 | Regime | O que o contratado faz | Como o preço ou o escopo se fixa |
@@ -5073,6 +5253,10 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 | Contratação integrada (XXXII) | elabora os projetos básico e executivo, executa e entrega | contratado responsável por todo o ciclo |
 | Contratação semi-integrada (XXXIII) | elabora só o projeto executivo, executa e entrega | o projeto básico não é encargo do contratado |
 | Fornecimento e serviço associado (XXXIV) | fornece e opera ou mantém por tempo determinado | — |
+
+> [!info]- Valor atualizado de grande vulto (art. 6º, XXII) (internet)
+> - **Decreto nº 12.807/2025**, com vigência desde 01/01/2026: grande vulto = **R$ 261.968.421,04**, reajuste de 4,41%, o mesmo que levou os limites do art. 75 a R$ 130.984,20 e R$ 65.492,11.
+> - **Fonte:** fonte secundária ([Effecti](https://effecti.com.br/decreto-12807-de-2025/)); o decreto no Planalto não abriu. (sem fonte oficial confirmada)
 
 > [!tip]- Lupa: Administração Pública × Administração
 > **A ideia em uma frase:** a lei chama de "Administração Pública" o conjunto (administração direta e indireta de todos os entes) e de "Administração" o órgão ou entidade que age em cada contratação.
@@ -5115,17 +5299,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Passo a passo:** (1) preço orçado ou contratado muito acima dos referenciais de mercado → sobrepreço (LVI), medido por item (preços unitários) ou pelo valor global (tarefa, preço global, integral, semi-integrada ou integrada); (2) medição a maior, deficiência que reduz qualidade, vida útil ou segurança, alterações que desequilibram o contrato, recebimentos antecipados → superfaturamento (LVII); (3) o contrato prevê um índice de correção monetária → reajustamento em sentido estrito (LVIII); (4) serviço contínuo com dedicação exclusiva ou predominância de mão de obra, analisando a variação dos custos contratuais → repactuação (LIX).
 >
 > **O erro clássico:** tratar sobrepreço como dano já consumado (é preço acima do referencial; o dano é o superfaturamento), ou aplicar repactuação a qualquer contrato (é para serviços contínuos com dedicação exclusiva ou predominância de mão de obra).
-
-> [!info]- Valor atualizado de grande vulto (art. 6º, XXII) (internet)
-> - **Decreto nº 12.807/2025**, com vigência desde 01/01/2026: grande vulto = **R$ 261.968.421,04**, reajuste de 4,41%, o mesmo que levou os limites do art. 75 a R$ 130.984,20 e R$ 65.492,11.
-> - **Fonte:** fonte secundária ([Effecti](https://effecti.com.br/decreto-12807-de-2025/)); o decreto no Planalto não abriu. (sem fonte oficial confirmada)
-
-> [!info]- Ponte
-> - [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]]: o art. 6º, III, define a Administração Pública como direta e indireta, com as entidades de direito privado sob controle e as fundações instituídas ou mantidas.
-> - [[P1 - Direito Administrativo#Modalidades de licitação (arts. 28 a 32)]]: os conceitos XXXVIII a XLII daqui têm o regime de cada modalidade lá; o art. 6º, XXI, "a", é a ressalva do art. 29, parágrafo único.
-> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o art. 6º, XVIII e XIX, tem as mesmas alíneas e o mesmo conceito do art. 74, III e § 3º; o inciso XLIII (credenciamento) é o art. 74, IV.
-> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: o bullet do art. 6º, XXIV (anteprojeto), o do art. 18 (ETP) e a jurisprudência de empreitada por preço global × contratação integrada ficam acima; os regimes do art. 6º, XXVIII a XXXIV, explicam essa jurisprudência.
-> - [[2026-09-14 Direito Administrativo]] e [[2026-09-18 Direito Administrativo]]: Jurisprudência de Licitações teve 3/8 em 14/09, e Definições (art. 6º) teve 0/1 em 18/09.
 
 > [!quote]- Texto literal: Art. 6º, I a IX (Lei 14.133/2021, PDF p.1)
 > Art. 6º Para os fins desta Lei, consideram-se:
@@ -5267,6 +5440,11 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > [!quote]- Texto literal: Art. 6º, LX (Lei 14.133/2021, PDF p.1)
 > LX - agente de contratação: pessoa designada pela autoridade competente, entre servidores efetivos ou empregados públicos dos quadros permanentes da Administração Pública, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação.
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q49 (gab. E · oficial)
+> **Trecho usado:** "Art. 6º, XXVIII–XXXIV — regimes de execução: (XXVIII) empreitada por preço unitário: preço certo de unidades determinadas; (XXIX) por preço global: preço certo e total;…"
+> **Como cobrou:** rol/lista fechada — Regimes de execução de obras; a certa é "(E) I, II e III."
+> **Lastro:** PDF p. 13 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q49]]
+
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Licitações parte 2)
 > - FGV, Caraguatatuba 2024 Fiscal Municipal → execução por preço certo e total: **empreitada por preço global** (art. 6º, XXIX); concorrência é modalidade, e convite não existe mais (gab. D, p. 199).
 > - FGV, Caraguatatuba 2024 Engenheiro → obra para gerar economia, paga em percentual da economia: **contrato de eficiência** (art. 6º, LIII) (gab. C, p. 200).
@@ -5274,6 +5452,18 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, Caraguatatuba 2024 Fiscal de Tributos → contratado faz só o projeto **executivo**: **semi-integrada**; o básico já existe (gab. B, p. 208).
 > - FGV, CGE-PB 2024 → mesma definição, mesma resposta: **semi-integrada**; "empreitada integral" é o empreendimento inteiro entregue em condições de operar (gab. E, p. 212).
 > - FGV, DNIT 2024 → depois de fornecer o objeto, o contratado opera e mantém por prazo determinado: **fornecimento e prestação de serviço associado** (gab. E, p. 218).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Básicos) · Q31 (gab. C · preliminar)
+> **Trecho usado:** "(XLI) pregão: obrigatório para bens e serviços comuns, por menor preço ou maior desconto; (XLII) diálogo competitivo: obras, serviços e compras em que a Administração…"
+> **Como cobrou:** conceito — fundação compra materiais de conservação e restauro de obras de arte; a certa é "(C) deve realizar pregão, já que os materiais necessários têm natureza comum, ainda que os serviços desenvolvidos sejam considerados especializados e apresentem singularidade"; a (A) usa credenciamento e a (D) contratação direta
+> **Lastro:** PDF p. 9 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Básicos)#Q31]]
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Centralização e descentralização da atividade administrativa do Estado. Administração pública direta e indireta.]]: o art. 6º, III, define a Administração Pública como direta e indireta, com as entidades de direito privado sob controle e as fundações instituídas ou mantidas.
+> - [[P1 - Direito Administrativo#Modalidades de licitação (arts. 28 a 32)]]: os conceitos XXXVIII a XLII daqui têm o regime de cada modalidade lá; o art. 6º, XXI, "a", é a ressalva do art. 29, parágrafo único.
+> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o art. 6º, XVIII e XIX, tem as mesmas alíneas e o mesmo conceito do art. 74, III e § 3º; o inciso XLIII (credenciamento) é o art. 74, IV.
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: o bullet do art. 6º, XXIV (anteprojeto), o do art. 18 (ETP) e a jurisprudência de empreitada por preço global × contratação integrada ficam acima; os regimes do art. 6º, XXVIII a XXXIV, explicam essa jurisprudência.
+> - [[2026-09-14 Direito Administrativo]] e [[2026-09-18 Direito Administrativo]]: Jurisprudência de Licitações teve 3/8 em 14/09, e Definições (art. 6º) teve 0/1 em 18/09.
 
 ### Objetivos, fases e formalidades (arts. 11 a 17)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -6236,8 +6426,20 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 ### Julgamento, habilitação e encerramento (arts. 55 a 71)
 - [x] status [dom:: 1] [peso:: 2] ✅ 2026-10-02
 
-> [!example]- 🗺️ Mapa mental: Garantia de proposta
-> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=fre7105de33c|700]]
+**A ideia em uma frase:** primeiro se escolhe a melhor proposta, depois se confere <mark style="background:#fff88f">só o vencedor</mark>, salvo se a habilitação vier antes, e no fim a autoridade adjudica e homologa, saneia, revoga ou anula.
+
+**Quadro: prazos mínimos de propostas e lances (art. 55)**
+
+| Objeto ou critério | Prazo mínimo (dias úteis) | Inciso |
+| --- | --- | --- |
+| Bens, menor preço ou maior desconto | 8 | I, a |
+| Bens, demais hipóteses | 15 | I, b |
+| Serviços comuns e obras e serviços comuns de engenharia, menor preço ou maior desconto | 10 | II, a |
+| Serviços especiais e obras e serviços especiais de engenharia, menor preço ou maior desconto | 25 | II, b |
+| Contratação integrada | 60 | II, c |
+| Semi-integrada ou demais hipóteses de serviços e obras | 35 | II, d |
+| Maior lance (leilão) | 15 | III |
+| Técnica e preço ou melhor técnica ou conteúdo artístico | 35 | IV |
 
 - **Art. 55 — prazos mínimos de propostas e lances** (contados da divulgação do edital): bens, <span class="g-prazo">8 dias úteis</span> em menor preço ou maior desconto e <span class="g-prazo">15</span> nas demais hipóteses; serviços e obras, <span class="g-prazo">10</span> em menor preço ou maior desconto para serviços comuns e obras e serviços comuns de engenharia, <span class="g-prazo">25</span> para serviços especiais e obras e serviços especiais de engenharia, <span class="g-prazo">60</span> na contratação integrada e <span class="g-prazo">35</span> na semi-integrada ou nas demais hipóteses; maior lance, <span class="g-prazo">15</span>; técnica e preço ou melhor técnica ou conteúdo artístico, <span class="g-prazo">35</span>. § 1º: modificações no edital implicam nova divulgação na mesma forma e os mesmos prazos, <span class="g-cond">exceto</span> quando a alteração não comprometer a formulação das propostas. § 2º: no SUS (Ministério da Saúde), os prazos podem, por decisão fundamentada, ser reduzidos até a metade. *(PDF p.2)*
 - **Arts. 56 e 57 — modo de disputa:** pode ser, isolada ou conjuntamente, (I) **aberto** (lances públicos e sucessivos, crescentes ou decrescentes) ou (II) **fechado** (propostas em sigilo até a data e hora de divulgação). § 1º: <span class="g-cond">o fechado isolado é vedado</span> em menor preço ou maior desconto. § 2º: <mark style="background:rgba(255,0,0,0.25)"><span class="g-cond">o aberto é vedado</span> em técnica e preço</mark>. § 3º: são intermediários os lances iguais ou inferiores ao maior já ofertado (maior lance) ou iguais ou superiores ao menor já ofertado (demais critérios). § 4º: se a diferença para o segundo colocado for de <span class="g-num">pelo menos 5%</span>, a Administração pode admitir o reinício da disputa aberta para as demais colocações. § 5º: em obras e serviços de engenharia, o vencedor reelabora e apresenta as planilhas de quantitativos, custos unitários, BDI e encargos sociais, adequadas ao valor final. Art. 57: o edital pode fixar intervalo mínimo de diferença entre os lances. *(PDF p.2)*
@@ -6276,23 +6478,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Art. 70 — documentação:** pode ser (I) em original, cópia ou outro meio admitido; (II) substituída por registro cadastral, se previsto no edital; (III) <mark style="background:#fff88f">dispensada, total ou parcialmente</mark>, nas contratações para entrega imediata, nas de valor inferior a <span class="g-num">1/4 do limite</span> de dispensa para compras em geral e nas de produto para pesquisa e desenvolvimento até <span class="g-num">R$ 300.000,00</span> (valor da lei, atualizado por decreto; ver o callout abaixo). Parágrafo único: empresas estrangeiras que não funcionam no País apresentam documentos equivalentes, na forma de regulamento. *(PDF p.2)*
 - **Art. 71 — encerramento:** encerradas as fases de julgamento e habilitação e exauridos os recursos, a autoridade superior pode (I) determinar o retorno dos autos para saneamento; (II) <mark style="background:#fff88f">revogar</mark> por conveniência e oportunidade; (III) <mark style="background:#fff88f">anular</mark>, de ofício ou por provocação, havendo <span class="g-cond">ilegalidade insanável</span>; (IV) <mark style="background:#fff88f">adjudicar o objeto e homologar</mark> a licitação. § 1º: ao anular, indica os atos com vícios insanáveis, torna sem efeito os dependentes e enseja apuração de responsabilidade. § 2º: o motivo da revogação é <span class="g-cond">fato superveniente devidamente comprovado</span>. § 3º: na anulação e na revogação, assegura-se a prévia manifestação dos interessados. § 4º: aplica-se, no que couber, à contratação direta e aos procedimentos auxiliares. *(PDF p.2)*
 
-**Quadro: prazos mínimos de propostas e lances (art. 55)**
-
-| Objeto ou critério | Prazo mínimo (dias úteis) | Inciso |
-| --- | --- | --- |
-| Bens, menor preço ou maior desconto | 8 | I, a |
-| Bens, demais hipóteses | 15 | I, b |
-| Serviços comuns e obras e serviços comuns de engenharia, menor preço ou maior desconto | 10 | II, a |
-| Serviços especiais e obras e serviços especiais de engenharia, menor preço ou maior desconto | 25 | II, b |
-| Contratação integrada | 60 | II, c |
-| Semi-integrada ou demais hipóteses de serviços e obras | 35 | II, d |
-| Maior lance (leilão) | 15 | III |
-| Técnica e preço ou melhor técnica ou conteúdo artístico | 35 | IV |
-
-> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q22, item II (gab. C · oficial)
-> **Trecho usado:** "Em caso de empate entre duas ou mais propostas, serão utilizados os seguintes critérios de desempate, nesta ordem"
-> **Como cobrou:** V/F; o item II diz que a competitividade não autoriza critérios de desempate que favoreçam empresas com práticas de desenvolvimento nacional sustentável, e a resolução da prova o considera falso: a lei prevê critérios de desempate além do menor preço (art. 60).
-> **Lastro:** Q22
+> [!info]- Valores atualizados do art. 70, III, e do art. 75, IV, "c" e § 7º (internet)
+> - **Decreto nº 12.807/2025**, com vigência desde 01/01/2026: art. 70, III (produto para pesquisa e desenvolvimento, R$ 300.000,00 na lei) = **R$ 392.952,63**; art. 75, IV, "c" (R$ 300.000,00 na lei) = **R$ 392.952,63**; art. 75, § 7º (R$ 8.000,00 na lei) = **R$ 10.478,74**.
+> - **Fonte:** tabela do decreto na fonte secundária [Effecti](https://effecti.com.br/decreto-12807-de-2025/); o decreto no Planalto não abriu. Os valores batem com os já registrados (art. 37, § 2º, em R$ 392.952,63). (sem fonte oficial confirmada)
 
 > [!tip]- Lupa: prazos mínimos do art. 55
 > **A ideia em uma frase:** o prazo depende do objeto (bens, serviços, obras), do critério de julgamento e do regime de execução, e cada faixa tem um número que a prova troca.
@@ -6349,21 +6537,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Passo a passo:** (1) retorno dos autos para saneamento de irregularidades; (2) revogação: conveniência e oportunidade, por fato superveniente devidamente comprovado (§ 2º); (3) anulação: ilegalidade insanável, de ofício ou por provocação; indica os atos viciados, torna sem efeito os dependentes e enseja apuração de responsabilidade (§ 1º); (4) adjudicação do objeto e homologação; (5) na anulação e na revogação, prévia manifestação dos interessados (§ 3º); (6) vale também para a contratação direta e os procedimentos auxiliares (§ 4º).
 >
 > **O erro clássico:** revogar por ilegalidade (é anulação), revogar por fato anterior (tem de ser superveniente), dispensar a manifestação prévia, ou tratar a adjudicação como fase do art. 17 (ela aparece aqui, no art. 71, IV, como ato da autoridade superior, não no rol das fases).
-
-> [!info]- Valores atualizados do art. 70, III, e do art. 75, IV, "c" e § 7º (internet)
-> - **Decreto nº 12.807/2025**, com vigência desde 01/01/2026: art. 70, III (produto para pesquisa e desenvolvimento, R$ 300.000,00 na lei) = **R$ 392.952,63**; art. 75, IV, "c" (R$ 300.000,00 na lei) = **R$ 392.952,63**; art. 75, § 7º (R$ 8.000,00 na lei) = **R$ 10.478,74**.
-> - **Fonte:** tabela do decreto na fonte secundária [Effecti](https://effecti.com.br/decreto-12807-de-2025/); o decreto no Planalto não abriu. Os valores batem com os já registrados (art. 37, § 2º, em R$ 392.952,63). (sem fonte oficial confirmada)
-
-> [!info]- Ponte
-> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: o art. 17 lista as fases (a adjudicação não é uma delas) e o § 1º permite antecipar a habilitação, que o art. 63, II, e o art. 64, § 2º, tratam.
-> - [[P1 - Direito Administrativo#Critérios de julgamento (arts. 33 a 39)]]: o art. 55 liga o prazo ao critério (maior lance, técnica e preço, melhor técnica) e o art. 56 liga o modo de disputa a ele; os atestados do art. 67 retomam o art. 37, I.
-> - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: a justificativa das parcelas de maior relevância (art. 18, IX) sustenta o art. 67, § 1º; o valor estimado (art. 23, § 2º) é o "orçado" do art. 59, §§ 4º e 5º.
-> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]] e [[P1 - Direito Administrativo#Definições (art. 6º)]]: o consórcio do art. 67, § 10, é o do art. 15; sobrepreço e superfaturamento (art. 6º, LVI e LVII) acompanham a exequibilidade do art. 59.
-> - [[P1 - Direito Administrativo#Agentes da contratação (arts. 7º a 10)]]: a negociação do art. 61, § 2º, é conduzida pelo agente de contratação ou pela comissão do art. 8º.
-> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o art. 71, § 4º, estende a anulação e a revogação à contratação direta; o art. 70, III, usa o limite de dispensa de compras do art. 75, II, e o valor de P&D do art. 75, IV, "c".
-> - [[P2 - Direito Tributário#Das Licitações Públicas e da Cédula de Crédito Microempresarial (arts. 42 a 49 da LC nº 123/2006)]]: o art. 60, § 2º, preserva o art. 44 da LC 123 (empate ficto de ME e EPP).
-> - [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]]: em 01/10 você errou a ordem do desempate (#2926853), marcando o 3º critério (equidade) no lugar do 2º (desempenho contratual).
-> - [[2026-10-01 Direito Administrativo]]: o assunto do TEC "Fases da Licitação - Julgamento, Habilitação e Encerramento (arts. 55 a 71)" entrou no caderno de 01/10 e saiu sem erro; o desempate do art. 60, que o TEC classifica em Critérios de Julgamento, foi o erro #2926853.
 
 > [!quote]- Texto literal: Art. 55 (Lei 14.133/2021, PDF p.2)
 > Art. 55. Os prazos mínimos para apresentação de propostas e lances, contados a partir da data de divulgação do edital de licitação, são de:
@@ -6537,33 +6710,40 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, MACAEPREV 2024 → afirmativa **incorreta**: a conformidade das propostas abrangeria ao menos as três mais bem classificadas; a lei permite verificar **só a mais bem classificada** (art. 59, § 1º) (gab. E, p. 203).
 > - FGV, DNIT 2024 → no modo de disputa **aberto** não cabe **técnica e preço** (art. 56, § 2º) (gab. A, p. 216).
 
+> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q22, item II (gab. C · oficial)
+> **Trecho usado:** "Em caso de empate entre duas ou mais propostas, serão utilizados os seguintes critérios de desempate, nesta ordem"
+> **Como cobrou:** V/F; o item II diz que a competitividade não autoriza critérios de desempate que favoreçam empresas com práticas de desenvolvimento nacional sustentável, e a resolução da prova o considera falso: a lei prevê critérios de desempate além do menor preço (art. 60).
+> **Lastro:** Q22
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]]: o art. 17 lista as fases (a adjudicação não é uma delas) e o § 1º permite antecipar a habilitação, que o art. 63, II, e o art. 64, § 2º, tratam.
+> - [[P1 - Direito Administrativo#Critérios de julgamento (arts. 33 a 39)]]: o art. 55 liga o prazo ao critério (maior lance, técnica e preço, melhor técnica) e o art. 56 liga o modo de disputa a ele; os atestados do art. 67 retomam o art. 37, I.
+> - [[P1 - Direito Administrativo#Instrução do processo licitatório (arts. 18 a 27)]]: a justificativa das parcelas de maior relevância (art. 18, IX) sustenta o art. 67, § 1º; o valor estimado (art. 23, § 2º) é o "orçado" do art. 59, §§ 4º e 5º.
+> - [[P1 - Direito Administrativo#Objetivos, fases e formalidades (arts. 11 a 17)]] e [[P1 - Direito Administrativo#Definições (art. 6º)]]: o consórcio do art. 67, § 10, é o do art. 15; sobrepreço e superfaturamento (art. 6º, LVI e LVII) acompanham a exequibilidade do art. 59.
+> - [[P1 - Direito Administrativo#Agentes da contratação (arts. 7º a 10)]]: a negociação do art. 61, § 2º, é conduzida pelo agente de contratação ou pela comissão do art. 8º.
+> - [[P1 - Direito Administrativo#Contratação direta (arts. 72 a 75)]]: o art. 71, § 4º, estende a anulação e a revogação à contratação direta; o art. 70, III, usa o limite de dispensa de compras do art. 75, II, e o valor de P&D do art. 75, IV, "c".
+> - [[P2 - Direito Tributário#Das Licitações Públicas e da Cédula de Crédito Microempresarial (arts. 42 a 49 da LC nº 123/2006)]]: o art. 60, § 2º, preserva o art. 44 da LC 123 (empate ficto de ME e EPP).
+> - [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]]: em 01/10 você errou a ordem do desempate (#2926853), marcando o 3º critério (equidade) no lugar do 2º (desempenho contratual).
+> - [[2026-10-01 Direito Administrativo]]: o assunto do TEC "Fases da Licitação - Julgamento, Habilitação e Encerramento (arts. 55 a 71)" entrou no caderno de 01/10 e saiu sem erro; o desempate do art. 60, que o TEC classifica em Critérios de Julgamento, foi o erro #2926853.
+
+> [!example]- 🗺️ Mapa mental: Garantia de proposta
+> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=fre7105de33c|700]]
+
 ### Contratação direta (arts. 72 a 75)
 - [x] status [dom:: 1] [peso:: 2] [prova:: 3] ✅ 2026-10-02
-- **Advogado por inexigibilidade (RE 656.558):** é <mark>constitucional</mark>, se preenchidos os requisitos da lei e sem impedimento específico para a contratação (Passo Estratégico, PDF 26, p. 28).
 
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q44 (gab. E · oficial)
-> **Trecho usado:** "XIII - para contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico de notória especialização;"
-> **Como cobrou:** rol/lista fechada — Licitação dispensável × inexigível; a certa é "(E) contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico de notória especialização. FGV"
-> **Lastro:** PDF p. 11 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q44]]
-
-> [!tip]- Lupa de prova: Dispensável × inexigível
-> **O padrão:** Quatro alternativas de inexigibilidade (credenciamento, imóvel singular, fornecedor exclusivo, artista consagrado) e uma de dispensa. (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** As hipóteses do art. 74 parecem dispensa porque também dispensam a disputa.
-> **Como resolver:** Pergunte se a competição é possível: se não for, é inexigibilidade (art. 74); se for, mas a lei libera, é dispensa (art. 75).
-
-> [!example]- 🗺️ Mapa mental: Contratação emergencial
-> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=fr3afce03d43|700]]
+**A ideia em uma frase:** há duas formas de contratar sem licitar: se <mark style="background:#fff88f">a competição é inviável</mark>, é inexigibilidade; se ela é possível, mas a lei libera, é dispensa.
 
 - **Classificação Tripartite da Contratação Direta (pdf9_p27.png e pdf9_p60.png)**:
   - <mark style="background:rgba(240, 200, 0, 0.2)">Inexigibilidade (art. 74)</mark>: inviabilidade fática ou jurídica de competição; **rol exemplificativo** ("em especial"):
     - I — Fornecedor exclusivo (vedada preferência de marca);
-    - II — Artista consagrado pela crítica especializada, contratado diretamente ou por empresário exclusivo com representação contínua;
+    - II — Artista consagrado pela crítica especializada **ou pela opinião pública**, contratado diretamente ou por empresário exclusivo com representação contínua;
     - III — Serviços técnicos especializados (STE) de natureza predominantemente intelectual com profissional/empresa de **notória especialização** (vedada inexigibilidade para publicidade e vedada subcontratação);
     - IV — Credenciamento (ausência de competição, contratação de todos os interessados aptos);
     - V — Aquisição ou locação de imóvel com características singulares de localização e instalações (na Lei 8.666 era dispensa; na Lei 14.133 tornou-se **inexigibilidade**).
   - <mark style="background:rgba(240, 200, 0, 0.2)">Licitação Dispensável (art. 75)</mark>: a competição é materialmente viável, mas a lei autoriza a contratação direta mediante **decisão discricionária**; **rol taxativo**:
-    - **Inciso I**: obras e serviços de engenharia ou manutenção de veículos até R$ 100 mil (atualizado para **R$ 130.984,20** pelo Decreto nº 12.807/2025);
-    - **Inciso II**: compras e outros serviços até R$ 50 mil (atualizado para **R$ 65.492,11** pelo Decreto nº 12.807/2025);
+    - **Inciso I**: obras e serviços de engenharia ou manutenção de veículos em valores **inferiores a** R$ 100 mil (atualizado para **R$ 130.984,20** pelo Decreto nº 12.807/2025);
+    - **Inciso II**: compras e outros serviços em valores **inferiores a** R$ 50 mil (atualizado para **R$ 65.492,11** pelo Decreto nº 12.807/2025);
     - *Aferição dos limites*: somatório no exercício financeiro pela mesma unidade gestora de despesas com objetos de mesma natureza (duplicado para consórcios públicos e agências executivas);
     - **Inciso III**: Licitação deserta (não acudiram interessados) ou fracassada (todos desclassificados/inabilitados) realizada há **menos de 1 ano**, mantidas as condições do edital;
     - **Inciso VIII — Emergência ou calamidade pública**: prazo de vigência máximo de **1 ano** contado do fato; parcelas estritamente necessárias ao atendimento da urgência; <mark style="background:rgba(240, 167, 216, 0.55)">vedada a prorrogação do contrato e vedada a recontratação de empresa já contratada com base neste inciso</mark>.
@@ -6573,12 +6753,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Atenção para Pegadinhas de Prova no art. 75**:
   - A contratação de profissional de **notória especialização para compor comissão de julgamento de técnica** é caso de **DISPENSA** de licitação (art. 75, XIII), e não de inexigibilidade!
   - O remanescente de obra ou serviço deixou de figurar no rol de dispensa do art. 75 e foi transferido para o regime do **art. 90, § 7º**.
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q32 (gab. B · oficial)
-> **Trecho usado:** "V — Aquisição ou locação de imóvel com características singulares de localização e instalações (na Lei 8.666 era dispensa; na Lei 14.133 tornou-se inexigibilidade)."
-> **Como cobrou:** conceito — Locação de imóvel singular; a certa é "(B) inexigibilidade de licitação, mediante certificação da inexistência de imóveis públicos vagos e disponíveis que atendam ao objeto, e justificativas que demonstrem a singularidade do imóvel a ser…"
-> **Lastro:** PDF p. 10 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q32]]
-
 
 - **Art. 72 — instrução do processo:** a contratação direta (inexigibilidade e dispensa) é instruída com: (I) documento de formalização de demanda e, se for o caso, ETP, análise de riscos, termo de referência, projeto básico ou executivo; (II) estimativa de despesa (art. 23); (III) parecer jurídico e pareceres técnicos, se for o caso; (IV) compatibilidade com a previsão orçamentária; (V) comprovação de que o contratado atende à habilitação e à qualificação mínima; (VI) <mark style="background:#fff88f">razão da escolha do contratado</mark>; (VII) <mark style="background:#fff88f">justificativa de preço</mark>; (VIII) autorização da autoridade competente. Parágrafo único: o ato que autoriza a contratação ou o extrato do contrato é divulgado e mantido em sítio eletrônico oficial. *(PDF p.2)*
 - **Art. 73:** na contratação direta indevida com <span class="g-cond">dolo, fraude ou erro grosseiro</span>, <mark style="background:#fff88f">o contratado e o agente público respondem solidariamente pelo dano ao erário</mark>, sem prejuízo de outras sanções. *(PDF p.2)*
@@ -6594,6 +6768,8 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - Mesmo decreto, mesma fonte secundária: o inciso IV, "c" (R$ 300.000,00 na lei) passou a **R$ 392.952,63**, e o § 7º (R$ 8.000,00 na lei) a **R$ 10.478,74** (ver também a seção Julgamento, habilitação e encerramento, art. 70, III).
 > - **Fonte:** fontes secundárias ([Effecti](https://effecti.com.br/decreto-12807-de-2025/), [Lisix](https://blog.lisix.com.br/decreto-12-807-2025-os-novos-valores-de-dispensa-e-limites-da-lei-14-133)); o decreto no Planalto não abriu (ECONNRESET). Os valores de 2024 vêm do [TCU](https://licitacoesecontratos.tcu.gov.br/5-10-2-1-dispensa-em-razao-do-valor-incisos-i-e-ii-2/) e batem com o reajuste de 4,41%. (sem fonte oficial confirmada)
 
+- **Advogado por inexigibilidade (RE 656.558):** é <mark>constitucional</mark>, se preenchidos os requisitos da lei e sem impedimento específico para a contratação (Passo Estratégico, PDF 26, p. 28).
+
 > [!tip]- Lupa: inexigibilidade × dispensa
 > **A ideia em uma frase:** na inexigibilidade a competição é **inviável** (art. 74); na dispensa ela é possível, mas a lei **permite** não licitar (art. 75).
 >
@@ -6607,14 +6783,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Passo a passo:** (1) classificar o objeto: obra, serviço de engenharia ou manutenção de veículos → inciso I; outro serviço ou compra → inciso II; (2) somar tudo o que a unidade gestora gastou no exercício com objetos de mesma natureza, isto é, no mesmo ramo de atividade (§ 1º); (3) se o contratante é consórcio público ou autarquia ou fundação qualificada como agência executiva, dobrar o limite (§ 2º); (4) aplicar o valor atualizado por decreto; (5) preferir aviso por 3 dias úteis e pagamento por cartão (§§ 3º e 4º). Exemplo ilustrativo (sem lastro): se o limite fosse R$ 100 e a unidade já gastou R$ 70 no ramo, só cabem mais R$ 30 em dispensa de mesmo ramo; num consórcio público, o limite seria R$ 200.
 >
 > **O erro clássico:** comparar o limite com cada contrato isoladamente, esquecer o dobro do consórcio e da agência executiva, ou usar o valor original da lei (R$ 100.000 e R$ 50.000) quando a prova pede o atualizado, ou o inverso.
-
-> [!info]- Ponte
-> - [[P1 - Direito Administrativo#Agências reguladoras e agências executivas]] e [[P1 - Direito Administrativo#Consórcios públicos (Lei nº 11.107/2005)]]: o art. 75, § 2º, dobra os limites justamente para consórcio público e agência executiva.
-> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: o STF já registrado acima (vedação de recontratar por dispensa emergencial) é o art. 75, VIII; e o bullet do art. 74 (inexigibilidade) fica como resumo, com este texto completo.
-> - [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]]: o "erro grosseiro" do art. 73 é definido ali (Decreto 9.830/2019, art. 12).
-> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] e [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]]: o dano ao erário por contratação direta indevida (art. 73) se liga ao controle externo; em 24/09 você errou sustar ato ou contrato pelo TCU.
-> - [[ERRO DIREITO ADMINISTRATIVO#🎯 Mapeamento de Pontos Cegos]]: o padrão "número de lei seca trocado" vale para R$ 100.000, R$ 50.000, 3 dias úteis, 1 ano e R$ 8.000.
-> - [[2026-09-14 Direito Administrativo]]: Jurisprudência de Licitações teve 3/8, o pior resultado do caderno.
 
 > [!quote]- Texto literal: Art. 72 (Lei 14.133/2021, PDF p.2)
 > Art. 72. O processo de contratação direta, que compreende os casos de inexigibilidade e de dispensa de licitação, deverá ser instruído com os seguintes documentos:
@@ -6731,6 +6899,32 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **O padrão:** a locação de imóvel singular (art. 74, V, da Lei 14.133/2021) caiu em 3 provas FGV: SEFAZ-ES 2021 Q32, ATRFB 2023 Q17 e, como alternativa errada (B) de "licitação dispensável", SEFAZ-AM 2022, Prova I, Q44.
 > **A armadilha:** Marcar 'dispensa de licitação' (regra antiga da revogada Lei 8.666/93).
 > **Como resolver:** Na Lei 14.133/2021, compra ou locação de imóvel cujas características de instalações e localização tornam necessária a escolha é **inexigibilidade** (art. 74, V).
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q44 (gab. E · oficial)
+> **Trecho usado:** "XIII - para contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico de notória especialização;"
+> **Como cobrou:** rol/lista fechada — Licitação dispensável × inexigível; a certa é "(E) contratação de profissionais para compor a comissão de avaliação de critérios de técnica, quando se tratar de profissional técnico de notória especialização. FGV"
+> **Lastro:** PDF p. 11 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q44]]
+
+> [!tip]- Lupa de prova: Dispensável × inexigível
+> **O padrão:** Quatro alternativas de inexigibilidade (credenciamento, imóvel singular, fornecedor exclusivo, artista consagrado) e uma de dispensa. (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** As hipóteses do art. 74 parecem dispensa porque também dispensam a disputa.
+> **Como resolver:** Pergunte se a competição é possível: se não for, é inexigibilidade (art. 74); se for, mas a lei libera, é dispensa (art. 75).
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q32 (gab. B · oficial)
+> **Trecho usado:** "V — Aquisição ou locação de imóvel com características singulares de localização e instalações (na Lei 8.666 era dispensa; na Lei 14.133 tornou-se inexigibilidade)."
+> **Como cobrou:** conceito — Locação de imóvel singular; a certa é "(B) inexigibilidade de licitação, mediante certificação da inexistência de imóveis públicos vagos e disponíveis que atendam ao objeto, e justificativas que demonstrem a singularidade do imóvel a ser…"
+> **Lastro:** PDF p. 10 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q32]]
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Agências reguladoras e agências executivas]] e [[P1 - Direito Administrativo#Consórcios públicos (Lei nº 11.107/2005)]]: o art. 75, § 2º, dobra os limites justamente para consórcio público e agência executiva.
+> - [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]]: o STF já registrado acima (vedação de recontratar por dispensa emergencial) é o art. 75, VIII; e o bullet do art. 74 (inexigibilidade) fica como resumo, com este texto completo.
+> - [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]]: o "erro grosseiro" do art. 73 é definido ali (Decreto 9.830/2019, art. 12).
+> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]] e [[ERRO DIREITO ADMINISTRATIVO#💭 Dúvidas respondidas]]: o dano ao erário por contratação direta indevida (art. 73) se liga ao controle externo; em 24/09 você errou sustar ato ou contrato pelo TCU.
+> - [[ERRO DIREITO ADMINISTRATIVO#🎯 Mapeamento de Pontos Cegos]]: o padrão "número de lei seca trocado" vale para R$ 100.000, R$ 50.000, 3 dias úteis, 1 ano e R$ 8.000.
+> - [[2026-09-14 Direito Administrativo]]: Jurisprudência de Licitações teve 3/8, o pior resultado do caderno.
+
+> [!example]- 🗺️ Mapa mental: Contratação emergencial
+> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=fr3afce03d43|700]]
 
 ### Princípios (art. 5º)
 - [ ] status [dom:: 2] [peso:: 2]
@@ -9200,7 +9394,8 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
     
 ### Criação, Transformação e Extinção de Cargos Públicos
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/1/assuntos/1967?indice=1&materia=537)
+
+**A ideia em uma frase:** cargo em comissão e função de confiança servem <mark style="background:#fff88f">só para direção, chefia e assessoramento</mark>; a função é exclusiva de quem já tem cargo efetivo.
 
 - <mark>Cargos em comissão (Tema 1010):</mark> só se justifica criá-los para **direção, chefia e assessoramento**, nunca para atividades burocráticas, técnicas ou operacionais; exige **relação de confiança**, **proporcionalidade** com o número de efetivos e **atribuições descritas na própria lei** (Estratégia, aula 1, p. 26).
 
@@ -9224,6 +9419,8 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, TJ-CE 2019 → diretora em **função de confiança** é necessariamente servidora de **cargo efetivo** (gab. A, p. 253); Paulínia 2015 e TJ-RO 2015 → funções de confiança só por ocupantes de cargo efetivo (gab. E, p. 264; gab. C, p. 273).
 > - FGV, ALE-RJ 2016 → sem concurso, só a nomeação direta para **cargo em comissão** (gab. A, p. 263).
 > - FGV, MP-RJ 2016 (adaptada) → efetivo do MP não pode ocupar ao mesmo tempo cargo em comissão no Judiciário, outra estrutura administrativa (gab. B, p. 269).
+
+(https://www.tecconcursos.com.br/aulas/materias/1/assuntos/1967?indice=1&materia=537)
 
 ### Greve, sindicalização e contratação temporária (art. 37, VI, VII e IX)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -9975,23 +10172,7 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 ### Regime disciplinar (arts. 116 a 142 e 172)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
-- **Independência das Instâncias e Incomunicabilidade (Lei nº 8.112/1990, art. 126)**:
-  - As sanções civis, penais e administrativas cumulam-se e são independentes entre si;
-  - Uma mesma conduta pode gerar responsabilidade civil (ressarcimento de dano), penal (crime) e administrativa (demissão/suspensão);
-  - <mark style="background:rgba(240, 167, 216, 0.55)">Exceções Categóricas em que a Sentença Penal Vincula a Instância Administrativa</mark>:
-    - A absolvição criminal só repercute obrigatoriamente no Processo Administrativo Disciplinar (PAD), impedindo a punição disciplinar do servidor, quando fundada expressamente em:
-      1. **Inexistência material do fato** (o fato nunca existiu); OU
-      2. **Negativa categórica de autoria** (o servidor comprovadamente não foi o autor do fato).
-    - *Não vinculam o PAD*: a absolvição criminal por **falta de provas** (art. 386, VII do CPP) ou por **atipicidade penal** (o fato não constitui crime, mas configura ilícito administrativo residual) **NÃO impede a demissão ou aplicação de sanção disciplinar** no âmbito administrativo.
-
-> [!tip]- Lupa: Incomunicabilidade de Instâncias e as Duas Exceções Penais
-> - **A ideia em uma frase**: A esfera penal só amarra a esfera administrativa se o juiz criminal disser com certeza absoluta que o fato não existiu ou que o servidor não foi o autor; falta de provas não salva no PAD.
-> - **Passo a passo / exemplo concreto**: O servidor acusado de peculato é absolvido na vara criminal por "falta de provas suficientes para a condenação". A comissão do PAD, que reuniu provas testemunhais e documentais do desvio, pode validamente aplicar a pena de demissão administrativa. Já se o juiz penal absolver porque a perícia provou que o dinheiro nunca saiu dos cofres (inexistência do fato), o PAD é obrigatoriamente arquivado.
-> - **O erro clássico**: Dizer que qualquer absolvição criminal extingue o processo administrativo disciplinar. A absolvição por falta de provas (o caso mais frequente em provas) mantém íntegra a competência punitiva administrativa.
-
-> [!quote]- Texto literal: Lei 8.112/90, arts. 125 e 126 (PDF 15 pp. 140–158)
-> Art. 125. As sanções civis, penais e administrativas poderão cumular-se, sendo independentes entre si.
-> Art. 126. A responsabilidade administrativa do servidor será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria.
+**A ideia em uma frase:** a mesma conduta pode gerar punição civil, penal e administrativa ao mesmo tempo, e o processo disciplinar <mark style="background:#fff88f">só cede à absolvição criminal que negue o fato ou a autoria</mark>.
 
 - **Proibições que dão demissão:** entre outras, valer-se do cargo para lograr proveito pessoal ou de outrem e <mark style="background:#fff88f">receber propina, comissão, presente ou vantagem</mark> em razão das atribuições (Lei 8.112/1990, art. 117, IX e XII; Planalto); a transgressão dos incisos IX a XVI do art. 117 leva à demissão (Lei 8.112/1990, art. 132, XIII; Planalto).
 - **Demissão (art. 132):** crime contra a administração, abandono de cargo, inassiduidade habitual, improbidade, incontinência pública, insubordinação grave, ofensa física, aplicação irregular de dinheiros públicos, <mark style="background:#fff88f">revelação de segredo apropriado em razão do cargo</mark>, lesão aos cofres públicos, corrupção, <mark style="background:#fff88f">acumulação ilegal de cargos</mark> e a transgressão do art. 117, IX a XVI (Lei 8.112/1990, art. 132; Planalto).
@@ -10010,6 +10191,40 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Competência (art. 141):** ver o quadro abaixo; o Presidente da República pode **delegar** a demissão aos Ministros (STF) (p. 29 e 41).
 - **Prescrição, como o STJ conta (Súmula 635):** <mark class="prova" style="background:rgba(0,170,170,0.28)">começa quando a **autoridade competente para instaurar** conhece o fato; interrompe-se</mark> no primeiro ato válido de instauração (sindicância punitiva ou PAD); <mark class="prova" style="background:rgba(0,170,170,0.28)">volta a correr **por inteiro** depois de **140 dias**</mark> (60 + 60 do inquérito + 20 do julgamento). Infração que também é crime segue o prazo penal, <mark>mesmo sem ação penal instaurada</mark> (MS 20.857) (p. 30–32 e 54).
 - ⚠️ O art. 170 (registrar nos assentamentos o fato prescrito) foi tido por **inconstitucional** pelo STF (MS 23.262), em controle difuso (p. 42 e 55).
+
+**Quem aplica a pena** (Lei 8.112, art. 141, quadro do PDF, p. 41)
+
+| Penalidade | Autoridade |
+| --- | --- |
+| Demissão; cassação de aposentadoria ou disponibilidade | Presidente da República, Presidentes das Casas do Legislativo e dos Tribunais Federais, PGR, conforme o vínculo |
+| Suspensão acima de 30 dias | Autoridades de hierarquia imediatamente inferior às acima |
+| Advertência ou suspensão até 30 dias | Chefe da repartição e outras autoridades, na forma dos regimentos |
+| Destituição de cargo em comissão | Autoridade que fez a nomeação |
+
+- **Estatuto estadual omisso (STJ):** "A lacuna em Lei Complementar Estadual acerca da possibilidade de suspender processo de concessão de aposentadoria enquanto tramita processo administrativo disciplinar deve ser suprida com a aplicação <mark style="background:rgba(255,0,0,0.25)">subsidiária da Lei nº 8.112/90</mark>." (STJ, 2ª Turma, AgInt no AgInt no RMS 61.130-PR, rel. Min. Mauro Campbell Marques, j. 27/09/2022, Info 751; transcrito no PDF 19 de Direito Administrativo do Estratégia RFB, p. 77–78). Foi o caso da servidora estadual da Q1.
+
+- **Independência das Instâncias e Incomunicabilidade (Lei nº 8.112/1990, art. 126)**:
+  - As sanções civis, penais e administrativas cumulam-se e são independentes entre si;
+  - Uma mesma conduta pode gerar responsabilidade civil (ressarcimento de dano), penal (crime) e administrativa (demissão/suspensão);
+  - <mark style="background:rgba(240, 167, 216, 0.55)">Exceções Categóricas em que a Sentença Penal Vincula a Instância Administrativa</mark>:
+    - A absolvição criminal só repercute obrigatoriamente no Processo Administrativo Disciplinar (PAD), impedindo a punição disciplinar do servidor, quando fundada expressamente em:
+      1. **Inexistência material do fato** (o fato nunca existiu); OU
+      2. **Negativa categórica de autoria** (o servidor comprovadamente não foi o autor do fato).
+    - *Não vinculam o PAD*: a absolvição criminal por **falta de provas** (art. 386, VII do CPP) ou por **atipicidade penal** (o fato não constitui crime, mas configura ilícito administrativo residual) **NÃO impede a demissão ou aplicação de sanção disciplinar** no âmbito administrativo.
+
+> [!tip]- Lupa: Incomunicabilidade de Instâncias e as Duas Exceções Penais
+> - **A ideia em uma frase**: A esfera penal só amarra a esfera administrativa se o juiz criminal disser com certeza absoluta que o fato não existiu ou que o servidor não foi o autor; falta de provas não salva no PAD.
+> - **Passo a passo / exemplo concreto**: O servidor acusado de peculato é absolvido na vara criminal por "falta de provas suficientes para a condenação". A comissão do PAD, que reuniu provas testemunhais e documentais do desvio, pode validamente aplicar a pena de demissão administrativa. Já se o juiz penal absolver porque a perícia provou que o dinheiro nunca saiu dos cofres (inexistência do fato), o PAD é obrigatoriamente arquivado.
+> - **O erro clássico**: Dizer que qualquer absolvição criminal extingue o processo administrativo disciplinar. A absolvição por falta de provas (o caso mais frequente em provas) mantém íntegra a competência punitiva administrativa.
+
+> [!tip]- Lupa: a conta da Súmula 635 (caso da prova da RFB de 2023)
+> - **A ideia em uma frase:** o prazo nasce no conhecimento da autoridade, para na instauração e, 140 dias depois, recomeça do zero.
+> - **Passo a passo:** fato em 21/08/2015 (não importa) → autoridade conhece em **09/10/2016** (começa a correr) → PAD instaurado em **20/07/2017** (interrompe) → +140 dias = **07/12/2017** (volta a correr, inteiro) → 5 anos = **07/12/2022** → demissão aplicada em 31/07/2022: **não prescreveu** (questão do PDF, p. 79–80).
+> - **O erro clássico:** contar da data do fato; achar que o PAD aberto suspende a prescrição para sempre; somar o tempo antes da instauração ao tempo depois dela; usar 8 anos do crime quando a conduta não é crime.
+
+> [!quote]- Texto literal: Lei 8.112/90, arts. 125 e 126 (PDF 15 pp. 140–158)
+> Art. 125. As sanções civis, penais e administrativas poderão cumular-se, sendo independentes entre si.
+> Art. 126. A responsabilidade administrativa do servidor será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria.
 
 > [!quote]- Texto literal: arts. 117, IX e XII, 125, 126, 131, 132, 142 e 172 (Lei 8.112/1990) (Planalto, texto compilado, lido em 09/11/2026)
 > Art. 117. Ao servidor é proibido:
@@ -10054,35 +10269,20 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > **Como cobrou:** jurisprudência — PAD e aposentadoria voluntária (art. 172 da Lei 8.112/90); a certa é "(C) não assiste razão a ambos os servidores: a João, pois a Lei nº 8.112/90 indica que só pode ser aposentado após a conclusão do processo e o cumprimento da penalidade acaso aplicada; a Maria, pois é possível que a lacun…"
 > **Lastro:** PDF p. 2 · STJ, AgInt no AgInt no RMS 61.130-PR · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q1]]
 
-- **Estatuto estadual omisso (STJ):** "A lacuna em Lei Complementar Estadual acerca da possibilidade de suspender processo de concessão de aposentadoria enquanto tramita processo administrativo disciplinar deve ser suprida com a aplicação <mark style="background:rgba(255,0,0,0.25)">subsidiária da Lei nº 8.112/90</mark>." (STJ, 2ª Turma, AgInt no AgInt no RMS 61.130-PR, rel. Min. Mauro Campbell Marques, j. 27/09/2022, Info 751; transcrito no PDF 19 de Direito Administrativo do Estratégia RFB, p. 77–78). Foi o caso da servidora estadual da Q1.
-
 > [!tip]- Lupa de prova: PAD e aposentadoria voluntária (art. 172 da Lei 8.112/90)
 > **O padrão:** a FGV cobrou por jurisprudência (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 2 entrada(s) suas no caderno de erros.
 > **A armadilha:** **(A)** e **(B)** restringem a vedação à pena de demissão; **(D)** condiciona ao arquivamento sem sanção; **(E)** dispensa o cumprimento da pena.
 > **Como resolver:** volte ao trecho da nota: "quem responde a processo disciplinar só pode ser exonerado a pedido, ou aposentado voluntariamente, após a conclusão do processo".
 
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q22 (gab. A · oficial)
+> **Trecho usado:** "começa quando a autoridade competente para instaurar conhece o fato; interrompe-se… volta a correr por inteiro depois de 140 dias"
+> **Como cobrou:** prazo/número — Lei 8.112 art. 142 + Súmula 635/STJ: 5 anos da ciência + interrupção no PAD + retomada após 140 dias
+> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q22]]
+
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q22 (gab. E · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** jurisprudência — Prescrição disciplinar pelo prazo penal; a certa é "(E) Deve ser aplicado, na esfera disciplinar, o prazo prescricional previsto na legislação penal, independentemente de qualquer outra exigência."
 > **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q22]]
-
-> [!info]- Ponte
-> - [[P1 - Direito Administrativo#Independência das instâncias e declaração de bens]]: Súmula 651 do STJ, demissão por improbidade em PAD sem condenação judicial.
-> - [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]]: na improbidade o prazo conta do fato; na ação disciplinar da 8.112, do conhecimento.
-
-**Quem aplica a pena** (Lei 8.112, art. 141, quadro do PDF, p. 41)
-
-| Penalidade | Autoridade |
-| --- | --- |
-| Demissão; cassação de aposentadoria ou disponibilidade | Presidente da República, Presidentes das Casas do Legislativo e dos Tribunais Federais, PGR, conforme o vínculo |
-| Suspensão acima de 30 dias | Autoridades de hierarquia imediatamente inferior às acima |
-| Advertência ou suspensão até 30 dias | Chefe da repartição e outras autoridades, na forma dos regimentos |
-| Destituição de cargo em comissão | Autoridade que fez a nomeação |
-
-> [!tip]- Lupa: a conta da Súmula 635 (caso da prova da RFB de 2023)
-> - **A ideia em uma frase:** o prazo nasce no conhecimento da autoridade, para na instauração e, 140 dias depois, recomeça do zero.
-> - **Passo a passo:** fato em 21/08/2015 (não importa) → autoridade conhece em **09/10/2016** (começa a correr) → PAD instaurado em **20/07/2017** (interrompe) → +140 dias = **07/12/2017** (volta a correr, inteiro) → 5 anos = **07/12/2022** → demissão aplicada em 31/07/2022: **não prescreveu** (questão do PDF, p. 79–80).
-> - **O erro clássico:** contar da data do fato; achar que o PAD aberto suspende a prescrição para sempre; somar o tempo antes da instauração ao tempo depois dela; usar 8 anos do crime quando a conduta não é crime.
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Lei 8.112 Parte 3)
 > - **FGV, Analista Tributário da RFB 2023** → conduta punível com demissão, não criminosa: **não prescreveu**, pela Súmula 635 (conhecimento, interrupção, 140 dias, 5 anos por inteiro) (gab. A, p. 79–80).
@@ -10097,10 +10297,9 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, ENAM 2024 → insubordinação grave provada, servidor com bons antecedentes: ação **improcedente**, a autoridade não podia aplicar pena menor (Súmula 650) (gab. E, p. 68–70).
 > - FGV, OAB 2015 → estável pode ser demitido por **PAD com ampla defesa** (gab. C, p. 91–92).
 
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q22 (gab. A · oficial)
-> **Trecho usado:** "começa quando a autoridade competente para instaurar conhece o fato; interrompe-se… volta a correr por inteiro depois de 140 dias"
-> **Como cobrou:** prazo/número — Lei 8.112 art. 142 + Súmula 635/STJ: 5 anos da ciência + interrupção no PAD + retomada após 140 dias
-> **Lastro:** PDF p. 8 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q22]]
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#Independência das instâncias e declaração de bens]]: Súmula 651 do STJ, demissão por improbidade em PAD sem condenação judicial.
+> - [[P1 - Direito Administrativo#Prescrição e ressarcimento (art. 23)]]: na improbidade o prazo conta do fato; na ação disciplinar da 8.112, do conhecimento.
 
 ### Sindicância e afastamento preventivo (arts. 143 a 147)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -10607,22 +10806,14 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 ### Apuração e ação de improbidade (arts. 14 a 18-A)
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 
+**A ideia em uma frase:** a ação de improbidade <mark style="background:#fff88f">serve para punir</mark>, não para corrigir políticas públicas; por isso exige indícios de dolo, defesa ampla e sanção na medida da participação de cada um.
+
 **Apuração administrativa e pelo MP**
 
 - **Representação (art. 14):** qualquer pessoa pode representar à autoridade administrativa, por escrito ou reduzida a termo e assinada, com a qualificação do representante, as informações sobre o fato e a autoria e a indicação das provas. ⚠️ A anônima é rejeitada, mas a Administração pode usar o conteúdo numa apuração preliminar reservada e agir de ofício. A rejeição fundamentada não impede representar ao MP (art. 22). Atendidos os requisitos, a apuração é obrigatória, pelo rito disciplinar aplicável ao agente (Estratégia, Improbidade, p. 86–87).
 - **Arts. 15 e 7º:** a comissão processante dá conhecimento ao MP e ao Tribunal ou Conselho de Contas, que podem designar representante para acompanhar; havendo indícios, a autoridade representa ao MP (Estratégia, Improbidade, p. 87).
 - **Art. 19:** <mark class="prova" style="background:rgba(0,170,170,0.28)">é crime representar contra quem o autor sabe inocente</mark> (detenção de 6 a 10 meses e multa), além de indenizar o denunciado (Estratégia, Improbidade, p. 88).
 - **Art. 22:** o MP pode instaurar inquérito civil ou procedimento assemelhado e requisitar inquérito policial, de ofício, a requerimento de autoridade administrativa ou por representação; o investigado pode se manifestar por escrito e juntar documentos (Estratégia, Improbidade, p. 88).
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q53 (gab. C · preliminar)
-> **Trecho usado:** "Art. 19: é crime representar contra quem o autor sabe inocente (detenção de 6 a 10 meses e multa), além de indenizar o denunciado (Estratégia,…"
-> **Como cobrou:** jurisprudência — três situações num caso; a certa é "(C) Zeus poderá, em tese, responder pelo crime previsto no art. 19… Já a condenação definitiva de Tirésias por improbidade culposa não é desconstituída automaticamente… Tema 1.199"
-> **Lastro:** PDF p. 15 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q53]]
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q13 (gab. B · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** literalidade — Ação de improbidade: tipificação na decisão do juiz; a certa é "(B) Após a réplica da Fazenda, o juiz proferirá decisão na qual indicará com precisão a tipificação do ato de improbidade administrativa imputável ao réu, sendo-lhe vedado modificar o fato principal…"
-> **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q13]]
 
 **A ação**
 
@@ -10649,11 +10840,6 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 | Conteúdo possível | mecanismos de integridade, auditoria, incentivo à denúncia e códigos de ética |
 | Descumprimento | impedimento de novo acordo por 5 anos, contados do conhecimento do descumprimento pelo MP |
 
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q34 (gab. A · oficial)
-> **Trecho usado:** "Momento (§ 4º) | no curso da investigação, no curso da ação ou na execução da sentença condenatória"
-> **Como cobrou:** jurisprudência — Acordo de não persecução em fase recursal; a certa é "(A) possível a celebração de acordo de não persecução cível no âmbito da ação de improbidade administrativa em fase recursal, mediante homologação judicial."
-> **Lastro:** PDF p. 11 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q34]]
-
 **Sentença**
 
 - **Art. 17-C:** fundamentos que não podem ser presumidos, consequências práticas da decisão, obstáculos reais do gestor, critérios de dosimetria, sanções já aplicadas pelo mesmo fato, terceiro só pelo que concorreu ou de que obteve vantagem e critérios objetivos na ofensa a princípios (Estratégia, Improbidade, p. 99–100).
@@ -10668,8 +10854,12 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 - **Limites:** pode ser decretada sem oitiva prévia quando o contraditório puder frustrá-la (§ 4º); agravo de instrumento; bem de família só se fruto de vantagem indevida; ⚠️ vedada sobre até <span class="g-prazo">40 salários mínimos</span> em poupança, aplicações ou conta-corrente; com vários réus, a soma não passa do valor da inicial (§ 5º); substituição por caução, fiança ou seguro-garantia e readequação (§ 6º); terceiro só com efetiva concorrência ou, se PJ, desconsideração (§ 7º); contas bancárias por último na ordem de bloqueio (§ 11); vedado prejudicar serviço público (§ 12) (Estratégia, Improbidade, p. 104–107).
 - **Tema 1213 (STJ):** há solidariedade entre os corréus para a indisponibilidade, sem quota-parte, limitada ao total fixado pelo juiz (Estratégia, Improbidade, p. 105, 119–120). **Tema 1257:** as regras da Lei 14.230 sobre indisponibilidade aplicam-se aos processos em curso, e medidas já deferidas podem ser reapreciadas (Estratégia, Improbidade, p. 116).
 
-> [!warning]- Pendência: o PDF se contradiz sobre a indisponibilidade
-> Na p. 116–117, o comentário ao Tema 1257 diz que a reforma "veda a presunção de urgência" e "proíbe a indisponibilidade para cobrança de multa"; nas p. 103–104, o próprio PDF registra que o STF (ADIs 7156 e 7236) admitiu, em caráter excepcional, a presunção de urgência e a inclusão da multa civil. O comentário do Tema 1257 parece anterior à decisão do STF. Não resolvi por fora: na prova, a posição do STF é a mais recente que o PDF traz.
+> [!tip]- Lupa: solidariedade na indisponibilidade × na condenação
+> **A ideia em uma frase:** no bloqueio cautelar os corréus são solidários, mas o total bloqueado não passa do dano; na condenação, cada um responde no limite da sua participação, e só o ressarcimento admite solidariedade.
+>
+> **O passo a passo:** exemplo do PDF: o MP pede R$ 600 mil de ressarcimento contra João, Ana e Maria (p. 105–106). (1) Pode bloquear tudo de Ana, ou R$ 200 mil de cada, ou R$ 400 mil de um, R$ 200 mil de outro e nada do terceiro. (2) Não pode bloquear R$ 600 mil de cada um, nem somar mais de R$ 600 mil. (3) Na condenação, as sanções (suspensão dos direitos políticos, multa) são individuais, conforme a participação; o ressarcimento pode ser cobrado em solidariedade (STF) e, havendo unidade de desígnios, de todos integralmente (STJ).
+>
+> **O erro clássico:** dizer que a LIA veda a solidariedade na indisponibilidade (veda só na condenação); bloquear o valor total de cada réu; exigir divisão em partes iguais.
 
 > [!quote]- Texto literal: art. 17, § 6º, I e II, § 16 e § 19 (Lei 8.429/1992; Estratégia, Improbidade, p. 90, 93 e 96)
 > I - deverá individualizar a conduta do réu e apontar os elementos probatórios mínimos que demonstrem a ocorrência das hipóteses dos arts. 9º, 10 e 11 desta Lei e de sua autoria, salvo impossibilidade devidamente fundamentada;
@@ -10712,20 +10902,21 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > Parágrafo único. Além da sanção penal, o denunciante está sujeito a indenizar o denunciado pelos danos materiais, morais ou à imagem que houver provocado.
 > Para fins de indisponibilidade de bens, há solidariedade entre os corréus da Ação de Improbidade Administrativa, de modo que a constrição deve recair sobre os bens de todos eles, sem divisão em quota-parte, limitando-se o somatório da medida ao quantum determinado pelo juiz, sendo defeso que o bloqueio corresponda ao débito total em relação a cada um. REsp 1.955.116-AM, REsp 1.955.957-MG, REsp 1.955.300-DF e REsp 1.955.440-DF, julgados em 22/5/2024. (Tema 1213).
 
-> [!tip]- Lupa: solidariedade na indisponibilidade × na condenação
-> **A ideia em uma frase:** no bloqueio cautelar os corréus são solidários, mas o total bloqueado não passa do dano; na condenação, cada um responde no limite da sua participação, e só o ressarcimento admite solidariedade.
->
-> **O passo a passo:** exemplo do PDF: o MP pede R$ 600 mil de ressarcimento contra João, Ana e Maria (p. 105–106). (1) Pode bloquear tudo de Ana, ou R$ 200 mil de cada, ou R$ 400 mil de um, R$ 200 mil de outro e nada do terceiro. (2) Não pode bloquear R$ 600 mil de cada um, nem somar mais de R$ 600 mil. (3) Na condenação, as sanções (suspensão dos direitos políticos, multa) são individuais, conforme a participação; o ressarcimento pode ser cobrado em solidariedade (STF) e, havendo unidade de desígnios, de todos integralmente (STJ).
->
-> **O erro clássico:** dizer que a LIA veda a solidariedade na indisponibilidade (veda só na condenação); bloquear o valor total de cada réu; exigir divisão em partes iguais.
+> [!warning]- Pendência: o PDF se contradiz sobre a indisponibilidade
+> Na p. 116–117, o comentário ao Tema 1257 diz que a reforma "veda a presunção de urgência" e "proíbe a indisponibilidade para cobrança de multa"; nas p. 103–104, o próprio PDF registra que o STF (ADIs 7156 e 7236) admitiu, em caráter excepcional, a presunção de urgência e a inclusão da multa civil. O comentário do Tema 1257 parece anterior à decisão do STF. Não resolvi por fora: na prova, a posição do STF é a mais recente que o PDF traz.
 
 > [!warning]- Pendência: gabarito antigo do § 10-F, I
 > Uma questão FCC do PDF (p. 173–174) dá como certa a nulidade da condenação "por tipo diverso daquele definido na petição inicial". Pelo próprio PDF (p. 92), esse inciso foi declarado inconstitucional nas ADIs 7156 e 7236. O gabarito reflete a redação anterior à decisão.
 
-> [!info]- Ponte
-> - [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]]: o art. 17-C, II e III (consequências práticas, obstáculos reais do gestor) segue a mesma lógica dos arts. 20 e 22 da LINDB; o caderno de 08/10 errou esses artigos (#3054083).
-> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: a ação civil pública e o controle judicial, para onde vai o que o art. 17-D tira da ação de improbidade.
-> - [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]]: o processo administrativo de apuração do art. 14, § 3º.
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q13 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** literalidade — Ação de improbidade: tipificação na decisão do juiz; a certa é "(B) Após a réplica da Fazenda, o juiz proferirá decisão na qual indicará com precisão a tipificação do ato de improbidade administrativa imputável ao réu, sendo-lhe vedado modificar o fato principal…"
+> **Lastro:** PDF p. 6 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q13]]
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q34 (gab. A · oficial)
+> **Trecho usado:** "Momento (§ 4º) | no curso da investigação, no curso da ação ou na execução da sentença condenatória"
+> **Como cobrou:** jurisprudência — Acordo de não persecução em fase recursal; a certa é "(A) possível a celebração de acordo de não persecução cível no âmbito da ação de improbidade administrativa em fase recursal, mediante homologação judicial."
+> **Lastro:** PDF p. 11 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q34]]
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Improbidade)
 > - FGV, MPU 2025 (Técnico) → indisponibilidade **não** atinge até 40 salários mínimos em poupança, outras aplicações ou conta-corrente (gab. C) (p. 165).
@@ -10741,6 +10932,16 @@ Sanções aplicáveis pela **ANPD** aos **agentes de tratamento** (art. 52). Os 
 > - FGV, CGE-PB 2024 → o Estado pode celebrar ANPC mesmo depois da sentença condenatória (gab. A) (p. 205).
 > - FGV, CVM 2024 (Analista) → o inquérito civil termina em 365 dias corridos, prorrogável uma vez por igual período, por ato fundamentado revisto pela instância do MP (gab. A) (p. 208).
 > - FGV, MP-GO 2022 (Analista Jurídico) → solução consensual com o MP: ANPC, com homologação judicial (gab. E) (p. 213).
+
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q53 (gab. C · preliminar)
+> **Trecho usado:** "Art. 19: é crime representar contra quem o autor sabe inocente (detenção de 6 a 10 meses e multa), além de indenizar o denunciado (Estratégia,…"
+> **Como cobrou:** jurisprudência — três situações num caso; a certa é "(C) Zeus poderá, em tese, responder pelo crime previsto no art. 19… Já a condenação definitiva de Tirésias por improbidade culposa não é desconstituída automaticamente… Tema 1.199"
+> **Lastro:** PDF p. 15 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q53]]
+
+> [!info]- Ponte
+> - [[P1 - Direito Administrativo#- Lei de Introdução às Normas do Direito Brasileiro (arts. 20 a 30 do Decreto-Lei nº 4.657/1942). Decreto nº 9.830/2019.]]: o art. 17-C, II e III (consequências práticas, obstáculos reais do gestor) segue a mesma lógica dos arts. 20 e 22 da LINDB; o caderno de 08/10 errou esses artigos (#3054083).
+> - [[P1 - Direito Administrativo#- Controle da administração pública no direito brasileiro.]]: a ação civil pública e o controle judicial, para onde vai o que o art. 17-D tira da ação de improbidade.
+> - [[P1 - Direito Administrativo#- Processo Administrativo Federal (Lei nº 9.784/1999).]]: o processo administrativo de apuração do art. 14, § 3º.
 
 ### Prescrição e ressarcimento (art. 23)
 - [ ] status [dom:: 2] [peso:: 2]

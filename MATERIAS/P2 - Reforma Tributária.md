@@ -363,6 +363,8 @@ LC disporá sobre regimes específicos para:
 | V | Operações alcançadas por <mark style="background:#fff88f">tratado ou convenção internacional</mark> (missões diplomáticas, repartições consulares, organismos internacionais e funcionários acreditados) | Regime específico |
 | VI | Transporte coletivo de passageiros <mark style="background:#fff88f">rodoviário intermunicipal e interestadual, ferroviário e hidroviário</mark> | Alterar alíquotas e regras de creditamento; admitida a não aplicação do § 1º, V a VIII |
 
+⚠️ **Aviação regional e hotelaria (LC 214, arts. 283, 284 e 287, redação da LC 242/2026, a partir de 1º/1/2027):** a redução de **40%** alcança **toda a malha doméstica** da empresa aérea enquadrada como regional (oferta predominante na Amazônia Legal, no Nordeste ou em capitais regionais e centros menores definidos pelo IBGE). Quem compra a passagem **não** toma crédito. Hotelaria segue sem crédito para o adquirente, **salvo** a empresa aérea que hospeda tripulantes e passageiros por obrigação legal.
+
 ⚠️ Nos incisos IV e VI o resumo alerta: é possível não aplicar a fixação de alíquota por cada ente e/ou a não cumulatividade.
 
 > [!quote]- Texto literal: Art. 156-A, § 6º (EC 132/2023, art. 1º, PDF pp. 16-18)
@@ -1460,6 +1462,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - §2º: <mark class="prova" style="background:rgba(0,170,170,0.28)">nas aquisições pela administração pública direta, autarquias e fundações sujeitas ao art. 473, o fato gerador ocorre no momento do</mark> <mark>pagamento</mark>. §3º: na execução continuada ou fracionada, ocorre na <mark>primeira</mark> entre: (I) exigibilidade da parte da contraprestação de cada pagamento; (II) pagamento da obrigação. *(Resumo LC 214 Tít. I, p. 20)*
 - **§4º — pagamento antes do fornecimento:** (I) a cada parcela paga, exigem-se **antecipações** (base = valor da parcela; alíquotas vigentes na emissão do DF-e do pagamento ou na data do pagamento, <mark>o que ocorrer primeiro</mark>), lançadas como débitos na apuração; (II) na data do fornecimento, calculam-se os valores **definitivos** (base = valor total, incluindo as parcelas antecipadas; alíquotas vigentes na data do fornecimento). Antecipação menor que o definitivo: a diferença vira débito; maior: aplicam-se as regras de pagamento indevido ou a maior. *(Resumo LC 214 Tít. I, p. 20)*
 - §5º: se não houver o fornecimento (inclusive por distrato), aplicam-se as regras do **cancelamento**. §6º: a extinção dos débitos do §4º permite ao adquirente **apropriar crédito** (arts. 47 a 57). §7º: o regulamento estabelecerá hipóteses em que, observado o prazo máximo de <mark>5 dias</mark> entre o pagamento antecipado e o fornecimento, as antecipações constem como débitos do período de apuração do fornecimento. *(Resumo LC 214 Tít. I, p. 20–21)*
+- ⚠️ **Passagem aérea (art. 10-A, LC 242/2026, a partir de 1º/1/2027):** no transporte aéreo **regular de passageiros**, vale a alíquota da <mark style="background:#fff88f">data da confirmação da emissão do bilhete</mark>, ainda que haja pagamento antecipado e seja qual for a data da viagem. Mudança posterior não gera complemento nem restituição. Na remarcação, o valor original mantém a alíquota; o que se cobrar a mais segue a alíquota do dia da nova cobrança. ([LC 242/2026](https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm))
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q15 (gab. D · preliminar)
 > **Trecho usado:** "§2º: nas aquisições pela administração pública direta, autarquias e fundações sujeitas ao art. 473, o fato gerador ocorre no momento do pagamento"
@@ -1660,7 +1663,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 - **Art. 12, §1º — o valor da operação compreende** <mark class="prova" style="background:rgba(0,170,170,0.28)">o valor integral cobrado pelo fornecedor a qualquer título, inclusive: acréscimos por ajuste do valor; juros, multas, acréscimos e encargos</mark>; <mark>descontos condicionais</mark>; transporte cobrado como parte da operação (pelo próprio fornecedor ou por sua conta e ordem); tributos e preços públicos, inclusive tarifas, incidentes sobre a operação ou suportados pelo fornecedor (exceto os do §2º); demais importâncias, inclusive seguros e taxas. *(Resumo LC 214 Tít. I, p. 25–26)*
 - **<mark class="prova" style="background:rgba(0,170,170,0.28)">§2º — não integram:** IBS e CBS incidentes</mark>; IPI; <mark>descontos incondicionais</mark>; reembolsos por conta e ordem de terceiros (documento em nome do terceiro); **de 1º/1/2026 a 31/12/2032**, o montante dos tributos dos arts. 155, II, 156, III, 195, I, "b" e IV, e do PIS/Pasep (art. 239); a **COSIP** (art. 149-A). *(Resumo LC 214 Tít. I, p. 26)*
 - §3º: **desconto incondicional** é a parcela redutora do preço que consta do documento fiscal e não depende de evento posterior, inclusive em programa de fidelidade concedido de forma não onerosa pelo fornecedor. §4º: <mark class="prova" style="background:rgba(0,170,170,0.28)">a base é o **valor de mercado** quando faltar o valor da operação, for sem valor determinado, não representado em dinheiro, ou entre partes relacionadas</mark> (art. 5º, IV). *(Resumo LC 214 Tít. I, p. 26–27)*
-- §5º: valor em moeda estrangeira: taxa de câmbio apurada pelo Banco Central. §6º: **derivativos** fora das condições de mercado que ocultem o valor da operação: o ganho no derivativo <mark>compõe a base</mark>. §7º: devolução ou cancelamento: mesma base da operação original. §8º: transporte internacional de passageiros com ida e volta vendidas em conjunto: base = <mark>metade</mark> do valor cobrado. §9º: energia elétrica em aquisição multilateral: valor da liquidação financeira apurada pela CCEE, observada a participação proporcional dos estabelecimentos. *(Resumo LC 214 Tít. I, p. 27)*
+- §5º: valor em moeda estrangeira: taxa de câmbio apurada pelo Banco Central. §6º: **derivativos** fora das condições de mercado que ocultem o valor da operação: o ganho no derivativo <mark>compõe a base</mark>. §7º: devolução ou cancelamento: mesma base da operação original. §8º: transporte internacional de passageiros com ida e volta vendidas em conjunto: base = <mark>metade</mark> do valor cobrado (a partir de 1º/1/2027, salvo a **reciprocidade** do art. 80, § 1º, III: LC 242/2026). §9º: energia elétrica em aquisição multilateral: valor da liquidação financeira apurada pela CCEE, observada a participação proporcional dos estabelecimentos. *(Resumo LC 214 Tít. I, p. 27)*
 - **Art. 13 — o valor da operação é arbitrado** quando: (I) não exibidos à fiscalização os elementos que comprovem o valor (inclusive por perda, extravio, desaparecimento ou sinistro), nos casos de (a) operação sem documento fiscal ou com documentação inidônea ou (b) valor declarado notoriamente inferior ao de mercado; (II) em qualquer outra hipótese em que as declarações, informações ou documentos forem omissos, conflitantes ou não merecerem fé. *(Resumo LC 214 Tít. I, p. 27)*
 
 > [!quote]- Texto literal: LC 214/2025, arts. 12 e 13 (Planalto, baixado em 05/12/2026; redação vigente, com a LC 227/2026)
@@ -1712,7 +1715,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 >
 > § 7º A base de cálculo relativa à devolução ou ao cancelamento será a mesma utilizada na operação original.
 >
-> § 8º No transporte internacional de passageiros, caso os trechos de ida e volta sejam vendidos em conjunto, a base de cálculo será a metade do valor cobrado.
+> § 8º No transporte internacional de passageiros, caso os trechos de ida e volta sejam vendidos em conjunto, a base de cálculo será a metade do valor cobrado, ressalvada a hipótese de reciprocidade de que trata o inciso III do § 1º do art. 80. (Redação dada pela LC nº 242, de 2026, a partir de 1º/1/2027)
 >
 > § 9º Nas aquisições de energia elétrica realizadas de forma multilateral, a base de cálculo é o valor da liquidação financeira apurada pela Câmara de Comercialização de Energia Elétrica, observada a participação proporcional dos estabelecimentos do agente ou de seus representados.
 >
@@ -3392,6 +3395,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 
 - **Art. 79:** <mark class="prova" style="background:rgba(0,170,170,0.28)">são **imunes** as exportações de bens e serviços</mark>, assegurados ao exportador a apropriação e utilização dos **créditos** das suas aquisições, observadas as vedações dos arts. 49 e 51. <mark class="prova" style="background:rgba(0,170,170,0.28)">**Art. 80 (IMPORTANTE):** é exportação de serviço ou bem imaterial</mark> o fornecimento **para residente ou domiciliado no exterior e consumo no exterior**. *(Resumo LC 214 Tít. I, p. 78)*
 - **§1º — também é exportação:** (I) o serviço para residente no exterior relacionado a **imóvel no exterior** ou a **bem móvel que ingresse no País para o serviço e retorne** ao exterior; (II) os bens e serviços **vinculados direta e exclusivamente** à exportação de bens materiais (comissão de agente, seguro de cargas, despacho aduaneiro, armazenagem, transporte de cargas, manuseio de cargas e de contêineres, unitização, consolidação documental, agenciamento, remessas expressas, pesagem e medição, refrigeração, arrendamento ou locação de contêineres, instalação e montagem e treinamento para uso de mercadorias exportadas). §1º-A: há **consumo no exterior** se o local da operação não for no País ou, nos demais casos, se adquirente e destinatário forem residentes no exterior. *(Resumo LC 214 Tít. I, p. 78–79)*
+- ⚠️ **§1º, III (LC 242/2026, a partir de 1º/1/2027):** também é exportação o **transporte internacional de passageiros**, <mark style="background:#fff88f">em sua totalidade</mark>, desde que haja **reciprocidade** do país de destino final. Sem ela, vale a base de metade na ida e volta (art. 12, §8º).
 - §4º: quem não promover a exportação dos bens do §1º, II, **recolhe** IBS e CBS com juros e multa de mora desde a operação, como responsável. §5º: fornecimento **simultâneo** no País e no exterior: só a parcela executada ou consumida no exterior é exportação. *(Resumo LC 214 Tít. I, p. 79)*
 - **Exportação de bens materiais sem saída do território (art. 81):** a imunidade alcança os bens (I) totalmente incorporados a bem **temporariamente no País** de propriedade do comprador estrangeiro; (II) entregues a órgão público em **licitação internacional**; (III) entregues ao **Ministério da Defesa** para produto de defesa nacional, por acordo internacional; (IV) entregues a empresa autorizada a operar **loja franca**; (V) **aeronave** industrializada no País vendida a empresa no exterior e entregue a fornecedor de transporte aéreo regular no País; (VI) entregues para incorporação a **embarcação ou plataforma** em construção ou conversão contratada por empresa no exterior, para petróleo e gás; (VII) destinados **exclusivamente** a exploração e produção de petróleo e gás, vendidos a empresa no exterior. *(Resumo LC 214 Tít. I, p. 80)*
 - **Art. 81-A:** a exportação é comprovada por registro do órgão competente ou pela documentação aduaneira. §1º: passados <mark>180 dias</mark> da emissão do DF-e **sem comprovação**, considera-se ocorrida **operação onerosa** e <mark style="background:rgba(255,0,0,0.25)">exigem-se do exportador o tributo e os acréscimos</mark>, inclusive das operações do art. 80, §1º, II. §2º: o regulamento pode ampliar o prazo. *(Resumo LC 214 Tít. I, p. 80–81)*
@@ -3466,6 +3470,8 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 > o) instalação e montagem de mercadorias exportadas; e
 >
 > p) treinamento para uso de mercadorias exportadas.
+>
+> III – o transporte internacional de passageiros, em sua totalidade, desde que observada a reciprocidade pelo país de destino final. (LC nº 242, de 2026, a partir de 1º/1/2027)
 >
 > § 1º-A. Considera-se consumo no exterior de serviço ou de bem imaterial, inclusive direitos, o fornecimento:
 >
@@ -3667,7 +3673,8 @@ LC nº 214/2025, art. 335.
 - ⚠️ **Embalagem primária** (§ 2º): só os <mark>fumígenos e as bebidas alcoólicas</mark> (incisos III e IV) exigem estar em embalagem primária, a que tem contato direto com o produto e vai ao consumidor final. O esquema do próprio PDF (p. 44) põe a embalagem nas bebidas **açucaradas**: é erro, vale a lei.
 - **Monofasia** (art. 410): incide <mark>uma única vez</mark>, sem crédito de operações anteriores nem para posteriores (mandamento da CF, art. 153, § 6º, II, segundo o PDF, p. 6).
 - **Administração** (art. 411): <mark>RFB</mark> administra e fiscaliza; o contencioso segue o **Decreto 70.235/1972** (parágrafo único) (PDF 7, p. 5–6).
-- No Anexo XVII, os veículos, aeronaves e embarcações com características específicas para uso operacional das **Forças Armadas** ou da **Segurança Pública** ficam fora do IS, segundo o PDF (p. 20); o Anexo não foi conferido.
+- No Anexo XVII, os veículos, aeronaves e embarcações com características específicas para uso operacional das **Forças Armadas** ou da **Segurança Pública** ficam fora do IS, segundo o PDF (p. 20); a Lei 15.588/2026, art. 21, II, confirma a não incidência e acrescenta os **caminhões** (inciso I).
+- ⚠️ **Começo da cobrança e alíquotas:** a partir de <mark style="background:#fff88f">2/2/2027</mark>. Ver [[P2 - Reforma Tributária#Imposto Seletivo em 2027: alíquotas de transição (Lei 15.588/2026, arts. 17 a 34)]].
 
 > [!quote]- Texto literal: LC 214/2025, arts. 409 a 411 (Planalto, baixado em 05/12/2026)
 > Art. 409. Fica instituído o Imposto Seletivo, de que trata o inciso VIII do art. 153 da Constituição Federal, incidente sobre a produção, extração, comercialização ou importação de bens e serviços prejudiciais à saúde ou ao meio ambiente.
@@ -3879,7 +3886,7 @@ LC nº 214/2025, arts. 412 e 415; EC nº 132/2023.
 ## Imposto Seletivo: alíquotas de veículos, aeronaves e embarcações (arts. 419 a 421)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-- **Veículos** (art. 419): alíquotas em **lei ordinária**, graduadas por 10 critérios: potência; eficiência energética; desempenho estrutural e tecnologias assistivas; reciclabilidade de materiais; pegada de carbono; densidade tecnológica; emissão de CO₂ do **poço à roda**; reciclabilidade veicular; **etapas fabris no País**; categoria do veículo (PDF 7, p. 19).
+- **Veículos** (art. 419): alíquotas em **lei ordinária**, graduadas por 10 critérios: potência; eficiência energética; desempenho estrutural e tecnologias assistivas; reciclabilidade de materiais; pegada de carbono; densidade tecnológica; emissão de CO₂ do **poço à roda**; reciclabilidade veicular; **etapas fabris no País**; categoria do veículo (PDF 7, p. 19). ⚠️ Em 2027, a Lei 15.588/2026 ajusta a alíquota por **5 critérios**: energia e propulsão, eficiência, potência, desempenho estrutural e reciclabilidade. Ver [[P2 - Reforma Tributária#Imposto Seletivo em 2027: alíquotas de transição (Lei 15.588/2026, arts. 17 a 34)]].
 - **Alíquota zero** (art. 420): veículo destinado a adquirente com o benefício do regime diferenciado do **art. 149** reconhecido pela RFB (pessoas com deficiência, TEA ou taxistas, segundo o PDF, p. 20); para a pessoa do art. 149, II, só veículo de até <mark>R$ 200.000</mark>, com os tributos que incidiriam sem a redução (§ 1º).
 - **Aeronaves e embarcações** (art. 421): lei ordinária, **podem** ser graduadas por sustentabilidade ambiental; a lei ordinária **pode** prever alíquota zero para as de **zero emissão** de CO₂ ou alta eficiência (PDF 7, p. 20–21).
 
@@ -3927,7 +3934,8 @@ LC nº 214/2025, arts. 412 e 415; EC nº 132/2023.
 - [ ] status [dom:: 0] [peso:: 2]
 
 - ⚠️ **Ad valorem + específica** (art. 422, § 1º): <mark>obrigatória</mark> para **fumígenos da posição 24.02** (cigarros, charutos) e **bebidas alcoólicas** (específica = teor alcoólico × volume); para os **demais fumígenos** é <mark>faculdade</mark> da lei ordinária (§ 3º; ex.: refil de cigarro eletrônico, 24.04, e tabaco de narguilé, 24.03, segundo o PDF, p. 22–23).
-- **Minerais extraídos** (§ 2º): teto de <mark>0,25%</mark> (a CF permite até 1%) (PDF 7, p. 22).
+- **Minerais extraídos** (§ 2º): teto de <mark>0,25%</mark> (a CF permite até 1%) (PDF 7, p. 22). ⚠️ Alíquota **zero até 31/12/2027** (Lei 15.588/2026, art. 22, III).
+- ⚠️ **Transição da alíquota dupla:** até **31/12/2027**, a parte **específica** de bebidas alcoólicas e fumígenos fica em **zero**, salvo cigarros e cigarrilhas (Lei 15.588/2026, art. 22, II). A regra do § 1º continua sendo a permanente. Ver [[P2 - Reforma Tributária#Imposto Seletivo em 2027: alíquotas de transição (Lei 15.588/2026, arts. 17 a 34)]].
 - **Bebidas alcoólicas:** *ad valorem* por categoria e **progressiva pelo teor alcoólico** (§ 4º); tratamento diferenciado para **pequenos produtores**, por volume de produção ou categoria (§§ 7º e 8º).
 - **Escalonamento** (§§ 5º e 6º): para **fumígenos, bebidas alcoólicas e bebidas açucaradas** (incisos III a V do art. 409, § 1º; as açucaradas pela LC 227), incorpora-se de **2029 a 2033** o diferencial entre o ICMS desses produtos e a alíquota modal; nas alcoólicas pode ser por estimativa do conjunto ou por categoria; e <mark>não garante a manutenção da carga</mark> dos setores (PDF 7, p. 21–24).
 - **Gás natural** (art. 423): alíquota **zero** se destinado a insumo industrial e combustível de transporte, com **declaração** do adquirente ou importador; desvio → recolhe com multa e juros, como **responsável** (adquirente) ou **contribuinte** (importador) (PDF 7, p. 24).
@@ -3980,6 +3988,100 @@ LC nº 214/2025, arts. 412 e 415; EC nº 132/2023.
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]] — os incisos VI (lei ordinária, específica ou *ad valorem*) e VII (1% na extração).
+
+## Imposto Seletivo em 2027: alíquotas de transição (Lei 15.588/2026, arts. 17 a 34)
+- [ ] status [dom:: 0] [peso:: 2]
+
+**A ideia em uma frase:** a LC 214 diz **o que** o Imposto Seletivo alcança; a Lei 15.588/2026 diz **quanto** se paga na largada, com efeitos a partir de <mark style="background:#fff88f">2/2/2027</mark> (art. 40, III).
+
+**1. Alíquotas (Anexos IV e V; art. 23)**
+
+| Produto | Alíquota final |
+| --- | --- |
+| **Cigarros** e cigarrilhas | <mark style="background:#fff88f">66,7% + R$ 3,50</mark> por vintena |
+| Demais fumígenos | 37,5% |
+| **Bebidas açucaradas** | <mark style="background:#fff88f">2,6%</mark> |
+| Cerveja de malte | 4,2% |
+| Vinhos em geral (22.04) e fermentadas até 14% (22.06) | 8% |
+| Vermutes | 12% |
+| Vinhos do porto, da madeira e de xerez | 16% |
+| **Cachaça** e aguardentes da cana (menos as do melaço) | 20% |
+| Demais destilados | 24% |
+| **Automóveis** (87.03) | (6,3% + ajustes) × 1,21 |
+| Comerciais leves do Anexo I (87.04) | (3,9% + ajustes) × 1,21 |
+| **Aeronaves** (88.02) | 6,8% |
+| Barcos a motor / demais embarcações de recreio a motor | 12% / 7,8% |
+| **Concursos de prognósticos** | <mark style="background:#fff88f">0,5%</mark> |
+| **Minerais extraídos** | <mark style="background:#fff88f">zero até 31/12/2027</mark> (art. 22, III) |
+
+**2. Como a alíquota é formada (art. 19):** alíquota inicial × **fator de conversão**. No veículo, a inicial é a alíquota-base mais ou menos os **ajustes** de 5 critérios: energia e propulsão, eficiência energética, potência, desempenho estrutural e reciclabilidade. A lógica basta: **elétrico desce, diesel e gasolina sobem**, e mais potência sobe.
+
+**3. Alíquota zero (art. 20)**
+
+- veículo de **pessoa com deficiência, com TEA ou taxista** com o benefício do art. 149 da LC 214 reconhecido pela RFB;
+- veículo com registro de **versão sustentável** (Lei 14.902/2024) que cumpra os critérios;
+- **embarcação e aeronave** elétricas ou sem emissão direta de CO₂.
+
+**4. Não incidência (art. 21)**
+
+- **Caminhões:** peso bruto total <mark style="background:#fff88f">igual ou superior a 3.500 kg</mark>. ⚠️ **Picape não é caminhão**, seja qual for o peso.
+- Veículos, aeronaves e embarcações de **uso operacional das Forças Armadas ou da segurança pública**.
+
+**5. Regras só até 31/12/2027 (art. 22)**
+
+- As alíquotas **específicas** de bebidas alcoólicas e fumígenos ficam em **zero**, ⚠️ **salvo** as de cigarros e cigarrilhas.
+- **Fumígeno com preço tabelado no varejo:** o valor de referência é **15%** do preço de venda a varejo.
+- **Pequeno produtor de bebida alcoólica** (até 250 mil litros de **álcool** no ano anterior): redução de **40%** (até 50 mil), **20%** (até 125 mil) ou **10%** (até 250 mil).
+
+**6. O que vem depois**
+
+- O Executivo envia **até 31/5/2027** o projeto com as alíquotas de **2028** (art. 31). Enquanto essa lei não produzir efeitos, o regime atual continua (art. 40, parágrafo único).
+- A arrecadação estimada do IS entra na conta da alíquota de referência da **CBS** de 2027, **para reduzi-la** (art. 32).
+
+> [!tip]- Lupa: quem faz o quê no Imposto Seletivo
+> **A ideia em uma frase:** são três degraus, e a banca troca um pelo outro.
+>
+> 1. **Constituição:** dá a competência e o teto de 1% na extração.
+> 2. **Lei complementar (LC 214):** define os bens, o fato gerador, a base e o teto de 0,25% dos minerais.
+> 3. **Lei ordinária (Lei 15.588):** fixa as **alíquotas**.
+>
+> **O erro clássico:** dizer que as alíquotas vêm de lei complementar, que o IS alcança caminhão ou que os minerais já pagam 0,25% em 2027 (0,25% é o **teto**; a alíquota está em zero).
+
+> [!quote]- Texto literal: Lei 15.588/2026, arts. 19 (caput), 20 a 23, 31, 32 e 40 (Planalto, lido em 22/12/2026; trechos)
+> Art. 19. As alíquotas do IS aplicáveis aos veículos, às aeronaves, às embarcações, aos produtos fumígenos, às bebidas alcoólicas e às bebidas açucaradas relacionados no Anexo XVII à Lei Complementar nº 214, de 16 de janeiro de 2025, serão apuradas mediante a multiplicação das respectivas alíquotas iniciais, definidas nos termos do disposto no § 1º, pelos fatores de conversão constantes dos Anexos IV e V a esta Lei.
+>
+> Art. 20. As alíquotas do IS ficam reduzidas a zero nas seguintes hipóteses: […] III - embarcações sustentáveis cujo meio de propulsão seja exclusivamente motor elétrico ou outro meio que não resulte em emissão direta de CO2; e
+>
+> IV - aeronaves sustentáveis cujo principal meio de propulsão seja motor elétrico ou outra tecnologia que não resulte em emissão direta de CO2.
+>
+> Art. 21. O IS não incide sobre:
+>
+> I - caminhões; e
+>
+> II - veículos, aeronaves e embarcações com características técnicas específicas destinadas ao uso operacional das Forças Armadas ou dos órgãos de segurança pública.
+>
+> Art. 22. Em caráter excepcional e transitório, até 31 de dezembro de 2027, aplicam-se as seguintes disposições: […]
+>
+> II - as alíquotas específicas aplicáveis às bebidas alcoólicas e aos produtos fumígenos ficam reduzidas a zero, ressalvados os cigarros e as cigarrilhas referidos no art. 19, § 1º, inciso II;
+>
+> III - as alíquotas do IS ficam reduzidas: a) a zero: […] 3. para os bens minerais extraídos; […]
+>
+> Art. 23. A alíquota do IS aplicável aos concursos de prognósticos de que trata o art. 244 da Lei Complementar nº 214, de 16 de janeiro de 2025, corresponde a 0,5% (cinco décimos por cento).
+>
+> Art. 31. O Poder Executivo federal encaminhará ao Congresso Nacional, até 31 de maio de 2027, projeto de lei que estabelecerá as alíquotas do IS aplicáveis a partir de 1º de janeiro de 2028.
+>
+> Art. 32. Em observância ao disposto no art. 130, caput, do Ato das Disposições Constitucionais Transitórias e no art. 350 da Lei Complementar nº 214, de 16 de janeiro de 2025, a estimativa de arrecadação do IS será considerada no cálculo da alíquota de referência da CBS para o ano-calendário de 2027, de forma a reduzi-la.
+>
+> Art. 40. Esta lei entra em vigor na data de sua publicação e produzirá efeitos: […] III - a partir de 2 de fevereiro de 2027, quanto ao disposto no Capítulo IV; […]
+>
+> Parágrafo único. O disposto no Capítulo IV permanecerá em vigor até o início da produção de efeitos da lei prevista no art. 31.
+
+> [!info]- Ponte
+> - [[P2 - Reforma Tributária#Imposto Seletivo (art. 153, VIII e § 6º)]] — a regra da lei ordinária para as alíquotas (inciso VI).
+> - [[P2 - Reforma Tributária#Imposto Seletivo: alíquotas de veículos, aeronaves e embarcações (arts. 419 a 421)]] — os critérios da LC 214 que esta lei usa.
+> - [[P2 - Reforma Tributária#Imposto Seletivo: alíquotas de fumígenos, bebidas, minerais e gás natural (arts. 422 e 423)]] — a regra permanente da alíquota dupla e o teto dos minerais.
+
+*(Fora do PDF. Fonte: [Lei 15.588/2026, Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm), DOU de 16/12/2026, retificada em 17/12/2026.)*
 
 ## Imposto Seletivo: contribuintes e responsáveis (arts. 424 e 425)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4104,6 +4206,8 @@ Exceção: comercialização permitida entre estabelecimentos que exerçam ativi
 - [ ] status [dom:: 0] [peso:: 2]
 
 - Apuração <mark>mensal</mark>; prazo de conclusão e vencimento no **regulamento** (art. 430); **consolida todos os estabelecimentos** (art. 431); pagamento pelo recolhimento do sujeito passivo (art. 432), **centralizado em um único estabelecimento**, podendo ocorrer no **split payment** (arts. 31 a 35) (art. 433) (PDF 7, p. 37).
+- ⚠️ **Apuração assistida (Lei 15.588/2026, art. 28; fora do PDF):** a RFB **pode** apresentar o saldo pronto. Se o contribuinte confirma ou ajusta, há <mark style="background:#fff88f">confissão de dívida</mark> e o crédito fica constituído (§ 3º); se **silencia** no prazo, presume-se correto o saldo e o crédito também fica constituído (§ 4º). Não impede o lançamento de ofício de diferenças (§ 7º).
+- **Extinção do débito (art. 30):** pagamento pelo contribuinte, *split payment*, pagamento pelo responsável, abatimento por devolução ou **compensação** (Lei 9.430, arts. 73 e 74).
 
 > [!quote]- Texto literal: LC 214/2025, arts. 430 a 433 (Planalto, baixado em 05/12/2026)
 > Art. 430. O período de apuração do Imposto Seletivo será mensal e o regulamento estabelecerá:
@@ -4128,6 +4232,7 @@ Exceção: comercialização permitida entre estabelecimentos que exerçam ativi
 - **Base *ad valorem*** (§ 2º): <mark>valor aduaneiro + II</mark>. ⚠️ **Fumígenos** (§ 2º-A, LC 227): o **maior** entre o valor de referência (varejo) e o valor aduaneiro + II (PDF 7, p. 38–39).
 - ⚠️ **Pagamento** (§ 3º): <mark>no registro da DI</mark>, antes da liberação (PDF 7, p. 39).
 - **Suspensão** nos regimes dos Capítulos I e II do Título II do Livro I (regimes aduaneiros especiais e ZPE) (§ 4º); na **loja franca** alcança também as compras internas (§ 5º); na **admissão temporária para utilização econômica** é **parcial**, pelo art. 89 (§ 6º).
+- ⚠️ **Alíquota na importação (Lei 15.588/2026, art. 24; a partir de 2/2/2027):** quando a base é valor aduaneiro + II, a alíquota *ad valorem* é multiplicada por um **fator de ajuste**: <mark style="background:#fff88f">1,17</mark> para veículos, embarcações e aeronaves e <mark style="background:#fff88f">1,45</mark> para bebidas alcoólicas e açucaradas; nos demais casos, 1,00. O diferimento do art. 76, § 3º, alcança o IS (art. 25). Na **loja franca**, a suspensão vira **alíquota zero** com a venda do bem (art. 26).
 - **Isenção do IS** (art. 435): **bagagem** no **regime de tributação especial** e **remessa** no **regime de tributação simplificada**. Afasta só o IS; o II do regime continua (PDF 7, p. 39–40).
 
 > [!quote]- Texto literal: LC 214/2025, arts. 434 e 435 (§ 2º-A incluído pela LC 227/2026) (Planalto, baixado em 05/12/2026)
@@ -4636,6 +4741,7 @@ Exceção: comercialização permitida entre estabelecimentos que exerçam ativi
 - § 4º: o <mark style="background:#fff88f">produtor rural</mark> PF ou PJ com receita anual <mark style="background:#fff88f">inferior a R$ 3.600.000,00</mark> (atualizada pelo IPCA) e o produtor integrado (Lei 13.288/2016, art. 2º, II) podem <mark style="background:#fff88f">optar</mark> por ser contribuintes de IBS e CBS.
 - § 5º: autorizado crédito ao adquirente de bens e serviços de produtor rural que não opte: (I) o Executivo da União e o Comitê Gestor podem revisar anualmente, conforme critérios da LC, o valor do <mark style="background:#fff88f">crédito presumido</mark>, sem aplicar o art. 150, I (legalidade); (II) o crédito presumido permite apropriar créditos não aproveitados por não contribuinte.
 - § 6º: autorizado crédito ao adquirente de (I) serviços de <mark style="background:#fff88f">transportador autônomo de carga</mark> PF não contribuinte; (II) resíduos e materiais destinados à <mark style="background:#fff88f">reciclagem, reutilização ou logística reversa</mark>, de PF, cooperativa ou outra forma de organização popular.
+  - ⚠️ **Reciclagem na LC 214 (arts. 170 e 170-A, LC 242/2026, a partir de 1º/1/2027):** quem compra resíduos sólidos de **coletor incentivado** (catador PF, associação ou cooperativa) tem crédito presumido de **9,5%** na CBS desde 2027 e, no IBS, de **1,7%** (2029), **3,4%** (2030), **5,1%** (2031), **6,8%** (2032) e **17%** a partir de 2033; só serve para **deduzir** o tributo devido. A venda pelo coletor a contribuinte do regime regular tem IBS e CBS **diferidos**.
 - § 7º: LC pode prever crédito na aquisição de <mark style="background:#fff88f">bens móveis usados</mark> de PF não contribuinte para revenda, desde que tributada e com crédito vinculado ao bem, <mark style="background:#fff88f">vedado o ressarcimento</mark>.
 - § 8º: os benefícios seguem o art. 149-B, III (valem para IBS e CBS), exceto o § 3º, III (Prouni, só CBS).
 - § 9º: o Imposto Seletivo <mark style="background:#fff88f">não incide</mark> sobre bens e serviços com alíquota reduzida pelo § 1º.
@@ -4912,7 +5018,7 @@ São desvinculados de órgão, fundo ou despesa, <mark style="background:#fff88f
 | Quando | O que acontece |
 | --- | --- |
 | <mark style="background:#fff88f">2026</mark> | IBS à alíquota estadual de <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">0,1%</mark></mark> e CBS de <mark style="background:#fff88f">0,9%</mark> (art. 125) |
-| <mark style="background:#fff88f">2027</mark> | Cobram-se <mark style="background:#fff88f">CBS</mark> e <mark style="background:#fff88f">Imposto Seletivo</mark>; extintos <mark style="background:#fff88f">PIS, COFINS e PIS/COFINS-Importação</mark> (desde que instituída a CBS); <mark style="background:#fff88f">IPI</mark> com alíquotas reduzidas a zero, exceto produtos com industrialização incentivada na ZFM, e sem incidir cumulativamente com o Imposto Seletivo (art. 126) |
+| <mark style="background:#fff88f">2027</mark> | Cobram-se <mark style="background:#fff88f">CBS</mark> e <mark style="background:#fff88f">Imposto Seletivo</mark>; extintos <mark style="background:#fff88f">PIS, COFINS e PIS/COFINS-Importação</mark> (desde que instituída a CBS); <mark style="background:#fff88f">IPI</mark> com alíquotas reduzidas a zero, exceto produtos com industrialização incentivada na ZFM, e sem incidir cumulativamente com o Imposto Seletivo (art. 126). ⚠️ As alíquotas do Seletivo produzem efeitos a partir de **2/2/2027** (Lei 15.588/2026, art. 40, III) |
 | <mark style="background:#fff88f">2027 e 2028</mark> | IBS: <mark style="background:#fff88f">0,05%</mark> estadual + <mark style="background:#fff88f">0,05%</mark> municipal; CBS reduzida em <mark style="background:#fff88f">0,1 ponto percentual</mark> (art. 127) |
 | <mark style="background:#fff88f">2029 a 2032</mark> | Alíquotas de <mark style="background:#fff88f">ICMS e ISS</mark> fixadas em <mark style="background:#fff88f">9/10</mark> (2029), <mark style="background:#fff88f">8/10</mark> (2030), <mark style="background:#fff88f">7/10</mark> (2031) e <mark style="background:#fff88f">6/10</mark> (2032) das fixadas nas respectivas legislações (art. 128) |
 | <mark style="background:#fff88f">2033</mark> | <mark style="background:#fff88f">Extintos ICMS e ISS</mark> (art. 129) |

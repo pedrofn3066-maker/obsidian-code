@@ -61,6 +61,29 @@ Manutenção, não construção. Só questões. É também critério de desempat
 ## Interpretação e compreensão de texto
 - [ ] status [dom:: 1] [peso:: 2] [prova:: 2]
 
+**A ideia em uma frase:** interpretar é achar <mark style="background:#fff88f">o que o texto diz e o que as pistas dele permitem concluir</mark>, sem trazer a sua opinião nem conhecimento de fora.
+
+> [!tip]- Bizu do Guruja: como ler para interpretar
+> A interpretação começa antes das alternativas: leitura atenta, com calma, para captar o sentido global. Identifique **o tema central**, **a ideia principal** (o que o autor quer defender ou comunicar) e **o posicionamento do autor** (crítico, informativo, opinativo). Fique atento às **palavras-chave**: conectivos (mas, porém, portanto, além disso), advérbios e expressões de intensidade ou negação podem mudar a interpretação. **Não leia "com base no que você acha":** a interpretação se baseia no texto, não em opinião pessoal ou conhecimento externo.
+> **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: compreensão global e estrutura argumentativa
+> - **Compreensão global:** captar a ideia central (tema ou tese) e ver como as partes se conectam para formar uma argumentação coesa. Identifique o objetivo já na introdução; cada parágrafo acrescenta informação, exemplo ou desenvolvimento da ideia principal.
+> - **Estrutura argumentativa** (textos dissertativos): tese (opinião defendida), argumentos que a sustentam e conclusão que amarra. Divida o texto em introdução, desenvolvimento e conclusão: a introdução costuma apresentar a tese, o desenvolvimento traz os argumentos e a conclusão resume ou reforça o ponto de vista.
+> **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: inferências e subentendidos
+> Inferir é deduzir o que não está explícito, atento às pistas linguísticas (conectivos, mudanças de tom ou foco, palavras específicas).
+> - Atenção às relações de **causa e efeito** e às conjunções e advérbios que mudam a direção ("no entanto", "porém", "portanto").
+> - **Bizu 3C:** **C**ontexto (leia as frases antes e depois), **C**onhecimento prévio (relacione com o que já sabe), **C**oerência (a conclusão precisa fazer sentido no texto).
+> - Dicas: analise o vocabulário (emoções ou intenções implícitas), considere o contexto e identifique a intenção do autor.
+> - **Tipos:** literal (extraída diretamente do texto), contextual (significados ou sentimentos pelo contexto geral) e emocional (sentimentos não declarados, deduzidos das ações dos personagens).
+> **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!tip]- Bizu do Guruja: vocabulário em contexto
+> O significado de palavras e expressões nem sempre é o literal ou o de dicionário. Diante de palavra desconhecida, deduza pelo contexto, observando as palavras ao redor e as ideias em discussão.
+> **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
+
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q4 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** conceito — Estrutura do parágrafo (inadequada); a certa é "(D) As expressões citadas no parágrafo estão organizadas em confrontação, documentando a tese exposta."
@@ -116,27 +139,6 @@ Manutenção, não construção. Só questões. É também critério de desempat
 > **Como cobrou:** conceito — Vantagem da lingerie no anúncio; a certa é "(B) a possibilidade do contato físico antes da compra."
 > **Lastro:** PDF p. 4 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q10]]
 
-> [!tip]- Bizu do Guruja: como ler para interpretar
-> A interpretação começa antes das alternativas: leitura atenta, com calma, para captar o sentido global. Identifique **o tema central**, **a ideia principal** (o que o autor quer defender ou comunicar) e **o posicionamento do autor** (crítico, informativo, opinativo). Fique atento às **palavras-chave**: conectivos (mas, porém, portanto, além disso), advérbios e expressões de intensidade ou negação podem mudar a interpretação. **Não leia "com base no que você acha":** a interpretação se baseia no texto, não em opinião pessoal ou conhecimento externo.
-> **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
-
-> [!tip]- Bizu do Guruja: compreensão global e estrutura argumentativa
-> - **Compreensão global:** captar a ideia central (tema ou tese) e ver como as partes se conectam para formar uma argumentação coesa. Identifique o objetivo já na introdução; cada parágrafo acrescenta informação, exemplo ou desenvolvimento da ideia principal.
-> - **Estrutura argumentativa** (textos dissertativos): tese (opinião defendida), argumentos que a sustentam e conclusão que amarra. Divida o texto em introdução, desenvolvimento e conclusão: a introdução costuma apresentar a tese, o desenvolvimento traz os argumentos e a conclusão resume ou reforça o ponto de vista.
-> **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
-
-> [!tip]- Bizu do Guruja: inferências e subentendidos
-> Inferir é deduzir o que não está explícito, atento às pistas linguísticas (conectivos, mudanças de tom ou foco, palavras específicas).
-> - Atenção às relações de **causa e efeito** e às conjunções e advérbios que mudam a direção ("no entanto", "porém", "portanto").
-> - **Bizu 3C:** **C**ontexto (leia as frases antes e depois), **C**onhecimento prévio (relacione com o que já sabe), **C**oerência (a conclusão precisa fazer sentido no texto).
-> - Dicas: analise o vocabulário (emoções ou intenções implícitas), considere o contexto e identifique a intenção do autor.
-> - **Tipos:** literal (extraída diretamente do texto), contextual (significados ou sentimentos pelo contexto geral) e emocional (sentimentos não declarados, deduzidos das ações dos personagens).
-> **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
-
-> [!tip]- Bizu do Guruja: vocabulário em contexto
-> O significado de palavras e expressões nem sempre é o literal ou o de dicionário. Diante de palavra desconhecida, deduza pelo contexto, observando as palavras ao redor e as ideias em discussão.
-> **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
-
 ### Linguagem verbal/não verbal, literária/não literária e Intertextualidade
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
@@ -173,20 +175,12 @@ Manutenção, não construção. Só questões. É também critério de desempat
 ### Compreensão × Interpretação, pressupostos, subentendidos e os 5 erros de julgamento
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
+**A ideia em uma frase:** compreender é achar o que está escrito; interpretar é <mark style="background:#fff88f">deduzir só o que as pistas do texto sustentam</mark>. Foi além das pistas, é extrapolação.
+
 - **Compreensão (recorrência) × Interpretação (inferência):** **compreender** é localizar informação **explícita** no texto (geralmente em paráfrase); **interpretar** é **depreender/deduzir** informação implícita apoiada em pistas reais do texto (*"depreende-se do texto"*). <mark class="prova" style="background:rgba(0,170,170,0.28)">Deduzir além das pistas é **extrapolar**</mark> (PDF 15, p. 62).
 - **Pressuposto × Subentendido (PDF 15, p. 62–64):**
   - **Pressuposto:** implícito **marcado linguisticamente** nas palavras (decorrência lógica necessária) — ex.: *parou* de fumar (antes fumava), *ainda* não lançaram (expectativa de que já deveria), *primeira* esposa (casou mais de uma vez), *continuou* (havia começado), *nova* democracia (havia uma velha), *se tornarão* (hoje não são), *supõe* (crença não necessariamente verdadeira);
   - **Subentendido:** insinuação **extralinguística** nas entrelinhas, não marcada literalmente (ex.: *"Você tem relógio?"* → quero saber as horas; leitura literal ignora o subentendido).
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q1 (gab. C · oficial)
-> **Trecho usado:** "Deduzir além das pistas é extrapolar"
-> **Como cobrou:** conceito — Conselho que o texto não traz; a certa é "(C) Devemos investir em nossas relações sociais."
-> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q1]]
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q2 (gab. A · oficial)
-> **Trecho usado:** "Compreensão (recorrência) × Interpretação (inferência): compreender é localizar informação explícita no texto (geralmente em paráfrase); interpretar é depreender/deduzir informação implícita apoiada em pistas reais do…"
-> **Como cobrou:** conceito — Viver abaixo dos seus meios; a certa é "(A) gastar menos do que ganhamos."
-> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q2]]
 
 Quadro: os 5 erros clássicos de julgamento de assertivas (PDF 15, p. 58–61).
 
@@ -207,14 +201,6 @@ Quadro: os 5 erros clássicos de julgamento de assertivas (PDF 15, p. 58–61).
 > 3. Se o enunciado pede inferência, aponte o **gatilho linguístico** (verbo de mudança de estado, advérbio *ainda/já*, restritiva) ou o raciocínio direto da cena (ex.: estrelas × vagalumes no IBGE 2021; bilhetes Shaw × Churchill na SEFAZ-AM 2022 Q1).
 >
 > **O erro clássico:** marcar uma alternativa verdadeira na vida real mas que o autor não disse (extrapolação) ou cair em opinião de senso comum embutida na paráfrase.
-
-> [!info]- Ponte
-> - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q1]]: progressão de parágrafos no texto histórico fiscal.
-> - [[ERRO PORTUGUÊS]]: revisar os erros de interpretação à luz dos 5 erros de julgamento.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Interpretação)
-> - FGV, MP-GO 2022 (Secretário) → recorrência/paráfrase: *"virtual imperfeição"* do alfabeto refere-se à capacidade de adaptar-se a qualquer idioma, embora de forma imperfeita (gab. C, p. 65–66).
-> - FGV, IBGE 2021 (Agente Censitário) → inferência em frase figurada (*vagalumes dizem às estrelas que sua luz se apagará; estrelas nada respondem*): estavam **conscientes da sua superioridade** (gab. D, p. 64–65).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q1 (gab. C · oficial)
 > **Trecho usado:** "Compreensão (recorrência) × Interpretação (inferência)"
@@ -241,27 +227,28 @@ Quadro: os 5 erros clássicos de julgamento de assertivas (PDF 15, p. 58–61).
 > **A armadilha:** Distratoras usam termos absolutos ('impossível', 'inexequível', 'absoluta falta de critério') ou inventam causas não ditas no texto.
 > **Como resolver:** Fique estritamente no lastro textual para compreensão; em elos lógicos (Q14), teste qual frase liga diretamente a premissa à conclusão.
 
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q1 (gab. C · oficial)
+> **Trecho usado:** "Deduzir além das pistas é extrapolar"
+> **Como cobrou:** conceito — Conselho que o texto não traz; a certa é "(C) Devemos investir em nossas relações sociais."
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q1]]
 
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q2 (gab. A · oficial)
+> **Trecho usado:** "Compreensão (recorrência) × Interpretação (inferência): compreender é localizar informação explícita no texto (geralmente em paráfrase); interpretar é depreender/deduzir informação implícita apoiada em pistas reais do…"
+> **Como cobrou:** conceito — Viver abaixo dos seus meios; a certa é "(A) gastar menos do que ganhamos."
+> **Lastro:** PDF p. 3 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q2]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Estratégia, Interpretação)
+> - FGV, MP-GO 2022 (Secretário) → recorrência/paráfrase: *"virtual imperfeição"* do alfabeto refere-se à capacidade de adaptar-se a qualquer idioma, embora de forma imperfeita (gab. C, p. 65–66).
+> - FGV, IBGE 2021 (Agente Censitário) → inferência em frase figurada (*vagalumes dizem às estrelas que sua luz se apagará; estrelas nada respondem*): estavam **conscientes da sua superioridade** (gab. D, p. 64–65).
+
+> [!info]- Ponte
+> - [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q1]]: progressão de parágrafos no texto histórico fiscal.
+> - [[ERRO PORTUGUÊS]]: revisar os erros de interpretação à luz dos 5 erros de julgamento.
 
 ## Coesão, coerência
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 3]
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q5 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Relação lógica entre períodos; a certa é "(A) o primeiro período mostra uma consequência do segundo."
-> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q5]]
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q3 (gab. B · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** troca de termo — Redundância: 'respectivamente nessa ordem'; a certa é "(B) O segmento “respectivamente nessa ordem” é redundante, pois o advérbio “respectivamente” já indica a mesma ordem de termos anteriores."
-> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q3]]
-
-**a)**  Comprei um casaco de veludo em São Paulo cujo preço foi alto.
-
-**Correta**. O pronome "cujo" (e respectivas variações: cujos, cuja, cujas) geralmente expressa uma relação de posse entre os termos antecedente e consequente. A estrutura adequada é a seguinte: **_[possuidor] CUJO [ser possuído]**, com o **pronome concordando sempre com o termo posterior_**.   
-Esse pronome equivale a "do qual" (e respectivas variações: dos quais, da qual, das quais). Isso não significa que podemos simplesmente substituir "cujo" por "do qual", pois são necessárias alterações na construção. Mas isso significa que, para usarmos "cujo", é preciso que a preposição "de" seja necessária para estabelecer a relação entre os termos antecedente e consequente.
-Na frase desta alternativa, o pronome "**cujo**" indica uma relação de posse entre "preço" e "casaco de veludo". Assim:
-→ O preço _do casaco de veludo_ foi alto.
+**A ideia em uma frase:** coesão é <mark style="background:#fff88f">a amarração entre as partes do texto</mark>, feita por pronomes, conectivos e substituições; coerência é o sentido lógico, com ideias que não se contradizem.
 
 **📌 Pronomes Demonstrativos e Coesão Textual**
 
@@ -280,19 +267,20 @@ O aluno revisou todo o conteúdo. Esse comportamento aumenta muito o desempenho.
 **Ex.:**  
 Disciplina, foco e planejamento: isso é fundamental para uma boa preparação.
 
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q8 (gab. B · preliminar)
-> **Trecho usado:** "esse(s), essa(s), isso: retomam algo que já foi mencionado anteriormente (valor anafórico)."
-> **Como cobrou:** conceito — ordenar quatro períodos; III ("Tal desconhecimento") e I ("Sem essa compreensão") retomam algo já dito e por isso não abrem o parágrafo; II introduz o problema e IV fecha com "por isso". A certa é "(B) II, III, I, IV"; abrir por III ou I deixa o anafórico sem antecedente. A nota traz só a regra do anafórico, não a ordem problema, causa, consequência e proposta.
-> **Lastro:** PDF p. 7 · Q8
----
-
 ✅ **aquele(s), aquela(s), aquilo):** normalmente retomam o termo mais distante; já “este/esta” retomam o mais próximo.
 **Ex.:**  
 Pedro e Lucas foram aprovados; este em Direito, aquele em Engenharia.
 **Ex.:**  
 Português e Informática são disciplinas importantes; esta exige prática constante, aquela exige muita interpretação.
 
+**📌 Pronome "cujo": posse entre dois termos**
+
+**a)**  Comprei um casaco de veludo em São Paulo cujo preço foi alto.
+
+**Correta**. O pronome "cujo" (e respectivas variações: cujos, cuja, cujas) geralmente expressa uma relação de posse entre os termos antecedente e consequente. A estrutura adequada é a seguinte: **_[possuidor] CUJO [ser possuído]**, com o **pronome concordando sempre com o termo posterior_**.   
+Esse pronome equivale a "do qual" (e respectivas variações: dos quais, da qual, das quais). Isso não significa que podemos simplesmente substituir "cujo" por "do qual", pois são necessárias alterações na construção. Mas isso significa que, para usarmos "cujo", é preciso que a preposição "de" seja necessária para estabelecer a relação entre os termos antecedente e consequente.
+Na frase desta alternativa, o pronome "**cujo**" indica uma relação de posse entre "preço" e "casaco de veludo". Assim:
+→ O preço _do casaco de veludo_ foi alto.
 
 > [!tip]- Bizu do Guruja: coesão e seus fatores
 > Coesão é a conexão entre as partes do texto: "amarra" palavras, frases e ideias, dando ligação e continuidade. Vem de pronomes, conectivos, conjunções, advérbios, repetições estratégicas e substituições de palavras. **Fatores coesivos:** referência, substituição, elipse, conjunção e coesão lexical. (Ponte: os demonstrativos *este/esse/aquele*, acima, são mecanismos de referência.)
@@ -305,36 +293,6 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 > - **Conjunção** (aditiva, adversativa, causal, temporal): conecta e estabelece relações. Ex.: "Houve um grande tumulto. Depois/Logo após, seguiu-se uma grande paz."
 > - **Coesão lexical** (repetição, sinonímia, hiperonímia, termos genéricos): por **reiteração** (mesmo item ou sinônimo: "O Presidente… O Presidente…", "A menina… A garota…") e por **colocação ou contiguidade** (termos do mesmo campo semântico: acidente, ambulâncias, feridos, hospitais).
 > **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
-
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q9 (gab. B · oficial)
-> **Trecho usado:** "Referência (pessoal, demonstrativa, comparativa): termos que não se interpretam sozinhos e remetem a outros itens do discurso. Exofórica (situacional): o referente está fora do texto.…"
-> **Como cobrou:** conceito — Termo que retoma o anterior; a certa é "(B) “Inflação é uma forma de imposto que pode ser decretada sem legislação.”"
-> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q9]]
-
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q10 (gab. E · oficial)
-> **Trecho usado:** "Coesão lexical (repetição, sinonímia, hiperonímia, termos genéricos)"
-> **Como cobrou:** conceito — Repetição intencional (quiasmo); a certa é "(E) O que a Câmara faz, faz a Câmara."
-> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q10]]
-
-> [!tip]- Lupa de prova: Repetição intencional (quiasmo)
-> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 3 entrada(s) suas no caderno de erros.
-> **A armadilha:** A repetição é recurso expressivo (quiasmo): o sentido depende dela. Em (A), (B), (C) e (D), a repetição pode ser trocada por pronome ou elipse.
-> **Como resolver:** volte ao trecho da nota: "Coesão lexical (repetição, sinonímia, hiperonímia, termos genéricos)".
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q4 (gab. B · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Relação de causa e efeito; a certa é "(B) É praticamente impossível olhar para um pinguim e sentir raiva."
-> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q4]]
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q5 (gab. E · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** troca de termo — Conectivo que substitui o ponto; a certa é "(E) No universo tudo procede por vias indiretas. Não existem linhas retas. / pois."
-> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q5]]
-
-> [!tip]- Lupa de prova: Coesão e conectivos
-> **O padrão:** A FGV dá pares de frases e pede o conectivo que substitui o ponto ou a relação lógica entre as partes (causa, explicação, contraste). (padrão de 1 prova FGV estadual, não confirmado)
-> **A armadilha:** Conectivo de valor parecido mas errado: 'conquanto' (concessão) onde cabe explicação, 'quando' onde cabe contraste (M5).
-> **Como resolver:** Nomeie a relação entre as duas frases antes de olhar as alternativas e só então teste o conectivo.
 
 > [!tip]- Bizu do Guruja: coesão sequencial e formas remissivas
 > - **Coesão sequencial:** procedimentos que estabelecem relações semânticas à medida que o texto progride. Inclui a recorrência de termos ("E o trem corria, corria, corria…"), de estruturas (versos que repetem a mesma construção) e de conteúdos semânticos, as **paráfrases** (mesmo conteúdo em formas estruturais distintas).
@@ -352,6 +310,52 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 > - **Progressão de ideias:** as ideias avançam sem retroceder nem se repetir desnecessariamente; cada parágrafo traz algo novo. Exemplo de boa progressão: apresentação do tema → explicação → exemplificação → conclusão.
 > - Os três assuntos (reescrita, coesão e coerência) costumam aparecer juntos, porque pequenas alterações de palavra, ordem ou conectivo mudam ou preservam o sentido.
 > **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q3 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Redundância: 'respectivamente nessa ordem'; a certa é "(B) O segmento “respectivamente nessa ordem” é redundante, pois o advérbio “respectivamente” já indica a mesma ordem de termos anteriores."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q3]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q5 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Relação lógica entre períodos; a certa é "(A) o primeiro período mostra uma consequência do segundo."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q5]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q10 (gab. E · oficial)
+> **Trecho usado:** "Coesão lexical (repetição, sinonímia, hiperonímia, termos genéricos)"
+> **Como cobrou:** conceito — Repetição intencional (quiasmo); a certa é "(E) O que a Câmara faz, faz a Câmara."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q10]]
+
+> [!tip]- Lupa de prova: Repetição intencional (quiasmo)
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas e tem 3 entrada(s) suas no caderno de erros.
+> **A armadilha:** A repetição é recurso expressivo (quiasmo): o sentido depende dela. Em (A), (B), (C) e (D), a repetição pode ser trocada por pronome ou elipse.
+> **Como resolver:** volte ao trecho da nota: "Coesão lexical (repetição, sinonímia, hiperonímia, termos genéricos)".
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Gerais) · Q9 (gab. B · oficial)
+> **Trecho usado:** "Referência (pessoal, demonstrativa, comparativa): termos que não se interpretam sozinhos e remetem a outros itens do discurso. Exofórica (situacional): o referente está fora do texto.…"
+> **Como cobrou:** conceito — Termo que retoma o anterior; a certa é "(B) “Inflação é uma forma de imposto que pode ser decretada sem legislação.”"
+> **Lastro:** PDF p. 4 · [[FGV 2021 - SEFAZ-ES - AFRE (Gerais)#Q9]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q4 (gab. B · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Relação de causa e efeito; a certa é "(B) É praticamente impossível olhar para um pinguim e sentir raiva."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q4]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q5 (gab. E · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Conectivo que substitui o ponto; a certa é "(E) No universo tudo procede por vias indiretas. Não existem linhas retas. / pois."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q5]]
+
+> [!tip]- Lupa de prova: Coesão e conectivos
+> **O padrão:** A FGV dá pares de frases e pede o conectivo que substitui o ponto ou a relação lógica entre as partes (causa, explicação, contraste). (padrão de 1 prova FGV estadual, não confirmado)
+> **A armadilha:** Conectivo de valor parecido mas errado: 'conquanto' (concessão) onde cabe explicação, 'quando' onde cabe contraste (M5).
+> **Como resolver:** Nomeie a relação entre as duas frases antes de olhar as alternativas e só então teste o conectivo.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q8 (gab. B · preliminar)
+> **Trecho usado:** "esse(s), essa(s), isso: retomam algo que já foi mencionado anteriormente (valor anafórico)."
+> **Como cobrou:** conceito — ordenar quatro períodos; III ("Tal desconhecimento") e I ("Sem essa compreensão") retomam algo já dito e por isso não abrem o parágrafo; II introduz o problema e IV fecha com "por isso". A certa é "(B) II, III, I, IV"; abrir por III ou I deixa o anafórico sem antecedente. A nota traz só a regra do anafórico, não a ordem problema, causa, consequência e proposta.
+> **Lastro:** PDF p. 7 · Q8
+---
 
 ### O Pronome "o" como Demonstrativo Anafórico e Pronomes Substantivos
 - **Pronome demonstrativo neutro "o":** o pronome oblíquo átono *o* (invariável) funciona como <mark>pronome demonstrativo com valor anafórico</mark> quando equivale a *isso* ou quando retoma um adjetivo/predicativo antecedente (*"Ela o é por definição" = "Ela é seletiva por definição"*) (LDI Pronomes, p. 20).
@@ -472,15 +476,8 @@ Português e Informática são disciplinas importantes; esta exige prática cons
 
 ## Tipologia e gênero textual
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 1]
-resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 
-
-- O **texto descritivo** retrata um objeto, um lugar, uma pessoa, etc. É um texto normalmente marcado pelo uso de muitos adjetivos, pois consiste numa descrição detalhada que faz o leitor imaginar o que é descrito, como se estivesse vendo uma fotografia. Os textos puramente descritivos são mais raros em provas de concurso. O mais comum é que a descrição esteja inserida em outros tipos textuais, como numa narração, por exemplo.  
---No texto descritivo, é comum o uso de verbos de ligação (que indicam estado ou qualidade) e de formas verbais flexionadas no presente do indicativo e no pretérito imperfeito do indicativo.
-
-- Vamos agora explorar o **tipo injuntivo**, que tem como principal finalidade **orientar, instruir ou comandar o leitor sobre como realizar algo.** O texto injuntivo é caracterizado por **trazer comandos, direcionamentos e até ordenamentos de forma coercitiva**, como ocorre em leis e regulamentos. Ele é essencialmente um texto que **ensina ou indica como proceder em determinadas situações.**
-
-
+**A ideia em uma frase:** o tipo textual é <mark style="background:#fff88f">a forma como o texto se organiza</mark> (narrar, descrever, argumentar, informar, instruir); o gênero é o uso dele no dia a dia (e-mail, reportagem, edital).
 
 > [!tip]- Bizu do Guruja: tipos textuais
 > Tipologia textual é a forma como o texto se organiza linguisticamente, segundo propósitos comunicativos gerais; é universal e limitada a poucos tipos básicos, definidos pelo propósito (informar, narrar, argumentar, descrever) e **não** pelo contexto de uso.
@@ -497,16 +494,23 @@ resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 > Ressalva: o bizu lista "expositivo" e "dissertativo-informativo" com descrições quase iguais (explicar sem opinar); deixo como ele traz.
 > **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q7 (gab. C · oficial)
-> **Trecho usado:** "Dissertativo-informativo | Informar de forma clara e objetiva"
-> **Como cobrou:** conceito — Tipologia: texto expositivo-informativo; a certa é "(C) Tipo dissertativo, de caráter expositivo-informativo, da responsabilidade de uma autoridade, com predominância de expor fatos."
-> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q7]]
+- O **texto descritivo** retrata um objeto, um lugar, uma pessoa, etc. É um texto normalmente marcado pelo uso de muitos adjetivos, pois consiste numa descrição detalhada que faz o leitor imaginar o que é descrito, como se estivesse vendo uma fotografia. Os textos puramente descritivos são mais raros em provas de concurso. O mais comum é que a descrição esteja inserida em outros tipos textuais, como numa narração, por exemplo.  
+--No texto descritivo, é comum o uso de verbos de ligação (que indicam estado ou qualidade) e de formas verbais flexionadas no presente do indicativo e no pretérito imperfeito do indicativo.
+
+- Vamos agora explorar o **tipo injuntivo**, que tem como principal finalidade **orientar, instruir ou comandar o leitor sobre como realizar algo.** O texto injuntivo é caracterizado por **trazer comandos, direcionamentos e até ordenamentos de forma coercitiva**, como ocorre em leis e regulamentos. Ele é essencialmente um texto que **ensina ou indica como proceder em determinadas situações.**
 
 > [!tip]- Bizu do Guruja: tipo × gênero textual
 > - **Tipo** é a estrutura interna do texto. **Gênero** é um conceito mais amplo e prático, ligado à função social e ao uso no dia a dia, levando em conta contexto, público e objetivo. Saber diferenciá-los facilita a interpretação.
 > - Gêneros: e-mail, bilhete, reportagem, conto, crônica, dissertação escolar, carta formal, edital, propaganda, receita culinária, manual de instruções.
 > - Cada gênero tem uma estrutura padrão que varia conforme a situação. Uma **reportagem** pode misturar trechos narrativos, descritivos e dissertativo-informativos; uma **propaganda** pode combinar descrição com injunção.
 > **Lastro:** bizu Guruja, atividade PORT.3827.108160 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q7 (gab. C · oficial)
+> **Trecho usado:** "Dissertativo-informativo | Informar de forma clara e objetiva"
+> **Como cobrou:** conceito — Tipologia: texto expositivo-informativo; a certa é "(C) Tipo dissertativo, de caráter expositivo-informativo, da responsabilidade de uma autoridade, com predominância de expor fatos."
+> **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q7]]
+
+resumo tec: (https://www.tecconcursos.com.br/aulas/materias/3/assuntos/3818)
 
 ### Tipo × Gênero e Funções da Linguagem
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
@@ -717,44 +721,10 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ## Semântica; sentido próprio e figurado
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 3]
 
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q1 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Intensificação entre dois termos; a certa é "(D) “Quando você possui um livro com mente e espírito, você enriquece. Mas quando você o passa adiante, enriquece triplamente.”"
-> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q1]]
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q6 (gab. C · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Expressão com adjetivo implícito; a certa é "(C) As pessoas do interior são mais francas."
-> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q6]]
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q8 (gab. A · oficial)
-> **Trecho usado:** "Polissemia: uma mesma palavra com vários sentidos, sem mudar de classe gramatical (ex.: "vela" de barco, de parafina, de motor; "peça" de carro, de teatro,…"
-> **Como cobrou:** conceito — Polissemia de 'bom'; a certa é "(A) a polissemia."
-> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q8]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q5 (gab. C · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Recessão, depressão e empresas aéreas; a certa é "(C) O terceiro período não segue a mesma linha estrutural dos dois anteriores."
-> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q5]]
+**A ideia em uma frase:** a mesma palavra pode mudar de sentido, e <mark style="background:#fff88f">quem decide é o contexto</mark>: literal (denotação) ou figurado (conotação).
 
 > [!tip]- Bizu do Guruja: significado × sentido e o contexto
 > Semântica é o estudo do significado das palavras, isoladas ou em contexto. **Sentido** dá a noção do que a palavra quer dizer; **significado** traz a ideia de representação da palavra. Ex. do bizu: "Comprei um lindo cachorro" (sentido literal, o animal) × "Ele é chato pra cachorro" (sentido figurado). O contexto é o que decide.
-> **Lastro:** bizu Guruja, atividade PORT.3827.109090 · `inbox/guruja-meta-20261020-1648.md`
-
-> [!tip]- Bizu do Guruja: o que muda o sentido de uma palavra
-> Fonte citada no bizu: *A Gramática para Concursos*, Fernando Pestana.
-> - **Acentuação gráfica/prosódia:** sábia (mulher culta) × sabiá (ave).
-> - **Posição da sílaba tônica:** fabrica (paroxítona; verbo fabricar) × fábrica (proparoxítona).
-> - **Timbre:** molho /ô/ (caldo) × molho /ó/ (conjunto de objetos unidos).
-> - **Número:** a letra (símbolo gráfico) × as letras (literatura).
-> - **Gênero:** a rádio (emissora) × o rádio (aparelho).
-> - **Crase:** "Chegou a noite" (a noite chegou) × "Chegou à noite" (alguém chegou à noite).
-> - **Posição da palavra:** qualquer mulher (alguma) × mulher qualquer (sem valor); "aprender a ser só, e não a só ser" (sozinho × somente).
-> - **Contexto da conjunção:** "Nós estudamos, mas não passamos" (oposição) × "Não só jogo vôlei, mas faço natação" (adição).
-> - **Contexto da preposição:** "Para mim, ele é um canalha" (opinião) × "Não dá para sair hoje" (possibilidade).
-> - **Contexto do advérbio:** "Fale mais!" (intensidade) × "Não fale mais!" (tempo).
-> - **Pontuação:** "Ele voltou logo, fiquei feliz" (tempo) × "Ele voltou, logo fiquei feliz" (conclusão).
-> - **Regência:** "João sempre implica com ela" (zombar) × "Ela implicou em um assalto o namorado" (envolver).
 > **Lastro:** bizu Guruja, atividade PORT.3827.109090 · `inbox/guruja-meta-20261020-1648.md`
 
 > [!tip]- Bizu do Guruja: denotação × conotação
@@ -778,12 +748,47 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > - **Homonímia × polissemia × ambiguidade:** homonímia = iguais na pronúncia ou na grafia, significados diferentes, possivelmente de classes diferentes; polissemia = vários sentidos para o mesmo vocábulo, sem mudar de classe; ambiguidade = o **enunciado** tem mais de um sentido (ex. do bizu: "O cliente falou com a advogada que mora perto daqui", quem mora perto?).
 > **Lastro:** bizu Guruja, atividade PORT.3827.109090 · `inbox/guruja-meta-20261020-1648.md`
 
+> [!tip]- Bizu do Guruja: o que muda o sentido de uma palavra
+> Fonte citada no bizu: *A Gramática para Concursos*, Fernando Pestana.
+> - **Acentuação gráfica/prosódia:** sábia (mulher culta) × sabiá (ave).
+> - **Posição da sílaba tônica:** fabrica (paroxítona; verbo fabricar) × fábrica (proparoxítona).
+> - **Timbre:** molho /ô/ (caldo) × molho /ó/ (conjunto de objetos unidos).
+> - **Número:** a letra (símbolo gráfico) × as letras (literatura).
+> - **Gênero:** a rádio (emissora) × o rádio (aparelho).
+> - **Crase:** "Chegou a noite" (a noite chegou) × "Chegou à noite" (alguém chegou à noite).
+> - **Posição da palavra:** qualquer mulher (alguma) × mulher qualquer (sem valor); "aprender a ser só, e não a só ser" (sozinho × somente).
+> - **Contexto da conjunção:** "Nós estudamos, mas não passamos" (oposição) × "Não só jogo vôlei, mas faço natação" (adição).
+> - **Contexto da preposição:** "Para mim, ele é um canalha" (opinião) × "Não dá para sair hoje" (possibilidade).
+> - **Contexto do advérbio:** "Fale mais!" (intensidade) × "Não fale mais!" (tempo).
+> - **Pontuação:** "Ele voltou logo, fiquei feliz" (tempo) × "Ele voltou, logo fiquei feliz" (conclusão).
+> - **Regência:** "João sempre implica com ela" (zombar) × "Ela implicou em um assalto o namorado" (envolver).
+> **Lastro:** bizu Guruja, atividade PORT.3827.109090 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q1 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Intensificação entre dois termos; a certa é "(D) “Quando você possui um livro com mente e espírito, você enriquece. Mas quando você o passa adiante, enriquece triplamente.”"
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q1]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q6 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Expressão com adjetivo implícito; a certa é "(C) As pessoas do interior são mais francas."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q6]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q8 (gab. A · oficial)
+> **Trecho usado:** "Polissemia: uma mesma palavra com vários sentidos, sem mudar de classe gramatical (ex.: "vela" de barco, de parafina, de motor; "peça" de carro, de teatro,…"
+> **Como cobrou:** conceito — Polissemia de 'bom'; a certa é "(A) a polissemia."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q8]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q5 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Recessão, depressão e empresas aéreas; a certa é "(C) O terceiro período não segue a mesma linha estrutural dos dois anteriores."
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q5]]
+
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q5 (gab. E · oficial, definitivo)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** conceito — correspondência adequada entre os termos sublinhados; a certa é "(E) Enquanto o poço não seca, não sabemos dar valor à água."
 > **Pendência:** a nota não trata a correspondência entre termos de uma frase.
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q5]]
-
 
 ### Expressões Problemáticas e Homônimos de Alta Frequência
 - **Por que / Por quê / Porque / Porquê (LDI Ortografia e Acentuação, p. 109–110):**
@@ -1964,22 +1969,14 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 ## Regência e crase
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
 
+**A ideia em uma frase:** há crase quando <mark style="background:#fff88f">a preposição a, pedida pelo termo regente, se funde com o artigo definido a</mark>. Sem artigo, como antes de verbo no infinitivo, não há crase.
+
+![[Pasted image 20260823122647.png]]
+
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q8 (gab. A · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
 > **Como cobrou:** conceito — Preposição 'a': objeto direto preposicionado; a certa é "(A) Introduzir um objeto direto preposicionado: Amar a Deus sobre todas as coisas."
 > **Lastro:** PDF p. 5 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q8]]
-
-![[Pasted image 20260823122647.png]]
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q10 (gab. A · preliminar)
-> **Trecho usado:** "Quadro 6 (imagem): É PROIBIDO o emprego de CRASE antes de verbos no INFINITIVO. Ex.: Começou a trabalhar cedo."
-> **Como cobrou:** conceito — V/F sobre regência e crase; o item I diz que em "tende a enxergar o tributo" o "a" recebe acento grave (falso: "a" antes de infinitivo não tem crase), e é o único item que o quadro da nota decide. II (sujeitar-se a), III (acesso às informações) e IV (adjetivo "fundamental") dependem de regência que a nota não traz. A certa é "(A) F, V, V, F".
-> **Lastro:** PDF p. 7 · Q10
-
-> [!tip]- Lupa de prova: Crase antes de infinitivo e termo regente
-> **O padrão:** a prova cobrou crase em V/F que exige achar o termo regente da preposição; só a parte "antes de infinitivo" está na nota. (padrão de 1 prova, não confirmado)
-> **A armadilha:** I: "o vocábulo "a" recebe acento grave por resultar da fusão entre a preposição regida pelo verbo e o artigo definido" (antes de infinitivo não há crase); IV: "a preposição é imposta pelo substantivo "desenvolvimento", e não pelo adjetivo que o antecede" (termo regente trocado).
-> **Como resolver:** pelo quadro 6 da nota, é proibida a crase antes de verbo no infinitivo, então o item I é falso. Os itens II a IV pedem regência nominal e de sujeitar-se a, que a nota não tem.
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q7 (gab. E · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -1990,6 +1987,16 @@ Quadro: conversão do Discurso Direto para o Discurso Indireto (PDF 15, p. 11–
 > **O padrão:** A FGV pede a preposição que traz sentido próprio, separando-a da exigida por verbo ou nome. (padrão de 1 prova FGV estadual, não confirmado)
 > **A armadilha:** Quatro alternativas com regência ('esquecer-se de', 'necessidade de', 'a seu respeito') e uma só com valor semântico ('um pouco de loucura').
 > **Como resolver:** Apague o termo anterior: se a preposição continua fazendo falta pelo sentido, ela é semântica; se cai junto, era regência.
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q10 (gab. A · preliminar)
+> **Trecho usado:** "Quadro 6 (imagem): É PROIBIDO o emprego de CRASE antes de verbos no INFINITIVO. Ex.: Começou a trabalhar cedo."
+> **Como cobrou:** conceito — V/F sobre regência e crase; o item I diz que em "tende a enxergar o tributo" o "a" recebe acento grave (falso: "a" antes de infinitivo não tem crase), e é o único item que o quadro da nota decide. II (sujeitar-se a), III (acesso às informações) e IV (adjetivo "fundamental") dependem de regência que a nota não traz. A certa é "(A) F, V, V, F".
+> **Lastro:** PDF p. 7 · Q10
+
+> [!tip]- Lupa de prova: Crase antes de infinitivo e termo regente
+> **O padrão:** a prova cobrou crase em V/F que exige achar o termo regente da preposição; só a parte "antes de infinitivo" está na nota. (padrão de 1 prova, não confirmado)
+> **A armadilha:** I: "o vocábulo "a" recebe acento grave por resultar da fusão entre a preposição regida pelo verbo e o artigo definido" (antes de infinitivo não há crase); IV: "a preposição é imposta pelo substantivo "desenvolvimento", e não pelo adjetivo que o antecede" (termo regente trocado).
+> **Como resolver:** pelo quadro 6 da nota, é proibida a crase antes de verbo no infinitivo, então o item I é falso. Os itens II a IV pedem regência nominal e de sujeitar-se a, que a nota não tem.
 
 ### Regência verbal: verbos de regência variável e complemento comum
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2553,29 +2560,7 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 ## Reescrita de frases e equivalência de sentido
 - [ ] status [dom:: 3] [peso:: 2] [prova:: 3]
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q6 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Reescrita para restabelecer o paralelismo; a certa é "(D) O arquiteto deseja sempre realizar o projeto e o pagamento do serviço / O arquiteto deseja sempre realizar o projeto e receber o pagamento = modificar um termo para restabelecer o paralelismo na frase."
-> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q6]]
-
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q2 (gab. C · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** troca de termo — Oração reduzida nominalizada e desenvolvida; a certa é "(C) A viagem da descoberta consiste não em achar novas paisagens, mas em ver com novos olhos. / (I) no achado de; (II) em que se ache."
-> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q2]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q2 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** troca de termo — Discurso indireto para direto; a certa é "(A) Não poderei comparecer esta noite."
-> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q2]]
-
-****Para transformar uma oração desenvolvida em reduzida, devemos:
-- passar o verbo flexionado para uma das formas nominais (infinitivo, gerúndio ou particípio);
-- eliminar o pronome relativo ou a conjunção.
->Uma parceria entre o Fundo Monetário Internacional (FMI), a Organização para Cooperação e Desenvolvimento Econômico (OCDE), a Organização das Nações Unidas (ONU) e o Banco Mundial identificou que a tributação é um fator significativo em, pelo menos, 10 dos 17 ODS, **estruturando** uma plataforma específica para tratar a inter-relação entre esses elementos.
-  **d)**  e <span style="color:rgb(101, 0, 148)">estruturou</span>.
-  **Correta**. Esta alternativa corrige o problema de concordância da alternativa "C". O verbo está no singular para concordar com o substantivo "parceria", núcleo do sujeito. Além disso, a flexão no pretérito perfeito do indicativo acompanha a forma verbal "identificou", também no pretérito.
-
-
+**A ideia em uma frase:** reescrever é trocar a forma e <mark style="background:#fff88f">manter o sentido e a correção gramatical</mark>; confira os dois antes de marcar.
 
 > [!tip]- Bizu do Guruja: o que a prova quer na reescrita e na substituição
 > A questão pede reescrever ou trocar um trecho **preservando o sentido original**, mas há muitas formas de reescrever: além do sentido, confira os aspectos gramaticais. A banca quer saber se você entende o que o trecho comunica, se troca palavras sem mudar o sentido e se domina a norma culta (sentido, correção gramatical e estilo do texto).
@@ -2595,6 +2580,13 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 > 3. **Voz ativa × passiva.** "O professor corrigiu as provas." → "As provas foram corrigidas pelo professor." ✅. A ordem muda e o sentido fica; veja se o agente da ação continua o mesmo (professor = agente na ativa e agente da passiva).
 > **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
 
+****Para transformar uma oração desenvolvida em reduzida, devemos:
+- passar o verbo flexionado para uma das formas nominais (infinitivo, gerúndio ou particípio);
+- eliminar o pronome relativo ou a conjunção.
+>Uma parceria entre o Fundo Monetário Internacional (FMI), a Organização para Cooperação e Desenvolvimento Econômico (OCDE), a Organização das Nações Unidas (ONU) e o Banco Mundial identificou que a tributação é um fator significativo em, pelo menos, 10 dos 17 ODS, **estruturando** uma plataforma específica para tratar a inter-relação entre esses elementos.
+  **d)**  e <span style="color:rgb(101, 0, 148)">estruturou</span>.
+  **Correta**. Esta alternativa corrige o problema de concordância da alternativa "C". O verbo está no singular para concordar com o substantivo "parceria", núcleo do sujeito. Além disso, a flexão no pretérito perfeito do indicativo acompanha a forma verbal "identificou", também no pretérito.
+
 > [!tip]- Bizu do Guruja: dicas de ouro e expressões da banca
 > | Situação na prova | O que observar |
 > | --- | --- |
@@ -2612,6 +2604,21 @@ Em resumo: a inserção da vírgula após "modificados" é absolutamente correta
 > | "Substituição que altera o sentido original" | A mudança muda a mensagem, e está errada |
 >
 > **Lastro:** bizu Guruja, atividade PORT.3827.109089 · `inbox/guruja-meta-20261020-1648.md`
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q6 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Reescrita para restabelecer o paralelismo; a certa é "(D) O arquiteto deseja sempre realizar o projeto e o pagamento do serviço / O arquiteto deseja sempre realizar o projeto e receber o pagamento = modificar um termo para restabelecer o paralelismo na frase."
+> **Lastro:** PDF p. 4 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q6]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q2 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Oração reduzida nominalizada e desenvolvida; a certa é "(C) A viagem da descoberta consiste não em achar novas paisagens, mas em ver com novos olhos. / (I) no achado de; (II) em que se ache."
+> **Lastro:** PDF p. 3 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q2]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q2 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Discurso indireto para direto; a certa é "(A) Não poderei comparecer esta noite."
+> **Lastro:** PDF p. 3 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova I)#Q2]]
 
 ### Correlação dos Tempos e Modos Verbais
 - **A regra mestra do marco temporal (LDI Correlação Verbal e Vozes Verbais, p. 4–5):**

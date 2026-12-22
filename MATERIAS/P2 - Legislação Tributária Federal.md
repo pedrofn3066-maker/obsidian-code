@@ -1289,7 +1289,7 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Regra:** indenização <mark>recompõe</mark> o patrimônio, não o acresce → <mark>não incide IR</mark>. Se a questão disser que, em regra, indenizações não são tributadas por não acrescerem o patrimônio, está certa (p. 18–20).
-- **Exceções que acrescem:** indenização por **seguro** e **lucros cessantes** (p. 18).
+- **Exceção que acresce:** **lucros cessantes** (p. 18). ⚠️ O PDF inclui aqui a indenização de **seguro**, mas a que decorre de sinistro, furto ou roubo do bem segurado e o capital pago por morte do segurado ficam **fora do IR** da pessoa física (RIR/2018, art. 35, VII, `d` e `e`, e art. 131, II).
 - **Dano material:** não incide, <mark>salvo no que exceder o dano</mark> (aí há acréscimo) (p. 19–20).
 - **Dano moral (patrimônio imaterial):** <mark>não incide</mark>, por não haver riqueza nova (Súmula STJ 498); a IN RFB 1.500/2014, art. 62, XVI, citada no PDF, afasta a retenção na fonte dessas verbas (p. 19–20).
 - O que decide é a **natureza jurídica da verba, não o *nomen juris*** (EREsp 979.765/SE). Daí a Súmula STJ 463: <mark>horas extras</mark> pagas como "indenização", mesmo por acordo coletivo, **são tributadas** (p. 19).
@@ -1968,7 +1968,7 @@ Regime dos lucros e dividendos a partir da Lei 15.270/2025 (p. 17–19):
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Mercado financeiro e agronegócio isentos na PF (RIR/2018, art. 35, V; Lei 11.033/2004, art. 3º, p. 19–21):**
-  - Caderneta de **poupança** (`a`); resgate de **PAIT** na parcela das contribuições do próprio participante (`b`); remuneração de **LH, CRI e LCI** (`c`), de **CDA, WA, CDCA, LCA e CRA** (`f`) e de **CPR com liquidação financeira** negociada no mercado financeiro (`g`); variação cambial de **depósitos não remunerados em instituições financeiras no exterior** convertidos pelo câmbio de compra de 31/12 (`i`).
+  - Caderneta de **poupança** (`a`); resgate de **PAIT** na parcela das contribuições do próprio participante (`b`); remuneração de **LH, CRI e LCI** (`c`), de **CDA, WA, CDCA, LCA e CRA** (`f`) e de **CPR com liquidação financeira** negociada no mercado financeiro (`g`) (⚠️ a partir de 1º/1/2027, **LCI, CRI, LCA, CRA e LIG** pagam IRRF de <mark>5%</mark> na pessoa física, salvo os emitidos e integralizados até 31/12/2026; LH, CDA, WA e CDCA seguem isentos: Lei 15.588/2026, arts. 36 a 38 e 40, IV); variação cambial de **depósitos não remunerados em instituições financeiras no exterior** convertidos pelo câmbio de compra de 31/12 (`i`).
   - **FII e Fiagro (`d`; Lei 11.033/2004, art. 3º, III e § 1º):** rendimentos distribuídos por FII (e Fiagro) cujas cotas sejam admitidas à negociação **exclusivamente em bolsa ou balcão organizado** (os ganhos na **alienação** das cotas <mark style="background:rgba(255,0,0,0.25)">continuam tributados</mark>!).
   - **Mercado à vista de ações em bolsa e ouro ativo financeiro (`e`):** ganhos líquidos isentos quando o **valor das alienações no mês** for <mark>igual ou inferior a R$ 20.000,00</mark> para o conjunto de ações e para o ouro, **respectivamente** (p. 20).
 - **Isenções de ganho de capital na alienação de bens e imóveis (RIR/2018, art. 35, VI; IN SRF 599/2005, p. 21–25):**
@@ -1984,7 +1984,7 @@ Três isenções clássicas na alienação de bens/direitos e imóveis (p. 21–
 - Também é isento o valor de redução do ganho de capital resultante dos **fatores de redução FR1 e FR2** na alienação de imóveis por PF residente (`e`, p. 24–25). ⚠️ Se o bem for vendido por valor **inferior** ao custo de aquisição, não há ganho de capital → hipótese de **não incidência**, não de isenção (CESPE 2023, p. 67).
 
 > [!warning]- Numeração trocada na p. 20 do PDF e atualização dos FII/Fiagro pela Lei 14.754/2023
-> 1. Na p. 20–21 o PDF cita `(RIR, art. 35, IV, d)` até `(IV, m)` para FII, ações/ouro, títulos do agro, variação cambial e bolsas: no RIR/2018 vigente, essas alíneas pertencem ao **inciso V** (o inciso IV é o de participações societárias). Além disso, a isenção da alínea `m` (ações de PME da Lei 13.043/2014) valia para alienações até **31/12/2023** (embora a Lei 13.043 tenha sido prorrogada fora do RIR, atenha-se ao enunciado).
+> 1. Na p. 20–21 o PDF cita `(RIR, art. 35, IV, d)` até `(IV, m)` para FII, ações/ouro, títulos do agro, variação cambial e bolsas: no RIR/2018 vigente, essas alíneas pertencem ao **inciso V** (o inciso IV é o de participações societárias). Além disso, a isenção da alínea `m` (ações de PME da Lei 13.043/2014) valia para alienações até **31/12/2023** (o art. 16 da Lei 13.043 mantém esse limite no Planalto: isenção encerrada).
 > 2. O RIR/2018 (§ 13 do art. 35) ainda fala em "50 quotistas" para FII. Pela **Lei 11.033/2004, art. 3º, III e §§ 1º e 2º (Leis 14.130/2021 e 14.754/2023)**, a isenção abrange **FII e Fiagro** e exige: **(I)** mínimo de **100 cotistas** (prazo de 180 dias da 1ª integralização); **(II)** cotista PF com **menos de 10%** das cotas e dos rendimentos; e **(III)** conjunto de PFs **ligadas** com **menos de 30%** das cotas e dos rendimentos.
 
 > [!quote]- Texto literal: RIR/2018, art. 35, V e VI; Lei 11.033/2004, art. 3º (c/ Leis 14.130/2021 e 14.754/2023) (Planalto, vigente)
@@ -2044,7 +2044,7 @@ Três isenções clássicas na alienação de bens/direitos e imóveis (p. 21–
 > [!example]- Cobrado em prova: inéditas do PDF 12 (mercado financeiro, só pelo PDF)
 > - Come-cotas tributa pela **menor** alíquota de cada tipo de fundo, não pela maior (p. 70).
 > - Debêntures de SPE de infraestrutura: PF tem alíquota zero, mas a PJ, **inclusive a do Simples**, paga 15% (RIR, art. 792, II; p. 70–71).
-> - Letras hipotecárias, CRI e LCI: isentos na fonte e na declaração da PF (certo, p. 71).
+> - Letras hipotecárias, CRI e LCI: isentos na fonte e na declaração da PF (certo, p. 71; ⚠️ CRI e LCI emitidos a partir de 1º/1/2027 pagam 5%, Lei 15.588/2026, art. 36).
 > - FIA: só no resgate, a 15% (IN RFB 1.585/2015, art. 18, certo); FMP-FGTS: também no retorno ao FGTS, não só no resgate (errado, p. 72–73).
 > - FII: 20% na alienação ou no resgate de cotas, **inclusive** para PJ isenta (IN RFB 1.585/2015, art. 37, certo, p. 73).
 > - CPR com liquidação financeira negociada no mercado: isenta na fonte **e** na declaração (errado dizer "unicamente na fonte", p. 73–74).
@@ -5137,7 +5137,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Regra de ouro (art. 625, p. 25):** as deduções de incentivo saem do imposto à alíquota de 15%; <mark>o adicional de 10% é recolhido integralmente, sem deduções</mark>. Os incentivos regionais (SUDENE, SUDAM) são outra coisa: reduzem também o adicional, porque a lei especial assim prevê.
-- **Corte da LC 224/2025 (p. 25–26):** desde 1º/1/2026, os incentivos federais alcançados pela lei sofrem redução de **10%**; nas deduções do IRPJ, em regra, aplica-se 90% sobre o limite ou a vantagem. Há exceções na própria lei, e o PDF manda estudar os percentuais originais. ⚠️ A LC 239/2026 elevou o corte para **20%** a partir de 2027 para o IRPJ (art. 4º, § 4º, V, e art. 15; ver o heading do presumido).
+- **Corte da LC 224/2025 (p. 25–26):** desde 1º/1/2026, os incentivos federais alcançados pela lei sofrem redução de **10%**; nas deduções do IRPJ, em regra, aplica-se 90% sobre o limite ou a vantagem. Há exceções na própria lei, e o PDF manda estudar os percentuais originais. ⚠️ A LC 239/2026 elevou o corte para **20%** a partir de 2027 para o IRPJ (art. 4º, § 4º, V, e art. 15; ver o heading do presumido). ⚠️ Também a partir de 1º/1/2027, **saem do corte** as deduções da Lei Rouanet (Lei 8.313, arts. 18 e 26), do audiovisual (Lei 8.685, arts. 1º, 1º-A, 3º e 3º-A) e os incentivos ao esporte da LC 222/2025 (LC 242/2026, arts. 7º e 8º).
 - **PAT (arts. 641 a 647, p. 26–27):** dedução de <mark>15% sobre as despesas de custeio</mark> do programa, <mark>limitada a 4% do IRPJ</mark> do período; o excesso passa para os **dois anos-calendário seguintes**. Custeio = custo direto e exclusivo da alimentação. Em regra, trabalhadores de até **5 salários mínimos** (todos, no serviço próprio ou na distribuição por fornecedora), contando no máximo **1 salário mínimo** por trabalhador; a participação do trabalhador é limitada a **20%** do custo da refeição. Despesas destacadas em subtítulos (art. 646); execução inadequada = perda do incentivo (art. 647). Além da dedução do imposto, a despesa é dedutível como custo ou despesa operacional.
 - **Empresa Cidadã (art. 648, p. 27):** só no **lucro real**; deduz do imposto a remuneração integral paga nos dias de <mark>prorrogação</mark> da licença-maternidade e da licença-paternidade, <mark>vedada a dedução como despesa operacional</mark>.
 - **Fundos da Criança e do Adolescente (art. 649, p. 27–28) e do Idoso (art. 651, p. 28):** cada um até <mark>1% do IRPJ devido</mark>; doação no próprio período; em espécie ou em bens (pelo **valor contábil**); vedada a dedução como despesa operacional.
@@ -6397,7 +6397,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
   - **GU:** <mark>área efetivamente utilizada ÷ área aproveitável</mark>, em percentual.
 - **Valor do imposto (art. 11, p. 12–13):** <mark>alíquota × VTNt</mark>; a alíquota sai do Anexo, cruzando **área total** e **GU**. Exemplo do PDF: VTN de R$ 500.000 e área tributável de 80% da total → VTNt de R$ 400.000. **Mínimo de R$ 10,00** (§ 2º).
 - **Sem área aproveitável (art. 11, § 1º, Planalto; fora do PDF):** aplicam-se as alíquotas do GU **acima de 80%**, conforme a área total.
-- **Regras do § 3º ao § 6º (Planalto; fora do PDF):** a Receita fixa os índices de lotação e de rendimento, ouvido o Conselho Nacional de Política Agrícola, e **dispensa** deles os imóveis com menos de 1.000, 500 ou 200 ha (mesmas três regiões da pequena gleba); o contribuinte pode usar dados do **arrendatário ou parceiro**; no extrativismo conta a área do **plano de manejo** aprovado e em dia; contam como utilizadas as áreas atingidas por **calamidade pública** decretada e as destinadas a **pesquisa** agrícola.
+- **Regras do § 3º ao § 6º (Planalto; fora do PDF):** a Receita fixa os índices de lotação e de rendimento, ouvido o Conselho Nacional de Política Agrícola, e **dispensa** deles os imóveis com menos de 1.000, 500 ou 200 ha (mesmas três regiões da pequena gleba); o contribuinte pode usar dados do **arrendatário ou parceiro**; no extrativismo conta a área do **plano de manejo** aprovado e em dia; contam como utilizadas as áreas atingidas por **calamidade pública** decretada <mark>no ano anterior ao do fato gerador</mark> (Lei 15.574/2026) e as destinadas a **pesquisa** agrícola.
 - **APP sem ADA (STJ, REsp 665.123, p. 12):** o ITR é lançado por homologação, e a APP sai da base **sem** Ato Declaratório Ambiental do Ibama. A **reserva legal** sai integralmente; a mesma superfície enquadrada em duas exclusões é descontada **uma vez só** (p. 12).
 - **ADA × CAR (Lei 14.932/2024, p. 12):** a lei retirou a **obrigatoriedade do ADA** para reduzir o ITR (revogou o art. 17-O, § 1º, da Lei 6.938/1981) e autorizou o produtor a apresentar o **CAR** para apurar a área tributável (Lei 12.651/2012, art. 29, § 5º). Segundo o PDF, <mark class="prova" style="background:rgba(0,170,170,0.28)">a vistoria do Ibama com novo ADA de ofício (Lei 6.938, art. 17-O, § 5º)</mark> não torna o ADA obrigatório.
 
@@ -6446,7 +6446,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > § 4º Para os fins do inciso V do § 1º, o contribuinte poderá valer-se dos dados sobre a área utilizada e respectiva produção, fornecidos pelo arrendatário ou parceiro, quando o imóvel, ou parte dele, estiver sendo explorado em regime de arrendamento ou parceria.
 > § 5º Na hipótese de que trata a alínea "c" do inciso V do § 1º, será considerada a área total objeto de plano de manejo sustentado, desde que aprovado pelo órgão competente, e cujo cronograma esteja sendo cumprido pelo contribuinte.
 > § 6º Será considerada como efetivamente utilizada a área dos imóveis rurais que, no ano anterior, estejam:
-> I - comprovadamente situados em área de ocorrência de calamidade pública decretada pelo Poder Público, de que resulte frustração de safras ou destruição de pastagens;
+> I - comprovadamente situados em área de ocorrência de calamidade pública, da qual resulte frustração de safras ou destruição de pastagens, decretada pelo Poder Público no ano anterior ao de ocorrência do fato gerador do ITR; (Redação dada pela Lei nº 15.574, de 2026)
 > II - oficialmente destinados à execução de atividades de pesquisa e experimentação que objetivem o avanço tecnológico da agricultura.
 >
 > Art. 11. O valor do imposto será apurado aplicando-se sobre o Valor da Terra Nua Tributável - VTNt a alíquota correspondente, prevista no Anexo desta Lei, considerados a área total do imóvel e o Grau de Utilização - GU.
@@ -6727,7 +6727,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 | Empréstimo com liberação em parcelas | o principal de **cada liberação** |
 
 - **Exemplos do PDF (p. 11):** empréstimo de R$ 20.000 recebido de uma vez → base de R$ 20.000; loja que cede um crédito de R$ 10.000 e recebe R$ 9.500 → base de R$ 9.500.
-- **Alíquotas (fora do PDF):** máxima de <mark>1,5% ao dia</mark> (art. 6º; Lei 8.894/1994, art. 1º). Na regra do art. 7º, 0,0082% ao dia para o mutuário PF e, desde o Decreto 12.499/2025, também para o PJ. A alíquota **adicional** do § 15 (independente do prazo) tem duas redações no Planalto (0,38% para todos, Decreto 6.339/2008; 0,95% PJ e 0,38% PF/MEI, Decreto 12.466/2025): **conferir qual vale**.
+- **Alíquotas (fora do PDF):** máxima de <mark>1,5% ao dia</mark> (art. 6º; Lei 8.894/1994, art. 1º). Na regra do art. 7º, 0,0082% ao dia para o mutuário PF e, desde o Decreto 12.499/2025, também para o PJ. A alíquota **adicional** do § 15 (independente do prazo) é de <mark>0,38%</mark> para **PF e PJ** (redação do Decreto 12.499/2025, que revogou o Decreto 12.466/2025, dos 0,95% para PJ).
 - **Risco sacado (art. 7º, § 23, Decreto 12.499/2025, fora do PDF):** a antecipação de pagamentos a fornecedores (*forfait* ou risco sacado) passou a ser considerada **operação de crédito**. O Planalto anota "Vide Decreto Legislativo nº 176/2025" e "Vide ADC nº 96": **conferir a decisão do STF** antes de usar em prova.
 - **Quando se cobra (art. 10, p. 13):** no 1º dia útil do mês seguinte, quando a base é apurada no último dia do mês; na data da prorrogação, renovação, consolidação ou composição; na data do desconto; na data do pagamento, se a operação não foi liquidada no vencimento; **até o 10º dia** depois do descumprimento das condições de operação isenta ou com alíquota zero, ou do desvio de finalidade; **até o 10º dia** depois da desclassificação de crédito rural ou de ACC; nos demais casos, na data da entrega dos recursos.
 - **Recolhimento (art. 10, p. u.):** até o <mark>3º dia útil subsequente ao decêndio</mark> da cobrança ou do registro contábil.
@@ -6794,6 +6794,8 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 ### IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
+
+⚠️ **Muda em 2027:** o **seguro sai do IOF**. O art. 153, V, da CF passa a dizer "operações de crédito e câmbio ou relativas a títulos ou valores mobiliários" (EC 132/2023, arts. 3º e 23, I). As regras abaixo valem até o fim de 2026.
 
 - **Fato gerador (art. 18; p. 7):** o CTN (art. 63, III) admite a **emissão da apólice** ou o **recebimento do prêmio**, "na forma da lei aplicável"; o RIOF escolheu o <mark>recebimento total ou parcial do prêmio</mark> (art. 18, § 2º). "Operações de seguro" abrangem seguros de vida e congêneres, de acidentes pessoais e do trabalho e seguros de bens, valores e coisas (§ 1º).
 - **Contribuinte (art. 19, p. 9):** a pessoa física ou jurídica <mark>segurada</mark>.
@@ -7004,6 +7006,8 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 ### IOF-seguro: alíquotas e isenções (RIOF, art. 22, § 1º, e art. 23)
 - [ ] status [dom:: 0] [peso:: 2]
 
+⚠️ **Muda em 2027:** o seguro deixa de ser fato gerador do IOF (EC 132/2023, arts. 3º e 23, I). As alíquotas abaixo valem até o fim de 2026.
+
 - **Alíquotas (art. 22, fora do PDF, salvo o VGBL):** máxima de 25%, reduzida para:
 
 | Operação | Alíquota |
@@ -7086,7 +7090,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!info]- Ponte
 > - [[#IOF-títulos: fato gerador, contribuintes, responsáveis, base e regra dos 95% (RIOF, arts. 25 a 28 e 35)]]: base e contribuintes.
-> - [[#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]]: a isenção de IR da LCA, do CRA e do CRI na pessoa física.
+> - [[#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]]: a isenção de IR da LCA, do CRA e do CRI na pessoa física, que acaba para os títulos emitidos a partir de 1º/1/2027 (IRRF de 5%, Lei 15.588/2026).
 
 ### IOF: obrigações acessórias, acréscimos, multas e apreensão do ouro (RIOF, arts. 41 a 58; Lei 9.430/1996, art. 44; Lei 8.218/1991, art. 6º)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -7283,7 +7287,8 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 - **Alíquotas da lei (art. 5º):** gasolina **R$ 860/m³**; diesel **R$ 390/m³**; querosene de aviação e outros querosenes **R$ 92,10/m³**; óleos combustíveis (alto e baixo teor de enxofre) **R$ 40,90/t**; GLP **R$ 250/t**; álcool **R$ 37,20/m³** (o inciso VIII aparece no Planalto marcado "sem eficácia"). O PDF (p. 6) diz que não é preciso decorar esses valores.
 - **Redução e restabelecimento (art. 9º):** o Executivo pode reduzir a alíquota de cada produto e <mark>restabelecê-la até o valor do art. 5º</mark>.
 - **Alíquotas em vigor (Decreto 5.060/2004, art. 1º, p. 8):** **gasolina R$ 100/m³** (redação do Decreto 13.134/2026); **zero** para querosenes, óleos combustíveis, GLP, álcool e diesel (Decretos 8.395/2015 e 9.391/2018).
-- ⚠️ **Fora do PDF:** o art. 1º-A do Decreto 5.060 (redação do Decreto 13.159/2026) zera a CIDE da gasolina <mark>de 10/10/2026 a 9/12/2026</mark>. Passado esse prazo, sem novo decreto, volta a R$ 100/m³. Conferir antes da prova.
+- ⚠️ **Fora do PDF:** o art. 1º-A do Decreto 5.060 (prazo prorrogado pelo Decreto 13.200/2026) zera a CIDE da gasolina <mark>de 10/10/2026 a 31/12/2026</mark>. Passado esse prazo, sem novo decreto, volta a R$ 100/m³. Conferir antes da prova.
+- ⚠️ **CIDE-Digital, tributo novo (EC 143/2026; Lei 15.588/2026, arts. 1º a 13; fora do PDF):** alíquota de <mark>5%</mark> sobre a receita bruta mensal de serviços digitais (publicidade e atenção digital, intermediação e exploração de dados). Só alcança grupo com receita global de **€ 750 milhões** ou mais **e** ao menos **R$ 100 milhões** de receita digital ligada ao Brasil. Efeitos a partir de **1º/4/2027** (art. 40, I): na data da prova a lei já existe, mas ainda não se cobra.
 
 > [!quote]- Texto literal: Lei 10.336, arts. 4º, 5º, I e II, e 9º; Decreto 5.060/2004, arts. 1º e 1º-A (Planalto, vigente)
 > **Lei 10.336, art. 4º** A base de cálculo da Cide é a unidade de medida adotada nesta Lei para os produtos de que trata o art. 3º, na importação e na comercialização no mercado interno.
@@ -7655,7 +7660,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 | Alíquota | Quem (art. 3º) |
 | --- | --- |
-| **20%** (II-A) | **bancos** de qualquer espécie (LC 105, inciso I) |
+| **20%** (II-A); ⚠️ **25% a partir de 1º/4/2027** (Lei 15.588/2026, arts. 16 e 40, I) | **bancos** de qualquer espécie (LC 105, inciso I). Em 21/03/2027 ainda valem os 20% |
 | **15%** (I) | **seguros privados**; distribuidoras de valores mobiliários (II); corretoras de câmbio e de valores mobiliários (III); crédito imobiliário (V); <mark>administradoras de cartão de crédito</mark> (VI); arrendamento mercantil (VII); cooperativas de crédito (IX); APE (X) |
 | **12% até 31/12/2027 → 15% a partir de 1º/1/2028** (II-B) | **instituições de pagamento**; mercado de balcão organizado (VIII); bolsas (XI); liquidação e compensação (XII); outras definidas pelo CMN (XIII) |
 | **17,5% até 31/12/2027 → 20% a partir de 1º/1/2028** (II-C) | **sociedades de crédito, financiamento e investimentos** (IV) e **capitalização** |
@@ -7697,7 +7702,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 
 > [!tip]- Lupa: a escada das alíquotas
 > **A ideia em uma frase:** quanto mais "banco" a instituição é, mais alta a alíquota.
-> **O passo a passo:** (1) banco → 20%; (2) crédito, financiamento e investimentos e capitalização → 17,5% (20% em 2028); (3) seguros e os "parentes" do sistema financeiro (corretoras, distribuidoras, cartão, *leasing*, crédito imobiliário, cooperativas de crédito, APE) → 15%; (4) instituições de pagamento e infraestrutura de mercado (bolsas, balcão, liquidação) → 12% (15% em 2028); (5) resseguradora local e o resto → 9%.
+> **O passo a passo:** (1) banco → 20% (25% a partir de 1º/4/2027); (2) crédito, financiamento e investimentos e capitalização → 17,5% (20% em 2028); (3) seguros e os "parentes" do sistema financeiro (corretoras, distribuidoras, cartão, *leasing*, crédito imobiliário, cooperativas de crédito, APE) → 15%; (4) instituições de pagamento e infraestrutura de mercado (bolsas, balcão, liquidação) → 12% (15% em 2028); (5) resseguradora local e o resto → 9%.
 > **O erro clássico:** pôr a cooperativa de crédito ou a administradora de cartão a 20% (são 15%), ou esquecer que capitalização foi para o grupo dos 17,5%.
 
 > [!info]- Ponte
@@ -8386,7 +8391,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
   - **Simples Nacional (P&R RFB, p. 17–18):** a RFB entende que a retenção de 10% acima de R$ 50.000/mês **também alcança** ME/EPP do Simples (a tributação do sócio não é matéria reservada à LC, afastando o art. 14 da LC 123/2006);
   - **Remessas ao exterior (§ 4º):** IRRF de <mark>10%</mark>, salvo exceções (governos estrangeiros com reciprocidade, fundos soberanos qualificados e entidades previdenciárias equivalentes, além de tratados);
   - **Regra de transição (§ 5º, I):** ficam fora do IRRF de 10% (mensal e exterior) e da tributação mínima os lucros apurados até **2025** cuja distribuição tenha sido aprovada até **31/12/2025** (desde que pagos nos termos originalmente aprovados; PDF cita 2026–2028).
-- **Juros sobre o Capital Próprio — JCP (RIR/2018, art. 726, p. 18):** IRRF de <mark>15%</mark> na data do pagamento ou crédito (antecipação para PJ no real/presumido/arbitrado; definitiva para PF e PJ isenta; isento para fundos de investimento).
+- **Juros sobre o Capital Próprio — JCP (RIR/2018, art. 726, p. 18):** IRRF de <mark>17,5%</mark> na data do pagamento ou crédito (Lei 9.249/1995, art. 9º, § 2º, redação da LC 224/2025; ⚠️ o RIR, art. 726, ainda diz 15%) (antecipação para PJ no real/presumido/arbitrado; definitiva para PF e PJ isenta; isento para fundos de investimento).
 - **Partes beneficiárias ou de fundador (RIR/2018, arts. 727–729, p. 18–19):** tabela progressiva se pagos a **PF**; **15%** se pagos a **PJ**. Dispensa de retenção quando a beneficiária tem ações em bolsa/balcão (ou controlada por quem tem) ou é imune/isenta — <mark>exceto se a PJ isenta for entidade de previdência complementar</mark>.
 
 > [!quote]- Texto literal: Lei 9.249/1995, art. 10, caput, §§ 4º e 5º, I (redação da Lei 15.270/2025); RIR/2018, art. 726 (Planalto, vigente)

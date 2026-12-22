@@ -87,20 +87,9 @@ Concessão: transfere por tempo determinado o direito de explorar a atividade, c
 ### Bens públicos, externalidades e monopólio natural
 - [x] status [dom:: 4] [peso:: 3] [prova:: 1] ✅ 2026-09-18
 
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q73 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Características dos bens públicos; a certa é "(D) não ser possível impedir o seu usufruto por um cidadão."
-> **Lastro:** PDF p. 18 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q73]]
+**A ideia em uma frase:** bem público é o que <mark style="background:#fff88f">não dá para negar a quem não paga</mark> e que o uso de um não tira do outro; externalidade é o efeito sobre terceiros que o preço não mostra.
 
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q74 (gab. C · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Externalidades; a certa é "(C) F – V – V."
-> **Lastro:** PDF p. 18 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q74]]
-
-> [!example]- 🗺️ Mapa mental: Licenças negociáveis
-> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=frb2eb216e02|700]]
-
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 10 (Prof. Celso Natale). As páginas citadas são as do PDF.*
+**1. Bens públicos**
 
 **Bens privados × bens públicos (p. 25–29).**
 
@@ -121,6 +110,8 @@ Consequências das duas características (p. 28–29): a <mark>não exclusividad
 | Lindahl | para os bens não rivais, a demanda não sai da soma das curvas individuais; a solução vem das trocas e do <mark>princípio do benefício</mark>: cada um contribui na proporção do benefício que espera, o que financia o bem por inteiro (p. 31–32) |
 | <mark>Tiebout</mark> (o mais frequente) | a descentralização faz o cidadão revelar a preferência: cada governo local oferta uma cesta de bens públicos e impostos, e o cidadão <mark>"vota com os pés"</mark>, mudando-se para onde prefere; a concorrência horizontal entre governos locais gera eficiência e inovação; o problema é a mobilidade limitada das pessoas (p. 32–33) |
 
+**2. Externalidades: tipos e causas**
+
 **Externalidades (p. 33–36).** Efeitos das ações de um agente sobre os demais que <mark>não estão refletidos nos preços</mark>. Exemplo do PDF: o preço do SUV inclui os custos e lucros da cadeia e os impostos (custo privado), mas não a poluição, o barulho e o risco aos outros (custos sociais). Tecnicamente, há externalidade quando o custo social difere do privado ou o benefício social difere do privado.
 
 | Tipo | Condição | Tendência | Correção alocativa |
@@ -132,6 +123,8 @@ Consequências das duas características (p. 28–29): a <mark>não exclusividad
 
 - **Ausência de direitos de propriedade:** o que não tem dono é mal cuidado (bancos de praça, rios usados como esgoto). Direitos bem definidos internalizam custos e benefícios. A <mark>tragédia dos comuns</mark>: as pastagens comuns da Inglaterra medieval foram usadas em excesso e destruídas (p. 38).
 - **Custos de transação e o <mark>teorema de Coase</mark> (1960):** mesmo com direitos de propriedade definidos, custos de transação altos permitem externalidades. Exemplo das duas fazendas (o gado de A invade a plantação de B): <mark style="background:rgba(255,0,0,0.25)">seja o direito de A ou de B</mark>, a cerca só é construída quando custa menos que o risco à colheita, e o resultado é socialmente ótimo nos dois casos (p. 39). <mark>Se as partes puderem barganhar sem custo, a alocação será eficiente, qualquer que seja a atribuição dos direitos de propriedade</mark> (p. 40). Com milhares de vítimas da poluição, <mark style="background:rgba(255,0,0,0.25)">organizar a barganha é caro</mark> e a solução privada falha; aí o governo intervém.
+
+**3. Como corrigir**
 
 **Instrumentos contra a poluição (p. 40–44).**
 
@@ -155,7 +148,19 @@ Qualquer medida do governo para reduzir externalidade negativa ou incentivar a p
 > Figura ilustrativa (sem lastro). Resume os 4 mecanismos que a FCC mais troca entre si: Coase (privado), Imposto de Pigou (certeza de custo), Limite de emissão (certeza de nível) e Licenças negociáveis (teto ao menor custo total).
 > ![[Grafico - bens publicos externalidades e instrumentos.svg]]
 
+**4. Monopólio natural**
+
 **Monopólio natural.** Barreira das economias de escala, peso morto e regulação (p = CMe como melhor solução prática) estão em [[P1 - Micro e Finanças Públicas#Monopólio e monopsônio]].
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q73 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Características dos bens públicos; a certa é "(D) não ser possível impedir o seu usufruto por um cidadão."
+> **Lastro:** PDF p. 18 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q73]]
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q74 (gab. C · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Externalidades; a certa é "(C) F – V – V."
+> **Lastro:** PDF p. 18 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q74]]
 
 > [!example]- Cobrado em prova — FGV (PDF 9 do Estratégia RFB, edição atual)
 > - **FGV 2024 · TCE-RR · Auditor Substituto (gab. C):** bens públicos como a defesa são não rivais e não excludentes, o que desestimula a oferta privada (carona) (p. 110).
@@ -174,6 +179,11 @@ Qualquer medida do governo para reduzir externalidade negativa ou incentivar a p
 
 > [!info]- Ponte
 > [[#Funções do Estado e falhas de mercado]] — a função alocativa que oferta os bens públicos e corrige externalidades. [[#Federalismo fiscal e repartição de competências]] — Tiebout é argumento a favor da descentralização fiscal. [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q91]] e [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Gerais)#Q95]] — Pigou × Coase e a teoria pigouviana do bem-estar. [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q46]] — Tiebout e os bens públicos locais. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q73]] — bens públicos e externalidades. [[P1 - Micro e Finanças Públicas#- Eficiência econômica;]] — o 1º teorema do bem-estar supõe ausência de externalidades.
+
+> [!example]- 🗺️ Mapa mental: Licenças negociáveis
+> ![[Mapa de erros - Reincidentes da revisão (27-11).excalidraw#^frame=frb2eb216e02|700]]
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 10 (Prof. Celso Natale). As páginas citadas são as do PDF.*
 
 ### Falhas de governo: Escolha Pública, captura e rent seeking
 - [ ] status [dom:: 0] [peso:: 2]
@@ -272,10 +282,9 @@ Analisa como as funções fiscais (alocativa, distributiva e estabilizadora), as
 ### Teoria da tributação: eficiência, equidade, progressividade
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q75 (gab. A · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Princípios do sistema tributário ideal; a certa é "(A) 1 – 2 – 3 – 4."
-> **Lastro:** PDF p. 18 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q75]]
+**A ideia em uma frase:** um bom tributo <mark style="background:#fff88f">atrapalha pouco as escolhas (eficiência) e reparte a conta de forma justa (equidade)</mark>; muitas vezes ganhar em um custa no outro.
+
+**1. Os critérios**
 
 Estuda como desenhar um sistema tributário que arrecade minimizando distorções (**eficiência**) e distribuindo a carga de forma justa (**equidade**).
 
@@ -310,6 +319,8 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 - <mark>Lump-sum</mark> (montante fixo por pessoa): regressivo, mas neutro (p. 22).
 - <mark>Laffer</mark>: parábola em "U" invertido; em 0% nada se arrecada; o ponto ótimo é o de arrecadação máxima; acima dele, as pessoas deixam de praticar o fato gerador ou sonegam; em 100% nada se arrecada (p. 42–43). A elasticidade da arrecadação em relação à tributação é positiva até o ponto ótimo e negativa depois (p. 44).
 
+**2. Como medir a progressividade**
+
 **Elasticidade-renda da arrecadação (p. 19–21).** ERᴀ = variação % da arrecadação ÷ variação % da renda.
 
 | ERᴀ | Leitura |
@@ -328,6 +339,11 @@ Estuda como desenhar um sistema tributário que arrecade minimizando distorçõe
 > **Passo a passo (exemplos do PDF).** (1) Tabela de 10% até R$ 3.000 e 50% acima: quem ganha R$ 4.000 paga 300 + 500 = R$ 800; média = 800 ÷ 4.000 = **20%**; marginal = **50%** (p. 66). (2) Lump-sum de R$ 400: média de 10% para quem ganha R$ 4.000 e de 40% para quem ganha R$ 1.000; marginal **zero** para os dois (p. 67). (3) Elasticidade-renda com a tabela do IRPF de maio de 2025: renda de R$ 3.000 paga 3.000 × 15% − 394,16 = R$ 55,84; renda de R$ 6.000 paga 6.000 × 27,5% − 908,73 = R$ 741,27; a renda subiu 100% e a arrecadação 1.227,49%, então ERᴀ ≈ 12,27 (> 1, progressivo) (p. 19–20). O PDF avisa que, desde janeiro de 2026, a Lei 15.270/2025 aplica uma redução sobre essa tabela; para estudar a elasticidade usa-se a tabela sem ela.
 >
 > **O erro clássico.** Dizer que o imposto é progressivo porque "quem ganha mais paga mais em reais" (isso também acontece no proporcional); ou ligar a distorção à alíquota média.
+
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q75 (gab. A · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Princípios do sistema tributário ideal; a certa é "(A) 1 – 2 – 3 – 4."
+> **Lastro:** PDF p. 18 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q75]]
 
 > [!example]- Cobrado em prova — FGV (princípios, progressividade e Laffer)
 > *Fonte: cap. 23 do Estratégia RFB, 23.21 "Questões - FGV", p. 87–116.*

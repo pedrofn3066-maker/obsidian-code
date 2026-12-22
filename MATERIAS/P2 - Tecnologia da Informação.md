@@ -270,23 +270,13 @@ Algumas questões tentam confundir com termos que parecem relacionados, mas não
 ##### Autenticação: os 3 Fatores e MFA
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-27
 
+**A ideia em uma frase:** autenticar é provar quem você é, e a autenticação forte exige <mark style="background:#fff88f">dois ou mais fatores distintos</mark> entre o que você sabe, tem e é.
+
 | Fator | Exemplos |
 | --- | --- |
 | **O que você sabe** | Senha, PIN, perguntas de segurança, código. |
 | **O que você tem** | Token, smartcard, celular, certificado, aplicativo autenticador. |
 | **O que você é** | Biometria: digital, face, íris, voz etc. |
-
-Boas práticas de senha: <mark class="prova" style="background:rgba(0,170,170,0.28)">comprimento e complexidade</mark>, <mark class="prova" style="background:rgba(0,170,170,0.28)">não reutilizar, evitar dados pessoais, usar gerenciador de senhas e MFA</mark>. **TOTP** é baseado em **tempo**; **HOTP**, em **contador**.
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q17 (gab. D · oficial)
-> **Trecho usado:** "Boas práticas de senha: comprimento e complexidade"
-> **Como cobrou:** conceito — seis itens V/F (gab. D: F, F, V, V, V, V). O item 3 ("senhas com combinações variadas de caracteres" reduzem riscos de acesso indevido) é o que a nota cobre; login compartilhado, encerramento de sessão e atualização cadastral só se resolvem por inferência.
-> **Lastro:** PDF p. 12 · Q17
-
-> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q17 (gab. C · oficial)
-> **Trecho usado:** "não reutilizar, evitar dados pessoais, usar gerenciador de senhas e MFA"
-> **Como cobrou:** conceito — sequência de nove itens V/F (gab. C: V, V, F, V, F, V, V, V, F). Dois cobrem o que a nota tem: "A utilização de senhas distintas para diferentes serviços reduz o impacto caso uma delas venha a ser comprometida" (V) e "O uso de autenticação em dois fatores pode acrescentar uma camada de proteção… além da senha" (V). Extensão .pdf, nuvem, phishing e sessão em computador compartilhado não estão na nota.
-> **Lastro:** Caderno tipo 3, p. 9 · Q17
 
 **Autenticação forte (MFA):** usa **dois ou mais fatores distintos** — não basta somar credenciais do mesmo fator.
 
@@ -295,8 +285,9 @@ Boas práticas de senha: <mark class="prova" style="background:rgba(0,170,170,0.
 > SENHA + TOKEN = **fatores distintos** ✅
 > CARTÃO + BIOMETRIA = **fatores distintos** ✅
 
-*(Guruja, aba Bizu — Segurança da Informação)*
+Boas práticas de senha: <mark class="prova" style="background:rgba(0,170,170,0.28)">comprimento e complexidade</mark>, <mark class="prova" style="background:rgba(0,170,170,0.28)">não reutilizar, evitar dados pessoais, usar gerenciador de senhas e MFA</mark>. **TOTP** é baseado em **tempo**; **HOTP**, em **contador**.
 
+*(Guruja, aba Bizu — Segurança da Informação)*
 
 **Identificação × autenticação × autorização** *(Estratégia, Segurança da Informação, p. 63-65, 90)*
 
@@ -311,17 +302,17 @@ Boas práticas de senha: <mark class="prova" style="background:rgba(0,170,170,0.
 
 **Biometria: taxas de erro** *(p. 93)*: **FPIR** (*false positive identification rate*) mede quantas vezes o sistema identifica um impostor como usuário legítimo; **FNIR** (*false negative identification rate*) mede quantas vezes deixa de identificar corretamente um usuário legítimo.
 
-> [!tip]- Lupa: identificação × autenticação × autorização
-> **A ideia:** são três portas em sequência: dizer quem é, provar que é, e só então saber até onde pode ir.
-> **Passo a passo:** digitar o CPF no site do banco é identificação; digitar a senha ou o código do celular é autenticação; poder consultar o saldo, mas não aprovar empréstimo, é autorização. Exemplo ilustrativo (sem lastro).
-> **Erro clássico:** tratar autorização como sinônimo de autenticação, ou dar à autorização a definição de outro princípio (FCC, MP-MA 2013).
-
 **Complementos do curso RFB: autenticação** *(Estratégia RFB · Segurança da informação aplicada, p. 103, 108, 112 e 140–141)*
 
 - **Verificação em duas etapas:** depois da senha, um segundo passo. O **código de verificação** gerado por aplicativo autenticador no celular é diferente do **token gerador de senhas** (dispositivo físico), do cartão de segurança e do dispositivo confiável (p. 103 e 111).
 - O **controle de acesso físico** é a primeira barreira; biometria é procedimento típico dele (p. 108 e 134).
 - Biometria por **minúcias** (características de Galton) = reconhecimento da **impressão digital** (p. 112).
 - Ordem do acesso a um recurso: **identificação → autenticação → autorização → auditoria**; autenticação = validação do usuário (p. 140–141).
+
+> [!tip]- Lupa: identificação × autenticação × autorização
+> **A ideia:** são três portas em sequência: dizer quem é, provar que é, e só então saber até onde pode ir.
+> **Passo a passo:** digitar o CPF no site do banco é identificação; digitar a senha ou o código do celular é autenticação; poder consultar o saldo, mas não aprovar empréstimo, é autorização. Exemplo ilustrativo (sem lastro).
+> **Erro clássico:** tratar autorização como sinônimo de autenticação, ou dar à autorização a definição de outro princípio (FCC, MP-MA 2013).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 1: autenticação e controle de acesso)
 > - FGV, MP-GO 2022 → aplicativo autenticador instalado no celular = verificação em duas etapas por código de verificação (gab. A) (p. 103).
@@ -332,6 +323,16 @@ Boas práticas de senha: <mark class="prova" style="background:rgba(0,170,170,0.
 > - FGV, DPE-RJ 2014 → fortalece a senha: letras, números e símbolos do teclado (gab. C) (p. 135).
 > - FGV, FIOCRUZ 2010 → ordem dos procedimentos lógicos: identificação, autenticação, autorização e auditoria (gab. B) (p. 140).
 > - FGV, FIOCRUZ 2010 → autenticação consiste em validação de usuário (gab. C) (p. 141).
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos (Agente de Fiscalização G) · Q17 (gab. D · oficial)
+> **Trecho usado:** "Boas práticas de senha: comprimento e complexidade"
+> **Como cobrou:** conceito — seis itens V/F (gab. D: F, F, V, V, V, V). O item 3 ("senhas com combinações variadas de caracteres" reduzem riscos de acesso indevido) é o que a nota cobre; login compartilhado, encerramento de sessão e atualização cadastral só se resolvem por inferência.
+> **Lastro:** PDF p. 12 · Q17
+
+> [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q17 (gab. C · oficial)
+> **Trecho usado:** "não reutilizar, evitar dados pessoais, usar gerenciador de senhas e MFA"
+> **Como cobrou:** conceito — sequência de nove itens V/F (gab. C: V, V, F, V, F, V, V, V, F). Dois cobrem o que a nota tem: "A utilização de senhas distintas para diferentes serviços reduz o impacto caso uma delas venha a ser comprometida" (V) e "O uso de autenticação em dois fatores pode acrescentar uma camada de proteção… além da senha" (V). Extensão .pdf, nuvem, phishing e sessão em computador compartilhado não estão na nota.
+> **Lastro:** Caderno tipo 3, p. 9 · Q17
 
 ##### Classificação de Dados
 - [ ] status [dom:: 2] [peso:: 3]
@@ -396,7 +397,7 @@ Um único incidente pode violar múltiplos princípios. Por exemplo, um invasor 
 #### Malwares, ataques e engenharia social
 - [ ] status [dom:: 0] [peso:: 2]
 
-*(Estratégia RFB · Riscos humanos e engenharia social, resumo p. 109–117)*
+**A ideia em uma frase:** malware é <mark style="background:#fff88f">programa feito para causar dano</mark>; golpe, como o phishing, engana a pessoa. Para identificar, veja como chega, como se espalha e o que faz.
 
 **Malware** (*malicious software*) = programa feito para executar ações danosas num computador. Infecta por: vulnerabilidade de programa ou autoexecução de mídia removível; página maliciosa em navegador vulnerável; invasor que insere o código; execução de arquivo infectado (anexo, mídia, página, outro computador) (p. 109).
 
@@ -440,10 +441,6 @@ Um único incidente pode violar múltiplos princípios. Por exemplo, um invasor 
 > **O passo a passo:** 1) e-mail ou página falsa em massa → **phishing**; 2) a pessoa digitou o endereço certo e foi redirecionada → **pharming** (DNS); 3) mensagem personalizada para uma pessoa ou grupo → **spear phishing**; 4) alvo é diretor ou CEO → **whaling**; 5) por SMS → **smishing**; por telefone → **vishing**.
 > **O erro clássico:** confundir pharming com phishing (no pharming não há link clicado) ou phishing com malware (phishing é golpe, não programa).
 
-> [!info]- Ponte
-> - [[P2 - Tecnologia da Informação#BACKUP]]: o backup é a garantia contra o ransomware.
-> - [[P2 - Tecnologia da Informação#Princípios Básicos (Pilares da Segurança da Informação)]]: DoS e DDoS atacam a disponibilidade.
-
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 3: malwares)
 > - FGV, TCE-TO 2022 → senha digitada em teclado virtual e mesmo assim capturada = screenlogger (gab. E) (p. 121).
 > - FGV, TCE-RR 2025 → I (CoolWebSearch é spyware), II (keylogger) e III (ransomware) certas (gab. E) (p. 118).
@@ -483,6 +480,11 @@ Um único incidente pode violar múltiplos princípios. Por exemplo, um invasor 
 > - FGV, COMPESA 2016 → e-mail indesejado que os gerenciadores filtram = spam (gab. D) (p. 134).
 > - FGV, SEAD-AP 2010 → hacking de sistemas telefônicos e software pirata = phreaking e warez (gab. B) (p. 7).
 
+> [!info]- Ponte
+> - [[P2 - Tecnologia da Informação#BACKUP]]: o backup é a garantia contra o ransomware.
+> - [[P2 - Tecnologia da Informação#Princípios Básicos (Pilares da Segurança da Informação)]]: DoS e DDoS atacam a disponibilidade.
+
+*(Estratégia RFB · Riscos humanos e engenharia social, resumo p. 109–117)*
 
 #### BACKUP
 - [ ] status [dom:: 2] [peso:: 3]
@@ -507,6 +509,8 @@ Fazer _backups_ regularmente também é essencial para proteger os seus dados po
 ### Certificação digital e assinatura eletrônica
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-27
 
+**A ideia em uma frase:** a assinatura digital junta hash e criptografia assimétrica: <mark style="background:#fff88f">assina-se com a chave privada e verifica-se com a pública</mark>, e o certificado diz de quem é essa chave pública.
+
 **Criptografia Simétrica, Assimétrica e Híbrida**
 
 | Tipo | Características |
@@ -514,11 +518,6 @@ Fazer _backups_ regularmente também é essencial para proteger os seus dados po
 | **Simétrica** | Mesma chave para cifrar/decifrar; rápida; problema de distribuição da chave. Exemplos: DES, 3DES, AES, IDEA, RC4 e Blowfish. |
 | **Assimétrica** | Par chave pública + privada; facilita troca segura e assinatura. Exemplos: RSA, DSA, ECDSA e ElGamal. |
 | **Híbrida** | Assimétrica protege a troca da chave de sessão; simétrica protege os dados (é o modelo usado na prática — TLS/HTTPS, por exemplo). |
-
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q31 (gab. B · preliminar)
-> **Trecho usado:** "Simétrica | Mesma chave para cifrar/decifrar; rápida; problema de distribuição da chave"
-> **Como cobrou:** conceito — questão de asserção com PORQUE. A I diz que "A criptografia simétrica utiliza uma única chave secreta, compartilhada entre as partes, para cifrar e decifrar as mensagens trocadas" (V); a II, sobre o firewall (V), não a justifica. Gab. B: "As asserções I e II são verdadeiras, mas a II não é uma justificativa correta da I." A nota cobre só o lado da I; a função do firewall não está aqui.
-> **Lastro:** PDF p. 12 · Q31
 
 > [!info] Princípio de Kerckhoff
 > A segurança deve depender do **sigilo da chave**, não do segredo do algoritmo — o algoritmo pode (e deve) ser público e auditável.
@@ -539,6 +538,9 @@ Hash transforma entrada de tamanho variável em resumo de tamanho fixo; deve ser
 
 Garante **integridade**, **autenticidade** e **irretratabilidade/não repúdio** — <mark style="background:#fff88f">nunca confidencialidade</mark> (isso é papel da criptografia, não da assinatura). Utiliza função hash + criptografia assimétrica: o emissor assina com sua **chave privada**; a verificação usa sua **chave pública**.
 
+> [!warning] ⚠️ Pegadinha clássica de prova (IBAM, Pref. Santos 2020)
+> **Assinatura eletrônica** é a expressão mais ampla — inclui clique, assinatura manuscrita em tela, geolocalização, biometria etc. **Nem toda assinatura eletrônica é uma assinatura digital**: a assinatura digital é a modalidade específica baseada em criptografia assimétrica **e certificado digital**.
+
 **Certificado Digital e ICP-Brasil**
 
 Documento eletrônico que associa uma **identidade a uma chave pública**, emitido por uma Autoridade Certificadora (AC).
@@ -547,22 +549,9 @@ Documento eletrônico que associa uma **identidade a uma chave pública**, emiti
 
 Hierarquia da ICP-Brasil: <mark class="prova" style="background:rgba(0,170,170,0.28)">**AC-Raiz** (topo da cadeia; define políticas, audita/fiscaliza as subordinadas) → **AC** (emite, distribui, renova, revoga e gerencia certificados) → **AR** (identifica o solicitante, registra e encaminha o pedido à AC)</mark> → **Titular**.
 
-> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q38 (gab. D · preliminar)
-> **Trecho usado:** "AC-Raiz (topo da cadeia; define políticas, audita/fiscaliza as subordinadas) → AC (emite … certificados) → AR (identifica o solicitante, registra e encaminha o pedido à AC)"
-> **Como cobrou:** troca de termo — o item II diz que "a autoridade de registro ocupa o topo da hierarquia e responde pelo credenciamento das demais autoridades certificadoras do país" (F); na nota o topo é a AC-Raiz e a AR só identifica, registra e encaminha o pedido à AC. Gab. D: I e III verdadeiras (certificado liga a chave pública à identidade do titular; assinatura assimétrica dá autoria e integridade).
-> **Lastro:** PDF p. 14 · Q38
-
-> [!tip]- Lupa de prova: AC-Raiz × AR na ICP-Brasil
-> **O padrão:** a afirmativa troca o papel de dois elos da cadeia, dando à AR o topo da hierarquia. Padrão de 1 prova, não confirmado (só a Guarulhos Manhã cobrou este heading).
-> **A armadilha:** o item II — "a autoridade de registro ocupa o topo da hierarquia e responde pelo credenciamento das demais autoridades certificadoras do país" — vem entre dois itens verdadeiros (I e III); quem não confere a hierarquia cai em "(B) I, II e III." ou em "(E) I e II, apenas."
-> **Como resolver:** pela nota, o topo é a AC-Raiz; a AC emite e gerencia certificados; a AR só identifica o solicitante, registra e encaminha o pedido à AC. Item que põe a AR no topo é falso (Mapa de Fixação: AC → emite | AR → identifica e encaminha).
-
 Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, emissor, validade, titular, chave pública, assinatura da AC), validados por uma **cadeia de certificação** até uma raiz confiável (existe também o **Web of Trust**, modelo alternativo descentralizado, sem AC central).
 
 **Tipos de certificado:** **A** (Assinatura digital — autenticidade/integridade de documentos) × **S** (Sigilo — criptografia de documentos/dados). Cada tipo tem categorias A1/S1 a A4/S4, conforme geração das chaves, armazenamento e validade.
-
-> [!warning] ⚠️ Pegadinha clássica de prova (IBAM, Pref. Santos 2020)
-> **Assinatura eletrônica** é a expressão mais ampla — inclui clique, assinatura manuscrita em tela, geolocalização, biometria etc. **Nem toda assinatura eletrônica é uma assinatura digital**: a assinatura digital é a modalidade específica baseada em criptografia assimétrica **e certificado digital**.
 
 > [!example]- 🧩 Mapa de Fixação (Super Bizu Final da Guruja)
 > CID → Confidencialidade + Integridade + Disponibilidade
@@ -574,6 +563,21 @@ Certificados seguem o padrão **X.509** (versão, número de série, algoritmo, 
 > AC → emite | AR → identifica e encaminha
 
 *(Guruja, aba Bizu — Segurança da Informação, bloco C)*
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q38 (gab. D · preliminar)
+> **Trecho usado:** "AC-Raiz (topo da cadeia; define políticas, audita/fiscaliza as subordinadas) → AC (emite … certificados) → AR (identifica o solicitante, registra e encaminha o pedido à AC)"
+> **Como cobrou:** troca de termo — o item II diz que "a autoridade de registro ocupa o topo da hierarquia e responde pelo credenciamento das demais autoridades certificadoras do país" (F); na nota o topo é a AC-Raiz e a AR só identifica, registra e encaminha o pedido à AC. Gab. D: I e III verdadeiras (certificado liga a chave pública à identidade do titular; assinatura assimétrica dá autoria e integridade).
+> **Lastro:** PDF p. 14 · Q38
+
+> [!tip]- Lupa de prova: AC-Raiz × AR na ICP-Brasil
+> **O padrão:** a afirmativa troca o papel de dois elos da cadeia, dando à AR o topo da hierarquia. Padrão de 1 prova, não confirmado (só a Guarulhos Manhã cobrou este heading).
+> **A armadilha:** o item II — "a autoridade de registro ocupa o topo da hierarquia e responde pelo credenciamento das demais autoridades certificadoras do país" — vem entre dois itens verdadeiros (I e III); quem não confere a hierarquia cai em "(B) I, II e III." ou em "(E) I e II, apenas."
+> **Como resolver:** pela nota, o topo é a AC-Raiz; a AC emite e gerencia certificados; a AR só identifica o solicitante, registra e encaminha o pedido à AC. Item que põe a AR no topo é falso (Mapa de Fixação: AC → emite | AR → identifica e encaminha).
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q31 (gab. B · preliminar)
+> **Trecho usado:** "Simétrica | Mesma chave para cifrar/decifrar; rápida; problema de distribuição da chave"
+> **Como cobrou:** conceito — questão de asserção com PORQUE. A I diz que "A criptografia simétrica utiliza uma única chave secreta, compartilhada entre as partes, para cifrar e decifrar as mensagens trocadas" (V); a II, sobre o firewall (V), não a justifica. Gab. B: "As asserções I e II são verdadeiras, mas a II não é uma justificativa correta da I." A nota cobre só o lado da I; a função do firewall não está aqui.
+> **Lastro:** PDF p. 12 · Q31
 
 #### Criptografia: algoritmos, garantias e sentido das chaves
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
@@ -825,9 +829,11 @@ As bancas cobram a norma de forma tangencial. O ciclo segue o **PDCA** e tem a *
 ##### 1. Gerenciamento de Processos de Negócio (BPM)
 - [x] status [dom:: 3] [peso:: 3] ✅ 2026-09-18
 
-> _“Gerenciamento de processo de negócio (BPM- Business Process Management) representa uma nova forma de visualizar as operações de negocio que vai além das estruturas funcionais tradicionais.”_ (PBM CBOK, 2013, p.33)
+**A ideia em uma frase:** BPM é uma disciplina gerencial que <mark style="background:#fff88f">trata o trabalho de ponta a ponta</mark>, em ciclo contínuo, para entregar valor ao cliente; a tecnologia apoia, não lidera.
 
 Segundo o Wikipédia, BPM é um conceito que une **gestão de negócios** e **tecnologia da informação** com foco na **otimização dos resultados** das organizações **por meio da melhoria dos** **processos de negócio**.
+
+> _“Gerenciamento de processo de negócio (BPM- Business Process Management) representa uma nova forma de visualizar as operações de negocio que vai além das estruturas funcionais tradicionais.”_ (PBM CBOK, 2013, p.33)
 
 A banca CESPE/CEBRASPE já definiu o BPM da seguinte maneira:
 
@@ -1074,9 +1080,11 @@ Abordagens de melhoria *(p. 75-77)*:
 ##### 1. Business Process Model and Notation (BPMN)
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-18
 
-> Notação padrão para o desenho de fluxogramas em Processos de Negócios que refere-se um conjunto de regras e convenções, determinando como os fluxogramas devem ser desenhados (WHITE, 2006)
+**A ideia em uma frase:** BPMN é a notação padrão para desenhar processos, e <mark style="background:#fff88f">cada diagrama mostra uma visão</mark>: o processo por dentro (orquestração), a troca de mensagens (coreografia) ou a interação entre organizações (colaboração).
 
 - O BPMN é um conjunto de convenções gráficas para descrever processos de negócios, **especificamente projetada** para coordenar a **sequência de processos** e a **troca de mensagens** existente **entre processos**.
+
+> Notação padrão para o desenho de fluxogramas em Processos de Negócios que refere-se um conjunto de regras e convenções, determinando como os fluxogramas devem ser desenhados (WHITE, 2006)
 
 De acordo com Chinosi e Trombetta (2012), o BPMN pode modelar três tipos diferentes de Processos de Negócios usando três sub-modelos:
 
@@ -1109,10 +1117,9 @@ De acordo com Chinosi e Trombetta (2012), o BPMN pode modelar três tipos difere
 ![[Captura de Tela 2026-08-19 às 12.25.47.png|705]]
 ![[Captura de Tela 2026-08-19 às 12.26.10.png|715]]
 
-**Na imagem acima, o primeiro gateway da esquerda para direita é o "Garfo" ou "Fork" e o segundo (mais a direita) é o Join, ou seja, a convergência do fluxo, aonde temos as duas entradas que devem ser concluídas para que a única saída aconteça.**
-
 ![[Pasted image 20260821153917.png]]
 
+**Na imagem acima, o primeiro gateway da esquerda para direita é o "Garfo" ou "Fork" e o segundo (mais a direita) é o Join, ou seja, a convergência do fluxo, aonde temos as duas entradas que devem ser concluídas para que a única saída aconteça.**
 
 **1.3 Submodelos do BPMN 2.0** *(Estratégia, BPMN, p. 11-17)*
 

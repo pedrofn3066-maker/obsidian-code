@@ -326,10 +326,14 @@ Nível P1: índices de liquidez, endividamento, rentabilidade e atividade; anál
 
 ### Análise Vertical e Horizontal
 
+**A ideia em uma frase:** a vertical é uma <mark style="background:#fff88f">foto</mark> (cada conta contra o total do mesmo período) e a horizontal é um filme (a mesma conta ao longo do tempo).
+
 | | Compara | Fórmula |
 | --- | --- | --- |
 | **Vertical** (estrutura) | contas diferentes, mesmo período | Conta / Total do grupo (Ativo, Passivo ou Receita) × 100 |
 | **Horizontal** (evolução) | mesma conta, períodos diferentes | (Valor do período atual − Valor do período-base) / Valor do período-base × 100 |
+
+⚠️ Pegadinha clássica: trocar as duas — Vertical é **foto** de uma conta contra o todo; Horizontal é **filme** da mesma conta ao longo do tempo.
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q53 (gab. A · preliminar) e FCC 2026 · ISS Manaus (Específicos) · Q58 (gab. E · preliminar)
 > **Trecho usado:** "Horizontal (evolução) | mesma conta, períodos diferentes | (Valor do período atual − Valor do período-base) / Valor do período-base × 100"
@@ -341,8 +345,6 @@ Nível P1: índices de liquidez, endividamento, rentabilidade e atividade; anál
 > **Trecho usado:** "Vertical (estrutura) | contas diferentes, mesmo período | Conta / Total do grupo (Ativo, Passivo ou Receita) × 100"
 > **Como cobrou:** cálculo — a certa é a (C), CMV 65%, LB 35%, administrativas 12% e LAIR 13%; a (B) divide pela receita bruta
 > **Lastro:** PDF p. 17 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q54]]
-
-⚠️ Pegadinha clássica: trocar as duas — Vertical é **foto** de uma conta contra o todo; Horizontal é **filme** da mesma conta ao longo do tempo.
 
 ### Índices de Liquidez
 
@@ -383,10 +385,7 @@ Prova da primeira linha: LC = 200/100 = 2,0; paga 50 com caixa → 150/50 = 3,0 
 
 ### Índices de Endividamento (Estrutura de Capital)
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q39 (gab. C · oficial)
-> **Trecho usado:** o endividamento geral mede a "solvência de longo prazo da empresa e sua alavancagem financeira" (linha abaixo da tabela). ⚠️ A cobertura de caixa como índice de solvência de longo prazo não tem fonte no cofre.
-> **Como cobrou:** rol/lista fechada — Indicadores de solvência de longo prazo; a certa é "(C) Índice de Endividamento Total e Cobertura de Caixa."
-> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q39]]
+**A ideia em uma frase:** estes índices mostram <mark style="background:#fff88f">quanto do dinheiro da empresa é de terceiros</mark> e quanto dessa dívida vence logo.
 
 Medem de onde vem o capital (próprio × terceiros) e o perfil da dívida.
 
@@ -398,6 +397,15 @@ Medem de onde vem o capital (próprio × terceiros) e o perfil da dívida.
 | Imobilização do Patrimônio Líquido (IPL) | (Investimentos + Imobilizado + Intangível) / PL | quanto do capital próprio está aplicado no ativo permanente — quanto menor, melhor (sobra PL para financiar o giro) |
 | Imobilização de Recursos Não Correntes (IRNC) | (Investimentos + Imobilizado + Intangível) / (PL + PNC) | idem, mas contra todo o capital de longo prazo (próprio + terceiros) — quanto menor, melhor |
 
+- O endividamento geral está ligado à <mark style="background:rgba(255,0,0,0.25)">solvência de longo prazo</mark> (capacidade de saldar as dívidas de longo prazo) e à **alavancagem financeira**: quanto maior o índice, maior a alavancagem (PDF 37 do Estratégia RFB, p. 47, comentário de questão FGV do MPC-PA).
+
+⚠️ Pegadinha de banca (CEBRASPE cobra a fórmula literal): o numerador da IPL e da IRNC é só o **ativo permanente** (Investimentos + Imobilizado + Intangível) — **não** o ANC inteiro. O Realizável a Longo Prazo (ANC ≠ ativo permanente) fica de fora, porque é um direito/crédito de longo prazo, não uma aplicação fixa de capital. Se IPL > 1, o PL não cobre nem o ativo permanente — parte dele foi financiada com capital de terceiros, e o CCL tende a ficar negativo (ver adiante).
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q39 (gab. C · oficial)
+> **Trecho usado:** o endividamento geral mede a "solvência de longo prazo da empresa e sua alavancagem financeira" (linha abaixo da tabela). ⚠️ A cobertura de caixa como índice de solvência de longo prazo não tem fonte no cofre.
+> **Como cobrou:** rol/lista fechada — Indicadores de solvência de longo prazo; a certa é "(C) Índice de Endividamento Total e Cobertura de Caixa."
+> **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q39]]
+
 > [!example]- Prova anterior: FGV 2018 · SEFIN-RO · Q63 (gab. C · oficial, definitivo)
 > **Trecho usado:** "Endividamento Geral (EG) | (PC + PNC) / Ativo Total | quanto do ativo é financiado por terceiros; complemento do capital próprio (EG + PL/AT…"
 > **Como cobrou:** cálculo — teto do passivo = 70% do ativo total; limite = 455.000 − 250.000; a certa é "(C) R$ 205.000."
@@ -408,14 +416,10 @@ Medem de onde vem o capital (próprio × terceiros) e o perfil da dívida.
 > **A armadilha:** aplicar o percentual sobre o PL em vez do ativo total (pegadinha da própria questão).
 > **Como resolver:** EG = (PC + PNC) / Ativo Total (tabela acima): teto do passivo = 70% × 650.000 = 455.000; limite = 455.000 − 250.000 = 205.000 (gab. C).
 
-- O endividamento geral está ligado à <mark style="background:rgba(255,0,0,0.25)">solvência de longo prazo</mark> (capacidade de saldar as dívidas de longo prazo) e à **alavancagem financeira**: quanto maior o índice, maior a alavancagem (PDF 37 do Estratégia RFB, p. 47, comentário de questão FGV do MPC-PA).
-
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q63 (gab. C · preliminar)
 > **Trecho usado:** "Participação de Capital de Terceiros (PCT) (PC + PNC) / PL"
 > **Como cobrou:** cálculo — capital próprio sobre capital total (PL de R$ 10 mil sobre ativo de R$ 250 mil); a certa é «(C) 4%»
 > **Lastro:** PDF p. 16 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q63]]
-
-⚠️ Pegadinha de banca (CEBRASPE cobra a fórmula literal): o numerador da IPL e da IRNC é só o **ativo permanente** (Investimentos + Imobilizado + Intangível) — **não** o ANC inteiro. O Realizável a Longo Prazo (ANC ≠ ativo permanente) fica de fora, porque é um direito/crédito de longo prazo, não uma aplicação fixa de capital. Se IPL > 1, o PL não cobre nem o ativo permanente — parte dele foi financiada com capital de terceiros, e o CCL tende a ficar negativo (ver adiante).
 
 ### Índices de Rentabilidade e Lucratividade (margens)
 
@@ -463,21 +467,23 @@ PMRE e PMRV: quanto menor, melhor (gira mais rápido). PMPC: quanto maior, melho
 
 ### Capital de Giro e Necessidade de Capital de Giro (NCG)
 
+**A ideia em uma frase:** o CCL olha todo o circulante; a NCG olha <mark style="background:#fff88f">só as contas da operação</mark> (estoques, clientes, fornecedores); a diferença entre os dois é o Saldo de Tesouraria.
+
 - **Capital Circulante Líquido (CCL)** <mark class="prova" style="background:rgba(0,170,170,0.28)">= AC − PC</mark> (a peça que já estava registrada no vault). CCL negativo = parte do Ativo Não Circulante financiada com dívida de curto prazo.
 - **Necessidade de Capital de Giro (NCG)**, também chamada Investimento Operacional em Giro (IOG): NCG = Ativo Circulante Operacional (ACO) − Passivo Circulante Operacional (PCO). Só entram contas **operacionais/cíclicas** (estoques, clientes, fornecedores) — caixa, aplicações financeiras e empréstimos de curto prazo ficam de fora, por serem financeiros/erráticos, não operacionais.
 - Pela ótica do ciclo: a NCG cresce quando o Ciclo Financeiro se alonga (estoque parado, cliente demorando a pagar, fornecedor cobrando rápido).
 
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q81 (gab. C · preliminar)
-> **Trecho usado:** "Necessidade de Capital de Giro (NCG), também chamada Investimento Operacional em Giro (IOG): NCG = Ativo Circulante Operacional (ACO) − Passivo Circulante Operacional (PCO). Só…"
-> **Como cobrou:** cálculo — a certa é "(C) o Capital Circulante Líquido é positivo"; a (D) afirma NCG positiva, mas ela é negativa
-> **Lastro:** PDF p. 23 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q81]]
+📌 Trio clássico de prova: **CCL** (visão contábil, todo o AC/PC) × **NCG** (visão operacional, só o cíclico) × **Saldo de Tesouraria (ST)** = CCL − NCG (folga ou aperto financeiro de curto prazo, olhando só a parte não operacional).
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q56 (gab. B · preliminar)
 > **Trecho usado:** "Capital Circulante Líquido (CCL) = AC − PC (a peça que já estava registrada no vault). CCL negativo = parte do Ativo Não Circulante financiada…"
 > **Como cobrou:** cálculo — a certa é "(B) aumenta de R$ 600.000 para R$ 1.200.000, enquanto o custo financeiro anual… aumenta em R$ 36.000"; a (E) inverte o custo
 > **Lastro:** PDF p. 18 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q56]]
 
-📌 Trio clássico de prova: **CCL** (visão contábil, todo o AC/PC) × **NCG** (visão operacional, só o cíclico) × **Saldo de Tesouraria (ST)** = CCL − NCG (folga ou aperto financeiro de curto prazo, olhando só a parte não operacional).
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q81 (gab. C · preliminar)
+> **Trecho usado:** "Necessidade de Capital de Giro (NCG), também chamada Investimento Operacional em Giro (IOG): NCG = Ativo Circulante Operacional (ACO) − Passivo Circulante Operacional (PCO). Só…"
+> **Como cobrou:** cálculo — a certa é "(C) o Capital Circulante Líquido é positivo"; a (D) afirma NCG positiva, mas ela é negativa
+> **Lastro:** PDF p. 23 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q81]]
 
 ### EBITDA (LAJIDA)
 

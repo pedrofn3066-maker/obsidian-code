@@ -789,7 +789,7 @@ cssclasses:
 > [!tip]- Lupa: quem escapa de qual princípio
 > **A ideia em uma frase:** quanto mais "regulatório" o tributo, mais exceções; II e IE escapam de tudo (salvo da irretroatividade), o IPI só não escapa da noventena, as contribuições só escapam da anterioridade anual, e o IBS e o IS não escapam de nada.
 > **Passo a passo:** (1) é II ou IE? alíquota por ato da CAMEX, efeito imediato. (2) É IPI? alíquota por decreto (TIPI), sem anterioridade anual, mas **espera 90 dias**. (3) É contribuição do art. 195 (PIS/COFINS-Importação, CBS)? Lei para a alíquota, **sem** anterioridade anual, **com** noventena. (4) É IBS ou IS? Regra cheia.
-> **Exemplo do PDF (p. 8-9):** lei que majora tributo em 1º/11/2026: pela anterioridade, cobra em 1º/1/2027; somando a noventena, só em **1º/2/2027**.
+> **Exemplo do PDF (p. 8-9):** lei que majora tributo em 1º/11/2026: pela anterioridade, cobra em 1º/1/2027; somando a noventena, só a partir de **31/1/2027** (o PDF arredonda para 1º/2/2027).
 > **O erro clássico:** tratar a CBS e o IBS como gêmeos na anterioridade (a CBS segue o art. 195, § 6º; o IBS, a regra geral) ou incluir a irretroatividade entre as exceções do II.
 
 > [!info]- Ponte
@@ -1037,7 +1037,7 @@ cssclasses:
 - **Mercadoria não identificada:** extraviada ou consumida **e** com descrição genérica nos documentos. O art. 98 do RA está desatualizado (ver aviso abaixo): hoje vale a **alíquota única de 80%**, em "regime de tributação simplificada", sobre II, IPI, PIS/PASEP, COFINS e AFRMM, com base arbitrada pela <mark>mediana</mark> dos valores por quilo das importações definitivas pela mesma via no semestre anterior, **incluídos** frete e seguro (Lei 10.833/2003, art. 67) (p. 45-46). Não confundir com o RTS das remessas postais (p. 46).
 
 > [!warning] RA, art. 98, desatualizado
-> O art. 98 do RA ainda fala em 50% de II + 50% de IPI e em **média** acrescida de dois desvios padrão. A Lei 13.043/2014 deu nova redação ao art. 67 da Lei 10.833/2003 (Planalto, 05/12/2026): **80%** e **mediana**. Segundo o PDF (p. 46), a LC 214/2025 já mudou de novo o art. 67, com efeitos no início de 2027: **70%** (35% de II + 35% de IPI), saindo as contribuições extintas; e a base de cálculo do IBS e da CBS também será arbitrada. Guarde: 80% hoje, 70% a partir de 2027 (redação futura não conferida no Planalto).
+> O art. 98 do RA ainda fala em 50% de II + 50% de IPI e em **média** acrescida de dois desvios padrão. A Lei 13.043/2014 deu nova redação ao art. 67 da Lei 10.833/2003 (Planalto, 05/12/2026): **80%** e **mediana**. Segundo o PDF (p. 46), a LC 214/2025 já mudou de novo o art. 67, com efeitos no início de 2027: **70%** (35% de II + 35% de IPI), saindo as contribuições extintas; e a base de cálculo do IBS e da CBS também será arbitrada. Guarde: 80% hoje, 70% a partir de 1º/1/2027 (LC 214/2025, arts. 509 e 544, III; conferido no Planalto).
 
 > [!quote]- Texto literal: RA, arts. 104 a 106
 > Art. 104. É contribuinte do imposto (Decreto-Lei nº 37, de 1966, art. 31, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º):
@@ -1127,7 +1127,7 @@ cssclasses:
   - Reforma (segundo o PDF, p. 49): a isenção de IBS e CBS em remessa só alcança remessas **entre pessoas físicas**, sem plataforma digital e isentas de II (LC 214, art. 94); fornecedor estrangeiro e plataformas são responsáveis (art. 95).
 - **Regime de Tributação Especial** (art. 101): <mark>bagagem</mark>, só II, **50%**, <mark style="background:rgba(255,0,0,0.25)">sobre o que exceder a isenção</mark>. Isenção da bagagem acompanhada: livros e periódicos, bens de uso pessoal e outros bens até **US$ 1.000** (via aérea ou marítima) ou **US$ 500** (terrestre, fluvial ou lacustre), com limites por quantidade (IN RFB 1.059/2010). Ex.: notebook de US$ 3.000 por via aérea → 50% de US$ 2.000. Aplica-se também ao excedente das **lojas francas de chegada** (US$ 1.000 em portos e aeroportos; US$ 500 na fronteira terrestre) (art. 102) (p. 29-30, 50). Segundo o PDF, a LC 214 (art. 94) isenta a bagagem de IBS e CBS (p. 50-51).
   - Fora do conceito de bagagem (veículos, motos, embarcações, aeronaves etc.) → regime **comum** (p. 30).
-- **Regime de Tributação Unificada (RTU)** (art. 102-A; Lei 11.898/2009): importação <mark>por via terrestre de mercadoria do Paraguai</mark>, com pagamento unificado de II, IPI, PIS e COFINS. Só **microimportadoras** habilitadas (MEI, ME do Simples, empresário individual); limites de R$ 18 mil (1º e 2º trimestres), R$ 37 mil (3º e 4º) e R$ 110 mil por ano (Decreto 6.956/2009); **alíquota única de 25%** sobre o preço de aquisição (7,88% II + 7,87% IPI + 7,60% COFINS + 1,65% PIS). Lista **positiva** de mercadorias; só para **consumidor final**; vedados armas, fogos, explosivos, bebidas, cigarros, veículos e embarcações, medicamentos, pneus, usados e bens proibidos; <mark style="background:rgba(255,0,0,0.25)">sem qualquer benefício de isenção ou redução</mark> (§ 3º). Pode incluir o ICMS se o Estado aderir por convênio (p. 51-52). Segundo o PDF, as parcelas de PIS e COFINS saem em 2027 (p. 52).
+- **Regime de Tributação Unificada (RTU)** (art. 102-A; Lei 11.898/2009): importação <mark>por via terrestre de mercadoria do Paraguai</mark>, com pagamento unificado de II, IPI, PIS e COFINS. Só **microimportadoras** habilitadas (MEI, ME do Simples, empresário individual); limites de R$ 18 mil (1º e 2º trimestres), R$ 37 mil (3º e 4º) e R$ 110 mil por ano (Decreto 6.956/2009); **alíquota única de 25%** sobre o preço de aquisição (7,88% II + 7,87% IPI + 7,60% COFINS + 1,65% PIS). Lista **positiva** de mercadorias; só para **consumidor final**; vedados armas, fogos, explosivos, bebidas, cigarros, veículos e embarcações, medicamentos, pneus, usados e bens proibidos; <mark style="background:rgba(255,0,0,0.25)">sem qualquer benefício de isenção ou redução</mark> (§ 3º). Pode incluir o ICMS se o Estado aderir por convênio (p. 51-52). As parcelas de PIS e COFINS **saem em 1º/1/2027** (p. 52; LC 214/2025, art. 542, XLIII).
 - ⚠️ Trocas de prova (AFRFB 2012, p. 53): "classificação genérica com alíquotas diferenciadas" é o **RTS** (remessa), não o especial; "só II a 50%" é o **especial** (bagagem), não o simplificado.
 
 > [!quote]- Texto literal: Decreto-Lei 1.804/1980, art. 1º, §§ 2º a 2º-C e 2º-F (Planalto, compilado, 13/12/2026)
@@ -2052,6 +2052,7 @@ cssclasses:
   - **Alíquotas** fixadas em **lei ordinária** (§ 1º).
   - **Base *ad valorem*:** <mark>valor aduaneiro + II</mark>, só (§ 2º); para **fumígenos**, a maior entre essa e o valor de referência (§ 2º-A, LC 227/2026).
   - **Pagamento:** <mark>no registro da declaração de importação</mark> (§ 3º), e não até a entrega.
+  - ⚠️ **Alíquota na importação (Lei 15.588/2026, art. 24; a partir de 2/2/2027):** quando a base é valor aduaneiro + II, a alíquota *ad valorem* é multiplicada por um **fator de ajuste**: <mark style="background:#fff88f">1,17</mark> para veículos, embarcações e aeronaves e <mark style="background:#fff88f">1,45</mark> para bebidas alcoólicas e açucaradas; nos demais casos, 1,00. O diferimento do art. 76, § 3º, alcança o IS (art. 25). Na **loja franca**, a suspensão vira **alíquota zero** com a venda do bem (art. 26). Alíquotas de 2027: [[P2 - Reforma Tributária#Imposto Seletivo em 2027: alíquotas de transição (Lei 15.588/2026, arts. 17 a 34)]].
 - **Suspensão** nos regimes aduaneiros especiais e de áreas especiais (§ 4º); em **loja franca**, alcança também o bem comprado no mercado interno (§ 5º); na **admissão temporária para utilização econômica**, suspensão **parcial**, paga <mark>proporcionalmente ao tempo de permanência</mark> (§ 6º).
 - **Isenções** (art. 435): **bagagem** em regime de tributação especial e **remessa internacional** em regime de tributação simplificada.
 - **Exportação:** o IS não incide no fornecimento a **comercial exportadora** com fim específico de exportação (art. 426), que responde pelo imposto se a exportação falhar (art. 427).
@@ -5171,6 +5172,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 | **Condições-chave** | II só para bens **sem similar nacional** (§ 4º); peças de reposição com valor aduaneiro **≥ 20%** do bem principal (§ 9º); quitação de tributos federais e termo de responsabilidade (§ 3º); identificação visual externa em veículos (§ 10). |
 | **Transferência antes de 5 anos** | Exige autorização prévia da RFB + pagamento dos tributos suspensos com juros e multa de mora — dispensado o pagamento se transferido a **outro beneficiário do REPORTO** com novo termo de responsabilidade (art. 14, §§ 5º e 6º; RA, art. 475). |
 | **Vigência atual** | Prorrogado para aquisições e importações efetuadas **até 31/12/2028** (Lei 11.033/2004, art. 16, redação da Lei 14.787/2023). |
+| ⚠️ **A partir de 1º/1/2027** | Saem PIS e COFINS (LC 214/2025, art. 542, XXVIII, revoga o § 2º do art. 14). No lugar, suspensão de **IBS e CBS**, que vira **alíquota zero** após 5 anos, para operações até 31/12/2028 (LC 214, art. 105, §§ 2º e 7º). II e IPI seguem na Lei 11.033. |
 | **Multa por descumprimento** | **50%** do valor aduaneiro ou de aquisição (uso fora da finalidade, não incorporação ao imobilizado ou falta de identificação visual — art. 14, § 11; RA, art. 705), sem prejuízo dos tributos suspensos. |
 
 > [!quote]- Texto literal: Lei 11.033/2004, arts. 14 (§§ 1º, 2º, 4º, 9º e 11) e 15 (Planalto, baixado 2026-12-06)
@@ -6235,7 +6237,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 - **Legalidade e irretroatividade**, com a retroatividade benigna do CTN, art. 106, II (p. 23).
 - **Quem responde (art. 674):** quem concorre ou se beneficia; dono e consignatário do veículo; comandante ou condutor, se o veículo vem sem consignatário no destino; quem promove o despacho; **importador e adquirente** na conta e ordem; **importador e encomendante** predeterminado. Presume-se **conta e ordem** quando a operação usa **recursos do terceiro** (par. ún.).
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Cinco penalidades (art. 675)**, separadas ou cumulativas: perdimento do **veículo**, da **mercadoria**, de **moeda**, **multa** e **sanção administrativa**</mark>.
-- **Quem aplica:** o AFRFB **propõe** (art. 676); a **autoridade julgadora** escolhe a pena e fixa a quantidade dentro dos limites (art. 677). Multa em faixa → **mínimo**, salvo artifício doloso ou agravante (art. 678).
+- **Quem aplica:** o AFRFB **propõe** (art. 676); a **autoridade julgadora** escolhe a pena e fixa a quantidade dentro dos limites (art. 677). Multa em faixa → **mínimo**, salvo artifício doloso ou agravante (art. 678). No perdimento, ver o DL 1.455, art. 27: aplicado por Auditor-Fiscal.
 - **Concurso:** duas infrações da mesma pessoa no mesmo processo → penas **cumulativas** (art. 679); várias pessoas → cada uma pela sua (art. 680).
 - **Sem penalidade:** quem segue interpretação de decisão administrativa em processo em que foi parte, ou de ato da RFB (art. 681); sem multa de ofício no lançamento para prevenir decadência com exigibilidade suspensa por liminar, se a suspensão veio antes do procedimento (art. 682).
 - **Denúncia espontânea:** exclui multas tributárias **e administrativas**, <mark>exceto as de mercadoria sujeita a perdimento</mark> (art. 683, § 2º). Não é espontânea no curso do despacho, depois de outro procedimento fiscal ou, para o transportador, depois de formalizada a entrada do veículo (§§ 1º e 3º). Detalhe em [[#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]].
@@ -6311,7 +6313,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 
 > [!tip]- Lupa: os cinco "P-M-S" do art. 675
 > **A ideia em uma frase:** três perdimentos (veículo, mercadoria, moeda) + multa + sanção administrativa.
-> **Passo a passo:** (1) a alternativa cita algo fora dessa lista (proibição de viajar, suspensão de cadastro, auto de infração)? → errada. (2) "Aplicáveis só isoladamente"? → errado: **separada ou cumulativamente**. (3) Quem aplica? Propõe o AFRFB; aplica a autoridade julgadora.
+> **Passo a passo:** (1) a alternativa cita algo fora dessa lista (proibição de viajar, suspensão de cadastro, auto de infração)? → errada. (2) "Aplicáveis só isoladamente"? → errado: **separada ou cumulativamente**. (3) Quem aplica? Propõe o AFRFB; aplica a autoridade julgadora (no perdimento, o DL 1.455, art. 27, diz que o Auditor-Fiscal aplica).
 > **Na prova:** **Analista RFB 2023 (FGV)**: gabarito "perdimento do veículo, da mercadoria e da moeda, multa e sanções administrativas"; as erradas traziam proibição de transacionar com a Fazenda, proibição de viajar e suspensão do cadastro (p. 27). Na ESAF 2018, "auto de infração" não é penalidade (p. 28).
 > **O erro clássico:** "a responsabilidade independe **sempre** da intenção" = errado (há o "salvo disposição expressa", p. 34).
 
@@ -7175,7 +7177,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 | **R$ 200** | por tonelada de granel em trânsito não localizada (até R$ 15.000); pessoa que entra no recinto sem autorização |
 | **R$ 100** | por volume **não manifestado** (além do perdimento do art. 689, IV); por ponto percentual acima de 5% no peso do granel (transporte **rodoviário ou ferroviário**) |
 
-- **Não localização:** o responsável é intimado a informar onde está a carga, em <mark>5 dias</mark> (contêiner ou veículo no recinto, volume e granel no recinto) ou <mark>1 dia</mark> (demais); sem resposta, multa da não localização **mais** a de embaraço (§§ 5º a 7º).
+- **Não localização:** o responsável é intimado a informar onde está a carga, em <mark>5 dias</mark> (contêiner ou veículo no recinto, volume e granel no recinto) ou <mark>1 dia</mark> (demais); sem resposta, multa da não localização **mais** a de **extravio** (50% do II, art. 702, III, `c`) (§§ 5º a 7º).
 - **Tripulantes e passageiros (art. 729):** empresa aérea ou marítima de linha regular que não informa → **R$ 5.000** por veículo, ou **R$ 200** por informação omitida (até R$ 5.000).
 - **Transbordo (art. 730):** **R$ 200** por passageiro ou tripulante, cumulada com o perdimento do veículo e da mercadoria (art. 688, III).
 - **Transportador de mercadoria sujeita a perdimento (art. 731):** <mark>R$ 15.000</mark> se não identificar o dono, ou se a carga evidenciar a infração; <mark>R$ 30.000</mark> na **reincidência** com o mesmo veículo ou se o veículo foi **modificado** para ocultar. Na viagem doméstica, só se o transportador tiver de identificar os volumes ou emitir conhecimento (§ 2º). Não se aplica se couber o perdimento do veículo do art. 688, V (§ 3º).
@@ -7604,7 +7606,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 
 - **Quatro destinações** para mercadoria **abandonada, entregue à Fazenda ou objeto de perdimento** (art. 803): <mark>alienação</mark> (por **licitação** ou **doação** a entidade sem fins lucrativos), **incorporação** ao patrimônio de órgão público, **destruição** ou **inutilização**. O Ministro da Fazenda pode criar outras (§ 7º).
 - **Quando** (§ 1º):
-  - **regra**: depois da **decisão administrativa definitiva**, mesmo com processo judicial pendente, salvo ordem expressa do juiz;
+  - **regra**: depois da **declaração de revelia** ou da **decisão administrativa de 1ª instância** (DL 1.455/1976, art. 29, § 1º, I, redação da Lei 14.651/2023), mesmo com processo judicial pendente, salvo ordem expressa do juiz. ⚠️ O RA, art. 803, § 1º, I, ainda diz "decisão administrativa definitiva"; prevalece a lei;
   - **imediatamente**, após a formalização do procedimento e antes do prazo de impugnação (art. 774, § 1º): semoventes, perecíveis, inflamáveis e explosivos; mercadoria deteriorada, vencida ou fora das normas, que deva ser destruída; **cigarros** e derivados do tabaco apreendidos, que devem ser destruídos.
 - **Leilão:** <mark>60% ao FUNDAF e 40% à seguridade social</mark> (§ 2º); <mark>sem tributos federais</mark> sobre o valor da alienação (§ 8º). Veículo arrematado ganha novo certificado de registro, e as multas e débitos anteriores ficam com o dono da época da infração (§§ 3º e 4º).
 - **Competência** (art. 806): o **Ministro da Fazenda** autoriza a destinação; a **RFB** administra e destina, e regula a destruição dos cigarros.
@@ -7671,8 +7673,8 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > II - a regulamentação da forma de destruição de cigarros e outros derivados do tabaco, apreendidos por infração fiscal sujeita a pena de perdimento, observada a legislação ambiental (Decreto-Lei nº 1.593, de 1977, art. 14, § 2º, com a redação dada pela Lei nº 9.822, de 1999, art. 1º). (Incluído pelo Decreto nº 8.010, de 2013)
 
 > [!tip]- Lupa: pode destinar antes do fim do processo?
-> **A ideia em uma frase:** em regra, espera a decisão administrativa definitiva (mas não a judicial); as exceções são o que não pode esperar: animal, perecível, perigoso, estragado e cigarro.
-> **Passo a passo:** (1) há decisão administrativa definitiva? → pode destinar, mesmo com ação judicial, salvo ordem do juiz. (2) Não há, mas é perecível, perigoso, estragado ou cigarro? → destina já. (3) A Justiça mandou devolver o que já foi destinado? → indenização pelo FUNDAF.
+> **A ideia em uma frase:** em regra, basta a revelia ou a decisão administrativa de 1ª instância (não espera a 2ª instância nem a Justiça); as exceções são o que não pode esperar: animal, perecível, perigoso, estragado e cigarro.
+> **Passo a passo:** (1) há revelia ou decisão administrativa de 1ª instância? → pode destinar, mesmo com ação judicial, salvo ordem do juiz. (2) Não há, mas é perecível, perigoso, estragado ou cigarro? → destina já. (3) A Justiça mandou devolver o que já foi destinado? → indenização pelo FUNDAF.
 > **O erro clássico:** dividir o leilão "meio a meio" ou dizer que nele incidem tributos federais.
 
 > [!info]- Ponte
@@ -7713,7 +7715,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 - **Identificação** (par. ún.): no curso do despacho <mark>ou em outro momento</mark>, por documentos (inclusive de clientes ou fornecedores) ou pelo processo produtivo.
 - **Para que serve** (segundo o PDF, p. 111–112):
   - impedir que o importador mude a descrição para fugir de alíquota maior, de LI ou de medida de defesa comercial, sobretudo nos canais verde e amarelo;
-  - no **extravio**: aplicar à mercadoria sumida o tratamento da operação anterior, em vez do regime de mercadoria não identificada (alíquota única de **80%**, Lei 10.833, art. 67);
+  - no **extravio**: aplicar à mercadoria sumida o tratamento da operação anterior, em vez do regime de mercadoria não identificada (alíquota única de **80%**; 70% a partir de 1º/1/2027; Lei 10.833, art. 67);
   - na **revisão aduaneira**: identificar produto desembaraçado em canal verde ou amarelo e já consumido.
 
 > [!quote]- Texto literal: RA, art. 667 (Planalto)
@@ -7795,7 +7797,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 - **Revelia** (art. 27-C, § 1º): sem impugnação no prazo. A **destinação** pode ser autorizada já depois da revelia ou da decisão de **1ª instância desfavorável** (§ 2º).
 - **Duas instâncias** (art. 27-D): da decisão de 1ª instância desfavorável cabe **recurso em <mark>20 dias</mark>** da ciência, <mark>sem prejuízo da destinação</mark>. São **definitivas** a decisão de 1ª instância sem recurso no prazo e a de 2ª instância.
 - **Quem julga:** o rito e as competências são do **Ministro da Fazenda** (art. 27-E). Segundo o PDF, a Portaria MF 1.005/2023 criou o **CEJUL**: 1ª instância por decisão **monocrática** de Auditor-Fiscal da Equipe Nacional de Julgamento; 2ª e última por **acórdão colegiado** das Câmaras Recursais (p. 4).
-- **Quem propõe × quem aplica:** o Auditor-Fiscal que apura **propõe**; quem aplica é a autoridade julgadora (RA, arts. 676 e 677, segundo o comentário da p. 6). Ponte: [[#Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685)]].
+- **Quem propõe × quem aplica:** pelo RA (arts. 676 e 677), o Auditor-Fiscal **propõe** e a autoridade julgadora determina a pena. ⚠️ No **perdimento**, o DL 1.455, art. 27 (redação da Lei 14.651/2023), diz que a penalidade é <mark>aplicada por Auditor-Fiscal</mark> e formalizada em auto de infração; a impugnação e o recurso vão às duas instâncias julgadoras. Ponte: [[#Infração aduaneira: conceito, responsáveis, penalidades e aplicação (RA, arts. 673 a 685)]].
 - **Entrega com processo suspenso por liminar** (RA, art. 775): só com **garantia prévia no valor do litígio** (depósito ou fiança).
 - **Simplificação** (RA, art. 776): no auto de perdimento e na RFFP, a RFB pode usar **nomenclatura simplificada** e alíquota de <mark>50% sobre o valor arbitrado</mark> para estimar II + IPI.
 
@@ -8463,7 +8465,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
   - **Regra residual** (§ 4º): sem atender o § 2º, a origem é a do país dos materiais com <mark>maior participação no valor FOB</mark>.
   - **Critérios específicos** (art. 32): o Poder Executivo pode fixá-los, e eles prevalecem sobre o art. 31.
 - **Quem verifica** (arts. 33, 36 e 39):
-  - **Secex**: na fase de **licenciamento de importação**, por denúncia ou de ofício (art. 36);
+  - **Secex**: por **denúncia ou de ofício**, quando houver **indícios** de descumprimento das regras de origem (arts. 31, 32 e 34); a lei não a prende mais à fase de licenciamento (art. 36, redação da Lei 14.195/2021);
   - **RFB**: no curso do **despacho aduaneiro** ou em ação fiscal iniciada **depois do desembaraço**, e aplica as multas (art. 39).
   - As duas verificam autenticidade, veracidade e observância das regras (art. 33), notificam uma à outra a abertura e a conclusão das investigações e atuam de forma coordenada (art. 44).
 - **Comprovação** (art. 34): o exportador, produtor ou importador informa localização do produtor, capacidade operacional, processo de fabricação, matérias-primas e índice de materiais não originários; cabe diligência nos estabelecimentos.
@@ -8490,7 +8492,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 >
 > Art. 33. A Secretaria da Receita Federal do Brasil e a Secex, no âmbito de suas competências, promoverão a verificação de origem não preferencial sob os aspectos da autenticidade, veracidade e observância das normas previstas nos arts. 28 a 45 desta Lei ou em seus regulamentos.
 >
-> Art. 36. Compete à Secex realizar a verificação de origem não preferencial, mediante denúncia ou de ofício, na fase de licenciamento de importação.
+> Art. 36. Compete à Secretaria de Comércio Exterior da Secretaria Especial de Comércio Exterior e Assuntos Internacionais do Ministério da Economia realizar a verificação de origem não preferencial, por meio da apresentação de denúncia ou de ofício, quando houver indícios da não observância ao disposto nos arts. 31, 32 e 34 desta Lei. (Redação dada pela Lei nº 14.195, de 2021)
 >
 > Art. 39. Compete à Secretaria da Receita Federal do Brasil realizar a verificação de origem não preferencial no curso do despacho aduaneiro ou durante a realização de ações fiscais aduaneiras iniciadas após o desembaraço de mercadorias e aplicar, quando cabível, as penalidades pecuniárias estabelecidas nesta Lei.
 >
@@ -8508,7 +8510,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > **A ideia em uma frase:** origem não preferencial é o "passaporte" que decide se a mercadoria pega o antidumping, a salvaguarda ou a cota aplicada a um país; mudar de embalagem num terceiro país não troca o passaporte.
 > **Passo a passo:** (1) foi totalmente obtida ou feita só com material do país? É de lá. (2) Usou material de fora? Mudou a posição do SH (4 dígitos) **ou** o material de fora ficou em até 50% do FOB? É de onde houve a transformação. (3) A operação foi só montagem, embalagem, mistura em água? Não conta. (4) Nada disso? Vale o país do material com maior peso no FOB.
 > **Exemplo ilustrativo (sem lastro):** pneu fabricado no país X, sob antidumping, é só reembalado no país Y e importado como "origem Y". A reembalagem não dá origem (§ 3º): é de X, paga o antidumping, e a falta de comprovação da origem declarada rende multa de 30% do valor aduaneiro (art. 42).
-> **O erro clássico:** dar à RFB a verificação no licenciamento (é da Secex, art. 36) ou à Secex a verificação no despacho (é da RFB, art. 39); achar que a multa afasta o antidumping (art. 43: não afasta).
+> **O erro clássico:** trocar as competências: a **Secex** verifica por denúncia ou de ofício, havendo indícios (art. 36); a **RFB** verifica no despacho ou em ação fiscal posterior e aplica as multas (art. 39); achar que a multa afasta o antidumping (art. 43: não afasta).
 
 > [!info]- Ponte
 > - [[#Direitos antidumping e compensatórios: conceito, natureza e quem faz o quê (RA, arts. 784 e 785; Lei 9.019/1995, arts. 1º e 4º a 6º)]]: o direito que a origem decide cobrar.

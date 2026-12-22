@@ -2144,10 +2144,13 @@ A organização e o funcionamento das ouvidorias de cada Poder e esfera vêm em 
 ### Conceito, modelo do IPEA e tácito × explícito
 - [ ] status [dom:: 0] [peso:: 2]
 
-*(Batista, *Modelo de gestão do conhecimento para a administração pública brasileira*, IPEA, 2012)*
+**A ideia em uma frase:** gestão do conhecimento (GC) é <mark style="background:#fff88f">criar, compartilhar e aplicar o conhecimento</mark> de forma integrada, para o órgão ser mais eficiente e atender melhor a sociedade.
 
 - **GC na administração pública** (definição do IPEA, p. 49): <mark style="background:rgba(255,0,0,0.25)">"um método integrado de criar, compartilhar e aplicar o conhecimento"</mark> para aumentar a eficiência; melhorar a qualidade e a efetividade social; e contribuir para a legalidade, impessoalidade, moralidade e publicidade e para o desenvolvimento brasileiro.
 - Na definição da KPMG, citada no livro: abordagem sistemática e organizada para melhorar a capacidade da organização de mobilizar conhecimento para aumentar o desempenho (apresentação da UFSC, no início do livro).
+
+- **Conhecimento tácito** (glossário, p. 78): <mark style="background:rgba(255,0,0,0.25)">o mais valioso</mark>; interno e pessoal, está na mente das pessoas e se atualiza pela aprendizagem.
+- **Conhecimento explícito** (p. 78): o que precisa ser externalizado (livros, artigos etc.); a organização deve externalizar o conhecimento **crítico**. <mark style="background:rgba(255,0,0,0.25)">É impossível externalizar todo o conhecimento tácito</mark>.
 
 **Os seis componentes do modelo** (p. 70):
 
@@ -2160,13 +2163,12 @@ A organização e o funcionamento das ouvidorias de cada Poder e esfera vêm em 
 | 5 | Resultados | imediatos: aprendizagem e inovação, mais capacidade de realização; finais: eficiência, qualidade, efetividade social, princípios da administração, desenvolvimento |
 | 6 | Partes interessadas | **cidadão-usuário** e **sociedade** |
 
-- **Conhecimento tácito** (glossário, p. 78): <mark style="background:rgba(255,0,0,0.25)">o mais valioso</mark>; interno e pessoal, está na mente das pessoas e se atualiza pela aprendizagem.
-- **Conhecimento explícito** (p. 78): o que precisa ser externalizado (livros, artigos etc.); a organização deve externalizar o conhecimento **crítico**. <mark style="background:rgba(255,0,0,0.25)">É impossível externalizar todo o conhecimento tácito</mark>.
+*(Batista, *Modelo de gestão do conhecimento para a administração pública brasileira*, IPEA, 2012)*
 
 ### Processo de GC e ciclo KDCA
 - [ ] status [dom:: 0] [peso:: 2]
 
-*(Batista, *Modelo de gestão do conhecimento para a administração pública brasileira*, IPEA, 2012, p. 62–65)*
+**A ideia em uma frase:** o processo de GC tem cinco atividades, <mark style="background:#fff88f">identificar, criar, armazenar, compartilhar e aplicar</mark>, e elas rodam dentro do ciclo KDCA.
 
 | Atividade | O que é | Práticas citadas (exemplos) |
 | --- | --- | --- |
@@ -2189,6 +2191,9 @@ A organização e o funcionamento das ouvidorias de cada Poder e esfera vêm em 
 > [!info]- Ponte
 > - [[#Melhoria contínua: Lean, TQM, PDCA, Seis Sigma e MAMP]]: o PDCA de que o KDCA deriva.
 > - [[#- Gestão de processos]]: o processo de GC deve correr dentro dos processos de apoio e finalísticos.
+
+*(Batista, *Modelo de gestão do conhecimento para a administração pública brasileira*, IPEA, 2012, p. 62–65)*
+
 ## - Gestão de pessoas. 
 - [ ] status [dom:: 2] [peso:: 2]
 *Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/14. Objetivos, características, desa.pdf` (doutrina citada lá: Chiavenato, Gil, Dutra, Fischer, Tose, Robbins e DeCenzo, Borges e Mourão, Sobral e Peci, Marras, Werther e Davis, Ulrich, Atkinson, Albuquerque, Bresser Pereira, Schikmann). Redação própria; a página do PDF vai em cada ###.
@@ -4839,7 +4844,7 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 ### Conceitos: projeto, operação, programa e portfólio
 - [ ] status [dom:: 0] [peso:: 2]
 
-*(MGP-SISP v1.0, Ministério do Planejamento, 2011)*
+**A ideia em uma frase:** projeto é <mark style="background:#fff88f">temporário e entrega algo único</mark>; operação é contínua e repetitiva; programa e portfólio são formas de agrupar projetos.
 
 - **Projeto** (PMBOK): <mark style="background:rgba(255,0,0,0.25)">esforço temporário empreendido para criar um produto, serviço ou resultado exclusivo</mark>. ⚠️ Temporário **não** quer dizer curto, e as entregas costumam ser **duradouras**; elementos repetitivos não tiram a singularidade (p. 16). Características: tem início, meio e fim; resultado único; conduzido por pessoas; objetivos claros (p. 17).
 - **Gerenciamento de projetos:** aplicação de <mark style="background:rgba(255,0,0,0.25)">conhecimento, habilidades, ferramentas e técnicas</mark> às atividades do projeto para atender aos seus requisitos (p. 19).
@@ -4865,10 +4870,12 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 >
 > **O erro clássico:** dizer que o portfólio só reúne projetos relacionados (isso é o programa) ou que ele é temporário.
 
+*(MGP-SISP v1.0, Ministério do Planejamento, 2011)*
+
 ### Partes interessadas, áreas de conhecimento e grupos de processos
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
-*(MGP-SISP v1.0, Ministério do Planejamento, 2011)*
+**A ideia em uma frase:** gerenciar um projeto é saber <mark style="background:#fff88f">quem participa, o que precisa ser cuidado e em que grupo de processos</mark> cada tarefa se encaixa.
 
 - **Partes interessadas:** pessoas ou organizações envolvidas no projeto ou cujos interesses podem ser afetados, positiva ou negativamente, pela execução ou pelo término; podem influenciar objetivos e resultados (p. 21).
 
@@ -4912,11 +4919,12 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 > **Como cobrou:** Gestão de projetos — métodos preditivos (cascata) — Confundir abordagem preditiva (escopo fechado antes da execução) com abordagem ágil/adaptativa; a certa é "(D) planejamento completo e detalhado de todos os entregáveis antes do início da execução."
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q18]]
 
+*(MGP-SISP v1.0, Ministério do Planejamento, 2011)*
+
 ### Sucesso do projeto (níveis de Bannerman)
 - [ ] status [dom:: 0] [peso:: 2]
 
-> [!warning]- Lastro parcial
-> O modelo é de Paul Bannerman, *Defining project success: a multilevel framework* (PMI Research Conference, 2008). Os nomes dos cinco níveis estão confirmados por resumos do artigo; o texto original não pôde ser lido (o site do PMI recusou o acesso em 13/12/2026). **As descrições da tabela vêm do gabarito oficial da Q46**, não do artigo.
+**A ideia em uma frase:** um projeto pode dar certo em <mark style="background:#fff88f">cinco níveis</mark>, do uso correto do processo até a vantagem estratégica.
 
 | Nível (Bannerman) | O que avalia, pela Q46 |
 | --- | --- |
@@ -4936,3 +4944,5 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 > [!info]- Ponte
 > - [[#- Gestão de processos]]: operações usam gestão de processos; projetos, gestão de projetos.
 
+> [!warning]- Lastro parcial
+> O modelo é de Paul Bannerman, *Defining project success: a multilevel framework* (PMI Research Conference, 2008). Os nomes dos cinco níveis estão confirmados por resumos do artigo; o texto original não pôde ser lido (o site do PMI recusou o acesso em 13/12/2026). **As descrições da tabela vêm do gabarito oficial da Q46**, não do artigo.

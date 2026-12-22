@@ -78,10 +78,7 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
 ## - 2 Dados Abertos: princípios (abertos por padrão, acessíveis, reutilizáveis), transparência governamental e interoperabilidade.
 - [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-12
 
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q25 (gab. C · oficial)
-> **Trecho usado:** "Reuso e Redistribuição: Dados abertos são disponibilizados de forma a permitir seu uso e redistribuição sem restrições, desde que respeitados os direitos autorais e outras…"
-> **Como cobrou:** troca de termo — Características dos dados abertos; a certa é "(C) III, apenas."
-> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q25]]
+**A ideia em uma frase:** dado aberto é o que <mark style="background:#fff88f">qualquer pessoa pode usar, reutilizar e redistribuir</mark>, no máximo com a exigência de citar a autoria e compartilhar pela mesma licença.
 
 - Segundo a Open Knowledge Foundation - OKFn, “**dados são abertos** quando qualquer pessoa pode livremente usá-los, reutilizá-los e redistribuí-los, estando sujeito a, no máximo, a exigência de creditar a sua autoria e compartilhar pela mesma licença”. Quando os dados são produzidos, coletados ou custodiados por autoridades públicas e disponibilizados em formato aberto, diz-se que são dados abertos governamentais. Ainda segundo a OKFn, dados abertos também são pautados por três leis e oito princípios:
 
@@ -105,7 +102,10 @@ Se aparecer no edital baiano, é bloco de vantagem quase total: material escasso
  **contactPoint → contato**  
  **endpointURL → API/serviço**
 
-
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q25 (gab. C · oficial)
+> **Trecho usado:** "Reuso e Redistribuição: Dados abertos são disponibilizados de forma a permitir seu uso e redistribuição sem restrições, desde que respeitados os direitos autorais e outras…"
+> **Como cobrou:** troca de termo — Características dos dados abertos; a certa é "(C) III, apenas."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q25]]
 
 ## -  3 Ciclo de Vida dos Dados: coleta, armazenamento, processamento, compartilhamento, retenção e descarte.
 - [x] status [dom:: 1] [peso:: 3] [prova:: 3] ✅ 2026-09-12
@@ -543,6 +543,8 @@ Comparativo entre os três tipos de dados corporativos no DMBOK *(Estratégia RF
 ## Data Mining: fases do KDD (Knowledge Discovery in Databases)
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 1]
 
+**A ideia em uma frase:** KDD é o processo inteiro de descobrir conhecimento nos dados; <mark style="background:#fff88f">a mineração é só uma das fases</mark>, a que encontra os padrões.
+
 Processo de descoberta de conhecimento em bancos de dados (Navathe), em seis fases:
 
 1. Seleção de dados — escolha de itens ou categorias específicas.
@@ -556,25 +558,7 @@ As <mark style="background:rgba(255,0,0,0.25)">quatro primeiras fases</mark> com
 
 ⚠️ Não confundir enriquecimento com fases vizinhas: seleção de amostras pertence à fase de seleção; deduplicação de registros pertence à limpeza; integração de bases diferentes é combinar dados de fontes distintas numa única base; tratamento de valores nulos é técnica de limpeza — nenhuma dessas é enriquecimento.
 
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q70 (gab. A · preliminar) e IBAM 2026 · Guarulhos · Q28 (gab. E · preliminar)
-> **Trecho usado:** "Mineração de dados — identificação de padrões e relacionamentos (agrupamento, regressão, classificação, associação etc.)."
-> **Q70 (SEFAZ-CE, 2026) — como cobrou:** conceito — a certa é "(A) a identificação de grupos de contribuintes… por técnicas de agrupamento, enquanto tendências e projeções… por métodos estatísticos e modelos aplicados a séries históricas"; as erradas invertem agrupamento e projeção (C e D), exigem classificação supervisionada (B) ou dispensam métodos estatísticos (E)
-> **Q28 (Guarulhos, 2026) — como cobrou:** conceito — V/F: o item diz que a mineração "consiste na transferência de grandes volumes de dados brutos entre repositórios, sem a aplicação de algoritmos de descoberta de padrões" e é falso; a certa é "(E) V, F, V, F" (no PDF as alternativas C e E repetem essa sequência).
-> **Lastro:** Q70: PDF p. 21 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q70]] · Q28: PDF p. 11 · Q28
-
-> [!tip]- Lupa de prova: Mineração de dados: o que ela faz
-> **O padrão:** a prova descreve a mineração com o oposto da fase 5 do KDD, tirando dela a descoberta de padrões. (padrão de 1 prova, não confirmado) A FCC 2026 SEFAZ-CE Q70 cobrou o agrupamento (clusterização) de contribuintes em contraste com projeções e tendências.
-> **A armadilha:** "transferência de grandes volumes de dados brutos entre repositórios, sem a aplicação de algoritmos de descoberta de padrões" — a fase 5 é identificação de padrões e relacionamentos.
-> **Como resolver:** na nota, mineração é a fase 5 e identifica padrões e relacionamentos (agrupamento, regressão, classificação, associação); mover dados entre repositórios não é mineração.
-
-
 **Complementos do Estratégia** *(Estratégia, Mineração de Dados – Básico, p. 4-25, 79-84)*
-
-| Tipo de dado | Característica |
-| --- | --- |
-| **Estruturado** | campos fixos (tabela, planilha, banco); depende de um modelo de dados |
-| **Semiestruturado** | sem estrutura completa; usa marcadores (*tags*), mas sem rigidez |
-| **Não estruturado** | sem modelo de dados; difícil de indexar (imagens, vídeos, sons, textos livres) |
 
 O Estratégia também apresenta o KDD em **cinco fases**: <mark>seleção → pré-processamento → transformação → mineração de dados → interpretação/avaliação</mark>. A lista de seis fases acima (Navathe: seleção, limpeza, enriquecimento, transformação ou codificação, mineração, relatório e exibição) aparece no mesmo PDF. *(p. 83-84)*
 
@@ -594,6 +578,12 @@ O Estratégia também apresenta o KDD em **cinco fases**: <mark>seleção → pr
 | Agregação | soma, média, contagem; muda a granularidade |
 
 *(p. 81-82)*
+
+| Tipo de dado | Característica |
+| --- | --- |
+| **Estruturado** | campos fixos (tabela, planilha, banco); depende de um modelo de dados |
+| **Semiestruturado** | sem estrutura completa; usa marcadores (*tags*), mas sem rigidez |
+| **Não estruturado** | sem modelo de dados; difícil de indexar (imagens, vídeos, sons, textos livres) |
 
 **Definição e tarefas** *(Estratégia RFB · Mineração de Dados, p. 74 e 85–95)*: mineração é o conjunto de processos e técnicas para explorar de forma **automática ou semiautomática** grandes volumes de dados brutos e descobrir informações implícitas, padrões e regras de forma **não trivial**.
 
@@ -617,6 +607,17 @@ O Estratégia também apresenta o KDD em **cinco fases**: <mark>seleção → pr
 > - FGV, CVM 2024 → gerar vetores (word2vec) a partir dos textos é a fase de transformação do KDD (gab. D) (p. 104).
 > - FGV, TCE-SP 2023 → identificar anomalias e fraudes nos dados já preparados = fase de mineração de dados do KDD (gab. B) (p. 115).
 > - FGV, TRF-1 2024 → descobrir padrões para estimar eventos futuros = data mining (gab. A) (p. 109).
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q70 (gab. A · preliminar) e IBAM 2026 · Guarulhos · Q28 (gab. E · preliminar)
+> **Trecho usado:** "Mineração de dados — identificação de padrões e relacionamentos (agrupamento, regressão, classificação, associação etc.)."
+> **Q70 (SEFAZ-CE, 2026) — como cobrou:** conceito — a certa é "(A) a identificação de grupos de contribuintes… por técnicas de agrupamento, enquanto tendências e projeções… por métodos estatísticos e modelos aplicados a séries históricas"; as erradas invertem agrupamento e projeção (C e D), exigem classificação supervisionada (B) ou dispensam métodos estatísticos (E)
+> **Q28 (Guarulhos, 2026) — como cobrou:** conceito — V/F: o item diz que a mineração "consiste na transferência de grandes volumes de dados brutos entre repositórios, sem a aplicação de algoritmos de descoberta de padrões" e é falso; a certa é "(E) V, F, V, F" (no PDF as alternativas C e E repetem essa sequência).
+> **Lastro:** Q70: PDF p. 21 · [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Específicos)#Q70]] · Q28: PDF p. 11 · Q28
+
+> [!tip]- Lupa de prova: Mineração de dados: o que ela faz
+> **O padrão:** a prova descreve a mineração com o oposto da fase 5 do KDD, tirando dela a descoberta de padrões. (padrão de 1 prova, não confirmado) A FCC 2026 SEFAZ-CE Q70 cobrou o agrupamento (clusterização) de contribuintes em contraste com projeções e tendências.
+> **A armadilha:** "transferência de grandes volumes de dados brutos entre repositórios, sem a aplicação de algoritmos de descoberta de padrões" — a fase 5 é identificação de padrões e relacionamentos.
+> **Como resolver:** na nota, mineração é a fase 5 e identifica padrões e relacionamentos (agrupamento, regressão, classificação, associação); mover dados entre repositórios não é mineração.
 
 ## CRISP-DM: as seis fases
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 2]
@@ -788,10 +789,7 @@ O item está correto e faz uma interpretação perfeita dos coeficientes da equa
 ## Detecção de Anomalias: tipos e classificação
 - [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-12
 
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q34 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** conceito — Detecção de anomalias como classificação; a certa é "(D) classificação binária – falso negativo – falso positivo."
-> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q34]]
+**A ideia em uma frase:** anomalia é o dado que <mark style="background:#fff88f">destoa do restante</mark>, sozinho, dentro de um contexto ou em conjunto.
 
 Duas categorias de anomalias, por origem: <mark style="background:#fff88f">não intencionais</mark> (desvio da norma por erro ou ruído na coleta — sensor defeituoso, erro humano) e <mark style="background:#fff88f">intencionais</mark> (desvio por ação ou evento real, ex.: pico de vendas em época festiva).
 
@@ -800,10 +798,13 @@ Três subtipos, por escopo (podem ser intencionais ou não intencionais):
 - **Contextuais** — não são outliers isolados, mas destoam dentro de um contexto específico (hora do dia, local). Ex.: pico de consumo de energia ao meio-dia, quando a casa costuma estar vazia.
 - **Coletivas** — um conjunto de instâncias que, juntas, destoam da norma, mesmo com cada instância parecendo normal isoladamente. Ex.: aumento simultâneo de tráfego de rede vindo de vários IPs.
 
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q34 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** conceito — Detecção de anomalias como classificação; a certa é "(D) classificação binária – falso negativo – falso positivo."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q34]]
+
 > [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
 > - FGV, AgSUS 2025 → pontuais = valores discrepantes individuais; coletivas = grupos de dados; não intencionais = erro ou ruído; contextuais = dependem do contexto (gab. B, 2–4–1–3) (ML, p. 177–178).
-
-
 
 ### Outliers: identificação e tratamento
 - [ ] status [dom:: 1] [peso:: 3]
@@ -862,6 +863,8 @@ Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos ar
 ## Aprendizado de máquina: tipos de aprendizado e tipos de problema
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 5]
 
+**A ideia em uma frase:** o aprendizado de máquina tira padrões dos dados, e <mark style="background:#fff88f">ter ou não ter rótulo</mark> separa o supervisionado do não supervisionado.
+
 **Machine Learning** permite que sistemas aprendam padrões a partir de dados para realizar **previsões, classificações ou agrupamentos** sem que todas as regras sejam explicitamente programadas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 3).
 
 | Aprendizado | Característica |
@@ -877,36 +880,6 @@ Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos ar
 | **Clusterização** | Grupos formados por similaridade, <mark style="background:rgba(255,0,0,0.25)">sem rótulos prévios</mark> | Segmentar contribuintes (p. 4) |
 
 Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervisionado. NÃO TEM RÓTULO → não supervisionado. RECOMPENSA/PENALIDADE → reforço</mark> (p. 4).
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q66 (gab. C · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q23 (gab. D · preliminar)
-> **Trecho usado:** "TEM RÓTULO → supervisionado. NÃO TEM RÓTULO → não supervisionado."
-> **Q66 (SEFAZ-MT, Gerais) — como cobrou:** conceito — a certa é «(C) k-means»; k-NN, SVM, Random Forest e regressão logística são supervisionados
-> **Q23 (SEFAZ-MT, Específicos) — como cobrou:** conceito — a certa é «(D) não supervisionado, com identificação de estruturas e agrupamentos sem variável-alvo definida»; (B), (C) e (E) falam em supervisionado
-> **Lastro:** Q66: PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q66]] · Q23: PDF p. 5 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q23]]
-
-> [!tip]- Lupa: o dado decide o tipo
-> **A ideia em uma frase:** o tipo de aprendizado depende de o dado trazer ou não a resposta certa (o rótulo), e o tipo de problema, de o que sai ser classe, número ou grupo.
-> **O passo a passo:** (1) Os exemplos têm rótulo? Sim: **supervisionado**. Se a saída é uma classe (regular, médio risco, alto risco), é **classificação**; se é um número (arrecadação futura), é **regressão**. (2) Não têm rótulo e o objetivo é formar grupos de contribuintes? **Não supervisionado**, na forma de **clusterização**. (3) O agente aprende tentando e recebendo recompensa ou penalidade? **Reforço**.
-> **O erro clássico:** chamar de regressão qualquer previsão (se a saída é uma categoria, é classificação) e dizer que a clusterização usa rótulos prévios.
-
-> [!example]- Lupa visual: regressão linear × logística × multinomial × ordinal
-> Exemplo ilustrativo (sem lastro). **Regressão logística, multinomial e ordinal classificam**; só a linear devolve número. "Sem ordenação" no enunciado é multinomial; "ordem natural" é ordinal.
-> ![[regressao-logistica.svg]]
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] — a base de IA, com cadernos marcados como erro em 06/09, 11/09, 19/09 e 02/10.
-> - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — o tema vizinho: outliers e anomalias.
-
-> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q79 (Específicos)
-> **Q79 (Específicos, gab. D · oficial, definitivo)**
-> **Trecho usado:** "Não supervisionado | Busca estruturas e agrupamentos sem rótulos prévios. |"
-> **Como cobrou:** conceito — a certa diz: "K-means clustering, pois agrupa empresas por similaridade sem necessidade de rótulos prévios, identificando padrões naturais nos dados declarados pelos contribuintes."
-> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q79]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q30 (gab. E · oficial)
-> **Trecho usado:** "Mnemônico do bizu: TEM RÓTULO → supervisionado. NÃO TEM RÓTULO → não supervisionado. RECOMPENSA/PENALIDADE → reforço (p. 4)."
-> **Como cobrou:** conceito — Aprendizado sem rótulos; a certa é "(E) não supervisionado."
-> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q30]]
 
 **Complementos do curso RFB** *(Estratégia RFB · ML, p. 147–155)*
 
@@ -924,6 +897,25 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 - <mark class="prova" style="background:rgba(0,170,170,0.28)">**Regressão linear** prevê valor contínuo ajustando uma reta (ou hiperplano) e minimizando o erro quadrático médio</mark>. A <mark>**regressão logística** é de classificação</mark>: aplica a sigmoide e devolve a probabilidade, entre 0 e 1, de a observação ser de uma classe (p. 155).
 - No **por reforço**, o agente aprende uma **política** que maximiza o retorno acumulado, por tentativa e erro, sem rótulo indicando a ação certa (p. 149).
 
+> [!tip]- Lupa: o dado decide o tipo
+> **A ideia em uma frase:** o tipo de aprendizado depende de o dado trazer ou não a resposta certa (o rótulo), e o tipo de problema, de o que sai ser classe, número ou grupo.
+> **O passo a passo:** (1) Os exemplos têm rótulo? Sim: **supervisionado**. Se a saída é uma classe (regular, médio risco, alto risco), é **classificação**; se é um número (arrecadação futura), é **regressão**. (2) Não têm rótulo e o objetivo é formar grupos de contribuintes? **Não supervisionado**, na forma de **clusterização**. (3) O agente aprende tentando e recebendo recompensa ou penalidade? **Reforço**.
+> **O erro clássico:** chamar de regressão qualquer previsão (se a saída é uma categoria, é classificação) e dizer que a clusterização usa rótulos prévios.
+
+> [!example]- Lupa visual: regressão linear × logística × multinomial × ordinal
+> Exemplo ilustrativo (sem lastro). **Regressão logística, multinomial e ordinal classificam**; só a linear devolve número. "Sem ordenação" no enunciado é multinomial; "ordem natural" é ordinal.
+> ![[regressao-logistica.svg]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q57 (gab. E · oficial)
+> **Trecho usado:** "Regressão linear prevê valor contínuo ajustando uma reta (ou hiperplano) e minimizando o erro quadrático médio"
+> **Como cobrou:** exceção — Regressão Linear é supervisionado (não agrupamento/clustering)
+> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q57]]
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q30 (gab. E · oficial)
+> **Trecho usado:** "Mnemônico do bizu: TEM RÓTULO → supervisionado. NÃO TEM RÓTULO → não supervisionado. RECOMPENSA/PENALIDADE → reforço (p. 4)."
+> **Como cobrou:** conceito — Aprendizado sem rótulos; a certa é "(E) não supervisionado."
+> **Lastro:** PDF p. 7 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q30]]
+
 > [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
 > - FGV, TCE-PE 2025 → não supervisionado identifica padrões e estruturas **sem rótulos**; árvore de decisão e regressão logística são supervisionadas (gab. C) (IA, p. 197).
 > - FGV, TCE-PE 2025 → supervisionado treina com entradas e **saídas esperadas** e prevê rótulos para dados novos (gab. B) (ML, p. 179–180).
@@ -938,14 +930,26 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 > - **FGV, SEFAZ-AM 2022 (Técnico da Fazenda)** → dados sem rótulo e padrões ocultos por semelhança: **não supervisionado** (gab. E) (ML, p. 216).
 > - FGV, TJ-RO 2021 → a área que melhora com a experiência a partir de dados de treinamento é o **machine learning**; motor de inferência de sistema especialista não aprende (gab. E) (ML, p. 215).
 
-> [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q57 (gab. E · oficial)
-> **Trecho usado:** "Regressão linear prevê valor contínuo ajustando uma reta (ou hiperplano) e minimizando o erro quadrático médio"
-> **Como cobrou:** exceção — Regressão Linear é supervisionado (não agrupamento/clustering)
-> **Lastro:** PDF p. 13 · [[FGV 2023 - RFB - Analista-Tributário (Gerais)#Q57]]
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q66 (gab. C · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q23 (gab. D · preliminar)
+> **Trecho usado:** "TEM RÓTULO → supervisionado. NÃO TEM RÓTULO → não supervisionado."
+> **Q66 (SEFAZ-MT, Gerais) — como cobrou:** conceito — a certa é «(C) k-means»; k-NN, SVM, Random Forest e regressão logística são supervisionados
+> **Q23 (SEFAZ-MT, Específicos) — como cobrou:** conceito — a certa é «(D) não supervisionado, com identificação de estruturas e agrupamentos sem variável-alvo definida»; (B), (C) e (E) falam em supervisionado
+> **Lastro:** Q66: PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q66]] · Q23: PDF p. 5 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q23]]
 
+> [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q79 (Específicos)
+> **Q79 (Específicos, gab. D · oficial, definitivo)**
+> **Trecho usado:** "Não supervisionado | Busca estruturas e agrupamentos sem rótulos prévios. |"
+> **Como cobrou:** conceito — a certa diz: "K-means clustering, pois agrupa empresas por similaridade sem necessidade de rótulos prévios, identificando padrões naturais nos dados declarados pelos contribuintes."
+> **Lastro:** PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Específicos)#Q79]]
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] — a base de IA, com cadernos marcados como erro em 06/09, 11/09, 19/09 e 02/10.
+> - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — o tema vizinho: outliers e anomalias.
 
 ## Algoritmos de classificação: KNN, SVM, Naive Bayes e redes neurais
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 1]
+
+**A ideia em uma frase:** classificar é <mark style="background:#fff88f">dizer a que classe uma observação pertence</mark>; cada algoritmo decide de um jeito: vizinhos, hiperplano, probabilidade ou camadas de neurônios.
 
 | Algoritmo | Ideia |
 | --- | --- |
@@ -954,21 +958,24 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 | **Naive Bayes** | Classificador **probabilístico**, baseado no Teorema de Bayes, que assume **<mark style="background:rgba(255,0,0,0.25)">independência condicional</mark>** entre atributos dada a classe. |
 | **Redes neurais** | Multicamadas, com camadas de **entrada, ocultas e saída**; em arquiteturas densamente conectadas, os neurônios de uma camada podem se conectar aos da seguinte (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 4-5). |
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q71 (gab. B · oficial)
-> **Trecho usado:** "Classificador probabilístico, baseado no Teorema de Bayes"
-> **Como cobrou:** conceito — Naive Bayes: passos; a certa é "(B) Naive Bayes."
-> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]]
-
-> [!tip]- Lupa de prova: Naive Bayes: passos
-> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 5 entrada(s) suas no caderno de erros.
-> **A armadilha:** Prioris por classe, probabilidade de cada atributo dada a classe e escolha da classe mais provável: Naive Bayes. K-Means é agrupamento; as regressões e o Random Forest não calculam essas probabilidades.
-> **Como resolver:** volte ao trecho da nota: "Classificador probabilístico, baseado no Teorema de Bayes".
-
 **Naive Bayes, em passos (p. 5):**
 - *Treinamento:* <mark style="background:#fff88f">(1) estima as probabilidades das classes; (2) estima as probabilidades condicionais dos atributos</mark>.
 - *Predição:* (3) calcula a probabilidade de cada classe para a nova entrada; <mark style="background:#fff88f">(4) escolhe a classe de maior probabilidade</mark>.
 
 Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HIPERPLANO · NAIVE BAYES = PROBABILIDADE</mark> (pp. 4, 11).
+
+**Complementos do Estratégia: classificação × regressão** *(Estratégia, Mineração de Dados – Básico, p. 31-65, 89-93)*
+
+- **Classificação** (supervisionada): atribui **categorias predefinidas** a novos registros a partir de dados rotulados (ex.: adimplente × inadimplente). Além de KNN, SVM e Naive Bayes, o PDF lista as **árvores de decisão** (mapeiam observações a conclusões por decisões lógicas) e as **florestas aleatórias** (<mark style="background:rgba(255,0,0,0.25)">*ensemble* de várias árvores para melhorar a classificação</mark>).
+- **Regressão (estimação)**: prevê **valores numéricos contínuos** (preço, lucro, temperatura). Algoritmos: regressão linear (Y = aX + b), polinomial (potências dos atributos, relações não lineares), SVR (SVM para valores contínuos, com margem de tolerância) e redes neurais.
+
+| Aprendizado | Entrada | Saída | Exemplos |
+| --- | --- | --- | --- |
+| Supervisionado | dados rotulados | previsões ou classificações | spam, preço, diagnóstico |
+| Não supervisionado | dados não rotulados | padrões, clusters, regras | segmentação de clientes, cesta de mercado |
+| Por reforço | feedback e recompensas | ações que maximizam a recompensa | jogos, robôs, recomendação |
+
+*(p. 89)*
 
 > [!tip]- Lupa: três jeitos de decidir a classe
 > **A ideia em uma frase:** KNN, SVM e Naive Bayes respondem à mesma pergunta, "a que classe pertence esta observação?", por caminhos diferentes: vizinhança, fronteira e probabilidade.
@@ -989,24 +996,23 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 > **Árvore de decisão:** acíclica, com raiz, nós internos (testes) e folhas (decisão). Só os internos dividem. Exemplo ilustrativo (sem lastro): os testes da figura são inventados.
 > ![[arvore-decisao.svg]]
 
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q71 (gab. B · oficial)
+> **Trecho usado:** "Classificador probabilístico, baseado no Teorema de Bayes"
+> **Como cobrou:** conceito — Naive Bayes: passos; a certa é "(B) Naive Bayes."
+> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q71]]
+
+> [!tip]- Lupa de prova: Naive Bayes: passos
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 0 prova(s) de outras bancas e tem 5 entrada(s) suas no caderno de erros.
+> **A armadilha:** Prioris por classe, probabilidade de cada atributo dada a classe e escolha da classe mais provável: Naive Bayes. K-Means é agrupamento; as regressões e o Random Forest não calculam essas probabilidades.
+> **Como resolver:** volte ao trecho da nota: "Classificador probabilístico, baseado no Teorema de Bayes".
+
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#LSTM (Long Short-Term Memory)]] — outra arquitetura de rede neural (recorrente), para séries temporais.
 
-**Complementos do Estratégia: classificação × regressão** *(Estratégia, Mineração de Dados – Básico, p. 31-65, 89-93)*
-
-- **Classificação** (supervisionada): atribui **categorias predefinidas** a novos registros a partir de dados rotulados (ex.: adimplente × inadimplente). Além de KNN, SVM e Naive Bayes, o PDF lista as **árvores de decisão** (mapeiam observações a conclusões por decisões lógicas) e as **florestas aleatórias** (<mark style="background:rgba(255,0,0,0.25)">*ensemble* de várias árvores para melhorar a classificação</mark>).
-- **Regressão (estimação)**: prevê **valores numéricos contínuos** (preço, lucro, temperatura). Algoritmos: regressão linear (Y = aX + b), polinomial (potências dos atributos, relações não lineares), SVR (SVM para valores contínuos, com margem de tolerância) e redes neurais.
-
-| Aprendizado | Entrada | Saída | Exemplos |
-| --- | --- | --- | --- |
-| Supervisionado | dados rotulados | previsões ou classificações | spam, preço, diagnóstico |
-| Não supervisionado | dados não rotulados | padrões, clusters, regras | segmentação de clientes, cesta de mercado |
-| Por reforço | feedback e recompensas | ações que maximizam a recompensa | jogos, robôs, recomendação |
-
-*(p. 89)*
-
 ## Clusterização: K-Means, DBSCAN e SOM
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
+
+**A ideia em uma frase:** clusterizar é <mark style="background:#fff88f">formar grupos por semelhança, sem rótulo prévio</mark>; o que muda entre os algoritmos é o critério e a exigência ou não de informar o número de grupos.
 
 | Algoritmo | Características |
 | --- | --- |
@@ -1014,30 +1020,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 | **DBSCAN** | Agrupa por **densidade**, identifica **ruídos/outliers** e pode encontrar grupos de **formatos arbitrários**. |
 | **SOM** | **Mapa auto-organizável**: rede neural não supervisionada, útil para organização e visualização, preservando relações topológicas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 5). |
 
-> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q44 (gab. B · oficial)
-> **Trecho usado:** "K-Means | Particiona os dados em K grupos e busca reduzir a dispersão intracluster; é sensível a outliers e exige definir K previamente."
-> **Como cobrou:** conceito — Formar grupos sem rótulo; a certa é "(B) Algoritmos de clusterização."
-> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q44]]
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q21 (gab. C · preliminar)
-> **Trecho usado:** "K-Means Particiona os dados em K grupos e busca reduzir a dispersão intracluster"
-> **Como cobrou:** conceito — a certa é «(C) usar k-means++ e múltiplas inicializações, selecionando a solução com menor inércia»
-> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q21]]
-
-> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q33 (gab. D · oficial)
-> **Trecho usado:** "## Clusterização: K-Means, DBSCAN e SOM"
-> **Como cobrou:** conceito — Passos do K-Means; a certa é "(D) F – F – V."
-> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q33]]
-
 Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K · DBSCAN → densidade + ruído + formatos arbitrários · SOM → mapa auto-organizável</mark> (pp. 5-6).
-
-> [!tip]- Lupa: três jeitos de formar grupos sem rótulo
-> **A ideia em uma frase:** os três formam grupos sem saber a resposta de antemão, e cada um parte de um critério: centros (K-Means), densidade (DBSCAN) ou mapa (SOM).
-> **O passo a passo:** (1) Você já sabe quantos grupos quer? **K-Means**: precisa de K, e outliers o desviam. (2) Há ruído e grupos de forma irregular? **DBSCAN**: agrupa por densidade e já marca o que é ruído. (3) Quer organizar e visualizar preservando a vizinhança? **SOM**.
-> **O erro clássico:** dizer que o K-Means detecta ruído (ele é sensível a outliers), que o DBSCAN exige K, ou que o SOM é supervisionado.
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — o DBSCAN é um dos jeitos de apontar ruído e outliers.
 
 **Complementos do Estratégia: classificações e outros algoritmos** *(Estratégia, Mineração de Dados – Básico, p. 94-97; Algoritmos de Mineração de Dados, p. 5-34, 51-64)*
 
@@ -1059,17 +1042,17 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 
 *(Mineração, p. 94-97; Algoritmos, p. 51-64)*
 
+**Coeficiente Silhouette:** avalia a **coesão** (quão perto cada ponto está do próprio grupo) e a **separação** (quão longe está dos outros grupos) dos agrupamentos *(questão FGV, Câmara dos Deputados 2023, p. 113; o PDF não tem teoria própria)*.
+
+> [!tip]- Lupa: três jeitos de formar grupos sem rótulo
+> **A ideia em uma frase:** os três formam grupos sem saber a resposta de antemão, e cada um parte de um critério: centros (K-Means), densidade (DBSCAN) ou mapa (SOM).
+> **O passo a passo:** (1) Você já sabe quantos grupos quer? **K-Means**: precisa de K, e outliers o desviam. (2) Há ruído e grupos de forma irregular? **DBSCAN**: agrupa por densidade e já marca o que é ruído. (3) Quer organizar e visualizar preservando a vizinhança? **SOM**.
+> **O erro clássico:** dizer que o K-Means detecta ruído (ele é sensível a outliers), que o DBSCAN exige K, ou que o SOM é supervisionado.
+
 > [!tip]- Lupa: k-médias × k-medoides × DBSCAN × hierárquico
 > **A ideia:** cada algoritmo responde de um jeito a duas perguntas: "preciso dizer quantos grupos quero?" e "o que acontece com um ponto muito fora da curva?".
 > **Passo a passo:** k-médias e k-medoides exigem **k**; o hierárquico e o DBSCAN não. Diante de um outlier, a média do k-médias se desloca; o medoide, que é um ponto real, resiste; o DBSCAN marca o ponto como ruído. Se o enunciado fala em dendrograma, é hierárquico; em ε e MinPts, DBSCAN; em probabilidade de pertencer a cada grupo, GMM ou fuzzy.
 > **Erro clássico:** dizer que o k-médias é robusto a outliers ou que o DBSCAN exige definir o número de clusters.
-
-**Coeficiente Silhouette:** avalia a **coesão** (quão perto cada ponto está do próprio grupo) e a **separação** (quão longe está dos outros grupos) dos agrupamentos *(questão FGV, Câmara dos Deputados 2023, p. 113; o PDF não tem teoria própria)*.
-
-> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 18)
-> - **FGV, SEFAZ-ES 2021 (Auditor Fiscal) → estabelecer faixas de faturamento para agrupar empresas por porte = algoritmos de clusterização (gab. B) (p. 122).**
-> - FGV, Câmara dos Deputados 2023 → o Silhouette examina separação e coesão dos agrupamentos (gab. A) (p. 113).
-> - FGV, Nova Iguaçu 2024 → agrupamento: similares no mesmo grupo, distintos em grupos diferentes (gab. D) (p. 108); detalhe em Data Mining.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q57 (gab. E · oficial)
 > **Trecho usado:** "probabilístico: os dados vêm de várias normais (média, covariância, coeficiente); pertencimento probabilístico"
@@ -1080,6 +1063,29 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 > **O padrão:** ATRFB 2023 Q57, qual algoritmo não é de agrupamento; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). O agrupamento, como tema, tem 4 provas.
 > **A armadilha:** Misturar Regressão Linear (supervisionado, prevê valor contínuo) com K-Means, K-Medoids, DBSCAN e GMM (todos clustering).
 > **Como resolver:** Agrupamento (clustering) = sem rótulo (K-Means, K-Medoids, DBSCAN, GMM); Regressão e Classificação = supervisionados.
+
+> [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q33 (gab. D · oficial)
+> **Trecho usado:** "## Clusterização: K-Means, DBSCAN e SOM"
+> **Como cobrou:** conceito — Passos do K-Means; a certa é "(D) F – F – V."
+> **Lastro:** PDF p. 8 · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q33]]
+
+> [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q44 (gab. B · oficial)
+> **Trecho usado:** "K-Means | Particiona os dados em K grupos e busca reduzir a dispersão intracluster; é sensível a outliers e exige definir K previamente."
+> **Como cobrou:** conceito — Formar grupos sem rótulo; a certa é "(B) Algoritmos de clusterização."
+> **Lastro:** PDF p. 13 · [[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q44]]
+
+> [!example]- Cobrado em prova (FGV, questões do PDF Flu. 18)
+> - **FGV, SEFAZ-ES 2021 (Auditor Fiscal) → estabelecer faixas de faturamento para agrupar empresas por porte = algoritmos de clusterização (gab. B) (p. 122).**
+> - FGV, Câmara dos Deputados 2023 → o Silhouette examina separação e coesão dos agrupamentos (gab. A) (p. 113).
+> - FGV, Nova Iguaçu 2024 → agrupamento: similares no mesmo grupo, distintos em grupos diferentes (gab. D) (p. 108); detalhe em Data Mining.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q21 (gab. C · preliminar)
+> **Trecho usado:** "K-Means Particiona os dados em K grupos e busca reduzir a dispersão intracluster"
+> **Como cobrou:** conceito — a certa é «(C) usar k-means++ e múltiplas inicializações, selecionando a solução com menor inércia»
+> **Lastro:** PDF p. 5 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q21]]
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Detecção de Anomalias: tipos e classificação]] — o DBSCAN é um dos jeitos de apontar ruído e outliers.
 
 ## Regras de Associação: Apriori e FP-Growth
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1128,16 +1134,12 @@ Mnemônicos do bizu: <mark style="background:#fff88f">K-MEANS → precisa de K �
 ## Overfitting e underfitting
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 3]
 
+**A ideia em uma frase:** overfitting é o modelo que <mark style="background:#fff88f">decorou o treino e falha em dados novos</mark>; underfitting é o que já vai mal no próprio treino.
+
 | Fenômeno | Comportamento | Treinamento | Dados novos |
 | --- | --- | --- | --- |
 | **Overfitting** | O modelo se ajusta **excessivamente** ao treinamento e perde capacidade de **generalização** | Muito bom | Piora significativamente |
 | **Underfitting** | O modelo é simples ou insuficientemente ajustado e tem desempenho ruim **até no treinamento** | Ruim ou insuficiente | Também ruim (Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 6, 12) |
-
-> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q67 (gab. D · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q24 (gab. A · preliminar)
-> **Trecho usado:** "Overfitting O modelo se ajusta excessivamente ao treinamento e perde capacidade de generalização Muito bom Piora significativamente"
-> **Q67 (SEFAZ-MT, Gerais) — como cobrou:** conceito — a certa é «(D) overfitting, pois o modelo capturou ruído específico da base de treino»
-> **Q24 (SEFAZ-MT, Específicos) — como cobrou:** conceito — a certa é «(A) overfitting, por adaptação excessiva ao conjunto de treinamento e baixa generalização»; (B), (C) e (D) trocam por underfitting
-> **Lastro:** Q67: PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q67]] · Q24: PDF p. 5 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q24]]
 
 ⚠️ <mark style="background:#fff88f">Treino muito bom + teste significativamente pior → forte indício de OVERFITTING.</mark> Não olhe só o desempenho absoluto: compare **treino × dados novos** (p. 13).
 
@@ -1146,7 +1148,8 @@ Mnemônico do bizu: **OVER = "decorou". UNDER = "nem aprendeu direito"** (pp. 6,
 **Trade-off viés-variância** (material 3.8, enviado pelo Pedro): todo modelo de ML enfrenta esse dilema.
 
 - **Viés (bias):** erro por **suposições simplistas**. Modelo com alto viés é muito simples e **não captura a complexidade** dos dados.
-- **Variância:** erro por **excesso de complexidade**. Modelo com alta variância é sensível demais aos dados de treino e **não generaliza** para dados novos. Isso leva a dois problemas: **underfitting** e **overfitting**.
+- **Variância:** erro por **excesso de complexidade**. Modelo com alta variância é sensível demais aos dados de treino e **não generaliza** para dados novos.
+- **Os dois problemas:** viés alto leva a **underfitting**; variância alta leva a **overfitting**.
 
 | Problema | Descrição | Desempenho | Causa |
 | --- | --- | --- | --- |
@@ -1163,33 +1166,6 @@ Gráfico do material (valores × tempo), três ajustes sobre os mesmos pontos:
 
 <mark style="background:#fff88f">O modelo ideal é o que generaliza bem</mark>: bom desempenho nos dados de treino **e** nos de teste (dados novos), no equilíbrio entre viés e variância (quadro "Anota aí", material 3.8).
 
-> [!tip]- Lupa: os dois eixos do overfitting
-> **A ideia em uma frase:** viés e variância descrevem o **erro do modelo**; treino e teste mostram **onde ele aparece**.
-> **O passo a passo:** (1) Treino ótimo e teste ruim: o modelo decorou, então **baixo viés + alta variância** (overfitting). (2) Ruim nos dois: ele nem aprendeu, então **alto viés + baixa variância** (underfitting). (3) Bom nos dois: viés e variância baixos, o **modelo ideal**. Exemplo ilustrativo (sem lastro): acurácia de 99% no treino e 70% no teste aponta overfitting; 60% no treino e 58% no teste aponta underfitting.
-> **O erro clássico:** marcar "baixa variância" para o overfitting, ou juntar alto viés com alta variância; a banca monta alternativas com um dos pares trocados (errei em 07/10, #3879019).
-
-> [!example]- Lupa visual: viés × variância nos mesmos pontos
-> Mesmos dados, três modelos. O contexto (prever arrecadação mês a mês) é **exemplo ilustrativo (sem lastro)**.
-> ![[vies-variancia.svg]]
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#Discriminação algorítmica e viés]] — lá, "viés" é o **viés algorítmico** (preconceito reproduzido pelo sistema); aqui é **viés estatístico** (erro por modelo simples demais). Mesma palavra, assuntos diferentes.
-> - [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] — a comparação **treino × teste** que revela o overfitting.
-> - [[ERRO P2 - Fluência de Dados CD#💭 Dúvidas respondidas]] — caderno de 07/10, #3879019 (FADESP 2026).
-
-> [!example]- Prova anterior: questão comentada #3863445 (gab. A)
-> **Trecho usado:** "Há overfitting quando o modelo se ajusta excessivamente aos dados de treinamento, apresentando desempenho elevado nesses dados, mas desempenho significativamente inferior em dados novos."
-> **Como cobrou:** conceito — a certa descreve desempenho elevado no treino com queda consistente em dados novos. Os distratores: divisão treino/teste sem estratificação não define underfitting (B); a incapacidade de representar o treino é underfitting, mas aqui o treino é alto (C); underfitting não é "baixa variância em conjuntos desbalanceados" (D); AUC-ROC próxima do aleatório no teste indica baixo poder discriminativo, mas isso sozinho não define overfitting (E). Banca e ano não aparecem no bizu.
-> **Lastro:** Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 12-13
-
-> [!tip]- Lupa: a comparação treino × novo
-> **A ideia em uma frase:** um modelo vale pelo que faz com dado que nunca viu, e não pelo que faz com o dado em que treinou.
-> **O passo a passo:** (1) Compare o desempenho no **treino** com o desempenho em **dados novos**. (2) Ótimo no treino e pior fora: **overfitting** (decorou). (3) Ruim já no treino: **underfitting** (não aprendeu). Exemplo do bizu: AUC-ROC perto do acaso no teste, sozinha, não diz overfitting.
-> **O erro clássico:** olhar só o desempenho absoluto e declarar overfitting por um mau resultado no teste, esquecendo de comparar com o treino.
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] — base de IA, com cadernos marcados como erro.
-
 **Complementos do curso RFB** *(Estratégia RFB · ML, p. 164–169)*
 
 - **Fontes de erro** de um modelo preditivo: limitações intrínsecas (variável relevante indisponível ou impossível de medir; padrões verdadeiramente aleatórios) e imperfeições externas (ruído, erro de medida, arredondamento, falha de registro, inconsistência) (p. 164).
@@ -1205,6 +1181,25 @@ Gráfico do material (valores × tempo), três ajustes sobre os mesmos pontos:
 *(p. 166)*
 - A **validação cruzada** é a resposta técnica ao overfitting: o resultado é a **média** das métricas de todas as rodadas, uma estimativa mais estável, útil com poucos dados. O **holdout** é rápido, mas instável em base pequena ou pouco representativa (p. 168–169).
 
+> [!tip]- Lupa: os dois eixos do overfitting
+> **A ideia em uma frase:** viés e variância descrevem o **erro do modelo**; treino e teste mostram **onde ele aparece**.
+> **O passo a passo:** (1) Treino ótimo e teste ruim: o modelo decorou, então **baixo viés + alta variância** (overfitting). (2) Ruim nos dois: ele nem aprendeu, então **alto viés + baixa variância** (underfitting). (3) Bom nos dois: viés e variância baixos, o **modelo ideal**. Exemplo ilustrativo (sem lastro): acurácia de 99% no treino e 70% no teste aponta overfitting; 60% no treino e 58% no teste aponta underfitting.
+> **O erro clássico:** marcar "baixa variância" para o overfitting, ou juntar alto viés com alta variância; a banca monta alternativas com um dos pares trocados (errei em 07/10, #3879019).
+
+> [!tip]- Lupa: a comparação treino × novo
+> **A ideia em uma frase:** um modelo vale pelo que faz com dado que nunca viu, e não pelo que faz com o dado em que treinou.
+> **O passo a passo:** (1) Compare o desempenho no **treino** com o desempenho em **dados novos**. (2) Ótimo no treino e pior fora: **overfitting** (decorou). (3) Ruim já no treino: **underfitting** (não aprendeu). Exemplo do bizu: AUC-ROC perto do acaso no teste, sozinha, não diz overfitting.
+> **O erro clássico:** olhar só o desempenho absoluto e declarar overfitting por um mau resultado no teste, esquecendo de comparar com o treino.
+
+> [!example]- Lupa visual: viés × variância nos mesmos pontos
+> Mesmos dados, três modelos. O contexto (prever arrecadação mês a mês) é **exemplo ilustrativo (sem lastro)**.
+> ![[vies-variancia.svg]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q61 (gab. C · oficial, definitivo)
+> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
+> **Como cobrou:** Machine Learning — Overfitting e regularização L1/L2 — Inverter o efeito de diminuir dados de treino ou aumentar complexidade (ambos pioram o overfitting); a certa é "(C) utilizar regularização, como L1 ou L2."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q61]]
+
 > [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
 > - FGV, DATAPREV 2024 → overfitting = bom desempenho no treino e baixo no teste (gab. A) (ML, p. 119).
 > - FGV, CGE-PB 2024 (Auditor) → acerta no treino e erra muito no teste: **overfitting** (gab. B) (ML, p. 182).
@@ -1216,19 +1211,29 @@ Gráfico do material (valores × tempo), três ajustes sobre os mesmos pontos:
 > - FGV, EPE 2024 → dividir em k partes, testar em uma e treinar nas k−1, repetir e tirar a média: **validação cruzada** (gab. C; k-NN é distrator) (ML, p. 212).
 > - FGV, Câmara dos Deputados 2023 → o modelo de capacete associou calvície a capacete porque o treino **não tinha calvos sem capacete** em quantidade balanceada (gab. D) (ML, p. 213).
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q61 (gab. C · oficial, definitivo)
-> **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
-> **Como cobrou:** Machine Learning — Overfitting e regularização L1/L2 — Inverter o efeito de diminuir dados de treino ou aumentar complexidade (ambos pioram o overfitting); a certa é "(C) utilizar regularização, como L1 ou L2."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q61]]
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Gerais e Básicos) · Q67 (gab. D · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q24 (gab. A · preliminar)
+> **Trecho usado:** "Overfitting O modelo se ajusta excessivamente ao treinamento e perde capacidade de generalização Muito bom Piora significativamente"
+> **Q67 (SEFAZ-MT, Gerais) — como cobrou:** conceito — a certa é «(D) overfitting, pois o modelo capturou ruído específico da base de treino»
+> **Q24 (SEFAZ-MT, Específicos) — como cobrou:** conceito — a certa é «(A) overfitting, por adaptação excessiva ao conjunto de treinamento e baixa generalização»; (B), (C) e (D) trocam por underfitting
+> **Lastro:** Q67: PDF p. 19 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q67]] · Q24: PDF p. 5 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q24]]
 
+> [!example]- Prova anterior: questão comentada #3863445 (gab. A)
+> **Trecho usado:** "Há overfitting quando o modelo se ajusta excessivamente aos dados de treinamento, apresentando desempenho elevado nesses dados, mas desempenho significativamente inferior em dados novos."
+> **Como cobrou:** conceito — a certa descreve desempenho elevado no treino com queda consistente em dados novos. Os distratores: divisão treino/teste sem estratificação não define underfitting (B); a incapacidade de representar o treino é underfitting, mas aqui o treino é alto (C); underfitting não é "baixa variância em conjuntos desbalanceados" (D); AUC-ROC próxima do aleatório no teste indica baixo poder discriminativo, mas isso sozinho não define overfitting (E). Banca e ano não aparecem no bizu.
+> **Lastro:** Bizu Guruja, Fluência de Dados, 07/10/2026, pp. 12-13
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Discriminação algorítmica e viés]] — lá, "viés" é o **viés algorítmico** (preconceito reproduzido pelo sistema); aqui é **viés estatístico** (erro por modelo simples demais). Mesma palavra, assuntos diferentes.
+> - [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] — a comparação **treino × teste** que revela o overfitting.
+> - [[ERRO P2 - Fluência de Dados CD#💭 Dúvidas respondidas]] — caderno de 07/10, #3879019 (FADESP 2026).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] — base de IA, com cadernos marcados como erro.
 
 ## Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE
 - [ ] status [dom:: 1] [peso:: 3] [prova:: 2]
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q72 (gab. A · oficial)
-> **Trecho usado:** "Sensibilidade (revocação, recall): dos realmente positivos, quantos achou? VP ÷ (VP + FN)" (Estratégia RFB · ML, p. 153; tabela de métricas abaixo)
-> **Como cobrou:** conceito — Métricas: recall quando o falso negativo é crítico; a certa é "(A) I e III, apenas."
-> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q72]]
+**A ideia em uma frase:** avaliar um modelo é comparar a previsão com a realidade <mark style="background:#fff88f">em dados que ele não usou para aprender</mark>, com a métrica certa para o erro que custa mais caro.
 
 A avaliação deve usar dados **distintos** dos usados para ajustar o modelo, para evitar estimativas excessivamente otimistas (Bizu Guruja, Fluência de Dados, 07/10/2026, p. 7).
 
@@ -1242,22 +1247,6 @@ A avaliação deve usar dados **distintos** dos usados para ajustar o modelo, pa
 - **MSE** (Mean Squared Error) = média[(valor real − valor previsto)²]; métrica de **regressão**. Quanto **menor**, melhor o ajuste. ⚠️ O MSE **não** fica obrigatoriamente entre 0 e 1: a escala depende da variável (pp. 7-8).
 
 Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · K-FOLD = várias rodadas · ACURÁCIA = acertos ÷ total · MSE menor = melhor</mark> (pp. 7, 11).
-
-> [!tip]- Lupa: contas de avaliação
-> **A ideia em uma frase:** avaliar é comparar o que o modelo previu com o que aconteceu, em dados que ele não usou para aprender.
-> **O passo a passo:** (1) Separe treino e teste (**holdout**, uma divisão) ou rode **K-Fold** (K rodadas). (2) Classificação: monte a matriz de confusão e some a **diagonal**; acurácia = diagonal ÷ total. Exemplo ilustrativo (sem lastro): uma diagonal de 40 + 30 + 20 = 90 acertos em 100 previsões dá acurácia de 90%. (3) Regressão: eleve cada erro ao quadrado e tire a média. Exemplo ilustrativo (sem lastro): erros de 2, −1 e 3 dão (4 + 1 + 9) ÷ 3 ≈ 4,67, bem acima de 1.
-> **O erro clássico:** achar que acurácia alta basta em dados muito desbalanceados, que o MSE vai de 0 a 1, ou que holdout e K-Fold são a mesma coisa (um tem uma divisão, o outro várias rodadas).
-
-> [!example]- Lupa visual: o que o MSE mede e por que não comparar entre problemas
-> Exemplo ilustrativo (sem lastro), salvo temperatura × preço de carros, que veio do comentário do TEC (FGV Cuiabá 2024, #3195655).
-> ![[mse.svg]]
-
-> [!example]- Lupa visual: resubstituição, holdout, K-Fold, leave-one-out e bootstrap
-> Os mesmos 10 clientes de um banco, testados de cinco jeitos. Azul treina, laranja testa. O contexto (banco, pacientes) é **exemplo ilustrativo (sem lastro)**. No cofre só entram holdout e K-Fold; os outros três vieram do comentário do TEC (ver [[Erradas/ERRO P2 - Fluência de Dados CD]]).
-> ![[validacao-modelos.svg]]
-
-> [!info]- Ponte
-> - [[P2 - Fluência de Dados CD#Dimensões de qualidade de dados]] — lá, "acurácia" é uma dimensão de qualidade do **dado** (descreve a realidade); aqui é métrica de **modelo** de classificação. Você errou essa troca em 29/09.
 
 **Métricas de classificação** *(Estratégia RFB · ML, p. 153; o PDF marca incidência média)*
 
@@ -1280,6 +1269,11 @@ Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · 
 | **RMSE** | raiz do MSE | volta à unidade original; penaliza menos os outliers que o MSE |
 | **R²** | proporção da variância explicada pelo modelo | de 0 a 1; R² = 0,8234 explica 82,34% da variância |
 
+> [!tip]- Lupa: contas de avaliação
+> **A ideia em uma frase:** avaliar é comparar o que o modelo previu com o que aconteceu, em dados que ele não usou para aprender.
+> **O passo a passo:** (1) Separe treino e teste (**holdout**, uma divisão) ou rode **K-Fold** (K rodadas). (2) Classificação: monte a matriz de confusão e some a **diagonal**; acurácia = diagonal ÷ total. Exemplo ilustrativo (sem lastro): uma diagonal de 40 + 30 + 20 = 90 acertos em 100 previsões dá acurácia de 90%. (3) Regressão: eleve cada erro ao quadrado e tire a média. Exemplo ilustrativo (sem lastro): erros de 2, −1 e 3 dão (4 + 1 + 9) ÷ 3 ≈ 4,67, bem acima de 1.
+> **O erro clássico:** achar que acurácia alta basta em dados muito desbalanceados, que o MSE vai de 0 a 1, ou que holdout e K-Fold são a mesma coisa (um tem uma divisão, o outro várias rodadas).
+
 > [!tip]- Lupa: recall ou precisão?
 > **A ideia em uma frase:** escolha a métrica pelo erro que custa mais caro: o recall pune o falso negativo; a precisão pune o falso positivo.
 >
@@ -1292,11 +1286,18 @@ Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · 
 >
 > **O erro clássico:** trocar os denominadores (recall divide pelos **reais** positivos; precisão, pelos **previstos** positivos) ou escolher a acurácia num problema desbalanceado.
 
-> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
-> - **FGV, SEFAZ-MT 2023 (Fiscal de Tributos Estaduais)** → matriz de confusão de 160 fotos com 148 acertos: acurácia **0,925** (gab. D) (ML, p. 214).
-> - FGV, CVM 2024 → deixar de examinar um caso complexo custa caro (falso negativo): **revocação** (gab. B) (ML, p. 185).
-> - FGV, CGE-PB 2024 (Auditor) → equilibrar precisão e recall na detecção de fraude: **F1-score** (gab. B) (ML, p. 182).
-> - FGV, INPE 2024 → MAE de cinco previsões: soma dos erros absolutos ÷ 5 = **0,3** (gab. E) (ML, p. 186).
+> [!example]- Lupa visual: o que o MSE mede e por que não comparar entre problemas
+> Exemplo ilustrativo (sem lastro), salvo temperatura × preço de carros, que veio do comentário do TEC (FGV Cuiabá 2024, #3195655).
+> ![[mse.svg]]
+
+> [!example]- Lupa visual: resubstituição, holdout, K-Fold, leave-one-out e bootstrap
+> Os mesmos 10 clientes de um banco, testados de cinco jeitos. Azul treina, laranja testa. O contexto (banco, pacientes) é **exemplo ilustrativo (sem lastro)**. No cofre só entram holdout e K-Fold; os outros três vieram do comentário do TEC (ver [[Erradas/ERRO P2 - Fluência de Dados CD]]).
+> ![[validacao-modelos.svg]]
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q72 (gab. A · oficial)
+> **Trecho usado:** "Sensibilidade (revocação, recall): dos realmente positivos, quantos achou? VP ÷ (VP + FN)" (Estratégia RFB · ML, p. 153; tabela de métricas acima)
+> **Como cobrou:** conceito — Métricas: recall quando o falso negativo é crítico; a certa é "(A) I e III, apenas."
+> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q72]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q60 (gab. C · oficial)
 > **Trecho usado:** "F1-score | média harmônica de precisão e sensibilidade"
@@ -1308,6 +1309,14 @@ Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · 
 > **A armadilha:** Incluir VN na conta ou fazer média aritmética simples entre Precisão e Recall em vez da média harmônica.
 > **Como resolver:** Use a forma direta `F1 = 2·VP / (2·VP + FP + FN)` — evita arredondamento intermediário e ignora VN.
 
+> [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
+> - **FGV, SEFAZ-MT 2023 (Fiscal de Tributos Estaduais)** → matriz de confusão de 160 fotos com 148 acertos: acurácia **0,925** (gab. D) (ML, p. 214).
+> - FGV, CVM 2024 → deixar de examinar um caso complexo custa caro (falso negativo): **revocação** (gab. B) (ML, p. 185).
+> - FGV, CGE-PB 2024 (Auditor) → equilibrar precisão e recall na detecção de fraude: **F1-score** (gab. B) (ML, p. 182).
+> - FGV, INPE 2024 → MAE de cinco previsões: soma dos erros absolutos ÷ 5 = **0,3** (gab. E) (ML, p. 186).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Dimensões de qualidade de dados]] — lá, "acurácia" é uma dimensão de qualidade do **dado** (descreve a realidade); aqui é métrica de **modelo** de classificação. Você errou essa troca em 29/09.
 
 ## Transfer learning
 - [ ] status [dom:: 2] [peso:: 3]
@@ -1967,10 +1976,7 @@ IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de 
 ## Processamento de Linguagem Natural e LLMs
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-12
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q75 (gab. A · oficial)
-> **Trecho usado:** o PLN permite que computadores "compreendam, interpretem, analisem e gerem linguagem humana", em **texto e fala**, inclusive em recuperação de informações e assistentes virtuais (I e IV certas; II reduz a tradução; III exclui a voz).
-> **Como cobrou:** conceito — Processamento de linguagem natural; a certa é "(A) I e IV, apenas."
-> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q75]]
+**A ideia em uma frase:** LLMs são modelos de linguagem que <mark style="background:#fff88f">representam palavras por vetores</mark> e, com a atenção do Transformer, mantêm o contexto para compreender e gerar texto.
 
 LLMs avançaram o PLN e se tornaram acessíveis via interfaces como ChatGPT (GPT-3/GPT-4). Outros exemplos: <u><mark style="background:rgba(255,0,0,0.25)">Llama, e os codificadores bidirecionais BERT e RoBERTa</mark></u>.
 GPT-3 (OpenAI, 2020): 175 bilhões de parâmetros — ficou famoso por gerar texto preciso a partir de entradas no ChatGPT.
@@ -1981,6 +1987,11 @@ Aplicações: responder perguntas, redigir textos, traduzir, resumir documentos,
 **Complementos do curso RFB** *(Estratégia RFB · IA, p. 138; ML, p. 163)*
 
 - O **Transformer** é a base dos LLMs: <mark>dispensa recorrência e convolução</mark>, usa **atenção** (multi-head) e processa a sequência **em paralelo**, com codificação de posição dos tokens. É o que permite manter o contexto em diálogos longos.
+
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q75 (gab. A · oficial)
+> **Trecho usado:** o PLN permite que computadores "compreendam, interpretem, analisem e gerem linguagem humana", em **texto e fala**, inclusive em recuperação de informações e assistentes virtuais (I e IV certas; II reduz a tradução; III exclui a voz).
+> **Como cobrou:** conceito — Processamento de linguagem natural; a certa é "(A) I e IV, apenas."
+> **Lastro:** PDF p. 17 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q75]]
 
 > [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
 > - FGV, TCE-PE 2025 → V–V–V: LLMs fazem inferências, traduzem, resumem e geram código; exemplos GPT, Llama, BERT e RoBERTa; servem à IA generativa (gab. C) (IA, p. 199).

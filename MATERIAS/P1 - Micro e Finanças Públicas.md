@@ -118,12 +118,9 @@ Andar sobre a curva é um tradeoff: mais cerveja exige menos pizza (p. 21).
 ## - Demanda e Oferta;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
->**Em uma batéria de de questões o caio girão (AMIGO DO TEC) disse o seguinte:**    
- VARIAVEIS ENDÒGENAS : SAO AS VARIAVEIS DO GRAFICO  = PREÇO E QUANTIDADE DO BEM   
- VARIAVEIS EXOGENAS :  O RESTO 
-OBS: CUIDADO COM A LETRA B, ELA DIZ PREÇO DO BEM SUBSTITUTO , LOGO ELA ESTÀ DE REFERINDO A OUTRO BEM.
+**A ideia em uma frase:** mudou o preço do próprio bem, <mark style="background:#fff88f">anda-se sobre a curva</mark>; mudou qualquer outra coisa, a curva inteira se desloca e surge um novo equilíbrio.
 
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 1 "Microeconomia: conceitos básicos" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+**1. A demanda**
 
 **Demanda (p. 25–27; incidência MÉDIA).** <mark>Demanda é a quantidade de um bem que os consumidores desejam e podem comprar</mark>; não é a concretização da compra. A demanda de mercado é a soma das demandas individuais (p. 26). DPE-RS (p. 44–45): a curva de mercado resulta da agregação, para cada preço, das demandas individuais.
 
@@ -144,6 +141,8 @@ OBS: CUIDADO COM A LETRA B, ELA DIZ PREÇO DO BEM SUBSTITUTO , LOGO ELA ESTÀ D
 
 **Função de demanda (p. 47–48).** Exemplo do PDF: qDX = r − 2pX + pY − pZ. A renda entra com sinal + (bem normal), pY com + (Y é substituto de X) e pZ com − (Z é complementar).
 
+**2. A oferta**
+
 **Oferta (p. 48–54).** <mark>Quantidade que os produtores querem e podem vender</mark>; a curva é crescente (relação direta entre preço e quantidade). O preço do próprio bem move ao longo da curva. Deslocam a curva:
 
 | Fator | Efeito na oferta |
@@ -155,6 +154,8 @@ OBS: CUIDADO COM A LETRA B, ELA DIZ PREÇO DO BEM SUBSTITUTO , LOGO ELA ESTÀ D
 | Tamanho do mercado | a oferta de mercado é a soma horizontal das individuais: mais produtores deslocam para a direita |
 
 ⚠️ TCE-AC (Errado, p. 52): a queda no preço do fertilizante (insumo) desloca a curva de oferta; movimento ao longo só com mudança no preço do próprio produto.
+
+**3. O equilíbrio e os choques**
 
 **Equilíbrio (p. 54–59; incidência ALTA).** Mercado competitivo: nenhum agente sozinho determina o preço. <mark>Preço de equilíbrio é aquele em que a quantidade ofertada iguala a demandada</mark>. Preço acima dele gera excesso de oferta e o preço cai; abaixo, gera escassez e o preço sobe (p. 57–59).
 
@@ -169,12 +170,20 @@ OBS: CUIDADO COM A LETRA B, ELA DIZ PREÇO DO BEM SUBSTITUTO , LOGO ELA ESTÀ D
 
 Macete do PDF (p. 66): <mark>preço e quantidade na mesma direção = mudou a demanda; em direções opostas = mudou a oferta</mark>. FCC/TCE-CE 2015: queda do preço e da quantidade indica queda da demanda com oferta constante. FCC/SEFAZ-RJ 2013 (p. 63–64): campanhas e alertas antifumo deslocam a demanda por cigarros para a esquerda; o aumento do imposto desloca a oferta, e na demanda há só movimento ao longo da curva (gab. B).
 
+**Álgebra do equilíbrio (p. 76–78; incidência MÉDIA).** Iguale qD = qO e jogue o preço em qualquer das funções. Exemplo do PDF: qD = 400 − 10p e qO = 100 + 5p → 300 = 15p → p = 20 e q = 200. PETROBRAS (Certo): Q = 2.100 − 100p e Q = 1.800 + 200p → p = 1 e Q = 2.000.
+
 > [!tip]- Lupa: movimento ao longo × deslocamento, e o choque
 > **A ideia em uma frase.** A curva só se move quando muda algo que não está nos eixos; se o que mudou foi o preço do próprio bem, anda-se sobre a curva.
 >
 > **Passo a passo (exemplo do PDF, SEFAZ-RJ 2013).** (1) Pergunte em qual curva o fato bate primeiro: gosto do fumante é demanda; imposto sobre a fabricação é custo, logo oferta. (2) Desloque só essa curva (a demanda para a esquerda; a oferta para a esquerda). (3) Leia o novo equilíbrio pela tabela de choques. (4) A outra curva não se move: no caso do imposto, o preço sobe e a quantidade demandada cai ao longo da demanda.
 >
 > **O erro clássico.** Dizer que o imposto "desloca a demanda" (ele desloca a oferta), ou trocar "aumento da demanda" (curva inteira) por "aumento da quantidade demandada" (ponto da curva).
+
+> [!example] 📊 Figura: Demanda e Oferta — movimento ao longo × deslocamento, excedentes e teto de preços
+> Figura ilustrativa (sem lastro). À esquerda: preço do próprio bem (endógena) move **ao longo**; fatores exógenos **deslocam** a curva. À direita: excedentes (EC, EP) e o triângulo de peso morto gerado pelo teto de preços.
+> ![[Grafico - demanda oferta deslocamento e excedentes.svg]]
+
+**4. Excedentes e controle de preços**
 
 **Excedentes do consumidor e do produtor (p. 66–71; incidência MÉDIA).** <mark>Excedente do consumidor</mark> = preço máximo que ele estaria disposto a pagar (preço de reserva) − preço que paga; no gráfico, área abaixo da demanda e acima do preço. <mark>Excedente do produtor</mark> = preço que recebe − preço mínimo pelo qual aceitaria vender; área acima da oferta e abaixo do preço. Exemplo do PDF (smartphones, 15 compradores e 15 vendedores): equilíbrio em 8 unidades a R$ 2.750; EC = (8 × 1.750) ÷ 2 = R$ 7.000, sendo 1.750 a diferença entre o maior preço de reserva (R$ 4.500) e o de equilíbrio (p. 69–70). O EP também é R$ 7.000 e o excedente total, R$ 14.000, metade para cada lado (p. 70 e 73). ⚠️ STN (p. 71): o excedente é a diferença entre o que o consumidor <mark>está disposto</mark> a pagar e o preço de mercado (não o que ele "pode" pagar); <mark>excedente é medida de bem-estar</mark>.
 
@@ -190,9 +199,6 @@ Macete do PDF (p. 66): <mark>preço e quantidade na mesma direção = mudou a de
 
 **Piso** acima do equilíbrio (salário mínimo): peso morto e excesso de oferta (de trabalho) (p. 75).
 
-> [!warning]- Pendência: números do teto de R$ 1.500 (p. 72–73)
-> O PDF abre o exemplo com teto de R$ 1.500 e diz que seriam ofertadas 5 unidades e demandadas 11, mas esses números só fecham com as tabelas da p. 67 para o teto de R$ 2.000 (que o próprio PDF usa logo depois). Registrei só o caso de R$ 2.000.
-
 > [!tip]- Lupa: excedente e peso morto pelas tabelas do PDF
 > **A ideia em uma frase.** O excedente é um triângulo entre a curva e o preço; o peso morto é o triângulo das trocas que o controle de preço impediu.
 >
@@ -200,11 +206,10 @@ Macete do PDF (p. 66): <mark>preço e quantidade na mesma direção = mudou a de
 >
 > **O erro clássico.** Achar que o teto aumenta o bem-estar do consumidor "porque o preço caiu" (parte dos consumidores fica sem o bem e o excedente total cai), ou medir a escassez pela quantidade de equilíbrio (é a distância entre demandada e ofertada ao preço do teto: 11 − 5).
 
-**Álgebra do equilíbrio (p. 76–78; incidência MÉDIA).** Iguale qD = qO e jogue o preço em qualquer das funções. Exemplo do PDF: qD = 400 − 10p e qO = 100 + 5p → 300 = 15p → p = 20 e q = 200. PETROBRAS (Certo): Q = 2.100 − 100p e Q = 1.800 + 200p → p = 1 e Q = 2.000.
-
-> [!example] 📊 Figura: Demanda e Oferta — movimento ao longo × deslocamento, excedentes e teto de preços
-> Figura ilustrativa (sem lastro). À esquerda: preço do próprio bem (endógena) move **ao longo**; fatores exógenos **deslocam** a curva. À direita: excedentes (EC, EP) e o triângulo de peso morto gerado pelo teto de preços.
-> ![[Grafico - demanda oferta deslocamento e excedentes.svg]]
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q38 (gab. B · oficial, definitivo)
+> **Trecho usado:** "Macete do PDF (p. 66): preço e quantidade na mesma direção = mudou a demanda; em direções opostas = mudou a oferta. FCC/TCE-CE 2015: queda…"
+> **Como cobrou:** Deslocamento simultâneo de oferta e demanda — Afirmar que o preço certamente cai ou certamente sobe quando ambas as curvas se deslocam para a direita; a certa é "(B) O subsídio desloca a curva de demanda para a direita, enquanto a queda no preço das baterias desloca a curva de oferta para a direita, aumentando a quantidade de equilíbrio com efeito ambíguo sobre o preço."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q38]]
 
 > [!example]- Cobrado em prova — FGV (PDF 1, edição atual)
 > - **FGV 2026 · ALEGO · Analista Legislativo (gab. A):** bem normal e renda maior: a demanda se desloca para a direita, e preço e quantidade de equilíbrio sobem (p. 111).
@@ -225,16 +230,24 @@ Macete do PDF (p. 66): <mark>preço e quantidade na mesma direção = mudou a de
 > [!info]- Ponte
 > [[#Efeitos Renda e Substituição]] — inferior e Giffen pela decomposição em efeito renda e substituição. [[#Elasticidade Preço Cruzada]] — o sinal da cruzada mede substitutos e complementares. [[#Falhas de mercado e intervenção estatal]] — as FCC SEFAZ-SP Q87 e Q92 (controle de preço) apontam para lá. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q42]] — choques simultâneos em substitutos (café e chá). [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] — o peso morto do tributo é o mesmo triângulo.
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q38 (gab. B · oficial, definitivo)
-> **Trecho usado:** "Macete do PDF (p. 66): preço e quantidade na mesma direção = mudou a demanda; em direções opostas = mudou a oferta. FCC/TCE-CE 2015: queda…"
-> **Como cobrou:** Deslocamento simultâneo de oferta e demanda — Afirmar que o preço certamente cai ou certamente sobe quando ambas as curvas se deslocam para a direita; a certa é "(B) O subsídio desloca a curva de demanda para a direita, enquanto a queda no preço das baterias desloca a curva de oferta para a direita, aumentando a quantidade de equilíbrio com efeito ambíguo sobre o preço."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q38]]
+>**Em uma batéria de de questões o caio girão (AMIGO DO TEC) disse o seguinte:**    
+ VARIAVEIS ENDÒGENAS : SAO AS VARIAVEIS DO GRAFICO  = PREÇO E QUANTIDADE DO BEM   
+ VARIAVEIS EXOGENAS :  O RESTO 
+OBS: CUIDADO COM A LETRA B, ELA DIZ PREÇO DO BEM SUBSTITUTO , LOGO ELA ESTÀ DE REFERINDO A OUTRO BEM.
+
+> [!warning]- Pendência: números do teto de R$ 1.500 (p. 72–73)
+> O PDF abre o exemplo com teto de R$ 1.500 e diz que seriam ofertadas 5 unidades e demandadas 11, mas esses números só fecham com as tabelas da p. 67 para o teto de R$ 2.000 (que o próprio PDF usa logo depois). Registrei só o caso de R$ 2.000.
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 1 "Microeconomia: conceitos básicos" (Prof. Celso Natale). As páginas citadas são as do PDF.*
 
 ## - Elasticidades;
 
 ### Elasticidade Preço da Demanda
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1612?indice=1&materia=1605)
+
+**A ideia em uma frase:** a elasticidade-preço mede <mark style="background:#fff88f">o quanto a quantidade reage quando o preço muda</mark>, sempre em variação percentual.
+
+**1. A conta**
 
 Matematicamente, a elasticidade da demanda é definida como a razão entre **a variação percentual** na **quantidade** e a variação percentual no **preço**. Essa equação nos mostra o quanto uma variável é sensível com relação à outra variável.
 
@@ -242,13 +255,9 @@ Matematicamente, a elasticidade da demanda é definida como a razão entre **a 
 
 ![[Pasted image 20260905184558.png]]
 
-![[Pasted image 20260905184714.png]]
-
-![[Pasted image 20260905184757.png|671]]
-
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 2 "Elasticidades da oferta e da demanda" (Prof. Celso Natale). As páginas citadas são as do PDF.*
-
 **Definição (p. 4–7).** A elasticidade mede "quanto", em termos relativos: a sensibilidade de uma variável à outra. <mark>EPD = variação % da quantidade demandada ÷ variação % do preço.</mark> Exemplo do PDF: o preço sobe de R$ 6 para R$ 10 (+67%) e a quantidade cai de 10 para 9 milhões (−10%) → EPD = −10/67 = −0,1492. Fora o bem de Giffen, a EPD é sempre negativa, e por isso a convenção é omitir o sinal; se a questão trouxer −0,1492 e 0,1492, marque o negativo (p. 7).
+
+**2. A classificação e a posição na curva**
 
 **Os cinco graus (p. 8–13).**
 
@@ -260,6 +269,10 @@ Matematicamente, a elasticidade da demanda é definida como a razão entre **a 
 | entre 1 e ∞ | elástica | a quantidade varia proporcionalmente mais que o preço |
 | ∞ | infinitamente elástica | horizontal: se o preço sobe, a demanda vai a zero; se cai, vai ao infinito |
 
+**Elasticidade ao longo da curva (p. 16–17).** <mark>A elasticidade varia ao longo da curva de demanda</mark>: numa demanda linear, o trecho de cima é elástico, o ponto do meio tem elasticidade unitária e o trecho de baixo é inelástico. O correto é falar da elasticidade "no segmento X", não da curva inteira. A exceção é a curva de elasticidade unitária em todos os pontos.
+
+**3. O efeito na receita total**
+
 **Receita total (p. 14–16).** <mark>RT = p × q</mark>, que também é a despesa total do consumidor.
 
 | Demanda | Quem vence | Preço sobe → RT | Preço cai → RT |
@@ -270,9 +283,15 @@ Matematicamente, a elasticidade da demanda é definida como a razão entre **a 
 
 ⚠️ BACEN (Errado, p. 16): com EPD menor que 1, o aumento de preço <mark>aumenta</mark> a receita total, não a reduz.
 
-**Elasticidade ao longo da curva (p. 16–17).** <mark>A elasticidade varia ao longo da curva de demanda</mark>: numa demanda linear, o trecho de cima é elástico, o ponto do meio tem elasticidade unitária e o trecho de baixo é inelástico. O correto é falar da elasticidade "no segmento X", não da curva inteira. A exceção é a curva de elasticidade unitária em todos os pontos.
+> [!example] 📊 Figura: elasticidade variando ao longo da demanda linear e curva da Receita Total ($RT = P \times Q$)
+> Figura ilustrativa (sem lastro). A elasticidade nunca é constante numa reta linear: é elástica no topo, unitária no ponto médio (onde a RT é máxima) e inelástica na base.
+> ![[Grafico - elasticidade linear e receita total.svg]]
+
+**4. A fórmula do ponto médio (arco)**
 
 **Elasticidade-arco ou no ponto médio (p. 17–19).** O cálculo com o valor inicial como base dá resultados diferentes conforme o sentido da mudança: no mesmo trecho, de R$ 6 para R$ 10 a EPD é 0,15; de R$ 10 para R$ 6, é 0,28. O ponto médio resolve isso dividindo as variações pela <mark>média entre os valores inicial e final</mark>: EPD = [ΔQ ÷ (Q₀ + Q₁)] ÷ [ΔP ÷ (P₀ + P₁)] (o ÷ 2 se cancela). No exemplo: 1 ÷ 9,5 = 10,5% e 4 ÷ 8 = 50% → EPD = 0,21, igual nos dois sentidos e entre os dois valores. Só use essa fórmula se a questão pedir "ponto médio" ou "arco"; se não pedir, a base é o valor inicial.
+
+![[Pasted image 20260905184757.png|671]]
 
 FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 para 600. Quantidade média 500 → 200 ÷ 500 = 40%; preço médio 90 → 20 ÷ 90 = 22,2%; EPD = 1,80, elástica; a RT sobe de R$ 40.000 para R$ 48.000 (gab. C).
 
@@ -282,6 +301,8 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 > **Passo a passo (FCC/SEFAZ-CE, p. 18–19).** (1) Variação da quantidade sobre a média: 200 ÷ [(400 + 600) ÷ 2] = 40%. (2) Variação do preço sobre a média: 20 ÷ [(100 + 80) ÷ 2] = 22,2%. (3) EPD = 40 ÷ 22,2 = 1,80 > 1, elástica. (4) Confira a receita: 100 × 400 = 40.000; 80 × 600 = 48.000. Subiu, como a tabela prevê para preço em queda com demanda elástica.
 >
 > **O erro clássico.** Usar o valor inicial como base quando a questão pede ponto médio (dá 50% ÷ 20% = 2,5, que não é o gabarito), ou dizer que a demanda linear tem elasticidade única (ela muda ponto a ponto: elástica em cima, inelástica embaixo).
+
+**5. O que torna a demanda mais ou menos elástica**
 
 **Fatores que afetam a EPD (p. 19).**
 
@@ -295,9 +316,12 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 
 ⚠️ Pegadinha do peso no orçamento: mais peso na renda = <mark>mais</mark> elástica, não menos.
 
-> [!example] 📊 Figura: elasticidade variando ao longo da demanda linear e curva da Receita Total ($RT = P \times Q$)
-> Figura ilustrativa (sem lastro). A elasticidade nunca é constante numa reta linear: é elástica no topo, unitária no ponto médio (onde a RT é máxima) e inelástica na base.
-> ![[Grafico - elasticidade linear e receita total.svg]]
+![[Pasted image 20260905184714.png]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q37 (gab. B · oficial, definitivo)
+> **Trecho usado:** "Matematicamente, a elasticidade da demanda é definida como a razão entre a variação percentual na quantidade e a variação percentual no preço. Essa equação nos…"
+> **Como cobrou:** Elasticidade-preço da demanda, oferta e receita total — Errar o cálculo de $\Delta Q_s$ ou inverter o efeito do preço sobre a receita total na demanda inelástica; a certa é "(B) I e III, apenas."
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q37]]
 
 > [!example]- Cobrado em prova — FGV (PDF 2, edição atual)
 > - **FGV 2026 · ALEGO · Analista Legislativo (gab. C, F-F-V-V):** perfeitamente inelástica = 0 (não 1); perfeitamente elástica = ∞ (não 0); elástica entre 1 e ∞; inelástica entre 0 e 1 (p. 29–30).
@@ -321,16 +345,14 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 > [!info]- Ponte
 > [[ERRO MICRO E FINANÇAS PÚBLICAS#📎 Anotações antigas (por banca)]] — erros FGV 1 (demanda linear "unitária") e 3 (peso no orçamento "mais inelástica"), que este heading responde. [[FCC 2026 - SEFAZ-CE - Auditor Fiscal 1ª Classe (Gerais)#Q33]] — a mesma elasticidade-arco em prova. [[#- Estruturas de mercado;]] — o monopolista não opera no trecho inelástico da demanda (cap. 7).
 
-> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Manhã) · Q37 (gab. B · oficial, definitivo)
-> **Trecho usado:** "Matematicamente, a elasticidade da demanda é definida como a razão entre a variação percentual na quantidade e a variação percentual no preço. Essa equação nos…"
-> **Como cobrou:** Elasticidade-preço da demanda, oferta e receita total — Errar o cálculo de $\Delta Q_s$ ou inverter o efeito do preço sobre a receita total na demanda inelástica; a certa é "(B) I e III, apenas."
-> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q37]]
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 2 "Elasticidades da oferta e da demanda" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+
+(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1612?indice=1&materia=1605)
 
 ### Elasticidade Renda da Demanda
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1613?indice=1&materia=1605)
 
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 2 "Elasticidades da oferta e da demanda" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: MÉDIA (p. 23).*
+**A ideia em uma frase:** a elasticidade-renda mostra como a demanda reage quando a renda muda; <mark style="background:#fff88f">o sinal separa bem normal de bem inferior</mark>.
 
 **Definição (p. 23).** <mark>ERD = variação % da quantidade demandada ÷ variação % da renda.</mark> Bem normal: a renda sobe e a demanda sobe. Bem inferior: a renda sobe e a demanda cai.
 
@@ -358,11 +380,14 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 > [!info]- Ponte
 > [[#Efeitos Renda e Substituição]] — o sinal do efeito renda segue a mesma classificação (normal, inferior, Giffen). [[#Equilíbrio do Consumidor]] — a curva de Engel mostra a demanda contra a renda. [[#- Demanda e Oferta;]] — renda como fator que desloca a curva de demanda.
 
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 2 "Elasticidades da oferta e da demanda" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: MÉDIA (p. 23).*
+
+(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1613?indice=1&materia=1605)
+
 ### Elasticidade Preço Cruzada
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1614?indice=1&materia=1605)
 
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 2 "Elasticidades da oferta e da demanda" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: MÉDIA (p. 21).*
+**A ideia em uma frase:** a elasticidade cruzada mostra o que acontece com a demanda de um bem quando muda <mark style="background:#fff88f">o preço de outro bem</mark>; o sinal diz se são substitutos ou complementares.
 
 **Definição (p. 21–22).** <mark>EPCD = variação % da quantidade demandada do bem A ÷ variação % do preço do bem B.</mark> Exemplo do PDF: para a gasolina, o etanol é substituto e o carro é complementar.
 
@@ -381,11 +406,14 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 > [!info]- Ponte
 > [[ERRO MICRO E FINANÇAS PÚBLICAS#📎 Anotações antigas (por banca)]] — erro FGV 2: "complementares com cruzada nula" é falso. [[#- Demanda e Oferta;]] — os mesmos bens relacionados como fator que desloca a demanda.
 
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 2 "Elasticidades da oferta e da demanda" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: MÉDIA (p. 21).*
+
+(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1614?indice=1&materia=1605)
+
 ### Elasticidade Preço da Oferta
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1615?indice=1&materia=1605)
 
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 2 "Elasticidades da oferta e da demanda" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: BAIXA (p. 25).*
+**A ideia em uma frase:** a elasticidade da oferta é a mesma conta vista <mark style="background:#fff88f">do lado de quem produz</mark>: quanto a quantidade ofertada reage ao preço.
 
 **Definição (p. 25–26).** <mark>EPO = variação % da quantidade ofertada ÷ variação % do preço</mark>, o mesmo raciocínio da EPD do ponto de vista do produtor. Tem os mesmos cinco graus: perfeitamente inelástica (0), inelástica (entre 0 e 1), unitária (1), elástica (> 1) e infinitamente elástica (∞).
 
@@ -397,6 +425,10 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 > [!info]- Ponte
 > [[#Elasticidade Preço da Demanda]] — os fatores da demanda (substitutos, essencialidade, peso no orçamento) não valem para a oferta. [[P2 - Finanças Públicas#Incidência tributária e ônus excedente]] — as elasticidades de oferta e demanda decidem quem arca com o tributo (heading ainda a preencher).
 
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 2 "Elasticidades da oferta e da demanda" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: BAIXA (p. 25).*
+
+(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1615?indice=1&materia=1605)
+
 # - Bloco B:
 ## - Teoria do Consumidor;
 
@@ -406,9 +438,8 @@ FCC/SEFAZ-CE 2026 (p. 18–19): preço de R$ 100 para R$ 80, quantidade de 400 p
 > **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q39]]
 ### -Restrição Orçamentária
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1617?indice=1&materia=1605)
 
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 3 "Teoria do Consumidor" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+**A ideia em uma frase:** a reta orçamentária mostra até onde a renda alcança; <mark style="background:#fff88f">a relação entre os preços dá a inclinação</mark>, e a renda só empurra a reta para dentro ou para fora.
 
 **A frase da teoria (p. 4).** <mark>O consumidor escolhe a melhor cesta de bens que pode adquirir.</mark> "Pode adquirir" é a restrição orçamentária; "melhor" são as preferências; "escolhe" é o equilíbrio.
 
@@ -450,12 +481,17 @@ Exemplos do PDF: com p₁ de R$ 3 para R$ 5, o máximo do bem 1 cai de 100 para 
 
 > [!info]- Ponte
 > [[#Custos]] — a linha de isocusto da firma (inclinação −w/r) é o análogo da restrição orçamentária.
-    
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 3 "Teoria do Consumidor" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+
+(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1617?indice=1&materia=1605)
+
 ### Preferências e Curvas de Indiferença
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1618?indice=1&materia=1605)
 
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 3 "Teoria do Consumidor" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: ALTA (preferências, p. 19).*
+**A ideia em uma frase:** a curva de indiferença reúne cestas que <mark style="background:#fff88f">agradam igualmente</mark>; a inclinação dela (TMS) diz quanto de um bem a pessoa troca pelo outro sem perder satisfação.
+
+**1. As preferências e suas premissas**
 
 **Preferências (p. 19–21).** Entre as cestas A e B o consumidor prefere A, prefere B ou é indiferente. Símbolos: ≻ (A preferível a B, preferência forte), ≽ (A pelo menos tão boa quanto B, preferência fraca) e ∼ (indiferença).
 
@@ -469,11 +505,15 @@ Exemplos do PDF: com p₁ de R$ 3 para R$ 5, o máximo do bem 1 cai de 100 para 
 
 ⚠️ A **monotonicidade** ("mais é melhor") é outra premissa: UFF/2019 deu como correto que o princípio segundo o qual a maior quantidade de um bem é sempre preferível à menor chama-se monotonicidade (p. 22). A monotonicidade forte vale para bens, não para males (p. 27).
 
+**2. As curvas de indiferença**
+
 **Curvas de indiferença (p. 22–28).** Cestas sobre a mesma curva são indiferentes entre si. A taxa de substituição é Δq₂/Δq₁ (quantas unidades do bem 2 o consumidor aceita perder para ganhar mais do bem 1 e continuar na mesma curva). A <mark>TMS</mark> (taxa marginal de substituição) é essa taxa para variações muito pequenas de q₁: é a inclinação da reta tangente à curva.
 
 - **Convexas ("bem-comportadas").** Refletem a preferência por diversificar o consumo; vêm de uma <mark>TMS decrescente</mark> (da esquerda para a direita). A média entre duas cestas de uma curva convexa é preferida às duas.
 - **Monotonicidade forte** garante que as curvas sejam negativamente inclinadas, que as mais distantes da origem sejam preferíveis (I₃ ≻ I₂ ≻ I₁) e que representem preferências antes da saciedade.
 - <mark>Curvas de indiferença não se cruzam</mark>: o cruzamento levaria a C ≻ B e B ≻ C ao mesmo tempo. SLU-DF/Economista: "duas curvas de indiferença bem comportadas não se cruzam" — Certo (p. 29).
+
+**3. A utilidade**
 
 **Utilidade (p. 29–38).** Utilidade é um valor numérico atribuído às cestas (medida da satisfação); cestas preferidas recebem utilidade maior: A ≻ B ≻ C ∼ D ≻ E ⇔ U(A) > U(B) > U(C) = U(D) > U(E). O PDF adota a <mark>utilidade ordinal</mark> (só importa a ordem, não o quanto uma cesta é preferida); a cardinal procura medir o quanto, e enfrenta o problema de como mensurar a satisfação (p. 31).
 
@@ -486,21 +526,13 @@ Funções de utilidade típicas (p. 32–33):
 | Complementares em outra proporção | U = min(q₁, a·q₂) | "a" é a proporção em que os bens são consumidos juntos |
 | Cobb-Douglas | U = q₁ᵃ · q₂ᵇ | gera curvas bem-comportadas: convexas e decrescentes, TMS decrescente (p. 36) |
 
-> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q33 (gab. B · oficial)
-> **Trecho usado:** "Substitutos perfeitos | U = q₁ + q₂"
-> **Como cobrou:** conceito — Substitutos perfeitos; a certa é "(B) podem ser representados por uma função utilidade linear."
-> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q33]]
-
-> [!tip]- Lupa de prova: Substitutos perfeitos
-> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas.
-> **A armadilha:** **(A)** a TMS é constante, mas só vale −1 se a troca for 1 por 1; **(C)** e **(D)** descrevem complementares perfeitos; **(E)** TMS nula ou infinita também é de complementares.
-> **Como resolver:** volte ao trecho da nota: "Substitutos perfeitos | U = q₁ + q₂".
-
 Exemplo do PDF (p. 33): U = min(q₁, ½·q₂) com 6 saquinhos e 8 litros → min(6, 4) = 4 sucos.
 
 **Transformação monotônica (p. 34).** Preserva a ordenação. Exemplos: multiplicar por número positivo, somar um número qualquer, elevar a uma potência ímpar, ou combinar os três. Como preserva a ordem, preserva a utilidade ordinal: muda o valor da utilidade, não a ordem de preferência.
 
 **Utilidade marginal (p. 35–36).** UMg = ΔU/Δqᵢ. Mantendo U constante, <mark>TMS = UMg₁/UMg₂</mark>. Lei da utilidade marginal decrescente: cada unidade adicional traz utilidade menor que a anterior, até UMg = 0 (ponto de saciedade). A utilidade total aumenta cada vez menos, mas aumenta; quem diminui é a UMg.
+
+**4. A Cobb-Douglas e a fatia da renda**
 
 **Cobb-Douglas (p. 36–38).** U(q₁, q₂) = q₁ᵃ · q₂ᵇ. A TMS é UMg₁/UMg₂ = (a/b) · (q₂/q₁): depende só da relação entre os consumos, e não da relação entre os preços. Maximizando a utilidade, os expoentes dão a <mark>fatia da renda</mark>: a/(a+b) no bem 1 e b/(a+b) no bem 2.
 
@@ -517,6 +549,16 @@ Exemplo do PDF (p. 33): U = min(q₁, ½·q₂) com 6 saquinhos e 8 litros → m
 >
 > **O erro clássico.** Tomar o expoente como fatia sem dividir pela soma dos expoentes (quando a + b ≠ 1), ou achar que a TMS da Cobb-Douglas depende dos preços (ela depende do consumo: a/b · q₂/q₁).
 
+> [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q33 (gab. B · oficial)
+> **Trecho usado:** "Substitutos perfeitos | U = q₁ + q₂"
+> **Como cobrou:** conceito — Substitutos perfeitos; a certa é "(B) podem ser representados por uma função utilidade linear."
+> **Lastro:** PDF p. 9 · [[FGV 2023 - RFB - Auditor-Fiscal (Gerais)#Q33]]
+
+> [!tip]- Lupa de prova: Substitutos perfeitos
+> **O padrão:** a FGV cobrou por conceito (padrão de 1 prova FGV, não confirmado); o heading já tinha caído em 1 prova(s) de outras bancas.
+> **A armadilha:** **(A)** a TMS é constante, mas só vale −1 se a troca for 1 por 1; **(C)** e **(D)** descrevem complementares perfeitos; **(E)** TMS nula ou infinita também é de complementares.
+> **Como resolver:** volte ao trecho da nota: "Substitutos perfeitos | U = q₁ + q₂".
+
 > [!example]- Cobrado em prova — FGV (PDF 3, edição atual)
 > - **FGV 2024 · Pref. SJC · Analista (gab. E):** x ~ y e y fracamente preferível a z → pela transitividade, x é fracamente preferível a z (p. 111).
 > - **FGV 2024 · CM-SP · Consultor Legislativo (gab. B):** indiferença entre x e y ⇔ x fracamente preferível a y **e** y fracamente preferível a x (p. 115–116).
@@ -526,19 +568,22 @@ Exemplo do PDF (p. 33): U = min(q₁, ½·q₂) com 6 saquinhos e 8 litros → m
 > - **FGV 2018 · ALE-RO · Analista (gab. E):** com preferências estritamente convexas e monotônicas, a média aritmética de duas cestas indiferentes é estritamente preferida a elas: médias acima dos extremos (p. 125–126).
 > - **FGV 2011 · SEFAZ-RJ · Auditor Fiscal (gab. C, pede a incorreta):** curvas **côncavas** não indicam gosto pela variedade (isso é das convexas). Certas: não se cruzam; mais longe da origem = preferidas; inclinação negativa = trade-off; lineares = TMS constante (p. 127–128).
 
-> [!info]- Ponte
-> [[#Produção]] — a função min(K, L) é a mesma Leontief da firma, e a Cobb-Douglas também aparece na função de produção. [[#-Restrição Orçamentária]] — a TMS só iguala a razão de preços no equilíbrio.
-
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q86 (gab. A · preliminar)
 > **Trecho usado:** "Lupa: Cobb-Douglas e a fatia da renda"
 > **Como cobrou:** cálculo — a certa é "(A) x = 10 e y = 20"
 > **Lastro:** PDF p. 25 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q86]]
-    
+
+> [!info]- Ponte
+> [[#Produção]] — a função min(K, L) é a mesma Leontief da firma, e a Cobb-Douglas também aparece na função de produção. [[#-Restrição Orçamentária]] — a TMS só iguala a razão de preços no equilíbrio.
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 3 "Teoria do Consumidor" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: ALTA (preferências, p. 19).*
+
+(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1618?indice=1&materia=1605)
+
 ### Equilíbrio do Consumidor
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1619?indice=1&materia=1605)
 
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 3 "Teoria do Consumidor" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: MÉDIA (escolha do consumidor, p. 38).*
+**A ideia em uma frase:** o consumidor escolhe a cesta em que <mark style="background:#fff88f">a troca que ele aceita é igual à troca que o mercado oferece</mark>: TMS = razão de preços.
 
 **Escolha do consumidor (p. 38–41).** O consumidor escolhe a cesta cuja <mark>curva de indiferença tangencia a reta orçamentária</mark>: a curva mais alta possível, esgotando a renda. No exemplo do PDF (p. 39): A não esgota a renda; B esgota mas não está na curva mais alta; C esgota e está numa curva mais alta que A e B; D está numa curva ainda mais alta, mas fora da restrição. Fica C.
 
@@ -546,14 +591,14 @@ No ponto de tangência as inclinações são iguais: <mark>TMS = Δq₂/Δq₁ =
 
 <mark>UMg₁/p₁ = UMg₂/p₂</mark> e, rearranjando, <mark>UMg₁/UMg₂ = p₁/p₂ = TMS</mark> (p. 40–41).
 
+**Soluções de canto (p. 41–43).** Ocorrem quando o ótimo contém apenas um dos bens. Substitutos perfeitos: com renda de R$ 10, maçã a R$ 1 e pera a R$ 2, a TMS é constante e igual a 1 e a inclinação da reta é 1/2; como UMg₁/p₁ > UMg₂/p₂, o consumidor compra só maçã: E = (10, 0). Regra: se UMg₁/p₁ > UMg₂/p₂, q₂ = 0; se UMg₁/p₁ < UMg₂/p₂, q₁ = 0. Nas curvas côncavas (preferência por especializar-se), escolhe-se apenas o bem cuja "utilidade é mais barata".
+
 > [!tip]- Lupa: uma condição do ótimo, três formas
 > **A ideia em uma frase.** No ótimo, a troca que o consumidor aceita fazer (TMS) é igual à troca que o mercado oferece (razão de preços).
 >
 > **Passo a passo.** (1) Gráfico: curva de indiferença e reta com a mesma inclinação. (2) Preços: TMS = p₁/p₂. (3) Utilidades: como TMS = UMg₁/UMg₂, vem UMg₁/UMg₂ = p₁/p₂, o que equivale a UMg₁/p₁ = UMg₂/p₂ ("utilidade por real igual nos dois bens").
 >
 > **O erro clássico.** Aplicar essa igualdade aos casos de canto: nos substitutos perfeitos a TMS é constante e nunca iguala a razão de preços, e as regras acima valem para curvas decrescentes e convexas (p. 41).
-
-**Soluções de canto (p. 41–43).** Ocorrem quando o ótimo contém apenas um dos bens. Substitutos perfeitos: com renda de R$ 10, maçã a R$ 1 e pera a R$ 2, a TMS é constante e igual a 1 e a inclinação da reta é 1/2; como UMg₁/p₁ > UMg₂/p₂, o consumidor compra só maçã: E = (10, 0). Regra: se UMg₁/p₁ > UMg₂/p₂, q₂ = 0; se UMg₁/p₁ < UMg₂/p₂, q₁ = 0. Nas curvas côncavas (preferência por especializar-se), escolhe-se apenas o bem cuja "utilidade é mais barata".
 
 **Impostos (p. 43–44).** As curvas de indiferença independem dos preços; o imposto atua na restrição orçamentária. Imposto sobre a renda deixa o consumidor mais "pobre" (desloca a reta). Imposto sobre o consumo de um bem o encarece: m = (p₁ + t)·x₁ + p₂·x₂, e o efeito gráfico é o do aumento do preço (muda a inclinação). Para a mesma arrecadação do governo, o consumidor alcança uma curva de indiferença <mark>mais baixa</mark> com o imposto sobre a quantidade do que com o imposto sobre a renda.
 
@@ -570,21 +615,21 @@ No ponto de tangência as inclinações são iguais: <mark>TMS = Δq₂/Δq₁ =
 
 > [!info]- Ponte
 > [[#Custos]] — a minimização de custos da firma tem a mesma tangência (isoquanta com isocusto; PMgL/w = PMgK/r). [[#Efeitos econômicos da tributação sobre o consumo]] — heading deste assunto ainda a preencher.
-    
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 3 "Teoria do Consumidor" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: MÉDIA (escolha do consumidor, p. 38).*
+
+(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1619?indice=1&materia=1605)
+
 ### Efeitos Renda e Substituição
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
-(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1620?indice=1&materia=1605)
 
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 3 "Teoria do Consumidor" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: ALTA (efeitos renda e substituição, p. 48).*
+**A ideia em uma frase:** quando um preço muda, duas coisas acontecem: <mark style="background:#fff88f">a troca entre os bens fica diferente e o poder de compra também</mark>; são o efeito substituição e o efeito renda.
+
+**1. Os dois efeitos**
 
 **Efeito preço (p. 48–49).** A variação da quantidade demandada diante da variação do preço de um bem é o efeito preço, que se divide em <mark>efeito substituição</mark> (os preços relativos mudaram) e <mark>efeito renda</mark> (o poder aquisitivo mudou). Efeito total = efeito substituição + efeito renda.
 
 **Efeito substituição (p. 50).** Obtém-se <mark class="prova" style="background:rgba(0,170,170,0.28)">mantendo a nova relação de preços</mark> e deslocando a reta orçamentária até a curva de indiferença original (ponto Eₛ); é a distância horizontal entre E₀ e Eₛ. É <mark>sempre negativo</mark>: o bem que fica relativamente mais barato tem consumo maior, e o que fica mais caro, menor (preço e demanda andam em sentidos opostos).
-
-> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q88 (gab. C · preliminar)
-> **Trecho usado:** "Efeito substituição (p. 50). Obtém-se mantendo a nova relação de preços e deslocando a reta orçamentária até a curva de indiferença original (ponto Eₛ); é…"
-> **Como cobrou:** conceito — a certa é "(C) Redução do bem-estar geral do consumidor e diminuição do consumo do bem tributado, devido ao efeito substituição"
-> **Lastro:** PDF p. 26 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q88]]
 
 **Efeito renda (p. 50–51).** É a parte do efeito total não explicada pelo efeito substituição. <mark>Pode ser positivo ou negativo</mark>: positivo se o aumento do poder aquisitivo aumenta o consumo (bem normal), negativo se o diminui (bem inferior).
 
@@ -602,6 +647,8 @@ Bem inferior (p. 51): aquele cuja demanda se reduz quando a renda aumenta. No ex
 > **Passo a passo.** (1) Escreva o efeito substituição com sinal negativo. (2) Veja o sinal do efeito renda (bem normal: positivo; inferior ou Giffen: negativo). (3) Compare os tamanhos: se o efeito renda negativo é menor que o substituição, é inferior; se é maior, é Giffen.
 >
 > **O erro clássico.** Dizer que "todo bem inferior é de Giffen" (todo Giffen é inferior, mas não o contrário) ou que o efeito substituição pode ser positivo (nunca é), ou que num bem normal o efeito renda atenua o substituição (reforça).
+
+**2. Demanda marshalliana, hicksiana e a equação de Slutsky**
 
 **Demanda marshalliana × hicksiana (p. 55–61; "tópicos avançados", não recorrentes).**
 
@@ -639,18 +686,26 @@ Observação do PDF: os resultados são negativos quando a lei da demanda é obs
 > - **FGV 2022 · EPE · Analista (gab. B):** a matéria-prima X encarece e a firma passa para a Y, de mesma qualidade e mais barata: efeito **substituição** (o PDF observa que o caso é de teoria da firma) (p. 124–125).
 > - **FGV 2018 · ALE-RO · Analista (gab. D):** o bem de Giffen tem demanda positivamente inclinada (p. 125).
 
+> [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q88 (gab. C · preliminar)
+> **Trecho usado:** "Efeito substituição (p. 50). Obtém-se mantendo a nova relação de preços e deslocando a reta orçamentária até a curva de indiferença original (ponto Eₛ); é…"
+> **Como cobrou:** conceito — a certa é "(C) Redução do bem-estar geral do consumidor e diminuição do consumo do bem tributado, devido ao efeito substituição"
+> **Lastro:** PDF p. 26 · [[FCC 2026 - ISS Manaus - AFTM (Gerais)#Q88]]
+
 > [!info]- Ponte
 > [[#Elasticidade Renda da Demanda]] — a classificação de bem normal e inferior pelo sinal da elasticidade-renda é a mesma que define o sinal do efeito renda.
-    
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 3 "Teoria do Consumidor" (Prof. Celso Natale). As páginas citadas são as do PDF. Incidência em prova: ALTA (efeitos renda e substituição, p. 48).*
+
+(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1620?indice=1&materia=1605)
+
 ### Escolha Envolvendo Risco (Incerteza)
 - [ ] status [dom:: 2] [peso:: 2]
 (https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1621?indice=1&materia=1605)
     
 ### Economia Comportamental
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/12350?indice=1&materia=1605)
 
-*Fonte deste heading e dos dois seguintes: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 12 "Economia comportamental" (prof. Celso Natale). As páginas citadas são as do PDF. O capítulo é doutrina econômica: não há lei por trás.*
+**A ideia em uma frase:** as pessoas não decidem como a economia clássica supõe: usam atalhos mentais que levam a <mark style="background:#fff88f">desvios previsíveis</mark>.
 
 **O que é (p. 3–4).** A <mark>Economia Comportamental</mark> é uma área nova, que combina Economia e Psicologia, e busca compreender o <mark>comportamento real</mark> dos agentes econômicos. Para fins de prova, Economia Comportamental e <mark>Finanças Comportamentais</mark> podem ser tratadas como sinônimos (p. 3). A economia clássica simplifica com premissas de racionalidade; nos experimentos, essas premissas falham. Exemplo do PDF: as preferências deveriam ser <mark>transitivas</mark> (se A > M e M > U, então A > U), mas as pessoas, de fato, escolhem U.
 
@@ -689,6 +744,10 @@ Observação do PDF: os resultados são negativos quando a lei da demanda é obs
 > [!info]- Ponte
 > - [[P1 - Micro e Finanças Públicas#Preferências e Curvas de Indiferença]]: os axiomas de preferência (como a transitividade) que a Economia Comportamental contesta na prática.
 > - [[P1 - Administração Geral#- Processo decisório]]: a racionalidade limitada também aparece nas teorias do processo decisório (heading ainda vazio; a ficha de Administração Geral que o preenche roda no Mac).
+
+*Fonte deste heading e dos dois seguintes: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 12 "Economia comportamental" (prof. Celso Natale). As páginas citadas são as do PDF. O capítulo é doutrina econômica: não há lei por trás.*
+
+(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/12350?indice=1&materia=1605)
 
 ### Heurísticas: atalhos mentais e vieses
 - [ ] status [dom:: 0] [peso:: 2]
@@ -782,9 +841,10 @@ Observação do PDF: os resultados são negativos quando a lei da demanda é obs
 
 ### Produção
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1622?indice=1&materia=1605)
 
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 4 "Produção: os fatores de produção" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+**A ideia em uma frase:** no curto prazo um fator está fixo e <mark style="background:#fff88f">cada trabalhador extra acaba rendendo menos</mark>; no longo prazo tudo varia e a pergunta passa a ser de escala.
+
+**1. Os conceitos de base**
 
 **Teoria da Firma (p. 3).** Analisa as decisões das empresas (produto, preço, uso de fatores) e se divide em Teoria da Produção e Teoria dos Custos ([[#Custos]]).
 
@@ -793,6 +853,8 @@ Observação do PDF: os resultados são negativos quando a lei da demanda é obs
 **Tecnologia e função de produção (p. 5–7; incidência MÉDIA).** Tecnologia é o estado atual do conhecimento de como combinar insumos para obter produtos. A função de produção relaciona as quantidades dos insumos com a <mark>quantidade máxima</mark> de produto: q = f(K, L). Cada combinação leva a uma única quantidade; combinações diferentes podem levar à mesma quantidade.
 
 **Curto × longo prazo (p. 7–8).** <mark>Curto prazo</mark>: período em que pelo menos um fator não pode ter a quantidade alterada (insumo fixo). <mark>Longo prazo</mark>: tempo necessário para que todos os insumos possam ser alterados. Não se medem em dias, meses ou anos (uma barraca de feira pode estar no longo prazo em uma semana; uma montadora, com fábrica de 5 anos, está no curto prazo antes disso).
+
+**2. Curto prazo: produto total, médio e marginal**
 
 **Curto prazo: PT, PMe e PMg (p. 8–11; incidência MÉDIA).** Com capital fixo e trabalho variável: produto total (q); produto médio PMe = q/L; produto marginal PMg = Δq/ΔL. Exemplo do PDF (K = 10):
 
@@ -817,9 +879,6 @@ A **lei dos rendimentos marginais decrescentes** diz que, ao aumentar o fator va
 
 **Derivada e maximização (p. 13–16).** O PMg é a derivada da função de produção: "desce uma cópia do expoente" e subtrai 1. Exemplo do PDF: q = L³·K → PMg = 3L²·K (p. 14). Para achar o produto máximo, iguale o PMg a zero (descartando a solução em que o insumo é zero). SLU-DF/Economista (p. 15–16): "ao nível do produto máximo, a produtividade marginal é igual a 20" — Errado (é zero; o que vale 20 é a quantidade de insumo X que maximiza), e "a produtividade marginal é crescente para todo X" — Errado.
 
-> [!warning]- Pendência: função do SLU-DF
-> A função de produção da questão aparece truncada na extração do PDF (p. 15–16). Está citada só a conclusão do professor, sem reproduzir a função.
-
 > [!tip]- Lupa: PT, PMe e PMg no curto prazo
 > **A ideia em uma frase.** Com um fator fixo, cada trabalhador extra acrescenta menos que o anterior a partir de certo ponto, e isso comanda o formato das três curvas.
 >
@@ -827,12 +886,11 @@ A **lei dos rendimentos marginais decrescentes** diz que, ao aumentar o fator va
 >
 > **O erro clássico.** Dizer que o produto é máximo quando o PMg é máximo (é quando o PMg é zero) ou que o PMg cruza o PMe no mínimo (cruza no máximo do PMe).
 
-> [!info]- Ponte
-> [[#Custos]] — CMg = w/PMg: PMg decrescente é CMg crescente. [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]] — as remunerações dos fatores (salários, juros, lucros, aluguéis) da Renda.
+**3. Longo prazo: isoquantas**
 
 **Longo prazo: isoquantas (p. 17–19; incidência ALTA).** No longo prazo todos os insumos variam. <mark>Isoquanta</mark> é a curva com todas as combinações dos fatores que geram a mesma quantidade (mapa de isoquantas). Exemplo (p. 18): com 40 L e 5 K o produto é 1.150; na isoquanta de 550 unidades, (30 L, 1 K) e (10 L, 3 K) produzem o mesmo.
 
-**TMST (p. 19–20).** <mark>TMST = variação do insumo vertical / variação do insumo horizontal = ΔL/ΔK</mark>, com q constante: é a inclinação da isoquanta (a tangente, no sentido marginal). Exemplo do PDF: de A (L = 30, K = 2) a B (L = 20, K = 3), TMST = −10/1 = −10. Em todos os casos, TMST = −PMgK/PMgL = −ΔL/ΔK (fórmula da figura da p. 20). As isoquantas são normalmente decrescentes e convexas, e a TMST diminui da esquerda para a direita; quanto mais vertical a curva, maior a TMST (TMSTₐ > TMSTᵦ > TMSTc).
+**TMST (p. 19–20).** <mark>TMST = variação do insumo vertical / variação do insumo horizontal = ΔL/ΔK</mark>, com q constante: é a inclinação da isoquanta (a tangente, no sentido marginal). Exemplo do PDF: de A (L = 30, K = 2) a B (L = 20, K = 3), TMST = −10/1 = −10. Em todos os casos, TMST = ΔL/ΔK = −PMgK/PMgL (fórmula da figura da p. 20). As isoquantas são normalmente decrescentes e convexas, e a TMST diminui da esquerda para a direita; quanto mais vertical a curva, maior a TMST (TMSTₐ > TMSTᵦ > TMSTc).
 
 **Duas isoquantas especiais (p. 20–22).**
 
@@ -850,6 +908,8 @@ Função Leontief: a produção é o menor dos insumos. min(3, 5) = 3; min(3, 5.
 >
 > **O erro clássico.** Achar que aumentar só o insumo em excesso aumenta o produto (PMg zero nesse trecho) ou ler "min(K, 4L)" como "4 de trabalho para 1 de capital" (é o inverso: 4 de capital para 1 de trabalho).
 
+**4. Escala, grau da função e substituição**
+
 **Rendimentos de escala (p. 23–25; incidência ALTA).** Escala = aumentar todos os insumos ao mesmo tempo e na mesma proporção. Dobrando os insumos: <mark>crescentes</mark> (produção mais que dobra; especialização), <mark>constantes</mark> (dobra), <mark>decrescentes</mark> (menos que dobra; dificuldade de gestão). Os rendimentos podem variar com o nível de produção (crescentes em níveis baixos e decrescentes nos altos). Nas isoquantas: espaço igual entre elas = constantes; cada vez mais próximas = crescentes.
 
 **Grau da função (p. 24–25).** Na Cobb-Douglas, o grau é a <mark>soma dos expoentes</mark>: menor que 1 → rendimentos decrescentes de escala; igual a 1 → constantes; maior que 1 → crescentes. Função homogênea de grau H: multiplicar os fatores por k multiplica o produto por kᴴ (Q = K·L: fatores × 4 → produto × 16 = 4²; grau 2). q = min(K, L) é homogênea de grau 1. Exemplos do PDF (p. 25):
@@ -860,16 +920,16 @@ Função Leontief: a produção é o menor dos insumos. min(3, 5) = 3; min(3, 5.
 | q = K¹ᐟ² · L¹ᐟ² | 1,00 | 8,49 | 16,98 |
 | q = K² · L | 3,00 | 648 | 5.184 |
 
-**Teorema de Euler (p. 25–26; incidência BAIXA).** Se Q é homogênea de grau H: <mark>K·PMgK + L·PMgL = H·Q</mark>. Com H = 1, K·PMgK + L·PMgL = Q (ex.: Q = Kᵃ·L¹⁻ᵃ).
-
-**Elasticidade de substituição σ (p. 26–27).** σ = (variação % em K/L) / (variação % na TMST), ao longo de uma isoquanta; varia de zero a infinito e é constante ao longo da isoquanta. <mark>σ = 0</mark>: sem substituição (Leontief). <mark>σ = ∞</mark>: substituição total (substitutos perfeitos, função linear). <mark>Cobb-Douglas: σ = 1</mark>.
-
 > [!tip]- Lupa: grau da função e rendimento de escala
 > **A ideia em uma frase.** O grau responde "se eu dobrar tudo, o produto dobra, mais que dobra ou menos que dobra?".
 >
 > **Passo a passo (exemplo do PDF, p. 25).** Em q = K¹ᐟ²·L¹ᐟ³ some os expoentes: 1/2 + 1/3 = 0,83. Menor que 1, logo rendimentos decrescentes: dobrando K e L (9 → 18 e 8 → 16), o produto vai de 6 para 10,69, menos que o dobro (12).
 >
 > **O erro clássico.** Confundir <mark>rendimentos de escala</mark> (todos os fatores, grau da função) com <mark>rendimentos marginais decrescentes</mark> (um fator variável, o outro fixo). São conceitos diferentes: o primeiro mede o que acontece quando todos os fatores crescem na mesma proporção; o segundo, quando só um fator varia.
+
+**Teorema de Euler (p. 25–26; incidência BAIXA).** Se Q é homogênea de grau H: <mark>K·PMgK + L·PMgL = H·Q</mark>. Com H = 1, K·PMgK + L·PMgL = Q (ex.: Q = Kᵃ·L¹⁻ᵃ).
+
+**Elasticidade de substituição σ (p. 26–27).** σ = (variação % em K/L) / (variação % na TMST), ao longo de uma isoquanta; varia de zero a infinito e é constante ao longo da isoquanta. <mark>σ = 0</mark>: sem substituição (Leontief). <mark>σ = ∞</mark>: substituição total (substitutos perfeitos, função linear). <mark>Cobb-Douglas: σ = 1</mark>.
 
 > [!example]- Cobrado em prova — FGV (PDF 4, edição atual)
 > - **FGV 2026 · ALEGO · Analista Legislativo (gab. B):** Cobb-Douglas q = (LK)^0,5 e salário dobrando com r constante: na minimização de custo K*/L* = w/r, que **dobra**; a firma usa relativamente mais capital (p. 54).
@@ -890,13 +950,24 @@ Função Leontief: a produção é o menor dos insumos. min(3, 5) = 3; min(3, 5.
 > - **FGV 2015 · DPE-RO · Analista (gab. D):** f = a + xy, com a constante positiva: retornos de escala **indefinidos** (dependem dos valores) (p. 67).
 
 > [!info]- Ponte
+> [[#Custos]] — CMg = w/PMg: PMg decrescente é CMg crescente. [[P1 - Macro Economia#Conceitos e Identidades Macroeconômicos]] — as remunerações dos fatores (salários, juros, lucros, aluguéis) da Renda.
+
+> [!info]- Ponte
 > [[#Preferências e Curvas de Indiferença]] — a isoquanta é o análogo da curva de indiferença; Leontief e Cobb-Douglas aparecem nas duas teorias. [[#Custos]] — economias de escala nos custos, na mesma lógica.
-    
+
+> [!warning]- Pendência: função do SLU-DF
+> A função de produção da questão aparece truncada na extração do PDF (p. 15–16). Está citada só a conclusão do professor, sem reproduzir a função.
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 4 "Produção: os fatores de produção" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+
+(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1622?indice=1&materia=1605)
+
 ### Custos
 - [ ] status [dom:: 2] [peso:: 2]
-(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1623?indice=1&materia=1605)
 
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 5 "Custos de produção" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+**A ideia em uma frase:** o custo marginal comanda as curvas: <mark style="background:#fff88f">abaixo da média, ele a puxa para baixo; acima, para cima</mark>.
+
+**1. O que entra no custo**
 
 **Custo econômico × contábil (p. 4–7, 12).** O contador olha entradas e saídas de recursos; o economista olha a alocação dos recursos. Prédio próprio: para o contador não há custo; <mark style="background:rgba(255,0,0,0.25)">para o economista há o aluguel que se deixa de receber</mark>. <mark>Custo de oportunidade</mark> é o valor do benefício da melhor alternativa não escolhida: é custo econômico e <mark>implícito</mark> (não envolve desembolso). CEBRASPE/TCE-MG: o custo implícito, que não envolve desembolso, é o custo de oportunidade (gabarito e). <mark>Custo irrecuperável (afundado)</mark> é o recurso empregado em ativo que, uma vez realizado, não pode ser recuperado em grau significante; <mark>é ignorado</mark> nas decisões posteriores (no exemplo do Camaro, os R$ 50.000 do conserto não agregaram valor ao carro, e a venda por R$ 250.000 deve ser aceita). Depois de incorrido o custo irrecuperável, não há custo de oportunidade, porque o ativo não tem uso alternativo.
 
@@ -906,6 +977,8 @@ Função Leontief: a produção é o menor dos insumos. min(3, 5) = 3; min(3, 5.
 | Custos irrecuperáveis | ignorados |
 
 **Lucro econômico** = receita total − custos totais (implícitos + explícitos). ESAF/ANEEL (p. 6–7): aluguel de R$ 6.000 pago adiantado + pintura de R$ 500 em imóvel de terceiro + R$ 1.000 dos móveis não recuperados na venda (comprados por R$ 2.000, vendidos por R$ 1.000) = R$ 7.500 de custos afundados (gabarito a).
+
+**2. As funções de custo**
 
 **Funções de custo (p. 7–10).** Custo = remuneração dos fatores: <mark>C = wL + rK</mark> (w = salário, r = juros/aluguel do capital); com preços de fatores constantes, C = f(q). <mark>CT = CF + CV</mark>. Fixo: não varia com a quantidade produzida; variável: varia. Prazo: no curto prazo parte dos custos é fixa; <mark>no longo prazo todos os custos são variáveis</mark>; no curto prazo, capital é fixo e trabalho variável, se a questão não disser outra coisa. Em C = q² + 12q + 1.200, com q = 10: CT = 1.420, CF = 1.200 e CV = 220.
 
@@ -919,6 +992,8 @@ Função Leontief: a produção é o menor dos insumos. min(3, 5) = 3; min(3, 5.
 | Custo marginal, CMg | ΔCT/Δq = ΔCV/Δq (o custo fixo não varia) |
 
 O CMg é a <mark>primeira derivada</mark> da função de custo: de qⁿ vem n·qⁿ⁻¹ (C = q³ → CMg = 3q²). ⚠️ CVMe e CMg não são a mesma coisa. CEBRASPE/IRBr (p. 13–14): CF = 100 e CV = 2Q²; com Q = 10, CT = 100 + 200 = 300 e CMT = 300/10 = R$ 30 (gabarito c).
+
+**3. Curto prazo**
 
 **Custos no curto prazo (p. 14–18).** Com capital fixo, aumentar a produção exige mais trabalho: <mark>CMg = w·ΔL/Δq = w/PMg</mark>. Ex.: w = R$ 15 e PMgL = 2 → CMg = R$ 7,50; PMgL = 1,5 → CMg = R$ 10. Como o PMg é decrescente (rendimentos marginais decrescentes) e o salário é constante, o <mark>CMg é crescente</mark>. Tabela do PDF (p. 16):
 
@@ -936,9 +1011,6 @@ O CMg é a <mark>primeira derivada</mark> da função de custo: de qⁿ vem n·q
 | 9 | 100 | 485 | 585 | 75 | 11,1 | 53,9 | 65,0 |
 | 10 | 100 | 600 | 700 | 115 | 10,0 | 60,0 | 70,0 |
 
-> [!warning]- Pendência: colunas da tabela da p. 16
-> As colunas da tabela vieram embaralhadas na extração do PDF. Reordenei pelos valores (CMg = ΔCT; CVMe = CV/q; CFMe = CF/q; CMe = CT/q), que fecham em todas as linhas.
-
 Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg cruza o CMe e o CVMe em seus pontos mínimos</mark> (valor adicionado acima de uma média a faz subir). Todos os custos médios têm formato de "U", <mark><mark style="background:rgba(255,0,0,0.25)">exceto o custo fixo médio</mark></mark>. O PMg do insumo variável e o CMg são negativamente relacionados (p. 40).
 
 > [!tip]- Lupa: por que o CMg corta as médias nos mínimos
@@ -947,6 +1019,8 @@ Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg c
 > **Passo a passo (tabela do PDF).** CMe cai de q = 1 a q = 8 porque o CMg (até 60) fica abaixo do CMe (63,8 em q = 8); em q = 9 o CMg (75) passa o CMe (65) e o CMe sobe: o mínimo está em q = 8. O CVMe tem mínimo de 50 em q = 6 e 7, onde o CMg (50 em q = 7) o alcança.
 >
 > **O erro clássico.** Confundir CVMe com CMg e achar que o CFMe também tem formato de "U" (ele só diminui).
+
+**4. Longo prazo**
 
 **Custos no longo prazo (p. 18–27).** Todos os fatores variam, e a firma escolhe as quantidades que dão determinado produto ao menor custo. <mark>Isocusto</mark>: linha das combinações de mesmo custo, C = wL + rK, isolando K: K = C/r − (w/r)·L. A inclinação é sempre a <mark>relação entre os preços dos fatores</mark>, −w/r, qualquer que seja o custo; as isocustos são paralelas. Ex.: C = 600, w = 30, r = 20 → K = 30 − 1,5·L (troca-se 3 de capital por 2 de trabalho sem mudar o custo).
 
@@ -957,6 +1031,8 @@ Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg c
 **Caminho de expansão (p. 27–29).** Ao crescer, a empresa passa por isoquantas e isocustos mais altos, sempre nos pontos de tangência; a linha diagonal é o caminho de expansão de longo prazo e evidencia o custo total de longo prazo. No curto prazo, com capital fixo, só o trabalho aumenta, e a empresa não consegue ser eficiente (custo maior).
 
 **Curto × longo prazo (p. 27–34).** O longo prazo é composto de vários curtos prazos. A curva de custo total de longo prazo toca (tangencia) as de curto prazo e é inferior a elas nos demais pontos. O <mark>CTMe de longo prazo é a envoltória inferior</mark> dos CTMe de curto prazo. No ponto de tangência q*, <mark>CMg de curto prazo = CMg de longo prazo</mark>; abaixo de q*, o CMg de curto prazo é menor que o de longo prazo.
+
+**5. Economias de escala e de escopo**
 
 **Economias de escala (p. 31–35).** Economias: a produção aumenta proporcionalmente mais que os custos (<mark style="background:rgba(255,0,0,0.25)">dobra-se a produção e os custos não chegam a dobrar</mark>). Deseconomias: o contrário. Elasticidade do custo: <mark>EC = (ΔC/C)/(Δq/q) = CMg/CMe</mark>. <mark>IES = 1 − EC = 1 − CMg/CMe</mark>.
 
@@ -982,6 +1058,8 @@ Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg c
 
 ⚠️ A banca pode trocar côncava por convexa: côncava = economias de escopo.
 
+**6. As funções por grau**
+
 **Funções de custo por grau (p. 37–40).** Grau = maior expoente. <mark>Linear</mark>: C = CF + βq → CMg = β (constante). <mark>Quadrática</mark>: C = CF + βq + γq² → CMg = β + 2γq (linear; crescente se γ > 0). <mark>Cúbica</mark>: C = α + βq + γq² + δq³ → CF = α; CV = βq + γq² + δq³; CVMe = β + γq + δq²; CMg = β + 2γq + 3δq². As funções de CVMe e CMg é que dão as curvas em "U".
 
 > [!tip]- Lupa: tirar todos os custos de uma função cúbica
@@ -1005,6 +1083,13 @@ Relações (p. 17): a curva de CT é a soma das curvas de CF e CV. O <mark>CMg c
 
 > [!info]- Ponte
 > [[#Produção]] — CMg = w/PMg liga o custo ao produto marginal; as economias de escala dos custos espelham os rendimentos de escala da função de produção. [[#Equilíbrio do Consumidor]] — mesma lógica de tangência (aqui, isoquanta com isocusto). [[#- Conceitos básicos: Economia, escassez, escolha e custo de oportunidade;]] — custo de oportunidade.
+
+> [!warning]- Pendência: colunas da tabela da p. 16
+> As colunas da tabela vieram embaralhadas na extração do PDF. Reordenei pelos valores (CMg = ΔCT; CVMe = CV/q; CFMe = CF/q; CMe = CT/q), que fecham em todas as linhas.
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 5 "Custos de produção" (Prof. Celso Natale). As páginas citadas são as do PDF.*
+
+(https://www.tecconcursos.com.br/aulas/materias/33/assuntos/1623?indice=1&materia=1605)
 
 # - Bloco C:
 ## - Estruturas de mercado; 
@@ -1325,12 +1410,7 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 ## - Eficiência econômica;
 - [ ] status [dom:: 2] [peso:: 2] [prova:: 1]
 
-> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q76 (gab. D · oficial)
-> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
-> **Como cobrou:** troca de termo — Segundo Teorema do Bem-Estar; a certa é "(D) a eficiência de Pareto pode ser alcançada com qualquer redistribuição da riqueza inicial."
-> **Lastro:** PDF p. 19 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q76]]
-
-*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 10 "Eficiência econômica" (Prof. Celso Natale). As páginas citadas são as do PDF. Falhas de mercado e funções do Estado, do mesmo capítulo, estão em [[P2 - Finanças Públicas#Funções do Estado e falhas de mercado]] e [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]].*
+**A ideia em uma frase:** uma situação é eficiente quando <mark style="background:#fff88f">já não dá para melhorar alguém sem piorar outro</mark>; isso não diz nada sobre ser justa.
 
 **Eficiência de Pareto (p. 4–6).** A eficiência que as bancas cobram é a de Pareto ("ótimo de Pareto"). Segundo Varian: <mark>uma situação é eficiente no sentido de Pareto se não existe forma de melhorar a situação de uma pessoa sem piorar a de outra</mark>. Se dá para melhorar alguém sem piorar ninguém, a situação é ineficiente. Exemplo do PDF: você prefere a trufa e ganhou o cachorro-quente; seu amigo, o contrário. Trocar melhora os dois, logo a situação antes da troca era ineficiente. O mercado competitivo leva a um resultado Pareto-eficiente, por gerar os maiores excedentes globais (p. 5). ⚠️ <mark>Eficiente não quer dizer justo</mark>: numa economia de dois indivíduos em que um tem tudo e o outro nada, a situação é eficiente, porque só dá para melhorar o segundo piorando o primeiro (p. 5–6).
 
@@ -1357,6 +1437,11 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 >
 > **O erro clássico.** Confundir eficiência de Pareto com bem-estar máximo ou com justiça social, ou dizer que o 1º teorema vale mesmo com externalidades (ele as exclui).
 
+> [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q76 (gab. D · oficial)
+> **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
+> **Como cobrou:** troca de termo — Segundo Teorema do Bem-Estar; a certa é "(D) a eficiência de Pareto pode ser alcançada com qualquer redistribuição da riqueza inicial."
+> **Lastro:** PDF p. 19 · [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Gerais)#Q76]]
+
 > [!example]- Cobrado em prova — FGV (PDF 9, edição atual)
 > - **FGV 2022 · Senado Federal · Consultor Legislativo (gab. A):** ótimo de Pareto = ninguém mais pode ser beneficiado sem prejudicar alguém (p. 128).
 > - **FGV 2018 · Pref. Niterói · Analista de Políticas Públicas (gab. D):** no equilíbrio ótimo de Pareto, qualquer alteração piora pelo menos uma pessoa (p. 142).
@@ -1364,6 +1449,8 @@ Confessar é <mark>estratégia dominante</mark> para os dois, e o resultado é u
 
 > [!info]- Ponte
 > [[#Teoria dos jogos]] — o dilema dos prisioneiros é o caso de equilíbrio de Nash que não é Pareto-eficiente. [[#- Demanda e Oferta;]] — os excedentes que o mercado competitivo maximiza. [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)#Q48]] — eficiência de Pareto e princípios tributários. [[P2 - Finanças Públicas#Teoria da tributação: eficiência, equidade, progressividade]] — a separação entre eficiência e equidade do 2º teorema (heading ainda a preencher).
+
+*Fonte: Estratégia Concursos, Economia e Finanças Públicas para Receita Federal, cap. 10 "Eficiência econômica" (Prof. Celso Natale). As páginas citadas são as do PDF. Falhas de mercado e funções do Estado, do mesmo capítulo, estão em [[P2 - Finanças Públicas#Funções do Estado e falhas de mercado]] e [[P2 - Finanças Públicas#Bens públicos, externalidades e monopólio natural]].*
 
 ### Eficiência nas trocas: caixa de Edgeworth, curva de contrato e teoremas do bem-estar
 - [ ] status [dom:: 0] [peso:: 2]
