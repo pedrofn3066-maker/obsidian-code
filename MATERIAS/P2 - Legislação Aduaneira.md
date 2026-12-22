@@ -530,7 +530,7 @@ cssclasses:
 ### Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- A autoridade que presidir procedimento fiscal **lavra os termos** que documentam o início, e a legislação fixa **prazo máximo** para a conclusão (art. 23); sempre que possível, no livro fiscal exibido; em separado, entrega-se cópia autenticada (§§ 1º e 2º) (p. 66).
+- A autoridade que presidir procedimento fiscal **lavra os termos** que documentam o início, e a legislação fixa **prazo máximo** para a conclusão (RA, art. 23); sempre que possível, no livro fiscal exibido; em separado, entrega-se cópia autenticada (§§ 1º e 2º) (p. 66). ⚠️ **Mudou com a LC 236/2026** (CTN, art. 196, § 2º): a fiscalização é **precedida de um documento** que traz a autoridade e o fiscalizado, o objeto e o período, a forma de confirmar a autenticidade e o <mark>prazo de duração</mark>. O RA não foi atualizado.
 - O termo de início marca a data a partir da qual fica, em regra, **excluída a denúncia espontânea** do CTN, art. 138 (Hugo de Brito Machado, citado no PDF, p. 66).
 - ⚠️ <mark style="background:rgba(255,0,0,0.25)">Não é espontânea a denúncia apresentada no curso do despacho aduaneiro, até o desembaraço</mark> (art. 683, § 1º, I): registrada a DUIMP, o importador perde a espontaneidade até o desembaraço (p. 66). Item inédito: denúncia depois do registro da declaração e antes do desembaraço "é eficaz" = **errado** (p. 72).
 
@@ -560,9 +560,9 @@ cssclasses:
 ### Controle aduaneiro de veículos (RA, arts. 26 a 36 e 64)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- Entrada e saída de veículos do ou para o exterior <mark>só por porto, aeroporto ou ponto de fronteira alfandegado</mark> (art. 26). **Exceção:** o <mark style="background:rgba(255,0,0,0.25)">titular da unidade aduaneira jurisdicionante</mark> pode autorizar local não alfandegado **em casos justificados** (§ 2º), como o pouso de emergência (p. 73). ⚠️ "Não poderá ocorrer em local não alfandegado" = **errado** (ATRFB 2012, p. 77).
+- Entrada e saída de veículos do ou para o exterior <mark>só por porto, aeroporto ou ponto de fronteira alfandegado</mark> (art. 26). **Exceção:** o <mark style="background:rgba(255,0,0,0.25)">titular da unidade aduaneira jurisdicionante</mark> pode autorizar local não alfandegado **em casos justificados** (§ 2º). O **pouso de emergência** fora de aeroporto alfandegado não depende dessa autorização: o responsável **comunica a ocorrência** à autoridade aduaneira do local, que passa a controlar a aeronave (art. 58). ⚠️ "Não poderá ocorrer em local não alfandegado" = **errado** (ATRFB 2012, p. 77).
 - O controle vai do **ingresso à efetiva saída** e se estende às mercadorias e bens a bordo, inclusive bagagem (§ 1º); a autoridade pode determinar o **acompanhamento fiscal** do veículo (art. 30) (p. 73).
-- **Informações:** o transportador informa as cargas e a chegada ou saída (art. 31); o **agente de carga** (quem, em nome do importador ou exportador, contrata o transporte, consolida ou desconsolida cargas e presta serviços conexos) e o **operador portuário** também informam (§ 2º). Prestadas as informações e chegado o veículo, emite-se o **termo de entrada**, que formaliza o ingresso (art. 32); carga, descarga e transbordo **só depois** das informações (parágrafo único). Empresas de transporte internacional informam tripulantes e passageiros (art. 33) (p. 73).
+- **Informações:** o transportador informa as cargas e a chegada ou saída (art. 31); o **agente de carga** (quem, em nome do importador ou exportador, contrata o transporte, consolida ou desconsolida cargas e presta serviços conexos) e o **operador portuário** também informam (§ 2º). Prestadas as informações e chegado o veículo, emite-se o **termo de entrada**, que formaliza o ingresso (art. 32); carga, descarga e transbordo **em embarcações** procedentes do exterior **só depois** das informações (parágrafo único). Empresas de transporte internacional informam tripulantes e passageiros (art. 33) (p. 73).
 - **Buscas** em qualquer veículo, <mark>inclusive antes das informações</mark> do art. 31, precedidas de **comunicação verbal ou escrita** ao responsável (art. 34). Indício de falsa declaração de conteúdo → descarga do volume ou da unidade de carga, lavrando-se termo (art. 36) (p. 73).
 - **Proibições ao condutor** (art. 27): estacionar ou carregar e descarregar (inclusive transbordo) fora de local habilitado; trafegar em situação ilegal quanto ao transporte internacional; desviar da rota fixada sem motivo justificado. Também é proibido encostar veículo em outro, sendo um deles do ou para o exterior, de modo a permitir transbordo sem controle (art. 28). **Exceções:** veículos de guerra (salvo transporte comercial), de repartições públicas em serviço, autorizados em operações portuárias ou aeroportuárias, e os que prestam ou recebem socorro (p. 73-74).
 - O **veículo é garantia dos débitos fiscais**, inclusive multas aplicadas ao transportador ou ao condutor (art. 64) (p. 74).
@@ -630,15 +630,15 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Conhecimento de carga:** materializa o contrato de frete, um por contrato, emitido pelo transportador em nome do importador; traz descrição, propriedade, valor, origem e destino da mercadoria e as condições do transporte. O original é <mark>prova de posse ou de propriedade</mark> da mercadoria (art. 554) (p. 74; item inédito, p. 78).
-- **Manifesto de carga:** consolida os conhecimentos de um trajeto. <mark>Para cada ponto de descarga, tantos manifestos quantos forem os locais no exterior em que o veículo recebeu carga</mark> (art. 43). O manifesto lista **volumes**, não a especificação das mercadorias, que está no conhecimento (p. 74-75).
+- **Manifesto de carga:** consolida os conhecimentos de um trajeto. <mark>Para cada ponto de descarga, tantos manifestos quantos forem os locais no exterior em que o veículo recebeu carga</mark> (art. 43). O manifesto traz a quantidade, a espécie, as marcas e o peso dos **volumes** e também a **natureza das mercadorias** (art. 44, IV e V).
 - Na chegada, o responsável apresenta o manifesto, **cópia dos conhecimentos** e a lista de sobressalentes e provisões de bordo (art. 42). ⚠️ Não apresentar manifesto ou declaração equivalente = <mark style="background:rgba(255,0,0,0.25)">declaração negativa de carga</mark> (art. 43, parágrafo único) (p. 75). Conteúdo do manifesto: art. 44.
 - **Correções** (p. 77):
   - carga embarcada após o encerramento → **manifesto complementar** (art. 45);
-  - ⚠️ divergência entre manifesto e conhecimento → <mark>prevalece o conhecimento</mark>, <mark style="background:rgba(255,0,0,0.25)">com correção de ofício do manifesto</mark> (art. 47);
+  - ⚠️ divergência entre manifesto e conhecimento → <mark>prevalece o conhecimento</mark>, <mark style="background:rgba(255,0,0,0.25)">e o manifesto **pode** ser corrigido de ofício</mark> (art. 47);
   - volume omitido no manifesto, mas com conhecimento regular → suprido com a apresentação da mercadoria e **declaração escrita** do responsável pelo veículo, <mark style="background:rgba(255,0,0,0.25)">antes de a autoridade conhecer a irregularidade</mark> (art. 48);
   - conhecimento → **carta de correção** do emitente à autoridade do local de descarga, com o conhecimento, **antes do início do despacho** (art. 46).
 - **Descarga:** registrada pelo transportador e pelo depositário (art. 63); volume quebrado, com diferença de peso, violado ou avariado → conserto e pesagem, com anotação do depositário no registro de descarga (§ 1º); a autoridade pode impor cautelas e isolamento, inclusive em extravio ou avaria (§ 2º) (p. 75-76).
-- **Conferência final de manifesto** (art. 658): confronto do manifesto com os registros de descarga ou armazenamento para constatar **extravio ou acréscimo**; constatado, exigem-se do transportador os tributos e multas. ⚠️ Ressalvas no manifesto para excluir a responsabilidade do transportador <mark style="background:rgba(255,0,0,0.25)">não valem para efeitos fiscais</mark> (art. 49) (p. 76; ESAF, p. 78).
+- **Conferência final de manifesto** (art. 658): confronto do manifesto com os registros de descarga ou armazenamento para constatar **extravio ou acréscimo**; no extravio, os tributos e multas são exigidos do **responsável**: o **transportador**, se constatado até a conclusão da descarga; o **depositário**, se constatado depois, em mercadoria sob sua custódia (art. 660, § 1º). ⚠️ Ressalvas no manifesto para excluir a responsabilidade do transportador <mark style="background:rgba(255,0,0,0.25)">não valem para efeitos fiscais</mark> (art. 49) (p. 76; ESAF, p. 78).
 - Controle de cargas: **MANTRA** (aéreas) e **Siscomex Carga** (portos) (p. 77).
 
 > [!quote]- Texto literal: RA, arts. 41 a 49, 63, 554 e 658
@@ -703,7 +703,7 @@ cssclasses:
 > Art. 658. A conferência final do manifesto de carga destina-se a constatar extravio ou acréscimo de volume ou de mercadoria entrada no território aduaneiro, mediante confronto do manifesto com os registros, informatizados ou não, de descarga ou armazenamento (Decreto-Lei nº 37, de 1966, art. 39, § 1º). (Redação dada pelo Decreto nº 8.010, de 2013)
 
 > [!tip]- Lupa: conferência final de manifesto
-> **A ideia em uma frase:** a RFB confere se o que o transportador **disse** que trazia (manifesto) é o que **chegou** (registro de descarga); a diferença vira tributo e multa contra ele.
+> **A ideia em uma frase:** a RFB confere se o que o transportador **disse** que trazia (manifesto) é o que **chegou** (registro de descarga); o extravio vira tributo e multa contra o transportador, se constatado até o fim da descarga, ou contra o depositário, se depois, sob sua custódia (art. 660, § 1º).
 > **Passo a passo:** (1) o navio traz carga dos EUA, do Canadá e do México e descarrega em Santos e em Paranaguá: **6 manifestos**, um por origem e ponto de descarga (exemplo do PDF, p. 74-75). (2) Na descarga, transportador e depositário registram os volumes; avaria ou violação → pesagem e anotação (art. 63). (3) Na conferência final, manifesto × registros (art. 658): faltou volume = **extravio**; sobrou = **acréscimo**. (4) Antes disso, o transportador ainda pode suprir volume omitido que tenha conhecimento regular, se a autoridade ainda não sabia (art. 48).
 > **O erro clássico:** dizer que vale a ressalva do transportador no manifesto (art. 49 diz o contrário) ou que, na divergência, prevalece o manifesto (prevalece o **conhecimento**, art. 47). Outra troca: confundir a correção do **manifesto** (de ofício) com a do **conhecimento** (carta de correção do emitente, antes do despacho).
 
@@ -745,13 +745,13 @@ cssclasses:
   - Conhecimento de carga **consignado ao importador**; **fatura** identifica o **adquirente**.
   - O importador emite nota de **entrada**, registra que a mercadoria é de terceiro e, na saída para o adquirente (destinatário obrigatório), nota de **saída** (que não é venda) e nota de **serviço** (p. 37-38).
 - **Por encomenda:** a importadora compra no exterior <mark>com recursos próprios</mark> para **revender** a encomendante predeterminado, por contrato prévio. É **revendedora**, e tanto ela quanto o encomendante precisam de capacidade econômica. O pagamento ao fornecedor é feito **só pelo importador**; adiantamentos do encomendante contam como recursos próprios (p. 38).
-- **Sujeição passiva do II:** contribuinte = **importador** (RA, art. 104, I); responsáveis solidários = adquirente (art. 106, III) e encomendante (art. 106, IV). ⚠️ <mark style="background:rgba(255,0,0,0.25)">Na CBS e no IBS a regra muda</mark>: na conta e ordem, quem promove a entrada é o **adquirente** (LC 214, art. 72, § único).
+- **Sujeição passiva do II:** ⚠️ **mudou com a LC 227/2026, art. 176.** Na conta e ordem, quem promove a entrada é o **adquirente**, que passa a ser o contribuinte (DL 37/1966, art. 31, par. único); solidário é **quem registra a declaração em seu nome** (art. 32, par. único, III). Na encomenda, contribuinte = **importador**; solidário = **encomendante predeterminado** (inciso IV). O RA (arts. 104 e 106, III) ainda traz a regra antiga, com o adquirente como solidário. A CBS e o IBS seguem a mesma lógica na conta e ordem: quem promove a entrada é o **adquirente** (LC 214, art. 72, par. único).
 
 
 > [!tip]- Lupa: quem compra e com que dinheiro
 > **A ideia em uma frase:** na conta e ordem, o dinheiro e a compra são do **adquirente** e o importador só presta o serviço do despacho; na encomenda, a importadora compra com **o próprio dinheiro** e depois revende.
-> **Na prova:** AFRFB 2010 (curso de formação): gabarito (E), "importador atua como mero mandatário do adquirente, sendo que este último pactua a compra internacional e dispõe de capacidade econômica". Erradas: adquirente dispensado de habilitação; adquirente tem de controlar o importador; importador é "laranja" (isso pressupõe fraude); adquirente é contribuinte do II (p. 50).
-> **O erro clássico:** chamar o adquirente ou o encomendante de **contribuinte** do II (são responsáveis solidários) ou dizer que, na encomenda, o encomendante paga o fornecedor estrangeiro.
+> **Na prova:** AFRFB 2010 (curso de formação): gabarito (E), "importador atua como mero mandatário do adquirente, sendo que este último pactua a compra internacional e dispõe de capacidade econômica". Erradas: adquirente dispensado de habilitação; adquirente tem de controlar o importador; importador é "laranja" (isso pressupõe fraude); adquirente é contribuinte do II (p. 50; ⚠️ errada em 2010, mas **certa hoje**, pela LC 227/2026).
+> **O erro clássico:** chamar o **encomendante** de contribuinte do II (ele é responsável solidário), manter o **adquirente** da conta e ordem como solidário (desde a LC 227/2026 ele é o contribuinte) ou dizer que, na encomenda, o encomendante paga o fornecedor estrangeiro.
 
 > [!info]- Ponte
 > - [[#II: sujeitos e mercadoria não identificada]]: o literal do RA, arts. 104 a 106, e as presunções de conta e ordem por uso de recursos de terceiro.
@@ -1069,12 +1069,12 @@ cssclasses:
 - **Outros condicionantes do desembaraço:**
   - **controle especial, depósito ou ônus financeiro ou cambial**: cumprir antes (art. 572);
   - **apreensão anulada** por decisão judicial **não transitada em julgado**: garantia (depósito ou fiança) das multas e despesas cambiais, além do pagamento dos tributos (art. 573);
-  - **AFRMM:** informação do pagamento ou da isenção (art. 575).
+  - **AFRMM:** informação do pagamento ou da isenção (RA, art. 575). ⚠️ O RA está desatualizado: pela lei, o AFRMM é pago antes da **autorização de entrega** da mercadoria (Lei 10.893/2004, art. 11).
 - **Mercadoria nociva** à saúde, ao meio ambiente ou à segurança, ou que descumpra controle sanitário, fito ou zoossanitário (mesmo por avaria): <mark>não é desembaraçada</mark>; tem de ser **devolvida ao exterior** ou, se a lei permitir, **destruída**, às expensas do obrigado (art. 574), mesmo sem declaração registrada (§ 2º). Quem é obrigado, nesta ordem (§ 3º):
   1. o **importador**;
   2. o **transportador**, se o importador não for identificado;
   3. o **depositário**, se os dois não cumprirem em **30 dias** da determinação.
-- **Entrega ao importador:** depois do desembaraço, <mark>mediante comprovação do pagamento do ICMS</mark>, salvo disposição em contrário; vale também na entrega antes do desembaraço (art. 576).
+- **Entrega ao importador:** depois do desembaraço, <mark>mediante comprovação do pagamento do ICMS</mark>, salvo disposição em contrário; vale também na entrega antes do desembaraço (art. 576). O pagamento do **IBS e da CBS** também é condição para a entrega, salvo as hipóteses de pagamento posterior previstas em regulamento (LC 214, art. 76, §§ 3º e 4º).
 - Segundo o PDF (IN, p. 23-24):
   - **entrega antes de concluída a conferência**, a pedido do importador e com autorização do responsável pelo despacho, quando manter a carga no recinto for inviável (falta de estrutura, montagem complexa etc.); pode ser condicionada a documentos, verificação, amostras e ao compromisso de não usar a mercadoria até o desembaraço, e é **negada ao inadimplente**;
   - quando a conferência depende **só de análise laboratorial**, pode haver desembaraço com Termo de Entrega e revisão interna, salvo indício de mercadoria proibida ou de licenciamento novo.
@@ -1348,12 +1348,12 @@ cssclasses:
   - ⚠️ <mark style="background:rgba(255,0,0,0.25)">vedada a importação de marca que não seja comercializada no país de origem</mark> (art. 600);
   - no desembaraço, confere-se marca, selo com CNPJ e preço de varejo, quantidade autorizada e informações em português (art. 601);
   - os destinados à **exportação** <mark>não podem ser vendidos nem expostos à venda no País</mark> e levam o CNPJ do fabricante na embalagem; para a América do Sul e a América Central (inclusive Caribe), a expressão "Somente para exportação - proibida a venda no Brasil" (art. 603).
-- **Marcas falsificadas** (Lei 9.279/1996): produtos com marca **falsificada, alterada ou imitada**, ou com **falsa indicação de procedência**, podem ser <mark>retidos de ofício ou a requerimento</mark> na conferência (art. 605). O titular é notificado e tem <mark>10 dias úteis</mark> para apresentar queixa e pedir a **apreensão judicial** (art. 606).
+- **Marcas falsificadas** (Lei 9.279/1996): produtos com marca **falsificada, alterada ou imitada**, ou com **falsa indicação de procedência**, podem ser <mark>retidos de ofício ou a requerimento</mark> na conferência (art. 605). O titular é notificado e tem <mark>10 dias úteis</mark> para apresentar queixa e pedir a **apreensão judicial** (art. 606). Em casos justificados, o prazo pode ser prorrogado <mark>uma única vez, por igual período</mark> (§ 1º).
   - ⚠️ Sem notícia de medida judicial nesse prazo, o <mark style="background:rgba(255,0,0,0.25)">despacho pode prosseguir</mark>, cumpridas as demais condições (art. 607).
   - O titular que suspeitar de importação ou exportação de contrafeito pode pedir a retenção (art. 608).
   - Segundo o PDF, na prática a RFB costuma aplicar o **perdimento** por característica essencial falsificada (RA, art. 689, VIII e XIX) (p. 96).
 - **Direito autoral:** fonogramas, livros e obras audiovisuais, importados ou a exportar, devem ter <mark>selos ou sinais de identificação</mark> (art. 609); havendo indício de violação, aplica-se o rito dos arts. 606 a 608 (art. 610).
-- **Brinquedos, réplicas e simulacros de armas de fogo** que com elas se possam confundir: <mark>importação vedada</mark>, salvo para instrução, adestramento ou coleção de usuário autorizado, nas condições do Comando do Exército (art. 611).
+- **Brinquedos, réplicas e simulacros de armas de fogo** que com elas se possam confundir: <mark>importação vedada</mark> (art. 611). A exceção vale só para **réplicas e simulacros** destinados a instrução, adestramento ou coleção de usuário autorizado, nas condições do Comando do Exército (par. único); **brinquedo não entra na exceção**.
 
 > [!quote]- Texto literal: RA, arts. 597, 599, 600, 603, 605 a 607 e 611 (Planalto)
 > Art. 597. Estão sujeitos a controle e fiscalização, na forma prevista neste artigo, observado o disposto na legislação específica, a importação, a exportação, a reexportação, o transporte, a distribuição, a transferência e a cessão de produtos químicos que possam ser utilizados como insumo na elaboração de substâncias entorpecentes, psicotrópicas ou que determinem dependência física ou psíquica (Lei nº 10.357, de 27 de dezembro de 2001, art. 1º, caput).
@@ -1474,7 +1474,7 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Conceito:** ato pelo qual se apura, <mark>após o desembaraço aduaneiro</mark>, a regularidade do pagamento dos impostos e demais gravames, da aplicação de **benefício fiscal** e da exatidão das informações do importador (declaração de importação) ou do exportador (declaração de exportação) (art. 638).
-- **Por que existe:** o II e o IE são lançados **por homologação**; o fisco tem 5 anos para revisar e, se for o caso, lançar a diferença (p. 102-103).
+- **Por que existe:** o II e o IE são lançados **por homologação**; o fisco tem 5 anos para revisar e, se for o caso, lançar a diferença (p. 102-103). ⚠️ As informações prestadas na declaração de importação são **confissão de dívida** e constituem o crédito tributário (DL 37/1966, art. 44, par. único, incluído pela LC 214, art. 497).
 - **Prazos:**
   - o crédito apurado na revisão segue os prazos de decadência (art. 752) e de penalidade (art. 753) (§ 1º);
   - a revisão deve estar concluída em <mark>5 anos contados do registro da declaração</mark> de importação ou do registro de exportação (hoje, da DU-E) (§ 2º);
@@ -2269,14 +2269,23 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 - **Sujeito ativo:** a **União** (CF, art. 153, I; CTN, art. 119). ⚠️ "A RFB é o sujeito ativo" = <mark style="background:rgba(255,0,0,0.25)">errado</mark>: a Receita é órgão, sem personalidade jurídica (item de 2026, p. 46).
-- **Contribuintes** (art. 104): (I) o **importador**, <mark>qualquer pessoa que promova a entrada</mark> de mercadoria estrangeira no território aduaneiro (<mark style="background:rgba(255,0,0,0.25)">aquele em nome de quem se registra a declaração</mark>); (II) o **destinatário de remessa postal** indicado pelo remetente; (III) o **adquirente de mercadoria entrepostada** (p. 42-43).
+- **Contribuintes** (art. 104): (I) o **importador**, <mark>qualquer pessoa que promova a entrada</mark> de mercadoria estrangeira no território aduaneiro (<mark style="background:rgba(255,0,0,0.25)">aquele em nome de quem se registra a declaração</mark>); (II) o **destinatário de remessa postal** indicado pelo remetente; (III) o **adquirente de mercadoria entrepostada** (p. 42-43). ⚠️ **Na conta e ordem, desde a LC 227/2026,** quem promove a entrada é o **adquirente dos bens no exterior** (DL 37/1966, art. 31, par. único): ele é o contribuinte, ainda que a declaração saia em nome da importadora.
   - O CTN (art. 22) cita ainda o **arrematante** de produtos apreendidos ou abandonados, mas o leilão de mercadoria com perdimento não tem II, por isso ele não aparece no art. 104 (p. 43).
 - **Responsáveis** (art. 105): **transportador** (inclusive em percurso interno) e **depositário** (quem guarda mercadoria sob controle aduaneiro): <mark style="background:rgba(255,0,0,0.25)">respondem sozinhos, por exemplo, pelo extravio</mark> (p. 43-44).
-- **Responsáveis solidários** (art. 106): adquirente ou cessionário de mercadoria com isenção ou redução; representante no País do transportador estrangeiro; <mark style="background:rgba(255,0,0,0.25)">adquirente na importação</mark> **por conta e ordem**; **<mark style="background:rgba(255,0,0,0.25)">encomendante predeterminado</mark>**; expedidor, operador de transporte multimodal ou subcontratado; beneficiário de regime suspensivo de industrialização para exportação (admissão por outro beneficiário). Solidariedade <mark style="background:rgba(255,0,0,0.25)">sem benefício de ordem</mark> (p. 43-44).
+- **Responsáveis solidários** (art. 106): adquirente ou cessionário de mercadoria com isenção ou redução; representante no País do transportador estrangeiro; **na conta e ordem**, <mark style="background:rgba(255,0,0,0.25)">quem registra a declaração em seu nome</mark> para bens comprados no exterior por outra pessoa (DL 37/1966, art. 32, par. único, III, redação da LC 227/2026; o RA, art. 106, III, ainda diz **adquirente**); **<mark style="background:rgba(255,0,0,0.25)">encomendante predeterminado</mark>**; expedidor, operador de transporte multimodal ou subcontratado; beneficiário de regime suspensivo de industrialização para exportação (admissão por outro beneficiário). Solidariedade <mark style="background:rgba(255,0,0,0.25)">sem benefício de ordem</mark> (p. 43-44).
 - **Mercadoria não identificada:** extraviada ou consumida **e** com descrição genérica nos documentos. O art. 98 do RA está desatualizado (ver aviso abaixo): hoje vale a **alíquota única de 80%**, em "regime de tributação simplificada", sobre II, IPI, PIS/PASEP, COFINS e AFRMM, com base arbitrada pela <mark>mediana</mark> dos valores por quilo das importações definitivas pela mesma via no semestre anterior, **incluídos** frete e seguro (Lei 10.833/2003, art. 67) (p. 45-46). Não confundir com o RTS das remessas postais (p. 46).
 
 > [!warning] RA, art. 98, desatualizado
 > O art. 98 do RA ainda fala em 50% de II + 50% de IPI e em **média** acrescida de dois desvios padrão. A Lei 13.043/2014 deu nova redação ao art. 67 da Lei 10.833/2003 (Planalto, 05/12/2026): **80%** e **mediana**. Segundo o PDF (p. 46), a LC 214/2025 já mudou de novo o art. 67, com efeitos no início de 2027: **70%** (35% de II + 35% de IPI), saindo as contribuições extintas; e a base de cálculo do IBS e da CBS também será arbitrada. Guarde: 80% hoje, 70% a partir de 1º/1/2027 (LC 214/2025, arts. 509 e 544, III; conferido no Planalto).
+
+> [!quote]- Texto literal: DL 37/1966, arts. 31 e 32, na redação da LC 227/2026, art. 176 (Câmara dos Deputados, texto atualizado)
+> Art. 31. (...) Parágrafo único. Na importação por conta e ordem de terceiro, quem promove a entrada de bens materiais de procedência estrangeira no território nacional é o adquirente dos bens no exterior.
+>
+> Art. 32. (...) Parágrafo único. (...)
+>
+> III - a pessoa que registra, em seu nome, a declaração de importação de bens de procedência estrangeira adquiridos no exterior por outra pessoa; e
+>
+> IV - o encomendante predeterminado que adquire mercadoria de procedência estrangeira de pessoa jurídica importadora.
 
 > [!quote]- Texto literal: RA, arts. 104 a 106
 > Art. 104. É contribuinte do imposto (Decreto-Lei nº 37, de 1966, art. 31, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 1º):
@@ -2340,7 +2349,7 @@ cssclasses:
 
 > [!tip]- Lupa: quem é contribuinte (Q53)
 > **A ideia em uma frase:** contribuinte é quem tem relação pessoal e direta com a entrada; transportador e depositário só respondem por fato próprio (extravio), e os do art. 106 dividem a conta com o contribuinte.
-> **Passo a passo:** (1) quem promoveu a entrada? → **importador** (contribuinte), mesmo que a entrada seja irregular. (2) É remessa postal? → o **destinatário** indicado pelo remetente (contribuinte), nunca os Correios. (3) É mercadoria entrepostada vendida? → o **adquirente** (contribuinte). (4) Sumiu sob guarda de alguém? → transportador ou depositário (**responsáveis**). (5) Conta e ordem, encomenda, isenção transferida? → **solidários**.
+> **Passo a passo:** (1) quem promoveu a entrada? → **importador** (contribuinte), mesmo que a entrada seja irregular. (2) É remessa postal? → o **destinatário** indicado pelo remetente (contribuinte), nunca os Correios. (3) É mercadoria entrepostada vendida? → o **adquirente** (contribuinte). (4) Sumiu sob guarda de alguém? → transportador ou depositário (**responsáveis**). (5) Conta e ordem? → contribuinte é o **adquirente**, e quem registra a declaração em seu nome é **solidário** (LC 227/2026). (6) Encomendante ou quem recebeu mercadoria isenta? → **solidários**.
 > **Na prova:** na **Q53** do AFRFB 2023 (FGV), o gabarito foi a **(B)**, "toda pessoa, física ou jurídica, que ingresse no país com mercadoria ou produto sujeito a tributos". O PDF anota que a entrada irregular não tira a condição de contribuinte (art. 104, I) e que o viajante só é contribuinte quanto à bagagem; os Correios não são contribuintes (p. 78-80). No Analista 2023 (FGV), o contribuinte era o **destinatário de remessa postal** (A); entrepostário, transportador no extravio e encomendante eram as trocas (p. 75-76).
 > **O erro clássico:** pôr o transportador ou o encomendante como **contribuinte** (são responsável e responsável solidário, arts. 105 e 106, IV).
 
@@ -2906,10 +2915,10 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Competência e base constitucional:** CIDE da União (CF, art. 149) sobre importação e comercialização de petróleo, gás natural, seus derivados e álcool combustível (art. 177, § 4º) (p. 186-187).
-- **Alíquota:** pode ser <mark>diferenciada por produto ou uso</mark> e <mark>reduzida e restabelecida</mark> por ato do Executivo, sem anterioridade. ⚠️ "**Aumentada** por ato do Executivo" = <mark style="background:rgba(255,0,0,0.25)">errado</mark>: acima do patamar fixado em lei, só **lei**, e com anterioridade (exemplo do PDF: lei fixa 20%, decreto baixa a 10% e volta a 20%; acima de 20%, só lei) (p. 186, 188). A redução e o restabelecimento por decreto são **constitucionais** (item, p. 193).
+- **Alíquota:** pode ser <mark>diferenciada por produto ou uso</mark> e <mark>reduzida e restabelecida</mark> por ato do Executivo, sem a anterioridade **anual** (CF, art. 177, § 4º, I, "b", que afasta só o art. 150, III, "b"). ⚠️ "**Aumentada** por ato do Executivo" = <mark style="background:rgba(255,0,0,0.25)">errado</mark>: acima do patamar fixado em lei, só **lei**, e com anterioridade (exemplo do PDF: lei fixa 20%, decreto baixa a 10% e volta a 20%; acima de 20%, só lei) (p. 186, 188). A redução e o restabelecimento por decreto são **constitucionais** (item, p. 193).
 - **Destinação:** subsídios a preços ou transporte de combustíveis; projetos ambientais da indústria do petróleo e do gás; infraestrutura de transportes; e, desde a **EC 132/2023**, <mark>subsídio a tarifas de transporte público coletivo</mark>, a única novidade da Reforma, que não mexeu no fato gerador, na base nem nos contribuintes (p. 186-187).
 - **Fato gerador** (art. 299): importação de gasolinas e suas correntes, diesel e suas correntes, querosenes (inclusive de aviação), óleos combustíveis, GLP (inclusive de gás natural e nafta) e **álcool etílico combustível** (p. 187).
-- **Cálculo:** alíquota **específica** (ex.: R$ 100 por m³ de gasolina, Decreto 5.060/2004); base = <mark>unidade de medida</mark> (art. 302); pagamento <mark>no registro da declaração</mark> (art. 304) (p. 187).
+- **Cálculo:** alíquota **específica** (ex.: R$ 100 por m³ de gasolina, Decreto 5.060/2004; ⚠️ a da **gasolina** foi zerada a partir de 10/10/2026, art. 1º-A: a cópia do cofre, de 06/12/2026, vai até 09/12/2026; conferir se houve prorrogação); base = <mark>unidade de medida</mark> (art. 302); pagamento <mark>no registro da declaração</mark> (art. 304) (p. 187).
 - **Sujeitos:** ativo, a União; contribuinte na importação, o **importador**, pessoa física ou jurídica (art. 300); no mercado interno, produtor e formulador; responsável solidário, o adquirente na importação **por conta e ordem** (art. 301) (p. 187-188).
 
 ![[P1 - Direito Constitucional#^cf177]]
@@ -3370,7 +3379,7 @@ cssclasses:
   - ⚠️ <mark style="background:rgba(255,0,0,0.25)">O RA, art. 725, ainda diz 150% para a qualificada</mark>: a redação é da Lei 11.488/2007. A **Lei 14.689/2023** baixou para 100% e reservou os 150% para a reincidência; prevalece a lei.
   - A qualificação <mark>não se aplica</mark> sem conduta dolosa configurada, individualizada e comprovada, ou quando houver **sentença penal absolutória de mérito** (§ 1º-C).
   - Segundo o PDF, no **Tema 863** (RE 736.090) o STF limitou a multa qualificada a 100%, ou 150% na reincidência, até que venha lei complementar (p. 32).
-- **Lançamento para prevenir a decadência**, com exigibilidade suspensa por liminar ou tutela (CTN, art. 151, IV e V) antes de qualquer procedimento de ofício: <mark>sem multa de ofício</mark> (Lei 9.430, art. 63).
+- **Lançamento para prevenir a decadência**, com exigibilidade suspensa por liminar ou tutela (CTN, art. 151, IV e V) antes de qualquer procedimento de ofício: <mark>sem multa de ofício</mark> (Lei 9.430, art. 63). ⚠️ Desde a LC 236/2026, também **sem multa de mora**, e a regra alcança o **depósito do montante integral**, se a suspensão veio antes do procedimento de ofício (CTN, art. 142, §§ 2º e 3º).
 
 > [!quote]- Texto literal: RA, arts. 746 a 748 e 750; Lei 9.430/1996, arts. 44 e 63 (Planalto)
 > Art. 746. Os débitos decorrentes dos tributos e contribuições de que trata este Decreto, não pagos nos prazos previstos na legislação específica, serão acrescidos de multa de mora, calculada à taxa de trinta e três centésimos por cento, por dia de atraso (Lei nº 9.430, de 1996, art. 61, caput).
@@ -3450,11 +3459,11 @@ cssclasses:
   - da **notificação de medida preparatória** indispensável ao lançamento, se anterior (§ 1º);
   - ⚠️ na exigência de <mark style="background:rgba(255,0,0,0.25)">diferença de tributo, da data do pagamento</mark> (§ 2º).
   - **Drawback** (§ 3º): suspensão → 1º dia do exercício seguinte ao dia posterior ao **30º dia da data-limite para exportar**; isenção → 1º dia do exercício seguinte ao **registro da DI** em que se pediu a isenção.
-- **Diferença × CTN, art. 150, § 4º:** o CTN conta a homologação do **fato gerador**; o RA, do **pagamento**. No II (e no PIS/COFINS-Importação), fato gerador e pagamento acontecem no **registro** da declaração, então o termo coincide. **No IPI** vale o CTN: o fato gerador é o **desembaraço** (segundo o PDF, p. 34).
+- **Diferença × CTN, art. 150, § 4º:** o CTN conta a homologação do **fato gerador**; o RA, do **pagamento**. No II (e no PIS/COFINS-Importação), fato gerador e pagamento acontecem no **registro** da declaração, então o termo coincide. **No IPI** vale o CTN: o fato gerador é o **desembaraço** (segundo o PDF, p. 34). ⚠️ A LC 236/2026 deixou expresso: no **pagamento parcial**, a decadência conta do **fato gerador** (CTN, art. 150, § 6º).
 - **Penalidade:** direito de impor extingue-se em 5 anos <mark>da data da infração</mark> (art. 753).
 - **Restituição:** 5 anos do **pagamento indevido** ou da decisão administrativa definitiva ou judicial transitada que reformou, anulou ou rescindiu a condenação (art. 754). Negada administrativamente → <mark>2 anos</mark> para a ação anulatória (art. 757).
 - **Prescrição:** a ação de cobrança prescreve em <mark>5 anos da constituição definitiva</mark> do crédito, e a prescrição pode ser <mark>reconhecida de ofício</mark> (art. 755). **Não corre** enquanto a cobrança depender de exigência a cargo do contribuinte, nem até a autoridade ser informada diretamente da revogação de ordem judicial que suspendeu a exigência (art. 756).
-- **Lançamento para prevenir a decadência:** com tutela judicial impedindo a cobrança, o AFRFB **continua obrigado a lançar** para o prazo não correr contra a Fazenda (p. 35); sem multa de ofício (Lei 9.430, art. 63).
+- **Lançamento para prevenir a decadência:** com tutela judicial impedindo a cobrança, o AFRFB **continua obrigado a lançar** para o prazo não correr contra a Fazenda (p. 35); sem multa de ofício (Lei 9.430, art. 63). ⚠️ Desde a LC 236/2026, também **sem multa de mora**, e a regra alcança o **depósito do montante integral**, se a suspensão veio antes do procedimento de ofício (CTN, art. 142, §§ 2º e 3º).
 
 > [!quote]- Texto literal: RA, arts. 752 a 757 (Planalto)
 > Art. 752. O direito de exigir o tributo extingue-se em cinco anos, contados (Decreto-Lei nº 37, de 1966, art. 138, caput, com a redação dada pelo Decreto-Lei nº 2.472, de 1988, art. 4º; e Lei nº 5.172, de 1966, art. 173, caput):
@@ -4292,7 +4301,7 @@ cssclasses:
 - **Compromisso de exportação:** na suspensão, o beneficiário se obriga a exportar o produto do ato concessório, nos valores, quantidades e prazos fixados (p. 95). Os insumos devem ser **integralmente** usados na produção ou na embalagem do exportado; o excedente só vai ao mercado interno pagando os tributos suspensos (art. 389).
 - **Prazo** (art. 388): <mark>1 ano, com uma única prorrogação por igual período</mark>; para bens de capital de **longo ciclo de fabricação**, até <mark>5 anos</mark>; o termo final é o prazo do compromisso de exportação (p. 95). Segundo o PDF, documentos guardados por **5 anos**; na isenção de bens de longo ciclo, aceitam-se operações dos 5 anos anteriores ao pedido (p. 94-95).
 - **Fungibilidade** (art. 402-A): para cumprir o compromisso, o insumo com suspensão pode ser <mark>substituído por equivalente</mark> comprado sem suspensão; vale também na isenção; depende de ato conjunto RFB/SECEX (hoje, segundo o PDF, a Portaria Conjunta SECINT/RFB 76/2022). Acabou com a exigência de **vinculação física** (p. 95-96).
-- **Inadimplemento** (art. 390): em até <mark>30 dias</mark> do prazo para exportar (ou na renúncia), o beneficiário escolhe: **devolução ao exterior**; **destruição** sob controle aduaneiro; **destinação para consumo** dos remanescentes, com tributos e acréscimos; ou **entrega à Fazenda**, se aceita. Outras condições descumpridas: pedido de regularização ao órgão concedente (p. 96-98). Sem nenhuma dessas providências, declara-se inadimplemento **total** (nenhuma exportação) ou **parcial** (p. 98).
+- **Inadimplemento** (art. 390): em até <mark>30 dias</mark> do prazo para exportar (I) ou, na **renúncia**, <mark>no momento dela</mark> (II), o beneficiário escolhe: **devolução ao exterior**; **destruição** sob controle aduaneiro; **destinação para consumo** dos remanescentes, com tributos e acréscimos; ou **entrega à Fazenda**, se aceita. Outras condições descumpridas: pedido de regularização ao órgão concedente (p. 96-98). Sem nenhuma dessas providências, declara-se inadimplemento **total** (nenhuma exportação) ou **parcial** (p. 98).
 - ⚠️ O Decreto 8.010/2013 trocou "devolução ao exterior **ou reexportação**" por só "devolução": o insumo do drawback entra **em definitivo**, então <mark style="background:rgba(255,0,0,0.25)">não se fala em reexportação</mark> (p. 97).
 - ⚠️ A destinação para consumo é a <mark>única saída com recolhimento</mark> (p. 98).
 - **ICMS** (segundo o PDF, p. 98): o Convênio ICMS 27/90 isenta a importação no <mark>drawback suspensão</mark>; ficam fora o drawback isenção e as compras no mercado interno. Até 2033 o ICMS convive com o IBS.
@@ -4807,7 +4816,7 @@ cssclasses:
 - **Admissão temporária sem pagamento proporcional** (art. 460): o REPETRO usa o inciso I do art. 376.
 - **Transferência para o definitivo** (art. 458, § 9º, Decreto 10.550/2020): bens em admissão temporária podem migrar para o inciso IV; o tempo desde a admissão conta para converter a suspensão em isenção ou alíquota zero (p. 198).
 - **Sistemática atual** (segundo o PDF, p. 196 e 198): o texto do RA é o **desenho original**. A Lei 13.586/2017 criou o <mark>REPETRO-SPED</mark>, utilizável <mark>até 2040</mark>; o REPETRO originário acabou em **31/12/2020**. O drawback do inciso III **não é mais usado** em operações novas: em seu lugar veio o **REPETRO-Industrialização** (Decreto 9.537/2018; IN RFB 1.901/2019), com suspensão na compra interna e na importação de insumos para industrializar bens finais do setor. O eixo passou ao inciso IV: importação definitiva com suspensão que vira isenção.
-- **Reforma** (segundo o PDF, LC 214/2025, art. 93, p. 198-199): suspensão de IBS e CBS na importação e na compra interna de bens do setor, <mark>convertida em alíquota zero</mark> (não em isenção) cumprida a destinação, até **31/12/2040**. ⚠️ "A LC 214 concedeu isenção de IBS e CBS" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (inédita, p. 200-201).
+- **Reforma** (segundo o PDF, LC 214/2025, art. 93, p. 198-199): suspensão de IBS e CBS na importação e na compra interna de bens do setor, <mark>convertida em alíquota zero</mark> (não em isenção) cumprida a destinação, até **31/12/2040**. ⚠️ "A LC 214 concedeu isenção de IBS e CBS" = <mark style="background:rgba(255,0,0,0.25)">errado</mark> (inédita, p. 200-201). No **Repetro-Permanente**, a conversão em alíquota zero só vem <mark>5 anos</mark> após o registro da declaração de importação (art. 93, § 2º).
 
 > [!warning]- Só pelo PDF
 > REPETRO-SPED (Lei 13.586/2017), REPETRO-Industrialização (Decreto 9.537/2018 e IN RFB 1.901/2019), o fim do regime originário em 31/12/2020 e o art. 93 da LC 214/2025 não foram conferidos na fonte oficial.
@@ -5304,7 +5313,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 
 > [!example]- Cobrado em prova FGV
 > - **RFB 2023, Q56** (AFRFB, anulada): regimes aduaneiros especiais × regimes aplicados em áreas especiais → [[#Regimes aplicados em áreas especiais e ZFM: conceito e prazo (RA, art. 504; ADCT, arts. 40, 92, 92-A e 92-B)]]
-> - **RFB 2023, Analista Tributário**: benefícios da ZFM (isenção de II e IPI; PIS/COFINS-Importação suspensos; ICMS não isento) → [[#ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º)]] (p. 12-13)
+> - **RFB 2023, Analista Tributário** (Q69, **anulada**): benefícios da ZFM (isenção de II e IPI; PIS/COFINS-Importação suspensos; ICMS não isento) → [[#ZFM: entrada de mercadoria estrangeira e nacional (RA, arts. 505 a 507; DL 288, art. 4º)]] (p. 12-13)
 > - **SEFAZ-AM 2022, Técnico**: produtos de pesca isentos na entrada (as exclusões são armas, fumo, bebidas, automóveis e perfumaria) → mesmo heading (p. 10)
 >
 > Prova resolvida: [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]]
@@ -5344,7 +5353,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Mercadoria estrangeira:** a entrada é <mark>isenta de II e IPI</mark> quando a mercadoria se destina a **consumo interno, industrialização** em qualquer grau (inclusive beneficiamento), **<mark style="background:rgba(255,0,0,0.25)">agropecuária, pesca</mark>**, instalação e operação de indústrias e serviços ou **estocagem para reexportação** (art. 505). Não basta entrar: a isenção depende da **efetiva aplicação** na finalidade (§ 2º) (p. 4).
-- **Exclusões** (§ 1º): <mark style="background:rgba(255,0,0,0.25)">armas e munições, fumo, bebidas alcoólicas, automóveis de passageiros e perfumaria/cosméticos</mark>. Nos cosméticos, as posições 3303 a 3307 voltam à isenção se forem só para consumo interno na ZFM ou feitas com matéria-prima regional, conforme PPB. O que entra sem isenção vai a despacho para consumo (p. 4).
+- **Exclusões** (§ 1º): <mark style="background:rgba(255,0,0,0.25)">armas e munições, fumo, bebidas alcoólicas, automóveis de passageiros, petróleo, lubrificantes e combustíveis derivados de petróleo, e perfumaria/cosméticos</mark> (DL 288, art. 3º, § 1º, redação da Lei 14.183/2021; o RA não lista os **derivados de petróleo**). Nos cosméticos, as posições 3303 a 3307 voltam à isenção se forem só para consumo interno na ZFM ou feitas com matéria-prima regional, conforme PPB. O que entra sem isenção vai a despacho para consumo (p. 4).
 - **Produto nacional exportado e reimportado** pela ZFM: <mark style="background:rgba(255,0,0,0.25)">sem isenção</mark> (§ 3º) (p. 11-12).
 - **Reexportação:** o que entrou isento pode ir ao exterior, **ainda que usado**, mantida a isenção (§ 4º). A entrada só se faz por porto, aeroporto ou recinto alfandegado **em Manaus** (§ 5º).
 - **Licenciamento:** <mark>não automático</mark>, antes do despacho, com anuência da **Suframa** (art. 507).
@@ -5383,9 +5392,9 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > Art. 4º A exportação de mercadorias de origem nacional para consumo ou industrialização na Zona Franca de Manaus, ou reexportação para o estrangeiro, será, para todos os efeitos fiscais constantes da legislação em vigor, equivalente a uma exportação brasileira para o estrangeiro, exceto a exportação ou reexportação de petróleo, lubrificantes e combustíveis líquidos e gasosos derivados de petróleo para a Zona Franca de Manaus. (Redação dada pela Lei nº 14.183, de 2021)
 
 > [!tip]- Lupa: o que a ZFM isenta na entrada (Analista 2023 e SEFAZ-AM 2022)
-> **A ideia em uma frase:** na entrada, a ZFM isenta só os **impostos federais aduaneiros**, II e IPI, e com cinco exclusões.
+> **A ideia em uma frase:** na entrada, a ZFM isenta só os **impostos federais aduaneiros**, II e IPI, e com exclusões em lista (armas, fumo, bebidas, automóveis de passageiros, petróleo e derivados, perfumaria).
 > **Passo a passo:** (1) é estrangeira e tem destinação do art. 505? → isenta de II e IPI. (2) Está nas exclusões (armas, fumo, bebidas alcoólicas, automóvel de passageiro, perfumaria)? → paga. (3) PIS/COFINS-Importação? → **suspensão**, não isenção. (4) ICMS? → nada de isenção federal; o Amazonas tem benefícios próprios (diferimento, redução de base).
-> **Na prova:** no **Analista Tributário RFB 2023** (FGV), o gabarito foi a **isenção de II e IPI** (A), com "convênio com o Amazonas em estudo para o ICMS" (o comentário do PDF aponta que esse convênio não existe). As erradas estendiam a isenção a ICMS e PIS/COFINS, falavam em suspensão que vira isenção (é a lógica das **ALC**), limitavam aos Estados do Norte e vedavam a venda para outros Estados (a internação é permitida) (p. 12-13). Na **SEFAZ-AM 2022** (FGV), entre automóveis, perfumaria, bebidas, armas e **pesca**, só a pesca era isenta (p. 10).
+> **Na prova:** no **Analista Tributário RFB 2023** (FGV), a Q69 foi **anulada**; o PDF a comenta com o gabarito **isenção de II e IPI** (A), com "convênio com o Amazonas em estudo para o ICMS" (o comentário do PDF aponta que esse convênio não existe). As erradas estendiam a isenção a ICMS e PIS/COFINS, falavam em suspensão que vira isenção (é a lógica das **ALC**), limitavam aos Estados do Norte e vedavam a venda para outros Estados (a internação é permitida) (p. 12-13). Na **SEFAZ-AM 2022** (FGV), entre automóveis, perfumaria, bebidas, armas e **pesca**, só a pesca era isenta (p. 10).
 > **O erro clássico:** dizer que a remessa nacional para a ZFM é **imune** como exportação (é **equiparada** por lei) ou isentar o produto nacional que foi exportado e voltou pela ZFM.
 
 ### ZFM: internação, PPB e IPI (RA, arts. 508 a 514)
@@ -5873,7 +5882,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 - **Fora do regime** (art. 441): armas e munições, fumo e derivados, bebidas alcoólicas, automóveis de passageiros, perfumaria e cosméticos (com a ressalva das posições 3303 a 3307) e, como novidade em relação ao RA, <mark>petróleo, lubrificantes e combustíveis</mark> (salvo a refinaria da ZFM nas saídas internas, com PPB).
 - **Habilitação** (art. 442): inscrição na **Suframa**; para a **indústria incentivada**, também <mark>projeto técnico-econômico aprovado pelo Conselho de Administração da Suframa</mark> com base no PPB, ouvidos o Amazonas e Manaus.
 - **Importação pela indústria incentivada** (art. 443): <mark>suspensão</mark> do IBS e da CBS, que vira **isenção** quando o bem é consumido ou incorporado no processo produtivo na ZFM, ou após a **depreciação integral** ou **48 meses** no ativo imobilizado, o que vier primeiro. Não vale para os bens do art. 441 nem para bens de uso e consumo pessoal. Saiu da ZFM antes da conversão = recolhe com acréscimos e credita o valor pago (PDF, p. 4-5).
-- **Importação para revenda presencial** (art. 444): crédito presumido de IBS de <mark>50% da alíquota</mark> aplicável na importação, deduzido do IBS devido; o comprador do regime regular credita o valor integral. ⚠️ No § 4º, o texto oficial do Planalto traz **dois incisos "II"**.
+- **Importação para revenda presencial** (art. 444): crédito presumido de IBS de <mark>50% da alíquota</mark> aplicável na importação, deduzido do IBS devido; o **importador** do regime regular se credita do IBS **integral** da importação (§ 3º). ⚠️ No § 4º, o texto oficial do Planalto traz **dois incisos "II"**.
 - **Bem nacional industrializado que entra na ZFM** (art. 445): <mark>alíquota zero</mark> de IBS e CBS na venda a contribuinte habilitado (regime regular ou Simples), e o vendedor **mantém os créditos**. Sem prova do ingresso no prazo, recolhe o que seria devido. É a versão da Reforma da antiga equiparação à exportação (PDF, p. 6).
 - **Mas o Amazonas cobra** (art. 446): IBS sobre a **entrada no Estado** desses bens, com alíquota de <mark>70%</mark> da que incidiria sem a redução a zero, pago pelo destinatário, que credita o valor. **Exceção:** bens destinados à indústria incentivada.
 - **Crédito presumido na compra** (art. 447): o comprador habilitado do regime regular tem crédito presumido de IBS de <mark>7,5%</mark> (bens do **Sul e Sudeste, exceto o ES**) ou <mark>13,5%</mark> (**Norte, Nordeste, Centro-Oeste e ES**) sobre o valor da operação.
@@ -6277,7 +6286,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
   4. embarcação navegando no porto **sem o nome** de registro visível no casco;
   5. veículo que conduz **mercadoria sujeita a perdimento**, se for do **responsável pela infração**;
   6. veículo terrestre em **trânsito** desviado da rota sem motivo justificado;
-  7. veículo **abandonado** (multa do art. 731 não paga em 45 dias, art. 648).
+  7. veículo **abandonado** (multa do art. 731 não paga em 45 dias, art. 648). Pela lei, a multa é **convertida** em perdimento do veículo (Lei 10.833, art. 75, § 4º).
 - **Cumulação:** nos incisos **II, III e VI**, perde-se também a **mercadoria** (§ 1º).
 - **Inciso V:** a responsabilidade do **dono** tem de ser demonstrada em procedimento regular (§ 2º). Segundo o PDF, o STJ exige **responsabilidade e má-fé** do proprietário, admite o perdimento de veículo em **leasing financeiro** e afasta a pena quando o valor do veículo é **muito desproporcional** ao das mercadorias (p. 37–39 e 45–46).
 - **Não chegada ao destino** = desvio de rota e extravio (§ 3º); a unidade de destino comunica a polícia para apurar contrabando ou descaminho (§ 4º).
@@ -6315,7 +6324,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 
 > [!tip]- Lupa: quando o veículo vai junto
 > **A ideia em uma frase:** o veículo perde-se pelo que **ele** fez (descarregar fora, transbordar, desviar, navegar sem nome, abandono) ou por carregar mercadoria ilícita **do próprio dono**.
-> **Passo a passo:** (1) a mercadoria transportada é de terceiro e o dono do veículo não participou? → sem perdimento do veículo (cabe multa e retenção; segundo o PDF, R$ 15 mil, art. 731, lote B). (2) Multa não paga em 45 dias → abandono → perdimento (VII). (3) Descarga fora do local, transbordo ou desvio → perde **veículo e mercadoria**.
+> **Passo a passo:** (1) a mercadoria transportada é de terceiro e o dono do veículo não participou? → sem perdimento do veículo (cabe multa e retenção; segundo o PDF, R$ 15 mil, art. 731, lote B). (2) Multa não paga em 45 dias da aplicação ou da ciência da decisão definitiva → **convertida** em perdimento do veículo (Lei 10.833, art. 75, § 4º; RA, art. 688, VII). (3) Descarga fora do local, transbordo ou desvio → perde **veículo e mercadoria**.
 > **Exemplo do PDF:** Kombi com cigarros paraguaios em fundo falso: os cigarros vão a perdimento, e a Kombi também, se for do responsável (p. 37).
 > **O erro clássico:** aplicar a cumulação do § 1º ao inciso V. Ela vale só para **II, III e VI**.
 
@@ -6520,7 +6529,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 - ⚠️ **Limite:** o RA ainda diz <mark>R$ 10.000,00</mark> (Lei 9.069/1995, art. 65), mas esse art. 65 foi **revogado** pela Lei 14.286/2021 (art. 28, XXVII, "a"; em vigor um ano depois do DOU de 30/12/2021). Hoje vale a **Lei 14.286/2021, art. 14**: entrada e saída de moeda só por **instituição autorizada a operar câmbio**, salvo o porte em espécie de até <mark>US$ 10.000</mark> ou o equivalente (§ 1º, I); descumprida a regra, perde-se o **valor excedente** (§ 3º), em auto de infração lavrado por **Auditor-Fiscal** (§ 5º). Conferido no Planalto em 07/12/2026 (p. 44 do PDF).
 - **Só papel-moeda:** não entram títulos de crédito, cheques nem cheques de viagem (§ 1º).
 - **Zona secundária:** só quando as circunstâncias tornarem **evidente** a tentativa de entrada ou saída irregular (§ 2º).
-- **Viajante × não viajante:** com viajante, perde-se o **excedente**; <mark>não portada por viajante, perde-se tudo</mark> (§ 3º).
+- **Viajante × não viajante:** ⚠️ a distinção do RA (§ 3º), em que a moeda sem viajante se perdia **inteira**, não está na lei em vigor. A Lei 14.286/2021, art. 14, § 3º, prevê o perdimento do <mark>valor excedente</mark> aos limites, sem separar os dois casos.
 - Não vale se a lei específica autorizar a entrada ou saída (§ 4º); não exclui as sanções penais (§ 5º).
 - **Limites de toda pena de perdimento:** **devido processo legal** (CF, art. 5º, LIV), com contraditório e ampla defesa, e **razoabilidade e proporcionalidade** (p. 45).
 
@@ -6550,8 +6559,8 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 5º O perdimento de moeda não exclui a aplicação das sanções penais previstas para a hipótese (Lei nº 9.069, de 1995, art. 65, § 3º).
 
 > [!tip]- Lupa: excedente × totalidade
-> **A ideia em uma frase:** o viajante perde só o que passou do limite; a moeda que viaja sozinha (sem viajante) perde-se inteira.
-> **Exemplo ilustrativo (sem lastro):** viajante com o equivalente a 15 mil no limite de 10 mil → perde 5 mil; a mesma quantia escondida numa carga → perde os 15 mil.
+> **A ideia em uma frase:** perde-se só o que passou do limite (Lei 14.286, art. 14, § 3º).
+> **Exemplo ilustrativo (sem lastro):** viajante com o equivalente a 15 mil no limite de 10 mil → perde 5 mil.
 > **O erro clássico:** contar cheque de viagem como moeda em espécie (§ 1º exclui).
 
 > [!info]- Ponte
@@ -6885,7 +6894,18 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 ### Multa de 1%: classificação, unidade estatística e informação inexata (RA, art. 711)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Hipóteses:** <mark>1% do valor aduaneiro</mark> da mercadoria (art. 711):
+> [!warning] Multa revogada pela LC 227/2026
+> A LC 227/2026, art. 181, II e III, revogou o art. 84 da MP 2.158-35 e o art. 69 da Lei 10.833, a base legal desta multa, com efeito desde a publicação, em janeiro de 2026 (art. 182, III). O RA ainda traz o art. 711.
+> **Na prova:** se o enunciado pedir a lei em vigor, a multa **não existe mais**. O que segue serve para questão antiga e para reconhecer a troca.
+
+> [!quote]- Texto literal: LC 227/2026, art. 181, II e III (Câmara dos Deputados, texto atualizado)
+> Art. 181. Revogam-se: (...)
+>
+> II - o art. 84 da Medida Provisória nº 2.158-35, de 24 de agosto de 2001;
+>
+> III - o art. 69 da Lei nº 10.833, de 29 de dezembro de 2003;
+
+- **Como era (RA, art. 711):** <mark>1% do valor aduaneiro</mark> da mercadoria (art. 711):
   - **classificada incorretamente** na NCM, nas nomenclaturas complementares ou em outros detalhamentos (I), assunto de [[P2 - Comércio Internacional#Classificação fiscal de mercadorias]];
   - **quantificada incorretamente** na unidade de medida estatística (II);
   - **informação omitida, inexata ou incompleta** de natureza administrativo-tributária, cambial ou comercial necessária ao controle aduaneiro (III): pessoas envolvidas, destinação, descrição completa, países de origem, procedência e aquisição, portos de embarque e desembarque (§ 1º).
@@ -6893,7 +6913,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 - **Uma vez por mercadoria:** várias condutas na mesma mercadoria → a multa vale **uma vez** (§ 3º).
 - **Mesma NCM:** mercadorias distintas com a mesma classificação correta → uma multa só, de 1% sobre a **soma** dos valores aduaneiros, ou R$ 500 (§ 4º).
 - **Teto:** a soma das multas do art. 711 não passa de <mark>10% do valor total da DI</mark> (§ 5º).
-- Não prejudica os tributos, a multa de ofício por declaração inexata (art. 725) nem outras penalidades (§ 6º). Segundo o PDF, é a multa **mais provável** em prova (p. 64).
+- Não prejudica os tributos, a multa de ofício por declaração inexata (art. 725) nem outras penalidades (§ 6º). O PDF, anterior à revogação, a dava como a multa **mais provável** em prova (p. 64).
 
 > [!quote]- Texto literal: RA, art. 711 (Planalto)
 > Art. 711. Aplica-se a multa de um por cento sobre o valor aduaneiro da mercadoria (Medida Provisória nº 2.158-35, de 2001, art. 84, caput; e Lei nº 10.833, de 2003, art. 69, § 1º):
@@ -6931,7 +6951,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 6º A aplicação da multa referida no caput não prejudica a exigência dos tributos, da multa por declaração inexata de que trata o art. 725, e de outras penalidades administrativas, bem como dos acréscimos legais cabíveis (Medida Provisória nº 2.158-35, de 2001, art. 84, § 2º).
 
 > [!tip]- Lupa: a conta da multa de 1%
-> **A ideia em uma frase:** conte **por mercadoria** (não por conduta), aplique o piso de R$ 500 em cada uma e confira o teto de 10% da DI.
+> **Só para questão anterior à LC 227/2026.** **A ideia em uma frase:** conte **por mercadoria** (não por conduta), aplique o piso de R$ 500 em cada uma e confira o teto de 10% da DI.
 > **Exemplo do PDF (com correção):** camisas de R$ 40 mil (NCM errada e unidade estatística errada) e sapatos de R$ 80 mil (NCM errada e informação omitida). Camisas: 1% = R$ 400 → piso de **R$ 500**. Sapatos: 1% = **R$ 800**. Total **R$ 1.300** (p. 64). ⚠️ O PDF escreve "1% de R$ 50.000 = R$ 400"; o valor do enunciado é R$ 40 mil, e o resultado bate com ele.
 > **O erro clássico:** aplicar a multa duas vezes à mesma mercadoria porque houve duas condutas.
 
@@ -7241,7 +7261,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 
 > [!tip]- Lupa: do art. 731 ao perdimento do veículo
 > **A ideia em uma frase:** o transportador que não é o dono da mercadoria ilícita paga **multa** (R$ 15 mil ou R$ 30 mil); se não pagar, o veículo vira **abandonado** e vai a perdimento.
-> **Passo a passo:** (1) o veículo é do responsável pela infração? → perdimento do veículo (art. 688, V), sem a multa do art. 731. (2) Não é → multa do art. 731 e retenção do veículo. (3) Multa não paga em 45 dias → abandono (art. 648) → perdimento (art. 688, VII). (4) Ainda dá para relevar pagando o **dobro** da multa (art. 739).
+> **Passo a passo:** (1) o veículo é do responsável pela infração? → perdimento do veículo (art. 688, V), sem a multa do art. 731. (2) Não é → multa do art. 731 e retenção do veículo. (3) Multa não paga em 45 dias da aplicação ou da ciência da decisão definitiva → **convertida** em perdimento do veículo (Lei 10.833, art. 75, § 4º; RA, art. 688, VII). (4) Ainda dá para relevar pagando o **dobro** da multa (art. 739).
 > **O erro clássico:** confundir os R$ 15.000 do art. 731 (transportador de mercadoria sujeita a perdimento) com os R$ 15.000 do art. 728, II (contêiner em trânsito não localizado).
 
 > [!info]- Ponte
@@ -7262,7 +7282,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 
 - **Recurso de ofício provido:** aplicam-se as reduções de 30% (pagamento) e 20% (parcelamento) (§ 1º).
 - **Parcelamento rescindido:** a multa volta na proporção da receita não paga que exceder a garantia (§ 2º).
-- **Sem redução (art. 734):** as multas dos arts. 689, § 1º, 698, 703, 703-A, 704, 709, 710, 711, 712, 714, 715, 717, II, 724, 728 e 731; outras conversões do perdimento em multa; outras relevações do perdimento; o lançamento de ofício da **multa de mora**; outros casos previstos em lei.
+- **Sem redução (art. 734):** as multas dos arts. 689, § 1º, 698, 703, 703-A, 704, 709, 710, 711 (⚠️ multa **revogada** pela LC 227/2026), 712, 714, 715, 717, II, 724, 728 e 731; outras conversões do perdimento em multa; outras relevações do perdimento; o lançamento de ofício da **multa de mora**; outros casos previstos em lei.
 - Segundo o PDF, não compensa decorar a lista do art. 734; basta saber que a redução <mark>nem sempre se aplica</mark> (p. 73).
 
 > [!quote]- Texto literal: RA, arts. 732 e 734 (Planalto)
@@ -7295,7 +7315,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > [!tip]- Lupa: 50, 40, 30, 20
 > **A ideia em uma frase:** pagar rende mais que parcelar (10 pontos a mais), e agir logo rende mais que esperar a decisão de 1ª instância (20 pontos a mais).
 > **Passo a passo:** (1) já houve decisão de 1ª instância? Não → 50 (paga) ou 40 (parcela). Sim → 30 (paga) ou 20 (parcela). (2) O prazo é sempre de **30 dias** da notificação. (3) A multa está na lista do art. 734? → sem redução.
-> **O erro clássico:** reduzir a multa de 1% do art. 711 ou a de valor fixo do art. 728. Estão fora da redução.
+> **O erro clássico:** reduzir a multa de valor fixo do art. 728. Está fora da redução. (A de 1% do art. 711 também estava, mas foi revogada pela LC 227/2026.)
 
 > [!info]- Ponte
 > - [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]]: a impugnação e a decisão de 1ª instância.
@@ -7545,7 +7565,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 - **Quatro destinações** para mercadoria **abandonada, entregue à Fazenda ou objeto de perdimento** (art. 803): <mark>alienação</mark> (por **licitação** ou **doação** a entidade sem fins lucrativos), **incorporação** ao patrimônio de órgão público, **destruição** ou **inutilização**. O Ministro da Fazenda pode criar outras (§ 7º).
 - **Quando** (§ 1º):
   - **regra**: depois da **declaração de revelia** ou da **decisão administrativa de 1ª instância** (DL 1.455/1976, art. 29, § 1º, I, redação da Lei 14.651/2023), mesmo com processo judicial pendente, salvo ordem expressa do juiz. ⚠️ O RA, art. 803, § 1º, I, ainda diz "decisão administrativa definitiva"; prevalece a lei;
-  - **imediatamente**, após a formalização do procedimento e antes do prazo de impugnação (art. 774, § 1º): semoventes, perecíveis, inflamáveis e explosivos; mercadoria deteriorada, vencida ou fora das normas, que deva ser destruída; **cigarros** e derivados do tabaco apreendidos, que devem ser destruídos.
+  - **imediatamente**, <mark>após a apreensão</mark> (DL 1.455, art. 29, § 1º, II, redação da Lei 14.651/2023; o RA, art. 774, § 1º, ainda fala em formalização do procedimento): semoventes, perecíveis, inflamáveis e explosivos; mercadoria deteriorada, vencida ou fora das normas, que deva ser destruída; **cigarros** e derivados do tabaco apreendidos, que devem ser destruídos.
 - **Leilão:** <mark>60% ao FUNDAF e 40% à seguridade social</mark> (§ 2º); <mark>sem tributos federais</mark> sobre o valor da alienação (§ 8º). Veículo arrematado ganha novo certificado de registro, e as multas e débitos anteriores ficam com o dono da época da infração (§§ 3º e 4º).
 - **Competência** (art. 806): o **Ministro da Fazenda** autoriza a destinação; a **RFB** administra e destina, e regula a destruição dos cigarros.
 - **Restituição depois da destinação** (segundo o PDF): indenização com recursos do **FUNDAF**, pelo valor declarado para o II ou o IE, com juros desde a **apreensão** (p. 103).
@@ -7803,7 +7823,7 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 ### Processo de perdimento de moeda (RA, arts. 777 a 780; DL 1.455, art. 27-F)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **Quem aplica:** a **RFB** (RA, art. 777), com competência **delegável** (par. ún.).
+- **Quem aplica:** o **Auditor-Fiscal da RFB**, por auto de infração com termo de apreensão (Lei 14.286/2021, art. 14, § 5º, incluído pela Lei 14.651/2023). ⚠️ O RA, art. 777, ainda fala na RFB, com competência delegável.
 - **Retenção** (art. 778): a moeda sujeita a perdimento é **retida**; com **viajante**, o valor **até o limite** é **liberado** ao portador, depois da anotação no documento de retenção (§ 1º), salvo **indícios** de infração que exijam reter **tudo** (§ 2º). Se as cédulas não permitirem o valor exato, retém-se o **menor valor nominal possível acima do limite** (§ 3º).
 - **Rito:** pelo RA, art. 779, segue o art. 774 (auto, 20 dias, edital) e <mark>não cabe recurso</mark> (par. ún.). ⚠️ Pelo **DL 1.455, art. 27-F** (Lei 14.651/2023), aplicam-se ao perdimento de moeda da Lei 14.286 os arts. 27-A a 27-E: <mark>impugnação e recurso em 20 dias, duas instâncias</mark>. O PDF resume: mesmas regras do perdimento de mercadoria e de veículo (p. 4).
 - **Moedas retidas antes de 27/8/2001** (art. 780): convertidas em renda da União, salvo manifestação de inconformidade, que segue o art. 779.
@@ -7840,14 +7860,14 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 ### Multa do transportador e retenção do veículo (Lei 10.833/2003, art. 75; RA, arts. 731 e 781)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- **A infração** (Lei 10.833, art. 75; RA, art. 731): multa de <mark>R$ 15.000</mark> ao transportador, de passageiros ou de carga, em viagem **doméstica ou internacional**, que leve mercadoria sujeita a perdimento **sem identificar o dono** ou quando as características ou a quantidade dos volumes **evidenciam** a mercadoria sujeita a perdimento. Sobe para <mark>R$ 30.000</mark> na **reincidência** com o mesmo veículo ou com **veículo modificado** para transportar ou ocultar (§ 5º).
+- **A infração** (Lei 10.833, art. 75; RA, art. 731): multa de <mark>R$ 15.000</mark> ao transportador, de passageiros ou de carga, em viagem **doméstica ou internacional**, que leve mercadoria sujeita a perdimento **sem identificar o dono** ou quando as características ou a quantidade dos volumes **evidenciam** a mercadoria sujeita a perdimento. Sobe para <mark>R$ 30.000</mark> em **duas hipóteses independentes** (§ 5º): **reincidência** com o mesmo veículo (I) **ou** **modificação do veículo** para transportar ou ocultar mercadoria (II). A modificação não exige reincidência.
 - **Por que multa e não perdimento:** o perdimento direto do veículo só cabe se ele for **do responsável pela infração**; sem a responsabilidade do proprietário, cabe a multa (p. 7). A multa não se aplica quando o veículo já está sujeito ao perdimento do DL 37, art. 104, V (§ 6º).
 - **Retenção** (§ 1º): no transporte **rodoviário**, o veículo fica **retido até o recolhimento** da multa ou o deferimento da impugnação ou do recurso, <mark>ainda que o infrator não seja o proprietário</mark> (§ 2º; RA, art. 781, § 1º). Multa e retenção vão em **um só processo**: auto de infração + termo de retenção (RA, art. 781, § 2º).
 - **Rito (Lei 14.651/2023):** impugnação em **20 dias** da ciência da multa (§ 3º) → 1ª instância (§ 3º-A) → desfavorável: recurso em **20 dias** (§ 3º-D); o veículo <mark>fica retido até a decisão final</mark> (§ 3º-B). Segundo o PDF, julga o **CEJUL** (p. 7–8).
 - **Os 45 dias** (§ 4º): sem impugnação (**revel**), conta-se **da aplicação da multa**; com decisão desfavorável definitiva, **da ciência** dela. Não pago no prazo → **dano ao Erário** → a multa <mark>converte-se em perdimento do veículo</mark> (RA, art. 688, VII). Pago, ou decisão favorável → veículo **devolvido**.
 - **Relevação** (§ 7º): enquanto não consumada a destinação, paga-se <mark>2 vezes a multa</mark>.
 - **Representação** (§§ 8º e 9º): a RFB representa o transportador ao órgão do transporte terrestre; as autorizações de viagem internacional ou por zona de vigilância são **canceladas** e ficam vedadas por **2 anos**.
-- **Veículo não localizado** (RA, art. 781, §§ 9º e 10): o processo corre só para a multa; achado o veículo antes dos 45 dias, retém-se.
+- **Veículo não localizado** (RA, art. 781, §§ 9º e 10): o processo corre só para a multa; achado o veículo antes do **recolhimento da multa** ou da **decisão favorável** ao transportador, retém-se (§§ 4º e 10).
 
 > [!quote]- Texto literal: Lei 10.833/2003, art. 75, §§ 1º a 4º e 7º a 9º (Planalto)
 > § 1º Na hipótese de transporte rodoviário, o veículo será retido, na forma estabelecida pela Secretaria Especial da Receita Federal do Brasil do Ministério da Fazenda, até o recolhimento da multa ou o deferimento da impugnação ou do recurso. (Redação dada pela Lei nº 14.651, de 2023)
