@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-12-21
+atualizado: 2026-12-22
 cssclasses:
   - agenda
 ---
@@ -569,3 +569,8 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 
 > [!info]- Desempenho (16/12, /aula de GATT e OMC)
 > **7 de 9** (78%): L1 2/3, L2 3/3, L3 2/3. Antes, no /slot S3 (P3), 8 de 15 na matéria e 3 de 8 em GATT e OMC. Padrão: **sujeito trocado** (2 na aula: "todos os países" no lugar de "todos os membros"; Conselho Geral no lugar da Conferência Ministerial). Na nação mais favorecida errou para os dois lados no mesmo dia: restrita demais na bateria, ampla demais na aula. Funcionou: separar "quem recebeu a vantagem" de "quem tem direito à extensão" e a linha do tempo do GATT à OMC. Nenhuma ilusão de saber; 7 de 9 sem marca de confiança. Causas não informadas. Acertos do mesmo dia: confirmar em outro.
+
+## Material para venda (reescrita da Aduaneira)
+
+> [!todo] Próxima sessão
+> **Começa na segunda, 29/03/2027**, oito dias depois da prova. Bloco 1, *Infrações e penalidades aduaneiras*, com `/reescrever-fonte-primaria`: pedir a tabela, aprovar e só então gravar. Fila completa em [[Plano de ação RFB#Reescrita para venda: Legislação Aduaneira (começa em 29/03/2027)]]. Antes de vender: jurídico da Marinha e contador.

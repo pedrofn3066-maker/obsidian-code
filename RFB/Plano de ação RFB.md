@@ -2,7 +2,7 @@
 tipo: plano
 concurso: RFB
 banca: FGV
-atualizado: 2026-12-18
+atualizado: 2026-12-22
 ---
 
 # Plano de ação RFB
@@ -127,6 +127,32 @@ Fonte: conteúdo programático provisório de auditor-fiscal (Receita, 27/11/202
 - [x] Raciocínio Lógico-Matemático (8 questões em 2023; Estratégia RFB, 25 PDFs convertidos em `inbox/RFB/Raciocinio-Logico-Matematico/md/`, **10/10 fichas `fichado` em 13/12/2026**): **09/12/2026:** PDF 4 gravado em `#### Equivalências Lógicas`. **13/12/2026:** todas as 10 fichas absorvidas em `P1 - Raciocínio Lógico` (**788 FGV únicas**): Ficha 01 (43 FGV), Ficha 02 (36 FGV), Ficha 03 (42 FGV, novo `#### Diagramas Lógicos e Lógica de Primeira Ordem`), Ficha 04 (126 FGV), Ficha 05 (33 FGV), Ficha 06 (167 FGV, novo `#### Unidades de Medida`), Ficha 07 (114 FGV, novo `### - Juros Simples e Compostos;`), Ficha 08 (93 FGV, Geometria Plana/Espacial e Plano Cartesiano preenchidos, fechando Q26 AFRFB 2023), Ficha 09 (114 FGV, Combinatória + `#### Probabilidade Básica` com ponte para `P1 - Estatística`) e Ficha 10 (20 FGV, novo `#### Diagramas, Tabelas e Gráficos`). ✅ 2026-12-13
 - [x] Estatística (6 questões; Estatística RFB, 17 PDFs convertidos em `inbox/RFB/Estatistica/md/`, **10/10 fichas `fichado` em 13/12/2026**): nota [[P1 - Estatística]] recalibrada para FGV (+ ponte em [[P2 - Estatística Aplicada]]): [[03 - Medidas de Dispersão]] (28 FGV, Q27), [[05 - Variáveis Aleatórias e Distribuições Discretas]] (73 FGV, Q29), [[06 - Distribuições Contínuas]] (53 FGV, Q30), [[08 - Estimação Pontual e Intervalar e Testes de Hipóteses]] (96 FGV, Q31), [[01 - Apresentação de Dados (Tabelas, Gráficos e Distribuição de Frequências)]] (14 FGV), [[02 - Medidas de Posição (Médias, Separatrizes e Moda)]] (74 FGV), [[04 - Análise Combinatória e Probabilidade (Estatística)]] (65 FGV de Probabilidade fechando Q28 + ponte Combinatória para RLM), [[07 - Amostragem e Lei dos Grandes Números]] (31 FGV), [[09 - Correlação e Regressão Linear]] (40 FGV + novo `### Regressão Linear Múltipla, Variáveis Dummy e Regressão Logística`, fechando Q32) e [[10 - Séries Temporais]] (15 FGV + novo `## Séries Temporais`). ✅ 2026-12-13
 - [x] Fluência de Dados (10 questões; Estratégia RFB, 24 PDFs convertidos em `inbox/RFB/Fluencia-Dados/md/` em 13/12/2026, sem os PDFs 2, 7, 9 e 20; **11/11 fichas `fichado` em 13/12/2026**): [[01 - Segurança da Informação, Engenharia Social e Classificação da Informação]] (103 FGV), [[02 - Computação em Nuvem e Plataformas]] (14 FGV + Q74), [[03 - Linguagens de Programação - Python e R]] (15 FGV, Q76 e Q78), [[04 - Fluência e Governança de Dados]] (23 FGV), [[05 - Bancos de Dados, Modelagem e Modelo Relacional]] (81 FGV), [[06 - Linguagem SQL]] (61 FGV, Q77 e Q80), [[07 - ETL, Análise de Dados e Big Data]] (107 FGV), [[08 - Bancos de Dados Não Relacionais (NoSQL)]] (37 FGV, Q79), [[09 - Ciência de Dados, Inteligência Artificial e Aprendizado de Máquina]] (74 FGV, Q72 e Q73), [[10 - Processamento de Linguagem Natural]] (31 FGV, Q75) e [[11 - Microsoft Fabric e Versionamento de Código]] (`## Microsoft Fabric` em `P2 - Fluência de Dados CD`, 0 FGV no PDF 27; `## Versionamento de Código: Git e GitLab` em `P2 - Fluência de Dados BD`, 3 `###`, 3 lupas e 14 FGV únicas). ✅ 2026-12-13
+
+## Reescrita para venda: Legislação Aduaneira (começa em 29/03/2027)
+
+Pedido de 22/12/2026. Meta: levar as 130 seções da nota a texto próprio, escrito da fonte oficial, sem a organização nem as questões do curso. Situação: **6 de 130 prontas**. Lista seção por seção em [[Venda - Triagem Legislação Aduaneira]]. Fica depois da prova (21/03/2027) para não tirar hora de estudo.
+
+**Antes de vender, resolver:**
+
+- [ ] Jurídico da Marinha: se o Pedro pode licenciar o material e receber por ele (Estatuto dos Militares, art. 29; CPM, art. 204). Resposta por escrito.
+- [ ] Contador: venda em nome da esposa, com contrato de licença, e o regime adequado (CPF, MEI ou outro).
+- [ ] Ler e reescrever a prévia do minimaterial com a própria voz (`Detalhes/Divulgação/Minimaterial/`).
+- [ ] Trocar a fonte New York por uma de uso comercial livre na versão final.
+
+**Fila, um bloco por vez** (das seções mais leves para as mais pesadas):
+
+- [x] **Bloco 0: AFRMM, Mercante, CBS/IBS, Seletivo e origem**: 6 seções escritas da lei, em prévia de 17 páginas (claro e escuro) ✅ 2026-12-22
+- [ ] **Bloco 1: Infrações e penalidades aduaneiras**: 20 seções (1 só para confirmar a origem, 14 leves, 5 pesadas), cerca de 8.600 palavras
+- [ ] **Bloco 2: Contencioso aduaneiro**: 12 seções (1 só para confirmar a origem, 6 leves, 5 pesadas), cerca de 5.600 palavras
+- [ ] **Bloco 3: Controle aduaneiro de mercadorias, decadência e prescrição**: 17 seções (8 leves, 9 pesadas), cerca de 9.300 palavras
+- [ ] **Bloco 4: Tributos incidentes sobre o comércio exterior**: 21 seções (2 leves, 19 pesadas), cerca de 10.600 palavras
+- [ ] **Bloco 5: Jurisdição aduaneira e controle aduaneiro de veículos**: 14 seções (2 leves, 12 pesadas), cerca de 5.400 palavras
+- [ ] **Bloco 6: Regimes aduaneiros aplicados em áreas especiais**: 12 seções (5 leves, 7 pesadas), cerca de 5.900 palavras
+- [ ] **Bloco 7: Regimes aduaneiros especiais**: 28 seções (2 leves, 26 pesadas), cerca de 13.300 palavras
+
+**Como fazer cada bloco:** `/reescrever-fonte-primaria`, com a tabela proposta e aprovada antes de gravar. (1) conferir na fonte oficial o que está *Só pelo PDF*; (2) escrever do dispositivo, com o PDF do curso fechado; (3) trocar exemplos e questões por inéditos; (4) rever a triagem do bloco e marcar aqui. O que não tiver fonte oficial fica fora do material.
+
+**Depois da Aduaneira:** repetir a triagem nas outras específicas de peso 2 antes de prometer qualquer uma. Contar menções ao curso não basta: ver o *Lastro* de cada seção.
 
 ## Fase 2: banca FGV
 
