@@ -20,7 +20,7 @@ tags:
 
 ### 21/12
 
-> [!calendar]- 📅 21/12/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 21/12/2026 (7 dúvidas · clique para expandir)
 > > [!question]- 21/12 09:19 · Comércio Internacional · Treino de Protocolo de Olivos pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — acesso direto ao TPR só por acordo expresso; ex aequo et bono sem recurso
 > > Brasil e Paraguai estão numa controvérsia sobre a aplicação de uma Decisão do CMC, e as negociações diretas não deram resultado. Com base no Protocolo de Olivos, **é correto afirmar** que:
 > >
@@ -78,6 +78,148 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]]
 > > > **Fonte:** `MATERIAS/P2 - Comércio Internacional.md:1241` e `:1245` · Decreto 8.058/2013, art. 7º
+>
+> > [!question]- 21/12 22:49 · Comércio Internacional · Treino de margem de dumping pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — a margem relativa divide pelo preço de exportação, não pelo valor normal
+> > Um produto tem valor normal de US$ 60 e é exportado ao Brasil por US$ 50, em bases comparáveis. As margens de dumping absoluta e relativa são, respectivamente:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">US$ 10 e 16,7%.</mark>
+> > (B) US$ 10 e 10%.
+> > (C) <mark style="background:#affad1">US$ 10 e 20%.</mark>
+> > (D) US$ 50 e 83,3%.
+> > (E) US$ 60 e 120%.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Margem absoluta: 60 − 50 = ==US$ 10==. Margem relativa: 10 ÷ 50 = ==20%==, porque o divisor é o **preço de exportação**. **(A)** divide por 60, o valor normal.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Margem | Conta | Resultado |
+> > > | --- | --- | --- |
+> > > | absoluta | valor normal − preço de exportação | 60 − 50 = US$ 10 |
+> > > | relativa | margem absoluta ÷ preço de exportação | 10 ÷ 50 = 20% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Oferecer o percentual sobre o valor normal (16,7%) como distrator.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Valor normal, preço de exportação e margem de dumping (Decreto 8.058/2013, arts. 8º, 14, 15, 31, § 1º, e 78)]]
+> > > **Fonte:** `MATERIAS/P2 - Comércio Internacional.md:1293` e `:1322` · Decreto 8.058/2013, art. 31, § 1º
+>
+> > [!question]- 21/12 22:49 · Comércio Internacional · Treino de cobrança documentária: papel do banco pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — na cobrança o banco só cobra; quem garante é o banco da carta de crédito
+> > Um exportador brasileiro vende máquinas em cobrança documentária à vista. Nessa modalidade, é **correto** afirmar que o banco na praça do importador:
+> >
+> > (A) <mark style="background:#affad1">entrega os documentos ao importador só depois do pagamento, mas não garante que ele pagará.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">garante o pagamento ao exportador, se os documentos estiverem conformes.</mark>
+> > (C) entrega os documentos contra o aceite da cambial.
+> > (D) não participa, porque os documentos vão direto do exportador ao importador.
+> > (E) atua como banco contratado pelo importador, que é o cliente da operação.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na cobrança, o banco ==retém os documentos== até o pagamento (à vista) ou o aceite (a prazo), mas ==não garante== que o importador pague. **(B)** descreve a carta de crédito.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Cobrança documentária | Carta de crédito |
+> > > | --- | --- | --- |
+> > > | cliente do banco | exportador | importador |
+> > > | banco garante o pagamento? | não | sim (emitente e confirmador) |
+> > > | custo | menor | maior |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Dar ao banco cobrador a garantia que só existe na carta de crédito.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]]
+> > > **Fonte:** `MATERIAS/P2 - Comércio Internacional.md:2369` a `:2373` (só pelo PDF)
+>
+> > [!question]- 21/12 22:49 · Comércio Internacional · Treino de carta de crédito: autonomia pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — a briga sobre o contrato não suspende a carta de crédito
+> > Um importador discute em juízo o contrato de compra e venda e pede ao banco emitente que não pague a carta de crédito. O exportador apresentou todos os documentos conformes. O banco emitente:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">deve suspender o pagamento até a decisão judicial sobre o contrato.</mark>
+> > (B) deve inspecionar a mercadoria antes de pagar.
+> > (C) <mark style="background:#affad1">deve pagar, porque a carta de crédito é autônoma em relação ao contrato.</mark>
+> > (D) só deve pagar se o banco avisador não o fizer.
+> > (E) pode revogar a carta, a pedido do importador.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A carta de crédito é ==independente do contrato comercial==: subsiste mesmo com ele questionado em juízo. Documentos conformes, o emitente ==paga==. **(A)** amarra a carta ao contrato.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Banco | Obrigado a pagar? |
+> > > | --- | --- |
+> > > | emitente | sim, desde a emissão |
+> > > | confirmador | sim, por obrigação própria |
+> > > | avisador | não |
+> > > | designado | não, salvo se confirmar |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Usar o processo sobre o contrato como motivo para parar o pagamento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause]]
+> > > **Fonte:** `MATERIAS/P2 - Comércio Internacional.md:2392` e `:2401` (só pelo PDF; UCP 600 não conferida na fonte)
+>
+> > [!question]- 21/12 22:49 · Comércio Internacional · Treino de câmbio pronto × futuro pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — acima de 2 dias úteis é câmbio futuro; taxa na contratação, IOF na liquidação
+> > Uma empresa contrata hoje a compra de dólares para pagar uma importação, com liquidação em cinco dias úteis. Nessa operação:
+> >
+> > (A) o câmbio é pronto, e a taxa é definida na contratação.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">o câmbio é pronto, e o IOF é devido na contratação.</mark>
+> > (C) o câmbio é futuro, e a taxa só é definida na liquidação.
+> > (D) o câmbio é futuro, e o IOF é devido na contratação.
+> > (E) <mark style="background:#affad1">o câmbio é futuro, a taxa é definida na contratação e o IOF é devido na liquidação.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Cinco dias úteis passam de <span class="g-prazo">2 dias úteis</span>: câmbio ==futuro==. A taxa é travada na **contratação**; o IOF é devido na ==liquidação== (RIOF, art. 11, parágrafo único). **(B)** erra os dois pontos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | O que acontece |
+> > > | --- | --- |
+> > > | contratação | define-se a taxa de câmbio |
+> > > | liquidação | entregam-se as moedas e o IOF é devido |
+> > > | até 2 dias úteis entre as duas | câmbio pronto |
+> > > | mais de 2 dias úteis | câmbio futuro |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o momento da taxa pelo momento do IOF.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]
+> > > **Fonte:** `MATERIAS/P2 - Comércio Internacional.md:2211` e `:2219` · Decreto 6.306/2007, art. 11, parágrafo único
+>
+> > [!question]- 21/12 22:49 · Comércio Internacional · Treino de especificidade do subsídio pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — critério objetivo e automático tira a especificidade; meta de exportação torna o subsídio proibido e específico
+> > Segundo o Decreto 10.839/2021, **não** é específico o subsídio concedido:
+> >
+> > (A) só às empresas do setor siderúrgico, por limitação expressa da lei.
+> > (B) só às empresas instaladas em determinada região geográfica delimitada.
+> > (C) <mark style="background:#affad1">a toda empresa com até cem empregados, de forma automática e por critério objetivo previsto em lei.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">às empresas que atingirem certa meta de exportação.</mark>
+> > (E) às empresas que usarem insumos nacionais em vez de importados.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Critério ==objetivo, horizontal e automático== (como o número de empregados) afasta a especificidade (art. 10, II e § 1º). **(D)** é subsídio ligado ao desempenho exportador: é ==proibido== e, por isso, considerado específico (art. 13, I e § 3º).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Subsídio | Específico? |
+> > > | --- | --- |
+> > > | limitado a um setor ou empresa | sim (art. 10, I) |
+> > > | limitado a uma região delimitada | sim (art. 11) |
+> > > | ligado à exportação ou ao uso de insumo nacional | sim, por ser proibido (art. 13, § 3º) |
+> > > | por número de empregados, automático | não (art. 10, II e § 1º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Meta de exportação parece critério objetivo, mas é o caso clássico de subsídio proibido.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)]]
+> > > **Fonte:** `MATERIAS/P2 - Comércio Internacional.md:1541`, `:1546` e `:1549` · Decreto 10.839/2021, arts. 10, 11 e 13
 
 ### 20/12
 

@@ -40,6 +40,78 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] — `MATERIAS/P2 - Comércio Internacional.md:1241` e `:1245` · Decreto 8.058/2013, art. 7º
 
+> [!question]- 21/12/2026 · P2 - Comércio Internacional · a margem relativa divide pelo preço de exportação, não pelo valor normal (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> O direito é cobrado sobre o que ==entra no Brasil==, então a conta usa o preço de exportação embaixo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Margem | Conta | Resultado |
+> > | --- | --- | --- |
+> > | absoluta | valor normal − preço de exportação | 60 − 50 = US$ 10 |
+> > | relativa | margem absoluta ÷ preço de exportação | 10 ÷ 50 = 20% |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Valor normal, preço de exportação e margem de dumping (Decreto 8.058/2013, arts. 8º, 14, 15, 31, § 1º, e 78)]] — `MATERIAS/P2 - Comércio Internacional.md:1293` e `:1322` · Decreto 8.058/2013, art. 31, § 1º
+
+> [!question]- 21/12/2026 · P2 - Comércio Internacional · na cobrança o banco só cobra; quem garante é o banco da carta de crédito (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> Cobrança: o banco é ==cobrador==. Carta de crédito: o banco é ==devedor==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Cobrança documentária | Carta de crédito |
+> > | --- | --- | --- |
+> > | cliente do banco | exportador | importador |
+> > | banco garante o pagamento? | não | sim (emitente e confirmador) |
+> > | custo | menor | maior |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]] — `MATERIAS/P2 - Comércio Internacional.md:2369` a `:2373` (só pelo PDF)
+
+> [!question]- 21/12/2026 · P2 - Comércio Internacional · a briga sobre o contrato não suspende a carta de crédito (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> O banco olha ==documentos==, não a mercadoria nem o contrato. É isso que dá segurança ao exportador.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Banco | Obrigado a pagar? |
+> > | --- | --- |
+> > | emitente | sim, desde a emissão |
+> > | confirmador | sim, por obrigação própria |
+> > | avisador | não |
+> > | designado | não, salvo se confirmar |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause]] — `MATERIAS/P2 - Comércio Internacional.md:2392` e `:2401` (só pelo PDF; UCP 600 não conferida na fonte)
+
+> [!question]- 21/12/2026 · P2 - Comércio Internacional · acima de 2 dias úteis é câmbio futuro; taxa na contratação, IOF na liquidação (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> Contratar ==trava o preço==; liquidar ==entrega a moeda==. O IOF nasce da entrega.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | O que acontece |
+> > | --- | --- |
+> > | contratação | define-se a taxa de câmbio |
+> > | liquidação | entregam-se as moedas e o IOF é devido |
+> > | até 2 dias úteis entre as duas | câmbio pronto |
+> > | mais de 2 dias úteis | câmbio futuro |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] — `MATERIAS/P2 - Comércio Internacional.md:2211` e `:2219` · Decreto 6.306/2007, art. 11, parágrafo único
+
+> [!question]- 21/12/2026 · P2 - Comércio Internacional · critério objetivo e automático tira a especificidade; meta de exportação torna o subsídio proibido e específico (análise enxuta do lote P6 da /slot S6)
+> **Explicação do Tutor:**
+> Pergunte: ==qualquer empresa do país consegue==, só cumprindo o critério? Se sim, não é específico. Exportação e conteúdo nacional ficam fora dessa conta: são proibidos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Subsídio | Específico? |
+> > | --- | --- |
+> > | limitado a um setor ou empresa | sim (art. 10, I) |
+> > | limitado a uma região delimitada | sim (art. 11) |
+> > | ligado à exportação ou ao uso de insumo nacional | sim, por ser proibido (art. 13, § 3º) |
+> > | por número de empregados, automático | não (art. 10, II e § 1º) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)]] — `MATERIAS/P2 - Comércio Internacional.md:1541`, `:1546` e `:1549` · Decreto 10.839/2021, arts. 10, 11 e 13
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P2 - Comércio Internacional · objetivos do AFC (análise enxuta do lote SM2 da /simulado)

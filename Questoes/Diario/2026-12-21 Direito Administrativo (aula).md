@@ -5,9 +5,10 @@ materia: "Direito Administrativo"
 bloco: "Const./Adm./Civil/Penal"
 assuntos:
   - "Formalização dos contratos (arts. 89 a 95)"
+  - "Sujeitos passivo e ativo (arts. 1º a 3º, 8º e 8º-A)"
 slot:
-total: 2
-acertos: 0
+total: 5
+acertos: 3
 tempo_min:
 erro_tipo: desconhecimento
 banca: FGV

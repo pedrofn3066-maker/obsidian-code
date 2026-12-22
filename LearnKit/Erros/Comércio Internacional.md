@@ -202,16 +202,6 @@ O | (D) segundo o GATT, países que protegem o consumidor podem aceitar o dumpin
 O | (E) a aplicação de direitos antidumping é obrigatória, para proteger o mercado produtor. |
 I | Você marcou C; gabarito B. Causa: não sabia. Dumping é prática do exportador estrangeiro: vender abaixo do valor normal. O predatório baixa o preço para eliminar a concorrência no país importador e, dominado o mercado, subir os preços (preço de monopólio). A (C) troca o agente: põe a redução de preço nos produtores locais, que reagem, mas não praticam dumping. E o antidumping é facultativo (E errada). Fonte: MATERIAS/P2 - Comércio Internacional.md:1248 e 1139. [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] |
 
-^learnkit-427982200
-T | 20/12 14:21 · desconto comercial sem teto |
-MCQ | A Hidro Norte Importadora comprou de fabricante italiano 20 bombas centrífugas com desconto de 4% sobre o preço normal, por ser cliente antiga. Na fiscalização, a autoridade aduaneira recusou o desconto e cobrou os tributos sobre o preço cheio. Essa exigência da Receita: |
-A | (E) não está correta, porque o percentual é razoável, e cabe à Receita provar eventual subfaturamento. |
-O | (A) está correta, porque o Acordo de Valoração Aduaneira limita o desconto a no máximo 2%. |
-O | (B) está correta, porque os valores divergem dos preços de outras operações idênticas. |
-O | (C) está correta, porque, embora o AVA não limite o desconto, 4% não é razoável. |
-O | (D) não está correta, porque o GATT tem entre seus objetivos a liberdade de comércio. |
-I | Você marcou A; gabarito E. Causa: não sabia. O desconto comercial da própria operação reduz o valor aduaneiro, e o AVA não fixa teto percentual. A simples divergência de preço não basta: se a Receita suspeita de subfaturamento, o ônus da prova é dela. O limite de 2% da (A) não existe no acordo. (Não confunda com os 2% do de minimis do antidumping.) Fonte: MATERIAS/P2 - Comércio Internacional.md:2772 e 2820 (AVA, art. 1º; RA, arts. 76 e 86). [[P2 - Comércio Internacional#Valor aduaneiro: ajustes do art. 8º do AVA, parcelas integrantes e excluídas, capatazia (Decreto 11.090/2022), descontos e juros (RA, arts. 77 a 81)]] |
-
 ^learnkit-921188802
 T | 20/12 16:38 · ex aequo et bono não sobe ao TPR |
 MCQ | Num litígio do Mercosul, as partes acordaram que o Tribunal Arbitral Ad Hoc julgaria ex aequo et bono. Proferido o laudo, a parte vencida quer recorrer ao Tribunal Permanente de Revisão. É correto afirmar que |
@@ -250,3 +240,48 @@ O | (B) basta o dumping para aplicar o direito antidumping, sem prova de dano. |
 O | (D) exige prova da intenção do exportador de dominar o mercado. |
 O | (E) é proibido em si, como prática desleal, independentemente dos efeitos. |
 I | Você marcou E; gabarito C. Causa: não sabia. Dumping é exportar a preço inferior ao valor normal, inclusive sob drawback (Decreto 8.058/2013, art. 7º). **(E)** erra porque ele não é proibido em si: só é condenável com dano e nexo causal. Fonte: `MATERIAS/P2 - Comércio Internacional.md:1241` e `:1245` · Decreto 8.058/2013, art. 7º. [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] |
+
+T | 21/12 22:49 · acima de 2 dias úteis é câmbio futuro; taxa na contratação, IOF na liquidação |
+MCQ | Uma empresa contrata hoje a compra de dólares para pagar uma importação, com liquidação em cinco dias úteis. Nessa operação: |
+A | (E) o câmbio é futuro, a taxa é definida na contratação e o IOF é devido na liquidação. |
+O | (A) o câmbio é pronto, e a taxa é definida na contratação. |
+O | (B) o câmbio é pronto, e o IOF é devido na contratação. |
+O | (C) o câmbio é futuro, e a taxa só é definida na liquidação. |
+O | (D) o câmbio é futuro, e o IOF é devido na contratação. |
+I | Você marcou B; gabarito E. Causa: não sabia. Cinco dias úteis passam de 2 dias úteis: câmbio futuro. A taxa é travada na **contratação**; o IOF é devido na liquidação (RIOF, art. 11, parágrafo único). **(B)** erra os dois pontos. Fonte: `MATERIAS/P2 - Comércio Internacional.md:2211` e `:2219` · Decreto 6.306/2007, art. 11, parágrafo único. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
+
+T | 21/12 22:49 · a margem relativa divide pelo preço de exportação, não pelo valor normal |
+MCQ | Um produto tem valor normal de US$ 60 e é exportado ao Brasil por US$ 50, em bases comparáveis. As margens de dumping absoluta e relativa são, respectivamente: |
+A | (C) US$ 10 e 20%. |
+O | (A) US$ 10 e 16,7%. |
+O | (B) US$ 10 e 10%. |
+O | (D) US$ 50 e 83,3%. |
+O | (E) US$ 60 e 120%. |
+I | Você marcou A; gabarito C. Causa: não sabia. Margem absoluta: 60 − 50 = US$ 10. Margem relativa: 10 ÷ 50 = 20%, porque o divisor é o **preço de exportação**. **(A)** divide por 60, o valor normal. Fonte: `MATERIAS/P2 - Comércio Internacional.md:1293` e `:1322` · Decreto 8.058/2013, art. 31, § 1º. [[P2 - Comércio Internacional#Valor normal, preço de exportação e margem de dumping (Decreto 8.058/2013, arts. 8º, 14, 15, 31, § 1º, e 78)]] |
+
+T | 21/12 22:49 · critério objetivo e automático tira a especificidade; meta de exportação torna o subsídio proibido e específico |
+MCQ | Segundo o Decreto 10.839/2021, **não** é específico o subsídio concedido: |
+A | (C) a toda empresa com até cem empregados, de forma automática e por critério objetivo previsto em lei. |
+O | (A) só às empresas do setor siderúrgico, por limitação expressa da lei. |
+O | (B) só às empresas instaladas em determinada região geográfica delimitada. |
+O | (D) às empresas que atingirem certa meta de exportação. |
+O | (E) às empresas que usarem insumos nacionais em vez de importados. |
+I | Você marcou D; gabarito C. Causa: não sabia. Critério objetivo, horizontal e automático (como o número de empregados) afasta a especificidade (art. 10, II e § 1º). **(D)** é subsídio ligado ao desempenho exportador: é proibido e, por isso, considerado específico (art. 13, I e § 3º). Fonte: `MATERIAS/P2 - Comércio Internacional.md:1541`, `:1546` e `:1549` · Decreto 10.839/2021, arts. 10, 11 e 13. [[P2 - Comércio Internacional#Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)]] |
+
+T | 21/12 22:49 · na cobrança o banco só cobra; quem garante é o banco da carta de crédito |
+MCQ | Um exportador brasileiro vende máquinas em cobrança documentária à vista. Nessa modalidade, é **correto** afirmar que o banco na praça do importador: |
+A | (A) entrega os documentos ao importador só depois do pagamento, mas não garante que ele pagará. |
+O | (B) garante o pagamento ao exportador, se os documentos estiverem conformes. |
+O | (C) entrega os documentos contra o aceite da cambial. |
+O | (D) não participa, porque os documentos vão direto do exportador ao importador. |
+O | (E) atua como banco contratado pelo importador, que é o cliente da operação. |
+I | Você marcou B; gabarito A. Causa: não sabia. Na cobrança, o banco retém os documentos até o pagamento (à vista) ou o aceite (a prazo), mas não garante que o importador pague. **(B)** descreve a carta de crédito. Fonte: `MATERIAS/P2 - Comércio Internacional.md:2369` a `:2373` (só pelo PDF). [[P2 - Comércio Internacional#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]] |
+
+T | 21/12 22:49 · a briga sobre o contrato não suspende a carta de crédito |
+MCQ | Um importador discute em juízo o contrato de compra e venda e pede ao banco emitente que não pague a carta de crédito. O exportador apresentou todos os documentos conformes. O banco emitente: |
+A | (C) deve pagar, porque a carta de crédito é autônoma em relação ao contrato. |
+O | (A) deve suspender o pagamento até a decisão judicial sobre o contrato. |
+O | (B) deve inspecionar a mercadoria antes de pagar. |
+O | (D) só deve pagar se o banco avisador não o fizer. |
+O | (E) pode revogar a carta, a pedido do importador. |
+I | Você marcou A; gabarito C. Causa: não sabia. A carta de crédito é independente do contrato comercial: subsiste mesmo com ele questionado em juízo. Documentos conformes, o emitente paga. **(A)** amarra a carta ao contrato. Fonte: `MATERIAS/P2 - Comércio Internacional.md:2392` e `:2401` (só pelo PDF; UCP 600 não conferida na fonte). [[P2 - Comércio Internacional#Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause]] |

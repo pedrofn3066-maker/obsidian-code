@@ -32,7 +32,7 @@ tags:
 
 ### 21/12
 
-> [!calendar]- 📅 21/12/2026 (4 dúvidas · clique para expandir)
+> [!calendar]- 📅 21/12/2026 (6 dúvidas · clique para expandir)
 > > [!question]- 21/12 09:36 · Auditoria · Treino de métodos de seleção da amostra (NBC TA 530) pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — seleção ao acaso não serve à amostragem estatística; bloco em geral inadequado
 > > A equipe de auditoria discute os métodos de seleção de amostra da NBC TA 530. **É correto afirmar** que:
 > >
@@ -150,6 +150,63 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Auditoria#Testes de superavaliação e subavaliação]]
 > > > **Fonte:** `MATERIAS/P1 - Auditoria.md:2310` · FGV 2021 SEFAZ-ES AFRE Q58 (gab. A oficial na prova; aqui reordenada para E)
+>
+> > [!question]- 21/12 23:32 · Auditoria · Treino de que teste vai com qual conta pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — Bancos se confere com extratos; cut-off de vendas é de Clientes (mesmo erro da bateria da tarde)
+> > Os testes mais adequados para as contas Caixa, Bancos e Fornecedores são, nessa ordem:
+> >
+> > (A) conferência com extratos, contagem física e cálculo global.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">contagem física, cut-off de vendas e liquidação subsequente.</mark>
+> > (C) liquidação subsequente, conferência com extratos e contagem física.
+> > (D) cálculo global, conferência com extratos e cut-off de vendas.
+> > (E) <mark style="background:#affad1">contagem física, conferência com extratos e liquidação subsequente.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O saldo de Bancos se confere com os ==extratos==. **(B)** acerta Caixa e Fornecedores, mas põe em Bancos o *cut-off* de vendas, que é teste de **Clientes**: verifica se a venda entrou no mês certo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Conta | Teste |
+> > > | --- | --- |
+> > > | Caixa | contagem física |
+> > > | Bancos | conferência com os extratos |
+> > > | Clientes | liquidação subsequente e cut-off de vendas |
+> > > | Fornecedores | liquidação subsequente |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Colocar em Bancos um teste que pertence a Clientes.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Que teste vai com qual conta]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:2319` a `:2324`
+>
+> > [!question]- 21/12 23:32 · Auditoria · Treino de parágrafo de ênfase × outros assuntos pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — ênfase: assunto que está nas demonstrações e não muda a opinião
+> > Sobre o parágrafo de ênfase, avalie: I. Refere-se à informação que resulta na modificação da opinião do auditor. II. Chama a atenção para assunto apresentado ou divulgado nas demonstrações, fundamental para a sua compreensão. III. Comunica assunto não apresentado nem divulgado nas demonstrações, relevante para o entendimento da auditoria. Está correto o que se afirma em:
+> >
+> > (A) I, II e III.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">I e III, apenas.</mark>
+> > (C) <mark style="background:#affad1">II, apenas.</mark>
+> > (D) II e III, apenas.
+> > (E) III, apenas.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Só a **II**: a ênfase destaca assunto que ==já está nas demonstrações== e é fundamental para compreendê-las. A **I** erra porque a ênfase ==não modifica a opinião==. A **III** descreve o parágrafo de *outros assuntos*.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Ênfase | Outros assuntos |
+> > > | --- | --- | --- |
+> > > | assunto está nas demonstrações? | sim | não |
+> > > | ajuda a entender | as demonstrações | a auditoria, o relatório |
+> > > | modifica a opinião? | não | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar a ênfase pelo parágrafo de outros assuntos ou dizer que ela muda a opinião.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]
+> > > **Fonte:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q76]] · NBC TA 706
 
 ### 20/12
 

@@ -23,6 +23,16 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
 >   * **Assunto:** dumping não é proibido em si; só é condenável com dano e nexo causal (lote P5 da /slot S4).
 >   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** a margem relativa divide pelo preço de exportação, não pelo valor normal (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** na cobrança o banco só cobra; quem garante é o banco da carta de crédito (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** a briga sobre o contrato não suspende a carta de crédito (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** acima de 2 dias úteis é câmbio futuro; taxa na contratação, IOF na liquidação (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** critério objetivo e automático tira a especificidade; meta de exportação torna o subsídio proibido e específico (lote P6 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
 >   * **Assunto:** limite da Limitada é só de importação; autarquia dispensada (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
@@ -53,6 +63,10 @@ tags:
 >   * **Assunto:** Bancos: conferência com os extratos; cut-off é de Clientes (vendas) (lote P4 da /slot S3).
 >   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
 >   * **Assunto:** empréstimo fictício gera juros inexistentes: despesa financeira superavaliada; passivo contingente não se reconhece (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** Bancos se confere com extratos; cut-off de vendas é de Clientes (mesmo erro da bateria da tarde) (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** ênfase: assunto que está nas demonstrações e não muda a opinião (lote P7 da /slot S5).
 >   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P1 - Administração Geral|P1 - Administração Geral]]
 >   * **Assunto:** TAP na iniciação autoriza o projeto; EAP é do planejamento (lote R4 da /revisao).

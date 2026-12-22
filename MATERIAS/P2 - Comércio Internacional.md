@@ -1290,7 +1290,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - o <mark>valor construído</mark>: custo de produção na origem + montante razoável de despesas gerais, administrativas, de comercialização e financeiras e **lucro**.
 - **País que não é economia de mercado** (art. 15; ex.: China, p. 20): valor normal pelo **país substituto** (preço interno, valor construído ou preço de exportação dele a outros países, **exceto o Brasil**) ou, em último caso, outro preço razoável, até o preço no mercado brasileiro ajustado. O <mark>status de economia de mercado é dado pela CAMEX</mark> (art. 4º).
 - **Preço de exportação** (p. 21): o recebido pelo produto exportado ao Brasil, **líquido** de tributos e descontos. Se produtor e exportador são associados, reconstrói-se a partir do preço do exportador; se o preço não for confiável (associação com o importador), constrói-se pelo preço de **revenda ao primeiro comprador independente** ou por "base razoável".
-- **Margem de dumping** (p. 22–23): absoluta **Md = Vn − Pe**; relativa **Mr = Md ÷ Pe**. Comparação **justa**: mesmo nível de comércio, em regra **ex fabrica**, datas próximas; média ponderada × média ponderada, ou transação a transação (p. 24).
+- **Margem de dumping** (p. 22–23): absoluta **Md = Vn − Pe**; relativa <mark style="background:rgba(255,0,0,0.25)">**Mr = Md ÷ Pe**</mark>. Comparação **justa**: mesmo nível de comércio, em regra **ex fabrica**, datas próximas; média ponderada × média ponderada, ou transação a transação (p. 24).
 - **De minimis:** margem relativa <mark>abaixo de 2%</mark> do preço de exportação → não se aplica direito (art. 31, § 1º; Acordo Antidumping, art. 5.8, pelo PDF, p. 25).
 - **Direito antidumping** (art. 78): montante em dinheiro <mark>igual ou inferior à margem</mark>; nunca acima (§ 2º). A regra é ser **inferior** sempre que um valor menor bastar para eliminar o dano (§ 1º, a *lesser duty rule*). Pode ser **ad valorem ou específico**, fixo ou variável, ou os dois; <mark>nunca cota</mark> (só a salvaguarda admite restrição quantitativa) (p. 25).
 
@@ -1538,7 +1538,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 - **Específico** (art. 10): dirigido a uma empresa ou indústria, ou a um grupo delas ("determinadas empresas"):
   - é específico se a lei ou a autoridade <mark>limita explicitamente</mark> o acesso a determinadas empresas (I);
-  - **não** é específico se o acesso depende de **critérios objetivos**, imparciais, econômicos e horizontais (número de empregados, porte), com elegibilidade **automática** e verificável (II e § 1º);
+  - **não** é específico se o acesso depende de **critérios objetivos**, <mark style="background:rgba(255,0,0,0.25)">imparciais, econômicos e horizontais</mark> (número de empregados, porte), com elegibilidade **automática** e verificável (II e § 1º);
   - mesmo sem especificidade aparente, pode ser específico **de fato**: uso por poucas empresas, uso predominante, parcela desproporcional, modo de exercer a discricionariedade (III).
 - **Regional** (art. 11): limitado a empresas de uma <mark>região geográfica delimitada</mark> é específico. **Alíquota tributária geral**, de qualquer nível de governo, não é subsídio específico (par. ún.).
 - **Prova:** a especificidade tem de ser fundamentada em **evidências positivas** (art. 12).
@@ -2216,7 +2216,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 > - **Passo a passo nas 3 pegadinhas clássicas:**
 >   1. **Desvalorização cambial:** se o dólar vai de R$ 5 para R$ 6, um produto de R$ 2.000 cai de US$ 400 para US$ 333,33 → **aumenta exportações** (e encarece importações). Para conter a alta do dólar, o BACEN **vende** dólares.
 >   2. **Repasse × cobertura (olhando do lado do BACEN):** **RE**passe = BACEN **RE**cebe/compra moeda estrangeira; **CO**bertura = BACEN **CO**bre a falta / **vende** moeda estrangeira ao mercado.
->   3. **Pronta × futura:** conta-se **2 dias úteis** da contratação — **≤ 2 dias úteis = pronta** (D+3 já é futura!); em ambas, a taxa é fixada na **contratação**, mas o **IOF-Câmbio** ocorre no ato da **liquidação** (`RIOF`, art. 11, parágrafo único).
+>   3. **Pronta × futura:** conta-se **2 dias úteis** da contratação — **≤ 2 dias úteis = pronta** (<mark style="background:rgba(255,0,0,0.25)">D+3 já é futura!</mark>); em ambas, a taxa é fixada na **contratação**, mas o **IOF-Câmbio** ocorre no ato da **liquidação** (`RIOF`, art. 11, parágrafo único).
 > - **Erro clássico:** achar que na operação futura a taxa só é definida na liquidação, ou confundir D+3 com operação pronta.
 
 > [!quote]- Texto literal — Decreto 6.306/2007 (RIOF), arts. 11 e 12 (Planalto — lastro da Q50 FGV 2023)
@@ -2370,7 +2370,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
     - **pagamento** (cobrança **à vista**); ou
     - **aceite da cambial** (cobrança **a prazo**).
   - Em seguida, o banco na praça do importador envia ordem de pagamento ao banco do exportador, que paga ao exportador.
-  - **Risco × custo:** mais segura para o exportador do que a remessa sem saque, porém **mais arriscada que a carta de crédito** (os bancos atuam como meros cobradores — não garantem o pagamento se o importador desistir/inadimplir); em contrapartida, é **mais barata** que a carta de crédito.
+  - **Risco × custo:** mais segura para o exportador do que a remessa sem saque, porém **mais arriscada que a carta de crédito** (<mark style="background:rgba(255,0,0,0.25)">os bancos atuam como meros cobradores</mark> — não garantem o pagamento se o importador desistir/inadimplir); em contrapartida, é **mais barata** que a carta de crédito.
 
 > [!tip] Lupa — Quadro comparativo das 4 modalidades de pagamento (como nunca errar questão situacional)
 > - **Ideia em uma frase:** escolha a modalidade cruzando **quem corre o maior risco**, **quem é o cliente do banco** e o **equilíbrio custo × urgência de caixa**.
@@ -2389,7 +2389,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 
 - **Conceito, segurança e custo (`10.5`, p. 15–19, `só pelo PDF`):** é a modalidade **mais segura** tanto para o exportador quanto para o importador e a de **custos mais elevados** (pela forte intervenção bancária). O **importador** (cliente do banco) pede ao Banco Emitente que emita um compromisso de pagamento em favor do **exportador** (beneficiário), condicionado ao cumprimento rigoroso dos termos e apresentação de documentos conformes.
 - **Princípios estruturais da carta de crédito:**
-  1. **Autonomia:** é independente do contrato comercial de compra e venda subjacente — <mark>subsiste mesmo se o contrato comercial estiver sendo questionado judicialmente</mark>.
+  1. **Autonomia:** <mark style="background:rgba(255,0,0,0.25)">é independente do contrato comercial de compra e venda subjacente</mark> — <mark>subsiste mesmo se o contrato comercial estiver sendo questionado judicialmente</mark>.
   2. **Formalidade documental:** o pagamento é feito **contra documentos conformes** (nunca contra mercadorias/serviços); **os bancos não inspecionam mercadorias**, apenas examinam minuciosamente os documentos.
   3. **Regime da `UCP 600` (Câmara de Comércio Internacional — CCI):** como a CCI é entidade privada, a `UCP 600` tem aplicação **facultativa** — só rege a carta de crédito se houver **menção expressa** no texto (uma vez mencionada, vincula as partes salvo modificação/exclusão expressa). Sob a `UCP 600`, as cartas de crédito são <mark>sempre compromissos irrevogáveis</mark>, mesmo sem indicação expressa.
 - **Os 7 atores da carta de crédito sob a `UCP 600` (p. 16–18):**

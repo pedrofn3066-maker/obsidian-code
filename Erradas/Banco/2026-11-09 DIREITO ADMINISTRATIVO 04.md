@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "avançado"
 lote: "P5"
 situacao: ainda errando
-volta_em: 2026-11-10
+volta_em: 2026-12-22
 erros_heading: 2
 ---
 # sem foro por prerrogativa; prefeito responde pelo DL 201 e pela LIA

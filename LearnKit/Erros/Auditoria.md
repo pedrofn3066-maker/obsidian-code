@@ -67,15 +67,23 @@ O | (D) dos registros contábeis fidedignos. |
 O | (E) do relatório de auditoria. |
 I | Você marcou A; gabarito B. A documentação de auditoria serve a várias finalidades adicionais (NBC TA 230 (R1), item 3), e os cinco itens do enunciado estão todos na lista da norma: apoiar a equipe no planejamento e na execução, apoiar direção e supervisão, permitir que a equipe seja responsabilizada, manter registro de assuntos recorrentes e permitir inspeções externas. **(A)** "papéis de trabalho" é o apelido usual da documentação de auditoria, mas a norma e o enunciado usam o termo documentação de auditoria. **(C)**, **(D)** e **(E)** não têm relação com a lista: planejamento, registros contábeis e relatório são outros objetos. Fonte: comentário do TEC; entrada recuperada em 17/12/2026 de uma cópia de trabalho de 22/10.. |
 
-^learnkit-926624273
-T | 20/12 13:49 · documentar tempestivamente |
-MCQ | Pela norma de auditoria sobre documentação, preparar documentação de auditoria suficiente e apropriada melhora a qualidade da auditoria quando isso é feito com: |
-A | (E) tempestividade. |
-O | (A) comparabilidade. |
-O | (B) materialidade. |
-O | (C) verificabilidade. |
-O | (D) conservadorismo. |
-I | Você marcou C; gabarito E. Causa: não sabia. A NBC TA 230 manda preparar a documentação tempestivamente: a feita depois do trabalho tende a ser menos precisa. A tempestividade é que melhora a qualidade e facilita a revisão antes do relatório. Verificabilidade (marcada) é característica qualitativa de melhoria da informação contábil (estrutura conceitual), não requisito da documentação de auditoria. Fonte: MATERIAS/P1 - Auditoria.md:859 (NBC TA 230). [[P1 - Auditoria#O que registrar e quando (NBC TA 230)]] |
+T | 15/11 17:30 · vouching parte do registro e testa existência |
+MCQ | O auditor seleciona lançamentos de vendas no razão e, para cada um, procura a nota fiscal e o comprovante de entrega. Esse procedimento |
+A | (D) é vouching e verifica a existência das transações registradas. |
+O | (A) é rastreamento e verifica a integridade dos registros. |
+O | (B) é vouching e verifica a integridade dos registros. |
+O | (C) é rastreamento e verifica a existência das transações registradas. |
+O | (E) é circularização, pois busca evidência produzida por terceiro independente. |
+I | Você marcou C; gabarito D. Partiu do registro (lançamento no razão) e foi ao documento: isso é vouching, e a pergunta que ele responde é "essa venda registrada existe de verdade?" (existência). Você acertou o objetivo e trocou o nome: rastreamento é o caminho inverso, do documento ao registro, e testa a integridade (tudo que aconteceu foi registrado?). Reincidência: em 06/10 você também trocou vouching por rastreamento. Fonte: MATERIAS/P1 - Auditoria.md:853-854. [[P1 - Auditoria#Rastreamento × vouching]] |
+
+T | 16/11 08:03 · vouching vai do registro ao documento e testa existência |
+MCQ | No procedimento de auditoria chamado *vouching*, o auditor: |
+A | (E) parte dos registros contábeis para os documentos de suporte e testa a existência. |
+O | (A) parte dos documentos de suporte para os registros contábeis e testa a integridade. |
+O | (B) parte dos documentos de suporte para os registros contábeis e testa a existência. |
+O | (C) confronta os saldos de duas datas para testar a competência. |
+O | (D) parte dos registros contábeis para os documentos e testa a integridade. |
+I | Você marcou B; gabarito E. *Vouching* parte do registro e busca o documento: o lançamento existe de verdade? Testa existência (superavaliação). O caminho inverso, do documento ao registro, é o rastreamento (integridade). **(B)** juntou a direção do rastreamento com a asserção do vouching. Fonte: `MATERIAS/P1 - Auditoria.md:856-857`. [[P1 - Auditoria#Rastreamento × vouching]] |
 
 ^learnkit-557935438
 T | 20/12 14:41 · métodos de seleção da NBC TA 530 |
@@ -123,3 +131,25 @@ O | (C) Fornecedores: contagem física. |
 O | (D) Aplicações financeiras: cálculo global da depreciação. |
 O | (E) Bancos: cut-off de vendas. |
 I | Você marcou E; gabarito B. Causa: não sabia. No quadro de Crepaldi, **Caixa** vai com contagem física e **Fornecedores** com liquidação subsequente. **(E)** troca a conta: Bancos se testa com a **conferência com os extratos**; o *cut-off* de vendas é teste de **Clientes**. Fonte: `MATERIAS/P1 - Auditoria.md:2320` · TEC, pp. 23 e 26–27 (Crepaldi). [[P1 - Auditoria#Que teste vai com qual conta]] |
+
+T | 21/12 23:32 · Bancos se confere com extratos; cut-off de vendas é de Clientes (mesmo erro da bateria da tarde) |
+MCQ | Os testes mais adequados para as contas Caixa, Bancos e Fornecedores são, nessa ordem: |
+A | (E) contagem física, conferência com extratos e liquidação subsequente. |
+O | (A) conferência com extratos, contagem física e cálculo global. |
+O | (B) contagem física, cut-off de vendas e liquidação subsequente. |
+O | (C) liquidação subsequente, conferência com extratos e contagem física. |
+O | (D) cálculo global, conferência com extratos e cut-off de vendas. |
+I | Você marcou B; gabarito E. Causa: desatenção. O saldo de Bancos se confere com os extratos. **(B)** acerta Caixa e Fornecedores, mas põe em Bancos o *cut-off* de vendas, que é teste de **Clientes**: verifica se a venda entrou no mês certo. Fonte: `MATERIAS/P1 - Auditoria.md:2319` a `:2324`. [[P1 - Auditoria#Que teste vai com qual conta]] |
+
+T | 21/12 23:32 · ênfase: assunto que está nas demonstrações e não muda a opinião |
+MCQ | Sobre o parágrafo de ênfase, avalie:
+I. Refere-se à informação que resulta na modificação da opinião do auditor.
+II. Chama a atenção para assunto apresentado ou divulgado nas demonstrações, fundamental para a sua compreensão.
+III. Comunica assunto não apresentado nem divulgado nas demonstrações, relevante para o entendimento da auditoria.
+Está correto o que se afirma em: |
+A | (C) II, apenas. |
+O | (A) I, II e III. |
+O | (B) I e III, apenas. |
+O | (D) II e III, apenas. |
+O | (E) III, apenas. |
+I | Você marcou B; gabarito C. Causa: não sabia. Só a **II**: a ênfase destaca assunto que já está nas demonstrações e é fundamental para compreendê-las. A **I** erra porque a ênfase não modifica a opinião. A **III** descreve o parágrafo de *outros assuntos*. Fonte: [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q76]] · NBC TA 706. [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] |

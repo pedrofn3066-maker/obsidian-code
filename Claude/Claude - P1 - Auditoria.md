@@ -72,6 +72,35 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P1 - Auditoria#Testes de superavaliação e subavaliação]] — `MATERIAS/P1 - Auditoria.md:2310` · FGV 2021 SEFAZ-ES AFRE Q58 (gab. A oficial na prova; aqui reordenada para E)
 
+> [!question]- 21/12/2026 · P1 - Auditoria · Bancos se confere com extratos; cut-off de vendas é de Clientes (mesmo erro da bateria da tarde) (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> Cada teste pede um documento: Bancos tem ==extrato==; venda tem ==nota fiscal com data==. Cut-off só faz sentido onde há venda.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Conta | Teste |
+> > | --- | --- |
+> > | Caixa | contagem física |
+> > | Bancos | conferência com os extratos |
+> > | Clientes | liquidação subsequente e cut-off de vendas |
+> > | Fornecedores | liquidação subsequente |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Que teste vai com qual conta]] — `MATERIAS/P1 - Auditoria.md:2319` a `:2324`
+
+> [!question]- 21/12/2026 · P1 - Auditoria · ênfase: assunto que está nas demonstrações e não muda a opinião (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> Ênfase = ==está lá, olhe para isto==. Outros assuntos = ==não está lá, mas saiba disto==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Ênfase | Outros assuntos |
+> > | --- | --- | --- |
+> > | assunto está nas demonstrações? | sim | não |
+> > | ajuda a entender | as demonstrações | a auditoria, o relatório |
+> > | modifica a opinião? | não | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] — [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q76]] · NBC TA 706
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P1 - Auditoria · contrapartida de cada lançamento no caixa (análise enxuta do lote SM3 da /simulado)
