@@ -1,6 +1,6 @@
 # Erros · Direito Previdenciário
 
-Gerado por `python3 PY/learnkit-erros.py` em 21/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 22/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-361573935
 T | 08/12 11:12 · cobertura = riscos, atendimento = pessoas; seletividade = escolha, distributividade = entrega |
@@ -116,16 +116,6 @@ O | (C) Renata precisa entrar com ação judicial contra o empregador para obrig
 O | (E) se o empregador não recolher a cota patronal, Renata pode perder o direito à aposentadoria. |
 I | Você marcou C; gabarito D. Causa: não sabia. Do segurado empregado, quem desconta, recolhe e informa é o empregador: ele declara à Previdência o vínculo e as remunerações. A cobrança do que faltou é da Receita Federal, por fiscalização e lançamento, não da empregada por ação judicial (C). A falha do empregador também não tira o direito de Renata ao benefício (E errada). Fonte: MATERIAS/P2 - Direito Previdenciário.md:2655 (Lei 8.212/1991, art. 32, III e IV). [[P2 - Direito Previdenciário#Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)]] |
 
-^learnkit-271256692
-T | 20/12 14:21 · PF equiparada a empresa |
-MCQ | Sobre as responsabilidades das sociedades empresárias e dos empregadores domésticos na Previdência Social, é correto afirmar que: |
-A | (D) pessoas físicas podem ser equiparadas a sociedades empresárias, nos termos da Lei 8.212/1991, e ficam sujeitas a encargos tributários semelhantes. |
-O | (A) as contribuições das sociedades empresárias e dos empregadores domésticos são calculadas da mesma forma, nos termos da Lei 8.212/1991. |
-O | (B) o empregador doméstico é segurado obrigatório do RGPS. |
-O | (C) todas as sociedades empresárias nacionais recolhem a cota patronal da mesma forma. |
-O | (E) o empregador doméstico deve recolher sua contribuição até o dia 30 do mês seguinte. |
-I | Você marcou B; gabarito D. Causa: não sabia. A lei equipara pessoas físicas a empresa para os encargos previdenciários: o contribuinte individual em relação a quem lhe presta serviço e a pessoa física dona de obra de construção civil, entre outros. Contratar empregada doméstica não faz do empregador segurado obrigatório (B): ele é contribuinte (cota patronal), e só é segurado se tiver atividade própria que o enquadre. Fonte: MATERIAS/P2 - Direito Previdenciário.md:1722 e 1726-1727 (Lei 8.212/1991, art. 15, parágrafo único); ponte em 1293. [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]] |
-
 ^learnkit-153869040
 T | 20/12 16:38 · 22,5% também sobre o contribuinte individual |
 MCQ | No mês, o Banco Kappa pagou R$ 200.000 a empregados e R$ 40.000 a contribuintes individuais. Desconsiderados o GILRAT e as contribuições de terceiros, a contribuição patronal básica, já com o adicional das instituições financeiras, é de |
@@ -165,13 +155,3 @@ O | (B) a direção do SUS é nacional e única para todas as esferas de governo
 O | (C) os agentes comunitários de saúde são admitidos pela União por concurso público nacional. |
 O | (D) os percentuais mínimos dos Estados e Municípios são fixados por lei ordinária anual. |
 I | Você marcou C; gabarito E. Causa: não sabia. A União aplica no mínimo 15% da receita corrente líquida (CF, art. 198, § 2º, I). Os agentes comunitários são admitidos pelos gestores locais do SUS por processo seletivo público (§ 4º), não pela União nem por concurso nacional. A direção é única em cada esfera, não nacional para todas; os mínimos de Estados e Municípios vêm de lei complementar. Fonte: P2 - Direito Previdenciário.md:200–205 (CF, art. 198, §§ 2º a 4º). [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] |
-
-^learnkit-845481927
-T | 21/12 11:21 · CI que contrata segue CI e também é equiparado a empresa |
-MCQ | Marcos é advogado autônomo e contratou uma secretária. Lúcia, pessoa física, contratou um pedreiro para reformar a própria casa. Carla contratou uma empregada que trabalha três dias por semana em sua residência. Diante desse cenário, **é correto afirmar** que: |
-A | (B) Marcos e Lúcia equiparam-se a empresa; Carla é empregadora doméstica, e não equiparada. |
-O | (A) só pessoa jurídica pode ser empresa ou equiparada, por isso nenhum dos três se equipara. |
-O | (C) os três equiparam-se a empresa, porque todos remuneram quem lhes presta serviço. |
-O | (D) Carla equipara-se a empresa; Lúcia, não, porque a obra é na própria casa. |
-O | (E) Marcos deixa de ser contribuinte individual quando passa a equiparar-se a empresa. |
-I | Você marcou E; gabarito B. Causa: exceção. Equiparar-se a empresa soma uma obrigação, não troca de categoria: o advogado autônomo que contrata segue contribuinte individual pelo que ganha e passa a recolher como equiparado a empresa pela secretária. **(E)** troca a soma por substituição. Lúcia (PF dona de obra) também se equipara; Carla, empregadora doméstica, não é empresa nem equiparada. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:1727`, `:1728` e `:1733` · Lei 8.212/1991, art. 15, parágrafo único. [[P2 - Direito Previdenciário#Conceito previdenciário de Empresa, Equiparados a Empresa e Empregador Doméstico (Lei 8.212/1991, art. 15; RPS, art. 12)]] |

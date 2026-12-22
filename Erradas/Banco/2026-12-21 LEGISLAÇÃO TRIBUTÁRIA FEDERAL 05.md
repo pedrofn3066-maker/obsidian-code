@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-22
+situacao: acertou depois
+volta_em: 2026-12-24
 erros_heading: 1
 ---
 # importador só é equiparado quando dá saída ao produto importado; máquina para o ativo fica só no desembaraço

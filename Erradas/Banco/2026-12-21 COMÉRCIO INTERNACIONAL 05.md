@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P6"
 situacao: ainda errando
-volta_em: 2026-12-22
+volta_em: 2026-12-23
 erros_heading: 1
 ---
 # a briga sobre o contrato não suspende a carta de crédito

@@ -1,6 +1,6 @@
 # Erros · Comércio Internacional
 
-Gerado por `python3 PY/learnkit-erros.py` em 21/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 22/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-746524850
 T | 11/12 17:49 · diferenças + economias de escala |
@@ -250,15 +250,6 @@ O | (C) o câmbio é futuro, e a taxa só é definida na liquidação. |
 O | (D) o câmbio é futuro, e o IOF é devido na contratação. |
 I | Você marcou B; gabarito E. Causa: não sabia. Cinco dias úteis passam de 2 dias úteis: câmbio futuro. A taxa é travada na **contratação**; o IOF é devido na liquidação (RIOF, art. 11, parágrafo único). **(B)** erra os dois pontos. Fonte: `MATERIAS/P2 - Comércio Internacional.md:2211` e `:2219` · Decreto 6.306/2007, art. 11, parágrafo único. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
 
-T | 21/12 22:49 · a margem relativa divide pelo preço de exportação, não pelo valor normal |
-MCQ | Um produto tem valor normal de US$ 60 e é exportado ao Brasil por US$ 50, em bases comparáveis. As margens de dumping absoluta e relativa são, respectivamente: |
-A | (C) US$ 10 e 20%. |
-O | (A) US$ 10 e 16,7%. |
-O | (B) US$ 10 e 10%. |
-O | (D) US$ 50 e 83,3%. |
-O | (E) US$ 60 e 120%. |
-I | Você marcou A; gabarito C. Causa: não sabia. Margem absoluta: 60 − 50 = US$ 10. Margem relativa: 10 ÷ 50 = 20%, porque o divisor é o **preço de exportação**. **(A)** divide por 60, o valor normal. Fonte: `MATERIAS/P2 - Comércio Internacional.md:1293` e `:1322` · Decreto 8.058/2013, art. 31, § 1º. [[P2 - Comércio Internacional#Valor normal, preço de exportação e margem de dumping (Decreto 8.058/2013, arts. 8º, 14, 15, 31, § 1º, e 78)]] |
-
 T | 21/12 22:49 · critério objetivo e automático tira a especificidade; meta de exportação torna o subsídio proibido e específico |
 MCQ | Segundo o Decreto 10.839/2021, **não** é específico o subsídio concedido: |
 A | (C) a toda empresa com até cem empregados, de forma automática e por critério objetivo previsto em lei. |
@@ -285,3 +276,12 @@ O | (B) deve inspecionar a mercadoria antes de pagar. |
 O | (D) só deve pagar se o banco avisador não o fizer. |
 O | (E) pode revogar a carta, a pedido do importador. |
 I | Você marcou A; gabarito C. Causa: não sabia. A carta de crédito é independente do contrato comercial: subsiste mesmo com ele questionado em juízo. Documentos conformes, o emitente paga. **(A)** amarra a carta ao contrato. Fonte: `MATERIAS/P2 - Comércio Internacional.md:2392` e `:2401` (só pelo PDF; UCP 600 não conferida na fonte). [[P2 - Comércio Internacional#Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause]] |
+
+T | 22/12 08:55 · cobrança a prazo libera documentos com o aceite; só a carta obriga banco a pagar |
+MCQ | A exportadora Alfa fez duas vendas ao mesmo importador: a primeira em cobrança documentária a prazo, a segunda com carta de crédito. Nas duas, embarcou a mercadoria e apresentou documentos conformes. O importador recebeu os bens, alegou defeito e se recusou a pagar ambas. É **correto** afirmar que: |
+A | (B) só na segunda venda há banco obrigado a pagar a Alfa, apesar da alegação de defeito. |
+O | (A) nas duas vendas, o banco da praça do importador deve pagar a Alfa. |
+O | (C) na segunda venda, o banco emitente pode reter o pagamento até inspecionar a mercadoria. |
+O | (D) na primeira venda, o banco só poderia entregar os documentos depois do pagamento. |
+O | (E) em nenhuma das vendas há banco obrigado, pois bancos apenas intermedeiam documentos. |
+I | Você marcou D; gabarito B. Causa: chute. Na cobrança, o banco só cobra: segura os documentos e não garante o pagamento. Na carta de crédito, o banco emitente assume obrigação própria e paga contra documentos conformes, mesmo com briga sobre a mercadoria. **(D)** descreve a cobrança à vista: na cobrança a prazo, os documentos saem com o aceite da cambial, antes do pagamento. Fonte: `MATERIAS/P2 - Comércio Internacional.md:2371`, `:2373`, `:2392` e `:2393` (só pelo PDF). [[P2 - Comércio Internacional#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]] |

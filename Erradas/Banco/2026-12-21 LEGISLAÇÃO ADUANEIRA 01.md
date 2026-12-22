@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "R1"
-situacao: ainda errando
-volta_em: 2026-12-22
+situacao: acertou depois
+volta_em: 2026-12-24
 erros_heading: 4
 ---
 # limite da Limitada é só de importação; autarquia dispensada

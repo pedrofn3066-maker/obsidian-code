@@ -18,6 +18,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/12
+
+> [!calendar]- 📅 22/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 22/12 08:55 · Comércio Internacional · Treino de cobrança documentária × carta de crédito pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — cobrança a prazo libera documentos com o aceite; só a carta obriga banco a pagar
+> > A exportadora Alfa fez duas vendas ao mesmo importador: a primeira em cobrança documentária a prazo, a segunda com carta de crédito. Nas duas, embarcou a mercadoria e apresentou documentos conformes. O importador recebeu os bens, alegou defeito e se recusou a pagar ambas. É **correto** afirmar que:
+> >
+> > (A) nas duas vendas, o banco da praça do importador deve pagar a Alfa.
+> > (B) <mark style="background:#affad1">só na segunda venda há banco obrigado a pagar a Alfa, apesar da alegação de defeito.</mark>
+> > (C) na segunda venda, o banco emitente pode reter o pagamento até inspecionar a mercadoria.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">na primeira venda, o banco só poderia entregar os documentos depois do pagamento.</mark>
+> > (E) em nenhuma das vendas há banco obrigado, pois bancos apenas intermedeiam documentos.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Na ==cobrança==, o banco só cobra: segura os documentos e não garante o pagamento. Na ==carta de crédito==, o banco emitente assume obrigação própria e paga contra documentos conformes, mesmo com briga sobre a mercadoria. **(D)** descreve a cobrança à vista: na cobrança <span class="g-cond">a prazo</span>, os documentos saem com o ==aceite da cambial==, antes do pagamento.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Cobrança à vista | Cobrança a prazo | Carta de crédito |
+> > > | --- | --- | --- | --- |
+> > > | documentos ao importador | contra pagamento | contra **aceite** | — |
+> > > | banco garante o pagamento? | não | não | **sim, o emitente** |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Usar na cobrança a prazo a regra da cobrança à vista. Os dois pontos já tinham caído em 21/12.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]]
+> > > **Fonte:** `MATERIAS/P2 - Comércio Internacional.md:2371`, `:2373`, `:2392` e `:2393` (só pelo PDF)
+
 ### 21/12
 
 > [!calendar]- 📅 21/12/2026 (7 dúvidas · clique para expandir)

@@ -1,6 +1,6 @@
 # Erros · Direito Constitucional
 
-Gerado por `python3 PY/learnkit-erros.py` em 21/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 22/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-930092051
 T | 23/10 · Mutação constitucional |
@@ -227,24 +227,6 @@ O | (B) cabe reclamação constitucional. |
 O | (D) podem ser opostos embargos de declaração com efeitos infringentes. |
 O | (E) o Estado Alfa não pode editar outra lei de teor idêntico. |
 I | Você marcou B; gabarito C. Causa: não sabia. Passado o prazo dos embargos, o acórdão transita em julgado e fica imutável (Lei 9.868/1999, art. 26). **(B)** a reclamação serve para fazer **cumprir** a decisão do STF, não para corrigi-la. Fonte: `MATERIAS/P1 - Direito Constitucional.md:6360` · Lei 9.868/1999, art. 26. [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
-
-T | 21/12 18:15 · a ADC julga a lei em tese, mas só é admitida se já houver controvérsia judicial relevante |
-MCQ | O Governador do Estado Alfa quer ajuizar ADC para confirmar a constitucionalidade de lei federal cuja validade só foi discutida numa sentença isolada. É **correto** afirmar que a ADC: |
-A | (B) não é cabível sem controvérsia judicial relevante sobre a validade da lei; uma sentença isolada não basta. |
-O | (A) é cabível, porque basta qualquer dúvida sobre a validade da lei. |
-O | (C) não é cabível, porque o Governador não tem legitimidade para a ADC. |
-O | (D) é cabível, porque a ADC serve para confirmar qualquer lei, em tese. |
-O | (E) só é cabível depois de decisão do STJ sobre a lei. |
-I | Você marcou D; gabarito B. Causa: não sabia. A ADC pressupõe controvérsia judicial relevante sobre a validade da lei federal; não cabe "no vácuo". **(D)** é verdade só pela metade: o julgamento é mesmo em tese, mas isso não dispensa o requisito de entrada. Fonte: `MATERIAS/P1 - Direito Constitucional.md:6301`. [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
-
-T | 21/12 18:23 · controvérsia só entre juristas não abre a ADC; a ADI não depende de controvérsia |
-MCQ | Uma lei federal foi publicada há duas semanas. Tributaristas divergem em artigos sobre a sua validade, mas nenhum juiz ainda a examinou. O Presidente da República quer confirmá-la no STF por ADC. Diante desse cenário, assinale a afirmativa **correta**. |
-A | (E) A ADC ainda não é cabível, mas um legitimado que considere a lei inválida já poderia propor ADI. |
-O | (A) A ADC é cabível, porque a divergência entre os juristas já demonstra a controvérsia relevante. |
-O | (B) A ADC é cabível, porque o STF julga a lei em tese, sem depender de processos em curso. |
-O | (C) Não cabe ADC nem ADI, porque as duas dependem de controvérsia judicial prévia. |
-O | (D) A ADC não é cabível, porque o Presidente da República só tem legitimidade para a ADI. |
-I | Você marcou A; gabarito E. Causa: não sabia. A controvérsia que abre a ADC é a judicial: juízes ou tribunais decidindo em sentidos opostos sobre a lei. **(A)** troca juiz por jurista: a divergência só doutrinária não basta. A ADI não tem esse requisito e pode ser proposta logo que a lei é publicada. Fonte: `MATERIAS/P1 - Direito Constitucional.md:6301` · Passo Estratégico, PDF 27, p. 18 · Lei 9.868/1999, art. 14, III. [[P1 - Direito Constitucional#Controle Concentrado — ADI e ADC (art. 102, I, "a", e art. 103 da CF/1988)]] |
 
 T | 21/12 18:27 · 7 votos não modulam: 2/3 dos membros são 8, contados sobre 11 |
 MCQ | No julgamento de uma ADI, estavam presentes nove Ministros do STF. Seis votaram pela inconstitucionalidade da lei. Em seguida, sete Ministros votaram por limitar os efeitos da decisão ao período posterior ao trânsito em julgado. Diante desse cenário, a lei: |

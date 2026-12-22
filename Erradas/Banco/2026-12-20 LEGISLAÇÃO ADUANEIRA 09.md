@@ -18,8 +18,8 @@ conf: "?"
 causa: "desatenção"
 nivel: "intermediário"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-12-22
+situacao: acertou depois
+volta_em: 2026-12-24
 erros_heading: 4
 ---
 # exportação fora do limite da Limitada

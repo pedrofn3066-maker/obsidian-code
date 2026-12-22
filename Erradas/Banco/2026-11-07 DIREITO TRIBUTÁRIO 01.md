@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "R1"
 situacao: dominado
-volta_em: 2026-12-30
+volta_em: 2026-12-29
 erros_heading: 11
 ---
 # pedido de parcelamento indeferido interrompe a prescrição (reincidência de 06/11)

@@ -1,6 +1,6 @@
 # Erros · Reforma Tributária
 
-Gerado por `python3 PY/learnkit-erros.py` em 21/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 22/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-514598742
 T | 21/09 16:59 · Regras gerais do PAT do IBS |
@@ -119,3 +119,12 @@ O | (C) o prazo é de 90 dias e não pode ser ampliado. |
 O | (D) só o adquirente estrangeiro responde. |
 O | (E) aplica-se só multa, sem cobrança do tributo. |
 I | Você marcou E; gabarito B. Causa: não sabia. Sem comprovação em 180 dias da emissão do DF-e, considera-se ocorrida operação onerosa e exigem-se **o tributo e os acréscimos** do exportador (art. 81-A, § 1º). **(E)** deixa de fora o principal, que é o próprio tributo. Fonte: `MATERIAS/P2 - Reforma Tributária.md:3335` · LC 214/2025, art. 81-A, § 1º. [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] |
+
+T | 22/12 09:09 · sem comprovação em 180 dias, o tributo é cobrado do exportador, não do comprador |
+MCQ | A siderúrgica Gama vendeu aço diretamente a um comprador estrangeiro, com pagamento por carta de crédito, e apresentou ao banco emitente documentos conformes. Passados 200 dias da emissão do documento fiscal eletrônico, sem prorrogação de prazo prevista em regulamento, Gama não comprovou a exportação. Assinale a afirmativa **correta**: |
+A | (B) Considera-se ocorrida operação onerosa, e o IBS e a CBS são exigidos de Gama, com acréscimos. |
+O | (A) A imunidade se mantém, e cabe apenas multa pelo atraso na comprovação. |
+O | (C) O IBS e a CBS são exigidos do comprador estrangeiro, destinatário do aço. |
+O | (D) O banco emitente pode recusar o pagamento até que Gama comprove a exportação ao Fisco. |
+O | (E) A carta de crédito perde efeito se o comprador contestar em juízo o contrato de venda. |
+I | Você marcou C; gabarito B. Causa: chute. A exportação é imune, mas quem se beneficia da imunidade precisa comprovar a exportação. Passados 180 dias da emissão do documento fiscal eletrônico sem comprovação, a lei considera ocorrida operação onerosa e cobra IBS e CBS do exportador, com acréscimos. **(C)** troca o devedor: a lei não aponta o comprador estrangeiro. Fonte: `MATERIAS/P2 - Reforma Tributária.md:3397` e `:3506` · LC 214/2025, art. 81-A, § 1º. [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] |

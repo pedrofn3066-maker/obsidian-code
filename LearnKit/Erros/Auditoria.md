@@ -1,6 +1,6 @@
 # Erros · Auditoria
 
-Gerado por `python3 PY/learnkit-erros.py` em 21/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 22/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-702666846
 T | 29/09 · Não obteve evidência, efeitos generalizados e sem renúncia: abstenção (NBC TA 705, item 13) |
@@ -85,26 +85,6 @@ O | (C) confronta os saldos de duas datas para testar a competência. |
 O | (D) parte dos registros contábeis para os documentos e testa a integridade. |
 I | Você marcou B; gabarito E. *Vouching* parte do registro e busca o documento: o lançamento existe de verdade? Testa existência (superavaliação). O caminho inverso, do documento ao registro, é o rastreamento (integridade). **(B)** juntou a direção do rastreamento com a asserção do vouching. Fonte: `MATERIAS/P1 - Auditoria.md:856-857`. [[P1 - Auditoria#Rastreamento × vouching]] |
 
-^learnkit-557935438
-T | 20/12 14:41 · métodos de seleção da NBC TA 530 |
-MCQ | As alternativas abaixo trazem métodos que o auditor usa para selecionar amostras, exceto uma. Assinale-a. |
-A | (C) Seleção por intervalo. |
-O | (A) Seleção aleatória. |
-O | (B) Seleção sistemática. |
-O | (D) Seleção ao acaso. |
-O | (E) Seleção de bloco. |
-I | Você marcou E; gabarito C. Causa: não sabia. A NBC TA 530 lista cinco métodos de seleção: aleatória, sistemática, por unidade monetária, ao acaso e de bloco. A seleção de bloco existe, só que em geral não serve para amostragem, porque itens contíguos tendem a ser parecidos; por isso parece intrusa. "Seleção por intervalo" não está na lista (o intervalo é ferramenta da sistemática, não um método próprio). Fonte: MATERIAS/P1 - Auditoria.md:1767 e 1803 (NBC TA 530). [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] |
-
-^learnkit-294416101
-T | 21/12 09:36 · seleção ao acaso não serve à amostragem estatística; bloco em geral inadequado |
-MCQ | A equipe de auditoria discute os métodos de seleção de amostra da NBC TA 530. **É correto afirmar** que: |
-A | (C) a seleção de bloco em geral não pode ser usada, porque itens contíguos tendem a ter características semelhantes. |
-O | (A) a seleção ao acaso é apropriada à amostragem estatística, porque evita viés. |
-O | (B) na seleção sistemática, o intervalo de amostragem muda a cada item, sorteado de novo. |
-O | (D) a amostragem de unidade monetária pondera a seleção pela quantidade de documentos, não pelo valor. |
-O | (E) "seleção por intervalo" é método próprio da norma, distinto da seleção sistemática. |
-I | Você marcou A; gabarito C. Causa: não sabia. Na seleção ao acaso o auditor escolhe sem técnica estruturada; ele tenta evitar viés, mas sem probabilidade controlada o método não é apropriado na amostragem estatística. **(A)** pega o "evitar viés" e conclui o contrário. A certa é a do bloco: itens contíguos costumam ser parecidos, por isso em geral não serve. Fonte: `MATERIAS/P1 - Auditoria.md:1766` e `:1767` · NBC TA 530, Apêndice 4. [[P1 - Auditoria#Métodos de Seleção, Estratificação, Projeção e NBC T 11]] |
-
 T | 21/12 14:16 · passivo fictício: confrontar o saldo de Fornecedores com as duplicatas em aberto |
 MCQ | Os passivos fictícios estão associados à falta de escrituração de pagamentos feitos e admitem a presunção de omissão de receitas. Uma maneira de identificar esse artifício é: |
 A | (C) comparar o saldo da conta Fornecedores na data do balanço com as duplicatas que representam esse saldo. |
@@ -122,24 +102,6 @@ O | (B) cálculo errado das perdas estimadas com crédito de liquidação duvido
 O | (C) não contabilização da baixa do estoque / ausência de produtos para venda. |
 O | (D) reconhecimento de despesa antecipada por valor maior / subavaliação do caixa. |
 I | Você marcou A; gabarito E. Causa: não sabia. O empréstimo fictício está no passivo e gera juros que não existem: **despesa financeira superavaliada**. **(A)** não é erro: passivo contingente não se reconhece (CPC 25), só se divulga. (B), (C) e (D) tratam de contas do ativo. Fonte: `MATERIAS/P1 - Auditoria.md:2310` · FGV 2021 SEFAZ-ES AFRE Q58 (gab. A oficial na prova; aqui reordenada para E). [[P1 - Auditoria#Testes de superavaliação e subavaliação]] |
-
-T | 21/12 16:22 · Bancos: conferência com os extratos; cut-off é de Clientes (vendas) |
-MCQ | No teste de saldos de um balanço, é **correta** a associação entre conta e teste: |
-A | (B) Caixa: contagem física; Fornecedores: liquidação subsequente. |
-O | (A) Caixa: liquidação subsequente. |
-O | (C) Fornecedores: contagem física. |
-O | (D) Aplicações financeiras: cálculo global da depreciação. |
-O | (E) Bancos: cut-off de vendas. |
-I | Você marcou E; gabarito B. Causa: não sabia. No quadro de Crepaldi, **Caixa** vai com contagem física e **Fornecedores** com liquidação subsequente. **(E)** troca a conta: Bancos se testa com a **conferência com os extratos**; o *cut-off* de vendas é teste de **Clientes**. Fonte: `MATERIAS/P1 - Auditoria.md:2320` · TEC, pp. 23 e 26–27 (Crepaldi). [[P1 - Auditoria#Que teste vai com qual conta]] |
-
-T | 21/12 23:32 · Bancos se confere com extratos; cut-off de vendas é de Clientes (mesmo erro da bateria da tarde) |
-MCQ | Os testes mais adequados para as contas Caixa, Bancos e Fornecedores são, nessa ordem: |
-A | (E) contagem física, conferência com extratos e liquidação subsequente. |
-O | (A) conferência com extratos, contagem física e cálculo global. |
-O | (B) contagem física, cut-off de vendas e liquidação subsequente. |
-O | (C) liquidação subsequente, conferência com extratos e contagem física. |
-O | (D) cálculo global, conferência com extratos e cut-off de vendas. |
-I | Você marcou B; gabarito E. Causa: desatenção. O saldo de Bancos se confere com os extratos. **(B)** acerta Caixa e Fornecedores, mas põe em Bancos o *cut-off* de vendas, que é teste de **Clientes**: verifica se a venda entrou no mês certo. Fonte: `MATERIAS/P1 - Auditoria.md:2319` a `:2324`. [[P1 - Auditoria#Que teste vai com qual conta]] |
 
 T | 21/12 23:32 · ênfase: assunto que está nas demonstrações e não muda a opinião |
 MCQ | Sobre o parágrafo de ênfase, avalie:

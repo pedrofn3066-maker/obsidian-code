@@ -1,6 +1,6 @@
 # Erros · Legislação Tributária Federal
 
-Gerado por `python3 PY/learnkit-erros.py` em 21/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 22/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-481244953
 T | 07/12 11:28 · oficina = até 5 operários e até 5 kW; 60% é do inciso V |
@@ -240,16 +240,6 @@ O | (D) 60 dias; 10% sobre o imposto devido. |
 O | (E) 90 dias; 1% ao mês ou fração sobre o imposto devido. |
 I | Você marcou A; gabarito C. Causa: chute. A constituição de usufruto é comunicada no DIAC em 60 dias da ocorrência. Fora do prazo, a multa é de 1% ao mês ou fração sobre o imposto devido, no mínimo R$ 50,00. **(A)** acertou a multa e trocou o prazo. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6290`. [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
 
-^learnkit-641295489
-T | 20/12 13:49 · devolução no não cumulativo vira crédito |
-MCQ | A Contribuição para o PIS/Pasep e a COFINS admitem várias exclusões na base de cálculo. Assinale o único valor que não pode ser excluído da base de cálculo dessas contribuições. |
-A | (D) Valor das devoluções de vendas, no regime de apuração não cumulativa. |
-O | (A) Valor das vendas canceladas. |
-O | (B) Valor dos descontos incondicionais concedidos. |
-O | (C) Valor do ICMS destacado no documento fiscal. |
-O | (E) Receita da pessoa jurídica revendedora na revenda de mercadorias cuja contribuição é cobrada da vendedora como substituta tributária. |
-I | Você marcou E; gabarito D. Causa: não sabia. A devolução de vendas sai da base só no regime cumulativo. No não cumulativo ela não é excluída: gera crédito (o vendedor recupera via crédito o que pagou na venda). A receita do revendedor em mercadoria com ST (marcada) é exclusão legítima, porque a contribuição já foi cobrada da substituta na etapa anterior. Fonte: MATERIAS/P2 - Legislação Tributária Federal.md:7833 (Lei 10.833/2003, art. 1º, § 3º, e art. 3º, VIII). [[P2 - Legislação Tributária Federal#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]] |
-
 ^learnkit-664615970
 T | 20/12 14:21 · integra a receita bruta; alíquota específica |
 MCQ | A Petrosul Distribuidora importa gasolina e diesel e vende etanol no mercado interno, e revisa a CIDE-Combustíveis (Lei 10.336/2001). Sobre essa contribuição, é correto afirmar que: |
@@ -280,16 +270,6 @@ O | (D) o direito sob condição suspensiva já gera disponibilidade jurídica. 
 O | (E) para o STJ, disponibilidade financeira e disponibilidade econômica são a mesma coisa. |
 I | Você marcou D; gabarito B. Causa: desatenção. Disponibilidade jurídica é ter direito ao crédito garantido por lei ou contrato, sem recebê-lo fisicamente. Mas, enquanto o direito depende de condição suspensiva, ele ainda não existe (CC, art. 125), logo não há disponibilidade jurídica. D afirma o contrário. Basta uma das duas (econômica **ou** jurídica), e a financeira não é necessária. Fonte: P2 - Legislação Tributária Federal.md:1271 (CTN, art. 43; PDF p. 16). [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] |
 
-^learnkit-802899705
-T | 21/12 09:36 · vendas canceladas saem da base; devolução no não cumulativo gera crédito |
-MCQ | A Beta S.A., no regime não cumulativo do PIS e da COFINS, registrou no mês receita bruta de vendas, vendas canceladas, devoluções de vendas e descontos incondicionais concedidos. Sobre o tratamento desses valores, **é correto afirmar** que: |
-A | (A) as vendas canceladas e os descontos incondicionais saem da base; as devoluções geram crédito, sem exclusão. |
-O | (B) as vendas canceladas, as devoluções e os descontos incondicionais são todos excluídos da base, como no regime cumulativo. |
-O | (C) as devoluções são excluídas da base e, além disso, geram crédito no mesmo período. |
-O | (D) os descontos incondicionais não são excluídos, porque só os condicionais reduzem a base. |
-O | (E) as vendas canceladas não são excluídas, mas geram crédito, como as devoluções. |
-I | Você marcou E; gabarito A. Causa: não sabia. Venda cancelada é receita que deixou de existir: sai da base nos dois regimes, junto com os descontos incondicionais. Só a devolução de vendas muda de tratamento no não cumulativo: lá ela gera crédito em vez de ser excluída. **(E)** estende à venda cancelada o tratamento que é só da devolução. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7833` e `:7851` · Lei 10.833/2003, art. 1º, § 3º, V, a · FGV 2023 ATRFB Q52. [[P2 - Legislação Tributária Federal#PIS e COFINS: exclusões gerais da base de cálculo — comuns e do regime não cumulativo (Lei 10.833, art. 1º, § 3º; IN RFB 2.121/2022, arts. 26 e 27)]] |
-
 ^learnkit-948242627
 T | 21/12 12:22 · recolhe-se ao Tesouro Nacional, vai ao FNDCT e entra na LOA; FINEP não recebe nem fiscaliza |
 MCQ | Sobre o destino dos recursos da CIDE-Remessas, é **correto** afirmar que: |
@@ -319,15 +299,6 @@ O | (B) 10,5% a 19,5%. |
 O | (C) zero a 30%. |
 O | (E) 15% a 45%. |
 I | Você marcou E; gabarito D. Causa: desatenção. O Executivo pode reduzir até zero ou majorar até 30 unidades percentuais acima da TIPI: 0% a 45%. **(E)** acerta o teto, mas põe o piso na alíquota básica, como se o decreto só pudesse aumentar. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:80` · RIPI, art. 69; DL 1.199/1971, art. 4º. [[P2 - Legislação Tributária Federal#IPI: legalidade e alteração de alíquotas (CF, art. 153, § 1º; RIPI, art. 69; DL 1.199/1971, art. 4º)]] |
-
-T | 21/12 14:16 · importador só é equiparado quando dá saída ao produto importado; máquina para o ativo fica só no desembaraço |
-MCQ | Sobre o IPI devido pelo importador, é **correto** afirmar que: |
-A | (D) a indústria que importa máquina para o próprio ativo só tem o fato gerador do desembaraço. |
-O | (A) só é contribuinte o importador que industrializa o produto importado. |
-O | (B) a pessoa física que importa automóvel para uso próprio não paga IPI, por falta de operação mercantil. |
-O | (C) todo importador que dá saída ao produto é equiparado a industrial, inclusive a indústria que importa máquina para o ativo. |
-O | (E) o importador tem um único fato gerador: a saída do seu estabelecimento. |
-I | Você marcou C; gabarito D. Causa: não sabia. O importador tem até **dois** fatos geradores: o desembaraço (art. 24, I) e a saída do seu estabelecimento, como equiparado (art. 9º, I). Quem importa máquina para o **ativo** não dá saída ao produto, então só tem o fato gerador do desembaraço. **(C)** generaliza a equiparação. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:536` · RIPI, arts. 9º, I, e 24, I. [[P2 - Legislação Tributária Federal#IPI: o importador e os seus dois fatos geradores]] |
 
 T | 21/12 14:16 · na conta e ordem são três fatos geradores até a venda do adquirente |
 MCQ | Um varejista importa produtos por sua conta e ordem, por meio de uma pessoa jurídica importadora, e depois os revende. Até essa venda do varejista, ocorrem os seguintes fatos geradores do IPI: |

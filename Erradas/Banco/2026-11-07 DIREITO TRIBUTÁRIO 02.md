@@ -19,7 +19,7 @@ causa: "chute"
 nivel: "iniciante"
 lote: "R4"
 situacao: dominado
-volta_em: 2027-01-16
+volta_em: 2027-01-15
 erros_heading: 11
 ---
 # multa isolada vinculada a tributo: teto de 60% do tributo (reincidência de 06/11)

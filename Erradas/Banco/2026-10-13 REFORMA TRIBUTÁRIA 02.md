@@ -20,7 +20,7 @@ nivel: ""
 lote: "K3"
 situacao: acertou depois
 volta_em: 2026-11-05
-erros_heading: 6
+erros_heading: 7
 ---
 # responsabilidade do adquirente de produto agropecuário in natura em 180 dias (art. 82, § 12)
 

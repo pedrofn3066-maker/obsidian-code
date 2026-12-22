@@ -8,6 +8,21 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/12
+
+> [!question]- 22/12/2026 · P2 - Comércio Internacional · cobrança a prazo libera documentos com o aceite; só a carta obriga banco a pagar (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Duas perguntas resolvem: ==quem deve ao exportador?== e ==o que libera os documentos?== Na cobrança, só o importador deve; na carta, o banco emitente também. Na cobrança, pagamento libera na venda à vista e ==aceite== libera na venda a prazo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Cobrança à vista | Cobrança a prazo | Carta de crédito |
+> > | --- | --- | --- | --- |
+> > | documentos ao importador | contra pagamento | contra **aceite** | — |
+> > | banco garante o pagamento? | não | não | **sim, o emitente** |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]] — `MATERIAS/P2 - Comércio Internacional.md:2371`, `:2373`, `:2392` e `:2393` (só pelo PDF)
+
 ### 21/12
 
 > [!question]- 21/12/2026 · P2 - Comércio Internacional · acesso direto ao TPR só por acordo expresso; ex aequo et bono sem recurso (análise enxuta do lote R1 da /revisao S1)

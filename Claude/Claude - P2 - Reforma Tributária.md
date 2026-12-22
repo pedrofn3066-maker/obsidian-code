@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/12
+
+> [!question]- 22/12/2026 · P2 - Reforma Tributária · sem comprovação em 180 dias, o tributo é cobrado do exportador, não do comprador (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Quem invoca a imunidade prova a exportação. ==180 dias do DF-e sem prova== = operação onerosa, e a conta vai para o ==exportador==, com acréscimos. A lei não manda cobrar do comprador estrangeiro.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] — `MATERIAS/P2 - Reforma Tributária.md:3397` e `:3506` · LC 214/2025, art. 81-A, § 1º
+
 ### 21/12
 
 > [!question]- 21/12/2026 · P2 - Reforma Tributária · sem comprovação em 180 dias, a operação vira onerosa e o tributo é exigido com acréscimos (análise enxuta do lote P5 da /slot S4)

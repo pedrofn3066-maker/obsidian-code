@@ -18,8 +18,8 @@ conf: "?"
 causa: "exceção"
 nivel: "iniciante"
 lote: "R4"
-situacao: ainda errando
-volta_em: 2026-12-22
+situacao: acertou depois
+volta_em: 2026-12-26
 erros_heading: 2
 ---
 # CI que contrata segue CI e também é equiparado a empresa

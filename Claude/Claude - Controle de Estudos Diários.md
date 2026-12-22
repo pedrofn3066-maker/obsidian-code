@@ -17,6 +17,14 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 22/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
+>   * **Assunto:** cobrança a prazo libera documentos com o aceite; só a carta obriga banco a pagar (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
+>   * **Assunto:** sem comprovação em 180 dias, o tributo é cobrado do exportador, não do comprador (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+
 > [!calendar]- 📅 21/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
 >   * **Assunto:** acesso direto ao TPR só por acordo expresso; ex aequo et bono sem recurso (lote R1 da /revisao S1).

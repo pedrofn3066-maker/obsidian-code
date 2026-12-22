@@ -46,6 +46,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/12
+
+> [!calendar]- 📅 22/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 22/12 09:09 · Reforma Tributária · Treino de exportação não comprovada em 180 dias pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — sem comprovação em 180 dias, o tributo é cobrado do exportador, não do comprador
+> > A siderúrgica Gama vendeu aço diretamente a um comprador estrangeiro, com pagamento por carta de crédito, e apresentou ao banco emitente documentos conformes. Passados 200 dias da emissão do documento fiscal eletrônico, sem prorrogação de prazo prevista em regulamento, Gama não comprovou a exportação. Assinale a afirmativa **correta**:
+> >
+> > (A) A imunidade se mantém, e cabe apenas multa pelo atraso na comprovação.
+> > (B) <mark style="background:#affad1">Considera-se ocorrida operação onerosa, e o IBS e a CBS são exigidos de Gama, com acréscimos.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">O IBS e a CBS são exigidos do comprador estrangeiro, destinatário do aço.</mark>
+> > (D) O banco emitente pode recusar o pagamento até que Gama comprove a exportação ao Fisco.
+> > (E) A carta de crédito perde efeito se o comprador contestar em juízo o contrato de venda.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A exportação é imune, mas quem se beneficia da imunidade precisa ==comprovar== a exportação. Passados <span class="g-prazo">180 dias</span> da emissão do documento fiscal eletrônico sem comprovação, a lei considera ocorrida ==operação onerosa== e cobra IBS e CBS do <span class="g-comp">exportador</span>, com acréscimos. **(C)** troca o devedor: a lei não aponta o comprador estrangeiro.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar quem paga: exportador × comprador. Mesmo ponto errado em 21/12.
+> >
+> > > [!quote]- 📜 Texto literal — LC 214/2025, art. 81-A, § 1º
+> > > § 1º Decorrido o prazo de 180 (cento e oitenta) dias, contado da emissão do documento fiscal eletrônico, sem a comprovação da exportação, considera-se ocorrida operação onerosa e serão exigidos do exportador, com os devidos acréscimos, a CBS e o IBS incidentes na operação, inclusive os relativos às operações de que trata o inciso II do § 1º do art. 80.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]]
+> > > **Fonte:** `MATERIAS/P2 - Reforma Tributária.md:3397` e `:3506` · LC 214/2025, art. 81-A, § 1º
+
 ### 21/12
 
 > [!calendar]- 📅 21/12/2026 (1 dúvida · clique para expandir)

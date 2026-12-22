@@ -1,6 +1,6 @@
 # Erros · Legislação Aduaneira
 
-Gerado por `python3 PY/learnkit-erros.py` em 21/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 22/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-546904618
 T | 08/12 09:58 · DI e LI ainda convivem com DUIMP; exportação já unificada na DU-E |
@@ -195,33 +195,3 @@ O | (C) paga só o II, e os demais tributos vêm no DAS. |
 O | (D) fica isenta do II, mas paga o AFRMM. |
 O | (E) na exportação, fica isenta do Imposto de Exportação. |
 I | Você marcou C; gabarito B. Causa: chute. O Simples não alcança a importação: os tributos aduaneiros são cobrados normalmente, fora do DAS, com isenção só do AFRMM e da CIDE-Combustíveis (LC 123, art. 13, § 3º). Na exportação, a receita é segregada para reduzir o Simples, mas o IE incide normalmente. A alternativa C põe no DAS o que a lei deixa fora. Fonte: P2 - Legislação Aduaneira.md:2165 (LC 123/2006, art. 13, § 1º e § 3º). [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]] |
-
-^learnkit-654501943
-T | 20/12 17:20 · Ilimitada é acima de US$ 150 mil; órgão público dispensado |
-MCQ | Sobre a habilitação dos declarantes no Siscomex, é correto afirmar que |
-A | (E) os órgãos da administração pública direta, autárquica e fundacional são dispensados de habilitação. |
-O | (A) a sociedade anônima de capital fechado se habilita na modalidade Expressa. |
-O | (B) na modalidade Limitada, o teto é de US$ 150 mil em importações por ano civil. |
-O | (C) a pessoa física fica dispensada de habilitação mesmo quando importa para revender. |
-O | (D) a modalidade Ilimitada vale para capacidade financeira de até US$ 150 mil. |
-I | Você marcou D; gabarito E. Causa: não sabia. As modalidades sobem por capacidade financeira: Limitada até US$ 50 mil ou US$ 150 mil por 6 meses; Ilimitada acima de US$ 150 mil; Expressa para S.A. aberta, estatais e subsidiárias integrais. D trocou "acima" por "até". E certa: IN 1.984, art. 19, II, dispensa os órgãos públicos. Fonte: P2 - Legislação Aduaneira.md:131–133 e dispensas (IN RFB 1.984/2020, arts. 16, 17 e 19). [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]] |
-
-^learnkit-963081312
-T | 20/12 18:26 · exportação fora do limite da Limitada |
-MCQ | Uma empresa habilitada na modalidade Limitada do Siscomex quer saber o que conta para o seu limite de operações. É correto afirmar que |
-A | (E) as exportações não entram no limite da modalidade Limitada. |
-O | (A) o limite é calculado por ano civil. |
-O | (B) as exportações entram no cálculo do limite. |
-O | (C) a modalidade Expressa tem o mesmo limite de US$ 150 mil. |
-O | (D) o limite é apurado pelo preço FOB declarado na exportação. |
-I | Você marcou B; gabarito E. Causa: desatenção. O limite da Limitada serve para barrar o "laranja" na importação: são US$ 50 mil ou US$ 150 mil em importações por 6 meses consecutivos, pelo valor aduaneiro. Por isso ficam fora do limite: exportação, internação da ZFM, conta e ordem (para a importadora) e importação sem cobertura cambial. Expressa e Ilimitada não têm limite. Fonte: P2 - Legislação Aduaneira.md:131 e 144 (IN RFB 1.984/2020, art. 17, §§ 2º a 4º). [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]] |
-
-^learnkit-666303301
-T | 21/12 09:19 · limite da Limitada é só de importação; autarquia dispensada |
-MCQ | Uma autarquia estadual vai importar equipamentos de laboratório. A Ômega Ltda., habilitada na modalidade Limitada com teto de US$ 50 mil, fechou uma exportação de US$ 400 mil. Segundo a IN RFB 1.984/2020, **é correto afirmar** que: |
-A | (D) a autarquia está dispensada de habilitação, e a exportação da Ômega não se sujeita ao limite da Limitada. |
-O | (A) a autarquia deve habilitar-se na modalidade Expressa, a mesma das empresas públicas. |
-O | (B) a Ômega só poderá exportar depois de migrar para a modalidade Ilimitada. |
-O | (C) a exportação da Ômega entra no limite semestral, apurado pelo valor aduaneiro. |
-O | (E) a autarquia pode registrar a declaração sem habilitação só se a importação for por conta e ordem. |
-I | Você marcou C; gabarito D. Causa: não sabia. O teto da modalidade Limitada mede só a capacidade de **importar** (por semestre, pelo valor aduaneiro). Exportação fica fora do limite, junto com internação da ZFM, importação sem cobertura cambial e a importadora na conta e ordem. **(C)** põe a exportação dentro do teto. E órgãos da administração direta, autárquica ou fundacional são dispensados de habilitação; Expressa é para S.A. aberta, empresa pública e SEM. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:137` e `:144` · IN RFB 1.984/2020, arts. 17, § 2º, e 19, II (`:161` e `:172`). [[P2 - Legislação Aduaneira#Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)]] |

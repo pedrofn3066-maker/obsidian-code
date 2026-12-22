@@ -19,7 +19,7 @@ causa: "exceção"
 nivel: "iniciante"
 lote: "R4"
 situacao: ainda errando
-volta_em: 2026-12-22
+volta_em: 2026-12-23
 erros_heading: 2
 ---
 # TAP na iniciação autoriza o projeto; EAP é do planejamento

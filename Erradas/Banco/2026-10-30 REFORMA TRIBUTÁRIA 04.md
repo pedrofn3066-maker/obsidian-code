@@ -19,7 +19,7 @@ causa: ""
 nivel: ""
 lote: "2"
 situacao: dominado
-volta_em: 2027-01-13
+volta_em: 2027-01-12
 erros_heading: 14
 ---
 # o recolhimento pelo adquirente é faculdade e só do regime regular (lote 2)

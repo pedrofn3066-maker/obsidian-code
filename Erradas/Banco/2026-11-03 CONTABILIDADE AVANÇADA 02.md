@@ -19,7 +19,7 @@ causa: "ilusão de saber"
 nivel: ""
 lote: "R4"
 situacao: dominado
-volta_em: 2027-01-02
+volta_em: 2027-01-01
 erros_heading: 5
 ---
 # erro imaterial não intencional: sem aplicação
