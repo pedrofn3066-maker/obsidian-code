@@ -15,7 +15,7 @@ nota: "P2 - Comércio Internacional"
 secao: "Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo"
 conceito: "cobrança documentária: banco só entrega documentos contra pagamento (à vista) ou aceite (a prazo) e não garante o pagam…"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "intermediário"
 lote: "R1"
 situacao: ainda errando

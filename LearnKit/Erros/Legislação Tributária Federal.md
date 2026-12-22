@@ -270,26 +270,6 @@ O | (D) o direito sob condição suspensiva já gera disponibilidade jurídica. 
 O | (E) para o STJ, disponibilidade financeira e disponibilidade econômica são a mesma coisa. |
 I | Você marcou D; gabarito B. Causa: desatenção. Disponibilidade jurídica é ter direito ao crédito garantido por lei ou contrato, sem recebê-lo fisicamente. Mas, enquanto o direito depende de condição suspensiva, ele ainda não existe (CC, art. 125), logo não há disponibilidade jurídica. D afirma o contrário. Basta uma das duas (econômica **ou** jurídica), e a financeira não é necessária. Fonte: P2 - Legislação Tributária Federal.md:1271 (CTN, art. 43; PDF p. 16). [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] |
 
-^learnkit-948242627
-T | 21/12 12:22 · recolhe-se ao Tesouro Nacional, vai ao FNDCT e entra na LOA; FINEP não recebe nem fiscaliza |
-MCQ | Sobre o destino dos recursos da CIDE-Remessas, é **correto** afirmar que: |
-A | (A) são recolhidos ao Tesouro Nacional e destinados ao FNDCT, e o Executivo os inclui na proposta de LOA. |
-O | (B) não transitam pelo orçamento, porque são repassados diretamente ao FNDCT. |
-O | (C) são recolhidos diretamente à FINEP, que administra o FNDCT. |
-O | (D) são arrecadados e administrados pelo próprio FNDCT, sem passar pelo Tesouro Nacional. |
-O | (E) são destinados integralmente às regiões Norte, Nordeste e Centro-Oeste. |
-I | Você marcou C; gabarito A. Causa: não sabia. Art. 4º: recolhida ao Tesouro Nacional e destinada ao **FNDCT**; § 2º: o Executivo inclui os recursos na proposta de **LOA**. **(C)** põe a FINEP no lugar do Tesouro; a FGV já usou a FINEP como distratora da fiscalização (que é da RFB). Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7415` · Lei 10.168/2000, art. 4º. [[P2 - Legislação Tributária Federal#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]] |
-
-^learnkit-429131348
-T | 21/12 12:22 · remessa por assistência administrativa: IRRF de 15%, sem depender de transferência de tecnologia |
-MCQ | A Alfa Ltda. remete ao exterior valores por serviços de assistência administrativa prestados por empresa lá domiciliada. Quanto ao IRRF sobre essa remessa, segundo a Lei 10.168/2000, é **correto** afirmar que: |
-A | (B) o IRRF incide com alíquota reduzida de 15%. |
-O | (A) o IRRF não incide, porque a remessa já sofre a CIDE-Remessas. |
-O | (C) o IRRF incide com alíquota de 10%, igual à da CIDE-Remessas. |
-O | (D) o IRRF só incide se o serviço envolver transferência de tecnologia. |
-O | (E) o IRRF é substituído pela CIDE-Remessas, recolhida ao FNDCT. |
-I | Você marcou D; gabarito B. Causa: não sabia. O art. 2º-A reduziu para 15% o IRRF sobre remessas por assistência administrativa e semelhantes. **(D)** importa a ressalva de **software** da CIDE (art. 2º, § 1º-A), que não condiciona o IRRF. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7413` · Lei 10.168/2000, art. 2º-A (Planalto). [[P2 - Legislação Tributária Federal#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]] |
-
 ^learnkit-667893218
 T | 21/12 12:22 · faixa do decreto vai de zero até TIPI + 30 pontos; o piso é zero, não a alíquota básica |
 MCQ | Um produto tem alíquota básica de 15% na TIPI. Por decreto, sem nova lei, o Poder Executivo pode fixar a alíquota do IPI desse produto na faixa de: |
@@ -309,15 +289,6 @@ O | (D) dois: a saída da importadora e a saída do varejista. |
 O | (E) três: o registro da declaração de importação, o desembaraço e a saída da importadora. |
 I | Você marcou A; gabarito C. Causa: desatenção. São três fatos geradores: o desembaraço (importadora, art. 24, I), a saída da importadora (equiparada, art. 9º, I) e a saída do varejista (equiparado, art. 9º, IX). **(A)** para no desembaraço, como se o varejista não fosse equiparado. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:612` · RIPI, art. 9º, I e IX; art. 24, I. [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] |
 
-T | 21/12 14:45 · assistência administrativa: IRRF de 15% e também CIDE de 10% (§ 2º); royalties de marca: CIDE de 10% |
-MCQ | A Beta Ltda. faz, no mesmo mês, duas remessas ao exterior: uma por serviços de assistência administrativa e outra por royalties de uso de marca. Pela Lei 10.168/2000, é **correto** afirmar que: |
-A | (A) a primeira remessa sofre IRRF de 15%; a segunda sofre a CIDE-Remessas de 10%. |
-O | (B) as duas sofrem só a CIDE-Remessas de 10%, que afasta o IRRF. |
-O | (C) a primeira sofre CIDE-Remessas de 15%; a segunda, IRRF de 10%. |
-O | (D) só a segunda é tributada, porque assistência administrativa não envolve tecnologia. |
-O | (E) as duas sofrem IRRF de 15%, e a CIDE só incide sobre software. |
-I | Você marcou D; gabarito A. Causa: não sabia. A Lei 10.168 trata de dois tributos. A **CIDE-Remessas** (10%, art. 2º, § 4º) incide sobre royalties, tecnologia e serviços técnicos, inclusive uso de marca (art. 2º, § 1º), e desde 2002 também sobre serviços técnicos e de assistência administrativa (art. 2º, § 2º). O art. 2º-A reduz a 15% o **IRRF** sobre assistência administrativa e semelhantes. A primeira remessa sofre, portanto, IRRF de 15% **e** CIDE de 10%; a (A) é a única sem erro, embora não diga tudo. **(D)** erra ao dizer que só a segunda é tributada. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7413` · `MATERIAS/P2 - Legislação Tributária Federal.md:7370` · Lei 10.168/2000, arts. 2º, §§ 1º e 4º, e 2º-A. [[P2 - Legislação Tributária Federal#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]] |
-
 T | 21/12 14:45 · seguro: contribuinte é o segurado, a seguradora é responsável; factoring: contribuinte é o alienante; crédito externo fica fora do IOF-crédito |
 MCQ | Sobre o IOF, analise: ( ) No IOF sobre seguro, as seguradoras, ao cobrar o prêmio, não são contribuintes, mas só responsáveis pela cobrança e recolhimento. ( ) A operação de crédito externo fica fora do IOF-crédito, sem prejuízo do IOF-câmbio. ( ) Na alienação de direitos creditórios a empresas de factoring, o contribuinte é o adquirente. As afirmativas são, respectivamente: |
 A | (B) V, V e F. |
@@ -335,3 +306,21 @@ O | (C) por ser doação, não incidem impostos federais, só o ITCMD. |
 O | (D) os encargos do empréstimo não se registram como receita financeira da PJ. |
 O | (E) a devolução do principal é receita da PJ. |
 I | Você marcou A; gabarito B. Causa: não sabia. O empregado devolve o valor com correção e juros: é empréstimo (mútuo feneratício), não salário. O mútuo de recursos entre PJ e PF é operação de crédito sujeita ao IOF (RIOF, art. 3º, § 3º; Lei 9.779/1999), mesmo sem instituição financeira (STF, Tema 104). **(A)** ignora o dever de devolver. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6678` · `MATERIAS/P2 - Legislação Tributária Federal.md:6679` · RIOF, art. 3º, § 3º; STF, Tema 104. [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]] |
+
+T | 22/12 09:45 · contribuinte é quem recebe o dinheiro; quem entrega o dinheiro recolhe |
+MCQ | A Zeta Ltda., indústria que não integra o sistema financeiro, praticou três operações: emprestou recursos próprios a um sócio, pessoa física; vendeu direitos creditórios a uma empresa de *factoring*; e exportou máquinas em cobrança documentária a prazo. Assinale a afirmativa **correta**: |
+A | (D) No empréstimo, o sócio é o contribuinte do IOF, e a Zeta responde pela cobrança e pelo recolhimento. |
+O | (A) O empréstimo ao sócio não sofre IOF, porque a Zeta não é instituição financeira. |
+O | (B) Na venda dos direitos creditórios, a empresa de *factoring* é a contribuinte do IOF. |
+O | (C) Na exportação, o banco que entrega os documentos após o aceite passa a garantir o pagamento. |
+O | (E) A venda dos direitos creditórios não é operação de crédito, por ser simples cessão de bens. |
+I | Você marcou B; gabarito D. Causa: não sabia. No IOF-crédito, contribuinte é quem recebe o dinheiro; quem entrega o dinheiro cobra e recolhe, como responsável. No mútuo, o sócio é o tomador (contribuinte) e a Zeta, pessoa jurídica que concede, é responsável. No factoring, quem recebe o dinheiro é o alienante dos direitos creditórios. **(B)** põe a factoring, que é só responsável, no lugar do contribuinte. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6680` e `:6681` · RIOF, arts. 4º e 5º. [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]] |
+
+T | 22/12 10:08 · anexação vai ao DIAC em 60 dias da ocorrência, não em 30 |
+MCQ | Em 5 de maio, Lia anexou uma gleba vizinha à sua fazenda, já cadastrada na Receita Federal. Quanto às obrigações acessórias do ITR, Lia deve: |
+A | (A) comunicar a anexação por meio do DIAC, em 60 dias contados da ocorrência. |
+O | (B) comunicar a anexação por meio do DIAC, em 30 dias contados da ocorrência. |
+O | (C) informar a anexação somente no DIAT do ano seguinte. |
+O | (D) comunicar a anexação por meio do DIAT, em 60 dias contados da ocorrência. |
+O | (E) comunicar a anexação por meio do DIAC, em 60 dias contados de 1º de janeiro seguinte. |
+I | Você marcou B; gabarito A. Causa: não sabia. A anexação muda o cadastro do imóvel, por isso vai ao DIAC, em 60 dias contados da ocorrência. **(B)** acerta o documento e o marco inicial, mas troca o prazo por 30 dias. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6359` e `:6366` · Lei 9.393/1996, art. 6º, § 1º, II. [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |

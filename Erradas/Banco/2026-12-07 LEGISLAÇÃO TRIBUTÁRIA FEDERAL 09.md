@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando
 volta_em: 2026-12-17
-erros_heading: 7
+erros_heading: 8
 ---
 # CAFIR é da RFB; domicílio é o município da sede, não o da maior área
 

@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "intermediário"
 lote: "R7"
 situacao: ainda errando
-volta_em: 2026-12-17
-erros_heading: 7
+volta_em: 2026-12-23
+erros_heading: 8
 ---
 # 60 dias, não 30
 

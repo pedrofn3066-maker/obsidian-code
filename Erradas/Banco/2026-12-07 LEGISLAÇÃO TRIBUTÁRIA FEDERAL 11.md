@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P2"
 situacao: acertou depois
 volta_em: 2026-12-10
-erros_heading: 7
+erros_heading: 8
 ---
 # VTN = preço de mercado em 1º de janeiro, autoavaliação do contribuinte
 

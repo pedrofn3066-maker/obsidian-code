@@ -8,6 +8,28 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/12
+
+> [!question]- 22/12/2026 · P2 - Legislação Tributária Federal · contribuinte é quem recebe o dinheiro; quem entrega o dinheiro recolhe (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> No IOF-crédito, siga o dinheiro: ==quem recebe é contribuinte==, ==quem entrega recolhe==. No factoring, a vendedora dos recebíveis recebe o dinheiro, então ela é a contribuinte.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Operação | Recebe o dinheiro = contribuinte | Entrega o dinheiro = responsável |
+> > | --- | --- | --- |
+> > | mútuo PJ → PF | tomador (sócio) | PJ que concede (Zeta) |
+> > | factoring | alienante do direito creditório (Zeta) | empresa de factoring |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:6680` e `:6681` · RIOF, arts. 4º e 5º
+
+> [!question]- 22/12/2026 · P2 - Legislação Tributária Federal · anexação vai ao DIAC em 60 dias da ocorrência, não em 30 (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Mudou o cadastro do imóvel rural: ==DIAC em 60 dias== da ocorrência. O erro que se repete é o número: 30 é a distratora.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:6359` e `:6366` · Lei 9.393/1996, art. 6º, § 1º, II
+
 ### 21/12
 
 > [!question]- 21/12/2026 · P2 - Legislação Tributária Federal · vendas canceladas saem da base; devolução no não cumulativo gera crédito (análise enxuta do lote R2 da /revisao)

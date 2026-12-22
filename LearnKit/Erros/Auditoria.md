@@ -2,30 +2,6 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 22/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
-^learnkit-702666846
-T | 29/09 · Não obteve evidência, efeitos generalizados e sem renúncia: abstenção (NBC TA 705, item 13) |
-MCQ | Um auditor independente foi nomeado para auditar as demonstrações contábeis de uma entidade do setor público.
-No entanto, o auditor não conseguiu obter evidência de auditoria apropriada e suficiente. Além disso, ele concluiu que possíveis efeitos de distorções não detectadas sobre as demonstrações contábeis poderiam ser relevantes e generalizados, de modo que uma ressalva na opinião seria inadequada para comunicar a gravidade da situação.
-Não é possível ao auditor renunciar ao trabalho de auditoria antes da emissão do seu relatório.
-Nesse caso, ele deve |
-A | (E) abster-se de expressar uma opinião sobre as demonstrações contábeis. |
-O | (A) emitir um relatório com opinião adversa. |
-O | (B) destacar o fato em um parágrafo de ênfase. |
-O | (C) destacar o fato em um parágrafo de Outros Assuntos. |
-O | (D) emitir o seu relatório com atraso, após o prazo acordado. |
-I | Você marcou A; gabarito E. NBC TA 705, item 13(b): sem evidência apropriada e suficiente e com possíveis efeitos relevantes e generalizados, o auditor deve (i) renunciar, se praticável e possível, ou (ii) se a renúncia não for possível, abster-se de expressar opinião. **(A)** adversa exige evidência **obtida** (item 8). **(B)** ênfase é para assunto **apropriadamente divulgado** nas demonstrações. **(C)** Outros Assuntos é para assunto **não divulgado** relevante para entender a auditoria ou o relatório. **(D)** atrasar o relatório não é solução prevista. Fonte: comentário do TEC (NBC TA 705, itens 8 e 13; NBC TA 706, item 7) · cofre `MATERIAS/P1 - Auditoria.md:337`. |
-
-^learnkit-134157612
-T | 29/09 · Sem segurança razoável, ressalva insuficiente e sem renúncia: abster-se (NBC TA 200 R1) |
-MCQ | Ao realizar a auditoria de uma entidade, um auditor independente constatou que não era possível obter segurança razoável. Além disso, considerou a opinião com ressalva em seu relatório insuficiente nas circunstâncias para atender aos usuários previstos das demonstrações contábeis. Ainda, a renúncia do trabalho não era possível, de acordo com a regulamentação.
-De acordo com a NBC TA 200 (R1) – OBJETIVOS GERAIS DO AUDITOR INDEPENDENTE E A CONDUÇÃO DA AUDITORIA EM CONFORMIDADE COM NORMAS DE AUDITORIA, nesse caso, o auditor deve |
-A | (A) abster-se de emitir a sua opinião. |
-O | (B) acrescentar uma ênfase em seu relatório. |
-O | (C) emitir um relatório com opinião adversa. |
-O | (D) repetir a opinião emitida no período anterior. |
-O | (E) assumir a responsabilidade pela situação da entidade. |
-I | Você marcou C; gabarito A. NBC TA 200 (R1), item 12: quando não é possível obter segurança razoável e a ressalva é insuficiente, o auditor abstém-se de emitir opinião ou renuncia ao trabalho, se a renúncia for possível. O enunciado exclui a renúncia, então resta a abstenção. **(C)** opinião adversa pressupõe que o auditor **obteve** evidência e concluiu que as distorções são relevantes e generalizadas; aqui o problema é **não conseguir** evidência. **(B)** ênfase só destaca assunto já divulgado nas demonstrações (NBC TA 706). **(D)** repetir opinião ignora o período corrente. **(E)** o auditor não assume responsabilidade pela entidade. Fonte: comentário do TEC (NBC TA 200 R1, item 12; NBC TA 705; NBC TA 706) · cofre `MATERIAS/P1 - Auditoria.md:337`. |
-
 ^learnkit-951066126
 T | 29/09 · Continuidade: condição operacional × financeira (NBC TA 570) |
 MCQ | Na execução de procedimentos de avaliação de risco, o auditor deve verificar se existem eventos ou condições que possam levantar dúvida significativa quanto à capacidade de continuidade operacional da entidade.
@@ -102,16 +78,3 @@ O | (B) cálculo errado das perdas estimadas com crédito de liquidação duvido
 O | (C) não contabilização da baixa do estoque / ausência de produtos para venda. |
 O | (D) reconhecimento de despesa antecipada por valor maior / subavaliação do caixa. |
 I | Você marcou A; gabarito E. Causa: não sabia. O empréstimo fictício está no passivo e gera juros que não existem: **despesa financeira superavaliada**. **(A)** não é erro: passivo contingente não se reconhece (CPC 25), só se divulga. (B), (C) e (D) tratam de contas do ativo. Fonte: `MATERIAS/P1 - Auditoria.md:2310` · FGV 2021 SEFAZ-ES AFRE Q58 (gab. A oficial na prova; aqui reordenada para E). [[P1 - Auditoria#Testes de superavaliação e subavaliação]] |
-
-T | 21/12 23:32 · ênfase: assunto que está nas demonstrações e não muda a opinião |
-MCQ | Sobre o parágrafo de ênfase, avalie:
-I. Refere-se à informação que resulta na modificação da opinião do auditor.
-II. Chama a atenção para assunto apresentado ou divulgado nas demonstrações, fundamental para a sua compreensão.
-III. Comunica assunto não apresentado nem divulgado nas demonstrações, relevante para o entendimento da auditoria.
-Está correto o que se afirma em: |
-A | (C) II, apenas. |
-O | (A) I, II e III. |
-O | (B) I e III, apenas. |
-O | (D) II e III, apenas. |
-O | (E) III, apenas. |
-I | Você marcou B; gabarito C. Causa: não sabia. Só a **II**: a ênfase destaca assunto que já está nas demonstrações e é fundamental para compreendê-las. A **I** erra porque a ênfase não modifica a opinião. A **III** descreve o parágrafo de *outros assuntos*. Fonte: [[FGV 2025 - CAGE-RS - Auditor do Estado (Manhã)#Q76]] · NBC TA 706. [[P1 - Auditoria#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]] |

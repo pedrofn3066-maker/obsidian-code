@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/12
+
+> [!question]- 22/12/2026 · P1 - Estatística · p0 fora do intervalo rejeita H0; não existe decisão inconclusiva (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Com o intervalo de confiança pronto, ==não há conta==: olhe se p0 está ==dentro== (não rejeita) ou ==fora== (rejeita). IC de 95% corresponde ao teste bilateral a 5%.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | p0 | Posição | Decisão a 5% |
+> > | --- | --- | --- |
+> > | 0,20 | dentro | não rejeita |
+> > | 0,15 | fora | rejeita |
+> > | 0,23 | fora | rejeita |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] — `MATERIAS/P1 - Estatística.md:2197` e `:2203` · FGV 2023 RFB Auditor (Gerais) Q31
+
 ### 13/12
 
 > [!question]- 13/12/2026 · P1 - Estatística · pelo menos 2 = exatamente 2 + exatamente 3 (análise enxuta do lote SM1 da /simulado)

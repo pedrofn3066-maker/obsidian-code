@@ -6,10 +6,11 @@ bloco: "Auditoria"
 assuntos:
   - "Que teste vai com qual conta"
   - "Métodos de Seleção, Estratificação, Projeção e NBC T 11"
+  - "- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;"
 slot:
-total: 2
-acertos: 2
-tempo_min: 4
+total: 3
+acertos: 3
+tempo_min: 10
 erro_tipo:
 banca: FGV
 origem: aula

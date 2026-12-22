@@ -51,3 +51,15 @@ O | (B) a distribuição Exponencial prevê o valor total de ICMS mensal, pois a
 O | (D) o intervalo entre R$ 60.000 e R$ 100.000 cobre, pela regra empírica da normal, aproximadamente 68% de todas as operações fiscais. |
 O | (E) a probabilidade de encontrar a primeira declaração irregular após a 10ª tentativa é calculada pela Binomial (n = 10, p = 0,02). |
 I | Você marcou D; gabarito C. Causa: chute. Pela regra empírica da normal, 68% estão em μ ± 1σ (R$ 70.000 a R$ 90.000), 95% em μ ± 2σ (R$ 60.000 a R$ 100.000) e 99,7% em μ ± 3σ (R$ 50.000 a R$ 110.000). A alternativa (D) erra ao atribuir 68% ao intervalo de ±2σ. A correta é (C): com n = 500 grande e p = 0,02 pequeno, a Binomial aproxima-se por Poisson com λ = n·p = 10. Fonte: MATERIAS/P1 - Estatística.md:1137-1141; 108833083:Q104 (FCC 2026 SEFAZ-MT). [[P1 - Estatística#Distribuições Contínuas]] |
+
+T | 22/12 10:08 · p0 fora do intervalo rejeita H0; não existe decisão inconclusiva |
+MCQ | Com uma amostra de 1.600 trabalhadores, obteve-se para a proporção populacional p o intervalo de 95% de confiança (0,18; 0,22). Deseja-se testar H0: p = p0 contra a alternativa bilateral, ao nível de significância de 5%. Avalie:
+I. Se p0 = 0,20, a hipótese nula deve ser rejeitada.
+II. Se p0 = 0,15, a hipótese nula não deve ser rejeitada.
+III. Se p0 = 0,23, a decisão fica inconclusiva. As afirmativas são, respectivamente: |
+A | (E) F, F e F. |
+O | (A) V, V e F. |
+O | (B) V, F e F. |
+O | (C) F, F e V. |
+O | (D) F, V e F. |
+I | Você marcou C; gabarito E. Causa: não sabia. O intervalo de 95% reúne os valores compatíveis com a amostra a 5%. p0 dentro do intervalo: não se rejeita H0. p0 fora: rejeita-se. **(C)** acerta I e II, mas trata 0,23 como inconclusivo; 0,23 está fora de (0,18; 0,22), então H0 é rejeitada. Fonte: `MATERIAS/P1 - Estatística.md:2197` e `:2203` · FGV 2023 RFB Auditor (Gerais) Q31. [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] |

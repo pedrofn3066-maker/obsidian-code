@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-22
+situacao: acertou depois
+volta_em: 2026-12-24
 erros_heading: 3
 ---
 # recolhe-se ao Tesouro Nacional, vai ao FNDCT e entra na LOA; FINEP não recebe nem fiscaliza

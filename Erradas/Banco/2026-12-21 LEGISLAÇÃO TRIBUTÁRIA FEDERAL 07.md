@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P3"
-situacao: ainda errando
-volta_em: 2026-12-22
+situacao: acertou depois
+volta_em: 2026-12-24
 erros_heading: 3
 ---
 # assistência administrativa: IRRF de 15% e também CIDE de 10% (§ 2º); royalties de marca: CIDE de 10%

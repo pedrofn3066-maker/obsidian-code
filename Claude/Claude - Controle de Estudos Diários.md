@@ -24,6 +24,14 @@ tags:
 > * **Matéria:** [[Claude - P2 - Reforma Tributária|P2 - Reforma Tributária]]
 >   * **Assunto:** sem comprovação em 180 dias, o tributo é cobrado do exportador, não do comprador (lote R2 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Reforma Tributária (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
+>   * **Assunto:** contribuinte é quem recebe o dinheiro; quem entrega o dinheiro recolhe (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** anexação vai ao DIAC em 60 dias da ocorrência, não em 30 (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** p0 fora do intervalo rejeita H0; não existe decisão inconclusiva (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
 
 > [!calendar]- 📅 21/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]

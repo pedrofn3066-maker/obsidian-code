@@ -18,6 +18,60 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/12
+
+> [!calendar]- 📅 22/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 22/12 09:45 · Legislação Tributária Federal · Treino de IOF-crédito: contribuinte × responsável pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — contribuinte é quem recebe o dinheiro; quem entrega o dinheiro recolhe
+> > A Zeta Ltda., indústria que não integra o sistema financeiro, praticou três operações: emprestou recursos próprios a um sócio, pessoa física; vendeu direitos creditórios a uma empresa de *factoring*; e exportou máquinas em cobrança documentária a prazo. Assinale a afirmativa **correta**:
+> >
+> > (A) O empréstimo ao sócio não sofre IOF, porque a Zeta não é instituição financeira.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Na venda dos direitos creditórios, a empresa de *factoring* é a contribuinte do IOF.</mark>
+> > (C) Na exportação, o banco que entrega os documentos após o aceite passa a garantir o pagamento.
+> > (D) <mark style="background:#affad1">No empréstimo, o sócio é o contribuinte do IOF, e a Zeta responde pela cobrança e pelo recolhimento.</mark>
+> > (E) A venda dos direitos creditórios não é operação de crédito, por ser simples cessão de bens.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No IOF-crédito, ==contribuinte é quem recebe o dinheiro==; quem entrega o dinheiro cobra e recolhe, como ==responsável==. No mútuo, o sócio é o <span class="g-comp">tomador</span> (contribuinte) e a Zeta, pessoa jurídica que concede, é responsável. No factoring, quem recebe o dinheiro é o <span class="g-comp">alienante</span> dos direitos creditórios. **(B)** põe a factoring, que é só responsável, no lugar do contribuinte.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Operação | Recebe o dinheiro = contribuinte | Entrega o dinheiro = responsável |
+> > > | --- | --- | --- |
+> > > | mútuo PJ → PF | tomador (sócio) | PJ que concede (Zeta) |
+> > > | factoring | alienante do direito creditório (Zeta) | empresa de factoring |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o responsável pelo contribuinte no factoring.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:6680` e `:6681` · RIOF, arts. 4º e 5º
+>
+> > [!question]- 22/12 10:08 · Legislação Tributária Federal · Treino de ITR: prazo do DIAC pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — anexação vai ao DIAC em 60 dias da ocorrência, não em 30
+> > Em 5 de maio, Lia anexou uma gleba vizinha à sua fazenda, já cadastrada na Receita Federal. Quanto às obrigações acessórias do ITR, Lia deve:
+> >
+> > (A) <mark style="background:#affad1">comunicar a anexação por meio do DIAC, em 60 dias contados da ocorrência.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">comunicar a anexação por meio do DIAC, em 30 dias contados da ocorrência.</mark>
+> > (C) informar a anexação somente no DIAT do ano seguinte.
+> > (D) comunicar a anexação por meio do DIAT, em 60 dias contados da ocorrência.
+> > (E) comunicar a anexação por meio do DIAC, em 60 dias contados de 1º de janeiro seguinte.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A anexação muda o ==cadastro== do imóvel, por isso vai ao ==DIAC==, em <span class="g-prazo">60 dias</span> contados da ocorrência. **(B)** acerta o documento e o marco inicial, mas troca o prazo por 30 dias.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > 30 no lugar de 60: a mesma troca das vezes anteriores. O documento já está certo; falta só o número.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 9.393/1996, art. 6º, § 1º
+> > > § 1º É obrigatória, no prazo de sessenta dias, contado de sua ocorrência, a comunicação das seguintes alterações: I - desmembramento; II - anexação;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:6359` e `:6366` · Lei 9.393/1996, art. 6º, § 1º, II
+
 ### 21/12
 
 > [!calendar]- 📅 21/12/2026 (9 dúvidas · clique para expandir)

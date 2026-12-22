@@ -15,7 +15,7 @@ nota: "P2 - Reforma Tributária"
 secao: "Exportações (arts. 79 a 83)"
 conceito: "180 dias do DF-e sem comprovar a exportação: considera-se operação onerosa e cobra-se do exportador (art. 81-A)"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "avançado"
 lote: "R2"
 situacao: ainda errando

@@ -26,6 +26,37 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/12
+
+> [!calendar]- 📅 22/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 22/12 10:08 · Estatística · Treino de intervalo de confiança × teste de hipótese pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — p0 fora do intervalo rejeita H0; não existe decisão inconclusiva
+> > Com uma amostra de 1.600 trabalhadores, obteve-se para a proporção populacional p o intervalo de 95% de confiança (0,18; 0,22). Deseja-se testar H0: p = p0 contra a alternativa bilateral, ao nível de significância de 5%. Avalie: I. Se p0 = 0,20, a hipótese nula deve ser rejeitada. II. Se p0 = 0,15, a hipótese nula não deve ser rejeitada. III. Se p0 = 0,23, a decisão fica inconclusiva. As afirmativas são, respectivamente:
+> >
+> > (A) V, V e F.
+> > (B) V, F e F.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">F, F e V.</mark>
+> > (D) F, V e F.
+> > (E) <mark style="background:#affad1">F, F e F.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O intervalo de 95% reúne os valores compatíveis com a amostra a <span class="g-num">5%</span>. p0 ==dentro== do intervalo: não se rejeita H0. p0 ==fora==: rejeita-se. **(C)** acerta I e II, mas trata 0,23 como inconclusivo; 0,23 está fora de (0,18; 0,22), então H0 é rejeitada.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | p0 | Posição | Decisão a 5% |
+> > > | --- | --- | --- |
+> > > | 0,20 | dentro | não rejeita |
+> > > | 0,15 | fora | rejeita |
+> > > | 0,23 | fora | rejeita |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Inconclusiva": o teste sempre termina em rejeitar ou não rejeitar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]]
+> > > **Fonte:** `MATERIAS/P1 - Estatística.md:2197` e `:2203` · FGV 2023 RFB Auditor (Gerais) Q31
+
 ### 13/12
 
 > [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)

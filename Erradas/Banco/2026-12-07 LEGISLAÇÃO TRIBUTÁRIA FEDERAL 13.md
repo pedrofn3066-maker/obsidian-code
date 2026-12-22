@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P2"
 situacao: acertou depois
 volta_em: 2026-12-10
-erros_heading: 7
+erros_heading: 8
 ---
 # entrega atrasada: 1% ao mês sobre o imposto (mín. R$ 50); 0,33% ao dia é do pagamento
 

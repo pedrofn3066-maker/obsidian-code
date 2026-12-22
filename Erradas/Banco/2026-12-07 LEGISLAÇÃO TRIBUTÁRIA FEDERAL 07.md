@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-12-17
-erros_heading: 7
+volta_em: 2026-12-23
+erros_heading: 8
 ---
 # alteração cadastral (usufruto) comunicada em 60 dias
 

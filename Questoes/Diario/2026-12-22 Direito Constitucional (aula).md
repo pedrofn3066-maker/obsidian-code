@@ -5,10 +5,11 @@ materia: "Direito Constitucional"
 bloco: "Const./Adm./Civil/Penal"
 assuntos:
   - "Controle Concentrado - ADI e ADC (art. 102, I, \"a\", e art. 103 da CF/1988)"
+  - "ADPF - Argüição de Descumprimento de Preceito Fundamental (Lei nº 9.882/1999)"
 slot:
-total: 1
-acertos: 1
-tempo_min: 2
+total: 2
+acertos: 2
+tempo_min: 7
 erro_tipo:
 banca: FGV
 origem: aula

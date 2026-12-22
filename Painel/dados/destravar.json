@@ -143,5 +143,160 @@
    ],
    "fonte": "P2 - Legislação Tributária Federal, linhas 6355 a 6386; Lei 9.393/1996, arts. 6º a 9º e 13 (texto na nota)"
   }
+ },
+ {
+  "nota": "P2 - Legislação Tributária Federal",
+  "heading": "CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)",
+  "dia": "2026-12-22",
+  "n": 5,
+  "formato": "confronto",
+  "motivo": "o mesmo ponto caiu 2 vezes (IRRF sobre remessa por assistência administrativa e semelhantes tem alíquota reduzida de 15% (art. 2º-A))",
+  "endereco": "CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)",
+  "min": 5,
+  "conteudo": {
+   "logica": "Nos três erros você seguiu a mesma pista: a palavra ==tecnologia==. Sem tecnologia, achou que não havia tributo; com ela, mandou o dinheiro para a FINEP. A tecnologia explica **para onde o dinheiro vai**, e não **quem é tributado**.\n\n1. **Uma remessa, duas perguntas.** Quem paga daqui contribui? Isso é a ==CIDE==. Quem recebe lá fora teve renda? Isso é o ==IRRF==. São tributos diferentes, por isso um não afasta o outro.\n2. **A CIDE começou na tecnologia e cresceu.** Desde 2002 alcança também serviços técnicos, ==assistência administrativa== e royalties a qualquer título. Alíquota de 10%.\n3. **O IRRF não pergunta por tecnologia.** Na assistência administrativa, a lei só reduziu a alíquota para ==15%==. Reduzir não é dispensar.\n4. **\"Só se houver transferência de tecnologia\" é ressalva de um caso:** o ==software==, e só na CIDE.\n5. **Curso de servidor pago por ente público** a instituição de ensino no exterior fica fora dos dois. Esse você já sabe.\n6. **O dinheiro é tributo federal como os outros:** entra no ==Tesouro Nacional==, aparece na proposta de LOA e só então vai ao FNDCT. Quem fiscaliza é a Receita.\n\n*A divisão em duas perguntas e a ideia de que a tecnologia só marca o destino são leitura didática; a lei traz só as regras.*",
+   "exemplo": "A rede de padarias Trigal Ltda. paga R$ 100 mil a um escritório de Lisboa que cuida da sua rotina administrativa. Não há tecnologia nenhuma. A Trigal deve R$ 10 mil de CIDE, por conta própria, e retém R$ 15 mil de IRRF do que o escritório receberia. Conta simplificada, com os dois tributos sobre os mesmos R$ 100 mil.",
+   "bizu": [
+    "Remessa ao exterior: faça **duas** perguntas, uma para a CIDE e outra para o IRRF. Nunca pare na primeira.",
+    "Assistência administrativa: **10 + 15**. CIDE de 10% e IRRF de 15%, juntos.",
+    "\"Transferência de tecnologia\" como condição só vale para **software**, e só na CIDE.",
+    "Caminho do dinheiro: **Tesouro → LOA → FNDCT**. Apareceu FINEP recebendo ou fiscalizando, desconfie.",
+    "**30%** é piso para Norte, Nordeste e Centro-Oeste. Não é a totalidade."
+   ],
+   "confronto": {
+    "colunas": [
+     "",
+     "CIDE-Remessas",
+     "IRRF"
+    ],
+    "linhas": [
+     [
+      "Pergunta que responde",
+      "Quem paga daqui deve contribuir?",
+      "Quem recebe lá fora teve renda?"
+     ],
+     [
+      "Quem suporta",
+      "A PJ que remete",
+      "O beneficiário no exterior, com retenção aqui"
+     ],
+     [
+      "Assistência administrativa",
+      "10%",
+      "15%"
+     ],
+     [
+      "Royalties de marca ou patente",
+      "10%",
+      "A Lei 10.168 não trata"
+     ],
+     [
+      "Software sem transferência de tecnologia",
+      "Não incide",
+      "A Lei 10.168 não trata"
+     ],
+     [
+      "Curso de servidor pago por ente público",
+      "Não incide",
+      "Não incide"
+     ],
+     [
+      "Depende de haver tecnologia?",
+      "Só no software",
+      "Não"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Uma empresa paga assistência administrativa a um escritório no exterior, sem tecnologia nenhuma. Quais tributos e por que os dois?",
+     "r": "CIDE de 10% e IRRF de 15%. A CIDE é contribuição de quem remete; o IRRF é imposto sobre a renda de quem recebe."
+    },
+    {
+     "p": "Em que caso a transferência de tecnologia decide se há CIDE?",
+     "r": "No software: a licença de uso ou a comercialização só paga CIDE se houver transferência da tecnologia."
+    },
+    {
+     "p": "Conte o caminho do dinheiro da CIDE-Remessas, da empresa até o destino final.",
+     "r": "É recolhido ao Tesouro Nacional, incluído na proposta de LOA e destinado ao FNDCT; 30%, no mínimo, vão ao Norte, Nordeste e Centro-Oeste. A Receita fiscaliza."
+    }
+   ],
+   "fonte": "P2 - Legislação Tributária Federal, linhas 7370 a 7429; Lei 10.168/2000, arts. 2º, 2º-A, 2º-B, 3º, 4º e 6º (texto na nota)"
+  }
+ },
+ {
+  "nota": "P2 - Legislação Tributária Federal",
+  "heading": "IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)",
+  "dia": "2026-12-22",
+  "n": 7,
+  "formato": "confronto",
+  "motivo": "o mesmo ponto caiu 2 vezes (podem optar pela equiparação o comerciante de bens de produção e a cooperativa de venda em comum de bens de produção do…)",
+  "endereco": "IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)",
+  "min": 3,
+  "conteudo": {
+   "logica": "Nos quatro erros faltou a mesma pergunta: ==por que alguém escolheria pagar IPI?== Sem essa resposta, a opção parece um peso, e você a entregou a quem já é obrigado, a quem não ganha nada com ela ou a um ato solene da Receita.\n\n1. **O motivo é o cliente.** A indústria que compra abate o IPI das compras no IPI das vendas. Se o fornecedor não é contribuinte, não destaca IPI e o cliente fica sem crédito.\n2. **Então só opta quem vende para quem aproveita o crédito:** o comerciante de ==bens de produção== que vende a industriais ou revendedores, e a ==cooperativa== que vende em comum os bens de produção dos associados.\n3. **O varejista que vende ao consumidor final não opta.** O cliente dele não se credita de nada.\n4. **Importador, filial que recebe da repartição aduaneira e atacadista de joias também não optam.** A lei já os equiparou, e quem é obrigado não escolhe.\n5. **Se é escolha dele, ele entra e sai sozinho:** alteração cadastral no ==CNPJ==, nos dois sentidos. O RIPI não prevê deferimento, carência nem irretratabilidade.\n6. **Sair não apaga o passado.** Até formalizar a desistência, cumpre tudo como contribuinte; depois, continua respondendo pelo que praticou nessa condição.\n\n*O motivo do crédito está na nota; usá-lo para deduzir quem pode optar é leitura didática. A lei traz só o rol e o procedimento.*",
+   "exemplo": "A Casa do Rolamento revende peças de máquinas a fábricas e perde clientes, porque não gera crédito de IPI. Opta pela equiparação mudando o cadastro no CNPJ e passa a destacar o imposto. Dois anos depois, prefere vender a oficinas de bairro e muda o cadastro de novo, sem pedir autorização. O IPI não pago de uma venda feita enquanto era optante continua devido.",
+   "bizu": [
+    "Leu \"opção\"? Pergunte: **o cliente dele aproveita crédito?** Se não, ele não está no rol.",
+    "Só dois optam: **comerciante** e **cooperativa**, e os dois com **bens de produção**.",
+    "Importou, recebeu da repartição aduaneira ou é atacadista de joias: é **por lei**, não por opção.",
+    "Entrou pelo **CNPJ**, sai pelo **CNPJ**. Apareceu Delegado, prazo de cinco anos ou \"irretratável\", desconfie.",
+    "Irretratável no ano-calendário é a opção pelo **Simples**, não esta."
+   ],
+   "confronto": {
+    "colunas": [
+     "",
+     "Equiparado por lei",
+     "Equiparado por opção"
+    ],
+    "linhas": [
+     [
+      "Quem decide",
+      "A lei",
+      "O próprio estabelecimento"
+     ],
+     [
+      "Quem é",
+      "Importador; filial que recebe importado direto da repartição aduaneira; atacadista de joias e metais preciosos, entre outros",
+      "Comerciante de bens de produção que vende a industriais ou revendedores; cooperativa de venda em comum de bens de produção"
+     ],
+     [
+      "Por que existe",
+      "A lei quis alcançar aquela saída",
+      "Dar crédito de IPI ao cliente"
+     ],
+     [
+      "Como entra",
+      "Basta estar na hipótese",
+      "Alteração cadastral no CNPJ"
+     ],
+     [
+      "Como sai",
+      "Deixando de estar na hipótese",
+      "Alteração cadastral no CNPJ"
+     ],
+     [
+      "Depois de sair",
+      "—",
+      "Responde pelos atos praticados como contribuinte"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Por que um comerciante que não deve IPI escolheria pagar?",
+     "r": "Para destacar o imposto e permitir que o cliente industrial se credite. Sem isso, o cliente pode preferir outro fornecedor."
+    },
+    {
+     "p": "O varejista de bens de consumo e o importador não estão no rol da opção. Qual é o motivo de cada um?",
+     "r": "O varejista vende ao consumidor final, que não se credita. O importador já é equiparado por lei, então não há o que escolher."
+    },
+    {
+     "p": "Como o optante desiste, e o que acontece com o que ele devia?",
+     "r": "Altera o cadastro no CNPJ. Continua obrigado pelos atos que praticou enquanto era contribuinte."
+    }
+   ],
+   "fonte": "P2 - Legislação Tributária Federal, linhas 790 a 823; RIPI, arts. 9º e 11 a 13 (arts. 11 a 13 com texto na nota)"
+  }
  }
 ]
