@@ -29,7 +29,7 @@
  "janela": 30,
  "alvo_pontos": 192,
  "total_pontos": 220,
- "provaveis": 165.3,
+ "provaveis": 165.2,
  "discursiva": {
   "nivel": "iniciante",
   "descricao": "1 quesito, 5–7 linhas",
@@ -101,19 +101,19 @@
     "P2 - Estatística Aplicada"
    ],
    "nota_principal": "P1 - Raciocínio Lógico",
-   "questoes_janela": 77,
-   "acerto_janela": 0.818,
-   "acerto_base": 0.818,
+   "questoes_janela": 78,
+   "acerto_janela": 0.808,
+   "acerto_base": 0.808,
    "topicos": {
     "em_dia": 9,
-    "revisar": 0,
-    "sem_teste": 9,
+    "revisar": 1,
+    "sem_teste": 8,
     "nao_visto": 7
    },
    "vistos_pct": 72,
-   "treinados_pct": 36,
-   "erros_pendentes": 9,
-   "provaveis": 4.9,
+   "treinados_pct": 40,
+   "erros_pendentes": 10,
+   "provaveis": 4.8,
    "alvo": 0.8,
    "ganho": 0.0
   },
@@ -153,12 +153,12 @@
     "P1 - Direito Administrativo"
    ],
    "nota_principal": "P1 - Direito Administrativo",
-   "questoes_janela": 87,
-   "acerto_janela": 0.701,
-   "acerto_base": 0.701,
+   "questoes_janela": 88,
+   "acerto_janela": 0.705,
+   "acerto_base": 0.705,
    "topicos": {
-    "em_dia": 3,
-    "revisar": 3,
+    "em_dia": 4,
+    "revisar": 2,
     "sem_teste": 7,
     "nao_visto": 0
    },
@@ -188,10 +188,10 @@
     "em_dia": 11,
     "revisar": 1,
     "sem_teste": 32,
-    "nao_visto": 18
+    "nao_visto": 12
    },
-   "vistos_pct": 71,
-   "treinados_pct": 19,
+   "vistos_pct": 79,
+   "treinados_pct": 21,
    "erros_pendentes": 38,
    "provaveis": 4.6,
    "alvo": 0.8,
@@ -215,7 +215,7 @@
     "em_dia": 17,
     "revisar": 3,
     "sem_teste": 215,
-    "nao_visto": 8
+    "nao_visto": 7
    },
    "vistos_pct": 97,
    "treinados_pct": 8,
@@ -350,11 +350,11 @@
    "topicos": {
     "em_dia": 15,
     "revisar": 5,
-    "sem_teste": 42,
+    "sem_teste": 44,
     "nao_visto": 0
    },
    "vistos_pct": 100,
-   "treinados_pct": 32,
+   "treinados_pct": 31,
    "erros_pendentes": 15,
    "provaveis": 14.0,
    "alvo": 0.9,
@@ -370,18 +370,18 @@
     "P2 - Legislação Tributária Federal"
    ],
    "nota_principal": "P2 - Legislação Tributária Federal",
-   "questoes_janela": 298,
-   "acerto_janela": 0.695,
-   "acerto_base": 0.695,
+   "questoes_janela": 301,
+   "acerto_janela": 0.694,
+   "acerto_base": 0.694,
    "topicos": {
-    "em_dia": 34,
-    "revisar": 20,
-    "sem_teste": 134,
+    "em_dia": 35,
+    "revisar": 19,
+    "sem_teste": 136,
     "nao_visto": 0
    },
    "vistos_pct": 100,
-   "treinados_pct": 29,
-   "erros_pendentes": 35,
+   "treinados_pct": 28,
+   "erros_pendentes": 33,
    "provaveis": 16.7,
    "alvo": 0.9,
    "ganho": 4.9
@@ -402,11 +402,11 @@
    "topicos": {
     "em_dia": 30,
     "revisar": 8,
-    "sem_teste": 59,
+    "sem_teste": 64,
     "nao_visto": 0
    },
    "vistos_pct": 100,
-   "treinados_pct": 39,
+   "treinados_pct": 37,
    "erros_pendentes": 29,
    "provaveis": 15.2,
    "alvo": 0.9,

@@ -1,7 +1,7 @@
 ---
 name: treino
-description: Treino a partir dos erros do TEC — gera questões (Artifact) e
-  flashcards (Anki) com base no que o Pedro erra, lendo MATERIAS/ e Erradas/. Aciona com /treino ou quando ele pedir "treinar",
+description: Treino a partir dos erros do TEC — gera questões (Artifact) com
+  base no que o Pedro erra, lendo MATERIAS/ e Erradas/; flashcards só se ele pedir. Aciona com /treino ou quando ele pedir "treinar",
   "praticar", "reforçar [matéria]", "flashcards de X", "revisar rápido Y", ou
   falar dos pontos fracos.
 metadata:

@@ -25,7 +25,8 @@ Quem estuda não precisa abrir isto. Abra só para **procurar uma coisa específ
 | `Painel/` (mais 4, em 03/11) | `Painel/` | `Dia`, `Diagnóstico de erro`, `Fila de reforço` e `Fila de revisão` (a Dataview antiga; a viva é `Painel/Fila de revisão por tópico`): fora dos arquivos abertos recentemente. O Fechamento de domingo do `plano-dia.py` aponta para cá |
 | `Análise/` | raiz | Em 06/11: painel de Análise Quantitativa (TRI, Bayes, Brier, grafo) e as 5 notas de método. Consulta, não uso diário; `PY/analise-painel.py` já grava em `Detalhes/Análise/Análise.md` |
 | `Painel/Histórico do progresso.md` | (nova) | Em 01/12: uma linha por dia do painel Progresso do Nexus (tópicos em dia, a revisar, sem teste, não vistos), gravada pelo `PY/progresso-vault.py --json`. Não edite à mão |
+| `Scripts aposentados/` | `PY/` e `/treino` | Em 22/12/2026: sincronização com o cofre do ISS Santos, captura do Guruja, pacote do Gem e as instruções de Anki do `/treino`. Nada os chama |
 
-## Pastas técnicas escondidas da barra lateral
+## Pastas técnicas que ficam na raiz
 
-`PY`, `TEMPLATE`, `MATERIAL`, `wiki` e `Z IMG` continuam no lugar, porque scripts, skills e plugins usam esses caminhos. Elas só ficam escondidas pelo snippet `foco-estudo` (Configurações → Aparência → Snippets de CSS). Para vê-las de novo, desligue esse snippet. Busca, links e scripts não são afetados.
+`PY`, `TEMPLATE`, `MATERIAL`, `wiki` e `Z IMG` continuam no lugar, porque scripts, skills e plugins usam esses caminhos. Hoje elas aparecem normalmente na barra lateral: o snippet que as escondia (`foco-estudo`) estava vazio e saiu em 22/12/2026.
