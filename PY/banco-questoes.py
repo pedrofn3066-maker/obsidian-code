@@ -72,6 +72,7 @@ nfc, norm = SB.nfc, PR.norm
 #   normalizar-diario.py → montar_mapa_materia/norm_materia (nome canônico da matéria e apelidos, como no Diario)
 ND = _importar("normalizar-diario.py", "normalizar_diario")
 MAPA_MATERIA = ND.montar_mapa_materia()
+_PD = _importar("plano-dia.py", "plano_dia_bq")   # rótulos da Grade → notas
 MAPA_MATERIA[ND.chave("lte nacional")] = "Legislação Tributária Estadual (RS)"   # segmento do slot, mora na nota do RS
 ABREV = [(re.compile(r"^Dir\.\s*"), "Direito "), (re.compile(r"^Contab\.\s*"), "Contabilidade "),
          (re.compile(r"^Adm\.\s*"), "Administração ")]
@@ -93,6 +94,10 @@ def termos_materia(termo):
     c = materia_canonica(termo)
     if c and norm(c) not in out:
         out.append(norm(c))
+    for s in _PD.notas_do_rotulo(termo):   # rótulo da Grade: "Português e Inglês", "Fluência de Dados e TI"
+        s = norm(re.sub(r"^P\d\s*-\s*", "", s))
+        if s not in out:
+            out.append(s)
     return out
 
 PROVAS, CADERNOS, AULA = SB.PROVAS, SB.CADERNOS, SB.AULA

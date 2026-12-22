@@ -303,6 +303,15 @@ GRADE_PARA_NOTAS = {
     "contabilidade geral e auditoria santos": CONTAB_GERAL_AUDITORIA_SANTOS,
     "contabilidade e financas publicas santos": CONTAB_FINPUB_SANTOS,
 }
+
+
+def notas_do_rotulo(rotulo):
+    """Notas de um rótulo da Grade ("Português e Inglês" -> ["P1 - Língua Portuguesa", "P1 - Língua Inglesa"]),
+    só as que existem em MATERIAS/. Lista vazia se não for rótulo da Grade."""
+    pares = GRADE_PARA_NOTAS.get(chave(rotulo), [])
+    return list(dict.fromkeys(s for s, _ in pares if (MATERIAS / f"{s}.md").exists()))
+
+
 # Meta semanal do Guruja (desde 24/10/2026). SEFAZ RS/Meta Guruja.md diz qual captura vale, a janela,
 # as atividades feitas e a agenda; a captura (inbox/guruja-meta-*.md) dá caderno, link, questões e tempo.
 # Cada pendente vai para o topo do slot da agenda (ou, fora dela, do 1º slot da janela cuja matéria
@@ -1305,7 +1314,12 @@ def travado(u, hoje):
         except Exception as e:  # o plano não pode cair por causa disto
             print(f"aviso: travas indisponíveis ({e})", file=sys.stderr)
             _travados = set()
-    return bool(u.heading) and (chave(u.heading[0].stem), chave_heading(u.heading[3])) in _travados
+    if not u.heading:
+        return False
+    n, ui, univel, txt = u.heading   # a trava pode estar num sub-heading, que não tem item próprio no plano
+    escopo = set(n.escopo(ui, univel)) | {ui}
+    nomes = {chave_heading(t) for i, _, t in n.headings if i in escopo} | {chave_heading(txt)}
+    return any((chave(n.stem), h) in _travados for h in nomes)
 
 
 def metodo(acao, u, slot, hoje):
@@ -1379,7 +1393,8 @@ def classificar(u, hoje):
         p = pct if pct is not None else 0.5
         c = u.caderno_do_erro(d)
         tipo = c.erro_tipo if c else ""
-        if u.escrito_ult and u.escrito_ult >= d:
+        # grifo ou acerto de uma linha não é correção escrita: exige a mesma fração do "conteúdo novo"
+        if u.escrito_ult and u.escrito_ult >= d and u.fracao_nova(d - timedelta(days=1)) >= FRACAO_NOVA:
             instrucao = f"correção já escrita em {data_txt(u.escrito_ult)} — refaça questões do tópico"
         elif tipo == "desatencao":
             instrucao = "erro de desatenção — não releia o conteúdo, refaça as questões"
@@ -2580,9 +2595,8 @@ def plano(hoje, refazer=False):
             s["especial"] = "Ritual de domingo: Fechamento da semana (Ganho potencial + Fila de reforço + edital) → Diagnóstico de erro."
         elif tipo == "discursiva" and foco(hoje) == "rfb":
             nivel, desc = nivel_discursiva(hoje)
-            impar = max(semana, 1) % 2 == 1
-            materia = ("Direito Tributário (RFB-03)" if impar == (slot != "S6")
-                       else "Legislação Aduaneira (RFB-07)")
+            # sábado (S5) sempre DT e quinta (S6) sempre LA: alternam em toda sessão, sem repetir na virada da semana
+            materia = "Legislação Aduaneira (RFB-07)" if slot == "S6" else "Direito Tributário (RFB-03)"
             s["especial"] = (f"Discursiva de hoje: {materia} · nível {nivel} ({desc}). "
                              f"No chat: /redacao, nível {nivel.split()[0]}.")
         elif tipo:

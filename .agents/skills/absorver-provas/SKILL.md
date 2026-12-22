@@ -2,7 +2,7 @@
 name: absorver-provas
 description: "Absorve uma prova antiga: resolve cada questão (cofre primeiro, fonte oficial se preciso), grava a prova resolvida em Questoes/Provas com link para os headings e, por último, marca as matérias e cruza as erradas"
 ---
-Absorva a prova `$ARGUMENTS`: extraia as questões, **resolva cada uma**, cruze com o que o cofre já ensina e **proponha** o que gravar. **Nada é escrito em `Questoes/Provas/`, `MATERIAS/`, `Erradas/` nem `LTM ISS SANTOS/` antes do Pedro aprovar a tabela do Passo 4.**
+Absorva a prova `$ARGUMENTS`: extraia as questões, **resolva cada uma**, cruze com o que o cofre já ensina e **proponha** o que gravar. **Nada é escrito em `Questoes/Provas/`, `MATERIAS/` nem `Erradas/` antes do Pedro aprovar a tabela do Passo 4.**
 
 Os modos, pelo argumento:
 
@@ -26,7 +26,7 @@ O cofre é a fonte da regra nas matérias: **este comando não cria conteúdo ju
 python3 PY/prova-questoes.py "<prova.pdf>" [--gabarito "<gabarito.pdf>"] [--tipo N] --esqueleto "<Banca Ano (Local, Cargo)>"
 ```
 
-Grava em `.vault-meta/provas/` (ignorado pelo git): `<nome>.md` (um bloco `### Q07 · disciplina · p.N · gab: X` por questão) e `<nome>.resolvida.md` (o esqueleto da prova resolvida, no layout de `TEMPLATE/Prova resolvida.md`). Provas ficam em `LTM ISS SANTOS/PROVAS/PDF/` ou `inbox/`. Leia o diagnóstico antes de qualquer coisa:
+Grava em `.vault-meta/provas/` (ignorado pelo git): `<nome>.md` (um bloco `### Q07 · disciplina · p.N · gab: X` por questão) e `<nome>.resolvida.md` (o esqueleto da prova resolvida, no layout de `TEMPLATE/Prova resolvida.md`). Provas ficam em `inbox/`. Leia o diagnóstico antes de qualquer coisa:
 
 - `SEM gabarito confiável` → procure o gabarito **definitivo** no site da banca (a página do concurso lista "Gabaritos Definitivos" e a "Síntese das respostas aos recursos"); `WebFetch` de PDF não devolve o texto, mas grava o binário em `tool-results/`: abra esse arquivo com `pymupdf`. Em grade de gabarito do IBAM, **célula preta = questão anulada** (a letra continua na camada de texto: não a use) e **letra azul = gabarito alterado**; confirme olhando a imagem. Só o preliminar disponível: é não oficial. Sem gabarito nenhum você resolve, mas não compara: coluna Gab `?`, nada de lupa.
 - `gabarito tem tipos [1, 2, 3]` → caderno embaralhado, um gabarito por tipo; o tipo vem da capa (`TIPO:3`). Se o script parar, pergunte qual caderno o Pedro tem. **Tipo errado inverte certo e errado**, e nada mais avisa.

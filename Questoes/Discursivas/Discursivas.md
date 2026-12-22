@@ -10,7 +10,7 @@ Simulados FCC da 7 Fontes (ISS Manaus 2026 e SEFAZ-CE 2026), com enunciado, espe
 
 Formato da discursiva no simulado da SEFAZ-CE (edital do CE, cap. 11, citado no PDF): 1 questão discursiva de **no máximo 20 linhas** e 2 estudos de caso de **no máximo 45 linhas**. Avaliam domínio técnico, correção gramatical e adequação vocabular. A nota zero vem de abordagem incorreta, texto não articulado, assinatura fora do lugar, identificação do candidato, prova em branco ou letra ilegível.
 
-⭐ = comece por estas (Direito Tributário, maior peso no RS).
+Para a RFB, comece por [[RFB-03 Direito Tributário (12 temas)|RFB-03]] e [[RFB-07 Legislação Aduaneira (12 temas)|RFB-07]], as duas matérias da discursiva. ⭐ marca as do banco antigo (RS).
 
 ## Banco RFB-FGV (7 rodadas · 84 temas)
 

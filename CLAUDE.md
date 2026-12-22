@@ -11,13 +11,13 @@ Cofre Obsidian do Pedro para o concurso de **Auditor-Fiscal da Receita Federal (
 
 ## Mapa de pastas
 
-Pasta ou nota nova de rascunho, teste ou plugin morto vai para `Detalhes/` (índice em `Detalhes/Detalhes.md`), não para a raiz. Nada em `Detalhes/` é lido por script ou skill.
+Pasta ou nota nova de rascunho, teste ou plugin morto vai para `Detalhes/` (índice em `Detalhes/Detalhes.md`), não para a raiz. Exceções que scripts e painéis leem, não mexa: `Detalhes/TEC - Árvore de assuntos.md` (`plano-dia.py`), `Detalhes/Anki/*.json` (`Flashcards.md`), `Detalhes/Análise/`, `Detalhes/Painel/` e `Detalhes/RFB/Inteligência FGV.md`. O resto de `Detalhes/` não é lido por script nem skill.
 
 | Pasta | O que tem |
 | --- | --- |
 | `00 INÍCIO.md` | Painel do estudo: um `dataviewjs` que chama `dv.view("Painel/views/inicio")` (CSS na seção *Painel RFB* de `.obsidian/snippets/painel.css`). O mapa do edital vem de `Painel/dados/painel-rfb.json`, gravado por `PY/painel-rfb.py` (o `plano-dia.py` roda quando o JSON é de outro dia; não edite o JSON). Mudou disciplina do edital: ajuste `DISCIPLINAS` no script. |
 | `Revisar hoje.md` | Ponto único da revisão: `dataviewjs` que lê a `Fila de revisão por tópico` e a `Agenda de releitura`. Não calcula nada: mudou o formato desses painéis, ajuste os regex dele. |
-| `Painel/` | `Plano do dia`, `Fechamento da semana` (`PY/fechamento-semana.py`, que também roda o `PY/metas-historico.py` → `Painel/Histórico de metas.md`), `Fila de revisão por tópico` (`PY/revisao-fila.py`), `Agenda de releitura` (`PY/agenda-releitura.py`), `Ganho potencial`, `Slots (Grade Semanal)` e `Lacunas` (bloco JSON *Dados do QuestFlow*). Os gerados por script **não se editam à mão**. Leem o `Diario`, não os `ERRO *.md`. `PY/leitura-dia.py` (ou `plano-dia.py --leitura`) grava `Painel/Dia/Leitura AAAA-MM-DD.md`, temporária: apague ao fechar o dia. `PY/destravar.py` grava `Painel/Dia/Destravar AAAA-MM-DD.md`, também temporária (histórico em `Painel/dados/destravar.json`). O Pedro **não usa o Guruja** (não religue). **Painéis enxutos:** `00 INÍCIO`, `Revisar hoje` e `Agenda` mostram só o que serve para agir; não ponha neles motivo, critério, contagem ou data de script. |
+| `Painel/` | `Plano do dia`, `Fechamento da semana` (com a seção *Ganho potencial*; `PY/fechamento-semana.py`, que também roda o `PY/metas-historico.py` → `Painel/Histórico de metas.md`), `Fila de revisão por tópico` (`PY/revisao-fila.py`), `Agenda de releitura` (`PY/agenda-releitura.py`), `Slots (Grade Semanal)` e `Lacunas` (bloco JSON *Dados do QuestFlow*). Os gerados por script **não se editam à mão**. Leem o `Diario`, não os `ERRO *.md`. `PY/leitura-dia.py` (ou `plano-dia.py --leitura`) grava `Painel/Dia/Leitura AAAA-MM-DD.md`, temporária: apague ao fechar o dia. `PY/destravar.py` grava `Painel/Dia/Destravar AAAA-MM-DD.md`, também temporária (histórico em `Painel/dados/destravar.json`). O Pedro **não usa o Guruja** (não religue). **Painéis enxutos:** `00 INÍCIO`, `Revisar hoje` e `Agenda` mostram só o que serve para agir; não ponha neles motivo, critério, contagem ou data de script. |
 | `Agenda.md` | Na raiz porque a `/aula` e a `/vespera` gravam nela. Tabela viva no topo lê o callout `Próxima sessão` de cada `##`; mantenha o formato. |
 | `Flashcards.md` | Mini-app `dataviewjs` que lê os baralhos de `Detalhes/Anki/` (um `<Nota>.json` por matéria) e agenda pela escada de `PY/espacamento.py`. |
 | `MATERIAS/` | Uma nota por matéria (`P1 -`/`P2 -`) e os `MOC -`; frontmatter com `bloco`, `peso`, `pontos`, `prioridade` e `cssclasses: estudo` (nota nova leva a mesma classe). Notas têm milhares de linhas: **não leia inteira**, use `python3 PY/indice-materia.py "MATERIAS/<nota>.md"`. |
@@ -30,6 +30,8 @@ Pasta ou nota nova de rascunho, teste ou plugin morto vai para `Detalhes/` (índ
 | `RFB/` | `RFB.md` (o que se sabe, matriz de cobertura) e `Plano de ação RFB.md`. `Edital verticalizado.md` é gerado por `PY/edital-verticalizado.py` (o `plano-dia.py` roda uma vez por dia) a partir de `Edital 2026 - Conteúdo programático.md` (Anexo I, Auditor); não edite à mão: correções de nível vão em `Edital - domínio manual.md`. |
 | `Claude/` | Respostas salvas do `/tutor` e o painel `Claude - Controle de Estudos Diários.md`. |
 | `PY/` | Scripts de apoio. **Prefira rodá-los a ler arquivo na unha.** |
+| `LearnKit/` | Baralhos de erros gerados por `PY/learnkit-erros.py` a cada lote; não edite à mão. |
+| `MATERIAL/`, `TEMPLATE/` | Material de curso usado como fonte e modelos de nota. |
 | `Excalidraw/` | Mapas da `/mapa` (`PY/mapa-excalidraw.py`; regerar sobrescreve o desenho à mão). |
 | `inbox/`, `.raw/`, `wiki/` | PDFs a absorver, fontes imutáveis, wiki (`Detalhes/WIKI.md`). **Nunca apague nada de `inbox/` nem altere `.raw/`.** |
 

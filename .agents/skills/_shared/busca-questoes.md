@@ -33,6 +33,8 @@ Use o índice do `PY/banco-questoes.py`, não arquivos um a um. **Pelo tópico p
 
 ## 3. Cotas de mistura (por bateria de 15 a 25)
 
+A tabela reparte **as questões que vêm do banco**. O mínimo de questão real na bateria é outra conta e está em `questao-nucleo.md`: 1 em 3 na `/slot` e na `/caderno`, 1 em 5 na `/revisao`.
+
 | Fonte | Cota |
 | --- | --- |
 | Prova fiscal (FGV primeiro, FCC reescrita depois) | 30% |

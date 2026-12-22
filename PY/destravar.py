@@ -89,11 +89,11 @@ def por_topico():
 
 def questoes(rs):
     """Item combinado grava uma linha por ponto: linhas vizinhas do mesmo lote, com a mesma marcada e o mesmo gabarito,
-    são uma questão só (errada se algum ponto caiu). Sem isto, um erro contaria dois."""
+    são uma questão só (errada se algum ponto caiu). Sem isto, um erro contaria dois. Ângulo ou confiança diferente = outra questão."""
     out = []
     for r in rs:
         u = out[-1] if out else None
-        if u and r.get("marcou") and all(u.get(k) == r.get(k) for k in ("arq", "lote", "marcou", "gab")):
+        if u and r.get("marcou") and all(u.get(k) == r.get(k) for k in ("arq", "lote", "marcou", "gab", "angulo", "conf")):
             if u["res"] == "certa" and r["res"] != "certa":
                 out[-1] = r
             continue
@@ -147,6 +147,18 @@ def diagnostico(jan, tentativas):
     if fmt in usados:
         fmt = next((f for f in ("logica", "confronto", "bizu", "leitura") if f not in usados), "leitura")
     return motivo, fmt
+
+
+def filtro_notas(txt):
+    """Termos do --notas. Aceita trecho do nome da nota ou rótulo da Grade ("Português e Inglês")."""
+    existentes = [norm(p.stem) for p in (RAIZ / "MATERIAS").glob("P*.md")]
+    out = []
+    for x in (x.strip() for x in txt.split(",") if x.strip()):
+        da_grade = [norm(s) for s in af._pd.notas_do_rotulo(x)]
+        if not da_grade and not any(norm(x) in n for n in existentes):
+            falha(f"matéria não reconhecida: {x} (use o nome da nota ou o rótulo da Grade)")
+        out += da_grade or [norm(x)]
+    return out
 
 
 def travas(hoje, notas=None, chaves=None):
@@ -247,7 +259,7 @@ def insumos(alvo, hoje):
     for d in tent:
         print(f"já tentado em {dia_br(d['dia'])}: {FORMATOS[d['formato']]}; não repita o mesmo caminho nem o mesmo exemplo")
     print(f"enunciados: grep em Erradas/Banco pelo heading · questões reais: "
-          f"python3 PY/pontos-heading.py \"{nota}\" \"{heading}\"")
+          f"python3 PY/pontos-heading.py \"MATERIAS/{nota}.md\" \"{heading}\"")
 
 
 def citar(txt, pre="> "):
@@ -360,7 +372,7 @@ def main():
     chaves = None
     if a.lote:
         chaves = {ch for ch, rs in por_topico().items() if any(r["arq"][:10] == hoje.isoformat() and r["lote"] == a.lote for r in rs)}
-    ts = travas(hoje, [norm(x) for x in a.notas.split(",") if x.strip()] if a.notas else None, chaves)
+    ts = travas(hoje, filtro_notas(a.notas) if a.notas else None, chaves)
     abertas = [t for t in ts if t["sit"] in ("travou", "não resolveu")]
     teste = [t for t in ts if t["sit"] == "em teste"]
     if a.lote:                                     # chamado pelo registro: só fala se houver o que dizer

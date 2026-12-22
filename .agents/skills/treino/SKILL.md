@@ -12,7 +12,7 @@ metadata:
 
 Paths relativos à raiz do cofre (`nexus/`). Um lote tem duas camadas: **erro** — variação do que o Pedro errou no TEC — e **base** — os vizinhos do mesmo dispositivo que ele ainda não errou (conceito, prazo, data, lista). Pelo menos metade do lote é **erro**.
 
-**Regra de saída (Pedro, 28/09/2026):** flashcards vão sempre pro Anki ([ANKI.md](ANKI.md)); só "sem Anki", "só me mostra" publica o HTML de flashcards. **Questões** saem sempre em Artifact, sem escrever no cofre. Nada aqui substitui o TEC, conta pro `dom` ou entra no Diario.
+**Regra de saída (regra 4 do `CLAUDE.md`):** o padrão é **questões**, sempre em Artifact, sem escrever no cofre. **Flashcards só se o Pedro pedir**, e aí pergunte em uma linha como ele quer receber (Artifact ou texto no chat). Nunca escreva bloco de flashcard em `MATERIAS/`. Nada aqui substitui o TEC, conta pro `dom` ou entra no Diario.
 
 ## Passo 0 — escopo: tema e tipo de saída
 
@@ -22,7 +22,7 @@ Paths relativos à raiz do cofre (`nexus/`). Um lote tem duas camadas: **erro** 
 - **Sem tema:** `python3 PY/plano-dia.py --texto`; use **Fazer questões** / **Ler** / **Revisar** do slot atual (ou do dia).
 - **"Reforça meus pontos fracos" de outra matéria:** [[Fila de reforço]] e a seção de ganho potencial do [[Fechamento da semana]]; se vazios ou desatualizados, avise e caia no plano do dia.
 
-**Tipo:** "questões" → só quiz; "flashcards"/"cards" → só cards; "treino" genérico → decida pelo contexto (revisão antes de dormir tende a flashcard; "praticar"/"testar" tende a questão) ou pergunte em uma linha.
+**Tipo:** "flashcards"/"cards" → cards; qualquer outro pedido, "treino" genérico inclusive → questões.
 
 ## Passo 1 — ler o erro
 
@@ -52,7 +52,7 @@ Leia o trecho com `Read` (offset/limit); nunca a nota inteira. Cada item carrega
 
 **Flashcards.** 10–15 por lote, no tipo **base** primeiro: definição, número/prazo/data (o verso traz **também o valor que a banca troca**), quem/qual lei, lista fechada e contraste A × B (`type: reversed`). Receitas e exemplos em PERFIL-DE-ERRO.md. Cada card nasce de um erro ou de um vizinho do mesmo artigo. No HTML, o Pedro marca 🟢 fácil / 🟡 médio / 🔴 difícil: fácil sai da fila; médio e difícil reinserem mais adiante (difícil mais perto), só durante a sessão.
 
-## Passo 4 — montar o HTML (questões; flashcards só em "sem Anki")
+## Passo 4 — montar o HTML
 
 Use os templates em `.claude/skills/treino/assets/` (paleta, IBM Plex sobre parchment, interação em JS validados). Copie para o scratchpad e troque só:
 - `template-questoes.html` — o array `QUESTOES` (`tema`, `bloco`, `artigo`, `tipoLabel`, `enunciado`, `gabarito`, `opcoes[]`, `explicacao`, `pegadinha`, `fonte`, e `natureza` nos Certo/Errado) e os textos do topo.
@@ -64,13 +64,9 @@ Preencha **"Puxado de"** com a origem do tema (caderno de erros e datas, plano d
 
 Artifact (ícone `quiz` para questões, `cards` para flashcards). Siga o `artifact-design`: uma olhada visual antes de publicar, sem loop de screenshots. Ao fim do quiz, o resumo mostra o acerto em itens **literais × trocados**; se ele quiser, diga em uma linha para qual lado pendeu.
 
-## Passo 6 — Anki (padrão para flashcards)
-
-Escreva os cards no cofre conforme [ANKI.md](ANKI.md): bloco `` ```flashcard `` na nota de estudo, ao lado do dispositivo; deck pela pasta; **Fonte** fora do bloco; confira "Inline cards" desligado; avise o Pedro de que a sincronização é dentro do Obsidian.
-
 ## Regras
 
-- **Só flashcards (Anki) escrevem no cofre.** Isto não é `/triar-inbox` nem `/tec-erros`: não move nada pra `Erradas/`, não mexe no Diario, não grifa `MATERIAS/`. Registrar erro de questão real do TEC é `/tec-erros` / `/importar-tec`.
-- **Nunca inventa fato.** Nunca afirme algo sem ter lido o trecho; vale em dobro no Anki, por causa da persistência. Lançamento contábil e classificação programática que **não estão no cofre** não viram item.
+- **Nada desta skill escreve no cofre.** Isto não é `/triar-inbox` nem `/tec-erros`: não move nada pra `Erradas/`, não mexe no Diario, não grifa `MATERIAS/`. Registrar erro de questão real do TEC é `/tec-erros` / `/importar-tec`.
+- **Nunca inventa fato.** Nunca afirme algo sem ter lido o trecho. Lançamento contábil e classificação programática que **não estão no cofre** não viram item.
 - **O disclaimer é obrigatório** em toda página publicada.
 - Reforma Tributária muda de redação com frequência (a LC 227/2026 já revogou parágrafos da LC 214/2025 mais de uma vez): confira se o trecho está marcado como redação vigente; se a nota tiver "redação anterior"/"revogado", não vire item com o texto revogado.

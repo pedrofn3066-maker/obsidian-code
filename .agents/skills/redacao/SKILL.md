@@ -14,8 +14,8 @@ Paths relativos à raiz do cofre (`nexus/`). O banco é `Questoes/Discursivas/`:
 
 1. Leia `Pontos fracos.md`: pontos com status `aberto` e o nível de cada discursiva.
 2. Pergunte numa só `AskUserQuestion`, com a opção recomendada primeiro:
-   - **Tema:** recomende a discursiva com mais pontos abertos; sem nenhum, a ⭐ ainda não feita de número menor (`feita: false` no frontmatter). Ofereça também "outra" (ele digita o número ou a matéria).
-   - **Nível:** recomende o nível gravado para aquela discursiva; sem registro, `iniciante`.
+   - **Tema:** rode `python3 PY/plano-dia.py --texto | grep 'Discursiva de hoje'`. Se houver linha, recomende o primeiro tema ainda não feito da rodada que ela indica (RFB-03, Direito Tributário; RFB-07, Aduaneira), salvo se um tema dessa rodada tiver pontos abertos: aí, ele. Sem linha: a discursiva com mais pontos abertos; sem nenhuma, RFB-03 e RFB-07 em alternância. Ofereça também "outra" (ele digita o número ou a matéria).
+   - **Nível:** recomende o da linha do plano (sobe por fase, `NIVEIS_DISCURSIVA`); sem linha, o gravado para aquela discursiva; sem registro, `iniciante`.
 
 **Concluído** quando tema e nível estão escolhidos pelo Pedro.
 

@@ -27,7 +27,7 @@ Se sair `ERRO: …`, nada foi gravado: corrija o JSON e rode de novo. Lote repet
 | `heading` | `[[Nota#Heading exato]]`, sem alias, no **heading mais específico onde o conceito está escrito** (o `###` do território). O plano credita o item ao tópico cujo heading é esse ou o contém. Conceito escrito num vizinho fora do heading pedido: grave no vizinho e diga na correção que o ✓ do plano não marca sozinho ali. O script recusa heading que não existe. |
 | `conceito` | a ideia em até ~12 palavras, sem `|`. Número de dispositivo sozinho não é conceito. **Conceito que já está no log volta com a redação exata** (copie da saída da `aula-fila.py`: a fila junta o histórico pelo texto). |
 | `resultado` | `certa`, `errada` ou `certa-motivo-errado`. Lacuna com duas partes: `errada` se uma falhou. |
-| `angulo` | `definição`, `caso prático`, `exceção`, `comparação` ou `sequência` (conta para o dominado: 2 certas seguidas em lotes e ângulos diferentes). |
+| `angulo` | `definição`, `caso prático`, `exceção`, `comparação` ou `sequência` (conta para o dominado: 2 certas seguidas em **dias** e ângulos diferentes). |
 | `marcou`, `gab` | letra, ou `Certo`/`Errado` no drill. |
 | `estilo` | `FGV` (padrão desde 05/12/2026, a banca-alvo de `PY/banca_alvo.py`), `FCC` nos logs antigos, ou `drill`. |
 | `conf` | `!` certeza, `?` sem certeza (dúvida ou chute), vazio se ele não marcou (o relato avisa: lembre-o numa linha). |

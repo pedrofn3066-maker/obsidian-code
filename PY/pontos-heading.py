@@ -124,6 +124,16 @@ def questao(caderno, qid):
     return None
 
 
+def caminho_nota(txt):
+    """Aceita "MATERIAS/<nota>.md", caminho absoluto ou só o nome da nota."""
+    p = Path(txt)
+    raiz = Path(__file__).resolve().parent.parent
+    for c in (p, raiz / p, raiz / "MATERIAS" / txt, raiz / "MATERIAS" / f"{txt}.md"):
+        if c.is_file():
+            return c
+    sys.exit(f"ERRO: nota não encontrada: {txt}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("nota")
@@ -132,9 +142,7 @@ def main():
     ap.add_argument("--incluir-sem-lastro", action="store_true",
                     help="não marca as questões que a nota não cita (questao-compacta.tem_lastro)")
     a = ap.parse_args()
-    nota = Path(a.nota)
-    if not nota.is_absolute():
-        nota = VAULT / nota
+    nota = caminho_nota(a.nota)
     terr = territorio(nota, a.heading, not a.sem_filhos)
     nome_nota = norm(nota.stem)
     achados = []

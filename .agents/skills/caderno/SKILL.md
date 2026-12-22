@@ -43,7 +43,7 @@ Rode `python3 PY/bloco-banco.py "<nota>" "<bloco>"` uma vez na sessão (`--pende
 
 **Tamanho:** a primeira tem 20 questões; as próximas, o que a 📍 Leitura do Passo 3 decidir, entre 15 e 25. Pedro pediu outro número: vale o dele, dentro da faixa.
 
-**Fontes**, preenchendo a cota de cada tópico nesta ordem. Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklists); índice: `python3 PY/banco-questoes.py --bateria <N> --materias "<matéria>"`. **Provas fiscais (FGV, depois FCC reescrita) antes do TEC**; IBAM e outras bancas só como conteúdo reescrito em estilo FCC (item gerado sem questão pronta: rode antes `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>`, siga a seção 10 de `_shared/busca-questoes.md` e cite na ficha o que veio de caderno, prova, nota e externa):
+**Fontes**, preenchendo a cota de cada tópico nesta ordem. Siga `_shared/busca-questoes.md` (ordem de fontes, filtros, cotas, diversificação, anti-repetição, dificuldade, checklists); índice: `python3 PY/banco-questoes.py --bateria <N> --materias "<matéria>"`. **Provas fiscais (FGV, depois FCC reescrita) antes do TEC**; IBAM e outras bancas só como conteúdo reescrito em estilo FGV (item gerado sem questão pronta: rode antes `python3 PY/insumos-questao.py --heading "<Nota#Heading>" --n <N>`, siga a seção 10 de `_shared/busca-questoes.md` e cite na ficha o que veio de caderno, prova, nota e externa):
 1. **Fila de revisão:** conceito que volta hoje ou ilusão de saber, com ângulo novo e a redação exata do conceito. Erro do caderno de erros volta no **mesmo ponto com outro ângulo**, sem repetir o enunciado.
 2. **TEC:** questão não coberta do tópico, nesta ordem: errou, sem resposta, acertou. Vira **questão leve** (layout abaixo).
 3. **Provas antigas:** questão não coberta marcada no tópico, lida no endereço `### Q<n>`, também em questão leve. Prova FCC entra como conteúdo, reescritas em estilo FGV.
@@ -112,7 +112,7 @@ Quando a cobertura fecha ou o Pedro para: rode `python3 PY/bloco-banco.py "<nota
 - cobertura (`x de N`), as questões pendentes por tópico e os tópicos sem item certo;
 - tabela por bateria (lote, questões, placar) e placar por tópico;
 - ilusões de saber e chutes certos da sessão;
-- **padrão da banca** neste bloco (FGV quando houver prova FGV; senão, o que a FCC cobrou, como conteúdo) em 1 ou 2 linhas (o que ela troca, que comando usa, em que anos), tirado das provas FCC que cobraram os tópicos (`python3 PY/provas-recorrencia.py --heading "<Nota#Heading>"` nos tópicos com mais provas) e não só desta bateria, registrado onde a regra 8 do `CLAUDE.md` manda;
+- **padrão da banca** neste bloco (FGV quando houver prova FGV; senão, o que a FCC cobrou, como conteúdo) em 1 ou 2 linhas (o que ela troca, que comando usa, em que anos), tirado das provas FCC que cobraram os tópicos (`python3 PY/provas-recorrencia.py --heading "<Nota#Heading>"` nos tópicos com mais provas) e não só desta bateria, registrado onde a regra 6 do `CLAUDE.md` manda;
 - as `sem lastro no cofre`, para o `/triar-inbox`, e os assuntos do TEC que ficaram sem heading;
 - a lista *→ /aula* e **uma ação**: outra bateria, `/aula` no ponto mais fraco, ou o próximo bloco.
 

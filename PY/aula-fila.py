@@ -341,10 +341,18 @@ def fila(args, hoje):
     if args.tudo:
         for c in so_acertos:
             print(f"- [[{c['nota_txt']}#{c['head_txt']}]] — {c['texto']} ({historico(c)})")
+    # sem nota no filtro, as listas longas levam teto: a /aula usa 3 conceitos e lia mais de 100 KB
+    teto = None if (args.nota or args.tudo) else args.max_outros
+
+    def sobra(lista):
+        if teto is not None and len(lista) > teto:
+            print(f"  (+{len(lista) - teto}; passe a nota, --tudo ou --max-outros N para ver mais)")
+
     print(f"\n== Dominados que vencem hoje ({len(dom_vencem)}) — revisão espaçada de 7/15/30/60 dias ==")
-    for c in dom_vencem:
+    for c in dom_vencem[:teto]:
         print(f"- [[{c['nota_txt']}#{c['head_txt']}]] — {c['texto']} (rodada {c['rodada'] + 1}, "
               f"vence desde {c['venc'].strftime('%d/%m')}; {historico(c)})")
+    sobra(dom_vencem)
     print(f"\n== Reincidentes do caderno, ainda sem treino na /aula ({len(reinc)}) ==")
     for n, ult, g in reinc[:args.max_reinc]:
         nota, head = g["txt"]
@@ -355,11 +363,13 @@ def fila(args, hoje):
     if len(reinc) > args.max_reinc:
         print(f"  (+{len(reinc) - args.max_reinc} heading(s))")
     print(f"\n== Em andamento, voltam depois ({len(depois)}) ==")
-    for c in depois:
+    for c in depois[:teto]:
         print(f"- {c['venc'].strftime('%d/%m')} · [[{c['nota_txt']}#{c['head_txt']}]] — {c['texto']} ({historico(c)})")
+    sobra(depois)
     print(f"\n== Dominados ({len(dom)}) — voltam na data indicada ==")
-    for c in dom:
+    for c in dom[:teto]:
         print(f"- {c['venc'].strftime('%d/%m')} · [[{c['nota_txt']}#{c['head_txt']}]] — {c['texto']}")
+    sobra(dom)
 
 
 def vespera(args, hoje):
@@ -453,6 +463,7 @@ def main():
     ap.add_argument("--vespera", action="store_true", help="baralho misto dos 🔴 para a skill /vespera")
     ap.add_argument("--n", type=int, default=12, help="cartas do baralho (padrão 12)")
     ap.add_argument("--max-reinc", type=int, default=8, help="quantos reincidentes do caderno listar (padrão 8)")
+    ap.add_argument("--max-outros", type=int, default=10, help="sem nota no filtro: teto de dominados e em andamento (padrão 10)")
     ap.add_argument("--max-fila", type=int, default=25, help="quantos conceitos de 'voltam hoje' listar (padrão 25)")
     ap.add_argument("--tudo", action="store_true", help="lista também os conceitos só com acertos")
     ap.add_argument("--calibracao", action="store_true",

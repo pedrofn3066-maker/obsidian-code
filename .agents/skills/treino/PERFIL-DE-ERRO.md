@@ -8,7 +8,7 @@ Lido pela skill `treino` quando a matéria é LTM Santos ou Direito Financeiro (
 
 13 de 26 itens Certo/Errado foram **cópia fiel da lei marcada como Errado** (desconfiança de texto detalhado); os outros 13 tinham **um detalhe trocado e foram marcados Certo** (não comparou). Mais 5 de múltipla escolha. Nenhum dos dois lados é falta de conteúdo: a lei já estava no cofre. O treino certo não é decorar mais: é praticar a **comparação** palavra por palavra.
 
-O que a banca troca (todos já registrados em `LTM ISS SANTOS/ERRO LEGISLAÇÃO MUNICIPAL DE SANTOS.md`):
+O que a banca troca (medido na lei de Santos, hoje só no git):
 
 | Tipo de troca | Exemplos reais | Como virar item |
 | --- | --- | --- |

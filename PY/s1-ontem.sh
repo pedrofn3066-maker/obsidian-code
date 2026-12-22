@@ -20,7 +20,8 @@ HOJE=$(date +%Y-%m-%d)
 
 # -newermt é por instante: >= ontem 00:00 e não >= hoje 00:00. Os painéis (Painel/) ficam fora
 # porque a varredura não inclui essa pasta, espelhando o -"Painel" do bloco 1.
-LISTA=$(find MATERIAS Questoes Erradas -type f -name '*.md' \
+# */Banco/* é derivado (regerado por script), não é estudo de ontem.
+LISTA=$(find MATERIAS Questoes Erradas -type f -name '*.md' ! -path '*/Banco/*' \
   -newermt "$ONTEM 00:00:00" ! -newermt "$HOJE 00:00:00" \
   -exec stat -f '%m %N' {} + 2>/dev/null | sort -n | cut -d' ' -f2-)
 

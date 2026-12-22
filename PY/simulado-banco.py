@@ -405,6 +405,26 @@ def sortear(banco, n, sem, filtro, sem_pesos=False):
                 usadas.add(q["assin"])        # a mesma questão com a outra chave (prova × TEC) não volta
             if restante:
                 restante[q["cat"]] -= 1       # negativo = teto relaxado (q["_estouro"])
+    # vaga sem questão vai para outra matéria do mesmo módulo (depois, qualquer uma); o main() avisa o que faltou
+    faltam = len(vagas) - len(escolha) + (n - len(vagas))
+    perdeu = {k: v - sum(q["nota"] == k for q in escolha) for k, v in cota.items()}
+    perdeu = {k: v for k, v in perdeu.items() if v > 0}
+    mod2 = set(MODULO_2[REGUA])
+    alvo2 = sum(v for k, v in perdeu.items() if GRUPO.get(k, k) in mod2)
+    for i in range(faltam):
+        ordem = sorted(por_nota, key=lambda k: ((GRUPO.get(k, k) in mod2) != (i < alvo2 or not perdeu),
+                                                sum(q["nota"] == k for q in escolha), rnd.random()))
+        for k in ordem:
+            livres = [q for q in por_nota[k] if q["chave"] not in usadas and q.get("assin") not in usadas]
+            q = achar(livres, "média", {q["heading"] for q in escolha if q["nota"] == k}, restante)
+            if q:
+                escolha.append(q)
+                usadas.add(q["chave"])
+                if q.get("assin"):
+                    usadas.add(q["assin"])
+                if restante:
+                    restante[q["cat"]] -= 1
+                break
     return escolha, cota
 
 
@@ -426,7 +446,8 @@ def achar(livres, t, hs, restante):
             c = q["cat"]
             if c in melhor or (com_teto and restante.get(c, 0) <= 0):
                 continue
-            if c == "fila" and restante.get(c, 0) <= 0:     # a fila nunca passa da cota (nem com teto relaxado)
+            # a fila só passa da cota na última etapa: quando é a única questão que resta da matéria
+            if c == "fila" and restante.get(c, 0) <= 0 and (com_teto or filtra_h):
                 continue
             if (filtra_tam and q["tam"] != t) or (filtra_h and q["heading"] in hs):
                 continue
@@ -510,6 +531,15 @@ def main():
     escolha, cota = sortear(banco, a.sortear, a.semente, filtro, a.sem_pesos)
     print(f"SIMULADO — {len(escolha)} questões · semente {date.today().isoformat()}-{a.semente}")
     print("Cotas: " + " · ".join(f"{k.split(' - ', 1)[-1]} {v}" for k, v in sorted(cota.items(), key=lambda x: -x[1])))
+    grupos = {g: q for g, (q, ns) in FORMATO.items() if not filtro or any(norm(x) in norm(n) for x in filtro for n in ns)}
+    total = sum(grupos.values()) or 1
+    faltou = []
+    for g, q in grupos.items():      # proporção do edital × o que o banco conseguiu dar
+        esperado, veio = int(a.sortear * q / total), sum(GRUPO.get(nfc(x["nota"])) == g for x in escolha)
+        if veio < esperado:
+            faltou.append(f"{g} {veio}/{esperado}")
+    if faltou or len(escolha) < a.sortear:
+        print(f"⚠️ BANCO CURTO: {len(escolha)} de {a.sortear} · abaixo do edital: {' · '.join(faltou) or '—'} (vagas repassadas a outras matérias)")
     print("Tamanhos: " + " · ".join(f"{t} {sum(q['tam'] == t for q in escolha)}" for t in MISTURA))
     if fora_lastro:
         print(f"Sem lastro na nota (fora do sorteio): {fora_lastro} · --incluir-sem-lastro para usar")

@@ -6,7 +6,7 @@ Fonte única do **estilo** das questões que as skills montam ou reescrevem (`/a
 
 **FGV**, Auditor-Fiscal da Receita Federal (foco desde 05/12/2026; painel em `RFB/RFB.md`). Nos scripts, a mesma escolha está em `PY/banca_alvo.py` (`BANCA_ALVO`). Antes, a banca-alvo era a FCC (SEFAZ-RS); para voltar, troque os dois.
 
-Base empírica: `Detalhes/RFB/Inteligência FGV.md` (prova da FGV para AFRFB de 2023, 140 questões). Amostra única: é sinal, não lei. Jeito novo de a FGV cobrar: registre lá (regra 8 do `CLAUDE.md`).
+Base empírica: `Detalhes/RFB/Inteligência FGV.md` (prova da FGV para AFRFB de 2023, 140 questões). Amostra única: é sinal, não lei. Jeito novo de a FGV cobrar: registre lá (regra 6 do `CLAUDE.md`).
 
 ## Fontes de estilo e de conteúdo
 
