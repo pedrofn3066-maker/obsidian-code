@@ -1,0 +1,72 @@
+[
+ {
+  "nota": "P2 - Legislação Aduaneira",
+  "heading": "Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)",
+  "dia": "2026-12-21",
+  "n": 9,
+  "formato": "confronto",
+  "motivo": "o mesmo ponto caiu 2 vezes (Administração pública direta, autárquica e fundacional dispensada de habilitação)",
+  "endereco": "Habilitação no Siscomex (RADAR): modalidades, limites e dispensas (IN RFB 1.984/2020, arts. 16 e 17)",
+  "min": 8,
+  "conteudo": {
+   "logica": "Separe duas perguntas que a banca mistura: **preciso me habilitar?** e, se preciso, **até quanto posso importar?**\n\n1. A habilitação existe para pegar o ==laranja==: alguém que empresta o nome para esconder o verdadeiro operador.\n2. Por isso a RFB estima a **capacidade financeira**. Quem tem fôlego de US$ 50 mil não pode aparecer importando milhões.\n3. O limite, então, vigia ==dinheiro próprio saindo para pagar importação==. Onde isso não acontece, não há limite: na **exportação** o dinheiro entra; **sem cobertura cambial** não há pagamento ao exterior; na **conta e ordem** o dinheiro é do adquirente, e o limite vai para ele, não para a importadora.\n4. Órgão público (administração direta, autarquia, fundação) nem chega à segunda pergunta: é **dispensado** da habilitação.\n5. Empresa pública e sociedade de economia mista **se habilitam**, na Expressa, sem limite.\n\n*Os itens 2 e 3 são leitura didática para lembrar da regra; a IN dá a lista, não o motivo.*",
+   "exemplo": "A Lia Tecidos tem habilitação Limitada de US$ 50 mil e já importou US$ 48 mil no semestre. Ela ainda pode exportar US$ 300 mil, porque exportação não conta. Mas uma nova importação própria de US$ 5 mil é barrada pelo sistema.",
+   "bizu": [
+    "Primeiro pergunte **se** precisa de habilitação, depois **qual** limite.",
+    "Limite é só de **importação**, por **6 meses consecutivos**, pelo **valor aduaneiro**.",
+    "Exportou, internou da ZFM ou não teve cobertura cambial: **fora do limite**.",
+    "Conta e ordem: o limite pega o **adquirente**. Encomenda: pega **os dois**.",
+    "Autarquia é dispensada; empresa pública é **Expressa**."
+   ],
+   "confronto": {
+    "colunas": [
+     "Quem",
+     "Precisa se habilitar?",
+     "Tem limite?"
+    ],
+    "linhas": [
+     [
+      "Administração direta, autarquia, fundação",
+      "Não, dispensada",
+      "Não se aplica"
+     ],
+     [
+      "Empresa pública, sociedade de economia mista",
+      "Sim, Expressa",
+      "Não"
+     ],
+     [
+      "S.A. de capital aberto e subsidiária integral",
+      "Sim, Expressa",
+      "Não"
+     ],
+     [
+      "Capacidade até US$ 150 mil",
+      "Sim, Limitada",
+      "Sim: US$ 50 mil ou US$ 150 mil"
+     ],
+     [
+      "Capacidade acima de US$ 150 mil",
+      "Sim, Ilimitada",
+      "Não"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Por que a exportação fica fora do limite da Limitada?",
+     "r": "O limite é de operações de **importação**, medido pela capacidade financeira. A IN exclui a exportação expressamente."
+    },
+    {
+     "p": "Uma autarquia e uma empresa pública vão importar. O que muda entre elas?",
+     "r": "A autarquia é **dispensada** da habilitação. A empresa pública **se habilita** na modalidade Expressa, sem limite."
+    },
+    {
+     "p": "Na conta e ordem e na encomenda, de quem é o limite?",
+     "r": "Conta e ordem: do **adquirente**; a importadora fica fora. Encomenda: da **importadora e do encomendante**."
+    }
+   ],
+   "fonte": "P2 - Legislação Aduaneira, linhas 128 a 150; IN RFB 1.984/2020, arts. 16, 17 e 19 (texto literal na nota)."
+  }
+ }
+]
