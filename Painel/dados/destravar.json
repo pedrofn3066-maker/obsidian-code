@@ -68,5 +68,80 @@
    ],
    "fonte": "P2 - Legislação Aduaneira, linhas 128 a 150; IN RFB 1.984/2020, arts. 16, 17 e 19 (texto literal na nota)."
   }
+ },
+ {
+  "nota": "P2 - Legislação Tributária Federal",
+  "heading": "ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)",
+  "dia": "2026-12-22",
+  "n": 15,
+  "formato": "confronto",
+  "motivo": "o mesmo ponto caiu 2 vezes (alterações cadastrais do imóvel rural vão ao DIAC em 60 dias)",
+  "endereco": "ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)",
+  "min": 4,
+  "conteudo": {
+   "logica": "Pense no imóvel como uma pessoa: ele tem uma ==ficha== e faz uma ==declaração anual==. Quase toda questão pede que você diga em qual das duas está.\n\n1. **DIAC é a ficha.** Diz quem é o dono, qual é a área, se há usufruto. Fica guardada no CAFIR, que é da Receita.\n2. **Ficha só muda quando algo acontece.** Por isso o prazo conta do acontecimento: ==60 dias da ocorrência==. Não espera a declaração do ano seguinte.\n3. **DIAT é a declaração anual.** Serve para calcular o imposto; por isso leva o VTN, que o próprio contribuinte estima, com a foto de ==1º de janeiro==.\n4. **Sem imposto, não há o que calcular:** imóvel imune ou isento é dispensado do DIAT. Já ter entregado o DIAC não dispensa, porque a ficha não calcula nada.\n5. **Atrasou um papel, DIAC ou DIAT:** 1% ao mês ou fração sobre o imposto devido, mínimo de R$ 50. **Atrasou o dinheiro:** 0,33% ao dia, até 20%. Uma multa não exclui a outra.\n\n*A imagem da ficha e o motivo da dispensa são leitura didática; a lei traz só as regras.*",
+   "exemplo": "Em 10 de março, Caio herda o Sítio Boa Vista. A ficha mudou de dono: DIAC, em 60 dias contados da sucessão. No período de entrega da declaração, ele apresenta o DIAT com o preço de mercado da terra em 1º de janeiro, mesmo que ela tenha valorizado depois. Se entregar o DIAT no prazo e pagar o imposto atrasado, só responde pela multa do dinheiro.",
+   "bizu": [
+    "DIA**C** = **C**adastro. DIA**T** = **T**ributo (apuração e VTN).",
+    "Mudou o imóvel ou o dono: DIAC em **60** dias. Você marcou **30** nas três vezes; viu 30, desconfie.",
+    "VTN: quem estima é o **contribuinte**, com preço de **1º de janeiro**. Não é a Receita nem o Incra.",
+    "Multa do papel conta por **mês** (1%, mínimo R$ 50); a do dinheiro conta por **dia** (0,33%, até 20%).",
+    "A base do 1% é o **imposto devido**, nunca o VTN."
+   ],
+   "confronto": {
+    "colunas": [
+     "",
+     "DIAC",
+     "DIAT"
+    ],
+    "linhas": [
+     [
+      "O que é",
+      "Ficha cadastral do imóvel",
+      "Apuração do imposto"
+     ],
+     [
+      "O que leva",
+      "Dono, desmembramento, anexação, venda, sucessão, usufruto",
+      "VTN a preço de mercado"
+     ],
+     [
+      "Quando",
+      "60 dias da ocorrência",
+      "Todo ano, um por imóvel"
+     ],
+     [
+      "Data que importa",
+      "O dia em que a mudança aconteceu",
+      "1º de janeiro"
+     ],
+     [
+      "Imóvel imune ou isento",
+      "O art. 8º, § 3º, não dispensa",
+      "Dispensado"
+     ],
+     [
+      "Multa por atraso na entrega",
+      "1% ao mês ou fração, mínimo R$ 50",
+      "A mesma"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "O dono constituiu usufruto em favor da mãe. Qual documento, em que prazo e contado de quando?",
+     "r": "DIAC, em 60 dias contados da ocorrência. É mudança na ficha do imóvel, não espera a declaração anual."
+    },
+    {
+     "p": "Por que entregar o DIAC não dispensa o DIAT?",
+     "r": "Porque o DIAC é cadastro e o DIAT apura o imposto. A dispensa do DIAT é para imóvel imune ou isento."
+    },
+    {
+     "p": "Entregou o DIAT atrasado e também pagou atrasado. Quais multas?",
+     "r": "As duas: 1% ao mês ou fração sobre o imposto devido (mínimo R$ 50) pela entrega; 0,33% ao dia, até 20%, pelo pagamento."
+    }
+   ],
+   "fonte": "P2 - Legislação Tributária Federal, linhas 6355 a 6386; Lei 9.393/1996, arts. 6º a 9º e 13 (texto na nota)"
+  }
  }
 ]

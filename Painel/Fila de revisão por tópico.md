@@ -11,13 +11,12 @@ Gerado por `python3 PY/revisao-fila.py` em 21/12/2026 23:50. **Não edite à mã
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só as notas de MATERIAS/; RS, Santos e Bahia ficam de fora.
 
-**Hoje (21/12/2026):** 11 tópico(s) travado(s) · 3 ilusão(ões) de saber · 4 tópico(s) para reler · 32 para refazer · 32 por esquecimento · 579 conceito(s) voltam hoje · 186 dominado(s) vencem.
+**Hoje (21/12/2026):** 10 tópico(s) travado(s) · 3 ilusão(ões) de saber · 4 tópico(s) para reler · 32 para refazer · 32 por esquecimento · 579 conceito(s) voltam hoje · 186 dominado(s) vencem.
 
 ## 🧱 Travados (3 erros nas últimas 6 respostas) — destravar antes de mais questão
 
 | Tópico | Por quê | Peso | Comece por |
 | --- | --- | --- | --- |
-| [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] | o mesmo ponto caiu 2 vezes (alterações cadastrais do imóvel rural vão ao DIAC em 60 dias) | 2 | o confronto |
 | [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] | o mesmo ponto caiu 2 vezes (podem optar pela equiparação o comerciante de bens de produção e a cooperativa de venda em comum de bens de produção do…) | 2 | o confronto |
 | [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 2 | a lógica |
 | [[P2 - Legislação Tributária Federal#CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)]] | o mesmo ponto caiu 2 vezes (IRRF sobre remessa por assistência administrativa e semelhantes tem alíquota reduzida de 15% (art. 2º-A)) | 2 | o confronto |
