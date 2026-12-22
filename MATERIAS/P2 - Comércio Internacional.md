@@ -2880,10 +2880,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - **5 excludentes de responsabilidade (art. 16):** (I) ato/fato do expedidor ou destinatário; (II) inadequação de embalagem imputável ao expedidor; (III) vício próprio ou oculto da carga; (IV) manuseio/embarque/estiva/descarga feitos diretamente pelo expedidor, destinatário, consignatário ou seus prepostos; (V) força maior ou caso fortuito — **mas** OTM e subcontratados respondem pela **agravação** das perdas/danos a que derem causa (p. u.).
   - **Limites e solidariedade (art. 17):** perda/dano limitado ao **valor declarado no CTMC + frete + seguro** (atraso ou dano indireto limitado ao **equivalente ao frete**, § 2º). Se a perda/dano/atraso ocorrer em segmento claramente identificado, o operador desse segmento é **solidariamente responsável** com o OTM, cabendo regresso (§ 5º).
 
-> [!quote]- Texto literal: Lei 9.611/1998, arts. 2º, 3º e 5º (Planalto, `.vault-meta/leis/Lei 9.611-1998.html`)
-> Art. 2º Transporte Multimodal de Cargas é aquele que, regido por um único contrato, utiliza duas ou mais modalidades de transporte, desde a origem até o destino, e é executado sob a responsabilidade única de um Operador de Transporte Multimodal. Parágrafo único. O Transporte Multimodal de Cargas é: I - nacional, quando os pontos de embarque e de destino estiverem situados no território nacional; II - internacional, quando o ponto de embarque ou de destino estiver situado fora do território nacional.
-> Art. 3º O Transporte Multimodal de Cargas compreende, além do transporte em si, os serviços de coleta, unitização desunitização, movimentação, armazenagem e entrega de carga ao destinatário, bem como a realização dos serviços correlatos que forem contratados entre a origem e o destino, inclusive os de consolidação e desconsolidação documental de cargas.
-> Art. 5º O Operador de Transporte Multimodal é a pessoa jurídica contratada como principal para a realização do Transporte Multimodal de Cargas da origem até o destino, por meios próprios ou por intermédio de terceiros. Parágrafo único. O Operador de Transporte Multimodal poderá ser transportador ou não transportador
+![[P2 - Legislação Aduaneira#^lei9611]]
 
 > [!tip]- Lupa: Intermodal × Multimodal e as pegadinhas da Q44 (AFRFB 2023)
 > **A ideia em uma frase:** **Multimodal** = ≥ 2 modais + **1 contrato único (CTMC)** + **1 responsável único (OTM)**, que pode assumir **tanto unitização/desunitização quanto consolidação/desconsolidação**.
@@ -3358,11 +3355,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 >   3. **Pronta × futura:** conta-se **2 dias úteis** da contratação — **≤ 2 dias úteis = pronta** (<mark style="background:rgba(255,0,0,0.25)">D+3 já é futura!</mark>); em ambas, a taxa é fixada na **contratação**, mas o **IOF-Câmbio** ocorre no ato da **liquidação** (`RIOF`, art. 11, parágrafo único).
 > - **Erro clássico:** achar que na operação futura a taxa só é definida na liquidação, ou confundir D+3 com operação pronta.
 
-> [!quote]- Texto literal — Decreto 6.306/2007 (RIOF), arts. 11 e 12 (Planalto — lastro da Q50 FGV 2023)
-> Art. 11. O fato gerador do IOF é a entrega de moeda nacional ou estrangeira, ou de documento que a represente, ou sua colocação à disposição do interessado, em montante equivalente à moeda estrangeira ou nacional entregue ou posta à disposição por este (Lei nº 5.172, de 1966, art. 63, inciso II).
-> Parágrafo único. Ocorre o fato gerador e torna-se devido o IOF no ato da liquidação da operação de câmbio.
-> Art. 12. São contribuintes do IOF os compradores ou vendedores de moeda estrangeira nas operações referentes às transferências financeiras para o ou do exterior, respectivamente (Lei no 8.894, de 1994, art. 6o).
-> Parágrafo único. As transferências financeiras compreendem os pagamentos e recebimentos em moeda estrangeira, independentemente da forma de entrega e da natureza das operações.
+![[P2 - Legislação Tributária Federal#^riof-11]]
 
 > [!abstract] Pontes
 > - [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q50]]: operação de câmbio no pagamento de importação/exportação sofre IOF (não IPI/ICMS).

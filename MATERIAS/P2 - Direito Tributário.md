@@ -5325,6 +5325,8 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > VI - as demais parcelas previstas na lei específica de que trata o art. 57 desta Lei Complementar.
 
+^lc225-11
+
 > [!quote]- Texto literal: Art. 12 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
 > Art. 12 O processo administrativo para identificação do devedor contumaz será iniciado com a prévia notificação do sujeito passivo, de que trata o § 1º do art. 11 desta Lei Complementar, e observará, no mínimo, as seguintes garantias:
 >

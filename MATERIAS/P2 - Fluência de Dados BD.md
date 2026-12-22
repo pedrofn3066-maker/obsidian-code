@@ -2305,7 +2305,7 @@ Segundo o **DAMA-DMBOK**, os 3 Vs a mais são <mark>veracidade, volatilidade e v
 ### Big Data Analytics, BI e perfis
 - [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
-**Big Data Analytics** examina grandes volumes de dados estruturados e não estruturados para achar padrões, tendências e correlações, com estatística, machine learning e mineração; vai além do BI tradicional ao prever comportamentos e detectar anomalias *(Estratégia RFB · Big Data, p. 63)*. Os quatro tipos de análise (descritiva, diagnóstica, preditiva, prescritiva) estão na nota CD; o PDF dá como exemplo de **prescritiva** prever as **consequências** de um acontecimento, não só o acontecimento (p. 64).
+**Big Data Analytics** examina grandes volumes de dados estruturados e não estruturados para achar padrões, tendências e correlações, com estatística, machine learning e mineração; vai além do BI tradicional ao prever comportamentos e detectar anomalias *(Estratégia RFB · Big Data, p. 63)*. Os quatro tipos de análise (descritiva, diagnóstica, preditiva, prescritiva) estão em [[#- Business Intelligence e Analytics]]; o PDF dá como exemplo de **prescritiva** prever as **consequências** de um acontecimento, não só o acontecimento (p. 64).
 
 | Critério | BI | Big Data Analytics | Data Mining |
 | --- | --- | --- | --- |
@@ -2425,7 +2425,7 @@ O PDF reúne várias definições de BI com as mesmas palavras-chave: **processo
 | --- | --- |
 | **Data Warehouse** | repositório com os dados-fonte, preparado para apoiar a decisão |
 | **Análise de negócios** | ferramentas para manipular, minerar e analisar os dados, relatórios e consultas sob demanda |
-| **BPM** (*business performance management*) | liga métricas ao desempenho real e compara com as metas |
+| **BPM** (*business performance management*) | liga métricas ao desempenho real e compara com as metas (ex.: *Balanced Scorecard*) |
 | **Interface de usuário** | dashboards, painéis, portais, *cockpits*: visão rápida da saúde da organização |
 
 *(p. 90)*
@@ -2434,6 +2434,34 @@ O PDF reúne várias definições de BI com as mesmas palavras-chave: **processo
 - **Ferramentas de consumo:** data mining, text mining, OLAP (*slice*, *dice*, *drill-down*), dashboards interativos, planilhas, relatórios gerenciais (p. 94–95).
 - **Metadados** descrevem os dados e facilitam entender, localizar e usar; **KPIs** definidos para o projeto são prática fundamental; no mapeamento de fontes, <mark>coletar tudo sem filtro de qualidade e relevância é prática não recomendada</mark> (p. 149–154, nas questões comentadas).
 - **Análise exploratória** é o 5º tipo do PDF: exploração detalhada para achar padrões, tendências e relações ocultas, com histogramas e *scatter plots* (p. 89).
+
+O **processo de BI** segue esse fluxo: **Data Sources** (ERP, CRM, planilhas, APIs — lógica OLTP) → **ETL** → **Data Warehouse** (ou EDW) → ferramentas de consulta, relatório e visualização.
+
+⚠️ **BI clássico só faz análise descritiva e diagnóstica** ("o que aconteceu" e "por que aconteceu") — análise preditiva e prescritiva pertencem, a rigor, a Business Analytics, Data Science ou Analytics Avançado. Na prática, porém, ferramentas de BI (Power BI, Tableau, Qlik Sense) já embarcam funções preditivas simples.
+
+**BI 3.0** é a fase que incorpora inteligência artificial para automatizar a tomada de decisão em tempo real.
+
+O **dashboard** organiza a informação em três camadas: **monitoramento** (visão em tempo real), **análise** (exploração para gerar insight) e **gerenciamento** (apoio à decisão).
+
+Em BI, vale a tríade: <mark class="prova" style="background:rgba(0,170,170,0.28)">**dado** (registro bruto) → **informação** (dado organizado)</mark> → **conhecimento** (valor gerado a partir da informação, para apoiar a decisão).
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q27 (gab. B · preliminar)
+> **Trecho usado:** "Em BI, vale a tríade: dado (registro bruto) → informação (dado organizado) → conhecimento (valor gerado a partir da informação, para apoiar a decisão)."
+> **Como cobrou:** troca de termo — a errada E inverte os conceitos: "A informação corresponde ao registro bruto captado da realidade, ao passo que o dado é o produto de sua interpretação"; a A põe o conhecimento antes da informação. A certa (B) diz que o dado é registro bruto, e a informação resulta de significado e contexto.
+> **Lastro:** PDF p. 11 · Q27
+
+| Análise | Pergunta | Técnicas típicas |
+| --- | --- | --- |
+| **Descritiva** | "O que aconteceu / está acontecendo?" | BI tradicional, gráficos de pizza e barras |
+| **Diagnóstica** | "Por que aconteceu?" | detalhamento, descoberta de dados, mineração, correlações; investigação de causa-raiz |
+| **Preditiva** | "O que vai acontecer?" | estatística, mineração e *machine learning*, probabilidades |
+| **Prescritiva** | "O que deve ser feito?" | simulação, redes neurais, mecanismos de recomendação, heurísticas |
+| **Exploratória** | padrões, tendências e relações ocultas; formular hipóteses | histogramas, *scatter plots* |
+| **Explanatória** | relações de causa e efeito entre variáveis | modelos estatísticos, como regressão |
+
+*(Estratégia, BI e DW, p. 11-19, 97)*
+
+⚠️ O PDF lista os seis tipos no capítulo de BI. No rigor, preditiva e prescritiva são de *analytics* avançado.
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#Big Data Analytics, BI e perfis]]: BI × Big Data Analytics × Data Mining.
@@ -2500,6 +2528,7 @@ O PDF reúne várias definições de BI com as mesmas palavras-chave: **processo
 | Atualização | CRUD frequente | carga em lote (ETL/ELT), sem UPDATE direto |
 | Acesso | transações curtas e repetitivas | consultas complexas e agregações |
 | Usuários | operadores e sistemas | gestores e analistas |
+| Tempo de resposta | milissegundos a menos de 1 segundo | segundos a minutos, conforme a complexidade |
 
 *(p. 98)*
 
@@ -2524,6 +2553,16 @@ O PDF reúne várias definições de BI com as mesmas palavras-chave: **processo
 | Consultas | nos Data Marts | no EDW ou nos DMs dependentes |
 
 *(p. 103)* Para os Data Marts de Kimball não virarem ilhas, ele propõe o **barramento** (*bus architecture*): <mark>dimensões conformadas</mark>, padronizadas e compartilhadas entre os DMs (p. 59–60).
+
+- **ODS:** pode permitir atualização direta (insert/update/delete), ao contrário do DW.
+- **Data mart híbrido** *(p. 110)*: além do dependente (Inmon) e do independente (Kimball), há o **híbrido**, que recebe dados tanto do DW quanto das fontes transacionais; é mais consistente que o independente, permite evolução gradual para um EDW e exige governança forte (risco de duplicidade).
+
+> [!tip]- Lupa: Data Mart dependente × independente (Inmon × Kimball)
+> **A ideia em uma frase:** a banca cobra quem defende cada abordagem e a direção do fluxo de dados.
+> 
+> **O passo a passo:** no modelo **dependente** (Top-Down, Bill Inmon), o Data Mart nasce **depois** do EDW — puxa dados já integrados e limpos dele, o que dá mais governança mas exige que o EDW já exista. No modelo **independente** (Bottom-Up, Ralph Kimball), o Data Mart é construído **direto dos sistemas transacionais**, sem depender de um DW central — implantação mais rápida, mas com risco de inconsistência entre Data Marts e de "ilhas de informação" (data silos). O modelo **híbrido** combina os dois: recebe dados do DW e de fontes operacionais.
+> 
+> **O erro clássico:** trocar a autoria (dizer que Kimball defende o Top-Down ou Inmon o Bottom-Up) ou afirmar que o modelo independente sempre é pior — ele só troca governança por velocidade de implantação.
 
 > [!tip]- Lupa: qual propriedade do Inmon
 > **A ideia em uma frase:** cada uma das quatro propriedades responde a uma pergunta diferente, e a FGV dá a descrição para você achar o nome.
@@ -2556,7 +2595,7 @@ O PDF reúne várias definições de BI com as mesmas palavras-chave: **processo
 > - FGV, COMPESA 2018 → só a I certa (facilita a decisão); erradas: "mais voláteis que o transacional" e "modelo QBE" (gab. A) (p. 171).
 
 ### Data Lake, Lakehouse e Data Mesh
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 2]
 
 | Critério | Data Warehouse | Data Lake | Data Lakehouse |
 | --- | --- | --- | --- |
@@ -2573,6 +2612,43 @@ O PDF reúne várias definições de BI com as mesmas palavras-chave: **processo
 - **Data Lake:** repositório central de dados **brutos**, no formato original, sem modelagem prévia; ingestão rápida (ELT); usuários típicos são cientistas e engenheiros de dados (p. 106–108).
 - **Data Lakehouse:** une a flexibilidade do lake com a governança e o desempenho do DW numa plataforma só: menos redundância (o dado não é copiado do lake para o DW), SQL de alto desempenho sobre dados brutos, BI e ML no mesmo lugar, formatos como Parquet, JSON, Avro (p. 108–109).
 - **Data Mesh:** gestão **descentralizada**; cada domínio de negócio é produtor e trata os dados como **produto** (*data products*); governança **federada** (p. 111–112).
+
+O Data Lake adota <mark class="prova" style="background:rgba(0,170,170,0.28)">**schema-on-read**: os dados entram brutos e só são estruturados quando alguém precisa usá-los</mark>. O Data Warehouse, ao contrário, exige **schema-on-write**: <mark style="background:rgba(255,0,0,0.25)">a modelagem vem antes do armazenamento</mark>.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-GO (Específicos) · Q6 (gab. E · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q14 (gab. E · preliminar)
+> **Trecho usado:** "schema-on-read: os dados entram brutos e só são estruturados quando alguém precisa usá-los. O Data Warehouse, ao contrário, exige schema-on-write: a modelagem vem antes do…"
+> **Como cobrou:** conceito — NF-e, EFD, logs e convênios guardados no formato original; a certa é "(E) o armazenamento de dados brutos em múltiplos formatos, aplicando o conceito de schema-on-read no momento da análise"; as erradas descrevem data warehouse e data marts
+> **Como cobrou:** conceito — a certa é «(E) Data Lake com schema-on-read para ingestão e retenção de dados brutos multiformato»; o Data Warehouse é schema-on-write
+> **Lastro:** PDF p. 2 · [[FCC 2026 - SEFAZ-GO - Auditor-Fiscal da Receita Estadual (Específicos)#Q6]] · PDF p. 4 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q14]]
+
+> [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q40 (gab. E · preliminar)
+> **Trecho usado:** "O Data Lake adota schema-on-read: os dados entram brutos e só são estruturados quando alguém precisa usá-los."
+> **Como cobrou:** conceito — afirmativas I, II e III: a II ("armazena dados brutos em múltiplos formatos e posterga a definição do esquema para o momento da leitura") é certa, com a I; a III diz que o Data Lake, "por conter dados já tratados e agregados, dispensa processos de governança" e é errada. A certa é "(E) I e II, apenas".
+> **Lastro:** PDF p. 14 · Q40
+
+> [!tip]- Lupa de prova: Data Lake: dado bruto e governança
+> **O padrão:** a afirmativa errada dá ao Data Lake o atributo do Data Warehouse (dado tratado) e tira dele a governança. (padrão de 1 prova, não confirmado)
+> **A armadilha:** "por conter dados já tratados e agregados, dispensa processos de governança" — troca "brutos" por "tratados e agregados".
+> **Como resolver:** Data Lake = schema-on-read, dados brutos; Data Warehouse = schema-on-write; sem governança, catalogação, controle de acesso e versionamento o Data Lake vira Data Swamp.
+
+⚠️ Sem governança, catalogação, controle de acesso e versionamento, o Data Lake vira um **Data Swamp** (pântano de dados): arquivos duplicados, dados desatualizados, sem metadados e sem utilidade prática.
+
+| Critério | Data Warehouse | Data Lake |
+| --- | --- | --- |
+| Tratamento dos dados | extraídos, transformados e só então carregados (ETL) | carregados brutos, transformados depois (ELT) |
+| Tipo de dados | principalmente estruturados | estruturados, semiestruturados (JSON, XML) e não estruturados (imagem, áudio, vídeo, log) |
+| Usuários | analistas de BI, gestores | cientistas e engenheiros de dados, IA/ML |
+| Esquema | schema-on-write | schema-on-read |
+| Objetivo | relatórios, dashboards, indicadores (KPI) | exploração, Machine Learning, Big Data |
+
+| | Data Warehouse | Data Mart | Data Lake | Data Mesh |
+| --- | --- | --- | --- | --- |
+| Arquitetura | centralizada e estruturada | subconjunto especializado do DW | centralizada, dados brutos | <mark>descentralizada por domínios</mark> |
+| Governança | centralizada e rígida | local, sob as diretrizes do DW | inicialmente flexível | federada |
+| Responsabilidade | TI central | equipe departamental | central ou em silos | equipes de domínio |
+| Uso ideal | relatórios corporativos e compliance | KPIs por setor | ciência de dados, ML | organizações com muitas áreas produtoras e consumidoras |
+
+*(Estratégia, BI e DW, p. 122-123)*
 
 > [!tip]- Lupa: DW, Lake ou Lakehouse
 > **A ideia em uma frase:** DW é dado tratado e estruturado; lake é dado bruto de qualquer tipo; lakehouse é o lake com ACID e governança.
@@ -2630,7 +2706,7 @@ Insere os dados extraídos e transformados no destino final — geralmente um Da
 - **Particionamento:** particionar a tabela de fato (ex.: por data) permite carregar só a partição específica, ou usar *partition switching* — reduz bloqueio (*locking*) e facilita manutenção sem afetar toda a tabela histórica.
 
 ### ETL × ELT e staging area
-- [ ] status [dom:: 0] [peso:: 2]
+- [ ] status [dom:: 0] [peso:: 2] [prova:: 1]
 
 | Etapa | O que faz |
 | --- | --- |
@@ -2655,6 +2731,17 @@ A **staging area** é a <mark>zona de trabalho temporária</mark>, acessível s�
 | Custo | mais caro e menos escalável | mais econômico em escala |
 
 *(p. 105–106)*
+
+O ETL é considerado uma das etapas mais críticas e demoradas de um projeto de Data Warehouse: estima-se que **70% a 80%** do esforço total do projeto esteja no ETL, e que cerca de **60%** do esforço do próprio ETL esteja só na **extração** — os dados vêm espalhados em sistemas, planilhas, APIs e bancos legados, cada um exigindo captura e conversão diferentes.
+
+No **ELT**, a ordem é Extrair → Carregar → **Transformar**: os dados brutos vão primeiro para o repositório e são transformados dentro dele, sob demanda.
+
+- **ELT não substitui ETL:** convivem em arquiteturas híbridas (ETL para dados críticos ou legados, ELT para Big Data em nuvem). Sem governança, o ELT pode virar *data swamp*.
+
+> [!example]- Prova anterior: FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q20 (gab. A · preliminar)
+> **Trecho usado:** "No ELT, a ordem é Extrair → Carregar → Transformar"
+> **Como cobrou:** conceito — a certa é «(A) ELT, pois a carga ocorre primeiro e a transformação é posterior conforme necessidade»
+> **Lastro:** PDF p. 4 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q20]]
 
 > [!tip]- Lupa: ETL × ELT, o que a banca troca
 > **A ideia em uma frase:** a diferença é **onde** e **quando** se transforma: no ETL, antes de carregar; no ELT, depois, dentro do destino.

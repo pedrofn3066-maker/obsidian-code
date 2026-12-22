@@ -1726,6 +1726,8 @@ cssclasses:
 >
 > § 3º A Secretaria Especial da Receita Federal do Brasil do Ministério da Economia poderá, no âmbito de suas competências, editar atos normativos para disciplinar o disposto neste artigo e estender as medidas a que se refere o § 1º a procedimentos disciplinados por órgãos ou entidades anuentes, por meio de ato normativo conjunto. (Incluído pelo Decreto nº 10.550, de 2020).
 
+^lei9611
+
 > [!tip]- Lupa: o que o OTM faz e por quanto tempo responde (Q44)
 > **A ideia em uma frase:** o OTM faz o caminho inteiro com um só contrato, incluindo unitizar e consolidar; responde ao cliente do recebimento à entrega, e ao fisco durante o trânsito aduaneiro.
 > **Passo a passo:** (1) há um contrato e duas ou mais modalidades? → multimodal. (2) Que serviços entram? Transporte + coleta, unitização/desunitização, movimentação, armazenagem, entrega + consolidação/desconsolidação documental. (3) Responsabilidade: contratante, do recebimento à entrega; fisco, da concessão do trânsito à entrega no recinto de destino.
@@ -2910,24 +2912,7 @@ cssclasses:
 - **Cálculo:** alíquota **específica** (ex.: R$ 100 por m³ de gasolina, Decreto 5.060/2004); base = <mark>unidade de medida</mark> (art. 302); pagamento <mark>no registro da declaração</mark> (art. 304) (p. 187).
 - **Sujeitos:** ativo, a União; contribuinte na importação, o **importador**, pessoa física ou jurídica (art. 300); no mercado interno, produtor e formulador; responsável solidário, o adquirente na importação **por conta e ordem** (art. 301) (p. 187-188).
 
-> [!quote]- Texto literal: CF, art. 177, § 4º (Planalto)
-> § 4º A lei que instituir contribuição de intervenção no domínio econômico relativa às atividades de importação ou comercialização de petróleo e seus derivados, gás natural e seus derivados e álcool combustível deverá atender aos seguintes requisitos:
->
-> I - a alíquota da contribuição poderá ser:
->
-> a) diferenciada por produto ou uso;
->
-> b) reduzida e restabelecida por ato do Poder Executivo, não se lhe aplicando o disposto no art. 150, III, b;
->
-> II - os recursos arrecadados serão destinados:
->
-> a) ao pagamento de subsídios a preços ou transporte de álcool combustível, gás natural e seus derivados e derivados de petróleo;
->
-> b) ao financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás;
->
-> c) ao financiamento de programas de infra-estrutura de transportes.
->
-> d) ao pagamento de subsídios a tarifas de transporte público coletivo de passageiros.
+![[P1 - Direito Constitucional#^cf177]]
 
 > [!quote]- Texto literal: RA, arts. 299 a 304
 > Art. 299. A CIDE-Combustíveis tem como fato gerador as operações de importação de (Lei nº 10.336, de 2001, art. 3º, caput):
@@ -3193,87 +3178,11 @@ cssclasses:
 - **Pagamento** (art. 76): <mark>até a entrega</mark> dos bens, mesmo antes da liberação; pode ser **antecipado** para o registro da DI; o pagamento é <mark>condição para a entrega</mark>; regulamento pode adiar para **OEA** e **RTS**; extinção <mark style="background:rgba(255,0,0,0.25)">só por recolhimento</mark>.
 - **Crédito** (art. 78): o importador do regime regular credita o valor **efetivamente pago**.
 
-> [!quote]- Texto literal: LC 214/2025, arts. 63, 65 e 67 (Planalto)
-> Art. 63. O IBS e a CBS incidem sobre a importação de bens ou de serviços do exterior realizada por pessoa física ou jurídica ou entidade sem personalidade jurídica, ainda que não inscrita ou obrigada a se inscrever no regime regular do IBS e da CBS, qualquer que seja a sua finalidade.
->
-> Parágrafo único. Salvo disposição específica prevista neste Capítulo, aplicam-se à importação de que trata o caput deste artigo as regras relativas às operações onerosas de que trata o Capítulo II deste Título.
->
-> Art. 65. Para fins do disposto no art. 63 desta Lei Complementar, o fato gerador da importação de bens materiais é a entrada de bens de procedência estrangeira no território nacional.
->
-> Parágrafo único. Para efeitos do disposto no caput deste artigo, presumem-se entrados no território nacional os bens que constem como tendo sido importados e cujo extravio venha a ser apurado pela autoridade aduaneira, exceto quanto às malas e às remessas postais internacionais.
->
-> Art. 67. Para efeitos de cálculo do IBS e da CBS, considera-se ocorrido o fato gerador do IBS e da CBS na importação de bens materiais:
->
-> I - na liberação dos bens submetidos a despacho para consumo;
->
-> II - na liberação dos bens submetidos ao regime aduaneiro especial de admissão temporária para utilização econômica;
->
-> III - no lançamento do correspondente crédito tributário, quando se tratar de:
->
-> a) bens compreendidos no conceito de bagagem, acompanhada ou desacompanhada;
->
-> b) bens constantes de manifesto ou de outras declarações de efeito equivalente, cujo extravio tenha sido verificado pela autoridade aduaneira; ou
->
-> c) bens importados que não tenham sido objeto de declaração de importação.
->
-> § 1º Para efeitos do inciso I do caput deste artigo, entende-se por despacho para consumo na importação o despacho aduaneiro a que são submetidos os bens importados a título definitivo.
->
-> § 2º O disposto no inciso I do caput deste artigo aplica-se, inclusive, no caso de despacho para consumo de bens sob regime suspensivo de tributação e de bens contidos em remessa internacional ou conduzidos por viajante, sujeitos ao regime de tributação comum.
+![[P2 - Reforma Tributária#^lc214-63]]
 
-> [!quote]- Texto literal: LC 214/2025, arts. 69 e 72 (Planalto)
-> Art. 69. A base de cálculo do IBS e da CBS na importação de bens materiais é o valor aduaneiro acrescido de:
->
-> I - Imposto sobre a Importação;
->
-> II - Imposto Seletivo (IS);
->
-> III - taxa de utilização do Sistema Integrado do Comércio Exterior (Siscomex);
->
-> IV - Adicional ao Frete para a Renovação da Marinha Mercante (AFRMM);
->
-> V - Contribuição de Intervenção no Domínio Econômico incidente sobre a importação e a comercialização de petróleo e seus derivados, gás natural e seus derivados, e álcool etílico combustível (Cide-Combustíveis);
->
-> VI - direitos antidumping;
->
-> VII - direitos compensatórios;
->
-> VIII - medidas de salvaguarda; e
->
-> IX - quaisquer outros impostos, taxas, contribuições ou direitos incidentes sobre os bens importados até a sua liberação.
->
-> § 1º A base de cálculo do IBS e da CBS na hipótese de que trata o § 2º do art. 71 desta Lei Complementar será o valor que servir ou que serviria de base para o cálculo do Imposto de Importação acrescido dos valores de que tratam o caput, ressalvado o disposto no § 2º deste artigo.
->
-> § 2º Não compõem a base de cálculo do IBS e da CBS:
->
-> I - O Imposto sobre Produtos Industrializados (IPI), previsto no inciso IV do caput do art. 153 da Constituição Federal;
->
-> II - o Imposto sobre operações relativas à Circulação de Mercadorias e sobre prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS), previsto no inciso II do caput do art. 155 da Constituição Federal; e
->
-> III - o Imposto sobre Serviços de Qualquer Natureza (ISS), previsto no inciso III do caput do art. 156 da Constituição Federal.
->
-> Art. 72. É contribuinte do IBS e da CBS na importação de bens materiais:
->
-> I - o importador, assim considerado qualquer pessoa ou entidade sem personalidade jurídica que promova a entrada de bens materiais de procedência estrangeira no território nacional; e
->
-> II - o adquirente de mercadoria entrepostada.
->
-> Parágrafo único. Na importação por conta e ordem de terceiro, quem promove a entrada de bens materiais de procedência estrangeira no território nacional é o adquirente dos bens no exterior.
+![[P2 - Reforma Tributária#^lc214-65]]
 
-> [!quote]- Texto literal: LC 214/2025, arts. 76 e 346 (Planalto)
-> Art. 76. O IBS e a CBS devidos na importação de bens materiais deverão ser pagos até a entrega dos bens submetidos a despacho para consumo, ainda que esta ocorra antes da liberação dos bens pela autoridade aduaneira.
->
-> § 1º O sujeito passivo poderá optar por antecipar o pagamento do IBS e da CBS para o momento do registro da declaração de importação.
->
-> § 2º Eventual diferença de tributos gerada pela antecipação do pagamento será cobrada do sujeito passivo na data de ocorrência do fato gerador para efeitos de cálculo do IBS e da CBS, sem a incidência de acréscimos moratórios.
->
-> § 3º O regulamento poderá estabelecer hipóteses em que o pagamento do IBS e da CBS possa ocorrer em momento posterior ao definido no caput deste artigo, para os sujeitos passivos certificados no Programa Brasileiro de Operador Econômico Autorizado (Programa OEA) estabelecido na forma da legislação específica e para bens de remessas internacionais em que se tenha aplicado o Regime de Tributação Simplificada (RTS). (Redação dada pela Lei Complementar nº 227, de 2026)
->
-> § 4º O pagamento do IBS e da CBS é condição para a entrega dos bens, observado o disposto no § 3º deste artigo.
->
-> § 5º O IBS e a CBS devidos na importação serão extintos exclusivamente mediante recolhimento pelo sujeito passivo.
->
-> (...)
->
+> [!quote]- Texto literal: LC 214/2025, art. 346 (Planalto)
 > Art. 346. Em relação aos fatos geradores ocorridos de 1º de janeiro a 31 de dezembro de 2026, a CBS será cobrada mediante aplicação da alíquota de 0,9% (nove décimos por cento).
 
 > [!info]- Ponte
@@ -3294,36 +3203,7 @@ cssclasses:
 - **Isenções** (art. 435): **bagagem** em regime de tributação especial e **remessa internacional** em regime de tributação simplificada.
 - **Exportação:** o IS não incide no fornecimento a **comercial exportadora** com fim específico de exportação (art. 426), que responde pelo imposto se a exportação falhar (art. 427).
 
-> [!quote]- Texto literal: LC 214/2025, arts. 434 e 435 (Planalto)
-> Art. 434. Aplica-se ao Imposto Seletivo, na importação de bens materiais, o disposto:
->
-> I - no art. 65 desta Lei Complementar, em relação ao fato gerador;
->
-> II - no art. 66 e no inciso III do art. 413 desta Lei Complementar, em relação à não incidência;
->
-> III - no art. 67 desta Lei Complementar, em relação ao momento da ocorrência do fato gerador; e
->
-> IV - nos arts. 72, 73 e 74 desta Lei Complementar, em relação à sujeição passiva.
->
-> § 1º As alíquotas do Imposto Seletivo incidentes na importação serão fixadas em lei ordinária.
->
-> § 2º Caso a alíquota do Imposto Seletivo seja ad valorem, a sua base de cálculo, na importação, será o valor aduaneiro acrescido do montante do Imposto sobre a Importação.
->
-> § 2º-A. No caso de importação de produtos fumígenos sujeitos à alíquota ad valorem do Imposto Seletivo, a base de cálculo será a maior entre a prevista na alínea "c" do inciso III do art. 414 e a prevista no § 2º deste artigo. (Incluído pela Lei Complementar nº 227, de 2026)
->
-> § 3º O Imposto Seletivo, na importação, deverá ser pago no registro da declaração de importação.
->
-> § 4º Fica suspenso o pagamento do Imposto Seletivo incidente na importação de bens materiais quando admitidos nos regimes a que se referem os Capítulos I e II do Título II do Livro I, observada a disciplina estabelecida na legislação aduaneira.
->
-> § 5º No caso de lojas francas, a suspensão de que trata o § 4º deste artigo alcança os bens importados e os bens adquiridos no mercado interno.
->
-> § 6º No caso de bens admitidos temporariamente no País para utilização econômica, a suspensão do pagamento do Imposto Seletivo será parcial, devendo ser pago proporcionalmente ao tempo de permanência dos bens no País, nos termos do art. 89 desta Lei Complementar.
->
-> Art. 435. São isentas do pagamento do Imposto Seletivo na importação de bens materiais:
->
-> I - as bagagens de viajantes e de tripulantes, acompanhadas ou desacompanhadas, quando submetidas ao regime de tributação especial; e
->
-> II - as remessas internacionais, quando submetidas ao regime de tributação simplificada.
+![[P2 - Reforma Tributária#^lc214-434]]
 
 > [!tip]- Lupa: base e momento do pagamento na importação (CBS × IS × AFRMM × Siscomex)
 > **A ideia em uma frase:** a base da CBS **engorda** com quase tudo (inclusive IS e AFRMM); a do IS leva só o II; e cada tributo tem seu momento de pagar.
@@ -3548,6 +3428,8 @@ cssclasses:
 > Art. 63. Na constituição de crédito tributário destinada a prevenir a decadência, relativo a tributo de competência da União, cuja exigibilidade houver sido suspensa na forma dos incisos IV e V do art. 151 da Lei n 5.172, de 25 de outubro de 1966, não caberá lançamento de multa de ofício. (Redação dada pela Medida Provisória nº 2.158-35, de 2001)
 >
 > § 1º O disposto neste artigo aplica-se, exclusivamente, aos casos em que a suspensão da exigibilidade do débito tenha ocorrido antes do início de qualquer procedimento de ofício a ele relativo.
+
+^ra-746
 
 > [!tip]- Lupa: qual multa, quanto e quando
 > **A ideia em uma frase:** pagou atrasado por conta própria → multa de **mora** (até 20%); o fisco teve de lançar → multa de **ofício** (75%, 100% com dolo, 150% na reincidência), e as duas nunca se somam; os juros SELIC correm nos dois casos.
@@ -6148,6 +6030,8 @@ Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutur
 > § 2º A redução a zero das alíquotas a que se refere o caput deste artigo não alcança os produtos enquadrados como bem de tecnologia da informação e comunicação, conforme regulamentação do art. 16-A da Lei nº 8.248, de 23 de outubro de 1991.
 >
 > § 3º O Poder Executivo da União divulgará a lista dos produtos cuja alíquota de IPI tenha sido reduzida a zero nos termos deste artigo e do art. 126, inciso III, alínea “a”, do ADCT.
+
+^lc214-450
 
 > [!tip]- Lupa: como a Reforma preserva a ZFM
 > **A ideia em uma frase:** no ICMS e no IPI a ZFM ganhava **isenção**; no IBS e na CBS ela é **tributada e devolvida por crédito presumido**, sem quebrar o crédito do comprador.

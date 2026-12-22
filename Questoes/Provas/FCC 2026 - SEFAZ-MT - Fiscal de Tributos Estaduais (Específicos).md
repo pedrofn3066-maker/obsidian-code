@@ -284,7 +284,7 @@
 > > <mark style="background:#fff88f">*Data Lake* guarda dados brutos multiformato e aplica o esquema só na leitura (*schema-on-read*)</mark>. O *Data Warehouse* é *schema-on-write* (esquema e ETL antes da carga); *Data Mart* é recorte departamental; OLTP é transacional.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Fluência de Dados CD#Data Lake]] — marcado (callout `Prova anterior`) · schema-on-read (l.936)
+> > [[P2 - Fluência de Dados BD#Data Lake, Lakehouse e Data Mesh]] — marcado (callout `Prova anterior`) · schema-on-read (l.936)
 > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:936`
 
 ### Q15
@@ -407,7 +407,7 @@
 > > <mark style="background:#fff88f">Carregar bruto e transformar depois é ELT</mark>; o *data lake* admite transformação posterior. No ETL, a transformação vem antes da carga.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Fluência de Dados CD#- ETL (Extração, Transformação e Carga)]] — marcado (callout `Prova anterior`) · lupa ETL × ELT (l.992–995)
+> > [[P2 - Fluência de Dados BD#ETL × ELT e staging area]] — marcado (callout `Prova anterior`) · lupa ETL × ELT (l.992–995)
 > > [[P2 - Fluência de Dados CD#Data Lake]] — vizinho · l.947
 > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:995` e `:947`
 

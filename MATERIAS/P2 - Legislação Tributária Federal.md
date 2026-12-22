@@ -6196,22 +6196,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 >
 > b) não incidirá de forma cumulativa com o imposto previsto no art. 153, VIII, da Constituição Federal.
 
-> [!quote]- Texto literal: LC 214/2025, art. 454 (Planalto, vigente)
-> Art. 454. A partir de 1º de janeiro de 2027, as alíquotas do IPI ficam reduzidas a zero para produtos sujeitos a alíquota inferior a 6,5% (seis inteiros e cinco décimos por cento) prevista na Tabela de Incidência do Imposto sobre Produtos Industrializados - Tipi vigente em 31 de dezembro de 2023 e que tenham:
->
-> I - sido industrializados na Zona Franca de Manaus no ano de 2024; ou
->
-> II - projeto técnico-econômico aprovado pelo Conselho de Administração da Suframa (CAS) entre 1º de janeiro de 2022 e a data de publicação desta Lei.
->
-> § 1º Serão beneficiados por crédito presumido de CBS, nos termos do inciso I do § 2º do art. 450 desta Lei Complementar os produtos:
->
-> I - de que trata o caput deste artigo ou
->
-> II - (VETADO).
->
-> § 2º A redução a zero das alíquotas a que se refere o caput deste artigo não alcança os produtos enquadrados como bem de tecnologia da informação e comunicação, conforme regulamentação do art. 16-A da Lei nº 8.248, de 23 de outubro de 1991.
->
-> § 3º O Poder Executivo da União divulgará a lista dos produtos cuja alíquota de IPI tenha sido reduzida a zero nos termos deste artigo e do art. 126, inciso III, alínea "a", do ADCT.
+![[P2 - Legislação Aduaneira#^lc214-450]]
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#ADCT: Zona Franca de Manaus (art. 92-B)]]: o regime da ZFM que a exceção do art. 126, III, "a", protege.
@@ -7588,6 +7573,8 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 >
 > Art. 17. O IOF será cobrado na data da liquidação da operação de câmbio.
 > Parágrafo único. O IOF deve ser recolhido ao Tesouro Nacional até o terceiro dia útil subseqüente ao decêndio da cobrança ou do registro contábil do imposto (Lei nº 11.196, de 2005, art. 70, inciso II, alínea "b").
+
+^riof-11
 
 > [!info]- Ponte
 > - [[#IOF: imunidades e o contribuinte de direito no cartão internacional (RIOF, art. 2º, § 3º, e art. 15-B, VIII)]]: no cartão internacional, quem fecha o câmbio é a emissora.

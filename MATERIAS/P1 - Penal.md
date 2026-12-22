@@ -299,20 +299,7 @@ Não constava do edital baiano de 2019. Cobertura preventiva com recorte fiscal 
 >
 > § 4º O fato de o agente deixar de ser considerado devedor contumaz não afasta o disposto no § 3º deste artigo em relação aos atos praticados no período em que era assim considerado.
 
-> [!quote]- Texto literal: Art. 11, caput e § 2º, da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 11. Para os fins desta Lei Complementar, considera-se devedor contumaz o sujeito passivo cujo comportamento fiscal se caracteriza pela inadimplência substancial, reiterada e injustificada de tributos.
->
-> § 2º Para os fins do disposto no caput deste artigo, considera-se inadimplência:
->
-> I - substancial:
->
-> a) em âmbito federal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos, em âmbito administrativo ou judicial, de valor igual ou superior a R$ 15.000.000,00 (quinze milhões de reais) e equivalente a mais de 100% (cem por cento) do seu patrimônio conhecido, que corresponde ao total do ativo informado no último balanço patrimonial registrado na contabilidade, constante da Escrituração Contábil Fiscal (ECF) ou da Escrituração Contábil Digital (ECD);
->
-> b) em âmbito estadual, distrital e municipal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos conforme previsto em legislação própria, a qual poderá prever valores distintos dos previstos na alínea “a” deste inciso;
->
-> II - reiterada: a manutenção de créditos tributários em situação irregular em, pelo menos, 4 (quatro) períodos de apuração consecutivos, ou em 6 (seis) períodos de apuração alternados, no prazo de 12 (doze) meses;
->
-> III - injustificada: a ausência de motivos objetivos que afastem a configuração da contumácia.
+![[P2 - Direito Tributário#^lc225-11]]
 
 > [!quote]- Texto literal: Arts. 14 e 15 da Lei 8.137/1990 (Planalto, PDF da inbox: Lei 8.137-1990 (Planalto).pdf)
 > Art. 14. Extingue-se a punibilidade dos crimes definidos nos arts. 1º a 3º quando o agente promover o pagamento de tributo ou contribuição social, inclusive acessórios, antes do recebimento da denúncia. (Revogado pela Lei nº 8.383, de 30.12.1991)

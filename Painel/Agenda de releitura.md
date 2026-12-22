@@ -5,7 +5,7 @@ gerado-por: PY/agenda-releitura.py
 
 # Agenda de releitura
 
-Diz **quando** reler cada nota e **em que ordem**. Gerada por `PY/agenda-releitura.py` em 22/12/2026 12:07; **não edite à mão** (rode o script de novo).
+Diz **quando** reler cada nota e **em que ordem**. Gerada por `PY/agenda-releitura.py` em 22/12/2026 12:13; **não edite à mão** (rode o script de novo).
 
 - **Intervalo:** pelo acerto da nota nos últimos 30 dias (suavizado para a média do bloco, o mesmo número do [[Fechamento da semana]]), na escada única de `PY/espacamento.py`, a mesma do [[Plano do dia]] e da fila da `/aula`.
 - **Contagem:** a partir de `revisado:` no frontmatter (a última releitura de verdade). Nota sem `revisado` conta do **último treino** (/aula ou caderno), e a coluna Desde mostra isso.

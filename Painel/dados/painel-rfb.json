@@ -242,13 +242,13 @@
    "acerto_janela": 0.81,
    "acerto_base": 0.81,
    "topicos": {
-    "em_dia": 9,
+    "em_dia": 8,
     "revisar": 2,
-    "sem_teste": 10,
+    "sem_teste": 11,
     "nao_visto": 2
    },
    "vistos_pct": 91,
-   "treinados_pct": 48,
+   "treinados_pct": 43,
    "erros_pendentes": 40,
    "provaveis": 8.1,
    "alvo": 0.8,

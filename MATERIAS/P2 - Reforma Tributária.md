@@ -976,17 +976,7 @@ Sem prejuízo da progressividade no tempo (art. 182, § 4º, II), o IPTU pode:
 >
 > V – Sobre bens e serviços, nos termos de lei complementar (CBS).
 
-> [!quote]- Texto literal: Art. 195, §§ 15 a 19 (EC 132/2023) (Resumo EC 132, p. 4)
->
-> § 15. A contribuição prevista no inciso V do caput poderá ter sua alíquota fixada em lei ordinária.
->
-> § 16. Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13.
->
-> § 17. A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239.
->
-> § 18. Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda.
->
-> § 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º.
+![[P2 - Direito Previdenciário#^cf195-par]]
 
 > [!tip]- Lupa de prova: CBS × IBS — o que fica de fora
 > **A ideia em uma frase:** a CBS segue quase tudo do IBS, mas as regras que dependem de "repartição entre entes" não se aplicam — porque a CBS é da União.
@@ -3324,6 +3314,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 >
 > § 7º (Revogado).
 
+^lc214-63
 
 ## Importação de bens materiais (arts. 65 a 78)
 - [x] status [dom:: 1] [peso:: 3] ✅ 2026-09-27
@@ -3487,6 +3478,7 @@ II - **controla um ou mais dos seguintes elementos essenciais à operação**
 >
 > Art. 78. Quando estiverem sujeitos ao regime regular do IBS e da CBS, os contribuintes de que trata o art. 72 e os adquirentes de bens tributados pelo regime de remessa internacional de que trata o art. 95 poderão apropriar e utilizar créditos correspondentes aos valores do IBS e da CBS efetivamente pagos na importação de bens materiais, observado o disposto nos arts. 47 a 56 desta Lei Complementar.
 
+^lc214-65
 
 ## Exportações (arts. 79 a 83)
 - [x] status [dom:: 1] [peso:: 3] [prova:: 1] ✅ 2026-09-27
@@ -4307,6 +4299,8 @@ Exceção: comercialização permitida entre estabelecimentos que exerçam ativi
 > I - as bagagens de viajantes e de tripulantes, acompanhadas ou desacompanhadas, quando submetidas ao regime de tributação especial; e
 >
 > II - as remessas internacionais, quando submetidas ao regime de tributação simplificada.
+
+^lc214-434
 
 > [!tip]- Lupa: IS × IBS/CBS na importação
 > **A ideia em uma frase:** o IS copia do IBS/CBS o "quando" e o "quem" da importação, mas não o "quanto" nem o "até quando pagar".

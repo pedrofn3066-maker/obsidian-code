@@ -115,7 +115,7 @@
 > > **(E)** <mark style="background:#fff88f">Data lake guarda dados brutos em vários formatos e aplica o esquema só na leitura (schema-on-read)</mark>. **(A)**, **(B)** e **(D)** descrevem data warehouse e data marts (modelo dimensional, ETL antes da carga); **(C)** é o schema-on-write.
 >
 > > [!info] 🔗 Na matéria
-> > [[P2 - Fluência de Dados CD#Data Lake]] — marcado (callout `Prova anterior`)
+> > [[P2 - Fluência de Dados BD#Data Lake, Lakehouse e Data Mesh]] — marcado (callout `Prova anterior`)
 > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados CD.md:586`
 
 ### Q7

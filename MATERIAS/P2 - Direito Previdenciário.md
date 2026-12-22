@@ -1745,6 +1745,8 @@ cssclasses:
 > § 18. Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda. (Incluído pela Emenda Constitucional nº 132, de 2023)
 > § 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
+^cf195-par
+
 ### Receitas da Seguridade Social, cobertura de déficit pela União, espécies de contribuições e bases de cálculo (Lei 8.212/1991, arts. 11 e 16; RPS, art. 214)
 - [ ] status [dom:: 0] [peso:: 2]
 
@@ -2632,21 +2634,9 @@ cssclasses:
   - Rescisão do parcelamento por descumprimento restabelece a multa proporcionalmente ao valor da receita não satisfeita que exceder o obtido com a garantia.
 - **Ponte:** [[P2 - Legislação Aduaneira#Acréscimos legais: multa de mora, multa de ofício e juros (RA, arts. 746 a 750; Lei 9.430/1996, arts. 44, 61 e 63)]] · [[P2 - Legislação Tributária Federal#IOF: obrigações acessórias, acréscimos, multas e apreensão do ouro (RIOF, arts. 41 a 58; Lei 9.430/1996, art. 44; Lei 8.218/1991, art. 6º)]]
 
-> [!quote]- Texto literal — Lei 9.430/1996, arts. 44 (caput, I, §§ 1º, 1º-A, 1º-C e 2º) e 61 (Planalto local)
-> Art. 44. Nos casos de lançamento de ofício, serão aplicadas as seguintes multas: (Vide Lei nº 10.892, de 2004) (Redação dada pela Lei nº 11.488, de 2007)
-> I - de 75% (setenta e cinco por cento) sobre a totalidade ou diferença de imposto ou contribuição nos casos de falta de pagamento ou recolhimento, de falta de declaração e nos de declaração inexata; (Vide Lei nº 10.892, de 2004) (Redação dada pela Lei nº 11.488, de 2007)
-> § 1º O percentual de multa de que trata o inciso I do caput deste artigo será majorado nos casos previstos nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, independentemente de outras penalidades administrativas ou criminais cabíveis, e passará a ser de: (Redação dada pela Lei nº 14.689, de 2023)
-> VI – 100% (cem por cento) sobre a totalidade ou a diferença de imposto ou de contribuição objeto do lançamento de ofício; (Incluído pela Lei nº 14.689, de 2023)
-> VII – 150% (cento e cinquenta por cento) sobre a totalidade ou a diferença de imposto ou de contribuição objeto do lançamento de ofício, nos casos em que verificada a reincidência do sujeito passivo. (Incluído pela Lei nº 14.689, de 2023)
-> § 1º-A. Verifica-se a reincidência prevista no inciso VII do § 1º deste artigo quando, no prazo de 2 (dois) anos, contado do ato de lançamento em que tiver sido imputada a ação ou omissão tipificada nos arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964, ficar comprovado que o sujeito passivo incorreu novamente em qualquer uma dessas ações ou omissões. (Incluído pela Lei nº 14.689, de 2023)
-> § 1º-C. A qualificação da multa prevista no § 1º deste artigo não se aplica quando: (Incluído pela Lei nº 14.689, de 2023)
-> I – não restar configurada, individualizada e comprovada a conduta dolosa a que se referem os arts. 71, 72 e 73 da Lei nº 4.502, de 30 de novembro de 1964; (Incluído pela Lei nº 14.689, de 2023)
-> II – houver sentença penal de absolvição com apreciação de mérito em processo do qual decorra imputação criminal do sujeito passivo; e (Incluído pela Lei nº 14.689, de 2023)
-> § 2o Os percentuais de multa a que se referem o inciso I do caput e o § 1o deste artigo serão aumentados de metade, nos casos de não atendimento pela sujeito passivo, no prazo marcado, de intimação para: (Redação dada pela Lei nº 11.488, de 2007)
-> I - prestar esclarecimentos; (Redação dada pela Lei nº 11.488, de 2007)
-> II - apresentar os arquivos ou sistemas de que tratam os arts. 11 a 13 da Lei no 8.218, de 29 de agosto de 1991; (Redação dada pela Lei nº 11.488, de 2007)
-> III - apresentar a documentação técnica de que trata o art. 38 desta Lei. (Redação dada pela Lei nº 11.488, de 2007)
->
+![[P2 - Legislação Aduaneira#^ra-746]]
+
+> [!quote]- Texto literal — Lei 9.430/1996, art. 61 (Planalto)
 > Art. 61. Os débitos para com a União, decorrentes de tributos e contribuições administrados pela Secretaria da Receita Federal, cujos fatos geradores ocorrerem a partir de 1º de janeiro de 1997, não pagos nos prazos previstos na legislação específica, serão acrescidos de multa de mora, calculada à taxa de trinta e três centésimos por cento, por dia de atraso. (Vide Decreto nº 7.212, de 2010)
 > § 1º A multa de que trata este artigo será calculada a partir do primeiro dia subseqüente ao do vencimento do prazo previsto para o pagamento do tributo ou da contribuição até o dia em que ocorrer o seu pagamento.
 > § 2º O percentual de multa a ser aplicado fica limitado a vinte por cento.

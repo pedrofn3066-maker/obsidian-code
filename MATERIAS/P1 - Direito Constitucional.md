@@ -8073,6 +8073,8 @@ O mapa completo, com os percentuais, está na lupa a seguir.
 > c) ao financiamento de programas de infra-estrutura de transportes.
 > d) ao pagamento de subsídios a tarifas de transporte público coletivo de passageiros.
 
+^cf177
+
 > [!quote]- Texto literal: CF/88, art. 20, VIII, IX e § 1º (Planalto, baixado em 05/12/2026)
 > Art. 20. São bens da União:
 > (...)
