@@ -78,3 +78,34 @@ O | (B) cálculo errado das perdas estimadas com crédito de liquidação duvido
 O | (C) não contabilização da baixa do estoque / ausência de produtos para venda. |
 O | (D) reconhecimento de despesa antecipada por valor maior / subavaliação do caixa. |
 I | Você marcou A; gabarito E. Causa: não sabia. O empréstimo fictício está no passivo e gera juros que não existem: **despesa financeira superavaliada**. **(A)** não é erro: passivo contingente não se reconhece (CPC 25), só se divulga. (B), (C) e (D) tratam de contas do ativo. Fonte: `MATERIAS/P1 - Auditoria.md:2310` · FGV 2021 SEFAZ-ES AFRE Q58 (gab. A oficial na prova; aqui reordenada para E). [[P1 - Auditoria#Testes de superavaliação e subavaliação]] |
+
+T | 22/12 12:24 · custo do período pede analíticos e corte, não inspeção nem circularização |
+MCQ | Para obter evidência sobre a **integridade dos custos de produção** alocados no período aos produtos acabados, um auditor listou:
+I. procedimentos analíticos;
+II. inspeção física dos estoques;
+III. circularização de fornecedores de matérias-primas;
+IV. teste de corte do custo dos produtos acabados. São adequados a esse objetivo **apenas** |
+A | (A) I e IV. |
+O | (B) II e III. |
+O | (C) II e IV. |
+O | (D) I, III e IV. |
+O | (E) II, III e IV. |
+I | Você marcou B; gabarito A. O objetivo é saber se todo o custo do período foi alocado no período certo. Isso pede procedimentos analíticos e teste de corte. **(B)** usa testes ligados ao estoque, mas com outro alvo: a inspeção física prova que o bem existe, e a circularização de fornecedores serve ao passivo. Fonte: `MATERIAS/P1 - Auditoria.md:2214` e `:2220` · `Questoes/Provas/FGV 2023 - RFB - Auditor-Fiscal (Gerais).md`, Q60 (gabarito oficial A; o corte do custo de produção não tem lastro de norma no cofre). [[P1 - Auditoria#Testes de corte (cut-off)]] |
+
+T | 22/12 15:09 · empréstimo fictício chega à DRE pelos juros |
+MCQ | Um empréstimo fictício foi mantido no passivo e tratado como real durante todo o exercício. No resultado, o efeito é a |
+A | (C) superavaliação das despesas financeiras. |
+O | (A) subavaliação das despesas financeiras. |
+O | (B) superavaliação das receitas financeiras. |
+O | (D) superavaliação do lucro líquido. |
+O | (E) ausência de distorção, restrita ao balanço. |
+I | Você marcou E; gabarito C. Causa: não sabia. Empréstimo tratado como real gera juros apropriados todo período. Como a dívida não existe, esses juros também não: a despesa financeira fica superavaliada e o lucro, subavaliado. A marcada erra ao parar no balanço: o passivo falso contamina a DRE pelos juros. Fonte: MATERIAS/P1 - Auditoria.md:2113 e 2125; FGV 2021 SEFAZ-ES (Específicos), Q58. [[P1 - Auditoria#Testes de superavaliação e subavaliação]] |
+
+T | 22/12 15:55 · os testes de observância têm três procedimentos |
+MCQ | Na auditoria interna, são procedimentos aplicáveis aos testes de observância: |
+A | (B) inspeção, observação e investigação e confirmação. |
+O | (A) inspeção e observação, somente. |
+O | (C) inspeção e investigação e confirmação, somente. |
+O | (D) observação e investigação e confirmação, somente. |
+O | (E) inspeção, somente. |
+I | Você marcou A; gabarito B. Causa: não sabia. Para saber se o controle funciona, o auditor interno olha o documento, olha a execução e pergunta a quem sabe: inspeção, observação e investigação e confirmação. A marcada deixou de fora a investigação e confirmação, que é obter informação de pessoas dentro ou fora da entidade. Fonte: MATERIAS/P1 - Auditoria.md:3928-3932; FGV 2022 SEFAZ-AM, Q36. [[P1 - Auditoria#Auditoria Interna;]] |

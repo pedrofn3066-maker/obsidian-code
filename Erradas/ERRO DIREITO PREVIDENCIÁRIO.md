@@ -20,6 +20,116 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/12
+
+> [!calendar]- 📅 22/12/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 22/12 15:41 · Direito Previdenciário · Treino de SUS pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — quem admite o agente comunitário é o gestor local
+> > Em certo exercício, a receita corrente líquida da União foi de R$ 1 trilhão, e a arrecadação de impostos, de R$ 600 bilhões. A aplicação mínima da União em saúde e o responsável por admitir os agentes comunitários são, respectivamente,
+> >
+> > (A) R$ 90 bilhões e o gestor local do SUS.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 150 bilhões e o Ministério da Saúde.</mark>
+> > (C) <mark style="background:#affad1">R$ 150 bilhões e o gestor local do SUS.</mark>
+> > (D) R$ 120 bilhões e o gestor local do SUS.
+> > (E) R$ 150 bilhões e o governo do Estado.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O valor estava certo: <span class="g-num">15%</span> da receita corrente líquida = R$ 150 bilhões. O erro foi em quem admite: é o ==gestor local do SUS==, por processo seletivo público.
+> > > A União aparece em outro ponto: ela paga o vencimento dos agentes. O Ministério da Saúde não os admite.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Agente comunitário | Quem |
+> > > | --- | --- |
+> > > | admite, por processo seletivo público | gestor local do SUS |
+> > > | paga o vencimento | União |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência do erro de 20/12. A banca troca quem admite por quem paga.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Previdenciário.md:222, 225 e 228
+>
+> > [!question]- 22/12 15:41 · Direito Previdenciário · Treino de Contribuição patronal pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — adicional dos bancos alcança contribuintes individuais
+> > O adicional de 2,5% devido pelas instituições financeiras incide sobre a remuneração de
+> >
+> > (A) empregados, apenas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">empregados e avulsos, excluídos os contribuintes individuais.</mark>
+> > (C) contribuintes individuais, apenas.
+> > (D) <mark style="background:#affad1">empregados, avulsos e contribuintes individuais.</mark>
+> > (E) empregados e avulsos, até o teto do salário de contribuição.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O adicional dos bancos acompanha a ==cota patronal básica==: onde incidem os 20%, somam-se os 2,5%. Como os 20% alcançam empregados, avulsos e contribuintes individuais, o adicional também alcança.
+> > > A marcada traz a base do GILRAT, que é a contribuição que deixa de fora os contribuintes individuais.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Contribuição | Empregado e avulso | Contribuinte individual |
+> > > | --- | --- | --- |
+> > > | 20% | sim | sim |
+> > > | +2,5% (bancos) | sim | sim |
+> > > | GILRAT | sim | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência (19/12 e 20/12): a base do GILRAT contaminou a do adicional.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Previdenciário.md:1838, 1842 e 1856-1860
+>
+> > [!question]- 22/12 15:41 · Direito Previdenciário · Treino de Contribuinte individual pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — empresário não recolhe necessariamente sobre o teto
+> > Humberto, empresário do setor educacional, exerce atividade remunerada e quer regularizar seus recolhimentos. Ele é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">contribuinte individual, com recolhimento necessariamente sobre o teto.</mark>
+> > (B) <mark style="background:#affad1">segurado obrigatório, e o recolhimento pode caber à fonte pagadora, conforme sua atuação.</mark>
+> > (C) segurado facultativo, por não ter vínculo de emprego.
+> > (D) trabalhador autônomo, com recolhimento opcional, salvo se for MEI.
+> > (E) trabalhador avulso, com recolhimento a seu próprio encargo.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Quem exerce atividade remunerada é ==segurado obrigatório==; o empresário entra como contribuinte individual. Conforme a forma de atuação, quem recolhe é a ==fonte pagadora==.
+> > > A marcada acerta a categoria e erra no recolhimento: o teto é limite da base, não valor obrigatório.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Metade certa: a categoria está correta, e o necessariamente derruba a alternativa. Mesma questão errada em 13/12.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Previdenciário.md:1274; FGV 2023 RFB (Específicos), Q17
+>
+> > [!question]- 22/12 15:41 · Direito Previdenciário · Treino de Competência legislativa pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — seguridade privativa, previdência concorrente
+> > Pela Constituição, legislar sobre seguridade social e sobre previdência social é competência, respectivamente,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">concorrente e privativa da União.</mark>
+> > (B) privativa da União em ambos os casos.
+> > (C) concorrente em ambos os casos.
+> > (D) <mark style="background:#affad1">privativa da União e concorrente.</mark>
+> > (E) exclusiva da União e comum.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O sistema inteiro, a ==seguridade social==, é <span class="g-comp">privativo da União</span> (lei complementar pode autorizar os Estados em questões específicas). A parte, ==previdência social==, é <span class="g-comp">concorrente</span>, porque Estados e DF também legislam sobre previdência.
+> > > A marcada inverteu os dois.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Matéria | Competência |
+> > > | --- | --- |
+> > > | Seguridade social | privativa da União |
+> > > | Previdência social | concorrente |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca inverte o todo e a parte.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#Legislação previdenciária: direito adquirido e mapa de cobrança (14 questões do PDF 2)]]
+> > > **Fonte:** MATERIAS/P2 - Direito Previdenciário.md:747 (CF, art. 22, XXIII, e art. 24, XII)
+
 ### 21/12
 
 > [!calendar]- 📅 21/12/2026 (1 dúvida · clique para expandir)

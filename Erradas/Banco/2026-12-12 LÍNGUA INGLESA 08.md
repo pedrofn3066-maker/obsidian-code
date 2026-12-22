@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "1"
 situacao: ainda errando
-volta_em: 2026-12-13
+volta_em: 2026-12-23
 erros_heading: 7
 ---
 # customs duties são impostos aduaneiros (levies), não dívidas (reincidente)

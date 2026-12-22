@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "iniciante"
 lote: "SM1"
 situacao: ainda errando
-volta_em: 2026-12-14
-erros_heading: 1
+volta_em: 2026-12-23
+erros_heading: 2
 ---
 # garner = celeiro, armazenar grãos
 

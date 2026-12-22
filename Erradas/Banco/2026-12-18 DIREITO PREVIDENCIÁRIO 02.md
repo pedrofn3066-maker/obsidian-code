@@ -18,9 +18,9 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-12-21
-erros_heading: 2
+situacao: dominado
+volta_em: 2026-12-29
+erros_heading: 3
 ---
 # direção é única em cada esfera, não no Ministério da Saúde
 

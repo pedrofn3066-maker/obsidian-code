@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "9"
 situacao: dominado
 volta_em: 2026-12-25
-erros_heading: 3
+erros_heading: 5
 ---
 # lança no Razão só o que o banco fez
 

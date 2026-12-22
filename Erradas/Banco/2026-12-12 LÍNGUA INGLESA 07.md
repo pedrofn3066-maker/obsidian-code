@@ -18,9 +18,9 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P5"
-situacao: acertou depois
-volta_em: 2026-12-16
-erros_heading: 2
+situacao: dominado
+volta_em: 2026-12-29
+erros_heading: 5
 ---
 # taxing é exaustivo, não rewarding nem tributar
 

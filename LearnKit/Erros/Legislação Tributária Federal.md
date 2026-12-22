@@ -70,16 +70,6 @@ O | (C) Sigma é considerada exportadora, desde que a exportação ocorra em at�
 O | (D) a data da exportação é a da contratação da trading. |
 I | Você marcou C; gabarito E. Causa: chute. Na exportação por conta e ordem, para efeitos fiscais o exportador é o produtor ou revendedor que contratou a trading, como se o produto saísse imune dele, desde que a exportação ocorra em 30 dias da contratação. A data da exportação é a da declaração de exportação. **(C)** troca o prazo. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:209` · RIPI, art. 19-A. [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
 
-^learnkit-499072610
-T | 07/12 23:00 · álcool é fato gerador na venda interna; exportação não incide |
-MCQ | A Usina Ômega vende álcool etílico combustível no mercado interno e também o exporta. Diante desse cenário, é **correto** afirmar que |
-A | (A) a venda interna do álcool é fato gerador da CIDE, mas a CIDE não incide sobre a receita de exportação. |
-O | (B) o álcool está fora do campo da CIDE, por não ser derivado de petróleo. |
-O | (C) a CIDE incide também sobre a receita de exportação do álcool. |
-O | (D) só a importação de álcool é fato gerador da CIDE. |
-O | (E) como a alíquota do álcool está zerada, não há fato gerador. |
-I | Você marcou D; gabarito A. Causa: chute. A CIDE-Combustíveis tem dois fatos geradores para cada produto da lista, inclusive o álcool etílico combustível: a importação e a comercialização no mercado interno. Sobre a receita de exportação ela não incide. **(D)** corta a venda interna, que também é fato gerador. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7120`, `:7122` e `:7124` · Lei 10.336/2001, art. 3º, caput e § 2º. [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)]] |
-
 ^learnkit-442177837
 T | 08/12 05:36 · alteração cadastral vai ao DIAC em 60 dias; multa de 1% ao mês, mínimo R$ 50 |
 MCQ | Joana é proprietária de um imóvel rural. Em março, ela desmembrou e vendeu parte da área. Sobre as obrigações acessórias do ITR (Lei 9.393/1996), assinale a afirmativa **correta**. |

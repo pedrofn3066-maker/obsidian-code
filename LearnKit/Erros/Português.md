@@ -22,16 +22,6 @@ O | (C) O **auditor** chegou cedo. O fiscal revisou os autos antes do almoço. |
 O | (D) O **auditor** chegou cedo e revisou os autos antes do almoço. |
 I | Você marcou C; gabarito E. Perífrase retoma o referente por uma expressão descritiva que o caracteriza ("o autor de *Dom Casmurro*" = Machado). **(C)** troca "auditor" por "fiscal": é retomada por sinônimo (coesão lexical por reiteração), uma palavra no lugar de outra, sem descrição. A = pronome; B = advérbio pronominal; D = elipse. Fonte: `MATERIAS/P1 - Língua Portuguesa.md:232-233` (bizu perífrase) · `:199` (coesão lexical por sinonímia). [[P1 - Língua Portuguesa#Coesão, coerência]] |
 
-^learnkit-309289848
-T | 08/12 18:06 · censo × senso é homófono (mesmo som); parônimo só se parece |
-MCQ | O par de palavras é de **parônimos** em: |
-A | (D) comprimento × cumprimento. |
-O | (A) censo × senso. |
-O | (B) cedo (verbo) × cedo (advérbio). |
-O | (C) gato × animal. |
-O | (E) vela (de barco) × vela (de parafina). |
-I | Você marcou A; gabarito D. Parônimos são palavras **parecidas**, na grafia e na pronúncia, mas diferentes (com**pri**mento × cum**pri**mento: o som muda). **(A)** censo × senso soam **iguais** e só mudam na grafia: são homônimos homófonos. B = homônimos perfeitos; C = hipônimo × hiperônimo; E = polissemia. Fonte: `MATERIAS/P1 - Língua Portuguesa.md:347-348` (bizu: homônimos e parônimos). [[P1 - Língua Portuguesa#Semântica; sentido próprio e figurado]] |
-
 ^learnkit-553514969
 T | 08/12 18:06 · o fato vem antes e a causa depois: consequência, não ampliação |
 MCQ | "O imposto de renda surgiu relativamente tarde na história dos povos. Instituir um imposto sobre a renda exige um modelo econômico que possa ser medido e fiscalizado." É **correto** afirmar que: |
@@ -91,3 +81,21 @@ O | (C) Uma norma não responde pelos servidores que a descumprem. |
 O | (D) O papel do auditor é zelar para que ele próprio não confunda prudência com omissão. |
 O | (E) A comissão analisou o recurso e o indeferiu por intempestivo. |
 I | Você marcou C; gabarito B. Causa: não sabia. Pronome pessoal precisa de um referente determinado. Para a FGV, ele/dele não pode retomar o indefinido alguém, que é vago: o certo seria "as razões dessa pessoa". Na (C), o pronome oblíquo *a* retoma "uma norma", referente claro, e o verbo descumprir pede objeto direto: emprego adequado. Fonte: MATERIAS/P1 - Língua Portuguesa.md:1646 (Pref. BH 2024, FGV, gab. D). [[P1 - Língua Portuguesa#Pronomes: classificação, emprego e armadilhas FGV]] |
+
+T | 22/12 15:41 · cada um leva o verbo ao singular |
+MCQ | A frase escrita de acordo com a norma-padrão é: |
+A | (E) Cada um desses modelos estará mostrando, na prática, suas qualidades. |
+O | (A) Cada um desses modelos mostrarão, em dois anos, seus defeitos. |
+O | (B) Surgiu, no fim da reunião, várias dúvidas sobre os modelos. |
+O | (C) Devem haver outros modelos com as mesmas qualidades. |
+O | (D) Falta ainda dois anos para a avaliação dos modelos. |
+I | Você marcou A; gabarito E. Causa: não sabia. O núcleo do sujeito é cada um, singular; desses modelos só o acompanha. Logo, cada um estará mostrando. A marcada concorda com modelos, a palavra mais próxima. As demais também falham: surgiram várias dúvidas, deve haver outros modelos, faltam dois anos. Fonte: MATERIAS/P1 - Língua Portuguesa.md:2007-2008. [[P1 - Língua Portuguesa#Concordância nominal e verbal]] |
+
+T | 22/12 15:41 · tempo impessoal × sujeito posposto |
+MCQ | A frase em que a concordância verbal está inadequada é: |
+A | (B) Deve estar passando cinco minutos das seis horas. |
+O | (A) Quantos meses haverá que eles se mudaram? |
+O | (C) Vai fazer dez anos que moro nesta rua. |
+O | (D) Deve haver dois anos que não a vejo. |
+O | (E) Há de fazer três semanas que vendi o carro. |
+I | Você marcou A; gabarito B. Causa: não sabia. Haver e fazer indicando tempo decorrido são impessoais: ficam no singular, e o auxiliar também. Por isso A, C, D e E estão corretas. Em B, o verbo é passar, que tem sujeito: cinco minutos passam. O certo é devem estar passando cinco minutos. A marcada está correta: quantos meses não é sujeito de haverá. Fonte: MATERIAS/P1 - Língua Portuguesa.md:2080. [[P1 - Língua Portuguesa#Concordância verbal com sujeito simples: partitivos, porcentagens, relativo e infinitivo]] |

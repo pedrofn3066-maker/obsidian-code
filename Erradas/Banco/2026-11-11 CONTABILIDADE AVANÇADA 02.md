@@ -19,7 +19,7 @@ causa: ""
 nivel: "intermediário"
 lote: "3"
 situacao: dominado
-volta_em: 2026-12-01
+volta_em: 2027-01-06
 erros_heading: 1
 ---
 # ajuste de exercícios anteriores vai no saldo de abertura do PL, não pelo resultado

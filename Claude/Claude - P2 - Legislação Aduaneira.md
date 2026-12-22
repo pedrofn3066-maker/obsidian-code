@@ -8,6 +8,55 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/12
+
+> [!question]- 22/12/2026 · P2 - Legislação Aduaneira · CAMEX formula a política; câmbio é do BACEN (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> A CAMEX não licencia, não despacha e não regula câmbio: ela ==formula e coordena a política==.
+> Mercado de câmbio é sempre BACEN.
+> Na prova, separe primeiro o que é política do que é controle; só depois procure o órgão.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Demanda | Controle | Órgão |
+> > | --- | --- | --- |
+> > | licença | administrativo | SECEX e anuentes |
+> > | despacho | aduaneiro | RFB |
+> > | câmbio | cambial | BACEN |
+> > | diretriz | nenhum (política) | CAMEX |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Comércio exterior e os três controles: administrativo, aduaneiro e cambial]] — `MATERIAS/P2 - Legislação Aduaneira.md:124` e `:126` · PDF, p. 4–9
+
+> [!question]- 22/12/2026 · P2 - Legislação Aduaneira · 3% é pelo porte, com ou sem Simples (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> No Reintegra, olhe o ==porte==, não o regime de tributação.
+> EPP fora do Simples continua com 3%; empresa em geral, 0,1%.
+> O crédito serve para compensar ou para receber em dinheiro, e é de quem produz, não da trading.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Empresa | Percentual |
+> > | --- | --- |
+> > | MEI, ME e EPP | 3% |
+> > | demais | 0,1% |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]] — `MATERIAS/P2 - Legislação Aduaneira.md:3284` e `:3330` · PDF, p. 209–211
+
+> [!question]- 22/12/2026 · P2 - Legislação Aduaneira · prazo conta do desembaraço de admissão, não do registro (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> O REPEX usa duas datas.
+> O ==prazo de 90 dias começa no desembaraço de admissão==.
+> O registro da declaração só aparece quando o prazo é descumprido, para exigir os tributos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Data | Para que serve |
+> > | --- | --- |
+> > | desembaraço de admissão | início dos 90 dias |
+> > | registro da declaração de admissão | exigência dos tributos se o prazo for descumprido |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] — `MATERIAS/P2 - Legislação Aduaneira.md:4915`, `:4916` e `:4925` · PDF, p. 15
+
 ### 21/12
 
 > [!question]- 21/12/2026 · P2 - Legislação Aduaneira · limite da Limitada é só de importação; autarquia dispensada (análise enxuta do lote R1 da /revisao S1)

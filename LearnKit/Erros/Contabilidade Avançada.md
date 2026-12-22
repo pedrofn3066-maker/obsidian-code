@@ -269,6 +269,15 @@ O | (C) A fórmula geral do CMV no inventário periódico corresponde ao Estoque
 O | (E) O Resultado com Mercadorias (Lucro Bruto) é apurado pela diferença entre as Vendas Líquidas e o Custo das Mercadorias Vendidas (CMV). |
 I | Você marcou C; gabarito D. Causa: chute. No inventário periódico, a Conta Mista de Mercadorias recebe Estoque Inicial e Compras a débito e Vendas a crédito — exatamente o oposto do que diz a letra D (por isso D é a incorreta). A letra C está correta: CMV = EI + Compras Líquidas − EF. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:7703-7705. [[P2 - Contabilidade Avançada e de Custos#Dinâmica Contábil: Inventário Permanente × Periódico]] |
 
+T | 08/12 16:59 · extrato recebe o que só a empresa lançou |
+MCQ | Na conciliação bancária da Cia. Pi, as pendências que ajustam o saldo do **extrato** (e não o do Razão) são: |
+A | (E) os cheques emitidos e não sacados e os depósitos ainda não creditados pelo banco. |
+O | (A) as tarifas debitadas e as cobranças creditadas pelo banco. |
+O | (B) os cheques em trânsito e as tarifas debitadas pelo banco. |
+O | (C) os depósitos ainda não creditados e as cobranças creditadas pelo banco. |
+O | (D) as cobranças creditadas pelo banco e os cheques em trânsito. |
+I | Você marcou A; gabarito E. Causa: não sabia. Ajusta-se o lado que ainda não sabe. Cheque emitido e depósito feito já estão no **Razão** (a empresa lançou) e faltam no **extrato**: corrigem o extrato (cheque −, depósito +). Tarifa e cobrança já estão no **extrato** (o banco fez) e faltam no Razão: corrigem o **Razão**, com lançamento contábil. **(A)** trocou os lados: tarifas e cobranças são do Razão. Fonte: `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:6504` a 6507. [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]] |
+
 ^learnkit-918328053
 T | 08/12 17:31 · depósito em banco em liquidação vai para o ARLP |
 MCQ | A Cia. Sigma tem R$ 80 mil depositados à vista no Banco Theta, que entrou em liquidação extrajudicial em novembro. A liberação do saldo está prevista para depois do fim do exercício seguinte. No balanço de 31/12, esse valor deve |
@@ -408,3 +417,39 @@ O | (B) R$ 7.500. |
 O | (D) R$ 27.000. |
 O | (E) R$ 29.500. |
 I | Você marcou B; gabarito C. Causa: desatenção. A receita entra pela taxa à vista da data da transação (CPC 02, item 21): 5.000 × 5,40 = 27.000; CMV = 20.000; resultado bruto = 7.000. A taxa projetada (5,50, que você usou) não vale nada contabilmente. A diferença até 5,90 é variação cambial do recebível, resultado financeiro, fora do resultado bruto. Fonte: P2 - Contabilidade Avançada e de Custos.md:6136 e 6158 (CPC 02, itens 21 e 23). [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]] |
+
+T | 22/12 15:09 · voltar ao Razão mexe só em cobrança e tarifa |
+MCQ | Conhecido o saldo ajustado de Bancos, obtém-se o saldo que o Razão apresentava antes da conciliação |
+A | (A) subtraindo as cobranças e somando as tarifas não lançadas pela empresa. |
+O | (B) somando as cobranças e subtraindo as tarifas não lançadas pela empresa. |
+O | (C) somando os cheques em trânsito e subtraindo os depósitos pendentes. |
+O | (D) subtraindo os cheques em trânsito e somando os depósitos pendentes. |
+O | (E) subtraindo tanto as cobranças quanto as tarifas não lançadas pela empresa. |
+I | Você marcou C; gabarito A. Causa: não sabia. Na ida, o Razão soma a cobrança e tira a tarifa para chegar ao saldo ajustado. Na volta, os sinais se invertem: tira a cobrança e soma a tarifa. A marcada faz a volta certa, mas do extrato: cheque em trânsito e depósito pendente já estavam no Razão e só ajustam o extrato. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8546-8553. [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]] |
+
+T | 22/12 15:09 · levantamento previsto em até 12 meses vai ao circulante |
+MCQ | Uma empresa mantém provisão de R$ 300.000 para um litígio e depósito judicial de R$ 300.000 em garantia dele. Há previsão fundamentada de levantamento do depósito em 8 meses. No balanço, o depósito deve figurar |
+A | (E) no ativo circulante, sem compensação com a provisão. |
+O | (A) no realizável a longo prazo, sem compensação com a provisão. |
+O | (B) como redutor da provisão, no passivo circulante. |
+O | (C) no realizável a longo prazo, pelo valor líquido da provisão. |
+O | (D) apenas em nota explicativa, por ser recurso bloqueado. |
+I | Você marcou A; gabarito E. Causa: não sabia. O depósito judicial segue o prazo em que o dinheiro volta, como outro direito qualquer. Com previsão fundamentada de levantamento em até 12 meses, é ativo circulante. O realizável a longo prazo é a regra geral porque a maioria das ações não tem prazo; aqui o enunciado deu 8 meses. A parte da não compensação com a provisão estava certa. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8558-8560. [[P2 - Contabilidade Avançada e de Custos#Depósitos Judiciais e Bloqueios Judiciais (BACENJUD)]] |
+
+T | 22/12 15:09 · custo de transação já está dentro da taxa efetiva |
+MCQ | Em 31/12/2024, uma empresa emitiu dívida de R$ 10.000.000 a juros de 9% a.a. e recebeu R$ 11.000.000 pelos títulos. Os custos de transação foram de R$ 300.000, e a taxa efetiva, de 7,5% a.a. Os encargos no resultado de 2025 foram de |
+A | (A) R$ 802.500. |
+O | (B) R$ 825.000. |
+O | (C) R$ 900.000. |
+O | (D) R$ 963.000. |
+O | (E) R$ 1.102.500. |
+I | Você marcou E; gabarito A. Causa: não sabia. O custo de transação não vira despesa à parte: ele diminui o passivo inicial e chega ao resultado dentro da taxa efetiva. Líquido captado: 11.000.000 − 300.000 = 10.700.000. Encargos de 2025: 10.700.000 × 7,5% = 802.500. A marcada (1.102.500) é 802.500 + 300.000: conta o custo duas vezes, uma na taxa efetiva e outra como despesa do ano. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4133-4137 e 4232 (erro clássico). [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] |
+
+T | 22/12 15:55 · na volta ao Razão os sinais se invertem |
+MCQ | Feita a conciliação, o saldo ajustado de Bancos é R$ 64.000. As pendências eram: cobrança creditada pelo banco e não lançada pela empresa, R$ 8.000; tarifas não lançadas pela empresa, R$ 500; cheques em trânsito, R$ 5.000; depósitos pendentes, R$ 3.000. O saldo do Razão antes da conciliação era |
+A | (D) R$ 56.500. |
+O | (A) R$ 71.500. |
+O | (B) R$ 66.000. |
+O | (C) R$ 58.500. |
+O | (E) R$ 55.500. |
+I | Você marcou A; gabarito D. Causa: não sabia. Os R$ 64.000 já incluem a cobrança e já descontaram a tarifa. Para saber como o Razão estava antes, desfaça: 64.000 − 8.000 + 500 = 56.500. A marcada (71.500) somou a cobrança e tirou a tarifa de novo: é o caminho de ida, aplicado a um saldo que já tinha ido. O lado escolhido, porém, estava certo: cheques e depósitos não entram. Fonte: MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8546-8553. [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]] |

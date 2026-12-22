@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P4"
 situacao: dominado
 volta_em: 2026-11-18
-erros_heading: 4
+erros_heading: 5
 ---
 # contratado e não liberado não é passivo, mas pode ter controle contábil e nota explicativa
 

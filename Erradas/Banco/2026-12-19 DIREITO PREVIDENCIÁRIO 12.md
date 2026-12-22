@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "iniciante"
 lote: "4"
 situacao: ainda errando
-volta_em: 2026-12-20
-erros_heading: 10
+volta_em: 2026-12-23
+erros_heading: 11
 ---
 # pôs o contribuinte individual na base do GILRAT
 

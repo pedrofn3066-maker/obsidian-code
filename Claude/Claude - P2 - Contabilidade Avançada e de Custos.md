@@ -8,6 +8,49 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/12
+
+> [!question]- 22/12/2026 · P2 - Contabilidade Avançada e de Custos · custo de transação já está dentro da taxa efetiva (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Encargos do ano = ==valor líquido captado × taxa efetiva==. O líquido é o que entrou menos os custos de transação. A taxa efetiva já embute esses custos: somá-los de novo é contar duas vezes.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4133-4137 e 4232 (erro clássico)
+
+> [!question]- 22/12/2026 · P2 - Contabilidade Avançada e de Custos · levantamento previsto em até 12 meses vai ao circulante (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Procure o prazo no enunciado antes de lembrar da regra geral. ==Até 12 meses, circulante==; sem prazo ou acima, longo prazo. Nunca compensa com a provisão.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Levantamento | Onde fica |
+> > | --- | --- |
+> > | previsto em até 12 meses | Ativo circulante |
+> > | indeterminado ou acima de 12 meses | Realizável a longo prazo |
+> > | qualquer prazo | nunca compensa com a provisão |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Depósitos Judiciais e Bloqueios Judiciais (BACENJUD)]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8558-8560
+
+> [!question]- 22/12/2026 · P2 - Contabilidade Avançada e de Custos · voltar ao Razão mexe só em cobrança e tarifa (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Lado primeiro, sinal depois. Razão só mexe com o que o banco fez sozinho (cobrança e tarifa); extrato, com cheque e depósito. ==Na volta, inverte o sinal==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Partindo do saldo ajustado | O que faz |
+> > | --- | --- |
+> > | até o Razão | − cobrança, + tarifa |
+> > | até o extrato | + cheque em trânsito, − depósito pendente |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8546-8553
+
+> [!question]- 22/12/2026 · P2 - Contabilidade Avançada e de Custos · na volta ao Razão os sinais se invertem (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Saldo ajustado é o ponto de chegada. Pediu o Razão antes? ==Desfaça: tira a cobrança, devolve a tarifa==. Confira refazendo a ida.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]] — MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8546-8553
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P2 - Contabilidade Avançada e de Custos · receita pela taxa da data da venda (análise enxuta do lote P2 da /slot S4)

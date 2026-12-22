@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: ""
 lote: "R5"
-situacao: acertou depois
-volta_em: 2026-12-20
+situacao: dominado
+volta_em: 2027-01-20
 erros_heading: 5
 ---
 # política nova para transação inédita não é mudança de política

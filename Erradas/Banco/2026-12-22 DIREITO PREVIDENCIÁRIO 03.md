@@ -1,0 +1,33 @@
+---
+tipo: erro-banco
+data: 2026-12-22
+hora: "15:41"
+materia: "DIREITO PREVIDENCIÁRIO"
+caderno: "[[ERRO DIREITO PREVIDENCIÁRIO]]"
+origem: slot
+banca: ""
+id_tec: ""
+tema: "empresário não recolhe necessariamente sobre o teto"
+marquei: "A"
+gab: "B"
+heading: "[[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]]"
+nota: "P2 - Direito Previdenciário"
+secao: "MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)"
+conceito: "empresário é segurado obrigatório (CI); empresa contratante pode reter e recolher"
+conf: "?"
+causa: "não sabia"
+nivel: "intermediário"
+lote: "P4"
+situacao: ainda errando
+volta_em: 2026-12-23
+erros_heading: 2
+---
+# empresário não recolhe necessariamente sobre o teto
+
+Errei em 22/12/2026 às 15:41 · marquei A, gabarito B.
+
+Fonte: Treino de Contribuinte individual pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova)
+
+Na matéria: [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]]
+
+Entrada completa (enunciado e explicação): [[ERRO DIREITO PREVIDENCIÁRIO]], bloco de 22/12/2026.

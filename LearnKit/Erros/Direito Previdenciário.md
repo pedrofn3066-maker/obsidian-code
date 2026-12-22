@@ -36,6 +36,15 @@ O | (D) o benefício tem reajuste automático pela inflação, sem necessidade d
 O | (E) o benefício tem irredutibilidade apenas do valor real, e não do nominal. |
 I | Você marcou E; gabarito B. Causa: não sabia. A seguridade social garante a irredutibilidade do valor nominal dos benefícios, e a assistência e a saúde só têm isso. O valor real (poder de compra) é garantia da previdência, e mesmo ali conforme critérios definidos em lei. Na E você inverteu: o piso é o nominal, o real é extra e só previdenciário. Fonte: MATERIAS/P2 - Direito Previdenciário.md:202-203, 208-212. [[P2 - Direito Previdenciário#Irredutibilidade do valor dos benefícios × preservação do valor real e deflação (CF, arts. 194, parágrafo único, IV, e 201, § 4º)]] |
 
+T | 13/12 18:02 · segurado obrigatório; recolhimento pode ser da fonte pagadora, sem teto obrigatório |
+MCQ | Larissa é empresária, titular de uma rede de escolas de idiomas, e às vezes presta consultoria pedagógica a outras empresas. Ela procura orientação para regularizar seus recolhimentos previdenciários. Diante dessa situação hipotética, assinale a afirmativa **correta**. |
+A | (B) Como exerce atividade remunerada, Larissa é segurada obrigatória do RGPS e, conforme a forma de atuação, o recolhimento das suas contribuições pode caber à fonte pagadora. |
+O | (A) Por ser empresária, Larissa é contribuinte individual e deve recolher todo mês, necessariamente, sobre o limite máximo do salário de contribuição. |
+O | (C) Sem vínculo empregatício, Larissa é segurada facultativa e pode recolher sobre qualquer valor entre os limites mínimo e máximo do salário de contribuição. |
+O | (D) Larissa é trabalhadora autônoma na modalidade empresária, e sua contribuição é opcional, salvo se ela se formalizar como microempreendedora individual. |
+O | (E) Larissa é trabalhadora avulsa, e o recolhimento mensal cabe a ela própria, variando conforme a remuneração obtida no mês. |
+I | Você marcou A; gabarito B. Causa: chute. Quem exerce atividade remunerada é segurado obrigatório; o empresário é contribuinte individual. Quando presta serviço a empresa, a empresa contratante desconta e recolhe a contribuição dele (Lei 10.666, art. 4º). **(A)** acerta a classificação, mas inventa a base: o CI contribui sobre a remuneração auferida, até o teto, e não necessariamente sobre o teto. Fonte: `MATERIAS/P2 - Direito Previdenciário.md:1215-1216` · Lei 8.212/91, art. 12, V, "f"; Lei 10.666/03, art. 4º. [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] |
+
 ^learnkit-526504755
 T | 19/12 21:09 · facultativo não sumiu com a CF/88; segurado especial não é todo rural |
 MCQ | Sobre os segurados obrigatórios do RGPS, assinale a afirmativa correta. |
@@ -106,16 +115,6 @@ O | (D) R$ 26.950. |
 O | (E) R$ 2.000. |
 I | Você marcou C; gabarito A. Causa: chute. Cota patronal: 20% × (100.000 + 10.000) = R$ 22.000, sobre empregados e contribuintes individuais. GILRAT: 2% × 1,0 × 100.000 = R$ 2.000, só sobre empregados e avulsos. Total R$ 24.000. R$ 24.200 é o erro de pôr os R$ 10.000 do CI também na base do GILRAT. Fonte: P2 - Direito Previdenciário.md:1834-1842 (Lei 8.212, art. 22, I, II e III). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
 
-^learnkit-964670135
-T | 20/12 12:37 · empregador informa vínculo e remunerações |
-MCQ | Renata é professora empregada de uma faculdade particular e quer pedir aposentadoria ao INSS. Ao reunir os documentos, descobriu falhas no recolhimento das contribuições desse vínculo. Nesse contexto hipotético, é correto afirmar que: |
-A | (D) o empregador deve informar à Previdência Social o vínculo de Renata e as remunerações dela, na forma da legislação. |
-O | (A) como professora empregada, Renata é a responsável pelos próprios recolhimentos, e o empregador só a auxilia. |
-O | (B) a Receita Federal não tem a atribuição de identificar falta de recolhimento previdenciário de segurados empregados. |
-O | (C) Renata precisa entrar com ação judicial contra o empregador para obrigá-lo a recolher as contribuições devidas. |
-O | (E) se o empregador não recolher a cota patronal, Renata pode perder o direito à aposentadoria. |
-I | Você marcou C; gabarito D. Causa: não sabia. Do segurado empregado, quem desconta, recolhe e informa é o empregador: ele declara à Previdência o vínculo e as remunerações. A cobrança do que faltou é da Receita Federal, por fiscalização e lançamento, não da empregada por ação judicial (C). A falha do empregador também não tira o direito de Renata ao benefício (E errada). Fonte: MATERIAS/P2 - Direito Previdenciário.md:2655 (Lei 8.212/1991, art. 32, III e IV). [[P2 - Direito Previdenciário#Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)]] |
-
 ^learnkit-153869040
 T | 20/12 16:38 · 22,5% também sobre o contribuinte individual |
 MCQ | No mês, o Banco Kappa pagou R$ 200.000 a empregados e R$ 40.000 a contribuintes individuais. Desconsiderados o GILRAT e as contribuições de terceiros, a contribuição patronal básica, já com o adicional das instituições financeiras, é de |
@@ -155,3 +154,39 @@ O | (B) a direção do SUS é nacional e única para todas as esferas de governo
 O | (C) os agentes comunitários de saúde são admitidos pela União por concurso público nacional. |
 O | (D) os percentuais mínimos dos Estados e Municípios são fixados por lei ordinária anual. |
 I | Você marcou C; gabarito E. Causa: não sabia. A União aplica no mínimo 15% da receita corrente líquida (CF, art. 198, § 2º, I). Os agentes comunitários são admitidos pelos gestores locais do SUS por processo seletivo público (§ 4º), não pela União nem por concurso nacional. A direção é única em cada esfera, não nacional para todas; os mínimos de Estados e Municípios vêm de lei complementar. Fonte: P2 - Direito Previdenciário.md:200–205 (CF, art. 198, §§ 2º a 4º). [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] |
+
+T | 22/12 15:41 · quem admite o agente comunitário é o gestor local |
+MCQ | Em certo exercício, a receita corrente líquida da União foi de R$ 1 trilhão, e a arrecadação de impostos, de R$ 600 bilhões. A aplicação mínima da União em saúde e o responsável por admitir os agentes comunitários são, respectivamente, |
+A | (C) R$ 150 bilhões e o gestor local do SUS. |
+O | (A) R$ 90 bilhões e o gestor local do SUS. |
+O | (B) R$ 150 bilhões e o Ministério da Saúde. |
+O | (D) R$ 120 bilhões e o gestor local do SUS. |
+O | (E) R$ 150 bilhões e o governo do Estado. |
+I | Você marcou B; gabarito C. Causa: não sabia. O valor estava certo: 15% da receita corrente líquida = R$ 150 bilhões. O erro foi em quem admite: é o gestor local do SUS, por processo seletivo público. A União aparece em outro ponto: ela paga o vencimento dos agentes. O Ministério da Saúde não os admite. Fonte: MATERIAS/P2 - Direito Previdenciário.md:222, 225 e 228. [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] |
+
+T | 22/12 15:41 · seguridade privativa, previdência concorrente |
+MCQ | Pela Constituição, legislar sobre seguridade social e sobre previdência social é competência, respectivamente, |
+A | (D) privativa da União e concorrente. |
+O | (A) concorrente e privativa da União. |
+O | (B) privativa da União em ambos os casos. |
+O | (C) concorrente em ambos os casos. |
+O | (E) exclusiva da União e comum. |
+I | Você marcou A; gabarito D. Causa: não sabia. O sistema inteiro, a seguridade social, é privativo da União (lei complementar pode autorizar os Estados em questões específicas). A parte, previdência social, é concorrente, porque Estados e DF também legislam sobre previdência. A marcada inverteu os dois. Fonte: MATERIAS/P2 - Direito Previdenciário.md:747 (CF, art. 22, XXIII, e art. 24, XII). [[P2 - Direito Previdenciário#Legislação previdenciária: direito adquirido e mapa de cobrança (14 questões do PDF 2)]] |
+
+T | 22/12 15:41 · empresário não recolhe necessariamente sobre o teto |
+MCQ | Humberto, empresário do setor educacional, exerce atividade remunerada e quer regularizar seus recolhimentos. Ele é |
+A | (B) segurado obrigatório, e o recolhimento pode caber à fonte pagadora, conforme sua atuação. |
+O | (A) contribuinte individual, com recolhimento necessariamente sobre o teto. |
+O | (C) segurado facultativo, por não ter vínculo de emprego. |
+O | (D) trabalhador autônomo, com recolhimento opcional, salvo se for MEI. |
+O | (E) trabalhador avulso, com recolhimento a seu próprio encargo. |
+I | Você marcou A; gabarito B. Causa: não sabia. Quem exerce atividade remunerada é segurado obrigatório; o empresário entra como contribuinte individual. Conforme a forma de atuação, quem recolhe é a fonte pagadora. A marcada acerta a categoria e erra no recolhimento: o teto é limite da base, não valor obrigatório. Fonte: MATERIAS/P2 - Direito Previdenciário.md:1274; FGV 2023 RFB (Específicos), Q17. [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] |
+
+T | 22/12 15:41 · adicional dos bancos alcança contribuintes individuais |
+MCQ | O adicional de 2,5% devido pelas instituições financeiras incide sobre a remuneração de |
+A | (D) empregados, avulsos e contribuintes individuais. |
+O | (A) empregados, apenas. |
+O | (B) empregados e avulsos, excluídos os contribuintes individuais. |
+O | (C) contribuintes individuais, apenas. |
+O | (E) empregados e avulsos, até o teto do salário de contribuição. |
+I | Você marcou B; gabarito D. Causa: não sabia. O adicional dos bancos acompanha a cota patronal básica: onde incidem os 20%, somam-se os 2,5%. Como os 20% alcançam empregados, avulsos e contribuintes individuais, o adicional também alcança. A marcada traz a base do GILRAT, que é a contribuição que deixa de fora os contribuintes individuais. Fonte: MATERIAS/P2 - Direito Previdenciário.md:1838, 1842 e 1856-1860. [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |

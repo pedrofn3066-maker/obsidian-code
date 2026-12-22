@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-20
-erros_heading: 1
+situacao: acertou depois
+volta_em: 2026-12-24
+erros_heading: 2
 ---
 # tributos normais; isenção só de AFRMM e CIDE
 

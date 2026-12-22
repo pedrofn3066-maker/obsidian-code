@@ -19,8 +19,8 @@ causa: "exceção"
 nivel: "intermediário"
 lote: "11"
 situacao: ainda errando
-volta_em: 2026-12-09
-erros_heading: 1
+volta_em: 2026-12-23
+erros_heading: 2
 ---
 # levantamento em até 12 meses é circulante
 

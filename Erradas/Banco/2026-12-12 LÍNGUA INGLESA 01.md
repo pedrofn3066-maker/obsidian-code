@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P4"
 situacao: ainda errando
-volta_em: 2026-12-13
+volta_em: 2026-12-23
 erros_heading: 7
 ---
 # duty é imposto aduaneiro, não dívida; fine é multa

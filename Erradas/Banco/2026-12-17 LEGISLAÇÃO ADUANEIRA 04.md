@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "avançado"
 lote: "P2"
-situacao: ainda errando
-volta_em: 2026-12-19
+situacao: acertou depois
+volta_em: 2026-12-26
 erros_heading: 6
 ---
 # IPI só sobre o que exceder 1%; II sobre todo o extravio

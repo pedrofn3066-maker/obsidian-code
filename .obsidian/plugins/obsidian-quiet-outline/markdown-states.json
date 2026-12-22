@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0,
+    "scroll": 7.278855032317637,
     "cursor": {
       "from": {
         "line": 6,
@@ -20,7 +20,7 @@
       "item-1-0",
       "item-2-5"
     ],
-    "scroll": 19.293762575452718
+    "scroll": 34.29299363057325
   },
   "MATERIAS/P1 - Direito Administrativo.md": {
     "expandedKeys": [
@@ -164,7 +164,17 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 66.43041386164671
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 6,
+        "ch": 0
+      },
+      "to": {
+        "line": 6,
+        "ch": 0
+      }
+    }
   },
   "Erradas/ERRO DIREITO ADMINISTRATIVO.md": {
     "expandedKeys": [
@@ -320,7 +330,7 @@
       "item-1-0",
       "item-2-3"
     ],
-    "scroll": 11.207142857142857,
+    "scroll": 0.919732441471572,
     "cursor": {
       "from": {
         "line": 5,
@@ -340,7 +350,7 @@
       "item-1-0",
       "item-2-1"
     ],
-    "scroll": 10.215284440900897
+    "scroll": 5.820224719101123
   },
   "MATERIAS/P2 - CASP.md": {
     "expandedKeys": [
@@ -481,7 +491,7 @@
       "item-1-81",
       "item-2-82"
     ],
-    "scroll": 6754.781818181818
+    "scroll": 6365.171497584541
   },
   "MATERIAS/P2 - Reforma Tributária.md": {
     "scroll": 2159.0417820411394,
@@ -803,7 +813,7 @@
       "item-2-2",
       "item-3-51"
     ],
-    "scroll": 1439.5345779833838
+    "scroll": 1445.2558139534883
   },
   "Detalhes/Painel/S1 - Revisão de ontem.md": {
     "expandedKeys": [
@@ -1176,19 +1186,29 @@
     "scroll": 0
   },
   "RFB/RFB.md": {
-    "scroll": 64.17727534883203,
+    "scroll": 82.53625269203158,
     "expandedKeys": [
       "item-2-2",
       "item-1-0"
     ]
   },
   "MATERIAS/P2 - Legislação Aduaneira.md": {
-    "scroll": 2567.002949617347,
+    "scroll": 3036.3496932515336,
     "expandedKeys": [
       "item-1-0",
       "item-2-2",
       "item-2-17"
-    ]
+    ],
+    "cursor": {
+      "from": {
+        "line": 2849,
+        "ch": 0
+      },
+      "to": {
+        "line": 2849,
+        "ch": 0
+      }
+    }
   },
   "Questoes/Provas/FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos).md": {
     "expandedKeys": []
@@ -1331,7 +1351,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 109.35886761032472
   },
   "RFB/Registro de Decisões.md": {
     "expandedKeys": [
@@ -1501,10 +1521,10 @@
         "ch": 0
       }
     },
-    "scroll": 0
+    "scroll": 517.7384987893463
   },
   "RFB/Edital 2026 - Conteúdo programático.md": {
-    "scroll": 34.834140353732636
+    "scroll": 0
   },
   "Claude/Claude - P1 - Administração Geral.md": {
     "scroll": 28.553602621588908
@@ -1523,7 +1543,7 @@
     }
   },
   "Painel/Dia/Leitura 2026-12-22.md": {
-    "scroll": 0
+    "scroll": 61.788079470198674
   },
   "Painel/Dia/Destravar 2026-12-22.md": {
     "cursor": {
@@ -1536,9 +1556,12 @@
         "ch": 0
       }
     },
-    "scroll": 116.13953488372093
+    "scroll": 0
   },
   "Painel/Dia/Destravar 2026-12-21.md": {
     "scroll": 10.06960745418773
+  },
+  "RFB/Edital - domínio manual.md": {
+    "scroll": 23.34181425126798
   }
 }

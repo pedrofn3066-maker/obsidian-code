@@ -18,6 +18,108 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/12
+
+> [!calendar]- 📅 22/12/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 22/12 12:24 · Legislação Aduaneira · Treino de controles do comércio exterior pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — CAMEX formula a política; câmbio é do BACEN
+> > Uma importadora tem quatro demandas: (1) licença para um produto sujeito a anuência; (2) despacho da carga; (3) dúvida sobre a regulação do mercado de câmbio; (4) proposta de mudança em diretriz da política de comércio exterior. **Cabe à CAMEX** tratar
+> >
+> > (A) da demanda 1, apenas.
+> > (B) <mark style="background:#affad1">da demanda 4, apenas.</mark>
+> > (C) das demandas 1 e 4, apenas.
+> > (D) das demandas 2 e 4, apenas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">das demandas 3 e 4, apenas.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A CAMEX é o órgão de cúpula: ==formula e coordena a política== de comércio exterior e <span class="g-cond">não exerce nenhum dos três controles</span>. Só a demanda 4 é dela.
+> > > **(E)** acrescenta a demanda 3, mas a regulação do mercado de câmbio é <span class="g-comp">controle cambial, do BACEN</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Demanda | Controle | Órgão |
+> > > | --- | --- | --- |
+> > > | licença | administrativo | SECEX e anuentes |
+> > > | despacho | aduaneiro | RFB |
+> > > | câmbio | cambial | BACEN |
+> > > | diretriz | nenhum (política) | CAMEX |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: a CAMEX já tinha sido confundida com órgão de controle.
+> >
+> > > [!tip] 💡 Macete
+> > > CAMEX pensa a política; SECEX autoriza, RFB fiscaliza, BACEN cuida do câmbio.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Comércio exterior e os três controles: administrativo, aduaneiro e cambial]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:124` e `:126` · PDF, p. 4–9
+>
+> > [!question]- 22/12 12:24 · Legislação Aduaneira · Treino de Reintegra pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — 3% é pelo porte, com ou sem Simples
+> > Uma indústria enquadrada como EPP, não optante pelo Simples Nacional, exporta manufaturado de fabricação própria e cumpre os requisitos do Reintegra. Pelas regras hoje em vigor, **é correto afirmar que** ela apura crédito de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">0,1%, pois o percentual de 3% exige a opção pelo Simples Nacional.</mark>
+> > (B) <mark style="background:#affad1">3%, com uso por compensação ou por ressarcimento em espécie.</mark>
+> > (C) 3%, com uso exclusivamente por compensação.
+> > (D) 0,1%, com uso exclusivamente por ressarcimento em espécie.
+> > (E) 3%, desde que exporte por comercial exportadora, que será a titular do crédito.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O percentual do Reintegra depende do ==porte==: MEI, ME e EPP têm <span class="g-num">3%</span>, <span class="g-cond">optantes ou não do Simples</span>. O uso é por compensação ou ressarcimento em espécie.
+> > > **(A)** cria uma condição que não existe: a opção pelo Simples.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Empresa | Percentual |
+> > > | --- | --- |
+> > > | MEI, ME e EPP | 3% |
+> > > | demais | 0,1% |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar o critério do porte pela opção pelo Simples.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:3284` e `:3330` · PDF, p. 209–211
+>
+> > [!question]- 22/12 12:24 · Legislação Aduaneira · Treino de REPEX pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — prazo conta do desembaraço de admissão, não do registro
+> > Sobre o REPEX, julgue as afirmativas como verdadeiras (V) ou falsas (F).
+> > ( ) O prazo de vigência é de noventa dias, prorrogável uma única vez por igual período.
+> > ( ) O prazo de vigência começa na data do registro da declaração de admissão.
+> > ( ) O fornecimento de combustível a navio estrangeiro serve para comprovar a exportação exigida.
+> > As afirmativas são, **respectivamente**,
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">V, V e F.</mark>
+> > (B) F, V e V.
+> > (C) V, F e V.
+> > (D) <mark style="background:#affad1">V, F e F.</mark>
+> > (E) F, F e V.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O prazo do REPEX começa no ==desembaraço de admissão==. **(A)** acerta a primeira e a terceira, mas aceita o <span class="g-prazo">registro da declaração</span> como início do prazo.
+> > > O registro tem outra função: é a data considerada para exigir os tributos suspensos quando o prazo é descumprido.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Data | Para que serve |
+> > > | --- | --- |
+> > > | desembaraço de admissão | início dos 90 dias |
+> > > | registro da declaração de admissão | exigência dos tributos se o prazo for descumprido |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: as duas datas estão no regime, cada uma com a sua função.
+> >
+> > > [!tip] 💡 Macete
+> > > Prazo corre com a carga liberada; dívida volta ao registro.
+> >
+> > > [!quote]- 📜 Texto literal — art. 466, RA
+> > > O prazo de vigência do regime será de noventa dias, prorrogável uma única vez, por igual período, tendo como termo inicial a data do desembaraço aduaneiro de admissão das mercadorias.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:4915`, `:4916` e `:4925` · PDF, p. 15
+
 ### 21/12
 
 > [!calendar]- 📅 21/12/2026 (1 dúvida · clique para expandir)

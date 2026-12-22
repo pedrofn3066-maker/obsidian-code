@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P3"
-situacao: acertou depois
-volta_em: 2026-11-21
-erros_heading: 4
+situacao: dominado
+volta_em: 2026-12-29
+erros_heading: 5
 ---
 # liberação em parcelas: o passivo nasce a cada parcela recebida, não na assinatura
 

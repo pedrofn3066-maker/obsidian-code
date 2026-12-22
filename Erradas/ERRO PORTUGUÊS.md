@@ -21,6 +21,54 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/12
+
+> [!calendar]- 📅 22/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 22/12 15:41 · Língua Portuguesa · Treino de Concordância verbal pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — tempo impessoal × sujeito posposto
+> > A frase em que a concordância verbal está inadequada é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Quantos meses haverá que eles se mudaram?</mark>
+> > (B) <mark style="background:#affad1">Deve estar passando cinco minutos das seis horas.</mark>
+> > (C) Vai fazer dez anos que moro nesta rua.
+> > (D) Deve haver dois anos que não a vejo.
+> > (E) Há de fazer três semanas que vendi o carro.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Haver e fazer indicando tempo decorrido são ==impessoais==: ficam no singular, e o auxiliar também. Por isso A, C, D e E estão corretas.
+> > > Em B, o verbo é passar, que tem sujeito: cinco minutos passam. O certo é ==devem estar passando== cinco minutos.
+> > > A marcada está correta: quantos meses não é sujeito de haverá.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A expressão de tempo no plural parece sujeito em todas, mas só em B ela é.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Concordância verbal com sujeito simples: partitivos, porcentagens, relativo e infinitivo]]
+> > > **Fonte:** MATERIAS/P1 - Língua Portuguesa.md:2080
+>
+> > [!question]- 22/12 15:41 · Língua Portuguesa · Treino de Concordância verbal pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — cada um leva o verbo ao singular
+> > A frase escrita de acordo com a norma-padrão é:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Cada um desses modelos mostrarão, em dois anos, seus defeitos.</mark>
+> > (B) Surgiu, no fim da reunião, várias dúvidas sobre os modelos.
+> > (C) Devem haver outros modelos com as mesmas qualidades.
+> > (D) Falta ainda dois anos para a avaliação dos modelos.
+> > (E) <mark style="background:#affad1">Cada um desses modelos estará mostrando, na prática, suas qualidades.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O núcleo do sujeito é ==cada um==, singular; desses modelos só o acompanha. Logo, cada um estará mostrando.
+> > > A marcada concorda com modelos, a palavra mais próxima. As demais também falham: surgiram várias dúvidas, deve haver outros modelos, faltam dois anos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O plural colado ao verbo atrai a concordância.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Portuguesa#Concordância nominal e verbal]]
+> > > **Fonte:** MATERIAS/P1 - Língua Portuguesa.md:2007-2008
+
 ### 20/12
 
 > [!calendar]- 📅 20/12/2026 (1 dúvida · clique para expandir)

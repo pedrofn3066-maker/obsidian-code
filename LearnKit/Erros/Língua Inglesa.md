@@ -62,3 +62,39 @@ O | (C) renting garrets. |
 O | (D) cutting garnets. |
 O | (E) stationing garrisons. |
 I | Você marcou A; gabarito B. Causa: chute. *Garner* é celeiro: o verbo nasce de armazenar grãos e daí passa a juntar, obter (*garnering support* = angariar apoio). **(A)** *garland* é guirlanda: só a grafia parecida. A FGV montou todas as alternativas com palavras em *gar-* para testar léxico real, não semelhança visual. Fonte: `MATERIAS/P1 - Língua Inglesa.md:828` e `:832` · FGV 2023 RFB (Gerais) Q12. [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]] |
+
+T | 22/12 17:22 · garner support = reunir, obter apoio |
+MCQ | "After months of negotiation, the agency garnered broad support for the new customs rules." This means that the agency |
+A | (B) gathered support. |
+O | (A) withdrew support. |
+O | (C) guarded support. |
+O | (D) granted support. |
+O | (E) questioned support. |
+I | Você marcou D; gabarito B. Causa: não sabia. *Garner* é celeiro: quem guarda grãos vai juntando. Daí *garner support* = *gather support*, reunir, obter apoio. A marcada, *granted*, é conceder: inverte o sentido, porque a agência recebeu o apoio, não o deu. Fonte: MATERIAS/P1 - Língua Inglesa.md:837-841. [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]] |
+
+T | 22/12 17:22 · clutched truncheons = grabbed cudgels |
+MCQ | When the men "clutched bloodwood truncheons", they |
+A | (D) grabbed their cudgels. |
+O | (A) went for their oars. |
+O | (B) wounded some miners. |
+O | (C) dropped their war clubs. |
+O | (E) replaced some bandages. |
+I | Você marcou E; gabarito D. Causa: não sabia. *Clutch* é agarrar com força, sinônimo de *grab*. *Truncheon* é porrete, cassetete, sinônimo de *cudgel*. Logo, *grabbed their cudgels*: agarraram os porretes. A marcada fala em trocar bandagens: nem o verbo (*replaced*) nem o objeto (*bandages*) correspondem. Fonte: MATERIAS/P1 - Língua Inglesa.md:253; FGV 2023 Câmara dos Deputados, Q28 do caderno. [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]] |
+
+T | 22/12 17:22 · dart = mover-se depressa (swiftly) |
+MCQ | A scientist who "darts back and forth" along a riverbank is moving |
+A | (E) swiftly. |
+O | (A) clumsily. |
+O | (B) haltingly. |
+O | (C) stealthily. |
+O | (D) cautiously. |
+I | Você marcou B; gabarito E. Causa: não sabia. *Dart*, como verbo, é mover-se de repente e depressa, como um dardo. *Back and forth* é de um lado para o outro. Logo, *swiftly* (rapidamente). A marcada, *haltingly*, é aos trancos, com paradas: quase o contrário. Fonte: MATERIAS/P1 - Língua Inglesa.md:346; FGV 2024 EPE, Q32 do caderno. [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]] |
+
+T | 22/12 17:22 · seed (semente) liga-se a sowing (semear) |
+MCQ | In the title "Human genome editing: potential seeds of conflict", the word seed is related to the act of |
+A | (C) sowing. |
+O | (A) sewing. |
+O | (B) swiping. |
+O | (D) soaking. |
+O | (E) sulking. |
+I | Você marcou B; gabarito C. Causa: não sabia. *Seed* é semente, e o ato ligado a ela é *sowing*, semear. No título, o sentido é figurado: sementes de conflito. A marcada, *swiping*, é deslizar ou passar (o dedo, o cartão) e não tem relação com semente. Fonte: MATERIAS/P1 - Língua Inglesa.md:248; FGV 2023 Câmara dos Deputados, Q12 do caderno. [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]] |

@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 4
+erros_heading: 5
 ---
 # Empréstimo a custo amortizado: VCL, taxa efetiva e custo de transação
 

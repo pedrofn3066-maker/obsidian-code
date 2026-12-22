@@ -9,10 +9,11 @@ assuntos:
   - "IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)"
   - "CIDE-Remessas: IRRF correlato, trânsito orçamentário e piso regional de 30% (Lei 10.168/2000, arts. 2º-A, 2º-B, 4º e 6º)"
   - "ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)"
+  - "CIDE-Combustíveis: contribuintes, fatos geradores e exportação (Lei 10.336, arts. 2º e 3º)"
 slot:
-total: 7
-acertos: 4
-tempo_min: 20
+total: 8
+acertos: 5
+tempo_min: 23
 erro_tipo: desconhecimento
 banca: FGV
 origem: aula

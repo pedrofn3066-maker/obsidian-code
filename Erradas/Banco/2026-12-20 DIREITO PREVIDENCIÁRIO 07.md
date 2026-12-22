@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "intermediário"
 lote: "P3"
 situacao: ainda errando
-volta_em: 2026-12-21
-erros_heading: 2
+volta_em: 2026-12-23
+erros_heading: 3
 ---
 # União 15% da RCL; ACS pelo gestor local
 

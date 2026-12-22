@@ -19,6 +19,97 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/12
+
+> [!calendar]- 📅 22/12/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 22/12 17:22 · Língua Inglesa · Treino de Vocabulário: seed e sowing pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — seed (semente) liga-se a sowing (semear)
+> > In the title "Human genome editing: potential seeds of conflict", the word seed is related to the act of
+> >
+> > (A) sewing.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">swiping.</mark>
+> > (C) <mark style="background:#affad1">sowing.</mark>
+> > (D) soaking.
+> > (E) sulking.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > *Seed* é semente, e o ato ligado a ela é ==*sowing*, semear==. No título, o sentido é figurado: sementes de conflito.
+> > > A marcada, *swiping*, é deslizar ou passar (o dedo, o cartão) e não tem relação com semente.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > As cinco alternativas começam com s e terminam em -ing. A mais perigosa é *sewing* (costurar), uma letra diferente de *sowing*.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]]
+> > > **Fonte:** MATERIAS/P1 - Língua Inglesa.md:248; FGV 2023 Câmara dos Deputados, Q12 do caderno
+>
+> > [!question]- 22/12 17:22 · Língua Inglesa · Treino de Vocabulário: garner pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — garner support = reunir, obter apoio
+> > "After months of negotiation, the agency garnered broad support for the new customs rules." This means that the agency
+> >
+> > (A) withdrew support.
+> > (B) <mark style="background:#affad1">gathered support.</mark>
+> > (C) guarded support.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">granted support.</mark>
+> > (E) questioned support.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > *Garner* é celeiro: quem guarda grãos vai juntando. Daí ==*garner support* = *gather support*, reunir, obter apoio==.
+> > > A marcada, *granted*, é conceder: inverte o sentido, porque a agência recebeu o apoio, não o deu.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Palavras parecidas com *garner*: *granted* (concedeu) e *guarded* (guardou, protegeu).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]]
+> > > **Fonte:** MATERIAS/P1 - Língua Inglesa.md:837-841
+>
+> > [!question]- 22/12 17:22 · Língua Inglesa · Treino de Vocabulário: clutch e truncheon pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — clutched truncheons = grabbed cudgels
+> > When the men "clutched bloodwood truncheons", they
+> >
+> > (A) went for their oars.
+> > (B) wounded some miners.
+> > (C) dropped their war clubs.
+> > (D) <mark style="background:#affad1">grabbed their cudgels.</mark>
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">replaced some bandages.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > *Clutch* é agarrar com força, sinônimo de *grab*. *Truncheon* é porrete, cassetete, sinônimo de *cudgel*. Logo, ==*grabbed their cudgels*: agarraram os porretes==.
+> > > A marcada fala em trocar bandagens: nem o verbo (*replaced*) nem o objeto (*bandages*) correspondem.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > *Dropped their war clubs* acerta o objeto e inverte o verbo: *drop* é largar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]]
+> > > **Fonte:** MATERIAS/P1 - Língua Inglesa.md:253; FGV 2023 Câmara dos Deputados, Q28 do caderno
+>
+> > [!question]- 22/12 17:22 · Língua Inglesa · Treino de Vocabulário: dart e swiftly pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — dart = mover-se depressa (swiftly)
+> > A scientist who "darts back and forth" along a riverbank is moving
+> >
+> > (A) clumsily.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">haltingly.</mark>
+> > (C) stealthily.
+> > (D) cautiously.
+> > (E) <mark style="background:#affad1">swiftly.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > *Dart*, como verbo, é ==mover-se de repente e depressa==, como um dardo. *Back and forth* é de um lado para o outro. Logo, *swiftly* (rapidamente).
+> > > A marcada, *haltingly*, é aos trancos, com paradas: quase o contrário.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > *Back and forth* sugere hesitação, mas só indica o vaivém. Quem dá a velocidade é o verbo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]]
+> > > **Fonte:** MATERIAS/P1 - Língua Inglesa.md:346; FGV 2024 EPE, Q32 do caderno
+
 ### 13/12
 
 > [!calendar]- 📅 13/12/2026 (2 dúvidas · clique para expandir)

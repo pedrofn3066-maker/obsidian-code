@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/12
+
+> [!question]- 22/12/2026 · P1 - Língua Portuguesa · tempo impessoal × sujeito posposto (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Pergunte se o verbo tem sujeito. Haver e fazer de tempo: não têm, singular. ==Passar tem sujeito e concorda com ele==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Língua Portuguesa#Concordância verbal com sujeito simples: partitivos, porcentagens, relativo e infinitivo]] — MATERIAS/P1 - Língua Portuguesa.md:2080
+
+> [!question]- 22/12/2026 · P1 - Língua Portuguesa · cada um leva o verbo ao singular (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> ==Cada um + de + plural: verbo no singular==. Risque o trecho desses modelos e leia: cada um mostrará.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Língua Portuguesa#Concordância nominal e verbal]] — MATERIAS/P1 - Língua Portuguesa.md:2007-2008
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P1 - Língua Portuguesa · dele não retoma alguém (análise enxuta do lote SM2 da /simulado)

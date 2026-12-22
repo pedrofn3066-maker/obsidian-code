@@ -19,7 +19,7 @@ causa: ""
 nivel: "iniciante"
 lote: "CD1"
 situacao: acertou depois
-volta_em: 2026-11-19
+volta_em: 2026-12-24
 erros_heading: 3
 ---
 # vida útil indefinida não se amortiza, só faz o teste

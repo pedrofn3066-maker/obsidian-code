@@ -8,6 +8,55 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/12
+
+> [!question]- 22/12/2026 · P2 - Direito Previdenciário · quem admite o agente comunitário é o gestor local (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> ==Gestor local admite, União paga==. Aplicação mínima da União: 15% da receita corrente líquida, não dos impostos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Agente comunitário | Quem |
+> > | --- | --- |
+> > | admite, por processo seletivo público | gestor local do SUS |
+> > | paga o vencimento | União |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] — MATERIAS/P2 - Direito Previdenciário.md:222, 225 e 228
+
+> [!question]- 22/12/2026 · P2 - Direito Previdenciário · adicional dos bancos alcança contribuintes individuais (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Adicional de 2,5% ==cola na cota de 20%==: empregados, avulsos e contribuintes individuais. Só o GILRAT exclui o contribuinte individual.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Contribuição | Empregado e avulso | Contribuinte individual |
+> > | --- | --- | --- |
+> > | 20% | sim | sim |
+> > | +2,5% (bancos) | sim | sim |
+> > | GILRAT | sim | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] — MATERIAS/P2 - Direito Previdenciário.md:1838, 1842 e 1856-1860
+
+> [!question]- 22/12/2026 · P2 - Direito Previdenciário · empresário não recolhe necessariamente sobre o teto (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> Empresário com remuneração = ==segurado obrigatório, contribuinte individual==. A fonte pagadora pode recolher. Desconfie de necessariamente sobre o teto.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] — MATERIAS/P2 - Direito Previdenciário.md:1274; FGV 2023 RFB (Específicos), Q17
+
+> [!question]- 22/12/2026 · P2 - Direito Previdenciário · seguridade privativa, previdência concorrente (análise enxuta do lote P4 da /slot S4)
+> **Explicação do Tutor:**
+> ==Seguridade (o todo) = privativa da União. Previdência (a parte) = concorrente==. Gancho: Estado tem servidor com regime próprio, logo legisla sobre previdência.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Matéria | Competência |
+> > | --- | --- |
+> > | Seguridade social | privativa da União |
+> > | Previdência social | concorrente |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#Legislação previdenciária: direito adquirido e mapa de cobrança (14 questões do PDF 2)]] — MATERIAS/P2 - Direito Previdenciário.md:747 (CF, art. 22, XXIII, e art. 24, XII)
+
 ### 21/12
 
 > [!question]- 21/12/2026 · P2 - Direito Previdenciário · CI que contrata segue CI e também é equiparado a empresa (análise enxuta do lote R4 da /revisao)

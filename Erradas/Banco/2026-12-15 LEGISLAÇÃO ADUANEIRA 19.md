@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "avançado"
 lote: "6"
-situacao: acertou depois
-volta_em: 2026-12-19
+situacao: dominado
+volta_em: 2026-12-29
 erros_heading: 6
 ---
 # o II entra na base do IPI

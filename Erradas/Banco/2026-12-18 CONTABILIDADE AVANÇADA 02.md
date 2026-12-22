@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "intermediário"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-12-19
-erros_heading: 3
+volta_em: 2026-12-23
+erros_heading: 5
 ---
 # para voltar ao Razão sem ajustes, os sinais se invertem
 

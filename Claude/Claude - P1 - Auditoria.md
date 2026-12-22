@@ -8,6 +8,39 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/12
+
+> [!question]- 22/12/2026 · P1 - Auditoria · custo do período pede analíticos e corte, não inspeção nem circularização (análise enxuta do lote P1 da /slot S2)
+> **Explicação do Tutor:**
+> Antes de escolher o procedimento, leia o ==objetivo do teste==, não a conta.
+> Inspeção física responde se o estoque existe; não diz se o custo foi alocado no período.
+> Custo do período: analíticos e teste de corte.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Procedimento | Alvo principal |
+> > | --- | --- |
+> > | analíticos | coerência do custo do período |
+> > | teste de corte | registro no período certo |
+> > | inspeção física | existência |
+> > | circularização de fornecedores | passivo |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Testes de corte (cut-off)]] — `MATERIAS/P1 - Auditoria.md:2214` e `:2220` · `Questoes/Provas/FGV 2023 - RFB - Auditor-Fiscal (Gerais).md`, Q60 (gabarito oficial A; o corte do custo de produção não tem lastro de norma no cofre)
+
+> [!question]- 22/12/2026 · P1 - Auditoria · empréstimo fictício chega à DRE pelos juros (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Dívida falsa → juros falsos → ==despesa financeira superavaliada== → lucro subavaliado. Passivo oneroso sempre conversa com a DRE.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Testes de superavaliação e subavaliação]] — MATERIAS/P1 - Auditoria.md:2113 e 2125; FGV 2021 SEFAZ-ES (Específicos), Q58
+
+> [!question]- 22/12/2026 · P1 - Auditoria · os testes de observância têm três procedimentos (análise enxuta do lote P5 da /slot S4)
+> **Explicação do Tutor:**
+> Testes de observância: ==olhar o papel (inspeção), olhar o ato (observação), perguntar (investigação e confirmação)==. São três.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Auditoria Interna;]] — MATERIAS/P1 - Auditoria.md:3928-3932; FGV 2022 SEFAZ-AM, Q36
+
 ### 21/12
 
 > [!question]- 21/12/2026 · P1 - Auditoria · seleção ao acaso não serve à amostragem estatística; bloco em geral inadequado (análise enxuta do lote R2 da /revisao)

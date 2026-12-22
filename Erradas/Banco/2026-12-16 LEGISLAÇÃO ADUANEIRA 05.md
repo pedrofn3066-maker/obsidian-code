@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "6"
 situacao: acertou depois
 volta_em: 2026-12-21
-erros_heading: 6
+erros_heading: 7
 ---
 # vendeu aqui, exporta o equivalente nacional
 

@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 22/12
+
+> [!question]- 22/12/2026 · P1 - Língua Inglesa · seed (semente) liga-se a sowing (semear) (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> ==Sow the seed: semear a semente==. *Sowing* com **o**, de s**o**lo; *sewing* é costurar.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]] — MATERIAS/P1 - Língua Inglesa.md:248; FGV 2023 Câmara dos Deputados, Q12 do caderno
+
+> [!question]- 22/12/2026 · P1 - Língua Inglesa · garner support = reunir, obter apoio (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> ==Garner = celeiro = juntar==. *Garner* e *gather* andam juntos: os dois reúnem. *Grant* dá.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Língua Inglesa#Prefixos e sufixos: formação de palavras, tripla função do -ING (-less, -ness) e Q12 AFRFB 2023 (garnering)]] — MATERIAS/P1 - Língua Inglesa.md:837-841
+
+> [!question]- 22/12/2026 · P1 - Língua Inglesa · clutched truncheons = grabbed cudgels (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> Teste as duas metades: ==*clutch* = *grab* (agarrar); *truncheon* = *cudgel* (porrete)==. A certa precisa ter as duas.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]] — MATERIAS/P1 - Língua Inglesa.md:253; FGV 2023 Câmara dos Deputados, Q28 do caderno
+
+> [!question]- 22/12/2026 · P1 - Língua Inglesa · dart = mover-se depressa (swiftly) (análise enxuta do lote P7 da /slot S5)
+> **Explicação do Tutor:**
+> ==Dart = dardo = rápido==. *Swiftly* é sinônimo de *quickly*. *Halt* é parar, daí *haltingly*, com paradas.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]] — MATERIAS/P1 - Língua Inglesa.md:346; FGV 2024 EPE, Q32 do caderno
+
 ### 13/12
 
 > [!question]- 13/12/2026 · P1 - Língua Inglesa · taxing = desgastante, não tributável (análise enxuta do lote R2 da /revisao S1)

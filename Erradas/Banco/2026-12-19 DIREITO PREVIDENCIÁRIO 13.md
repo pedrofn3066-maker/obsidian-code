@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "4"
 situacao: ainda errando
 volta_em: 2026-12-20
-erros_heading: 10
+erros_heading: 11
 ---
 # empresa: 6% aos 25 anos (5 é da cooperativa de trabalho)
 

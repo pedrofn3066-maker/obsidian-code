@@ -8555,7 +8555,7 @@ $$\text{Saldo Ajustado (Real)} = \text{Saldo do Razão} + \text{Créditos Bancá
 #### Depósitos Judiciais e Bloqueios Judiciais (BACENJUD)
 - **Recursos bloqueados judicialmente:** valores depositados em juízo ou bloqueados eletronicamente via SISBAJUD/BACENJUD em garantia de processos judiciais em curso.
 - **Classificação patrimonial:**
-  - **Ativo Circulante:** <mark style="background:rgba(255,0,0,0.25)">quando houver previsão fundamentada de levantamento</mark> ou encerramento da demanda no prazo de até 12 meses;
+  - **Ativo Circulante:** <mark style="background:rgba(255,0,0,0.25)">quando houver previsão fundamentada de levantamento</mark> ou encerramento da demanda <mark style="background:rgba(255,0,0,0.25)">no prazo de até 12 meses</mark>;
   - **Ativo Realizável a Longo Prazo (ARLP):** quando a demanda tramitar por prazo indeterminado ou superior a 12 meses (regra geral das ações tributárias e trabalhistas).
 - 🚨 **Proibição Absoluta de Compensação ([[#- Provisões, Passivos e Ativos Contingentes (CPC 25, Lei 6.404)|CPC 25, item 53]]):** os depósitos judiciais vinculados a litígios <mark style="background:#fff88f">NÃO DEVEM ser compensados com o passivo de provisão</mark> para contingências judiciais. A obrigação é apresentada integralmente no Passivo (Provisões para Litígios) e o depósito em garantia é evidenciado no Ativo (Depósitos Judiciais), assegurando a transparência do risco total da entidade.
 

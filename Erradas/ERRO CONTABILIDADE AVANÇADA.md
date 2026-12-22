@@ -32,6 +32,111 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/12
+
+> [!calendar]- 📅 22/12/2026 (4 dúvidas · clique para expandir)
+> > [!question]- 22/12 15:09 · Contabilidade Avançada · Treino de Empréstimos pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — custo de transação já está dentro da taxa efetiva
+> > Em 31/12/2024, uma empresa emitiu dívida de R$ 10.000.000 a juros de 9% a.a. e recebeu R$ 11.000.000 pelos títulos. Os custos de transação foram de R$ 300.000, e a taxa efetiva, de 7,5% a.a. Os encargos no resultado de 2025 foram de
+> >
+> > (A) <mark style="background:#affad1">R$ 802.500.</mark>
+> > (B) R$ 825.000.
+> > (C) R$ 900.000.
+> > (D) R$ 963.000.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 1.102.500.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O custo de transação não vira despesa à parte: ele diminui o passivo inicial e chega ao resultado ==dentro da taxa efetiva==.
+> > > Líquido captado: 11.000.000 − 300.000 = 10.700.000. Encargos de 2025: 10.700.000 × <span class="g-num">7,5%</span> = 802.500.
+> > > A marcada (1.102.500) é 802.500 + 300.000: conta o custo duas vezes, uma na taxa efetiva e outra como despesa do ano.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Deu taxa efetiva, o custo de transação já está nela: não some de novo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:4133-4137 e 4232 (erro clássico)
+>
+> > [!question]- 22/12 15:09 · Contabilidade Avançada · Treino de Depósitos judiciais pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — levantamento previsto em até 12 meses vai ao circulante
+> > Uma empresa mantém provisão de R$ 300.000 para um litígio e depósito judicial de R$ 300.000 em garantia dele. Há previsão fundamentada de levantamento do depósito em 8 meses. No balanço, o depósito deve figurar
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">no realizável a longo prazo, sem compensação com a provisão.</mark>
+> > (B) como redutor da provisão, no passivo circulante.
+> > (C) no realizável a longo prazo, pelo valor líquido da provisão.
+> > (D) apenas em nota explicativa, por ser recurso bloqueado.
+> > (E) <mark style="background:#affad1">no ativo circulante, sem compensação com a provisão.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O depósito judicial segue o prazo em que o dinheiro volta, como outro direito qualquer. Com previsão fundamentada de levantamento em <span class="g-prazo">até 12 meses</span>, é ==ativo circulante==.
+> > > O realizável a longo prazo é a regra geral porque a maioria das ações não tem prazo; aqui o enunciado deu 8 meses. A parte da não compensação com a provisão estava certa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Levantamento | Onde fica |
+> > > | --- | --- |
+> > > | previsto em até 12 meses | Ativo circulante |
+> > > | indeterminado ou acima de 12 meses | Realizável a longo prazo |
+> > > | qualquer prazo | nunca compensa com a provisão |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência do erro de 08/12: a regra geral (longo prazo) venceu o prazo dado no enunciado.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Depósitos Judiciais e Bloqueios Judiciais (BACENJUD)]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8558-8560
+>
+> > [!question]- 22/12 15:09 · Contabilidade Avançada · Treino de Conciliação bancária pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — voltar ao Razão mexe só em cobrança e tarifa
+> > Conhecido o saldo ajustado de Bancos, obtém-se o saldo que o Razão apresentava antes da conciliação
+> >
+> > (A) <mark style="background:#affad1">subtraindo as cobranças e somando as tarifas não lançadas pela empresa.</mark>
+> > (B) somando as cobranças e subtraindo as tarifas não lançadas pela empresa.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">somando os cheques em trânsito e subtraindo os depósitos pendentes.</mark>
+> > (D) subtraindo os cheques em trânsito e somando os depósitos pendentes.
+> > (E) subtraindo tanto as cobranças quanto as tarifas não lançadas pela empresa.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na ida, o Razão soma a cobrança e tira a tarifa para chegar ao saldo ajustado. Na volta, os sinais se invertem: ==tira a cobrança e soma a tarifa==.
+> > > A marcada faz a volta certa, mas do extrato: cheque em trânsito e depósito pendente já estavam no Razão e só ajustam o extrato.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Partindo do saldo ajustado | O que faz |
+> > > | --- | --- |
+> > > | até o Razão | − cobrança, + tarifa |
+> > > | até o extrato | + cheque em trânsito, − depósito pendente |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência do erro de 18/12. Primeiro decida o lado (Razão ou extrato), depois o sinal.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8546-8553
+>
+> > [!question]- 22/12 15:55 · Contabilidade Avançada · Treino de Conciliação bancária pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — na volta ao Razão os sinais se invertem
+> > Feita a conciliação, o saldo ajustado de Bancos é R$ 64.000. As pendências eram: cobrança creditada pelo banco e não lançada pela empresa, R$ 8.000; tarifas não lançadas pela empresa, R$ 500; cheques em trânsito, R$ 5.000; depósitos pendentes, R$ 3.000. O saldo do Razão antes da conciliação era
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 71.500.</mark>
+> > (B) R$ 66.000.
+> > (C) R$ 58.500.
+> > (D) <mark style="background:#affad1">R$ 56.500.</mark>
+> > (E) R$ 55.500.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Os R$ 64.000 já incluem a cobrança e já descontaram a tarifa. Para saber como o Razão estava antes, ==desfaça==: 64.000 − 8.000 + 500 = <span class="g-num">56.500</span>.
+> > > A marcada (71.500) somou a cobrança e tirou a tarifa de novo: é o caminho de ida, aplicado a um saldo que já tinha ido. O lado escolhido, porém, estava certo: cheques e depósitos não entram.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Terceiro erro neste ponto (18/12 e duas vezes em 22/12). Prova real: 56.500 + 8.000 − 500 = 64.000.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Contabilidade Avançada e de Custos#Conciliação Bancária (NBC T 2.7 / ITG 2000)]]
+> > > **Fonte:** MATERIAS/P2 - Contabilidade Avançada e de Custos.md:8546-8553
+
 ### 20/12
 
 > [!calendar]- 📅 20/12/2026 (1 dúvida · clique para expandir)

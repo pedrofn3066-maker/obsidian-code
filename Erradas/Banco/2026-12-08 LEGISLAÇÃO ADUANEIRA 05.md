@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P2"
-situacao: acertou depois
-volta_em: 2026-12-12
-erros_heading: 1
+situacao: ainda errando
+volta_em: 2026-12-23
+erros_heading: 2
 ---
 # CAMEX não controla; administrativo é SECEX e anuentes
 

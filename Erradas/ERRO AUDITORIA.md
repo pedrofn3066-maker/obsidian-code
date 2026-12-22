@@ -30,6 +30,83 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 22/12
+
+> [!calendar]- 📅 22/12/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 22/12 12:24 · Auditoria · Treino de testes de corte pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — custo do período pede analíticos e corte, não inspeção nem circularização
+> > Para obter evidência sobre a **integridade dos custos de produção** alocados no período aos produtos acabados, um auditor listou: I. procedimentos analíticos; II. inspeção física dos estoques; III. circularização de fornecedores de matérias-primas; IV. teste de corte do custo dos produtos acabados. São adequados a esse objetivo **apenas**
+> >
+> > (A) <mark style="background:#affad1">I e IV.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">II e III.</mark>
+> > (C) II e IV.
+> > (D) I, III e IV.
+> > (E) II, III e IV.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O objetivo é saber se ==todo o custo do período foi alocado no período certo==. Isso pede <span class="g-cond">procedimentos analíticos e teste de corte</span>.
+> > > **(B)** usa testes ligados ao estoque, mas com outro alvo: a inspeção física prova que o bem existe, e a circularização de fornecedores serve ao passivo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Procedimento | Alvo principal |
+> > > | --- | --- |
+> > > | analíticos | coerência do custo do período |
+> > > | teste de corte | registro no período certo |
+> > > | inspeção física | existência |
+> > > | circularização de fornecedores | passivo |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O comando fala em custo alocado no período, não em existência do estoque.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Testes de corte (cut-off)]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:2214` e `:2220` · `Questoes/Provas/FGV 2023 - RFB - Auditor-Fiscal (Gerais).md`, Q60 (gabarito oficial A; o corte do custo de produção não tem lastro de norma no cofre)
+>
+> > [!question]- 22/12 15:09 · Auditoria · Treino de Testes de superavaliação e subavaliação pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — empréstimo fictício chega à DRE pelos juros
+> > Um empréstimo fictício foi mantido no passivo e tratado como real durante todo o exercício. No resultado, o efeito é a
+> >
+> > (A) subavaliação das despesas financeiras.
+> > (B) superavaliação das receitas financeiras.
+> > (C) <mark style="background:#affad1">superavaliação das despesas financeiras.</mark>
+> > (D) superavaliação do lucro líquido.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">ausência de distorção, restrita ao balanço.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Empréstimo tratado como real gera juros apropriados todo período. Como a dívida não existe, esses juros também não: a ==despesa financeira fica superavaliada== e o lucro, subavaliado.
+> > > A marcada erra ao parar no balanço: o passivo falso contamina a DRE pelos juros.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: segundo erro neste ponto em dois dias (21/12 e 22/12).
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Testes de superavaliação e subavaliação]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:2113 e 2125; FGV 2021 SEFAZ-ES (Específicos), Q58
+>
+> > [!question]- 22/12 15:55 · Auditoria · Treino de Auditoria interna pela /slot S4 (estilo FGV, item ilustrativo, sem lastro de prova) — os testes de observância têm três procedimentos
+> > Na auditoria interna, são procedimentos aplicáveis aos testes de observância:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">inspeção e observação, somente.</mark>
+> > (B) <mark style="background:#affad1">inspeção, observação e investigação e confirmação.</mark>
+> > (C) inspeção e investigação e confirmação, somente.
+> > (D) observação e investigação e confirmação, somente.
+> > (E) inspeção, somente.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Para saber se o controle funciona, o auditor interno ==olha o documento, olha a execução e pergunta a quem sabe==: inspeção, observação e investigação e confirmação.
+> > > A marcada deixou de fora a investigação e confirmação, que é obter informação de pessoas dentro ou fora da entidade.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca corta um item da lista e fecha com somente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Auditoria Interna;]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:3928-3932; FGV 2022 SEFAZ-AM, Q36
+
 ### 21/12
 
 > [!calendar]- 📅 21/12/2026 (6 dúvidas · clique para expandir)

@@ -32,6 +32,52 @@ tags:
 > * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
 >   * **Assunto:** p0 fora do intervalo rejeita H0; não existe decisão inconclusiva (lote R4 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
+>   * **Assunto:** CAMEX formula a política; câmbio é do BACEN (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** 3% é pelo porte, com ou sem Simples (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** prazo conta do desembaraço de admissão, não do registro (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** custo do período pede analíticos e corte, não inspeção nem circularização (lote P1 da /slot S2).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** empréstimo fictício chega à DRE pelos juros (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
+>   * **Assunto:** os testes de observância têm três procedimentos (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
+>   * **Assunto:** custo de transação já está dentro da taxa efetiva (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+>   * **Assunto:** levantamento previsto em até 12 meses vai ao circulante (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** voltar ao Razão mexe só em cobrança e tarifa (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta, com quadro).
+>   * **Assunto:** na volta ao Razão os sinais se invertem (lote P5 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
+>   * **Assunto:** quem admite o agente comunitário é o gestor local (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+>   * **Assunto:** adicional dos bancos alcança contribuintes individuais (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+>   * **Assunto:** empresário não recolhe necessariamente sobre o teto (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+>   * **Assunto:** seguridade privativa, previdência concorrente (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Língua Portuguesa|P1 - Língua Portuguesa]]
+>   * **Assunto:** tempo impessoal × sujeito posposto (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Língua Portuguesa (análise enxuta).
+>   * **Assunto:** cada um leva o verbo ao singular (lote P4 da /slot S4).
+>   * **Ação:** Salvo em Claude - P1 - Língua Portuguesa (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Língua Inglesa|P1 - Língua Inglesa]]
+>   * **Assunto:** seed (semente) liga-se a sowing (semear) (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta).
+>   * **Assunto:** garner support = reunir, obter apoio (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta).
+>   * **Assunto:** clutched truncheons = grabbed cudgels (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta).
+>   * **Assunto:** dart = mover-se depressa (swiftly) (lote P7 da /slot S5).
+>   * **Ação:** Salvo em Claude - P1 - Língua Inglesa (análise enxuta).
 
 > [!calendar]- 📅 21/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]

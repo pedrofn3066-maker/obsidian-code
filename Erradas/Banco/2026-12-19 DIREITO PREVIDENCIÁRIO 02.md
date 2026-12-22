@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P5"
-situacao: acertou depois
-volta_em: 2026-12-22
-erros_heading: 10
+situacao: dominado
+volta_em: 2026-12-29
+erros_heading: 11
 ---
 # base é a folha de empregados e avulsos, não a receita
 

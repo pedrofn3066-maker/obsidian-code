@@ -12,6 +12,15 @@ O | (C) a DI e a LI já foram desligadas e não convivem com a DUIMP. |
 O | (D) a licença emitida pelo Portal Único serve para uma única declaração. |
 I | Você marcou C; gabarito E. Causa: não sabia. No Novo Processo, licença e despacho correm em paralelo: a DUIMP pode ser registrada antes do LPCO, que tem de estar deferido para o desembaraço. **(C)** mistura os lados: a exportação já é só DU-E (DE e RE acabaram); na importação, DUIMP e LPCO convivem com DI e LI conforme o cronograma de desligamento. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:76-78` · PDF Estratégia (Siscomex, p. 17-18). [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] |
 
+T | 08/12 10:25 · CAMEX não controla; administrativo é SECEX e anuentes |
+MCQ | Sobre os controles exercidos no comércio exterior brasileiro, é **correto** afirmar que |
+A | (C) a CAMEX não exerce nenhum dos três controles: ela formula e coordena a política de comércio exterior. |
+O | (A) o controle cambial é exercido pela Receita Federal, que confere cada contrato de câmbio. |
+O | (B) o controle administrativo é exercido pela Receita Federal, por meio da DUIMP. |
+O | (D) o controle aduaneiro tem a arrecadação como objetivo principal. |
+O | (E) o Banco Central ainda exige que cada contrato de câmbio fique vinculado à declaração de importação. |
+I | Você marcou B; gabarito C. Causa: chute. Cada controle tem seu órgão: administrativo = SECEX e anuentes (LI/LPCO); aduaneiro = RFB (DI/DUIMP, DU-E); cambial = BACEN. A CAMEX não exerce nenhum: é o órgão de cúpula. **(B)** deu à RFB o controle administrativo; a DUIMP é instrumento do controle aduaneiro. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:44-52` · PDF Estratégia (aula 00, p. 4-9). [[P2 - Legislação Aduaneira#Comércio exterior e os três controles: administrativo, aduaneiro e cambial]] |
+
 ^learnkit-738361756
 T | 08/12 10:25 · porto: terrestre ou aquática, contínua ou descontínua; aeroporto: só terrestre |
 MCQ | A autoridade aduaneira local vai demarcar a zona primária de um porto e a de um aeroporto alfandegados. É **correto** afirmar que |
@@ -22,16 +31,6 @@ O | (C) as duas demarcações dependem de ato do Ministro da Fazenda. |
 O | (D) as zonas de processamento de exportação integram a zona primária para todos os efeitos. |
 I | Você marcou B; gabarito E. Causa: não sabia. Reincidência (P1, questão 1): só o porto tem área terrestre ou aquática, contínua ou descontínua; aeroporto e ponto de fronteira, só terrestre. **(B)** inverteu: tirou do porto a área aquática. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:214-216` · RA, art. 3º, I. [[P2 - Legislação Aduaneira#Território aduaneiro, zona primária e zona secundária (RA, arts. 2º e 3º)]] |
 
-^learnkit-420947903
-T | 08/12 10:25 · importação de petróleo para posterior exportação, não estoque |
-MCQ | O regime aduaneiro especial do REPEX consiste na |
-A | (C) importação de petróleo, basicamente para abastecer mercados estrangeiros, em regra países limítrofes. |
-O | (A) importação de petróleo bruto, gasolina e diesel para formar estoque estratégico no país. |
-O | (B) importação de petróleo bruto só pela Petrobras, para estoque estratégico. |
-O | (D) importação de petróleo e gás natural para atender necessidade eventual do país. |
-O | (E) importação em períodos de crise energética, vedada a exportação em qualquer hipótese. |
-I | Você marcou D; gabarito C. REPEX = importar petróleo bruto e derivados com suspensão, para posterior exportação: um entreposto que abastece mercados estrangeiros. **(D)** inventa o gás natural e a finalidade de suprir o país. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4735-4737` · RA, art. 463 · FGV 2023 RFB Q58 (gabarito oficial). [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
-
 ^learnkit-257119273
 T | 08/12 11:14 · zona primária ou secundária; lojas francas só na primária; controle não é do beneficiário |
 MCQ | Sobre os recintos alfandegados, é **correto** afirmar que |
@@ -41,6 +40,15 @@ O | (B) os recintos para lojas francas são alfandegados na zona secundária. |
 O | (D) o porto seco pode ser declarado na zona primária de um aeroporto alfandegado. |
 O | (E) o recinto de zona secundária fica sob o controle do beneficiário do regime aduaneiro. |
 I | Você marcou E; gabarito C. Causa: chute. Reincidência (P1, questão 12, mesma alternativa do beneficiário). O controle é sempre aduaneiro, da unidade da RFB com jurisdição sobre o local; o beneficiário só cumpre obrigações. Recintos podem ser declarados na zona primária ou na zona secundária, e lojas francas são alfandegadas em zona primária. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:368-369` e `:399` · RA, art. 9º. [[P2 - Legislação Aduaneira#Recintos alfandegados e portos secos (RA, arts. 9º a 12)]] |
+
+T | 11/12 15:05 · termo inicial do prazo do REPEX |
+MCQ | A Petrol Sul, habilitada pela RFB e autorizada pela ANP, admitiu óleo diesel no REPEX. Sobre o prazo e a extinção do regime, é correto afirmar que: |
+A | (D) o prazo é de 90 dias contados do desembaraço de admissão, prorrogável uma única vez por igual período. |
+O | (A) o prazo é de 1 ano, prorrogável até o limite de 5 anos. |
+O | (B) o prazo é de 90 dias, prorrogável sucessivamente enquanto houver compromisso de exportação. |
+O | (C) o prazo é de 90 dias contados do registro da declaração de importação, prorrogável uma vez. |
+O | (E) o prazo é de 90 dias, e abastecer embarcação estrangeira em viagem internacional vale como exportação para extinguir o regime. |
+I | Você marcou C; gabarito D. Causa: não sabia. O REPEX dura 90 dias, prorrogável uma única vez por igual período, e o relógio começa no desembaraço aduaneiro de admissão, não no registro da declaração. A C acertou o prazo e a prorrogação, mas trocou o termo inicial. Repare que a regra dos acréscimos no prazo descumprido conta do registro da admissão (art. 468, § 3º): é aí que mora a confusão. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
 
 ^learnkit-875084896
 T | 15/12 11:19 · receita de exportação é imune à COFINS |
@@ -136,6 +144,24 @@ O | (D) o IBS e a CBS incidem, e o ICMS não. |
 O | (E) o IE e a COFINS são afastados por imunidade. |
 I | Você marcou A; gabarito B. O país não exporta tributo: na saída, só o Imposto de Exportação pode incidir. As contribuições sociais sobre a receita de exportação são imunes, e a COFINS é uma delas. **(A)** acerta o IPI e esquece que a imunidade também alcança a COFINS. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:743`. [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]] |
 
+T | 16/12 17:38 · o prazo começa no desembaraço, não no registro |
+MCQ | Uma empresa habilitada registrou a declaração de admissão de óleo combustível no REPEX em 2 de março. O desembaraço aduaneiro de admissão ocorreu em 10 de março. O prazo de vigência do regime é de |
+A | (D) 90 dias, contados de 10 de março, prorrogável uma única vez por igual período. |
+O | (A) 90 dias, contados de 2 de março, prorrogável uma única vez por igual período. |
+O | (B) 1 ano, contado de 10 de março, prorrogável até o limite de 5 anos. |
+O | (C) 90 dias, contados de 10 de março, vedada a prorrogação. |
+O | (E) 90 dias, contados de 10 de março, prorrogável sucessivas vezes. |
+I | Você marcou A; gabarito D. O prazo do REPEX é de 90 dias, prorrogável uma única vez por igual período, e começa na data do desembaraço aduaneiro de admissão (RA, art. 466): 10 de março. **(A)** acertou a duração e a prorrogação, mas contou do registro da declaração. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4755`. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
+
+T | 17/12 07:46 · prazo conta do desembaraço; tributos, do registro da admissão |
+MCQ | Uma empresa registrou em 5/3 a declaração de admissão de petróleo no REPEX. O desembaraço de admissão ocorreu em 12/3. O prazo do regime venceu sem exportação. Contam-se o prazo do regime e os acréscimos legais, respectivamente, a partir de |
+A | (D) 12/3 e 5/3. |
+O | (A) 5/3 e 5/3. |
+O | (B) 12/3 e 12/3. |
+O | (C) 5/3 e 12/3. |
+O | (E) 12/3 e do dia seguinte ao vencimento do regime. |
+I | Você marcou E; gabarito D. Causa: não sabia. São dois marcos diferentes. O prazo do regime só corre quando a mercadoria é liberada: conta do desembaraço de admissão (12/3). Se o prazo é descumprido, os tributos suspensos voltam como se fossem devidos desde o início: considera-se a data do registro da declaração de admissão (5/3). **(E)** acerta o primeiro marco e erra o segundo: o vencimento do regime é o que dispara a cobrança, mas não é a data usada no cálculo. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4755`, `:4756` e `:4779`. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
+
 ^learnkit-173447928
 T | 17/12 07:58 · máquinas da empresa de engenharia voltam como estrangeiras |
 MCQ | Uma empresa brasileira de engenharia exportou suas máquinas, fabricadas no Brasil, para executar uma obra contratada no exterior. Finda a obra, as máquinas retornam. Nesse caso, o II |
@@ -155,16 +181,6 @@ O | (B) do registro da declaração, sem exceção. |
 O | (C) da entrada da mercadoria no território aduaneiro, sem exceção. |
 O | (D) do registro da declaração, podendo a CAMEX fixar outros momentos. |
 I | Você marcou D; gabarito E. Causa: não sabia. O II é pago no registro da declaração. Em casos especiais, quem pode fixar outro momento é o Ministro da Fazenda. **(D)** acerta a data e troca a autoridade: a CAMEX altera as alíquotas do II, não o momento do pagamento. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:849` e `:851`. [[P2 - Legislação Aduaneira#II: natureza, lançamento, base de cálculo e pagamento]] |
-
-^learnkit-159809660
-T | 17/12 07:58 · IPI só sobre o que exceder 1%; II sobre todo o extravio |
-MCQ | No despacho de 1.000 toneladas de granel, verificou-se a falta de 30 toneladas. Quanto à diferença, o II e o IPI serão exigidos, respectivamente, sobre |
-A | (B) 30 t e 20 t. |
-O | (A) 20 t e 20 t. |
-O | (C) 30 t e 30 t. |
-O | (D) 20 t e 30 t. |
-O | (E) 0 t e 20 t. |
-I | Você marcou C; gabarito B. Causa: não sabia. A falta foi de 3%, acima da tolerância de 1% (10 t). No II, passou de 1%, a tolerância some: cobra-se sobre todo o extravio (30 t). No IPI, a tolerância continua valendo: cobra-se só o que exceder (20 t). **(C)** acerta o II e estende a regra dele ao IPI. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1519` e `:1548`. [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
 
 ^learnkit-242679573
 T | 19/12 17:27 · base é o preço normal internacional, FOB; CIF é do II |
@@ -186,12 +202,33 @@ O | (D) o depositário, no extravio de mercadoria em armazém. |
 O | (E) o beneficiário do entreposto aduaneiro, ao receber a mercadoria para armazenar. |
 I | Você marcou B; gabarito C. Causa: chute. O II tem só três contribuintes: o importador, o destinatário de remessa postal indicado pelo remetente e o adquirente de mercadoria entrepostada. O encomendante predeterminado é responsável solidário, não contribuinte; transportador e depositário são responsáveis; o beneficiário do entreposto não é contribuinte, quem é contribuinte é o adquirente. Fonte: P2 - Legislação Aduaneira.md:1032-1035 (RA, arts. 104 a 106). [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] |
 
-^learnkit-828138916
-T | 19/12 17:48 · tributos normais; isenção só de AFRMM e CIDE |
-MCQ | A microempresa Beta, optante pelo Simples, importa mercadorias por via marítima. É correto afirmar que: |
-A | (B) paga os tributos da importação normalmente, mas fica isenta do AFRMM e da CIDE-Combustíveis. |
-O | (A) fica isenta de todos os tributos na importação. |
-O | (C) paga só o II, e os demais tributos vêm no DAS. |
-O | (D) fica isenta do II, mas paga o AFRMM. |
-O | (E) na exportação, fica isenta do Imposto de Exportação. |
-I | Você marcou C; gabarito B. Causa: chute. O Simples não alcança a importação: os tributos aduaneiros são cobrados normalmente, fora do DAS, com isenção só do AFRMM e da CIDE-Combustíveis (LC 123, art. 13, § 3º). Na exportação, a receita é segregada para reduzir o Simples, mas o IE incide normalmente. A alternativa C põe no DAS o que a lei deixa fora. Fonte: P2 - Legislação Aduaneira.md:2165 (LC 123/2006, art. 13, § 1º e § 3º). [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]] |
+T | 22/12 12:24 · CAMEX formula a política; câmbio é do BACEN |
+MCQ | Uma importadora tem quatro demandas: (1) licença para um produto sujeito a anuência; (2) despacho da carga; (3) dúvida sobre a regulação do mercado de câmbio; (4) proposta de mudança em diretriz da política de comércio exterior. **Cabe à CAMEX** tratar |
+A | (B) da demanda 4, apenas. |
+O | (A) da demanda 1, apenas. |
+O | (C) das demandas 1 e 4, apenas. |
+O | (D) das demandas 2 e 4, apenas. |
+O | (E) das demandas 3 e 4, apenas. |
+I | Você marcou E; gabarito B. Causa: chute. A CAMEX é o órgão de cúpula: formula e coordena a política de comércio exterior e não exerce nenhum dos três controles. Só a demanda 4 é dela. **(E)** acrescenta a demanda 3, mas a regulação do mercado de câmbio é controle cambial, do BACEN. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:124` e `:126` · PDF, p. 4–9. [[P2 - Legislação Aduaneira#Comércio exterior e os três controles: administrativo, aduaneiro e cambial]] |
+
+T | 22/12 12:24 · 3% é pelo porte, com ou sem Simples |
+MCQ | Uma indústria enquadrada como EPP, não optante pelo Simples Nacional, exporta manufaturado de fabricação própria e cumpre os requisitos do Reintegra. Pelas regras hoje em vigor, **é correto afirmar que** ela apura crédito de |
+A | (B) 3%, com uso por compensação ou por ressarcimento em espécie. |
+O | (A) 0,1%, pois o percentual de 3% exige a opção pelo Simples Nacional. |
+O | (C) 3%, com uso exclusivamente por compensação. |
+O | (D) 0,1%, com uso exclusivamente por ressarcimento em espécie. |
+O | (E) 3%, desde que exporte por comercial exportadora, que será a titular do crédito. |
+I | Você marcou A; gabarito B. Causa: chute. O percentual do Reintegra depende do porte: MEI, ME e EPP têm 3%, optantes ou não do Simples. O uso é por compensação ou ressarcimento em espécie. **(A)** cria uma condição que não existe: a opção pelo Simples. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:3284` e `:3330` · PDF, p. 209–211. [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]] |
+
+T | 22/12 12:24 · prazo conta do desembaraço de admissão, não do registro |
+MCQ | Sobre o REPEX, julgue as afirmativas como verdadeiras (V) ou falsas (F).
+( ) O prazo de vigência é de noventa dias, prorrogável uma única vez por igual período.
+( ) O prazo de vigência começa na data do registro da declaração de admissão.
+( ) O fornecimento de combustível a navio estrangeiro serve para comprovar a exportação exigida.
+As afirmativas são, **respectivamente**, |
+A | (D) V, F e F. |
+O | (A) V, V e F. |
+O | (B) F, V e V. |
+O | (C) V, F e V. |
+O | (E) F, F e V. |
+I | Você marcou A; gabarito D. O prazo do REPEX começa no desembaraço de admissão. **(A)** acerta a primeira e a terceira, mas aceita o registro da declaração como início do prazo. O registro tem outra função: é a data considerada para exigir os tributos suspensos quando o prazo é descumprido. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4915`, `:4916` e `:4925` · PDF, p. 15. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |

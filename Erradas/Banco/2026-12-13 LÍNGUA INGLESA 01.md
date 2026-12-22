@@ -18,9 +18,9 @@ conf: ""
 causa: "não sabia"
 nivel: "intermediário"
 lote: "R2"
-situacao: acertou depois
-volta_em: 2026-12-16
-erros_heading: 2
+situacao: dominado
+volta_em: 2026-12-29
+erros_heading: 5
 ---
 # taxing = desgastante, não tributável
 

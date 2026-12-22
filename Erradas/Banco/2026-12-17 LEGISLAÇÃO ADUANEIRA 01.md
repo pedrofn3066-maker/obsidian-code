@@ -18,9 +18,9 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-12-21
-erros_heading: 6
+situacao: ainda errando
+volta_em: 2026-12-23
+erros_heading: 7
 ---
 # prazo conta do desembaraço; tributos, do registro da admissão
 
