@@ -2531,6 +2531,91 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > **Como cobrou:** prazo/número — CTN art. 133, §§ 1º e 3º: sem sucessão na falência; produto depositado por 1 ano paga só extraconcursais/preferenciais ao tributário
 > **Lastro:** PDF p. 10 · [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q34]]
 
+### Substituição tributária: para trás, para frente e restituição
+- [ ] status [dom:: 0] [peso:: 3]
+
+*(Absorvido em 22/12/2026, item 12.5 do edital da RFB. Fonte: aula 7, Responsabilidade Tributária, versão SEFAZ-RS, p. 9–15, citada só pela página; as outras fontes vão indicadas.)*
+
+**Substituição × transferência:** as duas são responsabilidade; muda <mark style="background:#fff88f">quando o responsável passa a dever</mark>.
+
+| | Substituição (originária) | Transferência |
+| --- | --- | --- |
+| **Quando nasce para o responsável** | no fato gerador, ou até **antes** dele (p. 9) | só **depois** do fato gerador (p. 15) |
+| **Quem deve primeiro** | o responsável; o contribuinte fica substituído | o contribuinte; um fato posterior chama o responsável |
+| **Exemplos** | fonte pagadora que retém o IR; ICMS-ST | solidariedade, sucessão, terceiros |
+
+**Os dois sentidos da substituição:**
+
+| | Para trás (regressiva, antecedente) | Para frente (progressiva, consequente) |
+| --- | --- | --- |
+| **Quem é substituído** | quem está **atrás** na cadeia | quem está **na frente** na cadeia |
+| **Quem paga** | o elo **posterior** | o elo **anterior** |
+| **Efeito no pagamento** | <mark style="background:#fff88f">diferimento</mark> (paga depois) | <mark style="background:#fff88f">antecipação</mark> (paga antes) |
+| **Base de cálculo** | — | **presumida** |
+| **Previsão na CF** | não há | art. 150, § 7º |
+| **Exemplo** | frigorífico paga pelos pequenos criadores (p. 10) | montadora paga pela concessionária (p. 11) |
+
+- **Alcance da progressiva:** só <mark style="background:#fff88f">impostos e contribuições</mark>. ⚠️ **Não** alcança taxas nem contribuições de melhoria (p. 12).
+- **O que se antecipa** é o **pagamento**, não o fato gerador (p. 12).
+
+**Restituição na progressiva (p. 12–13):**
+
+| Situação | Consequência |
+| --- | --- |
+| O fato gerador presumido **não ocorre** | restituição **imediata e preferencial** da quantia paga (CF, art. 150, § 7º) |
+| Ocorre com base **menor** que a presumida | <mark style="background:#fff88f">restituição da diferença</mark>: ICMS (RE 593.849) e PIS/Cofins (RE 596.832) |
+
+⚠️ **Entendimento superado:** a ADI 1.851 tratava o fato gerador presumido como definitivo e negava a diferença (p. 13).
+
+**Que lei exige (Tema 456, RE 598.677; p. 14–15):**
+
+| Regime do ICMS | Quem paga | Exigência |
+| --- | --- | --- |
+| Antecipação **sem** substituição | o próprio contribuinte | **lei em sentido estrito** (decreto não basta) |
+| Substituição **progressiva** | o responsável | **lei complementar federal** (CF, art. 155, § 2º, XII, "b") |
+
+> [!quote]- Texto literal: CF, art. 150, § 7º, e art. 155, § 2º, XII, "b" (p. 12 e 14)
+> § 7º A lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição, cujo fato gerador deva ocorrer posteriormente, assegurada a imediata e preferencial restituição da quantia paga, caso não se realize o fato gerador presumido.
+>
+> XII - cabe à lei complementar: (...) b) dispor sobre substituição tributária;
+
+> [!quote]- Teses do STF, como reproduzidas na aula (p. 13 e 14)
+> **RE 593.849:** "É devida a restituição da diferença do Imposto sobre Circulação de Mercadorias e Serviços – ICMS pago a mais no regime de substituição tributária para a frente se a base de cálculo efetiva da operação for inferior à presumida."
+>
+> **RE 596.832:** "é devida a restituição da diferença das contribuições para o Programa de Integração Social – PIS e para o Financiamento da Seguridade Social – Cofins recolhidas a mais, no regime de substituição tributária, se a base de cálculo efetiva das operações for inferior à presumida."
+>
+> **Tema 456 (RE 598.677):** "A antecipação, sem substituição tributária, do pagamento do ICMS para momento anterior à ocorrência do fato gerador necessita de lei em sentido estrito. A substituição tributária progressiva do ICMS reclama previsão em lei complementar federal."
+
+> [!warning]- Conferência pendente
+> - **Teses:** vêm da aula e do Resumo de Jurisprudência; os acórdãos não foram conferidos.
+> - **Aparente conflito:** a **ADI 5.702/RS** (Info 1073) aceitou que **lei ordinária estadual**, regulamentada por decreto, institua hipótese de substituição do ICMS para o atacadista nas operações subsequentes (Resumo de Jurisprudência, p. 32). O Tema 456 pede lei complementar federal. As fontes do cofre não explicam como os dois convivem.
+> - **Base real maior que a presumida:** a aula responde "sim" ao pagamento complementar (p. 13), mas as duas teses acima só tratam da restituição.
+
+> [!tip]- Lupa: quem é o substituído?
+> **A ideia em uma frase:** o nome diz onde está quem **sai** da cobrança: para trás, sai quem está atrás; para frente, sai quem está na frente.
+> **Passo a passo (exemplo ilustrativo (sem lastro) nos valores):**
+> 1. A montadora vende o carro à concessionária e já paga o ICMS da revenda, com base presumida de R$ 100 mil.
+> 2. A concessionária revende por R$ 90 mil: cabe restituir o ICMS sobre os R$ 10 mil de diferença.
+> 3. Se o carro não for revendido, o fato gerador presumido não ocorreu: restitui-se tudo o que foi pago por aquela revenda.
+> **O erro clássico:** achar que "para frente" quer dizer que quem está na frente paga. É o contrário: ele é o substituído.
+
+> [!tip]- Lupa: liminar reformada (você errou em 28/10)
+> **Regra (REsp 887.585/RS):** o substituto recolheu a menos <span class="g-cond">por ordem judicial</span>, sem dolo nem culpa. Reformada a liminar, o Fisco cobra a diferença <mark style="background:#fff88f">só do substituído</mark>, dentro do prazo decadencial.
+> **Por quê:** o substituto já não teria como repassar o ônus.
+> **O erro clássico:** concluir que o crédito desaparece porque houve decisão judicial. Ele só não é cobrado do substituto.
+> **Lastro:** FCC 2015 · TJ-PE (TEC #265176), em [[ERRO DIREITO TRIBUTÁRIO#💭 Dúvidas respondidas]]
+
+> [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q65 (gab. A · oficial, definitivo)
+> **Como cobrou:** a empresa substituída revendeu por preço 10% menor que a base presumida. **Não se aplica o art. 166 do CTN** à restituição da diferença (Tema 1.191/STJ).
+> **A armadilha:** chamar de "indevido" o pagamento anterior. Ele era devido quando foi feito; o direito à diferença nasce com a venda final.
+> **Lastro:** [[FGV 2025 - CAGE-RS - Auditor do Estado (Tarde)#Q65]]
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Responsabilidade Tributária]]: art. 128 do CTN, a base legal do responsável, com as formas exclusiva e supletiva.
+> - [[P2 - Direito Tributário#Art. 150, §§ 1º a 7º (CF/88)]]: o § 7º junto dos demais parágrafos.
+> - [[P2 - Direito Tributário#ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)]]: o Tema 456 e o diferimento, que não é benefício fiscal.
+> - [[P2 - Direito Tributário#Restituição (arts. 165 a 169)]]: o art. 166, que aqui não se aplica.
+
 ### Sucessão empresarial, denúncia espontânea e responsabilidade do sócio
 
 > *(Resumo Responsabilidade Tributária, p. 5–59)*
@@ -9508,6 +9593,42 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 **Art. 116, Parágrafo único do CTN:**
 "Parágrafo único. A autoridade administrativa poderá desconsiderar atos ou negócios jurídicos praticados com a finalidade de dissimular a ocorrência do fato gerador do tributo ou a natureza dos elementos constitutivos da obrigação tributária, **observados os procedimentos a serem estabelecidos em lei %%ordinária%%**."
 - O **Supremo Tribunal Federal (STF)**, ao julgar a **ADI 2.446**, confirmou a constitucionalidade do dispositivo, mas fixou o entendimento de que se trata de uma **norma de eficácia limitada**. Isso significa que o parágrafo único **não é autoaplicável**: cada ente federativo (União, Estados, Distrito Federal e Municípios) deve obrigatoriamente editar uma **lei ordinária específica** para regulamentar o procedimento de desconsideração antes que a fiscalização possa aplicá-lo.
+### Abuso de formas: elisão × evasão × elusão e propósito negocial
+- [ ] status [dom:: 0] [peso:: 3]
+
+*(Absorvido em 22/12/2026, item 23.2 do edital da RFB. Fontes: PDF 7 de Direito Tributário, p. 24–26, e Discursivas, aula 5, p. 80–81.)*
+
+| | Elisão | Evasão | Elusão (elisão ineficaz) |
+| --- | --- | --- | --- |
+| **O que é** | economia **lícita** de tributo | redução **ilícita**: omissão, fraude, sonegação ou simulação | forma jurídica **lícita usada de modo artificial**, sem finalidade negocial |
+| **Quando** | em regra, **antes** do fato gerador | em regra, **depois** (ou ao mesmo tempo) do fato gerador | o fato gerador é dissimulado por um negócio de fachada |
+| **Exemplo** | escolher entre Simples, lucro presumido e lucro real | inflar despesas médicas na declaração do IR | criar e extinguir uma PJ só para não pagar ITBI |
+
+- **Abuso de formas:** é o nome que os autores dão à <mark style="background:#fff88f">elusão</mark>: altera-se a **forma** do negócio para esconder a **essência** dele (PDF 7, p. 24).
+- **Simulação × dissimulação:** na **simulação**, declara-se um negócio que não corresponde ao que se faz; na **dissimulação**, <mark style="background:#fff88f">oculta-se o negócio verdadeiro</mark> sob outro aparente. Pelo art. 167 do Código Civil, o simulado é nulo e o dissimulado subsiste, se válido na substância e na forma (Discursivas, p. 80).
+- **Propósito negocial (*business purpose test*):** teoria do direito norte-americano que pergunta se a operação tem razão econômica própria ou só fiscal. Indícios de falta: nenhum empregado, nenhuma nota emitida, movimentação restrita ao valor do negócio (PDF 7, p. 26). ⚠️ Seu uso em operações **sem simulação** é controvertido (Discursivas, p. 80).
+- ⚠️ **"Norma geral antielisão"** é nome impróprio do art. 116, parágrafo único: a elisão é lícita, e o alvo é a **dissimulação** (PDF 7, p. 25).
+- **Efeito:** a autoridade <mark style="background:#fff88f">desconsidera o negócio só para fins tributários; não o desconstitui</mark>. Entre as partes, ele continua valendo (PDF 7, p. 26).
+- **Limites (ADI 2.446):** a norma é constitucional, mas **não autoriza** cobrar tributo por **analogia** nem por **interpretação econômica** (PDF 7, p. 26). No CTN, a analogia não pode exigir tributo não previsto em lei (art. 108, § 1º).
+- **Sem a lei ordinária, o Fisco fica parado?** Não quando há **simulação provada**: o art. 149, VII, do CTN já autoriza o lançamento de ofício em caso de dolo, fraude ou simulação (Discursivas, p. 80).
+
+> [!warning]- Conferência pendente: ADI 2.446
+> O alcance da decisão vem dos dois PDFs. O site do STF bloqueou a leitura em 21/12/2026, e o acórdão não foi conferido.
+
+> [!tip]- Lupa: a venda do terreno disfarçada de sociedade
+> **A ideia em uma frase:** na elisão você escolhe um caminho real mais barato; no abuso de formas você monta um caminho de fachada para chegar ao mesmo lugar.
+> **Passo a passo (exemplo do PDF 7, p. 25):**
+> 1. João quer vender um terreno a Maria, e o ITBI seria alto.
+> 2. Criam uma empresa: João entra com o terreno; Maria, com o dinheiro.
+> 3. Pouco depois a extinguem: João sai com o dinheiro; Maria, com o terreno.
+> 4. **Forma:** constituição e extinção de PJ. **Essência:** compra e venda do imóvel, que é o fato gerador dissimulado.
+> **O erro clássico:** chamar isso de elisão porque cada ato, isolado, é lícito; ou dizer que o Fisco **anula** o negócio entre as partes.
+
+> [!info]- Ponte
+> - [[P2 - Direito Tributário#Fato Gerador (arts. 114 a 118 do CTN)]]: texto literal do art. 116, parágrafo único, e o art. 118 (abstrai-se a validade do ato).
+> - [[P2 - Direito Tributário#Interpretação e Integração da Legislação Tributária (arts. 107 a 112 do CTN);]]: o limite da analogia.
+> - [[P2 - Direito Tributário#Lançamento]]: o lançamento de ofício.
+
 ## Reforma Tributária: EC 132/2023, LC 214/2025 e LC 227/2026
 - [ ] status [dom:: 3] [peso:: 3]
 

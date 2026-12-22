@@ -9,7 +9,8 @@ edital-verticalizado.py — o edital da RFB (Auditor-Fiscal) item a item, pintad
 
 Lê:
   RFB/Edital 2026 - Conteúdo programático.md   itens do Anexo I (um por linha, "- **1.2.3** texto")
-  RFB/Edital - domínio manual.md                ajustes à mão (tabela Disciplina | Item | Nível), vencem o automático
+  RFB/Edital - domínio manual.md                ajustes à mão, vencem o automático: tabela Disciplina | Item | Nível e
+                                                tabela Disciplina | Item | [[Nota#Heading]] (onde o item está)
   MATERIAS/ + Questoes/Diario                    pelo PY/plano-dia.py (mesmo casamento de heading e de caderno)
 Escreve só RFB/Edital verticalizado.md e Painel/dados/edital-rfb.json (`historico`, uma linha por dia, e `sem_teste`,
 os headings com item do edital ainda sem questão, que o PY/plano-dia.py usa para ordenar os tópicos).
@@ -163,6 +164,18 @@ def ler_manual():
         c = [x.strip() for x in l.strip().strip("|").split("|")]
         if len(c) >= 3 and re.fullmatch(r"[\d.]+", c[1]) and re.fullmatch(r"[0-5]", c[2]):
             out.append((nfc(c[0]).lower(), c[1].strip("."), int(c[2])))
+    return out
+
+
+def ler_ligacoes():
+    """[(disciplina normalizada, item, nota, heading)] da seção "Ligações à mão" da mesma nota: dizem em que heading está o
+    item, quando o título não se parece com o texto do edital. O nível continua vindo das questões do heading."""
+    out = []
+    if MANUAL.exists():
+        for l in MANUAL.read_text(encoding="utf-8").split("\n"):
+            m = re.match(r"\|\s*([^|]+?)\s*\|\s*([\d.]+)\s*\|\s*\[\[([^#\]|]+)#(.+?)\]\]\s*\|", nfc(l))
+            if m:
+                out.append((m[1].lower(), m[2].strip("."), m[3].strip(), m[4].strip()))
     return out
 
 
@@ -365,13 +378,27 @@ def calcular(pd, pr, hoje, cadernos, incid, manual, casamentos=None):
     discs = ler_edital()
     if len(discs) != len(pr.DISCIPLINAS):
         sys.exit(f"edital com {len(discs)} disciplinas, painel-rfb.py com {len(pr.DISCIPLINAS)}: alinhe as duas listas")
-    resumo = []
+    resumo, ligacoes, de_fora = [], ler_ligacoes(), {}
     for d, (nome_pr, modulo, notas) in zip(discs, pr.DISCIPLINAS):
         heads = headings_da_disciplina(pd, notas + EXTRAS.get(nome_pr, []), cadernos, hoje, provas)
         df = {}
         for h in heads:
             for t in h["tok"]:
                 df[t] = df.get(t, 0) + 1
+        fixos = {}
+        for disc, num, nota, titulo in ligacoes:
+            if not nfc(d["nome"]).lower().startswith(disc):
+                continue
+            cand = [h for h in heads if nfc(h["nota"]) == nota]
+            if not cand:   # heading de nota de outra disciplina (ex.: Auditoria → Contabilidade Avançada)
+                if nota not in de_fora:
+                    de_fora[nota] = headings_da_disciplina(pd, [nota], cadernos, hoje, provas)
+                cand = de_fora[nota]
+            alvo = next((h for h in cand if h["chave"] == pd.chave_heading(titulo)), None)
+            if alvo:
+                fixos[num] = alvo
+            else:
+                print(f"ATENÇÃO: ligação à mão sem heading: {d['nome']} {num} → {nota}#{titulo}", file=sys.stderr)
         pais = {}
         for it in d["itens"]:
             pai_num = it["num"].rsplit(".", 1)[0] if "." in it["num"] else None
@@ -389,6 +416,8 @@ def calcular(pd, pr, hoje, cadernos, incid, manual, casamentos=None):
                              pai["heading"]["nota"] if pai and pai["heading"] else None)
                 if s < 0.7:
                     h, s = None, 0.0   # "Participações Societárias" não é "Participações Estatutárias nos Lucros"
+            if it["num"] in fixos:
+                h, s = fixos[it["num"]], 9.0
             it["heading"], it["score"], it["herdado"] = h, s, False
             if h is None and pai and pai["heading"]:
                 it["heading"], it["herdado"] = pai["heading"], True
@@ -515,7 +544,14 @@ def main():
                 k = (it["heading"]["nota"], it["heading"]["chave"])
                 sem_teste[k] = sem_teste.get(k, 0) + 1
     DADOS.parent.mkdir(parents=True, exist_ok=True)
-    DADOS.write_text(json.dumps({"gerado": hoje.isoformat(), "sem_teste": [[n, k, q] for (n, k), q in sorted(sem_teste.items())],
+    # linha do 00 INÍCIO: itens de peso 2 sem questão, cota e ritmo por semana, e as disciplinas que não fecham no prazo
+    _, prazo_p2 = prazo_da_cota(pd, hoje)
+    t2 = [x for x in cotas(resumo, historico, hoje, prazo_p2) if x[2] == 2]
+    ritmos = [x[5] for x in t2 if x[5] is not None]
+    cota_p2 = {"falta": sum(x[3] for x in t2), "cota": math.ceil(sum(x[4] for x in t2)), "prazo": prazo_p2.isoformat(),
+               "ritmo": round(sum(ritmos)) if ritmos else None,
+               "atrasadas": [x[0] for x in t2 if ritmos and x[3] and (x[6] is None or x[6] > prazo_p2)]}
+    DADOS.write_text(json.dumps({"gerado": hoje.isoformat(), "cota": cota_p2, "sem_teste": [[n, k, q] for (n, k), q in sorted(sem_teste.items())],
                                  "historico": historico}, ensure_ascii=False, indent=1),
                      encoding="utf-8")
 

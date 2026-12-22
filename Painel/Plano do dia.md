@@ -50,6 +50,10 @@ Onde este texto divergir das seções mais antigas abaixo, vale o que está aqui
 - **Intervalo com data de prova.** Nenhuma revisão passa de um terço dos dias que faltam. O prazo conta do último teste, não da última edição da nota.
 - **"Conteúdo novo"** exige 20% das linhas do heading escritas depois do último teste (grifo e correção de uma linha não contam).
 
+## Tópico travado (desde 21/12/2026)
+
+Item com **🧱 Travado** (3 erros nas últimas 6 respostas do tópico, regra do `PY/destravar.py`) pede explicação por outro caminho, não mais questão: o `/slot` oferece antes da bateria. A lista fica no [[Revisar hoje]].
+
 ## Leitura do dia (desde 11/12/2026)
 
 > [!info] Desde 21/12/2026

@@ -120,12 +120,12 @@ Metas guardadas (lidas na próxima regeração; o fechamento só guarda a semana
   {
    "semana": "2026-12-21",
    "gerado_em": "2026-12-20",
-   "questoes": 860,
-   "novos": 48,
+   "questoes": 865,
+   "novos": 47,
    "blocos": {
     "Adm. e Governança": 25,
     "Auditoria": 80,
-    "Cont. Geral e Pública": 45,
+    "Cont. Geral e Pública": 35,
     "Const./Adm./Civil/Penal": 60,
     "Mat. Fin./Estat./RLM": 25,
     "Língua Inglesa": 20,
@@ -133,12 +133,12 @@ Metas guardadas (lidas na próxima regeração; o fechamento só guarda a semana
     "Economia": 10,
     "Finanças Públicas": 15,
     "Comércio Internacional": 95,
-    "Cont. Avançada e de Custos": 45,
+    "Cont. Avançada e de Custos": 35,
     "Direito Previdenciário": 80,
     "Direito Tributário": 105,
     "Fluência de Dados": 35,
     "Legislação Aduaneira": 130,
-    "Legislação Tributária Federal": 70
+    "Legislação Tributária Federal": 95
    }
   }
  ]

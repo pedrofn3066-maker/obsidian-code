@@ -1287,8 +1287,31 @@ def agenda_do_slot(s, a, limite=None):
     return rotulo_agenda(a, limite) + (f" → “{cmd}”" if cmd else "")
 
 
+_travados = None
+
+
+def travado(u, hoje):
+    """O tópico está travado pela regra do PY/destravar.py (3 erros nas últimas 6 respostas)?"""
+    global _travados
+    if _travados is None:
+        try:
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("destravar_pd", Path(__file__).with_name("destravar.py"))
+            dv = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(dv)
+            _travados = {(chave(t["nota"]), chave_heading(t["heading"])) for t in dv.travas(hoje)
+                         if t["sit"] in ("travou", "não resolveu")}
+        except Exception as e:  # o plano não pode cair por causa disto
+            print(f"aviso: travas indisponíveis ({e})", file=sys.stderr)
+            _travados = set()
+    return bool(u.heading) and (chave(u.heading[0].stem), chave_heading(u.heading[3])) in _travados
+
+
 def metodo(acao, u, slot, hoje):
     """Qual skill usar no item: questões e revisão pela /slot; heading sem texto pela /absorver-pdf."""
+    if acao != "ler" and travado(u, hoje):
+        return (f" 🧱 Travado: mais questão agora não resolve. “/slot {slot}” oferece a explicação por outro caminho "
+                "antes da bateria.")
     if acao == "ler":
         return " Sem texto no heading: traga a fonte com /absorver-pdf (chip Material); ele propõe antes de escrever."
     if acao == "questoes":

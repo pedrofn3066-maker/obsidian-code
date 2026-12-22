@@ -47,6 +47,8 @@ if (!gerado.startsWith(hojeBR)) {
   el(`<div class="nx-alerta"><div><b>A fila não é de hoje</b><small>Gerada em ${gerado || "?"}. Atualize e reabra esta nota; até lá a lista é a desse dia.</small></div><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Atualizar</a></div>`);
 }
 
+// 🧱 Travados (PY/destravar.py; o registro de cada lote atualiza)
+const trav = linhas(sec("🧱"));
 // ① Ilusões de saber
 const ilu = linhas(sec("🎯"));
 // ② Reler / ③ Refazer / ④ Esquecimento
@@ -55,12 +57,21 @@ const refazer = linhas(sec("2."));
 const esq = linhas(sec("3.")).sort((a, b) => parseFloat(b.peso) - parseFloat(a.peso));
 
 const MAX = 6; // ③ mostra os primeiros; o resto fica fechado e volta nos próximos dias
-const total = ilu.length * 2 + reler.length * 5 + Math.min(MAX, refazer.length) * 5;
+const total = Math.min(2, trav.length) * 10 + ilu.length * 2 + reler.length * 5 + Math.min(MAX, refazer.length) * 5;
 const card = (n, rot, alerta) => `<div class="nx-card"><div class="nx-num ${alerta && n ? "alerta" : ""}">${n}</div><div class="nx-rot">${rot}</div></div>`;
-el(`<div class="nx-cards">${card(ilu.length, "① Ilusões de saber", true)}${card(reler.length, "② Reler antes")}${card(refazer.length, "③ Refazer questões")}${card("~" + total + " min", "① a ③ hoje")}</div>`);
+el(`<div class="nx-cards">${trav.length ? card(trav.length, "🧱 Travados", true) : ""}${card(ilu.length, "① Ilusões de saber", true)}${card(reler.length, "② Reler antes")}${card(refazer.length, "③ Refazer questões")}${card("~" + total + " min", "hoje, até o ③")}</div>`);
+
+if (trav.length) {
+  const nota = "Painel/Dia/Destravar " + hojeD.toFormat("yyyy-MM-dd");
+  const tem = app.vault.getAbstractFileByPath(nota + ".md");
+  const item = (r) => `${link(r.alvo)}: ${corta(r.pq, 110)}`;
+  md.push(`> [!passo|agora] 🧱 Destravar primeiro · ~10 min cada, no máximo 2 hoje\n> Errei 3 das últimas 6. Mais questão não resolve: peça **me destrava em** e o tópico, no \`/revisao\` ou no \`/slot\`.${tem ? ` Já explicados hoje: [[${nota}|abrir a nota]].` : ""}\n>\n` +
+    trav.slice(0, 2).map((r) => `> - ${item(r)}`).join("\n") +
+    (trav.length > 2 ? `\n>\n> > [!passo|ignorar]- Mais ${trav.length - 2}, para os próximos dias\n` + trav.slice(2).map((r) => `> > - ${item(r)}`).join("\n") : ""));
+}
 
 if (ilu.length) {
-  md.push(`> [!passo|agora] ① Agora · ~${ilu.length * 2} min · digite \`/revisao\`\n> Errei achando que sabia. A \`/revisao\` começa por estes.\n>\n` +
+  md.push(`> [!passo|agora] ① Agora · ~${ilu.length * 2} min · digite \`/revisao\`\n> Errei achando que sabia.${trav.length ? "" : " A \`/revisao\` começa por estes."}\n>\n` +
     ilu.map((r) => `> - ${link(r.alvo)}: ${corta(r.resto.replace(/^—\s*/, ""), 90)}`).join("\n"));
 } else {
   md.push("> [!passo|agora] ① Nenhuma ilusão de saber esperando. Pode ir direto ao ②.");
@@ -119,12 +130,13 @@ dv.paragraph(md.join("\n\n"));
 ```
 
 > [!passo|ignorar]- O que é cada coisa
+> - **Travado:** 3 erros nas últimas 6 respostas do tópico, sem contar desatenção. Sai da lista quando é explicado; volta se os erros continuarem.
 > - **Ilusão de saber:** você respondeu com `!` (certeza) e errou. Vai primeiro porque, sem treino, você repete o erro com a mesma confiança na prova.
 > - **Reler × refazer:** a diferença está no tipo do erro. Errou por **não saber** (`desconhecimento`, ou menos de 60% de acerto) → reler o heading antes. Errou por **atenção**, com a correção já escrita → só refazer questões.
 > - **Esfriando:** tópico que passou do intervalo da escada (1/2/4/7/15/30/60 dias, de `PY/espacamento.py`) sem ser visto.
 > - **Peso:** quanto o tópico vale no edital, pelo checklist VINTEUM da nota.
-> - **Cores:** dourado é para fazer agora (① a ③), oliva é para quando der (④ a ⑥), cinza não precisa abrir.
-> - **Tempo (~):** estimativa grosseira deste painel: 2 min por ilusão e 5 min por tópico de ② e ③.
+> - **Cores:** dourado é para fazer agora (🧱 a ③), oliva é para quando der (④ a ⑥), cinza não precisa abrir.
+> - **Tempo (~):** estimativa grosseira deste painel: 10 min por destravada (até 2), 2 min por ilusão e 5 min por tópico de ② e ③.
 > - **De onde vem:** tudo sai da [[Fila de revisão por tópico]] e da [[Agenda de releitura]], que os scripts regeram (o 📅 Plano do dia regera as duas quando são de outro dia). A **[[Agenda]]** é outra coisa: o recado da última aula de cada matéria, para quando a matéria cair no slot.
 
 > [!pilulas] Ir para

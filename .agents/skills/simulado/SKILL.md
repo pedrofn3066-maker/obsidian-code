@@ -55,6 +55,7 @@ Aceite também tudo numa linha (`1 A! 2 D 3 B?`). Nunca mostre gabarito no molde
 
 ## Passo 3 — corrigir, registrar, triar (a cada parte)
 
+- **Travas** (`🧱 DESTRAVAR` no relato): nada durante a prova. Guarde e liste no fim, junto da *→ /aula* (`_shared/destravar.md`).
 - **Ordem fixa** do Passo 5 da `/aula`: primeiro o registro (sem texto); depois uma mensagem só de texto com a correção. Nunca `AskUserQuestion` na vez da correção.
 - **Registro:** um comando para a parte. Em cada item, `questao` = a chave do sorteio; `nivel` pelo tamanho (curta = iniciante, média = intermediário, grande = avançado); `heading` no `###` mais específico onde o conceito está escrito; conceito que já está no log volta com a redação exata (`python3 PY/aula-fila.py "<nota>" "<heading>"`). Questão grande que cobra dois pontos de headings diferentes entra como combinado (`pontos`).
 - **Correção pelo conteúdo:** certa sem chute, uma linha. Certa com `?`, errada ou `certa-motivo-errado`: o **conceito** em uma frase, `X → Y`, o que a alternativa marcada trocou e a fonte (`nota:linha` e dispositivo). Na grande, mostre a conta ou o passo em que ele saiu do caminho.

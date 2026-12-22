@@ -12,6 +12,8 @@ Não inventa critério: junta o que já existe.
     `dom`) e o remédio do `erro_tipo` (reler antes, refazer sem reler, bateria curta).
   - PY/aula-fila.py: por conceito do log da /aula, o que volta hoje, as ilusões de saber (🎯 certeza e errou),
     os dominados que vencem e os reincidentes do caderno ainda sem treino.
+  - PY/destravar.py: os tópicos travados (3 erros nas últimas 6 respostas), que saem de reler/refazer. O registro de
+    cada lote atualiza só essa seção.
 A skill /revisao lê este painel no Passo 2. O painel só lista headings e conceitos; não escreve em MATERIAS/.
 """
 import argparse
@@ -37,6 +39,7 @@ def carregar_modulo(nome, arquivo):
 
 pd = carregar_modulo("plano_dia", "plano-dia.py")
 af = carregar_modulo("aula_fila", "aula-fila.py")
+dv = carregar_modulo("destravar", "destravar.py")
 
 
 def pares_do_rs():
@@ -116,12 +119,17 @@ def montar(hoje, maximo):
 
     def classe(item):
         txt = " ".join(item[5])
+        if "não releia" in txt:      # desatenção: contém "releia", mas o remédio é o contrário
+            return "refazer"
         if item[0] == "ler" or "releia" in txt:
             return "reler"
         if "desatenção" in txt or "refaça questões" in txt or "bateria" in txt:
             return "refazer"
         return "esquecimento"
 
+    sec_travas, n_travas, travados = dv.secao_fila(hoje)
+    # travado sai de reler/refazer: o remédio dele é outro, e na lista dobraria
+    revisar = [x for x in revisar if (af.norm(x[2]), af.norm(x[3])) not in travados]
     revisar.sort(key=lambda x: -x[1])
     reler = [x for x in revisar if classe(x) == "reler"]
     refazer = [x for x in revisar if classe(x) == "refazer"]
@@ -140,10 +148,11 @@ def montar(hoje, maximo):
          "Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo "
          "`dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de "
          "saber, dominados que vencem). Só as notas de MATERIAS/; RS, Santos e Bahia ficam de fora.", "",
-         f"**Hoje ({hoje.strftime('%d/%m/%Y')}):** {len(ilusoes)} ilusão(ões) de saber · {len(reler)} tópico(s) para "
+         f"**Hoje ({hoje.strftime('%d/%m/%Y')}):** {n_travas} tópico(s) travado(s) · {len(ilusoes)} ilusão(ões) de saber · {len(reler)} tópico(s) para "
          f"reler · {len(refazer)} para refazer · {len(esquec)} por esquecimento · {len(voltam)} conceito(s) voltam "
          f"hoje · {len(dom_vencem)} dominado(s) vencem.", ""]
 
+    L += sec_travas.rstrip("\n").split("\n") + [""]
     L += ["## 🎯 Ilusão de saber (errou com certeza) — vão primeiro", ""]
     if ilusoes:
         L += ["| Conceito | Histórico |", "| --- | --- |"]

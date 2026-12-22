@@ -1,12 +1,1671 @@
 {
- "gerado": "2026-12-20",
+ "gerado": "2026-12-22",
+ "cota": {
+  "falta": 196,
+  "cota": 27,
+  "prazo": "2027-02-12",
+  "ritmo": 43,
+  "atrasadas": [
+   "Legislação Tributária",
+   "Direito Tributário",
+   "Contabilidade Geral e Avançada",
+   "Auditoria"
+  ]
+ },
+ "sem_teste": [
+  [
+   "P1 - Administração Geral",
+   "abordagens para administrar conflitos",
+   3
+  ],
+  [
+   "P1 - Administração Geral",
+   "canais de atendimento",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "clima e cultura organizacional",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "controle por nivel: estrategico, tatico e operacional",
+   2
+  ],
+  [
+   "P1 - Administração Geral",
+   "direcao",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "equilibrio organizacional",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "equipes de trabalho e grupo × equipe",
+   2
+  ],
+  [
+   "P1 - Administração Geral",
+   "etapas, mapeamento de competencias (gap) e integracao com a gestao de pessoas",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "gestao de pessoas",
+   4
+  ],
+  [
+   "P1 - Administração Geral",
+   "processo organizacional e funcao administrativa",
+   4
+  ],
+  [
+   "P1 - Administração Geral",
+   "resumo processo organizacional e funcao administrativa",
+   3
+  ],
+  [
+   "P1 - Administração Geral",
+   "teoria classica (fayol)",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "teoria comportamental (behaviorista)",
+   2
+  ],
+  [
+   "P1 - Administração Geral",
+   "teoria das relacoes humanas",
+   1
+  ],
+  [
+   "P1 - Administração Geral",
+   "vantagens, etapas e niveis do planejamento",
+   1
+  ],
+  [
+   "P1 - Administração e Governança Pública",
+   "administracao e governanca publica",
+   7
+  ],
+  [
+   "P1 - Administração e Governança Pública",
+   "diretrizes e mecanismos da governanca",
+   1
+  ],
+  [
+   "P1 - Administração e Governança Pública",
+   "funcoes da governanca × atividades de gestao",
+   1
+  ],
+  [
+   "P1 - Administração e Governança Pública",
+   "governo digital e inovacao no setor publico",
+   7
+  ],
+  [
+   "P1 - Administração e Governança Pública",
+   "mudancas institucionais e da administracao gerencial: conselhos, organizacoes sociais, oscips, agencia reguladora, agencia executiva, consorcios publicos",
+   8
+  ],
+  [
+   "P1 - Administração e Governança Pública",
+   "objetivos da gpr e valor publico",
+   1
+  ],
+  [
+   "P1 - Administração e Governança Pública",
+   "planejamento estrategico e indicadores de desempenho",
+   1
+  ],
+  [
+   "P1 - Administração e Governança Pública",
+   "reformas de 1808 a 1930: patrimonialismo e coronelismo",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "administracao publica na cf/88 e principios",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "afastamentos: cessao, estudo e pos-graduacao (arts. 93 a 96-a)",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "autarquias: conceito, criacao, controle e regime juridico",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "centralizacao e descentralizacao da atividade administrativa do estado. administracao publica direta e indireta",
+   2
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "consorcios publicos (lei no 11.107/2005)",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "desapropriacao: especies, bens e competencia",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "deveres e proibicoes (arts. 116 e 117)",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "diferencas entre empresa publica e sociedade de economia mista",
+   2
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "direito de peticao (arts. 104 a 115)",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "disposicoes preliminares, concurso e requisitos de investidura (arts. 1o a 12)",
+   2
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "estatais: regime hibrido (controle, responsabilidade, bens, falencia, tributos e prescricao)",
+   4
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "fundacoes publicas (direito publico e direito privado)",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "intervencao do estado na propriedade",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "ocupacao temporaria e limitacao administrativa",
+   2
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "organizacoes sociais (lei 9.637/1998)",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "orgaos publicos: teorias, capacidade processual, criacao e classificacoes",
+   3
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "poderes e deveres administrativos; poder de policia",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "redistribuicao e substituicao (arts. 37 a 39)",
+   2
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "remocao e mandato (arts. 36 e 94)",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "requisicao administrativa (cf, art. 5o, xxv)",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "servidao administrativa",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "sindicancia e afastamento preventivo (arts. 143 a 147)",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "terceiro setor e entidades paraestatais",
+   2
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "tombamento (dl 25/1937)",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "uso de bem publico: faixa de dominio e direito real de uso",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "vacancia (arts. 33 a 35)",
+   1
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "vantagens: indenizacoes (art. 51)",
+   2
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "vencimento, remuneracao e vantagens (arts. 40 a 50)",
+   2
+  ],
+  [
+   "P1 - Direito Administrativo",
+   "vicios do ato administrativo",
+   2
+  ],
+  [
+   "P1 - Direito Constitucional",
+   "competencias do stf, stj, justica federal e demais justicas (arts. 101 a 126)",
+   3
+  ],
+  [
+   "P1 - Direito Constitucional",
+   "complemento doutrinario: novas concepcoes, estrutura e classificacoes avancadas (2. aula 01 - teoria geral da constit, pp. 3–34)",
+   2
+  ],
+  [
+   "P1 - Direito Constitucional",
+   "disposicao geral da ordem social (art. 193)",
+   1
+  ],
+  [
+   "P1 - Direito Constitucional",
+   "estado de defesa (art. 136)",
+   1
+  ],
+  [
+   "P1 - Direito Constitucional",
+   "funcoes essenciais a justica (arts. 127 a 135)",
+   1
+  ],
+  [
+   "P1 - Direito Constitucional",
+   "hierarquia das normas, tratados de direitos humanos e elementos da constituicao",
+   1
+  ],
+  [
+   "P1 - Direito Constitucional",
+   "historico das constituicoes no brasil",
+   1
+  ],
+  [
+   "P1 - Direito Constitucional",
+   "ordem economica e financeira (art. 170 a 192)",
+   1
+  ],
+  [
+   "P1 - Direito Constitucional",
+   "poder constituinte",
+   1
+  ],
+  [
+   "P1 - Estatística",
+   "estimacao pontual: propriedades e metodos",
+   1
+  ],
+  [
+   "P1 - Estatística",
+   "poder do teste e funcao potencia",
+   1
+  ],
+  [
+   "P1 - Estatística",
+   "regressao linear multipla, variaveis dummy e regressao logistica",
+   4
+  ],
+  [
+   "P1 - Estatística",
+   "regressao linear simples",
+   1
+  ],
+  [
+   "P1 - Estatística",
+   "series temporais",
+   4
+  ],
+  [
+   "P1 - Língua Inglesa",
+   "voz ativa e voz passiva: to be + participio, agente, quadro por tempo verbal e identificacao em texto (fgv)",
+   1
+  ],
+  [
+   "P1 - Língua Portuguesa",
+   "conjuncoes coordenativas, subordinativas e polissemia de conectivos",
+   1
+  ],
+  [
+   "P1 - Língua Portuguesa",
+   "descricao e injuncao",
+   1
+  ],
+  [
+   "P1 - Língua Portuguesa",
+   "dissertacao: expositiva × argumentativa, estrutura e estrategias",
+   1
+  ],
+  [
+   "P1 - Língua Portuguesa",
+   "formacao de palavras: derivacao, composicao, radicais e afixos",
+   1
+  ],
+  [
+   "P1 - Língua Portuguesa",
+   "narracao, foco narrativo e conversao de discurso",
+   1
+  ],
+  [
+   "P1 - Língua Portuguesa",
+   "ortografia e acentuacao grafica",
+   3
+  ],
+  [
+   "P1 - Língua Portuguesa",
+   "regras de posicao dos pronomes obliquos atonos",
+   1
+  ],
+  [
+   "P1 - Língua Portuguesa",
+   "tipologia e genero textual",
+   1
+  ],
+  [
+   "P1 - Língua Portuguesa",
+   "variacao linguistica e norma culta",
+   3
+  ],
+  [
+   "P1 - Língua Portuguesa",
+   "verbos: tempos, modos, valores semanticos e imperativo (fgv)",
+   1
+  ],
+  [
+   "P1 - Macro Economia",
+   "ciclos economicos: fases e indicadores",
+   1
+  ],
+  [
+   "P1 - Macro Economia",
+   "mecanismos de transmissao da politica monetaria",
+   1
+  ],
+  [
+   "P1 - Macro Economia",
+   "planos heterodoxos: cruzado, bresser, verao e collor (1986–1991)",
+   1
+  ],
+  [
+   "P1 - Micro e Finanças Públicas",
+   "aversao a perda, teoria do prospecto e vieses de decisao",
+   1
+  ],
+  [
+   "P1 - Micro e Finanças Públicas",
+   "concorrencia perfeita",
+   1
+  ],
+  [
+   "P1 - Micro e Finanças Públicas",
+   "efeitos economicos da tributacao sobre o consumo",
+   1
+  ],
+  [
+   "P1 - Micro e Finanças Públicas",
+   "setor externo e cambio",
+   1
+  ],
+  [
+   "P1 - Raciocínio Lógico",
+   "diagramas, tabelas e graficos",
+   2
+  ],
+  [
+   "P1 - Raciocínio Lógico",
+   "geometria plana e espacial",
+   1
+  ],
+  [
+   "P1 - Raciocínio Lógico",
+   "orientacao no plano/espaco/tempo",
+   2
+  ],
+  [
+   "P1 - Raciocínio Lógico",
+   "plano cartesiano",
+   3
+  ],
+  [
+   "P1 - Raciocínio Lógico",
+   "porcentagem",
+   1
+  ],
+  [
+   "P1 - Raciocínio Lógico",
+   "probabilidade basica (rlm - ponte com estatistica)",
+   17
+  ],
+  [
+   "P1 - Raciocínio Lógico",
+   "proporcionalidade",
+   1
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "acordos multilaterais da omc sobre barreiras tecnicas, inspecao, licenciamento e facilitacao (panorama)",
+   4
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "aladi: regras de origem preferenciais, estrutura institucional e convenio de pagamentos e creditos reciprocos (ccr)",
+   1
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "convencao de quioto revisada e marco safe (oma)",
+   3
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "efeitos economicos e politicos da integracao regional: dinamicos, estaticos (criacao × desvio de comercio) e regionalismo aberto",
+   2
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "mercado cambial brasileiro: cmn/bacen, instituicoes autorizadas, contrato de cambio e hipoteses sem contrato",
+   1
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "mercosul: estrutura institucional, personalidade juridica, intergovernamentalidade e fontes juridicas (protocolo de ouro preto)",
+   2
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "mercosul: objetivos, instrumentos de acao e estagio atual de integracao (tratado de assuncao, arts. 1o e 5o)",
+   1
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "mercosul: parlamento do mercosul (parlasul), foro consultivo economico-social (fces) e secretaria do mercosul",
+   2
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "mercosul: tarifa externa comum (tec) e suas excecoes (letec, desabastecimento, ex-tarifarios, desequilibrios, automotivo, omc e perfuracoes)",
+   2
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "politicas de comercio exterior do brasil e financiamento as exportacoes",
+   4
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "restricoes quantitativas: a proibicao do art. xi e as excecoes, inclusive balanco de pagamentos (gatt, arts. xi e xii)",
+   1
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "sistema harmonizado (sh): convencao de bruxelas (oma), funcoes e estrutura de 6 digitos (21 secoes e 96 capitulos)",
+   1
+  ],
+  [
+   "P2 - Comércio Internacional",
+   "tipos de carga no transporte nacional e internacional (e ponte com incoterms)",
+   2
+  ],
+  [
+   "P2 - Contabilidade Avançada e de Custos",
+   "arrendamento (cpc 06)",
+   1
+  ],
+  [
+   "P2 - Contabilidade Avançada e de Custos",
+   "ativo nao circulante mantido para venda",
+   1
+  ],
+  [
+   "P2 - Contabilidade Avançada e de Custos",
+   "combinacao de negocios (cpc 15)",
+   1
+  ],
+  [
+   "P2 - Contabilidade Avançada e de Custos",
+   "folha de pagamento: salarios, encargos e contabilizacao",
+   1
+  ],
+  [
+   "P2 - Contabilidade Avançada e de Custos",
+   "operacoes com receitas e despesas antecipadas",
+   1
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "conselho nacional de previdencia social (cnps) e conselhos de previdencia social (cps): composicao, mandato, reunioes, competencias e estabilidade (lei 8.213/1991, arts. 3o a 6o; rps, arts. 295 a 302)",
+   1
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "contribuicao previdenciaria dos segurados: tabela progressiva, contribuinte individual (11% × 20% × 5%), facultativo, segurado especial e clausula de arrependimento (lei 8.212/1991, arts. 20, 21 e 25; ec 103/2019)",
+   1
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "contribuicoes sociais nao previdenciarias (cofins, csll, pis/pasep, importacao e prognosticos) e receitas de outras fontes (lei 8.212/1991, art. 27; cf, art. 243, paragrafo unico)",
+   3
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "crimes contra a seguridade social",
+   2
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "financiamento constitucional da seguridade social: proibicoes, contribuicoes residuais, imunidade ebas, diferenciacoes, tempo minimo e cbs (cf, art. 195)",
+   1
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "inscricao no rgps: quem inscreve cada segurado, cnis, inscricao post mortem e dependente (rps, arts. 18, 19 e 22; lei 8.213/1991, art. 17)",
+   1
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "legislacao previdenciaria: conteudo, fontes, autonomia, vigencia e interpretacao",
+   2
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "legislacao previdenciaria: direito adquirido e mapa de cobranca (14 questoes do pdf 2)",
+   4
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "limites minimo e maximo, teto de 2026, reajustamento, proporcionalidade e salario-base extinto (lei 8.212/1991, art. 28, §§ 1o, 3o a 5o, e art. 29; rps, art. 214, §§ 1o, 3o e 5o)",
+   3
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "periodo de carencia: prazos, isencoes, contagem e perda da qualidade (lei 8.213/1991, arts. 24 a 27-a)",
+   2
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "prazos de recolhimento, antecipacao × prorrogacao, recolhimento trimestral e valor minimo (lei 8.212/1991, art. 30; lei 14.438/2022)",
+   1
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "qualidade de segurado e periodo de graca: prazos, prorrogacoes e data da perda (lei 8.213/1991, art. 15)",
+   2
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "receitas da seguridade social, cobertura de deficit pela uniao, especies de contribuicoes e bases de calculo (lei 8.212/1991, arts. 11 e 16; rps, art. 214)",
+   1
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "responsabilidade solidaria previdenciaria e afericao indireta na construcao civil (lei 8.212/1991, arts. 30, vi–vii e ix, 33, § 4o, e 42; rps, arts. 220 a 224)",
+   1
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "salario de contribuicao: conceito, diferenca para a remuneracao e base de cada segurado (lei 8.212/1991, art. 28, i a iv e § 10; rps, art. 214, i a vi)",
+   1
+  ],
+  [
+   "P2 - Direito Previdenciário",
+   "situacoes especiais e trabalhadores excluidos do rgps: dirigente sindical, aposentado que volta, varias atividades, reenquadramento pela fiscalizacao, conjuges e servidor com rpps (lei 8.212/1991, art. 12, §§ 2o, 4o e 5o; lei 8.213/1991, art. 12; rps, arts. 9o, § 27, 10 e 229, § 2o)",
+   1
+  ],
+  [
+   "P2 - Direito Tributário",
+   "abuso de formas: elisao × evasao × elusao e proposito negocial",
+   2
+  ],
+  [
+   "P2 - Direito Tributário",
+   "codigo de defesa do contribuinte (lc 225/2026): alcance, normas fundamentais, direitos e deveres (arts. 1o a 7o)",
+   1
+  ],
+  [
+   "P2 - Direito Tributário",
+   "constituicao definitiva do credito tributario",
+   1
+  ],
+  [
+   "P2 - Direito Tributário",
+   "da definicao de microempresa e de empresa de pequeno porte (arts. 3o a 3o-b da lc no 123/2006)",
+   1
+  ],
+  [
+   "P2 - Direito Tributário",
+   "da exclusao (res. cgsn 140, arts. 81 a 84)",
+   1
+  ],
+  [
+   "P2 - Direito Tributário",
+   "da fiscalizacao e das penalidades (res. cgsn 140, arts. 85 a 99)",
+   1
+  ],
+  [
+   "P2 - Direito Tributário",
+   "da presuncao de omissao de receita (art. 34 da lc no 123/2006)",
+   1
+  ],
+  [
+   "P2 - Direito Tributário",
+   "das licitacoes publicas e da cedula de credito microempresarial (arts. 42 a 49 da lc no 123/2006)",
+   1
+  ],
+  [
+   "P2 - Direito Tributário",
+   "das obrigacoes acessorias (res. cgsn 140, arts. 59 a 80)",
+   1
+  ],
+  [
+   "P2 - Direito Tributário",
+   "do processo administrativo fiscal e judicial do simples (arts. 39 a 41 da lc no 123/2006)",
+   2
+  ],
+  [
+   "P2 - Direito Tributário",
+   "domicilio tributario (art. 127)",
+   1
+  ],
+  [
+   "P2 - Direito Tributário",
+   "exclusao do credito tributario",
+   2
+  ],
+  [
+   "P2 - Direito Tributário",
+   "fiscalizacao e divida ativa (lc 236/2026)",
+   2
+  ],
+  [
+   "P2 - Direito Tributário",
+   "garantias e privilegios do credito tributario (arts. 183 a 193 do ctn)",
+   1
+  ],
+  [
+   "P2 - Direito Tributário",
+   "garantias e privilegios: fraude a execucao e ordem na falencia",
+   1
+  ],
+  [
+   "P2 - Direito Tributário",
+   "obrigacao principal e acessoria: multas, fato gerador e capacidade",
+   2
+  ],
+  [
+   "P2 - Direito Tributário",
+   "planejamento tributario: elisao, evasao e elusao fiscal",
+   1
+  ],
+  [
+   "P2 - Direito Tributário",
+   "processo administrativo fiscal (arts. 208-a a 208-j do ctn)",
+   1
+  ],
+  [
+   "P2 - Estatística Aplicada",
+   "estimacao e intervalos de confianca",
+   1
+  ],
+  [
+   "P2 - Estatística Aplicada",
+   "testes de hipoteses",
+   1
+  ],
+  [
+   "P2 - Finanças Públicas",
+   "divida publica e sustentabilidade fiscal",
+   1
+  ],
+  [
+   "P2 - Finanças Públicas",
+   "financiamento do estado: receitas e as quatro fontes",
+   3
+  ],
+  [
+   "P2 - Fluência de Dados BD",
+   "banco de dados relacional; modelo entidade-relacionamento; normalizacao",
+   2
+  ],
+  [
+   "P2 - Fluência de Dados BD",
+   "conceitos e fases de projeto e modelagem de dados",
+   1
+  ],
+  [
+   "P2 - Fluência de Dados BD",
+   "git: estados, comandos, branches e reversao",
+   1
+  ],
+  [
+   "P2 - Fluência de Dados BD",
+   "modelagem de um banco de dados",
+   1
+  ],
+  [
+   "P2 - Fluência de Dados BD",
+   "nosql",
+   1
+  ],
+  [
+   "P2 - Fluência de Dados BD",
+   "organizacao de arquivos e metodos de acesso",
+   1
+  ],
+  [
+   "P2 - Fluência de Dados BD",
+   "seguranca em banco de dados",
+   1
+  ],
+  [
+   "P2 - Fluência de Dados BD",
+   "sgbd",
+   1
+  ],
+  [
+   "P2 - Fluência de Dados BD",
+   "versionamento de codigo: git e gitlab",
+   2
+  ],
+  [
+   "P2 - Fluência de Dados CD",
+   "ciencia de dados: analises, processo e papeis",
+   7
+  ],
+  [
+   "P2 - Fluência de Dados CD",
+   "engenharia de prompt",
+   1
+  ],
+  [
+   "P2 - Fluência de Dados CD",
+   "ia responsavel e explicavel",
+   1
+  ],
+  [
+   "P2 - Fluência de Dados CD",
+   "microsoft fabric",
+   1
+  ],
+  [
+   "P2 - Fluência de Dados CD",
+   "politica de ia da receita federal (portaria rfb 647/2026)",
+   1
+  ],
+  [
+   "P2 - Fluência de Dados CD",
+   "qualidade em modelos de dados",
+   2
+  ],
+  [
+   "P2 - Fluência de Dados CD",
+   "seguranca em dados usados por ia e automacao (prompts, bases de treinamento e owasp llm)",
+   5
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "abandono: bens declarados abandonados, comunicacao do depositario e armazenagem (ra, arts. 644 a 648)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "admissao temporaria para aperfeicoamento ativo e carne ata (ra, arts. 380 a 382)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "afrmm: nao incidencia, isencoes e suspensao (lei 10.893/2004, arts. 4o, 14 a 16 e 52-b; ra, art. 309)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "areas de livre comercio (ra, arts. 524 a 533)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "atividades relacionadas ao despacho, representacao e despachante aduaneiro (ra, arts. 808 a 810)",
+   4
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "avaria, extravio e acrescimo; responsavel pelo extravio (ra, arts. 89, 110, 649 e 660 a 664)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "cbs e ibs na importacao de bens materiais (lc 214/2025, arts. 63 e 65 a 78)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "cide-combustiveis na importacao (cf, art. 177, § 4o; ra, arts. 299 a 304)",
+   4
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "deposito alfandegado certificado (ra, arts. 493 a 498)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "deposito especial (ra, arts. 480 a 487)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "deposito franco (ra, arts. 499 a 503)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "despacho de exportacao: conceito, du-e, documentos e locais (ra, arts. 580 a 588)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "exigencia do credito no processo aduaneiro: remessa ao paf (ra, arts. 768 e 769)",
+   6
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "exportacao temporaria para aperfeicoamento passivo (ra, arts. 449 a 457)",
+   3
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "ibs e cbs na zpe (lc 214/2025, arts. 99 a 104)",
+   4
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "ii: isencoes, reducoes e ex-tarifarios",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "imposto seletivo na importacao (lc 214/2025, arts. 409, 412, 424, 434 e 435)",
+   2
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "incentivos fiscais a exportacao: imunidades e creditos",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "infracoes da administracao publica (ra, arts. 742 e 743)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "intervenientes e sancoes administrativas (lei 10.833/2003, art. 76; ra, arts. 735 a 735-c)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "ipi na importacao: isencoes, imunidade e suspensao (ra, arts. 243 a 247)",
+   4
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "mercadorias presumidas identicas (ra, art. 667)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "multas na exportacao (ra, arts. 718 a 724)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "perdimento de moeda (ra, art. 700)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "relevacao da pena de perdimento (ra, arts. 698, 712 e 736 a 739)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "representacao fiscal para fins penais (ra, arts. 740 e 741)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "revisao aduaneira (ra, art. 638)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "simplificacao do despacho: dsi, faixas, oea e priorizacao (ra, arts. 578, 579 e 579-a)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "taxa de utilizacao do mercante (lei 10.893/2004, art. 37)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "trafego postal e remessas internacionais (ra, art. 668)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "verificacao de origem nao preferencial: pais de origem, transformacao substancial, competencia e multas (lei 12.546/2011, arts. 28 a 45)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "zfm: exportacao, saida temporaria, remessas postais e entreposto internacional (ra, arts. 515, 517 a 523; dl 288, art. 39)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "zfm: internacao, ppb e ipi (ra, arts. 508 a 514)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "zpe: conceito, criacao, czpe e funcionamento (lei 11.508/2007, arts. 1o a 5o, 8o, 9o e 12)",
+   1
+  ],
+  [
+   "P2 - Legislação Aduaneira",
+   "zpe: suspensoes, venda no mercado interno e perdimento (lei 11.508/2007, arts. 6o-a a 6o-f, 18-b e 23)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "cide-combustiveis: base constitucional, principios e destinacao (cf, arts. 149, §§ 2o a 4o, e 177, § 4o; lei 10.336, art. 1o)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "cide-combustiveis: base de calculo, aliquotas especificas, reducao e restabelecimento (lei 10.336, arts. 4o, 5o e 9o; decreto 5.060/2004)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "cide-combustiveis: comercial exportadora (180 dias), desvio de finalidade e conta e ordem (lei 10.336, arts. 10 a 12)",
+   3
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "cide-combustiveis: repasse trimestral, cronograma do tcu, programa de trabalho e frota rodante (lei 10.336, arts. 1o-a e 1o-b)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "csll: ajustes legais do resultado, eventos societarios e disciplina da lei 9.430 (lei 7.689/1988, arts. 2o, § 1o, e 5o, § 2o; lei 9.430/1996, arts. 28 a 30)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "csll: aliquotas, adicional, apuracao e deducoes (lei 7.689/1988, art. 3o; lc 105/2001, art. 1o, § 1o)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "csll: base constitucional, principios, contribuintes e imunidades (cf, art. 195, i, c, §§ 6o e 7o; lei 7.689/1988, arts. 1o, 4o e 6o)",
+   2
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "csll: base de calculo - lucro real, base negativa, presumido e arbitrado (lei 7.689/1988, art. 2o; lei 9.065/1995, arts. 15 e 16; lei 9.249/1995, art. 20; lc 224/2025; lc 239/2026)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "iof-cambio: fato gerador na liquidacao, contribuinte, responsavel, base e cobranca (riof, arts. 11 a 14 e 17)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "iof-credito: base de calculo, aliquotas e cobranca (riof, arts. 6o, 7o, i a iv, e 10)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "iof: extrafiscalidade, principios e incidencias (cf, art. 153, v e § 1o; ctn, art. 63; riof, art. 2o)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpf: base de calculo anual, pensao, dependentes e contribuicoes previdenciarias (lei 9.250/1995, arts. 8o e 35; rir/2018, arts. 66, 71, 75 e 76)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpf: carne-leao e livro-caixa (rir/2018, arts. 68, 69 e 118 a 121)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpf: tabelas progressivas de 2026, retencao por antecipacao e deducoes da base mensal (lei 9.250/1995, art. 4o; rir/2018, art. 67)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpf: tributacao definitiva - ganhos de capital e ganhos liquidos (rir/2018, art. 153)",
+   5
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpf: tributacao exclusiva na fonte - 13o, plr, aplicacoes, premios, jcp e nao residentes (lei 9.250/1995, art. 3o-a, § 3o; in srf 208/2002, arts. 35 e 36)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: custo dos bens e servicos e avaliacao de estoques (rir/2018, arts. 301 a 310)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: demais despesas dedutiveis, jcp e incentivos (rir/2018, arts. 353 a 387, 566 e 567; lei 9.249/1995, art. 9o)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: distribuicao disfarcada de lucros (rir/2018, arts. 528 a 532)",
+   2
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: fato gerador, periodo de apuracao e eventos especiais (rir/2018, arts. 209, 210, 217 e 232)",
+   2
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: ganhos e perdas de capital e venda a longo prazo (rir/2018, arts. 501 a 503)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: investimentos avaliados pelo mep - desdobramento do custo, ajustes e baixa (rir/2018, arts. 420 a 426 e 507 a 509)",
+   2
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: lucro arbitrado - hipoteses e quem pode arbitrar (rir/2018, arts. 602 a 604 e 611)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: lucro presumido - base de calculo, percentuais e acrescimo da lc 224/2025 (rir/2018, arts. 591, 592 e 595; lc 224/2025, art. 4o, §§ 4o e 5o)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: lucro presumido - limite, opcao e periodo de apuracao (rir/2018, arts. 587 a 590, 593 e 594)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: lucro real - obrigados e opcao (rir/2018, art. 257)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: lucros no exterior - regra geral, filiais e sucursais (rir/2018, art. 446; lei 9.532/1997, art. 1o)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: precos de transferencia - documentacao e multas (lei 14.596/2023, arts. 34 e 35)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: provisoes, perdas no recebimento de creditos, tributos e multas (rir/2018, arts. 339 a 352)",
+   2
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: regime de competencia, excecoes e inexatidao (rir/2018, arts. 258, § 1o, 285, 407, 480, 484, 499 e 503)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irpj: reorganizacoes societarias - mais-valia, goodwill e compra vantajosa na incorporacao (rir/2018, arts. 431 a 435)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "irrf de pessoas juridicas: escrituracao e aliquotas especificas (1%, 1,5% e orgaos federais) (rir/2018, arts. 284, 714, 716, 718 a 720 e 723)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "itr: apuracao - vtn, area tributavel, vtnt, gu e aliquotas (lei 9.393/1996, arts. 10, § 1o a § 6o, e 11; lei 12.651/2012, art. 29, § 5o)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "itr: fato gerador, imovel rural, zona urbana e destinacao (ctn, arts. 29 e 32; dl 57/1966, art. 15; lei 9.393/1996, art. 1o)",
+   1
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "pis e cofins: creditos no regime nao cumulativo - regras gerais, vedacoes, icms pos-lei 14.592/2023 e manutencao (lei 10.833, arts. 3o, §§ 1o a 3o e 10, e 13; lei 11.033, art. 17)",
+   2
+  ],
+  [
+   "P2 - Legislação Tributária Federal",
+   "pis e cofins: sujeicao ao regime cumulativo × nao cumulativo, excecoes por sujeito e por receita e regime de caixa (lei 10.833, art. 10; in rfb 2.121/2022, arts. 122 a 126 e 145 a 147)",
+   2
+  ],
+  [
+   "P2 - Reforma Tributária",
+   "aliquotas padrao (arts. 14 a 17)",
+   1
+  ],
+  [
+   "P2 - Reforma Tributária",
+   "aperfeicoamento: drawback, recof e exportacao temporaria (arts. 90 a 92)",
+   2
+  ],
+  [
+   "P2 - Reforma Tributária",
+   "bens e servicos de uso ou consumo pessoal (art. 57)",
+   1
+  ],
+  [
+   "P2 - Reforma Tributária",
+   "bloco 7 . lc 214: regimes aduaneiros especiais, zpe e regime dos bens de capital",
+   1
+  ],
+  [
+   "P2 - Reforma Tributária",
+   "imposto seletivo: apuracao e pagamento (arts. 430 a 433)",
+   2
+  ],
+  [
+   "P2 - Reforma Tributária",
+   "modalidades de extincao dos debitos (arts. 27 e 28)",
+   1
+  ],
+  [
+   "P2 - Reforma Tributária",
+   "nao cumulatividade: apropriacao de creditos (arts. 47 e 48)",
+   1
+  ],
+  [
+   "P2 - Reforma Tributária",
+   "permanencia temporaria e utilizacao economica (arts. 88 e 89)",
+   1
+  ],
+  [
+   "P2 - Reforma Tributária",
+   "transito, deposito e loja franca (arts. 84 a 87)",
+   1
+  ],
+  [
+   "P2 - Tecnologia da Informação",
+   "banco de dados e nocoes de sql",
+   1
+  ]
+ ],
  "historico": [
   {
+   "data": "2026-12-05",
+   "estudado": 0.9773,
+   "testado": 0.4043,
+   "dominio": 0.1544,
+   "tempo": 0.0,
+   "sem_teste": {
+    "Língua Portuguesa": 12,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 19,
+    "Direito Constitucional": 11,
+    "Direito Administrativo": 33,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 12,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 47,
+    "Legislação Tributária": 87,
+    "Comércio Internacional": 56,
+    "Legislação Aduaneira": 108
+   }
+  },
+  {
+   "data": "2026-12-06",
+   "estudado": 0.9773,
+   "testado": 0.4043,
+   "dominio": 0.1497,
+   "tempo": 0.0094,
+   "sem_teste": {
+    "Língua Portuguesa": 12,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 19,
+    "Direito Constitucional": 11,
+    "Direito Administrativo": 33,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 12,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 47,
+    "Legislação Tributária": 87,
+    "Comércio Internacional": 56,
+    "Legislação Aduaneira": 108
+   }
+  },
+  {
+   "data": "2026-12-07",
+   "estudado": 0.9773,
+   "testado": 0.424,
+   "dominio": 0.1497,
+   "tempo": 0.0189,
+   "sem_teste": {
+    "Língua Portuguesa": 12,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 19,
+    "Direito Constitucional": 11,
+    "Direito Administrativo": 33,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 12,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 47,
+    "Legislação Tributária": 70,
+    "Comércio Internacional": 56,
+    "Legislação Aduaneira": 104
+   }
+  },
+  {
+   "data": "2026-12-08",
+   "estudado": 0.9773,
+   "testado": 0.4758,
+   "dominio": 0.155,
+   "tempo": 0.0283,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 19,
+    "Direito Constitucional": 11,
+    "Direito Administrativo": 33,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 12,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 38,
+    "Legislação Tributária": 70,
+    "Comércio Internacional": 56,
+    "Legislação Aduaneira": 92
+   }
+  },
+  {
+   "data": "2026-12-09",
+   "estudado": 0.9773,
+   "testado": 0.4758,
+   "dominio": 0.1569,
+   "tempo": 0.0377,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 19,
+    "Direito Constitucional": 11,
+    "Direito Administrativo": 33,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 12,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 38,
+    "Legislação Tributária": 70,
+    "Comércio Internacional": 56,
+    "Legislação Aduaneira": 92
+   }
+  },
+  {
+   "data": "2026-12-10",
+   "estudado": 0.9773,
+   "testado": 0.4761,
+   "dominio": 0.1569,
+   "tempo": 0.0472,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 18,
+    "Direito Constitucional": 11,
+    "Direito Administrativo": 33,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 12,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 38,
+    "Legislação Tributária": 70,
+    "Comércio Internacional": 56,
+    "Legislação Aduaneira": 92
+   }
+  },
+  {
+   "data": "2026-12-11",
+   "estudado": 0.9773,
+   "testado": 0.4839,
+   "dominio": 0.1534,
+   "tempo": 0.0566,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 18,
+    "Direito Constitucional": 11,
+    "Direito Administrativo": 33,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 12,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 38,
+    "Legislação Tributária": 70,
+    "Comércio Internacional": 52,
+    "Legislação Aduaneira": 92
+   }
+  },
+  {
+   "data": "2026-12-12",
+   "estudado": 0.9773,
+   "testado": 0.49,
+   "dominio": 0.1557,
+   "tempo": 0.066,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 18,
+    "Direito Constitucional": 11,
+    "Direito Administrativo": 33,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 12,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 38,
+    "Legislação Tributária": 70,
+    "Comércio Internacional": 52,
+    "Legislação Aduaneira": 92
+   }
+  },
+  {
+   "data": "2026-12-13",
+   "estudado": 0.9773,
+   "testado": 0.51,
+   "dominio": 0.1483,
+   "tempo": 0.0755,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 18,
+    "Direito Constitucional": 9,
+    "Direito Administrativo": 33,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 9,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 36,
+    "Legislação Tributária": 69,
+    "Comércio Internacional": 46,
+    "Legislação Aduaneira": 92
+   }
+  },
+  {
+   "data": "2026-12-14",
+   "estudado": 0.9773,
+   "testado": 0.5166,
+   "dominio": 0.1456,
+   "tempo": 0.0849,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 18,
+    "Direito Constitucional": 9,
+    "Direito Administrativo": 33,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 9,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 36,
+    "Legislação Tributária": 66,
+    "Comércio Internacional": 46,
+    "Legislação Aduaneira": 88
+   }
+  },
+  {
+   "data": "2026-12-15",
+   "estudado": 0.9773,
+   "testado": 0.5268,
+   "dominio": 0.1456,
+   "tempo": 0.0943,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 18,
+    "Direito Constitucional": 9,
+    "Direito Administrativo": 33,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 9,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 36,
+    "Legislação Tributária": 66,
+    "Comércio Internacional": 46,
+    "Legislação Aduaneira": 77
+   }
+  },
+  {
+   "data": "2026-12-16",
+   "estudado": 0.9773,
+   "testado": 0.5389,
+   "dominio": 0.1456,
+   "tempo": 0.1038,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 18,
+    "Direito Constitucional": 9,
+    "Direito Administrativo": 32,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 9,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 36,
+    "Legislação Tributária": 66,
+    "Comércio Internacional": 40,
+    "Legislação Aduaneira": 77
+   }
+  },
+  {
+   "data": "2026-12-17",
+   "estudado": 0.9773,
+   "testado": 0.5403,
+   "dominio": 0.1384,
+   "tempo": 0.1132,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 18,
+    "Direito Constitucional": 9,
+    "Direito Administrativo": 32,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 8,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 36,
+    "Legislação Tributária": 66,
+    "Comércio Internacional": 40,
+    "Legislação Aduaneira": 76
+   }
+  },
+  {
+   "data": "2026-12-18",
+   "estudado": 0.9773,
+   "testado": 0.5694,
+   "dominio": 0.1404,
+   "tempo": 0.1226,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 18,
+    "Direito Constitucional": 9,
+    "Direito Administrativo": 32,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 8,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 31,
+    "Legislação Tributária": 66,
+    "Comércio Internacional": 30,
+    "Legislação Aduaneira": 76
+   }
+  },
+  {
+   "data": "2026-12-19",
+   "estudado": 0.9773,
+   "testado": 0.5765,
+   "dominio": 0.1432,
+   "tempo": 0.1321,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 18,
+    "Direito Constitucional": 9,
+    "Direito Administrativo": 32,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 7,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 30,
+    "Legislação Tributária": 66,
+    "Comércio Internacional": 30,
+    "Legislação Aduaneira": 71
+   }
+  },
+  {
    "data": "2026-12-20",
-   "estudado": 0.9305,
-   "testado": 0.4239,
-   "dominio": 0.2488,
-   "tempo": 0.1415
+   "estudado": 0.9773,
+   "testado": 0.6048,
+   "dominio": 0.1499,
+   "tempo": 0.1415,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 18,
+    "Direito Constitucional": 9,
+    "Direito Administrativo": 32,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 7,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 5,
+    "Direito Tributário": 15,
+    "Direito Previdenciário": 28,
+    "Legislação Tributária": 60,
+    "Comércio Internacional": 27,
+    "Legislação Aduaneira": 60
+   }
+  },
+  {
+   "data": "2026-12-21",
+   "estudado": 0.9773,
+   "testado": 0.6095,
+   "dominio": 0.1572,
+   "tempo": 0.1509,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 18,
+    "Direito Constitucional": 9,
+    "Direito Administrativo": 32,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 7,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 4,
+    "Direito Tributário": 15,
+    "Direito Previdenciário": 28,
+    "Legislação Tributária": 59,
+    "Comércio Internacional": 26,
+    "Legislação Aduaneira": 60
+   }
+  },
+  {
+   "data": "2026-12-22",
+   "estudado": 0.9793,
+   "testado": 0.6115,
+   "dominio": 0.1572,
+   "tempo": 0.1604,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 18,
+    "Direito Constitucional": 9,
+    "Direito Administrativo": 32,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 7,
+    "Fluência em Dados": 7,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 4,
+    "Direito Tributário": 15,
+    "Direito Previdenciário": 27,
+    "Legislação Tributária": 59,
+    "Comércio Internacional": 26,
+    "Legislação Aduaneira": 60
+   }
   }
  ]
 }

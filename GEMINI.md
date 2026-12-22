@@ -73,8 +73,10 @@ Cotas por bateria (somam 100%):
 
 - `/simulado`: exige gabarito oficial ou confiável. Questão sem chave não entra.
 - `/caderno` e `/slot`: aceitam questão sem gabarito, desde que seja resolvida e conferida na nota.
-- `/revisao`: use revisão espaçada em 1, 3, 7, 15 e 30 dias. Errou, volta ao início.
+- `/revisao`: os intervalos são os de `PY/espacamento.py` (1/2/4/7/15/30/60 dias); não use outros. Errou, volta ao início.
 - `/aula`: teoria só com trecho de `MATERIAS/`.
+- Todas as de estudo: se o registro do lote imprimir `🧱 DESTRAVAR`, siga `.agents/skills/_shared/destravar.md` antes de mandar mais questão do tópico.
+- Questão por tópico: `PY/banco-questoes.py --bateria <N> --headings "<Nota#Heading>"`. A chave vai em `questao` no registro.
 
 ## 7. Questão gerada (último recurso)
 

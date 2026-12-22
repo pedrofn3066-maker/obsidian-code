@@ -39,7 +39,8 @@ tipo: painel
 Uma linha por atualização do painel [Progresso do Nexus](https://claude.ai/artifact/6Gf6nFPVSjm5NCjZu71nfA),
 gravada pelo `PY/progresso-vault.py --json` (\"atualiza o painel\"). Não edite à mão: rodar de novo no mesmo dia
 troca a linha do dia. *Em dia (peso)* soma a importância dos tópicos em dia (peso do tópico na matéria × peso da
-matéria no edital), em % do cofre inteiro.
+matéria no edital), em % do cofre inteiro. Desde 21/12/2026 o capítulo que tem subtópicos não conta como tópico:
+parte da queda de *Tópicos* e de *Sem teste* depois dessa data é só isso.
 
 | Data | Notas | Tópicos | Em dia | A revisar | Sem teste | Não visto | Em dia (%) | Em dia (peso) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

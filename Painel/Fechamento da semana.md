@@ -40,20 +40,20 @@ A grade continua sendo o piso: o fechamento só decide o rodízio (quando a grad
 
 ## Meta da semana
 
-A meta do cofre para a semana de 21/12 (substitui a meta do Guruja desde 14/11/2026): **860 questões** e **48 headings de primeiro treino**. Questões = minutos que a grade dá ao bloco × o seu ritmo das últimas 4 semanas (3408 questões, 0,39 por minuto de slot); contam cadernos do TEC e itens da /aula. Headings novos = 2 por slot de 90 min, tirados dos que têm texto e nunca foram treinados (o [[Plano do dia]] os traz em *Completar o slot*). O feito × meta aparece ao vivo no [[00 INÍCIO]]; a série semana a semana fica no [[Histórico de metas]].
+A meta do cofre para a semana de 21/12 (substitui a meta do Guruja desde 14/11/2026): **865 questões** e **47 headings de primeiro treino**. Questões = minutos que a grade dá ao bloco × o seu ritmo das últimas 4 semanas (3408 questões, 0,39 por minuto de slot); contam cadernos do TEC e itens da /aula. Headings novos = 2 por slot de 90 min, tirados dos que têm texto e nunca foram treinados (o [[Plano do dia]] os traz em *Completar o slot*). O feito × meta aparece ao vivo no [[00 INÍCIO]]; a série semana a semana fica no [[Histórico de metas]].
 
 | Bloco | Minutos na grade | Meta de questões | Headings novos | Cobertura da /aula (treinados de com texto) |
 | --- | --- | --- | --- | --- |
-| Comércio Internacional | 240 | 95 | 5 | 29 de 109 (27%) |
+| Comércio Internacional | 240 | 95 | 5 | 42 de 109 (39%) |
 | Legislação Aduaneira | 330 | 130 | 7 | 43 de 137 (31%) |
-| Legislação Tributária Federal | 180 | 70 | 4 | 54 de 192 (28%) |
+| Legislação Tributária Federal | 240 | 95 | 5 | 57 de 193 (30%) |
 | Direito Previdenciário | 210 | 80 | 5 | 20 de 62 (32%) |
 | Const./Adm./Civil/Penal | 150 | 60 | 3 | 114 de 434 (26%) |
-| Cont. Geral e Pública | 120 | 45 | 3 | 3 de 17 (18%) |
-| Cont. Avançada e de Custos | 120 | 45 | 3 | 112 de 248 (45%) |
+| Cont. Geral e Pública | 90 | 35 | 2 | 3 de 17 (18%) |
+| Cont. Avançada e de Custos | 90 | 35 | 2 | 112 de 248 (45%) |
 | Língua Portuguesa | 45 | 20 | 1 | 16 de 59 (27%) |
 | Língua Inglesa | 45 | 20 | 1 | 8 de 52 (15%) |
-| Auditoria | 210 | 80 | 5 | 35 de 84 (42%) |
+| Auditoria | 210 | 80 | 5 | 38 de 84 (45%) |
 | Mat. Fin./Estat./RLM | 60 | 25 | 1 | 22 de 66 (33%) |
 | Fluência de Dados | 90 | 35 | 2 | 73 de 174 (42%) |
 | Adm. e Governança | 60 | 25 | 1 | 21 de 232 (9%) |
@@ -67,12 +67,12 @@ Lida do [[Histórico de metas]] e do banco de erros (`Erradas/Banco/`).
 
 - **Equilíbrio por peso (30 dias):** a média é 14 questões por ponto da prova. Abaixo da metade: Comércio Internacional (5 por ponto, 24 pontos); Língua Portuguesa (6 por ponto, 10 pontos); Língua Inglesa (7 por ponto, 6 pontos); Direito Previdenciário (7 por ponto, 20 pontos); Auditoria (7 por ponto, 20 pontos). Ponto de prova vale igual em qualquer bloco: puxe esses na escolha dos rodízios e do *Completar o slot*.
 - **Acima do dobro da média:** Fluência de Dados (30 por ponto, 10 pontos); Cont. Avançada e de Custos (34 por ponto, 12 pontos). Se o acerto já passa da meta, dá para tirar tempo dele.
-- **Carga:** a meta está no tamanho certo (14/12: 970 de 900 (108%), 30/11: 643 de 960 (67%), 23/11: 1092 de 855 (128%)), média 101%. Sugestão: manter (a meta calculada é 860).
+- **Carga:** a meta está no tamanho certo (14/12: 970 de 900 (108%), 30/11: 643 de 960 (67%), 23/11: 1092 de 855 (128%)), média 101%. Sugestão: manter (a meta calculada é 865).
 - **Acerto caiu** de 83% para 74% na última semana fechada: antes de subir a carga, priorize o retreino.
 - **Simulado:** 58 questões na semana de 14/12.
 - **Calibração (14/12 a 20/12, 839 itens):** certeza 66/69 (96%); sem certeza 132/266 (50%); 504 sem marca (60%).
   - Mais de 20% das respostas sem marca: marque `!` ou `?` em todas, senão a calibração não mede.
-- **Matérias para retreino:** REFORMA TRIBUTÁRIA (71 erros pendentes); DIREITO ADMINISTRATIVO (48 erros pendentes); CONTABILIDADE AVANÇADA (44 erros pendentes). Rode a `/revisao` no modo *retreino de erros* (`python3 PY/erros-retreino.py --materia "REFORMA TRIBUTÁRIA"` mostra a sessão).
+- **Matérias para retreino:** REFORMA TRIBUTÁRIA (71 erros pendentes); DIREITO ADMINISTRATIVO (47 erros pendentes); CONTABILIDADE AVANÇADA (44 erros pendentes). Rode a `/revisao` no modo *retreino de erros* (`python3 PY/erros-retreino.py --materia "REFORMA TRIBUTÁRIA"` mostra a sessão).
 - Sugestão só: a meta usada pelo plano e pelo 00 INÍCIO continua a calculada acima.
 
 **Prioridade da semana:** 1. Comércio Internacional, 2. Legislação Aduaneira, 3. Legislação Tributária Federal.
@@ -646,8 +646,8 @@ Cadernos dos últimos 30 dias abaixo de 70%: abaixo de 60% volta para releitura;
   "ritmo": 0.389,
   "base_questoes": 3408,
   "semanas": 4,
-  "total": 860,
-  "novos": 48,
+  "total": 865,
+  "novos": 47,
   "blocos": {
    "Adm. e Governança": {
     "min": 60,
@@ -659,16 +659,16 @@ Cadernos dos últimos 30 dias abaixo de 70%: abaixo de 60% volta para releitura;
    "Auditoria": {
     "min": 210,
     "questoes": 80,
-    "treinados": 35,
+    "treinados": 38,
     "headings": 84,
     "novos": 5
    },
    "Cont. Geral e Pública": {
-    "min": 120,
-    "questoes": 45,
+    "min": 90,
+    "questoes": 35,
     "treinados": 3,
     "headings": 17,
-    "novos": 3
+    "novos": 2
    },
    "Const./Adm./Civil/Penal": {
     "min": 150,
@@ -715,16 +715,16 @@ Cadernos dos últimos 30 dias abaixo de 70%: abaixo de 60% volta para releitura;
    "Comércio Internacional": {
     "min": 240,
     "questoes": 95,
-    "treinados": 29,
+    "treinados": 42,
     "headings": 109,
     "novos": 5
    },
    "Cont. Avançada e de Custos": {
-    "min": 120,
-    "questoes": 45,
+    "min": 90,
+    "questoes": 35,
     "treinados": 112,
     "headings": 248,
-    "novos": 3
+    "novos": 2
    },
    "Direito Previdenciário": {
     "min": 210,
@@ -755,11 +755,11 @@ Cadernos dos últimos 30 dias abaixo de 70%: abaixo de 60% volta para releitura;
     "novos": 7
    },
    "Legislação Tributária Federal": {
-    "min": 180,
-    "questoes": 70,
-    "treinados": 54,
-    "headings": 192,
-    "novos": 4
+    "min": 240,
+    "questoes": 95,
+    "treinados": 57,
+    "headings": 193,
+    "novos": 5
    }
   }
  }

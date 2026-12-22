@@ -1,6 +1,7 @@
 // Painel do 00 INÍCIO (18/12/2026). Chamado por `await dv.view("Painel/views/inicio")`.
 // Ao vivo: Questoes/Diario, a Fila de revisão, a grade RFB de Painel/Slots e a meta do Fechamento da semana.
-// Do dia: Painel/dados/painel-rfb.json (PY/painel-rfb.py, regerado pelo botão 📅 Plano do dia): edital × domínio.
+// Do dia: Painel/dados/painel-rfb.json (PY/painel-rfb.py, regerado pelo botão 📅 Plano do dia): edital × domínio;
+// Painel/dados/edital-rfb.json (PY/edital-verticalizado.py): a cota da semana do peso 2.
 // Visual em painel.css (seção "Painel RFB"). Não ponha aqui motivo, critério nem data de script: só o que serve para agir.
 
 const V = "nexus";
@@ -19,6 +20,8 @@ const hojeD = dv.date("today");
 const hoje = iso(hojeD);
 let P = null;
 try { P = JSON.parse(await dv.io.load("Painel/dados/painel-rfb.json")); } catch (e) {}
+let cotaEd = null;
+try { cotaEd = JSON.parse(await dv.io.load("Painel/dados/edital-rfb.json")).cota; } catch (e) {}
 
 const porDia = {};
 for (const p of dv.pages('"Questoes/Diario"').where((p) => p.tipo === "caderno" && p.data && !p.file.name.startsWith("_"))) {
@@ -36,13 +39,14 @@ let seq = 0;
 for (let i = 0; ; i++) { const k = iso(hojeD.minus({ days: i })); if (porDia[k]?.t) seq++; else if (i === 0) continue; else break; }
 const qHoje = porDia[hoje]?.t ?? 0;
 
-let revisar = null, filaHoje = false;
+let revisar = null, travados = 0, filaHoje = false;
 try {
   const fila = await dv.io.load("Painel/Fila de revisão por tópico.md");
   filaHoje = ((fila.match(/^gerado:\s*(.+)$/m) || [])[1] || "").startsWith(hojeD.toFormat("dd/MM/yyyy"));
   const l = (fila.match(/^\*\*Hoje \(.+$/m) || [""])[0];
   const n = (re) => Number((l.match(re) || [])[1] ?? 0);
-  revisar = n(/(\d+) ilusão\(ões\) de saber/) + n(/(\d+) tópico\(s\) para reler/) + n(/(\d+) para refazer/);
+  travados = n(/(\d+) tópico\(s\) travado\(s\)/);
+  revisar = travados + n(/(\d+) ilusão\(ões\) de saber/) + n(/(\d+) tópico\(s\) para reler/) + n(/(\d+) para refazer/);
 } catch (e) {}
 
 const grade = [];
@@ -125,7 +129,7 @@ const anel = (v, max, alvo) => {
 };
 const prov = P ? Math.round(P.provaveis) : null;
 html(`<section class="rfb-kpis">
-  <a class="kpi" href="${abrir("Revisar hoje")}"><div class="rot">Para revisar hoje</div><div class="v ${revisar ? "destaque" : ""}">${revisar ?? "—"}</div><div class="nota">abrir a lista →</div></a>
+  <a class="kpi" href="${abrir("Revisar hoje")}"><div class="rot">Para revisar hoje</div><div class="v ${revisar ? "destaque" : ""}">${revisar ?? "—"}</div><div class="nota">${travados ? `${travados} travado${travados > 1 ? "s" : ""} · ` : ""}abrir a lista →</div></a>
   <div class="kpi"><button class="nx-olho" aria-label="Mostrar ou ocultar contagens"></button><div class="rot">Questões hoje</div><div class="v">${sens(qHoje)}</div><div class="nota">${seq} dia${seq === 1 ? "" : "s"} seguido${seq === 1 ? "" : "s"}</div></div>
   <div class="kpi"><div class="rot">Acerto em 7 dias</div><div class="v"><span class="selo ${tom(ac7)}">${pct(ac7)}</span></div><div class="nota">${sens(num(t7))} questões</div></div>
   <div class="kpi kpi-anel">${prov != null ? anel(prov, P.total_pontos, P.alvo_pontos) : ""}<div><div class="rot">Nota estimada</div><div class="v">${prov ?? "—"}<small>/${P?.total_pontos ?? 220}</small></div><div class="nota">alvo ${P?.alvo_pontos ?? "—"}</div></div></div>
@@ -163,6 +167,10 @@ if (meta) {
     <div class="barra"><div style="width:${p}%"></div><i style="left:${esperado}%"></i></div>
     <div class="dias">${diasAtras(14).map((k) => `<span class="${porDia[k]?.t ? "cheio" : ""} ${k === hoje ? "hoje" : ""}" title="${k.slice(8)}/${k.slice(5, 7)}"></span>`).join("")}</div>
     <details class="rfb-det"><summary>Por bloco${metaInicio && metaInicio !== iso(seg) ? " · meta de outra semana" : ""}</summary><ul class="mini">${atras.map(([b, f, m]) => `<li><span>${esc(b)}</span><span>${sens(f)} / ${m}</span></li>`).join("")}</ul></details>`;
+}
+if (cotaEd?.falta) {
+  const curto = (s) => s.replace("Legislação ", "Leg. ").replace("Direito ", "Dir. ").replace("Contabilidade Geral e Avançada", "Contabilidade");
+  semanaHtml += `<p class="ed-cota"><a href="${abrir("RFB/Edital verticalizado")}">Edital, peso 2: ${cotaEd.falta} itens sem questão</a><br><small>${cotaEd.ritmo != null ? `ritmo de ${cotaEd.ritmo} por semana, cota ${cotaEd.cota}` : `cota de ${cotaEd.cota} por semana`}${cotaEd.atrasadas?.length ? ` · atrasadas: ${esc(cotaEd.atrasadas.map(curto).join(", "))}` : ""}</small></p>`;
 }
 html(`<section class="rfb-duas">
   <div class="caixa"><div class="cab"><h3>Hoje</h3><a href="${abrir("Painel/Plano do dia")}">plano →</a></div><ul class="slots">${hojeHtml}</ul></div>

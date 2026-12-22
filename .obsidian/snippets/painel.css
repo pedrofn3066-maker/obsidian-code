@@ -246,6 +246,8 @@ body .leitura .callout[data-callout="semolhar"] > .callout-content { background:
 .rfb .slots .mat { flex: 1; min-width: 0; }
 .rfb .slots .min { font-size: 0.8em; color: var(--text-faint); white-space: nowrap; }
 .rfb .meta-num { font-size: 1.6em; font-weight: 700; color: var(--nx-forte); margin: 2px 0 10px; }
+.rfb .ed-cota { margin: 12px 0 0; font-size: 0.9em; line-height: 1.45; }
+.rfb .ed-cota small { color: var(--rfb-texto2); }
 .rfb .meta-num small { font-size: 0.5em; font-weight: 500; color: var(--rfb-texto2); }
 .rfb .barra { position: relative; height: 8px; border-radius: 99px; background: var(--rfb-trilho); }
 .rfb .barra > div { height: 100%; border-radius: 99px; background: var(--rfb-acento); }

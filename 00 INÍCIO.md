@@ -18,7 +18,7 @@ await dv.view("Painel/views/inicio")
 > | 4 | Fechar o dia: cadernos do TEC no Diario | `/importar-tec` (no Mac) |
 > | Domingo | Simulado, correção e balanço da semana | [[Fechamento da semana]] |
 >
-> **Sob demanda, fora da ordem:** `/aula` (um trecho que eu escolho), `/tutor` (entender ou memorizar), `/tirar-duvida` (uma pergunta), `/absorver-caderno` (pontos de um caderno do TEC).
+> **Sob demanda, fora da ordem:** `/aula` (um trecho que eu escolho), *me destrava em X* (errei o mesmo tópico várias vezes), `/tutor` (entender ou memorizar), `/tirar-duvida` (uma pergunta), `/absorver-caderno` (pontos de um caderno do TEC).
 
 > [!note]- Consultar (não é para estudar agora)
 > Abrir só para **procurar uma coisa específica**, nunca para "dar uma olhada".

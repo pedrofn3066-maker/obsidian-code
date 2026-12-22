@@ -3741,6 +3741,46 @@ C – Empréstimos e Financiamentos    (Passivo Circulante ou PNC)  Valor Nomina
 
 ---
 
+### Encargos financeiros × despesas financeiras × custos de transação; variação monetária
+- [ ] status [dom:: 0] [peso:: 3]
+
+*(Absorvido em 22/12/2026, item 15 do edital da RFB. Fonte: PDF 36 de Contabilidade Geral, p. 21–27 e 53.)*
+
+| Conceito | O que entra | O que não entra |
+| --- | --- | --- |
+| **Despesas financeiras** | remuneração do recurso: juros, atualização monetária, variação cambial | taxas, descontos, prêmios, despesas administrativas, honorários |
+| **Custos de transação** | gastos incrementais da captação: advogados, auditores, publicidade, comissões, registro | ágio ou deságio, despesas financeiras, custos internos administrativos |
+| **Encargos financeiros** | <mark style="background:#fff88f">a soma dos dois + prêmios, descontos, ágios e deságios</mark> | — |
+
+- **Encargos = valores pagos (ou a pagar) − valores recebidos.** É o conceito **mais amplo** dos três.
+- **Juros passivos** nascem da captação de recursos ou do atraso no pagamento de obrigações; vão ao resultado por **competência**.
+- **Variação monetária:** atualização de ativos e passivos pela **taxa de câmbio** (variação cambial) ou por **índice ou coeficiente** legal ou contratual (p. 53).
+
+```
+Variação monetária passiva   D Variação Monetária Passiva (despesa financeira) / C Obrigação a Pagar
+```
+
+> [!quote]- Texto literal: definições do CPC 08 reproduzidas no PDF 36 (p. 22 e 24)
+> "Encargos financeiros: são a soma das despesas financeiras, dos custos de transação, prêmios, descontos, ágios, deságios e assemelhados, a qual representa a diferença entre os valores recebidos e os valores pagos (ou a pagar) a terceiros."
+> ⚠️ Conferido só com o PDF: o cofre não tem o CPC 08 oficial.
+
+> [!tip]- Lupa: por que a taxa de 6% virou 9%
+> **A ideia em uma frase:** o custo da captação reduz o que entrou, e por isso a taxa efetiva fica acima da contratada.
+> **Passo a passo (exemplo do PDF 36, p. 25–27):**
+> 1. Captação de R$ 1.000.000,00 a 6% a.a., com custos de transação de R$ 108.695,18: entram **R$ 891.304,82**.
+> 2. Oito parcelas de R$ 161.035,94: a taxa efetiva sobe para **9% a.a.**
+> 3. Encargos em 8 anos: 397 mil = **288 mil de juros + 109 mil de custos de transação**.
+> 4. No ano 1, a DRE recebe 9% × 891 mil = **80 mil** (60 de juros + 20 de amortização dos custos).
+> **O erro clássico:** aplicar a taxa contratada, ou tratar "encargos" e "despesas financeiras" como sinônimos.
+
+> [!example]- Cobrado em prova: CESPE 2013 · TRT-17 (gab. Certo) (PDF 36, p. 23–24)
+> O conceito de encargos financeiros é mais amplo que o de despesas financeiras, porque soma também custos de transação, prêmios, descontos e ágios.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#Mensuração Inicial e Custos de Transação (CPC 08)]]: o lançamento da captação líquida.
+> - [[P2 - Contabilidade Avançada e de Custos#Variações Cambiais em Moeda Estrangeira (CPC 02)]]: o caso da variação pela taxa de câmbio.
+> - [[P2 - Contabilidade Avançada e de Custos#- Ajuste a Valor Presente (CPC 12); e]]: os juros a transcorrer nas compras e vendas a prazo.
+
 ### Risco Sacado ou *Forfait* (Confirming / Operação Fornecedor-Banco)
 Operação estruturada em que o comprador de mercadorias convence uma instituição financeira a antecipar o pagamento de faturas ao seu fornecedor (p. 6-8):
 - **Natureza jurídica e econômica:** a empresa compradora <mark style="background:rgba(255,0,0,0.25)">deixa de ter uma dívida comercial com seu fornecedor</mark> (passivo de funcionamento sem juros explícitos) e <mark style="background:#fff88f"><mark style="background:rgba(255,0,0,0.25)">passa a figurar como devedora de um empréstimo financeiro oneroso perante o banco</mark></mark>, <mark style="background:rgba(255,0,0,0.25)">assumindo despesas financeiras</mark>.
@@ -4583,6 +4623,37 @@ Aumento com recursos novos  D Caixa / C Capital Social              (aumenta o t
 
 (https://www.tecconcursos.com.br/aulas/materias/21/assuntos/4727?indice=1&materia=4726)
     
+
+### - Adiantamento para Aumento de Capital (AFAC)
+- [ ] status [dom:: 0] [peso:: 3]
+
+*(Absorvido em 22/12/2026, item 1.6 do edital da RFB. Fonte: Aula 16, Patrimônio Líquido, p. 41–42.)*
+
+**O que é:** recurso que a empresa recebe de sócios ou acionistas para ser usado em **futuro** aumento do capital social. O dinheiro entrou, mas o aumento ainda não foi formalizado.
+
+| Situação | Onde fica | Por quê |
+| --- | --- | --- |
+| **Regra** | <mark style="background:#fff88f">passivo exigível</mark> | ainda não houve integralização: há obrigação com quem adiantou |
+| **Exceção:** sem hipótese de restituição (cláusula de absoluta condição de permanência na sociedade) | <mark style="background:#fff88f">patrimônio líquido</mark>, destacado do capital social | não há o que exigir da empresa |
+
+```
+Recebimento (regra)           D Bancos / C Adiantamento para Aumento de Capital (Passivo)      100.000
+Formalização do aumento       D Adiantamento para Aumento de Capital (Passivo) / C Capital Social (PL)   100.000
+```
+
+> [!warning]- Conferência pendente: norma do CFC
+> Fonte secundária (Portal de Contabilidade, `[externa]`: https://www.portaldecontabilidade.com.br/guia/adtofutaumcap.htm) atribui a mesma regra ao item 69 da CTG 2000 (Resolução CFC 1.159/2009), com o valor devolvível no **passivo não circulante**. O texto oficial não foi localizado.
+
+> [!tip]- Lupa: a pergunta que resolve a questão
+> **A ideia em uma frase:** o nome "capital" na conta não decide nada; decide saber se o dinheiro pode voltar para o sócio.
+> **Passo a passo:** (1) Pode ser devolvido? → passivo. (2) Não pode, em nenhuma hipótese? → PL. (3) Aumento formalizado → sai o adiantamento e entra Capital Social.
+> **Efeito no PL:** na regra, o PL só cresce na **formalização**; na exceção, cresce já no **recebimento**, e a formalização apenas troca de conta dentro do PL.
+> **O erro clássico:** lançar direto em Capital Social no recebimento, ou tratar todo adiantamento de sócio como PL.
+
+> [!info]- Ponte
+> - [[P2 - Contabilidade Avançada e de Custos#8. Passivo financeiro × instrumento patrimonial (CPC 39)]]: é a mesma lógica do item 16(a), com texto literal lá: só é instrumento patrimonial se não houver obrigação de entregar caixa.
+> - [[P2 - Contabilidade Avançada e de Custos#- Capital Social (Subscrito, a Realizar, Realizado)]]: aqui o dinheiro vem antes do aumento; no Capital a Realizar, a promessa vem antes do dinheiro.
+> - [[P1 - Auditoria#5. Recomposição do Fluxo de Caixa, Suprimentos sem Origem e LC 105/2001]]: aumento de capital sem prova da entrega e da origem é suprimento de caixa suspeito.
 
 ### - Ações (Ágio na Emissão, Reembolso, Resgate, Amortização, Gastos na Emissão)
 - [ ] status [dom:: 2] [peso:: 3]

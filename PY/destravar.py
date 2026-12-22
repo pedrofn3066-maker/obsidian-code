@@ -61,6 +61,15 @@ def falha(msg):
     sys.exit(f"ERRO: {msg}")
 
 
+def peso(nota):
+    """Peso da matéria no edital da RFB (NOTAS_PESO_2 do plano-dia). O prefixo P1/P2 do arquivo não é o peso:
+    Auditoria é P1 no nome e peso 2; Finanças Públicas, o contrário."""
+    try:
+        return 2 if af._pd.peso_dois(nota) else 1
+    except AttributeError:
+        return 2 if nota.startswith("P2") else 1
+
+
 def dia_br(iso):
     return f"{iso[8:10]}/{iso[5:7]}"
 
@@ -154,8 +163,7 @@ def travas(hoje, notas=None, chaves=None):
         motivo, fmt = diagnostico(jan, tent) if sit in ("travou", "não resolveu") else ("", "")
         out.append(dict(nota=rs[-1]["nota_txt"], heading=rs[-1]["head_txt"], sit=sit, jan=jan, motivo=motivo,
                         formato=fmt, tent=tent, n=len(rs), rs=rs))
-    p2 = lambda t: not t["nota"].startswith("P2")
-    return sorted(out, key=lambda t: (t["sit"] != "não resolveu", p2(t), -sum(r["res"] != "certa" for r in t["jan"]),
+    return sorted(out, key=lambda t: (t["sit"] != "não resolveu", -peso(t["nota"]), -sum(r["res"] != "certa" for r in t["jan"]),
                                       [-ord(c) for c in t["jan"][-1]["arq"][:10]] if t["jan"] else []))
 
 
@@ -166,6 +174,32 @@ def linha(t):
     return (f"- {rot}: [[{t['nota']}#{t['heading']}]] — {e} erros nas últimas {len(t['jan'])} ({desenho})\n"
             f"    por quê: {t['motivo']}\n    comece por: {FORMATOS[t['formato']]}"
             + (f" · já tentado: {', '.join(FORMATOS[x['formato']] for x in t['tent'])}" if t["tent"] else ""))
+
+
+def secao_fila(hoje):
+    """Seção "🧱 Travados" da Fila de revisão por tópico. O Revisar hoje lê a tabela; o INÍCIO, a contagem."""
+    ab = [t for t in travas(hoje) if t["sit"] in ("travou", "não resolveu")]
+    L = ["## 🧱 Travados (3 erros nas últimas 6 respostas) — destravar antes de mais questão", ""]
+    if ab:
+        L += ["| Tópico | Por quê | Peso | Comece por |", "| --- | --- | --- | --- |"]
+        L += [f"| [[{t['nota']}#{t['heading']}]] | {t['motivo'].replace('|', '/')} | {peso(t['nota'])} | "
+              f"{FORMATOS[t['formato']]} |" for t in ab]
+    else:
+        L += ["Nenhum."]
+    return "\n".join(L + ["", ""]), len(ab), {(norm(t["nota"]), norm(t["heading"])) for t in ab}
+
+
+def atualizar_fila(hoje):
+    """Troca só a seção e a contagem na fila já gravada: ela é regerada uma vez por dia, e a trava muda a cada lote."""
+    arq = RAIZ / "Painel" / "Fila de revisão por tópico.md"
+    if not arq.exists():
+        return
+    velho = arq.read_text(encoding="utf-8")
+    sec, n, _ = secao_fila(hoje)
+    novo = re.sub(r"## 🧱 .*?(?=^## )", lambda m: sec, velho, count=1, flags=re.S | re.M)
+    novo = re.sub(r"\d+ tópico\(s\) travado\(s\)", f"{n} tópico(s) travado(s)", novo, count=1)
+    if novo != velho:
+        arq.write_text(novo, encoding="utf-8")
 
 
 def achar(alvo, hoje):
@@ -298,6 +332,7 @@ def gravar(j, hoje, dry):
     DADOS.write_text(json.dumps(dados + [novo], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     DIA.mkdir(parents=True, exist_ok=True)
     alvo.write_text(montar(hoje), encoding="utf-8")
+    atualizar_fila(hoje)
     rel = alvo.relative_to(RAIZ).with_suffix("").as_posix()
     print(f"Gravado: {alvo.relative_to(RAIZ)}")
     print(f"Abrir: obsidian://open?vault={quote(RAIZ.name)}&file={quote(rel, safe='')}")
@@ -329,6 +364,7 @@ def main():
     abertas = [t for t in ts if t["sit"] in ("travou", "não resolveu")]
     teste = [t for t in ts if t["sit"] == "em teste"]
     if a.lote:                                     # chamado pelo registro: só fala se houver o que dizer
+        atualizar_fila(date.today())
         for t in abertas:
             print(linha(t))
         for t in ts:
