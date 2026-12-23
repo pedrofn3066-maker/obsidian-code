@@ -88,7 +88,7 @@ python3 "$HOME/Documents/nexus/PY/leitura-dia.py" --sem-completar
 - Datas de fechamento do peso 2 (desde 23/12/2026): cada slot de peso 2 mostra até quando fechar a matéria, quantos itens do edital seguem sem questão e quantos por semana são precisos, contra o ritmo dos últimos 14 dias; fica em destaque quando o ritmo está abaixo. As datas moram em `FECHAR_PESO_2` do `PY/plano-dia.py`; o cronograma, em [[Plano de ação RFB]]. Só mostra: não muda a escolha dos tópicos.
 - Prova em **21/03/2027**: o cabeçalho mostra quantos dias faltam. Fases: núcleo até 25/12/2026, amplitude até 12/02/2027, consolidação de 13/02 a 12/03 (sem *Ler*: só o que o erro apontar) e reta final de 13/03 até a prova.
 - O S6 (60 min, só RFB) é de questões de uma específica de peso 2; na quinta é a **discursiva curta**, com a matéria oposta à do sábado (semana ímpar: sábado DT, quinta LA; par: o contrário).
-- Discursiva por fase, nos níveis da `/redacao`: iniciante (1 quesito, 5–7 linhas) até 25/12; intermediário (2–3 quesitos, 10–15 linhas) até 31/01; avançado (caso inteiro) até 12/02; avançado cronometrado (25–30 linhas) até a prova. O slot mostra a matéria e o nível do dia.
+- Discursiva por fase, nos níveis da `/redacao`: iniciante (1 quesito, 5–7 linhas) até 25/12; intermediário (2–3 quesitos, 10–15 linhas) até 15/01 (era 31/01 até 23/12/2026); avançado (caso inteiro) até 12/02; avançado cronometrado (25–30 linhas) até a prova. O slot mostra a matéria e o nível do dia.
 
 ## Completar o slot (desde 14/11/2026)
 

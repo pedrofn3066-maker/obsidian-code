@@ -354,8 +354,14 @@ Levantamento de 07/12/2026 no QuestFlow (REGULAR FISCAL 4.0, só banca FGV, nenh
 | Direito Financeiro (AFO) (289) | 8 | 320 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=289&qf_last_discipline=289&qf_view=questions) |
 | Tecnologia da Informação (290) | 10 | 385 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=290&qf_last_discipline=290&qf_view=questions) |
 | Contabilidade Pública (291) | 8 | 305 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=291&qf_last_discipline=291&qf_view=questions) |
+| Direito Previdenciário (2331) · Sprint | 5 | 200 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2331&qf_view=questions) |
+| Legislação Tributária (2332) · Sprint | 10 | 355 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2332&qf_view=questions) |
+| Comércio Internacional (2333) · Sprint | 10 | 385 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2333&qf_view=questions) |
+| Legislação Aduaneira (2334) · Sprint | 9 | 305 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2334&qf_view=questions) |
 
-Total: 20 disciplinas, 5869 questões.
+Total: 24 disciplinas, 7114 questões (20 e 5869 do REGULAR FISCAL 4.0; 4 e 1245 do Sprint AFRFB).
+
+**Sprint AFRFB (cadastrado em 23/12/2026):** as linhas marcadas "Sprint" (`qf_tracker=435`) vêm de `inbox/RFB/Vinteum/sprint-afrfb.json`. Entraram só as quatro matérias de peso 2 que não tinham caderno FGV. As outras 13 disciplinas do Sprint são de matérias que já têm cadernos aqui ou de peso 1 e ficaram de fora, para não misturar o histórico dos blocos. Bloco "Extra" está sem tema e sem prioridade no site e vai para o fim da fila. A ordem das linhas no JSON é a ordem de escolha dentro da mesma prioridade; desde 23/12/2026 ela segue a lacuna do Pedro, sem mudar a prioridade do VINTEUM: Previdenciário começa pelo III e pelo II, Comércio Internacional pelo V e pelo VII, Tributária Federal pelo II.
 
 ```json
 {
@@ -573,6 +579,48 @@ Total: 20 disciplinas, 5869 questões.
       ["VI","Demonstrações Contábeis Aplicadas ao Setor Público - Parte 02","baixa",40],
       ["VII","Demonstrações Contábeis Aplicadas ao Setor Público - Parte 03","media",40],
       ["VIII","NBC TSP 34 - Custos no Setor Público","media",35]
+    ]},
+    {"id": 2331, "nome": "Direito Previdenciário", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2331&qf_view=questions", "materias": ["Direito Previdenciário"], "notas": ["P2 - Direito Previdenciário"], "blocos": [
+      ["III","Financiamento da Seguridade Social e salário de contribuição","alta",45],
+      ["II","Regime Geral de Previdência Social: segurados e dependentes","alta",40],
+      ["I","Seguridade Social: conceitos, origem e princípios","alta",40],
+      ["II - Extra","(sem tema no site)","",40],
+      ["IV","Responsabilidade solidária, isenções, parcelamentos e ilícitos previdenciários","media",35]
+    ]},
+    {"id": 2332, "nome": "Legislação Tributária", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2332&qf_view=questions", "materias": ["Legislação Tributária Federal"], "notas": ["P2 - Legislação Tributária Federal"], "blocos": [
+      ["II","Tributação das pessoas jurídicas (IRPJ)","alta",40],
+      ["I","Princípios constitucionais do Imposto sobre a Renda e IRPF","alta",40],
+      ["III","Imposto sobre Produtos Industrializados (IPI)","alta",40],
+      ["IV","ITR e Imposto Seletivo (IS)","media",30],
+      ["V","Imposto sobre Operações Financeiras (IOF)","baixa",30],
+      ["VI","Contribuições sociais, PIS/Pasep e Cofins","alta",40],
+      ["VII","CSLL e Cide-Combustíveis","media",40],
+      ["VIII","Simples Nacional","media",40],
+      ["IX","Contribuição Social sobre Bens e Serviços (CBS)","alta",30],
+      ["X","Jurisprudência sobre tributos federais","baixa",25]
+    ]},
+    {"id": 2333, "nome": "Comércio Internacional", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2333&qf_view=questions", "materias": ["Comércio Internacional"], "notas": ["P2 - Comércio Internacional"], "blocos": [
+      ["V","Práticas Desleais de Comércio, Defesa Comercial e valoração aduaneira","alta",40],
+      ["VII","Mercosul e Classificação aduaneira","alta",40],
+      ["I","Teorias do comércio e sistema monetário internacional","alta",40],
+      ["II","Integração econômica e sistemas preferenciais","alta",40],
+      ["III","OMC: estrutura e funcionamento","media",35],
+      ["IV","Acordos administrados pela OMC","media",35],
+      ["VI","Políticas comerciais","media",35],
+      ["VIII","Sistema administrativo e instituições intervenientes","media",40],
+      ["IX","Contratos internacionais e INCOTERMS","media",40],
+      ["X","Pagamentos, câmbio, seguros e controles","alta",40]
+    ]},
+    {"id": 2334, "nome": "Legislação Aduaneira", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2334&qf_view=questions", "materias": ["Legislação Aduaneira"], "notas": ["P2 - Legislação Aduaneira"], "blocos": [
+      ["I","Jurisdição aduaneira e Controle aduaneiro de veículos","media",30],
+      ["II","Imposto de Importação","alta",35],
+      ["III","Imposto de Exportação e demais tributos sobre o comércio exterior","alta",35],
+      ["IV","Regimes aduaneiros especiais","alta",40],
+      ["IV - Extra","(sem tema no site)","",30],
+      ["V","Regimes aduaneiros aplicados em áreas especiais","media",40],
+      ["VI","Controle aduaneiro de mercadorias","alta",40],
+      ["VII","Infrações e Penalidades aduaneiras","baixa",30],
+      ["VIII","Crédito tributário, Processo fiscal e Programas de conformidade","media",25]
     ]}
   ]
 }

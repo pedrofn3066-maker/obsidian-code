@@ -1997,7 +1997,7 @@ def resolver(rotulo, semana):
 # Progressão da discursiva da RFB (desde 18/12/2026), nos níveis da /redacao: começa por casos menores.
 NIVEIS_DISCURSIVA = [
     (date(2026, 12, 25), "iniciante", "1 quesito, 5–7 linhas"),
-    (date(2027, 1, 31), "intermediário", "2–3 quesitos num mini caso, 10–15 linhas"),
+    (date(2027, 1, 15), "intermediário", "2–3 quesitos num mini caso, 10–15 linhas"),
     (date(2027, 2, 12), "avançado", "o caso inteiro, sem cronômetro"),
     (date(2027, 3, 21), "avançado cronometrado", "o caso inteiro em 25–30 linhas, no tempo de prova"),
 ]
@@ -2504,7 +2504,7 @@ def cadernos_absorvidos(discs):
             cab = f.read_text(encoding="utf-8")[:800]
             nome = re.search(r'^caderno:\s*"?(.+?)"?\s*$', cab, re.M)
             idc = re.search(r"^idCaderno:\s*(\d+)", cab, re.M)
-            m = nome and re.match(r"^(.+?)\s+-\s+Bloco\s+([IVXLC]+)\s+-\s+" + BANCA_ALVO + r"\b", nome.group(1), re.I)
+            m = nome and re.match(r"^(.+?)\s+-\s+Bloco\s+([IVXLC]+(?:\s+-\s+Extra)?)\s+-\s+" + BANCA_ALVO + r"\b", nome.group(1), re.I)
             if not (m and idc and discs):
                 continue
             d = max(discs, key=lambda d: _parecido(m.group(1), d["nome"]))
@@ -2576,7 +2576,7 @@ def _montar_caderno(c, minutos, todas):
             "qtd": c["qtd"], "feitas": c["antes"], "q": q, "min": q * MIN_POR_QUESTAO,
             "turno": min(c["antes"] // q_turno + 1, turnos) if turnos else None, "turnos": turnos,
             "feito": c["hoje"], "absorvido": bool(idc),
-            "link": TEC_CADERNO.format(idc) if idc else QF_DISCIPLINA.format(c["d"]["id"]),
+            "link": TEC_CADERNO.format(idc) if idc else (c["d"].get("url") or QF_DISCIPLINA.format(c["d"]["id"])),
             "adiados": [], "ini": 0, "fim": q * MIN_POR_QUESTAO}
 
 

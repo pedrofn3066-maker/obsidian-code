@@ -1,0 +1,3699 @@
+{
+ "levantado_em": "2026-12-23",
+ "fonte": "Sprint AFRFB",
+ "disciplinas": [
+  {
+   "id": 2320,
+   "qf_tracker": 435,
+   "nome": "Língua Portuguesa",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2320&qf_view=questions",
+   "total_blocos": 8,
+   "total_questoes": 280,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Ortografia, acentuação gráfica morfologia e colocação pronominal",
+     "prioridade": "media",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 11531,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Semântica",
+     "prioridade": "media",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 11532,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "Sintaxe e vozes verbais",
+     "prioridade": "media",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 11533,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "Pontuação, Regência, Crase e Concordância",
+     "prioridade": "baixa",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 11534,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "V",
+     "tema": "Coesão, coerência, clareza e correção",
+     "prioridade": "alta",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 11535,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VI",
+     "tema": "Reescrita de frases e Paralelismo",
+     "prioridade": "media",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 11536,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VII",
+     "tema": "Linguagem, tipologia e gênero textual e questões mescladas",
+     "prioridade": "alta",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 11537,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VIII",
+     "tema": "Interpretação de textos",
+     "prioridade": "alta",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 11538,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 280,
+    "set_id": 11539,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Ortografia e Acentuação gráfica."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Morfologia."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Colocação Pronominal."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Semântica."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Sintaxe."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Vozes (voz passiva e voz ativa)."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Pontuação."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Regência (Verbal e Nominal). Crase."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Concordância (Verbal e Nominal)."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Coesão e Coerência."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Clareza e Correção."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Reescrita de Frases (Substituição de palavras/ trechos de texto)."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Paralelismo."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Linguagem."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Tipologia e Gênero Textual."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Questões Mescladas (Interpretação de Textos ou Gramática)"
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Interpretação e Compreensão de Textos."
+    }
+   ]
+  },
+  {
+   "id": 2321,
+   "qf_tracker": 435,
+   "nome": "Língua Inglesa",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2321&qf_view=questions",
+   "total_blocos": 6,
+   "total_questoes": 180,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Interpretação de textos – Parte 1",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11540,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Interpretação de textos – Parte 2",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11541,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "Interpretação de textos – Parte 3",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11542,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "Interpretação de textos – Parte 4",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11543,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "V",
+     "tema": "Interpretação de textos – Parte 5",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11544,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VI",
+     "tema": "Vocabulário",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11545,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 180,
+    "set_id": 11546,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Interpretação de Textos – Parte 1."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Interpretação de Textos – Parte 2."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Interpretação de Textos – Parte 3."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Interpretação de Textos – Parte 4."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Interpretação de Textos – Parte 5."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Vocabulário."
+    }
+   ]
+  },
+  {
+   "id": 2322,
+   "qf_tracker": 435,
+   "nome": "Raciocínio Lógico-Matemático e Estatística",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2322&qf_view=questions",
+   "total_blocos": 8,
+   "total_questoes": 160,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Lógica de proposições: operadores, tabela verdade e equivalências",
+     "prioridade": "media",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11547,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Lógica de argumentação e diagramas lógicos",
+     "prioridade": "baixa",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11548,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "Associação de informações e verdade/mentira",
+     "prioridade": "baixa",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11549,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "Sequências, orientação espacial e temporal e raciocínio verbal",
+     "prioridade": "media",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11550,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "V",
+     "tema": "Conjuntos e números",
+     "prioridade": "media",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11551,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VI",
+     "tema": "Porcentagem, juros e proporcionalidade",
+     "prioridade": "alta",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11552,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VII",
+     "tema": "Contagem, probabilidade, problemas aritméticos, geométricos e matriciais e gráficos",
+     "prioridade": "alta",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11553,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VIII",
+     "tema": "Medidas, geometria básica e plano cartesiano",
+     "prioridade": "alta",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11554,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 160,
+    "set_id": 11555,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": ". Lógica de Proposições:"
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Proposições: Definição, Reconhecimento, Princípios Lógicos."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Operadores Lógicos. Tabela Verdade."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Tautologia, Contradição e Contingência."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Equivalências Lógicas."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": ". Lógica de Argumentação:"
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Argumentos - métodos decorrentes da tabela verdade."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Diagramas lógicos."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Associação de informações. Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Exercícios de \\\"verdade/mentira\\\"."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Sequências de números, figuras, letras e palavras (raciocínio sequencial)."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Orientação no plano, no espaço e no tempo (orientação espacial e temporal)."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Raciocínio verbal e raciocínio matemático. Formação de conceitos. Discriminação de elementos."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Conjuntos e suas operações, diagramas."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Números inteiros, racionais e reais e suas operações."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Porcentagem. Juros."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Proporcionalidade direta e inversa."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Problemas de contagem e noções de probabilidade."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Raciocínio lógico envolvendo problemas aritméticos, geométricos e matriciais."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Compreensão de dados apresentados em gráficos e tabelas."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Medidas de comprimento, área, volume, massa e tempo."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Geometria básica: ângulos, triângulos, polígonos, distâncias, proporcionalidade, perímetro e área."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Plano cartesiano: sistema de coordenadas, distância."
+    }
+   ]
+  },
+  {
+   "id": 2356,
+   "qf_tracker": 435,
+   "nome": "Estatística",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2356&qf_view=questions",
+   "total_blocos": 8,
+   "total_questoes": 160,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Conceitos, apresentação de dados e medidas de posição",
+     "prioridade": "alta",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11700,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Medidas de dispersão, assimetria e outros temas de estatística descritiva",
+     "prioridade": "alta",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11701,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "Probabilidade",
+     "prioridade": "alta",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11702,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "Distribuições discretas e contínuas",
+     "prioridade": "media",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11703,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "V",
+     "tema": "Amostragem, estimação pontual e intervalos de confiança",
+     "prioridade": "media",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11704,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VI",
+     "tema": "Testes de hipóteses",
+     "prioridade": "baixa",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11705,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VII",
+     "tema": "Correlação e regressão linear",
+     "prioridade": "baixa",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11706,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VIII",
+     "tema": "Séries temporais",
+     "prioridade": "baixa",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 11707,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 160,
+    "set_id": 11708,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Estatística Descritiva."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Conceitos e Formas de Apresentação de Dados."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Medidas de Posição."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Estatística Descritiva."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Medidas de Dispersão."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Assimetria e outros temas de Estatística Descritiva."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Probabilidade. Probabilidade condicional. Independência. Teorema de Bayes."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Distribuições Discretas: Binomial, Poisson, Geométrica."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Distribuições Contínuas: Normal, Exponencial."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Amostragem."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Estimação Pontual."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Intervalos de confiança."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Testes de Hipóteses."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Correlação e Regressão Linear."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Séries temporais."
+    }
+   ]
+  },
+  {
+   "id": 2323,
+   "qf_tracker": 435,
+   "nome": "Direito Constitucional",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2323&qf_view=questions",
+   "total_blocos": 9,
+   "total_questoes": 300,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Princípios fundamentais, Direitos e garantias fundamentais, Nacionalidade e Direitos políticos",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12130,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Organização do Estado e Administração Pública",
+     "prioridade": "alta",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12131,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "Poder Legislativo, Fiscalização, processo legislativo e Poder Executivo",
+     "prioridade": "alta",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12132,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "Poder Judiciário e Funções essenciais à Justiça",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 12133,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "V",
+     "tema": "Sistema Tributário Nacional e Finanças Públicas",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 12134,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VI",
+     "tema": "Controle de constitucionalidade",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 12135,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VII",
+     "tema": "Teoria geral do Estado e da Constituição, poder constituinte e eficácia das normas",
+     "prioridade": "baixa",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 12136,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VIII",
+     "tema": "Jurisprudência em Direito Constitucional",
+     "prioridade": "alta",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12137,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Extra",
+     "tema": "Defesa do Estado, ordem econômica, ordem social e ADCT",
+     "prioridade": "baixa",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12138,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 300,
+    "set_id": 12139,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Dos Princípios Fundamentais (arts. 1º a 4)."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Direitos e Garantias Fundamentais (art. 5º):"
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Dos Direitos e Deveres Individuais e Coletivos (art. 5º)"
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Dos Direitos Sociais (arts. 6º a 11)"
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Da Nacionalidade (arts. 12 e 13)"
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Dos Direitos Políticos (arts. 14 a 16)"
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Dos Partidos Políticos (art. 17)"
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Da Organização do Estado (arts. 18 a 36)"
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Da Organização Político-Administrativa (arts. 18 e 19)"
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Da União (arts. 20 a 24)"
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Dos Estados Federados (arts. 25 a 28)"
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Dos Municípios (arts. 29 a 31)"
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Do Distrito Federal (art. 32)"
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Da Administração Pública (arts. 37 a 41)"
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Disposições Gerais (arts. 37 e 38)"
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Dos Servidores Públicos (arts. 39 a 41)"
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Do Poder Legislativo:"
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Da Fiscalização Contábil, Financeira e Orçamentária (arts. 70 a 75)"
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Do Processo Legislativo (arts. 59 a 69)"
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Do Poder Executivo (arts. 76 a 91)"
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Do Presidente e do Vice-Presidente da República (arts. 76 a 83)"
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Das Atribuições do Presidente da República (art. 84)"
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Da Responsabilidade do Presidente da República (arts. 85 e 86)"
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Dos Ministros de Estado (arts. 87 e 88)"
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Poder Judiciário (arts. 92 a 126)"
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Das Disposições Gerais (Poder Judiciário, arts. 92 a 100)"
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Do Supremo Tribunal Federal - STF (arts. 101 a 103)"
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Das Súmulas Vinculantes (art. 103-A)"
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Do Superior Tribunal de Justiça (arts. 104 e 105)"
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Tribunais Regionais Federais e os Juízes Federais (arts. 106 a 110)"
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Funções Essenciais à Justiça (arts. 127 a 135)"
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Ministério Público (arts. 127 a 130)"
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Da Advocacia Pública (arts. 131 e 132)"
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Advocacia Privada e Defensoria Pública (arts. 133 a 135)"
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Do Sistema Tributário Nacional (arts. 145 a 162):"
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Dos Princípios Gerais (arts. 145 a 149-A)"
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Da Repartição das Receitas Tributárias (arts. 157 a 162)"
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Finanças Públicas:"
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Dos Orçamentos (Finanças Públicas, arts. 165 a 169)"
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Controle de Constitucionalidade."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Emenda, reforma e revisão constitucional."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Teoria Geral do Estado."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Teoria geral da Constituição."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Supremacia da Constituição."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Poder Constituinte."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Princípios constitucionais."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Aplicabilidade das normas constitucionais. Normas de eficácia plena, contida e limitada. Normas programáticas. Interpretação Constitucional."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Hierarquia das normas jurídicas."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Jurisprudência em Direito Constitucional."
+    },
+    {
+     "bloco": "Bloco Extra",
+     "titulo": "Da Defesa do Estado e das Instituições Democráticas (arts. 136 a 144)"
+    },
+    {
+     "bloco": "Bloco Extra",
+     "titulo": "Da Ordem Econômica e Financeira (arts. 170 a 192)"
+    },
+    {
+     "bloco": "Bloco Extra",
+     "titulo": "Da Ordem Social (arts. 193 a 232)"
+    },
+    {
+     "bloco": "Bloco Extra",
+     "titulo": "Das Disposições Constitucionais Gerais (arts. 233 a 250)"
+    },
+    {
+     "bloco": "Bloco Extra",
+     "titulo": "Do Ato das Disposições Constitucionais Transitórias (ADCT)"
+    }
+   ]
+  },
+  {
+   "id": 2324,
+   "qf_tracker": 435,
+   "nome": "Direito Administrativo",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2324&qf_view=questions",
+   "total_blocos": 9,
+   "total_questoes": 270,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Princípios administrativos e Organização administrativa",
+     "prioridade": "baixa",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11556,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Poderes administrativos e Atos administrativos",
+     "prioridade": "baixa",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11557,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "Responsabilidade Civil, Controle da Administração e Intervenção na propriedade",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11558,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "Servidores Públicos e Lei nº 8.112/1990",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11559,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "V",
+     "tema": "Serviços públicos, Terceiro setor, Bens públicos",
+     "prioridade": "baixa",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11560,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VI",
+     "tema": "Licitações e Contratos",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11561,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VII",
+     "tema": "Improbidade Administrativa e Processo Administrativo",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11562,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VIII",
+     "tema": "Lei de Acesso à Informação e LGPD",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11563,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Extra",
+     "tema": "Jurisprudência em Direito Administrativo",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11564,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 270,
+    "set_id": 11565,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Princípios Administrativos."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Organização Administrativa."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Poderes da administração pública."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Atos Administrativos."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Responsabilidade Civil do Estado."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Controle da Administração Pública."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Intervenção do Estado na propriedade."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Servidores Públicos: normas constitucionais."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Lei nº 8.112/1990 (Regime Jurídico dos Servidores Públicos Civis da União)."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Serviços Públicos."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Entidades do Terceiro Setor."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Consórcios públicos."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Bens Públicos."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Licitações (Lei nº 14.133/2021)."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Contratos Administrativos (Lei nº 14.133/2021)."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Improbidade Administrativa (Lei nº 8.429/1992)."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Processo Administrativo (Lei nº 9.784/1999)."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Lei de Acesso à Informação (Lei nº 12.527/2011)."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)."
+    },
+    {
+     "bloco": "Bloco Extra",
+     "titulo": "Jurisprudência em Direito Administrativo."
+    }
+   ]
+  },
+  {
+   "id": 2325,
+   "qf_tracker": 435,
+   "nome": "Economia e Finanças Públicas",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2325&qf_view=questions",
+   "total_blocos": 12,
+   "total_questoes": 380,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Funções econômicas do Estado e Tributação",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 11724,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Ingressos e Receitas públicas",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 11725,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "Conceitos básicos, Demanda e oferta e Elasticidades",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11726,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "Teoria do consumidor e produção",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11727,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "V",
+     "tema": "Custos, Mercados competitivos e Poder de mercado",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11728,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VI",
+     "tema": "Eficiência econômica e Falhas de mercado",
+     "prioridade": "baixa",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11729,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VII",
+     "tema": "Economia Comportamental",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11730,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VIII",
+     "tema": "Contas nacionais e Balanço de pagamentos",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11731,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IX",
+     "tema": "Moeda, Política fiscal e Política monetária",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11732,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "X",
+     "tema": "Ciclos econômicos, modelo IS‑LM, Inflação e regimes cambiais",
+     "prioridade": "baixa",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11733,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "XI",
+     "tema": "Resultados fiscais, dívida pública e regras fiscais",
+     "prioridade": "baixa",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11734,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "XII",
+     "tema": "Planos de estabilização econômica no Brasil",
+     "prioridade": "baixa",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11735,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 375,
+    "set_id": 11736,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Funções econômicas do Estado: Função alocativa. Função distributiva. Função estabilizadora."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Tributação como instrumento de financiamento do Estado e de atuação econômica e social."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Ingressos e receitas públicos: conceitos, distinções e classificações fundamentais."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Fontes tributárias e não tributárias de financiamento público."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Conceitos básicos (microeconomia)."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Demanda e oferta."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Elasticidades."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Teoria do Consumidor."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Produção."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Custos."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Mercados competitivos: concorrência perfeita, maximização de lucros, oferta da firma e equilíbrio de mercado."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Poder de mercado: monopólio, monopsônio e oligopólio."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Eficiência econômica."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Falhas de mercado."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Economia comportamental."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Contas Nacionais."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Balanço de Pagamentos."
+    },
+    {
+     "bloco": "Bloco IX",
+     "titulo": "Política fiscal e Política Monetária."
+    },
+    {
+     "bloco": "Bloco IX",
+     "titulo": "Moeda."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Ciclos econômicos e estabilização econômica."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Modelo IS-LM."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Inflação."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Regimes Cambiais."
+    },
+    {
+     "bloco": "Bloco XI",
+     "titulo": "Resultados fiscais: resultados primário, nominal e operacional; dívida pública e sustentabilidade fiscal."
+    },
+    {
+     "bloco": "Bloco XI",
+     "titulo": "Regras fiscais e regime fiscal sustentável."
+    },
+    {
+     "bloco": "Bloco XII",
+     "titulo": "Planos de estabilização econômica no Brasil: Planos Cruzado, Bresser, Verão, Collor I, Collor II e Real."
+    }
+   ]
+  },
+  {
+   "id": 2326,
+   "qf_tracker": 435,
+   "nome": "Administração Geral",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2326&qf_view=questions",
+   "total_blocos": 10,
+   "total_questoes": 395,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Teorias da administração e Funções administrativas",
+     "prioridade": "media",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12227,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Planejamento: conceitos e níveis",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12228,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "Planejamento: diagnóstico, BSC e outras ferramentas",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12229,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "Organização, Direção e Liderança",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12230,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "V",
+     "tema": "Comportamento organizacional, Controle e Governança corporativa",
+     "prioridade": "media",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12231,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VI",
+     "tema": "Gestão de Pessoas",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12232,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VII",
+     "tema": "Gestão do desempenho e Gestão por competências",
+     "prioridade": "media",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12233,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VIII",
+     "tema": "Gestão de Processos",
+     "prioridade": "baixa",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12234,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IX",
+     "tema": "Gestão por Resultados e indicadores de desempenho",
+     "prioridade": "baixa",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12235,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "X",
+     "tema": "Gestão de Riscos",
+     "prioridade": "media",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12236,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 388,
+    "set_id": 12237,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Teoria da administração e das organizações."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Funções de administração: planejamento, organização, direção e controle."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Planejamento Estratégico. Planejamento tático. Planejamento operacional. E Outros tópicos implícitos."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Planejamento Estratégico. Planejamento tático. Planejamento operacional. E Outros tópicos implícitos."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Organização: princípios de organização; estrutura organizacional; departamentalização; centralização e descentralização."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Liderança."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Comportamento organizacional: cultura organizacional; comunicação; equipes de trabalho."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Controle: tipos de controle; sistemas de controle."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Gestão de pessoas: conceitos básicos; abordagem estratégica; indicadores de gestão de pessoas."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Gestão do desempenho: visão geral e conceitos básicos; relação com os demais processos de gestão de pessoas; métodos."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Gestão por competências."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Gestão de processos. Conceitos da abordagem por processos."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Técnicas de mapeamento, análise e melhoria de processos."
+    },
+    {
+     "bloco": "Bloco IX",
+     "titulo": "Gestão por Resultados."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Gestão de Riscos"
+    }
+   ]
+  },
+  {
+   "id": 2379,
+   "qf_tracker": 435,
+   "nome": "Administração Pública",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2379&qf_view=questions",
+   "total_blocos": 5,
+   "total_questoes": 200,
+   "blocos": [
+    {
+     "bloco": "Suprassumo I",
+     "tema": "Evolução da Administração Pública, participação e controle social",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12238,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Suprassumo II",
+     "tema": "Governança, gestão e planejamento no setor público",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12239,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Suprassumo III",
+     "tema": "Transparência e accountability",
+     "prioridade": "media",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12240,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Suprassumo IV",
+     "tema": "Resultados, valor público e foco no usuário",
+     "prioridade": "media",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12241,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Suprassumo V",
+     "tema": "Governo digital, serviços públicos e inovação",
+     "prioridade": "media",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12242,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Caderno Completo",
+    "questoes": 200,
+    "set_id": 12243,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Evolução da Administração Pública: Modelo patrimonial, burocrático, gerencial."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Participação e Controle Social."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Governança e Gestão Públicas: conceitos, distinções, relações e funções."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Transparência e Accountability."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Entregas, resultados e geração de valor público."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Prestação de serviços públicos com foco no usuário: simplificação, acessibilidade, experiência e satisfação."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Governo Digital, Serviços Públicos e Inovação:"
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Princípios e Diretrizes do governo digital e eficiência pública."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Transformação digital, integração de serviços e canais de atendimento."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Inovação e transformação de serviços públicos."
+    }
+   ]
+  },
+  {
+   "id": 2327,
+   "qf_tracker": 435,
+   "nome": "Fluência em Dados",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2327&qf_view=questions",
+   "total_blocos": 11,
+   "total_questoes": 415,
+   "blocos": [
+    {
+     "bloco": "Suprassumo I",
+     "tema": "Ciência de Dados e Governança",
+     "prioridade": "baixa",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12332,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Suprassumo II",
+     "tema": "Bancos de Dados Relacionais. Principais SGBD’s.",
+     "prioridade": "media",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12336,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Suprassumo III",
+     "tema": "Linguagem SQL",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12337,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Suprassumo IV",
+     "tema": "Business Intelligence, Data Warehouse, Data Mart e ETL",
+     "prioridade": "media",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12340,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Suprassumo V",
+     "tema": "NoSQL",
+     "prioridade": "baixa",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12341,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Suprassumo VI",
+     "tema": "Análise de dados, Big Data e cloud computing",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12344,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Suprassumo VII",
+     "tema": "Inteligência artificial, IA generativa e PLN",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12346,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Suprassumo VIII",
+     "tema": "Machine Learning",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12347,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Suprassumo IX",
+     "tema": "Python, R e Versionamento",
+     "prioridade": "media",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12349,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Suprassumo X",
+     "tema": "Segurança da Informação",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12350,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Suprassumo Extra",
+     "tema": "Ética, Governança e Riscos em IA",
+     "prioridade": "alta",
+     "questoes": 15,
+     "banca": "FGV",
+     "set_id": 12353,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 415,
+    "set_id": 12355,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Conceitos de Fluências de Dados: Atributos, Métricas e Transformação de dados."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Governança de Dados: Conceitos, Papéis e Tipos (centralizada, compartilhada e federada)."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Ciência de dados: Importância da informação, Ciclo de vida do processo de ciência de dados e Papéis dos envolvidos em projetos de ciência de dados."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Qualidade de Dados: Conceitos e Dimensões."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Banco de Dados: Bancos de Dados Relacionais. Principais SGBD’s."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Linguagem SQL."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Business Intelligence e Analytics."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Elementos fundacionais de Big Data: Data Warehouse, Data Mart, ETL."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Banco de Dados: Não Relacionais (NoSQL)."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Ferramentas de Análise (PowerBI, Fabric)"
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Análise de dados: Agrupamentos, Tendências e Projeções."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Big Data."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Cloud Computing para Big Data."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Inteligência Artificial: Conceitos e aplicações de inteligência artificial"
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Inteligência artificial generativa: modelos de linguagem de grande escala (LLMs). Capacidades e limitações. Erro probabilístico, alucinação e viés algorítmico. Conceitos básicos de engenharia de prompts e de verificação de resultados gerados."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Processamento de linguagem natural."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Aprendizado de Máquina (Machine Learning)."
+    },
+    {
+     "bloco": "Bloco IX",
+     "titulo": "Linguagem Python e R."
+    },
+    {
+     "bloco": "Bloco IX",
+     "titulo": "Bibliotecas de visualização de dados."
+    },
+    {
+     "bloco": "Bloco IX",
+     "titulo": "Versionamento de códigos: ferramentas e comandos."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Segurança da informação aplicada à fluência em dados: Conceitos fundamentais de confidencialidade, integridade, disponibilidade e autenticidade. Classificação da informação. Privacidade e proteção de dados. Controle de acesso."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Principais riscos em projetos orientados por dados: vazamento, alteração indevida, acesso não autorizado, perda de dados e uso inadequado."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Compartilhamento seguro de arquivos, pastas, dashboards e relatórios."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Criptografia e proteção técnica básica.:"
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Noções de criptografia em repouso e em trânsito."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "HTTPS, VPN e armazenamento criptografado."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Riscos humanos e engenharia social: phishing, smishing, golpes por e-mail e mensagens falsas. Manipulação para obtenção de dados."
+    },
+    {
+     "bloco": "Bloco Extra",
+     "titulo": "Ética, riscos e governança da inteligência artificial:"
+    },
+    {
+     "bloco": "Bloco Extra",
+     "titulo": "Transparência e explicabilidade. Mitigação de vieses. Supervisão humana e responsabilidade decisória do agente público."
+    },
+    {
+     "bloco": "Bloco Extra",
+     "titulo": "Proteção de dados pessoais e protegidos por sigilo legal em sistemas de inteligência artificial."
+    },
+    {
+     "bloco": "Bloco Extra",
+     "titulo": "Política de Inteligência Artificial no âmbito da Secretaria Especial da Receita Federal do Brasil (Portaria RFB nº 647/2026)."
+    },
+    {
+     "bloco": "Bloco Extra",
+     "titulo": "Segurança em dados usados por IA e automação:"
+    },
+    {
+     "bloco": "Bloco Extra",
+     "titulo": "Riscos ao inserir dados sensíveis em ferramentas de IA e vazamento de informações em prompts."
+    },
+    {
+     "bloco": "Bloco Extra",
+     "titulo": "Cuidados com bases usadas para treinamento, teste e validação."
+    }
+   ]
+  },
+  {
+   "id": 2328,
+   "qf_tracker": 435,
+   "nome": "Contabilidade Geral e Avançada",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2328&qf_view=questions",
+   "total_blocos": 14,
+   "total_questoes": 350,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Conceitos básicos, Escrituração e regimes contábeis",
+     "prioridade": "baixa",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 11709,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Estoques e mercadorias",
+     "prioridade": "media",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 11710,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "Disponibilidades, Imobilizado e Intangível",
+     "prioridade": "alta",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 11711,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "Depreciação, Amortização e Valor recuperável",
+     "prioridade": "media",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 11712,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "V",
+     "tema": "Investimentos, Goodwill e Instrumentos financeiros",
+     "prioridade": "alta",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 11713,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VI",
+     "tema": "Passivos, debêntures, folha de pagamentos e Provisões",
+     "prioridade": "alta",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 11714,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VII",
+     "tema": "Patrimônio líquido, dividendos e juros sobre capital próprio",
+     "prioridade": "media",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 11715,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VIII",
+     "tema": "Demonstrações contábeis, BP e DRE",
+     "prioridade": "alta",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 11716,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IX",
+     "tema": "DMPL, DRA, Notas explicativas",
+     "prioridade": "baixa",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 11717,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "X",
+     "tema": "DFC e DVA",
+     "prioridade": "alta",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 11718,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "XI",
+     "tema": "CPCs 00, 06 e 07",
+     "prioridade": "media",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 11719,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "XII",
+     "tema": "CPCs 15, 23, 31 e 46",
+     "prioridade": "alta",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 11720,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Extra I",
+     "tema": "SPED Contábil",
+     "prioridade": "baixa",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 11721,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Extra II",
+     "tema": "Análise das Demonstrações",
+     "prioridade": "media",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 11722,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 350,
+    "set_id": 11723,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Conceito, Objeto, Finalidade, Técnicas, Equação patrimonial."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Escrituração. Balancete de Verificação, Atos e Fatos Contábeis. Contas."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Regimes Contábeis (competência, caixa e misto)."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Estoques: Mensuração, reconhecimento e divulgação (CPC 16)."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Operações com Mercadorias."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Critérios de avaliação do estoque (PEPS, UEPS, Média Pond. Móvel)."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Disponibilidades."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Perda com Créditos de Liquidação Duvidosa (PCLD)."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Ativo imobilizado (CPC 27. Lei 6.404)."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Ativos intangíveis (CPC 04, Lei 6.404)."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Depreciação, Amortização e Exaustão."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Redução ao valor recuperável de ativos (CPC 01)."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Investimentos avaliados pelo Custo/ MEP (CPC 18)."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Goodwill."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Instrumentos Financeiros (CPC 48)."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Empréstimos e Financiamentos."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Debêntures e títulos de dívida."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Folha de pagamentos."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Provisões, Passivos e ativos contingentes (CPC 25)."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Patrimônio Líquido."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Dividendos e Juros sobre capital próprio."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Elaboração e Apresentação das Dem. Contábeis (Lei 6.404)."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Balanço Patrimonial (BP)."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Demonstração do resultado do exercício (DRE)."
+    },
+    {
+     "bloco": "Bloco IX",
+     "titulo": "Demonstração das Mutações do Patrimônio Líquido (DMPL)."
+    },
+    {
+     "bloco": "Bloco IX",
+     "titulo": "Demonstração do resultado abrangente (DRA)."
+    },
+    {
+     "bloco": "Bloco IX",
+     "titulo": "Notas Explicativas."
+    },
+    {
+     "bloco": "Bloco IX",
+     "titulo": "Demonstração Contábil Consolidada."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Demonstração de Fluxo de Caixa (DFC)."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Demonstração de Valor Adicionado (DVA)."
+    },
+    {
+     "bloco": "Bloco XI",
+     "titulo": "Estrutura Conceitual Básica da Contabilidade (CPC 00)."
+    },
+    {
+     "bloco": "Bloco XI",
+     "titulo": "Arrendamento mercantil (financeiro e operacional - CPC 06)."
+    },
+    {
+     "bloco": "Bloco XI",
+     "titulo": "Subvenção e Assistência Governamentais (CPC 07)."
+    },
+    {
+     "bloco": "Bloco XII",
+     "titulo": "Combinação de Negócios, Fusão, Incorporação e Cisão (CPC 15)."
+    },
+    {
+     "bloco": "Bloco XII",
+     "titulo": "Políticas Contábeis, Mudanças de Estimativa e Retificação de Erro (CPC 23)."
+    },
+    {
+     "bloco": "Bloco XII",
+     "titulo": "Ativo Não Circulante Mantido p/ Venda e Operação Descontinuada (CPC 31)."
+    },
+    {
+     "bloco": "Bloco XII",
+     "titulo": "Mensuração do Valor Justo (CPC 46)."
+    },
+    {
+     "bloco": "Extra I",
+     "titulo": "SPED Contábil."
+    },
+    {
+     "bloco": "Extra II",
+     "titulo": "Análise das Demonstrações. Análise horizontal e indicadores de evolução. Índices e quocientes financeiros de estrutura, liquidez, rentabilidade e econômicos."
+    }
+   ]
+  },
+  {
+   "id": 2329,
+   "qf_tracker": 435,
+   "nome": "Auditoria",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2329&qf_view=questions",
+   "total_blocos": 9,
+   "total_questoes": 280,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Normas profissionais do auditor independente e Planejamento",
+     "prioridade": "media",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 11792,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Materialidade, Risco, Fraude e Evidência",
+     "prioridade": "alta",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 11793,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "Testes e Procedimentos em auditoria",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11794,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "Amostragem em auditoria",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11795,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "V",
+     "tema": "Documentação e Relatório de auditoria",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11796,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VI",
+     "tema": "Testes em áreas específicas das demonstrações contábeis",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11797,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VII",
+     "tema": "Testes em áreas específicas das demonstrações contábeis",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11798,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VIII",
+     "tema": "Sigilo das operações de instituições financeiras (LC nº 105/2001)",
+     "prioridade": "baixa",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11799,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Extra",
+     "tema": null,
+     "prioridade": null,
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 11805,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 250,
+    "set_id": 11810,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Normas Profissionais do Auditor Independente."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Planejamento de Auditoria Independente."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Materialidade, Relevância e Risco em Auditoria Independente."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Fraude e Erro."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Evidência em Auditoria."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Testes e Procedimentos em Auditoria."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Amostragem em Auditoria."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Documentação de Auditoria."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Relatório de Auditoria."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Testes em Áreas Específicas das Demonstrações Contábeis – Parte 1."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Testes em Áreas Específicas das Demonstrações Contábeis – Parte 2."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Sigilo das operações de instituições financeiras (LC nº 105/2001)."
+    }
+   ]
+  },
+  {
+   "id": 2330,
+   "qf_tracker": 435,
+   "nome": "Direito Tributário",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2330&qf_view=questions",
+   "total_blocos": 13,
+   "total_questoes": 440,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Introdução ao Direito Tributário e Tributos",
+     "prioridade": "alta",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12140,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Limitações ao poder de tributar, Princípios e Imunidades",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 12141,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "Competência tributária e Repartição das receitas",
+     "prioridade": "media",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12142,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "Legislação tributária e Obrigação tributária",
+     "prioridade": "alta",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12143,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "V",
+     "tema": "Sujeição passiva e Responsabilidade tributária",
+     "prioridade": "alta",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12144,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VI",
+     "tema": "Lançamento e Suspensão do crédito tributário",
+     "prioridade": "media",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12145,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VII",
+     "tema": "Extinção e Exclusão do crédito tributário",
+     "prioridade": "alta",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12146,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VIII",
+     "tema": "Garantias e privilégios e Administração Tributária",
+     "prioridade": "media",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12147,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IX",
+     "tema": "Impostos da União",
+     "prioridade": "baixa",
+     "questoes": 20,
+     "banca": "FGV",
+     "set_id": 12148,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "X",
+     "tema": "Impostos Estaduais e Municipais",
+     "prioridade": "media",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12149,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "XI",
+     "tema": "Sigilo fiscal, Código de Defesa do Contribuinte e PAF",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 12150,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "XII",
+     "tema": "Ilícito tributário e Ação Cautelar Fiscal",
+     "prioridade": "baixa",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12151,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "Extra",
+     "tema": "Jurisprudência em matéria Tributária",
+     "prioridade": "alta",
+     "questoes": 45,
+     "banca": "FGV",
+     "set_id": 12152,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 440,
+    "set_id": 12153,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Introdução ao Direito Tributário."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Tributos (arts. 3º a 8º, 16 a 18, 76 a 82 - CTN)."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Limitações Constitucionais ao Poder de Tributar (arts. 150 a 152 - CF/88)."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Princípios Tributários e Imunidades Tributárias."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Competência Tributária."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Repartição Tributária (arts. 157 a 162 - CF/88)."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Legislação Tributária (arts. 96 ao 112 - CTN)."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Obrigação Tributária: Disposições Gerais (art. 113) e FG (arts. 114 e 118)."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Obrigação Tributária: Sujeito: Ativo e Passivo (arts. 119 a 123)."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Solidariedade (arts. 124 e 125)."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Domicílio Tributário (art. 127)."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Responsabilidade Tributária (arts. 128 a 138)."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Crédito Tributário, Lançamento e Constit. do Crédito (arts. 139 ao 150 - CTN)."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Suspensão do Crédito Tributário (arts. 151 ao 155 - CTN)."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Extinção do Crédito Tributário (arts. 156 ao 174 - CTN)."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Exclusão do Crédito Tributário (arts. 175 ao 182 - CTN)."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Garantias e Privilégios do Crédito Tributário (arts. 183 ao 193 - CTN)."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Tributação no regime falimentar."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Administração Tributária (arts. 194 ao 208; 210 - CTN)."
+    },
+    {
+     "bloco": "Bloco IX",
+     "titulo": "Impostos de Competência da União (arts. 153 e 154 - CF/88)."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Impostos de Competência dos Estados (art. 155 - CF/88)."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Impostos de Competência dos Municípios (art. 156 - CF/88)."
+    },
+    {
+     "bloco": "Bloco XI",
+     "titulo": "Sigilo fiscal."
+    },
+    {
+     "bloco": "Bloco XI",
+     "titulo": "Código de Defesa do Contribuinte (Lei Complementar nº 225/2026)."
+    },
+    {
+     "bloco": "Bloco XI",
+     "titulo": "Processo Administrativo Fiscal (Decreto nº 70.235/1972)."
+    },
+    {
+     "bloco": "Bloco XII",
+     "titulo": "Ilícito tributário: ilícito administrativo tributário, ilícito penal tributário e crimes contra a ordem tributária (Lei nº 8.137/1990 e Lei nº 4.729/1965)."
+    },
+    {
+     "bloco": "Bloco XII",
+     "titulo": "Ação Cautelar Fiscal (Lei nº 8.397/1992)."
+    },
+    {
+     "bloco": "Bloco Extra",
+     "titulo": "Jurisprudência em Matéria Tributária."
+    }
+   ]
+  },
+  {
+   "id": 2331,
+   "qf_tracker": 435,
+   "nome": "Direito Previdenciário",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2331&qf_view=questions",
+   "total_blocos": 5,
+   "total_questoes": 200,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Seguridade Social: conceitos, origem e princípios",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12154,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Regime Geral de Previdência Social: segurados e dependentes",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12155,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II - Extra",
+     "tema": null,
+     "prioridade": null,
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12156,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "Financiamento da Seguridade Social e salário de contribuição",
+     "prioridade": "alta",
+     "questoes": 45,
+     "banca": "FGV",
+     "set_id": 12157,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "Responsabilidade solidária, isenções, parcelamentos e ilícitos previdenciários",
+     "prioridade": "media",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12158,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Caderno Completo",
+    "questoes": 200,
+    "set_id": 12159,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Aspectos teóricos e conceituais da Seguridade Social e Previdência Social."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Seguridade Social:"
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Origem e evolução legislativa no Brasil."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Conceituação, Organização e princípios constitucionais."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Legislação Previdenciária."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Regime Geral de Previdência Social (RGPS):"
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Princípios e objetivos."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Conselho Nacional de Previdência Social (CNPS)."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Lei nº 8.212/91 (Lei do custeio)."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Segurados obrigatórios."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Filiação e inscrição. Manutenção e perda da condição de segurado."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Período de carência."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Empregado, empregado doméstico, empresário, contribuinte individual, equiparado ao contribuinte individual, microempreendedor individual (MEI), trabalhador avulso e segurado especial e Segurado facultativo."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Período de Graça."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Conceito, características, filiação e inscrição de Dependentes."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Trabalhadores excluídos do Regime Geral."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Empresa e empregador doméstico."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Financiamento da Seguridade Social:"
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Fontes de custeio: contribuições sociais, natureza e espécies."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Receitas da União."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Receitas das contribuições sociais: dos segurados, das empresas, do empregador doméstico, do produtor rural, do clube de futebol profissional, de concursos de prognósticos e de outras fontes."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Salário de contribuição. Conceito. Parcelas integrantes e parcelas não integrantes. Limites mínimo e máximo. Salário-base: enquadramento, fracionamento, progressão e regressão. Proporcionalidade. Reajustamento."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Prescrição e Decadência."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Arrecadação e recolhimento das contribuições destinadas à seguridade social. Obrigações da empresa e demais contribuintes. Prazo de recolhimento."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Responsabilidade solidária: conceito, natureza jurídica e características. Aplicação na construção civil, na cessão de mão de obra e em grupo econômico."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Isenções e parcelamentos de contribuições: requisitos, manutenção e perda."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Ilícitos Tributários administrativos, infrações à legislação Previdenciária, ilícito penal previdenciário, crimes contra a seguridade social."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Problemas estruturais da Previdência Social."
+    }
+   ]
+  },
+  {
+   "id": 2332,
+   "qf_tracker": 435,
+   "nome": "Legislação Tributária",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2332&qf_view=questions",
+   "total_blocos": 10,
+   "total_questoes": 355,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Princípios constitucionais do Imposto sobre a Renda e IRPF",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12160,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Tributação das pessoas jurídicas (IRPJ)",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12161,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "Imposto sobre Produtos Industrializados (IPI)",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12162,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "ITR e Imposto Seletivo (IS)",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 12163,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "V",
+     "tema": "Imposto sobre Operações Financeiras (IOF)",
+     "prioridade": "baixa",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 12164,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VI",
+     "tema": "Contribuições sociais, PIS/Pasep e Cofins",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12165,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VII",
+     "tema": "CSLL e Cide-Combustíveis",
+     "prioridade": "media",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12166,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VIII",
+     "tema": "Simples Nacional",
+     "prioridade": "media",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12167,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IX",
+     "tema": "Contribuição Social sobre Bens e Serviços (CBS)",
+     "prioridade": "alta",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 12168,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "X",
+     "tema": "Jurisprudência sobre tributos federais",
+     "prioridade": "baixa",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 12169,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 355,
+    "set_id": 12170,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Imposto sobre a Renda – Princípios e regras constitucionais."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Tributação das Pessoas Físicas (IRPF)."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Tributação da Pessoa Jurídica (IRPJ)."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Imposto sobre Produtos Industrializados (IPI)."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Imposto sobre a Propriedade Territorial Rural (ITR)."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Imposto Seletivo (IS)"
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Imposto sobre Operações Financeiras (IOF)."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Disposições Constitucionais sobre Contribuições Sociais."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Contribuições Sociais (PIS/PASEP e COFINS)."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Contribuição Social sobre o Lucro Líquido (CSLL)."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Cide – Combustíveis (Lei nº 10.336/2001)."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Simples Nacional."
+    },
+    {
+     "bloco": "Bloco IX",
+     "titulo": "Contribuição Social sobre Bens e Serviços (CBS)."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Jurisprudências dos Tribunais Superiores sobre Tributos Federais."
+    }
+   ]
+  },
+  {
+   "id": 2333,
+   "qf_tracker": 435,
+   "nome": "Comércio Internacional",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2333&qf_view=questions",
+   "total_blocos": 10,
+   "total_questoes": 385,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Teorias do comércio e sistema monetário internacional",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12171,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Integração econômica e sistemas preferenciais",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12172,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "OMC: estrutura e funcionamento",
+     "prioridade": "media",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12173,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "Acordos administrados pela OMC",
+     "prioridade": "media",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12174,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "V",
+     "tema": "Práticas Desleais de Comércio, Defesa Comercial e valoração aduaneira",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12175,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VI",
+     "tema": "Políticas comerciais",
+     "prioridade": "media",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12176,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VII",
+     "tema": "Mercosul e Classificação aduaneira",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12177,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VIII",
+     "tema": "Sistema administrativo e instituições intervenientes",
+     "prioridade": "media",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12180,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IX",
+     "tema": "Contratos internacionais e INCOTERMS",
+     "prioridade": "media",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12181,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "X",
+     "tema": "Pagamentos, câmbio, seguros e controles",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12184,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 385,
+    "set_id": 12185,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Fundamentos Econômicos de Comércio."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Principais Teorias do Comércio Internacional."
+    },
+    {
+     "bloco": "Bloco I",
+     "titulo": "Evolução do Sistema Monetário Internacional."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Conceitos Básicos de Comércio Internacional."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Integração Econômica."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Sistemas Preferenciais."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "OMC - Estrutura e Funcionamento."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Desafios institucionais contemporâneos da OMC."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Acordos Administrados pela OMC."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Práticas Desleais de Comércio e Defesa Comercial."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Dumping."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Subsídios."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Medidas de Salvaguarda."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Valoração Aduaneira."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Políticas Comerciais."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Classificação Aduaneira."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "MERCOSUL."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Acordo Mercosul–União Europeia."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Sistema Administrativo e Instituições Intervenientes no Comércio Exterior."
+    },
+    {
+     "bloco": "Bloco IX",
+     "titulo": "Logística, Contratos de Comércio Internacional e INCOTERMS."
+    },
+    {
+     "bloco": "Bloco IX",
+     "titulo": "Sistema de transporte internacional; tipos de carga; operadores logísticos internacionais."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Pagamentos e Seguros no Comércio Internacional."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Controle Cambial e Pagamentos Internacionais."
+    },
+    {
+     "bloco": "Bloco X",
+     "titulo": "Controles no Comércio Internacional."
+    }
+   ]
+  },
+  {
+   "id": 2334,
+   "qf_tracker": 435,
+   "nome": "Legislação Aduaneira",
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2334&qf_view=questions",
+   "total_blocos": 9,
+   "total_questoes": 305,
+   "blocos": [
+    {
+     "bloco": "I",
+     "tema": "Jurisdição aduaneira e Controle aduaneiro de veículos",
+     "prioridade": "media",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 12186,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "II",
+     "tema": "Imposto de Importação",
+     "prioridade": "alta",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12187,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "III",
+     "tema": "Imposto de Exportação e demais tributos sobre o comércio exterior",
+     "prioridade": "alta",
+     "questoes": 35,
+     "banca": "FGV",
+     "set_id": 12188,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV",
+     "tema": "Regimes aduaneiros especiais",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12189,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "IV - Extra",
+     "tema": null,
+     "prioridade": null,
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 12190,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "V",
+     "tema": "Regimes aduaneiros aplicados em áreas especiais",
+     "prioridade": "media",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12191,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VI",
+     "tema": "Controle aduaneiro de mercadorias",
+     "prioridade": "alta",
+     "questoes": 40,
+     "banca": "FGV",
+     "set_id": 12192,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VII",
+     "tema": "Infrações e Penalidades aduaneiras",
+     "prioridade": "baixa",
+     "questoes": 30,
+     "banca": "FGV",
+     "set_id": 12193,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    },
+    {
+     "bloco": "VIII",
+     "tema": "Crédito tributário, Processo fiscal e Programas de conformidade",
+     "prioridade": "media",
+     "questoes": 25,
+     "banca": "FGV",
+     "set_id": 12194,
+     "link_tec": null,
+     "id_caderno_tec": null,
+     "feitas": 0
+    }
+   ],
+   "caderno_completo": {
+    "nome": "Completo",
+    "questoes": 305,
+    "set_id": 12195,
+    "link_tec": null,
+    "id_caderno_tec": null,
+    "feitas": 0
+   },
+   "teoria": [],
+   "topicos_checklist_teoria": [
+    {
+     "bloco": "Bloco I",
+     "titulo": "Jurisdição Aduaneira e Controle Aduaneiro de Veículos."
+    },
+    {
+     "bloco": "Bloco II",
+     "titulo": "Imposto de Importação."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Imposto de Exportação."
+    },
+    {
+     "bloco": "Bloco III",
+     "titulo": "Demais tributos incidentes sobre o Comércio Exterior."
+    },
+    {
+     "bloco": "Bloco IV",
+     "titulo": "Regimes Aduaneiros Especiais."
+    },
+    {
+     "bloco": "Bloco V",
+     "titulo": "Regimes Aduaneiros aplicados em Áreas Especiais."
+    },
+    {
+     "bloco": "Bloco VI",
+     "titulo": "Controle Aduaneiro de Mercadorias."
+    },
+    {
+     "bloco": "Bloco VII",
+     "titulo": "Infrações e Penalidades Aduaneiras."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Crédito Tributário, Processo Fiscal e Controle Administrativo Específico."
+    },
+    {
+     "bloco": "Bloco VIII",
+     "titulo": "Programas de Conformidade na Área Aduaneira."
+    }
+   ]
+  }
+ ],
+ "cronograma": [
+  {
+   "periodo": "24/12/2026",
+   "disciplina": "P1",
+   "conteudo": "Entrega prevista do SPRINT AFRFB - P1 (PDF)"
+  },
+  {
+   "periodo": "28/12/2026",
+   "disciplina": "P2",
+   "conteudo": "Entrega prevista do SPRINT AFRFB - P2 (PDF)"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Língua Portuguesa",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 1 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Língua Inglesa",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 2 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Raciocínio Lógico-Matemático e Estatística",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 3 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Estatística",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 4 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Direito Constitucional",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 5 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Direito Administrativo",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 6 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Economia e Finanças Públicas",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 7 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Administração Geral",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 8 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Administração Pública",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 9 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Fluência em Dados",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 10 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Contabilidade Geral e Avançada",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 11 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Auditoria",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 12 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Direito Tributário",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 13 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Direito Previdenciário",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 14 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Legislação Tributária",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 15 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Comércio Internacional",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 16 de 17, 60 min"
+  },
+  {
+   "periodo": null,
+   "disciplina": "Legislação Aduaneira",
+   "conteudo": "Ciclo de estudo exibido no QuestFlow: item 17 de 17, 60 min"
+  }
+ ],
+ "materiais_gerais": [
+  {
+   "titulo": "Análise de Edital - AFRFB",
+   "tipo": null,
+   "tamanho": null,
+   "versao": null,
+   "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_view=downloads"
+  }
+ ],
+ "pagina_produto": "https://vinteumconcursos.com.br/produto/sprint-receita-federal-auditor-fiscal-afrfb/",
+ "pendencias": [
+  "Economia e Finanças Públicas: a soma dos blocos e o total da disciplina é 380, mas o caderno \"Completo\" mostra 375 (diferença de 5); relido, continua diferente.",
+  "Administração Geral: a soma dos blocos e o total da disciplina é 395, mas o caderno \"Completo\" mostra 388 (diferença de 7); relido, continua diferente.",
+  "Auditoria: a soma dos blocos e o total da disciplina é 280, mas o caderno \"Completo\" mostra 250 (diferença de 30); relido, continua diferente.",
+  "Sprint em pré-venda: a página do produto informa entrega do PDF P1 em 24/12/2026 e do P2 em 28/12/2026. Na data do levantamento (23/12) não havia PDF de teoria nem de cronograma para listar. Refazer o levantamento depois dessas datas.",
+  "link_tec e id_caderno_tec nulos em todos os cadernos: o botão é um redirecionamento do QuestFlow (action=qf_open_set, com nonce) que não foi clicado porque pode criar o caderno na conta do TEC. A busca no TEC por \"AFRFB\" e \"Sprint\" não achou cadernos.",
+  "banca \"FGV\" vem da página do produto (FAQ: cadernos elaborados com questões da Banca FGV); as tabelas do QuestFlow não mostram banca.",
+  "\"Análise de Edital - AFRFB\" (aba Downloads) não foi baixada nem aberta; o link direto contém e-mail e chave do pedido e não foi copiado.",
+  "Sugestões de Ciclos de Estudos (30h, 36h e 42h semanais), anunciadas como bônus, ainda não aparecem em Downloads.",
+  "Resumos de jurisprudência (Tributário, Administrativo e Constitucional), anunciados como bônus, ainda não aparecem em Downloads do Sprint.",
+  "Auditoria \"Extra\", Direito Previdenciário \"II - Extra\" e Legislação Aduaneira \"IV - Extra\": o site não mostra tema nem prioridade.",
+  "Não há disciplina própria de Reforma Tributária, Finanças Públicas (está dentro de \"Economia e Finanças Públicas\") nem Tecnologia da Informação no Sprint."
+ ]
+}

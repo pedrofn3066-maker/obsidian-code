@@ -29,7 +29,7 @@ Grade padrão: 6h/dia, 42h/semana. Na RFB, desde 18/12/2026, 7h/dia de segunda a
 | Sábado  | Legislação Aduaneira          | Contabilidade Geral e Avançada  | Administração Geral e Pública    | Discursiva (DT e LA alternadas)  | Direito Previdenciário        |
 | Domingo | Simulado FGV                  | Simulado FGV                 | Correção com caderno de erros — 2h | Fechamento da semana — 1h      |
 
-Domingo: simulado com a prova da FGV de 2023 (manhã ou tarde, alternando) e, depois, com outras provas fiscais da FGV quando entrarem em `Questoes/Provas/`.
+Domingo: simulado com a prova da FGV de 2023 (manhã ou tarde, alternando) e, depois, com outras provas fiscais da FGV quando entrarem em `Questoes/Provas/`. A partir de fevereiro, um deles é a **manhã completa** do edital: 60 questões básicas e 2 discursivas em 4 horas (8h às 12h).
 
 ## Datas do protocolo
 

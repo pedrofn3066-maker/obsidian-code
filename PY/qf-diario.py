@@ -184,7 +184,7 @@ def main():
     nome, id_cad = dados.get("caderno") or "", dados.get("idCaderno")
     if not id_cad:
         raise SystemExit("erro: JSON sem idCaderno")
-    m = re.match(r"^(.+?)\s+-\s+Bloco\s+([IVXLC]+)\b", nome, re.I)
+    m = re.match(r"^(.+?)\s+-\s+Bloco\s+([IVXLC]+(?:\s+-\s+Extra)?)\b", nome, re.I)
     rom = (a.bloco or (m.group(2) if m else "")).upper().replace("BLOCO", "").strip()
     if not rom:
         raise SystemExit(f"erro: não achei o bloco em {nome!r}; use --bloco <romano>")

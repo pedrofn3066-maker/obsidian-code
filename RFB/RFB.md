@@ -49,6 +49,12 @@ Disciplinas agrupadas pelos módulos do **conteúdo programático provisório** 
 >
 > **Atenção:** além de 50% de acertos em cada módulo, quem tirar **nota zero em qualquer disciplina** é eliminado na objetiva (9.6.12, c). A discursiva só é corrigida para os aprovados e classificados até **4× as vagas** de cada modalidade (9.7.3; 30 vagas de auditor) e cada resposta tem de ter **20 a 30 linhas** (9.7.1).
 
+> [!important] Dia da prova, desempate e taxa (conferido no edital em 23/12/2026)
+> - **Manhã, 8h às 12h** (portões fecham às 7h30): 60 questões de Conhecimentos Básicos **e as duas discursivas**. **Tarde, 15h às 19h** (portões fecham às 14h30): 80 questões de Conhecimentos Específicos (9.1.1, 9.1.2 e 9.4). Em 2023 a discursiva foi à tarde.
+> - **Desempate** (14.1): 60 anos ou mais; **nota da discursiva**; nota de Conhecimentos Específicos; ter sido jurado; maior idade.
+> - **Discursivas corrigidas** (9.7.3): 72 na ampla concorrência e 120 no total das modalidades, mais correções adicionais para candidatas mulheres (9.7.3.2).
+> - **Inscrição** até as 16h de 04/02/2027. **Taxa de R$ 230,00** só por DARF (código 1571, com vencimento em 05/02/2027), paga até **05/02/2027** (4.1.1 e Anexo IV). Locais de prova a partir de 15/03/2027 (9.2).
+
 **Prova em 21/03/2027.** Total de **142 questões / 280 pontos**: Objetiva de **220 pontos** — Conhecimentos Básicos (Módulo I) com 60 questões de peso 1 (**mínimo 30 pts**); Conhecimentos Específicos (Módulo II) com 80 questões de **peso 2** = 160 pontos (**mínimo 80 pts**). Discursiva de **60 pontos** (**mínimo 30 pts**): uma questão de Direito Tributário e uma de Legislação Aduaneira, 30 cada. O `pontos` de cada nota passou a ser questões × peso (o valor de 2023 ficou em `pontos_2023`).
 
 | Disciplina | Questões | Peso | Pontos | `pontos` por nota |

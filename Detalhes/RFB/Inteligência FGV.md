@@ -398,3 +398,30 @@ Treino: resposta curta com o fundamento legal ou o precedente em cada item.
 - Quantidade por disciplina e peso dos módulos (o `pontos` das notas usa a prova de 2023 como hipótese).
 - Conteúdo programático: notícias de 27/11/2026 falam em Economia e Finanças Públicas ampliada e Fluência de Dados com IA generativa ([Folha Dirigida](https://folha.qconcursos.com/n/concurso-receita-federal-2026-conteudo-programatico)); conferir no edital.
 - Outras provas fiscais da FGV para o banco (SEFAZ-MG 2023, SEFAZ-AM 2022, SEFAZ-ES 2021, Cuiabá 2024 e outras): não baixadas nem analisadas.
+
+## 7. Edital de 2026: leitura do VINTEUM, por matéria
+
+> [!warning] Opinião de curso, não medição
+> Fonte: `inbox/RFB/Vinteum/AFRFB-Analise-de-Edital-VINTEUM.pdf` (67 p., lido em 23/12/2026). O PDF **não traz percentual por assunto**: diz só que se baseia no histórico da FGV de 2021 a 2026, sobretudo da área fiscal (p. 5). Não altera `[peso::]` nem a incidência do plano. As regras do concurso (turnos, mínimos, desempate) estão em [[RFB]], conferidas no edital.
+
+Segundo o VINTEUM, o conteúdo do Auditor é o mesmo da versão provisória; só a numeração mudou (p. 21).
+
+| Matéria | O que ele destaca | Como a FGV cobra | Pág. |
+| --- | --- | --- | --- |
+| Contabilidade | MEP e consolidação (mais que combinação de negócios), estoques, depreciação, recuperável, DFC e DVA, liquidez e endividamento | Caso numérico curto: aplicar a norma antes da conta (o que entra no custo, quando cessa a depreciação, limite da reversão) | 48 e 49 |
+| Auditoria | Procedimentos e testes, amostragem, relatório, evidências, fraude; saldo credor de caixa, suprimento sem prova e passivo fictício | NBC TA quase literal; nas áreas específicas, descreve o achado e pede o procedimento | 51 |
+| Direito Tributário | Itens 8 a 15 do edital, princípios e imunidades, administração tributária; LC 225/2026 na lei seca | Situação hipotética sobre o CTN: decadência e prescrição, lançamento, sucessores, parcelamento, certidões, falência; teses do STF e do STJ | 53 e 54 |
+| Previdenciário | Custeio: contribuições, salário de contribuição, solidariedade, isenções; segurados; apropriação indébita | Enunciado curto que mistura regra certa e errada: quem contribui, sobre qual base, quem recolhe | 56 e 57 |
+| Tributária Federal | IR (PF e PJ), Simples (vedações, limites, MEI), CBS e Seletivo; ITR, IOF e Cide caíram em 2023 | Enquadramento: incide? quem é contribuinte? o que sai da base? Pouco cálculo. Reforma ainda concentrada na EC 132 | 60 e 61 |
+| Comércio Internacional | Acordos da OMC e da OMA, Mercosul (Assunção, Ouro Preto, Olivos, TEC, origem), Incoterms, pagamentos | Enunciado curto e conceitual; **histórico pequeno**, sugere completar com outras bancas | 63 |
+| Legislação Aduaneira | Regimes especiais, II (fato gerador, contribuinte, incidência), perdimento, OEA e Remessa Conforme, Portal Único | Enunciado direto sobre DL 37/1966 e Regulamento, alternativas longas; **histórico pequeno**, sugere outras bancas | 67 |
+| Português | Interpretação, coesão, reescrita e semântica; gramática pela função no texto | Frases soltas: "assinale a frase em que…" | 23 |
+| Inglês | Inferência e relação entre textos | Completar a afirmação, julgar três afirmativas, sentido da palavra no contexto | 24 |
+| RLM e Estatística | Proposições e negações, raciocínio analítico; descritiva, Bayes, distribuições, intervalos e testes | Problema contextualizado; em Estatística, conta direta e propriedades | 26 e 28 |
+| Constitucional | Controle, organização dos Poderes, competências, Administração Pública, direitos fundamentais, orçamento (arts. 165 a 169) | Situação hipotética "à luz da Constituição", com jurisprudência do STF nem sempre anunciada | 30 e 31 |
+| Administrativo | Lei 8.112, Lei 14.133, improbidade, Lei 9.784, LGPD e LAI | Cerca de metade parte de caso hipotético; resposta na letra da lei, com um bloco de STF e STJ | 34 |
+| Economia e Finanças | Resultado fiscal e dívida, balanço de pagamentos, contas nacionais, IS-LM, elasticidades; classificação da receita | Mais conceito que conta: efeito de uma política, característica do modelo | 36 a 38 |
+| Administração | Indicadores, processos, riscos, competências e desempenho; accountability e governança do TCU | Descreve a gestão e pede a teoria ou a ferramenta (BSC, SWOT e PDCA aparecem) | 39 a 42 |
+| Fluência em Dados | SQL, Python e R, bancos de dados, IA generativa, Portaria RFB 647/2026 na íntegra | Sem padrão próprio: treinar com questões FGV de áreas próximas | 45 |
+
+**Discursiva** (p. 12, 54 e 67): ele recomenda treinar respostas manuscritas de 20 a 30 linhas desde o início. Temas sugeridos: lançamento, responsabilidade, suspensão e extinção do crédito, decadência e prescrição (Tributário); despacho, regimes especiais, tributos na importação e perdimento (Aduaneira).
