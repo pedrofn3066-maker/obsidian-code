@@ -139,7 +139,7 @@ Pedido de 22/12/2026. Meta: levar as 130 seções da nota a texto próprio, escr
 - [ ] Ler e reescrever a prévia do minimaterial com a própria voz (`Detalhes/Divulgação/Minimaterial/`).
 - [ ] Trocar a fonte New York por uma de uso comercial livre na versão final.
 
-**Propostas dos blocos 1 a 7:** texto completo das 124 seções em `Detalhes/Divulgação/Reescrita/` (22/12/2026), mais o RECOM. Falta o Pedro aprovar bloco a bloco, resolver o que está `(conferir literal)` e gravar. As caixas abaixo só fecham depois disso.
+**Propostas dos blocos 1 a 7:** texto completo das 124 seções em `Detalhes/Divulgação/Reescrita/` (22/12/2026), mais o RECOM. Os trechos marcados para conferência foram lidos na fonte oficial em 22/12/2026. Falta o Pedro aprovar bloco a bloco, resolver as pendências de cada bloco e gravar. As caixas abaixo só fecham depois disso.
 
 **Fila, um bloco por vez** (das seções mais leves para as mais pesadas):
 

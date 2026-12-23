@@ -6,7 +6,7 @@ Proposta de 22/12/2026 para `## Infrações e penalidades aduaneiras` de [[P2 - 
 
 - **Seções:** 20, todas com rascunho completo: 15 da primeira etapa e 5 pesadas (4.17 a 4.21).
 - **Divergências entre a nota e a lei:** 11 (quadro abaixo). A maior: **a multa de 1% do valor aduaneiro (RA, art. 711) perdeu a base legal em janeiro de 2026.**
-- **Pendências:** 9 (seção 6). **Decisões para o dono:** 7.
+- **Pendências:** 9 listadas (seção 6); a das seções 4.17 a 4.21 está resolvida. **Decisões para o dono:** 7.
 - **Origem confirmada:** *Perdimento da mercadoria: outras hipóteses e conversão em multa* bate com o RA e, no que foi lido, com as leis de origem. O texto abaixo é novo mesmo assim.
 
 > [!warning] Vale para a prova de 21/03/2027, não só para a venda
@@ -528,7 +528,7 @@ Antes de ver multa ou perdimento, quatro perguntas: **há infração? quem respo
 
 **3. Quais são as penas? (art. 675)** Cinco, aplicáveis separada ou cumulativamente: perdimento de **veículo**, de **mercadoria**, de **moeda**, **multa** e **sanção administrativa**.
 
-⚠️ O DL 37, art. 96, IV, ainda cita a "proibição de transacionar" com órgãos federais, que o RA não reproduz (conferir literal). Se a questão pedir "segundo o art. 675" ou "segundo o RA", ela **não** consta; se pedir "segundo o DL 37", consta.
+⚠️ O DL 37, art. 96, IV, ainda cita a "proibição de transacionar" com órgãos federais, que o RA não reproduz. Se a questão pedir "segundo o art. 675" ou "segundo o RA", ela **não** consta; se pedir "segundo o DL 37", consta.
 
 **4. Quem propõe, quem julga?**
 
@@ -761,7 +761,7 @@ Aqui o que se perde é o **direito de operar**, não a mercadoria. Interveniente
 | **Papel imune** | Cancelamento do registro especial, inclusive por destinação não comprovada ou uso diverso. Só nesses dois casos, veda-se novo registro por **5 anos-calendário** (também à empresa que tenha os envolvidos no quadro societário) | RA, art. 735-B (Lei 11.945, art. 2º) |
 | **Recinto alfandegado** | Advertência por falha de requisito técnico; suspensão na reincidência, até cumprir a exigência | RA, art. 735-C (Lei 12.350, art. 37) |
 
-No recinto, o RA conta a reincidência só em 365 dias; a lei acrescenta o mês sem sanar (conferir literal). A multa diária do art. 728 do RA, se a falha continua, pode ser reduzida em 75% por compromisso de ajuste (Lei 12.350, art. 37, § 2º; conferir literal).
+No recinto, o RA conta como reincidente só quem repete a conduta em 365 dias. A lei traz uma segunda hipótese: **não sanar** a irregularidade depois de **1 mês** da sanção ou do prazo fixado em compromisso de ajuste de conduta (Lei 12.350, art. 37, § 1º, redação da Lei 13.043/2014). A multa de R$ 10.000 por dia (Lei 12.350, art. 38; RA, art. 728, III, "b") pode cair **75%** com a adesão a esse compromisso, desde que ele seja cumprido (art. 37, § 2º).
 
 **Pontos de prova**
 
@@ -850,7 +850,7 @@ As afirmativas são, respectivamente,
 - [ ] **Cessão de nome e CNPJ:** a Lei 11.488, art. 33, parágrafo único, afasta o art. 81 da Lei 9.430. O art. 81, IV, na redação de 2021, prevê inaptidão para quem opera por terceiro com o fim de acobertar. Verificar como a Receita concilia.
 - [ ] **Sanções da Lei 5.025 fora do RA:** a lei prevê proibição de exportar e outras medidas (arts. 66 a 68). Ver se ainda são aplicadas antes de citar.
 - [ ] **Hipóteses do DL 37, art. 169, fora do RA:** sub e superfaturamento (100% da diferença) e outras. Ver a relação com a multa do art. 703.
-- [ ] **Seções 4.17 a 4.21 (conferir literal):** DL 37, art. 96, IV (proibição de transacionar), Lei 12.350, art. 37, §§ 1º e 2º (1 mês sem sanar; redução de 75% da multa diária) e Lei 10.637, art. 27 não estão no cofre; o texto vem do RA e do roteiro.
+- [x] **Seções 4.17 a 4.21:** DL 37, art. 96, IV, Lei 12.350, arts. 37 e 38, e Lei 10.637, art. 27, lidos no Planalto em 22/12/2026. Conferem.
 - [ ] **Limites do RTU:** os valores máximos ficam em ato normativo; o exemplo da 4.20 usa limite hipotético.
 - [ ] **Texto literal das leis lidas só no site:** salvar as páginas no cofre antes de gravar, em especial DL 37, MP 2.158-35, Lei 5.025, Lei 11.898 e Lei 12.350.
 

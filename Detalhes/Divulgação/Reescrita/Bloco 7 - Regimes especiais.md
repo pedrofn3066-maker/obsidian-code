@@ -7,7 +7,7 @@ Proposta de 22/12/2026 para o `## Regimes aduaneiros especiais` de [[P2 - Legisl
 - **Seções:** as 28 têm texto completo (parte 4), e o RECOM entrou como seção nova (4.29).
 - **Nota × norma:** 8 pontos errados, vencidos ou sem apoio e 9 omissões que mudam a resposta.
 - **Texto literal da nota:** conferido com o RA, a Lei 11.033 e a IN RFB 2.075. Está fiel e pode ficar, porque é texto de lei.
-- **Pendências:** 9 (parte 7). Nenhuma trava os rascunhos. O que depende de IN, portaria ou decreto não relido está marcado `(conferir literal)`.
+- **Pendências:** 9 listadas (parte 7); a 1 e a 2 estão resolvidas. Nenhuma trava os rascunhos. Os trechos que estavam marcados para conferência foram lidos na fonte oficial em 22/12/2026, e a marca saiu.
 
 ### Pontos errados, vencidos ou sem apoio
 
@@ -48,7 +48,7 @@ Estes pontos não são erro da nota. O texto do RA não acompanhou a lei, e o ma
 - IBS e CBS a **0,033% por dia** na utilização econômica (linha 4075): LC 214, art. 89, § 1º.
 - Entreposto não aceita **bem usado** (linha 4499): IN SRF 241/2002, art. 17, II, com as exceções do § 1º.
 - Entreposto dispensa termo e garantia (linhas 3614 e 4495): IN SRF 241/2002, art. 28.
-- DAC só vale como exportação para a **CBS** com embarque ou transposição de fronteira (linha 5172): Decreto 12.955/2026, art. 157. Falta a exceção do § 2º.
+- DAC só vale como exportação para a **CBS** com embarque ou transposição de fronteira (linha 5172): Decreto 12.955/2026, art. 157. A exceção do § 2º é a do setor de petróleo e gás (art. 95, VI e VII).
 - REPORTO até 2028 pela **Lei 14.787/2023**: a página da Lei 11.033 no Planalto grafa "de 2022", mas a lei é de 28/12/2023.
 
 ### Fontes usadas
@@ -775,7 +775,7 @@ Exportação temporária é a saída de mercadoria **nacional ou nacionalizada**
 | O bem pode sair mesmo assim? | <mark style="background:#fff88f">Pode</mark>, exceto os bens do art. 433 (§ 1º) |
 | E se já saiu e a decisão final nega? | Exigem-se os tributos como se fosse importação (§ 2º) |
 
-O detalhe do procedimento está na IN RFB 1.600/2015, arts. 91 a 97 *(conferir literal)*.
+Os bens admitidos, as condições, os prazos e o termo de responsabilidade estão na IN RFB 1.600/2015, arts. 91 a 97. Ela veda o regime para bem exportado em **consignação** (art. 93) e dispensa a garantia do termo quando há imposto de exportação suspenso (art. 97).
 
 > [!tip]- Lupa
 > **A ideia em uma frase:** negar o regime não prende o bem; só custa os tributos da volta.
@@ -814,7 +814,7 @@ A lista é fechada pelas palavras do dispositivo. **Transformação em outro pro
 | **Beneficiário** | Pessoa jurídica sediada no País |
 | **Contrato** | A operação precisa estar prevista em **contrato de prestação de serviço** |
 
-**O resto vem da admissão temporária.** O RA não dá prazo, garantia nem forma de extinção próprios. Diz que se aplicam ao regime, **no que couber**, as normas da admissão temporária (art. 382). Por isso as regras de prazo, termo, extinção e multa vistas nas seções 4.12 e 4.13 servem aqui. A RFB pode editar atos para implementar o capítulo (art. 381); o tema está na IN RFB 1.600/2015, arts. 79 e 80 *(conferir literal)*.
+**O resto vem da admissão temporária.** O RA não dá prazo, garantia nem forma de extinção próprios. Diz que se aplicam ao regime, **no que couber**, as normas da admissão temporária (art. 382). Por isso as regras de prazo, termo, extinção e multa vistas nas seções 4.12 e 4.13 servem aqui. A RFB pode editar atos para implementar o capítulo (art. 381); a IN RFB 1.600/2015 repete essas condições (art. 79) e fixa o prazo: o do **contrato de prestação de serviço**, prorrogável na medida em que ele for estendido (art. 80).
 
 **IBS e CBS.** A LC 214 suspende o pagamento de IBS e CBS na importação de bens materiais enquanto estiverem em regime especial de **aperfeiçoamento**, nos termos da legislação aduaneira (art. 90, caput). Quem discrimina as espécies é o regulamento (§ 1º).
 
@@ -860,7 +860,8 @@ Depois de escolher a modalidade (seção 4.6), vem o desenho do benefício: o qu
 - A importação de bens materiais com suspensão de IBS e CBS vale enquanto o bem estiver em regime de aperfeiçoamento; para o drawback, o regulamento fixa os requisitos da **suspensão** (art. 90, caput e § 3º).
 - <mark style="background:#fff88f">Não há isenção nem restituição de IBS e CBS no drawback</mark> (art. 91).
 - Se o bem deixar de ser empregado no produto exportado ou for empregado fora do ato, **IBS e CBS passam a ser devidos** (art. 90, § 4º). Passados 30 dias do prazo de exportação, entram multa e juros de mora (§ 5º).
-- Os requisitos da CBS, como a proporção exportada e a aplicação dos insumos por ano, estão no Decreto 12.955/2026, art. 161, §§ 4º a 11 *(conferir literal)*. As regras de "atípicos" da Portaria Conjunta SECINT/RFB 76/2022 (arts. 4º, 5º e 20) também ficam *(conferir literal)*.
+- **Requisitos da CBS (Decreto 12.955/2026, art. 161).** A empresa precisa de habilitação em ato conjunto da RFB e do CGIBS e de mais de 1 ano de exportações (§ 4º, *caput* e XIV). Para manter a habilitação, a cada ano, deve exportar produtos no valor mínimo de <mark style="background:#fff88f">50% do valor dos bens admitidos com suspensão</mark> e aplicar na produção <mark style="background:#fff88f">pelo menos 70% desses bens</mark> (§ 7º, II e III). A CBS e o IBS suspensos não podem passar de 100% do patrimônio líquido (§ 7º, V).
+- **Fora da indústria comum (Portaria Conjunta SECINT/RFB 76/2022).** O regime alcança também insumo para **reparo, criação, cultivo ou atividade extrativista** de produto a exportar e o **fabricante-intermediário**, que fornece a quem exporta (art. 4º, § 1º, III e IV; na isenção, art. 20, § 2º). A suspensão vale para a **importação** feita por optante do Simples, mas não para a compra **de** optante no mercado interno (art. 4º, § 1º, I e II).
 
 > [!tip]- Lupa
 > **A ideia em uma frase:** o ato concessório é o contrato do benefício; fugir dele devolve os tributos.
@@ -907,7 +908,8 @@ Na suspensão, o relógio e o compromisso de exportar andam juntos. Quem perde o
 
 - **Garantia e termo:** o termo de responsabilidade é exigido no desembaraço (art. 386, § 3º). A garantia, se houver, cobre só o suspenso e diminui com as exportações (§ 4º).
 - **IBS e CBS:** se o destino interno ocorrer após 30 dias do prazo de exportação, os tributos vêm com multa e juros de mora (LC 214, art. 90, § 5º).
-- **ICMS:** a situação depende do convênio do CONFAZ *(conferir literal; não conferido)*. As regras de prazo e extinção da Portaria SECINT/RFB 76/2022, arts. 11, 15, 16 e 18, também ficam *(conferir literal)*.
+- **ICMS:** é **isenta** a importação em drawback **suspensão**, se o próprio importador exportar o produto (Convênio ICMS 27/1990, cláusula primeira, *caput* e § 1º, II, redação do Convênio 48/2017). A isenção não cobre combustíveis e energia nem operação com importador e exportador em Estados diferentes (§§ 3º e 5º). DF, PB, PE e RN foram autorizados a revogá-la (Convênio 66/2003).
+- **O que a Portaria SECINT/RFB 76/2022 acrescenta:** o prazo conta do **deferimento** do ato concessório (art. 11, § 2º); a fiscalização usa o critério **PEPS**, salvo mercadoria a granel (art. 16); e o insumo importado que sobrar pode também ir para **outro regime aduaneiro especial**, com manifestação da SECEX e anuência da aduana (art. 18, I, "e").
 
 > [!tip]- Lupa
 > **A ideia em uma frase:** o prazo de 1 + 1 é o da exportação, e os 30 dias são o escape para quem falhou.
@@ -1029,7 +1031,7 @@ Estas regras valem para o entreposto na importação e na exportação.
 - **A RFB** fixa, em caráter complementar, os requisitos e condições, as operações comerciais, industrializações e serviços admitidos e as formas de extinção (art. 418).
 - **O Ministro da Fazenda** pode vedar o entreposto para as mercadorias que relacionar em ato normativo (art. 419).
 
-**O que a IN SRF 241/2002 acrescenta** *(conferir literal)*
+**O que a IN SRF 241/2002 acrescenta**
 
 | Ponto | Regra | Dispositivo |
 | --- | --- | --- |
@@ -1068,7 +1070,7 @@ O RECOF permite à empresa importar, **com ou sem cobertura cambial** e com susp
 - **Autorização:** é da RFB (art. 421).
 - **Habilitação:** exige-se o atendimento a termos, limites e condições fixados em ato da RFB. Ele traz as mercadorias admitidas, as industrializações autorizadas, a **tolerância de perda inevitável**, o **percentual mínimo da produção para o mercado externo** e o **percentual máximo de mercadoria importada que pode ir ao mercado interno no estado em que veio** (art. 422, I a V).
 - **Desenvolvimento:** o regime pode ser estendido a mercadorias para desenvolvimento de produtos, testes de funcionamento e resistência e renovação, recondicionamento, manutenção e reparo (art. 422, parágrafo único).
-- **Números da IN RFB 2.126/2022:** os percentuais de 50% e 70% e a exigência de metade da exportação no primeiro ano estão na IN, **não no RA** (art. 13) *(conferir literal qual percentual é qual)*.
+- **Números da IN RFB 2.126/2022, que não estão no RA (art. 13):** exportar por ano, no mínimo, <mark style="background:#fff88f">50% do valor das mercadorias admitidas</mark> (I) e aplicar na produção, no mínimo, <mark style="background:#fff88f">70% das mercadorias admitidas</mark> (II). No primeiro período anual, exige-se só **metade** da exportação (§ 2º).
 
 **Prazo e custódia**
 
@@ -1124,7 +1126,8 @@ Bem estrangeiro que entra para ficar só um tempo recebe a admissão temporária
 
 - O teto de 100 meses da admissão temporária para utilização econômica **não vale** para o REPETRO (art. 374, § 3º).
 - Bem admitido temporariamente pode migrar para o tratamento do inciso IV (art. 458, § 9º). O tempo já passado conta para a conversão da suspensão em isenção ou alíquota zero, mas <mark style="background:#fff88f">só a partir de 1º/1/2018</mark> (art. 458, § 9º, II).
-- No CBS/IBS, o Repetro-Permanente converte-se em alíquota zero **cinco anos** após o registro da declaração de importação (LC 214, art. 93, III e § 2º). Se o bem não for destinado como previsto em 3 anos, recolhem-se os tributos com multa e juros (§ 3º). *(conferir literal: prazo de conversão da Lei 13.586/2017, art. 5º)*
+- No CBS/IBS, o Repetro-Permanente converte-se em alíquota zero **cinco anos** após o registro da declaração de importação (LC 214, art. 93, III e § 2º). Se o bem não for destinado como previsto em 3 anos, recolhem-se os tributos com multa e juros (§ 3º).
+- Nos tributos atuais, os prazos são os mesmos: depois de **5 anos** do registro da declaração, a suspensão vira **isenção** de II e IPI e **alíquota zero** de PIS e Cofins na importação; o bem deve ser destinado em **3 anos** (Lei 13.586/2017, art. 5º, §§ 4º a 6º).
 
 > [!tip]- Lupa
 > **A ideia em uma frase:** o REPETRO mistura exportação ficta, admissão temporária, drawback e importação definitiva, todos para o mesmo setor.
@@ -1168,7 +1171,7 @@ A loja franca vende mercadoria nacional ou estrangeira a passageiro em viagem in
 - A autorização pode ser dada às sedes de Municípios caracterizados como **cidades gêmeas** de cidades estrangeiras na linha de fronteira (§ 1º).
 - A venda é autorizada **somente à pessoa física** (§ 2º).
 
-**Prazo e vedações na IN RFB 2.075/2022.** O RA não fixa prazo. A IN prevê 1 ano, com prorrogação automática por períodos equivalentes, até o total de **5 anos** (art. 20, parágrafo único, redação da IN RFB 2.148/2023). Continua vedada a mercadoria sujeita a antidumping (art. 13, § 1º). A vedação de pérolas, pedras e metais preciosos (art. 13, § 2º) foi **revogada** desde 1º/8/2023 *(conferir literal)*.
+**Prazo e vedações na IN RFB 2.075/2022.** O RA não fixa prazo. A IN prevê 1 ano, com prorrogação automática por períodos equivalentes, até o total de **5 anos** (art. 20, parágrafo único, redação da IN RFB 2.148/2023). Continua vedada a mercadoria sujeita a direito antidumping ou compensatório (art. 13, § 1º). A vedação de pérolas, pedras e metais preciosos (art. 13, § 2º) foi **revogada** desde 1º/8/2023 (IN RFB 2.148/2023, arts. 2º e 3º).
 
 > [!tip]- Lupa
 > **A ideia em uma frase:** a mercadoria entra sem pagar tributo e, vendida ao passageiro, o tributo vira isenção.
@@ -1210,11 +1213,20 @@ As vendas obedecem à regulamentação do Ministério da Fazenda (art. 478, *cap
 - O fornecimento de bordo (§ 4º) depende de condições do Ministro da Fazenda.
 - Na loja de **fronteira terrestre**, só se vende a **pessoa física** (art. 15-A, § 2º).
 
-**Limites de quantidade e de valor.** O RA não os fixa: remete à regulamentação do Ministério da Fazenda (art. 478, *caput*) e a atos da RFB (art. 477, § 2º). Os limites vêm da IN RFB 2.075/2022 (arts. 21 a 23, 26 e 32) e da norma de bagagem *(conferir literal: valores da cota, IN RFB 1.059/2010)*. Não decore valor sem ler a norma vigente.
+**Limites de quantidade e de valor.** O RA não os fixa: remete à regulamentação do Ministério da Fazenda (art. 478, *caput*) e a atos da RFB (art. 477, § 2º). Eles estão nestas normas:
+
+| Isenção para quem chega | Porto ou aeroporto (via aérea ou marítima) | Fronteira terrestre | Base |
+| --- | --- | --- | --- |
+| **Compra na loja franca** | <mark style="background:#fff88f">US$ 1.000</mark> por passageiro | <mark style="background:#fff88f">US$ 500</mark> por viajante, a cada 30 dias | IN RFB 2.075/2022, art. 26 |
+| **Bagagem acompanhada** | US$ 1.000 | US$ 500 (também via fluvial ou lacustre) | Portaria MF 440/2010, art. 7º, III, redação das Portarias ME 15.224/2021 e 601/2019 |
+
+- São duas cotas, em normas diferentes. A da bagagem só se usa uma vez por mês (Portaria MF 440, art. 7º, § 4º).
+- **Quantidade na loja franca (IN 2.075, art. 23):** 20 maços de cigarros, 25 charutos ou cigarrilhas e 250 g de fumo. De bebida alcoólica, 12 litros na fronteira terrestre; em porto ou aeroporto, 24 unidades, com até 12 por tipo (§ 2º).
+- A venda a quem **sai** do País, a tripulante em viagem de partida e a empresa de navegação é considerada **exportação** (IN 2.075, art. 32).
 
 **Como o regime acaba**
 - **Venda** a comprador autorizado: a suspensão vira isenção, e o regime se extingue para aquela mercadoria (RA, art. 476, § 3º).
-- **Outras formas de extinção** são tratadas na IN RFB 2.075/2022 (art. 44) *(conferir literal)*.
+- **Outras destinações (IN RFB 2.075/2022, art. 44):** exportação ou reexportação; devolução da mercadoria nacional à indústria; despacho para consumo; transferência para outro regime ou para outra loja franca, no caso da importada; entrega à Fazenda Nacional; e destruição sob controle aduaneiro.
 - A troca de regime exige que o novo regime aceite a mercadoria (art. 310, tratado na seção 4.8).
 
 > [!tip]- Lupa
@@ -1338,7 +1350,7 @@ O DAC considera **exportada**, para todos os efeitos fiscais, creditícios e cam
 - **Despacho para consumo** (II).
 - Transferência para: drawback, admissão temporária (inclusive REPETRO), **loja franca**, entreposto aduaneiro ou RECOF (III, "a" a "e").
 
-**Reforma tributária.** A LC 214/2025 afasta do DAC a regra do seu art. 85, *caput*, e declara que os bens do DAC **consideram-se exportados**, nos termos do regulamento (art. 86). Para a **CBS**, o Decreto 12.955/2026 (art. 157) exige o embarque ou a transposição da fronteira, com uma exceção no § 2º *(conferir literal)*. Por isso a data do conhecimento, que vale como embarque para efeitos fiscais no RA, não basta sozinha para a CBS.
+**Reforma tributária.** A LC 214/2025 afasta do DAC a regra do seu art. 85, *caput*, e declara que os bens do DAC **consideram-se exportados**, nos termos do regulamento (art. 86). Para a **CBS**, o Decreto 12.955/2026 (art. 157) exige o efetivo embarque ou a transposição da fronteira. A exceção é o setor de **petróleo e gás**: bem incorporado a embarcação ou plataforma e bem destinado à exploração, vendidos a empresa do exterior, valem como exportados sem essa saída (arts. 157, § 2º, e 95, VI e VII). Por isso a data do conhecimento, que vale como embarque para efeitos fiscais no RA, não basta sozinha para a CBS.
 
 > [!tip]- Lupa
 > **A ideia em uma frase:** a mercadoria nacional é vendida ao exterior, fica guardada aqui e já conta como exportada.
@@ -1495,15 +1507,15 @@ Todas as seções têm texto (partes 4.1 a 4.29); não resta roteiro pendente.
 
 ### Pendências
 
-1. **Cota da loja franca e da bagagem:** conferir na IN RFB 1.059/2010.
-2. **ICMS no drawback:** conferir o Convênio ICMS 27/90.
+1. **Cota da loja franca e da bagagem:** resolvida. A IN RFB 1.059/2010 (art. 33, III) remete à Portaria MF 440/2010; valores na seção 4.24.
+2. **ICMS no drawback:** resolvida. Convênio ICMS 27/90 lido no site do CONFAZ, vigente por prazo indeterminado (Convênio 94/94).
 3. **Portaria SECEX 44/2020** (linha 4227): ver se vigora ao lado da Portaria 76/2022. Usei só a 76.
 4. **Drawback isenção e similaridade:** o art. 8º da Portaria 76 trata da suspensão. Falta achar o apoio para a isenção.
 5. **IBS nos regimes:** a Resolução CGIBS 6/2026 não foi lida. O Decreto 12.955/2026 só trata da CBS.
 6. **Depósito franco:** achar o prazo de verificação que substituiu os 90 dias.
 7. **Carnê ATA:** confirmar se há entidade garantidora em atividade no Brasil.
 8. **REPEX:** li a IN SRF 5/2001 só pela norma que a alterou (IN RFB 1.078/2010). Falta o texto compilado.
-9. **REPETRO:** ler a Lei 13.586/2017 na íntegra e o Decreto 9.537/2018 antes de aprovar a seção 4.22, que foi escrita sem essa leitura.
+9. **REPETRO:** o art. 5º da Lei 13.586/2017 foi lido e confere. Falta o resto da lei e o Decreto 9.537/2018 antes de aprovar a seção 4.22.
 
 ### Decisões para o dono
 

@@ -8,7 +8,7 @@ Proposta de 22/12/2026 para o `## Tributos incidentes sobre o comércio exterior
 - **Texto completo:** as 21 seções (parte 4). As 15 que estavam em roteiro foram escritas na segunda etapa, em 22/12/2026.
 - **Nota × lei:** 8 pontos errados ou vencidos e 5 omissões. O mais grave é o da importação por conta e ordem: a LC 227/2026 inverteu quem é contribuinte e quem é solidário.
 - **Conferido na fonte oficial, antes só pelo PDF:** ADPF 400, fim da exigência de navio brasileiro, valores da Taxa Siscomex, IPI zero em 2027 e fim do Reintegra.
-- **Pendências:** 16 (parte 7).
+- **Pendências:** 16 listadas (parte 7); a 7, a 14 e a 15 estão resolvidas.
 
 ### Pontos errados ou vencidos
 
@@ -831,14 +831,14 @@ Três regimes afastam o cálculo comum do II (alíquota da TEC sobre o valor adu
 
 - O Ministério da Fazenda define os requisitos do regime, a classificação genérica e as alíquotas (RA, art. 99, parágrafo único).
 - A tabela da lei: <mark style="background:#fff88f">20% até US$ 50; acima disso, 60% com dedução de US$ 20</mark>, até US$ 3.000 (DL 1.804/1980, art. 1º, § 2º-A, incluído pela Lei 14.902/2024). O Ministro pode alterar essas alíquotas, inclusive para reduzi-las a **zero** até US$ 50 e a **30%** até US$ 3.000 (§ 2º-B, II, redação da Lei 15.502/2026).
-- ⚠️ **Remessa Conforme:** o Ministro usou esse poder. Na compra de pessoa física em site certificado, desde 12/5/2026, vale <mark style="background:#fff88f">zero até US$ 50 e 60% com dedução de US$ 30</mark> acima disso (Portaria MF 1.342/2026; conferir literal). Leia se a questão pede a tabela da **lei** ou a do **programa**.
+- ⚠️ **Remessa Conforme:** o Ministro usou esse poder. Na remessa destinada a **pessoa física**, comprada em empresa participante do programa, desde 12/5/2026, vale <mark style="background:#fff88f">zero até US$ 50 e 60% com dedução de US$ 30</mark> acima disso, até US$ 3.000 (Portaria MF 156/1999, art. 1º-B, § 2º, redação da Portaria MF 1.342/2026). Fora do programa, a portaria cobra 60% **sem dedução** (art. 1º, *caput*). Leia se a questão pede a tabela da **lei** ou a do **programa**.
 - O IBS e a CBS na remessa em tributação simplificada: o **fornecedor**, ainda que no exterior, é responsável solidário e deve se inscrever no regime regular (LC 214/2025, art. 95). Ficam isentas, se a remessa já for isenta de II, o remetente e o destinatário forem pessoas físicas e não houver plataforma digital (LC 214, art. 94, II).
 
 **Bagagem.** A isenção da bagagem acompanhada tem limite de valor global fixado pelo Ministério da Fazenda, é individual e intransferível e só se exerce uma vez por mês; excedido o limite, aplica-se o regime especial (RA, art. 157, III e §§ 1º a 3º).
 
 **Paraguai.** Ficam fora do regime: o que não se destina ao consumidor final, armas, bebidas, cigarros, veículos, embarcações, medicamentos, pneus e bens usados (RA, art. 102-A, § 2º).
 
-**2027.** A LC 214/2025 revoga, a partir de 1º/1/2027, os incisos III e IV do art. 9º e os incisos III e IV do § 1º do art. 10 da Lei 11.898/2009, que, no desenho do regime, tratam do PIS/Pasep e da Cofins (LC 214, art. 542, XLIII; conferir literal). O RA, nesse ponto, ainda traz a redação antiga.
+**2027.** A LC 214/2025 revoga, a partir de 1º/1/2027, os incisos III e IV do art. 9º e os incisos III e IV do § 1º do art. 10 da Lei 11.898/2009, que tratam da Cofins-Importação (III) e do PIS/Pasep-Importação (IV) (LC 214, art. 542, XLIII). O RA, nesse ponto, ainda traz a redação antiga.
 
 > [!tip]- Lupa: três regimes, três cálculos
 > **A ideia em uma frase:** o regime se escolhe pelo **tipo de entrada** (remessa, bagagem, Paraguai) e muda o que se cobra, não a regra geral do II.
@@ -1070,10 +1070,12 @@ Quatro temas que têm em comum a palavra "exportação" e quase nada mais.
 
 **3. Simples Nacional.** O recolhimento unificado **não exclui** o II, o IE e o PIS, a Cofins e o IPI **na importação** (LC 123/2006, art. 13, § 1º, II, III e XII). O § 3º dispensa a ME e a EPP **das demais contribuições instituídas pela União**, sem citar AFRMM ou CIDE e sem dizer "só".
 
-**4. Reintegra.** É o ressarcimento parcial do resíduo tributário na exportação de bens manufaturados (Lei 13.043/2014, arts. 21 a 28-A; conferir literal). Pontos que mudam a resposta:
+**4. Reintegra.** Devolve, **parcial ou integralmente**, o resíduo tributário que sobra na cadeia de produção do bem exportado (Lei 13.043/2014, art. 21). O bem precisa ser industrializado no País, estar na lista do Executivo e respeitar o limite de insumo importado (art. 23). Pontos que mudam a resposta:
 
-- O percentual de **3%** para microempreendedor individual, ME e EPP vale de **1º/8/2025 a 31/12/2026** (Decreto 8.415/2015, art. 2º, § 7º-A; conferir literal).
-- Há adicional de **até 2 pontos** percentuais em hipóteses do decreto (art. 2º, § 7º; conferir literal).
+- O crédito é um percentual da receita de exportação, que a lei deixa variar de **0,1% a 3%**, por bem e por porte de empresa (art. 22, § 1º). A regra geral hoje é **0,1%** (Decreto 8.415/2015, art. 2º, § 7º, IV).
+
+- O percentual de **3%** para microempreendedor individual, ME e EPP vale de **1º/8/2025 a 31/12/2026** (Decreto 8.415/2015, art. 2º, § 7º-A).
+- O adicional de **até 2 pontos** percentuais está na **lei**, não no decreto. É excepcional e exige estudo que comprove o resíduo tributário na cadeia (Lei 13.043, art. 22, § 2º).
 - O regime acaba em <mark style="background:#fff88f">1º/1/2027</mark>: a LC 214 revoga a Seção VI do Capítulo I da Lei 13.043 (LC 214, art. 542, LXI, "a").
 
 > [!tip]- Lupa: a exportação que não sai
@@ -1157,15 +1159,15 @@ As 21 seções têm texto na parte 4.
 4. **Tema 863 (multa qualificada):** só pela nota. No rascunho usei o CTN, art. 113-A, no lugar.
 5. **Outros acórdãos citados só pelo PDF:** RE 723.651, AI 518.405, RE 626.293, AI 481.586, RE 564.413, RE 606.107 e RE 627.815.
 6. **Ex-tarifário:** a Resolução Gecex 512/2023 está transcrita do PDF. Falta o texto oficial, inclusive os prazos de 30 dias, 180 dias e 1 ano.
-7. **Remessa Conforme:** a Portaria MF 1.342/2026 continua sem leitura. O valor da dedução (US$ 30) está só na página da Receita citada pela nota.
+7. **Remessa Conforme:** resolvida. Portarias MF 1.342/2026 e 156/1999 lidas no site de normas da Receita em 22/12/2026.
 8. **Pagamento do IE em 15 dias** e uso da DU-E como data de cálculo: falta o ato do Ministro da Fazenda. O RA ainda fala em registro de exportação.
 9. **CIDE em 1º/1/2027:** conferir se sai novo decreto. Sem ele, a gasolina volta a R$ 100 por m³.
 10. **CIDE, cópia local do Decreto 5.060/2004:** o art. 1º-A traz a alíquota zero só até 9/12/2026 (Decreto 13.159). A seção 3.4 usa 31/12/2026 (Decreto 13.200, lido no site oficial). Reler o texto oficial antes de vender.
 11. **CIDE e conta e ordem:** a Lei 10.336, art. 11, ainda diz que o adquirente é **solidário** na importação por conta e ordem. A LC 227/2026 mudou o DL 37 e não aparece tocar nessa lei; conferir se a regra da CIDE acompanha a do II.
 12. **Tema 53 (IE):** não foi usado na seção 6.1 por falta da tese; a seção se apoia só no RA e no CTN.
 13. **"Desnacionalizada":** o RA usa o termo (art. 380) sem defini-lo. A seção 1.2 diz isso; falta a norma que o define.
-14. **Seção 3.2:** a tabela da lei foi relida no Planalto em 22/12/2026 (20%, e 60% menos US$ 20). O zero e os US$ 30 do Remessa Conforme vêm da Portaria MF 1.342/2026, ainda sem leitura do texto (pendência 7). Falta conferir que os incisos III e IV da Lei 11.898, art. 9º, tratam de PIS e Cofins.
-15. **Seção 6.3:** o adicional de até 2 pontos e o art. 2º, §§ 7º e 7º-A, do Decreto 8.415 e os arts. 21 a 28-A da Lei 13.043 não estão no cofre; texto marcado "conferir literal".
+14. **Seção 3.2:** a tabela da lei foi relida no Planalto em 22/12/2026 (20%, e 60% menos US$ 20). O zero e os US$ 30 do Remessa Conforme conferem com a Portaria MF 1.342/2026. Os incisos III e IV da Lei 11.898, art. 9º, tratam mesmo de Cofins e PIS na importação. Resolvida.
+15. **Seção 6.3:** resolvida. Lei 13.043, arts. 21 a 23 e 28-A, e Decreto 8.415, art. 2º, lidos no Planalto em 22/12/2026. O adicional de até 2 pontos é da lei (art. 22, § 2º); o texto dizia que era do decreto.
 16. **Seção 4.1:** o RA, art. 118, ainda diz "navio de bandeira brasileira"; vale a Lei 14.195/2021 (sem texto local do DL 666).
 
 ### Decisões para o dono

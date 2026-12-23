@@ -8,7 +8,7 @@ Proposta de 22/12/2026, com a segunda etapa (texto das 14 seções), para `## Ju
 - **Pesadas da primeira etapa:** Precedência (Q51 da AFRFB 2023), Recintos e portos secos (Q60) e Território e zonas. A terceira é escolha por indício: nenhuma questão de 2023 foi só dela, mas a Q60 depende da diferença entre as zonas, e um distrator da Q70 do ATRFB 2023 limita o despacho à zona primária. Manifesto ficou logo atrás.
 - **Texto literal:** as 220 linhas de citação do bloco foram comparadas por script com as cópias do cofre. 217 conferem. As outras 3 são o DL 37/1966, art. 35, e as duas definições do Código do Mercosul, que vinham do PDF; foram conferidas fora do cofre (seção 7).
 - **Problemas no texto explicativo da nota:** 7 divergências (6 já corrigidas), 5 omissões que mudam a resposta e 6 afirmações sem fonte no cofre.
-- **Marca `(conferir literal)`:** a norma foi lida só por ferramenta de leitura, em resumo ou trecho curto. Conferir a página antes de vender.
+- **Trechos antes marcados para conferência:** DL 37/1966, Decreto 11.428/2023, Lei 12.815/2013 e Lei 14.195/2021 foram lidos na página do Planalto em 22/12/2026. Conferem, e a marca saiu.
 - **O mais urgente:** a LC 236/2026 mudou os arts. 138 e 196 do CTN. O art. 196 já foi corrigido na nota; falta a multa de mora do art. 138.
 
 ### Divergências entre a nota e a lei
@@ -39,7 +39,7 @@ As de 1 a 6 já foram corrigidas na nota de estudo. **Só a 7 continua aberta.**
 
 | Linha | Afirmação | Destino |
 | --- | --- | --- |
-| L126 | CAMEX como órgão de cúpula | Substituída pela finalidade do Decreto 11.428/2023, art. 1º (conferir literal) |
+| L126 | CAMEX como órgão de cúpula | Substituída pela finalidade do Decreto 11.428/2023, art. 1º |
 | L129 | Comunicado BACEN 20.503/2011 e o fim do vínculo entre câmbio e DI | Pendência |
 | L198 e L203 | Habilitação automática "na maioria dos casos" e sistema que barra a declaração | Sai. A IN só diz que a concessão **pode** ser automática (art. 20, parágrafo único) |
 | L371 | Porto seco não pode armazenar mercadoria fora de controle aduaneiro | Pendência: o RA não traz a frase |
@@ -127,7 +127,7 @@ O território aduaneiro é <mark style="background:#fff88f">todo o território n
 > **O erro clássico:** tirar as águas territoriais do território aduaneiro, ou pôr área aquática no aeroporto. Só o porto tem parte aquática.
 
 > [!info]- A lei e o regulamento descrevem a zona primária de modo diferente
-> O DL 37/1966, art. 33, I (conferir literal), inclui recintos alfandegados e outras áreas de carga, descarga, embarque e desembarque. O RA, art. 3º, I, lista só portos, aeroportos e pontos de fronteira alfandegados. Se a questão disser "nos termos do Regulamento Aduaneiro", use a lista do RA.
+> O DL 37/1966, art. 33, I, inclui recintos alfandegados e outras áreas de carga, descarga, embarque e desembarque. O RA, art. 3º, I, lista só portos, aeroportos e pontos de fronteira alfandegados. Se a questão disser "nos termos do Regulamento Aduaneiro", use a lista do RA.
 
 ### 4.2 Recintos alfandegados e portos secos (pesada)
 
@@ -184,11 +184,11 @@ Administrar a Aduana é <mark style="background:#fff88f">fiscalizar e controlar 
 
 ### 4.4 Precedência da autoridade aduaneira (pesada)
 
-A Constituição dá à administração fazendária e a seus servidores fiscais precedência sobre os demais setores administrativos, dentro da sua competência e jurisdição e **na forma da lei** (CF, art. 37, XVIII). Na Aduana, a lei é o DL 37/1966, art. 35 (conferir literal), detalhado pelo RA, art. 17.
+A Constituição dá à administração fazendária e a seus servidores fiscais precedência sobre os demais setores administrativos, dentro da sua competência e jurisdição e **na forma da lei** (CF, art. 37, XVIII). Na Aduana, a lei é o DL 37/1966, art. 35, detalhado pelo RA, art. 17.
 
 | Norma | Onde vale |
 | --- | --- |
-| DL 37/1966, art. 35 (conferir literal) | Zona primária, em tudo o que interessar à fiscalização aduaneira |
+| DL 37/1966, art. 35 | Zona primária, em tudo o que interessar à fiscalização aduaneira |
 | RA, art. 17, caput | Portos, aeroportos, pontos de fronteira, recintos alfandegados e outras áreas com carga, descarga, embarque ou desembarque internacional autorizados |
 | RA, art. 17, § 2º | Também na zona de vigilância aduaneira |
 
@@ -342,7 +342,7 @@ São três deveres diferentes, e cada um tem o seu obrigado.
 - O fiscalizado franqueia estabelecimento, depósito, veículo, cofre e móvel a qualquer hora do dia. À noite, só **se o estabelecimento estiver funcionando** (RA, art. 19).
 - Lei que limite o exame de mercadorias, livros e documentos não se aplica à fiscalização tributária (RA, art. 21).
 - No porto, a autoridade entra em qualquer dependência e nas embarcações, **atracadas ou não**, e pode requisitar documentos e força pública federal, estadual ou municipal (RA, art. 24).
-- ⚠️ O art. 24 do RA ainda cita a Lei 8.630/1993, revogada. A base atual é a Lei 12.815/2013, art. 24, §§ 1º e 2º (conferir literal).
+- ⚠️ O art. 24 do RA ainda cita a Lei 8.630/1993, revogada. A base atual é a Lei 12.815/2013, art. 24, § 1º (livre acesso) e § 2º (requisição de documentos e de força pública).
 
 **Terceiros:** a lista tem cartórios, bancos, administradoras de bens, corretores, leiloeiros, despachantes oficiais, inventariantes, síndicos, comissários, liquidatários e outros que a lei indicar. ⚠️ O dever não alcança fato que o informante é **legalmente obrigado** a manter em segredo por causa da profissão ou do cargo (RA, art. 22, parágrafo único).
 
@@ -438,9 +438,9 @@ Uma importação pode passar por três filtros. Para separá-los, procure o verb
 | Aduaneiro | **Fiscalizar** entrada, saída e tributos | Ministério da Fazenda; a execução é do Auditor-Fiscal da RFB | CF, art. 237; RA, art. 15 |
 | Cambial | **Regulamentar** o mercado de câmbio e **supervisionar** as instituições autorizadas | Banco Central | Lei 14.286/2021, art. 5º, I e VII |
 
-- **Licença precisa de base.** Só pode ser exigida por característica da mercadoria e com previsão em lei ou ato normativo federal (Lei 14.195/2021, art. 10, conferir literal).
+- **Licença precisa de base.** Só pode ser exigida por característica da mercadoria e com previsão em lei ou ato normativo federal (Lei 14.195/2021, art. 10).
 - **Câmbio é livre, mas tem porta certa.** A operação não tem limite de valor, observadas a legislação e a regulamentação (Lei 14.286, art. 2º). Só pode ser feita por instituição **autorizada** pelo Banco Central (art. 3º).
-- **CAMEX não é um quarto controle.** Ela formula, adota, implementa e coordena políticas de comércio exterior, investimentos e financiamento às exportações (Decreto 11.428/2023, art. 1º, conferir literal).
+- **CAMEX não é um quarto controle.** Ela formula, adota, implementa e coordena políticas de comércio exterior, investimentos e financiamento às exportações (Decreto 11.428/2023, art. 1º).
 - *Exemplo ilustrativo (sem lastro):* uma clínica importa um medicamento. O órgão de saúde decide se ele pode entrar. O Auditor-Fiscal confere a declaração e os tributos. O pagamento ao fornecedor passa por banco autorizado. São três decisões, e uma não substitui a outra.
 
 ### 5.8 Siscomex e Portal Único
@@ -457,7 +457,7 @@ O Siscomex reúne **registro, acompanhamento e controle** do comércio exterior 
 
 - **O sistema integra, não absorve.** Cada órgão mantém a sua competência.
 - **Banco Central:** estava na comissão do Siscomex na redação de 1995 e não aparece na de 2014. Hoje participa da articulação do Portal Único, sem ser gestor (art. 9º-C, V).
-- **Guichê único:** a Lei 14.195/2021, art. 8º, prevê a solução (conferir literal), e o decreto a implementa pelo Portal Único (art. 9º-A).
+- **Guichê único:** a Lei 14.195/2021, art. 8º, prevê a solução, e o decreto a implementa pelo Portal Único (art. 9º-A).
 
 **Uma licença, várias declarações.** No Portal Único, a licença ampara <mark style="background:#fff88f">mais de uma</mark> declaração única, até o limite de prazo, quantidade ou valor (art. 5º-A). Ela **pode** ficar presa a uma só declaração em quatro casos (§ 1º):
 
@@ -579,8 +579,8 @@ Está correto o que se afirma em
 
 1. **Código Aduaneiro do Mercosul (Decisão CMC 27/2010).** Os conceitos de enclave e exclave da nota batem com o art. 3º da versão em espanhol lida em 22/12/2026 em https://cea2.unc.edu.ar/boletin/17/documento4.pdf, que não é site oficial do Mercosul. A nota de Comércio Internacional registra o Decreto Legislativo 149/2018 e diz que o Código não vigora, mas cita o PDF do curso. **Não confirmei nenhuma das duas coisas em fonte oficial.** Não vender a frase "ainda não em vigor" antes disso.
 2. **Comunicado BACEN 20.503/2011.** Não achei o texto. O fim do vínculo entre câmbio e DI fica como pista.
-3. **CAMEX.** O Decreto 11.428/2023, art. 1º, foi lido só por resumo automático: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11428.htm. O resumo aponta alterações pelos Decretos 11.524/2023 e 12.994/2026, que não li.
-4. **DL 37/1966, Lei 14.195/2021 e Lei 12.815/2013.** Lidos no Planalto pela ferramenta de leitura em 22/12/2026, em trechos curtos e resumos. O download pelo terminal não funcionou. Antes de publicar texto literal, salvar as páginas no cofre:
+3. **CAMEX.** O Decreto 11.428/2023, art. 1º, foi lido na página do Planalto em 22/12/2026 e confere: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11428.htm. O art. 1º não traz nota de alteração. Os Decretos 11.524/2023 e 12.994/2026, que mudaram outros pontos, não foram lidos.
+4. **DL 37/1966, Lei 14.195/2021 e Lei 12.815/2013.** Os artigos citados foram lidos por inteiro na página do Planalto em 22/12/2026 e conferem. O download pelo terminal não funcionou. Antes de publicar texto literal, salvar as páginas no cofre:
    - https://www.planalto.gov.br/ccivil_03/Decreto-Lei/Del0037.htm
    - https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14195.htm
    - https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2013/Lei/L12815.htm
