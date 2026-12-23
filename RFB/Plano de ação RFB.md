@@ -139,6 +139,8 @@ Pedido de 22/12/2026. Meta: levar as 130 seções da nota a texto próprio, escr
 - [ ] Ler e reescrever a prévia do minimaterial com a própria voz (`Detalhes/Divulgação/Minimaterial/`).
 - [ ] Trocar a fonte New York por uma de uso comercial livre na versão final.
 
+**Propostas dos blocos 1 a 7:** texto completo das 124 seções em `Detalhes/Divulgação/Reescrita/` (22/12/2026), mais o RECOM. Falta o Pedro aprovar bloco a bloco, resolver o que está `(conferir literal)` e gravar. As caixas abaixo só fecham depois disso.
+
 **Fila, um bloco por vez** (das seções mais leves para as mais pesadas):
 
 - [x] **Bloco 0: AFRMM, Mercante, CBS/IBS, Seletivo e origem**: 6 seções escritas da lei, em prévia de 17 páginas (claro e escuro) ✅ 2026-12-22

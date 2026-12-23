@@ -4,10 +4,10 @@ Proposta de 22/12/2026 para o `## Regimes aduaneiros especiais` de [[P2 - Legisl
 
 ## 1. Resumo
 
-- **Seções:** 28. Têm rascunho completo (parte 4) as 2 leves e 3 pesadas: conceito e prazos (Q55), utilização econômica (Q59 e Analista Q64) e REPEX (Q58). As outras 23 têm roteiro e dispositivos (parte 5).
+- **Seções:** as 28 têm texto completo (parte 4), e o RECOM entrou como seção nova (4.29).
 - **Nota × norma:** 8 pontos errados, vencidos ou sem apoio e 9 omissões que mudam a resposta.
 - **Texto literal da nota:** conferido com o RA, a Lei 11.033 e a IN RFB 2.075. Está fiel e pode ficar, porque é texto de lei.
-- **Pendências:** 9 (parte 7). Nenhuma trava os cinco rascunhos.
+- **Pendências:** 9 (parte 7). Nenhuma trava os rascunhos. O que depende de IN, portaria ou decreto não relido está marcado `(conferir literal)`.
 
 ### Pontos errados, vencidos ou sem apoio
 
@@ -359,35 +359,1085 @@ Regime para petróleo bruto e derivados que entram no Brasil e devem ser exporta
 >
 > **Erro clássico:** achar que a venda interna, sozinha, descumpre o regime.
 
-## 5. Roteiro das 23 seções pesadas restantes
+### 4.6 Drawback: as três modalidades (RA, arts. 383, 386, 393 e 397 a 399)
 
-| Destino | O que será escrito | Dispositivos | Cuidado |
+Exportar imposto encarece o produto. O drawback tira o tributo do insumo que vai virar mercadoria exportada; por isso o RA o trata como **incentivo à exportação** (art. 383). *(a primeira frase é síntese própria)*
+
+Para achar a modalidade, pergunte em que momento está a exportação e se o tributo já foi pago.
+
+| | Suspensão | Isenção | Restituição |
 | --- | --- | --- | --- |
-| **A2** Descumprimento e transferência | O que se cobra e desde quando; troca de regime; destino do resíduo | RA, arts. 310 a 314; IN RFB 1.978/2020, arts. 1º a 3º e 6º | Soma dos prazos anteriores na transferência. Sem a controvérsia do curso |
-| **A3** Termo e garantia | O termo como documento que constitui o crédito; formas de garantia; rito da cobrança | RA, arts. 758 a 766 | A garantia é depósito, fiança ou seguro aduaneiro (art. 759, parágrafo único) |
-| **B1** Trânsito: conceito | Uma linha por modalidade, com origem e destino; quem pode pedir | RA, arts. 315 a 324 | Quadro próprio de modalidades |
-| **B1** Trânsito: despacho | Linha do tempo: pedido, rota, lacre, chegada, baixa do termo | RA, arts. 325 a 345; IN SRF 248/2002, arts. 20 a 22, 35, 45 e 46 | Recurso em 10 dias ao titular da unidade de origem. Ligar à Q57 |
-| **C1** Admissão temporária | Três condições do art. 363; prazo; quando há garantia; Carnê ATA | RA, arts. 353 a 366; IN RFB 1.600/2015; IN RFB 2.036/2021 | Incluir o art. 362. Termo e identificação são **condições**, não requisitos, desde o Decreto 8.010/2013 |
-| **C1** Extinção e multa | As cinco saídas; os 30 dias após indeferimento; multa de 10% | RA, arts. 367 a 372 e 709 | Entrega e destruição não obrigam ao pagamento (art. 367, § 3º) |
-| **C3** Exportação temporária: concessão | Que bens; quem concede; efeito do indeferimento | RA, arts. 431 a 441; IN RFB 1.600/2015, arts. 91 a 97 | Indeferir não impede a saída, salvo os bens do art. 433 |
-| **C3** Prazo e extinção | 1 + 1 e Ministro; multa sem II na volta | RA, arts. 74, II, 437, 443 a 446 e 724 | Avisar da diferença RA × IN 1.600, art. 103. Ligar à Q66 de Analista |
-| **D1** Aperfeiçoamento ativo | Bem alheio, sem cobertura cambial, com contrato de serviço | RA, arts. 380 a 382; IN RFB 1.600/2015, arts. 79 e 80 | Transformação não está na lista do art. 380, § 1º |
-| **D3** Drawback: modalidades | Quadro futuro × passado × dinheiro de volta; quem concede | RA, arts. 383, 386, 393 e 397 a 399 | SECEX nas duas primeiras, RFB na restituição. Ligar à Q65 de Analista |
-| **D3** Drawback: alcance | O que entra, o que fica fora, atípicos, CBS | RA, arts. 384-B, 386, 387, 393 a 395 e 400 a 402; Portaria 76/2022, arts. 4º, 5º e 20; Decreto 12.955/2026, arts. 161 e 162 | IBS e CBS não têm isenção nem restituição (LC 214, art. 91) |
-| **D3** Drawback: prazo e extinção | Linha do tempo; fungibilidade; falha × renúncia | RA, arts. 388 a 390 e 402-A; Portaria 76/2022, arts. 11, 15, 16 e 18 | Corrigir a renúncia. ICMS só após conferir o convênio |
-| **B2** Entreposto na importação | Locais, beneficiário, prazo por local, abandono | RA, arts. 404 a 409 e 642, II | Nas plataformas e estaleiros, o prazo é o do contrato (art. 408, § 3º) |
-| **B2** Entreposto na exportação | Quadro comum × extraordinário | RA, arts. 410 a 415 | No comum, conta da entrada no armazém; no extraordinário, da saída do produtor (art. 413) |
-| **B2** Disposições comuns | Vedações; atividades permitidas; sem termo nem garantia | RA, arts. 416 a 419; IN SRF 241/2002, arts. 17, 28 e 38 | Com cobertura cambial, não há reexportação (IN 241, art. 38, § 7º) |
-| **D4** RECOF | Habilitação, metas, destino ao mercado interno | RA, arts. 420 a 426; IN RFB 2.126/2022, art. 13 | 50% e 70% estão na IN, não no RA. No 1º ano, exige-se metade da exportação |
-| **E1** REPETRO | Temporário × definitivo; exportação ficta; quem se habilita | RA, arts. 458 a 461-A; Lei 13.586/2017, arts. 5º a 7º; LC 214, art. 93 | Contagem só desde 1º/1/2018 na migração |
-| **B4** Loja franca: conceito | Suspensão → isenção na venda; fronteira terrestre | RA, arts. 476 a 479; DL 1.455, arts. 15 e 15-A; IN RFB 2.075/2022, arts. 5º, 13 e 20 | Corrigir prazo e vedação revogada |
-| **B4** Loja franca: compradores | Quem compra; limites; como o regime acaba | RA, art. 478; IN RFB 2.075/2022, arts. 21 a 23, 26, 32 e 44 | Conferir a cota na norma de bagagem |
-| **B3** Depósito especial | Peças em estoque; despacho até o dia 10 | RA, arts. 480 a 487; IN SRF 386/2004 | Exportar dispensa o despacho para consumo (art. 485, § 1º) |
-| **B3** Depósito afiançado | Só transporte internacional; ato internacional ou reciprocidade | RA, arts. 488 a 492; IN SRF 409/2004 | A condição do art. 489 é da empresa **estrangeira** |
-| **B3** DAC | Exportação ficta; conhecimento como data de embarque; CBS | RA, arts. 493 a 498; IN SRF 266/2002; LC 214, art. 86; Decreto 12.955/2026, art. 157 | Para a CBS, exige saída física, com exceção no § 2º |
-| **B3** Depósito franco | Só por acordo internacional; quando verificar | RA, arts. 499 a 503; IN RFB 2.231/2024 | Não citar 90 dias |
+| **A exportação** | <mark style="background:#fff88f">Ainda vai ocorrer</mark> | <mark style="background:#fff88f">Já ocorreu</mark> | Já ocorreu |
+| **Para que serve** | Comprar o insumo do produto a exportar | Repor o insumo gasto no produto exportado | Reaver o tributo pago na importação |
+| **Tributos** | Suspende II, IPI, PIS/PASEP, COFINS, PIS/PASEP-Importação e COFINS-Importação | <mark style="background:#fff88f">Isenta só o II</mark>; os demais vão a **zero** | Devolve, no todo ou em parte, o que foi pago na importação |
+| **De onde vem o insumo** | Importado, sozinho ou combinado com compra no País | Importado, sozinho ou combinado com compra no País | Importado |
+| **Quem concede** | SECEX (art. 386) | SECEX (art. 393) | <mark style="background:#fff88f">RFB</mark> (art. 397) |
+| **Dispositivo** | Art. 383, I | Art. 383, II | Art. 383, III |
 
-O **RECOM** (D5, arts. 427 a 430) entra como seção nova e não está na contagem das 23.
+**Detalhes que mudam o item**
+
+- **Habilitação:** suspensão e isenção são só para pessoa jurídica habilitada pela SECEX (art. 383, § 3º).
+- **Mercadoria equivalente:** na isenção, a reposição pode ser nacional ou estrangeira, desde que da mesma **espécie, qualidade e quantidade** da que foi usada (art. 383, § 1º). O beneficiário escolhe entre importar e comprar no País (art. 393-A).
+- **Tecnologia similar:** na isenção, a Portaria Conjunta SECINT/RFB 76/2022 admite modelo de tecnologia similar, por causa da evolução técnica (art. 21, § 1º, IV).
+- **Restituição por crédito:** o valor pode virar **crédito fiscal**, para usar em qualquer importação posterior (art. 398). Quem aplica é a unidade que jurisdiciona o **estabelecimento produtor** (art. 399).
+- **Similaridade:** a importação com drawback não passa pelo exame de similar nacional, nem na suspensão (Portaria 76/2022, art. 8º) nem na isenção (art. 26).
+- **IBS e CBS:** só têm a modalidade **suspensão** (LC 214, arts. 90 e 91).
+
+⚠️ "Drawback isenção isenta todos os tributos" está errado. Isenção é do **II**; IPI, PIS e COFINS têm alíquota reduzida a **zero**.
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** suspensão olha para a frente, isenção repõe o estoque, restituição devolve o dinheiro.
+>
+> **Passo a passo**
+> 1. O produto já foi exportado? Se não, é suspensão.
+> 2. Se já foi, a empresa quer insumo novo? É isenção.
+> 3. Quer de volta o tributo que pagou? É restituição.
+> 4. Só na restituição quem decide é a Receita.
+>
+> **Exemplo ilustrativo (sem lastro):** uma fábrica de bicicletas importa câmbios.
+> - Vai exportar as bicicletas no semestre que vem: suspensão.
+> - Exportou no ano passado, com câmbios que pagaram tributo, e quer repor o estoque: isenção.
+> - Exportou e prefere abater o tributo em outra importação: restituição, por crédito fiscal.
+>
+> **Erro clássico:** trocar os órgãos. A SECEX cuida das duas primeiras; a RFB, da restituição.
+
+### 4.7 Exportação temporária: prazo, volta e multa (RA, arts. 74, II, 437, 443 a 446 e 724)
+
+O bem saiu para voltar igual. Este trecho responde a três perguntas: até quando, como termina e o que acontece se der errado.
+
+**Prazo (art. 437)**
+
+| Situação | Prazo no RA |
+| --- | --- |
+| Regra | <mark style="background:#fff88f">Até 1 ano, prorrogável até o total de 2</mark>, a juízo da autoridade aduaneira |
+| Excepcional e justificado | Mais de 2 anos, a critério do **Ministro da Fazenda** (§ 1º) |
+| Contrato de serviço por prazo certo, arrendamento operacional, aluguel ou empréstimo | O do contrato, prorrogável com ele (§§ 2º e 3º) ou por novo contrato, se pedido dentro do prazo (§ 4º) |
+| Bagagem | Sem prazo (§ 5º) |
+
+> [!warning]- O RA e a IN não dizem o mesmo
+> A IN RFB 1.600/2015 vai além do RA. Ela permite prorrogar até o total de **5 anos**, a critério do titular da unidade, e mais que isso, a critério do **Superintendente** (art. 103, § 1º). Leia o comando: "nos termos do Regulamento Aduaneiro" pede 1 + 1 e Ministro.
+>
+> A IN também conta o prazo do **desembaraço** (art. 96) e não aceita pedido de prorrogação feito depois do fim, salvo caso fortuito ou força maior (art. 103, § 3º).
+
+**Como termina**
+
+| Saída | Conta como feita a tempo | Dispositivo |
+| --- | --- | --- |
+| **Reimportação** | Data do embarque no exterior, se o bem de fato entrar no País | Art. 443, I e parágrafo único, I |
+| **Exportação definitiva** | Data do pedido do registro de exportação, se houver desembaraço e averbação do embarque | Art. 443, II e parágrafo único, II |
+| **Importação de produto equivalente** | Data do embarque no exterior, se o bem entrar no País | Art. 444, § 3º |
+
+- O **equivalente** só serve em dois casos: peça de aeronave com isenção e produto nacional que vai substituir outro, já exportado em definitivo e que volta por defeito técnico (art. 444, § 1º).
+- **Entrega à Fazenda** e **destruição** não estão na lista. Elas são saídas da admissão temporária (art. 367, II e III).
+- Na data da reimportação, a IN usa a emissão do conhecimento de carga no exterior (art. 104, § 1º, I).
+
+**Descumpriu ou foi indeferido? A volta muda**
+
+| | Regime concedido e **descumprido** | Pedido **indeferido** em decisão final, com o bem já fora |
+| --- | --- | --- |
+| **II na volta** | <mark style="background:#fff88f">Não há fato gerador</mark> (art. 74, II) | Pagam-se os tributos da importação (art. 436, § 2º) |
+| **Penalidade** | <mark style="background:#fff88f">5% do preço normal</mark>, mínimo de R$ 500 (art. 724) | Na IN: imposto de exportação porventura devido, com juros e multa de 75% (art. 102, § 2º) |
+
+- A multa de 5% não afasta os impostos incidentes, outras penalidades nem a representação penal (art. 724, § 2º).
+- Se o beneficiário não faz nada, a fiscalização encerra o regime de ofício e converte a saída em **exportação definitiva**. Cobra o tributo suspenso com juros, a multa de 5% e a de 75% (IN RFB 1.600/2015, art. 104, §§ 3º e 4º).
+
+**Mérito (art. 445).** O exame do mérito acaba na concessão. Na volta do bem, não se discute mais se o regime cabia.
+
+**Se houver imposto de exportação (art. 446).** A obrigação vai para termo de responsabilidade, <mark style="background:#fff88f">sem garantia</mark>. O termo é baixado com a volta no prazo ou com o pagamento do imposto suspenso.
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** quem atrasa a volta paga multa, não imposto de importação.
+>
+> **Passo a passo**
+> 1. O regime foi concedido? Se sim, a volta não gera II.
+> 2. Houve descumprimento? Calcule 5% do preço normal e aplique o piso de R$ 500.
+> 3. O bem não voltou? Veja se houve exportação definitiva a tempo.
+>
+> **Exemplo ilustrativo (sem lastro):** um laboratório manda um microscópio de R$ 80 mil a um congresso, por 1 ano. Ele volta dois meses depois do prazo. Não há II. A multa é de R$ 4 mil. Se o aparelho valesse R$ 6 mil, os 5% dariam R$ 300, e a multa subiria para R$ 500.
+>
+> **Erro clássico:** misturar as multas. Exportação temporária: 5% do **preço normal**. Admissão temporária: 10% do **valor aduaneiro** (art. 709).
+
+### 4.8 Descumprimento, troca de regime e resíduos (RA, arts. 310 a 314)
+
+A suspensão depende de cumprir o regime. Falhou, o tributo volta com acréscimos.
+
+| Situação | O que acontece |
+| --- | --- |
+| **Descumprimento** (art. 311) | Tributos, juros de mora e multa, de mora ou de ofício, contados do <mark style="background:#fff88f">registro da declaração de admissão</mark> ou do registro de exportação. Penalidade própria do regime é cobrada à parte |
+| **Troca de regime** (art. 310) | Pode ser autorizada, se a mercadoria atende às condições do **novo** regime e às restrições da RFB |
+| **Destruição que deixa resíduo útil** (art. 312) | O resíduo é despachado para consumo, como se tivesse sido importado naquele estado, ou reexportado |
+| **Sobras do processo produtivo** (art. 313) | Mesmo tratamento do resíduo, no aperfeiçoamento ativo, no entreposto, no RECOF e no afiançado |
+| **Troca de beneficiário** (art. 314) | A RFB pode definir casos em que juros e multa de mora contam da data da transferência |
+
+**Regras da troca de regime (IN RFB 1.978/2020)**
+
+- Não se aplica ao **trânsito** (art. 1º, § 1º).
+- Em regra, só vale para importação **não definitiva e sem cobertura cambial** (art. 2º). Fogem da regra: drawback suspensão para RECOF, com autorização prévia da SECEX; loja franca de fronteira terrestre; e trocas entre Zona Franca de Manaus e áreas de livre comércio (§ 1º).
+- <mark style="background:#fff88f">Do RECOF não se sai para outro regime</mark> (§ 2º).
+- Pode ser total ou parcial, com ou sem mudança de beneficiário. Se mudar, o **consignante** precisa autorizar (art. 3º).
+- O prazo do novo regime conta do novo desembaraço, mas o tempo já passado nos regimes anteriores **entra na conta do prazo máximo** (art. 6º).
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** trocar de regime não zera o relógio do prazo máximo.
+>
+> **Passo a passo**
+> 1. A mercadoria está no trânsito ou no RECOF? A troca pela IN não cabe.
+> 2. Ela entrou sem cobertura cambial e a título não definitivo?
+> 3. O dono no exterior autorizou, se muda o beneficiário?
+> 4. Some o tempo que ela já passou em regime especial.
+>
+> **Exemplo ilustrativo (sem lastro):** uma prensa ficou 8 meses em entreposto e foi para a admissão temporária. Se o novo regime tem teto de 5 anos, restam 4 anos e 4 meses.
+>
+> **Erro clássico:** contar os juros do fim do prazo descumprido. O marco é o registro da declaração.
+
+### 4.9 Termo de responsabilidade, garantia e cobrança (RA, arts. 758 a 766)
+
+O termo é o documento que guarda a dívida suspensa. Com ele, o Fisco não precisa começar do zero quando o regime falha. *(a segunda frase é síntese própria)*
+
+| Ponto | Regra |
+| --- | --- |
+| **O que contém** | As obrigações fiscais suspensas pelo regime (art. 758) |
+| **O que fica fora** | <mark style="background:#fff88f">As multas pelo descumprimento</mark> (art. 758, § 2º) |
+| **Força** | Título de direito **líquido e certo** da Fazenda Nacional (art. 760) |
+| **Garantia** | **Pode** ser exigida, real ou pessoal (art. 759) |
+| **Formas** | Depósito em dinheiro, fiança idônea ou seguro aduaneiro em favor da União (art. 759, parágrafo único) |
+
+**Linha do tempo da cobrança**
+
+1. **Intimação:** o responsável tem <mark style="background:#fff88f">10 dias</mark> para se manifestar sobre o descumprimento (art. 761, I).
+2. **Revisão:** a Receita confirma ou liquida o crédito (art. 761, II). Se ele não responde, segue direto para a exigência (art. 762).
+3. **Exigência:** se há depósito, ele vira renda da União. Se há fiança, seguro ou dispensa de garantia, o responsável é intimado a pagar em <mark style="background:#fff88f">30 dias</mark>, junto com o fiador ou a seguradora (art. 761, §§ 1º e 2º).
+4. **Não pagou:** o termo vai à Procuradoria da Fazenda Nacional (art. 763).
+
+**Termo ou auto de infração?**
+
+| O que se cobra | Caminho |
+| --- | --- |
+| O crédito que está no termo | Rito dos arts. 761 a 763 |
+| Termo sem quantia certa | Liquida-se pelo despacho aduaneiro; o interessado tem 10 dias para completar informações (art. 765) |
+| Penalidade ou ajuste de tributo apurado depois | <mark style="background:#fff88f">Auto de infração</mark>, lavrado por Auditor-Fiscal, pelo Decreto 70.235/1972 (art. 766) |
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** tributo suspenso se cobra pelo termo; multa se cobra por auto de infração.
+>
+> **Passo a passo**
+> 1. A quantia está no termo? Intime e aguarde 10 dias.
+> 2. Confirmado o crédito, veja a garantia.
+> 3. Depósito se converte; fiança e seguro abrem 30 dias para pagar.
+>
+> **Exemplo ilustrativo (sem lastro):** uma empresa deixou R$ 90 mil suspensos no termo, com fiança. Descumpriu o regime e não respondeu em 10 dias. A Receita intima empresa e fiador a pagar em 30 dias. A multa do regime vai em auto de infração separado.
+>
+> **Erro clássico:** dizer que o termo já inclui a multa.
+
+### 4.10 Trânsito aduaneiro: conceito, modalidades e beneficiários (RA, arts. 315 a 324)
+
+É o transporte de mercadoria sob controle aduaneiro, de um ponto a outro do território aduaneiro, com o tributo suspenso (art. 315). O regime começa no **desembaraço para trânsito**, na origem, e acaba quando a unidade de destino **conclui** o trânsito (art. 316).
+
+⚠️ **Local** é onde a carga está; **unidade** é a repartição que tem jurisdição sobre ele (art. 317). O despacho corre na unidade de origem; a conclusão, na de destino.
+
+**Modalidades (art. 318) e quem pode pedir (art. 321)**
+
+| Inciso | O que se transporta | Beneficiário próprio |
+| --- | --- | --- |
+| I | Carga vinda do exterior, da descarga até o local do próximo despacho | Importador |
+| II | Carga nacional ou nacionalizada, verificada ou despachada para **exportação** | Exportador |
+| III | Carga estrangeira despachada para **reexportação** | Exportador |
+| IV | Carga estrangeira, de um recinto alfandegado de zona secundária a outro | Depositante |
+| V | <mark style="background:#fff88f">Passagem</mark>: vem do exterior e vai para o exterior | Representante, no País, do importador ou exportador estrangeiro |
+| VI | Carga do exterior no próprio veículo da viagem internacional, até a descarga | Importador |
+| VII | Carga de exportação ou reexportação no veículo que segue para o exterior | Exportador |
+
+- **Em qualquer modalidade:** operador de transporte multimodal, transportador habilitado e agente credenciado para unitizar ou desunitizar carga em recinto alfandegado (art. 321, VI).
+- **Depositário de recinto alfandegado:** em todas, <mark style="background:#fff88f">menos na passagem</mark> (art. 321, V).
+
+**Quem transporta**
+
+- A transportadora precisa de habilitação **prévia** e **precária**, dada pela RFB (art. 322).
+- Não precisam dela empresas públicas e sociedades de economia mista de transporte, nem o beneficiário que não é transportador e usa **veículo próprio** (art. 323).
+- Nas modalidades V a VII, só empresa autorizada ao transporte **internacional** (art. 324).
+
+**Sem procedimento × simplificado**
+
+| Sem nenhum procedimento (art. 320) | Procedimento simplificado, como passagem (art. 319) |
+| --- | --- |
+| O que fica **a bordo** e está declarado: provisões, pertences da tripulação, bagagem de passageiro em trânsito, carga em escala | O que é **transportado** pelo território: material de uso e reparo de veículo estrangeiro, bagagem acompanhada de viajante em trânsito, peças para embarcação em viagem internacional |
+
+**IBS e CBS:** suspensos na importação enquanto durar o trânsito, em qualquer modalidade (LC 214, art. 84).
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** o tributo não é cobrado porque a carga ainda não chegou ao ponto em que será despachada.
+>
+> **Passo a passo**
+> 1. De onde vem e para onde vai a carga?
+> 2. Se vem do exterior e volta ao exterior, é passagem.
+> 3. Se vem do exterior e ficará aqui, é o inciso I ou o VI. No VI, ela segue no veículo da viagem internacional.
+> 4. Só então veja quem pode pedir.
+>
+> **Exemplo ilustrativo (sem lastro):** um contêiner é descarregado em Santos e segue de caminhão até um porto seco em Campinas, onde será despachado para consumo. É o inciso I, e o importador pode pedir. Se o mesmo contêiner fosse para a Bolívia, seria passagem.
+>
+> **Erro clássico:** incluir o depositário na passagem.
+
+### 4.11 Trânsito aduaneiro: despacho, percurso e conclusão (RA, arts. 325 a 345)
+
+**Linha do tempo**
+
+| Etapa | O que ocorre |
+| --- | --- |
+| **Pedido** | À autoridade da unidade de **origem** (art. 325). O registro da declaração inicia o despacho e encerra a espontaneidade do beneficiário (IN SRF 248/2002, art. 35) |
+| **Termo** | Firmado na data do registro da declaração. Exige **garantia**, salvo dispensa expressa da RFB (art. 337) |
+| **Conferência** | Identifica o beneficiário e verifica mercadoria e informações (art. 331), na presença do beneficiário e do transportador (art. 332). Pode ser por amostragem |
+| **Concessão** | A autoridade fixa <mark style="background:#fff88f">rota, prazos e cautelas</mark> (art. 329). Se a declaração não é selecionada para conferência, a concessão é automática (IN 248, art. 45, § 2º) |
+| **Cautelas** | Lacração e outros dispositivos. O **acompanhamento fiscal** fica para casos especiais (art. 333) |
+| **Desembaraço** | Completa o despacho (art. 334) e dá início ao regime (art. 316) |
+| **Chegada** | A unidade de destino examina documentos, veículo, dispositivos de segurança e carga, e conclui (art. 343) |
+| **Baixa do termo** | Na origem, com a conclusão no destino (art. 344) |
+
+**Pontos de prova**
+
+- **Mesma zona primária:** remover carga de um recinto a outro <mark style="background:#fff88f">não precisa de despacho para trânsito</mark> (art. 325, § 2º).
+- **Multimodal:** uma concessão vale para todos os percursos, se o desembaraço não ocorre no ponto de entrada ou saída (art. 325, § 3º).
+- **Passagem:** só para carga já declarada para trânsito no conhecimento, no manifesto ou em declaração equivalente (art. 326).
+- **Rota:** o beneficiário pode propor rota alternativa, mesmo havendo rota legal (art. 329, § 1º).
+- **Indeferimento:** decisão fundamentada, com recurso (art. 330) ao titular da unidade de **origem**, em **10 dias** (IN 248, art. 46, § 4º).
+- **Lacre:** só se rompe na presença da fiscalização, salvo norma em contrário (art. 333, § 2º).
+
+**Termo e garantia na IN SRF 248/2002**
+
+- O termo do transportador vale **3 anos** e pode ser renovado (art. 20). O beneficiário assume a condição de **fiel depositário** (art. 21).
+- Dispensam garantia, entre outros: transportador com patrimônio líquido **superior a R$ 2 milhões** ou certificado como OEA; e beneficiário que é o depositário do recinto de destino (art. 22, § 3º).
+- ⚠️ Dispensar a garantia não dispensa o termo (art. 20, § 2º).
+
+**Quando dá errado**
+
+| Situação | Consequência |
+| --- | --- |
+| Transportador não apresenta a carga no destino, na forma e no prazo | Cumpre o termo, com os tributos vigentes na <mark style="background:#fff88f">data da assinatura do termo</mark> (art. 339, § 2º) |
+| Veículo chega atrasado, sem motivo | Comunicação à origem e possíveis cautelas especiais, sem prejuízo das penalidades (art. 343, § 2º) |
+| Acidente, embargo ou lacre rompido no caminho | O trânsito pode ser interrompido; o transportador avisa **imediatamente** a unidade do local (art. 340) |
+| Denúncia, suspeita ou conveniência da fiscalização | A autoridade pode interromper (art. 341), também na passagem (art. 342) |
+| Avaria ou extravio visto na origem | O trânsito **pode** ser permitido, depois de apurada a quantidade extraviada (art. 345) |
+| Avaria ou extravio no percurso | Pode seguir até o destino, com cautelas (art. 345, § 1º) |
+
+O lançamento pelo extravio é dispensado se o beneficiário **assume espontaneamente** o pagamento (art. 345, § 2º).
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** a origem abre e o destino fecha; entre os dois, quem responde pela entrega é o transportador.
+>
+> **Passo a passo**
+> 1. A carga muda de zona primária? Se não, não há despacho para trânsito.
+> 2. O termo foi assinado no registro da declaração?
+> 3. A carga chegou, no prazo e com o lacre intacto?
+> 4. Se não chegou, use os tributos da data do termo.
+>
+> **Exemplo ilustrativo (sem lastro):** o termo foi assinado em 3 de março e a carga nunca chegou. Em abril, a alíquota do II subiu de 10% para 14%. A cobrança usa 10%.
+>
+> **Erro clássico:** pedir a baixa do termo no destino. A conclusão é no destino; a baixa, na origem.
+
+### 4.12 Admissão temporária com suspensão total: condições, prazo e garantia (RA, arts. 353 a 366)
+
+O bem estrangeiro entra, cumpre uma finalidade por prazo fixado e sai. Os tributos ficam **todos** suspensos (art. 354). Se houver utilização econômica, a suspensão é só parcial (4.4).
+
+**Conceder não é aplicar**
+
+| Condições para **conceder** (art. 358) | Condições para **aplicar** (art. 363) |
+| --- | --- |
+| Caráter temporário, provado por meio idôneo | Uso no prazo e só na finalidade prevista |
+| Importação <mark style="background:#fff88f">sem cobertura cambial</mark> | Obrigações constituídas em **termo de responsabilidade** |
+| Bens adequados à finalidade | **Identificação** dos bens |
+
+As condições do art. 358 são **cumulativas**. Se outro órgão precisa autorizar a importação, a concessão depende disso (art. 359). A licença obtida para o regime **não serve** para nacionalizar o bem depois (art. 359, § 2º).
+
+**Quais bens:** os listados pela RFB e os amparados por acordo internacional, que seguem os termos e prazos do acordo (art. 355).
+
+**Entram sem formalidade**
+
+- Veículo de turismo de residente do Mercosul, nas condições da Resolução GMC 35/2002 (art. 356).
+- Veículo a serviço de empresa estrangeira autorizada ao transporte internacional (art. 357).
+
+**Prazo:** fixado na concessão e contado do <mark style="background:#fff88f">desembaraço</mark> (art. 360).
+
+| Bem | Prazo |
+| --- | --- |
+| Regra | Até 1 ano, total de 5 (arts. 307 e 361) |
+| Veículo de turista estrangeiro | O mesmo da permanência do dono (art. 361, § 2º) |
+| Bens de uso profissional ou doméstico de estrangeiro com visto temporário ou oficial, exceto veículo automotor | O mesmo da permanência do estrangeiro, no prazo inicial (art. 361, § 3º) |
+| Barco de esporte e recreio de turista que se ausenta do País | Até 2 anos no total, se pedir dentro do prazo (art. 361, § 5º) |
+| Veículo, bagagem e ferramentas de <mark style="background:#fff88f">brasileiro radicado no exterior</mark> | Até **90 dias**, prorrogável até **180** no total, se provar atividade de subsistência lá fora (art. 362) |
+
+⚠️ Pedido de prorrogação **depois** do fim do prazo não é conhecido e gera a multa de 10% (arts. 361, § 1º, e 709). A IN abre exceção para caso fortuito ou força maior (IN RFB 1.600/2015, art. 37, § 4º).
+
+**Garantia.** O RA a exige, mas deixa a RFB dispensar (art. 364). A IN dispensou: <mark style="background:#fff88f">na suspensão total, não se exige garantia</mark> (IN 1.600, art. 12). Onde houver garantia, ela pode ser reduzida por sinistro sem culpa do beneficiário (art. 365) ou por reexportação parcelada (art. 366).
+
+**Carnê ATA (IN RFB 2.036/2021).** Documento internacional que reúne declaração e garantia.
+
+- **Serve para:** exposições e feiras; material profissional; fins educacionais, científicos ou culturais; uso pessoal do viajante e fins desportivos (art. 3º).
+- **Dispensa:** outra declaração (art. 11), outra garantia e o termo de responsabilidade (art. 9º). **Não dispensa** licenças e autorizações (art. 6º).
+- **Validade:** até 1 ano (art. 5º, § 4º). O regime vai do desembaraço ao fim da validade (art. 12, parágrafo único).
+- **Associação garantidora:** responde solidariamente com o beneficiário (art. 10), até 10% acima dos direitos e encargos devidos (parágrafo único).
+
+> [!warning]- O Carnê ATA parou no Brasil em 2022
+> A Receita comunicou que as operações seriam descontinuadas a partir de **1º/1/2022**, porque nenhuma entidade quis ser garantidora (Nota Diexp/Coana 120, de 26/11/2021, item 7). Não confirmei se uma nova entidade assumiu depois. A norma segue no site da Receita e pode ser cobrada em tese.
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** é emprestar o território, não vender o bem; por isso não pode haver pagamento pela compra.
+>
+> **Passo a passo**
+> 1. O bem gera receita aqui? Se sim, vá para a utilização econômica.
+> 2. É temporário, sem cobertura cambial e adequado à finalidade?
+> 3. Veja se o bem tem prazo próprio (turista, barco, brasileiro radicado fora).
+> 4. Conte do desembaraço.
+>
+> **Exemplo ilustrativo (sem lastro):** uma brasileira que mora em Lisboa vem visitar a família com o próprio carro. O carro pode ficar 90 dias. Se ela provar que trabalha em Portugal, pode pedir mais 90.
+>
+> **Erro clássico:** pôr o termo entre as condições de **concessão**. Desde o Decreto 8.010/2013, ele está no art. 363, que trata da aplicação.
+
+### 4.13 Admissão temporária: extinção, exigência do crédito e multa (RA, arts. 367 a 372 e 709)
+
+Antes de o prazo acabar, o beneficiário precisa dar um destino ao bem.
+
+| Saída (art. 367) | Paga os tributos suspensos? |
+| --- | --- |
+| **Reexportação**, inclusive parcelada | Não |
+| **Entrega à Fazenda**, sem despesas, se a autoridade aceitar | <mark style="background:#fff88f">Não</mark> (§ 3º) |
+| **Destruição**, por conta do interessado | <mark style="background:#fff88f">Não</mark> (§ 3º) |
+| **Transferência** para outro regime especial | Não; segue suspenso no novo regime *(síntese própria)* |
+| **Despacho para consumo**, se nacionalizado | **Sim** |
+
+- O consumo não é permitido se a licença de importação está vedada ou suspensa (§ 6º).
+- No consumo, vale como data o **pedido da licença**, se feito no prazo e deferido (§ 7º).
+- Se um **terceiro** nacionaliza o bem, é ele quem despacha para consumo (§ 4º).
+- **Equivalente:** a exportação de produto equivalente também extingue o regime, para peça de aeronave isenta e produto nacional que voltou com defeito (art. 368).
+- Trocar o beneficiário é possível, mas <mark style="background:#fff88f">não reinicia o prazo</mark> (art. 371, parágrafo único).
+
+**Os dois prazos de 30 dias**
+
+| Quando | O que fazer em 30 dias |
+| --- | --- |
+| **Pedido indeferido** (prorrogação ou saídas II a V) | Iniciar a reexportação, contando da ciência; se restar prazo maior no regime, vale o maior (art. 367, § 9º). <mark style="background:#fff88f">Sem multa</mark> (art. 709, § 2º) |
+| **Crédito do termo exigido** | Iniciar a reexportação **depois de pagar a multa**, ou registrar a declaração e pagar tributos, juros e multa (art. 370) |
+
+**Quando o crédito do termo é exigido (art. 369)**
+
+- Prazo vencido sem pedido de prorrogação nem saída.
+- Indeferimento sem início da reexportação nos 30 dias.
+- Bem apresentado diferente do que entrou.
+- Uso em finalidade diversa.
+- Destruição por culpa ou dolo do beneficiário.
+
+⚠️ Se a licença do bem está vedada ou suspensa, ou se outro órgão não autoriza a permanência, não se exige o crédito: o bem é **apreendido**, para perdimento (art. 369, §§ 1º e 2º).
+
+Passados os 30 dias do art. 370 sem nenhuma providência, a declaração é retificada de ofício e soma-se a multa de **75%** do art. 725, I (art. 370, § 1º).
+
+**Multa do regime (art. 709):** <mark style="background:#fff88f">10% do valor aduaneiro, mínimo de R$ 500</mark>, por descumprir condição, requisito ou prazo. Vale também no aperfeiçoamento ativo. Não afasta os tributos nem outras penalidades (§ 3º).
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** das cinco saídas, só ficar com o bem custa o tributo.
+>
+> **Passo a passo**
+> 1. A providência foi tomada dentro do prazo?
+> 2. Se houve indeferimento, corra para reexportar em 30 dias e não haverá multa.
+> 3. Se o prazo venceu sem nada, a multa de 10% vem antes da reexportação.
+>
+> **Exemplo ilustrativo (sem lastro):** uma escultura de R$ 200 mil está em exposição. O prazo acaba no dia 10.
+> - O museu pediu prorrogação no dia 5 e teve o pedido negado no dia 20: tem 30 dias para reexportar, sem multa.
+> - O museu nada pediu: é intimado e paga R$ 20 mil antes de reexportar.
+>
+> **Erro clássico:** cobrar tributo na destruição autorizada. O § 3º afasta. Se sobrar resíduo útil, só o resíduo é tributado ou reexportado (art. 312).
+
+### 4.14 Exportação temporária: bens, concessão e indeferimento (RA, arts. 431 a 436, 438 a 441)
+
+Exportação temporária é a saída de mercadoria **nacional ou nacionalizada**, com suspensão do imposto de exportação, para voltar **no mesmo estado**, em prazo determinado (art. 431). Aqui interessa o começo: que bens entram, quem concede e o que acontece se o pedido for negado.
+
+**Que bens podem sair**
+
+| Origem da permissão | Regra | Dispositivo |
+| --- | --- | --- |
+| Lista da RFB | O regime vale para os bens relacionados em ato normativo da Receita | Art. 432, caput |
+| Acordo internacional | Vale para o que o acordo previr, **nos termos e prazos dele** | Art. 432, caput e parágrafo único |
+| Proibição | <mark style="background:#fff88f">Não sai temporariamente o que não pode sair em definitivo</mark>, salvo autorização do órgão competente | Art. 433 |
+
+**Quem concede e onde se pede**
+
+- **Pedido:** à unidade que jurisdiciona o exportador, ao porto seco de armazenagem ou ao porto, aeroporto ou ponto de fronteira de saída (art. 434).
+- **Aplicação:** pela autoridade aduaneira de qualquer desses locais, conforme as normas da RFB (art. 438). A concessão é da **Receita**, não da SECEX.
+- **Conferência:** a verificação pode ocorrer no estabelecimento do exportador ou em outro local permitido (art. 434, parágrafo único).
+- **Requisito:** o registro de exportação no SISCOMEX (art. 435).
+- **Dispensa do registro:** bagagem e veículos de uso do proprietário ou possuidor que saem por conta própria (art. 435, § 1º, c/c art. 440, II e III). A RFB, ouvida a SECEX, pode criar outras dispensas (§ 2º).
+
+**Dispensa de procedimento.** Entram em exportação temporária, sem qualquer providência administrativa, a bagagem acompanhada, os veículos de uso do dono que saem por seus meios e os veículos brasileiros de transporte comercial com carga ou passageiros (art. 440). Para a bagagem, faz-se só o registro de saída, a pedido do viajante, para provar a volta (art. 441).
+
+**Indeferimento (art. 436)**
+
+| Pergunta | Resposta |
+| --- | --- |
+| Quem pode negar? | A autoridade competente, em decisão **fundamentada** (caput) |
+| Cabe recurso? | Sim, hierárquico, na forma da RFB (caput) |
+| O bem pode sair mesmo assim? | <mark style="background:#fff88f">Pode</mark>, exceto os bens do art. 433 (§ 1º) |
+| E se já saiu e a decisão final nega? | Exigem-se os tributos como se fosse importação (§ 2º) |
+
+O detalhe do procedimento está na IN RFB 1.600/2015, arts. 91 a 97 *(conferir literal)*.
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** negar o regime não prende o bem; só custa os tributos da volta.
+>
+> **Passo a passo**
+> 1. O bem é permitido por lista da RFB ou acordo? Se não, não há regime.
+> 2. A exportação definitiva dele é proibida? Então só sai com autorização do órgão competente.
+> 3. O pedido foi negado? O bem sai, mas a volta paga tributos, se a decisão for final.
+>
+> **Exemplo ilustrativo (sem lastro):** uma empresa leva um equipamento a uma feira no exterior.
+> - Pede o regime no porto de saída e é indeferida. O equipamento embarca mesmo assim, porque não está no art. 433.
+> - Se a decisão final for contra a empresa, a volta é tratada como importação e paga tributos.
+> - Se o bem fosse de exportação proibida, o indeferimento barraria a saída.
+>
+> **Erro clássico:** dizer que indeferir o regime proíbe a saída. Só proíbe nos casos do art. 433.
+
+### 4.15 Aperfeiçoamento ativo (RA, arts. 380 a 382)
+
+O aperfeiçoamento ativo é a admissão temporária para **trabalhar** o bem estrangeiro aqui e devolvê-lo. A mercadoria entra com suspensão de tributos, passa pela operação e **volta ao exterior** (art. 380, caput).
+
+**O que conta como aperfeiçoamento (art. 380, § 1º)**
+
+| Grupo | Operações |
+| --- | --- |
+| **Industrialização aplicada ao próprio bem** | Beneficiamento, montagem, renovação, recondicionamento, acondicionamento e reacondicionamento |
+| **Conserto** | Conserto, reparo ou restauração de bens estrangeiros |
+
+A lista é fechada pelas palavras do dispositivo. **Transformação em outro produto não aparece nela**: a operação recai sobre o **próprio bem**.
+
+**Condições básicas (art. 380, § 2º)**
+
+| Condição | Exigência |
+| --- | --- |
+| **Dono** | <mark style="background:#fff88f">Pessoa sediada no exterior</mark> |
+| **Cobertura cambial** | <mark style="background:#fff88f">Sem cobertura cambial</mark> |
+| **Beneficiário** | Pessoa jurídica sediada no País |
+| **Contrato** | A operação precisa estar prevista em **contrato de prestação de serviço** |
+
+**O resto vem da admissão temporária.** O RA não dá prazo, garantia nem forma de extinção próprios. Diz que se aplicam ao regime, **no que couber**, as normas da admissão temporária (art. 382). Por isso as regras de prazo, termo, extinção e multa vistas nas seções 4.12 e 4.13 servem aqui. A RFB pode editar atos para implementar o capítulo (art. 381); o tema está na IN RFB 1.600/2015, arts. 79 e 80 *(conferir literal)*.
+
+**IBS e CBS.** A LC 214 suspende o pagamento de IBS e CBS na importação de bens materiais enquanto estiverem em regime especial de **aperfeiçoamento**, nos termos da legislação aduaneira (art. 90, caput). Quem discrimina as espécies é o regulamento (§ 1º).
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** o bem é do estrangeiro, o serviço é seu e o bem volta.
+>
+> **Passo a passo**
+> 1. De quem é o bem? Se é de pessoa do exterior, siga.
+> 2. Entrou sem cobertura cambial? Se foi comprado, não é este regime.
+> 3. Há contrato de serviço e empresa brasileira como beneficiária? Então cabe.
+> 4. A operação é uma das listadas? Beneficiar, montar, renovar, recondicionar, embalar, consertar, reparar ou restaurar.
+>
+> **Exemplo ilustrativo (sem lastro):** uma empresa estrangeira manda uma turbina para recondicionamento numa oficina brasileira, por contrato de serviço. Depois do serviço, a turbina é reexportada. Como o dono está lá fora e não houve compra, é aperfeiçoamento ativo.
+>
+> **Erro clássico:** confundir com o drawback. No drawback, o foco é o **insumo** de um produto que será exportado (art. 383). No ativo, é o **bem alheio** que volta.
+
+### 4.16 Drawback: ato concessório, alcance e CBS (RA, arts. 384-B, 386, 387, 393 a 395 e 400 a 402; LC 214, arts. 90 e 91)
+
+Depois de escolher a modalidade (seção 4.6), vem o desenho do benefício: o que o ato concessório diz, o que se desconta do cálculo e o que a reforma tributária mudou.
+
+**O ato concessório**
+
+| Ponto | Regra | Dispositivo |
+| --- | --- | --- |
+| **Conteúdo** | Valor e especificação da mercadoria **exportada**; especificação, NCM, quantidades e valores dos insumos; valor unitário do insumo empregado | Art. 394 |
+| **Caráter** | <mark style="background:#fff88f">Normativo ou específico</mark> (por produto, ou por produto e empresa); vale para exportações futuras sem nova consulta | Art. 395 |
+| **Concessão** | Suspensão, SECEX, pelo SISCOMEX; o registro equivale ao ato concessório | Art. 386, caput e § 2º |
+| **Termo e garantia** | Termo de responsabilidade para desembaraçar; se houver garantia, só alcança os tributos suspensos e cai com as exportações | Art. 386, §§ 3º e 4º |
+| **Registro** | O uso do regime consta do documento de exportação | Art. 400 |
+
+**Como se comprova.** A SECEX pode conceder e comprovar a suspensão só pela análise dos **fluxos financeiros** e da compatibilidade entre o que se importa e o que se exporta (art. 387). Também pode levar em conta a **agregação de valor** e o resultado da operação (art. 384-B), e aceitar o **fluxo físico**, comparando volumes importados, comprados no País e exportados, com a variação cambial (art. 384-B, § 1º).
+
+**O que a empresa deve comunicar.** Se o ato é específico, a empresa avisa a SECEX quando o rendimento do processo ou o preço do insumo mudar **mais de 5%** na quantidade e no valor de cada material por unidade exportada (art. 395, § 2º).
+
+**Regras que reduzem o cálculo**
+
+- **Resíduos e subprodutos:** são desprezados se o montante não exceder **5% do valor do produto importado** (art. 401).
+- **Insumo isento ou de alíquota zero do II:** o regime ainda pode ser concedido quanto aos **demais tributos** (art. 402).
+- **Atos normativos:** a SECEX pode incluir produtos sem pedido (art. 395, § 1º), atualizar as relações importação-exportação (§ 3º) e suspender atos concessórios (§ 4º).
+
+**IBS e CBS (LC 214)**
+
+- A importação de bens materiais com suspensão de IBS e CBS vale enquanto o bem estiver em regime de aperfeiçoamento; para o drawback, o regulamento fixa os requisitos da **suspensão** (art. 90, caput e § 3º).
+- <mark style="background:#fff88f">Não há isenção nem restituição de IBS e CBS no drawback</mark> (art. 91).
+- Se o bem deixar de ser empregado no produto exportado ou for empregado fora do ato, **IBS e CBS passam a ser devidos** (art. 90, § 4º). Passados 30 dias do prazo de exportação, entram multa e juros de mora (§ 5º).
+- Os requisitos da CBS, como a proporção exportada e a aplicação dos insumos por ano, estão no Decreto 12.955/2026, art. 161, §§ 4º a 11 *(conferir literal)*. As regras de "atípicos" da Portaria Conjunta SECINT/RFB 76/2022 (arts. 4º, 5º e 20) também ficam *(conferir literal)*.
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** o ato concessório é o contrato do benefício; fugir dele devolve os tributos.
+>
+> **Passo a passo**
+> 1. A SECEX concedeu o regime e registrou no SISCOMEX?
+> 2. O insumo importado é o que está no ato, nas quantidades previstas?
+> 3. Sobrou resíduo? Se até 5% do valor do importado, despreza-se.
+> 4. Para IBS e CBS, só há suspensão.
+>
+> **Exemplo ilustrativo (sem lastro):** a empresa importa insumo de R$ 100.000.
+> - Sobra resíduo não exportado de R$ 4.000: 4% do valor, desprezado.
+> - Se sobrassem R$ 6.000, seriam 6%, acima do limite, e o resíduo entraria na conta.
+>
+> **Erro clássico:** achar que isenção e restituição também existem para IBS e CBS. O art. 91 as exclui.
+
+### 4.17 Drawback suspensão: prazo, uso, fungibilidade e falha (RA, arts. 386, 388 a 390 e 402-A)
+
+Na suspensão, o relógio e o compromisso de exportar andam juntos. Quem perde o prazo ou não usa o insumo como prometeu tem de escolher um destino previsto no art. 390.
+
+**Prazo (art. 388)**
+
+| Situação | Prazo |
+| --- | --- |
+| Regra | <mark style="background:#fff88f">1 ano, com uma única prorrogação</mark> de igual período |
+| Insumo para **bem de capital de longo ciclo de fabricação** | Máximo de **5 anos** |
+| Termo final | O fixado para cumprir o compromisso de exportação (parágrafo único) |
+
+**Como o insumo é usado.** A mercadoria admitida deve ser **integralmente** usada no processo produtivo, ou na embalagem, acondicionamento ou apresentação do que será exportado (art. 389). O excedente em relação ao compromisso só vai ao mercado interno **depois de pagos** os tributos suspensos, com os acréscimos legais (art. 389, parágrafo único).
+
+**Fungibilidade (art. 402-A).** Para cumprir o compromisso, o insumo importado ou comprado com suspensão pode ser **substituído** por mercadoria equivalente adquirida **sem** suspensão. Vale também para a isenção (§ 1º). Depende de ato normativo conjunto da RFB e da SECEX (§ 2º).
+
+**Quando o insumo sai do trilho (art. 390)**
+
+| Caso | Prazo para agir | Saídas |
+| --- | --- | --- |
+| **Inadimplemento** do compromisso de exportar | <mark style="background:#fff88f">Em até 30 dias do prazo fixado para a exportação</mark> | Devolução ao exterior; destruição sob controle, às expensas do interessado; consumo, com tributos suspensos e acréscimos; entrega à Fazenda, se ela aceitar |
+| **Renúncia** ao regime | <mark style="background:#fff88f">No momento da renúncia</mark> | Uma das mesmas saídas do inciso I |
+| **Outra condição** do ato descumprida | A critério do órgão concedente | Pedido de **regularização** ao concedente |
+
+⚠️ Os 30 dias são do **inadimplemento**. Na renúncia, a providência é imediata. Quem estende o prazo de 30 dias à renúncia erra o art. 390, II.
+
+**Tributos que se somam**
+
+- **Garantia e termo:** o termo de responsabilidade é exigido no desembaraço (art. 386, § 3º). A garantia, se houver, cobre só o suspenso e diminui com as exportações (§ 4º).
+- **IBS e CBS:** se o destino interno ocorrer após 30 dias do prazo de exportação, os tributos vêm com multa e juros de mora (LC 214, art. 90, § 5º).
+- **ICMS:** a situação depende do convênio do CONFAZ *(conferir literal; não conferido)*. As regras de prazo e extinção da Portaria SECINT/RFB 76/2022, arts. 11, 15, 16 e 18, também ficam *(conferir literal)*.
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** o prazo de 1 + 1 é o da exportação, e os 30 dias são o escape para quem falhou.
+>
+> **Passo a passo**
+> 1. Qual é a data final do compromisso? É a do prazo do regime.
+> 2. Houve exportação? Se sim, o compromisso se cumpre.
+> 3. Se não, a empresa tem 30 dias para devolver, destruir, nacionalizar ou entregar.
+> 4. Se renunciou, a escolha é feita na renúncia.
+>
+> **Exemplo ilustrativo (sem lastro):** o prazo para exportar termina em 10/03/2027.
+> - A empresa não exportou. Tem até 09/04/2027 (30 dias) para escolher uma saída do art. 390, I.
+> - Se tivesse renunciado em 15/01/2027, teria de agir nessa data.
+>
+> **Erro clássico:** atribuir "30 dias" também à renúncia. O art. 390, II, fala em "no momento da renúncia".
+
+### 4.18 Entreposto aduaneiro na importação (RA, arts. 404 a 409 e 642, II)
+
+O entreposto na importação guarda mercadoria **estrangeira** em recinto alfandegado de uso público, com suspensão dos impostos federais, do PIS/PASEP-Importação e da COFINS-Importação (art. 404).
+
+**Onde a mercadoria pode ficar, e quem é o beneficiário**
+
+| Local | Beneficiário | Observação |
+| --- | --- | --- |
+| Recinto alfandegado de **uso público** | O **consignatário** da mercadoria (art. 406, III) | Regra do art. 404 |
+| Feira, congresso, mostra ou evento, em recinto privativo alfandegado para isso | O **promotor do evento** (art. 406, I) | Alfandegamento: até 30 dias antes e 30 depois do evento, mais até 60 dias, excepcionalmente (art. 405, § 1º) |
+| Instalação portuária privativa mista, plataforma de petróleo e gás em construção ou conversão e estaleiros | Nas plataformas e estaleiros, o **contratado** por empresa sediada no exterior (art. 406, II) | Depende de **autorização da RFB** (art. 405, § 3º) |
+
+Pode entrar mercadoria com ou sem cobertura cambial (art. 407).
+
+**Prazo (art. 408)**
+
+| Caso | Prazo |
+| --- | --- |
+| Regra | <mark style="background:#fff88f">1 ano, prorrogável até 2 no total</mark>, contados do desembaraço de admissão |
+| Situação especial | Nova prorrogação, até **3 anos** (§ 1º) |
+| Evento | O do alfandegamento do recinto (§ 2º) |
+| Plataformas e estaleiros | <mark style="background:#fff88f">O prazo do contrato</mark> (§ 3º) |
+| Contrato rescindido ou não prorrogado por motivo alheio ao beneficiário | Até 2 anos da rescisão ou do fim do prazo, por autorização da RFB (§§ 4º e 5º) |
+
+**Fim do prazo e abandono.** Em até **45 dias** do término, a mercadoria deve ir para consumo, reexportação, exportação ou outro regime; senão, é considerada abandonada (art. 409; art. 642, II, "a").
+
+- **Consumo:** só o adquirente que comprou diretamente do dono no exterior despacha para consumo (§ 1º).
+- **Sem cobertura cambial:** deve ser nacionalizada antes do consumo ou da exportação (§ 2º).
+- **Evento:** a exportação não vale para o que ficou em feira ou congresso (§ 3º).
+- **Mudança de local:** dentro do período do evento, a mercadoria pode ir para recinto público **sem reiniciar a contagem** (art. 405, § 2º).
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** o prazo conta do desembaraço de admissão e, depois dele, há 45 dias antes do abandono.
+>
+> **Passo a passo**
+> 1. Onde está a mercadoria? Recinto público, evento, plataforma ou estaleiro?
+> 2. Qual é o prazo do local? Regra, evento ou contrato.
+> 3. O prazo acabou? Conte 45 dias para a destinação.
+> 4. Sem destino, é abandono.
+>
+> **Exemplo ilustrativo (sem lastro):** um importador entrepostou peças em recinto público, com desembaraço de admissão em 01/03/2026.
+> - Prazo máximo ordinário: 2 anos, até 01/03/2028.
+> - Passados 45 dias, em 15/04/2028, sem destinação, a mercadoria é considerada abandonada.
+>
+> **Erro clássico:** aplicar o prazo de 2 anos às plataformas e estaleiros. Aí vale o do contrato (art. 408, § 3º).
+
+### 4.19 Entreposto aduaneiro na exportação (RA, arts. 410 a 415)
+
+Na exportação, o entreposto guarda a mercadoria **destinada a exportar** (art. 410). Há duas modalidades, e a pergunta que as separa é: **onde** ela fica e **quando** o benefício nasce (art. 411).
+
+| | Regime **comum** | Regime **extraordinário** |
+| --- | --- | --- |
+| **Local** | Recinto de **uso público** (§ 1º) | Recinto de **uso privativo** (§ 2º) |
+| **Efeito** | Suspende os impostos federais | Dá os benefícios fiscais de exportação **antes** do embarque |
+| **Quem pode** | O RA não restringe | <mark style="background:#fff88f">Só empresa comercial exportadora</mark>, com autorização da RFB (§ 3º, c/c art. 229) |
+| **Começa** | <mark style="background:#fff88f">Da entrada na unidade de armazenagem</mark> | <mark style="background:#fff88f">Da saída do estabelecimento do produtor-vendedor</mark> (art. 413) |
+| **Prazo** | 1 ano, total de 2; até 3 em situação especial | <mark style="background:#fff88f">180 dias</mark> (art. 414) |
+| **Se não exportar** | Reintegra ao estoque ou paga os tributos suspensos | Só paga os tributos e ressarce os benefícios; não há volta ao estoque |
+
+**Detalhes**
+
+- **Embarque direto:** no extraordinário, a mercadoria que vai direto ao exterior pode ficar em **local não alfandegado**, no prazo fixado pela autoridade (art. 411, § 4º).
+- **Passagem para o comum:** dentro dos 180 dias, a mercadoria pode ser admitida no comum, e então **prevalece o prazo do comum** (art. 414, § 2º).
+- **Prorrogação:** a nova prorrogação até 3 anos é só do comum (art. 414, § 1º).
+- **Outros locais:** com autorização da RFB, o entreposto na exportação vale nas instalações portuárias privativas mistas, plataformas e estaleiros do art. 405, II a IV (art. 412).
+
+**Fim do prazo (art. 415).** Ao prazo do regime soma-se o do art. 642, II, que é de 45 dias *(art. 642, II, "a")*. Nesse intervalo, o beneficiário deve:
+
+1. iniciar o despacho de exportação;
+2. no comum, reintegrar a mercadoria ao estoque do estabelecimento; ou
+3. em qualquer outro caso, pagar os tributos suspensos e ressarcir os benefícios fruídos.
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** o comum guarda e suspende; o extraordinário antecipa o benefício e vale menos tempo.
+>
+> **Passo a passo**
+> 1. O armazém é público? Comum. É privativo de comercial exportadora autorizada? Extraordinário.
+> 2. Qual é o marco inicial? Entrada no armazém (comum) ou saída do produtor (extraordinário).
+> 3. O prazo acabou? Exporte, reintegre ao estoque (só no comum) ou pague.
+>
+> **Exemplo ilustrativo (sem lastro):** o produtor remete a mercadoria a uma comercial exportadora em 05/02/2027, no regime extraordinário.
+> - Os 180 dias terminam em 04/08/2027.
+> - Se o comum fosse escolhido, o prazo seria de 1 ano (prorrogável) contado da entrada no armazém público.
+>
+> **Erro clássico:** contar os 180 dias da entrada no armazém. No extraordinário, o marco é a **saída do produtor** (art. 413, II).
+
+### 4.20 Entreposto aduaneiro: disposições comuns (RA, arts. 416 a 419; IN SRF 241/2002)
+
+Estas regras valem para o entreposto na importação e na exportação.
+
+**Controle e responsabilidade**
+
+- **Apresentação e inventário:** a autoridade pode exigir, **a qualquer tempo**, a apresentação da mercadoria e fazer os inventários que entender necessários (art. 416).
+- **Extravio ou avaria:** o **depositário** responde (art. 417).
+
+| Caso | O depositário paga |
+| --- | --- |
+| Importação ou exportação no regime **comum** | Tributos suspensos, multa (de mora ou de ofício) e demais acréscimos (inciso I) |
+| Exportação no regime **extraordinário** | Tributos que deixaram de ser pagos e benefícios fiscais auferidos, mais multa e acréscimos (inciso II) |
+
+**Quem completa as regras**
+
+- **A RFB** fixa, em caráter complementar, os requisitos e condições, as operações comerciais, industrializações e serviços admitidos e as formas de extinção (art. 418).
+- **O Ministro da Fazenda** pode vedar o entreposto para as mercadorias que relacionar em ato normativo (art. 419).
+
+**O que a IN SRF 241/2002 acrescenta** *(conferir literal)*
+
+| Ponto | Regra | Dispositivo |
+| --- | --- | --- |
+| **Bem usado** | Não é admitido, com as exceções do § 1º | Art. 17, II |
+| **Termo e garantia** | <mark style="background:#fff88f">Dispensados</mark> | Art. 28 |
+| **Mercadoria com cobertura cambial** | Não há reexportação | Art. 38, § 7º |
+
+Essas três regras vêm da IN, não do RA. O art. 308 do RA exige termo de responsabilidade como regra geral (seção 4.3); a dispensa no entreposto é da norma da RFB.
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** quem guarda a mercadoria responde por ela, e o entreposto não pede termo nem garantia.
+>
+> **Passo a passo**
+> 1. A mercadoria sumiu ou estragou? Quem responde é o depositário.
+> 2. Qual era o regime? Se comum, paga o suspenso e a multa; se extraordinário, paga também os benefícios auferidos.
+> 3. O bem é usado? A IN veda, salvo as exceções do § 1º.
+>
+> **Exemplo ilustrativo (sem lastro):** num entreposto de importação, extraviam-se peças cujos tributos suspensos somam R$ 30.000. O depositário paga os R$ 30.000, a multa e os acréscimos. Sem fixar percentuais, a regra é a do art. 417, I.
+>
+> **Erro clássico:** dizer que o entreposto exige termo de responsabilidade e garantia. A IN dispensa os dois (art. 28).
+
+### 4.21 RECOF: entreposto industrial sob controle informatizado (RA, arts. 420 a 426)
+
+O RECOF permite à empresa importar, **com ou sem cobertura cambial** e com suspensão de tributos, mercadorias que, depois de **industrializadas**, vão ser exportadas. O controle é informatizado (art. 420).
+
+**Destinos da mercadoria**
+
+| Parte | Destino possível |
+| --- | --- |
+| Produto industrializado | **Exportação**, que é a finalidade do regime |
+| **Parte** da mercadoria, no estado importado ou depois de industrializada | <mark style="background:#fff88f">Despacho para consumo</mark> (art. 420, § 1º) |
+| Mercadoria no estado em que foi importada | Exportação, reexportação ou destruição (art. 420, § 2º) |
+
+**Quem pode e quem decide**
+
+- **Autorização:** é da RFB (art. 421).
+- **Habilitação:** exige-se o atendimento a termos, limites e condições fixados em ato da RFB. Ele traz as mercadorias admitidas, as industrializações autorizadas, a **tolerância de perda inevitável**, o **percentual mínimo da produção para o mercado externo** e o **percentual máximo de mercadoria importada que pode ir ao mercado interno no estado em que veio** (art. 422, I a V).
+- **Desenvolvimento:** o regime pode ser estendido a mercadorias para desenvolvimento de produtos, testes de funcionamento e resistência e renovação, recondicionamento, manutenção e reparo (art. 422, parágrafo único).
+- **Números da IN RFB 2.126/2022:** os percentuais de 50% e 70% e a exigência de metade da exportação no primeiro ano estão na IN, **não no RA** (art. 13) *(conferir literal qual percentual é qual)*.
+
+**Prazo e custódia**
+
+| Ponto | Regra |
+| --- | --- |
+| **Prazo** | Até 1 ano, prorrogável por mais 1 (art. 423, caput) |
+| **Casos justificados** | Prorrogação até **5 anos no total** (§ 1º) |
+| **Custódia** | A empresa é **fiel depositária** desde o desembaraço de admissão (§ 2º) |
+
+**Fim do prazo.** Exigem-se, sobre o **estoque**, os tributos suspensos com os acréscimos (art. 425). Isso não dispensa as exigências para permanência definitiva da mercadoria (parágrafo único). A RFB fixa forma e momento de cálculo e pagamento (art. 426).
+
+**Termo de responsabilidade.** O RA ressalva o RECOF da regra do art. 308. Em IBS e CBS, o RECOF é regime de aperfeiçoamento, com suspensão (LC 214, art. 90, § 6º).
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** o RECOF é uma fábrica sob vigilância informatizada, que exporta o grosso e pode vender uma parte no País.
+>
+> **Passo a passo**
+> 1. A empresa está habilitada pela RFB?
+> 2. Cumpre a meta de exportação e o teto de venda interna fixados no ato?
+> 3. O prazo de 1 ano foi prorrogado? Em caso justificado, chega a 5 anos.
+> 4. No fim, o estoque paga os tributos suspensos.
+>
+> **Exemplo ilustrativo (sem lastro):** uma montadora admite componentes em 01/06/2026.
+> - Prazo ordinário: 1 ano, até 01/06/2027, e mais 1 ano, até 01/06/2028.
+> - Em caso justificado, o limite é 01/06/2031 (5 anos).
+>
+> **Erro clássico:** pensar que o RECOF, como o drawback, só serve a produto exportado. Parte da mercadoria pode ser despachada para consumo (art. 420, § 1º).
+
+### 4.22 REPETRO: bens para pesquisa e lavra de petróleo e gás (RA, arts. 458 a 462)
+
+O REPETRO reúne tratamentos aduaneiros para os bens usados na pesquisa e na lavra de petróleo e gás natural (art. 458, *caput*). Não é um regime só: o art. 458 lista **quatro** tratamentos.
+
+**Os quatro tratamentos (art. 458)**
+
+| Inciso | Tratamento | Para quê |
+| --- | --- | --- |
+| I | <mark style="background:#fff88f">Exportação sem saída do território</mark> | Bem nacional, da relação da RFB, vendido a pessoa sediada no exterior; depois vem a admissão temporária |
+| II | Exportação sem saída do território | Partes e peças de reposição de bens já admitidos temporariamente |
+| III | Drawback, modalidade suspensão | Insumos usados na fabricação desses bens; o adimplemento se prova pela exportação dos incisos I ou II |
+| IV | Importação para **permanência definitiva**, com suspensão dos tributos federais | Bens da relação específica da RFB (§ 8º, I), ou os dos §§ 1º e 2º, no lugar da admissão temporária para utilização econômica (§ 8º, II) |
+
+Bem estrangeiro que entra para ficar só um tempo recebe a admissão temporária (art. 458, § 3º).
+
+**Requisitos da exportação ficta (art. 459)**
+
+- O bem é produzido no País e comprado por pessoa sediada no exterior, com pagamento em moeda nacional ou estrangeira de livre conversibilidade e cláusula de entrega, **sob controle aduaneiro**, no território aduaneiro (inciso I).
+- A compra é feita **diretamente do fabricante** ou de empresa comercial exportadora (§ 1º).
+- O bem estrangeiro do § 3º do art. 458 é de pessoa sediada no exterior e entra **sem cobertura cambial** (inciso II).
+
+**Quem usa (art. 461-A).** Só **pessoa jurídica habilitada** pela RFB: detentora de concessão, autorização ou cessão, contratada em partilha de produção, ou contratada e subcontratada delas em afretamento ou serviço (§ 1º). A habilitação vale pelo prazo do contrato, prorrogável na mesma medida (§ 7º). Exigências de outros órgãos só são cobradas **no uso** do tratamento (§ 8º).
+
+**Prazo e migração**
+
+- O teto de 100 meses da admissão temporária para utilização econômica **não vale** para o REPETRO (art. 374, § 3º).
+- Bem admitido temporariamente pode migrar para o tratamento do inciso IV (art. 458, § 9º). O tempo já passado conta para a conversão da suspensão em isenção ou alíquota zero, mas <mark style="background:#fff88f">só a partir de 1º/1/2018</mark> (art. 458, § 9º, II).
+- No CBS/IBS, o Repetro-Permanente converte-se em alíquota zero **cinco anos** após o registro da declaração de importação (LC 214, art. 93, III e § 2º). Se o bem não for destinado como previsto em 3 anos, recolhem-se os tributos com multa e juros (§ 3º). *(conferir literal: prazo de conversão da Lei 13.586/2017, art. 5º)*
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** o REPETRO mistura exportação ficta, admissão temporária, drawback e importação definitiva, todos para o mesmo setor.
+>
+> **Passo a passo**
+> 1. O bem é nacional vendido ao exterior ou estrangeiro? Nacional: exportação ficta. Estrangeiro: admissão temporária ou importação definitiva suspensa.
+> 2. Quem importa está habilitado pela RFB?
+> 3. O bem fica no País por tempo certo ou para sempre?
+> 4. Se migrou, conte o tempo só desde 1º/1/2018.
+>
+> **Exemplo ilustrativo (sem lastro):** um bem foi admitido temporariamente em 01/07/2016 e migrou para o tratamento definitivo em 01/07/2019.
+> - Tempo passado: 3 anos, mas só conta o período desde 01/01/2018.
+> - Tempo aproveitado: de 01/01/2018 a 01/07/2019, ou 1 ano e 6 meses.
+>
+> **Erro clássico:** aplicar o teto de 100 meses ao REPETRO. O art. 374, § 3º, o afasta.
+
+**Pontos de prova**
+- Quatro tratamentos no art. 458; o IV é a importação definitiva com suspensão.
+- Habilitação exclusiva de pessoa jurídica (art. 461-A).
+- Migração: contagem só desde 1º/1/2018 (art. 458, § 9º, II).
+- Sem teto de 100 meses (art. 374, § 3º).
+
+### 4.23 Loja franca: conceito e funcionamento (RA, arts. 476 a 479; DL 1.455/1976, arts. 15 e 15-A)
+
+A loja franca vende mercadoria nacional ou estrangeira a passageiro em viagem internacional, em estabelecimento instalado em **zona primária de porto ou aeroporto alfandegado**. O pagamento pode ser em moeda nacional ou estrangeira (RA, art. 476, *caput*; DL 1.455, art. 15).
+
+**Como os tributos funcionam**
+
+| Origem da mercadoria | Tratamento | Dispositivo |
+| --- | --- | --- |
+| **Estrangeira**, importada pelo concessionário | Fica com <mark style="background:#fff88f">suspensão do pagamento de tributos até a venda</mark> | RA, art. 476, § 2º |
+| Estrangeira, no momento da venda | A suspensão se **converte automaticamente em isenção** | RA, art. 476, § 3º |
+| **Nacional** | Sai do estabelecimento industrial ou equiparado com isenção de tributos | RA, art. 476, § 4º |
+| Nacional em depósito alfandegado certificado | Pode ser admitida na loja franca | RA, art. 477, *caput* |
+
+**Consignação (art. 477, § 1º).** A importação para admissão no regime, inclusive da mercadoria que está em DAC, é feita em **consignação**. O pagamento ao consignante no exterior só pode ocorrer **depois da venda** na loja.
+
+**Quem explora.** Só pessoas ou firmas habilitadas pela RFB em processo de **pré-qualificação** (DL 1.455, art. 15, § 1º). As normas do regime são do Ministro da Fazenda (RA, art. 479).
+
+**Loja franca de fronteira terrestre (DL 1.455, art. 15-A)**
+- A autorização pode ser dada às sedes de Municípios caracterizados como **cidades gêmeas** de cidades estrangeiras na linha de fronteira (§ 1º).
+- A venda é autorizada **somente à pessoa física** (§ 2º).
+
+**Prazo e vedações na IN RFB 2.075/2022.** O RA não fixa prazo. A IN prevê 1 ano, com prorrogação automática por períodos equivalentes, até o total de **5 anos** (art. 20, parágrafo único, redação da IN RFB 2.148/2023). Continua vedada a mercadoria sujeita a antidumping (art. 13, § 1º). A vedação de pérolas, pedras e metais preciosos (art. 13, § 2º) foi **revogada** desde 1º/8/2023 *(conferir literal)*.
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** a mercadoria entra sem pagar tributo e, vendida ao passageiro, o tributo vira isenção.
+>
+> **Passo a passo**
+> 1. A mercadoria é nacional ou estrangeira?
+> 2. Estrangeira: suspensão até a venda; vendida, vira isenção.
+> 3. Nacional: isenção já na saída do estabelecimento industrial.
+> 4. Se veio em consignação, só se paga o exterior depois da venda.
+>
+> **Exemplo ilustrativo (sem lastro):** uma mercadoria é admitida no regime em 10/03/2026, por 1 ano, e o prazo se prorroga automaticamente por períodos iguais.
+> - Cada prorrogação soma mais 1 ano.
+> - Limite total de 5 anos: até 10/03/2031.
+>
+> **Erro clássico:** dizer que a prorrogação automática é de apenas mais 1 ano. O teto é de 5 anos no total.
+
+**Pontos de prova**
+- Zona primária de porto ou aeroporto; passageiro em viagem internacional (art. 476).
+- Suspensão até a venda, convertida em isenção (art. 476, §§ 2º e 3º).
+- Importação em consignação; pagamento só depois da venda (art. 477, § 1º).
+- Fronteira terrestre: cidades gêmeas e só pessoa física (DL 1.455, art. 15-A).
+
+### 4.24 Loja franca: compradores, limites e extinção (RA, arts. 476, § 3º, 477, § 1º e 478; DL 1.455/1976, arts. 15 e 15-A)
+
+A loja franca não vende para qualquer pessoa. O RA lista quem pode comprar, e o decreto-lei lista quem pode explorar.
+
+**Quem pode comprar (RA, art. 478)**
+
+| Inciso | Comprador |
+| --- | --- |
+| I | Tripulantes e passageiros em viagem internacional |
+| II | Missões diplomáticas, repartições consulares, representações de organismos internacionais de caráter permanente e seus integrantes e assemelhados |
+| III | Empresas de navegação aérea ou marítima, para **uso ou consumo de bordo** de embarcações ou aeronaves de **bandeira estrangeira** aportadas no País |
+
+As vendas obedecem à regulamentação do Ministério da Fazenda (art. 478, *caput*). O art. 478 se aplica às vendas do art. 476, § 3º (mercadoria estrangeira) e do art. 477, § 1º (mercadoria admitida em consignação).
+
+**Variações do decreto-lei**
+- O art. 15 do DL 1.455 diz que a venda é a passageiros de viagens internacionais, **na chegada ou saída do País, ou em trânsito**. O RA fala só em passageiro em viagem internacional.
+- O fornecimento de bordo (§ 4º) depende de condições do Ministro da Fazenda.
+- Na loja de **fronteira terrestre**, só se vende a **pessoa física** (art. 15-A, § 2º).
+
+**Limites de quantidade e de valor.** O RA não os fixa: remete à regulamentação do Ministério da Fazenda (art. 478, *caput*) e a atos da RFB (art. 477, § 2º). Os limites vêm da IN RFB 2.075/2022 (arts. 21 a 23, 26 e 32) e da norma de bagagem *(conferir literal: valores da cota, IN RFB 1.059/2010)*. Não decore valor sem ler a norma vigente.
+
+**Como o regime acaba**
+- **Venda** a comprador autorizado: a suspensão vira isenção, e o regime se extingue para aquela mercadoria (RA, art. 476, § 3º).
+- **Outras formas de extinção** são tratadas na IN RFB 2.075/2022 (art. 44) *(conferir literal)*.
+- A troca de regime exige que o novo regime aceite a mercadoria (art. 310, tratado na seção 4.8).
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** a lista do art. 478 mostra quem pode comprar; quem está fora dela não pode.
+>
+> **Passo a passo**
+> 1. O comprador é passageiro ou tripulante em viagem internacional?
+> 2. É missão diplomática ou organismo internacional?
+> 3. É empresa de navegação, e a compra é para uso de bordo de navio ou aeronave de bandeira estrangeira?
+> 4. Se nenhuma resposta for sim, a venda não é de loja franca.
+>
+> **Exemplo ilustrativo (sem lastro):** uma empresa aérea estrangeira compra bebidas para servir a bordo de aeronave aportada no País.
+> - Cabe no art. 478, III: uso de bordo, bandeira estrangeira.
+> - Se a aeronave fosse brasileira, a hipótese não se encaixaria.
+>
+> **Erro clássico:** esquecer a bandeira estrangeira do inciso III. A lei não fala em embarcação ou aeronave nacional.
+
+**Pontos de prova**
+- Três categorias de comprador (art. 478, I a III).
+- Uso de bordo: só de bandeira estrangeira aportada (inciso III).
+- Fronteira terrestre: só pessoa física (DL 1.455, art. 15-A, § 2º).
+
+### 4.25 Depósito especial (RA, arts. 480 a 487)
+
+O depósito especial permite estocar **partes, peças, componentes e materiais de reposição ou manutenção**, com suspensão dos impostos federais, do PIS/PASEP-Importação e da COFINS-Importação. Os bens atendidos são veículos, máquinas, equipamentos, aparelhos e instrumentos estrangeiros (nacionalizados ou não) e os nacionais que levaram peças estrangeiras, nos casos definidos pelo Ministro da Fazenda (art. 480).
+
+**Regras de entrada e prazo**
+
+| Tema | Regra |
+| --- | --- |
+| Autorização | Da RFB (art. 481) |
+| Habilitação | Empresas que cumpram os termos, limites e condições de ato da RFB (art. 482) |
+| Mercadoria | Só a importada **sem cobertura cambial**, salvo casos autorizados pelo Ministro (art. 483) |
+| Prazo | <mark style="background:#fff88f">Até 5 anos</mark> do desembaraço para admissão; mais, por autorização do Ministro, em caso de interesse econômico relevante (art. 484) |
+| Controle | Processo informatizado, com *software* do beneficiário e livre acesso da RFB (art. 487) |
+
+**Como o regime se extingue (art. 485).** Na vigência do regime, o beneficiário adota uma destas providências: reexportação; exportação (inclusive aplicada em reparo ou manutenção de equipamento estrangeiro de passagem); transferência para outro regime especial ou área especial; despacho para consumo; ou destruição, com autorização do consignante e às expensas do beneficiário.
+
+- A **exportação dispensa o despacho para consumo** (§ 1º).
+- A **destruição não obriga ao pagamento** dos tributos suspensos (§ 2º).
+
+**Despacho para consumo (art. 486).** O beneficiário despacha a mercadoria **até o dia 10 do mês seguinte** ao da saída do estoque. O **adquirente** pode fazê-lo quando for beneficiário de isenção ou redução ligada à sua qualidade ou à destinação da mercadoria (§ 1º). A RFB pode fixar prazo diferente (§ 2º).
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** é um estoque de peças de reposição que paga tributo só quando a peça sai para consumo.
+>
+> **Passo a passo**
+> 1. A peça saiu do estoque? Anote a data.
+> 2. Foi para consumo? O despacho é até o dia 10 do mês seguinte.
+> 3. Foi exportada? Não há despacho para consumo.
+> 4. Foi destruída com autorização do consignante? Os tributos suspensos não são cobrados.
+>
+> **Exemplo ilustrativo (sem lastro):** uma peça saiu do estoque em 17/03/2026 para consumo.
+> - O mês seguinte é abril.
+> - O despacho deve ser feito até 10/04/2026.
+>
+> **Erro clássico:** contar o dia 10 do mês da saída. A regra é o dia 10 do mês **seguinte** (art. 486).
+
+**Pontos de prova**
+- Prazo de 5 anos, com prorrogação por ato do Ministro (art. 484).
+- Mercadoria sem cobertura cambial (art. 483).
+- Despacho para consumo até o dia 10 do mês seguinte (art. 486).
+- Exportar dispensa despacho para consumo; destruir não gera cobrança (art. 485, §§ 1º e 2º).
+
+### 4.26 Depósito afiançado (RA, arts. 488 a 492)
+
+O depósito afiançado permite estocar, com suspensão dos impostos federais, do PIS/PASEP-Importação e da COFINS-Importação, **materiais importados sem cobertura cambial**, destinados à manutenção e ao reparo de **embarcação ou aeronave** de empresa autorizada a operar no **transporte comercial internacional**, usadas nessa atividade (art. 488, *caput*).
+
+**Quem pode usar**
+
+| Hipótese | Dispositivo |
+| --- | --- |
+| Empresa autorizada ao transporte comercial internacional, para embarcação ou aeronave sua | Art. 488, *caput* |
+| Empresa estrangeira que opere no transporte **rodoviário** | Art. 488, § 1º |
+| Empresa estrangeira de transporte marítimo ou aéreo: o depósito serve também para **provisões de bordo** | Art. 488, § 2º |
+
+**A condição da empresa estrangeira (art. 489).** A autorização à empresa **estrangeira**, dada pela autoridade aduaneira, depende de previsão em **ato internacional** firmado pelo Brasil **ou** de comprovação de **reciprocidade de tratamento**. Essa condição não alcança a empresa brasileira.
+
+**Prazo (art. 490).** <mark style="background:#fff88f">Até 5 anos</mark> do desembaraço aduaneiro para admissão.
+
+**Controle (art. 491).** Processo informatizado, na forma do art. 487 (o mesmo do depósito especial). A RFB pode editar normas de implementação (art. 492).
+
+**O que o RA não diz.** Nesta seção do RA não há lista de formas de extinção. Para resíduos e sobras, o art. 313 manda aplicar o mesmo tratamento do aperfeiçoamento ativo, do entreposto e do RECOF ao regime afiançado (ver seção 4.8).
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** é estoque de peças para manter navio, avião ou ônibus de transportador internacional.
+>
+> **Passo a passo**
+> 1. O material é para manutenção ou reparo de embarcação ou aeronave? O transportador opera no tráfego internacional?
+> 2. A empresa é estrangeira? Exija ato internacional ou reciprocidade.
+> 3. Conte 5 anos do desembaraço para admissão.
+>
+> **Exemplo ilustrativo (sem lastro):** peças foram desembaraçadas para admissão em 20/05/2026.
+> - O prazo máximo é de 5 anos.
+> - Termina em 20/05/2031.
+>
+> **Erro clássico:** exigir ato internacional ou reciprocidade de qualquer empresa. O art. 489 trata da empresa **estrangeira**.
+
+**Pontos de prova**
+- Só transporte comercial internacional; rodoviário só de empresa estrangeira (art. 488, § 1º).
+- Provisões de bordo em depósito de empresa estrangeira marítima ou aérea (§ 2º).
+- Ato internacional ou reciprocidade, para a empresa estrangeira (art. 489).
+- Prazo de 5 anos (art. 490).
+
+### 4.27 Depósito alfandegado certificado, o DAC (RA, arts. 493 a 498; LC 214/2025, art. 86)
+
+O DAC considera **exportada**, para todos os efeitos fiscais, creditícios e cambiais, a **mercadoria nacional** depositada em recinto alfandegado, vendida a pessoa sediada no exterior mediante contrato de entrega **no território nacional** e à ordem do adquirente (art. 493). É exportação ficta: a mercadoria ainda está aqui.
+
+**Onde e como entra**
+
+| Tema | Regra |
+| --- | --- |
+| Local | Recinto alfandegado de **uso público**, com autorização da RFB (art. 494) |
+| Exceção de local | Instalação portuária de uso privativo misto, nas condições da RFB (art. 494, parágrafo único) |
+| Admissão | O depositário emite o **conhecimento de depósito alfandegado**, que prova depósito, tradição e propriedade (art. 495) |
+| Data que vale | A emissão do conhecimento equivale à **data de embarque ou de transposição de fronteira**, para efeitos fiscais, creditícios e cambiais (art. 495, parágrafo único) |
+| Prazo | <mark style="background:#fff88f">No máximo 1 ano</mark> da emissão do conhecimento (art. 496) |
+
+**Como o regime acaba (art. 497)**
+- Comprovação do **efetivo embarque** ou da transposição da fronteira, para a mercadoria destinada ao exterior (I).
+- **Despacho para consumo** (II).
+- Transferência para: drawback, admissão temporária (inclusive REPETRO), **loja franca**, entreposto aduaneiro ou RECOF (III, "a" a "e").
+
+**Reforma tributária.** A LC 214/2025 afasta do DAC a regra do seu art. 85, *caput*, e declara que os bens do DAC **consideram-se exportados**, nos termos do regulamento (art. 86). Para a **CBS**, o Decreto 12.955/2026 (art. 157) exige o embarque ou a transposição da fronteira, com uma exceção no § 2º *(conferir literal)*. Por isso a data do conhecimento, que vale como embarque para efeitos fiscais no RA, não basta sozinha para a CBS.
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** a mercadoria nacional é vendida ao exterior, fica guardada aqui e já conta como exportada.
+>
+> **Passo a passo**
+> 1. A mercadoria é nacional e já foi vendida a pessoa sediada no exterior?
+> 2. O depositário emitiu o conhecimento? A data dele é a de embarque.
+> 3. Conte no máximo 1 ano.
+> 4. Saída: embarque, consumo ou um dos cinco regimes do art. 497.
+>
+> **Exemplo ilustrativo (sem lastro):** o conhecimento foi emitido em 10/02/2026.
+> - Para efeitos fiscais, a exportação conta desde 10/02/2026.
+> - O prazo máximo termina em 10/02/2027.
+>
+> **Erro clássico:** tratar a mercadoria do DAC como estrangeira. Ela é **nacional**. O RA a distingue do depósito franco.
+
+**Pontos de prova**
+- Mercadoria nacional, vendida ao exterior, com entrega no País (art. 493).
+- Conhecimento de depósito: data equivale a embarque (art. 495).
+- Prazo máximo de 1 ano (art. 496).
+- Pode migrar para loja franca e outros quatro regimes (art. 497, III).
+
+### 4.28 Depósito franco (RA, arts. 499 a 503)
+
+O depósito franco permite, em recinto alfandegado, a **armazenagem de mercadoria estrangeira** para atender ao fluxo comercial de países **limítrofes** com terceiros países (art. 499).
+
+**Regras**
+
+| Tema | Regra |
+| --- | --- |
+| Concessão | <mark style="background:#fff88f">Somente quando autorizado em acordo ou convênio internacional</mark> firmado pelo Brasil (art. 500) |
+| Mercadoria | Estrangeira (art. 499) |
+| Vedações | As do art. 327, isto é, as que a RFB fixar para o trânsito aduaneiro (art. 502) |
+| Normas | A RFB pode editar atos de implementação (art. 503) |
+
+**Verificação obrigatória (art. 501).** A mercadoria admitida deve ser verificada:
+- quando sua permanência ultrapassar o **prazo estabelecido pela RFB** (inciso I); ou
+- quando houver **fundada suspeita de falsa declaração de conteúdo** (inciso II).
+
+**Vigência da regra do prazo.** O RA remete o prazo à RFB. Material antigo cita 90 dias, com base em norma que foi revogada (IN SRF 38/2001, revogada pela IN RFB 2.231/2024, art. 8º). Não decore esse número.
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** é um armazém para carga estrangeira que vai de um país vizinho a outro, e só existe se um tratado permitir.
+>
+> **Passo a passo**
+> 1. Há acordo ou convênio internacional prevendo o regime?
+> 2. A carga é estrangeira e segue o fluxo de país limítrofe?
+> 3. Passou do prazo da RFB ou há suspeita de falsa declaração? Verifique.
+>
+> **Exemplo ilustrativo (sem lastro):** uma carga fica no recinto além do prazo fixado pela RFB.
+> - A verificação é obrigatória (art. 501, I).
+> - Se o conteúdo parece falsamente declarado, também (art. 501, II), mesmo dentro do prazo.
+>
+> **Erro clássico:** confundir com o DAC. No DAC a mercadoria é nacional e já vendida; no franco, é estrangeira (art. 493 × art. 499).
+
+**Pontos de prova**
+- Só por acordo ou convênio internacional (art. 500).
+- Verificação obrigatória em dois casos (art. 501).
+- Vedações do trânsito aduaneiro se aplicam (art. 502).
+
+### 4.29 RECOM: industrialização por encomenda de veículos (RA, arts. 427 a 430)
+
+O RECOM permite importar, **sem cobertura cambial**, chassis, carroçarias, peças, partes, componentes e acessórios para a industrialização por encomenda de produtos das posições **8701 a 8705** da NCM. Suspende o IPI, o PIS/PASEP-Importação e a COFINS-Importação (art. 427, *caput*).
+
+**Quem usa.** Só importações feitas **por conta e ordem de pessoa jurídica encomendante domiciliada no exterior** (art. 427, parágrafo único). A concessão depende de **habilitação prévia** perante a RFB (art. 430).
+
+**O que é tributado.** O **imposto de importação incide** somente sobre os insumos importados empregados na industrialização, inclusive quando o produto vai ao mercado interno (art. 428). A suspensão vale para IPI, PIS e COFINS, não para o II.
+
+**Destino do produto (art. 429)**
+
+| Destino | Tratamento |
+| --- | --- |
+| **Exterior** | <mark style="background:#fff88f">Resolve-se a suspensão</mark> de IPI, PIS e COFINS dos insumos importados e adquiridos no mercado interno (inciso I) |
+| **Mercado interno** | Remessa **obrigatória** a empresa comercial **atacadista**, controlada direta ou indiretamente pela encomendante no exterior, por conta e ordem desta, com suspensão de IPI, PIS e COFINS (inciso II) |
+
+> [!tip]- Lupa
+> **A ideia em uma frase:** a montadora do exterior encomenda veículos; o imposto de importação sempre incide, e o resto fica suspenso até o destino.
+>
+> **Passo a passo**
+> 1. A importação é por conta e ordem da encomendante no exterior?
+> 2. O produto está nas posições 8701 a 8705?
+> 3. O II incide nos insumos importados.
+> 4. Exterior: a suspensão se resolve. Mercado interno: remessa ao atacadista da encomendante.
+>
+> **Exemplo ilustrativo (sem lastro):** o produto vai ao mercado interno.
+> - Segue à atacadista controlada pela encomendante, por conta e ordem desta.
+> - Segue com IPI, PIS e COFINS suspensos; o II já incidiu sobre os insumos importados.
+>
+> **Erro clássico:** pensar que o RECOM suspende também o imposto de importação. O art. 428 mantém o II.
+
+**Pontos de prova**
+- Posições 8701 a 8705, por conta e ordem de encomendante no exterior (art. 427).
+- II incide sempre sobre os insumos importados (art. 428).
+- Mercado interno: só via atacadista controlada pela encomendante (art. 429, II).
+- Habilitação prévia da RFB (art. 430).
+
+## 5. Seções com texto
+
+Todas as seções têm texto (partes 4.1 a 4.29); não resta roteiro pendente.
 
 ## 6. Questões inéditas (estilo FGV)
 
@@ -453,14 +1503,14 @@ O **RECOM** (D5, arts. 427 a 430) entra como seção nova e não está na contag
 6. **Depósito franco:** achar o prazo de verificação que substituiu os 90 dias.
 7. **Carnê ATA:** confirmar se há entidade garantidora em atividade no Brasil.
 8. **REPEX:** li a IN SRF 5/2001 só pela norma que a alterou (IN RFB 1.078/2010). Falta o texto compilado.
-9. **REPETRO:** ler a Lei 13.586/2017 na íntegra e o Decreto 9.537/2018 antes de redigir E1.
+9. **REPETRO:** ler a Lei 13.586/2017 na íntegra e o Decreto 9.537/2018 antes de aprovar a seção 4.22, que foi escrita sem essa leitura.
 
 ### Decisões para o dono
 
 1. **Aceita a ordem por família (A a E)?** Recomendo que sim. Ela não repete o curso e ajuda a escolher o regime na questão.
 2. **Mudar os headings na nota de estudo?** Recomendo que não. Há muitos links para eles. A ordem nova fica só na versão à venda.
-3. **RECOM entra?** Recomendo uma seção curta. Está no RA, mas não há registro dele nas questões de 2023 da nota.
-4. **O que rascunhar depois?** Recomendo drawback: modalidades (Q65 de Analista) e exportação temporária: prazo (Q66 de Analista).
+3. **RECOM entra?** A seção 4.29 foi escrita; falta decidir se fica. Está no RA, mas não há registro dele nas questões de 2023 da nota.
+4. **Que seção revisar primeiro?** Recomendo drawback: modalidades (4.6, Q65 de Analista) e exportação temporária: prazo (4.7, Q66 de Analista).
 5. **Corrigir já a nota de estudo?** Recomendo corrigir os 8 pontos da parte 1 agora, sem esperar a reescrita.
 
 ### Onde estudar primeiro

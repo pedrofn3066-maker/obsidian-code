@@ -1,17 +1,19 @@
 # Bloco 6: Áreas especiais (proposta de reescrita)
 
-Proposta de 22/12/2026 para `## Regimes aduaneiros aplicados em áreas especiais` de [[P2 - Legislação Aduaneira]] (linhas 5294 a 6150). **Nada foi alterado na nota.** Não é parecer jurídico.
+Proposta de 22/12/2026 para `## Regimes aduaneiros aplicados em áreas especiais` de [[P2 - Legislação Aduaneira]] (linhas 5294 a 6150 na versão de 22/12, antes das correções; hoje, localize pelo heading). **Este trabalho não altera a nota.** Não é parecer jurídico.
 
 ## 1. Resumo
 
-- **12 seções:** 5 leves com texto novo completo (parte 4) e 7 pesadas com roteiro (parte 5).
-- **15 divergências** entre a nota e a fonte (parte 2). As cinco que mais pesam:
-  1. A nota trata a Q69 do Analista 2023 como válida, gabarito A. A prova resolvida do cofre registra **anulada**.
-  2. Faltam **petróleo, lubrificantes e combustíveis** nas exclusões da ZFM (DL 288, art. 3º, § 1º, redação da Lei 14.183/2021). O RA não foi atualizado.
+- **12 seções, todas com texto novo completo:** 5 leves (parte 4) e 7 pesadas (parte 5).
+- **19 divergências** entre a nota e a fonte (parte 2). As que mais pesam:
+  1. A nota trata a Q69 do Analista 2023 como válida, gabarito A. A prova resolvida do cofre registra **anulada**. *Já corrigido na nota.*
+  2. Faltam **petróleo, lubrificantes e combustíveis** nas exclusões da ZFM (DL 288, art. 3º, § 1º, redação da Lei 14.183/2021). O RA não foi atualizado. *Já corrigido na nota.*
   3. **Pacaraima** voltou à ALC de Boa Vista com a Lei 15.273/2025. A nota a trata como erro do curso.
   4. A LC 214 tem **três datas de início** (2026, 2027 e 2029), e a nota não traz nenhuma (art. 544).
-  5. No crédito da revenda presencial, quem credita o IBS integral é o **importador**, não o comprador (art. 444, § 3º).
-- **Pendências:** 7 (parte 7). A principal é a bagagem da ZFM: nenhum valor foi confirmado em fonte oficial.
+  5. No crédito da revenda presencial, quem credita o IBS integral é o **importador**, não o comprador (art. 444, § 3º). *Já corrigido na nota.*
+  6. As ALC têm **dois prazos**: II e IPI até **31/12/2050** (Lei 13.023/2014, art. 3º); IBS e CBS até 2073 (LC 214, art. 458). A nota só traz o segundo.
+- **RA atrasado em três pontos:** petróleo na ZFM, Pacaraima e ZPE. O texto segue a lei e avisa.
+- **Pendências:** 8 (parte 7). A principal é a bagagem da ZFM: nenhum valor foi confirmado em fonte oficial.
 
 **Fontes usadas**
 
@@ -21,6 +23,13 @@ Proposta de 22/12/2026 para `## Regimes aduaneiros aplicados em áreas especiais
 | DL 356/1968 | https://www.planalto.gov.br/ccivil_03/decreto-lei/del0356.htm (lido em 22/12/2026) |
 | Lei 15.273/2025 | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15273.htm (22/12/2026) |
 | Lei 11.732/2008, arts. 6º e 7º | https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11732.htm (22/12/2026) |
+| DL 1.435/1975 | https://www.planalto.gov.br/ccivil_03/decreto-lei/del1435.htm (22/12/2026) |
+| Lei 7.965/1989 (Tabatinga) | https://www.planalto.gov.br/ccivil_03/leis/l7965.htm (22/12/2026) |
+| Lei 8.210/1991 (Guajará-Mirim) | https://www.planalto.gov.br/ccivil_03/leis/1989_1994/l8210.htm (22/12/2026) |
+| Lei 8.256/1991 (Boa Vista e Bonfim) | https://www.planalto.gov.br/ccivil_03/leis/1989_1994/l8256.htm (22/12/2026) |
+| Lei 8.387/1991, art. 11 (Macapá e Santana) | https://www.planalto.gov.br/ccivil_03/leis/l8387.htm (22/12/2026) |
+| Lei 8.857/1994 (Brasiléia e Cruzeiro do Sul) | https://www.planalto.gov.br/ccivil_03/leis/1989_1994/l8857.htm (22/12/2026) |
+| Lei 13.023/2014, art. 3º | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13023.htm (22/12/2026) |
 | Decreto 6.814/2009 | https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6814.htm (22/12/2026) |
 | Decreto 9.933/2019 | https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9933.htm (22/12/2026) |
 
@@ -45,6 +54,12 @@ O PDF do curso não foi usado como fonte.
 | 13 | 5978 e 6051 | crédito presumido caduca em 5 anos da apropriação | Os 5 anos contam do **primeiro dia do mês seguinte** à apropriação (arts. 452 e 468, parágrafos únicos) |
 | 14 | 5875 | suspensão não vale para bens de uso e consumo pessoal | Vale se demonstrado que são **necessários** à atividade ligada ao projeto (art. 443, § 1º, II) |
 | 15 | 5872 a 5981 e 6045 a 6051 | nenhuma data de início | O art. 544 divide o início em 2026, 2027 e 2029 (parte 4.3) |
+| 16 | lupa da internação, passo 3 | saída da ZFM para Amazônia Ocidental (pauta) "ou ALC": sem pagamento | Só ALC **situada na Amazônia Ocidental** (RA, art. 509, parágrafo único, IV). Macapá e Santana ficam no Amapá |
+| 17 | ALC (seção do RA) | nenhuma data final para II e IPI | **31/12/2050** (Lei 13.023/2014, art. 3º) |
+| 18 | ALC, *Entrada* | só as destinações que viram isenção | As demais mercadorias também entram com suspensão, mas pagam na **internação** (Leis 8.210, 8.256 e 8.857, art. 4º, § 1º) |
+| 19 | ALC, *Mercadoria nacional* | em regra não equivale a exportação | Certo, mas falta a **isenção de IPI** na entrada (Lei 7.965, art. 4º; Lei 8.210, art. 6º; Leis 8.256 e 8.857, art. 7º) |
+
+As linhas 1, 2 e 12 já foram corrigidas na nota, com uma sobra: na entrada da ZFM, o passo 2 da lupa ainda lista as exclusões **sem petróleo e derivados**. Os itens 17 a 19 são omissões, não erros de texto.
 
 **Redação ambígua (não é erro):** "IBS de 70%" nas linhas 6038, 6048, 6137 e 6142 parece alíquota de 70%. O certo é **70% da alíquota** que incidiria (arts. 446 e 464, § 1º, III). Na linha 5614, a cassação da ZPE exige falta de **motivo justificado**, e o prazo admite prorrogação (Lei 11.508, art. 2º, §§ 4º-A a 4º-D).
 
@@ -58,15 +73,15 @@ O PDF do curso não foi usado como fonte.
 
 | # | Localizador | Assunto | Destino (heading atual) | Ação | Recurso | Ponte |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | RA, arts. 504 e 307 a 309; ADCT, arts. 40, 92, 92-A e 92-B | Área × operação, ZFM e prazo | Regimes aplicados em áreas especiais e ZFM | Reescrever (pesada) | Literal, conta do prazo | [[P2 - Reforma Tributária#ADCT: Zona Franca de Manaus (art. 92-B)]] |
-| 2 | RA, arts. 505 a 507; DL 288, arts. 3º, 4º e 37 | Entrada estrangeira e nacional | ZFM: entrada de mercadoria | Reescrever (pesada) e corrigir 1, 2 e 3 | Literal do DL 288, quadro RA × DL | — |
-| 3 | RA, arts. 508 a 514; DL 288, arts. 7º e 9º | Internação, PPB e IPI | ZFM: internação, PPB e IPI | Reescrever (pesada) e corrigir 4 e 5 | Literal, conta do coeficiente | — |
+| 1 | RA, arts. 504 e 307 a 309; ADCT, arts. 40, 92, 92-A e 92-B | Área × operação, ZFM e prazo | Regimes aplicados em áreas especiais e ZFM | Reescrever (pesada), texto na 5.1 | Literal, conta do prazo | [[P2 - Reforma Tributária#ADCT: Zona Franca de Manaus (art. 92-B)]] |
+| 2 | RA, arts. 505 a 507; DL 288, arts. 3º, 4º e 37 | Entrada estrangeira e nacional | ZFM: entrada de mercadoria | Reescrever (pesada), texto na 5.2; corrigir 1, 2 e 3 | Literal do DL 288, quadro RA × DL | — |
+| 3 | RA, arts. 508 a 514; DL 288, arts. 7º e 9º | Internação, PPB e IPI | ZFM: internação, PPB e IPI | Reescrever (pesada), texto na 5.3; corrigir 4, 5 e 16 | Literal, conta do coeficiente | — |
 | 4 | Atos do Ministro sobre bagagem | Valores e quantidades | idem | **Pendência** | Fora do cofre | — |
-| 5 | RA, arts. 515, 517 a 523 e 696; DL 288, arts. 5º e 39 | Exportação, saída temporária, postais e entreposto | ZFM: exportação, saída temporária... | Reescrever (pesada) e corrigir 6 e 7 | Quadro do entreposto | [[P2 - Legislação Aduaneira#Entreposto aduaneiro na importação (RA, arts. 404 a 409)]] |
+| 5 | RA, arts. 515, 517 a 523 e 696; DL 288, arts. 5º e 39 | Exportação, saída temporária, postais e entreposto | ZFM: exportação, saída temporária... | Reescrever (pesada), texto na 5.4; corrigir 6 e 7 | Quadro do entreposto | [[P2 - Legislação Aduaneira#Entreposto aduaneiro na importação (RA, arts. 404 a 409)]] |
 | 6 | RA, arts. 177, 509 e 516; DL 356, arts. 1º a 3º; Lei 10.893, art. 14, V, "g" | Pauta e Estados | Amazônia Ocidental | Reescrever (leve) e corrigir 8 | Texto na parte 4.1 | [[P2 - Legislação Aduaneira#AFRMM: não incidência, isenções e suspensão (Lei 10.893/2004, arts. 4º, 14 a 16 e 52-B; RA, art. 309)]] |
-| 7 | RA, arts. 524 a 533; Lei 8.256, arts. 1º e 2º; Lei 11.732, arts. 6º e 7º | ALC: II, IPI e venda equiparada | Áreas de Livre Comércio | Reescrever (pesada) e corrigir 9 e 10 | Quadro por município | [[P2 - Comércio Internacional#Integração comercial: zona de preferência, área de livre comércio, união aduaneira]] |
-| 8 | Lei 11.508, arts. 1º a 5º, 8º, 9º, 12 e 21-A a 21-C; Decretos 6.814 e 9.933 | ZPE: criação e funcionamento | ZPE: conceito, criação, CZPE | Reescrever (pesada) e corrigir 11 | Linha do tempo | — |
-| 9 | Lei 11.508, arts. 6º-A a 6º-H, 17, 18-B e 23 | ZPE: suspensões e venda interna | ZPE: suspensões, venda no mercado interno | Reescrever (pesada) | Quadro de conversão | linha 10 |
+| 7 | RA, arts. 524 a 533; Leis 7.965, 8.210, 8.256, 8.387 e 8.857; Lei 11.732, arts. 6º e 7º; Lei 13.023, art. 3º | ALC: II, IPI e venda equiparada | Áreas de Livre Comércio | Reescrever (pesada), texto na 5.5; corrigir 9, 10 e 17 a 19 | Quadro por município | [[P2 - Comércio Internacional#Integração comercial: zona de preferência, área de livre comércio, união aduaneira]] |
+| 8 | Lei 11.508, arts. 1º a 5º, 8º, 9º, 12 e 21-A a 21-C; Decretos 6.814 e 9.933 | ZPE: criação e funcionamento | ZPE: conceito, criação, CZPE | Reescrever (pesada), texto na 5.6; corrigir 11 | Linha do tempo | — |
+| 9 | Lei 11.508, arts. 6º-A a 6º-H, 17, 18-B e 23 | ZPE: suspensões e venda interna | ZPE: suspensões, venda no mercado interno | Reescrever (pesada), texto na 5.7 | Quadro de conversão | linha 10 |
 | 10 | LC 214, arts. 99 a 104 | IBS e CBS na ZPE | IBS e CBS na ZPE | Reescrever (leve) | Texto na parte 4.2 | [[01 - Regimes Aduaneiros Especiais, ZPE e Bens de Capital (LC 214-25)]] |
 | 11 | LC 214, arts. 439 a 449, 451 a 453 e 544 | IBS e CBS: entrada na ZFM | IBS e CBS na ZFM: habilitação... | Reescrever (leve) e corrigir 12, 14 e 15 | Texto na parte 4.3 | — |
 | 12 | LC 214, arts. 450, 452, 454 a 457 e 544; ADCT, art. 126 | IBS e CBS: saída da indústria | IBS e CBS na ZFM: saída... | Reescrever (leve) e corrigir 13 e 15 | Texto na parte 4.4 | — |
@@ -302,69 +317,356 @@ A matéria-prima regional pode ser animal, vegetal, mineral ou agrossilvopastori
 
 **Onde se erra:** dar à ALC o crédito de IBS na saída; usar o PPB como critério; esquecer que a compra de bem nacional tem crédito de IBS nas duas áreas.
 
-## 5. Roteiro das 7 seções pesadas
+## 5. Texto novo das seções pesadas
 
 ### 5.1 Conceito e prazo (RA, art. 504; ADCT, arts. 40, 92, 92-A e 92-B)
 
-- **Área × operação:** o regime especial acompanha uma operação com mercadoria; o de área depende do lugar definido em lei. Dizer que a separação é leitura da estrutura do RA, não definição legal.
-- **ZFM:** área de livre comércio e de incentivos, com centro industrial, comercial e agropecuário (DL 288, art. 1º). Área mínima de 10 mil km² na margem esquerda dos rios Negro e Amazonas (art. 2º).
-- **Prazo:** 25 + 10 + 50, em linha do tempo.
-- **Reforma:** art. 92-B, com os instrumentos do § 1º e os dois fundos (§§ 2º e 6º).
-- **Q56 (AFRFB 2023):** manter só o diagnóstico em palavras próprias, com a anulação.
+**A ideia.** O Livro IV do RA separa dois grupos. Nos **regimes especiais**, o benefício acompanha uma **operação**: trânsito, admissão temporária, drawback. Nos **regimes de áreas especiais**, ele depende do **lugar**: a ZFM, as ALC e as ZPE. É leitura nossa da estrutura do RA; não há artigo que defina a diferença.
+
+| Pergunta | Regime especial | Regime de área especial |
+| --- | --- | --- |
+| O que define o benefício? | o que se fará com a mercadoria | onde a empresa e a mercadoria estão |
+| Onde vale? | em qualquer ponto do País, cumpridas as condições | na área delimitada por lei ou decreto |
+| Título do Livro IV | I (a partir do art. 307) | II (a partir do art. 504) |
+
+Os grupos conversam. A RFB pode autorizar a passagem de uma mercadoria de um regime para outro, inclusive entre os dois grupos (RA, art. 310).
+
+**O que é a ZFM.** Área de livre comércio de importação e exportação, com incentivos fiscais especiais. A lei quer nela um centro **industrial, comercial e agropecuário** e aponta dois motivos: os fatores locais e a distância dos consumidores (DL 288, art. 1º; RA, art. 504). Não é só Manaus: a área tem no mínimo 10 mil km², na margem esquerda dos rios Negro e Amazonas, e inclui a cidade e seus arredores (DL 288, art. 2º).
+
+**Até quando vai**
+
+| Norma do ADCT | Soma | Chega a |
+| --- | --- | --- |
+| art. 40 (texto de 1988) | 25 anos da promulgação | 2013 |
+| art. 92 (EC 42/2003) | 10 anos | 2023 |
+| art. 92-A (EC 83/2014) | 50 anos | **2073** |
+
+**O que a Reforma garante (art. 92-B, EC 132/2023).** As leis do IBS e da CBS devem manter, em caráter geral, o **diferencial competitivo** da ZFM e das ALC existentes em **31/5/2023**. Os instrumentos podem ser fiscais, econômicos ou financeiros (§ 1º). A medida é o nível de vantagem dado pelos tributos que serão extintos. Leitura nossa: garante-se o **resultado**, não a mesma técnica, e por isso a LC 214 pôde recorrer a créditos presumidos.
+
+O artigo manda criar dois fundos, com recursos da União:
+
+- um para o **Amazonas** (§ 2º);
+- outro para os Estados da **Amazônia Ocidental e o Amapá** (§ 6º).
+
+> [!example]- Prova anterior: FGV 2023 · RFB (AFRFB) · Q56 (anulada)
+> **Diagnóstico:** pedia o traço que separa os dois grupos. A alternativa mais próxima opunha mercadoria a área, mas o regime de área também beneficia mercadoria.
+> **Lastro:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q56]]
+
+*exemplo ilustrativo (sem lastro):* um guindaste entra por Santos para uma obra de oito meses e depois volta ao exterior. O que importa é a operação: regime especial. O mesmo guindaste comprado por uma indústria de Manaus para ficar na fábrica: importa o lugar, e o regime é o da ZFM.
+
+**Onde se erra:** contar 2063 por esquecer os 10 anos da EC 42; dizer que a Reforma acabou com a ZFM; tratar a ZFM como regime de um só setor.
 
 ### 5.2 Entrada na ZFM (RA, arts. 505 a 507; DL 288, arts. 3º, 4º e 37)
 
-- Isenção de II e IPI por **destinação**, condicionada ao uso efetivo (art. 505, § 2º). Entrada só por local alfandegado em Manaus (§ 5º).
-- **Quadro RA × DL 288** nas exclusões, com petróleo e derivados (Lei 14.183/2021). O decreto não prevalece sobre o decreto-lei.
-- Remessa nacional: equivale a exportação (art. 506; DL 288, art. 4º), com as exclusões do § 1º e o limite do § 2º.
-- Produto nacional exportado que volta pela ZFM: sem benefício (art. 505, § 3º).
-- Licenciamento não automático com anuência da Suframa (art. 507).
-- PIS/COFINS-Importação: suspensão (RA, arts. 261 a 263), com o fim dessas contribuições em 2027 (ADCT, art. 126, II).
-- Refazer o callout de prova com a Q69 **anulada**.
+**A ideia.** A origem da mercadoria decide o caminho. A estrangeira tem **isenção** de II e IPI. A nacional é tratada como se tivesse sido **exportada**.
+
+**1. Mercadoria estrangeira**
+
+A isenção exige destino certo (RA, art. 505): consumo na própria ZFM; industrialização em qualquer grau; agropecuária e pesca; instalação e operação de indústrias e serviços; ou estoque para reexportar. Três travas:
+
+- a mercadoria tem de ser **usada de fato** nesse destino (§ 2º);
+- entra só por porto, aeroporto ou recinto alfandegado **em Manaus** (§ 5º);
+- a importação pede licenciamento **não automático** antes do despacho, com anuência da **Suframa** (art. 507).
+
+O que entrou isento pode ir depois para o exterior, mesmo usado, sem perder a isenção (§ 4º).
+
+**2. Mercadoria nacional**
+
+A remessa para consumo ou industrialização na ZFM equivale, para efeitos fiscais, a uma exportação brasileira (DL 288, art. 4º; RA, art. 506). É equiparação feita por lei: a mercadoria não sai do País. A equiparação não traz os incentivos do DL 1.248/1972 nem os do **drawback** (RA, art. 506, § 2º).
+
+**3. Quadro de confronto: o que fica fora em cada caminho**
+
+| Produto | Estrangeiro (DL 288, art. 3º, § 1º) | Nacional (RA, art. 506, § 1º; DL 288, art. 4º) |
+| --- | --- | --- |
+| Armas e munições, fumo, bebidas alcoólicas, automóveis de passageiros | fora | fora |
+| Petróleo, lubrificantes e combustíveis derivados | fora | fora |
+| Perfumes | fora, **com ressalva** | fora, sem ressalva no § 1º |
+
+A ressalva dos cosméticos (posições 3303 a 3307): há isenção se forem só para **consumo interno** na ZFM ou feitos com matéria-prima da fauna e da flora regionais, conforme o processo produtivo básico.
+
+> [!warning]- RA atrasado: petróleo e derivados
+> A **Lei 14.183/2021** incluiu petróleo, lubrificantes e combustíveis nas exclusões dos arts. 3º e 4º do DL 288 e refez o art. 37. Os arts. 505 e 506 do RA não foram atualizados. Vale o decreto-lei. Se a questão disser "de acordo com o Regulamento Aduaneiro", leia com cuidado a lista que ela traz.
+
+**4. Produto nacional que saiu e voltou.** Foi exportado e depois importado pela ZFM? **Sem benefício** (RA, art. 505, § 3º; DL 1.435/1975, art. 5º).
+
+**5. PIS e COFINS na importação.** Aqui a técnica é **suspensão**, para insumos de indústria com projeto aprovado (RA, arts. 261 e 262) e para máquinas novas do ativo imobilizado, que passam a **alíquota zero** após **18 meses** da incorporação (art. 263, § 1º). As contribuições acabam a partir de 2027, instituída a CBS (ADCT, art. 126, II).
+
+> [!example]- Prova anterior: FGV 2023 · RFB (ATRFB) · Q69 (anulada)
+> **Diagnóstico:** cobrava os tributos alcançados na entrada da ZFM. Nenhuma alternativa estava toda certa: a que acertava II e IPI juntava um convênio de ICMS em estudo.
+> **Lastro:** [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q69]]
+
+*exemplo ilustrativo (sem lastro):* uma loja de Manaus importa, para vender na cidade, rádios, uísque e óleo lubrificante. Só os rádios entram isentos de II e IPI. O uísque está fora desde a lista antiga; o lubrificante, desde a Lei 14.183/2021.
+
+**Onde se erra:** estender a isenção ao ICMS ou às contribuições; esquecer os derivados de petróleo; dar benefício ao produto nacional que voltou pela ZFM.
 
 ### 5.3 Internação, PPB e IPI (RA, arts. 508 a 514; DL 288, arts. 7º e 9º)
 
-- Três destinos para a mercadoria: saiu como entrou (art. 509), foi industrializada (art. 512) ou cai numa exceção de pagamento (art. 509, parágrafo único).
-- **Coeficiente:** nacionais mais mão de obra, sobre nacionais, estrangeiros e mão de obra (art. 512, § 1º). Conta própria com números novos.
-- **Quadro de variações:** +5 pontos para veículos, até 100; posições 8711 a 8714 sem o acréscimo; 88% para projetos até 31/3/1991 e congêneres; +10 pontos para TIC (DL 288, art. 7º, § 15).
-- PPB: conceito (§ 8º, II), fixação em até 120 dias e, vencido o prazo, pela Suframa em até 60 (DL 288, art. 7º, §§ 6º e 6º-A, Lei 14.697/2023).
-- IPI: isenção na produção da ZFM (art. 513), com a ressalva de quadriciclos e triciclos (DL 288, art. 9º, § 2º).
-- Obsoletos e sucata (art. 510). Bagagem: só a regra de competência (arts. 166 e 511), sem valores.
+**A ideia.** Internar é levar mercadoria da ZFM para outro ponto do território aduaneiro (RA, art. 508). É permitido. O que muda é a conta, e ela depende do que foi feito com a mercadoria em Manaus.
 
-### 5.4 Exportação, saída temporária, postais e entreposto (RA, arts. 515, 517 a 523 e 696)
+| O que sai da ZFM | O que paga | Artigo do RA |
+| --- | --- | --- |
+| Estrangeira, do jeito que entrou | todos os impostos exigíveis na importação | 509 |
+| Produto industrializado, com PPB e projeto aprovado | **II reduzido**, só sobre os insumos estrangeiros; **IPI isento** | 512 e 513 |
+| Produto da pauta, para a Amazônia Ocidental | sem pagamento | 509, parágrafo único, III |
+| Mercadoria para ALC **situada na Amazônia Ocidental** | sem pagamento | 509, parágrafo único, IV |
+| Bagagem de viajante | regra própria | 509, parágrafo único, I; 511 |
+| Máquina usada obsoleta, sobra e sucata com valor econômico | os impostos não pagos na entrada, com parecer da Suframa | 510 |
+| Os mesmos bens, sem utilidade econômica | podem ser destruídos, sem cobrança | 510, parágrafo único |
 
-- IE: **isenção** na ZFM, qualquer que seja a origem (art. 515). Fora dela, alíquota de 30% ajustável pela CAMEX (art. 215).
-- Saída temporária com suspensão (art. 517). Saída sem a autorização exigida: contrabando (DL 288, art. 39) e perdimento (RA, art. 696).
-- Postais: controle e retenção com indício de irregularidade (arts. 518 e 519).
-- **Entreposto internacional:** quadro de quem entra e para onde vai (art. 520, I a IV); sem cobertura cambial, com ressalvas (§ 1º); fumo e importação proibida vedados (§ 2º); até 1 ano, prorrogável até 5 no total (art. 521).
+⚠️ O inciso IV não diz "qualquer ALC". **Macapá e Santana** ficam no Amapá, que não é Amazônia Ocidental.
 
-### 5.5 Áreas de Livre Comércio: II e IPI (RA, arts. 524 a 533)
+**Bagagem.** O Ministro da Fazenda pode aplicar a quem sai da ZFM o tratamento dado a quem chega do exterior, com outros termos, limites e condições (RA, art. 511; DL 1.455/1976, art. 6º). Os valores estão em ato dele e ficam fora deste texto até a conferência.
 
-- Finalidade: fronteira da Região Norte e integração latino-americana (art. 524).
-- Entrada com **suspensão** que vira isenção pela destinação (art. 525).
-- **Quadro por município** para as destinações restritas (art. 525, III, V, VI, IX, X e XI) e para a informática (art. 526, II).
-- Venda equiparada a exportação: Boa Vista e Bonfim (art. 527; Lei 11.732, art. 7º). Tratar Pacaraima como território da ALC de Boa Vista, com a dúvida registrada.
-- Isenção de IPI dos produtos de Boa Vista e Bonfim com matéria-prima regional (Lei 11.732, art. 6º), ausente da nota.
-- Internação: tratamento de importação (art. 528). A exceção é só de **pagamento**.
+**Como se calcula o II do produto industrializado**
+
+1. Some insumos **nacionais** e **mão de obra** do processo.
+2. Divida por essa soma mais os insumos **estrangeiros**. O resultado é o coeficiente de redução (art. 512, § 1º).
+3. Reduza a alíquota do II nesse percentual e aplique sobre os insumos estrangeiros.
+
+Quanto mais conteúdo nacional e trabalho local, menor o imposto. A conta segue a cadeia: também entra o insumo estrangeiro usado numa etapa anterior da produção. Há exceção para o componente feito na ZFM, com projeto e PPB, por empresa **não coligada**, quando o produto final é um dos que têm 88% (art. 512, § 6º).
+
+**Quadro de confronto: que redução usar**
+
+| Produto | Redução | Fonte |
+| --- | --- | --- |
+| Regra geral e informática | o coeficiente | RA, art. 512, §§ 1º e 4º |
+| Veículos automóveis, tratores e outros terrestres | coeficiente **+ 5 pontos**, até 100 | § 2º |
+| Posições **8711 a 8714**, quadriciclos e triciclos | coeficiente sem o acréscimo, ou os 88% se cumprir os requisitos | § 3º; DL 288, art. 7º, § 13 |
+| Projeto aprovado até **31/3/1991**, ou congênere de projeto posterior; não vale para informática nem para os veículos do § 2º | **88%** fixos | § 5º |
+| Bem de tecnologia da informação e comunicação com tecnologia nacional reconhecida, em projeto aprovado no prazo legal | redução **+ 10 pontos** | DL 288, art. 7º, § 15 (Lei 14.968/2024; ausente do RA) |
+
+**Processo produtivo básico (PPB).** É o conjunto mínimo de operações, na fábrica, que mostra industrialização de verdade (art. 512, § 8º, II). Serve de porta para a redução do II e para a isenção de IPI na venda ao resto do País.
+
+- O Executivo fixa o PPB em até **120 dias** do protocolo.
+- Passou o prazo, a empresa pode pedir à Suframa, cujo Conselho de Administração decide em até **60 dias** (DL 288, art. 7º, §§ 6º e 6º-A, Lei 14.697/2023).
+- A redução do II também depende de **projeto aprovado** por esse Conselho (RA, art. 512, § 7º).
+
+**IPI.** O que se produz na ZFM é isento, para consumo local ou venda em qualquer ponto do País; no segundo caso, com PPB (art. 513). A isenção não alcança os produtos excluídos da entrada, salvo **quadriciclos e triciclos** e suas partes (DL 288, art. 9º, § 2º, Lei 13.755/2018).
+
+**Quem controla.** A RFB define os locais de saída e disciplina o despacho de internação (art. 514).
+
+*exemplo ilustrativo (sem lastro, alíquota inventada):* um ventilador feito em Manaus leva R$ 500 de insumos nacionais, R$ 100 de mão de obra e R$ 400 de insumos estrangeiros, com II de 14%. Coeficiente: 600 ÷ 1.000 = **60%**. O II cheio seria R$ 56; paga-se 40% disso, **R$ 22,40**. Com os mesmos números, um veículo do § 2º teria redução de 65% e pagaria R$ 19,60; um produto dos 88%, R$ 6,72.
+
+**Onde se erra:** calcular o II sobre o produto inteiro; cobrar IPI na saída do produto com PPB; somar 5 pontos às posições 8711 a 8714; estender o inciso IV ao Amapá.
+
+### 5.4 Exportação, saída temporária, postais e entreposto (RA, arts. 515, 517 a 523 e 696; DL 288, arts. 5º e 39)
+
+**A ideia.** Fora a internação definitiva, a mercadoria da ZFM tem três caminhos: ir para o exterior, sair e voltar, ou ficar armazenada esperando destino.
+
+**1. Exportar.** A exportação da ZFM para o exterior é **isenta** do imposto de exportação, qualquer que seja a origem da mercadoria (DL 288, art. 5º; RA, art. 515). No resto do País não há isenção geral: a alíquota é de 30%, e a CAMEX pode reduzi-la ou aumentá-la, até 150% (RA, art. 215).
+
+**2. Sair e voltar.** A mercadoria que entrou com benefício, inclusive veículo, pode ser **autorizada** a sair por um tempo para outro ponto do País, com **suspensão** dos tributos da internação. Prazos e condições vêm de ato da RFB (RA, art. 517). A mesma norma vale para as ALC (art. 529).
+
+**3. Sair sem autorização.** Quando a autorização é exigida e falta, a lei trata a saída como **contrabando** (DL 288, art. 39), e a mercadoria sofre **perdimento** (RA, art. 696).
+
+**4. Remessas postais.** Passam por controle aduaneiro na ZFM as internacionais e também as **nacionais** que seguem para outros pontos do território (art. 518). Com indício de irregularidade na internação, são retidas para verificação (art. 519).
+
+**5. Entreposto internacional da ZFM.** Permite armazenar com suspensão de tributos:
+
+| O que entra | Para onde vai (RA, art. 520) |
+| --- | --- |
+| Estrangeira para **venda por atacado** | ZFM **e outras regiões do País** (I, "a") |
+| Estrangeira para **comercialização** | ZFM, Amazônia Ocidental ou ALC (I, "b") |
+| Insumos importados | industrialização na ZFM (II) |
+| Mercadoria nacional | ZFM, Amazônia Ocidental, ALC ou exterior (III) |
+| Produzida na ZFM | mercado interno ou externo (IV) |
+
+- **Câmbio:** a importada entra **sem cobertura cambial**. Escapam da exigência a que pode ingressar pelo DL 288 e a destinada à exportação (§ 1º).
+- **Proibidos:** mercadoria de importação proibida e fumo com seus derivados (§ 2º).
+- **Prazo:** até **1 ano**, prorrogável até **5 anos** no total, do desembaraço de admissão (art. 521).
+- **Regra de apoio:** no que couber, vale a do entreposto aduaneiro (art. 522).
+
+**Quadro de confronto: três palavras parecidas**
+
+| Situação | Técnica | Artigo do RA |
+| --- | --- | --- |
+| Exportou da ZFM | **isenção** do IE | 515 |
+| Saiu por um tempo para outro ponto do País | **suspensão** dos tributos da internação | 517 |
+| Ficou no entreposto internacional | **suspensão** dos tributos | 520 |
+
+*exemplo ilustrativo (sem lastro):* uma empresa de Manaus leva uma câmera importada com isenção para uma feira em Belém e volta em dez dias. Com autorização, os tributos ficam suspensos. Sem a autorização exigida, a câmera está sujeita a perdimento, mesmo que a empresa pretendesse voltar.
+
+**Onde se erra:** limitar a venda por atacado do entreposto à região; dizer que só a remessa postal vinda do exterior é fiscalizada; chamar a saída temporária de isenção.
+
+### 5.5 Áreas de Livre Comércio: II e IPI (RA, arts. 524 a 533; leis de criação)
+
+**A ideia.** A ALC é uma área de **fronteira da Região Norte** com regime fiscal próprio. Serve para desenvolver o lugar e aproximar o Brasil dos vizinhos, na política de integração latino-americana (RA, art. 524). Não confunda com a "área de livre comércio" do Comércio Internacional, que é acordo **entre países**.
+
+**Quais são**
+
+| ALC | Lei de criação |
+| --- | --- |
+| Tabatinga (AM) | 7.965/1989 |
+| Guajará-Mirim (RO) | 8.210/1991 |
+| Boa Vista, que abrange **Pacaraima**, e Bonfim (RR) | 8.256/1991 |
+| Macapá e Santana (AP) | 8.387/1991, art. 11 |
+| Brasiléia, com extensão a Epitaciolândia, e Cruzeiro do Sul (AC) | 8.857/1994 |
+
+> [!warning]- RA atrasado: Pacaraima
+> O parágrafo único do art. 524 do RA cita só Boa Vista e Bonfim em Roraima. A **Lei 15.273/2025** mudou a Lei 8.256: o território de Pacaraima passou a integrar a ALC de Boa Vista (art. 2º, § 1º). Vale a lei. Em questão que peça a lista do Regulamento, Pacaraima não aparece.
+
+A **Suframa** administra (art. 530). A **RFB** faz o controle aduaneiro e a fiscalização (art. 531). A legislação da ZFM se aplica no que couber (art. 533).
+
+**1. Entrada do exterior: suspende primeiro, isenta depois**
+
+O II e o IPI ficam **suspensos** na entrada. A suspensão vira **isenção** conforme o destino (RA, art. 525). Em todas as ALC valem: consumo e venda internos; beneficiamento de pescado, minérios e matéria-prima agrícola ou florestal; piscicultura; turismo e serviços; estoque para vender ao exterior; e bagagem acompanhada.
+
+Os outros destinos dependem do lugar:
+
+| Destino | Tabatinga | Guajará-Mirim | Roraima | Amapá | Acre |
+| --- | --- | --- | --- | --- | --- |
+| Beneficiar pecuária (III) | — | — | sim | sim | sim |
+| Agropecuária (V) | sim | **só agricultura** (VI) | sim | sim | sim |
+| Construção e reparo naval (X) | sim | sim | — | — | — |
+| Industrialização (XI) | sim | — | — | — | sim |
+| Estoque para outros pontos do País (IX) | **sim** | — | — | — | — |
+
+**E se o destino não está na lista?** Fora de Tabatinga, as leis de criação mantêm a suspensão, mas **cobram na internação** (Leis 8.210, 8.256 e 8.857, art. 4º, § 1º; no Amapá, por remissão da Lei 8.387, art. 11, § 2º). Entram aí os insumos do produto feito na ALC. O RA não repete essa regra.
+
+**Sem benefício** (RA, art. 526): armas e munições, perfumes, fumo e derivados, bebidas alcoólicas e automóveis de passageiros. Em **Tabatinga e Guajará-Mirim**, também os bens finais de informática.
+
+**2. Entrada de mercadoria nacional: dois benefícios que não se confundem**
+
+| Benefício | Onde vale | Norma |
+| --- | --- | --- |
+| **Isenção de IPI** na entrada, para os mesmos destinos da estrangeira, com manutenção dos créditos | nas ALC em geral (no Amapá, por remissão) | Lei 7.965, art. 4º; Lei 8.210, art. 6º; Leis 8.256 e 8.857, art. 7º; Lei 8.387, art. 11, § 2º |
+| Venda **equiparada a exportação** | só para empresas de **Boa Vista e Bonfim** | Lei 11.732/2008, art. 7º; RA, art. 527 |
+
+O **produto feito** em Boa Vista e Bonfim também é isento de IPI, para consumo local ou venda ao resto do País, se nele predominar matéria-prima regional e o projeto for aprovado pela Suframa. Armas, munições e fumo ficam fora (Lei 11.732, art. 6º).
+
+**3. Saída da ALC.** A mercadoria estrangeira que vai para outro ponto do País recebe o tratamento fiscal **e** administrativo de importação (RA, art. 528). Há dispensa só do **pagamento dos impostos** quando o destino é a ZFM, a Amazônia Ocidental (na pauta) ou outra ALC (parágrafo único). O controle continua.
+
+**4. Até quando: dois prazos**
+
+| Tributos | Prazo | Norma |
+| --- | --- | --- |
+| Isenções e benefícios das leis de criação (II e IPI) | **31/12/2050** | Lei 13.023/2014, art. 3º |
+| IBS e CBS | **2073** | LC 214, art. 458 |
+
+**Quadro de confronto: ZFM × ALC na entrada**
+
+| | ZFM | ALC |
+| --- | --- | --- |
+| Estrangeira | **isenção**, condicionada ao uso (RA, art. 505) | **suspensão**, que vira isenção (art. 525) |
+| Nacional | equivale a exportação (art. 506) | equiparação só em Boa Vista e Bonfim (art. 527) |
+| Objetivo | centro industrial, comercial e agropecuário | desenvolver a fronteira e integrar com vizinhos |
+
+*exemplo ilustrativo (sem lastro):* chega a Guajará-Mirim uma máquina de costura estrangeira. Vendida a uma moradora da cidade, a suspensão vira isenção. Comprada por uma loja de Cuiabá, é importação comum, com todos os impostos. Se for mandada para a ALC de Macapá, não paga na transferência.
+
+**Onde se erra:** dizer que a entrada já é isenta; equiparar a exportação toda venda para ALC; dar estoque para o resto do País a outra que não Tabatinga; ler a dispensa de pagamento como dispensa de controle.
 
 ### 5.6 ZPE: criação e funcionamento (Lei 11.508, arts. 1º a 5º, 8º, 9º, 12 e 21-A a 21-C)
 
-- **Linha do tempo:** proposta (Estado, Município ou ente privado) → decreto → início das obras em até 24 meses → conclusão em até 12 meses da data prevista → alfandegamento das áreas segregadas → operação.
-- Cassação só sem motivo justificado, e com prorrogação possível (art. 2º, §§ 4º-A a 4º-E).
-- **Projeto da empresa:** 90 dias para constituir e 30 para assumir compromisso; perder o prazo revoga a aprovação, salvo prorrogação (Decreto 6.814, arts. 5º a 8º).
-- CZPE: competências (art. 3º) e composição (Decreto 9.933, art. 3º).
-- Regime por 20 anos, prorrogável por períodos de até 20 (art. 8º). Filial só de apoio (art. 9º).
-- Três tipos de prestadora: vinculada à indústria (21-A), de apoio sem benefício (21-B) e exclusiva para o exterior (21-C). A nota não separa.
-- Compromisso de 80%: fora da lei desde a Lei 14.184/2021. O RA, art. 536, está defasado. A MP 1.307/2025 aparece no Planalto com **vigência encerrada**.
+**A ideia.** A ZPE é uma área de livre comércio **com o exterior**, criada em região menos desenvolvida para formar cultura exportadora (art. 1º). Recebe três atividades: produzir bens para o exterior; prestar serviço ligado à industrialização do que será exportado; prestar serviço destinado só ao exterior. Para o **controle aduaneiro**, é zona primária (parágrafo único).
+
+**Quem faz o quê**
+
+| Papel | Quem | Artigo |
+| --- | --- | --- |
+| Propõe a criação | Estado, Município (juntos ou não) ou **ente privado** | 2º |
+| Cria e delimita a área | **decreto** | 2º |
+| Analisa a proposta, aprova o projeto da empresa e orienta a política | **CZPE** | 3º, I a III |
+| Implanta e administra | **administradora**, pessoa jurídica de direito privado | 2º-A |
+| Fixa os requisitos do alfandegamento | RFB | 4º, § 1º |
+
+O CZPE é presidido pelo Ministro do Desenvolvimento, Indústria, Comércio e Serviços. Os outros sete membros são secretários-executivos: Casa Civil, Fazenda, Integração, Meio Ambiente, Planejamento, Portos e Aeroportos e Transportes (Decreto 9.933/2019, art. 3º).
+
+**Linha do tempo da ZPE**
+
+1. Decreto de criação.
+2. Obras **iniciadas** em até **24 meses** da publicação (art. 2º, § 4º-A, II, "a").
+3. Obras **concluídas** em até **12 meses** da data prevista no cronograma (alínea "b").
+4. Alfandegamento do conjunto das **áreas segregadas**, não da ZPE inteira (art. 4º).
+5. Início do funcionamento.
+
+Perder os prazos 2 ou 3 **sem motivo justificado** leva à **cassação**. A administradora pode pedir prorrogação ao CZPE até o último dia, e o novo prazo não passa do original (§§ 4º-B a 4º-D). Desistência voluntária do proponente é outro caso: **cancelamento** (§ 4º-A, I). A área pode ser descontínua, com até **30 km** das áreas segregadas (§ 6º).
+
+**Linha do tempo da empresa (Decreto 6.814/2009)**
+
+1. Apresenta o **projeto**, que já é o pedido de instalação (art. 5º).
+2. Aprovado, os interessados têm **90 dias** para constituir a empresa (art. 6º).
+3. Constituída, ela tem **30 dias** para assumir compromisso com o CZPE de cumprir as condições fixadas no exame do projeto (art. 7º).
+
+Perder os prazos dos arts. 6º ou 7º revoga a aprovação, mas o CZPE pode prorrogá-los (art. 8º).
+
+**Quanto dura.** **20 anos**, prorrogáveis pelo CZPE por períodos de até 20. Acabado o prazo, a empresa pode ficar na área, sem o regime (art. 8º, §§ 2º e 3º da Lei 11.508).
+
+**O que não pode**
+
+- Projeto que seja **simples transferência** de fábrica já instalada no País (art. 5º).
+- Produzir, importar ou exportar armas e explosivos, salvo autorização do **Comando do Exército**, ou material radioativo, salvo autorização da **CNEN** (art. 5º, parágrafo único).
+- Filial fora da ZPE que produza ou venda. Só cabe unidade de gestão ou de apoio administrativo ou técnico (art. 9º).
+
+**Licenças.** Importação e exportação dispensam licença de órgão federal, **menos** nos controles sanitário, de segurança nacional e ambiental (art. 12). A dispensa também não vale para exportar a país com convênio de pagamento, produto sujeito a cota ou produto com imposto de exportação (§ 1º).
+
+**Quadro de confronto: três prestadoras de serviço**
+
+| | Vinculada à indústria (21-A) | De apoio à área (21-B) | Exportadora de serviço (21-C) |
+| --- | --- | --- | --- |
+| Quem autoriza | CZPE aprova o projeto | **administradora** | CZPE aprova o projeto |
+| Tem o regime? | sim | **não** | sim |
+| Condição central | contrato com indústria da ZPE | ajudar as empresas ou dar comodidade a quem circula | só exterior, **sem receita** de serviço no País |
+| Dura | o menor entre o contrato e o prazo que resta à indústria | — | cancelada, só volta a se habilitar após 2 anos |
+
+> [!warning]- RA atrasado: o compromisso de 80%
+> O art. 536 do RA ainda exige que 80% da receita bruta venha de exportação. A base era o art. 18 da Lei 11.508, cujo caput a **Lei 14.184/2021** revogou. O inciso equivalente do Decreto 6.814 também caiu, pelo Decreto 11.088/2022. A MP 1.307/2025 mexeu na lei, mas aparece no Planalto com **vigência encerrada**.
+
+*exemplo ilustrativo (sem lastro):* o CZPE aprova em 1º/3 o projeto de uma fábrica de pás eólicas. A empresa precisa estar constituída em até 90 dias. Se for constituída em 10/5, tem 30 dias dali para assumir o compromisso. A lanchonete que atende os operários, autorizada pela administradora, não tem benefício algum.
+
+**Onde se erra:** dizer que o CZPE cria a ZPE; exigir alfandegamento da área toda; cobrar os 80%; contar 90 dias para apresentar o projeto.
 
 ### 5.7 ZPE: suspensões, venda interna e perdimento (Lei 11.508, arts. 6º-A a 6º-H, 17, 18-B e 23)
 
-- **Quadro de conversão** por bem e por tributo: 2 anos, 5 anos ou exportação (arts. 6º-A, § 7º, e 6º-B, § 2º).
-- Destino da sobra de insumos: cinco saídas, e só a do mercado interno pede autorização do CZPE (art. 6º-B, § 3º).
-- Venda interna: suspensos com acréscimos, mais os tributos da venda (art. 6º-C). Optar por pagar na compra não é renunciar ao regime (§ 2º).
-- CZPE pode **propor** vedar ou limitar a venda interna; quem adota é o Executivo, ouvido o CZPE (art. 3º, §§ 4º e 5º).
-- Incentivos que podem somar: lista fechada (arts. 17 e 18-B).
-- Perdimento nos dois sentidos: da ZPE para o mercado interno e do exterior para a ZPE (art. 23).
+**A ideia.** A empresa compra com tributos **suspensos**, no País ou no exterior. O tipo do bem diz o que falta para o benefício ficar definitivo: a máquina espera o **tempo**, o insumo espera a **exportação**.
+
+**Tributos suspensos:** II, IPI, PIS/COFINS, PIS/COFINS-Importação e AFRMM (arts. 6º-A e 6º-B). O IBS e a CBS têm regra própria na LC 214 (parte 4.2).
+
+**Quadro de confronto: quando a suspensão se resolve**
+
+| | IPI e PIS/COFINS (internos e importação) | II e AFRMM |
+| --- | --- | --- |
+| **Máquinas e equipamentos** (6º-A, § 7º) | alíquota zero em **2 anos** do fato gerador | isenção em **5 anos** do fato gerador |
+| **Insumos e embalagens** (6º-B, § 2º) | alíquota zero com a **exportação** do produto | isenção com a **exportação** do produto |
+
+**Máquinas: as condições.** O bem, novo ou usado, precisa ser necessário à atividade e ir para o ativo imobilizado (§ 2º). O usado importado só entra como **conjunto industrial** que integralize o capital social (§ 3º). Desviou ou revendeu antes da conversão? Recolhe o suspenso, com juros e multa de mora desde o fato gerador (§ 4º).
+
+**Insumos: e o que sobrar?** O uso deve ser integral no produto a exportar (§ 1º). A sobra tem cinco saídas (§ 3º):
+
+1. exportar ou reexportar;
+2. manter em depósito;
+3. destruir, sob controle aduaneiro e por conta da empresa;
+4. entregar à Fazenda, sem ônus, se a aduana aceitar;
+5. mandar ao **mercado interno**, pagando os suspensos com acréscimos e com **autorização prévia do CZPE**.
+
+**Vender o produto no mercado interno (art. 6º-C).** Pode, pagando duas camadas:
+
+| Camada | O que é | Em que condição |
+| --- | --- | --- |
+| Tributos suspensos dos insumos, com juros e multa de mora | os que ficaram para trás na compra | **contribuinte** nos insumos estrangeiros; **responsável** nos comprados no País |
+| Tributos normais da venda | os de qualquer venda | vendedor |
+
+Se preferir, a empresa paga os tributos já na compra dos insumos, sem que isso seja renúncia ao regime (§ 2º).
+
+**Freio à venda interna.** Se empresa de ZPE prejudicar empresa nacional de fora, o CZPE pode **propor** vedar ou limitar a venda interna enquanto durar o impacto (art. 3º, § 4º). Quem **adota** a medida é o Poder Executivo, ouvido o CZPE (§ 5º).
+
+**Outros benefícios**
+
+- PIS/COFINS com alíquota zero nos **serviços** contratados, no País ou no exterior (art. 6º-D).
+- Compra entre empresas de ZPE com o mesmo tratamento (art. 6º-F).
+- Exportação por meio de comercial exportadora do DL 1.248/1972 (art. 6º-E).
+- Incentivos que podem somar, em lista fechada (arts. 17 e 18-B): **regimes aduaneiros suspensivos**; benefícios das áreas da Sudam, da Sudene e da Sudeco; os do art. 9º da MP 2.159-70/2001; os da Lei 8.248/1991; e os dos arts. 17 a 26 da Lei 11.196/2005.
+
+**Perdimento: a mercadoria errada nos dois sentidos (art. 23).** É dano ao erário:
+
+- pôr no **mercado interno** mercadoria de ZPE fora dos casos autorizados;
+- pôr **na ZPE** mercadoria estrangeira não permitida.
+
+> [!warning]- RA atrasado na ZPE
+> Os arts. 534 a 536 do RA seguem o texto de 2008. Ainda condicionam a conversão ao compromisso de exportar 80% e não citam as prestadoras de serviço. Use a Lei 11.508.
+
+*exemplo ilustrativo (sem lastro, valores inventados):* uma fábrica de ZPE compra couro no País com R$ 900 de tributos suspensos e faz 100 pares de botas. Exporta 70 e vende 30 em Fortaleza. Na parte exportada, a suspensão se converte. Na parte vendida aqui, recolhe R$ 270, como responsável, com juros e multa de mora desde o fato gerador, e ainda os tributos da venda das 30.
+
+**Onde se erra:** trocar 2 por 5 anos; pedir autorização do CZPE para a venda do **produto** (ela é exigida para a **sobra de insumo**); dizer que o CZPE veda a venda interna; negar os regimes suspensivos.
 
 ## 6. Questões inéditas (estilo FGV)
 
@@ -428,16 +730,17 @@ A matéria-prima regional pode ser animal, vegetal, mineral ou agrossilvopastori
 2. **Amazônia Ocidental:** se a isenção da pauta exige passagem pela ZFM. Falta ato da RFB ou decisão.
 3. **Pauta em vigor:** falta a portaria interministerial.
 4. **Pacaraima:** efeito sobre IBS e CBS (LC 214, art. 459) e sobre a venda equiparada a exportação (Lei 11.732, art. 7º).
-5. **Leis 7.965/1989, 8.210/1991, 8.387/1991 e 8.857/1994:** não estão no cofre. O quadro por município sai do RA, e o caso de Pacaraima mostra que o RA pode estar defasado.
-6. **DL 1.435/1975, art. 6º** (IPI de produtos com matéria-prima vegetal regional): lido só em resumo automático do Planalto. Não entrou no texto.
-7. **Remessa à ZFM como imune** (linha 5351): a nota nega a imunidade sem fonte. Pesquisar STF antes de afirmar.
+5. **IPI dos produtos feitos nas ALC fora de Roraima:** a Lei 11.732 só trata de Boa Vista e Bonfim. Procurar a norma das demais.
+6. **Informática nas ALC de Roraima, Amapá e Acre:** as leis de criação excluem bens finais durante o prazo do art. 4º, VIII, da Lei 7.232/1984, que não li. O texto segue o RA, art. 526, II.
+7. **Remessa à ZFM como imune** (linha 5351): a nota nega a imunidade sem fonte. Pesquisar STF antes de afirmar. O texto novo diz só que é equiparação legal.
+8. **IPI de produto com matéria-prima vegetal regional** (DL 1.435/1975, art. 6º, lido no Planalto): vale na Amazônia Ocidental e gera crédito ao comprador. Ficou fora do texto por não estar na nota; ver se entra na 4.1.
 
 ### Decisões para o dono
 
 1. **Ordem do material:** por movimento (parte 4.0). *Recomendo.* A alternativa é por área, mais próxima do RA e do curso.
 2. **Bagagem:** publicar só a regra de competência, sem valores. *Recomendo*, até achar o ato.
 3. **Pacaraima:** levar com o aviso da parte 4.5. *Recomendo.*
-4. **Correções na nota de estudo:** as linhas 5307, 5388, 5347, 5386, 5876 e 6146 podem ser corrigidas já, sem esperar a reescrita. Precisa do seu "sim".
+4. **Correções na nota de estudo:** Q69, petróleo e crédito do importador já entraram. Faltam as demais da parte 2; *recomendo* começar por Pacaraima, pelos 30 dias da ZPE e pelo prazo de 2050 das ALC.
 5. **Headings:** manter os 12. O de entrada na ZFM e os da ZPE têm links em provas, erros, aulas e na nota da Reforma.
 
 ### Onde estudar primeiro

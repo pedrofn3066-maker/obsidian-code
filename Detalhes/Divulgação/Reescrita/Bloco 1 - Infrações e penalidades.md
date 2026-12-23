@@ -4,7 +4,7 @@ Proposta de 22/12/2026 para `## Infrações e penalidades aduaneiras` de [[P2 - 
 
 ## 1. Resumo
 
-- **Seções:** 20. Rascunho completo de 15 (14 leves e a que só precisava confirmar a origem). Roteiro das 5 pesadas.
+- **Seções:** 20, todas com rascunho completo: 15 da primeira etapa e 5 pesadas (4.17 a 4.21).
 - **Divergências entre a nota e a lei:** 11 (quadro abaixo). A maior: **a multa de 1% do valor aduaneiro (RA, art. 711) perdeu a base legal em janeiro de 2026.**
 - **Pendências:** 9 (seção 6). **Decisões para o dono:** 7.
 - **Origem confirmada:** *Perdimento da mercadoria: outras hipóteses e conversão em multa* bate com o RA e, no que foi lido, com as leis de origem. O texto abaixo é novo mesmo assim.
@@ -43,16 +43,16 @@ Já marcados na nota e confirmados: limite de moeda, multa qualificada, sançõe
 
 | # | Localizador | Assunto | Destino | Ação | Recurso | Ponte |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | RA, arts. 673 a 685; DL 37, arts. 94 a 103 | Infração, responsáveis, penas, aplicação | Parte 1 | Reescrever (pesada, roteiro) | Literal, quadro | [[P2 - Legislação Aduaneira#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]] |
-| 2 | RA, arts. 686 a 688; Lei 10.833, art. 75 | Perdimento do veículo | Parte 2 | Reescrever (pesada, roteiro) | Literal, lupa | [[P2 - Legislação Aduaneira#Controle aduaneiro de veículos (RA, arts. 26 a 36 e 64)]] |
+| 1 | RA, arts. 673 a 685; DL 37, arts. 94 a 103 | Infração, responsáveis, penas, aplicação | Parte 1 | Reescrever (pesada) | Literal, quadro | [[P2 - Legislação Aduaneira#Termo de início e espontaneidade no despacho (RA, arts. 23 e 683)]] |
+| 2 | RA, arts. 686 a 688; Lei 10.833, art. 75 | Perdimento do veículo | Parte 2 | Reescrever (pesada) | Literal, lupa | [[P2 - Legislação Aduaneira#Controle aduaneiro de veículos (RA, arts. 26 a 36 e 64)]] |
 | 2a | Jurisprudência do STJ sobre veículo | Boa-fé, *leasing*, desproporção | Parte 2 | **Pendência** | Sem lastro no cofre | — |
-| 3 | RA, art. 689; DL 1.455, art. 23 | Hipóteses de dano ao Erário | Parte 2 | Reescrever (pesada, roteiro) | Literal, quadro novo | [[P2 - Legislação Aduaneira#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]] |
+| 3 | RA, art. 689; DL 1.455, art. 23 | Hipóteses de dano ao Erário | Parte 2 | Reescrever (pesada) | Literal, quadro novo | [[P2 - Legislação Aduaneira#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]] |
 | 4 | RA, arts. 689, §§ 1º a 3º, e 690 a 699 | Outras hipóteses e conversão em multa | Partes 2 e 3 | Reescrever; origem confirmada | Literal, quadro | [[P2 - Legislação Aduaneira#Operador de transporte multimodal, unitização e perícia (RA, arts. 811 a 814; Lei 9.611/1998)]] |
 | 5 | Lei 14.286, art. 14 | Perdimento de moeda | Parte 2 | Reescrever | Literal da lei | — |
 | 5a | RA, art. 700 | Texto antigo da moeda | Parte 2 | Reduzir a um alerta | Quadro RA × lei | — |
 | 6 | RA, arts. 698, 712 e 736 a 739; DL 1.042, art. 4º; Lei 9.779, art. 19 | Relevação e conversão | Parte 3 | Reescrever | Literal, quadro | [[P2 - Legislação Aduaneira#Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)]] |
 | 7 | RA, art. 702; DL 37, art. 106 | Multas sobre o imposto | Parte 4 | Reescrever | Literal, quadro | [[P2 - Legislação Aduaneira#II: isenções, reduções e ex-tarifários]] |
-| 8 | RA, arts. 703 a 705; Leis 11.898 e 11.033 | Subfaturamento, consumo, RTU, REPORTO | Parte 4 | Reescrever (pesada, roteiro) | Literal, quadro | [[P2 - Legislação Aduaneira#II: regimes de tributação simplificada, especial e unificada]] |
+| 8 | RA, arts. 703 a 705; Leis 11.898 e 11.033 | Subfaturamento, consumo, RTU, REPORTO | Parte 4 | Reescrever (pesada) | Literal, quadro | [[P2 - Legislação Aduaneira#II: regimes de tributação simplificada, especial e unificada]] |
 | 9 | RA, arts. 706 a 708; DL 37, art. 169 | Licença de importação | Parte 4 | Reescrever | Literal, lupa da conta | [[P2 - Legislação Aduaneira#Licenciamento, declaração de importação e documentos instrutivos (RA, arts. 550 a 563)]] |
 | 10 | RA, arts. 709, 710 e 710-A; Lei 10.833, arts. 70 e 72 | Admissão temporária, guarda de documentos, papel imune | Parte 4 | Reescrever | Literal | [[P2 - Legislação Aduaneira#Admissão temporária: extinção, descumprimento e multa (RA, arts. 367 a 372 e 709)]] |
 | 11 | RA, art. 711; LC 227, art. 181, II e III | Multa de 1% | Parte 4 | **Apagar** a regra como vigente; escrever alerta | Literal da LC 227 | [[P2 - Comércio Internacional#Classificação fiscal de mercadorias]] |
@@ -62,7 +62,7 @@ Já marcados na nota e confirmados: limite de moeda, multa qualificada, sançõe
 | 14 | Lei 9.430, art. 44; RA, arts. 725 a 727 | Multa de ofício, diamantes, cessão de nome | Parte 4 | Reescrever pela lei | Literal da lei no lugar do RA, art. 725 | [[P2 - Legislação Aduaneira#Acréscimos legais: multa de mora, multa de ofício e juros (RA, arts. 746 a 750; Lei 9.430/1996, arts. 44, 61 e 63)]] |
 | 15 | RA, arts. 728 a 731; DL 37, art. 107; Lei 10.833, art. 75 | Valores fixos e transportador | Parte 4 | Reescrever por conduta | Literal, quadros | [[P2 - Legislação Aduaneira#Multa do transportador e retenção do veículo (Lei 10.833/2003, art. 75; RA, arts. 731 e 781)]] |
 | 16 | Lei 8.218, art. 6º; Lei 10.833, art. 81; RA, arts. 732 e 734 | Redução da multa | Parte 6 | Reescrever | Literal | — |
-| 17 | Lei 10.833, art. 76; RA, arts. 735 a 735-C; Lei 12.350, art. 37 | Sanções a intervenientes | Parte 5 | Reescrever (pesada, roteiro) | Literal da lei, quadro | [[P2 - Legislação Aduaneira#Atividades relacionadas ao despacho, representação e despachante aduaneiro (RA, arts. 808 a 810)]] |
+| 17 | Lei 10.833, art. 76; RA, arts. 735 a 735-C; Lei 12.350, art. 37 | Sanções a intervenientes | Parte 5 | Reescrever (pesada) | Literal da lei, quadro | [[P2 - Legislação Aduaneira#Atividades relacionadas ao despacho, representação e despachante aduaneiro (RA, arts. 808 a 810)]] |
 | 18 | RA, arts. 740 e 741; Lei 9.430, art. 83 | Representação penal | Parte 6 | Reescrever | Literal, com o art. 83 da lei | [[P1 - Penal#Descaminho e contrabando (arts. 334 e 334-A do CP)]] |
 | 18a | Portaria RFB 1.750/2018 | Quem envia e o que contém | Parte 6 | **Pendência** | Texto oficial não lido | — |
 | 19 | DL 1.455, arts. 28 a 30; RA, arts. 803 e 806 | Destinação | Parte 3 | Reescrever pela lei | Literal do DL no lugar do RA, art. 803, § 1º | [[P2 - Legislação Aduaneira#Abandono: bens declarados abandonados, comunicação do depositário e armazenagem (RA, arts. 644 a 648)]] |
@@ -505,48 +505,278 @@ Vale para a multa de lançamento de ofício (Lei 8.218/1991, art. 6º; art. 732)
 
 *Exemplo ilustrativo (sem lastro):* uma autarquia estadual deixa um tomógrafo no recinto por mais de 90 dias da descarga, sem despacho. A Aduana avisa a autarquia. Se nada for feito em 30 dias, representa ao Ministério Público. Não há perdimento por dano ao Erário.
 
-### Roteiro das cinco seções pesadas
+### Parte 7: seções pesadas
 
-**R1. Antes da pena (seção 1).** RA, arts. 673 a 685; DL 37, arts. 94 a 103.
+#### 4.17 Antes da pena (seção 1)
 
-- Abrir com quatro perguntas: há infração, quem responde, quem aplica, o que afasta.
-- Conceito e responsabilidade sem culpa, com a ressalva "salvo disposição expressa" (art. 673; DL 37, art. 94, § 2º).
-- Quadro de responsáveis por papel na operação (art. 674) e a presunção de conta e ordem pelo uso de recursos de terceiro (Lei 10.637, art. 27).
-- As cinco penas do art. 675. Alerta: o **DL 37, art. 96, IV**, ainda lista a "proibição de transacionar" com órgãos federais, e o RA não. A FGV perguntou "segundo o art. 675" em 2023 e usou essa proibição como distrator; foi também o erro de 20/12 no simulado.
-- Quem propõe, quem julga e a regra do mínimo (arts. 676 a 678); no perdimento, o Auditor aplica (DL 1.455, art. 27).
-- O que afasta: orientação oficial seguida, liminar anterior ao procedimento, denúncia espontânea e o caso da remessa postal (arts. 681 a 685).
-- Exemplo próprio de denúncia espontânea barrada pelo perdimento.
+Antes de ver multa ou perdimento, quatro perguntas: **há infração? quem responde? quem aplica? o que afasta a pena?**
 
-**R2. Perdimento do veículo (seção 2).** RA, arts. 686 a 688; DL 37, art. 104; DL 1.455, art. 24; Lei 10.833, art. 75.
+**1. Há infração?** É toda ação ou omissão, voluntária ou involuntária, que viole norma do Regulamento ou ato normativo que o complete (art. 673; DL 37, art. 94). <mark style="background:#fff88f">Salvo disposição expressa em contrário</mark>, a responsabilidade **independe da intenção** do agente e dos efeitos do ato (parágrafo único).
 
-- Dividir em "o veículo fez" (I a IV e VI), "o veículo levou" (V) e "o dono não pagou" (VII).
-- No inciso V, provar a responsabilidade do proprietário em procedimento regular (§ 2º).
-- Perda conjunta da mercadoria só em II, III e VI (§ 1º).
-- Trocar "abandono" por **conversão da multa em perdimento** e corrigir a contagem dos 45 dias.
-- Natureza da pena: retirar a doutrina do curso, ou escrever do zero com o rótulo de doutrina. STJ só depois de conferido.
+**2. Quem responde? (art. 674; DL 37, art. 95)**
 
-**R3. As hipóteses do art. 689 (seção 3).** DL 37, art. 105; DL 1.455, art. 23.
+| Papel na operação | Quem responde |
+| --- | --- |
+| Quem concorre ou se beneficia | Conjunta ou isoladamente |
+| Veículo, em atividade própria ou ato de tripulante | Proprietário e consignatário |
+| Veículo vindo do exterior sem consignatário no destino | Comandante ou condutor |
+| Despacho de mercadoria | Quem promove o despacho |
+| Importação por **conta e ordem** | Importador e adquirente |
+| Importação por **encomenda** predeterminada | Importador e encomendante |
 
-- Quadro novo por **momento em que a fraude aparece**: a bordo ou na descarga (I a IV); no documento ou na declaração (VI, VII, XII, XV e XX); na própria mercadoria (VIII, XVIII e XIX); no caminho (V, XVI e XVII); depois da entrada (IX, X, XI, XIII, XIV e XXI); nas pessoas (XXII).
-- Quadro "exige intenção?": XI (artifício doloso), XVI (fim de iludir), XXII (fraude ou simulação).
-- Preço falso sozinho dá multa, não perdimento (§ 3º-A).
-- Presunção de interposição quando não se provam os recursos (§ 6º) e inaptidão do CNPJ (Lei 9.430, art. 81, II), agora conferidas na lei.
-- Exemplos novos para os incisos VI e XI.
+**Conta e ordem presumida:** a operação feita com recursos de terceiro, ou sem os requisitos fixados em ato normativo, presume-se por conta e ordem (art. 674, parágrafo único; Lei 10.637/2002, art. 27).
 
-**R4. Subfaturamento, consumo, RTU e REPORTO (seção 8).** RA, arts. 86 e 703 a 705; MP 2.158-35, art. 88; Lei 4.502, art. 83, I; Lei 11.898, arts. 13 a 17; Lei 11.033, art. 14, §§ 11 e 12.
+**3. Quais são as penas? (art. 675)** Cinco, aplicáveis separada ou cumulativamente: perdimento de **veículo**, de **mercadoria**, de **moeda**, **multa** e **sanção administrativa**.
 
-- Uma pergunta para cada base: diferença de preço (703 e 703-A), valor comercial (704), excesso sobre o limite (704-A), valor do bem (705).
-- Se couberem multa do art. 703 e perdimento, só o perdimento (§ 1º-A).
-- Faixas do RTU com conta própria: até 20%, 50%; acima de 20 até 50%, 75%; acima de 50%, 100%.
-- Corrigir a base do REPORTO e citar que o art. 81 da MP 2.158-35 sai em 01/01/2027, mas os arts. 67 e 88 ficam (LC 214, art. 542, XII).
+⚠️ O DL 37, art. 96, IV, ainda cita a "proibição de transacionar" com órgãos federais, que o RA não reproduz (conferir literal). Se a questão pedir "segundo o art. 675" ou "segundo o RA", ela **não** consta; se pedir "segundo o DL 37", consta.
 
-**R5. Sanções a intervenientes (seção 17).** Lei 10.833, art. 76; RA, arts. 735-A a 735-C; Lei 11.898, art. 12; Lei 11.945, art. 2º; Lei 12.350, arts. 37 e 38.
+**4. Quem propõe, quem julga?**
 
-- Texto só pela lei. O art. 735 do RA entra num quadro "RA × lei" com desacato (cassação × suspensão), documentos (suspensão × advertência) e reincidência (5 anos × 365 dias ou um mês sem sanar).
-- Escada: falha operacional, repetição, ato grave.
-- Números juntos: 12 meses, 3 anos, 365 dias, 1 mês, 5 anos da anotação, 2 anos para voltar.
-- Rito: 20 dias, revelia, 30 dias, instância final (§§ 9º a 13).
-- Quadro dos três regimes próprios (RTU, papel imune, recinto alfandegado), com a reincidência do recinto corrigida e a redução de 75% da multa diária por compromisso de ajuste (Lei 12.350, art. 37, § 2º).
+| Etapa | Regra |
+| --- | --- |
+| Proposta | Auditor-Fiscal (art. 676) |
+| Escolha da pena e quantidade | Autoridade julgadora, dentro dos limites legais (art. 677) |
+| Multa em faixa | <mark style="background:#fff88f">Mínimo</mark>; só sobe por artifício doloso, agravamento das consequências ou retardo no conhecimento (art. 678) |
+| Várias infrações diferentes no mesmo processo | Penas cumuladas (art. 679) |
+| Duas ou mais pessoas | Cada uma recebe a pena da sua infração (art. 680) |
+| Perdimento | Aplicado por Auditor-Fiscal, em auto com termo de apreensão (DL 1.455, art. 27) |
+
+**5. O que afasta a pena?**
+
+| Causa | Regra | Dispositivo |
+| --- | --- | --- |
+| **Orientação oficial** | Não há pena enquanto prevalecer o entendimento de quem cumpriu as obrigações conforme decisão administrativa em que seja parte, resposta a consulta, ou ato da Receita | Art. 681 |
+| **Liminar** | Sem multa de ofício para evitar decadência, se a exigibilidade foi suspensa por liminar (ou tutela antecipada) **antes** de qualquer procedimento de ofício | Art. 682 |
+| **Denúncia espontânea** | Exclui a penalidade, com pagamento do tributo e dos acréscimos | Art. 683 |
+
+**Denúncia espontânea, limites:**
+
+- **Não é espontânea** a feita no curso do despacho, até o desembaraço, nem após o início de procedimento fiscal por ato escrito de servidor competente (§ 1º).
+- Exclui multas tributárias ou administrativas, **menos** as da mercadoria sujeita a perdimento (§ 2º).
+- Depois de formalizada a entrada do veículo, não é mais espontânea para o transportador (§ 3º).
+
+**Sem exclusão:** a pena não impede cobrar o tributo nem as sanções criminais e especiais, salvo lei em contrário (art. 684).
+
+**Remessa postal:** constar como destinatário não prova, por si só, concurso na infração. A responsabilidade do destinatário independe de outra prova se ele mesmo postou, ou se pediu o desembaraço como bagagem desacompanhada (art. 685).
+
+**Pontos de prova**
+
+- A infração aduaneira, em regra, é objetiva: boa-fé não afasta a pena, salvo texto expresso.
+- Liminar posterior ao início do procedimento não impede a multa de ofício.
+- Denúncia espontânea não livra do perdimento.
+
+> [!tip]- Lupa
+> **Ideia:** a pena depende de quem fez, do que fez e de se a administração já havia agido.
+>
+> **Passo a passo:** 1) identifique o papel do sujeito. 2) veja se há causa de exclusão. 3) se for denúncia, confira o momento e a mercadoria.
+>
+> **Exemplo ilustrativo (sem lastro):** o importador percebe que declarou a mercadoria com descrição incorreta, procura a Receita e paga o tributo e os acréscimos antes de qualquer ato fiscal. A multa fica afastada. Se a mercadoria estivesse sujeita a perdimento (falsa declaração de conteúdo, art. 689, XII), a denúncia **não** livraria do perdimento.
+>
+> **Erro clássico:** achar que a denúncia espontânea elimina toda penalidade, ou que a liminar posterior ao início do procedimento basta.
+
+#### 4.18 Perdimento do veículo (seção 2)
+
+Nos incisos I a IV, só alcança o veículo que **veio do exterior ou a ele se destinava** (art. 686). <mark style="background:#fff88f">Os incisos V a VII fogem dessa regra</mark> (art. 686, parágrafo único): valem também em viagem doméstica. As hipóteses do art. 688 são dano ao Erário (DL 37, art. 104; DL 1.455, art. 24). Pergunte **quem praticou a falta**.
+
+| Grupo | Incisos | O que ocorreu |
+| --- | --- | --- |
+| **O veículo fez** | I | Operava sem habilitação para a navegação ou o transporte internacional |
+| | II | Descarregou mercadoria estrangeira (ou carregou nacional) <mark style="background:#fff88f">fora de local habilitado</mark> |
+| | III | Atracou em outro navio, ou se aproximou de outro veículo na zona primária, de modo a permitir transbordo sem observar as normas |
+| | IV | Embarcação navegou no porto sem o nome de registro, em tipo destacado e local visível do casco |
+| | VI | Veículo terrestre, em trânsito de mercadoria estrangeira, saiu da rota legal sem motivo justificado |
+| **O veículo levou** | V | Conduzia mercadoria sujeita a perdimento que pertencia ao responsável pela infração |
+| **O dono não pagou** | VII | Multa do transportador não recolhida (ver abaixo) |
+
+**Três travas:**
+
+- **Perda da mercadoria junto:** só nos incisos II, III e VI (§ 1º). Nos demais, perde-se o veículo e a mercadoria segue o seu próprio caminho.
+- **Inciso V:** a responsabilidade do **proprietário** precisa ser demonstrada em procedimento regular (§ 2º). Não basta o veículo ter carregado a mercadoria.
+- **Não chegada ao destino:** conta como desvio de rota legal e extravio (§ 3º), com comunicação à polícia para apurar contrabando ou descaminho (§ 4º).
+
+**Inciso VII: multa que vira perdimento.** O transportador que leva mercadoria sujeita a perdimento, sem identificar o dono ou com volumes que evidenciam a natureza, paga **R$ 15.000,00**. A multa sobe para **R$ 30.000,00** na reincidência com o mesmo veículo ou se ele foi modificado para transportar ou ocultar mercadoria (Lei 10.833, art. 75, *caput* e § 5º).
+
+- **Defesa e recurso:** impugnação em 20 dias (sem ela, revelia) e recurso em 20 dias. São definitivas a decisão de 1ª instância sem recurso no prazo e a de 2ª instância (§§ 3º a 3º-E).
+- **Veículo rodoviário:** fica retido até o recolhimento da multa ou o deferimento da impugnação ou do recurso (§ 1º), e até a decisão final (§ 3º-B).
+- **Alcance:** a multa vale em viagem **doméstica ou internacional** (*caput*).
+- **Conversão:** passados <mark style="background:#fff88f">45 dias</mark> da aplicação da multa ou da ciência da decisão desfavorável definitiva, sem pagamento, a multa **é convertida** em perdimento do veículo (§ 4º).
+- **Relevação:** antes da destinação, mediante **duas vezes** o valor da multa (§ 7º).
+
+⚠️ **RA × lei.** O RA (arts. 648 e 688, VII) diz que o veículo é considerado **abandonado** passados 45 dias. A lei, na redação da Lei 14.651/2023, fala em dano ao Erário e **conversão da multa em perdimento**. Vale a lei. Contar os 45 dias da decisão **definitiva**, não de qualquer decisão.
+
+**Pontos de prova**
+
+- A multa do art. 75 **não se aplica** ao veículo já sujeito ao inciso V do art. 104 do DL 37 (§ 6º).
+- Representado o transportador à autoridade do transporte terrestre, as autorizações de viagem são canceladas e **não se expedem novas por 2 anos** (§§ 8º e 9º).
+
+> [!tip]- Lupa
+> **Ideia:** o veículo pode ser perdido por três razões: o que ele fez, o que ele carregava e a multa que ficou sem pagamento.
+>
+> **Passo a passo:** 1) o fato está nos incisos I a IV ou VI? É conduta do veículo. 2) Era carga de quem infringiu? Inciso V, com prova da responsabilidade do dono. 3) Houve multa do art. 75 sem pagamento? Conte 45 dias da decisão definitiva e veja a conversão.
+>
+> **Exemplo ilustrativo (sem lastro):** um ônibus leva volumes de cigarro sem dono identificado. Multa de R$ 15.000,00. O transportador perde na 1ª instância e não recorre em 20 dias. A decisão fica definitiva ao fim do prazo, e dali correm os 45 dias. Sem pagamento, o ônibus é perdido. Antes da destinação, a relevação custa R$ 30.000,00 (2 × R$ 15.000,00).
+>
+> **Erro clássico:** dizer que a perda do veículo leva sempre a mercadoria junto, ou que o veículo é "abandonado" por falta de pagamento da multa.
+
+#### 4.19 As hipóteses do art. 689 (seção 3)
+
+O art. 689 lista 22 casos de perdimento da mercadoria, todos tratados como dano ao Erário (DL 37, art. 105; DL 1.455, art. 23, *caput* e § 1º). Decorar por número é ruim. Pergunte **em que momento a fraude aparece**.
+
+| Momento | Incisos | O que se exige |
+| --- | --- | --- |
+| **A bordo ou na descarga** | I | Carga ou descarga sem ordem, despacho ou licença escrita da autoridade, ou sem outra formalidade essencial |
+| | II | Sobressalentes e provisões de bordo em desacordo com as necessidades do veículo, da tripulação e dos passageiros |
+| | III | Mercadoria <mark style="background:#fff88f">oculta</mark> a bordo ou na zona primária, por qualquer processo |
+| | IV | Mercadoria a bordo sem registro em manifesto ou documento equivalente |
+| **No documento ou na declaração** | VI | Documento necessário ao embarque ou desembaraço **falsificado ou adulterado**, na importação ou na exportação |
+| | VII | Mercadoria nas condições do VI, <mark style="background:#fff88f">possuída a qualquer título ou fim</mark> |
+| | XII | Estrangeira chegada com falsa declaração de conteúdo (§ 4º: a de documento anterior ao despacho) |
+| | XV | Remessa postal internacional com falsa declaração de conteúdo |
+| | XX | Importada sem licença, quando sua emissão estava vedada ou suspensa |
+| **Na própria mercadoria** | VIII | Característica essencial falsificada ou adulterada que impeça ou dificulte a identificação, ainda que sem efeito tributário ou cambial |
+| | XVIII | Sob fundo falso ou de qualquer modo oculta |
+| | XIX | Atentatória à moral, aos bons costumes, à saúde ou à ordem públicas |
+| **No caminho** | V | Nacional ou nacionalizada, em grande quantidade ou vultoso valor, na zona de vigilância aduaneira, evidentemente destinada à exportação clandestina |
+| | XVI | Fracionada em remessas postais ou encomendas aéreas para iludir tributo, controle ou obter tributação simplificada |
+| | XVII | Em trânsito, com veículo terrestre desviado da rota legal sem motivo justificado |
+| **Depois da entrada** | IX | Estrangeira encontrada ao abandono, sem prova de pagamento dos tributos |
+| | X | Exposta à venda, depositada ou em circulação comercial, sem prova de importação regular |
+| | XI | Já desembaraçada, com tributos pagos em parte por **artifício doloso** |
+| | XIII | Transferida a terceiro, sem pagar tributos, quando desembaraçada com isenção dos arts. 142, 143, 162, 163 e 187 |
+| | XIV | Papel com linha ou marca d'água com quem não é habilitado |
+| | XXI | Considerada abandonada pelo decurso do prazo em recinto alfandegado (art. 642) |
+| **Nas pessoas** | XXII | Ocultação do sujeito passivo, do real vendedor, comprador ou responsável, por **fraude ou simulação**, inclusive interposição fraudulenta |
+
+**Exige intenção?** A regra é a responsabilidade sem culpa (art. 673, parágrafo único). Três incisos trazem o elemento subjetivo no próprio texto:
+
+| Inciso | Elemento |
+| --- | --- |
+| XI | Artifício doloso |
+| XVI | Fim de iludir tributo ou controle |
+| XXII | Fraude ou simulação |
+
+**Falsidade de preço.** O inciso VI alcança a falsidade material e a ideológica, **exceto** a ideológica só quanto ao preço, que gera subfaturamento: aí a sanção é **multa** (art. 703), não perdimento (§ 3º-A). Os documentos necessários ao desembaraço são conhecimento de carga, fatura comercial assinada e comprovante de pagamento de tributos, se exigível (§ 3º-B; art. 553, I a III).
+
+**Transferência (XIII):** propriedade ou cessão de uso, depósito comercial e exposição à venda (§ 5º).
+
+**Interposição.** Presume-se interposição fraudulenta a **não comprovação da origem, da disponibilidade e da transferência dos recursos** empregados (§ 6º; DL 1.455, art. 23, § 2º). A mesma falta de prova leva à inaptidão do CNPJ (Lei 9.430, art. 81, II).
+
+**Mercadoria que sumiu:** multa igual ao valor aduaneiro ou ao preço da nota (§§ 1º e 3º; item 4.3).
+
+**Pontos de prova**
+
+- VII não exige que o possuidor tenha falsificado: basta **possuir** a mercadoria.
+- IX e X punem a **falta de prova** (do pagamento, ou da importação regular).
+
+> [!tip]- Lupa
+> **Ideia:** o perdimento por fraude pune o engano sobre o documento, a mercadoria ou as pessoas. Preço falso sozinho não conta.
+>
+> **Passo a passo:** 1) o que foi falso: papel, coisa ou pessoa? 2) Se foi o preço, é subfaturamento: multa. 3) Se foi o nome de quem opera, veja se os recursos foram comprovados.
+>
+> **Exemplo ilustrativo (sem lastro):** a fatura apresentada troca a descrição das peças para obter alíquota menor, e o preço está certo: a adulteração vai além do preço, inciso VI. Se só o preço estivesse subdeclarado, seria multa de 100% da diferença (art. 703). Se uma empresa de fachada importa com dinheiro de terceiro e não comprova a origem dos recursos, presume-se interposição (XXII, § 6º).
+>
+> **Erro clássico:** aplicar perdimento a toda falsidade de fatura. Quando a falsidade é só de preço, é multa.
+
+#### 4.20 Subfaturamento, consumo, RTU e REPORTO (seção 8)
+
+Cinco multas, quatro bases. Para cada questão, descubra **sobre o quê** a multa incide.
+
+| Pergunta | Multa | Base | Dispositivo |
+| --- | --- | --- | --- |
+| O preço declarado difere do arbitrado ou do efetivamente praticado? | 100% | A **diferença** de preço | Art. 703 |
+| No RTU, a mercadoria declarada não é a importada, ou veio mais quantidade? | 100% | A diferença de preço | Art. 703-A |
+| No RTU, passou do limite de valor ou de quantidade? | 50%, 75% ou 100% | O excesso (ver faixas) | Art. 704-A |
+| Entregou a consumo ou consumiu mercadoria estrangeira irregular? | 100% | O **valor comercial** da mercadoria | Art. 704 |
+| Bem do REPORTO com finalidade diversa, fora do ativo imobilizado ou sem identificação? | 50% | Valor de aquisição no mercado interno **ou** valor aduaneiro | Art. 705 |
+
+**Subfaturamento (art. 703).** O preço pode ser arbitrado quando há fraude, sonegação ou conluio sem como apurar o preço praticado, ou quando faltam documentos obrigatórios e há dúvida sobre o preço (art. 86). A multa vem **sem prejuízo** dos tributos, da multa de ofício e dos acréscimos. Aplica-se também se não há fatura comercial (§ 1º). Se couber multa **e** perdimento, aplica-se só o perdimento (§ 1º-A). Achada depois a fatura falsificada, o inciso VI do art. 689 ainda pode incidir (§ 2º). Base legal: MP 2.158-35, art. 88, parágrafo único.
+
+**RTU (arts. 703-A e 704-A; Lei 11.898/2009, arts. 13 a 17).** As faixas do excesso usam o **limite máximo** como régua:
+
+| Excesso sobre o limite | Multa |
+| --- | ---: |
+| Até 20% | 50% |
+| Mais de 20% até 50% | 75% |
+| Mais de 50% | 100% |
+
+- O limite é verificado no trimestre, no semestre ou no ano-calendário (§ 1º).
+- Excesso de valor: a base é a diferença entre o preço total e o limite. Excesso de quantidade: o preço das unidades que passaram do limite (§ 2º).
+- Várias condutas nos arts. 703-A e 704-A: aplica-se só a **multa maior** (art. 703-A, § 2º; art. 704-A, § 3º).
+- A multa do inciso I do art. 703-A não incide se a mercadoria estiver sujeita ao perdimento do art. 689, XII (§ 1º).
+- Nada disso afasta tributos, outras penalidades e a representação fiscal para fins penais.
+
+**Consumo (art. 704).** Alcança quem entrega a consumo ou consome mercadoria estrangeira introduzida clandestinamente, importada irregular ou fraudulentamente, ou que circulou no estabelecimento sem registro da declaração ou sem nota fiscal ou guia de licitação. Se este Decreto tipifica a conduta de forma mais específica, a regra geral cede (parágrafo único). Base: Lei 4.502/1964, art. 83, I.
+
+**REPORTO (art. 705).** A multa é de **50%**, e a base é o valor de **aquisição no mercado interno ou** o valor aduaneiro (Lei 11.033/2004, art. 14, § 11). Os tributos suspensos e os acréscimos continuam devidos (§ 12).
+
+⚠️ **Vigência.** A LC 214/2025, art. 542, XII, revoga a partir de **1º/1/2027** o art. 81 da MP 2.158-35, entre outros dispositivos dela. A lista **não** inclui os arts. 67 e 88, de modo que a relevação de 1% do perdimento (item 4.4) e a base do subfaturamento seguem.
+
+**Pontos de prova**
+
+- No RTU, a multa por excesso e a do art. 703-A não se somam: vale a maior.
+- No consumo, a base é o valor comercial; no subfaturamento, apenas a diferença.
+- Perdimento e multa do art. 703 não coexistem para a mesma conduta.
+
+> [!tip]- Lupa
+> **Ideia:** o percentual quase sempre é 100%. O que muda a resposta é a base.
+>
+> **Passo a passo:** 1) é preço, excesso, consumo ou bem de regime? 2) escolha a base. 3) aplique o percentual da hipótese. 4) some os tributos.
+>
+> **Exemplo ilustrativo (sem lastro, limite hipotético):** habilitado ao RTU com limite de R$ 10.000,00 no trimestre importa R$ 13.000,00. O excesso é de R$ 3.000,00, ou 30% do limite: faixa de 75%. A multa é 75% × R$ 3.000,00 = R$ 2.250,00. Em outra operação comum, declara-se preço de R$ 80.000,00 e o preço praticado era de R$ 100.000,00: a multa é 100% × R$ 20.000,00 = R$ 20.000,00, além dos tributos sobre a diferença. Se uma loja vende produtos estrangeiros irregulares de valor comercial R$ 30.000,00, a multa é de R$ 30.000,00.
+>
+> **Erro clássico:** calcular o REPORTO só sobre o valor aduaneiro, ou aplicar o percentual do RTU sobre o preço total em vez do excesso.
+
+#### 4.21 Sanções a intervenientes (seção 17)
+
+Aqui o que se perde é o **direito de operar**, não a mercadoria. Intervenientes são importador, exportador, beneficiário de regime, despachante e ajudantes, transportador, agente de carga, operador de transporte multimodal, operador portuário, depositário, administrador de recinto, perito e qualquer pessoa com relação, direta ou indireta, com a operação (Lei 10.833, art. 76, § 2º).
+
+**Escada da lei (art. 76):**
+
+| Degrau | Quando | Efeito |
+| --- | --- | --- |
+| **Advertência** (I) | Falha operacional: trânsito com atraso contumaz ("c"); documento ou ato que prejudique identificar ou quantificar a mercadoria ("d" e "e"); consolidação irregular de carga que altere o tratamento tributário ou aduaneiro ("g"); atraso na prestação de informações por mais de 3 vezes no mês ("h"); descumprimento de requisito de regime ou recinto ("i"); documentos não apresentados em boa ordem ("j"); outras obrigações de controle aduaneiro ("k") | Anotação no registro |
+| **Suspensão** (II) | <mark style="background:#fff88f">Reincidência</mark> em conduta já advertida; atuar para quem está suspenso; delegar ato privativo a quem não é habilitado; <mark style="background:#fff88f">agressão ou desacato</mark> à autoridade | <mark style="background:#fff88f">Até 12 meses</mark> |
+| **Cassação ou cancelamento** (III) | Suspensões que somem mais de 12 meses em 3 anos; atuar para quem foi cassado; exercer atividade vedada; ato que embarace a fiscalização; sentença transitada por crime contra a administração pública ou a ordem tributária; ação dolosa para subtrair mercadoria ao controle | Reinscrição só após 2 anos |
+
+**Reincidência (§ 5º):** nova infração pela mesma conduta em **365 dias** da aplicação da sanção, **ou** falha que seguiu sem correção **um mês** depois da advertência, quando a conduta admitir regularização.
+
+**Gravar:** 12 meses (suspensão), 3 anos (soma de suspensões), 365 dias e 1 mês (reincidência), 5 anos (a anotação é cancelada, contados de sua efetivação), 2 anos (voltar a pedir inscrição) (§§ 1º, 5º e 6º).
+
+**Rito (§§ 9º a 13):** auto de infração com termo de constatação; impugnação em **20 dias**, sem a qual há revelia e aplicação imediata; remessa a julgamento em 15 dias; recurso em **30 dias** à autoridade superior, que decide em instância final. Anotação no registro só após decisão definitiva. Quem aplica: o titular da unidade que apurou, na advertência e na suspensão; a autoridade que habilita, na cassação (§ 8º).
+
+⚠️ **RA × lei.** O art. 735 do RA reproduz texto anterior à Lei 13.043/2014. Onde divergem, vale a lei:
+
+| Ponto | RA, art. 735 | Lei 10.833, art. 76 |
+| --- | --- | --- |
+| Agressão ou desacato | Cassação (III, "e") | <mark style="background:#fff88f">Suspensão</mark> (II, "f") |
+| Documentos não apresentados em boa ordem | Suspensão (II, "c") | <mark style="background:#fff88f">Advertência</mark> (I, "j") |
+| Segurança fiscal em local alfandegado e registro de entrada ou saída | Hipóteses próprias de advertência (I, "a" e "b") | Alíneas revogadas; a conduta só entra pela regra residual (I, "k") |
+| Reincidência | 5 anos da aplicação definitiva | 365 dias ou 1 mês sem sanar (§ 5º) |
+
+**Três regimes com sanção própria:**
+
+| Regime | Sanção | Base |
+| --- | --- | --- |
+| **RTU** (Paraguai) | Suspensão de **3 meses** por 2 estouros do limite em 2 anos, venda sem nota ou perdimento decidido. Exclusão se sair do Simples, somar mais de 6 meses de suspensão em 3 anos, atuar por microempresa excluída ou importar item fora da lista. Nova adesão só após **3 anos** | RA, art. 735-A (Lei 11.898, art. 12) |
+| **Papel imune** | Cancelamento do registro especial, inclusive por destinação não comprovada ou uso diverso. Só nesses dois casos, veda-se novo registro por **5 anos-calendário** (também à empresa que tenha os envolvidos no quadro societário) | RA, art. 735-B (Lei 11.945, art. 2º) |
+| **Recinto alfandegado** | Advertência por falha de requisito técnico; suspensão na reincidência, até cumprir a exigência | RA, art. 735-C (Lei 12.350, art. 37) |
+
+No recinto, o RA conta a reincidência só em 365 dias; a lei acrescenta o mês sem sanar (conferir literal). A multa diária do art. 728 do RA, se a falha continua, pode ser reduzida em 75% por compromisso de ajuste (Lei 12.350, art. 37, § 2º; conferir literal).
+
+**Pontos de prova**
+
+- Atraso na chegada só gera advertência se for **contumaz**: mais de 20% das operações de trânsito do mês, e mais de 5 operações no total (§ 3º).
+- Suspenso, cassado ou cancelado não entra em local sob controle aduaneiro sem autorização do titular da unidade (§ 7º).
+- As sanções não afastam tributo, outras penalidades nem a representação para fins penais (§ 15).
+
+> [!tip]- Lupa
+> **Ideia:** a sanção sobe com a repetição e com a gravidade; o prazo e o rito mudam com o degrau.
+>
+> **Passo a passo:** 1) é falha operacional? Advertência. 2) Repetiu em 365 dias, ou não corrigiu em um mês? Suspensão. 3) Houve embaraço à fiscalização, condenação por crime ou subtração ao controle? Cassação. 4) Confira o regime próprio (RTU, papel imune, recinto), que tem lista e prazos seus.
+>
+> **Exemplo ilustrativo (sem lastro):** um depositário recebe advertência em 10 de janeiro por não apresentar documentos em boa ordem. Em 20 de novembro do mesmo ano repete a conduta: são 314 dias, dentro de 365. É reincidente, e a suspensão chega a 12 meses. Se tivesse repetido em 15 de janeiro do ano seguinte (370 dias), não seria reincidente por esse critério.
+>
+> **Erro clássico:** copiar o RA para "agressão a autoridade" (cassação) e para "5 anos de reincidência". A lei tem outra regra.
 
 ## 5. Questões inéditas (estilo FGV)
 
@@ -620,6 +850,8 @@ As afirmativas são, respectivamente,
 - [ ] **Cessão de nome e CNPJ:** a Lei 11.488, art. 33, parágrafo único, afasta o art. 81 da Lei 9.430. O art. 81, IV, na redação de 2021, prevê inaptidão para quem opera por terceiro com o fim de acobertar. Verificar como a Receita concilia.
 - [ ] **Sanções da Lei 5.025 fora do RA:** a lei prevê proibição de exportar e outras medidas (arts. 66 a 68). Ver se ainda são aplicadas antes de citar.
 - [ ] **Hipóteses do DL 37, art. 169, fora do RA:** sub e superfaturamento (100% da diferença) e outras. Ver a relação com a multa do art. 703.
+- [ ] **Seções 4.17 a 4.21 (conferir literal):** DL 37, art. 96, IV (proibição de transacionar), Lei 12.350, art. 37, §§ 1º e 2º (1 mês sem sanar; redução de 75% da multa diária) e Lei 10.637, art. 27 não estão no cofre; o texto vem do RA e do roteiro.
+- [ ] **Limites do RTU:** os valores máximos ficam em ato normativo; o exemplo da 4.20 usa limite hipotético.
 - [ ] **Texto literal das leis lidas só no site:** salvar as páginas no cofre antes de gravar, em especial DL 37, MP 2.158-35, Lei 5.025, Lei 11.898 e Lei 12.350.
 
 ### Decisões para o dono
@@ -630,6 +862,6 @@ As afirmativas são, respectivamente,
 4. **Ordem nova:** aprova as seis partes? Se for para a nota, os nomes dos `###` devem ficar, porque outras notas apontam para eles. Aí a ordem nova vira um índice no topo.
 5. **Links para a multa de 1%:** *P2 - Comércio Internacional* (linhas 2519 e 2615) e a ficha 07 de Classificação Fiscal remetem a ela como penalidade em vigor. Ajustar junto.
 6. **Pontos do RA sem lei (moeda):** no material de venda, mostrar o conflito, como no rascunho, ou só a lei? Recomendo mostrar em quadro curto.
-7. **Pesadas:** escrever na ordem R2, R5, R3, R4 e R1. R2 e R5 têm regra desatualizada.
+7. **Pesadas:** escritas em 22/12/2026 (4.17 a 4.21). Resta aprovar antes de gravar na nota.
 
 Reescrever a partir da lei reduz a dependência do curso, mas isto não é parecer jurídico. A dúvida sobre direito autoral é para um advogado.

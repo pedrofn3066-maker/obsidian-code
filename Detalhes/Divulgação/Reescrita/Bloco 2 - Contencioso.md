@@ -1,35 +1,39 @@
 # Bloco 2: Contencioso aduaneiro (proposta de reescrita)
 
-Proposta de 22/12/2026 sobre o `## Contencioso aduaneiro` de [[P2 - Legislação Aduaneira]] (L7649 a L8333). Nada foi gravado na nota. *Verificação de origem não preferencial* ficou fora, porque já está pronta. Não é parecer jurídico.
+Proposta de 22/12/2026 sobre o `## Contencioso aduaneiro` de [[P2 - Legislação Aduaneira]]. Segunda etapa no mesmo dia: as 5 seções que eram roteiro ganharam texto. A reescrita não foi gravada na nota. *Verificação de origem não preferencial* ficou fora, porque já está pronta. Não é parecer jurídico.
 
 ## 1. Resumo
 
-- **12 seções:** 7 com rascunho completo (6 leves e 1 que só precisava confirmar a origem) e 5 pesadas com roteiro.
+- **12 seções, todas com rascunho completo:** 7 da primeira etapa e 5 da segunda (4.2, 4.3, 4.6, 4.10 e 4.12).
 - **Origem confirmada:** *Procedimento simplificado e retenção* sai inteira do DL 1.455/1976, do RA e da Portaria MF 159/2010. Mesmo assim, há rascunho novo.
-- **Texto literal da nota:** comparado por script com as cópias oficiais. 186 de 188 linhas batem; as outras 2 (L7688 e L8122) são resumo de parágrafos revogados e reticências, não erro.
-- **8 divergências ou omissões** entre a nota e a norma (tabela abaixo).
-- **3 normas que estavam "só pelo PDF" foram lidas na fonte oficial:** Portaria Normativa MF 1.005/2023, IN RFB 2.057/2021 e IN RFB 2.058/2021. A vigência da LC 236/2026 também foi conferida.
-- **Pendências:** 6. **Decisões suas:** 5 (seção 6).
+- **Texto literal da nota:** comparado por script com as cópias oficiais. 186 de 188 linhas batem (primeira etapa); as outras 2 são resumo de parágrafos revogados e reticências, não erro.
+- **12 divergências ou omissões** entre a nota e a norma (tabela abaixo). As de número 1, 2 e 4 já foram corrigidas na nota.
+- **3 normas que estavam "só pelo PDF" foram lidas na fonte oficial:** Portaria Normativa MF 1.005/2023, IN RFB 2.057/2021 e IN RFB 2.058/2021. A Lei 14.651, a MP 2.158-35, a LC 236 e o Decreto 11.428, que na primeira etapa vieram por resumo automático, agora foram lidos no texto do Planalto.
+- **Pendências:** 6 abertas e 1 resolvida. **Decisões suas:** 5 (seção 6).
 
 ### Divergências entre a nota e a norma
 
-| # | Linha | O que a nota diz | O que a norma diz | Tipo |
+| # | Seção da nota | O que a nota diz | O que a norma diz | Tipo |
 | --- | --- | --- | --- | --- |
-| 1 | L7843 | Multa de R$ 30.000 "na reincidência com o mesmo veículo ou com veículo modificado" | São duas hipóteses separadas: reincidência com o mesmo veículo **ou** modificação do veículo. A modificação não exige reincidência (Lei 10.833, art. 75, § 5º, I e II) | Erro |
-| 2 | L7850 | Veículo achado "antes dos 45 dias" é retido | O marco é outro: antes do **recolhimento da multa ou da decisão favorável** ao transportador (RA, art. 781, §§ 4º e 10) | Erro |
-| 3 | L8065 | Consulta sobre situação futura é ineficaz, por ser "em tese" | Fato futuro **pode** ser consultado, com prova do vínculo e da possibilidade efetiva (IN 2.058, arts. 13, § 1º, e 20; IN 2.057, art. 14, par. ún.). Ineficaz é a consulta em tese, sobre fato genérico (IN 2.058, art. 27, II) | Erro |
-| 4 | L7806 | O perdimento de moeda é aplicado pela RFB, com competência delegável (RA, art. 777) | Aplica o **Auditor-Fiscal**, por auto de infração (Lei 14.286, art. 14, § 5º). O art. 89 da MP 2.158-35, base dos arts. 777, 779 e 780 do RA, foi **revogado** (Lei 14.651, art. 5º, II) | Desatualizado |
-| 5 | L7678 | Destinação só depois da revelia ou da 1ª instância desfavorável | Falta a exceção: perecíveis, inflamáveis, deteriorados, cigarros e outros podem ser destinados **logo após a apreensão** (DL 1.455, arts. 27-C, § 2º, e 29, § 1º, II) | Omissão |
-| 6 | L8084 | Mudança de entendimento só alcança fatos posteriores | É a letra da Lei 9.430, art. 48, § 12, mas na consulta de interpretação a orientação **mais favorável** alcança também o período anterior (IN 2.058, art. 26). A IN 2.057, art. 25, não traz essa ressalva | Omissão |
-| 7 | L8142 | Vigência da LC 236/2026 "pendente" | Em vigor desde a publicação, DOU de 04/09/2026, edição extra (art. 3º) | Desatualizado |
-| 8 | L8158 | Quem fixa a salvaguarda é a CAMEX | Dentro da CAMEX, o órgão é o **Comitê-Executivo de Gestão** (Decreto 11.428/2023, art. 6º, VI) | Impreciso |
+| 1 | Multa do transportador | Multa de R$ 30.000 "na reincidência com o mesmo veículo ou com veículo modificado" | São duas hipóteses separadas: reincidência com o mesmo veículo **ou** modificação do veículo. A modificação não exige reincidência (Lei 10.833, art. 75, § 5º, I e II) | Erro (já corrigido) |
+| 2 | Multa do transportador | Veículo achado "antes dos 45 dias" é retido | O marco é outro: antes do **recolhimento da multa ou da decisão favorável** ao transportador (RA, art. 781, §§ 4º e 10) | Erro (já corrigido) |
+| 3 | Consulta ineficaz (lupa, "O erro clássico") | Consulta sobre situação futura é ineficaz, por ser "em tese" | Fato futuro **pode** ser consultado, com prova do vínculo e da possibilidade efetiva (IN 2.058, arts. 13, § 1º, e 20; IN 2.057, art. 14, par. ún.). Ineficaz é a consulta em tese, sobre fato genérico (IN 2.058, art. 27, II) | Erro |
+| 4 | Processo de perdimento de moeda | O perdimento de moeda é aplicado pela RFB, com competência delegável (RA, art. 777) | Aplica o **Auditor-Fiscal**, por auto de infração (Lei 14.286, art. 14, § 5º). O art. 89 da MP 2.158-35, base dos arts. 777, 779 e 780 do RA, foi **revogado** (Lei 14.651, art. 5º, II) | Desatualizado (já corrigido) |
+| 5 | Processo de perdimento de mercadoria e de veículo ("Revelia") | Destinação só depois da revelia ou da 1ª instância desfavorável | Falta a exceção: perecíveis, inflamáveis, deteriorados, cigarros e outros podem ser destinados **logo após a apreensão** (DL 1.455, arts. 27-C, § 2º, e 29, § 1º, II) | Omissão |
+| 6 | Consulta: instância única ("Mudança de entendimento") | Mudança de entendimento só alcança fatos posteriores | É a letra da Lei 9.430, art. 48, § 12, mas na consulta de interpretação a orientação **mais favorável** alcança também o período anterior (IN 2.058, art. 26). A IN 2.057, art. 25, não traz essa ressalva | Omissão |
+| 7 | Consulta: instância única (callout "Pendente") | Vigência da LC 236/2026 "pendente" | Em vigor desde a publicação, DOU de 04/09/2026, edição extra (art. 3º) | Desatualizado |
+| 8 | Salvaguardas ("Quem fixa") | Quem fixa a salvaguarda é a CAMEX | Dentro da CAMEX, o órgão é o **Comitê-Executivo de Gestão** (Decreto 11.428/2023, art. 6º, VI) | Impreciso |
+| 9 | Salvaguardas | Não diz que a medida atinge o produto de qualquer origem nem a exclusão de país em desenvolvimento | Decreto 1.488, arts. 5º e 12 (3% e 9%) | Omissão |
+| 10 | Direitos antidumping: conceito ("Direito compensatório") | "A isenção de tributos indiretos na exportação não é subsídio", segundo o PDF | Só até o valor devido, e para imposto que recai sobre o similar no consumo interno. Inclui devolução e remissão (Decreto 10.839, art. 9º, I, "b") | Impreciso |
+| 11 | Consulta: instância única ("INs, segundo o PDF") | A Cosit profere a solução em todos os casos | A solução **vinculada** pode sair das Disit (IN 2.058, art. 34) | Impreciso |
+| 12 | Consulta: instância única ("Representação") | Não registra a troca de verbo | Lei: o servidor **deverá** representar (Lei 9.430, art. 48, § 9º). INs: **poderá** (IN 2.058, art. 37; IN 2.057, art. 36) | Omissão |
 
 **Ajustes menores:**
 
-- L7773: "até dobrar" interpreta a lei, que diz "aumentar em até 2 (duas) vezes".
-- L7682: "liminar" estreita o RA, art. 775, que fala em **decisão judicial não transitada em julgado**.
-- L7908: o efeito suspensivo do recurso do interveniente está só no RA, art. 783, § 5º. A Lei 10.833, art. 76, não o menciona.
-- L8077: a Cosit não assina todas as soluções. A **vinculada**, que repete entendimento já firmado, pode sair das Disit (IN 2.058, art. 34).
+- *Procedimento simplificado*: "até dobrar" interpreta a lei, que diz "aumentar em até 2 (duas) vezes".
+- *Processo de perdimento*: "liminar" estreita o RA, art. 775, que fala em **decisão judicial não transitada em julgado**.
+- *Sanções aos intervenientes*: o efeito suspensivo do recurso do interveniente está só no RA, art. 783, § 5º. A Lei 10.833, art. 76, não o menciona.
+- *Direitos antidumping: conceito*: a margem relativa, que está "segundo o PDF", tem base no Decreto 8.058, art. 31, § 1º.
 
 ### Fontes lidas
 
@@ -39,12 +43,13 @@ Proposta de 22/12/2026 sobre o `## Contencioso aduaneiro` de [[P2 - Legislação
 | Lei 14.286/2021 | `inbox/RFB/fontes-oficiais/` |
 | Portaria Normativa MF 1.005/2023 (alterada pelas 1.254/2024, 277/2025 e 1.967/2025) | https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/133021, lida em 22/12/2026 |
 | IN RFB 2.058/2021 (interpretação) | https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/122079, lida em 22/12/2026 |
-| IN RFB 2.057/2021 (classificação de mercadorias) | https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/122078, lida em 22/12/2026 (até o art. 35) |
+| IN RFB 2.057/2021 (classificação de mercadorias) | https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/122078, lida em 22/12/2026 |
 | Portaria MF 159/2010 (abandono, rito simplificado) | https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/24049, lida em 22/12/2026 |
-| Lei 14.651/2023, arts. 4º a 6º | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14651.htm, 22/12/2026 (leitura por resumo automático) |
-| MP 2.158-35/2001, arts. 68 e 89 | https://www.planalto.gov.br/ccivil_03/mpv/2158-35.htm, 22/12/2026 (idem) |
-| LC 236/2026, art. 3º | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp236.htm, 22/12/2026 (idem) |
-| Decreto 11.428/2023, arts. 3º, VII, e 6º, VI | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11428.htm, 22/12/2026 (idem) |
+| Lei 14.651/2023, arts. 4º a 6º | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14651.htm, lida em 22/12/2026 |
+| MP 2.158-35/2001, arts. 68 e 89 | https://www.planalto.gov.br/ccivil_03/mpv/2158-35.htm, lida em 22/12/2026 |
+| LC 236/2026, arts. 1º (CTN, art. 107) e 3º | https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp236.htm, lida em 22/12/2026 |
+| Decreto 11.428/2023, arts. 3º, VII, e 6º, VI | https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/D11428.htm, lida em 22/12/2026 |
+| Acordo sobre Salvaguardas da OMC, arts. 2, 6, 7 e 9 (texto oficial em inglês) | https://www.wto.org/english/docs_e/legal_e/25-safeg_e.htm, lido em 22/12/2026 |
 
 ## 2. Tabela de distribuição
 
@@ -52,20 +57,20 @@ Os headings atuais ficam como estão, porque outras notas apontam para eles.
 
 | # | Localizador | Assunto | Destino (seção atual) | Ação | Recurso | Ponte |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | RA, arts. 768, 769 e 570, §§ 2º e 3º; Decreto 70.235, arts. 15, 25 e 33 | O que vira crédito e vai para o PAF | Exigência do crédito (L7947) | Reescrever (rascunho) | Quadro PAF × perdimento | Interrupção do despacho; Multas do art. 689, § 1º |
-| 2 | RA, arts. 793 e 794 | Suspeita, indício e retenção | Procedimento simplificado e retenção (L7766) | Reescrever (rascunho); origem confirmada | Quadro suspeita × indício × prova | Perdimento da mercadoria |
+| 1 | RA, arts. 768, 769 e 570, §§ 2º e 3º; Decreto 70.235, arts. 15, 25 e 33 | O que vira crédito e vai para o PAF | Exigência do crédito | Reescrever (rascunho) | Quadro PAF × perdimento | Interrupção do despacho; Multas do art. 689, § 1º |
+| 2 | RA, arts. 793 e 794 | Suspeita, indício e retenção | Procedimento simplificado e retenção | Reescrever (rascunho); origem confirmada | Quadro suspeita × indício × prova | Perdimento da mercadoria |
 | 3 | DL 1.455, art. 27, §§ 5º a 7º; Portaria MF 159/2010 | Rito do abandono de pequeno valor | idem | Reescrever (rascunho) | Passo a passo | Abandono (RA, arts. 644 a 648) |
-| 4 | DL 1.455, arts. 27 a 27-E e 29, § 1º; Portaria 1.005/2023; RA, arts. 775 e 776 | Rito comum do perdimento | Processo de perdimento (L7670) | Reescrever (roteiro) | Linha do tempo; RA antigo × lei | Destinação de mercadorias |
-| 5 | Lei 14.286, art. 14; DL 1.455, art. 27-F; RA, art. 778 | Perdimento de moeda | Processo de perdimento de moeda (L7803) | Reescrever (rascunho) | Quadro RA × lei | Perdimento de moeda (RA, art. 700) |
+| 4 | DL 1.455, arts. 27 a 27-E e 29, § 1º; Portaria 1.005/2023; RA, arts. 775 e 776 | Rito comum do perdimento | Processo de perdimento | Reescrever (rascunho) | Linha do tempo; RA antigo × lei | Destinação de mercadorias |
+| 5 | Lei 14.286, art. 14; DL 1.455, art. 27-F; RA, art. 778 | Perdimento de moeda | Processo de perdimento de moeda | Reescrever (rascunho) | Quadro RA × lei | Perdimento de moeda (RA, art. 700) |
 | 6 | RA, art. 780 | Moeda retida antes de 27/08/2001 | idem | Apagar | Regra de transição antiga, com base legal revogada | — |
-| 7 | Lei 10.833, art. 75; RA, arts. 731, 739 e 781 | Multa do transportador e veículo | Multa do transportador (L7840) | Reescrever (rascunho) | Quadro dos prazos | Perdimento do veículo |
-| 8 | Lei 10.833, art. 76, §§ 1º e 8º a 13; RA, arts. 782 e 783 | Sanção ao interveniente | Processo das sanções (L7898) | Reescrever (rascunho) | Quadro de ritos | Intervenientes e sanções |
-| 9 | Decreto 70.235, arts. 46 a 51; IN 2.058, arts. 2º a 26; IN 2.057, arts. 13 a 25; CTN, art. 161, § 2º | Consulta: quem pode e o que ela protege | Consulta: legitimados (L7980) | Reescrever (roteiro) | Protege × não protege | Acréscimos legais |
-| 10 | Decreto 70.235, art. 52; IN 2.058, art. 27; IN 2.057, arts. 26 e 27 | Consulta sem efeito | Consulta ineficaz (L8031) | Reescrever (rascunho) | Agrupamento pelo motivo; futuro × em tese | Termo de início |
-| 11 | Lei 9.430, arts. 48 a 50; IN 2.058, arts. 29 a 40; CTN, art. 107, §§ 2º e 3º | O que acontece com a resposta | Consulta: instância única (L8070) | Reescrever (roteiro) | Lei × IN; dois prazos de 30 dias | LC 236 em Direito Tributário |
-| 12 | RA, arts. 770 a 773; Decreto 1.488, arts. 1º a 12; Decreto 11.428, art. 6º, VI | Salvaguardas | Salvaguardas (L8152) | Reescrever (roteiro) | Provisória × definitiva | Defesa comercial |
-| 13 | RA, arts. 784 e 785; Lei 9.019, arts. 1º, 4º a 6º e 10; Decretos 8.058 e 10.839 | Antidumping e compensatório: o que são | Direitos antidumping: conceito (L8221) | Reescrever (roteiro) | Quadro das três defesas | Defesa comercial |
-| 14 | Lei 9.019, arts. 2º, 3º, 7º a 9º; RA, arts. 717 e 786 a 789 | Antidumping e compensatório: cobrança | Antidumping: provisórios (L8278) | Reescrever (rascunho) | Quadro dos prazos | Decadência e prescrição |
+| 7 | Lei 10.833, art. 75; RA, arts. 731, 739 e 781 | Multa do transportador e veículo | Multa do transportador | Reescrever (rascunho) | Quadro dos prazos | Perdimento do veículo |
+| 8 | Lei 10.833, art. 76, §§ 1º e 8º a 13; RA, arts. 782 e 783 | Sanção ao interveniente | Processo das sanções | Reescrever (rascunho) | Quadro de ritos | Intervenientes e sanções |
+| 9 | Decreto 70.235, arts. 46 a 51; IN 2.058, arts. 2º a 26; IN 2.057, arts. 13 a 25; CTN, art. 161, § 2º | Consulta: quem pode e o que ela protege | Consulta: legitimados | Reescrever (rascunho) | Protege × não protege | Acréscimos legais |
+| 10 | Decreto 70.235, art. 52; IN 2.058, art. 27; IN 2.057, arts. 26 e 27 | Consulta sem efeito | Consulta ineficaz | Reescrever (rascunho) | Agrupamento pelo motivo; futuro × em tese | Termo de início |
+| 11 | Lei 9.430, arts. 48 a 50; IN 2.058, arts. 29 a 40; CTN, art. 107, §§ 2º e 3º | O que acontece com a resposta | Consulta: instância única | Reescrever (rascunho) | Lei × IN; dois prazos de 30 dias | LC 236 em Direito Tributário |
+| 12 | RA, arts. 770 a 773; Decreto 1.488, arts. 1º a 12; Decreto 11.428, art. 6º, VI | Salvaguardas | Salvaguardas | Reescrever (rascunho) | Provisória × definitiva | Defesa comercial |
+| 13 | RA, arts. 784 e 785; Lei 9.019, arts. 1º, 4º a 6º e 10; Decretos 8.058 e 10.839 | Antidumping e compensatório: o que são | Direitos antidumping: conceito | Reescrever (rascunho) | Quadro das três defesas | Defesa comercial |
+| 14 | Lei 9.019, arts. 2º, 3º, 7º a 9º; RA, arts. 717 e 786 a 789 | Antidumping e compensatório: cobrança | Antidumping: provisórios | Reescrever (rascunho) | Quadro dos prazos | Decadência e prescrição |
 | 15 | Textos literais do bloco | Citações da lei | Onde estão | Preservar, com acréscimos | Incluir Lei 14.286, art. 14, §§ 1º, 3º e 5º, e DL 1.455, art. 29, § 1º | — |
 | 16 | Callouts *Fonte e data* e *Cobrado em prova*; toda menção `p. N` | Lastro e questões do curso | Topo do `##` e das seções | Apagar da versão à venda | — | — |
 | 17 | Itens sem fonte conferida | Ver seção 6 | — | Pendência | — | — |
@@ -92,7 +97,7 @@ O critério é **o que a Aduana faz**. Na prova, identificar o verbo já indica 
 | Multa do transportador | Lei 10.833, art. 75 | 20 dias (§ 3º) | 20 dias (§ 3º-D) | O veículo continua retido (§ 3º-B) |
 | Advertência, suspensão, cancelamento, cassação | Lei 10.833, art. 76 | 20 dias (§ 10) | **30 dias** (§ 13) | Sim (RA, art. 783, § 5º) |
 
-## 4. Rascunhos e roteiros
+## 4. Rascunhos
 
 ### Parte A: cobrar
 
@@ -118,31 +123,110 @@ Entram nesse caminho:
 | 1ª instância | Delegacia de Julgamento, colegiada (art. 25, I) | Um Auditor-Fiscal do Cejul (Portaria 1.005, art. 13) |
 | 2ª instância | CARF, paritário (art. 25, II) | Câmara Recursal do Cejul, só de Auditores-Fiscais (Portaria 1.005, arts. 4º, II, e 5º, II) |
 
-⚠️ Os dois prazos usam o número 20, mas só o do PAF é em dias úteis, pela LC 227/2026. No Cejul, a contagem segue o art. 5º do Decreto 70.235 (Portaria 1.005, art. 43), que adota dias corridos salvo regra em contrário.
+⚠️ Os dois prazos usam o número 20, mas só o Decreto 70.235 escreve **úteis**, pela LC 227/2026. O DL 1.455 diz apenas "20 (vinte) dias".
 
 *Exemplo ilustrativo (sem lastro):* a fiscalização decide pelo perdimento de um lote de relógios, mas o importador já vendeu tudo. Não há o que apreender. A cobrança passa a ser a multa do valor aduaneiro, e a defesa vai para a Delegacia de Julgamento, não para o Cejul.
 
-#### 4.2 Salvaguardas (roteiro, seção pesada)
+#### 4.2 Salvaguardas (rascunho)
 
-1. **Pergunta de abertura:** o problema é a quantidade importada, sem prática desleal? Aumento absoluto ou em relação à produção nacional, com prejuízo grave ou ameaça (RA, art. 770, I; Decreto 1.488, art. 1º).
-2. **Definições da norma:** prejuízo grave, ameaça e indústria doméstica (Decreto 1.488, art. 6º). Outros fatores de dano não se atribuem às importações (art. 7º, § 2º).
-3. **Não escolhe país:** vale para o produto, qualquer que seja a origem (art. 5º). Exceção para país em desenvolvimento com até 3% das importações, se os países nessa faixa não passarem, juntos, de 9% (art. 12). A nota atual não traz nenhum dos dois pontos.
-4. **Quem faz o quê:** a Secex investiga (art. 2º, § 1º). Quem fixa é a CAMEX (RA, art. 771, par. ún.), pelo Comitê-Executivo de Gestão (Decreto 11.428, art. 6º, VI). Avisar que o Decreto 1.488, art. 2º, ainda fala em dois Ministros.
-5. **Quadro provisória × definitiva:** 200 dias, só adicional à TEC, restituição se improcedente (art. 4º, §§ 1º a 4º); definitiva por adicional ou restrição quantitativa (art. 8º). A cota, em regra, não fica abaixo da média dos últimos três anos representativos (art. 8º, § 1º).
-6. **Linha do tempo:** 4 anos; extensão; teto de 10 (art. 9º, §§ 1º a 3º); liberalização acima de 1 ano (§ 4º); exame da Secex se passar de 3 anos (§ 5º); intervalo de 2 anos ou metade da duração (§§ 8º e 9º); reaplicação excepcional por até 180 dias (§ 10).
-7. **Natureza:** partir do texto, "elevação no imposto de importação" (RA, art. 770, I) e "créditos tributários" (art. 769), sem citar o curso.
-8. **Não usar:** a escala "4 + 4, mais 2 para país em desenvolvimento", até conferir no Acordo sobre Salvaguardas.
+A salvaguarda responde a um **excesso de importação**, não a uma trapaça. O exportador pode estar vendendo a preço justo e, mesmo assim, a medida cabe. Ela dá tempo para a indústria nacional se ajustar.
 
-#### 4.3 Antidumping e compensatório: o que são (roteiro, seção pesada)
+**Três condições** (RA, art. 770, I; Decreto 1.488/1995, arts. 1º e 7º, § 1º):
 
-1. **Dois alvos:** dumping compara preços da exportação e do mercado interno do exportador (RA, art. 784, I); direito compensatório reage a subsídio (art. 784, III).
-2. **Margem:** valor normal menos preço de exportação (Decreto 8.058, art. 25), com comparação justa (art. 22). A "margem relativa" da nota só entra se houver dispositivo; o art. 25 define apenas a diferença. Exemplo numérico novo.
-3. **Limite e menor direito:** nunca acima da margem (Decreto 8.058, art. 78, § 2º); em regra, menor que ela se bastar para eliminar o dano (§ 1º), com as exceções do § 3º.
-4. **O que não é subsídio:** isenção, para o produto exportado, de imposto que incide sobre o similar no consumo interno (Decreto 10.839, art. 9º, I, "b"). A nota trazia isso "segundo o PDF"; agora há fonte.
-5. **Natureza:** cobrança independente das obrigações tributárias (Lei 9.019, art. 1º, par. ún.) e receita classificada como **originária** (art. 10). É argumento legal melhor que o do curso.
-6. **Quem faz o quê:** Secex apura (art. 5º); CAMEX fixa (art. 6º), pelo Comitê-Executivo de Gestão; compromisso perante a Secex e homologado pela CAMEX (art. 4º). Em defesa comercial, o Conselho Estratégico julga recurso contra decisão do Comitê (Decreto 11.428, art. 3º, VII).
-7. **Sem dupla medida** para a mesma situação de dumping ou de subsídio à exportação (Decretos 8.058, art. 1º, § 2º, e 10.839, art. 2º, § 2º). Extensão contra prática elisiva (Lei 9.019, art. 10-A).
-8. **Quadro das três defesas:** causa, dano exigido, forma e natureza.
+1. a importação do produto **cresce**, em números absolutos ou em comparação com a produção nacional;
+2. a indústria doméstica de bens similares ou diretamente concorrentes sofre **prejuízo grave**, ou está ameaçada dele;
+3. uma coisa **causa** a outra. Dano que vem de outro fator não entra na conta (art. 7º, § 2º).
+
+**Vale para o produto, não para o país.** A medida atinge a mercadoria qualquer que seja a origem (art. 5º). A exceção protege país em desenvolvimento que forneça até **3%** das importações, desde que os países nessa faixa não somem mais de **9%** (art. 12).
+
+**Quem faz o quê:**
+
+- a **Secex** investiga, e sem investigação não há medida (RA, art. 771; Decreto 1.488, art. 2º, § 1º);
+- a **CAMEX** fixa (RA, art. 771, par. ún.), por meio do Comitê-Executivo de Gestão (Decreto 11.428/2023, art. 6º, VI);
+- a **Receita** cobra. Infração à medida gera crédito tributário e segue o PAF (RA, art. 769).
+
+⚠️ O Decreto 1.488, art. 2º, ainda entrega a decisão a dois Ministros, em ato conjunto. A competência hoje é da CAMEX.
+
+| | Provisória | Definitiva |
+| --- | --- | --- |
+| Quando | Situação crítica: esperar causaria prejuízo de difícil reparação (Decreto 1.488, art. 4º) | Depois da investigação (RA, art. 770, III) |
+| Forma | Só adicional à TEC (art. 4º, § 3º) | Adicional à TEC **ou** restrição quantitativa (art. 8º) |
+| Duração | Até **200 dias** (art. 4º, § 1º) | Até **4 anos**, com possível extensão (art. 9º, §§ 1º e 2º) |
+| Ligação entre elas | O tempo **entra na conta** da definitiva (art. 4º, § 2º) | — |
+| Se a investigação não confirmar | O valor é **restituído** (art. 4º, § 4º) | — |
+
+**Quanto a cota pode apertar.** Em regra, ela não reduz a importação abaixo da média dos **últimos três anos representativos**. Ir além exige justificativa (art. 8º, § 1º).
+
+**Linha do tempo da definitiva** (Decreto 1.488, art. 9º):
+
+| Marco | O que acontece |
+| --- | --- |
+| Mais de 1 ano | A proteção é afrouxada aos poucos (§ 4º) |
+| Mais de 3 anos | A Secex reavalia os efeitos, no máximo até a metade do período (§ 5º) |
+| 4 anos | Fim, salvo extensão. Para estender, a medida deve continuar necessária e a indústria, provar que está se ajustando (§§ 1º e 2º) |
+| 10 anos | Teto de tudo somado (§ 3º) |
+| Depois do fim | Nova medida sobre o mesmo produto só após 2 anos ou, se a anterior passou de 4 anos, após metade da duração dela (§§ 8º e 9º) |
+
+**De onde vêm os 10 anos.** O Acordo sobre Salvaguardas fixa **8 anos** como máximo geral (art. 7.3) e permite ao país em desenvolvimento somar até **2** (art. 9.2). O decreto brasileiro já traz a soma. Se o enunciado falar no acordo e na regra geral, a resposta é 8. Se falar no decreto, é 10.
+
+**Natureza.** O RA define a salvaguarda como elevação no **imposto de importação** (art. 770, I) e chama de tributário o crédito que nasce da infração a ela (art. 769). É o contraste com o antidumping, em 4.3.
+
+*Exemplo ilustrativo (sem lastro):* a importação de ventiladores dobra em dois anos, sem dumping nem subsídio, e as fábricas nacionais fecham turnos. O governo aplica um adicional provisório por 150 dias e, depois, a medida definitiva. Os 150 dias já contam no prazo dela.
+
+Os critérios da investigação ficam em Comércio Internacional.
+
+#### 4.3 Antidumping e compensatório: o que são (rascunho)
+
+Aqui a importação chega com preço artificial. A pergunta é **quem** baixou o preço.
+
+| | Antidumping | Compensatório |
+| --- | --- | --- |
+| Quem baixou o preço | A empresa exportadora | O governo, com **subsídio** |
+| O que se compara ou mede | Preço de exportação × preço normal no mercado interno do país exportador (RA, art. 784, I) | Montante do subsídio à fabricação, à produção ou à exportação (RA, art. 784, III) |
+| Limite | A margem de dumping (Decreto 8.058/2013, art. 78, § 2º) | O montante do subsídio, base do percentual cobrado (Lei 9.019, art. 1º; RA, art. 785) |
+| Precisa de dano? | Sim, ou ameaça dele (RA, art. 785) | Sim, ou ameaça dele (RA, art. 785) |
+
+⚠️ Dumping **não é vender abaixo do custo**. A definição compara dois preços: o de exportação e o do mercado interno do exportador. Importar por drawback não afasta o dumping (RA, art. 784, I).
+
+**A margem** é o valor normal menos o preço de exportação (Decreto 8.058, art. 25). Quando a norma precisa dela em percentual, divide pelo **preço de exportação** (art. 31, § 1º).
+
+**O direito pode ser menor que a margem.** Se um valor mais baixo já resolve o dano, usa-se esse valor (art. 78, § 1º). Há casos em que ele tem de ser igual à margem, como o de quem foi apurado pela melhor informação disponível (art. 78, § 3º).
+
+*Exemplo ilustrativo (sem lastro):* um cadeado custa US$ 15 no país de origem e chega ao Brasil por US$ 12. A margem é de US$ 3, ou 25% do preço de exportação. Se US$ 2 bastarem para eliminar o dano, o direito tende a ficar em US$ 2.
+
+**Devolver imposto na exportação é subsídio?** Não, dentro do limite. A isenção, a devolução ou a remissão, para o produto exportado, de imposto que recai sobre o similar vendido no mercado interno fica fora do conceito. Passou do valor devido, a exclusão não vale (Decreto 10.839/2021, art. 9º, I, "b").
+
+**Não é tributo.** A lei dá dois sinais: a cobrança independe das obrigações tributárias da importação (Lei 9.019, art. 1º, par. ún.), e a receita é **originária** (art. 10). A salvaguarda faz o contrário, porque eleva o imposto de importação.
+
+**Quem faz o quê:**
+
+| Órgão | Papel | Base |
+| --- | --- | --- |
+| Secex | Apura a margem ou o subsídio, o dano e a relação entre eles | Lei 9.019, art. 5º |
+| CAMEX (Comitê-Executivo de Gestão) | Fixa o direito, decide a suspensão da exigibilidade do provisório e homologa compromisso | Lei 9.019, arts. 4º, § 1º, e 6º; Decreto 11.428, art. 6º, VI a VIII |
+| CAMEX (Conselho Estratégico) | Julga, em última instância, recurso contra decisão do Comitê em defesa comercial | Decreto 11.428, art. 3º, VII |
+| Receita | Cobra e restitui | Lei 9.019, art. 7º, § 1º |
+
+**Compromisso.** O exportador ou o governo dele pode se comprometer a eliminar o efeito prejudicial. O acordo é firmado perante a Secex. Com a homologação, a investigação é **suspensa** e não há direito provisório nem definitivo, salvo o que os acordos internacionais ressalvarem (Lei 9.019, art. 4º, §§ 1º e 2º).
+
+**Duas travas:**
+
+- a mesma situação de dumping ou de subsídio à exportação não recebe as **duas medidas** ao mesmo tempo (Decreto 8.058, art. 1º, § 2º; Decreto 10.839, art. 2º, § 2º);
+- quem tenta **driblar** a medida pode ser alcançado: ela se estende a terceiros países e a partes, peças e componentes (Lei 9.019, art. 10-A).
+
+**As três defesas lado a lado:**
+
+| | Antidumping | Compensatório | Salvaguarda |
+| --- | --- | --- | --- |
+| Causa | Preço de exportação abaixo do valor normal | Subsídio | Aumento da importação |
+| Prática desleal? | Sim | Sim | Não |
+| Dano exigido | Dano ou ameaça de dano | Dano ou ameaça de dano | Prejuízo **grave** ou ameaça dele |
+| Forma | Direito em dinheiro | Direito em dinheiro | Adicional à TEC ou, só na definitiva, cota |
+| Natureza | Não tributária | Não tributária | Tributária |
+
+⚠️ O RA, art. 784, ainda cita os Decretos 1.602/1995 e 1.751/1995. Hoje a matéria está nos Decretos 8.058/2013 (dumping) e 10.839/2021 (subsídio).
+
+Petição, prazos da investigação, valor normal e tipos de subsídio ficam em Comércio Internacional.
 
 #### 4.4 Antidumping e compensatório: a cobrança (rascunho)
 
@@ -219,16 +303,64 @@ O Ministro pode aumentar o limite "em até 2 (duas) vezes" (§ 6º). A Portaria 
 
 *Exemplo ilustrativo (sem lastro):* três caixas de peças de bicicleta, avaliadas em US$ 310, passam do prazo no recinto. Entram no edital. No 12º dia, a dona contesta. A partir daí, só com auto de infração.
 
-#### 4.6 Rito comum do perdimento (roteiro, seção pesada)
+#### 4.6 Rito comum do perdimento (rascunho)
 
-1. **Quem aplica:** Auditor-Fiscal, por auto de infração com termo de apreensão e, se for o caso, de guarda (DL 1.455, art. 27; Portaria 1.005, art. 2º).
-2. **Linha do tempo:** intimação, 20 dias, 1ª instância, 20 dias, 2ª instância (arts. 27-A a 27-D).
-3. **Quadro das intimações:** quatro meios sem ordem de preferência e a data em que cada um vale (arts. 27-A, §§ 1º e 2º, e 27-B). Comparar com o art. 76, § 10-A, da Lei 10.833, onde o edital é subsidiário.
-4. **Quem julga:** Cejul. 1ª instância por decisão monocrática, na Enaj; 2ª por acórdão de Câmara Recursal com 3 a 5 julgadores; decisão definitiva, sem reconsideração nem recurso hierárquico (Portaria 1.005, arts. 4º, 5º, 13, 17 e 35).
-5. **Destinação antes do fim:** depois da revelia ou da 1ª instância desfavorável; logo após a apreensão nos casos do art. 29, § 1º, II. Se a restituição for decidida depois da destinação, há indenização (art. 30).
-6. **Ação judicial:** com o mesmo objeto, implica desistência do processo administrativo (Portaria 1.005, art. 44). Entrega por decisão judicial não definitiva exige garantia no valor do litígio (RA, art. 775).
-7. **Transição:** a lei alcança procedimentos sem decisão definitiva; nos autos anteriores, a competência para aplicar segue a regra antiga (Lei 14.651, art. 4º).
-8. **RA superado:** quadro curto com o art. 774, §§ 1º a 6º, e o que mudou. Também o art. 776 (nomenclatura simplificada e 50%).
+A lei mudou em 2023. O RA descreve um processo de decisão única, que não existe mais. Prevalece o DL 1.455/1976, na redação da Lei 14.651/2023.
+
+**1. O auto já aplica a pena.** O **Auditor-Fiscal** lavra o auto de infração com o termo de apreensão, o termo de guarda, se for o caso, e as provas (DL 1.455, art. 27). O que vem depois é defesa contra uma penalidade aplicada.
+
+**2. Intimação.** São quatro meios, e a Receita escolhe **qualquer um**, sem ordem (art. 27-A, §§ 1º e 2º):
+
+| Meio | Quando vale (art. 27-B) |
+| --- | --- |
+| Pessoal | Na ciência ou na declaração de recusa |
+| Postal | No recebimento; sem data, 15 dias depois da expedição |
+| Eletrônico | 15 dias depois da data do comprovante de entrega ou, se antes, na consulta à caixa postal |
+| Edital | 15 dias depois da publicação |
+
+⚠️ No processo do interveniente, em 4.9, o edital só entra quando os outros meios falham ou quando a pessoa jurídica está inapta. Aqui ele pode ser o primeiro.
+
+**3. Defesa e julgamento:**
+
+| Passo | Prazo | Quem decide |
+| --- | --- | --- |
+| Impugnação | **20 dias** da ciência (art. 27-A) | Um Auditor-Fiscal da Equipe Nacional de Julgamento, sozinho (Portaria 1.005/2023, arts. 4º, I, e 13) |
+| Recurso | **20 dias** da ciência da decisão desfavorável (art. 27-D) | Câmara Recursal, de 3 a 5 julgadores, por acórdão (Portaria 1.005, arts. 4º, II, e 5º, § 1º) |
+
+As duas instâncias ficam no **Cejul**, centro da própria Receita (Portaria 1.005, art. 3º). A Câmara decide por maioria simples, e o presidente tem também o voto de qualidade (art. 19).
+
+**4. Quando acaba.** É definitiva a decisão de 1ª instância sem recurso no prazo e a de 2ª instância (art. 27-D, par. ún.). Não cabe reconsideração nem recurso hierárquico (Portaria 1.005, art. 35). Defesa fora do prazo equivale a não ter defesa: há **revelia** (Portaria 1.005, art. 11, § 2º).
+
+**5. A mercadoria pode sair antes do fim.** Este é o ponto que mais engana, porque o recurso não segura a destinação (art. 27-D).
+
+| Mercadoria | Pode ser destinada |
+| --- | --- |
+| Regra | Depois da revelia **ou** da decisão de 1ª instância desfavorável (art. 27-C, § 2º) |
+| Animais vivos, perecíveis, inflamáveis, explosivos e outras que peçam armazenagem especial | Logo após a **apreensão** (art. 29, § 1º, II, "a") |
+| Deterioradas, vencidas ou fora das normas, que devam ser destruídas | Logo após a apreensão (art. 29, § 1º, II, "b") |
+| Cigarros e outros derivados do tabaco | Logo após a apreensão (art. 29, § 1º, II, "c") |
+
+Se o interessado ganhar depois, recebe **indenização** paga com recursos do Fundaf. A base, em regra, é o valor declarado para o cálculo do imposto de importação ou de exportação (art. 30).
+
+**6. Se o caso for à Justiça:**
+
+- ação com o **mesmo objeto** significa desistir do processo administrativo; o que for diferente continua (Portaria 1.005, art. 44);
+- entrega da mercadoria ou do veículo por decisão judicial **não definitiva** exige garantia prévia no valor do litígio, em depósito ou fiança idônea (RA, art. 775).
+
+**7. Processos antigos.** A Lei 14.651 alcança os casos ainda sem decisão definitiva e preserva os atos já praticados. Nos autos anteriores a ela, a competência para aplicar a pena segue a regra antiga (Lei 14.651, art. 4º), mas o interessado tem direito à impugnação e ao recurso novos (Portaria 1.005, art. 42, § 2º).
+
+**O RA parado no tempo:**
+
+| Ponto | RA | Lei em vigor (DL 1.455) |
+| --- | --- | --- |
+| Quem aplica | O Auditor propõe, e a autoridade julgadora determina (arts. 676 e 677) | O Auditor-Fiscal (art. 27) |
+| Intimação | Pessoal ou edital (art. 774, § 1º) | Quatro meios (art. 27-A, § 1º) |
+| Decisão | Ministro da Fazenda, com delegação possível (art. 774, §§ 6º e 7º) | Cejul, pelas regras que a lei mandou o Ministro editar (art. 27-E) |
+| Instâncias | Uma (art. 774, § 6º) | Duas (arts. 27-C e 27-D) |
+
+**Cálculo simplificado.** No processo de perdimento e na representação fiscal para fins penais, a Receita pode usar nomenclatura simplificada. Pode também estimar a soma do imposto de importação e do IPI em **50%** do valor arbitrado (RA, art. 776).
+
+*Exemplo ilustrativo (sem lastro):* a Receita apreende, no mesmo dia, vinhos e uma carga de queijo fresco. O dono impugna os dois autos. O queijo pode ser destinado de imediato. Os vinhos esperam a decisão de 1ª instância. Se ela for desfavorável, o recurso é possível, mas não impede a destinação.
 
 #### 4.7 Perdimento de moeda (rascunho)
 
@@ -342,16 +474,50 @@ O edital só serve se os outros meios **falharem** ou se a pessoa jurídica esti
 
 ### Parte D: responder
 
-#### 4.10 Quem consulta e o que ganha (roteiro, seção pesada)
+#### 4.10 Quem consulta e o que ganha (rascunho)
 
-1. **Três legitimados:** sujeito passivo, órgão público e entidade representativa (Decreto 70.235, art. 46; IN 2.058, art. 2º). Pela pessoa jurídica fala a matriz (§ 1º); um só sujeito passivo por processo (§ 2º).
-2. **Duas trilhas:** interpretação e serviços na IN 2.058; mercadoria na IN 2.057. Dizer o que cada uma aceita: um tributo por consulta, salvo conexão (IN 2.058, art. 13, § 2º); uma única mercadoria (IN 2.057, art. 14).
-3. **Forma:** e-CAC, com adesão prévia ao DTE (IN 2.058, arts. 3º e 12; IN 2.057, art. 13). Pessoa física está dispensada do DTE por enquanto (§ 2º dos arts. 12 e 13). A administração direta pode optar pelo papel na IN 2.058 (arts. 5º e 11).
-4. **Quadro "protege × não protege":**
-   - protege: fiscalização sobre o ponto até o 30º dia da ciência (Decreto 70.235, art. 48; IN 2.058, art. 22); juros e multa de mora, se feita antes do vencimento (CTN, art. 161, § 2º; IN 2.058, art. 18; IN 2.057, art. 18);
-   - não protege: prazo de recolher tributo retido na fonte ou autolançado, declarações e obrigações acessórias (Decreto 70.235, art. 49; INs, art. 19).
-5. **Casos especiais:** entidade (Decreto 70.235, art. 51; IN 2.058, art. 24); órgão público que não é o sujeito passivo (art. 23); ato normativo publicado no meio do caminho (art. 25).
-6. **Avisar:** os arts. 48, I e II, e 50 do Decreto 70.235 ainda falam em duas instâncias. Na Receita, a instância é única (Lei 9.430, art. 48).
+A consulta é uma pergunta oficial: "como a norma se aplica a **este** fato?". Quem pergunta do jeito certo fica protegido enquanto espera.
+
+**Quem pode** (Decreto 70.235/1972, art. 46; IN 2.058/2021, art. 2º; IN 2.057/2021, art. 3º):
+
+- o **sujeito passivo**, de obrigação principal ou acessória;
+- o **órgão da administração pública**;
+- a **entidade representativa** de categoria econômica ou profissional. Para falar pelos associados, precisa de autorização expressa deles (§ 3º).
+
+Na pessoa jurídica, quem pergunta é a **matriz** (§ 1º), e o efeito alcança as filiais (IN 2.058, art. 21; IN 2.057, art. 20). Dois sujeitos passivos não dividem o mesmo processo, ainda que o fato seja comum (§ 2º).
+
+**Duas trilhas:**
+
+| | Interpretação da legislação | Classificação de mercadoria |
+| --- | --- | --- |
+| Norma | IN 2.058 | IN 2.057 |
+| Cobre também | Classificação de serviços e intangíveis (art. 1º) | — |
+| Limite por consulta | **Um tributo**, salvo matérias conexas (art. 13, § 2º) | **Uma mercadoria** (art. 14) |
+| O que indicar | Fato determinado e dispositivos que geraram a dúvida (art. 13) | Classificação adotada, a pretendida e os critérios (art. 14, I) |
+
+**Como se pede.** Pelo e-CAC, com adesão prévia ao domicílio eletrônico, o DTE (IN 2.058, arts. 3º e 12; IN 2.057, arts. 4º e 13). A pessoa física está dispensada do DTE por enquanto (§ 2º dos arts. 12 e 13). O sujeito passivo declara três coisas: não está sob fiscalização sobre o assunto, não foi intimado e não tem decisão anterior ainda válida (IN 2.058, art. 14; IN 2.057, art. 15).
+
+**O que a consulta protege e o que não protege:**
+
+| Protege | Não protege |
+| --- | --- |
+| **Fiscalização** sobre o ponto consultado, da apresentação até o **30º dia** depois da ciência da solução (Decreto 70.235, art. 48; IN 2.058, art. 22; IN 2.057, art. 21) | O **prazo de recolher** tributo retido na fonte ou autolançado continua correndo (Decreto 70.235, art. 49) |
+| **Juros de mora**, se feita dentro do prazo de pagamento (CTN, art. 161, § 2º; RA, art. 750, par. ún.) | Declarações e outras **obrigações acessórias** seguem no prazo (INs, art. 19) |
+| **Multa e juros de mora**, do protocolo até o 30º dia, se feita antes do vencimento (INs, art. 18) | Assunto diferente do que foi perguntado |
+
+⚠️ As duas colunas convivem. O vencimento não muda de data. O que a consulta feita a tempo evita é a **mora** sobre o ponto em dúvida.
+
+Se a resposta exigir pagamento, ele é feito até o 30º dia depois da ciência ou no prazo legal, valendo o que for **mais favorável** ao consulente (INs, art. 18, par. ún.).
+
+**Três situações especiais:**
+
+- **Entidade:** a proteção contra fiscalização só chega aos associados **depois** que a entidade tem ciência da solução (Decreto 70.235, art. 51; IN 2.058, art. 24; IN 2.057, art. 23).
+- **Órgão público que não é o devedor:** a consulta dele não livra o contribuinte de multa e juros (IN 2.058, art. 23; IN 2.057, art. 22).
+- **Norma nova no meio do caminho:** se um ato normativo tratar do assunto antes da resposta, a proteção acaba **30 dias** depois da publicação dele (IN 2.058, art. 25; IN 2.057, art. 24).
+
+⚠️ O Decreto 70.235, art. 48, conta o 30º dia de decisão de 1ª ou de 2ª instância. Na Receita só há **uma** (Lei 9.430/1996, art. 48). Conte da ciência da solução.
+
+*Exemplo ilustrativo (sem lastro):* o tributo vence em 20 de março. A empresa consulta em 5 de março e recebe a resposta, desfavorável, em 10 de junho. Ela pode pagar até 10 de julho, sem multa nem juros de mora. Se tivesse consultado em 25 de março, já depois do vencimento, não teria essa proteção.
 
 #### 4.11 Consulta sem efeito (rascunho)
 
@@ -390,17 +556,57 @@ A lista do art. 52 do Decreto 70.235 tem oito incisos. Fica mais fácil pelo **m
 
 *Exemplo ilustrativo (sem lastro):* uma fábrica com contrato assinado para trazer um forno industrial em março consulta em janeiro a classificação dele. É fato futuro, com vínculo demonstrado. Se perguntasse "como se classificam fornos em geral", seria consulta em tese.
 
-#### 4.12 O que acontece com a resposta (roteiro, seção pesada)
+#### 4.12 O que acontece com a resposta (rascunho)
 
-1. **Instância única**, sem recurso nem reconsideração (Lei 9.430, art. 48, caput e § 3º). Por isso não valem os arts. 54 a 58 do Decreto 70.235 (Lei 9.430, art. 49).
-2. **Quem responde:** a lei permite unidade central ou descentralizada (art. 48, § 1º). Nas INs, a solução é da Cosit (art. 30 das duas); a solução **vinculada** pode sair das Disit (IN 2.058, art. 34). RA, art. 790, § 1º: redação antiga.
-3. **Única porta: a divergência.** Quadro dos dois prazos de 30 dias: destinatário da solução divergente, da **ciência** (art. 48, § 6º); quem segue solução anterior, da **publicação** (§ 10). Recurso sem efeito suspensivo (§ 5º). Representação de servidor a qualquer tempo (§ 9º): a lei diz "deverá", a IN 2.058, art. 37, diz "poderá".
-4. **Mudança de entendimento:** só fatos posteriores (art. 48, § 12). Exceção mais favorável na IN 2.058, art. 26; sem equivalente na IN 2.057, art. 25.
-5. **Quem pode usar a resposta:** quadro de conflito.
-   - IN 2.058, art. 33, II, e IN 2.057, art. 33, II: respaldam qualquer sujeito passivo na mesma hipótese.
-   - CTN, art. 107, § 3º (LC 236/2026): efeitos exclusivamente em relação ao consulente, sem prejuízo da vinculação do órgão.
-   - A lei complementar é posterior e superior à IN. Escrever os dois textos e a hierarquia, sem afirmar como a Receita vai resolver.
-6. **Classificação de mercadorias:** reforma de ofício, com ciência ao consulente (Lei 9.430, art. 50, §§ 1º a 3º); Mercosul só pela unidade central (§ 4º).
+**Uma resposta, sem recurso.** A consulta é resolvida em **instância única**. Não cabe recurso nem pedido de reconsideração, nem contra a solução, nem contra o despacho que a declara ineficaz (Lei 9.430, art. 48, caput e § 3º). Os arts. 54 a 58 do Decreto 70.235, que previam outro caminho, não se aplicam na Receita (Lei 9.430, art. 49).
+
+**Quem responde depende do texto que a questão citar:**
+
+| Texto | O que diz |
+| --- | --- |
+| Lei 9.430, art. 48, § 1º | Unidade **central ou descentralizada**, como a Receita disciplinar |
+| RA, art. 790, § 1º | Central para órgão central da administração federal e entidade nacional; **regional** nos demais casos. É a redação antiga da lei |
+| INs 2.057 e 2.058, art. 30 | A **Cosit**, unidade central |
+| IN 2.058, art. 34 | Se já existe solução da Cosit sobre o mesmo objeto, sai uma **solução vinculada**, que apenas a repete. Pode ser assinada pelas Disit, nas regiões |
+
+**A única porta de saída é a divergência.** Ela serve quando duas soluções dão respostas diferentes à mesma matéria, com base na mesma norma. O recurso especial vai à unidade central, **sem efeito suspensivo** (Lei 9.430, art. 48, § 5º).
+
+| Quem age | Prazo | Conta de |
+| --- | --- | --- |
+| Quem **recebeu** a solução divergente | 30 dias (§ 6º) | **Ciência** da solução |
+| Quem já seguia **outra** solução, dada em consulta sua | 30 dias (§ 10) | **Publicação** da divergente |
+| Servidor da administração tributária | A qualquer tempo (§ 9º) | Não há prazo. É representação, não recurso |
+
+Quem recorre prova a divergência (§ 7º). Reconhecida, a Cosit edita ato que uniformiza o entendimento, com efeito desde a ciência de quem teve a solução reformada (§ 11; IN 2.058, art. 39, § 1º).
+
+⚠️ A lei diz que o servidor **deverá** representar. As INs dizem **poderá** (IN 2.058, art. 37; IN 2.057, art. 36). Prevalece a lei.
+
+**Se a Receita mudar de ideia:**
+
+| Situação | A nova orientação alcança |
+| --- | --- |
+| Regra | Só fatos geradores **posteriores** à ciência do consulente ou à publicação (Lei 9.430, art. 48, § 12) |
+| Interpretação, e a nova é **mais favorável** | Também o período coberto pela resposta anterior (IN 2.058, art. 26) |
+| Classificação de mercadoria | Só os posteriores. A IN 2.057, art. 25, não repete a exceção |
+
+Ato normativo publicado depois derruba a conclusão contrária da solução, e ninguém precisa avisar o consulente (IN 2.058, art. 47; IN 2.057, art. 48).
+
+**Só na classificação de mercadoria:**
+
+- a unidade central pode **reformar de ofício** a decisão, com ciência ao consulente (Lei 9.430, art. 50, §§ 1º e 2º);
+- pode também **anular** a solução obtida com documento falso ou informação incorreta (IN 2.057, art. 41);
+- só a unidade central envia conclusões aos órgãos do **Mercosul** (Lei 9.430, art. 50, § 4º).
+
+**Outra empresa pode usar a resposta?** Aqui os textos não combinam:
+
+| Texto | O que diz |
+| --- | --- |
+| IN 2.058, art. 33, e IN 2.057, art. 33 | A solução vincula a Receita e **respalda qualquer sujeito passivo** na mesma hipótese, sem impedir que o Fisco confira o enquadramento |
+| CTN, art. 107, §§ 2º e 3º (LC 236/2026) | O efeito é **exclusivo do consulente**, sem prejuízo da vinculação do órgão que respondeu |
+
+O CTN é lei complementar e veio depois das INs. Até a Receita ajustar as normas dela, identifique qual texto o enunciado cita. Nos dois, o órgão que respondeu fica vinculado.
+
+*Exemplo ilustrativo (sem lastro):* a empresa Beta segue, há um ano, a resposta que recebeu sobre um serviço. Em 3 de maio, é publicada uma solução contrária, dada a outra empresa sobre a mesma matéria. Beta tem 30 dias, contados da **publicação**, para o recurso especial. Enquanto isso, a solução contrária não fica suspensa.
 
 ## 5. Questões inéditas (estilo FGV)
 
@@ -457,7 +663,7 @@ As afirmativas são, respectivamente,
 
 - Os callouts *Fonte e data do texto* e *Cobrado em prova* do topo do `##`, que descrevem o curso e as questões dele.
 - As questões do curso e as provas citadas por meio dele (Despachante 2012, PGE/SC, TJ/MS, AFRFB 2009 e 2012, AFRF 2014, TRF2). Só voltam se forem lidas na prova original.
-- Todos os exemplos atuais e o exemplo numérico de margem de dumping (L8229).
+- Todos os exemplos atuais e o exemplo numérico de margem de dumping (margem de dumping).
 - O RA, art. 780, e o detalhe operacional do e-CAC.
 - Status, `dom::` e links internos.
 
@@ -466,14 +672,15 @@ As afirmativas são, respectivamente,
 1. **Prazo máximo da retenção por indício:** o RA, art. 794, par. ún., remete à Receita. Falta a norma atual do procedimento especial.
 2. **Recesso de 20/12 a 20/01** (Decreto 70.235, art. 5º-A): a Portaria 1.005, art. 43, manda contar pelo art. 5º e não cita o 5º-A. Não achei norma que diga se ele vale no Cejul. O material não deve afirmar.
 3. **Comprovação do porte de moeda** (Lei 14.286, art. 14, §§ 1º, II, e 4º): falta ler o regulamento da Receita sobre a declaração do viajante. O RA, art. 700, § 3º (perda total se não for portada por viajante), tinha base na lei revogada.
-4. **Acordo sobre Salvaguardas da OMC:** conferir a escala de prazos antes de usar "8 anos" e "10 para país em desenvolvimento".
+4. ~~Acordo sobre Salvaguardas da OMC~~: **resolvida**. Máximo de 8 anos (art. 7.3), mais até 2 para país em desenvolvimento (art. 9.2).
 5. **CTN, art. 107, § 3º, × INs, art. 33, II:** o conflito existe no texto. As INs lidas hoje não mostram alteração posterior à LC 236/2026. Acompanhar.
 6. **Conversão da multa em perdimento do veículo:** a lei converte após 45 dias (art. 75, § 4º); o RA, art. 781, § 5º, conta da **ciência** da aplicação e manda observar o rito do art. 774. Não achei regra sobre a necessidade de novo processo depois da Lei 14.651.
+7. **CTN, arts. 208-A a 208-D e 211-B (LC 236/2026):** as normas gerais do processo fiscal trazem impugnação e recurso em 20 dias **úteis** e recesso de 20/12 a 20/01. O art. 208-C fala em penalidades da legislação tributária e "outros que lhes são correlatos", e o art. 211-B dá 2 anos para ajustar também a legislação aduaneira. Não achei norma que diga se o perdimento entra. O material usa "20 dias", como está no DL 1.455, e não deve afirmar se são úteis ou corridos.
 
 ### Decisões para o Pedro
 
 1. **Aprova a ordem "cobrar, tomar, punir, responder"?** Recomendo usar só no material à venda. Na nota, manter a ordem e os headings.
-2. **Corrige já os 3 erros da nota** (L7843, L7850 e L8065)? Recomendo sim, porque eles atrapalham o estudo antes da prova. Os itens 4, 5 e 7 da tabela podem ir junto.
+2. **Corrige o que falta na nota?** Os itens 1, 2 e 4 já foram. Recomendo o 3 (consulta sobre fato futuro), o 5 e o 7, porque atrapalham o estudo antes da prova.
 3. **Quanto da defesa comercial entra aqui?** Recomendo só RA, Lei 9.019 e o mínimo dos decretos. A investigação fica em Comércio Internacional.
 4. **Quadro RA × lei em destaque?** Recomendo sim: é o diferencial do material, e a banca pode cobrar qualquer um dos dois textos.
 5. **Salvar no cofre** a Portaria 1.005/2023, a 159/2010 e as duas INs? Recomendo sim, para o texto literal sair de arquivo.

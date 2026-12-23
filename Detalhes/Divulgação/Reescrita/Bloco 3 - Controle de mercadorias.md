@@ -4,9 +4,10 @@ Proposta de 22/12/2026 para o `## Controle aduaneiro de mercadorias, decadência
 
 ## 1. Resumo
 
-- **Seções:** 17. As 8 leves têm rascunho completo (parte 4). As 9 pesadas têm roteiro e dispositivos (parte 5).
+- **Seções:** 17, todas com texto completo: 8 leves (parte 4) e 9 pesadas (parte 5).
+- **Situação da nota:** parte dos pontos abaixo já foi corrigida nela em 22/12/2026. As linhas citadas são as da leitura original; localize pelo título da seção.
 - **Nota × norma:** 7 pontos errados ou vencidos e 8 omissões que mudam a resposta (tabela abaixo).
-- **Pendências:** 8 (parte 7). Só uma trava texto leve: a tese do Tema 1.042 do STF, cuja página oficial não abriu.
+- **Pendências:** 8 (parte 7). As que tiraram assunto do texto são a jurisprudência do STF e a IN do OEA.
 - **Prova:** a nota não registra questão da FGV 2023 para Auditor sobre as 8 seções leves. No bloco há a Q70 de Analista (universalidade do despacho) e a Q44 de Auditor (transporte multimodal), ambas em seções pesadas.
 
 ### Pontos errados ou vencidos
@@ -15,7 +16,7 @@ Proposta de 22/12/2026 para o `## Controle aduaneiro de mercadorias, decadência
 | --- | --- | --- | --- |
 | 1 | 1072 | O pagamento do AFRMM condiciona o **desembaraço** (RA, art. 575) | O RA ainda diz isso, mas o art. 575 se apoia no art. 12 da Lei 10.893/2004, **revogado** pela Lei 12.599/2012. Hoje a lei manda pagar antes da **autorização de entrega** (art. 11). A IN SRF 680/2006, art. 51, também trata da entrega |
 | 2 | 877 | Portaria SECEX 249/2023, arts. 20 e 21: dispensa como regra, drawback como licença automática, LI na DI | O texto compilado até a Portaria 555, de 4/12/2026, **não traz mais o art. 20** nem lista de operações com licença automática. A licença corre pelo módulo LPCO e deve sair **antes do registro da Duimp** (arts. 4º e 5º). O art. 21 lista só a não automática |
-| 3 | 721 e 1199 | DI e Duimp convivem; a DSI eletrônica é a via simplificada | O Siscomex marcou para **10/12/2026** o fim de novas operações em DI e DSI eletrônica (página atualizada em 1º/12/2026), com exceções para operações que a Duimp ainda não aceita |
+| 3 | 721 e 1199 | DI e Duimp convivem; a DSI eletrônica é a via simplificada | Desde **11/12/2026** o Siscomex não aceita novos registros de DI nem de DSI (Notícia Siscomex Importação 113/2026, de 10/12/2026). A Notícia 117/2026, de 21/12/2026, trata o registro de DI como encerrado. As DI já registradas seguem até o fim |
 | 4 | 1080 | O desembaraço que só espera laudo não cabe se houver indício de mercadoria proibida **ou de licenciamento novo** | A segunda hipótese (IN SRF 680, art. 48-A, § 1º, II) foi **revogada** pela IN RFB 2.226/2024 |
 | 5 | 743 | Adquirente e encomendante precisam de habilitação no Siscomex | A exigência **não vale para pessoa física** (IN RFB 1.861/2018, art. 4º, parágrafo único, incluído pela IN RFB 2.101/2022) |
 | 6 | 1356 | Brinquedos, réplicas e simulacros de armas: vedados, salvo instrução, adestramento ou coleção | A exceção alcança **réplicas e simulacros**; o texto não a estende a **brinquedos** (RA, art. 611, parágrafo único) |
@@ -34,6 +35,17 @@ Proposta de 22/12/2026 para o `## Controle aduaneiro de mercadorias, decadência
 | 14 | 1227 | Na prática da DU-E, quem retifica é o **declarante ou exportador**; o RA ainda diz que é a autoridade | IN RFB 1.702/2017, art. 28 × RA, art. 587 |
 | 15 | 1350 | O aviso "Somente para exportação" também vale para cigarro vendido a bordo de embarcação ou aeronave em tráfego internacional | RA, art. 603, § 2º |
 
+### Achados da segunda etapa
+
+| # | Seção da nota | O que a nota diz | O que a norma diz |
+| --- | --- | --- | --- |
+| 16 | Exportação: canais, conferência... | No despacho fracionado, "desembaraço ao final" | O embarque vem **depois** do desembaraço (IN RFB 1.702, art. 80). Embarcar antes é outra situação, a do embarque antecipado (arts. 95, I, e 96). O art. 83 só exige um registro por embarque |
+| 17 | Despacho de exportação... | "Só com a recepção da carga registrada" a DU-E é apresentada para despacho | No despacho domiciliar e no embarque antecipado, basta o registro da DU-E (art. 57, III) |
+| 18 | Despacho de importação... | Área especial **com** isenção é despacho de admissão | A IN SRF 680, art. 2º, I, "b", lista ZFM, Amazônia Ocidental, ALC e ZPE em **consumo**, sem distinguir isenção |
+| 19 | Simplificação do despacho... | NTS como declaração de remessa postal até US$ 500 | A IN RFB 1.737 vigente não menciona a NTS |
+| 20 | Tráfego postal... | Omite o prazo para iniciar o despacho | 72 horas (courier) e 15 dias (ECT) no Siscomex Remessa; 30 dias no Siscomex Importação (IN RFB 1.737, art. 32) |
+| 21 | Operador de transporte multimodal... | Omite o teto da multa no perdimento de veículo | Três vezes o valor da mercadoria transportada (Lei 9.611, art. 29, parágrafo único) |
+
 Um acerto da nota que convém manter: o art. 810, § 5º, do RA ainda manda o ajudante exercer o inciso VI do art. 808, mas esse inciso não existe mais no texto vigente (linha 1537).
 
 ### Fontes usadas
@@ -44,9 +56,11 @@ Um acerto da nota que convém manter: o art. 810, § 5º, do RA ainda manda o aj
   - IN RFB 1.861/2018: https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/97727/visao/vigente
   - IN RFB 1.702/2017: https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/81483/visao/vigente
   - IN SRF 611/2006: https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/15544/visao/vigente
-  - IN RFB 1.737/2017 (só os trechos de valor e prazo): https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/86226/visao/vigente
+  - IN RFB 1.737/2017: https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/86226/visao/vigente
   - Portaria SECEX 249/2023, compilada: https://www.gov.br/siscomex/pt-br/legislacao/PortariaSecex249de2023TextoCompilado.pdf
-  - Desligamento da DI: https://www.gov.br/siscomex/pt-br/programa-portal-unico/cronograma-de-desligamento-di
+  - Desligamento da DI, previsão: https://www.gov.br/siscomex/pt-br/programa-portal-unico/cronograma-de-desligamento-di
+  - Desligamento da DI, confirmação: https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-importacao/Comunicados/importacao-no-2026-113 ("a partir de amanhã dia 11/12/2026, não será mais permitido o registro de importações") e https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-importacao/Comunicados/importacao-no-2026-117
+- **LC 227/2026, art. 176** (arts. 31 e 32 do DL 37/1966): texto oficial em PDF, lido em 22/12/2026; efeitos pelo art. 182, III.
 - **DL 37/1966:** li o site do Planalto por resumo automático, não pelo texto integral (https://www.planalto.gov.br/ccivil_03/decreto-lei/del0037.htm, 22/12/2026). Por isso o rascunho cita o RA. O parágrafo único do art. 44 foi conferido no art. 497 da LC 214.
 
 ## 2. Tabela de distribuição
@@ -56,26 +70,26 @@ Um acerto da nota que convém manter: o art. 810, § 5º, do RA ainda manda o aj
 | # | Localizador (linha) | Assunto | Destino | Ação | Recurso | Ponte |
 | --- | --- | --- | --- | --- | --- | --- |
 | 0 | Abertura do `##` (713–738) | Lastro no curso, inéditas do PDF, avisos | Abertura nova | **Apagar** o lastro e as inéditas; **reescrever** o aviso DI × Duimp; **preservar** o tracker e os links das provas reais | — | — |
-| 1 | Conta e ordem × encomenda (740) | Quem compra, quem paga, quem responde | 1.2 | Reescrever (pesada) | IN RFB 1.861, arts. 2º a 5º e 7º; RA, arts. 104 e 106; LC 214, arts. 72 e 74; quadro | [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] |
-| 2 | Despacho de importação (761) | Conceito, universalidade, início | 2.1 | Reescrever (pesada) | RA, arts. 542 a 549; IN SRF 680, arts. 1º, 2º, 15 e 17; literal | [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] |
+| 1 | Conta e ordem × encomenda (740) | Quem compra, quem paga, quem responde | 1.2 | **Reescrever (texto 5.1)** | DL 37, arts. 31 e 32 (LC 227, art. 176); IN RFB 1.861, arts. 2º a 5º, 7º e 8º; RA, art. 106, §§ 2º a 5º; LC 214, arts. 72 e 74; quadro | [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] |
+| 2 | Despacho de importação (761) | Conceito, universalidade, início | 2.1 | **Reescrever (texto 5.2)** | RA, arts. 542 a 549; IN SRF 680, arts. 1º, 2º, 15 e 17; literal | [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] |
 | 2b | Prazos dos arts. 642 e 643 (772–785) | Prazo para iniciar e abandono | 5.1 | **Mover** e reescrever | RA, arts. 546, 642 e 643 | — |
 | 2c | Prova Q70 Analista (868) | Universalidade | 2.1 | **Preservar** o link; trocar o lastro "PDF p. 17" por RA, art. 543 | — | [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q70]] |
 | 3 | Licenciamento e documentos (873) | Licença, declaração, conhecimento, fatura | 2.2 | **Reescrever (rascunho 4.1)** | RA, arts. 550 a 563; Portaria SECEX 249; IN SRF 680, arts. 4º-A, 15 e 18; quadro dos três países | [[P2 - Legislação Aduaneira#II: imunidades e exame de similaridade]] |
-| 4 | Conferência aduaneira (956) | Canais, local, quem verifica | 3.1 | Reescrever (pesada) | RA, arts. 564 a 569; IN SRF 680, arts. 21, 29, 31, 35, 41-A, 41-B e 49; literal | [[P2 - Legislação Aduaneira#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]] |
+| 4 | Conferência aduaneira (956) | Canais, local, quem verifica | 3.1 | **Reescrever (texto 5.3)** | RA, arts. 564 a 569; IN SRF 680, arts. 21, 29, 31, 35, 41-A, 41-B e 49; literal | [[P2 - Legislação Aduaneira#Prerrogativas da fiscalização: documentos, acesso e informações de terceiros (RA, arts. 18 a 22 e 24)]] |
 | 5 | Interrupção e exigência (1025) | Exigência, pagamento, lançamento | 3.2 | **Reescrever (rascunho 4.2)** | RA, art. 570; IN SRF 680, arts. 42, 43 e 48 | [[01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972)]] |
 | 5b | Tema 1.042, Súmula 323 e SV 48 (1033) | Retenção até o pagamento | 3.2 | **Pendência** | Abrir a página do STF | — |
 | 6 | Desembaraço e entrega (1062) | Liberar, barrar, entregar, cancelar | 3.3 | **Reescrever (rascunho 4.3)** | RA, arts. 571 a 577; Lei 10.893, art. 11; LC 214, art. 76; IN SRF 680, arts. 47 a 55 e 63 | [[P2 - Legislação Aduaneira#IPI na importação: incidência, fato gerador e base de cálculo (RA, arts. 237 a 242)]] |
-| 7 | Simplificação, DSI e OEA (1140) | Facilidades e OEA | 6.1 | Reescrever (pesada); **pendência** da IN RFB 2.318/2026 | RA, arts. 578, 579, 579-A e 814-A; LC 225, arts. 33 a 39 | [[P2 - Direito Tributário#Código de Defesa do Contribuinte: programas Confia, Sintonia e OEA (LC 225/2026, arts. 18 a 39)]] |
-| 8 | Despacho de exportação (1217) | DU-E, documentos, locais | 4.1 | Reescrever (pesada) | RA, arts. 580 a 588; IN RFB 1.702, arts. 2º, 5º, 8º, 28 e 57 | [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]] |
-| 9 | Canais e averbação na exportação (1266) | Conferência, desembaraço, averbação | 4.2 | Reescrever (pesada) | RA, arts. 589 a 596; IN RFB 1.702, arts. 58, 59, 68, 69, 83 e 95; quadro | [[P2 - Legislação Aduaneira#Depósito alfandegado certificado (RA, arts. 493 a 498)]] |
+| 7 | Simplificação, DSI e OEA (1140) | Facilidades e OEA | 6.1 | **Reescrever (texto 5.4)**; **pendência** da IN RFB 2.318/2026 | RA, arts. 578, 579, 579-A e 814-A; LC 225, arts. 33 a 39 | [[P2 - Direito Tributário#Código de Defesa do Contribuinte: programas Confia, Sintonia e OEA (LC 225/2026, arts. 18 a 39)]] |
+| 8 | Despacho de exportação (1217) | DU-E, documentos, locais | 4.1 | **Reescrever (texto 5.5)** | RA, arts. 580 a 588; IN RFB 1.702, arts. 2º, 5º, 8º, 28 e 57 | [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]] |
+| 9 | Canais e averbação na exportação (1266) | Conferência, desembaraço, averbação | 4.2 | **Reescrever (texto 5.6)** | RA, arts. 589 a 596; IN RFB 1.702, arts. 58, 59, 68, 69, 83 e 95; quadro | [[P2 - Legislação Aduaneira#Depósito alfandegado certificado (RA, arts. 493 a 498)]] |
 | 10 | Casos especiais I (1341) | Fumo, marca, direito autoral, armas, químicos | 7.1 | **Reescrever (rascunho 4.4)** | RA, arts. 597 a 611 e 637; quadro | — |
-| 11 | Casos especiais II (1403) | Bens sensíveis a resíduos | 7.2 | Reescrever (pesada); **apagar** o histórico dos diamantes (1425) | RA, arts. 612 a 636-A; quadro por tipo de barreira | — |
+| 11 | Casos especiais II (1403) | Bens sensíveis a resíduos | 7.2 | **Reescrever (texto 5.7)**; **apagar** o histórico dos diamantes (1425) | RA, arts. 612 a 636-A; quadro por tipo de barreira | — |
 | 12 | Revisão aduaneira (1473) | Controle depois do desembaraço | 5.3 | **Reescrever (rascunho 4.5)** | RA, arts. 638, 752 e 753; DL 37, art. 44, parágrafo único | [[P2 - Legislação Aduaneira#Decadência, prescrição e restituição (RA, arts. 752 a 757)]] |
 | 13 | Representação e despachante (1507) | Quem fala pelo interessado | 1.1 | **Reescrever (rascunho 4.6)** | RA, arts. 808 a 810; quadro | — |
-| 14 | OTM, unitização e perícia (1620) | Contrato único, responsabilidade | 6.3 e 3.1 | Reescrever (pesada); perícia vai para a conferência; **preservar** a âncora `^lei9611` | Lei 9.611, arts. 2º a 7º, 12, 13 e 27 a 30; RA, arts. 811 a 814 | [[P2 - Comércio Internacional#Logística internacional]] |
+| 14 | OTM, unitização e perícia (1620) | Contrato único, responsabilidade | 6.3 e 3.1 | **Reescrever (texto 5.8)**; perícia vai para a conferência; **preservar** a âncora `^lei9611` | Lei 9.611, arts. 2º a 7º, 12, 13 e 27 a 30; RA, arts. 811 a 814 | [[P2 - Comércio Internacional#Logística internacional]] |
 | 15 | Abandono (1743) | Prazo vencido, depositário, veículo | 5.1 e 5.2 | **Reescrever (rascunho 4.7)** | RA, arts. 642 a 648 e 73, III; DL 1.455, arts. 23 e 31; quadro | [[P2 - Legislação Aduaneira#Admissão temporária: extinção, descumprimento e multa (RA, arts. 367 a 372 e 709)]] |
 | 16 | Mercadorias idênticas (1814) | Presunção entre declarações | 5.4 | **Reescrever (rascunho 4.8)** | RA, art. 667; Lei 10.833, arts. 67 e 68 | [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] |
-| 17 | Remessas (1839) | Correios, courier, DIR | 6.2 | Reescrever (pesada) | RA, art. 668; IN RFB 1.737, com leitura integral antes | [[P2 - Legislação Aduaneira#II: regimes de tributação simplificada, especial e unificada]] |
+| 17 | Remessas (1839) | Correios, courier, DIR | 6.2 | **Reescrever (texto 5.9)** | RA, art. 668; IN RFB 1.737, arts. 2º, 15 a 38, 50 a 54, 59, 66 a 69 e 77 | [[P2 - Legislação Aduaneira#II: regimes de tributação simplificada, especial e unificada]] |
 | 18 | Callouts `[!quote]` das 17 seções | Texto literal | Junto de cada tema | **Preservar**, sem riscado; no art. 575, acrescentar o aviso da revogação | Extração por script | — |
 | 19 | Lupas, "Na prova" e exemplos do curso | Didática derivada | — | **Apagar** e trocar por texto próprio | — | — |
 
@@ -95,7 +109,7 @@ A lei acompanha a mercadoria até ela receber um destino. A ordem abaixo segue a
 
 **Abertura sugerida para o bloco:**
 
-> O Regulamento Aduaneiro ainda usa os nomes antigos: declaração de importação (DI) e registro de exportação. Na prática, a importação corre pela **Duimp**, registrada no Portal Único (IN SRF 680/2006, arts. 1º, § 2º-A, II, e 4º-A), e a exportação corre pela **DU-E** (IN RFB 1.702/2017, art. 8º). O Siscomex fixou 10/12/2026 como data final para novas operações em DI, com exceções. Na prova, leia "declaração de importação" como gênero: a regra do RA continua a mesma, só mudou o documento. Se a questão citar um artigo do RA, responda com as palavras dele.
+> O Regulamento Aduaneiro ainda usa os nomes antigos: declaração de importação (DI) e registro de exportação. Na prática, a importação corre pela **Duimp**, registrada no Portal Único (IN SRF 680/2006, arts. 1º, § 2º-A, II, e 4º-A), e a exportação corre pela **DU-E** (IN RFB 1.702/2017, art. 8º). Desde 11/12/2026 o Siscomex não aceita novos registros de DI nem de DSI (Notícia Siscomex Importação 113/2026). Na prova, leia "declaração de importação" como gênero: a regra do RA continua a mesma, só mudou o documento. Se a questão citar um artigo do RA, responda com as palavras dele.
 
 A última frase é orientação de estudo, sem lastro em norma.
 
@@ -398,53 +412,440 @@ Se o "viajante" trouxe algo que não é bagagem, valem os prazos da mercadoria c
 
 *Exemplo ilustrativo (sem lastro):* em março, um laudo define que a "resina em grânulos, tipo K" de uma importadora é polímero de certa posição da NCM. Em agosto, a mesma empresa declara "resina granulada K". A fiscalização pode presumir que é o mesmo produto, até depois do consumo; a empresa pode provar que a composição mudou.
 
-## 5. Roteiro das 9 seções pesadas
+## 5. Texto das 9 seções pesadas
 
-**5.1 Conta e ordem × encomenda (linha 740; parte 1.2)**
-- Quadro com quatro perguntas: quem compra no exterior, com que dinheiro, o que a importadora vende (serviço ou mercadoria) e quem paga o fornecedor (IN RFB 1.861, arts. 2º e 3º).
-- Ponto fino: na conta e ordem, o pagamento ao fornecedor **pode** ser serviço da importadora (art. 2º, § 2º); na encomenda, só ela paga (art. 3º, § 5º). Adiantamento do encomendante conta como recurso próprio da importadora (art. 3º, § 3º).
-- Pessoa física como adquirente ou encomendante, com finalidade limitada e sem habilitação (arts. 2º, § 3º, 3º, § 7º, e 4º, parágrafo único). Ocultação gera perdimento (arts. 2º, § 4º, e 3º, § 8º).
-- Sujeição passiva: II (RA, arts. 104, I, e 106, III e IV) × IBS e CBS (LC 214, arts. 72, parágrafo único, e 74, I e II).
+### 5.1 Conta e ordem × encomenda (parte 1.2)
 
-**5.2 Despacho de importação (linha 761; parte 2.1)**
-- Conceito, universalidade, local e início (RA, arts. 542 a 545). Dispensas e ritos: mala diplomática e consular, urna (arts. 547 e 548). Declarações subsistem (art. 549).
-- Consumo × admissão (IN SRF 680, art. 2º), condições do registro (art. 15) e registro antecipado (art. 17).
-- Os prazos vão para 4.7, sem repetir. A frase da nota de que o registro antecipado "virou a regra" na Duimp fica fora até haver fonte.
+> [!warning] Mudou em 2026
+> A LC 227/2026, art. 176, alterou os arts. 31 e 32 do DL 37/1966, com efeito desde a publicação. Na conta e ordem, o **adquirente** passou de solidário a **contribuinte**. O RA, art. 106, III, ainda traz a regra antiga. Prevalece a lei.
 
-**5.3 Conferência aduaneira (linha 956; parte 3.1)**
-- Finalidade e locais (RA, arts. 564 e 565). Quadro dos quatro canais direto da IN SRF 680, art. 21, com a seleção por gerenciamento de riscos (§ 1º).
-- Fraude: canal cinza, apuração em outro canal com ciência prévia, prazo de 16 dias da distribuição (arts. 41-A e 41-B). Chefe do setor pode agir em qualquer canal (art. 49).
-- Quem verifica e diante de quem (RA, art. 566; IN SRF 680, art. 31). Mala × bagagem diplomática (RA, arts. 547 e 567). Amostragem e perícia (RA, arts. 568, 569, 813 e 814).
+**Regra:** nas duas operações, quem registra a declaração não é o destino final da mercadoria. O que muda é <mark style="background:#fff88f">quem compra no exterior</mark>.
 
-**5.4 Simplificação e OEA (linha 1140; parte 6.1)**
-- O que a RFB pode simplificar e a quem nega (RA, arts. 578, 579 e parágrafo único); pesquisa científica (art. 579-A).
-- OEA só pela LC 225, arts. 33 a 39, e pelo RA, art. 814-A: adesão, critérios, pagamento diferido, exclusão. Linha do tempo da exclusão: 60, 15, 30 e 20 dias.
-- DSI em texto curto, com o aviso do desligamento da eletrônica (IN SRF 611, arts. 3º e 4º). Modalidades e níveis do OEA só depois de abrir a IN RFB 2.318/2026.
+| Pergunta | Conta e ordem | Encomenda |
+| --- | --- | --- |
+| Quem compra no exterior? | o adquirente, em seu nome (IN RFB 1.861/2018, art. 2º, § 1º) | a importadora, para revender (art. 3º) |
+| Com que dinheiro? | do adquirente | da importadora |
+| O que a importadora fornece? | serviço de despacho (art. 2º, § 2º) | mercadoria nacionalizada (art. 3º, § 2º) |
+| Quem paga o fornecedor? | o serviço da importadora pode incluir esse pagamento (art. 2º, § 2º) | **só** a importadora (art. 3º, § 5º) |
+| Nota para o cliente | de saída, que não é venda, e de serviços (art. 7º, II e III, e § 1º, I) | de **venda** (art. 8º, II) |
+| Contribuinte do II | o **adquirente** (DL 37, art. 31, parágrafo único) | a **importadora** (RA, art. 104, I) |
+| Solidário no II | quem **registra a declaração** em seu nome (DL 37, art. 32, parágrafo único, III) | o **encomendante** predeterminado (inciso IV) |
 
-**5.5 Despacho de exportação (linha 1217; parte 4.1)**
-- Conceito, universalidade e dispensas (RA, arts. 580 a 583). O que o RA ainda diz (arts. 584 a 587) × o que a DU-E faz (IN RFB 1.702, arts. 8º e 28).
-- Documentos por via de transporte (RA, art. 588). Locais e despacho domiciliar (IN, arts. 2º, II, e 5º). Formas de exportação, RUC e apresentação da carga (arts. 2º e 57).
+No IBS e na CBS, a divisão é a mesma (LC 214/2025, arts. 72, parágrafo único, e 74, I e II).
 
-**5.6 Exportação: canais e averbação (linha 1266; parte 4.2)**
-- Quadro importação × exportação: valor × preço (RA, arts. 564 e 589), quatro × três canais (IN SRF 680, art. 21; IN RFB 1.702, art. 58), desembaraço que também autoriza o embarque (RA, art. 591), averbação como confirmação da saída (art. 593).
-- Interrupção na aplicação do perdimento (IN RFB 1.702, art. 68). Cancelamento: automático em 15 dias sem apresentação da carga (art. 69, I), pelo declarante ou pela fiscalização; não afasta infração (RA, art. 594).
-- Embarque fracionado, embarque antecipado, despacho posterior e exportação sem saída (IN, arts. 83 e 95). Reexportação e multa (RA, art. 592).
+**Detalhes da encomenda**
 
-**5.7 Casos especiais II (linha 1403; parte 7.2)**
-- Trocar a lista por três quadros: **proibido** (arts. 619-A, 621, 624, 628, 631, 634 e 636-A), **depende de autorização** (arts. 612 a 616, 619, 620, 622, 623, 626 e 633) e **só para habilitado** (arts. 615, 617 e 618-A).
-- Coluna obrigatória "entrada, saída ou as duas". Confronto Iphan (art. 626) × Ministério da Cultura (arts. 628 e 631).
-- Os códigos dos diamantes estão no próprio RA (art. 633, § 1º); a nota os atribui ao curso (linha 1422). Nomes atuais dos órgãos: só com norma (pendência).
+- O que o encomendante paga pela revenda, mesmo adiantado, conta como **recurso próprio** da importadora (IN, art. 3º, § 3º).
+- Pedir garantia ou sinal não descaracteriza a operação (§ 4º).
+- O encomendante pode participar da negociação no exterior (§ 2º; RA, art. 106, § 4º).
 
-**5.8 OTM, unitização e perícia (linha 1620; partes 6.3 e 3.1)**
-- Contrato único, duas ou mais modalidades, serviços incluídos (Lei 9.611, arts. 2º, 3º, 5º e 7º). Responsabilidade perante o contratante (arts. 12 e 13) e a Fazenda (arts. 28 a 30). Trânsito único (art. 27).
-- Limite que a nota não traz: no perdimento de **veículo**, a multa não passa de três vezes o valor da mercadoria transportada (art. 29, parágrafo único).
-- Habilitação na RFB, 10 anos, garantia e dispensa (RA, art. 811). Unitização (art. 812).
-- O período de responsabilidade "da concessão do trânsito à entrega no destino" (linha 1631) vem do curso: sai, se não houver norma.
+**Presunções (RA, art. 106)**
 
-**5.9 Remessas internacionais (linha 1839; parte 6.2)**
-- Competência (RA, art. 668) e o que é postal × expressa. Quem declara é a ECT ou o courier (IN RFB 1.737, art. 35).
-- Valores já vistos na IN: DIR até US$ 3.000 (art. 37), teto anual de US$ 150.000 para a pessoa jurídica na hipótese da norma, US$ 10.000 para medicamento de pessoa física, DRE até US$ 1.000.
-- Antes de redigir, ler a IN inteira. Fracionamento e falsa declaração de conteúdo ligam ao perdimento (RA, art. 689, XV e XVI).
+- Uso de recursos de terceiro: presume-se conta e ordem dele (§ 2º).
+- Encomenda fora dos requisitos da RFB: presume-se conta e ordem (§ 5º).
+
+**Antes do registro:** adquirente e encomendante precisam estar habilitados no Siscomex e vinculados à importadora no Portal Único (IN, art. 4º). A exigência não vale para **pessoa física** (parágrafo único), que só pode atuar para os fins admitidos na norma de habilitação (arts. 2º, § 3º, e 3º, § 7º). A importadora informa o CNPJ ou CPF do cliente e anexa o contrato (art. 5º).
+
+**Ocultar o cliente** por fraude ou simulação leva ao perdimento, exista ou não contrato (arts. 2º, § 4º, e 3º, § 8º; RA, art. 689, XXII).
+
+*Exemplo ilustrativo (sem lastro):* a rede Alecrim quer cafeteiras coreanas. Se ela fecha a compra em Seul e contrata a Porto Leste para o despacho, a Alecrim é contribuinte e a Porto Leste, solidária. Se a Porto Leste compra com caixa próprio para revender à Alecrim, os papéis se invertem.
+
+⚠️ **Troca comum:** repetir o RA e chamar de solidário o adquirente por conta e ordem.
+
+> [!info]- Ponte
+> [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]]: o quadro completo de contribuintes, responsáveis e solidários.
+
+### 5.2 Despacho de importação (parte 2.1)
+
+**O que é:** o procedimento que verifica se os dados declarados pelo importador são exatos diante da mercadoria, dos documentos e da legislação (RA, art. 542).
+
+**Universalidade (art. 543):** <mark style="background:#fff88f">toda mercadoria vinda do exterior passa por despacho</mark>, seja a importação definitiva ou não, haja ou não II a pagar. A reimportada também (parágrafo único).
+
+| Caso | Tratamento |
+| --- | --- |
+| Mala diplomática ou consular | **dispensada** de despacho; só documentos e objetos de uso oficial, com sinais externos, entregue a pessoa credenciada (art. 547) |
+| Urna funerária | **não** é dispensada: despacho prioritário, em rito sumário; o desembaraço espera a autoridade sanitária (art. 548) |
+| Bagagem de diplomata | a regra especial é sobre **verificação**, não sobre despacho (art. 567; ver 5.3) |
+
+**Onde:** zona primária ou secundária (art. 544).
+
+**Quando começa:** no <mark style="background:#fff88f">registro da declaração</mark> (art. 545), que é a numeração dela pela RFB no Siscomex (§ 1º). O que o importador declarou continua valendo para efeitos fiscais, mesmo se o despacho parar e a mercadoria for abandonada (art. 549).
+
+**Consumo × admissão (IN SRF 680/2006, art. 2º)**
+
+| Despacho para consumo | Despacho para admissão |
+| --- | --- |
+| mercadoria com benefício de **drawback** | mercadoria que entra em regime aduaneiro especial ou aplicado em área especial |
+| destinada à ZFM, à Amazônia Ocidental, a ALC ou a ZPE | |
+| remessa ou bem de viajante no regime comum | |
+| mercadoria admitida em regime especial que depois passa ao regime comum | |
+
+⚠️ ZFM, ALC e ZPE aparecem expressamente em **consumo** (inciso I, "b"). O inciso II fala, em termos gerais, de regimes aplicados em áreas especiais. Se a questão citar a IN, siga a lista.
+
+**O que precisa estar pronto para registrar (IN, art. 15):** cadastro regular; licença, se exigida; carga chegada; débito dos tributos aceito pelo banco; ausência de irregularidade impeditiva; carga em condição de vinculação no sistema.
+
+**Registro antes da chegada (art. 17):** a IN o admite em lista fechada, entre outros para granel com descarga direta, carga perigosa, perecíveis e animais vivos, papel de imprensa, órgão público, transporte terrestre, fluvial ou lacustre e importador OEA-Conformidade Nível 2. Nos canais com conferência, o desembaraço espera os dados finais e a diferença de tributo, pela legislação da **data do registro** (art. 50).
+
+A IN escreveu os arts. 15, 17 e 50 para a DI. As regras próprias da Duimp estão em ato da Coana que não consultei.
+
+**Prazos para começar:** estão no quadro de 4.7, com as consequências.
+
+*Exemplo ilustrativo (sem lastro):* uma universidade recebe um microscópio com alíquota zero de II. Não há imposto a pagar, mas há despacho, porque a regra do art. 543 não depende do tributo.
+
+⚠️ **Troca comum:** dizer que o despacho começa na descarga. A descarga abre o **prazo**; o registro abre o **despacho**.
+
+**Preservar aqui:** o callout da [[FGV 2023 - RFB - Analista-Tributário (Específicos)#Q70]], com o lastro trocado para RA, art. 543.
+
+### 5.3 Conferência aduaneira e perícia (parte 3.1)
+
+**Para que serve (RA, art. 564):** identificar o importador; verificar a mercadoria e a correção do que foi dito sobre natureza, classificação, quantidade e **valor**; confirmar as obrigações. É uma fase do despacho, não o despacho inteiro.
+
+**Canais (IN SRF 680, art. 21)**
+
+| Canal | Documentos | Mercadoria | Indício de fraude |
+| --- | --- | --- | --- |
+| Verde | não | não | não |
+| Amarelo | **sim** | não | não |
+| Vermelho | sim | **sim** | não |
+| Cinza | sim | sim | **sim** |
+
+- A seleção é por gerenciamento de riscos: regularidade fiscal, habitualidade, valor, origem e capacidade do importador, entre outros (§ 1º).
+- <mark style="background:#fff88f">Canal verde não é imunidade.</mark> A declaração pode ser redirecionada na análise fiscal (§ 2º), e o **chefe do setor** responsável pelo despacho pode mandar verificar, em qualquer canal, se souber de fato ou indício (art. 49).
+
+**Indício de fraude (arts. 41-A e 41-B)**
+
+- É apurado no canal cinza. Em outro canal também pode ser, com **ciência prévia** ao importador.
+- Prazo: **16 dias** da distribuição da declaração ao Auditor-Fiscal, em qualquer canal. Exigência fiscal suspende essa contagem, se for o caso (art. 43).
+- Se for preciso reter a mercadoria, abre-se o procedimento de combate a fraudes, e o despacho é interrompido (art. 41-A, §§ 2º e 3º).
+
+**Onde (RA, art. 565)**
+
+- Zona primária ou secundária.
+- Na secundária: recinto alfandegado; estabelecimento do importador, em ato de fiscalização ou para completar a conferência iniciada na zona primária; ou, por exceção, outro local com anuência prévia.
+
+**Quem verifica e diante de quem (RA, art. 566)**
+
+| Situação | Quem precisa estar presente |
+| --- | --- |
+| Regra | viajante, importador ou representante |
+| Mercadoria em recinto alfandegado | pode bastar o **depositário** (§ 1º) |
+| Bagagem ou carga sob responsabilidade do transportador | pode bastar o **transportador** (§ 2º) |
+
+- Quem verifica é o Auditor-Fiscal ou, **sob supervisão dele**, o Analista-Tributário.
+- Depositário e transportador, nesses casos, representam o importador na identificação, na quantidade e na descrição (§ 3º).
+- O importador pode acompanhar a distância (IN, art. 31, § 1º-A).
+- Cabem seleção e amostragem (RA, art. 568).
+
+**Mala × bagagem de diplomata**
+
+| | Mala diplomática (art. 547) | Bagagem (art. 567) |
+| --- | --- | --- |
+| Dispensa | do **despacho** | da **verificação** |
+| Exceção | — | fundadas razões de uso diverso do previsto nas Convenções de Viena ou de bem de importação proibida |
+| Se a exceção ocorrer | — | verifica-se na presença do interessado ou de representante autorizado |
+
+**Perícia (RA, arts. 569, 813 e 814)**
+
+- Serve para identificar e quantificar mercadoria, avaliar equipamentos e sistemas e atestar estado e valor residual de bens.
+- Podem fazê-la os laboratórios da RFB, órgãos públicos e entidades ou técnicos privados **previamente credenciados**.
+- Quem prova interesse legítimo pode levar **assistente técnico**, de livre escolha, pago por contrato. O assistente acompanha; não substitui o perito.
+
+*Exemplo ilustrativo (sem lastro):* um lote de tintas cai no amarelo. Os papéis estão certos, mas o chefe do setor recebe a informação de que há solvente controlado na carga. Ele pode mandar abrir os tambores, apesar do canal.
+
+⚠️ **Troca comum:** atribuir ao vermelho a apuração de fraude. O vermelho abre a carga; quem acrescenta a apuração é o cinza.
+
+### 5.4 Simplificação do despacho e OEA (parte 6.1)
+
+**O que a RFB pode facilitar por ato normativo (RA, art. 579)**
+
+| Facilidade | Vale para inadimplente em caso anterior? |
+| --- | --- |
+| Começar o despacho antes da chegada (inciso I) | **não** |
+| Entregar antes de iniciar o despacho (inciso II) | **não** |
+| Faixas de procedimento: entrega antes da conferência, com conferência parcial ou só no fim (inciso III) | o parágrafo único não o menciona |
+
+- Procedimento simplificado pode ser suspenso ou extinto por **conveniência administrativa** (art. 578, § 1º). Quem descumpre as regras responde pelas sanções do art. 735 (§ 2º).
+- Bens para **pesquisa e inovação**: prioridade e tratamento equivalente ao de perecíveis; a condição da isenção é fiscalizada de preferência depois do despacho (art. 579-A, §§ 1º e 3º).
+
+**Declaração simplificada (IN SRF 611/2006)**
+
+- A versão eletrônica atendia, por exemplo, pessoa física sem fim comercial e pessoa jurídica até US$ 3.000, e importação isenta ligada ao CNPq até US$ 10.000 (art. 3º).
+- O formulário atende, por exemplo, amostra sem valor comercial, bem de pessoa física sem fim comercial até US$ 500, órgão para transplante e medicamento com receita (art. 4º).
+- ⚠️ Desde 11/12/2026 o Siscomex **não aceita novos registros** de DI nem de DSI (Notícia Siscomex Importação 113/2026). A IN 611 continua publicada como vigente.
+
+**Operador Econômico Autorizado (LC 225/2026, arts. 33 a 38)**
+
+- **Ideia:** facilidade em troca de conformidade e segurança comprovadas.
+- **Adesão:** voluntária, por autorização, em <mark style="background:#fff88f">caráter precário e prazo indeterminado</mark> (art. 34). "Precário" quer dizer que a manutenção depende de continuar cumprindo os critérios (RA, art. 814-A, § 2º).
+- **Critérios:** histórico aduaneiro, controle de registros, solvência e regularidade fiscal, segurança da cadeia e gestão de riscos. **Devedor contumaz** não entra (art. 33, VI) e, se já estiver dentro, sai (art. 36, § 9º).
+- **Vantagens que a lei garante:** menos verificação, liberação mais rápida e pagamento diferido (art. 37, § 1º).
+
+**Pagamento diferido (art. 38)**
+
+| | Tributos e encargos |
+| --- | --- |
+| Já incluídos | II, IPI, PIS/Pasep e Cofins da importação, Cide-Combustíveis e Taxa Siscomex |
+| A RFB **pode** incluir | AFRMM, taxa do Mercante, antidumping, medidas compensatórias e salvaguardas |
+
+- Prazo: até o **20º dia do mês seguinte** ao do registro, ou o dia útil imediatamente posterior (§ 2º).
+- Atrasou: perde o diferimento nas declarações posteriores até regularizar (§ 3º).
+- IBS e CBS não estão nessa lista. Para eles, o regulamento pode fixar data posterior à entrega para o OEA (LC 214/2025, art. 76, § 3º).
+
+**Linha do tempo da exclusão (arts. 35 e 36)**
+
+| Etapa | Prazo |
+| --- | --- |
+| Ações corretivas | até 60 dias |
+| Ciência presumida da abertura do processo | 15 dias da entrega da comunicação |
+| Impugnação | 30 dias da ciência; sem ela, revelia e exclusão |
+| Recurso | 20 dias, **sem efeito suspensivo** |
+
+- As vantagens param já na **ciência da abertura** do processo, não na decisão (§ 3º).
+- Quem se regulariza antes da ciência da decisão do recurso tem o processo arquivado (§ 8º).
+
+*Exemplo ilustrativo (sem lastro):* uma importadora OEA registra declaração em 6/5. O II diferido vence em 20/6; se o dia não for útil, passa para o dia útil seguinte.
+
+⚠️ **Troca comum:** ler "prazo indeterminado" como direito adquirido. A autorização não tem data para acabar, mas pode acabar.
+
+> [!warning]- Pendência: IN RFB 2.318/2026
+> Modalidades, níveis e benefícios por modalidade ficaram fora porque o texto da norma não abriu.
+
+### 5.5 Despacho de exportação (parte 4.1)
+
+**O que é:** o mesmo exame de exatidão da importação, agora sobre os dados do **exportador**, para desembaraçar e deixar sair (RA, art. 580).
+
+**Quem passa:** toda mercadoria destinada ao exterior, inclusive a **reexportada**, salvo exceção legal (art. 581).
+
+| Caso | Tratamento |
+| --- | --- |
+| Mercadoria devolvida antes do despacho de importação | **pode** ser dispensada, conforme ato da RFB (art. 581, parágrafo único) |
+| Mala diplomática ou consular | dispensada (art. 582) |
+| Urna funerária | prioritário e sumário, antes da saída (art. 583) |
+
+**RA × prática**
+
+| Ponto | O que o RA diz | Como a DU-E funciona (IN RFB 1.702/2017) |
+| --- | --- | --- |
+| Registro | registro de exportação, comercial, financeiro, cambial e fiscal (arts. 584 e 585) | um só documento, com dados aduaneiros, administrativos, comerciais, financeiros, tributários, fiscais e logísticos (art. 7º) |
+| Documento base | declaração de exportação (art. 586) | DU-E, no Portal Único (arts. 7º, II, e 8º) |
+| Quem retifica | a autoridade, de ofício ou a pedido (art. 587) | o declarante ou exportador (art. 28) |
+| Início do despacho | — | registro da DU-E (art. 20) |
+
+**Papéis**
+
+- **Nota fiscal** é a base da DU-E, salvo dispensa (IN, art. 10).
+- Conhecimento e manifesto internacional, no original, só nas vias **terrestre, fluvial ou lacustre** (RA, art. 588, II; IN, art. 17).
+
+**Três formas (IN, art. 11):** própria; por operador de remessa expressa ou postal; por conta e ordem de terceiro. A **consorciada** reúne dois ou mais exportadores em uma única DU-E (art. 2º, VII). Dois estabelecimentos da mesma empresa não formam consórcio (art. 15, § 2º).
+
+**Onde (IN, art. 5º):** recinto aduaneiro de zona primária ou secundária; local de zona primária sob operador portuário, transportador internacional ou RFB; ou outro local autorizado, sob responsabilidade do exportador. Este último é o **despacho domiciliar**, que o Auditor-Fiscal pode indeferir (art. 6º).
+
+**Carga e espontaneidade**
+
+- O registro da DU-E liga os bens a uma **RUC**, identificador que não se repete (arts. 2º, VIII, e 24).
+- A <mark style="background:#fff88f">apresentação da carga</mark> inicia o procedimento fiscal e encerra a espontaneidade para mexer na DU-E (art. 56). Antes dela, retificar é livre; depois, depende de autorização (art. 28, II e III).
+- Em regra, a apresentação é registrada quando notas ou itens são recepcionados no sistema de carga. No despacho domiciliar e no embarque antecipado, basta registrar a DU-E (art. 57).
+
+*Exemplo ilustrativo (sem lastro):* uma vinícola registra a DU-E na segunda e percebe na terça que errou a quantidade. A carga só chega ao porto seco na quinta. Na terça ela corrige sozinha; na sexta precisaria de autorização.
+
+⚠️ **Troca comum:** dizer que o **registro** da DU-E acaba com a espontaneidade. Na DU-E, o marco é a apresentação da carga.
+
+### 5.6 Exportação: canais, desembaraço e averbação (parte 4.2)
+
+| | Importação | Exportação |
+| --- | --- | --- |
+| Informação econômica conferida | **valor** (RA, art. 564) | **preço** (RA, art. 589) |
+| Canais | verde, amarelo, vermelho e cinza (IN SRF 680, art. 21) | verde, **laranja** e vermelho (IN RFB 1.702, art. 58) |
+| Efeito do desembaraço | registra o fim da conferência (RA, art. 571) | registra o fim **e autoriza o embarque** (RA, art. 591) |
+| Ato que confirma a operação | entrega (art. 576) | **averbação** (art. 593) |
+
+**Canais da DU-E:** verde libera sem exame; laranja examina documentos; vermelho examina documentos e mercadoria. Diante de indício de irregularidade, o Auditor-Fiscal pode **bloquear** a DU-E em qualquer fase e em qualquer canal (IN, art. 58, § 2º).
+
+**Desembaraço com problema**
+
+- Divergência ou infração que **não impeça a saída** não segura a carga, desde que a prova fique garantida (RA, art. 591, parágrafo único).
+- Laudo demorado também não segura, salvo se puder revelar bem de saída proibida (IN, art. 64, § 1º).
+- Na **reexportação**, as multas são pagas antes do desembaraço (RA, art. 592).
+- O despacho é interrompido na aplicação do **perdimento** (IN, art. 68).
+
+**Averbação:** confirma que a mercadoria <mark style="background:#fff88f">saiu do País</mark> (RA, art. 593). Sem ela, o bem não conta como exportado para fins fiscais e cambiais (IN, art. 92). Costuma ser automática; se os dados não baterem, a fiscalização a faz e registra as divergências (arts. 90 e 91).
+
+**Cancelamento da DU-E (IN, art. 69)**
+
+| Quem | Quando |
+| --- | --- |
+| O sistema | **15 dias** do registro sem apresentação da carga |
+| Declarante ou exportador | desistência, erro que o sistema não corrige ou exigência impossível de atender |
+| Fiscalização | se o interessado não cancelar no prazo da exigência, ou em outro caso justificado |
+
+Cancelar não apaga infração (RA, art. 594, parágrafo único; IN, art. 69, § 3º).
+
+**Quando a ordem normal muda**
+
+| Situação | O que muda |
+| --- | --- |
+| Embarque fracionado | um registro no sistema de carga **por embarque** (IN, art. 83); o embarque continua vindo **depois** do desembaraço (art. 80) |
+| Embarque antecipado | embarca **antes** do desembaraço: carga que exige embarque parcelado e longo, ou carga aquaviária fora de contêiner cuja recepção não usou a nota de exportação (arts. 95, I, e 96) |
+| Despacho posterior | a DU-E vem depois da saída, como no consumo de bordo e na venda de pedras preciosas em loja franca (art. 102) |
+| Exportação sem saída | exportação ficta e depósito alfandegado certificado (art. 105) |
+
+No embarque antecipado, a DU-E é retificada com as notas em **10 dias** corridos da conclusão do embarque. O prazo é de **60 dias** para petróleo bruto e derivados e para produtos da siderurgia e da mineração, no transporte aquaviário fora de contêiner (art. 100, II).
+
+*Exemplo ilustrativo (sem lastro):* a fiscalização acha erro na classificação de um lote de calçados que pode sair sem restrição. Fotografa, guarda amostra, formaliza a exigência e libera. O navio parte; a averbação confirma a exportação; a cobrança segue seu caminho.
+
+⚠️ **Troca comum:** tratar desembaraço e averbação como sinônimos. O primeiro permite sair; a segunda confirma que saiu.
+
+### 5.7 Controles por mercadoria II (RA, arts. 612 a 636-A; parte 7.2)
+
+Antes de decorar a mercadoria, veja o **sentido** (entrada, saída ou os dois) e o **tipo de barreira**.
+
+**A. Proibido**
+
+| Mercadoria | Sentido | Exceção |
+| --- | --- | --- |
+| DDT (art. 619-A) | entrada, saída **e armazenamento** | — |
+| Peles e couros de anfíbios e répteis, **em bruto** (art. 621) | saída | — |
+| Cavalo importado para reprodução (art. 624) | saída | ficou no País, como reprodutor, por **3 anos consecutivos** |
+| Obras de arte e ofícios até o fim da monarquia (art. 628) | saída | autorização do Ministério da Cultura |
+| Bibliotecas e acervos de obras brasileiras ou sobre o Brasil, dos séculos XVI a XIX; periódicos com mais de 10 anos; partituras antigas (art. 631) | saída | autorização do Ministério da Cultura |
+| Diamante bruto de país **fora** do Processo de Kimberley (art. 634) | entrada e saída | — |
+| Resíduos perigosos, rejeitos e resíduos danosos (art. 636-A) | entrada | nem para tratamento, reúso ou recuperação |
+
+**B. Depende de licença, autorização ou certificado**
+
+| Mercadoria | Sentido | Quem decide |
+| --- | --- | --- |
+| Bens sensíveis: uso duplo e uso nuclear, químico ou biológico (art. 612) | **saída** | Ministério da Ciência e Tecnologia |
+| Materiais nucleares (art. 613) | entrada e saída | CNEN |
+| Produto com elemento nuclear junto de substância de maior valor (art. 614) | saída | CNEN |
+| Organismos geneticamente modificados (art. 616) | entrada e saída | CTNBio ou órgãos de registro e fiscalização |
+| Agrotóxicos (art. 619) | entrada e saída | registro prévio em órgão federal |
+| Fauna silvestre (art. 620) | **entrada** | parecer e licença do Ministério do Meio Ambiente |
+| Animais silvestres e insetos (art. 622) | **saída** | guia de trânsito; dispensada para instituição científica oficial |
+| Espécies aquáticas ornamentais e de aquicultura (art. 623) | entrada | órgão competente |
+| Objeto arqueológico, pré-histórico, numismático ou artístico (art. 626) | saída | **Iphan** |
+| Diamante bruto de participante (arts. 633 e 636) | entrada e saída | Certificado do Processo de Kimberley; a RFB confere o lote |
+
+**C. Só para quem é habilitado**
+
+| Mercadoria | Quem pode |
+| --- | --- |
+| Medicamentos, insumos, cosméticos e saneantes, na entrada e na saída (art. 615) | empresa autorizada pelo Ministério da Saúde **e** licenciada pelo órgão sanitário |
+| Biodiesel, na entrada (art. 617) | sociedade brasileira autorizada pela ANP **e** com registro especial na RFB |
+| Gás natural, na entrada e na saída (art. 618-A) | empresa ou consórcio brasileiro autorizado pelo Ministério de Minas e Energia |
+
+- **Registro do biodiesel:** produtor de pequeno porte pode ter registro provisório por até 6 meses (art. 617, § 1º). Do cancelamento cabe recurso ao Ministro da Fazenda em 10 dias (art. 618, § 2º).
+- **Equídeo temporário** (turfe, hipismo, polo, feira, circo): sai em até **60 dias** do fim do evento, ou fica por importação regular (art. 625).
+
+**Confronto que derruba: Iphan × Ministério da Cultura**
+
+| | Iphan (arts. 626 e 627) | Ministério da Cultura (arts. 628 a 632) |
+| --- | --- | --- |
+| Bem | arqueológico, pré-histórico, numismático, artístico | arte até o fim da monarquia; livros e acervos antigos |
+| Regra | sai com **licença** | **não sai**, salvo autorização |
+| Destino do apreendido | Iphan | museus do País (arte) ou patrimônio público, após manifestação do Ministério (livros) |
+
+Os nomes dos órgãos são os do RA. A estrutura atual não foi conferida (pendência).
+
+*Exemplo ilustrativo (sem lastro):* um colecionador quer mandar para fora uma machadinha indígena pré-histórica e um retrato pintado no Rio em 1850. A machadinha depende de licença do Iphan. O retrato está proibido, salvo autorização do Ministério da Cultura.
+
+⚠️ **Troca comum:** estender a regra ao sentido errado. O art. 612 trata de **exportação** de bem sensível; o art. 636-A, de **importação** de resíduo.
+
+### 5.8 Transporte multimodal e unitização (parte 6.3)
+
+**O que é (Lei 9.611/1998, art. 2º):** <mark style="background:#fff88f">um contrato, duas ou mais modalidades, um responsável</mark>, da origem ao destino. É internacional quando a origem ou o destino fica fora do País.
+
+**O que está dentro (art. 3º):** transporte, coleta, unitização e desunitização, movimentação, armazenagem, entrega e serviços correlatos contratados, inclusive **consolidação e desconsolidação documental**.
+
+**O operador (OTM):** pessoa jurídica contratada como principal, que usa meios próprios ou de terceiros e pode **não** ser transportador (art. 5º). Emite o conhecimento multimodal (art. 7º).
+
+**Duas responsabilidades**
+
+| | Perante o contratante | Perante a Fazenda |
+| --- | --- | --- |
+| Alcance | do recebimento da carga à entrega ao destinatário (art. 13) | crédito tributário exigível (art. 28) |
+| Terceiros | responde por eles como se fossem ele (art. 12) | solidário com expedidor e subcontratados; o OTM é o **preferencial** |
+| Regresso | sim (art. 12, parágrafo único) | sim (art. 28, parágrafo único) |
+| Limite | valor declarado mais frete e seguro (art. 17), sem limite se houver dolo ou culpa (art. 20) | cláusula que restrinja a responsabilidade tributária é **nula** (art. 30) |
+
+**Dano ao Erário:** provada a responsabilidade do OTM, o perdimento vira **multa** igual ao valor do bem (art. 29). Se o bem for o **veículo**, a multa não passa de **três vezes** o valor da mercadoria transportada (parágrafo único).
+
+**Trânsito aduaneiro:** se o desembaraço ocorrer fora do ponto de entrada ou de saída, uma só concessão vale para todos os percursos nacionais, e o beneficiário é o OTM (art. 27).
+
+**Habilitação na RFB (RA, art. 811)**
+
+- Exigida no transporte multimodal **internacional**, por **10 anos**, prorrogáveis por igual período.
+- Requisitos: registro no órgão de transportes, compromisso de garantia no valor do crédito suspenso e acesso ao Siscomex.
+- Patrimônio líquido acima de **R$ 2.000.000** dispensa a garantia (§ 2º).
+- O RA manda registrar na Secretaria-Executiva do Ministério dos Transportes. O órgão atual não foi conferido (pendência).
+
+**Unitizar e desunitizar em recinto alfandegado:** só agente previamente credenciado pela RFB (RA, art. 812).
+
+*Exemplo ilustrativo (sem lastro):* a Rota Única leva máquinas de Hamburgo a Goiânia por navio, trem e caminhão, com um só contrato. O trem é de outra empresa e danifica a carga. O cliente cobra da Rota Única, que depois cobra da ferrovia.
+
+⚠️ **Troca comum:** limitar a responsabilidade do OTM ao trecho que ele mesmo transporta.
+
+**Preservar aqui:** a âncora `^lei9611`, os literais e o callout da Q44 da RFB 2023, com lastro nos arts. 2º e 3º da lei.
+
+### 5.9 Remessas internacionais (parte 6.2)
+
+O RA tem um artigo só: a RFB controla malas e remessas postais internacionais (art. 668). O resto está na IN RFB 1.737/2017.
+
+| | Remessa postal | Remessa expressa |
+| --- | --- | --- |
+| Responsável | ECT | empresa de **courier** habilitada |
+| Prazo para iniciar o despacho pelo Siscomex Remessa (art. 32) | **15 dias** | **72 horas** |
+| Contado de | chegada ao recinto do despacho | igual |
+
+Passado o prazo, a remessa volta ao exterior em até 15 dias, salvo retenção, apreensão ou outra destinação (art. 32, § 1º).
+
+**Quem declara:** a ECT ou o courier registra a **DIR** (art. 35). O registro inicia o despacho e marca o cálculo do II (art. 36). O contribuinte continua sendo o destinatário (art. 59, § 2º).
+
+**Sem formalidade**
+
+- Mala diplomática ou consular: dispensada de despacho (art. 15).
+- Remessa postal só com documentos, cartas, cartões e impressos, e mala M: **desembaraçada** sem despacho formal (art. 16).
+
+**Limites da DIR (arts. 37 e 38)**
+
+| Caso | Limite |
+| --- | --- |
+| Regra | US$ 3.000 por remessa |
+| Medicamento acabado, para pessoa física | US$ 10.000; acima de US$ 3.000, a remessa só pode conter medicamento (§§ 6º e 7º) |
+| Pessoa jurídica, para revenda ou indústria | US$ 3.000 por remessa **e** US$ 150.000 no ano, sem licença no Siscomex Importação (§ 1º) |
+| Documentos, retorno alheio à vontade do remetente, missões diplomáticas e entes públicos com isenção ou imunidade, entre outros | **sem limite** |
+
+**Pessoa física não importa para revender ou industrializar**, salvo produtor rural, artesão, artista ou assemelhado (art. 30).
+
+**Regime simplificado (RTS)**
+
+- É a opção automática quando a remessa cabe nos requisitos (art. 22).
+- Cobra II e isenta de IPI, PIS/Pasep e Cofins da importação (arts. 21 e 24).
+- Fora dele: bebida alcoólica e fumo (art. 23).
+- As alíquotas ficam em [[P2 - Legislação Aduaneira#II: regimes de tributação simplificada, especial e unificada]]. IBS e CBS têm regra própria (LC 214/2025, arts. 95 a 97).
+
+**Exigência, discordância e devolução**
+
+1. Exigência registrada na DIR: **30 dias** para cumprir (art. 50, § 2º).
+2. Sem resposta: o operador pede cancelamento e devolução em até **15 dias** (art. 54, I).
+3. Liberada com tributo a pagar: guarda de **20 dias** (art. 2º, XII).
+4. Discordou do valor: **um** pedido de revisão, dentro da guarda e antes de pagar (art. 51, § 2º). A decisão é em instância única (§ 3º). Mantida a discordância, há lançamento pelo Decreto 70.235/1972 (§ 5º).
+
+**Dividir a remessa**
+
+- Na importação, não se desmembra nem se desembaraça parte, salvo retenção, apreensão ou falta de autorização sobre parte dos bens (art. 77).
+- Fracionar para fugir de tributo ou controle, ou declarar conteúdo falso em remessa postal, dá **perdimento** (RA, art. 689, XV e XVI).
+
+**Exportação por remessa**
+
+- **DRE** até **US$ 1.000** por remessa (art. 67, I).
+- **DU-E** quando houver anuência de outro órgão (art. 66).
+- DRE e formulário simplificado não servem para bem sujeito ao Imposto de Exportação (art. 67, § 3º).
+- Não saem por remessa: cigarros, salvo os do fabricante com registro especial, e moeda corrente, salvo a comemorativa do Banco Central (art. 69).
+
+*Exemplo ilustrativo (sem lastro):* Lia compra um violão de US$ 600 e o courier registra a DIR. A fiscalização pede a fatura em 4/8. Lia tem 30 dias desse registro para apresentá-la. Sem resposta, o courier tem mais 15 dias para pedir o cancelamento e a devolução.
+
+⚠️ **Troca comum:** inverter os prazos de início: **72 horas** são do courier; **15 dias**, dos Correios.
 
 ## 6. Questões inéditas (estilo FGV)
 
@@ -507,14 +908,14 @@ Está correto apenas o que se afirma em
 
 ### Pendências
 
-1. **Tema 1.042 do STF, Súmula 323 e SV 48:** portal.stf.jus.br recusou o acesso (erro 403). A busca mostrou um trecho do portal igual à tese transcrita na nota, mas a página não foi aberta.
-2. **DL 37/1966:** baixar o texto integral para o cofre e conferir os arts. 44 a 54, 138 e 139.
-3. **Desligamento da DI:** a página é de 1º/12/2026. Confirmar se a data de 10/12 foi cumprida e a lista de exceções.
-4. **Revisão na exportação:** achar a norma que ligue "registro de exportação" ao registro da DU-E.
-5. **Lançamento por homologação × confissão:** a LC 214 mudou o art. 44 do DL 37. Rever também a seção *Lançamento dos tributos na importação*, fora deste bloco.
-6. **IN RFB 2.318/2026 (OEA):** não consegui abrir o texto; modalidades, níveis e o ato que certifica continuam só com o curso.
-7. **IN RFB 1.737/2017:** li só os trechos de valor e prazo.
-8. **Portaria COANA da Duimp, IN SRF 242/2002, Decreto 3.411/2000 e nomes atuais dos órgãos (ANM, ANTT, ANP):** não consultados.
+1. **Tema 1.042 do STF, Súmula 323 e SV 48:** portal.stf.jus.br recusou o acesso (erro 403). Fora do texto.
+2. **IN RFB 2.318/2026 (OEA):** o Diário Oficial não entregou o texto. Modalidades, níveis e benefícios ficaram fora.
+3. **Regras próprias da Duimp (ato da Coana):** canais, registro antecipado e parametrização dos anuentes. A IN SRF 680 descreve esses passos para a DI.
+4. **DL 37/1966:** o site do Planalto não respondeu na segunda etapa. Os arts. 31, 32 e 44 foram conferidos nas leis que os alteraram; o texto integral ainda precisa ir para o cofre.
+5. **Revisão na exportação:** achar a norma que ligue "registro de exportação" ao registro da DU-E.
+6. **Lançamento por homologação × confissão:** rever também a seção *Lançamento dos tributos na importação*, fora deste bloco.
+7. **Nomes atuais dos órgãos** (transportes, mineração, gás, cultura, ciência) e **IN SRF 242/2002** (internação): não consultados.
+8. **Habilitação da pessoa física** (IN RFB 1.984/2020, art. 4º, § 3º): citada pela IN 1.861, não lida.
 
 ### Decisões para o dono
 
