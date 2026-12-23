@@ -26,6 +26,7 @@ Sem histórico: iniciante. Lote certo: sobe um. Erro: desce um, com outra redaç
 - 5 alternativas (A–E), cada uma uma afirmação completa; distrator = um dado real trocado (abrangência, exceção, periodicidade), **um eixo por distrator**, de preferência um erro que o Pedro já cometeu.
 - Misture caso concreto, "é correto afirmar" e "Está correto apenas o que se afirma em"; "incorreta" no máximo 1 por lote. Rótulo `(estilo FGV)`.
 - Questão FCC vira FGV na forma; o ponto e o gabarito ficam. IBAM nunca é molde.
+- **Por matéria:** uma vez por sessão, `sed -n '/^## 7\./,$p' "Detalhes/RFB/Inteligência FGV.md"` dá o que o VINTEUM destaca em cada uma e como a FGV cobra. É opinião de curso: escolhe o ângulo e a forma, nunca é lastro nem muda o ponto pedido.
 - Jeito novo de a FGV cobrar: registre em `Detalhes/RFB/Inteligência FGV.md`.
 
 ## Gabarito embaralhado

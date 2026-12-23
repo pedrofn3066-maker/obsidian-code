@@ -6,7 +6,11 @@ Fonte única do **estilo** das questões que as skills montam ou reescrevem (`/a
 
 **FGV**, Auditor-Fiscal da Receita Federal (foco desde 05/12/2026; painel em `RFB/RFB.md`). Nos scripts, a mesma escolha está em `PY/banca_alvo.py` (`BANCA_ALVO`). Antes, a banca-alvo era a FCC (SEFAZ-RS); para voltar, troque os dois.
 
-Base empírica: `Detalhes/RFB/Inteligência FGV.md` (prova da FGV para AFRFB de 2023, 140 questões). Amostra única: é sinal, não lei. Jeito novo de a FGV cobrar: registre lá (regra 6 do `CLAUDE.md`).
+Base empírica: `Detalhes/RFB/Inteligência FGV.md` (prova da FGV para AFRFB de 2023, 140 questões). Amostra única: é sinal, não lei.
+
+**Por matéria:** antes do primeiro lote de uma matéria na sessão, leia a tabela da seção 7 daquele arquivo (o que o VINTEUM destaca e como diz que a FGV cobra, lida do edital de 2026): `sed -n '/^## 7\./,$p' "Detalhes/RFB/Inteligência FGV.md"`. É **opinião de curso**: serve para escolher o ângulo e a forma do item entre os pontos que já têm lastro. Não é fonte de fato, não muda o ponto pedido pelo Pedro e perde para a prova de 2023 e para o edital quando divergir.
+
+Jeito novo de a FGV cobrar: registre lá (regra 6 do `CLAUDE.md`).
 
 ## Fontes de estilo e de conteúdo
 
