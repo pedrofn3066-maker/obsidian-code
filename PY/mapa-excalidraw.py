@@ -26,6 +26,8 @@ Opcionais no spec (desde 05/11/2026, pedido do Pedro: menos esticado na horizont
                          cada ramo, os filhos descem em escada (recuo + seta em L), como esquema de caderno.
   "layout": "misto"      meio-termo: ramos em colunas, como no vertical, mas cada erro aponta para a
                          regra à DIREITA dele, numa linha só (o par erro → regra fica lado a lado).
+  "lado" (ramo de 1º nível)  "dir" ou "esq": fixa o lado no layout padrão (raiz no centro); sem
+                         ele, os lados se equilibram pela altura (23/12/2026).
   "rotulo" (em um nó)    texto curto escrito na seta que chega ao nó (ex.: por que errei). No misto,
                          o rótulo do erro vai na seta horizontal erro → regra, nunca na linha do
                          ramo (06/11/2026). É sempre rótulo preso à seta (containerId), nunca
@@ -135,23 +137,25 @@ def _posicionar(no, x_borda, y_topo, lado):
 def _layout(raiz):
     _medir(raiz, 0)
     filhos = raiz.get("filhos", [])
+    # com frames, os ramos se afastam para uma moldura (e o nome dela) não cobrir a outra (23/12/2026)
+    gap = GAP_Y + (2 * PAD_FRAME + 40 if FRAMES["on"] else 0)
     # divide os ramos em dois lados equilibrando a altura
     dir_, esq, hd, he = [], [], 0, 0
     for f in filhos:
-        if hd <= he:
-            dir_.append(f); hd += f["_bloco"] + GAP_Y
+        if (f.get("lado") or ("dir" if hd <= he else "esq")) == "dir":
+            dir_.append(f); hd += f["_bloco"] + gap
         else:
-            esq.append(f); he += f["_bloco"] + GAP_Y
+            esq.append(f); he += f["_bloco"] + gap
     raiz["_x"], raiz["_y"] = -raiz["_w"] / 2, -raiz["_h"] / 2
     for grupo, lado in ((dir_, 1), (esq, -1)):
         if not grupo:
             continue
-        soma = sum(f["_bloco"] for f in grupo) + GAP_Y * (len(grupo) - 1)
+        soma = sum(f["_bloco"] for f in grupo) + gap * (len(grupo) - 1)
         y = -soma / 2
         borda = raiz["_w"] / 2 + GAP_X * 1.4 if lado > 0 else -raiz["_w"] / 2 - GAP_X * 1.4
         for f in grupo:
             _posicionar(f, borda, y, lado)
-            y += f["_bloco"] + GAP_Y
+            y += f["_bloco"] + gap
         for f in grupo:
             f["_lado"] = lado
 

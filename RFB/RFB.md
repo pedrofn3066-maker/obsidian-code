@@ -37,6 +37,9 @@ As provas de 2023, o gabarito e o resultado estão em `inbox/RFB/provas-fgv/`. A
 
 ## 2. Matriz de cobertura
 
+> [!example]- 🗺️ Mapa mental: Edital RFB 2026 inteiro
+> ![[Mapa - Edital 2026.excalidraw|900]]
+
 Disciplinas agrupadas pelos módulos do **conteúdo programático provisório** (27/11/2026, retificado em 30/11/2026; verticalizado em `inbox/RFB/`). A coluna de questões ainda é a da prova de 2023, porque o conteúdo provisório não traz quantidade nem peso; o `pontos` do frontmatter de cada nota segue esse número até o edital. Em 2023 Direito Constitucional e Direito Administrativo estavam no Módulo II, e Contabilidade e Auditoria no Módulo I: por isso a soma de cada módulo não fecha com 80 e 60.
 
 ### Pesos do edital de 2026 (18/12/2026)
