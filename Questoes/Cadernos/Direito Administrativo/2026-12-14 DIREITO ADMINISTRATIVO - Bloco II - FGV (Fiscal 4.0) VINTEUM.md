@@ -9,18 +9,18 @@ banca: "FGV"
 bancas: {"FGV": 40}
 ano_min: 2023
 ano_max: 2026
-fiscal_pct: 28
+fiscal_pct: 30
 pontos: "[[Questoes/Pontos/2026-12-14 DIREITO ADMINISTRATIVO - Bloco II - FGV (Fiscal 4.0) VINTEUM]]"
 ---
 # Caderno — DIREITO ADMINISTRATIVO - Bloco II - FGV (Fiscal 4.0) VINTEUM (14/12/2026)
 
 Texto do TEC, gravado por `PY/tec-caderno-nota.py` para a `/absorver-caderno` montar itens combinados. Não edite à mão: regerar sobrescreve. O ponto cobrado de cada questão fica na nota de [[Questoes/Pontos/2026-12-14 DIREITO ADMINISTRATIVO - Bloco II - FGV (Fiscal 4.0) VINTEUM|pontos]].
 
-Status: sem resposta 25, acertou 8, errou 7. Bancas: FGV 40.
+Status: acertou 18, errou 12, sem resposta 10. Bancas: FGV 40.
 
 ## Poder de Polícia (7)
 
-### Q30 · #3851196 · FGV Notário e Registrador (TJ MS) 2026 · sem resposta
+### Q30 · #3851196 · FGV Notário e Registrador (TJ MS) 2026 · errou
 
 Diante do desabamento de uma construção não habitada que estava sendo realizada sem o devido licenciamento municipal, que resultou na morte de cinco pessoas, (dois trabalhadores e três transeuntes), as autoridades competentes da edilidade foram questionadas quanto a uma possível omissão diante da situação, dado o caráter flagrantemente irregular da obra.
 
@@ -28,13 +28,13 @@ Ao prestar esclarecimentos acerca de tais fatos, as aludidas autoridades salient
 
 Considerando que a lei local previa a aplicação de multa, bem como a adoção das medidas de embargo e demolição da obra para as infrações cometidas em tais circunstâncias, é correto afirmar que:
 
-- **A)** apesar de a multa não ser dotada do atributo da autoexecutoriedade, a medida de embargo da obra apresenta tal característica, de modo que não era necessário que a Administração aguardasse a decisão liminar do Judiciário para fazer cumprir regular determinação em tal sentido;
+- **A)** apesar de a multa não ser dotada do atributo da autoexecutoriedade, a medida de embargo da obra apresenta tal característica, de modo que não era necessário que a Administração aguardasse a decisão liminar do Judiciário para fazer cumprir regular determinação em tal sentido; ✅
 - **B)** tanto a multa quanto a medida de demolição são dotadas do atributo da autoexecutoriedade, de modo que a atuação jurisdicional era prescindível para que a Administração adotasse as condutas necessárias para ultimar o cumprimento de tais determinações;
-- **C)** apenas a multa é dotada do atributo da autoexecutoriedade, razão pela qual o embargo e a demolição da obra na situação descrita, por não gozarem de tal característica, dependiam de pronunciamento jurisdicional para serem levados a efeito pela Administração;
+- **C)** apenas a multa é dotada do atributo da autoexecutoriedade, razão pela qual o embargo e a demolição da obra na situação descrita, por não gozarem de tal característica, dependiam de pronunciamento jurisdicional para serem levados a efeito pela Administração; ← marcou
 - **D)** considerando que o embargo e a demolição da obra são medidas previstas em lei, dotadas de autoexecutoriedade, a Administração não tinha o interesse de agir para o ajuizamento de demanda com vistas a exigir a sua implementação, ainda que o imóvel fosse habitado;
 - **E)** somente a demolição da obra, por não gozar do atributo da autoexecutoriedade, dependia do ajuizamento de demanda para ser efetuada pela Administração, de modo que, em relação à multa e à demolição, é vedado o ajuizamento de demanda com vistas a levar a efeito as providências pertinentes.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
 ### Q31 · #3600285 · FGV Analista de Gestão (TCE-PE) 2025 · sem resposta
 
@@ -490,7 +490,7 @@ Gabarito: **C**
 >
 > Portanto, como na hipótese **II **é cabível considerar o servidor como agente de fato, devendo o ato ser convalidado pela Administração, gabarito **LETRA C**.
 
-### Q16 · #3043730 · FGV Auditor de Controle Externo (TCE-PA) 2024 · sem resposta
+### Q16 · #3043730 · FGV Auditor de Controle Externo (TCE-PA) 2024 · acertou
 
 No exercício de suas atribuições como auditor de controle externo do Tribunal de Contas do Estado do Pará, Vinícius verificou a existência de determinados atos administrativos que apresentam vícios que acredita serem sanáveis, razão pela qual passou a aprofundar o seu conhecimento com relação à convalidação, para fins de verificar a sua aplicabilidade e efeitos nas situações em análise.
 
@@ -498,7 +498,7 @@ Diante dessa situação hipotética, é **correto **afirmar, acerca do tema, que
 
 - **A)** qualquer violação ao ordenamento jurídico é passível de convalidação, com efeitos ex nunc, independentemente de sua gravidade.
 - **B)** entre os vícios que podem ser convalidados, com efeitos ex tunc, estão o desvio de finalidade e o vício de motivo.
-- **C)** os vícios de competência e de forma, quando não essenciais ao ato administrativo, são passíveis de convalidação com efeitos ex tunc. ✅
+- **C)** os vícios de competência e de forma, quando não essenciais ao ato administrativo, são passíveis de convalidação com efeitos ex tunc. ✅ ← marcou
 - **D)** a convalidação não pode ser aplicada a nenhum vício em que haja violação à lei, restringindo-se às meras irregularidades, com efeitos ex nunc.
 - **E)** apenas os vícios de objeto, quando plúrimo, podem ser convalidados com efeitos ex tunc.
 
@@ -567,7 +567,7 @@ Gabarito: **C**
 >
 > Portanto, gabarito **LETRA C**.
 
-### Q17 · #3118218 · FGV Técnico Judiciário (TRF 1ª Região) 2024 · sem resposta
+### Q17 · #3118218 · FGV Técnico Judiciário (TRF 1ª Região) 2024 · errou
 
 Diante de uma indagação acerca de em qual situação é possível a convalidação de um ato administrativo eivado de vício, Ribamar, regularmente investido no cargo de técnico judiciário do Tribunal Regional Federal da 1ª Região, respondeu corretamente que tal sanatória voluntária é cabível quando:
 
@@ -575,7 +575,7 @@ Diante de uma indagação acerca de em qual situação é possível a convalida�
 - **B)** é verificada a existência de desvio de finalidade;
 - **C)** o ato administrativo já começou a produzir os seus efeitos; ✅
 - **D)** é constatada lesão ao interesse público;
-- **E)** for possível ocasionar prejuízo a terceiros.
+- **E)** for possível ocasionar prejuízo a terceiros. ← marcou
 
 Gabarito: **C**
 
@@ -612,7 +612,7 @@ Gabarito: **C**
 >
 > Portanto, gabarito **LETRA C**.
 
-### Q18 · #3195054 · FGV Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá) 2024 · sem resposta
+### Q18 · #3195054 · FGV Auditor Fiscal Tributário da Receita Municipal (Pref Cuiabá) 2024 · acertou
 
 Após o devido processo administrativo disciplinar, foi adequadamente aplicada a Iarley, servidor público do Município Alfa, a penalidade de suspensão pelo prazo de 45 dias.
 
@@ -622,7 +622,7 @@ Diante dessa situação hipotética, assinale a alternativa correta.
 
 - **A)** Os atos administrativos vinculados praticados por Iarley durante a sua suspensão não podem ser considerados válidos, pois a convalidação apenas é admitida para os atos discricionários.
 - **B)** Qualquer ato administrativo praticado por Iarley durante a sua suspensão somente poderá produzir efeitos depois de ratificado por autoridade que realmente seja competente para o exercício de tal atribuição.
-- **C)** Os aludidos atos administrativos praticados por Iarley durante a sua suspensão devem ser reputados válidos em relação aos terceiros de boa-fé, cabendo considerá-lo agente de fato putativo. ✅
+- **C)** Os aludidos atos administrativos praticados por Iarley durante a sua suspensão devem ser reputados válidos em relação aos terceiros de boa-fé, cabendo considerá-lo agente de fato putativo. ✅ ← marcou
 - **D)** Todos os atos praticados por Iarley durante o período da suspensão devem ser necessariamente anulados, independentemente da boa-fé de terceiros que deles se beneficiaram.
 - **E)** Iarley deve ser considerado agente de fato necessário, a fim de viabilizar que os atos administrativos vinculados por ele realizados no período de sua suspensão possam ser considerados válidos.
 
@@ -681,7 +681,7 @@ Gabarito: **C**
 
 ## Poder Regulamentar (4)
 
-### Q21 · #3259766 · FGV Investigador de Polícia (PC MG) 2025 · sem resposta
+### Q21 · #3259766 · FGV Investigador de Polícia (PC MG) 2025 · errou
 
 A autoridade competente, no âmbito da Polícia Civil de Minas Gerais, editou um decreto, com o objetivo de esmiuçar determinada legislação aprovada pela Assembleia Legislativa e sancionada pelo Governador do Estado, aplicável à referida instituição policial.
 
@@ -689,27 +689,131 @@ Registre-se que, após alguns meses, descobriu-se que João, policial civil, hav
 
 Nesse cenário, considerando os entendimentos doutrinário e jurisprudencial dominantes, é correto afirmar que o decreto editado pela autoridade competente, no âmbito da Polícia Civil de Minas Gerais,
 
-- **A)** é uma manifestação do poder regulamentar. Por sua vez, a punição suportada por João é fruto do poder disciplinar.
+- **A)** é uma manifestação do poder regulamentar. Por sua vez, a punição suportada por João é fruto do poder disciplinar. ✅
 - **B)** é uma manifestação do poder regulamentar. Por sua vez, a punição suportada por João é fruto do poder de polícia.
 - **C)** é uma manifestação do poder hierárquico. Por sua vez, a punição suportada por João é fruto do poder de polícia.
-- **D)** é uma manifestação do poder de polícia. Por sua vez, a punição suportada por João é fruto do poder disciplinar.
+- **D)** é uma manifestação do poder de polícia. Por sua vez, a punição suportada por João é fruto do poder disciplinar. ← marcou
 - **E)** e a punição suportada por João são manifestações do poder de polícia.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
-### Q22 · #3719482 · FGV Procurador (Abreu e Lima) 2025 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: LETRA A.**
+>
+> A questão aborda o tema Poderes da Administração Pública. Nesse contexto, no caso em comento, a autoridade competente para a edição de um decreto é o Chefe do Poder Executivo e, no âmbito da Polícia Civil, o governador do Estado no exercício do poder Regulamentar, pois somente os Chefes do Poder Executivo (Governador do Estado, por exemplo) têm a função de** exercer o poder regulamentar**, que é uma faculdade destes de explicar a lei para a sua correta execução, **por meio de regulamentos, sendo o decreto uma de suas espécies.** Vejamos nas palavras de Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 149):
+>
+> O poder regulamentar é a faculdade de que dispõem **os Chefes de Executivo (Presidente da República, Governadores e Prefeitos) de explicar a lei para sua correta execução**, ou de expedir decretos autônomos sobre matéria de sua competência ainda não disciplinada por lei.
+>
+> **Detalhe**: a edição de decreto regulamentar é de competência exclusiva do chefe do Poder Executivo. De fato, o Decreto, seja regulamentar ou de execução, é ato administrativo exclusivo do Chefe do Executivo, com vistas a prover situações gerais ou individuais e abstratas. Completemos o raciocínio com o que diz Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 205):
+>
+> Decretos, em sentido próprio e restrito, **são atos administrativos da competência exclusiva dos Chefes do Executivo**, destinados a prover **situações gerais ou individuais, abstratamente previstas de modo expresso, explícito ou implícito, pela legislação**. Comumente, o decreto é normativo e geral, podendo ser especifico ou individual. Como ato administrativo, o decreto** está sempre em situação inferior à da lei e, por isso mesmo, não a pode contrariar**. O decreto geral tem, entretanto, a mesma normatividade da lei, desde que não ultrapasse a alçada regulamentar de que dispõe o Executivo.
+>
+> Por sua vez, a aplicação de punição a João, policial civil, decorre do Poder Disciplinar, pois a Administração Pública, por meio do regular uso do poder disciplinar, apura infrações e aplica penalidades aos servidores públicos e **demais pessoas sujeitas à disciplina administrativa**. Esta disciplina administrativa, diversamente do poder de polícia,** decorre de uma supremacia especial e de um vínculo jurídico especial entre a administração e as demais pessoas**, conforme podemos aferir das lições de Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 145):
+>
+> Poder disciplinar é a faculdade de punir internamente as infrações funcionais dos servidores e demais pessoas sujeitas à disciplina dos órgãos e serviços da Administração. **É uma supremacia especial que o Estado exerce sobre todos aqueles que se vinculam à Administração por relações de qualquer natureza,** subordinando-se às normas de funcionamento do serviço ou do estabelecimento que passam a integrar definitiva ou transitoriamente
+>
+> Portanto, gabarito **LETRA A**.
+>
+> Analisando os demais itens, temos o seguinte:
+>
+> **b) é uma manifestação do poder regulamentar. Por sua vez, a punição suportada por João é fruto do ~~poder de polícia~~. **
+>
+> **Incorreto**. Conforme vimos, a punição suportada por João é fruto do poder de disciplinar.
+>
+> **c) é uma manifestação do poder ~~hierárquico~~. Por sua vez, a punição suportada por João é fruto do poder ~~de polícia~~. **
+>
+> **Incorreto**. Conforme vimos, o decreto editado pela autoridade competente, no âmbito da Polícia Civil de Minas Gerais, é uma manifestação do Poder Regulamentar.
+>
+> **d) é uma manifestação do poder ~~de polícia~~. Por sua vez, a punição suportada por João é fruto do poder disciplinar.**
+>
+> **Incorreto**. Consoante já dissemos, o decreto editado pela autoridade competente, no âmbito da Polícia Civil de Minas Gerais, é uma manifestação do Poder Regulamentar.
+>
+> **e) e a punição suportada por João são manifestações do ~~poder de polícia~~.**
+>
+> **Incorreto**. Na verdade o decreto editado pela autoridade competente, no âmbito da Polícia Civil de Minas Gerais, é uma manifestação do Poder Regulamentar. Por sua vez, punição suportada por João são manifestações do poder disciplinar.
+>
+> Desse modo, confirma-se gabarito **LETRA A**.
+
+### Q22 · #3719482 · FGV Procurador (Abreu e Lima) 2025 · acertou
 
 Ao aprofundar os seus estudos acerca do Poder Regulatório e do Poder Regulamentar, Aristides concluiu **corretamente **que
 
 - **A)** tais expressões são sinônimas no âmbito da função administrativa, abarcando exclusivamente a atividade normativa, cujos respectivos atos podem ser editados tanto pela Administração Direta, quanto pela Indireta.
 - **B)** a atividade normativa, que é a nota diferencial de tais prerrogativas, apenas pode ser exercida por órgãos da Administração Direta, na medida em que é vedada a edição de atos normativos por entidades da Administração Indireta.
-- **C)** são prerrogativas diferentes, considerando que no âmbito regulatório a Administração exerce atividade complexa que abarca as funções de fiscalização, incentivo e planejamento, sendo este determinante para o setor público e indicativo para o setor privado.
+- **C)** são prerrogativas diferentes, considerando que no âmbito regulatório a Administração exerce atividade complexa que abarca as funções de fiscalização, incentivo e planejamento, sendo este determinante para o setor público e indicativo para o setor privado. ✅ ← marcou
 - **D)** em ambos os casos, é amplamente admitida a edição de regulamentos autônomos, considerando que a Constituição expressamente consagra, como regra, a viabilidade dos respectivos atos normativos inovarem no ordenamento jurídico.
 - **E)** a principal distinção entre tais prerrogativas está no fato de que em relação à atividade regulatória a Administração não pode atuar como agente normativo, exercendo exclusivamente as funções de incentivo e planejamento que são determinantes para o setor privado.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
-### Q23 · #2772116 · FGV Procurador (Pref SJC) 2024 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: LETRA C.**
+>
+> A questão aborda o tema Poderes da Administração Pública. Nesse contexto, o poder regulamentar NÃO se confunde com o poder regulatório, conforme nos explica Rafael Carvalho Rezende Oliveira (Curso de Direito Administrativo. 12. ed. Rio de Janeiro: Método, 2024, p. 435):
+>
+> O poder regulamentar **não se confunde com o poder regulatório**. De um lado, **o poder regulamentar possui as seguintes características**:
+>
+> a) competência privativa do chefe do Executivo (art. 84, IV, da CRFB);
+>
+> b) envolve a edição de normas gerais para fiel cumprimento da lei;
+>
+> c) conteúdo político.
+>
+> Por outro lado,** o poder regulatório apresenta as seguintes características**:
+>
+> a) competência atribuída às entidades administrativas, com destaque para as agências reguladoras (art. 174 da CRFB);
+>
+> b) engloba o exercício de atividades normativas, executivas e judicantes;
+>
+> c) conteúdo técnico.
+>
+> De posse dessas informações, vamos analisar os itens para encontrar a resposta correta.
+>
+> **a) tais expressões ~~são sinônimas~~ no âmbito da função administrativa, abarcando ~~exclusivamente~~ a atividade normativa, cujos respectivos atos podem ser editados tanto pela Administração Direta, quanto pela Indireta.**
+>
+> **Incorreto**. Na verdade, a regulação representa uma função administrativa, processualizada e complexa, que compreende o exercício de função normativa, executiva e judicante e a regulamentação é caracterizada como função política, conforme nos ensina Rafael Carvalho Rezende Oliveira (p. 821):
+>
+> A regulação (art. 174 da CRFB) não se confunde com a regulamentação (art. 84, IV, da CRFB). Enquanto a regulação representa uma função **administrativa, processualizada e complexa**, que compreende o exercício de** função normativa, executiva e judicante**, a **regulamentação é caracterizada como função política**, inerente ao chefe do Executivo, que envolve a edição de atos administrativos normativos (atos regulamentares), complementares à lei.
+>
+> **b) a atividade normativa, que é a nota diferencial de tais prerrogativas, apenas pode ser exercida por órgãos da Administração Direta, na medida em que ~~é vedada~~ a edição de atos normativos por entidades da Administração Indireta.**
+>
+> **Incorreto**. Segundo Rafael Carvalho Rezende Oliveira (p. 822): "A regulação, em seu sentido amplo, compreende quatro possibilidades, a saber: a) regulação estatal: exercida pela Administração Direta ou por entidades da Administração Indireta (ex.: agências reguladoras);"
+>
+> **c) são prerrogativas diferentes, considerando que no âmbito regulatório a Administração exerce atividade complexa que abarca as funções de fiscalização, incentivo e planejamento, sendo este determinante para o setor público e indicativo para o setor privado.**
+>
+> **Correto**. Em outras palavras, a regulação no sentido intermediário (utilizada nacionalmente) é aquela em possui as prerrogativas de edição de normas, implementação concreta das normas e fiscalização do cumprimento das normas e punição das infrações, conforme nos ensina Rafael Carvalho Rezende Oliveira (p. 822):
+>
+> a) **sentido amplo**: regulação é toda forma de intervenção estatal, correspondendo ao conceito genérico de intervenção estatal na economia, o que engloba tanto a atuação direta do Estado como o estabelecimento de condições para o exercício de atividades econômicas;
+>
+> b) **sentido intermediário**: regulação estatal equivale ao **condicionamento, coordenação e disciplina da atividade privada**, excluindo-se, portanto, a atuação direta do Estado na economia;
+>
+> c) **sentido restrito**: regulação seria somente o condicionamento da atividade econômica por lei ou ato normativo.
+>
+> No presente capítulo, o vocábulo “regulação” será utilizado no sentido intermediário mencionado anteriormente, sendo possível apontar três prerrogativas inerentes à atividade regulatória:
+>
+> a) a **edição de normas**;
+>
+> b) a **implementação concreta das normas**; e
+>
+> c) a **fiscalização do cumprimento das normas e punição das infrações**.
+>
+> **d) em ambos os casos, é ~~amplamente admitida~~ a edição de regulamentos autônomos, considerando que a Constituição expressamente consagra, como regra, a viabilidade dos respectivos atos normativos inovarem no ordenamento jurídico.**
+>
+> **Incorreto**. Na verdade, os regulamentos autônomos somente podem versar organização e funcionamento da administração federal e extinção de funções ou cargos públicos, quando vagos. É o que nos ensina Alexandre Mazza (Manual de Direito Administrativo. 9. ed. São Paulo: Saraiva, 2019, p. 324):
+>
+> Alterando a redação do art. 84, VI, da Constituição Federal, a Emenda Constitucional n. 32/2001 definiu dois temas que só podem ser disciplinados por decreto do Presidente da República:
+>
+> a) **organização e funcionamento da administração federal**, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos;
+>
+> b) **extinção de funções ou cargos públicos, quando vago.**
+>
+> **e) a principal distinção entre tais prerrogativas está no fato de que em relação à atividade regulatória a Administração ~~não~~ pode atuar como agente normativo, ~~exercendo exclusivamente~~ as funções de incentivo e planejamento que são determinantes para o setor privado.**
+>
+> **Incorreto**. Conforme vimos, o Poder Regulatório engloba as prerrogativas de edição de normas, implementação concreta das normas e fiscalização do cumprimento das normas e punição das infrações.
+>
+> Portanto, gabarito **LETRA C**.
+
+### Q23 · #2772116 · FGV Procurador (Pref SJC) 2024 · acertou
 
 O prefeito do Município Imaginário questionou Emília, que é procuradora de tal ente federativo, se existe distinção entre poder regulamentar e a chamada deslegalização.
 
@@ -719,21 +823,131 @@ Diante de tal questionamento, Emília respondeu **corretamente **que
 - **B)** apesar de distinções formais, as normas decorrentes da deslegalização ou do exercício do poder regulamentar têm a mesma essência, fundamento constitucional e podem inovar no ordenamento jurídico, ainda que não se trate de regulamentos autônomos nesse último caso.
 - **C)** o poder regulamentar abarca a edição de decretos regulamentares e de decretos autônomos e não pode ser confundido com a deslegalização, que corresponde à autorização do Poder Legislativo para a edição de leis delegadas.
 - **D)** a edição de normas pelo Poder Executivo exaure-se no poder regulamentar destinado à fiel execução de lei, não sendo admitidos no ordenamento pátrio nem os regulamentos autônomos, nem a deslegalização.
-- **E)** na deslegalização, o poder legislativo autoriza que as entidades dotadas de capacidade institucional inovem no ordenamento jurídico em matéria de ordem técnica em seu âmbito de atuação delimitado na respectiva lei.
+- **E)** na deslegalização, o poder legislativo autoriza que as entidades dotadas de capacidade institucional inovem no ordenamento jurídico em matéria de ordem técnica em seu âmbito de atuação delimitado na respectiva lei. ✅ ← marcou
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
-### Q24 · #3080082 · FGV Temporário de Nível Superior (MinC) 2024 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: letra E.**
+>
+> e) na deslegalização, o poder legislativo autoriza que as entidades dotadas de capacidade institucional inovem no ordenamento jurídico em matéria de ordem técnica em seu âmbito de atuação delimitado na respectiva lei. **– certa. **
+>
+> Inicialmente, vejamos a lição de Rafael de Oliveira sobre o tema:
+>
+> “A legislação confere autonomia às agências reguladoras para editar atos administrativos normativos, dotados de conteúdo técnico e respeitados os parâmetros (standards) legais, no âmbito do setor regulado. A intenção é despolitizar o respectivo setor, retirando do âmbito político e transferindo ao corpo técnico da agência a atribuição para normatizar a atividade regulada.
+>
+> Há forte controvérsia doutrinária em relação à constitucionalidade da amplitude e do fundamento do poder normativo conferido às agências reguladoras.
+>
+> O fundamento do poder normativo das agências reguladoras seria a técnica da deslegalização (ou delegificação), que significa “a retirada, pelo próprio legislador, de certas matérias do domínio da lei (domaine de la loi), passando-as ao domínio do regulamento (domaine de l’ordonnance)”.
+>
+> **Com a deslegalização, opera-se uma verdadeira degradação da hierarquia normativa (descongelamento da classe normativa) de determinada matéria que, por opção do próprio legislador, deixa de ser regulada por lei e passa para a seara do ato administrativo normativo**. A lei deslegalizadora não chega a determinar o conteúdo material da futura normatização administrativa, limitando-se a estabelecer standards e princípios que deverão ser respeitados na atividade administrativo-normativa. Entendemos que o exercício da competência normativa por parte das agências receba um reforço de legitimidade por meio da participação dos cidadãos na discussão e elaboração de normas regulatórias (consultas e audiências públicas).
+>
+> Observe-se, nesse ponto, que inexiste “reserva de regulamento” na técnica da deslegalização, pois nada impede que o legislador, que é quem atribui liberdade normativa ampla por meio da lei deslegalizadora, volte a tratar diretamente da matéria deslegalizada.
+>
+> Registre-se, por fim, a existência de limites constitucionais à deslegalização, tais como:
+>
+> a) casos de “reserva legislativa específica”, previstos na Constituição Federal, que devem ser veiculados por lei formal (ex.: art. 5.º, VI, VII, VIII, XII, da CRFB); e
+>
+> b) matérias que devem ser reguladas por lei complementar não admitem deslegalização, pois encerram verdadeiras reservas legislativas específicas, além das matérias que devem ser legisladas com caráter de normas gerais (ex.: art. 24, §§ 1.º e 2.º, da CRFB), tendo em vista que estas últimas possuem alcance federativo, abrangendo Estados-membros e Municípios.” (OLIVEIRA, Rafael Carvalho Rezende de. Curso de Direito Administrativo. 9ª ed. rev. e atual. Rio de Janeiro: Forense; São Paulo: Método, 2021. E-book. P. 215)
+>
+> Nessa linha, nota-se que a **deslegalização **se dá quando a legislação confere autonomia às agências reguladoras para editar atos administrativos normativos, dotados de conteúdo técnico e respeitados os parâmetros (standards) legais, no âmbito do setor regulado.
+>
+> Logo, a alternativa correta a ser assinalada é a **letra E**.
+>
+> Vejamos os erros das demais alternativas:
+>
+> a) a ~~deslegalização~~ corresponde à edição de regulamentos autônomos pelo Chefe do Poder Executivo nas hipóteses autorizadas pela Constituição. **– errada. **
+>
+> Em verdade, esse é o conceito de poder regulamentar ou normativo.
+>
+> b) apesar de distinções formais, as normas decorrentes da deslegalização ou do exercício do poder regulamentar têm a mesma essência, ~~fundamento constitucional~~ e ~~podem inovar no ordenamento jurídico~~, ~~ainda que não~~ se trate de regulamentos autônomos nesse último caso.** – errada.**
+>
+> Realmente, apesar de distinções formais, as normas decorrentes da deslegalização ou do exercício do poder regulamentar têm a mesma essência, no entanto, **não possuem o mesmo fundamento constitucional**.
+>
+> Os regulamentos autônomos possuem previsão constitucional específica.
+>
+> Vejamos na lição de Ricardo Alexandre e João de Deus:
+>
+> “A segunda espécie de regulamento, que também adota a forma de decreto, é o **regulamento independente ou autônomo**. Este, diferentemente do regulamento executivo, não se presta a detalhar uma lei, podendo inovar na ordem jurídica, da mesma forma que uma lei. O regulamento autônomo (decreto autônomo) é considerado ato normativo primário porque retira sua força diretamente da Constituição.” (ALEXANDRE, Ricardo; DEUS, João de. Direito Administrativo Esquematizado.1ª ed. São Paulo: Método, 2015. E-book. P. 230)
+>
+> Nessa linha, **a deslegalização está explícita nos regulamentos autorizados (por lei) e não nos autônomos**. Logo, o primeiro tem autorização legal e o segundo constitucional.
+>
+> Vejamos:
+>
+> “Contudo, em face da complexidade das atividades técnicas da Administração, modernamente, embora haja controvérsias quanto ao aspecto da constitucionalidade, a doutrina majoritária tem aceitado que as competências para regular determinadas matérias sejam transferidas pelo próprio legislador para órgãos administrativos técnicos. **Trata-se do fenômeno da deslegalização, pelo qual a normatização sai da esfera da lei para a esfera do regulamento autorizado**.” (ALEXANDRE, Ricardo; DEUS, João de. Direito Administrativo Esquematizado.1ª ed. São Paulo: Método, 2015. E-book. P. 230)
+>
+> Portanto, alternativa **incorreta**.
+>
+> c) o poder regulamentar abarca a edição de decretos regulamentares e de decretos autônomos e não pode ser confundido com a ~~deslegalização, que corresponde à autorização do Poder Legislativo para a edição de leis delegadas~~.** – errada.**
+>
+> Conforme visto acima, a deslegalização trata-se do fenômeno da deslegalização, **pelo qual a normatização sai da esfera da lei para a esfera do regulamento autorizado**.
+>
+> Com efeito, o regulamento autorizado não se limita apenas a explicar, detalhar ou complementar a lei, ele na realidade inova o ordenamento jurídico ao criar normas técnicas não contidas na lei, **o que faz em razão de expressa determinação legal**.
+>
+> **O regulamento autorizado não se confunde com o regulamento autônomo porque, enquanto este último retira sua força jurídica da Constituição, aquele é dependente de expressa autorização contida na lei**. Também se diferencia do decreto de execução porque, apesar de ser um ato normativo secundário (retira sua força jurídica da lei), pode inovar a ordem jurídica, ao contrário deste último que se destina apenas a detalhar a lei para a sua fiel execução.
+>
+> Segundo a jurisprudência, não é admitida a edição de regulamento autorizado para matéria reservada à lei, a exemplo da criação de tributos ou da criação de tipos penais, visto que afrontaria o princípio da separação dos Poderes (por estar o Executivo substituindo a função do Poder Legislativo).
+>
+> FONTE: ALEXANDRE, Ricardo; DEUS, João de. Direito Administrativo Esquematizado.1ª ed. São Paulo: Método, 2015. E-book. P. 231
+>
+> Portanto, a deslegalização **não** corresponde à autorização do Poder Legislativo para a edição de leis delegadas.
+>
+> Sendo assim, alternativa **incorreta**.
+>
+> d) a edição de normas pelo Poder Executivo exaure-se no poder regulamentar destinado à fiel execução de lei, ~~não sendo admitidos no ordenamento pátrio nem os regulamentos autônomos, nem a deslegalização~~.** – errada.**
+>
+> Conforme visto acima, é permitida no ordenamento jurídico pátrio os regulamentos autônomos (expressão do poder regulamentar) e a deslegalização (explicitada nos regulamentos autorizados).
+
+### Q24 · #3080082 · FGV Temporário de Nível Superior (MinC) 2024 · acertou
 
 O Congresso Nacional, após a observância das formalidades legais, aprovou um determinado projeto de lei de interesse do setor cultural do país. Em assim sendo, o Presidente da República sancionou, promulgou e publicou a legislação. Em seguida, o Chefe do Poder Executivo em âmbito federal editou um decreto, com o objetivo de garantir a fiel execução da lei que foi aprovada pelo Poder Legislativo. Nesse cenário, considerando o entendimento doutrinário e jurisprudencial dominantes, é correto afirmar que o Chefe do Poder Executivo agiu de forma
 
 - **A)** inválida, pois ele somente poderia ter editado o decreto, para garantir a fiel execução da legislação, caso o Poder Legislativo não o fizesse, permanecesse omisso por prazo juridicamente relevante.
 - **B)** inválida, pois a edição de decretos, para garantir a fiel execução das leis, compete ao Poder Legislativo.
-- **C)** válida, sendo uma manifestação do poder normativo.
+- **C)** válida, sendo uma manifestação do poder normativo. ✅ ← marcou
 - **D)** válida, sendo uma manifestação do poder disciplinar.
 - **E)** válida, sendo uma manifestação do poder de polícia.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
+
+> [!quote]- Comentário do TEC
+> **Gabarito: LETRA C.**
+>
+> A questão aborda o tema Poderes da Administração Pública. Nesse contexto, o Chefe do Poder Executivo agiu de forma válida, pois a edição de decreto que regulamenta Lei, com maior detalhamento das previsões estabelecidas, visando à sua execução, representa o exercício do poder regulamentar. Assim, somente os Chefes do Poder Executivo (Governador do Estado, por exemplo) têm a função de** exercer o poder regulamentar**, que é uma faculdade destes de explicar a lei para a sua correta execução, **por meio de regulamentos, sendo o decreto uma de suas espécies.** Vejamos nas palavras de Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 149):
+>
+> O poder regulamentar é a faculdade de que dispõem os Chefes de Executivo (Presidente da República, Governadores e Prefeitos) de explicar a lei para sua correta execução, ou de expedir decretos autônomos sobre matéria de sua competência ainda não disciplinada por lei.
+>
+> Por via reflexa, o poder exercido pelo chefe do Executivo insere-se em uma categoria mais ampla: o poder normativo, que inclui todas as diversas categorias de atos abstratos, conforme nos ensina Alexandre Mazza (Curso de Direito Administrativo. 14. ed. São Paulo: Saraiva Educação, 2024, p. 322):
+>
+> O p**oder regulamentar enquadra-se em uma categoria mais ampla denominada poder normativo**, que **inclui todas as diversas categorias de atos abstratos**, tais como: regimentos, instruções, deliberações, resoluções e portarias.
+>
+> Portanto, gabarito **LETRA C**.
+>
+> Analisando os demais itens, temos o seguinte:
+>
+> **a) inválida, pois ele somente poderia ter editado o decreto, para garantir a fiel execução da legislação, caso o Poder Legislativo não o fizesse, permanecesse omisso por prazo juridicamente relevante.**
+>
+> **Incorreto**. Pelo contrário, a edição de decreto regulamentar é de competência exclusiva do chefe do Poder Executivo. De fato, o Decreto, seja regulamentar ou de execução, é ato administrativo exclusivo do Chefe do Executivo, com vistas a prover situações gerais ou individuais e abstratas. Completemos o raciocínio com o que diz Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 205):
+>
+> Decretos, em sentido próprio e restrito, **são atos administrativos da competência exclusiva dos Chefes do Executivo**, destinados a prover **situações gerais ou individuais, abstratamente previstas de modo expresso, explícito ou implícito, pela legislação**. Comumente, o decreto é normativo e geral, podendo ser especifico ou individual. Como ato administrativo, o decreto** está sempre em situação inferior à da lei e, por isso mesmo, não a pode contrariar**. O decreto geral tem, entretanto, a mesma normatividade da lei, desde que não ultrapasse a alçada regulamentar de que dispõe o Executivo.
+>
+> **b) inválida, pois a edição de decretos, para garantir a fiel execução das leis, compete ao Poder Legislativo.**
+>
+> **Incorreto**. Conforme já dissemos, esta é uma competência do chefe do Poder Executivo.
+>
+> **d) válida, sendo uma manifestação do poder disciplinar.**
+>
+> **Incorreto**. Na verdade, a Administração Pública, por meio do regular uso do poder disciplinar, apura infrações e aplica penalidades aos servidores públicos e **demais pessoas sujeitas à disciplina administrativa**. Esta disciplina administrativa, diversamente do poder de polícia,** decorre de uma supremacia especial e de um vínculo jurídico especial entre a administração e as demais pessoas**, conforme podemos aferir das lições de Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 145):
+>
+> Poder disciplinar é a faculdade de punir internamente as infrações funcionais dos servidores e demais pessoas sujeitas à disciplina dos órgãos e serviços da Administração. **É uma supremacia especial que o Estado exerce sobre todos aqueles que se vinculam à Administração por relações de qualquer natureza,** subordinando-se às normas de funcionamento do serviço ou do estabelecimento que passam a integrar definitiva ou transitoriamente.
+>
+> **e) válida, sendo uma manifestação do poder de polícia.**
+>
+> **Incorreto**. Por sua vez, o poder de polícia representa uma atuação estatal **restritiva da esfera de interesses do particular**, uma vez que condiciona e restringe liberdades e propriedades particulares para a obtenção do interesse público, conforme ensina Alexandre Mazza (Manual de Direito Administrativo. 9. ed. São Paulo: Saraiva, 2019, p. 432):
+>
+> b) poder de polícia em sentido estrito: **mais usado pela doutrina, o conceito de poder de polícia em sentido estrito inclui somente as limitações administrativas à liberdade e propriedade privadas**, deixando d**e fora as restrições impostas por dispositivos legais**. Exemplos: vigilância sanitária e polícia de trânsito. Basicamente, a noção estrita de poder de polícia envolve** atividades administrativas de FISCALIZAÇÃO e CONDICIONAMENTO** da esfera privada de interesse, em favor da coletividade.
+>
+> Desse modo, confirma-se gabarito **LETRA C**.
 
 ## Atos Administrativos: Espécies, Classificação, Fases de Constituição (3)
 
@@ -873,19 +1087,52 @@ Gabarito: **A**
 
 ## Poder Hierárquico (3)
 
-### Q25 · #2771169 · FGV Delegado de Polícia (PC SC) 2024 · sem resposta
+### Q25 · #2771169 · FGV Delegado de Polícia (PC SC) 2024 · acertou
 
 Ao aprofundar os seus estudos acerca do direito administrativo, Carlota observou que existem diversas manifestações do poder hierárquico, entre as quais é correto apontar
 
-- **A)** a avocação temporária de competência.
+- **A)** a avocação temporária de competência. ✅ ← marcou
 - **B)** o embargo de obra que esteja em desacordo com o ordenamento.
 - **C)** o deferimento de uma licença profissional.
 - **D)** a aplicação de multa à concessionária de serviço público.
 - **E)** o recurso administrativo dirigido para a autoridade competente da Administração Direta contra decisão de autarquia.
 
-Gabarito: sem gabarito confiável
+Gabarito: **A**
 
-### Q26 · #2849176 · FGV Analista Legislativo (CAM DEP) 2024 · sem resposta
+> [!quote]- Comentário do TEC
+> **Gabarito: LETRA A.**
+>
+> A questão aborda o tema Poderes da Administração Pública. Nesse contexto, vamos analisar os itens para encontrar a resposta correta.
+>
+> **a) a avocação temporária de competência. **
+>
+> **Correto**. De fato, a avocação pressupõe uma relação de hierarquia entre os agentes. Efetivamente, avocar significa chamar para si a**s funções originárias de um subordinado**, podendo ser adotada somente pelo** superior hierárquico e quando houver motivos relevantes para tal substituição**. Vejamos com Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 144):
+>
+> Avocar é** chamar a si funções originariamente atribuídas a um subordinado**. Nada impede tal prática, que, porém, só deve ser adotada pelo superior hierárquico** quando houver motivos relevantes para tal substituição**, isto porque a avocação de um ato sempre desprestigia o inferior e, não raro, desorganiza o normal funcionamento do serviço.
+>
+> **b) o embargo de obra que esteja em desacordo com o ordenamento.**
+>
+> **Incorreto**. Neste caso, teremos ato decorrente do poder de polícia. O poder de polícia em sentido estrito representa uma atuação estatal **restritiva da esfera de interesses do particular**, uma vez que condiciona e restringe liberdades e propriedades particulares para a obtenção do interesse público, conforme ensina Alexandre Mazza (Manual de Direito Administrativo. 9. ed. São Paulo: Saraiva, 2019, p. 432):
+>
+> b) poder de polícia em sentido estrito: **mais usado pela doutrina, o conceito de poder de polícia em sentido estrito inclui somente as limitações administrativas à liberdade e propriedade privadas**, deixando d**e fora as restrições impostas por dispositivos legais**. Exemplos: vigilância sanitária e polícia de trânsito. Basicamente, a noção estrita de poder de polícia envolve** atividades administrativas de FISCALIZAÇÃO e CONDICIONAMENTO** da esfera privada de interesse, em favor da coletividade.
+>
+> **c) o deferimento de uma licença profissional. **
+>
+> **Incorreto**. Aqui também estamos diante do Poder de Polícia, posto que se trata de um condicionamento da atividade particular pelo Poder Público.
+>
+> **d) a aplicação de multa à concessionária de serviço público.**
+>
+> **Incorreto**. Esta sanção decorre do poder disciplinar. Efetivamente, a Administração Pública, por meio do regular uso do poder disciplinar, apura infrações e aplica penalidades aos servidores públicos e demais pessoas sujeitas à disciplina administrativa. Esta disciplina administrativa, diversamente do poder de polícia,** decorre de uma supremacia especial e de um vínculo jurídico especial entre a administração e as demais pessoas**, conforme podemos aferir das lições de Hely Lopes Meirelles (Direito Administrativo Brasileiro. 42. ed. São Paulo: Malheiros, 2016, p. 145):
+>
+> Poder disciplinar é a faculdade de punir internamente as infrações funcionais dos servidores e demais pessoas sujeitas à disciplina dos órgãos e serviços da Administração. **É uma supremacia especial que o Estado exerce sobre todos aqueles que se vinculam à Administração por relações de qualquer natureza,** subordinando-se às normas de funcionamento do serviço ou do estabelecimento que passam a integrar definitiva ou transitoriamente.
+>
+> **e) o recurso administrativo dirigido para a autoridade competente da Administração Direta contra decisão de autarquia.**
+>
+> **Incorreto**. Como não há hierarquia entre administração Direta e Indireta, estamos diante do recurso hierárquico impróprio, que NÃO decorre de hierarquia. Conforme explica Rafael Carvalho Rezende de Oliveira (Curso de Direito Administrativo. 8. ed. Rio de Janeiro: Método, 2020, p. 281): "Em razão da **inexistência de hierarquia **e da possibilidade de intromissão de pessoa jurídica nos atos praticados por pessoa jurídica diversa, relativizando a sua autonomia administrativa,** afirma-se que o cabimento do recurso hierárquico impróprio depende de previsão legal expressa**."
+>
+> Portanto, gabarito **LETRA A**.
+
+### Q26 · #2849176 · FGV Analista Legislativo (CAM DEP) 2024 · acertou
 
 Em certa situação excepcional, após o Juízo de conveniência e oportunidade pertinente, determinada autoridade superior, mediante indicação dos motivos relevantes devidamente justificados, promoveu a avocação temporária de competência, nos termos em que admitido pelo ordenamento.
 
@@ -893,13 +1140,13 @@ Tal situação hipotética, corresponde à manifestação do poder
 
 - **A)** de polícia.
 - **B)** disciplinar.
-- **C)** hierárquico.
+- **C)** hierárquico. ✅ ← marcou
 - **D)** regulamentar.
 - **E)** vinculado.
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
-### Q27 · #3105690 · FGV Técnico em Controle Interno (Pref Abreu e Lima) 2024 · sem resposta
+### Q27 · #3105690 · FGV Técnico em Controle Interno (Pref Abreu e Lima) 2024 · acertou
 
 A estrutura hierarquizada para o exercício da função administrativa importa no reconhecimento de prerrogativas decorrentes do chamado Poder Hierárquico.
 
@@ -908,10 +1155,10 @@ Um exemplo de exercício de tal poder é
 - **A)** a edição de um Decreto pelo Prefeito.
 - **B)** a aplicação de uma multa trânsito.
 - **C)** o deferimento de uma autorização para uso de bem público.
-- **D)** a resolução de conflitos de atribuições de órgãos e agentes subordinados.
+- **D)** a resolução de conflitos de atribuições de órgãos e agentes subordinados. ✅ ← marcou
 - **E)** a escolha de uma entre duas ou mais alternativas facultadas pelo ordenamento jurídico.
 
-Gabarito: sem gabarito confiável
+Gabarito: **D**
 
 ## Elementos, Requisitos e Pressupostos (Atos Administrativos) (2)
 
@@ -1138,13 +1385,13 @@ Gabarito: **A**
 
 ## Tópicos Mesclados de Atos Administrativos (2)
 
-### Q19 · #3803378 · FGV Delegado de Polícia Civil (PC PI) 2026 · sem resposta
+### Q19 · #3803378 · FGV Delegado de Polícia Civil (PC PI) 2026 · acertou
 
 Diante da necessidade de aprofundar os seus conhecimentos com relação ao ato administrativo, Eliseu passou a analisar a delimitação das noções de perfeição, validade e eficácia, no âmbito do Direito Administrativo, vindo a concluir corretamente que
 
 - **A)** o ato administrativo perfeito é necessariamente válido e eficaz.
 - **B)** todo ato administrativo válido é inexoravelmente eficaz.
-- **C)** o ato administrativo pode ser eficaz, ainda que não esteja perfeito. ✅
+- **C)** o ato administrativo pode ser eficaz, ainda que não esteja perfeito. ✅ ← marcou
 - **D)** para que o ato administrativo seja válido, basta que ele esteja perfeito.
 - **E)** para que o ato administrativo seja eficaz é imprescindível que ele esteja perfeito e seja válido.
 
@@ -1203,7 +1450,7 @@ Gabarito: **C**
 >
 > Portanto, gabarito **LETRA C**.
 
-### Q20 · #3822085 · FGV Especialista Legislativo (ALERJ) 2026 · sem resposta
+### Q20 · #3822085 · FGV Especialista Legislativo (ALERJ) 2026 · errou
 
 No exercício da autotutela, a autoridade competente verificou as seguintes situações:
 
@@ -1217,7 +1464,7 @@ Considerando as situações descritas, assinale a afirmativa **correta**.
 
 - **A)** Tanto na situação **I **quanto na **II**, o vício é sanável, de modo que os atos administrativos não devem ser invalidados. ✅
 - **B)** Considerando as peculiaridades de cada uma das situações, é pertinente a revogação de tais atos administrativos.
-- **C)** O vício apresentado na situação **II **é considerado insanável, de modo que ele deve ser necessariamente anulado a qualquer tempo.
+- **C)** O vício apresentado na situação **II **é considerado insanável, de modo que ele deve ser necessariamente anulado a qualquer tempo. ← marcou
 - **D)** A ausência de conveniência e oportunidade na situação **III **deve ensejar a anulação do ato administrativo.
 - **E)** Todas as situações descritas devem levar necessariamente à anulação dos respectivos atos administrativos.
 
@@ -1294,7 +1541,7 @@ Gabarito: **A**
 
 ## Poder Disciplinar (2)
 
-### Q28 · #3820191 · FGV Analista Judiciário (TJ RJ) 2026 · sem resposta
+### Q28 · #3820191 · FGV Analista Judiciário (TJ RJ) 2026 · errou
 
 José, servidor público competente, determinou a abertura de investigação, na esfera administrativa, em detrimento de João, agente público, sob o fundamento de que João teria perpetrado ilícito administrativo. Contudo, José assim agiu para satisfazer interesse privado, desvinculado do interesse público, já que João é seu desafeto de longa data e não praticou qualquer ato antijurídico.
 
@@ -1302,13 +1549,13 @@ Nesse cenário, considerando o entendimento doutrinário dominante, a prerrogati
 
 - **A)** regulamentar, mas José agiu com desvio de poder;
 - **B)** hierárquico, mas José agiu com excesso de poder;
-- **C)** disciplinar, mas José agiu com desvio de poder;
+- **C)** disciplinar, mas José agiu com desvio de poder; ✅
 - **D)** de polícia, mas José agiu com excesso de poder;
-- **E)** de polícia, mas José agiu com desvio de poder.
+- **E)** de polícia, mas José agiu com desvio de poder. ← marcou
 
-Gabarito: sem gabarito confiável
+Gabarito: **C**
 
-### Q29 · #3079795 · FGV Temporário de Nível Superior (MinC) 2024 · sem resposta
+### Q29 · #3079795 · FGV Temporário de Nível Superior (MinC) 2024 · acertou
 
 A sociedade empresária XYZ e o Estado Alfa celebraram contrato administrativo com objeto relacionado ao setor cultural brasileiro. No curso da avença, o Poder Público constatou que a entidade privada estava descumprindo cláusulas contratuais, dando ensejo, após a observância do contraditório e da ampla defesa, à aplicação de uma multa contratual.
 Nesse cenário, considerando o entendimento doutrinário e jurisprudencial dominantes, se está diante da manifestação do poder
@@ -1317,9 +1564,9 @@ Nesse cenário, considerando o entendimento doutrinário e jurisprudencial domin
 - **B)** de polícia, de natureza vinculada.
 - **C)** regulamentar.
 - **D)** normativo.
-- **E)** disciplinar.
+- **E)** disciplinar. ✅ ← marcou
 
-Gabarito: sem gabarito confiável
+Gabarito: **E**
 
 ## Abuso de Poder: Excesso de Poder e Desvio de Finalidade (Poderes da Administração) (2)
 

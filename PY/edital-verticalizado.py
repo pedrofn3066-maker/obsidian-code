@@ -23,7 +23,8 @@ Nível de cada item (critério de 21/12/2026: a prova vem do heading que casou c
   4 bom             80% ou mais, com pelo menos MIN_BOM questões
   5 dominado        80% ou mais em 2 dias diferentes no próprio heading e nada pendente no plano
 Item sem casamento próprio herda o do item-pai. "revisar" (revisão vencida ou erro recente) vira um anel no item.
-Cota da semana: itens sem questão ÷ semanas até o fim da fase de amplitude (depois dela, até o da consolidação). Peso 2
+Cota da semana: itens sem questão ÷ semanas até o prazo. Peso 2: a data de cada matéria em FECHAR_PESO_2 (PY/plano-dia.py,
+desde 23/12/2026); peso 1: fim da amplitude (depois dela, da consolidação). Peso 2
 conta o edital inteiro; peso 1, só os itens que a FGV já cobrou (mesma regra do plano).
 Relevância: peso da disciplina (Módulo II pesa 2) e incidência FGV do heading (PY/plano-dia.py, incidencia_banca).
 """
@@ -471,21 +472,23 @@ def prazo_da_cota(pd, hoje):
     return "reta final", pd.PROVA_RFB
 
 
-def cotas(resumo, historico, hoje, prazo):
-    """[(disciplina, pontos, peso, sem teste, cota/semana, ritmo/semana ou None, dia em que fecha ou None)]."""
-    semanas = max(1.0, (prazo - hoje).days / 7)
+def cotas(pd, resumo, historico, hoje, padrao):
+    """[(disciplina, pontos, peso, sem teste, cota/semana, ritmo/semana ou None, dia em que fecha ou None, prazo)].
+    Prazo: o de FECHAR_PESO_2 (PY/plano-dia.py); sem data lá, o padrão. Mesma conta de semanas do plano do dia."""
     base = [h for h in historico if h.get("sem_teste") and h["data"] < hoje.isoformat()
             and date.fromisoformat(h["data"]) >= hoje - timedelta(days=JANELA_RITMO)]
     out = []
     for d, _ in resumo:
         falta = sum(1 for it in d["itens"] if it["nivel"] < 2 and conta_na_cota(d, it))
+        prazo = pd.FECHAR_PESO_2[d["nome"]][1] if d["nome"] in pd.FECHAR_PESO_2 else padrao
+        semanas = max(1.0, ((prazo - hoje).days + 1) / 7)
         ritmo = fecha = None
         if base:
             dd = (hoje - date.fromisoformat(base[0]["data"])).days
             ritmo = max(0.0, (base[0]["sem_teste"].get(d["nome"], falta) - falta) / dd * 7)
             if falta and ritmo:
                 fecha = hoje + timedelta(days=math.ceil(falta / ritmo * 7))
-        out.append((d["nome"], d["questoes"] * d["peso"], d["peso"], falta, falta / semanas, ritmo, fecha))
+        out.append((d["nome"], d["questoes"] * d["peso"], d["peso"], falta, falta / semanas, ritmo, fecha, prazo))
     return sorted(out, key=lambda x: (-x[2], -x[4]))
 
 
@@ -546,12 +549,12 @@ def main():
                 sem_teste[k] = sem_teste.get(k, 0) + 1
     DADOS.parent.mkdir(parents=True, exist_ok=True)
     # linha do 00 INÍCIO: itens de peso 2 sem questão, cota e ritmo por semana, e as disciplinas que não fecham no prazo
-    _, prazo_p2 = prazo_da_cota(pd, hoje)
-    t2 = [x for x in cotas(resumo, historico, hoje, prazo_p2) if x[2] == 2]
+    t2 = [x for x in cotas(pd, resumo, historico, hoje, prazo_da_cota(pd, hoje)[1]) if x[2] == 2]
+    prazo_p2 = max(x[7] for x in t2)
     ritmos = [x[5] for x in t2 if x[5] is not None]
     cota_p2 = {"falta": sum(x[3] for x in t2), "cota": math.ceil(sum(x[4] for x in t2)), "prazo": prazo_p2.isoformat(),
                "ritmo": round(sum(ritmos)) if ritmos else None,
-               "atrasadas": [x[0] for x in t2 if ritmos and x[3] and (x[6] is None or x[6] > prazo_p2)]}
+               "atrasadas": [x[0] for x in t2 if ritmos and x[3] and (x[6] is None or x[6] > x[7])]}
     DADOS.write_text(json.dumps({"gerado": hoje.isoformat(), "cota": cota_p2, "sem_teste": [[n, k, q] for (n, k), q in sorted(sem_teste.items())],
                                  "historico": historico}, ensure_ascii=False, indent=1),
                      encoding="utf-8")
@@ -562,7 +565,8 @@ def main():
     por_nivel = [sum(pts(d) * cont[k] / len(d["itens"]) for d, cont in resumo) / pts_total for k in range(6)]
     ordem = (5, 4, 3, 2, 1, 0)
     fase_cota, prazo = prazo_da_cota(pd, hoje)
-    tab = cotas(resumo, historico, hoje, prazo)
+    tab = cotas(pd, resumo, historico, hoje, prazo)
+    prazo_p2 = max(x[7] for x in tab if x[2] == 2)
     num = lambda x: f"{x:.1f}".replace(".", ",")
     falta2, cota2 = sum(x[3] for x in tab if x[2] == 2), sum(x[4] for x in tab if x[2] == 2)
     ritmo2 = sum(x[5] or 0 for x in tab if x[2] == 2) if any(x[5] is not None for x in tab) else None
@@ -577,7 +581,7 @@ def main():
     L.append('<div class="ev-stats">' + "".join(
         f'<div><b>{v:.0%}</b><span>{r}</span></div>'
         for r, v in (("com texto na nota", estudado), ("testado", testado), ("bom ou dominado", dominio))) + "</div>")
-    L.append(f'<div class="ev-sub">Peso 2: {falta2} itens sem questão · cota de {math.ceil(cota2)} por semana até {prazo:%d/%m}'
+    L.append(f'<div class="ev-sub">Peso 2: {falta2} itens sem questão · cota de {math.ceil(cota2)} por semana · última matéria fecha em {prazo_p2:%d/%m}'
              + (f' · ritmo de {num(ritmo2)}' if ritmo2 is not None else "") + "</div>")
     try:
         prov = {m: sum(d["provaveis"] for d in json.loads(PAINEL.read_text(encoding="utf-8"))["disciplinas"]
@@ -607,14 +611,14 @@ def main():
     L.append("")
 
     L += ["## Cota da semana", "",
-          f"Itens sem questão, para testar todos até o fim da {fase_cota} ({prazo:%d/%m}). Peso 1: só o que a FGV já cobrou.", "",
-          "| Disciplina | Sem questão | Cota/semana | Ritmo/semana | Fecha em |", "| --- | ---: | ---: | ---: | --- |"]
+          f"Itens sem questão, para testar todos até o prazo de cada matéria. Peso 1: só o que a FGV já cobrou, até o fim da {fase_cota} ({prazo:%d/%m}).", "",
+          "| Disciplina | Sem questão | Prazo | Cota/semana | Ritmo/semana | Nesse ritmo |", "| --- | ---: | --- | ---: | ---: | --- |"]
     sem_texto = {d["nome"]: sum(1 for it in d["itens"] if it["nivel"] == 0 and conta_na_cota(d, it)) for d, _ in resumo}
-    for nome, _, _, falta, cota, rit, fecha in tab:
+    for nome, _, _, falta, cota, rit, fecha, limite in tab:
         if falta:
             quando = "—" if rit is None else ("não fecha" if not fecha or fecha >= prova else f"{fecha:%d/%m}")
-            L.append(f"| {nome} | {falta}{f' ({sem_texto[nome]} sem heading)' if sem_texto[nome] else ''} | {math.ceil(cota)} | {num(rit) if rit is not None else '—'} | "
-                     f"{'**' + quando + '**' if quando == 'não fecha' or (fecha and fecha > prazo) else quando} |")
+            L.append(f"| {nome} | {falta}{f' ({sem_texto[nome]} sem heading)' if sem_texto[nome] else ''} | {limite:%d/%m} | {math.ceil(cota)} | {num(rit) if rit is not None else '—'} | "
+                     f"{'**' + quando + '**' if quando == 'não fecha' or (fecha and fecha > limite) else quando} |")
     L.append("")
 
     if len(historico) > 1:

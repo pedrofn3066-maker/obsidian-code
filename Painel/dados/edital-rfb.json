@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-22",
+ "gerado": "2026-12-23",
  "cota": {
-  "falta": 205,
-  "cota": 28,
-  "prazo": "2027-02-12",
-  "ritmo": 38,
+  "falta": 191,
+  "cota": 39,
+  "prazo": "2027-02-09",
+  "ritmo": 46,
   "atrasadas": [
    "Legislação Tributária",
    "Direito Tributário",
@@ -660,16 +660,6 @@
   ],
   [
    "P2 - Direito Previdenciário",
-   "legislacao previdenciaria: conteudo, fontes, autonomia, vigencia e interpretacao",
-   2
-  ],
-  [
-   "P2 - Direito Previdenciário",
-   "legislacao previdenciaria: direito adquirido e mapa de cobranca (14 questoes do pdf 2)",
-   4
-  ],
-  [
-   "P2 - Direito Previdenciário",
    "limites minimo e maximo, teto de 2026, reajustamento, proporcionalidade e salario-base extinto (lei 8.212/1991, art. 28, §§ 1o, 3o a 5o, e art. 29; rps, art. 214, §§ 1o, 3o e 5o)",
    3
   ],
@@ -950,11 +940,6 @@
   ],
   [
    "P2 - Legislação Aduaneira",
-   "cide-combustiveis na importacao (cf, art. 177, § 4o; ra, arts. 299 a 304)",
-   5
-  ],
-  [
-   "P2 - Legislação Aduaneira",
    "consulta: legitimados, forma, objeto e efeitos (decreto 70.235, arts. 46 a 51; ra, art. 790, §§ 2o e 3o; lei 9.430, arts. 49 e 50)",
    1
   ],
@@ -1027,11 +1012,6 @@
    "P2 - Legislação Aduaneira",
    "intervenientes e sancoes administrativas (lei 10.833/2003, art. 76; ra, arts. 735 a 735-c)",
    1
-  ],
-  [
-   "P2 - Legislação Aduaneira",
-   "ipi na importacao: isencoes, imunidade e suspensao (ra, arts. 243 a 247)",
-   3
   ],
   [
    "P2 - Legislação Aduaneira",
@@ -1770,6 +1750,30 @@
     "Legislação Tributária": 64,
     "Comércio Internacional": 26,
     "Legislação Aduaneira": 61
+   }
+  },
+  {
+   "data": "2026-12-23",
+   "estudado": 0.9994,
+   "testado": 0.6304,
+   "dominio": 0.1627,
+   "tempo": 0.1698,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 23,
+    "Direito Constitucional": 9,
+    "Direito Administrativo": 33,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 18,
+    "Fluência em Dados": 9,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 4,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 23,
+    "Legislação Tributária": 64,
+    "Comércio Internacional": 26,
+    "Legislação Aduaneira": 53
    }
   }
  ]
