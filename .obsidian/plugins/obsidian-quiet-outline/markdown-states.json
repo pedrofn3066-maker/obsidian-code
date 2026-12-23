@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 7.278855032317637,
+    "scroll": 7.008716925168623,
     "cursor": {
       "from": {
         "line": 6,
@@ -770,7 +770,7 @@
     "scroll": 0.1721311475409836
   },
   "Detalhes/Painel/Hoje.md": {
-    "scroll": 0,
+    "scroll": 1.0970122374178515,
     "expandedKeys": [],
     "cursor": {
       "from": {
@@ -1237,14 +1237,14 @@
       "item-2-2",
       "item-2-54"
     ],
-    "scroll": 400.0405405405405,
+    "scroll": 1224.1824424342105,
     "cursor": {
       "from": {
-        "line": 714,
+        "line": 1197,
         "ch": 0
       },
       "to": {
-        "line": 714,
+        "line": 1197,
         "ch": 0
       }
     }
@@ -1257,7 +1257,7 @@
       "item-2-9",
       "item-2-15"
     ],
-    "scroll": 1936.3741007194244
+    "scroll": 217.77737862723214
   },
   "MATERIAS/P1 - Língua Inglesa.md": {
     "expandedKeys": [
@@ -1521,7 +1521,7 @@
         "ch": 0
       }
     },
-    "scroll": 517.7384987893463
+    "scroll": 0
   },
   "RFB/Edital 2026 - Conteúdo programático.md": {
     "scroll": 0
@@ -1543,7 +1543,7 @@
     }
   },
   "Painel/Dia/Leitura 2026-12-22.md": {
-    "scroll": 61.788079470198674
+    "scroll": 0
   },
   "Painel/Dia/Destravar 2026-12-22.md": {
     "cursor": {
@@ -1563,5 +1563,24 @@
   },
   "RFB/Edital - domínio manual.md": {
     "scroll": 23.34181425126798
+  },
+  "RFB/Direito Tributário/01 - Processo Administrativo Fiscal Federal (Decreto 70.235-1972).md": {
+    "scroll": 29.48741984817217
+  },
+  "RFB/Direito Tributário/02 - Crimes contra a Ordem Tributária e Sonegação (Leis 8.137-1990 e 4.729-1965).md": {
+    "scroll": 18.23371553969109
+  },
+  "Painel/Dia/Leitura 2026-12-23.md": {
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
+      }
+    },
+    "scroll": 89.87233003656915
   }
 }
