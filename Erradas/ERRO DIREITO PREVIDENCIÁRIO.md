@@ -20,6 +20,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 23/12
+
+> [!calendar]- 📅 23/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 23/12 11:55 · Direito Previdenciário · Treino de quem recolhe pelo contribuinte individual pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — CI equiparado a empresa e missão diplomática não descontam
+> > Marta, contribuinte individual, prestou serviços no mesmo mês a três contratantes: a empresa Alfa Ltda.; Paulo, contribuinte individual equiparado a empresa; e a missão diplomática de um país estrangeiro. Quanto à contribuição devida **pela própria Marta**, assinale a afirmativa correta.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Os três contratantes devem descontá-la e recolhê-la.</mark>
+> > (B) Marta deve recolhê-la por conta própria nos três casos.
+> > (C) <mark style="background:#affad1">A Alfa deve descontá-la e recolhê-la; nos outros dois casos, cabe a Marta.</mark>
+> > (D) A Alfa e Paulo devem descontá-la e recolhê-la; no caso da missão, cabe a Marta.
+> > (E) O recolhimento é opcional, pois Marta não tem vínculo empregatício.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A regra é a ==empresa descontar e recolher== a contribuição do contribuinte individual que lhe presta serviço. Ela não vale quando o contratante é <span class="g-comp">outro contribuinte individual equiparado a empresa</span>, <span class="g-comp">produtor rural pessoa física</span> ou <span class="g-comp">missão diplomática e repartição consular</span>. Nesses casos, Marta recolhe a própria contribuição.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Equiparado a empresa" induz a aplicar a regra da empresa, mas aqui é exceção.
+> >
+> > > [!quote]- 📜 Texto literal — Lei 10.666/2003, art. 4º, § 3º
+> > > O disposto neste artigo não se aplica ao contribuinte individual, quando contratado por outro contribuinte individual equiparado a empresa ou por produtor rural pessoa física ou por missão diplomática e repartição consular de carreira estrangeiras, e nem ao brasileiro civil que trabalha no exterior para organismo oficial internacional do qual o Brasil é membro efetivo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]]
+> > > **Fonte:** P2 - Direito Previdenciário:1275-1276 e 1292-1294 (Lei 10.666/2003, art. 4º, caput e § 3º)
+
 ### 22/12
 
 > [!calendar]- 📅 22/12/2026 (4 dúvidas · clique para expandir)

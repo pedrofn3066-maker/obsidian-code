@@ -8,6 +8,17 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 23/12
+
+> [!question]- 23/12/2026 · P1 - Estatística · variância pede raiz; valor dentro do intervalo não se rejeita (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Média ± Zé Sigma sobre a raiz de n: ==x̄ ± z·σ/√n==.
+> Deu variância? Tire a raiz antes de qualquer conta.
+> Valor testado dentro do intervalo: não rejeita. Fora: rejeita.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Estatística#Intervalo de confiança: da amostra para a população]] — P1 - Estatística:1727-1745 e 1842; questão base 993785034:Q43 (FGV, Prefeitura de Vitória, 2024)
+
 ### 22/12
 
 > [!question]- 22/12/2026 · P1 - Estatística · p0 fora do intervalo rejeita H0; não existe decisão inconclusiva (análise enxuta do lote R4 da /revisao)

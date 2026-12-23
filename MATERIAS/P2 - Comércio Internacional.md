@@ -1489,7 +1489,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - **Valor normal** (art. 8º): preço do produto similar, <mark>em operações comerciais normais</mark>, destinado ao consumo no mercado interno do país exportador. Por isso "preço menor que o praticado no país exportador", sem a ressalva, foi dado como **errado** pelo CESPE (ANTT 2024).
 - **Produto similar** (art. 9º): o **idêntico**; na falta dele, outro com características **muito próximas**.
 - **Quem pratica:** a **empresa**, não o governo (p. 17). Por isso não se leva dumping à OMC contra empresa (p. 49).
-- **Dumping não é proibido em si:** só é condenável com <mark>dano</mark> e <mark>nexo causal</mark>. Os três requisitos do direito antidumping são **dumping + dano + nexo** (p. 17–18 e 25).
+- **Dumping não é proibido em si:** <mark style="background:rgba(255,0,0,0.25)">só é condenável com</mark> <mark>dano</mark> e <mark>nexo causal</mark>. Os três requisitos do direito antidumping são **dumping + dano + nexo** (p. 17–18 e 25).
 - **Dolo é irrelevante:** não se prova intenção de dominar mercado (p. 25).
 - **Espécies doutrinárias** (fora das normas da OMC, p. 18–19):
   - **predatório:** reduz preço para <mark>eliminar a concorrência</mark> <mark style="background:rgba(255,0,0,0.25)">e depois cobrar preço de monopólio</mark>; é a espécie clássica e a única com dolo (FGV 2023, Q46, D);
@@ -3606,7 +3606,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
 - **Conceito, segurança e custo (`10.5`, p. 15–19, `só pelo PDF`):** é a modalidade **mais segura** tanto para o exportador quanto para o importador e a de **custos mais elevados** (pela forte intervenção bancária). O **importador** (cliente do banco) pede ao Banco Emitente que emita um compromisso de pagamento em favor do **exportador** (beneficiário), condicionado ao cumprimento rigoroso dos termos e apresentação de documentos conformes.
 - **Princípios estruturais da carta de crédito:**
   1. **Autonomia:** <mark style="background:rgba(255,0,0,0.25)">é independente do contrato comercial de compra e venda subjacente</mark> — <mark>subsiste mesmo se o contrato comercial estiver sendo questionado judicialmente</mark>.
-  2. **Formalidade documental:** o pagamento é feito **contra documentos conformes** (nunca contra mercadorias/serviços); **os bancos não inspecionam mercadorias**, apenas examinam minuciosamente os documentos.
+  2. **Formalidade documental:** o pagamento é feito **<mark style="background:rgba(255,0,0,0.25)">contra documentos conformes</mark>** (nunca contra mercadorias/serviços); **os bancos não inspecionam mercadorias**, apenas examinam minuciosamente os documentos.
   3. **Regime da `UCP 600` (Câmara de Comércio Internacional — CCI):** como a CCI é entidade privada, a `UCP 600` tem aplicação **facultativa** — só rege a carta de crédito se houver **menção expressa** no texto (uma vez mencionada, vincula as partes salvo modificação/exclusão expressa). Sob a `UCP 600`, as cartas de crédito são <mark>sempre compromissos irrevogáveis</mark>, mesmo sem indicação expressa.
 - **Os 7 atores da carta de crédito sob a `UCP 600` (p. 16–18):**
 

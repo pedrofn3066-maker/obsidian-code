@@ -1,6 +1,6 @@
 # Erros · Direito Previdenciário
 
-Gerado por `python3 PY/learnkit-erros.py` em 22/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 23/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-361573935
 T | 08/12 11:12 · cobertura = riscos, atendimento = pessoas; seletividade = escolha, distributividade = entrega |
@@ -75,16 +75,6 @@ O | (D) a dobra integra, por ter natureza de penalidade salarial. |
 O | (E) tudo integra, por ser pago na rescisão. |
 I | Você marcou D; gabarito B. Causa: chute. A alínea "d" do § 9º tira do salário de contribuição as férias indenizadas e o respectivo terço, inclusive a dobra do art. 137 da CLT. Férias vencidas ou proporcionais pagas na rescisão não remuneram trabalho: indenizam o descanso que não foi gozado. A dobra segue a mesma lógica, e a lei a cita expressamente. Fonte: P2 - Direito Previdenciário.md, Parcelas que não integram (I), alínea "d" (Lei 8.212, art. 28, § 9º, d). [[P2 - Direito Previdenciário#Parcelas que não integram (I): benefícios, aeronauta, alimentação do PAT, férias indenizadas e indenizações da rescisão (Lei 8.212/1991, art. 28, § 9º, "a" a "e")]] |
 
-^learnkit-197078544
-T | 19/12 22:50 · no cálculo do GILRAT, a remuneração do contribuinte individual fica fora |
-MCQ | A Seguradora Alfa pagou, no mês, R$ 100.000 a empregados e R$ 20.000 a contribuintes individuais. Sua atividade preponderante é de risco leve e o FAP é 1,0000. O GILRAT devido no mês é de |
-A | (A) R$ 1.000. |
-O | (B) R$ 1.200. |
-O | (C) R$ 2.500. |
-O | (D) R$ 3.000. |
-O | (E) zero, porque seguradora paga o adicional de 2,5% no lugar do GILRAT. |
-I | Você marcou B; gabarito A. Causa: chute. O GILRAT incide só sobre a remuneração de empregados e trabalhadores avulsos: 1% × R$ 100.000 = R$ 1.000. Os R$ 20.000 dos contribuintes individuais ficam fora. R$ 1.200 é o erro de somar a base dos CI. O fato de ser seguradora mexe na cota patronal (22,5%), não no GILRAT. Fonte: P2 - Direito Previdenciário.md:1842 (Lei 8.212, art. 22, II: 'aos segurados empregados e trabalhadores avulsos'). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
-
 ^learnkit-518750237
 T | 19/12 22:53 · cooperativa de trabalho: tomadora paga 9/7/5 sobre a fatura |
 MCQ | Uma empresa contrata uma cooperativa de trabalho, cujo cooperado presta serviço exposto a agente nocivo que permite aposentadoria especial aos 25 anos. Sobre o adicional destinado ao custeio dessa aposentadoria, é correto afirmar que |
@@ -104,16 +94,6 @@ O | (B) R$ 450. |
 O | (C) R$ 600. |
 O | (D) R$ 250. |
 I | Você marcou D; gabarito E. Causa: chute. Na empresa, o adicional é de 12, 9 ou 6 pontos (15, 20 ou 25 anos) e incide exclusivamente sobre a remuneração do segurado exposto: 6% × 5.000 = R$ 300. Os 5 pontos (R$ 250) são da cooperativa de trabalho, sobre a fatura; R$ 3.000 seria aplicar sobre a folha inteira. Fonte: P2 - Direito Previdenciário.md:1856-1860 (Lei 8.213, art. 57, §§ 6º e 7º; Lei 10.666, art. 1º, § 1º). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
-
-^learnkit-408504460
-T | 19/12 23:08 · pôs o contribuinte individual na base do GILRAT |
-MCQ | A Indústria Gama (empresa comum, não financeira) pagou, no mês, R$ 100.000 a empregados e R$ 10.000 a contribuintes individuais. Sua atividade preponderante é de risco médio, e o FAP é 1,0000. A soma da cota patronal com o GILRAT é de |
-A | (A) R$ 24.000. |
-O | (B) R$ 22.000. |
-O | (C) R$ 24.200. |
-O | (D) R$ 26.950. |
-O | (E) R$ 2.000. |
-I | Você marcou C; gabarito A. Causa: chute. Cota patronal: 20% × (100.000 + 10.000) = R$ 22.000, sobre empregados e contribuintes individuais. GILRAT: 2% × 1,0 × 100.000 = R$ 2.000, só sobre empregados e avulsos. Total R$ 24.000. R$ 24.200 é o erro de pôr os R$ 10.000 do CI também na base do GILRAT. Fonte: P2 - Direito Previdenciário.md:1834-1842 (Lei 8.212, art. 22, I, II e III). [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
 
 ^learnkit-153869040
 T | 20/12 16:38 · 22,5% também sobre o contribuinte individual |
@@ -182,11 +162,11 @@ O | (D) trabalhador autônomo, com recolhimento opcional, salvo se for MEI. |
 O | (E) trabalhador avulso, com recolhimento a seu próprio encargo. |
 I | Você marcou A; gabarito B. Causa: não sabia. Quem exerce atividade remunerada é segurado obrigatório; o empresário entra como contribuinte individual. Conforme a forma de atuação, quem recolhe é a fonte pagadora. A marcada acerta a categoria e erra no recolhimento: o teto é limite da base, não valor obrigatório. Fonte: MATERIAS/P2 - Direito Previdenciário.md:1274; FGV 2023 RFB (Específicos), Q17. [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] |
 
-T | 22/12 15:41 · adicional dos bancos alcança contribuintes individuais |
-MCQ | O adicional de 2,5% devido pelas instituições financeiras incide sobre a remuneração de |
-A | (D) empregados, avulsos e contribuintes individuais. |
-O | (A) empregados, apenas. |
-O | (B) empregados e avulsos, excluídos os contribuintes individuais. |
-O | (C) contribuintes individuais, apenas. |
-O | (E) empregados e avulsos, até o teto do salário de contribuição. |
-I | Você marcou B; gabarito D. Causa: não sabia. O adicional dos bancos acompanha a cota patronal básica: onde incidem os 20%, somam-se os 2,5%. Como os 20% alcançam empregados, avulsos e contribuintes individuais, o adicional também alcança. A marcada traz a base do GILRAT, que é a contribuição que deixa de fora os contribuintes individuais. Fonte: MATERIAS/P2 - Direito Previdenciário.md:1838, 1842 e 1856-1860. [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] |
+T | 23/12 11:55 · CI equiparado a empresa e missão diplomática não descontam |
+MCQ | Marta, contribuinte individual, prestou serviços no mesmo mês a três contratantes: a empresa Alfa Ltda.; Paulo, contribuinte individual equiparado a empresa; e a missão diplomática de um país estrangeiro. Quanto à contribuição devida **pela própria Marta**, assinale a afirmativa correta. |
+A | (C) A Alfa deve descontá-la e recolhê-la; nos outros dois casos, cabe a Marta. |
+O | (A) Os três contratantes devem descontá-la e recolhê-la. |
+O | (B) Marta deve recolhê-la por conta própria nos três casos. |
+O | (D) A Alfa e Paulo devem descontá-la e recolhê-la; no caso da missão, cabe a Marta. |
+O | (E) O recolhimento é opcional, pois Marta não tem vínculo empregatício. |
+I | Você marcou A; gabarito C. Causa: não sabia. A regra é a empresa descontar e recolher a contribuição do contribuinte individual que lhe presta serviço. Ela não vale quando o contratante é outro contribuinte individual equiparado a empresa, produtor rural pessoa física ou missão diplomática e repartição consular. Nesses casos, Marta recolhe a própria contribuição. Fonte: P2 - Direito Previdenciário:1275-1276 e 1292-1294 (Lei 10.666/2003, art. 4º, caput e § 3º). [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] |

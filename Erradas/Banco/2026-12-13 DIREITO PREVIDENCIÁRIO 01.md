@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "intermediário"
 lote: "SM1"
 situacao: ainda errando
-volta_em: 2026-12-23
-erros_heading: 2
+volta_em: 2026-12-24
+erros_heading: 3
 ---
 # segurado obrigatório; recolhimento pode ser da fonte pagadora, sem teto obrigatório
 

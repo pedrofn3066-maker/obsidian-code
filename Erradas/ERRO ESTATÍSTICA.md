@@ -26,6 +26,33 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 23/12
+
+> [!calendar]- 📅 23/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 23/12 11:55 · Estatística · Treino de intervalo de confiança e teste bilateral pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — variância pede raiz; valor dentro do intervalo não se rejeita
+> > Uma amostra aleatória simples de tamanho 25, de uma população normal com variância igual a 4, resultou em média amostral de 5,48. Considere P(−1,96 < Z < 1,96) = 0,95. O intervalo de 95% de confiança para μ e a decisão sobre H₀: μ = 6, contra H₁: μ ≠ 6, a 5% de significância, são, **respectivamente**,
+> >
+> > (A) (3,91; 7,05) e não rejeitar H₀.
+> > (B) (4,70; 6,26) e rejeitar H₀.
+> > (C) <mark style="background:#affad1">(4,70; 6,26) e não rejeitar H₀.</mark>
+> > (D) (5,17; 5,79) e rejeitar H₀.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">(3,91; 7,05) e rejeitar H₀.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O intervalo é ==média ± z · σ/√n==. A variância é 4, então o desvio padrão é <span class="g-num">2</span>. Erro padrão = 2/5 = 0,4; margem = 1,96 × 0,4 = 0,784; intervalo (4,70; 6,26). O 6 está ==dentro== do intervalo, logo não se rejeita H₀. A letra E usa a variância 4 no lugar do desvio 2 e ainda rejeita um valor que está dentro do próprio intervalo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado dá a variância, e a fórmula pede o desvio padrão.
+> >
+> > > [!tip] 💡 Macete
+> > > Média, mais ou menos, Zé Sigma na raiz: x̄ ± z·σ/√n.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Estatística#Intervalo de confiança: da amostra para a população]]
+> > > **Fonte:** P1 - Estatística:1727-1745 e 1842; questão base 993785034:Q43 (FGV, Prefeitura de Vitória, 2024)
+
 ### 22/12
 
 > [!calendar]- 📅 22/12/2026 (1 dúvida · clique para expandir)

@@ -1,23 +1,24 @@
 ---
 tipo: painel
-gerado: 23/12/2026 01:37
+gerado: 23/12/2026 11:39
 ---
 
 # Fila de revisão por tópico
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Regerar a fila</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a></div>
 
-Gerado por `python3 PY/revisao-fila.py` em 23/12/2026 01:37. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
+Gerado por `python3 PY/revisao-fila.py` em 23/12/2026 11:39. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só as notas de MATERIAS/; RS, Santos e Bahia ficam de fora.
 
-**Hoje (23/12/2026):** 8 tópico(s) travado(s) · 3 ilusão(ões) de saber · 34 tópico(s) para reler · 6 para refazer · 34 por esquecimento · 649 conceito(s) voltam hoje · 197 dominado(s) vencem.
+**Hoje (23/12/2026):** 9 tópico(s) travado(s) · 3 ilusão(ões) de saber · 27 tópico(s) para reler · 9 para refazer · 34 por esquecimento · 640 conceito(s) voltam hoje · 197 dominado(s) vencem.
 
 ## 🧱 Travados (3 erros nas últimas 6 respostas) — destravar antes de mais questão
 
 | Tópico | Por quê | Peso | Comece por |
 | --- | --- | --- | --- |
-| [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 2 | a lógica |
+| [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] | o mesmo ponto caiu 3 vezes (REPEX: prazo conta do desembaraço de admissão, não do registro da DI) | 2 | o confronto |
+| [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] | o mesmo ponto caiu 3 vezes (empresário é segurado obrigatório (CI); empresa contratante pode reter e recolher) | 2 | o confronto |
 | [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]] | o mesmo ponto caiu 2 vezes (cidades fronteiriças: ponto de fronteira para tráfego local e exclusivo de veículos matriculados nelas) | 2 | o confronto |
 | [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 2 | a lógica |
 | [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]] | o mesmo ponto caiu 2 vezes (ADI: regra ex tunc com maioria absoluta (6 Ministros); 2/3 (8) só para modular) | 1 | o confronto |
@@ -40,13 +41,11 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | --- | --- | --- | --- |
 | [[P1 - Auditoria#- Testes em Áreas Específicas das Demonstrações Contábeis;]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 21.7% | 2 |
 | [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] | errou em 21/12 (0%) · releia o heading antes de refazer questões | 17.4% | 4 |
-| [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 14.6% | 4 |
 | [[P1 - Estatística#Amostragem e Intervalos de Confiança]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 7.6% | 2 |
 | [[P1 - Auditoria#- Materialidade, Relevância e Risco em Auditoria Independente;]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 7.1% | 3 |
 | [[P1 - Auditoria#Auditoria Interna;]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 6.6% | 0 |
 | [[P1 - Auditoria#- Amostragem em Auditoria;]] | errou em 22/12 (50%) · releia o heading antes de refazer questões | 9.9% | 4 |
 | [[P1 - Língua Portuguesa#Concordância nominal e verbal]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 4.3% | 2 |
-| [[P2 - Contabilidade Avançada e de Custos#- Balanço Patrimonial;]] | errou em 22/12 (33%) · releia o heading antes de refazer questões | 5.6% | 2 |
 | [[P1 - Direito Administrativo#Conceito, atos da administração, fatos administrativos e silêncio]] | errou em 21/12 (50%) · releia o heading antes de refazer questões | 5.5% | 4 |
 | [[P1 - Auditoria#- Auditoria Fiscal;]] | errou em 22/12 (50%) · releia o heading antes de refazer questões | 4.3% | 0 |
 | [[P2 - Contabilidade Avançada e de Custos#- Contabilidade Básica;]] | errou em 12/12 (50%) · releia o heading antes de refazer questões | 4.1% | 4 |
@@ -60,18 +59,23 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] | errou em 21/12 (0%) · releia o heading antes de refazer questões | 0.9% | — |
 | [[P2 - Direito Previdenciário#Segurado especial: o que não descaracteriza, rendas permitidas, exclusão e comprovação pelo CNIS (Lei 8.212/1991, art. 12, §§ 9º a 11, 13 e 14; Lei 8.213/1991, arts. 38-A e 38-B)]] | errou em 20/12 (50%) · releia o heading antes de refazer questões | 1.4% | — |
 | [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] | errou em 20/12 (50%) · releia o heading antes de refazer questões | 1.4% | — |
-| [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]] | errou em 21/12 (0%) · releia o heading antes de refazer questões | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 0.5% | — |
-| _(+9 tópico(s); rode com `--max N`)_ | | | |
+| [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] | errou em 20/12 (0%) · releia o heading antes de refazer questões | 0.5% | — |
+| [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] | errou em 22/12 (67%) · releia o heading antes de refazer questões | 1.4% | — |
+| [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] | errou em 20/12 (50%) · releia o heading antes de refazer questões | 0.5% | — |
+| _(+2 tópico(s); rode com `--max N`)_ | | | |
 
 ## 2. Refazer questões (desatenção, correção já escrita ou bateria curta)
 
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
+| [[P2 - Comércio Internacional#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]] | errou em 23/12 (0%) · erro de desatenção — não releia o conteúdo, refaça as questões | 0.9% | — |
+| [[P2 - Comércio Internacional#Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause]] | errou em 23/12 (0%) · erro de desatenção — não releia o conteúdo, refaça as questões | 0.9% | — |
 | [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] | errou em 22/12 (67%) · correção já escrita em 22/12 — refaça questões do tópico | 2.2% | 0 |
 | [[P2 - Comércio Internacional#Mercosul]] | errou em 20/12 (50%) · correção já escrita em 23/12 — refaça questões do tópico | 0.9% | — |
 | [[P1 - Administração e Governança Pública#Gestão de riscos e controles internos]] | errou em 19/12 (67%) · refaça uma bateria curta (~15 questões) | 1.1% | — |
+| [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]] | errou em 23/12 (50%) · erro de desatenção — não releia o conteúdo, refaça as questões | 0.5% | — |
 | [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]] | errou em 22/12 (67%) · refaça uma bateria curta (~15 questões) | 0.7% | — |
 | [[P2 - Legislação Tributária Federal#IR: vedação ao confisco (CF, art. 150, IV)]] | errou em 16/12 (67%) · correção já escrita em 22/12 — refaça questões do tópico | 0.5% | — |
 | [[P2 - Legislação Tributária Federal#IPI: cálculo, alíquota ad valorem e específica (RIPI, art. 189)]] | errou em 12/12 (67%) · refaça uma bateria curta (~15 questões) | 0.5% | — |
@@ -144,13 +148,6 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - comprehensive = amplo, abrangente (não compreensivo) — ❌ 12/12 (FGV, definição) → ✅ 12/12 (FGV, comparação) → ✅ 13/12 (FGV, caso prático) · ângulo sugerido: **exceção**
 - _(+2 conceito(s) neste heading)_
 
-### [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] (6)
-- adicional da aposentadoria especial 12/9/6% (15/20/25 anos) só sobre a remuneração do exposto — ✅ 19/12 (FGV, caso prático) → ❌ 19/12 (FGV, caso prático) · ângulo sugerido: **definição**
-- cooperativa de trabalho: adicional de 9, 7 ou 5 pontos a cargo da tomadora, sobre o valor bruto da nota fiscal ou fatura — ❌ 19/12 (FGV, caso prático) → ✅ 19/12 (FGV, comparação) · ângulo sugerido: **definição**
-- Adicional de 2,5% dos bancos incide também sobre contribuintes individuais — ❌ 20/12 (FGV, caso prático) · ângulo sugerido: **definição**
-- adicional de 2,5% das instituições financeiras incide sobre empregados e contribuintes individuais (22,5%) — ❌ 19/12 (FGV, caso prático) → ✅ 19/12 (FGV, comparação) → ❌ 19/12 (FGV, caso prático) → ❌ 22/12 (FGV, definição) → ✅ 22/12 (FGV, caso prático) · ângulo sugerido: **exceção**
-- _(+2 conceito(s) neste heading)_
-
 ### [[P2 - Direito Tributário#Dos Tributos e Contribuições (arts. 12 a 41 da LC nº 123/2006)]] (6)
 - retenção de ISS: alíquota informada inferior à devida não exime o prestador da diferença — ❌ 13/10 (IBAM, comparação) → ✅ 03/11 (FCC, definição) · ângulo sugerido: **caso prático**
 - ISS por valor fixo: sem retenção, salvo ISS devido a outro Município — ❌ 13/10 (IBAM, caso prático) → ✅ 13/10 (IBAM, exceção) → ❌ 03/11 (FCC, definição) → ✅ 04/11 (FCC, caso prático) · ângulo sugerido: **comparação**
@@ -221,6 +218,13 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - UA não pode ser, no conjunto, mais restritiva a terceiros que antes do bloco — ❌ 18/12 (FGV, exceção) → ✅ 18/12 (FGV, definição) → ✅ 19/12 (FGV, definição) · ângulo sugerido: **caso prático**
 - _(+1 conceito(s) neste heading)_
 
+### [[P2 - Direito Previdenciário#Contribuição patronal das empresas (20% / 22,5%), GILRAT/SAT (1%–3%), FAP (0,5000–2,0000) e adicional aposentadoria especial (12%/9%/6%) (Lei 8.212/1991, art. 22; RPS, art. 202-A)]] (5)
+- adicional da aposentadoria especial 12/9/6% (15/20/25 anos) só sobre a remuneração do exposto — ✅ 19/12 (FGV, caso prático) → ❌ 19/12 (FGV, caso prático) · ângulo sugerido: **definição**
+- cooperativa de trabalho: adicional de 9, 7 ou 5 pontos a cargo da tomadora, sobre o valor bruto da nota fiscal ou fatura — ❌ 19/12 (FGV, caso prático) → ✅ 19/12 (FGV, comparação) · ângulo sugerido: **definição**
+- Adicional de 2,5% dos bancos incide também sobre contribuintes individuais — ❌ 20/12 (FGV, caso prático) · ângulo sugerido: **definição**
+- RAT ajustado = RAT × FAP (FAP de 0,5000 a 2,0000) — ✅ 19/12 (FGV, caso prático) → ❌ 19/12 (FGV, caso prático) → ✅ 19/12 (FGV, definição) → ✅ 20/12 (FGV, caso prático) · ângulo sugerido: **exceção**
+- _(+1 conceito(s) neste heading)_
+
 ### [[P1 - Direito Administrativo#Julgamento, habilitação e encerramento (arts. 55 a 71)]] (4)
 - prazo mínimo de propostas: contratação integrada, 60 dias úteis — ❌ 12/10 (legado) · ângulo sugerido: **definição**
 - modo de disputa fechado isolado é vedado em menor preço ou maior desconto — ❌ 12/10 (drill) · ângulo sugerido: **definição**
@@ -274,7 +278,7 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - prazos curtos (30 e 60 dias) valem para créditos de aquisição de bens e serviços — ❌ 12/10 (drill) → ✅ 30/10 (FCC, definição) · ângulo sugerido: **caso prático**
 - fiscalização do pedido de ressarcimento não passa de 360 dias — ❌ 12/10 (drill) → ✅ 27/10 (FCC, caso prático) → ✅ 27/10 (FCC, comparação) → ✅ 11/11 (FCC, caso prático) · ângulo sugerido: **definição**
 
-_(+361 heading(s); rode com `--max N`)_
+_(+356 heading(s); rode com `--max N`)_
 
 ## 5. Dominados que vencem hoje (manutenção, no máximo 1 item em cada 5)
 

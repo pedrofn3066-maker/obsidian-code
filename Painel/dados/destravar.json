@@ -526,5 +526,155 @@
    ],
    "fonte": "P1 - Língua Inglesa, linhas 238 a 256, 346 e 837 a 841; FGV 2023 (RFB e Câmara dos Deputados) e FGV 2024 (EPE)"
   }
+ },
+ {
+  "nota": "P2 - Comércio Internacional",
+  "heading": "Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)",
+  "dia": "2026-12-23",
+  "n": 3,
+  "formato": "confronto",
+  "motivo": "o mesmo ponto caiu 2 vezes (dumping: preço de exportação inferior ao valor normal, inclusive sob drawback; só se combate com dano e nexo causal)",
+  "endereco": "Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)",
+  "min": 4,
+  "conteudo": {
+   "logica": "Quase toda questão mistura duas perguntas. Responda uma de cada vez: ==existe dumping?== e ==posso reagir?==\n\n1. **Dumping é uma comparação de dois preços da mesma empresa.** Quanto ela cobra em casa (valor normal) e quanto cobra ao exportar para cá. Cobrou menos aqui, ==há dumping==.\n2. **Por isso o custo não entra.** Vender acima do custo não salva a empresa: a comparação é entre preços, não entre preço e custo.\n3. **Vender barato, sozinho, não condena ninguém.** Pode até agradar ao consumidor. A defesa comercial existe para proteger a ==indústria doméstica==; se ela não sofreu, não há o que reparar.\n4. **Daí os outros dois requisitos:** dano (o que já houve, a ameaça ou o atraso na implantação da indústria) e nexo causal (o dumping contribuiu significativamente para ele).\n5. **A intenção não entra na conta.** Mede-se o preço e o estrago, não o pensamento do exportador. Só a espécie doutrinária ==predatória== tem dolo: derrubar o preço, eliminar a concorrência e depois cobrar preço de monopólio.\n\n*O porquê dos passos 2, 3 e 5 é leitura didática; o decreto traz só as regras.*",
+   "exemplo": "A Vetra vende cada pneu por US$ 100 no seu país e por US$ 80 ao Brasil. Fabricar custa US$ 70. **Existe dumping?** Sim, 80 é menor que 100, e os 70 não importam. **Pode reagir?** Se as fábricas brasileiras seguem vendendo e lucrando como antes, sem ameaça iminente, não. Se perderam vendas e fecharam turnos, e as importações da Vetra contribuíram significativamente para isso, sim.",
+   "bizu": [
+    "**Existe:** compare **preço com preço** (exportação × valor normal). Viu **custo** no enunciado, desconfie.",
+    "**Reage:** **D + D + N**, dumping + dano + nexo. Faltou um, não há direito antidumping.",
+    "Independe da **intenção**, nunca do **efeito**. Foi essa troca que derrubou você em 23/12.",
+    "\"Proibido em si\" está errado: o dumping só é condenável com dano e nexo.",
+    "**Empresa** faz dumping → antidumping. **Governo** dá subsídio → medida compensatória."
+   ],
+   "confronto": {
+    "colunas": [
+     "",
+     "Existe dumping?",
+     "Posso aplicar o direito antidumping?"
+    ],
+    "linhas": [
+     [
+      "O que se olha",
+      "Dois preços",
+      "O estrago na indústria doméstica"
+     ],
+     [
+      "O que decide",
+      "Preço de exportação menor que o valor normal",
+      "Dumping + dano + nexo causal"
+     ],
+     [
+      "Custo de produção",
+      "Não entra na comparação básica",
+      "Não substitui o dano nem o nexo"
+     ],
+     [
+      "Intenção do exportador",
+      "Irrelevante",
+      "Irrelevante"
+     ],
+     [
+      "Sem dano nem ameaça",
+      "Continua existindo",
+      "Não pode"
+     ],
+     [
+      "Com os três requisitos",
+      "Existe",
+      "Pode, mas a decisão é facultativa (CAMEX)"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Uma empresa exporta ao Brasil acima do custo, mas abaixo do preço que pratica em casa em operações normais. Há dumping? Por quê?",
+     "r": "Há: o que se compara é o preço de exportação com o valor normal; o custo não entra nessa comparação."
+    },
+    {
+     "p": "Provado o dumping, o que ainda falta para aplicar o direito antidumping?",
+     "r": "Dano à indústria doméstica (material, ameaça ou atraso na implantação) e nexo causal. Mesmo assim, a aplicação é facultativa."
+    },
+    {
+     "p": "O que torna o dumping predatório diferente dos outros?",
+     "r": "A finalidade: eliminar a concorrência no país importador e depois cobrar preço de monopólio. É a única espécie com dolo."
+    }
+   ],
+   "fonte": "P2 - Comércio Internacional:1488-1499 (Decreto 8.058/2013, arts. 7º a 9º; GATT, art. VI), 1580-1585 (arts. 29 a 32) e 1401 (facultatividade)"
+  }
+ },
+ {
+  "nota": "P2 - Comércio Internacional",
+  "heading": "Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)",
+  "dia": "2026-12-23",
+  "n": 11,
+  "formato": "logica",
+  "motivo": "3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro",
+  "endereco": "Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)",
+  "min": 3,
+  "conteudo": {
+   "logica": "Pense em um trem com uma linha principal e três desvios. ==Na linha principal, um Estado anda sozinho; para sair dela, os dois precisam concordar.==\n\n1. **A linha principal tem três estações:** negociações diretas → Tribunal Ad Hoc (TAH) → recurso ao TPR.\n2. **A primeira é parada obrigatória:** negociar por até 15 dias. É a única etapa por que todo caso passa.\n3. **Dali em diante, basta um querer.** Se fosse preciso acordo para acionar o TAH, o Estado que descumpriu a norma travaria tudo dizendo \"não\". O recurso ao TPR também: qualquer parte recorre sozinha.\n4. **Os três desvios mudam o caminho combinado, por isso pedem ==acordo==:** passar pelo GMC, ir direto ao TPR (pulando o TAH) e julgar por equidade (*ex aequo et bono*).\n5. **O recurso só discute direito,** porque o TAH já examinou os fatos. No acesso direto, ninguém examinou nada antes, então o TPR vê ==fatos e direito==.\n6. **Equidade fecha a última estação.** Quem julga por equidade não decide pelo direito; sem questão de direito, ==não há o que revisar==.\n\n**Onde a imagem quebra:** o GMC tem uma segunda porta, o pedido justificado de um ==terceiro Estado Parte== ao fim das negociações diretas.\n\n*O trem e os porquês dos passos 3 e 5 são leitura didática; o protocolo traz só as regras.*",
+   "exemplo": "O Uruguai acusa a Argentina de descumprir uma norma do Mercosul. Negociam 15 dias, sem resultado. A Argentina não quer GMC nem tribunal. O Uruguai aciona o TAH **sozinho** e ganha. A Argentina, também sozinha, recorre ao TPR, mas só para discutir a interpretação da norma. Se o Uruguai quisesse pular o TAH e ir direto ao TPR, precisaria do \"sim\" da Argentina. E, se os dois tivessem combinado julgamento por equidade no TAH, a Argentina não teria recurso.",
+   "bizu": [
+    "**Linha principal = sozinho** (TAH e recurso). **Desvio = acordo** (GMC, acesso direto ao TPR, equidade).",
+    "Obrigatória só a **negociação direta**. \"GMC obrigatório\" era de **Brasília**, não de Olivos.",
+    "**Recurso** ao TPR: só direito. **Acesso direto** ao TPR: fatos e direito, em instância única.",
+    "***Ex aequo et bono*** no TAH: **sem recurso** ao TPR.",
+    "Prazos: negociar **15** dias, GMC **30**, laudo do TAH **60 + 30**."
+   ],
+   "confronto": {
+    "colunas": [
+     "Etapa",
+     "Quem abre a porta",
+     "O que se discute ou acontece"
+    ],
+    "linhas": [
+     [
+      "Negociações diretas",
+      "Obrigatórias para todos",
+      "Até 15 dias, salvo acordo diverso"
+     ],
+     [
+      "GMC (desvio)",
+      "Comum acordo ou terceiro Estado Parte",
+      "Recomendações em 30 dias"
+     ],
+     [
+      "TAH",
+      "Um Estado, sozinho",
+      "Fatos e direito; laudo em 60 + 30 dias"
+     ],
+     [
+      "Recurso ao TPR",
+      "Uma parte, sozinha",
+      "Só questões de direito"
+     ],
+     [
+      "Acesso direto ao TPR (desvio)",
+      "Acordo expresso",
+      "Fatos e direito, em instância única"
+     ],
+     [
+      "Equidade no TAH (desvio)",
+      "Acordo das partes",
+      "Fecha o recurso ao TPR"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Fracassadas as negociações diretas, o que um Estado pode fazer sem a concordância do outro?",
+     "r": "Acionar o Tribunal Ad Hoc, sem passar pelo GMC; e, depois do laudo, recorrer ao TPR em questões de direito."
+    },
+    {
+     "p": "Quais são os três desvios que dependem de acordo, e qual deles tem uma segunda porta?",
+     "r": "GMC, acesso direto ao TPR e julgamento por equidade. O GMC também entra a pedido justificado de terceiro Estado Parte."
+    },
+    {
+     "p": "Por que o laudo ex aequo et bono não sobe ao TPR?",
+     "r": "O recurso só discute questões de direito, e o laudo por equidade não decide pelo direito."
+    }
+   ],
+   "fonte": "P2 - Comércio Internacional:1201-1213 (Protocolo de Olivos, Decreto 4.982/2004)"
+  }
  }
 ]

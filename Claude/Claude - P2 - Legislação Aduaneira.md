@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 23/12
+
+> [!question]- 23/12/2026 · P2 - Legislação Aduaneira · prazo conta do desembaraço; o registro só serve para calcular os tributos do descumprimento (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> No REPEX há duas datas. ==Desembaraço== abre o prazo; ==registro== serve para cobrar os tributos de quem descumpriu.
+> Na exportação do IBS e da CBS, os 180 dias contam da emissão do documento fiscal eletrônico.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | REPEX | Data que vale |
+> > | --- | --- |
+> > | Início do prazo | desembaraço de admissão |
+> > | Cobrança por descumprimento | registro da declaração de admissão |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] — P2 - Legislação Aduaneira:4939-4940 (RA, arts. 466 e 468, § 3º); P2 - Reforma Tributária:3491 (LC 214/2025, art. 81-A)
+
 ### 22/12
 
 > [!question]- 22/12/2026 · P2 - Legislação Aduaneira · CAMEX formula a política; câmbio é do BACEN (análise enxuta do lote P1 da /slot S2)

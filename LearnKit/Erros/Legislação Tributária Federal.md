@@ -1,6 +1,6 @@
 # Erros · Legislação Tributária Federal
 
-Gerado por `python3 PY/learnkit-erros.py` em 22/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 23/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-481244953
 T | 07/12 11:28 · oficina = até 5 operários e até 5 kW; 60% é do inciso V |
@@ -297,15 +297,6 @@ O | (D) os encargos do empréstimo não se registram como receita financeira da 
 O | (E) a devolução do principal é receita da PJ. |
 I | Você marcou A; gabarito B. Causa: não sabia. O empregado devolve o valor com correção e juros: é empréstimo (mútuo feneratício), não salário. O mútuo de recursos entre PJ e PF é operação de crédito sujeita ao IOF (RIOF, art. 3º, § 3º; Lei 9.779/1999), mesmo sem instituição financeira (STF, Tema 104). **(A)** ignora o dever de devolver. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6678` · `MATERIAS/P2 - Legislação Tributária Federal.md:6679` · RIOF, art. 3º, § 3º; STF, Tema 104. [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]] |
 
-T | 22/12 09:45 · contribuinte é quem recebe o dinheiro; quem entrega o dinheiro recolhe |
-MCQ | A Zeta Ltda., indústria que não integra o sistema financeiro, praticou três operações: emprestou recursos próprios a um sócio, pessoa física; vendeu direitos creditórios a uma empresa de *factoring*; e exportou máquinas em cobrança documentária a prazo. Assinale a afirmativa **correta**: |
-A | (D) No empréstimo, o sócio é o contribuinte do IOF, e a Zeta responde pela cobrança e pelo recolhimento. |
-O | (A) O empréstimo ao sócio não sofre IOF, porque a Zeta não é instituição financeira. |
-O | (B) Na venda dos direitos creditórios, a empresa de *factoring* é a contribuinte do IOF. |
-O | (C) Na exportação, o banco que entrega os documentos após o aceite passa a garantir o pagamento. |
-O | (E) A venda dos direitos creditórios não é operação de crédito, por ser simples cessão de bens. |
-I | Você marcou B; gabarito D. Causa: não sabia. No IOF-crédito, contribuinte é quem recebe o dinheiro; quem entrega o dinheiro cobra e recolhe, como responsável. No mútuo, o sócio é o tomador (contribuinte) e a Zeta, pessoa jurídica que concede, é responsável. No factoring, quem recebe o dinheiro é o alienante dos direitos creditórios. **(B)** põe a factoring, que é só responsável, no lugar do contribuinte. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6680` e `:6681` · RIOF, arts. 4º e 5º. [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]] |
-
 T | 22/12 10:08 · anexação vai ao DIAC em 60 dias da ocorrência, não em 30 |
 MCQ | Em 5 de maio, Lia anexou uma gleba vizinha à sua fazenda, já cadastrada na Receita Federal. Quanto às obrigações acessórias do ITR, Lia deve: |
 A | (A) comunicar a anexação por meio do DIAC, em 60 dias contados da ocorrência. |
@@ -314,3 +305,12 @@ O | (C) informar a anexação somente no DIAT do ano seguinte. |
 O | (D) comunicar a anexação por meio do DIAT, em 60 dias contados da ocorrência. |
 O | (E) comunicar a anexação por meio do DIAC, em 60 dias contados de 1º de janeiro seguinte. |
 I | Você marcou B; gabarito A. Causa: não sabia. A anexação muda o cadastro do imóvel, por isso vai ao DIAC, em 60 dias contados da ocorrência. **(B)** acerta o documento e o marco inicial, mas troca o prazo por 30 dias. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6359` e `:6366` · Lei 9.393/1996, art. 6º, § 1º, II. [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
+
+T | 23/12 11:36 · no factoring, contribuinte é quem aliena os créditos |
+MCQ | A indústria Alfa S.A. emprestou recursos próprios a Beto, pessoa física. No mesmo mês, a comerciante Gama Ltda. alienou direitos creditórios de vendas a prazo à Delta, empresa de *factoring*. Quanto ao IOF, são, respectivamente, o **contribuinte** no empréstimo, o **responsável** pelo recolhimento no empréstimo e o **contribuinte** na alienação dos créditos: |
+A | (B) Beto, Alfa e Gama. |
+O | (A) Beto, Alfa e Delta. |
+O | (C) Alfa, Beto e Gama. |
+O | (D) Alfa, Alfa e Delta. |
+O | (E) Beto, Beto e Gama. |
+I | Você marcou A; gabarito B. Causa: desatenção. Contribuinte do IOF-crédito é quem recebe o dinheiro; responsável é quem entrega o dinheiro e recolhe. No empréstimo, Beto recebe e Alfa recolhe. No *factoring*, a Gama vende os créditos e recebe o dinheiro, logo é a contribuinte; a Delta só recolhe, como responsável. Fonte: P2 - Legislação Tributária Federal:7421-7422 e 7440-7446 (RIOF, arts. 4º e 5º). [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]] |

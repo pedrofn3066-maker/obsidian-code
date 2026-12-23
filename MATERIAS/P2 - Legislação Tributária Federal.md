@@ -7438,7 +7438,7 @@ Exclusões da base da tributação mínima (Lei 9.250, art. 16-A, § 1º; p. 61�
 > III - mútuo de recursos financeiros entre pessoas jurídicas ou entre pessoa jurídica e pessoa física (Lei nº 9.779, de 1999, art. 13).
 >
 > Art. 4º Contribuintes do IOF são as pessoas físicas ou jurídicas tomadoras de crédito (Lei nº 8.894, de 1994, art. 3º, inciso I, e Lei nº 9.532, de 1997, art. 58).
-> Parágrafo único. No caso de alienação de direitos creditórios resultantes de vendas a prazo a empresas de factoring, contribuinte é o alienante pessoa física ou jurídica.
+> Parágrafo único. No caso de alienação de direitos creditórios resultantes de vendas a prazo a empresas de factoring, <mark style="background:rgba(255,0,0,0.25)">contribuinte é o alienante</mark> pessoa física ou jurídica.
 >
 > Art. 5º São responsáveis pela cobrança do IOF e pelo seu recolhimento ao Tesouro Nacional:
 > I - as instituições financeiras que efetuarem operações de crédito (Decreto-Lei nº 1.783, de 1980, art. 3º, inciso I);

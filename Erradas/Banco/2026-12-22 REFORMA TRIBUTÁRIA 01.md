@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "avançado"
 lote: "R2"
-situacao: ainda errando
-volta_em: 2026-12-23
+situacao: acertou depois
+volta_em: 2026-12-25
 erros_heading: 7
 ---
 # sem comprovação em 180 dias, o tributo é cobrado do exportador, não do comprador

@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 23/12
+
+> [!question]- 23/12/2026 · P2 - Legislação Tributária Federal · no factoring, contribuinte é quem aliena os créditos (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Siga o dinheiro: quem recebe é contribuinte, quem entrega recolhe.
+> Na venda de créditos, o dinheiro vai para o ==alienante==; a factoring entrega o dinheiro e recolhe o IOF como responsável.
+> A regra é a mesma do mútuo: tomador contribuinte, PJ que concede responsável.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Operação | Contribuinte (recebe) | Responsável (entrega e recolhe) |
+> > | --- | --- | --- |
+> > | Mútuo | tomador | PJ que concede |
+> > | Factoring | alienante dos créditos | empresa de factoring |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]] — P2 - Legislação Tributária Federal:7421-7422 e 7440-7446 (RIOF, arts. 4º e 5º)
+
 ### 22/12
 
 > [!question]- 22/12/2026 · P2 - Legislação Tributária Federal · contribuinte é quem recebe o dinheiro; quem entrega o dinheiro recolhe (análise enxuta do lote R3 da /revisao)

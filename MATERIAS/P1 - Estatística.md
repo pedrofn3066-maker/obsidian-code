@@ -1724,7 +1724,7 @@ $$EQM(\hat{\theta}) = E\big[(\hat{\theta} - \theta)^2\big] = \text{Var}(\hat{\th
 
 **2. Da amostra para a população: a distribuição da média e da proporção**
 
-**Distribuição amostral da média:** se tiramos várias amostras de tamanho n de uma população com média μ e variância σ², a média de cada amostra (x̄) também é uma variável aleatória, com **E(X̄) = μ** e **Var(X̄) = σ²/n** (população infinita, ou amostragem com reposição) — o **erro padrão** da média é √(σ²/n) = σ/√n. Quanto maior n, menor a dispersão de x̄ em torno de μ.
+**Distribuição amostral da média:** se tiramos várias amostras de tamanho n de uma população com média μ e variância σ², a média de cada amostra (x̄) também é uma variável aleatória, com **E(X̄) = μ** e **Var(X̄) = σ²/n** (população infinita, ou amostragem com reposição) — o **erro padrão** da média é <mark style="background:rgba(255,0,0,0.25)">√(σ²/n) = σ/√n</mark>. Quanto maior n, menor a dispersão de x̄ em torno de μ.
 
 **Teorema Central do Limite (TCL):** para n **suficientemente grande** (regra prática: n≥30), a distribuição amostral da média se aproxima de uma **Normal**, mesmo que a população original não seja normal. É o TCL que autoriza usar Z (em vez de outra distribuição) em praticamente qualquer teste/IC com amostra grande.
 

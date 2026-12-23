@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P5"
-situacao: ainda errando
-volta_em: 2026-12-23
+situacao: acertou depois
+volta_em: 2026-12-25
 erros_heading: 7
 ---
 # sem comprovação em 180 dias, a operação vira onerosa e o tributo é exigido com acréscimos

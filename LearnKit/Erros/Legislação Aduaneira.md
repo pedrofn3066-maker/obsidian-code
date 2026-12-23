@@ -1,6 +1,6 @@
 # Erros · Legislação Aduaneira
 
-Gerado por `python3 PY/learnkit-erros.py` em 22/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 23/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-546904618
 T | 08/12 09:58 · DI e LI ainda convivem com DUIMP; exportação já unificada na DU-E |
@@ -11,15 +11,6 @@ O | (B) na exportação, a DE e o RE do Siscomex continuam valendo ao lado da DU
 O | (C) a DI e a LI já foram desligadas e não convivem com a DUIMP. |
 O | (D) a licença emitida pelo Portal Único serve para uma única declaração. |
 I | Você marcou C; gabarito E. Causa: não sabia. No Novo Processo, licença e despacho correm em paralelo: a DUIMP pode ser registrada antes do LPCO, que tem de estar deferido para o desembaraço. **(C)** mistura os lados: a exportação já é só DU-E (DE e RE acabaram); na importação, DUIMP e LPCO convivem com DI e LI conforme o cronograma de desligamento. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:76-78` · PDF Estratégia (Siscomex, p. 17-18). [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] |
-
-T | 08/12 10:25 · CAMEX não controla; administrativo é SECEX e anuentes |
-MCQ | Sobre os controles exercidos no comércio exterior brasileiro, é **correto** afirmar que |
-A | (C) a CAMEX não exerce nenhum dos três controles: ela formula e coordena a política de comércio exterior. |
-O | (A) o controle cambial é exercido pela Receita Federal, que confere cada contrato de câmbio. |
-O | (B) o controle administrativo é exercido pela Receita Federal, por meio da DUIMP. |
-O | (D) o controle aduaneiro tem a arrecadação como objetivo principal. |
-O | (E) o Banco Central ainda exige que cada contrato de câmbio fique vinculado à declaração de importação. |
-I | Você marcou B; gabarito C. Causa: chute. Cada controle tem seu órgão: administrativo = SECEX e anuentes (LI/LPCO); aduaneiro = RFB (DI/DUIMP, DU-E); cambial = BACEN. A CAMEX não exerce nenhum: é o órgão de cúpula. **(B)** deu à RFB o controle administrativo; a DUIMP é instrumento do controle aduaneiro. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:44-52` · PDF Estratégia (aula 00, p. 4-9). [[P2 - Legislação Aduaneira#Comércio exterior e os três controles: administrativo, aduaneiro e cambial]] |
 
 ^learnkit-738361756
 T | 08/12 10:25 · porto: terrestre ou aquática, contínua ou descontínua; aeroporto: só terrestre |
@@ -202,15 +193,6 @@ O | (D) o depositário, no extravio de mercadoria em armazém. |
 O | (E) o beneficiário do entreposto aduaneiro, ao receber a mercadoria para armazenar. |
 I | Você marcou B; gabarito C. Causa: chute. O II tem só três contribuintes: o importador, o destinatário de remessa postal indicado pelo remetente e o adquirente de mercadoria entrepostada. O encomendante predeterminado é responsável solidário, não contribuinte; transportador e depositário são responsáveis; o beneficiário do entreposto não é contribuinte, quem é contribuinte é o adquirente. Fonte: P2 - Legislação Aduaneira.md:1032-1035 (RA, arts. 104 a 106). [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] |
 
-T | 22/12 12:24 · CAMEX formula a política; câmbio é do BACEN |
-MCQ | Uma importadora tem quatro demandas: (1) licença para um produto sujeito a anuência; (2) despacho da carga; (3) dúvida sobre a regulação do mercado de câmbio; (4) proposta de mudança em diretriz da política de comércio exterior. **Cabe à CAMEX** tratar |
-A | (B) da demanda 4, apenas. |
-O | (A) da demanda 1, apenas. |
-O | (C) das demandas 1 e 4, apenas. |
-O | (D) das demandas 2 e 4, apenas. |
-O | (E) das demandas 3 e 4, apenas. |
-I | Você marcou E; gabarito B. Causa: chute. A CAMEX é o órgão de cúpula: formula e coordena a política de comércio exterior e não exerce nenhum dos três controles. Só a demanda 4 é dela. **(E)** acrescenta a demanda 3, mas a regulação do mercado de câmbio é controle cambial, do BACEN. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:124` e `:126` · PDF, p. 4–9. [[P2 - Legislação Aduaneira#Comércio exterior e os três controles: administrativo, aduaneiro e cambial]] |
-
 T | 22/12 12:24 · 3% é pelo porte, com ou sem Simples |
 MCQ | Uma indústria enquadrada como EPP, não optante pelo Simples Nacional, exporta manufaturado de fabricação própria e cumpre os requisitos do Reintegra. Pelas regras hoje em vigor, **é correto afirmar que** ela apura crédito de |
 A | (B) 3%, com uso por compensação ou por ressarcimento em espécie. |
@@ -232,3 +214,12 @@ O | (B) F, V e V. |
 O | (C) V, F e V. |
 O | (E) F, F e V. |
 I | Você marcou A; gabarito D. O prazo do REPEX começa no desembaraço de admissão. **(A)** acerta a primeira e a terceira, mas aceita o registro da declaração como início do prazo. O registro tem outra função: é a data considerada para exigir os tributos suspensos quando o prazo é descumprido. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4915`, `:4916` e `:4925` · PDF, p. 15. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
+
+T | 23/12 11:55 · prazo conta do desembaraço; o registro só serve para calcular os tributos do descumprimento |
+MCQ | A Petrosul importou petróleo bruto sob o REPEX. A Agrosul emitiu documento fiscal eletrônico de exportação de grãos e, passados 200 dias, não comprovou a operação. Não há prazo maior previsto em regulamento. Assinale a afirmativa **correta**. |
+A | (D) A operação da Agrosul é considerada onerosa, e o IBS e a CBS são exigidos dela, com acréscimos. |
+O | (A) O prazo do REPEX da Petrosul conta do registro da declaração de admissão. |
+O | (B) A Petrosul comprova a exportação ao abastecer navio estrangeiro com o produto admitido. |
+O | (C) O IBS e a CBS da operação da Agrosul são exigidos do adquirente no exterior. |
+O | (E) A Agrosul mantém a imunidade e responde apenas por multa pela falta de comprovação. |
+I | Você marcou D (acerto com motivo errado); gabarito D. Causa: não sabia. A letra estava certa, mas o motivo dado sobre o REPEX não. O prazo do regime (90 dias, prorrogável uma vez) conta do desembaraço de admissão. A data do registro da declaração só aparece se o prazo for descumprido, para determinar os tributos exigidos. Fonte: P2 - Legislação Aduaneira:4939-4940 (RA, arts. 466 e 468, § 3º); P2 - Reforma Tributária:3491 (LC 214/2025, art. 81-A). [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |

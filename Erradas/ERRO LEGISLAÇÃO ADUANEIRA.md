@@ -18,6 +18,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 23/12
+
+> [!calendar]- 📅 23/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 23/12 11:55 · Legislação Aduaneira · Treino de REPEX: termo inicial do prazo pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — prazo conta do desembaraço; o registro só serve para calcular os tributos do descumprimento
+> > A Petrosul importou petróleo bruto sob o REPEX. A Agrosul emitiu documento fiscal eletrônico de exportação de grãos e, passados 200 dias, não comprovou a operação. Não há prazo maior previsto em regulamento. Assinale a afirmativa **correta**.
+> >
+> > (A) O prazo do REPEX da Petrosul conta do registro da declaração de admissão.
+> > (B) A Petrosul comprova a exportação ao abastecer navio estrangeiro com o produto admitido.
+> > (C) O IBS e a CBS da operação da Agrosul são exigidos do adquirente no exterior.
+> > (D) <mark style="background:#affad1">A operação da Agrosul é considerada onerosa, e o IBS e a CBS são exigidos dela, com acréscimos.</mark>
+> > (E) A Agrosul mantém a imunidade e responde apenas por multa pela falta de comprovação.
+> >
+> > **Marquei:** 🟩 D (acerto com motivo errado) · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A letra estava certa, mas o motivo dado sobre o REPEX não. O ==prazo do regime== (90 dias, prorrogável uma vez) conta do <span class="g-prazo">desembaraço de admissão</span>. A data do <span class="g-prazo">registro</span> da declaração só aparece se o prazo for descumprido, para determinar os tributos exigidos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | REPEX | Data que vale |
+> > > | --- | --- |
+> > > | Início do prazo | desembaraço de admissão |
+> > > | Cobrança por descumprimento | registro da declaração de admissão |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência de 22/12: a banca troca o desembaraço pelo registro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]]
+> > > **Fonte:** P2 - Legislação Aduaneira:4939-4940 (RA, arts. 466 e 468, § 3º); P2 - Reforma Tributária:3491 (LC 214/2025, art. 81-A)
+
 ### 22/12
 
 > [!calendar]- 📅 22/12/2026 (3 dúvidas · clique para expandir)

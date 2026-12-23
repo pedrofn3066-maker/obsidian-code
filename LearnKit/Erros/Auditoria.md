@@ -1,6 +1,6 @@
 # Erros · Auditoria
 
-Gerado por `python3 PY/learnkit-erros.py` em 22/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 23/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-951066126
 T | 29/09 · Continuidade: condição operacional × financeira (NBC TA 570) |
@@ -182,24 +182,6 @@ O | (C) reaplicação dos procedimentos analíticos já efetuados. |
 O | (D) confirmação externa, por resposta escrita de terceiro. |
 I | Você marcou A; gabarito E. Causa: não sabia. Achada a flutuação, o auditor pergunta à administração e busca evidência que sustente a resposta. **(A)** descreve o próprio procedimento analítico, que já foi feito e revelou a diferença; não serve para explicá-la. Fonte: `MATERIAS/P1 - Auditoria.md:1127` e `:1003` · `Questoes/Provas/FGV 2022 - SEFAZ-AM - AFTE (Prova II).md`, Q40 (gabarito oficial; letras reordenadas). [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] |
 
-T | 22/12 22:18 · perda não reconhecida superavalia o resultado |
-MCQ | O auditor independente constatou que o resultado de uma sociedade empresária estava superavaliado. **Uma possível causa** é a sociedade não ter |
-A | (B) reconhecido a perda de recuperabilidade de seus ativos intangíveis. |
-O | (A) reconhecido o valor residual de seus imobilizados no cálculo da depreciação. |
-O | (C) reconhecido a reversão da provisão de uma causa julgada a seu favor. |
-O | (D) contabilizado o lucro obtido na venda de um imobilizado. |
-O | (E) reconhecido os dividendos declarados no período. |
-I | Você marcou C; gabarito B. Causa: não sabia. Resultado superavaliado é lucro maior que o real. Isso acontece quando falta registrar uma despesa ou perda, como a de recuperabilidade. **(C)** é o contrário: a reversão da provisão é ganho; sem registrá-la, o resultado fica subavaliado. Fonte: `MATERIAS/P1 - Auditoria.md:2519` · Estratégia Aud. 18, p. 88 (FGV, SEFAZ-ES 2021). [[P1 - Auditoria#Auditoria das contas de resultado — objetivos]] |
-
-T | 22/12 22:18 · risco nas demonstrações como um todo pede respostas gerais |
-MCQ | Um auditor identificou risco disseminado de distorção relevante, que afeta as demonstrações contábeis **como um todo**. Para tratar esse risco, ele deve planejar e implementar |
-A | (E) respostas gerais. |
-O | (A) procedimentos adicionais limitados ao nível das afirmações. |
-O | (B) apenas testes de controle. |
-O | (C) apenas procedimentos analíticos substantivos. |
-O | (D) confirmações externas para todos os saldos. |
-I | Você marcou A; gabarito E. Causa: não sabia. Risco disseminado é o que se espalha por muitas afirmações, em vez de ficar em uma conta. Ele pede respostas gerais, como mudar equipe, supervisão e imprevisibilidade. **(A)** é a resposta ao risco localizado no nível das afirmações. Fonte: `MATERIAS/P1 - Auditoria.md:1028`, `:1035` e `:1042` · PDF Aud. 16, p. 10–12 e 24–25. [[P1 - Auditoria#Respostas gerais e procedimentos adicionais (NBC TA 330 R1, itens 5 e 6)]] |
-
 T | 22/12 22:18 · risco não resultante da amostragem inclui não reconhecer distorção ou desvio |
 MCQ | Avalie se os **riscos não resultantes da amostragem** incluem:
 I. uso de procedimentos de auditoria não apropriados.
@@ -212,15 +194,6 @@ O | (B) I e II, somente. |
 O | (C) I e III, somente. |
 O | (D) II e III, somente. |
 I | Você marcou B; gabarito E. Causa: não sabia. O risco não resultante da amostragem é chegar a uma conclusão errada por qualquer razão que não seja a amostra: procedimento inadequado, evidência mal interpretada ou distorção que estava ali e não foi reconhecida. **(B)** deixa de fora a III, que é falha do auditor diante do item examinado, não da seleção da amostra. Fonte: `MATERIAS/P1 - Auditoria.md:1508` e `:1551` · Estratégia Aud. 6, p. 95 (FGV, Pref. São José dos Campos 2024). [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] |
-
-T | 22/12 22:18 · controle sem alteração: testar ao menos uma vez a cada três auditorias |
-MCQ | Um auditor pretende usar evidência, obtida em auditoria anterior, sobre um controle que **não sofreu alteração** e que **não se refere a risco significativo**. Nesse caso, ele deve testar o controle |
-A | (A) pelo menos uma vez a cada três auditorias. |
-O | (B) pelo menos uma vez a cada cinco auditorias. |
-O | (C) em todas as auditorias, sem exceção. |
-O | (D) apenas se os procedimentos substantivos detectarem distorção. |
-O | (E) uma única vez, enquanto não houver alteração. |
-I | Você marcou D; gabarito A. Causa: não sabia. A evidência antiga pode ser reaproveitada, mas tem validade: o controle é testado pelo menos uma vez a cada três auditorias. **(D)** condiciona o teste à distorção achada pelos substantivos, mas a ausência de distorção não prova que o controle é efetivo. Fonte: `MATERIAS/P1 - Auditoria.md:1057`, `:1059` e `:1067` · PDF Aud. 16, p. 13–14. [[P1 - Auditoria#Testes de controle: quando, como e reaproveitamento (NBC TA 330 R1)]] |
 
 T | 22/12 23:24 · condição operacional é intenção de liquidar; financiamento é financeiro |
 MCQ | Assinale a opção que indica **condição operacional** que pode levantar dúvida significativa quanto à continuidade da entidade. |

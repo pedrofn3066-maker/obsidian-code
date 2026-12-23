@@ -1,6 +1,6 @@
 # Erros · Comércio Internacional
 
-Gerado por `python3 PY/learnkit-erros.py` em 22/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 23/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-746524850
 T | 11/12 17:49 · diferenças + economias de escala |
@@ -285,3 +285,21 @@ O | (C) na segunda venda, o banco emitente pode reter o pagamento até inspecion
 O | (D) na primeira venda, o banco só poderia entregar os documentos depois do pagamento. |
 O | (E) em nenhuma das vendas há banco obrigado, pois bancos apenas intermedeiam documentos. |
 I | Você marcou D; gabarito B. Causa: não sabia. Na cobrança, o banco só cobra: segura os documentos e não garante o pagamento. Na carta de crédito, o banco emitente assume obrigação própria e paga contra documentos conformes, mesmo com briga sobre a mercadoria. **(D)** descreve a cobrança à vista: na cobrança a prazo, os documentos saem com o aceite da cambial, antes do pagamento. Fonte: `MATERIAS/P2 - Comércio Internacional.md:2371`, `:2373`, `:2392` e `:2393` (só pelo PDF). [[P2 - Comércio Internacional#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]] |
+
+T | 23/12 11:36 · na cobrança o banco não garante; na carta o emitente paga contra documentos |
+MCQ | Sobre as modalidades de pagamento internacional, assinale a afirmativa **correta**. |
+A | (D) Na carta de crédito, o banco emitente paga contra documentos conformes, sem inspecionar a mercadoria. |
+O | (A) Na cobrança à vista, o banco entrega os documentos ao importador mediante o aceite da cambial. |
+O | (B) Na cobrança a prazo, o banco que colhe o aceite passa a garantir o pagamento ao exportador. |
+O | (C) Na carta de crédito, o banco emitente pode suspender o pagamento enquanto a compra e venda for discutida em juízo. |
+O | (E) Na carta de crédito confirmada, o banco confirmador só responde depois do inadimplemento do emitente. |
+I | Você marcou B; gabarito D. Causa: desatenção. Na cobrança documentária, o banco é mero cobrador: o aceite obriga o importador, não o banco. Se o importador não pagar no vencimento, o prejuízo é do exportador. Quem assume obrigação de pagar é o banco emitente da carta de crédito (e o confirmador, se houver), e paga contra documentos conformes, sem inspecionar a mercadoria. Fonte: P2 - Comércio Internacional:3585-3589 e 3608-3620. [[P2 - Comércio Internacional#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]] |
+
+T | 23/12 11:55 · há dumping sem dano, mas sem dano não há direito antidumping |
+MCQ | A fabricante estrangeira Norda exporta fertilizante ao Brasil por US$ 300 a tonelada. Em operações comerciais normais no seu mercado interno, vende o mesmo produto por US$ 380. O custo de produção é de US$ 280. A investigação não encontrou dano nem ameaça de dano à indústria brasileira. Diante desse cenário, assinale a afirmativa **correta**. |
+A | (E) Há dumping, mas o direito antidumping não pode ser aplicado. |
+O | (A) Não há dumping, pois o preço de exportação supera o custo de produção. |
+O | (B) Há dumping, e a prática autoriza o direito antidumping independentemente dos seus efeitos. |
+O | (C) Só haverá dumping se for provada a intenção de eliminar a concorrência. |
+O | (D) Há dumping, e a resposta cabível é a medida compensatória. |
+I | Você marcou B; gabarito E. Causa: não sabia. São duas perguntas. **Existe dumping?** Sim: o preço de exportação (300) é inferior ao valor normal (380); o custo de produção não entra na comparação. **Pode aplicar o direito antidumping?** Só com dano e nexo causal. Sem dano nem ameaça, o dumping existe, mas não é combatido. O que independe é a intenção do exportador, não o efeito. Fonte: P2 - Comércio Internacional:1488-1493 (Decreto 8.058/2013, arts. 7º e 8º; GATT, art. VI). [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] |

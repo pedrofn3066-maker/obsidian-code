@@ -17,6 +17,25 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 23/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
+>   * **Assunto:** na cobrança o banco não garante; na carta o emitente paga contra documentos (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** há dumping sem dano, mas sem dano não há direito antidumping (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
+>   * **Assunto:** no factoring, contribuinte é quem aliena os créditos (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Estatística|P1 - Estatística]]
+>   * **Assunto:** variância pede raiz; valor dentro do intervalo não se rejeita (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Estatística (análise enxuta).
+> * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
+>   * **Assunto:** prazo conta do desembaraço; o registro só serve para calcular os tributos do descumprimento (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
+>   * **Assunto:** CI equiparado a empresa e missão diplomática não descontam (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+
 > [!calendar]- 📅 22/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
 >   * **Assunto:** cobrança a prazo libera documentos com o aceite; só a carta obriga banco a pagar (lote R1 da /revisao S1).

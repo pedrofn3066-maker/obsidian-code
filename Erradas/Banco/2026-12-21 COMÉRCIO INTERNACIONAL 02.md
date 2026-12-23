@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P5"
 situacao: ainda errando
-volta_em: 2026-12-22
-erros_heading: 2
+volta_em: 2026-12-24
+erros_heading: 3
 ---
 # dumping não é proibido em si; só é condenável com dano e nexo causal
 

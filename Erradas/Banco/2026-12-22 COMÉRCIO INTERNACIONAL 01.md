@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "intermediário"
 lote: "R1"
 situacao: ainda errando
-volta_em: 2026-12-23
-erros_heading: 2
+volta_em: 2026-12-24
+erros_heading: 3
 ---
 # cobrança a prazo libera documentos com o aceite; só a carta obriga banco a pagar
 

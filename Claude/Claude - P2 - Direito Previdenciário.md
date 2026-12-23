@@ -8,6 +8,16 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 23/12
+
+> [!question]- 23/12/2026 · P2 - Direito Previdenciário · CI equiparado a empresa e missão diplomática não descontam (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Empresa contratou contribuinte individual: ==desconta e recolhe==.
+> Exceções: outro CI equiparado, produtor rural pessoa física, missão diplomática ou consular. Nelas, ==o próprio CI recolhe==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] — P2 - Direito Previdenciário:1275-1276 e 1292-1294 (Lei 10.666/2003, art. 4º, caput e § 3º)
+
 ### 22/12
 
 > [!question]- 22/12/2026 · P2 - Direito Previdenciário · quem admite o agente comunitário é o gestor local (análise enxuta do lote P4 da /slot S4)

@@ -18,8 +18,8 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P4"
-situacao: ainda errando
-volta_em: 2026-12-23
+situacao: acertou depois
+volta_em: 2026-12-25
 erros_heading: 11
 ---
 # adicional dos bancos alcança contribuintes individuais

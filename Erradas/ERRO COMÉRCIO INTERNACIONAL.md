@@ -18,6 +18,65 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 23/12
+
+> [!calendar]- 📅 23/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 23/12 11:36 · Comércio Internacional · Treino de cobrança documentária × carta de crédito pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — na cobrança o banco não garante; na carta o emitente paga contra documentos
+> > Sobre as modalidades de pagamento internacional, assinale a afirmativa **correta**.
+> >
+> > (A) Na cobrança à vista, o banco entrega os documentos ao importador mediante o aceite da cambial.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Na cobrança a prazo, o banco que colhe o aceite passa a garantir o pagamento ao exportador.</mark>
+> > (C) Na carta de crédito, o banco emitente pode suspender o pagamento enquanto a compra e venda for discutida em juízo.
+> > (D) <mark style="background:#affad1">Na carta de crédito, o banco emitente paga contra documentos conformes, sem inspecionar a mercadoria.</mark>
+> > (E) Na carta de crédito confirmada, o banco confirmador só responde depois do inadimplemento do emitente.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Na cobrança documentária, o banco é ==mero cobrador==: o aceite obriga o <span class="g-comp">importador</span>, não o banco. Se o importador não pagar no vencimento, o prejuízo é do exportador. Quem assume obrigação de pagar é o banco <span class="g-comp">emitente</span> da carta de crédito (e o confirmador, se houver), e paga ==contra documentos conformes==, sem inspecionar a mercadoria.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Cobrança documentária | Carta de crédito |
+> > > | --- | --- | --- |
+> > > | Cliente do banco | exportador | importador |
+> > > | Papel do banco | cobrador | devedor (emitente) |
+> > > | Banco garante o pagamento? | não, nem com aceite | sim, contra documentos conformes |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência de 22/12: o aceite é do importador e não transforma o banco em garantidor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]]
+> > > **Fonte:** P2 - Comércio Internacional:3585-3589 e 3608-3620
+>
+> > [!question]- 23/12 11:55 · Comércio Internacional · Treino de dumping: conceito e direito antidumping pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — há dumping sem dano, mas sem dano não há direito antidumping
+> > A fabricante estrangeira Norda exporta fertilizante ao Brasil por US$ 300 a tonelada. Em operações comerciais normais no seu mercado interno, vende o mesmo produto por US$ 380. O custo de produção é de US$ 280. A investigação não encontrou dano nem ameaça de dano à indústria brasileira. Diante desse cenário, assinale a afirmativa **correta**.
+> >
+> > (A) Não há dumping, pois o preço de exportação supera o custo de produção.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">Há dumping, e a prática autoriza o direito antidumping independentemente dos seus efeitos.</mark>
+> > (C) Só haverá dumping se for provada a intenção de eliminar a concorrência.
+> > (D) Há dumping, e a resposta cabível é a medida compensatória.
+> > (E) <mark style="background:#affad1">Há dumping, mas o direito antidumping não pode ser aplicado.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > São duas perguntas. **Existe dumping?** Sim: o preço de exportação (300) é inferior ao ==valor normal== (380); o custo de produção não entra na comparação. **Pode aplicar o direito antidumping?** Só com <span class="g-cond">dano</span> e <span class="g-cond">nexo causal</span>. Sem dano nem ameaça, o dumping existe, mas não é combatido. O que independe é a intenção do exportador, não o efeito.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta | O que decide |
+> > > | --- | --- |
+> > > | Existe dumping? | preço de exportação menor que o valor normal |
+> > > | Pode haver direito antidumping? | dumping + dano + nexo causal |
+> > > | Precisa de intenção? | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência de 21/12: dumping não é proibido em si; o direito antidumping depende do dano.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]]
+> > > **Fonte:** P2 - Comércio Internacional:1488-1493 (Decreto 8.058/2013, arts. 7º e 8º; GATT, art. VI)
+
 ### 22/12
 
 > [!calendar]- 📅 22/12/2026 (1 dúvida · clique para expandir)

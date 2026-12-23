@@ -18,9 +18,9 @@ conf: "?"
 causa: "não sabia"
 nivel: "avançado"
 lote: "R3"
-situacao: ainda errando
-volta_em: 2026-12-23
-erros_heading: 2
+situacao: acertou depois
+volta_em: 2026-12-25
+erros_heading: 3
 ---
 # contribuinte é quem recebe o dinheiro; quem entrega o dinheiro recolhe
 

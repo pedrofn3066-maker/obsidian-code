@@ -1,6 +1,6 @@
 # Erros · Estatística
 
-Gerado por `python3 PY/learnkit-erros.py` em 22/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 23/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-949933385
 T | 12/11 13:05 · não rejeitar H0 falsa é erro tipo II (2ª vez no dia) |
@@ -63,3 +63,12 @@ O | (B) V, F e F. |
 O | (C) F, F e V. |
 O | (D) F, V e F. |
 I | Você marcou C; gabarito E. Causa: não sabia. O intervalo de 95% reúne os valores compatíveis com a amostra a 5%. p0 dentro do intervalo: não se rejeita H0. p0 fora: rejeita-se. **(C)** acerta I e II, mas trata 0,23 como inconclusivo; 0,23 está fora de (0,18; 0,22), então H0 é rejeitada. Fonte: `MATERIAS/P1 - Estatística.md:2197` e `:2203` · FGV 2023 RFB Auditor (Gerais) Q31. [[P1 - Estatística#Dimensionamento da Amostra e ICs Complementares]] |
+
+T | 23/12 11:55 · variância pede raiz; valor dentro do intervalo não se rejeita |
+MCQ | Uma amostra aleatória simples de tamanho 25, de uma população normal com variância igual a 4, resultou em média amostral de 5,48. Considere P(−1,96 < Z < 1,96) = 0,95. O intervalo de 95% de confiança para μ e a decisão sobre H₀: μ = 6, contra H₁: μ ≠ 6, a 5% de significância, são, **respectivamente**, |
+A | (C) (4,70; 6,26) e não rejeitar H₀. |
+O | (A) (3,91; 7,05) e não rejeitar H₀. |
+O | (B) (4,70; 6,26) e rejeitar H₀. |
+O | (D) (5,17; 5,79) e rejeitar H₀. |
+O | (E) (3,91; 7,05) e rejeitar H₀. |
+I | Você marcou E; gabarito C. Causa: não sabia. O intervalo é média ± z · σ/√n. A variância é 4, então o desvio padrão é 2. Erro padrão = 2/5 = 0,4; margem = 1,96 × 0,4 = 0,784; intervalo (4,70; 6,26). O 6 está dentro do intervalo, logo não se rejeita H₀. A letra E usa a variância 4 no lugar do desvio 2 e ainda rejeita um valor que está dentro do próprio intervalo. Fonte: P1 - Estatística:1727-1745 e 1842; questão base 993785034:Q43 (FGV, Prefeitura de Vitória, 2024). [[P1 - Estatística#Intervalo de confiança: da amostra para a população]] |

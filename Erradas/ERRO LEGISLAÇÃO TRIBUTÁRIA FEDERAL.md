@@ -18,6 +18,39 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 23/12
+
+> [!calendar]- 📅 23/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 23/12 11:36 · Legislação Tributária Federal · Treino de IOF-crédito: contribuinte × responsável pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — no factoring, contribuinte é quem aliena os créditos
+> > A indústria Alfa S.A. emprestou recursos próprios a Beto, pessoa física. No mesmo mês, a comerciante Gama Ltda. alienou direitos creditórios de vendas a prazo à Delta, empresa de *factoring*. Quanto ao IOF, são, respectivamente, o **contribuinte** no empréstimo, o **responsável** pelo recolhimento no empréstimo e o **contribuinte** na alienação dos créditos:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Beto, Alfa e Delta.</mark>
+> > (B) <mark style="background:#affad1">Beto, Alfa e Gama.</mark>
+> > (C) Alfa, Beto e Gama.
+> > (D) Alfa, Alfa e Delta.
+> > (E) Beto, Beto e Gama.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Contribuinte do IOF-crédito é ==quem recebe o dinheiro==; responsável é quem entrega o dinheiro e recolhe. No empréstimo, Beto recebe e Alfa recolhe. No *factoring*, a <span class="g-comp">Gama</span> vende os créditos e recebe o dinheiro, logo é a contribuinte; a <span class="g-comp">Delta</span> só recolhe, como responsável.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Operação | Contribuinte (recebe) | Responsável (entrega e recolhe) |
+> > > | --- | --- | --- |
+> > > | Mútuo | tomador | PJ que concede |
+> > > | Factoring | alienante dos créditos | empresa de factoring |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência de 22/12: a empresa de factoring é responsável, não contribuinte.
+> >
+> > > [!quote]- 📜 Texto literal — RIOF, art. 4º, parágrafo único
+> > > No caso de alienação de direitos creditórios resultantes de vendas a prazo a empresas de factoring, contribuinte é o alienante pessoa física ou jurídica.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal:7421-7422 e 7440-7446 (RIOF, arts. 4º e 5º)
+
 ### 22/12
 
 > [!calendar]- 📅 22/12/2026 (2 dúvidas · clique para expandir)

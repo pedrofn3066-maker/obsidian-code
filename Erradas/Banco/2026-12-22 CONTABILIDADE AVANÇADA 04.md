@@ -19,7 +19,7 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P5"
 situacao: ainda errando
-volta_em: 2026-12-23
+volta_em: 2026-12-24
 erros_heading: 5
 ---
 # na volta ao Razão os sinais se invertem

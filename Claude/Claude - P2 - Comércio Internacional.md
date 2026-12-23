@@ -8,6 +8,40 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 23/12
+
+> [!question]- 23/12/2026 · P2 - Comércio Internacional · na cobrança o banco não garante; na carta o emitente paga contra documentos (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Pergunte sempre quem assinou a dívida. No aceite, quem assina é o importador; na carta de crédito, é o banco emitente.
+> ==Cobrança: banco cobra. Carta de crédito: banco paga.==
+> O banco da carta olha documentos, nunca a mercadoria nem a briga sobre o contrato.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Cobrança documentária | Carta de crédito |
+> > | --- | --- | --- |
+> > | Cliente do banco | exportador | importador |
+> > | Papel do banco | cobrador | devedor (emitente) |
+> > | Banco garante o pagamento? | não, nem com aceite | sim, contra documentos conformes |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]] — P2 - Comércio Internacional:3585-3589 e 3608-3620
+
+> [!question]- 23/12/2026 · P2 - Comércio Internacional · há dumping sem dano, mas sem dano não há direito antidumping (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> Separe existir de combater.
+> Existir: ==preço de exportação menor que o valor normal==, sem olhar custo nem intenção.
+> Combater: precisa de ==dano e nexo causal==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Pergunta | O que decide |
+> > | --- | --- |
+> > | Existe dumping? | preço de exportação menor que o valor normal |
+> > | Pode haver direito antidumping? | dumping + dano + nexo causal |
+> > | Precisa de intenção? | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] — P2 - Comércio Internacional:1488-1493 (Decreto 8.058/2013, arts. 7º e 8º; GATT, art. VI)
+
 ### 22/12
 
 > [!question]- 22/12/2026 · P2 - Comércio Internacional · cobrança a prazo libera documentos com o aceite; só a carta obriga banco a pagar (análise enxuta do lote R1 da /revisao S1)

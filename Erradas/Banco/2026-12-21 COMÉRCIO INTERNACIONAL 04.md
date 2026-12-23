@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P6"
 situacao: ainda errando
-volta_em: 2026-12-23
-erros_heading: 2
+volta_em: 2026-12-24
+erros_heading: 3
 ---
 # na cobrança o banco só cobra; quem garante é o banco da carta de crédito
 
