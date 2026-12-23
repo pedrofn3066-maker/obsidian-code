@@ -21,6 +21,27 @@ def questflow_json(texto, banca=BANCA_ALVO):
     return next((b for b in blocos if str(b.get("banca", "FCC")).upper() == banca.upper()), blocos[0])
 
 
+# Nome do caderno no TEC: `<MATÉRIA> - Bloco <romano> - FGV ...`; o Sprint AFRFB tem ainda "Bloco II - Extra",
+# "Bloco Extra I" e "Suprassumo IV".
+RX_BLOCO = r"^(.+?)\s+-\s+(?:Bloco|Suprassumo)\s+(Extra(?:\s+[IVXLC]+)?|[IVXLC]+(?:\s+-\s+Extra)?)\b"
+
+
+def do_sprint(d):
+    """Disciplina do Sprint AFRFB (qf_tracker=435)? As outras são do REGULAR FISCAL 4.0."""
+    return "qf_tracker=435" in d.get("url", "")
+
+
+def discs_do_caderno(discs, nome):
+    """(disciplinas possíveis, curso certo?) pelo nome do caderno. Os dois cursos numeram os blocos cada um a seu
+    modo: sem "AFRFB"/"Sprint" nem "Fiscal 4.0" no nome, não dá para saber de qual é."""
+    import re
+    if re.search(r"\b(AFRFB|Sprint)\b", nome or "", re.I):
+        return [d for d in discs if do_sprint(d)], True
+    if re.search(r"Fiscal\s*4\.0", nome or "", re.I):
+        return [d for d in discs if not do_sprint(d)], True
+    return discs, False
+
+
 def banca_da_nota(banca):
     """A banca gravada numa nota do Diario conta para a banca-alvo? Vazio conta (nota sem o campo)."""
     b = str(banca or "").strip().strip("\"'").upper()

@@ -38,7 +38,7 @@ const selo = (taxa) => {
 
 const DISC = Q.disciplinas.filter((d) => Q.ativas === "todas" || (Q.ativas || []).includes(d.nome));
 const porMateria = {};
-for (const d of DISC) for (const m of d.materias) (porMateria[m] ??= []).push(d);
+for (const d of DISC) if (!d.complemento) for (const m of d.materias) (porMateria[m] ??= []).push(d);
 // disciplina da nota: disciplina_qf (nome ou id) manda; sem ele, a única disciplina do materia
 const disciplina = (p) => {
   const dq = String(p.disciplina_qf ?? "").trim();
@@ -358,10 +358,18 @@ Levantamento de 07/12/2026 no QuestFlow (REGULAR FISCAL 4.0, só banca FGV, nenh
 | Legislação Tributária (2332) · Sprint | 10 | 355 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2332&qf_view=questions) |
 | Comércio Internacional (2333) · Sprint | 10 | 385 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2333&qf_view=questions) |
 | Legislação Aduaneira (2334) · Sprint | 9 | 305 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2334&qf_view=questions) |
+| Língua Inglesa (2321) · Sprint | 6 | 180 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2321&qf_view=questions) |
+| Administração Geral (2326) · Sprint | 10 | 395 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2326&qf_view=questions) |
+| Administração Pública (2379) · Sprint | 5 | 200 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2379&qf_view=questions) |
+| Direito Tributário (2330) · Sprint | 2 | 65 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2330&qf_view=questions) |
+| Contabilidade Geral e Avançada (2328) · Sprint | 3 | 75 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2328&qf_view=questions) |
+| Auditoria (2329) · Sprint | 1 | 30 | [abrir](https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2329&qf_view=questions) |
 
-Total: 24 disciplinas, 7114 questões (20 e 5869 do REGULAR FISCAL 4.0; 4 e 1245 do Sprint AFRFB).
+Total: 30 linhas, 8059 questões (5869 do REGULAR FISCAL 4.0; 2190 em 61 cadernos do Sprint AFRFB).
 
-**Sprint AFRFB (cadastrado em 23/12/2026):** as linhas marcadas "Sprint" (`qf_tracker=435`) vêm de `inbox/RFB/Vinteum/sprint-afrfb.json`. Entraram só as quatro matérias de peso 2 que não tinham caderno FGV. As outras 13 disciplinas do Sprint são de matérias que já têm cadernos aqui ou de peso 1 e ficaram de fora, para não misturar o histórico dos blocos. Bloco "Extra" está sem tema e sem prioridade no site e vai para o fim da fila. A ordem das linhas no JSON é a ordem de escolha dentro da mesma prioridade; desde 23/12/2026 ela segue a lacuna do Pedro, sem mudar a prioridade do VINTEUM: Previdenciário começa pelo III e pelo II, Comércio Internacional pelo V e pelo VII, Tributária Federal pelo II.
+**Sprint AFRFB (cadastrado em 23/12/2026):** as linhas marcadas "Sprint" (`qf_tracker=435`) vêm de `inbox/RFB/Vinteum/sprint-afrfb.json`. Entraram as sete matérias que não tinham caderno FGV e seis cadernos com temas que os antigos não mostram (Tributário XI e XII, Contabilidade XII, Extra I e Extra II, Auditoria VIII). Estes ficam em disciplina própria, com "(Sprint)" no nome e `"complemento": true`, porque a numeração dos dois cursos não coincide. `"reveza": true`: quando as duas matérias dividem o slot, a vez é da que tem menos questões feitas (Português × Inglês, Administração Geral × Pública). Os demais cadernos do Sprint repetem temas e ficaram de fora.
+
+**Prioridades (23/12/2026):** nos blocos do REGULAR FISCAL com o mesmo tema no Sprint, vale a prioridade do Sprint, feita para a RFB. Exceção: Auditoria IV (Amostragem) continua alta (o Sprint diz média), porque está em "Treinar primeiro" no [[Plano de ação RFB]]. Bloco sem tema equivalente manteve a sua. Bloco "Extra" está sem tema e sem prioridade no site e vai para o fim da fila. A ordem das linhas no JSON é a ordem de escolha dentro da mesma prioridade; desde 23/12/2026 ela segue a lacuna do Pedro, sem mudar a prioridade do VINTEUM: Previdenciário começa pelo III e pelo II, Comércio Internacional pelo V e pelo VII, Tributária Federal pelo II.
 
 ```json
 {
@@ -369,27 +377,27 @@ Total: 24 disciplinas, 7114 questões (20 e 5869 do REGULAR FISCAL 4.0; 4 e 1245
   "ativas": "todas",
   "levantado_em": "2026-12-07",
   "disciplinas": [
-    {"id": 131, "nome": "Português", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=131&qf_last_discipline=131&qf_view=questions", "materias": ["Língua Portuguesa"], "notas": ["P1 - Língua Portuguesa"], "blocos": [
+    {"id": 131, "nome": "Português", "reveza": true, "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=131&qf_last_discipline=131&qf_view=questions", "materias": ["Língua Portuguesa"], "notas": ["P1 - Língua Portuguesa"], "blocos": [
       ["I","Ortografia, Classes de Palavras 1 e Colocação Pronominal","media",40],
       ["II","Classes de Palavras 3 e Estrutura e Formação de Palavras","media",40],
       ["III","Semântica","media",40],
       ["IV","Sintaxe","media",40],
-      ["V","Pontuação, Regência e Crase","media",40],
+      ["V","Pontuação, Regência e Crase","baixa",40],
       ["VI","Concordância e Vozes Verbais","media",40],
       ["VII","Coerência, Coesão, Clareza e Correção","alta",40],
-      ["VIII","Reescrita de Frases","alta",40],
+      ["VIII","Reescrita de Frases","media",40],
       ["IX","Linguagem e Tipologia Textual","alta",40],
       ["X","Interpretação de Textos","alta",40]
     ]},
     {"id": 132, "nome": "Direito Administrativo", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=132&qf_last_discipline=132&qf_view=questions", "materias": ["Direito Administrativo"], "notas": ["P1 - Direito Administrativo"], "blocos": [
-      ["I","Organização Administrativa e Regime Jurídico","media",40],
-      ["II","Atos e Poderes Administrativos","alta",40],
-      ["III","Responsabilidade Civil e Controle","baixa",40],
-      ["IV","Servidores Públicos e Processo Administrativo","alta",40],
-      ["V","Serviços Públicos e 3º Setor","alta",40],
+      ["I","Organização Administrativa e Regime Jurídico","baixa",40],
+      ["II","Atos e Poderes Administrativos","baixa",40],
+      ["III","Responsabilidade Civil e Controle","media",40],
+      ["IV","Servidores Públicos e Processo Administrativo","media",40],
+      ["V","Serviços Públicos e 3º Setor","baixa",40],
       ["VI","Licitações","alta",40],
-      ["VII","Contratos Administrativos","media",40],
-      ["VIII","Improbidade e Anticorrupção","alta",40],
+      ["VII","Contratos Administrativos","alta",40],
+      ["VIII","Improbidade e Anticorrupção","media",40],
       ["IX","LGPD e LAI","alta",40],
       ["X","Jurisprudência","alta",40]
     ]},
@@ -399,23 +407,23 @@ Total: 24 disciplinas, 7114 questões (20 e 5869 do REGULAR FISCAL 4.0; 4 e 1245
       ["III","Competência Tributária e Repartição de Receitas","media",40],
       ["IV","Legislação Tributária e Obrigação Tributária","alta",40],
       ["V","Sujeição Passiva e Responsabilidade Tributária","alta",40],
-      ["VI","Crédito Tributário: Lançamento e Suspensão","alta",40],
+      ["VI","Crédito Tributário: Lançamento e Suspensão","media",40],
       ["VII","Extinção e Exclusão do Crédito Tributário","alta",40],
       ["VIII","Garantias, Privilégios e Administração Tributária","media",40],
       ["IX","Impostos Federais","baixa",20],
       ["X","Impostos Estaduais","media",30],
-      ["XI","Impostos Municipais","baixa",25],
+      ["XI","Impostos Municipais","media",25],
       ["XII","Jurisprudência Tributária","alta",40]
     ]},
     {"id": 134, "nome": "Direito Constitucional", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=134&qf_last_discipline=134&qf_view=questions", "materias": ["Direito Constitucional"], "notas": ["P1 - Direito Constitucional"], "blocos": [
       ["I","Direitos Fundamentais e Remédios Constitucionais","alta",40],
-      ["II","Direitos Sociais, Nacionalidade e Direitos Políticos","media",40],
+      ["II","Direitos Sociais, Nacionalidade e Direitos Políticos","alta",40],
       ["III","Organização do Estado e Administração Pública","alta",40],
-      ["IV","Poder Legislativo","media",40],
+      ["IV","Poder Legislativo","alta",40],
       ["V","Processo Legislativo e Poder Executivo","alta",40],
-      ["VI","Poder Judiciário e Funções Essenciais à Justiça","alta",40],
+      ["VI","Poder Judiciário e Funções Essenciais à Justiça","media",40],
       ["VII","Sistema Tributário Nacional","media",40],
-      ["VIII","Controle de Constitucionalidade","alta",40],
+      ["VIII","Controle de Constitucionalidade","media",40],
       ["IX","Eficácia das Normas e Poder Constituinte","baixa",40],
       ["X","Jurisprudência Constitucional","alta",40]
     ]},
@@ -423,58 +431,58 @@ Total: 24 disciplinas, 7114 questões (20 e 5869 do REGULAR FISCAL 4.0; 4 e 1245
       ["I","Base Conceitual, CPC 00, Escrituração e Regimes Contábeis","alta",35],
       ["II","Estoques","media",30],
       ["III","Disponibilidades, Imobilizado, Intangível e PCLD","alta",35],
-      ["IV","Depreciação, Amortização e Impairment","alta",30],
+      ["IV","Depreciação, Amortização e Impairment","media",30],
       ["V","Investimentos, MEP, Instrumentos Financeiros, Goodwill","alta",35],
       ["VI","Passivo Exigível e CPC 25","alta",35],
-      ["VII","Patrimônio Líquido","baixa",30],
+      ["VII","Patrimônio Líquido","media",30],
       ["VIII","Elaboração das Demonstrações, BP e DRE","alta",35],
-      ["IX","DLPA, DMPL, DRA, Notas Explicativas","media",35],
+      ["IX","DLPA, DMPL, DRA, Notas Explicativas","baixa",35],
       ["X","DFC e DVA","alta",35],
       ["XI","CPC 02, CPC 06 e CPC 07","media",35],
       ["XII","CPC 12, CPC 23, CPC 46 e CPC 47","alta",35]
     ]},
     {"id": 137, "nome": "Auditoria Fiscal", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=137&qf_last_discipline=137&qf_view=questions", "materias": ["Auditoria"], "notas": ["P1 - Auditoria"], "blocos": [
-      ["I","Normas do Auditor Independente e Planejamento","alta",35],
+      ["I","Normas do Auditor Independente e Planejamento","media",35],
       ["II","Materialidade, Relevância, Risco e Fraude e Erro","alta",35],
       ["III","Evidência, Testes e Procedimentos","alta",40],
       ["IV","Amostragem","alta",35],
-      ["V","Documentação e Relatórios","media",40],
+      ["V","Documentação e Relatórios","alta",40],
       ["VI","Auditoria Interna","alta",35],
       ["VII","Testes em Áreas Específicas das Demonstrações","alta",30],
       ["VIII","Tópicos de Auditoria Fiscal (NFe e EFD)","media",36],
       ["Extra","Contingências, Partes Relacionadas, Eventos Subsequentes, Uso de Outros Profissionais","baixa",30]
     ]},
     {"id": 138, "nome": "Fluência de Dados", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=138&qf_last_discipline=138&qf_view=questions", "materias": ["Fluência de Dados BD", "Fluência de Dados CD", "Fluência de Dados SGE-C", "Fluência de Dados SGE"], "notas": ["P2 - Fluência de Dados BD", "P2 - Fluência de Dados CD", "P2 - Fluência de Dados SGE-C", "P2 - Fluência de Dados SGE"], "blocos": [
-      ["I","Ciência de Dados e Governança","media",40],
-      ["II","Modelagem, Modelo Relacional e SGBD","alta",40],
+      ["I","Ciência de Dados e Governança","baixa",40],
+      ["II","Modelagem, Modelo Relacional e SGBD","media",40],
       ["III","Linguagem SQL","alta",40],
-      ["IV","BI e Data Warehouse","alta",40],
-      ["V","NoSQL e Ferramentas de Análise de Dados","media",40],
+      ["IV","BI e Data Warehouse","media",40],
+      ["V","NoSQL e Ferramentas de Análise de Dados","baixa",40],
       ["VI","Data Mining e Big Data","alta",40],
       ["VII","Inteligência Artificial","alta",40],
       ["VIII","Machine Learning","alta",40],
-      ["IX","Python e Linguagem R","baixa",40],
+      ["IX","Python e Linguagem R","media",40],
       ["X","Segurança da Informação e LGPD","alta",40]
     ]},
     {"id": 188, "nome": "Raciocínio Lógico-Matemático", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=188&qf_last_discipline=188&qf_view=questions", "materias": ["Raciocínio Lógico"], "notas": ["P1 - Raciocínio Lógico"], "blocos": [
-      ["I","Tabelas Verdade, Tautologia, Contradição e Contingência, Equivalências Lógicas","alta",25],
-      ["II","Argumentos, Métodos Decorrentes da Tabela Verdade, Diagramas Lógicos","media",30],
+      ["I","Tabelas Verdade, Tautologia, Contradição e Contingência, Equivalências Lógicas","media",25],
+      ["II","Argumentos, Métodos Decorrentes da Tabela Verdade, Diagramas Lógicos","baixa",30],
       ["III","Raciocínio Crítico e Outras Questões de Lógica de Argumentação","alta",15],
-      ["IV","Associação de Informações, Exercícios de Verdade/Mentira","alta",30],
-      ["V","Sequências de Números, Figuras, Letras e Palavras, Orientação no Plano, no Espaço e no Tempo","alta",30],
+      ["IV","Associação de Informações, Exercícios de Verdade/Mentira","baixa",30],
+      ["V","Sequências de Números, Figuras, Letras e Palavras, Orientação no Plano, no Espaço e no Tempo","media",30],
       ["VI","Conjuntos, Números Inteiros, Racionais e Reais e suas Operações","media",30],
       ["VII","Grandezas Proporcionais, Regra de Três, Porcentagem","alta",25],
-      ["VIII","Raciocínio Lógico em Problemas Aritméticos, Geométricos e Matriciais","media",25]
+      ["VIII","Raciocínio Lógico em Problemas Aritméticos, Geométricos e Matriciais","alta",25]
     ]},
     {"id": 189, "nome": "Estatística", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=189&qf_last_discipline=189&qf_view=questions", "materias": ["Estatística"], "notas": ["P1 - Estatística", "P2 - Estatística Aplicada"], "blocos": [
       ["I","Conceitos Iniciais e Medidas de Posição","alta",30],
-      ["II","Medidas de Dispersão, Assimetria e outros","media",25],
+      ["II","Medidas de Dispersão, Assimetria e outros","alta",25],
       ["III","Análise Combinatória e Probabilidade","alta",30],
       ["IV","Distribuições Discretas","media",25],
       ["V","Distribuições Contínuas","media",25],
-      ["VI","Amostragem e Intervalos de Confiança","alta",25],
-      ["VII","Testes de Hipóteses","media",25],
-      ["VIII","Correlação e Regressão Linear","alta",25]
+      ["VI","Amostragem e Intervalos de Confiança","media",25],
+      ["VII","Testes de Hipóteses","baixa",25],
+      ["VIII","Correlação e Regressão Linear","baixa",25]
     ]},
     {"id": 190, "nome": "Direito Civil", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=190&qf_last_discipline=190&qf_view=questions", "materias": ["Direito Civil"], "notas": ["P1 - Direito Civil"], "blocos": [
       ["I","Pessoas Naturais e Pessoas Jurídicas","alta",40],
@@ -521,15 +529,15 @@ Total: 24 disciplinas, 7114 questões (20 e 5869 do REGULAR FISCAL 4.0; 4 e 1245
       ["VI","Lei Complementar nº 123/2006 (Simples Nacional)","alta",40]
     ]},
     {"id": 286, "nome": "Economia", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=286&qf_last_discipline=286&qf_view=questions", "materias": ["Macro Economia", "Micro e Finanças Públicas"], "notas": ["P1 - Macro Economia", "P1 - Micro e Finanças Públicas"], "blocos": [
-      ["I","Conceitos Básicos, Demanda e Oferta, Elasticidades","alta",40],
+      ["I","Conceitos Básicos, Demanda e Oferta, Elasticidades","media",40],
       ["II","Teoria do Consumidor e Produção","media",40],
       ["III","Custos e Estruturas de Mercado","alta",40],
-      ["IV","Eficiência Econômica e Falhas de Mercado","media",40],
+      ["IV","Eficiência Econômica e Falhas de Mercado","baixa",40],
       ["V","Bem-Estar e Funções do Governo, Dívida Pública, NFSP e Tipos de Déficit Público e Federalismo Fiscal","alta",40],
       ["VI","Tributação e Incidência Tributária, Impacto da Carga Tributária sobre a Economia","alta",40],
       ["VII","Contas Nacionais e Balanço de Pagamentos","alta",40],
       ["VIII","Política Fiscal e Política Monetária, Moeda","media",40],
-      ["IX","Economia Clássica, Modelo Keynesiano e Modelo IS-LM","media",40],
+      ["IX","Economia Clássica, Modelo Keynesiano e Modelo IS-LM","baixa",40],
       ["X","Inflação e Regimes Cambiais","baixa",40]
     ]},
     {"id": 287, "nome": "Matemática Financeira", "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=14&qf_discipline=287&qf_last_discipline=287&qf_view=questions", "materias": ["Matemática Financeira"], "notas": ["P2 - Matemática Financeira"], "blocos": [
@@ -621,6 +629,45 @@ Total: 24 disciplinas, 7114 questões (20 e 5869 do REGULAR FISCAL 4.0; 4 e 1245
       ["VI","Controle aduaneiro de mercadorias","alta",40],
       ["VII","Infrações e Penalidades aduaneiras","baixa",30],
       ["VIII","Crédito tributário, Processo fiscal e Programas de conformidade","media",25]
+    ]},
+    {"id": 2321, "nome": "Língua Inglesa", "reveza": true, "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2321&qf_view=questions", "materias": ["Língua Inglesa"], "notas": ["P1 - Língua Inglesa"], "blocos": [
+      ["I","Interpretação de textos – Parte 1","alta",30],
+      ["II","Interpretação de textos – Parte 2","alta",30],
+      ["III","Interpretação de textos – Parte 3","alta",30],
+      ["IV","Interpretação de textos – Parte 4","alta",30],
+      ["V","Interpretação de textos – Parte 5","alta",30],
+      ["VI","Vocabulário","media",30]
+    ]},
+    {"id": 2326, "nome": "Administração Geral", "reveza": true, "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2326&qf_view=questions", "materias": ["Administração Geral"], "notas": ["P1 - Administração Geral"], "blocos": [
+      ["I","Teorias da administração e Funções administrativas","media",40],
+      ["II","Planejamento: conceitos e níveis","alta",40],
+      ["III","Planejamento: diagnóstico, BSC e outras ferramentas","alta",40],
+      ["IV","Organização, Direção e Liderança","alta",40],
+      ["V","Comportamento organizacional, Controle e Governança corporativa","media",40],
+      ["VI","Gestão de Pessoas","alta",40],
+      ["VII","Gestão do desempenho e Gestão por competências","media",35],
+      ["VIII","Gestão de Processos","baixa",40],
+      ["IX","Gestão por Resultados e indicadores de desempenho","baixa",40],
+      ["X","Gestão de Riscos","media",40]
+    ]},
+    {"id": 2379, "nome": "Administração Pública", "reveza": true, "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2379&qf_view=questions", "materias": ["Administração e Governança Pública"], "notas": ["P1 - Administração e Governança Pública"], "blocos": [
+      ["I","Evolução da Administração Pública, participação e controle social","alta",40],
+      ["II","Governança, gestão e planejamento no setor público","alta",40],
+      ["III","Transparência e accountability","media",40],
+      ["IV","Resultados, valor público e foco no usuário","media",40],
+      ["V","Governo digital, serviços públicos e inovação","media",40]
+    ]},
+    {"id": 2330, "nome": "Direito Tributário (Sprint)", "complemento": true, "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2330&qf_view=questions", "materias": ["Direito Tributário"], "notas": ["P2 - Direito Tributário"], "blocos": [
+      ["XI","Sigilo fiscal, Código de Defesa do Contribuinte e PAF","media",30],
+      ["XII","Ilícito tributário e Ação Cautelar Fiscal","baixa",35]
+    ]},
+    {"id": 2328, "nome": "Contabilidade Geral e Avançada (Sprint)", "complemento": true, "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2328&qf_view=questions", "materias": ["Contabilidade Geral", "Contabilidade Avançada e de Custos"], "notas": ["P1 - Contabilidade Geral", "P2 - Contabilidade Avançada e de Custos"], "blocos": [
+      ["XII","CPCs 15, 23, 31 e 46","alta",25],
+      ["Extra I","SPED Contábil","baixa",25],
+      ["Extra II","Análise das Demonstrações","media",25]
+    ]},
+    {"id": 2329, "nome": "Auditoria (Sprint)", "complemento": true, "url": "https://vinteumconcursos.com.br/questflow/?qf_tracker=435&qf_discipline=2329&qf_view=questions", "materias": ["Auditoria"], "notas": ["P1 - Auditoria"], "blocos": [
+      ["VIII","Sigilo das operações de instituições financeiras (LC nº 105/2001)","baixa",30]
     ]}
   ]
 }

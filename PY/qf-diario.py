@@ -34,7 +34,7 @@ DIARIO = VAULT / "Questoes" / "Diario"
 LACUNAS = VAULT / "Painel" / "Lacunas.md"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from banca_alvo import BANCA_ALVO, questflow_json  # noqa: E402
+from banca_alvo import BANCA_ALVO, questflow_json, RX_BLOCO, discs_do_caderno, do_sprint  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location("qf_marcas", Path(__file__).with_name("qf-marcas.py"))
 qm = importlib.util.module_from_spec(_spec)
@@ -64,17 +64,21 @@ def banca_do_caderno(nome):
     return m.group(1).upper() if m else BANCA_ALVO
 
 
-def achar_disciplina(discs, alvo, do_nome):
+def achar_disciplina(discs, alvo, do_nome, caderno=""):
     if alvo:
         d = next((d for d in discs if str(d["id"]) == str(alvo) or sem_acento(d["nome"]) == sem_acento(alvo)), None)
         if not d:
             raise SystemExit(f"erro: disciplina {alvo!r} não está em Painel/Lacunas.md")
         return d
-    nota = lambda d: difflib.SequenceMatcher(None, sem_acento(do_nome), sem_acento(d["nome"])).ratio()
+    discs, certo = discs_do_caderno(discs, caderno)
+    nota = lambda d: difflib.SequenceMatcher(None, sem_acento(do_nome), sem_acento(d["nome"].replace(" (Sprint)", ""))).ratio()
     melhor = max(discs, key=nota)
     if nota(melhor) < 0.8:
         raise SystemExit(f"erro: não achei a disciplina de {do_nome!r}; use --disciplina <id> "
                          f"(a mais parecida é {melhor['id']} {melhor['nome']})")
+    if not certo and not do_sprint(melhor):
+        raise SystemExit(f"erro: o nome {caderno!r} não diz se é do Sprint AFRFB ou do Fiscal 4.0; use --disciplina <id> "
+                         f"(Fiscal 4.0: {melhor['id']}; os do Sprint têm id 23xx em Painel/Lacunas.md)")
     return melhor
 
 
@@ -184,11 +188,11 @@ def main():
     nome, id_cad = dados.get("caderno") or "", dados.get("idCaderno")
     if not id_cad:
         raise SystemExit("erro: JSON sem idCaderno")
-    m = re.match(r"^(.+?)\s+-\s+Bloco\s+([IVXLC]+(?:\s+-\s+Extra)?)\b", nome, re.I)
+    m = re.match(RX_BLOCO, nome, re.I)
     rom = (a.bloco or (m.group(2) if m else "")).upper().replace("BLOCO", "").strip()
     if not rom:
         raise SystemExit(f"erro: não achei o bloco em {nome!r}; use --bloco <romano>")
-    d = achar_disciplina(ler_disciplinas(), a.disciplina, m.group(1) if m else nome)
+    d = achar_disciplina(ler_disciplinas(), a.disciplina, m.group(1) if m else nome, nome)
     if a.materia and a.materia not in d["materias"]:
         raise SystemExit(f"erro: {a.materia!r} não é matéria da disciplina {d['nome']}: {d['materias']}")
     materia = a.materia or (d["materias"][0] if len(d["materias"]) == 1 else None)

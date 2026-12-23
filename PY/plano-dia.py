@@ -49,7 +49,7 @@ from pathlib import Path
 import sys as _sys
 from pathlib import Path as _Path
 _sys.path.insert(0, str(_Path(__file__).resolve().parent))
-from banca_alvo import BANCA_ALVO, BANCAS_BANCO, banca_da_nota, questflow_json  # noqa: E402
+from banca_alvo import BANCA_ALVO, BANCAS_BANCO, banca_da_nota, questflow_json, RX_BLOCO, discs_do_caderno, do_sprint  # noqa: E402
 from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -2430,6 +2430,8 @@ def lacunas(cadernos, stems_hoje=(), n=3):
     discs = ler_questflow()
     por_materia = {}
     for d in discs:
+        if d.get("complemento"):
+            continue  # Sprint que completa outra disciplina: só entra pela disciplina_qf da nota
         for m in d["materias"]:
             por_materia.setdefault(nfc(m), []).append(d)
     agg, abertos = {}, {(d["nome"], b.upper()) for d in discs for b in d.get("feitos_questflow", [])}
@@ -2504,11 +2506,13 @@ def cadernos_absorvidos(discs):
             cab = f.read_text(encoding="utf-8")[:800]
             nome = re.search(r'^caderno:\s*"?(.+?)"?\s*$', cab, re.M)
             idc = re.search(r"^idCaderno:\s*(\d+)", cab, re.M)
-            m = nome and re.match(r"^(.+?)\s+-\s+Bloco\s+([IVXLC]+(?:\s+-\s+Extra)?)\s+-\s+" + BANCA_ALVO + r"\b", nome.group(1), re.I)
+            m = nome and re.match(RX_BLOCO + r"\s+-\s+" + BANCA_ALVO + r"\b", nome.group(1), re.I)
             if not (m and idc and discs):
                 continue
-            d = max(discs, key=lambda d: _parecido(m.group(1), d["nome"]))
-            if _parecido(m.group(1), d["nome"]) >= 0.8:
+            poss, certo = discs_do_caderno(discs, nome.group(1))
+            grau = lambda d: _parecido(m.group(1), d["nome"].replace(" (Sprint)", ""))
+            d = max(poss, key=grau, default=None)
+            if d and grau(d) >= 0.8 and (certo or do_sprint(d)):
                 _cadernos_qf[(d["nome"], m.group(2).upper())] = idc.group(1)
     return _cadernos_qf
 
@@ -2517,6 +2521,8 @@ def estado_qf(cadernos, discs, hoje):
     """{(disciplina, ROMANO): feitas antes de hoje, lacuna (erros + dúvida) e se há nota hoje}."""
     por_materia = {}
     for d in discs:
+        if d.get("complemento"):
+            continue  # Sprint que completa outra disciplina: só entra pela disciplina_qf da nota
         for m in d["materias"]:
             por_materia.setdefault(nfc(m), []).append(d)
     est = {}
@@ -2544,6 +2550,10 @@ def caderno_do_slot(stems, cadernos, hoje, minutos, usados, fixo=None):
     todas = ler_questflow()
     discs = [d for d in todas if set(d.get("notas", [])) & set(stems) and d["blocos"]]
     est = estado_qf(cadernos, todas, hoje)
+    rev = [d for d in discs if d.get("reveza")]
+    if len(rev) > 1 and not fixo:  # Português × Inglês, Adm. Geral × Pública: a vez é da que tem menos questões feitas
+        vez = min(rev, key=lambda d: sum(e["feitas"] for (nome, _), e in est.items() if nome == d["nome"]))
+        discs = [d for d in discs if not d.get("reveza") or d is vez]
     abertos, novos = [], []
     for i, d in enumerate(discs):
         feitos = {b.upper() for b in d.get("feitos_questflow", [])}
