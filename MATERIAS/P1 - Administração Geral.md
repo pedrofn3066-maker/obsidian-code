@@ -2158,10 +2158,12 @@ Como o planejamento ocorre nos 3 níveis, o controle também (Chiavenato, PDF p.
 > [!warning]- Pendência
 > Os exemplos de folha de verificação, histograma, Pareto, Ishikawa, dispersão, gráfico de controle e concentração de defeitos (p. 36–42 e 59) e a tabela da Matriz GUT (p. 61) são imagem; conferir no PDF.
 
-**QFD (*Quality Function Deployment* — Desdobramento da Função Qualidade) / Casa da Qualidade:** metodologia estruturada que traduz a **"voz do cliente"** (requisitos qualitativos dos clientes) em especificações técnicas de projeto/processo.
+**QFD (*Quality Function Deployment* — Desdobramento da Função Qualidade) / Casa da Qualidade:** metodologia estruturada que traduz a **"voz do cliente"** (requisitos qualitativos dos clientes) em especificações técnicas de projeto/processo (a "voz dos engenheiros", Akao).
 - **Requisitos dos clientes (parede esquerda):** traduzem qualitativamente os desejos e necessidades reais dos clientes.
-- **Matriz de correlações (telhado / teto):** cruza as características técnicas de qualidade entre si para identificar sinergias ou *trade-offs* (correlações positivas/negativas).
-- **Avaliação competitiva do cliente (parede direita):** <mark class="prova" style="background:rgba(0,170,170,0.28)">compara a percepção do produto **atual** da empresa frente aos concorrentes</mark> *antes* da inserção técnica final (⚠️ pegadinha FGV ATRFB 2023 Q48: não é feita após inserir os requisitos técnicos no produto final).
+- **Matriz de correlações (telhado / teto):** cruza as características técnicas de qualidade entre si para identificar sinergias ou *trade-offs* (correlações positivas/negativas). A correlação é feita entre os requisitos técnicos, dois a dois, e mostra contradições (melhorar um piora outro) ou reforços (Costa, Fandiño e Motta, XL ENEGEP, 2020, item 8).
+- **Avaliação competitiva do cliente (parede direita):** <mark class="prova" style="background:rgba(0,170,170,0.28)">compara a percepção do produto **atual** da empresa frente aos concorrentes</mark> *antes* da inserção técnica final (⚠️ pegadinha FGV ATRFB 2023 Q48: não é feita após inserir os requisitos dos clientes no produto final).
+- **Ordem na matriz da qualidade** (Oliveira e outros, XXX ENEGEP, 2010, item 4.1, p. 5–7): ouvir os clientes (o quê) → qualidade demandada e sua importância → <mark style="background:rgba(255,0,0,0.25)">avaliação competitiva dos itens demandados</mark> → **depois** características de qualidade (como) → relação o quê × como → avaliação competitiva das características (*benchmarking*) → correlação entre características.
+- ⚠️ São **duas** avaliações competitivas: a **do cliente** (sobre o que ele demanda, comparando o desempenho atual com o dos concorrentes) e a **técnica** (sobre as características, por *benchmarking*).
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Gerais) · Q48 (gab. A · oficial)
 > **Trecho usado:** "compara a percepção do produto atual da empresa frente aos concorrentes"
@@ -2700,7 +2702,7 @@ A organização e o funcionamento das ouvidorias de cada Poder e esfera vêm em 
 - [ ] status [dom:: 2] [peso:: 2]
 
 > [!warning]- Fonte externa e lacunas
-> Nenhum PDF do Estratégia RFB tem aula de gestão do conhecimento. A base é Batista, *Modelo de gestão do conhecimento para a administração pública brasileira*, IPEA, 2012 (reprodução permitida com citação; páginas impressas). Seguem **sem fonte no cofre**: o modelo SECI de Nonaka e Takeuchi (socialização, externalização, combinação, internalização) e a distinção dado × informação × conhecimento.
+> Nenhum PDF do Estratégia RFB tem aula de gestão do conhecimento. A base é Batista, *Modelo de gestão do conhecimento para a administração pública brasileira*, IPEA, 2012 (reprodução permitida com citação; páginas impressas). A distinção dado × informação × conhecimento e o modelo SECI de Nonaka e Takeuchi vêm de outras fontes: Gariba Júnior, *Gestão do conhecimento*, IF-SC/UAB, 2011, e ENAP, *Gestão do Conhecimento: Teorias e Práticas* (Mendonça), 2022, no `###` próprio.
 
 ### Conceito, modelo do IPEA e tácito × explícito
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2754,6 +2756,27 @@ A organização e o funcionamento das ouvidorias de cada Poder e esfera vêm em 
 > - [[#- Gestão de processos]]: o processo de GC deve correr dentro dos processos de apoio e finalísticos.
 
 *(Batista, *Modelo de gestão do conhecimento para a administração pública brasileira*, IPEA, 2012, p. 62–65)*
+
+### Dado, informação, conhecimento e espiral SECI
+- [ ] status [dom:: 0] [peso:: 2]
+
+- **Dado:** matéria-prima da informação; quantificável, sem significado próprio, não dá julgamento nem base para decidir (IF-SC, p. 21).
+- **Informação:** resulta da compilação dos dados; "fluxo de mensagens" (Nonaka e Takeuchi, apud p. 22).
+- **Conhecimento:** informação assimilada que vira capacidade de agir; é subjetivo e ligado às crenças de quem o detém (p. 22). Sequência: coleta de dados → informação → análise/síntese → conhecimento.
+
+**Espiral do conhecimento (SECI), Nonaka e Takeuchi** (IF-SC, p. 38–39):
+
+| Modo | Conversão | Pista de prova |
+| --- | --- | --- |
+| **S**ocialização | <mark style="background:rgba(255,0,0,0.25)">tácito → tácito</mark> | observação, imitação, prática; mestre e aprendiz; dispensa linguagem |
+| **E**xternalização | <mark style="background:rgba(255,0,0,0.25)">tácito → explícito</mark> | metáforas, analogias, conceitos, modelos; **chave da criação** do conhecimento |
+| **C**ombinação | <mark style="background:rgba(255,0,0,0.25)">explícito → explícito</mark> | documentos, reuniões, mensagens; classificar e recombinar |
+| **I**nternalização | <mark style="background:rgba(255,0,0,0.25)">explícito → tácito</mark> | "aprender fazendo" |
+
+⚠️ Não troque externalização (sai da cabeça) por internalização (entra na cabeça). Depois de internalizado, o conhecimento volta a ser socializado: a espiral gira de novo (ENAP).
+
+*(Gariba Júnior, IF-SC/UAB, 2011; ENAP, Mendonça, 2022)*
+
 
 ## - Gestão de pessoas. 
 - [ ] status [dom:: 2] [peso:: 2]
@@ -4504,7 +4527,30 @@ A comunicação vertical é típica de organizações com mais **formalização*
 - [ ] status [dom:: 2] [peso:: 2]
 
 > [!warning]- Lastro parcial
-> Nenhum PDF do Estratégia RFB tem aula de processo decisório. Os **quatro modelos de decisão** (racionalidade absoluta, racionalidade limitada, incremental e fluxos múltiplos: condição cognitiva, análise, escolha e critério de cada um) estão em [[P1 - Administração e Governança Pública#- O ciclo das políticas públicas (construção de agenda, formulação da política, processo decisório, implementação e avaliação);]], pelo *Referencial de Controle de Políticas Públicas* do TCU (2020, Quadro 2, p. 39). Seguem **sem fonte no cofre**: decisões programadas × não programadas, níveis de decisão (estratégico, tático, operacional) e as etapas do processo decisório.
+> Nenhum PDF do Estratégia RFB tem aula de processo decisório. Os **quatro modelos de decisão** (racionalidade absoluta, racionalidade limitada, incremental e fluxos múltiplos: condição cognitiva, análise, escolha e critério de cada um) estão em [[P1 - Administração e Governança Pública#- O ciclo das políticas públicas (construção de agenda, formulação da política, processo decisório, implementação e avaliação);]], pelo *Referencial de Controle de Políticas Públicas* do TCU (2020, Quadro 2, p. 39). Programadas × não programadas, níveis e etapas vêm de Moritz e Pereira (rev. Steinbach), *Processo Decisório*, IF-SC/UAB, 2. ed., 2011.
+
+| | Decisão **programada** (estruturada) | Decisão **não programada** (não estruturada) |
+| --- | --- | --- |
+| Problema | bem compreendido, rotineiro, repetitivo | pouco compreendido, singular, poucos precedentes |
+| Como se decide | procedimentos e regras | sem solução de rotina; depende da habilidade do gestor |
+| Exemplo da fonte | processar um empenho | fusão de secretarias |
+
+*(p. 79–80)*
+
+| Nível | Quem decide | Alcance |
+| --- | --- | --- |
+| **Estratégico** | alta administração | objetivos, propósitos e direção da organização **como um todo** |
+| **Tático** (administrativo) | gerência intermediária (divisão, departamento) | táticas para cumprir as metas estratégicas; mais específico |
+| **Operacional** | supervisão | operações diárias, desenhadas a partir das decisões táticas |
+
+*(p. 48–49)*
+
+**Etapas** (variam por autor; "não há concordância geral", p. 57, citando Young):
+- **Stoner e Freeman** (4): investigar a situação (definir o problema, identificar metas, diagnosticar) → levantar alternativas → avaliar e escolher a satisfatória → implementar e controlar (p. 57).
+- **Uris** (6): analisar e identificar a situação → desenvolver alternativas → comparar → classificar os riscos de cada uma → avaliar e selecionar a melhor → executar e avaliar (p. 58).
+
+⚠️ Decisões não programadas são mais comuns nos níveis altos ("principalmente", p. 80), o que não as torna exclusivas deles.
+
 ## - Gestão de processos 
 - [ ] status [dom:: 2] [peso:: 2]
 *Fonte de todo este tópico:* `inbox/RFB/Administracao-Geral/12. Gestão de Processos.pdf` (doutrina citada lá: Guia BPM CBOK 2.0, 3.0 e 4.0, Davenport, Gonçalves, Cury, Sordi, Hammer e Champy, SDPS, Guia de Gestão de Processos de Governo, Chinelato Filho, Shostack, Fitzsimmons, ISO 9000). Redação própria; a página do PDF vai em cada ###.
@@ -4837,7 +4883,7 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 - [ ] status [dom:: 2] [peso:: 2]
 
 > [!warning]- Fonte externa e edição do PMBOK
-> Nenhum PDF do Estratégia RFB tem aula de projetos. A base aqui é a *Metodologia de Gerenciamento de Projetos do SISP* (MGP-SISP), versão 1.0 (MGP-SISP v1.0, Ministério do Planejamento, 2011, gov.br), feita a partir do **PMBOK 4ª edição** (p. 16). As edições seguintes do PMBOK mudaram a contagem de áreas e a estrutura do guia: sem fonte no cofre, não use o número de áreas da 4ª edição em prova sem conferir.
+> Nenhum PDF do Estratégia RFB tem aula de projetos. A base aqui é a *Metodologia de Gerenciamento de Projetos do SISP* (MGP-SISP), versão 1.0 (MGP-SISP v1.0, Ministério do Planejamento, 2011, gov.br), feita a partir do **PMBOK 4ª edição** (p. 16). As edições seguintes mudaram a contagem de áreas e a estrutura do guia (6ª e 7ª no fim do `###` das áreas de conhecimento): não use o número de áreas da 4ª edição em prova como se fosse o atual. Fontes da 6ª: ENAP, *Gerência de Projetos: teoria e prática*, Módulo I. Da 7ª: livro acadêmico (Silva, Afonso e Silva, Atena, 2023), **não o guia do PMI**.
 
 ### Conceitos: projeto, operação, programa e portfólio
 - [ ] status [dom:: 0] [peso:: 2]
@@ -4918,6 +4964,32 @@ Desvio-padrão alto indica processo **impreciso**, com resultados longe da médi
 > **Lastro:** [[FGV 2024 - SMF-Cuiabá - Auditor Fiscal Tributário (Tarde)#Q18]]
 
 *(MGP-SISP v1.0, Ministério do Planejamento, 2011)*
+
+**PMBOK 6ª edição** (ENAP, Módulo I, p. 12 e 22): <mark style="background:rgba(255,0,0,0.25)">10</mark> áreas, <mark style="background:rgba(255,0,0,0.25)">49</mark> processos, 5 grupos (iniciação, planejamento, execução, monitoramento e controle, encerramento).
+
+- Áreas: integração, escopo, **cronograma**, custos, qualidade, **recursos**, comunicações, riscos, aquisições, **partes interessadas**.
+- ⚠️ Em relação à 4ª (tabela de 9 áreas acima): "Tempo" vira **Cronograma**, "Recursos humanos" vira **Recursos** e entram as **Partes interessadas**.
+
+**PMBOK 7ª edição (2021):** troca os processos por <mark style="background:rgba(255,0,0,0.25)">12 princípios e 8 domínios de desempenho</mark> (livro da Atena, 2023, p. 19–30 e 31–47; não é o guia do PMI).
+
+| 12 princípios (redação do livro) | 8 domínios |
+| --- | --- |
+| 1. Administrador diligente, respeitoso e atencioso | 1. Partes interessadas |
+| 2. Ambiente colaborativo da equipe | 2. Equipe |
+| 3. Envolver-se com as partes interessadas | 3. Abordagem de desenvolvimento e ciclo de vida |
+| 4. Enfoque no valor | 4. Planejamento |
+| 5. Reconhecer, avaliar e reagir às interações do sistema | 5. Trabalho do projeto |
+| 6. Liderança | 6. Entrega |
+| 7. Adaptar conforme o contexto (*tailoring*) | 7. Medição |
+| 8. Qualidade nos processos e entregas | 8. Incerteza |
+| 9. Complexidade | |
+| 10. Otimizar as respostas aos riscos | |
+| 11. Adaptabilidade e resiliência | |
+| 12. Aceitar a mudança para alcançar o estado futuro | |
+
+⚠️ Princípio orienta o comportamento; domínio é grupo de atividades ligadas à entrega. As duas colunas **não** se correspondem linha a linha.
+
+**PMBOK 8ª edição:** existe (fim de 2025), mas falta fonte no cofre sobre o conteúdo.
 
 ### Sucesso do projeto (níveis de Bannerman)
 - [ ] status [dom:: 0] [peso:: 2]

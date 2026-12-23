@@ -7,7 +7,7 @@ Proposta de 22/12/2026 para o `## Controle aduaneiro de mercadorias, decadência
 - **Seções:** 17, todas com texto completo: 8 leves (parte 4) e 9 pesadas (parte 5).
 - **Situação da nota:** parte dos pontos abaixo já foi corrigida nela em 22/12/2026. As linhas citadas são as da leitura original; localize pelo título da seção.
 - **Nota × norma:** 7 pontos errados ou vencidos e 8 omissões que mudam a resposta (tabela abaixo).
-- **Pendências:** 8 (parte 7). As que tiraram assunto do texto são a jurisprudência do STF e a IN do OEA.
+- **Pendências:** 8 (parte 7), uma delas resolvida em parte (IN do OEA, já lida). As que tiraram assunto do texto são a jurisprudência do STF e a IN do OEA.
 - **Prova:** a nota não registra questão da FGV 2023 para Auditor sobre as 8 seções leves. No bloco há a Q70 de Analista (universalidade do despacho) e a Q44 de Auditor (transporte multimodal), ambas em seções pesadas.
 
 ### Pontos errados ou vencidos
@@ -484,7 +484,7 @@ No IBS e na CBS, a divisão é a mesma (LC 214/2025, arts. 72, parágrafo único
 
 **O que precisa estar pronto para registrar (IN, art. 15):** cadastro regular; licença, se exigida; carga chegada; débito dos tributos aceito pelo banco; ausência de irregularidade impeditiva; carga em condição de vinculação no sistema.
 
-**Registro antes da chegada (art. 17):** a IN o admite em lista fechada, entre outros para granel com descarga direta, carga perigosa, perecíveis e animais vivos, papel de imprensa, órgão público, transporte terrestre, fluvial ou lacustre e importador OEA-Conformidade Nível 2. Nos canais com conferência, o desembaraço espera os dados finais e a diferença de tributo, pela legislação da **data do registro** (art. 50).
+**Registro antes da chegada (art. 17):** a IN o admite em lista fechada, entre outros para granel com descarga direta, carga perigosa, perecíveis e animais vivos, papel de imprensa, órgão público, transporte terrestre, fluvial ou lacustre e importador OEA-Conformidade Nível 2 (hoje chamado OEA-C Qualificado, IN RFB 2.318/2026, art. 51). Nos canais com conferência, o desembaraço espera os dados finais e a diferença de tributo, pela legislação da **data do registro** (art. 50).
 
 A IN escreveu os arts. 15, 17 e 50 para a DI. As regras próprias da Duimp estão em ato da Coana que não consultei.
 
@@ -603,12 +603,12 @@ A IN escreveu os arts. 15, 17 e 50 para a DI. As regras próprias da Duimp estã
 - As vantagens param já na **ciência da abertura** do processo, não na decisão (§ 3º).
 - Quem se regulariza antes da ciência da decisão do recurso tem o processo arquivado (§ 8º).
 
-*Exemplo ilustrativo (sem lastro):* uma importadora OEA registra declaração em 6/5. O II diferido vence em 20/6; se o dia não for útil, passa para o dia útil seguinte.
+*Exemplo ilustrativo (sem lastro):* uma importadora OEA-C Referência registra declaração em 6/5. O II diferido vence em 20/6; se o dia não for útil, passa para o dia útil seguinte.
 
 ⚠️ **Troca comum:** ler "prazo indeterminado" como direito adquirido. A autorização não tem data para acabar, mas pode acabar.
 
 > [!warning]- Pendência: IN RFB 2.318/2026
-> Modalidades, níveis e benefícios por modalidade ficaram fora porque o texto da norma não abriu.
+> O texto foi lido em 23/12/2026; modalidades, níveis e benefícios ainda não entraram neste rascunho. ⚠️ A LC 225/2026 descreve o diferimento de forma geral, mas a IN o reserva ao OEA-C Referência (art. 12, I).
 
 ### 5.5 Despacho de exportação (parte 4.1)
 
@@ -909,7 +909,7 @@ Está correto apenas o que se afirma em
 ### Pendências
 
 1. **Tema 1.042 do STF, Súmula 323 e SV 48:** portal.stf.jus.br recusou o acesso (erro 403). Fora do texto.
-2. **IN RFB 2.318/2026 (OEA):** o Diário Oficial não entregou o texto. Modalidades, níveis e benefícios ficaram fora.
+2. ~~IN RFB 2.318/2026 (OEA): o Diário Oficial não entregou o texto~~: **texto lido em 23/12/2026** no site normas da Receita. Falta levar modalidades, níveis e benefícios ao texto 5.4; o diferimento é só do OEA-C Referência (art. 12, I). A Portaria Coana 187/2026 não foi lida.
 3. **Regras próprias da Duimp (ato da Coana):** canais, registro antecipado e parametrização dos anuentes. A IN SRF 680 descreve esses passos para a DI.
 4. **DL 37/1966:** o site do Planalto não respondeu na segunda etapa. Os arts. 31, 32 e 44 foram conferidos nas leis que os alteraram; o texto integral ainda precisa ir para o cofre.
 5. **Revisão na exportação:** achar a norma que ligue "registro de exportação" ao registro da DU-E.

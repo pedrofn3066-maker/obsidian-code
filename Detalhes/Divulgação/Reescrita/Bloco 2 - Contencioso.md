@@ -9,7 +9,7 @@ Proposta de 22/12/2026 sobre o `## Contencioso aduaneiro` de [[P2 - Legislação
 - **Texto literal da nota:** comparado por script com as cópias oficiais. 186 de 188 linhas batem (primeira etapa); as outras 2 são resumo de parágrafos revogados e reticências, não erro.
 - **12 divergências ou omissões** entre a nota e a norma (tabela abaixo). As de número 1, 2 e 4 já foram corrigidas na nota.
 - **3 normas que estavam "só pelo PDF" foram lidas na fonte oficial:** Portaria Normativa MF 1.005/2023, IN RFB 2.057/2021 e IN RFB 2.058/2021. A Lei 14.651, a MP 2.158-35, a LC 236 e o Decreto 11.428, que na primeira etapa vieram por resumo automático, agora foram lidos no texto do Planalto.
-- **Pendências:** 6 abertas e 1 resolvida. **Decisões suas:** 5 (seção 6).
+- **Pendências:** 5 abertas e 2 resolvidas. **Decisões suas:** 5 (seção 6).
 
 ### Divergências entre a nota e a norma
 
@@ -284,7 +284,7 @@ A CAMEX cria o direito e a **Receita cobra e restitui** (Lei 9.019, arts. 6º e 
 | **Indício** de infração punível com perdimento | A mercadoria fica **retida** até o fim da fiscalização | RA, art. 794 (MP 2.158-35, art. 68) |
 | **Prova** da infração | Auto de infração com termo de apreensão | DL 1.455, art. 27 |
 
-Retenção não é pena. Ela tem prazo máximo, fixado pela Receita, que também define quando a carga pode ser entregue antes, com medidas de cautela (RA, art. 794, par. ún.).
+Retenção não é pena. Ela tem prazo máximo, fixado pela Receita, que também define quando a carga pode ser entregue antes, com medidas de cautela (RA, art. 794, par. ún.). O prazo é de <mark>60 dias da ciência do Termo de Retenção, prorrogáveis por 60 dias em situações justificadas</mark> (IN RFB 1.986/2020, art. 11).
 
 **O rito simplificado** existe porque um processo completo não compensa em certos abandonos. Vale para (DL 1.455, art. 27, § 5º):
 
@@ -669,7 +669,7 @@ As afirmativas são, respectivamente,
 
 ### Pendências
 
-1. **Prazo máximo da retenção por indício:** o RA, art. 794, par. ún., remete à Receita. Falta a norma atual do procedimento especial.
+1. ~~Prazo máximo da retenção por indício~~: **resolvida**. 60 dias da ciência do Termo de Retenção, prorrogáveis por 60 em situações justificadas (IN RFB 1.986/2020, art. 11).
 2. **Recesso de 20/12 a 20/01** (Decreto 70.235, art. 5º-A): a Portaria 1.005, art. 43, manda contar pelo art. 5º e não cita o 5º-A. Não achei norma que diga se ele vale no Cejul. O material não deve afirmar.
 3. **Comprovação do porte de moeda** (Lei 14.286, art. 14, §§ 1º, II, e 4º): falta ler o regulamento da Receita sobre a declaração do viajante. O RA, art. 700, § 3º (perda total se não for portada por viajante), tinha base na lei revogada.
 4. ~~Acordo sobre Salvaguardas da OMC~~: **resolvida**. Máximo de 8 anos (art. 7.3), mais até 2 para país em desenvolvimento (art. 9.2).

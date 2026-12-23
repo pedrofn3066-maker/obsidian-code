@@ -1141,6 +1141,8 @@ As três previnem o abuso de poder: obrigam a transparência, forçam a justific
 >
 > **Busca de 13/12/2026, sem fonte primária:** "dimensão dialógica", "accountability dialógica" e "tecnicistas e não tecnicistas" só aparecem em bancos de questões com a própria Q48. Artigos sobre conselhos gestores (Gonçalves e outros, *Revista de Contabilidade e Organizações*, USP, 2021; Mucci e Mafra, RAP, 2016, sobre mediação dialógica) não trazem essa tipologia. Provável origem: artigo acadêmico não localizado.
 >
+> **Nova busca de 23/12/2026, sem fonte:** "dialógica" com conselhos de políticas públicas e "dimensão dialógica"; "perspectiva dialógica" com "tecnicista/tecnocrática" e dialética. Nenhum resultado traz a tipologia em fonte aceitável (resultados não abertos).
+>
 > **Ponte (sem lastro para o termo):** a **justificação** de Schedler, na tabela acima, é o lado argumentativo da accountability (explicar e responder pelas decisões). Resumos de Schedler (1999) dividem a *answerability* em informação e argumentação, mas nenhuma fonte lida chama isso de "dialógica".
 >
 > **Regra de prova (exemplo ilustrativo, sem lastro):** enunciado com "dialética", "argumentação crítica" ou "contraposição de ideias", indo além do controle → **dimensão dialógica**; "tecnocrática" e "burocrática" são o lado tecnicista que a questão quer superar.
@@ -1753,7 +1755,7 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
 > 3. As erradas são de outras partes da matéria: agentes de nível de rua (implementação), avaliação formativa e monitoramento (avaliação), política redistributiva (tipologia de políticas). Nenhuma explica a entrada súbita na agenda.
 >
 > **O erro clássico:** achar que a janela depende de haver solução pronta. Quem abre a janela é o problema ou a política; a solução é o que se "amarra" depois, pelo empreendedor.
-> *(Nível de rua e monitoramento têm lastro acima e no `###` de avaliação; "avaliação formativa" (≈ in itinere) e "política redistributiva" (Lowi) são rótulos da resolução, sem lastro no cofre.)*
+> *(Nível de rua e monitoramento têm lastro acima e no `###` de avaliação; "avaliação formativa" (≈ in itinere) é rótulo da resolução, sem lastro no cofre; "política redistributiva" é a tipologia de Lowi, no `###` de papel das instituições.)*
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q74 (gab. E · oficial, definitivo)
 > **Trecho usado:** "Formulação | diagnóstico do problema; formação da agenda; análise de alternativas; tomada de decisão; desenho e institucionalização (modelo lógico: objetivos, produtos, atividades, resultados, impactos) |"
@@ -1765,10 +1767,27 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
 > - [[#- Avaliação de Políticas públicas;]]: o feedback das ações do governo, um dos mecanismos do fluxo de problemas.
 
 > [!warning]- Lastro externo
-> Nenhum PDF do Estratégia RFB trata do bloco de Políticas Públicas. As fontes deste `##` são externas: TCU, *Referencial de Controle de Políticas Públicas*, 2020 (Portaria-TCU 188/2020), para conceito, ciclo, decisão, indicadores, avaliação e governança; e Capella, *Formulação de Políticas Públicas*, ENAP, 2018, cap. 2 (repositório da ENAP, item 1/3332; reprodução permitida com citação), para Kingdon. Sem fonte: o **papel das instituições** e a tipologia de políticas (Lowi: distributiva, redistributiva, regulatória, constitutiva).
+> Nenhum PDF do Estratégia RFB trata do bloco de Políticas Públicas. As fontes deste `##` são externas: TCU, *Referencial de Controle de Políticas Públicas*, 2020 (Portaria-TCU 188/2020), para conceito, ciclo, decisão, indicadores, avaliação e governança; e Capella, *Formulação de Políticas Públicas*, ENAP, 2018, cap. 2 (repositório da ENAP, item 1/3332; reprodução permitida com citação), para Kingdon. Para o **papel das instituições** e a tipologia de Lowi: Celina Souza, "Políticas públicas: uma revisão da literatura", *Sociologias*, n. 16, 2006; exemplos da tipologia em Silveira e Moreira, *Políticas Públicas*, UFV (CEAD), 2022.
 
 ### - Papel das instituições nas políticas públicas; Indicadores de políticas públicas;
 - [ ] status [dom:: 2] [peso:: 2]
+
+**Papel das instituições** (neoinstitucionalismo; Souza, p. 37–40):
+- Instituições são <mark style="background:rgba(255,0,0,0.25)">regras formais e informais</mark> que moldam o comportamento dos atores (p. 38–39).
+- Tornam o curso de certas políticas **mais fácil** que o de outras, redefinem as alternativas e mudam a posição relativa dos atores (p. 39).
+- A luta por poder e recursos é **mediada** por instituições políticas e econômicas, que privilegiam alguns grupos; sozinhas não explicam tudo (p. 39–40).
+- **Escolha racional:** pede incentivos seletivos contra a captura (p. 37). **Histórico e estruturalista:** instituições moldam as preferências; a ação também depende de percepções, papéis, identidades e ideias (p. 37–38).
+
+**Tipologia de Lowi** (1964; 1972): <mark style="background:#fff88f">"a política pública faz a política"</mark>, ou seja, cada tipo gera apoios, vetos e arenas diferentes (Souza, p. 28).
+
+| Tipo | O que é | Exemplo (UFV, p. 8) |
+| --- | --- | --- |
+| **Distributiva** | privilegia grupos ou regiões; impacto mais individual que universal; ignora a limitação de recursos | incentivo fiscal a um setor; iluminação de um bairro |
+| **Regulatória** | a mais visível ao público; envolve burocracia, políticos e grupos de interesse; alto potencial de conflito | Código Florestal |
+| **Redistributiva** | atinge mais gente; perda concreta e imediata para uns, ganho incerto e futuro para outros; a **mais difícil** de aprovar | sistema tributário e previdenciário; políticas sociais universais |
+| **Constitutiva** (estruturadora) | trata de procedimentos e das regras do próprio jogo político | reforma política e eleitoral |
+
+⚠️ Distributiva não tem perdedor visível; redistributiva tem. Troca clássica.
 
 **Cadeia de indicadores** *(TCU, *Referencial de Controle de Políticas Públicas*, 2020, p. 86, com base no Manual de Indicadores do PPA)*: <mark style="background:rgba(255,0,0,0.25)">insumo → processo → produto → resultado (intermediário e final) → impacto</mark>.
 
@@ -1781,7 +1800,6 @@ Modelos de tomada de decisão (Quadro 2, Bobbio apud Secchi, p. 39):
 | **Impacto** | depois | efeitos amplos, intencionais ou não, de médio e longo prazo | Índice de Gini; PIB per capita |
 
 - No monitoramento, olha-se insumo, processo e produto **sem perder de vista** resultado e impacto (p. 86).
-- ⚠️ O papel das instituições nas políticas públicas segue sem fonte no cofre.
 
 > [!info]- Ponte
 > - [[#Nova Governança Pública e Estado Neoweberiano]]: a cadeia de valor público (insumos → atividades → produtos → resultados → impactos), mesma sequência pelo PDF do curso.
