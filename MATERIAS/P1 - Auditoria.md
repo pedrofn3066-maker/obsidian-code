@@ -1025,7 +1025,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 - **Objeto:** a NBC TA 330 (R1) trata das **respostas** do auditor aos riscos de distorção relevante identificados e avaliados pela NBC TA 315; o objetivo é obter evidência apropriada e suficiente sobre esses riscos (PDF Aud. 16, p. 10).
 - **Dois níveis de risco, duas respostas** (p. 11):
-  - no **nível das demonstrações como um todo** (risco disseminado, que afeta muitas afirmações) → <mark>**respostas gerais**</mark> (item 5);
+  - no **nível das demonstrações como um todo** (<mark style="background:rgba(255,0,0,0.25)">risco disseminado, que afeta muitas afirmações</mark>) → <mark>**respostas gerais**</mark> (item 5);
   - no **nível das afirmações** (classes de transações, saldos e divulgações) → <mark>**procedimentos adicionais**</mark> (testes de controle e procedimentos substantivos), com natureza, época e extensão baseadas no risco avaliado (item 6).
 - **Ao planejar os procedimentos adicionais**, o auditor considera as razões da avaliação: a probabilidade de distorção pelas características da conta (**risco inerente**) e se a avaliação conta com os controles (**risco de controle**, o que exige testá-los); e obtém evidência <mark>**mais persuasiva quanto maior o risco**</mark> (p. 12).
 - **Ambiente de controle:** eficaz → mais confiança no controle interno e na evidência interna, e alguns procedimentos podem ir para **data intermediária**; **ineficaz** → mais procedimentos **no fim do período**, evidência substantiva **mais extensa** e **mais locais** no alcance (p. 16–17).
@@ -1054,7 +1054,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 - **Período intermediário:** obter evidência das alterações significativas depois dele e decidir a evidência adicional do período remanescente (p. 13).
 - **Evidência de auditoria anterior:** pesa-se a efetividade dos outros elementos do controle interno, se o controle é **manual ou automatizado**, os controles gerais de TI, desvios e troca de pessoal, mudança de circunstâncias e o risco. Confirma-se por **indagação com observação ou inspeção** se houve alteração (p. 13):
   - **houve alteração** → testar **na auditoria corrente**;
-  - **não houve** → testar <mark>**pelo menos uma vez a cada três auditorias**</mark>, e **alguns controles em todas**, para não testar tudo num ano e nada nos dois seguintes.
+  - **não houve** → testar <mark>**<mark style="background:rgba(255,0,0,0.25)">pelo menos uma vez a cada três auditorias</mark>**</mark>, e **alguns controles em todas**, para não testar tudo num ano e nada nos dois seguintes.
 - **Risco significativo:** se o auditor vai confiar em controles sobre ele, testa-os <mark>**no período corrente**</mark> (p. 13–14).
 - **Avaliação da efetividade** (item 16): distorções achadas pelos substantivos podem **indicar** que o controle falha, mas a <mark>**ausência** de distorção nos substantivos **não prova** que o controle é efetivo</mark>. Achado desvio num controle em que pretende confiar: indagações específicas e decisão entre (a) os testes bastam, (b) mais testes de controle, ou (c) tratar o risco com substantivos (p. 14).
 
@@ -1082,7 +1082,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 - **Risco significativo só com substantivos:** os procedimentos <mark>devem incluir **testes de detalhes**</mark> (p. 14–15).
 - **Distorção inesperada em data intermediária:** reavaliar o risco e a natureza, época e extensão dos substantivos do período remanescente (p. 15).
 - **Adequação da apresentação** (item 24): procedimentos para avaliar se a apresentação das demonstrações **como um todo**, com as divulgações, segue a estrutura de relatório financeiro (p. 28).
-- **Suficiência da evidência:** antes de concluir, reavaliar se a avaliação de risco nas afirmações continua apropriada; considerar **toda** evidência relevante, <mark>**corrobore ou contradiga**</mark> as afirmações; sem evidência suficiente sobre afirmação relevante, tentar obter mais e, não conseguindo, <mark>opinião **com ressalva** ou **abstenção**</mark> (p. 15).
+- **Suficiência da evidência:** antes de concluir, reavaliar se a avaliação de risco nas afirmações continua apropriada; considerar **toda** evidência relevante, <mark>**corrobore ou contradiga**</mark> as afirmações; <mark style="background:rgba(255,0,0,0.25)">sem evidência suficiente sobre afirmação relevante</mark>, tentar obter mais e, não conseguindo, <mark>opinião **com ressalva** ou **abstenção**</mark> (p. 15).
 - **Documentação:** (a) as respostas gerais e a natureza, época e extensão dos procedimentos adicionais; (b) a ligação desses procedimentos com os riscos nas afirmações; (c) os resultados e as conclusões não evidentes; mais as conclusões sobre controles testados em auditoria anterior que serão reaproveitados, e a demonstração de que as demonstrações batem com os registros (p. 15–16).
 
 > [!quote]- Texto literal: NBC TA 330 (R1), item 24 (como transcrito no PDF Aud. 16, p. 28)
@@ -1124,7 +1124,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
   3. **Confirmação externa (circularização):** evidência obtida diretamente de **terceiro** em resposta escrita/eletrônica ao auditor;
   4. **Recálculo:** verificação da **exatidão matemática** de documentos ou registros;
   5. **Reexecução:** execução **independente pelo auditor** de procedimentos ou controles originalmente realizados como parte do controle interno da entidade;
-  6. **Procedimentos analíticos (revisão analítica — NBC TA 520):** avaliações de informações contábeis por análise de relações plausíveis entre dados financeiros e não financeiros (aplicável no planejamento, na execução como substantivo e na revisão final; se identificar flutuações inconsistentes → **indagação à administração** + evidência apropriada para as respostas);
+  6. **Procedimentos analíticos (revisão analítica — NBC TA 520):** avaliações de informações contábeis por análise de relações plausíveis entre dados financeiros e não financeiros (aplicável no planejamento, na execução como substantivo e na revisão final; se identificar flutuações inconsistentes → **indagação à administração** + <mark style="background:rgba(255,0,0,0.25)">evidência apropriada para as respostas</mark>);
   7. **Indagação:** busca de informações junto a pessoas com conhecimento **financeiro ou não financeiro**, dentro ou fora da entidade (formal escrita ou informal oral); **sozinha, não fornece evidência suficiente** de ausência de distorção relevante nem da efetividade operacional dos controles; a avaliação das respostas é parte integral da indagação *(SEFAZ-AM 2022 Q39)*.
 - **Testes de observância (controles) × testes substantivos:** testes de observância avaliam com razoável segurança se os controles internos estão em efetivo funcionamento; testes substantivos (de detalhes e analíticos substantivos) buscam evidência quanto à **suficiência, exatidão e validade** dos saldos e transações *(PDF 5, pp. 38–43)*.
 - **Especialista da administração × fonte de informações externa (NBC TA 500, item 8):** quando a informação é preparada com o trabalho de especialista da administração, o auditor deve avaliar **competência, habilidades e objetividade** desse especialista, obter entendimento do trabalho e avaliar sua adequação como evidência *(CGU 2022)*.
@@ -1505,7 +1505,7 @@ Resumo tec:
 - **Amostragem estatística × não estatística:** a **estatística** reúne cumulativamente (i) seleção **aleatória** dos itens da amostra e (ii) uso da **teoria das probabilidades** para avaliar os resultados, incluindo a **mensuração do risco de amostragem**. A escolha entre estatística e não estatística é questão de **julgamento do auditor** — ⚠️ **o tamanho da amostra NÃO é critério válido** para distinguir uma da outra *(ALE-RO 2018)*. Na não probabilística/não estatística, **não** é possível estimar matematicamente o erro amostral *(TRF-1 2024)*.
 - **Risco de amostragem × risco não resultante de amostragem:**
   - **Risco de amostragem:** risco de a conclusão baseada na amostra diferir da conclusão se toda a população fosse testada. **Nunca pode ser eliminado** (só reduzido a nível aceitavelmente baixo aumentando a amostra). Leva a dois tipos de erro: **(1) Efetividade** (mais grave — leva a opinião inadequada: controles parecem mais efetivos do que são, ou distorção relevante não parece existir); **(2) Eficiência** (leva a **trabalho adicional** para provar que as conclusões iniciais estavam incorretas — *SEFAZ-MG 2023*).
-  - **Risco não resultante de amostragem:** conclusão errônea por qualquer outra razão (uso de procedimentos inapropriados, interpretação errônea da evidência, não reconhecimento de distorção ou desvio — *Pref. São José dos Campos 2024*).
+  - **Risco não resultante de amostragem:** conclusão errônea por qualquer outra razão (uso de procedimentos inapropriados, interpretação errônea da evidência, <mark style="background:rgba(255,0,0,0.25)">não reconhecimento de distorção ou desvio</mark> — *Pref. São José dos Campos 2024*).
 - **Fatores que afetam o tamanho da amostra (NBC TA 530, Apêndices 2 e 3 — campeão da FGV e cobrado na RFB 2023 Q55):**
 
 | Fator (quando AUMENTA) | Efeito no tamanho da amostra | Relação |
@@ -2516,7 +2516,7 @@ Além disso, a companhia deve analisar **periodicamente** a recuperação dos va
 **Exemplos de procedimentos** *(TEC, p. 12)*: exame das contas correlatas ao balanço patrimonial; estudo e avaliação dos controles internos e testes de procedimentos; estudo, análise e exame das contas de resultado.
 
 > [!example]- Cobrado pela FGV (2 questões novas — PDF Aud. 18)
-> - **FGV · SEFAZ-ES 2021** → causa de **superavaliação do resultado**: **não reconhecer a perda de recuperabilidade de ativos intangíveis** (deixa de lançar despesa → lucro maior; não reconhecer valor residual aumenta depreciação e subavalia o resultado) (gab. A) (p. 88).
+> - **FGV · SEFAZ-ES 2021** → causa de **superavaliação do resultado**: **não reconhecer a perda de recuperabilidade de ativos intangíveis** (<mark style="background:rgba(255,0,0,0.25)">deixa de lançar despesa</mark> → lucro maior; não reconhecer valor residual aumenta depreciação e subavalia o resultado) (gab. A) (p. 88).
 > - **FGV · SEFAZ-AP 2010** → objetivo específico da auditoria do resultado: **verificar se as despesas correspondentes às receitas realizadas foram apropriadas no período** (regime de competência, nunca caixa) (gab. C) (p. 71–72).
 
 ### Objetivos de auditoria por conta do balanço
@@ -3096,7 +3096,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 
     ⚠️ _**Convênio, Protocolo, Ajuste ou até mesmo a Administração Tributária das UFs podem criar exceções!**_
 
-- **Perfil:** compete à **administração tributária da UF** atribuir o perfil ao estabelecimento; **se a UF não atribuir**, o contribuinte segue o leiaute do **perfil "A"**. (Ajuste SINIEF 02/2009, cl. 5ª, caput e parágrafo único, p. 4)
+- **Perfil:** compete à **administração tributária da UF** atribuir o perfil ao estabelecimento; **se a UF não atribuir**, <mark style="background:rgba(255,0,0,0.25)">o contribuinte segue o leiaute do</mark> **perfil "A"**. (Ajuste SINIEF 02/2009, cl. 5ª, caput e parágrafo único, p. 4)
 - **Exceção ao arquivo por estabelecimento:** não se aplica aos estabelecimentos **na mesma UF** quando houver disposição em Convênio, Protocolo ou Ajuste prevendo **inscrição centralizada**; a UF pode criar outras exceções por **Ato COTEPE** ou **regime especial**. (cl. 6ª, §§ 1º e 2º, p. 4)
 - **Guarda:** o arquivo digital da EFD é armazenado, com segurança, autenticidade, integridade e validade jurídica, **pelo mesmo prazo** que a legislação fixa para a guarda dos documentos fiscais. Gerar, armazenar e enviar o arquivo **não dispensa** a guarda dos **documentos que deram origem** às informações. (Ajuste SINIEF 02/2009, cl. 7ª e parágrafo único, p. 4)
 - **Estrutura do leiaute:** definido em **Ato COTEPE**, organizado em **blocos** e detalhado por **registros**. Os registros gravam as informações dos documentos emitidos ou recebidos (em meio físico ou digital), mais classificações e ajustes do próprio contribuinte. (cl. 8ª e parágrafo único, p. 4-5)
@@ -3533,7 +3533,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 
 **Eventos ou condições que levantam dúvida significativa sobre a continuidade** (NBC TA 570; captura 06/10, comentário do TEC na #1806342) — nos procedimentos de avaliação de risco, o auditor verifica se existem eventos ou condições que, <span class="g-cond">individual ou coletivamente</span>, possam levantar <mark style="background:#fff88f">dúvida significativa quanto à capacidade de continuidade operacional</mark>. A lista tem dois grupos: **financeiros** e **operacionais**.
 
-⚠️ A FGV (#1806342) pediu a condição **operacional**: a única operacional entre as alternativas era "intenções da administração de liquidar a entidade". "Retirada de suporte financeiro por credores", "fluxos de caixa operacionais negativos", "mudança nas condições de pagamento a fornecedores, de a prazo para à vista" e "incapacidade de obter financiamento para novos produtos essenciais" são todos **financeiros**, ainda que alguns tenham "operacional" ou "fornecedores" na frase.
+⚠️ A FGV (#1806342) pediu a condição **operacional**: a única operacional entre as alternativas era "intenções da administração de liquidar a entidade". "Retirada de suporte financeiro por credores", "fluxos de caixa operacionais negativos", "mudança nas condições de pagamento a fornecedores, de a prazo para à vista" e "<mark style="background:rgba(255,0,0,0.25)">incapacidade de obter financiamento para novos produtos essenciais</mark>" são todos **financeiros**, ainda que alguns tenham "operacional" ou "fornecedores" na frase.
 
 > [!quote]- Texto literal: NBC TA 570, eventos ou condições (comentário do TEC, #1806342)
 > **Financeiro**
@@ -3908,7 +3908,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 ### Riscos da auditoria interna (NBC TI 01, 12.2.2)
 - [ ] status [dom:: 0] [peso:: 2]
 
-- <mark>Analisados **na fase de planejamento**</mark>; risco = possibilidade de **não atingir, de forma satisfatória, o objetivo dos trabalhos** (12.2.2.1) (aula 2, p. 25).
+- <mark>Analisados **na fase de planejamento**</mark>; risco = possibilidade de **<mark style="background:rgba(255,0,0,0.25)">não atingir, de forma satisfatória, o objetivo dos trabalhos</mark>** (12.2.2.1) (aula 2, p. 25).
 - Aspectos principais: (a) verificar e **comunicar limitações ao alcance** dos procedimentos, pelo volume ou complexidade das operações; (b) a **extensão da responsabilidade** do auditor interno no uso de **especialistas**.
   ⚠️ "Análise de riscos na fase de execução" (aula 2, p. 32 e 56) e "limitações não atreladas aos riscos" (CESPE CGM-João Pessoa, p. 26): errados.
 

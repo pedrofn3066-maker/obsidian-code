@@ -43,6 +43,42 @@ O | (D) dos registros contábeis fidedignos. |
 O | (E) do relatório de auditoria. |
 I | Você marcou A; gabarito B. A documentação de auditoria serve a várias finalidades adicionais (NBC TA 230 (R1), item 3), e os cinco itens do enunciado estão todos na lista da norma: apoiar a equipe no planejamento e na execução, apoiar direção e supervisão, permitir que a equipe seja responsabilizada, manter registro de assuntos recorrentes e permitir inspeções externas. **(A)** "papéis de trabalho" é o apelido usual da documentação de auditoria, mas a norma e o enunciado usam o termo documentação de auditoria. **(C)**, **(D)** e **(E)** não têm relação com a lista: planejamento, registros contábeis e relatório são outros objetos. Fonte: comentário do TEC; entrada recuperada em 17/12/2026 de uma cópia de trabalho de 22/10.. |
 
+T | 30/10 07:17 · retificação da EFD é por substituição integral; vedado arquivo complementar |
+MCQ | Quanto aos efeitos jurídicos da recepção do arquivo da EFD e ao procedimento de retificação previsto no Ajuste SINIEF nº 02/2009: |
+A | (C) a retificação da EFD regularmente recebida pelo Fisco é realizada exclusivamente mediante o envio de novo arquivo para substituição integral do anterior. |
+O | (A) a recepção do arquivo digital com emissão de recibo de entrega extingue o crédito tributário e implica homologação tácita definitiva da apuração efetuada. |
+O | (B) a constatação de omissão ou incorreção na EFD já entregue é sanada mediante a transmissão de arquivo digital complementar contendo apenas as correções. |
+O | (D) a emissão do recibo de entrega do arquivo digital gera presunção absoluta de veracidade e legitimidade dos créditos fiscais escriturados pelo contribuinte. |
+O | (E) a retificação da EFD pelo contribuinte exige prévia autorização judicial caso o imposto a recolher seja apurado em valor superior ao do arquivo primitivo. |
+I | Você marcou E; gabarito C. A retificação da EFD se dá exclusivamente mediante a transmissão de um novo arquivo completo para substituição integral do arquivo anterior regularmente recebido. Não existe arquivo complementar (remendo) na EFD. Fonte: `MATERIAS/P1 - Auditoria.md:1478-1480` e `Ajuste SINIEF nº 02/2009, cláusula décima terceira, §§ 1º e 2º`. [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]] |
+
+T | 30/10 07:17 · EFD individualizada por estabelecimento, ainda que com contabilidade centralizada |
+MCQ | A respeito das regras de prestação das informações e da abrangência territorial da Escrituração Fiscal Digital (EFD-ICMS/IPI) fixadas no Ajuste SINIEF nº 02/2009, é correto afirmar que: |
+A | (B) o contribuinte com mais de um estabelecimento deve apresentar arquivo da EFD individualizado por estabelecimento, ainda que mantenha apuração ou contabilidade centralizada. |
+O | (A) a empresa que possui matriz e diversas filiais na mesma unidade federada deve gerar um único arquivo da EFD abrangendo todos os seus estabelecimentos. |
+O | (C) as operações de entrada de mercadorias devem ser registradas sob a perspectiva e enquadramento fiscal do fornecedor remetente dos produtos. |
+O | (D) os bens e produtos pertencentes ao declarante que se encontrem temporariamente estocados em posse de terceiros são dispensados de informação na EFD. |
+O | (E) a centralização da EFD em arquivo único pela matriz independe de prévia autorização em Convênio, Protocolo ou regime especial. |
+I | Você marcou A; gabarito B. Causa: chute. Cada estabelecimento (matriz e filiais) gera seu próprio arquivo digital da EFD de forma individualizada, em consonância com o princípio da autonomia dos estabelecimentos no ICMS. Mesmo quando a empresa apura impostos ou mantém contabilidade centralizada, a regra geral exige arquivo separado por estabelecimento. Fonte: `MATERIAS/P1 - Auditoria.md:1443-1445` e `Ajuste SINIEF nº 02/2009, cláusula sexta`. [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]] |
+
+T | 05/11 19:01 · substantivo é obrigatório por norma, não por prudência |
+MCQ | Os procedimentos substantivos para cada classe de transações, saldo de contas e divulgação **significativos** devem ser planejados e executados |
+A | (A) independentemente dos riscos identificados de distorção relevante. |
+O | (B) apenas quando o risco de controle for avaliado como alto. |
+O | (C) apenas na abordagem combinada. |
+O | (D) apenas quando os testes de controle indicarem controles inefetivos. |
+O | (E) apenas quando houver risco significativo. |
+I | Você marcou A (acerto com motivo errado: "princípio…; gabarito A. A obrigação vem da **própria norma de auditoria**, não de um princípio contábil. Prudência é critério de quem **elabora** as demonstrações (a entidade); o auditor segue a NBC TA 330, que manda executar procedimentos substantivos para todo item significativo independentemente dos riscos identificados. O motivo: a avaliação de risco é julgamento e pode falhar, e o controle interno tem limitações; então sempre há uma camada mínima de substantivo. Fonte: cofre `MATERIAS/P1 - Auditoria.md:277` (NBC TA 330, item 18); baseado só na nota (resumo). [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] |
+
+T | 05/11 19:01 · risco maior empurra o substantivo para o fim do período |
+MCQ | Quanto **maior** o risco avaliado de distorção relevante, maior a probabilidade de o auditor executar os procedimentos substantivos |
+A | (D) próximo ao final do período ou no final dele. |
+O | (A) apenas na data intermediária, dispensando o período remanescente. |
+O | (B) antes do planejamento. |
+O | (C) somente por procedimentos analíticos. |
+O | (E) com extensão menor, compensada pelos testes de controle. |
+I | Você marcou B (chute `?`); gabarito D. Causa: chute. Com risco alto, o auditor quer evidência **o mais perto possível da data do balanço**, porque um teste feito no meio do ano deixa um período descoberto em que a distorção pode surgir. Por isso o substantivo vai próximo ou no final do período. Se testar em data intermediária, tem de cobrir o período remanescente. **(B)** nada de auditoria vem antes do planejamento. **(A)** o período remanescente nunca é dispensado. **(C)** e **(E)** vão contra a resposta ao risco alto, que pede evidência mais forte, não menos. Fonte: cofre `MATERIAS/P1 - Auditoria.md:300-302` (NBC TA 330, item 22); baseado só na nota (resumo). [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] |
+
 T | 15/11 17:30 · vouching parte do registro e testa existência |
 MCQ | O auditor seleciona lançamentos de vendas no razão e, para cada um, procura a nota fiscal e o comprovante de entrega. Esse procedimento |
 A | (D) é vouching e verifica a existência das transações registradas. |
@@ -61,14 +97,32 @@ O | (C) confronta os saldos de duas datas para testar a competência. |
 O | (D) parte dos registros contábeis para os documentos e testa a integridade. |
 I | Você marcou B; gabarito E. *Vouching* parte do registro e busca o documento: o lançamento existe de verdade? Testa existência (superavaliação). O caminho inverso, do documento ao registro, é o rastreamento (integridade). **(B)** juntou a direção do rastreamento com a asserção do vouching. Fonte: `MATERIAS/P1 - Auditoria.md:856-857`. [[P1 - Auditoria#Rastreamento × vouching]] |
 
-T | 21/12 14:16 · passivo fictício: confrontar o saldo de Fornecedores com as duplicatas em aberto |
-MCQ | Os passivos fictícios estão associados à falta de escrituração de pagamentos feitos e admitem a presunção de omissão de receitas. Uma maneira de identificar esse artifício é: |
-A | (C) comparar o saldo da conta Fornecedores na data do balanço com as duplicatas que representam esse saldo. |
-O | (A) aplicar testes de subavaliação de passivos e de contas a receber. |
-O | (B) buscar evidências por meio de indagação escrita. |
-O | (D) examinar a documentação de suporte dos registros contábeis do período das demonstrações. |
-O | (E) fazer a conciliação bancária junto com o razão analítico do passivo. |
-I | Você marcou D; gabarito C. Causa: não sabia. Passivo fictício é dívida registrada que não existe (já paga com dinheiro não escriturado). Comparar o saldo de Fornecedores com as **duplicatas em aberto** mostra as já pagas que continuam no passivo. **(D)** é procedimento genérico: a documentação do que foi registrado não revela o pagamento omitido. Fonte: `MATERIAS/P1 - Auditoria.md:2405` · FGV 2023 RFB AFRFB Gerais Q58 (gab. C oficial). [[P1 - Auditoria#Presunção de omissão de receitas (o Bizu marca 💣 os itens mais cobrados)]] |
+T | 26/11 18:13 · circunstâncias externas de negócio pesam no risco inerente |
+MCQ | Circunstâncias externas que dão origem a riscos de negócio podem influenciar o risco |
+A | (C) inerente |
+O | (A) de detecção |
+O | (B) de controle |
+O | (D) de amostragem |
+O | (E) de auditoria, mas não o de distorção relevante |
+I | Você marcou A; gabarito C. O risco inerente é a suscetibilidade da afirmação à distorção **antes** de qualquer controle: vem da natureza da conta e do ambiente da entidade (cálculos complexos, estimativas incertas e circunstâncias externas de negócio, como mercado e regulação). O risco de detecção marcado é do **auditor**: depende só da eficácia dos procedimentos dele, e o ambiente externo da entidade não o move. Fonte: MATERIAS/P1 - Auditoria.md:247 e :221-230 (NBC TA 200/315). [[P1 - Auditoria#2. RISCO DE AUDITORIA]] |
+
+T | 26/11 18:13 · EFD: um arquivo por estabelecimento, mesmo com contabilidade centralizada |
+MCQ | Um contribuinte tem três estabelecimentos no RS e faz a contabilidade de forma centralizada na matriz. Não há Convênio, Protocolo ou Ajuste que preveja inscrição centralizada. A EFD deve ser entregue |
+A | (A) em arquivo individualizado por estabelecimento. |
+O | (B) em arquivo único da matriz, porque a contabilidade é centralizada. |
+O | (C) em arquivo único, se a apuração do ICMS for centralizada. |
+O | (D) em um arquivo por UF, que reúne todos os estabelecimentos. |
+O | (E) apenas pelo estabelecimento de maior faturamento. |
+I | Você marcou D; gabarito A. Causa: chute. A EFD é individualizada por estabelecimento, ainda que a apuração dos impostos ou a contabilidade sejam centralizadas. A exceção é estreita: estabelecimentos na mesma UF quando Convênio, Protocolo ou Ajuste prevê inscrição centralizada (ou Ato COTEPE e regime especial da UF). Sem isso, não existe "arquivo por UF": a marcada D inventou um agrupamento que o Ajuste não prevê. Fonte: MATERIAS/P1 - Auditoria.md:1476 e :1481 (Ajuste SINIEF 02/2009, cl. 6ª). [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]] |
+
+T | 27/11 05:28 · EFD individualizada por estabelecimento mesmo com escrituração centralizada |
+MCQ | Um contribuinte do ICMS gaúcho tem três estabelecimentos, apura o imposto e escritura a contabilidade de forma centralizada na matriz e deixou de entregar a EFD de um período. Pelo Ajuste SINIEF 2/2009 e pela Lei 6.537/73, é correto afirmar: |
+A | (C) A EFD é individualizada por estabelecimento, ainda que a escrituração seja centralizada, e a multa é de 120 UPF-RS por período. |
+O | (A) Basta um arquivo da EFD da matriz, porque a escrituração é centralizada, e a multa é de 120 UPF-RS por período. |
+O | (B) A EFD é individualizada por estabelecimento, e a multa é de 1% das operações, sem valor mínimo. |
+O | (D) A EFD só é individualizada se a apuração for descentralizada, e a multa é de 120 UPF-RS por documento. |
+O | (E) A EFD é individualizada por estabelecimento, e a multa é de 30 UPF-RS por período. |
+I | Você marcou A; gabarito C. A EFD é um arquivo por estabelecimento: centralizar a apuração do imposto ou a contabilidade na matriz não junta os arquivos. A A acertou a multa (120 UPF-RS por período, Lei 6.537/73) e errou só a forma do arquivo. O detalhe que a banca troca é o ainda que: a centralização não afasta a individualização. Fonte: MATERIAS/P1 - Auditoria.md:1476 (Ajuste SINIEF 2/2009); Detalhes/SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md:7899 (Lei 6.537/73, inciso IV, alínea h, da tabela de multas). [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]] |
 
 T | 21/12 16:22 · empréstimo fictício gera juros inexistentes: despesa financeira superavaliada; passivo contingente não se reconhece |
 MCQ | Assinale a opção que indica, respectivamente, um erro que a auditoria do passivo pode constatar e o efeito que esse erro pode gerar: |
@@ -109,3 +163,102 @@ O | (C) inspeção e investigação e confirmação, somente. |
 O | (D) observação e investigação e confirmação, somente. |
 O | (E) inspeção, somente. |
 I | Você marcou A; gabarito B. Causa: não sabia. Para saber se o controle funciona, o auditor interno olha o documento, olha a execução e pergunta a quem sabe: inspeção, observação e investigação e confirmação. A marcada deixou de fora a investigação e confirmação, que é obter informação de pessoas dentro ou fora da entidade. Fonte: MATERIAS/P1 - Auditoria.md:3928-3932; FGV 2022 SEFAZ-AM, Q36. [[P1 - Auditoria#Auditoria Interna;]] |
+
+T | 22/12 22:18 · sem evidência suficiente: ressalva ou abstenção |
+MCQ | Um auditor não obteve evidência suficiente sobre uma afirmação relevante das demonstrações contábeis. Tentou obter evidência adicional e não conseguiu. Diante desse cenário, ele deve |
+A | (D) expressar opinião com ressalva ou abster-se de opinar. |
+O | (A) emitir opinião sem ressalva, com parágrafo de ênfase. |
+O | (B) emitir opinião adversa, em qualquer hipótese. |
+O | (C) aceitar a declaração verbal da administração como evidência. |
+O | (E) desconsiderar a afirmação e concluir sobre as demais. |
+I | Você marcou A; gabarito D. Causa: não sabia. Falta de evidência é limitação ao trabalho do auditor e modifica a opinião: ressalva ou abstenção. **(A)** mantém a opinião limpa, e o parágrafo de ênfase não modifica a opinião: ele só destaca assunto já apresentado ou divulgado. Fonte: `MATERIAS/P1 - Auditoria.md:1085` e `:1100` · PDF Aud. 16, p. 15. [[P1 - Auditoria#Substantivos, suficiência da evidência e documentação (NBC TA 330 R1)]] |
+
+T | 22/12 22:18 · flutuação inesperada: indagar a administração e obter evidência das respostas |
+MCQ | Os procedimentos analíticos revelaram flutuações que diferem significativamente dos valores esperados. O auditor deve **examinar essas diferenças** por meio de |
+A | (E) indagação à administração e obtenção de evidência apropriada para as respostas. |
+O | (A) estudo das relações plausíveis entre os dados obtidos e os valores esperados. |
+O | (B) verificação dos controles originalmente realizados pela entidade. |
+O | (C) reaplicação dos procedimentos analíticos já efetuados. |
+O | (D) confirmação externa, por resposta escrita de terceiro. |
+I | Você marcou A; gabarito E. Causa: não sabia. Achada a flutuação, o auditor pergunta à administração e busca evidência que sustente a resposta. **(A)** descreve o próprio procedimento analítico, que já foi feito e revelou a diferença; não serve para explicá-la. Fonte: `MATERIAS/P1 - Auditoria.md:1127` e `:1003` · `Questoes/Provas/FGV 2022 - SEFAZ-AM - AFTE (Prova II).md`, Q40 (gabarito oficial; letras reordenadas). [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] |
+
+T | 22/12 22:18 · perda não reconhecida superavalia o resultado |
+MCQ | O auditor independente constatou que o resultado de uma sociedade empresária estava superavaliado. **Uma possível causa** é a sociedade não ter |
+A | (B) reconhecido a perda de recuperabilidade de seus ativos intangíveis. |
+O | (A) reconhecido o valor residual de seus imobilizados no cálculo da depreciação. |
+O | (C) reconhecido a reversão da provisão de uma causa julgada a seu favor. |
+O | (D) contabilizado o lucro obtido na venda de um imobilizado. |
+O | (E) reconhecido os dividendos declarados no período. |
+I | Você marcou C; gabarito B. Causa: não sabia. Resultado superavaliado é lucro maior que o real. Isso acontece quando falta registrar uma despesa ou perda, como a de recuperabilidade. **(C)** é o contrário: a reversão da provisão é ganho; sem registrá-la, o resultado fica subavaliado. Fonte: `MATERIAS/P1 - Auditoria.md:2519` · Estratégia Aud. 18, p. 88 (FGV, SEFAZ-ES 2021). [[P1 - Auditoria#Auditoria das contas de resultado — objetivos]] |
+
+T | 22/12 22:18 · risco nas demonstrações como um todo pede respostas gerais |
+MCQ | Um auditor identificou risco disseminado de distorção relevante, que afeta as demonstrações contábeis **como um todo**. Para tratar esse risco, ele deve planejar e implementar |
+A | (E) respostas gerais. |
+O | (A) procedimentos adicionais limitados ao nível das afirmações. |
+O | (B) apenas testes de controle. |
+O | (C) apenas procedimentos analíticos substantivos. |
+O | (D) confirmações externas para todos os saldos. |
+I | Você marcou A; gabarito E. Causa: não sabia. Risco disseminado é o que se espalha por muitas afirmações, em vez de ficar em uma conta. Ele pede respostas gerais, como mudar equipe, supervisão e imprevisibilidade. **(A)** é a resposta ao risco localizado no nível das afirmações. Fonte: `MATERIAS/P1 - Auditoria.md:1028`, `:1035` e `:1042` · PDF Aud. 16, p. 10–12 e 24–25. [[P1 - Auditoria#Respostas gerais e procedimentos adicionais (NBC TA 330 R1, itens 5 e 6)]] |
+
+T | 22/12 22:18 · risco não resultante da amostragem inclui não reconhecer distorção ou desvio |
+MCQ | Avalie se os **riscos não resultantes da amostragem** incluem:
+I. uso de procedimentos de auditoria não apropriados.
+II. interpretação errônea da evidência de auditoria.
+III. não reconhecimento de uma distorção ou de um desvio.
+Está correto o que se indica em |
+A | (E) I, II e III. |
+O | (A) I, somente. |
+O | (B) I e II, somente. |
+O | (C) I e III, somente. |
+O | (D) II e III, somente. |
+I | Você marcou B; gabarito E. Causa: não sabia. O risco não resultante da amostragem é chegar a uma conclusão errada por qualquer razão que não seja a amostra: procedimento inadequado, evidência mal interpretada ou distorção que estava ali e não foi reconhecida. **(B)** deixa de fora a III, que é falha do auditor diante do item examinado, não da seleção da amostra. Fonte: `MATERIAS/P1 - Auditoria.md:1508` e `:1551` · Estratégia Aud. 6, p. 95 (FGV, Pref. São José dos Campos 2024). [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] |
+
+T | 22/12 22:18 · controle sem alteração: testar ao menos uma vez a cada três auditorias |
+MCQ | Um auditor pretende usar evidência, obtida em auditoria anterior, sobre um controle que **não sofreu alteração** e que **não se refere a risco significativo**. Nesse caso, ele deve testar o controle |
+A | (A) pelo menos uma vez a cada três auditorias. |
+O | (B) pelo menos uma vez a cada cinco auditorias. |
+O | (C) em todas as auditorias, sem exceção. |
+O | (D) apenas se os procedimentos substantivos detectarem distorção. |
+O | (E) uma única vez, enquanto não houver alteração. |
+I | Você marcou D; gabarito A. Causa: não sabia. A evidência antiga pode ser reaproveitada, mas tem validade: o controle é testado pelo menos uma vez a cada três auditorias. **(D)** condiciona o teste à distorção achada pelos substantivos, mas a ausência de distorção não prova que o controle é efetivo. Fonte: `MATERIAS/P1 - Auditoria.md:1057`, `:1059` e `:1067` · PDF Aud. 16, p. 13–14. [[P1 - Auditoria#Testes de controle: quando, como e reaproveitamento (NBC TA 330 R1)]] |
+
+T | 22/12 23:24 · condição operacional é intenção de liquidar; financiamento é financeiro |
+MCQ | Assinale a opção que indica **condição operacional** que pode levantar dúvida significativa quanto à continuidade da entidade. |
+A | (A) Intenção da administração de liquidar a entidade. |
+O | (B) Indicativos de retirada de suporte financeiro por credores. |
+O | (C) Fluxos de caixa operacionais negativos em demonstrações históricas ou prospectivas. |
+O | (D) Mudança nas condições de pagamento a fornecedores, de a prazo para à vista. |
+O | (E) Incapacidade de obter financiamento para novos produtos essenciais. |
+I | Você marcou E; gabarito A. Causa: não sabia. Condição operacional trata do negócio em si: decisão da administração, pessoas-chave, mercado, suprimentos. A intenção de liquidar a entidade é desse grupo. **(E)** fala de financiamento, isto é, de dinheiro: é condição financeira, ainda que cite produtos. Fonte: `MATERIAS/P1 - Auditoria.md:3536`, `:3550` e `:3553` · Estratégia Aud. 12, p. 18 (FGV, Funsaúde-CE 2021). [[P1 - Auditoria#- Continuidade Normal das Atividades da Entidade;]] |
+
+T | 22/12 23:24 · sem atribuição da UF, vale o perfil A |
+MCQ | A administração tributária do Estado Delta **não atribuiu perfil** de apresentação da EFD a um estabelecimento. Nesse caso, o contribuinte deve |
+A | (E) seguir o leiaute do perfil A. |
+O | (A) escolher livremente entre os perfis A, B e C. |
+O | (B) adotar o perfil B, de informações sintéticas. |
+O | (C) adotar o perfil C, o mais sintético. |
+O | (D) aguardar a atribuição, sem transmitir o arquivo. |
+I | Você marcou B; gabarito E. Causa: não sabia. Quem atribui o perfil é a UF. Se ela silencia, vale o perfil A, o mais detalhado. **(B)** troca o residual pelo perfil sintético, que só se usa quando a UF o atribui. Fonte: `MATERIAS/P1 - Auditoria.md:3092` e `:3099` · Ajuste SINIEF 02/2009, cl. 5ª, p. 4. [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]] |
+
+T | 22/12 23:24 · risco é não atingir o objetivo dos trabalhos |
+MCQ | A análise dos riscos da Auditoria Interna deve ser feita na fase de planejamento dos trabalhos. Eles estão relacionados à **possibilidade de** |
+A | (E) não se atingir, de forma satisfatória, o objetivo dos trabalhos. |
+O | (A) não detectar casos de fraude e erros. |
+O | (B) encontrar resistência por parte dos funcionários. |
+O | (C) estar em desacordo com a opinião do auditor externo. |
+O | (D) elaborar relatório que não condiz com a realidade da entidade. |
+I | Você marcou A; gabarito E. Causa: não sabia. Na auditoria interna, o risco é não atingir, de forma satisfatória, o objetivo dos trabalhos. O conceito é amplo, porque o trabalho pode ter vários objetivos. **(A)** restringe o risco a fraude e erro, que são só uma parte do que se examina. Fonte: `MATERIAS/P1 - Auditoria.md:3911` · Estratégia Aud. 2, p. 25 e 136 (FGV, Pref. Manaus 2021). [[P1 - Auditoria#Riscos da auditoria interna (NBC TI 01, 12.2.2)]] |
+
+T | 22/12 23:24 · registro 0000 é obrigatório mesmo sem movimento |
+MCQ | Analise as afirmativas a seguir, sobre os registros da EFD-ICMS/IPI.
+I. O registro 0000, de abertura do arquivo, é dispensado nos meses sem movimento.
+II. Os registros 0150 e 0200 têm natureza cadastral e identificam, respectivamente, os participantes e os itens.
+III. O registro C100 escritura o documento fiscal, e o C170 detalha os seus itens.
+IV. A NF-e já autorizada dispensa, por si só, a escrituração detalhada na EFD.
+**Está correto apenas o que se afirma em** |
+A | (B) II e III. |
+O | (A) I e II. |
+O | (C) III e IV. |
+O | (D) I, II e III. |
+O | (E) II, III e IV. |
+I | Você marcou D; gabarito B. Causa: não sabia. O registro 0000 abre o arquivo e identifica o contribuinte e o período. Por isso é obrigatório em toda EFD transmitida, inclusive sem movimentação. **(D)** aceita a I, que inventa uma dispensa nos meses sem movimento. Fonte: `MATERIAS/P1 - Auditoria.md:3206` e `:3208` · `FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)`, Q80 (gabarito oficial) · `FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)`, Q52, item I. A obrigatoriedade sem movimento não está no texto da nota. [[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros]] |

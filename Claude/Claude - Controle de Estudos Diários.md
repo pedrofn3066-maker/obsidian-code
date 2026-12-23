@@ -46,6 +46,26 @@ tags:
 >   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
 >   * **Assunto:** os testes de observância têm três procedimentos (lote P5 da /slot S4).
 >   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
+>   * **Assunto:** risco não resultante da amostragem inclui não reconhecer distorção ou desvio (lote P8 da /slot S6).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** controle sem alteração: testar ao menos uma vez a cada três auditorias (lote P8 da /slot S6).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** perda não reconhecida superavalia o resultado (lote P8 da /slot S6).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** risco nas demonstrações como um todo pede respostas gerais (lote P8 da /slot S6).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** sem evidência suficiente: ressalva ou abstenção (lote P8 da /slot S6).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** flutuação inesperada: indagar a administração e obter evidência das respostas (lote P8 da /slot S6).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** risco é não atingir o objetivo dos trabalhos (lote P9 da /slot S6).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** registro 0000 é obrigatório mesmo sem movimento (lote P9 da /slot S6).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** condição operacional é intenção de liquidar; financiamento é financeiro (lote P9 da /slot S6).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+>   * **Assunto:** sem atribuição da UF, vale o perfil A (lote P9 da /slot S6).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Contabilidade Avançada e de Custos|P2 - Contabilidade Avançada e de Custos]]
 >   * **Assunto:** custo de transação já está dentro da taxa efetiva (lote P3 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Contabilidade Avançada e de Custos (análise enxuta).

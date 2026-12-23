@@ -41,6 +41,162 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P1 - Auditoria#Auditoria Interna;]] — MATERIAS/P1 - Auditoria.md:3928-3932; FGV 2022 SEFAZ-AM, Q36
 
+> [!question]- 22/12/2026 · P1 - Auditoria · risco não resultante da amostragem inclui não reconhecer distorção ou desvio (análise enxuta do lote P8 da /slot S6)
+> **Explicação do Tutor:**
+> Pergunte: se eu testasse 100% dos itens, o erro ainda poderia acontecer?
+> Se sim, é ==risco não resultante da amostragem==.
+> São três exemplos: procedimento inadequado, evidência mal interpretada e distorção não reconhecida.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Risco | De onde vem |
+> > | --- | --- |
+> > | de amostragem | a amostra não representa a população |
+> > | não resultante da amostragem | falha no procedimento, na interpretação ou no reconhecimento |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]] — `MATERIAS/P1 - Auditoria.md:1508` e `:1551` · Estratégia Aud. 6, p. 95 (FGV, Pref. São José dos Campos 2024)
+
+> [!question]- 22/12/2026 · P1 - Auditoria · controle sem alteração: testar ao menos uma vez a cada três auditorias (análise enxuta do lote P8 da /slot S6)
+> **Explicação do Tutor:**
+> Mudou ou cobre risco significativo: ==teste agora==.
+> Não mudou e não cobre: ==1 vez a cada 3 auditorias==.
+> Substantivo sem distorção não comprova o controle.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação do controle | Quando testar |
+> > | --- | --- |
+> > | houve alteração | na auditoria corrente |
+> > | cobre risco significativo | no período corrente |
+> > | sem alteração e sem risco significativo | ao menos 1 vez a cada 3 auditorias |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Testes de controle: quando, como e reaproveitamento (NBC TA 330 R1)]] — `MATERIAS/P1 - Auditoria.md:1057`, `:1059` e `:1067` · PDF Aud. 16, p. 13–14
+
+> [!question]- 22/12/2026 · P1 - Auditoria · perda não reconhecida superavalia o resultado (análise enxuta do lote P8 da /slot S6)
+> **Explicação do Tutor:**
+> Faça duas perguntas: o item omitido é ==ganho ou perda==? Ele passa pelo resultado?
+> Omitir perda aumenta o lucro; omitir ganho diminui.
+> Dividendo é destinação do lucro e não altera o resultado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | O que faltou registrar | Efeito no resultado |
+> > | --- | --- |
+> > | perda de recuperabilidade | superavaliado |
+> > | reversão de provisão | subavaliado |
+> > | lucro na venda de imobilizado | subavaliado |
+> > | valor residual (depreciação maior) | subavaliado |
+> > | dividendos | nenhum |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Auditoria das contas de resultado — objetivos]] — `MATERIAS/P1 - Auditoria.md:2519` · Estratégia Aud. 18, p. 88 (FGV, SEFAZ-ES 2021)
+
+> [!question]- 22/12/2026 · P1 - Auditoria · risco nas demonstrações como um todo pede respostas gerais (análise enxuta do lote P8 da /slot S6)
+> **Explicação do Tutor:**
+> Disseminado quer dizer espalhado: atinge as demonstrações como um todo.
+> Risco ==espalhado pede postura== (respostas gerais); risco ==localizado pede procedimento== (adicionais).
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Nível do risco | Resposta |
+> > | --- | --- |
+> > | demonstrações como um todo | respostas gerais |
+> > | afirmações (conta, transação, divulgação) | procedimentos adicionais |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Respostas gerais e procedimentos adicionais (NBC TA 330 R1, itens 5 e 6)]] — `MATERIAS/P1 - Auditoria.md:1028`, `:1035` e `:1042` · PDF Aud. 16, p. 10–12 e 24–25
+
+> [!question]- 22/12/2026 · P1 - Auditoria · sem evidência suficiente: ressalva ou abstenção (análise enxuta do lote P8 da /slot S6)
+> **Explicação do Tutor:**
+> Sem evidência, o auditor ==não pode dar opinião limpa==.
+> Ressalva ou abstenção; a opinião adversa pressupõe distorção constatada, não falta de evidência.
+> Ênfase só chama atenção para algo já divulgado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Situação | Saída |
+> > | --- | --- |
+> > | falta evidência suficiente | ressalva ou abstenção |
+> > | assunto divulgado e fundamental à compreensão | parágrafo de ênfase |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Substantivos, suficiência da evidência e documentação (NBC TA 330 R1)]] — `MATERIAS/P1 - Auditoria.md:1085` e `:1100` · PDF Aud. 16, p. 15
+
+> [!question]- 22/12/2026 · P1 - Auditoria · flutuação inesperada: indagar a administração e obter evidência das respostas (análise enxuta do lote P8 da /slot S6)
+> **Explicação do Tutor:**
+> O analítico ==acha== a diferença; a indagação ==explica==.
+> A resposta da administração sozinha não basta: precisa de evidência que a sustente.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Etapa | O que se faz |
+> > | --- | --- |
+> > | procedimento analítico | estuda relações plausíveis e acha a flutuação |
+> > | investigação | indaga a administração e obtém evidência das respostas |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]] — `MATERIAS/P1 - Auditoria.md:1127` e `:1003` · `Questoes/Provas/FGV 2022 - SEFAZ-AM - AFTE (Prova II).md`, Q40 (gabarito oficial; letras reordenadas)
+
+> [!question]- 22/12/2026 · P1 - Auditoria · risco é não atingir o objetivo dos trabalhos (análise enxuta do lote P9 da /slot S6)
+> **Explicação do Tutor:**
+> Risco da auditoria interna = ==não cumprir o objetivo do trabalho==.
+> Risco da independente = opinião inadequada.
+> Fraude e erro são assunto do exame, não a definição do risco.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Auditoria | Risco |
+> > | --- | --- |
+> > | interna | não atingir o objetivo dos trabalhos |
+> > | independente | opinião inadequada sobre demonstrações com distorção relevante |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#Riscos da auditoria interna (NBC TI 01, 12.2.2)]] — `MATERIAS/P1 - Auditoria.md:3911` · Estratégia Aud. 2, p. 25 e 136 (FGV, Pref. Manaus 2021)
+
+> [!question]- 22/12/2026 · P1 - Auditoria · registro 0000 é obrigatório mesmo sem movimento (análise enxuta do lote P9 da /slot S6)
+> **Explicação do Tutor:**
+> O 0000 é a ==capa do arquivo==: sem ela não há EFD, mesmo no mês sem operação.
+> 0150 = participantes; 0200 = itens; C100 = nota; C170 = itens da nota.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Registro | Função |
+> > | --- | --- |
+> > | 0000 | abertura: contribuinte e período |
+> > | 0150 | cadastro de participantes |
+> > | 0200 | cadastro de itens |
+> > | C100 | documento fiscal |
+> > | C170 | itens do documento |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros]] — `MATERIAS/P1 - Auditoria.md:3206` e `:3208` · `FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)`, Q80 (gabarito oficial) · `FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)`, Q52, item I. A obrigatoriedade sem movimento não está no texto da nota
+
+> [!question]- 22/12/2026 · P1 - Auditoria · condição operacional é intenção de liquidar; financiamento é financeiro (análise enxuta do lote P9 da /slot S6)
+> **Explicação do Tutor:**
+> Pergunte do que a frase trata: ==dinheiro ou negócio==?
+> Financiamento, credor, pagamento e fluxo de caixa: financeira.
+> Liquidar, perder gente, mercado ou suprimento: operacional.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Financeira (dinheiro) | Operacional (negócio) |
+> > | --- | --- |
+> > | credor retira suporte | intenção de liquidar a entidade |
+> > | fluxo de caixa negativo | perda de pessoal-chave |
+> > | fornecedor passa a exigir à vista | perda de mercado ou cliente importante |
+> > | falta de financiamento | escassez de suprimentos |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#- Continuidade Normal das Atividades da Entidade;]] — `MATERIAS/P1 - Auditoria.md:3536`, `:3550` e `:3553` · Estratégia Aud. 12, p. 18 (FGV, Funsaúde-CE 2021)
+
+> [!question]- 22/12/2026 · P1 - Auditoria · sem atribuição da UF, vale o perfil A (análise enxuta do lote P9 da /slot S6)
+> **Explicação do Tutor:**
+> A UF atribui o perfil.
+> Na omissão, o Fisco recebe ==mais== informação, não menos: ==perfil A==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Perfil | Detalhe |
+> > | --- | --- |
+> > | A | mais detalhado; é o residual |
+> > | B | sintético |
+> > | C | mais sintético que o B |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]] — `MATERIAS/P1 - Auditoria.md:3092` e `:3099` · Ajuste SINIEF 02/2009, cl. 5ª, p. 4
+
 ### 21/12
 
 > [!question]- 21/12/2026 · P1 - Auditoria · seleção ao acaso não serve à amostragem estatística; bloco em geral inadequado (análise enxuta do lote R2 da /revisao)

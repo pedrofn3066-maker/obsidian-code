@@ -32,7 +32,7 @@ tags:
 
 ### 22/12
 
-> [!calendar]- 📅 22/12/2026 (3 dúvidas · clique para expandir)
+> [!calendar]- 📅 22/12/2026 (13 dúvidas · clique para expandir)
 > > [!question]- 22/12 12:24 · Auditoria · Treino de testes de corte pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — custo do período pede analíticos e corte, não inspeção nem circularização
 > > Para obter evidência sobre a **integridade dos custos de produção** alocados no período aos produtos acabados, um auditor listou: I. procedimentos analíticos; II. inspeção física dos estoques; III. circularização de fornecedores de matérias-primas; IV. teste de corte do custo dos produtos acabados. São adequados a esse objetivo **apenas**
 > >
@@ -106,6 +106,311 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P1 - Auditoria#Auditoria Interna;]]
 > > > **Fonte:** MATERIAS/P1 - Auditoria.md:3928-3932; FGV 2022 SEFAZ-AM, Q36
+>
+> > [!question]- 22/12 22:18 · Auditoria · Treino de amostragem pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — risco não resultante da amostragem inclui não reconhecer distorção ou desvio
+> > Avalie se os **riscos não resultantes da amostragem** incluem:
+> > I. uso de procedimentos de auditoria não apropriados.
+> > II. interpretação errônea da evidência de auditoria.
+> > III. não reconhecimento de uma distorção ou de um desvio.
+> > Está correto o que se indica em
+> >
+> > (A) I, somente.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">I e II, somente.</mark>
+> > (C) I e III, somente.
+> > (D) II e III, somente.
+> > (E) <mark style="background:#affad1">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O risco não resultante da amostragem é chegar a uma ==conclusão errada por qualquer razão que não seja a amostra==: procedimento inadequado, evidência mal interpretada ou distorção que estava ali e não foi reconhecida.
+> > > **(B)** deixa de fora a III, que é <span class="g-cond">falha do auditor diante do item examinado</span>, não da seleção da amostra.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Risco | De onde vem |
+> > > | --- | --- |
+> > > | de amostragem | a amostra não representa a população |
+> > > | não resultante da amostragem | falha no procedimento, na interpretação ou no reconhecimento |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Não reconhecer a distorção parece problema da amostra, mas o item foi examinado e o erro passou.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Conceitos, Risco de Amostragem e Tamanho da Amostra (NBC TA 530)]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:1508` e `:1551` · Estratégia Aud. 6, p. 95 (FGV, Pref. São José dos Campos 2024)
+>
+> > [!question]- 22/12 22:18 · Auditoria · Treino de testes de controle pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — controle sem alteração: testar ao menos uma vez a cada três auditorias
+> > Um auditor pretende usar evidência, obtida em auditoria anterior, sobre um controle que **não sofreu alteração** e que **não se refere a risco significativo**. Nesse caso, ele deve testar o controle
+> >
+> > (A) <mark style="background:#affad1">pelo menos uma vez a cada três auditorias.</mark>
+> > (B) pelo menos uma vez a cada cinco auditorias.
+> > (C) em todas as auditorias, sem exceção.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">apenas se os procedimentos substantivos detectarem distorção.</mark>
+> > (E) uma única vez, enquanto não houver alteração.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A evidência antiga pode ser reaproveitada, mas tem validade: o controle é testado <span class="g-prazo">==pelo menos uma vez a cada três auditorias==</span>.
+> > > **(D)** condiciona o teste à distorção achada pelos substantivos, mas a ausência de distorção não prova que o controle é efetivo.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação do controle | Quando testar |
+> > > | --- | --- |
+> > > | houve alteração | na auditoria corrente |
+> > > | cobre risco significativo | no período corrente |
+> > > | sem alteração e sem risco significativo | ao menos 1 vez a cada 3 auditorias |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca três por dois ou cinco, ou faz o teste depender dos substantivos.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Testes de controle: quando, como e reaproveitamento (NBC TA 330 R1)]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:1057`, `:1059` e `:1067` · PDF Aud. 16, p. 13–14
+>
+> > [!question]- 22/12 22:18 · Auditoria · Treino de contas de resultado pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — perda não reconhecida superavalia o resultado
+> > O auditor independente constatou que o resultado de uma sociedade empresária estava superavaliado. **Uma possível causa** é a sociedade não ter
+> >
+> > (A) reconhecido o valor residual de seus imobilizados no cálculo da depreciação.
+> > (B) <mark style="background:#affad1">reconhecido a perda de recuperabilidade de seus ativos intangíveis.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">reconhecido a reversão da provisão de uma causa julgada a seu favor.</mark>
+> > (D) contabilizado o lucro obtido na venda de um imobilizado.
+> > (E) reconhecido os dividendos declarados no período.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Resultado superavaliado é lucro maior que o real. Isso acontece quando ==falta registrar uma despesa ou perda==, como a de recuperabilidade.
+> > > **(C)** é o contrário: a reversão da provisão é <span class="g-cond">ganho</span>; sem registrá-la, o resultado fica subavaliado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | O que faltou registrar | Efeito no resultado |
+> > > | --- | --- |
+> > > | perda de recuperabilidade | superavaliado |
+> > > | reversão de provisão | subavaliado |
+> > > | lucro na venda de imobilizado | subavaliado |
+> > > | valor residual (depreciação maior) | subavaliado |
+> > > | dividendos | nenhum |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Todas as alternativas são omissões; decida primeiro se o omitido é ganho ou perda.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Auditoria das contas de resultado — objetivos]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:2519` · Estratégia Aud. 18, p. 88 (FGV, SEFAZ-ES 2021)
+>
+> > [!question]- 22/12 22:18 · Auditoria · Treino de resposta aos riscos pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — risco nas demonstrações como um todo pede respostas gerais
+> > Um auditor identificou risco disseminado de distorção relevante, que afeta as demonstrações contábeis **como um todo**. Para tratar esse risco, ele deve planejar e implementar
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">procedimentos adicionais limitados ao nível das afirmações.</mark>
+> > (B) apenas testes de controle.
+> > (C) apenas procedimentos analíticos substantivos.
+> > (D) confirmações externas para todos os saldos.
+> > (E) <mark style="background:#affad1">respostas gerais.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Risco disseminado é o que se espalha por muitas afirmações, em vez de ficar em uma conta. Ele pede ==respostas gerais==, como mudar equipe, supervisão e imprevisibilidade.
+> > > **(A)** é a resposta ao risco localizado no <span class="g-cond">nível das afirmações</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Nível do risco | Resposta |
+> > > | --- | --- |
+> > > | demonstrações como um todo | respostas gerais |
+> > > | afirmações (conta, transação, divulgação) | procedimentos adicionais |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Trocar respostas gerais por procedimentos adicionais.
+> >
+> > > [!quote]- 📜 Texto literal — NBC TA 330 (R1), item 5
+> > > O auditor deve planejar e implementar respostas gerais para tratar dos riscos avaliados de distorção relevante no nível das demonstrações contábeis.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Respostas gerais e procedimentos adicionais (NBC TA 330 R1, itens 5 e 6)]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:1028`, `:1035` e `:1042` · PDF Aud. 16, p. 10–12 e 24–25
+>
+> > [!question]- 22/12 22:18 · Auditoria · Treino de suficiência da evidência pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — sem evidência suficiente: ressalva ou abstenção
+> > Um auditor não obteve evidência suficiente sobre uma afirmação relevante das demonstrações contábeis. Tentou obter evidência adicional e não conseguiu. Diante desse cenário, ele deve
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">emitir opinião sem ressalva, com parágrafo de ênfase.</mark>
+> > (B) emitir opinião adversa, em qualquer hipótese.
+> > (C) aceitar a declaração verbal da administração como evidência.
+> > (D) <mark style="background:#affad1">expressar opinião com ressalva ou abster-se de opinar.</mark>
+> > (E) desconsiderar a afirmação e concluir sobre as demais.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Falta de evidência é limitação ao trabalho do auditor e modifica a opinião: ==ressalva ou abstenção==.
+> > > **(A)** mantém a opinião limpa, e o parágrafo de ênfase <span class="g-cond">não modifica a opinião</span>: ele só destaca assunto já apresentado ou divulgado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Situação | Saída |
+> > > | --- | --- |
+> > > | falta evidência suficiente | ressalva ou abstenção |
+> > > | assunto divulgado e fundamental à compreensão | parágrafo de ênfase |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ênfase não substitui ressalva.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Substantivos, suficiência da evidência e documentação (NBC TA 330 R1)]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:1085` e `:1100` · PDF Aud. 16, p. 15
+>
+> > [!question]- 22/12 22:18 · Auditoria · Treino de procedimentos analíticos pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — flutuação inesperada: indagar a administração e obter evidência das respostas
+> > Os procedimentos analíticos revelaram flutuações que diferem significativamente dos valores esperados. O auditor deve **examinar essas diferenças** por meio de
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">estudo das relações plausíveis entre os dados obtidos e os valores esperados.</mark>
+> > (B) verificação dos controles originalmente realizados pela entidade.
+> > (C) reaplicação dos procedimentos analíticos já efetuados.
+> > (D) confirmação externa, por resposta escrita de terceiro.
+> > (E) <mark style="background:#affad1">indagação à administração e obtenção de evidência apropriada para as respostas.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Achada a flutuação, o auditor ==pergunta à administração e busca evidência que sustente a resposta==.
+> > > **(A)** descreve o próprio procedimento analítico, <span class="g-cond">que já foi feito</span> e revelou a diferença; não serve para explicá-la.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Etapa | O que se faz |
+> > > | --- | --- |
+> > > | procedimento analítico | estuda relações plausíveis e acha a flutuação |
+> > > | investigação | indaga a administração e obtém evidência das respostas |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa com a definição do procedimento parece certa, mas responde a outra pergunta.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Testes e Procedimentos em Auditoria;]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:1127` e `:1003` · `Questoes/Provas/FGV 2022 - SEFAZ-AM - AFTE (Prova II).md`, Q40 (gabarito oficial; letras reordenadas)
+>
+> > [!question]- 22/12 23:24 · Auditoria · Treino de riscos da auditoria interna pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — risco é não atingir o objetivo dos trabalhos
+> > A análise dos riscos da Auditoria Interna deve ser feita na fase de planejamento dos trabalhos. Eles estão relacionados à **possibilidade de**
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">não detectar casos de fraude e erros.</mark>
+> > (B) encontrar resistência por parte dos funcionários.
+> > (C) estar em desacordo com a opinião do auditor externo.
+> > (D) elaborar relatório que não condiz com a realidade da entidade.
+> > (E) <mark style="background:#affad1">não se atingir, de forma satisfatória, o objetivo dos trabalhos.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Na auditoria interna, o risco é ==não atingir, de forma satisfatória, o objetivo dos trabalhos==. O conceito é amplo, porque o trabalho pode ter vários objetivos.
+> > > **(A)** restringe o risco a <span class="g-cond">fraude e erro</span>, que são só uma parte do que se examina.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Auditoria | Risco |
+> > > | --- | --- |
+> > > | interna | não atingir o objetivo dos trabalhos |
+> > > | independente | opinião inadequada sobre demonstrações com distorção relevante |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa sobre fraude parece natural, mas é restrita demais.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#Riscos da auditoria interna (NBC TI 01, 12.2.2)]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:3911` · Estratégia Aud. 2, p. 25 e 136 (FGV, Pref. Manaus 2021)
+>
+> > [!question]- 22/12 23:24 · Auditoria · Treino de registros da EFD pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — registro 0000 é obrigatório mesmo sem movimento
+> > Analise as afirmativas a seguir, sobre os registros da EFD-ICMS/IPI.
+> > I. O registro 0000, de abertura do arquivo, é dispensado nos meses sem movimento.
+> > II. Os registros 0150 e 0200 têm natureza cadastral e identificam, respectivamente, os participantes e os itens.
+> > III. O registro C100 escritura o documento fiscal, e o C170 detalha os seus itens.
+> > IV. A NF-e já autorizada dispensa, por si só, a escrituração detalhada na EFD.
+> > **Está correto apenas o que se afirma em**
+> >
+> > (A) I e II.
+> > (B) <mark style="background:#affad1">II e III.</mark>
+> > (C) III e IV.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e III.</mark>
+> > (E) II, III e IV.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O registro 0000 abre o arquivo e identifica o contribuinte e o período. Por isso é ==obrigatório em toda EFD transmitida, inclusive sem movimentação==.
+> > > **(D)** aceita a I, que inventa uma <span class="g-cond">dispensa nos meses sem movimento</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Registro | Função |
+> > > | --- | --- |
+> > > | 0000 | abertura: contribuinte e período |
+> > > | 0150 | cadastro de participantes |
+> > > | 0200 | cadastro de itens |
+> > > | C100 | documento fiscal |
+> > > | C170 | itens do documento |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Sem movimento não quer dizer sem arquivo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:3206` e `:3208` · `FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)`, Q80 (gabarito oficial) · `FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)`, Q52, item I. A obrigatoriedade sem movimento não está no texto da nota
+>
+> > [!question]- 22/12 23:24 · Auditoria · Treino de continuidade operacional pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — condição operacional é intenção de liquidar; financiamento é financeiro
+> > Assinale a opção que indica **condição operacional** que pode levantar dúvida significativa quanto à continuidade da entidade.
+> >
+> > (A) <mark style="background:#affad1">Intenção da administração de liquidar a entidade.</mark>
+> > (B) Indicativos de retirada de suporte financeiro por credores.
+> > (C) Fluxos de caixa operacionais negativos em demonstrações históricas ou prospectivas.
+> > (D) Mudança nas condições de pagamento a fornecedores, de a prazo para à vista.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Incapacidade de obter financiamento para novos produtos essenciais.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Condição operacional trata do ==negócio em si==: decisão da administração, pessoas-chave, mercado, suprimentos. A intenção de liquidar a entidade é desse grupo.
+> > > **(E)** fala de <span class="g-cond">financiamento</span>, isto é, de dinheiro: é condição financeira, ainda que cite produtos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Financeira (dinheiro) | Operacional (negócio) |
+> > > | --- | --- |
+> > > | credor retira suporte | intenção de liquidar a entidade |
+> > > | fluxo de caixa negativo | perda de pessoal-chave |
+> > > | fornecedor passa a exigir à vista | perda de mercado ou cliente importante |
+> > > | falta de financiamento | escassez de suprimentos |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: terceira vez nesta questão (29/09, 06/10 e 22/12), sempre marcando um item financeiro.
+> >
+> > > [!tip] 💡 Macete
+> > > Tem dinheiro, dívida ou crédito na frase? Financeira.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#- Continuidade Normal das Atividades da Entidade;]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:3536`, `:3550` e `:3553` · Estratégia Aud. 12, p. 18 (FGV, Funsaúde-CE 2021)
+>
+> > [!question]- 22/12 23:24 · Auditoria · Treino de perfil da EFD pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — sem atribuição da UF, vale o perfil A
+> > A administração tributária do Estado Delta **não atribuiu perfil** de apresentação da EFD a um estabelecimento. Nesse caso, o contribuinte deve
+> >
+> > (A) escolher livremente entre os perfis A, B e C.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">adotar o perfil B, de informações sintéticas.</mark>
+> > (C) adotar o perfil C, o mais sintético.
+> > (D) aguardar a atribuição, sem transmitir o arquivo.
+> > (E) <mark style="background:#affad1">seguir o leiaute do perfil A.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Quem atribui o perfil é a UF. Se ela silencia, vale o ==perfil A, o mais detalhado==.
+> > > **(B)** troca o residual pelo perfil <span class="g-cond">sintético</span>, que só se usa quando a UF o atribui.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Perfil | Detalhe |
+> > > | --- | --- |
+> > > | A | mais detalhado; é o residual |
+> > > | B | sintético |
+> > > | C | mais sintético que o B |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O silêncio da UF não alivia: leva ao perfil com mais informação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]]
+> > > **Fonte:** `MATERIAS/P1 - Auditoria.md:3092` e `:3099` · Ajuste SINIEF 02/2009, cl. 5ª, p. 4
 
 ### 21/12
 
