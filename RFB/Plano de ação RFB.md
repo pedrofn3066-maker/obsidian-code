@@ -9,6 +9,31 @@ atualizado: 2026-12-22
 
 Ordem de trabalho da migração SEFAZ-RS (FCC) → RFB (FGV). Painel em [[RFB]].
 
+## Fechar o peso 2 até 21/02/2027 (aprovado em 23/12/2026)
+
+**Fechado** = todo item do edital de peso 2 com questão respondida e todo tópico que a FGV já cobrou treinado. Dominar tudo não cabe: há 659 tópicos de peso 2 nunca treinados, e a revisão deles passaria de 1.000 questões por semana (estimativa; hoje são cerca de 850 no total). Situação e ritmo por semana (14 dias) em [[Edital verticalizado]], números de 22/12/2026.
+
+| Matéria | Itens sem questão | Ritmo/semana | Fechar até |
+| --- | ---: | ---: | --- |
+| Comércio Internacional | 26 | 15,0 | 10/01 |
+| Contabilidade | 5 | 0,0 | 10/01 |
+| Auditoria | 4 | 0,5 | 10/01 |
+| Legislação Aduaneira | 61 | 15,5 | 31/01 |
+| Direito Previdenciário | 29 | 4,5 | 31/01 |
+| Direito Tributário e Reforma | 16 | 0,0 | 31/01 |
+| Legislação Tributária Federal | 64 | 3,0 | 09/02 |
+
+- [ ] **24/12 a 10/01:** fechar Comércio Internacional, Contabilidade e Auditoria; Tributária Federal e Aduaneira com 8 a 9 itens por semana cada.
+- [ ] **11/01 a 31/01:** fechar Aduaneira, Previdenciário e Tributário.
+- [ ] **01/02 a 09/02:** terminar Tributária Federal. Depois disso, nenhum tópico novo.
+- [ ] **10/02 a 21/02:** só reforço dos pontos fracos.
+- [ ] **22/02 até a prova:** revisão, simulados e discursivas.
+- [ ] Ao longo das três primeiras etapas: os 107 tópicos já cobrados pela FGV e nunca treinados (Contabilidade 50, Direito Tributário e Reforma 20, Auditoria 19, Tributária Federal 11, Aduaneira 5, Comércio Internacional 2).
+
+**Grade:** desde 23/12/2026, terça S4 é de Tributária Federal e quinta S4 é de Previdenciário, no lugar de Economia e Finanças Públicas (sem slot fixo).
+
+**VINTEUM RFB (chega em 24/12/2026):** originais em `inbox/RFB/Vinteum/`; comparar com o edital e as notas e separar em novo, melhora, repetido ou fora do edital; tabela aprovada antes de gravar; origem marcada (arquivo e página) e fora de `Detalhes/Divulgação/Reescrita/`. Prioridade: Tributária Federal, Aduaneira, Comércio Internacional e Previdenciário. Limite: 2 horas do Pedro por semana, fora dos slots; nada novo depois de 31/01, salvo mudança de lei.
+
 ## O que falta (situação em 13/12/2026)
 
 Fichas por disciplina (`status: fichado` / total em `RFB/<disciplina>/`): **182 de 182 fichadas (100% nas 19 pastas)** (contagem pelo frontmatter em 19/12/2026; eram 192 em 13/12, e as 10 fichas de Contabilidade Pública saíram do cofre em 18/12/2026 com a CASP, que ficou fora do edital, na tag `arquivo-pre-rfb`). As 161 do Estratégia absorvidas até 13/12 e as **31 fichas** das três disciplinas do Módulo I (Raciocínio Lógico-Matemático: 10/10, Estatística: 10/10 e Fluência de Dados: 11/11, 24 questões da prova de 2023) estão todas em `status: fichado`.
