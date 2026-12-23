@@ -1757,6 +1757,53 @@ def edital_sem_teste():
     return _EDITAL
 
 
+# Fechamento do peso 2 até 21/02/2027 (aprovado em 23/12/2026; ver RFB/Plano de ação RFB.md): último dia para ter
+# questão em todos os itens do edital. {disciplina em edital-rfb.json: (notas, data)}
+FECHAR_PESO_2 = {
+    "Comércio Internacional": ({"P2 - Comércio Internacional"}, date(2027, 1, 10)),
+    "Contabilidade Geral e Avançada": ({"P1 - Contabilidade Geral", "P2 - Contabilidade Avançada e de Custos"},
+                                       date(2027, 1, 10)),
+    "Auditoria": ({"P1 - Auditoria"}, date(2027, 1, 10)),
+    "Legislação Aduaneira": ({"P2 - Legislação Aduaneira"}, date(2027, 1, 31)),
+    "Direito Previdenciário": ({"P2 - Direito Previdenciário"}, date(2027, 1, 31)),
+    "Direito Tributário": ({"P2 - Direito Tributário", "P2 - Reforma Tributária"}, date(2027, 1, 31)),
+    "Legislação Tributária": ({"P2 - Legislação Tributária Federal"}, date(2027, 2, 9)),
+}
+
+
+def prazo_do_slot(stems, hoje):
+    """(texto, atrasada) do fechamento da matéria do slot, ou (None, False). Os números vêm do histórico do edital-rfb.json."""
+    stems = {nfc(x) for x in stems}
+    achou = next(((nome, fim) for nome, (notas, fim) in FECHAR_PESO_2.items() if stems & {nfc(n) for n in notas}), None)
+    if not achou:
+        return None, False
+    nome, fim = achou
+    try:
+        d = json.loads((VAULT / "Painel" / "dados" / "edital-rfb.json").read_text(encoding="utf-8"))
+        hist = [h for h in d.get("historico", []) if h["data"] <= hoje.isoformat() and nome in h.get("sem_teste", {})]
+    except (FileNotFoundError, ValueError):
+        hist = []
+    if not hist:
+        return f"Fechar até {fim:%d/%m}", False
+    ult = hist[-1]
+    falta = ult["sem_teste"][nome]
+    if not falta:
+        return "Edital fechado: todos os itens já têm questão", False
+    n = f"{falta} {'item' if falta == 1 else 'itens'} do edital sem questão"
+    if hoje > fim:
+        return f"Prazo vencido em {fim:%d/%m}: {'falta' if falta == 1 else 'faltam'} {n}", True
+    precisa = falta / max(1.0, ((fim - hoje).days + 1) / 7)
+    texto = f"Fechar até {fim:%d/%m}: {'falta' if falta == 1 else 'faltam'} {n} · precisa de {precisa:.1f} por semana"
+    dia_ult = date.fromisoformat(ult["data"])
+    base = next((h for h in hist if date.fromisoformat(h["data"]) >= dia_ult - timedelta(days=14)), ult)
+    dias = (dia_ult - date.fromisoformat(base["data"])).days
+    if dias < 7:
+        return texto.replace(".", ","), False
+    ritmo = max(0.0, (base["sem_teste"][nome] - falta) / dias * 7)
+    atrasada = ritmo < precisa
+    return (texto + f", ritmo de {ritmo:.1f}").replace(".", ",") + (" (abaixo do necessário)" if atrasada else ""), atrasada
+
+
 def fator_edital(u):
     """(multiplicador, razão): 1 item do edital sem teste dentro do heading ×1,25; 4 ou mais ×2. É o que separa os
     tópicos das específicas, em que a FGV quase não tem questão ligada a heading (desde 21/12/2026)."""
@@ -2576,7 +2623,7 @@ def plano(hoje, refazer=False):
     usados_qf = set()  # blocos do QuestFlow já dados a um slot hoje
     for slot, minutos, rotulo in grade.get(dia, []):
         s = {"slot": slot, "min": minutos, "rotulo": rotulo, "funcao": FUNCAO_SLOT.get(slot, ""),
-             "rodizio": None, "edital": None, "ganho": None, "notas": [], "secoes": [], "especial": None, "erros": [], "aviso": None,
+             "rodizio": None, "edital": None, "ganho": None, "prazo": None, "atrasada": False, "notas": [], "secoes": [], "especial": None, "erros": [], "aviso": None,
              "usado": 0, "orcamento": 0, "tarefas": [], "cor": slot.lower(), "guruja": [], "troca": None,
              "agenda": [], "completar": [], "completar_resto": 0, "base": 0, "caderno": None}
         if guruja:
@@ -2650,6 +2697,8 @@ def plano(hoje, refazer=False):
                         s["aviso"] = f"Nota não encontrada: {e.filename}"
                         unidades = []
                 s["notas"] = [carregar(stem) for stem, _ in pares if existe_nota(stem)]
+                if foco(hoje) == "rfb":
+                    s["prazo"], s["atrasada"] = prazo_do_slot([stem for stem, _ in pares], hoje)
                 topo = False
                 if fech:
                     s["ganho"], topo = ganho_do_slot(fech, pares)
@@ -2826,6 +2875,8 @@ def render_texto(p):
             out.append(f"  {s['edital']}")
         if s["rodizio"]:
             out.append(f"  rodízio: {s['rodizio']}")
+        if s["prazo"]:
+            out.append(f"  {s['prazo']}")
         if s["ganho"]:
             out.append(f"  {s['ganho']}")
         for aviso in filter(None, [s["aviso"], s["especial"]]):
@@ -2971,7 +3022,7 @@ def render_nota(p, antigo):
     for s in p["slots"]:
         sl = s["slot"]
         out.append(f"## {sl} · {s['min']} min · {s['rotulo']}")
-        info = [s["funcao"]] + [x for x in (s["edital"], s["rodizio"] and f"rodízio: {s['rodizio']}", s["ganho"]) if x]
+        info = [s["funcao"]] + [x for x in (s["prazo"], s["edital"], s["rodizio"] and f"rodízio: {s['rodizio']}", s["ganho"]) if x]
         if s["notas"]:
             info.append(" · ".join(_wikilink(n.stem) for n in s["notas"]))
         if s["secoes"] or s["caderno"]:
@@ -3532,6 +3583,8 @@ def h_slot(s, aberto):
          f'<span class="cod">{escape(s["slot"])}</span><div class="nome"><h2>{escape(s["rotulo"])}</h2>'
          f'<span class="mudo">{s["min"]} min{" · " + escape(s["funcao"]) if s["funcao"] and not s["tarefas"] else ""}</span></div>'
          '<span class="prog"></span></summary><div class="miolo">']
+    if s["prazo"]:
+        h.append(f'<p class="{"aviso" if s["atrasada"] else "mudo"}">{escape(s["prazo"])}</p>')
     if s["aviso"]:
         h.append(f'<p class="aviso">{escape(s["aviso"])}</p>')
     if s["especial"] and not (s["tarefas"] and s["especial"].startswith("Sem recomendação")):
