@@ -93,9 +93,9 @@ cssclasses:
 - <mark>As demonstrações são **da entidade**, elaboradas pela **administração**, com supervisão geral dos **responsáveis pela governança**</mark> (item 4). As NBC TA **não impõem** responsabilidades a elas, e a auditoria **não as exime** das que têm (aula 1, p. 19). Exame de Suficiência CFC 2024 cobrou os itens 3 e 4 em V/F (p. 20–21).
 
 > [!quote]- Texto literal: NBC TA 200 (R1), itens 3 e 4 (aula 1, p. 18–19)
-> 3. O objetivo da auditoria é aumentar o grau de confiança nas demonstrações contábeis por parte dos usuários. Isso é alcançado mediante a expressão de uma opinião pelo auditor sobre se as demonstrações contábeis foram elaboradas, em todos os aspectos relevantes, em conformidade com uma estrutura de relatório financeiro aplicável. No caso da maioria das estruturas conceituais para fins gerais, essa opinião expressa se as demonstrações contábeis estão apresentadas adequadamente, em todos os aspectos relevantes, em conformidade com a estrutura de relatório financeiro. A auditoria conduzida em conformidade com as normas de auditoria e exigências éticas relevantes capacita o auditor a formar essa opinião.
+> 3. O objetivo da auditoria é <mark>aumentar o grau de confiança</mark> nas demonstrações contábeis por parte dos usuários. Isso é alcançado mediante a expressão de uma opinião pelo auditor sobre se as demonstrações contábeis foram elaboradas, em <span class="g-cond">todos os aspectos relevantes</span>, em conformidade com uma estrutura de relatório financeiro aplicável. No caso da maioria das estruturas conceituais para fins gerais, essa opinião expressa se as demonstrações contábeis estão apresentadas adequadamente, em todos os aspectos relevantes, em conformidade com a estrutura de relatório financeiro. A auditoria conduzida em conformidade com as normas de auditoria e exigências éticas relevantes capacita o auditor a formar essa opinião.
 >
-> 4. As demonstrações contábeis sujeitas à auditoria são as da entidade, elaboradas pela sua administração, com supervisão geral dos responsáveis pela governança. As NBC TAs não impõem responsabilidades à administração ou aos responsáveis pela governança e não se sobrepõem às leis e regulamentos que governam as suas responsabilidades. Contudo, a auditoria em conformidade com as normas de auditoria é conduzida com base na premissa de que a administração e, quando apropriado, os responsáveis pela governança têm conhecimento de certas responsabilidades que são fundamentais para a condução da auditoria. A auditoria das demonstrações contábeis não exime dessas responsabilidades a administração ou os responsáveis pela governança.
+> 4. As demonstrações contábeis sujeitas à auditoria são as da entidade, elaboradas <span class="g-comp">pela sua administração</span>, com supervisão geral dos responsáveis pela governança. As NBC TAs <span class="g-cond">não impõem</span> responsabilidades à administração ou aos responsáveis pela governança e não se sobrepõem às leis e regulamentos que governam as suas responsabilidades. Contudo, a auditoria em conformidade com as normas de auditoria é conduzida com base na premissa de que a administração e, quando apropriado, os responsáveis pela governança têm conhecimento de certas responsabilidades que são fundamentais para a condução da auditoria. A auditoria das demonstrações contábeis <mark>não exime dessas responsabilidades</mark> a administração ou os responsáveis pela governança.
 
 > [!info]- Ponte
 > - [[#Definições, ceticismo e julgamento profissional (NBC TA 200, itens 13, 15 e 16)]]: a **premissa** do item 13 detalha as responsabilidades que o item 4 menciona.
@@ -109,7 +109,7 @@ cssclasses:
   ⚠️ "Nível absoluto de segurança", "certeza absoluta", "eliminação do risco" na alternativa = errada.
 
 > [!quote]- Texto literal: NBC TA 200 (R1), item 5 (aula 1, p. 22)
-> 5. Como base para a opinião do auditor, as NBC TAs exigem que ele obtenha segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante, independentemente se causadas por fraude ou erro. Asseguração razoável é um nível elevado de segurança. Esse nível é conseguido quando o auditor obtém evidência de auditoria apropriada e suficiente para reduzir a um nível aceitavelmente baixo o risco de auditoria (isto é, o risco de que o auditor expresse uma opinião inadequada quando as demonstrações contábeis contiverem distorção relevante). Contudo, asseguração razoável não é um nível absoluto de segurança porque há limitações inerentes em uma auditoria, as quais resultam do fato de que a maioria das evidências de auditoria em que o auditor baseia suas conclusões e sua opinião, é persuasiva e não conclusiva.
+> 5. Como base para a opinião do auditor, as NBC TAs exigem que ele obtenha segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante, <span class="g-cond">independentemente</span> se causadas por fraude ou erro. Asseguração razoável é um nível elevado de segurança. Esse nível é conseguido quando o auditor obtém evidência de auditoria apropriada e suficiente para reduzir a um nível aceitavelmente baixo o risco de auditoria (isto é, o risco de que o auditor expresse uma opinião inadequada quando as demonstrações contábeis contiverem distorção relevante). Contudo, asseguração razoável <mark>não é um nível absoluto de segurança</mark> porque há limitações inerentes em uma auditoria, as quais resultam do fato de que a maioria das evidências de auditoria em que o auditor baseia suas conclusões e sua opinião, é persuasiva e não conclusiva.
 
 - **Limitações inerentes** vêm de três fontes (aula 1, p. 23): (1) natureza das informações contábeis; (2) natureza dos procedimentos de auditoria; (3) necessidade de conduzir a auditoria em **tempo e custo razoáveis**.
 - Limites práticos e legais dos procedimentos (aula 1, p. 23–24): a administração pode não fornecer informação completa, por intenção ou não; a fraude com **conluio** e documentos falsificados pode escapar (o auditor <mark>não é treinado nem obrigado a ser especialista em autenticidade de documentos</mark>); a auditoria **não é investigação oficial de delito**, e o auditor não tem poderes legais como o de busca.
@@ -118,7 +118,7 @@ cssclasses:
 - <mark>Sem segurança razoável e com a ressalva insuficiente → **abstenção de opinião** ou **renúncia** ao trabalho</mark> (esta, quando lei ou regulamento permitirem) (aula 1, p. 29).
 
 > [!quote]- Texto literal: NBC TA 200 (R1), item 12 (aula 1, p. 29)
-> 12. Em todos os casos em que não for possível obter segurança razoável e a opinião com ressalva no relatório do auditor for insuficiente nas circunstâncias para atender aos usuários previstos das demonstrações contábeis, as NBC TAs requerem que o auditor se abstenha de emitir sua opinião ou renuncie ao trabalho, quando a renúncia for possível de acordo com lei ou regulamentação aplicável.
+> 12. Em todos os casos em que não for possível obter segurança razoável e a opinião com ressalva no relatório do auditor for insuficiente nas circunstâncias para atender aos usuários previstos das demonstrações contábeis, as NBC TAs requerem que o auditor <mark>se abstenha de emitir sua opinião ou renuncie</mark> ao trabalho, <span class="g-cond">quando a renúncia for possível</span> de acordo com lei ou regulamentação aplicável.
 
 > [!info]- Ponte
 > - [[#- Materialidade, Relevância e Risco em Auditoria Independente;]]: a mesma regra pelo lado do risco ("o auditor não pode reduzir o risco de auditoria a zero"), com a prova IBAM Guarulhos Q142.
@@ -138,21 +138,21 @@ cssclasses:
 (aula 1, p. 32–33)
 
 > [!quote]- Texto literal: NBC TA 200 (R1), item 13 — premissa, julgamento, ceticismo, asseguração razoável e risco de auditoria (aula 1, p. 32–33)
-> Premissa, relativa às responsabilidades da administração e, quando apropriado, dos responsáveis pela governança, com base na qual a auditoria é conduzida – Que a administração e, quando apropriado, os responsáveis pela governança, tenham conhecimento e entendido que eles têm as seguintes responsabilidades, fundamentais para a condução da auditoria em conformidade com as normas de auditoria. Isto é, a responsabilidade:
-> (i) pela elaboração das demonstrações contábeis em conformidade com a estrutura de relatório financeiro aplicável, incluindo quando relevante sua apresentação adequada;
-> (ii) pelo controle interno que os administradores e, quando apropriado, os responsáveis pela governança, determinam ser necessário para permitir a elaboração de demonstrações contábeis que estejam livres de distorção relevante, independentemente se causada por fraude ou erro;
+> <mark>Premissa, relativa às responsabilidades da administração</mark> e, quando apropriado, dos responsáveis pela governança, com base na qual a auditoria é conduzida – Que a administração e, quando apropriado, os responsáveis pela governança, tenham conhecimento e entendido que eles têm as seguintes responsabilidades, fundamentais para a condução da auditoria em conformidade com as normas de auditoria. Isto é, a responsabilidade:
+> (i) pela <mark>elaboração das demonstrações contábeis</mark> em conformidade com a estrutura de relatório financeiro aplicável, incluindo quando relevante sua apresentação adequada;
+> (ii) pelo <mark>controle interno</mark> que os administradores e, quando apropriado, os responsáveis pela governança, determinam ser necessário para permitir a elaboração de demonstrações contábeis que estejam livres de distorção relevante, independentemente se causada por fraude ou erro;
 > (iii) por fornecer ao auditor:
-> a. acesso às informações que os administradores e, quando apropriado, os responsáveis pela governança, tenham conhecimento que sejam relevantes para a elaboração e apresentação das demonstrações contábeis como registros, documentação e outros assuntos;
+> a. <mark>acesso às informações</mark> que os administradores e, quando apropriado, os responsáveis pela governança, tenham conhecimento que sejam relevantes para a elaboração e apresentação das demonstrações contábeis como registros, documentação e outros assuntos;
 > b. quaisquer informações adicionais que o auditor possa solicitar da administração e, quando apropriado, dos responsáveis pela governança para o propósito da auditoria; e
-> c. acesso irrestrito àqueles dentro da entidade que o auditor determina ser necessário obter evidências de auditoria.
+> c. acesso <span class="g-cond">irrestrito</span> àqueles dentro da entidade que o auditor determina ser necessário obter evidências de auditoria.
 >
-> Julgamento profissional é a aplicação do treinamento, conhecimento e experiência relevantes, dentro do contexto fornecido pelas normas de auditoria, contábeis e éticas, na tomada de decisões informadas a respeito dos cursos de ação apropriados nas circunstâncias do trabalho de auditoria.
+> Julgamento profissional é a <mark>aplicação do treinamento, conhecimento e experiência relevantes</mark>, dentro do contexto fornecido pelas normas de auditoria, contábeis e éticas, na tomada de decisões informadas a respeito dos cursos de ação apropriados nas circunstâncias do trabalho de auditoria.
 >
-> Ceticismo profissional é a postura que inclui uma mente questionadora e alerta para condições que possam indicar possível distorção devido a erro ou fraude e uma avaliação crítica das evidências de auditoria.
+> Ceticismo profissional é a postura que inclui uma <mark>mente questionadora e alerta</mark> para condições que possam indicar possível distorção devido a erro ou fraude e uma avaliação crítica das evidências de auditoria.
 >
-> Asseguração razoável é, no contexto da auditoria de demonstrações contábeis, um nível alto, mas não absoluto, de segurança.
+> Asseguração razoável é, no contexto da auditoria de demonstrações contábeis, um nível <mark>alto, mas não absoluto</mark>, de segurança.
 >
-> Risco de auditoria é o risco de que o auditor expresse uma opinião de auditoria inadequada quando as demonstrações contábeis contiverem distorção relevante. O risco de auditoria é uma função dos riscos de distorção relevante e do risco de detecção.
+> Risco de auditoria é o risco de que o auditor expresse uma opinião de auditoria inadequada quando as demonstrações contábeis contiverem distorção relevante. O risco de auditoria é uma função dos <mark>riscos de distorção relevante e do risco de detecção</mark>.
 
 - **Ceticismo (item 15)**: planejar e executar a auditoria **reconhecendo que podem existir** circunstâncias que causem distorção relevante. Fica alerta a evidências contraditórias, a informação que ponha em dúvida documentos e respostas, a sinais de fraude e à necessidade de procedimentos além dos exigidos (A20). Serve para reduzir o risco de **ignorar circunstâncias não usuais**, **generalizar demais** e **usar premissas inadequadas** (A21) (aula 1, p. 39–40).
   - O auditor <mark>pode aceitar registros e documentos como genuínos, salvo razão para crer no contrário</mark>; havendo dúvida ou indício de fraude, investiga mais e ajusta os procedimentos (A23).
@@ -160,7 +160,7 @@ cssclasses:
 - **Julgamento (item 16)**: exigido em especial nas decisões sobre materialidade e risco; natureza, época e extensão dos procedimentos; suficiência da evidência; opiniões da administração sobre a estrutura de relatório; e conclusões, como a razoabilidade das estimativas (A25). Exercido ao longo de toda a auditoria e **documentado**; <mark>não justifica decisão que os fatos e a evidência não sustentem</mark> (A29) (aula 1, p. 41–42).
 
 > [!quote]- Texto literal: NBC TA 200 (R1), itens 15 e 16; A20 a A25 e A29 (aula 1, p. 39–42)
-> 15. O auditor deve planejar e executar a auditoria com ceticismo profissional, reconhecendo que podem existir circunstâncias que causam distorção relevante nas demonstrações contábeis.
+> 15. O auditor deve <mark>planejar e executar a auditoria com ceticismo profissional</mark>, reconhecendo que podem existir circunstâncias que causam distorção relevante nas demonstrações contábeis.
 >
 > A20. O ceticismo profissional inclui estar alerta, por exemplo, a:
 > • evidências de auditoria que contradigam outras evidências obtidas;
@@ -173,22 +173,22 @@ cssclasses:
 > • generalização excessiva ao tirar conclusões das observações de auditoria;
 > • uso inadequado de premissas ao determinar a natureza, a época e a extensão dos procedimentos de auditoria e ao avaliar os resultados destes.
 >
-> A22. O ceticismo profissional é necessário para a avaliação crítica das evidências de auditoria. Isso inclui questionar evidências de auditoria contraditórias e a confiabilidade dos documentos e respostas a indagações e outras informações obtidas junto à administração e aos responsáveis pela governança. Também inclui a consideração da suficiência e adequação das evidências de auditoria obtidas considerando as circunstâncias, por exemplo, no caso de existência de fatores de risco de fraude e um documento individual, de natureza suscetível de fraude, for a única evidência que corrobore um valor relevante da demonstração contábil.
+> A22. O ceticismo profissional é necessário para a <mark>avaliação crítica das evidências de auditoria</mark>. Isso inclui questionar evidências de auditoria contraditórias e a confiabilidade dos documentos e respostas a indagações e outras informações obtidas junto à administração e aos responsáveis pela governança. Também inclui a consideração da suficiência e adequação das evidências de auditoria obtidas considerando as circunstâncias, por exemplo, no caso de existência de fatores de risco de fraude e um documento individual, de natureza suscetível de fraude, for a única evidência que corrobore um valor relevante da demonstração contábil.
 >
-> A23. O auditor pode aceitar registros e documentos como genuínos, a menos que tenha razão para crer no contrário. Contudo, exige-se que o auditor considere a confiabilidade das informações a serem usadas como evidências de auditoria. Em casos de dúvida a respeito da confiabilidade das informações ou indicações de possível fraude (por exemplo, se condições identificadas durante a auditoria fizerem o auditor crer que um documento pode não ser autêntico ou que termos de documento podem ter sido falsificados), as normas de auditoria exigem que o auditor faça investigações adicionais e determine que modificações ou adições aos procedimentos de auditoria são necessárias para solucionar o assunto.
+> A23. O auditor pode <mark>aceitar registros e documentos como genuínos</mark>, <span class="g-cond">a menos que</span> tenha razão para crer no contrário. Contudo, exige-se que o auditor considere a confiabilidade das informações a serem usadas como evidências de auditoria. Em casos de dúvida a respeito da confiabilidade das informações ou indicações de possível fraude (por exemplo, se condições identificadas durante a auditoria fizerem o auditor crer que um documento pode não ser autêntico ou que termos de documento podem ter sido falsificados), as normas de auditoria exigem que o auditor faça investigações adicionais e determine que modificações ou adições aos procedimentos de auditoria são necessárias para solucionar o assunto.
 >
-> A24. Não se pode esperar que o auditor desconsidere a experiência passada de honestidade e integridade da administração da entidade e dos responsáveis pela governança. Contudo, a crença de que a administração e os responsáveis pela governança são honestos e têm integridade não livra o auditor da necessidade de manter o ceticismo profissional ou permitir que ele se satisfaça com evidências de auditoria menos que persuasivas na obtenção de segurança razoável.
+> A24. Não se pode esperar que o auditor desconsidere a experiência passada de honestidade e integridade da administração da entidade e dos responsáveis pela governança. Contudo, a crença de que a administração e os responsáveis pela governança são honestos e têm integridade <span class="g-cond">não livra</span> o auditor da necessidade de manter o ceticismo profissional ou permitir que ele se satisfaça com evidências de auditoria <mark>menos que persuasivas</mark> na obtenção de segurança razoável.
 >
-> 16. O auditor deve exercer julgamento profissional ao planejar e executar a auditoria de demonstrações contábeis.
+> 16. O auditor deve exercer <mark>julgamento profissional ao planejar e executar</mark> a auditoria de demonstrações contábeis.
 >
 > A25. O julgamento profissional é essencial para a condução apropriada da auditoria. Isso porque a interpretação das exigências éticas e profissionais relevantes, das normas de auditoria e as decisões informadas requeridas ao longo de toda a auditoria não podem ser feitas sem a aplicação do conhecimento e experiência relevantes para os fatos e circunstâncias. O julgamento profissional é necessário, em particular, nas decisões sobre:
-> ∙ materialidade e risco de auditoria;
+> ∙ <mark>materialidade e risco de auditoria</mark>;
 > ∙ a natureza, a época e a extensão dos procedimentos de auditoria aplicados para o cumprimento das exigências das normas de auditoria e a coleta de evidências de auditoria;
 > ∙ avaliar se foi obtida evidência de auditoria suficiente e apropriada e se algo mais precisa ser feito para que sejam cumpridos os objetivos das NBCs TA e, com isso, os objetivos gerais do auditor;
 > ∙ avaliação das opiniões da administração na aplicação da estrutura de relatório financeiro aplicável da entidade;
 > ∙ extração de conclusões baseadas nas evidências de auditoria obtidas, por exemplo, pela avaliação da razoabilidade das estimativas feitas pela administração na elaboração das demonstrações contábeis.
 >
-> A29. O julgamento profissional precisa ser exercido ao longo de toda a auditoria. Ele também precisa ser adequadamente documentado. Neste aspecto, exige-se que o auditor elabore documentação de auditoria suficiente para possibilitar que outro auditor experiente, sem nenhuma ligação prévia com a auditoria, entenda os julgamentos profissionais significativos exercidos para se atingir as conclusões sobre assuntos significativos surgidos durante a auditoria. O julgamento profissional não deve ser usado como justificativa para decisões que, de outra forma, não são sustentados pelos fatos e circunstâncias do trabalho nem por evidência de auditoria apropriada e suficiente.
+> A29. O julgamento profissional precisa ser exercido ao longo de toda a auditoria. Ele também precisa ser <mark>adequadamente documentado</mark>. Neste aspecto, exige-se que o auditor elabore documentação de auditoria suficiente para possibilitar que outro auditor experiente, sem nenhuma ligação prévia com a auditoria, entenda os julgamentos profissionais significativos exercidos para se atingir as conclusões sobre assuntos significativos surgidos durante a auditoria. O julgamento profissional <span class="g-cond">não deve ser usado como justificativa</span> para decisões que, de outra forma, não são sustentados pelos fatos e circunstâncias do trabalho nem por evidência de auditoria apropriada e suficiente.
 
 > [!tip]- Lupa: ceticismo × julgamento
 > **A ideia:** o ceticismo é uma **atitude** (desconfiar e avaliar criticamente); o julgamento é uma **competência** (usar a bagagem técnica para decidir). Um olha a evidência; o outro escolhe o que fazer com ela.
@@ -244,7 +244,7 @@ cssclasses:
 - ⚠️ O planejamento vem primeiro, mas **não é fase estanque**: é atualizado até o fim ([[#Documentação do planejamento e planejamento contínuo (NBC TA 300, item 12; A1, A2, A18 a A20)]]).
 
 > [!quote]- Texto literal: NBASP 100, Monitoramento (IRB, p. 31)
-> As ISC têm um papel no monitoramento das ações tomadas pela parte responsável em resposta às questões levantadas em um relatório de auditoria. O foco do monitoramento está em verificar se a entidade auditada deu tratamento adequado às questões levantas, incluindo quaisquer implicações mais amplas.
+> As ISC têm um papel no <mark>monitoramento das ações tomadas pela parte responsável</mark> em resposta às questões levantadas em um relatório de auditoria. O foco do monitoramento está em verificar se a entidade auditada deu tratamento adequado às questões levantas, incluindo quaisquer implicações mais amplas.
 
 > [!warning]- Pendência
 > As três fases do TCU e as quatro da NAG 4000 vêm do comentário do TEC; não consegui abrir as duas normas em 17/12/2026.
@@ -258,7 +258,7 @@ cssclasses:
   ⚠️ Afirmativa que diz que essas atividades vêm **antes** do planejamento também está correta (comentário da FGV ALE-SC 2024, aula 3, p. 14).
 
 > [!quote]- Texto literal: NBC TA 300 (R1), itens 2, 5 e 6 (aula 3, p. 8 e 14)
-> 2. O planejamento da auditoria envolve a definição de estratégia global para o trabalho e o desenvolvimento de plano de auditoria. Um planejamento adequado é benéfico para a auditoria das demonstrações contábeis de várias maneiras, inclusive para:
+> 2. O planejamento da auditoria envolve a definição de <mark>estratégia global para o trabalho e o desenvolvimento de plano</mark> de auditoria. Um planejamento adequado é benéfico para a auditoria das demonstrações contábeis de várias maneiras, inclusive para:
 > Auxiliar o auditor a dedicar atenção apropriada às áreas importantes da auditoria;
 > Auxiliar o auditor a identificar e resolver tempestivamente problemas potenciais;
 > Auxiliar o auditor a organizar adequadamente o trabalho de auditoria para que seja realizado de forma eficaz e eficiente;
@@ -266,12 +266,12 @@ cssclasses:
 > Facilitar a direção e a supervisão dos membros da equipe de trabalho e a revisão do seu trabalho;
 > Auxiliar, se for o caso, na coordenação do trabalho realizado por outros auditores e especialistas.
 >
-> 5. O sócio do trabalho e outros membros-chave da equipe de trabalho devem ser envolvidos no planejamento da auditoria, incluindo o planejamento e a participação na discussão entre os membros da equipe de trabalho.
+> 5. <span class="g-comp">O sócio do trabalho e outros membros-chave da equipe</span> de trabalho devem ser envolvidos no planejamento da auditoria, incluindo o planejamento e a participação na discussão entre os membros da equipe de trabalho.
 >
-> 6. O auditor deve realizar as seguintes atividades no início do trabalho de auditoria corrente:
-> (a) realizar os procedimentos exigidos pela NBC TA 220 – Controle de Qualidade da Auditoria de Demonstrações Contábeis relacionados à aceitação a continuidade do relacionamento e do trabalho;
-> (b) avaliação da conformidade com os requisitos éticos, inclusive independência, conforme exigido pela NBC TA 220, itens 9 a 11; e
-> (c) estabelecimento do entendimento dos termos do trabalho, conforme exigido pela NBC TA 210 – Concordância com os Termos do Trabalho de Auditoria, itens 9 a 13.
+> 6. O auditor deve realizar as seguintes atividades <span class="g-prazo">no início do trabalho</span> de auditoria corrente:
+> (a) realizar os procedimentos exigidos pela NBC TA 220 – Controle de Qualidade da Auditoria de Demonstrações Contábeis relacionados à <mark>aceitação a continuidade do relacionamento</mark> e do trabalho;
+> (b) avaliação da conformidade com os <mark>requisitos éticos, inclusive independência</mark>, conforme exigido pela NBC TA 220, itens 9 a 11; e
+> (c) estabelecimento do <mark>entendimento dos termos do trabalho</mark>, conforme exigido pela NBC TA 210 – Concordância com os Termos do Trabalho de Auditoria, itens 9 a 13.
 
 > [!warning]- Pendência
 > O item 2 aparece na aula 3 dentro do comentário de uma questão (p. 8), com a lista em bullets; a lista da p. 6 é imagem. Conferir a redação contra o texto oficial do CFC.
@@ -300,34 +300,34 @@ cssclasses:
   ⚠️ Estimativa de custo, horas e número de auditores **não** estão no rol do item 8 (comentário da FUNDATEC Porto Alegre 2024, aula 3, p. 16).
 
 > [!quote]- Texto literal: NBC TA 300 (R1), itens 7 a 10 (aula 3, p. 9–10)
-> 7. O auditor deve estabelecer uma estratégia global de auditoria que defina o alcance, a época e a direção da auditoria, para orientar o desenvolvimento do plano de auditoria.
+> 7. O auditor deve estabelecer uma estratégia global de auditoria que defina <mark>o alcance, a época e a direção da auditoria</mark>, para orientar o desenvolvimento do plano de auditoria.
 >
 > 8. Ao definir a estratégia global, o auditor deve:
 > (a) identificar as características do trabalho para definir o seu alcance;
 > (b) definir os objetivos do relatório do trabalho de forma a planejar a época da auditoria e a natureza das comunicações requeridas;
 > (c) considerar os fatores que no julgamento profissional do auditor são significativos para orientar os esforços da equipe do trabalho;
 > (d) considerar os resultados das atividades preliminares do trabalho de auditoria e, quando aplicável, se é relevante o conhecimento obtido em outros trabalhos realizados pelo sócio do trabalho para a entidade; e
-> (e) determinar a natureza, a época e a extensão dos recursos necessários para realizar o trabalho
+> (e) determinar a natureza, a época e a extensão dos <mark>recursos necessários</mark> para realizar o trabalho
 >
-> 9. O auditor deve desenvolver o plano de auditoria, que deve incluir a descrição de:
-> (a) a natureza, a época e a extensão dos procedimentos planejados de avaliação de risco, conforme estabelecido na NBC TA 315 – Identificação e Avaliação dos Riscos de Distorção Relevante por meio do Entendimento da Entidade e de seu Ambiente;
-> (b) a natureza, a época e a extensão dos procedimentos adicionais de auditoria planejados no nível de afirmação, conforme previsto na NBC TA 330 – Resposta do Auditor aos Riscos Avaliados;
+> 9. O auditor deve desenvolver o <mark>plano de auditoria</mark>, que deve incluir a descrição de:
+> (a) a natureza, a época e a extensão dos <mark>procedimentos planejados de avaliação de risco</mark>, conforme estabelecido na NBC TA 315 – Identificação e Avaliação dos Riscos de Distorção Relevante por meio do Entendimento da Entidade e de seu Ambiente;
+> (b) a natureza, a época e a extensão dos <mark>procedimentos adicionais de auditoria planejados no nível de afirmação</mark>, conforme previsto na NBC TA 330 – Resposta do Auditor aos Riscos Avaliados;
 > (c) outros procedimentos de auditoria planejados e necessários para que o trabalho esteja em conformidade com as normas de auditoria.
 >
-> 10. O auditor deve atualizar e alterar a estratégia global de auditoria e o plano de auditoria sempre que necessário no curso da auditoria.
+> 10. O auditor deve atualizar e alterar a estratégia global de auditoria e o plano de auditoria <span class="g-cond">sempre que necessário</span> no curso da auditoria.
 
 > [!quote]- Texto literal: NBC TA 300 (R1), A8, A10, A11 e A12 (aula 3, p. 20–21)
-> A8. O processo de definição da estratégia global auxilia o auditor a determinar, dependendo da conclusão dos procedimentos de avaliação de risco, temas como:
-> (a) os recursos a serem alocados em áreas de auditoria específicas, tais como membros da equipe com experiência adequada para áreas de alto risco ou o envolvimento de especialista em temas complexos;
+> A8. O processo de <mark>definição da estratégia global</mark> auxilia o auditor a determinar, dependendo da conclusão dos procedimentos de avaliação de risco, temas como:
+> (a) os <mark>recursos a serem alocados</mark> em áreas de auditoria específicas, tais como membros da equipe com experiência adequada para áreas de alto risco ou o envolvimento de especialista em temas complexos;
 > (b) os recursos a alocar a áreas de auditoria específicas, tais como o número de membros da equipe alocados para observar as contagens de estoque em locais relevantes, a extensão da revisão do trabalho de outros auditores no caso de auditoria de grupo de empresas ou o orçamento de horas de auditoria a serem alocadas nas áreas de alto risco;
-> (c) quando esses recursos devem ser alocados, por exemplo, se em etapa intermediária de auditoria ou em determinada data-base de corte; e
-> (d) como esses recursos são gerenciados, direcionados e supervisionados, por exemplo, para quando estão previstas as reuniões preparatórias e de atualização, como devem ocorrer as revisões do sócio e do gerente do trabalho (por exemplo, em campo ou fora dele) e se devem ser realizadas revisões de controle de qualidade do trabalho.
+> (c) <mark>quando esses recursos devem ser alocados</mark>, por exemplo, se em etapa intermediária de auditoria ou em determinada data-base de corte; e
+> (d) como esses recursos são <mark>gerenciados, direcionados e supervisionados</mark>, por exemplo, para quando estão previstas as reuniões preparatórias e de atualização, como devem ocorrer as revisões do sócio e do gerente do trabalho (por exemplo, em campo ou fora dele) e se devem ser realizadas revisões de controle de qualidade do trabalho.
 >
-> A10. Uma vez definida a estratégia global de auditoria, pode ser desenvolvido plano de auditoria para tratar dos diversos temas identificados na estratégia global de auditoria, levando-se em conta a necessidade de atingir os objetivos da auditoria por meio do uso eficiente dos recursos do auditor. A definição da estratégia global de auditoria e o plano de auditoria detalhado não são necessariamente processos isolados ou sequenciais, estando intimamente relacionados, uma vez que as mudanças em um podem resultar em mudanças no outro.
+> A10. <span class="g-cond">Uma vez definida</span> a estratégia global de auditoria, pode ser desenvolvido plano de auditoria para tratar dos diversos temas identificados na estratégia global de auditoria, levando-se em conta a necessidade de atingir os objetivos da auditoria por meio do uso eficiente dos recursos do auditor. A definição da estratégia global de auditoria e o plano de auditoria detalhado <mark>não são necessariamente processos isolados ou sequenciais</mark>, estando intimamente relacionados, uma vez que as mudanças em um podem resultar em mudanças no outro.
 >
-> A11. Em auditoria de entidade de pequeno porte, toda a auditoria pode ser conduzida por equipe pequena de auditoria. Muitas auditorias de entidades de pequeno porte envolvem o sócio do trabalho trabalhando com um membro da equipe de trabalho ou sozinho. Com uma equipe menor, a coordenação e a comunicação entre membros da equipe ficam facilitadas. A definição da estratégia global para a auditoria de entidade de pequeno porte não precisa ser complexa ou um exercício demorado, variando de acordo com o tamanho da entidade, a complexidade da auditoria e o tamanho da equipe de trabalho. Por exemplo, um memorando breve, elaborado na conclusão da auditoria anterior, baseado na revisão dos papéis de trabalho e destacando assuntos identificados na auditoria que acabou de ser concluída, atualizado no período corrente, com base em discussões com o proprietário ou administrador da entidade, podem servir como documentação da estratégia de auditoria para o trabalho de auditoria corrente, caso cubra os temas mencionados no item 8.
+> A11. Em auditoria de entidade de pequeno porte, toda a auditoria pode ser conduzida por equipe pequena de auditoria. Muitas auditorias de entidades de pequeno porte envolvem o sócio do trabalho trabalhando com um membro da equipe de trabalho ou sozinho. Com uma equipe menor, a coordenação e a comunicação entre membros da equipe ficam facilitadas. A definição da estratégia global para a auditoria de entidade de pequeno porte <mark>não precisa ser complexa ou um exercício demorado</mark>, variando de acordo com o tamanho da entidade, a complexidade da auditoria e o tamanho da equipe de trabalho. Por exemplo, um memorando breve, elaborado na conclusão da auditoria anterior, baseado na revisão dos papéis de trabalho e destacando assuntos identificados na auditoria que acabou de ser concluída, atualizado no período corrente, com base em discussões com o proprietário ou administrador da entidade, podem servir como documentação da estratégia de auditoria para o trabalho de auditoria corrente, <span class="g-cond">caso cubra</span> os temas mencionados no item 8.
 >
-> A12. O plano de auditoria é mais detalhado que a estratégia global de auditoria visto que inclui a natureza, a época e a extensão dos procedimentos de auditoria a serem realizados pelos membros da equipe de trabalho. O planejamento desses procedimentos de auditoria ocorre no decurso da auditoria, à medida que o plano de auditoria para o trabalho é desenvolvido.
+> A12. O plano de auditoria é <mark>mais detalhado que a estratégia global</mark> de auditoria visto que inclui a natureza, a época e a extensão dos procedimentos de auditoria a serem realizados pelos membros da equipe de trabalho. O planejamento desses procedimentos de auditoria ocorre no decurso da auditoria, à medida que o plano de auditoria para o trabalho é desenvolvido.
 
 > [!tip]- Lupa: estratégia × plano
 > **A ideia:** a estratégia diz **para onde e quando** a auditoria vai e com quais recursos; o plano diz **quais procedimentos** cada um executa. Falou em procedimento (natureza, época e extensão), é plano.
@@ -346,15 +346,15 @@ cssclasses:
   - Auditoria feita **inteiramente pelo sócio** → não há questões de direção e supervisão; em assunto complexo ou incomum, pode ser recomendável **consultar** outros auditores ou a entidade profissional (A17).
 
 > [!quote]- Texto literal: NBC TA 300 (R1), item 11; A16 e A17 (aula 3, p. 17 e 22–23)
-> 11. O auditor deve planejar a natureza, a época e a extensão do direcionamento e supervisão da equipe de trabalho e a revisão do seu trabalho.
+> 11. O auditor deve planejar a natureza, a época e a extensão do <mark>direcionamento e supervisão da equipe de trabalho e a revisão</mark> do seu trabalho.
 >
 > A16. A natureza, a época e a extensão do direcionamento e da supervisão dos membros da equipe e a revisão do seu trabalho podem variar dependendo de diversos fatores, incluindo:
-> (a) o porte e a complexidade da entidade;
+> (a) o <mark>porte e a complexidade</mark> da entidade;
 > (b) a área da auditoria;
-> (c) os riscos de distorções relevantes (por exemplo, um aumento no risco de distorções relevantes para uma dada área de auditoria costuma exigir um correspondente aumento na extensão e no direcionamento e supervisão tempestiva por parte dos membros da equipe e uma revisão mais detalhada do seu trabalho);
-> (d) a capacidade e a competência dos membros individuais da equipe que realiza o trabalho de auditoria.
+> (c) os <mark>riscos de distorções relevantes</mark> (por exemplo, um aumento no risco de distorções relevantes para uma dada área de auditoria costuma exigir um correspondente aumento na extensão e no direcionamento e supervisão tempestiva por parte dos membros da equipe e uma revisão mais detalhada do seu trabalho);
+> (d) a <mark>capacidade e a competência</mark> dos membros individuais da equipe que realiza o trabalho de auditoria.
 >
-> A17. Quando a auditoria é realizada integralmente pelo sócio do trabalho, não se colocam questões de direção e supervisão dos membros da equipe de trabalho e de revisão do seu trabalho. Nesses casos, o sócio do trabalho, tendo dirigido todos os aspectos do trabalho, estará ciente de todos os assuntos relevantes. A formação de uma visão objetiva da adequação dos julgamentos feitos no decurso da auditoria pode gerar problemas práticos quando a mesma pessoa também executa toda a auditoria. Quando existem assuntos particularmente complexos ou incomuns e a auditoria é realizada por um único profissional, pode ser recomendável a consulta a outros auditores com experiência adequada ou à entidade profissional dos auditores.
+> A17. Quando a auditoria é realizada <span class="g-cond">integralmente pelo sócio</span> do trabalho, <mark>não se colocam questões de direção e supervisão</mark> dos membros da equipe de trabalho e de revisão do seu trabalho. Nesses casos, o sócio do trabalho, tendo dirigido todos os aspectos do trabalho, estará ciente de todos os assuntos relevantes. A formação de uma visão objetiva da adequação dos julgamentos feitos no decurso da auditoria pode gerar problemas práticos quando a mesma pessoa também executa toda a auditoria. Quando existem assuntos particularmente complexos ou incomuns e a auditoria é realizada por um único profissional, <span class="g-cond">pode ser recomendável</span> a consulta a outros auditores com experiência adequada ou à entidade profissional dos auditores.
 
 > [!tip]- Lupa: os quatro fatores da supervisão (a Q61 da RFB de 2023)
 > **A ideia:** quanto mais difícil o cenário ou menos experiente a equipe, mais perto o responsável fica do trabalho.
@@ -375,22 +375,22 @@ cssclasses:
 
 > [!quote]- Texto literal: NBC TA 300 (R1), item 12; A2; A18 a A20 (aula 3, p. 17–18 e 23)
 > 12. O auditor deve documentar:
-> (a) a estratégia global de auditoria;
-> (b) o plano de auditoria; e
-> (c) eventuais alterações significativas ocorridas na estratégia global de auditoria ou no plano de auditoria durante o trabalho de auditoria, e as razões dessas alterações.
+> (a) a <mark>estratégia global</mark> de auditoria;
+> (b) o <mark>plano de auditoria</mark>; e
+> (c) eventuais <mark>alterações significativas</mark> ocorridas na estratégia global de auditoria ou no plano de auditoria durante o trabalho de auditoria, e as <span class="g-cond">razões dessas alterações</span>.
 >
-> A2. Planejamento não é uma fase isolada da auditoria, mas um processo contínuo e iterativo, que muitas vezes começa logo após (ou em conexão com) a conclusão da auditoria anterior, continuando até a conclusão do trabalho de auditoria atual. Entretanto, o planejamento inclui a consideração da época de certas atividades e procedimentos de auditoria que devem ser concluídos antes da realização de procedimentos adicionais de auditoria. Por exemplo, o planejamento inclui a necessidade de considerar, antes da identificação e avaliação pelo auditor dos riscos de distorções relevantes, aspectos como:
+> A2. Planejamento não é uma fase isolada da auditoria, mas um <mark>processo contínuo e iterativo</mark>, que muitas vezes começa logo após (ou em conexão com) a conclusão da auditoria anterior, continuando até a conclusão do trabalho de auditoria atual. Entretanto, o planejamento inclui a consideração da época de certas atividades e procedimentos de auditoria que devem ser concluídos <span class="g-prazo">antes da realização de procedimentos adicionais</span> de auditoria. Por exemplo, o planejamento inclui a necessidade de considerar, antes da identificação e avaliação pelo auditor dos riscos de distorções relevantes, aspectos como:
 > (a) os procedimentos analíticos a serem aplicados como procedimentos de avaliação de risco;
 > (b) obtenção de entendimento global da estrutura jurídica e o ambiente regulatório aplicável à entidade e como a entidade cumpre com os requerimentos dessa estrutura;
-> (c) a determinação da materialidade;
+> (c) a <mark>determinação da materialidade</mark>;
 > (d) o envolvimento de especialistas;
 > (e) a aplicação de outros procedimentos de avaliação de risco.
 >
-> A18. A documentação da estratégia global de auditoria é o registro das decisões-chave consideradas necessárias para planejar adequadamente a auditoria e comunicar temas importantes à equipe de trabalho. Por exemplo, o auditor pode resumir a estratégia global de auditoria na forma de memorando contendo as decisões-chave relativas ao alcance global, a época e a condução da auditoria.
+> A18. A documentação da estratégia global de auditoria é o <mark>registro das decisões-chave</mark> consideradas necessárias para planejar adequadamente a auditoria e comunicar temas importantes à equipe de trabalho. Por exemplo, o auditor pode resumir a estratégia global de auditoria na forma de memorando contendo as decisões-chave relativas ao alcance global, a época e a condução da auditoria.
 >
-> A19. A documentação do plano de auditoria é o registro da natureza, época e extensão planejadas dos procedimentos de avaliação de risco e dos procedimentos adicionais de auditoria no nível da afirmação, em resposta aos riscos avaliados. Também serve para registrar o apropriado planejamento dos procedimentos de auditoria que podem ser revisados e aprovados antes da sua aplicação. O auditor pode utilizar programas de auditoria padrão ou listas de verificação de conclusão da auditoria, adaptados de forma a refletirem as circunstâncias particulares do trabalho.
+> A19. A documentação do plano de auditoria é o <mark>registro da natureza, época e extensão planejadas</mark> dos procedimentos de avaliação de risco e dos procedimentos adicionais de auditoria no nível da afirmação, em resposta aos riscos avaliados. Também serve para registrar o apropriado planejamento dos procedimentos de auditoria que podem ser revisados e aprovados antes da sua aplicação. O auditor pode utilizar programas de auditoria padrão ou listas de verificação de conclusão da auditoria, adaptados de forma a refletirem as circunstâncias particulares do trabalho.
 >
-> A20. O registro das mudanças significativas na estratégia global de auditoria e no plano de auditoria, e respectivas mudanças na natureza, época e extensão planejadas dos procedimentos de auditoria explica o motivo de mudanças significativas, a estratégia global e o plano de auditoria adotado para a auditoria. Também reflete a resposta apropriada a mudanças significativas ocorridas no decurso da auditoria.
+> A20. O registro das mudanças significativas na estratégia global de auditoria e no plano de auditoria, e respectivas mudanças na natureza, época e extensão planejadas dos procedimentos de auditoria <mark>explica o motivo de mudanças significativas</mark>, a estratégia global e o plano de auditoria adotado para a auditoria. Também reflete a resposta apropriada a mudanças significativas ocorridas no decurso da auditoria.
 
 > [!info]- Ponte
 > - [[#- Documentação de Auditoria/Papéis de Trabalho.]]: a regra geral da documentação (NBC TA 230); o item 12 é a parte dela que cabe ao planejamento.
@@ -402,11 +402,11 @@ cssclasses:
 - A finalidade do planejamento **não muda** entre auditoria inicial e recorrente; na inicial, o auditor pode **estender** o planejamento por falta de experiência anterior e considerar: contato com o antecessor para revisar seus papéis de trabalho (salvo proibição legal); assuntos discutidos com a administração na escolha do auditor; procedimentos sobre os **saldos iniciais**; e procedimentos extras do controle de qualidade da firma (A22) (aula 3, p. 23–24).
 
 > [!quote]- Texto literal: NBC TA 300 (R1), A22 (aula 3, p. 23–24)
-> A22. A finalidade e o objetivo do planejamento da auditoria não mudam caso a auditoria seja inicial ou em trabalho recorrente. Entretanto, no caso de auditoria inicial, o auditor pode ter a necessidade de estender as atividades de planejamento por falta da experiência anterior que é normalmente utilizada durante o planejamento dos trabalhos. Para a auditoria inicial, o auditor pode considerar os seguintes temas adicionais na definição da estratégia global e do plano de auditoria:
-> exceto se for proibido por lei ou norma, manter contato com o auditor antecessor, por exemplo, para conduzir a revisão de seus papéis de trabalho;
+> A22. A finalidade e o objetivo do planejamento da auditoria <mark>não mudam caso a auditoria seja inicial</mark> ou em trabalho recorrente. Entretanto, no caso de auditoria inicial, o auditor <span class="g-cond">pode</span> ter a necessidade de estender as atividades de planejamento por falta da experiência anterior que é normalmente utilizada durante o planejamento dos trabalhos. Para a auditoria inicial, o auditor pode considerar os seguintes temas adicionais na definição da estratégia global e do plano de auditoria:
+> <span class="g-cond">exceto se for proibido</span> por lei ou norma, manter contato com o auditor antecessor, por exemplo, para conduzir a revisão de seus papéis de trabalho;
 > quaisquer assuntos importantes (inclusive a aplicação de princípios contábeis ou de auditoria e normas de elaboração de relatórios) discutidos com a administração e relacionados à escolha do auditor, a comunicação desses temas aos responsáveis pela governança e como eles afetam a estratégia global de auditoria e o plano de auditoria;
-> os procedimentos de auditoria necessários para obter evidência de auditoria suficiente e apropriada relativa aos saldos iniciais;
-> outros procedimentos exigidos pelo sistema de controle de qualidade da firma para trabalhos de auditoria inicial (por exemplo, esse sistema pode exigir o envolvimento de outro sócio ou profissional experiente para a revisão da estratégia global de auditoria antes de iniciar procedimentos de auditoria significativos ou de revisão dos relatórios antes da sua emissão).
+> os procedimentos de auditoria necessários para obter evidência de auditoria suficiente e apropriada relativa aos <mark>saldos iniciais</mark>;
+> outros procedimentos exigidos pelo sistema de controle de qualidade da firma para trabalhos de auditoria inicial (por exemplo, esse sistema pode exigir o <mark>envolvimento de outro sócio ou profissional experiente</mark> para a revisão da estratégia global de auditoria antes de iniciar procedimentos de auditoria significativos ou de revisão dos relatórios antes da sua emissão).
 
 > [!warning]- Pendência
 > As duas atividades "antes de começar a auditoria inicial" vêm em paráfrase do PDF (p. 17), sem o número do item. Conferir a redação no texto oficial da NBC TA 300 (R1).
@@ -430,15 +430,15 @@ cssclasses:
 ⚠️ Faltou evidência, não cabe adversa: a adversa exige ter obtido a evidência e concluído que há distorção. É a lógica dos seus dois erros de 29/09 ([[ERRO AUDITORIA#29/09]]).
 
 > [!quote]- Texto literal: NBC TA 510 (R1), itens 10 a 13 e A8 (transcrição do TEC, p. 17–20)
-> 10. Se o auditor não conseguir obter evidência de auditoria apropriada e suficiente com relação aos saldos iniciais, ele deve expressar a opinião com ressalva ou abstenção de opinião sobre as demonstrações contábeis, conforme apropriado, de acordo com a NBC TA 705 (ver item A8).
+> 10. Se o auditor não conseguir obter evidência de auditoria apropriada e suficiente com relação aos saldos iniciais, ele deve expressar a <mark>opinião com ressalva ou abstenção de opinião</mark> sobre as demonstrações contábeis, conforme apropriado, de acordo com a NBC TA 705 (ver item A8).
 >
-> 11. Se o auditor concluir que os saldos iniciais contêm distorção que afeta de forma relevante as demonstrações contábeis do período corrente e, se o efeito da distorção não é devidamente registrado ou adequadamente apresentado ou divulgado, o auditor deve expressar a opinião com ressalva ou opinião adversa, conforme apropriado, de acordo com a NBC TA 705.
+> 11. Se o auditor concluir que os saldos iniciais contêm distorção que afeta de forma relevante as demonstrações contábeis do período corrente e, se o efeito da distorção não é devidamente registrado ou adequadamente apresentado ou divulgado, o auditor deve expressar a <mark>opinião com ressalva ou opinião adversa</mark>, conforme apropriado, de acordo com a NBC TA 705.
 >
-> 12. O auditor deve expressar uma opinião com ressalva ou adversa, conforme apropriado, de acordo com a NBC TA 705, se ele concluir que: (a) as políticas contábeis do período corrente não estão aplicadas de maneira uniforme em relação aos saldos iniciais de acordo com a estrutura de relatório financeiro aplicável; ou (b) uma mudança nas políticas contábeis não está devidamente registrada, adequadamente apresentada ou divulgada, de acordo com a estrutura de relatório financeiro aplicável.
+> 12. O auditor deve expressar uma <mark>opinião com ressalva ou adversa</mark>, conforme apropriado, de acordo com a NBC TA 705, se ele concluir que: (a) as políticas contábeis do período corrente <span class="g-cond">não estão aplicadas de maneira uniforme</span> em relação aos saldos iniciais de acordo com a estrutura de relatório financeiro aplicável; ou (b) uma mudança nas políticas contábeis não está devidamente registrada, adequadamente apresentada ou divulgada, de acordo com a estrutura de relatório financeiro aplicável.
 >
-> 13. Se a opinião do auditor independente antecessor, com relação às demonstrações contábeis do período anterior, incluiu modificação no seu relatório, que continua relevante e significativa para as demonstrações contábeis do período corrente, o relatório do auditor atual sobre as demonstrações contábeis do período corrente deve, também, incluir modificação, de acordo com a NBC TA 705 e a NBC TA 710 (ver item A9).
+> 13. Se a opinião do auditor independente antecessor, com relação às demonstrações contábeis do período anterior, incluiu modificação no seu relatório, que <span class="g-cond">continua relevante e significativa</span> para as demonstrações contábeis do período corrente, o relatório do auditor atual sobre as demonstrações contábeis do período corrente <mark>deve, também, incluir modificação</mark>, de acordo com a NBC TA 705 e a NBC TA 710 (ver item A9).
 >
-> A8. [...] A impossibilidade do auditor de obter evidência de auditoria apropriada e suficiente com relação aos saldos iniciais pode resultar em uma das seguintes modificações no relatório do auditor independente: (a) opinião com ressalva ou abstenção de opinião, conforme apropriado nas circunstâncias; ou (b) a menos que proibido por legislação ou regulamentação, opinião com ressalva ou abstenção de opinião, conforme apropriado, com relação aos resultados das operações e fluxos de caixa, quando relevante, e não modificada com relação à posição patrimonial e financeira.
+> A8. [...] A impossibilidade do auditor de obter evidência de auditoria apropriada e suficiente com relação aos saldos iniciais pode resultar em uma das seguintes modificações no relatório do auditor independente: (a) <mark>opinião com ressalva ou abstenção de opinião</mark>, conforme apropriado nas circunstâncias; ou (b) <span class="g-cond">a menos que proibido</span> por legislação ou regulamentação, opinião com ressalva ou abstenção de opinião, conforme apropriado, com relação aos resultados das operações e fluxos de caixa, quando relevante, e não modificada com relação à posição patrimonial e financeira.
 
 > [!warning]- Pendência
 > Literal copiado da transcrição do TEC, porque o site do CFC não abriu em 17/12/2026. Conferir no texto oficial.
@@ -452,22 +452,22 @@ cssclasses:
 - **Norma revogada**, mas a doutrina e as bancas ainda a usam (aula 3, p. 24). O planejamento pressupõe conhecer as atividades, os fatores econômicos, a legislação, as práticas operacionais e a competência da administração. Considera **oito fatores** (práticas contábeis e alterações; sistema contábil e controles internos; riscos e áreas importantes; natureza, oportunidade e extensão dos procedimentos; entidades associadas, filiais e partes relacionadas; uso de outros auditores, especialistas e auditores internos; pareceres e relatórios a entregar; prazos de reguladores). Os **programas de trabalho** são escritos e servem de **guia e meio de controle**; planejamento e programas são **revisados sempre que novos fatos o recomendarem** (aula 3, p. 25).
 
 > [!quote]- Texto literal: NBC T 11 (revogada), planejamento (aula 3, p. 24–25)
-> O auditor deve planejar seu trabalho consoante as Normas Profissionais de Auditor Independente e estas normas, e de acordo com os prazos e demais compromissos contratualmente assumidos com a entidade.
+> O auditor deve planejar seu trabalho consoante as Normas Profissionais de Auditor Independente e estas normas, e de acordo com os <mark>prazos e demais compromissos contratualmente assumidos</mark> com a entidade.
 > O planejamento pressupõe adequado nível de conhecimento sobre as atividades, os fatores econômicos, legislação aplicável e as práticas operacionais da entidade, e o nível geral de competência de sua administração.
-> O planejamento deve considerar todos os fatores relevantes na execução dos trabalhos, especialmente os seguintes:
+> O planejamento deve considerar <span class="g-cond">todos os fatores relevantes</span> na execução dos trabalhos, especialmente os seguintes:
 > a) o conhecimento detalhado das práticas contábeis adotadas pela entidade e as alterações procedidas em relação ao exercício anterior;
 > b) o conhecimento detalhado do sistema contábil e de controles internos da entidade e seu grau de confiabilidade;
-> c) os riscos de auditoria e identificação das áreas importantes da entidade, quer pelo volume de transações, quer pela complexidade de suas atividades;
+> c) os <mark>riscos de auditoria</mark> e identificação das áreas importantes da entidade, quer pelo volume de transações, quer pela complexidade de suas atividades;
 > d) a natureza, oportunidade e extensão dos procedimentos de auditoria a serem aplicados;
 > e) a existência de entidades associadas, filiais e partes relacionadas;
-> f) o uso dos trabalhos de outros auditores independentes, especialistas e auditores internos;
+> f) o uso dos trabalhos de <mark>outros auditores independentes, especialistas e auditores internos</mark>;
 > g) a natureza, conteúdo e oportunidade dos pareceres, relatórios e outros informes a serem entregues à entidade; e
 > h) a necessidade de atender prazos estabelecidos por entidades reguladoras ou fiscalizadoras e para a entidade prestar informações aos demais usuários externos.
-> O auditor deve documentar seu planejamento geral e preparar programas de trabalho por escrito, detalhando o que for necessário à compreensão dos procedimentos que serão aplicados, em termos de natureza, oportunidade e extensão.
-> Os programas de trabalho devem ser detalhados de forma a servir como guia e meio de controle de sua execução.
-> O planejamento da auditoria, quando incluir a designação de equipe técnica, deve prever a orientação e a supervisão do auditor, que assumirá total responsabilidade pelos trabalhos executados.
-> A utilização de equipe técnica deve ser prevista de maneira a fornecer razoável segurança de que o trabalho venha a ser executado por pessoa com capacitação profissional, independência e treinamento requeridos nas circunstâncias.
-> O planejamento e os programas de trabalho devem ser revisados e atualizados sempre que novos fatos o recomendarem.
+> O auditor deve documentar seu planejamento geral e preparar <mark>programas de trabalho por escrito</mark>, detalhando o que for necessário à compreensão dos procedimentos que serão aplicados, em termos de natureza, oportunidade e extensão.
+> Os programas de trabalho devem ser detalhados de forma a servir como <mark>guia e meio de controle</mark> de sua execução.
+> O planejamento da auditoria, quando incluir a designação de equipe técnica, deve prever a orientação e a supervisão do auditor, que assumirá <mark>total responsabilidade</mark> pelos trabalhos executados.
+> A utilização de equipe técnica deve ser prevista de maneira a fornecer <mark>razoável segurança</mark> de que o trabalho venha a ser executado por pessoa com capacitação profissional, independência e treinamento requeridos nas circunstâncias.
+> O planejamento e os programas de trabalho devem ser revisados e atualizados <span class="g-cond">sempre que novos fatos</span> o recomendarem.
 
 > [!info]- Ponte
 > - [[#Auditoria Interna;]]: a NBC TI 01 (12.2.1.2) tem uma lista de fatores do planejamento quase igual a esta. Em 26/11 você acertou a questão de "não é fator" pelo motivo errado: "atividades operacionais" está nas duas listas ([[ERRO AUDITORIA]]).
@@ -513,21 +513,21 @@ cssclasses:
 
 > [!quote]- Texto literal: NBC TA 230 (R1), itens 2, 3 e 6 (aula 4, p. 5–6)
 > 2. A documentação de auditoria, que atende às exigências desta Norma e às exigências específicas de documentação de outras normas de auditoria relevantes, fornece:
-> (a) evidência da base do auditor para uma conclusão quanto ao cumprimento do objetivo global do auditor (NBC TA 200); e
-> (b) evidência de que a auditoria foi planejada e executada em conformidade com as normas de auditoria e exigências legais e regulamentares aplicáveis.
+> (a) <mark>evidência da base do auditor para uma conclusão</mark> quanto ao cumprimento do objetivo global do auditor (NBC TA 200); e
+> (b) evidência de que a auditoria foi <mark>planejada e executada</mark> em conformidade com as normas de auditoria e exigências legais e regulamentares aplicáveis.
 >
 > 3. A documentação de auditoria serve para várias finalidades adicionais, que incluem:
 > • assistir a equipe de trabalho no planejamento e execução da auditoria;
 > • assistir aos membros da equipe de trabalho responsáveis pela direção e supervisão do trabalho de auditoria e no cumprimento de suas responsabilidades de revisão...;
-> • permitir que a equipe de trabalho possa ser responsabilizada por seu trabalho;
+> • permitir que a equipe de trabalho <mark>possa ser responsabilizada</mark> por seu trabalho;
 > • manter um registro de assuntos de importância recorrente para auditorias futuras;
-> • permitir a condução de revisões e inspeções de controle de qualidade em conformidade com a NBC PA 01 – Controle de Qualidade...;
-> • permitir a condução de inspeções externas em conformidade com as exigências legais, regulamentares e outras exigências aplicáveis.
+> • permitir a condução de <mark>revisões e inspeções de controle de qualidade</mark> em conformidade com a NBC PA 01 – Controle de Qualidade...;
+> • permitir a condução de <mark>inspeções externas</mark> em conformidade com as exigências legais, regulamentares e outras exigências aplicáveis.
 >
 > 6. Para fins das normas de auditoria, os seguintes termos possuem os significados atribuídos abaixo:
-> (a) Documentação de auditoria é o registro dos procedimentos de auditoria executados, da evidência de auditoria relevante obtida e conclusões alcançadas pelo auditor (usualmente também é utilizada a expressão "papéis de trabalho").
-> (b) Arquivo de auditoria compreende uma ou mais pastas ou outras formas de armazenamento, em forma física ou eletrônica que contêm os registros que constituem a documentação de trabalho específico.
-> (c) Auditor experiente é um indivíduo (interno ou externo à firma de auditoria) que possui experiência prática de auditoria e conhecimento razoável de:
+> (a) Documentação de auditoria é o <mark>registro dos procedimentos de auditoria executados</mark>, da evidência de auditoria relevante obtida e conclusões alcançadas pelo auditor (usualmente também é utilizada a expressão "papéis de trabalho").
+> (b) Arquivo de auditoria compreende uma ou mais <mark>pastas ou outras formas de armazenamento</mark>, em forma física ou eletrônica que contêm os registros que constituem a documentação de trabalho específico.
+> (c) Auditor experiente é um indivíduo (<span class="g-cond">interno ou externo</span> à firma de auditoria) que possui <mark>experiência prática de auditoria e conhecimento razoável</mark> de:
 > (i) processos de auditoria;
 > (ii) normas de auditoria e exigências legais e regulamentares aplicáveis;
 > (iii) ambiente de negócios em que opera a entidade; e
@@ -553,27 +553,27 @@ cssclasses:
 - A forma, o conteúdo e a extensão variam com sete fatores: porte e complexidade da entidade; natureza dos procedimentos; riscos de distorção relevante; importância da evidência; exceções encontradas; necessidade de documentar conclusão que não se percebe do trabalho feito; metodologia e ferramentas (A2).
 
 > [!quote]- Texto literal: NBC TA 230 (R1), A2, A3, A5 e A7 (transcrição do TEC, p. 4–6)
-> A2. A forma, o conteúdo e a extensão da documentação de auditoria dependem de fatores como: (a) tamanho e complexidade da entidade; (b) natureza dos procedimentos de auditoria a serem executados; (c) riscos identificados de distorção relevante; (d) importância da evidência de auditoria obtida; (e) natureza e extensão das exceções identificadas; (f) necessidade de documentar a conclusão ou a base da conclusão não prontamente determinável a partir da documentação do trabalho executado ou da evidência de auditoria obtida; (g) metodologia e as ferramentas de auditoria usadas.
+> A2. A forma, o conteúdo e a extensão da documentação de auditoria <mark>dependem de fatores como</mark>: (a) tamanho e complexidade da entidade; (b) natureza dos procedimentos de auditoria a serem executados; (c) riscos identificados de distorção relevante; (d) importância da evidência de auditoria obtida; (e) natureza e extensão das exceções identificadas; (f) necessidade de documentar a conclusão ou a base da conclusão não prontamente determinável a partir da documentação do trabalho executado ou da evidência de auditoria obtida; (g) metodologia e as ferramentas de auditoria usadas.
 >
-> A3. A documentação de auditoria pode ser registrada em papel, em formatos eletrônicos ou outros. Exemplos de documentação de auditoria incluem: (a) programas de auditoria; (b) análises; (c) memorandos de assuntos do trabalho; (d) resumos de assuntos significativos; (e) cartas de confirmação e representação; (f) listas de verificação; (g) correspondências (inclusive correio eletrônico) referentes a assuntos significativos. O auditor pode incluir resumos ou cópias de registros da entidade (por exemplo, contratos e acordos significativos e específicos) como parte da documentação de auditoria. A documentação de auditoria, porém, não substitui os registros contábeis da entidade.
+> A3. A documentação de auditoria pode ser registrada em papel, em formatos eletrônicos ou outros. Exemplos de documentação de auditoria incluem: (a) programas de auditoria; (b) análises; (c) memorandos de assuntos do trabalho; (d) resumos de assuntos significativos; (e) cartas de confirmação e representação; (f) listas de verificação; (g) correspondências (inclusive correio eletrônico) referentes a assuntos significativos. O auditor <span class="g-cond">pode incluir resumos ou cópias</span> de registros da entidade (por exemplo, contratos e acordos significativos e específicos) como parte da documentação de auditoria. A documentação de auditoria, porém, <mark>não substitui os registros contábeis</mark> da entidade.
 >
-> A5. Explicações verbais do auditor, por si só, não representam documentação adequada para o trabalho executado pelo auditor ou para as conclusões obtidas, mas podem ser usadas para explicar ou esclarecer informações contidas na documentação de auditoria.
+> A5. Explicações verbais do auditor, <span class="g-cond">por si só</span>, <mark>não representam documentação adequada</mark> para o trabalho executado pelo auditor ou para as conclusões obtidas, mas podem ser usadas para explicar ou esclarecer informações contidas na documentação de auditoria.
 >
-> A7. A documentação de auditoria fornece evidências de que a auditoria está em conformidade com as normas de auditoria. Contudo, não é necessário nem praticável para o auditor documentar todos os assuntos considerados ou todos os julgamentos profissionais exercidos na auditoria. Além disso, é desnecessário o auditor documentar separadamente (como em lista de verificação, por exemplo) a conformidade em assuntos já demonstrada por documentos incluídos no arquivo de auditoria. Por exemplo: • a existência de plano de auditoria adequadamente documentado demonstra que o auditor planejou a auditoria; • a existência de carta de contratação assinada no arquivo de auditoria demonstra que o auditor e a administração concordaram com os termos do trabalho de auditoria, ou, quando apropriado, junto aos responsáveis pela governança; • o relatório do auditor que contém opinião com ressalva demonstra que o auditor cumpriu o requisito de expressar opinião com ressalva sob as circunstâncias especificadas nas normas; • em relação às exigências que se aplicam geralmente ao longo de toda a auditoria, podem haver várias maneiras pelas quais a conformidade a elas pode ser demonstrada no arquivo de auditoria:
+> A7. A documentação de auditoria fornece evidências de que a auditoria está em conformidade com as normas de auditoria. Contudo, <mark>não é necessário nem praticável</mark> para o auditor documentar todos os assuntos considerados ou todos os julgamentos profissionais exercidos na auditoria. Além disso, é <span class="g-cond">desnecessário</span> o auditor documentar separadamente (como em lista de verificação, por exemplo) a conformidade em assuntos já demonstrada por documentos incluídos no arquivo de auditoria. Por exemplo: • a existência de plano de auditoria adequadamente documentado demonstra que o auditor planejou a auditoria; • a existência de carta de contratação assinada no arquivo de auditoria demonstra que o auditor e a administração concordaram com os termos do trabalho de auditoria, ou, quando apropriado, junto aos responsáveis pela governança; • o relatório do auditor que contém opinião com ressalva demonstra que o auditor cumpriu o requisito de expressar opinião com ressalva sob as circunstâncias especificadas nas normas; • em relação às exigências que se aplicam geralmente ao longo de toda a auditoria, podem haver várias maneiras pelas quais a conformidade a elas pode ser demonstrada no arquivo de auditoria:
 
 > [!warning]- Pendência
 > Literal copiado da transcrição do TEC, porque o site do CFC não abriu em 17/12/2026. O fim do A7 está cortado no PDF. Conferir no texto oficial.
 
 > [!quote]- Texto literal: NBC TA 230 (R1), registros exigidos (aula 4, p. 8–9)
 > Ao documentar a natureza, a época e a extensão dos procedimentos de auditoria executados, o auditor deve registrar ainda:
-> (a) as características que identificam os itens ou assuntos específicos testados;
-> (b) quem executou o trabalho de auditoria e a data em que foi concluído; e
-> (c) quem revisou o trabalho de auditoria executado e a data e extensão de tal revisão.
+> (a) as <mark>características que identificam</mark> os itens ou assuntos específicos testados;
+> (b) <mark>quem executou o trabalho</mark> de auditoria e a data em que foi concluído; e
+> (c) <mark>quem revisou o trabalho</mark> de auditoria executado e a data e extensão de tal revisão.
 >
-> Se, também em circunstâncias excepcionais, o auditor executar procedimentos novos ou adicionais ou chegar a outras conclusões após a data do relatório, o auditor deve documentar:
+> Se, também em <span class="g-cond">circunstâncias excepcionais</span>, o auditor executar procedimentos novos ou adicionais ou chegar a outras conclusões <span class="g-prazo">após a data do relatório</span>, o auditor deve documentar:
 > (a) as circunstâncias identificadas;
 > (b) os procedimentos novos ou adicionais executados, a evidência de auditoria obtida e as novas conclusões alcançadas, e seu efeito sobre o relatório do auditor; e
-> (c) quando e por quem as modificações resultantes da documentação de auditoria foram executadas e revisadas.
+> (c) <mark>quando e por quem</mark> as modificações resultantes da documentação de auditoria foram executadas e revisadas.
 
 > [!warning]- Pendência
 > O PDF reproduz essas listas no corpo do texto, sem o número do item; o resto deste heading é paráfrase do PDF. Conferir os números dos itens e a redação no texto oficial da NBC TA 230 (R1).
@@ -613,10 +613,10 @@ cssclasses:
   - a confidencialidade é **dever permanente**, salvo autorização específica do cliente ou dever legal, regulamentar ou ético.
 
 > [!quote]- Texto literal: NBC T 11 e NBC PA 01 (revogadas), propriedade e confidencialidade (aula 4, p. 12)
-> Os papéis de trabalho são de propriedade exclusiva do auditor.
-> Partes ou excertos destes podem, a critério do auditor, ser postos à disposição da entidade (cliente), desde que essa divulgação não prejudique a validade do trabalho realizado ou a independência da firma ou do seu pessoal.
-> Os papéis de trabalho, quando solicitados por terceiros, somente podem ser disponibilizados após autorização formal da entidade auditada.
-> A confidencialidade dos papéis de trabalho é dever permanente do auditor. Os requisitos éticos relevantes estabelecem a obrigação do pessoal da firma de observar durante todo o tempo a confidencialidade das informações contidas na documentação do trabalho, a menos que tenha sido fornecida uma autorização específica pelo cliente para a sua divulgação, ou que haja responsabilidades nos termos de leis, de regulamentos ou de requisitos éticos relevantes para isso.
+> Os papéis de trabalho são de <mark>propriedade exclusiva do auditor</mark>.
+> Partes ou excertos destes podem, <span class="g-cond">a critério do auditor</span>, ser postos à disposição da entidade (cliente), <span class="g-cond">desde que</span> essa divulgação não prejudique a validade do trabalho realizado ou a independência da firma ou do seu pessoal.
+> Os papéis de trabalho, quando solicitados por terceiros, somente podem ser disponibilizados após <mark>autorização formal da entidade auditada</mark>.
+> A confidencialidade dos papéis de trabalho é <mark>dever permanente do auditor</mark>. Os requisitos éticos relevantes estabelecem a obrigação do pessoal da firma de observar durante todo o tempo a confidencialidade das informações contidas na documentação do trabalho, <span class="g-cond">a menos que</span> tenha sido fornecida uma autorização específica pelo cliente para a sua divulgação, ou que haja responsabilidades nos termos de leis, de regulamentos ou de requisitos éticos relevantes para isso.
 
 
 # Bloco B:
@@ -678,13 +678,13 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 > [!quote]- Texto literal: NBC TA 320, itens 9, 10, 11 e A14 (PDF Aud. 9, p. 11 e 13)
 > 9. Para fins das normas de auditoria, os seguintes termos têm os significados atribuídos a seguir:
-> (a) materialidade de desempenho o valor ou valores definidos pelo auditor como menor do que a materialidade das demonstrações contábeis como um todo a fim de reduzir o risco de agregação a um nível adequado. Se aplicável, a materialidade de desempenho também se refere ao valor ou valores definidos pelo auditor em um nível inferior ao nível ou níveis de materialidade de classes específicas de transações, saldos contábeis ou divulgações.
-> (b) Risco de agregação – A probabilidade de que o agregado de distorções não corrigidas e não detectadas exceda a materialidade das demonstrações contábeis como um todo.
+> (a) materialidade de desempenho o valor ou valores definidos pelo auditor como <mark>menor do que a materialidade das demonstrações contábeis</mark> como um todo a fim de reduzir o risco de agregação a um nível adequado. Se aplicável, a materialidade de desempenho também se refere ao valor ou valores definidos pelo auditor em um nível inferior ao nível ou níveis de materialidade de classes específicas de transações, saldos contábeis ou divulgações.
+> (b) Risco de agregação – A probabilidade de que o agregado de distorções não corrigidas e não detectadas <mark>exceda a materialidade das demonstrações contábeis como um todo</mark>.
 >
-> 10. Ao estabelecer a estratégia global de auditoria, o auditor deve determinar a materialidade para as demonstrações contábeis como um todo. (...)
-> 11. O auditor deve determinar a materialidade para execução da auditoria com o objetivo de avaliar os riscos de distorções relevantes e determinar a natureza, a época e a extensão de procedimentos adicionais de auditoria.
+> 10. Ao estabelecer a estratégia global de auditoria, o auditor deve determinar a <mark>materialidade para as demonstrações contábeis como um todo</mark>. (...)
+> 11. O auditor deve determinar a <mark>materialidade para execução da auditoria</mark> com o objetivo de avaliar os riscos de distorções relevantes e determinar a natureza, a época e a extensão de procedimentos adicionais de auditoria.
 >
-> A14. A materialidade das demonstrações contábeis como um todo (...) pode precisar ser revista em decorrência de mudança nas circunstâncias que ocorreram durante a auditoria (...), novas informações, ou mudança no entendimento do auditor sobre a entidade e suas operações em decorrência da execução de procedimentos adicionais de auditoria.
+> A14. A materialidade das demonstrações contábeis como um todo (...) <span class="g-cond">pode precisar ser revista</span> em decorrência de mudança nas circunstâncias que ocorreram durante a auditoria (...), novas informações, ou mudança no entendimento do auditor sobre a entidade e suas operações em decorrência da execução de procedimentos adicionais de auditoria.
 
 > [!tip]- Lupa: materialidade global × execução × revisão
 > **A ideia:** a materialidade global é o teto para as DCs como um todo; a de execução (desempenho) é uma margem de segurança **abaixo** dela para evitar que várias pequenas distorções somadas ultrapassem o teto (**risco de agregação**).
@@ -754,11 +754,11 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > **Erro clássico FGV:** dizer que controles internos eficazes *eliminam* o risco de controle (só reduzem), que procedimentos de auditoria reduzem o *risco inerente* (só reduzem o de detecção), ou confundir a definição de risco inerente ("antes de considerar controles") com risco de controle ("não prevenido/detectado pelo controle interno").
 
 > [!quote]- Texto literal: NBC TA 315 (R2), itens 4(j), 4(l), 13 e 14 (PDF Aud. 8, p. 9–10)
-> 4. (...) (j) Procedimentos de avaliação de riscos são procedimentos de auditoria planejados e realizados para identificar e avaliar os riscos de distorção relevante independentemente se causados por fraude ou erro nos níveis das demonstrações contábeis e da afirmação.
-> (l) Risco significativo é o risco identificado de distorção relevante: (i) para o qual a avaliação do risco inerente está próxima ao limite superior do spectrum de risco inerente devido à extensão na qual os fatores de risco inerentes afetam a combinação de probabilidade de ocorrência da distorção e a magnitude da distorção potencial caso ocorra a distorção; ou (ii) ele deve ser tratado como risco significativo de acordo com os requisitos de outras normas de auditoria.
+> 4. (...) (j) Procedimentos de avaliação de riscos são procedimentos de auditoria planejados e realizados para <mark>identificar e avaliar os riscos de distorção relevante</mark> <span class="g-cond">independentemente</span> se causados por fraude ou erro nos níveis das demonstrações contábeis e da afirmação.
+> (l) Risco significativo é o risco identificado de distorção relevante: (i) para o qual a avaliação do risco inerente está próxima ao <mark>limite superior do spectrum de risco inerente</mark> devido à extensão na qual os fatores de risco inerentes afetam a combinação de probabilidade de ocorrência da distorção e a magnitude da distorção potencial caso ocorra a distorção; ou (ii) ele <span class="g-cond">deve ser tratado como risco significativo</span> de acordo com os requisitos de outras normas de auditoria.
 >
-> 13. O auditor deve planejar e realizar procedimentos de avaliação de riscos para obter evidência de auditoria que forneça uma base adequada para: (a) a identificação e a avaliação dos riscos de distorção relevante, independentemente se causados por fraude ou erro, nos níveis das demonstrações contábeis e da afirmação; e (b) o planejamento de procedimentos adicionais de auditoria de acordo com a NBC TA 330.
-> 14. Os procedimentos de avaliação de riscos devem incluir: (a) indagações junto à administração e a outros indivíduos apropriados da entidade, incluindo indivíduos da função de auditoria interna (caso essa função exista); (b) procedimentos analíticos; (c) observação e inspeção.
+> 13. O auditor deve planejar e realizar procedimentos de avaliação de riscos para obter evidência de auditoria que forneça <mark>uma base adequada</mark> para: (a) a identificação e a avaliação dos riscos de distorção relevante, independentemente se causados por fraude ou erro, nos níveis das demonstrações contábeis e da afirmação; e (b) o planejamento de procedimentos adicionais de auditoria de acordo com a NBC TA 330.
+> 14. Os procedimentos de avaliação de riscos devem incluir: (a) <mark>indagações junto à administração</mark> e a outros indivíduos apropriados da entidade, incluindo indivíduos da função de auditoria interna (caso essa função exista); (b) procedimentos analíticos; (c) observação e inspeção.
 
 > [!example]- Cobrado pela FGV (4 questões — PDF Aud. 8)
 > - **FGV · CGU 2022** → quanto **maiores** os riscos de distorção relevante, **menor** o risco de detecção aceitável; errado dizer que controle eficaz elimina RC ou que procedimento de auditoria reduz RI (gab. C) (p. 20–21).
@@ -800,21 +800,21 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
   - **projetada**: a <mark>melhor estimativa do auditor</mark> das distorções na população, projetando as encontradas na **amostra**.
 
 > [!quote]- Texto literal: NBC TA 450 (R1), itens 7, 8, 9, 11, 12, 13 e 14 (como transcritos no PDF Aud. 16, p. 20–24)
-> 7. Se, por solicitação do auditor, a administração examinou uma classe de transações, saldos contábeis ou divulgação e corrigiu distorções que foram detectadas, o auditor deve executar procedimentos adicionais de auditoria para determinar se continua havendo distorções.
+> 7. Se, por solicitação do auditor, a administração examinou uma classe de transações, saldos contábeis ou divulgação e corrigiu distorções que foram detectadas, o auditor deve executar <mark>procedimentos adicionais de auditoria</mark> para determinar se <span class="g-cond">continua havendo distorções</span>.
 >
-> 8. O auditor deve comunicar tempestivamente ao nível apropriado da administração todas as distorções detectadas durante a auditoria, a menos que seja proibido por lei ou regulamento (NBC TA 260 – Comunicação com os Responsáveis pela Governança, item 7). O auditor deve requerer que a administração corrija essas distorções.
+> 8. O auditor deve comunicar tempestivamente ao nível apropriado da administração <mark>todas as distorções detectadas</mark> durante a auditoria, <span class="g-cond">a menos que</span> seja proibido por lei ou regulamento (NBC TA 260 – Comunicação com os Responsáveis pela Governança, item 7). O auditor deve requerer que a administração corrija essas distorções.
 >
-> 9. Se a administração recusar-se a corrigir algumas das distorções reportadas pelo auditor, este deve obter o entendimento sobre as razões pelas quais a administração decidiu por não efetuar as correções e deve considerar esse entendimento ao avaliar se as demonstrações contábeis como um todo estão livres de distorções relevantes.
+> 9. Se a administração recusar-se a corrigir algumas das distorções reportadas pelo auditor, este deve obter o <mark>entendimento sobre as razões</mark> pelas quais a administração decidiu por não efetuar as correções e deve considerar esse entendimento ao avaliar se as demonstrações contábeis como um todo estão livres de distorções relevantes.
 >
-> 11. O auditor deve determinar se as distorções não corrigidas são relevantes, individualmente ou em conjunto. Ao fazer essa determinação, o auditor deve considerar:
-> (a) a magnitude e a natureza das distorções, tanto em relação a classes específicas de transações, saldos contábeis ou divulgação quanto às demonstrações contábeis como um todo, e as circunstâncias específicas de sua ocorrência (ver itens A16 a A22 e A24 a A25); e
-> (b) o efeito de distorções não corrigidas relacionadas a períodos anteriores sobre as classes relevantes de transações, saldos contábeis ou divulgação, e sobre as demonstrações contábeis como um todo (ver item A23).
+> 11. O auditor deve determinar se as distorções não corrigidas são relevantes, <span class="g-cond">individualmente ou em conjunto</span>. Ao fazer essa determinação, o auditor deve considerar:
+> (a) a <mark>magnitude e a natureza</mark> das distorções, tanto em relação a classes específicas de transações, saldos contábeis ou divulgação quanto às demonstrações contábeis como um todo, e as circunstâncias específicas de sua ocorrência (ver itens A16 a A22 e A24 a A25); e
+> (b) o efeito de distorções não corrigidas relacionadas a <mark>períodos anteriores</mark> sobre as classes relevantes de transações, saldos contábeis ou divulgação, e sobre as demonstrações contábeis como um todo (ver item A23).
 >
-> 12. O auditor deve comunicar as distorções não corrigidas aos responsáveis pela governança e o efeito que elas, individualmente ou em conjunto, podem ter sobre a opinião no seu relatório de auditoria, a menos que seja proibido por lei ou regulamento. (NBC TA 260, item 7) A comunicação do auditor deve identificar distorções não corrigidas individualmente relevantes. O auditor deve requerer a correção das distorções não corrigidas (ver itens A26 a A28).
+> 12. O auditor deve comunicar as distorções não corrigidas aos <span class="g-comp">responsáveis pela governança</span> e o efeito que elas, individualmente ou em conjunto, podem ter sobre a opinião no seu relatório de auditoria, <span class="g-cond">a menos que</span> seja proibido por lei ou regulamento. (NBC TA 260, item 7) A comunicação do auditor deve identificar distorções não corrigidas individualmente relevantes. O auditor deve <mark>requerer a correção</mark> das distorções não corrigidas (ver itens A26 a A28).
 >
-> 13. O auditor deve, também, comunicar aos responsáveis pela governança o efeito de distorções não corrigidas relacionadas a períodos anteriores sobre as classes relevantes de transações, saldos contábeis ou divulgação, e sobre as demonstrações contábeis como um todo.
+> 13. O auditor deve, também, comunicar aos responsáveis pela governança o <mark>efeito de distorções não corrigidas relacionadas a períodos anteriores</mark> sobre as classes relevantes de transações, saldos contábeis ou divulgação, e sobre as demonstrações contábeis como um todo.
 >
-> 14. O auditor deve solicitar representação formal da administração e, quando apropriado, dos responsáveis pela governança, sobre se acreditam que os efeitos de distorções não corrigidas são não relevantes, individualmente e em conjunto, para as demonstrações contábeis como um todo. O resumo desses itens (demonstrativo de ajustes não registrados) deve estar incluído na representação formal ou anexo a ela.
+> 14. O auditor deve solicitar <mark>representação formal</mark> da administração e, quando apropriado, dos responsáveis pela governança, sobre se acreditam que os efeitos de distorções não corrigidas são <span class="g-cond">não relevantes</span>, individualmente e em conjunto, para as demonstrações contábeis como um todo. O resumo desses itens (demonstrativo de ajustes não registrados) deve estar incluído na representação formal ou anexo a ela.
 
 > [!tip]- Lupa: o caminho da distorção e os três tipos
 > **A ideia:** o auditor não corrige nada; ele **acha, conta, pede a correção e pesa o que sobrou**.
@@ -843,15 +843,15 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 ⚠️ Na #2893655 (FGV, ALEP 2024) os três itens eram indicadores (gabarito E). Marquei "I e II" nas duas vezes (29/09 e 06/10), deixando de fora a reapresentação.
 
 > [!quote]- Texto literal: NBC TA 265, definição, A5 e A7 (comentário do TEC, #2893655)
-> Deficiência significativa de controle interno é a deficiência ou a combinação de deficiências de controle interno que, no julgamento profissional do auditor, é de importância suficiente para merecer a atenção dos responsáveis pela governança (ver item A5).
+> Deficiência significativa de controle interno é a deficiência ou a combinação de deficiências de controle interno que, no julgamento profissional do auditor, é de importância suficiente para <mark>merecer a atenção dos responsáveis pela governança</mark> (ver item A5).
 >
-> A5. A importância de uma deficiência ou de uma combinação de deficiências de controle interno não depende somente se a distorção realmente ocorreu, mas, também, da probabilidade de que a distorção poderia ocorrer e a possível magnitude da distorção. Portanto, podem existir deficiências significativas mesmo que o auditor não tenha identificado distorções durante a auditoria.
+> A5. A importância de uma deficiência ou de uma combinação de deficiências de controle interno <span class="g-cond">não depende somente</span> se a distorção realmente ocorreu, mas, também, da <mark>probabilidade de que a distorção poderia ocorrer</mark> e a possível magnitude da distorção. Portanto, podem existir deficiências significativas <span class="g-cond">mesmo que</span> o auditor não tenha identificado distorções durante a auditoria.
 >
 > A7. Os indicadores de deficiência significativa do controle interno incluem, por exemplo:
 > (...)
-> - evidência da incapacidade da administração de supervisionar a elaboração das demonstrações contábeis;
+> - evidência da <mark>incapacidade da administração</mark> de supervisionar a elaboração das demonstrações contábeis;
 > - distorção detectada pelos procedimentos do auditor que não foi prevenida ou detectada e corrigida, pelo controle interno da entidade;
-> - reapresentação de demonstrações contábeis emitidas anteriormente para refletir a correção de distorção relevante devido a erro ou a fraude;
+> - <mark>reapresentação de demonstrações contábeis</mark> emitidas anteriormente para refletir a correção de distorção relevante devido a erro ou a fraude;
 > (...)
 
 > [!warning]- Pendência: lista do A7 incompleta
@@ -884,11 +884,11 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 > [!quote]- Texto literal: NBC TA 315 (R2), item 12(c), (d), (e) e (m) (PDF Aud. 11, p. 14–15)
 > 12. Para fins das normas de auditoria, os termos abaixo têm os seguintes significados:
-> (c) Controles – políticas ou procedimentos que uma entidade estabelece para alcançar os objetivos de controle da administração ou dos responsáveis pela governança. (...)
-> (d) Controles gerais de tecnologia da informação (TI) são os controles sobre os processos de TI da entidade que suportam a operação adequada contínua do ambiente de TI, incluindo o funcionamento efetivo continuado dos controles de processamento de informações e a integridade das informações (ou seja, a integridade, a precisão e a validade das informações) no sistema de informações da entidade.
-> (e) Controles de processamento de informações são os controles relacionados com o processamento das informações em aplicativos de TI ou processos manuais de informações no sistema de informação da entidade que abordam diretamente os riscos à integridade das informações (...).
-> (m) Sistema de controle interno é o sistema planejado, implementado e mantido pelos responsáveis pela governança, pela administração e por outros empregados para fornecer segurança razoável quanto ao alcance dos objetivos da entidade no que se refere à confiabilidade dos relatórios financeiros, à efetividade e eficiência das operações e à conformidade com leis e regulamentos aplicáveis. Para fins das normas de auditoria, o sistema de controles internos consiste de cinco componentes interrelacionados:
-> (i) ambiente de controle; (ii) processo de avaliação de riscos da entidade; (iii) processo da entidade para monitorar o sistema de controles internos; (iv) sistema de informação e comunicação; e (v) atividades de controle.
+> (c) Controles – políticas ou procedimentos que uma entidade estabelece para alcançar os <mark>objetivos de controle</mark> da administração ou dos responsáveis pela governança. (...)
+> (d) Controles gerais de tecnologia da informação (TI) são os <mark>controles sobre os processos de TI</mark> da entidade que suportam a operação adequada contínua do ambiente de TI, incluindo o funcionamento efetivo continuado dos controles de processamento de informações e a integridade das informações (ou seja, a integridade, a precisão e a validade das informações) no sistema de informações da entidade.
+> (e) Controles de processamento de informações são os controles relacionados com o processamento das informações em aplicativos de TI ou processos manuais de informações no sistema de informação da entidade que <mark>abordam diretamente os riscos à integridade</mark> das informações (...).
+> (m) Sistema de controle interno é o sistema planejado, implementado e mantido pelos <span class="g-comp">responsáveis pela governança, pela administração e por outros empregados</span> para fornecer <mark>segurança razoável</mark> quanto ao alcance dos objetivos da entidade no que se refere à confiabilidade dos relatórios financeiros, à efetividade e eficiência das operações e à conformidade com leis e regulamentos aplicáveis. Para fins das normas de auditoria, o sistema de controles internos consiste de <span class="g-num">cinco componentes</span> interrelacionados:
+> (i) <mark>ambiente de controle</mark>; (ii) processo de avaliação de riscos da entidade; (iii) processo da entidade para monitorar o sistema de controles internos; (iv) sistema de informação e comunicação; e (v) atividades de controle.
 
 > [!tip]- Lupa: os 5 componentes e a relação inversa com os testes substantivos
 > **A ideia:** memorize os 5 componentes como **A-A-M-I-A** (Ambiente, Avaliação de riscos, Monitoramento, Informação/comunicação, Atividades de controle). O **Ambiente de controle** é o alicerce ("dá o tom") — deficiências nele enfraquecem todos os outros.
@@ -920,21 +920,21 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
   - **Assuntos de ponderação (A6 — NÃO são indicadores do A7):** probabilidade de distorção futura; suscetibilidade a perda/fraude; **subjetividade e complexidade na determinação de valores estimados** (ex.: valor de mercado); valores expostos; volume de atividade; importância dos controles; causa/frequência das exceções; interação com outras deficiências.
 
 > [!quote]- Texto literal: NBC TA 265, itens 6, 9, 10, 11 e A7 (PDF Aud. 11, p. 21–23)
-> Deficiência de controle interno existe quando: (i) o controle é planejado, implementado ou operado de tal forma que não consegue prevenir, ou detectar e corrigir tempestivamente, distorções nas demonstrações contábeis; ou (ii) falta um controle necessário para prevenir, ou detectar e corrigir tempestivamente, distorções nas demonstrações contábeis.
+> Deficiência de controle interno existe quando: (i) o controle é planejado, implementado ou operado de tal forma que não consegue <mark>prevenir, ou detectar e corrigir tempestivamente</mark>, distorções nas demonstrações contábeis; ou (ii) <span class="g-cond">falta um controle necessário</span> para prevenir, ou detectar e corrigir tempestivamente, distorções nas demonstrações contábeis.
 >
-> 9. O auditor deve comunicar tempestivamente por escrito as deficiências significativas de controle interno identificadas durante a auditoria aos responsáveis pela governança.
-> 10. O auditor também deve comunicar tempestivamente à administração no nível apropriado de responsabilidade:
-> (a) por escrito, as deficiências significativas de controle interno que o auditor comunicou ou pretende comunicar aos responsáveis pela governança, a menos que não seja apropriado nas circunstâncias comunicar diretamente à administração; e
-> (b) outras deficiências de controle interno identificadas durante a auditoria que não foram comunicadas à administração ou a outras partes e que, no julgamento profissional do auditor, são de importância suficiente para merecer a atenção da administração.
-> 11. O auditor deve incluir na comunicação por escrito das deficiências significativas de controle interno: (a) descrição das deficiências e explicação de seus possíveis efeitos; e (b) informações suficientes para permitir que os responsáveis pela governança e a administração entendam o contexto da comunicação. O auditor deve especificamente explicar que: (i) o objetivo da auditoria era o de expressar uma opinião sobre as demonstrações contábeis; (ii) a auditoria incluiu a consideração do controle interno relevante para a elaboração das demonstrações contábeis com a finalidade de planejar procedimentos de auditoria que são apropriados nas circunstâncias, mas não para fins de expressar uma opinião sobre a eficácia do controle interno; (iii) os assuntos comunicados estão limitados às deficiências que o auditor identificou durante a auditoria e concluiu serem de importância suficiente para comunicar aos responsáveis pela governança.
+> 9. O auditor deve comunicar tempestivamente <span class="g-cond">por escrito</span> as deficiências significativas de controle interno identificadas durante a auditoria <span class="g-comp">aos responsáveis pela governança</span>.
+> 10. O auditor também deve comunicar tempestivamente <span class="g-comp">à administração no nível apropriado</span> de responsabilidade:
+> (a) por escrito, as deficiências significativas de controle interno que o auditor comunicou ou pretende comunicar aos responsáveis pela governança, <span class="g-cond">a menos que</span> não seja apropriado nas circunstâncias comunicar diretamente à administração; e
+> (b) <mark>outras deficiências de controle interno</mark> identificadas durante a auditoria que não foram comunicadas à administração ou a outras partes e que, no julgamento profissional do auditor, são de importância suficiente para merecer a atenção da administração.
+> 11. O auditor deve incluir na comunicação por escrito das deficiências significativas de controle interno: (a) <mark>descrição das deficiências e explicação de seus possíveis efeitos</mark>; e (b) informações suficientes para permitir que os responsáveis pela governança e a administração entendam o contexto da comunicação. O auditor deve especificamente explicar que: (i) o objetivo da auditoria era o de expressar uma opinião sobre as demonstrações contábeis; (ii) a auditoria incluiu a consideração do controle interno relevante para a elaboração das demonstrações contábeis com a finalidade de planejar procedimentos de auditoria que são apropriados nas circunstâncias, <span class="g-cond">mas não para fins de expressar uma opinião</span> sobre a eficácia do controle interno; (iii) os assuntos comunicados estão limitados às deficiências que o auditor identificou durante a auditoria e concluiu serem de importância suficiente para comunicar aos responsáveis pela governança.
 >
 > A7. Os indicadores de deficiência significativa do controle interno incluem, por exemplo:
-> • Evidência de aspectos ineficazes do ambiente de controle, como: indicações de que transações significativas, nas quais a administração está financeiramente interessada, não estão sendo apropriadamente analisadas pelos responsáveis pela governança; identificação de fraude da administração, relevante ou não, que não foi prevenida pelo controle interno da entidade; falha da administração ao não implementar medidas corretivas apropriadas para as deficiências significativas anteriormente comunicadas;
-> • Ausência de processo de avaliação de risco na entidade em que a existência desse processo seria normalmente esperada;
+> • Evidência de aspectos ineficazes do <mark>ambiente de controle</mark>, como: indicações de que transações significativas, nas quais a administração está financeiramente interessada, não estão sendo apropriadamente analisadas pelos responsáveis pela governança; identificação de fraude da administração, relevante ou não, que não foi prevenida pelo controle interno da entidade; falha da administração ao não implementar medidas corretivas apropriadas para as deficiências significativas anteriormente comunicadas;
+> • <mark>Ausência de processo de avaliação de risco</mark> na entidade em que a existência desse processo seria normalmente esperada;
 > • Evidência de processo de avaliação de risco ineficaz (...);
-> • Evidência de resposta ineficaz a riscos significativos identificados (por exemplo, ausência de controle sobre esses riscos);
+> • Evidência de <mark>resposta ineficaz a riscos significativos</mark> identificados (por exemplo, ausência de controle sobre esses riscos);
 > • Distorção detectada pelos procedimentos do auditor que não foi prevenida ou detectada e corrigida, pelo controle interno da entidade;
-> • Reapresentação de demonstrações contábeis emitidas anteriormente para refletir a correção de distorção relevante devido a erro ou a fraude;
+> • <mark>Reapresentação de demonstrações contábeis</mark> emitidas anteriormente para refletir a correção de distorção relevante devido a erro ou a fraude;
 > • Evidência da incapacidade da administração de supervisionar a elaboração das demonstrações contábeis.
 
 > [!tip]- Lupa: A6 × A7 e a regra do "por escrito" na NBC TA 265
@@ -990,7 +990,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 > **O erro clássico:** a banca oferece "revisão analítica" e "procedimentos analíticos" ao lado de "recálculo" e "circularização". Nas duas tentativas marquei o analítico.
 
 > [!quote]- Texto literal: NBC TA 330, procedimentos relacionados ao encerramento (comentário do TEC, #3952163)
-> […] os procedimentos substantivos do auditor devem incluir obrigatoriamente a etapa de "confrontar ou conciliar as informações nas demonstrações contábeis com os registros contábeis que as suportam", bem como o exame de lançamentos relevantes de diário e outros ajustes efetuados durante a elaboração das demonstrações.
+> […] os procedimentos substantivos do auditor devem incluir <span class="g-cond">obrigatoriamente</span> a etapa de "<mark>confrontar ou conciliar</mark> as informações nas demonstrações contábeis com os registros contábeis que as suportam", bem como o exame de lançamentos relevantes de diário e outros ajustes efetuados durante a elaboração das demonstrações.
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q40 (gab. A · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -1032,10 +1032,10 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 > [!quote]- Texto literal: NBC TA 330 (R1), itens 5 e 6 (como transcritos no PDF Aud. 16, p. 24–25)
 > Respostas gerais
-> 5. O auditor deve planejar e implementar respostas gerais para tratar dos riscos avaliados de distorção relevante no nível das demonstrações contábeis.
+> 5. O auditor deve planejar e implementar <mark>respostas gerais</mark> para tratar dos riscos avaliados de distorção relevante <span class="g-cond">no nível das demonstrações contábeis</span>.
 >
 > Procedimentos de auditoria em resposta aos riscos avaliados de distorção relevante no nível de afirmações
-> 6. O auditor deve planejar e executar procedimentos adicionais de auditoria, cuja natureza, época e extensão se baseiam e respondem aos riscos avaliados de distorção relevante no nível de afirmações.
+> 6. O auditor deve planejar e executar <mark>procedimentos adicionais de auditoria</mark>, cuja natureza, época e extensão se baseiam e respondem aos riscos avaliados de distorção relevante <span class="g-cond">no nível de afirmações</span>.
 
 > [!tip]- Lupa: nível das demonstrações × nível das afirmações
 > **A ideia:** risco espalhado pede mudança de postura; risco localizado pede procedimento.
@@ -1060,7 +1060,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 > [!quote]- Texto literal: NBC TA 330 (R1), item 16 (como transcrito no PDF Aud. 16, p. 27)
 > Avaliação da efetividade operacional dos controles
-> 16. Ao avaliar a efetividade operacional dos controles relevantes, o auditor deve avaliar se as distorções que foram detectadas pelos procedimentos substantivos indicam que os controles não estão operando efetivamente. A ausência de detecção de distorções por procedimentos substantivos, entretanto, não fornece evidência de auditoria de que os controles relacionados com a afirmação que está sendo testada são efetivos
+> 16. Ao avaliar a efetividade operacional dos controles relevantes, o auditor deve avaliar se as distorções que foram detectadas pelos procedimentos substantivos <span class="g-cond">indicam</span> que os controles não estão operando efetivamente. A ausência de detecção de distorções por procedimentos substantivos, entretanto, <mark>não fornece evidência de auditoria de que os controles</mark> relacionados com a afirmação que está sendo testada são efetivos
 
 > [!tip]- Lupa: quando posso reaproveitar o teste do ano passado
 > **A ideia:** evidência antiga de controle só vale se o controle não mudou, e nunca para risco significativo.
@@ -1087,7 +1087,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 
 > [!quote]- Texto literal: NBC TA 330 (R1), item 24 (como transcrito no PDF Aud. 16, p. 28)
 > Adequação da apresentação das demonstrações contábeis
-> 24. O auditor deve executar procedimentos de auditoria para avaliar se a apresentação das demonstrações contábeis como um todo está de acordo com a estrutura de relatórios financeiros. Ao fazer essa avaliação, o auditor deve considerar se as demonstrações contábeis estão apresentadas de forma a refletir a adequada:
+> 24. O auditor deve executar procedimentos de auditoria para avaliar se a <mark>apresentação das demonstrações contábeis como um todo</mark> está de acordo com a estrutura de relatórios financeiros. Ao fazer essa avaliação, o auditor deve considerar se as demonstrações contábeis estão apresentadas de forma a refletir a adequada:
 > • classificação e descrição de informações financeiras e de transações, eventos e condições subjacentes; e
 > • apresentação, estrutura e conteúdo das demonstrações contábeis (ver item A59).
 
@@ -1130,9 +1130,9 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 - **Especialista da administração × fonte de informações externa (NBC TA 500, item 8):** quando a informação é preparada com o trabalho de especialista da administração, o auditor deve avaliar **competência, habilidades e objetividade** desse especialista, obter entendimento do trabalho e avaliar sua adequação como evidência *(CGU 2022)*.
 
 > [!quote]- Texto literal: NBC TA 500 — ausência de informações e objetivo *(PDF 5, pp. 6–8 e 85)*
-> "O auditor deve definir e executar procedimentos de auditoria que sejam apropriados às circunstâncias com o objetivo de obter evidência de auditoria apropriada e suficiente." (NBC TA 500, item 6)
+> "O auditor deve definir e executar procedimentos de auditoria que sejam apropriados às circunstâncias com o objetivo de obter evidência de auditoria <mark>apropriada e suficiente</mark>." (NBC TA 500, item 6)
 >
-> "A evidência de auditoria abrange informações que suportam e corroboram as afirmações da administração e qualquer informação que contradiga tais afirmações. Em alguns casos, a ausência de informações (por exemplo, a recusa da administração em fornecer uma representação solicitada) é utilizada pelo auditor e, portanto, também constitui evidência de auditoria." *(PDF 5, p. 7)*
+> "A evidência de auditoria abrange informações que suportam e corroboram as afirmações da administração e <span class="g-cond">qualquer informação que contradiga</span> tais afirmações. Em alguns casos, a <mark>ausência de informações</mark> (por exemplo, a recusa da administração em fornecer uma representação solicitada) é utilizada pelo auditor e, portanto, também constitui evidência de auditoria." *(PDF 5, p. 7)*
 
 > [!tip]- Lupa: Hierarquia de confiabilidade (A31) × troca entre Observação, Inspeção e Reexecução
 > **A ideia em uma frase:** evidência **externa, direta, documental e original** vence interna, indireta, verbal e cópia — e a evidência interna ganha força quando os **controles relacionados são efetivos**.
@@ -1180,7 +1180,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
 - **Classificação dos resultados (NBC TA 505, A24):** respostas apropriadas; respostas consideradas não confiáveis; respostas não recebidas; e exceções *(SUDENE-PE 2013)*.
 
 > [!quote]- Texto literal: NBC TA 505 — resposta não recebida *(PDF 5, p. 13)*
-> "Resposta não recebida é quando a parte que confirma não responde ou não responde de maneira completa a uma solicitação de confirmação positiva, ou a devolução de uma solicitação de confirmação não entregue (devolução pelo correio, por exemplo, para um destinatário não localizado)." *(SEFAZ-RJ 2011 / NBC TA 505, item 6)*
+> "Resposta não recebida é quando a parte que confirma <mark>não responde ou não responde de maneira completa</mark> a uma solicitação de confirmação <span class="g-cond">positiva</span>, ou a devolução de uma solicitação de confirmação não entregue (devolução pelo correio, por exemplo, para um destinatário não localizado)." *(SEFAZ-RJ 2011 / NBC TA 505, item 6)*
 
 > [!tip]- Lupa: Positiva × Negativa e "Em Preto" × "Em Branco" (circularização na FGV)
 > **A ideia em uma frase:** a **positiva** exige resposta sempre (concordando ou discordando); a **negativa** só pede resposta se discordar — e por isso só entra sozinha quando risco e taxa de exceção são **baixos** e há muitos saldos pequenos e homogêneos.
@@ -1318,13 +1318,13 @@ _Representação_:
 - **Risco de burla de controles pela administração (itens 32–33):** está **presente em todas as entidades** e é sempre tratado como **risco significativo**. Independentemente da avaliação, o auditor **deve**: (a) testar lançamentos no livro diário/razão e ajustes (especialmente de fim de período); (b) revisar estimativas contábeis em busca de vícios/tendenciosidade; (c) avaliar a justificativa de negócio de **<mark class="prova" style="background:rgba(0,170,170,0.28)">operações significativas fora do curso normal</mark>** (indicadores de alerta: forma excessivamente complexa, falta de discussão com governança e documentação inadequada, mais ênfase no tratamento contábil que na razão econômica, partes relacionadas não consolidadas sem revisão/aprovação).
 
 > [!quote]- Texto literal: NBC TA 240 (R1), itens 4, 5, 6, 7, 10, 30 e 32 (PDF Aud. 7, p. 8–10 e 75–79)
-> 4. A principal responsabilidade pela prevenção e detecção da fraude é dos responsáveis pela governança da entidade e da sua administração. (...)
-> 5. O auditor que realiza auditoria de acordo com as normas de auditoria é responsável por obter segurança razoável de que as demonstrações contábeis, como um todo, não contêm distorções relevantes, causadas por fraude ou erro. (...)
-> 6. (...) O risco de não ser detectada uma distorção relevante decorrente de fraude é mais alto do que o risco de não ser detectada uma fraude decorrente de erro. Isso porque a fraude pode envolver esquemas sofisticados e cuidadosamente organizados, destinados a ocultá-la, tais como falsificação, omissão deliberada no registro de operações ou prestação intencional de falsas representações ao auditor. (...)
-> 7. Além disso, o risco do auditor não detectar uma distorção relevante decorrente de fraude da administração é maior do que no caso de fraude cometida por empregados, porque a administração frequentemente tem condições de manipular, direta ou indiretamente, os registros contábeis, apresentar informações contábeis fraudulentas ou burlar procedimentos de controle destinados a prevenir fraudes semelhantes, cometidas por outros empregados.
-> 10. Os objetivos do auditor são: (a) identificar e avaliar os riscos de distorção relevante nas demonstrações contábeis decorrente de fraude; (b) obter evidências de auditoria suficientes e apropriadas sobre os riscos identificados de distorção relevante decorrente de fraude, por meio da definição e implantação de respostas apropriadas; e (c) responder adequadamente face à fraude ou à suspeita de fraudes identificada durante a auditoria.
-> 30. Ao determinar respostas globais para enfrentar os riscos avaliados de distorção relevante nas demonstrações contábeis, o auditor deve: (a) alocar e supervisionar o pessoal (...); (b) avaliar se a seleção e a aplicação de políticas contábeis (...) podem ser indicadores de informação financeira fraudulenta (...); e (c) incorporar elemento de imprevisibilidade na seleção da natureza, época e extensão dos procedimentos de auditoria.
-> 32. (...) Embora o nível do risco de burlar controles pela administração varie de entidade para entidade, o risco, não obstante, está presente em todas as entidades. Como tal burla pode ocorrer de maneira imprevisível, ela é um risco de distorção relevante decorrente de fraude e, portanto, um risco significativo.
+> 4. A <mark>principal responsabilidade pela prevenção e detecção</mark> da fraude é dos <span class="g-comp">responsáveis pela governança da entidade e da sua administração</span>. (...)
+> 5. O auditor que realiza auditoria de acordo com as normas de auditoria é responsável por obter <mark>segurança razoável</mark> de que as demonstrações contábeis, como um todo, não contêm distorções relevantes, causadas por fraude ou erro. (...)
+> 6. (...) O risco de não ser detectada uma distorção relevante decorrente de <mark>fraude é mais alto</mark> do que o risco de não ser detectada uma fraude decorrente de erro. Isso porque a fraude pode envolver esquemas sofisticados e cuidadosamente organizados, destinados a ocultá-la, tais como falsificação, omissão deliberada no registro de operações ou prestação intencional de falsas representações ao auditor. (...)
+> 7. Além disso, o risco do auditor não detectar uma distorção relevante decorrente de fraude da administração é <mark>maior do que no caso de fraude cometida por empregados</mark>, porque a administração frequentemente tem condições de manipular, direta ou indiretamente, os registros contábeis, apresentar informações contábeis fraudulentas ou burlar procedimentos de controle destinados a prevenir fraudes semelhantes, cometidas por outros empregados.
+> 10. Os objetivos do auditor são: (a) <mark>identificar e avaliar os riscos</mark> de distorção relevante nas demonstrações contábeis decorrente de fraude; (b) obter evidências de auditoria suficientes e apropriadas sobre os riscos identificados de distorção relevante decorrente de fraude, por meio da definição e implantação de respostas apropriadas; e (c) responder adequadamente face à fraude ou à suspeita de fraudes identificada durante a auditoria.
+> 30. Ao determinar respostas globais para enfrentar os riscos avaliados de distorção relevante nas demonstrações contábeis, o auditor deve: (a) alocar e supervisionar o pessoal (...); (b) avaliar se a seleção e a aplicação de políticas contábeis (...) podem ser indicadores de informação financeira fraudulenta (...); e (c) incorporar <mark>elemento de imprevisibilidade</mark> na seleção da natureza, época e extensão dos procedimentos de auditoria.
+> 32. (...) Embora o nível do risco de burlar controles pela administração varie de entidade para entidade, o risco, não obstante, está presente <span class="g-cond">em todas as entidades</span>. Como tal burla pode ocorrer de maneira imprevisível, ela é um risco de distorção relevante decorrente de fraude e, <mark>portanto, um risco significativo</mark>.
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q60 (gab. B · oficial)
 > **Trecho usado:** "operações significativas fora do curso normal"
@@ -1364,11 +1364,11 @@ _Representação_:
 - Em **circunstâncias excepcionais** que coloquem em dúvida a capacidade de continuar (exemplos A55: entidade não toma ação apropriada mesmo em fraude não relevante; risco significativo de fraude relevante e generalizada; preocupação significativa com competência ou integridade da administração/governança), o auditor deve: (a) determinar responsabilidades profissionais e legais (inclusive reporte a quem aprovou a contratação ou reguladores); (b) considerar **retirar-se do trabalho**, quando permitido por lei/regulamento; (c) se retirar-se, discutir a saída e as razões com o nível apropriado da administração e governança e verificar exigência legal/profissional de comunicar a terceiros.
 
 > [!quote]- Texto literal: NBC TA 240 (R1), itens 39, 41, 42 e 44 (PDF Aud. 7, p. 11–13)
-> 39. Se, como resultado de uma distorção decorrente de fraude ou suspeita de fraude, o auditor encontrar circunstâncias excepcionais que coloquem em dúvida sua capacidade de continuar a realizar a auditoria, este deve: (a) determinar as responsabilidades profissionais e legais aplicáveis à situação (...); (b) considerar se seria apropriado o auditor retirar-se do trabalho, quando essa saída for possível conforme a lei ou regulamentação aplicável; e (c) caso o auditor se retire: (i) discutir com pessoa no nível apropriado da administração e com os responsáveis pela governança a saída do auditor do trabalho e as razões para a interrupção; e (ii) determinar se existe exigência profissional ou legal de comunicar a retirada do auditor do trabalho e as razões da saída à pessoa ou pessoas que contrataram a auditoria ou, em alguns casos, às autoridades reguladoras.
+> 39. Se, como resultado de uma distorção decorrente de fraude ou suspeita de fraude, o auditor encontrar <span class="g-cond">circunstâncias excepcionais</span> que coloquem em dúvida sua capacidade de continuar a realizar a auditoria, este deve: (a) determinar as responsabilidades profissionais e legais aplicáveis à situação (...); (b) considerar se seria apropriado o auditor <mark>retirar-se do trabalho</mark>, <span class="g-cond">quando essa saída for possível</span> conforme a lei ou regulamentação aplicável; e (c) caso o auditor se retire: (i) discutir com pessoa no nível apropriado da administração e com os responsáveis pela governança a saída do auditor do trabalho e as razões para a interrupção; e (ii) determinar se existe exigência profissional ou legal de comunicar a retirada do auditor do trabalho e as razões da saída à pessoa ou pessoas que contrataram a auditoria ou, em alguns casos, às autoridades reguladoras.
 >
-> 41. Caso o auditor tenha identificado uma fraude ou obtido informações que indiquem a possibilidade de fraude, o auditor deve comunicar estes assuntos tempestivamente, salvo se proibido por lei ou regulamento, à pessoa de nível apropriado da administração que têm a responsabilidade primordial de prevenir e detectar fraude em assuntos relevantes no âmbito de suas responsabilidades.
-> 42. A menos que todos os responsáveis pela governança estejam envolvidos na administração da entidade, se o auditor tiver identificado ou suspeitar de fraude envolvendo: (a) a administração; (b) empregados com funções significativas no controle interno; ou (c) outros, cujas fraudes gerem distorção relevante nas demonstrações contábeis, o auditor deve comunicar tempestivamente esses assuntos aos responsáveis pela governança. (...)
-> 44. Caso o auditor tenha identificado ou suspeite de fraude, ele deve determinar se leis, regulamentos ou requisitos éticos relevantes: (a) exigem que o auditor comunique à autoridade competente externa à entidade; (b) estabelecem responsabilidades segundo as quais a comunicação à autoridade competente externa à entidade pode ser apropriada nas circunstâncias.
+> 41. Caso o auditor tenha identificado uma fraude ou obtido informações que indiquem a possibilidade de fraude, o auditor deve comunicar estes assuntos tempestivamente, <span class="g-cond">salvo se proibido</span> por lei ou regulamento, <mark>à pessoa de nível apropriado da administração</mark> que têm a responsabilidade primordial de prevenir e detectar fraude em assuntos relevantes no âmbito de suas responsabilidades.
+> 42. <span class="g-cond">A menos que todos</span> os responsáveis pela governança estejam envolvidos na administração da entidade, se o auditor tiver identificado ou suspeitar de fraude envolvendo: (a) a administração; (b) empregados com funções significativas no controle interno; ou (c) outros, cujas fraudes gerem distorção relevante nas demonstrações contábeis, o auditor deve comunicar tempestivamente esses assuntos <span class="g-comp">aos responsáveis pela governança</span>. (...)
+> 44. Caso o auditor tenha identificado ou suspeite de fraude, ele deve determinar se leis, regulamentos ou requisitos éticos relevantes: (a) exigem que o auditor comunique à <mark>autoridade competente externa à entidade</mark>; (b) estabelecem responsabilidades segundo as quais a comunicação à autoridade competente externa à entidade <span class="g-cond">pode ser apropriada</span> nas circunstâncias.
 
 > [!tip]- Lupa: escada de comunicação na fraude (NBC TA 240)
 > **A ideia:** **Administração** (qualquer fraude/suspeita, ainda que pequena) → **Governança** (verbal ou escrito, se envolver administração, empregado-chave no controle ou gerar distorção relevante) → **Autoridade externa** (só quando lei/regulamento exigir — quebra lícita do sigilo).
@@ -1397,13 +1397,13 @@ _Representação_:
 - **Forma (item 15):** carta de representação **dirigida ao auditor** (p. 6).
 
 > [!quote]- Texto literal: NBC TA 580 (R1), itens 4, 7, 15 e A2 (como transcritos no PDF Aud. 15, p. 5–7)
-> 4. Embora forneçam evidência de auditoria necessária, as representações formais, sozinhas, não fornecem evidência de auditoria apropriada e suficiente a respeito de nenhum dos assuntos dos quais tratam. Além disso, o fato de que a administração forneceu representações formais confiáveis não afetam a natureza ou extensão de outras evidências de auditoria que o auditor obtenha a respeito da responsabilidade da administração ou de afirmações específicas.
+> 4. Embora forneçam evidência de auditoria necessária, as representações formais, <span class="g-cond">sozinhas</span>, <mark>não fornecem evidência de auditoria apropriada e suficiente</mark> a respeito de nenhum dos assuntos dos quais tratam. Além disso, o fato de que a administração forneceu representações formais confiáveis não afetam a natureza ou extensão de outras evidências de auditoria que o auditor obtenha a respeito da responsabilidade da administração ou de afirmações específicas.
 >
-> 7. Para fins das normas de auditoria, representação formal é uma declaração escrita pela administração, fornecida ao auditor, para confirmar certos assuntos ou suportar outra evidência de auditoria. Representações formais, neste contexto, não incluem as demonstrações contábeis, as afirmações nelas contidas ou livros e registros comprobatórios.
+> 7. Para fins das normas de auditoria, representação formal é uma <mark>declaração escrita pela administração</mark>, fornecida ao auditor, para confirmar certos assuntos ou suportar outra evidência de auditoria. Representações formais, neste contexto, <span class="g-cond">não incluem</span> as demonstrações contábeis, as afirmações nelas contidas ou livros e registros comprobatórios.
 >
-> 15. As representações formais devem ter a forma de carta de representação dirigida ao auditor. [...]
+> 15. As representações formais devem ter a forma de <mark>carta de representação dirigida ao auditor</mark>. [...]
 >
-> A2. São solicitadas representações formais dos responsáveis pela elaboração e apresentação das demonstrações contábeis. Estas pessoas podem variar dependendo da estrutura de governança da entidade e de lei ou regulamento relevante; contudo, a administração (e não os responsáveis pela governança), é frequentemente a parte responsável. Podem, portanto, ser solicitadas representações formais do diretor executivo e do diretor financeiro da entidade ou outras pessoas equivalentes nas entidades que não usam tais títulos. Em algumas circunstâncias, porém, outras pessoas, tais como os responsáveis pela governança, também são responsáveis pela elaboração e apresentação das demonstrações contábeis.
+> A2. São solicitadas representações formais dos responsáveis pela elaboração e apresentação das demonstrações contábeis. Estas pessoas podem variar dependendo da estrutura de governança da entidade e de lei ou regulamento relevante; contudo, <span class="g-comp">a administração (e não os responsáveis pela governança)</span>, é <span class="g-cond">frequentemente</span> a parte responsável. Podem, portanto, ser solicitadas representações formais do diretor executivo e do diretor financeiro da entidade ou outras pessoas equivalentes nas entidades que não usam tais títulos. Em algumas circunstâncias, porém, outras pessoas, tais como os responsáveis pela governança, também são responsáveis pela elaboração e apresentação das demonstrações contábeis.
 
 ### Data, confiabilidade, recusa e efeito na opinião (NBC TA 580 R1)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1414,22 +1414,22 @@ _Representação_:
 - **Abstenção (item 20):** o auditor <mark>deve **abster-se** de emitir opinião</mark> se houver dúvida suficiente sobre a integridade da administração a ponto de as representações dos itens 10 e 11 não serem confiáveis, ou se a administração **não fornecer** essas representações (p. 6–7).
 
 > [!quote]- Texto literal: NBC TA 580 (R1), itens 14, 16 a 20 e A15 (como transcritos no PDF Aud. 15, p. 5–7)
-> 14. A data das representações formais deve ser tão próxima quanto praticável, mas não posterior à data do relatório do auditor sobre as demonstrações contábeis. As representações formais devem ser para todas as demonstrações contábeis e período(s) mencionado(s) no relatório do auditor.
+> 14. A data das representações formais deve ser <span class="g-prazo">tão próxima quanto praticável, mas não posterior à data do relatório</span> do auditor sobre as demonstrações contábeis. As representações formais devem ser para <span class="g-cond">todas</span> as demonstrações contábeis e período(s) mencionado(s) no relatório do auditor.
 >
-> 16. Se o auditor tem preocupação a respeito da competência, integridade, valores éticos ou diligência da administração ou do seu comprometimento com estes ou com sua aplicação, ele deve determinar o efeito que tais preocupações podem ter sobre a confiabilidade das representações (verbais ou escritas) e da evidência de auditoria em geral.
+> 16. Se o auditor tem preocupação a respeito da competência, integridade, valores éticos ou diligência da administração ou do seu comprometimento com estes ou com sua aplicação, ele deve determinar o efeito que tais preocupações podem ter sobre a <mark>confiabilidade das representações</mark> (verbais ou escritas) e da evidência de auditoria em geral.
 >
-> 17. Em particular, se as representações formais forem incompatíveis com outras evidências de auditoria, o auditor deve executar procedimentos de auditoria para tentar solucionar o assunto. Se o assunto não for solucionado, o auditor deve reconsiderar a avaliação da competência, integridade, valores éticos ou diligência da administração, ou do seu compromisso com estes e com a sua aplicação, e deve determinar o efeito que isso pode ter sobre a confiabilidade das representações (verbais ou escritas) e da evidência de auditoria em geral.
+> 17. Em particular, se as representações formais forem <span class="g-cond">incompatíveis</span> com outras evidências de auditoria, o auditor deve executar procedimentos de auditoria para <mark>tentar solucionar o assunto</mark>. Se o assunto não for solucionado, o auditor deve reconsiderar a avaliação da competência, integridade, valores éticos ou diligência da administração, ou do seu compromisso com estes e com a sua aplicação, e deve determinar o efeito que isso pode ter sobre a confiabilidade das representações (verbais ou escritas) e da evidência de auditoria em geral.
 >
-> 18. Se o auditor concluir que as representações formais não são confiáveis, ele deve tomar ações apropriadas, inclusive determinar o possível efeito na sua opinião no relatório de auditoria, em conformidade com a NBC TA 705 – Modificações na Opinião do Auditor Independente (...).
+> 18. Se o auditor concluir que as representações formais <mark>não são confiáveis</mark>, ele deve tomar ações apropriadas, inclusive determinar o possível efeito na sua opinião no relatório de auditoria, em conformidade com a NBC TA 705 – Modificações na Opinião do Auditor Independente (...).
 >
-> 19. Se a administração não fornecer uma ou mais das representações formais solicitadas, o auditor deve:
+> 19. Se a administração <span class="g-cond">não fornecer</span> uma ou mais das representações formais solicitadas, o auditor deve:
 > (a) discutir o assunto com a administração;
-> (b) reavaliar a integridade da administração e avaliar o efeito que isso pode ter sobre a confiabilidade das representações (verbais ou escritas) e da evidência de auditoria em geral; e
+> (b) <mark>reavaliar a integridade da administração</mark> e avaliar o efeito que isso pode ter sobre a confiabilidade das representações (verbais ou escritas) e da evidência de auditoria em geral; e
 > (c) tomar ações apropriadas, inclusive determinar o possível efeito sobre a sua opinião no relatório de auditoria, em conformidade com a NBC TA 705 (...).
 >
-> 20. O auditor deve abster-se de emitir opinião no relatório sobre as demonstrações contábeis em conformidade com a NBC TA 705 se:
-> (a) o auditor concluir que há dúvida suficiente a respeito da integridade da administração, de tal modo que as representações formais exigidas pelos itens 10 e 11 não sejam confiáveis; ou
-> (b) a administração não fornecer as representações formais exigidas pelos itens 10 e 11.
+> 20. O auditor deve <mark>abster-se de emitir opinião</mark> no relatório sobre as demonstrações contábeis em conformidade com a NBC TA 705 se:
+> (a) o auditor concluir que há <mark>dúvida suficiente a respeito da integridade</mark> da administração, de tal modo que as representações formais exigidas pelos itens 10 e 11 não sejam confiáveis; ou
+> (b) a administração <span class="g-cond">não fornecer</span> as representações formais exigidas pelos itens 10 e 11.
 >
 > A15. Como as representações formais são evidências de auditoria necessárias, a opinião do auditor não pode ser expressa e o relatório não pode ser datado, antes da data das representações formais. Além disso, como o auditor está interessado em eventos que ocorram até a data do seu relatório e que possam exigir ajuste ou divulgação nas demonstrações contábeis, as representações formais são datadas o mais próximo possível da data do seu relatório sobre as demonstrações contábeis, mas não após a data do relatório.
 
@@ -1527,9 +1527,9 @@ Resumo tec:
 - **Item selecionado sem possibilidade de aplicar o procedimento (item 11):** se não puder aplicar o procedimento nem procedimento alternativo adequado, o auditor deve tratar o item como **desvio do controle** (testes de controles) ou **distorção** (testes de detalhes) *(SMF Cuiabá 2024)*.
 
 > [!quote]- Texto literal: NBC TA 530 — definição de amostragem e distorção tolerável *(PDF 6, pp. 3 e 11)*
-> "Amostragem em auditoria é a aplicação de procedimentos de auditoria em menos de 100% dos itens de população relevante para fins de auditoria, de maneira que todas as unidades de amostragem tenham a mesma chance de serem selecionadas para proporcionar uma base razoável que possibilite o auditor concluir sobre toda a população." (NBC TA 530, item 5, *a*)
+> "Amostragem em auditoria é a aplicação de procedimentos de auditoria em <span class="g-num">menos de 100%</span> dos itens de população relevante para fins de auditoria, de maneira que todas as unidades de amostragem tenham a <mark>mesma chance de serem selecionadas</mark> para proporcionar uma base razoável que possibilite o auditor concluir sobre toda a população." (NBC TA 530, item 5, *a*)
 >
-> "Distorção tolerável é um valor monetário definido pelo auditor para obter um nível apropriado de segurança de que esse valor monetário não seja excedido pela distorção real na população." (NBC TA 530, item 5, *i*)
+> "Distorção tolerável é um valor monetário <span class="g-comp">definido pelo auditor</span> para obter um nível apropriado de segurança de que esse valor monetário <mark>não seja excedido pela distorção real</mark> na população." (NBC TA 530, item 5, *i*)
 
 > [!tip]- Lupa: Macete da tabela do tamanho da amostra (NBC TA 530, Apêndices 2 e 3)
 > **A ideia em uma frase:** tudo o que deixa o auditor **mais desconfiado ou exigente** (maior risco, maior erro esperado, maior segurança desejada) **AUMENTA** a amostra; tudo o que deixa o auditor **mais folgado ou ajudado** (maior tolerância, mais outros testes, estratificação) **DIMINUI** a amostra; e o **tamanho da população** (em populações grandes) tem efeito **negligenciável**.
@@ -1580,9 +1580,9 @@ Resumo tec:
 - **Meios de seleção de itens para teste (NBC TA 500, A52):** (a) seleção de todos os itens (exame de 100%); (b) seleção de itens específicos; (c) amostragem de auditoria *(DPE-RJ 2014)*.
 
 > [!quote]- Texto literal: NBC TA 530 — estratificação e seleção sistemática *(PDF 6, pp. 11, 57 e 113)*
-> "Seleção sistemática é aquela em que a quantidade de unidades de amostragem na população é dividida pelo tamanho da amostra para dar um intervalo de amostragem." (NBC TA 530, Apêndice 4)
+> "Seleção sistemática é aquela em que a quantidade de unidades de amostragem na população é <mark>dividida pelo tamanho da amostra</mark> para dar um intervalo de amostragem." (NBC TA 530, Apêndice 4)
 >
-> "A eficiência da auditoria pode ser melhorada se o auditor estratificar a população, dividindo-a em subpopulações distintas que tenham características de identificação (homogêneas)." *(PDF 6, pp. 38 e 112)*
+> "A eficiência da auditoria pode ser melhorada se o auditor estratificar a população, dividindo-a em <mark>subpopulações distintas</mark> que tenham características de identificação (<span class="g-cond">homogêneas</span>)." *(PDF 6, pp. 38 e 112)*
 
 > [!tip]- Lupa: Projeção em Testes de Detalhes × Testes de Controles (e os 5 métodos da NBC TA 530)
 > **A ideia em uma frase:** em **testes de detalhes** o auditor **projeta** a distorção para a população (mas nunca projeta um estrato para outro estrato!); em **testes de controles**, a taxa de desvio da amostra já é a taxa projetada (não faz projeção separada).
@@ -2260,14 +2260,14 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 **Saldo credor de Caixa.** A escrituração que indica saldo credor de Caixa constitui <mark style="background:rgba(240, 200, 0, 0.2)">presunção legal de omissão de receitas</mark> *(p. 5)*. Na reconstituição do saldo, <mark style="background:rgba(255,0,0,0.25)">excluem-se valores de cheques</mark> que, embora destinados a suprir a conta, foram compensados por depósitos bancários; se ainda resultar saldo credor, presume-se receita omitida e não tributada.
 
 > [!quote]- Texto literal: reconstituição do Caixa (Acórdão 107-04.318, conforme o PDF, p. 5)
-> "Se a reconstituição do saldo da conta Caixa, mediante a <mark style="background:rgba(255,0,0,0.25)">exclusão de valores representados por cheques</mark> que, embora destinados a suprir esta conta, foram compensados em razão de depósitos bancários, resultar saldo credor, presume-se que o respectivo valor tem origem em receitas emitidas e não tributadas." [Acórdão 107-04.318 – 1º CC-MF/7ª Câmara de 20/0897]
+> "Se a reconstituição do saldo da conta Caixa, mediante a <mark style="background:rgba(255,0,0,0.25)">exclusão de valores representados por cheques</mark> que, embora destinados a suprir esta conta, foram <span class="g-cond">compensados</span> em razão de depósitos bancários, <mark>resultar saldo credor</mark>, presume-se que o respectivo valor tem origem em receitas emitidas e não tributadas." [Acórdão 107-04.318 – 1º CC-MF/7ª Câmara de 20/0897]
 
 **Suprimentos não comprovados.** Provada a omissão de receita (por indícios na escrituração ou outro elemento de prova), a autoridade pode **arbitrá-la** pelo valor dos recursos de Caixa fornecidos por administradores, sócios de sociedade não anônima, titular de empresa individual ou acionista controlador, se a efetividade da entrega e a origem não forem comprovadas *(p. 5)*. Vale para empréstimo e para aumento de capital; a prova exige documentação hábil, idônea e coincidente em datas e valores.
 
 > [!quote]- Texto literal: suprimentos não comprovados (conforme o PDF, p. 5)
-> A legislação do Imposto de Renda determina que uma vez provada, por indícios na escrituração do contribuinte ou qualquer outro elemento de prova, a omissão de receita, a autoridade tributária poderá arbitrá-la com base no valor dos recursos de Caixa fornecidos à empresa por administradores, sócios da sociedade não anônima, titular da empresa individual, ou pelo acionista controlador da Companhia, se a efetividade da entrega e a origem dos recursos não forem comprovadamente demonstradas.
+> A legislação do Imposto de Renda determina que uma vez provada, por indícios na escrituração do contribuinte ou qualquer outro elemento de prova, a omissão de receita, a autoridade tributária <span class="g-cond">poderá arbitrá-la</span> com base no valor dos <mark>recursos de Caixa fornecidos à empresa</mark> por administradores, sócios da sociedade não anônima, titular da empresa individual, ou pelo acionista controlador da Companhia, se a efetividade da entrega e a origem dos recursos <span class="g-cond">não forem comprovadamente demonstradas</span>.
 >
-> "A prova da origem e efetiva entrega dos recursos, tanto para suprimento de caixa, como para integralização de capital, deve ser comprovada por documentação hábil, idônea e coincidente, em datas e valores, por administradores, sócios da sociedade não anônima, titular da empresa individual ou pelo acionista controlador da companhia." [Acórdão 1025, DF/Fortaleza/3ª Turma – de 04/04/2002]
+> "A prova da <mark>origem e efetiva entrega dos recursos</mark>, tanto para suprimento de caixa, como para integralização de capital, deve ser comprovada por documentação hábil, idônea e <span class="g-cond">coincidente, em datas e valores</span>, por administradores, sócios da sociedade não anônima, titular da empresa individual ou pelo acionista controlador da companhia." [Acórdão 1025, DF/Fortaleza/3ª Turma – de 04/04/2002]
 
 **Levantamento quantitativo por espécie** *(p. 6)*. Compara, por espécie, as quantidades de matérias-primas e produtos intermediários usados no processo produtivo:
 - **lado A:** <mark class="prova" style="background:rgba(0,170,170,0.28)">estoque inicial de produtos (Registro de Inventário) + produtos fabricados + matérias-primas e produtos intermediários utilizados no período</mark>;
@@ -2277,13 +2277,13 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 - receita omitida = diferença de quantidades × **preços médios de venda ou de compra, conforme o caso**, em cada período de apuração. Aplica-se também às empresas comerciais, quanto às mercadorias adquiridas para revenda.
 
 > [!quote]- Texto literal: levantamento quantitativo por espécie (conforme o PDF, p. 6; a lei não é citada)
-> A legislação vigente estabelece outra hipótese de presunção legal de omissão de receitas, que consiste na identificação de receitas omitidas através de levantamento, por espécie, das quantidades de matérias primas e produtos intermediários utilizados no processo produtivo da pessoa jurídica. Para efeito de determinação da receita omitida será apurada a diferença, positiva ou negativa, entre as somas das seguintes quantidades: A = Estoques de produtos, no início do período, constantes no Registro de Inventário + produtos fabricados + matérias primas e produtos intermediários utilizados no período. B = Produtos vendidos escriturados no Diário + estoques, no final do período, constantes no Registro de Inventário.
+> A legislação vigente estabelece outra hipótese de presunção legal de omissão de receitas, que consiste na identificação de receitas omitidas através de <mark>levantamento, por espécie, das quantidades</mark> de matérias primas e produtos intermediários utilizados no processo produtivo da pessoa jurídica. Para efeito de determinação da receita omitida será apurada a diferença, <span class="g-cond">positiva ou negativa</span>, entre as somas das seguintes quantidades: A = Estoques de produtos, no início do período, constantes no Registro de Inventário + produtos fabricados + matérias primas e produtos intermediários utilizados no período. B = Produtos vendidos escriturados no Diário + estoques, no final do período, constantes no Registro de Inventário.
 >
-> Diferença positiva: Se a soma de "A" for maior que a de "B" ficará configurada a presunção de venda de produtos sem a emissão ou sem registro de notas fiscais.
+> Diferença positiva: Se a soma de "A" for maior que a de "B" ficará configurada a presunção de <mark>venda de produtos sem a emissão</mark> ou sem registro de notas fiscais.
 >
-> Diferença negativa: Se, ao contrário, "A" resultar menor que "B", presumir-se-á que houve compra de matérias-primas ou produtos intermediários com recursos de ingressos não escriturados.
+> Diferença negativa: Se, ao contrário, "A" resultar menor que "B", presumir-se-á que houve compra de matérias-primas ou produtos intermediários com <mark>recursos de ingressos não escriturados</mark>.
 >
-> Considera-se receita omitida o valor resultante da multiplicação das diferenças de quantidades de produtos ou de matérias-primas e produtos intermediários pelos respectivos preços médios de venda ou de compra, conforme o caso, em cada período de apuração abrangido pelo levantamento. O critério de apuração de receita omitida aplica-se, também, às empresas comerciais, relativamente às mercadorias adquiridas para revenda.
+> Considera-se receita omitida o valor resultante da multiplicação das diferenças de quantidades de produtos ou de matérias-primas e produtos intermediários pelos respectivos <mark>preços médios de venda ou de compra</mark>, conforme o caso, em cada período de apuração abrangido pelo levantamento. O critério de apuração de receita omitida aplica-se, <span class="g-cond">também, às empresas comerciais</span>, relativamente às mercadorias adquiridas para revenda.
 
 > [!tip]- Lupa: levantamento quantitativo, lado A × lado B
 > **A ideia em uma frase:** conferir se tudo o que a empresa tinha ou produziu foi vendido ou ainda está no estoque; a sobra ou a falta indica receita ou compra fora dos livros.
@@ -2293,14 +2293,14 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 **Depósitos bancários sem origem comprovada.** São presunção legal de omissão de receita os valores creditados em conta de depósito ou de investimento da pessoa jurídica cuja origem ela, **regularmente intimada**, não comprova com documentação hábil e idônea *(pp. 6–7)*. A regra não prejudica o sigilo bancário e serve para caracterizar e quantificar o ilícito a partir de informações obtidas de forma legítima, com ampla defesa do contribuinte.
 
 > [!quote]- Texto literal: depósitos bancários (conforme o PDF, pp. 6–7; a lei não é citada)
-> Constituem, também, presunção legal de omissão de receita, os valores creditados em conta de depósito ou de investimento mantida junto à instituição financeira, em relação aos quais o titular pessoa jurídica, regularmente intimado, não comprove, mediante documentação hábil e idônea, a origem dos recursos utilizados nas respectivas operações. Essa norma, que não prejudica a proteção do sigilo bancário, tem por objetivo, a partir da obtenção legítima das informações, a caracterização e quantificação do ilícito fiscal, sem nenhum arbítrio, mas de forma justa e correta, haja vista que a metodologia permite a mais ampla defesa por parte do contribuinte.
+> Constituem, também, presunção legal de omissão de receita, os valores creditados em conta de depósito ou de investimento mantida junto à instituição financeira, em relação aos quais o titular pessoa jurídica, <span class="g-cond">regularmente intimado</span>, não comprove, mediante documentação hábil e idônea, <mark>a origem dos recursos</mark> utilizados nas respectivas operações. Essa norma, que <span class="g-cond">não prejudica a proteção do sigilo bancário</span>, tem por objetivo, a partir da obtenção legítima das informações, a caracterização e quantificação do ilícito fiscal, sem nenhum arbítrio, mas de forma justa e correta, haja vista que a metodologia permite a mais ampla defesa por parte do contribuinte.
 
 **Omissão do registro de pagamentos efetuados.** A não escrituração de pagamentos feitos (compras omitidas) caracteriza omissão de receitas *(p. 7)*. A falta de registro contábil e fiscal da aquisição de mercadorias autoriza a presunção, em montante igual ao custo delas, **ressalvada prova em contrário**; a falta de contabilização de compras faz presumir que os custos foram pagos com recursos mantidos à margem da escrituração.
 
 > [!quote]- Texto literal: pagamentos não escriturados (acórdãos, conforme o PDF, p. 7)
-> "A falta de registro contábil e fiscal de aquisição de mercadorias autoriza a presunção de omissão de receita, em montante correspondente ao custo dessas mercadorias, ressalvada prova em contrário (tributação que se solidifica quando o contribuinte não apresenta prova que descaracteriza a presunção)." [Acórdão 1.044 – CSRF-MF/1ª turma – 26/11/90]
+> "A falta de registro contábil e fiscal de aquisição de mercadorias autoriza a presunção de omissão de receita, em montante correspondente <mark>ao custo dessas mercadorias</mark>, <span class="g-cond">ressalvada prova em contrário</span> (tributação que se solidifica quando o contribuinte não apresenta prova que descaracteriza a presunção)." [Acórdão 1.044 – CSRF-MF/1ª turma – 26/11/90]
 >
-> "A falta de contabilização de compras autoriza a presunção de que os valores dos respectivos custos foram pagos com recursos mantidos à 171 margem da escrituração, omitidos, portanto, dos resultados da empresa." [Acórdão 103-12.162 1º CC MF/3ª Câmara – de 09/11/93]
+> "A <mark>falta de contabilização de compras</mark> autoriza a presunção de que os valores dos respectivos custos foram pagos com recursos mantidos à 171 margem da escrituração, omitidos, portanto, dos resultados da empresa." [Acórdão 103-12.162 1º CC MF/3ª Câmara – de 09/11/93]
 >
 > O "171" antes de "margem" é ruído do PDF, transcrito como veio.
 
@@ -2364,27 +2364,27 @@ O PDF resume: um é contabilizado, mas não existe; o outro existe, mas não é 
 - **Informações por segmento:** a responsabilidade é pelas demonstrações **como um todo**; não se exigem os procedimentos que seriam necessários para opinar sobre o segmento isoladamente (p. 17).
 
 > [!quote]- Texto literal: NBC TA 501, itens 4, 6 e 8, A6, A7, A12 e A13 (como transcritos no PDF Aud. 19, p. 14, 30–31, 33, 35, 41 e 43)
-> 4. Se o estoque for relevante para as demonstrações contábeis, o auditor deve obter evidência de auditoria apropriada e suficiente com relação a existência e as condições do estoque mediante:
-> (a) acompanhamento da contagem física dos estoques, a não ser que seja impraticável, para:
+> 4. <span class="g-cond">Se o estoque for relevante</span> para as demonstrações contábeis, o auditor deve obter evidência de auditoria apropriada e suficiente com relação <mark>a existência e as condições do estoque</mark> mediante:
+> (a) acompanhamento da contagem física dos estoques, <span class="g-cond">a não ser que seja impraticável</span>, para:
 > (i) avaliar as instruções e os procedimentos da administração para registrar e controlar os resultados da contagem física dos estoques da entidade;
 > (ii) observar a realização dos procedimentos de contagem pela administração;
-> (iii) inspecionar o estoque; e
-> (iv) executar testes de contagem; e
+> (iii) <mark>inspecionar o estoque</mark>; e
+> (iv) executar <mark>testes de contagem</mark>; e
 > (b) execução de procedimentos de auditoria nos registros finais de estoque da entidade para determinar se refletem com precisão os resultados reais da contagem de estoque.
 >
-> 6. Se o auditor não puder estar presente na contagem física dos estoques, devido a imprevistos, ele deve efetuar ou observar algumas contagens físicas, em uma data alternativa, e executar procedimentos de auditoria sobre transações ocorridas entre as duas datas.
+> 6. Se o auditor não puder estar presente na contagem física dos estoques, <span class="g-cond">devido a imprevistos</span>, ele deve efetuar ou observar algumas contagens físicas, <mark>em uma data alternativa</mark>, e executar procedimentos de auditoria sobre transações ocorridas entre as duas datas.
 >
-> 8. Se o estoque custodiado e controlado por terceiros for relevante para as demonstrações contábeis, o auditor deve obter evidência de auditoria apropriada e suficiente com relação à existência e as condições do estoque executando uma ou as duas possibilidades a seguir:
-> a. solicitar confirmação do terceiro quanto às quantidades e condições do estoque mantido por esse terceiro em nome da entidade;
-> b. executar inspeção ou outro procedimento de auditoria apropriado nas circunstâncias.
+> 8. Se o estoque custodiado e controlado por terceiros for relevante para as demonstrações contábeis, o auditor deve obter evidência de auditoria apropriada e suficiente com relação à existência e as condições do estoque executando <span class="g-cond">uma ou as duas</span> possibilidades a seguir:
+> a. solicitar <mark>confirmação do terceiro</mark> quanto às quantidades e condições do estoque mantido por esse terceiro em nome da entidade;
+> b. executar <mark>inspeção ou outro procedimento de auditoria</mark> apropriado nas circunstâncias.
 >
-> A6. A inspeção do estoque, ao acompanhar sua contagem física, ajuda o auditor a averiguar a existência do estoque (embora não necessariamente a sua propriedade), e a identificar, por exemplo, estoques obsoletos, danificados ou sem movimentação.
+> A6. A inspeção do estoque, ao acompanhar sua contagem física, ajuda o auditor a averiguar a existência do estoque (embora <mark>não necessariamente a sua propriedade</mark>), e a identificar, por exemplo, estoques obsoletos, danificados ou sem movimentação.
 >
-> [A7, como transcrito na p. 14] Executar testes de contagem, por exemplo, mediante o rastreamento de itens selecionados dos registros de contagem da administração para o estoque físico e o rastreamento de itens selecionados do estoque físico para os registros de contagem da administração, fornece evidência de auditoria quanto à integridade e a precisão desses registros.
+> [A7, como transcrito na p. 14] Executar testes de contagem, por exemplo, mediante o rastreamento de itens selecionados dos registros de contagem da administração para o estoque físico e o rastreamento de itens selecionados do estoque físico para os registros de contagem da administração, fornece evidência de auditoria quanto à <mark>integridade e a precisão</mark> desses registros.
 >
-> A12. Em alguns casos, o acompanhamento da contagem física dos estoques pode ser impraticável. Isso pode acontecer devido a fatores como a natureza e a localização do estoque, por exemplo, quando o estoque fica em um local que pode apresentar alguma ameaça à segurança do auditor. O assunto de inconveniência geral para o auditor, contudo, não é suficiente para fundamentar a decisão do auditor de que o acompanhamento é impraticável. [...]
+> A12. Em alguns casos, o acompanhamento da contagem física dos estoques pode ser impraticável. Isso pode acontecer devido a fatores como a natureza e a localização do estoque, por exemplo, quando o estoque fica em um local que pode apresentar alguma ameaça à segurança do auditor. O assunto de <mark>inconveniência geral para o auditor</mark>, contudo, <span class="g-cond">não é suficiente</span> para fundamentar a decisão do auditor de que o acompanhamento é impraticável. [...]
 >
-> A13. Em alguns casos, onde o acompanhamento é impraticável, procedimentos alternativos de auditoria, por exemplo, inspeção da documentação da venda subsequente de itens específicos do estoque adquiridos ou comprados antes da contagem física dos estoques pode fornecer evidência de auditoria apropriada e suficiente quanto à existência e condição do estoque.
+> A13. Em alguns casos, onde o acompanhamento é impraticável, procedimentos alternativos de auditoria, por exemplo, inspeção da <mark>documentação da venda subsequente</mark> de itens específicos do estoque adquiridos ou comprados antes da contagem física dos estoques pode fornecer evidência de auditoria apropriada e suficiente quanto à existência e condição do estoque.
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q55 (gab. D · oficial)
 > **Trecho usado:** "Contagem impraticável (A12 e A13): natureza ou localização do estoque (ex.: ameaça à segurança do auditor). Inconveniência geral não basta, nem dificuldade, tempo ou custo…"
@@ -2472,17 +2472,17 @@ Além disso, a companhia deve analisar **periodicamente** a recuperação dos va
 > [!quote]- Texto literal: perda de valor do imobilizado e do intangível (Lei 6.404/76, conforme o PDF, pp. 20–21)
 > Segundo a Lei 6.404/76, a diminuição do valor dos elementos dos ativos imobilizado e intangível será registrada periodicamente nas contas de:
 >
-> a) **depreciação**, quando corresponder à perda do valor dos direitos que têm por objeto bens físicos sujeitos a desgaste ou perda de utilidade por uso, ação da natureza ou obsolescência;
+> a) **depreciação**, quando corresponder à perda do valor dos direitos que têm por objeto <mark>bens físicos sujeitos a desgaste</mark> ou perda de utilidade por uso, ação da natureza ou obsolescência;
 >
-> b) **amortização**, quando corresponder à perda do valor do capital aplicado na aquisição de direitos da propriedade industrial ou comercial e quaisquer outros com existência ou exercício de duração limitada, ou cujo objeto sejam bens de utilização por prazo legal ou contratualmente limitado;
+> b) **amortização**, quando corresponder à perda do valor do capital aplicado na aquisição de direitos da propriedade industrial ou comercial e quaisquer outros com existência ou exercício de <mark>duração limitada</mark>, ou cujo objeto sejam bens de utilização por prazo legal ou contratualmente limitado;
 >
-> c) **exaustão**, quando corresponder à perda do valor, decorrente da sua exploração, de direitos cujo objeto sejam recursos minerais ou florestais, ou bens aplicados nessa exploração.
+> c) **exaustão**, quando corresponder à perda do valor, decorrente da sua exploração, de direitos cujo objeto sejam <mark>recursos minerais ou florestais</mark>, ou bens aplicados nessa exploração.
 >
 > Além disso, a companhia deverá efetuar, periodicamente, análise sobre a recuperação dos valores registrados no imobilizado e no intangível, a fim de que sejam:
 >
-> I – registradas as perdas de valor do capital aplicado quando houver decisão de interromper os empreendimentos ou atividades a que se destinavam ou quando comprovado que não poderão produzir resultados suficientes para recuperação desse valor; ou
+> I – registradas as perdas de valor do capital aplicado quando houver decisão de <span class="g-cond">interromper os empreendimentos</span> ou atividades a que se destinavam ou quando comprovado que não poderão produzir resultados suficientes para recuperação desse valor; ou
 >
-> II – revisados e ajustados os critérios utilizados para determinação da vida útil econômica estimada e para cálculo da depreciação, exaustão e amortização.
+> II – revisados e ajustados os critérios utilizados para determinação da <mark>vida útil econômica estimada</mark> e para cálculo da depreciação, exaustão e amortização.
 
 > [!info]- Ponte
 > - [[P2 - Contabilidade Avançada e de Custos#- Redução ao Valor Recuperável (CPC 01);]]: o CPC 01 em detalhe (indicadores, teste anual dos três casos, roteiro de cálculo, lançamento da perda e da reversão).
@@ -2534,7 +2534,7 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 | **Patrimônio líquido** *(pp. 11–12)* | ações ou títulos do capital social adequadamente autorizados e emitidos; cumprimento do estatuto e das obrigações sociais e legais; restrições de uso das contas patrimoniais | contagem das ações, confirmação da participação acionária, atas e estatutos, contas de reserva, correlação entre saldos de reservas e resultado do exercício |
 
 > [!quote]- Texto literal: classificação do realizável a longo prazo (conforme o PDF, p. 10; o artigo não é citado)
-> A Lei das S.A. determina a classificação como realizável a longo prazo para os direitos após o término do exercício seguinte, assim como os derivados de vendas, adiantamentos ou empréstimos a sociedades coligadas ou controladas, diretores, acionistas ou participantes no lucro da companhia, que não constituírem negócios usuais na exploração do objeto da companhia.
+> A Lei das S.A. determina a classificação como realizável a longo prazo para os direitos <mark>após o término do exercício seguinte</mark>, assim como os derivados de vendas, adiantamentos ou empréstimos a sociedades coligadas ou controladas, diretores, acionistas ou participantes no lucro da companhia, que <span class="g-cond">não constituírem negócios usuais</span> na exploração do objeto da companhia.
 
 > [!tip]- Lupa: o que muda de uma conta para outra
 > **A ideia em uma frase:** todas as contas dividem o mesmo esqueleto (princípios contábeis uniformes, classificação e notas explicativas); a pergunta que muda é a específica de cada uma.
@@ -2616,11 +2616,11 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 - **Outros órgãos e penalidades (arts. 3º, 4º, 9º, 10 e 11):** comissão de inquérito administrativo contra servidor público depende de **prévia autorização judicial** (independe de processo judicial em curso); **CPIs** obtêm diretamente mediante aprovação do Plenário da Casa ou da própria CPI; BACEN/CVM comunicam crime de ação pública ao MP em **até 15 dias** (art. 9º); quebra ilegal de sigilo (ou omissão/retardo/falsidade nas informações) = **crime de reclusão de 1 a 4 anos e multa** (art. 10); servidor que usar indevidamente responde **pessoal e diretamente** pelos danos, sem prejuízo da responsabilidade objetiva da entidade pública se agiu sob orientação oficial (art. 11).
 
 > [!quote]- Texto literal: LC 105/2001, arts. 6º, 10 e 11 (PDF Aud. 22, p. 16–18)
-> Art. 6º As autoridades e os agentes fiscais tributários da União, dos Estados, do Distrito Federal e dos Municípios somente poderão examinar documentos, livros e registros de instituições financeiras, inclusive os referentes a contas de depósitos e aplicações financeiras, quando houver processo administrativo instaurado ou procedimento fiscal em curso e tais exames sejam considerados indispensáveis pela autoridade administrativa competente.
+> Art. 6º As autoridades e os agentes fiscais tributários da União, dos Estados, do Distrito Federal e dos Municípios <span class="g-cond">somente</span> poderão examinar documentos, livros e registros de instituições financeiras, inclusive os referentes a contas de depósitos e aplicações financeiras, quando houver <span class="g-cond">processo administrativo instaurado ou procedimento fiscal em curso</span> e tais exames sejam considerados indispensáveis pela autoridade administrativa competente.
 >
-> Art. 10. A quebra de sigilo, fora das hipóteses autorizadas na Lei Complementar, constitui crime e sujeita os responsáveis à pena de reclusão, de um a quatro anos, e multa, aplicando-se, no que couber, o Código Penal, sem prejuízo de outras sanções cabíveis. Incorre nas mesmas penas quem omitir, retardar injustificadamente ou prestar falsamente as informações requeridas nos termos desta Lei Complementar.
+> Art. 10. A quebra de sigilo, fora das hipóteses autorizadas na Lei Complementar, constitui crime e sujeita os responsáveis à <mark>pena de reclusão</mark>, de <span class="g-prazo">um a quatro anos</span>, e multa, aplicando-se, no que couber, o Código Penal, sem prejuízo de outras sanções cabíveis. Incorre nas mesmas penas quem omitir, retardar <span class="g-cond">injustificadamente</span> ou prestar falsamente as informações requeridas nos termos desta Lei Complementar.
 >
-> Art. 11. O servidor público que utilizar ou viabilizar a utilização de qualquer informação obtida em decorrência da quebra de sigilo de que trata esta Lei Complementar responde pessoal e diretamente pelos danos decorrentes, sem prejuízo da responsabilidade objetiva da entidade pública, quando comprovado que o servidor agiu de acordo com orientação oficial.
+> Art. 11. O servidor público que utilizar ou viabilizar a utilização de qualquer informação obtida em decorrência da quebra de sigilo de que trata esta Lei Complementar <mark>responde pessoal e diretamente</mark> pelos danos decorrentes, <span class="g-cond">sem prejuízo da responsabilidade objetiva da entidade pública</span>, quando comprovado que o servidor agiu de acordo com orientação oficial.
 
 > [!tip]- Lupa: requisitos do art. 6º (LC 105) e o maior saldo credor na recomposição
 > **Na recomposição do caixa:** nunca some os saldos credores de dias diferentes — o valor mínimo da receita omitida é o **maior saldo credor isolado** apurado no período. Nos suprimentos de caixa, o contribuinte precisa provar **duas coisas juntas**: **efetividade da entrega** + **origem dos recursos**.
@@ -2661,29 +2661,29 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 
 > [!quote]- Texto literal: NBC TA 550, itens 9, 10, A4 e A5 (como transcritos no PDF Aud. 13, p. 5–7)
 > 9. Os objetivos do auditor são:
-> (a) independentemente de serem estabelecidas exigências para partes relacionadas na estrutura de relatório financeiro aplicável, atingir entendimento suficiente dos relacionamentos e transações com partes relacionadas para que ele seja capaz de:
-> (i) reconhecer fatores de risco de fraude, se houver, decorrentes de relacionamentos e transações com partes relacionadas, que sejam relevantes para a identificação e avaliação dos riscos de distorção relevante devido à fraude; e
+> (a) <span class="g-cond">independentemente de</span> serem estabelecidas exigências para partes relacionadas na estrutura de relatório financeiro aplicável, atingir entendimento suficiente dos relacionamentos e transações com partes relacionadas para que ele seja capaz de:
+> (i) reconhecer <mark>fatores de risco de fraude</mark>, se houver, decorrentes de relacionamentos e transações com partes relacionadas, que sejam relevantes para a identificação e avaliação dos riscos de distorção relevante devido à fraude; e
 > (ii) concluir, com base nas evidências de auditoria obtidas, se as demonstrações contábeis, afetadas por esses relacionamentos e transações:
-> a. atingem a apresentação adequada (como requerido pela estrutura aplicável no Brasil); ou
-> b. não são enganosas (para estar de acordo com a estrutura de conformidade - compliance);
+> a. atingem a <mark>apresentação adequada</mark> (como requerido pela estrutura aplicável no Brasil); ou
+> b. <mark>não são enganosas</mark> (para estar de acordo com a estrutura de conformidade - compliance);
 > (b) além disso, quando a estrutura de relatório financeiro aplicável estabelece requerimentos para obter evidência de auditoria apropriada e suficiente para determinar se os relacionamentos e transações com partes relacionados foram ou não adequadamente identificados, contabilizados e divulgados nas demonstrações contábeis, em conformidade com essa estrutura.
 >
-> 10. [...] Transação em condições normais de mercado é a transação conduzida em termos e condições como aqueles entre um comprador voluntário e um vendedor voluntário, que não são relacionados e estão agindo de maneira mutuamente independente e buscando os seus melhores interesses.
+> 10. [...] Transação em condições normais de mercado é a transação conduzida em termos e condições como aqueles entre um comprador voluntário e um vendedor voluntário, que não são relacionados e estão agindo de <mark>maneira mutuamente independente</mark> e buscando os seus melhores interesses.
 > Parte relacionada é a parte que é:
 > (a) uma parte relacionada, como definida na estrutura de relatório financeiro adequada; ou
 > (b) quando a estrutura de relatório financeiro aplicável não estabelece nenhuma exigência ou estabelece exigências mínimas para partes relacionadas:
-> (i) uma pessoa ou outra entidade que tem controle ou influência significativa, direta ou indiretamente, por meio de um ou mais intermediários, sobre a entidade que reporta;
+> (i) uma pessoa ou outra entidade que tem <mark>controle ou influência significativa</mark>, direta ou indiretamente, por meio de um ou mais intermediários, sobre a entidade que reporta;
 > (ii) outra entidade sobre a qual a entidade que reporta tem controle ou influência significativa, direta ou indiretamente, por meio de um ou mais intermediários; ou
-> (iii) outra entidade que está sob controle comum juntamente com a entidade que reporta, por ter:
+> (iii) outra entidade que está sob <mark>controle comum</mark> juntamente com a entidade que reporta, por ter:
 > a. controlador comum;
 > b. proprietários que são parentes próximos; ou
 > c. administração-chave comum.
-> Contudo, entidades que estão sob o controle comum de um estado (isto é, governo nacional, regional ou local) não são consideradas partes relacionadas a menos que se envolvam em transações significativas ou compartilhem recursos em medida significativa.
+> Contudo, entidades que estão sob o controle comum de um estado (isto é, governo nacional, regional ou local) não são consideradas partes relacionadas <span class="g-cond">a menos que</span> se envolvam em <mark>transações significativas ou compartilhem recursos</mark> em medida significativa.
 >
-> A4. [...] (a) controle é o poder de governar as políticas financeiras e operacionais de uma entidade de modo a obter benefícios de suas atividades; e
-> (b) influência significativa (que pode ser conseguida por meio de propriedade de ações, estatuto ou acordo) é o poder de participar das decisões de política financeira e operacional de uma entidade, mas não tem controle sobre essas políticas.
+> A4. [...] (a) controle é o <mark>poder de governar as políticas</mark> financeiras e operacionais de uma entidade de modo a obter benefícios de suas atividades; e
+> (b) influência significativa (que pode ser conseguida por meio de propriedade de ações, estatuto ou acordo) é o <mark>poder de participar das decisões</mark> de política financeira e operacional de uma entidade, mas <span class="g-cond">não tem controle</span> sobre essas políticas.
 >
-> A5. A existência dos seguintes relacionamentos pode indicar a presença de controle ou influência significativa:
+> A5. A existência dos seguintes relacionamentos <span class="g-cond">pode indicar</span> a presença de controle ou influência significativa:
 > (a) participações diretas ou indiretas no capital ou outros interesses financeiros na entidade;
 > (b) participações em capital direto ou indireto da entidade ou outros interesses financeiros em outras entidades;
 > (c) ser parte dos responsáveis pela governança ou administração-chave (isto é, os membros da administração que detêm a autoridade e responsabilidade pelo planejamento, direção e controle das atividades da entidade);
@@ -2705,27 +2705,27 @@ Em todas as contas o PDF repete dois objetivos: **princípios de contabilidade a
 - **Quando:** a análise ocorre **durante** a execução da auditoria, não só depois de terminada (p. 13–14).
 
 > [!quote]- Texto literal: NBC TA 550, itens 13, 22, 24 e 25 (como transcritos no PDF Aud. 13, p. 6–7 e 11)
-> 13. O auditor deve fazer indagações junto à administração sobre:
+> 13. O auditor deve fazer <mark>indagações junto à administração</mark> sobre:
 > (a) a identificação das partes relacionadas à entidade, incluindo mudanças em relação ao período anterior;
 > (b) a natureza dos relacionamentos entre a entidade e essas partes relacionadas; e
 > (c) se a entidade realizou transações com essas partes relacionadas durante o período e, se o fez, o tipo e a finalidade das transações.
 >
-> 22. Se o auditor identificar partes relacionadas ou transações significativas com partes relacionadas que a administração não tenha anteriormente identificado ou divulgado para o auditor, ele deve:
-> (a) comunicar prontamente as informações relevantes aos outros membros da equipe de trabalho;
+> 22. Se o auditor identificar partes relacionadas ou transações significativas com partes relacionadas que a administração <span class="g-cond">não tenha anteriormente identificado ou divulgado</span> para o auditor, ele deve:
+> (a) <mark>comunicar prontamente</mark> as informações relevantes aos outros membros da equipe de trabalho;
 > (b) quando a estrutura de relatório financeiro aplicável estabelecer exigências para partes relacionadas:
-> (i) solicitar à administração que identifique todas as transações com as partes relacionadas recém-identificadas para avaliação adicional do auditor; e
+> (i) solicitar à administração que <mark>identifique todas as transações</mark> com as partes relacionadas recém-identificadas para avaliação adicional do auditor; e
 > (ii) fazer indagações quanto ao motivo pelo qual os controles da entidade sobre relacionamentos e transações com partes relacionadas deixaram de possibilitar a identificação ou divulgação dos relacionamentos e transações com partes relacionadas;
-> (c) executar procedimentos de auditoria substantivos relativos a essas partes relacionadas recém identificadas ou a transações significativas com essas partes relacionadas;
+> (c) executar <mark>procedimentos de auditoria substantivos</mark> relativos a essas partes relacionadas recém identificadas ou a transações significativas com essas partes relacionadas;
 > (d) reconsiderar o risco de que possam existir outras partes relacionadas ou transações significativas com partes relacionadas que a administração não tenha anteriormente identificado nem divulgado ao auditor e executar procedimentos adicionais de auditoria conforme a necessidade; e
-> (e) se a não divulgação pela administração parece intencional (e, portanto, indicativa de um risco de distorção relevante devido à fraude), avaliar as implicações para a auditoria.
+> (e) se a não divulgação pela administração <span class="g-cond">parece intencional</span> (e, portanto, indicativa de um <mark>risco de distorção relevante devido à fraude</mark>), avaliar as implicações para a auditoria.
 >
-> 24. Se a administração fez uma afirmação nas demonstrações contábeis no sentido de que uma transação com parte relacionada foi conduzida em termos equivalentes àqueles prevalecentes entre partes independentes, o auditor deve obter evidência de auditoria apropriada e suficiente sobre a afirmação.
+> 24. Se a administração fez uma afirmação nas demonstrações contábeis no sentido de que uma transação com parte relacionada foi conduzida em termos equivalentes àqueles prevalecentes entre partes independentes, o auditor deve obter <mark>evidência de auditoria apropriada e suficiente</mark> sobre a afirmação.
 >
 > 25. Ao formar uma opinião sobre as demonstrações contábeis em conformidade com a NBC TA 700 [...], o auditor deve avaliar:
 > (a) se os relacionamentos e transações com as partes relacionadas identificados foram adequadamente contabilizados e divulgados, em conformidade com a estrutura de relatório financeiro aplicável;
 > (b) se os efeitos dos relacionamentos e transações com partes relacionadas:
-> (i) impedem que as demonstrações contábeis tenham uma apresentação adequada (para estrutura de relatório financeiro com objetivo de apresentação adequada como no Brasil); ou
-> (ii) tornam as demonstrações contábeis enganosas (para estrutura de relatório com objetivo de conformidade).
+> (i) impedem que as demonstrações contábeis tenham uma <mark>apresentação adequada</mark> (para estrutura de relatório financeiro com objetivo de apresentação adequada como no Brasil); ou
+> (ii) tornam as <mark>demonstrações contábeis enganosas</mark> (para estrutura de relatório com objetivo de conformidade).
 
 > [!example]- Cobrado em prova (outras bancas, questões do PDF Aud. 13)
 > - CESPE, SEFAZ-RS 2018 → incluem-se as partes "assim definidas na adequada estrutura de relatório financeiro" (gab. A); erradas: fornecedor sem valor estratégico, minoritário sem influência, participação sem controle nem influência, entes do mesmo Estado sem transação significativa (p. 8–9).
@@ -2769,18 +2769,18 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 - **Data de divulgação:** aquela em que o relatório e as demonstrações auditadas ficam <mark style="background:#fff88f">disponíveis para terceiros</mark>.
 
 > [!quote]- Texto literal: item 5, definições das quatro datas (Resumo TEC, p. 1)
-> Data das demonstrações contábeis é a data de encerramento do último período coberto pelas demonstrações contábeis.
+> Data das demonstrações contábeis é a data de encerramento do <mark>último período coberto</mark> pelas demonstrações contábeis.
 >
-> Data de aprovação das demonstrações contábeis é a data em que <mark style="background:#fff88f">todos os quadros que compõem as demonstrações contábeis foram elaborados</mark> e que aqueles com autoridade reconhecida afirmam que assumem a responsabilidade por essas demonstrações contábeis.
+> Data de aprovação das demonstrações contábeis é a data em que <mark style="background:#fff88f">todos os quadros que compõem as demonstrações contábeis foram elaborados</mark> e que aqueles com autoridade reconhecida afirmam que <mark>assumem a responsabilidade</mark> por essas demonstrações contábeis.
 >
-> Data do relatório do auditor independente é a data do relatório do auditor independente sobre as demonstrações contábeis de acordo com a NBC TA 700.
+> Data do relatório do auditor independente é a <mark>data do relatório do auditor independente sobre as demonstrações contábeis</mark> de acordo com a NBC TA 700.
 >
 > Data de divulgação das demonstrações contábeis é a data em que o relatório do auditor independente e as demonstrações contábeis auditadas são <mark style="background:#fff88f">disponibilizados para terceiros</mark>.
 
 > [!quote]- Texto literal: A1 e A3 (Resumo TEC, p. 1)
-> A1. Quando as demonstrações contábeis auditadas são incluídas em outros documentos após a emissão das demonstrações contábeis, (que não relatórios anuais, que estejam dentro do alcance da NBC TA 720), é possível que o auditor tenha responsabilidades adicionais em relação a eventos subsequentes que o auditor pode ter que considerar, como exigências legais ou regulatórias envolvendo a oferta pública de títulos, em jurisdições onde os títulos estão sendo oferecidos. Por exemplo, o auditor pode precisar realizar procedimentos adicionais de auditoria até a data do documento da oferta final. Esses procedimentos podem incluir aqueles mencionados nos itens 6 e 7 até a data de vigência do documento da oferta final ou data próxima a ela, e a leitura do documento de oferta para avaliar se as outras informações no documento de oferta são condizentes com as informações contábeis e financeiras com as quais o auditor esteja associado (NBC TA 200, item 2). [Alterado pela NBC TA 560 (R1)]
+> A1. Quando as demonstrações contábeis auditadas são incluídas em outros documentos após a emissão das demonstrações contábeis, (que não relatórios anuais, que estejam dentro do alcance da NBC TA 720), é possível que o auditor tenha <mark>responsabilidades adicionais em relação a eventos subsequentes</mark> que o auditor pode ter que considerar, como exigências legais ou regulatórias envolvendo a oferta pública de títulos, em jurisdições onde os títulos estão sendo oferecidos. Por exemplo, o auditor <span class="g-cond">pode precisar</span> realizar procedimentos adicionais de auditoria até a data do documento da oferta final. Esses procedimentos podem incluir aqueles mencionados nos itens 6 e 7 até a data de vigência do documento da oferta final ou data próxima a ela, e a leitura do documento de oferta para avaliar se as outras informações no documento de oferta são condizentes com as informações contábeis e financeiras com as quais o auditor esteja associado (NBC TA 200, item 2). [Alterado pela NBC TA 560 (R1)]
 >
-> A3. O relatório do auditor independente <mark style="background:#fff88f">não pode ter data anterior</mark> à data em que o auditor independente obteve evidência de auditoria apropriada e suficiente para servir de base para sua opinião sobre as demonstrações contábeis, incluindo evidência de que todos os quadros que compõem as demonstrações contábeis, inclusive as notas explicativas, foram elaboradas e que as pessoas com autoridade reconhecida afirmaram que assumiram responsabilidade por essas demonstrações contábeis (NBC TA 700, item 41). Consequentemente, a data do relatório do auditor independente não pode ser anterior à data de aprovação das demonstrações contábeis conforme definido no item 5(b). Um período de tempo pode decorrer, devido a questões administrativas, entre a data do relatório do auditor independente conforme definida no item 5(c) e a data em que o relatório do auditor independente é fornecido à entidade.
+> A3. O relatório do auditor independente <mark style="background:#fff88f"><span class="g-cond">não pode ter data anterior</span></mark> à data em que o auditor independente obteve evidência de auditoria apropriada e suficiente para servir de base para sua opinião sobre as demonstrações contábeis, incluindo evidência de que todos os quadros que compõem as demonstrações contábeis, inclusive as notas explicativas, foram elaboradas e que as pessoas com autoridade reconhecida afirmaram que assumiram responsabilidade por essas demonstrações contábeis (NBC TA 700, item 41). Consequentemente, a data do relatório do auditor independente <span class="g-cond">não pode ser anterior</span> à <mark>data de aprovação das demonstrações contábeis</mark> conforme definido no item 5(b). Um período de tempo pode decorrer, devido a questões administrativas, entre a data do relatório do auditor independente conforme definida no item 5(c) e a data em que o relatório do auditor independente é fornecido à entidade.
 
 > [!warning]- A2 (data de aprovação): texto do PDF truncado ou contraditório (Resumo TEC, p. 1)
 > O PDF traz: "Em qualquer caso, é necessária a aprovação final das demonstrações contábeis pelos acionistas. Nesses casos, a aprovação final pelos acionistas não é necessária para o auditor independente concluir...". As duas frases se contradizem ("em qualquer caso" × "nesses casos"), e parece faltar uma ressalva de contexto. **Não completei.** Confirmar a redação na NBC TA 560(R1), item A2, no site do CFC. O trecho seguro, que não depende dessa frase: <mark style="background:#fff88f">a data de aprovação, para as normas de auditoria, é a primeira data em que as pessoas com autoridade reconhecida determinam que todos os quadros foram elaborados e assumem a responsabilidade</mark> (A2, última frase).
@@ -2802,7 +2802,7 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 > 8. Se, em decorrência dos procedimentos aplicados conforme exigido pelos itens 6 e 7, o auditor identificar eventos que requerem ajuste ou divulgação nas demonstrações contábeis, o auditor independente deve determinar se cada um desses eventos está refletido de maneira apropriada nas referidas demonstrações contábeis de acordo com a estrutura conceitual aplicável.
 
 > [!quote]- Texto literal: item 9 (Resumo TEC, p. 1)
-> 9. O auditor independente deve solicitar à administração e, quando apropriado, aos responsáveis pela governança, <mark style="background:#fff88f">uma representação formal</mark> de acordo com a NBC TA 580 – Representações Formais, de que todos os eventos subsequentes à data das demonstrações contábeis e que, segundo a estrutura de relatório financeiro aplicável, requerem ajuste ou divulgação, foram ajustados ou divulgados.
+> 9. O auditor independente deve solicitar <span class="g-comp">à administração</span> e, <span class="g-cond">quando apropriado</span>, aos responsáveis pela governança, <mark style="background:#fff88f">uma representação formal</mark> de acordo com a NBC TA 580 – Representações Formais, de que todos os eventos subsequentes à data das demonstrações contábeis e que, segundo a estrutura de relatório financeiro aplicável, requerem ajuste ou divulgação, foram ajustados ou divulgados.
 
 > [!info]- Ponte
 > - [[P1 - Auditoria#- Evidência em Auditoria;]]: os procedimentos do item 7 (indagação, leitura de atas) são o mesmo vocabulário de evidência; o heading está sem conteúdo próprio ainda.
@@ -2825,11 +2825,11 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 > 13. Pode ser que não haja exigência da legislação ou, regulamentação para que a administração reapresente demonstrações contábeis e, portanto, o auditor não precisa fornecer novo relatório de auditoria ou alterar o relatório. Entretanto, se a administração não alterar as demonstrações contábeis nas circunstâncias em que o auditor considerar necessário (ver itens A13 e A14): (a) se o relatório do auditor independente ainda não tiver sido fornecido à entidade, o auditor independente deve modificá-lo conforme exigido pela NBC TA 705 – Modificações na Opinião do Auditor Independente, e depois fornecê-lo; ou (b) se o relatório do auditor independente já tiver sido fornecido à entidade, o auditor independente deve notificar a administração e, <span class="g-cond">a menos que</span> todos os responsáveis pela governança façam parte da administração da entidade, os responsáveis pela governança, para que não divulguem as demonstrações contábeis para terceiros antes de serem feitas as alterações necessárias. Se mesmo assim, as demonstrações contábeis forem divulgadas posteriormente sem as modificações necessárias, o auditor independente deve tomar medidas para procurar evitar o uso por terceiros daquele relatório de auditoria (ver itens A15 e A16).
 
 > [!quote]- Texto literal: A13 e A16–A17 (Resumo TEC, p. 1)
-> A13. Quando, nas circunstâncias descritas no item 12, o auditor independente alterar seu relatório para incluir data adicional restrita a essa alteração, a data do relatório do auditor independente sobre as demonstrações contábeis anterior à alteração subsequente feita pela administração <mark style="background:#fff88f">permanece inalterada</mark>, pois essa data informa ao leitor quando o trabalho de auditoria para essas demonstrações contábeis foi concluído. Entretanto, é incluída data adicional no relatório do auditor independente para informar os usuários que os procedimentos do auditor independente posteriores àquela data restringiram-se à alteração subsequente das demonstrações contábeis. Abaixo, segue exemplo desse tipo de data adicional: (Data do relatório do auditor independente), exceto para a Nota Y, que é de (data da conclusão dos procedimentos de auditoria restritos à alteração descrita na Nota Y).
+> A13. Quando, nas circunstâncias descritas no item 12, o auditor independente alterar seu relatório para incluir data adicional <span class="g-cond">restrita a essa alteração</span>, a data do relatório do auditor independente sobre as demonstrações contábeis anterior à alteração subsequente feita pela administração <mark style="background:#fff88f">permanece inalterada</mark>, pois essa data informa ao leitor quando o trabalho de auditoria para essas demonstrações contábeis foi concluído. Entretanto, é incluída data adicional no relatório do auditor independente para informar os usuários que os procedimentos do auditor independente posteriores àquela data restringiram-se à alteração subsequente das demonstrações contábeis. Abaixo, segue exemplo desse tipo de data adicional: (Data do relatório do auditor independente), exceto para a Nota Y, que é de (data da conclusão dos procedimentos de auditoria restritos à alteração descrita na Nota Y).
 >
-> A16. O auditor independente pode ter que cumprir com obrigações legais adicionais mesmo no caso de o auditor independente ter notificado a administração para não divulgar as demonstrações contábeis e de a administração ter concordado com essa solicitação. No Brasil, este é o caso para empresas com atuação em segmentos regulados.
+> A16. O auditor independente pode ter que cumprir com <mark>obrigações legais adicionais</mark> <span class="g-cond">mesmo no caso</span> de o auditor independente ter notificado a administração para não divulgar as demonstrações contábeis e de a administração ter concordado com essa solicitação. No Brasil, este é o caso para empresas com atuação em segmentos regulados.
 >
-> A17. Caso a administração tenha divulgado as demonstrações contábeis apesar da notificação do auditor independente para não divulgar as demonstrações contábeis para terceiros, o auditor deve avaliar a adoção de medidas a serem tomadas em função de seus direitos e das suas obrigações legais. Consequentemente, o auditor independente pode considerar apropriado buscar assessoria legal.
+> A17. Caso a administração tenha divulgado as demonstrações contábeis <span class="g-cond">apesar da notificação</span> do auditor independente para não divulgar as demonstrações contábeis para terceiros, o auditor deve avaliar a adoção de medidas a serem tomadas em função de seus direitos e das suas obrigações legais. Consequentemente, o auditor independente pode considerar apropriado <mark>buscar assessoria legal</mark>.
 
 > [!tip]- Lupa: dupla data e os dois caminhos entre o relatório e a divulgação
 > **A ideia em uma frase:** a data do relatório diz até quando o auditor trabalhou; quando só uma nota é alterada depois, a dupla data mantém a data original e acrescenta uma segunda, restrita àquela alteração, para o leitor saber até onde foi o trabalho novo.
@@ -2863,11 +2863,11 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 > 17. Caso a administração não tome as providências necessárias para garantir que todos os que receberam as demonstrações contábeis emitidas anteriormente sejam informados da situação e não altere as demonstrações contábeis nas circunstâncias em que o auditor considere necessário, o auditor independente <mark style="background:#fff88f">deve notificar a administração</mark> e, a menos que todos os responsáveis pela governança façam parte da administração da entidade, os responsáveis pela governança (NBC TA 260, item 13), de que o auditor independente procurará evitar o uso por terceiros daquele relatório no futuro. Se, apesar dessa notificação, a administração ou os responsáveis pela governança não tomarem as referidas providências necessárias, o auditor independente deve tomar as medidas apropriadas para tentar evitar o uso por terceiros daquele relatório de auditoria (ver item A18).
 
 > [!quote]- Texto literal: A11, A18 e A20 (Resumo TEC, p. 1)
-> A11. Embora o auditor não tenha nenhuma obrigação de executar quaisquer procedimentos de auditoria em relação às demonstrações contábeis após a data do seu relatório, mas antes da data de divulgação das demonstrações contábeis, a NBC TA 720 contém requisitos e orientações referentes a outras informações obtidas após a data do seu relatório, que podem incluir outras informações obtidas após a data do relatório do auditor, mas antes da data de divulgação das demonstrações contábeis. [Incluído pela NBC TA 560 (R1)]
+> A11. Embora o auditor <span class="g-cond">não tenha nenhuma obrigação</span> de executar quaisquer procedimentos de auditoria em relação às demonstrações contábeis após a data do seu relatório, mas <mark>antes da data de divulgação</mark> das demonstrações contábeis, a NBC TA 720 contém requisitos e orientações referentes a outras informações obtidas após a data do seu relatório, que podem incluir outras informações obtidas após a data do relatório do auditor, mas antes da data de divulgação das demonstrações contábeis. [Incluído pela NBC TA 560 (R1)]
 >
-> A18. As obrigações do auditor em relação a outras informações recebidas após a data do relatório do auditor são tratadas pela NBC TA 720. Embora o auditor não tenha nenhuma obrigação de executar quaisquer procedimentos de auditoria em relação às demonstrações contábeis após a divulgação das demonstrações contábeis, a NBC TA 720 contém requisitos e orientações referentes a outras informações obtidas após a data do relatório do auditor. [Incluído pela NBC TA 560 (R1)]
+> A18. As obrigações do auditor em relação a outras informações recebidas após a data do relatório do auditor são tratadas pela NBC TA 720. Embora o auditor <span class="g-cond">não tenha nenhuma obrigação</span> de executar quaisquer procedimentos de auditoria em relação às demonstrações contábeis <mark>após a divulgação das demonstrações contábeis</mark>, a NBC TA 720 contém requisitos e orientações referentes a outras informações obtidas após a data do relatório do auditor. [Incluído pela NBC TA 560 (R1)]
 >
-> A20. Caso o auditor independente acredite que a administração, ou os responsáveis pela governança, não tomaram as medidas necessárias para evitar o uso indevido do relatório do auditor independente sobre as demonstrações contábeis divulgadas anteriormente pela entidade apesar da notificação prévia do auditor independente de que ele tomará medidas para tentar evitar esse uso indevido, o auditor deve avaliar a adoção de medidas a serem tomadas em função de seus direitos e das suas obrigações legais. Consequentemente, o auditor independente pode considerar apropriado buscar assessoria legal.
+> A20. Caso o auditor independente acredite que a administração, ou os responsáveis pela governança, <span class="g-cond">não tomaram as medidas necessárias</span> para evitar o <mark>uso indevido do relatório</mark> do auditor independente sobre as demonstrações contábeis divulgadas anteriormente pela entidade apesar da notificação prévia do auditor independente de que ele tomará medidas para tentar evitar esse uso indevido, o auditor deve avaliar a adoção de medidas a serem tomadas em função de seus direitos e das suas obrigações legais. Consequentemente, o auditor independente pode considerar apropriado buscar assessoria legal.
 
 > [!tip]- Lupa: as três janelas e o que o auditor faz em cada uma
 > **A ideia em uma frase:** a banca descreve um caso concreto e pergunta a atitude do auditor; a resposta depende só de **quando** o fato surgiu em relação a duas datas, a do relatório e a de divulgação.
@@ -2911,7 +2911,7 @@ A NBC TA 560(R1) trata da responsabilidade do auditor independente em relação 
 ⚠️ <mark style="background:rgba(240, 200, 0, 0.2)">Só pode ser realizada por servidor público empregado no ente tributante</mark> *(p. 2)*. O Auditor Fiscal é a autoridade administrativa incumbida de verificar o correto funcionamento do sistema tributário. Nessa auditoria ele testa áreas específicas das demonstrações para identificar fraudes e erros da administração com reflexo na base de cálculo do tributo, e o **Balanço Patrimonial** é o demonstrativo que ganha importância *(p. 3)*. Os testes estão em [[P1 - Auditoria#- Testes em Áreas Específicas das Demonstrações Contábeis;]].
 
 > [!quote]- Texto literal: art. 142 do CTN (TEC, p. 2)
-> "Compete privativamente a autoridade administrativa constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo o caso, propor aplicação da penalidade cabível".
+> "Compete <span class="g-cond">privativamente</span> a <span class="g-comp">autoridade administrativa</span> <mark>constituir o crédito tributário pelo lançamento</mark>, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo o caso, propor aplicação da penalidade cabível".
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Lançamento]]: o art. 142 já está lá, com o mnemônico VDCIP; é o dispositivo que o PDF usa para sustentar que a auditoria fiscal cabe ao servidor da administração tributária.
@@ -3415,7 +3415,7 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
   - **D3, auditoria interna:** a responsabilidade **primária** por identificar fraude é da **gestão**; a auditoria avalia se os controles do gestor mitigam os riscos de fraude. Práticas: D3.1 avaliar política, plano, gestão de risco e controles; D3.2 avaliar a cultura e a gestão da ética; D3.3 planejar e realizar auditorias e investigações (o propósito da auditoria **não** é achar fraude, e é preferível que a função antifraude faça as investigações); <mark style="background:rgba(255,0,0,0.25)">D3.4 sistemática formal de divulgação de relatórios</mark> sobre fraude e corrupção (p. 72–76).
 
 > [!quote]- Prática D3.4 (literal)
-> "Deve-se definir uma sistemática formal para divulgação de relatórios que tratam de assuntos sensíveis como a fraude e corrupção, com o objetivo de que as informações apuradas sejam adequadamente ajustadas e orientadas para os destinatários apropriados, como a polícia judiciária, o Ministério Público, os Tribunais de Contas e as Controladorias Gerais. As devidas cautelas devem ser adotadas na elaboração e encaminhamento desses relatórios, a fim de preservar a integridade das evidências obtidas, garantir a confidencialidade dos dados e evitar expor os auditores, investigadores e investigados a uma situação de fragilidade." (TCU, *Referencial de combate a fraude e corrupção*, 2ª ed., 2018, p. 76)
+> "Deve-se definir uma <mark>sistemática formal para divulgação de relatórios</mark> que tratam de assuntos sensíveis como a fraude e corrupção, com o objetivo de que as informações apuradas sejam adequadamente ajustadas e orientadas para os destinatários apropriados, como a polícia judiciária, o Ministério Público, os Tribunais de Contas e as Controladorias Gerais. As devidas cautelas devem ser adotadas na elaboração e encaminhamento desses relatórios, a fim de preservar a integridade das evidências obtidas, garantir a confidencialidade dos dados e evitar expor os auditores, investigadores e investigados a uma situação de fragilidade." (TCU, *Referencial de combate a fraude e corrupção*, 2ª ed., 2018, p. 76)
 
 > [!tip]- Lupa: relatório sigiloso é da auditoria interna
 > **A ideia em uma frase:** quem divulga o que foi apurado, com cautela, é a **auditoria interna** (D3.4), não o canal de denúncias nem os controles detectivos.
@@ -3491,14 +3491,14 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - Em casos extremamente raros, há passivo que não pode ser reconhecido por não ser mensurável com confiabilidade: continua sendo contingente e a divulgação é requerida *(p. 17)*. É o ramo "não (raro)" do fluxograma da p. 18.
 
 > [!quote]- Texto literal: reconhecimento da provisão (CPC 25, conforme o PDF, p. 16)
-> Uma provisão deve ser reconhecida quando: (a) a entidade tem uma obrigação presente (legal ou não formalizada) como resultado de evento passado; (b) seja provável que será necessária uma saída de recursos que incorporam benefícios econômicos para liquidar a obrigação; e (c) possa ser feita uma estimativa confiável do valor da obrigação. Se essas condições não forem satisfeitas, nenhuma provisão deve ser reconhecida.
+> Uma provisão deve ser reconhecida quando: (a) a entidade tem uma <mark>obrigação presente</mark> (legal ou não formalizada) como resultado de evento passado; (b) seja <span class="g-cond">provável</span> que será necessária uma saída de recursos que incorporam benefícios econômicos para liquidar a obrigação; e (c) possa ser feita uma estimativa confiável do valor da obrigação. Se essas condições não forem satisfeitas, <span class="g-cond">nenhuma provisão deve ser reconhecida</span>.
 
 > [!quote]- Texto literal: passivo e ativo contingentes (CPC 25, conforme o PDF, pp. 16–17)
-> A entidade não deve reconhecer um passivo contingente. O passivo contingente é divulgado, a menos que seja remota a possibilidade de uma saída de recursos que incorporam benefícios econômicos. (p. 16)
+> A entidade <span class="g-cond">não deve reconhecer</span> um passivo contingente. O passivo contingente é divulgado, <span class="g-cond">a menos que seja remota</span> a possibilidade de uma saída de recursos que incorporam benefícios econômicos. (p. 16)
 >
-> A entidade não deve reconhecer um ativo contingente. [...] O ativo contingente é divulgado quando for provável a entrada de benefícios econômicos. (p. 16)
+> A entidade <span class="g-cond">não deve reconhecer</span> um ativo contingente. [...] O ativo contingente é divulgado <mark>quando for provável a entrada</mark> de benefícios econômicos. (p. 16)
 >
-> Se for praticamente certo que ocorrerá uma entrada de benefícios econômicos, o ativo e o correspondente ganho são reconhecidos nas demonstrações contábeis do período em que ocorrer a mudança de estimativa. Se a entrada de benefícios econômicos se tornar provável, a entidade divulga o ativo contingente. Uma contingência passiva também é originada em casos extremamente raros nos quais há um passivo que não pode ser reconhecido porque não pode ser mensurado confiavelmente. Divulgação é requerida para o passivo contingente. (p. 17)
+> Se for <span class="g-cond">praticamente certo</span> que ocorrerá uma entrada de benefícios econômicos, o <mark>ativo e o correspondente ganho são reconhecidos</mark> nas demonstrações contábeis do período em que ocorrer a mudança de estimativa. Se a entrada de benefícios econômicos se tornar provável, a entidade divulga o ativo contingente. Uma contingência passiva também é originada em casos extremamente raros nos quais há um passivo que não pode ser reconhecido porque <span class="g-cond">não pode ser mensurado confiavelmente</span>. Divulgação é requerida para o passivo contingente. (p. 17)
 
 > [!warning]- Fluxograma da p. 18: o segundo losango "Saída provável?"
 > No esquema, o losango central (alcançado quando a obrigação presente é "não" e a saída é provável, ou quando a obrigação é "sim" e a saída não é provável) também se chama "Saída provável?". O "sim" dele leva a "Não fazer nada" e o "não" leva a "Divulgar o passivo contingente". Lido assim, contradiz o texto da p. 16 (passivo contingente se divulga, a menos que a saída seja remota). O rótulo parece errado; vale o texto das pp. 14–17.
@@ -3536,23 +3536,23 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 ⚠️ A FGV (#1806342) pediu a condição **operacional**: a única operacional entre as alternativas era "intenções da administração de liquidar a entidade". "Retirada de suporte financeiro por credores", "fluxos de caixa operacionais negativos", "mudança nas condições de pagamento a fornecedores, de a prazo para à vista" e "<mark style="background:rgba(255,0,0,0.25)">incapacidade de obter financiamento para novos produtos essenciais</mark>" são todos **financeiros**, ainda que alguns tenham "operacional" ou "fornecedores" na frase.
 
 > [!quote]- Texto literal: NBC TA 570, eventos ou condições (comentário do TEC, #1806342)
-> **Financeiro**
+> **<mark>Financeiro</mark>**
 > - patrimônio líquido negativo ou capital circulante líquido negativo;
 > - empréstimos com prazo fixo, próximos do vencimento, sem previsões realistas de renovação ou liquidação; ou utilização excessiva de empréstimos de curto prazo para financiar ativos de longo prazo;
-> - indicativos de retirada de suporte financeiro por credores;
-> - fluxos de caixa operacionais negativos indicados por demonstrações contábeis históricas ou prospectivas;
+> - indicativos de retirada de <mark>suporte financeiro por credores</mark>;
+> - <mark>fluxos de caixa operacionais negativos</mark> indicados por demonstrações contábeis históricas ou prospectivas;
 > - principais índices financeiros adversos;
 > - prejuízos operacionais significativos ou deterioração significativa do valor dos ativos usados para gerar fluxos de caixa;
 > - atraso ou suspensão de dividendos;
 > - incapacidade de pagar credores nas datas de vencimento;
 > - incapacidade de cumprir com os termos contratuais de empréstimo;
-> - mudança nas condições de pagamento a fornecedores, de a prazo para pagamento à vista;
+> - mudança nas condições de pagamento a fornecedores, <mark>de a prazo para pagamento à vista</mark>;
 > - incapacidade de obter financiamento para o desenvolvimento de novos produtos essenciais ou outros investimentos essenciais.
 >
-> **Operacional**
-> - intenções da administração de liquidar a entidade ou cessar as operações;
-> - perda de pessoal-chave da administração sem reposição;
-> - perda de mercado importante, clientes importantes, franquia, licença, ou principais fornecedores;
+> **<mark>Operacional</mark>**
+> - intenções da administração de <mark>liquidar a entidade</mark> ou cessar as operações;
+> - perda de <mark>pessoal-chave</mark> da administração sem reposição;
+> - perda de mercado importante, clientes importantes, franquia, licença, ou <mark>principais fornecedores</mark>;
 > - dificuldades trabalhistas;
 > - escassez de suprimentos importantes;
 > - surgimento de concorrente altamente competitivo
@@ -3593,13 +3593,13 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 | Uso **apropriado** + incerteza relevante **NÃO divulgada adequadamente** | **Opinião com ressalva ou adversa** (declarando na `Base para opinião` a incerteza e a falta de divulgação adequada) |
 
 > [!quote]- Texto literal: NBC TA 570, item A3 — categoria Outros (PDF Aud. 12, p. 10–11)
-> A3. Seguem exemplos de eventos ou condições que, individual ou coletivamente, podem levantar dúvida significativa quanto à capacidade da entidade de manter sua continuidade operacional. Essa relação não inclui todos os eventos e condições e a existência de um ou mais itens nem sempre significa que existe incerteza relevante.
+> A3. Seguem exemplos de eventos ou condições que, <mark>individual ou coletivamente</mark>, podem levantar dúvida significativa quanto à capacidade da entidade de manter sua continuidade operacional. Essa relação não inclui todos os eventos e condições e a existência de um ou mais itens <span class="g-cond">nem sempre</span> significa que existe incerteza relevante.
 > (...)
 > Outros
-> • Descumprimento de exigências de capital ou outros requisitos legais ou regulatórios, tais como exigências de solvência ou de liquidez para as instituições financeiras;
-> • Processos legais ou regulatórios pendentes contra a entidade que podem, no caso de perda, resultar em indenização que a entidade provavelmente não terá capacidade de saldar;
+> • Descumprimento de <mark>exigências de capital</mark> ou outros requisitos legais ou regulatórios, tais como exigências de solvência ou de liquidez para as instituições financeiras;
+> • Processos legais ou regulatórios pendentes contra a entidade que podem, no caso de perda, resultar em indenização que a entidade provavelmente <mark>não terá capacidade de saldar</mark>;
 > • Mudanças em leis e regulamentos ou política governamental que podem afetar a entidade de maneira adversa;
-> • Catástrofe não segurada ou segurada por valor inferior quando de sua ocorrência.
+> • Catástrofe <mark>não segurada</mark> ou segurada por valor inferior quando de sua ocorrência.
 
 > [!tip]- Lupa: a regra dos 3 desfechos na NBC TA 570
 > **A ideia:** pergunte primeiro se o uso da base de continuidade é **inapropriado** (entidade vai fechar/sem alternativa) → **opinião adversa** direto. Se o uso é **apropriado**, mas há incerteza relevante, tudo depende da **divulgação nas DCs**: **divulgou bem** = opinião **sem ressalva** + seção separada *"Incerteza relevante relacionada com a continuidade operacional"* (nunca ressalva!); **não divulgou bem** = **ressalva ou adversa**.
@@ -3630,33 +3630,33 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - **Ao usar (itens 21 a 24):** **discutir** o uso planejado com a auditoria interna para coordenar; **ler os relatórios** dela; executar procedimentos suficientes sobre o conjunto do trabalho (planejamento, execução, supervisão, revisão e documentação; evidência suficiente; conclusões e relatórios coerentes); a natureza e a extensão desses procedimentos seguem o julgamento envolvido, o risco, a objetividade e a competência, e <mark>incluem a **reexecução** de parte do trabalho</mark> (p. 7).
 
 > [!quote]- Texto literal: NBC TA 610, itens 13, 15, 16, 23 e A16 (como transcritos no PDF Aud. 17, p. 5–7)
-> 13. Os objetivos do auditor independente, onde a entidade tenha a função de auditoria interna e ele espera utilizar o trabalho dessa função para modificar a natureza, a época ou para reduzir a extensão dos procedimentos de auditoria a serem diretamente executados pelo próprio auditor independente, inclusive quando ele pretende obter assistência direta dos auditores internos são:
-> (a) determinar se o trabalho da auditoria interna ou se a assistência direta dos auditores internos pode ser utilizado e, em caso positivo, em quais áreas e em que extensão;
-> (b) se utilizar o trabalho da auditoria interna, o auditor independente deve determinar que esse trabalho é adequado para os fins da sua auditoria; e
-> (c) se utilizar os auditores internos para prestar assistência direta, o auditor independente deve dirigir, supervisionar e revisar o trabalho executado pelos auditores internos de forma apropriada.
+> 13. Os objetivos do auditor independente, onde a entidade tenha a função de auditoria interna e ele espera utilizar o trabalho dessa função para <mark>modificar a natureza, a época ou para reduzir a extensão</mark> dos procedimentos de auditoria a serem diretamente executados pelo próprio auditor independente, inclusive quando ele pretende obter assistência direta dos auditores internos são:
+> (a) determinar se o trabalho da auditoria interna ou se a assistência direta dos auditores internos pode ser utilizado e, em caso positivo, <mark>em quais áreas e em que extensão</mark>;
+> (b) se utilizar o trabalho da auditoria interna, o auditor independente deve determinar que esse trabalho é <mark>adequado para os fins</mark> da sua auditoria; e
+> (c) se utilizar os auditores internos para prestar assistência direta, o auditor independente deve <mark>dirigir, supervisionar e revisar</mark> o trabalho executado pelos auditores internos de forma apropriada.
 >
 > 15. O auditor independente deve determinar se o trabalho da auditoria interna pode ser utilizado para os fins da auditoria, considerando o seguinte:
-> (a) a extensão na qual a posição hierárquica da auditoria interna na organização e suas políticas e procedimentos propiciam objetividade dos auditores internos;
-> (b) o nível de competência da função de auditoria interna; e
-> (c) se a função de auditoria interna aplica uma abordagem sistemática e disciplinada, incluindo controle de qualidade.
+> (a) a extensão na qual a posição hierárquica da auditoria interna na organização e suas políticas e procedimentos propiciam <mark>objetividade</mark> dos auditores internos;
+> (b) o nível de <mark>competência</mark> da função de auditoria interna; e
+> (c) se a função de auditoria interna aplica uma <mark>abordagem sistemática e disciplinada</mark>, incluindo controle de qualidade.
 >
-> 16. O auditor independente não deve usar o trabalho da auditoria interna se ele determinar que:
-> (a) a posição hierárquica da auditoria interna na organização e suas políticas e procedimentos não propiciam adequada objetividade dos auditores internos;
-> (b) a função da auditoria interna não tem suficiente competência; ou
-> (c) a função não aplica uma abordagem sistemática e disciplinada, incluindo controle de qualidade.
+> 16. O auditor independente <span class="g-cond">não deve</span> usar o trabalho da auditoria interna se ele determinar que:
+> (a) a posição hierárquica da auditoria interna na organização e suas políticas e procedimentos não propiciam adequada <mark>objetividade</mark> dos auditores internos;
+> (b) a função da auditoria interna não tem suficiente <mark>competência</mark>; ou
+> (c) a função não aplica uma <mark>abordagem sistemática e disciplinada</mark>, incluindo controle de qualidade.
 >
-> 23. O auditor independente deve executar procedimentos de auditoria suficientes sobre o conjunto do trabalho da auditoria interna que ele planeja utilizar para determinar a sua adequação para fins da sua auditoria, incluindo a avaliação se:
+> 23. O auditor independente deve executar <mark>procedimentos de auditoria suficientes</mark> sobre o conjunto do trabalho da auditoria interna que ele planeja utilizar para determinar a sua adequação para fins da sua auditoria, incluindo a avaliação se:
 > (a) o trabalho da auditoria interna foi planejado, executado, supervisionado, revisado e documentado de modo apropriado;
-> (b) foi obtida evidência suficiente e apropriada que possibilite a auditoria interna chegar a conclusões razoáveis; e
+> (b) foi obtida evidência <span class="g-cond">suficiente e apropriada</span> que possibilite a auditoria interna chegar a conclusões razoáveis; e
 > (c) as conclusões alcançadas são apropriadas nas circunstâncias e os relatórios elaborados pela auditoria interna são consistentes com os resultados do trabalho realizado.
 >
 > A16. Os exemplos de trabalho da auditoria interna que podem ser utilizados pelo auditor independente incluem:
-> ∙ testes da eficácia operacional dos controles;
-> ∙ procedimentos substantivos envolvendo menor grau de julgamento;
-> ∙ observação das contagens do estoque;
+> ∙ testes da <mark>eficácia operacional dos controles</mark>;
+> ∙ procedimentos substantivos envolvendo <mark>menor grau de julgamento</mark>;
+> ∙ <mark>observação das contagens</mark> do estoque;
 > ∙ rastreamento de transações pelo sistema de informações aplicável para as demonstrações contábeis;
 > ∙ testes sobre a observância dos requisitos de regulamentação; e
-> ∙ em algumas circunstâncias, as auditorias ou revisões das informações financeiras das controladas que não sejam componentes significativos para o grupo (onde isso não conflita com os requisitos da NBC TA 600).
+> ∙ em algumas circunstâncias, as auditorias ou revisões das informações financeiras das controladas que <span class="g-cond">não sejam componentes significativos</span> para o grupo (onde isso não conflita com os requisitos da NBC TA 600).
 
 > [!tip]- Lupa: os 3 critérios e os distratores da FGV
 > **A ideia:** antes de aproveitar a auditoria interna, o auditor externo faz três perguntas sobre a **função**, não sobre a conveniência dele.
@@ -3693,19 +3693,19 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - **Documentação:** do **uso do trabalho** (item 36): a avaliação dos 3 critérios, a natureza e a extensão do trabalho usado e os procedimentos do externo sobre ele; da **assistência direta** (item 37): ameaças e competência, base da decisão, **quem revisou**, data e extensão, os **acordos formais** do item 33 e os **papéis de trabalho** dos auditores internos (p. 9–10).
 
 > [!quote]- Texto literal: NBC TA 610, itens 28, 30 e 33 (como transcritos no PDF Aud. 17, p. 7–9)
-> 28. O auditor independente não deve utilizar auditor interno para prestar assistência direta se:
-> (a) existirem ameaças significativas à objetividade do auditor interno; ou
-> (b) o auditor interno não tem competência suficiente para executar o trabalho proposto.
+> 28. O auditor independente <span class="g-cond">não deve</span> utilizar auditor interno para prestar assistência direta se:
+> (a) existirem <mark>ameaças significativas à objetividade</mark> do auditor interno; ou
+> (b) o auditor interno <mark>não tem competência suficiente</mark> para executar o trabalho proposto.
 >
-> 30. O auditor independente não deve utilizar os auditores internos para prestar assistência direta para executar procedimentos que:
-> (a) envolvam julgamentos significativos na auditoria;
-> (b) estejam relacionados com riscos de distorção relevante avaliados como significativos, onde o julgamento exigido na execução dos procedimentos aplicáveis de auditoria ou na avaliação da evidência de auditoria obtida é mais do que limitado;
-> (c) estejam relacionados com trabalhos com os quais os auditores internos estejam envolvidos e que já reportaram ou reportarão à administração ou aos responsáveis pela governança, em decorrência da função de auditoria interna exercida; ou
-> (d) estejam relacionados com decisões que o auditor independente toma de acordo com esta Norma sobre a função de auditoria interna e o uso de seu trabalho ou assistência direta.
+> 30. O auditor independente <span class="g-cond">não deve</span> utilizar os auditores internos para prestar assistência direta para executar procedimentos que:
+> (a) envolvam <mark>julgamentos significativos</mark> na auditoria;
+> (b) estejam relacionados com riscos de distorção relevante avaliados como significativos, onde o julgamento exigido na execução dos procedimentos aplicáveis de auditoria ou na avaliação da evidência de auditoria obtida é <span class="g-cond">mais do que limitado</span>;
+> (c) estejam relacionados com trabalhos com os quais os auditores internos estejam envolvidos e que <mark>já reportaram ou reportarão</mark> à administração ou aos responsáveis pela governança, em decorrência da função de auditoria interna exercida; ou
+> (d) estejam relacionados com <mark>decisões que o auditor independente toma</mark> de acordo com esta Norma sobre a função de auditoria interna e o uso de seu trabalho ou assistência direta.
 >
 > 33. Antes de utilizar os auditores internos para prestar assistência direta para fins de auditoria, o auditor independente deve:
-> (a) obter concordância formal do representante autorizado da entidade de que os auditores internos estão autorizados e seguirão as instruções do auditor independente e que a administração da entidade não vai interferir no trabalho que o auditor interno executar para o auditor independente; e
-> (b) obter a concordância, também formal, dos auditores internos de que eles vão manter confidencialidade sobre os assuntos específicos, conforme instruído pelo auditor independente e que qualquer ameaça à objetividade será prontamente informada aos auditores independentes.
+> (a) obter <mark>concordância formal do representante autorizado</mark> da entidade de que os auditores internos estão autorizados e seguirão as instruções do auditor independente e que a administração da entidade não vai interferir no trabalho que o auditor interno executar para o auditor independente; e
+> (b) obter a concordância, também formal, dos auditores internos de que eles vão <mark>manter confidencialidade</mark> sobre os assuntos específicos, conforme instruído pelo auditor independente e que qualquer ameaça à objetividade será prontamente informada aos auditores independentes.
 
 > [!tip]- Lupa: o que fica com o auditor externo
 > **A ideia:** o auditor interno pode ser "mão de obra" na equipe externa, mas não "cabeça": ele não é independente da entidade.
@@ -3738,13 +3738,13 @@ As alíneas b a f do inciso I valem para os industriais de empresa com faturamen
 - **Trabalho inadequado:** se não resolver com procedimentos adicionais (trabalho adicional dos dois ou outro especialista), pode ser preciso **opinião modificada**, por falta de evidência suficiente e apropriada (p. 16).
 
 > [!quote]- Texto literal: NBC TA 620, definições e referência ao especialista (como transcritos no PDF Aud. 17, p. 12–13)
-> Especialista do auditor é uma pessoa ou organização com especialização em área que não contabilidade ou auditoria, contratado pelo auditor, cujo trabalho nessa área é utilizado pelo auditor para ajudá-lo a obter evidência de auditoria suficiente e apropriada. O especialista do auditor pode ser interno (um sócio, ou equivalente no setor público quando relevante, ou uma pessoa que faz parte da equipe, incluindo equipe temporária, da firma do auditor ou de firma da rede), ou externo.
+> Especialista do auditor é uma pessoa ou organização com especialização em <mark>área que não contabilidade ou auditoria</mark>, contratado <span class="g-comp">pelo auditor, cujo</span> trabalho nessa área é utilizado pelo auditor para ajudá-lo a obter evidência de auditoria suficiente e apropriada. O especialista do auditor pode ser interno (um sócio, ou equivalente no setor público quando relevante, ou uma pessoa que faz parte da equipe, incluindo equipe temporária, da firma do auditor ou de firma da rede), ou externo.
 >
-> Especialização compreende habilidades, conhecimento e experiência em área específica.
+> Especialização compreende <mark>habilidades, conhecimento e experiência</mark> em área específica.
 >
-> Especialista da administração é uma pessoa ou organização com especialização em área que não seja contabilidade ou auditoria, contratado pela administração, em que o trabalho nessa área é usado pela entidade para ajudá-la na elaboração das demonstrações contábeis.
+> Especialista da administração é uma pessoa ou organização com especialização em área que não seja contabilidade ou auditoria, contratado <span class="g-comp">pela administração</span>, em que o trabalho nessa área é usado pela entidade para ajudá-la na <mark>elaboração das demonstrações contábeis</mark>.
 >
-> O auditor não deve fazer referência ao trabalho do especialista do auditor em seu relatório que contenha opinião não modificada. Se ele fizer referência ao trabalho de especialista do auditor em seu relatório, porque essa referência é relevante para o entendimento de ressalva ou outra modificação na sua opinião, o auditor deve indicar no relatório que essa referência não reduz a sua responsabilidade por essa opinião.
+> O auditor <span class="g-cond">não deve fazer referência</span> ao trabalho do especialista do auditor em seu relatório que contenha <mark>opinião não modificada</mark>. Se ele fizer referência ao trabalho de especialista do auditor em seu relatório, porque essa referência é relevante para o entendimento de ressalva ou outra modificação na sua opinião, o auditor deve indicar no relatório que essa referência <span class="g-cond">não reduz</span> a sua responsabilidade por essa opinião.
 
 > [!tip]- Lupa: competência, habilidade e objetividade
 > **A ideia:** competência é **o que** o especialista sabe; habilidade é **se consegue aplicar aqui e agora**; objetividade é **se está livre** para concluir.
@@ -3833,9 +3833,9 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 - ⚠️ "Obter achados que fundamentem as evidências" **não** é o objetivo principal (DPU 2016, aula 2, p. 5).
 
 > [!quote]- Texto literal: NBC TI 01, 12.1.1.2 a 12.1.1.4 (aula 2, p. 4)
-> 12.1.1.2 – A Auditoria Interna é exercida nas pessoas jurídicas de direito público, interno ou externo, e de direito privado.
-> 12.1.1.3 – A Auditoria Interna compreende os exames, análises, avaliações, levantamentos e comprovações, metodologicamente estruturados para a avaliação da integridade, adequação, eficácia, eficiência e economicidade dos processos, dos sistemas de informações e de controles internos integrados ao ambiente, e de gerenciamento de riscos, com vistas a assistir à administração da entidade no cumprimento de seus objetivos.
-> 12.1.1.4 – A atividade da Auditoria Interna está estruturada em procedimentos, com enfoque técnico, objetivo, sistemático e disciplinado, e tem por finalidade agregar valor ao resultado da organização, apresentando subsídios para o aperfeiçoamento dos processos, da gestão e dos controles internos, por meio da recomendação de soluções para as não-conformidades apontadas nos relatórios.
+> 12.1.1.2 – A Auditoria Interna é exercida nas pessoas jurídicas de <mark>direito público, interno ou externo, e de direito privado</mark>.
+> 12.1.1.3 – A Auditoria Interna compreende os exames, análises, avaliações, levantamentos e comprovações, metodologicamente estruturados para a avaliação da integridade, adequação, eficácia, eficiência e economicidade dos processos, dos sistemas de informações e de controles internos integrados ao ambiente, e de gerenciamento de riscos, com vistas a <mark>assistir à administração da entidade</mark> no cumprimento de seus objetivos.
+> 12.1.1.4 – A atividade da Auditoria Interna está estruturada em procedimentos, com enfoque <span class="g-cond">técnico, objetivo, sistemático e disciplinado</span>, e tem por finalidade <mark>agregar valor ao resultado da organização</mark>, apresentando subsídios para o aperfeiçoamento dos processos, da gestão e dos controles internos, por meio da recomendação de soluções para as não-conformidades apontadas nos relatórios.
 
 > [!tip]- Lupa: auditoria interna × auditoria independente × controle interno
 > **A ideia:** a interna trabalha **para a administração** (ajudar a gestão a funcionar); a independente trabalha **para os usuários das demonstrações** (dar confiança com uma opinião); o controle interno é o **sistema** que as duas avaliam.
@@ -3854,10 +3854,10 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 - <mark>Integridade verificada **sempre** que um documento for anexado</mark>, inclusive os de terceiros (12.1.2.4; Porto Alegre 2024, item I falso) (aula 2, p. 15–17).
 
 > [!quote]- Texto literal: NBC TI 01, 12.1.2.1 a 12.1.2.4 (aula 2, p. 16)
-> 12.1.2.1 – A Auditoria Interna deve ser documentada por meio de papéis de trabalho, elaborados em meio físico ou eletrônico, que devem ser organizados e arquivados de forma sistemática e racional.
-> 12.1.2.2 – Os papéis de trabalho constituem documentos e registros dos fatos, informações e provas, obtido no curso da auditoria, a fim de evidenciar os exames realizados e dar suporte à sua opinião, críticas, sugestões e recomendações.
-> 12.1.2.3 – Os papéis de trabalho devem ter abrangência e grau de detalhe suficientes para propiciarem a compreensão do planejamento, da natureza, da oportunidade e da extensão dos procedimentos de Auditoria Interna aplicados, bem como do julgamento exercido e do suporte das conclusões alcançadas.
-> 12.1.2.4 – Análises, demonstrações ou quaisquer outros documentos devem ter sua integridade verificada sempre que forem anexados aos papéis de trabalho.
+> 12.1.2.1 – A Auditoria Interna deve ser documentada por meio de papéis de trabalho, elaborados em meio <span class="g-cond">físico ou eletrônico</span>, que devem ser organizados e arquivados de forma sistemática e racional.
+> 12.1.2.2 – Os papéis de trabalho constituem documentos e registros dos fatos, informações e provas, obtido no curso da auditoria, a fim de <mark>evidenciar os exames realizados</mark> e dar suporte à sua opinião, críticas, sugestões e recomendações.
+> 12.1.2.3 – Os papéis de trabalho devem ter abrangência e grau de detalhe <mark>suficientes para propiciarem a compreensão</mark> do planejamento, da natureza, da oportunidade e da extensão dos procedimentos de Auditoria Interna aplicados, bem como do julgamento exercido e do suporte das conclusões alcançadas.
+> 12.1.2.4 – Análises, demonstrações ou quaisquer outros documentos devem ter sua integridade verificada <span class="g-cond">sempre</span> que forem anexados aos papéis de trabalho.
 
 > [!info]- Ponte
 > - [[#Finalidades e definições (NBC TA 230, itens 2, 3 e 6)]]: na independente, a medida do detalhe é o **auditor experiente** sem envolvimento anterior; na interna, a **compreensão** do planejamento, dos procedimentos e das conclusões.
@@ -3877,8 +3877,8 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
   ⚠️ "Intencional ou não intencional" para fraude (SEGEP-MA 2018); "por escrito ou, excepcionalmente, verbalmente" (idem); "de imediato e verbalmente" (Liquigás 2018); a auditoria interna "promove as mudanças" ou "registra os ajustes" (idem): tudo errado (aula 2, p. 10–11 e 20–21).
 
 > [!quote]- Texto literal: NBC TI 01, 12.1.3.2 e 12.1.3.3 (aula 2, p. 19)
-> 12.1.3.2 – O termo "fraude" aplica-se a ato intencional de omissão e/ou manipulação de transações e operações, adulteração de documentos, registros, relatórios, informações e demonstrações contábeis, tanto em termos físicos quanto monetários.
-> 12.1.3.3 – O termo "erro" aplica-se a ato não-intencional de omissão, desatenção, desconhecimento ou má interpretação de fatos na elaboração de registros, informações e demonstrações contábeis, bem como de transações e operações da entidade, tanto em termos físicos quanto monetários.
+> 12.1.3.2 – O termo "fraude" aplica-se a <mark>ato intencional</mark> de omissão e/ou manipulação de transações e operações, <span class="g-cond">adulteração</span> de documentos, registros, relatórios, informações e demonstrações contábeis, tanto em termos físicos quanto monetários.
+> 12.1.3.3 – O termo "erro" aplica-se a <mark>ato não-intencional</mark> de omissão, desatenção, <span class="g-cond">desconhecimento</span> ou má interpretação de fatos na elaboração de registros, informações e demonstrações contábeis, bem como de transações e operações da entidade, tanto em termos físicos quanto monetários.
 
 > [!info]- Ponte
 > - [[#- Fraude e Erro;]]: a mesma distinção na NBC TA 240 (intencional × não intencional, item 2).
@@ -3892,9 +3892,9 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 - Planejamento **documentado**; programas de trabalho **formalmente preparados** (natureza, oportunidade, extensão, equipe técnica e especialistas) (12.2.1.3), estruturados como **guia e meio de controle** e **revisados sempre que as circunstâncias exigirem** (12.2.1.4) (aula 2, p. 22–23).
 
 > [!quote]- Texto literal: NBC TI 01, 12.2.1.1, 12.2.1.3 e 12.2.1.4 (aula 2, p. 22–23)
-> 12.2.1.1 – O planejamento do trabalho da Auditoria Interna compreende os exames preliminares das áreas, atividades, produtos e processos, para definir a amplitude e a época do trabalho a ser realizado, de acordo com as diretrizes estabelecidas pela administração da entidade.
-> 12.2.1.3 – O planejamento deve ser documentado e os programas de trabalho formalmente preparados, detalhando-se o que for necessário à compreensão dos procedimentos que serão aplicados, em termos de natureza, oportunidade, extensão, equipe técnica e uso de especialistas.
-> 12.2.1.4 – Os programas de trabalho devem ser estruturados de forma a servir como guia e meio de controle de execução do trabalho, devendo ser revisados e atualizados sempre que as circunstâncias o exigirem.
+> 12.2.1.1 – O planejamento do trabalho da Auditoria Interna compreende os <mark>exames preliminares</mark> das áreas, atividades, produtos e processos, para definir a amplitude e a época do trabalho a ser realizado, de acordo com as diretrizes estabelecidas <span class="g-comp">pela administração da entidade</span>.
+> 12.2.1.3 – O planejamento deve ser <mark>documentado e os programas de trabalho formalmente preparados</mark>, detalhando-se o que for necessário à compreensão dos procedimentos que serão aplicados, em termos de natureza, oportunidade, extensão, equipe técnica e uso de especialistas.
+> 12.2.1.4 – Os programas de trabalho devem ser estruturados de forma a servir como <mark>guia e meio de controle</mark> de execução do trabalho, devendo ser revisados e atualizados sempre que as circunstâncias o exigirem.
 
 > [!info]- Ponte
 > - [[#Planejamento na NBC T 11 (revogada, ainda cobrada)]]: lista de fatores quase igual e a mesma ideia de programas como "guia e meio de controle".
@@ -3913,9 +3913,9 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
   ⚠️ "Análise de riscos na fase de execução" (aula 2, p. 32 e 56) e "limitações não atreladas aos riscos" (CESPE CGM-João Pessoa, p. 26): errados.
 
 > [!quote]- Texto literal: NBC TI 01, 12.2.2.1 (aula 2, p. 25)
-> 12.2.2.1 – A análise dos riscos da Auditoria Interna deve ser feita na fase de planejamento dos trabalhos; estão relacionados à possibilidade de não se atingir, de forma satisfatória, o objetivo dos trabalhos. Nesse sentido, devem ser considerados, principalmente, os seguintes aspectos:
-> a) a verificação e a comunicação de eventuais limitações ao alcance dos procedimentos da Auditoria Interna, a serem aplicados, considerando o volume ou a complexidade das transações e das operações;
-> b) a extensão da responsabilidade do auditor interno no uso dos trabalhos de especialistas.
+> 12.2.2.1 – A análise dos riscos da Auditoria Interna deve ser feita <mark>na fase de planejamento</mark> dos trabalhos; estão relacionados à possibilidade de <span class="g-cond">não se atingir, de forma satisfatória</span>, o objetivo dos trabalhos. Nesse sentido, devem ser considerados, principalmente, os seguintes aspectos:
+> a) a verificação e a comunicação de eventuais <mark>limitações ao alcance</mark> dos procedimentos da Auditoria Interna, a serem aplicados, considerando o volume ou a complexidade das transações e das operações;
+> b) a extensão da responsabilidade do auditor interno no <mark>uso dos trabalhos de especialistas</mark>.
 
 > [!info]- Ponte
 > - [[#- Materialidade, Relevância e Risco em Auditoria Independente;]]: na independente, o risco de auditoria é outro conceito (opinião inadequada sobre demonstrações com distorção relevante).
@@ -3942,17 +3942,17 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 | **Útil** | ajuda a entidade a atingir suas **metas** | UM |
 
 > [!quote]- Texto literal: NBC TI 01, 12.2.3.1 e 12.2.3.3 a 12.2.3.6 (aula 2, p. 27–29)
-> 12.2.3.1 – Os procedimentos da Auditoria Interna constituem exames e investigações, incluindo testes de observância e testes substantivos, que permitem ao auditor interno obter subsídios suficientes para fundamentar suas conclusões e recomendações à administração da entidade.
-> 12.2.3.3 – Os testes substantivos visam à obtenção de evidência quanto à suficiência, exatidão e validade dos dados produzidos pelos sistemas de informação da entidade.
-> 12.2.3.4 – As informações que fundamentam os resultados da Auditoria Interna são denominadas de "evidências", que devem ser suficientes, fidedignas, relevantes e úteis, de modo a fornecer base sólida para as conclusões e recomendações à administração da entidade.
+> 12.2.3.1 – Os procedimentos da Auditoria Interna constituem exames e investigações, incluindo <mark>testes de observância e testes substantivos</mark>, que permitem ao auditor interno obter subsídios suficientes para fundamentar suas conclusões e recomendações à administração da entidade.
+> 12.2.3.3 – Os testes substantivos visam à obtenção de evidência quanto à <mark>suficiência, exatidão e validade</mark> dos dados produzidos pelos sistemas de informação da entidade.
+> 12.2.3.4 – As informações que fundamentam os resultados da Auditoria Interna são denominadas de "evidências", que devem ser <mark>suficientes, fidedignas, relevantes e úteis</mark>, de modo a fornecer base sólida para as conclusões e recomendações à administração da entidade.
 > 12.2.3.5 – O processo de obtenção e avaliação das informações compreende:
 > I – a obtenção de informações sobre os assuntos relacionados aos objetivos e ao alcance da Auditoria Interna, devendo ser observado que:
-> a) a informação suficiente é aquela que é factual e convincente, de tal forma que uma pessoa prudente e informada possa entendê-la da mesma forma que o auditor interno;
-> b) a informação adequada é aquela que, sendo confiável, propicia a melhor evidência alcançável, por meio do uso apropriado das técnicas de Auditoria Interna;
-> c) a informação relevante é a que dá suporte às conclusões e às recomendações da Auditoria Interna;
-> d) a informação útil é a que auxilia a entidade a atingir suas metas.
-> II – a avaliação da efetividade das informações obtidas, mediante a aplicação de procedimentos da Auditoria Interna, incluindo testes substantivos, se as circunstâncias assim o exigirem.
-> 12.2.3.6 – O processo deve ser supervisionado para alcançar razoável segurança de que o objetivo do trabalho da Auditoria Interna está sendo atingido.
+> a) a informação suficiente é aquela que é <mark>factual e convincente</mark>, de tal forma que uma pessoa prudente e informada possa entendê-la da mesma forma que o auditor interno;
+> b) a informação adequada é aquela que, sendo confiável, propicia a <mark>melhor evidência alcançável</mark>, por meio do uso apropriado das técnicas de Auditoria Interna;
+> c) a informação relevante é a que <mark>dá suporte às conclusões</mark> e às recomendações da Auditoria Interna;
+> d) a informação útil é a que auxilia a entidade a <mark>atingir suas metas</mark>.
+> II – a avaliação da efetividade das informações obtidas, mediante a aplicação de procedimentos da Auditoria Interna, incluindo testes substantivos, <span class="g-cond">se as circunstâncias assim o exigirem</span>.
+> 12.2.3.6 – O processo deve ser supervisionado para alcançar <mark>razoável segurança</mark> de que o objetivo do trabalho da Auditoria Interna está sendo atingido.
 
 > [!tip]- Lupa: observância × substantivo e os 4 atributos
 > **A ideia:** o teste de observância olha o **controle** (ele funciona?); o substantivo olha o **dado** (o número está certo?). Os 4 atributos dizem quanto a informação vale como prova.
@@ -3965,8 +3965,8 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 - Quando aplicável, examinar a observância dos **Princípios de Contabilidade**, das **NBC** e da legislação **tributária, trabalhista e societária**, e das normas reguladoras da entidade (12.2.3.8) (aula 2, p. 29).
 
 > [!quote]- Texto literal: NBC TI 01, 12.2.3.7 e 12.2.3.8 (aula 2, p. 29)
-> 12.2.3.7 – Devem ser adotados procedimentos adequados para assegurar que as contingências ativas e passivas relevantes - decorrentes de processos judiciais e extrajudiciais, reivindicações e reclamações, bem como de lançamentos de tributos e de contribuições em disputa, - foram identificadas e são do conhecimento da administração da entidade.
-> 12.2.3.8 – No trabalho da Auditoria Interna, quando aplicável, deve ser examinada a observância dos Princípios Fundamentais de Contabilidade, das Normas Brasileiras de Contabilidade e da legislação tributária, trabalhista e societária, bem como o cumprimento das normas reguladoras a que estiver sujeita a entidade.
+> 12.2.3.7 – Devem ser adotados procedimentos adequados para assegurar que as <mark>contingências ativas e passivas relevantes</mark> - decorrentes de processos judiciais e extrajudiciais, reivindicações e reclamações, bem como de lançamentos de tributos e de contribuições em disputa, - foram identificadas e são do conhecimento da administração da entidade.
+> 12.2.3.8 – No trabalho da Auditoria Interna, <span class="g-cond">quando aplicável</span>, deve ser examinada a observância dos Princípios Fundamentais de Contabilidade, das Normas Brasileiras de Contabilidade e da <mark>legislação tributária, trabalhista e societária</mark>, bem como o cumprimento das normas reguladoras a que estiver sujeita a entidade.
 
 > [!info]- Ponte
 > - [[#- Contingências e Estimativas Contábeis;]]: o lado da auditoria independente.
@@ -3978,10 +3978,10 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 - Se a entidade usa processamento eletrônico de dados, a equipe precisa de **profissional com conhecimento suficiente de TI** e dos sistemas (12.2.5.1), para executar os próprios procedimentos ou **orientar, supervisionar e revisar** especialistas (12.2.5.2) (aula 2, p. 34–35).
 
 > [!quote]- Texto literal: NBC TI 01, 12.2.4.1, 12.2.4.2, 12.2.5.1 e 12.2.5.2 (aula 2, p. 32 e 34–35)
-> 12.2.4.1 – Ao determinar a extensão de um teste de auditoria ou um método de seleção de itens a serem testados, podem ser empregadas técnicas de amostragem.
-> 12.2.4.2 – Ao usar método de amostragem, estatística ou não, deve ser projetada e selecionada uma amostra que possa proporcionar evidência de auditoria suficiente e apropriada.
-> 12.2.5.1 – A utilização de processamento eletrônico de dados pela entidade requer que exista, na equipe da Auditoria Interna, profissional com conhecimento suficiente sobre a tecnologia da informação e os sistemas de informação utilizados.
-> 12.2.5.2 – O uso de técnicas de Auditoria Interna, que demandem o emprego de recursos tecnológicos de processamento de informações, requer que exista na equipe da Auditoria Interna profissional com conhecimento suficiente de forma a implementar os próprios procedimentos ou, se for o caso, orientar, supervisionar e revisar os trabalhos de especialistas.
+> 12.2.4.1 – Ao determinar a extensão de um teste de auditoria ou um método de seleção de itens a serem testados, <span class="g-cond">podem</span> ser empregadas técnicas de amostragem.
+> 12.2.4.2 – Ao usar método de amostragem, <span class="g-cond">estatística ou não</span>, deve ser projetada e selecionada uma amostra que possa proporcionar evidência de auditoria <mark>suficiente e apropriada</mark>.
+> 12.2.5.1 – A utilização de processamento eletrônico de dados pela entidade requer que exista, na equipe da Auditoria Interna, profissional com <mark>conhecimento suficiente sobre a tecnologia da informação</mark> e os sistemas de informação utilizados.
+> 12.2.5.2 – O uso de técnicas de Auditoria Interna, que demandem o emprego de recursos tecnológicos de processamento de informações, requer que exista na equipe da Auditoria Interna profissional com conhecimento suficiente de forma a implementar os próprios procedimentos ou, <span class="g-cond">se for o caso</span>, <mark>orientar, supervisionar e revisar</mark> os trabalhos de especialistas.
 
 > [!info]- Ponte
 > - [[#- Amostragem em Auditoria;]]: amostragem estatística × não estatística na independente (NBC TA 530).
@@ -3996,16 +3996,16 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
   ⚠️ **Imparcial** (isento) é dever; **parcial** (incompleto) é exceção para providência imediata. A banca usa "parcial" no sentido de tendencioso (aula 2, p. 36 e 38).
 
 > [!quote]- Texto literal: NBC TI 01, 12.3.1 a 12.3.3 (aula 2, p. 36)
-> 12.3.1 – O relatório é o documento pelo qual a Auditoria Interna apresenta o resultado dos seus trabalhos, devendo ser redigido com objetividade e imparcialidade, de forma a expressar, claramente, suas conclusões, recomendações e providências a serem tomadas pela administração da entidade.
-> 12.3.2 – O relatório da Auditoria Interna deve abordar, no mínimo, os seguintes aspectos:
-> a) o objetivo e a extensão dos trabalhos;
+> 12.3.1 – O relatório é o documento pelo qual a Auditoria Interna apresenta o resultado dos seus trabalhos, devendo ser redigido com <mark>objetividade e imparcialidade</mark>, de forma a expressar, claramente, suas conclusões, recomendações e providências a serem tomadas pela administração da entidade.
+> 12.3.2 – O relatório da Auditoria Interna deve abordar, <span class="g-cond">no mínimo</span>, os seguintes aspectos:
+> a) <mark>o objetivo e a extensão</mark> dos trabalhos;
 > b) a metodologia adotada;
 > c) os principais procedimentos de auditoria aplicados e sua extensão;
-> d) eventuais limitações ao alcance dos procedimentos de auditoria;
+> d) eventuais <mark>limitações ao alcance</mark> dos procedimentos de auditoria;
 > e) a descrição dos fatos constatados e as evidências encontradas;
-> f) os riscos associados aos fatos constatados; e
+> f) os <mark>riscos associados</mark> aos fatos constatados; e
 > g) as conclusões e as recomendações resultantes dos fatos constatados.
-> 12.3.3 – O relatório da Auditoria Interna deve ser apresentado a quem tenha solicitado o trabalho ou a quem este autorizar, devendo ser preservada a confidencialidade do seu conteúdo.
+> 12.3.3 – O relatório da Auditoria Interna deve ser apresentado a <mark>quem tenha solicitado o trabalho</mark> ou a quem este autorizar, devendo ser preservada a <span class="g-cond">confidencialidade</span> do seu conteúdo.
 
 > [!info]- Ponte
 > - [[#- Opinião do Auditor Independente/Relatórios e Pareceres de Auditoria;]]: o relatório da independente expressa **opinião** sobre as demonstrações; o da interna traz **conclusões e recomendações** à administração.
@@ -4022,7 +4022,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
   - **Cooperação com o auditor independente:** se previamente estabelecido com a administração, apresenta os papéis de trabalho e entrega cópias (3.6.1). ⚠️ "Acesso vedado à auditoria externa" está errado (aula 2, p. 40–41).
 
 > [!quote]- Texto literal: NBC PI 01 (revogada), 3.6.1 (aula 2, p. 40–41)
-> 3.6.1 – O auditor interno, quando previamente estabelecido com a administração da entidade em que atua, e no âmbito de planejamento conjunto do trabalho a realizar, deve apresentar os seus papéis de trabalho ao auditor independente e entregar-lhe cópias, quando este entender necessário.
+> 3.6.1 – O auditor interno, <span class="g-cond">quando previamente estabelecido</span> com a administração da entidade em que atua, e no âmbito de planejamento conjunto do trabalho a realizar, deve <mark>apresentar os seus papéis de trabalho</mark> ao auditor independente e entregar-lhe cópias, quando este entender necessário.
 
 > [!warning]- Pendência
 > Os demais itens da NBC PI 01 vêm no PDF sem número e possivelmente em paráfrase (p. 39–40). Conferir no texto da norma revogada e ver o que a NBC PG 100 manteve.
@@ -4042,7 +4042,7 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 - ⚠️ **Não há previsão legal** de auditoria **interna** obrigatória (comentário de questão AOCP 2024, p. 7).
 
 > [!quote]- Texto literal: Lei 6.404/1976, art. 177, § 3º (aula 1, p. 5)
-> § 3º As demonstrações financeiras das companhias abertas observarão, ainda, as normas expedidas pela Comissão de Valores Mobiliários e serão obrigatoriamente submetidas a auditoria por auditores independentes nela registrados.
+> § 3º As demonstrações financeiras das companhias abertas observarão, ainda, as normas expedidas pela Comissão de Valores Mobiliários e serão <span class="g-cond">obrigatoriamente</span> submetidas a auditoria por auditores independentes <mark>nela registrados</mark>.
 
 > [!warning]- Pendência
 > O PDF traz os limites da sociedade de grande porte e a lista das outras entidades sem citar a base legal. Conferir a fonte (lei e normas setoriais) antes de citar artigo.
@@ -4072,10 +4072,10 @@ i) o conhecimento da missão e objetivos estratégicos da entidade.
 - Conclusão do PDF: <mark>leve "contador" para a prova</mark>, salvo se a questão citar expressamente a NBC TI 01.
 
 > [!quote]- Texto literal: NBC T 12 (revogada), 12.1.1.2, e Res. CFC 1.640/2021, art. 3º (aula 1, p. 12)
-> 12.1.1.2 – A auditoria interna é de competência exclusiva de contador, registrado em Conselho Regional de Contabilidade, nesta norma denominado auditor interno.
+> 12.1.1.2 – A auditoria interna é de competência <span class="g-cond">exclusiva</span> de <mark>contador, registrado em Conselho Regional</mark> de Contabilidade, nesta norma denominado auditor interno.
 >
-> Art. 3º São atribuições privativas dos profissionais da contabilidade: [...]
-> XXI - auditoria interna e operacional;
+> Art. 3º São atribuições <span class="g-cond">privativas</span> dos profissionais da contabilidade: [...]
+> XXI - <mark>auditoria interna e operacional</mark>;
 > XXII - auditoria externa independente;
 > § 1º São atribuições privativas dos contadores, observado o disposto no §2º, as enunciadas neste artigo, sob os incisos I, II, III, IV, VII, XVI, XX, XXI, XXII, XXIII, XXVII, XXVIII e XXXI.
 

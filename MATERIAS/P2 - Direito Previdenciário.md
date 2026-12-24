@@ -62,18 +62,18 @@ cssclasses:
 - **Ponte:** [[P1 - Direito Constitucional#- Ordem Social (art. 193 a 232);]]
 
 > [!quote]- Texto literal — CF/1988, arts. 194 e 195, §§ 1º e 2º (Planalto local, 2026-12-05)
-> Art. 194. A seguridade social compreende um conjunto integrado de ações de iniciativa dos Poderes Públicos e da sociedade, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social.
-> Parágrafo único. Compete ao Poder Público, nos termos da lei, organizar a seguridade social, com base nos seguintes objetivos:
-> I - universalidade da cobertura e do atendimento;
-> II - uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais;
-> III - seletividade e distributividade na prestação dos benefícios e serviços;
-> IV - irredutibilidade do valor dos benefícios;
-> V - eqüidade na forma de participação no custeio;
-> VI - diversidade da base de financiamento, identificando-se, em rubricas contábeis específicas para cada área, as receitas e as despesas vinculadas a ações de saúde, previdência e assistência social, preservado o caráter contributivo da previdência social; (Redação dada pela Emenda Constitucional nº 103, de 2019)
-> VII - caráter democrático e descentralizado da administração, mediante gestão quadripartite, com participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos órgãos colegiados. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+> Art. 194. A seguridade social compreende um conjunto integrado de ações de <mark>iniciativa dos Poderes Públicos e da sociedade</mark>, destinadas a assegurar os direitos relativos à saúde, à previdência e à assistência social.
+> Parágrafo único. Compete ao <span class="g-comp">Poder Público</span>, nos termos da lei, organizar a seguridade social, com base nos seguintes objetivos:
+> I - <mark>universalidade</mark> da cobertura e do atendimento;
+> II - <mark>uniformidade e equivalência</mark> dos benefícios e serviços às populações urbanas e rurais;
+> III - <mark>seletividade e distributividade</mark> na prestação dos benefícios e serviços;
+> IV - <mark>irredutibilidade do valor</mark> dos benefícios;
+> V - eqüidade na forma de <mark>participação no custeio</mark>;
+> VI - <mark>diversidade da base de financiamento</mark>, identificando-se, em rubricas contábeis específicas para cada área, as receitas e as despesas vinculadas a ações de saúde, previdência e assistência social, preservado o caráter contributivo da previdência social; (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> VII - caráter democrático e descentralizado da administração, mediante <mark>gestão quadripartite</mark>, com participação dos trabalhadores, dos empregadores, dos aposentados e do Governo nos órgãos colegiados. (Redação dada pela Emenda Constitucional nº 20, de 1998)
 >
-> § 1º As receitas dos Estados, do Distrito Federal e dos Municípios destinadas à seguridade social constarão dos respectivos orçamentos, não integrando o orçamento da União.
-> § 2º A proposta de orçamento da seguridade social será elaborada de forma integrada pelos órgãos responsáveis pela saúde, previdência social e assistência social, tendo em vista as metas e prioridades estabelecidas na lei de diretrizes orçamentárias, assegurada a cada área a gestão de seus recursos.
+> § 1º As receitas dos Estados, do Distrito Federal e dos Municípios destinadas à seguridade social constarão dos respectivos orçamentos, <mark>não integrando o orçamento da União</mark>.
+> § 2º A proposta de orçamento da seguridade social será <mark>elaborada de forma integrada</mark> pelos órgãos responsáveis pela saúde, previdência social e assistência social, tendo em vista as metas e prioridades estabelecidas na lei de diretrizes orçamentárias, <span class="g-cond">assegurada</span> a cada área a gestão de seus recursos.
 
 ### Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -123,76 +123,76 @@ cssclasses:
 - **Ponte:** [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]] · [[P1 - Direito Constitucional#- Ordem Social (art. 193 a 232);]]
 
 > [!quote]- Texto literal — CF/1988, arts. 196, 198 (caput e incisos), 199, 201, 203, 204 e 195, §§ 10, 11 e 14 (Planalto local, 2026-12-05)
-> Art. 196. A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação.
+> Art. 196. A saúde é <mark>direito de todos e dever do Estado</mark>, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação.
 >
 > Art. 198. As ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada e constituem um sistema único, organizado de acordo com as seguintes diretrizes: (Vide ADPF 672)
-> I - descentralização, com direção única em cada esfera de governo;
-> II - atendimento integral, com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais;
+> I - descentralização, com <mark>direção única em cada esfera</mark> de governo;
+> II - atendimento integral, com <mark>prioridade para as atividades preventivas</mark>, sem prejuízo dos serviços assistenciais;
 > III - participação da comunidade.
-> IV - atuação obrigatória e permanente de agentes comunitários de saúde e de agentes de combate às endemias, cuja atividade é essencial ao sistema único de saúde e exclusiva de Estado. (Incluído pela Emenda Constitucional nº 140, de 2026)
-> § 1º. O sistema único de saúde será financiado, nos termos do art. 195, com recursos do orçamento da seguridade social, da União, dos Estados, do Distrito Federal e dos Municípios, além de outras fontes. (Parágrafo único renumerado para § 1º pela Emenda Constitucional nº 29, de 2000)
+> IV - atuação obrigatória e permanente de agentes comunitários de saúde e de agentes de combate às endemias, cuja atividade é essencial ao sistema único de saúde e <span class="g-cond">exclusiva</span> de Estado. (Incluído pela Emenda Constitucional nº 140, de 2026)
+> § 1º. O sistema único de saúde será financiado, nos termos do art. 195, com <mark>recursos do orçamento da seguridade social</mark>, da União, dos Estados, do Distrito Federal e dos Municípios, além de outras fontes. (Parágrafo único renumerado para § 1º pela Emenda Constitucional nº 29, de 2000)
 >
-> Art. 199. A assistência à saúde é livre à iniciativa privada.
-> § 1º - As instituições privadas poderão participar de forma complementar do sistema único de saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as sem fins lucrativos.
-> § 2º É vedada a destinação de recursos públicos para auxílios ou <mark style="background:rgba(255,0,0,0.25)">subvenções às instituições privadas com fins lucrativos</mark>.
-> § 3º É vedada a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País, <mark style="background:rgba(255,0,0,0.25)">salvo nos casos previstos em lei</mark>.
-> § 4º A lei disporá sobre as condições e os requisitos que facilitem a remoção de órgãos, tecidos e substâncias humanas para fins de transplante, pesquisa e tratamento, bem como a coleta, processamento e transfusão de sangue e seus derivados, sendo vedado todo tipo de comercialização.
+> Art. 199. A assistência à saúde é <mark>livre à iniciativa privada</mark>.
+> § 1º - As instituições privadas poderão participar de <mark>forma complementar</mark> do sistema único de saúde, segundo diretrizes deste, mediante contrato de direito público ou convênio, tendo <span class="g-cond">preferência</span> as entidades filantrópicas e as sem fins lucrativos.
+> § 2º É <span class="g-cond">vedada</span> a destinação de recursos públicos para auxílios ou <mark style="background:rgba(255,0,0,0.25)">subvenções às instituições privadas com fins lucrativos</mark>.
+> § 3º É <span class="g-cond">vedada</span> a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País, <mark style="background:rgba(255,0,0,0.25)"><span class="g-cond">salvo</span> nos casos previstos em lei</mark>.
+> § 4º A lei disporá sobre as condições e os requisitos que facilitem a remoção de órgãos, tecidos e substâncias humanas para fins de transplante, pesquisa e tratamento, bem como a coleta, processamento e transfusão de sangue e seus derivados, sendo <mark>vedado todo tipo de comercialização</mark>.
 >
-> Art. 201. A previdência social será organizada sob a forma do Regime Geral de Previdência Social, de caráter contributivo e de filiação obrigatória, observados critérios que preservem o equilíbrio financeiro e atuarial, e atenderá, na forma da lei, a: (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> Art. 201. A previdência social será organizada sob a forma do Regime Geral de Previdência Social, de <mark>caráter contributivo e de filiação obrigatória</mark>, observados critérios que preservem o equilíbrio financeiro e atuarial, e atenderá, na forma da lei, a: (Redação dada pela Emenda Constitucional nº 103, de 2019)
 > I - cobertura dos eventos de incapacidade temporária ou permanente para o trabalho e idade avançada; (Redação dada pela Emenda Constitucional nº 103, de 2019)
 > II - proteção à maternidade, especialmente à gestante; (Redação dada pela Emenda Constitucional nº 20, de 1998)
 > III - proteção ao trabalhador em situação de desemprego involuntário; (Redação dada pela Emenda Constitucional nº 20, de 1998)
-> IV - salário-família e auxílio-reclusão para os dependentes dos segurados de baixa renda; (Redação dada pela Emenda Constitucional nº 20, de 1998)
+> IV - salário-família e auxílio-reclusão para os <mark>dependentes dos segurados de baixa renda</mark>; (Redação dada pela Emenda Constitucional nº 20, de 1998)
 > V - pensão por morte do segurado, homem ou mulher, ao cônjuge ou companheiro e dependentes, observado o disposto no § 2º. (Redação dada pela Emenda Constitucional nº 20, de 1998)
-> § 1º É vedada a adoção de requisitos ou critérios diferenciados para concessão de benefícios, ressalvada, nos termos de lei complementar, a possibilidade de previsão de idade e tempo de contribuição distintos da regra geral para concessão de aposentadoria exclusivamente em favor dos segurados: (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 1º É <span class="g-cond">vedada</span> a adoção de requisitos ou critérios diferenciados para concessão de benefícios, <span class="g-cond">ressalvada</span>, nos termos de <span class="g-comp">lei complementar</span>, a possibilidade de previsão de idade e tempo de contribuição distintos da regra geral para concessão de aposentadoria exclusivamente em favor dos segurados: (Redação dada pela Emenda Constitucional nº 103, de 2019)
 > I - <mark style="background:rgba(255,0,0,0.25)">com deficiência, previamente submetidos a avaliação biopsicossocial</mark> realizada por equipe multiprofissional e interdisciplinar; (Incluído pela Emenda Constitucional nº 103, de 2019)
-> II - cujas atividades sejam exercidas com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, <mark style="background:rgba(255,0,0,0.25)">vedada a caracterização por categoria profissional ou ocupação</mark>. (Incluído pela Emenda Constitucional nº 103, de 2019)
-> § 2º Nenhum benefício que substitua o salário de contribuição ou o rendimento do trabalho do segurado terá valor mensal inferior ao salário mínimo. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+> II - cujas atividades sejam exercidas com efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde, ou associação desses agentes, <mark style="background:rgba(255,0,0,0.25)"><span class="g-cond">vedada</span> a caracterização por categoria profissional ou ocupação</mark>. (Incluído pela Emenda Constitucional nº 103, de 2019)
+> § 2º Nenhum benefício que substitua o salário de contribuição ou o rendimento do trabalho do segurado terá valor mensal <mark>inferior ao salário mínimo</mark>. (Redação dada pela Emenda Constitucional nº 20, de 1998)
 > § 3º Todos os salários de contribuição considerados para o cálculo de benefício serão devidamente atualizados, na forma da lei. (Redação dada pela Emenda Constitucional nº 20, de 1998)
-> § 4º É assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios definidos em lei. (Redação dada pela Emenda Constitucional nº 20, de 1998)
-> § 5º É vedada a filiação ao regime geral de previdência social, na qualidade de segurado facultativo, de pessoa participante de regime próprio de previdência. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+> § 4º É assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, <mark>o valor real</mark>, conforme critérios definidos em lei. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+> § 5º É <span class="g-cond">vedada</span> a filiação ao regime geral de previdência social, na qualidade de segurado facultativo, de pessoa <mark>participante de regime próprio</mark> de previdência. (Redação dada pela Emenda Constitucional nº 20, de 1998)
 > § 6º A gratificação natalina dos aposentados e pensionistas terá por base o valor dos proventos do mês de dezembro de cada ano. (Redação dada pela Emenda Constitucional nº 20, de 1998)
 > § 7º É assegurada aposentadoria no regime geral de previdência social, nos termos da lei, obedecidas as seguintes condições: (Redação dada pela Emenda Constitucional nº 20, de 1998)
-> I - 65 (sessenta e cinco) anos de idade, se homem, e 62 (sessenta e dois) anos de idade, se mulher, observado tempo mínimo de contribuição; (Redação dada pela Emenda Constitucional nº 103, de 2019)
-> II - 60 (sessenta) anos de idade, se homem, e 55 (cinquenta e cinco) anos de idade, se mulher, para os trabalhadores rurais e para os que exerçam suas atividades em regime de economia familiar, nestes incluídos o produtor rural, o garimpeiro e o pescador artesanal. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-> § 8º O requisito de idade a que se refere o inciso I do § 7º será reduzido em 5 (cinco) anos, para o professor que comprove tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio fixado em lei complementar. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-> § 8º-A. O requisito de idade a que se refere o inciso I do § 7º deste artigo será de 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem, para o agente comunitário de saúde e o agente de combate às endemias que comprovem o mínimo de 25 (vinte e cinco) anos de tempo de contribuição e de efetivo exercício na respectiva atividade profissional. (Incluído pela Emenda Constitucional nº 140, de 2026)
-> § 9º Para fins de aposentadoria, será assegurada a contagem recíproca do tempo de contribuição entre o Regime Geral de Previdência Social e os regimes próprios de previdência social, e destes entre si, observada a compensação financeira, de acordo com os critérios estabelecidos em lei. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> I - <span class="g-prazo">65 (sessenta e cinco) anos</span> de idade, se homem, e <span class="g-prazo">62 (sessenta e dois) anos</span> de idade, se mulher, observado tempo mínimo de contribuição; (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> II - <span class="g-prazo">60 (sessenta) anos</span> de idade, se homem, e <span class="g-prazo">55 (cinquenta e cinco) anos</span> de idade, se mulher, para os trabalhadores rurais e para os que exerçam suas atividades em regime de economia familiar, nestes incluídos o produtor rural, o garimpeiro e o pescador artesanal. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 8º O requisito de idade a que se refere o inciso I do § 7º será reduzido em <span class="g-prazo">5 (cinco) anos</span>, para o professor que comprove tempo de efetivo exercício das funções de magistério na educação infantil e no ensino fundamental e médio fixado em lei complementar. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 8º-A. O requisito de idade a que se refere o inciso I do § 7º deste artigo será de 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem, para o agente comunitário de saúde e o agente de combate às endemias que comprovem o mínimo de <span class="g-prazo">25 (vinte e cinco) anos</span> de tempo de contribuição e de efetivo exercício na respectiva atividade profissional. (Incluído pela Emenda Constitucional nº 140, de 2026)
+> § 9º Para fins de aposentadoria, será assegurada a <mark>contagem recíproca do tempo de contribuição</mark> entre o Regime Geral de Previdência Social e os regimes próprios de previdência social, e destes entre si, observada a compensação financeira, de acordo com os critérios estabelecidos em lei. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 > § 9º-A. O tempo de serviço militar exercido nas atividades de que tratam os arts. 42, 142 e 143 e o tempo de contribuição ao Regime Geral de Previdência Social ou a regime próprio de previdência social terão contagem recíproca para fins de inativação militar ou aposentadoria, e a compensação financeira será devida entre as receitas de contribuição referentes aos militares e as receitas de contribuição aos demais regimes. (Incluído pela Emenda Constitucional nº 103, de 2019)
-> § 10. Lei complementar poderá disciplinar a cobertura de benefícios não programados, inclusive os decorrentes de acidente do trabalho, a ser atendida concorrentemente pelo Regime Geral de Previdência Social e pelo setor privado. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 10. Lei complementar poderá disciplinar a cobertura de benefícios não programados, inclusive os decorrentes de acidente do trabalho, a ser atendida <mark>concorrentemente pelo Regime Geral</mark> de Previdência Social e pelo setor privado. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 > § 11. Os ganhos habituais do empregado, a qualquer título, serão incorporados ao salário para efeito de contribuição previdenciária e conseqüente repercussão em benefícios, nos casos e na forma da lei. (Incluído dada pela Emenda Constitucional nº 20, de 1998)
-> § 12. Lei instituirá sistema especial de inclusão previdenciária, com alíquotas diferenciadas, para atender aos trabalhadores de baixa renda, inclusive os que se encontram em situação de informalidade, e àqueles sem renda própria que se dediquem exclusivamente ao trabalho doméstico no âmbito de sua residência, desde que pertencentes a famílias de baixa renda. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 12. Lei instituirá <mark>sistema especial de inclusão previdenciária</mark>, com alíquotas diferenciadas, para atender aos trabalhadores de baixa renda, inclusive os que se encontram em situação de informalidade, e àqueles sem renda própria que se dediquem exclusivamente ao trabalho doméstico no âmbito de sua residência, desde que pertencentes a famílias de baixa renda. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 > § 13. A aposentadoria concedida ao segurado de que trata o § 12 terá valor de 1 (um) salário-mínimo. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-> § 14. É vedada a contagem de tempo de contribuição fictício para efeito de concessão dos benefícios previdenciários e de contagem recíproca. (Incluído pela Emenda Constitucional nº 103, de 2019)
+> § 14. É <span class="g-cond">vedada</span> a contagem de <mark>tempo de contribuição fictício</mark> para efeito de concessão dos benefícios previdenciários e de contagem recíproca. (Incluído pela Emenda Constitucional nº 103, de 2019)
 > § 15. Lei complementar estabelecerá vedações, regras e condições para a acumulação de benefícios previdenciários. (Incluído pela Emenda Constitucional nº 103, de 2019)
-> § 16. Os empregados dos consórcios públicos, das empresas públicas, das sociedades de economia mista e das suas subsidiárias serão aposentados compulsoriamente, observado o cumprimento do tempo mínimo de contribuição, ao atingir a idade máxima de que trata o inciso II do § 1º do art. 40, na forma estabelecida em lei. (Incluído pela Emenda Constitucional nº 103, de 2019)
+> § 16. Os empregados dos consórcios públicos, das empresas públicas, das sociedades de economia mista e das suas subsidiárias serão <mark>aposentados compulsoriamente</mark>, observado o cumprimento do tempo mínimo de contribuição, ao atingir a idade máxima de que trata o inciso II do § 1º do art. 40, na forma estabelecida em lei. (Incluído pela Emenda Constitucional nº 103, de 2019)
 >
-> Art. 203. A assistência social será prestada a quem dela necessitar, independentemente de contribuição à seguridade social, e tem por objetivos:
+> Art. 203. A assistência social será prestada a quem dela necessitar, <mark>independentemente de contribuição à seguridade social</mark>, e tem por objetivos:
 > I - a proteção à família, à maternidade, à infância, à adolescência e à velhice;
 > II - o amparo às crianças e adolescentes carentes;
 > III - a promoção da integração ao mercado de trabalho;
 > IV - a habilitação e reabilitação das pessoas portadoras de deficiência e a promoção de sua integração à vida comunitária;
-> V - a garantia de um salário mínimo de benefício mensal à pessoa portadora de deficiência e ao idoso que comprovem não possuir meios de prover à própria manutenção ou de tê-la provida por sua família, conforme dispuser a lei.
+> V - a garantia de <span class="g-num">um salário mínimo</span> de benefício mensal à pessoa portadora de deficiência e ao idoso que comprovem não possuir meios de prover à própria manutenção ou de tê-la provida por sua família, conforme dispuser a lei.
 > VI - a redução da vulnerabilidade socioeconômica de famílias em situação de pobreza ou de extrema pobreza. (Incluído pela Emenda Constitucional nº 114, de 2021)
 >
 > Art. 204. As ações governamentais na área da assistência social serão realizadas com recursos do orçamento da seguridade social, previstos no art. 195, além de outras fontes, e organizadas com base nas seguintes diretrizes:
 > I - descentralização político-administrativa, cabendo a coordenação e as normas gerais à esfera federal e a coordenação e a execução dos respectivos programas às esferas estadual e municipal, bem como a entidades beneficentes e de assistência social;
 > II - participação da população, por meio de organizações representativas, na formulação das políticas e no controle das ações em todos os níveis.
-> Parágrafo único. É facultado <mark style="background:rgba(255,0,0,0.25)">aos Estados e ao Distrito Federal vincular</mark> a programa de apoio à inclusão e promoção social até cinco décimos por cento de sua receita tributária líquida, vedada a aplicação desses recursos no pagamento de: (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+> Parágrafo único. É <span class="g-cond">facultado</span> <mark style="background:rgba(255,0,0,0.25)">aos Estados e ao Distrito Federal vincular</mark> a programa de apoio à inclusão e promoção social até <span class="g-num">cinco décimos por cento</span> de sua <mark>receita tributária líquida</mark>, <span class="g-cond">vedada</span> a aplicação desses recursos no pagamento de: (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
 > I - <mark style="background:rgba(255,0,0,0.25)">despesas com pessoal e encargos sociais</mark>; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
 > II - serviço da dívida; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
 > III - qualquer outra despesa corrente não vinculada diretamente aos investimentos ou ações apoiados. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
 >
 > § 10. A lei definirá os critérios de transferência de recursos para o sistema único de saúde e ações de assistência social da União para os Estados, o Distrito Federal e os Municípios, e dos Estados para os Municípios, observada a respectiva contrapartida de recursos. (Incluído pela Emenda Constitucional nº 20, de 1998)
-> § 11. São vedados a moratória e o parcelamento em prazo superior a 60 (sessenta) meses e, na forma de lei complementar, a remissão e a anistia das contribuições sociais de que tratam a alínea "a" do inciso I e o inciso II do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-> § 14. O segurado somente terá reconhecida como tempo de contribuição ao Regime Geral de Previdência Social a competência cuja contribuição seja igual ou superior à contribuição mínima mensal exigida para sua categoria, assegurado o agrupamento de contribuições. (Incluído pela Emenda Constitucional nº 103, de 2019)
+> § 11. São <span class="g-cond">vedados</span> a moratória e o parcelamento em prazo superior a <span class="g-prazo">60 (sessenta) meses</span> e, na forma de lei complementar, a remissão e a anistia das contribuições sociais de que tratam a alínea "a" do inciso I e o inciso II do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 14. O segurado somente terá reconhecida como tempo de contribuição ao Regime Geral de Previdência Social a competência cuja contribuição seja <mark>igual ou superior à contribuição mínima mensal</mark> exigida para sua categoria, assegurado o agrupamento de contribuições. (Incluído pela Emenda Constitucional nº 103, de 2019)
 
 > [!example]- Cobrado em prova: FGV, Câmara dos Deputados 2023 (questão do PDF Const. 22, p. 23–24)
 > - Tempo fictício depois da EC 103/2019: <mark>a conversão de tempo especial em comum <mark style="background:rgba(255,0,0,0.25)">vale só para períodos até a publicação da emenda</mark></mark> (13/11/2019) (gab. B). Distratores: vedação retroativa que anula aposentadorias já concedidas; tempo fictício admitido com contribuição adicional do empregador; conversão de até 50% do tempo rural em urbano.
 
 > [!quote]- Texto literal: Lei 8.212/1991, arts. 2º, 3º, 4º e 8º (Planalto, 13/12/2026)
-> Art. 2º A Saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação.
-> Parágrafo único. As atividades de saúde são de relevância pública e sua organização obedecerá aos seguintes princípios e diretrizes:
+> Art. 2º A Saúde é <mark>direito de todos e dever do Estado</mark>, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação.
+> Parágrafo único. As atividades de saúde são de <mark>relevância pública</mark> e sua organização obedecerá aos seguintes princípios e diretrizes:
 > a) acesso universal e igualitário;
 > b) provimento das ações e serviços através de rede regionalizada e hierarquizada, integrados em sistema único;
 > c) descentralização, com direção única em cada esfera de governo;
@@ -200,20 +200,20 @@ cssclasses:
 > e) participação da comunidade na gestão, fiscalização e acompanhamento das ações e serviços de saúde;
 > f) participação da iniciativa privada na assistência à saúde, obedecidos os preceitos constitucionais.
 >
-> Art. 3º A Previdência Social tem por fim assegurar aos seus beneficiários meios indispensáveis de manutenção, por motivo de incapacidade, idade avançada, tempo de serviço, desemprego involuntário, encargos de família e reclusão ou morte daqueles de quem dependiam economicamente.
-> Parágrafo único. A organização da Previdência Social obedecerá aos seguintes princípios e diretrizes:
-> a) universalidade de participação nos planos previdenciários, mediante contribuição;
-> b) valor da renda mensal dos benefícios, substitutos do salário-de-contribuição ou do rendimento do trabalho do segurado, não inferior ao do salário mínimo;
+> Art. 3º A Previdência Social tem por fim assegurar aos seus beneficiários meios indispensáveis de manutenção, por motivo de <mark>incapacidade, idade avançada, tempo de serviço</mark>, desemprego involuntário, encargos de família e reclusão ou morte daqueles de quem dependiam economicamente.
+> Parágrafo único. A organização da Previdência Social <span class="g-cond">obedecerá</span> aos seguintes princípios e diretrizes:
+> a) universalidade de participação nos planos previdenciários, <mark>mediante contribuição</mark>;
+> b) valor da renda mensal dos benefícios, substitutos do salário-de-contribuição ou do rendimento do trabalho do segurado, <mark>não inferior ao do salário mínimo</mark>;
 > c) cálculo dos benefícios considerando-se os salários-de-contribuição, corrigidos monetariamente;
 > d) preservação do valor real dos benefícios;
-> e) previdência complementar facultativa, custeada por contribuição adicional.
+> e) previdência <mark>complementar facultativa</mark>, custeada por contribuição adicional.
 >
-> Art. 4º A Assistência Social é a política social que provê o atendimento das necessidades básicas, traduzidas em proteção à família, à maternidade, à infância, à adolescência, à velhice e à pessoa portadora de deficiência, independentemente de contribuição à Seguridade Social.
+> Art. 4º A Assistência Social é a política social que provê o atendimento das necessidades básicas, traduzidas em proteção à família, à maternidade, à infância, à adolescência, à velhice e à pessoa portadora de deficiência, <mark>independentemente de contribuição à Seguridade Social</mark>.
 > Parágrafo único. A organização da Assistência Social obedecerá às seguintes diretrizes:
 > a) descentralização político-administrativa;
-> b) participação da população na formulação e controle das ações em todos os níveis.
+> b) <mark>participação da população</mark> na formulação e controle das ações em todos os níveis.
 >
-> Art. 8º As propostas orçamentárias anuais ou plurianuais da Seguridade Social serão elaboradas por Comissão integrada por 3 (três) representantes, sendo 1 (um) da área da saúde, 1 (um) da área da previdência social e 1 (um) da área de assistência social.
+> Art. 8º As propostas orçamentárias anuais ou plurianuais da Seguridade Social serão elaboradas por Comissão integrada por <span class="g-num">3 (três) representantes</span>, sendo 1 (um) da área da saúde, 1 (um) da área da previdência social e 1 (um) da área de assistência social.
 
 ### SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -232,40 +232,40 @@ cssclasses:
 
 > [!quote]- Texto literal: CF/1988, art. 198, §§ 2º a 15 (Planalto, baixado em 05/12/2026)
 > Art. 198. (...)
-> § 2º A União, os Estados, o Distrito Federal e os Municípios aplicarão, anualmente, em ações e serviços públicos de saúde recursos mínimos derivados da aplicação de percentuais calculados sobre:
-> I - no caso da União, a receita corrente líquida do respectivo exercício financeiro, não podendo ser inferior a 15% (quinze por cento);
-> II - no caso dos Estados e do Distrito Federal, o produto da arrecadação dos impostos a que se referem os arts. 155 e 156-A e dos recursos de que tratam os arts. 157 e 159, I, "a", e II, deduzidas as parcelas que forem transferidas aos respectivos Municípios;
+> § 2º A União, os Estados, o Distrito Federal e os Municípios aplicarão, anualmente, em ações e serviços públicos de saúde recursos <span class="g-cond">mínimos</span> derivados da aplicação de percentuais calculados sobre:
+> I - no caso da União, a <mark>receita corrente líquida</mark> do respectivo exercício financeiro, não podendo ser inferior a <span class="g-num">15% (quinze por cento)</span>;
+> II - no caso dos Estados e do Distrito Federal, o <mark>produto da arrecadação dos impostos</mark> a que se referem os arts. 155 e 156-A e dos recursos de que tratam os arts. 157 e 159, I, "a", e II, <span class="g-cond">deduzidas</span> as parcelas que forem transferidas aos respectivos Municípios;
 > III - no caso dos Municípios e do Distrito Federal, o produto da arrecadação dos impostos a que se referem os arts. 156 e 156-A e dos recursos de que tratam os arts. 158 e 159, I, "b", e § 3º.
-> § 3º Lei complementar, que será reavaliada pelo menos a cada cinco anos, estabelecerá:
+> § 3º <span class="g-comp">Lei complementar</span>, que será reavaliada pelo menos a cada <span class="g-prazo">cinco anos</span>, estabelecerá:
 > I - os percentuais de que tratam os incisos II e III do § 2º;
-> II - os critérios de rateio dos recursos da União vinculados à saúde destinados aos Estados, ao Distrito Federal e aos Municípios, e dos Estados destinados a seus respectivos Municípios, objetivando a progressiva redução das disparidades regionais;
+> II - os critérios de rateio dos recursos da União vinculados à saúde destinados aos Estados, ao Distrito Federal e aos Municípios, e dos Estados destinados a seus respectivos Municípios, objetivando a progressiva <mark>redução das disparidades regionais</mark>;
 > III - as normas de fiscalização, avaliação e controle das despesas com saúde nas esferas federal, estadual, distrital e municipal;
 > IV - (revogado)
-> § 4º Os gestores locais do sistema único de saúde poderão admitir agentes comunitários de saúde e agentes de combate às endemias por meio de processo seletivo público, de acordo com a natureza e complexidade de suas atribuições e requisitos específicos para sua atuação.
-> § 4º-A. É vedada a contratação temporária ou terceirizada de agentes comunitários de saúde e de agentes de combate às endemias, salvo a hipótese de emergência em saúde pública, na forma da lei.
-> § 4º-B. Os agentes de que trata o § 4º deste artigo submetem-se ao regime jurídico dos servidores nomeados para cargo de provimento efetivo.
-> § 5º Lei federal disporá sobre o regime jurídico, o piso salarial profissional nacional, as diretrizes para os Planos de Carreira e a regulamentação das atividades de agente comunitário de saúde e agente de combate às endemias, competindo à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios, para o cumprimento do referido piso salarial.
-> § 6º Além das hipóteses previstas no § 1º do art. 41 e no § 4º do art. 169 da Constituição Federal, o servidor que exerça funções equivalentes às de agente comunitário de saúde ou de agente de combate às endemias poderá perder o cargo em caso de descumprimento dos requisitos específicos, fixados em lei, para o seu exercício.
-> § 7º O vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias fica sob responsabilidade da União, e cabe aos Estados, ao Distrito Federal e aos Municípios estabelecer, além de outros consectários e vantagens, incentivos, auxílios, gratificações e indenizações, a fim de valorizar o trabalho desses profissionais.
+> § 4º Os gestores locais do sistema único de saúde poderão admitir agentes comunitários de saúde e agentes de combate às endemias por meio de <mark>processo seletivo público</mark>, de acordo com a natureza e complexidade de suas atribuições e requisitos específicos para sua atuação.
+> § 4º-A. É <span class="g-cond">vedada</span> a contratação temporária ou terceirizada de agentes comunitários de saúde e de agentes de combate às endemias, <span class="g-cond">salvo</span> a hipótese de <mark>emergência em saúde pública</mark>, na forma da lei.
+> § 4º-B. Os agentes de que trata o § 4º deste artigo submetem-se ao regime jurídico dos servidores nomeados para <mark>cargo de provimento efetivo</mark>.
+> § 5º Lei federal disporá sobre o regime jurídico, o <mark>piso salarial profissional nacional</mark>, as diretrizes para os Planos de Carreira e a regulamentação das atividades de agente comunitário de saúde e agente de combate às endemias, competindo à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios, para o cumprimento do referido piso salarial.
+> § 6º Além das hipóteses previstas no § 1º do art. 41 e no § 4º do art. 169 da Constituição Federal, o servidor que exerça funções equivalentes às de agente comunitário de saúde ou de agente de combate às endemias <mark>poderá perder o cargo</mark> em caso de descumprimento dos requisitos específicos, fixados em lei, para o seu exercício.
+> § 7º O vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias fica sob <mark>responsabilidade da União</mark>, e cabe aos Estados, ao Distrito Federal e aos Municípios estabelecer, além de outros consectários e vantagens, incentivos, auxílios, gratificações e indenizações, a fim de valorizar o trabalho desses profissionais.
 > § 8º Os recursos destinados ao pagamento do vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias serão consignados no orçamento geral da União com dotação própria e exclusiva.
-> § 9º O vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias não será inferior a 2 (dois) salários mínimos, repassados pela União aos Municípios, aos Estados e ao Distrito Federal.
-> § 10. Os agentes comunitários de saúde e os agentes de combate às endemias terão, em razão dos riscos inerentes às funções desempenhadas, direito à aposentadoria mediante requisitos diferenciados, na forma do § 5º-A do art. 40 e do § 8º-A do art. 201 desta Constituição, e ao adicional de insalubridade.
-> § 11. Os recursos financeiros repassados pela União aos Estados, ao Distrito Federal e aos Municípios para pagamento do vencimento ou de qualquer outra vantagem dos agentes comunitários de saúde e dos agentes de combate às endemias não serão objeto de inclusão no cálculo para fins do limite de despesa com pessoal.
-> § 12. Lei federal instituirá pisos salariais profissionais nacionais para o enfermeiro, o técnico de enfermagem, o auxiliar de enfermagem e a parteira, a serem observados por pessoas jurídicas de direito público e de direito privado.
+> § 9º O vencimento dos agentes comunitários de saúde e dos agentes de combate às endemias não será inferior a <span class="g-num">2 (dois) salários mínimos</span>, repassados pela União aos Municípios, aos Estados e ao Distrito Federal.
+> § 10. Os agentes comunitários de saúde e os agentes de combate às endemias terão, em razão dos riscos inerentes às funções desempenhadas, direito à <mark>aposentadoria mediante requisitos diferenciados</mark>, na forma do § 5º-A do art. 40 e do § 8º-A do art. 201 desta Constituição, e ao adicional de insalubridade.
+> § 11. Os recursos financeiros repassados pela União aos Estados, ao Distrito Federal e aos Municípios para pagamento do vencimento ou de qualquer outra vantagem dos agentes comunitários de saúde e dos agentes de combate às endemias <mark>não serão objeto de inclusão</mark> no cálculo para fins do limite de despesa com pessoal.
+> § 12. Lei federal instituirá <mark>pisos salariais profissionais nacionais</mark> para o enfermeiro, o técnico de enfermagem, o auxiliar de enfermagem e a parteira, a serem observados por pessoas jurídicas de direito público e de direito privado.
 > § 13. A União, os Estados, o Distrito Federal e os Municípios, até o final do exercício financeiro em que for publicada a lei de que trata o § 12 deste artigo, adequarão a remuneração dos cargos ou dos respectivos planos de carreiras, quando houver, de modo a atender aos pisos estabelecidos para cada categoria profissional.
-> § 14. Compete à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios e às entidades filantrópicas, bem como aos prestadores de serviços contratualizados que atendam, no mínimo, 60% (sessenta por cento) de seus pacientes pelo sistema único de saúde, para o cumprimento dos pisos salariais de que trata o § 12 deste artigo.
-> § 15. Os recursos federais destinados aos pagamentos da assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios e às entidades filantrópicas, bem como aos prestadores de serviços contratualizados que atendam, no mínimo, 60% (sessenta por cento) de seus pacientes pelo sistema único de saúde, para o cumprimento dos pisos salariais de que trata o § 12 deste artigo serão consignados no orçamento geral da União com dotação própria e exclusiva.
+> § 14. Compete à União, nos termos da lei, prestar assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios e às entidades filantrópicas, bem como aos prestadores de serviços contratualizados que atendam, no mínimo, <span class="g-num">60% (sessenta por cento)</span> de seus pacientes pelo sistema único de saúde, para o cumprimento dos pisos salariais de que trata o § 12 deste artigo.
+> § 15. Os recursos federais destinados aos pagamentos da assistência financeira complementar aos Estados, ao Distrito Federal e aos Municípios e às entidades filantrópicas, bem como aos prestadores de serviços contratualizados que atendam, no mínimo, 60% (sessenta por cento) de seus pacientes pelo sistema único de saúde, para o cumprimento dos pisos salariais de que trata o § 12 deste artigo serão consignados no orçamento geral da União com <mark>dotação própria e exclusiva</mark>.
 
 > [!quote]- Texto literal: CF/1988, art. 200 (Planalto, baixado em 05/12/2026)
 > Art. 200. Ao sistema único de saúde compete, além de outras atribuições, nos termos da lei:
-> I - controlar e fiscalizar procedimentos, produtos e substâncias de interesse para a saúde e participar da produção de medicamentos, equipamentos, imunobiológicos, hemoderivados e outros insumos;
-> II - executar as ações de vigilância sanitária e epidemiológica, bem como as de saúde do trabalhador;
-> III - ordenar a formação de recursos humanos na área de saúde;
-> IV - participar da formulação da política e da execução das ações de saneamento básico;
+> I - controlar e fiscalizar procedimentos, produtos e substâncias de interesse para a saúde e <mark>participar da produção de medicamentos</mark>, equipamentos, imunobiológicos, hemoderivados e outros insumos;
+> II - executar as ações de <mark>vigilância sanitária e epidemiológica</mark>, bem como as de saúde do trabalhador;
+> III - <mark>ordenar a formação</mark> de recursos humanos na área de saúde;
+> IV - <mark>participar da formulação</mark> da política e da execução das ações de saneamento básico;
 > V - incrementar, em sua área de atuação, o desenvolvimento científico e tecnológico e a inovação;
-> VI - fiscalizar e inspecionar alimentos, compreendido o controle de seu teor nutricional, bem como bebidas e águas para consumo humano;
+> VI - <mark>fiscalizar e inspecionar alimentos</mark>, compreendido o controle de seu teor nutricional, bem como bebidas e águas para consumo humano;
 > VII - participar do controle e fiscalização da produção, transporte, guarda e utilização de substâncias e produtos psicoativos, tóxicos e radioativos;
-> VIII - colaborar na proteção do meio ambiente, nele compreendido o do trabalho.
+> VIII - <mark>colaborar na proteção</mark> do meio ambiente, nele compreendido o do trabalho.
 
 > [!tip]- Lupa: os números dos agentes comunitários e do SUS
 > **A ideia:** a EC 120/2022 e a EC 140/2026 tiraram o ACS e o ACE da precariedade: cargo efetivo, piso pago pela União e aposentadoria própria.
@@ -292,9 +292,9 @@ cssclasses:
 | Pensão por morte do **viúvo** de servidora | <mark style="background:rgba(255,0,0,0.25)">requisitos diferentes dos exigidos da viúva</mark> (invalidez, dependência econômica) são **inconstitucionais** | RE 659.424 (PDF Const. 21, p. 94) |
 
 > [!quote]- Texto literal: teses do STF como transcritas no PDF Const. 21 (p. 19, 27 e 94)
-> **Diferença de classe (p. 19):** "é constitucional a regra que veda, no âmbito do Sistema Único de Saúde, a internação em acomodações superiores, bem como o atendimento diferenciado por médico do próprio Sistema Único de Saúde (SUS) ou por conveniado, mediante o pagamento da diferença dos valores correspondentes".
-> **Tema 1069, RE 1.212.272 (p. 27):** 1. É permitido ao paciente, no gozo pleno de sua capacidade civil, recusar-se a se submeter a tratamento de saúde, por motivos religiosos. A recusa a tratamento de saúde, por razões religiosas, é condicionada à decisão inequívoca, livre, informada e esclarecida do paciente, inclusive, quando veiculada por meio de diretivas antecipadas de vontade. 2. É possível a realização de procedimento médico, disponibilizado a todos pelo sistema público de saúde, com a interdição da realização de transfusão sanguínea ou outra medida excepcional, caso haja viabilidade técnico-científica de sucesso, anuência da equipe médica com a sua realização e decisão inequívoca, livre, informada e esclarecida do paciente.
-> **RE 659.424 (p. 94):** "É inconstitucional, por transgressão ao princípio da isonomia entre homens e mulheres (CF, art. 5º, I), a exigência de requisitos legais diferenciados para efeito de outorga de pensão por morte de ex-servidores públicos em relação a seus respectivos cônjuges ou companheiros/companheiras (CF, art. 201, V)".
+> **Diferença de classe (p. 19):** "é constitucional a regra que veda, no âmbito do Sistema Único de Saúde, a internação em acomodações superiores, bem como o atendimento diferenciado por médico do próprio Sistema Único de Saúde (SUS) ou por conveniado, <mark>mediante o pagamento da diferença</mark> dos valores correspondentes".
+> **Tema 1069, RE 1.212.272 (p. 27):** 1. É permitido ao paciente, no gozo pleno de sua capacidade civil, recusar-se a se submeter a tratamento de saúde, por motivos religiosos. A recusa a tratamento de saúde, por razões religiosas, é <span class="g-cond">condicionada</span> à <mark>decisão inequívoca, livre, informada e esclarecida</mark> do paciente, inclusive, quando veiculada por meio de diretivas antecipadas de vontade. 2. É possível a realização de procedimento médico, disponibilizado a todos pelo sistema público de saúde, com a interdição da realização de transfusão sanguínea ou outra medida excepcional, caso haja viabilidade técnico-científica de sucesso, anuência da equipe médica com a sua realização e decisão inequívoca, livre, informada e esclarecida do paciente.
+> **RE 659.424 (p. 94):** "É <span class="g-cond">inconstitucional</span>, por transgressão ao princípio da isonomia entre homens e mulheres (CF, art. 5º, I), a exigência de <mark>requisitos legais diferenciados</mark> para efeito de outorga de pensão por morte de ex-servidores públicos em relação a seus respectivos cônjuges ou companheiros/companheiras (CF, art. 201, V)".
 
 > [!tip]- Lupa: o caminho do pedido judicial de medicamento
 > **A ideia:** o STF separa o medicamento **sem registro** (exceção estreita, contra a União) do medicamento **registrado mas fora do SUS** (competência pelo custo).
@@ -407,21 +407,21 @@ cssclasses:
 
 > [!quote]- Texto literal — CF/1988, arts. 3º, I, e 195, caput, I a V, §§ 4º, 5º e 9º (Planalto local, 2026-12-05)
 > Art. 3º Constituem objetivos fundamentais da República Federativa do Brasil:
-> I - construir uma sociedade livre, justa e solidária;
+> I - construir uma sociedade <mark>livre, justa e solidária</mark>;
 >
-> Art. 195. A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais: (Vide Emenda Constitucional nº 20, de 1998)
+> Art. 195. A seguridade social será <mark>financiada por toda a sociedade</mark>, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais: (Vide Emenda Constitucional nº 20, de 1998)
 > I - do empregador, da empresa e da entidade a ela equiparada na forma da lei, incidentes sobre: (Redação dada pela Emenda Constitucional nº 20, de 1998)
-> a) a folha de salários e demais rendimentos do trabalho pagos ou creditados, a qualquer título, à pessoa física que lhe preste serviço, mesmo sem vínculo empregatício; (Incluído pela Emenda Constitucional nº 20, de 1998)
+> a) a folha de salários e demais rendimentos do trabalho pagos ou creditados, a qualquer título, à pessoa física que lhe preste serviço, <mark>mesmo sem vínculo empregatício</mark>; (Incluído pela Emenda Constitucional nº 20, de 1998)
 > b) a receita ou o faturamento; (Incluído pela Emenda Constitucional nº 20, de 1998) (Vide Emenda Constitucional nº 132, de 2023) Vigência
 > c) o lucro; (Incluído pela Emenda Constitucional nº 20, de 1998)
-> II - do trabalhador e dos demais segurados da previdência social, podendo ser adotadas alíquotas progressivas de acordo com o valor do salário de contribuição, não incidindo contribuição sobre aposentadoria e pensão concedidas pelo Regime Geral de Previdência Social; (Redação dada pela Emenda Constitucional nº 103, de 2019)
-> III - sobre a receita de concursos de prognósticos.
+> II - do trabalhador e dos demais segurados da previdência social, podendo ser adotadas alíquotas progressivas de acordo com o valor do salário de contribuição, <mark>não incidindo contribuição sobre aposentadoria e pensão</mark> concedidas pelo Regime Geral de Previdência Social; (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> III - sobre a receita de <mark>concursos de prognósticos</mark>.
 > IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
 > V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Lei Complementar nº 214, de 2026)
 >
-> § 4º A lei poderá instituir outras fontes destinadas a garantir a manutenção ou expansão da seguridade social, obedecido o disposto no art. 154, I.
-> § 5º Nenhum benefício ou serviço da seguridade social poderá ser criado, majorado ou estendido sem a correspondente fonte de custeio total.
-> § 9º As contribuições sociais previstas no inciso I do caput deste artigo poderão ter alíquotas diferenciadas em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho, sendo também autorizada a adoção de bases de cálculo diferenciadas apenas no caso das alíneas "b" e "c" do inciso I do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 4º A lei poderá instituir <mark>outras fontes</mark> destinadas a garantir a manutenção ou expansão da seguridade social, obedecido o disposto no art. 154, I.
+> § 5º Nenhum benefício ou serviço da seguridade social poderá ser criado, majorado ou estendido sem a <mark>correspondente fonte de custeio total</mark>.
+> § 9º As contribuições sociais previstas no inciso I do caput deste artigo poderão ter <mark>alíquotas diferenciadas</mark> em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho, sendo também autorizada a adoção de bases de cálculo diferenciadas <span class="g-cond">apenas</span> no caso das alíneas "b" e "c" do inciso I do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 
 ### Anterioridade nonagesimal, evolução histórica (Q20 RFB) e mapa de cobrança (FGV 2023 + 123 questões do PDF 1)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -445,7 +445,7 @@ cssclasses:
 - **Ponte:** [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)]] · [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]] · [[P2 - Legislação Tributária Federal#IPI: anterioridade e noventena]]
 
 > [!quote]- Texto literal — CF/1988, art. 195, § 6º (Planalto local, 2026-12-05)
-> § 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, "b".
+> § 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos <span class="g-prazo">noventa dias</span> <mark>da data da publicação</mark> da lei que as houver instituído ou modificado, <span class="g-cond">não se lhes aplicando</span> o disposto no art. 150, III, "b".
 
 > [!example]- Cobrado em prova: FGV fora da RFB (questões do PDF Const. 21, p. 89–94)
 > - FGV, PC-RJ 2021 → a seguridade abrange <mark>saúde, previdência e assistência social</mark> (art. 194) (gab. D) (p. 89–90).
@@ -566,19 +566,19 @@ cssclasses:
 
 > [!quote]- Texto literal: LINDB (Decreto-Lei 4.657/1942), arts. 1º e 2º; CF/1988, art. 195, § 6º (Planalto, vigente)
 > **LINDB (Decreto-Lei 4.657/1942)**
-> Art. 1o Salvo disposição contrária, a lei começa a vigorar em todo o país quarenta e cinco dias depois de oficialmente publicada.
-> § 1o Nos Estados estrangeiros, a obrigatoriedade da lei brasileira, quando admitida, se inicia três meses depois de oficialmente publicada.
+> Art. 1o <span class="g-cond">Salvo disposição contrária</span>, a lei começa a vigorar em todo o país <span class="g-prazo">quarenta e cinco dias</span> depois de oficialmente publicada.
+> § 1o Nos Estados estrangeiros, a obrigatoriedade da lei brasileira, quando admitida, se inicia <span class="g-prazo">três meses</span> depois de oficialmente publicada.
 > § 2o (Revogado pela Lei nº 12.036, de 2009).
-> § 3o Se, antes de entrar a lei em vigor, ocorrer nova publicação de seu texto, destinada a correção, o prazo deste artigo e dos parágrafos anteriores começará a correr da nova publicação.
-> § 4o As correções a texto de lei já em vigor consideram-se lei nova.
+> § 3o Se, antes de entrar a lei em vigor, ocorrer nova publicação de seu texto, destinada a correção, o prazo deste artigo e dos parágrafos anteriores <mark>começará a correr da nova publicação</mark>.
+> § 4o As correções a texto de lei já em vigor <mark>consideram-se lei nova</mark>.
 > Art. 2o Não se destinando à vigência temporária, a lei terá vigor até que outra a modifique ou revogue.
-> § 1o A lei posterior revoga a anterior quando expressamente o declare, quando seja com ela incompatível ou quando regule inteiramente a matéria de que tratava a lei anterior.
-> § 2o A lei nova, que estabeleça disposições gerais ou especiais a par das já existentes, não revoga nem modifica a lei anterior.
-> § 3o Salvo disposição em contrário, a lei revogada não se restaura por ter a lei revogadora perdido a vigência.
+> § 1o A lei posterior revoga a anterior quando expressamente o declare, quando seja com ela incompatível ou quando <mark>regule inteiramente a matéria</mark> de que tratava a lei anterior.
+> § 2o A lei nova, que estabeleça disposições gerais ou especiais a par das já existentes, <mark>não revoga nem modifica</mark> a lei anterior.
+> § 3o Salvo disposição em contrário, a lei revogada <mark>não se restaura</mark> por ter a lei revogadora perdido a vigência.
 >
 > **CF/1988**
 > Art. 195. (...)
-> § 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, "b".
+> § 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos <span class="g-prazo">noventa dias</span> da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, "b".
 
 ### Interpretação e integração da legislação previdenciária: métodos, lacunas, analogia, princípios, equidade e costumes (LINDB, arts. 4º e 5º; CTN, art. 108)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -646,17 +646,17 @@ cssclasses:
 
 > [!quote]- Texto literal: LINDB (Decreto-Lei 4.657/1942), arts. 4º e 5º; CTN (Lei 5.172/1966), art. 108 (Planalto, vigente)
 > **LINDB (Decreto-Lei 4.657/1942)**
-> Art. 4o Quando a lei for omissa, o juiz decidirá o caso de acordo com a analogia, os costumes e os princípios gerais de direito.
-> Art. 5o Na aplicação da lei, o juiz atenderá aos fins sociais a que ela se dirige e às exigências do bem comum.
+> Art. 4o Quando a lei for omissa, o juiz decidirá o caso de acordo com a <mark>analogia, os costumes e os princípios gerais</mark> de direito.
+> Art. 5o Na aplicação da lei, o juiz atenderá aos <mark>fins sociais</mark> a que ela se dirige e às exigências do bem comum.
 >
 > **CTN (Lei 5.172/1966)**
-> Art. 108. Na ausência de disposição expressa, a autoridade competente para aplicar a legislação tributária utilizará sucessivamente, na ordem indicada:
+> Art. 108. Na ausência de disposição expressa, a autoridade competente para aplicar a legislação tributária utilizará <span class="g-cond">sucessivamente</span>, na ordem indicada:
 > I - a analogia;
 > II - os princípios gerais de direito tributário;
 > III - os princípios gerais de direito público;
 > IV - a eqüidade.
-> § 1º O emprêgo da analogia não poderá resultar na exigência de tributo não previsto em lei.
-> § 2º O emprêgo da eqüidade não poderá resultar na dispensa do pagamento de tributo devido.
+> § 1º O emprêgo da analogia não poderá resultar na <mark>exigência de tributo não previsto em lei</mark>.
+> § 2º O emprêgo da eqüidade não poderá resultar na <mark>dispensa do pagamento de tributo devido</mark>.
 
 ### Hierarquia das normas previdenciárias, antinomias, tratados internacionais e competência legislativa (CF, arts. 5º, § 3º, 22, XXIII e parágrafo único, 24, XII e §§ 1º a 4º, e 84, IV; Lei 8.212/1991, art. 85-A)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -701,29 +701,29 @@ cssclasses:
 > [!quote]- Texto literal: CF/1988, arts. 5º, § 3º, 22, XXIII e parágrafo único, 24, XII e §§ 1º a 4º, e 84, IV; Lei 8.212/1991, art. 85-A (Planalto, vigente)
 > **CF/1988**
 > Art. 5º (...)
-> § 3º Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais. (Incluído pela Emenda Constitucional nº 45, de 2004)
+> § 3º Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por <span class="g-num">três quintos</span> dos votos dos respectivos membros, serão <mark>equivalentes às emendas constitucionais</mark>. (Incluído pela Emenda Constitucional nº 45, de 2004)
 > (...)
-> Art. 22. Compete privativamente à União legislar sobre:
+> Art. 22. Compete <span class="g-cond">privativamente</span> à União legislar sobre:
 > (...)
 > XXIII - seguridade social;
 > (...)
-> Parágrafo único. Lei complementar poderá autorizar os Estados a legislar sobre questões específicas das matérias relacionadas neste artigo.
+> Parágrafo único. Lei complementar poderá autorizar os Estados a legislar sobre <mark>questões específicas</mark> das matérias relacionadas neste artigo.
 > (...)
-> Art. 24. Compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre:
+> Art. 24. Compete à União, aos Estados e ao Distrito Federal legislar <span class="g-cond">concorrentemente</span> sobre:
 > (...)
 > XII - previdência social, proteção e defesa da saúde;
 > (...)
-> § 1º No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais.
+> § 1º No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer <mark>normas gerais</mark>.
 > § 2º A competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados.
-> § 3º Inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades.
-> § 4º A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário.
+> § 3º Inexistindo lei federal sobre normas gerais, os Estados exercerão a <mark>competência legislativa plena</mark>, para atender a suas peculiaridades.
+> § 4º A superveniência de lei federal sobre normas gerais <mark>suspende a eficácia</mark> da lei estadual, no que lhe for contrário.
 > (...)
-> Art. 84. Compete privativamente ao Presidente da República:
+> Art. 84. Compete privativamente ao <span class="g-comp">Presidente da República</span>:
 > (...)
 > IV - sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução;
 >
 > **Lei 8.212/1991**
-> Art. 85-A. Os tratados, convenções e outros acordos internacionais de que Estado estrangeiro ou organismo internacional e o Brasil sejam partes, e que versem sobre matéria previdenciária, serão interpretados como lei especial. (Incluído pela Lei nº 9.876, de 1999).
+> Art. 85-A. Os tratados, convenções e outros acordos internacionais de que Estado estrangeiro ou organismo internacional e o Brasil sejam partes, e que versem sobre matéria previdenciária, serão <mark>interpretados como lei especial</mark>. (Incluído pela Lei nº 9.876, de 1999).
 
 ### Legislação previdenciária: direito adquirido e mapa de cobrança (14 questões do PDF 2)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -736,7 +736,7 @@ cssclasses:
     - **Proteção da confiança (segurança jurídica):** embora o legislador possa alterar requisitos para quem tem apenas expectativa de direito, a proteção da confiança legítima fundamenta a criação de **regras de transição** (pedágios, pontos, escalonamento de idade mínima) para evitar ruptura abrupta e desproporcional a quem estava próximo de completar os requisitos.
 
 > [!quote]- Texto literal: Súmula 359 do STF (`[externa]`, stf.jus.br)
-> Ressalvada a revisão prevista em lei, os proventos da inatividade regulam-se pela lei vigente ao tempo em que o militar, ou o servidor civil, reuniu os requisitos necessários.
+> Ressalvada a revisão prevista em lei, os proventos da inatividade regulam-se pela lei vigente ao tempo em que o militar, ou o servidor civil, <mark>reuniu os requisitos necessários</mark>.
 
 > [!example]- Cobrado em prova — 14 questões únicas do PDF 2 (`2.7`, p. 37–47 + embutidas; 0 FGV no PDF; `[prova:: 0]` na AFRFB 2023)
 > - **Inventário real (`2. Legislação previdenciária. Conteú.md`):** 19 blocos `Questão` (8 na teoria + 11 em `2.7`), correspondendo a **14 IDs únicos** (5 repetidos da teoria): **6 CESPE (CEBRASPE)** (STJ 2018, TCE-PA 2016, INSS 2015 e 3× Câmara dos Deputados 2014), **6 Questão Adaptada** (CESPE Câmara 2014) e **2 Inéditas - LDI (2026)** — **0 FGV**.
@@ -810,55 +810,55 @@ cssclasses:
 
 > [!quote]- Texto literal: CF/1988, arts. 40, caput, §§ 6º, 13, 14 a 16 e 22, 149, § 1º, e 202, caput; Lei 8.213/1991, arts. 1º, 2º, 12 e 124, II; LC 108/2001, art. 1º; LC 109/2001, arts. 1º e 2º; Lei 11.457/2007, arts. 1º e 2º, caput e § 2º (Planalto, vigente)
 > **CF/1988**
-> Art. 40. O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> Art. 40. O regime próprio de previdência social dos servidores titulares de cargos efetivos terá <mark>caráter contributivo e solidário</mark>, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 > (...)
-> § 6º Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma desta Constituição, é vedada a percepção de mais de uma aposentadoria à conta de regime próprio de previdência social, aplicando-se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 6º <span class="g-cond">Ressalvadas</span> as aposentadorias decorrentes dos cargos acumuláveis na forma desta Constituição, é <span class="g-cond">vedada</span> a percepção de mais de uma aposentadoria à conta de regime próprio de previdência social, aplicando-se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 > (...)
-> § 13. Aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-> § 14. A União, os Estados, o Distrito Federal e os Municípios instituirão, por lei de iniciativa do respectivo Poder Executivo, regime de previdência complementar para servidores públicos ocupantes de cargo efetivo, observado o limite máximo dos benefícios do Regime Geral de Previdência Social para o valor das aposentadorias e das pensões em regime próprio de previdência social, ressalvado o disposto no § 16. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-> § 15. O regime de previdência complementar de que trata o § 14 oferecerá plano de benefícios somente na modalidade contribuição definida, observará o disposto no art. 202 e será efetivado por intermédio de entidade fechada de previdência complementar ou de entidade aberta de previdência complementar. (Redação dada pela Emenda Constitucional nº 103, de 2019)
-> § 16 - Somente mediante sua prévia e expressa opção, o disposto nos §§ 14 e 15 poderá ser aplicado ao servidor que tiver ingressado no serviço público até a data da publicação do ato de instituição do correspondente regime de previdência complementar. (Incluído pela Emenda Constitucional nº 20, de 15/12/98)
+> § 13. Aplica-se ao agente público ocupante, <span class="g-cond">exclusivamente</span>, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o <mark>Regime Geral de Previdência Social</mark>. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 14. A União, os Estados, o Distrito Federal e os Municípios instituirão, por lei de <mark>iniciativa do respectivo Poder Executivo</mark>, regime de previdência complementar para servidores públicos ocupantes de cargo efetivo, observado o limite máximo dos benefícios do Regime Geral de Previdência Social para o valor das aposentadorias e das pensões em regime próprio de previdência social, ressalvado o disposto no § 16. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 15. O regime de previdência complementar de que trata o § 14 oferecerá plano de benefícios <mark>somente na modalidade contribuição definida</mark>, observará o disposto no art. 202 e será efetivado por intermédio de entidade fechada de previdência complementar ou de entidade aberta de previdência complementar. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 16 - Somente mediante sua <mark>prévia e expressa opção</mark>, o disposto nos §§ 14 e 15 poderá ser aplicado ao servidor que tiver ingressado no serviço público até a data da publicação do ato de instituição do correspondente regime de previdência complementar. (Incluído pela Emenda Constitucional nº 20, de 15/12/98)
 > (...)
-> § 22. Vedada a instituição de novos regimes próprios de previdência social, lei complementar federal estabelecerá, para os que já existam, normas gerais de organização, de funcionamento e de responsabilidade em sua gestão, dispondo, entre outros aspectos, sobre: (Incluído pela Emenda Constitucional nº 103, de 2019)
+> § 22. <span class="g-cond">Vedada</span> a instituição de novos regimes próprios de previdência social, lei complementar federal estabelecerá, para os que já existam, normas gerais de organização, de funcionamento e de responsabilidade em sua gestão, dispondo, entre outros aspectos, sobre: (Incluído pela Emenda Constitucional nº 103, de 2019)
 > I - requisitos para sua extinção e consequente migração para o Regime Geral de Previdência Social; (Incluído pela Emenda Constitucional nº 103, de 2019)
 > (...)
 > Art. 149. (...)
-> § 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter <mark>alíquotas progressivas</mark> de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 > (...)
-> Art. 202. O regime de previdência privada, de caráter complementar e organizado de forma autônoma em relação ao regime geral de previdência social, será facultativo, baseado na constituição de reservas que garantam o benefício contratado, e regulado por lei complementar. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+> Art. 202. O regime de previdência privada, de caráter complementar e organizado de forma autônoma em relação ao regime geral de previdência social, será <mark>facultativo, baseado na constituição de reservas</mark> que garantam o benefício contratado, e regulado por lei complementar. (Redação dada pela Emenda Constitucional nº 20, de 1998)
 >
 > **Lei 8.213/1991**
-> Art. 1º A Previdência Social, mediante contribuição, tem por fim assegurar aos seus beneficiários meios indispensáveis de manutenção, por motivo de incapacidade, desemprego involuntário, idade avançada, tempo de serviço, encargos familiares e prisão ou morte daqueles de quem dependiam economicamente.
+> Art. 1º A Previdência Social, <mark>mediante contribuição</mark>, tem por fim assegurar aos seus beneficiários meios indispensáveis de manutenção, por motivo de incapacidade, desemprego involuntário, idade avançada, tempo de serviço, encargos familiares e prisão ou morte daqueles de quem dependiam economicamente.
 > Art. 2º A Previdência Social rege-se pelos seguintes princípios e objetivos:
 > I - universalidade de participação nos planos previdenciários;
 > II - uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais;
 > III - seletividade e distributividade na prestação dos benefícios;
-> IV - cálculo dos benefícios considerando-se os salários-de-contribuição corrigidos monetariamente;
+> IV - cálculo dos benefícios considerando-se os salários-de-contribuição <mark>corrigidos monetariamente</mark>;
 > V - irredutibilidade do valor dos benefícios de forma a preservar-lhes o poder aquisitivo;
 > VI - valor da renda mensal dos benefícios substitutos do salário-de-contribuição ou do rendimento do trabalho do segurado não inferior ao do salário mínimo;
 > VII - previdência complementar facultativa, custeada por contribuição adicional;
-> VIII - caráter democrático e descentralizado da gestão administrativa, com a participação do governo e da comunidade, em especial de trabalhadores em atividade, empregadores e aposentados.
+> VIII - caráter <mark>democrático e descentralizado</mark> da gestão administrativa, com a participação do governo e da comunidade, em especial de trabalhadores em atividade, empregadores e aposentados.
 > Parágrafo único. A participação referida no inciso VIII deste artigo será efetivada a nível federal, estadual e municipal.
 > (...)
-> Art. 12. O servidor civil ocupante de cargo efetivo ou o militar da União, dos Estados, do Distrito Federal ou dos Municípios, bem como o das respectivas autarquias e fundações, são excluídos do Regime Geral de Previdência Social consubstanciado nesta Lei, desde que amparados por regime próprio de previdência social. (Redação dada pela Lei nº 9.876, de 26.11.99)
-> § 1o Caso o servidor ou o militar venham a exercer, concomitantemente, uma ou mais atividades abrangidas pelo Regime Geral de Previdência Social, tornar-se-ão segurados obrigatórios em relação a essas atividades. (Incluído pela Lei nº 9.876, de 26.11.99)
+> Art. 12. O servidor civil ocupante de cargo efetivo ou o militar da União, dos Estados, do Distrito Federal ou dos Municípios, bem como o das respectivas autarquias e fundações, são excluídos do Regime Geral de Previdência Social consubstanciado nesta Lei, <span class="g-cond">desde que</span> amparados por regime próprio de previdência social. (Redação dada pela Lei nº 9.876, de 26.11.99)
+> § 1o Caso o servidor ou o militar venham a exercer, concomitantemente, uma ou mais atividades abrangidas pelo Regime Geral de Previdência Social, tornar-se-ão <mark>segurados obrigatórios em relação a essas atividades</mark>. (Incluído pela Lei nº 9.876, de 26.11.99)
 > (...)
-> Art. 124. Salvo no caso de direito adquirido, não é permitido o recebimento conjunto dos seguintes benefícios da Previdência Social:
+> Art. 124. <span class="g-cond">Salvo</span> no caso de direito adquirido, não é permitido o recebimento conjunto dos seguintes benefícios da Previdência Social:
 > (...)
-> II - mais de uma aposentadoria; (Redação dada pela Lei nº 9.032, de 1995)
+> II - <mark>mais de uma aposentadoria</mark>; (Redação dada pela Lei nº 9.032, de 1995)
 >
 > **LC 108/2001**
-> Art. 1o A relação entre a União, os Estados, o Distrito Federal e os Municípios, inclusive suas autarquias, fundações, sociedades de economia mista e empresas controladas direta ou indiretamente, enquanto patrocinadores de entidades fechadas de previdência complementar, e suas respectivas entidades fechadas, a que se referem os §§ 3o, 4o, 5o e 6o do art. 202 da Constituição Federal, será disciplinada pelo disposto nesta Lei Complementar.
+> Art. 1o A relação entre a União, os Estados, o Distrito Federal e os Municípios, inclusive suas autarquias, fundações, sociedades de economia mista e empresas controladas direta ou indiretamente, enquanto <mark>patrocinadores de entidades fechadas</mark> de previdência complementar, e suas respectivas entidades fechadas, a que se referem os §§ 3o, 4o, 5o e 6o do art. 202 da Constituição Federal, será disciplinada pelo disposto nesta Lei Complementar.
 >
 > **LC 109/2001**
-> Art. 1o O regime de previdência privada, de caráter complementar e organizado de forma autônoma em relação ao regime geral de previdência social, é facultativo, baseado na constituição de reservas que garantam o benefício, nos termos do caput do art. 202 da Constituição Federal, observado o disposto nesta Lei Complementar.
-> Art. 2o O regime de previdência complementar é operado por entidades de previdência complementar que têm por objetivo principal instituir e executar planos de benefícios de caráter previdenciário, na forma desta Lei Complementar.
+> Art. 1o O regime de previdência privada, de caráter complementar e organizado de forma autônoma em relação ao regime geral de previdência social, é <span class="g-cond">facultativo</span>, baseado na constituição de reservas que garantam o benefício, nos termos do caput do art. 202 da Constituição Federal, observado o disposto nesta Lei Complementar.
+> Art. 2o O regime de previdência complementar é operado por entidades de previdência complementar que têm por <mark>objetivo principal</mark> instituir e executar planos de benefícios de caráter previdenciário, na forma desta Lei Complementar.
 >
 > **Lei 11.457/2007**
-> Art. 1o A Secretaria da Receita Federal passa a denominar-se Secretaria da Receita Federal do Brasil, órgão essencial ao funcionamento do Estado, de caráter permanente, estruturado de forma hierárquica e diretamente subordinado ao Ministro de Estado da Fazenda e que tem por finalidade a administração tributária e aduaneira da União. (Redação dada pela lei nº 13.464, de 2017)
+> Art. 1o A Secretaria da Receita Federal passa a denominar-se Secretaria da Receita Federal do Brasil, órgão essencial ao funcionamento do Estado, de caráter permanente, estruturado de forma hierárquica e <mark>diretamente subordinado ao Ministro de Estado da Fazenda</mark> e que tem por finalidade a administração tributária e aduaneira da União. (Redação dada pela lei nº 13.464, de 2017)
 > Art. 2o Além das competências atribuídas pela legislação vigente à Secretaria da Receita Federal, cabe à Secretaria da Receita Federal do Brasil planejar, executar, acompanhar e avaliar as atividades relativas a tributação, fiscalização, arrecadação, cobrança e recolhimento das contribuições sociais previstas nas alíneas a, b e c do parágrafo único do art. 11 da Lei no 8.212, de 24 de julho de 1991, e das contribuições instituídas a título de substituição. (Vide Decreto nº 6.103, de 2007).
 > (...)
-> § 2o Nos termos do art. 58 da Lei Complementar no 101, de 4 de maio de 2000, a Secretaria da Receita Federal do Brasil prestará contas anualmente ao Conselho Nacional de Previdência Social dos resultados da arrecadação das contribuições sociais destinadas ao financiamento do Regime Geral de Previdência Social e das compensações a elas referentes.
+> § 2o Nos termos do art. 58 da Lei Complementar no 101, de 4 de maio de 2000, a Secretaria da Receita Federal do Brasil prestará contas anualmente ao <span class="g-comp">Conselho Nacional de Previdência Social</span> dos resultados da arrecadação das contribuições sociais destinadas ao financiamento do Regime Geral de Previdência Social e das compensações a elas referentes.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q38 (gab. B · oficial)
 > **Trecho usado:** "Art. 202. O regime de previdência privada, de caráter complementar e organizado de forma autônoma…"
@@ -922,35 +922,35 @@ cssclasses:
 
 > [!quote]- Texto literal: Lei 8.213/1991, arts. 3º a 6º; RPS (Decreto 3.048/1999), arts. 296, X e XI, 296-A, §§ 1º, 3º a 6º, 298 e 299 (Planalto, vigente)
 > **Lei 8.213/1991**
-> Art. 3º Fica instituído o Conselho Nacional de Previdência Social–CNPS, órgão superior de deliberação colegiada, que terá como membros:
-> I - seis representantes do Governo Federal; (Redação dada pela Lei nº 8.619, de 1993)
-> II - nove representantes da sociedade civil, sendo: (Redação dada pela Lei nº 8.619, de 1993)
+> Art. 3º Fica instituído o Conselho Nacional de Previdência Social–CNPS, <mark>órgão superior de deliberação colegiada</mark>, que terá como membros:
+> I - <span class="g-num">seis</span> representantes do Governo Federal; (Redação dada pela Lei nº 8.619, de 1993)
+> II - <span class="g-num">nove</span> representantes da sociedade civil, sendo: (Redação dada pela Lei nº 8.619, de 1993)
 > a) três representantes dos aposentados e pensionistas; (Redação dada pela Lei nº 8.619, de 1993)
 > b) três representantes dos trabalhadores em atividade; (Redação dada pela Lei nº 8.619, de 1993)
 > c) três representantes dos empregadores. (Redação dada pela Lei nº 8.619, de 1993)
-> § 1º Os membros do CNPS e seus respectivos suplentes serão nomeados pelo Presidente da República, tendo os representantes titulares da sociedade civil mandato de 2 (dois) anos, podendo ser reconduzidos, de imediato, uma única vez.
+> § 1º Os membros do CNPS e seus respectivos suplentes serão nomeados pelo <span class="g-comp">Presidente da República</span>, tendo os representantes titulares da sociedade civil mandato de <span class="g-prazo">2 (dois) anos</span>, podendo ser reconduzidos, de imediato, <mark>uma única vez</mark>.
 > § 2º Os representantes dos trabalhadores em atividade, dos aposentados, dos empregadores e seus respectivos suplentes serão indicados pelas centrais sindicais e confederações nacionais.
-> § 3º O CNPS reunir-se-á, ordinariamente, uma vez por mês, por convocação de seu Presidente, não podendo ser adiada a reunião por mais de 15 (quinze) dias se houver requerimento nesse sentido da maioria dos conselheiros.
-> § 4º Poderá ser convocada reunião extraordinária por seu Presidente ou a requerimento de um terço de seus membros, conforme dispuser o regimento interno do CNPS.
+> § 3º O CNPS reunir-se-á, ordinariamente, <mark>uma vez por mês</mark>, por convocação de seu Presidente, não podendo ser adiada a reunião por mais de <span class="g-prazo">15 (quinze) dias</span> se houver requerimento nesse sentido da maioria dos conselheiros.
+> § 4º Poderá ser convocada reunião extraordinária por seu Presidente ou a requerimento de <span class="g-num">um terço</span> de seus membros, conforme dispuser o regimento interno do CNPS.
 > (...)
-> § 6º As ausências ao trabalho dos representantes dos trabalhadores em atividade, decorrentes das atividades do Conselho, serão abonadas, computando-se como jornada efetivamente trabalhada para todos os fins e efeitos legais.
-> § 7º Aos membros do CNPS, enquanto representantes dos trabalhadores em atividade, titulares e suplentes, é assegurada a estabilidade no emprego, da nomeação até um ano após o término do mandato de representação, somente podendo ser demitidos por motivo de falta grave, regularmente comprovada através de processo judicial.
+> § 6º As ausências ao trabalho dos representantes dos trabalhadores em atividade, decorrentes das atividades do Conselho, serão <span class="g-cond">abonadas</span>, computando-se como jornada efetivamente trabalhada para todos os fins e efeitos legais.
+> § 7º Aos membros do CNPS, enquanto representantes dos trabalhadores em atividade, titulares e suplentes, é assegurada a estabilidade no emprego, da nomeação até <span class="g-prazo">um ano após o término do mandato</span> de representação, <span class="g-cond">somente</span> podendo ser demitidos por motivo de <mark>falta grave</mark>, regularmente comprovada através de processo judicial.
 > § 8º Competirá ao Ministério do Trabalho e da Previdência Social proporcionar ao CNPS os meios necessários ao exercício de suas competências, para o que contará com uma Secretaria-Executiva do Conselho Nacional de Previdência Social.
 > (...)
 > Art. 4º Compete ao Conselho Nacional de Previdência Social–CNPS:
-> I - estabelecer diretrizes gerais e apreciar as decisões de políticas aplicáveis à Previdência Social;
+> I - <mark>estabelecer diretrizes gerais</mark> e apreciar as decisões de políticas aplicáveis à Previdência Social;
 > II - participar, acompanhar e avaliar sistematicamente a gestão previdenciária;
 > III - apreciar e aprovar os planos e programas da Previdência Social;
-> IV - apreciar e aprovar as propostas orçamentárias da Previdência Social, antes de sua consolidação na proposta orçamentária da Seguridade Social;
+> IV - apreciar e aprovar as propostas orçamentárias da Previdência Social, <mark>antes de sua consolidação</mark> na proposta orçamentária da Seguridade Social;
 > V - acompanhar e apreciar, através de relatórios gerenciais por ele definidos, a execução dos planos, programas e orçamentos no âmbito da Previdência Social;
 > VI - acompanhar a aplicação da legislação pertinente à Previdência Social;
-> VII - apreciar a prestação de contas anual a ser remetida ao Tribunal de Contas da União, podendo, se for necessário, contratar auditoria externa;
+> VII - apreciar a prestação de contas anual a ser remetida ao <span class="g-comp">Tribunal de Contas da União</span>, podendo, se for necessário, contratar auditoria externa;
 > VIII - estabelecer os valores mínimos em litígio, acima dos quais será exigida a anuência prévia do Procurador-Geral ou do Presidente do INSS para formalização de desistência ou transigência judiciais, conforme o disposto no art. 132;
 > IX - elaborar e aprovar seu regimento interno.
-> Parágrafo único. As decisões proferidas pelo CNPS deverão ser publicadas no Diário Oficial da União.
+> Parágrafo único. As decisões proferidas pelo CNPS deverão ser <mark>publicadas no Diário Oficial da União</mark>.
 > Art. 5º Compete aos órgãos governamentais:
 > I - prestar toda e qualquer informação necessária ao adequado cumprimento das competências do CNPS, fornecendo inclusive estudos técnicos;
-> II - encaminhar ao CNPS, com antecedência mínima de 2 (dois) meses do seu envio ao Congresso Nacional, a proposta orçamentária da Previdência Social, devidamente detalhada.
+> II - encaminhar ao CNPS, com antecedência mínima de <span class="g-prazo">2 (dois) meses</span> do seu envio ao Congresso Nacional, a proposta orçamentária da Previdência Social, devidamente detalhada.
 > Art. 6º Haverá, no âmbito da Previdência Social, uma Ouvidoria-Geral, cujas atribuições serão definidas em regulamento. (Redação dada pela Lei nº 9.711, de 20.11.98)
 >
 > **Decreto 3.048/1999 (RPS)**
@@ -958,21 +958,21 @@ cssclasses:
 > (...)
 > X - aprovar os critérios de arrecadação e de pagamento dos benefícios por intermédio da rede bancária ou por outras formas; e
 > XI - acompanhar e avaliar os trabalhos de implantação e manutenção do Cadastro Nacional de Informações Sociais.
-> Art. 296-A. Ficam instituídos, como unidades descentralizadas do Conselho Nacional de Previdência Social - CNPS, Conselhos de Previdência Social - CPS, que funcionarão junto às Gerências-Executivas do INSS. (Redação dada pelo Decreto nº 5.699, de 2006)
-> § 1o Os CPS serão compostos por dez conselheiros e respectivos suplentes, designados pelo titular da Gerência Executiva na qual for instalado, assim distribuídos: (Redação dada pelo Decreto nº 5.699, de 2006)
-> I - quatro representantes do Governo Federal; e (Incluído pelo Decreto nº 4.874, de 2003)
-> II - seis representantes da sociedade, sendo: (Incluído pelo Decreto nº 4.874, de 2003)
+> Art. 296-A. Ficam instituídos, como <mark>unidades descentralizadas</mark> do Conselho Nacional de Previdência Social - CNPS, Conselhos de Previdência Social - CPS, que funcionarão junto às Gerências-Executivas do INSS. (Redação dada pelo Decreto nº 5.699, de 2006)
+> § 1o Os CPS serão compostos por <span class="g-num">dez conselheiros</span> e respectivos suplentes, designados pelo titular da Gerência Executiva na qual for instalado, assim distribuídos: (Redação dada pelo Decreto nº 5.699, de 2006)
+> I - <span class="g-num">quatro</span> representantes do Governo Federal; e (Incluído pelo Decreto nº 4.874, de 2003)
+> II - <span class="g-num">seis</span> representantes da sociedade, sendo: (Incluído pelo Decreto nº 4.874, de 2003)
 > a) dois dos empregadores; (Incluída pelo Decreto nº 4.874, de 2003)
 > b) dois dos empregados; e (Incluída pelo Decreto nº 4.874, de 2003)
 > c) dois dos aposentados e pensionistas. (Incluído pelo Decreto nº 4.874, de 2003)
 > (...)
-> § 3o As reuniões serão mensais ou bimensais, a critério do respectivo CPS, e abertas ao público, cabendo a sua organização e funcionamento ao titular da Gerência-Executiva na qual for instalado o colegiado. (Redação dada pelo Decreto nº 5.699, de 2006)
+> § 3o As reuniões serão <mark>mensais ou bimensais</mark>, a critério do respectivo CPS, e abertas ao público, cabendo a sua organização e funcionamento ao titular da Gerência-Executiva na qual for instalado o colegiado. (Redação dada pelo Decreto nº 5.699, de 2006)
 > § 4o Os representantes dos trabalhadores, dos aposentados e dos empregadores serão indicados pelas respectivas entidades sindicais ou associações representativas. (Redação dada pelo Decreto nº 6.722, de 2008).
-> § 5 Os CPS terão caráter consultivo e de assessoramento, competindo ao CNPS disciplinar os procedimentos para o seu funcionamento, suas competências, os critérios de seleção dos representantes da sociedade e o prazo de duração dos respectivos mandatos, além de estipular por resolução o regimento dos CPS. (Incluído pelo Decreto nº 4.874, de 2003)
-> § 6 As funções dos conselheiros dos CPS não serão remuneradas e seu exercício será considerado serviço público relevante. (Incluído pelo Decreto nº 4.874, de 2003)
+> § 5 Os CPS terão <mark>caráter consultivo e de assessoramento</mark>, competindo ao CNPS disciplinar os procedimentos para o seu funcionamento, suas competências, os critérios de seleção dos representantes da sociedade e o prazo de duração dos respectivos mandatos, além de estipular por resolução o regimento dos CPS. (Incluído pelo Decreto nº 4.874, de 2003)
+> § 6 As funções dos conselheiros dos CPS <span class="g-cond">não serão remuneradas</span> e seu exercício será considerado serviço público relevante. (Incluído pelo Decreto nº 4.874, de 2003)
 > (...)
 > Art. 298. As resoluções tomadas pelo Conselho Nacional de Previdência Social deverão ser publicadas no Diário Oficial da União.
-> Art. 299. As reuniões do Conselho Nacional de Previdência Social serão iniciadas com a presença da maioria absoluta de seus membros, sendo exigida para deliberação a maioria simples de votos.
+> Art. 299. As reuniões do Conselho Nacional de Previdência Social serão iniciadas com a presença da <span class="g-num">maioria absoluta</span> de seus membros, sendo exigida para deliberação a <span class="g-num">maioria simples</span> de votos.
 
 ## Segurados obrigatórios, filiação e inscrição
 - [ ] status [dom:: 0] [peso:: 2]
@@ -995,22 +995,22 @@ cssclasses:
 
 > [!quote]- Texto literal: RPS (Decreto 3.048/1999), arts. 20 e 11; Lei 8.212/1991, art. 14; Lei 8.213/1991, art. 13 (Planalto, vigente)
 > **Decreto 3.048/1999 (RPS)**
-> Art. 20. Filiação é o vínculo que se estabelece entre pessoas que contribuem para a previdência social e esta, do qual decorrem direitos e obrigações.
-> § 1º A filiação à previdência social decorre automaticamente do exercício de atividade remunerada para os segurados obrigatórios, observado o disposto no § 2º, e da inscrição formalizada com o pagamento da primeira contribuição para o segurado facultativo. (Incluído pelo Decreto nº 6.722, de 2008).
-> § 2º A filiação do trabalhador rural contratado por produtor rural pessoa física por prazo de até dois meses no período de um ano, para o exercício de atividades de natureza temporária, decorre automaticamente de sua inclusão em declaração prevista em ato do Secretário Especial da Receita Federal do Brasil do Ministério da Economia por meio de identificação específica. (Redação dada pelo Decreto nº 10.410, de 2020).
-> § 3º O exercício de atividade prestada de forma gratuita e o serviço voluntário, nos termos do disposto na Lei nº 9.608, de 18 de fevereiro de 1998, não geram filiação obrigatória ao RGPS. (Incluído pelo Decreto nº 10.410, de 2020)
+> Art. 20. Filiação é o vínculo que se estabelece entre pessoas que contribuem para a previdência social e esta, <mark>do qual decorrem direitos e obrigações</mark>.
+> § 1º A filiação à previdência social <mark>decorre automaticamente do exercício de atividade remunerada</mark> para os segurados obrigatórios, observado o disposto no § 2º, e da inscrição formalizada com o pagamento da primeira contribuição para o segurado facultativo. (Incluído pelo Decreto nº 6.722, de 2008).
+> § 2º A filiação do trabalhador rural contratado por produtor rural pessoa física por prazo de <span class="g-prazo">até dois meses no período de um ano</span>, para o exercício de atividades de natureza temporária, decorre automaticamente de sua inclusão em declaração prevista em ato do Secretário Especial da Receita Federal do Brasil do Ministério da Economia por meio de identificação específica. (Redação dada pelo Decreto nº 10.410, de 2020).
+> § 3º O exercício de atividade prestada de forma gratuita e o serviço voluntário, nos termos do disposto na Lei nº 9.608, de 18 de fevereiro de 1998, <mark>não geram filiação obrigatória</mark> ao RGPS. (Incluído pelo Decreto nº 10.410, de 2020)
 >
-> Art. 11. É segurado facultativo o maior de dezesseis anos de idade que se filiar ao Regime Geral de Previdência Social, mediante contribuição, na forma do art. 199, desde que não esteja exercendo atividade remunerada que o enquadre como segurado obrigatório da previdência social.
+> Art. 11. É segurado facultativo o maior de <span class="g-prazo">dezesseis anos</span> de idade que se filiar ao Regime Geral de Previdência Social, mediante contribuição, na forma do art. 199, <span class="g-cond">desde que</span> não esteja exercendo atividade remunerada que o enquadre como segurado obrigatório da previdência social.
 > (...)
-> § 2º É vedada a filiação ao Regime Geral de Previdência Social, na qualidade de segurado facultativo, de pessoa participante de regime próprio de previdência social, salvo na hipótese de afastamento sem vencimento e desde que não permitida, nesta condição, contribuição ao respectivo regime próprio.
-> § 3º A filiação na qualidade de segurado facultativo representa ato volitivo, gerando efeito somente a partir da inscrição e do primeiro recolhimento, não podendo retroagir e não permitindo o pagamento de contribuições relativas a competências anteriores à data da inscrição, ressalvado o § 3º do art. 28.
-> § 4º Após a inscrição, o segurado facultativo somente poderá recolher contribuições em atraso quando não tiver ocorrido perda da qualidade de segurado, conforme o disposto no inciso VI do art. 13.
+> § 2º É <span class="g-cond">vedada</span> a filiação ao Regime Geral de Previdência Social, na qualidade de segurado facultativo, de pessoa participante de regime próprio de previdência social, <span class="g-cond">salvo</span> na hipótese de afastamento sem vencimento e desde que não permitida, nesta condição, contribuição ao respectivo regime próprio.
+> § 3º A filiação na qualidade de segurado facultativo representa ato volitivo, gerando efeito somente a partir da inscrição e do primeiro recolhimento, <mark>não podendo retroagir</mark> e não permitindo o pagamento de contribuições relativas a competências anteriores à data da inscrição, ressalvado o § 3º do art. 28.
+> § 4º Após a inscrição, o segurado facultativo <span class="g-cond">somente</span> poderá recolher contribuições em atraso quando não tiver ocorrido <mark>perda da qualidade de segurado</mark>, conforme o disposto no inciso VI do art. 13.
 >
 > **Lei 8.212/1991**
-> Art. 14. É segurado facultativo o maior de 14 (quatorze) anos de idade que se filiar ao Regime Geral de Previdência Social, mediante contribuição, na forma do art. 21, desde que não incluído nas disposições do art. 12.
+> Art. 14. É segurado facultativo o maior de <span class="g-prazo">14 (quatorze) anos</span> de idade que se filiar ao Regime Geral de Previdência Social, mediante contribuição, na forma do art. 21, desde que não incluído nas disposições do art. 12.
 >
 > **Lei 8.213/1991**
-> Art. 13. É segurado facultativo o maior de 14 (quatorze) anos que se filiar ao Regime Geral de Previdência Social, mediante contribuição, desde que não incluído nas disposições do art. 11.
+> Art. 13. É segurado facultativo o maior de <span class="g-prazo">14 (quatorze) anos</span> que se filiar ao Regime Geral de Previdência Social, mediante contribuição, desde que não incluído nas disposições do art. 11.
 
 > [!tip]- Lupa didática — a ordem dos atos se inverte
 > **Ideia em uma frase:** no **obrigatório**, primeiro vem a **filiação** (trabalhou, filiou) e depois a **inscrição** (cadastro que a formaliza); no **facultativo**, primeiro a **inscrição** e só depois, com o **1º pagamento**, a **filiação**.
@@ -1052,15 +1052,15 @@ cssclasses:
 
 > [!quote]- Texto literal: RPS, art. 18, §§ 2º, 3º e 5º a 5º-B; Lei 8.213/1991, art. 17, §§ 1º e 7º (Planalto, vigente)
 > **Decreto 3.048/1999 (RPS), art. 18**
-> § 2º A inscrição do segurado em qualquer categoria mencionada neste artigo exige a idade mínima de dezesseis anos.
-> § 3º Todo aquele que exercer, concomitantemente, mais de uma atividade remunerada sujeita ao Regime Geral de Previdência Social será obrigatoriamente inscrito em relação a cada uma delas.
-> § 5º Presentes os pressupostos da filiação, admite-se a inscrição post mortem do segurado especial. (Incluído pelo Decreto nº 3.265, de 1999)
+> § 2º A inscrição do segurado em qualquer categoria mencionada neste artigo exige a idade mínima de <span class="g-prazo">dezesseis anos</span>.
+> § 3º Todo aquele que exercer, concomitantemente, mais de uma atividade remunerada sujeita ao Regime Geral de Previdência Social será <span class="g-cond">obrigatoriamente</span> inscrito em relação a cada uma delas.
+> § 5º Presentes os pressupostos da filiação, admite-se a inscrição <mark>post mortem do segurado especial</mark>. (Incluído pelo Decreto nº 3.265, de 1999)
 > § 5º-A Na hipótese prevista no § 5º, caso não seja comprovada a condição de segurado especial, poderá ser atribuído Número de Inscrição do Trabalhador - NIT especificamente para fins de requerimento do benefício previdenciário. (Incluído pelo Decreto nº 10.410, de 2020)
-> § 5º-B Não será admitida a inscrição post mortem de segurado contribuinte individual e nem de segurado facultativo. (Incluído pelo Decreto nº 10.410, de 2020)
+> § 5º-B <span class="g-cond">Não será admitida</span> a inscrição post mortem de segurado contribuinte individual e nem de segurado facultativo. (Incluído pelo Decreto nº 10.410, de 2020)
 >
 > **Lei 8.213/1991, art. 17**
-> § 1º Incumbe ao dependente promover a sua inscrição quando do requerimento do benefício a que estiver habilitado. (Redação dada pela Lei nº 10.403, de 8.1.2002)
-> § 7º Não será admitida a inscrição post mortem de segurado contribuinte individual e de segurado facultativo. (Incluído pela Lei nº 13.846, de 2019)
+> § 1º Incumbe ao dependente promover a sua inscrição <mark>quando do requerimento do benefício</mark> a que estiver habilitado. (Redação dada pela Lei nº 10.403, de 8.1.2002)
+> § 7º <span class="g-cond">Não será admitida</span> a inscrição post mortem de segurado contribuinte individual e de segurado facultativo. (Incluído pela Lei nº 13.846, de 2019)
 
 - ⚠️ **Divergência do PDF (p. 11):** o comentário da questão CESPE 4001711117 atribui a vedação da inscrição post mortem ao "art. 5º-B do Decreto 3.048/99". O dispositivo certo é o **art. 18, § 5º-B** do RPS, e a regra também está na lei (`Lei 8.213, art. 17, § 7º`).
 
@@ -1103,19 +1103,19 @@ cssclasses:
 > **Lei 8.212/1991**
 > Art. 12. São segurados obrigatórios da Previdência Social as seguintes pessoas físicas:
 > I - como empregado:
-> a) aquele que presta serviço de natureza urbana ou rural à empresa, em caráter não eventual, sob sua subordinação e mediante remuneração, inclusive como diretor empregado;
-> b) aquele que, contratado por empresa de trabalho temporário, definida em legislação específica, presta serviço para atender a necessidade transitória de substituição de pessoal regular e permanente ou a acréscimo extraordinário de serviços de outras empresas;
-> c) o brasileiro ou estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em sucursal ou agência de empresa nacional no exterior;
-> d) aquele que presta serviço no Brasil a missão diplomática ou a repartição consular de carreira estrangeira e a órgãos a ela subordinados, ou a membros dessas missões e repartições, excluídos o não-brasileiro sem residência permanente no Brasil e o brasileiro amparado pela legislação previdenciária do país da respectiva missão diplomática ou repartição consular;
-> e) o brasileiro civil que trabalha para a União, no exterior, em organismos oficiais brasileiros ou internacionais dos quais o Brasil seja membro efetivo, ainda que lá domiciliado e contratado, salvo se segurado na forma da legislação vigente do país do domicílio;
-> f) o brasileiro ou estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em empresa domiciliada no exterior, cuja maioria do capital votante pertença a empresa brasileira de capital nacional;
+> a) aquele que presta serviço de natureza urbana ou rural à empresa, <mark>em caráter não eventual, sob sua subordinação</mark> e mediante remuneração, inclusive como diretor empregado;
+> b) aquele que, contratado por <mark>empresa de trabalho temporário</mark>, definida em legislação específica, presta serviço para atender a necessidade transitória de substituição de pessoal regular e permanente ou a acréscimo extraordinário de serviços de outras empresas;
+> c) o brasileiro ou estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em sucursal ou agência de <mark>empresa nacional no exterior</mark>;
+> d) aquele que presta serviço no Brasil a missão diplomática ou a repartição consular de carreira estrangeira e a órgãos a ela subordinados, ou a membros dessas missões e repartições, <span class="g-cond">excluídos</span> o não-brasileiro sem residência permanente no Brasil e o brasileiro amparado pela legislação previdenciária do país da respectiva missão diplomática ou repartição consular;
+> e) o brasileiro civil que trabalha para a União, no exterior, em organismos oficiais brasileiros ou internacionais dos quais o Brasil seja membro efetivo, ainda que lá domiciliado e contratado, <span class="g-cond">salvo</span> se segurado na forma da legislação vigente do país do domicílio;
+> f) o brasileiro ou estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em empresa domiciliada no exterior, cuja <mark>maioria do capital votante</mark> pertença a empresa brasileira de capital nacional;
 >
 > **Decreto 3.048/1999 (RPS), art. 9º, I**
-> b) aquele que, contratado por empresa de trabalho temporário, na forma prevista em legislação específica, por prazo não superior a cento e oitenta dias, consecutivos ou não, prorrogável por até noventa dias, presta serviço para atender a necessidade transitória de substituição de pessoal regular e permanente ou a acréscimo extraordinário de serviço de outras empresas;
-> d) o brasileiro ou o estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em empresa domiciliada no exterior com maioria do capital votante pertencente a empresa constituída sob as leis brasileiras, que tenha sede e administração no País e cujo controle efetivo esteja em caráter permanente sob a titularidade direta ou indireta de pessoas físicas domiciliadas e residentes no País ou de entidade de direito público interno;
-> r) o trabalhador rural contratado por produtor rural pessoa física, na forma do art. 14-A da Lei nº 5.889, de 8 de junho de 1973, para o exercício de atividades de natureza temporária por prazo não superior a dois meses dentro do período de um ano; (Incluído pelo Decreto nº 6.722, de 2008).
+> b) aquele que, contratado por empresa de trabalho temporário, na forma prevista em legislação específica, por prazo não superior a <span class="g-prazo">cento e oitenta dias</span>, consecutivos ou não, prorrogável por até <span class="g-prazo">noventa dias</span>, presta serviço para atender a necessidade transitória de substituição de pessoal regular e permanente ou a acréscimo extraordinário de serviço de outras empresas;
+> d) o brasileiro ou o estrangeiro domiciliado e contratado no Brasil para trabalhar como empregado em empresa domiciliada no exterior com maioria do capital votante pertencente a empresa constituída sob as leis brasileiras, que tenha sede e administração no País e cujo <mark>controle efetivo</mark> esteja em caráter permanente sob a titularidade direta ou indireta de pessoas físicas domiciliadas e residentes no País ou de entidade de direito público interno;
+> r) o trabalhador rural contratado por produtor rural pessoa física, na forma do art. 14-A da Lei nº 5.889, de 8 de junho de 1973, para o exercício de atividades de natureza temporária por prazo não superior a <span class="g-prazo">dois meses</span> dentro do período de um ano; (Incluído pelo Decreto nº 6.722, de 2008).
 >
-> **RPS, art. 9º, § 2º** Considera-se diretor empregado aquele que, participando ou não do risco econômico do empreendimento, seja contratado ou promovido para cargo de direção das sociedades anônimas, mantendo as características inerentes à relação de emprego.
+> **RPS, art. 9º, § 2º** Considera-se diretor empregado aquele que, participando ou não do risco econômico do empreendimento, seja contratado ou promovido para cargo de direção das sociedades anônimas, mantendo as <mark>características inerentes à relação de emprego</mark>.
 
 ### Empregado no serviço público e no mandato eletivo: cargo em comissão, efetivo sem RPPS, temporário, emprego público, cartórios e vereador (Lei 8.212/1991, art. 12, I, "g" e "j", e § 6º; RPS, art. 9º, I, "i" a "p"; CF, art. 40, § 13)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1142,14 +1142,14 @@ cssclasses:
 
 > [!quote]- Texto literal: CF, art. 40, § 13; Lei 8.212/1991, art. 12, I, "g" e "j", e § 6º (Planalto, vigente)
 > **Constituição Federal, art. 40**
-> § 13. Aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+> § 13. Aplica-se ao agente público ocupante, <span class="g-cond">exclusivamente</span>, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, <mark>o Regime Geral de Previdência Social</mark>. (Redação dada pela Emenda Constitucional nº 103, de 2019)
 >
 > **Lei 8.212/1991, art. 12, I**
-> g) o servidor público ocupante de cargo em comissão, sem vínculo efetivo com a União, Autarquias, inclusive em regime especial, e Fundações Públicas Federais; (Incluída pela Lei nº 8.647, de 13.4.93)
-> j) o exercente de mandato eletivo federal, estadual ou municipal, desde que não vinculado a regime próprio de previdência social; (Incluído pela Lei nº 10.887, de 2004).
+> g) o servidor público ocupante de cargo em comissão, <mark>sem vínculo efetivo</mark> com a União, Autarquias, inclusive em regime especial, e Fundações Públicas Federais; (Incluída pela Lei nº 8.647, de 13.4.93)
+> j) o exercente de mandato eletivo federal, estadual ou municipal, <span class="g-cond">desde que</span> não vinculado a regime próprio de previdência social; (Incluído pela Lei nº 10.887, de 2004).
 >
 > **Lei 8.212/1991, art. 12**
-> § 6º Aplica-se o disposto na alínea g do inciso I do caput ao ocupante de cargo de Ministro de Estado, de Secretário Estadual, Distrital ou Municipal, sem vínculo efetivo com a União, Estados, Distrito Federal e Municípios, suas autarquias, ainda que em regime especial, e fundações. (Incluído pela Lei nº 9.876, de 1999).
+> § 6º Aplica-se o disposto na alínea g do inciso I do caput ao ocupante de cargo de Ministro de Estado, de Secretário Estadual, Distrital ou Municipal, <mark>sem vínculo efetivo</mark> com a União, Estados, Distrito Federal e Municípios, suas autarquias, ainda que em regime especial, e fundações. (Incluído pela Lei nº 9.876, de 1999).
 
 > [!tip]- Lupa didática — servidor: RGPS ou RPPS?
 > **Ideia em uma frase:** o RPPS é do **cargo efetivo**; tudo que é **precário** (comissão pura, temporário, mandato, emprego público) vai para o **RGPS**, **a menos que** a pessoa já carregue um cargo efetivo com RPPS.
@@ -1173,16 +1173,16 @@ cssclasses:
 
 > [!quote]- Texto literal: LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI (Planalto, vigente)
 > **LC 150/2015**
-> Art. 1º Ao empregado doméstico, assim considerado aquele que presta serviços de forma contínua, subordinada, onerosa e pessoal e de finalidade não lucrativa à pessoa ou à família, no âmbito residencial destas, por mais de 2 (dois) dias por semana, aplica-se o disposto nesta Lei.
-> Parágrafo único. É vedada a contratação de menor de 18 (dezoito) anos para desempenho de trabalho doméstico, de acordo com a Convenção nº 182, de 1999, da Organização Internacional do Trabalho (OIT) e com o Decreto nº 6.481, de 12 de junho de 2008.
+> Art. 1º Ao empregado doméstico, assim considerado aquele que presta serviços de forma contínua, subordinada, onerosa e pessoal e de <mark>finalidade não lucrativa</mark> à pessoa ou à família, no âmbito residencial destas, por mais de <span class="g-prazo">2 (dois) dias por semana</span>, aplica-se o disposto nesta Lei.
+> Parágrafo único. É <span class="g-cond">vedada</span> a contratação de menor de <span class="g-prazo">18 (dezoito) anos</span> para desempenho de trabalho doméstico, de acordo com a Convenção nº 182, de 1999, da Organização Internacional do Trabalho (OIT) e com o Decreto nº 6.481, de 12 de junho de 2008.
 >
 > **Lei 8.212/1991, art. 12**
-> II - como empregado doméstico: aquele que presta serviço de natureza contínua a pessoa ou família, no âmbito residencial desta, em atividades sem fins lucrativos;
+> II - como empregado doméstico: aquele que presta serviço de natureza contínua a pessoa ou família, no âmbito residencial desta, em atividades <mark>sem fins lucrativos</mark>;
 >
 > **Decreto 3.048/1999 (RPS), art. 9º**
-> II - como empregado doméstico - aquele que presta serviço de forma contínua, subordinada, onerosa e pessoal a pessoa ou família, no âmbito residencial desta, em atividade sem fins lucrativos, por mais de dois dias por semana; (Redação dada pelo Decreto nº 10.410, de 2020).
+> II - como empregado doméstico - aquele que presta serviço de forma contínua, subordinada, onerosa e pessoal a pessoa ou família, no âmbito residencial desta, em atividade sem fins lucrativos, por mais de <span class="g-prazo">dois dias por semana</span>; (Redação dada pelo Decreto nº 10.410, de 2020).
 > (...)
-> § 15, VI - aquele que presta serviço de natureza não contínua, por conta própria, a pessoa ou família, no âmbito residencial desta, em atividade sem fins lucrativos, até dois dias por semana;
+> § 15, VI - aquele que presta serviço de natureza <mark>não contínua</mark>, por conta própria, a pessoa ou família, no âmbito residencial desta, em atividade sem fins lucrativos, <span class="g-prazo">até dois dias por semana</span>;
 
 > [!tip]- Lupa didática — empregado × doméstico × diarista
 > **Ideia em uma frase:** olhe **para quem** e **quantos dias**: empresa (ou atividade com lucro) → **empregado**; pessoa ou família, sem lucro, **3 dias ou mais** → **doméstico**; pessoa ou família, sem lucro, **até 2 dias** → **diarista = contribuinte individual**.
@@ -1212,13 +1212,13 @@ cssclasses:
 
 > [!quote]- Texto literal: Lei 8.212/1991, art. 12, VI; RPS, art. 9º, VI, "a" e "b" (Planalto, vigente)
 > **Lei 8.212/1991, art. 12**
-> VI - como trabalhador avulso: quem presta, a diversas empresas, sem vínculo empregatício, serviços de natureza urbana ou rural definidos no regulamento;
+> VI - como trabalhador avulso: quem presta, <mark>a diversas empresas, sem vínculo empregatício</mark>, serviços de natureza urbana ou rural definidos no regulamento;
 >
 > **Decreto 3.048/1999 (RPS), art. 9º**
 > VI - como trabalhador avulso - aquele que: (Redação dada pelo Decreto nº 10.410, de 2020).
-> a) sindicalizado ou não, preste serviço de natureza urbana ou rural a diversas empresas, ou equiparados, sem vínculo empregatício, com intermediação obrigatória do órgão gestor de mão de obra, nos termos do disposto na Lei nº 12.815, de 5 de junho de 2013, ou do sindicato da categoria, assim considerados: (Redação dada pelo Decreto nº 10.410, de 2020).
+> a) <mark>sindicalizado ou não</mark>, preste serviço de natureza urbana ou rural a diversas empresas, ou equiparados, sem vínculo empregatício, com intermediação <span class="g-cond">obrigatória</span> do órgão gestor de mão de obra, nos termos do disposto na Lei nº 12.815, de 5 de junho de 2013, ou do sindicato da categoria, assim considerados: (Redação dada pelo Decreto nº 10.410, de 2020).
 > (...)
-> b) exerça atividade de movimentação de mercadorias em geral, nos termos do disposto na Lei nº 12.023, de 27 de agosto de 2009, em áreas urbanas ou rurais, sem vínculo empregatício, com intermediação obrigatória do sindicato da categoria, por meio de acordo ou convenção coletiva de trabalho, nas atividades de: (Redação dada pelo Decreto nº 10.410, de 2020).
+> b) exerça atividade de movimentação de mercadorias em geral, nos termos do disposto na Lei nº 12.023, de 27 de agosto de 2009, em áreas urbanas ou rurais, sem vínculo empregatício, com <mark>intermediação obrigatória do sindicato</mark> da categoria, por meio de acordo ou convenção coletiva de trabalho, nas atividades de: (Redação dada pelo Decreto nº 10.410, de 2020).
 
 - **Ponte:** a inscrição do avulso pelo OGMO ou sindicato está em [[P2 - Direito Previdenciário#Inscrição no RGPS: quem inscreve cada segurado, CNIS, inscrição post mortem e dependente (RPS, arts. 18, 19 e 22; Lei 8.213/1991, art. 17)]] · quem recolhe pelo avulso (OGMO × tomadora) em [[P2 - Direito Previdenciário#Arrecadação e recolhimento: trabalhador avulso (OGMO × tomadora), inadimplente × sonegador e mapa de cobrança (Q22 FGV 2023 + 64 questões do PDF 7)]].
 
@@ -1248,14 +1248,14 @@ cssclasses:
 
 > [!quote]- Texto literal: Lei 8.212/1991, art. 12, V, "a" a "h" (Planalto, vigente)
 > V - como contribuinte individual: (Redação dada pela Lei nº 9.876, de 1999). (Vide ADIN 4395)
-> a) a pessoa física, proprietária ou não, que explora atividade agropecuária, a qualquer título, em caráter permanente ou temporário, em área superior a 4 (quatro) módulos fiscais; ou, quando em área igual ou inferior a 4 (quatro) módulos fiscais ou atividade pesqueira, com auxílio de empregados ou por intermédio de prepostos; ou ainda nas hipóteses dos §§ 10 e 11 deste artigo;
-> b) a pessoa física, proprietária ou não, que explora atividade de extração mineral - garimpo, em caráter permanente ou temporário, diretamente ou por intermédio de prepostos, com ou sem o auxílio de empregados, utilizados a qualquer título, ainda que de forma não contínua; (Redação dada pela Lei nº 9.876, de 1999).
-> c) o ministro de confissão religiosa e o membro de instituto de vida consagrada, de congregação ou de ordem religiosa; (Redação dada pela Lei nº 10.403, de 2002).
+> a) a pessoa física, proprietária ou não, que explora atividade agropecuária, a qualquer título, em caráter permanente ou temporário, em área superior a <span class="g-num">4 (quatro) módulos fiscais</span>; ou, quando em área igual ou inferior a 4 (quatro) módulos fiscais ou atividade pesqueira, <mark>com auxílio de empregados</mark> ou por intermédio de prepostos; ou ainda nas hipóteses dos §§ 10 e 11 deste artigo;
+> b) a pessoa física, proprietária ou não, que explora atividade de extração mineral - garimpo, em caráter permanente ou temporário, diretamente ou por intermédio de prepostos, <mark>com ou sem o auxílio de empregados</mark>, utilizados a qualquer título, ainda que de forma não contínua; (Redação dada pela Lei nº 9.876, de 1999).
+> c) o <mark>ministro de confissão religiosa</mark> e o membro de instituto de vida consagrada, de congregação ou de ordem religiosa; (Redação dada pela Lei nº 10.403, de 2002).
 > d) revogada; (Redação dada pela Lei nº 9.876, de 1999).
-> e) o brasileiro civil que trabalha no exterior para organismo oficial internacional do qual o Brasil é membro efetivo, ainda que lá domiciliado e contratado, salvo quando coberto por regime próprio de previdência social; (Redação dada pela Lei nº 9.876, de 1999).
-> f) o titular de firma individual urbana ou rural, o diretor não empregado e o membro de conselho de administração de sociedade anônima, o sócio solidário, o sócio de indústria, o sócio gerente e o sócio cotista que recebam remuneração decorrente de seu trabalho em empresa urbana ou rural, e o associado eleito para cargo de direção em cooperativa, associação ou entidade de qualquer natureza ou finalidade, bem como o síndico ou administrador eleito para exercer atividade de direção condominial, desde que recebam remuneração; (Incluído pela Lei nº 9.876, de 1999).
-> g) quem presta serviço de natureza urbana ou rural, em caráter eventual, a uma ou mais empresas, sem relação de emprego; (Incluído pela Lei nº 9.876, de 1999).
-> h) a pessoa física que exerce, por conta própria, atividade econômica de natureza urbana, com fins lucrativos ou não; (Incluído pela Lei nº 9.876, de 1999).
+> e) o brasileiro civil que trabalha no exterior para organismo oficial internacional do qual o Brasil é membro efetivo, ainda que lá domiciliado e contratado, <span class="g-cond">salvo</span> quando coberto por regime próprio de previdência social; (Redação dada pela Lei nº 9.876, de 1999).
+> f) o titular de firma individual urbana ou rural, o <mark>diretor não empregado</mark> e o membro de conselho de administração de sociedade anônima, o sócio solidário, o sócio de indústria, o sócio gerente e o sócio cotista que recebam remuneração decorrente de seu trabalho em empresa urbana ou rural, e o associado eleito para cargo de direção em cooperativa, associação ou entidade de qualquer natureza ou finalidade, bem como o síndico ou administrador eleito para exercer atividade de direção condominial, <span class="g-cond">desde que</span> recebam remuneração; (Incluído pela Lei nº 9.876, de 1999).
+> g) quem presta serviço de natureza urbana ou rural, <mark>em caráter eventual</mark>, a uma ou mais empresas, sem relação de emprego; (Incluído pela Lei nº 9.876, de 1999).
+> h) a pessoa física que exerce, <mark>por conta própria</mark>, atividade econômica de natureza urbana, com fins lucrativos ou não; (Incluído pela Lei nº 9.876, de 1999).
 
 > [!tip]- Lupa didática — empregado × avulso × contribuinte individual em 3 perguntas
 > **Ideia em uma frase:** **subordinação** puxa para **empregado**; **intermediação obrigatória** (OGMO/sindicato) puxa para **avulso**; **conta própria ou eventualidade** puxa para **contribuinte individual**.
@@ -1289,16 +1289,16 @@ cssclasses:
 
 > [!quote]- Texto literal: Lei 10.666/2003, arts. 4º (caput e § 3º) e 4º-A (caput); LC 238/2026, arts. 2º e 10 (Planalto, vigente)
 > **Lei 10.666/2003**
-> Art. 4º Fica a empresa obrigada a arrecadar a contribuição do segurado contribuinte individual a seu serviço, descontando-a da respectiva remuneração, e a recolher o valor arrecadado juntamente com a contribuição a seu cargo até o dia 20 (vinte) do mês seguinte ao da competência, ou até o dia útil imediatamente anterior se não houver expediente bancário naquele dia.
+> Art. 4º Fica a empresa obrigada a <mark>arrecadar a contribuição do segurado contribuinte individual</mark> a seu serviço, descontando-a da respectiva remuneração, e a recolher o valor arrecadado juntamente com a contribuição a seu cargo até o <span class="g-prazo">dia 20 (vinte) do mês seguinte</span> ao da competência, ou até o dia útil imediatamente anterior se não houver expediente bancário naquele dia.
 > (...)
-> § 3º O disposto neste artigo não se aplica ao contribuinte individual, quando contratado por outro contribuinte individual equiparado a empresa ou por produtor rural pessoa física ou por <mark style="background:rgba(255,0,0,0.25)">missão diplomática e repartição consular de carreira estrangeiras</mark>, e nem ao brasileiro civil que trabalha no exterior para organismo oficial internacional do qual o Brasil é membro efetivo.
-> Art. 4º-A. O Transportador Autônomo de Cargas (TAC), inscrito e regular no Registro Nacional de Transportadores Rodoviários de Cargas (RNTRC), poderá optar pelo recolhimento direto da contribuição previdenciária por ele devida ao Regime Geral de Previdência Social (RGPS), na qualidade de segurado contribuinte individual, inclusive nas hipóteses em que prestar serviço a pessoa jurídica. (Incluído pela Lei nº 15.485, de 2026)
+> § 3º O disposto neste artigo <span class="g-cond">não se aplica</span> ao contribuinte individual, quando contratado por <mark>outro contribuinte individual equiparado a empresa</mark> ou por produtor rural pessoa física ou por <mark style="background:rgba(255,0,0,0.25)">missão diplomática e repartição consular de carreira estrangeiras</mark>, e nem ao brasileiro civil que trabalha no exterior para organismo oficial internacional do qual o Brasil é membro efetivo.
+> Art. 4º-A. O Transportador Autônomo de Cargas (TAC), inscrito e regular no Registro Nacional de Transportadores Rodoviários de Cargas (RNTRC), <span class="g-cond">poderá</span> optar pelo recolhimento direto da contribuição previdenciária por ele devida ao Regime Geral de Previdência Social (RGPS), na qualidade de segurado contribuinte individual, inclusive nas hipóteses em que prestar serviço a pessoa jurídica. (Incluído pela Lei nº 15.485, de 2026)
 >
 > **LC 238/2026**
-> Art. 2º Para o ano-calendário de 2027, o limite de receita bruta anual previsto no art. 18-A, § 1º, da Lei Complementar nº 123, de 14 de dezembro de 2006 (Lei do Simples Nacional), será de R$ 110.000,00 (cento e dez mil reais).
+> Art. 2º Para o ano-calendário de 2027, o limite de receita bruta anual previsto no art. 18-A, § 1º, da Lei Complementar nº 123, de 14 de dezembro de 2006 (Lei do Simples Nacional), será de <span class="g-num">R$ 110.000,00</span> (cento e dez mil reais).
 > Art. 10. Esta Lei Complementar entra em vigor na data de sua publicação e produz efeitos a partir de:
-> I - 1º de janeiro de 2028, quanto às alterações promovidas no art. 18-A, §§ 1º e 2º, da Lei Complementar nº 123, de 14 de dezembro de 2006 (Lei do Simples Nacional); e
-> II - 1º de janeiro de 2027, quanto aos demais dispositivos.
+> I - <span class="g-prazo">1º de janeiro de 2028</span>, quanto às alterações promovidas no art. 18-A, §§ 1º e 2º, da Lei Complementar nº 123, de 14 de dezembro de 2006 (Lei do Simples Nacional); e
+> II - <span class="g-prazo">1º de janeiro de 2027</span>, quanto aos demais dispositivos.
 
 - **Ponte:** o valor fixo mensal do MEI (5% do salário mínimo) e o Anexo IV em [[P2 - Direito Previdenciário#MEI, Simples Nacional (CPP e Anexo IV), Entidades Beneficentes (EBAS) e Empregador Doméstico (LC 123/2006; LC 150/2015; Lei 8.212/1991, art. 24)]] · os prazos de recolhimento em [[P2 - Direito Previdenciário#Prazos de recolhimento, antecipação × prorrogação, recolhimento trimestral e valor mínimo (Lei 8.212/1991, art. 30; Lei 14.438/2022)]].
 
@@ -1315,17 +1315,17 @@ cssclasses:
 - **Por que "especial" (`só pelo PDF`, p. 52):** contribui com alíquota reduzida sobre a **receita da comercialização** da produção; a **carência** se conta em **meses de atividade rural**, ainda que descontínua, e não em contribuições (`Lei 8.213, art. 39, I`); para ter benefício acima do mínimo ou aposentadoria por tempo, precisa contribuir **facultativamente**.
 
 > [!quote]- Texto literal: Lei 8.212/1991, art. 12, VII e §§ 1º, 7º e 8º (Planalto, vigente)
-> VII – como segurado especial: a pessoa física residente no imóvel rural ou em aglomerado urbano ou rural próximo a ele que, individualmente ou em regime de economia familiar, ainda que com o auxílio eventual de terceiros a título de mútua colaboração, na condição de: (Redação dada pela Lei nº 11.718, de 2008).
+> VII – como segurado especial: a pessoa física residente no imóvel rural ou em aglomerado urbano ou rural próximo a ele que, <mark>individualmente ou em regime de economia familiar</mark>, ainda que com o auxílio eventual de terceiros a título de mútua colaboração, na condição de: (Redação dada pela Lei nº 11.718, de 2008).
 > a) produtor, seja proprietário, usufrutuário, possuidor, assentado, parceiro ou meeiro outorgados, comodatário ou arrendatário rurais, que explore atividade: (Incluído pela Lei nº 11.718, de 2008).
-> 1. agropecuária em área de até 4 (quatro) módulos fiscais; ou (Incluído pela Lei nº 11.718, de 2008).
-> 2. de seringueiro ou extrativista vegetal que exerça suas atividades nos termos do inciso XII do caput do art. 2º da Lei nº 9.985, de 18 de julho de 2000, e faça dessas atividades o principal meio de vida; (Incluído pela Lei nº 11.718, de 2008).
-> b) pescador artesanal ou a este assemelhado, que faça da pesca profissão habitual ou principal meio de vida; e (Incluído pela Lei nº 11.718, de 2008).
-> c) cônjuge ou companheiro, bem como filho maior de 16 (dezesseis) anos de idade ou a este equiparado, do segurado de que tratam as alíneas a e b deste inciso, que, comprovadamente, trabalhem com o grupo familiar respectivo. (Incluído pela Lei nº 11.718, de 2008).
+> 1. agropecuária em área de até <span class="g-num">4 (quatro) módulos fiscais</span>; ou (Incluído pela Lei nº 11.718, de 2008).
+> 2. de seringueiro ou extrativista vegetal que exerça suas atividades nos termos do inciso XII do caput do art. 2º da Lei nº 9.985, de 18 de julho de 2000, e faça dessas atividades o <mark>principal meio de vida</mark>; (Incluído pela Lei nº 11.718, de 2008).
+> b) pescador artesanal ou a este assemelhado, que faça da pesca <mark>profissão habitual ou principal meio de vida</mark>; e (Incluído pela Lei nº 11.718, de 2008).
+> c) cônjuge ou companheiro, bem como filho maior de <span class="g-prazo">16 (dezesseis) anos</span> de idade ou a este equiparado, do segurado de que tratam as alíneas a e b deste inciso, que, comprovadamente, trabalhem com o grupo familiar respectivo. (Incluído pela Lei nº 11.718, de 2008).
 > (...)
-> § 1º Entende-se como regime de economia familiar a atividade em que o trabalho dos membros da família é indispensável à própria subsistência e ao desenvolvimento socioeconômico do núcleo familiar e é exercido em condições de mútua dependência e colaboração, sem a utilização de empregados permanentes. (Redação dada pela Lei nº 11.718, de 2008).
+> § 1º Entende-se como regime de economia familiar a atividade em que o trabalho dos membros da família é indispensável à própria subsistência e ao desenvolvimento socioeconômico do núcleo familiar e é exercido em condições de <mark>mútua dependência e colaboração</mark>, <span class="g-cond">sem</span> a utilização de empregados permanentes. (Redação dada pela Lei nº 11.718, de 2008).
 > (...)
-> § 7º Para serem considerados segurados especiais, o cônjuge ou companheiro e os filhos maiores de 16 (dezesseis) anos ou os a estes equiparados deverão ter participação ativa nas atividades rurais do grupo familiar. (Incluído pela Lei nº 11.718, de 2008).
-> § 8º O grupo familiar poderá utilizar-se de empregados contratados por prazo determinado ou trabalhador de que trata a alínea g do inciso V do caput deste artigo, à razão de no máximo 120 (cento e vinte) pessoas por dia no ano civil, em períodos corridos ou intercalados ou, ainda, por tempo equivalente em horas de trabalho, não sendo computado nesse prazo o período de afastamento em decorrência da percepção de auxílio-doença. (Redação dada pela Lei nº 12.873, de 2013)
+> § 7º Para serem considerados segurados especiais, o cônjuge ou companheiro e os filhos maiores de 16 (dezesseis) anos ou os a estes equiparados deverão ter <mark>participação ativa</mark> nas atividades rurais do grupo familiar. (Incluído pela Lei nº 11.718, de 2008).
+> § 8º O grupo familiar poderá utilizar-se de empregados contratados por <mark>prazo determinado</mark> ou trabalhador de que trata a alínea g do inciso V do caput deste artigo, à razão de no máximo <span class="g-num">120 (cento e vinte) pessoas por dia</span> no ano civil, em períodos corridos ou intercalados ou, ainda, por tempo equivalente em horas de trabalho, não sendo computado nesse prazo o período de afastamento em decorrência da percepção de auxílio-doença. (Redação dada pela Lei nº 12.873, de 2013)
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q37 (gab. E · oficial)
 > **Trecho usado:** "Conceito (Lei 8.212, art. 12, VII): pessoa física residente no imóvel rural…"
@@ -1376,33 +1376,33 @@ cssclasses:
 > **Lei 8.212/1991, art. 12**
 > § 9º Não descaracteriza a condição de segurado especial: (Incluído pela Lei nº 11.718, de 2008).
 > (...)
-> VI - a associação, exceto em cooperativa de trabalho, conforme regulamento: (Redação dada pela Lei nº 15.072, de 2024)
+> VI - a associação, <span class="g-cond">exceto</span> em cooperativa de trabalho, conforme regulamento: (Redação dada pela Lei nº 15.072, de 2024)
 > a) em cooperativa que tenha atuação vinculada às atividades previstas no inciso VII do caput deste artigo, conforme previsão em seu objeto social ou autorização da autoridade competente; (Incluído pela Lei nº 15.072, de 2024)
 > (...)
-> VIII - a participação em programas e ações de pagamento por serviços ambientais. (Incluído pela Lei nº 14.119, de 2021)
-> § 10. Não é segurado especial o membro de grupo familiar que possuir outra fonte de rendimento, exceto se decorrente de: (Incluído pela Lei nº 11.718, de 2008).
+> VIII - a participação em programas e ações de <mark>pagamento por serviços ambientais</mark>. (Incluído pela Lei nº 14.119, de 2021)
+> § 10. Não é segurado especial o membro de grupo familiar que possuir outra fonte de rendimento, <span class="g-cond">exceto</span> se decorrente de: (Incluído pela Lei nº 11.718, de 2008).
 > (...)
-> III - exercício de atividade remunerada em período não superior a 120 (cento e vinte) dias, corridos ou intercalados, no ano civil, observado o disposto no § 13 deste artigo; (Redação dada pela Lei nº 12.873, de 2013)
+> III - exercício de atividade remunerada em período não superior a <span class="g-prazo">120 (cento e vinte) dias</span>, corridos ou intercalados, no ano civil, observado o disposto no § 13 deste artigo; (Redação dada pela Lei nº 12.873, de 2013)
 > (...)
 > § 11. O segurado especial fica excluído dessa categoria: (Incluído pela Lei nº 11.718, de 2008).
-> I – a contar do primeiro dia do mês em que: (Incluído pela Lei nº 11.718, de 2008).
+> I – a contar do <span class="g-prazo">primeiro dia do mês</span> em que: (Incluído pela Lei nº 11.718, de 2008).
 > a) deixar de satisfazer as condições estabelecidas no inciso VII do caput deste artigo, sem prejuízo do disposto no art. 15 da Lei nº 8.213, de 24 de julho de 1991, ou exceder qualquer dos limites estabelecidos no inciso I do § 9º deste artigo; (Incluído pela Lei nº 11.718, de 2008).
-> b) enquadrar-se em qualquer outra categoria de segurado obrigatório do Regime Geral de Previdência Social, ressalvado o disposto nos incisos III, V, VII e VIII do § 10 e no § 14 deste artigo, sem prejuízo do disposto no art. 15 da Lei nº 8.213, de 24 de julho de 1991; (Redação dada pela Lei nº 12.873, de 2013)
+> b) enquadrar-se em qualquer outra categoria de segurado obrigatório do Regime Geral de Previdência Social, <span class="g-cond">ressalvado</span> o disposto nos incisos III, V, VII e VIII do § 10 e no § 14 deste artigo, sem prejuízo do disposto no art. 15 da Lei nº 8.213, de 24 de julho de 1991; (Redação dada pela Lei nº 12.873, de 2013)
 > c) tornar-se segurado obrigatório de outro regime previdenciário; e (Redação dada pela Lei nº 12.873, de 2013)
 > d) participar de sociedade empresária, de sociedade simples, como empresário individual ou como titular de empresa individual de responsabilidade limitada em desacordo com as limitações impostas pelo § 14 deste artigo; (Incluído pela Lei nº 12.873, de 2013)
-> II – a contar do primeiro dia do mês subseqüente ao da ocorrência, quando o grupo familiar a que pertence exceder o limite de: (Incluído pela Lei nº 11.718, de 2008).
+> II – a contar do <span class="g-prazo">primeiro dia do mês subseqüente</span> ao da ocorrência, quando o grupo familiar a que pertence exceder o limite de: (Incluído pela Lei nº 11.718, de 2008).
 > a) utilização de trabalhadores nos termos do § 8º deste artigo; (Incluído pela Lei nº 11.718, de 2008).
 > b) dias em atividade remunerada estabelecidos no inciso III do § 10 deste artigo; e (Incluído pela Lei nº 11.718, de 2008).
 > c) dias de hospedagem a que se refere o inciso II do § 9º deste artigo. (Incluído pela Lei nº 11.718, de 2008).
 > (...)
-> § 14. A participação do segurado especial em sociedade empresária, em sociedade simples, como empresário individual ou como titular de empresa individual de responsabilidade limitada de objeto ou âmbito agrícola, agroindustrial ou agroturístico, considerada microempresa nos termos da Lei Complementar nº 123, de 14 de dezembro de 2006, não o exclui de tal categoria previdenciária, desde que, mantido o exercício da sua atividade rural na forma do inciso VII do caput e do § 1º, a pessoa jurídica componha-se apenas de segurados de igual natureza e sedie-se no mesmo Município ou em Município limítrofe àquele em que eles desenvolvam suas atividades. (Incluído pela Lei nº 12.873, de 2013)
+> § 14. A participação do segurado especial em sociedade empresária, em sociedade simples, como empresário individual ou como titular de empresa individual de responsabilidade limitada de objeto ou âmbito agrícola, agroindustrial ou agroturístico, considerada microempresa nos termos da Lei Complementar nº 123, de 14 de dezembro de 2006, <mark>não o exclui de tal categoria</mark> previdenciária, desde que, mantido o exercício da sua atividade rural na forma do inciso VII do caput e do § 1º, a pessoa jurídica componha-se <span class="g-cond">apenas</span> de segurados de igual natureza e sedie-se no mesmo Município ou em Município limítrofe àquele em que eles desenvolvam suas atividades. (Incluído pela Lei nº 12.873, de 2013)
 >
 > **Lei 8.213/1991**
-> Art. 38-A, § 4º A atualização anual de que trata o § 1º deste artigo será feita até 30 de junho do ano subsequente. (Incluído pela Lei nº 13.846, de 2019)
-> § 5º É vedada a atualização de que trata o § 1º deste artigo <mark style="background:rgba(255,0,0,0.25)">após o prazo de 5 (cinco) anos</mark>, contado da data estabelecida no § 4º deste artigo. (Incluído pela Lei nº 13.846, de 2019)
-> § 6º Decorrido o prazo de 5 (cinco) anos de que trata o § 5º deste artigo, o segurado especial só poderá computar o período de trabalho rural se efetuados em época própria a comercialização da produção e o recolhimento da contribuição prevista no art. 25 da Lei nº 8.212, de 24 de julho de 1991. (Incluído pela Lei nº 13.846, de 2019)
-> Art. 38-B, § 1º A partir de 1º de janeiro de 2023, a comprovação da condição e do exercício da atividade rural do segurado especial ocorrerá, exclusivamente, pelas informações constantes do cadastro a que se refere o art. 38-A desta Lei. (Incluído pela Lei nº 13.846, de 2019)
-> § 2º Para o período anterior a 1º de janeiro de 2023, o segurado especial comprovará o tempo de exercício da atividade rural por meio de autodeclaração ratificada por entidades públicas credenciadas, nos termos do art. 13 da Lei nº 12.188, de 11 de janeiro de 2010, e por outros órgãos públicos, na forma prevista no regulamento. (Incluído pela Lei nº 13.846, de 2019)
+> Art. 38-A, § 4º A atualização anual de que trata o § 1º deste artigo será feita até <span class="g-prazo">30 de junho do ano subsequente</span>. (Incluído pela Lei nº 13.846, de 2019)
+> § 5º É <span class="g-cond">vedada</span> a atualização de que trata o § 1º deste artigo <mark style="background:rgba(255,0,0,0.25)">após o prazo de <span class="g-prazo">5 (cinco) anos</span></mark>, contado da data estabelecida no § 4º deste artigo. (Incluído pela Lei nº 13.846, de 2019)
+> § 6º Decorrido o prazo de 5 (cinco) anos de que trata o § 5º deste artigo, o segurado especial só poderá computar o período de trabalho rural se efetuados <mark>em época própria</mark> a comercialização da produção e o recolhimento da contribuição prevista no art. 25 da Lei nº 8.212, de 24 de julho de 1991. (Incluído pela Lei nº 13.846, de 2019)
+> Art. 38-B, § 1º A partir de <span class="g-prazo">1º de janeiro de 2023</span>, a comprovação da condição e do exercício da atividade rural do segurado especial ocorrerá, <span class="g-cond">exclusivamente</span>, pelas informações constantes do cadastro a que se refere o art. 38-A desta Lei. (Incluído pela Lei nº 13.846, de 2019)
+> § 2º Para o período anterior a 1º de janeiro de 2023, o segurado especial comprovará o tempo de exercício da atividade rural por meio de <mark>autodeclaração ratificada</mark> por entidades públicas credenciadas, nos termos do art. 13 da Lei nº 12.188, de 11 de janeiro de 2010, e por outros órgãos públicos, na forma prevista no regulamento. (Incluído pela Lei nº 13.846, de 2019)
 
 > [!tip]- Lupa didática — os números do segurado especial
 > **Ideia em uma frase:** a família trabalha a terra (ou pesca) por conta própria, **pequena** e **sem empregados permanentes**; quase todo limite da lei é **4**, **16**, **50%** ou **120**.
@@ -1448,20 +1448,20 @@ cssclasses:
 
 > [!quote]- Texto literal: RPS (Decreto 3.048/1999), art. 11, § 1º e § 5º (Planalto, vigente)
 > § 1º Podem filiar-se facultativamente, entre outros:
-> I - aquele que se dedique exclusivamente ao trabalho doméstico no âmbito de sua residência; (Redação dada pelo Decreto nº 10.410, de 2020).
-> II - o síndico de condomínio, quando não remunerado;
+> I - aquele que se dedique <span class="g-cond">exclusivamente</span> ao trabalho doméstico no âmbito de sua residência; (Redação dada pelo Decreto nº 10.410, de 2020).
+> II - o síndico de condomínio, quando <mark>não remunerado</mark>;
 > III - o estudante;
 > IV - o brasileiro que acompanha cônjuge que presta serviço no exterior;
-> V - aquele que deixou de ser segurado obrigatório da previdência social;
-> VI - o membro de conselho tutelar de que trata o art. 132 da Lei nº 8.069, de 13 de julho de 1990, quando não esteja vinculado a qualquer regime de previdência social;
+> V - aquele que <mark>deixou de ser segurado obrigatório</mark> da previdência social;
+> VI - o membro de conselho tutelar de que trata o art. 132 da Lei nº 8.069, de 13 de julho de 1990, quando <span class="g-cond">não esteja vinculado</span> a qualquer regime de previdência social;
 > VII - o estagiário que preste serviços a empresa nos termos do disposto na Lei nº 11.788, de 2008; (Redação dada pelo Decreto nº 10.410, de 2020).
-> VIII - o bolsista que se dedique em tempo integral a pesquisa, curso de especialização, pós-graduação, mestrado ou doutorado, no Brasil ou no exterior, desde que não esteja vinculado a qualquer regime de previdência social;
-> IX - o presidiário que não exerce atividade remunerada nem esteja vinculado a qualquer regime de previdência social; (Redação dada pelo Decreto nº 7.054, de 2009)
+> VIII - o bolsista que se dedique em <mark>tempo integral</mark> a pesquisa, curso de especialização, pós-graduação, mestrado ou doutorado, no Brasil ou no exterior, desde que não esteja vinculado a qualquer regime de previdência social;
+> IX - o presidiário que <mark>não exerce atividade remunerada</mark> nem esteja vinculado a qualquer regime de previdência social; (Redação dada pelo Decreto nº 7.054, de 2009)
 > X - o brasileiro residente ou domiciliado no exterior; (Redação dada pelo Decreto nº 10.410, de 2020).
-> XI - o segurado recolhido à prisão sob regime fechado ou semi-aberto, que, nesta condição, preste serviço, dentro ou fora da unidade penal, a uma ou mais empresas, com ou sem intermediação da organização carcerária ou entidade afim, ou que exerce atividade artesanal por conta própria. (Incluído pelo Decreto nº 7.054, de 2009)
+> XI - o segurado recolhido à prisão sob <mark>regime fechado ou semi-aberto</mark>, que, nesta condição, preste serviço, dentro ou fora da unidade penal, a uma ou mais empresas, com ou sem intermediação da organização carcerária ou entidade afim, ou que exerce atividade artesanal por conta própria. (Incluído pelo Decreto nº 7.054, de 2009)
 > XII - o atleta beneficiário da Bolsa-Atleta não filiado a regime próprio de previdência social ou não enquadrado em uma das hipóteses previstas no art. 9º. (Incluído pelo Decreto nº 10.410, de 2020)
 > (...)
-> § 5º O segurado poderá contribuir facultativamente durante os períodos de afastamento ou de inatividade, desde que não receba remuneração nesses períodos e não exerça outra atividade que o vincule ao RGPS ou a regime próprio de previdência social. (Incluído pelo Decreto nº 10.410, de 2020)
+> § 5º O segurado poderá contribuir facultativamente durante os períodos de afastamento ou de inatividade, <span class="g-cond">desde que</span> <mark>não receba remuneração</mark> nesses períodos e não exerça outra atividade que o vincule ao RGPS ou a regime próprio de previdência social. (Incluído pelo Decreto nº 10.410, de 2020)
 
 ### Situações especiais e trabalhadores excluídos do RGPS: dirigente sindical, aposentado que volta, várias atividades, reenquadramento pela fiscalização, cônjuges e servidor com RPPS (Lei 8.212/1991, art. 12, §§ 2º, 4º e 5º; Lei 8.213/1991, art. 12; RPS, arts. 9º, § 27, 10 e 229, § 2º)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1481,17 +1481,17 @@ cssclasses:
 
 > [!quote]- Texto literal: Lei 8.212/1991, art. 12, §§ 4º e 5º; Lei 8.213/1991, art. 12; RPS, arts. 9º, § 27, e 229, § 2º (Planalto, vigente)
 > **Lei 8.212/1991, art. 12**
-> § 4º O aposentado pelo Regime Geral de Previdência Social-RGPS que estiver exercendo ou que voltar a exercer atividade abrangida por este Regime é segurado obrigatório em relação a essa atividade, ficando sujeito às contribuições de que trata esta Lei, para fins de custeio da Seguridade Social. (Incluído pela Lei nº 9.032, de 28.4.95).
-> § 5º O dirigente sindical mantém, durante o exercício do mandato eletivo, o mesmo enquadramento no Regime Geral de Previdência Social-RGPS de antes da investidura. (Incluído pela Lei nº 9.528, de 10.12.97)
+> § 4º O aposentado pelo Regime Geral de Previdência Social-RGPS que estiver exercendo ou que voltar a exercer atividade abrangida por este Regime é <mark>segurado obrigatório em relação a essa atividade</mark>, ficando sujeito às contribuições de que trata esta Lei, para fins de custeio da Seguridade Social. (Incluído pela Lei nº 9.032, de 28.4.95).
+> § 5º O dirigente sindical mantém, durante o exercício do mandato eletivo, <mark>o mesmo enquadramento</mark> no Regime Geral de Previdência Social-RGPS de antes da investidura. (Incluído pela Lei nº 9.528, de 10.12.97)
 >
 > **Lei 8.213/1991**
-> Art. 12. O servidor civil ocupante de cargo efetivo ou o militar da União, dos Estados, do Distrito Federal ou dos Municípios, bem como o das respectivas autarquias e fundações, são excluídos do Regime Geral de Previdência Social consubstanciado nesta Lei, desde que amparados por regime próprio de previdência social. (Redação dada pela Lei nº 9.876, de 26.11.99)
-> § 1º Caso o servidor ou o militar venham a exercer, concomitantemente, uma ou mais atividades abrangidas pelo Regime Geral de Previdência Social, tornar-se-ão segurados obrigatórios em relação a essas atividades. (Incluído pela Lei nº 9.876, de 26.11.99)
-> § 2º Caso o servidor ou o militar, amparados por regime próprio de previdência social, sejam requisitados para outro órgão ou entidade cujo regime previdenciário não permita a filiação, nessa condição, permanecerão vinculados ao regime de origem, obedecidas as regras que cada ente estabeleça acerca de sua contribuição. (Incluído pela Lei nº 9.876, de 26.11.99)
+> Art. 12. O servidor civil ocupante de cargo efetivo ou o militar da União, dos Estados, do Distrito Federal ou dos Municípios, bem como o das respectivas autarquias e fundações, são excluídos do Regime Geral de Previdência Social consubstanciado nesta Lei, <span class="g-cond">desde que</span> amparados por regime próprio de previdência social. (Redação dada pela Lei nº 9.876, de 26.11.99)
+> § 1º Caso o servidor ou o militar venham a exercer, concomitantemente, uma ou mais atividades abrangidas pelo Regime Geral de Previdência Social, tornar-se-ão <mark>segurados obrigatórios</mark> em relação a essas atividades. (Incluído pela Lei nº 9.876, de 26.11.99)
+> § 2º Caso o servidor ou o militar, amparados por regime próprio de previdência social, sejam requisitados para outro órgão ou entidade cujo regime previdenciário não permita a filiação, nessa condição, <mark>permanecerão vinculados ao regime de origem</mark>, obedecidas as regras que cada ente estabeleça acerca de sua contribuição. (Incluído pela Lei nº 9.876, de 26.11.99)
 >
 > **Decreto 3.048/1999 (RPS)**
-> Art. 9º, § 27. O vínculo empregatício mantido entre cônjuges ou companheiros não impede o reconhecimento da qualidade de segurado do empregado, excluído o doméstico, observado o disposto no art. 19-B. (Incluído pelo Decreto nº 10.410, de 2020)
-> Art. 229, § 2º Se o Auditor Fiscal da Previdência Social constatar que o segurado contratado como contribuinte individual, trabalhador avulso, ou sob qualquer outra denominação, preenche as condições referidas no inciso I do caput do art. 9º, deverá desconsiderar o vínculo pactuado e efetuar o enquadramento como segurado empregado. (Redação dada pelo Decreto nº 3.265, de 1999)
+> Art. 9º, § 27. O vínculo empregatício mantido entre cônjuges ou companheiros <mark>não impede o reconhecimento</mark> da qualidade de segurado do empregado, <span class="g-cond">excluído</span> o doméstico, observado o disposto no art. 19-B. (Incluído pelo Decreto nº 10.410, de 2020)
+> Art. 229, § 2º Se o Auditor Fiscal da Previdência Social constatar que o segurado contratado como contribuinte individual, trabalhador avulso, ou sob qualquer outra denominação, preenche as condições referidas no inciso I do caput do art. 9º, deverá <mark>desconsiderar o vínculo pactuado</mark> e efetuar o enquadramento como segurado empregado. (Redação dada pelo Decreto nº 3.265, de 1999)
 
 > [!tip]- Lupa didática — obrigatório, facultativo ou excluído?
 > **Ideia em uma frase:** **trabalho remunerado** abrangido pelo RGPS → **obrigatório**; **sem trabalho** (ou com trabalho que a lei manda tratar assim, como o do preso) e sem outro regime → pode ser **facultativo**; **cargo efetivo ou militar com RPPS** → **excluído**, salvo na atividade extra.
@@ -1530,28 +1530,28 @@ cssclasses:
 - **Perda da qualidade de segurado — regra da metade (`art. 27-A`, redação da Lei 13.846/2019):** perdida a qualidade de segurado, para voltar a somar as contribuições anteriores na carência de **auxílio-doença**, **aposentadoria por invalidez**, **salário-maternidade** e **auxílio-reclusão**, o segurado precisa cumprir, a partir da nova filiação, <mark>metade dos períodos</mark> do `art. 25, I, III e IV` (**6 meses** para incapacidade, **5** para maternidade na letra da lei e **12** para auxílio-reclusão). *(⚠️ Não é mais 1/3 — o parágrafo único do art. 24 foi revogado pela Lei 13.457/2017.)*
 
 > [!quote]- Texto literal: Lei 8.213/1991, arts. 24 a 27-A (Planalto, compilada, vigente)
-> Art. 24. Período de carência é o número mínimo de contribuições mensais indispensáveis para que o beneficiário faça jus ao benefício, consideradas a partir do transcurso do primeiro dia dos meses de suas competências.
+> Art. 24. Período de carência é o <mark>número mínimo de contribuições mensais</mark> indispensáveis para que o beneficiário faça jus ao benefício, consideradas a partir do transcurso do primeiro dia dos meses de suas competências.
 >
 > Art. 25. A concessão das prestações pecuniárias do Regime Geral de Previdência Social depende dos seguintes períodos de carência, ressalvado o disposto no art. 26:
-> I - auxílio-doença e aposentadoria por invalidez: 12 (doze) contribuições mensais;
-> II - aposentadoria por idade, aposentadoria por tempo de serviço e aposentadoria especial: 180 contribuições mensais. (Redação dada pela Lei nº 8.870, de 1994)
+> I - auxílio-doença e aposentadoria por invalidez: <span class="g-num">12 (doze) contribuições mensais</span>;
+> II - aposentadoria por idade, aposentadoria por tempo de serviço e aposentadoria especial: <span class="g-num">180 contribuições mensais</span>. (Redação dada pela Lei nº 8.870, de 1994)
 > III - salário-maternidade para as seguradas de que tratam os incisos V e VII do caput do art. 11 e o art. 13 desta Lei: 10 (dez) contribuições mensais, respeitado o disposto no parágrafo único do art. 39 desta Lei; e (Redação dada pela Lei nº 13.846, de 2019) (Vide ADI 2110) (Vide ADI 2111)
-> IV - auxílio-reclusão: 24 (vinte e quatro) contribuições mensais. (Incluído pela Lei nº 13.846, de 2019)
+> IV - auxílio-reclusão: <span class="g-num">24 (vinte e quatro) contribuições mensais</span>. (Incluído pela Lei nº 13.846, de 2019)
 > Parágrafo único. Em caso de parto antecipado, o período de carência a que se refere o inciso III será reduzido em número de contribuições equivalente ao número de meses em que o parto foi antecipado. (Incluído pela Lei nº 9.876, de 26.11.99)
 >
-> Art. 26. Independe de carência a concessão das seguintes prestações:
-> I - pensão por morte, salário-família e auxílio-acidente; (Redação dada pela Lei nº 13.846, de 2019)
-> II - auxílio-doença e aposentadoria por invalidez nos casos de acidente de qualquer natureza ou causa e de doença profissional ou do trabalho, bem como nos casos de segurado que, após filiar-se ao RGPS, for acometido de alguma das doenças e afecções especificadas em lista elaborada pelos Ministérios da Saúde e da Previdência Social, atualizada a cada 3 (três) anos, de acordo com os critérios de estigma, deformação, mutilação, deficiência ou outro fator que lhe confira especificidade e gravidade que mereçam tratamento particularizado; (Redação dada pela Lei nº 13.135, de 2015)
+> Art. 26. <span class="g-cond">Independe de carência</span> a concessão das seguintes prestações:
+> I - <mark>pensão por morte, salário-família e auxílio-acidente</mark>; (Redação dada pela Lei nº 13.846, de 2019)
+> II - auxílio-doença e aposentadoria por invalidez nos casos de <mark>acidente de qualquer natureza ou causa</mark> e de doença profissional ou do trabalho, bem como nos casos de segurado que, após filiar-se ao RGPS, for acometido de alguma das doenças e afecções especificadas em lista elaborada pelos Ministérios da Saúde e da Previdência Social, atualizada a cada <span class="g-prazo">3 (três) anos</span>, de acordo com os critérios de estigma, deformação, mutilação, deficiência ou outro fator que lhe confira especificidade e gravidade que mereçam tratamento particularizado; (Redação dada pela Lei nº 13.135, de 2015)
 > III - os benefícios concedidos na forma do inciso I do art. 39, aos segurados especiais referidos no inciso VII do art. 11 desta Lei;
 > IV - serviço social;
 > V - reabilitação profissional.
-> VI – salário-maternidade para as seguradas empregada, trabalhadora avulsa e empregada doméstica. (Incluído pela Lei nº 9.876, de 26.11.99)
+> VI – salário-maternidade para as seguradas <mark>empregada, trabalhadora avulsa e empregada doméstica</mark>. (Incluído pela Lei nº 9.876, de 26.11.99)
 >
 > Art. 27. Para cômputo do período de carência, serão consideradas as contribuições: (Redação dada pela Lei Complementar nº 150, de 2015)
-> I - referentes ao período a partir da data de filiação ao Regime Geral de Previdência Social (RGPS), no caso dos segurados empregados, inclusive os domésticos, e dos trabalhadores avulsos; (Redação dada pela Lei Complementar nº 150, de 2015)
-> II - realizadas a contar da data de efetivo pagamento da primeira contribuição sem atraso, não sendo consideradas para este fim as contribuições recolhidas com atraso referentes a competências anteriores, no caso dos segurados contribuinte individual, especial e facultativo, referidos, respectivamente, nos incisos V e VII do art. 11 e no art. 13. (Redação dada pela Lei Complementar nº 150, de 2015)
+> I - referentes ao período a partir da <mark>data de filiação</mark> ao Regime Geral de Previdência Social (RGPS), no caso dos segurados empregados, inclusive os domésticos, e dos trabalhadores avulsos; (Redação dada pela Lei Complementar nº 150, de 2015)
+> II - realizadas a contar da data de efetivo pagamento da <mark>primeira contribuição sem atraso</mark>, não sendo consideradas para este fim as contribuições recolhidas com atraso referentes a competências anteriores, no caso dos segurados contribuinte individual, especial e facultativo, referidos, respectivamente, nos incisos V e VII do art. 11 e no art. 13. (Redação dada pela Lei Complementar nº 150, de 2015)
 >
-> Art. 27-A Na hipótese de perda da qualidade de segurado, para fins da concessão dos benefícios de auxílio-doença, de aposentadoria por invalidez, de salário-maternidade e de auxílio-reclusão, o segurado deverá contar, a partir da data da nova filiação à Previdência Social, com metade dos períodos previstos nos incisos I, III e IV do caput do art. 25 desta Lei. (Redação dada pela Lei nº 13.846, de 2019)
+> Art. 27-A Na hipótese de perda da qualidade de segurado, para fins da concessão dos benefícios de auxílio-doença, de aposentadoria por invalidez, de salário-maternidade e de auxílio-reclusão, o segurado deverá contar, <mark>a partir da data da nova filiação</mark> à Previdência Social, com <span class="g-num">metade dos períodos</span> previstos nos incisos I, III e IV do caput do art. 25 desta Lei. (Redação dada pela Lei nº 13.846, de 2019)
 
 > [!tip]- Lupa didática — 4 pegadinhas certas de carência na FGV
 > - **A ideia:** carência é o mínimo de **contribuições mensais** (não se confunde com tempo de contribuição em dias), e a banca troca quem é isento, quem exige 24 meses e a fração da recomposição.
@@ -1582,16 +1582,16 @@ cssclasses:
 
 > [!quote]- Texto literal: Lei 8.213/1991, art. 15 (Planalto, compilada, vigente)
 > Art. 15. Mantém a qualidade de segurado, independentemente de contribuições:
-> I - sem limite de prazo, quem está em gozo de benefício, exceto do auxílio-acidente; (Redação dada pela Lei nº 13.846, de 2019)
-> II - até 12 (doze) meses após a cessação das contribuições, o segurado que deixar de exercer atividade remunerada abrangida pela Previdência Social ou estiver suspenso ou licenciado sem remuneração;
-> III - até 12 (doze) meses após cessar a segregação, o segurado acometido de doença de segregação compulsória;
-> IV - até 12 (doze) meses após o livramento, o segurado retido ou recluso;
-> V - até 3 (três) meses após o licenciamento, o segurado incorporado às Forças Armadas para prestar serviço militar;
-> VI - até 6 (seis) meses após a cessação das contribuições, o segurado facultativo.
-> § 1º O prazo do inciso II será prorrogado para até 24 (vinte e quatro) meses se o segurado já tiver pago mais de 120 (cento e vinte) contribuições mensais sem interrupção que acarrete a perda da qualidade de segurado.
-> § 2º Os prazos do inciso II ou do § 1º serão acrescidos de 12 (doze) meses para o segurado desempregado, desde que comprovada essa situação pelo registro no órgão próprio do Ministério do Trabalho e da Previdência Social.
-> § 3º Durante os prazos deste artigo, o segurado conserva todos os seus direitos perante a Previdência Social.
-> § 4º A perda da qualidade de segurado ocorrerá no dia seguinte ao do término do prazo fixado no Plano de Custeio da Seguridade Social para recolhimento da contribuição referente ao mês imediatamente posterior ao do final dos prazos fixados neste artigo e seus parágrafos.
+> I - <span class="g-prazo">sem limite de prazo</span>, quem está em gozo de benefício, <span class="g-cond">exceto</span> do auxílio-acidente; (Redação dada pela Lei nº 13.846, de 2019)
+> II - até <span class="g-prazo">12 (doze) meses</span> após a cessação das contribuições, o segurado que deixar de exercer atividade remunerada abrangida pela Previdência Social ou estiver suspenso ou licenciado sem remuneração;
+> III - até <span class="g-prazo">12 (doze) meses</span> após cessar a segregação, o segurado acometido de doença de segregação compulsória;
+> IV - até <span class="g-prazo">12 (doze) meses</span> <mark>após o livramento</mark>, o segurado retido ou recluso;
+> V - até <span class="g-prazo">3 (três) meses</span> após o licenciamento, o segurado incorporado às Forças Armadas para prestar serviço militar;
+> VI - até <span class="g-prazo">6 (seis) meses</span> após a cessação das contribuições, o segurado facultativo.
+> § 1º O prazo do inciso II será prorrogado para até <span class="g-prazo">24 (vinte e quatro) meses</span> se o segurado já tiver pago mais de <span class="g-num">120 (cento e vinte) contribuições mensais</span> sem interrupção que acarrete a perda da qualidade de segurado.
+> § 2º Os prazos do inciso II ou do § 1º serão acrescidos de <span class="g-prazo">12 (doze) meses</span> para o segurado desempregado, <span class="g-cond">desde que</span> comprovada essa situação pelo registro no órgão próprio do Ministério do Trabalho e da Previdência Social.
+> § 3º Durante os prazos deste artigo, o segurado <mark>conserva todos os seus direitos</mark> perante a Previdência Social.
+> § 4º A perda da qualidade de segurado ocorrerá <mark>no dia seguinte ao do término do prazo</mark> fixado no Plano de Custeio da Seguridade Social para recolhimento da contribuição referente ao mês imediatamente posterior ao do final dos prazos fixados neste artigo e seus parágrafos.
 
 > [!tip]- Lupa didática — escada 12 → 24 → 36 meses e a data da perda
 > - **A ideia:** só o **inciso II** (obrigatório que parou de trabalhar) sobe a escada de prorrogação: **12 meses** base → **24 meses** (se tiver **mais de 120** contribuições sem perda) → **+12 meses** (desemprego comprovado) = **36 meses** no máximo.
@@ -1622,16 +1622,16 @@ cssclasses:
 
 > [!quote]- Texto literal: Lei 8.213/1991, art. 16 (Planalto, vigente)
 > Art. 16. São beneficiários do Regime Geral de Previdência Social, na condição de dependentes do segurado:
-> I - o cônjuge, a companheira, o companheiro e o filho não emancipado, de qualquer condição, menor de 21 (vinte e um) anos ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave; (Redação dada pela Lei nº 13.146, de 2015)
+> I - o cônjuge, a companheira, o companheiro e o filho <span class="g-cond">não emancipado</span>, de qualquer condição, menor de <span class="g-prazo">21 (vinte e um) anos</span> ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave; (Redação dada pela Lei nº 13.146, de 2015)
 > II - os pais;
-> III - o irmão não emancipado, de qualquer condição, menor de 21 (vinte e um) anos ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave; (Redação dada pela Lei nº 13.146, de 2015)
-> § 1º A existência de dependente de qualquer das classes deste artigo exclui do direito às prestações os das classes seguintes.
-> § 2º O enteado, o menor sob tutela e o menor sob guarda judicial equiparam-se a filho, mediante declaração do segurado e desde que não possuam condições suficientes para o próprio sustento e educação. (Redação dada pela Lei nº 15.108, de 2025)
+> III - o irmão não emancipado, de qualquer condição, menor de <span class="g-prazo">21 (vinte e um) anos</span> ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave; (Redação dada pela Lei nº 13.146, de 2015)
+> § 1º A existência de dependente de qualquer das classes deste artigo <mark>exclui do direito às prestações</mark> os das classes seguintes.
+> § 2º O enteado, o menor sob tutela e o menor sob guarda judicial equiparam-se a filho, <mark>mediante declaração do segurado</mark> e desde que não possuam condições suficientes para o próprio sustento e educação. (Redação dada pela Lei nº 15.108, de 2025)
 > § 3º Considera-se companheira ou companheiro a pessoa que, sem ser casada, mantém união estável com o segurado ou com a segurada, de acordo com o § 3º do art. 226 da Constituição Federal.
-> § 4º A dependência econômica das pessoas indicadas no inciso I é presumida e a das demais deve ser comprovada
-> § 5º As provas de união estável e de dependência econômica exigem início de prova material contemporânea dos fatos, produzido em período não superior a 24 (vinte e quatro) meses anterior à data do óbito ou do recolhimento à prisão do segurado, não admitida a prova exclusivamente testemunhal, exceto na ocorrência de motivo de força maior ou caso fortuito, conforme disposto no regulamento. (Incluído pela Lei nº 13.846, de 2019)
-> § 6º Na hipótese da alínea c do inciso V do § 2º do art. 77 desta Lei, a par da exigência do § 5º deste artigo, deverá ser apresentado, ainda, início de prova material que comprove união estável por pelo menos 2 (dois) anos antes do óbito do segurado. (Incluído pela Lei nº 13.846, de 2019)
-> § 7º Será excluído definitivamente da condição de dependente quem tiver sido condenado criminalmente por sentença com trânsito em julgado, como autor, coautor ou partícipe de homicídio doloso, ou de tentativa desse crime, cometido contra a pessoa do segurado, ressalvados os absolutamente incapazes e os inimputáveis. (Incluído pela Lei nº 13.846, de 2019)
+> § 4º A dependência econômica das pessoas indicadas no inciso I <mark>é presumida</mark> e a das demais deve ser comprovada
+> § 5º As provas de união estável e de dependência econômica exigem <mark>início de prova material contemporânea</mark> dos fatos, produzido em período não superior a <span class="g-prazo">24 (vinte e quatro) meses</span> anterior à data do óbito ou do recolhimento à prisão do segurado, <span class="g-cond">não admitida</span> a prova exclusivamente testemunhal, exceto na ocorrência de motivo de força maior ou caso fortuito, conforme disposto no regulamento. (Incluído pela Lei nº 13.846, de 2019)
+> § 6º Na hipótese da alínea c do inciso V do § 2º do art. 77 desta Lei, a par da exigência do § 5º deste artigo, deverá ser apresentado, ainda, início de prova material que comprove união estável por pelo menos <span class="g-prazo">2 (dois) anos</span> antes do óbito do segurado. (Incluído pela Lei nº 13.846, de 2019)
+> § 7º Será excluído definitivamente da condição de dependente quem tiver sido condenado criminalmente por <mark>sentença com trânsito em julgado</mark>, como autor, coautor ou partícipe de homicídio doloso, ou de tentativa desse crime, cometido contra a pessoa do segurado, <span class="g-cond">ressalvados</span> os absolutamente incapazes e os inimputáveis. (Incluído pela Lei nº 13.846, de 2019)
 
 - **Ponte:** a inscrição do dependente em [[P2 - Direito Previdenciário#Inscrição no RGPS: quem inscreve cada segurado, CNIS, inscrição post mortem e dependente (RPS, arts. 18, 19 e 22; Lei 8.213/1991, art. 17)]] · os benefícios aos dependentes (pensão e auxílio-reclusão) no Tripé, em [[P2 - Direito Previdenciário#Tripé da Seguridade: Saúde, Assistência Social e Previdência Social (CF, arts. 196 a 204)]].
 
@@ -1735,15 +1735,15 @@ cssclasses:
 - **Ponte:** [[P2 - Direito Tributário#Contribuições especiais: seguridade, gerais, CIDE, corporativas e CPPS]] · [[P2 - Direito Previdenciário#Princípios constitucionais da Seguridade Social (V a VII) e solidariedade: equidade, diversidade da base de financiamento e gestão quadripartite (CF, arts. 194, parágrafo único, V a VII, 195 e 3º, I)]]
 
 > [!quote]- Texto literal — CF/1988, art. 195, §§ 3º, 7º, 8º, 12 e 15 a 19 (Planalto local, 2026-12-05)
-> § 3º A pessoa jurídica em débito com o sistema da seguridade social, como estabelecido em lei, não poderá contratar com o Poder Público nem dele receber benefícios ou incentivos fiscais ou creditícios. (Vide Medida Provisória nº 526, de 2011) (Vide Lei nº 12.453, de 2011) (Vide Emenda constitucional nº 106, de 2020)
-> § 7º São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.
-> § 8º O produtor, o parceiro, o meeiro e o arrendatário rurais e o pescador artesanal, bem como os respectivos cônjuges, que exerçam suas atividades em regime de economia familiar, sem empregados permanentes, contribuirão para a seguridade social mediante a aplicação de uma alíquota sobre o resultado da comercialização da produção e farão jus aos benefícios nos termos da lei. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+> § 3º A pessoa jurídica em débito com o sistema da seguridade social, como estabelecido em lei, <span class="g-cond">não poderá</span> contratar com o Poder Público nem dele receber benefícios ou incentivos fiscais ou creditícios. (Vide Medida Provisória nº 526, de 2011) (Vide Lei nº 12.453, de 2011) (Vide Emenda constitucional nº 106, de 2020)
+> § 7º São <span class="g-cond">isentas</span> de contribuição para a seguridade social as <mark>entidades beneficentes de assistência social</mark> que atendam às exigências estabelecidas em lei.
+> § 8º O produtor, o parceiro, o meeiro e o arrendatário rurais e o pescador artesanal, bem como os respectivos cônjuges, que exerçam suas atividades em regime de economia familiar, <span class="g-cond">sem empregados permanentes</span>, contribuirão para a seguridade social mediante a aplicação de uma alíquota sobre o <mark>resultado da comercialização da produção</mark> e farão jus aos benefícios nos termos da lei. (Redação dada pela Emenda Constitucional nº 20, de 1998)
 > § 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, b; e IV do capu t, serão não-cumulativas. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
-> § 15. A contribuição prevista no inciso V do caput poderá ter sua alíquota fixada em lei ordinária. (Incluído pela Emenda Constitucional nº 132, de 2023)
+> § 15. A contribuição prevista no inciso V do caput poderá ter sua alíquota <mark>fixada em lei ordinária</mark>. (Incluído pela Emenda Constitucional nº 132, de 2023)
 > § 16. Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13. (Incluído pela Emenda Constitucional nº 132, de 2023)
-> § 17. A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239. (Incluído pela Emenda Constitucional nº 132, de 2023)
-> § 18. Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda. (Incluído pela Emenda Constitucional nº 132, de 2023)
-> § 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. (Incluído pela Emenda Constitucional nº 132, de 2023)
+> § 17. A contribuição prevista no inciso V do caput <span class="g-cond">não integrará</span> sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239. (Incluído pela Emenda Constitucional nº 132, de 2023)
+> § 18. Lei estabelecerá as hipóteses de <mark>devolução</mark> da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda. (Incluído pela Emenda Constitucional nº 132, de 2023)
+> § 19. A devolução de que trata o § 18 <span class="g-cond">não será computada</span> na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 ^cf195-par
 
@@ -1773,8 +1773,8 @@ cssclasses:
 - **Ponte:** [[P2 - Direito Previdenciário#Salário de contribuição]]
 
 > [!quote]- Texto literal — CF/1988, art. 167, XI (Planalto local, 2026-12-05)
-> Art. 167. São vedados:
-> XI - a utilização dos recursos provenientes das contribuições sociais de que trata o art. 195, I, a, e II, para a realização de despesas distintas do pagamento de benefícios do regime geral de previdência social de que trata o art. 201. (Incluído pela Emenda Constitucional nº 20, de 1998)
+> Art. 167. São <span class="g-cond">vedados</span>:
+> XI - a utilização dos recursos provenientes das contribuições sociais de que trata o art. 195, I, a, e II, para a realização de despesas distintas do <mark>pagamento de benefícios do regime geral</mark> de previdência social de que trata o art. 201. (Incluído pela Emenda Constitucional nº 20, de 1998)
 
 ### Contribuição previdenciária dos segurados: tabela progressiva, contribuinte individual (11% × 20% × 5%), facultativo, segurado especial e cláusula de arrependimento (Lei 8.212/1991, arts. 20, 21 e 25; EC 103/2019)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -1808,12 +1808,12 @@ cssclasses:
 - **Contribuições abaixo do mínimo (`EC 103/2019`, art. 29 e parágrafo único, conferido no Planalto em 14/12/2026):** complementação, utilização de excedente de outra competência ou agrupamento de competências inferiores ao mínimo — **somente dentro do mesmo ano civil**.
 
 > [!quote]- Texto literal: EC 103/2019, art. 28; Lei 8.212/1991, art. 21, §§ 2º a 5º; Lei 8.213/1991, art. 38-A, §§ 4º a 6º (Planalto, conferido em 14/12/2026)
-> **EC 103, art. 28.** Até que lei altere as alíquotas da contribuição de que trata a Lei nº 8.212, de 24 de julho de 1991, devidas pelo segurado empregado, inclusive o doméstico, e pelo trabalhador avulso, estas serão de: I - até 1 (um) salário-mínimo, 7,5% (sete inteiros e cinco décimos por cento); II - acima de 1 (um) salário-mínimo até R$ 2.000,00 (dois mil reais), 9% (nove por cento); III - de R$ 2.000,01 (dois mil reais e um centavo) até R$ 3.000,00 (três mil reais), 12% (doze por cento); e IV - de R$ 3.000,01 (três mil reais e um centavo) até o limite do salário de contribuição, 14% (quatorze por cento). § 1º As alíquotas previstas no caput serão aplicadas de forma progressiva sobre o salário de contribuição do segurado, incidindo cada alíquota sobre a faixa de valores compreendida nos respectivos limites.
-> **Lei 8.212, art. 21, § 2º** No caso de opção pela exclusão do direito ao benefício de aposentadoria por tempo de contribuição, a alíquota de contribuição incidente sobre o limite mínimo mensal do salário de contribuição será de: I - 11% (onze por cento), no caso do segurado contribuinte individual, ressalvado o disposto no inciso II, que trabalhe por conta própria, sem relação de trabalho com empresa ou equiparado e do segurado facultativo, observado o disposto na alínea b do inciso II deste parágrafo; II - 5% (cinco por cento): a) no caso do microempreendedor individual, de que trata o art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006; e b) do segurado facultativo sem renda própria que se dedique exclusivamente ao trabalho doméstico no âmbito de sua residência, desde que pertencente a família de baixa renda.
-> **§ 3º** O segurado que tenha contribuído na forma do § 2º deste artigo e pretenda contar o tempo de contribuição correspondente para fins de obtenção da aposentadoria por tempo de contribuição ou da contagem recíproca do tempo de contribuição a que se refere o art. 94 da Lei nº 8.213, de 24 de julho de 1991, deverá complementar a contribuição mensal mediante recolhimento, sobre o valor correspondente ao limite mínimo mensal do salário-de-contribuição em vigor na competência a ser complementada, da diferença entre o percentual pago e o de 20% (vinte por cento), acrescido dos juros moratórios de que trata o § 3º do art. 5º da Lei nº 9.430, de 27 de dezembro de 1996.
-> **§ 4º** Considera-se de baixa renda, para os fins do disposto na alínea b do inciso II do § 2º deste artigo, a família inscrita no Cadastro Único para Programas Sociais do Governo Federal - CadÚnico cuja renda mensal seja de até 2 (dois) salários mínimos.
-> **§ 5º** A contribuição complementar a que se refere o § 3º deste artigo será exigida a qualquer tempo, sob pena de indeferimento do benefício.
-> **Lei 8.213, art. 38-A, § 4º** A atualização anual de que trata o § 1º deste artigo será feita até 30 de junho do ano subsequente. **§ 5º** É vedada a atualização de que trata o § 1º deste artigo após o prazo de 5 (cinco) anos, contado da data estabelecida no § 4º deste artigo. **§ 6º** Decorrido o prazo de 5 (cinco) anos de que trata o § 5º deste artigo, o segurado especial só poderá computar o período de trabalho rural se efetuados em época própria a comercialização da produção e o recolhimento da contribuição prevista no art. 25 da Lei nº 8.212, de 24 de julho de 1991.
+> **EC 103, art. 28.** Até que lei altere as alíquotas da contribuição de que trata a Lei nº 8.212, de 24 de julho de 1991, devidas pelo segurado empregado, inclusive o doméstico, e pelo trabalhador avulso, estas serão de: I - até 1 (um) salário-mínimo, <span class="g-num">7,5%</span> (sete inteiros e cinco décimos por cento); II - acima de 1 (um) salário-mínimo até R$ 2.000,00 (dois mil reais), <span class="g-num">9%</span> (nove por cento); III - de R$ 2.000,01 (dois mil reais e um centavo) até R$ 3.000,00 (três mil reais), <span class="g-num">12%</span> (doze por cento); e IV - de R$ 3.000,01 (três mil reais e um centavo) até o limite do salário de contribuição, <span class="g-num">14%</span> (quatorze por cento). § 1º As alíquotas previstas no caput serão aplicadas <mark>de forma progressiva</mark> sobre o salário de contribuição do segurado, incidindo cada alíquota sobre a faixa de valores compreendida nos respectivos limites.
+> **Lei 8.212, art. 21, § 2º** No caso de opção pela <mark>exclusão do direito ao benefício de aposentadoria</mark> por tempo de contribuição, a alíquota de contribuição incidente sobre o limite mínimo mensal do salário de contribuição será de: I - <span class="g-num">11% (onze por cento)</span>, no caso do segurado contribuinte individual, ressalvado o disposto no inciso II, que trabalhe por conta própria, sem relação de trabalho com empresa ou equiparado e do segurado facultativo, observado o disposto na alínea b do inciso II deste parágrafo; II - <span class="g-num">5% (cinco por cento)</span>: a) no caso do microempreendedor individual, de que trata o art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006; e b) do segurado facultativo sem renda própria que se <span class="g-cond">dedique exclusivamente</span> ao trabalho doméstico no âmbito de sua residência, desde que pertencente a família de baixa renda.
+> **§ 3º** O segurado que tenha contribuído na forma do § 2º deste artigo e pretenda contar o tempo de contribuição correspondente para fins de obtenção da aposentadoria por tempo de contribuição ou da contagem recíproca do tempo de contribuição a que se refere o art. 94 da Lei nº 8.213, de 24 de julho de 1991, <mark>deverá complementar a contribuição</mark> mensal mediante recolhimento, sobre o valor correspondente ao limite mínimo mensal do salário-de-contribuição em vigor na competência a ser complementada, da diferença entre o percentual pago e o de <span class="g-num">20% (vinte por cento)</span>, acrescido dos juros moratórios de que trata o § 3º do art. 5º da Lei nº 9.430, de 27 de dezembro de 1996.
+> **§ 4º** Considera-se de baixa renda, para os fins do disposto na alínea b do inciso II do § 2º deste artigo, a família inscrita no Cadastro Único para Programas Sociais do Governo Federal - CadÚnico cuja renda mensal seja de até <span class="g-num">2 (dois) salários mínimos</span>.
+> **§ 5º** A contribuição complementar a que se refere o § 3º deste artigo será exigida <span class="g-prazo">a qualquer tempo</span>, sob pena de indeferimento do benefício.
+> **Lei 8.213, art. 38-A, § 4º** A atualização anual de que trata o § 1º deste artigo será feita até <span class="g-prazo">30 de junho do ano subsequente</span>. **§ 5º** É <span class="g-cond">vedada</span> a atualização de que trata o § 1º deste artigo após o prazo de <span class="g-prazo">5 (cinco) anos</span>, contado da data estabelecida no § 4º deste artigo. **§ 6º** Decorrido o prazo de 5 (cinco) anos de que trata o § 5º deste artigo, o segurado especial só poderá computar o período de trabalho rural se efetuados em época própria a comercialização da produção e o recolhimento da contribuição prevista no art. 25 da Lei nº 8.212, de 24 de julho de 1991.
 
 > [!tip]- Lupa didática — Alíquotas do Contribuinte Individual (11% × 20% × 5% × 20% de 20%)
 > **Ideia em uma frase:** o CI paga **20%** quando ninguém paga patronal por ele (conta própria, **empresa imune**, cooperativa de trabalho) e **11%** quando há empresa/cooperativa de produção recolhendo patronal (ou no plano simplificado sobre 1 SM).
@@ -1862,9 +1862,9 @@ cssclasses:
 | **Adicional na cooperativa de trabalho** (tomadora) | **+9% / +7% / +5%** sobre a fatura | — | — | Cooperado exposto |
 
 > [!quote]- Texto literal: Lei 8.212/1991, art. 22, II; Lei 8.213/1991, art. 57, §§ 6º e 7º; RPS, art. 202-A, §§ 1º e 2º (Planalto, conferido em 14/12/2026)
-> **Lei 8.212, art. 22, II** - para o financiamento do benefício previsto nos arts. 57 e 58 da Lei nº 8.213, de 24 de julho de 1991, e daqueles concedidos em razão do grau de incidência de incapacidade laborativa decorrente dos riscos ambientais do trabalho, sobre o total das remunerações pagas ou creditadas, no decorrer do mês, aos segurados empregados e trabalhadores avulsos: a) 1% (um por cento) para as empresas em cuja atividade preponderante o risco de acidentes do trabalho seja considerado leve; b) 2% (dois por cento) para as empresas em cuja atividade preponderante esse risco seja considerado médio; c) 3% (três por cento) para as empresas em cuja atividade preponderante esse risco seja considerado grave.
-> **Lei 8.213, art. 57, § 6º** O benefício previsto neste artigo será financiado com os recursos provenientes da contribuição de que trata o inciso II do art. 22 da Lei nº 8.212, de 24 de julho de 1991, cujas alíquotas serão acrescidas de doze, nove ou seis pontos percentuais, conforme a atividade exercida pelo segurado a serviço da empresa permita a concessão de aposentadoria especial após quinze, vinte ou vinte e cinco anos de contribuição, respectivamente. **§ 7º** O acréscimo de que trata o parágrafo anterior incide exclusivamente sobre a remuneração do segurado sujeito às condições especiais referidas no caput.
-> **RPS, art. 202-A, § 1º** O FAP consiste em multiplicador variável em um intervalo contínuo de cinco décimos a dois inteiros aplicado à respectiva alíquota, considerado o critério de truncamento na quarta casa decimal. **§ 2º** Para fins da redução ou da majoração a que se refere o caput, o desempenho da empresa, individualizada pelo seu CNPJ será discriminado em relação à sua atividade econômica, a partir da criação de índice composto pelos índices de gravidade, de frequência e de custo que pondera os respectivos percentis.
+> **Lei 8.212, art. 22, II** - para o financiamento do benefício previsto nos arts. 57 e 58 da Lei nº 8.213, de 24 de julho de 1991, e daqueles concedidos em razão do grau de incidência de incapacidade laborativa decorrente dos riscos ambientais do trabalho, sobre o total das remunerações pagas ou creditadas, no decorrer do mês, aos segurados empregados e trabalhadores avulsos: a) <span class="g-num">1% (um por cento)</span> para as empresas em cuja <mark>atividade preponderante</mark> o risco de acidentes do trabalho seja considerado leve; b) <span class="g-num">2% (dois por cento)</span> para as empresas em cuja atividade preponderante esse risco seja considerado médio; c) <span class="g-num">3% (três por cento)</span> para as empresas em cuja atividade preponderante esse risco seja considerado grave.
+> **Lei 8.213, art. 57, § 6º** O benefício previsto neste artigo será financiado com os recursos provenientes da contribuição de que trata o inciso II do art. 22 da Lei nº 8.212, de 24 de julho de 1991, cujas alíquotas serão acrescidas de <span class="g-num">doze, nove ou seis pontos percentuais</span>, conforme a atividade exercida pelo segurado a serviço da empresa permita a concessão de aposentadoria especial após <span class="g-prazo">quinze, vinte ou vinte e cinco anos</span> de contribuição, respectivamente. **§ 7º** O acréscimo de que trata o parágrafo anterior incide <span class="g-cond">exclusivamente</span> sobre a remuneração do segurado sujeito às condições especiais referidas no caput.
+> **RPS, art. 202-A, § 1º** O FAP consiste em multiplicador variável em um intervalo contínuo de <span class="g-num">cinco décimos a dois inteiros</span> aplicado à respectiva alíquota, considerado o critério de truncamento na quarta casa decimal. **§ 2º** Para fins da redução ou da majoração a que se refere o caput, o desempenho da empresa, individualizada pelo seu CNPJ será discriminado em relação à sua atividade econômica, a partir da criação de índice composto pelos índices de <mark>gravidade, de frequência e de custo</mark> que pondera os respectivos percentis.
 
 > [!tip]- Lupa didática — GILRAT/SAT × FAP × Adicional Especial (Q18 e Q24 AFRFB 2023 FGV)
 > **Ideia em uma frase:** **GILRAT (1/2/3%)** olha a **CNAE preponderante por estabelecimento** só sobre **empregados e avulsos**; **FAP (0,5–2,0)** calibra o RAT pelo desempenho da empresa; **Adicional (12/9/6%)** incide **só** sobre a remuneração do trabalhador exposto.
@@ -1914,15 +1914,15 @@ cssclasses:
 - ⚠️ **Divergência do PDF (p. 124–125):** o PDF diz que a CPRB vale "até 31 de dezembro de 2027" com as alíquotas cheias. Na lei vigente (Lei 14.973/2024), a **substituição total** acabou em **31/12/2024** (art. 7º, caput) e há uma **reoneração gradual** (art. 9º-A): <mark>2025</mark> = 80% da alíquota da CPRB + 25% dos 20% da folha; <mark>2026</mark> = **60% da CPRB + 50% da folha**; <mark>2027</mark> = 40% da CPRB + 75% da folha; o 13º salário fica fora da parcela da folha nesses anos (§ 1º). A partir de **1º/1/2028** volta a folha integral (as obras de construção civil ainda não encerradas também, art. 9º-B).
 
 > [!quote]- Texto literal: Lei 8.212/1991, arts. 22-A, caput e § 4º, e 25, caput, I, II e § 13; Lei 12.546/2011, art. 9º-A, II (Planalto, vigente)
-> **Lei 8.212, art. 22-A.** A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da comercialização da produção, em substituição às previstas nos incisos I e II do art. 22 desta Lei, é de: I - dois vírgula cinco por cento destinados à Seguridade Social; II - zero vírgula um por cento para o financiamento do benefício previsto nos arts. 57 e 58 da Lei nº 8.213, de 24 de julho de 1991, e daqueles concedidos em razão do grau de incidência de incapacidade para o trabalho decorrente dos riscos ambientais da atividade. (Incluído pela Lei nº 10.256, de 2001)
-> (...) § 4º O disposto neste artigo não se aplica às sociedades cooperativas e às agroindústrias de piscicultura, carcinicultura, suinocultura e avicultura.
+> **Lei 8.212, art. 22-A.** A contribuição devida pela agroindústria, definida, para os efeitos desta Lei, como sendo o produtor rural pessoa jurídica cuja atividade econômica seja a industrialização de produção própria ou de produção própria e adquirida de terceiros, incidente sobre o valor da receita bruta proveniente da comercialização da produção, <mark>em substituição às previstas nos incisos I e II</mark> do art. 22 desta Lei, é de: I - <span class="g-num">dois vírgula cinco por cento</span> destinados à Seguridade Social; II - <span class="g-num">zero vírgula um por cento</span> para o financiamento do benefício previsto nos arts. 57 e 58 da Lei nº 8.213, de 24 de julho de 1991, e daqueles concedidos em razão do grau de incidência de incapacidade para o trabalho decorrente dos riscos ambientais da atividade. (Incluído pela Lei nº 10.256, de 2001)
+> (...) § 4º O disposto neste artigo <span class="g-cond">não se aplica</span> às sociedades cooperativas e às agroindústrias de piscicultura, carcinicultura, suinocultura e avicultura.
 >
-> **Art. 25.** A contribuição do empregador rural pessoa física, em substituição à contribuição de que tratam os incisos I e II do art. 22, e a do segurado especial, referidos, respectivamente, na alínea a do inciso V e no inciso VII do art. 12 desta Lei, destinada à Seguridade Social, é de: (Redação dada pela Lei nº 10.256, de 2001)
-> I - 1,2% (um inteiro e dois décimos por cento) da receita bruta proveniente da comercialização da sua produção; (Redação dada pela Lei nº 13.606, de 2018)
-> II - 0,1% da receita bruta proveniente da comercialização da sua produção para financiamento das prestações por acidente do trabalho.
-> (...) § 13. O produtor rural pessoa física poderá optar por contribuir na forma prevista no caput deste artigo ou na forma dos incisos I e II do caput do art. 22 desta Lei, manifestando sua opção mediante o pagamento da contribuição incidente sobre a folha de salários relativa a janeiro de cada ano, ou à primeira competência subsequente ao início da atividade rural, e será irretratável para todo o ano-calendário.
+> **Art. 25.** A contribuição do empregador rural pessoa física, <mark>em substituição à contribuição</mark> de que tratam os incisos I e II do art. 22, e a do segurado especial, referidos, respectivamente, na alínea a do inciso V e no inciso VII do art. 12 desta Lei, destinada à Seguridade Social, é de: (Redação dada pela Lei nº 10.256, de 2001)
+> I - <span class="g-num">1,2% (um inteiro e dois décimos por cento)</span> da receita bruta proveniente da comercialização da sua produção; (Redação dada pela Lei nº 13.606, de 2018)
+> II - <span class="g-num">0,1%</span> da receita bruta proveniente da comercialização da sua produção para financiamento das prestações por acidente do trabalho.
+> (...) § 13. O produtor rural pessoa física <span class="g-cond">poderá optar</span> por contribuir na forma prevista no caput deste artigo ou na forma dos incisos I e II do caput do art. 22 desta Lei, manifestando sua opção mediante o pagamento da contribuição incidente sobre a folha de salários relativa a janeiro de cada ano, ou à primeira competência subsequente ao início da atividade rural, e será <mark>irretratável para todo o ano-calendário</mark>.
 >
-> **Lei 12.546, art. 9º-A.** Nos exercícios de 2025 a 2027, as empresas referidas nos arts. 7º e 8º desta Lei poderão contribuir sobre o valor da receita bruta, excluídos as vendas canceladas e os descontos incondicionais concedidos, em substituição parcial às contribuições previstas nos incisos I e III do caput do art. 22 da Lei nº 8.212, de 24 de julho de 1991, sendo tributadas de acordo com as seguintes proporções: (Incluído pela Lei nº 14.973, de 2024)
+> **Lei 12.546, art. 9º-A.** Nos exercícios de 2025 a 2027, as empresas referidas nos arts. 7º e 8º desta Lei <span class="g-cond">poderão</span> contribuir sobre o valor da receita bruta, excluídos as vendas canceladas e os descontos incondicionais concedidos, em <mark>substituição parcial</mark> às contribuições previstas nos incisos I e III do caput do art. 22 da Lei nº 8.212, de 24 de julho de 1991, sendo tributadas de acordo com as seguintes proporções: (Incluído pela Lei nº 14.973, de 2024)
 > (...) II – de 1º de janeiro até 31 de dezembro de 2026: a) 60% (sessenta por cento) das alíquotas previstas nos arts. 7º-A e 8º-A desta Lei; e b) 50% (cinquenta por cento) das alíquotas previstas nos incisos I e III do caput do art. 22 da Lei nº 8.212, de 24 de julho de 1991;
 
 > [!tip]- Lupa didática — o que cada regime substitui (e o que sobra)
@@ -1966,14 +1966,14 @@ cssclasses:
 - ⚠️ **Atenção ao texto da LC 150:** o art. 35 da LC 150, no Planalto, **ainda diz "até o dia 7"**. O dia 20 vem da Lei 8.212, art. 30, V (Lei 14.438/2022); o PDF (p. 136) registra que a mudança só produz efeitos a partir do início da arrecadação pelos novos serviços digitais de guia. Na prova, fique com **dia 20** para as contribuições previdenciárias.
 
 > [!quote]- Texto literal: LC 123/2006, arts. 18, § 5º-C, e 18-C, § 1º; Lei 8.212/1991, art. 24 (Planalto, vigente)
-> **LC 123, art. 18, § 5º-C.** Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços seguintes serão tributadas na forma do Anexo IV desta Lei Complementar, hipótese em que não estará incluída no Simples Nacional a contribuição prevista no inciso VI do caput do art. 13 desta Lei Complementar, devendo ela ser recolhida segundo a legislação prevista para os demais contribuintes ou responsáveis: I - construção de imóveis e obras de engenharia em geral, inclusive sob a forma de subempreitada, execução de projetos e serviços de paisagismo, bem como decoração de interiores; (...) VI - serviço de vigilância, limpeza ou conservação. VII - serviços advocatícios. (Incluído pela Lei Complementar nº 147, de 2014)
+> **LC 123, art. 18, § 5º-C.** Sem prejuízo do disposto no § 1º do art. 17 desta Lei Complementar, as atividades de prestação de serviços seguintes serão tributadas na forma do Anexo IV desta Lei Complementar, hipótese em que <span class="g-cond">não estará incluída</span> no Simples Nacional a contribuição prevista no inciso VI do caput do art. 13 desta Lei Complementar, devendo ela ser recolhida segundo a legislação prevista para os demais contribuintes ou responsáveis: I - construção de imóveis e obras de engenharia em geral, inclusive sob a forma de subempreitada, execução de projetos e serviços de paisagismo, bem como decoração de interiores; (...) VI - serviço de <mark>vigilância, limpeza ou conservação</mark>. VII - serviços advocatícios. (Incluído pela Lei Complementar nº 147, de 2014)
 >
-> **LC 123, art. 18-C, § 1º** Na hipótese referida no caput, o MEI: I - deverá reter e recolher a contribuição previdenciária relativa ao segurado a seu serviço na forma da lei, observados prazo e condições estabelecidos pelo CGSN; II - é obrigado a prestar informações relativas ao segurado a seu serviço, na forma estabelecida pelo CGSN; e III - está sujeito ao recolhimento da contribuição de que trata o inciso VI do caput do art. 13, calculada à alíquota de 3% (três por cento) sobre o salário de contribuição previsto no caput, na forma e prazos estabelecidos pelo CGSN.
+> **LC 123, art. 18-C, § 1º** Na hipótese referida no caput, o MEI: I - <span class="g-cond">deverá</span> reter e recolher a contribuição previdenciária relativa ao segurado a seu serviço na forma da lei, observados prazo e condições estabelecidos pelo CGSN; II - é obrigado a prestar informações relativas ao segurado a seu serviço, na forma estabelecida pelo CGSN; e III - está sujeito ao recolhimento da contribuição de que trata o inciso VI do caput do art. 13, calculada à alíquota de <span class="g-num">3% (três por cento)</span> sobre o salário de contribuição previsto no caput, na forma e prazos estabelecidos pelo CGSN.
 >
-> **Lei 8.212, art. 24.** A contribuição do empregador doméstico incidente sobre o salário de contribuição do empregado doméstico a seu serviço é de: (Redação dada pela Lei nº 13.202, de 2015) I - 8% (oito por cento); e II - 0,8% (oito décimos por cento) para o financiamento do seguro contra acidentes de trabalho.
-> Parágrafo único. Presentes os elementos da relação de emprego doméstico, o empregador doméstico não poderá contratar microempreendedor individual de que trata o art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006, sob pena de ficar sujeito a todas as obrigações dela decorrentes, inclusive trabalhistas, tributárias e previdenciárias. (Incluído pela Lei nº 12.470, de 2011)
+> **Lei 8.212, art. 24.** A contribuição do empregador doméstico incidente sobre o salário de contribuição do empregado doméstico a seu serviço é de: (Redação dada pela Lei nº 13.202, de 2015) I - <span class="g-num">8% (oito por cento)</span>; e II - <span class="g-num">0,8% (oito décimos por cento)</span> para o financiamento do seguro contra acidentes de trabalho.
+> Parágrafo único. Presentes os elementos da relação de emprego doméstico, o empregador doméstico <span class="g-cond">não poderá</span> contratar microempreendedor individual de que trata o art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006, sob pena de ficar sujeito a todas as obrigações dela decorrentes, inclusive trabalhistas, tributárias e previdenciárias. (Incluído pela Lei nº 12.470, de 2011)
 >
-> **CF, art. 179.** A União, os Estados, o Distrito Federal e os Municípios dispensarão às microempresas e às empresas de pequeno porte, assim definidas em lei, tratamento jurídico diferenciado, visando a incentivá-las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e creditícias, ou pela eliminação ou redução destas por meio de lei.
+> **CF, art. 179.** A União, os Estados, o Distrito Federal e os Municípios dispensarão às microempresas e às empresas de pequeno porte, assim definidas em lei, <mark>tratamento jurídico diferenciado</mark>, visando a incentivá-las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e creditícias, ou pela eliminação ou redução destas por meio de lei.
 
 > [!tip]- Lupa didática — Anexo IV × Súmula 425/STJ e a base do doméstico
 > **Ideia em uma frase:** a lista do Anexo IV decide **onde** a CPP é paga (fora do DAS); ela não decide se há **retenção de 11%**.
@@ -2022,10 +2022,10 @@ cssclasses:
 - ⚠️ **Divergência do PDF (p. 166):** o PDF transcreve a redação antiga do parágrafo único (**DPVAT**, seguradoras repassam **50%**). No Planalto, a redação vigente é a da **LC 207/2024**: o agente operador do **SPVAT** "poderá repassar" **até 40%**, em percentual fixado por decreto. A **LC 211/2024** não alterou esse parágrafo: no art. 4º, ela revogou a **LC 207/2024** inteira ("Fica revogada a Lei Complementar nº 207, de 16 de maio de 2024"), o que extinguiu o SPVAT. O Planalto continua mostrando o parágrafo único na redação da LC 207 (conferido em 07/12/2026). A revogação da lei alteradora não traz de volta o texto do DPVAT, porque não há repristinação automática (LINDB, art. 2º, § 3º; leitura minha, sem fonte que trate do caso). Na prática, sem SPVAT o repasse ficou sem objeto; em questão de lei seca, o texto é o "até 40%".
 
 > [!quote]- Texto literal: Lei 8.212/1991, art. 27; CF, art. 243, parágrafo único (Planalto, vigente)
-> **Lei 8.212, art. 27.** Constituem outras receitas da Seguridade Social: I - as multas, a atualização monetária e os juros moratórios; II - a remuneração recebida por serviços de arrecadação, fiscalização e cobrança prestados a terceiros; III - as receitas provenientes de prestação de outros serviços e de fornecimento ou arrendamento de bens; IV - as demais receitas patrimoniais, industriais e financeiras; V - as doações, legados, subvenções e outras receitas eventuais; VI - 50% (cinqüenta por cento) dos valores obtidos e aplicados na forma do parágrafo único do art. 243 da Constituição Federal; VII - 40% (quarenta por cento) do resultado dos leilões dos bens apreendidos pelo Departamento da Receita Federal; VIII - outras receitas previstas em legislação específica.
+> **Lei 8.212, art. 27.** Constituem outras receitas da Seguridade Social: I - as <mark>multas, a atualização monetária e os juros moratórios</mark>; II - a remuneração recebida por serviços de arrecadação, fiscalização e cobrança prestados a terceiros; III - as receitas provenientes de prestação de outros serviços e de fornecimento ou arrendamento de bens; IV - as demais receitas patrimoniais, industriais e financeiras; V - as doações, legados, subvenções e outras receitas eventuais; VI - <span class="g-num">50% (cinqüenta por cento)</span> dos valores obtidos e aplicados na forma do parágrafo único do art. 243 da Constituição Federal; VII - <span class="g-num">40% (quarenta por cento)</span> do resultado dos leilões dos bens apreendidos pelo Departamento da Receita Federal; VIII - outras receitas previstas em legislação específica.
 > Parágrafo único. O agente operador do Seguro Obrigatório para Proteção de Vítimas de Acidentes de Trânsito (SPVAT) poderá repassar à Seguridade Social percentual, a ser estabelecido em decreto do Presidente da República, de até 40% (quarenta por cento) do valor total do prêmio recolhido e destinado ao Sistema Único de Saúde (SUS), para custeio da assistência médico-hospitalar dos segurados vitimados em acidentes de trânsito. (Redação dada pela Lei Complementar nº 207, de 2024)
 >
-> **CF, art. 243, parágrafo único.** Todo e qualquer bem de valor econômico apreendido em decorrência do tráfico ilícito de entorpecentes e drogas afins e da exploração de trabalho escravo será confiscado e reverterá a fundo especial com destinação específica, na forma da lei. (Redação dada pela Emenda Constitucional nº 81, de 2014)
+> **CF, art. 243, parágrafo único.** Todo e qualquer bem de valor econômico apreendido em decorrência do tráfico ilícito de entorpecentes e drogas afins e da exploração de trabalho escravo será <mark>confiscado e reverterá a fundo especial</mark> com destinação específica, na forma da lei. (Redação dada pela Emenda Constitucional nº 81, de 2014)
 
 - **Ponte:** [[P2 - Direito Previdenciário#Receitas da Seguridade Social, cobertura de déficit pela União, espécies de contribuições e bases de cálculo (Lei 8.212/1991, arts. 11 e 16; RPS, art. 214)]] (o art. 11, que lista as receitas) · [[P2 - Legislação Tributária Federal#PIS e COFINS]] · [[P2 - Legislação Tributária Federal#CSLL: base constitucional, princípios, contribuintes e imunidades (CF, art. 195, I, c, §§ 6º e 7º; Lei 7.689/1988, arts. 1º, 4º e 6º)]]
 
@@ -2075,19 +2075,19 @@ cssclasses:
 > [!quote]- Texto literal: Lei 8.212/1991, art. 28, I a IV e § 10; RPS (Decreto 3.048/1999), art. 214, IV a VI (Planalto, vigente)
 > **Lei 8.212/1991**
 > Art. 28. Entende-se por salário-de-contribuição:
-> I - para o empregado e trabalhador avulso: a remuneração auferida em uma ou mais empresas, assim entendida a totalidade dos rendimentos pagos, devidos ou creditados a qualquer título, durante o mês, destinados a retribuir o trabalho, qualquer que seja a sua forma, inclusive as gorjetas, os ganhos habituais sob a forma de utilidades e os adiantamentos decorrentes de reajuste salarial, quer pelos serviços efetivamente prestados, quer pelo tempo à disposição do empregador ou tomador de serviços nos termos da lei ou do contrato ou, ainda, de convenção ou acordo coletivo de trabalho ou sentença normativa; (Redação dada pela Lei nº 9.528, de 10.12.97)
-> II - para o empregado doméstico: a remuneração registrada na Carteira de Trabalho e Previdência Social, observadas as normas a serem estabelecidas em regulamento para comprovação do vínculo empregatício e do valor da remuneração;
-> III - para o contribuinte individual: a remuneração auferida em uma ou mais empresas ou pelo exercício de sua atividade por conta própria, durante o mês, observado o limite máximo a que se refere o § 5o; (Redação dada pela Lei nº 9.876, de 1999).
-> IV - para o segurado facultativo: o valor por ele declarado, observado o limite máximo a que se refere o § 5o. (Incluído pela Lei nº 9.876, de 1999).
+> I - para o empregado e trabalhador avulso: a remuneração auferida em uma ou mais empresas, assim entendida a <mark>totalidade dos rendimentos pagos, devidos ou creditados</mark> a qualquer título, durante o mês, destinados a retribuir o trabalho, qualquer que seja a sua forma, inclusive as gorjetas, os ganhos habituais sob a forma de utilidades e os adiantamentos decorrentes de reajuste salarial, quer pelos serviços efetivamente prestados, quer pelo tempo à disposição do empregador ou tomador de serviços nos termos da lei ou do contrato ou, ainda, de convenção ou acordo coletivo de trabalho ou sentença normativa; (Redação dada pela Lei nº 9.528, de 10.12.97)
+> II - para o empregado doméstico: a <mark>remuneração registrada na Carteira de Trabalho</mark> e Previdência Social, observadas as normas a serem estabelecidas em regulamento para comprovação do vínculo empregatício e do valor da remuneração;
+> III - para o contribuinte individual: a remuneração auferida em uma ou mais empresas ou pelo exercício de sua atividade por conta própria, durante o mês, <span class="g-cond">observado o limite máximo</span> a que se refere o § 5o; (Redação dada pela Lei nº 9.876, de 1999).
+> IV - para o segurado facultativo: o <mark>valor por ele declarado</mark>, observado o limite máximo a que se refere o § 5o. (Incluído pela Lei nº 9.876, de 1999).
 > (...)
-> § 10. Considera-se salário-de-contribuição, para o segurado empregado e trabalhador avulso, na condição prevista no § 5º do art. 12, a remuneração efetivamente auferida na entidade sindical ou empresa de origem. (Parágrafo acrescentado pela Lei nº 9.528, de 10.12.97)
+> § 10. Considera-se salário-de-contribuição, para o segurado empregado e trabalhador avulso, na condição prevista no § 5º do art. 12, a <mark>remuneração efetivamente auferida</mark> na entidade sindical ou empresa de origem. (Parágrafo acrescentado pela Lei nº 9.528, de 10.12.97)
 >
 > **Decreto 3.048/1999 (RPS)**
 > Art. 214. Entende-se por salário-de-contribuição:
 > (...)
-> IV - para o dirigente sindical na qualidade de empregado: a remuneração paga, devida ou creditada pela entidade sindical, pela empresa ou por ambas; e
-> V - para o dirigente sindical na qualidade de trabalhador avulso: a remuneração paga, devida ou creditada pela entidade sindical.
-> VI - para o segurado facultativo: o valor por ele declarado, observados os limites a que se referem os §§ 3 e 5; (Incluído pelo Decreto nº 3.265, de 1999)
+> IV - para o dirigente sindical na qualidade de empregado: a remuneração paga, devida ou creditada pela <mark>entidade sindical, pela empresa ou por ambas</mark>; e
+> V - para o dirigente sindical na qualidade de trabalhador avulso: a remuneração paga, devida ou creditada <mark>pela entidade sindical</mark>.
+> VI - para o segurado facultativo: o <mark>valor por ele declarado</mark>, observados os limites a que se referem os §§ 3 e 5; (Incluído pelo Decreto nº 3.265, de 1999)
 
 > [!tip]- Lupa didática — as palavras que a banca troca no inciso I
 > **Ideia em uma frase:** o inciso I é cobrado pela literalidade, e a banca troca uma palavra por vez.
@@ -2121,21 +2121,21 @@ cssclasses:
 > [!quote]- Texto literal: Lei 8.212/1991, art. 28, §§ 1º, 3º a 5º, e art. 29; RPS (Decreto 3.048/1999), art. 214, §§ 1º, 3º e 5º (Planalto, vigente)
 > **Lei 8.212/1991**
 > Art. 28. (...)
-> § 1º Quando a admissão, a dispensa, o afastamento ou a falta do empregado ocorrer no curso do mês, o salário-de-contribuição será proporcional ao número de dias de trabalho efetivo, na forma estabelecida em regulamento.
+> § 1º Quando a admissão, a dispensa, o afastamento ou a falta do empregado ocorrer no curso do mês, o salário-de-contribuição será <mark>proporcional ao número de dias de trabalho efetivo</mark>, na forma estabelecida em regulamento.
 > (...)
-> § 3º O limite mínimo do salário-de-contribuição corresponde ao piso salarial, legal ou normativo, da categoria ou, inexistindo este, ao salário mínimo, tomado no seu valor mensal, diário ou horário, conforme o ajustado e o tempo de trabalho efetivo durante o mês. (Redação dada pela Lei nº 9.528, de 10.12.97)
-> § 4º O limite mínimo do salário-de-contribuição do menor aprendiz corresponde à sua remuneração mínima definida em lei.
+> § 3º O limite mínimo do salário-de-contribuição corresponde ao <mark>piso salarial, legal ou normativo</mark>, da categoria ou, <span class="g-cond">inexistindo</span> este, ao salário mínimo, tomado no seu valor mensal, diário ou horário, conforme o ajustado e o tempo de trabalho efetivo durante o mês. (Redação dada pela Lei nº 9.528, de 10.12.97)
+> § 4º O limite mínimo do salário-de-contribuição do menor aprendiz corresponde à sua <mark>remuneração mínima definida em lei</mark>.
 > § 5º O limite máximo do salário-de-contribuição é de Cr$ 170.000,00 (cento e setenta mil cruzeiros), reajustado a partir da data da entrada em vigor desta Lei, na mesma época e com os mesmos índices que os do reajustamento dos benefícios de prestação continuada da Previdência Social.
 > (...)
 > Art. 29. O salário-base de que trata o inciso III do art. 28 é determinado conforme a seguinte tabela: (Revogado pela Lei nº 9.876, de 1999).
 >
 > **Decreto 3.048/1999 (RPS)**
 > Art. 214. (...)
-> § 1 Quando a admissão, a dispensa, o afastamento ou a falta do empregado, inclusive o doméstico, ocorrer no curso do mês, o salário-de-contribuição será proporcional ao número de dias efetivamente trabalhados, observadas as normas estabelecidas pelo Instituto Nacional do Seguro Social.
+> § 1 Quando a admissão, a dispensa, o afastamento ou a falta do empregado, inclusive o doméstico, ocorrer no curso do mês, o salário-de-contribuição será proporcional ao número de <mark>dias efetivamente trabalhados</mark>, observadas as normas estabelecidas pelo Instituto Nacional do Seguro Social.
 > (...)
 > § 3º O limite mínimo do salário de contribuição corresponde: (Redação dada pelo Decreto nº 10.491, de 2020)
-> I - para os segurados contribuinte individual e facultativo, ao salário-mínimo, tomado no seu valor mensal; e (Redação dada pelo Decreto nº 10.491, de 2020)
-> II - para os segurados empregado, inclusive o doméstico, e trabalhador avulso, ao piso salarial legal ou normativo da categoria ou, inexistindo este, ao salário mínimo, tomado no seu valor mensal, diário ou horário, conforme o ajustado e o tempo de trabalho efetivo durante o mês. (Incluído pelo Decreto nº 3.265, de 1999)
+> I - para os segurados contribuinte individual e facultativo, ao <mark>salário-mínimo, tomado no seu valor mensal</mark>; e (Redação dada pelo Decreto nº 10.491, de 2020)
+> II - para os segurados empregado, inclusive o doméstico, e trabalhador avulso, ao <mark>piso salarial legal ou normativo</mark> da categoria ou, inexistindo este, ao salário mínimo, tomado no seu valor mensal, diário ou horário, conforme o ajustado e o tempo de trabalho efetivo durante o mês. (Incluído pelo Decreto nº 3.265, de 1999)
 > (...)
 > § 5 O valor do limite máximo do salário-de-contribuição será publicado mediante portaria do Ministério da Previdência e Assistência Social, sempre que ocorrer alteração do valor dos benefícios.
 
@@ -2172,21 +2172,21 @@ cssclasses:
 
 > [!quote]- Texto literal: CLT, arts. 457, caput e §§ 1º e 3º, 458, caput e § 3º, e 469, § 3º; Lei 8.212/1991, art. 12, § 4º (Planalto, vigente)
 > **CLT (Decreto-Lei 5.452/1943)**
-> Art. 457 - Compreendem-se na remuneração do empregado, para todos os efeitos legais, além do salário devido e pago diretamente pelo empregador, como contraprestação do serviço, as gorjetas que receber. (Redação dada pela Lei nº 1.999, de 1.10.1953)
-> § 1o Integram o salário a importância fixa estipulada, as gratificações legais e as comissões pagas pelo empregador. (Redação dada pela Lei nº 13.467, de 2017)
+> Art. 457 - Compreendem-se na remuneração do empregado, para todos os efeitos legais, além do salário devido e pago diretamente pelo empregador, como contraprestação do serviço, <mark>as gorjetas que receber</mark>. (Redação dada pela Lei nº 1.999, de 1.10.1953)
+> § 1o Integram o salário a importância fixa estipulada, as <mark>gratificações legais e as comissões</mark> pagas pelo empregador. (Redação dada pela Lei nº 13.467, de 2017)
 > (...)
-> § 3º Considera-se gorjeta não só a importância espontaneamente dada pelo cliente ao empregado, como também o valor cobrado pela empresa, como serviço ou adicional, a qualquer título, e destinado à distribuição aos empregados. (Redação dada pela Lei nº 13.419, de 2017)
+> § 3º Considera-se gorjeta não só a importância espontaneamente dada pelo cliente ao empregado, como também o valor cobrado pela empresa, como serviço ou adicional, a qualquer título, e <mark>destinado à distribuição aos empregados</mark>. (Redação dada pela Lei nº 13.419, de 2017)
 >
-> Art. 458 - Além do pagamento em dinheiro, compreende-se no salário, para todos os efeitos legais, a alimentação, habitação, vestuário ou outras prestações "in natura" que a empresa, por fôrça do contrato ou do costume, fornecer habitualmente ao empregado. Em caso algum será permitido o pagamento com bebidas alcoólicas ou drogas nocivas. (Redação dada pelo Decreto-lei nº 229, de 28.2.1967)
+> Art. 458 - Além do pagamento em dinheiro, compreende-se no salário, para todos os efeitos legais, a alimentação, habitação, vestuário ou outras prestações "in natura" que a empresa, por fôrça do contrato ou do costume, fornecer <mark>habitualmente</mark> ao empregado. <span class="g-cond">Em caso algum</span> será permitido o pagamento com bebidas alcoólicas ou drogas nocivas. (Redação dada pelo Decreto-lei nº 229, de 28.2.1967)
 > (...)
-> § 3º - A habitação e a alimentação fornecidas como salário-utilidade deverão atender aos fins a que se destinam e não poderão exceder, respectivamente, a 25% (vinte e cinco por cento) e 20% (vinte por cento) do salário-contratual. (Incluído pela Lei nº 8.860, de 24.3.1994)
+> § 3º - A habitação e a alimentação fornecidas como salário-utilidade deverão atender aos fins a que se destinam e não poderão exceder, respectivamente, a <span class="g-num">25% (vinte e cinco por cento)</span> e <span class="g-num">20% (vinte por cento)</span> do salário-contratual. (Incluído pela Lei nº 8.860, de 24.3.1994)
 >
 > Art. 469 - (...)
-> § 3º - Em caso de necessidade de serviço o empregador poderá transferir o empregado para localidade diversa da que resultar do contrato, não obstante as restrições do artigo anterior, mas, nesse caso, ficará obrigado a um pagamento suplementar, nunca inferior a 25% (vinte e cinco por cento) dos salários que o empregado percebia naquela localidade, enquanto durar essa situação. (Parágrafo incluído pela Lei nº 6.203, de 17.4.1975)
+> § 3º - Em caso de necessidade de serviço o empregador poderá transferir o empregado para localidade diversa da que resultar do contrato, não obstante as restrições do artigo anterior, mas, nesse caso, ficará obrigado a um pagamento suplementar, nunca inferior a <span class="g-num">25% (vinte e cinco por cento)</span> dos salários que o empregado percebia naquela localidade, <span class="g-cond">enquanto durar</span> essa situação. (Parágrafo incluído pela Lei nº 6.203, de 17.4.1975)
 >
 > **Lei 8.212/1991**
 > Art. 12. (...)
-> § 4º O aposentado pelo Regime Geral de Previdência Social-RGPS que estiver exercendo ou que voltar a exercer atividade abrangida por este Regime é segurado obrigatório em relação a essa atividade, ficando sujeito às contribuições de que trata esta Lei, para fins de custeio da Seguridade Social. (Incluído pela Lei nº 9.032, de 28.4.95).
+> § 4º O aposentado pelo Regime Geral de Previdência Social-RGPS que estiver exercendo ou que voltar a exercer atividade abrangida por este Regime é <mark>segurado obrigatório em relação a essa atividade</mark>, ficando sujeito às contribuições de que trata esta Lei, para fins de custeio da Seguridade Social. (Incluído pela Lei nº 9.032, de 28.4.95).
 
 > [!tip]- Lupa didática — o teste das duas perguntas
 > **Ideia em uma frase:** antes de decorar a lista, faça duas perguntas à verba: ela **retribui o trabalho**? Ela está no **rol do § 9º**?
@@ -2226,14 +2226,14 @@ cssclasses:
 > Art. 28. (...)
 > § 2º O salário-maternidade é considerado salário-de-contribuição.
 > (...)
-> § 7º O décimo-terceiro salário (gratificação natalina) integra o salário-de-contribuição, exceto para o cálculo de benefício, na forma estabelecida em regulamento. (Redação dada pela Lei n° 8.870, de 15.4.94)
+> § 7º O décimo-terceiro salário (gratificação natalina) <mark>integra o salário-de-contribuição</mark>, <span class="g-cond">exceto</span> para o cálculo de benefício, na forma estabelecida em regulamento. (Redação dada pela Lei n° 8.870, de 15.4.94)
 >
 > **Decreto 3.048/1999 (RPS)**
 > Art. 214. (...)
-> § 4 A remuneração adicional de férias de que trata o inciso XVII do art. 7 da Constituição Federal integra o salário-de-contribuição.
+> § 4 A remuneração adicional de férias de que trata o inciso XVII do art. 7 da Constituição Federal <mark>integra o salário-de-contribuição</mark>.
 > (...)
-> § 6 A gratificação natalina - décimo terceiro salário - integra o salário-de-contribuição, exceto para o cálculo do salário-de-benefício, sendo devida a contribuição quando do pagamento ou crédito da última parcela ou na rescisão do contrato de trabalho.
-> § 7 A contribuição de que trata o § 6 incidirá sobre o valor bruto da gratificação, sem compensação dos adiantamentos pagos, mediante aplicação, em separado, da tabela de que trata o art. 198 e observadas as normas estabelecidas pelo Instituto Nacional do Seguro Social.
+> § 6 A gratificação natalina - décimo terceiro salário - integra o salário-de-contribuição, <span class="g-cond">exceto</span> para o cálculo do salário-de-benefício, sendo devida a contribuição quando do <mark>pagamento ou crédito da última parcela</mark> ou na rescisão do contrato de trabalho.
+> § 7 A contribuição de que trata o § 6 incidirá sobre o <mark>valor bruto</mark> da gratificação, sem compensação dos adiantamentos pagos, mediante aplicação, em separado, da tabela de que trata o art. 198 e observadas as normas estabelecidas pelo Instituto Nacional do Seguro Social.
 >
 > **Lei 13.189/2015**
 > Art. 9º A compensação pecuniária integra as parcelas remuneratórias para efeito do disposto no inciso I do art. 22 e no § 8º do art. 28 da Lei nº 8.212, de 24 de julho de 1991, e do disposto no art. 15 da Lei nº 8.036, de 11 de maio de 1990.
@@ -2282,19 +2282,19 @@ cssclasses:
 
 > [!quote]- Texto literal: Lei 8.212/1991, art. 28, § 9º, caput e alíneas "a" a "e" (Planalto, vigente)
 > § 9º Não integram o salário-de-contribuição para os fins desta Lei, exclusivamente: (Redação dada pela Lei nº 9.528, de 10.12.97)
-> a) os benefícios da previdência social, nos termos e limites legais, salvo o salário-maternidade; (Redação dada pela Lei nº 9.528, de 10.12.97).
-> b) as ajudas de custo e o adicional mensal recebidos pelo aeronauta nos termos da Lei nº 5.929, de 30 de outubro de 1973;
-> c) a parcela "in natura" recebida de acordo com os programas de alimentação aprovados pelo Ministério do Trabalho e da Previdência Social, nos termos da Lei nº 6.321, de 14 de abril de 1976;
-> d) as importâncias recebidas a título de férias indenizadas e respectivo adicional constitucional, inclusive o valor correspondente à dobra da remuneração de férias de que trata o art. 137 da Consolidação das Leis do Trabalho-CLT; (Redação dada pela Lei nº 9.528, de 10.12.97).
+> a) os benefícios da previdência social, nos termos e limites legais, <span class="g-cond">salvo</span> o salário-maternidade; (Redação dada pela Lei nº 9.528, de 10.12.97).
+> b) as ajudas de custo e o adicional mensal recebidos pelo <mark>aeronauta</mark> nos termos da Lei nº 5.929, de 30 de outubro de 1973;
+> c) a parcela <mark>"in natura"</mark> recebida de acordo com os programas de alimentação aprovados pelo Ministério do Trabalho e da Previdência Social, nos termos da Lei nº 6.321, de 14 de abril de 1976;
+> d) as importâncias recebidas a título de <mark>férias indenizadas</mark> e respectivo adicional constitucional, inclusive o valor correspondente à dobra da remuneração de férias de que trata o art. 137 da Consolidação das Leis do Trabalho-CLT; (Redação dada pela Lei nº 9.528, de 10.12.97).
 > e) as importâncias: (Redação dada pela Lei nº 9.528, de 1997)
 > 1. previstas no inciso I do art. 10 do Ato das Disposições Constitucionais Transitórias; (Incluído pela Lei nº 9.528, de 1997)
 > 2. relativas à indenização por tempo de serviço, anterior a 5 de outubro de 1988, do empregado não optante pelo Fundo de Garantia do Tempo de Serviço-FGTS; (Incluído pela Lei nº 9.528, de 1997)
 > 3. recebidas a título da indenização de que trata o art. 479 da CLT; (Incluído pela Lei nº 9.528, de 1997)
 > 4. recebidas a título da indenização de que trata o art. 14 da Lei nº 5.889, de 8 de junho de 1973; (Incluído pela Lei nº 9.528, de 1997)
-> 5. recebidas a título de incentivo à demissão; (Incluído pela Lei nº 9.528, de 1997)
-> 6. recebidas a título de abono de férias na forma dos arts. 143 e 144 da CLT; (Incluído pela Lei nº 9.711, de 1998).
-> 7. recebidas a título de ganhos eventuais e os abonos expressamente desvinculados do salário; (Incluído pela Lei nº 9.711, de 1998).
-> 8. recebidas a título de licença-prêmio indenizada; (Incluído pela Lei nº 9.711, de 1998).
+> 5. recebidas a título de <mark>incentivo à demissão</mark>; (Incluído pela Lei nº 9.528, de 1997)
+> 6. recebidas a título de <mark>abono de férias</mark> na forma dos arts. 143 e 144 da CLT; (Incluído pela Lei nº 9.711, de 1998).
+> 7. recebidas a título de ganhos eventuais e os abonos <mark>expressamente desvinculados do salário</mark>; (Incluído pela Lei nº 9.711, de 1998).
+> 8. recebidas a título de <mark>licença-prêmio indenizada</mark>; (Incluído pela Lei nº 9.711, de 1998).
 > 9. recebidas a título da indenização de que trata o art. 9 da Lei n 7.238, de 29 de outubro de 1984; (Incluído pela Lei nº 9.711, de 1998).
 
 > [!tip]- Lupa didática — "indenizada" é a palavra que salva
@@ -2341,30 +2341,30 @@ cssclasses:
 
 > [!quote]- Texto literal: Lei 8.212/1991, art. 28, § 9º, "f" a "l"; Lei 7.418/1985, arts. 2º e 4º, parágrafo único; Lei 10.101/2000, art. 2º, §§ 8º e 9º, e art. 3º, caput e § 2º (Planalto, vigente)
 > **Lei 8.212/1991, art. 28, § 9º**
-> f) a parcela recebida a título de vale-transporte, na forma da legislação própria;
-> g) a ajuda de custo, em parcela única, recebida exclusivamente em decorrência de mudança de local de trabalho do empregado, na forma do art. 470 da CLT; (Redação dada pela Lei nº 9.528, de 10.12.97).
-> h) as diárias para viagens; (Redação dada pela Lei nº 13.467, de 2017)
-> i) a importância recebida a título de bolsa de complementação educacional de estagiário, quando paga nos termos da Lei nº 6.494, de 7 de dezembro de 1977;
-> j) a participação nos lucros ou resultados da empresa, quando paga ou creditada de acordo com lei específica;
+> f) a parcela recebida a título de vale-transporte, <mark>na forma da legislação própria</mark>;
+> g) a ajuda de custo, <mark>em parcela única</mark>, recebida exclusivamente em decorrência de mudança de local de trabalho do empregado, na forma do art. 470 da CLT; (Redação dada pela Lei nº 9.528, de 10.12.97).
+> h) as <mark>diárias para viagens</mark>; (Redação dada pela Lei nº 13.467, de 2017)
+> i) a importância recebida a título de <mark>bolsa de complementação educacional</mark> de estagiário, quando paga nos termos da Lei nº 6.494, de 7 de dezembro de 1977;
+> j) a participação nos lucros ou resultados da empresa, quando paga ou creditada <mark>de acordo com lei específica</mark>;
 > l) o abono do Programa de Integração Social-PIS e do Programa de Assistência ao Servidor Público-PASEP; (Incluída pela Lei nº 9.528, de 10.12.97)
 >
 > **Lei 7.418/1985**
 > Art. 2º - O Vale-Transporte, concedido nas condições e limites definidos, nesta Lei, no que se refere à contribuição do empregador: (Renumerado do art . 3º, pela Lei 7.619, de 30.9.1987)
-> a) não tem natureza salarial, nem se incorpora à remuneração para quaisquer efeitos;
-> b) não constitui base de incidência de contribuição previdenciária ou de Fundo de Garantia por Tempo de Serviço;
+> a) <span class="g-cond">não tem</span> natureza salarial, nem se incorpora à remuneração para quaisquer efeitos;
+> b) <mark>não constitui base de incidência</mark> de contribuição previdenciária ou de Fundo de Garantia por Tempo de Serviço;
 > c) não se configura como rendimento tributável do trabalhador.
 > (...)
-> Art. 4º (...) Parágrafo único - O empregador participará dos gastos de deslocamento do trabalhador com a ajuda de custo equivalente à parcela que exceder a 6% (seis por cento) de seu salário básico.
+> Art. 4º (...) Parágrafo único - O empregador participará dos gastos de deslocamento do trabalhador com a ajuda de custo equivalente à parcela que exceder a <span class="g-num">6% (seis por cento)</span> de seu salário básico.
 >
 > **Lei 10.101/2000**
 > Art. 2º (...)
-> § 8º A inobservância à periodicidade estabelecida no § 2º do art. 3º desta Lei invalida exclusivamente os pagamentos feitos em desacordo com a norma, assim entendidos: (Incluído pela Lei nº 14.020, de 2020)
+> § 8º A inobservância à periodicidade estabelecida no § 2º do art. 3º desta Lei <mark>invalida exclusivamente os pagamentos</mark> feitos em desacordo com a norma, assim entendidos: (Incluído pela Lei nº 14.020, de 2020)
 > I - os pagamentos excedentes ao segundo, feitos a um mesmo empregado, no mesmo ano civil; e (Incluído pela Lei nº 14.020, de 2020)
 > II - os pagamentos efetuados a um mesmo empregado, em periodicidade inferior a 1 (um) trimestre civil do pagamento anterior. (Incluído pela Lei nº 14.020, de 2020)
-> § 9º Na hipótese do inciso II do § 8º deste artigo, mantém-se a validade dos demais pagamentos. (Incluído pela Lei nº 14.020, de 2020)
-> Art. 3o A participação de que trata o art. 2o não substitui ou complementa a remuneração devida a qualquer empregado, nem constitui base de incidência de qualquer encargo trabalhista, não se lhe aplicando o princípio da habitualidade.
+> § 9º Na hipótese do inciso II do § 8º deste artigo, mantém-se a <mark>validade dos demais pagamentos</mark>. (Incluído pela Lei nº 14.020, de 2020)
+> Art. 3o A participação de que trata o art. 2o <span class="g-cond">não substitui ou complementa</span> a remuneração devida a qualquer empregado, nem constitui base de incidência de qualquer encargo trabalhista, não se lhe aplicando o princípio da habitualidade.
 > (...)
-> § 2o É vedado o pagamento de qualquer antecipação ou distribuição de valores a título de participação nos lucros ou resultados da empresa em mais de 2 (duas) vezes no mesmo ano civil e em periodicidade inferior a 1 (um) trimestre civil. (Redação dada pela Lei nº 12.832, de 2013) (Produção de efeito)
+> § 2o É vedado o pagamento de qualquer antecipação ou distribuição de valores a título de participação nos lucros ou resultados da empresa em mais de <span class="g-num">2 (duas) vezes</span> no mesmo ano civil e em periodicidade inferior a <span class="g-prazo">1 (um) trimestre civil</span>. (Redação dada pela Lei nº 12.832, de 2013) (Produção de efeito)
 
 > [!tip]- Lupa didática — a condição que a banca tira do enunciado
 > **Ideia em uma frase:** quase toda alínea daqui vem com uma **condição**; a banca a remove ou a troca, e o item fica errado.
@@ -2411,37 +2411,37 @@ cssclasses:
 
 > [!quote]- Texto literal: Lei 8.212/1991, art. 28, § 9º, "m" a "aa"; RPS, art. 214, § 9º, XXIV e XXV; CLT, art. 457, §§ 2º e 4º; Lei 14.457/2022, art. 4º (Planalto, vigente)
 > **Lei 8.212/1991, art. 28, § 9º**
-> m) os valores correspondentes a transporte, alimentação e habitação fornecidos pela empresa ao empregado contratado para trabalhar em localidade distante da de sua residência, em canteiro de obras ou local que, por força da atividade, exija deslocamento e estada, observadas as normas de proteção estabelecidas pelo Ministério do Trabalho; (Incluída pela Lei nº 9.528, de 10.12.97)
-> n) a importância paga ao empregado a título de complementação ao valor do auxílio-doença, desde que este direito seja extensivo à totalidade dos empregados da empresa; (Incluída pela Lei nº 9.528, de 10.12.97)
+> m) os valores correspondentes a transporte, alimentação e habitação fornecidos pela empresa ao empregado contratado para trabalhar em <mark>localidade distante</mark> da de sua residência, em canteiro de obras ou local que, por força da atividade, exija deslocamento e estada, observadas as normas de proteção estabelecidas pelo Ministério do Trabalho; (Incluída pela Lei nº 9.528, de 10.12.97)
+> n) a importância paga ao empregado a título de complementação ao valor do auxílio-doença, desde que este direito seja extensivo à <mark>totalidade dos empregados</mark> da empresa; (Incluída pela Lei nº 9.528, de 10.12.97)
 > o) as parcelas destinadas à assistência ao trabalhador da agroindústria canavieira, de que trata o art. 36 da Lei nº 4.870, de 1º de dezembro de 1965; (Incluída pela Lei nº 9.528, de 10.12.97).
-> p) o valor das contribuições efetivamente pago pela pessoa jurídica relativo a programa de previdência complementar, aberto ou fechado, desde que disponível à totalidade de seus empregados e dirigentes, observados, no que couber, os arts. 9º e 468 da CLT; (Incluída pela Lei nº 9.528, de 10.12.97)
+> p) o valor das contribuições efetivamente pago pela pessoa jurídica relativo a programa de previdência complementar, aberto ou fechado, desde que <mark>disponível à totalidade</mark> de seus empregados e dirigentes, observados, no que couber, os arts. 9º e 468 da CLT; (Incluída pela Lei nº 9.528, de 10.12.97)
 > q) o valor relativo à assistência prestada por serviço médico ou odontológico, próprio da empresa ou por ela conveniado, inclusive o reembolso de despesas com medicamentos, óculos, aparelhos ortopédicos, próteses, órteses, despesas médico-hospitalares e outras similares; (Redação dada pela Lei nº 13.467, de 2017)
-> r) o valor correspondente a vestuários, equipamentos e outros acessórios fornecidos ao empregado e utilizados no local do trabalho para prestação dos respectivos serviços; (Incluída pela Lei nº 9.528, de 10.12.97)
+> r) o valor correspondente a vestuários, equipamentos e outros acessórios fornecidos ao empregado e <mark>utilizados no local do trabalho</mark> para prestação dos respectivos serviços; (Incluída pela Lei nº 9.528, de 10.12.97)
 > s) o ressarcimento de despesas pelo uso de veículo do empregado e o reembolso creche pago em conformidade com a legislação trabalhista, observado o limite máximo de seis anos de idade, quando devidamente comprovadas as despesas realizadas; (Incluída pela Lei nº 9.528, de 10.12.97) (Vide Medida Provisória nº 1.116, de 2022)
-> t) o valor relativo a plano educacional, ou bolsa de estudo, que vise à educação básica de empregados e seus dependentes e, desde que vinculada às atividades desenvolvidas pela empresa, à educação profissional e tecnológica de empregados, nos termos da Lei nº 9.394, de 20 de dezembro de 1996, e: (Redação dada pela Lei nº 12.513, de 2011)
-> 1. não seja utilizado em substituição de parcela salarial; e (Incluído pela Lei nº 12.513, de 2011)
-> 2. o valor mensal do plano educacional ou bolsa de estudo, considerado individualmente, não ultrapasse 5% (cinco por cento) da remuneração do segurado a que se destina ou o valor correspondente a uma vez e meia o valor do limite mínimo mensal do salário-de-contribuição, o que for maior; (Incluído pela Lei nº 12.513, de 2011)
-> u) a importância recebida a título de bolsa de aprendizagem garantida ao adolescente até quatorze anos de idade, de acordo com o disposto no art. 64 da Lei nº 8.069, de 13 de julho de 1990; (Incluída pela Lei nº 9.528, de 10.12.97)
+> t) o valor relativo a plano educacional, ou bolsa de estudo, que vise à <mark>educação básica</mark> de empregados e seus dependentes e, desde que vinculada às atividades desenvolvidas pela empresa, à educação profissional e tecnológica de empregados, nos termos da Lei nº 9.394, de 20 de dezembro de 1996, e: (Redação dada pela Lei nº 12.513, de 2011)
+> 1. <span class="g-cond">não seja</span> utilizado em substituição de parcela salarial; e (Incluído pela Lei nº 12.513, de 2011)
+> 2. o valor mensal do plano educacional ou bolsa de estudo, considerado individualmente, não ultrapasse <span class="g-num">5% (cinco por cento)</span> da remuneração do segurado a que se destina ou o valor correspondente a <span class="g-num">uma vez e meia</span> o valor do limite mínimo mensal do salário-de-contribuição, <span class="g-cond">o que for maior</span>; (Incluído pela Lei nº 12.513, de 2011)
+> u) a importância recebida a título de bolsa de aprendizagem garantida ao adolescente até <span class="g-prazo">quatorze anos</span> de idade, de acordo com o disposto no art. 64 da Lei nº 8.069, de 13 de julho de 1990; (Incluída pela Lei nº 9.528, de 10.12.97)
 > v) os valores recebidos em decorrência da cessão de direitos autorais; (Incluída pela Lei nº 9.528, de 10.12.97)
 > x) o valor da multa prevista no § 8º do art. 477 da CLT. (Incluída pela Lei nº 9.528, de 10.12.97)
 > y) o valor correspondente ao vale-cultura. (Incluído pela Lei nº 12.761, de 2012)
-> z) os prêmios e os abonos. (Incluído pela Lei nº 13.467, de 2017)
+> z) <mark>os prêmios e os abonos</mark>. (Incluído pela Lei nº 13.467, de 2017)
 > aa) os valores recebidos a título de bolsa-atleta, em conformidade com a Lei no 10.891, de 9 de julho de 2004. (Incluído pela Lei nº 13.756, de 2018)
 >
 > **Decreto 3.048/1999 (RPS), art. 214, § 9º**
-> XXIV - o reembolso babá, limitado ao menor salário-de-contribuição mensal e condicionado à comprovação do registro na Carteira de Trabalho e Previdência Social da empregada, do pagamento da remuneração e do recolhimento da contribuição previdenciária, pago em conformidade com a legislação trabalhista, observado o limite máximo de seis anos de idade da criança; e (Incluído pelo Decreto nº 3.265, de 1999)
-> XXV - o valor das contribuições efetivamente pago pela pessoa jurídica relativo a prêmio de seguro de vida em grupo, desde que previsto em acordo ou convenção coletiva de trabalho e disponível à totalidade de seus empregados e dirigentes, observados, no que couber, os arts. 9o e 468 da Consolidação das Leis do Trabalho. (Incluído pelo Decreto nº 3.265, de 1999)
+> XXIV - o reembolso babá, limitado ao <span class="g-num">menor salário-de-contribuição mensal</span> e <span class="g-cond">condicionado</span> à comprovação do registro na Carteira de Trabalho e Previdência Social da empregada, do pagamento da remuneração e do recolhimento da contribuição previdenciária, pago em conformidade com a legislação trabalhista, observado o limite máximo de seis anos de idade da criança; e (Incluído pelo Decreto nº 3.265, de 1999)
+> XXV - o valor das contribuições efetivamente pago pela pessoa jurídica relativo a prêmio de seguro de vida em grupo, <span class="g-cond">desde que</span> previsto em <mark>acordo ou convenção coletiva</mark> de trabalho e disponível à totalidade de seus empregados e dirigentes, observados, no que couber, os arts. 9o e 468 da Consolidação das Leis do Trabalho. (Incluído pelo Decreto nº 3.265, de 1999)
 >
 > **CLT, art. 457**
-> § 2o As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio-alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário. (Redação dada pela Lei nº 13.467, de 2017)
+> § 2o As importâncias, <span class="g-cond">ainda que habituais</span>, pagas a título de ajuda de custo, auxílio-alimentação, <span class="g-cond">vedado</span> seu pagamento em dinheiro, diárias para viagem, prêmios e abonos <mark>não integram a remuneração</mark> do empregado, não se incorporam ao contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário. (Redação dada pela Lei nº 13.467, de 2017)
 > (...)
-> § 4o Consideram-se prêmios as liberalidades concedidas pelo empregador em forma de bens, serviços ou valor em dinheiro a empregado ou a grupo de empregados, em razão de desempenho superior ao ordinariamente esperado no exercício de suas atividades. (Redação dada pela Lei nº 13.467, de 2017)
+> § 4o Consideram-se prêmios as liberalidades concedidas pelo empregador em forma de bens, serviços ou valor em dinheiro a empregado ou a grupo de empregados, em razão de <mark>desempenho superior ao ordinariamente esperado</mark> no exercício de suas atividades. (Redação dada pela Lei nº 13.467, de 2017)
 >
 > **Lei 14.457/2022**
 > Art. 4º Os valores pagos a título de reembolso-creche:
-> I - não possuem natureza salarial;
+> I - <mark>não possuem natureza salarial</mark>;
 > II - não se incorporam à remuneração para quaisquer efeitos;
-> III - não constituem base de incidência de contribuição previdenciária ou do Fundo de Garantia do Tempo de Serviço (FGTS); e
+> III - <mark>não constituem base de incidência</mark> de contribuição previdenciária ou do Fundo de Garantia do Tempo de Serviço (FGTS); e
 > IV - não configuram rendimento tributável da empregada ou do empregado.
 
 > [!tip]- Lupa didática — "para todos" ou "para qualquer um"
@@ -2479,28 +2479,28 @@ cssclasses:
 > [!quote]- Texto literal: Lei 8.212/1991, art. 22, § 13; RPS, art. 214, § 9º, V, "h" e "l", VI, e § 10; Lei 8.213/1991, art. 60, § 3º; CLT, art. 71, § 4º (Planalto, vigente)
 > **Lei 8.212/1991**
 > Art. 22. (...)
-> § 13. Não se considera como remuneração direta ou indireta, para os efeitos desta Lei, os valores despendidos pelas entidades religiosas e instituições de ensino vocacional com ministro de confissão religiosa, membros de instituto de vida consagrada, de congregação ou de ordem religiosa em face do seu mister religioso ou para sua subsistência desde que fornecidos em condições que independam da natureza e da quantidade do trabalho executado. (Incluído pela Lei nº 10.170, de 2000).
+> § 13. Não se considera como remuneração direta ou indireta, para os efeitos desta Lei, os valores despendidos pelas entidades religiosas e instituições de ensino vocacional com ministro de confissão religiosa, membros de instituto de vida consagrada, de congregação ou de ordem religiosa em face do seu mister religioso ou para sua subsistência <span class="g-cond">desde que</span> fornecidos em condições que <mark>independam da natureza e da quantidade</mark> do trabalho executado. (Incluído pela Lei nº 10.170, de 2000).
 >
 > **Decreto 3.048/1999 (RPS), art. 214**
 > § 9 Não integram o salário-de-contribuição, exclusivamente:
 > (...)
 > V - as importâncias recebidas a título de:
 > (...)
-> h) indenizações previstas nos arts. 496 e 497 da Consolidação das Leis do Trabalho;
+> h) <mark>indenizações</mark> previstas nos arts. 496 e 497 da Consolidação das Leis do Trabalho;
 > (...)
-> l) outras indenizações, desde que expressamente previstas em lei; e (Redação dada pelo Decreto nº 10.410, de 2020)
+> l) outras indenizações, <span class="g-cond">desde que</span> expressamente previstas em lei; e (Redação dada pelo Decreto nº 10.410, de 2020)
 > (...)
-> VI - a parcela recebida a título de vale-transporte, ainda que paga em dinheiro, na forma da legislação própria; (Redação dada pelo Decreto nº 10.410, de 2020)
+> VI - a parcela recebida a título de vale-transporte, <span class="g-cond">ainda que</span> paga em dinheiro, na forma da legislação própria; (Redação dada pelo Decreto nº 10.410, de 2020)
 > (...)
-> § 10. As parcelas referidas no parágrafo anterior, quando pagas ou creditadas em desacordo com a legislação pertinente, integram o salário-de-contribuição para todos os fins e efeitos, sem prejuízo da aplicação das cominações legais cabíveis.
+> § 10. As parcelas referidas no parágrafo anterior, quando pagas ou creditadas <span class="g-cond">em desacordo</span> com a legislação pertinente, <mark>integram o salário-de-contribuição</mark> para todos os fins e efeitos, sem prejuízo da aplicação das cominações legais cabíveis.
 >
 > **Lei 8.213/1991**
 > Art. 60. (...)
-> § 3o Durante os primeiros quinze dias consecutivos ao do afastamento da atividade por motivo de doença, incumbirá à empresa pagar ao segurado empregado o seu salário integral. (Redação Dada pela Lei nº 9.876, de 26.11.99)
+> § 3o Durante os primeiros <span class="g-prazo">quinze dias</span> consecutivos ao do afastamento da atividade por motivo de doença, incumbirá à <span class="g-comp">empresa</span> pagar ao segurado empregado o seu salário integral. (Redação Dada pela Lei nº 9.876, de 26.11.99)
 >
 > **CLT**
 > Art. 71. (...)
-> § 4o A não concessão ou a concessão parcial do intervalo intrajornada mínimo, para repouso e alimentação, a empregados urbanos e rurais, implica o pagamento, de natureza indenizatória, apenas do período suprimido, com acréscimo de 50% (cinquenta por cento) sobre o valor da remuneração da hora normal de trabalho. (Redação dada pela Lei nº 13.467, de 2017) (Vigência)
+> § 4o A não concessão ou a concessão parcial do intervalo intrajornada mínimo, para repouso e alimentação, a empregados urbanos e rurais, implica o pagamento, de <mark>natureza indenizatória</mark>, <span class="g-cond">apenas</span> do período suprimido, com acréscimo de <span class="g-num">50% (cinquenta por cento)</span> sobre o valor da remuneração da hora normal de trabalho. (Redação dada pela Lei nº 13.467, de 2017) (Vigência)
 
 > [!tip]- Lupa didática — lei × jurisprudência: o que a banca pergunta
 > **Ideia em uma frase:** em quatro verbas a resposta muda conforme o comando ("nos termos da lei" × "segundo o STJ"); veja qual fonte o enunciado pede.
@@ -2637,10 +2637,10 @@ cssclasses:
 ![[P2 - Legislação Aduaneira#^ra-746]]
 
 > [!quote]- Texto literal — Lei 9.430/1996, art. 61 (Planalto)
-> Art. 61. Os débitos para com a União, decorrentes de tributos e contribuições administrados pela Secretaria da Receita Federal, cujos fatos geradores ocorrerem a partir de 1º de janeiro de 1997, não pagos nos prazos previstos na legislação específica, serão acrescidos de multa de mora, calculada à taxa de trinta e três centésimos por cento, por dia de atraso. (Vide Decreto nº 7.212, de 2010)
-> § 1º A multa de que trata este artigo será calculada a partir do primeiro dia subseqüente ao do vencimento do prazo previsto para o pagamento do tributo ou da contribuição até o dia em que ocorrer o seu pagamento.
-> § 2º O percentual de multa a ser aplicado fica limitado a vinte por cento.
-> § 3º Sobre os débitos a que se refere este artigo incidirão juros de mora calculados à taxa a que se refere o § 3º do art. 5º, a partir do primeiro dia do mês subseqüente ao vencimento do prazo até o mês anterior ao do pagamento e de um por cento no mês de pagamento. (Vide Medida Provisória nº 1.725, de 1998) (Vide Lei nº 9.716, de 1998)
+> Art. 61. Os débitos para com a União, decorrentes de tributos e contribuições administrados pela Secretaria da Receita Federal, cujos fatos geradores ocorrerem a partir de 1º de janeiro de 1997, não pagos nos prazos previstos na legislação específica, serão acrescidos de multa de mora, calculada à taxa de <span class="g-num">trinta e três centésimos por cento</span>, <mark>por dia de atraso</mark>. (Vide Decreto nº 7.212, de 2010)
+> § 1º A multa de que trata este artigo será calculada a partir do <mark>primeiro dia subseqüente ao do vencimento</mark> do prazo previsto para o pagamento do tributo ou da contribuição até o dia em que ocorrer o seu pagamento.
+> § 2º O percentual de multa a ser aplicado fica limitado a <span class="g-num">vinte por cento</span>.
+> § 3º Sobre os débitos a que se refere este artigo incidirão juros de mora calculados à taxa a que se refere o § 3º do art. 5º, a partir do <span class="g-prazo">primeiro dia do mês subseqüente</span> ao vencimento do prazo até o mês anterior ao do pagamento e de <span class="g-num">um por cento</span> no mês de pagamento. (Vide Medida Provisória nº 1.725, de 1998) (Vide Lei nº 9.716, de 1998)
 
 ### Obrigações acessórias previdenciárias: folha, GFIP/eSocial, contabilidade, CAT, LTCAT/PPP, Municípios e Cartórios (Lei 8.212/1991, arts. 32 e 33; RPS, arts. 225 e 232)
 - [ ] status [dom:: 0] [peso:: 2]
@@ -2678,10 +2678,10 @@ cssclasses:
 | **Registro Civil (nascimentos, casamentos, óbitos etc.)** | **Titular do Cartório de Registro Civil** | Enviar ao INSS pelo **SIRC** em **1 dia útil** (**5 dias úteis** se Município sem internet; `Lei 8.212, art. 68` e § 1º, redação da Lei 13.846/2019); sem movimento até o **5º dia útil** do mês seguinte; descumprimento gera penalidades + **ação regressiva** |
 
 > [!quote]- Texto literal: Lei 8.212/1991, arts. 32, §§ 2º, 9º e 10, e 33, § 2º; RPS, art. 225, § 1º (Planalto, conferido em 14/12/2026)
-> **Lei 8.212, art. 32, § 2º** A declaração de que trata o inciso IV do caput deste artigo constitui instrumento hábil e suficiente para a exigência do crédito tributário, e suas informações comporão a base de dados para fins de cálculo e concessão dos benefícios previdenciários. (Redação dada pela Lei nº 11.941, de 2009)
-> **§ 9º** A empresa deverá apresentar o documento a que se refere o inciso IV ainda que não ocorram fatos geradores de contribuição previdenciária, aplicando-se, quando couber, a penalidade prevista no art. 32-A. **§ 10.** O descumprimento do disposto no inciso IV impede a expedição da certidão de prova de regularidade fiscal perante a Fazenda Nacional.
-> **Art. 33, § 2º** A empresa, o segurado da Previdência Social, o serventuário da Justiça, o síndico ou seu representante, o comissário e o liqüidante de empresa em liquidação judicial ou extrajudicial são obrigados a exibir todos os documentos e livros relacionados com as contribuições previstas nesta Lei.
-> **RPS, art. 225, § 1º** As informações prestadas na Guia de Recolhimento do Fundo de Garantia do Tempo de Serviço e Informações à Previdência Social servirão como base de cálculo das contribuições arrecadadas pelo Instituto Nacional do Seguro Social, comporão a base de dados para fins de cálculo e concessão dos benefícios previdenciários, bem como constituir-se-ão em termo de confissão de dívida, na hipótese do não-recolhimento.
+> **Lei 8.212, art. 32, § 2º** A declaração de que trata o inciso IV do caput deste artigo constitui <mark>instrumento hábil e suficiente</mark> para a exigência do crédito tributário, e suas informações comporão a base de dados para fins de cálculo e concessão dos benefícios previdenciários. (Redação dada pela Lei nº 11.941, de 2009)
+> **§ 9º** A empresa deverá apresentar o documento a que se refere o inciso IV <span class="g-cond">ainda que não ocorram</span> fatos geradores de contribuição previdenciária, aplicando-se, quando couber, a penalidade prevista no art. 32-A. **§ 10.** O descumprimento do disposto no inciso IV <mark>impede a expedição da certidão</mark> de prova de regularidade fiscal perante a Fazenda Nacional.
+> **Art. 33, § 2º** A empresa, o segurado da Previdência Social, o serventuário da Justiça, o síndico ou seu representante, o comissário e o liqüidante de empresa em liquidação judicial ou extrajudicial são <span class="g-cond">obrigados</span> a <mark>exibir todos os documentos e livros</mark> relacionados com as contribuições previstas nesta Lei.
+> **RPS, art. 225, § 1º** As informações prestadas na Guia de Recolhimento do Fundo de Garantia do Tempo de Serviço e Informações à Previdência Social servirão como base de cálculo das contribuições arrecadadas pelo Instituto Nacional do Seguro Social, comporão a base de dados para fins de cálculo e concessão dos benefícios previdenciários, bem como constituir-se-ão em <mark>termo de confissão de dívida</mark>, na hipótese do não-recolhimento.
 
 - **Ponte:** [[P2 - Direito Tributário#Obrigação principal e acessória: multas, fato gerador e capacidade]] · [[FGV 2023 - RFB - Auditor-Fiscal (Específicos)#Q22]]
 
@@ -2754,10 +2754,10 @@ cssclasses:
 - **Aferição indireta na construção civil (`Lei 8.212/1991`, art. 33, § 4º, conferido no Planalto em 14/12/2026):** na falta de prova regular e formalizada pelo sujeito passivo, o montante dos salários pode ser obtido mediante **cálculo da mão de obra empregada proporcional à área construída**, de acordo com critérios estabelecidos pela <mark>RFB</mark>, cabendo ao proprietário, dono da obra, condômino ou empresa corresponsável o **ônus da prova em contrário**. O `RPS, art. 234`, ainda fala em área construída **e padrão de execução** e em critérios do **INSS** (redação anterior à transferência da arrecadação para a RFB).
 
 > [!quote]- Texto literal: Lei 8.212/1991, art. 30, VI e VII; RPS, arts. 220, § 3º, 221-A e 222-A (Planalto, conferido em 14/12/2026)
-> **Lei 8.212, art. 30, VI** - o proprietário, o incorporador definido na Lei nº 4.591, de 16 de dezembro de 1964, o dono da obra ou condômino da unidade imobiliária, qualquer que seja a forma de contratação da construção, reforma ou acréscimo, são solidários com o construtor, e estes com a subempreiteira, pelo cumprimento das obrigações para com a Seguridade Social, ressalvado o seu direito regressivo contra o executor ou contratante da obra e admitida a retenção de importância a este devida para garantia do cumprimento dessas obrigações, não se aplicando, em qualquer hipótese, o benefício de ordem; **VII** - exclui-se da responsabilidade solidária perante a Seguridade Social o adquirente de prédio ou unidade imobiliária que realizar a operação com empresa de comercialização ou incorporador de imóveis, ficando estes solidariamente responsáveis com o construtor;
-> **RPS, art. 220, § 3º** A responsabilidade solidária de que trata o caput será elidida: I - pela comprovação, na forma do parágrafo anterior, do recolhimento das contribuições incidentes sobre a remuneração dos segurados, incluída em nota fiscal ou fatura correspondente aos serviços executados, quando corroborada por escrituração contábil; e II - pela comprovação do recolhimento das contribuições incidentes sobre a remuneração dos segurados, aferidas indiretamente nos termos, forma e percentuais previstos pelo Instituto Nacional do Seguro Social. III - pela comprovação do recolhimento da retenção permitida no caput deste artigo, efetivada nos termos do art. 219.
-> **Art. 221-A.** O instituto da responsabilidade solidária não se aplica à administração pública direta, autárquica e fundacional, quando contratante de serviços, inclusive de obra de construção civil, reforma ou acréscimo, independentemente da forma de contratação. Parágrafo único. A administração pública contratante de serviços, inclusive de construção civil executados por meio de cessão de mão de obra ou empreitada parcial, efetuará a retenção prevista no art. 219.
-> **Art. 222-A.** As empresas integrantes de consórcio constituído nos termos do disposto nos art. 278 e art. 279 da Lei nº 6.404, de 15 de dezembro de 1976, respondem pelas contribuições devidas, em relação às operações praticadas pelo consórcio, na proporção de sua participação no empreendimento. § 1º O consórcio que realizar a contratação, em nome próprio, de pessoas jurídicas e físicas, com ou sem vínculo empregatício, poderá efetuar a retenção das contribuições e cumprir as respectivas obrigações acessórias, hipótese em que as empresas consorciadas serão solidariamente responsáveis. § 2º Na hipótese de a retenção das contribuições ou o cumprimento das obrigações acessórias relativas ao consórcio ser realizado por sua empresa líder, as empresas consorciadas também serão solidariamente responsáveis.
+> **Lei 8.212, art. 30, VI** - o proprietário, o incorporador definido na Lei nº 4.591, de 16 de dezembro de 1964, o dono da obra ou condômino da unidade imobiliária, <span class="g-cond">qualquer que seja</span> a forma de contratação da construção, reforma ou acréscimo, são <mark>solidários com o construtor</mark>, e estes com a subempreiteira, pelo cumprimento das obrigações para com a Seguridade Social, ressalvado o seu direito regressivo contra o executor ou contratante da obra e admitida a retenção de importância a este devida para garantia do cumprimento dessas obrigações, <span class="g-cond">não se aplicando</span>, em qualquer hipótese, o benefício de ordem; **VII** - exclui-se da responsabilidade solidária perante a Seguridade Social o adquirente de prédio ou unidade imobiliária que realizar a operação com empresa de comercialização ou incorporador de imóveis, ficando estes solidariamente responsáveis com o construtor;
+> **RPS, art. 220, § 3º** A responsabilidade solidária de que trata o caput <mark>será elidida</mark>: I - pela comprovação, na forma do parágrafo anterior, do recolhimento das contribuições incidentes sobre a remuneração dos segurados, incluída em nota fiscal ou fatura correspondente aos serviços executados, quando corroborada por escrituração contábil; e II - pela comprovação do recolhimento das contribuições incidentes sobre a remuneração dos segurados, aferidas indiretamente nos termos, forma e percentuais previstos pelo Instituto Nacional do Seguro Social. III - pela comprovação do recolhimento da retenção permitida no caput deste artigo, efetivada nos termos do art. 219.
+> **Art. 221-A.** O instituto da responsabilidade solidária <span class="g-cond">não se aplica</span> à <mark>administração pública direta, autárquica e fundacional</mark>, quando contratante de serviços, inclusive de obra de construção civil, reforma ou acréscimo, <span class="g-cond">independentemente</span> da forma de contratação. Parágrafo único. A administração pública contratante de serviços, inclusive de construção civil executados por meio de cessão de mão de obra ou empreitada parcial, efetuará a retenção prevista no art. 219.
+> **Art. 222-A.** As empresas integrantes de consórcio constituído nos termos do disposto nos art. 278 e art. 279 da Lei nº 6.404, de 15 de dezembro de 1976, respondem pelas contribuições devidas, em relação às operações praticadas pelo consórcio, na proporção de sua participação no empreendimento. § 1º O consórcio que realizar a contratação, em nome próprio, de pessoas jurídicas e físicas, com ou sem vínculo empregatício, poderá efetuar a retenção das contribuições e cumprir as respectivas obrigações acessórias, hipótese em que as empresas consorciadas <mark>serão solidariamente responsáveis</mark>. § 2º Na hipótese de a retenção das contribuições ou o cumprimento das obrigações acessórias relativas ao consórcio ser realizado por sua empresa líder, as empresas consorciadas também serão solidariamente responsáveis.
 
 > [!tip]- Lupa didática — Solidariedade × Exclusão × Retenção de 11%
 > **Ideia em uma frase:** **Empreitada total (obra privada) = solidariedade** (elisão por contabilidade, aferição ou 11% opcional); **Cessão / Empreitada parcial = retenção obrigatória de 11%**; **Poder Público / Adquirente na planta / Cooperativa = sem solidariedade**.
@@ -2807,12 +2807,12 @@ cssclasses:
 - Com **dolo, fraude ou simulação**, a contagem volta para a do art. 173, I (art. 150, § 5º, incluído pela LC 236/2026).
 
 > [!quote]- Texto literal: Súmula Vinculante 8 e CTN, arts. 173, I, e 174, caput
-> **SV 8:** São inconstitucionais o parágrafo único do artigo 5º do Decreto-Lei nº 1.569/1977 e os artigos 45 e 46 da Lei nº 8.212/1991, que tratam de prescrição e decadência de crédito tributário.
+> **SV 8:** São <span class="g-cond">inconstitucionais</span> o parágrafo único do artigo 5º do Decreto-Lei nº 1.569/1977 e os artigos 45 e 46 da Lei nº 8.212/1991, que tratam de <mark>prescrição e decadência de crédito tributário</mark>.
 >
-> Art. 173. O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados:
-> I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado;
+> Art. 173. O direito de a Fazenda Pública constituir o crédito tributário extingue-se após <span class="g-prazo">5 (cinco) anos</span>, contados:
+> I - do <span class="g-prazo">primeiro dia do exercício seguinte</span> àquele em que o lançamento poderia ter sido efetuado;
 >
-> Art. 174. A ação para a cobrança do crédito tributário prescreve em cinco anos, contados da data da sua constituição definitiva.
+> Art. 174. A ação para a cobrança do crédito tributário prescreve em <span class="g-prazo">cinco anos</span>, contados da data da sua constituição definitiva.
 
 > [!tip]- Lupa: custeio × benefício
 > **A ideia em uma frase:** os prazos deste heading são os da **contribuição** (custeio), que é tributo.
@@ -2955,13 +2955,13 @@ cssclasses:
 - **Ponte:** [[P2 - Legislação Aduaneira#Acréscimos legais: multa de mora, multa de ofício e juros (RA, arts. 746 a 750; Lei 9.430/1996, arts. 44, 61 e 63)]] · [[P1 - Penal#Causas do art. 107 do Código Penal]]
 
 > [!quote]- Texto literal — Lei 8.212/1991, arts. 52 e 95, § 2º (Planalto local, 2026-12-06)
-> Art. 52. Às empresas, enquanto estiverem em débito não garantido com a União, aplica-se o disposto no art. 32 da Lei no 4.357, de 16 de julho de 1964. (Redação dada pela Lei nº 11.941, de 2009). (Vide ADI 5.161)
+> Art. 52. Às empresas, enquanto estiverem em <mark>débito não garantido</mark> com a União, aplica-se o disposto no art. 32 da Lei no 4.357, de 16 de julho de 1964. (Redação dada pela Lei nº 11.941, de 2009). (Vide ADI 5.161)
 >
 > § 2º A empresa que transgredir as normas desta Lei, além das outras sanções previstas, sujeitar-se-á, nas condições em que dispuser o regulamento:
-> a) à suspensão de empréstimos e financiamentos, por instituições financeiras oficiais;
-> b) à revisão de incentivos fiscais de tratamento tributário especial;
-> c) à inabilitação para licitar e contratar com qualquer órgão ou entidade da administração pública direta ou indireta federal, estadual, do Distrito Federal ou municipal;
-> d) à interdição para o exercício do comércio, se for sociedade mercantil ou comerciante individual;
+> a) à <mark>suspensão de empréstimos e financiamentos</mark>, por instituições financeiras oficiais;
+> b) à <mark>revisão de incentivos fiscais</mark> de tratamento tributário especial;
+> c) à <mark>inabilitação para licitar e contratar</mark> com qualquer órgão ou entidade da administração pública direta ou indireta federal, estadual, do Distrito Federal ou municipal;
+> d) à <mark>interdição para o exercício do comércio</mark>, se for sociedade mercantil ou comerciante individual;
 > e) à desqualificação para impetrar concordata;
 > f) à cassação de autorização para funcionar no país, quando for o caso.
 
