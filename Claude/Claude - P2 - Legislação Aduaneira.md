@@ -78,6 +78,68 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] — MATERIAS/P2 - Legislação Aduaneira.md:152 · PDF, p. 6 e 10 · MATERIAS/P2 - Comércio Internacional.md:1945 e :1946
 
+> [!question]- 24/12/2026 · P2 - Legislação Aduaneira · prazo conta do desembaraço de admissão (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> O ==prazo== do REPEX conta do desembaraço de admissão.
+> O ==registro== da declaração serve para a exigência dos tributos no descumprimento.
+> Leu "vigência"? Desembaraço. Leu "exigência"? Registro.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Data | Para que serve |
+> > | --- | --- |
+> > | desembaraço de admissão | início dos 90 dias |
+> > | registro da declaração de admissão | exigência dos tributos, se o prazo for descumprido |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] — P2 - Legislação Aduaneira:4939 (RA, art. 466)
+
+> [!question]- 24/12/2026 · P2 - Legislação Aduaneira · não exige nova exportação (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> ==Restituição==: pagou, exportou, comprova e pede de volta à RFB.
+> O crédito fiscal vale em qualquer importação posterior.
+> Exportação futura é da ==suspensão==.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Modalidade | Exportação |
+> > | --- | --- |
+> > | suspensão | futura |
+> > | isenção | já feita |
+> > | restituição | já feita |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] — P2 - Legislação Aduaneira:4195 (RA, arts. 397, parágrafo único, e 398)
+
+> [!question]- 24/12/2026 · P2 - Legislação Aduaneira · admite combinação com compra interna (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> ==Isenção==: II isento, demais tributos a zero.
+> Importação e compra interna podem ser combinadas, na suspensão e na isenção.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] — P2 - Legislação Aduaneira:4194 (RA, art. 383, II)
+
+> [!question]- 24/12/2026 · P2 - Legislação Aduaneira · exigência considera o registro da declaração (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> Prazo descumprido: tributos exigidos pela data do ==registro==.
+> O ==desembaraço== só marca o início dos 90 dias.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Data | Para que serve |
+> > | --- | --- |
+> > | desembaraço de admissão | início dos 90 dias |
+> > | registro da declaração de admissão | exigência dos tributos, se o prazo for descumprido |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] — P2 - Legislação Aduaneira:4940 (RA, art. 468, § 3º)
+
+> [!question]- 24/12/2026 · P2 - Legislação Aduaneira · equivalente pode ser nacional; similaridade dispensada (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> ==Equivalente==: nacional ou estrangeira.
+> Suspensão e isenção: ==sem exame de similaridade==.
+> Restituição: total ou parcial.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] — P2 - Legislação Aduaneira:4191, 4195 e 4197 (RA, arts. 383, § 1º, e 397; Portaria Conjunta SECINT/RFB 76/2022, arts. 8º e 26)
+
 ### 23/12
 
 > [!question]- 23/12/2026 · P2 - Legislação Aduaneira · prazo conta do desembaraço; o registro só serve para calcular os tributos do descumprimento (análise enxuta do lote R2 da /revisao)

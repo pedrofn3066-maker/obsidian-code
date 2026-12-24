@@ -5,9 +5,10 @@ materia: "Direito Administrativo"
 bloco: "Const./Adm./Civil/Penal"
 assuntos:
   - "Contratação direta (arts. 72 a 75)"
+  - "Conceito, atos da administração, fatos administrativos e silêncio"
 slot:
-total: 2
-acertos: 2
+total: 4
+acertos: 4
 tempo_min: 2
 erro_tipo:
 banca: FGV

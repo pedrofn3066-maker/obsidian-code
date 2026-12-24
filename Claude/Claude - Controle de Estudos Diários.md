@@ -29,6 +29,16 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
 >   * **Assunto:** Duimp registrada antes da licença é regular (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** prazo conta do desembaraço de admissão (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** não exige nova exportação (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** admite combinação com compra interna (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
+>   * **Assunto:** exigência considera o registro da declaração (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** equivalente pode ser nacional; similaridade dispensada (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta).
 > * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
 >   * **Assunto:** restaurar pelo diferencial exige o completo e o último diferencial (lote P2 da /slot S5).
 >   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
@@ -58,6 +68,33 @@ tags:
 > * **Matéria:** [[Claude - P2 - Fluência de Dados BD|P2 - Fluência de Dados BD]]
 >   * **Assunto:** coluna <> NULL não traz nenhuma linha (lote R5 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
+>   * **Assunto:** condomínio paga só sobre a folha (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).
+>   * **Assunto:** mínimo de R$ 50 substitui, não soma (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** 5% só sobre o excedente (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** denúncia a qualquer tempo, efeitos em 1º de janeiro (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** vencimento em dia não útil antecipa (lote P3 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** a CIDE integra a receita bruta do vendedor (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** só quem vende bens de produção a indústria ou revendedor (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** Sistema S paga 1% sobre a folha; não ter lucro não dispensa (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** a base estimada parte da receita bruta deduzida (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** a CSLL paga continua sendo parte do lucro (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** imóvel imune ou isento é dispensado do DIAT (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** preço maior não muda a CIDE, só a quantidade muda (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
+>   * **Assunto:** a revenda é tributada, com dedução da CIDE da importação (lote 1 da /aula).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta).
 
 > [!calendar]- 📅 23/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]

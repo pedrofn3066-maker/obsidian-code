@@ -21,7 +21,7 @@ tags:
 
 ### 24/12
 
-> [!calendar]- 📅 24/12/2026 (5 dúvidas · clique para expandir)
+> [!calendar]- 📅 24/12/2026 (10 dúvidas · clique para expandir)
 > > [!question]- 24/12 00:10 · Legislação Aduaneira · Treino de fontes do Direito Aduaneiro pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — o RA consolida as leis esparsas, não as revoga
 > > Ao defender um cliente autuado, um advogado discute a natureza do Regulamento Aduaneiro (Decreto 6.759/2009). Está **correta** a tese de que o Regulamento:
 > >
@@ -175,6 +175,134 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]]
 > > > **Fonte:** MATERIAS/P2 - Legislação Aduaneira.md:152 · PDF, p. 6 e 10 · MATERIAS/P2 - Comércio Internacional.md:1945 e :1946
+>
+> > [!question]- 24/12 15:52 · Legislação Aduaneira · Treino de REPEX: termo inicial do prazo pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — prazo conta do desembaraço de admissão
+> > A Litorânea Óleos importou óleo diesel sob o REPEX. A carga entrou no País em 28/03, a declaração de admissão foi registrada em 02/04 e o desembaraço de admissão ocorreu em 15/04. O prazo de vigência do regime começa
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">em 02/04, data do registro da declaração.</mark>
+> > (B) <mark style="background:#affad1">em 15/04, data do desembaraço de admissão.</mark>
+> > (C) em 28/03, data da entrada no País.
+> > (D) na data em que a Receita Federal habilitou a empresa.
+> > (E) na data em que a ANP autorizou a importação.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O prazo mede a permanência no regime e começa no ==desembaraço de admissão==, quando a mercadoria é liberada para ele: <span class="g-prazo">15/04</span>. A letra A usa o registro, que só importa se o prazo for descumprido.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Data | Para que serve |
+> > > | --- | --- |
+> > > | desembaraço de admissão | início dos 90 dias |
+> > > | registro da declaração de admissão | exigência dos tributos, se o prazo for descumprido |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: o mesmo ponto já caiu em 11, 16, 17, 22 e 23/12. Na mesma bateria, as duas datas foram trocadas uma pela outra.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]]
+> > > **Fonte:** P2 - Legislação Aduaneira:4939 (RA, art. 466)
+>
+> > [!question]- 24/12 15:52 · Legislação Aduaneira · Treino de drawback restituição pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — não exige nova exportação
+> > A Têxtil Aurora importou corante, pagou todos os tributos e usou o insumo em tecidos já exportados. Ela não pretende repor o estoque e quer recuperar o que pagou. Nesse contexto, é correto afirmar que a empresa
+> >
+> > (A) <mark style="background:#affad1">pode pleitear o valor à Receita Federal e recebê-lo como crédito fiscal, utilizável em qualquer importação posterior.</mark>
+> > (B) pode pleitear o valor à SECEX e recebê-lo como crédito fiscal, utilizável em qualquer importação posterior.
+> > (C) pode pleitear o valor à Receita Federal, mas o crédito fiscal só serve para importar o mesmo insumo.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">pode pleitear o valor à Receita Federal, desde que assuma o compromisso de nova exportação.</mark>
+> > (E) não pode recuperar o valor, pois o drawback só alcança tributos ainda não pagos.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na ==restituição==, a exportação <span class="g-cond">já aconteceu</span>: basta comprová-la. O valor pode vir como crédito fiscal, usado em <span class="g-cond">qualquer importação posterior</span>. Compromisso de exportar no futuro é próprio da suspensão.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Modalidade | Exportação |
+> > > | --- | --- |
+> > > | suspensão | futura |
+> > > | isenção | já feita |
+> > > | restituição | já feita |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca leva o compromisso da suspensão para a restituição.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]]
+> > > **Fonte:** P2 - Legislação Aduaneira:4195 (RA, arts. 397, parágrafo único, e 398)
+>
+> > [!question]- 24/12 15:52 · Legislação Aduaneira · Treino de drawback isenção pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — admite combinação com compra interna
+> > A Metalúrgica Serrana usou aço importado, com tributos pagos, em peças que já exportou. Agora quer repor o estoque com mercadoria equivalente, por meio do drawback. O tratamento aplicável à nova compra é
+> >
+> > (A) suspensão do II, do IPI e das contribuições, até a próxima exportação.
+> > (B) isenção do II, com pagamento integral do IPI e das contribuições.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">isenção do II e alíquota zero dos demais tributos, vedada a combinação com compra no mercado interno.</mark>
+> > (D) <mark style="background:#affad1">isenção do II e alíquota zero dos demais tributos, admitida a combinação com compra no mercado interno.</mark>
+> > (E) alíquota zero do II e isenção dos demais tributos, admitida a combinação com compra no mercado interno.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Repor estoque de produto já exportado é ==drawback isenção==: isenção do II e alíquota zero dos demais. A reposição pode ser <span class="g-cond">combinada ou não</span> com compra no mercado interno. A letra C acertou os tributos e errou ao vedar a combinação.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca acerta o tratamento dos tributos e troca só o final, criando uma vedação.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]]
+> > > **Fonte:** P2 - Legislação Aduaneira:4194 (RA, art. 383, II)
+>
+> > [!question]- 24/12 15:52 · Legislação Aduaneira · Treino de REPEX: descumprimento do prazo pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — exigência considera o registro da declaração
+> > A Norte Petro admitiu petróleo no REPEX e vendeu todo o produto no mercado interno. O prazo, já prorrogado uma vez, venceu sem nenhuma exportação. Assinale a afirmativa correta.
+> >
+> > (A) A venda no mercado interno, por si só, já violava o regime.
+> > (B) A empresa pode obter uma segunda prorrogação, por igual período.
+> > (C) O abastecimento de navios estrangeiros no período comprovaria a exportação exigida.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">Os tributos suspensos são exigidos considerando-se a data do desembaraço de admissão.</mark>
+> > (E) <mark style="background:#affad1">Os tributos suspensos são exigidos considerando-se a data do registro da declaração de admissão.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > No descumprimento do prazo, a exigência dos tributos suspensos considera a data do ==registro da declaração de admissão==. O desembaraço, da letra D, é o início do prazo, não a data da cobrança.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Data | Para que serve |
+> > > | --- | --- |
+> > > | desembaraço de admissão | início dos 90 dias |
+> > > | registro da declaração de admissão | exigência dos tributos, se o prazo for descumprido |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > É a outra metade da troca: registro no prazo e desembaraço na cobrança, quando é o contrário.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]]
+> > > **Fonte:** P2 - Legislação Aduaneira:4940 (RA, art. 468, § 3º)
+>
+> > [!question]- 24/12 15:52 · Legislação Aduaneira · Treino de drawback: equivalência e similaridade pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — equivalente pode ser nacional; similaridade dispensada
+> > Sobre o drawback, analise as afirmativas a seguir.
+> > I. A restituição pode abranger apenas parte dos tributos pagos na importação.
+> > II. Na isenção, a mercadoria equivalente deve ser necessariamente estrangeira.
+> > III. A importação sob suspensão ou isenção dispensa o exame de similaridade.
+> > Está correto apenas o que se afirma em
+> >
+> > (A) I.
+> > (B) II.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">I e II.</mark>
+> > (D) <mark style="background:#affad1">I e III.</mark>
+> > (E) II e III.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A ==mercadoria equivalente== da isenção pode ser <span class="g-cond">nacional ou estrangeira</span>, da mesma espécie, qualidade e quantidade: a II é falsa. A III é verdadeira: por ser incentivo à exportação, a importação no regime <span class="g-cond">dispensa o exame de similaridade</span>. A I é verdadeira, pois a restituição é total ou parcial.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O mesmo desconhecimento derruba duas questões: o drawback admite o mercado interno.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]]
+> > > **Fonte:** P2 - Legislação Aduaneira:4191, 4195 e 4197 (RA, arts. 383, § 1º, e 397; Portaria Conjunta SECINT/RFB 76/2022, arts. 8º e 26)
 
 ### 23/12
 

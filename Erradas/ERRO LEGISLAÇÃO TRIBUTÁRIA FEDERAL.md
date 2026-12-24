@@ -18,6 +18,336 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/12
+
+> [!calendar]- 📅 24/12/2026 (13 dúvidas · clique para expandir)
+> > [!question]- 24/12 15:52 · Legislação Tributária Federal · Treino de PIS sobre folha: condomínio pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — condomínio paga só sobre a folha
+> > O Condomínio Residencial Solar tem oito empregados, arrecada cotas condominiais e aluga o salão de festas. Quanto ao PIS/PASEP, é correto afirmar que o condomínio
+> >
+> > (A) contribui sobre as receitas, e não sobre a folha de salários.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">contribui sobre a folha de salários e, em razão do aluguel, também sobre as receitas.</mark>
+> > (C) é isento, por não ter fins lucrativos.
+> > (D) <mark style="background:#affad1">contribui sobre a folha de salários, à alíquota de 1%, e não sobre as receitas.</mark>
+> > (E) contribui sobre a folha de salários, com fato gerador no efetivo pagamento dos salários.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O condomínio está na lista das entidades que pagam PIS ==sobre a folha==, a <span class="g-num">1%</span>, e essas entidades não são contribuintes do PIS sobre a receita. O aluguel do salão não muda isso. Pagar sobre as duas bases é a situação da cooperativa nos meses em que usa as exclusões.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Quem | Folha | Receita |
+> > > | --- | --- | --- |
+> > > | condomínio | sim, 1% | não |
+> > > | cooperativa que usa as exclusões no mês | sim | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca inclui uma receita (aluguel) para parecer que há duas bases.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal:6060-6061 (MP 2.158-35/2001, art. 13, IX; IN RFB 2.121/2022, art. 8º)
+>
+> > [!question]- 24/12 15:52 · Legislação Tributária Federal · Treino de ITR: multa por atraso no DIAT pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — mínimo de R$ 50 substitui, não soma
+> > Antônio pagou no prazo os R$ 800,00 de ITR devidos, mas entregou o DIAT, espontaneamente, com atraso de 3 meses e 10 dias. A multa pelo atraso na entrega é de
+> >
+> > (A) R$ 24,00.
+> > (B) <mark style="background:#affad1">R$ 50,00.</mark>
+> > (C) R$ 32,00.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 82,00.</mark>
+> > (E) zero, em razão da entrega espontânea.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A multa é de 1% ao mês <span class="g-cond">ou fração</span>: 3 meses e 10 dias contam como 4, logo 4% de R$ 800 = R$ 32. Como não pode ser inferior a <span class="g-num">R$ 50</span>, cobra-se R$ 50. O ==mínimo substitui== o valor calculado; a letra D somou os dois.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O Pedro lembrava do mínimo de R$ 50, mas somou-o à multa calculada.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal:8093 (Lei 9.393/1996, arts. 7º e 9º)
+>
+> > [!question]- 24/12 15:52 · Legislação Tributária Federal · Treino de IOF no VGBL pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — 5% só sobre o excedente
+> > Em 2026, Marta, pessoa física, aportou R$ 400.000,00 em um VGBL da seguradora X e R$ 300.000,00 em outro, da seguradora Y. O IOF devido sobre os aportes do ano é de
+> >
+> > (A) zero, pois nenhum dos planos ultrapassou o limite anual.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 35.000,00.</mark>
+> > (C) <mark style="background:#affad1">R$ 5.000,00.</mark>
+> > (D) R$ 25.000,00.
+> > (E) R$ 175.000,00.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Somam-se todos os planos: R$ 700.000. O limite é R$ 600.000, e os <span class="g-num">5%</span> incidem só sobre o ==excedente==: 5% de R$ 100.000 = R$ 5.000. A letra B aplicou 5% sobre o total.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A soma dos planos estava certa; a troca foi na base: total no lugar do excedente.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal:7630 (RIOF, art. 22, § 1º, I, "e", e V)
+>
+> > [!question]- 24/12 15:52 · Legislação Tributária Federal · Treino de ITR: convênio com Município pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — denúncia a qualquer tempo, efeitos em 1º de janeiro
+> > O Município Alfa quer celebrar convênio com a União para fiscalizar, lançar de ofício e cobrar o ITR. Assinale a afirmativa correta.
+> >
+> > (A) <mark style="background:#affad1">O termo de opção é exercido só por meio eletrônico, com certificado digital válido.</mark>
+> > (B) A celebração depende de anuência prévia do Ministério das Cidades.
+> > (C) Alfa poderá conceder isenções do ITR por lei municipal específica.
+> > (D) Alfa poderá dispor sobre as obrigações acessórias do ITR em legislação própria.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Alfa só poderá denunciar o convênio a partir do exercício seguinte ao da adesão.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O termo de opção é ==exclusivamente eletrônico==, com certificado digital. A denúncia pode ser feita <span class="g-prazo">a qualquer tempo</span>; o que espera 1º de janeiro do ano seguinte são os <span class="g-prazo">efeitos</span> dela. A letra E trocou o momento da denúncia pelo momento dos efeitos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Denunciar é a qualquer tempo; produzir efeitos é em 1º de janeiro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal:8264-8265 (Decreto 6.433/2008, arts. 10, §§ 1º e 2º, e 11)
+>
+> > [!question]- 24/12 15:52 · Legislação Tributária Federal · Treino de PIS sobre folha: cooperativa e vencimento pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — vencimento em dia não útil antecipa
+> > Sobre o PIS/PASEP incidente sobre a folha de salários, assinale a afirmativa correta.
+> >
+> > (A) A entidade beneficente de assistência social certificada recolhe a contribuição à alíquota de 1%.
+> > (B) <mark style="background:#affad1">A cooperativa que usa, no mês, as exclusões próprias da base sobre a receita recolhe também sobre a folha.</mark>
+> > (C) A Academia Brasileira de Letras recolhe a contribuição sobre a folha, e não sobre a receita.
+> > (D) O vale-transporte integra a base de cálculo da contribuição.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">Se o vencimento cair em dia não útil, o pagamento passa para o primeiro dia útil seguinte.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A ==cooperativa== que usa as exclusões no mês recolhe sobre a receita <span class="g-cond">e também</span> sobre a folha. O vencimento é o 25º dia do mês subsequente; se não for dia útil, o pagamento é <span class="g-prazo">antecipado</span>, não adiado como diz a letra E.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Adiar para o próximo dia útil parece natural, mas aqui o pagamento antecipa.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal:6062-6064 (IN RFB 2.121/2022, arts. 301, § 1º, e 305, parágrafo único)
+>
+> > [!question]- 24/12 17:12 · Legislação Tributária Federal · Treino de CIDE-Combustíveis: receita bruta e unidade de medida pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — a CIDE integra a receita bruta do vendedor
+> > Acerca da CIDE-Combustíveis, assinale a afirmativa **correta**.
+> >
+> > (A) A venda de álcool etílico combustível no mercado interno não é fato gerador.
+> > (B) O formulador de combustíveis pode ser pessoa física.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">A contribuição devida na venda não integra a receita bruta do vendedor.</mark>
+> > (D) <mark style="background:#affad1">As alíquotas são fixadas por unidade de medida: metro cúbico ou tonelada.</mark>
+> > (E) Na importação, o pagamento é feito na data da entrega da mercadoria.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A CIDE mede ==volume ou peso==: a alíquota é em reais por <span class="g-num">m³ ou tonelada</span>, não em percentual. A letra C nega a regra: a CIDE devida na venda ==integra== a receita bruta do vendedor.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: o ponto da receita bruta já tinha caído em 20/12. A banca só acrescenta o "não".
+> >
+> > > [!tip] 💡 Macete
+> > > Está no preço, está na receita.
+> >
+> > > [!quote]- 📜 Texto literal — art. 5º, § 7º, Lei 10.336/2001
+> > > A Cide devida na comercialização dos produtos referidos no caput integra a receita bruta do vendedor.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal:8510, 8571 e 8576 (Lei 10.336/2001, arts. 4º e 5º, § 7º)
+>
+> > [!question]- 24/12 17:12 · Legislação Tributária Federal · Treino de IPI: quem pode optar pela equiparação pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — só quem vende bens de produção a indústria ou revendedor
+> > Cinco estabelecimentos não industriais querem se equiparar a industrial **por opção**. Pode fazê-lo
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">a loja que vende móveis prontos a consumidores finais.</mark>
+> > (B) <mark style="background:#affad1">a distribuidora que vende chapas de aço, como insumo, a indústrias.</mark>
+> > (C) a cooperativa que vende em comum bens de consumo dos associados.
+> > (D) a distribuidora que vende chapas de aço apenas a consumidores finais.
+> > (E) a transportadora que leva insumos de terceiros até as indústrias.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A opção serve para o ==comprador se creditar== do IPI. Por isso, exige dois requisitos: ==bem de produção== e venda a <span class="g-cond">estabelecimento industrial ou revendedor</span>. A loja da letra A falha nos dois: vende produto pronto, a consumidor final.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência. A banca troca o bem (consumo) ou o comprador (consumidor final).
+> >
+> > > [!tip] 💡 Macete
+> > > Opta quem abastece quem produz.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal:6968-6971 e 6975-6979 (RIPI, art. 11)
+>
+> > [!question]- 24/12 17:12 · Legislação Tributária Federal · Treino de PIS sobre folha: Sistema S pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — Sistema S paga 1% sobre a folha; não ter lucro não dispensa
+> > Um serviço social autônomo, criado por lei, tem 200 empregados e cobra mensalidade em parte dos cursos. Quanto ao **PIS/PASEP**, a entidade
+> >
+> > (A) contribui sobre as mensalidades, e não sobre a folha.
+> > (B) contribui sobre a folha e também sobre as mensalidades.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">nada recolhe, por não ter fins lucrativos.</mark>
+> > (D) escolhe, a cada ano, entre a folha e a receita.
+> > (E) <mark style="background:#affad1">contribui sobre a folha, e não sobre as mensalidades.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Não ter fins lucrativos ==troca a base, não dispensa==: o Sistema S paga <span class="g-num">1%</span> sobre a ==folha==, e não sobre a receita. Quem fica sem pagar é a entidade beneficente de assistência social <span class="g-cond">certificada</span>, por imunidade.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência, com erro novo: antes ele somava as duas bases; agora zerou as duas.
+> >
+> > > [!tip] 💡 Macete
+> > > Sem lucro troca a base; só o certificado zera.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal:6060-6063 e 6067-6068 (MP 2.158-35/2001, art. 13, VI; CF, art. 195, § 7º)
+>
+> > [!question]- 24/12 17:12 · Legislação Tributária Federal · Treino de IRPJ: base estimada mensal pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — a base estimada parte da receita bruta deduzida
+> > Julgue as afirmativas (V ou F).
+> >
+> > ( ) O lucro real, presumido ou arbitrado é apurado por períodos quadrimestrais.
+> > ( ) A pessoa jurídica do lucro real pode optar por pagar o imposto mensalmente, sobre base estimada.
+> > ( ) A base estimada resulta de percentual sobre a receita bruta mensal, deduzida de devoluções, vendas canceladas e descontos incondicionais.
+> >
+> > As afirmativas são, **respectivamente**,
+> >
+> > (A) V, V e V.
+> > (B) V, V e F.
+> > (C) F, F e V.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">F, V e F.</mark>
+> > (E) <mark style="background:#affad1">F, V e V.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A terceira é verdadeira. Na estimativa, aplica-se um ==percentual sobre a receita bruta do mês==, <span class="g-cond">deduzida</span> de devoluções, vendas canceladas e descontos incondicionais. Só a primeira é falsa: a apuração é <span class="g-prazo">trimestral</span>.
+> >
+> > > [!tip] 💡 Macete
+> > > Tira o que não ficou, depois aplica o percentual.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal:2624, 3497 e 3524 (RIR/2018, arts. 217, 219 e 220)
+>
+> > [!question]- 24/12 17:12 · Legislação Tributária Federal · Treino de CSLL: vedação à dedução no IRPJ pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — a CSLL paga continua sendo parte do lucro
+> > A ABC Ltda., tributada pelo lucro real, vai a juízo para deduzir a CSLL da base de cálculo do IRPJ. À luz da jurisprudência do STF, a **vedação à dedução** é
+> >
+> > (A) inválida, pois a matéria exige lei complementar.
+> > (B) inválida, pois ofende a capacidade contributiva.
+> > (C) <mark style="background:#affad1">válida, pois o valor pago de CSLL não deixa de ser parte do lucro.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">inválida, pois a CSLL é despesa necessária, e não renda.</mark>
+> > (E) válida, pois não há lei que trate do assunto.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A CSLL ==incide sobre o lucro==: primeiro a empresa lucra, depois paga. O valor é ==parte do lucro== destinada a um tributo, e não gasto para obtê-lo. Por isso, o STF validou a vedação. A letra D é a tese do contribuinte, que foi rejeitada.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A alternativa errada traz a tese do contribuinte, bem escrita, como se fosse a do STF.
+> >
+> > > [!tip] 💡 Macete
+> > > CSLL é fatia do lucro, não custo dele.
+> >
+> > > [!quote]- 📜 Texto literal — art. 1º, Lei 9.316/1996
+> > > O valor da contribuição social sobre o lucro líquido não poderá ser deduzido para efeito de determinação do lucro real, nem de sua própria base de cálculo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal:5400-5401 e 5407 (Lei 9.316/1996, art. 1º; RE 582.525)
+>
+> > [!question]- 24/12 17:12 · Legislação Tributária Federal · Treino de ITR: dispensa do DIAT pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — imóvel imune ou isento é dispensado do DIAT
+> > Analise as afirmativas.
+> >
+> > I. Constituído usufruto sobre o imóvel rural, a alteração deve ser comunicada em 60 dias, contados da ocorrência.
+> > II. O valor da terra nua declarado reflete o preço de mercado em 1º de janeiro e vale como autoavaliação.
+> > III. O proprietário de imóvel imune deve entregar o DIAT, ainda que sem imposto a pagar.
+> >
+> > **Está correto** o que se afirma em
+> >
+> > (A) <mark style="background:#affad1">I e II, apenas.</mark>
+> > (B) I e III, apenas.
+> > (C) II e III, apenas.
+> > (D) I, apenas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">I, II e III.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O DIAT serve para ==apurar o imposto==. Imóvel imune ou isento não tem imposto a apurar, e a lei o <span class="g-cond">dispensa</span> do DIAT. A III inverte isso; I e II estão certas.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Parece a regra geral de que o imune cumpre obrigação acessória, mas aqui a lei dispensa expressamente.
+> >
+> > > [!tip] 💡 Macete
+> > > Sem tributo, sem o T.
+> >
+> > > [!quote]- 📜 Texto literal — art. 8º, § 3º, Lei 9.393/1996
+> > > O contribuinte cujo imóvel se enquadre nas hipóteses estabelecidas nos arts. 2º e 3º fica dispensado da apresentação do DIAT.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal:8090, 8092, 8111 e 8112 (Lei 9.393/1996, arts. 6º, § 1º, e 8º, §§ 2º e 3º)
+>
+> > [!question]- 24/12 17:17 · Legislação Tributária Federal · Treino de CIDE-Combustíveis: base de cálculo pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — preço maior não muda a CIDE, só a quantidade muda
+> > Em abril, a refinaria Beta vendeu 500 m³ de gasolina. Em maio, vendeu os mesmos 500 m³, mas com preço 20% maior. Mantida a legislação, a CIDE incidente sobre as vendas de maio, antes de qualquer dedução, será
+> >
+> > (A) <mark style="background:#affad1">igual à de abril, pois a base é a quantidade vendida.</mark>
+> > (B) 20% maior, pois a base é o valor da venda.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">20% maior, pois a contribuição integra a receita bruta.</mark>
+> > (D) menor, pois a alíquota cai quando o preço sobe.
+> > (E) inexistente, pois só a importação é tributada.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > A base da CIDE é a ==quantidade==, em <span class="g-num">m³ ou tonelada</span>. Mesmos 500 m³, mesma CIDE, seja qual for o preço. A letra C usa uma frase verdadeira (integra a receita bruta) como motivo de uma conclusão falsa: a CIDE entra na receita, mas a receita ==não entra no cálculo== da CIDE.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Conclusão falsa apoiada em frase verdadeira.
+> >
+> > > [!tip] 💡 Macete
+> > > A seta é de mão única: CIDE → receita.
+> >
+> > > [!quote]- 📜 Texto literal — art. 4º, Lei 10.336/2001
+> > > A base de cálculo da Cide é a unidade de medida adotada nesta Lei para os produtos de que trata o art. 3º, na importação e na comercialização no mercado interno.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal:8510 e 8518 (Lei 10.336/2001, art. 4º); PDF 15. CIDE e CSLL, p. 6
+>
+> > [!question]- 24/12 17:17 · Legislação Tributária Federal · Treino de CIDE-Combustíveis: não cumulatividade pela /aula (estilo FGV, item ilustrativo, sem lastro de prova) — a revenda é tributada, com dedução da CIDE da importação
+> > A Gama Ltda. importou diesel em março e o revendeu no mercado interno em abril. Diante desse cenário, quanto à CIDE-Combustíveis, assinale a afirmativa **correta**.
+> >
+> > (A) Na importação, o pagamento é devido na entrega da mercadoria.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A revenda não é tributada, pois a contribuição já incidiu na importação.</mark>
+> > (C) <mark style="background:#affad1">Do valor devido na revenda, a empresa pode deduzir o que pagou na importação.</mark>
+> > (D) O valor devido na revenda é pago no próprio dia de cada venda.
+> > (E) A cobrança da contribuição devida na revenda compete à ANP.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > A CIDE é ==plurifásica==: incide na importação <span class="g-cond">e também</span> na comercialização no mercado interno. Para não pesar em cascata, ==deduz-se== da CIDE da revenda a que foi paga na importação. A letra B troca a dedução por não incidência.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Evitar a cascata não é deixar de tributar: incide e depois desconta.
+> >
+> > > [!tip] 💡 Macete
+> > > Incide de novo, desconta o que já pagou.
+> >
+> > > [!quote]- 📜 Texto literal — art. 7º, I, Lei 10.336/2001
+> > > Do valor da Cide incidente na comercialização, no mercado interno, dos produtos referidos no art. 5º poderá ser deduzido o valor da Cide: I – pago na importação daqueles produtos;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]]
+> > > **Fonte:** P2 - Legislação Tributária Federal:8568 e 8579-8581 (Lei 10.336/2001, arts. 3º e 7º, I); PDF 15. CIDE e CSLL, p. 6
+
 ### 23/12
 
 > [!calendar]- 📅 23/12/2026 (1 dúvida · clique para expandir)

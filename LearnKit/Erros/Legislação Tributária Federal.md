@@ -12,15 +12,6 @@ O | (D) Há industrialização apenas se a mão de obra passar de 60% do valor d
 O | (E) Não há industrialização, porque confecção de vestuário nunca é industrialização. |
 I | Você marcou D; gabarito B. Causa: não sabia. A confecção de vestuário por encomenda direta só fica fora do IPI se feita em oficina: no máximo 5 operários e, com força motriz, até 5 kW, as duas condições juntas. Com 8 operários não é oficina, logo industrializa. **(D)** trouxe os 60% do trabalho profissional preponderante, que é requisito do inciso V (preparo de qualquer produto), não do IV (vestuário). Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:381` · PDF (2. IPI – Parte 1, p. 24). [[P2 - Legislação Tributária Federal#IPI: exclusões do conceito de industrialização (RIPI, arts. 5º e 7º)]] |
 
-T | 07/12 11:28 · são 30 pontos somados, não 30% da alíquota |
-MCQ | O produto X tem alíquota de 12% na TIPI. Por razões de política econômica, o Presidente da República quer majorá-la por decreto. Nos limites do Regulamento do IPI, o decreto pode: |
-A | (A) elevar a alíquota até 42%. |
-O | (B) elevar a alíquota até 15,6%. |
-O | (C) elevar a alíquota até 30%. |
-O | (D) elevar a base de cálculo, mas não a alíquota. |
-O | (E) apenas reduzir a alíquota, pois a majoração exige lei. |
-I | Você marcou B; gabarito A. Causa: não sabia. O decreto pode somar até 30 pontos percentuais à alíquota da TIPI: 12% + 30 = 42%. **(B)** leu como 30% da alíquota (12% × 1,3 = 15,6%). A base de cálculo só muda por lei. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:77` · PDF (2. IPI – Parte 1, p. 6–7). [[P2 - Legislação Tributária Federal#IPI: legalidade e alteração de alíquotas (CF, art. 153, § 1º; RIPI, art. 69; DL 1.199/1971, art. 4º)]] |
-
 ^learnkit-896213432
 T | 07/12 11:55 · qualquer produto por encomenda: além da oficina, mão de obra de pelo menos 60% |
 MCQ | Uma marcenaria faz móveis por encomenda direta do consumidor, com 3 operários e máquinas de 3 kW. A mão de obra corresponde a 40% do valor do produto. Assinale a afirmativa **correta**. |
@@ -41,15 +32,14 @@ O | (C) A alienação de criptomoedas não é fato gerador do IR, por falta de p
 O | (E) O ganho se calcula sobre o valor da alienação acrescido de 25%, menos o custo. |
 I | Você marcou A; gabarito D. Causa: não sabia. O limite de isenção olha o valor total alienado no mês, não o ganho: até R$ 35.000,00 nos bens e direitos em geral (cripto incluída); R$ 20.000,00 só para ações em balcão. José vendeu R$ 30.000,00 → isento. **(A)** comparou o ganho (R$ 25 mil) com um limite inventado de R$ 15 mil. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1952` · PDF (7. IRPF – Parte 2). [[P2 - Legislação Tributária Federal#IRPF: isenções no mercado financeiro e na alienação de bens e imóveis (RIR/2018, art. 35, IV a VI; Lei 11.033/2004, art. 3º)]] |
 
-^learnkit-391028427
-T | 07/12 11:55 · alteração cadastral (usufruto) comunicada em 60 dias |
-MCQ | Pedro, proprietário de imóvel rural, constituiu usufruto sobre parte dele em favor da mãe. Quanto à comunicação dessa alteração no DIAC, é **correto** afirmar que: |
-A | (B) é obrigatória no prazo de 60 dias da ocorrência. |
-O | (A) só precisa ser informada na próxima DITR anual. |
-O | (C) é obrigatória no prazo de 30 dias da ocorrência. |
-O | (D) é dispensada, porque o usufruto não transfere a propriedade. |
-O | (E) cabe à usufrutuária, e não ao contribuinte. |
-I | Você marcou C; gabarito B. Causa: não sabia. Desmembramento, anexação, alienação, sucessão *causa mortis*, cessão de direitos e constituição de reservas ou usufruto devem ir ao DIAC em 60 dias da ocorrência. **(C)** encurtou para 30. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6241` · PDF (13. ITR, p. 11). [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
+T | 07/12 11:55 · entrega atrasada: 1% ao mês sobre o imposto (mín. R$ 50); 0,33% ao dia é do pagamento |
+MCQ | O contribuinte entregou o DIAT espontaneamente, fora do prazo. A multa é de: |
+A | (C) 1% ao mês ou fração sobre o imposto devido, no mínimo R$ 50,00. |
+O | (A) 20% do imposto devido, fixos. |
+O | (B) 0,33% ao dia, limitada a 20%. |
+O | (D) 1% ao mês ou fração sobre o VTN declarado, no mínimo R$ 50,00. |
+O | (E) R$ 50,00 fixos por declaração. |
+I | Você marcou B; gabarito C. Causa: não sabia. São duas multas diferentes. Entregar a declaração atrasada (obrigação acessória): 1% ao mês ou fração sobre o imposto devido, mínimo R$ 50,00. Pagar atrasado: multa de mora de 0,33% ao dia, limitada a 20% (art. 13). **(B)** trouxe a multa do pagamento. A lei diz que uma não exclui a outra. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6245` e `:6356` · Lei 9.393/1996, arts. 7º, 9º e 13 (Planalto). [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
 
 ^learnkit-209383158
 T | 07/12 11:55 · CAFIR é da RFB; domicílio é o município da sede, não o da maior área |
@@ -69,16 +59,6 @@ O | (B) a imunidade se comprova com a nota fiscal de saída para a trading. |
 O | (C) Sigma é considerada exportadora, desde que a exportação ocorra em até 90 dias da contratação. |
 O | (D) a data da exportação é a da contratação da trading. |
 I | Você marcou C; gabarito E. Causa: chute. Na exportação por conta e ordem, para efeitos fiscais o exportador é o produtor ou revendedor que contratou a trading, como se o produto saísse imune dele, desde que a exportação ocorra em 30 dias da contratação. A data da exportação é a da declaração de exportação. **(C)** troca o prazo. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:209` · RIPI, art. 19-A. [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] |
-
-^learnkit-442177837
-T | 08/12 05:36 · alteração cadastral vai ao DIAC em 60 dias; multa de 1% ao mês, mínimo R$ 50 |
-MCQ | Joana é proprietária de um imóvel rural. Em março, ela desmembrou e vendeu parte da área. Sobre as obrigações acessórias do ITR (Lei 9.393/1996), assinale a afirmativa **correta**. |
-A | (D) Se entregar o DIAC espontaneamente fora do prazo, Joana pagará multa de 1% ao mês ou fração sobre o imposto devido, não inferior a R$ 50,00. |
-O | (A) O desmembramento deve ser comunicado no DIAT, no prazo de 30 dias contados da ocorrência. |
-O | (B) As informações cadastrais do DIAC integram o cadastro do INCRA e não são administradas pela Receita Federal. |
-O | (C) O VTN declarado no DIAT reflete o preço de mercado da terra na data da entrega da declaração. |
-O | (E) Se o imóvel fosse isento do ITR, Joana continuaria obrigada a entregar o DIAT, ainda que sem imposto a pagar. |
-I | Você marcou A; gabarito D. Cadastro e apuração são documentos diferentes: alteração no imóvel (desmembramento, venda, sucessão, usufruto) é dado cadastral, vai ao DIAC, no prazo de 60 dias da ocorrência. O DIAT é a declaração anual de apuração, onde vai o VTN. **(A)** errou duas vezes: trocou DIAC por DIAT e 60 por 30 dias. A certa **(D)** é a multa do DIAC entregue espontaneamente fora do prazo: 1% ao mês ou fração sobre o imposto devido, mínimo de R$ 50,00; a mesma multa vale para o DIAT atrasado. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6257` e `:6260` · Lei 9.393/1996, arts. 6º a 9º (Planalto). [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
 
 ^learnkit-130253026
 T | 09/12 16:54 · só optam o comerciante que vende bens de produção a industriais ou revendedores e a cooperativa de venda em comum de bens de produção |
@@ -220,16 +200,6 @@ O | (D) há disponibilidade financeira, mas não econômica. |
 O | (E) há fato gerador, com pagamento adiado para 2027. |
 I | Você marcou B; gabarito A. Causa: chute. O bônus só nasce se a meta for atingida: é condição suspensiva. Até lá, Lia tem expectativa, não crédito, e não há disponibilidade jurídica. Também não há econômica, porque o patrimônio não aumentou. **(B)** para na assinatura do contrato; ela não basta quando o direito depende de evento futuro e incerto. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:1253`. [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] |
 
-^learnkit-746692052
-T | 16/12 16:50 · 60 dias, não 30 |
-MCQ | A proprietária de um imóvel rural constituiu usufruto sobre ele, mas só entregou o DIAC, espontaneamente, depois de vencido o prazo legal. O prazo para comunicar a alteração e a multa pelo atraso são, respectivamente, |
-A | (C) 60 dias; 1% ao mês ou fração sobre o imposto devido. |
-O | (A) 30 dias; 1% ao mês ou fração sobre o imposto devido. |
-O | (B) 60 dias; 1% ao mês ou fração sobre o valor da terra nua. |
-O | (D) 60 dias; 10% sobre o imposto devido. |
-O | (E) 90 dias; 1% ao mês ou fração sobre o imposto devido. |
-I | Você marcou A; gabarito C. Causa: chute. A constituição de usufruto é comunicada no DIAC em 60 dias da ocorrência. Fora do prazo, a multa é de 1% ao mês ou fração sobre o imposto devido, no mínimo R$ 50,00. **(A)** acertou a multa e trocou o prazo. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6290`. [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
-
 ^learnkit-664615970
 T | 20/12 14:21 · integra a receita bruta; alíquota específica |
 MCQ | A Petrosul Distribuidora importa gasolina e diesel e vende etanol no mercado interno, e revisa a CIDE-Combustíveis (Lei 10.336/2001). Sobre essa contribuição, é correto afirmar que: |
@@ -260,16 +230,6 @@ O | (D) o direito sob condição suspensiva já gera disponibilidade jurídica. 
 O | (E) para o STJ, disponibilidade financeira e disponibilidade econômica são a mesma coisa. |
 I | Você marcou D; gabarito B. Causa: desatenção. Disponibilidade jurídica é ter direito ao crédito garantido por lei ou contrato, sem recebê-lo fisicamente. Mas, enquanto o direito depende de condição suspensiva, ele ainda não existe (CC, art. 125), logo não há disponibilidade jurídica. D afirma o contrário. Basta uma das duas (econômica **ou** jurídica), e a financeira não é necessária. Fonte: P2 - Legislação Tributária Federal.md:1271 (CTN, art. 43; PDF p. 16). [[P2 - Legislação Tributária Federal#IR: disponibilidade econômica × jurídica × financeira (REsp 983.134/RS)]] |
 
-^learnkit-667893218
-T | 21/12 12:22 · faixa do decreto vai de zero até TIPI + 30 pontos; o piso é zero, não a alíquota básica |
-MCQ | Um produto tem alíquota básica de 15% na TIPI. Por decreto, sem nova lei, o Poder Executivo pode fixar a alíquota do IPI desse produto na faixa de: |
-A | (D) zero a 45%. |
-O | (A) 15% a 19,5%. |
-O | (B) 10,5% a 19,5%. |
-O | (C) zero a 30%. |
-O | (E) 15% a 45%. |
-I | Você marcou E; gabarito D. Causa: desatenção. O Executivo pode reduzir até zero ou majorar até 30 unidades percentuais acima da TIPI: 0% a 45%. **(E)** acerta o teto, mas põe o piso na alíquota básica, como se o decreto só pudesse aumentar. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:80` · RIPI, art. 69; DL 1.199/1971, art. 4º. [[P2 - Legislação Tributária Federal#IPI: legalidade e alteração de alíquotas (CF, art. 153, § 1º; RIPI, art. 69; DL 1.199/1971, art. 4º)]] |
-
 T | 21/12 14:16 · na conta e ordem são três fatos geradores até a venda do adquirente |
 MCQ | Um varejista importa produtos por sua conta e ordem, por meio de uma pessoa jurídica importadora, e depois os revende. Até essa venda do varejista, ocorrem os seguintes fatos geradores do IPI: |
 A | (C) três: o desembaraço, a saída da importadora e a saída do varejista. |
@@ -297,11 +257,127 @@ O | (D) os encargos do empréstimo não se registram como receita financeira da 
 O | (E) a devolução do principal é receita da PJ. |
 I | Você marcou A; gabarito B. Causa: não sabia. O empregado devolve o valor com correção e juros: é empréstimo (mútuo feneratício), não salário. O mútuo de recursos entre PJ e PF é operação de crédito sujeita ao IOF (RIOF, art. 3º, § 3º; Lei 9.779/1999), mesmo sem instituição financeira (STF, Tema 104). **(A)** ignora o dever de devolver. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6678` · `MATERIAS/P2 - Legislação Tributária Federal.md:6679` · RIOF, art. 3º, § 3º; STF, Tema 104. [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]] |
 
-T | 22/12 10:08 · anexação vai ao DIAC em 60 dias da ocorrência, não em 30 |
-MCQ | Em 5 de maio, Lia anexou uma gleba vizinha à sua fazenda, já cadastrada na Receita Federal. Quanto às obrigações acessórias do ITR, Lia deve: |
-A | (A) comunicar a anexação por meio do DIAC, em 60 dias contados da ocorrência. |
-O | (B) comunicar a anexação por meio do DIAC, em 30 dias contados da ocorrência. |
-O | (C) informar a anexação somente no DIAT do ano seguinte. |
-O | (D) comunicar a anexação por meio do DIAT, em 60 dias contados da ocorrência. |
-O | (E) comunicar a anexação por meio do DIAC, em 60 dias contados de 1º de janeiro seguinte. |
-I | Você marcou B; gabarito A. Causa: não sabia. A anexação muda o cadastro do imóvel, por isso vai ao DIAC, em 60 dias contados da ocorrência. **(B)** acerta o documento e o marco inicial, mas troca o prazo por 30 dias. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6359` e `:6366` · Lei 9.393/1996, art. 6º, § 1º, II. [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
+T | 24/12 15:52 · vencimento em dia não útil antecipa |
+MCQ | Sobre o PIS/PASEP incidente sobre a folha de salários, assinale a afirmativa correta. |
+A | (B) A cooperativa que usa, no mês, as exclusões próprias da base sobre a receita recolhe também sobre a folha. |
+O | (A) A entidade beneficente de assistência social certificada recolhe a contribuição à alíquota de 1%. |
+O | (C) A Academia Brasileira de Letras recolhe a contribuição sobre a folha, e não sobre a receita. |
+O | (D) O vale-transporte integra a base de cálculo da contribuição. |
+O | (E) Se o vencimento cair em dia não útil, o pagamento passa para o primeiro dia útil seguinte. |
+I | Você marcou E; gabarito B. Causa: não sabia. A cooperativa que usa as exclusões no mês recolhe sobre a receita e também sobre a folha. O vencimento é o 25º dia do mês subsequente; se não for dia útil, o pagamento é antecipado, não adiado como diz a letra E. Fonte: P2 - Legislação Tributária Federal:6062-6064 (IN RFB 2.121/2022, arts. 301, § 1º, e 305, parágrafo único). [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] |
+
+T | 24/12 15:52 · condomínio paga só sobre a folha |
+MCQ | O Condomínio Residencial Solar tem oito empregados, arrecada cotas condominiais e aluga o salão de festas. Quanto ao PIS/PASEP, é correto afirmar que o condomínio |
+A | (D) contribui sobre a folha de salários, à alíquota de 1%, e não sobre as receitas. |
+O | (A) contribui sobre as receitas, e não sobre a folha de salários. |
+O | (B) contribui sobre a folha de salários e, em razão do aluguel, também sobre as receitas. |
+O | (C) é isento, por não ter fins lucrativos. |
+O | (E) contribui sobre a folha de salários, com fato gerador no efetivo pagamento dos salários. |
+I | Você marcou B; gabarito D. Causa: não sabia. O condomínio está na lista das entidades que pagam PIS sobre a folha, a 1%, e essas entidades não são contribuintes do PIS sobre a receita. O aluguel do salão não muda isso. Pagar sobre as duas bases é a situação da cooperativa nos meses em que usa as exclusões. Fonte: P2 - Legislação Tributária Federal:6060-6061 (MP 2.158-35/2001, art. 13, IX; IN RFB 2.121/2022, art. 8º). [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] |
+
+T | 24/12 15:52 · denúncia a qualquer tempo, efeitos em 1º de janeiro |
+MCQ | O Município Alfa quer celebrar convênio com a União para fiscalizar, lançar de ofício e cobrar o ITR. Assinale a afirmativa correta. |
+A | (A) O termo de opção é exercido só por meio eletrônico, com certificado digital válido. |
+O | (B) A celebração depende de anuência prévia do Ministério das Cidades. |
+O | (C) Alfa poderá conceder isenções do ITR por lei municipal específica. |
+O | (D) Alfa poderá dispor sobre as obrigações acessórias do ITR em legislação própria. |
+O | (E) Alfa só poderá denunciar o convênio a partir do exercício seguinte ao da adesão. |
+I | Você marcou E; gabarito A. Causa: não sabia. O termo de opção é exclusivamente eletrônico, com certificado digital. A denúncia pode ser feita a qualquer tempo; o que espera 1º de janeiro do ano seguinte são os efeitos dela. A letra E trocou o momento da denúncia pelo momento dos efeitos. Fonte: P2 - Legislação Tributária Federal:8264-8265 (Decreto 6.433/2008, arts. 10, §§ 1º e 2º, e 11). [[P2 - Legislação Tributária Federal#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]] |
+
+T | 24/12 15:52 · 5% só sobre o excedente |
+MCQ | Em 2026, Marta, pessoa física, aportou R$ 400.000,00 em um VGBL da seguradora X e R$ 300.000,00 em outro, da seguradora Y. O IOF devido sobre os aportes do ano é de |
+A | (C) R$ 5.000,00. |
+O | (A) zero, pois nenhum dos planos ultrapassou o limite anual. |
+O | (B) R$ 35.000,00. |
+O | (D) R$ 25.000,00. |
+O | (E) R$ 175.000,00. |
+I | Você marcou B; gabarito C. Causa: não sabia. Somam-se todos os planos: R$ 700.000. O limite é R$ 600.000, e os 5% incidem só sobre o excedente: 5% de R$ 100.000 = R$ 5.000. A letra B aplicou 5% sobre o total. Fonte: P2 - Legislação Tributária Federal:7630 (RIOF, art. 22, § 1º, I, "e", e V). [[P2 - Legislação Tributária Federal#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]] |
+
+T | 24/12 15:52 · mínimo de R$ 50 substitui, não soma |
+MCQ | Antônio pagou no prazo os R$ 800,00 de ITR devidos, mas entregou o DIAT, espontaneamente, com atraso de 3 meses e 10 dias. A multa pelo atraso na entrega é de |
+A | (B) R$ 50,00. |
+O | (A) R$ 24,00. |
+O | (C) R$ 32,00. |
+O | (D) R$ 82,00. |
+O | (E) zero, em razão da entrega espontânea. |
+I | Você marcou D; gabarito B. Causa: não sabia. A multa é de 1% ao mês ou fração: 3 meses e 10 dias contam como 4, logo 4% de R$ 800 = R$ 32. Como não pode ser inferior a R$ 50, cobra-se R$ 50. O mínimo substitui o valor calculado; a letra D somou os dois. Fonte: P2 - Legislação Tributária Federal:8093 (Lei 9.393/1996, arts. 7º e 9º). [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
+
+T | 24/12 17:12 · imóvel imune ou isento é dispensado do DIAT |
+MCQ | Analise as afirmativas.
+I. Constituído usufruto sobre o imóvel rural, a alteração deve ser comunicada em 60 dias, contados da ocorrência.
+II. O valor da terra nua declarado reflete o preço de mercado em 1º de janeiro e vale como autoavaliação.
+III. O proprietário de imóvel imune deve entregar o DIAT, ainda que sem imposto a pagar.
+**Está correto** o que se afirma em |
+A | (A) I e II, apenas. |
+O | (B) I e III, apenas. |
+O | (C) II e III, apenas. |
+O | (D) I, apenas. |
+O | (E) I, II e III. |
+I | Você marcou E; gabarito A. Causa: não sabia. O DIAT serve para apurar o imposto. Imóvel imune ou isento não tem imposto a apurar, e a lei o dispensa do DIAT. A III inverte isso; I e II estão certas. Fonte: P2 - Legislação Tributária Federal:8090, 8092, 8111 e 8112 (Lei 9.393/1996, arts. 6º, § 1º, e 8º, §§ 2º e 3º). [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
+
+T | 24/12 17:12 · a CSLL paga continua sendo parte do lucro |
+MCQ | A ABC Ltda., tributada pelo lucro real, vai a juízo para deduzir a CSLL da base de cálculo do IRPJ. À luz da jurisprudência do STF, a **vedação à dedução** é |
+A | (C) válida, pois o valor pago de CSLL não deixa de ser parte do lucro. |
+O | (A) inválida, pois a matéria exige lei complementar. |
+O | (B) inválida, pois ofende a capacidade contributiva. |
+O | (D) inválida, pois a CSLL é despesa necessária, e não renda. |
+O | (E) válida, pois não há lei que trate do assunto. |
+I | Você marcou D; gabarito C. Causa: não sabia. A CSLL incide sobre o lucro: primeiro a empresa lucra, depois paga. O valor é parte do lucro destinada a um tributo, e não gasto para obtê-lo. Por isso, o STF validou a vedação. A letra D é a tese do contribuinte, que foi rejeitada. Fonte: P2 - Legislação Tributária Federal:5400-5401 e 5407 (Lei 9.316/1996, art. 1º; RE 582.525). [[P2 - Legislação Tributária Federal#CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)]] |
+
+T | 24/12 17:12 · só quem vende bens de produção a indústria ou revendedor |
+MCQ | Cinco estabelecimentos não industriais querem se equiparar a industrial **por opção**. Pode fazê-lo |
+A | (B) a distribuidora que vende chapas de aço, como insumo, a indústrias. |
+O | (A) a loja que vende móveis prontos a consumidores finais. |
+O | (C) a cooperativa que vende em comum bens de consumo dos associados. |
+O | (D) a distribuidora que vende chapas de aço apenas a consumidores finais. |
+O | (E) a transportadora que leva insumos de terceiros até as indústrias. |
+I | Você marcou A; gabarito B. Causa: não sabia. A opção serve para o comprador se creditar do IPI. Por isso, exige dois requisitos: bem de produção e venda a estabelecimento industrial ou revendedor. A loja da letra A falha nos dois: vende produto pronto, a consumidor final. Fonte: P2 - Legislação Tributária Federal:6968-6971 e 6975-6979 (RIPI, art. 11). [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] |
+
+T | 24/12 17:12 · a CIDE integra a receita bruta do vendedor |
+MCQ | Acerca da CIDE-Combustíveis, assinale a afirmativa **correta**. |
+A | (D) As alíquotas são fixadas por unidade de medida: metro cúbico ou tonelada. |
+O | (A) A venda de álcool etílico combustível no mercado interno não é fato gerador. |
+O | (B) O formulador de combustíveis pode ser pessoa física. |
+O | (C) A contribuição devida na venda não integra a receita bruta do vendedor. |
+O | (E) Na importação, o pagamento é feito na data da entrega da mercadoria. |
+I | Você marcou C; gabarito D. Causa: não sabia. A CIDE mede volume ou peso: a alíquota é em reais por m³ ou tonelada, não em percentual. A letra C nega a regra: a CIDE devida na venda integra a receita bruta do vendedor. Fonte: P2 - Legislação Tributária Federal:8510, 8571 e 8576 (Lei 10.336/2001, arts. 4º e 5º, § 7º). [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] |
+
+T | 24/12 17:12 · a base estimada parte da receita bruta deduzida |
+MCQ | Julgue as afirmativas (V ou F).
+( ) O lucro real, presumido ou arbitrado é apurado por períodos quadrimestrais.
+( ) A pessoa jurídica do lucro real pode optar por pagar o imposto mensalmente, sobre base estimada.
+( ) A base estimada resulta de percentual sobre a receita bruta mensal, deduzida de devoluções, vendas canceladas e descontos incondicionais.
+As afirmativas são, **respectivamente**, |
+A | (E) F, V e V. |
+O | (A) V, V e V. |
+O | (B) V, V e F. |
+O | (C) F, F e V. |
+O | (D) F, V e F. |
+I | Você marcou D; gabarito E. Causa: não sabia. A terceira é verdadeira. Na estimativa, aplica-se um percentual sobre a receita bruta do mês, deduzida de devoluções, vendas canceladas e descontos incondicionais. Só a primeira é falsa: a apuração é trimestral. Fonte: P2 - Legislação Tributária Federal:2624, 3497 e 3524 (RIR/2018, arts. 217, 219 e 220). [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]] |
+
+T | 24/12 17:12 · Sistema S paga 1% sobre a folha; não ter lucro não dispensa |
+MCQ | Um serviço social autônomo, criado por lei, tem 200 empregados e cobra mensalidade em parte dos cursos. Quanto ao **PIS/PASEP**, a entidade |
+A | (E) contribui sobre a folha, e não sobre as mensalidades. |
+O | (A) contribui sobre as mensalidades, e não sobre a folha. |
+O | (B) contribui sobre a folha e também sobre as mensalidades. |
+O | (C) nada recolhe, por não ter fins lucrativos. |
+O | (D) escolhe, a cada ano, entre a folha e a receita. |
+I | Você marcou C; gabarito E. Causa: não sabia. Não ter fins lucrativos troca a base, não dispensa: o Sistema S paga 1% sobre a folha, e não sobre a receita. Quem fica sem pagar é a entidade beneficente de assistência social certificada, por imunidade. Fonte: P2 - Legislação Tributária Federal:6060-6063 e 6067-6068 (MP 2.158-35/2001, art. 13, VI; CF, art. 195, § 7º). [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] |
+
+T | 24/12 17:17 · a revenda é tributada, com dedução da CIDE da importação |
+MCQ | A Gama Ltda. importou diesel em março e o revendeu no mercado interno em abril. Diante desse cenário, quanto à CIDE-Combustíveis, assinale a afirmativa **correta**. |
+A | (C) Do valor devido na revenda, a empresa pode deduzir o que pagou na importação. |
+O | (A) Na importação, o pagamento é devido na entrega da mercadoria. |
+O | (B) A revenda não é tributada, pois a contribuição já incidiu na importação. |
+O | (D) O valor devido na revenda é pago no próprio dia de cada venda. |
+O | (E) A cobrança da contribuição devida na revenda compete à ANP. |
+I | Você marcou B; gabarito C. A CIDE é plurifásica: incide na importação e também na comercialização no mercado interno. Para não pesar em cascata, deduz-se da CIDE da revenda a que foi paga na importação. A letra B troca a dedução por não incidência. Fonte: P2 - Legislação Tributária Federal:8568 e 8579-8581 (Lei 10.336/2001, arts. 3º e 7º, I); PDF 15. CIDE e CSLL, p. 6. [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] |
+
+T | 24/12 17:17 · preço maior não muda a CIDE, só a quantidade muda |
+MCQ | Em abril, a refinaria Beta vendeu 500 m³ de gasolina. Em maio, vendeu os mesmos 500 m³, mas com preço 20% maior. Mantida a legislação, a CIDE incidente sobre as vendas de maio, antes de qualquer dedução, será |
+A | (A) igual à de abril, pois a base é a quantidade vendida. |
+O | (B) 20% maior, pois a base é o valor da venda. |
+O | (C) 20% maior, pois a contribuição integra a receita bruta. |
+O | (D) menor, pois a alíquota cai quando o preço sobe. |
+O | (E) inexistente, pois só a importação é tributada. |
+I | Você marcou C; gabarito A. Causa: não sabia. A base da CIDE é a quantidade, em m³ ou tonelada. Mesmos 500 m³, mesma CIDE, seja qual for o preço. A letra C usa uma frase verdadeira (integra a receita bruta) como motivo de uma conclusão falsa: a CIDE entra na receita, mas a receita não entra no cálculo da CIDE. Fonte: P2 - Legislação Tributária Federal:8510 e 8518 (Lei 10.336/2001, art. 4º); PDF 15. CIDE e CSLL, p. 6. [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]] |

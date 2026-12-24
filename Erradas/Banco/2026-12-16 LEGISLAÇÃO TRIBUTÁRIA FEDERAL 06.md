@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "R7"
-situacao: ainda errando
-volta_em: 2026-12-23
-erros_heading: 8
+situacao: acertou depois
+volta_em: 2026-12-26
+erros_heading: 10
 ---
 # 60 dias, não 30
 

@@ -20,7 +20,7 @@ nivel: "avançado"
 lote: "P3"
 situacao: ainda errando
 volta_em: 2026-12-22
-erros_heading: 1
+erros_heading: 2
 ---
 # seguro: contribuinte é o segurado, a seguradora é responsável; factoring: contribuinte é o alienante; crédito externo fica fora do IOF-crédito
 

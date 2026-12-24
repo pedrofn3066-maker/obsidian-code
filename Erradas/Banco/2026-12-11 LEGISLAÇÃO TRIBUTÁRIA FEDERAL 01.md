@@ -19,8 +19,8 @@ causa: "exceção"
 nivel: "avançado"
 lote: "R1"
 situacao: acertou depois
-volta_em: 2026-12-15
-erros_heading: 4
+volta_em: 2026-12-26
+erros_heading: 5
 ---
 # opção pela equiparação não é irretratável
 

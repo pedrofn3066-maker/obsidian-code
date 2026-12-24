@@ -19,8 +19,8 @@ causa: ""
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-24
-erros_heading: 8
+volta_em: 2026-12-25
+erros_heading: 10
 ---
 # prazo conta do desembaraço de admissão, não do registro
 

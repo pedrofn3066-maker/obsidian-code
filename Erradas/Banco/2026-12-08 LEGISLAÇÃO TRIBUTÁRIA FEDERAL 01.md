@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "R1"
-situacao: ainda errando
-volta_em: 2026-12-23
-erros_heading: 8
+situacao: acertou depois
+volta_em: 2026-12-26
+erros_heading: 10
 ---
 # alteração cadastral vai ao DIAC em 60 dias; multa de 1% ao mês, mínimo R$ 50
 

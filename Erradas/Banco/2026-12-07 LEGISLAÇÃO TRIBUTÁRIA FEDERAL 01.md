@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-22
+situacao: acertou depois
+volta_em: 2026-12-28
 erros_heading: 2
 ---
 # são 30 pontos somados, não 30% da alíquota

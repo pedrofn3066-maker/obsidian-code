@@ -18,9 +18,9 @@ conf: "?"
 causa: "não sabia"
 nivel: "intermediário"
 lote: "R4"
-situacao: ainda errando
-volta_em: 2026-12-23
-erros_heading: 8
+situacao: acertou depois
+volta_em: 2026-12-26
+erros_heading: 10
 ---
 # anexação vai ao DIAC em 60 dias da ocorrência, não em 30
 

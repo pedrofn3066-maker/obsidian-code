@@ -990,5 +990,273 @@
    ],
    "fonte": "P2 - Legislação Aduaneira:4933 e RA, arts. 466, 467 e 468, caput e §§ 2º e 3º"
   }
+ },
+ {
+  "nota": "P2 - Legislação Aduaneira",
+  "heading": "Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)",
+  "dia": "2026-12-24",
+  "n": 8,
+  "formato": "logica",
+  "motivo": "4 pontos diferentes do mesmo tópico: falta a base que liga um ao outro",
+  "endereco": "Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)",
+  "min": 6,
+  "conteudo": {
+   "logica": "O drawback existe para o produto exportado não carregar o tributo do insumo. Dessa ideia saem as respostas:\n\n1. **A exportação já aconteceu?** Se ainda vai acontecer, o tributo fica à espera: ==suspensão==. Só aqui existe exportação futura.\n2. **Já exportou e quer repor o insumo?** A nova compra vem sem o peso do tributo: ==isenção== do II e alíquota zero dos demais.\n3. **Já exportou e quer o valor pago?** ==Restituição==: comprova a exportação e recebe de volta, no todo ou em parte. O crédito fiscal serve em qualquer importação posterior.\n4. **Por que cabe o mercado interno?** Porque o alvo é o insumo do produto exportado, e não a origem dele. Por isso, na suspensão e na isenção, a importação pode ser combinada com compra interna, e o equivalente pode ser nacional ou estrangeiro.\n5. **Por que não há exame de similaridade?** Porque o regime é incentivo à exportação: a importação na suspensão e na isenção é dispensada dele.\n6. **Quem decide?** Suspensão e isenção cuidam da compra do insumo: ==SECEX==. Restituição devolve tributo já pago: ==RFB==.\n\n*Os porquês são leitura didática; as regras são da nota.*",
+   "exemplo": "A Calçados Ipê faz três pedidos. No primeiro, vai comprar couro para sapatos que exportará em maio: suspensão. No segundo, já exportou sapatos feitos com couro tributado e quer repor o couro, parte importada e parte de um curtume brasileiro: isenção. No terceiro, também já exportou, mas não quer mais couro: pede à RFB o que pagou e usa o crédito para importar uma máquina.",
+   "bizu": [
+    "**Vai exportar**, suspende. **Exportou e repõe**, isenta. **Exportou e quer o valor**, restitui.",
+    "Leu \"compromisso de exportar\" na isenção ou na restituição? Desconfie: a exportação já ocorreu.",
+    "Leu \"vedada a compra interna\" ou \"só estrangeira\"? Errado: o insumo pode ser nacional.",
+    "**Devolver tributo é com a RFB**; suspensão e isenção são com a SECEX.",
+    "Isenção: só o II é isento; os demais vão a **zero**."
+   ],
+   "confronto": {
+    "colunas": [
+     "",
+     "Suspensão",
+     "Isenção",
+     "Restituição"
+    ],
+    "linhas": [
+     [
+      "Exportação",
+      "futura",
+      "já feita",
+      "já feita"
+     ],
+     [
+      "O que a empresa quer",
+      "comprar insumo para exportar",
+      "repor o estoque",
+      "recuperar o que pagou"
+     ],
+     [
+      "O que ocorre com o tributo",
+      "fica suspenso",
+      "II isento, demais a zero",
+      "volta, total ou parcialmente"
+     ],
+     [
+      "Compra no mercado interno",
+      "pode combinar",
+      "pode combinar",
+      "trata do tributo pago na importação"
+     ],
+     [
+      "Quem concede",
+      "SECEX",
+      "SECEX",
+      "RFB"
+     ],
+     [
+      "Como a banca inverte",
+      "chama de reposição de estoque",
+      "veda a compra interna ou exige mercadoria estrangeira",
+      "exige nova exportação ou dá a competência à SECEX"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Qual é a primeira pergunta diante de um caso de drawback, e o que ela separa?",
+     "r": "Se a exportação já aconteceu. Futura: suspensão. Já feita: isenção (repor) ou restituição (recuperar o valor)."
+    },
+    {
+     "p": "Por que a mercadoria equivalente pode ser nacional?",
+     "r": "Porque o regime desonera o insumo do produto exportado, seja qual for a origem; a regra admite nacional ou estrangeira, da mesma espécie, qualidade e quantidade."
+    },
+    {
+     "p": "Na restituição, o que a empresa precisa provar, e onde pode usar o crédito fiscal?",
+     "r": "Que exportou produto em que usou a mercadoria importada. O crédito serve em qualquer importação posterior."
+    }
+   ],
+   "fonte": "P2 - Legislação Aduaneira:4191 a 4197 (RA, arts. 383 e 397 a 399; Portaria Conjunta SECINT/RFB 76/2022, arts. 8º e 26, para a similaridade)"
+  }
+ },
+ {
+  "nota": "P2 - Legislação Tributária Federal",
+  "heading": "PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)",
+  "dia": "2026-12-24",
+  "n": 4,
+  "formato": "confronto",
+  "motivo": "o mesmo ponto caiu 2 vezes (sindicatos, Sistema S e condomínios pagam PIS sobre a folha, não sobre a receita)",
+  "endereco": "PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)",
+  "min": 6,
+  "conteudo": {
+   "logica": "Seu erro no condomínio foi olhar para o ==dinheiro que entrou==. A pergunta certa é ==quem é a entidade==.\n\n1. **O PIS comum mede a receita.** Faz sentido para quem existe para vender e lucrar.\n2. **Sindicato, Sistema S e condomínio não existem para isso.** A lei trocou a régua deles: em vez da receita, mede a ==folha de salários==.\n3. **Trocar não é somar.** Quem está na lista sai do PIS sobre a receita. Um aluguel ou um curso pago não traz a receita de volta.\n4. **A soma existe num caso só:** a cooperativa, no mês em que usa as exclusões próprias da base sobre a receita. Ela diminuiu uma base e, por isso, paga também pela outra.\n5. **De onde vem a confusão:** receita não própria dessas entidades é assunto da ==COFINS==, não do PIS.\n6. **O fato gerador acompanha a régua:** se mede salário, nasce quando surge a ==obrigação de pagar== o salário, e não quando o dinheiro sai.\n\n*Os porquês são leitura didática; as regras são da nota.*",
+   "exemplo": "O Sindicato dos Padeiros tem folha de R$ 40.000 e recebeu R$ 15.000 alugando o ginásio. PIS: 1% de R$ 40.000 = **R$ 400**. O aluguel não entra na conta do PIS. No mesmo mês, a Cooperativa Boa Safra usou as exclusões próprias: paga PIS sobre a receita que sobrou **e** sobre a folha.",
+   "bizu": [
+    "Pergunte **quem é**, não **quanto entrou**.",
+    "Está na lista? **Só folha, 1%.** Aluguel no enunciado é isca.",
+    "Duas bases? Só a **cooperativa** que usou as exclusões no mês.",
+    "Beneficente **certificada**: nem folha, nem receita.",
+    "Vence no dia **25** do mês seguinte. Caiu em dia não útil, **antecipa**."
+   ],
+   "confronto": {
+    "colunas": [
+     "Quem é",
+     "PIS sobre a folha",
+     "PIS sobre a receita",
+     "Como a banca inverte"
+    ],
+    "linhas": [
+     [
+      "Entidade da lista (sindicato, Sistema S, conselho profissional, condomínio, templo, partido, fundação)",
+      "**Sim**, 1%",
+      "**Não**, tenha a receita que tiver",
+      "dá a ela um aluguel ou curso pago e soma a segunda base"
+     ],
+     [
+      "Cooperativa, no mês em que usa as exclusões próprias",
+      "**Sim**",
+      "**Sim**",
+      "diz que uma base substitui a outra"
+     ],
+     [
+      "Entidade beneficente de assistência social certificada",
+      "**Não**: é imune",
+      "**Não**: é imune",
+      "aplica o 1% por ela não ter fins lucrativos"
+     ],
+     [
+      "ABL, ABI e IHGB",
+      "**Não**: são isentos",
+      "não é o ponto cobrado aqui",
+      "mistura com as entidades da lista"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Um templo passa a alugar o estacionamento. O que muda no PIS dele, e por quê?",
+     "r": "Nada. Ele está na lista, paga 1% sobre a folha, e a receita não é base do PIS dele."
+    },
+    {
+     "p": "Por que a cooperativa pode pagar sobre as duas bases, e o sindicato não?",
+     "r": "A cooperativa é contribuinte sobre a receita e, no mês em que usa as exclusões próprias, paga também sobre a folha. O sindicato saiu da base receita."
+    },
+    {
+     "p": "O salário de março só foi pago em abril. Quando nasceu o fato gerador?",
+     "r": "Quando se constituiu a obrigação de pagar o salário, e não no pagamento."
+    }
+   ],
+   "fonte": "P2 - Legislação Tributária Federal:6060-6064 e 5684-5691 (MP 2.158-35/2001, arts. 13 e 13-A; IN RFB 2.121/2022, arts. 8º, 300, 301 e 305)"
+  }
+ },
+ {
+  "nota": "P2 - Legislação Tributária Federal",
+  "heading": "ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)",
+  "dia": "2026-12-24",
+  "n": 18,
+  "formato": "bizu",
+  "motivo": "os erros são de número, prazo ou limite",
+  "endereco": "ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)",
+  "min": 4,
+  "conteudo": {
+   "logica": "O quadro da ficha separou DIAC e DIAT, e isso você já acerta. O que ainda cai é o ==número==. Volte um degrau: cada número responde a uma pergunta só.\n\n1. **Até quando aviso?** ==60 dias== da ocorrência. É prazo, não tem relação com dinheiro.\n2. **Quanto custa atrasar?** ==1% por mês ou fração==, sobre o imposto devido. Conte os meses para cima: qualquer dia a mais já é outro mês.\n3. **E se der muito pouco?** Entra o piso de ==R$ 50==. Piso é o chão da conta: se o resultado ficou abaixo, sobe até ele; se ficou acima, o piso não aparece.\n4. **Por que não somar?** Porque a lei diz que a multa é ==não inferior a== R$ 50. Ela fala do tamanho mínimo de uma única multa, e não de uma segunda multa.\n\nA conta tem sempre três passos: **meses para cima → 1% de cada → compara com 50**.\n\n*A imagem do piso é leitura didática; os números são da lei.*",
+   "exemplo": "Dona Célia entregou o DIAT com 2 meses e 5 dias de atraso: são 3 meses, logo 3%. Se o imposto for R$ 3.000, dá R$ 90, acima do piso: paga **R$ 90**. Se o imposto for R$ 1.000, dá R$ 30, abaixo do piso: paga **R$ 50**. Em nenhum dos dois casos se soma.",
+   "bizu": [
+    "**60 avisa, 1% cobra, 50 segura.**",
+    "**60 dias** é o prazo para avisar a mudança no imóvel, contado do dia em que ela aconteceu.",
+    "**1%** é o preço de cada mês de atraso, sobre o imposto devido. Mês quebrado conta inteiro.",
+    "**R$ 50** é o piso: compare e cobre **o maior**. Nunca some.",
+    "Entregou por conta própria, mas tarde? **Paga a multa mesmo assim.**"
+   ],
+   "confronto": {
+    "colunas": [
+     "Número",
+     "Pergunta que ele responde",
+     "Como a banca inverte"
+    ],
+    "linhas": [
+     [
+      "60 dias",
+      "até quando comunico a alteração?",
+      "troca por 30, ou conta do início do ano"
+     ],
+     [
+      "1% ao mês ou fração",
+      "quanto custa o atraso na entrega?",
+      "aplica sobre o VTN, ou despreza a fração"
+     ],
+     [
+      "R$ 50",
+      "qual é a menor multa possível?",
+      "soma ao 1%, ou trata como multa fixa"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "O que cada um dos três números responde: 60, 1% e 50?",
+     "r": "60: prazo em dias para avisar a alteração. 1%: custo de cada mês ou fração de atraso. 50: valor mínimo da multa, em reais."
+    },
+    {
+     "p": "O cálculo deu R$ 49. E se desse R$ 51? Quanto se cobra em cada caso?",
+     "r": "R$ 50 no primeiro, porque o piso eleva o valor. R$ 51 no segundo, porque já está acima do piso."
+    }
+   ],
+   "fonte": "P2 - Legislação Tributária Federal:8090, 8093, 8097 e 8107 (Lei 9.393/1996, arts. 6º, § 1º, 7º e 9º)"
+  }
+ },
+ {
+  "nota": "P2 - Legislação Tributária Federal",
+  "heading": "CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)",
+  "dia": "2026-12-24",
+  "n": 4,
+  "formato": "confronto",
+  "motivo": "o mesmo ponto caiu 2 vezes (CIDE-Combustíveis integra a receita bruta do vendedor)",
+  "endereco": "CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)",
+  "min": 3,
+  "conteudo": {
+   "logica": "Nos seus erros, a primeira metade do raciocínio está certa. O que derruba é o ==\"logo\"==. Siga a ordem dos fatos e pare onde a lei para:\n\n1. **O contribuinte vende.** Esse fato já basta para a CIDE incidir, mesmo que ela tenha incidido antes, na importação.\n2. **Mede-se o combustível.** Quantidade em ==m³ ou tonelada== vezes o valor por unidade. Ninguém olhou o preço ainda.\n3. **Desconta-se a CIDE anterior.** A que foi paga na importação, ou a que incidiu na compra de outro contribuinte. Descontar é a prova de que houve incidência agora.\n4. **Só então se olha a nota fiscal.** A CIDE está dentro do preço, e por isso ==integra a receita bruta==.\n\nO passo 4 vem depois do 2. A receita chega tarde demais para mudar o cálculo.\n\n*A ordem em passos é leitura didática; as regras são da nota.*",
+   "exemplo": "Suponha CIDE de R$ 100 por m³. A Importadora Farol traz 20 m³ de gasolina e paga R$ 2.000 na importação. Depois, vende os 20 m³ no País: a CIDE da venda é de R$ 2.000, descontam-se os R$ 2.000 já pagos, e nada resta a recolher. Repare: a venda **foi tributada**, só que o desconto cobriu tudo. Se ela tivesse vendido pelo dobro do preço, a CIDE seria a mesma, e a receita bruta, maior.",
+   "bizu": [
+    "**Desconfie do \"logo\"**: a banca põe uma frase verdadeira antes de uma conclusão falsa.",
+    "Mudou o preço? Nada na CIDE. Mudou o **volume**? Muda a CIDE.",
+    "**Não cumulativo = incide e desconta.** Nunca \"não incide\".",
+    "Saldo zero não é falta de incidência.",
+    "Está no preço, **está na receita**."
+   ],
+   "confronto": {
+    "colunas": [
+     "Par que você troca",
+     "O que é verdade",
+     "O passo a mais, que é falso",
+     "Pergunta que separa"
+    ],
+    "linhas": [
+     [
+      "Integra a receita × é calculada sobre a receita",
+      "A CIDE da venda **integra** a receita bruta do vendedor",
+      "\"Logo, se o preço sobe, a CIDE sobe\"",
+      "Mudou a **quantidade**? Só ela muda a CIDE"
+     ],
+     [
+      "Não cumulativa × não incide de novo",
+      "A CIDE paga antes é **descontada** da CIDE da venda",
+      "\"Logo, a venda não é tributada\"",
+      "Descontar **de onde**, se nada incidiu?"
+     ],
+     [
+      "É tributo × não é receita",
+      "O valor vai para a União",
+      "\"Logo, não integra a receita do vendedor\"",
+      "O comprador pagou isso **no preço**?"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Por que o desconto da CIDE da importação prova que a venda interna é tributada?",
+     "r": "Porque só se desconta de um valor devido. Se a venda não fosse tributada, não haveria CIDE da qual deduzir."
+    },
+    {
+     "p": "A CIDE integra a receita bruta. Por que isso não faz a CIDE depender do preço?",
+     "r": "Porque ela é calculada antes, pela quantidade em m³ ou tonelada. A receita só recebe o resultado."
+    }
+   ],
+   "fonte": "P2 - Legislação Tributária Federal:8510, 8518, 8568, 8571, 8576 e 8579-8581 (Lei 10.336/2001, arts. 3º, 4º, 5º, § 7º, e 7º)"
+  }
  }
 ]

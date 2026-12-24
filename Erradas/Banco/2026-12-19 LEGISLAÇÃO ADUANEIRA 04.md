@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P1"
-situacao: acertou depois
-volta_em: 2026-12-22
-erros_heading: 1
+situacao: dominado
+volta_em: 2026-12-31
+erros_heading: 4
 ---
 # suspensão e isenção = SECEX; restituição = RFB
 

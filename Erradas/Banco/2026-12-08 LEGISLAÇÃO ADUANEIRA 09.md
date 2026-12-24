@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P2"
 situacao: acertou depois
 volta_em: 2026-12-24
-erros_heading: 8
+erros_heading: 10
 ---
 # importação de petróleo para posterior exportação, não estoque
 

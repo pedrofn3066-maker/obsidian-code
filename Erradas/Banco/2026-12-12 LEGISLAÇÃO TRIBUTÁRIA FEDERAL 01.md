@@ -19,8 +19,8 @@ causa: "chute"
 nivel: "intermediário"
 lote: "R1"
 situacao: acertou depois
-volta_em: 2026-12-15
-erros_heading: 4
+volta_em: 2026-12-26
+erros_heading: 5
 ---
 # desistência da opção é só alteração cadastral no CNPJ
 

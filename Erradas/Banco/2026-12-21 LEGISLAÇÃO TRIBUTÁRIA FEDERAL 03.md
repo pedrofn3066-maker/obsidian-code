@@ -18,8 +18,8 @@ conf: ""
 causa: "desatenção"
 nivel: "intermediário"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-22
+situacao: acertou depois
+volta_em: 2026-12-28
 erros_heading: 2
 ---
 # faixa do decreto vai de zero até TIPI + 30 pontos; o piso é zero, não a alíquota básica

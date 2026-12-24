@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "avançado"
 lote: "R2"
 situacao: ainda errando
-volta_em: 2026-12-24
-erros_heading: 8
+volta_em: 2026-12-25
+erros_heading: 10
 ---
 # prazo conta do desembaraço; o registro só serve para calcular os tributos do descumprimento
 

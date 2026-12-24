@@ -239,3 +239,52 @@ O | (B) A salvaguarda só é cabível se as importações crescerem em volume ab
 O | (C) O registro da Duimp é irregular, pois teria de esperar o deferimento da licença. |
 O | (E) O registro da Duimp dispensa a licença, cuja análise passa a ser posterior ao desembaraço. |
 I | Você marcou C; gabarito D. Causa: não sabia. No novo processo, licença e despacho correm em paralelo: a DUIMP pode ser registrada antes do deferimento da licença. A trava está na saída: o desembaraço exige a anuência deferida. A C erra ao pôr a trava no registro. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:152 · PDF, p. 6 e 10 · MATERIAS/P2 - Comércio Internacional.md:1945 e :1946. [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] |
+
+T | 24/12 15:52 · equivalente pode ser nacional; similaridade dispensada |
+MCQ | Sobre o drawback, analise as afirmativas a seguir.
+I. A restituição pode abranger apenas parte dos tributos pagos na importação.
+II. Na isenção, a mercadoria equivalente deve ser necessariamente estrangeira.
+III. A importação sob suspensão ou isenção dispensa o exame de similaridade.
+Está correto apenas o que se afirma em |
+A | (D) I e III. |
+O | (A) I. |
+O | (B) II. |
+O | (C) I e II. |
+O | (E) II e III. |
+I | Você marcou C; gabarito D. Causa: não sabia. A mercadoria equivalente da isenção pode ser nacional ou estrangeira, da mesma espécie, qualidade e quantidade: a II é falsa. A III é verdadeira: por ser incentivo à exportação, a importação no regime dispensa o exame de similaridade. A I é verdadeira, pois a restituição é total ou parcial. Fonte: P2 - Legislação Aduaneira:4191, 4195 e 4197 (RA, arts. 383, § 1º, e 397; Portaria Conjunta SECINT/RFB 76/2022, arts. 8º e 26). [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] |
+
+T | 24/12 15:52 · exigência considera o registro da declaração |
+MCQ | A Norte Petro admitiu petróleo no REPEX e vendeu todo o produto no mercado interno. O prazo, já prorrogado uma vez, venceu sem nenhuma exportação. Assinale a afirmativa correta. |
+A | (E) Os tributos suspensos são exigidos considerando-se a data do registro da declaração de admissão. |
+O | (A) A venda no mercado interno, por si só, já violava o regime. |
+O | (B) A empresa pode obter uma segunda prorrogação, por igual período. |
+O | (C) O abastecimento de navios estrangeiros no período comprovaria a exportação exigida. |
+O | (D) Os tributos suspensos são exigidos considerando-se a data do desembaraço de admissão. |
+I | Você marcou D; gabarito E. Causa: não sabia. No descumprimento do prazo, a exigência dos tributos suspensos considera a data do registro da declaração de admissão. O desembaraço, da letra D, é o início do prazo, não a data da cobrança. Fonte: P2 - Legislação Aduaneira:4940 (RA, art. 468, § 3º). [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
+
+T | 24/12 15:52 · admite combinação com compra interna |
+MCQ | A Metalúrgica Serrana usou aço importado, com tributos pagos, em peças que já exportou. Agora quer repor o estoque com mercadoria equivalente, por meio do drawback. O tratamento aplicável à nova compra é |
+A | (D) isenção do II e alíquota zero dos demais tributos, admitida a combinação com compra no mercado interno. |
+O | (A) suspensão do II, do IPI e das contribuições, até a próxima exportação. |
+O | (B) isenção do II, com pagamento integral do IPI e das contribuições. |
+O | (C) isenção do II e alíquota zero dos demais tributos, vedada a combinação com compra no mercado interno. |
+O | (E) alíquota zero do II e isenção dos demais tributos, admitida a combinação com compra no mercado interno. |
+I | Você marcou C; gabarito D. Causa: não sabia. Repor estoque de produto já exportado é drawback isenção: isenção do II e alíquota zero dos demais. A reposição pode ser combinada ou não com compra no mercado interno. A letra C acertou os tributos e errou ao vedar a combinação. Fonte: P2 - Legislação Aduaneira:4194 (RA, art. 383, II). [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] |
+
+T | 24/12 15:52 · não exige nova exportação |
+MCQ | A Têxtil Aurora importou corante, pagou todos os tributos e usou o insumo em tecidos já exportados. Ela não pretende repor o estoque e quer recuperar o que pagou. Nesse contexto, é correto afirmar que a empresa |
+A | (A) pode pleitear o valor à Receita Federal e recebê-lo como crédito fiscal, utilizável em qualquer importação posterior. |
+O | (B) pode pleitear o valor à SECEX e recebê-lo como crédito fiscal, utilizável em qualquer importação posterior. |
+O | (C) pode pleitear o valor à Receita Federal, mas o crédito fiscal só serve para importar o mesmo insumo. |
+O | (D) pode pleitear o valor à Receita Federal, desde que assuma o compromisso de nova exportação. |
+O | (E) não pode recuperar o valor, pois o drawback só alcança tributos ainda não pagos. |
+I | Você marcou D; gabarito A. Causa: não sabia. Na restituição, a exportação já aconteceu: basta comprová-la. O valor pode vir como crédito fiscal, usado em qualquer importação posterior. Compromisso de exportar no futuro é próprio da suspensão. Fonte: P2 - Legislação Aduaneira:4195 (RA, arts. 397, parágrafo único, e 398). [[P2 - Legislação Aduaneira#Drawback: modalidades e competência (RA, arts. 383 e 397 a 399)]] |
+
+T | 24/12 15:52 · prazo conta do desembaraço de admissão |
+MCQ | A Litorânea Óleos importou óleo diesel sob o REPEX. A carga entrou no País em 28/03, a declaração de admissão foi registrada em 02/04 e o desembaraço de admissão ocorreu em 15/04. O prazo de vigência do regime começa |
+A | (B) em 15/04, data do desembaraço de admissão. |
+O | (A) em 02/04, data do registro da declaração. |
+O | (C) em 28/03, data da entrada no País. |
+O | (D) na data em que a Receita Federal habilitou a empresa. |
+O | (E) na data em que a ANP autorizou a importação. |
+I | Você marcou A; gabarito B. Causa: não sabia. O prazo mede a permanência no regime e começa no desembaraço de admissão, quando a mercadoria é liberada para ele: 15/04. A letra A usa o registro, que só importa se o prazo for descumprido. Fonte: P2 - Legislação Aduaneira:4939 (RA, art. 466). [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |

@@ -1,6 +1,6 @@
 ---
 tipo: agenda
-atualizado: 2026-12-22
+atualizado: 2026-12-24
 cssclasses:
   - agenda
 ---
@@ -547,6 +547,17 @@ dv.el("div", "").innerHTML = `<div class="nx-linhas">${linhas.slice(0, N).map(li
 > [!info]- Desempenho (14/12, /slot S2 e /aula)
 > **/aula: 6 de 9** (L1 2/3, L2 2/3, L3 2/3, intermediário). Os 3 erros têm o mesmo padrão: **trocar o elemento estrangeiro por um nacional** (comprador sediado no Brasil; plataforma contratada por empresa do Brasil; "sem saída nunca é exportação"). Funcionou: separar **conta e ordem** (contrata, não vende → imune, 30 dias da contratação) de **venda à comercial exportadora** (vende → suspenso, 180 dias); "venda à trading não é conta e ordem" ficou dominado (volta em 21/12). **/slot S2:** P1 10/15 e P2 11/15 (21 de 30), só com questões geradas da nota (o cofre não tem questão real de IPI e IR geral). Calibração da aula: certeza 0 itens, sem marca 4/5, chute 2/4; nenhuma ilusão de saber.
 
+
+## Legislação Tributária Federal (CIDE-Combustíveis e S3 de 24/12)
+
+> [!note]- O que já treinei
+> 24/12 (/slot S3, bateria P4; /aula lotes 1 e 2 de CIDE): [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]], [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]], [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]], [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]], [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]], [[P2 - Legislação Tributária Federal#CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)]], [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]] · **Caderno:** [[ERRO LEGISLAÇÃO TRIBUTÁRIA FEDERAL]] (bloco `24/12`) · **Aula:** [[Claude - P2 - Legislação Tributária Federal]] · **Destrave:** [[Destravar 2026-12-24]]
+
+> [!todo] Próxima sessão
+> **Caderno de IRPJ no TEC (Bloco II, 16 questões)**, que ficou pendente do S3 de 24/12. Antes ou depois dele, `/revisao` nos conceitos que voltam em 25/12, com `!` ou `?` em todas: CIDE em outro dia (quantidade é a base; incide na revenda e desconta), dispensa do DIAT para imóvel imune ou isento, CSLL como parte do lucro e PIS sobre a folha. Depois, `/aula` em [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] (quem pode optar: bem de produção vendido a indústria ou revendedor) e em [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]]. Ainda sem item na CIDE: dedução de PIS/Cofins, prazo de pagamento na venda interna e administração pela RFB.
+
+> [!info]- Desempenho (24/12, /slot S3 e /aula de CIDE)
+> **12 de 20** (60%): P4 9/15 (6/12 na matéria e 3/3 no contrapeso de Administrativo e Constitucional); aula L1 1/3, L2 2/2. Os 6 erros da P4 foram por desconhecimento; os 2 da aula ficaram sem causa informada. Padrão na CIDE: **ideia certa, conclusão a mais** ("integra a receita" virou "depende da receita"; "não cumulativa" virou "não incide de novo"). Funcionou: o confronto do "logo", com 2 de 2 em seguida, mas no mesmo dia, falta confirmar. Seguem em teste: ITR, PIS sobre folha e IPI por opção. Nenhuma ilusão de saber; 14 das 20 respostas sem marca de confiança.
 
 ## Direito Administrativo (Atos: desfazimento, classificação e vícios)
 

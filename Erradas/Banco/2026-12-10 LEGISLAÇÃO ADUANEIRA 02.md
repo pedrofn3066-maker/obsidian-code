@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "R7"
 situacao: dominado
 volta_em: 2026-12-29
-erros_heading: 8
+erros_heading: 10
 ---
 # prazo do REPEX: 90 dias, uma prorrogação
 

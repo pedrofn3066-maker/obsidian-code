@@ -8,6 +8,113 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/12
+
+> [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · condomínio paga só sobre a folha (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> Entidade da lista: PIS só ==sobre a folha==, a 1%.
+> Receita de aluguel não a leva para o PIS sobre a receita.
+> As duas bases juntas: ==cooperativa== nos meses em que usa as exclusões.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Quem | Folha | Receita |
+> > | --- | --- | --- |
+> > | condomínio | sim, 1% | não |
+> > | cooperativa que usa as exclusões no mês | sim | sim |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] — P2 - Legislação Tributária Federal:6060-6061 (MP 2.158-35/2001, art. 13, IX; IN RFB 2.121/2022, art. 8º)
+
+> [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · mínimo de R$ 50 substitui, não soma (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> Calcule 1% por mês ou fração sobre o imposto.
+> Deu menos de R$ 50? A multa é R$ 50.
+> O mínimo é ==piso==, não parcela que se soma.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] — P2 - Legislação Tributária Federal:8093 (Lei 9.393/1996, arts. 7º e 9º)
+
+> [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · 5% só sobre o excedente (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> Some os aportes de ==todos os planos== do ano.
+> Tire R$ 600 mil.
+> Aplique 5% só sobre o que sobrou.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IOF-seguro: fato gerador, contribuinte, responsável, base e VGBL (RIOF, arts. 18 a 22 e 24)]] — P2 - Legislação Tributária Federal:7630 (RIOF, art. 22, § 1º, I, "e", e V)
+
+> [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · denúncia a qualquer tempo, efeitos em 1º de janeiro (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> A opção produz efeitos de forma irretratável, mas o convênio pode ser ==denunciado a qualquer tempo==.
+> Os efeitos da denúncia começam em 1º de janeiro do ano seguinte.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]] — P2 - Legislação Tributária Federal:8264-8265 (Decreto 6.433/2008, arts. 10, §§ 1º e 2º, e 11)
+
+> [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · vencimento em dia não útil antecipa (análise enxuta do lote P3 da /slot S2)
+> **Explicação do Tutor:**
+> ==Cooperativa== com exclusões no mês: receita e folha.
+> Vencimento em dia não útil: ==antecipa==.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] — P2 - Legislação Tributária Federal:6062-6064 (IN RFB 2.121/2022, arts. 301, § 1º, e 305, parágrafo único)
+
+> [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · a CIDE integra a receita bruta do vendedor (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> A CIDE está ==dentro do preço== que o vendedor cobra, então entra na receita bruta dele. A conta da própria CIDE não olha o preço: olha ==m³ ou tonelada==. Uma coisa é como ela é calculada; outra é onde ela aparece.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] — P2 - Legislação Tributária Federal:8510, 8571 e 8576 (Lei 10.336/2001, arts. 4º e 5º, § 7º)
+
+> [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · só quem vende bens de produção a indústria ou revendedor (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Pergunte ==quem se credita==. Consumidor final não se credita de IPI, então a opção não teria utilidade para a loja. Quem opta é o comerciante de ==bens de produção== que vende a indústria ou revendedor, ou a cooperativa que os vende em comum.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IPI: equiparação por opção e desistência (RIPI, arts. 11 a 13)]] — P2 - Legislação Tributária Federal:6968-6971 e 6975-6979 (RIPI, art. 11)
+
+> [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · Sistema S paga 1% sobre a folha; não ter lucro não dispensa (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Sem fins lucrativos não é o mesmo que sem PIS. A regra é ==trocar a régua==: sai a receita, entra a folha. Só zera quem tem imunidade (beneficente ==certificada==) ou isenção expressa (ABL, ABI e IHGB).
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] — P2 - Legislação Tributária Federal:6060-6063 e 6067-6068 (MP 2.158-35/2001, art. 13, VI; CF, art. 195, § 7º)
+
+> [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · a base estimada parte da receita bruta deduzida (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Estimar é ==calcular sem apurar o lucro==: parte-se da receita do mês e aplica-se um percentual. Venda devolvida, cancelada ou com desconto incondicional não ficou com a empresa, por isso ==sai antes== do percentual.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IRPJ: lucro real anual — estimativas mensais e balancetes de suspensão ou redução (RIR/2018, arts. 208, 218 a 222 e 227)]] — P2 - Legislação Tributária Federal:2624, 3497 e 3524 (RIR/2018, arts. 217, 219 e 220)
+
+> [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · a CSLL paga continua sendo parte do lucro (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Despesa vem ==antes== do lucro e ajuda a obtê-lo. A CSLL vem ==depois==: só existe porque houve lucro. Logo, não reduz a base do IRPJ nem a própria base, e a vedação é constitucional.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)]] — P2 - Legislação Tributária Federal:5400-5401 e 5407 (Lei 9.316/1996, art. 1º; RE 582.525)
+
+> [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · imóvel imune ou isento é dispensado do DIAT (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> DIA==T== é de apuração do ==tributo==. Sem tributo a apurar, sem DIAT: imune e isento estão dispensados. A dispensa expressa é do DIAT, não do DIAC.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] — P2 - Legislação Tributária Federal:8090, 8092, 8111 e 8112 (Lei 9.393/1996, arts. 6º, § 1º, e 8º, §§ 2º e 3º)
+
+> [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · preço maior não muda a CIDE, só a quantidade muda (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> A relação tem ==mão única==: a CIDE entra na receita bruta, mas a receita não entra no cálculo da CIDE. Subiu o preço? A CIDE fica igual. Subiu o volume? Aí sim ela sobe.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: base de cálculo, alíquotas específicas, redução e restabelecimento (Lei 10.336, arts. 4º, 5º e 9º; Decreto 5.060/2004)]] — P2 - Legislação Tributária Federal:8510 e 8518 (Lei 10.336/2001, art. 4º); PDF 15. CIDE e CSLL, p. 6
+
+> [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · a revenda é tributada, com dedução da CIDE da importação (análise enxuta do lote 1 da /aula)
+> **Explicação do Tutor:**
+> Duas operações, ==dois fatos geradores==: importar e vender no País. A segunda não é dispensada; apenas ==desconta== a CIDE já paga. Se não incidisse na revenda, não haveria de onde deduzir.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] — P2 - Legislação Tributária Federal:8568 e 8579-8581 (Lei 10.336/2001, arts. 3º e 7º, I); PDF 15. CIDE e CSLL, p. 6
+
 ### 23/12
 
 > [!question]- 23/12/2026 · P2 - Legislação Tributária Federal · no factoring, contribuinte é quem aliena os créditos (análise enxuta do lote R1 da /revisao S1)

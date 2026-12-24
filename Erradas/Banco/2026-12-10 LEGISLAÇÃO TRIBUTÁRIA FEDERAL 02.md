@@ -19,8 +19,8 @@ causa: ""
 nivel: "iniciante"
 lote: "R3"
 situacao: ainda errando
-volta_em: 2026-12-12
-erros_heading: 4
+volta_em: 2026-12-25
+erros_heading: 5
 ---
 # só optam o comerciante de bens de produção e a cooperativa de venda em comum
 
