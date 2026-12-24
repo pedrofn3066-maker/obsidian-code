@@ -92,6 +92,8 @@ Tipos de atributos *(Estratégia RFB · Fluência em Dados, p. 13–17)*:
 | **Numérico discreto** | sim | sim | sim | valores contáveis/separados (nº de filhos, calçado 8,0/8,5/9,0 — pode ter decimal se enumerável) |
 | **Numérico contínuo** | sim | sim | sim | medições em intervalo real com granularidade potencialmente infinita (altura, peso, temperatura) |
 
+⚠️ **Número que é só rótulo:** <mark>CPF é **qualitativo nominal**</mark>. Ser escrito com algarismos não torna a variável quantitativa; pergunte se faz sentido somar ou tirar média. FGV, CVM 2024 (gab. A, impresso no PDF): CPF e sexo = qualitativos nominais; quantidade de carros comprados = quantitativo discreto *(TI Descomplicada · Teoria da Informação, p. 12)*.
+
 - **Atributos de fluência de dados (conjunto enxuto)** *(p. 20)*: precisão, pontualidade, confiabilidade, relevância, escalabilidade, custo/benefício, qualidade, validade, segurança e robustez. (Os 8 atributos centrais de um *dataset* — relevância, cobertura, profundidade, custo, história, frequência, processamento e custo de aquisição — já constam no item 1.6; o PDF lista ainda amplitude, tempo de publicação, estruturação, qualidade, tendência/viés, disponibilidade, originalidade, tecnologia, *trial*, legalidade/ética, portfólio/ortogonalidade, tipo/frequência de investimento e custo de análise, p. 18–19.)
 - **Boas métricas organizacionais** *(p. 23–26)*: baseadas em dados confiáveis, transparentes (número/percentual + unidade de medida), interpretação comum e acionáveis. Princípios: escolher **poucas métricas-chave** (3 a 5), alinhar à missão/visão, conectar à contribuição individual, usar tendências/comparações/benchmarks, aplicar o **teste de responsabilidade** (permite responsabilizar objetivamente), evitar **silos** e **métricas de autopromoção**, analisar outliers sem comprometer a utilidade prática e praticar o **descarte consciente** de indicadores obsoletos.
 
@@ -167,7 +169,7 @@ A transformação de dados é um processo no qual os dados brutos são modificad
 | **Anonimização**                | Remoção ou substituição de informações identificáveis para proteger a privacidade.                                   | Usar ao trabalhar com dados <mark style="background:rgba(136, 49, 204, 0.2)">sensíveis</mark> para cumprir regulamentos de privacidade. | Protege a privacidade dos indivíduos, conforme GDPR ou outras leis de proteção de dados.        | Remoção de nomes e endereços de um conjunto de dados de pacientes.                    |
 | **Discretização**               | Transformação de variáveis <mark style="background:rgba(240, 200, 0, 0.2)">contínuas</mark> em categorias discretas. | Usar quando variáveis contínuas precisam ser agrupadas em intervalos ou categorias.                                                     | Facilita a análise de dados categóricos e a construção de modelos de classificação.             | Transformação de idades em grupos etários (0-18, 19-35, 36-50, etc.).                 |
 | **Normalização**                | Ajuste dos valores das variáveis para um intervalo comum.                                                            | <font color="#366092">Usar quando variáveis têm escalas diferentes e precisam ser comparáveis.</font>                                   | Melhora o desempenho de algoritmos de aprendizado de máquina.                                   | Escalonamento de dados de renda anual para um intervalo de 0 a 1.                     |
-| **Padronização**                | <font color="#de7802">Transformação de dados para ter média zero e desvio padrão de um.</font>                       | Usar quando variáveis precisam ter distribuição normal.                                                                                 | Necessário para algoritmos que assumem normalidade dos dados, como PCA.                         | Ajuste de notas de teste para terem média zero e desvio padrão de um.                 |
+| **Padronização**                | <font color="#de7802">Transformação de dados para ter média zero e desvio padrão de um.</font>                       | Usar quando variáveis têm escalas diferentes e se quer média 0 e desvio 1. ⚠️ Muda a **escala**, não o **formato** da distribuição (corrigido em 24/12/2026).                                                                                 | Ajuda algoritmos sensíveis à escala, como o PCA, que **não** exige distribuição normal.                         | Ajuste de notas de teste para terem média zero e desvio padrão de um.                 |
 | **Imputação**                   | Substituição de valores ausentes por estimativas.                                                                    | Usar quando há dados ausentes que precisam ser preenchidos.                                                                             | Mantém a integridade do conjunto de dados, evitando a perda de informações.                     | Preenchimento de valores ausentes de renda com a média da renda conhecida.            |
 | **Agregação**                   | Combinação de múltiplas observações em resumos estatísticos.                                                         | Usar para simplificar grandes volumes de dados.                                                                                         | Facilita a visualização e a análise de grandes conjuntos de dados.                              | Cálculo da média mensal de vendas a partir de dados diários.                          |
 | **Codificação**                 | Transformação de dados categóricos em formatos numéricos.                                                            | Usar quando variáveis categóricas precisam ser usadas em modelos matemáticos.                                                           | Permite a inclusão de dados categóricos em algoritmos de aprendizado de máquina.                | One-hot encoding de variáveis de gênero (masculino, feminino).                        |
@@ -224,6 +226,86 @@ A transformação de dados é um processo no qual os dados brutos são modificad
 > **O padrão:** ATRFB 2023 Q56, objetivo principal do PCA; esta regra só apareceu aqui até agora (padrão de 1 prova, não confirmado). As outras provas do heading não cobraram PCA.
 > **A armadilha:** Confundir padronização/normalização (que costumam ser feitas *antes* do PCA) com o objetivo principal do PCA.
 > **Como resolver:** PCA = **redução de dimensionalidade**; padronização e normalização são escalonamento; discretização cria faixas.
+
+### Transformação de dados: escala, faixas, codificação e ausentes
+- [ ] status [dom:: 0] [peso:: 1]
+
+**A ideia em uma frase:** transformar é deixar o dado no formato que a análise pede; para saber a técnica, <mark>olhe o que **sai**</mark>: número em outra escala, faixa, coluna 0/1 ou valor preenchido.
+
+**Escala** *(TI Descomplicada · Tratamento de Dados, p. 43–48)*
+
+| Técnica | Fórmula | O que sai | Outlier |
+| --- | --- | --- | --- |
+| <mark>**Min-Max**</mark> (normalização) | (x − mín) ÷ (máx − mín) | intervalo fixo, em geral de 0 a 1 | distorce: o extremo vira o mínimo ou o máximo |
+| <mark>**Z-Score**</mark> (padronização) | (x − μ) ÷ σ | média 0 e desvio 1, sem limite fixo | também sensível, porque usa μ e σ |
+| ***Robust scaling*** | usa mediana e intervalo interquartil | escala pouco afetada | indicado quando há muitos outliers |
+| **Quantis** | leva os quantis a uma distribuição-alvo | preserva a ordem | lida bem; custo maior |
+
+Só se põe em escala variável **contínua**, não categórica. Entrou dado novo, recalculam-se μ e σ (p. 45).
+
+**Discretização (*binning*): de número para faixa** *(p. 49–51)*
+
+| Tipo | Critério | Fraqueza |
+| --- | --- | --- |
+| **Largura igual** | faixas do **mesmo tamanho** | faixas cheias e vazias se a distribuição for assimétrica |
+| **Frequência igual** | **mesma quantidade** de observações por faixa | faixas de tamanhos diferentes |
+| **Entropia** | menor mistura de classes em cada faixa; usa o rótulo | voltado à classificação |
+| **K-Means** | cada cluster vira uma faixa | (o PDF não indica) |
+
+O *binning* também **suaviza ruído**; nesse uso é técnica de **limpeza** (p. 70–72).
+
+**Codificação: de categoria para número** *(p. 52–54)*
+
+| Técnica | Como | Quando ou risco |
+| --- | --- | --- |
+| **One-hot** | uma coluna 0/1 por categoria, só **uma** ativa | poucas categorias; muitas geram colunas demais |
+| **Label** | um inteiro por categoria | o modelo pode ler uma **ordem que não existe** |
+| **Binary** | o inteiro escrito em bits | muitas categorias: cerca de log2(n) colunas |
+
+> [!tip]- Lupa: normalizar, padronizar ou discretizar?
+> **A ideia em uma frase:** normalizar e padronizar devolvem **número**; discretizar devolve **faixa**.
+>
+> **O passo a passo** (valores de 5 a 25, contas refeitas):
+> 1. Min-Max: x = 5 → **0**; 10 → 5 ÷ 20 = **0,25**; 20 → **0,75**; 25 → **1** (o PDF imprime 25 na p. 44, por engano).
+> 2. "Intervalo de 0 a 1" → Min-Max. "**Média 0 e desvio 1**" → Z-Score.
+> 3. "Número finito de intervalos", "partição sem sobreposição" → discretização.
+>
+> **O erro clássico:** achar que o Z-Score deixa os dados com distribuição normal. Ele centra e divide pelo desvio; o formato continua o mesmo ([documentação do scikit-learn](https://scikit-learn.org/stable/modules/preprocessing.html)). ⚠️ A FGV já escreveu "distribuição normal, isto é, com média igual a zero e desvio padrão igual a um" (CGE-PB 2024): na prova, essa redação aponta para a **padronização**.
+
+**Dados ausentes: remover ou imputar** *(TI Descomplicada · Tratamento de Dados, p. 29–35)*
+
+- **Remover** (linha ou coluna): amostra grande, ausência MCAR, coluna com falta demais ou pouco ligada ao resto.
+- **Imputar** (preencher): <mark>poucas observações ou forte dependência entre os atributos</mark>, que permite estimar.
+
+| Imputação | Como | Observação |
+| --- | --- | --- |
+| **Simples** | um valor só: média, mediana ou moda | fácil, mas pode enviesar |
+| ***Forward-fill* / *backward-fill*** | repete o valor **anterior** / **posterior** | séries temporais |
+| **Por regressão** | a variável com falhas vira a **dependente** | linear para contínua; logística para categórica |
+| **Múltipla** | gera várias versões, analisa cada uma e **combina** | reflete a incerteza |
+| **Interpolação linear** | reta entre dois pontos conhecidos | séries temporais |
+
+> [!tip]- Lupa: faltou dado, e agora?
+> **A ideia em uma frase:** primeiro descubra **por que** faltou; depois veja se dá para perder a linha ou se dá para estimar o valor.
+>
+> **O passo a passo:**
+> 1. Classifique a falta: MCAR, MAR ou MNAR (tabela do item 1.5, acima).
+> 2. Sobra observação e a falta é ao acaso? Remover não enviesa.
+> 3. Faltam observações, ou os atributos dependem uns dos outros? Impute.
+> 4. Interpolação, com os pontos (1; 15) e (3; 18) e x = 2: 15 + (1 ÷ 2) × 3 = **16,5**.
+>
+> **O erro clássico:** decidir sempre por imputar. O PDF diz isso do MNAR (p. 30), mas ali a falta depende do próprio valor, e preencher às cegas distorce; vale a tabela do item 1.5.
+
+> [!example]- Cobrado em prova (FGV, TI Descomplicada · Tratamento de Dados; gabarito impresso no PDF)
+> - **FGV, CGE-PB 2024 → escalas diferentes, outliers e "média zero e desvio padrão um": Z-Score (gab. D) (p. 73–74).** O que decide é "média 0 e desvio 1", não o outlier.
+> - **FGV, ISS-RJ 2023 → só se normaliza variável contínua, não categórica (gab. D) (p. 69–70).**
+> - FGV, CVM 2024 → remoção × imputação multivariável: decidem o **número de observações** e a **dependência estatística entre os atributos** (gab. E) (p. 80–81).
+> - FGV, TJ-SE 2023 → "número finito de intervalos" e "partição não sobreposta": **discretização** (p. 70–72).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Outliers: identificação e tratamento]]: o que fazer com o extremo antes de pôr em escala.
+> - [[P2 - Fluência de Dados CD#Data Mining: fases do KDD (Knowledge Discovery in Databases)]]: no KDD, imputar é **limpeza**; normalizar e discretizar são **transformação**.
+> - [[P2 - Fluência de Dados CD#Árvore de decisão, bagging e Random Forest]]: a entropia que separa as faixas é a mesma que divide a árvore.
 
 ##  4 Governança de Dados: papéis, políticas, accountability, stewardship e alinhamento estratégico.
 - [x] status [dom:: 2] [peso:: 3] ✅ 2026-09-21
@@ -805,6 +887,21 @@ O item está correto e faz uma interpretação perfeita dos coeficientes da equa
 | **Não supervisionado** | Busca estruturas e agrupamentos **sem rótulos** prévios. |
 | **Por reforço** | O agente aprende por interação com o ambiente, por **recompensas e penalidades** (pp. 3-4). |
 
+**Dois paradigmas além dos três clássicos** *(TI Descomplicada · Machine Learning, p. 20–24)*
+
+| Aprendizado | Rótulo | Palavra-chave |
+| --- | --- | --- |
+| <mark>**Semissupervisionado**</mark> | **poucos** exemplos rotulados e **muitos** sem rótulo | propagação de rótulos, pseudorrótulos |
+| <mark>**Autossupervisionado**</mark> | nenhum rótulo humano; o alvo sai do **próprio dado** | tarefa pretextual; pré-treino em larga escala, depois ajuste fino |
+
+Pseudorrótulo, em ordem: treina com os rotulados → prevê os sem rótulo → incorpora só as previsões de alta confiança → treina de novo (p. 20). O **não supervisionado** busca estrutura, sem alvo; o **autossupervisionado cria** um alvo (p. 23).
+
+> [!example]- Cobrado em prova (FGV, TI Descomplicada · Machine Learning; gabarito impresso no PDF)
+> - **FGV, TJ-RJ 2026 → algoritmos de propagação de rótulos: aprendizado semissupervisionado; *clustering* sem rótulo de saída: não supervisionado (gab. D) (p. 21–22).**
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Transfer learning]]: o pré-treino autossupervisionado é o ponto de partida que se reaproveita.
+
 | Problema | Saída | Exemplo do bizu |
 | --- | --- | --- |
 | **Classificação** | Categoria ou classe | Regular, médio risco, alto risco |
@@ -896,6 +993,38 @@ Mnemônico do bizu: <mark style="background:#fff88f">TEM RÓTULO → supervision
 
 Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HIPERPLANO · NAIVE BAYES = PROBABILIDADE</mark> (pp. 4, 11).
 
+**KNN e SVM: os ajustes que a banca cobra** *(TI Descomplicada · Machine Learning, p. 53–54, 73–76 e 100)*
+
+| | KNN | SVM |
+| --- | --- | --- |
+| Tarefas | classificação e regressão | classificação e regressão |
+| Decide por | maioria entre os **K** vizinhos mais próximos | hiperplano de **maior margem** |
+| Peça-chave | o valor de K e a distância (em geral, euclidiana) | **vetores de suporte**: os pontos mais próximos do hiperplano |
+| *Overfitting* | <mark>**K muito baixo**</mark> | **kernel** complexo demais |
+| *Underfitting* | <mark>**K muito alto**</mark> | — |
+| Ponto fraco | sensível a ruído, *outliers* e <mark>**atributos irrelevantes**</mark> | dados não linearmente separáveis, que pedem kernel |
+
+**Kernel:** função que leva os dados a um espaço de dimensão maior, onde é mais provável que um hiperplano os separe. Tipos: linear, polinomial, RBF e sigmoide (p. 74–76).
+
+> [!tip]- Lupa: o K do KNN não é o K do K-Means
+> **A ideia em uma frase:** no KNN, K conta **vizinhos**; no K-Means, K conta **grupos**.
+>
+> **O passo a passo** *(FGV, TCU 2022, K = 3; p. 55–56, distâncias refeitas)*. Classe A: (0,1), (1,0), (1,2), (2,3). Classe B: (0,2), (1,−1), (2,2), (−1,1).
+> 1. **(1,1):** a distância 1 estão (0,1), (1,0) e (1,2), todos A → **A**.
+> 2. **(0,0):** a distância 1 estão (0,1) e (1,0), ambos A. O terceiro é B, mas já há maioria → **A**.
+> 3. **(−1,2):** a distância 1 estão (−1,1) e (0,2), ambos B → **B**. Gabarito: A, A, B (letra D).
+>
+> **O erro clássico:** achar que K maior é sempre melhor. K baixo segue o ruído; K alto apaga o padrão. E o KNN é **supervisionado**: os vizinhos já têm classe.
+
+> [!example]- Cobrado em prova (TI Descomplicada · Machine Learning; gabarito impresso no PDF)
+> - **FGV, SEFAZ-AM 2022 → KNN é aprendizado supervisionado (gab. C) (p. 99).**
+> - FGV, MPE-SC 2022 → com mais atributos, relevantes e irrelevantes, a segunda classificação tende a ser diferente: o KNN é sensível a atributos não relevantes (gab. E) (p. 99–100).
+> - FGV, TJ-RN 2023 → reta que separa duas classes, com a maior distância possível até o dado mais próximo de cada lado: SVM (gab. E) (p. 107–108).
+> - Cesgranrio, IPEA 2024 → dados não linearmente separáveis, com kernel: SVM (gab. D) (p. 75–76); para evitar *overfitting* no SVM: kernel linear (gab. E) (p. 77).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Clusterização: K-Means, DBSCAN e SOM]]: o outro K, em aprendizado não supervisionado.
+
 **Complementos do Estratégia: classificação × regressão** *(Estratégia, Mineração de Dados – Básico, p. 31-65, 89-93)*
 
 - **Classificação** (supervisionada): atribui **categorias predefinidas** a novos registros a partir de dados rotulados (ex.: adimplente × inadimplente). Além de KNN, SVM e Naive Bayes, o PDF lista as **árvores de decisão** (mapeiam observações a conclusões por decisões lógicas) e as **florestas aleatórias** (<mark style="background:rgba(255,0,0,0.25)">*ensemble* de várias árvores para melhorar a classificação</mark>).
@@ -940,6 +1069,43 @@ Mnemônicos do bizu: <mark style="background:#fff88f">KNN = VIZINHOS · SVM = HI
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados CD#LSTM (Long Short-Term Memory)]] — outra arquitetura de rede neural (recorrente), para séries temporais.
+
+### Árvore de decisão, bagging e Random Forest
+- [ ] status [dom:: 0] [peso:: 1]
+
+**A ideia em uma frase:** a árvore decide por perguntas em sequência e tende a **decorar** o treino; a floresta junta muitas árvores para errar menos.
+
+**Árvore de decisão** *(TI Descomplicada · Machine Learning, p. 62–66)*: supervisionada, serve à **classificação e à regressão**. Raiz e nós internos fazem o teste, os ramos são os resultados e as folhas dão a predição. É simples e interpretável, mas tende ao <mark>**overfitting**</mark> e muda muito com pequenas mudanças no treino. Remédios: **poda** e *ensemble* (vários modelos juntos).
+
+- **Entropia** mede a **impureza** do nó: nó puro (uma classe só) = **0**; classes igualmente divididas = máxima.
+- **Ganho de informação** = entropia do pai − média das entropias dos filhos, ponderada pelo tamanho de cada um (o PDF diz só "média"). A árvore escolhe a divisão de **maior ganho**.
+
+| | ID3 | C4.5 | CART |
+| --- | --- | --- | --- |
+| Dados | só categóricos | categóricos e numéricos | categóricos e numéricos |
+| Critério | ganho de informação (entropia) | razão de ganho | <mark>índice de **Gini**</mark> |
+| Tarefa | classificação | classificação | classificação **e regressão** |
+| Poda e ausentes | não | sim | sim |
+
+**Bagging** (*bootstrap aggregating*) *(p. 67–69)*: treina modelos de forma **independente**, cada um numa amostra **com reposição**, e junta as respostas por <mark>**voto majoritário** (classificação) ou **média** (regressão)</mark>. A **Random Forest** é o bagging de árvores: menos overfitting, porém mais custo e menos interpretabilidade.
+
+> [!tip]- Lupa: Random Forest × Naive Bayes × árvore
+> **A ideia em uma frase:** a floresta **vota**, o Naive Bayes **calcula probabilidade**, a árvore sozinha **pergunta**.
+>
+> **O passo a passo:**
+> 1. "Prioris por classe", "Teorema de Bayes", "independência entre atributos" → **Naive Bayes**.
+> 2. "Várias árvores", "amostras com reposição", "voto da maioria" → **Random Forest**.
+> 3. "Raiz, nós e folhas", "ganho de informação", "Gini" → **árvore de decisão**.
+>
+> **O erro clássico:** marcar Random Forest quando o enunciado descreve probabilidades por classe (RFB 2023, Q71), ou dizer que a floresta é tão interpretável quanto uma árvore.
+
+> [!example]- Cobrado em prova (FGV, TI Descomplicada · Machine Learning; gabarito impresso no PDF)
+> - **FGV, CGE-PB 2024 → modelo simples e interpretável, que serve a base pequena: árvore de decisão (p. 97).**
+> - FGV, CGU 2022 → qual árvore classifica os quatro pontos sem erro: aplique cada regra a cada ponto e conte os erros (gab. B, conta refeita) (p. 63–64).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Overfitting e underfitting]]: o problema que a poda e a floresta combatem.
+> - [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]]: o *bootstrap* como forma de amostrar.
 
 ## Clusterização: K-Means, DBSCAN e SOM
 - [ ] status [dom:: 2] [peso:: 3] [prova:: 4]
@@ -1138,6 +1304,21 @@ Três subtipos, por escopo (podem ser intencionais ou não intencionais):
 
 ⚠️ <mark style="background:#fff88f">Treino muito bom + teste significativamente pior → forte indício de OVERFITTING.</mark> Não olhe só o desempenho absoluto: compare **treino × dados novos** (p. 13).
 
+**Data drift: o modelo que piora depois de pronto** *(TI Descomplicada · Tratamento de Dados, p. 19 e 80)*
+
+| | O que muda |
+| --- | --- |
+| <mark>***Data drift***</mark> | a distribuição das **entradas** |
+| ***Concept drift*** | a **relação** entre entrada e alvo |
+
+Detecta-se acompanhando as métricas ou comparando distribuições; trata-se atualizando o modelo. ⚠️ **Não é overfitting:** no overfitting o **teste** já vai mal; no *drift*, o teste foi bom e a queda vem **em produção**.
+
+> [!example]- Cobrado em prova (FGV, TI Descomplicada · Tratamento de Dados; gabarito impresso no PDF)
+> - FGV, CVM 2024 → 94% no teste e 72% em operação, com média e desvio dos dados diferentes: ***drifting*** (gab. B) (p. 80).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#CRISP-DM: as seis fases]]: o monitoramento fica na fase de implantação (*deployment*).
+
 Mnemônico do bizu: **OVER = "decorou". UNDER = "nem aprendeu direito"** (pp. 6, 13).
 
 **Trade-off viés-variância** (material 3.8, enviado pelo Pedro): todo modelo de ML enfrenta esse dilema.
@@ -1237,6 +1418,16 @@ A avaliação deve usar dados **distintos** dos usados para ajustar o modelo, pa
 | **Holdout** | Separa os dados em subconjuntos distintos, tipicamente **treinamento e teste**: aprende em um, é avaliado em outro. |
 | **K-Fold cross-validation** | Divide os dados em **K partes**; em cada rodada, uma parte valida e as demais treinam, alternando a parte reservada (p. 7). |
 
+**Outros métodos de validação** *(TI Descomplicada · Avaliação de Modelos, p. 23–26; bootstrap em Machine Learning, p. 68)*
+
+| Método | Como funciona | Palavra-chave |
+| --- | --- | --- |
+| **K-Fold estratificado** | cada parte mantém, aproximadamente, a **proporção das classes** da base; útil em base desbalanceada | mesma proporção |
+| **Leave-one-out** | K-Fold com K = n: cada observação é o teste **uma vez**; caro em base grande | deixa um de fora |
+| **Bootstrap** | sorteia amostras <mark>**com reposição**</mark> da mesma base | com reposição |
+
+O resultado do K-Fold é a **média** das rodadas; K alto encarece. Treino e teste são partes **disjuntas** (FGV, SEFAZ-AM 2022, gab. E, p. 41).
+
 - **Matriz de confusão:** compara a **classe real** com a **classe prevista**. Em matriz multiclasse, as previsões corretas ficam na **diagonal principal**.
 - **Acurácia** = número de previsões corretas ÷ total de previsões. ⚠️ **Isolada, pode enganar** em conjuntos muito desbalanceados; dependendo do problema, observam-se também **precisão, recall e F1-score** (p. 7).
 - **MSE** (Mean Squared Error) = média[(valor real − valor previsto)²]; métrica de **regressão**. Quanto **menor**, melhor o ajuste. ⚠️ O MSE **não** fica obrigatoriamente entre 0 e 1: a escala depende da variável (pp. 7-8).
@@ -1254,6 +1445,31 @@ Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · 
 | **F1-score** | média harmônica de precisão e sensibilidade | 2 × (precisão × recall) ÷ (precisão + recall) |
 
 - **Curva ROC**: relação entre a taxa de verdadeiros positivos e a de falsos positivos em diferentes limiares; quanto mais perto do canto superior esquerdo, melhor. A **AUC** (área sob a curva) resume o quanto o modelo separa as classes (p. 171).
+
+**Erros e taxas da matriz** *(TI Descomplicada · Avaliação de Modelos, p. 7 e 12–21)*
+
+- <mark>**Falso positivo = erro tipo 1; falso negativo = erro tipo 2.**</mark> A RFB 2023 usou esses nomes no enunciado (p. 46).
+- Taxa de verdadeiros positivos = recall. Taxa de falsos positivos = 1 − especificidade. Taxa de falsos negativos = 1 − recall.
+- **ROC:** eixo Y = taxa de verdadeiros positivos; eixo X = taxa de falsos positivos. AUC 1 = perfeito; perto de **0,5 = acaso**.
+- ⚠️ De **uma única** matriz saem acurácia, precisão, recall e F1, **não a AUC**: a curva exige variar o limiar (FGV, TCE-ES 2022, gab. D, p. 40).
+
+> [!tip]- Lupa: ler uma matriz 3 × 3
+> **A ideia em uma frase:** escolha **uma classe** e trate as outras como "não é".
+>
+> **O passo a passo** (com o real nas linhas):
+> 1. Veja onde está o **real**: linha ou coluna. Não há padrão (p. 7).
+> 2. VP = a célula da **diagonal** da classe.
+> 3. FP = o resto da **coluna** da classe (previu, mas não era).
+> 4. FN = o resto da **linha** da classe (era, mas não previu).
+> 5. FGV, TJDFT 2022, classe "rato": VP 14, FP 4, FN 6. Precisão = 14 ÷ 18 = **0,78**; recall = 14 ÷ 20 = **0,70** (gab. D).
+>
+> **O erro clássico:** trocar linha por coluna, o que troca precisão por recall; ou achar que a matriz múltipla não tem VN: por classe, tem.
+
+> [!example]- Cobrado em prova (FGV, TI Descomplicada · Avaliação de Modelos; gabarito impresso no PDF, contas refeitas)
+> - FGV, CGU 2022 → precisão ≈ 0,83 e recall ≈ 0,91 (gab. C).
+
+> [!info]- Ponte
+> - [[P1 - Estatística]]: erro tipo I e tipo II no teste de hipóteses, a mesma ideia.
 
 **Métricas de regressão** *(Estratégia RFB · ML, p. 142–144; incidência baixíssima, segundo o PDF)*: o erro é e = y − ŷ (real menos previsto).
 
@@ -1286,7 +1502,7 @@ Mnemônicos do bizu: <mark style="background:#fff88f">HOLDOUT = uma divisão · 
 > ![[mse.svg]]
 
 > [!example]- Lupa visual: resubstituição, holdout, K-Fold, leave-one-out e bootstrap
-> Os mesmos 10 clientes de um banco, testados de cinco jeitos. Azul treina, laranja testa. O contexto (banco, pacientes) é **exemplo ilustrativo (sem lastro)**. No cofre só entram holdout e K-Fold; os outros três vieram do comentário do TEC (ver [[Erradas/ERRO P2 - Fluência de Dados CD]]).
+> Os mesmos 10 clientes de um banco, testados de cinco jeitos. Azul treina, laranja testa. O contexto (banco, pacientes) é **exemplo ilustrativo (sem lastro)**. Holdout, K-Fold, leave-one-out e bootstrap estão nas tabelas acima; a resubstituição veio só do comentário do TEC (ver [[Erradas/ERRO P2 - Fluência de Dados CD]]).
 > ![[validacao-modelos.svg]]
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q72 (gab. A · oficial)
@@ -1333,6 +1549,34 @@ Mnemônico do bizu: <mark style="background:#fff88f">TRANSFER LEARNING → não 
 - **Deep learning**: redes com **muitas camadas**, que aprendem representações **hierárquicas** (as primeiras camadas pegam padrões simples; as profundas os combinam em conceitos complexos), direto de dados brutos (p. 158).
 - **Feed-forward (MLP)**: a informação vai só da entrada para a saída, **sem ciclos**; camada de entrada, uma ou mais ocultas e camada de saída (p. 159).
 - <mark>**Backpropagation**</mark>: calcula o gradiente do erro em relação aos pesos, propagando-o da **saída para as camadas anteriores**. O **gradiente descendente** ajusta os parâmetros na direção oposta ao gradiente, com uma taxa de aprendizado, "descendo a ladeira" do erro (p. 161).
+
+**Funções de ativação e camada de saída** *(TI Descomplicada · Redes Neurais, p. 8–17)*
+
+| Função | Saída | Uso ou marca |
+| --- | --- | --- |
+| **Degrau** | 0 ou 1 | limiar |
+| **Sigmoide** | entre 0 e 1 | camada de saída da classificação **binária** |
+| **Tanh** | entre −1 e 1 | parecida com a sigmoide, centrada em 0 |
+| **ReLU** = máx(0, x) | 0 ou o próprio x | negativo vira zero ("neurônio morto") |
+| **Leaky ReLU** | negativo vira um valor pequeno (αx) | corrige o neurônio morto |
+| <mark>**Softmax**</mark> | probabilidades que **somam 1** | camada de saída **multiclasse** |
+| **Linear** | o próprio valor | camada de saída da **regressão** |
+
+O neurônio faz a **soma ponderada mais o viés** e só depois aplica a ativação. O peso é da **ligação**, não do neurônio (p. 8).
+
+> [!tip]- Lupa: passar um vetor pela rede com ReLU
+> **A ideia em uma frase:** em cada camada, primeiro a conta, depois a ativação.
+>
+> **O passo a passo** (FGV, TCE-ES 2023, gab. B, p. 19–21; conta refeita):
+> 1. A camada oculta soma e dá [−0,3; 0,4; 0,4].
+> 2. ReLU: o negativo vira zero → [0; 0,4; 0,4].
+> 3. Esse vetor passa pelos pesos da camada de saída → [−0,16; 0,04].
+> 4. ReLU de novo → **[0; 0,04]**.
+>
+> **O erro clássico:** esquecer a ReLU entre as camadas, ou usar sigmoide quando a saída tem mais de duas classes exclusivas (é softmax).
+
+> [!info]- Ponte
+> - [[P1 - Estatística]]: a regressão logística usa a mesma sigmoide.
 
 | Arquitetura | Ideia | Uso típico |
 | --- | --- | --- |
@@ -1433,6 +1677,16 @@ Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos ar
 >
 > **O erro clássico:** afirmar que a ANI evolui sozinha para AGI (falso, STN 2024), chamar o "Inverno da IA" de fase de investimento maciço, ou dizer que o ML foi abandonado nos anos 1990 e 2000.
 
+> [!tip]- Lupa: o que NÃO classifica a IA em fraca ou forte
+> **A ideia em uma frase:** só dois critérios valem: o **escopo** (uma tarefa ou qualquer uma) e a **generalização** (leva ou não o que aprendeu para outro domínio).
+>
+> **O passo a passo** *(TI Descomplicada · Inteligência Artificial, p. 22–23, 37 e 92)*:
+> 1. A frase fala de tarefa específica, sem generalizar? **Fraca**: reconhecimento de fala e de imagem, tradução, diagnóstico médico, recomendação.
+> 2. Fala em aprender e resolver em domínios diferentes, como um humano? **Forte**, só teórica.
+> 3. Fala de **fluência, hardware, dono ou fornecedor**? Não classifica nada: descarte.
+>
+> **O erro clássico:** "o texto é tão convincente que a IA compreende o mundo, logo é forte". <mark>Fluente não é infalível, plausível não é verdadeiro</mark> e autonomia aparente não é ausência de limites (p. 37).
+
 > [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
 > - FGV, CGM-BH 2024 → uma tarefa = IA fraca; gera conteúdo novo = IA generativa; qualquer tarefa com eficácia humana = IA forte; passar por humano numa conversa de texto = **Teste de Turing** (gab. A) (IA, p. 206).
 > - FGV, STN 2024 → F–V–F–V: os Invernos da IA foram de ceticismo e corte; AlexNet (2012) marcou o deep learning; o ML não foi abandonado; o GPT-3 avançou a geração de texto (gab. D) (IA, p. 212).
@@ -1513,6 +1767,21 @@ Ferramentas: painéis de explicabilidade (XAI: SHAP, LIME), alertas de confiabil
 
 O PDF cita ainda o deliberativo (planejamento simbólico), o híbrido (reativo + deliberativo) e o multiagente (p. 142).
 
+> [!tip]- Lupa: "reativo" não basta; procure a memória
+> **A ideia em uma frase:** o que separa o reativo simples do baseado em modelo é **guardar ou não um estado interno**.
+>
+> **O passo a passo** *(TI Descomplicada · Inteligência Artificial, p. 63–65)*:
+> 1. Só regra "se–então" sobre o que percebe agora, sem histórico → **reativo simples**.
+> 2. Guarda uma representação interna do que não está vendo → **baseado em modelo**, que pode aparecer como <mark>**"reativo baseado em modelo"**</mark>.
+> 3. Pergunta se a ação aproxima da meta → **objetivo**. Dá nota a cada ação e escolhe a maior → **utilidade**. Muda com a experiência → **aprendizado**.
+>
+> **O erro clássico:** ler "reativo" e marcar "sem memória". Alternativas falsas do TCE-PE 2025: o reativo simples guarda histórico; o de objetivo decide ao acaso; todo agente precisa de consciência; agente só opera em ambiente totalmente observável.
+
+**O agente que usa LLM** *(p. 63–68)*: o LLM sozinho **gera texto**; o agente **escolhe e executa ações** (APIs, bancos, arquivos) até a meta, no ciclo perceber → decidir → agir → observar → reavaliar. **ReAct** intercala pensar, agir e observar; **ReWOO** planeja tudo antes e gasta menos tokens. *Tool calling* = uso de ferramentas externas.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Engenharia de prompt]]: o ReAct como técnica de prompt.
+
 > [!example]- Cobrado em prova (FGV, questões dos PDFs Flu. 24 e 25)
 > - FGV, TCE-PE 2025 → agentes baseados em **utilidade** comparam alternativas e escolhem a ação que maximiza uma função numérica; o reativo simples não guarda histórico (gab. C) (IA, p. 198).
 
@@ -1530,6 +1799,20 @@ Aplicações: responder perguntas, redigir textos, traduzir, resumir documentos,
 **Complementos do curso RFB** *(Estratégia RFB · IA, p. 138; ML, p. 163)*
 
 - O **Transformer** é a base dos LLMs: <mark>dispensa recorrência e convolução</mark>, usa **atenção** (multi-head) e processa a sequência **em paralelo**, com codificação de posição dos tokens. É o que permite manter o contexto em diálogos longos.
+
+**Como o LLM lê e escreve** *(TI Descomplicada · Inteligência Artificial, p. 39–45)*
+
+- **Gera um token por vez:** contexto → próximo token → novo contexto → próximo token (modelo **autorregressivo**).
+- **Token** pode ser palavra, parte de palavra, pontuação ou símbolo: 1 token **nem sempre** é 1 palavra.
+- <mark>**Janela de contexto**</mark>: limite, **em tokens**, do que o modelo considera de uma vez (instruções, histórico, documentos e a própria saída). Janela maior **não** garante raciocínio melhor, memória permanente nem ausência de erro.
+- **Encoder × decoder:** o encoder **representa** a entrada (BERT, bidirecional); o decoder **gera** em sequência (GPT).
+
+> [!tip]- Lupa: parâmetro do modelo × parâmetro de geração
+> **A ideia em uma frase:** um foi **aprendido** no treino; o outro é **escolhido** por quem usa.
+>
+> **O passo a passo:** 1) "175 bilhões de parâmetros" → **pesos**, ajustados no treino; 2) "temperatura", "top-p", "máximo de tokens" → **configuração** da resposta, que não altera nenhum peso.
+>
+> **O erro clássico:** dizer que mudar a temperatura retreina o modelo, ou que o usuário configura os pesos.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Gerais) · Q75 (gab. A · oficial)
 > **Trecho usado:** o PLN permite que computadores "compreendam, interpretem, analisem e gerem linguagem humana", em **texto e fala**, inclusive em recuperação de informações e assistentes virtuais (I e IV certas; II reduz a tradução; III exclui a voz).
@@ -1654,7 +1937,7 @@ Etapas de rotulação e extração pós-normalização *(Estratégia RFB · PLN,
 - **Semântica Vetorial e Hipótese Distributiva** *(p. 27–37)*: <mark>palavras que ocorrem em contextos linguísticos semelhantes tendem a ter significados semelhantes</mark> (e documentos com palavras semelhantes têm vetores semelhantes).
   - **Matriz Termo-Documento:** linhas = termos do vocabulário, colunas = documentos (espaço `|V|`-dimensional).
   - **Matriz Termo-Termo (Palavra-Contexto):** dimensão `|V| × |V|`; conta coocorrências em uma janela curta (ex.: `±4` palavras ao redor da palavra-alvo).
-  - **Similaridade de Cosseno:** mede quão semelhantes são dois vetores pelo **ângulo** entre eles, resultando em valor de `0` (díspares) a `1` (alinhados/semelhantes).
+  - **Similaridade de Cosseno:** mede quão semelhantes são dois vetores pelo **ângulo** entre eles, resultando em valor de `0` (díspares) a `1` (alinhados/semelhantes) quando os vetores não têm valores negativos, como em BoW e TF-IDF; no caso geral, como em *embeddings*, vai de `-1` (opostos) a `1` (corrigido em 24/12/2026).
 - **Bag of Words (BoW)** *(p. 38–41)*: modela o documento como conjunto **não ordenado** de palavras usando apenas a **frequência** de ocorrência. ⚠️ Ignora gramática, ordem das palavras, contexto e relações sinonímicas; gera vetores **esparsos** e sofre com termos muito frequentes (stopwords).
 - **TF-IDF (*Term Frequency – Inverse Document Frequency*)** *(p. 42–43)*: pondera a importância de um termo valorizando sua frequência no documento (`TF`) e **penalizando** termos que aparecem em muitos documentos do corpus (`IDF`):
   - `TF(t, d) = qtd. de ocorrências do termo t no documento d ÷ total de termos no documento d`
@@ -1809,7 +2092,32 @@ IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de 
 
 *(p. 140)*
 
+**Prompt × RAG × ajuste fino** *(TI Descomplicada · Inteligência Artificial, p. 42, 46–47 e 51–57)*
+
+| Recurso | Muda os pesos? | De onde vem o ganho |
+| --- | --- | --- |
+| **Engenharia de prompt** | não | instrução melhor |
+| <mark>**RAG**</mark> | não | trechos externos postos no contexto, na hora da consulta |
+| <mark>**Ajuste fino** (*fine-tuning*)</mark> | **sim** | treino adicional com dados do domínio; caro em modelo grande |
+
+- **Treinamento** ajusta os pesos; **inferência** usa o modelo pronto (p. 33).
+- **Modelo fundacional** (de base): amplo, pré-treinado, reutilizável em várias tarefas. **IA generativa**: capacidade de criar conteúdo. São correlatos, **não sinônimos** (p. 35).
+- O pré-treinamento, chamado acima de não supervisionado, aparece nesta fonte como **autossupervisionado**: o alvo é o próximo token, tirado do próprio texto.
+
+> [!tip]- Lupa: retreinou?
+> **A ideia em uma frase:** só o ajuste fino mexe no modelo; prompt e RAG mexem no que ele **lê**.
+>
+> **O passo a passo:** 1) "atualizar com documentos novos, sem treinar" → **RAG**; 2) "reescrever a instrução, dar exemplos" → **prompt**; 3) "treinar com dados do domínio", "ajustar pesos" → **ajuste fino**.
+>
+> **O erro clássico:** dizer que o RAG retreina o modelo, ou que o few-shot é uma forma de ajuste fino.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Embeddings (Word2Vec, GloVe, BERT), RAG e Dimensionalidade]]: como o RAG acha os trechos.
+> - [[P2 - Fluência de Dados CD#Transfer learning]]: o ajuste fino é uma forma de reaproveitar o pré-treino.
+
 **Riscos** (p. 129–130): desinformação e **deepfakes**; violação de **direitos autorais** (modelos treinados com obras protegidas); **alucinação** (o modelo prevê a palavra mais provável e inventa com aparência convincente); dados sensíveis (LGPD).
+
+**Alucinação: mitiga-se, não se elimina** *(TI Descomplicada · Inteligência Artificial, p. 71–72)*: o modelo é treinado para o **plausível**, não para o verdadeiro; sem informação suficiente, continua gerando. Exemplo: norma ou referência inventada. Reduzem o risco: RAG, prompt menos ambíguo, fontes adequadas, validação e supervisão humana. ⚠️ <mark>Nenhum mecanismo elimina por completo</mark>: alternativa com "elimina" ou "garante" é suspeita.
 
 > [!tip]- Lupa: generativo × discriminativo
 > **A ideia em uma frase:** o generativo aprende **como o dado é feito** e por isso consegue fabricar outro; o discriminativo só aprende **onde fica a fronteira** entre as classes.
@@ -1848,6 +2156,18 @@ IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de 
 
 *(p. 150–151)*
 
+**Parâmetros de geração** *(TI Descomplicada · Inteligência Artificial, p. 36 e 49–50)*: ajustam a resposta **sem mudar o modelo**. A saída é **probabilística**: o mesmo prompt pode dar respostas diferentes.
+
+| Parâmetro | Controla |
+| --- | --- |
+| <mark>**Temperatura**</mark> | aleatoriedade: **baixa** = previsível e conservadora; **alta** = variada e criativa |
+| **Top-k** | escolhe só entre os **k** tokens mais prováveis |
+| **Top-p** | escolhe no menor grupo de tokens cuja probabilidade somada chega a **p** |
+| **Máximo de tokens** | tamanho da saída |
+| ***Stop sequence*** | sequência que encerra a geração |
+
+⚠️ Temperatura baixa reduz a **variação**, não garante a **verdade** (dedução; o PDF não escreve a frase).
+
 > [!tip]- Lupa: quantos exemplos o prompt traz?
 > **A ideia em uma frase:** o número de exemplos separa zero-shot de few-shot; o pedido de raciocínio em passos é o que faz o CoT.
 >
@@ -1881,6 +2201,26 @@ IA generativa cria **conteúdo novo** (texto, imagem, som, código) a partir de 
   - **Envenenamento de dados (*Training Data Poisoning*):** adulteração maliciosa de dados de pré-treinamento ou *fine-tuning* para injetar **vieses**, *backdoors* ou respostas corrompidas no modelo.
   - **Separação rigorosa e *data leakage*:** manter separação estrita entre bases de **treinamento, validação e teste** para evitar vazamento de dados (*data leakage*) que mascare a acurácia real; testar resiliência com *adversarial testing* antes de ir à produção.
   - **Privacidade na origem:** aplicar **anonimização/pseudonimização**, minimização de dados, controle de linhagem (*data lineage*) e revisão de licenças/sigilo antes de incorporar qualquer base ao pipeline de IA.
+
+**Outras ameaças** *(TI Descomplicada · Inteligência Artificial, p. 69 e 77–78)*
+
+| Ameaça | O que é |
+| --- | --- |
+| <mark>***Jailbreak***</mark> | contornar de propósito as **travas do modelo** para obter o que ele bloqueia |
+| **Agência excessiva** (*excessive agency*) | agente com **permissão demais** ou sem supervisão |
+| **Esgotamento de recursos** | entradas que consomem tokens, processamento e dinheiro |
+
+O envenenamento também atinge a **base do RAG**, não só o treino. *Guardrails* **reduzem** o risco, não o eliminam (p. 78).
+
+> [!tip]- Lupa: *jailbreak* × *prompt injection* e os dois "data leakage"
+> **A ideia em uma frase:** no *jailbreak*, quem usa quer **furar a trava**; na *injection*, uma instrução maliciosa **desvia** o modelo das regras.
+>
+> **O passo a passo:** 1) o alvo é o conteúdo bloqueado pelo modelo → ***jailbreak***; 2) a instrução manda ignorar as regras ou vem escondida em página, documento ou e-mail → ***prompt injection***; 3) "*data leakage*" em segurança = **exposição de dado sensível** em prompt, resposta ou log; em ML = **mistura entre treino e teste**. O contexto decide.
+>
+> **O erro clássico:** tratar os dois sentidos de *data leakage* como um só.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados CD#Portaria RFB 647/2026: uso, rastreabilidade, capacitação e disposições finais (arts. 15 a 27)]]: os deveres de quem usa IA na Receita, inclusive revisar e validar o resultado.
 
 > [!tip]- Lupa: 3 ameaças clássicas de segurança em IA (OWASP LLM)
 > - **A ideia:** na IA generativa, o risco existe na **entrada** (prompt), na **base** (treinamento/RAG) e na **saída** (vazamento).
@@ -2555,6 +2895,57 @@ Ferramentas de mercado citadas como exemplo de BI: **<mark style="background:rgb
 
 > [!warning]- Pendência de autoria
 > O material-fonte só cita esses nomes, sem comparar recursos, licenciamento ou arquitetura entre eles. Para um heading mais completo (o que cada ferramenta faz de diferente), falta capturar material específico sobre BI de mercado.
+
+**Qual gráfico responde a qual pergunta** *(TI Descomplicada · Análise Exploratória, p. 24–46)*
+
+| A questão descreve | Gráfico | Detalhe que decide |
+| --- | --- | --- |
+| evolução no tempo, tendência, sazonalidade | **linha** | pontos ligados sugerem continuidade |
+| evolução **com volume ou acúmulo** | **área** | a área sob a linha é preenchida |
+| comparar categorias | **barras** | comprimento proporcional ao valor |
+| valor inicial, acréscimos e decréscimos até o final | **cascata** (*waterfall*) | mostra o impacto de cada etapa |
+| partes de um todo, poucas categorias | **pizza** ou rosca | a rosca tem o centro vazio |
+| <mark>**hierarquia** e proporção</mark> | ***treemap*** (mapa de árvore) | retângulos aninhados, área proporcional |
+| distribuição de variável contínua | **histograma** | barras adjacentes |
+| relação entre duas variáveis numéricas | **dispersão** | cada ponto é um par (x, y) |
+| quartis, mediana e outliers | ***box plot*** | compara grupos |
+| quartis **e densidade** | **violino** | mais largo onde há mais dados |
+| <mark>intensidade numa matriz</mark> | ***heatmap*** (mapa de calor) | a **cor** representa o valor da célula |
+| **fluxo** entre etapas, perdas | **Sankey** | largura da seta proporcional à quantidade |
+| várias variáveis quantitativas por item | **radar** | eixos saem de um centro |
+| uma métrica contra a meta | ***gauge*** (velocímetro) ou ***bullet*** | o *bullet* é compacto e traz a marca da meta |
+| relações entre entidades | **grafo** (rede) | nós e arestas |
+
+**Mapas** *(p. 51–53)*
+
+| Mapa | Como representa |
+| --- | --- |
+| <mark>**Coroplético**</mark> | **regiões** pintadas por tonalidade: claro = menor, escuro = maior |
+| **Bolhas** | círculo de **tamanho** proporcional ao valor, no ponto geográfico |
+| ***Hexbin*** | grade de **hexágonos**; a cor indica a densidade de pontos |
+| **Conexões** | linhas entre locais; espessura ou cor = intensidade do fluxo |
+
+⚠️ Mapa **de árvore** (*treemap*) não é mapa geográfico: foi distrator na SEFAZ-AM 2022 e gabarito no TCE-PA 2024.
+
+> [!tip]- Lupa: os gráficos que a banca troca
+> **A ideia em uma frase:** ache a palavra do enunciado que só um gráfico atende.
+>
+> **O passo a passo:**
+> 1. Tem hierarquia? *Treemap*. Só cor numa grade? *Heatmap*.
+> 2. Só quartis? *Box plot*. Quartis e formato da distribuição? Violino.
+> 3. Categorias separadas? Barras. Variável contínua em faixas? Histograma.
+> 4. Evolução simples? Linha. Evolução com volume? Área.
+>
+> **O erro clássico:** escolher o *treemap* porque a palavra "mapa" aparece, ou o histograma para comparar categorias.
+
+> [!example]- Cobrado em prova (FGV, TI Descomplicada · Análise Exploratória)
+> - **FGV, SEFAZ-AM 2022 → regiões com sombreamento de claro a escuro: mapa coroplético (gab. D, oficial) (p. 61–62)** · [[FGV 2022 - SEFAZ-AM - AFTE (Prova II)#Q31]]
+> - FGV, TCE-PA 2024 → figura de retângulos aninhados: ***treemap*** (gab. C, impresso no PDF) (p. 61).
+> - FGV, TCE-PI 2024 → várias variáveis em eixos que partem do centro: **radar** (gabarito impresso no PDF) (p. 49–50).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Gráficos, estatística e pacotes]]: os comandos em R (`hist`, `boxplot`, `geom_`).
+> - [[P1 - Estatística#Distribuição de frequências]]: histograma, polígono e ogiva.
 
 > [!info]- Ponte
 > A dúvida #3116008, em `Erradas/ERRO P2 - Fluência de Dados CD.md` (heading Dúvidas respondidas), erra justamente ao confundir OLAP (componente técnico) com QlikView (ferramenta) — a pegadinha central deste heading. Ver também [[#- Business Intelligence e Analytics|Business Intelligence e Analytics]], que já cita as mesmas ferramentas.

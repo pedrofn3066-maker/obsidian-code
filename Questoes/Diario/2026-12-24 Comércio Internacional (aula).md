@@ -11,7 +11,7 @@ slot:
 total: 9
 acertos: 6
 tempo_min: 17
-erro_tipo:
+erro_tipo: desconhecimento
 banca: FGV
 origem: aula
 tec:

@@ -873,13 +873,13 @@ Assim, cada uma dessas dependências é "não trivial" pois não é uma repeti�
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q37 (gab. A · preliminar) e FCC 2026 · SEFAZ-MT (FTE, Específicos) · Q31 (gab. D · preliminar)
 > **Trecho usado:** "a chave primária também exige que todos os seus atributos sejam obrigatoriamente preenchidos, ou seja, não admite valores NULL"
-> **Como cobrou:** troca de termo — a errada (D) "A chave primária admite valor nulo em uma de suas colunas, desde que outro atributo da tabela garanta a distinção inequívoca entre as tuplas armazenadas" contraria a nota; a certa é "(A) A chave estrangeira é o atributo, ou o conjunto de atributos, que referencia a chave primária de outra tabela, assegurando a integridade referencial entre elas" (a definição de chave estrangeira não está na nota).
+> **Como cobrou:** troca de termo — a errada (D) "A chave primária admite valor nulo em uma de suas colunas, desde que outro atributo da tabela garanta a distinção inequívoca entre as tuplas armazenadas" contraria a nota; a certa é "(A) A chave estrangeira é o atributo, ou o conjunto de atributos, que referencia a chave primária de outra tabela, assegurando a integridade referencial entre elas" (a definição de chave estrangeira está no quadro de chaves deste heading).
 > **Como cobrou:** conceito — a certa é «(D) … estabelecer a Chave Primária para identificar cada registro de forma única, enquanto a Chave Estrangeira … garantir a Integridade Referencial»; (A) admite chave primária nula
 > **Lastro:** PDF p. 13 · Q37 · PDF p. 7 · [[FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Específicos)#Q31]]
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q35 (gab. B · preliminar)
 > **Trecho usado:** "A condição BCNF é mais forte que a condição 3NF. Em outras palavras, toda relação que está na BCNF também está na 3NF."
-> **Como cobrou:** conceito — ordem de aplicação das formas normais; a certa é "(B) 2, 4, 1, 3" (1FN, 2FN, 3FN, BCNF). O item (3) diz "Forma normal de Boyce-Codd, que trata das dependências funcionais cujo determinante não é chave candidata". A nota cobre só o BCNF; 1FN a 3FN não estão nela.
+> **Como cobrou:** conceito — ordem de aplicação das formas normais; a certa é "(B) 2, 4, 1, 3" (1FN, 2FN, 3FN, BCNF). O item (3) diz "Forma normal de Boyce-Codd, que trata das dependências funcionais cujo determinante não é chave candidata". O BCNF está neste heading; 1FN a 3FN, em [[P2 - Fluência de Dados BD#- Normalização]].
 > **Lastro:** PDF p. 13 · Q35
 
 ### 1.6 AS REGRAS DE CODD
@@ -943,6 +943,7 @@ O **MER** é um dos modelos conceituais mais usados em projeto de banco de dados
 | Atributo **derivado** | elipse de **bordas pontilhadas** | obtido de outros atributos armazenados (idade, a partir da data de nascimento) |
 | Atributo-**chave** | nome **sublinhado** | único para cada registro da entidade (CPF) |
 | **Relacionamento** | losango | como as entidades se associam |
+| Entidade **associativa** | <mark>losango **dentro** de um retângulo</mark> | relacionamento tratado como entidade: N:N com atributos próprios, ou ao qual outro relacionamento precisa se ligar *(TI Descomplicada · MER, p. 7, 14 e 38)* |
 | Entidade **fraca** | retângulo dentro de retângulo | não tem atributo-chave |
 | Relacionamento de **identificação** | losango de borda dupla | liga a entidade fraca à forte |
 | **Chave parcial** | sublinhado **pontilhado** | identifica a fraca entre as ligadas à mesma entidade forte |
@@ -1025,17 +1026,17 @@ Uma restrição **não substitui** a outra; as combinações são disjunção to
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#modelagem de um banco de dados|Modelagem de um banco de dados]]: o MER é a ferramenta da fase de modelagem conceitual (a questão IBAM Guarulhos Q39 cobrou a ordem das fases).
-> - [[P2 - Fluência de Dados BD#- Modelagem e Mapeamento ER-relacional|Modelagem e Mapeamento ER-relacional]]: próximo passo, do MER para tabelas; heading ainda sem corpo.
+> - [[P2 - Fluência de Dados BD#- Modelagem e Mapeamento ER-relacional|Modelagem e Mapeamento ER-relacional]]: próximo passo, do MER para tabelas.
 > - [[P2 - Fluência de Dados BD#- Consultas e Comandos em SQL|Consultas e Comandos em SQL]]: a chave primária composta da tabela LIVRO usa o mesmo par (CPF_AUTOR, TITULO) da entidade fraca.
 > - [[P2 - Fluência de Dados BD#NoSQL|NoSQL]]: atributo composto também aparece como atributo aninhado em documentos.
 
 **Complementos do curso RFB: Chen e especialização** *(Estratégia RFB · Modelagem de dados, questões comentadas)*
 
-- Na notação de **Chen**: entidade = retângulo; relacionamento = losango; atributo = elipse. A **entidade associativa** (relacionamento tratado como entidade) é a do gab. B da questão de São José dos Campos, que o comentário do PDF descreve como losango ligando entidades (p. 36). ⚠️ A figura é imagem no PDF; não conferida.
+- Na notação de **Chen**: entidade = retângulo; relacionamento = losango; atributo = elipse. A **entidade associativa** (relacionamento tratado como entidade) é a do gab. B da questão de São José dos Campos, <mark>**losango dentro de um retângulo**</mark>; losango sozinho é só relacionamento (figuras conferidas em TI Descomplicada · MER, p. 7, 14, 67 e 68). O distrator é o inverso, o retângulo dentro do losango.
 - Especialização **incondicional** (total): toda ocorrência da genérica tem correspondente numa especializada; **condicional** (parcial): nem toda tem. As especializadas **herdam** atributos e relacionamentos (p. 121).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 13)
-> - **FGV, São José dos Campos 2024 (Auditor Tributário) → símbolo da entidade associativa na notação de Chen (gab. B, descrito pelo PDF como losango) (p. 36).**
+> - **FGV, São José dos Campos 2024 (Auditor Tributário) → símbolo da entidade associativa na notação de Chen (gab. B, losango dentro de um retângulo) (p. 36; figura conferida em TI Descomplicada · MER, p. 67).**
 > - **FGV, SEFIN-RO 2017 → cada disciplina tem um só professor e aceita vários alunos: certas I (alunos × professores N:M) e II (professores × disciplinas 1:N); errada III (o professor não ministra "necessariamente uma só") (gab. D) (p. 136).**
 > - FGV, MPU 2025 → juiz tem nenhum, um ou vários processos; processo tem um e só um juiz: o diagrama 1:N da alternativa C (p. 122); a figura é imagem.
 > - FGV, MP-RJ 2025 → generalização/especialização: só a II certa (herança de propriedades); erradas: símbolo de elipse e a definição trocada de incondicional (gab. E) (p. 121).
@@ -1084,6 +1085,34 @@ A **cardinalidade** indica quantas ocorrências de uma entidade podem ou devem a
 > **Passo a passo:** (1) Pergunte, de cada lado, "quantos do outro lado, no máximo?". (2) Se um lado tem "muitos" e o outro "um" (1:N), a chave do lado 1 vai para a tabela do lado N: cada cartão tem uma pessoa, então o cartão guarda a chave da pessoa. (3) Se os dois lados têm "muitos" (N:N), nenhum dos dois consegue guardar uma lista de chaves: cria-se a tabela associativa. (4) 1:1: olhe a cardinalidade mínima.
 > **Erro clássico:** pôr a chave estrangeira no lado 1, ou achar que a chave estrangeira não pode ser nula. Pode, quando a participação é opcional (o aluno ainda não matriculado, p. 64).
 
+**Ler a cardinalidade no `CREATE TABLE`** *(TI Descomplicada · Modelo Relacional, p. 92–93)*
+
+Olhe só para a coluna da chave estrangeira. **Filha** = a tabela que tem a FK; **pai** = a tabela referenciada.
+
+| Declaração da FK | Filha → pai | Pai → filha |
+| --- | --- | --- |
+| aceita `NULL`, sem `UNIQUE` | <mark>(0,1)</mark> | (0,n) |
+| `NOT NULL`, sem `UNIQUE` | (1,1) | (0,n) |
+| aceita `NULL`, com `UNIQUE` | (0,1) | (0,1) |
+| `NOT NULL` e `UNIQUE` | (1,1) | (0,1) |
+
+A apostila resolve a primeira linha; as outras três aplicam as mesmas regras.
+
+> [!tip]- Lupa: duas palavras decidem a cardinalidade
+> **A ideia em uma frase:** `NULL` mexe no **mínimo** da filha; `UNIQUE` mexe no **máximo** do pai.
+>
+> **O passo a passo** *(FGV, TCE-TO 2022: `B2 int`, FK de T2 para `T1(A1)`)*:
+> 1. **Ache a FK:** B2, em T2. Logo, T2 é a filha e T1 é o pai.
+> 2. **Aceita nulo?** Não há `NOT NULL`, então aceita: a linha de T2 pode ficar sem par, mínimo **0**.
+> 3. **Máximo da filha:** sempre **1**, porque a FK aponta para uma coluna única.
+> 4. **Tem `UNIQUE` na FK?** Não: o valor pode se repetir, e uma linha de T1 pode ter **n** linhas em T2.
+> 5. **Resposta:** cada linha de T2 se relaciona a **0 ou 1** linha de T1 (gab. D).
+>
+> **O erro clássico:** olhar o `UNIQUE` ou o `NOT NULL` da **chave primária** (A1, A2). Quem decide é a coluna da **FK**. Outro: inverter o sentido, pois "cada linha de T1" pede a coluna pai → filha.
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#CREATE TABLE, tipos e restrições]]: o que `UNIQUE`, `NOT NULL` e `FOREIGN KEY` fazem, com a mesma questão do TCE-TO.
+
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 14)
 > - FGV, MP-SC 2022 → em T2, a coluna A é UNIQUE, não nula e chave estrangeira para a chave primária de T1: o relacionamento é 1:1 (gab. A) (p. 125).
 > - FGV, IMBEL 2021 → o relacionamento M:N se implementa com tabela (gab. D) (p. 127).
@@ -1131,6 +1160,38 @@ IDEF1X (*Integration Definition for Information Modeling*) é um método de mode
 ## - Álgebra Relacional
 - [ ] status [dom:: 2] [peso:: 3]
 
+Linguagem formal para operar relações (tabelas): cada operação recebe relações e devolve outra relação *(TI Descomplicada · SQL 1, p. 5–24)*.
+
+| Operação | Símbolo | O que faz | Em SQL | Tipo |
+| --- | --- | --- | --- | --- |
+| <mark>**Seleção**</mark> | σ | escolhe **linhas** | `WHERE` | primitiva |
+| <mark>**Projeção**</mark> | π | escolhe **colunas** | `SELECT` | primitiva |
+| **Produto cartesiano** | × | combina cada linha de uma com todas da outra | `FROM A, B` | primitiva |
+| **União** | ∪ | linhas de uma ou de outra | `UNION` | primitiva |
+| **Diferença** | − | linhas da 1ª que não estão na 2ª; **a ordem importa** | `EXCEPT` ou `NOT EXISTS` | primitiva |
+| **Renomeação** | ρ | troca o nome | `AS` | primitiva |
+| **Interseção** | ∩ | linhas que estão nas duas | `INTERSECT` | adicional |
+| **Junção** | ⋈ | produto com condição | `JOIN` | adicional |
+| **Divisão** | ÷ | quem se relaciona com **todos** | dois `NOT EXISTS` | adicional |
+| **Atribuição** | ← | guarda um resultado intermediário | (sem equivalente direto) | adicional |
+
+União, interseção e diferença eliminam as repetidas. A coluna "Em SQL" cruza as duas aulas de SQL do curso; não é um quadro do PDF. **Primitiva** é a que **não** se obtém combinando as outras (o PDF, p. 22, inverte essa frase; vale o enunciado da FGV da p. 23).
+
+> [!tip]- Lupa: o SELECT do SQL não é a seleção
+> **A ideia em uma frase:** a **seleção** da álgebra é o **WHERE**; o **SELECT** do SQL é a **projeção**.
+>
+> **O passo a passo:** em `SELECT a.X, b.Y FROM T1 a, T2 b WHERE a.R = b.S`: 1) `FROM` com duas tabelas → **produto**; 2) `WHERE` → **seleção**; 3) lista do `SELECT` → **projeção** (FGV, PGM Niterói 2023, gab. D, p. 25).
+>
+> **O erro clássico:** traduzir pela palavra e casar SELECT com seleção.
+
+> [!example]- Cobrado em prova (FGV, TI Descomplicada · SQL 1; gabarito impresso no PDF)
+> - FGV, ALE-RO 2018 → operações primitivas: diferença, projeção, produto, seleção e união (gab. B) (p. 23).
+> - FGV, TCE-TO 2022 → consulta com `NOT EXISTS`: além de produto, projeção e seleção, entra a **diferença** (gab. D) (p. 29–30).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#Subconsultas: IN, EXISTS e anti-junção]]: diferença e divisão escritas em SQL.
+> - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]]: JOIN e operadores de conjunto.
+
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15 · SQL)
 > - FGV, MPU 2025 → a **seleção** da álgebra relacional corresponde ao **WHERE** do SQL (o SELECT do SQL escolhe colunas) (gab. A) (p. 308–309).
 > - FGV, DPE-RO 2025 → **aridade** = número de atributos: `tb_armazem` (cod_a, localizacao, ramal) tem aridade **3** (gab. A) (p. 309–310).
@@ -1141,6 +1202,42 @@ IDEF1X (*Integration Definition for Information Modeling*) é um método de mode
 (https://www.tecconcursos.com.br/aulas/materias/141/assuntos/2380).
 
 Processo sistemático de decomposição de tabelas relacionais para **eliminar redundâncias desnecessárias** e **anomalias de inserção, atualização e exclusão**. As formas normais são **cumulativas** (para estar na 3FN, precisa estar antes na 1FN e na 2FN).
+
+**Dependência funcional: a base das formas normais** *(TI Descomplicada · Modelo Relacional, p. 20 e 24–27)*
+
+<mark>**A → B**</mark>: duas linhas com o mesmo A têm obrigatoriamente o mesmo B. A é o **determinante**; B, o **dependente**.
+
+| Regra | Forma | Tipo |
+| --- | --- | --- |
+| **Reflexão** | se B está contido em A, então A → B | axioma de Armstrong |
+| **Aumento** | A → B, então AC → BC (<mark>o **mesmo** C dos dois lados</mark>) | axioma de Armstrong |
+| **Transitividade** | A → B e B → C, então A → C | axioma de Armstrong |
+| Autodeterminação | A → A | derivada |
+| Decomposição | A → BC, então A → B e A → C | derivada |
+| União | A → B e A → C, então A → BC | derivada |
+| Composição | A → B e C → D, então AC → BD | derivada |
+
+> [!tip]- Lupa: achar a chave a partir das dependências
+> **A ideia em uma frase:** é chave quem, seguindo as setas, alcança **todas** as colunas.
+>
+> **O passo a passo** *(p. 9 e 96–97; FGV, TJ-SE 2023)*: X→Y, X→Z, Z→X, Y→Z, X→W.
+> 1. Parta de cada lado esquerdo e siga as setas até não crescer mais.
+> 2. X alcança Y, Z e W: tudo. Z alcança X e, por ele, o resto. Y alcança Z, depois X e o resto. W não alcança nada.
+> 3. Quem alcançou tudo é **superchave**; sem atributo sobrando, é **chave candidata**. Aqui: X, Y e Z.
+> 4. No `CREATE TABLE`: `UNIQUE` em X, em Y e em Z, **separadamente** (gab. C). `UNIQUE (X, Y, Z)` só garante o trio, não cada coluna.
+>
+> **O erro clássico:** no aumento, trocar a letra. De X → Y sai XW → **YW**, não XW → ZW.
+
+> [!example]- Cobrado em prova (FGV, TI Descomplicada · Modelo Relacional; gabarito impresso no PDF)
+> - FGV, MPE-SC 2022 → certas a transitividade e XYZW → Y (reflexão); errada X → Y, logo XW → ZW (gab. C) (p. 27).
+> - FGV, MPE-SC 2023 → CPF e CNH individuais: CPF → Data, CNH → Data, CPF → CNH e CNH → CPF; a data de nascimento não determina nada (gab. A) (p. 91).
+> - FGV, TCE-TO 2022 → A e B, cada um `UNIQUE NOT NULL`: cada um determina o outro e as demais colunas (gab. E) (p. 27–28).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Conceitos e Fundamentos de Modelo Relacional;]]: superchave, chave candidata e FNBC.
+> - [[P2 - Fluência de Dados BD#CREATE TABLE, tipos e restrições]]: `UNIQUE` isolado × em conjunto.
+
+**As formas normais**
 
 | Forma Normal | Requisito prévio | O que elimina | Critério técnico de prova (FCC / Discursiva) |
 | --- | --- | --- | --- |
@@ -1159,6 +1256,24 @@ Processo sistemático de decomposição de tabelas relacionais para **eliminar r
 > 1. **Tem lista/vários valores numa célula (ex.: telefones ou itens na mesma linha)?** Tire para uma nova tabela com FK da original $\implies$ atingiu **1FN**.
 > 2. **A chave primária é composta $(A, B)$ e existe coluna que depende só de $A$ ou só de $B$?** Separe essa coluna numa tabela própria com PK $A$ (ou $B$) $\implies$ atingiu **2FN**.
 > 3. **Existe coluna não-chave determinando outra não-chave (ex.: `cod_municipio → nome_municipio`)?** Extraia para uma nova tabela (`MUNICIPIO(cod_municipio PK, nome_municipio)`) deixando `cod_municipio` como FK $\implies$ atingiu **3FN**.
+
+**Atalhos de 2FN e 3FN** *(TI Descomplicada · Modelo Relacional, p. 19–22, 30, 32, 54, 59 e 76)*
+
+| O enunciado diz | Conclua |
+| --- | --- |
+| está na 1FN e a chave primária tem **uma só coluna** | <mark>já está na **2FN**</mark>: não existe parte da chave (p. 19 e 32) |
+| há **campo calculado** a partir de colunas não chave | <mark>fere a **3FN**</mark>: não-chave depende de não-chave (p. 21–22 e 76) |
+| "não há dependência transitiva, logo está na 3FN" | **errado**: falta garantir a 1FN e a 2FN (p. 54 e 59) |
+| "decomposição de **junção não aditiva**", com n > 2 | **5FN** (p. 30) |
+
+> [!example]- Cobrado em prova (TI Descomplicada · Modelo Relacional; gabarito impresso no PDF)
+> - **FGV, SEFAZ-MT 2023 → 2FN = 1FN, e nenhuma coluna fora da chave primária depende parcialmente dela (gab. C) (p. 32).**
+> - FGV, DATAPREV 2024 → dependência que exige decomposição de junção não aditiva, com n > 2: 5FN (gab. D) (p. 30).
+> - FCC, DPE-AM 2018 → `Valor_Total_Honorario` = percentual × valor da causa: não está na 3FN (gab. C) (p. 21–22).
+> - FCC, TJ-MA 2019 → campo calculado viola direta e principalmente a 3FN (gab. C) (p. 76).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Conceitos e Fundamentos de Modelo Relacional;]]: chave candidata, que explica por que depender dela não fere a 3FN.
 
 
 
@@ -1402,6 +1517,23 @@ UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17
 > **Como cobrou:** conceito — lacunas I, II e III; a certa é "(E) WHERE; AND; ORDER BY"; a (B) põe HAVING no filtro de linhas
 > **Lastro:** PDF p. 2 · [[FCC 2026 - ISS Manaus - AFTM (Específicos)#Q1]]
 
+**CASE: o "se" dentro do SELECT** *(TI Descomplicada · SQL 2, p. 16–18, 144 e 159–160)*
+
+| Forma | Sintaxe |
+| --- | --- |
+| Com condição | `CASE WHEN cond1 THEN v1 WHEN cond2 THEN v2 ELSE v3 END AS coluna` |
+| Simples (compara um valor) | `CASE genero WHEN 'M' THEN 'Masculino' ELSE 'Feminino' END AS genero_por_extenso` |
+
+- Avalia na ordem escrita e <mark>**para na primeira condição verdadeira**</mark>. Com `> 30` QUENTE, `> 15` AGRADAVEL e o resto FRIO, inverter as duas primeiras faz 32 virar AGRADAVEL.
+- Cria uma coluna **no resultado**; não altera a tabela. Também cabe no UPDATE: `SET coluna = CASE ... END` (p. 144).
+- Sem ELSE e sem condição verdadeira, devolve NULL (teste próprio; o PDF não diz).
+
+> [!example]- Cobrado em prova (FGV, TI Descomplicada · SQL 2; gabarito impresso no PDF)
+> - FGV, TRT-16 2022 → a sintaxe certa é a forma simples do quadro acima (gab. A). Erradas: `equal to`, `otherwise`, `when` sem `case` e falta do `then` (p. 159–160).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#NULL e lógica de três valores]]: `COALESCE` e a contagem condicional com CASE.
+
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
 > - FGV, PC-MG 2025 → igualdade exata: `SELECT * FROM clientes WHERE cidade = 'São Paulo';` (LIKE é para padrão; IN pede parênteses) (gab. B) (p. 289–290).
 > - FGV, CM Fortaleza 2024 → "Smart" em qualquer posição do tipo: `Tipo LIKE '%Smart%'` (gab. C) (p. 301–303).
@@ -1455,6 +1587,46 @@ O AND e o OR são simétricos: `NULL AND TRUE` dá o mesmo que `TRUE AND NULL` (
 > 4. Exemplo do PDF (FGV STN 2024, p. 140–141): X = 10, Y = 20, Z = null. `Z is null or Z = null` → TRUE OR ? = **TRUE**, a linha volta. `not Z is null or Z = null` → FALSE OR ? = ?, a linha não volta.
 >
 > **O erro clássico:** achar que `nota <> null` traz as linhas preenchidas (traz **zero**) ou que `NOT (E = NULL)` equivale a `NOT (E IS NULL)` (não equivale).
+
+**NULL nas funções de agregação** *(TI Descomplicada · SQL 2, p. 49–51; contagens refeitas em banco de teste, porque o PDF erra a linha de RH 2025)*
+
+Tabela `receita`: Vendas 120 e NULL (2025), Vendas 200 (2026), RH 60 (2025), RH 80 (2026), TI NULL (2026). Agrupando por setor e ano:
+
+| Grupo | `COUNT(valor)` | `COUNT(*)` |
+| --- | --- | --- |
+| Vendas 2025 | 1 | 2 |
+| Vendas 2026 | 1 | 1 |
+| RH 2025 | 1 | 1 |
+| RH 2026 | 1 | 1 |
+| TI 2026 | <mark>**0**</mark> | 1 |
+
+- O grupo que só tem nulo **continua aparecendo**, com contagem 0.
+- ⚠️ `COUNT(valor > 100)` **não** conta quem passa de 100: conta todo resultado não nulo (na tabela, 4; só 2 valores passam). O PDF ensina o contrário na p. 49. Contagem condicional se faz com `COUNT(CASE WHEN valor > 100 THEN 1 END)` ou com WHERE.
+- `AVG` ignora os nulos: `AVG(valor)` = 460 ÷ 4 = **115**; `AVG(COALESCE(valor, 0))` = 460 ÷ 6 ≈ **76,67** (teste próprio, com a tabela do PDF).
+- Sem nenhuma linha, `COUNT` dá **0** e `SUM` dá **NULL** ([documentação do PostgreSQL](https://www.postgresql.org/docs/current/functions-aggregate.html)).
+- `NULLIF(a, b)`: devolve **NULL se a = b**; senão, devolve `a` ([documentação do PostgreSQL](https://www.postgresql.org/docs/current/functions-conditional.html)). É distrator de `COALESCE` (p. 19).
+
+**CHECK × WHERE** *(TI Descomplicada · SQL 1, p. 75–77)*: <mark>o WHERE só deixa passar TRUE; o CHECK só barra FALSE</mark>. Com UNKNOWN, a linha cai no WHERE e passa no CHECK ([documentação do PostgreSQL](https://www.postgresql.org/docs/current/ddl-constraints.html)).
+
+> [!tip]- Lupa: NULL comparado com ele mesmo
+> **A ideia em uma frase:** uma linha com NULL na coluna comparada não casa com ninguém, **nem com ela mesma**.
+>
+> **O passo a passo** (IFSP 2026, gab. C, SQL 1, p. 75–77): `CHECK (dt_fim >= dt_inicio AND (status <> 'CONCLUIDO' OR dt_fim IS NOT NULL))`, com `dt_fim` nulo:
+> 1. A primeira parte compara com NULL: UNKNOWN.
+> 2. Status 'AGENDADO': a segunda parte é TRUE. UNKNOWN AND TRUE = UNKNOWN, e o CHECK **aceita**.
+> 3. Status 'CONCLUIDO': a segunda parte é FALSE. UNKNOWN AND FALSE = FALSE, e o CHECK **rejeita**.
+>
+> **O erro clássico:** achar que juntar a tabela com ela mesma por colunas iguais sempre casa todas as linhas, ou que `NOT IN` funciona quando a lista tem um NULL.
+
+> [!example]- Cobrado em prova (FGV, TI Descomplicada · SQL 2; gabarito impresso no PDF)
+> - FGV, PGM Niterói 2023 → T `LEFT JOIN` T por A, B e C iguais, 4 linhas, 2 delas com NULL: **4** linhas; as duas com NULL não casam, mas o LEFT as mantém (gab. B) (p. 149–150).
+> - FGV, DPE-RS 2023 → `delete from R1 where (select count(*) from R1 x where R1.B = x.B) > 0`: sobra só a linha com B nulo (gab. E) (p. 155–156).
+> - FGV, CGE-PB 2024 → `delete from T2 where P not in (select P from T2)`, com um P nulo: **0** linhas apagadas (gab. A) (p. 161–162).
+> - FGV, CGE-PB 2024 → `FULL OUTER JOIN` por P, 4 e 4 linhas, 2 pares: **6** linhas; a de P nulo entra sem par (gab. C) (p. 162–165).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#CREATE TABLE, tipos e restrições]]: onde o CHECK é declarado.
+> - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]]: GROUP BY, COUNT e JOIN.
 
 > [!warning]- Comentário do PDF: "resulta em false"
 > No comentário da questão do MP-AL 2018 (p. 359), o professor diz que qualquer comparação com null "resulta em false". A tabela do próprio PDF (p. 263) e a questão do STN (p. 140–141) tratam o resultado como UNKNOWN. No WHERE o efeito é o mesmo (a linha não passa), mas `NOT` de UNKNOWN continua UNKNOWN.
@@ -1541,13 +1713,49 @@ O AND e o OR são simétricos: `NULL AND TRUE` dá o mesmo que `TRUE AND NULL` (
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
 > - FGV, TCE-AM 2021 → `update T set a = a + 32 where exists (select * from T t2 where T.c > t2.D)`: toda linha tem algum D menor que seu C; **quatro** linhas alteradas (gab. E) (p. 154–155 e 340–341).
 > - FGV, IMBEL 2021 → `select distinct A from R1 where exists (select * from R1 x where x.B > r1.A)`: o maior B é 3, então só A = 1 e A = 2 passam (gab. B). ⚠️ O comentário do PDF fala em NOT IN, que não está no comando; a conta acima segue o enunciado (p. 343–345).
-> - FGV, TJ-SE 2023 → TAB com 100 linhas, A chave primária e B = 10 em todas: o comando com subconsulta correlacionada devolve **1** linha (gab. B). ⚠️ O comando está em imagem, e o comentário se contradiz sobre maior ou menor A (p. 327–328).
+> - FGV, TJ-SE 2023 → TAB com 100 linhas, A chave primária e B = 10 em todas: o comando com subconsulta correlacionada devolve **1** linha (gab. B). O comando é `not exists (... t.B = tt.B and t.A > tt.A)`: sobra a linha de **menor A**, a única sem ninguém abaixo dela (p. 327–328; texto do comando em TI Descomplicada · SQL 2, p. 71).
 > - FGV, ALE-RO 2018 → DELETE com EXISTS correlacionado apaga as linhas cuja pessoa é descendente direta de João: **duas** (gab. C) (p. 351–353).
 > - FGV, ALEP 2024 → `left join alocacao a on a.id_recurso = r.id where a.id_projeto is null`: recursos alocados a **nenhum** projeto (gab. A) (p. 310–312).
 > - FGV, AL-TO 2024 → produtos sem fornecedor: LEFT JOIN com `IS NULL`; o `!=` e o `> all` não servem, e o INNER JOIN traz os fornecidos (gab. D) (p. 312–314).
 > - FGV, MP-AL 2018 → R1 sem par em R2: NOT EXISTS, COUNT(*) = 0 e NOT IN sobre INTERSECT funcionam; o `INNER JOIN ... ON r1.A <> r2.A` **não** (gab. C, o terceiro); o NOT IN puro falha se R2.A tiver NULL (p. 357–359).
 > - FGV, TCE-RR 2025 → NOT EXISTS com EXCEPT: velejadores com reserva para **todos** os barcos (gab. A) (p. 299–301).
 > - FGV, BANESTES 2021 → DELETE com subconsulta (contagem maior que 1 e menor valor): remove (2, 120, 10) e (2, 110, 10) (gab. D). Comando em imagem (p. 334–335).
+
+**Tipos de subconsulta, ANY e ALL** *(TI Descomplicada · SQL 2, p. 55–56 e 62–65)*
+
+| Tipo | Devolve | Onde cabe |
+| --- | --- | --- |
+| **Escalar** | 1 linha e 1 coluna | com `=`, `>`, no SELECT, no WHERE ou no HAVING |
+| **De linha** | 1 linha, várias colunas | comparação de linha |
+| **De tabela** | várias linhas e colunas | `IN`, `EXISTS`, `FROM` |
+
+Funcionários ganham 4000, 6000, 8000 e 10000; gerentes, 5000, 7000 e 9000:
+
+| Comparação | Verdadeira quando | Quem passa |
+| --- | --- | --- |
+| `> ANY` | supera **pelo menos um** da lista (= maior que o **mínimo**) | 6000, 8000 e 10000 |
+| `> ALL` | supera **todos** da lista (= maior que o **máximo**) | só 10000 |
+
+O atalho do mínimo e do máximo vale para lista não vazia e sem NULL.
+
+> [!tip]- Lupa: contar linhas sem montar a tabela
+> **A ideia em uma frase:** calcule o produto cartesiano e **subtraia** o que o filtro tira.
+>
+> **O passo a passo** *(TI Descomplicada · SQL 2, p. 23–29, 68–73 e 153–155)*:
+> 1. **Produto:** `FROM N n1, N n2` com 100 números = 100 × 100 = 10.000.
+> 2. **O que o filtro tira:** `n1.numero <> n2.numero` tira os 100 pares iguais.
+> 3. **Subtraia:** 10.000 − 100 = **9.900** (FGV, ISS-RJ 2023, gab. C).
+> 4. Com `NOT EXISTS`, o que sai são os pares que existem: 6 × 6 − 6 disputas = **30** (FGV, TJ-AP 2024, gab. D).
+>
+> **EXISTS: a pergunta que decide.** A subconsulta cita a tabela de fora? Se **não** cita, o resultado é **igual para todas as linhas**: basta a outra tabela ter uma linha para todas passarem.
+>
+> **O erro clássico:** usar o EXISTS sem vínculo como se filtrasse linha a linha.
+
+> [!example]- Cobrado em prova (FGV, TI Descomplicada · SQL 2; gabarito impresso no PDF)
+> - FGV, ALETO 2024 → `where exists (select distinct * from editora) and edicao%2 <> 0`: o EXISTS vale para os 5 livros; quem corta é a edição ímpar: **3** (gab. D) (p. 171–173).
+> - FGV, ALETO 2024 → `LEFT JOIN` com `where editora.nome_editora is null`: livros **sem** editora (gab. D) (p. 173–175).
+> - FGV, TJ-AP 2024 → `nome = azul and nome = verde` na mesma linha: **0** (gab. A) (p. 166–167).
+> - FGV, BBTS 2023 → DELETE em que só o menor satisfaz o `not exists`: **1** linha apagada (gab. B) (p. 153–155).
 
 > [!info]- Ponte
 > - [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]]: LEFT JOIN, base da anti-junção com `IS NULL`.
@@ -1654,7 +1862,7 @@ SELECT cliente, valor FROM vendas_altas;
 
 - **Produto cartesiano**: tabelas no `FROM` separadas por vírgula, sem condição de junção, combinam **cada linha de uma com todas as da outra**: <mark>linhas = produto das quantidades</mark> (3 × 2 = 6) (p. 104–105). O `CROSS JOIN` é o mesmo produto (p. 108). Colunas de mesmo nome pedem apelido (`P.CODIGO`, `E.CODIGO`) (p. 105–106).
 - **Os cinco JOINs do padrão ANSI**: INNER, LEFT, RIGHT, FULL OUTER e CROSS. O **SELF JOIN** (a tabela com ela mesma, como funcionário e gerente) não faz parte da padronização oficial (p. 108–109). `OUTER JOIN` sozinho é termo genérico: vem com LEFT, RIGHT ou FULL (p. 113).
-- **HAVING**: a coluna usada tem de estar no **`GROUP BY`** **ou dentro de uma função de agregação** (`HAVING MAX(VALOR_PAGO) > 100` vale mesmo sem VALOR_PAGO no SELECT) (p. 166; o PDF diz "no `SELECT`", corrigido em 23/12/2026 pela [documentação do PostgreSQL](https://www.postgresql.org/docs/current/sql-select.html), *HAVING Clause*). O `WHERE` não aceita função de agregação **nem apelido** definido no SELECT; o HAVING aceita os dois (p. 164–165).
+- **HAVING**: a coluna usada tem de estar no **`GROUP BY`** **ou dentro de uma função de agregação** (`HAVING MAX(VALOR_PAGO) > 100` vale mesmo sem VALOR_PAGO no SELECT) (p. 166; o PDF diz "no `SELECT`", corrigido em 23/12/2026 pela [documentação do PostgreSQL](https://www.postgresql.org/docs/current/sql-select.html), *HAVING Clause*). O `WHERE` não aceita função de agregação **nem apelido** definido no SELECT. O HAVING aceita função de agregação; **apelido, depende do SGBD**: no PostgreSQL não vale nem no WHERE nem no HAVING, só no ORDER BY e no GROUP BY (o PDF, p. 164–165, diz que o HAVING aceita os dois; corrigido em 24/12/2026 pela mesma documentação do PostgreSQL).
 - Função de agregação sem `GROUP BY` resume a tabela inteira (`SELECT MAX(VALOR_PAGO) FROM ALUNO_ESTRATEGIA`); todas aceitam `DISTINCT` (p. 159–162).
 - **ORDER BY**: ASC é o padrão; aceita várias colunas (a segunda desempata) e o **número da coluna** (`ORDER BY 6,1`) (p. 172–173).
 - **LIMIT** (incidência baixíssima): não é do SQL padrão; no SQL Server é `TOP`, no Oracle `ROWNUM`; se houver menos resultados que o limite, devolve o que há, sem erro (p. 177). O valor é número, não string: `LIMIT '10'` dá erro (p. 233).
@@ -1662,6 +1870,27 @@ SELECT cliente, valor FROM vendas_altas;
 - **Ordem das cláusulas** (p. 179): FROM, JOIN, WHERE, GROUP BY, HAVING, ORDER BY, LIMIT.
 - **Erros comuns** (p. 232–233): coluna no SELECT que não está no `GROUP BY` nem numa agregação (`SELECT CIDADE, NOME, SUM(VALOR_COMPRA) FROM CLIENTES GROUP BY CIDADE`); subconsulta com `=` que devolve mais de um valor; subconsulta sem parênteses.
 - **Precedência dos operadores** (p. 217): 1 parênteses; 2 `*`, `/`, `%`; 3 `+`, `-`; 4 `||`; 5 comparação (`=`, `>`, `<`, `>=`, `<=`); 6 `IS [NOT] NULL`, `[NOT] LIKE`, `[NOT] IN`, `[NOT] BETWEEN`; 7 `NOT`; 8 <mark>`AND`</mark>; 9 `OR`. O AND é avaliado antes do OR.
+
+**Operadores de conjunto: UNION, INTERSECT e EXCEPT** *(TI Descomplicada · SQL 2, p. 100–107)*
+
+O JOIN põe **colunas lado a lado**; o operador de conjunto **empilha linhas**. Os dois SELECTs precisam ter o mesmo número de colunas e tipos compatíveis. Todos eliminam as repetidas; com `ALL`, elas ficam.
+
+No exemplo do PDF, a turma de SQL tem Ana, Bruno, Carla e Diego; a de Python tem Bruno, Carla, Eduardo e Fernanda:
+
+| Operador | Devolve | Resultado |
+| --- | --- | --- |
+| `UNION` | tudo, sem repetir | 6 nomes |
+| `UNION ALL` | tudo, com as repetições | 8 linhas |
+| `INTERSECT` | só o que está nos dois | Bruno e Carla |
+| `EXCEPT` | <mark>o que está no 1º e não está no 2º</mark> | Ana e Diego |
+
+⚠️ No `EXCEPT` **a ordem importa**: Python `EXCEPT` SQL dá Eduardo e Fernanda.
+
+> [!example]- Cobrado em prova (FGV, TI Descomplicada · SQL 2; gabarito impresso no PDF)
+> - FGV, TJ-RN 2023 → todos os nomes de FILIACAO, sem repetição: `select Pessoa ... UNION select Genitor ...` (gab. B). Erradas: `UNION ALL`, que repete, e `select distinct Pessoa, Genitor`, que devolve pares (p. 152–153).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Álgebra Relacional]]: UNION, INTERSECT e EXCEPT são a união, a interseção e a diferença da álgebra.
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q43 (gab. D · oficial)
 > **Trecho usado:** "O AND é avaliado antes do OR."
@@ -1683,6 +1912,18 @@ SELECT cliente, valor FROM vendas_altas;
 > 6. Sem saber quantos casam, mas com chave primária nos dois lados (FGV SEFAZ-AM 2022, p. 122–123: T1 com 20 linhas e T2 com 30): o FULL OUTER fica **entre 30** (todas as 20 casam) **e 50** (nenhuma casa).
 >
 > **O erro clássico:** somar as duas tabelas no FULL (22), esquecendo que cada par conta uma vez; ou achar que o `DISTINCT *` encolhe um produto cartesiano de tabelas sem linhas repetidas.
+
+> [!tip]- Lupa: WHERE ou HAVING?
+> **A ideia em uma frase:** o WHERE julga **uma linha**; o HAVING julga **um grupo já formado**.
+>
+> **O passo a passo** *(TI Descomplicada · SQL 2, p. 47–54)*:
+> 1. Dá para decidir a condição olhando uma linha só (`tipo = 'Transportadora'`)? **WHERE**.
+> 2. É preciso ter o grupo pronto (soma, média, contagem)? **HAVING**.
+> 3. Vai no HAVING? Confira se a coluna está no `GROUP BY` ou dentro de uma função de agregação. Se não estiver, o comando está errado.
+>
+> **O erro clássico:** marcar `GROUP BY cidade HAVING tipo = 'Transportadora'`: `tipo` não está agrupado nem agregado. O certo é `WHERE tipo = 'Transportadora' GROUP BY cidade` (FCC, SEFAZ-PI 2025, gab. D, p. 51–52).
+>
+> **Dois casos que enganam:** HAVING sem agregação é válido se a coluna estiver agrupada (`GROUP BY setor HAVING setor <> 'RH'`, p. 47–48); e o WHERE aceita agregação **dentro de uma subconsulta** (`WHERE A = (SELECT MAX(A) FROM T1)`; FGV, SEMA Manaus 2022, gab. B, p. 52–54).
 
 > [!example]- Cobrado em prova (FGV, questões do PDF Flu. 15)
 > - FGV, TJ-MS 2024 → INNER, RIGHT, FULL OUTER, CROSS e LEFT entre A (10) e B (12): **9, 12, 13, 120 e 10** (gab. C) (p. 304–305).
@@ -1812,6 +2053,18 @@ As **chaves primárias** das tabelas <font color="#548dd4">Dimensão</font> s�
 
 **As 10 regras de Kimball** *(p. 96-98, 130-131)*: (1) carregar dados detalhados; (2) modelar por processo de negócio; (3) toda fato tem dimensão de data; (4) mesma granularidade numa fato; (5) resolver N:M com fatos ou tabelas ponte; (6) resolver M:1 nas dimensões, por desnormalização; (7) descrições ficam nas dimensões (a fato só tem chaves e métricas); (8) usar chaves artificiais (*surrogate*), indispensáveis no SCD Tipo 2; (9) criar dimensões padronizadas (conformes); (10) balancear requisitos e realidade dos dados.
 
+**Granularidade, nulos e tabela centopeia** *(TI Descomplicada · Modelagem Multidimensional, p. 11–13, 20–21, 34–35 e 68)*
+
+- **Grão** = o menor nível de informação guardado na fato. Na prova: <mark>**mais detalhe = menor granularidade**</mark>; *drill-down* diminui a granularidade, *roll-up* aumenta. Mais detalhe também traz mais volume e mais possibilidades de agregação.
+- ⚠️ O Cebraspe já oscilou: no TCE-RJ 2021 tratou "nível de granularidade" como proporcional ao detalhe; no CNMP 2023 voltou ao inverso.
+- **Nulos:** a <mark>chave estrangeira da fato nunca é nula</mark>; a **medida pode ser nula** (SUM e AVG a ignoram); o atributo de dimensão nulo vira um valor padrão ("NA").
+- **Tabela centopeia** (*centipede fact table*): antipadrão em que a fato fica cercada de dimensões demais. Causas: quebrar uma hierarquia em várias dimensões ligadas direto à fato (dia, mês, trimestre, ano) ou criar uma dimensão para cada *flag*. Remédio: juntar a hierarquia numa dimensão só e reunir as *flags* numa dimensão *junk*.
+
+> [!info]- Ponte
+> - Centopeia **não** é floco de neve: no floco, a subdimensão pendura na **dimensão**; na centopeia, todas penduram na **fato** (dedução dos dois desenhos; o PDF não escreve a frase).
+> - [[P2 - Fluência de Dados BD#- OLAP e suas diferenças com OLTP]]: *drill* e *roll-up* são mudança de granularidade.
+> - [[P2 - Fluência de Dados BD#NULL e lógica de três valores]]: por que SUM e AVG ignoram o nulo.
+
 > [!tip]- Lupa: estrela × floco de neve
 > **A ideia:** a diferença está só nas **dimensões**. A fato fica no centro, desnormalizada nos dois esquemas. Na estrela, cada dimensão é uma tabela larga; no floco de neve, a dimensão se ramifica em subtabelas normalizadas (produto → categoria → departamento).
 > **Passo a passo:** (1) Olhe se alguma dimensão aponta para outra tabela além da fato. Se sim, é floco de neve. (2) Se há mais de uma fato compartilhando dimensões, é constelação. (3) Para desempenho e simplicidade, a resposta da banca é a estrela.
@@ -1825,6 +2078,21 @@ As **chaves primárias** das tabelas <font color="#548dd4">Dimensão</font> s�
 > **A ideia:** a pergunta é "somar isso faz sentido?", dimensão por dimensão.
 > **Passo a passo:** some o valor de venda de dois dias: faz sentido, logo é aditiva. Some o estoque de dois produtos no mesmo dia (50 + 30 = 80): faz sentido; some o estoque do mesmo produto em dois dias (50 + 47): não faz, logo é semiaditiva, porque falha no tempo. Some a margem de dois produtos (30% + 25%): não faz em dimensão nenhuma, logo é não aditiva. *(p. 39-40)*
 > **Erro clássico:** somar percentuais ou médias, ou tratar saldo como aditivo no tempo.
+
+> [!example]- Cobrado em prova (FGV, TI Descomplicada · Multidimensional e Infraestrutura Analítica; gabarito impresso no PDF)
+> - **FGV, SEFAZ-MG 2023 → incorreta: "todo o contexto descritivo está nas tabelas de fato" (está nas dimensões); certos os 4 passos e a granularidade como significado de uma linha da fato (gab. C) (p. 37).**
+> - **FGV, SEFAZ-AM 2022 → métricas: aditiva, não aditiva e semiaditiva (gab. D) (p. 75).**
+> - FGV, MPE-RJ 2025 → medidas são aditivas, semiaditivas e não aditivas; medida nula **não** viola a integridade referencial (gab. B) (p. 67–68).
+> - FGV, MPE-RJ 2025 → dia, mês, trimestre e ano como dimensões separadas na mesma fato: **tabela centopeia** (gab. C) (p. 68).
+> - FGV, MPU 2025 → `num_processo`, que não é métrica e leva de volta ao transacional: **dimensão degenerada** (gab. D) (p. 70–71).
+> - FGV, CGE-SC 2023 → fato VENDAS para analisar o carrinho: chave composta por ChaveProduto + IDTransação, porque uma transação tem vários produtos (gab. C) (p. 74–75).
+> - FGV, CGE-SC 2023 → incluir RECLAMAÇÕES e formar constelação: nova fato ligada às dimensões que já existem, sem duplicá-las (gab. B) (p. 78–79).
+> - FGV, TCE-TO 2022 → dimensão Tempo ligada à fato por pedido, entrega e postagem: ***role-playing*** (gab. C) (p. 27).
+> - FGV, TJ-RO 2015 → uso de salas, sem medida: ***factless fact table*** (gab. D) (p. 19).
+> - FGV, Pref. BH 2024 → tipos de fato: transacional, snapshot periódico e snapshot acumulado (gab. D) (p. 74).
+> - FGV, TJDFT 2022 e ALERJ 2017 → normalizar a hierarquia da dimensão em outra tabela: ***snowflake*** (gab. D nas duas) (p. 76–77).
+> - FGV, TJ-AP 2024 → nível de detalhamento da fato: **granularidade** (gab. B) (Infraestrutura Analítica, p. 94).
+> - FGV, TCE-ES 2023 e TJ-SE 2023 → chave artificial, inteiro sequencial, para unir fontes: ***surrogate key*** (gab. C e D) (Infraestrutura Analítica, p. 23; Multidimensional, p. 80).
 
 
 
@@ -1885,6 +2153,19 @@ A pergunta pede que se identifique, entre as opções, o tipo de aplicação que
 > **A ideia:** o PDF registra a polêmica; a prova costuma usar o sentido de "navegação".
 > **Passo a passo:** (1) O enunciado fala em pular um nível da mesma hierarquia? Drill-across (sentido de prova; FCC, DPE-SP 2009). (2) Fala em comparar fatos ou data marts diferentes por uma dimensão comum? Drill-across no sentido de Kimball. (3) Fala em sair do resumo para ver os registros de origem, ou recuperar detalhe de outra estrutura? Drill-through (CESPE, TCE-MG 2018). (4) Fala em ir de uma dimensão a outra? Drill-through, no sentido usado em prova. A nota acima já traz esse sentido.
 > **Erro clássico:** responder drill-down quando a questão diz "pular um nível". O drill-down desce a hierarquia passo a passo. Além disso, lembre que **decomposição (*slice/dice*)** cria uma exibição **bidimensional** do cubo.
+
+***Slice* × *dice*** *(TI Descomplicada · Modelagem Multidimensional, p. 42–43)*: o ***slice*** fixa **uma** dimensão e <mark>reduz o cubo</mark> (de 3 para 2 dimensões); o ***dice*** recorta um subcubo e <mark>**mantém** as dimensões</mark>. ⚠️ A lupa acima, de outra fonte, junta os dois em "exibição bidimensional"; isso descreve o *slice*.
+
+> [!example]- Cobrado em prova (FGV, TI Descomplicada · Multidimensional e Infraestrutura Analítica; gabarito impresso no PDF)
+> - FGV, TCE-RR 2025 → filtrar o último ano, ir de ano para mês, ir de mês para trimestre: ***slice*, *drill-down* e *roll-up*** (gab. A) (p. 73–74).
+> - FGV, ALE-MA 2023 → F–F–V: a banca inverteu *roll-up* e *drill-down*; certo que *slice-and-dice* faz operações de projeção nas dimensões (gab. C) (p. 81–82).
+> - FGV, DPE-RO 2025 → cubos OLAP suportam **hierarquias irregulares** de profundidade indeterminada, como organograma (gab. D) (p. 68–69).
+> - FGV, TJ-RN 2023 → de Estado para cidade: *drill-down* (gab. C) (p. 45).
+> - FGV, MPU 2025 → *roll-up*, *slice*, *dice* e *pivot*: ferramenta OLAP (gab. B) (p. 71).
+> - FGV, DPE-RS 2023 → *slice*, *rotate* e *drill*: análises multidimensionais (gab. D) (Infraestrutura Analítica, p. 85).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#- Modelagem Dimensional]]: a granularidade explica o sentido do *drill*.
 
 > [!example] 📊 Figura: Operações no Cubo OLAP (Slice, Dice, Drill-Down, Roll-Up, Pivot) × OLTP
 > Figura ilustrativa (sem lastro). Visualiza as operações do cubo multidimensional e o contraste estrutural OLTP × OLAP.
@@ -2632,6 +2913,26 @@ O Data Lake adota <mark class="prova" style="background:rgba(0,170,170,0.28)">**
 > **Como resolver:** Data Lake = schema-on-read, dados brutos; Data Warehouse = schema-on-write; sem governança, catalogação, controle de acesso e versionamento o Data Lake vira Data Swamp.
 
 ⚠️ Sem governança, catalogação, controle de acesso e versionamento, o Data Lake vira um **Data Swamp** (pântano de dados): arquivos duplicados, dados desatualizados, sem metadados e sem utilidade prática.
+
+**Arquitetura Medalhão: Bronze, Silver e Gold** *(TI Descomplicada · Infraestrutura Analítica, p. 54–58)*
+
+| Camada | O que guarda | O que se faz nela | Quem usa |
+| --- | --- | --- | --- |
+| <mark>**Bronze**</mark> | dado **bruto**, o mais próximo da origem; pode ter duplicados e lacunas | só ingestão; preserva o histórico e permite reprocessar | engenheiros de dados |
+| <mark>**Silver**</mark> (prata) | dado **limpo**, padronizado e integrado | limpeza, deduplicação, correção de tipos e nulos, junção de fontes | base para outras transformações; em geral não é o consumo final |
+| <mark>**Gold**</mark> (ouro) | dado **pronto para consumo** | agregações, métricas e indicadores; pode ter esquema estrela | BI, gestores, relatórios, modelos de ML |
+
+É uma convenção de organização, **não uma tecnologia**; três camadas não é regra absoluta. Cada camada pode ter a sua regra de acesso, qualidade e retenção (p. 56).
+
+> [!tip]- Lupa: qual camada do medalhão?
+> **A ideia em uma frase:** a qualidade sobe a cada camada: bruto → limpo → pronto.
+>
+> **O passo a passo:** 1) "cópia fiel da origem", "reprocessar" → **Bronze**; 2) "remover duplicados", "padronizar formatos" → **Silver**; 3) "indicador", "painel", "agregação" → **Gold**.
+>
+> **O erro clássico:** aceitar o nome errado porque a descrição está certa. A FGV (Pref. BH 2024, gab. A, F–F–F) descreveu bem as três camadas e as chamou de "Ouro, Platina e Diamante" (p. 57–58; gabarito impresso no PDF).
+
+> [!info]- Ponte
+> - [[P2 - Fluência de Dados BD#ETL × ELT e staging area]]: a limpeza da Silver é a etapa de transformação.
 
 | Critério | Data Warehouse | Data Lake |
 | --- | --- | --- |

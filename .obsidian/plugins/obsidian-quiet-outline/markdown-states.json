@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0,
+    "scroll": 0.19969050586223602,
     "cursor": {
       "from": {
         "line": 6,
@@ -732,7 +732,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 2.111587982832618
+    "scroll": 0
   },
   "Detalhes/Questoes/Paineis/Mes por bloco.md": {
     "expandedKeys": []
@@ -1600,7 +1600,7 @@
     "scroll": 29.40694815079796
   },
   "Painel/Dia/Leitura 2026-12-24.md": {
-    "scroll": 0
+    "scroll": 21.21639052568856
   },
   "Detalhes/Prévia - Suspensão do crédito.md": {
     "scroll": 170.60556325604838
@@ -1609,6 +1609,9 @@
     "scroll": 22.613717158225995
   },
   "Painel/Dia/Destravar 2026-12-24.md": {
-    "scroll": 105.83213588169643
+    "scroll": 87.30841471354167
+  },
+  "Sem título.md": {
+    "scroll": 0.1708621183519388
   }
 }

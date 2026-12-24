@@ -15,7 +15,7 @@ nota: "P1 - Contabilidade Geral"
 secao: "DRA"
 conceito: "resultado abrangente = lucro + ORA; dividendos e ágio na emissão de ações ficam fora"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "intermediário"
 lote: "R4"
 situacao: ainda errando

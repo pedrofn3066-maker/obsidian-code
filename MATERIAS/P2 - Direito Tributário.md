@@ -112,15 +112,15 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/5886?ind
 
 > [!quote]- Texto literal: CF, art. 146, III, "a" (Resumo Conceito de Tributo, p. 11) · conferido no Planalto (07/12/2026)
 > Art. 146. Cabe à lei complementar:
-> III – estabelecer normas gerais em matéria de legislação tributária, especialmente sobre:
-> a) definição de tributos e de suas espécies, bem como, em relação aos impostos discriminados nesta Constituição, a dos respectivos fatos geradores, bases de cálculo e contribuintes;
+> III – estabelecer <mark>normas gerais</mark> em matéria de legislação tributária, especialmente sobre:
+> a) <mark>definição de tributos e de suas espécies</mark>, bem como, em relação aos impostos discriminados nesta Constituição, a dos respectivos fatos geradores, bases de cálculo e contribuintes;
 
 **2. Prestação pecuniária.** Não há tributo <mark>*in natura*</mark> nem <mark>*in labore*</mark>; o pagamento é em dinheiro (ou valor nele exprimível). ⚠️ a banca tenta confundir "bens imóveis" (dação, permitida) com "bens móveis" (proibida). *(Resumo Conceito de Tributo, p. 11–12)*
 
 > [!quote]- Texto literal: CTN, art. 162 (Resumo Conceito de Tributo, p. 12) · conferido no Planalto (07/12/2026)
 > Art. 162. O pagamento é efetuado:
-> I – em moeda corrente, cheque ou vale postal;
-> II – nos casos previstos em lei, em estampilha, em papel selado, ou por processo mecânico.
+> I – em moeda corrente, <mark>cheque ou vale postal</mark>;
+> II – nos casos <span class="g-cond">previstos em lei</span>, em estampilha, em papel selado, ou por processo mecânico.
 
 **3. Dação em pagamento (art. 156, XI, LC 104/2001).** Só em <mark>bens imóveis</mark>, na forma e condições da lei. ⚠️ <mark style="background:rgba(255,0,0,0.25)">Bens móveis são proibidos</mark> (não constam do CTN): a <mark>ADI 1.917/DF</mark> declarou inconstitucional lei distrital que admitia dação de bens móveis (ofensa à licitação — art. 37, XXI). Já a <mark>ADI 2.405/RS</mark> (2019) decidiu que <mark>não há reserva de LC federal</mark> para novas hipóteses de suspensão/extinção: o Estado-membro pode criar regras próprias de quitação de seus créditos. A Lei 13.259/2016 (art. 4º) regulamentou a dação de imóveis no âmbito da União. *(Resumo Conceito de Tributo, p. 12–14)*
 
@@ -129,23 +129,23 @@ Resumo tec: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/5886?ind
 
 > [!quote]- Texto literal: CTN, art. 156, XI (Resumo Conceito de Tributo, p. 12) · conferido no Planalto (07/12/2026)
 > Art. 156. Extinguem o crédito tributário:
-> XI – a dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei.
+> XI – a dação em pagamento <mark>em bens imóveis</mark>, na forma e condições estabelecidas em lei.
 
 **4. Instituída em lei.** O tributo é criado por <mark>lei ordinária, lei complementar ou medida provisória</mark> (atos com força de lei); nunca por ato infralegal. A MP pode instituir tributo, <mark>exceto</mark> o reservado a LC (CF, art. 62, §1º, III). Para Paulsen, a legalidade é requisito de <mark>validade</mark> e a compulsoriedade é requisito de <mark>existência</mark>: tributo criado por decreto continua sendo tributo (inválido), mas obrigação não compulsória não é tributo. *(Resumo Conceito de Tributo, p. 15–17)*
 
 > [!quote]- Texto literal: CF, art. 5º, II e art. 62, §1º, III (Resumo Conceito de Tributo, p. 15–16) · conferido no Planalto (07/12/2026)
-> Art. 5º (...) II – ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei;
+> Art. 5º (...) II – ninguém será obrigado a fazer ou deixar de fazer alguma coisa <mark>senão em virtude de lei</mark>;
 >
 > Art. 62. Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional.
-> §1º É vedada a edição de medidas provisórias sobre matéria:
-> III – reservada a lei complementar;
+> §1º É <span class="g-cond">vedada</span> a edição de medidas provisórias sobre matéria:
+> III – <mark>reservada a lei complementar</mark>;
 
 **5. Não constitui sanção de ato ilícito.** O tributo arrecada; a <mark>multa</mark> pune — ainda que também seja receita derivada, compulsória e instituída em lei. Sobre rendimento de atividade ilícita <mark>incide IR</mark> (art. 43) — princípio do <mark>*pecunia non olet*</mark> (dinheiro não cheira): tributa-se a renda do tráfico, mas não a própria atividade ilícita como fato gerador (art. 118; STF HC 77.530/RS; STJ REsp 984.607/PR). *(Resumo Conceito de Tributo, p. 17–18)*
 
 > [!quote]- Texto literal: CTN, art. 118 (Resumo Conceito de Tributo, p. 17) · conferido no Planalto (07/12/2026)
-> Art. 118. A definição legal do fato gerador é interpretada abstraindo-se:
-> I – da validade jurídica dos atos efetivamente praticados pelos contribuintes, responsáveis, ou terceiros, bem como da natureza do seu objeto ou dos seus efeitos;
-> II – dos efeitos dos fatos efetivamente ocorridos.
+> Art. 118. A definição legal do fato gerador é interpretada <mark>abstraindo-se</mark>:
+> I – da <mark>validade jurídica dos atos</mark> efetivamente praticados pelos contribuintes, responsáveis, ou terceiros, bem como da natureza do seu objeto ou dos seus efeitos;
+> II – dos <mark>efeitos dos fatos</mark> efetivamente ocorridos.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q29 (gab. E · oficial)
 > **Trecho usado:** "Art. 146. Cabe à lei complementar: III – estabelecer normas gerais…"
@@ -261,7 +261,7 @@ Ocorre que a CF/88 previu a instituição de dois novos tributos, que passaram a
 - **Base de cálculo também diferencia espécie** (CF, art. 145, §2º): o cotejo <mark>base de cálculo × fato gerador</mark> é a forma de aferir a natureza jurídica — se a BC de uma "taxa" for típica de imposto, desmascara a espécie (ver SV 29 em [[P2 - Direito Tributário#Taxas (arts. 77 a 80)]]).
 
 > [!quote]- Texto literal: CF, art. 145, §2º (Resumo Conceito de Tributo, p. 23) · conferido no Planalto (07/12/2026)
-> § 2º As taxas não poderão ter base de cálculo própria de impostos.
+> § 2º As taxas não poderão ter base de cálculo própria <mark>de impostos</mark>.
 
 - **Três "vinculados" distintos:** (1) tributo **vinculado** — o **fato gerador** depende de atividade estatal relativa ao contribuinte (taxas, contribuição de melhoria); (2) **arrecadação vinculada** — o **destino** do produto <mark style="background:rgba(255,0,0,0.25)">é afetado a um fim</mark> (finalísticos); (3) **cobrança vinculada** — <mark style="background:rgba(255,0,0,0.25)">a atividade de cobrança é sempre vinculada</mark> (integra o conceito do art. 3º). ⚠️ a banca mistura os três. *(Resumo Conceito de Tributo, p. 24)*
 
@@ -394,7 +394,7 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 **Imposto (CTN, art. 16):** tributo cujo fato gerador é <mark>independente de qualquer atividade estatal específica</mark> relativa ao contribuinte — não é contraprestacional; custeia os serviços gerais (*uti universi*). ⚠️ "imposto" ≠ "tributo" (imposto é só uma espécie). *(Resumo Conceito de Tributo, p. 27–28)*
 
 > [!quote]- Texto literal: CTN, art. 16 (Resumo Conceito de Tributo, p. 28) · conferido no Planalto (07/12/2026)
-> Art. 16. Imposto é o tributo cuja obrigação tem por fato gerador uma situação independente de qualquer atividade estatal específica, relativa ao contribuinte.
+> Art. 16. Imposto é o tributo cuja obrigação tem por fato gerador uma situação <mark>independente de qualquer atividade</mark> estatal específica, relativa ao contribuinte.
 
 **Capacidade contributiva (CF, art. 145, §1º):** sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica; o STF admite sua aplicação **também às taxas**. *(Resumo Conceito de Tributo, p. 31–32)*
 
@@ -405,7 +405,7 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 **Empréstimo compulsório:** a <mark>Súmula STF 418</mark> perdeu validade (era anterior à CF/88); a restituição é na <mark>mesma espécie</mark> (RE 175.385/CE); o art. 15, p.u., do CTN exige que a lei fixe <mark>prazo do empréstimo e condições de resgate</mark>; ⚠️ não confundir **fato gerador** com **situação autorizadora** (as hipóteses do art. 148 da CF) — a escolha do FG fica com o legislador. *(Resumo Conceito de Tributo, p. 71–76)*
 
 > [!quote]- Texto literal: CTN, art. 15, parágrafo único (Resumo Conceito de Tributo, p. 72) · conferido no Planalto (07/12/2026)
-> Parágrafo único. A lei fixará obrigatoriamente o prazo do empréstimo e as condições de seu resgate, observando, no que for aplicável, o disposto nesta Lei.
+> Parágrafo único. A lei fixará <span class="g-cond">obrigatoriamente</span> o <mark>prazo do empréstimo</mark> e as condições de seu resgate, observando, no que for aplicável, o disposto nesta Lei.
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q59 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -461,27 +461,27 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > ![[taxa-art79.svg]]
 
 > [!quote]- Texto literal: CTN, arts. 77 a 80 (Planalto, vigente)
-> Art. 77. As taxas cobradas pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios, no âmbito de suas respectivas atribuições, têm como fato gerador o exercício regular do poder de polícia, ou a utilização, efetiva ou potencial, de serviço público específico e divisível, prestado ao contribuinte ou posto à sua disposição.
+> Art. 77. As taxas cobradas pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios, no âmbito de suas respectivas atribuições, têm como fato gerador o exercício regular do poder de polícia, ou a utilização, <span class="g-cond">efetiva ou potencial</span>, de serviço público <mark>específico e divisível</mark>, prestado ao contribuinte ou posto à sua disposição.
 >
-> Parágrafo único. A taxa não pode ter base de cálculo ou fato gerador idênticos aos que correspondam a impôsto nem ser calculada em função do capital das emprêsas.
+> Parágrafo único. A taxa <span class="g-cond">não pode</span> ter base de cálculo ou fato gerador idênticos aos que correspondam a impôsto nem ser calculada em função do <mark>capital das emprêsas</mark>.
 >
-> Art. 78. Considera-se poder de polícia atividade da administração pública que, limitando ou disciplinando direito, interêsse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de intêresse público concernente à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder Público, à tranqüilidade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.
+> Art. 78. Considera-se poder de polícia atividade da administração pública que, <mark>limitando ou disciplinando direito</mark>, interêsse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de intêresse público concernente à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder Público, à tranqüilidade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.
 >
-> Parágrafo único. Considera-se regular o exercício do poder de polícia quando desempenhado pelo órgão competente nos limites da lei aplicável, com observância do processo legal e, tratando-se de atividade que a lei tenha como discricionária, sem abuso ou desvio de poder.
+> Parágrafo único. Considera-se regular o exercício do poder de polícia quando desempenhado pelo órgão competente nos limites da lei aplicável, com observância do processo legal e, tratando-se de atividade que a lei tenha como discricionária, <mark>sem abuso ou desvio de poder</mark>.
 >
 > Art. 79. Os serviços públicos a que se refere o art. 77 consideram-se:
 >
 > I - utilizados pelo contribuinte:
 >
-> a) efetivamente, quando por êle usufruídos a qualquer título;
+> a) efetivamente, quando por êle <mark>usufruídos a qualquer título</mark>;
 >
-> b) potencialmente, quando, sendo de utilização compulsória, sejam postos à sua disposição mediante atividade administrativa em efetivo funcionamento;
+> b) potencialmente, quando, sendo de <mark>utilização compulsória</mark>, sejam postos à sua disposição mediante atividade administrativa em efetivo funcionamento;
 >
-> II - específicos, quando possam ser destacados em unidades autônomas de intervenção, de utilidade, ou de necessidades públicas;
+> II - específicos, quando possam ser <mark>destacados em unidades autônomas</mark> de intervenção, de utilidade, ou de necessidades públicas;
 >
-> III - divisíveis, quando suscetíveis de utilização, separadamente, por parte de cada um dos seus usuários.
+> III - divisíveis, quando suscetíveis de utilização, <mark>separadamente, por parte de cada um</mark> dos seus usuários.
 >
-> Art. 80. Para efeito de instituição e cobrança de taxas, consideram-se compreendidas no âmbito das atribuições da União, dos Estados, do Distrito Federal ou dos Municípios, aquelas que, segundo a Constituição Federal, as Constituições dos Estados, as Leis Orgânicas do Distrito Federal e dos Municípios e a legislação com elas compatível, competem a cada uma dessas pessoas de direito público.
+> Art. 80. Para efeito de instituição e cobrança de taxas, consideram-se compreendidas no âmbito das atribuições da União, dos Estados, do Distrito Federal ou dos Municípios, aquelas que, segundo a Constituição Federal, as Constituições dos Estados, as Leis Orgânicas do Distrito Federal e dos Municípios e a legislação com elas compatível, <mark>competem a cada uma dessas pessoas</mark> de direito público.
 
 > [!warning]- Texto conferido no Planalto (07/12/2026)
 > O callout anterior vinha do CTN comentado (Guruja) e divergia do texto vigente do Planalto em redação ou pontuação; trocado pelo texto oficial.
@@ -531,19 +531,19 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 - ⚠️ **pode** (específico e divisível): **coleta domiciliar de lixo** (SV 19); **não pode** (indivisível/*uti universi*): **iluminação pública** (SV 41 → COSIP, art. 149-A), **segurança pública** (ADI 1.942 — <mark style="background:rgba(255,0,0,0.25)">só por imposto</mark>), **limpeza de logradouros** (varrição/capinação — RE 576.321). Taxa de **incêndio**: era inconstitucional (ADI 2.908), mas o **Tema 1.282** (2025) reconheceu como constitucional a taxa estadual pelos serviços de prevenção/combate a incêndio dos bombeiros militares. Taxa de **carnê** = ilegal (RE 789.218/Tema 721 — mera forma de cobrança). *(Resumo Conceito de Tributo, p. 40–43)*
 
 > [!quote]- Texto literal: Súmula Vinculante 19 (Resumo Conceito de Tributo, p. 40)
-> A taxa cobrada exclusivamente em razão dos serviços públicos de coleta, remoção e tratamento ou destinação de lixo ou resíduos provenientes de imóveis, não viola o artigo 145, II, da Constituição Federal.
+> A taxa cobrada exclusivamente em razão dos serviços públicos de <mark>coleta, remoção e tratamento ou destinação de lixo</mark> ou resíduos provenientes de imóveis, não viola o artigo 145, II, da Constituição Federal.
 
 **Custas, taxa judiciária e emolumentos** — todas são <mark>taxas de serviço</mark> (serviço específico e divisível), mas com fatos geradores distintos: custas (distribuidores, escrivães, oficiais de justiça), taxa judiciária (magistrados e MP) e emolumentos (tabeliães e registradores, extrajudicial). ⚠️ **ADI 5.688/PB:** não há **bis in idem** entre taxa judiciária e custas (fatos geradores distintos). **ADI 6.145:** taxa de perícia/diligência é constitucional. **Tema 261:** inconstitucional taxa municipal pelo uso de espaços públicos por concessionárias de energia. **Súmulas STJ 412/407:** água/esgoto por concessionária é <mark>tarifa/preço público</mark> (não taxa). *(Resumo Conceito de Tributo, p. 43–45)*
 
 > [!quote]- Texto literal: Súmula STJ 407 (Resumo Conceito de Tributo, p. 44)
-> Súmula 407/STJ: É legítima a cobrança da tarifa de água fixada de acordo com as categorias de usuários e as faixas de consumo.
+> Súmula 407/STJ: É legítima a cobrança da tarifa de água fixada de acordo com as <mark>categorias de usuários e as faixas de consumo</mark>.
 
 **Taxa de polícia (art. 78):** exige <mark>órgão estruturado</mark> (potencialidade da fiscalização), mas <mark>não exige visita</mark> porta a porta (RE 588.322); o elemento "órgão" serve para inferir a divisibilidade (RE 222.252). Casos: alvará, TCFA, CVM (Súm. 665); **mineração e recursos hídricos** (ADIs 4.785 e 4.700: competência legislativa privativa da União sobre minas não impede os Estados de exercer poder de polícia ambiental; ADI 4.786: volume de minério como elemento; ADI 5.374: constitucional usar o volume hídrico como critério proporcional ao custo da fiscalização; ADI 7.400: inconstitucional quando a arrecadação excede desproporcionalmente o custo total da fiscalização); **postes de energia** — inconstitucional (ADPF 512, competência da União); **TVPHCI** (vistoria veicular) — inconstitucional (ADPF 1.028, matéria de trânsito/transporte). ⚠️ a banca troca "incêndio municipal (inconstitucional)" por "incêndio dos bombeiros militares (Tema 1.282, constitucional)". *(Resumo Conceito de Tributo, p. 45–50)*
 
 **Base de cálculo da taxa:** exige <mark>equivalência razoável</mark> com o custo da atividade estatal. Inconstitucional base em <mark>nº de empregados</mark> (RE 614.246) e em <mark>capital social</mark> (art. 77, p.u., CTN). A SV 29 admite um ou mais elementos da base de imposto, <mark>sem integral identidade</mark> (RE 232.393: metragem do imóvel na taxa de lixo ≠ IPTU). **Tema 829:** é válida a lei que fixa <mark>teto</mark> e delega ao ato infralegal o valor da taxa em proporção razoável com os custos (sem atualização por conselho acima da correção monetária). **Súm. 545:** taxa (compulsória) × preço público (facultativo). *(Resumo Conceito de Tributo, p. 51–60)*
 
 > [!quote]- Texto literal: Tema 829, tese (Resumo Conceito de Tributo, p. 52)
-> Não viola a legalidade tributária a lei que, prescrevendo o teto, possibilita o ato normativo infralegal fixar o valor de taxa em proporção razoável com os custos da atuação estatal, valor esse que não pode ser atualizado por ato do próprio conselho de fiscalização em percentual superior aos índices de correção monetária legalmente previstos.
+> Não viola a legalidade tributária a lei que, <mark>prescrevendo o teto</mark>, possibilita o ato normativo infralegal fixar o valor de taxa em proporção razoável com os custos da atuação estatal, valor esse que <span class="g-cond">não pode ser atualizado</span> por ato do próprio conselho de fiscalização em percentual superior aos índices de correção monetária legalmente previstos.
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q54 (gab. E · oficial, definitivo)
 > **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
@@ -616,7 +616,7 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 - ⚠️ **RE 116.148/SP:** o mero <mark>recapeamento</mark> de via já asfaltada não justifica a cobrança; só nova pavimentação com valorização.
 
 > [!quote]- Texto literal: DL 195/67, art. 1º (Resumo Conceito de Tributo, p. 63)
-> Art. 1º A Contribuição de Melhoria, prevista na Constituição Federal, tem como fato gerador o acréscimo do valor do imóvel localizado nas áreas beneficiadas direta ou indiretamente por obras públicas.
+> Art. 1º A Contribuição de Melhoria, prevista na Constituição Federal, tem como fato gerador o <mark>acréscimo do valor do imóvel</mark> localizado nas áreas beneficiadas direta ou indiretamente por obras públicas.
 
 **Rol de obras (DL 195/67, art. 2º):** I – abertura, alargamento, pavimentação, iluminação, arborização, esgotos pluviais e outros melhoramentos de praças e vias; II – parques, campos de desportos, pontes, túneis e viadutos; III – sistemas de trânsito rápido; IV – abastecimento de água, esgotos, redes elétricas/telefônicas, transportes e comunicações, gás, funiculares, ascensores; V – proteção contra secas, inundações, erosão, saneamento, diques, cais, portos, canais, irrigação; VI – estradas de ferro e de rodagem; VII – aeródromos e aeroportos; VIII – aterros e embelezamento em geral. *(Resumo Conceito de Tributo, p. 65)*
 
@@ -659,31 +659,31 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 > **O erro clássico:** trocar "não incidirão" por "incidirão" (ou o contrário) na exportação e na importação; estender aos Estados e Municípios a competência do caput sem lembrar que a exceção do § 1º é só a do regime próprio; e atribuir a contribuição extraordinária do § 1º-B a qualquer ente.
 
 > [!quote]- Texto literal: Art. 149, caput e §§ 1º a 4º (CF/88, ed. Senado 2026, p. 88–89)
-> Art. 149. Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
+> Art. 149. Compete <span class="g-cond">exclusivamente</span> à <span class="g-comp">União</span> instituir contribuições sociais, <mark>de intervenção no domínio econômico</mark> e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
 >
-> § 1º A União, os Estados, o Distrito Federal e os Municípios instituirão, por meio de lei, contribuições para custeio de regime próprio de previdência social, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões.
+> § 1º <span class="g-comp">A União, os Estados, o Distrito Federal e os Municípios</span> instituirão, por meio de lei, contribuições para <mark>custeio de regime próprio de previdência social</mark>, cobradas dos servidores ativos, dos aposentados e dos pensionistas, que poderão ter alíquotas progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria e de pensões.
 >
-> § 1º-A. Quando houver déficit atuarial, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que supere o salário mínimo.
+> § 1º-A. Quando houver <span class="g-cond">déficit atuarial</span>, a contribuição ordinária dos aposentados e pensionistas poderá incidir sobre o valor dos proventos de aposentadoria e de pensões que <mark>supere o salário mínimo</mark>.
 >
-> § 1º-B. Demonstrada a insuficiência da medida prevista no § 1º-A para equacionar o déficit atuarial, é facultada a instituição de contribuição extraordinária, no âmbito da União, dos servidores públicos ativos, dos aposentados e dos pensionistas.
+> § 1º-B. Demonstrada a insuficiência da medida prevista no § 1º-A para equacionar o déficit atuarial, é facultada a instituição de <mark>contribuição extraordinária</mark>, <span class="g-comp">no âmbito da União</span>, dos servidores públicos ativos, dos aposentados e dos pensionistas.
 >
-> § 1º-C. A contribuição extraordinária de que trata o § 1º-B deverá ser instituída simultaneamente com outras medidas para equacionamento do déficit e vigorará por período determinado, contado da data de sua instituição.
+> § 1º-C. A contribuição extraordinária de que trata o § 1º-B deverá ser instituída <span class="g-cond">simultaneamente</span> com outras medidas para equacionamento do déficit e vigorará por <span class="g-prazo">período determinado</span>, contado da data de sua instituição.
 >
 > § 2º As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo:
 >
-> I – não incidirão sobre as receitas decorrentes de exportação;
+> I – <mark>não incidirão</mark> sobre as receitas decorrentes de exportação;
 >
-> II – incidirão também sobre a importação de produtos estrangeiros ou serviços;
+> II – <mark>incidirão também sobre a importação</mark> de produtos estrangeiros ou serviços;
 >
 > III – poderão ter alíquotas:
 >
-> a) ad valorem, tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro;
+> a) ad valorem, tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o <mark>valor aduaneiro</mark>;
 >
-> b) específica, tendo por base a unidade de medida adotada.
+> b) específica, tendo por base a <mark>unidade de medida</mark> adotada.
 >
-> § 3º A pessoa natural destinatária das operações de importação poderá ser equiparada a pessoa jurídica, na forma da lei.
+> § 3º A pessoa natural destinatária das operações de importação <span class="g-cond">poderá ser equiparada</span> a pessoa jurídica, na forma da lei.
 >
-> § 4º A lei definirá as hipóteses em que as contribuições incidirão uma única vez.
+> § 4º A lei definirá as hipóteses em que as contribuições <mark>incidirão uma única vez</mark>.
 >
 > (* NE do Senado, rodapé da p. 88: ver art. 36, II, da EC nº 103/2019.)
 
@@ -698,42 +698,42 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 - **§§ 15 a 18** (CBS, inciso V): ver [[P2 - Reforma Tributária#CBS (art. 195, V e §§ 15 a 18)]].
 
 > [!quote]- Texto literal: Art. 195, caput e incisos I a V (CF/88, ed. Senado 2026, p. 120)
-> Art. 195. A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais:
+> Art. 195. A seguridade social será financiada <mark>por toda a sociedade, de forma direta e indireta</mark>, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais:
 >
 > I – do empregador, da empresa e da entidade a ela equiparada na forma da lei, incidentes sobre:
 >
-> a) a folha de salários e demais rendimentos do trabalho pagos ou creditados, a qualquer título, à pessoa física que lhe preste serviço, mesmo sem vínculo empregatício;
+> a) a folha de salários e demais rendimentos do trabalho pagos ou creditados, a qualquer título, à pessoa física que lhe preste serviço, <span class="g-cond">mesmo sem vínculo empregatício</span>;
 >
-> b) a receita ou o faturamento;
+> b) a <mark>receita ou o faturamento</mark>;
 >
-> c) o lucro;
+> c) o <mark>lucro</mark>;
 >
-> II – do trabalhador e dos demais segurados da previdência social, podendo ser adotadas alíquotas progressivas de acordo com o valor do salário de contribuição, não incidindo contribuição sobre aposentadoria e pensão concedidas pelo Regime Geral de Previdência Social;
+> II – do trabalhador e dos demais segurados da previdência social, podendo ser adotadas alíquotas progressivas de acordo com o valor do salário de contribuição, <mark>não incidindo contribuição sobre aposentadoria e pensão</mark> concedidas pelo Regime Geral de Previdência Social;
 >
-> III – sobre a receita de concursos de prognósticos;
+> III – sobre a receita de <mark>concursos de prognósticos</mark>;
 >
-> IV – do importador de bens ou serviços do exterior, ou de quem a lei a ele equiparar;
+> IV – do <mark>importador de bens ou serviços</mark> do exterior, ou de quem a lei a ele equiparar;
 >
-> V – sobre bens e serviços, nos termos de lei complementar.
+> V – sobre bens e serviços, nos termos de <mark>lei complementar</mark>.
 
 > [!quote]- Texto literal: Art. 195, §§ 3º, 6º, 7º, 11 e 12 (CF/88, ed. Senado 2026, p. 121)
-> § 3º A pessoa jurídica em débito com o sistema da seguridade social, como estabelecido em lei, não poderá contratar com o Poder Público nem dele receber benefícios ou incentivos fiscais ou creditícios.
+> § 3º A pessoa jurídica em débito com o sistema da seguridade social, como estabelecido em lei, <span class="g-cond">não poderá</span> contratar com o Poder Público nem dele receber benefícios ou incentivos fiscais ou creditícios.
 >
 > [...]
 >
-> § 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, “b”.
+> § 6º As contribuições sociais de que trata este artigo só poderão ser exigidas após decorridos <span class="g-prazo">noventa dias</span> da data da publicação da lei que as houver instituído ou modificado, <span class="g-cond">não se lhes aplicando</span> o disposto no art. 150, III, “b”.
 >
 > [...]
 >
-> § 7º São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.
+> § 7º São isentas de contribuição para a seguridade social as <mark>entidades beneficentes de assistência social</mark> que atendam às exigências estabelecidas em lei.
 >
 > [...]
 >
-> § 11. São vedados a moratória e o parcelamento em prazo superior a 60 (sessenta) meses e, na forma de lei complementar, a remissão e a anistia das contribuições sociais de que tratam a alínea “a” do inciso I e o inciso II do caput.
+> § 11. São <span class="g-cond">vedados</span> a moratória e o parcelamento em prazo superior a <span class="g-prazo">60 (sessenta) meses</span> e, na forma de lei complementar, a remissão e a anistia das contribuições sociais de que tratam a alínea “a” do inciso I e o inciso II do caput.
 >
 > [...]
 >
-> § 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, “b”; e IV do caput, serão não cumulativas.
+> § 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, “b”; e IV do caput, serão <mark>não cumulativas</mark>.
 
 **SV 62: LC 70/1991 é complementar só na forma** *(STF, export de súmulas, p. 1)*
 
@@ -742,7 +742,7 @@ Segundo o STF, as contribuições residuais não poderão ter fato gerador ou b
 - Acórdão: PSV 27, DJE de 06/02/2025 *(p. 11)*.
 
 > [!quote]- Texto literal: Súmula Vinculante 62 (STF, export de súmulas de 25/10/2026, p. 1)
-> É legítima a revogação da isenção estabelecida no art. 6º, II, da Lei Complementar 70/1991 pelo art. 56 da Lei 9.430/1996, dado que a LC 70/1991 é apenas formalmente complementar, mas materialmente ordinária com relação aos dispositivos concernentes à contribuição social por ela instituída.
+> É legítima a revogação da isenção estabelecida no art. 6º, II, da Lei Complementar 70/1991 pelo art. 56 da Lei 9.430/1996, dado que a LC 70/1991 é <mark>apenas formalmente complementar, mas materialmente ordinária</mark> com relação aos dispositivos concernentes à contribuição social por ela instituída.
 
 **Art. 8º, IV: contribuição do sistema confederativo**
 
@@ -766,7 +766,7 @@ A assembleia geral <mark style="background:#fff88f">fixa</mark> a contribuição
 >
 > [...]
 >
-> IV – a assembleia geral fixará a contribuição que, em se tratando de categoria profissional, será descontada em folha, para custeio do sistema confederativo da representação sindical respectiva, independentemente da contribuição prevista em lei;
+> IV – a assembleia geral fixará a contribuição que, em se tratando de categoria profissional, será <mark>descontada em folha</mark>, para custeio do sistema confederativo da representação sindical respectiva, <span class="g-cond">independentemente</span> da contribuição prevista em lei;
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q50 (gab. B · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -817,24 +817,24 @@ A assembleia geral <mark style="background:#fff88f">fixa</mark> a contribuição
 **CIDE:** a <mark>CIDE-Combustíveis</mark> (art. 177, §4º) é a única com fato gerador e destino da arrecadação previstos na própria CF; AFRMM, SEBRAE (RE 635.682) e INCRA (RE 630.898) são CIDE. ⚠️ **Tema 495:** é constitucional a CIDE-INCRA devida por empresas urbanas e rurais mesmo após a EC 33/2001 — o rol do art. 149, §2º, III, "a" é <mark>exemplificativo</mark> (pode incidir sobre folha de salários). *(Resumo Conceito de Tributo, p. 90–93)*
 
 > [!quote]- Texto literal: Tema 495, tese (Resumo Conceito de Tributo, p. 92)
-> É constitucional a contribuição de intervenção no domínio econômico destinada ao INCRA devida pelas empresas urbanas e rurais, inclusive após o advento da EC nº 33/2001.
+> É constitucional a contribuição de intervenção no domínio econômico destinada ao INCRA devida pelas empresas <mark>urbanas e rurais</mark>, inclusive após o advento da EC nº 33/2001.
 
 **Corporativas (art. 149):** conselhos profissionais (CREA, CRC, CRM) têm anuidade com natureza <mark>tributária</mark>; a **OAB** é exceção — <mark>não é tributária</mark> (Tema 1.054/RE 1.182.189). ⚠️ **Tema 732:** é inconstitucional o conselho <mark>suspender o exercício profissional</mark> por inadimplência de anuidade (sanção política). A contribuição sindical tem natureza tributária (MS 28.465), mas a Lei 13.467/2017 (reforma trabalhista) acabou com a compulsoriedade. *(Resumo Conceito de Tributo, p. 97–100)*
 
 **Valor da anuidade — Tema 540 do STF:** a lei não pode deixar o conselho fixar ou aumentar a anuidade <mark style="background:#fff88f">sem parâmetro legal</mark>, nem atualizá-la acima dos índices da lei. Se a lei dá o **teto**, a diretoria pode fixar o valor dentro dele: foi o caso da RFB 2023, com limite de R$ 500. *(Passo Estratégico, PDF 2, p. 6; conferir no STF)*
 
 > [!quote]- Texto literal: Tema 732, tese (Resumo Conceito de Tributo, p. 98)
-> É inconstitucional a suspensão realizada por conselho de fiscalização profissional do exercício laboral de seus inscritos por inadimplência de anuidades, pois a medida consiste em sanção política em matéria tributária.
+> É inconstitucional a suspensão realizada por conselho de fiscalização profissional do exercício laboral de seus inscritos por inadimplência de anuidades, pois a medida consiste em <mark>sanção política em matéria tributária</mark>.
 
 **CPPS (art. 136 ADCT, EC 132/2023):** contribuição <mark>estadual</mark> sobre produtos primários e semielaborados, instituída pelos Estados que já tinham fundos (em 30/4/2023) financiados por contribuições vinculadas ao ICMS; <mark>extinta em 31/12/2043</mark>. ⚠️ relevante para o RS. *(Resumo Conceito de Tributo, p. 100–102)*
 
 > [!quote]- Texto literal: ADCT, art. 136, caput (Resumo Conceito de Tributo, p. 101) · conferido no Planalto (07/12/2026)
-> Art. 136. Os Estados que possuíam, em 30 de abril de 2023, fundos destinados a investimentos em obras de infraestrutura e habitação e financiados por contribuições sobre produtos primários e semielaborados estabelecidas como condição à aplicação de diferimento, regime especial ou outro tratamento diferenciado, relativos ao imposto de que trata o art. 155, II, da Constituição Federal, poderão instituir contribuições semelhantes, não vinculadas ao referido imposto (...)
+> Art. 136. Os Estados que possuíam, em 30 de abril de 2023, fundos destinados a investimentos em obras de infraestrutura e habitação e financiados por contribuições sobre produtos primários e semielaborados estabelecidas como condição à aplicação de diferimento, regime especial ou outro tratamento diferenciado, relativos ao imposto de que trata o art. 155, II, da Constituição Federal, <span class="g-cond">poderão</span> instituir <mark>contribuições semelhantes, não vinculadas</mark> ao referido imposto (...)
 
 **Imunidade de exportação (art. 149, §2º, I) — Tema 674:** as contribuições sociais e a CIDE não incidem sobre receitas de exportação, inclusive a <mark>exportação indireta</mark> via *trading company*. *(Resumo Conceito de Tributo, p. 79)*
 
 > [!quote]- Texto literal: Tema 674, tese (Resumo Conceito de Tributo, p. 79)
-> A norma imunizante contida no inciso I do § 2º do art. 149 da Constituição Federal alcança as receitas decorrentes de operações indiretas de exportação, caracterizadas por haver participação negocial de sociedade exportadora intermediária (trading company).
+> A norma imunizante contida no inciso I do § 2º do art. 149 da Constituição Federal alcança as receitas decorrentes de <mark>operações indiretas de exportação</mark>, caracterizadas por haver participação negocial de sociedade exportadora intermediária (trading company).
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Contribuições e Administração Pública (arts. 149-A, 149-B e 149-C)]]: a CBS e a nova disciplina das contribuições (EC 132).
@@ -868,17 +868,17 @@ A **Contribuição para o Custeio do Serviço de Iluminação Pública e Sistema
 > **O erro clássico:** achar que a COSIP só cobre iluminação (esquecendo o monitoramento/segurança e prevenção de desastres da EC 132/LC 227) ou admitir taxa de iluminação pública.
 
 > [!quote]- Texto literal: Art. 82-A do CTN (LC nº 227/2026) e Súmula Vinculante 41 (Aula 01 - LC 227/26, pp. 27-28)
-> Art. 82-A. Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto nos incisos I e III do caput do art. 150 da Constituição Federal. (Incluído pela Lei Complementar nº 227, de 2026)
+> Art. 82-A. <span class="g-comp">Os Municípios e o Distrito Federal</span> poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de <mark>iluminação pública e de sistemas de monitoramento</mark> para segurança e preservação de logradouros públicos, observado o disposto nos incisos I e III do caput do art. 150 da Constituição Federal. (Incluído pela Lei Complementar nº 227, de 2026)
 > § 1º Para os fins do disposto no caput deste artigo, considera-se:
-> I - custeio, expansão e melhoria do serviço de iluminação pública: a aquisição, a implementação, a instalação, a expansão, a manutenção, a operação, a gestão e o desenvolvimento dos projetos, dos equipamentos, das tecnologias, dos serviços e dos ativos destinados à prestação de serviços relativos à rede de iluminação pública, temporária ou permanente, com o objetivo de prover iluminância em vias, logradouros públicos e equipamentos públicos comunitários e urbanos, em qualquer área do território municipal ou distrital; e
-> II - custeio, expansão e melhoria de sistemas de monitoramento para segurança e preservação de logradouros públicos: a aquisição, a implementação, a instalação, a expansão, a manutenção, a operação, a gestão e o desenvolvimento dos projetos, dos sistemas, das tecnologias, dos meios de transmissão da informação, da infraestrutura e dos equipamentos destinados ao monitoramento para administração, controle, segurança, preservação e prevenção a desastres em vias, logradouros públicos e equipamentos públicos comunitários e urbanos, em qualquer área do território municipal ou distrital, incluídos os ativos necessários ao funcionamento de centros integrados de operação e controle e à integração de sistemas de gestão de monitoramento pela administração pública.
-> § 2º É facultada a cobrança da contribuição a que se refere o caput deste artigo na fatura de consumo de energia elétrica.
+> I - custeio, expansão e melhoria do serviço de iluminação pública: a aquisição, a implementação, a instalação, a expansão, a manutenção, a operação, a gestão e o desenvolvimento dos projetos, dos equipamentos, das tecnologias, dos serviços e dos ativos destinados à prestação de serviços relativos à rede de iluminação pública, temporária ou permanente, com o objetivo de <mark>prover iluminância</mark> em vias, logradouros públicos e equipamentos públicos comunitários e urbanos, em qualquer área do território municipal ou distrital; e
+> II - custeio, expansão e melhoria de sistemas de <mark>monitoramento para segurança e preservação</mark> de logradouros públicos: a aquisição, a implementação, a instalação, a expansão, a manutenção, a operação, a gestão e o desenvolvimento dos projetos, dos sistemas, das tecnologias, dos meios de transmissão da informação, da infraestrutura e dos equipamentos destinados ao monitoramento para administração, controle, segurança, preservação e prevenção a desastres em vias, logradouros públicos e equipamentos públicos comunitários e urbanos, em qualquer área do território municipal ou distrital, incluídos os ativos necessários ao funcionamento de centros integrados de operação e controle e à integração de sistemas de gestão de monitoramento pela administração pública.
+> § 2º É facultada a cobrança da contribuição a que se refere o caput deste artigo na <mark>fatura de consumo de energia elétrica</mark>.
 >
-> Súmula Vinculante 41 do STF: "O serviço de iluminação pública não pode ser remunerado mediante taxa."
+> Súmula Vinculante 41 do STF: "O serviço de iluminação pública <mark>não pode ser remunerado mediante taxa</mark>."
 
 > [!quote]- Texto literal: CF, art. 149-A (Resumo Conceito de Tributo, p. 95) · conferido no Planalto (07/12/2026)
-> Art. 149-A. Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de iluminação pública e de sistemas de monitoramento para segurança e preservação de logradouros públicos, observado o disposto no art. 150, I e III. (Redação dada pela Emenda Constitucional nº 132, de 2023)
-> Parágrafo único. É facultada a cobrança da contribuição a que se refere o caput, na fatura de consumo de energia elétrica. (Incluído pela Emenda Constitucional nº 39, de 2002)
+> Art. 149-A. Os Municípios e o Distrito Federal poderão instituir contribuição, na forma das respectivas leis, para o custeio, a expansão e a melhoria do serviço de <mark>iluminação pública e de sistemas de monitoramento</mark> para segurança e preservação de logradouros públicos, observado o disposto no art. 150, I e III. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+> Parágrafo único. É facultada a cobrança da contribuição a que se refere o caput, na <mark>fatura de consumo de energia elétrica</mark>. (Incluído pela Emenda Constitucional nº 39, de 2002)
 
 > [!example]- Cobrado em prova (PDF 2, Conceito de Tributo): 37 questões, 36 FGV
 > *Resumo automático: enunciado encurtado e a alternativa do gabarito, como está no PDF.*
@@ -959,19 +959,19 @@ A **Contribuição para o Custeio do Serviço de Iluminação Pública e Sistema
 **Características (além de indelegável e imprescritível):** <mark>inalterável</mark> (só por emenda constitucional; a repartição integra o pacto federativo — cláusula pétrea, art. 60, §4º, I); <mark>irrenunciável</mark> (o ente não renuncia o que a CF lhe deu); <mark>facultativa</mark> no exercício (o ente decide se institui — ex.: IGF, art. 153, VII, nunca instituído). ⚠️ a sanção da LRF (art. 11) só existe para os <mark>impostos</mark> não instituídos (<mark style="background:rgba(255,0,0,0.25)">veda transferências voluntárias</mark>). *(Resumo Competência Tributária, p. 8, 13–15)*
 
 > [!quote]- Texto literal: LC 101/2000 (LRF), art. 11 (Resumo Competência Tributária, p. 14)
-> Art. 11. Constituem requisitos essenciais da responsabilidade na gestão fiscal a instituição, previsão e efetiva arrecadação de todos os tributos da competência constitucional do ente da Federação.
+> Art. 11. Constituem requisitos essenciais da responsabilidade na gestão fiscal a <mark>instituição, previsão e efetiva arrecadação</mark> de <span class="g-cond">todos</span> os tributos da competência constitucional do ente da Federação.
 
 **Classificação:** <mark>privativa</mark> (impostos + empréstimo compulsório + contribuições especiais; regra da União — exceções: regime próprio dos servidores, art. 149, §1º; COSIP, art. 149-A); <mark>comum</mark> (taxas e contribuição de melhoria, art. 145); <mark>cumulativa</mark> (DF e Estados não divididos em Municípios — art. 147, p.u., e art. 18, II, CTN); <mark>residual</mark> (art. 154, I e art. 195, §4º — só União); <mark>extraordinária</mark> (IEG, art. 154, II). ⚠️ a banca troca as cinco. *(Resumo Competência Tributária, p. 15–18)*
 
 > [!quote]- Texto literal: CF, art. 147 (Planalto, vigente)
-> Art. 147. Competem à União, em Território Federal, os impostos estaduais e, se o Território não for dividido em Municípios, cumulativamente, os impostos municipais; ao Distrito Federal cabem os impostos municipais.
+> Art. 147. Competem <span class="g-comp">à União</span>, em Território Federal, os impostos estaduais e, se o Território não for dividido em Municípios, <mark>cumulativamente, os impostos municipais</mark>; ao Distrito Federal cabem os impostos municipais.
 
 > [!quote]- Texto literal: CTN, art. 18 (Planalto, vigente)
 > Art. 18. Compete:
 >
-> I - à União, instituir, nos Territórios Federais, os impostos atribuídos aos Estados e, se aqueles não forem divididos em Municípios, cumulativamente, os atribuídos a êstes;
+> I - à União, instituir, <mark>nos Territórios Federais</mark>, os impostos atribuídos aos Estados e, se aqueles não forem divididos em Municípios, cumulativamente, os atribuídos a êstes;
 >
-> II - ao Distrito Federal e aos Estados não divididos em Municípios, instituir, cumulativamente, os impostos atribuídos aos Estados e aos Municípios.
+> II - ao Distrito Federal e aos <mark>Estados não divididos em Municípios</mark>, instituir, cumulativamente, os impostos atribuídos aos Estados e aos Municípios.
 
 > [!warning]- Texto conferido no Planalto (07/12/2026)
 > O callout anterior (Resumo Competência Tributária, p. 19) atribuía à CF, art. 147, um "parágrafo único" sobre Territórios como circunscrição fiscal única. O art. 147 vigente **não tem parágrafo único**; a regra dos Territórios está no caput do art. 147 e no art. 18 do CTN, transcritos acima.
@@ -1032,15 +1032,15 @@ A **Contribuição para o Custeio do Serviço de Iluminação Pública e Sistema
 ⚠️ **Não é delegação** cometer a **pessoa de direito privado** o encargo ou a função de arrecadar tributos (art. 7º, §3º). <mark class="prova" style="background:rgba(0,170,170,0.28)">Tributo cuja receita seja distribuída a outros entes fica na competência legislativa</mark> **daquele a que foi atribuído** (art. 6º, par. único).
 
 > [!quote]- Texto literal: CTN, arts. 7º e 8º (Planalto, vigente)
-> Art. 7º A competência tributária é indelegável, salvo atribuição das funções de arrecadar ou fiscalizar tributos, ou de executar leis, serviços, atos ou decisões administrativas em matéria tributária, conferida por uma pessoa jurídica de direito público a outra, nos termos do § 3º do art. 18 da Constituição.
+> Art. 7º A <mark>competência tributária é indelegável</mark>, <span class="g-cond">salvo</span> atribuição das funções de arrecadar ou fiscalizar tributos, ou de executar leis, serviços, atos ou decisões administrativas em matéria tributária, conferida por uma pessoa jurídica de direito público a outra, nos termos do § 3º do art. 18 da Constituição.
 >
-> § 1º A atribuição compreende as garantias e os privilégios processuais que competem à pessoa jurídica de direito público que a conferir.
+> § 1º A atribuição compreende as <mark>garantias e os privilégios processuais</mark> que competem à pessoa jurídica de direito público que a conferir.
 >
-> § 2º A atribuição pode ser revogada, a qualquer tempo, por ato unilateral da pessoa jurídica de direito público que a tenha conferido.
+> § 2º A atribuição pode ser <mark>revogada, a qualquer tempo, por ato unilateral</mark> da pessoa jurídica de direito público que a tenha conferido.
 >
-> § 3º Não constitui delegação de competência o cometimento, a pessoas de direito privado, do encargo ou da função de arrecadar tributos.
+> § 3º <mark>Não constitui delegação</mark> de competência o cometimento, a <span class="g-cond">pessoas de direito privado</span>, do encargo ou da função de arrecadar tributos.
 >
-> Art. 8º O não-exercício da competência tributária não a defere a pessoa jurídica de direito público diversa daquela a que a Constituição a tenha atribuído.
+> Art. 8º O não-exercício da competência tributária <mark>não a defere</mark> a pessoa jurídica de direito público diversa daquela a que a Constituição a tenha atribuído.
 
 > [!warning]- Texto conferido no Planalto (07/12/2026)
 > O callout anterior vinha do CTN comentado (Guruja) e divergia do texto vigente do Planalto em redação ou pontuação; trocado pelo texto oficial.
@@ -1090,24 +1090,24 @@ A **Contribuição para o Custeio do Serviço de Iluminação Pública e Sistema
 **Normas gerais do IPVA (RE 466.480-AgR, STF):** sem lei federal de normas gerais, os Estados as editam para o IPVA no exercício da competência concorrente (art. 24, § 3º); alíquota diferenciada pelo **tipo** do veículo não é progressividade. *(PDF 5, p. 6; conferir no STF)*
 
 > [!quote]- Texto literal: Art. 24, caput, I e §§ 1º a 4º (CF/88, ed. Senado 2026, p. 27–28)
-> Art. 24. Compete à União, aos Estados e ao Distrito Federal legislar concorrentemente sobre:
+> Art. 24. Compete à União, aos Estados e ao Distrito Federal <mark>legislar concorrentemente</mark> sobre:
 >
 > I – direito tributário, financeiro, penitenciário, econômico e urbanístico;
 >
 > [...]
 >
-> § 1º No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais.
+> § 1º No âmbito da legislação concorrente, a competência da União limitar-se-á a <mark>estabelecer normas gerais</mark>.
 >
-> § 2º A competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados.
+> § 2º A competência da União para legislar sobre normas gerais <mark>não exclui a competência suplementar</mark> dos Estados.
 >
-> § 3º Inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades.
+> § 3º Inexistindo lei federal sobre normas gerais, os Estados exercerão a <mark>competência legislativa plena</mark>, para atender a suas peculiaridades.
 >
-> § 4º A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário.
+> § 4º A superveniência de lei federal sobre normas gerais <mark>suspende a eficácia da lei estadual</mark>, no que lhe for contrário.
 
 > [!quote]- Texto literal: Art. 146-A e Art. 147 (CF/88, ed. Senado 2026, p. 88)
-> Art. 146-A. Lei complementar poderá estabelecer critérios especiais de tributação, com o objetivo de prevenir desequilíbrios da concorrência, sem prejuízo da competência de a União, por lei, estabelecer normas de igual objetivo.
+> Art. 146-A. Lei complementar poderá estabelecer critérios especiais de tributação, com o objetivo de <mark>prevenir desequilíbrios da concorrência</mark>, <span class="g-cond">sem prejuízo</span> da competência de a União, por lei, estabelecer normas de igual objetivo.
 >
-> Art. 147. Competem à União, <mark style="background:rgba(255,0,0,0.25)">em Território Federal</mark>, os impostos estaduais e, se o Território não for dividido em Municípios, cumulativamente, os impostos municipais; ao Distrito Federal cabem os impostos municipais.
+> Art. 147. Competem <span class="g-comp">à União</span>, <mark style="background:rgba(255,0,0,0.25)">em Território Federal</mark>, os impostos estaduais e, se o Território não for dividido em Municípios, <mark>cumulativamente, os impostos municipais</mark>; ao Distrito Federal cabem os impostos municipais.
 
 > [!example]- Cobrado em prova (PDF 5, Competência Tributária): 29 questões, 19 FGV (curadoria de 10/12/2026)
 > *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 5 entre parênteses. Questão de outra banca entra como conteúdo, rotulada.*
@@ -1215,12 +1215,12 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 
 > [!quote]- Texto literal: CF, art. 150, II (Resumo Princípios Tributários, p. 16) · conferido no Planalto (07/12/2026)
 > Art. 150. Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios:
-> II – instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+> II – instituir tratamento desigual entre contribuintes que se encontrem em <mark>situação equivalente</mark>, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, <span class="g-cond">independentemente</span> da denominação jurídica dos rendimentos, títulos ou direitos;
 
 **Não confisco (art. 150, IV):** veda a utilização do tributo com efeito de confisco; o STF estende às <mark>multas</mark> (base: **ADI 1.075-MC/DF**, art. 3º da Lei 8.846/94 — eficácia *erga omnes*). Tetos de multa: <mark>Tema 863</mark> (qualificada: 100%, ou 150% na reincidência); <mark>Tema 816</mark> (moratória: 20%); <mark>Tema 487</mark> (isolada: 60%, até 100% com agravantes; e 20%/30% por omissão). A <mark>LC 236/2026</mark> (art. 113-A do CTN) positivou: <mark>75%</mark> (regra), <mark>100%</mark> (dolo/fraude/sonegação/conluio), <mark>150%</mark> (reincidência). ⚠️ a banca troca moratória (20%) × punitiva (100%) × isolada (60%). *(Resumo Princípios Tributários, p. 29–33)*
 
 > [!quote]- Texto literal: Tema 863, tese (Resumo Princípios Tributários, p. 30)
-> Até que seja editada lei complementar federal sobre a matéria, a multa tributária qualificada em razão de sonegação, fraude ou conluio limita-se a 100% do débito tributário, podendo ser de até 150% caso se verifique a reincidência definida no art. 44, § 1º-A, da Lei nº 9.430/96, incluído pela Lei nº 14.689/23, observando-se, ainda, o disposto no § 1º-C do citado artigo.
+> Até que seja editada lei complementar federal sobre a matéria, a multa tributária qualificada em razão de sonegação, fraude ou conluio <mark>limita-se a 100% do débito</mark> tributário, podendo ser de <span class="g-num">até 150%</span> caso se verifique a <span class="g-cond">reincidência</span> definida no art. 44, § 1º-A, da Lei nº 9.430/96, incluído pela Lei nº 14.689/23, observando-se, ainda, o disposto no § 1º-C do citado artigo.
 
 **Irretroatividade (art. 150, III, "a"):** veda cobrar tributo sobre fatos geradores anteriores à vigência da lei que os instituiu/majorou — <mark>sem exceção na CF</mark> (o CTN, arts. 105/106, traz as suas). IR/CSLL com fato gerador periódico (31/12): prevalece o <mark>aspecto material</mark> (RE 587.008). ⚠️ a **Súmula 584** (lei vigente na declaração aplica-se ao ano-base) foi <mark>cancelada</mark>. *(Resumo Princípios Tributários, p. 52–56)*
 
@@ -1231,15 +1231,15 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 
 > [!quote]- Texto literal: CF, art. 151, III (Resumo Princípios Tributários, p. 62) · conferido no Planalto (07/12/2026)
 > Art. 151. É vedado à União:
-> III – instituir isenções de tributos da competência dos Estados, do Distrito Federal ou dos Municípios.
+> III – instituir <mark>isenções de tributos</mark> da competência dos Estados, do Distrito Federal ou dos Municípios.
 
 **Capacidade contributiva × progressividade:** a progressividade só era admitida para impostos pessoais; os reais exigiam norma constitucional (Súm. 656 — ITBI; Súm. 668 — IPTU pré-EC 29). Com a EC 132 (art. 155, §1º, VI), o ITCMD passou a ser <mark>progressivo</mark> (RE 562.045). O IPVA pode ser diferenciado (EC 42). ⚠️ fiscal × extrafiscal (a extrafiscal é a do art. 182, §4º). *(Resumo Princípios Tributários, p. 17–23)*
 
 **Impostos reais também — RE 423.768 do STF:** depois da EC 29/2000, o STF aceitou o IPTU progressivo: a capacidade contributiva <mark style="background:#fff88f">alcança também os impostos reais</mark>, e se presume que o dono de imóvel mais caro pode contribuir mais. *(Passo Estratégico, PDF 19, p. 15; conferir no STF)*
 
 > [!quote]- Texto literal: Súmulas STF 656 e 668 (Resumo Princípios Tributários, p. 18)
-> Súmula 656/STF: É inconstitucional a lei que estabelece alíquotas progressivas para o imposto de transmissão inter vivos de bens imóveis — ITBI — com base no valor venal do imóvel.
-> Súmula 668/STF: É inconstitucional a lei municipal que tenha estabelecido, antes da Emenda Constitucional 29/2000, alíquotas progressivas para o IPTU, salvo se destinada a assegurar o cumprimento da função social da propriedade urbana.
+> Súmula 656/STF: É inconstitucional a lei que estabelece <mark>alíquotas progressivas</mark> para o imposto de transmissão inter vivos de bens imóveis — ITBI — com base no valor venal do imóvel.
+> Súmula 668/STF: É inconstitucional a lei municipal que tenha estabelecido, <mark>antes da Emenda Constitucional 29/2000</mark>, alíquotas progressivas para o IPTU, <span class="g-cond">salvo</span> se destinada a assegurar o cumprimento da função social da propriedade urbana.
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q15 (gab. A · oficial)
 > **Trecho usado:** "Uniformidade (art. 151): veda à União tributo não uniforme no território nacional (I — exceção: incentivos regionais, RE 344.331: o Judiciário não estende a isenção…"
@@ -1275,26 +1275,26 @@ Distinção de regime: <mark style="background:#fff88f">preço público/tarifa �
 **Recíproca (art. 150, VI, "a"):** é cláusula pétrea (ADI 939); <mark>não alcança taxas nem contribuições previdenciárias</mark> (ADI 2.024; RE 364.202); só o <mark>contribuinte de direito</mark> (ARE 663.552); a <mark>OAB é imune</mark> (RE 259.976-AgR); as Caixas de Assistência dos Advogados chegaram a ser excluídas (RE 662.816-AgR), mas a 2ª Turma reviu e as reconhece imunes (RE 405.267 AgR-segundo-ED) *(PDF 4, p. 19; conferir no STF)*. ⚠️ extensão a EP/SEM: distinguir **exploradora** (art. 173, §2º — não imune, <mark style="background:rgba(255,0,0,0.25)">Tema 508/RE 600.867</mark>) de **prestadora de serviço público** (art. 175 — imune, RE 407.099; AC 1.550). **Tema 385:** a imunidade não se estende a empresa privada <mark>arrendatária</mark> de imóvel público exploradora de atividade lucrativa (RE 594.015). Cartórios/notariais **não** são imunes (ADI 3.089). *(Resumo Imunidades Tributárias, p. 14–25)*
 
 > [!quote]- Texto literal: Súmula STF 583 (Resumo Imunidades Tributárias, p. 23)
-> Promitente-comprador de imóvel residencial transcrito em nome de autarquia é contribuinte do imposto predial territorial urbano.
+> Promitente-comprador de imóvel residencial transcrito em nome de autarquia <mark>é contribuinte</mark> do imposto predial territorial urbano.
 
 **Religiosa (art. 150, VI, "b"):** incondicionada; não alcança a contribuição sindical (RE 129.930); <mark class="prova" style="background:rgba(0,170,170,0.28)">imóvel alugado a terceiros fica imune se a renda for aplicada nas finalidades</mark> (SV 52/Súm. 724); ⚠️ a <mark>maçonaria não é religião</mark> (RE 562.351); cemitérios são extensão do templo (RE 578.562); o <mark>ônus da prova é do Fisco</mark> (ARE 800.395). A **EC 116/2022** (art. 156, §1º-A) imunizou o IPTU do templo mesmo quando a entidade é apenas <mark>locatária</mark>. *(Resumo Imunidades Tributárias, p. 28–31)*
 
 > [!quote]- Texto literal: CF, art. 156, §1º-A (Resumo Imunidades Tributárias, p. 30) · conferido no Planalto (07/12/2026)
-> § 1º-A O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea "b" do inciso VI do caput do art. 150 desta Constituição sejam apenas locatárias do bem imóvel.
+> § 1º-A O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, <span class="g-cond">ainda que</span> as entidades abrangidas pela imunidade de que trata a alínea "b" do inciso VI do caput do art. 150 desta Constituição sejam <mark>apenas locatárias</mark> do bem imóvel.
 
 **Assistencial (art. 150, VI, "c"):** só <mark>entidades sindicais dos trabalhadores</mark>; imóvel alugado a terceiros imune se a renda vai às finalidades (SV 52); a <mark>lei ordinária</mark> regula a constituição e o funcionamento da entidade, e a <mark>LC</mark>, os limites da imunidade (ADI-MC 1.802) *(PDF 4, p. 33)*; ⚠️ **Tema 342:** a imunidade vale para o <mark>contribuinte de direito</mark> (não o de fato); **Tema 328** (IOF inclusive aplicações); **Tema 693** (imóvel vago/ocioso não perde a imunidade). A **EC 133/2024** (art. 4º) estendeu aos partidos a remissão de <mark>sanções tributárias, exceto as previdenciárias</mark>. *(Resumo Imunidades Tributárias, p. 34–44)*
 
 **Contribuinte de direito × de fato — RE 608.872 do STF:** a imunidade subjetiva só protege quem é <mark style="background:#fff88f">contribuinte de direito</mark>. Quem apenas suporta o custo no preço (contribuinte de fato) não a aproveita, e a repercussão econômica é irrelevante. No caso da RFB 2023, o hospital imune arca com o IOF do cartão no exterior. *(Passo Estratégico, PDF 5, p. 5 e 6; conferir no STF)*
 
 > [!quote]- Texto literal: Súmula Vinculante 52 (Resumo Imunidades Tributárias, p. 37)
-> Ainda quando alugado a terceiros, permanece imune ao IPTU o imóvel pertencente a qualquer das entidades referidas pelo art. 150, VI, "c", da Constituição Federal, desde que o valor dos aluguéis seja aplicado nas atividades para as quais tais entidades foram constituídas.
+> Ainda quando alugado a terceiros, <mark>permanece imune ao IPTU</mark> o imóvel pertencente a qualquer das entidades referidas pelo art. 150, VI, "c", da Constituição Federal, <span class="g-cond">desde que</span> o valor dos aluguéis seja aplicado nas atividades para as quais tais entidades foram constituídas.
 
 **Cultural (art. 150, VI, "d") — objetiva, interpretação restritiva:** não alcança o IR das editoras (RE 206.774) nem o IOF (RE 504.615-AgR); só livros/jornais/periódicos e papel assimilável (RE 202.149); ⚠️ tintas/chapas (AI 735.816), composição gráfica/impressão (RE 723.018) e distribuição (RE 630.462) **não** são imunes; apostilas sim (RE 183.403); encartes comerciais não (RE 213.094). *(Resumo Imunidades Tributárias, p. 47–52)*
 
 **Musical (art. 150, VI, "e", EC 75/2013):** imune impostos (e, pós-EC 132, a CBS) sobre fonogramas/videofonogramas produzidos no Brasil, com obra de autor brasileiro ou interpretada por artista brasileiro, e seus suportes/arquivos digitais. ⚠️ <mark>exceção: replicação industrial de mídias ópticas de leitura a laser</mark> (CD/DVD) não é imune; e a imunidade não alcança suportes produzidos fora do Brasil (Tema 1083/ARE 1.244.302). *(Resumo Imunidades Tributárias, p. 53–55)*
 
 > [!quote]- Texto literal: CF, art. 150, VI, "e" (Resumo Imunidades Tributárias, p. 53) · conferido no Planalto (07/12/2026)
-> e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser.
+> e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham, <span class="g-cond">salvo</span> na etapa de <mark>replicação industrial</mark> de mídias ópticas de leitura a laser.
 
 **Art. 195, §7º (entidades beneficentes):** a imunidade alcança também o <mark>PIS</mark> (Tema 432/RE 636.941); a certificação é pela **LC 187/2021** (CEBAS); ⚠️ <mark>não se aplica à CBS</mark> (art. 149-B, p.u., EC 132). *(Resumo Imunidades Tributárias, p. 59–62)*
 
@@ -1433,7 +1433,7 @@ O CTN (1966) permitia ao Executivo alterar **alíquotas e bases de cálculo** do
 **Atualização monetária da base de cálculo:** por <mark>índice oficial</mark> não é majoração (art. 97, §2º, CTN) e pode ser feita por ato infralegal; acima do índice exige lei. **Súmula STJ 160** (IPTU); **Tema 211** (valor venal do IPTU). *(Resumo Princípios Tributários, p. 12–13)*
 
 > [!quote]- Texto literal: Súmula STJ 160 (Resumo Princípios Tributários, p. 12)
-> Súmula 160/STJ: É defeso, ao Município, atualizar o IPTU, mediante decreto, em percentual superior ao índice oficial de correção monetária.
+> Súmula 160/STJ: É defeso, ao Município, atualizar o IPTU, mediante decreto, em <mark>percentual superior ao índice oficial</mark> de correção monetária.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Fontes da legislação tributária (arts. 96 a 100 do CTN)]]: o art. 97 e suas exceções (art. 97, §2º).
@@ -1493,20 +1493,20 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 **Prazo de recolhimento:** alterar o prazo de recolhimento <mark>não se sujeita</mark> à legalidade (RE 195.218) nem à anterioridade (**SV 50** = Súmula 669) — mesmo a antecipação do prazo não prejudica o contribuinte. *(Resumo Princípios Tributários, p. 12, 36)*
 
 > [!quote]- Texto literal: Súmula Vinculante 50 (Resumo Princípios Tributários, p. 36)
-> Norma legal que altera o prazo de recolhimento de obrigação tributária não se sujeita ao princípio da anterioridade.
+> Norma legal que altera o prazo de recolhimento de obrigação tributária <mark>não se sujeita ao princípio da anterioridade</mark>.
 
 **MP que institui/majora imposto (art. 62, §2º):** só produz efeitos no exercício seguinte se convertida em lei até o último dia do exercício de sua edição. ⚠️ vale só para <mark>impostos</mark> (não taxas/contribuições), com exceção de II, IE, IPI, IOF e IEG. *(Resumo Princípios Tributários, p. 45–47, 51)*
 
 > [!quote]- Texto literal: CF, art. 62, §2º (Resumo Princípios Tributários, p. 45) · conferido no Planalto (07/12/2026)
-> § 2º Medida provisória que implique instituição ou majoração de impostos, exceto os previstos nos arts. 153, I, II, IV, V, e 154, II, só produzirá efeitos no exercício financeiro seguinte se houver sido convertida em lei até o último dia daquele em que foi editada.
+> § 2º Medida provisória que implique instituição ou majoração de impostos, <span class="g-cond">exceto</span> os previstos nos arts. 153, I, II, IV, V, e 154, II, só produzirá efeitos no exercício financeiro seguinte se houver sido <mark>convertida em lei até o último dia</mark> daquele em que foi editada.
 
 **Empréstimo compulsório (art. 148):** sempre **LC** e competência **da União**. Hipótese <mark>I</mark> (guerra/calamidade) = <mark>imediato</mark>; hipótese <mark>II</mark> (investimento público urgente e de relevante interesse nacional) = sujeito às <mark>duas anterioridades</mark> (anual + nonagesimal). *(Resumo Princípios Tributários, p. 41, 47–48)*
 
 > [!quote]- Texto literal: CF, art. 148 (Resumo Princípios Tributários, p. 41) · conferido no Planalto (07/12/2026)
-> Art. 148. A União, mediante lei complementar, poderá instituir empréstimos compulsórios:
-> I – para atender a despesas extraordinárias, decorrentes de calamidade pública, de guerra externa ou sua iminência;
-> II – no caso de investimento público de caráter urgente e de relevante interesse nacional, observado o disposto no art. 150, III, "b".
-> Parágrafo único. A aplicação dos recursos provenientes de empréstimo compulsório será vinculada à despesa que fundamentou sua instituição.
+> Art. 148. <span class="g-comp">A União</span>, mediante <span class="g-cond">lei complementar</span>, poderá instituir empréstimos compulsórios:
+> I – para atender a despesas extraordinárias, decorrentes de <mark>calamidade pública, de guerra externa</mark> ou sua iminência;
+> II – no caso de <mark>investimento público de caráter urgente</mark> e de relevante interesse nacional, observado o disposto no art. 150, III, "b".
+> Parágrafo único. A aplicação dos recursos provenientes de empréstimo compulsório será <mark>vinculada à despesa</mark> que fundamentou sua instituição.
 
 **IBS/CBS — alíquotas de referência (ADCT, art. 130, §1º):** as alíquotas de referência do IBS fixadas <mark>no ano anterior</mark> não se sujeitam à <mark>noventena</mark> — nova exceção à nonagesimal (EC 132/2023). *(Resumo Princípios Tributários, p. 44–45)*
 
@@ -1540,28 +1540,28 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 | Art. 15, III (empréstimo compulsório por <mark style="background:rgba(255,0,0,0.25)">absorção de poder aquisitivo</mark>) | **não recepcionado**; só cabem os do art. 148 da CF (calamidade pública, guerra externa ou sua iminência; investimento público urgente e de relevante interesse nacional, observado o art. 150, III, "b") |
 
 > [!quote]- Texto literal: Art. 9º, IV e §§1º–2º (CTN Guruja, p. 9–11) · conferido no Planalto (07/12/2026)
-> IV - cobrar impostos e a contribuição de que trata o inciso V do art. 195 da Constituição Federal sobre:
-> a) o patrimônio, a renda ou os serviços uns dos outros;
-> b) entidades religiosas e templos de qualquer culto, <mark style="background:#fff88f">inclusive suas organizações assistenciais e beneficentes</mark>;
-> c) o patrimônio, a renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, observados os requisitos fixados na Seção II deste Capítulo;
-> d) papel destinado exclusivamente à impressão de jornais, periódicos e livros.
+> IV - <mark>cobrar impostos</mark> e a contribuição de que trata o inciso V do art. 195 da Constituição Federal sobre:
+> a) o patrimônio, a renda ou os serviços <mark>uns dos outros</mark>;
+> b) <mark>entidades religiosas e templos</mark> de qualquer culto, <mark style="background:#fff88f">inclusive suas organizações assistenciais e beneficentes</mark>;
+> c) o patrimônio, a renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, <span class="g-cond">sem fins lucrativos</span>, <span class="g-cond">observados os requisitos</span> fixados na Seção II deste Capítulo;
+> d) <mark>papel destinado</mark> <span class="g-cond">exclusivamente</span> à impressão de jornais, periódicos e livros.
 >
-> § 1º O disposto no inciso IV não exclui a atribuição, por lei, às entidades nele referidas, da condição de responsáveis pelos tributos que lhes caiba reter na fonte, e não as dispensa da prática de atos, previstos em lei, assecuratórios do cumprimento de obrigações tributárias por terceiros.
+> § 1º O disposto no inciso IV <span class="g-cond">não exclui</span> a atribuição, por lei, às entidades nele referidas, da condição de <mark>responsáveis pelos tributos</mark> que lhes caiba reter na fonte, e não as dispensa da prática de atos, previstos em lei, assecuratórios do cumprimento de obrigações tributárias por terceiros.
 >
-> § 2º O disposto na alínea a do inciso IV aplica-se, exclusivamente, aos serviços próprios das pessoas jurídicas de direito público a que se refere este artigo, e inerentes aos seus objetivos.
+> § 2º O disposto na alínea a do inciso IV aplica-se, <span class="g-cond">exclusivamente</span>, aos <mark>serviços próprios das pessoas jurídicas de direito público</mark> a que se refere este artigo, e inerentes aos seus objetivos.
 
 > [!quote]- Texto literal: CTN, art. 14 (Planalto, vigente)
 > Art. 14. O disposto na alínea c do inciso IV do art. 9º é subordinado à observância dos seguintes requisitos pelas entidades nêle referidas:
 >
-> I – não distribuírem qualquer parcela de seu patrimônio ou de suas rendas, a qualquer título;
+> I – <mark>não distribuírem qualquer parcela</mark> de seu patrimônio ou de suas rendas, a qualquer título;
 >
-> II - aplicarem integralmente, no País, os seus recursos na manutenção dos seus objetivos institucionais;
+> II - aplicarem <mark>integralmente, no País</mark>, os seus recursos na manutenção dos seus objetivos institucionais;
 >
-> III - manterem escrituração de suas receitas e despesas em livros revestidos de formalidades capazes de assegurar sua exatidão.
+> III - manterem <mark>escrituração de suas receitas e despesas</mark> em livros revestidos de formalidades capazes de assegurar sua exatidão.
 >
-> § 1º Na falta de cumprimento do disposto neste artigo, ou no § 1º do art. 9º, a autoridade competente pode suspender a aplicação do benefício.
+> § 1º Na falta de cumprimento do disposto neste artigo, ou no § 1º do art. 9º, a <span class="g-comp">autoridade competente</span> pode <mark>suspender a aplicação do benefício</mark>.
 >
-> § 2º Os serviços a que se refere a alínea c do inciso IV do art. 9º são exclusivamente, os diretamente relacionados com os objetivos institucionais das entidades de que trata este artigo, previstos nos respectivos estatutos ou atos constitutivos.
+> § 2º Os serviços a que se refere a alínea c do inciso IV do art. 9º são <span class="g-cond">exclusivamente</span>, os <mark>diretamente relacionados</mark> com os objetivos institucionais das entidades de que trata este artigo, previstos nos respectivos estatutos ou atos constitutivos.
 
 > [!warning]- Texto conferido no Planalto (07/12/2026)
 > O callout anterior vinha do CTN comentado (Guruja) e divergia do texto vigente do Planalto em redação ou pontuação; trocado pelo texto oficial.
@@ -1598,19 +1598,19 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 - **§ 7º:** a lei pode atribuir ao sujeito passivo a condição de responsável pelo pagamento de imposto ou contribuição <mark style="background:#fff88f">cujo fato gerador deva ocorrer posteriormente</mark>, assegurada a <mark style="background:#fff88f">imediata e preferencial restituição</mark> da quantia paga se o fato gerador presumido não se realizar.
 
 > [!quote]- Texto literal: Art. 150, §§ 1º a 7º (CF/88, ed. Senado 2026, p. 90)
-> § 1º A vedação do inciso III, “b”, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, “c”, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I.
+> § 1º A vedação do inciso III, “b”, <span class="g-cond">não se aplica</span> aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, “c”, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, <mark>nem à fixação da base de cálculo</mark> dos impostos previstos nos arts. 155, III, e 156, I.
 >
-> § 2º A vedação do inciso VI, “a”, é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes.
+> § 2º A vedação do inciso VI, “a”, é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à <mark>empresa pública prestadora de serviço postal</mark>, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes.
 >
-> § 3º As vedações do inciso VI, “a”, e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exoneram o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
+> § 3º As vedações do inciso VI, “a”, e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja <mark>contraprestação ou pagamento de preços ou tarifas</mark> pelo usuário, <span class="g-cond">nem exoneram</span> o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
 >
-> § 4º As vedações expressas no inciso VI, alíneas “b” e “c”, compreendem somente o patrimônio, a renda e os serviços, relacionados com as finalidades essenciais das entidades nelas mencionadas.
+> § 4º As vedações expressas no inciso VI, alíneas “b” e “c”, compreendem <span class="g-cond">somente</span> o patrimônio, a renda e os serviços, relacionados com as <mark>finalidades essenciais</mark> das entidades nelas mencionadas.
 >
-> § 5º A lei determinará medidas para que os consumidores sejam esclarecidos acerca dos impostos que incidam sobre mercadorias e serviços.
+> § 5º A lei determinará medidas para que os consumidores sejam <mark>esclarecidos acerca dos impostos</mark> que incidam sobre mercadorias e serviços.
 >
-> § 6º Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou remissão, relativos a impostos, taxas ou contribuições, só poderá ser concedido mediante lei específica, federal, estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição, sem prejuízo do disposto no art. 155, § 2º, XII, “g”.
+> § 6º Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou remissão, relativos a impostos, taxas ou contribuições, <span class="g-cond">só poderá</span> ser concedido mediante <mark>lei específica</mark>, federal, estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição, sem prejuízo do disposto no art. 155, § 2º, XII, “g”.
 >
-> § 7º A lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição, cujo fato gerador deva ocorrer posteriormente, assegurada a imediata e preferencial restituição da quantia paga, caso não se realize o fato gerador presumido.
+> § 7º A lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição, cujo fato gerador deva ocorrer posteriormente, assegurada a <mark>imediata e preferencial restituição</mark> da quantia paga, <span class="g-cond">caso não se realize</span> o fato gerador presumido.
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Gerais) · Q60 (gab. A · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -1642,7 +1642,7 @@ O CTN previa anterioridade só para impostos sobre patrimônio e renda (art. 104
 O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam esclarecidos acerca dos impostos que incidam sobre mercadorias e serviços") é concretizado pela <mark>Lei 12.741/2012</mark>: o documento fiscal deve informar o <mark>valor aproximado</mark> da totalidade dos tributos federais, estaduais e municipais que influem na formação do preço. ⚠️ a CF fala só em "impostos"; a lei foi além, alcançando "tributos". *(Resumo Princípios Tributários, p. 67)*
 
 > [!quote]- Texto literal: Lei 12.741/2012, art. 1º (Resumo Princípios Tributários, p. 67)
-> Art. 1º Emitidos por ocasião da venda ao consumidor de mercadorias e serviços, em todo território nacional, deverá constar, dos documentos fiscais ou equivalentes, a informação do valor aproximado correspondente à totalidade dos tributos federais, estaduais e municipais, cuja incidência influi na formação dos respectivos preços de venda.
+> Art. 1º Emitidos por ocasião da venda ao consumidor de mercadorias e serviços, em todo território nacional, deverá constar, dos documentos fiscais ou equivalentes, a informação do <mark>valor aproximado correspondente à totalidade dos tributos</mark> federais, estaduais e municipais, cuja incidência influi na formação dos respectivos preços de venda.
 
 > [!example]- Cobrado em prova (PDF 3, Princípios Tributários): 33 questões, 33 FGV
 > *Resumo automático: enunciado encurtado e a alternativa do gabarito, como está no PDF.*
@@ -1729,45 +1729,45 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 > **O erro clássico:** achar que a atualização monetária da base por ato do Executivo é majoração (o §2º diz que não é) ou, ao contrário, que qualquer mudança de base pode ser feita por decreto (o §1º equipara à majoração a que onera). Também esquecer que a definição do **sujeito passivo** está no rol do inciso III.
 
 > [!quote]- Texto literal: CTN, arts. 97, 98, 100 e 103 (Planalto, vigente)
-> Art. 97. Sòmente a lei pode estabelecer:
+> Art. 97. <span class="g-cond">Sòmente</span> a lei pode estabelecer:
 >
-> I - a instituição de tributos, ou a sua extinção;
+> I - a <mark>instituição de tributos, ou a sua extinção</mark>;
 >
-> II - a majoração de tributos, ou sua redução, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;
+> II - a <mark>majoração de tributos, ou sua redução</mark>, <span class="g-cond">ressalvado</span> o disposto nos arts. 21, 26, 39, 57 e 65;
 >
-> III - a definição do fato gerador da obrigação tributária principal, ressalvado o disposto no inciso I do § 3º do art. 52, e do seu sujeito passivo;
+> III - a <mark>definição do fato gerador</mark> da obrigação tributária principal, ressalvado o disposto no inciso I do § 3º do art. 52, e do seu sujeito passivo;
 >
-> IV - a fixação de alíquota do tributo e da sua base de cálculo, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;
+> IV - a <mark>fixação de alíquota</mark> do tributo e da sua base de cálculo, ressalvado o disposto nos arts. 21, 26, 39, 57 e 65;
 >
-> V - a cominação de penalidades para as ações ou omissões contrárias a seus dispositivos, ou para outras infrações nela definidas;
+> V - a <mark>cominação de penalidades</mark> para as ações ou omissões contrárias a seus dispositivos, ou para outras infrações nela definidas;
 >
-> VI - as hipóteses de exclusão, suspensão e extinção de créditos tributários, ou de dispensa ou redução de penalidades.
+> VI - as hipóteses de <mark>exclusão, suspensão e extinção</mark> de créditos tributários, ou de dispensa ou redução de penalidades.
 >
-> § 1º Equipara-se à majoração do tributo a modificação da sua base de cálculo, que importe em torná-lo mais oneroso.
+> § 1º Equipara-se à majoração do tributo a <mark>modificação da sua base de cálculo</mark>, que importe em torná-lo <span class="g-cond">mais oneroso</span>.
 >
-> § 2º Não constitui majoração de tributo, para os fins do disposto no inciso II dêste artigo, a atualização do valor monetário da respectiva base de cálculo.
+> § 2º <mark>Não constitui majoração de tributo</mark>, para os fins do disposto no inciso II dêste artigo, a atualização do valor monetário da respectiva base de cálculo.
 >
-> Art. 98. Os tratados e as convenções internacionais revogam ou modificam a legislação tributária interna, e serão observados pela que lhes sobrevenha.
+> Art. 98. Os tratados e as convenções internacionais <mark>revogam ou modificam</mark> a legislação tributária interna, e serão observados pela que lhes sobrevenha.
 >
 > Art. 100. São normas complementares das leis, dos tratados e das convenções internacionais e dos decretos:
 >
 > I - os atos normativos expedidos pelas autoridades administrativas;
 >
-> II - as decisões dos órgãos singulares ou coletivos de jurisdição administrativa, a que a lei atribua eficácia normativa;
+> II - as decisões dos órgãos singulares ou coletivos de jurisdição administrativa, <span class="g-cond">a que a lei atribua eficácia normativa</span>;
 >
-> III - as práticas reiteradamente observadas pelas autoridades administrativas;
+> III - as <mark>práticas reiteradamente observadas</mark> pelas autoridades administrativas;
 >
-> IV - os convênios que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios.
+> IV - os <mark>convênios</mark> que entre si celebrem a União, os Estados, o Distrito Federal e os Municípios.
 >
-> Parágrafo único. A observância das normas referidas neste artigo exclui a imposição de penalidades, a cobrança de juros de mora e a atualização do valor monetário da base de cálculo do tributo.
+> Parágrafo único. A observância das normas referidas neste artigo <mark>exclui a imposição de penalidades</mark>, a cobrança de juros de mora e a atualização do valor monetário da base de cálculo do tributo.
 >
-> Art. 103. Salvo disposição em contrário, entram em vigor:
+> Art. 103. <span class="g-cond">Salvo disposição em contrário</span>, entram em vigor:
 >
-> I - os atos administrativos a que se refere o inciso I do art. 100, na data da sua publicação;
+> I - os atos administrativos a que se refere o inciso I do art. 100, <mark>na data da sua publicação</mark>;
 >
-> II - as decisões a que se refere o inciso II do art. 100, quanto a seus efeitos normativos, 30 (trinta) dias após a data da sua publicação;
+> II - as decisões a que se refere o inciso II do art. 100, quanto a seus efeitos normativos, <span class="g-prazo">30 (trinta) dias após a data da sua publicação</span>;
 >
-> III - os convênios a que se refere o inciso IV do art. 100, na data nêles prevista.
+> III - os convênios a que se refere o inciso IV do art. 100, <mark>na data nêles prevista</mark>.
 
 > [!example]- Prova anterior: FCC 2026 · SEFAZ-CE · Q12 (gab. B · preliminar)
 > **Trecho usado:** "V - a cominação de penalidades para as ações ou omissões contrárias a seus dispositivos, ou para outras infrações nela definidas"
@@ -1812,10 +1812,10 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 - **ADI 1.857 (STF):** o **convênio** entre entes é ato do Executivo e **não precisa** de aprovação do Legislativo, ao contrário do tratado. *(PDF 6, p. 25)*
 
 > [!quote]- Texto literal: CTN, art. 96 (Resumo Legislação Tributária, p. 4) · conferido no Planalto (07/12/2026)
-> Art. 96. A expressão "legislação tributária" compreende as leis, os tratados e as convenções internacionais, os decretos e as normas complementares que versem, no todo ou em parte, sobre tributos e relações jurídicas a eles pertinentes.
+> Art. 96. A expressão "legislação tributária" compreende as leis, os tratados e as convenções internacionais, <mark>os decretos e as normas complementares</mark> que versem, <span class="g-cond">no todo ou em parte</span>, sobre tributos e relações jurídicas a eles pertinentes.
 
 > [!quote]- Texto literal: CTN, art. 99 (Resumo Legislação Tributária, p. 21) · conferido no Planalto (07/12/2026)
-> Art. 99. O conteúdo e o alcance dos decretos restringem-se aos das leis em função das quais sejam expedidos, determinados com observância das regras de interpretação estabelecidas nesta Lei.
+> Art. 99. O conteúdo e o alcance dos decretos <mark>restringem-se aos das leis</mark> em função das quais sejam expedidos, determinados com observância das regras de interpretação estabelecidas nesta Lei.
 
 > [!info]- Ponte
 > - [[P1 - Direito Constitucional#Dos Princípios Gerais (Sistema Tributário Nacional, arts. 145 a 149-B da CF/1988)]]: as 3 funções da LC.
@@ -1874,26 +1874,26 @@ O art. 150, §5º ("a lei determinará medidas para que os consumidores sejam es
 > **O erro clássico:** aplicar o art. 106 ao **tributo**, e não à penalidade; esquecer a expressão "não definitivamente julgado"; trocar a regra do art. 144 (data do fato gerador) pela data do lançamento; e ignorar a exceção de **responsabilidade de terceiros** do §1º.
 
 > [!quote]- Texto literal: Art. 104, Art. 105 e Art. 106 (CTN Guruja, p. 42–43) · conferido no Planalto (07/12/2026)
-> Art. 104 Entram em vigor no primeiro dia do exercício seguinte àquele em que ocorra a sua publicação os dispositivos de lei, referentes a impostos sobre o patrimônio ou a renda:
+> Art. 104 Entram em vigor no <span class="g-prazo">primeiro dia do exercício seguinte</span> àquele em que ocorra a sua publicação os dispositivos de lei, referentes a <mark>impostos sobre o patrimônio ou a renda</mark>:
 > I - que instituem ou majoram tais impostos;
 > II - que definem novas hipóteses de incidência;
-> III - que extinguem ou reduzem isenções, salvo se a lei dispuser de maneira mais favorável ao contribuinte, e observado o disposto no artigo 178.
+> III - que <mark>extinguem ou reduzem isenções</mark>, <span class="g-cond">salvo</span> se a lei dispuser de maneira mais favorável ao contribuinte, e observado o disposto no artigo 178.
 >
-> Art. 105 A legislação tributária aplica-se imediatamente aos fatos geradores futuros e aos pendentes, assim entendidos aqueles cuja ocorrência tenha tido início mas não esteja completa nos termos do artigo 116.
+> Art. 105 A legislação tributária aplica-se imediatamente aos <mark>fatos geradores futuros e aos pendentes</mark>, assim entendidos aqueles cuja ocorrência tenha tido início mas não esteja completa nos termos do artigo 116.
 >
 > Art. 106 A lei aplica-se a ato ou fato pretérito:
-> I - em qualquer caso, quando seja expressamente interpretativa, excluída a aplicação de penalidade à infração dos dispositivos interpretados;
-> II - tratando-se de ato não definitivamente julgado:
-> a) quando deixe de defini-lo como infração;
-> b) quando deixe de tratá-lo como contrário a qualquer exigência de ação ou omissão, desde que não tenha sido fraudulento e não tenha implicado em falta de pagamento de tributo;
-> c) quando lhe comine penalidade menos severa que a prevista na lei vigente ao tempo da sua prática.
+> I - em qualquer caso, quando seja <mark>expressamente interpretativa</mark>, <span class="g-cond">excluída</span> a aplicação de penalidade à infração dos dispositivos interpretados;
+> II - tratando-se de ato <span class="g-cond">não definitivamente julgado</span>:
+> a) quando <mark>deixe de defini-lo como infração</mark>;
+> b) quando deixe de tratá-lo como contrário a qualquer exigência de ação ou omissão, <span class="g-cond">desde que</span> não tenha sido fraudulento e não tenha implicado em falta de pagamento de tributo;
+> c) quando lhe comine <mark>penalidade menos severa</mark> que a prevista na lei vigente ao tempo da sua prática.
 
 > [!quote]- Texto literal: Art. 144 (CTN Guruja, p. 57) · conferido no Planalto (07/12/2026)
-> Art. 144 O lançamento reporta-se à data da ocorrência do fato gerador da obrigação e rege-se pela lei então vigente, ainda que posteriormente modificada ou revogada.
+> Art. 144 O lançamento reporta-se à <mark>data da ocorrência do fato gerador</mark> da obrigação e rege-se pela lei então vigente, <span class="g-cond">ainda que</span> posteriormente modificada ou revogada.
 >
-> § 1º Aplica-se ao lançamento a legislação que, posteriormente à ocorrência do fato gerador da obrigação, tenha instituído novos critérios de apuração ou processos de fiscalização, ampliado os poderes de investigação das autoridades administrativas, ou outorgado ao crédito maiores garantias ou privilégios, exceto, neste último caso, para o efeito de atribuir responsabilidade tributária a terceiros.
+> § 1º Aplica-se ao lançamento a legislação que, posteriormente à ocorrência do fato gerador da obrigação, tenha instituído <mark>novos critérios de apuração ou processos de fiscalização</mark>, ampliado os poderes de investigação das autoridades administrativas, ou outorgado ao crédito maiores garantias ou privilégios, <span class="g-cond">exceto</span>, neste último caso, para o efeito de atribuir responsabilidade tributária a terceiros.
 >
-> § 2º O disposto neste artigo não se aplica aos impostos lançados por períodos certos de tempo, desde que a respectiva lei fixe expressamente a data em que o fato gerador se considera ocorrido.
+> § 2º O disposto neste artigo não se aplica aos impostos <mark>lançados por períodos certos de tempo</mark>, desde que a respectiva lei fixe expressamente a data em que o fato gerador se considera ocorrido.
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q56 (gab. B · oficial, definitivo)
 > **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
@@ -1995,17 +1995,17 @@ Resumo TEC: (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/590).
 > [!quote]- Texto literal: Art. 107, Art. 108 e Art. 112 (CTN Guruja, p. 44–45) · conferido no Planalto (07/12/2026)
 > Art. 107 A legislação tributária será interpretada conforme o disposto neste Capítulo.
 >
-> Art. 108 Na ausência de disposição expressa, a autoridade competente para aplicar a legislação tributária utilizará sucessivamente, na ordem indicada:
-> I - a analogia;
-> II - os princípios gerais de direito tributário;
-> III - os princípios gerais de direito público;
-> IV - a eqüidade.
+> Art. 108 Na ausência de disposição expressa, a autoridade competente para aplicar a legislação tributária utilizará <span class="g-cond">sucessivamente</span>, na ordem indicada:
+> I - a <mark>analogia</mark>;
+> II - os princípios gerais de <mark>direito tributário</mark>;
+> III - os princípios gerais de <mark>direito público</mark>;
+> IV - a <mark>eqüidade</mark>.
 >
-> § 1º O emprego da analogia não poderá resultar na exigência de tributo não previsto em lei.
+> § 1º O emprego da analogia não poderá resultar na <mark>exigência de tributo não previsto em lei</mark>.
 >
-> § 2º O emprego da eqüidade não poderá resultar na dispensa do pagamento de tributo devido.
+> § 2º O emprego da eqüidade não poderá resultar na <mark>dispensa do pagamento de tributo devido</mark>.
 >
-> Art. 112 A lei tributária que define infrações, ou lhe comina penalidades, <mark style="background:#fff88f">interpreta-se da maneira mais favorável ao acusado</mark>, em caso de dúvida quanto:
+> Art. 112 A lei tributária que define infrações, ou lhe comina penalidades, <mark style="background:#fff88f">interpreta-se da maneira mais favorável ao acusado</mark>, <span class="g-cond">em caso de dúvida</span> quanto:
 > I - à capitulação legal do fato;
 > II - à natureza ou às circunstâncias materiais do fato, ou à natureza ou extensão dos seus efeitos;
 > III - à autoria, imputabilidade ou punibilidade;
@@ -2048,9 +2048,9 @@ Tec resumo : (https://www.tecconcursos.com.br/aulas/materias/18/assuntos/591?ind
 **Classificações da interpretação:** quanto à fonte (autêntica/judicial/administrativa/doutrinária), ao modo (gramatical, sistemática, histórica, teleológica — sem hierarquia) e aos efeitos (extensiva/restritiva/declaratória). **Art. 111:** interpreta-se literalmente a exclusão (isenção/anistia — art. 175); mas a literalidade <mark>não impede</mark> ponderação lógico-sistemática (REsp 192.531). **Art. 112:** em dúvida, aplica-se a interpretação mais favorável ao acusado (in dubio pro reo restrito a infrações/penalidades). **Arts. 109/110:** conceitos de direito privado não alteram competência (a contrario sensu, conceitos não usados pela CF podem ser alterados). *(Resumo Legislação Tributária, p. 51–59)*
 
 > [!quote]- Texto literal: CTN, art. 107, §§1º a 3º (Resumo Legislação Tributária, p. 59–60) · conferido no Planalto (07/12/2026)
-> § 1º A resolução de dúvidas acerca da legislação tributária e aduaneira e a fixação de sua interpretação e aplicação serão efetuadas por meio do processo administrativo de solução de consulta ou por pareceres jurídicos, conforme o caso, nos termos da legislação específica.
-> § 2º A solução de consulta e os pareceres jurídicos terão efeitos vinculantes restritos, em cada caso, ao âmbito do órgão que os houver emitido.
-> § 3º A solução da consulta produzirá efeitos exclusivamente em relação ao consulente, sem prejuízo da vinculação da interpretação nela fixada no âmbito do órgão emissor, nos termos do § 2º deste artigo.
+> § 1º A resolução de dúvidas acerca da legislação tributária e aduaneira e a fixação de sua interpretação e aplicação serão efetuadas por meio do processo administrativo de <mark>solução de consulta ou por pareceres jurídicos</mark>, conforme o caso, nos termos da legislação específica.
+> § 2º A solução de consulta e os pareceres jurídicos terão efeitos vinculantes <span class="g-cond">restritos</span>, em cada caso, ao <mark>âmbito do órgão que os houver emitido</mark>.
+> § 3º A solução da consulta produzirá efeitos <span class="g-cond">exclusivamente</span> <mark>em relação ao consulente</mark>, sem prejuízo da vinculação da interpretação nela fixada no âmbito do órgão emissor, nos termos do § 2º deste artigo.
 
 > [!example]- Cobrado em prova (PDF 6, Legislação Tributária): 26 questões, 21 FGV (curadoria de 10/12/2026)
 > *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 6 entre parênteses. Questão de outra banca entra como conteúdo, rotulada.*
@@ -2122,13 +2122,13 @@ O quadro com o texto do art. 113 está em [[P2 - Direito Tributário#Fato Gerado
 **Autonomia da obrigação acessória (EDcl no REsp 1.116.792/PB, STJ):** os deveres instrumentais têm **caráter autônomo** em relação à regra-matriz do tributo; o Estado pode exigir **nota fiscal na movimentação de bens entre estabelecimentos da mesma instituição financeira**, ainda que a operação não seja fato gerador do ICMS. *(PDF 7, p. 60, comentário da questão; conferir no STJ)*
 
 > [!quote]- Texto literal: CTN, art. 113-A, caput (Resumo Obrigação Tributária, p. 9) · conferido no Planalto (07/12/2026)
-> Art. 113-A. As penalidades cominadas pela legislação em razão do descumprimento de obrigações tributárias principais e acessórias deverão observar o princípio da razoabilidade e guardar relação de proporcionalidade com a infração praticada pelo sujeito passivo.
+> Art. 113-A. As penalidades cominadas pela legislação em razão do descumprimento de obrigações tributárias principais e acessórias deverão observar o princípio da <mark>razoabilidade e guardar relação de proporcionalidade</mark> com a infração praticada pelo sujeito passivo.
 
 > [!quote]- Texto literal: CTN, art. 126 (Resumo Obrigação Tributária, p. 37) · conferido no Planalto (07/12/2026)
-> Art. 126. A capacidade tributária passiva independe:
-> I – da capacidade civil das pessoas naturais;
-> II – de achar-se a pessoa natural sujeita a medidas que importem privação ou limitação do exercício de atividades civis, comerciais ou profissionais, ou da administração direta de seus bens ou negócios;
-> III – de estar a pessoa jurídica regularmente constituída, bastando que configure uma unidade econômica ou profissional.
+> Art. 126. A capacidade tributária passiva <span class="g-cond">independe</span>:
+> I – da <mark>capacidade civil</mark> das pessoas naturais;
+> II – de achar-se a pessoa natural sujeita a medidas que importem <mark>privação ou limitação</mark> do exercício de atividades civis, comerciais ou profissionais, ou da administração direta de seus bens ou negócios;
+> III – de estar a pessoa jurídica regularmente constituída, bastando que configure uma <mark>unidade econômica ou profissional</mark>.
 
 > [!example]- Cobrado em prova (PDF 7, Obrigação Tributária): 24 questões, 24 FGV (curadoria de 10/12/2026)
 > *Uma linha por questão, em palavras próprias: o ponto cobrado e onde ele está na nota. Página do PDF 7 entre parênteses.*
@@ -2226,29 +2226,29 @@ O quadro com o texto do art. 113 está em [[P2 - Direito Tributário#Fato Gerado
 > **O erro clássico:** dizer que a obrigação acessória só pode nascer de lei em sentido estrito (o art. 113, §2º, fala em legislação tributária); esquecer que a multa por descumprimento de acessória vira obrigação **principal**; e trocar suspensiva por resolutória na hora de fixar o fato gerador.
 
 > [!quote]- Texto literal: CTN, arts. 113, 115, 116 e 117 (Planalto, vigente)
-> Art. 113. A obrigação tributária é principal ou acessória.
+> Art. 113. A obrigação tributária é <mark>principal ou acessória</mark>.
 >
-> § 1º A obrigação principal surge com a ocorrência do fato gerador, tem por objeto o pagamento de tributo ou penalidade pecuniária e extingue-se juntamente com o crédito dela decorrente.
+> § 1º A obrigação principal surge com a ocorrência do fato gerador, tem por objeto o pagamento de <mark>tributo ou penalidade pecuniária</mark> e extingue-se juntamente com o crédito dela decorrente.
 >
-> § 2º A obrigação acessória decorre da legislação tributária e tem por objeto as prestações, positivas ou negativas, nela previstas no interêsse da arrecadação ou da fiscalização dos tributos.
+> § 2º A obrigação acessória decorre da legislação tributária e tem por objeto as <mark>prestações, positivas ou negativas</mark>, nela previstas no interêsse da arrecadação ou da fiscalização dos tributos.
 >
-> § 3º A obrigação acessória, pelo simples fato da sua inobservância, converte-se em obrigação principal relativamente à penalidade pecuniária.
+> § 3º A obrigação acessória, pelo simples fato da sua inobservância, <mark>converte-se em obrigação principal</mark> relativamente à penalidade pecuniária.
 >
-> Art. 115. Fato gerador da obrigação acessória é qualquer situação que, na forma da legislação aplicável, impõe a prática ou a abstenção de ato que não configure obrigação principal.
+> Art. 115. Fato gerador da obrigação acessória é qualquer situação que, na forma da legislação aplicável, impõe a prática ou a abstenção de ato que <mark>não configure obrigação principal</mark>.
 >
-> Art. 116. Salvo disposição de lei em contrário, considera-se ocorrido o fato gerador e existentes os seus efeitos:
+> Art. 116. <span class="g-cond">Salvo disposição de lei em contrário</span>, considera-se ocorrido o fato gerador e existentes os seus efeitos:
 >
-> I - tratando-se de situação de fato, desde o momento em que o se verifiquem as circunstâncias materiais necessárias a que produza os efeitos que normalmente lhe são próprios;
+> I - tratando-se de situação de fato, desde o momento em que o se verifiquem as <mark>circunstâncias materiais necessárias</mark> a que produza os efeitos que normalmente lhe são próprios;
 >
-> II - tratando-se de situação jurídica, desde o momento em que esteja definitivamente constituída, nos têrmos de direito aplicável.
+> II - tratando-se de situação jurídica, desde o momento em que esteja <mark>definitivamente constituída</mark>, nos têrmos de direito aplicável.
 >
-> Parágrafo único. A autoridade administrativa poderá desconsiderar atos ou negócios jurídicos praticados com a finalidade de dissimular a ocorrência do fato gerador do tributo ou a natureza dos elementos constitutivos da obrigação tributária, observados os procedimentos a serem estabelecidos em lei ordinária.
+> Parágrafo único. A autoridade administrativa <span class="g-cond">poderá desconsiderar</span> atos ou negócios jurídicos praticados com a finalidade de <mark>dissimular a ocorrência do fato gerador</mark> do tributo ou a natureza dos elementos constitutivos da obrigação tributária, observados os procedimentos a serem estabelecidos em lei ordinária.
 >
-> Art. 117. Para os efeitos do inciso II do artigo anterior e salvo disposição de lei em contrário, os atos ou negócios jurídicos condicionais reputam-se perfeitos e acabados:
+> Art. 117. Para os efeitos do inciso II do artigo anterior e salvo disposição de lei em contrário, os atos ou negócios jurídicos condicionais <mark>reputam-se perfeitos e acabados</mark>:
 >
-> I - sendo suspensiva a condição, desde o momento de seu implemento;
+> I - sendo suspensiva a condição, desde o <mark>momento de seu implemento</mark>;
 >
-> II - sendo resolutória a condição, desde o momento da prática do ato ou da celebração do negócio.
+> II - sendo resolutória a condição, desde o <mark>momento da prática do ato</mark> ou da celebração do negócio.
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Específicos) · Q39 (gab. C · preliminar)
 > **Trecho usado:** "4. Condição suspensiva: o negócio se reputa perfeito desde o implemento; resolutória: desde a prática do ato (art. 117). Exemplos do PDF (p. 47): a…"
@@ -2437,14 +2437,14 @@ O rol do art. 126 está completo em [[P2 - Direito Tributário#Obrigação princ
 > **O erro clássico:** aceitar o domicílio eleito sem condição (o §2º dá ao Fisco o poder de recusar) e trocar quais domicílios valem para cada tipo de sujeito (natural, PJ privada, PJ pública).
 
 > [!quote]- Texto literal: Art. 127 (CTN Guruja, p. 50) · conferido no Planalto (07/12/2026)
-> Art. 127 Na falta de eleição, pelo contribuinte ou responsável, de domicílio tributário, na forma da legislação aplicável, considera-se como tal:
-> I - quanto às pessoas naturais, a sua residência habitual, ou, sendo esta incerta ou desconhecida, o centro habitual de sua atividade;
+> Art. 127 <span class="g-cond">Na falta de eleição</span>, pelo contribuinte ou responsável, de domicílio tributário, na forma da legislação aplicável, considera-se como tal:
+> I - quanto às pessoas naturais, a sua <mark>residência habitual</mark>, ou, sendo esta incerta ou desconhecida, o centro habitual de sua atividade;
 > II - quanto às pessoas jurídicas de direito privado ou às firmas individuais, <mark style="background:#fff88f">o lugar da sua sede</mark>, ou, em relação aos atos ou fatos que derem origem à obrigação, o de cada estabelecimento;
 > III - quanto às pessoas jurídicas de direito público, <mark style="background:#fff88f">qualquer de suas repartições</mark> no território da entidade tributante.
 >
-> § 1º Quando não couber a aplicação das regras fixadas em qualquer dos incisos deste artigo, considerar-se-á como domicílio tributário do contribuinte ou responsável o lugar da situação dos bens ou da ocorrência dos atos ou fatos que deram origem à obrigação.
+> § 1º Quando não couber a aplicação das regras fixadas em qualquer dos incisos deste artigo, considerar-se-á como domicílio tributário do contribuinte ou responsável o <mark>lugar da situação dos bens</mark> ou da ocorrência dos atos ou fatos que deram origem à obrigação.
 >
-> § 2º A autoridade administrativa pode recusar o domicílio eleito, quando impossibilite ou dificulte a arrecadação ou a fiscalização do tributo, aplicando-se então a regra do parágrafo anterior.
+> § 2º A autoridade administrativa <span class="g-cond">pode recusar</span> o domicílio eleito, quando <mark>impossibilite ou dificulte a arrecadação</mark> ou a fiscalização do tributo, aplicando-se então a regra do parágrafo anterior.
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q47 (gab. E · oficial)
 > **Trecho usado:** "Lastro: PDF, caderno A, tipo 4 · [[FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)#Q27]]"
@@ -2547,56 +2547,56 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 > **O erro clássico:** trocar "integral" por "subsidiária" no art. 133 (e esquecer o prazo de 6 meses); tratar o art. 134 como solidariedade sem condição (ela só existe se o contribuinte não puder ser cobrado); confundir a solidariedade do art. 134 com a responsabilidade **pessoal** do art. 135; e esquecer que a multa punitiva fica fora do art. 134 (ponto já destacado na nota).
 
 > [!quote]- Texto literal: CTN, arts. 130, 131 e 133 (Planalto, vigente)
-> Art. 130. Os créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse de bens imóveis, e bem assim os relativos a taxas pela prestação de serviços referentes a tais bens, ou a contribuições de melhoria, sub-rogam-se na pessoa dos respectivos adquirentes, salvo quando conste do título a prova de sua quitação.
+> Art. 130. Os créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse de bens imóveis, e bem assim os relativos a taxas pela prestação de serviços referentes a tais bens, ou a contribuições de melhoria, <mark>sub-rogam-se na pessoa dos respectivos adquirentes</mark>, <span class="g-cond">salvo</span> quando conste do título a prova de sua quitação.
 >
-> Parágrafo único. No caso de arrematação em hasta pública, a sub-rogação ocorre sôbre o respectivo preço.
+> Parágrafo único. No caso de arrematação em hasta pública, a sub-rogação ocorre <mark>sôbre o respectivo preço</mark>.
 >
-> Art. 131. São pessoalmente responsáveis:
+> Art. 131. São <span class="g-cond">pessoalmente</span> responsáveis:
 >
-> I - o adquirente ou remitente, pelos tributos relativos aos bens adquiridos ou remidos;
+> I - o <mark>adquirente ou remitente</mark>, pelos tributos relativos aos bens adquiridos ou remidos;
 >
-> II - o sucessor a qualquer título e o cônjuge meeiro, pelos tributos devidos pelo de cujus até a data da partilha ou adjudicação, limitada esta responsabilidade ao montante do quinhão do legado ou da meação;
+> II - o sucessor a qualquer título e o cônjuge meeiro, pelos tributos devidos pelo de cujus <span class="g-prazo">até a data da partilha ou adjudicação</span>, limitada esta responsabilidade ao <mark>montante do quinhão do legado ou da meação</mark>;
 >
-> III - o espólio, pelos tributos devidos pelo de cujus até a data da abertura da sucessão.
+> III - o espólio, pelos tributos devidos pelo de cujus <span class="g-prazo">até a data da abertura da sucessão</span>.
 >
-> Art. 133. A pessoa natural ou jurídica de direito privado que adquirir de outra, por qualquer título, fundo de comércio ou estabelecimento comercial, industrial ou profissional, e continuar a respectiva exploração, sob a mesma ou outra razão social ou sob firma ou nome individual, responde pelos tributos, relativos ao fundo ou estabelecimento adquirido, devidos até à data do ato:
+> Art. 133. A pessoa natural ou jurídica de direito privado que adquirir de outra, por qualquer título, fundo de comércio ou estabelecimento comercial, industrial ou profissional, e <mark>continuar a respectiva exploração</mark>, sob a mesma ou outra razão social ou sob firma ou nome individual, responde pelos tributos, relativos ao fundo ou estabelecimento adquirido, devidos até à data do ato:
 >
-> I - integralmente, se o alienante cessar a exploração do comércio, indústria ou atividade;
+> I - <mark>integralmente</mark>, se o alienante <span class="g-cond">cessar</span> a exploração do comércio, indústria ou atividade;
 >
-> II - subsidiàriamente com o alienante, se êste prosseguir na exploração ou iniciar dentro de seis meses a contar da data da alienação, nova atividade no mesmo ou em outro ramo de comércio, indústria ou profissão.
+> II - <mark>subsidiàriamente</mark> com o alienante, se êste prosseguir na exploração ou iniciar <span class="g-prazo">dentro de seis meses</span> a contar da data da alienação, nova atividade no mesmo ou em outro ramo de comércio, indústria ou profissão.
 >
-> § 1o O disposto no caput deste artigo não se aplica na hipótese de alienação judicial:
+> § 1o O disposto no caput deste artigo <span class="g-cond">não se aplica</span> na hipótese de <mark>alienação judicial</mark>:
 >
 > I – em processo de falência;
 >
-> II – de filial ou unidade produtiva isolada, em processo de recuperação judicial.
+> II – de <mark>filial ou unidade produtiva isolada</mark>, em processo de recuperação judicial.
 >
-> § 2o Não se aplica o disposto no § 1o deste artigo quando o adquirente for:
+> § 2o <span class="g-cond">Não se aplica</span> o disposto no § 1o deste artigo quando o adquirente for:
 >
-> I – sócio da sociedade falida ou em recuperação judicial, ou sociedade controlada pelo devedor falido ou em recuperação judicial;
+> I – <mark>sócio</mark> da sociedade falida ou em recuperação judicial, ou sociedade controlada pelo devedor falido ou em recuperação judicial;
 >
-> II – parente, em linha reta ou colateral até o 4o (quarto) grau, consangüíneo ou afim, do devedor falido ou em recuperação judicial ou de qualquer de seus sócios; ou
+> II – parente, em linha reta ou colateral até o <span class="g-num">4o (quarto) grau</span>, consangüíneo ou afim, do devedor falido ou em recuperação judicial ou de qualquer de seus sócios; ou
 >
-> III – identificado como agente do falido ou do devedor em recuperação judicial com o objetivo de fraudar a sucessão tributária.
+> III – identificado como agente do falido ou do devedor em recuperação judicial com o <mark>objetivo de fraudar a sucessão tributária</mark>.
 >
-> § 3o Em processo da falência, o produto da alienação judicial de empresa, filial ou unidade produtiva isolada permanecerá em conta de depósito à disposição do juízo de falência pelo prazo de 1 (um) ano, contado da data de alienação, somente podendo ser utilizado para o pagamento de créditos extraconcursais ou de créditos que preferem ao tributário.
+> § 3o Em processo da falência, o produto da alienação judicial de empresa, filial ou unidade produtiva isolada permanecerá em conta de depósito à disposição do juízo de falência pelo prazo de <span class="g-prazo">1 (um) ano</span>, contado da data de alienação, <span class="g-cond">somente</span> podendo ser utilizado para o pagamento de <mark>créditos extraconcursais</mark> ou de créditos que preferem ao tributário.
 
 > [!quote]- Texto literal: CTN, arts. 135, 137 e 138 (Planalto, vigente)
-> Art. 135. São pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados com excesso de podêres ou infração de lei, contrato social ou estatutos:
+> Art. 135. São <span class="g-cond">pessoalmente</span> responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados com <mark>excesso de podêres ou infração de lei</mark>, contrato social ou estatutos:
 >
 > I - as pessoas referidas no artigo anterior;
 >
 > II - os mandatários, prepostos e empregados;
 >
-> III - os diretores, gerentes ou representantes de pessoas jurídicas de direito privado.
+> III - os <mark>diretores, gerentes ou representantes</mark> de pessoas jurídicas de direito privado.
 >
-> Art. 137. A responsabilidade é pessoal ao agente:
+> Art. 137. A responsabilidade é <mark>pessoal ao agente</mark>:
 >
-> I - quanto às infrações conceituadas por lei como crimes ou contravenções, salvo quando praticadas no exercício regular de administração, mandato, função, cargo ou emprego, ou no cumprimento de ordem expressa emitida por quem de direito;
+> I - quanto às infrações conceituadas por lei como crimes ou contravenções, <span class="g-cond">salvo quando</span> praticadas no exercício regular de administração, mandato, função, cargo ou emprego, ou no cumprimento de ordem expressa emitida por quem de direito;
 >
-> II - quanto às infrações em cuja definição o dolo específico do agente seja elementar;
+> II - quanto às infrações em cuja definição o <mark>dolo específico do agente seja elementar</mark>;
 >
-> III - quanto às infrações que decorram direta e exclusivamente de dolo específico:
+> III - quanto às infrações que decorram direta e <span class="g-cond">exclusivamente</span> de dolo específico:
 >
 > a) das pessoas referidas no artigo 134, contra aquelas por quem respondem;
 >
@@ -2604,9 +2604,9 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 >
 > c) dos diretores, gerentes ou representantes de pessoas jurídicas de direito privado, contra estas.
 >
-> Art. 138. A responsabilidade é excluída, inclusive em relação à multa de mora, pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração.
+> Art. 138. A responsabilidade é excluída, <span class="g-cond">inclusive em relação à multa de mora</span>, pela <mark>denúncia espontânea da infração</mark>, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração.
 >
-> Parágrafo único. Não se considera espontânea a denúncia apresentada após o início de qualquer procedimento administrativo ou medida de fiscalização, relacionados com a infração.
+> Parágrafo único. <span class="g-cond">Não se considera</span> espontânea a denúncia apresentada <mark>após o início de qualquer procedimento administrativo</mark> ou medida de fiscalização, relacionados com a infração.
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q48 (gab. D · oficial)
 > **Trecho usado:** "I - integralmente, se o alienante cessar a exploração do comércio, indústria ou atividade;"
@@ -2719,9 +2719,9 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 | Substituição **progressiva** | o responsável | **lei complementar federal** (CF, art. 155, § 2º, XII, "b") |
 
 > [!quote]- Texto literal: CF, art. 150, § 7º, e art. 155, § 2º, XII, "b" (p. 12 e 14)
-> § 7º A lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição, cujo fato gerador deva ocorrer posteriormente, assegurada a imediata e preferencial restituição da quantia paga, caso não se realize o fato gerador presumido.
+> § 7º A lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição, cujo fato gerador deva ocorrer posteriormente, assegurada a <mark>imediata e preferencial restituição</mark> da quantia paga, <span class="g-cond">caso não se realize</span> o fato gerador presumido.
 >
-> XII - cabe à lei complementar: (...) b) dispor sobre substituição tributária;
+> XII - cabe à <mark>lei complementar</mark>: (...) b) dispor sobre substituição tributária;
 
 > [!quote]- Teses do STF, como reproduzidas na aula (p. 13 e 14)
 > **RE 593.849:** "É devida a restituição da diferença do Imposto sobre Circulação de Mercadorias e Serviços – ICMS pago a mais no regime de substituição tributária para a frente se a base de cálculo efetiva da operação for inferior à presumida."
@@ -2769,7 +2769,7 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 **Súmula STJ 554:** na sucessão, a sucessora responde por tributos **e** multas moratórias **e** punitivas (FG até a sucessão). *(Resumo Responsabilidade Tributária, p. 30)*
 
 > [!quote]- Texto literal: Súmula STJ 554 (Resumo Responsabilidade Tributária, p. 30)
-> Na hipótese de sucessão empresarial, a responsabilidade da sucessora abrange não apenas os tributos devidos pela sucedida, mas também as multas moratórias ou punitivas referentes a fatos geradores ocorridos até a data da sucessão.
+> Na hipótese de sucessão empresarial, a responsabilidade da sucessora abrange não apenas os tributos devidos pela sucedida, mas <mark>também as multas moratórias ou punitivas</mark> referentes a fatos geradores ocorridos até a data da sucessão.
 
 **Responsabilidade do sócio (art. 135):** **Temas 962/981** (sócio que saiu antes da dissolução irregular não responde; quem administrava na data da dissolução responde); **Tema 444** (prazo de 5 anos para redirecionamento, da citação da PJ ou do ato inequívoco); **Tema 13/STF** (Lei 8.620/93 inconstitucional) e **Tema 103/STJ** (ônus da prova do sócio quando o nome consta da CDA). ⚠️ art. 134: a letra diz "solidariamente", mas o STJ lê como <mark>subsidiária</mark> (benefício de ordem). *(Resumo Responsabilidade Tributária, p. 38–44)*
 
@@ -2780,10 +2780,10 @@ VII - os sócios, no caso de liquidação de sociedade de pessoas.
 **Substituição tributária progressiva (para a frente) — RE 213.396 do STF:** o fato gerador não é antecipado; o que se <mark style="background:#fff88f">antecipa é o pagamento</mark>, feito pelo responsável que a lei define. Se o fato gerador presumido não ocorrer, a restituição é imediata e preferencial (CF, art. 150, § 7º). *(Passo Estratégico, PDF 21, p. 14; conferir no STF)*
 
 > [!quote]- Texto literal: CTN, art. 132 (Resumo Responsabilidade Tributária, p. 27) · conferido no Planalto (07/12/2026)
-> Art. 132. A pessoa jurídica de direito privado que resultar de fusão, transformação ou incorporação de outra ou em outra é responsável pelos tributos devidos até à data do ato pelas pessoas jurídicas de direito privado fusionadas, transformadas ou incorporadas.
+> Art. 132. A pessoa jurídica de direito privado que resultar de <mark>fusão, transformação ou incorporação</mark> de outra ou em outra é responsável pelos tributos devidos <span class="g-prazo">até à data do ato</span> pelas pessoas jurídicas de direito privado fusionadas, transformadas ou incorporadas.
 
 > [!quote]- Texto literal: CTN, art. 138 (redação LC 236/2026) (Resumo Responsabilidade Tributária, p. 55) · conferido no Planalto (07/12/2026)
-> Art. 138. A responsabilidade é excluída, inclusive em relação à multa de mora, pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração.
+> Art. 138. A responsabilidade é excluída, <span class="g-cond">inclusive em relação à multa de mora</span>, pela <mark>denúncia espontânea da infração</mark>, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração.
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q58 (gab. C · oficial, definitivo)
 > **Trecho usado:** — (sem frase decisiva destacada; ver a prova resolvida)
@@ -2858,63 +2858,63 @@ VI - quando se comprove ação ou omissão do sujeito passivo, ou de terceiro le
 VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquele, agiu com dolo, fraude ou simulação; [[MATERIAL/DIREITO TRIBUTÁRIO/Codigo_Tributario_Nacional_-_Lei_5172-1966_2col_8f3279.pdf#page=59|Codigo_Tributario_Nacional_-_Lei_5172-1966_2col_8f3279, p.59]]
 
 > [!quote]- Texto literal: CTN, arts. 142 (caput e § 1º), 143, 145, 147, 148, 149 e 150 (Planalto, vigente)
-> Art. 142. Compete privativamente à autoridade administrativa constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo caso, <mark style="background:#fff88f">propor a aplicação da penalidade cabível</mark>.
+> Art. 142. Compete <span class="g-cond">privativamente</span> à autoridade administrativa <mark>constituir o crédito tributário</mark> pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo caso, <mark style="background:#fff88f">propor a aplicação da penalidade cabível</mark>.
 >
-> § 1º A atividade administrativa de lançamento é vinculada e obrigatória, sob pena de responsabilidade funcional.
+> § 1º A atividade administrativa de lançamento é <mark>vinculada e obrigatória</mark>, sob pena de responsabilidade funcional.
 >
-> Art. 143. Salvo disposição de lei em contrário, quando o valor tributário esteja expresso em moeda estrangeira, no lançamento far-se-á sua conversão em moeda nacional ao câmbio do dia da ocorrência do fato gerador da obrigação.
+> Art. 143. Salvo disposição de lei em contrário, quando o valor tributário esteja expresso em moeda estrangeira, no lançamento far-se-á sua conversão em moeda nacional ao <mark>câmbio do dia da ocorrência do fato gerador</mark> da obrigação.
 >
-> Art. 145. O lançamento regularmente notificado ao sujeito passivo só pode ser alterado em virtude de:
+> Art. 145. O lançamento regularmente notificado ao sujeito passivo <span class="g-cond">só pode ser alterado</span> em virtude de:
 >
-> I - impugnação do sujeito passivo;
+> I - <mark>impugnação do sujeito passivo</mark>;
 >
-> II - recurso de ofício;
+> II - <mark>recurso de ofício</mark>;
 >
-> III - iniciativa de ofício da autoridade administrativa, nos casos previstos no artigo 149.
+> III - <mark>iniciativa de ofício</mark> da autoridade administrativa, nos casos previstos no artigo 149.
 >
-> Art. 147. O lançamento é efetuado com base na declaração do sujeito passivo ou de terceiro, quando um ou outro, na forma da legislação tributária, presta à autoridade administrativa informações sôbre matéria de fato, indispensáveis à sua efetivação.
+> Art. 147. O lançamento é efetuado <mark>com base na declaração</mark> do sujeito passivo ou de terceiro, quando um ou outro, na forma da legislação tributária, presta à autoridade administrativa informações sôbre matéria de fato, indispensáveis à sua efetivação.
 >
-> § 1º A retificação da declaração por iniciativa do próprio declarante, quando vise a reduzir ou a excluir tributo, só é admissível mediante comprovação do êrro em que se funde, e antes de notificado o lançamento.
+> § 1º A retificação da declaração por iniciativa do próprio declarante, quando vise a reduzir ou a excluir tributo, <span class="g-cond">só é admissível</span> mediante comprovação do êrro em que se funde, e <mark>antes de notificado o lançamento</mark>.
 >
-> § 2º Os erros contidos na declaração e apuráveis pelo seu exame serão retificados de ofício pela autoridade administrativa a que competir a revisão daquela.
+> § 2º Os erros contidos na declaração e apuráveis pelo seu exame serão <mark>retificados de ofício</mark> pela autoridade administrativa a que competir a revisão daquela.
 >
-> Art. 148. Quando o cálculo do tributo tenha por base, ou tome em consideração, o valor ou o preço de bens, direitos, serviços ou atos jurídicos, a autoridade lançadora, mediante processo regular, arbitrará aquele valor ou preço, sempre que sejam omissos ou não mereçam fé as declarações ou os esclarecimentos prestados, ou os documentos expedidos pelo sujeito passivo ou pelo terceiro legalmente obrigado, ressalvada, em caso de contestação, avaliação contraditória, administrativa ou judicial.
+> Art. 148. Quando o cálculo do tributo tenha por base, ou tome em consideração, o valor ou o preço de bens, direitos, serviços ou atos jurídicos, a autoridade lançadora, mediante processo regular, <mark>arbitrará aquele valor ou preço</mark>, sempre que sejam omissos ou não mereçam fé as declarações ou os esclarecimentos prestados, ou os documentos expedidos pelo sujeito passivo ou pelo terceiro legalmente obrigado, <span class="g-cond">ressalvada</span>, em caso de contestação, avaliação contraditória, administrativa ou judicial.
 >
-> Art. 149. O lançamento é efetuado e revisto de ofício pela autoridade administrativa nos seguintes casos:
+> Art. 149. O lançamento é <mark>efetuado e revisto de ofício</mark> pela autoridade administrativa nos seguintes casos:
 >
 > I - quando a lei assim o determine;
 >
-> II - quando a declaração não seja prestada, por quem de direito, no prazo e na forma da legislação tributária;
+> II - quando a <mark>declaração não seja prestada</mark>, por quem de direito, no prazo e na forma da legislação tributária;
 >
-> III - quando a pessoa legalmente obrigada, embora tenha prestado declaração nos têrmos do inciso anterior, deixe de atender, no prazo e na forma da legislação tributária, a pedido de esclarecimento formulado pela autoridade administrativa, recuse-se a prestá-lo ou não o preste satisfatòriamente, a juízo daquela autoridade;
+> III - quando a pessoa legalmente obrigada, embora tenha prestado declaração nos têrmos do inciso anterior, deixe de atender, no prazo e na forma da legislação tributária, a <mark>pedido de esclarecimento</mark> formulado pela autoridade administrativa, recuse-se a prestá-lo ou não o preste satisfatòriamente, a juízo daquela autoridade;
 >
-> IV - quando se comprove falsidade, êrro ou omissão quanto a qualquer elemento definido na legislação tributária como sendo de declaração obrigatória;
+> IV - quando se comprove <mark>falsidade, êrro ou omissão</mark> quanto a qualquer elemento definido na legislação tributária como sendo de declaração obrigatória;
 >
 > V - quando se comprove omissão ou inexatidão, por parte da pessoa legalmente obrigada, no exercício da atividade a que se refere o artigo seguinte;
 >
 > VI - quando se comprove ação ou omissão do sujeito passivo, ou de terceiro legalmente obrigado, que dê lugar à aplicação de penalidade pecuniária;
 >
-> VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquele, agiu com dolo, fraude ou simulação;
+> VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquele, agiu com <mark>dolo, fraude ou simulação</mark>;
 >
-> VIII - quando deva ser apreciado fato não conhecido ou não provado por ocasião do lançamento anterior;
+> VIII - quando deva ser apreciado <mark>fato não conhecido ou não provado</mark> por ocasião do lançamento anterior;
 >
-> IX - quando se comprove que, no lançamento anterior, ocorreu fraude ou falta funcional da autoridade que o efetuou, ou omissão, pela mesma autoridade, de ato ou formalidade essencial.
+> IX - quando se comprove que, no lançamento anterior, ocorreu <mark>fraude ou falta funcional da autoridade</mark> que o efetuou, ou omissão, pela mesma autoridade, de ato ou formalidade essencial.
 >
-> Parágrafo único. A revisão do lançamento só pode ser iniciada enquanto não extinto o direito da Fazenda Pública.
+> Parágrafo único. A revisão do lançamento <span class="g-cond">só pode ser iniciada</span> enquanto <mark>não extinto o direito da Fazenda Pública</mark>.
 >
-> Art. 150. O lançamento por homologação, que ocorre quanto aos <mark style="background:#fff88f">tributos cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento</mark> sem prévio exame da autoridade administrativa, opera-se pelo ato em que a referida autoridade, tomando conhecimento da atividade assim exercida pelo obrigado, expressamente a homologa.
+> Art. 150. O lançamento por homologação, que ocorre quanto aos <mark style="background:#fff88f">tributos cuja legislação atribua ao sujeito passivo o dever de antecipar o pagamento</mark> sem prévio exame da autoridade administrativa, opera-se pelo ato em que a referida autoridade, tomando conhecimento da atividade assim exercida pelo obrigado, <span class="g-cond">expressamente</span> a homologa.
 >
-> § 1º O pagamento antecipado pelo obrigado nos têrmos dêste artigo extingue o crédito, sob condição resolutória da ulterior homologação do lançamento.
+> § 1º O pagamento antecipado pelo obrigado nos têrmos dêste artigo extingue o crédito, sob <mark>condição resolutória</mark> da ulterior homologação do lançamento.
 >
-> § 2º Não influem sôbre a obrigação tributária quaisquer atos anteriores à homologação, praticados pelo sujeito passivo ou por terceiro, visando à extinção total ou parcial do crédito.
+> § 2º <mark>Não influem sôbre a obrigação tributária</mark> quaisquer atos anteriores à homologação, praticados pelo sujeito passivo ou por terceiro, visando à extinção total ou parcial do crédito.
 >
-> § 3º Os atos a que se refere o parágrafo anterior serão, porém, considerados na apuração do saldo porventura devido e, sendo o caso, na imposição de penalidade, ou sua graduação.
+> § 3º Os atos a que se refere o parágrafo anterior serão, <span class="g-cond">porém</span>, considerados na apuração do saldo porventura devido e, sendo o caso, na imposição de penalidade, ou sua graduação.
 >
-> § 4º Se a lei não fixar prazo a homologação, será êle de cinco anos, a contar da ocorrência do fato gerador; expirado êsse prazo sem que a Fazenda Pública se tenha pronunciado, considera-se homologado o lançamento e definitivamente extinto o crédito, salvo se comprovada a ocorrência de dolo, fraude ou simulação.
+> § 4º Se a lei não fixar prazo a homologação, será êle de <span class="g-prazo">cinco anos, a contar da ocorrência do fato gerador</span>; expirado êsse prazo sem que a Fazenda Pública se tenha pronunciado, <mark>considera-se homologado o lançamento</mark> e definitivamente extinto o crédito, <span class="g-cond">salvo</span> se comprovada a ocorrência de dolo, fraude ou simulação.
 >
-> § 5º No caso de dolo, fraude ou simulação, o prazo previsto no § 4º deste artigo é contado na forma do inciso I do caput do art. 173 desta Lei.
+> § 5º No caso de dolo, fraude ou simulação, o prazo previsto no § 4º deste artigo é contado na forma do <mark>inciso I do caput do art. 173</mark> desta Lei.
 >
-> § 6º No caso de pagamento parcial do tributo sujeito a lançamento por homologação, o prazo decadencial é contado da ocorrência do fato gerador.
+> § 6º No caso de <span class="g-cond">pagamento parcial</span> do tributo sujeito a lançamento por homologação, o prazo decadencial é <mark>contado da ocorrência do fato gerador</mark>.
 
 > [!warning]- Texto atualizado pela LC 236/2026
 > O callout anterior vinha do CTN comentado (Guruja, p. 56–61) e trazia o art. 142 com "Parágrafo único". No texto vigente do Planalto ele é o **§ 1º**, e o artigo ganhou os §§ 2º a 11 (transcritos no heading seguinte). O art. 150 ganhou os §§ 5º e 6º. O art. 144 segue transcrito na seção de Vigência.
@@ -3026,28 +3026,28 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 **Arts. 139/140:** o crédito decorre da obrigação principal e tem a <mark>mesma natureza</mark>; as modificações no crédito (extensão, garantias, exigibilidade) <mark>não afetam</mark> a obrigação que o originou. O lançamento confere <mark>liquidez</mark> (valor), <mark>certeza</mark> (existência) e <mark>exigibilidade</mark>. *(Resumo Crédito Tributário, p. 3–4)*
 
 > [!quote]- Texto literal: CTN, art. 139 (Resumo Crédito Tributário, p. 3)
-> Art. 139. O crédito tributário decorre da obrigação principal e tem a mesma natureza desta.
+> Art. 139. O crédito tributário decorre da <mark>obrigação principal</mark> e tem a mesma natureza desta.
 
 **Art. 142, §§2º-3º (LC 236/2026):** no lançamento para <mark>prevenir a decadência</mark> de crédito com exigibilidade suspensa (art. 151, II, IV e V), <mark>não se comina multa</mark> de ofício nem de mora — só se a suspensão ocorreu <mark>antes do início do procedimento de ofício</mark>. ⚠️ a suspensão não impede o lançamento (só afasta as multas). *(Resumo Crédito Tributário, p. 7–8)*
 
 > [!quote]- Texto literal: CTN, art. 142, §2º (Resumo Crédito Tributário, p. 7)
-> § 2º No lançamento destinado a prevenir a decadência de crédito tributário cuja exigibilidade houver sido suspensa na forma dos incisos II, IV e V do caput do art. 151 desta Lei, não será cominada multa de ofício ou multa de mora a ele relativo.
+> § 2º No lançamento destinado a prevenir a decadência de crédito tributário cuja exigibilidade houver sido <span class="g-cond">suspensa</span> na forma dos incisos II, IV e V do caput do art. 151 desta Lei, <mark>não será cominada multa de ofício</mark> ou multa de mora a ele relativo.
 
 **Art. 143:** valor em moeda estrangeira converte-se ao câmbio do dia da <mark>ocorrência do fato gerador</mark> (salvo lei). **Art. 146 (redação LC 236/2026):** a mudança de <mark>critério jurídico</mark> (de ofício, decisão administrativa/judicial ou <mark>sentença arbitral</mark>) só vale para FG <mark>posterior</mark>, em relação ao mesmo sujeito passivo. ⚠️ <mark>erro de fato</mark> pode ser corrigido (art. 149, VIII); <mark>erro de direito</mark> não (Súm. 227 TFR). *(Resumo Crédito Tributário, p. 13, 25–28)*
 
 > [!quote]- Texto literal: CTN, art. 146 (redação LC 236/2026) (Resumo Crédito Tributário, p. 25)
-> Art. 146. A modificação introduzida, de ofício ou em consequência de decisão administrativa ou judicial ou sentença arbitral proferida no âmbito da arbitragem especial tributária e aduaneira, nos critérios jurídicos adotados pela autoridade administrativa no exercício do lançamento somente pode ser efetivada, em relação a um mesmo sujeito passivo, quanto a <mark style="background:rgba(255,0,0,0.25)">fato gerador ocorrido posteriormente à sua introdução</mark>.
+> Art. 146. A modificação introduzida, de ofício ou em consequência de decisão administrativa ou judicial ou sentença arbitral proferida no âmbito da arbitragem especial tributária e aduaneira, nos critérios jurídicos adotados pela autoridade administrativa no exercício do lançamento <span class="g-cond">somente</span> pode ser efetivada, em relação a um <span class="g-cond">mesmo sujeito passivo</span>, quanto a <mark style="background:rgba(255,0,0,0.25)">fato gerador ocorrido posteriormente à sua introdução</mark>.
 
 **Art. 149 (rol completo, 9 incisos):** o lançamento é revisto de ofício, entre outros, quando a lei determina (I), quando a declaração não é prestada (II), quando há omissão ou inexatidão do obrigado (V), quando deva ser apreciado fato não conhecido (VIII) e quando se comprove dolo, fraude ou simulação (VII). ⚠️ <mark>Súmula 431/STJ:</mark> é ilegal o ICMS por <mark>pauta fiscal</mark>; o arbitramento (art. 148) <mark>não é modalidade</mark> de lançamento e não é punitivo. IRPF é <mark>homologação</mark>, não declaração. *(Resumo Crédito Tributário, p. 23–24, 34, 38)*
 
 > [!quote]- Texto literal: Súmula STJ 431 (Resumo Crédito Tributário, p. 38)
-> É ilegal a cobrança de ICMS com base no valor da mercadoria submetido ao regime de pauta fiscal.
+> É ilegal a cobrança de ICMS com base no valor da mercadoria submetido ao <mark>regime de pauta fiscal</mark>.
 
 **Art. 150, §§5º-6º (LC 236/2026):** com <mark>dolo, fraude ou simulação</mark>, o prazo decadencial conta-se na forma do <mark>art. 173, I</mark> (§5º); com <mark>pagamento parcial</mark>, conta-se da <mark>ocorrência do fato gerador</mark> (§6º). **Art. 142, §§5º-10 (dosimetria de multa):** redução gradativa (50/40/30/20; conformidade 60/50/40/30), com teto do art. 113-A (75/100/150); ⚠️ o <mark>devedor contumaz</mark> fica excluído (§6º); o art. 211-A dá <mark>2 anos</mark> para E/DF/M se adaptarem. *(Resumo Crédito Tributário, p. 14–17, 36)*
 
 > [!quote]- Texto literal: CTN, art. 150, §§5º e 6º (Resumo Crédito Tributário, p. 36)
-> § 5º No caso de dolo, fraude ou simulação, o prazo previsto no § 4º deste artigo é contado na forma do inciso I do caput do art. 173 desta Lei.
-> § 6º No caso de pagamento parcial do tributo sujeito a lançamento por homologação, <mark style="background:rgba(255,0,0,0.25)">o prazo decadencial é contado da ocorrência do fato gerador</mark>.
+> § 5º No caso de <span class="g-cond">dolo, fraude ou simulação</span>, o prazo previsto no § 4º deste artigo é contado na forma do inciso I do caput do art. 173 desta Lei.
+> § 6º No caso de pagamento <span class="g-cond">parcial</span> do tributo sujeito a lançamento por homologação, <mark style="background:rgba(255,0,0,0.25)">o prazo decadencial é contado da ocorrência do fato gerador</mark>.
 
 > [!tip]- Lupa: redução da multa de ofício (art. 142, §§ 5º a 10)
 > **A ideia em uma frase:** quanto mais cedo e mais completo o acerto, maior o desconto sobre a **multa**; o tributo e os acréscimos continuam devidos (§ 7º).
@@ -3062,31 +3062,31 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 > **O erro clássico:** ler "poderão ser majorados" (§ 10, I) como multa maior, quando é **desconto maior**; estender a redução ao tributo; esquecer que o devedor contumaz não tem graduação nem redução (§ 6º); e dizer que o art. 211-A manda a União se adaptar: o dever é de Estados, DF e Municípios, em 2 anos (PDF 9, p. 14).
 
 > [!quote]- Texto literal: CTN, art. 142, §§ 3º a 11 (LC 236/2026) (Planalto, vigente)
-> § 3º O disposto no § 2º deste artigo aplica-se, exclusivamente, aos casos em que a suspensão da exigibilidade do crédito tenha ocorrido antes do início de qualquer procedimento de ofício a ele relativo.
+> § 3º O disposto no § 2º deste artigo aplica-se, <span class="g-cond">exclusivamente</span>, aos casos em que a suspensão da exigibilidade do crédito tenha ocorrido <mark>antes do início de qualquer procedimento de ofício</mark> a ele relativo.
 >
 > § 4º (VETADO).
 >
-> § 5º As penalidades cominadas em razão do descumprimento de obrigações tributárias, mediante lançamento de ofício, poderão ser pagas com as seguintes reduções, na forma das legislações locais:
+> § 5º As penalidades cominadas em razão do descumprimento de obrigações tributárias, <mark>mediante lançamento de ofício</mark>, poderão ser pagas com as seguintes reduções, na forma das legislações locais:
 >
-> I – 50% (cinquenta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário no prazo previsto para apresentação de impugnação administrativa;
+> I – <span class="g-num">50% (cinquenta por cento)</span> da penalidade aplicada, se efetuado o <mark>pagamento integral</mark> do crédito tributário no prazo previsto para apresentação de impugnação administrativa;
 >
-> II – 40% (quarenta por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário no prazo previsto para apresentação de impugnação administrativa;
+> II – <span class="g-num">40% (quarenta por cento)</span> da penalidade aplicada, se efetuado o <mark>parcelamento</mark> do crédito tributário no prazo previsto para apresentação de impugnação administrativa;
 >
-> III – 30% (trinta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário após o prazo referido no inciso I deste parágrafo e antes da sua inscrição em dívida ativa;
+> III – <span class="g-num">30% (trinta por cento)</span> da penalidade aplicada, se efetuado o pagamento integral do crédito tributário após o prazo referido no inciso I deste parágrafo e antes da sua inscrição em dívida ativa;
 >
-> IV – 20% (vinte por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário após o prazo referido no inciso II deste parágrafo e antes da sua inscrição em dívida ativa.
+> IV – <span class="g-num">20% (vinte por cento)</span> da penalidade aplicada, se efetuado o parcelamento do crédito tributário após o prazo referido no inciso II deste parágrafo e <span class="g-prazo">antes da sua inscrição em dívida ativa</span>.
 >
-> § 6º Não haverá graduação, redução ou afastamento da penalidade em relação ao devedor contumaz, assim definido em lei específica.
+> § 6º <span class="g-cond">Não haverá</span> graduação, redução ou afastamento da penalidade em relação ao <mark>devedor contumaz</mark>, assim definido em lei específica.
 >
 > § 7º A graduação das penalidades, na forma do § 5º deste artigo, não excluirá o dever de pagamento da obrigação tributária principal, com os devidos acréscimos legais, quando for o caso.
 >
-> § 8º A aplicação de penalidade será acompanhada de demonstração da conduta infratora de forma individualizada por sujeito passivo.
+> § 8º A aplicação de penalidade será acompanhada de demonstração da conduta infratora <mark>de forma individualizada por sujeito passivo</mark>.
 >
-> § 9º São consideradas circunstâncias agravantes a prática dolosa de fraude, sonegação ou conluio ou a ocorrência de reincidência, podendo ser majorada a penalidade, observados os limites previstos no § 1º do art. 113-A desta Lei.
+> § 9º São consideradas circunstâncias agravantes a prática dolosa de <mark>fraude, sonegação ou conluio</mark> ou a ocorrência de <span class="g-cond">reincidência</span>, podendo ser majorada a penalidade, observados os limites previstos no § 1º do art. 113-A desta Lei.
 >
 > § 10. Os percentuais de redução previstos no § 5º deste artigo, na forma das legislações específicas:
 >
-> I – poderão ser majorados, quando verificada a ocorrência das seguintes circunstâncias atenuantes:
+> I – <span class="g-cond">poderão</span> ser majorados, quando verificada a ocorrência das seguintes circunstâncias atenuantes:
 >
 > a) cumprimento de obrigação acessória relacionada à conduta infringida, na hipótese de lançamento da obrigação principal;
 >
@@ -3094,21 +3094,21 @@ VII - quando se comprove que o sujeito passivo, ou terceiro em benefício daquel
 >
 > c) configuração de bons antecedentes fiscais;
 >
-> d) ausência de prejuízo ao erário, decorrente da infração;
+> d) <mark>ausência de prejuízo ao erário</mark>, decorrente da infração;
 >
-> e) existência de erro ou ignorância escusáveis do sujeito passivo, quanto à matéria de fato; ou
+> e) existência de erro ou ignorância escusáveis do sujeito passivo, quanto à <span class="g-cond">matéria de fato</span>; ou
 >
 > f) pendência de julgamento sobre a matéria tratada no lançamento, em uma das hipóteses previstas pelo art. 927 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil);
 >
-> II – no caso dos sujeitos passivos que participem de programa de conformidade estabelecido pela legislação tributária, serão de:
+> II – no caso dos sujeitos passivos que participem de <mark>programa de conformidade</mark> estabelecido pela legislação tributária, serão de:
 >
-> a) 60% (sessenta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário no prazo previsto para apresentação de impugnação administrativa;
+> a) <span class="g-num">60% (sessenta por cento)</span> da penalidade aplicada, se efetuado o pagamento integral do crédito tributário no prazo previsto para apresentação de impugnação administrativa;
 >
-> b) 50% (cinquenta por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário no prazo previsto para apresentação de impugnação administrativa;
+> b) <span class="g-num">50% (cinquenta por cento)</span> da penalidade aplicada, se efetuado o parcelamento do crédito tributário no prazo previsto para apresentação de impugnação administrativa;
 >
-> c) 40% (quarenta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário após o prazo referido no inciso I do § 5º deste artigo e antes da sua inscrição em dívida ativa; e
+> c) <span class="g-num">40% (quarenta por cento)</span> da penalidade aplicada, se efetuado o pagamento integral do crédito tributário após o prazo referido no inciso I do § 5º deste artigo e antes da sua inscrição em dívida ativa; e
 >
-> d) 30% (trinta por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário após o prazo referido no inciso II do § 5º deste artigo e antes da sua inscrição em dívida ativa.
+> d) <span class="g-num">30% (trinta por cento)</span> da penalidade aplicada, se efetuado o parcelamento do crédito tributário após o prazo referido no inciso II do § 5º deste artigo e antes da sua inscrição em dívida ativa.
 >
 > § 11. (VETADO).
 
@@ -3187,37 +3187,37 @@ O detalhe de cada causa está logo abaixo, em [[P2 - Direito Tributário#Art. 15
 - A **revogação de liminar** que suspendia a exigibilidade retoma a contagem da prescrição para o Fisco, desde que inexista outra medida do art. 151 do CTN ou recurso especial/extraordinário com efeito suspensivo (STJ, 1ª Seção, EAREsp 407.940/RS, 10/5/2017, Info 605). — *Resumo Jurisp. Trib., p. 24*
 
 > [!quote]- Texto literal: CTN, art. 151 (Planalto, vigente)
-> Art. 151. Suspendem a exigibilidade do crédito tributário:
+> Art. 151. <mark>Suspendem a exigibilidade</mark> do crédito tributário:
 >
 > I - moratória;
 >
-> II - <mark style="background:#fff88f">o depósito do seu montante integral</mark>;
+> II - <mark style="background:#fff88f">o depósito do seu <span class="g-cond">montante integral</span></mark>;
 >
 > III – as impugnações, os recursos e a manifestação de inconformidade, nos termos das leis reguladoras do processo tributário administrativo;
 >
-> IV - a concessão de medida liminar em mandado de segurança.
+> IV - a concessão de <mark>medida liminar em mandado de segurança</mark>.
 >
-> V – a concessão de medida liminar ou de tutela provisória, em outras espécies de ação judicial;
+> V – a concessão de medida liminar ou de <mark>tutela provisória</mark>, em outras espécies de ação judicial;
 >
 > VI – <mark style="background:#fff88f">o parcelamento</mark>.
 >
 > VII – a instituição da arbitragem especial tributária e aduaneira, nos termos da legislação específica;
 >
-> VIII – a proposta de transação aceita pela administração, nos termos da legislação específica;
+> VIII – a proposta de transação <span class="g-cond">aceita pela administração</span>, nos termos da legislação específica;
 >
-> IX – o acordo decorrente de mediação, até a sua eventual dissolução, nos termos da legislação específica;
+> IX – o acordo decorrente de mediação, <mark>até a sua eventual dissolução</mark>, nos termos da legislação específica;
 >
-> X – a aceitação, pelo credor, nos termos da regulamentação estabelecida pelos órgãos de cobrança judicial dos créditos tributários, de apólice de seguro garantia ou de carta de fiança bancária oferecidas em execução fiscal, inclusive quando convencionadas por meio de negócio jurídico processual, enquanto estiverem em conformidade com as normas que regem sua aceitação e enquanto não caracterizada hipótese de sinistro.
+> X – a <span class="g-cond">aceitação, pelo credor</span>, nos termos da regulamentação estabelecida pelos órgãos de cobrança judicial dos créditos tributários, de <mark>apólice de seguro garantia ou de carta de fiança bancária</mark> oferecidas em execução fiscal, inclusive quando convencionadas por meio de negócio jurídico processual, enquanto estiverem em conformidade com as normas que regem sua aceitação e <span class="g-cond">enquanto não caracterizada</span> hipótese de sinistro.
 >
-> § 1º O disposto neste artigo não dispensa o cumprimento das obrigações assessórios dependentes da obrigação principal cujo crédito seja suspenso, ou dela conseqüentes.
+> § 1º O disposto neste artigo <span class="g-cond">não dispensa</span> o cumprimento das <mark>obrigações assessórios</mark> dependentes da obrigação principal cujo crédito seja suspenso, ou dela conseqüentes.
 >
-> § 2º É vedada a exigência de caução ou garantia de depósito para apresentação de impugnações, recursos ou pedidos, nos termos do inciso III do caput deste artigo.
+> § 2º É <span class="g-cond">vedada</span> a exigência de <mark>caução ou garantia de depósito</mark> para apresentação de impugnações, recursos ou pedidos, nos termos do inciso III do caput deste artigo.
 >
 > § 3º Estando em curso a execução fiscal do crédito tributário, a suspensão de sua exigibilidade, nos termos do inciso VII do caput deste artigo, estará condicionada:
 >
-> I – à prévia suspensão da exigibilidade do crédito tributário na execução fiscal por outra das hipóteses previstas no caput deste artigo; ou
+> I – à <span class="g-cond">prévia</span> suspensão da exigibilidade do crédito tributário na execução fiscal por outra das hipóteses previstas no caput deste artigo; ou
 >
-> II – ao oferecimento, pelo sujeito passivo, na arbitragem especial tributária e aduaneira, de garantia integral.
+> II – ao oferecimento, pelo sujeito passivo, na arbitragem especial tributária e aduaneira, de <mark>garantia integral</mark>.
 
 > [!warning]- Redação antiga: rol com 6 causas (provas anteriores à LC 236/2026)
 > **Art. 151 — suspendem a exigibilidade:** moratória; <mark class="prova" style="background:rgba(0,170,170,0.28)">depósito do montante integral</mark>; reclamações e recursos administrativos; liminar em mandado de segurança; liminar ou tutela antecipada em outras ações; <mark class="prova" style="background:rgba(0,170,170,0.28)">parcelamento</mark>. O parágrafo único não dispensa as **obrigações acessórias** dependentes.
@@ -3282,15 +3282,15 @@ O detalhe de cada causa está logo abaixo, em [[P2 - Direito Tributário#Art. 15
 **Parcelamento (art. 155-A):** concedido na forma e condição de <mark>lei específica</mark>; salvo disposição de lei, <mark>não exclui juros e multas</mark>; a moratória é subsidiária (§2º); recuperação judicial (§§3º-4º, prazo não inferior à lei federal). ⚠️ **Súm. 653** (parcelamento interrompe a prescrição); **Tema 375** (confissão de dívida); ⚠️ parcelamento <mark>≠ denúncia espontânea</mark> (Tema 101) e ≠ moratória parcelada. *(Resumo Suspensão, p. 13–16, 40–41)*
 
 > [!quote]- Texto literal: CTN, art. 155-A (Planalto, vigente)
-> Art. 155-A. O parcelamento será concedido na forma e condição estabelecidas em lei específica.
+> Art. 155-A. O parcelamento será concedido na forma e condição estabelecidas em <mark>lei específica</mark>.
 >
-> § 1o Salvo disposição de lei em contrário, o parcelamento do crédito tributário não exclui a incidência de juros e multas.
+> § 1o <span class="g-cond">Salvo disposição de lei em contrário</span>, o parcelamento do crédito tributário <mark>não exclui a incidência de juros e multas</mark>.
 >
-> § 2o Aplicam-se, subsidiariamente, ao parcelamento as disposições desta Lei, relativas à moratória.
+> § 2o Aplicam-se, subsidiariamente, ao parcelamento as disposições desta Lei, <mark>relativas à moratória</mark>.
 >
 > § 3o Lei específica disporá sobre as condições de parcelamento dos créditos tributários do devedor em recuperação judicial.
 >
-> § 4o A inexistência da lei específica a que se refere o § 3o deste artigo importa na aplicação das leis gerais de parcelamento do ente da Federação ao devedor em recuperação judicial, não podendo, neste caso, ser o prazo de parcelamento inferior ao concedido pela lei federal específica.
+> § 4o A inexistência da lei específica a que se refere o § 3o deste artigo importa na aplicação das <mark>leis gerais de parcelamento do ente</mark> da Federação ao devedor em recuperação judicial, <span class="g-cond">não podendo</span>, neste caso, ser o prazo de parcelamento <span class="g-prazo">inferior</span> ao concedido pela lei federal específica.
 
 **Art. 151, §§ 2º e 3º (LC 236/2026):** é <mark>vedada a exigência de caução ou garantia de depósito</mark> para impugnar, recorrer ou pedir (§ 2º; PDF 10, p. 58). Com a <mark>execução fiscal em curso</mark>, a arbitragem só suspende a exigibilidade se houver <mark>prévia suspensão por outra hipótese do art. 151</mark> **ou** <mark>garantia integral</mark> oferecida na arbitragem; as condições são alternativas. A instituição da arbitragem suspende; só a sentença arbitral favorável transitada em julgado extingue (art. 156, XII). *(PDF 10, p. 26)*
 
@@ -3368,21 +3368,21 @@ O detalhe de cada causa está logo abaixo, em [[P2 - Direito Tributário#Art. 15
 > **O erro clássico:** dizer que a moratória individual gera direito adquirido; aplicar penalidade em todos os casos de revogação; e trocar a regra da prescrição (com dolo, o tempo não conta; sem dolo, só se revoga antes de prescrever).
 
 > [!quote]- Texto literal: CTN, arts. 152 a 155 (Planalto, vigente)
-> Art. 152. A moratória somente pode ser concedida:
+> Art. 152. A moratória <span class="g-cond">somente</span> pode ser concedida:
 >
 > I - em caráter geral:
 >
-> a) pela pessoa jurídica de direito público competente para instituir o tributo a que se refira;
+> a) pela pessoa jurídica de direito público <mark>competente para instituir o tributo</mark> a que se refira;
 >
-> b) pela União, quanto a tributos de competência dos Estados, do Distrito Federal ou dos Municípios, quando simultâneamente concedida quanto aos tributos de competência federal e às obrigações de direito privado;
+> b) pela <span class="g-comp">União</span>, quanto a tributos de competência dos Estados, do Distrito Federal ou dos Municípios, quando <span class="g-cond">simultâneamente</span> concedida quanto aos tributos de competência federal e às obrigações de direito privado;
 >
-> II - em caráter individual, por despacho da autoridade administrativa, desde que autorizada por lei nas condições do inciso anterior.
+> II - em caráter individual, por <mark>despacho da autoridade administrativa</mark>, <span class="g-cond">desde que autorizada por lei</span> nas condições do inciso anterior.
 >
-> Parágrafo único. A lei concessiva de moratória pode circunscrever expressamente a sua aplicabilidade à determinada região do território da pessoa jurídica de direito público que a expedir, ou a determinada classe ou categoria de sujeitos passivos.
+> Parágrafo único. A lei concessiva de moratória <span class="g-cond">pode</span> circunscrever expressamente a sua aplicabilidade à <mark>determinada região do território</mark> da pessoa jurídica de direito público que a expedir, ou a determinada classe ou categoria de sujeitos passivos.
 >
 > Art. 153. A lei que conceda moratória em caráter geral ou autorize sua concessão em caráter individual especificará, sem prejuízo de outros requisitos:
 >
-> I - o prazo de duração do favor;
+> I - o <span class="g-prazo">prazo de duração</span> do favor;
 >
 > II - as condições da concessão do favor em caráter individual;
 >
@@ -3394,17 +3394,17 @@ O detalhe de cada causa está logo abaixo, em [[P2 - Direito Tributário#Art. 15
 >
 > c) as garantias que devem ser fornecidas pelo beneficiado no caso de concessão em caráter individual.
 >
-> Art. 154. Salvo disposição de lei em contrária, a moratória sòmente abrange os créditos definitivamente constituídos à data da lei ou do despacho que a conceder, ou cujo lançamento já tenha sido iniciado àquela data por ato regularmente notificado ao sujeito passivo.
+> Art. 154. <span class="g-cond">Salvo</span> disposição de lei em contrária, a moratória sòmente abrange os créditos <mark>definitivamente constituídos à data da lei ou do despacho</mark> que a conceder, ou cujo lançamento <span class="g-cond">já tenha sido iniciado</span> àquela data por ato regularmente notificado ao sujeito passivo.
 >
-> Parágrafo único. A moratória não aproveita aos casos de dolo, fraude ou simulação do sujeito passivo ou do terceiro em benefício daquele.
+> Parágrafo único. A moratória <span class="g-cond">não aproveita</span> aos casos de <mark>dolo, fraude ou simulação</mark> do sujeito passivo ou do terceiro em benefício daquele.
 >
-> Art. 155. A concessão da moratória em caráter individual não gera direito adquirido e será revogado de ofício, sempre que se apure que o beneficiado não satisfazia ou deixou de satisfazer as condições ou não cumprira ou deixou de cumprir os requisitos para a concessão do favor, cobrando-se o crédito acrescido de juros de mora:
+> Art. 155. A concessão da moratória em caráter individual <mark>não gera direito adquirido</mark> e será revogado <span class="g-cond">de ofício</span>, sempre que se apure que o beneficiado não satisfazia ou deixou de satisfazer as condições ou não cumprira ou deixou de cumprir os requisitos para a concessão do favor, cobrando-se o crédito acrescido de juros de mora:
 >
-> I - com imposição da penalidade cabível, nos casos de dolo ou simulação do beneficiado, ou de terceiro em benefício daquele;
+> I - <mark>com imposição da penalidade</mark> cabível, nos casos de dolo ou simulação do beneficiado, ou de terceiro em benefício daquele;
 >
-> II - sem imposição de penalidade, nos demais casos.
+> II - <mark>sem imposição de penalidade</mark>, nos demais casos.
 >
-> Parágrafo único. No caso do inciso I dêste artigo, o tempo decorrido entre a concessão da moratória e sua revogação não se computa para efeito da prescrição do direito à cobrança do crédito; no caso do inciso II dêste artigo, a revogação só pode ocorrer antes de prescrito o referido direito.
+> Parágrafo único. No caso do inciso I dêste artigo, o tempo decorrido entre a concessão da moratória e sua revogação <span class="g-cond">não se computa</span> para efeito da prescrição do direito à cobrança do crédito; no caso do inciso II dêste artigo, a revogação só pode ocorrer <mark>antes de prescrito o referido direito</mark>.
 
 > [!example]- Prova anterior: FCC 2025 · SEFAZ-SP (AFRE) · Q30 (Básicos), Q17 (Específicos)
 > **Q30 (Básicos, gab. E · oficial, definitivo)**
@@ -3513,7 +3513,7 @@ Art. 168 O direito de pleitear a restituição extingue-se com o decurso do praz
 **Art. 161, §3º (LC 236/2026):** liminar/tutela <mark>interrompe a multa de mora</mark> da concessão até 30 dias após a publicação da decisão que considerar o tributo devido — não alcança juros nem é suspensão. **Art. 165-A (LC 236/2026):** os indébitos são atualizados pelos <mark>mesmos índices</mark> dos créditos do ente (Temas 1.062 e 1.217: E/M não excedem a União). **Art. 168, §§2º-3º (LC 236/2026):** prazo de 5 anos para <mark>habilitação do indébito</mark>, contado da <mark>certificação do trânsito em julgado</mark>. *(Resumo Extinção, p. 10, 22, 25–26)*
 
 > [!quote]- Texto literal: CTN, art. 165-A (Planalto, vigente)
-> Art. 165-A. Os indébitos tributários serão atualizados pelos mesmos índices de atualização dos créditos tributários da União, dos Estados, do Distrito Federal e dos Municípios, conforme o caso.
+> Art. 165-A. Os indébitos tributários serão atualizados pelos <mark>mesmos índices de atualização</mark> dos créditos tributários da União, dos Estados, do Distrito Federal e dos Municípios, conforme o caso.
 
 **Art. 174, §1º — de 4 para <mark>9 causas de interrupção</mark> (LC 236/2026):** além do despacho do juiz que ordena a citação, do protesto judicial e do ato judicial de constituição em mora, acrescem: mediação (V), arbitragem (VI), <mark>sentença de extinção por não localização/ausência de bens</mark> (VII — só se a prescrição intercorrente ainda não começou), <mark>informação do crédito na falência/liquidação</mark> (VIII), <mark>ato inicial da execução fiscal extrajudicial</mark> (IX). O §3º: a prescrição interrompida <mark>recomeça</mark> do ato interruptivo ou do último ato do processo. ⚠️ interrupção <mark>devolve o prazo</mark> (≠ suspensão, que só paralisa). *(Resumo Extinção, p. 41–49)*
 
@@ -3524,13 +3524,13 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 **Jurisprudência da prescrição:** **Súm. 622** (notificação do auto cessa a decadência); **Tema 903** (IPVA); **Tema 980** (IPTU — prescrição no dia seguinte ao vencimento); **Súm. 653** (parcelamento, <mark style="background:rgba(255,0,0,0.25)">mesmo indeferido, interrompe</mark>); **Tema 980** (parcelamento de ofício não); **Súm. 314** (intercorrente 1+5) e **Tema 390** (art. 40 LEF constitucional). *(Resumo Extinção, p. 37–53)*
 
 > [!quote]- Texto literal: CTN, arts. 171-A a 171-C (Planalto, vigente)
-> Art. 171-A. Lei especial autorizará a arbitragem especial tributária e aduaneira, com vistas a promover a solução de controvérsias e a resolução do contencioso tributário e aduaneiro administrativo e judicial.
+> Art. 171-A. <mark>Lei especial autorizará a arbitragem</mark> especial tributária e aduaneira, com vistas a promover a solução de controvérsias e a resolução do contencioso tributário e aduaneiro administrativo e judicial.
 >
-> Parágrafo único. A sentença arbitral será vinculante e produzirá os mesmos efeitos que a decisão judicial.
+> Parágrafo único. A sentença arbitral será vinculante e produzirá os <mark>mesmos efeitos que a decisão judicial</mark>.
 >
-> Art. 171-B. Lei estabelecerá os critérios e as condições para a mediação de controvérsias tributárias e aduaneiras, a ser exercida por terceiro sem poder decisório, que, escolhido ou aceito pelas partes, as auxiliará e as estimulará na identificação ou na construção de soluções consensuais.
+> Art. 171-B. Lei estabelecerá os critérios e as condições para a mediação de controvérsias tributárias e aduaneiras, a ser exercida por <mark>terceiro sem poder decisório</mark>, que, escolhido ou aceito pelas partes, as auxiliará e as estimulará na identificação ou na construção de soluções consensuais.
 >
-> Art. 171-C. A transação, a mediação e a arbitragem especial tributária e aduaneira não caracterizam renúncia de receita para fins do disposto no art. 14 da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).
+> Art. 171-C. A transação, a mediação e a arbitragem especial tributária e aduaneira <mark>não caracterizam renúncia de receita</mark> para fins do disposto no art. 14 da Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).
 
 > [!warning]- Texto atualizado pela LC 236/2026
 > O callout anterior (Resumo Extinção, p. 77–81) trazia só os arts. 171-A e 171-C, sem o parágrafo único do 171-A (sentença arbitral vinculante, com efeitos de decisão judicial) e sem o art. 171-B (mediação).
@@ -3587,27 +3587,27 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 *(CTN comentado, Guruja, p. 67–69)*
 
 > [!quote]- Texto literal: CTN, arts. 157 a 164 (Planalto, vigente)
-> Art. 157. A imposição de penalidade não ilide o pagamento integral do crédito tributário.
+> Art. 157. A imposição de penalidade <span class="g-cond">não ilide</span> o pagamento integral do crédito tributário.
 >
-> Art. 158. O pagamento de um crédito não importa em presunção de pagamento:
+> Art. 158. O pagamento de um crédito <mark>não importa em presunção de pagamento</mark>:
 >
-> I - quando parcial, das prestações em que se decomponha;
+> I - quando <span class="g-cond">parcial</span>, das prestações em que se decomponha;
 >
-> II - quando total, de outros créditos referentes ao mesmo ou a outros tributos.
+> II - quando <span class="g-cond">total</span>, de outros créditos referentes ao mesmo ou a outros tributos.
 >
-> Art. 159. Quando a legislação tributária não dispuser a respeito, o pagamento é efetuado na repartição competente do domicílio do sujeito passivo.
+> Art. 159. Quando a legislação tributária não dispuser a respeito, o pagamento é efetuado na repartição competente do <mark>domicílio do sujeito passivo</mark>.
 >
-> Art. 160. Quando a legislação tributária não fixar o tempo do pagamento, o vencimento do crédito ocorre trinta dias depois da data em que se considera o sujeito passivo notificado do lançamento.
+> Art. 160. Quando a legislação tributária não fixar o tempo do pagamento, o vencimento do crédito ocorre <span class="g-prazo">trinta dias</span> depois da data em que se considera o <mark>sujeito passivo notificado do lançamento</mark>.
 >
-> Parágrafo único. A legislação tributária pode conceder desconto pela antecipação do pagamento, nas condições que estabeleça.
+> Parágrafo único. A legislação tributária <span class="g-cond">pode</span> conceder desconto pela antecipação do pagamento, nas condições que estabeleça.
 >
-> Art. 161. O crédito não integralmente pago no vencimento é acrescido de juros de mora, seja qual fôr o motivo determinante da falta, sem prejuízo da imposição das penalidades cabíveis e da aplicação de quaisquer medidas de garantia previstas nesta Lei ou em lei tributária.
+> Art. 161. O crédito não integralmente pago no vencimento é acrescido de juros de mora, <mark>seja qual fôr o motivo determinante</mark> da falta, <span class="g-cond">sem prejuízo</span> da imposição das penalidades cabíveis e da aplicação de quaisquer medidas de garantia previstas nesta Lei ou em lei tributária.
 >
-> § 1º Se a lei não dispuser de modo diverso, os juros de mora são calculados à taxa de um por cento ao mês.
+> § 1º Se a lei não dispuser de modo diverso, os juros de mora são calculados à taxa de <span class="g-num">um por cento ao mês</span>.
 >
-> § 2º O disposto neste artigo não se aplica na pendência de consulta formulada pelo devedor dentro do prazo legal para pagamento do crédito.
+> § 2º O disposto neste artigo <span class="g-cond">não se aplica</span> na pendência de <mark>consulta formulada pelo devedor</mark> <span class="g-prazo">dentro do prazo legal</span> para pagamento do crédito.
 >
-> § 3º A propositura de ação judicial na qual foi concedida medida liminar ou tutela provisória interrompe a incidência da multa de mora, desde a concessão da medida judicial, até 30 (trinta) dias após a data de publicação da decisão judicial que considerar devido o tributo.
+> § 3º A propositura de ação judicial na qual foi concedida medida liminar ou tutela provisória <mark>interrompe a incidência da multa de mora</mark>, desde a concessão da medida judicial, até <span class="g-prazo">30 (trinta) dias</span> após a data de publicação da decisão judicial que considerar devido o tributo.
 >
 > Art. 162. O pagamento é efetuado:
 >
@@ -3615,37 +3615,37 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 >
 > II - nos casos previstos em lei, em estampilha, em papel selado, ou por processo mecânico.
 >
-> § 1º A legislação tributária pode determinar as garantias exigidas para o pagamento por cheque ou vale postal, desde que não o torne impossível ou mais oneroso que o pagamento em moeda corrente.
+> § 1º A legislação tributária pode determinar as garantias exigidas para o pagamento por cheque ou vale postal, <span class="g-cond">desde que</span> não o torne impossível ou mais oneroso que o pagamento em moeda corrente.
 >
-> § 2º O crédito pago por cheque sòmente se considera extinto com o resgate dêste pelo sacado.
+> § 2º O crédito pago por cheque sòmente se considera extinto <mark>com o resgate dêste pelo sacado</mark>.
 >
-> § 3º O crédito pagável em estampilha considera-se extinto com a inutilização regular daquela, ressalvado o disposto no art. 150.
+> § 3º O crédito pagável em estampilha considera-se extinto com a <mark>inutilização regular</mark> daquela, ressalvado o disposto no art. 150.
 >
-> § 4º A perda ou destruição da estampilha, ou o êrro no pagamento por esta modalidade, não dão direito a restituição, salvo nos casos expressamente previstos na legislação tributária, ou naquelas em que o êrro seja imputável à autoridade administrativa.
+> § 4º A perda ou destruição da estampilha, ou o êrro no pagamento por esta modalidade, <span class="g-cond">não dão direito a restituição</span>, salvo nos casos expressamente previstos na legislação tributária, ou naquelas em que o êrro seja imputável à autoridade administrativa.
 >
 > § 5º O pagamento em papel selado ou por processo mecânico equipara-se ao pagamento em estampilha.
 >
 > Art. 163. Existindo simultaneamente dois ou mais débitos vencidos do mesmo sujeito passivo para com a mesma pessoa jurídica de direito público, relativos ao mesmo ou a diferentes tributos ou provenientes de penalidade pecuniária ou juros de mora, a autoridade administrativa competente para receber o pagamento determinará a respectiva imputação, obedecidas as seguintes regras, na ordem em que enumeradas:
 >
-> I - em primeiro lugar, aos débitos por obrigação própria, e em segundo lugar aos decorrentes de responsabilidade tributária;
+> I - em primeiro lugar, aos débitos por <mark>obrigação própria</mark>, e em segundo lugar aos decorrentes de responsabilidade tributária;
 >
-> II - primeiramente, às contribuições de melhoria, depois às taxas e por fim aos impostos;
+> II - primeiramente, às <mark>contribuições de melhoria, depois às taxas</mark> e por fim aos impostos;
 >
-> III - na ordem crescente dos prazos de prescrição;
+> III - na <mark>ordem crescente dos prazos de prescrição</mark>;
 >
-> IV - na ordem decrescente dos montantes.
+> IV - na <mark>ordem decrescente dos montantes</mark>.
 >
-> Art. 164. A importância de crédito tributário pode ser consignada judicialmente pelo sujeito passivo, nos casos:
+> Art. 164. A importância de crédito tributário pode ser <mark>consignada judicialmente</mark> pelo sujeito passivo, nos casos:
 >
-> I - de recusa de recebimento, ou subordinação dêste ao pagamento de outro tributo ou de penalidade, ou ao cumprimento de obrigação acessória;
+> I - de recusa de recebimento, ou <span class="g-cond">subordinação</span> dêste ao pagamento de outro tributo ou de penalidade, ou ao cumprimento de obrigação acessória;
 >
 > II - de subordinação do recebimento ao cumprimento de exigências administrativas sem fundamento legal;
 >
 > III - de exigência, por mais de uma pessoa jurídica de direito público, de tributo idêntico sôbre um mesmo fato gerador.
 >
-> § 1º A consignação só pode versar sobre o crédito que o consignante se propõe pagar.
+> § 1º A consignação <span class="g-cond">só</span> pode versar sobre o <mark>crédito que o consignante se propõe pagar</mark>.
 >
-> § 2º Julgada procedente a consignação, o pagamento se reputa efetuado e a importância consignada é convertida em renda; julgada improcedente a consignação no todo ou em parte, cobra-se o crédito acrescido de juros de mora, sem prejuízo das penalidades cabíveis.
+> § 2º Julgada procedente a consignação, o pagamento se reputa efetuado e a importância consignada é <mark>convertida em renda</mark>; julgada <span class="g-cond">improcedente</span> a consignação no todo ou em parte, cobra-se o crédito acrescido de juros de mora, sem prejuízo das penalidades cabíveis.
 
 > [!warning]- Texto atualizado pela LC 236/2026
 > O callout anterior (CTN comentado, Guruja, p. 68–69) trazia só os arts. 163 e 164. Agora vão os arts. 157 a 164 do Planalto, com o art. 161, § 3º, incluído pela LC 236/2026 (a liminar ou tutela interrompe a multa de mora).
@@ -3689,37 +3689,37 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 *(CTN comentado, Guruja, p. 70–72)*
 
 > [!quote]- Texto literal: CTN, arts. 165 a 169 (Planalto, vigente)
-> Art. 165. O sujeito passivo tem direito, independentemente de prévio protesto, à restituição total ou parcial do tributo, seja qual fôr a modalidade do seu pagamento, ressalvado o disposto no § 4º do art. 162, nos seguintes casos:
+> Art. 165. O sujeito passivo tem direito, <span class="g-cond">independentemente de prévio protesto</span>, à restituição total ou parcial do tributo, seja qual fôr a modalidade do seu pagamento, <span class="g-cond">ressalvado</span> o disposto no § 4º do art. 162, nos seguintes casos:
 >
-> I - cobrança ou pagamento espontâneo de tributo indevido ou maior que o devido em face da legislação tributária aplicável, ou da natureza ou circunstâncias materiais do fato gerador efetivamente ocorrido;
+> I - cobrança ou pagamento espontâneo de tributo <mark>indevido ou maior que o devido</mark> em face da legislação tributária aplicável, ou da natureza ou circunstâncias materiais do fato gerador efetivamente ocorrido;
 >
-> II - êrro na edificação do sujeito passivo, na determinação da alíquota aplicável, no cálculo do montante do débito ou na elaboração ou conferência de qualquer documento relativo ao pagamento;
+> II - <mark>êrro na edificação do sujeito passivo</mark>, na determinação da alíquota aplicável, no cálculo do montante do débito ou na elaboração ou conferência de qualquer documento relativo ao pagamento;
 >
-> III - reforma, anulação, revogação ou rescisão de decisão condenatória.
+> III - reforma, anulação, revogação ou rescisão de <mark>decisão condenatória</mark>.
 >
-> Art. 165-A. Os indébitos tributários serão atualizados pelos mesmos índices de atualização dos créditos tributários da União, dos Estados, do Distrito Federal e dos Municípios, conforme o caso.
+> Art. 165-A. Os indébitos tributários serão atualizados pelos <mark>mesmos índices de atualização</mark> dos créditos tributários da União, dos Estados, do Distrito Federal e dos Municípios, conforme o caso.
 >
-> Art. 166. A restituição de tributos que comportem, por sua natureza, transferência do respectivo encargo financeiro sòmente será feita a quem prove haver assumido o referido encargo, ou, no caso de tê-lo transferido a terceiro, estar por êste expressamente autorizado a recebê-la.
+> Art. 166. A restituição de tributos que comportem, por sua natureza, <mark>transferência do respectivo encargo financeiro</mark> <span class="g-cond">sòmente</span> será feita a quem prove haver assumido o referido encargo, ou, no caso de tê-lo transferido a terceiro, estar por êste <span class="g-cond">expressamente autorizado</span> a recebê-la.
 >
-> Art. 167. A restituição total ou parcial do tributo dá lugar à restituição, na mesma proporção, dos juros de mora e das penalidades pecuniárias, salvo as referentes a infrações de caráter formal não prejudicadas pela causa da restituição.
+> Art. 167. A restituição total ou parcial do tributo dá lugar à restituição, na mesma proporção, dos juros de mora e das penalidades pecuniárias, <span class="g-cond">salvo</span> as referentes a <mark>infrações de caráter formal</mark> não prejudicadas pela causa da restituição.
 >
-> Parágrafo único. A restituição vence juros não capitalizáveis, a partir do trânsito em julgado da decisão definitiva que a determinar.
+> Parágrafo único. A restituição vence juros <span class="g-cond">não capitalizáveis</span>, <span class="g-prazo">a partir do trânsito em julgado</span> da decisão definitiva que a determinar.
 >
-> Art. 168. O direito de pleitear a restituição extingue-se com o decurso do prazo de 5 (cinco) anos, contados:
+> Art. 168. O direito de pleitear a restituição extingue-se com o decurso do prazo de <span class="g-prazo">5 (cinco) anos</span>, contados:
 >
-> I - nas hipótese dos incisos I e II do art. 165, da data da extinção do crédito tributário;
+> I - nas hipótese dos incisos I e II do art. 165, <mark>da data da extinção do crédito tributário</mark>;
 >
-> II - na hipótese do inciso III do art. 165, da data em que se tornar definitiva a decisão administrativa ou passar em julgado a decisão judicial que tenha reformado, anulado, revogado ou rescindido a decisão condenatória.
+> II - na hipótese do inciso III do art. 165, da data em que se tornar <mark>definitiva a decisão administrativa</mark> ou passar em julgado a decisão judicial que tenha reformado, anulado, revogado ou rescindido a decisão condenatória.
 >
 > § 1º (VETADO).
 >
-> § 2º O disposto no caput deste artigo aplica-se à habilitação do indébito perante a administração tributária.
+> § 2º O disposto no caput deste artigo aplica-se à <mark>habilitação do indébito</mark> perante a administração tributária.
 >
-> § 3º O prazo para habilitação prevista no § 2º deste artigo contar-se-á da certificação do trânsito em julgado.
+> § 3º O prazo para habilitação prevista no § 2º deste artigo contar-se-á <span class="g-prazo">da certificação do trânsito em julgado</span>.
 >
-> Art. 169. Prescreve em dois anos a ação anulatória da decisão administrativa que denegar a restituição.
+> Art. 169. Prescreve em <span class="g-prazo">dois anos</span> a <mark>ação anulatória da decisão administrativa</mark> que denegar a restituição.
 >
-> Parágrafo único. O prazo de prescrição é interrompido pelo início da ação judicial, recomeçando o seu curso, por metade, a partir da data da intimação validamente feita ao representante judicial da Fazenda Pública interessada.
+> Parágrafo único. O prazo de prescrição é <mark>interrompido pelo início da ação judicial</mark>, recomeçando o seu curso, <span class="g-num">por metade</span>, a partir da data da intimação validamente feita ao representante judicial da Fazenda Pública interessada.
 
 > [!warning]- Texto atualizado pela LC 236/2026
 > O callout anterior (CTN comentado, Guruja, p. 70–71) trazia só os arts. 168 e 169. Agora vão os arts. 165 a 169 do Planalto, com o art. 165-A e o art. 168, §§ 2º e 3º (habilitação do indébito), da LC 236/2026. "Nas hipótese" (art. 168, I) está assim no Planalto.
@@ -3800,7 +3800,7 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 > **O erro clássico:** marcar "bens móveis são proibidos pelo CTN" ou "só por lei complementar".
 
 > [!quote]- Texto literal: CTN, art. 156 (Planalto, vigente)
-> Art. 156. Extinguem o crédito tributário:
+> Art. 156. <mark>Extinguem o crédito tributário</mark>:
 >
 > I - o pagamento;
 >
@@ -3812,52 +3812,52 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 >
 > V - a prescrição e a decadência;
 >
-> VI - a conversão de depósito em renda;
+> VI - a <mark>conversão de depósito em renda</mark>;
 >
 > VII - o pagamento antecipado e a homologação do lançamento nos termos do disposto no artigo 150 e seus §§ 1º e 4º;
 >
-> VIII - a consignação em pagamento, nos termos do disposto no § 2º do artigo 164;
+> VIII - a <mark>consignação em pagamento</mark>, nos termos do disposto no § 2º do artigo 164;
 >
 > IX - a decisão administrativa irreformável, assim entendida a definitiva na órbita administrativa, que não mais possa ser objeto de ação anulatória;
 >
 > X - a decisão judicial passada em julgado.
 >
-> XI – a dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei.
+> XI – a dação em pagamento em <span class="g-cond">bens imóveis</span>, na forma e condições estabelecidas em lei.
 >
-> XII – a sentença arbitral, proferida no âmbito da arbitragem especial tributária e aduaneira, favorável ao sujeito passivo transitada em julgado;
+> XII – a sentença arbitral, proferida no âmbito da arbitragem especial tributária e aduaneira, <span class="g-cond">favorável ao sujeito passivo</span> transitada em julgado;
 >
-> XIII – o cumprimento do acordo de mediação.
+> XIII – o <span class="g-cond">cumprimento</span> do acordo de mediação.
 >
-> Parágrafo único. A lei disporá quanto aos efeitos da extinção total ou parcial do crédito sôbre a ulterior verificação da irregularidade da sua constituição, observado o disposto nos artigos 144 e 149.
+> Parágrafo único. A lei disporá quanto aos efeitos da extinção total ou parcial do crédito sôbre a <mark>ulterior verificação da irregularidade</mark> da sua constituição, observado o disposto nos artigos 144 e 149.
 
 > [!warning]- Texto atualizado pela LC 236/2026
 > O callout anterior (CTN comentado, Guruja, p. 65–66) trazia o art. 156 com 11 incisos. O texto vigente tem 13: a LC 236/2026 acrescentou a sentença arbitral favorável transitada em julgado (XII) e o cumprimento do acordo de mediação (XIII). Os arts. 170 a 172 vieram junto, do Planalto.
 
 > [!quote]- Texto literal: CTN, arts. 170, 170-A e 171 (Planalto, vigente)
-> Art. 170. A lei pode, nas condições e sob as garantias que estipular, ou cuja estipulação em cada caso atribuir à autoridade administrativa, autorizar a compensação de créditos tributários com créditos líquidos e certos, vencidos ou vincendos, do sujeito passivo contra a Fazenda Pública.
+> Art. 170. A lei pode, nas condições e sob as garantias que estipular, ou cuja estipulação em cada caso atribuir à autoridade administrativa, <mark>autorizar a compensação</mark> de créditos tributários com créditos líquidos e certos, <span class="g-cond">vencidos ou vincendos</span>, do sujeito passivo contra a Fazenda Pública.
 >
-> Parágrafo único. Sendo vincendo o crédito do sujeito passivo, a lei determinará, para os efeitos dêste artigo, a apuração do seu montante, não podendo, porém, cominar redução maior que a correspondente ao juro de 1% (um por cento) ao mês pelo tempo a decorrer entre a data da compensação e a do vencimento.
+> Parágrafo único. Sendo vincendo o crédito do sujeito passivo, a lei determinará, para os efeitos dêste artigo, a apuração do seu montante, <span class="g-cond">não podendo</span>, porém, cominar redução maior que a correspondente ao juro de <span class="g-num">1% (um por cento) ao mês</span> pelo tempo a decorrer entre a data da compensação e a do vencimento.
 >
-> Art. 170-A. É vedada a compensação mediante o aproveitamento de tributo, objeto de contestação judicial pelo sujeito passivo, antes do trânsito em julgado da respectiva decisão judicial.
+> Art. 170-A. É <span class="g-cond">vedada</span> a compensação mediante o aproveitamento de tributo, objeto de contestação judicial pelo sujeito passivo, <span class="g-prazo">antes do trânsito em julgado</span> da respectiva decisão judicial.
 >
-> Art. 171. A lei pode facultar, nas condições que estabeleça, aos sujeitos ativo e passivo da obrigação tributária celebrar transação que, mediante concessões mútuas, importe em determinação de litígio e conseqüente extinção de crédito tributário.
+> Art. 171. A lei pode facultar, nas condições que estabeleça, aos sujeitos ativo e passivo da obrigação tributária celebrar transação que, <mark>mediante concessões mútuas</mark>, importe em determinação de litígio e conseqüente extinção de crédito tributário.
 >
-> Parágrafo único. A lei indicará a autoridade competente para autorizar a transação em cada caso.
+> Parágrafo único. A lei indicará a <span class="g-comp">autoridade competente</span> para autorizar a transação em cada caso.
 
 > [!quote]- Texto literal: CTN, art. 172 (Planalto, vigente)
-> Art. 172. A lei pode autorizar a autoridade administrativa a conceder, por despacho fundamentado, remissão total ou parcial do crédito tributário, atendendo:
+> Art. 172. A lei pode autorizar a autoridade administrativa a conceder, por <span class="g-cond">despacho fundamentado</span>, <mark>remissão total ou parcial</mark> do crédito tributário, atendendo:
 >
-> I - à situação econômica do sujeito passivo;
+> I - à <mark>situação econômica</mark> do sujeito passivo;
 >
-> II - ao êrro ou ignorância excusáveis do sujeito passivo, quanto a matéria de fato;
+> II - ao êrro ou ignorância excusáveis do sujeito passivo, quanto a <span class="g-cond">matéria de fato</span>;
 >
-> III - à diminuta importância do crédito tributário;
+> III - à <mark>diminuta importância</mark> do crédito tributário;
 >
 > IV - a considerações de eqüidade, em relação com as características pessoais ou materiais do caso;
 >
 > V - a condições peculiares a determinada região do território da entidade tributante.
 >
-> Parágrafo único. O despacho referido neste artigo não gera direito adquirido, aplicando-se, quando cabível, o disposto no artigo 155.
+> Parágrafo único. O despacho referido neste artigo <mark>não gera direito adquirido</mark>, aplicando-se, quando cabível, o disposto no artigo 155.
 
 > [!example]- Prova anterior: FGV 2021 · SEFAZ-ES (Específicos) · Q1 (gab. A · oficial)
 > **Trecho usado:** "XI – a dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei."
@@ -3930,7 +3930,7 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 - Debate de aprovação: DJe nº 172, de 12/09/2008 *(p. 14)*.
 
 > [!quote]- Texto literal: Súmula Vinculante 8 (STF, export de súmulas de 25/10/2026, p. 4)
-> São inconstitucionais o parágrafo único do artigo 5º do Decreto-Lei nº 1.569/1977 e os artigos 45 e 46 da Lei nº 8.212/1991, que tratam de prescrição e decadência de crédito tributário.
+> São inconstitucionais o parágrafo único do artigo 5º do Decreto-Lei nº 1.569/1977 e os artigos 45 e 46 da Lei nº 8.212/1991, que tratam de <mark>prescrição e decadência de crédito tributário</mark>.
 
 **ADI 124/SC (reserva de lei complementar):** a Constituição de Santa Catarina mandava arquivar o processo administrativo tributário não julgado no prazo e impedia revisar ou renovar o lançamento. Para o STF, esse efeito <mark>equivale à decadência</mark>, que só a <mark>lei complementar federal</mark> pode disciplinar (CF, art. 146, III, b); a regra estadual caiu. O que pesa é o efeito sobre o crédito: fixar prazo para julgar não basta para invadir a reserva; arquivar e impedir novo lançamento, sim. *(PDF 12, p. 29)*
 
@@ -3971,39 +3971,39 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 > **O erro clássico:** achar que o prazo de 5 anos está na Constituição (está no CTN, com status de LC) e, por isso, que nem a LC poderia alterá-lo.
 
 > [!quote]- Texto literal: CTN, arts. 173 e 174 (Planalto, vigente)
-> Art. 173. O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados:
+> Art. 173. O direito de a Fazenda Pública constituir o crédito tributário extingue-se após <span class="g-prazo">5 (cinco) anos</span>, contados:
 >
-> I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado;
+> I - do <mark>primeiro dia do exercício seguinte</mark> àquele em que o lançamento poderia ter sido efetuado;
 >
-> II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado.
+> II - da <mark>data em que se tornar definitiva a decisão</mark> que houver anulado, por <span class="g-cond">vício formal</span>, o lançamento anteriormente efetuado.
 >
-> Parágrafo único. O direito a que se refere êste artigo extingue-se definitivamente com o decurso do prazo nêle previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento.
+> Parágrafo único. O direito a que se refere êste artigo extingue-se definitivamente com o decurso do prazo nêle previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer <mark>medida preparatória indispensável ao lançamento</mark>.
 >
-> Art. 174. A ação para a cobrança do crédito tributário prescreve em cinco anos, contados da data da sua constituição definitiva.
+> Art. 174. A ação para a cobrança do crédito tributário prescreve em <span class="g-prazo">cinco anos</span>, contados da <mark>data da sua constituição definitiva</mark>.
 >
 > § 1º A prescrição se interrompe:
 >
-> I – pelo despacho do juiz que ordenar a citação em execução fiscal;
+> I – pelo <mark>despacho do juiz que ordenar a citação</mark> em execução fiscal;
 >
-> II – pelo protesto extrajudicial da certidão de dívida ativa ou pelo protesto judicial;
+> II – pelo <mark>protesto extrajudicial</mark> da certidão de dívida ativa ou pelo protesto judicial;
 >
 > III - por qualquer ato judicial que constitua em mora o devedor;
 >
-> IV - por qualquer ato inequívoco ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor.
+> IV - por qualquer ato inequívoco <span class="g-cond">ainda que extrajudicial</span>, que importe em <mark>reconhecimento do débito pelo devedor</mark>.
 >
-> V – pela instauração do procedimento de mediação, nos termos da legislação específica;
+> V – pela <mark>instauração do procedimento de mediação</mark>, nos termos da legislação específica;
 >
-> VI – pela instituição da arbitragem especial tributária e aduaneira, retroagindo à data do requerimento de submissão da controvérsia à arbitragem;
+> VI – pela instituição da arbitragem especial tributária e aduaneira, retroagindo à <mark>data do requerimento</mark> de submissão da controvérsia à arbitragem;
 >
-> VII – pela sentença de extinção da execução fiscal nos casos de não localização do executado ou de bens passíveis de constrição, desde que a prescrição intercorrente ainda não se tenha iniciado;
+> VII – pela sentença de extinção da execução fiscal nos casos de não localização do executado ou de bens passíveis de constrição, <span class="g-cond">desde que</span> a prescrição intercorrente ainda não se tenha iniciado;
 >
-> VIII – pela informação do crédito na falência ou liquidação extrajudicial do sujeito passivo, e ficará o prazo suspenso até o encerramento do processo, nos termos da legislação específica;
+> VIII – pela informação do crédito na falência ou liquidação extrajudicial do sujeito passivo, e ficará o prazo <mark>suspenso até o encerramento do processo</mark>, nos termos da legislação específica;
 >
-> IX – pelo ato inicial da execução fiscal extrajudicial, nos termos da legislação específica.
+> IX – pelo <mark>ato inicial da execução fiscal extrajudicial</mark>, nos termos da legislação específica.
 >
 > § 2º (VETADO).
 >
-> § 3º A prescrição interrompida recomeça a correr da data do ato que a interrompeu, ou do último ato do processo judicial ou extrajudicial para a interromper.
+> § 3º A prescrição interrompida recomeça a correr <mark>da data do ato que a interrompeu</mark>, ou do último ato do processo judicial ou extrajudicial para a interromper.
 >
 > § 4º (VETADO).
 
@@ -4080,7 +4080,7 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 **Isenção regional (art. 176, § único):** a isenção pode ser <mark>restrita a região</mark> do território do ente, por condições peculiares. **Isenção individual (art. 179):** efetivada por <mark>despacho</mark>; se não renovada, os efeitos <mark>cessam no 1º dia do período seguinte</mark> (§1º). *(Resumo Exclusão, p. 5–7)*
 
 > [!quote]- Texto literal: CTN, art. 179 (Resumo Exclusão, p. 6)
-> Art. 179. A isenção, quando não concedida em caráter geral, é efetivada, em cada caso, por despacho da autoridade administrativa, em requerimento com o qual o interessado faça prova do preenchimento das condições e do cumprimento dos requisitos previstos em lei ou contrato para sua concessão.
+> Art. 179. A isenção, quando <span class="g-cond">não concedida em caráter geral</span>, é efetivada, em cada caso, por <mark>despacho da autoridade administrativa</mark>, em requerimento com o qual o interessado faça prova do preenchimento das condições e do cumprimento dos requisitos previstos em lei ou contrato para sua concessão.
 
 **Revogação de isenção = majoração indireta:** sujeita à <mark>anterioridade geral + nonagesimal</mark> (RE 564.225), não só ao art. 104, III. ⚠️ isenção <mark>autônoma</mark> (do ente competente) × <mark>heterônoma</mark> (vedada, art. 151, III). *(Resumo Exclusão, p. 16–29)*
 
@@ -4126,23 +4126,23 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 > [!quote]- Texto literal: CTN, arts. 175 a 178 (Planalto, vigente)
 > Art. 175. Excluem o crédito tributário:
 >
-> I - a isenção;
+> I - a <mark>isenção</mark>;
 >
-> II - a anistia.
+> II - a <mark>anistia</mark>.
 >
-> Parágrafo único. a exclusão do crédito tributário não dispensa o cumprimento das obrigações acessórias dependentes da obrigação principal cujo crédito seja excluído, ou dela conseqüentes.
+> Parágrafo único. a exclusão do crédito tributário <span class="g-cond">não dispensa</span> o cumprimento das <mark>obrigações acessórias</mark> dependentes da obrigação principal cujo crédito seja excluído, ou dela conseqüentes.
 >
-> Art. 176. A isenção, ainda quando prevista em contrato, é sempre decorrente de lei que especifique as condições e requisitos exigidos para a sua concessão, os tributos a que se aplica e, sendo caso, o prazo de sua duração.
+> Art. 176. A isenção, <span class="g-cond">ainda quando prevista em contrato</span>, é <mark>sempre decorrente de lei</mark> que especifique as condições e requisitos exigidos para a sua concessão, os tributos a que se aplica e, sendo caso, o prazo de sua duração.
 >
-> Parágrafo único. a isenção pode ser restrita a determinada região do território da entidade tributante, em função de condições a ela peculiares.
+> Parágrafo único. a isenção pode ser restrita a <mark>determinada região do território</mark> da entidade tributante, em função de condições a ela peculiares.
 >
-> Art. 177. Salvo disposição de lei em contrário, a isenção não é extensiva:
+> Art. 177. <span class="g-cond">Salvo</span> disposição de lei em contrário, a isenção não é extensiva:
 >
-> I - às taxas e às contribuições de melhoria;
+> I - às <mark>taxas e às contribuições de melhoria</mark>;
 >
-> II - aos tributos instituídos posteriormente à sua concessão.
+> II - aos tributos instituídos <span class="g-cond">posteriormente</span> à sua concessão.
 >
-> Art. 178 - A isenção, salvo se concedida por prazo certo e em função de determinadas condições, pode ser revogada ou modificada por lei, a qualquer tempo, observado o disposto no inciso III do art. 104.
+> Art. 178 - A isenção, <span class="g-cond">salvo</span> se concedida por <mark>prazo certo e em função de determinadas condições</mark>, pode ser revogada ou modificada por lei, a qualquer tempo, observado o disposto no inciso III do art. 104.
 
 > [!example]- Prova anterior: IBAM 2025 · Arraial do Cabo · Q8 (gab. B · oficial)
 > **Trecho usado:** "Natureza | forma de exclusão do crédito (isenção, arts. 175 a 179)"
@@ -4174,29 +4174,29 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 *(CTN comentado, Guruja, p. 77–78)*
 
 > [!quote]- Texto literal: CTN, arts. 180 a 182 (Planalto, vigente)
-> Art. 180. A anistia abrange exclusivamente as infrações cometidas anteriormente à vigência da lei que a concede, não se aplicando:
+> Art. 180. A anistia abrange <span class="g-cond">exclusivamente</span> as infrações <mark>cometidas anteriormente à vigência da lei</mark> que a concede, não se aplicando:
 >
-> I - aos atos qualificados em lei como crimes ou contravenções e aos que, mesmo sem essa qualificação, sejam praticados com dolo, fraude ou simulação pelo sujeito passivo ou por terceiro em benefício daquele;
+> I - aos atos qualificados em lei como <mark>crimes ou contravenções</mark> e aos que, mesmo sem essa qualificação, sejam praticados com <span class="g-cond">dolo, fraude ou simulação</span> pelo sujeito passivo ou por terceiro em benefício daquele;
 >
-> II - salvo disposição em contrário, às infrações resultantes de conluio entre duas ou mais pessoas naturais ou jurídicas.
+> II - <span class="g-cond">salvo disposição em contrário</span>, às infrações resultantes de <mark>conluio</mark> entre duas ou mais pessoas naturais ou jurídicas.
 >
 > Art. 181. A anistia pode ser concedida:
 >
 > I - em caráter geral;
 >
-> II - limitadamente:
+> II - <span class="g-cond">limitadamente</span>:
 >
 > a) às infrações da legislação relativa a determinado tributo;
 >
-> b) às infrações punidas com penalidades pecuniárias até determinado montante, conjugadas ou não com penalidades de outra natureza;
+> b) às infrações punidas com penalidades pecuniárias <mark>até determinado montante</mark>, conjugadas ou não com penalidades de outra natureza;
 >
 > c) a determinada região do território da entidade tributante, em função de condições a ela peculiares;
 >
-> d) sob condição do pagamento de tributo no prazo fixado pela lei que a conceder, ou cuja fixação seja atribuída pela mesma lei à autoridade administrativa.
+> d) <span class="g-cond">sob condição</span> do pagamento de tributo no prazo fixado pela lei que a conceder, ou cuja fixação seja atribuída pela mesma lei à autoridade administrativa.
 >
-> Art. 182. A anistia, quando não concedida em caráter geral, é efetivada, em cada caso, por despacho da autoridade administrativa, em requerimento com o qual o interessado faça prova do preenchimento das condições e do cumprimento dos requisitos previstos em lei para sua concessão.
+> Art. 182. A anistia, quando não concedida em caráter geral, é efetivada, em cada caso, por <mark>despacho da autoridade administrativa</mark>, em requerimento com o qual o interessado faça prova do preenchimento das condições e do cumprimento dos requisitos previstos em lei para sua concessão.
 >
-> Parágrafo único. O despacho referido neste artigo não gera direito adquirido, aplicando-se, quando cabível, o disposto no art. 155.
+> Parágrafo único. O despacho referido neste artigo <mark>não gera direito adquirido</mark>, aplicando-se, quando cabível, o disposto no art. 155.
 
 > [!tip]- Lupa: isenção onerosa × não onerosa e vedações da anistia
 > **A ideia em uma frase:** isenção e anistia excluem o crédito, mas a isenção dispensa o **tributo** e a anistia perdoa a **penalidade**; e cada uma tem sua regra de revogação ou de vedações.
@@ -4260,33 +4260,33 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 > **O erro clássico:** colocar o crédito tributário à frente do trabalhista; tratar a multa tributária como se tivesse a mesma preferência do tributo (ela vai para o 6º lugar, à frente só dos subordinados); e afirmar que a União ainda tem preferência sobre Estados e Municípios.
 
 > [!quote]- Texto literal: CTN, arts. 183 a 193 (Planalto, vigente)
-> Art. 183. A enumeração das garantias atribuídas neste Capítulo ao crédito tributário não exclui outras que sejam expressamente previstas em lei, em função da natureza ou das características do tributo a que se refiram.
+> Art. 183. A enumeração das garantias atribuídas neste Capítulo ao crédito tributário <span class="g-cond">não exclui</span> outras que sejam expressamente previstas em lei, em função da natureza ou das características do tributo a que se refiram.
 >
-> Parágrafo único. A natureza das garantias atribuídas ao crédito tributário não altera a natureza dêste nem a da obrigação tributária a que corresponda.
+> Parágrafo único. A natureza das garantias atribuídas ao crédito tributário <span class="g-cond">não altera</span> a natureza dêste nem a da obrigação tributária a que corresponda.
 >
-> Art. 184. Sem prejuízo dos privilégios especiais sôbre determinados bens, que sejam previstos em lei, responde pelo pagamento do crédito tributário a totalidade dos bens e das rendas, de qualquer origem ou natureza, do sujeito passivo, seu espólio ou sua massa falida, inclusive os gravados por ônus real ou cláusula de inalienabilidade ou impenhorabilidade, seja qual for a data da constituição do ônus ou da cláusula, excetuados unicamente os bens e rendas que a lei declare absolutamente impenhoráveis.
+> Art. 184. Sem prejuízo dos privilégios especiais sôbre determinados bens, que sejam previstos em lei, responde pelo pagamento do crédito tributário a <mark>totalidade dos bens e das rendas</mark>, de qualquer origem ou natureza, do sujeito passivo, seu espólio ou sua massa falida, inclusive os gravados por ônus real ou cláusula de inalienabilidade ou impenhorabilidade, seja qual for a data da constituição do ônus ou da cláusula, <span class="g-cond">excetuados unicamente</span> os bens e rendas que a lei declare absolutamente impenhoráveis.
 >
-> Art. 185. Presume-se fraudulenta a alienação ou oneração de bens ou rendas, ou seu comêço, por sujeito passivo em débito para com a Fazenda Pública, por crédito tributário regularmente inscrito como dívida ativa.
+> Art. 185. <mark>Presume-se fraudulenta</mark> a alienação ou oneração de bens ou rendas, ou seu comêço, por sujeito passivo em débito para com a Fazenda Pública, por crédito tributário <span class="g-cond">regularmente inscrito como dívida ativa</span>.
 >
-> Parágrafo único. O disposto neste artigo não se aplica na hipótese de terem sido reservados, pelo devedor, bens ou rendas suficientes ao total pagamento da dívida inscrita.
+> Parágrafo único. O disposto neste artigo <span class="g-cond">não se aplica</span> na hipótese de terem sido reservados, pelo devedor, <mark>bens ou rendas suficientes</mark> ao total pagamento da dívida inscrita.
 >
-> Art. 185-A. Na hipótese de o devedor tributário, devidamente citado, não pagar nem apresentar bens à penhora no prazo legal e não forem encontrados bens penhoráveis, o juiz determinará a indisponibilidade de seus bens e direitos, comunicando a decisão, preferencialmente por meio eletrônico, aos órgãos e entidades que promovem registros de transferência de bens, especialmente ao registro público de imóveis e às autoridades supervisoras do mercado bancário e do mercado de capitais, a fim de que, no âmbito de suas atribuições, façam cumprir a ordem judicial.
+> Art. 185-A. Na hipótese de o devedor tributário, <span class="g-cond">devidamente citado</span>, não pagar nem apresentar bens à penhora no prazo legal e não forem encontrados bens penhoráveis, o <span class="g-comp">juiz</span> determinará a <mark>indisponibilidade de seus bens e direitos</mark>, comunicando a decisão, preferencialmente por meio eletrônico, aos órgãos e entidades que promovem registros de transferência de bens, especialmente ao registro público de imóveis e às autoridades supervisoras do mercado bancário e do mercado de capitais, a fim de que, no âmbito de suas atribuições, façam cumprir a ordem judicial.
 >
-> § 1o A indisponibilidade de que trata o caput deste artigo limitar-se-á ao valor total exigível, devendo o juiz determinar o imediato levantamento da indisponibilidade dos bens ou valores que excederem esse limite.
+> § 1o A indisponibilidade de que trata o caput deste artigo <span class="g-cond">limitar-se-á</span> ao <mark>valor total exigível</mark>, devendo o juiz determinar o imediato levantamento da indisponibilidade dos bens ou valores que excederem esse limite.
 >
-> § 2o Os órgãos e entidades aos quais se fizer a comunicação de que trata o caput deste artigo enviarão imediatamente ao juízo a relação discriminada dos bens e direitos cuja indisponibilidade houverem promovido.
+> § 2o Os órgãos e entidades aos quais se fizer a comunicação de que trata o caput deste artigo enviarão <span class="g-prazo">imediatamente</span> ao juízo a relação discriminada dos bens e direitos cuja indisponibilidade houverem promovido.
 >
-> Art. 186. O crédito tributário prefere a qualquer outro, seja qual for sua natureza ou o tempo de sua constituição, ressalvados os créditos decorrentes da legislação do trabalho ou do acidente de trabalho.
+> Art. 186. O crédito tributário <mark>prefere a qualquer outro</mark>, seja qual for sua natureza ou o tempo de sua constituição, <span class="g-cond">ressalvados</span> os créditos decorrentes da legislação do trabalho ou do acidente de trabalho.
 >
 > Parágrafo único. Na falência:
 >
-> I – o crédito tributário não prefere aos créditos extraconcursais ou às importâncias passíveis de restituição, nos termos da lei falimentar, nem aos créditos com garantia real, no limite do valor do bem gravado;
+> I – o crédito tributário <span class="g-cond">não prefere</span> aos créditos extraconcursais ou às importâncias passíveis de restituição, nos termos da lei falimentar, nem aos créditos com garantia real, no <mark>limite do valor do bem gravado</mark>;
 >
-> II – a lei poderá estabelecer limites e condições para a preferência dos créditos decorrentes da legislação do trabalho; e
+> II – a lei <span class="g-cond">poderá</span> estabelecer <mark>limites e condições para a preferência</mark> dos créditos decorrentes da legislação do trabalho; e
 >
-> III – a multa tributária prefere apenas aos créditos subordinados.
+> III – a multa tributária prefere <mark>apenas aos créditos subordinados</mark>.
 >
-> Art. 187. A cobrança judicial do crédito tributário não é sujeita a concurso de credores ou habilitação em falência, recuperação judicial, concordata, inventário ou arrolamento.
+> Art. 187. A cobrança judicial do crédito tributário <span class="g-cond">não é sujeita</span> a <mark>concurso de credores ou habilitação em falência</mark>, recuperação judicial, concordata, inventário ou arrolamento.
 >
 > Parágrafo único. O concurso de preferência sòmente se verifica entre pessoas jurídicas de direito público, na seguinte ordem:
 >
@@ -4296,25 +4296,25 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 >
 > III - Municípios, conjuntamente e pró rata.
 >
-> Art. 188. São extraconcursais os créditos tributários decorrentes de fatos geradores ocorridos no curso do processo de falência.
+> Art. 188. São <mark>extraconcursais</mark> os créditos tributários decorrentes de fatos geradores ocorridos no curso do processo de falência.
 >
-> § 1º Contestado o crédito tributário, o juiz remeterá as partes ao processo competente, mandando reservar bens suficientes à extinção total do crédito e seus acrescidos, se a massa não puder efetuar a garantia da instância por outra forma, ouvido, quanto à natureza e valor dos bens reservados, o representante da Fazenda Pública interessada.
+> § 1º Contestado o crédito tributário, o juiz remeterá as partes ao processo competente, mandando <mark>reservar bens suficientes</mark> à extinção total do crédito e seus acrescidos, se a massa não puder efetuar a garantia da instância por outra forma, ouvido, quanto à natureza e valor dos bens reservados, o representante da Fazenda Pública interessada.
 >
 > § 2º O disposto neste artigo aplica-se aos processos de concordata.
 >
-> Art. 189. São pagos preferencialmente a quaisquer créditos habilitados em inventário ou arrolamento, ou a outros encargos do monte, os créditos tributários vencidos ou vincendos, a cargo do de cujus ou de seu espólio, exigíveis no decurso do processo de inventário ou arrolamento.
+> Art. 189. São <mark>pagos preferencialmente</mark> a quaisquer créditos habilitados em inventário ou arrolamento, ou a outros encargos do monte, os créditos tributários vencidos ou vincendos, a cargo do de cujus ou de seu espólio, exigíveis no decurso do processo de inventário ou arrolamento.
 >
 > Parágrafo único. Contestado o crédito tributário, proceder-se-á na forma do disposto no § 1º do artigo anterior.
 >
-> Art. 190. São pagos preferencialmente a quaisquer outros os créditos tributários vencidos ou vincendos, a cargo de pessoas jurídicas de direito privado em liquidação judicial ou voluntária, exigíveis no decurso da liquidação.
+> Art. 190. São pagos preferencialmente a quaisquer outros os créditos tributários vencidos ou vincendos, a cargo de pessoas jurídicas de direito privado <mark>em liquidação judicial ou voluntária</mark>, exigíveis no decurso da liquidação.
 >
-> Art. 191. A extinção das obrigações do falido requer prova de quitação de todos os tributos.
+> Art. 191. A extinção das obrigações do falido requer <mark>prova de quitação de todos os tributos</mark>.
 >
-> Art. 191-A. A concessão de recuperação judicial depende da apresentação da prova de quitação de todos os tributos, observado o disposto nos arts. 151, 205 e 206 desta Lei.
+> Art. 191-A. A <mark>concessão de recuperação judicial</mark> depende da apresentação da prova de quitação de todos os tributos, observado o disposto nos arts. 151, 205 e 206 desta Lei.
 >
-> Art. 192. Nenhuma sentença de julgamento de partilha ou adjudicação será proferida sem prova da quitação de todos os tributos relativos aos bens do espólio, ou às suas rendas.
+> Art. 192. Nenhuma sentença de julgamento de <mark>partilha ou adjudicação</mark> será proferida sem prova da quitação de todos os tributos relativos aos bens do espólio, ou às suas rendas.
 >
-> Art. 193. Salvo quando expressamente autorizado por lei, nenhum departamento da administração pública da União, dos Estados, do Distrito Federal, ou dos Municípios, ou sua autarquia, celebrará contrato ou aceitará proposta em concorrência pública sem que o contratante ou proponente faça prova da quitação de todos os tributos devidos à Fazenda Pública interessada, relativos à atividade em cujo exercício contrata ou concorre.
+> Art. 193. <span class="g-cond">Salvo quando expressamente autorizado por lei</span>, nenhum departamento da administração pública da União, dos Estados, do Distrito Federal, ou dos Municípios, ou sua autarquia, celebrará contrato ou aceitará proposta em concorrência pública sem que o contratante ou proponente faça prova da quitação de todos os tributos devidos à Fazenda Pública interessada, <mark>relativos à atividade em cujo exercício contrata</mark> ou concorre.
 
 > [!warning]- Texto atualizado pela LC 236/2026
 > O callout anterior (CTN comentado, Guruja, p. 79–82) trazia só os arts. 184, 186, 187 e 191-A. Agora vão os arts. 183 a 193 do Planalto. ⚠️ O art. 187, parágrafo único, continua no texto do Planalto, mas **não foi recepcionado** (STF, ADPF 357): não há preferência entre União, Estados e Municípios.
@@ -4358,18 +4358,18 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 **Art. 185 (presunção de fraude):** presume-se fraudulenta a alienação/oneração por sujeito passivo em débito, por crédito <mark>regularmente inscrito em dívida ativa</mark>. ⚠️ o marco é a <mark>inscrição em DA</mark> (não lançamento/citação/penhora); presunção <mark>absoluta</mark> (Tema 290), ressalvada a reserva de bens suficientes. *(Resumo Garantias, p. 8–10)*
 
 > [!quote]- Texto literal: CTN, art. 185 (Planalto, vigente)
-> Art. 185. Presume-se fraudulenta a alienação ou oneração de bens ou rendas, ou seu comêço, por sujeito passivo em débito para com a Fazenda Pública, por crédito tributário regularmente inscrito como dívida ativa.
+> Art. 185. <mark>Presume-se fraudulenta</mark> a alienação ou oneração de bens ou rendas, ou seu comêço, por sujeito passivo em débito para com a Fazenda Pública, por crédito tributário regularmente <span class="g-cond">inscrito como dívida ativa</span>.
 >
-> Parágrafo único. O disposto neste artigo não se aplica na hipótese de terem sido reservados, pelo devedor, bens ou rendas suficientes ao total pagamento da dívida inscrita.
+> Parágrafo único. O disposto neste artigo <span class="g-cond">não se aplica</span> na hipótese de terem sido reservados, pelo devedor, <mark>bens ou rendas suficientes</mark> ao total pagamento da dívida inscrita.
 
 **Art. 185-A, §§1º-2º:** a indisponibilidade limita-se ao <mark>valor da dívida</mark>, com levantamento do excedente (§1º); relação discriminada ao juízo (§2º). ⚠️ a indisponibilidade (185-A) ≠ penhora online (Bacen Jud). *(Resumo Garantias, p. 12–13)*
 
 **Ordem na falência:** **art. 188** — são <mark>extraconcursais</mark> os créditos tributários de FG <mark>no curso</mark> da falência (preferem aos concursais); **art. 186, II** — o crédito trabalhista e por acidentes do trabalho prefere até <mark>150 salários mínimos por credor</mark> (Lei 11.101/05), limite que <mark>não se aplica a acidente de trabalho</mark>. **Importâncias passíveis de restituição** preferem ao tributo: adiantamento de câmbio (Súm. 307/STJ) e contribuições previdenciárias descontadas e não repassadas (Súm. 417/STF). *(Resumo Garantias, p. 15–17)*
 
 > [!quote]- Texto literal: CTN, art. 188 (Planalto, vigente)
-> Art. 188. São extraconcursais os créditos tributários decorrentes de fatos geradores ocorridos no curso do processo de falência.
+> Art. 188. São <mark>extraconcursais</mark> os créditos tributários decorrentes de fatos geradores ocorridos <span class="g-cond">no curso do processo de falência</span>.
 >
-> § 1º Contestado o crédito tributário, o juiz remeterá as partes ao processo competente, mandando reservar bens suficientes à extinção total do crédito e seus acrescidos, se a massa não puder efetuar a garantia da instância por outra forma, ouvido, quanto à natureza e valor dos bens reservados, o representante da Fazenda Pública interessada.
+> § 1º Contestado o crédito tributário, o juiz remeterá as partes ao processo competente, mandando <mark>reservar bens suficientes</mark> à extinção total do crédito e seus acrescidos, se a massa não puder efetuar a garantia da instância por outra forma, ouvido, quanto à natureza e valor dos bens reservados, o representante da Fazenda Pública interessada.
 >
 > § 2º O disposto neste artigo aplica-se aos processos de concordata.
 
@@ -4427,29 +4427,29 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > Erros do Pedro: [[ERRO DIREITO TRIBUTÁRIO#13/10]] e [[ERRO DIREITO TRIBUTÁRIO#12/10]] · aula: [[Claude - P2 - Direito Tributário#13/10]]
 
 > [!quote]- Texto literal: CTN, arts. 194, § 1º, 195 e 196 (Planalto, baixado em 06/12/2026; redação da LC 236/2026)
-> § 1º A legislação a que se refere êste artigo aplica-se às pessoas naturais ou jurídicas, contribuintes ou não, inclusive às que gozem de imunidade tributária ou de isenção de caráter pessoal.
+> § 1º A legislação a que se refere êste artigo aplica-se às pessoas naturais ou jurídicas, <span class="g-cond">contribuintes ou não</span>, inclusive às que gozem de <mark>imunidade tributária ou de isenção de caráter pessoal</mark>.
 >
-> Art. 195. Para os efeitos da legislação tributária, não têm aplicação quaisquer disposições legais excludentes ou limitativas do direito de examinar mercadorias, livros, arquivos, documentos, papéis e efeitos comerciais ou fiscais, dos comerciantes industriais ou produtores, ou da obrigação dêstes de exibi-los.
+> Art. 195. Para os efeitos da legislação tributária, <span class="g-cond">não têm aplicação</span> quaisquer disposições legais <mark>excludentes ou limitativas do direito de examinar</mark> mercadorias, livros, arquivos, documentos, papéis e efeitos comerciais ou fiscais, dos comerciantes industriais ou produtores, ou da obrigação dêstes de exibi-los.
 >
-> Parágrafo único. Os livros obrigatórios de escrituração comercial e fiscal e os comprovantes dos lançamentos nêles efetuados serão conservados até que ocorra a prescrição dos créditos tributários decorrentes das operações a que se refiram.
+> Parágrafo único. Os livros obrigatórios de escrituração comercial e fiscal e os comprovantes dos lançamentos nêles efetuados serão conservados <span class="g-prazo">até que ocorra a prescrição</span> dos créditos tributários decorrentes das operações a que se refiram.
 >
-> Art. 196. A autoridade administrativa que proceder ou presidir quaisquer diligências de fiscalização lavrará os termos necessários para que se documente o procedimento, na forma da legislação aplicável.
+> Art. 196. A autoridade administrativa que proceder ou presidir quaisquer diligências de fiscalização <mark>lavrará os termos necessários</mark> para que se documente o procedimento, na forma da legislação aplicável.
 >
-> § 1º Os têrmos a que se refere êste artigo serão lavrados, sempre que possível, em um dos livros fiscais exibidos; quando lavrados em separado dêles se entregará, à pessoa sujeita à fiscalização, cópia autenticada pela autoridade a que se refere êste artigo.
+> § 1º Os têrmos a que se refere êste artigo serão lavrados, <span class="g-cond">sempre que possível</span>, em um dos livros fiscais exibidos; quando lavrados em separado dêles se entregará, à pessoa sujeita à fiscalização, <mark>cópia autenticada</mark> pela autoridade a que se refere êste artigo.
 >
-> § 2º O procedimento de fiscalização será precedido de emissão de documento que preveja o início da fiscalização, o qual deverá conter as seguintes informações:
+> § 2º O procedimento de fiscalização será <span class="g-cond">precedido</span> de emissão de documento que preveja o início da fiscalização, o qual deverá conter as seguintes informações:
 >
 > I – a identificação da autoridade responsável por sua emissão, das autoridades encarregadas pela fiscalização, do contribuinte e de seus estabelecimentos objeto da fiscalização;
 >
-> II – os trabalhos a serem desenvolvidos pela autoridade fazendária, com a identificação do objeto da fiscalização, o período a ser examinado e o rol de documentos fiscais do contribuinte que serão necessários;
+> II – os trabalhos a serem desenvolvidos pela autoridade fazendária, com a identificação do objeto da fiscalização, o <mark>período a ser examinado</mark> e o rol de documentos fiscais do contribuinte que serão necessários;
 >
 > III – a forma de confirmação de sua autenticidade pelo contribuinte; e
 >
-> IV – o prazo de duração do procedimento.
+> IV – o <span class="g-prazo">prazo de duração</span> do procedimento.
 >
-> § 3º A realização de procedimento de fiscalização em estabelecimento ou domicílio do contribuinte deverá ser feita mediante a entrega de uma das vias do documento a que se refere o § 2º deste artigo ao contribuinte, seu representante legal ou preposto.
+> § 3º A realização de procedimento de fiscalização em estabelecimento ou domicílio do contribuinte <span class="g-cond">deverá</span> ser feita mediante a entrega de uma das vias do documento a que se refere o § 2º deste artigo ao contribuinte, seu representante legal ou preposto.
 >
-> § 4º Na hipótese de que trata o § 3º deste artigo, o acompanhamento de força policial será condicionado ao justo receio de resistência ao ato fiscalizatório, que deverá ser reduzido a termo e constará do documento a ser entregue ao contribuinte fiscalizado.
+> § 4º Na hipótese de que trata o § 3º deste artigo, o acompanhamento de força policial será <span class="g-cond">condicionado</span> ao <mark>justo receio de resistência</mark> ao ato fiscalizatório, que deverá ser reduzido a termo e constará do documento a ser entregue ao contribuinte fiscalizado.
 
 > [!quote]- Texto literal: Art. 198, caput, §1º e §3º (CTN Guruja, p. 84–85) · conferido no Planalto (07/12/2026)
 > Art. 198 Sem prejuízo do disposto na legislação criminal, é vedada a divulgação, por parte da Fazenda Pública ou de seus servidores, de informação obtida em razão do ofício sobre a situação econômica ou financeira do sujeito passivo ou de terceiros e sobre a natureza e o estado de seus negócios ou atividades.
@@ -4464,12 +4464,12 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > III - parcelamento ou moratória; e IV - incentivo, renúncia, benefício ou imunidade de natureza tributária cujo beneficiário seja pessoa jurídica.
 
 > [!quote]- Texto literal: Art. 198, §§4º-5º (L. 5.172/1966, redação da LC 208/2024, p. 2)
-> § 4º Sem prejuízo do disposto no art. 197, a administração tributária poderá requisitar informações cadastrais e patrimoniais de sujeito passivo de crédito tributário a órgãos ou entidades, públicos ou privados, que, inclusive por obrigação legal, operem cadastros e registros ou controlem operações de bens e direitos.
+> § 4º <span class="g-cond">Sem prejuízo</span> do disposto no art. 197, a administração tributária poderá requisitar <mark>informações cadastrais e patrimoniais</mark> de sujeito passivo de crédito tributário a órgãos ou entidades, públicos ou privados, que, <span class="g-cond">inclusive por obrigação legal</span>, operem cadastros e registros ou controlem operações de bens e direitos.
 >
-> § 5º Independentemente da requisição prevista no § 4º deste artigo, os órgãos e as entidades da administração pública direta e indireta de qualquer dos Poderes colaborarão com a administração tributária visando ao compartilhamento de bases de dados de natureza cadastral e patrimonial de seus administrados e supervisionados.
+> § 5º <span class="g-cond">Independentemente da requisição</span> prevista no § 4º deste artigo, os órgãos e as entidades da administração pública direta e indireta de qualquer dos Poderes colaborarão com a administração tributária visando ao <mark>compartilhamento de bases de dados</mark> de natureza cadastral e patrimonial de seus administrados e supervisionados.
 
 > [!quote]- CTN, art. 200 (literal, conforme transcrito no PDF Passo Estratégico de Direito Tributário 5, p. 8; Planalto não acessado)
-> "Art. 200. As autoridades administrativas federais poderão requisitar o auxílio da força pública federal, estadual ou municipal, e reciprocamente, quando vítimas de embaraço ou desacato no exercício de suas funções, ou quando necessário à efetivação de medida prevista na legislação tributária, ainda que não se configure fato definido em lei como crime ou contravenção."
+> "Art. 200. As autoridades administrativas federais poderão requisitar o <mark>auxílio da força pública federal, estadual ou municipal</mark>, e reciprocamente, quando vítimas de embaraço ou desacato no exercício de suas funções, ou quando necessário à efetivação de medida prevista na legislação tributária, <span class="g-cond">ainda que não se configure</span> fato definido em lei como crime ou contravenção."
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q28 (gab. D · oficial)
 > **Trecho usado:** CTN, art. 200: requisição da força pública "federal, estadual ou municipal" quando vítimas de embaraço ou desacato (a guarda municipal entra).
@@ -4525,17 +4525,17 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 **Art. 194-A (LC 236/2026):** o trânsito em julgado de decisão do STF/STJ com <mark>efeito vinculante</mark> vincula também a administração tributária; a Fazenda tem <mark>90 dias úteis</mark> para dar publicidade à orientação (parecer). ⚠️ não é qualquer decisão — exige definitiva, transitada em julgado e vinculante. **Art. 194, §2º:** a AT deve priorizar a <mark>autorregularização</mark> antes do auto de infração; ⚠️ <mark>não há</mark> procedimento nacional único nem afastamento automático de multa; <mark>≠ denúncia espontânea</mark> (art. 138). §3º: programas de <mark>conformidade</mark>. *(Resumo Administração, p. 3–8)*
 
 > [!quote]- Texto literal: CTN, art. 194-A (Resumo Administração, p. 4) · conferido no Planalto (07/12/2026)
-> Art. 194-A. O trânsito em julgado da decisão definitiva do Supremo Tribunal Federal e do Superior Tribunal de Justiça com efeito vinculante no âmbito judicial vinculará também a administração tributária.
+> Art. 194-A. O trânsito em julgado da decisão definitiva do Supremo Tribunal Federal e do Superior Tribunal de Justiça com efeito vinculante no âmbito judicial <mark>vinculará também a administração tributária</mark>.
 
 **Art. 195:** o Fisco pode examinar livros/arquivos/documentos, limitado ao <mark>objeto da investigação</mark> (Súm. 439); conservação <mark>até a prescrição</mark> (não 5 nem 10 anos). **Art. 199:** assistência mútua e permuta de informações; a permuta com Estados estrangeiros é <mark>exclusiva da União</mark>. **Art. 199-A (LC 236):** compartilhamento, <mark>via convênio</mark>, de fiscalização/lançamento/cobrança e estrutura do PAF (não altera competências). **Art. 200:** força pública quando houver embaraço/desacato ou for necessária. *(Resumo Administração, p. 9–23)*
 
 > [!quote]- Texto literal: CTN, art. 199-A (Resumo Administração, p. 23) · conferido no Planalto (07/12/2026)
-> Art. 199-A. As Fazendas Públicas da União, dos Estados, do Distrito Federal e dos Municípios poderão estabelecer entre si, mediante convênio, o compartilhamento das atividades de fiscalização, lançamento e cobrança de tributos e de sua estrutura destinada ao processo administrativo fiscal, com vistas à otimização do exercício de sua capacidade tributária.
+> Art. 199-A. As Fazendas Públicas da União, dos Estados, do Distrito Federal e dos Municípios poderão estabelecer entre si, <span class="g-cond">mediante convênio</span>, o <mark>compartilhamento das atividades de fiscalização, lançamento e cobrança</mark> de tributos e de sua estrutura destinada ao processo administrativo fiscal, com vistas à otimização do exercício de sua capacidade tributária.
 
 **Dívida Ativa (art. 201, LC 236/2026):** o §2º garante o <mark>controle de legalidade</mark> (certeza, liquidez e exigibilidade) — direito do contribuinte e dever da Fazenda, a qualquer tempo; o §3º fixa prazo de encaminhamento à inscrição: <mark>90 dias úteis</mark> (regra), <mark>até 120</mark> (maior conformidade), <mark>60</mark> (baixo recolhimento espontâneo). *(Resumo Administração, p. 25–26)*
 
 > [!quote]- Texto literal: CTN, art. 201, §3º (Resumo Administração, p. 26) · conferido no Planalto (07/12/2026)
-> § 3º O órgão responsável pela constituição do crédito deve encaminhar todas as informações necessárias para a inscrição em dívida ativa e a cobrança, administrativa ou judicial, dos créditos de natureza tributária ou não tributária, definitivamente constituídos ou reconhecidos pelo sujeito passivo, no prazo máximo de 90 (noventa) dias úteis a partir de sua exigibilidade, podendo ser ampliado a até 120 (cento e vinte) dias úteis para contribuintes de maior índice de conformidade, e devendo ser reduzido para 60 (sessenta) dias úteis para aqueles com histórico de baixo recolhimento espontâneo, salvo disposição de lei em sentido contrário.
+> § 3º O órgão responsável pela constituição do crédito deve encaminhar todas as informações necessárias para a inscrição em dívida ativa e a cobrança, administrativa ou judicial, dos créditos de natureza tributária ou não tributária, definitivamente constituídos ou reconhecidos pelo sujeito passivo, no prazo máximo de <span class="g-prazo">90 (noventa) dias úteis</span> a partir de sua exigibilidade, podendo ser ampliado a até <span class="g-prazo">120 (cento e vinte) dias úteis</span> para contribuintes de maior índice de conformidade, e devendo ser reduzido para <span class="g-prazo">60 (sessenta) dias úteis</span> para aqueles com histórico de baixo recolhimento espontâneo, <span class="g-cond">salvo</span> disposição de lei em sentido contrário.
 
 **Art. 211-B (LC 236/2026):** <mark>União, DF, Estados e Municípios</mark> têm <mark>2 anos</mark> para atualizar a legislação e adotar, no mínimo, os arts. 208-A a 208-J; sem implementação, aplicam-se esses artigos. ⚠️ ≠ art. 211-A (que só fala em E/DF/M, p/ o art. 142, §5º). *(Resumo Administração, p. 55)*
 
@@ -4653,7 +4653,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > Erros do Pedro sobre sigilo, no mesmo bloco: [[ERRO DIREITO TRIBUTÁRIO#06/10]]
 
 > [!quote]- Texto literal: Art. 1º, caput, §§ 1º e 2º (LC 105/2001, texto do Planalto)
-> Art. 1º As instituições financeiras conservarão sigilo em suas operações ativas e passivas e serviços prestados.
+> Art. 1º As instituições financeiras conservarão <mark>sigilo em suas operações ativas e passivas</mark> e serviços prestados.
 >
 > § 1º São consideradas instituições financeiras, para os efeitos desta Lei Complementar:
 >
@@ -4677,35 +4677,35 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > X – associações de poupança e empréstimo;
 >
-> XI – bolsas de valores e de mercadorias e futuros;
+> XI – <mark>bolsas de valores e de mercadorias e futuros</mark>;
 >
-> XII – entidades de liquidação e compensação;
+> XII – <mark>entidades de liquidação e compensação</mark>;
 >
-> XIII – outras sociedades que, em razão da natureza de suas operações, assim venham a ser consideradas pelo Conselho Monetário Nacional.
+> XIII – outras sociedades que, em razão da natureza de suas operações, assim venham a ser consideradas pelo <span class="g-comp">Conselho Monetário Nacional</span>.
 >
-> § 2º As empresas de fomento comercial ou factoring, para os efeitos desta Lei Complementar, obedecerão às normas aplicáveis às instituições financeiras previstas no § 1º.
+> § 2º As empresas de fomento comercial ou <mark>factoring</mark>, para os efeitos desta Lei Complementar, obedecerão às normas aplicáveis às instituições financeiras previstas no § 1º.
 
 > [!quote]- Texto literal: Art. 1º, § 3º, I a VIII (LC 105/2001, texto do Planalto)
-> § 3º Não constitui violação do dever de sigilo:
+> § 3º <span class="g-cond">Não constitui violação</span> do dever de sigilo:
 >
-> I – a troca de informações entre instituições financeiras, para fins cadastrais, inclusive por intermédio de centrais de risco, observadas as normas baixadas pelo Conselho Monetário Nacional e pelo Banco Central do Brasil;
+> I – a troca de informações entre instituições financeiras, <span class="g-cond">para fins cadastrais</span>, inclusive por intermédio de centrais de risco, observadas as normas baixadas pelo Conselho Monetário Nacional e pelo Banco Central do Brasil;
 >
 > II - o fornecimento de informações constantes de cadastro de emitentes de cheques sem provisão de fundos e de devedores inadimplentes, <mark style="background:rgba(255,0,0,0.25)">a entidades de proteção ao crédito</mark>, observadas as normas baixadas pelo Conselho Monetário Nacional e pelo Banco Central do Brasil;
 >
 > III – o fornecimento das informações de que trata o § 2º do art. 11 da Lei nº 9.311, de 24 de outubro de 1996;
 >
-> IV – a comunicação, às autoridades competentes, da prática de ilícitos penais ou administrativos, abrangendo o fornecimento de informações sobre operações que envolvam recursos provenientes de qualquer prática criminosa;
+> IV – a comunicação, às autoridades competentes, da <mark>prática de ilícitos penais ou administrativos</mark>, abrangendo o fornecimento de informações sobre operações que envolvam recursos provenientes de qualquer prática criminosa;
 >
-> V – a revelação de informações sigilosas com o consentimento expresso dos interessados;
+> V – a revelação de informações sigilosas com o <span class="g-cond">consentimento expresso</span> dos interessados;
 >
 > VI – a prestação de informações nos termos e condições estabelecidos nos artigos 2º, 3º, 4º, 5º, 6º, 7º e 9 desta Lei Complementar.
 >
-> VII - o fornecimento de dados financeiros e de pagamentos, relativos a operações de crédito e obrigações de pagamento adimplidas ou em andamento de pessoas naturais ou jurídicas, a gestores de bancos de dados, para formação de histórico de crédito, nos termos de lei específica.
+> VII - o fornecimento de dados financeiros e de pagamentos, relativos a operações de crédito e obrigações de pagamento adimplidas ou em andamento de pessoas naturais ou jurídicas, a gestores de bancos de dados, para <mark>formação de histórico de crédito</mark>, nos termos de lei específica.
 >
-> VIII - a prestação ou publicação de informações relativas à identificação dos beneficiários pessoas jurídicas e dos valores aproveitados na concessão de incentivo ou benefício de natureza tributária, financeira ou creditícia que implique diminuição de receita ou aumento de despesa.
+> VIII - a prestação ou publicação de informações relativas à identificação dos beneficiários <span class="g-cond">pessoas jurídicas</span> e dos valores aproveitados na concessão de incentivo ou benefício de natureza tributária, financeira ou creditícia que implique diminuição de receita ou aumento de despesa.
 
 > [!quote]- Texto literal: Art. 1º, § 4º, I a IX (LC 105/2001, texto do Planalto)
-> § 4º A quebra de sigilo poderá ser decretada, quando necessária para apuração de <mark style="background:rgba(255,0,0,0.25)">ocorrência de qualquer ilícito</mark>, <mark style="background:rgba(255,0,0,0.25)">em qualquer fase do inquérito ou do processo judicial</mark>, e especialmente nos seguintes crimes:
+> § 4º A quebra de sigilo <span class="g-cond">poderá</span> ser decretada, quando necessária para apuração de <mark style="background:rgba(255,0,0,0.25)">ocorrência de qualquer ilícito</mark>, <mark style="background:rgba(255,0,0,0.25)">em qualquer fase do inquérito ou do processo judicial</mark>, e <span class="g-cond">especialmente</span> nos seguintes crimes:
 >
 > I – de terrorismo;
 >
@@ -4719,57 +4719,57 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > VI – contra a Administração Pública;
 >
-> VII – contra a ordem tributária e a previdência social;
+> VII – contra a <mark>ordem tributária e a previdência social</mark>;
 >
-> VIII – lavagem de dinheiro ou ocultação de bens, direitos e valores;
+> VIII – <mark>lavagem de dinheiro</mark> ou ocultação de bens, direitos e valores;
 >
 > IX – praticado por organização criminosa.
 
 > [!quote]- Texto literal: Art. 2º, caput e §§ 1º a 6º (LC 105/2001, texto do Planalto)
-> Art. 2º O dever de sigilo é extensivo ao Banco Central do Brasil, em relação às operações que realizar e às informações que obtiver no exercício de suas atribuições.
+> Art. 2º O dever de sigilo é <mark>extensivo ao Banco Central do Brasil</mark>, em relação às operações que realizar e às informações que obtiver no exercício de suas atribuições.
 >
-> § 1º O sigilo, inclusive quanto a contas de depósitos, aplicações e investimentos mantidos em instituições financeiras, não pode ser oposto ao Banco Central do Brasil:
+> § 1º O sigilo, inclusive quanto a contas de depósitos, aplicações e investimentos mantidos em instituições financeiras, <span class="g-cond">não pode ser oposto</span> ao Banco Central do Brasil:
 >
-> I – no desempenho de suas funções de fiscalização, compreendendo a apuração, a qualquer tempo, de ilícitos praticados por controladores, administradores, membros de conselhos estatutários, gerentes, mandatários e prepostos de instituições financeiras;
+> I – no desempenho de suas funções de fiscalização, compreendendo a apuração, <span class="g-cond">a qualquer tempo</span>, de ilícitos praticados por controladores, administradores, membros de conselhos estatutários, gerentes, mandatários e prepostos de instituições financeiras;
 >
-> II – ao proceder a inquérito em instituição financeira submetida a regime especial.
+> II – ao proceder a inquérito em instituição financeira submetida a <mark>regime especial</mark>.
 >
-> § 2º As comissões encarregadas dos inquéritos a que se refere o inciso II do § 1º poderão examinar quaisquer documentos relativos a bens, direitos e obrigações das instituições financeiras, de seus controladores, administradores, membros de conselhos estatutários, gerentes, mandatários e prepostos, inclusive contas correntes e operações com outras instituições financeiras.
+> § 2º As comissões encarregadas dos inquéritos a que se refere o inciso II do § 1º poderão examinar quaisquer documentos relativos a bens, direitos e obrigações das instituições financeiras, de seus controladores, administradores, membros de conselhos estatutários, gerentes, mandatários e prepostos, <mark>inclusive contas correntes</mark> e operações com outras instituições financeiras.
 >
-> § 3º O disposto neste artigo aplica-se à Comissão de Valores Mobiliários, quando se tratar de fiscalização de operações e serviços no mercado de valores mobiliários, inclusive nas instituições financeiras que sejam companhias abertas.
+> § 3º O disposto neste artigo aplica-se à <span class="g-comp">Comissão de Valores Mobiliários</span>, quando se tratar de fiscalização de operações e serviços no mercado de valores mobiliários, inclusive nas instituições financeiras que sejam companhias abertas.
 >
 > § 4º O Banco Central do Brasil e a Comissão de Valores Mobiliários, em suas áreas de competência, poderão firmar convênios:
 >
-> I - com outros órgãos públicos fiscalizadores de instituições financeiras, objetivando a realização de fiscalizações conjuntas, observadas as respectivas competências;
+> I - com outros órgãos públicos fiscalizadores de instituições financeiras, objetivando a realização de <mark>fiscalizações conjuntas</mark>, observadas as respectivas competências;
 >
-> II - com bancos centrais ou entidades fiscalizadoras de outros países, objetivando:
+> II - com bancos centrais ou <mark>entidades fiscalizadoras de outros países</mark>, objetivando:
 >
 > a) a fiscalização de filiais e subsidiárias de instituições financeiras estrangeiras, em funcionamento no Brasil e de filiais e subsidiárias, no exterior, de instituições financeiras brasileiras;
 >
-> b) a cooperação mútua e o intercâmbio de informações para a investigação de atividades ou operações que impliquem aplicação, negociação, ocultação ou transferência de ativos financeiros e de valores mobiliários relacionados com a prática de condutas ilícitas.
+> b) a <mark>cooperação mútua e o intercâmbio de informações</mark> para a investigação de atividades ou operações que impliquem aplicação, negociação, ocultação ou transferência de ativos financeiros e de valores mobiliários relacionados com a prática de condutas ilícitas.
 >
-> § 5º O dever de sigilo de que trata esta Lei Complementar estende-se aos órgãos fiscalizadores mencionados no § 4º e a seus agentes.
+> § 5º O dever de sigilo de que trata esta Lei Complementar <span class="g-cond">estende-se</span> aos órgãos fiscalizadores mencionados no § 4º e a seus agentes.
 >
-> § 6º O Banco Central do Brasil, a Comissão de Valores Mobiliários e os demais órgãos de fiscalização, nas áreas de suas atribuições, fornecerão ao Conselho de Controle de Atividades Financeiras – COAF, de que trata o art. 14 da Lei nº 9.613, de 3 de março de 1998, as informações cadastrais e de movimento de valores relativos às operações previstas no inciso I do art. 11 da referida Lei.
+> § 6º O Banco Central do Brasil, a Comissão de Valores Mobiliários e os demais órgãos de fiscalização, nas áreas de suas atribuições, fornecerão ao Conselho de Controle de Atividades Financeiras – <span class="g-comp">COAF</span>, de que trata o art. 14 da Lei nº 9.613, de 3 de março de 1998, as informações cadastrais e de movimento de valores relativos às operações previstas no inciso I do art. 11 da referida Lei.
 
 > [!quote]- Texto literal: Art. 3º, caput e §§ 1º a 3º (LC 105/2001, texto do Planalto)
-> Art. 3º Serão prestadas pelo Banco Central do Brasil, pela Comissão de Valores Mobiliários e pelas instituições financeiras as informações ordenadas pelo Poder Judiciário, preservado o seu caráter sigiloso mediante acesso restrito às partes, que delas não poderão servir-se para fins estranhos à lide.
+> Art. 3º Serão prestadas pelo Banco Central do Brasil, pela Comissão de Valores Mobiliários e pelas instituições financeiras as informações <mark>ordenadas pelo Poder Judiciário</mark>, preservado o seu caráter sigiloso mediante <span class="g-cond">acesso restrito às partes</span>, que delas não poderão servir-se para fins estranhos à lide.
 >
-> § 1º Dependem de prévia autorização do Poder Judiciário a prestação de informações e o fornecimento de documentos sigilosos solicitados por comissão de inquérito administrativo destinada a apurar responsabilidade de servidor público por infração praticada no exercício de suas atribuições, ou que tenha relação com as atribuições do cargo em que se encontre investido.
+> § 1º Dependem de <span class="g-cond">prévia autorização do Poder Judiciário</span> a prestação de informações e o fornecimento de documentos sigilosos solicitados por <mark>comissão de inquérito administrativo</mark> destinada a apurar responsabilidade de servidor público por infração praticada no exercício de suas atribuições, ou que tenha relação com as atribuições do cargo em que se encontre investido.
 >
-> § 2º Nas hipóteses do § 1º, o requerimento de quebra de sigilo independe da existência de processo judicial em curso.
+> § 2º Nas hipóteses do § 1º, o requerimento de quebra de sigilo <span class="g-cond">independe</span> da existência de processo judicial em curso.
 >
-> § 3º Além dos casos previstos neste artigo o Banco Central do Brasil e a Comissão de Valores Mobiliários fornecerão à Advocacia-Geral da União as informações e os documentos necessários à defesa da União nas ações em que seja parte.
+> § 3º Além dos casos previstos neste artigo o Banco Central do Brasil e a Comissão de Valores Mobiliários fornecerão à <span class="g-comp">Advocacia-Geral da União</span> as informações e os documentos necessários à defesa da União nas ações em que seja parte.
 
 > [!quote]- Texto literal: Art. 4º, caput e §§ 1º e 2º (LC 105/2001, texto do Planalto)
-> Art. 4º O Banco Central do Brasil e a Comissão de Valores Mobiliários, nas áreas de suas atribuições, e as instituições financeiras fornecerão ao Poder Legislativo Federal as informações e os documentos sigilosos que, fundamentadamente, se fizerem necessários ao exercício de suas respectivas competências constitucionais e legais.
+> Art. 4º O Banco Central do Brasil e a Comissão de Valores Mobiliários, nas áreas de suas atribuições, e as instituições financeiras fornecerão ao <span class="g-comp">Poder Legislativo Federal</span> as informações e os documentos sigilosos que, fundamentadamente, se fizerem necessários ao exercício de suas respectivas competências constitucionais e legais.
 >
-> § 1º As comissões parlamentares de inquérito, no exercício de sua competência constitucional e legal de ampla investigação, obterão as informações e documentos sigilosos de que necessitarem, diretamente das instituições financeiras, ou por intermédio do Banco Central do Brasil ou da Comissão de Valores Mobiliários.
+> § 1º As comissões parlamentares de inquérito, no exercício de sua competência constitucional e legal de ampla investigação, obterão as informações e documentos sigilosos de que necessitarem, <span class="g-cond">diretamente das instituições financeiras</span>, ou por intermédio do Banco Central do Brasil ou da Comissão de Valores Mobiliários.
 >
-> § 2º As solicitações de que trata este artigo deverão ser previamente aprovadas pelo Plenário da Câmara dos Deputados, do Senado Federal, ou do plenário de suas respectivas comissões parlamentares de inquérito.
+> § 2º As solicitações de que trata este artigo deverão ser <span class="g-cond">previamente aprovadas</span> pelo <span class="g-comp">Plenário da Câmara dos Deputados</span>, do Senado Federal, ou do plenário de suas respectivas comissões parlamentares de inquérito.
 
 > [!quote]- Texto literal: Art. 5º, caput e §§ 1º a 5º (LC 105/2001, texto do Planalto)
-> Art. 5º O Poder Executivo disciplinará, inclusive quanto à periodicidade e aos limites de valor, os critérios segundo os quais as instituições financeiras informarão à administração tributária da União, as operações financeiras efetuadas pelos usuários de seus serviços.
+> Art. 5º O <span class="g-comp">Poder Executivo</span> disciplinará, inclusive quanto à periodicidade e aos limites de valor, os critérios segundo os quais as instituições financeiras <mark>informarão à administração tributária da União</mark>, as operações financeiras efetuadas pelos usuários de seus serviços.
 >
 > § 1º Consideram-se operações financeiras, para os efeitos deste artigo:
 >
@@ -4781,7 +4781,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > IV – resgates em contas de depósitos à vista ou a prazo, inclusive de poupança;
 >
-> V – contratos de mútuo;
+> V – <mark>contratos de mútuo</mark>;
 >
 > VI – descontos de duplicatas, notas promissórias e outros títulos de crédito;
 >
@@ -4795,7 +4795,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > XI – transferências de moeda e outros valores para o exterior;
 >
-> XII – operações com ouro, ativo financeiro;
+> XII – operações com <mark>ouro, ativo financeiro</mark>;
 >
 > XIII - operações com cartão de crédito;
 >
@@ -4803,38 +4803,38 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > XV – quaisquer outras operações de natureza semelhante que venham a ser autorizadas pelo Banco Central do Brasil, Comissão de Valores Mobiliários ou outro órgão competente.
 >
-> § 2º As informações transferidas na forma do caput deste artigo restringir-se-ão a informes relacionados com a identificação dos titulares das operações e os montantes globais mensalmente movimentados, vedada a inserção de qualquer elemento que permita identificar a sua origem ou a natureza dos gastos a partir deles efetuados.
+> § 2º As informações transferidas na forma do caput deste artigo restringir-se-ão a informes relacionados com a <mark>identificação dos titulares das operações e os montantes globais</mark> mensalmente movimentados, <span class="g-cond">vedada</span> a inserção de qualquer elemento que permita identificar a sua origem ou a natureza dos gastos a partir deles efetuados.
 >
-> § 3º Não se incluem entre as informações de que trata este artigo as operações financeiras efetuadas pelas <mark style="background:rgba(255,0,0,0.25)">administrações direta e indireta</mark> da União, dos Estados, do Distrito Federal e dos Municípios.
+> § 3º <span class="g-cond">Não se incluem</span> entre as informações de que trata este artigo as operações financeiras efetuadas pelas <mark style="background:rgba(255,0,0,0.25)">administrações direta e indireta</mark> da União, dos Estados, do Distrito Federal e dos Municípios.
 >
-> § 4º Recebidas as informações de que trata este artigo, se detectados indícios de falhas, incorreções ou omissões, ou de cometimento de ilícito fiscal, a autoridade interessada poderá requisitar as informações e os documentos de que necessitar, bem como realizar fiscalização ou auditoria para a adequada apuração dos fatos.
+> § 4º Recebidas as informações de que trata este artigo, <span class="g-cond">se detectados indícios</span> de falhas, incorreções ou omissões, ou de cometimento de ilícito fiscal, a autoridade interessada poderá requisitar as informações e os documentos de que necessitar, bem como realizar fiscalização ou auditoria para a adequada apuração dos fatos.
 >
-> § 5º As informações a que refere este artigo serão conservadas sob sigilo fiscal, na forma da legislação em vigor.
+> § 5º As informações a que refere este artigo serão conservadas <mark>sob sigilo fiscal</mark>, na forma da legislação em vigor.
 
 > [!quote]- Texto literal: Art. 6º e parágrafo único (LC 105/2001, texto do Planalto)
-> Art. 6º As autoridades e os agentes fiscais tributários da União, dos Estados, do Distrito Federal e dos Municípios somente poderão examinar documentos, livros e registros de instituições financeiras, inclusive os referentes a contas de depósitos e aplicações financeiras, quando houver processo administrativo instaurado ou procedimento fiscal em curso e tais exames sejam considerados indispensáveis pela autoridade administrativa competente.
+> Art. 6º As autoridades e os agentes fiscais tributários da União, dos Estados, do Distrito Federal e dos Municípios <span class="g-cond">somente</span> poderão examinar documentos, livros e registros de instituições financeiras, inclusive os referentes a contas de depósitos e aplicações financeiras, quando houver <mark>processo administrativo instaurado ou procedimento fiscal em curso</mark> e tais exames sejam considerados <span class="g-cond">indispensáveis</span> pela autoridade administrativa competente.
 >
-> Parágrafo único. O resultado dos exames, as informações e os documentos a que se refere este artigo serão conservados em sigilo, observada a legislação tributária.
+> Parágrafo único. O resultado dos exames, as informações e os documentos a que se refere este artigo serão <mark>conservados em sigilo</mark>, observada a legislação tributária.
 
 > [!quote]- Texto literal: Arts. 7º, 8º e 9º (LC 105/2001, texto do Planalto)
-> Art. 7º Sem prejuízo do disposto no § 3º do art. 2º, a Comissão de Valores Mobiliários, instaurado inquérito administrativo, poderá solicitar à autoridade judiciária competente o levantamento do sigilo junto às instituições financeiras de informações e documentos relativos a bens, direitos e obrigações de pessoa física ou jurídica submetida ao seu poder disciplinar.
+> Art. 7º Sem prejuízo do disposto no § 3º do art. 2º, a Comissão de Valores Mobiliários, instaurado inquérito administrativo, poderá solicitar à <span class="g-comp">autoridade judiciária competente</span> o <mark>levantamento do sigilo</mark> junto às instituições financeiras de informações e documentos relativos a bens, direitos e obrigações de pessoa física ou jurídica submetida ao seu poder disciplinar.
 >
-> Parágrafo único. O Banco Central do Brasil e a Comissão de Valores Mobiliários, manterão permanente intercâmbio de informações acerca dos resultados das inspeções que realizarem, dos inquéritos que instaurarem e das penalidades que aplicarem, sempre que as informações forem necessárias ao desempenho de suas atividades.
+> Parágrafo único. O Banco Central do Brasil e a Comissão de Valores Mobiliários, manterão <mark>permanente intercâmbio de informações</mark> acerca dos resultados das inspeções que realizarem, dos inquéritos que instaurarem e das penalidades que aplicarem, sempre que as informações forem necessárias ao desempenho de suas atividades.
 >
-> Art. 8º O cumprimento das exigências e formalidades previstas nos artigos 4º, 6º e 7º, será expressamente declarado pelas autoridades competentes nas solicitações dirigidas ao Banco Central do Brasil, à Comissão de Valores Mobiliários ou às instituições financeiras.
+> Art. 8º O cumprimento das exigências e formalidades previstas nos artigos 4º, 6º e 7º, será <span class="g-cond">expressamente declarado</span> pelas autoridades competentes nas solicitações dirigidas ao Banco Central do Brasil, à Comissão de Valores Mobiliários ou às instituições financeiras.
 >
-> Art. 9º Quando, no exercício de suas atribuições, o Banco Central do Brasil e a Comissão de Valores Mobiliários verificarem a ocorrência de crime definido em lei como de ação pública, ou indícios da prática de tais crimes, informarão ao Ministério Público, juntando à comunicação os documentos necessários à apuração ou comprovação dos fatos.
+> Art. 9º Quando, no exercício de suas atribuições, o Banco Central do Brasil e a Comissão de Valores Mobiliários verificarem a ocorrência de crime definido em lei como de ação pública, ou indícios da prática de tais crimes, informarão ao <span class="g-comp">Ministério Público</span>, juntando à comunicação os documentos necessários à apuração ou comprovação dos fatos.
 >
-> § 1º A comunicação de que trata este artigo será efetuada pelos Presidentes do Banco Central do Brasil e da Comissão de Valores Mobiliários, admitida delegação de competência, no prazo máximo de quinze dias, a contar do recebimento do processo, com manifestação dos respectivos serviços jurídicos.
+> § 1º A comunicação de que trata este artigo será efetuada pelos Presidentes do Banco Central do Brasil e da Comissão de Valores Mobiliários, <span class="g-cond">admitida delegação</span> de competência, no prazo máximo de <span class="g-prazo">quinze dias</span>, a contar do recebimento do processo, com manifestação dos respectivos serviços jurídicos.
 >
-> § 2º Independentemente do disposto no caput deste artigo, o Banco Central do Brasil e a Comissão de Valores Mobiliários comunicarão aos órgãos públicos competentes as irregularidades e os ilícitos administrativos de que tenham conhecimento, ou indícios de sua prática, anexando os documentos pertinentes.
+> § 2º <span class="g-cond">Independentemente</span> do disposto no caput deste artigo, o Banco Central do Brasil e a Comissão de Valores Mobiliários comunicarão aos órgãos públicos competentes as <mark>irregularidades e os ilícitos administrativos</mark> de que tenham conhecimento, ou indícios de sua prática, anexando os documentos pertinentes.
 
 > [!quote]- Texto literal: Arts. 10 e 11 (LC 105/2001, texto do Planalto)
-> Art. 10. A quebra de sigilo, fora das hipóteses autorizadas nesta Lei Complementar, constitui crime e sujeita os responsáveis à pena de reclusão, de um a quatro anos, e multa, aplicando-se, no que couber, o Código Penal, sem prejuízo de outras sanções cabíveis.
+> Art. 10. A quebra de sigilo, fora das hipóteses autorizadas nesta Lei Complementar, <mark>constitui crime</mark> e sujeita os responsáveis à pena de reclusão, <span class="g-prazo">de um a quatro anos</span>, e multa, aplicando-se, no que couber, o Código Penal, sem prejuízo de outras sanções cabíveis.
 >
-> Parágrafo único. Incorre nas mesmas penas quem omitir, retardar injustificadamente ou prestar falsamente as informações requeridas nos termos desta Lei Complementar.
+> Parágrafo único. Incorre nas mesmas penas quem <mark>omitir, retardar injustificadamente ou prestar falsamente</mark> as informações requeridas nos termos desta Lei Complementar.
 >
-> Art. 11. O servidor público que utilizar ou viabilizar a utilização de qualquer informação obtida em decorrência da quebra de sigilo de que trata esta Lei Complementar responde pessoal e diretamente pelos danos decorrentes, sem prejuízo da responsabilidade objetiva da entidade pública, quando comprovado que o servidor agiu de acordo com orientação oficial.
+> Art. 11. O servidor público que utilizar ou viabilizar a utilização de qualquer informação obtida em decorrência da quebra de sigilo de que trata esta Lei Complementar <mark>responde pessoal e diretamente</mark> pelos danos decorrentes, sem prejuízo da responsabilidade objetiva da entidade pública, <span class="g-cond">quando comprovado</span> que o servidor agiu de acordo com orientação oficial.
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova II) · Q44 (gab. B · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -4901,19 +4901,19 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 - **Súmula STJ 560:** a indisponibilidade de bens e direitos do art. 185-A do CTN pressupõe o <mark>exaurimento das diligências</mark> na busca de bens penhoráveis, caracterizado quando infrutíferos o pedido de constrição de ativos financeiros e os ofícios aos registros públicos do domicílio do executado, ao Denatran ou aos Detrans. — *Resumo Jurisp. Trib., p. 22*
 
 > [!quote]- Texto literal: CTN, art. 202 (Planalto, vigente)
-> Art. 202. O termo de inscrição da dívida ativa, autenticado pela autoridade competente, indicará obrigatoriamente:
+> Art. 202. O termo de inscrição da dívida ativa, autenticado pela autoridade competente, indicará <span class="g-cond">obrigatoriamente</span>:
 >
-> I – o nome do devedor e dos corresponsáveis, bem como, sempre que possível, o domicílio ou a residência daquele e destes;
+> I – o nome do devedor e dos corresponsáveis, bem como, <span class="g-cond">sempre que possível</span>, o domicílio ou a residência daquele e destes;
 >
-> II - a quantia devida e a maneira de calcular os juros de mora acrescidos;
+> II - a quantia devida e a <mark>maneira de calcular os juros de mora</mark> acrescidos;
 >
-> III - a origem e natureza do crédito, mencionada especificamente a disposição da lei em que seja fundado;
+> III - a origem e natureza do crédito, mencionada especificamente a <mark>disposição da lei em que seja fundado</mark>;
 >
 > IV - a data em que foi inscrita;
 >
 > V - sendo caso, o número do processo administrativo de que se originar o crédito.
 >
-> § 1º A certidão conterá, além dos requisitos deste artigo, a indicação do livro e da folha da inscrição.
+> § 1º A certidão conterá, além dos requisitos deste artigo, a <mark>indicação do livro e da folha</mark> da inscrição.
 >
 > § 2º(VETADO).
 
@@ -4957,19 +4957,19 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > **O erro clássico:** trocar o responsável. A alternativa D da Q106 (IBAM) dizia que a certidão com dolo ou fraude responsabiliza pessoalmente "a pessoa física que a solicitar"; o texto é "o funcionário que a expedir".
 
 > [!quote]- Texto literal: Art. 205 e Art. 206 (CTN Guruja, p. 87–88) · conferido no Planalto (07/12/2026)
-> Art. 205 A lei poderá exigir que a prova da quitação de determinado tributo, quando exigível, seja feita por certidão negativa, expedida à vista de requerimento do interessado, que contenha todas as informações necessárias à identificação de sua pessoa, domicílio fiscal e ramo de negócio ou atividade e indique o período a que se refere o pedido.
+> Art. 205 A lei <span class="g-cond">poderá exigir</span> que a prova da quitação de determinado tributo, quando exigível, seja feita por certidão negativa, expedida <mark>à vista de requerimento do interessado</mark>, que contenha todas as informações necessárias à identificação de sua pessoa, domicílio fiscal e ramo de negócio ou atividade e indique o período a que se refere o pedido.
 >
-> Parágrafo único. A certidão negativa será sempre expedida nos termos em que tenha sido requerida e será fornecida dentro de 10 (dez) dias da data da entrada do requerimento na repartição.
+> Parágrafo único. A certidão negativa será <span class="g-cond">sempre</span> expedida nos termos em que tenha sido requerida e será fornecida dentro de <span class="g-prazo">10 (dez) dias</span> da data da entrada do requerimento na repartição.
 >
-> Art. 206 Tem os mesmos efeitos previstos no artigo anterior a certidão de que conste a existência de créditos não vencidos, em curso de cobrança executiva em que tenha sido efetivada a penhora, ou cuja exigibilidade esteja suspensa.
+> Art. 206 Tem os mesmos efeitos previstos no artigo anterior a certidão de que conste a existência de créditos <span class="g-cond">não vencidos</span>, em curso de <mark>cobrança executiva em que tenha sido efetivada a penhora</mark>, ou cuja exigibilidade esteja <span class="g-cond">suspensa</span>.
 
 > [!quote]- Texto literal: Art. 207 (CTN Guruja, p. 88) · conferido no Planalto (07/12/2026)
-> Art. 207 Independentemente de disposição legal permissiva, será dispensada a prova de quitação de tributos, ou o seu suprimento, quando se tratar de prática de ato indispensável para evitar a caducidade de direito, respondendo, porém, todos os participantes no ato pelo tributo porventura devido, juros de mora e penalidades cabíveis, exceto as relativas a infrações cuja responsabilidade seja pessoal ao infrator.
+> Art. 207 <span class="g-cond">Independentemente de disposição legal permissiva</span>, será dispensada a prova de quitação de tributos, ou o seu suprimento, quando se tratar de prática de ato indispensável para <mark>evitar a caducidade de direito</mark>, respondendo, porém, todos os participantes no ato pelo tributo porventura devido, juros de mora e penalidades cabíveis, <span class="g-cond">exceto</span> as relativas a infrações cuja responsabilidade seja pessoal ao infrator.
 
 > [!quote]- Texto literal: Art. 208 (CTN Guruja, p. 88) · conferido no Planalto (07/12/2026)
-> Art. 208 A certidão negativa expedida com dolo ou fraude, que contenha erro contra a Fazenda Pública, responsabiliza pessoalmente o funcionário que a expedir, pelo crédito tributário e juros de mora acrescidos.
+> Art. 208 A certidão negativa expedida com <span class="g-cond">dolo ou fraude</span>, que contenha erro contra a Fazenda Pública, <mark>responsabiliza pessoalmente o funcionário</mark> que a expedir, pelo crédito tributário e juros de mora acrescidos.
 >
-> Parágrafo único. O disposto neste artigo não exclui a responsabilidade criminal e funcional que no caso couber.
+> Parágrafo único. O disposto neste artigo <span class="g-cond">não exclui</span> a responsabilidade criminal e funcional que no caso couber.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q30 (gab. D · oficial)
 > **Trecho usado:** "CPEN — certidão positiva com efeitos de negativa (art. 206): créditos não vencidos (vincendos)…"
@@ -5083,9 +5083,9 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > [!quote]- Texto literal: Art. 3º da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
 > Art. 3º A administração tributária deve:
 >
-> I - respeitar a segurança jurídica e a boa-fé ao aplicar a legislação tributária;
+> I - respeitar a <mark>segurança jurídica e a boa-fé</mark> ao aplicar a legislação tributária;
 >
-> II - reduzir a litigiosidade;
+> II - <mark>reduzir a litigiosidade</mark>;
 >
 > III - observar as formalidades essenciais à garantia dos direitos dos contribuintes;
 >
@@ -5095,17 +5095,17 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > VI - reprimir a evasão, a fraude e a inadimplência fiscais;
 >
-> VII - presumir a boa-fé do contribuinte nos âmbitos judicial e extrajudicial, sem prejuízo da realização das diligências e auditorias;
+> VII - <mark>presumir a boa-fé do contribuinte</mark> nos âmbitos judicial e extrajudicial, sem prejuízo da realização das diligências e auditorias;
 >
 > VIII - indicar os pressupostos de fato e de direito que justifiquem seus atos;
 >
 > IX - garantir a ampla defesa e o contraditório;
 >
-> X - abster-se de cobrar despesas processuais, ressalvadas as previstas em lei;
+> X - abster-se de cobrar despesas processuais, <span class="g-cond">ressalvadas</span> as previstas em lei;
 >
 > XI - atuar segundo padrões éticos de probidade, decoro e boa-fé, limitando-se a buscar as informações que sejam necessárias à sua atividade;
 >
-> XII - impulsionar, de ofício, o processo administrativo tributário;
+> XII - impulsionar, <span class="g-cond">de ofício</span>, o processo administrativo tributário;
 >
 > XIII - considerar o grau de cooperação do contribuinte e os fatores que influenciem a capacidade de cumprir regularmente suas obrigações na elaboração e na aplicação da legislação tributária;
 >
@@ -5115,21 +5115,21 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > XVI - adaptar as obrigações tributárias aos setores da atividade econômica, de modo a considerar as respectivas características e particularidades;
 >
-> XVII - informar ao contribuinte, de modo claro, preferencialmente de forma automática, a condição de inadimplência, de atraso de pagamento, de divergência ou de inconsistência, acompanhada da orientação necessária para a regularização, conforme programas de conformidade;
+> XVII - informar ao contribuinte, de modo claro, <span class="g-cond">preferencialmente de forma automática</span>, a condição de inadimplência, de atraso de pagamento, de divergência ou de inconsistência, acompanhada da orientação necessária para a regularização, conforme programas de conformidade;
 >
 > XVIII - identificar os contribuintes bons pagadores e cooperativos com a aplicação da legislação tributária;
 >
 > XIX - disponibilizar canal de comunicação para registro e acompanhamento de manifestações dos contribuintes, especialmente sobre a adequação e a conformidade da sua atuação;
 >
-> XX - possibilitar ao sujeito passivo autorregularizar o pagamento dos tributos e das obrigações acessórias antes da lavratura do auto de infração, nos termos dos programas de conformidade previstos nesta Lei Complementar ou em outras hipóteses previstas em leis específicas.
+> XX - possibilitar ao sujeito passivo autorregularizar o pagamento dos tributos e das obrigações acessórias <mark>antes da lavratura do auto de infração</mark>, nos termos dos programas de conformidade previstos nesta Lei Complementar ou em outras hipóteses previstas em leis específicas.
 >
-> § 1º Para o disposto no inciso II do caput deste artigo, a administração tributária utilizará, preferencialmente, formas alternativas de resolução de conflitos.
+> § 1º Para o disposto no inciso II do caput deste artigo, a administração tributária utilizará, <span class="g-cond">preferencialmente</span>, formas alternativas de resolução de conflitos.
 >
 > § 2º Para o disposto no inciso IV do caput deste artigo, a administração tributária utilizará formas simples e suficientes para propiciar adequado grau de certeza e segurança.
 >
 > § 3º Na aplicação do disposto no inciso VI do caput deste artigo, a administração tributária deve adotar, preferencialmente, a utilização progressiva dos instrumentos à sua disposição para induzir à conformidade tributária.
 >
-> § 4º O disposto no inciso VIII do caput deste artigo deve ser observado, especialmente, nos atos que imponham deveres, ônus, sanções ou restrições ou que neguem direitos ao contribuinte.
+> § 4º O disposto no inciso VIII do caput deste artigo deve ser observado, <span class="g-cond">especialmente</span>, nos atos que imponham deveres, ônus, sanções ou restrições ou que neguem direitos ao contribuinte.
 >
 > § 5º Na aplicação do disposto no inciso XVI do caput deste artigo, a administração tributária deve realizar revisões periódicas e observar o disposto no inciso XIV do caput deste artigo.
 >
@@ -5137,7 +5137,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > § 7º O disposto no inciso XVIII do caput deste artigo será realizado de modo claro, imediato e, preferencialmente, automático.
 >
-> § 8º A autoridade administrativa que, no exercício de suas funções relacionadas à supervisão ou à aplicação de obrigações previstas nesta Lei Complementar, agir com dolo, má-fé, abuso ou excesso ficará sujeita à responsabilidade civil, penal e administrativa cabível, na forma da lei.
+> § 8º A autoridade administrativa que, no exercício de suas funções relacionadas à supervisão ou à aplicação de obrigações previstas nesta Lei Complementar, agir com <mark>dolo, má-fé, abuso ou excesso</mark> ficará sujeita à responsabilidade civil, penal e administrativa cabível, na forma da lei.
 
 > [!quote]- Texto literal: Art. 4º da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
 > Art. 4º São direitos do contribuinte ou responsável, nos termos da lei:
@@ -5154,7 +5154,7 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > VI - ser intimado e impugnar atos e decisões que lhe imponham deveres, ônus, sanções ou restrições ao exercício de direitos e atividades;
 >
-> VII - recorrer, pelo menos 1 (uma) vez, da decisão contrária ao seu pedido;
+> VII - recorrer, <span class="g-num">pelo menos 1 (uma) vez</span>, da decisão contrária ao seu pedido;
 >
 > VIII - provar suas alegações;
 >
@@ -5162,29 +5162,29 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > X - fazer-se assistir por advogado nos processos administrativos, notadamente nos procedimentos de fiscalização;
 >
-> XI - ter seus processos decididos em prazo razoável;
+> XI - ter seus processos decididos em <span class="g-prazo">prazo razoável</span>;
 >
 > XII - identificar os representantes da administração tributária e suas funções e atribuições nos órgãos públicos fazendários e durante procedimentos de fiscalização;
 >
-> XIII - ter resguardado o sigilo das informações prestadas à administração tributária, salvo na hipótese de ausência de sigilo, autorização legal ou determinação judicial;
+> XIII - ter resguardado o sigilo das informações prestadas à administração tributária, <span class="g-cond">salvo</span> na hipótese de ausência de sigilo, autorização legal ou determinação judicial;
 >
 > XIV - obter reparação de danos em caso de haver trânsito em julgado de sentença condenatória por crime de excesso de exação, previsto no § 1º do art. 316 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal);
 >
-> XV - receber cobrança de tributos e multas no montante legalmente devido;
+> XV - receber cobrança de tributos e multas no <mark>montante legalmente devido</mark>;
 >
-> XVI - receber tratamento diferenciado e facilitado, em caso de hipossuficiência;
+> XVI - receber tratamento diferenciado e facilitado, <span class="g-cond">em caso de hipossuficiência</span>;
 >
-> XVII - ter a garantia, prestada por meio de fiança bancária ou seguro garantia, liquidada apenas após o trânsito em julgado de decisão de mérito em seu desfavor.
+> XVII - ter a garantia, prestada por meio de fiança bancária ou seguro garantia, liquidada <span class="g-prazo">apenas após o trânsito em julgado</span> de decisão de mérito em seu desfavor.
 >
-> § 1º Os direitos dispostos neste artigo podem ser exercidos por procurador que represente o contribuinte nas esferas administrativa ou judicial, mediante apresentação de documento constitutivo da representação.
+> § 1º Os direitos dispostos neste artigo podem ser exercidos <mark>por procurador</mark> que represente o contribuinte nas esferas administrativa ou judicial, mediante apresentação de documento constitutivo da representação.
 >
-> § 2º É vedada a exigência de prévio pagamento de custas, oferecimento de garantia ou apresentação de prova de quitação de obrigações tributárias, principais ou acessórias, para o exercício dos direitos previstos neste artigo, salvo se prevista em lei.
+> § 2º É <span class="g-cond">vedada</span> a exigência de prévio pagamento de custas, oferecimento de garantia ou apresentação de prova de quitação de obrigações tributárias, principais ou acessórias, para o exercício dos direitos previstos neste artigo, <span class="g-cond">salvo se prevista em lei</span>.
 >
-> § 3º Ressalvam-se ao disposto no inciso IV do caput deste artigo as informações fiscais referentes a outro contribuinte ou cujo sigilo, decretado por decisão judicial ou por força de lei, seja indispensável para a fiscalização ou a cobrança do tributo.
+> § 3º <span class="g-cond">Ressalvam-se</span> ao disposto no inciso IV do caput deste artigo as <mark>informações fiscais referentes a outro contribuinte</mark> ou cujo sigilo, decretado por decisão judicial ou por força de lei, seja indispensável para a fiscalização ou a cobrança do tributo.
 >
 > § 4º O contribuinte será informado sobre os meios necessários para a operacionalização do direito disposto no inciso VII do caput deste artigo.
 >
-> § 5º O direito ao acompanhamento por advogado de que trata o inciso X do caput deste artigo não pode ser utilizado como impedimento à regular realização de procedimento de fiscalização.
+> § 5º O direito ao acompanhamento por advogado de que trata o inciso X do caput deste artigo <span class="g-cond">não pode</span> ser utilizado como impedimento à regular realização de procedimento de fiscalização.
 
 > [!quote]- Texto literal: Art. 5º da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
 > Art. 5º São deveres do contribuinte:
@@ -5193,23 +5193,23 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > II - atuar com boa-fé, honestidade e cooperação na relação com a administração tributária;
 >
-> III - prestar informações e apresentar documentos quando solicitado pela administração tributária, submetendo-se às implicações legais em caso de recusa;
+> III - prestar informações e apresentar documentos <mark>quando solicitado pela administração tributária</mark>, submetendo-se às implicações legais em caso de recusa;
 >
 > IV - declarar as operações consideradas relevantes pela legislação tributária, nos termos da lei;
 >
 > V - guardar os documentos fiscais pelo prazo determinado pela lei;
 >
-> VI - adimplir integral e tempestivamente suas obrigações tributárias principais e acessórias;
+> VI - adimplir <span class="g-cond">integral e tempestivamente</span> suas obrigações tributárias principais e acessórias;
 >
 > VII - cumprir as decisões administrativas ou judiciais que vinculem a sua conduta;
 >
 > VIII - colaborar com o aprimoramento da legislação tributária, mediante o encaminhamento proativo de sugestões e a participação nas ocasiões oportunizadas pela administração tributária;
 >
-> IX - exigir a apresentação dos documentos fiscais relativos às operações de que participar, quando a lei atribuir a terceiros a obrigação de emiti-los;
+> IX - exigir a apresentação dos documentos fiscais relativos às operações de que participar, <span class="g-cond">quando a lei atribuir a terceiros</span> a obrigação de emiti-los;
 >
 > X - empenhar-se em aderir aos instrumentos de facilitação de pagamento e às formas alternativas de resolução de conflitos disponibilizadas pela administração tributária.
 >
-> Parágrafo único. Para fins do disposto no inciso II do caput deste artigo, o contribuinte poderá reportar à administração tributária as condutas irregulares de outros contribuintes das quais tiver ciência durante o desenvolvimento de suas atividades.
+> Parágrafo único. Para fins do disposto no inciso II do caput deste artigo, o contribuinte <span class="g-cond">poderá</span> reportar à administração tributária as <mark>condutas irregulares de outros contribuintes</mark> das quais tiver ciência durante o desenvolvimento de suas atividades.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Certidão Negativa (arts. 205 a 208 do CTN)]]: a prova de quitação continua regida pelo CTN; o art. 4º, § 2º, só impede exigi-la para o exercício dos direitos do Código.
@@ -5273,41 +5273,41 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > **Como a FGV já cobrou o tema:** em leis estaduais do ICMS, sempre pela contagem de períodos ([[FGV 2021 - SEFAZ-ES - AFRE (Específicos)#Q21]] e [[FGV 2023 - SEFAZ-MG - AFRE Tributação (Específicos)#Q45]]). As réguas dessas leis são outras e **não valem** para a LC 225.
 
 > [!quote]- Texto literal: Art. 11 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 11. Para os fins desta Lei Complementar, considera-se devedor contumaz o sujeito passivo cujo comportamento fiscal se caracteriza pela inadimplência substancial, reiterada e injustificada de tributos.
+> Art. 11. Para os fins desta Lei Complementar, considera-se devedor contumaz o sujeito passivo cujo comportamento fiscal se caracteriza pela <mark>inadimplência substancial, reiterada e injustificada</mark> de tributos.
 >
-> § 1º O sujeito passivo será previamente notificado, no processo administrativo de que trata o art. 12 desta Lei Complementar, sobre a possibilidade de ser considerado devedor contumaz.
+> § 1º O sujeito passivo será <span class="g-cond">previamente notificado</span>, no processo administrativo de que trata o art. 12 desta Lei Complementar, sobre a possibilidade de ser considerado devedor contumaz.
 >
 > § 2º Para os fins do disposto no caput deste artigo, considera-se inadimplência:
 >
 > I - substancial:
 >
-> a) em âmbito federal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos, em âmbito administrativo ou judicial, de valor igual ou superior a R$ 15.000.000,00 (quinze milhões de reais) e equivalente a mais de 100% (cem por cento) do seu patrimônio conhecido, que corresponde ao total do ativo informado no último balanço patrimonial registrado na contabilidade, constante da Escrituração Contábil Fiscal (ECF) ou da Escrituração Contábil Digital (ECD);
+> a) em âmbito federal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos, em âmbito administrativo ou judicial, de valor igual ou superior a <span class="g-num">R$ 15.000.000,00 (quinze milhões de reais)</span> e equivalente a <span class="g-num">mais de 100% (cem por cento)</span> do seu patrimônio conhecido, que corresponde ao total do ativo informado no último balanço patrimonial registrado na contabilidade, constante da Escrituração Contábil Fiscal (ECF) ou da Escrituração Contábil Digital (ECD);
 >
-> b) em âmbito estadual, distrital e municipal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos conforme previsto em legislação própria, a qual poderá prever valores distintos dos previstos na alínea “a” deste inciso;
+> b) em âmbito estadual, distrital e municipal, a existência de créditos tributários em situação irregular, inscritos em dívida ativa ou constituídos e não adimplidos conforme previsto em legislação própria, a qual <span class="g-cond">poderá prever valores distintos</span> dos previstos na alínea “a” deste inciso;
 >
-> II - reiterada: a manutenção de créditos tributários em situação irregular em, pelo menos, 4 (quatro) períodos de apuração consecutivos, ou em 6 (seis) períodos de apuração alternados, no prazo de 12 (doze) meses;
+> II - reiterada: a manutenção de créditos tributários em situação irregular em, pelo menos, <span class="g-num">4 (quatro) períodos de apuração consecutivos</span>, ou em <span class="g-num">6 (seis) períodos de apuração alternados</span>, no prazo de <span class="g-prazo">12 (doze) meses</span>;
 >
-> III - injustificada: a ausência de motivos objetivos que afastem a configuração da contumácia.
+> III - injustificada: a <mark>ausência de motivos objetivos</mark> que afastem a configuração da contumácia.
 >
 > § 3º A situação irregular do crédito tributário para configuração da inadimplência substancial e reiterada de que tratam os incisos I e II do § 2º deste artigo caracteriza-se pela:
 >
-> I - ausência de patrimônio conhecido em montante igual ou superior ao valor principal do débito; ou
+> I - <mark>ausência de patrimônio conhecido</mark> em montante igual ou superior ao valor principal do débito; ou
 >
 > II - não ocorrência de moratória, depósito do seu montante integral ou garantia idônea, parcelamento ou medida judicial que suspenda a exigibilidade do crédito tributário.
 >
-> § 4º Na ausência da lei própria referida na alínea “b” do inciso I do § 2º deste artigo, findo o prazo previsto no art. 57 desta Lei Complementar, os valores e critérios de que trata a alínea “a” do inciso I do § 2º deste artigo serão aplicáveis aos Estados, ao Distrito Federal e aos Municípios.
+> § 4º Na ausência da lei própria referida na alínea “b” do inciso I do § 2º deste artigo, findo o prazo previsto no art. 57 desta Lei Complementar, os valores e critérios de que trata a alínea “a” do inciso I do § 2º deste artigo serão <mark>aplicáveis aos Estados, ao Distrito Federal e aos Municípios</mark>.
 >
 > § 5º Podem ser alegados pelo sujeito passivo para demonstrar a ocorrência de motivos objetivos que afastem a configuração de contumácia de que trata o inciso III do § 2º deste artigo a ocorrência de:
 >
 > I - circunstâncias externas que envolvam estado de calamidade reconhecido pelo poder público;
 >
-> II - apuração de resultado negativo no exercício financeiro corrente e no anterior, salvo indícios de fraude ou má-fé;
+> II - apuração de resultado negativo no exercício financeiro corrente e no anterior, <span class="g-cond">salvo indícios de fraude ou má-fé</span>;
 >
-> III - no caso de execução fiscal, ausência da prática de fraude à execução, como a não ocorrência de distribuição de lucros e dividendos, de pagamento de juros sobre capital próprio, de redução do capital social ou de concessão de empréstimos ou mútuos pelo devedor.
+> III - no caso de execução fiscal, <mark>ausência da prática de fraude à execução</mark>, como a não ocorrência de distribuição de lucros e dividendos, de pagamento de juros sobre capital próprio, de redução do capital social ou de concessão de empréstimos ou mútuos pelo devedor.
 >
 > § 6º Para a demonstração dos motivos que afastam a configuração da contumácia, nos termos do inciso III do § 2º deste artigo, são necessárias a consistência e a veracidade das informações cadastrais e da escrituração das obrigações acessórias.
 >
-> § 7º Também será considerado devedor contumaz o sujeito passivo que for parte relacionada de pessoa jurídica baixada ou declarada inapta nos últimos 5 (cinco) anos com créditos tributários em situação irregular cujo montante totalize valor igual ou superior a R$ 15.000.000,00 (quinze milhões de reais), inscritos ou não em dívida ativa da União, ou que mantém a qualificação de devedora contumaz.
+> § 7º Também será considerado devedor contumaz o sujeito passivo que for parte relacionada de pessoa jurídica baixada ou declarada inapta nos <span class="g-prazo">últimos 5 (cinco) anos</span> com créditos tributários em situação irregular cujo montante totalize valor igual ou superior a <span class="g-num">R$ 15.000.000,00 (quinze milhões de reais)</span>, <span class="g-cond">inscritos ou não em dívida ativa</span> da União, ou que mantém a qualificação de devedora contumaz.
 >
 > § 8º Para os fins do disposto no § 7º deste artigo, aplica-se o conceito de partes relacionadas de que trata o art. 4º da Lei nº 14.596, de 14 de junho de 2023.
 >
@@ -5315,11 +5315,11 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > I - os valores que dispensem a apresentação de garantia na forma do art. 4º da Lei nº 14.689, de 20 de setembro de 2023;
 >
-> II - os créditos tributários objeto de impugnação ou recurso embasado em controvérsia jurídica relevante e disseminada, conforme o art. 16 da Lei nº 13.988, de 14 de abril de 2020, ou na hipótese de afetação de julgamento de recursos repetitivos a que se refere o art. 1.036 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil);
+> II - os créditos tributários objeto de impugnação ou recurso embasado em <mark>controvérsia jurídica relevante e disseminada</mark>, conforme o art. 16 da Lei nº 13.988, de 14 de abril de 2020, ou na hipótese de afetação de julgamento de recursos repetitivos a que se refere o art. 1.036 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil);
 >
-> III - os saldos dos créditos tributários em moratória, parcelados ou objeto de acordo de transação tributária que estejam adimplentes;
+> III - os saldos dos créditos tributários em moratória, parcelados ou objeto de acordo de transação tributária que estejam <span class="g-cond">adimplentes</span>;
 >
-> IV - os créditos tributários suspensos por medida judicial;
+> IV - os créditos tributários suspensos por <span class="g-cond">medida judicial</span>;
 >
 > V - os créditos tributários inscritos em dívida ativa com exigibilidade suspensa; e
 >
@@ -5328,76 +5328,76 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 ^lc225-11
 
 > [!quote]- Texto literal: Art. 12 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 12 O processo administrativo para identificação do devedor contumaz será iniciado com a prévia notificação do sujeito passivo, de que trata o § 1º do art. 11 desta Lei Complementar, e observará, no mínimo, as seguintes garantias:
+> Art. 12 O processo administrativo para identificação do devedor contumaz será iniciado com a <span class="g-cond">prévia notificação</span> do sujeito passivo, de que trata o § 1º do art. 11 desta Lei Complementar, e observará, no mínimo, as seguintes garantias:
 >
 > I - indicação dos créditos tributários que dão causa ao enquadramento como devedor contumaz;
 >
 > II - fundamentação das decisões, com indicação precisa dos elementos de fato e de prova que justificam a medida; e
 >
-> III - concessão de prazo de 30 (trinta) dias, contado a partir da data da notificação, para:
+> III - concessão de prazo de <span class="g-prazo">30 (trinta) dias</span>, contado a partir da data da notificação, para:
 >
 > a) regularizar a situação dos créditos tributários, por meio do pagamento do montante integral, do parcelamento ou da demonstração de patrimônio conhecido em valor igual ou superior aos créditos tributários que motivaram a sua notificação; ou
 >
-> b) apresentar defesa com efeito suspensivo, assegurado o direito ao contraditório e à ampla defesa em face da notificação prévia de caracterização como devedor contumaz.
+> b) apresentar <mark>defesa com efeito suspensivo</mark>, assegurado o direito ao contraditório e à ampla defesa em face da notificação prévia de caracterização como devedor contumaz.
 >
-> § 1º Caso o sujeito passivo não regularize a sua situação nem apresente defesa no prazo previsto no inciso III do caput deste artigo, será declarado revel e caracterizado como devedor contumaz, aplicando-se-lhe, no que couber, as penalidades previstas no art. 13 desta Lei Complementar.
+> § 1º Caso o sujeito passivo não regularize a sua situação nem apresente defesa no prazo previsto no inciso III do caput deste artigo, será <mark>declarado revel</mark> e caracterizado como devedor contumaz, aplicando-se-lhe, no que couber, as penalidades previstas no art. 13 desta Lei Complementar.
 >
-> § 2º O enquadramento como devedor contumaz e as consequentes medidas aplicadas poderão ser reavaliadas por meio de pedido fundamentado de interessado que demonstre a cessação dos motivos que o tenha justificado, inclusive com base em caso fortuito ou de força maior.
+> § 2º O enquadramento como devedor contumaz e as consequentes medidas aplicadas poderão ser reavaliadas por meio de pedido fundamentado de interessado que demonstre a <mark>cessação dos motivos</mark> que o tenha justificado, inclusive com base em caso fortuito ou de força maior.
 >
-> § 3º As confederações sindicais patronais de âmbito nacional poderão impugnar a qualificação de devedor contumaz de seus membros e representados até a prolação de decisão na primeira instância administrativa.
+> § 3º As <span class="g-comp">confederações sindicais patronais de âmbito nacional</span> poderão impugnar a qualificação de devedor contumaz de seus membros e representados <span class="g-prazo">até a prolação de decisão na primeira instância administrativa</span>.
 >
-> § 4º A apresentação de defesa de que trata o § 3º deste artigo não torna as entidades referidas partes no processo administrativo para identificação do devedor contumaz nem lhes garante o direito à interposição de recurso.
+> § 4º A apresentação de defesa de que trata o § 3º deste artigo <span class="g-cond">não torna</span> as entidades referidas partes no processo administrativo para identificação do devedor contumaz nem lhes garante o direito à interposição de recurso.
 >
-> § 5º O efeito suspensivo de que trata a alínea “b” do inciso III do caput deste artigo não será assegurado no caso de o sujeito passivo incidir em qualquer das seguintes hipóteses:
+> § 5º O efeito suspensivo de que trata a alínea “b” do inciso III do caput deste artigo <span class="g-cond">não será assegurado</span> no caso de o sujeito passivo incidir em qualquer das seguintes hipóteses:
 >
-> I - tiver sido constituído como pessoa jurídica utilizada para a prática de fraude, conluio ou sonegação fiscal, inclusive em proveito de terceiras empresas;
+> I - tiver sido constituído como pessoa jurídica utilizada para a prática de <mark>fraude, conluio ou sonegação fiscal</mark>, inclusive em proveito de terceiras empresas;
 >
 > II - tiver participado, segundo evidências, de organização constituída com o propósito de não recolher tributos ou de burlar os mecanismos de cobrança de créditos fiscais, inclusive por meio de emissão de documentos fiscais que relatem operações fictícias ou cessão de créditos inexistentes ou de terceiros;
 >
-> III - utilizar como insumo, produzir, comercializar ou armazenar mercadoria roubada, furtada, falsificada, adulterada ou objeto de contrabando ou descaminho;
+> III - utilizar como insumo, produzir, comercializar ou armazenar <mark>mercadoria roubada, furtada, falsificada, adulterada</mark> ou objeto de contrabando ou descaminho;
 >
-> IV - for fraudulentamente constituída, gerida, dirigida ou administrada por interpostas pessoas que não sejam os verdadeiros sócios ou acionistas;
+> IV - for fraudulentamente constituída, gerida, dirigida ou administrada por <mark>interpostas pessoas</mark> que não sejam os verdadeiros sócios ou acionistas;
 >
-> V - inexistir, de fato, no local em que declara ter o seu domicílio fiscal; ou
+> V - <mark>inexistir, de fato, no local</mark> em que declara ter o seu domicílio fiscal; ou
 >
 > VI - no caso de pessoa física, seja na condição de contribuinte ou corresponsável, deliberadamente ocultar bens, receitas ou direitos, inclusive por parte de pessoa jurídica da qual seja sócia, acionista ou administradora de forma ostensiva ou oculta.
 >
-> § 6º O sujeito passivo declarado devedor contumaz que incidir nas hipóteses do § 5º deste artigo poderá ter sua inscrição baixada no cadastro de contribuintes da respectiva administração tributária, nos termos do art. 81-A da Lei nº 9.430, de 27 de dezembro de 1996.
+> § 6º O sujeito passivo declarado devedor contumaz que incidir nas hipóteses do § 5º deste artigo <span class="g-cond">poderá</span> ter sua <mark>inscrição baixada no cadastro de contribuintes</mark> da respectiva administração tributária, nos termos do art. 81-A da Lei nº 9.430, de 27 de dezembro de 1996.
 >
 > § 7º A sanção de que trata o § 6º deste artigo:
 >
-> I - deverá ser precedida de notificação do sujeito passivo, que terá o prazo de 30 (trinta) dias para manifestação ou regularização das pendências; e
+> I - deverá ser precedida de notificação do sujeito passivo, que terá o prazo de <span class="g-prazo">30 (trinta) dias</span> para manifestação ou regularização das pendências; e
 >
-> II - não dispensa o sujeito passivo do cumprimento das demais obrigações, inclusive acessórias, nem dispensa a aplicação de outras medidas que visem a acelerar a tramitação de processos administrativos tributários, garantir o recebimento dos créditos tributários ou assegurar a reparação de danos econômicos, sociais ou concorrenciais.
+> II - <span class="g-cond">não dispensa</span> o sujeito passivo do cumprimento das demais obrigações, inclusive acessórias, nem dispensa a aplicação de outras medidas que visem a acelerar a tramitação de processos administrativos tributários, garantir o recebimento dos créditos tributários ou assegurar a reparação de danos econômicos, sociais ou concorrenciais.
 >
 > § 8º O processo administrativo de que trata este artigo poderá abranger vários devedores relacionados entre si, assegurada a análise individualizada do preenchimento dos requisitos previstos nesta Seção.
 >
-> § 9º As disposições da Lei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo Administrativo Federal), aplicam-se subsidiariamente ao processo de que trata este artigo.
+> § 9º As disposições da Lei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo Administrativo Federal), aplicam-se <span class="g-cond">subsidiariamente</span> ao processo de que trata este artigo.
 
 > [!quote]- Texto literal: Art. 13 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 13. Serão aplicadas ao devedor contumaz, isolada ou cumulativamente, as seguintes medidas:
+> Art. 13. Serão aplicadas ao devedor contumaz, <span class="g-cond">isolada ou cumulativamente</span>, as seguintes medidas:
 >
 > I - impedimento de:
 >
-> a) fruição de quaisquer benefícios fiscais, inclusive a concessão de remissão ou de anistia, e utilização de créditos de prejuízo fiscal ou de base de cálculo negativa da Contribuição Social sobre o Lucro Líquido (CSLL) para a quitação de tributos;
+> a) fruição de <mark>quaisquer benefícios fiscais</mark>, inclusive a concessão de remissão ou de anistia, e utilização de créditos de prejuízo fiscal ou de base de cálculo negativa da Contribuição Social sobre o Lucro Líquido (CSLL) para a quitação de tributos;
 >
-> b) participação em licitações promovidas pela administração pública;
+> b) <mark>participação em licitações</mark> promovidas pela administração pública;
 >
 > c) formalização de vínculos, a qualquer título, com a administração pública, como autorização, licença, habilitação, concessão de exploração ou outorga de direitos; e
 >
-> d) propositura de recuperação judicial ou de prosseguimento desta, motivando a convolação da recuperação judicial em falência a pedido da Fazenda Pública correspondente;
+> d) <mark>propositura de recuperação judicial</mark> ou de prosseguimento desta, motivando a convolação da recuperação judicial em falência a pedido da Fazenda Pública correspondente;
 >
-> II - declaração de inaptidão da inscrição no cadastro de contribuintes da respectiva administração tributária enquanto perdurarem as condições que deram causa à decisão que o caracterizou como devedor contumaz;
+> II - <mark>declaração de inaptidão da inscrição</mark> no cadastro de contribuintes da respectiva administração tributária enquanto perdurarem as condições que deram causa à decisão que o caracterizou como devedor contumaz;
 >
 > III - no âmbito federal, sujeição ao rito do contencioso administrativo previsto no parágrafo único do art. 23 da Lei nº 13.988, de 14 de abril de 2020.
 >
-> § 1º O disposto na alínea “c” do inciso I do caput deste artigo não se aplicará aos contratos e aos vínculos, a qualquer título, vigentes antes de o sujeito passivo ser considerado devedor contumaz quando este:
+> § 1º O disposto na alínea “c” do inciso I do caput deste artigo <span class="g-cond">não se aplicará</span> aos contratos e aos vínculos, a qualquer título, <mark>vigentes antes de o sujeito passivo ser considerado devedor contumaz</mark> quando este:
 >
-> I - preste serviço público essencial, nos termos do art. 10 da Lei nº 7.783, de 28 de junho de 1989; ou
+> I - preste <mark>serviço público essencial</mark>, nos termos do art. 10 da Lei nº 7.783, de 28 de junho de 1989; ou
 >
-> II - opere infraestruturas críticas, nos termos do Decreto nº 9.573, de 22 de novembro de 2018.
+> II - opere <mark>infraestruturas críticas</mark>, nos termos do Decreto nº 9.573, de 22 de novembro de 2018.
 >
-> § 2º Nas hipóteses do § 1º deste artigo, a penalidade de que trata a alínea “c” do inciso I do caput deste artigo somente será aplicável em relação aos processos licitatórios ou outros tipos de vínculos com a administração pública celebrados após o sujeito passivo ser considerado devedor contumaz.
+> § 2º Nas hipóteses do § 1º deste artigo, a penalidade de que trata a alínea “c” do inciso I do caput deste artigo <span class="g-cond">somente</span> será aplicável em relação aos processos licitatórios ou outros tipos de vínculos com a administração pública celebrados após o sujeito passivo ser considerado devedor contumaz.
 
 > [!info]- Ponte
 > - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: os efeitos penais (arts. 49 a 51, 53 e 54 da LC 225) e o quadro das leis alteradas.
@@ -5458,13 +5458,13 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > **O erro clássico:** tratar o Confia como obrigatório para grandes contribuintes; trocar os 60 dias da confissão (art. 24, § 2º) pelos 120 dias do plano (art. 25); dar efeito suspensivo ao recurso do OEA; dizer que as medidas do art. 39 iniciam o procedimento fiscal.
 
 > [!quote]- Texto literal: Art. 19 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 19. O Confia é um programa de conformidade tributária de adesão voluntária, que visa incentivar o cumprimento das obrigações tributárias e aduaneiras por meio da construção de relacionamento cooperativo entre a RFB e os contribuintes participantes.
+> Art. 19. O Confia é um programa de conformidade tributária de <span class="g-cond">adesão voluntária</span>, que visa incentivar o cumprimento das obrigações tributárias e aduaneiras por meio da construção de <mark>relacionamento cooperativo</mark> entre a RFB e os contribuintes participantes.
 >
-> Parágrafo único. Poderão aderir ao Confia as pessoas jurídicas que:
+> Parágrafo único. Poderão aderir ao Confia as <span class="g-cond">pessoas jurídicas</span> que:
 >
-> I - possuam estrutura de governança corporativa tributária, definida como o sistema adotado pelas organizações para planejar, dirigir, monitorar e incentivar o cumprimento das obrigações tributárias e aduaneiras, principais e acessórias;
+> I - possuam estrutura de <mark>governança corporativa tributária</mark>, definida como o sistema adotado pelas organizações para planejar, dirigir, monitorar e incentivar o cumprimento das obrigações tributárias e aduaneiras, principais e acessórias;
 >
-> II - possuam sistema de gestão de conformidade tributária, caracterizado pela existência de documentação relativa:
+> II - possuam <mark>sistema de gestão de conformidade tributária</mark>, caracterizado pela existência de documentação relativa:
 >
 > a) à política fiscal aprovada pelos gestores da empresa, com a descrição do modo adotado pela organização na identificação e no gerenciamento da obrigação tributária;
 >
@@ -5475,100 +5475,100 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 > III - atendam aos critérios de que trata o art. 27 desta Lei Complementar.
 
 > [!quote]- Texto literal: Art. 24 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 24. A RFB poderá estabelecer processos próprios, com previsão de diálogo entre as partes, para:
+> Art. 24. A RFB <span class="g-cond">poderá</span> estabelecer processos próprios, com previsão de diálogo entre as partes, para:
 >
-> I - revelação, de forma voluntária pela empresa ou mediante requisição da RFB, de atos, negócios ou operações com relevância fiscal, planejados ou implementados pelo contribuinte, para os quais não haja manifestação expressa da RFB, antes do início de procedimento fiscal;
+> I - <mark>revelação</mark>, de forma voluntária pela empresa ou mediante requisição da RFB, de atos, negócios ou operações com relevância fiscal, planejados ou implementados pelo contribuinte, para os quais não haja manifestação expressa da RFB, <span class="g-prazo">antes do início de procedimento fiscal</span>;
 >
-> II - monitoramento da conformidade tributária do contribuinte.
+> II - <mark>monitoramento da conformidade tributária</mark> do contribuinte.
 >
 > § 1º As inconsistências identificadas pela RFB em relação aos contribuintes habilitados e admitidos no Confia serão dirimidas na forma estabelecida nos processos referidos neste artigo.
 >
 > § 2º Os contribuintes poderão confessar, no prazo de 60 (sessenta) dias, contado da data de admissão ao Confia, e, se for o caso, pagar o tributo devido e os juros de mora relativos a crédito tributário que não tenha sido constituído, sem a incidência da multa de mora prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, e da multa de ofício prevista no inciso I do caput do art. 44 da referida Lei.
 
 > [!quote]- Texto literal: Art. 25 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 25. No âmbito dos processos referidos no art. 24 desta Lei Complementar, a RFB poderá conceder prazo para que o contribuinte reconheça débitos e apresente plano de regularização em até 120 (cento e vinte) dias, contados da data da ciência do ato que formalizar o entendimento da RFB.
+> Art. 25. No âmbito dos processos referidos no art. 24 desta Lei Complementar, a RFB poderá conceder <mark>prazo para que o contribuinte reconheça débitos</mark> e apresente plano de regularização em <span class="g-prazo">até 120 (cento e vinte) dias</span>, contados da data da ciência do ato que formalizar o entendimento da RFB.
 >
-> § 1º O débito reconhecido na forma do caput será consolidado e poderá ser quitado mediante pagamento de 30% (trinta por cento) de entrada e o restante em até 60 (sessenta) prestações mensais e sucessivas.
+> § 1º O débito reconhecido na forma do caput será consolidado e poderá ser quitado mediante pagamento de <span class="g-num">30% (trinta por cento) de entrada</span> e o restante em <span class="g-prazo">até 60 (sessenta) prestações mensais</span> e sucessivas.
 >
 > § 2º O valor de cada prestação mensal, por ocasião do pagamento, será acrescido de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, acumulada mensalmente, calculados a partir do mês subsequente ao da consolidação até o mês anterior ao do pagamento, e de 1% (um por cento) de juros de mora relativamente ao mês em que o pagamento for efetuado.
 >
-> § 3º O deferimento pela RFB do plano de regularização apresentado pelo contribuinte, na forma do caput deste artigo, implica aceitação plena e irretratável de todas as condições estabelecidas nesta Lei Complementar e em sua regulamentação, de modo a constituir confissão irrevogável e irretratável dos créditos abrangidos, nos termos dos arts. 389 a 395 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+> § 3º O deferimento pela RFB do plano de regularização apresentado pelo contribuinte, na forma do caput deste artigo, implica aceitação plena e irretratável de todas as condições estabelecidas nesta Lei Complementar e em sua regulamentação, de modo a constituir <mark>confissão irrevogável e irretratável</mark> dos créditos abrangidos, nos termos dos arts. 389 a 395 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
 >
-> § 4º Não incide a multa de mora prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, para a regularização realizada dentro dos prazos previstos neste artigo.
+> § 4º <mark>Não incide a multa de mora</mark> prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, para a regularização realizada dentro dos prazos previstos neste artigo.
 
 > [!quote]- Texto literal: Art. 26 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 26. No âmbito dos processos referidos no art. 24 desta Lei Complementar, o crédito tributário correspondente à divergência de entendimentos que subsistir entre a RFB e o contribuinte será constituído por lançamento de ofício.
+> Art. 26. No âmbito dos processos referidos no art. 24 desta Lei Complementar, o crédito tributário correspondente à divergência de entendimentos que subsistir entre a RFB e o contribuinte será <mark>constituído por lançamento de ofício</mark>.
 >
-> § 1º O procedimento para o lançamento de ofício a que se refere o caput deste artigo será realizado com base no conhecimento decorrente dos processos de revelação ou de monitoramento, sendo vedada a solicitação de documentos já apresentados à RFB.
+> § 1º O procedimento para o lançamento de ofício a que se refere o caput deste artigo será realizado com base no conhecimento decorrente dos processos de revelação ou de monitoramento, sendo <span class="g-cond">vedada</span> a solicitação de documentos já apresentados à RFB.
 >
-> § 2º No lançamento de ofício decorrente dos processos de revelação a que se refere o inciso I do caput do art. 24 desta Lei Complementar, não incidirão:
+> § 2º No lançamento de ofício decorrente dos processos de revelação a que se refere o inciso I do caput do art. 24 desta Lei Complementar, <span class="g-cond">não incidirão</span>:
 >
-> I - a multa de ofício prevista no inciso I do caput do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996;
+> I - a <mark>multa de ofício</mark> prevista no inciso I do caput do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996;
 >
-> II - a multa por descumprimento de obrigação acessória prevista no art. 43 da Lei nº 9.430, de 27 de dezembro de 1996, relacionada à divergência sobre a obrigação principal.
+> II - a <mark>multa por descumprimento de obrigação acessória</mark> prevista no art. 43 da Lei nº 9.430, de 27 de dezembro de 1996, relacionada à divergência sobre a obrigação principal.
 >
 > § 3º Após a ciência da decisão administrativa definitiva que considerar devido o tributo, no caso de lançamento de ofício decorrente dos processos de revelação a que se refere o inciso I do caput do art. 24 desta Lei Complementar:
 >
-> I - a multa de mora prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, incidirá após o prazo de 30 (trinta) dias, contado da data da ciência;
+> I - a multa de mora prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, incidirá após o prazo de <span class="g-prazo">30 (trinta) dias</span>, contado da data da ciência;
 >
-> II - os eventuais créditos tributários não constituídos serão lançados com aplicação da multa de ofício prevista no inciso I do caput do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996.
+> II - os eventuais créditos tributários não constituídos serão lançados <mark>com aplicação da multa de ofício</mark> prevista no inciso I do caput do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996.
 >
 > § 4º No lançamento de ofício decorrente dos processos de monitoramento a que se refere o inciso II do caput do art. 24 desta Lei Complementar:
 >
-> I - aplica-se, de forma individual e cumulativa, 20% (vinte por cento) de redução sobre a multa de ofício prevista no inciso I do caput do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996, nos casos em que:
+> I - aplica-se, de forma individual e <span class="g-cond">cumulativa</span>, <span class="g-num">20% (vinte por cento) de redução</span> sobre a multa de ofício prevista no inciso I do caput do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996, nos casos em que:
 >
 > a) o contribuinte não tiver sido autuado anteriormente pela RFB em relação ao mesmo tema;
 >
 > b) o entendimento do contribuinte sobre a legislação tributária estiver fundamentado em decisões dos tribunais superiores; e
 >
-> c) o valor correspondente à divergência não ultrapassar 10% (dez por cento) do total daquele tributo devido no ano-calendário anterior;
+> c) o valor correspondente à divergência não ultrapassar <span class="g-num">10% (dez por cento)</span> do total daquele tributo devido no ano-calendário anterior;
 >
-> II - não se aplica o disposto nos §§ 1º e 2º do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996.
+> II - <span class="g-cond">não se aplica</span> o disposto nos §§ 1º e 2º do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996.
 >
-> § 5º O contribuinte, enquanto estiver admitido no Confia, não estará sujeito à qualificação de devedor contumaz, conforme definido na Seção II do Capítulo III desta Lei Complementar.
+> § 5º O contribuinte, enquanto estiver admitido no Confia, <mark>não estará sujeito à qualificação de devedor contumaz</mark>, conforme definido na Seção II do Capítulo III desta Lei Complementar.
 
 > [!quote]- Texto literal: Art. 28 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 28. O contribuinte será excluído do Confia se:
+> Art. 28. O contribuinte será <mark>excluído do Confia</mark> se:
 >
 > I - deixar de atender aos critérios de adesão de que trata o art. 27 desta Lei Complementar ou ao disposto nos incisos I e II do parágrafo único do art. 19 desta Lei Complementar;
 >
 > II - não observar os princípios de que trata o art. 20 desta Lei Complementar;
 >
-> III - agir com má-fé ou praticar fraude ou simulação.
+> III - agir com <mark>má-fé ou praticar fraude ou simulação</mark>.
 >
 > § 1º As condutas previstas nos arts. 71 a 73 da Lei nº 4.502, de 30 de novembro de 1964, e no § 2º do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996, configuram hipóteses de exclusão do Confia.
 >
 > § 2º A exclusão será feita mediante comunicação ao contribuinte, da qual constarão o relato dos fatos e a data da sua ocorrência.
 >
-> § 3º A exclusão, formalizada mediante a edição de ato declaratório executivo, terá como termo inicial a data da prática do ato ou da ocorrência dos fatos a que se refere o § 2º deste artigo.
+> § 3º A exclusão, formalizada mediante a edição de ato declaratório executivo, terá como <mark>termo inicial a data da prática do ato</mark> ou da ocorrência dos fatos a que se refere o § 2º deste artigo.
 >
 > § 4º Do ato declaratório executivo a que se refere o § 3º deste artigo caberá interposição de recurso nos termos da Lei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo Administrativo Federal).
 >
-> § 5º Para contribuintes excluídos do Confia, voltarão a ser aplicados a majoração e o aumento no percentual de multas, previstos respectivamente nos §§ 1º e 2º do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996.
+> § 5º Para contribuintes excluídos do Confia, <mark>voltarão a ser aplicados a majoração</mark> e o aumento no percentual de multas, previstos respectivamente nos §§ 1º e 2º do art. 44 da Lei nº 9.430, de 27 de dezembro de 1996.
 >
-> § 6º Não implicará anulação ou revogação do ato declaratório executivo de que trata o § 3º deste artigo o julgamento que tenha considerado total ou parcialmente procedente a impugnação, nos termos do Decreto nº 70.235, de 6 de março de 1972, do auto de infração para exigência de tributos lavrado em decorrência dos fatos que motivaram a exclusão do Confia.
+> § 6º <span class="g-cond">Não implicará</span> anulação ou revogação do ato declaratório executivo de que trata o § 3º deste artigo o julgamento que tenha considerado total ou parcialmente procedente a impugnação, nos termos do Decreto nº 70.235, de 6 de março de 1972, do auto de infração para exigência de tributos lavrado em decorrência dos fatos que motivaram a exclusão do Confia.
 >
-> § 7º O contribuinte excluído do Confia poderá ser readmitido após 2 (dois) anos da data de publicação do ato declaratório de exclusão, desde que observados os requisitos para adesão e comprovada a adoção de medidas adequadas e suficientes para corrigir a situação que motivou a sua exclusão.
+> § 7º O contribuinte excluído do Confia poderá ser readmitido <span class="g-prazo">após 2 (dois) anos</span> da data de publicação do ato declaratório de exclusão, <span class="g-cond">desde que</span> observados os requisitos para adesão e comprovada a adoção de medidas adequadas e suficientes para corrigir a situação que motivou a sua exclusão.
 
 > [!quote]- Texto literal: Art. 32 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 32. No Programa Sintonia, é permitida a autorregularização para os sujeitos passivos com bom histórico de pagamento tributário, mas com capacidade de pagamento reduzida momentaneamente, em relação a débitos constantes de declaração constitutiva de crédito tributário para os quais não houve pagamento até o vencimento, com gradação conforme a classificação do sujeito passivo no Programa, nos seguintes termos:
+> Art. 32. No Programa Sintonia, é <span class="g-cond">permitida a autorregularização</span> para os sujeitos passivos com bom histórico de pagamento tributário, mas com <mark>capacidade de pagamento reduzida momentaneamente</mark>, em relação a débitos constantes de declaração constitutiva de crédito tributário para os quais não houve pagamento até o vencimento, com gradação conforme a classificação do sujeito passivo no Programa, nos seguintes termos:
 >
 > I - (VETADO);
 >
-> II - prazo de até 60 (sessenta) meses para quitação de débitos relativos às contribuições sociais previstas na alínea “a” do inciso I e no inciso II do caput do art. 195 da Constituição Federal;
+> II - prazo de <span class="g-prazo">até 60 (sessenta) meses</span> para quitação de débitos relativos às contribuições sociais previstas na alínea “a” do inciso I e no inciso II do caput do art. 195 da Constituição Federal;
 >
 > III - (VETADO).
 >
 > § 1º (VETADO).
 >
-> § 2º A capacidade de pagamento reduzida deve ser considerada em conjunto com o grau de recuperabilidade das dívidas previsto no parágrafo único do art. 14 da Lei nº 13.988, de 14 de abril de 2020.
+> § 2º A capacidade de pagamento reduzida deve ser considerada em conjunto com o <mark>grau de recuperabilidade das dívidas</mark> previsto no parágrafo único do art. 14 da Lei nº 13.988, de 14 de abril de 2020.
 >
 > § 3º (VETADO).
 >
 > § 4º (VETADO).
 
 > [!quote]- Texto literal: Art. 33 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 33. O Programa OEA tem como objetivo fortalecer a segurança da cadeia de suprimentos internacional e estimular o cumprimento voluntário da legislação aduaneira, por meio de medidas de facilitação do comércio que simplifiquem e agilizem as formalidades e os procedimentos de importação, exportação e trânsito aduaneiro de bens, para os intervenientes que atendam a critérios específicos definidos em ato normativo editado pela RFB.
+> Art. 33. O Programa OEA tem como objetivo fortalecer a <mark>segurança da cadeia de suprimentos internacional</mark> e estimular o cumprimento voluntário da legislação aduaneira, por meio de medidas de facilitação do comércio que simplifiquem e agilizem as formalidades e os procedimentos de importação, exportação e trânsito aduaneiro de bens, para os intervenientes que atendam a critérios específicos definidos em ato normativo editado pela RFB.
 >
 > Parágrafo único. A RFB deverá considerar, na definição dos critérios específicos a que se refere o caput deste artigo, em relação ao interveniente:
 >
@@ -5582,33 +5582,33 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > V - a existência de sistema de gestão de riscos de conformidade para cumprimento da legislação aduaneira em suas operações de comércio exterior; e
 >
-> VI - a caracterização como devedor contumaz, conforme definido no Capítulo III desta Lei Complementar, caso em que será vedada a adesão ao Programa OEA.
+> VI - a caracterização como <mark>devedor contumaz</mark>, conforme definido no Capítulo III desta Lei Complementar, caso em que será <span class="g-cond">vedada</span> a adesão ao Programa OEA.
 
 > [!quote]- Texto literal: Art. 36 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 36. Encerrado o prazo estabelecido para a implementação das ações referidas no parágrafo único do art. 35 e constatado o não atendimento dos critérios específicos de que trata o art. 33, será instaurado processo administrativo para exclusão do interveniente do Programa OEA.
+> Art. 36. Encerrado o prazo estabelecido para a implementação das ações referidas no parágrafo único do art. 35 e constatado o não atendimento dos critérios específicos de que trata o art. 33, será instaurado <mark>processo administrativo para exclusão do interveniente</mark> do Programa OEA.
 >
 > § 1º A comunicação da abertura do processo administrativo para a exclusão a que se refere o caput deste artigo será efetuada, preferencialmente, por meio eletrônico, com prova de recebimento, mediante envio ao domicílio tributário eletrônico do interveniente.
 >
-> § 2º Considera-se cientificado o interveniente no prazo de 15 (quinze) dias, contado da data registrada no comprovante de entrega da comunicação a que se refere o § 1º deste artigo.
+> § 2º Considera-se cientificado o interveniente no prazo de <span class="g-prazo">15 (quinze) dias</span>, contado da data registrada no comprovante de entrega da comunicação a que se refere o § 1º deste artigo.
 >
-> § 3º Após a ciência da abertura do processo de exclusão, fica vedado ao interveniente usufruir das medidas de facilitação do comércio constantes do Programa OEA referidas no art. 37 desta Lei Complementar.
+> § 3º Após a ciência da abertura do processo de exclusão, fica <span class="g-cond">vedado</span> ao interveniente usufruir das medidas de facilitação do comércio constantes do Programa OEA referidas no art. 37 desta Lei Complementar.
 >
-> § 4º Caberá impugnação do procedimento de exclusão, a ser apresentada no prazo de 30 (trinta) dias, contado da data da ciência a que se refere o § 1º ou o § 2º deste artigo, o que ocorrer primeiro.
+> § 4º Caberá impugnação do procedimento de exclusão, a ser apresentada no prazo de <span class="g-prazo">30 (trinta) dias</span>, contado da data da ciência a que se refere o § 1º ou o § 2º deste artigo, <mark>o que ocorrer primeiro</mark>.
 >
-> § 5º Caso o interveniente não apresente a impugnação no prazo previsto no § 4º deste artigo, fica caracterizada a revelia e configurada a sua exclusão do Programa OEA.
+> § 5º Caso o interveniente não apresente a impugnação no prazo previsto no § 4º deste artigo, fica <mark>caracterizada a revelia</mark> e configurada a sua exclusão do Programa OEA.
 >
 > § 6º Durante a análise da impugnação a que se refere o § 4º deste artigo, poderão ser realizadas diligências e perícias necessárias à elucidação dos fatos.
 >
-> § 7º Caso a decisão de primeira instância seja desfavorável ao interveniente, caberá interposição de recurso, sem efeito suspensivo, no prazo de 20 (vinte) dias, contado da data da ciência do interveniente.
+> § 7º Caso a decisão de primeira instância seja desfavorável ao interveniente, caberá interposição de recurso, <span class="g-cond">sem efeito suspensivo</span>, no prazo de <span class="g-prazo">20 (vinte) dias</span>, contado da data da ciência do interveniente.
 >
-> § 8º Caso o interveniente se regularize antes da data da ciência da decisão do julgamento do recurso, o processo de exclusão será arquivado por perda de objeto, afastada a aplicação do disposto no § 3º deste artigo.
+> § 8º Caso o interveniente se regularize antes da data da ciência da decisão do julgamento do recurso, o processo de exclusão será <mark>arquivado por perda de objeto</mark>, afastada a aplicação do disposto no § 3º deste artigo.
 >
-> § 9º Caso o contribuinte que integra o Programa OEA torne-se devedor contumaz, conforme definido no Capítulo III desta Lei Complementar, deverá ser excluído deste Programa.
+> § 9º Caso o contribuinte que integra o Programa OEA torne-se devedor contumaz, conforme definido no Capítulo III desta Lei Complementar, <mark>deverá ser excluído</mark> deste Programa.
 >
-> § 10. A exclusão do Programa OEA será feita de ofício ou por solicitação do interveniente certificado.
+> § 10. A exclusão do Programa OEA será feita <mark>de ofício ou por solicitação</mark> do interveniente certificado.
 
 > [!quote]- Texto literal: Art. 38 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 38. O pagamento diferido a que se refere o inciso III do § 1º do art. 37 desta Lei Complementar abrange os seguintes tributos, calculados de acordo com a legislação aplicável à data de ocorrência dos respectivos fatos geradores:
+> Art. 38. O pagamento diferido a que se refere o inciso III do § 1º do art. 37 desta Lei Complementar <mark>abrange os seguintes tributos</mark>, calculados de acordo com a legislação aplicável à data de ocorrência dos respectivos fatos geradores:
 >
 > I - Imposto de Importação;
 >
@@ -5620,19 +5620,19 @@ _Parágrafo único. A obrigação prevista neste artigo não abrange a prestaç�
 >
 > V - Contribuição de Intervenção no Domínio Econômico incidente sobre a importação e a comercialização de petróleo e seus derivados, gás natural e seus derivados, e álcool etílico combustível (Cide-Combustíveis); e
 >
-> VI - Taxa de Utilização do Sistema Integrado de Comércio Exterior (Siscomex).
+> VI - <mark>Taxa de Utilização do Sistema Integrado de Comércio Exterior</mark> (Siscomex).
 >
-> § 1º A RFB poderá estender o diferimento referido no caput deste artigo aos seguintes tributos e encargos:
+> § 1º A RFB <span class="g-cond">poderá estender</span> o diferimento referido no caput deste artigo aos seguintes tributos e encargos:
 >
 > I - Adicional ao Frete para Renovação da Marinha Mercante (AFRMM);
 >
 > II - Taxa de Utilização do Sistema de Controle de Arrecadação do Adicional ao Frete para Renovação da Marinha Mercante; e
 >
-> III - direitos antidumping, medidas compensatórias e salvaguardas incidentes na importação.
+> III - <mark>direitos antidumping, medidas compensatórias e salvaguardas</mark> incidentes na importação.
 >
-> § 2º O pagamento a que se refere o caput deste artigo poderá ser efetuado até o 20º (vigésimo) dia do mês subsequente ao do registro da declaração de importação ou até o dia útil imediatamente posterior.
+> § 2º O pagamento a que se refere o caput deste artigo poderá ser efetuado <span class="g-prazo">até o 20º (vigésimo) dia do mês subsequente</span> ao do registro da declaração de importação ou até o dia útil imediatamente posterior.
 >
-> § 3º Caso o OEA não efetue o pagamento dos tributos diferidos até a data estabelecida no § 2º deste artigo, fica vedado o diferimento do pagamento dos tributos para todas as declarações de importação posteriores à referida data, até que seja regularizada a situação.
+> § 3º Caso o OEA não efetue o pagamento dos tributos diferidos até a data estabelecida no § 2º deste artigo, fica <span class="g-cond">vedado o diferimento</span> do pagamento dos tributos para todas as declarações de importação posteriores à referida data, até que seja regularizada a situação.
 
 > [!info]- Ponte
 > - [[P2 - Legislação Aduaneira#Simplificação do despacho: DSI, faixas, OEA e priorização (RA, arts. 578, 579 e 579-A)]]: o OEA no Regulamento Aduaneiro e no despacho.
@@ -5697,80 +5697,80 @@ Em todas as vedações penais, deixar de ser devedor contumaz <mark>não afasta 
 >
 > I - Selo Confia, para os contribuintes admitidos no Confia;
 >
-> II - Selo Sintonia, para os contribuintes classificados no maior grau de classificação de conformidade do Sintonia; e
+> II - Selo Sintonia, para os contribuintes classificados no <mark>maior grau</mark> de classificação de conformidade do Sintonia; e
 >
 > III - Selo OEA, para os intervenientes certificados no Programa OEA.
 >
-> § 1º Os selos de que tratam os incisos I e II do caput deste artigo terão validade de 1 (um) ano e, mantidas as condições de concessão, serão renovados anualmente, por igual prazo, independentemente de solicitação.
+> § 1º Os selos de que tratam os incisos I e II do caput deste artigo terão validade de <span class="g-prazo">1 (um) ano</span> e, mantidas as condições de concessão, serão renovados anualmente, por igual prazo, <span class="g-cond">independentemente de solicitação</span>.
 >
-> § 2º O selo de que trata o inciso III do caput deste artigo terá validade de até 4 (quatro) anos e será submetido ao procedimento de revalidação.
+> § 2º O selo de que trata o inciso III do caput deste artigo terá validade de <span class="g-prazo">até 4 (quatro) anos</span> e será submetido ao <mark>procedimento de revalidação</mark>.
 >
 > § 3º O procedimento de revalidação de que trata o § 2º deste artigo: I - consiste na renovação da autorização de que trata o art. 34 desta Lei Complementar; e
 >
-> II - poderá ser antecipado, a critério da unidade da RFB competente e conforme resultado das atividades de monitoramento de que trata o art. 35 desta Lei Complementar.
+> II - <span class="g-cond">poderá ser antecipado</span>, a critério da unidade da RFB competente e conforme resultado das atividades de monitoramento de que trata o art. 35 desta Lei Complementar.
 
 > [!quote]- Texto literal: Art. 41 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 41. Os contribuintes detentores dos selos de que tratam os incisos I e II do caput do art. 40 desta Lei Complementar farão jus aos seguintes benefícios:
+> Art. 41. Os contribuintes detentores dos selos de que tratam os <mark>incisos I e II do caput do art. 40</mark> desta Lei Complementar farão jus aos seguintes benefícios:
 >
-> I - fruição do bônus de adimplência fiscal, correspondente ao desconto de 1% (um por cento) no pagamento à vista do valor devido da CSLL até a data de vencimento;
+> I - fruição do <mark>bônus de adimplência fiscal</mark>, correspondente ao desconto de <span class="g-num">1% (um por cento)</span> no pagamento à vista do valor devido da CSLL até a data de vencimento;
 >
-> II - vedação ao registro ou à averbação de arrolamento de bens e direitos em órgãos de registro, exceto nos casos de preparação de proposição de medida cautelar fiscal;
+> II - vedação ao registro ou à averbação de arrolamento de bens e direitos em órgãos de registro, <span class="g-cond">exceto</span> nos casos de preparação de proposição de medida cautelar fiscal;
 >
-> III - preferência de contratação, como critério de desempate em processos licitatórios, respeitada a preferência das microempresas e empresas de pequeno porte prevista no art. 44 da Lei Complementar nº 123, de 14 de dezembro de 2006 (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte); e
+> III - preferência de contratação, como <mark>critério de desempate</mark> em processos licitatórios, respeitada a preferência das microempresas e empresas de pequeno porte prevista no art. 44 da Lei Complementar nº 123, de 14 de dezembro de 2006 (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte); e
 >
 > IV - priorização de demandas ou pedidos efetuados perante a administração tributária federal, respeitadas as demais prioridades definidas na legislação.
 >
-> § 1º O benefício previsto no inciso I do caput deste artigo somente será concedido após, no mínimo, 12 (doze) meses de detenção dos selos.
+> § 1º O benefício previsto no inciso I do caput deste artigo somente será concedido após, no mínimo, <span class="g-prazo">12 (doze) meses</span> de detenção dos selos.
 >
-> § 2º O percentual previsto no inciso I do caput deste artigo será acrescido de 1 (um) ponto percentual para cada período adicional de 12 (doze) meses em que o contribuinte mantiver os selos referidos no caput deste artigo, até o limite de 3% (três por cento).
+> § 2º O percentual previsto no inciso I do caput deste artigo será acrescido de <span class="g-num">1 (um) ponto percentual</span> para cada período adicional de 12 (doze) meses em que o contribuinte mantiver os selos referidos no caput deste artigo, até o limite de <span class="g-num">3% (três por cento)</span>.
 >
 > § 3º O bônus de adimplência fiscal será limitado aos seguintes valores:
 >
-> I - R$ 250.000,00 (duzentos e cinquenta mil reais) anuais, no primeiro ano do benefício;
+> I - <span class="g-num">R$ 250.000,00</span> (duzentos e cinquenta mil reais) anuais, no primeiro ano do benefício;
 >
-> II - R$ 500.000,00 (quinhentos mil reais) anuais, no segundo ano do benefício;
+> II - <span class="g-num">R$ 500.000,00</span> (quinhentos mil reais) anuais, no segundo ano do benefício;
 >
-> III - R$ 1.000.000,00 (um milhão de reais) anuais, a partir do terceiro ano do benefício.
+> III - <span class="g-num">R$ 1.000.000,00</span> (um milhão de reais) anuais, a partir do terceiro ano do benefício.
 >
-> § 4º A parcela do bônus de adimplência fiscal não aproveitada em determinado período de apuração não se estenderá a períodos posteriores.
+> § 4º A parcela do bônus de adimplência fiscal não aproveitada em determinado período de apuração <span class="g-cond">não se estenderá</span> a períodos posteriores.
 >
-> § 5º O bônus de adimplência fiscal não será computado na apuração de base de cálculo de quaisquer tributos.
+> § 5º O bônus de adimplência fiscal <span class="g-cond">não será computado</span> na apuração de base de cálculo de quaisquer tributos.
 >
-> § 6º O benefício previsto no inciso I do caput deste artigo não se aplica às pessoas jurídicas tributadas pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006 (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte).
+> § 6º O benefício previsto no inciso I do caput deste artigo <span class="g-cond">não se aplica</span> às pessoas jurídicas tributadas pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (<mark>Simples Nacional</mark>), de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006 (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte).
 
 > [!quote]- Texto literal: Art. 42 e Art. 44 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 42. Os contribuintes detentores dos selos de que tratam os incisos I e II do caput do art. 40 desta Lei Complementar receberão previamente:
+> Art. 42. Os contribuintes detentores dos selos de que tratam os incisos I e II do caput do art. 40 desta Lei Complementar receberão <span class="g-cond">previamente</span>:
 >
 > I - informações e orientações acerca de indício da prática de infração à legislação tributária e aduaneira; e
 >
 > II - informação para fins de renovação das certidões de regularidade fiscal.
 >
-> § 1º Na hipótese prevista no inciso I do caput deste artigo, os contribuintes poderão optar por regularizar sua situação fiscal, sem incidência da multa de mora prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, no prazo de 60 (sessenta) dias, contado da data da ciência da inconformidade.
+> § 1º Na hipótese prevista no inciso I do caput deste artigo, os contribuintes poderão optar por regularizar sua situação fiscal, <span class="g-cond">sem incidência da multa de mora</span> prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, no prazo de <span class="g-prazo">60 (sessenta) dias</span>, contado da data da ciência da inconformidade.
 >
-> § 2º Encerrado o prazo previsto no § 1º deste artigo, as multas serão devidas desde o vencimento original do tributo, ressalvadas as disposições específicas do Confia e observada a legislação de regência.
+> § 2º Encerrado o prazo previsto no § 1º deste artigo, as multas serão <mark>devidas desde o vencimento original do tributo</mark>, ressalvadas as disposições específicas do Confia e observada a legislação de regência.
 >
-> Art. 44. O Selo Sintonia será cancelado de ofício nas hipóteses de:
+> Art. 44. O Selo Sintonia será cancelado <span class="g-cond">de ofício</span> nas hipóteses de:
 >
 > I - concessão de medida cautelar fiscal em desfavor do contribuinte;
 >
-> II - inadimplência de créditos tributários vencidos e na situação de devedor, após decorrido o prazo da intimação de cobrança;
+> II - inadimplência de créditos tributários vencidos e na situação de devedor, <mark>após decorrido o prazo da intimação de cobrança</mark>;
 >
 > III - decretação de falência ou extinção, pela liquidação, da pessoa jurídica;
 >
-> IV - situação cadastral irregular, não regularizada em 30 (trinta) dias após sua ciência;
+> IV - situação cadastral irregular, não regularizada em <span class="g-prazo">30 (trinta) dias</span> após sua ciência;
 >
-> V - enquadramento do contribuinte como devedor contumaz, conforme definido no Capítulo III desta Lei Complementar.
+> V - enquadramento do contribuinte como <mark>devedor contumaz</mark>, conforme definido no Capítulo III desta Lei Complementar.
 >
 > Parágrafo único. Da decisão que cancelar o Selo Sintonia caberá interposição de recurso nos termos da Lei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo Administrativo Federal).
 
 > [!quote]- Texto literal: Art. 57 e Art. 58 da LC 225/2026 (Planalto, PDF da inbox: LC 225-2026 (Planalto).pdf)
-> Art. 57. A União, os Estados, o Distrito Federal e os Municípios adaptarão suas respectivas legislações ao disposto nesta Lei Complementar, no prazo máximo de 1 (um) ano a partir de sua entrada em vigor.
+> Art. 57. A União, os Estados, o Distrito Federal e os Municípios adaptarão suas respectivas legislações ao disposto nesta Lei Complementar, no prazo máximo de <span class="g-prazo">1 (um) ano</span> a partir de sua entrada em vigor.
 >
 > Art. 58. Esta Lei Complementar entra em vigor:
 >
-> I - 90 (noventa) dias após a data de sua publicação, quanto à instituição dos Programas Confia e Sintonia e dos selos de conformidade de que tratam os arts. 19 a 32 e 40 a 47 desta Lei Complementar, respectivamente; e
+> I - <span class="g-prazo">90 (noventa) dias após</span> a data de sua publicação, quanto à instituição dos Programas Confia e Sintonia e dos selos de conformidade de que tratam os arts. 19 a 32 e 40 a 47 desta Lei Complementar, respectivamente; e
 >
-> II - na data de sua publicação, quanto aos demais dispositivos.
+> II - <span class="g-prazo">na data de sua publicação</span>, quanto aos demais dispositivos.
 
 > [!info]- Ponte
 > - [[P1 - Penal#Extinção da punibilidade, parcelamento e devedor contumaz]]: o quadro das alterações penais (arts. 48 a 53).
@@ -5832,11 +5832,11 @@ Os prazos são contados em <mark>dias úteis</mark>, excluindo o dia de início 
 > **O erro clássico:** aplicar uma regra do regime do IBS (prazo em dobro, CGIBS, Câmara Superior) a um PAF comum de ISS ou IPTU, ou vice-versa — cada um usa a sua lei complementar, mesmo quando o número do prazo coincide.
 
 > [!quote]- Texto literal: Art. 208-A, §1º, e Art. 208-D, §§3º e 5º (L. 5.172/1966, incluído pela LC 236/2026, p. 2-3)
-> Art. 208-A [...] § 1º No contencioso administrativo fiscal, os entes federativos com mais de 100.000 (cem mil) habitantes residentes deverão assegurar aos contribuintes o duplo grau de jurisdição, nos termos da legislação específica.
+> Art. 208-A [...] § 1º No contencioso administrativo fiscal, os entes federativos com <span class="g-num">mais de 100.000 (cem mil) habitantes</span> residentes deverão assegurar aos contribuintes o <mark>duplo grau de jurisdição</mark>, nos termos da legislação específica.
 >
-> Art. 208-D [...] § 3º Os prazos serão contados em dias úteis, excluindo-se o dia do início e incluindo-se o do vencimento.
+> Art. 208-D [...] § 3º Os prazos serão contados em <span class="g-prazo">dias úteis</span>, excluindo-se o dia do início e incluindo-se o do vencimento.
 >
-> § 5º Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive.
+> § 5º Suspende-se o curso do prazo processual nos dias compreendidos entre <span class="g-prazo">20 de dezembro e 20 de janeiro</span>, inclusive.
 
 > [!example]- Prova anterior: IBAM 2026 · Bragança Paulista · Q37 (gab. C · oficial)
 > **Trecho usado:** "a impugnação tempestiva instaura o contencioso e suspende a exigibilidade do crédito imediatamente (art. 151, III, do próprio CTN)."
@@ -5905,20 +5905,20 @@ O texto abaixo é o vigente, já com a <mark>LC 227/2026</mark>. Artigo por arti
 
 > [!quote]- Texto literal: Decreto 70.235/1972, arts. 5º, 5º-A, 5º-B, 14, 15, 17 e 33 (Planalto, redação da LC 227/2026)
 > Art. 5º Na contagem dos prazos previstos neste Decreto:
-> I - serão considerados os dias corridos, salvo se houver disposição em contrário; e
-> II - será excluído da contagem o dia do início e incluído o dia do vencimento.
+> I - serão considerados os <span class="g-prazo">dias corridos</span>, <span class="g-cond">salvo</span> se houver disposição em contrário; e
+> II - será <mark>excluído da contagem o dia do início</mark> e incluído o dia do vencimento.
 >
-> Art. 5º-A. Suspende-se o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive.
+> Art. 5º-A. Suspende-se o curso do prazo processual nos dias compreendidos entre <span class="g-prazo">20 de dezembro e 20 de janeiro</span>, inclusive.
 >
-> Art. 5º-B. Se não houver prazo expressamente previsto neste Decreto, será de 10 (dez) dias úteis o prazo para a realização de ato a cargo do sujeito passivo ou da Fazenda Pública.
+> Art. 5º-B. Se não houver prazo expressamente previsto neste Decreto, será de <span class="g-prazo">10 (dez) dias úteis</span> o prazo para a realização de ato a cargo do sujeito passivo ou da Fazenda Pública.
 >
-> Art. 14. A impugnação da exigência instaura a fase litigiosa do procedimento.
+> Art. 14. A impugnação da exigência <mark>instaura a fase litigiosa</mark> do procedimento.
 >
-> Art. 15. A impugnação, formalizada por escrito e instruída com os documentos em que se fundamentar, será apresentada ao órgão preparador no prazo de 20 (vinte) dias úteis, contado da data em que for feita a intimação da exigência.
+> Art. 15. A impugnação, formalizada por escrito e instruída com os documentos em que se fundamentar, será apresentada <mark>ao órgão preparador</mark> no prazo de <span class="g-prazo">20 (vinte) dias úteis</span>, contado da data em que for feita a intimação da exigência.
 >
-> Art. 17. Considerar-se-á não impugnada a matéria que não tenha sido expressamente contestada pelo impugnante.
+> Art. 17. Considerar-se-á não impugnada a matéria que não tenha sido <span class="g-cond">expressamente</span> contestada pelo impugnante.
 >
-> Art. 33. Da decisão caberá recurso voluntário, total ou parcial, com efeito suspensivo, dentro dos 20 (vinte) dias úteis seguintes à ciência da decisão.
+> Art. 33. Da decisão caberá recurso voluntário, total ou parcial, <span class="g-cond">com efeito suspensivo</span>, dentro dos <span class="g-prazo">20 (vinte) dias úteis</span> seguintes à ciência da decisão.
 
 > [!tip]- Lupa: quais prazos são em dias úteis
 > **A ideia em uma frase:** a regra é dia corrido; dia útil só onde o Decreto escreve.
@@ -5951,11 +5951,11 @@ O texto abaixo é o vigente, já com a <mark>LC 227/2026</mark>. Artigo por arti
 > **O erro clássico:** inverter a regra (incluir o dia do começo e excluir o do vencimento) ou trocar "contínuos" por dias úteis. A alternativa C da Q122 (LC 227) tinha essa forma: "dias corridos, incluindo-se o dia da intimação, e excluindo-se o dia do vencimento".
 
 > [!quote]- Texto literal: CTN, arts. 209, 210 e 212 (Planalto, vigente)
-> Art. 209. A expressão "Fazenda Pública", quando empregada nesta Lei sem qualificação, abrange a Fazenda Pública da União, dos Estados, do Distrito Federal e dos Municípios.
+> Art. 209. A expressão "Fazenda Pública", quando empregada nesta Lei <span class="g-cond">sem qualificação</span>, abrange a Fazenda Pública da União, dos Estados, do Distrito Federal e dos Municípios.
 >
-> Art. 210. Os prazos fixados nesta Lei ou legislação tributária serão contínuos, excluindo-se na sua contagem o dia de início e incluindo-se o de vencimento.
+> Art. 210. Os prazos fixados nesta Lei ou legislação tributária serão <mark>contínuos</mark>, excluindo-se na sua contagem o dia de início e incluindo-se o de vencimento.
 >
-> Parágrafo único. Os prazos só se iniciam ou vencem em dia de expediente normal na repartição em que corra o processo ou deva ser praticado o ato.
+> Parágrafo único. Os prazos <span class="g-cond">só</span> se iniciam ou vencem em <mark>dia de expediente normal</mark> na repartição em que corra o processo ou deva ser praticado o ato.
 >
 > Art. 212. Os Poderes Executivos federal, estaduais e municipais expedirão, por decreto, dentro de 90 (noventa) dias da entrada em vigor desta Lei, a consolidação, em texto único, da legislação vigente, relativa a cada um dos tributos, repetindo-se esta providência até o dia 31 de janeiro de cada ano.
 
@@ -6015,7 +6015,7 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 > [!quote]- Texto literal: Art. 37, XXII (CF/88, ed. Senado 2026, p. 35)
 > [...]
 >
-> XXII – as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, atividades essenciais ao funcionamento do Estado, exercidas por servidores de carreiras específicas, terão recursos prioritários para a realização de suas atividades e atuarão de forma integrada, inclusive com o compartilhamento de cadastros e de informações fiscais, na forma da lei ou convênio.
+> XXII – as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, <mark>atividades essenciais ao funcionamento do Estado</mark>, exercidas por servidores de carreiras específicas, terão recursos <span class="g-cond">prioritários</span> para a realização de suas atividades e atuarão de forma integrada, inclusive com o compartilhamento de cadastros e de informações fiscais, na forma da lei ou convênio.
 
 > [!example]- Prova anterior: FCC 2026 · ISS Manaus (Gerais) · Q35 (gab. B · preliminar)
 > **Trecho usado:** "As administrações tributárias da União, dos Estados, do DF e dos Municípios são atividades essenciais ao funcionamento do Estado, exercidas por servidores de carreiras específicas.…"
@@ -6082,54 +6082,54 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 
 > [!quote]- Texto literal: CF/88, Art. 159, I, "a" a "f" (Planalto — redação dada pela EC nº 132/2023 e EC nº 112/2021)
 > Art. 159. A União entregará:
-> I - do produto da arrecadação dos impostos sobre renda e proventos de qualquer natureza e sobre produtos industrializados e do imposto previsto no art. 153, VIII, 50% (cinquenta por cento), da seguinte forma:
-> a) vinte e um inteiros e cinco décimos por cento ao Fundo de Participação dos Estados e do Distrito Federal;
-> b) vinte e dois inteiros e cinco décimos por cento ao Fundo de Participação dos Municípios;
-> c) três por cento, para aplicação em programas de financiamento ao setor produtivo das Regiões Norte, Nordeste e Centro-Oeste, através de suas instituições financeiras de caráter regional, de acordo com os planos regionais de desenvolvimento, ficando assegurada ao semi-árido do Nordeste a metade dos recursos destinados à Região, na forma que a lei estabelecer;
-> d) um por cento ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de dezembro de cada ano;
-> e) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de julho de cada ano;
-> f) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de setembro de cada ano. (Incluída pela EC nº 112/2021)
+> I - do produto da arrecadação dos impostos sobre renda e proventos de qualquer natureza e sobre produtos industrializados e do imposto previsto no art. 153, VIII, <span class="g-num">50% (cinquenta por cento)</span>, da seguinte forma:
+> a) <span class="g-num">vinte e um inteiros e cinco décimos por cento</span> ao Fundo de Participação dos Estados e do Distrito Federal;
+> b) <span class="g-num">vinte e dois inteiros e cinco décimos por cento</span> ao Fundo de Participação dos Municípios;
+> c) <span class="g-num">três por cento</span>, para aplicação em programas de financiamento ao setor produtivo das Regiões Norte, Nordeste e Centro-Oeste, através de suas instituições financeiras de caráter regional, de acordo com os planos regionais de desenvolvimento, ficando assegurada ao semi-árido do Nordeste a metade dos recursos destinados à Região, na forma que a lei estabelecer;
+> d) <span class="g-num">um por cento</span> ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de <span class="g-prazo">dezembro</span> de cada ano;
+> e) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de <span class="g-prazo">julho</span> de cada ano;
+> f) 1% (um por cento) ao Fundo de Participação dos Municípios, que será entregue no primeiro decêndio do mês de <span class="g-prazo">setembro</span> de cada ano. (Incluída pela EC nº 112/2021)
 
 > [!quote]- Texto literal: Art. 158, caput e § 1º (CF/88, ed. Senado 2026, p. 100)
 > Art. 158. Pertencem aos Municípios:
 >
-> I – o produto da arrecadação do imposto da União sobre renda e proventos de qualquer natureza, incidente na fonte, sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e pelas fundações que instituírem e mantiverem;
+> I – o produto da arrecadação do imposto da União sobre renda e proventos de qualquer natureza, <mark>incidente na fonte</mark>, sobre rendimentos pagos, a qualquer título, por eles, suas autarquias e pelas fundações que instituírem e mantiverem;
 >
-> II – cinquenta por cento do produto da arrecadação do imposto da União sobre a propriedade territorial rural, relativamente aos imóveis neles situados, cabendo a totalidade na hipótese da opção a que se refere o art. 153, § 4º, III;
+> II – <span class="g-num">cinquenta por cento</span> do produto da arrecadação do imposto da União sobre a propriedade territorial rural, relativamente aos imóveis neles situados, <mark>cabendo a totalidade</mark> na hipótese da opção a que se refere o art. 153, § 4º, III;
 >
-> III – 50% (cinquenta por cento) do produto da arrecadação do imposto do Estado sobre a propriedade de veículos automotores licenciados em seus territórios e, em relação a veículos aquáticos e aéreos, cujos proprietários sejam domiciliados em seus territórios;
+> III – <span class="g-num">50% (cinquenta por cento)</span> do produto da arrecadação do imposto do Estado sobre a propriedade de veículos automotores licenciados em seus territórios e, em relação a veículos aquáticos e aéreos, cujos proprietários sejam domiciliados em seus territórios;
 >
-> IV – 25% (vinte e cinco por cento):
+> IV – <span class="g-num">25% (vinte e cinco por cento)</span>:
 >
 > a) do produto da arrecadação do imposto do Estado sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação;
 >
-> b) do produto da arrecadação do imposto previsto no art. 156-A distribuída aos Estados.
+> b) do produto da arrecadação do imposto previsto no <mark>art. 156-A distribuída aos Estados</mark>.
 >
 > § 1º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, “a”, serão creditadas conforme os seguintes critérios:
 >
-> I – 65% (sessenta e cinco por cento), no mínimo, na proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços, realizadas em seus territórios;
+> I – <span class="g-num">65% (sessenta e cinco por cento)</span>, <span class="g-cond">no mínimo</span>, na proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços, realizadas em seus territórios;
 >
-> II – até 35% (trinta e cinco por cento), de acordo com o que dispuser lei estadual, observada, obrigatoriamente, a distribuição de, no mínimo, 10 (dez) pontos percentuais com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos.
+> II – <span class="g-num">até 35% (trinta e cinco por cento)</span>, de acordo com o que dispuser lei estadual, observada, obrigatoriamente, a distribuição de, no mínimo, <span class="g-num">10 (dez) pontos percentuais</span> com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos.
 
 > [!quote]- Texto literal: Art. 159, caput, inciso III e §§ 1º a 4º (CF/88, ed. Senado 2026, p. 101–102)
 > Art. 159. A União entregará:
 >
 > [...]
 >
-> III – do produto da arrecadação da contribuição de intervenção no domínio econômico prevista no art. 177, § 4º, 29% (vinte e nove por cento) para os Estados e o Distrito Federal, distribuídos na forma da lei, observadas as destinações a que se referem as alíneas “c” e “d” do inciso II do referido parágrafo.
+> III – do produto da arrecadação da contribuição de intervenção no domínio econômico prevista no art. 177, § 4º, <span class="g-num">29% (vinte e nove por cento)</span> para os Estados e o Distrito Federal, distribuídos na forma da lei, observadas as destinações a que se referem as alíneas “c” e “d” do inciso II do referido parágrafo.
 >
-> § 1º Para efeito de cálculo da entrega a ser efetuada de acordo com o previsto no inciso I, excluir-se-á a parcela da arrecadação do imposto de renda e proventos de qualquer natureza pertencente aos Estados, ao Distrito Federal e aos Municípios, nos termos do disposto nos arts. 157, I, e 158, I.
+> § 1º Para efeito de cálculo da entrega a ser efetuada de acordo com o previsto no inciso I, <span class="g-cond">excluir-se-á</span> a parcela da arrecadação do imposto de renda e proventos de qualquer natureza pertencente aos Estados, ao Distrito Federal e aos Municípios, nos termos do disposto nos arts. 157, I, e 158, I.
 >
-> § 2º A nenhuma unidade federada poderá ser destinada parcela superior a vinte por cento do montante a que se refere o inciso II, devendo o eventual excedente ser distribuído entre os demais participantes, mantido, em relação a esses, o critério de partilha nele estabelecido.
+> § 2º A nenhuma unidade federada poderá ser destinada parcela superior a <span class="g-num">vinte por cento</span> do montante a que se refere o inciso II, devendo o eventual excedente ser distribuído entre os demais participantes, mantido, em relação a esses, o critério de partilha nele estabelecido.
 >
-> § 3º Os Estados entregarão aos respectivos Municípios 25% (vinte e cinco por cento) dos recursos que receberem nos termos do inciso II do caput deste artigo, observados os critérios estabelecidos no art. 158, § 1º, para a parcela relativa ao imposto sobre produtos industrializados, e no art. 158, § 2º, para a parcela relativa ao imposto previsto no art. 153, VIII.
+> § 3º Os Estados entregarão aos respectivos Municípios <span class="g-num">25% (vinte e cinco por cento)</span> dos recursos que receberem nos termos do inciso II do caput deste artigo, observados os critérios estabelecidos no art. 158, § 1º, para a parcela relativa ao imposto sobre produtos industrializados, e no art. 158, § 2º, para a parcela relativa ao imposto previsto no art. 153, VIII.
 >
-> § 4º Do montante de recursos de que trata o inciso III que cabe a cada Estado, vinte e cinco por cento serão destinados aos seus Municípios, na forma da lei a que se refere o mencionado inciso.
+> § 4º Do montante de recursos de que trata o inciso III que cabe a cada Estado, <span class="g-num">vinte e cinco por cento</span> serão destinados aos seus Municípios, na forma da lei a que se refere o mencionado inciso.
 >
 > (Os incisos I e II não aparecem nesta citação: o I está no "Texto literal: CF/88, Art. 159, I" acima e o II, em Reforma Tributária.)
 
 > [!quote]- Texto literal: Art. 159-A (CF/88, ed. Senado 2026, p. 102)
-> Art. 159-A. Fica instituído o Fundo Nacional de Desenvolvimento Regional, com o objetivo de reduzir as desigualdades regionais e sociais, nos termos do art. 3º, III, mediante a entrega de recursos da União aos Estados e ao Distrito Federal para:
+> Art. 159-A. Fica instituído o Fundo Nacional de Desenvolvimento Regional, com o objetivo de <mark>reduzir as desigualdades regionais e sociais</mark>, nos termos do art. 3º, III, mediante a entrega de recursos da União aos Estados e ao Distrito Federal para:
 >
 > I – realização de estudos, projetos e obras de infraestrutura;
 >
@@ -6137,50 +6137,50 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 >
 > III – promoção de ações com vistas ao desenvolvimento científico e tecnológico e à inovação.
 >
-> § 1º É vedada a retenção ou qualquer restrição ao recebimento dos recursos de que trata o caput.
+> § 1º É <span class="g-cond">vedada</span> a retenção ou qualquer restrição ao recebimento dos recursos de que trata o caput.
 >
-> § 2º Na aplicação dos recursos de que trata o caput, os Estados e o Distrito Federal priorizarão projetos que prevejam ações de sustentabilidade ambiental e redução das emissões de carbono.
+> § 2º Na aplicação dos recursos de que trata o caput, os Estados e o Distrito Federal <span class="g-cond">priorizarão</span> projetos que prevejam ações de sustentabilidade ambiental e redução das emissões de carbono.
 >
-> § 3º Observado o disposto neste artigo, caberá aos Estados e ao Distrito Federal a decisão quanto à aplicação dos recursos de que trata o caput.
+> § 3º Observado o disposto neste artigo, caberá <span class="g-comp">aos Estados e ao Distrito Federal</span> a decisão quanto à aplicação dos recursos de que trata o caput.
 >
 > § 4º Os recursos de que trata o caput serão entregues aos Estados e ao Distrito Federal de acordo com coeficientes individuais de participação, calculados com base nos seguintes indicadores e com os seguintes pesos:
 >
-> I – população do Estado ou do Distrito Federal, com peso de 30% (trinta por cento);
+> I – população do Estado ou do Distrito Federal, com peso de <span class="g-num">30% (trinta por cento)</span>;
 >
-> II – coeficiente individual de participação do Estado ou do Distrito Federal nos recursos de que trata o art. 159, I, “a”, da Constituição Federal, com peso de 70% (setenta por cento).
+> II – coeficiente individual de participação do Estado ou do Distrito Federal nos recursos de que trata o art. 159, I, “a”, da Constituição Federal, com peso de <span class="g-num">70% (setenta por cento)</span>.
 >
-> § 5º O Tribunal de Contas da União será o órgão responsável por regulamentar e calcular os coeficientes individuais de participação de que trata o § 4º.
+> § 5º O <span class="g-comp">Tribunal de Contas da União</span> será o órgão responsável por regulamentar e calcular os coeficientes individuais de participação de que trata o § 4º.
 
 > [!quote]- Texto literal: Art. 160, § 2º, e Art. 161 (CF/88, ed. Senado 2026, p. 102)
-> § 2º Os contratos, os acordos, os ajustes, os convênios, os parcelamentos ou as renegociações de débitos de qualquer espécie, inclusive tributários, firmados pela União com os entes federativos conterão cláusulas para autorizar a dedução dos valores devidos dos montantes a serem repassados relacionados às respectivas cotas nos Fundos de Participação ou aos precatórios federais.
+> § 2º Os contratos, os acordos, os ajustes, os convênios, os parcelamentos ou as renegociações de débitos de qualquer espécie, inclusive tributários, firmados pela União com os entes federativos conterão cláusulas para <mark>autorizar a dedução dos valores devidos</mark> dos montantes a serem repassados relacionados às respectivas cotas nos Fundos de Participação ou aos precatórios federais.
 >
 > [...]
 >
-> Art. 161. Cabe à lei complementar:
+> Art. 161. Cabe à <span class="g-comp">lei complementar</span>:
 >
-> I – definir valor adicionado para fins do disposto no art. 158, § 1º, I;
+> I – <mark>definir valor adicionado</mark> para fins do disposto no art. 158, § 1º, I;
 >
-> II – estabelecer normas sobre a entrega dos recursos de que trata o art. 159, especialmente sobre os critérios de rateio dos fundos previstos em seu inciso I, objetivando promover o equilíbrio socioeconômico entre Estados e entre Municípios;
+> II – estabelecer normas sobre a entrega dos recursos de que trata o art. 159, especialmente sobre os <mark>critérios de rateio dos fundos</mark> previstos em seu inciso I, objetivando promover o equilíbrio socioeconômico entre Estados e entre Municípios;
 >
 > III – dispor sobre o acompanhamento, pelos beneficiários, do cálculo das quotas e da liberação das participações previstas nos arts. 157, 158 e 159.
 >
-> Parágrafo único. O Tribunal de Contas da União efetuará o cálculo das quotas referentes aos fundos de participação a que alude o inciso II.
+> Parágrafo único. O <span class="g-comp">Tribunal de Contas da União</span> efetuará o cálculo das quotas referentes aos fundos de participação a que alude o inciso II.
 
 > [!quote]- Texto literal: Art. 167, § 4º (CF/88, ed. Senado 2026, p. 109)
-> § 4º É permitida a vinculação das receitas a que se referem os arts. 155, 156, 156-A, 157, 158 e as alíneas “a”, “b”, “d”, “e” e “f” do inciso I e o inciso II do caput do art. 159 desta Constituição para pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia.
+> § 4º É <span class="g-cond">permitida</span> a vinculação das receitas a que se referem os arts. 155, 156, 156-A, 157, 158 e as alíneas “a”, “b”, “d”, “e” e “f” do inciso I e o inciso II do caput do art. 159 desta Constituição para <mark>pagamento de débitos com a União</mark> e para prestar-lhe garantia ou contragarantia.
 
 > [!quote]- Texto literal: ADCT, Art. 76, caput e §§ 1º a 5º (CF/88, ed. Senado 2026, p. 163–164)
-> Art. 76. São desvinculados de órgão, fundo ou despesa, até 31 de dezembro de 2032, 30% (trinta por cento) da arrecadação da União relativa às contribuições sociais, sem prejuízo do pagamento das despesas do Regime Geral de Previdência Social, às contribuições de intervenção no domínio econômico, às taxas e às receitas patrimoniais, já instituídas ou que vierem a ser criadas até a referida data.
+> Art. 76. São <mark>desvinculados de órgão, fundo ou despesa</mark>, <span class="g-prazo">até 31 de dezembro de 2032</span>, <span class="g-num">30% (trinta por cento)</span> da arrecadação da União relativa às contribuições sociais, sem prejuízo do pagamento das despesas do Regime Geral de Previdência Social, às contribuições de intervenção no domínio econômico, às taxas e às receitas patrimoniais, já instituídas ou que vierem a ser criadas até a referida data.
 >
 > § 1º (Revogado)
 >
-> § 2º Excetua-se da desvinculação de que trata o caput a arrecadação da contribuição social do salário-educação a que se refere o § 5º do art. 212 da Constituição Federal.
+> § 2º <span class="g-cond">Excetua-se</span> da desvinculação de que trata o caput a arrecadação da contribuição social do <mark>salário-educação</mark> a que se refere o § 5º do art. 212 da Constituição Federal.
 >
 > § 3º (Revogado)
 >
-> § 4º A desvinculação de que trata o caput não se aplica às receitas das contribuições sociais destinadas ao custeio da seguridade social.
+> § 4º A desvinculação de que trata o caput <span class="g-cond">não se aplica</span> às receitas das contribuições sociais destinadas ao <mark>custeio da seguridade social</mark>.
 >
-> § 5º A desvinculação de que trata o caput deste artigo não opera efeitos sobre recursos que, por expressa disposição em norma constitucional ou legal, devam ser transferidos a Estados, ao Distrito Federal e a Municípios.
+> § 5º A desvinculação de que trata o caput deste artigo <span class="g-cond">não opera efeitos</span> sobre recursos que, por expressa disposição em norma constitucional ou legal, devam ser transferidos a Estados, ao Distrito Federal e a Municípios.
 >
 > (* NE do Senado, rodapé da p. 163: ver ADI nº 2.031.)
 
@@ -6230,7 +6230,7 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 **IRRF 100% (arts. 157, I / 158, I):** pertence ao ente (E/DF/M) e suas autarquias/fundações o IRRF sobre rendimentos que pagarem. ⚠️ **Tema 1130:** "rendimentos pagos" alcança também <mark>PJ contratada</mark> para bens/serviços; **Súm. 447/STJ + Tema 193:** E/DF são partes legítimas na restituição. *(Resumo Repartição, p. 8–9)*
 
 > [!quote]- Texto literal: Tema 1130, tese (Resumo Repartição, p. 8)
-> Pertence ao Município, aos Estados e ao Distrito Federal a titularidade das receitas arrecadadas a título de imposto de renda retido na fonte incidente sobre valores pagos por eles, suas autarquias e fundações a pessoas físicas ou jurídicas contratadas para a prestação de bens ou serviços, conforme disposto nos arts. 158, I, e 157, I, da Constituição Federal.
+> Pertence ao Município, aos Estados e ao Distrito Federal a <mark>titularidade das receitas</mark> arrecadadas a título de imposto de renda retido na fonte incidente sobre valores pagos por eles, suas autarquias e fundações a pessoas físicas ou jurídicas contratadas para a <span class="g-cond">prestação de bens ou serviços</span>, conforme disposto nos arts. 158, I, e 157, I, da Constituição Federal.
 
 **ICMS — EC 108/2020:** a parcela dos Municípios passou de 75/25 para <mark>65% (valor adicionado) / 35% (lei estadual)</mark>, com <mark>mínimo de 10 pontos</mark> por indicadores de educação. ⚠️ a banca troca 65/35 por 75/25. **Tema 1172:** o diferimento/postergação de ICMS (FOMENTAR/PRODUZIR) <mark>não viola</mark> o art. 158, IV, se preservado o repasse no ingresso efetivo. **Tema 653:** é constitucional a União conceder incentivos de IR/IPI mesmo reduzindo o FPE/FPM. *(Resumo Repartição, p. 12–14)*
 
@@ -6238,8 +6238,8 @@ As administrações tributárias da União, dos Estados, do DF e dos Municípios
 
 > [!quote]- Texto literal: CTN, art. 91 (Resumo Repartição, p. 14)
 > Art. 91. Do Fundo de Participação dos Municípios a que se refere o art. 86, serão atribuídos:
-> I – 10% (dez por cento) aos Municípios das Capitais dos Estados;
-> II – 90% (noventa por cento) aos demais Municípios do País.
+> I – <span class="g-num">10% (dez por cento)</span> aos Municípios das Capitais dos Estados;
+> II – <span class="g-num">90% (noventa por cento)</span> aos demais Municípios do País.
 
 > [!example]- Prova anterior: FGV 2025 · CAGE-RS (Tarde) · Q64 (gab. D · oficial, definitivo)
 > **Trecho usado:** "Repartição direta × indireta: sempre do ente maior para o menor; a União não recebe; o DF não reparte (art. 32 — não se divide…"
@@ -6288,37 +6288,37 @@ A questão não está perguntando quem pode criar tributo, mas para que serve a 
 ⚠️ O § 1º cita só as alíquotas (não a base de cálculo) e só os incisos I, II, IV e V: o IR (inciso III) não está na lista. *(p. 91)*
 
 > [!quote]- Texto literal: Art. 153, §§ 1º a 5º (CF/88, ed. Senado 2026, p. 91)
-> § 1º É facultado ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, alterar as alíquotas dos impostos enumerados nos incisos I, II, IV e V.
+> § 1º É <span class="g-cond">facultado</span> ao Poder Executivo, atendidas as condições e os limites estabelecidos em lei, <mark>alterar as alíquotas</mark> dos impostos enumerados nos incisos I, II, IV e V.
 >
 > § 2º O imposto previsto no inciso III:
 >
-> I – será informado pelos critérios da generalidade, da universalidade e da progressividade, na forma da lei;
+> I – será informado pelos critérios da <mark>generalidade, da universalidade e da progressividade</mark>, na forma da lei;
 >
 > II – (Revogado).
 >
 > § 3º O imposto previsto no inciso IV:
 >
-> I – será seletivo, em função da essencialidade do produto;
+> I – será <mark>seletivo, em função da essencialidade</mark> do produto;
 >
-> II – será não cumulativo, compensando-se o que for devido em cada operação com o montante cobrado nas anteriores;
+> II – será <mark>não cumulativo</mark>, compensando-se o que for devido em cada operação com o montante cobrado nas anteriores;
 >
-> III – não incidirá sobre produtos industrializados destinados ao exterior;
+> III – <span class="g-cond">não incidirá</span> sobre produtos industrializados destinados ao exterior;
 >
-> IV – terá reduzido seu impacto sobre a aquisição de bens de capital pelo contribuinte do imposto, na forma da lei.
+> IV – terá reduzido seu impacto sobre a <mark>aquisição de bens de capital</mark> pelo contribuinte do imposto, na forma da lei.
 >
 > § 4º O imposto previsto no inciso VI do caput:
 >
-> I – será progressivo e terá suas alíquotas fixadas de forma a desestimular a manutenção de propriedades improdutivas;
+> I – será progressivo e terá suas alíquotas fixadas de forma a <mark>desestimular a manutenção de propriedades improdutivas</mark>;
 >
-> II – não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel;
+> II – não incidirá sobre <mark>pequenas glebas rurais</mark>, definidas em lei, quando as explore o proprietário que não possua outro imóvel;
 >
-> III – será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal.
+> III – será fiscalizado e cobrado pelos <span class="g-comp">Municípios que assim optarem</span>, na forma da lei, <span class="g-cond">desde que</span> não implique redução do imposto ou qualquer outra forma de renúncia fiscal.
 >
-> § 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do caput deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos:
+> § 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se <span class="g-cond">exclusivamente</span> à incidência do imposto de que trata o inciso V do caput deste artigo, <mark>devido na operação de origem</mark>; a alíquota mínima será de <span class="g-num">um por cento</span>, assegurada a transferência do montante da arrecadação nos seguintes termos:
 >
-> I – trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;
+> I – <span class="g-num">trinta por cento</span> para o Estado, o Distrito Federal ou o Território, conforme a origem;
 >
-> II – setenta por cento para o Município de origem.
+> II – <span class="g-num">setenta por cento</span> para o Município de origem.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Alíquotas × base de cálculo — II, IE, IPI e IOF (arts. 21, 26, 65 × CF 153, §1º)]]: o CTN comparado ao § 1º, com a regra de que o Executivo altera só as alíquotas.
@@ -6403,13 +6403,13 @@ Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos pr
 **ITR** — competência da União. Fato gerador: propriedade, domínio útil ou posse de imóvel **por natureza fora da zona urbana**. Base de cálculo: **valor fundiário** (preço da **terra nua**, sem construções, plantações ou benfeitorias). Contribuinte: proprietário, titular do domínio útil ou possuidor.
 
 > [!quote]- Texto literal: Art. 43 (CTN Guruja, p. 23) · conferido no Planalto (07/12/2026)
-> Art. 43 O imposto, de competência da União, sobre a renda e proventos de qualquer natureza tem como fato gerador a aquisição da disponibilidade econômica ou jurídica:
-> I - de renda, assim entendido o produto do capital, do trabalho ou da combinação de ambos;
-> II - de proventos de qualquer natureza, assim entendidos os acréscimos patrimoniais não compreendidos no inciso anterior.
+> Art. 43 O imposto, de competência da União, sobre a renda e proventos de qualquer natureza tem como fato gerador a <mark>aquisição da disponibilidade econômica ou jurídica</mark>:
+> I - de renda, assim entendido o <mark>produto do capital, do trabalho</mark> ou da combinação de ambos;
+> II - de proventos de qualquer natureza, assim entendidos os <mark>acréscimos patrimoniais</mark> não compreendidos no inciso anterior.
 >
-> § 1º A incidência do imposto independe da denominação da receita ou do rendimento, da localização, condição jurídica ou nacionalidade da fonte, da origem e da forma de percepção.
+> § 1º A incidência do imposto <span class="g-cond">independe</span> da denominação da receita ou do rendimento, da localização, condição jurídica ou nacionalidade da fonte, da origem e da forma de percepção.
 >
-> § 2º Na hipótese de receita ou de rendimento oriundos do exterior, a lei estabelecerá as condições e o momento em que se dará sua disponibilidade, para fins de incidência do imposto referido neste artigo.
+> § 2º Na hipótese de receita ou de rendimento oriundos do exterior, a lei estabelecerá as condições e o <mark>momento em que se dará sua disponibilidade</mark>, para fins de incidência do imposto referido neste artigo.
 
 *(CTN comentado, Guruja, p. 23)*
 
@@ -6428,8 +6428,8 @@ Base de cálculo: **montante, real, arbitrado ou presumido**, da renda ou dos pr
 **ITR:** imunidade de <mark>pequenas glebas</mark> (Lei 9.393/96, art. 2º: 100 ha Amazônia Ocidental/Pantanal; 50 ha Polígono das Secas/Amazônia Oriental; 30 ha demais); ⚠️ imóvel em zona urbana com <mark>destinação rural</mark> paga <mark>ITR</mark>, não IPTU (DL 57/66, art. 15); Município optante <mark>fiscaliza e cobra</mark> (100%) × não optante (50%, art. 158, II); alíquotas <mark>progressivas</mark> e sujeitas à anterioridade + noventena; imóvel <mark>invadido</mark> não paga (REsp 1.144.982). *(Resumo Impostos da União, p. 34–39)*
 
 > [!quote]- Texto literal: Súmula STJ 671 e Súmula Vinculante 58 (Resumo Impostos da União, p. 24)
-> Súmula 671/STJ: Não incide o IPI quando sobrevém furto ou roubo do produto industrializado após sua saída do estabelecimento industrial ou equiparado e antes de sua entrega ao adquirente.
-> Súmula Vinculante 58: Inexiste direito a crédito presumido de IPI relativamente à entrada de insumos isentos, sujeitos à alíquota zero ou não tributáveis, o que não contraria o princípio da não cumulatividade.
+> Súmula 671/STJ: <span class="g-cond">Não incide</span> o IPI quando sobrevém <mark>furto ou roubo do produto industrializado</mark> após sua saída do estabelecimento industrial ou equiparado e antes de sua entrega ao adquirente.
+> Súmula Vinculante 58: <mark>Inexiste direito a crédito presumido de IPI</mark> relativamente à entrada de insumos isentos, sujeitos à alíquota zero ou não tributáveis, o que não contraria o princípio da não cumulatividade.
 
 > [!example]- Prova anterior: FGV 2023 · RFB Analista (Específicos) · Q1 (gab. D · oficial)
 > **Trecho usado:** "a alteração de alíquota pode ser outorgada à CAMEX (RE 570.680)"
@@ -6554,16 +6554,16 @@ Legitimidade ativa: o locatário não é contribuinte nem responsável pelo IPTU
 > Súmula STJ 626. A incidência do IPTU sobre imóvel situado em área considerada pela lei local como urbanizável ou de expansão urbana <mark style="background:#fff88f">não está condicionada à existência dos melhoramentos</mark> elencados no art. 32, § 1º, do CTN.
 
 > [!quote]- Texto literal: Art. 156, § 1º-A (CF/88, ed. Senado 2026, p. 95)
-> § 1º-A. O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea “b” do inciso VI do caput do art. 150 desta Constituição sejam apenas locatárias do bem imóvel.
+> § 1º-A. O imposto previsto no inciso I do caput deste artigo não incide sobre <mark>templos de qualquer culto</mark>, <span class="g-cond">ainda que</span> as entidades abrangidas pela imunidade de que trata a alínea “b” do inciso VI do caput do art. 150 desta Constituição sejam apenas locatárias do bem imóvel.
 
 > [!quote]- Texto literal: Art. 182, § 4º (CF/88, ed. Senado 2026, p. 117)
-> § 4º É facultado ao Poder Público municipal, mediante lei específica para área incluída no plano diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, subutilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente, de:
+> § 4º É <span class="g-cond">facultado</span> ao Poder Público municipal, mediante <mark>lei específica para área incluída no plano diretor</mark>, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, subutilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente, de:
 >
-> I – parcelamento ou edificação compulsórios;
+> I – <mark>parcelamento ou edificação compulsórios</mark>;
 >
-> II – imposto sobre a propriedade predial e territorial urbana progressivo no tempo;
+> II – imposto sobre a propriedade predial e territorial urbana <mark>progressivo no tempo</mark>;
 >
-> III – desapropriação com pagamento mediante títulos da dívida pública de emissão previamente aprovada pelo Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais e sucessivas, assegurados o valor real da indenização e os juros legais.
+> III – <mark>desapropriação</mark> com pagamento mediante títulos da dívida pública de emissão previamente aprovada pelo <span class="g-comp">Senado Federal</span>, com prazo de resgate de <span class="g-prazo">até dez anos</span>, em parcelas anuais, iguais e sucessivas, assegurados o valor real da indenização e os juros legais.
 
 > [!example]- Prova anterior: IBAM 2026 · Guarulhos · Q101 (gab. B · preliminar)
 > **Trecho usado:** "§ 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto no inciso I poderá: I – ser progressivo em razão do valor do imóvel"
@@ -6801,33 +6801,33 @@ Jurisprudência: incidência do ISS sobre leasing financeiro e lease-back, mas n
 >
 > [...]
 >
-> III – serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar;
+> III – serviços de qualquer natureza, não compreendidos no art. 155, II, <mark>definidos em lei complementar</mark>;
 >
 > [...]
 >
 > § 3º Em relação ao imposto previsto no inciso III do caput deste artigo, cabe à lei complementar:
 >
-> I – fixar as suas alíquotas máximas e mínimas;
+> I – fixar as suas <mark>alíquotas máximas e mínimas</mark>;
 >
-> II – excluir da sua incidência exportações de serviços para o exterior;
+> II – excluir da sua incidência <mark>exportações de serviços para o exterior</mark>;
 >
 > III – regular a forma e as condições como isenções, incentivos e benefícios fiscais serão concedidos e revogados.
 
 > [!quote]- Texto literal: ADCT, Art. 88 (CF/88, ed. Senado 2026, p. 168)
 > Art. 88. Enquanto lei complementar não disciplinar o disposto nos incisos I e III do § 3º do art. 156 da Constituição Federal, o imposto a que se refere o inciso III do caput do mesmo artigo:
 >
-> I – terá alíquota mínima de dois por cento, exceto para os serviços a que se referem os itens 32, 33 e 34 da Lista de Serviços anexa ao Decreto-lei nº 406, de 31 de dezembro de 1968;
+> I – terá alíquota mínima de <span class="g-num">dois por cento</span>, exceto para os serviços a que se referem os itens 32, 33 e 34 da Lista de Serviços anexa ao Decreto-lei nº 406, de 31 de dezembro de 1968;
 >
-> II – não será objeto de concessão de isenções, incentivos e benefícios fiscais, que resulte, direta ou indiretamente, na redução da alíquota mínima estabelecida no inciso I.
+> II – <span class="g-cond">não será objeto</span> de concessão de isenções, incentivos e benefícios fiscais, que resulte, direta ou indiretamente, na <mark>redução da alíquota mínima</mark> estabelecida no inciso I.
 
 > [!quote]- Texto literal: ADCT, Art. 82, caput e §§ 1º e 2º, e Art. 83 (CF/88, ed. Senado 2026, p. 166–167)
-> Art. 82. Os Estados, o Distrito Federal e os Municípios devem instituir Fundos de Combate à Pobreza, com os recursos de que trata este artigo e outros que vierem a destinar, devendo os referidos Fundos ser geridos por entidades que contem com a participação da sociedade civil.
+> Art. 82. Os Estados, o Distrito Federal e os Municípios <span class="g-cond">devem</span> instituir <mark>Fundos de Combate à Pobreza</mark>, com os recursos de que trata este artigo e outros que vierem a destinar, devendo os referidos Fundos ser geridos por entidades que contem com a participação da sociedade civil.
 >
-> § 1º Para o financiamento dos Fundos Estaduais e Distrital, poderá ser criado adicional de até dois pontos percentuais na alíquota do Imposto sobre Circulação de Mercadorias e Serviços – ICMS, sobre os produtos e serviços supérfluos e nas condições definidas na lei complementar de que trata o art. 155, § 2º, XII, da Constituição, não se aplicando, sobre este percentual, o disposto no art. 158, IV, da Constituição.
+> § 1º Para o financiamento dos Fundos Estaduais e Distrital, poderá ser criado adicional de <span class="g-num">até dois pontos percentuais</span> na alíquota do Imposto sobre Circulação de Mercadorias e Serviços – ICMS, sobre os <mark>produtos e serviços supérfluos</mark> e nas condições definidas na lei complementar de que trata o art. 155, § 2º, XII, da Constituição, não se aplicando, sobre este percentual, o disposto no art. 158, IV, da Constituição.
 >
-> § 2º Para o financiamento dos Fundos Municipais, poderá ser criado adicional de até meio ponto percentual na alíquota do Imposto sobre Serviços ou do imposto que vier a substituí-lo, sobre serviços supérfluos.
+> § 2º Para o financiamento dos Fundos Municipais, poderá ser criado adicional de <span class="g-num">até meio ponto percentual</span> na alíquota do Imposto sobre Serviços ou do imposto que vier a substituí-lo, sobre serviços supérfluos.
 >
-> Art. 83. Lei federal definirá os produtos e serviços supérfluos a que se referem os arts. 80, II, e 82, § 2º.
+> Art. 83. <span class="g-comp">Lei federal</span> definirá os produtos e serviços supérfluos a que se referem os arts. 80, II, e 82, § 2º.
 
 **Provas: local do imposto**
 
@@ -6989,40 +6989,40 @@ Art. 39: **revogado (2026)**.
 > [!quote]- Texto literal: Art. 156, § 2º (CF/88, ed. Senado 2026, p. 95)
 > § 2º O imposto previsto no inciso II:
 >
-> I – não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica, salvo se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, locação de bens imóveis ou arrendamento mercantil;
+> I – <span class="g-cond">não incide</span> sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica, <span class="g-cond">salvo se</span>, nesses casos, a <mark>atividade preponderante do adquirente</mark> for a compra e venda desses bens ou direitos, locação de bens imóveis ou arrendamento mercantil;
 >
-> II – compete ao Município da situação do bem.
+> II – compete ao <span class="g-comp">Município da situação do bem</span>.
 
 > [!quote]- Texto literal: Art. 37 (CTN Guruja, p. 20–21) · conferido no Planalto (07/12/2026)
-> Art. 37 O disposto no artigo anterior não se aplica quando a pessoa jurídica adquirente tenha como atividade preponderante a venda ou locação de propriedade imobiliária ou a cessão de direitos relativos à sua aquisição.
+> Art. 37 O disposto no artigo anterior <span class="g-cond">não se aplica</span> quando a pessoa jurídica adquirente tenha como <mark>atividade preponderante</mark> a venda ou locação de propriedade imobiliária ou a cessão de direitos relativos à sua aquisição.
 >
-> § 1º Considera-se caracterizada a atividade preponderante referida neste artigo quando mais de 50% (cinquenta por cento) da receita operacional da pessoa jurídica adquirente, nos 2 (dois) anos anteriores e nos 2 (dois) anos subsequentes à aquisição, decorrer de transações mencionadas neste artigo.
+> § 1º Considera-se caracterizada a atividade preponderante referida neste artigo quando <span class="g-num">mais de 50% (cinquenta por cento)</span> da receita operacional da pessoa jurídica adquirente, nos <span class="g-prazo">2 (dois) anos anteriores</span> e nos <span class="g-prazo">2 (dois) anos subsequentes</span> à aquisição, decorrer de transações mencionadas neste artigo.
 >
-> § 2º Se a pessoa jurídica adquirente iniciar suas atividades após a aquisição, ou menos de 2 (dois) anos antes dela, apurar-se-á a preponderância referida no parágrafo anterior, levando em conta os 3 (três) primeiros anos seguintes à data da aquisição.
+> § 2º Se a pessoa jurídica adquirente iniciar suas atividades após a aquisição, ou menos de 2 (dois) anos antes dela, apurar-se-á a preponderância referida no parágrafo anterior, levando em conta os <span class="g-prazo">3 (três) primeiros anos seguintes</span> à data da aquisição.
 >
-> § 3º Verificada a preponderância referida neste artigo, tornar-se-á devido o imposto, nos termos da lei vigente à data da aquisição, sobre o valor do bem ou direito nessa data.
+> § 3º Verificada a preponderância referida neste artigo, tornar-se-á devido o imposto, nos termos da <mark>lei vigente à data da aquisição</mark>, sobre o valor do bem ou direito nessa data.
 >
-> § 4º O disposto neste artigo não se aplica à transmissão de bens ou direitos, quando realizada em conjunto com a da totalidade do patrimônio da pessoa jurídica alienante.
+> § 4º O disposto neste artigo <span class="g-cond">não se aplica</span> à transmissão de bens ou direitos, quando realizada em conjunto com a da <mark>totalidade do patrimônio</mark> da pessoa jurídica alienante.
 
 **Art. 38, §§3º-4º** (Incluídos pela LC 227/2026): as administrações tributárias municipais/distritais devem <mark>divulgar os critérios</mark> usados para estimar o valor venal, e o contribuinte pode contestá-los por <mark>avaliação contraditória</mark> em procedimento específico (§3º); os serviços registrais e notariais (cartórios) devem <mark>compartilhar as informações</mark> das operações com imóveis com o Fisco municipal/distrital, sob pena de multa (§4º).
 
 > [!quote]- Texto literal: Art. 38 do CTN com redação da LC nº 227/2026 (Aula 01 - LC 227/26, p. 22)
-> Art. 38. A base de cálculo do imposto é o valor venal dos bens ou direitos transmitidos.
-> § 1º Considera-se valor venal, para fins do caput deste artigo, o valor pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado. (Incluído pela Lei Complementar nº 227, de 2026)
-> § 2º O valor pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado, a que se refere o § 1º deste artigo, será estimado por meio de critérios técnicos, considerando pelo menos um dos seguintes: (Incluído pela Lei Complementar nº 227, de 2026)
+> Art. 38. A base de cálculo do imposto é o <mark>valor venal</mark> dos bens ou direitos transmitidos.
+> § 1º Considera-se valor venal, para fins do caput deste artigo, o valor pelo qual o bem ou direito seria negociado <mark>à vista, em condições normais de mercado</mark>. (Incluído pela Lei Complementar nº 227, de 2026)
+> § 2º O valor pelo qual o bem ou direito seria negociado à vista, em condições normais de mercado, a que se refere o § 1º deste artigo, será estimado por meio de critérios técnicos, considerando <span class="g-cond">pelo menos um</span> dos seguintes: (Incluído pela Lei Complementar nº 227, de 2026)
 > I - análise de preços praticados no mercado imobiliário;
 > II - informações prestadas pelos serviços notariais e registrais e por agentes financeiros;
 > III - localização, tipologia, destinação, padrão e área de terreno e construção, entre outras características do bem imóvel; e
 > IV - outros parâmetros técnicos usualmente observados na avaliação de imóveis.
-> § 3º As administrações tributárias dos Municípios e do Distrito Federal deverão divulgar os critérios utilizados para estimar o valor venal a que se refere o caput deste artigo, o qual poderá ser contestado pelo contribuinte mediante a apresentação de avaliação contraditória em procedimento específico, nos termos da legislação específica municipal ou distrital.
-> § 4º Os serviços registrais e notariais deverão compartilhar as informações das operações realizadas com bens imóveis com as administrações tributárias dos Municípios e do Distrito Federal, sob pena de multa prevista em lei específica municipal ou distrital.
+> § 3º As administrações tributárias dos Municípios e do Distrito Federal deverão divulgar os critérios utilizados para estimar o valor venal a que se refere o caput deste artigo, o qual poderá ser contestado pelo contribuinte mediante a apresentação de <mark>avaliação contraditória</mark> em procedimento específico, nos termos da legislação específica municipal ou distrital.
+> § 4º Os serviços registrais e notariais deverão compartilhar as informações das operações realizadas com bens imóveis com as administrações tributárias dos Municípios e do Distrito Federal, <span class="g-cond">sob pena de multa</span> prevista em lei específica municipal ou distrital.
 
 > [!quote]- Texto literal: Art. 38, §§3º-4º, e Art. 41 (L. 5.172/1966, redação da LC 227/2026, p. 1)
-> § 3º As administrações tributárias dos Municípios e do Distrito Federal deverão divulgar os critérios utilizados para estimar o valor venal a que se refere o caput deste artigo, o qual poderá ser contestado pelo contribuinte mediante a apresentação de avaliação contraditória em procedimento específico, nos termos da legislação específica municipal ou distrital.
+> § 3º As administrações tributárias dos Municípios e do Distrito Federal deverão divulgar os critérios utilizados para estimar o valor venal a que se refere o caput deste artigo, o qual <mark>poderá ser contestado pelo contribuinte</mark> mediante a apresentação de avaliação contraditória em procedimento específico, nos termos da legislação específica municipal ou distrital.
 >
-> § 4º Os serviços registrais e notariais deverão compartilhar as informações das operações realizadas com bens imóveis com as administrações tributárias dos Municípios e do Distrito Federal, sob pena de multa prevista em lei específica municipal ou distrital.
+> § 4º Os serviços registrais e notariais <span class="g-cond">deverão compartilhar</span> as informações das operações realizadas com bens imóveis com as administrações tributárias dos Municípios e do Distrito Federal, sob pena de multa prevista em lei específica municipal ou distrital.
 >
-> Art. 41 O imposto compete ao Município da situação do bem, ou ao Distrito Federal.
+> Art. 41 O imposto compete ao <span class="g-comp">Município da situação do bem</span>, ou ao Distrito Federal.
 
 > [!quote]- Teses dos Temas 1.124 e 796 do STF (Momento do FG e Integralização) (Aula 01 - LC 227/26, pp. 6-7)
 > Tema 1.124 STF: "O fato gerador do imposto sobre transmissão inter vivos de bens imóveis (ITBI) somente ocorre com a efetiva transferência da propriedade imobiliária, que se dá mediante o registro."
@@ -7127,7 +7127,7 @@ back: **Não.** A administração tributária deve **divulgar os critérios** de
 | ISS | O art. 9º, § 2º, do DL 406/68 foi recepcionado; pelo STJ, os **materiais** só saem da base se produzidos pelo prestador fora da obra e vendidos com ICMS | Tema 247 do STF; AgInt no AREsp 2.486.358 do STJ (p. 43–44) |
 
 > [!quote]- Texto literal: Súmula Vinculante 31 (Resumo Impostos Municipais, p. 29)
-> É inconstitucional a incidência do Imposto sobre Serviços de Qualquer Natureza – ISS sobre operações de locação de bens móveis.
+> É <span class="g-cond">inconstitucional</span> a incidência do Imposto sobre Serviços de Qualquer Natureza – ISS sobre operações de <mark>locação de bens móveis</mark>.
 
 > [!example]- Prova anterior: FGV 2024 · SMF-Cuiabá (Manhã) · Q37 (gab. C · oficial, definitivo)
 > **Trecho usado:** "IPTU | O Executivo pode avaliar individualmente imóvel novo fora da Planta Genérica de Valores, com critérios fixados em lei e contraditório | Tema 1084…"
@@ -7181,11 +7181,11 @@ Art. 76 (imposto extraordinário de guerra) ↔ CF 154, II: impostos extraordin�
 ⚠️ **Não recepcionados pela CF/88:** arts. 68 a 70 (imposto da União sobre serviços de transporte e comunicações) e arts. 74 e 75 (imposto da União sobre operações relativas a combustíveis, lubrificantes, energia elétrica e minerais). Hoje: transporte interestadual e intermunicipal e comunicação → **ICMS** (CF 155, II; LC 87/96); transporte municipal → **ISS** (CF 156, III; LC 116/03, item 16 da lista).
 
 > [!quote]- Texto literal: Art. 18-A, caput e parágrafo único, I e II (L. 5.172/1966, redação da LC 194/2022, p. 1)
-> Art. 18-A Para fins da incidência do imposto de que trata o inciso II do caput do art. 155 da Constituição Federal, os combustíveis, o gás natural, a energia elétrica, as comunicações e o transporte coletivo são considerados bens e serviços essenciais e indispensáveis, que não podem ser tratados como supérfluos.
+> Art. 18-A Para fins da incidência do imposto de que trata o inciso II do caput do art. 155 da Constituição Federal, os combustíveis, o gás natural, a energia elétrica, as comunicações e o transporte coletivo são considerados bens e serviços <mark>essenciais e indispensáveis</mark>, que <span class="g-cond">não podem ser tratados como supérfluos</span>.
 >
 > Parágrafo único. Para efeito do disposto neste artigo:
-> I - é vedada a fixação de alíquotas sobre as operações referidas no caput deste artigo em patamar superior ao das operações em geral, considerada a essencialidade dos bens e serviços;
-> II - é facultada ao ente federativo competente a aplicação de alíquotas reduzidas em relação aos bens referidos no caput deste artigo, como forma de beneficiar os consumidores em geral; e
+> I - é <span class="g-cond">vedada</span> a fixação de alíquotas sobre as operações referidas no caput deste artigo em <mark>patamar superior ao das operações em geral</mark>, considerada a essencialidade dos bens e serviços;
+> II - é <span class="g-cond">facultada</span> ao ente federativo competente a aplicação de <mark>alíquotas reduzidas</mark> em relação aos bens referidos no caput deste artigo, como forma de beneficiar os consumidores em geral; e
 > III - (Revogado pela Lei Complementar nº 201, de 2023)
 
 ### ICMS na CF: incidência, base, crédito e sujeito ativo (jurisprudência)
@@ -7753,42 +7753,42 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 
 > [!quote]- Texto literal: Art. 2º, I, a e b, e §3º (Res. CGSN 140, p. 1–2)
 > Art. 2º Para fins desta Resolução, considera-se:
-> I - microempresa (ME) ou empresa de pequeno porte (EPP) a sociedade empresária, a sociedade simples ou o empresário a que se refere o art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil, devidamente registrados no Registro de Empresas Mercantis, no Registro Civil de Pessoas Jurídicas ou na forma prevista no art. 15 da Lei nº 8.906, de 4 de julho de 1994, conforme o caso, ou autodeclarados nos termos do art. 65-A da Lei Complementar nº 123, de 2006, desde que: (2022)
-> a) no caso da ME, aufira, em cada ano-calendário, receita bruta igual ou inferior a R$ 360.000,00 (trezentos e sessenta mil reais);
-> b) no caso da EPP, aufira, em cada ano-calendário, receita bruta superior a R$ 360.000,00 (trezentos e sessenta mil reais) e igual ou inferior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais);
+> I - microempresa (ME) ou empresa de pequeno porte (EPP) a sociedade empresária, a sociedade simples ou o empresário a que se refere o art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil, devidamente registrados no Registro de Empresas Mercantis, no Registro Civil de Pessoas Jurídicas ou na forma prevista no art. 15 da Lei nº 8.906, de 4 de julho de 1994, conforme o caso, ou autodeclarados nos termos do art. 65-A da Lei Complementar nº 123, de 2006, <span class="g-cond">desde que</span>: (2022)
+> a) no caso da ME, aufira, em cada ano-calendário, receita bruta igual ou inferior a <span class="g-num">R$ 360.000,00</span> (trezentos e sessenta mil reais);
+> b) no caso da EPP, aufira, em cada ano-calendário, receita bruta superior a R$ 360.000,00 (trezentos e sessenta mil reais) e igual ou inferior a <span class="g-num">R$ 4.800.000,00</span> (quatro milhões e oitocentos mil reais);
 >
 > § 3º Os efeitos da exclusão prevista no § 2º ocorrerão a partir do:
-> I - mês subsequente àquele em que o excesso da receita bruta acumulada no ano for superior a 20% (vinte por cento) de cada um dos limites previstos no § 1º; ou
-> II - ano-calendário subsequente àquele em que o excesso da receita bruta acumulada no ano não for superior a 20% (vinte por cento) de cada um dos limites previstos no § 1º.
+> I - <span class="g-prazo">mês subsequente</span> àquele em que o excesso da receita bruta acumulada no ano for <span class="g-num">superior a 20% (vinte por cento)</span> de cada um dos limites previstos no § 1º; ou
+> II - <span class="g-prazo">ano-calendário subsequente</span> àquele em que o excesso da receita bruta acumulada no ano <span class="g-num">não for superior a 20% (vinte por cento)</span> de cada um dos limites previstos no § 1º.
 
 > [!quote]- Texto literal: Art. 2º, §§4º e 5º (Res. CGSN 140, p. 3)
 > § 4º Também compõem a receita bruta de que trata este artigo:
-> I - o custo do financiamento nas vendas a prazo, contido no valor dos bens ou serviços ou destacado no documento fiscal;
-> II - as gorjetas, sejam elas compulsórias ou não;
-> III - os royalties, aluguéis e demais receitas decorrentes de cessão de direito de uso ou gozo; e
-> IV - as verbas de patrocínio.
+> I - o <mark>custo do financiamento nas vendas a prazo</mark>, contido no valor dos bens ou serviços ou destacado no documento fiscal;
+> II - as gorjetas, sejam elas <span class="g-cond">compulsórias ou não</span>;
+> III - os <mark>royalties, aluguéis</mark> e demais receitas decorrentes de cessão de direito de uso ou gozo; e
+> IV - as <mark>verbas de patrocínio</mark>.
 >
-> § 5º Não compõem a receita bruta de que trata este artigo:
-> I - a venda de bens do ativo imobilizado;
-> II - os juros moratórios, as multas e quaisquer outros encargos auferidos em decorrência do atraso no pagamento de operações ou prestações;
-> III - a remessa de mercadorias a título de bonificação, doação ou brinde, desde que seja incondicional e não haja contraprestação por parte do destinatário;
-> IV - a remessa de amostra grátis;
-> V - os valores recebidos a título de multa ou indenização por rescisão contratual, desde que não corresponda à parte executada do contrato;
+> § 5º <span class="g-cond">Não compõem</span> a receita bruta de que trata este artigo:
+> I - a <mark>venda de bens do ativo imobilizado</mark>;
+> II - os <mark>juros moratórios, as multas</mark> e quaisquer outros encargos auferidos em decorrência do atraso no pagamento de operações ou prestações;
+> III - a remessa de mercadorias a título de bonificação, doação ou brinde, <span class="g-cond">desde que seja incondicional</span> e não haja contraprestação por parte do destinatário;
+> IV - a remessa de <mark>amostra grátis</mark>;
+> V - os valores recebidos a título de multa ou indenização por rescisão contratual, <span class="g-cond">desde que não corresponda</span> à parte executada do contrato;
 > VI - para o salão-parceiro de que trata a Lei nº 12.592, de 18 de janeiro de 2012, os valores repassados ao profissional-parceiro, desde que este esteja devidamente inscrito no CNPJ;
-> VII - os rendimentos ou ganhos líquidos auferidos em aplicações de renda fixa ou variável.
+> VII - os rendimentos ou ganhos líquidos auferidos em <mark>aplicações de renda fixa ou variável</mark>.
 
 > [!quote]- Texto literal: Art. 3º (Res. CGSN 140, p. 5)
-> Art. 3º No ano-calendário de início de atividade, cada um dos limites previstos no § 1º do art. 2º será de R$ 400.000,00 (quatrocentos mil reais), multiplicados pelo número de meses compreendidos entre o início de atividade e o final do respectivo ano-calendário, considerada a fração de mês como mês completo.
+> Art. 3º No ano-calendário de início de atividade, cada um dos limites previstos no § 1º do art. 2º será de <span class="g-num">R$ 400.000,00</span> (quatrocentos mil reais), multiplicados pelo número de meses compreendidos entre o início de atividade e o final do respectivo ano-calendário, considerada a <mark>fração de mês como mês completo</mark>.
 >
 > § 1º Se a receita bruta acumulada no ano-calendário de início de atividade, no mercado interno ou em exportação para o exterior, for superior a qualquer um dos limites a que se refere o caput, a empresa estará excluída do Simples Nacional e deverá pagar a totalidade ou a diferença dos respectivos tributos devidos em conformidade com as normas gerais de incidência.
 >
 > § 2º Os efeitos da exclusão prevista no § 1º:
-> I - serão retroativos ao início de atividade se o excesso verificado em relação à receita bruta acumulada for superior a 20% (vinte por cento) dos limites previstos no caput;
-> II - ocorrerão a partir do ano-calendário subsequente se o excesso verificado em relação à receita bruta acumulada não for superior a 20% (vinte por cento) dos limites previstos no caput.
+> I - serão <span class="g-cond">retroativos</span> ao início de atividade se o excesso verificado em relação à receita bruta acumulada for <span class="g-num">superior a 20% (vinte por cento)</span> dos limites previstos no caput;
+> II - ocorrerão a partir do <span class="g-prazo">ano-calendário subsequente</span> se o excesso verificado em relação à receita bruta acumulada <span class="g-num">não for superior a 20% (vinte por cento)</span> dos limites previstos no caput.
 >
 > § 3º Na hipótese de início de atividade no ano-calendário imediatamente anterior ao da opção, os limites de receita bruta:
-> I - para fins de opção, serão os previstos no caput deste artigo; e
-> II - para fins de permanência no Regime, serão os previstos no § 1º do art. 2º.
+> I - para fins de opção, serão <mark>os previstos no caput</mark> deste artigo; e
+> II - para fins de permanência no Regime, serão <mark>os previstos no § 1º do art. 2º</mark>.
 
 > [!quote]- Texto literal: Art. 3º (caput, §§3º, 7º, 8º e 16), art. 3º-A e art. 3º-B (LC 123/2006, p. 1)
 > Art. 3º Para os efeitos desta Lei Complementar, consideram-se microempresas ou empresas de pequeno porte, a sociedade empresária, a sociedade simples, a <mark style="background:#fff88f">empresa individual de responsabilidade limitada</mark> e o empresário a que se refere o art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), <span class="g-cond">devidamente registrados</span> no Registro de Empresas Mercantis ou no Registro Civil de Pessoas Jurídicas, conforme o caso, desde que:
@@ -7830,23 +7830,23 @@ Efeitos do excesso de receita bruta (todas as linhas usam a régua de **20%** so
 - **Efeitos do §6º:** quem incorre em algum inciso é excluída com efeitos <mark>a partir do mês seguinte</mark> ao da situação impeditiva.
 
 > [!quote]- Texto literal: Art. 3º, §§4º a 6º (LC 123/2006, redação vigente)
-> § 4º Não poderá se beneficiar do tratamento jurídico diferenciado previsto nesta Lei Complementar, incluído o regime de que trata o art. 12 desta Lei Complementar, para nenhum efeito legal, a pessoa jurídica:
-> I - de cujo capital participe outra pessoa jurídica;
-> II - que seja filial, sucursal, agência ou representação, no País, de pessoa jurídica com sede no exterior;
-> III - de cujo capital participe pessoa física que seja inscrita como empresário ou seja sócia de outra empresa que receba tratamento jurídico diferenciado nos termos desta Lei Complementar, desde que a receita bruta global ultrapasse o limite de que trata o inciso II do caput deste artigo;
-> IV - cujo titular ou sócio participe com mais de 10% (dez por cento) do capital de outra empresa não beneficiada por esta Lei Complementar, desde que a receita bruta global ultrapasse o limite de que trata o inciso II do caput deste artigo;
-> V - cujo sócio ou titular de fato ou de direito seja administrador ou equiparado de outra pessoa jurídica com fins lucrativos, desde que a receita bruta global ultrapasse o limite de que trata o inciso II do caput; (Redação dada pela Lei Complementar nº 214, de 2025)
-> VI - <mark>constituída sob a forma de cooperativas, salvo as de consumo</mark>;
-> VII - que participe do capital de outra pessoa jurídica;
+> § 4º Não poderá se beneficiar do tratamento jurídico diferenciado previsto nesta Lei Complementar, incluído o regime de que trata o art. 12 desta Lei Complementar, <span class="g-cond">para nenhum efeito legal</span>, a pessoa jurídica:
+> I - de cujo capital <mark>participe outra pessoa jurídica</mark>;
+> II - que seja filial, sucursal, agência ou representação, no País, de pessoa jurídica com <mark>sede no exterior</mark>;
+> III - de cujo capital participe pessoa física que seja inscrita como empresário ou seja sócia de outra empresa que receba tratamento jurídico diferenciado nos termos desta Lei Complementar, <span class="g-cond">desde que</span> a receita bruta global ultrapasse o limite de que trata o inciso II do caput deste artigo;
+> IV - cujo titular ou sócio participe com <span class="g-num">mais de 10% (dez por cento)</span> do capital de outra empresa não beneficiada por esta Lei Complementar, desde que a receita bruta global ultrapasse o limite de que trata o inciso II do caput deste artigo;
+> V - cujo sócio ou titular de fato ou de direito seja <mark>administrador ou equiparado</mark> de outra pessoa jurídica com fins lucrativos, desde que a receita bruta global ultrapasse o limite de que trata o inciso II do caput; (Redação dada pela Lei Complementar nº 214, de 2025)
+> VI - <mark>constituída sob a forma de cooperativas, <span class="g-cond">salvo as de consumo</span></mark>;
+> VII - que <mark>participe do capital de outra pessoa jurídica</mark>;
 > VIII - que exerça atividade de banco comercial, de investimentos e de desenvolvimento, de caixa econômica, de sociedade de crédito, financiamento e investimento ou de crédito imobiliário, de corretora ou de distribuidora de títulos, valores mobiliários e câmbio, de empresa de arrendamento mercantil, de seguros privados e de capitalização ou de previdência complementar;
-> IX - resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que tenha ocorrido em um dos 5 (cinco) anos-calendário anteriores;
+> IX - resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que tenha ocorrido em um dos <span class="g-prazo">5 (cinco) anos-calendário anteriores</span>;
 > X - <mark>constituída sob a forma de sociedade por ações</mark>.
-> XI - cujos titulares ou sócios guardem, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade. (Incluído pela Lei Complementar nº 147, de 2014)
-> XII - que tenha filial, sucursal, agência ou representação no exterior. (Incluído pela Lei Complementar nº 214, de 2025)
+> XI - cujos titulares ou sócios guardem, <span class="g-cond">cumulativamente</span>, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade. (Incluído pela Lei Complementar nº 147, de 2014)
+> XII - que tenha filial, sucursal, agência ou representação <mark>no exterior</mark>. (Incluído pela Lei Complementar nº 214, de 2025)
 >
-> § 5º O disposto nos incisos IV e VII do § 4º deste artigo não se aplica à participação no capital de cooperativas de crédito, bem como em centrais de compras, bolsas de subcontratação, no consórcio referido no art. 50 desta Lei Complementar e na sociedade de propósito específico prevista no art. 56 desta Lei Complementar, e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedade, que tenham como objetivo social a defesa exclusiva dos interesses econômicos das microempresas e empresas de pequeno porte.
+> § 5º O disposto nos incisos IV e VII do § 4º deste artigo <span class="g-cond">não se aplica</span> à participação no capital de <mark>cooperativas de crédito</mark>, bem como em centrais de compras, bolsas de subcontratação, no consórcio referido no art. 50 desta Lei Complementar e na sociedade de propósito específico prevista no art. 56 desta Lei Complementar, e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedade, que tenham como objetivo social a defesa exclusiva dos interesses econômicos das microempresas e empresas de pequeno porte.
 >
-> § 6º Na hipótese de a microempresa ou empresa de pequeno porte incorrer em alguma das situações previstas nos incisos do § 4º, será excluída do tratamento jurídico diferenciado previsto nesta Lei Complementar, bem como do regime de que trata o art. 12, com efeitos a partir do mês seguinte ao que incorrida a situação impeditiva.
+> § 6º Na hipótese de a microempresa ou empresa de pequeno porte incorrer em alguma das situações previstas nos incisos do § 4º, será excluída do tratamento jurídico diferenciado previsto nesta Lei Complementar, bem como do regime de que trata o art. 12, com efeitos <span class="g-prazo">a partir do mês seguinte</span> ao que incorrida a situação impeditiva.
 
 > [!tip]- Lupa: cooperativa e S/A, o erro de inverter a regra
 > **A ideia em uma frase:** o §4º diz quem **não** pode; cooperativa está no rol, e o "salvo as de consumo" é a única que escapa.
@@ -7993,24 +7993,24 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 > Art. 11. Fica vedada a instituição de qualquer tipo de exigência de natureza documental ou formal, restritiva ou condicionante, pelos órgãos envolvidos na abertura e fechamento de empresas, dos 3 (três) âmbitos de governo, que exceda o estrito limite dos requisitos pertinentes à essência do ato de registro, alteração ou baixa da empresa.
 
 > [!quote]- Texto literal: Art. 6º, caput a §5º (Res. CGSN 140, p. 10–12)
-> Art. 6º A opção pelo Simples Nacional deverá ser formalizada por meio do Portal do Simples Nacional na internet, e será irretratável para todo o ano-calendário.
+> Art. 6º A opção pelo Simples Nacional deverá ser formalizada por meio do Portal do Simples Nacional na internet, e será <span class="g-cond">irretratável</span> para todo o ano-calendário.
 >
-> § 1º A opção de que trata o caput será formalizada até o último dia útil do mês de janeiro e produzirá efeitos a partir do primeiro dia do ano-calendário da opção, ressalvado o disposto no § 5º.
+> § 1º A opção de que trata o caput será formalizada até o <span class="g-prazo">último dia útil do mês de janeiro</span> e produzirá efeitos a partir do <mark>primeiro dia do ano-calendário da opção</mark>, ressalvado o disposto no § 5º.
 >
 > § 2º Enquanto não vencido o prazo para formalização da opção o contribuinte poderá:
-> I - regularizar eventuais pendências impeditivas do ingresso no Simples Nacional, e, caso não o faça até o término do prazo a que se refere o § 1º, o ingresso no Regime será indeferido;
-> II - cancelar o pedido de formalização da opção, salvo se este já houver sido deferido.
+> I - <mark>regularizar eventuais pendências</mark> impeditivas do ingresso no Simples Nacional, e, caso não o faça até o término do prazo a que se refere o § 1º, o ingresso no Regime será indeferido;
+> II - cancelar o pedido de formalização da opção, <span class="g-cond">salvo se</span> este já houver sido deferido.
 >
-> § 3º O disposto no § 2º não se aplica às empresas em início de atividade.
+> § 3º O disposto no § 2º <span class="g-cond">não se aplica</span> às empresas em início de atividade.
 >
-> § 4º No momento da opção, o contribuinte deverá declarar expressamente que não se enquadra nas vedações previstas no art. 15, independentemente das verificações realizadas pelos entes federados.
+> § 4º No momento da opção, o contribuinte deverá declarar expressamente que não se enquadra nas vedações previstas no art. 15, <span class="g-cond">independentemente das verificações</span> realizadas pelos entes federados.
 >
-> § 5º No caso de opção pelo Simples Nacional feita por ME ou EPP na condição de empresa em início de atividade, a realização da solicitação será simultânea à inscrição no CNPJ por meio do sistema da administração tributária disponibilizado no Portal da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - Portal Redesim, observadas as seguintes regras: (2025)
+> § 5º No caso de opção pelo Simples Nacional feita por ME ou EPP na condição de empresa em início de atividade, a realização da solicitação será <mark>simultânea à inscrição no CNPJ</mark> por meio do sistema da administração tributária disponibilizado no Portal da Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - Portal Redesim, observadas as seguintes regras: (2025)
 > I – REVOGADO (2025)
 > II - REVOGADO (2025)
 > III - REVOGADO (2025)
 > IV - REVOGADO (2025)
-> V - a opção produzirá efeitos a partir da data de inscrição no CNPJ; e (2025)
+> V - a opção produzirá efeitos a partir da <mark>data de inscrição no CNPJ</mark>; e (2025)
 > VI - caso a opção seja indeferida por pendências impeditivas do ingresso no Simples Nacional, o contribuinte poderá regularizá-las no prazo de até <mark style="background:rgba(255,0,0,0.25)">30 (trinta) dias</mark> contados a partir da data de inscrição no CNPJ. (2025)
 
 > [!example]- Cobrado em prova (FGV, questões do Passo Estratégico, PDF 15)
@@ -8083,27 +8083,27 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 - O PDF marca este quadro como cobrado: FUNDATEC 2024 (Q. 2866330). *(p. 8)*
 
 > [!quote]- Texto literal: Art. 5º, caput, XI, XIII a XV e §§1º a 3º (Res. CGSN 140, p. 6–10)
-> Art. 5º O recolhimento na forma prevista no art. 4º não exclui a incidência dos seguintes impostos ou contribuições, devidos pela ME ou EPP na qualidade de contribuinte ou responsável, em relação aos quais será observada a legislação aplicável às demais pessoas jurídicas:
-> XI - CPP para a Seguridade Social, a cargo da pessoa jurídica, de que trata o art. 22 da Lei nº 8.212, de 24 de julho de 1991, no caso de:
-> a) construção de imóveis e obras de engenharia em geral, inclusive sob a forma de subempreitada, execução de projetos e serviços de paisagismo e decoração de interiores;
-> b) serviço de vigilância, limpeza ou conservação;
-> c) serviços advocatícios; e
-> d) contratação de empregado pelo Microempreendedor Individual (MEI), nos termos do art. 105;
-> XIII - ISS devido:
+> Art. 5º O recolhimento na forma prevista no art. 4º <span class="g-cond">não exclui a incidência</span> dos seguintes impostos ou contribuições, devidos pela ME ou EPP na qualidade de contribuinte ou responsável, em relação aos quais será observada a legislação aplicável às demais pessoas jurídicas:
+> XI - <mark>CPP para a Seguridade Social</mark>, a cargo da pessoa jurídica, de que trata o art. 22 da Lei nº 8.212, de 24 de julho de 1991, no caso de:
+> a) <mark>construção de imóveis e obras de engenharia</mark> em geral, inclusive sob a forma de subempreitada, execução de projetos e serviços de paisagismo e decoração de interiores;
+> b) serviço de <mark>vigilância, limpeza ou conservação</mark>;
+> c) <mark>serviços advocatícios</mark>; e
+> d) contratação de empregado pelo <mark>Microempreendedor Individual</mark> (MEI), nos termos do art. 105;
+> XIII - <mark>ISS devido</mark>:
 > a) em relação aos serviços sujeitos a <mark>substituição tributária ou retenção na fonte</mark>;
 > b) na <mark>importação de serviços</mark>;
 > c) em valor fixo pelos escritórios de serviços contábeis, quando previsto pela legislação municipal; e
 > d) nas hipóteses de impedimento a que se refere o art. 12;
-> XIV - tributos devidos pela pessoa jurídica na condição de substituto ou responsável tributário; e
+> XIV - tributos devidos pela pessoa jurídica na condição de <mark>substituto ou responsável tributário</mark>; e
 > XV - demais tributos de competência da União, dos Estados, do Distrito Federal ou dos Municípios, não relacionados neste artigo e no art. 4º.
 >
-> § 1º Em relação a bebidas não alcóolicas, massas alimentícias, produtos lácteos, carnes e suas preparações, preparações à base de cereais, chocolates, produtos de padaria e da indústria de bolachas e biscoitos, preparações para molhos e molhos preparados, preparações de produtos vegetais, telhas e outros produtos cerâmicos para construção, e detergentes, aplica-se o disposto na alínea "a" do inciso XII aos fabricados em escala industrial relevante em cada segmento, observado o disposto em convênio celebrado pelos Estados e pelo Distrito Federal.
+> § 1º Em relação a bebidas não alcóolicas, massas alimentícias, produtos lácteos, carnes e suas preparações, preparações à base de cereais, chocolates, produtos de padaria e da indústria de bolachas e biscoitos, preparações para molhos e molhos preparados, preparações de produtos vegetais, telhas e outros produtos cerâmicos para construção, e detergentes, aplica-se o disposto na alínea "a" do inciso XII aos fabricados em <span class="g-cond">escala industrial relevante</span> em cada segmento, observado o disposto em convênio celebrado pelos Estados e pelo Distrito Federal.
 >
-> § 2º A diferença entre a alíquota interna e a interestadual do ICMS de que tratam as alíneas "g" e "h" do inciso XII do caput será calculada tomando-se por base as alíquotas aplicáveis às pessoas jurídicas não optantes pelo Simples Nacional.
+> § 2º A diferença entre a alíquota interna e a interestadual do ICMS de que tratam as alíneas "g" e "h" do inciso XII do caput será calculada tomando-se por base as alíquotas aplicáveis às pessoas jurídicas <mark>não optantes pelo Simples Nacional</mark>.
 >
-> § 3º A ME ou a EPP optante pelo Simples Nacional fica dispensada do pagamento:
+> § 3º A ME ou a EPP optante pelo Simples Nacional fica <span class="g-cond">dispensada</span> do pagamento:
 > I - das contribuições instituídas pela União, não abrangidas pela Lei Complementar nº 123, de 2006;
-> II - das contribuições para as entidades privadas de serviço social e de formação profissional vinculadas ao sistema sindical, de que trata o art. 240 da Constituição Federal, e demais entidades de serviço social autônomo.
+> II - das contribuições para as entidades privadas de <mark>serviço social e de formação profissional</mark> vinculadas ao sistema sindical, de que trata o art. 240 da Constituição Federal, e demais entidades de serviço social autônomo.
 
 > [!info]- Ponte
 > - [[P2 - Reforma Tributária#Regimes de apuração: opção pelo regime regular (art. 41, §§ 3º a 6º)]]: a nota da LC 214 registra que o optante do Simples pode apurar IBS e CBS pelo regime regular; aqui está o outro lado, o que o Simples já substitui hoje (art. 4º).
@@ -8164,67 +8164,67 @@ Mudança na relação de códigos *(art. 8º, §4º, p. 13)*:
 <mark style="background:rgba(255, 183, 139, 0.55)">Ademais, a prestação de serviço de transporte interestadual e intermunicipal de passageiros na modalidade rodoviária comum é atividade expressamente vedada de enquadramento na Lei do Regime Simples. O legislador proíbe o recolhimento unificado para essas modalidades de transporte de passageiros de longo curso por envolverem complexas relações de ICMS interestadual e regulamentações específicas de transporte, permitindo apenas situações excepcionais que não se aplicam ao transporte rodoviário convencional de passageiros sugerido.</mark>
 
 > [!quote]- Texto literal: Art. 15 (Res. CGSN 140, p. 18–21)
-> Art. 15. Não poderá recolher os tributos pelo Simples Nacional a pessoa jurídica ou entidade equiparada:
-> I - que tenha auferido, no ano-calendário imediatamente anterior ou no ano-calendário em curso, receita bruta superior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) no mercado interno ou superior ao mesmo limite em exportação para o exterior, observado o disposto no art. 3º;
-> II - de cujo capital participe outra pessoa jurídica ou sociedade em conta de participação;
-> III - que seja filial, sucursal, agência ou representação, no País, de pessoa jurídica com sede no exterior;
-> IV - de cujo capital participe pessoa física que seja inscrita como empresário ou seja sócia de outra empresa que receba tratamento jurídico diferenciado nos termos da Lei Complementar nº 123, de 2006, desde que a receita bruta global ultrapasse um dos limites máximos de que trata o inciso I do caput;
-> V - cujo titular ou sócio participe com mais de 10% (dez por cento) do capital de outra empresa não beneficiada pela Lei Complementar nº 123, de 2006, desde que a receita bruta global ultrapasse um dos limites máximos de que trata o inciso I do caput;
-> VI - cujo sócio ou titular de fato ou de direito seja administrador ou equiparado de outra pessoa jurídica com fins lucrativos, desde que a receita bruta global ultrapasse o limite de que trata o inciso I do caput; (2025)
-> VII - constituída sob a forma de <mark>cooperativa, salvo cooperativa de consumo</mark>;
-> VIII - que participe do capital de outra pessoa jurídica ou de sociedade em conta de participação;
+> Art. 15. <span class="g-cond">Não poderá</span> recolher os tributos pelo Simples Nacional a pessoa jurídica ou entidade equiparada:
+> I - que tenha auferido, no ano-calendário imediatamente anterior ou no ano-calendário em curso, receita bruta superior a <span class="g-num">R$ 4.800.000,00</span> (quatro milhões e oitocentos mil reais) no mercado interno ou superior ao mesmo limite em exportação para o exterior, observado o disposto no art. 3º;
+> II - de cujo capital <mark>participe outra pessoa jurídica</mark> ou sociedade em conta de participação;
+> III - que seja filial, sucursal, agência ou representação, no País, de pessoa jurídica com <mark>sede no exterior</mark>;
+> IV - de cujo capital participe pessoa física que seja inscrita como empresário ou seja sócia de outra empresa que receba tratamento jurídico diferenciado nos termos da Lei Complementar nº 123, de 2006, <span class="g-cond">desde que</span> a receita bruta global ultrapasse um dos limites máximos de que trata o inciso I do caput;
+> V - cujo titular ou sócio participe com <span class="g-num">mais de 10% (dez por cento)</span> do capital de outra empresa não beneficiada pela Lei Complementar nº 123, de 2006, desde que a receita bruta global ultrapasse um dos limites máximos de que trata o inciso I do caput;
+> VI - cujo sócio ou titular de fato ou de direito seja <mark>administrador ou equiparado</mark> de outra pessoa jurídica com fins lucrativos, desde que a receita bruta global ultrapasse o limite de que trata o inciso I do caput; (2025)
+> VII - constituída sob a forma de <mark>cooperativa, <span class="g-cond">salvo cooperativa de consumo</span></mark>;
+> VIII - que <mark>participe do capital</mark> de outra pessoa jurídica ou de sociedade em conta de participação;
 > IX - que exerça atividade de banco comercial, de investimentos e de desenvolvimento, de caixa econômica, de sociedade de crédito, financiamento e investimento ou de crédito imobiliário, de corretora ou de distribuidora de títulos, valores mobiliários e câmbio, de empresa de arrendamento mercantil, de seguros privados e de capitalização ou de previdência complementar;
-> X - resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica ocorrido em um dos 5 (cinco) anos-calendário anteriores;
+> X - resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica ocorrido em um dos <span class="g-prazo">5 (cinco) anos-calendário anteriores</span>;
 > XI - constituída sob a forma de <mark>sociedade por ações</mark>;
 > XII - que explore atividade de prestação cumulativa e contínua de serviços de assessoria creditícia, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber, gerenciamento de ativos (asset management), compras de direitos creditórios resultantes de vendas mercantis a prazo ou de prestação de serviços (factoring);
-> XIII - que possua titular ou sócio domiciliado no exterior; (2025)
+> XIII - que possua titular ou sócio <mark>domiciliado no exterior</mark>; (2025)
 > XIV - de cujo capital participe entidade da administração pública, direta ou indireta, federal, estadual ou municipal;
-> XV - em débito perante o Instituto Nacional do Seguro Social (INSS), ou perante as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa;
-> XVI - que preste serviço de transporte intermunicipal e interestadual de passageiros, exceto:
-> a) na modalidade fluvial; ou
+> XV - em débito perante o Instituto Nacional do Seguro Social (INSS), ou perante as Fazendas Públicas Federal, Estadual ou Municipal, <span class="g-cond">cuja exigibilidade não esteja suspensa</span>;
+> XVI - que preste serviço de transporte intermunicipal e interestadual de passageiros, <span class="g-cond">exceto</span>:
+> a) na <mark>modalidade fluvial</mark>; ou
 > b) nas demais modalidades, quando:
 > 1. o serviço caracterizar transporte urbano ou metropolitano; OU
 > 2. o serviço realizar-se na modalidade de fretamento contínuo em área metropolitana para o transporte de estudantes ou trabalhadores;
-> XVII - que seja geradora, transmissora, distribuidora ou comercializadora de energia elétrica;
-> XVIII - que exerça atividade de importação ou fabricação de automóveis e motocicletas;
-> XIX - que exerça atividade de importação de combustíveis;
+> XVII - que seja geradora, transmissora, distribuidora ou comercializadora de <mark>energia elétrica</mark>;
+> XVIII - que exerça atividade de importação ou fabricação de <mark>automóveis e motocicletas</mark>;
+> XIX - que exerça atividade de <mark>importação de combustíveis</mark>;
 > XX - que exerça atividade de produção ou venda no atacado de:
 > a) cigarros, cigarrilhas, charutos, filtros para cigarros, armas de fogo, munições e pólvoras, explosivos e detonantes;
 > b) cervejas sem álcool; e
-> c) bebidas alcoólicas, exceto aquelas produzidas ou vendidas no atacado por ME ou por EPP registrada no Ministério da Agricultura, Pecuária e Abastecimento, e que obedeça à regulamentação da Agência Nacional de Vigilância Sanitária e da RFB quanto à produção e à comercialização de bebidas alcoólicas, nas seguintes atividades:
+> c) bebidas alcoólicas, <span class="g-cond">exceto</span> aquelas produzidas ou vendidas no atacado por ME ou por EPP registrada no Ministério da Agricultura, Pecuária e Abastecimento, e que obedeça à regulamentação da Agência Nacional de Vigilância Sanitária e da RFB quanto à produção e à comercialização de bebidas alcoólicas, nas seguintes atividades:
 > 1. micro e pequenas cervejarias;
 > 2. micro e pequenas vinícolas;
 > 3. produtores de licores; e
 > 4. micro e pequenas destilarias;
-> XXI - que realize cessão ou locação de mão de obra;
+> XXI - que realize <mark>cessão ou locação de mão de obra</mark>;
 > XXII - que se dedique a atividades de loteamento e incorporação de imóveis;
-> XXIII - que realize atividade de locação de imóveis próprios; (2025)
+> XXIII - que realize atividade de <mark>locação de imóveis próprios</mark>; (2025)
 > XXIV - que não tenha feito inscrição em cadastro fiscal federal, municipal ou estadual, quando exigível, ou cujo cadastro esteja em situação irregular, observadas as disposições específicas relativas ao MEI;
-> XXV - cujos titulares ou sócios guardem, cumulativamente, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade; (2025)
+> XXV - cujos titulares ou sócios guardem, <span class="g-cond">cumulativamente</span>, com o contratante do serviço, relação de pessoalidade, subordinação e habitualidade; (2025)
 > XXVI - constituída sob a forma de sociedade em conta de participação; e (2025)
 > XXVII - que tenha filial, sucursal, agência ou representação no exterior. (2025)
 >
-> § 1º O disposto nos incisos V e VIII do caput não se aplica a participações em capital de cooperativas de crédito, em centrais de compras, em bolsas de subcontratação, no consórcio e na sociedade de propósito específico a que se referem, respectivamente, os arts. 50 e 56 da Lei Complementar nº 123, de 2006, e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedades que tenham como objetivo social a defesa exclusiva dos interesses econômicos das ME e EPP.
+> § 1º O disposto nos incisos V e VIII do caput <span class="g-cond">não se aplica</span> a participações em capital de cooperativas de crédito, em centrais de compras, em bolsas de subcontratação, no consórcio e na sociedade de propósito específico a que se referem, respectivamente, os arts. 50 e 56 da Lei Complementar nº 123, de 2006, e em associações assemelhadas, sociedades de interesse econômico, sociedades de garantia solidária e outros tipos de sociedades que tenham como objetivo social a defesa exclusiva dos interesses econômicos das ME e EPP.
 >
-> § 2º As vedações de que trata este artigo não se aplicam às pessoas jurídicas que se dedicam:
-> I - exclusivamente a atividade cuja forma de tributação esteja prevista no art. 25, ou que exerça essa atividade em conjunto com atividade não vedada pelo Regime; e
+> § 2º As vedações de que trata este artigo <span class="g-cond">não se aplicam</span> às pessoas jurídicas que se dedicam:
+> I - <span class="g-cond">exclusivamente</span> a atividade cuja forma de tributação esteja prevista no art. 25, ou que exerça essa atividade em conjunto com atividade não vedada pelo Regime; e
 > II - a prestação de outros serviços que não tenham sido objeto de vedação expressa neste artigo, desde que a prestadora não incorra em nenhuma das hipóteses de vedação previstas nesta Resolução. (2018)
 >
 > § 3º Para fins do disposto no inciso XXI:
 > I - considera-se cessão ou locação de mão de obra a atividade descrita no § 1º do art. 112; e
-> II - a vedação não se aplica às atividades referidas nas alíneas "a" a "c" do inciso XI do art. 5º.
+> II - a vedação <span class="g-cond">não se aplica</span> às atividades referidas nas alíneas "a" a "c" do inciso XI do art. 5º.
 >
-> § 4º Enquadra-se na situação prevista no item 1 da alínea "b" do inciso XVI do caput o transporte intermunicipal ou interestadual que, cumulativamente:
-> I - for realizado entre Municípios limítrofes, ainda que de diferentes Estados, ou obedeça a trajetos que compreendam regiões metropolitanas, aglomerações urbanas e microrregiões, constituídas por agrupamentos de Municípios, instituídas por legislação estadual, podendo, no caso de transporte metropolitano, ser intercalado por áreas rurais; e
+> § 4º Enquadra-se na situação prevista no item 1 da alínea "b" do inciso XVI do caput o transporte intermunicipal ou interestadual que, <span class="g-cond">cumulativamente</span>:
+> I - for realizado entre <mark>Municípios limítrofes</mark>, ainda que de diferentes Estados, ou obedeça a trajetos que compreendam regiões metropolitanas, aglomerações urbanas e microrregiões, constituídas por agrupamentos de Municípios, instituídas por legislação estadual, podendo, no caso de transporte metropolitano, ser intercalado por áreas rurais; e
 > II - caracterizar serviço público de transporte coletivo de passageiros entre Municípios, assim considerado aquele realizado por veículo com especificações apropriadas, acessível a toda a população mediante pagamento individualizado, com itinerários e horários previamente estabelecidos, viagens intermitentes e preços fixados pelo Poder Público.
 >
 > § 5º Enquadra-se na situação prevista no item 2 da alínea "b" do inciso XVI do caput o transporte intermunicipal ou interestadual de estudantes ou trabalhadores que, cumulativamente:
-> I - for realizado sob a forma de fretamento contínuo, assim considerado aquele prestado a pessoa física ou jurídica, mediante contrato escrito e emissão de documento fiscal, para a realização de um número determinado de viagens, com destino único e usuários definidos; e
+> I - for realizado sob a forma de <mark>fretamento contínuo</mark>, assim considerado aquele prestado a pessoa física ou jurídica, mediante contrato escrito e emissão de documento fiscal, para a realização de um número determinado de viagens, com destino único e usuários definidos; e
 > II - obedecer a trajetos que compreendam regiões metropolitanas, aglomerações urbanas e microrregiões, constituídas por agrupamentos de Municípios limítrofes, instituídas por legislação estadual.
 >
-> § 6º Não compõem a receita bruta do ano-calendário imediatamente anterior ao da opção pelo Simples Nacional, para efeitos do disposto no inciso I do caput deste artigo, os valores:
-> I - destacados a título de IPI; e
-> II - devidos a título de ICMS retido por substituição tributária, pelo contribuinte que se encontra na condição de substituto tributário.
+> § 6º <span class="g-cond">Não compõem</span> a receita bruta do ano-calendário imediatamente anterior ao da opção pelo Simples Nacional, para efeitos do disposto no inciso I do caput deste artigo, os valores:
+> I - destacados a título de <mark>IPI</mark>; e
+> II - devidos a título de ICMS retido por <mark>substituição tributária</mark>, pelo contribuinte que se encontra na condição de substituto tributário.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Suspensão do Crédito tributário]]: onde a nota lista as causas de suspensão da exigibilidade (art. 151 do CTN); o inciso XV só veda o débito cuja exigibilidade **não** está suspensa.
@@ -8321,47 +8321,47 @@ Cronograma da adoção do sublimite *(art. 9º, §2º; art. 11, p. 13–14)*:
 - Receitas do mercado interno e de exportação são consideradas <mark>separadamente</mark>. *(§9º)*
 
 > [!quote]- Texto literal: Arts. 9º a 12 (Res. CGSN 140, p. 13–16)
-> Art. 9º O Distrito Federal e os Estados cuja participação no Produto Interno Bruto (PIB) brasileiro seja de ATÉ 1% (um por cento) <mark style="background:rgba(255,0,0,0.25)">poderão optar</mark> pela aplicação de sublimite de receita bruta anual de R$ 1.800.000,00 (um milhão e oitocentos mil reais) no mercado interno e, adicionalmente, igual sublimite para exportação de mercadorias ou serviços para o exterior, para efeito de recolhimento do ICMS e do ISS relativos aos estabelecimentos localizados em seus respectivos territórios.
+> Art. 9º O Distrito Federal e os Estados cuja participação no Produto Interno Bruto (PIB) brasileiro seja de <span class="g-num">ATÉ 1% (um por cento)</span> <mark style="background:rgba(255,0,0,0.25)"><span class="g-cond">poderão optar</span></mark> pela aplicação de sublimite de receita bruta anual de <span class="g-num">R$ 1.800.000,00</span> (um milhão e oitocentos mil reais) no mercado interno e, adicionalmente, igual sublimite para exportação de mercadorias ou serviços para o exterior, para efeito de recolhimento do ICMS e do ISS relativos aos estabelecimentos localizados em seus respectivos territórios.
 >
-> § 1º Para o Distrito Federal e os Estados que não tenham adotado sublimites na forma prevista no caput E para aqueles cuja participação no PIB brasileiro seja superior a 1% (um por cento), deverá ser observado, para fins de recolhimento do ICMS e do ISS, o sublimite no valor de R$ 3.600.000,00 (três milhões e seiscentos mil reais) no mercado interno e, adicionalmente, igual sublimite para exportação de mercadorias ou serviços para o exterior.
+> § 1º Para o Distrito Federal e os Estados que não tenham adotado sublimites na forma prevista no caput E para aqueles cuja participação no PIB brasileiro seja <span class="g-num">superior a 1% (um por cento)</span>, deverá ser observado, para fins de recolhimento do ICMS e do ISS, o sublimite no valor de <span class="g-num">R$ 3.600.000,00</span> (três milhões e seiscentos mil reais) no mercado interno e, adicionalmente, igual sublimite para exportação de mercadorias ou serviços para o exterior.
 >
-> § 2º Para fins do disposto no caput e no § 1º, a participação do ente federado no PIB brasileiro será apurada levando-se em conta o último resultado anual divulgado pelo Instituto Brasileiro de Geografia e Estatística (IBGE) até o último dia útil de setembro de cada ano-calendário.
+> § 2º Para fins do disposto no caput e no § 1º, a participação do ente federado no PIB brasileiro será apurada levando-se em conta o último resultado anual divulgado pelo Instituto Brasileiro de Geografia e Estatística (IBGE) <span class="g-prazo">até o último dia útil de setembro</span> de cada ano-calendário.
 >
-> § 3º A opção prevista no caput e a obrigatoriedade do sublimite previsto no § 1º produzirão efeitos a partir do ano-calendário subsequente, salvo se outro termo inicial for determinado mediante deliberação do CGSN.
+> § 3º A opção prevista no caput e a obrigatoriedade do sublimite previsto no § 1º produzirão efeitos a partir do <span class="g-prazo">ano-calendário subsequente</span>, salvo se outro termo inicial for determinado mediante deliberação do CGSN.
 >
-> Art. 10. O sublimite em vigor no Estado ou no Distrito Federal aplicado na forma prevista no art. 9º implicará a vigência do mesmo sublimite de receita bruta acumulada para efeito de recolhimento do ISS devido por estabelecimentos localizados em seu respectivo território.
+> Art. 10. O sublimite em vigor no Estado ou no Distrito Federal aplicado na forma prevista no art. 9º implicará a vigência do mesmo sublimite de receita bruta acumulada para efeito de <mark>recolhimento do ISS</mark> devido por estabelecimentos localizados em seu respectivo território.
 >
-> Art. 11. Os Estados e o Distrito Federal deverão manifestar-se, mediante publicação de Decreto do respectivo Poder Executivo, sobre a adoção de sublimite de receita bruta acumulada para efeito de recolhimento do ICMS em seus territórios, na forma prevista no caput do art. 9º, até o último dia útil do mês de outubro. (2020)
+> Art. 11. Os Estados e o Distrito Federal deverão manifestar-se, mediante publicação de Decreto do respectivo Poder Executivo, sobre a adoção de sublimite de receita bruta acumulada para efeito de recolhimento do ICMS em seus territórios, na forma prevista no caput do art. 9º, <span class="g-prazo">até o último dia útil do mês de outubro</span>. (2020)
 >
-> § 1º Para produzir efeitos no âmbito do Simples Nacional, o decreto a que se refere o caput deve ser encaminhado pelo governador ou pela secretaria estadual competente para a administração tributária ao CGSN, preferencialmente por meio eletrônico, até o décimo dia útil do mês de novembro.
+> § 1º Para produzir efeitos no âmbito do Simples Nacional, o decreto a que se refere o caput deve ser encaminhado pelo governador ou pela secretaria estadual competente para a administração tributária ao CGSN, preferencialmente por meio eletrônico, <span class="g-prazo">até o décimo dia útil do mês de novembro</span>.
 >
-> § 2º A partir de 2020, compete ao Presidente do CGSN divulgar, mediante portaria, a opção dos Estados e do Distrito Federal de adotar o sublimite a que se refere o caput, até o último dia útil do mês de novembro do ano em que a adoção do sublimite for publicada, com validade para o ano-calendário subsequente.
+> § 2º A partir de 2020, compete ao <span class="g-comp">Presidente do CGSN</span> divulgar, mediante portaria, a opção dos Estados e do Distrito Federal de adotar o sublimite a que se refere o caput, <span class="g-prazo">até o último dia útil do mês de novembro</span> do ano em que a adoção do sublimite for publicada, com validade para o ano-calendário subsequente.
 >
-> Art. 12. Caso a receita bruta acumulada pela empresa no ano-calendário ultrapasse quaisquer dos sublimites previstos no caput e § 1º do art. 9º, o estabelecimento da EPP localizado na unidade da federação cujo sublimite for ultrapassado estará impedido de recolher o ICMS e o ISS pelo Simples Nacional, ressalvado o disposto nos §§ 2º a 4º.
+> Art. 12. Caso a receita bruta acumulada pela empresa no ano-calendário ultrapasse quaisquer dos sublimites previstos no caput e § 1º do art. 9º, o estabelecimento da EPP localizado na unidade da federação cujo sublimite for ultrapassado estará <mark>impedido de recolher o ICMS e o ISS</mark> pelo Simples Nacional, ressalvado o disposto nos §§ 2º a 4º.
 >
 > § 1º Os efeitos do impedimento previsto no caput ocorrerão:
-> I - a partir do mês subsequente àquele em que o excesso da receita bruta acumulada no ano for superior a 20% (vinte por cento) dos sublimites previstos no art. 9º;
-> II - a partir do ano-calendário subsequente àquele em que o excesso da receita bruta acumulada não for superior a 20% (vinte por cento) dos sublimites previstos no art. 9º.
+> I - a partir do <span class="g-prazo">mês subsequente</span> àquele em que o excesso da receita bruta acumulada no ano for <span class="g-num">superior a 20% (vinte por cento)</span> dos sublimites previstos no art. 9º;
+> II - a partir do <span class="g-prazo">ano-calendário subsequente</span> àquele em que o excesso da receita bruta acumulada <span class="g-num">não for superior a 20% (vinte por cento)</span> dos sublimites previstos no art. 9º.
 >
-> § 2º No ano-calendário de início de atividade, cada um dos sublimites previstos no caput e § 1º do art. 9º será de R$ 150.000,00 (cento e cinquenta mil reais) OU R$ 300.000,00 (trezentos mil reais), conforme o caso, multiplicados pelo número de meses compreendidos entre o início de atividade e o final do respectivo ano-calendário, considerada a fração de mês como mês completo.
+> § 2º No ano-calendário de início de atividade, cada um dos sublimites previstos no caput e § 1º do art. 9º será de <span class="g-num">R$ 150.000,00</span> (cento e cinquenta mil reais) OU <span class="g-num">R$ 300.000,00</span> (trezentos mil reais), conforme o caso, multiplicados pelo número de meses compreendidos entre o início de atividade e o final do respectivo ano-calendário, considerada a fração de mês como mês completo.
 >
 > § 3º Caso a receita bruta acumulada pela empresa no ano-calendário de início de atividade ultrapasse quaisquer dos sublimites previstos no § 2º, o estabelecimento da EPP localizado na unidade da federação cujo sublimite for ultrapassado estará impedido de recolher o ICMS e o ISS pelo Simples Nacional.
 >
 > § 4º Os efeitos do impedimento previsto no § 3º:
-> I - serão retroativos ao início de atividade se o excesso verificado em relação à receita bruta acumulada for superior a 20% (vinte por cento) dos sublimites previstos no § 2º;
-> II - ocorrerão a partir do ano-calendário subsequente se o excesso verificado em relação à receita bruta acumulada não for superior a 20% (vinte por cento) dos sublimites previstos no § 2º.
+> I - serão <span class="g-cond">retroativos</span> ao início de atividade se o excesso verificado em relação à receita bruta acumulada for <span class="g-num">superior a 20% (vinte por cento)</span> dos sublimites previstos no § 2º;
+> II - ocorrerão a partir do <span class="g-prazo">ano-calendário subsequente</span> se o excesso verificado em relação à receita bruta acumulada não for superior a 20% (vinte por cento) dos sublimites previstos no § 2º.
 >
-> § 5º O ICMS e o ISS voltarão a ser recolhidos pelo Simples Nacional no ano subsequente, caso no Estado ou no Distrito Federal passe a vigorar sublimite de receita bruta superior ao que vinha sendo utilizado no ano-calendário em que ocorreu o excesso da receita bruta, exceto se o novo sublimite também houver sido ultrapassado.
+> § 5º O ICMS e o ISS voltarão a ser recolhidos pelo Simples Nacional no ano subsequente, caso no Estado ou no Distrito Federal passe a vigorar sublimite de receita bruta superior ao que vinha sendo utilizado no ano-calendário em que ocorreu o excesso da receita bruta, <span class="g-cond">exceto se</span> o novo sublimite também houver sido ultrapassado.
 >
-> § 6º Na hipótese de início de atividade no ano-calendário imediatamente anterior ao da opção, caso a receita bruta acumulada pela empresa no ano-calendário de início de atividade ultrapasse quaisquer dos sublimites do § 2º, o estabelecimento da EPP localizado na unidade da federação cujo sublimite for ultrapassado estará impedido de recolher o ICMS e o ISS pelo Simples Nacional já no ano de ingresso no Regime.
+> § 6º Na hipótese de início de atividade no ano-calendário imediatamente anterior ao da opção, caso a receita bruta acumulada pela empresa no ano-calendário de início de atividade ultrapasse quaisquer dos sublimites do § 2º, o estabelecimento da EPP localizado na unidade da federação cujo sublimite for ultrapassado estará impedido de recolher o ICMS e o ISS pelo Simples Nacional <mark>já no ano de ingresso no Regime</mark>.
 >
-> § 7º Na hipótese prevista no § 3º, a EPP impedida de recolher o ICMS e o ISS pelo Simples Nacional ficará sujeita ao pagamento da totalidade ou diferença dos respectivos tributos, devidos em conformidade com as normas gerais de incidência, acrescidos, apenas, de juros de mora, quando o pagamento for efetuado antes do início de procedimento de ofício, ressalvada a hipótese prevista no § 4º.
+> § 7º Na hipótese prevista no § 3º, a EPP impedida de recolher o ICMS e o ISS pelo Simples Nacional ficará sujeita ao pagamento da totalidade ou diferença dos respectivos tributos, devidos em conformidade com as normas gerais de incidência, acrescidos, <span class="g-cond">apenas, de juros de mora</span>, quando o pagamento for efetuado <span class="g-cond">antes do início de procedimento de ofício</span>, ressalvada a hipótese prevista no § 4º.
 >
 > § 8º Nas hipóteses previstas neste artigo, ficarão sujeitos às normas gerais de incidência do ICMS e do ISS, conforme o caso:
 > I - quando excederem o sublimite previsto no caput do art. 9º, os estabelecimentos localizados nas unidades da Federação que o adotarem;
-> II - quando excederem o sublimite previsto no § 1º do art. 9º, todos os estabelecimentos da empresa, independentemente de sua localização.
+> II - quando excederem o sublimite previsto no § 1º do art. 9º, <mark>todos os estabelecimentos</mark> da empresa, independentemente de sua localização.
 >
-> § 9º Para fins do disposto neste artigo, serão consideradas, separadamente, as receitas brutas auferidas no mercado interno e aquelas decorrentes de exportação para o exterior.
+> § 9º Para fins do disposto neste artigo, serão consideradas, <span class="g-cond">separadamente</span>, as receitas brutas auferidas no mercado interno e aquelas decorrentes de exportação para o exterior.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Da Definição de Microempresa e de Empresa de Pequeno Porte (arts. 3º a 3º-B da LC nº 123/2006)]]: a régua de 20% do excesso e a lupa que compara limite geral, limite de início e sublimite.
@@ -8397,18 +8397,18 @@ Receita a prazo no regime de caixa *(art. 20, p. 24)*:
 
 > [!quote]- Texto literal: Arts. 19 e 20 (Res. CGSN 140, p. 23–24)
 > Art. 19. A opção pelo regime de reconhecimento de receita bruta a que se refere o § 1º do art. 16 deverá ser registrada em aplicativo disponibilizado no Portal do Simples Nacional no momento da apuração dos valores devidos:
-> I - relativos ao mês de novembro de cada ano-calendário, com efeitos para o ano-calendário subsequente, na hipótese de ME ou EPP já optante pelo Simples Nacional;
-> II - relativos ao mês de dezembro, com efeitos para o ano-calendário subsequente, na hipótese de ME ou EPP em início de atividade, com efeitos da opção pelo Simples Nacional no mês de dezembro; e
-> III - relativos ao mês de início dos efeitos da opção pelo Simples Nacional, nas demais hipóteses, com efeitos para o próprio ano-calendário.
+> I - relativos ao <span class="g-prazo">mês de novembro</span> de cada ano-calendário, com efeitos para o ano-calendário subsequente, na hipótese de ME ou EPP já optante pelo Simples Nacional;
+> II - relativos ao <span class="g-prazo">mês de dezembro</span>, com efeitos para o ano-calendário subsequente, na hipótese de ME ou EPP em início de atividade, com efeitos da opção pelo Simples Nacional no mês de dezembro; e
+> III - relativos ao mês de início dos efeitos da opção pelo Simples Nacional, nas demais hipóteses, com efeitos para o <mark>próprio ano-calendário</mark>.
 >
-> Parágrafo único. A opção pelo Regime de Caixa servirá exclusivamente para a apuração dabase de cálculo mensal, e o Regime de Competência deve ser aplicado para as demais finalidades, especialmente, para determinação dos limites e sublimites e da alíquota a ser aplicada sobre a receita bruta recebida no mês.
+> Parágrafo único. A opção pelo Regime de Caixa servirá <span class="g-cond">exclusivamente</span> para a apuração dabase de cálculo mensal, e o <mark>Regime de Competência</mark> deve ser aplicado para as demais finalidades, especialmente, para determinação dos limites e sublimites e da alíquota a ser aplicada sobre a receita bruta recebida no mês.
 >
 > Art. 20. Para a ME ou a EPP optante pelo Regime de Caixa:
-> I - na prestação de serviços ou nas operações com mercadorias com valores a receber a prazo, a parcela não vencida deverá OBRIGATORIAMENTE integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional até o último mês do ano-calendário subsequente àquele em que tenha ocorrido a respectiva prestação de serviço ou operação com mercadorias;
+> I - na prestação de serviços ou nas operações com mercadorias com valores a receber a prazo, a parcela não vencida deverá <span class="g-cond">OBRIGATORIAMENTE</span> integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional <span class="g-prazo">até o último mês do ano-calendário subsequente</span> àquele em que tenha ocorrido a respectiva prestação de serviço ou operação com mercadorias;
 > II - a receita auferida e ainda não recebida deverá integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional, na hipótese de:
-> a) encerramento de atividade, no mês em que ocorrer o evento;
-> b) retorno ao Regime de Competência, no último mês de vigência do Regime de Caixa; e
-> c) exclusão do Simples Nacional, no mês anterior ao dos efeitos da exclusão;
+> a) <mark>encerramento de atividade</mark>, no mês em que ocorrer o evento;
+> b) <mark>retorno ao Regime de Competência</mark>, no último mês de vigência do Regime de Caixa; e
+> c) exclusão do Simples Nacional, no <span class="g-prazo">mês anterior ao dos efeitos da exclusão</span>;
 > III - o registro dos valores a receber deverá ser mantido nos termos do art. 77; e
 > IV - na hipótese do impedimento de que trata o art. 12, e havendo a continuidade do Regime de Caixa, a receita auferida e ainda não recebida deverá integrar a base de cálculo do ICMS e do ISS do mês anterior ao dos efeitos do impedimento e seu recolhimento deve ser feito diretamente ao respectivo ente federado, na forma por ele estabelecida, observados os arts. 21 a 24. (2018)
 
@@ -8466,29 +8466,29 @@ Início de atividade e RBT12 *(art. 22, §§2º a 4º, p. 26)*:
 > Art. 21. Para fins do disposto nesta Resolução, considera-se:
 > I - alíquota nominal a constante dos Anexos I a V desta Resolução;
 > II - alíquota efetiva o resultado de: , em que:
-> a) RBT12: receita bruta acumulada nos doze meses anteriores ao período de apuração;
+> a) RBT12: <mark>receita bruta acumulada</mark> nos <span class="g-prazo">doze meses anteriores</span> ao período de apuração;
 > b) Aliq: alíquota nominal constante dos Anexos I a V desta Resolução; e
 > c) PD: parcela a deduzir constante dos Anexos I a V desta Resolução; e
 > III - percentual efetivo de cada tributo o calculado mediante multiplicação da alíquota efetiva pelo percentual de repartição constante dos Anexos I a V desta Resolução, observando-se que:
-> a) o percentual efetivo máximo destinado ao ISS será de 5% (cinco por cento), e que eventual diferença será transferida, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual; e
+> a) o percentual efetivo máximo destinado ao ISS será de <span class="g-num">5% (cinco por cento)</span>, e que eventual diferença será <mark>transferida, de forma proporcional, aos tributos federais</mark> da mesma faixa de receita bruta anual; e
 > b) o valor da RBT12, quando for superior ao limite da 5ª faixa de receita bruta anual prevista nos Anexos I a V desta Resolução, nas situações em que o sublimite de que trata o § 1º do art. 9º não for excedido, o percentual efetivo do ICMS e do ISS será calculado mediante aplicação da fórmula {[(RBT12 × alíquota nominal da 5ª faixa) - (menos) a Parcela a Deduzir da 5ª Faixa]/RBT12} × o Percentual de Distribuição do ICMS e do ISS da 5ª faixa.
 >
-> Parágrafo único. Apenas para efeito de determinação das alíquotas efetivas, quando a RBT12 de que trata o inciso II do caput for igual a zero, considerar-se-á R$ 1,00 (um real).
+> Parágrafo único. Apenas para efeito de determinação das alíquotas efetivas, quando a RBT12 de que trata o inciso II do caput for igual a zero, considerar-se-á <span class="g-num">R$ 1,00 (um real)</span>.
 
 > [!quote]- Texto literal: Art. 22, §§1º a 5º (Res. CGSN 140, p. 26–27)
-> § 1º Para efeito de determinação da alíquota, o sujeito passivo utilizará a receita bruta total acumulada auferida nos 12 (doze) meses anteriores ao do período de apuração.
+> § 1º Para efeito de determinação da alíquota, o sujeito passivo utilizará a receita bruta total acumulada auferida nos <span class="g-prazo">12 (doze) meses anteriores</span> ao do período de apuração.
 >
-> § 2º No caso de início de atividade no próprio ano-calendário da opção pelo Simples Nacional, para efeito de determinação da alíquota no 1º (primeiro) mês de atividade, o sujeito passivo utilizará, como receita bruta total acumulada, a receita auferida no próprio mês de apuração multiplicada por 12 (doze).
+> § 2º No caso de início de atividade no próprio ano-calendário da opção pelo Simples Nacional, para efeito de determinação da alíquota no 1º (primeiro) mês de atividade, o sujeito passivo utilizará, como receita bruta total acumulada, a <mark>receita auferida no próprio mês de apuração</mark> <span class="g-num">multiplicada por 12 (doze)</span>.
 >
-> § 3º Na hipótese prevista no § 2º, para efeito de determinação da alíquota nos 11 (onze) meses posteriores ao do início de atividade, o sujeito passivo utilizará a média aritmética da receita bruta total auferida nos meses anteriores ao do período de apuração, multiplicada por 12 (doze).
+> § 3º Na hipótese prevista no § 2º, para efeito de determinação da alíquota nos <span class="g-prazo">11 (onze) meses posteriores</span> ao do início de atividade, o sujeito passivo utilizará a <mark>média aritmética da receita bruta total</mark> auferida nos meses anteriores ao do período de apuração, multiplicada por 12 (doze).
 > ⚠️ Corrigido na auditoria de 27/11: o § 3º estava truncado ("nos 11 (onze) meses meses anteriores ao do período de apuração…") e sem a regra da média aritmética; texto da Resolução CGSN 140 extraído por script.
 >
 > § 4º Na hipótese de início de atividade em ano-calendário imediatamente anterior ao da opção pelo Simples Nacional, o sujeito passivo utilizará:
-> I - a regra prevista no § 3º até completar 12 (doze) meses de atividade; e
-> II - a regra prevista no § 1º a partir do décimo terceiro mês de atividade.
+> I - a regra prevista no § 3º até completar <span class="g-prazo">12 (doze) meses de atividade</span>; e
+> II - a regra prevista no § 1º a partir do <span class="g-prazo">décimo terceiro mês</span> de atividade.
 >
-> § 5º Serão adotadas as alíquotas correspondentes às últimas faixas de receita bruta das tabelas dos Anexos I a V desta Resolução, quando, cumulativamente, a receita bruta acumulada:
-> I - nos 12 (doze) meses anteriores ao do período de apuração for superior a qualquer um dos limites previstos no § 1º do art. 2º, observado o disposto nos §§ 2º a 4º do caput; e
+> § 5º Serão adotadas as alíquotas correspondentes às últimas faixas de receita bruta das tabelas dos Anexos I a V desta Resolução, quando, <span class="g-cond">cumulativamente</span>, a receita bruta acumulada:
+> I - nos <span class="g-prazo">12 (doze) meses anteriores</span> ao do período de apuração for superior a qualquer um dos limites previstos no § 1º do art. 2º, observado o disposto nos §§ 2º a 4º do caput; e
 > II - no ano-calendário em curso for igual ou inferior aos limites previstos no § 1º do art. 2º.
 
 > [!tip]- Lupa: alíquota efetiva, RBT12 e o que muda quando estoura o sublimite ou o limite
@@ -8539,19 +8539,19 @@ Fator "r" *(art. 26, p. 38–41)*: razão entre a **folha de salários dos 12 me
 | Após o mês de início | FS12 = 0 e RBT12r > 0 | <mark>0,01</mark> |
 
 > [!quote]- Texto literal: Art. 26 (Res. CGSN 140, p. 38–41)
-> Art. 26. Na hipótese de a ME ou EPP optante pelo Simples Nacional obter receitas decorrentes da prestação de serviços previstas no inciso V do § 1º do art. 25, deverá apurar o fator "r", que é a razão entre a:
-> I - folha de salários, incluídos encargos, nos 12 (doze) meses anteriores ao período de apuração; e
-> II - receita bruta total acumulada auferida nos mercados interno e externo nos 12 (doze) meses anteriores ao período de apuração.
+> Art. 26. Na hipótese de a ME ou EPP optante pelo Simples Nacional obter receitas decorrentes da prestação de serviços previstas no inciso V do § 1º do art. 25, <mark>deverá apurar o fator "r"</mark>, que é a razão entre a:
+> I - <mark>folha de salários, incluídos encargos</mark>, nos 12 (doze) meses anteriores ao período de apuração; e
+> II - <mark>receita bruta total acumulada</mark> auferida nos mercados interno e externo nos 12 (doze) meses anteriores ao período de apuração.
 >
-> § 1º Para efeito do disposto no inciso I do caput, considera-se folha de salários, incluídos encargos, o montante pago nos 12 (doze) meses anteriores ao do período de apuração a título de remuneração a pessoas físicas decorrentes do trabalho e de pró-labore, acrescido do montante efetivamente recolhido a título de contribuição patronal previdenciária e para o Fundo de Garantia do Tempo de Serviço (FGTS). (2019)
+> § 1º Para efeito do disposto no inciso I do caput, considera-se folha de salários, incluídos encargos, o montante pago nos 12 (doze) meses anteriores ao do período de apuração a título de <mark>remuneração a pessoas físicas decorrentes do trabalho e de pró-labore</mark>, acrescido do montante <span class="g-cond">efetivamente recolhido</span> a título de contribuição patronal previdenciária e para o Fundo de Garantia do Tempo de Serviço (FGTS). (2019)
 >
 > § 2º Para efeito do disposto no § 1º:
-> I - deverão ser consideradas tão somente as remunerações informadas na forma prevista no inciso IV do art. 32 da Lei nº 8.212, de 1991; e (2019)
+> I - deverão ser consideradas <span class="g-cond">tão somente</span> as remunerações informadas na forma prevista no inciso IV do art. 32 da Lei nº 8.212, de 1991; e (2019)
 > II - consideram-se salários o valor da base de cálculo da contribuição prevista nos incisos I e III do art. 22 da Lei nº 8.212, de 1991, agregando-se o valor do décimo terceiro salário na competência da incidência da referida contribuição, na forma prevista no caput e nos §§ 1º e 2º do art. 7º da Lei nº 8.620, de 5 de janeiro de 1993.
 >
-> § 3º Não são considerados para efeito do disposto no inciso II do § 2º valores pagos a título de aluguéis e de distribuição de lucros.
+> § 3º <span class="g-cond">Não são considerados</span> para efeito do disposto no inciso II do § 2º valores pagos a título de <mark>aluguéis e de distribuição de lucros</mark>.
 >
-> § 4º Na hipótese de a ME ou EPP ter menos de 13 (treze) meses de atividade, adotar-se-ão, para a determinação da folha de salários anualizada, incluídos encargos, os mesmos critérios para a determinação da receita bruta total acumulada, estabelecidos no art. 22, no que couber. (2018)
+> § 4º Na hipótese de a ME ou EPP ter menos de <span class="g-prazo">13 (treze) meses</span> de atividade, adotar-se-ão, para a determinação da folha de salários anualizada, incluídos encargos, os mesmos critérios para a determinação da receita bruta total acumulada, estabelecidos no art. 22, no que couber. (2018)
 >
 > § 5º Para fins de determinação do fator "r", considera-se:
 > I - PA, o período de apuração relativo ao cálculo;
@@ -8561,15 +8561,15 @@ Fator "r" *(art. 26, p. 38–41)*: razão entre a **folha de salários dos 12 me
 > V - RBT12r, a receita bruta acumulada dos 12 (doze) meses anteriores ao PA, considerando conjuntamente as receitas brutas auferidas no mercado interno e aquelas decorrentes da exportação.
 >
 > § 6º Para o cálculo do fator "r" referente a período de apuração do mês de início de atividades:
-> I - se a FSPA for maior do que 0 (zero) e a RPAr for igual a 0 (zero), o fator "r" será igual a 0,28 (vinte e oito centésimos); (2019)
-> II - se a FSPA for igual a 0 (zero) e a RPAr for maior do que 0 (zero), o fator "r" será igual a 0,01 (um centésimo); e (2019)
+> I - se a FSPA for maior do que 0 (zero) e a RPAr for igual a 0 (zero), o fator "r" será igual a <span class="g-num">0,28 (vinte e oito centésimos)</span>; (2019)
+> II - se a FSPA for igual a 0 (zero) e a RPAr for maior do que 0 (zero), o fator "r" será igual a <span class="g-num">0,01 (um centésimo)</span>; e (2019)
 > III - se a FSPA e a RPAr forem maiores do que 0 (zero), o fator "r" corresponderá à divisão entre a FSPA e a RPAr. (2019)
 >
 > § 7º Para o cálculo do fator "r" referente a período de apuração posterior ao mês de início de atividades:
-> I - se FS12 e RBT12r forem iguais a 0 (zero), o fator "r" será igual a 0,01 (um centésimo);
-> II - se a FS12 for maior do que 0 (zero), e a RBT12r for igual a 0 (zero), o fator "r" será igual a 0,28 (vinte e oito centésimos);
+> I - se FS12 e RBT12r forem iguais a 0 (zero), o fator "r" será igual a <span class="g-num">0,01 (um centésimo)</span>;
+> II - se a FS12 for maior do que 0 (zero), e a RBT12r for igual a 0 (zero), o fator "r" será igual a <span class="g-num">0,28 (vinte e oito centésimos)</span>;
 > III - se a FS12 e a RBT12r forem maiores do que 0 (zero), o fator "r" corresponderá à divisão entre a FS12 e a RBT12r; e
-> IV - se a FS12 for igual a 0 (zero) e a RBT12r for maior do que 0 (zero), o fator "r" corresponderá a 0,01 (um centésimo). (2019)
+> IV - se a FS12 for igual a 0 (zero) e a RBT12r for maior do que 0 (zero), o fator "r" corresponderá a <span class="g-num">0,01 (um centésimo)</span>. (2019)
 
 **LC 123/2006: quais serviços vão para o Anexo III, IV ou V (art. 18, §§5º-B a 5º-M)**
 
@@ -8711,55 +8711,55 @@ Valores fixos mensais de ICMS e ISS para ME *(art. 33, p. 47–48)*:
 - Quem estava na faixa até R$ 180 mil e passa desse valor continua no valor fixo da faixa menor (§8º); quem excede R$ 360 mil fica <mark>impedida</mark> do valor fixo a partir do <mark>mês subsequente</mark> ao excesso (§9º).
 
 > [!quote]- Texto literal: Arts. 29, 30, 31 e 33 (Res. CGSN 140, p. 45–48)
-> Art. 29. Os Estados e o Distrito Federal deverão observar o prazo mínimo de 60 (sessenta) dias, contado a partir do primeiro dia do mês do fato gerador da obrigação tributária, para estabelecer a data de vencimento do ICMS devido por substituição tributária, por tributação concentrada em uma única etapa (monofásica) e por antecipação tributária com ou sem encerramento de tributação, nas hipóteses em que a responsabilidade recair sobre operações ou prestações subsequentes.
+> Art. 29. Os Estados e o Distrito Federal deverão observar o prazo mínimo de <span class="g-prazo">60 (sessenta) dias</span>, contado a partir do <mark>primeiro dia do mês do fato gerador</mark> da obrigação tributária, para estabelecer a data de vencimento do ICMS devido por substituição tributária, por tributação concentrada em uma única etapa (monofásica) e por antecipação tributária com ou sem encerramento de tributação, nas hipóteses em que a responsabilidade recair sobre operações ou prestações subsequentes.
 >
 > Parágrafo único. O disposto no caput:
 > I - aplica-se na hipótese de a ME ou EPP optante estar obrigada ao recolhimento do imposto diretamente ao Estado ou ao Distrito Federal, na forma prevista na respectiva legislação, observado o disposto no inciso V do art. 103; e
-> II - não se aplica:
+> II - <span class="g-cond">não se aplica</span>:
 > a) no caso de a ME ou a EPP estar impedida de recolher o ICMS no âmbito do Simples Nacional nos termos do art. 12; e
-> b) quando a optante se encontrar em situação irregular, conforme definido na legislação da respectiva unidade federada.
+> b) quando a optante se encontrar em <mark>situação irregular</mark>, conforme definido na legislação da respectiva unidade federada.
 >
-> Art. 30. Na apuração dos valores devidos no âmbito do Simples Nacional, a imunidade constitucional sobre alguns tributos não afeta a incidência quanto aos demais, caso em que a alíquota aplicável corresponderá ao somatório dos percentuais dos tributos não alcançados pela imunidade.
+> Art. 30. Na apuração dos valores devidos no âmbito do Simples Nacional, a imunidade constitucional sobre alguns tributos <mark>não afeta a incidência quanto aos demais</mark>, caso em que a alíquota aplicável corresponderá ao somatório dos percentuais dos tributos não alcançados pela imunidade.
 >
 > Art. 31. O Estado, o Distrito Federal ou o Município tem competência para, com relação à ME ou à EPP optante pelo Simples Nacional, na forma prevista nesta Resolução:
-> I - conceder isenção ou redução do ICMS ou do ISS; e
-> II - estabelecer valores fixos para recolhimento do ICMS ou do ISS.
+> I - conceder <mark>isenção ou redução do ICMS ou do ISS</mark>; e
+> II - estabelecer <mark>valores fixos</mark> para recolhimento do ICMS ou do ISS.
 >
-> Parágrafo único. Quanto ao ISS, os benefícios de que tratam os incisos I e II do caput não poderão resultar em percentual menor do que 2% (dois por cento), exceto para os serviços a que se referem os subitens 7.02, 7.05 e 16.01 da lista anexa à Lei Complementar nº 116, de 2003.
+> Parágrafo único. Quanto ao ISS, os benefícios de que tratam os incisos I e II do caput não poderão resultar em percentual menor do que <span class="g-num">2% (dois por cento)</span>, <span class="g-cond">exceto</span> para os serviços a que se referem os subitens 7.02, 7.05 e 16.01 da lista anexa à Lei Complementar nº 116, de 2003.
 >
-> Art. 33. Os Estados, o Distrito Federal e os Municípios, no âmbito de suas respectivas competências, independentemente da receita bruta auferida no mês pelo contribuinte, poderão adotar valores fixos mensais, inclusive por meio de regime de estimativa fiscal ou arbitramento, para o recolhimento do ICMS e do ISS devido por ME que tenha auferido receita bruta total acumulada, nos mercados interno e externo, conjuntamente, no ano-calendário anterior, de até R$ 360.000,00 (trezentos e sessenta mil reais), observado o disposto neste artigo.
+> Art. 33. Os Estados, o Distrito Federal e os Municípios, no âmbito de suas respectivas competências, <span class="g-cond">independentemente da receita bruta auferida no mês</span> pelo contribuinte, poderão adotar <mark>valores fixos mensais</mark>, inclusive por meio de regime de estimativa fiscal ou arbitramento, para o recolhimento do ICMS e do ISS devido por ME que tenha auferido receita bruta total acumulada, nos mercados interno e externo, conjuntamente, no ano-calendário anterior, de até <span class="g-num">R$ 360.000,00 (trezentos e sessenta mil reais)</span>, observado o disposto neste artigo.
 >
 > § 1º Os valores fixos estabelecidos pelos Estados, pelo Distrito Federal e pelos Municípios em determinado ano-calendário:
-> I - só serão aplicados a partir do ano-calendário seguinte;
+> I - <span class="g-cond">só</span> serão aplicados a partir do <span class="g-prazo">ano-calendário seguinte</span>;
 > II - deverão abranger todas as empresas OU apenas aquelas que se situem em determinadoramo de atividade, que tenham, em qualquer caso, auferido receita bruta no ano-calendário anterior até o limite previsto no caput, ressalvado o disposto no § 3º; e
 > III - deverão ser estabelecidos obrigatória e individualmente para cada faixa de receita prevista nos incisos I e II do § 2º.
 >
 > § 2º Observado o disposto no parágrafo único do art. 31 e no § 4º deste artigo, os valores fixos mensais estabelecidos no caput não poderão exceder a:
 > I - para a ME que no ano-calendário anterior tenha auferido receita bruta de até R$ 180.000,00 (cento e oitenta mil reais):
-> a) R$ 108,00 (cento e oito reais), no caso de ICMS; e
-> b) R$ 162,75 (cento e sessenta e dois reais e setenta e cinco centavos), no caso de ISS; e
+> a) <span class="g-num">R$ 108,00</span> (cento e oito reais), no caso de ICMS; e
+> b) <span class="g-num">R$ 162,75</span> (cento e sessenta e dois reais e setenta e cinco centavos), no caso de ISS; e
 > II - para a ME que no ano-calendário anterior tenha auferido receita bruta entre R$ 180.000,00 (cento e oitenta mil reais) e R$ 360.000,00 (trezentos e sessenta mil reais):
-> a) R$ 295,50 (duzentos e noventa e cinco reais e cinquenta centavos), no caso de ICMS; e
-> b) R$ 427,50 (quatrocentos e vinte e sete reais e cinquenta centavos), no caso de ISS.
+> a) <span class="g-num">R$ 295,50</span> (duzentos e noventa e cinco reais e cinquenta centavos), no caso de ICMS; e
+> b) <span class="g-num">R$ 427,50</span> (quatrocentos e vinte e sete reais e cinquenta centavos), no caso de ISS.
 >
-> § 3º Fica impedida de adotar os valores fixos mensais de que trata este artigo a ME que
-> I - possua mais de um estabelecimento;
-> II - esteja no ano-calendário de início de atividade;
+> § 3º Fica <span class="g-cond">impedida</span> de adotar os valores fixos mensais de que trata este artigo a ME que
+> I - possua <mark>mais de um estabelecimento</mark>;
+> II - esteja no ano-calendário de <mark>início de atividade</mark>;
 > III - exerça mais de um ramo de atividade:
 > a) com valores fixos distintos, para o mesmo imposto, estabelecidos pelo respectivo ente federado; ou
 > b) quando pelo menos um dos ramos de atividade exercido não esteja sujeito ao valor fixo, para o mesmo imposto, estabelecido pelo respectivo ente federado.
 >
 > § 4º O limite de que trata o caput deverá ser proporcionalizado na hipótese de a ME ter iniciado suas atividades no ano-calendário anterior, utilizando-se da média aritmética da receita bruta total dos meses desse ano-calendário, multiplicada por 12 (doze).
 >
-> § 5º O valor fixo apurado na forma prevista neste artigo será devido ainda que tenha ocorrido retenção ou substituição tributária dos impostos a que se refere o caput, observado o disposto no inciso IV do art. 27.
+> § 5º O valor fixo apurado na forma prevista neste artigo será devido <span class="g-cond">ainda que</span> tenha ocorrido retenção ou substituição tributária dos impostos a que se refere o caput, observado o disposto no inciso IV do art. 27.
 >
 > § 6º Na hipótese de ISS devido a outro Município, o imposto deverá ser recolhido nos termos dos arts. 21 a 26 e 148, sem prejuízo do recolhimento do valor fixo devido ao Município de localização do estabelecimento.
 >
-> § 7º O valor fixo de que trata o caput deverá ser incluído no valor devido pela ME relativamente ao Simples Nacional.
+> § 7º O valor fixo de que trata o caput deverá ser <mark>incluído no valor devido</mark> pela ME relativamente ao Simples Nacional.
 >
-> § 8º A empresa sujeita a valor fixo na forma prevista no inciso I do § 2º que, no ano-calendário, auferir receita bruta acima de R$ 180.000,00 (cento e oitenta mil reais) continuará a recolher o valor fixo previsto naquele dispositivo, ressalvado o disposto no § 9º.
+> § 8º A empresa sujeita a valor fixo na forma prevista no inciso I do § 2º que, no ano-calendário, auferir receita bruta acima de R$ 180.000,00 (cento e oitenta mil reais) <mark>continuará a recolher o valor fixo</mark> previsto naquele dispositivo, ressalvado o disposto no § 9º.
 >
-> § 9º A empresa que, no ano-calendário, exceder o limite de receita bruta previsto no caput fica impedida de recolher o ICMS ou o ISS pela sistemática de valor fixo, a partir do mês subsequente à ocorrência do excesso, sujeitando-se à apuração desses tributos pela sistemática aplicável às demais empresas optantes pelo Simples Nacional.
+> § 9º A empresa que, no ano-calendário, exceder o limite de receita bruta previsto no caput fica <span class="g-cond">impedida</span> de recolher o ICMS ou o ISS pela sistemática de valor fixo, a partir do <span class="g-prazo">mês subsequente à ocorrência do excesso</span>, sujeitando-se à apuração desses tributos pela sistemática aplicável às demais empresas optantes pelo Simples Nacional.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]]: onde a nota trata das imunidades; o art. 30 da Resolução só define como o Simples soma os percentuais dos tributos **não** alcançados pela imunidade.
@@ -8777,21 +8777,21 @@ Valores fixos mensais de ICMS e ISS para ME *(art. 33, p. 47–48)*:
 - O destinatário que usa crédito indevido ou a maior **estorna** o crédito, sem prejuízo das sanções ao emitente (art. 62, parágrafo único).
 
 > [!quote]- Texto literal: Arts. 58 e 60 (Res. CGSN 140, p. 60–65)
-> Art. 58. A ME ou EPP optante pelo Simples Nacional não fará jus à apropriação nem transferirá créditos relativos a impostos ou contribuições abrangidos pelo Simples Nacional.
+> Art. 58. A ME ou EPP optante pelo Simples Nacional <mark>não fará jus à apropriação nem transferirá créditos</mark> relativos a impostos ou contribuições abrangidos pelo Simples Nacional.
 >
-> § 1º As pessoas jurídicas e aquelas a elas equiparadas pela legislação tributária, não optantes pelo Simples Nacional, terão direito ao crédito correspondente ao ICMS incidente sobre as suas aquisições de mercadorias de ME ou EPP optante pelo Simples Nacional, <mark style="background:rgba(255,0,0,0.25)">desde que destinadas à comercialização ou à industrialização</mark> e observado, como limite, o ICMS efetivamente devido pelas optantes pelo Simples Nacional em relação a essas aquisições, aplicando-se o disposto nos arts. 60 a 62.
+> § 1º As pessoas jurídicas e aquelas a elas equiparadas pela legislação tributária, não optantes pelo Simples Nacional, terão direito ao crédito correspondente ao ICMS incidente sobre as suas aquisições de mercadorias de ME ou EPP optante pelo Simples Nacional, <mark style="background:rgba(255,0,0,0.25)"><span class="g-cond">desde que</span> destinadas à comercialização ou à industrialização</mark> e observado, como limite, o ICMS efetivamente devido pelas optantes pelo Simples Nacional em relação a essas aquisições, aplicando-se o disposto nos arts. 60 a 62.
 >
-> § 2º Mediante deliberação exclusiva e unilateral dos Estados e do Distrito Federal, poderá ser concedido às pessoas jurídicas e àquelas a elas equiparadas pela legislação tributária, não optantes pelo Simples Nacional, crédito correspondente ao ICMS incidente sobre os insumos utilizados nas mercadorias adquiridas de indústria optante pelo Simples Nacional, sendo vedado o estabelecimento de diferenciação no valor do crédito em razão da procedência dessas mercadorias.
+> § 2º Mediante deliberação exclusiva e unilateral <span class="g-comp">dos Estados e do Distrito Federal</span>, poderá ser concedido às pessoas jurídicas e àquelas a elas equiparadas pela legislação tributária, não optantes pelo Simples Nacional, crédito correspondente ao ICMS incidente sobre os insumos utilizados nas mercadorias adquiridas de indústria optante pelo Simples Nacional, sendo <span class="g-cond">vedado</span> o estabelecimento de diferenciação no valor do crédito em razão da procedência dessas mercadorias.
 >
-> § 3º As pessoas jurídicas sujeitas ao regime de apuração não cumulativa da Contribuição para o PIS/Pasep e da Cofins, observadas as vedações previstas e demais disposições da legislação aplicável, podem descontar créditos calculados em relação às aquisições de bens e serviços de pessoa jurídica optante pelo Simples Nacional.
+> § 3º As pessoas jurídicas sujeitas ao regime de apuração não cumulativa da Contribuição para o PIS/Pasep e da Cofins, observadas as vedações previstas e demais disposições da legislação aplicável, <mark>podem descontar créditos</mark> calculados em relação às aquisições de bens e serviços de pessoa jurídica optante pelo Simples Nacional.
 >
 > Art. 60. A ME ou a EPP optante pelo Simples Nacional que emitir nota fiscal com direito ao crédito estabelecido no § 1º do art. 58, consignará no campo destinado às informações complementares ou, em sua falta, no corpo da nota fiscal, a expressão: "PERMITE O APROVEITAMENTO DO CRÉDITO DE ICMS NO VALOR DE R$...; CORRESPONDENTE À ALÍQUOTA DE...%, NOS TERMOS DO ART. 23 DA LEI COMPLEMENTAR Nº 123, DE 2006".
 >
-> § 1º A alíquota aplicável ao cálculo do crédito a que se refere o caput, corresponderá ao percentual efetivo calculado com base na faixa de receita bruta no mercado interno a que a ME ou a EPP estiver sujeita no mês anterior ao da operação, mediante aplicação das alíquotas nominais constantes dos Anexos I ou II desta Resolução, da seguinte forma: {[(RBT12 × alíquota nominal) - (menos) Parcela a Deduzir]/RBT12} × Percentual de Distribuição do ICMS.
+> § 1º A alíquota aplicável ao cálculo do crédito a que se refere o caput, corresponderá ao <mark>percentual efetivo</mark> calculado com base na faixa de receita bruta no mercado interno a que a ME ou a EPP estiver sujeita no <span class="g-prazo">mês anterior ao da operação</span>, mediante aplicação das alíquotas nominais constantes dos Anexos I ou II desta Resolução, da seguinte forma: {[(RBT12 × alíquota nominal) - (menos) Parcela a Deduzir]/RBT12} × Percentual de Distribuição do ICMS.
 >
 > § 2º Será considerada a média aritmética da receita bruta total dos meses que antecederem o mês anterior ao da operação, multiplicada por 12 (doze), na hipótese de a empresa ter iniciado suas atividades há menos de 13 (treze) meses da operação.
 >
-> § 3º O percentual de crédito de ICMS corresponderá a 1,36% (um inteiro e trinta e seis centésimos por cento) <mark style="background:rgba(255,0,0,0.25)">para revenda de mercadorias</mark> e 1,44% (um inteiro e quarenta e quatro centésimos por cento) <mark style="background:rgba(255,0,0,0.25)">para venda de produtos industrializados pelo contribuinte</mark>, na hipótese de a operação ocorrer nos 2 (dois) primeiros meses de início de atividade da ME ou da EPP optante pelo Simples Nacional.
+> § 3º O percentual de crédito de ICMS corresponderá a <span class="g-num">1,36%</span> (um inteiro e trinta e seis centésimos por cento) <mark style="background:rgba(255,0,0,0.25)">para revenda de mercadorias</mark> e <span class="g-num">1,44%</span> (um inteiro e quarenta e quatro centésimos por cento) <mark style="background:rgba(255,0,0,0.25)">para venda de produtos industrializados pelo contribuinte</mark>, na hipótese de a operação ocorrer nos <span class="g-prazo">2 (dois) primeiros meses</span> de início de atividade da ME ou da EPP optante pelo Simples Nacional.
 >
 > § 4º No caso de redução de ICMS concedida pelo Estado ou Distrito Federal nos termos do art. 35, esta será considerada no cálculo do percentual de crédito de que tratam os §§ 1º e 3º, conforme critério de concessão disposto na legislação do ente.
 >
@@ -8816,14 +8816,14 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 | Geração do DAS (art. 42) | MEI: PGMEI; demais: PGDAS-D (a partir de jan/2012); DAS avulso e de cobrança, parcelamento, autuação ou dívida ativa por aplicativos próprios |
 
 > [!quote]- Texto literal: Arts. 38, 39 e 40 (Res. CGSN 140, p. 49–51)
-> Art. 38. O cálculo do valor devido na forma prevista no Simples Nacional deverá ser efetuado por meio da declaração gerada pelo "Programa Gerador do Documento de Arrecadação do Simples Nacional - Declaratório (PGDAS-D)", disponível no Portal do Simples Nacional na Internet.
+> Art. 38. O cálculo do valor devido na forma prevista no Simples Nacional deverá ser efetuado por meio da declaração gerada pelo "Programa Gerador do Documento de Arrecadação do Simples Nacional - Declaratório (<mark>PGDAS-D</mark>)", disponível no Portal do Simples Nacional na Internet.
 >
 > § 1º A ME ou EPP optante pelo Simples Nacional deverá, para cálculo dos tributos devidos mensalmente e geração do DAS, informar os valores relativos à totalidade das receitas correspondentes às suas operações e prestações realizadas no período, no aplicativo a que se refere o caput, observadas as demais disposições estabelecidas nesta Resolução.
 >
 > § 2º As informações prestadas no PGDAS-D:
-> I - têm caráter declaratório, constituindo confissão de dívida e instrumento hábil e suficiente para a exigência dos tributos e contribuições que não tenham sido recolhidos resultantes das informações nele prestadas; (2025)
-> II - deverão ser fornecidas à RFB mensalmente até o vencimento do prazo para pagamento dos tributos devidos no âmbito do Simples Nacional em cada mês, previsto no art. 40, relativamente aos fatos geradores ocorridos no mês anterior; e (2025)
-> III - serão compartilhadas entre as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios. (2025)
+> I - têm caráter declaratório, constituindo <mark>confissão de dívida</mark> e instrumento hábil e suficiente para a exigência dos tributos e contribuições que não tenham sido recolhidos resultantes das informações nele prestadas; (2025)
+> II - deverão ser fornecidas à RFB mensalmente <span class="g-prazo">até o vencimento do prazo para pagamento</span> dos tributos devidos no âmbito do Simples Nacional em cada mês, previsto no art. 40, relativamente aos fatos geradores ocorridos no mês anterior; e (2025)
+> III - serão <mark>compartilhadas entre as administrações tributárias</mark> da União, dos Estados, do Distrito Federal e dos Municípios. (2025)
 >
 > § 3º O cálculo de que trata o caput, relativamente aos períodos de apuração até dezembro de 2011, deverá ser efetuado por meio do Programa Gerador do Documento de Arrecadação do Simples Nacional (PGDAS), disponível no Portal do Simples Nacional na Internet.
 >
@@ -8831,29 +8831,29 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 >
 > Art. 39. A alteração das informações prestadas no PGDASD será efetuada por meio de retificação relativa ao respectivo período de apuração.
 >
-> § 1º A retificação terá a mesma natureza da declaração originariamente apresentada, substituindo-a integralmente, e servirá para declarar novos débitos, e aumentar ou reduzir os valores de débitos já informados.
+> § 1º A retificação terá a mesma natureza da declaração originariamente apresentada, <mark>substituindo-a integralmente</mark>, e servirá para declarar novos débitos, e aumentar ou reduzir os valores de débitos já informados.
 >
-> § 2º A retificação não produzirá efeitos quando tiver por objeto reduzir débitos relativos aos períodos de apuração:
-> I - cujos saldos a pagar tenham sido objeto de pedido de parcelamento deferido ou já tenham sido enviados à Procuradoria-Geral da Fazenda Nacional (PGFN) para inscrição em Dívida Ativa da União (DAU), ou, com relação ao ICMS ou ao ISS, transferidos ao Estado ou Município que tenha efetuado o convênio previsto no art. 139; ou
+> § 2º A retificação <span class="g-cond">não produzirá efeitos</span> quando tiver por objeto reduzir débitos relativos aos períodos de apuração:
+> I - cujos saldos a pagar tenham sido objeto de pedido de parcelamento deferido ou já tenham sido enviados à Procuradoria-Geral da Fazenda Nacional (PGFN) para <mark>inscrição em Dívida Ativa</mark> da União (DAU), ou, com relação ao ICMS ou ao ISS, transferidos ao Estado ou Município que tenha efetuado o convênio previsto no art. 139; ou
 > II - REVOGADO (2019)
 >
 > § 3º Na hipótese prevista no inciso I do § 2º, o ajuste dos valores dos débitos decorrentes da retificação no PGDAS-D, nos sistemas de cobrança pertinentes, poderá ser efetuado:
 > I - pelo Estado ou Município, com relação ao ICMS ou ISS, quando firmado o convênio previsto no art. 139 e os débitos já tiverem sido transferidos;
 > II - pela RFB, nos demais casos.
 >
-> § 4º O ajuste a que se refere o § 3º dependerá de prova inequívoca da ocorrência de erro de fato no preenchimento da declaração.
+> § 4º O ajuste a que se refere o § 3º dependerá de <mark>prova inequívoca da ocorrência de erro de fato</mark> no preenchimento da declaração.
 >
-> § 5º O direito de a ME ou EPP retificar as informações prestadas no PGDAS-D extingue-se em 5 (cinco) anos contados a partir do 1º (primeiro) dia do exercício seguinte àquele ao qual se refere a declaração.
+> § 5º O direito de a ME ou EPP retificar as informações prestadas no PGDAS-D extingue-se em <span class="g-prazo">5 (cinco) anos</span> contados a partir do <mark>1º (primeiro) dia do exercício seguinte</mark> àquele ao qual se refere a declaração.
 >
-> § 6º Não se considera espontânea e não produzirá efeitos a declaração entregue APÓS a data da ciência de início de procedimento fiscal relativo às informações declaradas ou retificadas. (2019)
+> § 6º <span class="g-cond">Não se considera espontânea</span> e não produzirá efeitos a declaração entregue APÓS a data da <mark>ciência de início de procedimento fiscal</mark> relativo às informações declaradas ou retificadas. (2019)
 >
-> Art. 40. Os tributos devidos, apurados na forma prevista nesta Resolução, deverão ser pagos até o dia 20 (vinte) do mês subsequente àquele em que houver sido auferida a receita bruta.
+> Art. 40. Os tributos devidos, apurados na forma prevista nesta Resolução, deverão ser pagos até o <span class="g-prazo">dia 20 (vinte) do mês subsequente</span> àquele em que houver sido auferida a receita bruta.
 >
-> § 1º Na hipótese de a ME ou EPP possuir filiais, o recolhimento dos tributos devidos no âmbito do Simples Nacional dar-se-á por intermédio da matriz.
+> § 1º Na hipótese de a ME ou EPP possuir filiais, o recolhimento dos tributos devidos no âmbito do Simples Nacional dar-se-á <mark>por intermédio da matriz</mark>.
 >
-> § 2º O valor não pago no prazo estabelecido no caput sujeitar-se-á à incidência de encargos legais na forma prevista na legislação do imposto sobre a renda.
+> § 2º O valor não pago no prazo estabelecido no caput sujeitar-se-á à incidência de encargos legais na forma prevista na <mark>legislação do imposto sobre a renda</mark>.
 >
-> § 3º Quando não houver expediente bancário no prazo estabelecido no caput, os tributos deverão ser pagos até o dia útil imediatamente posterior.
+> § 3º Quando não houver expediente bancário no prazo estabelecido no caput, os tributos deverão ser pagos até o <mark>dia útil imediatamente posterior</mark>.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Lançamento]]: onde a nota trata da constituição do crédito pelo lançamento; o PGDAS-D é declaração que constitui confissão de dívida (art. 38, §2º, I), e o art. 87, §8º, veda o lançamento de ofício dos débitos declarados.
@@ -8864,17 +8864,17 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 - A **CPP** fora do Simples Nacional é apurada na forma da norma específica da RFB, inclusive quando a empresa tem receitas do <mark>Anexo IV</mark>, isolada ou com receitas dos Anexos I, II, III ou V. *(art. 147, p. 133)*
 
 > [!quote]- Texto literal: Arts. 145 e 147 (Res. CGSN 140, p. 133)
-> Art. 145. Consideram-se isentos do imposto sobre a renda na fonte e na declaração de ajuste do beneficiário os valores efetivamente pagos ou distribuídos ao titular ou sócio da ME ou da EPP optante pelo Simples Nacional, salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados.
+> Art. 145. Consideram-se <mark>isentos do imposto sobre a renda</mark> na fonte e na declaração de ajuste do beneficiário os valores efetivamente pagos ou distribuídos ao titular ou sócio da ME ou da EPP optante pelo Simples Nacional, <span class="g-cond">salvo</span> os que corresponderem a pró-labore, aluguéis ou serviços prestados.
 >
-> § 1º A isenção de que trata o caput fica limitada ao valor resultante da aplicação dos percentuais de que trata o art. 15 da Lei nº 9.249, de 26 de dezembro de 1995, sobre a receita bruta mensal, no caso de antecipação de fonte, ou sobre a receita bruta total anual, no caso de declaração de ajuste, subtraído do valor devido no âmbito do Simples Nacional no período, relativo ao IRPJ.
+> § 1º A isenção de que trata o caput fica <span class="g-cond">limitada</span> ao valor resultante da aplicação dos percentuais de que trata o art. 15 da Lei nº 9.249, de 26 de dezembro de 1995, sobre a receita bruta mensal, no caso de antecipação de fonte, ou sobre a receita bruta total anual, no caso de declaração de ajuste, subtraído do valor devido no âmbito do Simples Nacional no período, relativo ao IRPJ.
 >
-> § 2º O disposto no § 1º não se aplica na hipótese de a ME ou a EPP manter escrituração contábil e evidenciar lucro superior àquele limite.
+> § 2º O disposto no § 1º <span class="g-cond">não se aplica</span> na hipótese de a ME ou a EPP manter <mark>escrituração contábil e evidenciar lucro superior</mark> àquele limite.
 >
-> § 3º O disposto neste artigo aplica-se ao MEI.
+> § 3º O disposto neste artigo <mark>aplica-se ao MEI</mark>.
 >
-> Art. 147. A apuração do valor relativo à Contribuição para a Seguridade Social destinada à Previdência Social a cargo da pessoa jurídica, não incluído no âmbito do Simples Nacional, deverá ser realizada na forma prevista em norma específica da RFB.
+> Art. 147. A apuração do valor relativo à Contribuição para a Seguridade Social destinada à Previdência Social a cargo da pessoa jurídica, não incluído no âmbito do Simples Nacional, deverá ser realizada na forma prevista em <span class="g-comp">norma específica da RFB</span>.
 >
-> Parágrafo único. Aplica-se o disposto no caput na hipótese de a ME ou a EPP auferir receitas sujeitas ao Anexo IV desta Resolução, de forma isolada ou concomitantemente com receitas sujeitas aos Anexos I, II, III ou V desta Resolução.
+> Parágrafo único. Aplica-se o disposto no caput na hipótese de a ME ou a EPP auferir <mark>receitas sujeitas ao Anexo IV</mark> desta Resolução, de forma isolada ou concomitantemente com receitas sujeitas aos Anexos I, II, III ou V desta Resolução.
 
 **LC 123/2006: repasses e declaração anual do MEI (arts. 22 e 25-B)**
 
@@ -8966,7 +8966,7 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 **Súmula 425/STJ:** a retenção de <mark>11%</mark> de contribuição previdenciária pelo tomador (cessão de mão de obra, Lei 8.212/91, art. 31) <mark>não se aplica</mark> às empresas optantes do Simples. *(Resumo Simples, p. 45, 67)*
 
 > [!quote]- Texto literal: Súmula STJ 425 (Resumo Simples, p. 45)
-> A retenção da contribuição para a seguridade social pelo tomador do serviço não se aplica às empresas optantes pelo Simples.
+> A retenção da contribuição para a seguridade social pelo tomador do serviço <mark>não se aplica às empresas optantes pelo Simples</mark>.
 
 **Art. 3º, §19 (LC 214/2025):** consideram-se <mark>todas as atividades, receitas e débitos</mark>, ainda que em cadastros distintos ou como contribuinte individual — o fracionamento em CNPJs distintos não afasta o enquadramento no Simples. *(Resumo Simples, p. 9–10)*
 
@@ -8985,11 +8985,11 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 - ⚠️ **Lei nº 15.270/2025 (vigência 2026):** passou a prever **IRRF de 10%** sobre lucros/dividendos distribuídos por optante do Simples a **pessoa física residente acima de R$ 50.000,00/mês**. **Controvérsia não pacificada:** há decisões judiciais afastando a retenção, por entenderem que a isenção do art. 14 da LC 123/2006 (lei complementar) prevalece sobre lei ordinária. — *Resumo Simples, p. 43*
 
 > [!quote]- Texto literal: Art. 14, caput, §§1º e 2º (LC 123/2006, p. 1)
-> Art. 14. Consideram-se isentos do imposto de renda, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte optante pelo Simples Nacional, salvo os que corresponderem a pró-labore, aluguéis ou serviços prestados.
+> Art. 14. Consideram-se <mark>isentos do imposto de renda</mark>, na fonte e na declaração de ajuste do beneficiário, os valores efetivamente pagos ou distribuídos ao titular ou sócio da microempresa ou empresa de pequeno porte optante pelo Simples Nacional, <span class="g-cond">salvo</span> os que corresponderem a pró-labore, aluguéis ou serviços prestados.
 >
-> § 1º A isenção de que trata o caput deste artigo fica limitada ao valor resultante da aplicação dos percentuais de que trata o art. 15 da Lei nº 9.249, de 26 de dezembro de 1995, sobre a receita bruta mensal, no caso de antecipação de fonte, ou da receita bruta total anual, tratando-se de declaração de ajuste, subtraído do valor devido na forma do Simples Nacional no período.
+> § 1º A isenção de que trata o caput deste artigo fica <span class="g-cond">limitada</span> ao valor resultante da aplicação dos percentuais de que trata o art. 15 da Lei nº 9.249, de 26 de dezembro de 1995, sobre a receita bruta mensal, no caso de antecipação de fonte, ou da receita bruta total anual, tratando-se de declaração de ajuste, subtraído do valor devido na forma do Simples Nacional no período.
 >
-> § 2º O disposto no § 1º deste artigo não se aplica na hipótese de a pessoa jurídica manter escrituração contábil e evidenciar lucro superior àquele limite.
+> § 2º O disposto no § 1º deste artigo <span class="g-cond">não se aplica</span> na hipótese de a pessoa jurídica manter <mark>escrituração contábil e evidenciar lucro superior</mark> àquele limite.
 
 > [!tip]- Lupa: o que fica isento e o que não fica
 > **A ideia em uma frase:** o sócio do Simples não paga IR de novo sobre o lucro que já foi tributado no DAS, mas só até o limite do lucro presumido — o que passar disso, sem contabilidade regular provando o contrário, é tributado.
@@ -9088,39 +9088,39 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > **O erro clássico:** trocar o prazo (180 dias ou 24 meses no lugar de 12), trocar "recolhimento ou declarações" por só "recolher tributos", dizer que o MEI está obrigado à Rais e negar que ele possa optar pelos valores fixos. Foi o que derrubou as questões CEBRASPE/Maringá e FGV/Rio de 04/10.
 
 > [!quote]- Texto literal: Art. 18-A (caput, §1º, §4º e §4º-A), Art. 18-B, Art. 18-C (caput e §§1º e 2º), Art. 18-D, Art. 18-E e Art. 18-F (LC 123/2006, p. 1-2)
-> Art. 18-A. O Microempreendedor Individual - MEI poderá optar pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional <mark>em valores fixos mensais, independentemente da receita bruta por ele auferida no mês</mark>, na forma prevista neste artigo.
+> Art. 18-A. O Microempreendedor Individual - MEI poderá optar pelo recolhimento dos impostos e contribuições abrangidos pelo Simples Nacional <mark>em valores fixos mensais, <span class="g-cond">independentemente da receita bruta</span> por ele auferida no mês</mark>, na forma prevista neste artigo.
 >
-> § 1º Para os efeitos desta Lei Complementar, considera-se MEI o empresário individual que se enquadre na definição do art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil, ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural, que tenha auferido receita bruta, no ano-calendário anterior, de até <mark>R$ 81.000,00 (oitenta e um mil reais)</mark>, que seja optante pelo Simples Nacional e que não esteja impedido de optar pela sistemática prevista neste artigo.
+> § 1º Para os efeitos desta Lei Complementar, considera-se MEI o empresário individual que se enquadre na definição do art. 966 da Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil, ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural, que tenha auferido receita bruta, no <span class="g-prazo">ano-calendário anterior</span>, de até <mark><span class="g-num">R$ 81.000,00 (oitenta e um mil reais)</span></mark>, que seja optante pelo Simples Nacional e que não esteja impedido de optar pela sistemática prevista neste artigo.
 >
-> § 4º Não poderá optar pela sistemática de recolhimento prevista no caput deste artigo o MEI:
-> I - cuja atividade seja tributada na forma dos Anexos V ou VI desta Lei Complementar, salvo autorização relativa a exercício de atividade isolada na forma regulamentada pelo CGSN; (Redação dada pela Lei Complementar nº 147, de 2014)
-> II - que possua mais de um estabelecimento;
-> III - que participe de outra empresa como titular, sócio ou administrador; ou
+> § 4º <span class="g-cond">Não poderá optar</span> pela sistemática de recolhimento prevista no caput deste artigo o MEI:
+> I - cuja atividade seja tributada na forma dos Anexos V ou VI desta Lei Complementar, <span class="g-cond">salvo</span> autorização relativa a exercício de atividade isolada na forma regulamentada pelo CGSN; (Redação dada pela Lei Complementar nº 147, de 2014)
+> II - que possua <mark>mais de um estabelecimento</mark>;
+> III - que participe de outra empresa como <mark>titular, sócio ou administrador</mark>; ou
 > IV - que contrate empregado. (Revogado pela Lei Complementar nº 155, de 2016)
 > V - <mark>constituído na forma de startup</mark>. (Incluído pela Lei Complementar nº 167, de 2019)
 >
 > § 4º-A. Observadas as demais condições deste artigo, poderá optar pela sistemática de recolhimento prevista no caput o empresário individual que exerça <mark>atividade de comercialização e processamento de produtos de natureza extrativista</mark>.
 >
-> Art. 18-B. A empresa contratante de serviços executados por intermédio do MEI mantém, em relação a esta contratação, a obrigatoriedade de recolhimento da contribuição a que se refere o inciso III do caput e o § 1º do art. 22 da Lei nº 8.212, de 24 de julho de 1991, e o cumprimento das obrigações acessórias relativas à contratação de contribuinte individual.
-> § 1º Aplica-se o disposto neste artigo exclusivamente em relação ao MEI que for contratado para prestar serviços de hidráulica, eletricidade, pintura, alvenaria, carpintaria e de manutenção ou reparo de veículos.
-> § 2º O disposto no caput e no § 1º não se aplica quando presentes os elementos da relação de emprego, ficando a contratante sujeita a todas as obrigações dela decorrentes, inclusive trabalhistas, tributárias e previdenciárias.
+> Art. 18-B. A empresa contratante de serviços executados por intermédio do MEI <mark>mantém, em relação a esta contratação</mark>, a obrigatoriedade de recolhimento da contribuição a que se refere o inciso III do caput e o § 1º do art. 22 da Lei nº 8.212, de 24 de julho de 1991, e o cumprimento das obrigações acessórias relativas à contratação de contribuinte individual.
+> § 1º Aplica-se o disposto neste artigo <span class="g-cond">exclusivamente</span> em relação ao MEI que for contratado para prestar serviços de hidráulica, eletricidade, pintura, alvenaria, carpintaria e de manutenção ou reparo de veículos.
+> § 2º O disposto no caput e no § 1º <span class="g-cond">não se aplica</span> quando presentes os <mark>elementos da relação de emprego</mark>, ficando a contratante sujeita a todas as obrigações dela decorrentes, inclusive trabalhistas, tributárias e previdenciárias.
 >
-> Art. 18-C. Observado o disposto no caput e nos §§ 1º a 25 do art. 18-A desta Lei Complementar, poderá enquadrar-se como MEI o empresário individual ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural que possua um único empregado que receba exclusivamente um salário mínimo ou o piso salarial da categoria profissional. (Redação dada pela Lei Complementar nº 155, de 2016)
+> Art. 18-C. Observado o disposto no caput e nos §§ 1º a 25 do art. 18-A desta Lei Complementar, poderá enquadrar-se como MEI o empresário individual ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural que possua <span class="g-num">um único empregado</span> que receba <span class="g-cond">exclusivamente</span> um salário mínimo ou o piso salarial da categoria profissional. (Redação dada pela Lei Complementar nº 155, de 2016)
 > § 1º Na hipótese referida no caput, o MEI:
-> I - deverá reter e recolher a contribuição previdenciária relativa ao segurado a seu serviço na forma da lei, observados prazo e condições estabelecidos pelo CGSN;
+> I - deverá <mark>reter e recolher</mark> a contribuição previdenciária relativa ao segurado a seu serviço na forma da lei, observados prazo e condições estabelecidos pelo CGSN;
 > II - é obrigado a prestar informações relativas ao segurado a seu serviço, na forma estabelecida pelo CGSN; e
-> III - está sujeito ao recolhimento da contribuição de que trata o inciso VI do caput do art. 13, calculada à alíquota de 3% (três por cento) sobre o salário de contribuição previsto no caput, na forma e prazos estabelecidos pelo CGSN.
-> § 2º Para os casos de afastamento legal do único empregado do MEI, será permitida a contratação de outro empregado, inclusive por prazo determinado, até que cessem as condições do afastamento, na forma estabelecida pelo Ministério do Trabalho e Emprego.
+> III - está sujeito ao recolhimento da contribuição de que trata o inciso VI do caput do art. 13, calculada à alíquota de <span class="g-num">3% (três por cento)</span> sobre o salário de contribuição previsto no caput, na forma e prazos estabelecidos pelo CGSN.
+> § 2º Para os casos de afastamento legal do único empregado do MEI, será permitida a <mark>contratação de outro empregado</mark>, inclusive por prazo determinado, até que cessem as condições do afastamento, na forma estabelecida pelo Ministério do Trabalho e Emprego.
 >
-> Art. 18-D. A tributação municipal do imposto sobre imóveis prediais urbanos deverá assegurar tratamento mais favorecido ao MEI para realização de sua atividade no mesmo local em que residir, mediante aplicação da menor alíquota vigente para aquela localidade, seja residencial ou comercial, nos termos da lei, sem prejuízo de eventual isenção ou imunidade existente.
+> Art. 18-D. A tributação municipal do imposto sobre imóveis prediais urbanos deverá assegurar tratamento mais favorecido ao MEI para realização de sua atividade no mesmo local em que residir, mediante aplicação da <mark>menor alíquota vigente</mark> para aquela localidade, seja residencial ou comercial, nos termos da lei, sem prejuízo de eventual isenção ou imunidade existente.
 >
 > Art. 18-E. O instituto do MEI é uma política pública que tem por objetivo a <mark>formalização de pequenos empreendimentos</mark> e a inclusão social e previdenciária. (Incluído pela Lei Complementar nº 147, de 2014)
-> § 1º A formalização de MEI <mark>não tem caráter eminentemente econômico ou fiscal</mark>. (Incluído pela Lei Complementar nº 147, de 2014)
+> § 1º A formalização de MEI <mark><span class="g-cond">não tem caráter eminentemente econômico ou fiscal</span></mark>. (Incluído pela Lei Complementar nº 147, de 2014)
 >
 > Art. 18-F. Para o transportador autônomo de cargas inscrito como MEI, nos termos do art. 18-A desta Lei Complementar:
-> I - o limite da receita bruta de que trata o § 1º e o inciso V do § 3º do art. 18-A desta Lei Complementar será de R$ 251.600,00 (duzentos e cinquenta e um mil e seiscentos reais);
-> II - o limite será de R$ 20.966,67 (vinte mil, novecentos e sessenta e seis reais e sessenta e sete centavos) multiplicados pelo número de meses compreendidos entre o início da atividade e o final do respectivo ano-calendário, consideradas as frações de meses como um mês inteiro, no caso de início de atividades de que trata o § 2º do art. 18-A desta Lei Complementar;
-> III - o valor mensal da contribuição de que trata o inciso X do § 1º do art. 13 desta Lei Complementar corresponderá ao valor resultante da aplicação da alíquota de 12% (doze por cento) sobre o salário-mínimo mensal.
+> I - o limite da receita bruta de que trata o § 1º e o inciso V do § 3º do art. 18-A desta Lei Complementar será de <span class="g-num">R$ 251.600,00</span> (duzentos e cinquenta e um mil e seiscentos reais);
+> II - o limite será de <span class="g-num">R$ 20.966,67</span> (vinte mil, novecentos e sessenta e seis reais e sessenta e sete centavos) multiplicados pelo número de meses compreendidos entre o início da atividade e o final do respectivo ano-calendário, consideradas as frações de meses como um mês inteiro, no caso de início de atividades de que trata o § 2º do art. 18-A desta Lei Complementar;
+> III - o valor mensal da contribuição de que trata o inciso X do § 1º do art. 13 desta Lei Complementar corresponderá ao valor resultante da aplicação da alíquota de <span class="g-num">12% (doze por cento)</span> sobre o salário-mínimo mensal.
 
 > [!quote]- Texto literal: Art. 18-A, §§2º, 3º, 5º a 12, 15, 15-A e 17 (LC 123/2006, p. 2)
 > § 2º No caso de início de atividades, o limite de que trata o § 1º será de <span class="g-num">R$ 6.750,00</span> (seis mil, setecentos e cinquenta reais) multiplicados pelo número de meses compreendido entre o início da atividade e o final do respectivo ano-calendário, consideradas as frações de meses como um mês inteiro. (Redação dada pela Lei Complementar nº 155, de 2016)
@@ -9212,11 +9212,11 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 > [!quote]- Texto literal: Art. 34 (LC 123/2006)
 > Art. 34. Aplicam-se à microempresa e à empresa de pequeno porte optantes pelo Simples Nacional <mark>todas as presunções de omissão de receita existentes nas legislações de regência dos impostos e contribuições incluídos no Simples Nacional</mark>.
 >
-> § 1º É permitida a prestação de assistência mútua e a permuta de informações entre a Fazenda Pública da União e as dos Estados, do Distrito Federal e dos Municípios, relativas às microempresas e às empresas de pequeno porte, para fins de planejamento ou de execução de procedimentos fiscais ou preparatórios. (Incluído pela Lei Complementar nº 155, de 2016)
+> § 1º É permitida a prestação de <mark>assistência mútua e a permuta de informações</mark> entre a Fazenda Pública da União e as dos Estados, do Distrito Federal e dos Municípios, relativas às microempresas e às empresas de pequeno porte, para fins de planejamento ou de execução de procedimentos fiscais ou preparatórios. (Incluído pela Lei Complementar nº 155, de 2016)
 >
 > § 2º (VETADO).
 >
-> § 3º <mark>Sem prejuízo de ação fiscal individual</mark>, as administrações tributárias poderão utilizar procedimento de notificação prévia visando à autorregularização, na forma e nos prazos a serem regulamentados pelo CGSN, que <mark>não constituirá início de procedimento fiscal</mark>. (Incluído pela Lei Complementar nº 155, de 2016)
+> § 3º <mark>Sem prejuízo de ação fiscal individual</mark>, as administrações tributárias poderão utilizar procedimento de <mark>notificação prévia visando à autorregularização</mark>, na forma e nos prazos a serem regulamentados pelo CGSN, que <mark><span class="g-cond">não constituirá início de procedimento fiscal</span></mark>. (Incluído pela Lei Complementar nº 155, de 2016)
 >
 > § 4º (VETADO).
 
@@ -9241,15 +9241,15 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 
 > [!quote]- Texto literal: Art. 39, caput e incisos (redação da LC 227/2026), Art. 40 e Art. 41, caput e §1º (LC 123/2006, p. 3)
 > Art. 39. Observados os dispositivos legais relativos aos processos administrativos fiscais de cada ente federativo e o disposto em relação ao processo administrativo tributário do IBS, o contencioso administrativo relativo ao Simples Nacional será de competência:
-> I - dos órgãos julgadores integrantes da estrutura administrativa tributária da União, quando versar sobre o lançamento, o indeferimento da opção ou a exclusão de ofício realizados pela Secretaria Especial da Receita Federal do Brasil;
-> II - dos Estados, Distrito Federal e Municípios, por meio do CGIBS, quando versar sobre o lançamento, o indeferimento da opção ou a exclusão de ofício por eles realizados em decorrência do IBS;
-> III - dos órgãos julgadores integrantes da estrutura administrativa do Estado, Distrito Federal ou Município que efetuar o lançamento, o indeferimento da opção ou a exclusão de ofício não relacionados ao IBS.
-> § 1º No caso do inciso III do caput deste artigo, o Município poderá, mediante convênio, transferir a atribuição de julgamento exclusivamente ao respectivo Estado em que se localiza.
+> I - dos órgãos julgadores integrantes da <span class="g-comp">estrutura administrativa tributária da União</span>, quando versar sobre o lançamento, o indeferimento da opção ou a exclusão de ofício realizados pela Secretaria Especial da Receita Federal do Brasil;
+> II - dos Estados, Distrito Federal e Municípios, <span class="g-comp">por meio do CGIBS</span>, quando versar sobre o lançamento, o indeferimento da opção ou a exclusão de ofício por eles realizados em decorrência do IBS;
+> III - dos órgãos julgadores integrantes da estrutura administrativa do Estado, Distrito Federal ou Município que efetuar o lançamento, o indeferimento da opção ou a exclusão de ofício <mark>não relacionados ao IBS</mark>.
+> § 1º No caso do inciso III do caput deste artigo, o Município <span class="g-cond">poderá</span>, <mark>mediante convênio</mark>, transferir a atribuição de julgamento exclusivamente ao respectivo Estado em que se localiza.
 >
-> Art. 40. As consultas relativas ao Simples Nacional serão solucionadas pela Secretaria da Receita Federal, salvo quando se referirem a tributos e contribuições de competência estadual ou municipal, que serão solucionadas conforme a respectiva competência tributária, na forma disciplinada pelo Comitê Gestor.
+> Art. 40. As consultas relativas ao Simples Nacional serão solucionadas pela <span class="g-comp">Secretaria da Receita Federal</span>, <span class="g-cond">salvo</span> quando se referirem a tributos e contribuições de competência estadual ou municipal, que serão solucionadas conforme a respectiva competência tributária, na forma disciplinada pelo Comitê Gestor.
 >
-> Art. 41. Os processos relativos a impostos e contribuições abrangidos pelo Simples Nacional serão ajuizados em face da União, que será representada em juízo pela Procuradoria-Geral da Fazenda Nacional, observado o disposto no § 5º deste artigo.
-> § 1º Os Estados, Distrito Federal e Municípios prestarão auxílio à Procuradoria-Geral da Fazenda Nacional, em relação aos tributos de sua competência, na forma a ser disciplinada por ato do Comitê Gestor.
+> Art. 41. Os processos relativos a impostos e contribuições abrangidos pelo Simples Nacional serão <mark>ajuizados em face da União</mark>, que será representada em juízo pela <span class="g-comp">Procuradoria-Geral da Fazenda Nacional</span>, observado o disposto no § 5º deste artigo.
+> § 1º Os Estados, Distrito Federal e Municípios <mark>prestarão auxílio</mark> à Procuradoria-Geral da Fazenda Nacional, em relação aos tributos de sua competência, na forma a ser disciplinada por ato do Comitê Gestor.
 
 > [!tip]- Lupa: dois PATs, dois times de julgadores — não confundir Simples com IBS
 > **A ideia em uma frase:** desde 2026, o contencioso do Simples não é mais "sempre o ente que lançou" — quando o lançamento nasceu do IBS, quem julga é o CGIBS, o mesmo colegiado que julga o processo administrativo tributário do IBS por fora do Simples.
@@ -9277,21 +9277,21 @@ Recolhimento e DAS *(arts. 40 a 45, p. 51–55)*:
 - ⚠️ O PDF marca os arts. 42 a 49 com "Vide Lei nº 14.133/2021": a Lei de Licitações atual convive com essas regras.
 
 > [!quote]- Texto literal: Arts. 42 a 44, 46 e 48 (LC 123/2006, redação vigente)
-> Art. 42. Nas licitações públicas, a comprovação de regularidade fiscal e trabalhista das microempresas e das empresas de pequeno porte <mark>somente será exigida para efeito de assinatura do contrato</mark>. (Redação dada pela Lei Complementar nº 155, de 2016)
+> Art. 42. Nas licitações públicas, a comprovação de regularidade fiscal e trabalhista das microempresas e das empresas de pequeno porte <mark><span class="g-cond">somente</span> será exigida para efeito de assinatura do contrato</mark>. (Redação dada pela Lei Complementar nº 155, de 2016)
 >
-> Art. 43. As microempresas e as empresas de pequeno porte, por ocasião da participação em certames licitatórios, deverão apresentar toda a documentação exigida para efeito de comprovação de regularidade fiscal e trabalhista, <mark>mesmo que esta apresente alguma restrição</mark>. (Redação dada pela Lei Complementar nº 155, de 2016)
-> § 1º Havendo alguma restrição na comprovação da regularidade fiscal e trabalhista, será assegurado o prazo de <mark>cinco dias úteis</mark>, cujo termo inicial corresponderá ao momento em que o proponente for declarado vencedor do certame, prorrogável por igual período, a critério da administração pública, para a regularização da documentação, pagamento ou parcelamento do débito e emissão de eventuais certidões negativas ou positivas com efeito de certidão negativa.
+> Art. 43. As microempresas e as empresas de pequeno porte, por ocasião da participação em certames licitatórios, deverão apresentar toda a documentação exigida para efeito de comprovação de regularidade fiscal e trabalhista, <mark><span class="g-cond">mesmo que esta apresente alguma restrição</span></mark>. (Redação dada pela Lei Complementar nº 155, de 2016)
+> § 1º Havendo alguma restrição na comprovação da regularidade fiscal e trabalhista, será assegurado o prazo de <mark><span class="g-prazo">cinco dias úteis</span></mark>, cujo termo inicial corresponderá ao momento em que o proponente for <mark>declarado vencedor do certame</mark>, <span class="g-cond">prorrogável</span> por igual período, a critério da administração pública, para a regularização da documentação, pagamento ou parcelamento do débito e emissão de eventuais certidões negativas ou positivas com efeito de certidão negativa.
 >
-> Art. 44. Nas licitações será assegurada, como critério de desempate, preferência de contratação para as microempresas e empresas de pequeno porte.
-> § 1º Entende-se por empate aquelas situações em que as propostas apresentadas pelas microempresas e empresas de pequeno porte sejam iguais ou <mark>até 10% (dez por cento) superiores</mark> à proposta mais bem classificada.
-> § 2º Na modalidade de pregão, o intervalo percentual estabelecido no § 1º deste artigo será de <mark>até 5% (cinco por cento)</mark> superior ao melhor preço.
+> Art. 44. Nas licitações será assegurada, como <mark>critério de desempate</mark>, preferência de contratação para as microempresas e empresas de pequeno porte.
+> § 1º Entende-se por empate aquelas situações em que as propostas apresentadas pelas microempresas e empresas de pequeno porte sejam iguais ou <mark>até <span class="g-num">10% (dez por cento)</span> superiores</mark> à proposta mais bem classificada.
+> § 2º Na modalidade de pregão, o intervalo percentual estabelecido no § 1º deste artigo será de <mark>até <span class="g-num">5% (cinco por cento)</span></mark> superior ao melhor preço.
 >
-> Art. 46. A microempresa e a empresa de pequeno porte titular de direitos creditórios decorrentes de empenhos liquidados por órgãos e entidades da União, Estados, Distrito Federal e Município <mark>não pagos em até 30 (trinta) dias</mark> contados da data de liquidação poderão emitir <mark>cédula de crédito microempresarial</mark>.
+> Art. 46. A microempresa e a empresa de pequeno porte titular de direitos creditórios decorrentes de empenhos liquidados por órgãos e entidades da União, Estados, Distrito Federal e Município <mark>não pagos em até <span class="g-prazo">30 (trinta) dias</span></mark> contados da data de liquidação poderão emitir <mark>cédula de crédito microempresarial</mark>.
 >
 > Art. 48. Para o cumprimento do disposto no art. 47 desta Lei Complementar, a administração pública: (Redação dada pela Lei Complementar nº 147, de 2014)
-> I - deverá realizar processo licitatório destinado exclusivamente à participação de microempresas e empresas de pequeno porte nos itens de contratação cujo valor seja de até <mark>R$ 80.000,00 (oitenta mil reais)</mark>;
-> II - poderá, em relação aos processos licitatórios destinados à aquisição de obras e serviços, exigir dos licitantes a <mark>subcontratação</mark> de microempresa ou empresa de pequeno porte;
-> III - deverá estabelecer, em certames para aquisição de bens de natureza divisível, <mark>cota de até 25% (vinte e cinco por cento)</mark> do objeto para a contratação de microempresas e empresas de pequeno porte.
+> I - deverá realizar processo licitatório destinado <span class="g-cond">exclusivamente</span> à participação de microempresas e empresas de pequeno porte nos itens de contratação cujo valor seja de até <mark><span class="g-num">R$ 80.000,00 (oitenta mil reais)</span></mark>;
+> II - <span class="g-cond">poderá</span>, em relação aos processos licitatórios destinados à aquisição de obras e serviços, exigir dos licitantes a <mark>subcontratação</mark> de microempresa ou empresa de pequeno porte;
+> III - <span class="g-cond">deverá</span> estabelecer, em certames para aquisição de bens de natureza divisível, <mark>cota de até <span class="g-num">25% (vinte e cinco por cento)</span></mark> do objeto para a contratação de microempresas e empresas de pequeno porte.
 
 > [!tip]- Lupa: débito não barra a participação na licitação
 > **A ideia em uma frase:** a ME/EPP com débito **pode participar**; a regularização só é cobrada na hora de assinar o contrato, e ela ganha 5 dias úteis para isso.
@@ -9423,8 +9423,8 @@ Quadro: dupla visita (art. 55, §1º e §6º)
 - **Participação simultânea** *(§4º)*: a ME/EPP <mark>não pode participar de mais de uma SPE</mark> ao mesmo tempo; a inobservância gera **responsabilidade solidária** das sócias (§6º).
 
 > [!quote]- Texto literal: Art. 56, caput e §§1º a 4º (LC 123/2006, redação vigente)
-> Art. 56. As microempresas ou as empresas de pequeno porte poderão realizar negócios de compra e venda de bens e serviços para os mercados nacional e internacional, por meio de sociedade de propósito específico, nos termos e condições estabelecidos pelo Poder Executivo federal. (Redação dada pela Lei Complementar nº 147, de 2014)
-> § 1º Não poderão integrar a sociedade de que trata o caput deste artigo <mark>pessoas jurídicas não optantes pelo Simples Nacional</mark>.
+> Art. 56. As microempresas ou as empresas de pequeno porte poderão realizar negócios de compra e venda de bens e serviços para os mercados nacional e internacional, por meio de <mark>sociedade de propósito específico</mark>, nos termos e condições estabelecidos pelo Poder Executivo federal. (Redação dada pela Lei Complementar nº 147, de 2014)
+> § 1º <span class="g-cond">Não poderão integrar</span> a sociedade de que trata o caput deste artigo <mark>pessoas jurídicas não optantes pelo Simples Nacional</mark>.
 > § 2º A sociedade de propósito específico de que trata este artigo:
 > I - terá seus atos arquivados no Registro Público de Empresas Mercantis;
 > II - terá por finalidade realizar:
@@ -9433,12 +9433,12 @@ Quadro: dupla visita (art. 55, §1º e §6º)
 > III - poderá exercer atividades de promoção dos bens referidos na alínea b do inciso II deste parágrafo;
 > IV - apurará o imposto de renda das pessoas jurídicas com base no <mark>lucro real</mark>, devendo manter a escrituração dos livros Diário e Razão;
 > V - apurará a Cofins e a Contribuição para o PIS/Pasep de modo <mark>não cumulativo</mark>;
-> VI - exportará, exclusivamente, bens a ela destinados pelas microempresas e empresas de pequeno porte que dela façam parte;
+> VI - exportará, <span class="g-cond">exclusivamente</span>, bens a ela destinados pelas microempresas e empresas de pequeno porte que dela façam parte;
 > VII - será constituída como <mark>sociedade limitada</mark>;
 > VIII - deverá, nas revendas às microempresas ou empresas de pequeno porte que sejam suas sócias, observar preço no mínimo igual ao das aquisições realizadas para revenda; e
 > IX - deverá, nas revendas de bens adquiridos de microempresas ou empresas de pequeno porte que sejam suas sócias, observar preço no mínimo igual ao das aquisições desses bens.
 > § 3º A aquisição de bens destinados à exportação pela sociedade de propósito específico <mark>não gera direito a créditos</mark> relativos a impostos ou contribuições abrangidos pelo Simples Nacional.
-> § 4º A microempresa ou a empresa de pequeno porte <mark>não poderá participar simultaneamente de mais de uma sociedade de propósito específico</mark> de que trata este artigo.
+> § 4º A microempresa ou a empresa de pequeno porte <mark><span class="g-cond">não poderá participar simultaneamente</span> de mais de uma sociedade de propósito específico</mark> de que trata este artigo.
 
 > [!tip]- Lupa: o macete da SPE
 > **A ideia em uma frase:** a SPE é um veículo de exportação das ME/EPP optantes, com regime próprio: lucro real, PIS/Cofins não cumulativo, sociedade limitada e nenhum crédito na compra para exportar.
@@ -9470,17 +9470,17 @@ Quadro: dupla visita (art. 55, §1º e §6º)
 | Valor dos haveres (§ 7º) | até o valor investido, corrigido por índice do contrato; forma do art. 1.031 do Código Civil | "30 dias da liquidação" |
 
 > [!quote]- Texto literal: LC 123/2006, art. 61-A, §§ 1º, 4º, 6º e 7º (Planalto, baixado em 06/12/2026)
-> § 1º As finalidades de fomento a inovação e investimentos produtivos deverão constar do contrato de participação, com vigência não superior a sete anos.
+> § 1º As finalidades de fomento a inovação e investimentos produtivos deverão constar do contrato de participação, com vigência <span class="g-prazo">não superior a sete anos</span>.
 > § 4º O investidor-anjo:
-> I - não será considerado sócio nem terá qualquer direito a gerência ou a voto na administração da empresa, resguardada a possibilidade de participação nas deliberações em caráter estritamente consultivo, conforme pactuação contratual;
-> II - não responderá por qualquer dívida da empresa, inclusive em recuperação judicial, não se aplicando a ele o art. 50 da Lei no 10.406, de 10 de janeiro de 2002 - Código Civil;
-> III - será remunerado por seus aportes, nos termos do contrato de participação, pelo prazo máximo de 7 (sete) anos;
+> I - <span class="g-cond">não será considerado sócio</span> nem terá qualquer direito a gerência ou a voto na administração da empresa, resguardada a possibilidade de participação nas deliberações em caráter <mark>estritamente consultivo</mark>, conforme pactuação contratual;
+> II - <mark>não responderá por qualquer dívida da empresa</mark>, inclusive em recuperação judicial, não se aplicando a ele o art. 50 da Lei no 10.406, de 10 de janeiro de 2002 - Código Civil;
+> III - será remunerado por seus aportes, nos termos do contrato de participação, pelo prazo <span class="g-prazo">máximo de 7 (sete) anos</span>;
 > IV - poderá exigir dos administradores as contas justificadas de sua administração e, anualmente, o inventário, o balanço patrimonial e o balanço de resultado econômico; e
-> V - poderá examinar, a qualquer momento, os livros, os documentos e o estado do caixa e da carteira da sociedade, exceto se houver pactuação contratual que determine época própria para isso.
+> V - poderá examinar, a qualquer momento, os livros, os documentos e o estado do caixa e da carteira da sociedade, <span class="g-cond">exceto</span> se houver pactuação contratual que determine época própria para isso.
 > § 6º As partes contratantes poderão:
 > I - estipular remuneração periódica, ao final de cada período, ao investidor-anjo, conforme contrato de participação; ou
-> II - prever a possibilidade de conversão do aporte de capital em participação societária.
-> § 7º O investidor-anjo somente poderá exercer o direito de resgate depois de decorridos, no mínimo, 2 (dois) anos do aporte de capital, ou prazo superior estabelecido no contrato de participação, e seus haveres serão pagos na forma prevista no art. 1.031 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), não permitido ultrapassar o valor investido devidamente corrigido por índice previsto em contrato.
+> II - prever a possibilidade de <mark>conversão do aporte de capital em participação societária</mark>.
+> § 7º O investidor-anjo <span class="g-cond">somente</span> poderá exercer o direito de resgate depois de decorridos, <span class="g-prazo">no mínimo, 2 (dois) anos</span> do aporte de capital, ou prazo superior estabelecido no contrato de participação, e seus haveres serão pagos na forma prevista no art. 1.031 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), não permitido ultrapassar o valor investido devidamente corrigido por índice previsto em contrato.
 
 > [!tip]- Lupa: investidor-anjo, dinheiro dentro e pessoa fora
 > **A ideia em uma frase:** o dinheiro do anjo entra na empresa, mas ele fica do lado de fora: não manda e não responde por dívida.
@@ -9582,39 +9582,39 @@ Condições gerais *(art. 46, p. 55–56)*:
 - **Rescisão** *(art. 56, p. 60)*: falta de pagamento de <mark>3 parcelas</mark>, consecutivas ou não, ou saldo devedor após o vencimento da última; parcela parcialmente paga é inadimplente; a rescisão por descumprimento restabelece as multas proporcionalmente à receita não satisfeita.
 
 > [!quote]- Texto literal: Arts. 46, 47 e 56 (Res. CGSN 140, p. 55–60)
-> Art. 46. Os débitos apurados na forma prevista no Simples Nacional poderão ser parcelados, desde que respeitadas as disposições constantes desta Seção, observadas as seguintes condições:
-> I - o prazo máximo será de até 60 (sessenta) parcelas mensais e sucessivas;
-> II - o valor de cada parcela mensal, por ocasião do pagamento, será acrescido de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, acumulada mensalmente, calculados a partir do mês subsequente ao da consolidação até o mês anterior ao do pagamento, e de 1% (um por cento) relativamente ao mês em que o pagamento estiver sendo efetuado;
-> III - o pedido de parcelamento deferido importa confissão irretratável do débito e configura confissão extrajudicial;
+> Art. 46. Os débitos apurados na forma prevista no Simples Nacional <span class="g-cond">poderão</span> ser parcelados, desde que respeitadas as disposições constantes desta Seção, observadas as seguintes condições:
+> I - o prazo máximo será de até <span class="g-num">60 (sessenta) parcelas</span> mensais e sucessivas;
+> II - o valor de cada parcela mensal, por ocasião do pagamento, será acrescido de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, acumulada mensalmente, calculados a partir do <mark>mês subsequente ao da consolidação</mark> até o mês anterior ao do pagamento, e de <span class="g-num">1% (um por cento)</span> relativamente ao mês em que o pagamento estiver sendo efetuado;
+> III - o pedido de parcelamento deferido importa <mark>confissão irretratável do débito</mark> e configura confissão extrajudicial;
 > IV - serão aplicadas na consolidação as reduções das multas de lançamento de ofício previstas nos incisos II e IV do art. 6º da Lei nº 8.218, de 29 de agosto de 1991, nos seguintes percentuais:
-> a) 40% (quarenta por cento), se o sujeito passivo requerer o parcelamento no prazo de trinta dias, contado da data em que foi notificado do lançamento; ou
-> b) 20% (vinte por cento), se o sujeito passivo requerer o parcelamento no prazo de trinta dias, contado da data em que foi notificado da decisão administrativa de primeira instância; e
+> a) <span class="g-num">40% (quarenta por cento)</span>, se o sujeito passivo requerer o parcelamento no prazo de <span class="g-prazo">trinta dias</span>, contado da data em que foi <mark>notificado do lançamento</mark>; ou
+> b) <span class="g-num">20% (vinte por cento)</span>, se o sujeito passivo requerer o parcelamento no prazo de trinta dias, contado da data em que foi notificado da <mark>decisão administrativa de primeira instância</mark>; e
 > V - no caso de parcelamento de débito inscrito em dívida ativa, o devedor pagará custas, emolumentos e demais encargos legais.
 >
-> § 1º Somente serão parcelados débitos já vencidos e constituídos na data do pedido de parcelamento, excetuadas as multas de ofício vinculadas a débitos já vencidos, que poderão ser parceladas antes da data de vencimento.
+> § 1º <span class="g-cond">Somente</span> serão parcelados débitos <mark>já vencidos e constituídos</mark> na data do pedido de parcelamento, excetuadas as multas de ofício vinculadas a débitos já vencidos, que poderão ser parceladas antes da data de vencimento.
 >
-> § 2º Somente poderão ser parcelados débitos que não se encontrem com exigibilidade suspensa na forma prevista no art. 151 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional (CTN).
+> § 2º Somente poderão ser parcelados débitos que <span class="g-cond">não se encontrem com exigibilidade suspensa</span> na forma prevista no art. 151 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional (CTN).
 >
-> § 3º Os débitos constituídos por meio de Auto de Infração e Notificação Fiscal (AINF) de que trata o art. 87 poderão ser parcelados desde a sua lavratura, observado o disposto no § 2º.
+> § 3º Os débitos constituídos por meio de Auto de Infração e Notificação Fiscal (AINF) de que trata o art. 87 poderão ser parcelados <mark>desde a sua lavratura</mark>, observado o disposto no § 2º.
 >
-> § 4º É vedada a concessão de parcelamento para sujeitos passivos com falência decretada.
+> § 4º É <span class="g-cond">vedada</span> a concessão de parcelamento para sujeitos passivos com <mark>falência decretada</mark>.
 >
 > Art. 47. O parcelamento dos tributos apurados na forma prevista no Simples Nacional não se aplica:
-> I - às multas por descumprimento de obrigação acessória;
+> I - às <mark>multas por descumprimento de obrigação acessória</mark>;
 > II - à CPP para a Seguridade Social para a empresa optante tributada com base:
 > a) nos Anexos IV e V, até 31 de dezembro de 2008; e
-> b) no Anexo IV, a partir de 1º de janeiro de 2009; e
-> III - aos demais tributos ou fatos geradores não abrangidos pelo Simples Nacional, previstos no art. 5º, inclusive aqueles passíveis de retenção na fonte, de desconto de terceiros ou de subrogação.
+> b) no <mark>Anexo IV</mark>, a partir de 1º de janeiro de 2009; e
+> III - aos demais tributos ou fatos geradores <mark>não abrangidos pelo Simples Nacional</mark>, previstos no art. 5º, inclusive aqueles passíveis de retenção na fonte, de desconto de terceiros ou de subrogação.
 >
-> Art. 56. Implicará rescisão do parcelamento:
-> I - a falta de pagamento de 3 (três) parcelas, consecutivas ou não; ou
+> Art. 56. Implicará <mark>rescisão do parcelamento</mark>:
+> I - a falta de pagamento de <span class="g-num">3 (três) parcelas</span>, <span class="g-cond">consecutivas ou não</span>; ou
 > II - a existência de saldo devedor, APÓS a data de vencimento da última parcela do parcelamento.
 >
-> § 1º É considerada inadimplente a parcela parcialmente paga.
+> § 1º É considerada inadimplente a <mark>parcela parcialmente paga</mark>.
 >
-> § 2º Rescindido o parcelamento, apurar-se-á o saldo devedor, providenciando-se, conforme o caso, o encaminhamento do débito para inscrição em dívida ativa ou o prosseguimento da cobrança, se já realizada aquela, inclusive quando em execução fiscal.
+> § 2º Rescindido o parcelamento, apurar-se-á o saldo devedor, providenciando-se, conforme o caso, o encaminhamento do débito para <mark>inscrição em dívida ativa</mark> ou o prosseguimento da cobrança, se já realizada aquela, inclusive quando em execução fiscal.
 >
-> § 3º A rescisão do parcelamento motivada pelo descumprimento das normas que o regulam implicará restabelecimento do montante das multas de que trata o inciso IV do art. 46 proporcionalmente ao valor da receita não satisfeita.
+> § 3º A rescisão do parcelamento motivada pelo descumprimento das normas que o regulam implicará <mark>restabelecimento do montante das multas</mark> de que trata o inciso IV do art. 46 proporcionalmente ao valor da receita não satisfeita.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Suspensão do Crédito tributário]]: a nota registra que a adesão a parcelamento suspende a exigibilidade e interrompe a prescrição (REsp 1.922.063/PR); o art. 46, §2º, da Resolução proíbe parcelar débito cuja exigibilidade já esteja suspensa pelo art. 151 do CTN.
@@ -9646,29 +9646,29 @@ Defis *(art. 72, p. 70–71)*:
 - A Defis pode ser retificada <mark>sem prévia autorização</mark>, com a mesma natureza da original, observado o parágrafo único do art. 138 do CTN; o direito de retificar se extingue em <mark>5 anos</mark> do 1º dia do exercício seguinte ao da declaração. Se a empresa fica inativa o ano todo, informa a inatividade na Defis (ausência de mutação patrimonial e de atividade operacional). *(§§4º, 7º a 9º)*
 
 > [!quote]- Texto literal: Art. 72 (Res. CGSN 140, p. 70–71)
-> Art. 72. A ME ou a EPP optante pelo Simples Nacional apresentará a Declaração de Informações Socioeconômicas e Fiscais (Defis).
+> Art. 72. A ME ou a EPP optante pelo Simples Nacional apresentará a <mark>Declaração de Informações Socioeconômicas e Fiscais (Defis)</mark>.
 >
-> § 1º A Defis será entregue à RFB por meio de módulo do aplicativo PGDAS-D, até 31 de março do ano-calendário subsequente ao da ocorrência dos fatos geradores dos tributos previstos no Simples Nacional.
+> § 1º A Defis será entregue à RFB por meio de módulo do aplicativo PGDAS-D, <span class="g-prazo">até 31 de março do ano-calendário subsequente</span> ao da ocorrência dos fatos geradores dos tributos previstos no Simples Nacional.
 >
 > § 2º Nas hipóteses em que a ME ou a EPP tenha sido incorporada, cindida, total ou parcialmente, extinta ou fundida, a Defis relativa à situação especial deverá ser entregue até:
-> I - o último dia do mês de junho, quando o evento ocorrer no primeiro quadrimestre do ano-calendário; ou
-> II - o último dia do mês subsequente ao do evento, nos demais casos.
+> I - o <span class="g-prazo">último dia do mês de junho</span>, quando o evento ocorrer no <mark>primeiro quadrimestre</mark> do ano-calendário; ou
+> II - o <span class="g-prazo">último dia do mês subsequente</span> ao do evento, nos demais casos.
 >
 > § 3º Em relação ao ano-calendário de exclusão da ME ou da EPP do Simples Nacional, esta deverá entregar a Defis abrangendo os fatos geradores ocorridos no período em que esteve na condição de optante, no prazo estabelecido no § 1º.
 >
-> § 4º A Defis poderá ser retificada independentemente de prévia autorização da administração tributária e terá a mesma natureza da declaração originariamente apresentada, observado o disposto no parágrafo único do art. 138 do CTN.
+> § 4º A Defis poderá ser retificada <span class="g-cond">independentemente de prévia autorização</span> da administração tributária e terá a mesma natureza da declaração originariamente apresentada, observado o disposto no parágrafo único do art. 138 do CTN.
 >
 > § 5º As informações prestadas pelo contribuinte na Defis serão compartilhadas entre a RFB e os órgãos de fiscalização tributária dos Estados, do Distrito Federal e dos Municípios. (2025)
 >
-> § 6º A exigência da Defis não desobriga a prestação de informações relativas a terceiros.
+> § 6º A exigência da Defis <span class="g-cond">não desobriga</span> a prestação de informações relativas a terceiros.
 >
-> § 7º Na hipótese de a ME ou a EPP permanecer inativa durante todo o ano-calendário, deverá informar esta condição na Defis.
+> § 7º Na hipótese de a ME ou a EPP permanecer <mark>inativa durante todo o ano-calendário</mark>, deverá informar esta condição na Defis.
 >
-> § 8º Para efeito do disposto no § 7º, considera-se em situação de inatividade a ME ou a EPP que não apresente mutação patrimonial e atividade operacional durante todo o ano-calendário.
+> § 8º Para efeito do disposto no § 7º, considera-se em situação de inatividade a ME ou a EPP que <mark>não apresente mutação patrimonial e atividade operacional</mark> durante todo o ano-calendário.
 >
-> § 9º O direito de a ME ou a EPP retificar as informações prestadas na Defis e na Declaração Única e Simplificada de Informações Socioeconômicas e Fiscais (DASN) extingue-se em 5 (cinco) anos contados a partir do 1º (primeiro) dia do exercício seguinte àquele ao qual se refere a declaração.
+> § 9º O direito de a ME ou a EPP retificar as informações prestadas na Defis e na Declaração Única e Simplificada de Informações Socioeconômicas e Fiscais (DASN) extingue-se em <span class="g-prazo">5 (cinco) anos</span> contados a partir do <mark>1º (primeiro) dia do exercício seguinte</mark> àquele ao qual se refere a declaração.
 >
-> § 10. Os documentos que fundamentaram a Defis deverão ser mantidos em boa ordem e guarda enquanto não decorrido o prazo decadencial e não prescritas eventuais ações que lhes sejam pertinentes. (2025)
+> § 10. Os documentos que fundamentaram a Defis deverão ser mantidos em boa ordem e guarda enquanto não decorrido o <mark>prazo decadencial</mark> e não prescritas eventuais ações que lhes sejam pertinentes. (2025)
 
 > [!example]- Prova anterior: FGV 2022 · SEFAZ-AM (Prova I) · Q67 (gab. E · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -9736,58 +9736,58 @@ Efeitos da exclusão de ofício *(art. 84)*:
 
 > [!quote]- Texto literal: Arts. 81 e 84 (caput a §5º) (Res. CGSN 140, p. 75–82)
 > Art. 81. A exclusão do Simples Nacional, mediante comunicação da ME ou da EPP à RFB, em aplicativo disponibilizado no Portal do Simples Nacional, dar-se-á:
-> I - por opção, a qualquer tempo, produzindo efeitos:
-> a) a partir de 1º de janeiro do ano-calendário, se comunicada no próprio mês de janeiro; ou
-> b) a partir de 1º de janeiro do ano-calendário subsequente, se comunicada nos demais meses; ou
-> II - obrigatoriamente, quando:
+> I - por opção, <mark>a qualquer tempo</mark>, produzindo efeitos:
+> a) a partir de <span class="g-prazo">1º de janeiro do ano-calendário</span>, se comunicada no próprio mês de janeiro; ou
+> b) a partir de <span class="g-prazo">1º de janeiro do ano-calendário subsequente</span>, se comunicada nos demais meses; ou
+> II - <span class="g-cond">obrigatoriamente</span>, quando:
 > a) a receita bruta acumulada ultrapassar um dos limites previstos no § 1º do art. 2º, hipótese em que a exclusão deverá ser comunicada:
-> 1. até o último dia útil do mês subsequente à ultrapassagem em mais de 20% (vinte por cento) de um desses limites, produzindo efeitos a partir do mês subsequente ao do excesso; ou
-> 2. até o último dia útil do mês de janeiro do ano-calendário subsequente, na hipótese de não ter ultrapassado em mais de 20% (vinte por cento) um desses limites, produzindo efeitos a partir do ano-calendário subsequente ao do excesso;
+> 1. até o último dia útil do mês subsequente à ultrapassagem em mais de <span class="g-num">20% (vinte por cento)</span> de um desses limites, produzindo efeitos <span class="g-prazo">a partir do mês subsequente ao do excesso</span>; ou
+> 2. até o <span class="g-prazo">último dia útil do mês de janeiro</span> do ano-calendário subsequente, na hipótese de não ter ultrapassado em mais de 20% (vinte por cento) um desses limites, produzindo efeitos <mark>a partir do ano-calendário subsequente</mark> ao do excesso;
 > b) a receita bruta acumulada, no ano-calendário de início de atividade, ultrapassar um dos limites previstos no caput do art. 3º, hipótese em que a exclusão deverá ser comunicada:
-> 1. até o último dia útil do mês subsequente à ultrapassagem em mais de 20% (vinte por cento) de um desses limites, produzindo efeitos retroativamente ao início de atividades; ou
-> 2. até o último dia útil do mês de janeiro do ano-calendário subsequente, na hipótese de não ter ultrapassado em mais de 20% (vinte por cento) um desses limites, produzindo efeitos a partir de 1º de janeiro do ano-calendário subsequente;
+> 1. até o último dia útil do mês subsequente à ultrapassagem em mais de 20% (vinte por cento) de um desses limites, produzindo efeitos <mark>retroativamente ao início de atividades</mark>; ou
+> 2. até o último dia útil do mês de janeiro do ano-calendário subsequente, na hipótese de não ter ultrapassado em mais de 20% (vinte por cento) um desses limites, produzindo efeitos a partir de <span class="g-prazo">1º de janeiro do ano-calendário subsequente</span>;
 > c) incorrer nas hipóteses de vedação previstas nos incisos II a XIV, XVI a XXV e XXVII do art. 15, hipótese em que a exclusão: (2025)
-> 1. deverá ser comunicada até o último dia útil do mês subsequente ao da ocorrência da situação de vedação; e
-> 2. produzirá efeitos a partir do primeiro dia do mês seguinte ao da ocorrência da situação de vedação;
-> d) possuir débito com o Instituto Nacional do Seguro Social (INSS), ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa, hipótese em que a exclusão:
+> 1. deverá ser comunicada até o <span class="g-prazo">último dia útil do mês subsequente</span> ao da ocorrência da situação de vedação; e
+> 2. produzirá efeitos a partir do <span class="g-prazo">primeiro dia do mês seguinte</span> ao da ocorrência da situação de vedação;
+> d) possuir débito com o Instituto Nacional do Seguro Social (INSS), ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade <span class="g-cond">não esteja suspensa</span>, hipótese em que a exclusão:
 > 1. deverá ser comunicada até o último dia útil do mês subsequente ao da situação de vedação; e
-> 2. produzirá efeitos a partir do ano-calendário subsequente ao da comunicação; ou
-> e) for constatado que, quando do ingresso no Simples Nacional, a ME ou a EPP incorria em alguma das vedações previstas no art. 15, hipótese em que a exclusão produzirá efeitos desde a data da opção.
+> 2. produzirá efeitos a partir do <span class="g-prazo">ano-calendário subsequente ao da comunicação</span>; ou
+> e) for constatado que, quando do ingresso no Simples Nacional, a ME ou a EPP incorria em alguma das vedações previstas no art. 15, hipótese em que a exclusão produzirá efeitos <mark>desde a data da opção</mark>.
 >
 > Parágrafo único. Na hipótese prevista na alínea "c" do inciso II do caput, deverão ser consideradas as disposições específicas relativas ao MEI, quando se tratar de ausência de inscrição ou de irregularidade em cadastro fiscal federal, municipal ou estadual, quando exigível.
 >
 > Art. 84. A exclusão de ofício da ME ou da EPP do Simples Nacional produzirá efeitos:
-> I - a partir das datas de efeitos previstas no inciso II do art. 81, quando verificada a falta de comunicação de exclusão obrigatória;
-> II - a partir do mês subsequente ao do descumprimento das obrigações a que se refere o § 8º do art. 6º, quando se tratar de escritórios de serviços contábeis;
-> III - a partir da data dos efeitos da opção pelo Simples Nacional, nas hipóteses em que:
+> I - a partir das datas de efeitos previstas no inciso II do art. 81, quando verificada a <mark>falta de comunicação de exclusão obrigatória</mark>;
+> II - a partir do <span class="g-prazo">mês subsequente ao do descumprimento</span> das obrigações a que se refere o § 8º do art. 6º, quando se tratar de escritórios de serviços contábeis;
+> III - a partir da <mark>data dos efeitos da opção</mark> pelo Simples Nacional, nas hipóteses em que:
 > a) for constatado que, quando do ingresso no Simples Nacional, a ME ou a EPP incorria em alguma das hipóteses de vedação previstas no art. 15; ou
-> b) for constatada declaração inverídica prestada nas hipóteses do § 4º do art. 6º e do inciso II do § 3º do art. 8º;
-> IV - a partir do próprio mês em que incorridas, hipótese em que a empresa ficará impedida de fazer nova opção pelo Simples Nacional nos 3 (três) anos-calendário subsequentes, nas seguintes hipóteses:
-> a) ter a empresa causado embaraço à fiscalização, caracterizado pela negativa não justificada de exibição de livros e documentos a que estiver obrigada, e não ter fornecido informações sobre bens, movimentação financeira, negócio ou atividade que estiver intimada a apresentar, e nas demais hipóteses que autorizam a requisição de auxílio da força pública;
-> b) ter a empresa resistido à fiscalização, caracterizada pela negativa de acesso ao estabelecimento, ao domicílio fiscal ou a qualquer outro local onde desenvolva suas atividades ou se encontrem bens de sua propriedade;
-> c) ter sido a empresa constituída por interpostas pessoas;
-> d) ter a empresa incorrido em práticas reiteradas de infração ao disposto na Lei Complementar nº 123, de 2006;
-> e) ter sido a empresa declarada inapta, na forma prevista na Lei nº 9.430, de 27 de dezembro de 1996, e alterações posteriores;
-> f) se a empresa comercializar mercadorias objeto de contrabando ou descaminho;
+> b) for constatada <mark>declaração inverídica</mark> prestada nas hipóteses do § 4º do art. 6º e do inciso II do § 3º do art. 8º;
+> IV - a partir do <span class="g-prazo">próprio mês em que incorridas</span>, hipótese em que a empresa ficará impedida de fazer nova opção pelo Simples Nacional nos <span class="g-prazo">3 (três) anos-calendário subsequentes</span>, nas seguintes hipóteses:
+> a) ter a empresa causado <mark>embaraço à fiscalização</mark>, caracterizado pela negativa não justificada de exibição de livros e documentos a que estiver obrigada, e não ter fornecido informações sobre bens, movimentação financeira, negócio ou atividade que estiver intimada a apresentar, e nas demais hipóteses que autorizam a requisição de auxílio da força pública;
+> b) ter a empresa <mark>resistido à fiscalização</mark>, caracterizada pela negativa de acesso ao estabelecimento, ao domicílio fiscal ou a qualquer outro local onde desenvolva suas atividades ou se encontrem bens de sua propriedade;
+> c) ter sido a empresa constituída por <mark>interpostas pessoas</mark>;
+> d) ter a empresa incorrido em <mark>práticas reiteradas de infração</mark> ao disposto na Lei Complementar nº 123, de 2006;
+> e) ter sido a empresa <mark>declarada inapta</mark>, na forma prevista na Lei nº 9.430, de 27 de dezembro de 1996, e alterações posteriores;
+> f) se a empresa comercializar mercadorias objeto de <mark>contrabando ou descaminho</mark>;
 > g) se for constatada:
 > 1. a falta de ECD para a ME e a EPP que receber aporte de capital na forma prevista nos arts. 61-A a 61-D da Lei Complementar nº 123, de 2006; ou
 > 2. a falta de escrituração do Livro Caixa ou a existência de escrituração do Livro Caixa que não permita a identificação da movimentação financeira, inclusive bancária, para a ME e a EPP que não receber o aporte de capital a que se refere o item 1;
-> h) se for constatado que durante o ano-calendário o valor das despesas pagas supera em 20% (vinte por cento) o valor de ingressos de recursos no mesmo período, excluído o ano de início de atividade;
-> i) se for constatado que durante o ano-calendário o valor das aquisições de mercadorias para comercialização ou industrialização, ressalvadas hipóteses justificadas de aumento de estoque, foi superior a 80% (oitenta por cento) dos ingressos de recursos no mesmo período, excluído o ano de início de atividade;
-> j) se for constatado que a empresa, de forma reiterada, não emite documento fiscal de venda ou prestação de serviço, observado o disposto nos arts. 59 a 61 e ressalvadas as prerrogativas do MEI nos termos da alínea "a" do inciso II do art. 106; e
+> h) se for constatado que durante o ano-calendário o valor das despesas pagas supera em <span class="g-num">20% (vinte por cento)</span> o valor de ingressos de recursos no mesmo período, excluído o ano de início de atividade;
+> i) se for constatado que durante o ano-calendário o valor das aquisições de mercadorias para comercialização ou industrialização, ressalvadas hipóteses justificadas de aumento de estoque, foi superior a <span class="g-num">80% (oitenta por cento)</span> dos ingressos de recursos no mesmo período, excluído o ano de início de atividade;
+> j) se for constatado que a empresa, de forma reiterada, <mark>não emite documento fiscal</mark> de venda ou prestação de serviço, observado o disposto nos arts. 59 a 61 e ressalvadas as prerrogativas do MEI nos termos da alínea "a" do inciso II do art. 106; e
 > k) se for constatado que a empresa, de forma reiterada, deixa de incluir na folha de pagamento ou em documento de informações exigido pela legislação previdenciária, trabalhista ou tributária, informações sobre o segurado empregado, o trabalhador avulso ou o contribuinte individual que lhe presta serviço;
-> V - a partir do primeiro dia do mês seguinte ao da ocorrência, na hipótese de ausência ou irregularidade no cadastro fiscal federal, municipal ou, quando exigível, estadual; e
-> VI - a partir do ano-calendário subsequente ao da ciência do termo de exclusão, se a empresa estiver em débito com o Instituto Nacional do Seguro Social (INSS), ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa.
+> V - a partir do <span class="g-prazo">primeiro dia do mês seguinte</span> ao da ocorrência, na hipótese de ausência ou irregularidade no cadastro fiscal federal, municipal ou, quando exigível, estadual; e
+> VI - a partir do <span class="g-prazo">ano-calendário subsequente ao da ciência</span> do termo de exclusão, se a empresa estiver em débito com o Instituto Nacional do Seguro Social (INSS), ou com as Fazendas Públicas Federal, Estadual ou Municipal, cuja exigibilidade não esteja suspensa.
 >
-> § 1º Na hipótese prevista nos incisos V e VI do caput, a comprovação da regularização do débito ou do cadastro fiscal, no prazo de até 90 (noventa) dias, contado da ciência da comunicação da exclusão de ofício, possibilitará a permanência da ME ou da EPP como optante pelo Simples Nacional. (2025)
+> § 1º Na hipótese prevista nos incisos V e VI do caput, a comprovação da regularização do débito ou do cadastro fiscal, no prazo de <span class="g-prazo">até 90 (noventa) dias</span>, contado da ciência da comunicação da exclusão de ofício, <mark>possibilitará a permanência</mark> da ME ou da EPP como optante pelo Simples Nacional. (2025)
 >
-> § 2º O prazo a que se refere o inciso IV do caput será elevado para 10 (dez) anos caso seja constatada a utilização de artifício, ardil ou qualquer outro meio fraudulento que induza ou mantenha a fiscalização em erro, com o fim de suprimir ou reduzir o pagamento de tributo apurável na forma do Simples Nacional.
+> § 2º O prazo a que se refere o inciso IV do caput será elevado para <span class="g-prazo">10 (dez) anos</span> caso seja constatada a utilização de <mark>artifício, ardil ou qualquer outro meio fraudulento</mark> que induza ou mantenha a fiscalização em erro, com o fim de suprimir ou reduzir o pagamento de tributo apurável na forma do Simples Nacional.
 >
-> § 3º A ME ou a EPP excluída do Simples Nacional sujeitar-se-á, a partir do período em que se processarem os efeitos da exclusão, às normas de tributação aplicáveis às demais pessoas jurídicas.
+> § 3º A ME ou a EPP excluída do Simples Nacional sujeitar-se-á, a partir do período em que se processarem os efeitos da exclusão, às <mark>normas de tributação aplicáveis às demais pessoas jurídicas</mark>.
 >
-> § 4º Para efeito do disposto no § 3º, nas hipóteses do inciso I do § 2º do art. 3º, a ME ou a EPP excluída do Simples Nacional ficará sujeita ao pagamento da totalidade ou diferença dos respectivos tributos, devidos em conformidade com as normas gerais de incidência, acrescidos apenas de juros de mora, quando efetuado ANTES do início de procedimento de ofício.
+> § 4º Para efeito do disposto no § 3º, nas hipóteses do inciso I do § 2º do art. 3º, a ME ou a EPP excluída do Simples Nacional ficará sujeita ao pagamento da totalidade ou diferença dos respectivos tributos, devidos em conformidade com as normas gerais de incidência, acrescidos <span class="g-cond">apenas de juros de mora</span>, quando efetuado <span class="g-cond">ANTES do início de procedimento de ofício</span>.
 >
-> § 5º Na hipótese das vedações de que tratam os incisos II a XIV, XVI a XXIII, XXV e XXVII do art. 15, uma vez que o motivo da exclusão deixe de existir, se houver a exclusão retroativa de ofício no caso do inciso I do caput, o efeito desta dar-se-á a partir do mês seguinte ao da ocorrência da situação impeditiva, limitado, porém, ao último dia do ano-calendário em que a referida situação deixou de existir. (2025)
+> § 5º Na hipótese das vedações de que tratam os incisos II a XIV, XVI a XXIII, XXV e XXVII do art. 15, uma vez que o motivo da exclusão deixe de existir, se houver a exclusão retroativa de ofício no caso do inciso I do caput, o efeito desta dar-se-á a partir do <mark>mês seguinte ao da ocorrência da situação impeditiva</mark>, limitado, porém, ao último dia do ano-calendário em que a referida situação deixou de existir. (2025)
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q26 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -9826,9 +9826,9 @@ Efeitos da exclusão de ofício *(art. 84)*:
 - **Esfera penal** *(LC 123, art. 37)*: as multas da LC 123 <mark>não excluem as sanções penais</mark>, inclusive por declaração falsa, adulteração de documentos e nota fiscal em desacordo com a operação, a que se sujeitam o **titular ou sócio**.
 
 > [!quote]- Texto literal: Arts. 35 e 37 da LC 123/2006 (Planalto, texto compilado, 18/12/2026)
-> Art. 35. Aplicam-se aos impostos e contribuições devidos pela microempresa e pela empresa de pequeno porte, inscritas no Simples Nacional, as normas relativas aos juros e multa de mora e de ofício previstas para o imposto de renda, inclusive, quando for o caso, em relação ao ICMS e ao ISS.
+> Art. 35. Aplicam-se aos impostos e contribuições devidos pela microempresa e pela empresa de pequeno porte, inscritas no Simples Nacional, as normas relativas aos juros e multa de mora e de ofício <mark>previstas para o imposto de renda</mark>, inclusive, quando for o caso, em relação ao ICMS e ao ISS.
 >
-> Art. 37. A imposição das multas de que trata esta Lei Complementar não exclui a aplicação das sanções previstas na legislação penal, inclusive em relação a declaração falsa, adulteração de documentos e emissão de nota fiscal em desacordo com a operação efetivamente praticada, a que estão sujeitos o titular ou sócio da pessoa jurídica.
+> Art. 37. A imposição das multas de que trata esta Lei Complementar <span class="g-cond">não exclui</span> a aplicação das <mark>sanções previstas na legislação penal</mark>, inclusive em relação a declaração falsa, adulteração de documentos e emissão de nota fiscal em desacordo com a operação efetivamente praticada, a que estão sujeitos o titular ou sócio da pessoa jurídica.
 
 > [!tip]- Lupa: de onde vêm os acréscimos do Simples
 > **A ideia:** o Simples não tem regra própria de juros e multa sobre o tributo pago fora do prazo; ele pega emprestada a do **imposto de renda** e a estende ao ICMS e ao ISS recolhidos no DAS.
@@ -9870,44 +9870,44 @@ Multas por declaração e comunicação *(arts. 97-A, 98 e 99)*:
 - **Redução geral de multa por obrigação acessória** *(art. 38-B da LC 123/2006)*: fora das multas específicas do Simples (Defis, PGDAS-D, falta de comunicação etc.), quando a multa de qualquer órgão federal, estadual, distrital ou municipal for de valor fixo ou mínimo e não houver previsão mais favorável para o MEI/ME/EPP, ela é reduzida em <mark>90%</mark> para o MEI e <mark>50%</mark> para ME/EPP. ⚠️ Não vale em caso de fraude, resistência ou embaraço à fiscalização, nem se a multa não for paga em <mark>30 dias</mark> da notificação.
 
 > [!quote]- Texto literal: Art. 38-B, caput, incisos e parágrafo único (LC 123/2006, p. 3)
-> Art. 38-B. As multas relativas à falta de prestação ou à incorreção no cumprimento de obrigações acessórias para com os órgãos e entidades federais, estaduais, distritais e municipais, quando em valor fixo ou mínimo, e na ausência de previsão legal de valores específicos e mais favoráveis para MEI, microempresa ou empresa de pequeno porte, terão redução de:
-> I - 90% (noventa por cento) para os MEI;
-> II - 50% (cinquenta por cento) para as microempresas ou empresas de pequeno porte optantes pelo Simples Nacional.
-> Parágrafo único. As reduções de que tratam os incisos I e II do caput não se aplicam na:
-> I - hipótese de fraude, resistência ou embaraço à fiscalização;
-> II - ausência de pagamento da multa no prazo de 30 (trinta) dias após a notificação.
+> Art. 38-B. As multas relativas à falta de prestação ou à incorreção no cumprimento de obrigações acessórias para com os órgãos e entidades federais, estaduais, distritais e municipais, quando <mark>em valor fixo ou mínimo</mark>, e <span class="g-cond">na ausência de previsão legal</span> de valores específicos e mais favoráveis para MEI, microempresa ou empresa de pequeno porte, terão redução de:
+> I - <span class="g-num">90% (noventa por cento)</span> para os MEI;
+> II - <span class="g-num">50% (cinquenta por cento)</span> para as microempresas ou empresas de pequeno porte optantes pelo Simples Nacional.
+> Parágrafo único. As reduções de que tratam os incisos I e II do caput <span class="g-cond">não se aplicam</span> na:
+> I - hipótese de <mark>fraude, resistência ou embaraço</mark> à fiscalização;
+> II - ausência de pagamento da multa no prazo de <span class="g-prazo">30 (trinta) dias após a notificação</span>.
 
 
 > [!quote]- Texto literal: Arts. 92 e 96 (Res. CGSN 140, p. 91–93)
-> Art. 92. No caso em que a ME ou a EPP optante pelo Simples Nacional exerça atividades incluídas no campo de incidência do ICMS e do ISS e seja apurada omissão de receita de origem não identificável, a autuação será feita com utilização da maior das alíquotas relativas à faixa de receita bruta de enquadramento do contribuinte, dentre as tabelas aplicáveis às respectivas atividades.
+> Art. 92. No caso em que a ME ou a EPP optante pelo Simples Nacional exerça atividades incluídas no campo de incidência do ICMS e do ISS e seja apurada omissão de receita de origem não identificável, a autuação será feita com utilização da <mark>maior das alíquotas</mark> relativas à faixa de receita bruta de enquadramento do contribuinte, dentre as tabelas aplicáveis às respectivas atividades.
 >
-> § 1º Na hipótese de as alíquotas das tabelas aplicáveis serem iguais, será utilizada a tabela que tiver a maior alíquota na última faixa, para definir a alíquota a que se refere o caput.
+> § 1º Na hipótese de as alíquotas das tabelas aplicáveis serem iguais, será utilizada a tabela que tiver a <mark>maior alíquota na última faixa</mark>, para definir a alíquota a que se refere o caput.
 >
-> § 2º A parcela autuada que não seja correspondente aos tributos federais será rateada entre Estados, Distrito Federal e Municípios na proporção dos percentuais de ICMS e ISS relativos à faixa de receita bruta de enquadramento do contribuinte, dentre as tabelas aplicáveis.
+> § 2º A parcela autuada que não seja correspondente aos tributos federais será <mark>rateada entre Estados, Distrito Federal e Municípios</mark> na proporção dos percentuais de ICMS e ISS relativos à faixa de receita bruta de enquadramento do contribuinte, dentre as tabelas aplicáveis.
 >
 > Art. 96. O descumprimento de obrigação principal devida no âmbito do Simples Nacional sujeita o infrator às seguintes multas:
-> I - 75% (setenta e cinco por cento) sobre a totalidade ou diferença do tributo, no caso de falta de pagamento ou recolhimento;
-> II - 100% (cem por cento) sobre a totalidade ou diferença do tributo, independentemente de outras penalidades administrativas ou criminais cabíveis, quando a falta de pagamento ou recolhimento ocorrer mediante sonegação, fraude ou conluio; (2023)
-> III - 112,50% (cento e doze e meio por cento) sobre a totalidade ou diferença do tributo, no caso de falta de pagamento ou recolhimento, nas hipóteses de não atendimento pelo sujeito passivo, no prazo fixado, de intimação para prestar esclarecimentos ou para apresentar arquivos ou documentação técnica referentes aos sistemas eletrônicos de processamento de dados utilizados para registrar negócios e atividades econômicas ou financeiras, escriturar livros ou elaborar documentos de natureza contábil ou fiscal; ou
-> IV - 150% (cento e cinquenta por cento) sobre a totalidade ou diferença do tributo, independentemente de outras penalidades administrativas ou criminais cabíveis, quando: (2023)
-> a) verificadas as seguintes condutas do sujeito passivo, de forma cumulativa:
+> I - <span class="g-num">75% (setenta e cinco por cento)</span> sobre a totalidade ou diferença do tributo, no caso de falta de pagamento ou recolhimento;
+> II - <span class="g-num">100% (cem por cento)</span> sobre a totalidade ou diferença do tributo, independentemente de outras penalidades administrativas ou criminais cabíveis, quando a falta de pagamento ou recolhimento ocorrer mediante <mark>sonegação, fraude ou conluio</mark>; (2023)
+> III - <span class="g-num">112,50% (cento e doze e meio por cento)</span> sobre a totalidade ou diferença do tributo, no caso de falta de pagamento ou recolhimento, nas hipóteses de <mark>não atendimento pelo sujeito passivo</mark>, no prazo fixado, de intimação para prestar esclarecimentos ou para apresentar arquivos ou documentação técnica referentes aos sistemas eletrônicos de processamento de dados utilizados para registrar negócios e atividades econômicas ou financeiras, escriturar livros ou elaborar documentos de natureza contábil ou fiscal; ou
+> IV - <span class="g-num">150% (cento e cinquenta por cento)</span> sobre a totalidade ou diferença do tributo, independentemente de outras penalidades administrativas ou criminais cabíveis, quando: (2023)
+> a) verificadas as seguintes condutas do sujeito passivo, <span class="g-cond">de forma cumulativa</span>:
 > 1. a falta de pagamento ou recolhimento mediante sonegação, fraude ou conluio; e
 > 2. não atendimento, no prazo fixado, de intimação para prestar esclarecimentos ou para apresentar arquivos ou documentação técnica referentes aos sistemas eletrônicos de processamento de dados utilizados para registrar negócios e atividades econômicas ou financeiras, escriturar livros ou elaborar documentos de natureza contábil ou fiscal; ou
-> b) o sujeito passivo reincidir em falta de pagamento ou recolhimento mediante sonegação, fraude e conluio; ou
-> V - 225% (duzentos e vinte e cinco por cento) sobre a totalidade ou diferença do tributo, independentemente de outras penalidades administrativas ou criminais cabíveis, quando o sujeito passivo, de forma cumulativa: (2023)
+> b) o sujeito passivo <span class="g-cond">reincidir</span> em falta de pagamento ou recolhimento mediante sonegação, fraude e conluio; ou
+> V - <span class="g-num">225% (duzentos e vinte e cinco por cento)</span> sobre a totalidade ou diferença do tributo, independentemente de outras penalidades administrativas ou criminais cabíveis, quando o sujeito passivo, <span class="g-cond">de forma cumulativa</span>: (2023)
 > a) reincidir em falta de pagamento ou recolhimento mediante sonegação, fraude e conluio; e
 > b) não atender, no prazo fixado, a intimação para prestar esclarecimentos ou para apresentar arquivos ou documentação técnica referentes aos sistemas eletrônicos de processamento de dados utilizados para registrar negócios e atividades econômicas ou financeiras, escriturar livros ou elaborar documentos de natureza contábil ou fiscal.
 >
 > § 1º Aplicam-se às multas de que trata este artigo as seguintes reduções: (2023)
-> I - 50% (cinquenta por cento), na hipótese de o contribuinte efetuar o pagamento do débito no prazo de 30 (trinta) dias, contado da data em que tiver sido notificado do lançamento; ou
-> II - 30% (trinta por cento), na hipótese de o contribuinte efetuar o pagamento do débito no prazo de 30 (trinta) dias, contado da data em que tiver sido notificado:
-> a) da decisão administrativa de primeira instância à impugnação tempestiva; ou
+> I - <span class="g-num">50% (cinquenta por cento)</span>, na hipótese de o contribuinte efetuar o pagamento do débito no prazo de <span class="g-prazo">30 (trinta) dias</span>, contado da data em que tiver sido <mark>notificado do lançamento</mark>; ou
+> II - <span class="g-num">30% (trinta por cento)</span>, na hipótese de o contribuinte efetuar o pagamento do débito no prazo de 30 (trinta) dias, contado da data em que tiver sido notificado:
+> a) da <mark>decisão administrativa de primeira instância</mark> à impugnação tempestiva; ou
 > b) da decisão do recurso de ofício interposto por autoridade julgadora de primeira instância; ou (2023)
 > III - previstas nas hipóteses constantes do inciso IV do caput do art. 46. (2023)
 >
-> § 2º A qualificação da multa prevista nos incisos II, IV e V do caput não se aplica quando: (2023)
-> I - não restar configurada, individualizada e comprovada a conduta dolosa de sonegação, fraude ou conluio; e
-> II - houver sentença penal de absolvição do sujeito passivo, com apreciação de mérito, em processo criminal que tenha por objeto a infração identificada pela administração tributária.
+> § 2º A qualificação da multa prevista nos incisos II, IV e V do caput <span class="g-cond">não se aplica</span> quando: (2023)
+> I - não restar configurada, individualizada e comprovada a <mark>conduta dolosa</mark> de sonegação, fraude ou conluio; e
+> II - houver <mark>sentença penal de absolvição</mark> do sujeito passivo, <span class="g-cond">com apreciação de mérito</span>, em processo criminal que tenha por objeto a infração identificada pela administração tributária.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]]: onde a nota trata da fiscalização pelo CTN; no Simples a competência é dividida entre União, Estados, DF e Municípios e a ação pode alcançar todos os tributos do regime (art. 85, §1º).
@@ -9969,43 +9969,43 @@ Multas por declaração e comunicação *(arts. 97-A, 98 e 99)*:
 - **Multas**: falta de comunicação obrigatória do desenquadramento, R$ 50,00, sem redução (art. 117); DASN-Simei atrasada, 2% ao mês-calendário, limitada a 20%, mínimo de R$ 50,00, ou R$ 100,00 por grupo de 10 informações incorretas (art. 118). Estados, DF e Municípios podem conceder **remissão** dos débitos de ICMS e ISS fixos do MEI (art. 120).
 
 > [!quote]- Texto literal: Arts. 100 (caput a §1º-C), 101, 102 e 105 (Res. CGSN 140, p. 95–106)
-> Art. 100. Considera-se MEI, observado o disposto no § 1º-C, o empresário individual a que se refere o art. 966 do Código Civil ou o empreendedor, optante pelo Simples Nacional, que tenha auferido receita bruta anual acumulada nos anos-calendário anteriores e em curso de até R$ 81.000,00 (oitenta e um mil reais) e que exerça, de forma independente e exclusiva, apenas as ocupações constantes do Anexo XI, dentre as quais constarão: (2022)
+> Art. 100. Considera-se MEI, observado o disposto no § 1º-C, o empresário individual a que se refere o art. 966 do Código Civil ou o empreendedor, optante pelo Simples Nacional, que tenha auferido receita bruta anual acumulada nos anos-calendário anteriores e em curso de até <span class="g-num">R$ 81.000,00 (oitenta e um mil reais)</span> e que exerça, de forma <span class="g-cond">independente e exclusiva</span>, apenas as ocupações constantes do Anexo XI, dentre as quais constarão: (2022)
 > I - REVOGADO (2022)
 > II - REVOGADO (2022)
 > III - REVOGADO (2022)
 > IV - REVOGADO (2022)
-> V - a comercialização e o processamento de produtos de natureza extrativista; e (2022)
-> VI - a industrialização, a comercialização e a prestação de serviços no âmbito rural. (2022)
+> V - a comercialização e o processamento de <mark>produtos de natureza extrativista</mark>; e (2022)
+> VI - a industrialização, a comercialização e a prestação de serviços <mark>no âmbito rural</mark>. (2022)
 >
-> § 1º No caso de início de atividade, o limite de que trata o caput será de R$ 6.750,00 (seis mil setecentos e cinquenta reais) multiplicados pelo número de meses compreendidos entre o mês de início de atividade e o final do respectivo ano-calendário, considerada a fração de mês como mês completo.
+> § 1º No caso de início de atividade, o limite de que trata o caput será de <span class="g-num">R$ 6.750,00 (seis mil setecentos e cinquenta reais)</span> multiplicados pelo número de meses compreendidos entre o mês de início de atividade e o final do respectivo ano-calendário, considerada a <mark>fração de mês como mês completo</mark>.
 >
 > § 1º-A. Para fins do disposto no caput, aplicam-se os seguintes limites para o transportador autônomo de cargas inscrito como MEI, que tenha como ocupação profissional exclusiva o transporte rodoviário de cargas nos termos da tabela B do Anexo XI: (2022)
-> I - o limite da receita bruta será de R$ 251.600,00 (duzentos e cinquenta e um mil e seiscentos reais); e
-> II - no caso de início de atividade, o limite da receita bruta será de R$ 20.966,67 (vinte mil, novecentos e sessenta e seis reais e sessenta e sete centavos) multiplicados pelo número de meses compreendidos entre o mês de início da atividade e o final do respectivo ano-calendário, considerada a fração de mês como mês completo.
+> I - o limite da receita bruta será de <span class="g-num">R$ 251.600,00 (duzentos e cinquenta e um mil e seiscentos reais)</span>; e
+> II - no caso de início de atividade, o limite da receita bruta será de <span class="g-num">R$ 20.966,67</span> (vinte mil, novecentos e sessenta e seis reais e sessenta e sete centavos) multiplicados pelo número de meses compreendidos entre o mês de início da atividade e o final do respectivo ano-calendário, considerada a fração de mês como mês completo.
 >
-> § 1º-B. O exercício de qualquer ocupação permitida ao SIMEI e não prevista na tabela B do Anexo XI durante o ano calendário implicará a observância dos limites de que tratam o caput e o § 1º e do disposto na alínea "b" do inciso I do art. 101. (2022)
+> § 1º-B. O exercício de qualquer ocupação permitida ao SIMEI e <mark>não prevista na tabela B do Anexo XI</mark> durante o ano calendário implicará a observância dos limites de que tratam o caput e o § 1º e do disposto na alínea "b" do inciso I do art. 101. (2022)
 >
-> § 1º-C. É vedado ao MEI: (2022)
+> § 1º-C. É <span class="g-cond">vedado</span> ao MEI: (2022)
 > I - exercer ocupação não prevista no Anexo XI;
-> II - possuir mais de um estabelecimento;
-> III - participar de outra empresa como titular, sócio ou administrador;
-> IV - constituir-se sob a forma de startup, ainda que sob o rito previsto no art. 65-A da Lei Complementar nº 123, de 2006; (2022)
-> V - contratar mais de um empregado, observado o disposto no art. 105; ou
-> VI - realizar cessão ou locação de mão de obra.
+> II - possuir <mark>mais de um estabelecimento</mark>;
+> III - participar de outra empresa como <mark>titular, sócio ou administrador</mark>;
+> IV - constituir-se sob a forma de startup, <span class="g-cond">ainda que</span> sob o rito previsto no art. 65-A da Lei Complementar nº 123, de 2006; (2022)
+> V - contratar <mark>mais de um empregado</mark>, observado o disposto no art. 105; ou
+> VI - realizar <mark>cessão ou locação de mão de obra</mark>.
 >
-> Art. 101. O Sistema de Recolhimento em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional (Simei) é a forma pela qual o MEI pagará, por meio do DAS, independentemente da receita bruta por ele auferida no mês, observados os limites previstos no art. 100, valor fixo mensal correspondente à soma das seguintes parcelas:
+> Art. 101. O Sistema de Recolhimento em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional (Simei) é a forma pela qual o MEI pagará, por meio do DAS, <span class="g-cond">independentemente da receita bruta</span> por ele auferida no mês, observados os limites previstos no art. 100, <mark>valor fixo mensal</mark> correspondente à soma das seguintes parcelas:
 > I - contribuição para a Seguridade Social relativa à pessoa do empresário, na qualidade de contribuinte individual, na forma prevista no § 2º do art. 21 da Lei nº 8.212, de 1991, correspondente a: (2018)
 > a) até a competência abril de 2011: 11% (onze por cento) do limite mínimo mensal do salário de contribuição;
-> b) a partir da competência maio de 2011: 5% (cinco por cento) do limite mínimo mensal do salário de contribuição; e (2022)
-> c) a partir da competência abril de 2022, para o transportador autônomo de cargas a que se refere o § 1º-A do art. 100: 12% (doze por cento) do limite mínimo mensal do salário de contribuição; (2022)
-> II - R$ 1,00 (um real), a título de ICMS, caso seja contribuinte desse imposto;
-> III - R$ 5,00 (cinco reais), a título de ISS, caso seja contribuinte desse imposto.
+> b) a partir da competência maio de 2011: <span class="g-num">5% (cinco por cento)</span> do limite mínimo mensal do salário de contribuição; e (2022)
+> c) a partir da competência abril de 2022, para o transportador autônomo de cargas a que se refere o § 1º-A do art. 100: <span class="g-num">12% (doze por cento)</span> do limite mínimo mensal do salário de contribuição; (2022)
+> II - <span class="g-num">R$ 1,00 (um real)</span>, a título de ICMS, caso seja contribuinte desse imposto;
+> III - <span class="g-num">R$ 5,00 (cinco reais)</span>, a título de ISS, caso seja contribuinte desse imposto.
 >
 > Art. 102. A opção pelo Simei:
-> I - será irretratável para todo o ano-calendário;
-> II - para o empresário individual já inscrito no CNPJ, deverá ser realizada no mês de janeiro, até seu último dia útil, e produzirá efeitos a partir do primeiro dia do ano-calendário da opção, por meio de aplicativo disponibilizado no Portal do Simples Nacional, ressalvado o disposto no § 1º.
+> I - será <span class="g-cond">irretratável</span> para todo o ano-calendário;
+> II - para o empresário individual já inscrito no CNPJ, deverá ser realizada no <span class="g-prazo">mês de janeiro, até seu último dia útil</span>, e produzirá efeitos a partir do <mark>primeiro dia do ano-calendário da opção</mark>, por meio de aplicativo disponibilizado no Portal do Simples Nacional, ressalvado o disposto no § 1º.
 >
-> § 1º Para o empresário individual em início de atividade, a realização da opção pelo Simples Nacional e enquadramento no Simei será simultânea à inscrição no CNPJ, observadas as condições previstas neste Capítulo, quando utilizado o registro simplificado de que trata o § 1º do art. 4º da Lei Complementar nº 123, de 2006, caso em que não se aplica o disposto no art. 6º.
+> § 1º Para o empresário individual em início de atividade, a realização da opção pelo Simples Nacional e enquadramento no Simei será <mark>simultânea à inscrição no CNPJ</mark>, observadas as condições previstas neste Capítulo, quando utilizado o registro simplificado de que trata o § 1º do art. 4º da Lei Complementar nº 123, de 2006, caso em que não se aplica o disposto no art. 6º.
 >
 > § 2º No momento da opção pelo Simei, o MEI deverá declarar:
 > I - que não se enquadra nas vedações para ingresso no Simei;
@@ -10013,42 +10013,42 @@ Multas por declaração e comunicação *(arts. 97-A, 98 e 99)*:
 >
 > § 3º Enquanto não vencido o prazo para solicitação da opção pelo Simei de que trata o inciso II do caput, o contribuinte poderá:
 > I - regularizar eventuais pendências impeditivas do ingresso no Simei, sujeitando-se à rejeição da solicitação de opção caso não as regularize até o término desse prazo;
-> II - efetuar o cancelamento da solicitação de opção, salvo se já houver sido confirmada.
+> II - efetuar o cancelamento da solicitação de opção, <span class="g-cond">salvo</span> se já houver sido confirmada.
 >
-> Art. 105. O MEI poderá contratar um único empregado que receba exclusivamente 1 (um) salário mínimo previsto em lei federal ou estadual ou o piso salarial da categoria profissional, definido em lei federal ou por convenção coletiva da categoria.
+> Art. 105. O MEI poderá contratar <span class="g-num">um único empregado</span> que receba <span class="g-cond">exclusivamente</span> 1 (um) salário mínimo previsto em lei federal ou estadual ou o piso salarial da categoria profissional, definido em lei federal ou por convenção coletiva da categoria.
 >
 > § 1º Na hipótese referida no caput, o MEI:
 > I - deverá reter e recolher a contribuição previdenciária devida pelo segurado a seu serviço, na forma estabelecida pela lei, observados prazo e condições estabelecidos pela RFB;
 > II - ficará obrigado a prestar informações relativas ao segurado a seu serviço, e deve cumprir o disposto no inciso IV do art. 32 da Lei nº 8.212, de 1991;
-> III - estará sujeito ao recolhimento da CPP para a Seguridade Social, a cargo da pessoa jurídica, de que trata o art. 22 da Lei nº 8.212, de 1991, calculada à alíquota de 3% (três por cento) sobre o salário de contribuição previsto no caput.
+> III - estará sujeito ao recolhimento da CPP para a Seguridade Social, a cargo da pessoa jurídica, de que trata o art. 22 da Lei nº 8.212, de 1991, calculada à alíquota de <span class="g-num">3% (três por cento)</span> sobre o salário de contribuição previsto no caput.
 >
-> § 2º Nos casos de afastamento legal do único empregado do MEI, será permitida a contratação de outro empregado, inclusive por prazo determinado, até que cessem as condições do afastamento, na forma estabelecida pelo Ministério do Trabalho e Emprego.
+> § 2º Nos casos de afastamento legal do único empregado do MEI, será permitida a <mark>contratação de outro empregado</mark>, inclusive por prazo determinado, até que cessem as condições do afastamento, na forma estabelecida pelo Ministério do Trabalho e Emprego.
 >
-> § 3º Não se incluem no limite de que trata o caput valores recebidos a título de horas extras e adicionais de insalubridade, periculosidade e por trabalho noturno, bem como os relacionados aos demais direitos constitucionais do trabalhador decorrentes da atividade laboral, inerentes à jornada ou condições do trabalho, e que incidem sobre o salário.
+> § 3º <span class="g-cond">Não se incluem</span> no limite de que trata o caput valores recebidos a título de <mark>horas extras e adicionais</mark> de insalubridade, periculosidade e por trabalho noturno, bem como os relacionados aos demais direitos constitucionais do trabalhador decorrentes da atividade laboral, inerentes à jornada ou condições do trabalho, e que incidem sobre o salário.
 >
-> § 4º A percepção, pelo empregado, de valores a título de gratificações, gorjetas, percentagens, abonos e demais remunerações de caráter variável é considerada hipótese de descumprimento do limite de que trata o caput.
+> § 4º A percepção, pelo empregado, de valores a título de gratificações, gorjetas, percentagens, abonos e demais remunerações de caráter variável é considerada <mark>hipótese de descumprimento do limite</mark> de que trata o caput.
 
 > [!quote]- Texto literal: Art. 115 (caput a §2º, §§8º e 9º) (Res. CGSN 140, p. 112–115)
-> Art. 115. O desenquadramento do Simei será realizado de ofício pela autoridade administrativa ou mediante comunicação do contribuinte.
+> Art. 115. O desenquadramento do Simei será realizado <mark>de ofício pela autoridade administrativa ou mediante comunicação</mark> do contribuinte.
 >
-> § 1º O desenquadramento do Simei não implica a exclusão do contribuinte do Simples Nacional.
+> § 1º O desenquadramento do Simei <span class="g-cond">não implica a exclusão</span> do contribuinte do Simples Nacional.
 >
 > § 2º O desenquadramento do Simei mediante comunicação do contribuinte à RFB, em aplicativo disponibilizado no Portal do Simples Nacional, dar-se-á:
 > I - por opção do contribuinte, caso em que o desenquadramento produzirá efeitos: (2019)
-> a) a partir de 1º de janeiro do ano-calendário, se a comunicação for feita no mês de janeiro;
-> b) a partir de 1º de janeiro do ano-calendário subsequente, se a comunicação for feita nos demais meses; ou
-> c) a partir da data de abertura constante do CNPJ, caso a abertura e a comunicação sejam efetuadas no mesmo mês de janeiro;
+> a) a partir de <span class="g-prazo">1º de janeiro do ano-calendário</span>, se a comunicação for feita no mês de janeiro;
+> b) a partir de <span class="g-prazo">1º de janeiro do ano-calendário subsequente</span>, se a comunicação for feita nos demais meses; ou
+> c) a partir da <mark>data de abertura constante do CNPJ</mark>, caso a abertura e a comunicação sejam efetuadas no mesmo mês de janeiro;
 > II - obrigatoriamente, quando o contribuinte:
-> a) auferir receita que exceda, no ano-calendário, o limite de receita bruta previsto no caput ou nos §§ 1º e 1º-A do art. 100, caso em que a comunicação deverá ser feita até o último dia útil do mês subsequente àquele em que verificado o excesso, e o desenquadramento produzirá efeitos: (2022)
-> 1. a partir de 1º de janeiro do ano-calendário subsequente àquele em que verificado o excesso, desde que este não tenha sido superior a 20% (vinte por cento) do limite previsto no caput ou nos §§ 1º e 1º-A do art. 100;
-> 2. retroativamente a 1º de janeiro do ano-calendário em que verificado o excesso, se este foi superior a 20% (vinte por cento) do limite previsto no caput ou no inciso I do § 1º-A do art. 100; e
-> 3. retroativamente ao início de atividade, se o excesso verificado tiver sido superior a 20% (vinte por cento) do limite previsto no § 1º ou no inciso II do § 1º-A do art. 100;
-> b) deixar de atender a qualquer das condições previstas no art. 100, caso em que a comunicação deverá ser feita até o último dia útil do mês subsequente àquele em que descumprida a condição, hipótese em que o desenquadramento produzirá efeitos a partir do mês subsequente ao da ocorrência do fato; ou (2019)
-> c) exercer ocupação que deixou de ser permitida ao MEI, caso em que a comunicação deverá ser feita até o último dia útil do mês em que verificado o impedimento, hipótese em que o desenquadramento ocorrerá a partir do 1º dia do mês de início da produção de efeitos das alterações do Anexo XI desta Resolução. (2019)
+> a) auferir receita que exceda, no ano-calendário, o limite de receita bruta previsto no caput ou nos §§ 1º e 1º-A do art. 100, caso em que a comunicação deverá ser feita até o <span class="g-prazo">último dia útil do mês subsequente</span> àquele em que verificado o excesso, e o desenquadramento produzirá efeitos: (2022)
+> 1. a partir de <mark>1º de janeiro do ano-calendário subsequente</mark> àquele em que verificado o excesso, desde que este não tenha sido superior a <span class="g-num">20% (vinte por cento)</span> do limite previsto no caput ou nos §§ 1º e 1º-A do art. 100;
+> 2. <mark>retroativamente a 1º de janeiro</mark> do ano-calendário em que verificado o excesso, se este foi superior a 20% (vinte por cento) do limite previsto no caput ou no inciso I do § 1º-A do art. 100; e
+> 3. <mark>retroativamente ao início de atividade</mark>, se o excesso verificado tiver sido superior a 20% (vinte por cento) do limite previsto no § 1º ou no inciso II do § 1º-A do art. 100;
+> b) deixar de atender a qualquer das condições previstas no art. 100, caso em que a comunicação deverá ser feita até o último dia útil do mês subsequente àquele em que descumprida a condição, hipótese em que o desenquadramento produzirá efeitos <span class="g-prazo">a partir do mês subsequente ao da ocorrência</span> do fato; ou (2019)
+> c) exercer ocupação que deixou de ser permitida ao MEI, caso em que a comunicação deverá ser feita até o <span class="g-prazo">último dia útil do mês em que verificado o impedimento</span>, hipótese em que o desenquadramento ocorrerá a partir do 1º dia do mês de início da produção de efeitos das alterações do Anexo XI desta Resolução. (2019)
 >
-> § 8º Na hipótese de a receita bruta auferida no ano-calendário não exceder em mais de 20% (vinte por cento) os limites previstos no art. 100, conforme o caso, o contribuinte deverá recolher a diferença, sem acréscimos, na data do vencimento estipulado para o pagamento dos tributos abrangidos pelo Simples Nacional relativos ao mês de janeiro do ano-calendário subsequente, calculada mediante aplicação das alíquotas previstas nas tabelas dos Anexos I a V desta Resolução, observado, para inclusão dos percentuais relativos ao ICMS e ao ISS, a tabela constante do Anexo XI desta Resolução.
+> § 8º Na hipótese de a receita bruta auferida no ano-calendário não exceder em mais de <span class="g-num">20% (vinte por cento)</span> os limites previstos no art. 100, conforme o caso, o contribuinte deverá recolher a diferença, <span class="g-cond">sem acréscimos</span>, na data do vencimento estipulado para o pagamento dos tributos abrangidos pelo Simples Nacional relativos ao mês de janeiro do ano-calendário subsequente, calculada mediante aplicação das alíquotas previstas nas tabelas dos Anexos I a V desta Resolução, observado, para inclusão dos percentuais relativos ao ICMS e ao ISS, a tabela constante do Anexo XI desta Resolução.
 >
-> § 9º Na hipótese de a receita bruta auferida no ano-calendário exceder em mais de 20% (vinte por cento) os limites previstos no art. 100, conforme o caso, o contribuinte deverá informar no PGDAS-D as receitas efetivas mensais, e recolher as diferenças relativas aos tributos com os acréscimos legais na forma prevista na legislação do Imposto sobre a Renda, sem prejuízo do disposto no § 7º.
+> § 9º Na hipótese de a receita bruta auferida no ano-calendário exceder em mais de <span class="g-num">20% (vinte por cento)</span> os limites previstos no art. 100, conforme o caso, o contribuinte deverá informar no PGDAS-D as receitas efetivas mensais, e recolher as diferenças relativas aos tributos <mark>com os acréscimos legais</mark> na forma prevista na legislação do Imposto sobre a Renda, sem prejuízo do disposto no § 7º.
 
 > [!tip]- Lupa: desenquadrar do Simei não é ser excluído do Simples
 > **A ideia em uma frase:** o Simei é só a forma de pagar valor fixo; sair dele em regra devolve o contribuinte à regra geral do Simples Nacional, e o tamanho do excesso de receita define quando e como se paga a diferença.
@@ -10105,36 +10105,36 @@ Multas por declaração e comunicação *(arts. 97-A, 98 e 99)*:
 - Quem propõe *(art. 141-E, I a III)*: PGFN (DAU); Estados, DF e Municípios (dívida ativa própria); no contencioso administrativo, o órgão de administração tributária do ente (art. 90-A) ou a RFB (créditos do AINF e demais hipóteses). A celebração compete à autoridade máxima do órgão em que proposta (§5º).
 
 > [!quote]- Texto literal: Arts. 126, 131, 141-E (§3º) e 141-G (§§1º e 2º) (Res. CGSN 140, p. 120–131)
-> Art. 126. A consulta será solucionada em instância única, e não caberá recurso nem pedido de reconsideração, ressalvado o recurso de divergência, caso previsto na legislação de cada ente federado.
+> Art. 126. A consulta será solucionada em <mark>instância única</mark>, e não caberá recurso nem pedido de reconsideração, <span class="g-cond">ressalvado o recurso de divergência</span>, caso previsto na legislação de cada ente federado.
 >
 > Art. 131. A compensação de valores apurados no âmbito do Simples Nacional, recolhidos indevidamente ou em montante superior ao devido, será realizada por meio de aplicativo disponibilizado no Portal do Simples Nacional, observadas as disposições desta Seção.
 >
 > § 1º Para fins do disposto no caput:
-> I - é permitida a compensação de créditos apenas para extinção de débitos perante o mesmo ente federado e relativos ao mesmo tributo; e
+> I - é permitida a compensação de créditos apenas para extinção de débitos perante <mark>o mesmo ente federado e relativos ao mesmo tributo</mark>; e
 > II - os créditos a serem compensados na forma prevista no inciso I devem se referir a período para o qual já tenha sido apropriada a respectiva DASN apresentada pelo contribuinte até o ano-calendário de 2011, ou já tenha sido validada a apuração por meio do PGDAS-D, a partir do ano-calendário de 2012.
 >
-> § 2º Os valores compensados indevidamente serão exigidos com os acréscimos moratórios previstos na legislação do imposto sobre a renda ou na legislação do ICMS ou do ISS do respectivo ente federado, conforme o caso.
+> § 2º Os valores compensados indevidamente serão exigidos com os <mark>acréscimos moratórios</mark> previstos na legislação do imposto sobre a renda ou na legislação do ICMS ou do ISS do respectivo ente federado, conforme o caso.
 >
-> § 3º Na hipótese prevista no § 2º, caso se comprove falsidade de declaração apresentada pelo sujeito passivo, este estará sujeito à multa isolada calculada mediante aplicação, em dobro, do percentual previsto no inciso I do caput do art. 44 da Lei nº 9.430, de 1996, e terá como base de cálculo o valor total do débito indevidamente compensado.
+> § 3º Na hipótese prevista no § 2º, caso se comprove <mark>falsidade de declaração</mark> apresentada pelo sujeito passivo, este estará sujeito à multa isolada calculada mediante aplicação, <span class="g-num">em dobro</span>, do percentual previsto no inciso I do caput do art. 44 da Lei nº 9.430, de 1996, e terá como base de cálculo o valor total do débito indevidamente compensado.
 >
-> § 4º É vedado o aproveitamento de crédito de natureza não tributária e de crédito não apurado no âmbito do Simples Nacional para extinção de débitos no âmbito do Simples Nacional.
+> § 4º É <span class="g-cond">vedado</span> o aproveitamento de <mark>crédito de natureza não tributária</mark> e de crédito não apurado no âmbito do Simples Nacional para extinção de débitos no âmbito do Simples Nacional.
 >
-> § 5º Os créditos apurados no âmbito do Simples Nacional não poderão ser utilizados para extinção de outros débitos perante as Fazendas Públicas, salvo no caso da compensação de ofício decorrente de deferimento em processo de restituição ou APÓS a exclusão da empresa do Simples Nacional.
+> § 5º Os créditos apurados no âmbito do Simples Nacional não poderão ser utilizados para extinção de outros débitos perante as Fazendas Públicas, <span class="g-cond">salvo</span> no caso da <mark>compensação de ofício</mark> decorrente de deferimento em processo de restituição ou APÓS a exclusão da empresa do Simples Nacional.
 >
-> § 6º É vedada a cessão de créditos para extinção de débitos no âmbito do Simples Nacional.
+> § 6º É <span class="g-cond">vedada</span> a <mark>cessão de créditos</mark> para extinção de débitos no âmbito do Simples Nacional.
 >
 > § 7º Nas hipóteses previstas no § 5º, o ente federado registrará os dados referentes à compensação processada por meio do aplicativo específico do Simples Nacional, a fim de impedir a realização de novas compensações ou restituições do mesmo valor.
 >
-> § 3º É vedada a transação que: (2021)
-> I - reduza o montante principal do crédito, assim compreendido seu valor originário, excluídos os acréscimos de que trata o inciso I do § 1º deste artigo;
-> II - implique redução superior a 70% (setenta por cento) do valor total dos créditos a serem transacionados; ou
-> III - conceda prazo de quitação dos créditos superior a 145 (cento e quarenta e cinco) meses.
+> § 3º É <span class="g-cond">vedada</span> a transação que: (2021)
+> I - reduza o <mark>montante principal do crédito</mark>, assim compreendido seu valor originário, excluídos os acréscimos de que trata o inciso I do § 1º deste artigo;
+> II - implique redução superior a <span class="g-num">70% (setenta por cento)</span> do valor total dos créditos a serem transacionados; ou
+> III - conceda prazo de quitação dos créditos superior a <span class="g-prazo">145 (cento e quarenta e cinco) meses</span>.
 >
-> § 1º Considera-se contencioso tributário de pequeno valor aquele cujo crédito tributário em discussão não supere 60 (sessenta) salários-mínimos e seja apurado no âmbito do Simples Nacional.
+> § 1º Considera-se contencioso tributário de pequeno valor aquele cujo crédito tributário em discussão não supere <span class="g-num">60 (sessenta) salários-mínimos</span> e seja apurado no âmbito do Simples Nacional.
 >
 > § 2º A transação de que trata esta Seção poderá contemplar os seguintes benefícios:
-> I - concessão de descontos, observado o limite máximo de 50% (cinquenta por cento) do valor total do crédito;
-> II - oferecimento de prazos e formas de pagamento especiais, incluídos o diferimento e a moratória, obedecido o prazo máximo de quitação de 60 (sessenta) meses; e
+> I - concessão de descontos, observado o limite máximo de <span class="g-num">50% (cinquenta por cento)</span> do valor total do crédito;
+> II - oferecimento de prazos e formas de pagamento especiais, incluídos o diferimento e a moratória, obedecido o prazo máximo de quitação de <span class="g-prazo">60 (sessenta) meses</span>; e
 > III - oferecimento, substituição ou alienação de garantias e de constrições.
 
 > [!info]- Ponte
@@ -10317,8 +10317,8 @@ A execução fiscal é regida pela **Lei 6.830/1980 (LEF)** e, **subsidiariament
 - **Discussão judicial da dívida ativa (LEF, art. 38):** só na execução, salvo mandado de segurança, repetição do indébito ou **ação anulatória** (esta com depósito preparatório). Ajuizar a ação <mark style="background:rgba(255,0,0,0.25)">importa renúncia ao poder de recorrer na esfera administrativa e desistência do recurso acaso interposto</mark> (parágrafo único).
 
 > [!quote]- Lei 6.830/1980, art. 38 (literal, Planalto)
-> "Art. 38 - A discussão judicial da Dívida Ativa da Fazenda Pública só é admissível em execução, na forma desta Lei, salvo as hipóteses de mandado de segurança, ação de repetição do indébito ou ação anulatória do ato declarativo da dívida, esta precedida do depósito preparatório do valor do débito, monetariamente corrigido e acrescido dos juros e multa de mora e demais encargos.
-> Parágrafo Único - A propositura, pelo contribuinte, da ação prevista neste artigo importa em renúncia ao poder de recorrer na esfera administrativa e desistência do recurso acaso interposto."
+> "Art. 38 - A discussão judicial da Dívida Ativa da Fazenda Pública <span class="g-cond">só é admissível em execução</span>, na forma desta Lei, salvo as hipóteses de mandado de segurança, ação de repetição do indébito ou <mark>ação anulatória do ato declarativo da dívida</mark>, esta precedida do depósito preparatório do valor do débito, monetariamente corrigido e acrescido dos juros e multa de mora e demais encargos.
+> Parágrafo Único - A propositura, pelo contribuinte, da ação prevista neste artigo importa em <mark>renúncia ao poder de recorrer na esfera administrativa</mark> e desistência do recurso acaso interposto."
 
 > [!tip]- Lupa: foi ao Judiciário, largou o recurso
 > **A ideia em uma frase:** as duas vias não correm juntas; quem escolhe a judicial renuncia à administrativa.
@@ -10334,7 +10334,7 @@ A execução fiscal é regida pela **Lei 6.830/1980 (LEF)** e, **subsidiariament
 **Tema 1.026/STJ:** é aplicável o art. 782, §3º, do CPC às execuções fiscais — o juiz defere a <mark>inclusão do executado em cadastros de inadimplentes (SERASAJUD)</mark>, preferencialmente, <mark>independentemente do esgotamento de outras medidas</mark>. **Súm. 559/STJ:** é desnecessária a instrução da petição inicial com o <mark>demonstrativo de cálculo</mark> (não é requisito do art. 6º da LEF). *(Resumo Execução Fiscal, p. 5–7)*
 
 > [!quote]- Texto literal: Súmula STJ 559 (Resumo Execução Fiscal, p. 7)
-> Em ações de execução fiscal, é desnecessária a instrução da petição inicial com o demonstrativo de cálculo do débito, por tratar-se de requisito não previsto no artigo 6º da Lei 6.830/1980.
+> Em ações de execução fiscal, é <mark>desnecessária a instrução da petição inicial</mark> com o demonstrativo de cálculo do débito, por tratar-se de requisito não previsto no artigo 6º da Lei 6.830/1980.
 
 **Falência × execução fiscal:** **Tema 1.092/STJ** — é possível a Fazenda <mark>habilitar na falência</mark> crédito objeto de execução em curso (sem renúncia, e sem dupla satisfação); **REsp 2.196.073/SE** — a Fazenda tem interesse processual para <mark>requerer a falência</mark> do devedor quando a execução se mostrar frustrada. ⚠️ a informação do crédito na falência <mark>interrompe</mark> a prescrição (art. 174, §1º, VIII). *(Resumo Execução Fiscal, p. 15–18)*
 
@@ -10419,7 +10419,7 @@ A **competência para julgar a execução fiscal** depende da Fazenda Pública a
 🚨 **Revogação do art. 15, I, da Lei 5.010/66:** a redação original permitia que, nas comarcas do interior sem Vara da Justiça Federal, os juízes estaduais processassem e julgassem os executivos fiscais da União e de suas autarquias. Com a **revogação pela Lei 13.043/2014**, as execuções fiscais da União passaram a ser <mark style="background:rgba(255,0,0,0.25)">sempre processadas e julgadas pela Justiça Federal</mark>, mesmo que o executado resida em comarca do interior sem vara federal. *(Resumo Execução Fiscal, p. 26–27)*
 
 > [!quote]- Texto literal: art. 29, caput, da LEF (Resumo Execução Fiscal, p. 25)
-> Art. 29 - A cobrança judicial da Dívida Ativa da Fazenda Pública não é sujeita a concurso de credores ou habilitação em falência, concordata, liquidação, inventário ou arrolamento.
+> Art. 29 - A cobrança judicial da Dívida Ativa da Fazenda Pública <mark>não é sujeita a concurso de credores</mark> ou habilitação em falência, concordata, liquidação, inventário ou arrolamento.
 
 
 #### Jurisprudência ⚖️
@@ -10510,7 +10510,7 @@ A **citação** do devedor deverá ocorrer nas seguintes **modalidades** (art. 8
 ⚠️ **Executado ausente do País:** a citação é por <mark style="background:rgba(255,0,0,0.25)">edital com prazo de 60 dias</mark> — diferente dos **30 dias** do edital comum. *(Resumo Execução Fiscal, p. 16–17 e 62)*
 
 > [!quote]- Texto literal: art. 8º da LEF — citação do ausente do País (Resumo Execução Fiscal, p. 62)
-> O executado ausente do País será citado por edital, com prazo de 60 dias.
+> O executado ausente do País será citado por edital, com prazo de <span class="g-prazo">60 dias</span>.
 
 
 #### Jurisprudência ⚖️
@@ -10549,13 +10549,13 @@ O **devedor pode garantir a execução** das seguintes maneiras (art. 9º da LEF
 - **Liquidação da fiança/seguro:** a fiança bancária e o seguro garantia só podem ser liquidados, no todo ou em parte, <mark style="background:rgba(255,0,0,0.25)">após o trânsito em julgado</mark> de decisão de mérito em desfavor do contribuinte, vedada a liquidação antecipada.
 
 > [!quote]- Texto literal: art. 9º, §§ 1º, 4º e 6º da LEF (Resumo Execução Fiscal, p. 18)
-> O executado só poderá indicar e o terceiro oferecer bem imóvel à penhora com o consentimento expresso do respectivo cônjuge.
+> O executado só poderá indicar e o terceiro oferecer bem imóvel à penhora com o <mark>consentimento expresso do respectivo cônjuge</mark>.
 >
-> Somente o depósito em dinheiro faz cessar a responsabilidade pela atualização monetária e juros de mora.
+> <span class="g-cond">Somente</span> o <mark>depósito em dinheiro</mark> faz cessar a responsabilidade pela atualização monetária e juros de mora.
 >
-> O executado poderá pagar parcela da dívida, que julgar incontroversa, e garantir a execução do saldo devedor.
+> O executado poderá pagar parcela da dívida, que <mark>julgar incontroversa</mark>, e garantir a execução do saldo devedor.
 >
-> A fiança bancária e o seguro garantia só poderão ser liquidados, no todo ou parcialmente, após o trânsito em julgado de decisão de mérito em desfavor do contribuinte, vedada a sua liquidação antecipada.
+> A fiança bancária e o seguro garantia só poderão ser liquidados, no todo ou parcialmente, após o <mark>trânsito em julgado</mark> de decisão de mérito em desfavor do contribuinte, <span class="g-cond">vedada</span> a sua liquidação antecipada.
 
 > [!tip]- Lupa: só o depósito em dinheiro cessa juros e correção
 > **A ideia em uma frase:** garantir a execução não congela a dívida — só o dinheiro efetivamente entregue ao Juízo faz o valor parar de crescer.
@@ -10604,14 +10604,14 @@ Não ocorrendo o pagamento nem a garantia da execução, a penhora poderá recai
 - **Substituição (art. 15):** em qualquer fase, o juiz defere ao executado a substituição da penhora por <mark style="background:rgba(255,0,0,0.25)">depósito em dinheiro, fiança bancária ou seguro garantia</mark>; e à Fazenda, a substituição dos bens penhorados por outros (independentemente da ordem do art. 11) e o **reforço da penhora insuficiente**.
 
 > [!quote]- Texto literal: arts. 12 a 15 da LEF (Resumo Execução Fiscal, p. 20–22)
-> Art. 12 - Na execução fiscal, far-se-á a intimação da penhora ao executado, mediante publicação, no órgão oficial, do ato de juntada do termo ou do auto de penhora.
+> Art. 12 - Na execução fiscal, far-se-á a intimação da penhora ao executado, mediante <mark>publicação, no órgão oficial, do ato de juntada</mark> do termo ou do auto de penhora.
 >
-> Art. 13 - O termo ou auto de penhora conterá, também, a avaliação dos bens penhorados, efetuada por quem o lavrar. § 1º - Impugnada a avaliação, pelo executado, ou pela Fazenda Pública, antes de publicado o edital de leilão, o Juiz, ouvida a outra parte, nomeará avaliador oficial para proceder a nova avaliação dos bens penhorados. § 2º - Se não houver, na Comarca, avaliador oficial ou este não puder apresentar o laudo de avaliação no prazo de 15 (quinze) dias, será nomeada pessoa ou entidade habilitada a critério do Juiz.
+> Art. 13 - O termo ou auto de penhora conterá, também, a avaliação dos bens penhorados, <mark>efetuada por quem o lavrar</mark>. § 1º - Impugnada a avaliação, pelo executado, ou pela Fazenda Pública, <span class="g-cond">antes de publicado o edital de leilão</span>, o Juiz, ouvida a outra parte, nomeará avaliador oficial para proceder a nova avaliação dos bens penhorados. § 2º - Se não houver, na Comarca, avaliador oficial ou este não puder apresentar o laudo de avaliação no prazo de <span class="g-prazo">15 (quinze) dias</span>, será nomeada pessoa ou entidade habilitada a critério do Juiz.
 >
-> Art. 14 - O Oficial de Justiça entregará contrafé e cópia do termo ou do auto de penhora ou arresto, com a ordem de registro de que trata o artigo 7º, inciso IV: I - no Ofício próprio, se o bem for imóvel ou a ele equiparado; II - na repartição competente para emissão de certificado de registro, se for veículo; III - na Junta Comercial, na Bolsa de Valores, e na sociedade comercial, se forem ações, debênture, parte beneficiária, cota ou qualquer outro título, crédito ou direito societário nominativo.
+> Art. 14 - O Oficial de Justiça entregará contrafé e cópia do termo ou do auto de penhora ou arresto, com a <mark>ordem de registro</mark> de que trata o artigo 7º, inciso IV: I - no Ofício próprio, se o bem for imóvel ou a ele equiparado; II - na repartição competente para emissão de certificado de registro, se for veículo; III - na Junta Comercial, na Bolsa de Valores, e na sociedade comercial, se forem ações, debênture, parte beneficiária, cota ou qualquer outro título, crédito ou direito societário nominativo.
 > ⚠️ Corrigido na auditoria de 27/11: faltava "de que trata o artigo 7º, inciso IV" no art. 14 (texto da Lei 6.830, `L6830.md`).
 >
-> Art. 15 - Em qualquer fase do processo, será deferida pelo Juiz: I - ao executado, a substituição da penhora por depósito em dinheiro, fiança bancária ou seguro garantia; e II - à Fazenda Pública, a substituição dos bens penhorados por outros, independentemente da ordem enumerada no art. 11, bem como o reforço da penhora insuficiente.
+> Art. 15 - <span class="g-cond">Em qualquer fase do processo</span>, será deferida pelo Juiz: I - ao executado, a substituição da penhora por depósito em dinheiro, fiança bancária ou seguro garantia; e II - à Fazenda Pública, a substituição dos bens penhorados por outros, <mark>independentemente da ordem enumerada no art. 11</mark>, bem como o reforço da penhora insuficiente.
 
 > [!info]- Ponte
 > - [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]]: a intimação da penhora (art. 12) é um dos marcos do prazo de 30 dias para os embargos (art. 16, III, da LEF).
@@ -10634,7 +10634,7 @@ Com o arquivamento, retoma-se a contagem do prazo prescricional, findo o qual o 
 🚨 **Tema 390 do STF (RE 636.562/SC):** é <mark style="background:rgba(255,0,0,0.25)">constitucional</mark> o art. 40 da LEF; o prazo de **1 ano** de suspensão tem <mark style="background:rgba(255,0,0,0.25)">natureza processual</mark> (não é matéria reservada à lei complementar — o art. 40 só fixa um *marco processual*, sem alterar o prazo de 5 anos do CTN). Encerrado esse ano, a prescrição intercorrente começa a fluir <mark style="background:rgba(255,0,0,0.25)">automaticamente</mark>, independentemente de despacho de arquivamento — havendo ou não petição da Fazenda e havendo ou não pronunciamento judicial (Tema 569 do STJ). *(Resumo Execução Fiscal, p. 22–24)*
 
 > [!quote]- Texto literal: Tese do Tema 390 — RE 636.562/SC (Resumo Execução Fiscal, p. 23–24)
-> É constitucional o art. 40 da Lei 6.830/1980 (Lei de Execução Fiscal – LEF), tendo natureza processual o prazo de um ano de suspensão da execução fiscal. Após o decurso desse prazo, inicia-se automaticamente a contagem do prazo prescricional tributário de cinco anos.
+> É constitucional o art. 40 da Lei 6.830/1980 (Lei de Execução Fiscal – LEF), tendo <mark>natureza processual</mark> o prazo de <span class="g-prazo">um ano</span> de suspensão da execução fiscal. Após o decurso desse prazo, inicia-se automaticamente a contagem do prazo prescricional tributário de <span class="g-prazo">cinco anos</span>.
 
 > [!tip]- Lupa: quando começa a prescrição intercorrente
 > **A ideia em uma frase:** o art. 40 da LEF só marca o *termo inicial* da prescrição intercorrente — não muda o prazo de 5 anos do CTN.
@@ -10669,7 +10669,7 @@ A **Fazenda Pública pode adjudicar os bens penhorados** (art. 24 da LEF):
 
 > [!quote]- Texto literal: art. 24 da LEF — adjudicação (Resumo Execução Fiscal, p. 48)
 > Art. 24 - A Fazenda Pública poderá adjudicar os bens penhorados:
-> I - antes do leilão, pelo preço da avaliação, se a execução não for embargada ou se rejeitados os embargos;
+> I - antes do leilão, <mark>pelo preço da avaliação</mark>, se a execução não for embargada ou se rejeitados os embargos;
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q33 (gab. C · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -10702,7 +10702,7 @@ Em junho de 2021, o STF decidiu pela **não recepção** do art. 29 da LEF e do 
 🚨 **REsp 2.196.073/SE (3ª Turma, publ. 13/02/2026):** a Fazenda Pública tem <mark style="background:rgba(255,0,0,0.25)">legitimidade e interesse processual para requerer a falência</mark> do devedor quando a execução fiscal previamente ajuizada se mostrar frustrada — não se trata de afirmar que o simples inadimplemento autoriza a quebra, mas de afastar a antiga proibição geral de o Fisco usar a via falimentar. *(Resumo Execução Fiscal, p. 26)*
 
 > [!quote]- Texto literal: Tema Repetitivo 1.092 do STJ (Resumo Execução Fiscal, p. 26)
-> É possível a Fazenda Pública habilitar em processo de falência crédito objeto de execução fiscal em curso, mesmo antes da vigência da Lei n. 14.112/2020, e desde que não haja pedido de constrição no juízo executivo.
+> É possível a Fazenda Pública habilitar em processo de falência crédito objeto de execução fiscal em curso, mesmo antes da vigência da Lei n. 14.112/2020, e <span class="g-cond">desde que não haja pedido de constrição</span> no juízo executivo.
 
 
 ## 3. Embargos à Execução Fiscal
@@ -10717,9 +10717,9 @@ Os **embargos à execução fiscal** constituem a principal modalidade de **defe
 - **Execução por carta (art. 20):** os embargos são <mark style="background:rgba(255,0,0,0.25)">oferecidos no juízo deprecado</mark>, que os remete ao **juízo deprecante** para instrução e julgamento; se versarem sobre vícios ou irregularidades de atos do próprio juízo deprecado, a este caberá unicamente o julgamento dessa matéria.
 
 > [!quote]- Texto literal: arts. 16, § 3º, e 20 da LEF (Resumo Execução Fiscal, p. 57–58 e 67–68)
-> Art. 16, § 3º - Não será admitida reconvenção, nem compensação, e as exceções, salvo as de suspeição, incompetência e impedimentos, serão arguidas como matéria preliminar e serão processadas e julgadas com os embargos.
+> Art. 16, § 3º - <span class="g-cond">Não será admitida</span> reconvenção, nem compensação, e as exceções, <span class="g-cond">salvo</span> as de suspeição, incompetência e impedimentos, serão arguidas como matéria preliminar e serão processadas e julgadas com os embargos.
 >
-> Art. 20 - Na execução por carta, os embargos do executado serão oferecidos no Juízo deprecado, que os remeterá ao Juízo deprecante, para instrução e julgamento, e, quando os embargos tiverem por objeto vícios ou irregularidades de atos do próprio Juízo deprecado, caber-lhe-á unicamente o julgamento dessa matéria.
+> Art. 20 - Na execução por carta, os embargos do executado serão oferecidos no <mark>Juízo deprecado</mark>, que os remeterá ao Juízo deprecante, para instrução e julgamento, e, quando os embargos tiverem por objeto vícios ou irregularidades de atos do próprio Juízo deprecado, caber-lhe-á <span class="g-cond">unicamente</span> o julgamento dessa matéria.
 
 > [!tip]- Lupa: a pegadinha do art. 20 (execução por carta)
 > **A ideia em uma frase:** na execução por carta, oferecer e julgar os embargos ficam em juízos diferentes.
@@ -10766,12 +10766,12 @@ O **prazo para oposição** dos embargos é de **<mark style="background:rgba(25
 🚨 **Hipossuficiência patrimonial:** a Primeira Turma do STJ admite <mark style="background:rgba(255,0,0,0.25)">afastar a exigência de garantia</mark> quando ficar comprovado, inequivocamente, que o devedor não possui patrimônio para garantir o crédito (REsp 1.487.772/SE; reafirmado no AgInt no AREsp 2.336.078/RJ, j. 26/02/2024). ⚠️ O simples benefício da <mark style="background:rgba(255,0,0,0.25)">justiça gratuita não basta</mark> — é preciso comprovar a hipossuficiência patrimonial. *(Resumo Execução Fiscal, p. 33)*
 
 > [!quote]- Texto literal: entendimento do REsp 1.487.772/SE (Resumo Execução Fiscal, p. 33)
-> A Primeira Turma do STJ admite afastar a exigência de garantia quando ficar comprovado inequivocadamente que o devedor não possui patrimônio para garantir o crédito. O simples benefício da justiça gratuita não basta: é necessário comprovar a hipossuficiência patrimonial.
+> A Primeira Turma do STJ admite afastar a exigência de garantia quando ficar comprovado inequivocadamente que o devedor <mark>não possui patrimônio para garantir o crédito</mark>. O simples benefício da justiça gratuita não basta: é necessário comprovar a hipossuficiência patrimonial.
 
 🚨 **Súmula Vinculante 28:** é inconstitucional a exigência de <mark style="background:rgba(255,0,0,0.25)">depósito prévio</mark> como requisito de admissibilidade de **ação judicial** em que se pretenda discutir a exigibilidade de crédito tributário. ⚠️ Isso **não** afasta a exigência de garantia do juízo para os embargos à execução (art. 16, § 1º, da LEF) — são regras de contextos distintos. *(Resumo Execução Fiscal, p. 62–63)*
 
 > [!quote]- Texto literal: Súmula Vinculante 28 (Resumo Execução Fiscal, p. 63)
-> É inconstitucional a exigência de depósito prévio como requisito de admissibilidade de ação judicial na qual se pretenda discutir a exigibilidade de crédito tributário.
+> É <mark>inconstitucional a exigência de depósito prévio</mark> como requisito de admissibilidade de ação judicial na qual se pretenda discutir a exigibilidade de crédito tributário.
 
 
 ### 3.3. Efeitos dos Embargos
@@ -10873,18 +10873,18 @@ O art. 2º da Lei 8.397/92 apresenta um rol exemplificativo de situações que j
 ⚠️ A lista acima resume. No texto da lei, o inciso I também alcança quem <mark style="background:rgba(255,0,0,0.25)">deixa de pagar a obrigação no prazo fixado</mark> e o inciso V, "a", ressalva o crédito <mark style="background:rgba(255,0,0,0.25)">com exigibilidade suspensa</mark>. *(Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)*
 
 > [!quote]- Texto literal: art. 2º da Lei 8.397/92 (redação da Lei 9.532/97; Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)
-> Art. 2º A medida cautelar fiscal poderá ser requerida contra o sujeito passivo de crédito tributário ou não tributário, quando o devedor:
-> I - sem domicílio certo, intenta ausentar-se ou alienar bens que possui ou deixa de pagar a obrigação no prazo fixado;
-> II - tendo domicílio certo, ausenta-se ou tenta se ausentar, visando a elidir o adimplemento da obrigação;
-> III - caindo em insolvência, aliena ou tenta alienar bens;
-> IV - contrai ou tenta contrair dívidas que comprometam a liquidez do seu patrimônio;
+> Art. 2º A medida cautelar fiscal poderá ser requerida contra o sujeito passivo de <mark>crédito tributário ou não tributário</mark>, quando o devedor:
+> I - <mark>sem domicílio certo</mark>, intenta ausentar-se ou alienar bens que possui ou deixa de pagar a obrigação no prazo fixado;
+> II - <mark>tendo domicílio certo</mark>, ausenta-se ou tenta se ausentar, visando a elidir o adimplemento da obrigação;
+> III - <mark>caindo em insolvência</mark>, aliena ou tenta alienar bens;
+> IV - contrai ou tenta contrair dívidas que <mark>comprometam a liquidez</mark> do seu patrimônio;
 > V - notificado pela Fazenda Pública para que proceda ao recolhimento do crédito fiscal:
-> a) deixa de pagá-lo no prazo legal, salvo se suspensa sua exigibilidade;
-> b) põe ou tenta por seus bens em nome de terceiros;
-> VI - possui débitos, inscritos ou não em Dívida Ativa, que somados ultrapassem trinta por cento do seu patrimônio conhecido;
-> VII - aliena bens ou direitos sem proceder à devida comunicação ao órgão da Fazenda Pública competente, quando exigível em virtude de lei;
-> VIII - tem sua inscrição no cadastro de contribuintes declarada inapta, pelo órgão fazendário;
-> IX - pratica outros atos que dificultem ou impeçam a satisfação do crédito.
+> a) deixa de pagá-lo no prazo legal, <span class="g-cond">salvo</span> se suspensa sua exigibilidade;
+> b) põe ou tenta por seus bens <mark>em nome de terceiros</mark>;
+> VI - possui débitos, inscritos ou não em Dívida Ativa, que somados ultrapassem <span class="g-num">trinta por cento</span> do seu patrimônio conhecido;
+> VII - aliena bens ou direitos <mark>sem proceder à devida comunicação</mark> ao órgão da Fazenda Pública competente, quando exigível em virtude de lei;
+> VIII - tem sua inscrição no cadastro de contribuintes <mark>declarada inapta</mark>, pelo órgão fazendário;
+> IX - pratica outros atos que <mark>dificultem ou impeçam a satisfação do crédito</mark>.
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q37 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -10922,9 +10922,9 @@ Para a concessão da medida cautelar fiscal, são essenciais **dois requisitos**
 As duas exceções são os incisos <mark style="background:rgba(255,0,0,0.25)">V, "b", e VII</mark> do art. 2º (art. 1º, parágrafo único). *(Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)*
 
 > [!quote]- Texto literal: art. 1º da Lei 8.397/92 (redação da Lei 9.532/97; Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)
-> Art. 1º O procedimento cautelar fiscal poderá ser instaurado após a constituição do crédito, inclusive no curso da execução judicial da Dívida Ativa da União, dos Estados, do Distrito Federal, dos Municípios e respectivas autarquias.
+> Art. 1º O procedimento cautelar fiscal poderá ser instaurado <mark>após a constituição do crédito</mark>, inclusive no curso da execução judicial da Dívida Ativa da União, dos Estados, do Distrito Federal, dos Municípios e respectivas autarquias.
 >
-> Parágrafo único. O requerimento da medida cautelar, na hipótese dos incisos V, alínea "b", e VII, do art. 2º, independe da prévia constituição do crédito tributário.
+> Parágrafo único. O requerimento da medida cautelar, na hipótese dos incisos V, alínea "b", e VII, do art. 2º, <span class="g-cond">independe da prévia constituição</span> do crédito tributário.
 
 > [!example]- Prova anterior: FGV 2023 · SEFAZ-MG (Específicos) · Q35 (gab. D · oficial)
 > **Trecho usado:** — (a nota não traz o ponto decisivo; ver a prova resolvida)
@@ -10953,15 +10953,15 @@ Quando proposta contra pessoa jurídica, a indisponibilidade recai **<mark style
 ⚠️ O STJ entende que, <mark style="background:rgba(255,0,0,0.25)">nos casos de fraude, a indisponibilidade não se limita ao ativo permanente</mark>, podendo atingir quaisquer bens da pessoa jurídica.
 
 > [!quote]- Texto literal: art. 4º da Lei 8.397/92 (Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)
-> Art. 4º A decretação da medida cautelar fiscal produzirá, de imediato, a indisponibilidade dos bens do requerido, até o limite da satisfação da obrigação.
+> Art. 4º A decretação da medida cautelar fiscal produzirá, de imediato, a <mark>indisponibilidade dos bens do requerido</mark>, até o limite da satisfação da obrigação.
 >
-> § 1º Na hipótese de pessoa jurídica, a indisponibilidade recairá somente sobre os bens do ativo permanente, podendo, ainda, ser estendida aos bens do acionista controlador e aos dos que em razão do contrato social ou estatuto tenham poderes para fazer a empresa cumprir suas obrigações fiscais, ao tempo:
-> a) do fato gerador, nos casos de lançamento de ofício;
-> b) do inadimplemento da obrigação fiscal, nos demais casos.
+> § 1º Na hipótese de pessoa jurídica, a indisponibilidade recairá <span class="g-cond">somente</span> sobre os <mark>bens do ativo permanente</mark>, podendo, ainda, ser estendida aos bens do acionista controlador e aos dos que em razão do contrato social ou estatuto tenham poderes para fazer a empresa cumprir suas obrigações fiscais, ao tempo:
+> a) <mark>do fato gerador</mark>, nos casos de lançamento de ofício;
+> b) <mark>do inadimplemento da obrigação fiscal</mark>, nos demais casos.
 >
-> § 2º A indisponibilidade patrimonial poderá ser estendida em relação aos bens adquiridos a qualquer título do requerido ou daqueles que estejam ou tenham estado na função de administrador (§ 1º), desde que seja capaz de frustrar a pretensão da Fazenda Pública.
+> § 2º A indisponibilidade patrimonial poderá ser estendida em relação aos bens adquiridos a qualquer título do requerido ou daqueles que estejam ou tenham estado na função de administrador (§ 1º), <span class="g-cond">desde que</span> seja capaz de frustrar a pretensão da Fazenda Pública.
 >
-> § 3º Decretada a medida cautelar fiscal, será comunicada imediatamente ao registro público de imóveis, ao Banco Central do Brasil, à Comissão de Valores Mobiliários e às demais repartições que processem registros de transferência de bens, a fim de que, no âmbito de suas atribuições, façam cumprir a constrição judicial.
+> § 3º Decretada a medida cautelar fiscal, será comunicada <span class="g-prazo">imediatamente</span> ao registro público de imóveis, ao Banco Central do Brasil, à Comissão de Valores Mobiliários e às demais repartições que processem registros de transferência de bens, a fim de que, no âmbito de suas atribuições, façam cumprir a constrição judicial.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q34 (gab. B · oficial)
 > **Trecho usado:** "somente sobre os bens do ativo permanente"
@@ -10992,13 +10992,13 @@ Quando proposta contra pessoa jurídica, a indisponibilidade recai **<mark style
 - **Apelação (art. 17):** da sentença que decretar a medida cautelar fiscal cabe <mark style="background:rgba(255,0,0,0.25)">apelação, sem efeito suspensivo</mark>, salvo se o requerido oferecer garantia.
 
 > [!quote]- Texto literal: arts. 6º, 7º, 9º e 17 da Lei 8.397/92 (Resumo Execução Fiscal, p. 36–37, 41 e 64–65)
-> Art. 6º - São requisitos da inicial: I - o Juiz a quem é dirigida; II - a qualificação e o endereço, se conhecido, do requerido; III - as provas que serão produzidas; IV - o requerimento para citação.
+> Art. 6º - São <mark>requisitos da inicial</mark>: I - o Juiz a quem é dirigida; II - a qualificação e o endereço, se conhecido, do requerido; III - as provas que serão produzidas; IV - o requerimento para citação.
 >
-> Art. 7º - O Juiz concederá liminarmente a medida cautelar fiscal, dispensada a Fazenda Pública de justificação prévia e de prestação de caução. Parágrafo único. Do despacho que conceder liminarmente a medida cautelar caberá agravo de instrumento.
+> Art. 7º - O Juiz concederá liminarmente a medida cautelar fiscal, <mark>dispensada a Fazenda Pública de justificação prévia</mark> e de prestação de caução. Parágrafo único. Do despacho que conceder liminarmente a medida cautelar caberá agravo de instrumento.
 >
-> Art. 9º - Não sendo contestado o pedido, presumir-se-ão aceitos pelo requerido, como verdadeiros, os fatos alegados pela Fazenda Pública, caso em que o Juiz decidirá em dez dias.
+> Art. 9º - Não sendo contestado o pedido, presumir-se-ão aceitos pelo requerido, como verdadeiros, os fatos alegados pela Fazenda Pública, caso em que o Juiz decidirá em <span class="g-prazo">dez dias</span>.
 >
-> Art. 17 - Da sentença que decretar a medida cautelar fiscal caberá apelação, sem efeito suspensivo, salvo se o requerido oferecer garantia.
+> Art. 17 - Da sentença que decretar a medida cautelar fiscal caberá apelação, <span class="g-cond">sem efeito suspensivo</span>, <span class="g-cond">salvo</span> se o requerido oferecer garantia.
 
 🚨 **Competência, prazo e autos** *(Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)*:
 
@@ -11007,15 +11007,15 @@ Quando proposta contra pessoa jurídica, a indisponibilidade recai **<mark style
 - **Autos (art. 14):** os do procedimento cautelar são <mark style="background:rgba(255,0,0,0.25)">apensados</mark> aos da execução fiscal.
 
 > [!quote]- Texto literal: arts. 5º, 8º e 14 da Lei 8.397/92 (Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)
-> Art. 5º A medida cautelar fiscal será requerida ao Juiz competente para a execução judicial da Dívida Ativa da Fazenda Pública.
-> Parágrafo único. Se a execução judicial estiver em Tribunal, será competente o relator do recurso.
+> Art. 5º A medida cautelar fiscal será requerida ao <span class="g-comp">Juiz competente para a execução judicial</span> da Dívida Ativa da Fazenda Pública.
+> Parágrafo único. Se a execução judicial estiver em Tribunal, será competente o <span class="g-comp">relator do recurso</span>.
 >
-> Art. 8º O requerido será citado para, no prazo de quinze dias, contestar o pedido, indicando as provas que pretenda produzir.
-> Parágrafo único. Conta-se o prazo da juntada aos autos do mandado:
+> Art. 8º O requerido será citado para, no prazo de <span class="g-prazo">quinze dias</span>, contestar o pedido, indicando as provas que pretenda produzir.
+> Parágrafo único. Conta-se o prazo da <mark>juntada aos autos do mandado</mark>:
 > a) de citação, devidamente cumprido;
 > b) da execução da medida cautelar fiscal, quando concedida liminarmente.
 >
-> Art. 14. Os autos do procedimento cautelar fiscal serão apensados aos do processo de execução judicial da Dívida Ativa da Fazenda Pública.
+> Art. 14. Os autos do procedimento cautelar fiscal serão <mark>apensados</mark> aos do processo de execução judicial da Dívida Ativa da Fazenda Pública.
 
     
 
@@ -11031,14 +11031,14 @@ A medida cautelar fiscal **conserva sua eficácia**:
 Mesmo eficaz, a medida <mark style="background:rgba(255,0,0,0.25)">pode, a qualquer tempo, ser revogada ou modificada</mark> (art. 12, caput). *(Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)*
 
 > [!quote]- Texto literal: arts. 11 e 12, caput, da Lei 8.397/92 (Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)
-> Art. 11. Quando a medida cautelar fiscal for concedida em procedimento preparatório, deverá a Fazenda Pública propor a execução judicial da Dívida Ativa no prazo de sessenta dias, contados da data em que a exigência se tornar irrecorrível na esfera administrativa.
+> Art. 11. Quando a medida cautelar fiscal for concedida em procedimento preparatório, deverá a Fazenda Pública propor a execução judicial da Dívida Ativa no prazo de <span class="g-prazo">sessenta dias</span>, contados da data em que a exigência se tornar <mark>irrecorrível na esfera administrativa</mark>.
 >
-> Art. 12. A medida cautelar fiscal conserva a sua eficácia no prazo do artigo antecedente e na pendência do processo de execução judicial da Dívida Ativa, mas pode, a qualquer tempo, ser revogada ou modificada.
+> Art. 12. A medida cautelar fiscal conserva a sua eficácia no prazo do artigo antecedente e na pendência do processo de execução judicial da Dívida Ativa, mas pode, <span class="g-cond">a qualquer tempo, ser revogada ou modificada</span>.
 
 🚨 **Eficácia na suspensão do crédito:** <mark style="background:rgba(255,0,0,0.25)">salvo decisão em contrário</mark>, a medida cautelar fiscal conserva sua eficácia durante o período de <mark style="background:rgba(255,0,0,0.25)">suspensão do crédito tributário ou não tributário</mark> (art. 12, parágrafo único). *(Resumo Execução Fiscal, p. 64–65)*
 
 > [!quote]- Texto literal: art. 12, parágrafo único, da Lei 8.397/92 (Resumo Execução Fiscal, p. 64–65)
-> Salvo decisão em contrário, a medida cautelar fiscal conservará sua eficácia durante o período de suspensão do crédito tributário ou não tributário.
+> <span class="g-cond">Salvo</span> decisão em contrário, a medida cautelar fiscal <mark>conservará sua eficácia</mark> durante o período de suspensão do crédito tributário ou não tributário.
 
     
 
@@ -11059,11 +11059,11 @@ A **eficácia** da medida cautelar fiscal **cessa** (art. 13):
 
 > [!quote]- Texto literal: art. 13 da Lei 8.397/92 (Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)
 > Art. 13. Cessa a eficácia da medida cautelar fiscal:
-> I - se a Fazenda Pública não propuser a execução judicial da Dívida Ativa no prazo fixado no art. 11 desta lei;
-> II - se não for executada dentro de trinta dias;
-> III - se for julgada extinta a execução judicial da Dívida Ativa da Fazenda Pública;
-> IV - se o requerido promover a quitação do débito que está sendo executado.
-> Parágrafo único. Se, por qualquer motivo, cessar a eficácia da medida, é defeso à Fazenda Pública repetir o pedido pelo mesmo fundamento.
+> I - se a Fazenda Pública <mark>não propuser a execução judicial</mark> da Dívida Ativa no prazo fixado no art. 11 desta lei;
+> II - se não for executada dentro de <span class="g-prazo">trinta dias</span>;
+> III - se for <mark>julgada extinta</mark> a execução judicial da Dívida Ativa da Fazenda Pública;
+> IV - se o requerido promover a <mark>quitação do débito</mark> que está sendo executado.
+> Parágrafo único. Se, por qualquer motivo, cessar a eficácia da medida, é <span class="g-cond">defeso</span> à Fazenda Pública repetir o pedido <mark>pelo mesmo fundamento</mark>.
 
 
 
@@ -11078,12 +11078,12 @@ A **eficácia** da medida cautelar fiscal **cessa** (art. 13):
 - **Coisa julgada (art. 16):** fora a ressalva do art. 15, a sentença da cautelar <mark style="background:rgba(255,0,0,0.25)">não faz coisa julgada</mark> em relação à execução fiscal.
 
 > [!quote]- Texto literal: arts. 10, 15 e 16 da Lei 8.397/92 (Lei 8.397/1992, Planalto, texto vigente conferido em 13/12/2026)
-> Art. 10. A medida cautelar fiscal decretada poderá ser substituída, a qualquer tempo, pela prestação de garantia correspondente ao valor da prestação da Fazenda Pública, na forma do art. 9º da Lei nº 6.830, de 22 de setembro de 1980.
-> Parágrafo único. A Fazenda Pública será ouvida necessariamente sobre o pedido de substituição, no prazo de cinco dias, presumindo-se da omissão a sua aquiescência.
+> Art. 10. A medida cautelar fiscal decretada poderá ser substituída, <span class="g-cond">a qualquer tempo</span>, pela prestação de garantia correspondente ao valor da prestação da Fazenda Pública, na forma do art. 9º da Lei nº 6.830, de 22 de setembro de 1980.
+> Parágrafo único. A Fazenda Pública será ouvida necessariamente sobre o pedido de substituição, no prazo de <span class="g-prazo">cinco dias</span>, <mark>presumindo-se da omissão a sua aquiescência</mark>.
 >
-> Art. 15. O indeferimento da medida cautelar fiscal não obsta a que a Fazenda Pública intente a execução judicial da Dívida Ativa, nem influi no julgamento desta, salvo se o Juiz, no procedimento cautelar fiscal, acolher alegação de pagamento, de compensação, de transação, de remissão, de prescrição ou decadência, de conversão do depósito em renda, ou qualquer outra modalidade de extinção da pretensão deduzida.
+> Art. 15. O indeferimento da medida cautelar fiscal <span class="g-cond">não obsta</span> a que a Fazenda Pública intente a execução judicial da Dívida Ativa, nem influi no julgamento desta, <span class="g-cond">salvo</span> se o Juiz, no procedimento cautelar fiscal, acolher alegação de pagamento, de compensação, de transação, de remissão, de prescrição ou decadência, de conversão do depósito em renda, ou qualquer outra modalidade de extinção da pretensão deduzida.
 >
-> Art. 16. Ressalvado o disposto no art. 15, a sentença proferida na medida cautelar fiscal não faz coisa julgada, relativamente à execução judicial da Dívida Ativa da Fazenda Pública.
+> Art. 16. <span class="g-cond">Ressalvado</span> o disposto no art. 15, a sentença proferida na medida cautelar fiscal <mark>não faz coisa julgada</mark>, relativamente à execução judicial da Dívida Ativa da Fazenda Pública.
 
 > [!example]- Prova anterior: FGV 2023 · RFB (Específicos) · Q34 (gab. B · oficial)
 > **Trecho usado:** "poderá ser substituída, a qualquer tempo, pela prestação de garantia" (2º item, V) e "não obsta a que a Fazenda Pública intente a execução" (3º item, F)

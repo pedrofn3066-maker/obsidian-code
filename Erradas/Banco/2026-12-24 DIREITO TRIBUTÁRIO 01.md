@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "Jurisprudência em Matéria Tributária"
 conceito: "pedido de parcelamento, ainda que indeferido, interrompe a prescrição (Súmula 653)"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "intermediário"
 lote: "R3"
 situacao: ainda errando

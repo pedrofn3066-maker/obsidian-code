@@ -15,7 +15,7 @@ nota: "P2 - Comércio Internacional"
 secao: "Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos"
 conceito: "repasse = BACEN compra moeda estrangeira dos bancos; cobertura = BACEN vende"
 conf: ""
-causa: ""
+causa: "desatenção"
 nivel: "intermediário"
 lote: "R1"
 situacao: ainda errando

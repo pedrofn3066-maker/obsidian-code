@@ -199,4 +199,4 @@ O | (A) 10, 10 e 7. |
 O | (B) 10, 7 e 7. |
 O | (D) 7, 7 e 0. |
 O | (E) 10, 10 e 0. |
-I | Você marcou B; gabarito C. Causa: chute. NULL quer dizer valor desconhecido. Perguntar se 5.000 é diferente de um desconhecido não dá verdadeiro nem falso: dá UNKNOWN. O WHERE só deixa passar o que é verdadeiro, então nenhuma linha sai: 0. A B erra ao ler <> NULL como "preenchido". Para as 7 linhas preenchidas, use IS NOT NULL. Fonte: MATERIAS/P2 - Fluência de Dados BD.md:1427, :1457 e :1641 · FGV 2025, SEFAZ-PR (caderno TEC, Q10). [[P2 - Fluência de Dados BD#NULL e lógica de três valores]] |
+I | Você marcou B; gabarito C. Causa: não sabia. NULL quer dizer valor desconhecido. Perguntar se 5.000 é diferente de um desconhecido não dá verdadeiro nem falso: dá UNKNOWN. O WHERE só deixa passar o que é verdadeiro, então nenhuma linha sai: 0. A B erra ao ler <> NULL como "preenchido". Para as 7 linhas preenchidas, use IS NOT NULL. Fonte: MATERIAS/P2 - Fluência de Dados BD.md:1427, :1457 e :1641 · FGV 2025, SEFAZ-PR (caderno TEC, Q10). [[P2 - Fluência de Dados BD#NULL e lógica de três valores]] |

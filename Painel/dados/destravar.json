@@ -925,5 +925,70 @@
    ],
    "fonte": "P2 - Comércio Internacional:3584-3589, 3596-3597, 3606-3621 e 3633"
   }
+ },
+ {
+  "nota": "P2 - Legislação Aduaneira",
+  "heading": "REPEX (RA, arts. 463 a 470)",
+  "dia": "2026-12-24",
+  "n": 20,
+  "formato": "confronto",
+  "motivo": "o mesmo ponto caiu 3 vezes (REPEX: prazo conta do desembaraço de admissão, não do registro da DI)",
+  "endereco": "REPEX (RA, arts. 463 a 470)",
+  "min": 4,
+  "conteudo": {
+   "logica": "Leitura didática, em passos:\n1. O regime existe para o petróleo entrar, ficar um tempo curto e sair. O prazo mede quanto tempo o produto pode ficar aqui sob suspensão.\n2. Esse tempo só começa quando a mercadoria é liberada para o regime, ou seja, no desembaraço de admissão. Antes disso, ela ainda está em despacho. Por isso os 90 dias contam do desembaraço.\n3. O registro da declaração é outra coisa: é o ato em que a empresa declara a mercadoria para admissão, antes da liberação.\n4. Se o prazo é descumprido, cobra-se o que estava suspenso. Aqui a regra manda considerar a data de registro da declaração de admissão.\n5. As duas datas aparecem no regime, e é daí que vem a troca. Pergunte sempre: estou contando a permanência ou calculando a dívida?",
+   "exemplo": "A Petronorte registra a declaração de admissão em 1º de março, e o desembaraço sai em 10 de março. Os 90 dias começam em 10 de março. Se o prazo vencer sem exportação, os tributos suspensos são exigidos com acréscimos considerando 1º de março.",
+   "bizu": [
+    "Permanência conta do desembaraço; dívida conta do registro.",
+    "Cumprindo o regime, só interessa o desembaraço. O registro só entra em cena no descumprimento.",
+    "90 dias, mais 90, uma única vez.",
+    "Vendeu aqui? Exporta nacional: mesma quantidade e idêntica classificação.",
+    "Abastecer navio ou avião estrangeiro não comprova exportação."
+   ],
+   "confronto": {
+    "colunas": [
+     "",
+     "Desembaraço de admissão",
+     "Registro da declaração de admissão"
+    ],
+    "linhas": [
+     [
+      "pergunta que responde",
+      "até quando o produto pode ficar no regime?",
+      "de que data se calcula o que é devido?"
+     ],
+     [
+      "para que serve",
+      "termo inicial dos 90 dias",
+      "data considerada na exigência dos tributos suspensos, com acréscimos e penalidades"
+     ],
+     [
+      "quando importa",
+      "sempre, desde a admissão",
+      "só se o prazo for descumprido"
+     ],
+     [
+      "palavra no enunciado",
+      "vigência, prazo, prorrogação",
+      "descumprimento, exigência, acréscimos legais"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Por que o prazo do regime não começa no registro da declaração?",
+     "r": "Porque o prazo mede a permanência no regime, que começa com o desembaraço de admissão."
+    },
+    {
+     "p": "Em que situação a data do registro passa a valer, e para quê?",
+     "r": "No descumprimento do prazo, para determinar a exigência dos tributos suspensos, com acréscimos e penalidades."
+    },
+    {
+     "p": "Quais são as duas saídas que extinguem o regime sem cobrança?",
+     "r": "Exportar o produto importado, ou exportar produto nacional em igual quantidade e idêntica classificação fiscal, quando o importado abasteceu o mercado interno."
+    }
+   ],
+   "fonte": "P2 - Legislação Aduaneira:4933 e RA, arts. 466, 467 e 468, caput e §§ 2º e 3º"
+  }
  }
 ]

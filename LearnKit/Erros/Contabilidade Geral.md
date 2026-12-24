@@ -169,4 +169,4 @@ O | (A) R$ 600.000. |
 O | (B) R$ 660.000. |
 O | (D) R$ 880.000. |
 O | (E) R$ 1.280.000. |
-I | Você marcou D; gabarito C. Causa: chute. Resultado abrangente é a mutação do PL que não vem de transação com os sócios. Conta: 900 − 180 − 60 + 140 = 800 mil. A D dá 880 mil porque soma o ágio de 80 mil. Ágio na emissão é dinheiro que o sócio pôs a mais pela ação: fica fora, como os dividendos. Fonte: MATERIAS/P1 - Contabilidade Geral.md:178, :182 e :189-194 · FCC 2025, SEFAZ-SP, Q68 (valores alterados). [[P1 - Contabilidade Geral#DRA]] |
+I | Você marcou D; gabarito C. Causa: não sabia. Resultado abrangente é a mutação do PL que não vem de transação com os sócios. Conta: 900 − 180 − 60 + 140 = 800 mil. A D dá 880 mil porque soma o ágio de 80 mil. Ágio na emissão é dinheiro que o sócio pôs a mais pela ação: fica fora, como os dividendos. Fonte: MATERIAS/P1 - Contabilidade Geral.md:178, :182 e :189-194 · FCC 2025, SEFAZ-SP, Q68 (valores alterados). [[P1 - Contabilidade Geral#DRA]] |

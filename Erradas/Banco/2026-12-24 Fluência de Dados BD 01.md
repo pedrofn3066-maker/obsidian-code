@@ -15,7 +15,7 @@ nota: "P2 - Fluência de Dados BD"
 secao: "NULL e lógica de três valores"
 conceito: "comparar com NULL por operador relacional dá UNKNOWN e não traz linha; para testar nulo, IS NULL ou IS NOT NULL"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "intermediário"
 lote: "R5"
 situacao: ainda errando

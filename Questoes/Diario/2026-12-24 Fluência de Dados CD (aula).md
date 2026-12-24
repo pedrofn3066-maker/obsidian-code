@@ -8,8 +8,8 @@ assuntos:
   - "Agentes de IA"
   - "Discriminação algorítmica e viés"
 slot:
-total: 5
-acertos: 3
+total: 9
+acertos: 7
 tempo_min: 1
 erro_tipo: desconhecimento
 banca: FGV
@@ -20,7 +20,7 @@ obs: "Gerado de Questoes/Aula/2026-12-24.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Conceitos Iniciais e Gerais de IA — 1/2
-- Agentes de IA — 1/2
+- Conceitos Iniciais e Gerais de IA — 3/4
+- Agentes de IA — 3/4
 
 Log completo: [[2026-12-24]] (`Questoes/Aula/`).
