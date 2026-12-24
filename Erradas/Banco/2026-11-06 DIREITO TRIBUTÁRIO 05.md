@@ -18,9 +18,9 @@ conf: "!"
 causa: "ilusão de saber"
 nivel: ""
 lote: "P3"
-situacao: dominado
-volta_em: 2026-12-29
-erros_heading: 11
+situacao: ainda errando
+volta_em: 2026-12-25
+erros_heading: 12
 ---
 # pedido de parcelamento indeferido também interrompe a prescrição
 

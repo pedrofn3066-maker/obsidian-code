@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-17
-erros_heading: 2
+situacao: acertou depois
+volta_em: 2026-12-26
+erros_heading: 4
 ---
 # a anuência é exigida para o desembaraço, não para o registro da DUIMP
 

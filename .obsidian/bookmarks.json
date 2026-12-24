@@ -47,6 +47,12 @@
       "ctime": 1798075553147,
       "path": "RFB/RFB.md",
       "title": "RFB"
+    },
+    {
+      "type": "folder",
+      "ctime": 1798119001560,
+      "path": "Painel/Dia",
+      "title": "Painel do dia (leitura e destravar)"
     }
   ]
 }

@@ -2,16 +2,6 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 24/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
-^learnkit-546904618
-T | 08/12 09:58 · DI e LI ainda convivem com DUIMP; exportação já unificada na DU-E |
-MCQ | Sobre o Portal Único e o Novo Processo de Importação, é **correto** afirmar que |
-A | (E) a DUIMP pode ser registrada antes do deferimento do LPCO, que precisa estar deferido para o desembaraço. |
-O | (A) o deferimento do LPCO é condição para o registro da DUIMP, como acontecia com a LI e a DI. |
-O | (B) na exportação, a DE e o RE do Siscomex continuam valendo ao lado da DU-E. |
-O | (C) a DI e a LI já foram desligadas e não convivem com a DUIMP. |
-O | (D) a licença emitida pelo Portal Único serve para uma única declaração. |
-I | Você marcou C; gabarito E. Causa: não sabia. No Novo Processo, licença e despacho correm em paralelo: a DUIMP pode ser registrada antes do LPCO, que tem de estar deferido para o desembaraço. **(C)** mistura os lados: a exportação já é só DU-E (DE e RE acabaram); na importação, DUIMP e LPCO convivem com DI e LI conforme o cronograma de desligamento. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:76-78` · PDF Estratégia (Siscomex, p. 17-18). [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] |
-
 ^learnkit-738361756
 T | 08/12 10:25 · porto: terrestre ou aquática, contínua ou descontínua; aeroporto: só terrestre |
 MCQ | A autoridade aduaneira local vai demarcar a zona primária de um porto e a de um aeroporto alfandegados. É **correto** afirmar que |
@@ -50,16 +40,6 @@ O | (C) depende de reconhecimento discricionário da Receita Federal. |
 O | (D) alcança CDs e suportes semelhantes importados sem gravação. |
 O | (E) dispensa de registro especial o importador do papel. |
 I | Você marcou C; gabarito A. Causa: chute. Imunidade vem da **Constituição**: o Fisco reconhece, não escolhe. Ela alcança o livro eletrônico (SV 57) e os componentes eletrônicos que integram a unidade didática com fascículos. **(C)** troca reconhecimento vinculado por discricionariedade. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1301` e `:1303`. [[P2 - Legislação Aduaneira#II: imunidades e exame de similaridade]] |
-
-^learnkit-808354078
-T | 15/12 11:19 · a anuência é exigida para o desembaraço, não para o registro da DUIMP |
-MCQ | No Novo Processo de Importação, a anuência do órgão competente, tratada no LPCO, deve estar deferida |
-A | (B) para o desembaraço aduaneiro da mercadoria. |
-O | (A) antes do registro da DUIMP. |
-O | (C) antes do embarque da mercadoria no exterior, em qualquer caso. |
-O | (D) antes da habilitação do importador. |
-O | (E) apenas depois da entrega da mercadoria ao importador. |
-I | Você marcou A; gabarito B. Causa: chute. No processo novo, licença e despacho correm **em paralelo**: a DUIMP pode ser registrada antes do deferimento do LPCO. A anuência só precisa estar pronta para o desembaraço. **(A)** impõe a ordem licença primeiro, declaração depois. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:78`. [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] |
 
 ^learnkit-491336936
 T | 15/12 13:38 · loja franca fica na zona primária, não em porto seco |
@@ -241,3 +221,21 @@ O | (C) os primeiros alcançam produtos importados; os segundos beneficiam só p
 O | (D) os primeiros são incentivos fiscais; os segundos, apenas benefícios fiscais. |
 O | (E) os primeiros têm só incentivos federais; os segundos visam às condições de vida dos povos. |
 I | Você marcou E; gabarito A. Causa: não sabia. O regime especial olha a mercadoria, que entra com a exigibilidade do tributo suspensa. O regime em área especial olha o lugar: uma área delimitada do território, para o desenvolvimento regional. **(E)** parece certa porque lembra o desenvolvimento regional, mas troca o critério de distinção, que é mercadoria × área. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:3564` · PDF p. 4-5 · FGV, RFB 2023. [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)]] |
+
+T | 24/12 09:51 · licença para várias declarações e anuência antes do desembaraço |
+MCQ | Sobre o Novo Processo de Importação, no Portal Único do Siscomex, assinale a afirmativa correta. |
+A | (B) A licença pode amparar mais de uma declaração, dentro do limite de prazo, quantidade ou valor. |
+O | (A) A Duimp só pode ser registrada depois de deferida a licença (LPCO). |
+O | (C) A licença ampara sempre uma única declaração, vedado o reaproveitamento do saldo. |
+O | (D) O desembaraço pode ocorrer com a anuência ainda pendente, se a Duimp foi registrada antes. |
+O | (E) Em 24/12/2026, o importador ainda pode escolher entre registrar DI ou Duimp. |
+I | Você marcou D; gabarito B. Causa: chute. O que o novo processo adianta é o registro da DUIMP: licença e despacho correm em paralelo. O desembaraço, porém, só sai com a anuência deferida; por isso a D erra. A certa é a B: uma licença do Portal Único ampara mais de uma declaração, dentro do limite de prazo, quantidade ou valor. Ela só fica limitada a uma declaração em casos específicos, como risco elevado. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:152 e :153 · Decreto 660/1992, art. 5º-A · PDF, p. 6 e 10. [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] |
+
+T | 24/12 10:19 · Duimp registrada antes da licença é regular |
+MCQ | A importadora Norte Sul registrou uma Duimp quando a licença exigida para a mercadoria ainda aguardava análise do órgão anuente. No mesmo período, a indústria nacional pediu uma medida de salvaguarda contra esse produto. Assinale a afirmativa correta. |
+A | (D) O registro da Duimp é regular, mas a mercadoria só será desembaraçada com a licença deferida. |
+O | (A) A salvaguarda depende da prova de que o exportador vendeu abaixo do valor normal. |
+O | (B) A salvaguarda só é cabível se as importações crescerem em volume absoluto. |
+O | (C) O registro da Duimp é irregular, pois teria de esperar o deferimento da licença. |
+O | (E) O registro da Duimp dispensa a licença, cuja análise passa a ser posterior ao desembaraço. |
+I | Você marcou C; gabarito D. Causa: chute. No novo processo, licença e despacho correm em paralelo: a DUIMP pode ser registrada antes do deferimento da licença. A trava está na saída: o desembaraço exige a anuência deferida. A C erra ao pôr a trava no registro. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:152 · PDF, p. 6 e 10 · MATERIAS/P2 - Comércio Internacional.md:1945 e :1946. [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] |

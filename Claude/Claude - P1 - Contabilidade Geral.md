@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/12
+
+> [!question]- 24/12/2026 · P1 - Contabilidade Geral · ágio na emissão de ações não entra no resultado abrangente (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Resultado abrangente = ==lucro + ORA==. Antes de somar, risque tudo o que é ==transação com sócios==: dividendos, aumento de capital e ágio na emissão.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Item | Entra? |
+> > | --- | --- |
+> > | Lucro líquido | sim |
+> > | Conversão, atuarial, valor justo por ORA | sim, com o sinal |
+> > | Dividendos, ágio, aumento de capital | não: sócios |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Contabilidade Geral#DRA]] — MATERIAS/P1 - Contabilidade Geral.md:178, :182 e :189-194 · FCC 2025, SEFAZ-SP, Q68 (valores alterados)
+
 ### 10/11
 
 > [!question]- 10/11/2026 · Contabilidade Geral · DMPL de novo: reserva de lucros não é "igual à de capital" (R3 da /revisao, 5ª vez)

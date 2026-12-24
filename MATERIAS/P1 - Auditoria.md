@@ -712,7 +712,7 @@ Na auditoria de demonstrações contábeis, o gabarito está correto porque **a
             **Risco de Negócio:** Risco que resulta de condições, eventos, circunstâncias, ações ou falta de ações significativas que possam **afetar adversamente a capacidade da entidade de alcançar seus objetivos e executar suas estratégias**, ou do **estabelecimento de objetivos ou estratégias inadequadas**. _(ex: perda decorrente de litígio, publicidade adversa ou outros eventos surgidos em conexão com a auditoria das DCs)_
     - **Risco de Detecção:** Risco de que os procedimentos executados **pelo auditor** para reduzir os riscos de auditoria a um nível aceitável não detectem uma distorção.
 
-        - Pode ser reduzido, mas nunca eliminado.
+        - Pode ser reduzido, mas <mark style="background:rgba(255,0,0,0.25)">nunca eliminado</mark>.
         - É uma função da <mark style="background:rgba(255,0,0,0.25)">**EFICÁCIA do procedimento de auditoria**</mark> e de sua aplicação pelo auditor.
     - **Risco de Distorção Relevante:** Risco de que as DCs contenham **DISTORÇÃO RELEVANTE <mark style="background:#fff88f">antes da auditoria**.</mark>
 

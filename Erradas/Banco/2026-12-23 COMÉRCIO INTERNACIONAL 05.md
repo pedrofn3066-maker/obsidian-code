@@ -19,8 +19,8 @@ causa: ""
 nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-24
-erros_heading: 4
+volta_em: 2026-12-25
+erros_heading: 6
 ---
 # venda de moeda estrangeira pelo BACEN = taxa de cobertura, não repasse
 

@@ -8,6 +8,23 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/12
+
+> [!question]- 24/12/2026 · P1 - Auditoria · risco de detecção × risco de controle (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> ==Controle==: a falha é da entidade. ==Detecção==: a falha é do auditor.
+> Só o risco de detecção está nas mãos do auditor, e mesmo ele nunca chega a zero.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Risco | Quem deixa passar |
+> > | --- | --- |
+> > | Inerente | ninguém ainda: é antes dos controles |
+> > | Controle | o controle interno da entidade |
+> > | Detecção | os procedimentos do auditor |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#2. RISCO DE AUDITORIA]] — MATERIAS/P1 - Auditoria.md:701-720 e :765 · FGV 2024, AL-TO (Estratégia, p. 178)
+
 ### 23/12
 
 > [!question]- 23/12/2026 · P1 - Auditoria · 0150 lista só os participantes com documento escriturado, não todos os clientes e fornecedores (análise enxuta do lote P1 da /slot S3)

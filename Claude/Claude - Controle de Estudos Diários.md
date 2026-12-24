@@ -25,6 +25,10 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
 >   * **Assunto:** o Reintegra é de quem vende à trading, e a venda se equipara à exportação (lote P1 da /slot S6).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** licença para várias declarações e anuência antes do desembaraço (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** Duimp registrada antes da licença é regular (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
 >   * **Assunto:** restaurar pelo diferencial exige o completo e o último diferencial (lote P2 da /slot S5).
 >   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
@@ -37,6 +41,20 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
 >   * **Assunto:** o que separa IA fraca de forte é escopo e consciência, não hardware (lote P2 da /slot S5).
 >   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
+>   * **Assunto:** repasse × cobertura, do lado do BACEN (lote R1 da /revisao S1).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** taxa na contratação e autonomia da carta de crédito (lote R2 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Direito Tributário|P2 - Direito Tributário]]
+>   * **Assunto:** pedido de parcelamento indeferido interrompe, não suspende (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** risco de detecção × risco de controle (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P1 - Contabilidade Geral|P1 - Contabilidade Geral]]
+>   * **Assunto:** ágio na emissão de ações não entra no resultado abrangente (lote R4 da /revisao).
+>   * **Ação:** Salvo em Claude - P1 - Contabilidade Geral (análise enxuta, com quadro).
 
 > [!calendar]- 📅 23/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]

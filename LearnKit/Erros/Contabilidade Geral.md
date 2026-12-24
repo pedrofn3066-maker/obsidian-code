@@ -161,3 +161,12 @@ O | (B) o lucro bruto foi de R$ 120.000 para R$ 125.000; |
 O | (C) as despesas operacionais foram de -R$ 90.000 para -R$ 95.000; |
 O | (E) não houve modificações. |
 I | Você marcou E; gabarito D. A perda estimada não se confirmou, então a PECLD é revertida e a reversão passa pelo resultado operacional, sem tocar no lucro bruto. Lançamento: D PECLD / C Reversão de PECLD, R$ 5.000. Lucro bruto: 200.000 − 80.000 = 120.000, antes e depois. Despesas operacionais líquidas: 90.000 − 5.000 = 85.000. **(E)** vale para o recebimento em si (D Caixa / C Clientes), que não mexe no resultado; a reversão mexe. **(A)** e **(B)** levam a reversão ao lucro bruto; **(C)** inverte o sinal. Fonte: comentário do TEC · cofre `MATERIAS/P2 - Contabilidade Avançada e de Custos.md:2628`. [[P2 - Contabilidade Avançada e de Custos#- Perda Estimada com Crédito de Liquidação Duvidosa (PECLD);]] |
+
+T | 24/12 10:27 · ágio na emissão de ações não entra no resultado abrangente |
+MCQ | A Cia. Ipê apresentou, em 2025, valores em reais e já líquidos de tributos: lucro líquido 900.000; dividendos distribuídos 200.000; perda na conversão de demonstrações de controlada no exterior 180.000; perda atuarial em plano de benefício definido 60.000; ganho em ativos a valor justo por meio de outros resultados abrangentes 140.000; ágio na emissão de ações 80.000. O resultado abrangente total do período foi de: |
+A | (C) R$ 800.000. |
+O | (A) R$ 600.000. |
+O | (B) R$ 660.000. |
+O | (D) R$ 880.000. |
+O | (E) R$ 1.280.000. |
+I | Você marcou D; gabarito C. Causa: chute. Resultado abrangente é a mutação do PL que não vem de transação com os sócios. Conta: 900 − 180 − 60 + 140 = 800 mil. A D dá 880 mil porque soma o ágio de 80 mil. Ágio na emissão é dinheiro que o sócio pôs a mais pela ação: fica fora, como os dividendos. Fonte: MATERIAS/P1 - Contabilidade Geral.md:178, :182 e :189-194 · FCC 2025, SEFAZ-SP, Q68 (valores alterados). [[P1 - Contabilidade Geral#DRA]] |

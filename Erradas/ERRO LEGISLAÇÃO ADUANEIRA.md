@@ -21,7 +21,7 @@ tags:
 
 ### 24/12
 
-> [!calendar]- 📅 24/12/2026 (3 dúvidas · clique para expandir)
+> [!calendar]- 📅 24/12/2026 (5 dúvidas · clique para expandir)
 > > [!question]- 24/12 00:10 · Legislação Aduaneira · Treino de fontes do Direito Aduaneiro pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — o RA consolida as leis esparsas, não as revoga
 > > Ao defender um cliente autuado, um advogado discute a natureza do Regulamento Aduaneiro (Decreto 6.759/2009). Está **correta** a tese de que o Regulamento:
 > >
@@ -116,6 +116,65 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]
 > > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:3305` e `MATERIAS/P2 - Legislação Aduaneira.md:3308` · PDF p. 206-207 e 209-211
+>
+> > [!question]- 24/12 09:51 · Legislação Aduaneira · Treino de Novo Processo de Importação pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — licença para várias declarações e anuência antes do desembaraço
+> > Sobre o Novo Processo de Importação, no Portal Único do Siscomex, assinale a afirmativa correta.
+> >
+> > (A) A Duimp só pode ser registrada depois de deferida a licença (LPCO).
+> > (B) <mark style="background:#affad1">A licença pode amparar mais de uma declaração, dentro do limite de prazo, quantidade ou valor.</mark>
+> > (C) A licença ampara sempre uma única declaração, vedado o reaproveitamento do saldo.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">O desembaraço pode ocorrer com a anuência ainda pendente, se a Duimp foi registrada antes.</mark>
+> > (E) Em 24/12/2026, o importador ainda pode escolher entre registrar DI ou Duimp.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O que o novo processo adianta é o ==registro== da DUIMP: licença e despacho correm em paralelo. O ==desembaraço==, porém, só sai com a <span class="g-cond">anuência deferida</span>; por isso a D erra.
+> > > A certa é a B: uma licença do Portal Único ampara <span class="g-num">mais de uma</span> declaração, dentro do limite de prazo, quantidade ou valor. Ela só fica limitada a uma declaração em casos específicos, como risco elevado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Etapa | Anuência pendente impede? |
+> > > | --- | --- |
+> > > | Registro da DUIMP | não |
+> > > | Desembaraço | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca estende ao desembaraço a liberdade que só existe no registro.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Aduaneira.md:152 e :153 · Decreto 660/1992, art. 5º-A · PDF, p. 6 e 10
+>
+> > [!question]- 24/12 10:19 · Legislação Aduaneira · Treino de Novo Processo de Importação pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — Duimp registrada antes da licença é regular
+> > A importadora Norte Sul registrou uma Duimp quando a licença exigida para a mercadoria ainda aguardava análise do órgão anuente. No mesmo período, a indústria nacional pediu uma medida de salvaguarda contra esse produto. Assinale a afirmativa correta.
+> >
+> > (A) A salvaguarda depende da prova de que o exportador vendeu abaixo do valor normal.
+> > (B) A salvaguarda só é cabível se as importações crescerem em volume absoluto.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">O registro da Duimp é irregular, pois teria de esperar o deferimento da licença.</mark>
+> > (D) <mark style="background:#affad1">O registro da Duimp é regular, mas a mercadoria só será desembaraçada com a licença deferida.</mark>
+> > (E) O registro da Duimp dispensa a licença, cuja análise passa a ser posterior ao desembaraço.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > No novo processo, licença e despacho ==correm em paralelo==: a DUIMP pode ser <span class="g-cond">registrada antes</span> do deferimento da licença. A trava está na saída: o ==desembaraço== exige a <span class="g-cond">anuência deferida</span>.
+> > > A C erra ao pôr a trava no registro.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Etapa | Licença pendente impede? |
+> > > | --- | --- |
+> > > | Registro da DUIMP | não |
+> > > | Desembaraço | sim |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência no mesmo dia, pelo lado oposto: na R1 a trava sumiu do desembaraço; aqui ela foi parar no registro.
+> >
+> > > [!tip] 💡 Macete
+> > > A licença não segura a entrada do papel; segura a saída da mercadoria.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]]
+> > > **Fonte:** MATERIAS/P2 - Legislação Aduaneira.md:152 · PDF, p. 6 e 10 · MATERIAS/P2 - Comércio Internacional.md:1945 e :1946
 
 ### 23/12
 

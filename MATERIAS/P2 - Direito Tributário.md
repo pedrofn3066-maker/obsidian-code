@@ -3521,7 +3521,7 @@ O rol completo, inciso por inciso, está em [[P2 - Direito Tributário#Decadênc
 
 **Parcelar não revive crédito prescrito — AgInt no AREsp 1.156.016/SE do STJ:** o parcelamento pedido depois do prazo <mark style="background:#fff88f">não restabelece a exigibilidade</mark>. Não se interrompe prescrição já consumada, e ela não admite renúncia, porque extingue o próprio crédito (art. 156, V). *(Passo Estratégico, PDF 12, p. 7; conferir no STJ)*
 
-**Jurisprudência da prescrição:** **Súm. 622** (notificação do auto cessa a decadência); **Tema 903** (IPVA); **Tema 980** (IPTU — prescrição no dia seguinte ao vencimento); **Súm. 653** (parcelamento, mesmo indeferido, interrompe); **Tema 980** (parcelamento de ofício não); **Súm. 314** (intercorrente 1+5) e **Tema 390** (art. 40 LEF constitucional). *(Resumo Extinção, p. 37–53)*
+**Jurisprudência da prescrição:** **Súm. 622** (notificação do auto cessa a decadência); **Tema 903** (IPVA); **Tema 980** (IPTU — prescrição no dia seguinte ao vencimento); **Súm. 653** (parcelamento, <mark style="background:rgba(255,0,0,0.25)">mesmo indeferido, interrompe</mark>); **Tema 980** (parcelamento de ofício não); **Súm. 314** (intercorrente 1+5) e **Tema 390** (art. 40 LEF constitucional). *(Resumo Extinção, p. 37–53)*
 
 > [!quote]- Texto literal: CTN, arts. 171-A a 171-C (Planalto, vigente)
 > Art. 171-A. Lei especial autorizará a arbitragem especial tributária e aduaneira, com vistas a promover a solução de controvérsias e a resolução do contencioso tributário e aduaneiro administrativo e judicial.

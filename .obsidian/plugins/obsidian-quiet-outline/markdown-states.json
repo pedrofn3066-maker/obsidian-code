@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0,
+    "scroll": 5.791024565696716,
     "cursor": {
       "from": {
         "line": 6,
@@ -716,7 +716,7 @@
   },
   "Revisar hoje.md": {
     "expandedKeys": [],
-    "scroll": 0,
+    "scroll": 21.4825167138284,
     "cursor": {
       "from": {
         "line": 6,
@@ -771,7 +771,7 @@
     ]
   },
   "Detalhes/Detalhes.md": {
-    "scroll": 30.05729103088379,
+    "scroll": 0,
     "expandedKeys": [
       "item-1-0"
     ]
@@ -1267,7 +1267,7 @@
       "item-2-9",
       "item-2-15"
     ],
-    "scroll": 217.77737862723214
+    "scroll": 1230.942099138597
   },
   "MATERIAS/P1 - Língua Inglesa.md": {
     "expandedKeys": [
@@ -1566,7 +1566,7 @@
         "ch": 0
       }
     },
-    "scroll": 0
+    "scroll": 60.266048177083334
   },
   "Painel/Dia/Destravar 2026-12-21.md": {
     "scroll": 10.06960745418773
@@ -1598,5 +1598,14 @@
   },
   "Erradas/ERRO COMÉRCIO INTERNACIONAL.md": {
     "scroll": 29.40694815079796
+  },
+  "Painel/Dia/Leitura 2026-12-24.md": {
+    "scroll": 0
+  },
+  "Detalhes/Prévia - Suspensão do crédito.md": {
+    "scroll": 170.60556325604838
+  },
+  "Detalhes/CLAUDE-historico.md": {
+    "scroll": 22.613717158225995
   }
 }

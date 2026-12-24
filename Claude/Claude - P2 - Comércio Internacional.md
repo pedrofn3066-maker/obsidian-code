@@ -8,6 +8,36 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/12
+
+> [!question]- 24/12/2026 · P2 - Comércio Internacional · repasse × cobertura, do lado do BACEN (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> O sujeito é sempre o BACEN. ==Repasse==: o BACEN recebe (compra) a moeda estrangeira dos bancos. ==Cobertura==: o BACEN cobre a falta e vende aos bancos.
+> Banco com cliente é operação primária; banco com banco é interbancária. Nenhuma das duas é repasse ou cobertura.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Operação | BACEN | Situação dos bancos |
+> > | --- | --- | --- |
+> > | Repasse | compra | sobra moeda estrangeira |
+> > | Cobertura | vende | falta moeda estrangeira |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] — MATERIAS/P2 - Comércio Internacional.md:3376 e :3385 · PDF, p. 6–8
+
+> [!question]- 24/12/2026 · P2 - Comércio Internacional · taxa na contratação e autonomia da carta de crédito (análise enxuta do lote R2 da /revisao)
+> **Explicação do Tutor:**
+> ==Contratação== define a taxa, mesmo na operação futura; ==liquidação== entrega a moeda e faz nascer o IOF.
+> Carta de crédito: o banco olha ==documento==, não mercadoria. Litígio sobre a compra e venda não trava o pagamento contra documentos conformes.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | O que acontece |
+> > | --- | --- |
+> > | Contratação | a taxa é definida |
+> > | Liquidação | entrega das moedas e IOF devido |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] — MATERIAS/P2 - Comércio Internacional.md:3378, :3386, :3608 e :3609 · MATERIAS/P2 - Legislação Tributária Federal.md:7554
+
 ### 23/12
 
 > [!question]- 23/12/2026 · P2 - Comércio Internacional · na cobrança o banco não garante; na carta o emitente paga contra documentos (análise enxuta do lote R1 da /revisao S1)

@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "R4"
 situacao: dominado
 volta_em: 2027-01-15
-erros_heading: 11
+erros_heading: 12
 ---
 # multa isolada: 60/100 com tributo vinculado, 20/30 sem tributo e com valor de operação
 

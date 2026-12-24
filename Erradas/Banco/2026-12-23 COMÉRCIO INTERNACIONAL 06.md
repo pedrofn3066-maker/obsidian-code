@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando
 volta_em: 2026-12-24
-erros_heading: 4
+erros_heading: 6
 ---
 # alta da taxa no incerto = real desvalorizado, exportação mais competitiva
 

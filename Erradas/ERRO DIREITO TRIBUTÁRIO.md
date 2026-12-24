@@ -66,6 +66,43 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/12
+
+> [!calendar]- 📅 24/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 24/12 10:19 · Direito Tributário · Treino de prescrição e parcelamento pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — pedido de parcelamento indeferido interrompe, não suspende
+> > Com um crédito tributário já definitivamente constituído e ainda não prescrito, a empresa Campo Belo pediu parcelamento. O pedido foi indeferido, por falta de um requisito legal. À luz da jurisprudência do STJ, esse pedido:
+> >
+> > (A) não afetou a prescrição, pois só o parcelamento concedido produz efeitos.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">suspendeu a prescrição, que volta a correr pelo tempo que restava.</mark>
+> > (C) interrompeu a decadência, pois o crédito ainda dependia de lançamento.
+> > (D) extinguiu o crédito, por equivaler a denúncia espontânea.
+> > (E) <mark style="background:#affad1">interrompeu a prescrição, cujo prazo recomeça a correr.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Quem pede parcelamento ==confessa a dívida==. A confissão <span class="g-cond">interrompe</span> a prescrição, e a interrupção zera o prazo, que recomeça. Isso vale <span class="g-cond">ainda que o pedido seja indeferido</span>, porque o efeito vem do pedido, não da concessão.
+> > > A B erra ao falar em suspensão, que só pausa o prazo e aproveita o tempo já corrido.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Efeito | O que acontece com o prazo |
+> > > | --- | --- |
+> > > | Suspensão | pausa e volta pelo tempo que restava |
+> > > | Interrupção | zera e recomeça |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca interrupção por suspensão ou exige a concessão. Reincidência: o ponto já caiu errado antes.
+> >
+> > > [!tip] 💡 Macete
+> > > Pediu, confessou; confessou, zerou.
+> >
+> > > [!quote]- 📜 Texto literal — Súmula 653 do STJ
+> > > O pedido de parcelamento fiscal, ainda que indeferido, interrompe o prazo prescricional, pois caracteriza confissão extrajudicial do débito.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]]
+> > > **Fonte:** MATERIAS/P2 - Direito Tributário.md:11119, :3524 e :3924 · Súmula 653 do STJ
+
 ### 21/12
 
 > [!calendar]- 📅 21/12/2026 (5 dúvidas · clique para expandir)

@@ -43,6 +43,41 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/12
+
+> [!calendar]- 📅 24/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 24/12 10:27 · Contabilidade Geral · Treino de DRA pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — ágio na emissão de ações não entra no resultado abrangente
+> > A Cia. Ipê apresentou, em 2025, valores em reais e já líquidos de tributos: lucro líquido 900.000; dividendos distribuídos 200.000; perda na conversão de demonstrações de controlada no exterior 180.000; perda atuarial em plano de benefício definido 60.000; ganho em ativos a valor justo por meio de outros resultados abrangentes 140.000; ágio na emissão de ações 80.000. O resultado abrangente total do período foi de:
+> >
+> > (A) R$ 600.000.
+> > (B) R$ 660.000.
+> > (C) <mark style="background:#affad1">R$ 800.000.</mark>
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">R$ 880.000.</mark>
+> > (E) R$ 1.280.000.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Resultado abrangente é a mutação do PL que <span class="g-cond">não vem de transação com os sócios</span>. Conta: 900 − 180 − 60 + 140 = ==800 mil==.
+> > > A D dá 880 mil porque soma o ágio de 80 mil. Ágio na emissão é dinheiro que o sócio pôs a mais pela ação: fica fora, como os dividendos.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Item | Entra? |
+> > > | --- | --- |
+> > > | Lucro líquido | sim |
+> > > | Conversão, atuarial, valor justo por ORA | sim, com o sinal |
+> > > | Dividendos, ágio, aumento de capital | não: sócios |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O ágio aumenta o PL, mas vem do sócio.
+> >
+> > > [!tip] 💡 Macete
+> > > Veio do sócio ou foi para o sócio: fora da DRA.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Contabilidade Geral#DRA]]
+> > > **Fonte:** MATERIAS/P1 - Contabilidade Geral.md:178, :182 e :189-194 · FCC 2025, SEFAZ-SP, Q68 (valores alterados)
+
 ### 18/12
 
 > [!calendar]- 📅 18/12/2026 (3 dúvidas · clique para expandir)

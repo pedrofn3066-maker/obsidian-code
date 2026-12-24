@@ -18,9 +18,9 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-17
-erros_heading: 2
+situacao: acertou depois
+volta_em: 2026-12-26
+erros_heading: 4
 ---
 # DI e LI ainda convivem com DUIMP; exportação já unificada na DU-E
 

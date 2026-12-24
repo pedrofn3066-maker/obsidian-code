@@ -50,6 +50,34 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]] — `MATERIAS/P2 - Legislação Aduaneira.md:3305` e `MATERIAS/P2 - Legislação Aduaneira.md:3308` · PDF p. 206-207 e 209-211
 
+> [!question]- 24/12/2026 · P2 - Legislação Aduaneira · licença para várias declarações e anuência antes do desembaraço (análise enxuta do lote R1 da /revisao S1)
+> **Explicação do Tutor:**
+> Separe registro de desembaraço. A DUIMP pode ser ==registrada antes== da licença deferida, mas o ==desembaraço exige a anuência deferida==.
+> A licença vale, em regra, para mais de uma declaração, até o limite de prazo, quantidade ou valor.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Etapa | Anuência pendente impede? |
+> > | --- | --- |
+> > | Registro da DUIMP | não |
+> > | Desembaraço | sim |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] — MATERIAS/P2 - Legislação Aduaneira.md:152 e :153 · Decreto 660/1992, art. 5º-A · PDF, p. 6 e 10
+
+> [!question]- 24/12/2026 · P2 - Legislação Aduaneira · Duimp registrada antes da licença é regular (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> ==Registro== da DUIMP: pode vir antes da licença. ==Desembaraço==: só com a licença deferida.
+> A licença trava a saída da mercadoria, não a entrada da declaração.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Etapa | Licença pendente impede? |
+> > | --- | --- |
+> > | Registro da DUIMP | não |
+> > | Desembaraço | sim |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)]] — MATERIAS/P2 - Legislação Aduaneira.md:152 · PDF, p. 6 e 10 · MATERIAS/P2 - Comércio Internacional.md:1945 e :1946
+
 ### 23/12
 
 > [!question]- 23/12/2026 · P2 - Legislação Aduaneira · prazo conta do desembaraço; o registro só serve para calcular os tributos do descumprimento (análise enxuta do lote R2 da /revisao)

@@ -30,6 +30,38 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/12
+
+> [!calendar]- 📅 24/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 24/12 10:27 · Auditoria · Treino de risco de auditoria pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — risco de detecção × risco de controle
+> > Assinale a afirmativa que apresenta uma característica do risco de detecção.
+> >
+> > (A) É o risco de o auditor emitir opinião inadequada sobre demonstrações com distorção relevante.
+> > (B) É a suscetibilidade de uma afirmação a distorção relevante, antes de considerar os controles.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">É o risco de o controle interno não prevenir nem corrigir a tempo uma distorção relevante.</mark>
+> > (D) É o risco de a entidade não alcançar seus objetivos nem executar suas estratégias.
+> > (E) <mark style="background:#affad1">Depende da eficácia dos procedimentos do auditor, que pode reduzi-lo, mas não eliminá-lo.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Pergunte de quem é a falha. Se quem deixou passar foi o <span class="g-comp">controle interno da entidade</span>, é ==risco de controle==. Se foram os <span class="g-comp">procedimentos do auditor</span>, é ==risco de detecção==, o único que ele controla.
+> > > A C descreve o risco de controle. O de detecção pode ser reduzido, mas nunca eliminado.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Risco | Quem deixa passar |
+> > > | --- | --- |
+> > > | Inerente | ninguém ainda: é antes dos controles |
+> > > | Controle | o controle interno da entidade |
+> > > | Detecção | os procedimentos do auditor |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > "Não detectar" aparece nos dois; o que separa é o sujeito.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2. RISCO DE AUDITORIA]]
+> > > **Fonte:** MATERIAS/P1 - Auditoria.md:701-720 e :765 · FGV 2024, AL-TO (Estratégia, p. 178)
+
 ### 23/12
 
 > [!calendar]- 📅 23/12/2026 (1 dúvida · clique para expandir)

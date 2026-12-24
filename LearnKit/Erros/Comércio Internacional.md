@@ -231,6 +231,15 @@ O | (D) exige prova da intenção do exportador de dominar o mercado. |
 O | (E) é proibido em si, como prática desleal, independentemente dos efeitos. |
 I | Você marcou E; gabarito C. Causa: não sabia. Dumping é exportar a preço inferior ao valor normal, inclusive sob drawback (Decreto 8.058/2013, art. 7º). **(E)** erra porque ele não é proibido em si: só é condenável com dano e nexo causal. Fonte: `MATERIAS/P2 - Comércio Internacional.md:1241` e `:1245` · Decreto 8.058/2013, art. 7º. [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] |
 
+T | 21/12 22:49 · acima de 2 dias úteis é câmbio futuro; taxa na contratação, IOF na liquidação |
+MCQ | Uma empresa contrata hoje a compra de dólares para pagar uma importação, com liquidação em cinco dias úteis. Nessa operação: |
+A | (E) o câmbio é futuro, a taxa é definida na contratação e o IOF é devido na liquidação. |
+O | (A) o câmbio é pronto, e a taxa é definida na contratação. |
+O | (B) o câmbio é pronto, e o IOF é devido na contratação. |
+O | (C) o câmbio é futuro, e a taxa só é definida na liquidação. |
+O | (D) o câmbio é futuro, e o IOF é devido na contratação. |
+I | Você marcou B; gabarito E. Causa: não sabia. Cinco dias úteis passam de 2 dias úteis: câmbio futuro. A taxa é travada na **contratação**; o IOF é devido na liquidação (RIOF, art. 11, parágrafo único). **(B)** erra os dois pontos. Fonte: `MATERIAS/P2 - Comércio Internacional.md:2211` e `:2219` · Decreto 6.306/2007, art. 11, parágrafo único. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
+
 T | 21/12 22:49 · critério objetivo e automático tira a especificidade; meta de exportação torna o subsídio proibido e específico |
 MCQ | Segundo o Decreto 10.839/2021, **não** é específico o subsídio concedido: |
 A | (C) a toda empresa com até cem empregados, de forma automática e por critério objetivo previsto em lei. |
@@ -356,3 +365,21 @@ O | (B) desvalorizou, e as importações ficaram mais baratas. |
 O | (C) valorizou, e as exportações ficaram mais competitivas. |
 O | (E) desvalorizou, e as exportações ficaram menos competitivas. |
 I | Você marcou C; gabarito D. O Brasil usa a cotação do incerto: o número diz quantos reais custa 1 dólar. Se passou a custar mais reais, o real vale menos: desvalorizou. O produto em reais fica mais barato em dólares, e a exportação ganha competitividade. A C acertou o efeito na exportação e errou a causa. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:3368 e :3384. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
+
+T | 24/12 09:51 · repasse × cobertura, do lado do BACEN |
+MCQ | Sobre as operações de câmbio classificadas pela participação do Banco Central (BACEN), é correto afirmar que: |
+A | (C) no repasse, o BACEN compra moeda estrangeira dos bancos. |
+O | (A) no repasse, o BACEN vende moeda estrangeira aos bancos. |
+O | (B) na cobertura, o BACEN compra moeda estrangeira dos bancos. |
+O | (D) na cobertura, o exportador vende moeda estrangeira a um banco autorizado. |
+O | (E) no repasse, dois bancos negociam moeda estrangeira entre si, sem o BACEN. |
+I | Você marcou B; gabarito C. Olhe sempre do lado do BACEN. No repasse, os bancos têm moeda estrangeira sobrando e o BACEN compra. Na cobertura, falta moeda estrangeira aos bancos e o BACEN vende, cobrindo a falta. A B erra ao trocar o verbo da cobertura: ali o BACEN vende, não compra. Fonte: MATERIAS/P2 - Comércio Internacional.md:3376 e :3385 · PDF, p. 6–8. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
+
+T | 24/12 10:00 · taxa na contratação e autonomia da carta de crédito |
+MCQ | A importadora Vega fechou contrato de câmbio para pagar um fornecedor estrangeiro, com liquidação prevista para 5 dias úteis depois. Em outra compra, usou carta de crédito confirmada, sujeita à UCP 600, e passou a discutir em juízo a qualidade da mercadoria. Assinale a afirmativa correta. |
+A | (E) A discussão judicial sobre a mercadoria não afasta o pagamento contra documentos conformes. |
+O | (A) A operação de câmbio classifica-se como pronta, por ser liquidada em menos de 30 dias. |
+O | (B) A taxa de câmbio da operação só será definida na data da liquidação. |
+O | (C) O IOF-câmbio torna-se devido na data da contratação, quando a taxa é travada. |
+O | (D) O banco confirmador só responde pelo pagamento se o banco emitente ficar inadimplente. |
+I | Você marcou B; gabarito E. Causa: chute. No câmbio, a taxa é definida na contratação, tanto na operação pronta quanto na futura. Na liquidação ocorrem a entrega das moedas e o IOF. A B erra ao levar a taxa para a liquidação. A certa é a E: a carta de crédito é autônoma em relação à compra e venda. O banco examina documentos, não mercadoria; a briga sobre a qualidade corre à parte. Fonte: MATERIAS/P2 - Comércio Internacional.md:3378, :3386, :3608 e :3609 · MATERIAS/P2 - Legislação Tributária Federal.md:7554. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |

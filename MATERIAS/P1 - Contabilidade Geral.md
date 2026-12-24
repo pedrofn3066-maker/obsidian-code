@@ -179,7 +179,7 @@ Nível P1: **resultado abrangente = lucro líquido + outros resultados abrangent
 
 → [[P2 - Contabilidade Avançada e de Custos#- Demonstração do Resultado Abrangente (DRA); e\|DRA na Avançada]] — composição completa, DRA × DMPL.
 
-**Definição que a banca repete:** resultado abrangente é a mutação do PL no período que **não** vem de transações com os sócios na qualidade de proprietários. Então aumento de capital, dividendos e compra de ações em tesouraria **ficam fora**.
+**Definição que a banca repete:** resultado abrangente é a mutação do PL no período que **não** vem de <mark style="background:rgba(255,0,0,0.25)">transações com os sócios</mark> na qualidade de proprietários. Então aumento de capital, dividendos e compra de ações em tesouraria **ficam fora**.
 
 **Fórmula que fecha a conta:** variação do PL = resultado abrangente ± transações com os sócios.
 

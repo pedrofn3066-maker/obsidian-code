@@ -8,6 +8,22 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/12
+
+> [!question]- 24/12/2026 · P2 - Direito Tributário · pedido de parcelamento indeferido interrompe, não suspende (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> O ==pedido== de parcelamento já é confissão da dívida; não importa se foi concedido.
+> Confissão ==interrompe==: o prazo zera e recomeça. Suspensão só pausa.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Efeito | O que acontece com o prazo |
+> > | --- | --- |
+> > | Suspensão | pausa e volta pelo tempo que restava |
+> > | Interrupção | zera e recomeça |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] — MATERIAS/P2 - Direito Tributário.md:11119, :3524 e :3924 · Súmula 653 do STJ
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P2 - Direito Tributário · prazo dos embargos conta da garantia (análise enxuta do lote SM4 da /simulado)

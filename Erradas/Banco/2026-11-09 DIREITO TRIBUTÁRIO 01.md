@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "R1"
 situacao: dominado
 volta_em: 2027-01-15
-erros_heading: 11
+erros_heading: 12
 ---
 # multa isolada com tributo vinculado: teto de 60%, não 100% (certeza e errou, 4ª vez)
 

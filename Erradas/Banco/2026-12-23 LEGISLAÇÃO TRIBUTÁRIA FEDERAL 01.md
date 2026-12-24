@@ -18,8 +18,8 @@ conf: ""
 causa: "desatenção"
 nivel: "intermediário"
 lote: "R1"
-situacao: ainda errando
-volta_em: 2026-12-24
+situacao: acertou depois
+volta_em: 2026-12-26
 erros_heading: 3
 ---
 # no factoring, contribuinte é quem aliena os créditos

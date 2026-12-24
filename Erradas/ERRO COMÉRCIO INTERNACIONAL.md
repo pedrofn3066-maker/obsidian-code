@@ -18,6 +18,71 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/12
+
+> [!calendar]- 📅 24/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 24/12 09:51 · Comércio Internacional · Treino de mercado de câmbio pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — repasse × cobertura, do lado do BACEN
+> > Sobre as operações de câmbio classificadas pela participação do Banco Central (BACEN), é correto afirmar que:
+> >
+> > (A) no repasse, o BACEN vende moeda estrangeira aos bancos.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">na cobertura, o BACEN compra moeda estrangeira dos bancos.</mark>
+> > (C) <mark style="background:#affad1">no repasse, o BACEN compra moeda estrangeira dos bancos.</mark>
+> > (D) na cobertura, o exportador vende moeda estrangeira a um banco autorizado.
+> > (E) no repasse, dois bancos negociam moeda estrangeira entre si, sem o BACEN.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Olhe sempre do lado do BACEN. No ==repasse==, os bancos têm moeda estrangeira sobrando e o BACEN <span class="g-cond">compra</span>. Na ==cobertura==, falta moeda estrangeira aos bancos e o BACEN <span class="g-cond">vende</span>, cobrindo a falta.
+> > > A B erra ao trocar o verbo da cobertura: ali o BACEN vende, não compra.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Operação | BACEN | Situação dos bancos |
+> > > | --- | --- | --- |
+> > > | Repasse | compra | sobra moeda estrangeira |
+> > > | Cobertura | vende | falta moeda estrangeira |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca inverte o verbo. Reincidência: o mesmo ponto caiu em 23/12.
+> >
+> > > [!tip] 💡 Macete
+> > > REpasse = BACEN REcebe; CObertura = BACEN CObre a falta.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:3376 e :3385 · PDF, p. 6–8
+>
+> > [!question]- 24/12 10:00 · Comércio Internacional · Treino de câmbio e carta de crédito pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — taxa na contratação e autonomia da carta de crédito
+> > A importadora Vega fechou contrato de câmbio para pagar um fornecedor estrangeiro, com liquidação prevista para 5 dias úteis depois. Em outra compra, usou carta de crédito confirmada, sujeita à UCP 600, e passou a discutir em juízo a qualidade da mercadoria. Assinale a afirmativa correta.
+> >
+> > (A) A operação de câmbio classifica-se como pronta, por ser liquidada em menos de 30 dias.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">A taxa de câmbio da operação só será definida na data da liquidação.</mark>
+> > (C) O IOF-câmbio torna-se devido na data da contratação, quando a taxa é travada.
+> > (D) O banco confirmador só responde pelo pagamento se o banco emitente ficar inadimplente.
+> > (E) <mark style="background:#affad1">A discussão judicial sobre a mercadoria não afasta o pagamento contra documentos conformes.</mark>
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > No câmbio, a ==taxa== é definida na <span class="g-cond">contratação</span>, tanto na operação pronta quanto na futura. Na <span class="g-cond">liquidação</span> ocorrem a entrega das moedas e o IOF. A B erra ao levar a taxa para a liquidação.
+> > > A certa é a E: a carta de crédito é ==autônoma== em relação à compra e venda. O banco examina documentos, não mercadoria; a briga sobre a qualidade corre à parte.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | O que acontece |
+> > > | --- | --- |
+> > > | Contratação | a taxa é definida |
+> > > | Liquidação | entrega das moedas e IOF devido |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca troca os dois momentos: taxa na liquidação ou IOF na contratação. Reincidência nos dois pontos (câmbio em 21/12; carta de crédito em 21, 22 e 23/12).
+> >
+> > > [!tip] 💡 Macete
+> > > Contratou, travou a taxa; liquidou, pagou o IOF.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]
+> > > **Fonte:** MATERIAS/P2 - Comércio Internacional.md:3378, :3386, :3608 e :3609 · MATERIAS/P2 - Legislação Tributária Federal.md:7554
+
 ### 23/12
 
 > [!calendar]- 📅 23/12/2026 (10 dúvidas · clique para expandir)

@@ -751,5 +751,104 @@
    ],
    "fonte": "P2 - Comércio Internacional:3362-3387 (RIOF, art. 11, para o IOF na liquidação)"
   }
+ },
+ {
+  "nota": "P2 - Comércio Internacional",
+  "heading": "Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos",
+  "dia": "2026-12-24",
+  "n": 9,
+  "formato": "confronto",
+  "motivo": "2 pontos diferentes do mesmo tópico: falta a base que liga um ao outro",
+  "endereco": "Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos",
+  "min": 4,
+  "conteudo": {
+   "logica": "Ontem o caminho foi a etiqueta de preço. Hoje, volte um degrau e desenhe ==duas gavetas de dólares==, a dos bancos e a do BACEN.\n\n1. **Comprar é encher a própria gaveta; vender é esvaziá-la.** Antes de olhar o nome da operação, veja para onde o dólar anda.\n2. **O nome é dado pelo lado do BACEN.** Dólar entrando na gaveta dele: ==repasse==. Dólar saindo dela para os bancos: ==cobertura==.\n3. **O mesmo negócio tem dois verbos.** No repasse, o banco vende e o BACEN compra. Se a alternativa disser \"compra\", pergunte primeiro: *quem?*\n4. **Combinar não é entregar.** Na ==contratação==, nenhuma gaveta se mexe: só se fecha o acordo, e a taxa faz parte dele.\n5. **Na ==liquidação==, a gaveta se mexe.** O IOF-câmbio nasce da entrega da moeda; por isso, é devido ali.\n6. **O prazo só mede a distância entre as duas datas.** Ele dá o nome (pronta ou futura), mas não muda a data da taxa nem a do IOF.\n\n*As gavetas são leitura didática; as classificações, os prazos e o momento do IOF são da nota.*",
+   "exemplo": "A clínica Boa Vista importa um aparelho e precisa de US$ 10.000. No dia 1, contrata o câmbio a R$ 5,40, para liquidar 8 dias úteis depois. No dia da liquidação, o dólar está a R$ 5,90. Ela entrega **R$ 54.000**, porque a taxa ficou definida na contratação, e o IOF é devido nesse dia, o da entrega. A operação é **futura**. Na mesma semana, o banco da clínica ficou com poucos dólares e comprou do BACEN: a gaveta do BACEN esvaziou, logo foi **cobertura**.",
+   "bizu": [
+    "**Siga o dólar:** entrou no BACEN, repasse; saiu do BACEN, cobertura.",
+    "Leu \"compra\" ou \"vende\"? Pergunte **quem** antes de marcar.",
+    "**Combinou, tem taxa. Entregou, tem IOF.**",
+    "Pronta ou futura muda só o **nome**; a taxa é sempre a da contratação."
+   ],
+   "confronto": {
+    "colunas": [
+     "Par que você troca",
+     "Lado 1",
+     "Lado 2",
+     "Como a banca inverte"
+    ],
+    "linhas": [
+     [
+      "Para onde vai o dólar?",
+      "**Repasse:** sai dos bancos e entra no BACEN",
+      "**Cobertura:** sai do BACEN e entra nos bancos",
+      "troca o verbo: \"na cobertura, o BACEN compra\""
+     ],
+     [
+      "Quem compra?",
+      "**Repasse:** o BACEN",
+      "**Cobertura:** os bancos",
+      "troca o sujeito e deixa o verbo certo"
+     ],
+     [
+      "O que acontece na data?",
+      "**Contratação:** as partes combinam, e a taxa fica definida",
+      "**Liquidação:** as moedas são entregues, e o IOF é devido",
+      "\"a taxa só é definida na liquidação\" ou \"o IOF é devido na contratação\""
+     ],
+     [
+      "O prazo muda a data da taxa?",
+      "**Pronta** (até 2 dias úteis): taxa na contratação",
+      "**Futura** (acima de 2 dias úteis): taxa também na contratação",
+      "faz parecer que, na futura, a taxa fica em aberto"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Um banco vendeu dólares ao BACEN. Qual é o nome da operação, e quem comprou?",
+     "r": "Repasse. Quem comprou foi o BACEN: o dólar entrou na gaveta dele."
+    },
+    {
+     "p": "Numa operação futura, o dólar subiu entre a contratação e a liquidação. Qual taxa vale, e por quê?",
+     "r": "A da contratação, porque a taxa faz parte do acordo; na liquidação, só se entregam as moedas."
+    },
+    {
+     "p": "Por que o IOF-câmbio é devido na liquidação, e não na contratação?",
+     "r": "Porque o fato gerador é a entrega da moeda ou sua colocação à disposição, e isso ocorre na liquidação."
+    }
+   ],
+   "fonte": "P2 - Comércio Internacional:3376, 3378 e 3385-3386; P2 - Legislação Tributária Federal:7554 (RIOF, art. 11, para o IOF na liquidação)"
+  }
+ },
+ {
+  "nota": "P2 - Legislação Aduaneira",
+  "heading": "Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)",
+  "dia": "2026-12-24",
+  "n": 11,
+  "formato": "bizu",
+  "motivo": "o mesmo ponto caiu 2 vezes (licença ampara várias declarações; a DUIMP pode vir antes, mas o desembaraço exige anuência deferida)",
+  "endereco": "Siscomex e Portal Único: conceito, gestão, anuentes e o Novo Processo de Importação (Decreto 660/1992, arts. 2º, 3º, 4º e 9º-A)",
+  "min": 5,
+  "conteudo": {
+   "logica": "A licença trava uma etapa em cada modelo. No antigo, a LI condicionava o ==registro== da declaração. No novo, o LPCO condiciona o ==desembaraço==. A licença não sumiu: ela mudou de lugar, da entrada para a saída.",
+   "bizu": [
+    "**A licença mudou de porta:** no antigo, travava a entrada (registro); no novo, trava a saída (desembaraço).",
+    "Leu **Duimp**? Registro livre, saída travada: pode registrar antes, mas não desembaraça sem a licença deferida.",
+    "**Paralelo não é dispensa:** licença e despacho correm juntos, mas a licença continua obrigatória.",
+    "**Uma licença, várias declarações**, dentro do limite de prazo, quantidade ou valor."
+   ],
+   "perguntas": [
+    {
+     "p": "No modelo antigo e no novo, que etapa a licença trava?",
+     "r": "No antigo, o registro da declaração; no novo, o desembaraço."
+    },
+    {
+     "p": "A Duimp foi registrada e a licença acabou indeferida. A mercadoria pode ser desembaraçada?",
+     "r": "Não. O registro antecipado é permitido, mas o desembaraço exige a licença deferida."
+    }
+   ],
+   "fonte": "P2 - Legislação Aduaneira:151-153 e a lupa \"modelo antigo × Novo Processo\" do mesmo heading (PDF, p. 6 e 10)"
+  }
  }
 ]

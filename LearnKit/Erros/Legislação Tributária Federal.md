@@ -305,12 +305,3 @@ O | (C) informar a anexação somente no DIAT do ano seguinte. |
 O | (D) comunicar a anexação por meio do DIAT, em 60 dias contados da ocorrência. |
 O | (E) comunicar a anexação por meio do DIAC, em 60 dias contados de 1º de janeiro seguinte. |
 I | Você marcou B; gabarito A. Causa: não sabia. A anexação muda o cadastro do imóvel, por isso vai ao DIAC, em 60 dias contados da ocorrência. **(B)** acerta o documento e o marco inicial, mas troca o prazo por 30 dias. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:6359` e `:6366` · Lei 9.393/1996, art. 6º, § 1º, II. [[P2 - Legislação Tributária Federal#ITR: DIAC, DIAT, CAFIR, dispensa da declaração e multa por atraso (Lei 9.393/1996, arts. 6º a 9º)]] |
-
-T | 23/12 11:36 · no factoring, contribuinte é quem aliena os créditos |
-MCQ | A indústria Alfa S.A. emprestou recursos próprios a Beto, pessoa física. No mesmo mês, a comerciante Gama Ltda. alienou direitos creditórios de vendas a prazo à Delta, empresa de *factoring*. Quanto ao IOF, são, respectivamente, o **contribuinte** no empréstimo, o **responsável** pelo recolhimento no empréstimo e o **contribuinte** na alienação dos créditos: |
-A | (B) Beto, Alfa e Gama. |
-O | (A) Beto, Alfa e Delta. |
-O | (C) Alfa, Beto e Gama. |
-O | (D) Alfa, Alfa e Delta. |
-O | (E) Beto, Beto e Gama. |
-I | Você marcou A; gabarito B. Causa: desatenção. Contribuinte do IOF-crédito é quem recebe o dinheiro; responsável é quem entrega o dinheiro e recolhe. No empréstimo, Beto recebe e Alfa recolhe. No *factoring*, a Gama vende os créditos e recebe o dinheiro, logo é a contribuinte; a Delta só recolhe, como responsável. Fonte: P2 - Legislação Tributária Federal:7421-7422 e 7440-7446 (RIOF, arts. 4º e 5º). [[P2 - Legislação Tributária Federal#IOF-crédito: fato gerador, mútuo, factoring, contribuinte e responsável (RIOF, arts. 3º a 5º)]] |

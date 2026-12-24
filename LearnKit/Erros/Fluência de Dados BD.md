@@ -160,16 +160,6 @@ O | (C) `select avg(e2.valor) from tb_emprestimo e2 where e.id_cliente = c.id_cl
 O | (E) `select avg(e2.valor) from tb_emprestimo where e2.id_cliente = c.id_cliente and e2.id_financeira = f.id_financeira group by f.id_financeira, e2.ano` |
 I | Você marcou B; gabarito D. A média do mês tem de ser comparada com a média anual do mesmo cliente, na mesma financeira e no mesmo ano. A (D) amarra os três a `e2`, a tabela de dentro. **(B)**, sem filtro, mistura todos os clientes e devolve uma média por ano, mas o `>=` só aceita um valor. **(A)** faz a média de `e`, a tabela de fora. **(C)** filtra `e`, não `e2`, e `e.ano = e.ano` não filtra nada. **(E)** não declara o apelido `e2` nem filtra o ano. Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:1492` · o TEC não publicou comentário. [[P2 - Fluência de Dados BD#Subconsultas: IN, EXISTS e anti-junção]] |
 
-T | 23/12 · WHERE × HAVING: condição sobre cada venda |
-MCQ | Em um banco de dados SQL, suponha que existe uma tabela chamada Vendas com as colunas VendaID, VendedorID e ValorVenda.
-Para listar, sem duplicatas, os VendedorID de todos os vendedores que tenham realizado vendas superiores ao valor de 10.000, poderíamos usar a seguinte consulta: |
-A | (D) `SELECT DISTINCT VendedorID FROM Vendas WHERE ValorVenda > 10000;` |
-O | (A) `SELECT VendedorID FROM Vendas WHERE ValorVenda > 10000;` |
-O | (B) `SELECT DISTINCT VendedorID FROM Vendas GROUP BY VendedorID HAVING ValorVenda > 10000;` |
-O | (C) `SELECT VendedorID FROM Vendas WHERE SUM(ValorVenda) > 10000;` |
-O | (E) `SELECT VendedorID FROM Vendas WHERE MAX(ValorVenda) > 10000 GROUP BY VendedorID;` |
-I | Você marcou B; gabarito D. "Vendas superiores a 10.000" é condição sobre cada linha: vai no `WHERE`. O `DISTINCT` tira os vendedores repetidos. **(A)** filtra certo, mas repete o vendedor. **(B)** põe no HAVING uma coluna solta: depois do GROUP BY, `ValorVenda` só entra dentro de uma agregação ou se estiver no GROUP BY. **(C)** e **(E)** põem agregação no WHERE. Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:1657` · comentário do TEC · documentação do PostgreSQL (SELECT, *HAVING Clause*). [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]] |
-
 T | 23/12 · = × ILIKE: maiúsculas e minúsculas |
 MCQ | Observe os registros incluídos na tabela Processo pelo seguinte script SQL:
 ```sql
@@ -198,14 +188,3 @@ O | (C) aplicar um CROSS JOIN entre a tabela de pagamentos e a de órgãos. |
 O | (D) criar um CURSOR para iterar sobre cada linha da tabela. |
 O | (E) utilizar a função DATEDIFF dentro de um WHERE simples. |
 I | Você marcou A; gabarito B. A **CTE** (cláusula `WITH`) dá nome a um resultado temporário, definido antes da consulta principal e usado nela como tabela. **(A)** a view é objeto salvo no banco; a CTE só existe enquanto a consulta roda. **(C)** o CROSS JOIN combina todas as linhas e não calcula média. **(D)** o cursor percorre linha a linha. **(E)** DATEDIFF calcula diferença entre datas. Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:1593` · o TEC não publicou comentário. [[P2 - Fluência de Dados BD#CTE (WITH) e window functions]] |
-
-T | 23/12 · HAVING: filtro sobre a média do grupo |
-MCQ | Em consultas SQL que envolvem funções agregadas, é essencial compreender a sintaxe e a lógica no uso das cláusulas relevantes.
-Considere uma tabela chamada funcionarios, que possui os seguintes campos: id (inteiro), nome (texto), salario (numérico), e departamento (texto).
-Deseja-se escrever uma consulta que liste os departamentos cujo salário médio dos funcionários seja superior a 3000. Assinale a alternativa que apresenta a consulta SQL com sintaxe correta para esse caso. |
-A | (D) `SELECT departamento, AVG(salario) FROM funcionarios GROUP BY departamento HAVING AVG(salario) > 3000;` |
-O | (A) `SELECT departamento, AVG(salario) FROM funcionarios WHERE AVG(salario) > 3000 GROUP BY departamento;` |
-O | (B) `SELECT departamento, AVG(salario) FROM funcionarios GROUP BY departamento WHERE AVG(salario) > 3000;` |
-O | (C) `SELECT departamento, AVG(salario) FROM funcionarios GROUP BY AVG(salario) HAVING AVG(salario) > 3000;` |
-O | (E) `SELECT departamento, AVG(salario) FROM funcionarios HAVING AVG(salario) > 3000;` |
-I | Você marcou A; gabarito D. A média é do departamento, isto é, do grupo: `GROUP BY departamento` e depois `HAVING AVG(salario) > 3000`. **(A)** e **(B)** põem AVG no WHERE, que roda antes de agrupar, quando a média ainda não existe. **(C)** agrupa pela média, e não pelo departamento. **(E)** não tem GROUP BY, embora traga `departamento` fora de agregação. Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:1639` · comentário do TEC. [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]] |

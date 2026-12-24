@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-23",
+ "gerado": "2026-12-24",
  "cota": {
   "falta": 191,
-  "cota": 39,
+  "cota": 40,
   "prazo": "2027-02-09",
   "ritmo": 46,
   "atrasadas": [
@@ -366,11 +366,6 @@
   [
    "P1 - Estatística",
    "estimacao pontual: propriedades e metodos",
-   1
-  ],
-  [
-   "P1 - Estatística",
-   "intervalo de confianca: da amostra para a populacao",
    1
   ],
   [
@@ -846,11 +841,6 @@
   [
    "P2 - Fluência de Dados BD",
    "principais sgbds: oracle, postgresql, mongodb e cassandra",
-   1
-  ],
-  [
-   "P2 - Fluência de Dados BD",
-   "sublinguagens sql (ddl, dml, dql, dcl e dtl)",
    1
   ],
   [
@@ -1767,6 +1757,30 @@
     "Economia e Finanças Públicas": 2,
     "Administração Geral e Pública": 18,
     "Fluência em Dados": 9,
+    "Contabilidade Geral e Avançada": 5,
+    "Auditoria": 4,
+    "Direito Tributário": 16,
+    "Direito Previdenciário": 23,
+    "Legislação Tributária": 64,
+    "Comércio Internacional": 26,
+    "Legislação Aduaneira": 53
+   }
+  },
+  {
+   "data": "2026-12-24",
+   "estudado": 0.9994,
+   "testado": 0.6314,
+   "dominio": 0.163,
+   "tempo": 0.1792,
+   "sem_teste": {
+    "Língua Portuguesa": 8,
+    "Língua Inglesa": 1,
+    "Raciocínio Lógico-Matemático e Estatística": 23,
+    "Direito Constitucional": 9,
+    "Direito Administrativo": 33,
+    "Economia e Finanças Públicas": 2,
+    "Administração Geral e Pública": 18,
+    "Fluência em Dados": 8,
     "Contabilidade Geral e Avançada": 5,
     "Auditoria": 4,
     "Direito Tributário": 16,

@@ -61,6 +61,15 @@ O | (D) os bens e produtos pertencentes ao declarante que se encontrem temporari
 O | (E) a centralização da EFD em arquivo único pela matriz independe de prévia autorização em Convênio, Protocolo ou regime especial. |
 I | Você marcou A; gabarito B. Causa: chute. Cada estabelecimento (matriz e filiais) gera seu próprio arquivo digital da EFD de forma individualizada, em consonância com o princípio da autonomia dos estabelecimentos no ICMS. Mesmo quando a empresa apura impostos ou mantém contabilidade centralizada, a regra geral exige arquivo separado por estabelecimento. Fonte: `MATERIAS/P1 - Auditoria.md:1443-1445` e `Ajuste SINIEF nº 02/2009, cláusula sexta`. [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]] |
 
+T | 05/11 18:49 · risco de detecção é função da eficácia do procedimento do auditor |
+MCQ | O risco que pode ser reduzido, mas nunca eliminado, e que é função da **eficácia do procedimento** de auditoria e da sua aplicação pelo auditor, denomina-se risco |
+A | (C) de detecção. |
+O | (A) inerente. |
+O | (B) de controle. |
+O | (D) de distorção relevante. |
+O | (E) de negócio. |
+I | Você marcou A; gabarito C. Pergunte "de quem é o risco?". O risco **inerente** e o **de controle** são da entidade: existem antes da auditoria e somados formam o risco de distorção relevante; o auditor só os avalia. O risco **de detecção** é o único do auditor: é o de os procedimentos dele não acharem a distorção, por isso é função da eficácia do procedimento de auditoria e pode ser reduzido, nunca eliminado. **(A)** inerente é a suscetibilidade da afirmação a distorção antes de qualquer controle. **(D)** distorção relevante = inerente + controle, antes da auditoria. **(E)** de negócio é da entidade alcançar seus objetivos. Fonte: cofre `MATERIAS/P1 - Auditoria.md:224-230` (NBC TA 200); baseado só na nota (resumo). [[P1 - Auditoria#2. RISCO DE AUDITORIA]] |
+
 T | 05/11 19:01 · substantivo é obrigatório por norma, não por prudência |
 MCQ | Os procedimentos substantivos para cada classe de transações, saldo de contas e divulgação **significativos** devem ser planejados e executados |
 A | (A) independentemente dos riscos identificados de distorção relevante. |
@@ -239,3 +248,12 @@ O | (B) II e III. |
 O | (D) I e III. |
 O | (E) III. |
 I | Você marcou A; gabarito C. O 0150 é a tabela de apoio dos documentos do arquivo: só entra o participante que aparece em documento escriturado. Por isso o item II, que põe todos os clientes e fornecedores, é falso. O III também: cada código do 0200 identifica um único item. Sobra o I. Fonte: questão resolvida FCC 2026 SEFAZ-MT, Q52 (gabarito preliminar) · cofre MATERIAS/P1 - Auditoria.md:3219 (o Guia Prático não foi conferido). [[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros]] |
+
+T | 24/12 10:27 · risco de detecção × risco de controle |
+MCQ | Assinale a afirmativa que apresenta uma característica do risco de detecção. |
+A | (E) Depende da eficácia dos procedimentos do auditor, que pode reduzi-lo, mas não eliminá-lo. |
+O | (A) É o risco de o auditor emitir opinião inadequada sobre demonstrações com distorção relevante. |
+O | (B) É a suscetibilidade de uma afirmação a distorção relevante, antes de considerar os controles. |
+O | (C) É o risco de o controle interno não prevenir nem corrigir a tempo uma distorção relevante. |
+O | (D) É o risco de a entidade não alcançar seus objetivos nem executar suas estratégias. |
+I | Você marcou C; gabarito E. Pergunte de quem é a falha. Se quem deixou passar foi o controle interno da entidade, é risco de controle. Se foram os procedimentos do auditor, é risco de detecção, o único que ele controla. A C descreve o risco de controle. O de detecção pode ser reduzido, mas nunca eliminado. Fonte: MATERIAS/P1 - Auditoria.md:701-720 e :765 · FGV 2024, AL-TO (Estratégia, p. 178). [[P1 - Auditoria#2. RISCO DE AUDITORIA]] |

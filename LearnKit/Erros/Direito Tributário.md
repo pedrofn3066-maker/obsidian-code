@@ -206,6 +206,33 @@ O | (C) Se indeferida por pendências impeditivas, o contribuinte tem 60 dias co
 O | (E) A opção é retratável durante todo o ano-calendário de início. |
 I | Você marcou C; gabarito D. Empresa nova não espera janeiro: pede a opção **junto com a inscrição no CNPJ** (Portal Redesim) e os efeitos valem **desde a data dessa inscrição**. Se houver pendência impeditiva, o prazo para regularizar é de **30 dias** (e não 60), contados da inscrição no CNPJ. A alternativa C estava certa no raciocínio e errada no número. Fonte: `MATERIAS/P2 - Direito Tributário.md:3307, 3357`; PDF `Resolucao_CGSN_1col.docx_588c13.md` (art. 6º, §5º). O resumo da nota não traz o §3º (o §2º, de regularizar e cancelar, não vale para início de atividade); está só no texto literal.. [[P2 - Direito Tributário#Da Inscrição e da Baixa (arts. 4º a 11 da LC nº 123/2006)]] |
 
+T | 06/11 17:24 · pedido de parcelamento indeferido também interrompe a prescrição |
+MCQ | O contribuinte pede parcelamento de um débito tributário e o pedido é indeferido. Quanto à prescrição para a cobrança, segundo o STJ: |
+A | (B) a prescrição é interrompida, porque o pedido configura confissão extrajudicial do débito. |
+O | (A) não há interrupção, porque o parcelamento não chegou a ser concedido. |
+O | (C) a prescrição fica suspensa até o trânsito em julgado da decisão de indeferimento. |
+O | (D) só há interrupção se o contribuinte pagar a primeira parcela. |
+O | (E) a interrupção depende de lei específica do ente sobre parcelamento. |
+I | Você marcou A; gabarito B. Causa: ilusão de saber. O que interrompe é o pedido, não o deferimento: pedir parcelamento é reconhecer a dívida (confissão extrajudicial, ato inequívoco do art. 174, IV). Por isso, ainda que indeferido, interrompe (Súmula STJ 653). O parcelamento de ofício, sem anuência do contribuinte, é que não interrompe. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:6734` (Resumo de Jurisprudência VINTEUM, linkado no heading). [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] |
+
+T | 07/11 05:00 · pedido de parcelamento indeferido interrompe a prescrição (reincidência de 06/11) |
+MCQ | Um contribuinte pede o parcelamento de débito já constituído, e o Fisco indefere o pedido. Segundo o STJ, quanto à prescrição da ação de cobrança, |
+A | (C) o prazo foi interrompido, porque o pedido, ainda que indeferido, é confissão extrajudicial do débito. |
+O | (A) o prazo ficou suspenso enquanto o pedido era analisado e volta a correr do indeferimento. |
+O | (B) o prazo não é afetado, porque só o parcelamento deferido produz efeito. |
+O | (D) o prazo só seria interrompido se o parcelamento tivesse sido deferido e depois rescindido. |
+O | (E) o prazo fica suspenso até a inscrição em dívida ativa. |
+I | Você marcou B; gabarito C. Quem interrompe é o ato do devedor: pedir parcelamento já é reconhecer a dívida (confissão extrajudicial, ato inequívoco do art. 174, parágrafo único, IV). O desfecho do pedido não importa: ainda que indeferido, interrompe (Súmula STJ 653). E é interrupção (zera e recomeça), não suspensão. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:6734` (Resumo de Jurisprudência VINTEUM, linkado no heading). [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] |
+
+T | 08/11 · pedido de parcelamento, ainda que indeferido, interrompe a prescrição |
+MCQ | O crédito já está definitivamente constituído. O contribuinte pede parcelamento, e a Fazenda o indefere dois meses depois. Quanto à prescrição da ação de cobrança, é correto afirmar que ela |
+A | (E) foi interrompida pelo pedido, ainda que indeferido, por ser reconhecimento inequívoco do débito. |
+O | (A) não foi afetada, pois só o parcelamento deferido interrompe a prescrição. |
+O | (B) ficou suspensa durante a análise do pedido e retoma o curso do ponto em que parou. |
+O | (C) foi interrompida apenas se o pedido veio acompanhado de garantia do débito. |
+O | (D) deixou de correr, pois o pedido de parcelamento extingue o crédito. |
+I | Você marcou B (certeza); gabarito E. Causa: ilusão de saber. Pedir parcelamento é confessar a dívida. Esse reconhecimento interrompe a prescrição (o prazo de 5 anos zera e recomeça), e o indeferimento não desfaz a confissão. Não é suspensão (que congela e retoma de onde parou): suspensão é efeito do parcelamento concedido sobre a exigibilidade. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:6734` (Súmula 653 do STJ) e `:2018` (CTN, art. 174). [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] |
+
 ^learnkit-400131037
 T | 09/11 18:10 · execução por carta: embargos oferecidos no deprecado, julgados no deprecante |
 MCQ | João, casado, é executado por carta precatória em comarca diversa da do juízo da execução. Quer indicar à penhora imóvel próprio e depois embargar. Pela LEF: |
@@ -367,3 +394,12 @@ O | (B) I e II, apenas. |
 O | (C) I e III, apenas. |
 O | (D) II e III, apenas. |
 I | Você marcou C; gabarito E. Os três itens estão certos. O ponto que você deixou de fora é o **II**: o IR é imposto **pessoal**, e o § 1º do art. 145 manda graduá-lo pela capacidade econômica; tirar **todas** as deduções ignoraria a situação pessoal (filhos, saúde, educação) e, para a banca, ofenderia a capacidade contributiva. **III** é o RE 562.045: todos os impostos estão sujeitos à capacidade contributiva, especialmente os diretos. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:918` · comentário do TEC (#2849034). [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
+
+T | 24/12 10:19 · pedido de parcelamento indeferido interrompe, não suspende |
+MCQ | Com um crédito tributário já definitivamente constituído e ainda não prescrito, a empresa Campo Belo pediu parcelamento. O pedido foi indeferido, por falta de um requisito legal. À luz da jurisprudência do STJ, esse pedido: |
+A | (E) interrompeu a prescrição, cujo prazo recomeça a correr. |
+O | (A) não afetou a prescrição, pois só o parcelamento concedido produz efeitos. |
+O | (B) suspendeu a prescrição, que volta a correr pelo tempo que restava. |
+O | (C) interrompeu a decadência, pois o crédito ainda dependia de lançamento. |
+O | (D) extinguiu o crédito, por equivaler a denúncia espontânea. |
+I | Você marcou B; gabarito E. Quem pede parcelamento confessa a dívida. A confissão interrompe a prescrição, e a interrupção zera o prazo, que recomeça. Isso vale ainda que o pedido seja indeferido, porque o efeito vem do pedido, não da concessão. A B erra ao falar em suspensão, que só pausa o prazo e aproveita o tempo já corrido. Fonte: MATERIAS/P2 - Direito Tributário.md:11119, :3524 e :3924 · Súmula 653 do STJ. [[P2 - Direito Tributário#Jurisprudência em Matéria Tributária]] |
