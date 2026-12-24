@@ -23,6 +23,8 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
 >   * **Assunto:** há dumping sem dano, mas sem dano não há direito antidumping (lote R2 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** acesso direto ao TPR só por acordo expresso; sozinho, só o TAH (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
 >   * **Assunto:** no factoring, contribuinte é quem aliena os créditos (lote R1 da /revisao S1).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Tributária Federal (análise enxuta, com quadro).

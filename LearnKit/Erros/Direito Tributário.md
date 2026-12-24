@@ -284,16 +284,6 @@ O | (D) impede a progressividade dos impostos reais. |
 O | (E) aplica-se só ao imposto de renda. |
 I | Você marcou B; gabarito C. Causa: não sabia. O STF (RE 562.045) diz que todos os impostos se sujeitam à capacidade contributiva, especialmente os diretos, sejam reais ou pessoais. Depois da EC 29/2000 aceitou até o IPTU progressivo (RE 423.768). **(B)** troca "especialmente" por "só": nos diretos ela é mais fácil de aplicar, mas não fica restrita a eles. Fonte: `MATERIAS/P2 - Direito Tributário.md:897` e `MATERIAS/P2 - Direito Tributário.md:970`. [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] |
 
-^learnkit-114514125
-T | 17/12 20:24 · imunidade da União não passa à arrendatária e nunca alcança taxa |
-MCQ | (FGV, RFB 2023, Auditor, adaptada) Empresa pública federal que atua em livre concorrência arrenda um imóvel da União, onde fica sua sede. O Município cobra dela IPTU e taxa de coleta domiciliar. Assinale a correta. |
-A | (E) A taxa de coleta pode ser cobrada da União, proprietária do imóvel. |
-O | (A) O IPTU é indevido, pela imunidade das empresas públicas federais. |
-O | (B) O IPTU é indevido, pois a União, dona do imóvel, é imune. |
-O | (C) O IPTU pode ser cobrado da empresa só se o contrato de arrendamento previr. |
-O | (D) A taxa é indevida, pois a União é imune. |
-I | Você marcou B; gabarito E. Causa: não sabia. Dois pontos. (1) A imunidade recíproca não alcança taxas: a União, dona do imóvel, pode ser cobrada da taxa de coleta (**E**). (2) A imunidade da União não se estende a quem arrenda o imóvel para explorar atividade econômica (Tema 385); e a estatal que atua em livre concorrência não é imune (Tema 508). **(B)** transfere a imunidade da dona para a arrendatária. A C erra porque contrato não muda o sujeito passivo (art. 123). Fonte: `MATERIAS/P2 - Direito Tributário.md:989` · FGV 2023 - RFB - Auditor-Fiscal (Específicos), Q25. [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] |
-
 ^learnkit-978212180
 T | 17/12 20:24 · só os do art. 148 cabem; exige lei complementar |
 MCQ | (FGV, RFB 2023, Analista, adaptada) À luz da Constituição atual, o empréstimo compulsório: |
@@ -344,15 +334,6 @@ O | (D) 10 dias, contados do depósito. |
 O | (E) 15 dias, contados da intimação da penhora. |
 I | Você marcou B; gabarito A. Causa: não sabia. Na execução fiscal, os embargos só vêm depois de garantido o juízo. Por isso o prazo de 30 dias conta da garantia: do depósito, da juntada da fiança ou seguro, ou da intimação da penhora. A citação abre outro prazo, o de 5 dias para pagar ou garantir. Você acertou os 30 dias e trocou o marco. Fonte: MATERIAS/P2 - Direito Tributário.md:10032 e 9725 (LEF, Lei 6.830/1980, art. 16, III). [[P2 - Direito Tributário#3. Embargos à Execução Fiscal]] |
 
-T | 21/12 · Partidos políticos e a EC 133/2024 |
-MCQ | No que se refere à imunidade dos partidos políticos e de suas fundações, assinale a afirmativa **correta**. |
-A | (C) A partir da Emenda Constitucional no 133/2024, os processos que discutem infrações tributárias, exceto as previdenciárias, devem ser extintos, independentemente da fase processual em que se encontrem. |
-O | (A) A imunidade dos partidos e de suas fundações estende-se a todas as sanções de natureza tributária. |
-O | (B) Os partidos políticos e suas fundações são imunes em relação a quaisquer tributos, por expressa determinação constitucional. |
-O | (D) Os partidos políticos, por serem entidades de direito público, não fazem jus a qualquer programa de recuperação fiscal. |
-O | (E) O benefício concedido pela imunidade dos partidos políticos não alcança os processos de prestação de contas eleitorais e anuais. |
-I | Você marcou E; gabarito C. A **EC 133/2024, art. 4º, § 1º**, estende a imunidade dos partidos a todas as sanções tributárias, exceto as previdenciárias, e manda extinguir os processos em qualquer fase. **(E)** contraria o texto: o § 1º diz expressamente que alcança os valores **inclusive** dos processos de prestação de contas eleitorais e anuais. **(A)** esquece a ressalva previdenciária. **(B)** a imunidade é só de **impostos**. **(D)** partido é pessoa jurídica de direito privado. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1112` · comentário do TEC (#3228223). [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] |
-
 T | 21/12 · Não afetação da receita de impostos |
 MCQ | Em regra geral, é vedada a vinculação de receita decorrente de impostos a órgão, fundo ou despesa, salvo no caso de repartição das receitas tributárias e nas hipóteses expressamente previstas pela Constituição. Acerca dessa matéria, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F).
 ( ) Não é permitida a vinculação da receita de impostos para as ações e serviços públicos de saúde ou para a manutenção e desenvolvimento de atividades de ensino.
@@ -364,15 +345,6 @@ O | (B) F – F – V. |
 O | (C) V – V – F. |
 O | (D) F – V – F. |
 I | Você marcou B; gabarito E. A vinculação de receita de impostos é vedada (**CF, art. 167, IV**), ressalvadas a repartição (arts. 158 e 159), saúde, ensino e administração tributária e as garantias de ARO. **1ª (F):** saúde e ensino são justamente exceções expressas. **2ª (F):** o STF julgou **constitucionais** os fundos atípicos do RJ (FEEF e FOT), porque não vinculam receita a programa específico (ADI 5.635, pelo comentário do TEC). **3ª (F):** a cultura **não** é exceção do art. 167, IV; vincular parte do ICMS a programa de cultura foi julgado inconstitucional (pelo comentário do TEC). Você marcou V na 3ª. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:386` · comentário do TEC (#2849047). [[P2 - Direito Tributário#Imposto, competências especiais e a não afetação]] |
-
-T | 21/12 · Imunidade recíproca: estatal concorrencial e taxa |
-MCQ | Instituição financeira pública que atua em regime de livre concorrência, estruturada como empresa pública federal, foi surpreendida com a cobrança feita diretamente a ela, por parte do Município Alfa, de IPTU e de taxa de coleta domiciliar de lixo sobre imóvel de propriedade da União arrendado por tal empresa pública e onde se encontra sua sede nacional. Acerca desse cenário, assinale a afirmativa correta. |
-A | (E) A taxa de coleta de lixo domiciliar poderia ser cobrada diretamente da União, proprietária do imóvel. |
-O | (A) O IPTU não poderia ser cobrado diretamente de tal empresa, em razão da imunidade tributária recíproca de que gozam as empresas públicas federais. |
-O | (B) O IPTU não poderia ser cobrado diretamente de tal empresa, uma vez que a União, proprietária do imóvel, é ente federado que goza de imunidade tributária. |
-O | (C) O IPTU poderia ser cobrado diretamente de tal empresa, desde que mediante previsão no contrato de arrendamento celebrado entre a União e a empresa pública federal. |
-O | (D) A taxa de coleta de lixo domiciliar não poderia ser cobrada diretamente de tal empresa, por ser a União, proprietária do imóvel, ente federado que goza de imunidade tributária. |
-I | Você marcou B; gabarito E. A imunidade recíproca não alcança taxas (**ADI 2.024; RE 364.202**): a União proprietária pode ser cobrada da taxa de lixo. **(B)** erra no IPTU: imóvel público cedido a quem explora atividade econômica **paga IPTU** (**Tema 437, RE 601.720**), e o banco público em livre concorrência não é imune. **(A)** e **(D)** estendem a imunidade a quem não tem ou a taxa. **(C)** a cobrança não depende do contrato. Fonte: cofre `MATERIAS/P2 - Direito Tributário.md:1010` e `:1079` (sem comentário do TEC nesta questão). [[P2 - Direito Tributário#Imunidades: recíproca, religiosa, assistencial, cultural e musical (jurisprudência)]] |
 
 T | 21/12 · Instrumentos da capacidade contributiva |
 MCQ | Considerando o espaço de tributação em que exista a capacidade contributiva, a gradação dos tributos deverá obedecer aos seguintes critérios: |

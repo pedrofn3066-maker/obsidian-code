@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "R1"
 situacao: ainda errando
-volta_em: 2026-12-22
-erros_heading: 6
+volta_em: 2026-12-24
+erros_heading: 7
 ---
 # acesso direto ao TPR só por acordo expresso; ex aequo et bono sem recurso
 

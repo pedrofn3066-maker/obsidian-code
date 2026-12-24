@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "9"
 situacao: dominado
 volta_em: 2026-12-26
-erros_heading: 3
+erros_heading: 4
 ---
 # exportação temporária descumprida gera multa, não II
 

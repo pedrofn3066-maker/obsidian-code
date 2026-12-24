@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P2"
 situacao: ainda errando
 volta_em: 2026-12-18
-erros_heading: 3
+erros_heading: 4
 ---
 # máquinas da empresa de engenharia voltam como estrangeiras
 

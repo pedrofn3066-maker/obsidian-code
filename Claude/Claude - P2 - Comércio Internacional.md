@@ -42,6 +42,21 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] — P2 - Comércio Internacional:1488-1493 (Decreto 8.058/2013, arts. 7º e 8º; GATT, art. VI)
 
+> [!question]- 23/12/2026 · P2 - Comércio Internacional · acesso direto ao TPR só por acordo expresso; sozinho, só o TAH (análise enxuta do lote R3 da /revisao)
+> **Explicação do Tutor:**
+> Depois das negociações diretas, o Estado aciona ==sozinho== o Tribunal Ad Hoc e, depois, recorre ==sozinho== ao TPR. O acesso ==direto== ao TPR elimina uma instância e por isso pede ==acordo expresso==. Se o enunciado diz que a outra parte discorda, o atalho está fechado.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Passo | Basta uma parte? |
+> > | --- | --- |
+> > | Tribunal Ad Hoc | sim |
+> > | Recurso de revisão ao TPR | sim |
+> > | Acesso direto ao TPR | não: acordo expresso |
+> > | GMC | não: comum acordo (ou pedido justificado de terceiro Estado) |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] — `MATERIAS/P2 - Comércio Internacional.md:1207` · PDF p. 80–81 (Protocolo de Olivos)
+
 ### 22/12
 
 > [!question]- 22/12/2026 · P2 - Comércio Internacional · cobrança a prazo libera documentos com o aceite; só a carta obriga banco a pagar (análise enxuta do lote R1 da /revisao S1)

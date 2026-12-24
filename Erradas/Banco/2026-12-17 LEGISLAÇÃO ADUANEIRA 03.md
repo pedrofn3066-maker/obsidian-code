@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P1"
 situacao: acertou depois
 volta_em: 2026-12-20
-erros_heading: 3
+erros_heading: 4
 ---
 # registro da declaração, não o desembaraço
 

@@ -192,16 +192,6 @@ O | (C) Protocolo de Ouro Preto, de 1994, sobre o Mercosul. |
 O | (E) Acordo sobre a Implementação do Artigo VII do GATT. |
 I | Você marcou E; gabarito D. Causa: não sabia. O acordo da OMC que trata de desburocratizar o despacho (procedimentos, coordenação entre órgãos, gestão de risco, OEA, auditoria pós-despacho) é o Acordo sobre Facilitação do Comércio, promulgado pelo Decreto 9.326/2018. O Acordo do Artigo VII (marcado) é o de valoração aduaneira: diz como achar o valor da mercadoria, não como simplificar procedimentos. Fonte: MATERIAS/P2 - Comércio Internacional.md:3028 e 3247-3256; 3271-3286 (gestão de risco, art. 7º). [[P2 - Comércio Internacional#Acordo sobre a Facilitação do Comércio (AFC): objetivos, transparência, soluções antecipadas, recursos, imparcialidade e taxas/penalidades (arts. 1º a 6º)]] |
 
-^learnkit-912337737
-T | 20/12 14:21 · dumping predatório |
-MCQ | Partindo da ideia de que o dumping prejudica a economia do país importador, é correto afirmar que: |
-A | (B) o caráter predatório do dumping está, basicamente, em eliminar a concorrência no país importador e dominar o mercado, para depois subir os preços. |
-O | (A) a diferença de preços entre o mercado do exportador e o do importador pode ser compensada com proposta de acordo de preços enviada ao país importador. |
-O | (C) o dumping é danoso porque os produtores do país importador baixam seus preços para enfrentar e anular a concorrência externa. |
-O | (D) segundo o GATT, países que protegem o consumidor podem aceitar o dumping, por estimular a queda de preços. |
-O | (E) a aplicação de direitos antidumping é obrigatória, para proteger o mercado produtor. |
-I | Você marcou C; gabarito B. Causa: não sabia. Dumping é prática do exportador estrangeiro: vender abaixo do valor normal. O predatório baixa o preço para eliminar a concorrência no país importador e, dominado o mercado, subir os preços (preço de monopólio). A (C) troca o agente: põe a redução de preço nos produtores locais, que reagem, mas não praticam dumping. E o antidumping é facultativo (E errada). Fonte: MATERIAS/P2 - Comércio Internacional.md:1248 e 1139. [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] |
-
 ^learnkit-921188802
 T | 20/12 16:38 · ex aequo et bono não sobe ao TPR |
 MCQ | Num litígio do Mercosul, as partes acordaram que o Tribunal Arbitral Ad Hoc julgaria ex aequo et bono. Proferido o laudo, a parte vencida quer recorrer ao Tribunal Permanente de Revisão. É correto afirmar que |
@@ -303,3 +293,12 @@ O | (B) Há dumping, e a prática autoriza o direito antidumping independentemen
 O | (C) Só haverá dumping se for provada a intenção de eliminar a concorrência. |
 O | (D) Há dumping, e a resposta cabível é a medida compensatória. |
 I | Você marcou B; gabarito E. Causa: não sabia. São duas perguntas. **Existe dumping?** Sim: o preço de exportação (300) é inferior ao valor normal (380); o custo de produção não entra na comparação. **Pode aplicar o direito antidumping?** Só com dano e nexo causal. Sem dano nem ameaça, o dumping existe, mas não é combatido. O que independe é a intenção do exportador, não o efeito. Fonte: P2 - Comércio Internacional:1488-1493 (Decreto 8.058/2013, arts. 7º e 8º; GATT, art. VI). [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] |
+
+T | 23/12 22:21 · acesso direto ao TPR só por acordo expresso; sozinho, só o TAH |
+MCQ | Argentina e Paraguai encerraram sem acordo as negociações diretas sobre o descumprimento de uma norma do Mercosul. A Argentina quer levar o caso diretamente ao Tribunal Permanente de Revisão (TPR), em instância única. O Paraguai discorda. Pelo Protocolo de Olivos, a Argentina: |
+A | (E) não pode ir diretamente ao TPR, mas pode acionar sozinha o Tribunal Arbitral Ad Hoc. |
+O | (A) pode ir diretamente ao TPR, pois basta o pedido de uma das partes. |
+O | (B) pode ir diretamente ao TPR, desde que discuta apenas questões de direito. |
+O | (C) não pode ir diretamente ao TPR e precisa antes submeter o caso ao Grupo Mercado Comum. |
+O | (D) não pode ir diretamente ao TPR nem acionar o Tribunal Arbitral Ad Hoc sem a concordância do Paraguai. |
+I | Você marcou A; gabarito E. Causa: desatenção. O acesso direto ao TPR pula o Tribunal Ad Hoc e suprime uma instância, por isso pede acordo expresso das partes. O Paraguai discordou, então o atalho está fechado. O que a Argentina faz **sozinha** é acionar o Tribunal Ad Hoc. **(A)** dá ao atalho a regra do TAH e do recurso de revisão, que são unilaterais. Fonte: `MATERIAS/P2 - Comércio Internacional.md:1207` · PDF p. 80–81 (Protocolo de Olivos). [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |

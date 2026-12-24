@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "avançado"
 lote: "CD2"
-situacao: ainda errando
-volta_em: 2026-12-18
+situacao: acertou depois
+volta_em: 2026-12-25
 erros_heading: 3
 ---
 # imunidade da União não passa à arrendatária e nunca alcança taxa

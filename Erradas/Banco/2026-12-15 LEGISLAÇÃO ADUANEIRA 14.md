@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P2"
 situacao: dominado
 volta_em: 2026-12-26
-erros_heading: 3
+erros_heading: 4
 ---
 # descumprir a exportação temporária gera multa, não II
 

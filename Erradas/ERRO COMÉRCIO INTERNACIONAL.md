@@ -20,7 +20,7 @@ tags:
 
 ### 23/12
 
-> [!calendar]- 📅 23/12/2026 (2 dúvidas · clique para expandir)
+> [!calendar]- 📅 23/12/2026 (3 dúvidas · clique para expandir)
 > > [!question]- 23/12 11:36 · Comércio Internacional · Treino de cobrança documentária × carta de crédito pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — na cobrança o banco não garante; na carta o emitente paga contra documentos
 > > Sobre as modalidades de pagamento internacional, assinale a afirmativa **correta**.
 > >
@@ -76,6 +76,38 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]]
 > > > **Fonte:** P2 - Comércio Internacional:1488-1493 (Decreto 8.058/2013, arts. 7º e 8º; GATT, art. VI)
+>
+> > [!question]- 23/12 22:21 · Comércio Internacional · Treino de Protocolo de Olivos pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — acesso direto ao TPR só por acordo expresso; sozinho, só o TAH
+> > Argentina e Paraguai encerraram sem acordo as negociações diretas sobre o descumprimento de uma norma do Mercosul. A Argentina quer levar o caso diretamente ao Tribunal Permanente de Revisão (TPR), em instância única. O Paraguai discorda. Pelo Protocolo de Olivos, a Argentina:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">pode ir diretamente ao TPR, pois basta o pedido de uma das partes.</mark>
+> > (B) pode ir diretamente ao TPR, desde que discuta apenas questões de direito.
+> > (C) não pode ir diretamente ao TPR e precisa antes submeter o caso ao Grupo Mercado Comum.
+> > (D) não pode ir diretamente ao TPR nem acionar o Tribunal Arbitral Ad Hoc sem a concordância do Paraguai.
+> > (E) <mark style="background:#affad1">não pode ir diretamente ao TPR, mas pode acionar sozinha o Tribunal Arbitral Ad Hoc.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O acesso direto ao TPR pula o Tribunal Ad Hoc e suprime uma instância, por isso pede <span class="g-cond">==acordo expresso==</span> das partes. O Paraguai discordou, então o atalho está fechado. O que a Argentina faz **sozinha** é acionar o ==Tribunal Ad Hoc==. **(A)** dá ao atalho a regra do TAH e do recurso de revisão, que são unilaterais.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Passo | Basta uma parte? |
+> > > | --- | --- |
+> > > | Tribunal Ad Hoc | sim |
+> > > | Recurso de revisão ao TPR | sim |
+> > > | Acesso direto ao TPR | não: acordo expresso |
+> > > | GMC | não: comum acordo (ou pedido justificado de terceiro Estado) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: a troca de acordo expresso por pedido unilateral já derrubou este ponto em 20/12 e 21/12.
+> >
+> > > [!tip] 💡 Macete
+> > > Caminho normal, vou sozinho; atalho, só de mãos dadas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]
+> > > **Fonte:** `MATERIAS/P2 - Comércio Internacional.md:1207` · PDF p. 80–81 (Protocolo de Olivos)
 
 ### 22/12
 

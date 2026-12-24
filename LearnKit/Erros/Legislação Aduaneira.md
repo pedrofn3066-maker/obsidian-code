@@ -215,6 +215,32 @@ O | (C) V, F e V. |
 O | (E) F, F e V. |
 I | Você marcou A; gabarito D. O prazo do REPEX começa no desembaraço de admissão. **(A)** acerta a primeira e a terceira, mas aceita o registro da declaração como início do prazo. O registro tem outra função: é a data considerada para exigir os tributos suspensos quando o prazo é descumprido. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:4915`, `:4916` e `:4925` · PDF, p. 15. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
 
+T | 23/12 · Não incidência do II: destruição em trânsito e reposição |
+MCQ | Incide Imposto de Importação (I.I) sobre: |
+A | (D) mercadoria nova em substituição à mercadoria devolvida em razão de defeito que não se sujeitara ao pagamento do imposto na operação original |
+O | (A) mercadoria estrangeira acidentalmente destruída em trânsito aduaneiro de passagem |
+O | (B) mercadoria estrangeira destruída sob o controle aduaneiro, sem ônus para a Fazenda Nacional, antes de desembaraçada |
+O | (C) mercadoria nova em substituição à mercadoria devolvida em razão de defeito que já se sujeitara ao pagamento do imposto na operação original |
+I | Você marcou A; gabarito D. A reposição de mercadoria defeituosa fica fora do II porque a original já pagou o imposto. Se a original não pagou, a nova paga. **(A)** mercadoria em trânsito de passagem acidentalmente destruída não paga (**RA, art. 71, VII**). **(B)** a destruída sob controle aduaneiro, sem ônus para a Fazenda e antes do desembaraço, também não (inciso VI). **(C)** é a reposição regular (inciso II). Fonte: cofre `MATERIAS/P2 - Legislação Aduaneira.md:2161` · comentário do TEC. [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] |
+
+T | 23/12 · Isenção do II para a União (Forças Armadas) |
+MCQ | Considerando a utilização do imposto de importação como instrumento tributário no comércio exterior, assinale a opção correta. |
+A | (B) As importações de produtos finalísticos pelas forças armadas está isenta do pagamento do imposto. |
+O | (A) Pode-se discriminar a aplicação do imposto em função da região geográfica. |
+O | (C) Alterações no imposto de importação só produzem efeitos no ano fiscal subsequente. |
+O | (D) Os produtos de baixo valor agregado (abaixo de US$ 50,00) enviados por pessoas jurídicas têm isenção do imposto de importação. |
+I | Você marcou A; gabarito B. São isentas as importações realizadas pela União (**RA, art. 136, I, "a"**), da qual as Forças Armadas fazem parte. **(A)** a União não pode instituir tributo que não seja uniforme no território nacional (CF, art. 151, I), salvo incentivos para o equilíbrio entre as regiões; se a região for a de origem da mercadoria, vale a nação mais favorecida. **(C)** o II é exceção à anterioridade. **(D)** o baixo valor, em remessa de pessoa jurídica, não dava isenção. Fonte: cofre `MATERIAS/P2 - Legislação Aduaneira.md:2506` · comentário do TEC · CF, art. 151, I. [[P2 - Legislação Aduaneira#II: isenções, reduções e ex-tarifários]] |
+
+T | 23/12 · Momento do fato gerador do II: registro da DI, não o desembaraço |
+MCQ | Nos termos do Art. 1º do Decreto-Lei nº 37/1966, o Imposto de Importação incide sobre mercadoria estrangeira e tem como fato gerador sua entrada no território nacional.
+Dada, porém, a dificuldade de se estabelecer o momento exato em que a mercadoria cruza a linha divisória do território nacional, para fins de lançamento considera-se ocorrido o fato gerador do imposto |
+A | (B) a data do registro da Declaração de Importação no Sistema integrado de Comércio Exterior (Siscomex). |
+O | (A) o momento em que o importador ingressa no Siscomex com o pedido de licenciamento para importar. |
+O | (C) a data do desembaraço Aduaneiro, visto que só nesse momento a mercadoria é disponibilizada ao importador. |
+O | (D) somente quando o importador recebe a mercadoria desembaraçada pelo Auditor-Fiscal da Receita Federal do Brasil. |
+O | (E) o momento em que é concedido o licenciamento da importação, quando também serão pagos os tributos devidos. |
+I | Você marcou C; gabarito B. Para o cálculo, no despacho para consumo, o fato gerador do II ocorre na data do registro da DI (**RA, art. 73, I**). **(C)** o desembaraço é o fato gerador do IPI na importação (RA, art. 238). **(A)** e **(E)** o licenciamento é controle administrativo. **(D)** a entrega vem depois do desembaraço. Fonte: cofre `MATERIAS/P2 - Legislação Aduaneira.md:2057` · comentário do TEC. [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] |
+
 T | 23/12 11:55 · prazo conta do desembaraço; o registro só serve para calcular os tributos do descumprimento |
 MCQ | A Petrosul importou petróleo bruto sob o REPEX. A Agrosul emitiu documento fiscal eletrônico de exportação de grãos e, passados 200 dias, não comprovou a operação. Não há prazo maior previsto em regulamento. Assinale a afirmativa **correta**. |
 A | (D) A operação da Agrosul é considerada onerosa, e o IBS e a CBS são exigidos dela, com acréscimos. |

@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "1"
 situacao: acertou depois
 volta_em: 2026-12-18
-erros_heading: 3
+erros_heading: 4
 ---
 # no extravio, o II se calcula pela data do lançamento
 
