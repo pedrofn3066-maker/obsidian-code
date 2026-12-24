@@ -18,12 +18,274 @@ tags:
 - **Bloco C de BD, primeiro caderno (C03 TINFO [BD] Ninja, 03/11/2026): 7 erros, 4 em Cloud Computing** (#3173385, #2876871, #3052940, #2589540): a fronteira **IaaS × PaaS**. Pergunta de decisão: **quem instala e administra o sistema operacional?** Cliente = IaaS (administra VM, SO, middleware, aplicação); provedor = PaaS (cliente só com **aplicações e dados**). Pontos isolados: **B-tree** é o índice padrão do relacional, não o bitmap (#2792736); **drill down detalha, drill up resume** (#2579736); **decomposição = slice/dice**, vista bidimensional do cubo (#3663365). A nota tem as definições de cloud, mas a divisão de responsabilidades só aparece em imagens; "decomposição" não aparece.
 - **Padrão comportamental, CEBRASPE (03/11/2026, C03):** nos 2 itens com palavra restritiva ("**necessariamente**" no #3173385, "**apenas**" no #2589540) marquei **Certo** e os dois eram **Errado**; nos itens que descreviam fato literal (#3663365 e #2876871) marquei **Errado** e eram **Certo**. Antes de julgar, ache o termo que muda a frase (palavra restritiva) e cheque se o conceito dela sustenta: na dúvida de frase longa e bem escrita, tende a ser Certo.
 - **Bloco II do QuestFlow (01/12/2026): 2 erros, os 2 em MER, na leitura da cardinalidade** (#3204376 e #2817162). Conteúdo para voltar: (1) **(x, y) = (mínimo, máximo)**, mínimo só 0 ou 1; mudar uma condição de um lado não mexe no outro; (2) **pé de galinha**: o símbolo junto da entidade se lê a partir do lado oposto, e o círculo dá o mínimo zero, não o "muitos". As 4 questões de diagrama do caderno dependem de figura.
+- **Linguagem SQL, Suprassumo III (23/12/2026): 6 erros em 15, todos em "Consultas e Comandos em SQL".** O ponto cego é **WHERE × HAVING** (#3235029 e #3401341, com dúvida na #3401337): agregação não entra no WHERE; coluna solta não entra no HAVING. Pergunta de decisão: a condição vale para **cada linha** (WHERE) ou para **o grupo** (HAVING)? Pontos isolados: CTE × view, NULL, `ilike` e subconsulta correlacionada.
 
 ---
 
 ## 💭 Dúvidas respondidas
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
+
+### 23/12
+
+> [!calendar]- 📅 23/12/2026 (6 dúvidas · clique para expandir)
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (TCE-SC, Auditor Fiscal, 2026, #3996474) — CTE × view: isolar uma lógica antes da consulta
+> > Um Auditor do TCE-SC está analisando uma base de dados de pagamentos governamentais para identificar possíveis duplicidades. Ele precisa criar uma consulta que retorne apenas os pagamentos cujo valor seja superior à média de pagamentos daquele mesmo órgão no mês correspondente.
+> >
+> > Para realizar essa análise de forma otimizada, legível, utilizando o SQL Server (T-SQL), o recurso de linguagem, entre os apresentados a seguir, mais indicado para isolar a lógica da média por órgão antes da consulta principal, é
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">utilizar uma VIEW temporária indexada.</mark>
+> > (B) <mark style="background:#affad1">utilizar uma Common Table Expression.</mark>
+> > (C) aplicar um CROSS JOIN entre a tabela de pagamentos e a de órgãos.
+> > (D) criar um CURSOR para iterar sobre cada linha da tabela.
+> > (E) utilizar a função DATEDIFF dentro de um WHERE simples.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A **CTE** (cláusula `WITH`) dá <mark style="background:#fff88f">nome a um resultado temporário, definido antes da consulta principal</mark> e usado nela como tabela.
+> > >
+> > > **(A)** a view é objeto <span class="g-cond">salvo no banco</span>; a CTE só existe enquanto a consulta roda. **(C)** o CROSS JOIN combina todas as linhas e não calcula média. **(D)** o cursor percorre linha a linha. **(E)** DATEDIFF calcula diferença entre datas.
+> >
+> > > [!tip] 💡 Macete
+> > > `WITH` = "com este resultado em mãos, faça a consulta".
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#CTE (WITH) e window functions]] — já estava grifado
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1593` · o TEC não publicou comentário
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (TCE-PI, Auditor, 2025, #3235029) — WHERE × HAVING: condição sobre cada venda
+> > Em um banco de dados SQL, suponha que existe uma tabela chamada Vendas com as colunas VendaID, VendedorID e ValorVenda.
+> >
+> > Para listar, sem duplicatas, os VendedorID de todos os vendedores que tenham realizado vendas superiores ao valor de 10.000, poderíamos usar a seguinte consulta:
+> >
+> > (A) `SELECT VendedorID FROM Vendas WHERE ValorVenda > 10000;`
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">`SELECT DISTINCT VendedorID FROM Vendas GROUP BY VendedorID HAVING ValorVenda > 10000;`</mark>
+> > (C) `SELECT VendedorID FROM Vendas WHERE SUM(ValorVenda) > 10000;`
+> > (D) <mark style="background:#affad1">`SELECT DISTINCT VendedorID FROM Vendas WHERE ValorVenda > 10000;`</mark>
+> > (E) `SELECT VendedorID FROM Vendas WHERE MAX(ValorVenda) > 10000 GROUP BY VendedorID;`
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > "Vendas superiores a 10.000" é condição sobre <mark style="background:#fff88f">cada linha</mark>: vai no `WHERE`. O `DISTINCT` tira os vendedores repetidos.
+> > >
+> > > **(A)** filtra certo, mas repete o vendedor. **(B)** põe no HAVING uma coluna solta: depois do GROUP BY, `ValorVenda` só entra <span class="g-cond">dentro de uma agregação</span> ou se estiver no GROUP BY. **(C)** e **(E)** põem agregação no WHERE.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Filtra | Aceita agregação? |
+> > > | --- | --- | --- |
+> > > | WHERE | linhas, **antes** do GROUP BY | não |
+> > > | HAVING | grupos, **depois** do GROUP BY | sim, ou coluna do GROUP BY |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Oferecer GROUP BY e HAVING num pedido que não fala de grupo.
+> >
+> > > [!tip] 💡 Macete
+> > > A condição vale para cada linha? WHERE. Vale para o grupo? HAVING.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]] — corrigido em 23/12/2026: a coluna tem de estar no `GROUP BY`, não no `SELECT`
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1657` · comentário do TEC · documentação do PostgreSQL (SELECT, *HAVING Clause*)
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (SEFAZ-PR, Auditor Fiscal, 2025, #3401358) — COUNT(coluna), NULLIF e comparação com NULL
+> > Considere a tabela funcionarios, que possui os campos id (inteiro), nome (texto), salario (numérico) e comissao (numérico).
+> >
+> > **Sobre o tratamento de valores faltantes em SQL, analise as afirmativas a seguir.**
+> >
+> > **I**. A instrução SELECT COUNT(salario) FROM funcionarios; conta todos os registros da tabela funcionarios.
+> >
+> > **II**. A expressão NULLIF(comissao, 0) retorna NULL apenas quando o valor de comissao é exatamente igual a zero.
+> >
+> > **III**. A cláusula WHERE nome &lt;> NULL é adequada para retornar todos os nomes não nulos em uma tabela.
+> >
+> > Está **correto** o que se afirma em
+> >
+> > (A) I, apenas.
+> > (B) <mark style="background:#affad1">II, apenas.</mark>
+> > (C) I e II, apenas.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">II e III, apenas.</mark>
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> > **Obs.:** chute; bastante dúvida no item II.
+> >
+> > > [!success] ✅ Resposta — B
+> > > Só a II, pelo gabarito. NULL <mark style="background:#fff88f">só se testa com `IS NULL` ou `IS NOT NULL`</mark>.
+> > >
+> > > **I** é falsa: `COUNT(salario)` ignora os nulos; quem conta todos os registros é `COUNT(*)`. **III** é falsa: `nome <> NULL` dá UNKNOWN e não traz nenhuma linha.
+> > >
+> > > **Ressalva na II:** `NULLIF(comissao, 0)` devolve NULL se a comissão for zero, mas também <span class="g-cond">se ela já for NULL</span>. O "apenas" é impreciso; a banca deu como certa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Expressão | Resultado |
+> > > | --- | --- |
+> > > | `COUNT(*)` | conta todas as linhas |
+> > > | `COUNT(coluna)` | ignora os nulos da coluna |
+> > > | `NULLIF(a, b)` | NULL se a = b; senão, a |
+> > > | `x <> NULL` | UNKNOWN: nenhuma linha |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tratar NULL como um valor comum, comparável com `=` ou `<>`.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#NULL e lógica de três valores]] — já estava grifado; `NULLIF` não está no cofre
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1427` · comentário do TEC · documentação do PostgreSQL (NULLIF)
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (SEFAZ-PR, Auditor Fiscal, 2025, #3401341) — HAVING: filtro sobre a média do grupo
+> > Em consultas SQL que envolvem funções agregadas, é essencial compreender a sintaxe e a lógica no uso das cláusulas relevantes.
+> >
+> > Considere uma tabela chamada funcionarios, que possui os seguintes campos: id (inteiro), nome (texto), salario (numérico), e departamento (texto).
+> >
+> > Deseja-se escrever uma consulta que liste os departamentos cujo salário médio dos funcionários seja superior a 3000. Assinale a alternativa que apresenta a consulta SQL com sintaxe correta para esse caso.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">`SELECT departamento, AVG(salario) FROM funcionarios WHERE AVG(salario) > 3000 GROUP BY departamento;`</mark>
+> > (B) `SELECT departamento, AVG(salario) FROM funcionarios GROUP BY departamento WHERE AVG(salario) > 3000;`
+> > (C) `SELECT departamento, AVG(salario) FROM funcionarios GROUP BY AVG(salario) HAVING AVG(salario) > 3000;`
+> > (D) <mark style="background:#affad1">`SELECT departamento, AVG(salario) FROM funcionarios GROUP BY departamento HAVING AVG(salario) > 3000;`</mark>
+> > (E) `SELECT departamento, AVG(salario) FROM funcionarios HAVING AVG(salario) > 3000;`
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > A média é do departamento, isto é, do grupo: <mark style="background:#fff88f">`GROUP BY departamento` e depois `HAVING AVG(salario) > 3000`</mark>.
+> > >
+> > > **(A)** e **(B)** põem AVG no WHERE, que roda <span class="g-cond">antes de agrupar</span>, quando a média ainda não existe. **(C)** agrupa pela média, e não pelo departamento. **(E)** não tem GROUP BY, embora traga `departamento` fora de agregação.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Filtra | Aceita agregação? |
+> > > | --- | --- | --- |
+> > > | WHERE | linhas, **antes** do GROUP BY | não |
+> > > | HAVING | grupos, **depois** do GROUP BY | sim, ou coluna do GROUP BY |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (A) põe tudo na ordem de escrita certa (WHERE antes do GROUP BY); o erro é só a agregação dentro do WHERE.
+> >
+> > > [!tip] 💡 Macete
+> > > FROM → WHERE → GROUP BY → HAVING → SELECT → DISTINCT → ORDER BY → LIMIT.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]] — `MATERIAS` já traz a regra e a ordem de execução
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1639` · comentário do TEC
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (MPU, Analista, 2025, #3387638) — = × ILIKE: maiúsculas e minúsculas
+> > Observe os registros incluídos na tabela Processo pelo seguinte script SQL:
+> >
+> > ```sql
+> > INSERT INTO Processo (processoID, descricao)
+> > VALUES (1, 'Tributário');
+> > INSERT INTO Processo (processoID, descricao)
+> > VALUES (2, 'Divórcio');
+> > INSERT INTO Processo (processoID, descricao)
+> > VALUES (3, 'Trabalhista');
+> > SELECT * FROM PROCESSO;
+> > ```
+> >
+> > Para consultar apenas os Processos (Processo) que possuem o termo “trabalhista” no campo descrição (descricao), deve-se complementar a consulta com a cláusula WHERE e a seguinte condição:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">`descricao = 'trabalhista';`</mark>
+> > (B) <mark style="background:#affad1">`descricao ilike 'trabalhista';`</mark>
+> > (C) `'_trabalhista_' != descricao;`
+> > (D) `'%trabalhista%' IN descricao;`
+> > (E) `POSITION('trabalhista' IN descricao);`
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O valor gravado é 'Trabalhista', com T maiúsculo. O `ilike` <mark style="background:#fff88f">compara sem distinguir maiúsculas de minúsculas</mark>; o `=` distingue.
+> > >
+> > > **(C)** pede o contrário (diferente). **(D)** o IN pede uma lista entre parênteses. **(E)** POSITION devolve a posição, não verdadeiro ou falso.
+> > >
+> > > **Ressalva:** o comentário do TEC diz que a (A) também traria o registro; isso contraria a nota. <span class="g-cond">O ILIKE é do PostgreSQL</span>, não do SQL padrão.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Escrever o termo no enunciado com grafia diferente da gravada no INSERT. Compare letra a letra.
+> >
+> > > [!tip] 💡 Macete
+> > > **I** de ILIKE = *insensitive*, não liga para maiúsculas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#Consultas (SELECT)]] — já estava na nota
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1408` · comentário do TEC
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (Nova Iguaçu, Auditor Fiscal, 2024, #3093347) — Subconsulta correlacionada no HAVING
+> > Seja um banco de dados relacional especificado em SQL de uma empresa de correspondência entre clientes, instituições financeiras e empréstimos contratados por esses clientes nessas instituições, previamente implementado em um banco de dados como a seguir:
+> >
+> > ```sql
+> > create table tb_cliente
+> > (
+> > id_cliente integer primary key,
+> > num_cpf char(11) unique,
+> > nome varchar(50) not null,
+> > email varchar(20),
+> > telefone varchar(20),
+> > endereco varchar(100),
+> > cidade varchar(20),
+> > estado char(2)
+> > );
+> > create table tb_financeira
+> > (
+> > id_financeira integer primary key,
+> > razao_social varchar(30) not null,
+> > cidade varchar(30) not null,
+> > estado char(2) not null
+> > );
+> > create table tb_emprestimo
+> > (
+> > id_financeira integer references tb_financeira,
+> > id_cliente integer references tb_cliente,
+> > valor real not null check(valor > 0),
+> > dia integer not null check(dia >= 1 and dia <= 31),
+> > mes integer not null check(mes >= 1 and mes <= 12),
+> > ano integer not null check(ano >= 1980 and ano <= 2100),
+> > primary key(id_financeira, id_cliente, dia, mes, ano)
+> > );
+> > ```
+> >
+> > **OBS**: Neste banco de dados, cadeias de caracteres (strings) são representadas envoltas em aspas simples.
+> >
+> > Com vistas à detecção de movimentações atípicas, um auditor desenvolveu uma consulta que identificasse médias de empréstimos em meses de 2024 que fossem destoantes do comportamento da média de empréstimos desse mesmo ano.
+> >
+> > Para isso, ele desenvolveu a consulta a seguir, que necessita ser complementada:
+> >
+> > ```sql
+> > select f.id_financeira, c.id_cliente, e.mes, avg(e.valor) from tb_cliente c natural join tb_emprestimo e
+> > natural join tb_financeira f
+> > where e.ano = 2024
+> > group by f.id_financeira, c.id_cliente, e.mes, e.ano
+> > having avg(e.valor) >=
+> > ( /* COMPLEMENTAR */ )
+> > ```
+> >
+> > A fim de substituir o trecho da consulta, marcado com o comentário **/* COMPLEMENTAR */**, assinale a subconsulta que corretamente atende ao objetivo almejado pelo auditor.
+> >
+> > (A) `select avg(e.valor) from tb_financeira f2 where e.id_cliente = c.id_cliente and f2.id_financeira = f.id_financeira group by f2.id_financeira, e.ano`
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">`select avg(e2.valor) from tb_emprestimo e2 group by e2.ano`</mark>
+> > (C) `select avg(e2.valor) from tb_emprestimo e2 where e.id_cliente = c.id_cliente and e.id_financeira = f.id_financeira and e.ano = e.ano group by f.id_financeira, e2.ano`
+> > (D) <mark style="background:#affad1">`select avg(e2.valor) from tb_emprestimo e2 where e2.id_cliente = c.id_cliente and e2.id_financeira = f.id_financeira and e2.ano = e.ano group by f.id_financeira, e2.ano`</mark>
+> > (E) `select avg(e2.valor) from tb_emprestimo where e2.id_cliente = c.id_cliente and e2.id_financeira = f.id_financeira group by f.id_financeira, e2.ano`
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> > **Obs.:** chute; dúvida também na D.
+> >
+> > > [!success] ✅ Resposta — D
+> > > A média do mês tem de ser comparada com a média anual <mark style="background:#fff88f">do mesmo cliente, na mesma financeira e no mesmo ano</mark>. A (D) amarra os três a `e2`, a tabela de dentro.
+> > >
+> > > **(B)**, sem filtro, mistura todos os clientes e devolve uma média por ano, mas o `>=` <span class="g-cond">só aceita um valor</span>. **(A)** faz a média de `e`, a tabela de fora. **(C)** filtra `e`, não `e2`, e `e.ano = e.ano` não filtra nada. **(E)** não declara o apelido `e2` nem filtra o ano.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Pergunta | Na (D) |
+> > > | --- | --- |
+> > > | A média é de qual tabela? | `e2`, a de dentro |
+> > > | Mesmo cliente e financeira? | `e2.id_cliente = c.id_cliente` e `e2.id_financeira = f.id_financeira` |
+> > > | Mesmo ano? | `e2.ano = e.ano` |
+> >
+> > > [!tip] 💡 Macete
+> > > Leia só o WHERE de dentro: cada filtro precisa ligar a tabela de dentro (`e2`) à de fora.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#Subconsultas: IN, EXISTS e anti-junção]] — já estava grifado (correlacionada referencia coluna da externa)
+> > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1492` · o TEC não publicou comentário
 
 ### 20/12
 

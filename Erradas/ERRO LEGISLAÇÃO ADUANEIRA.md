@@ -11,6 +11,7 @@ tags:
 ---
 
 ## 🎯 Mapeamento de Pontos Cegos
+- **Troca entre II e IPI no momento do fato gerador (15/12, 17/12 e 23/12/2026):** marquei o desembaraço para o II em 17/12 e na #2346776, e dei ao IPI a entrada no território, que é do II, em 15/12. II = **registro da DI**; IPI = **desembaraço**. No mesmo caderno de 23/12 acertei o ponto em outras 5 questões: a regra é conhecida, a troca aparece quando a alternativa vem justificada.
 
 ---
 
@@ -20,7 +21,7 @@ tags:
 
 ### 23/12
 
-> [!calendar]- 📅 23/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 23/12/2026 (4 dúvidas · clique para expandir)
 > > [!question]- 23/12 11:55 · Legislação Aduaneira · Treino de REPEX: termo inicial do prazo pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — prazo conta do desembaraço; o registro só serve para calcular os tributos do descumprimento
 > > A Petrosul importou petróleo bruto sob o REPEX. A Agrosul emitiu documento fiscal eletrônico de exportação de grãos e, passados 200 dias, não comprovou a operação. Não há prazo maior previsto em regulamento. Assinale a afirmativa **correta**.
 > >
@@ -47,6 +48,106 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]]
 > > > **Fonte:** P2 - Legislação Aduaneira:4939-4940 (RA, arts. 466 e 468, § 3º); P2 - Reforma Tributária:3491 (LC 214/2025, art. 81-A)
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Legislação Aduaneira · FGV (RFB, Auditor-Fiscal, 2023, #2346776) — Momento do fato gerador do II: registro da DI, não o desembaraço
+> > Nos termos do Art. 1º do Decreto-Lei nº 37/1966, o Imposto de Importação incide sobre mercadoria estrangeira e tem como fato gerador sua entrada no território nacional.
+> >
+> > Dada, porém, a dificuldade de se estabelecer o momento exato em que a mercadoria cruza a linha divisória do território nacional, para fins de lançamento considera-se ocorrido o fato gerador do imposto
+> >
+> > (A) o momento em que o importador ingressa no Siscomex com o pedido de licenciamento para importar.
+> > (B) <mark style="background:#affad1">a data do registro da Declaração de Importação no Sistema integrado de Comércio Exterior (Siscomex).</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a data do desembaraço Aduaneiro, visto que só nesse momento a mercadoria é disponibilizada ao importador.</mark>
+> > (D) somente quando o importador recebe a mercadoria desembaraçada pelo Auditor-Fiscal da Receita Federal do Brasil.
+> > (E) o momento em que é concedido o licenciamento da importação, quando também serão pagos os tributos devidos.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> > **Obs.:** desatenção / falta de treino.
+> >
+> > > [!success] ✅ Resposta — B
+> > > Para o cálculo, no despacho para consumo, o fato gerador do II ocorre <mark style="background:#fff88f">na data do registro da DI</mark> (**RA, art. 73, I**).
+> > >
+> > > **(C)** o desembaraço é o fato gerador do <span class="g-cond">IPI na importação</span> (RA, art. 238). **(A)** e **(E)** o licenciamento é controle administrativo. **(D)** a entrega vem depois do desembaraço.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | II | IPI na importação |
+> > > | --- | --- | --- |
+> > > | Fato gerador | entrada no território aduaneiro | desembaraço |
+> > > | Momento para o cálculo | **registro da DI** | **desembaraço** |
+> > > | Pagamento | registro da DI | registro da DI |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (C) traz uma justificativa plausível ("só nesse momento a mercadoria é disponibilizada") para o momento do IPI.
+> >
+> > > [!tip] 💡 Macete
+> > > II no início (registro); IPI na saída (desembaraço).
+> >
+> > > [!quote]- 📜 Texto literal — art. 73, I, do Regulamento Aduaneiro
+> > > Art. 73. Para efeito de cálculo do imposto, considera-se ocorrido o fato gerador: I - <span class="g-prazo">na data do registro da declaração de importação</span> de mercadoria submetida a despacho para consumo;
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] — já estava grifado
+> > > **Fonte:** cofre `MATERIAS/P2 - Legislação Aduaneira.md:2057` · comentário do TEC
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Legislação Aduaneira · CEBRASPE (Apex-Brasil, 2021, #1672691) — Isenção do II para a União (Forças Armadas)
+> > Considerando a utilização do imposto de importação como instrumento tributário no comércio exterior, assinale a opção correta.
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">Pode-se discriminar a aplicação do imposto em função da região geográfica.</mark>
+> > (B) <mark style="background:#affad1">As importações de produtos finalísticos pelas forças armadas está isenta do pagamento do imposto.</mark>
+> > (C) Alterações no imposto de importação só produzem efeitos no ano fiscal subsequente.
+> > (D) Os produtos de baixo valor agregado (abaixo de US$ 50,00) enviados por pessoas jurídicas têm isenção do imposto de importação.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 B
+> > **Obs.:** não sabia.
+> >
+> > > [!success] ✅ Resposta — B
+> > > São isentas as importações <mark style="background:#fff88f">realizadas pela União</mark> (**RA, art. 136, I, "a"**), da qual as Forças Armadas fazem parte.
+> > >
+> > > **(A)** a União não pode instituir tributo que não seja uniforme no território nacional (CF, art. 151, I), <span class="g-cond">salvo incentivos para o equilíbrio entre as regiões</span>; se a região for a de origem da mercadoria, vale a nação mais favorecida. **(C)** o II é exceção à anterioridade. **(D)** o baixo valor, em remessa de pessoa jurídica, não dava isenção.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A (A) generaliza uma exceção: há incentivo regional, mas a regra é a uniformidade.
+> >
+> > > [!quote]- 📜 Texto literal — art. 136, I, "a", do Regulamento Aduaneiro
+> > > Art. 136. São concedidas isenções ou reduções do imposto de importação: I - às importações realizadas: a) <span class="g-comp">pela União, pelos Estados, pelo Distrito Federal, pelos Territórios, pelos Municípios e pelas respectivas autarquias</span>
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: isenções, reduções e ex-tarifários]] — grifado agora: art. 136, I, "a"
+> > > **Fonte:** cofre `MATERIAS/P2 - Legislação Aduaneira.md:2506` · comentário do TEC · CF, art. 151, I
+>
+> > [!question]- 23/12 (mesma captura, sem hora registrada) · Legislação Aduaneira · SELECON (EMGEPRON, 2021, #1695982) — Não incidência do II: destruição em trânsito e reposição
+> > Incide Imposto de Importação (I.I) sobre:
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">mercadoria estrangeira acidentalmente destruída em trânsito aduaneiro de passagem</mark>
+> > (B) mercadoria estrangeira destruída sob o controle aduaneiro, sem ônus para a Fazenda Nacional, antes de desembaraçada
+> > (C) mercadoria nova em substituição à mercadoria devolvida em razão de defeito que já se sujeitara ao pagamento do imposto na operação original
+> > (D) <mark style="background:#affad1">mercadoria nova em substituição à mercadoria devolvida em razão de defeito que não se sujeitara ao pagamento do imposto na operação original</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 D
+> > **Obs.:** desatenção / falta de treino.
+> >
+> > > [!success] ✅ Resposta — D
+> > > A reposição de mercadoria defeituosa fica fora do II porque <mark style="background:#fff88f">a original já pagou o imposto</mark>. Se a original não pagou, a nova paga.
+> > >
+> > > **(A)** mercadoria em trânsito de passagem <span class="g-cond">acidentalmente destruída</span> não paga (**RA, art. 71, VII**). **(B)** a destruída sob controle aduaneiro, sem ônus para a Fazenda e antes do desembaraço, também não (inciso VI). **(C)** é a reposição regular (inciso II).
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Em trânsito de passagem | II |
+> > > | --- | --- |
+> > > | **destruída** por acidente | não incide (art. 71, VII) |
+> > > | **extraviada** | incide: a lei presume a entrada (art. 72, § 1º) |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O enunciado pede onde o imposto **incide**; três alternativas são de não incidência.
+> >
+> > > [!tip] 💡 Macete
+> > > Destruiu, acabou; sumiu, presume-se que entrou.
+> >
+> > > [!quote]- 📜 Texto literal — art. 71, VII, do Regulamento Aduaneiro
+> > > Art. 71. O imposto não incide sobre: VII - mercadoria estrangeira em trânsito aduaneiro de passagem, <span class="g-cond">acidentalmente destruída</span>
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] — grifado agora: art. 71, VII; a condição de a original ter pago vem do gabarito, não do texto do art. 71, II
+> > > **Fonte:** cofre `MATERIAS/P2 - Legislação Aduaneira.md:2161` · comentário do TEC
 
 ### 22/12
 

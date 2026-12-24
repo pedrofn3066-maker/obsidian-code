@@ -2158,7 +2158,7 @@ cssclasses:
 >
 > VI - mercadoria estrangeira destruída, sob controle aduaneiro, sem ônus para a Fazenda Nacional, antes de desembaraçada (Decreto-Lei nº 37, de 1966, art. 1º, § 4º, inciso I, com a redação dada pela Lei n 12.350, de 2010, art. 40); e (Redação dada pelo Decreto nº 8.010, de 2013)
 >
-> VII - mercadoria estrangeira em trânsito aduaneiro de passagem, acidentalmente destruída (Decreto-Lei nº 37, de 1966, art. 1º, § 4º, inciso II, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
+> VII - mercadoria estrangeira em trânsito aduaneiro de passagem, <mark style="background:#fff88f">acidentalmente destruída</mark> (Decreto-Lei nº 37, de 1966, art. 1º, § 4º, inciso II, com a redação dada pela Lei nº 10.833, de 2003, art. 77).
 >
 > § 1º Na hipótese do inciso I do caput:
 >
@@ -2503,7 +2503,7 @@ cssclasses:
 >
 > I - às importações realizadas:
 >
-> a) pela União, pelos Estados, pelo Distrito Federal, pelos Territórios, pelos Municípios e pelas respectivas autarquias (Lei nº 8.032, de 1990, art. 2º, inciso I, alínea “a”; e Lei nº 8.402, de 8 de janeiro de 1992, art. 1º, inciso IV);
+> a) <mark style="background:#fff88f">pela União</mark>, pelos Estados, pelo Distrito Federal, pelos Territórios, pelos Municípios e pelas respectivas autarquias (Lei nº 8.032, de 1990, art. 2º, inciso I, alínea “a”; e Lei nº 8.402, de 8 de janeiro de 1992, art. 1º, inciso IV);
 >
 > b) pelos partidos políticos e pelas instituições de educação ou de assistência social (Lei nº 8.032, de 1990, art. 2º, inciso I, alínea “b”; e Lei nº 8.402, de 1992, art. 1º, inciso IV);
 >
