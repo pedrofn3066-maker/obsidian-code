@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: acertou o heading depois
 volta_em: 
-erros_heading: 5
+erros_heading: 6
 ---
 # Deduplicação no destino: remove redundância depois de os dados chegarem ao servidor de backup
 

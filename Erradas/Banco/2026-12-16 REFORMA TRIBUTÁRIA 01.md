@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "R1"
-situacao: acertou depois
-volta_em: 2026-12-19
+situacao: dominado
+volta_em: 2026-12-31
 erros_heading: 5
 ---
 # em 2027 e 2028 a CBS cai 0,1 ponto percentual

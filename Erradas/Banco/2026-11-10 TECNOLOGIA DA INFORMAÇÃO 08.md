@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "CD13"
-situacao: acertou depois
-volta_em: 2026-11-16
+situacao: ainda errando
+volta_em: 2026-12-25
 erros_heading: 2
 ---
 # medição e incerteza são domínios; stewardship e liderança são princípios

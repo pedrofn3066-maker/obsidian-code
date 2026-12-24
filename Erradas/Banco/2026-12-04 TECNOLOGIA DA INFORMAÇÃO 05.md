@@ -18,9 +18,9 @@ conf: ""
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P6"
-situacao: acertou depois
-volta_em: 2026-12-07
-erros_heading: 5
+situacao: dominado
+volta_em: 2026-12-31
+erros_heading: 6
 ---
 # incremental parte do último backup, não do completo
 

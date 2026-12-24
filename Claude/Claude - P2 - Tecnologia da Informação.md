@@ -8,6 +8,56 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/12
+
+> [!question]- 24/12/2026 · P2 - Tecnologia da Informação · restaurar pelo diferencial exige o completo e o último diferencial (análise enxuta do lote P2 da /slot S5)
+> **Explicação do Tutor:**
+> O diferencial copia tudo o que mudou ==desde o último completo==, e só isso.
+> Restaurar com diferencial: ==completo + último diferencial==.
+> Restaurar com incremental: ==completo + todos os incrementais==.
+> Nenhum dos dois dispensa o completo.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Tipo | Para restaurar |
+> > | --- | --- |
+> > | Diferencial | completo + último diferencial |
+> > | Incremental | completo + todos os incrementais, em ordem |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#BACKUP]] — `MATERIAS/P2 - Tecnologia da Informação.md:479`
+
+> [!question]- 24/12/2026 · P2 - Tecnologia da Informação · projeto influencia a estratégia e é influenciado por ela; não é operação (análise enxuta do lote P2 da /slot S5)
+> **Explicação do Tutor:**
+> Projeto é ==temporário== e gera resultado ==único==; operação é contínua.
+> Os dois podem integrar o mesmo sistema de entrega de valor.
+> A relação com a estratégia tem ==mão dupla== e dura o projeto inteiro.
+> Desconfie de projeto conduzido como operação ou isolado da organização.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | Projeto | Operação |
+> > | --- | --- | --- |
+> > | Duração | temporário | contínua |
+> > | Resultado | único | repetido |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#O que mudou no PMBOK 7]] — `MATERIAS/P2 - Tecnologia da Informação.md:1329` e `:1333` · Questoes/Pontos (2026-11-15 TECNOLOGIA DA INFORMAÇÃO, Q14)
+
+> [!question]- 24/12/2026 · P2 - Tecnologia da Informação · abordagem, cadência e fases são do domínio abordagem de desenvolvimento e ciclo de vida (análise enxuta do lote P2 da /slot S5)
+> **Explicação do Tutor:**
+> Abordagem e ciclo de vida = ==abordagem, cadência e fases==.
+> Abordagem: preditiva, adaptativa ou híbrida.
+> Cadência: entrega única, múltiplas, periódicas ou contínua.
+> Planejamento = ==estimativas, cronograma, orçamento==, comunicação e aquisições.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Domínio | Pergunta |
+> > | --- | --- |
+> > | Abordagem e ciclo de vida | de que jeito, em quantas entregas e fases? |
+> > | Planejamento | quanto custa, quanto dura, com que recursos? |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]] — `MATERIAS/P2 - Tecnologia da Informação.md:1381-1382` · PDF (TI para SEFAZ-RS, aula 12, p. 90-109)
+
 ### 07/12
 
 > [!question]- 07/12/2026 · P2 - Tecnologia da Informação · AC-Raiz é o ITI; A1 dura 1 ano e é gerado em software (análise enxuta do lote P5 da /slot S5)

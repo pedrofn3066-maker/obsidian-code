@@ -13,8 +13,8 @@ assuntos:
   - "II: fato gerador e seu momento"
   - "Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)"
 slot:
-total: 16
-acertos: 12
+total: 18
+acertos: 14
 tempo_min:
 erro_tipo: desconhecimento
 banca: FGV

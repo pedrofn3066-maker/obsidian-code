@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "CD10"
 situacao: acertou depois
 volta_em: 2026-11-15
-erros_heading: 1
+erros_heading: 2
 ---
 # sistema de entrega de valor: portfólios, programas, projetos, produtos e operações
 

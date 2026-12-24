@@ -1408,7 +1408,7 @@ Arquitetura de rede neural recorrente (RNN) que retém valores por intervalos ar
 
 | | IA fraca | IA forte |
 | --- | --- | --- |
-| Definição | tarefa específica, sem compreensão ou consciência | raciocínio geral e autoconsciência |
+| Definição | tarefa específica, <mark style="background:rgba(255,0,0,0.25)">sem compreensão ou consciência</mark> | raciocínio geral e autoconsciência |
 | Exemplos | ChatGPT, Alexa, Siri, tradutor, reconhecimento facial, filtro de spam | hipotética (AGI); HAL 9000 na ficção |
 | Aprendizado | não transfere para contextos novos | generaliza entre domínios |
 | Status | <mark>é a que existe hoje</mark> | ainda teórica |
@@ -1506,7 +1506,7 @@ Ferramentas: painéis de explicabilidade (XAI: SHAP, LIME), alertas de confiabil
 | Agente | Como decide |
 | --- | --- |
 | **Reativo** | só a percepção atual, regras "se–então"; <mark>sem memória nem modelo interno</mark>; ambientes simples e totalmente observáveis |
-| **Baseado em modelo** | mantém um modelo interno (estados passados e atuais); lida com ambiente **parcialmente** observável |
+| **Baseado em modelo** | <mark style="background:rgba(255,0,0,0.25)">mantém um modelo interno</mark> (estados passados e atuais); lida com ambiente **parcialmente** observável |
 | **Baseado em objetivo** | avalia se a ação o aproxima de uma meta; analisa estados futuros |
 | **Baseado em utilidade** | compara alternativas por uma **função de utilidade** e escolhe a que maximiza o benefício |
 | **De aprendizado** | melhora com experiência, feedback ou recompensas |

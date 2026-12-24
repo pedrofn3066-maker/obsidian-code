@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: ""
 lote: "16"
-situacao: ainda errando
-volta_em: 2026-10-14
+situacao: acertou depois
+volta_em: 2026-12-26
 erros_heading: 5
 ---
 # NFS-e padrão nacional é obrigação dos Municípios e do DF, de 2026 a 2032 (reincidência de 26/09; art. 62, §§ 1º e 2º)

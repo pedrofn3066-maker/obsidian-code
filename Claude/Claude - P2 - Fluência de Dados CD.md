@@ -8,6 +8,44 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/12
+
+> [!question]- 24/12/2026 · P2 - Fluência de Dados CD · agente baseado em modelo guarda estado interno; o reativo, não (análise enxuta do lote P2 da /slot S5)
+> **Explicação do Tutor:**
+> Reativo: só a percepção atual, ==sem memória nem modelo interno==.
+> Baseado em modelo: ==guarda estados passados e atuais==.
+> Pista do caso: não vê tudo de uma vez, então precisa lembrar.
+> Objetivo busca a meta; utilidade compara por uma função; aprendizado melhora com a experiência.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Agente | Como decide |
+> > | --- | --- |
+> > | Reativo | percepção atual, sem memória |
+> > | Baseado em modelo | estado interno, passado e atual |
+> > | Baseado em objetivo | aproxima-se de uma meta |
+> > | Baseado em utilidade | maximiza uma função |
+> > | De aprendizado | melhora com a experiência |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#Agentes de IA]] — `MATERIAS/P2 - Fluência de Dados CD.md:1508-1509` · PDF (Estratégia RFB, IA, p. 142)
+
+> [!question]- 24/12/2026 · P2 - Fluência de Dados CD · o que separa IA fraca de forte é escopo e consciência, não hardware (análise enxuta do lote P2 da /slot S5)
+> **Explicação do Tutor:**
+> IA fraca = tarefa específica, ==sem compreensão ou consciência==. É a que existe hoje, inclusive o ChatGPT.
+> IA forte = raciocínio geral e autoconsciência, ainda teórica.
+> O critério é ==escopo e cognição==, nunca hardware ou infraestrutura.
+> Em alternativa com pois, confira a justificativa separada da conclusão.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | | IA fraca | IA forte |
+> > | --- | --- | --- |
+> > | Escopo | tarefa específica | qualquer tarefa cognitiva |
+> > | Consciência | não tem | teria |
+> > | Existe hoje? | sim | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] — `MATERIAS/P2 - Fluência de Dados CD.md:1411-1414` · PDF (Estratégia RFB, IA, p. 124)
+
 ### 13/12
 
 > [!question]- 13/12/2026 · P2 - Fluência de Dados CD · estratificado preserva a proporção das classes (análise enxuta do lote SM2 da /simulado)

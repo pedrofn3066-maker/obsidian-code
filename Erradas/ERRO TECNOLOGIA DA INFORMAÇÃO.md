@@ -20,6 +20,90 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/12
+
+> [!calendar]- 📅 24/12/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 24/12 00:34 · Tecnologia da Informação · Treino de backup pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — restaurar pelo diferencial exige o completo e o último diferencial
+> > Um órgão faz backup completo no domingo e outro backup por dia, de segunda a sábado, sempre às 23h. O servidor Alfa usa o diferencial nos dias úteis; o servidor Beta, o incremental. Na quinta-feira, às 10h, os dois perdem todos os dados. Para restaurá-los até o último backup, é **correto** afirmar que serão necessários
+> >
+> > (A) em Alfa, o completo e os de segunda, terça e quarta; em Beta, o completo e o de quarta.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">em Alfa, apenas o de quarta; em Beta, o completo e os de segunda, terça e quarta.</mark>
+> > (C) em Alfa e em Beta, o completo e os de segunda, terça e quarta.
+> > (D) <mark style="background:#affad1">em Alfa, o completo e o de quarta; em Beta, o completo e os de segunda, terça e quarta.</mark>
+> > (E) em Alfa e em Beta, o completo e o de quarta.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O diferencial guarda só o que mudou ==desde o último completo==. O de quarta reúne as mudanças de segunda a quarta, mas não contém a base de domingo. Por isso a restauração pede <span class="g-cond">o completo e o último diferencial</span>. **(B)** esquece o completo em Alfa; a parte de Beta estava certa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Tipo | Para restaurar |
+> > > | --- | --- |
+> > > | Diferencial | completo + último diferencial |
+> > > | Incremental | completo + todos os incrementais, em ordem |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Achar que o último diferencial basta sozinho: ele dispensa os outros diferenciais, nunca o completo.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#BACKUP]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:479`
+>
+> > [!question]- 24/12 00:34 · Tecnologia da Informação · Treino de PMBOK 7 pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — projeto influencia a estratégia e é influenciado por ela; não é operação
+> > Uma Secretaria de Fazenda conduz projeto de cruzamento de dados sujeito a mudanças de diretriz política e à atuação do controle externo. À luz do **sistema de entrega de valor** do PMBOK 7, é correto afirmar que o projeto
+> >
+> > (A) se alinha à estratégia na autorização inicial, e depois disso segue o plano aprovado.
+> > (B) <mark style="background:#affad1">integra um sistema de criação de valor, influenciando a estratégia e a governança e sendo influenciado por elas.</mark>
+> > (C) preserva autonomia técnica diante das mudanças da organização, por ser temporário.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">deve ser conduzido como operação, dada a natureza contínua dos sistemas fiscais.</mark>
+> > (E) deve priorizar a estabilidade do método, para neutralizar interferências externas.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O projeto é uma peça do ==sistema de entrega de valor==, ao lado de portfólios, programas, produtos e operações: influencia a estratégia e é influenciado por ela. **(D)** confunde projeto com operação. O sistema fiscal entregue pode ser contínuo, mas o projeto que o cria é <span class="g-cond">temporário</span>, com início e fim.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | Projeto | Operação |
+> > > | --- | --- | --- |
+> > > | Duração | temporário | contínua |
+> > > | Resultado | único | repetido |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O produto contínuo não torna contínuo o projeto que o cria.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#O que mudou no PMBOK 7]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:1329` e `:1333` · Questoes/Pontos (2026-11-15 TECNOLOGIA DA INFORMAÇÃO, Q14)
+>
+> > [!question]- 24/12 00:34 · Tecnologia da Informação · Treino de PMBOK 7 pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — abordagem, cadência e fases são do domínio abordagem de desenvolvimento e ciclo de vida
+> > A equipe de um projeto decide que o escopo dos módulos legais será fixado no início, que os painéis serão construídos em iterações e que haverá entregas múltiplas, distribuídas em quatro fases. Essas decisões pertencem ao **domínio de desempenho**
+> >
+> > (A) <mark style="background:#affad1">abordagem de desenvolvimento e ciclo de vida.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">planejamento.</mark>
+> > (C) entrega.
+> > (D) trabalho do projeto.
+> > (E) medição.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O domínio ==abordagem de desenvolvimento e ciclo de vida== define <span class="g-cond">abordagem, cadência e fases</span>. No caso: escopo fixo mais iterações é abordagem híbrida, entregas múltiplas é cadência, quatro fases é ciclo de vida. **(B)** Planejamento cuida de estimativas, cronograma, orçamento, comunicação e aquisições.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Domínio | Pergunta |
+> > > | --- | --- |
+> > > | Abordagem e ciclo de vida | de que jeito, em quantas entregas e fases? |
+> > > | Planejamento | quanto custa, quanto dura, com que recursos? |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: este domínio já foi errado em 10/11, 29/11, 30/11 e 01/12. O verbo decidir no início puxa para Planejamento.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]]
+> > > **Fonte:** `MATERIAS/P2 - Tecnologia da Informação.md:1381-1382` · PDF (TI para SEFAZ-RS, aula 12, p. 90-109)
+
 ### 07/12
 
 > [!calendar]- 📅 07/12/2026 (1 dúvida · clique para expandir)

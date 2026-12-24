@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "intermediário"
 lote: "P8"
-situacao: acertou depois
-volta_em: 2026-11-16
+situacao: ainda errando
+volta_em: 2026-12-25
 erros_heading: 2
 ---
 # princípio vem no imperativo (conduta); Planejamento, Medição e Entrega são domínios (reincidente de 10/11)

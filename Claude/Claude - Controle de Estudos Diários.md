@@ -25,6 +25,18 @@ tags:
 >   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
 >   * **Assunto:** o Reintegra é de quem vende à trading, e a venda se equipara à exportação (lote P1 da /slot S6).
 >   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Tecnologia da Informação|P2 - Tecnologia da Informação]]
+>   * **Assunto:** restaurar pelo diferencial exige o completo e o último diferencial (lote P2 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** projeto influencia a estratégia e é influenciado por ela; não é operação (lote P2 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+>   * **Assunto:** abordagem, cadência e fases são do domínio abordagem de desenvolvimento e ciclo de vida (lote P2 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Tecnologia da Informação (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados CD|P2 - Fluência de Dados CD]]
+>   * **Assunto:** agente baseado em modelo guarda estado interno; o reativo, não (lote P2 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
+>   * **Assunto:** o que separa IA fraca de forte é escopo e consciência, não hardware (lote P2 da /slot S5).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados CD (análise enxuta, com quadro).
 
 > [!calendar]- 📅 23/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]

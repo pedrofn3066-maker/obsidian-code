@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "CD16"
-situacao: dominado
-volta_em: 2026-11-27
-erros_heading: 2
+situacao: ainda errando
+volta_em: 2026-12-25
+erros_heading: 3
 ---
 # reincidência: IA estreita se define pelo escopo predefinido, não pela infraestrutura
 

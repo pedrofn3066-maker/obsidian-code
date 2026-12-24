@@ -18,9 +18,9 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P5"
-situacao: acertou depois
-volta_em: 2026-12-07
-erros_heading: 5
+situacao: ainda errando
+volta_em: 2026-12-25
+erros_heading: 6
 ---
 # diferencial copia tudo desde o último completo
 

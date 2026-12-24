@@ -51,6 +51,15 @@ O | (D) abordagem de desenvolvimento e ciclo de vida. |
 O | (E) trabalho do projeto. |
 I | Você marcou D; gabarito C. Quem avalia o desempenho e age para mantê-lo é a medição: métricas, linha de base, painel de controle e KPIs *leading* e *lagging*. A linha de base é a referência contra a qual se compara o realizado. O ciclo de vida (D) escolhe a abordagem e a cadência; não mede. Fonte: cofre `MATERIAS/P2 - Tecnologia da Informação.md:1159-1175` (Estratégia, "TI para SEFAZ-RS", aula 12, PMBOK 7, p. 90-124; sem texto oficial do PMI no cofre). [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]] |
 
+T | 10/11 17:07 · medição e incerteza são domínios; stewardship e liderança são princípios |
+MCQ | São dois dos doze princípios do gerenciamento de projetos no PMBOK 7ª edição: |
+A | (C) ser um administrador diligente, respeitoso e atencioso (stewardship) e demonstrar comportamentos de liderança. |
+O | (A) planejamento e entrega. |
+O | (B) equipe e ciclo de vida. |
+O | (D) medição e incerteza. |
+O | (E) trabalho do projeto e medição. |
+I | Você marcou D; gabarito C. Princípio é conduta, uma frase no imperativo ("seja um administrador diligente", "demonstre liderança", "navegue pela complexidade"). Domínio é área de foco, um substantivo (medição, incerteza, planejamento, entrega, equipe). Todas as alternativas erradas listam só domínios. O risco tem os dois lados: "otimize as respostas aos riscos" é princípio; "incerteza" é domínio. Fonte: cofre `MATERIAS/P2 - Tecnologia da Informação.md:1131-1175` (Estratégia, "TI para SEFAZ-RS", aula 12, PMBOK 7, p. 34 e 84-128; sem texto oficial do PMI no cofre). [[P2 - Tecnologia da Informação#Valores e os 12 princípios]] |
+
 ^learnkit-699106853
 T | 13/11 14:35 · utilidade é o que o serviço faz (propósito); garantia, como funciona (uso) |
 MCQ | Sobre utilidade e garantia na ITIL 4, está correto afirmar: |
@@ -60,6 +69,15 @@ O | (C) Garantia resume "o que o serviço faz" e consiste em remover restriçõe
 O | (D) Disponibilidade, capacidade e segurança são aspectos da utilidade do serviço. |
 O | (E) Garantia é a funcionalidade oferecida para atender a uma necessidade em particular. |
 I | Você marcou A (chute); gabarito B. Causa: chute. Utilidade é a funcionalidade: o que o serviço faz, e por ela se vê se ele é adequado ao propósito (serve para quê). Garantia é como o serviço funciona (disponibilidade, capacidade, segurança, continuidade), e por ela se vê se ele é adequado ao uso. A alternativa A inverte os dois pares. Fonte: cofre `MATERIAS/P2 - Tecnologia da Informação.md:1254-1258` · `.vault-meta/pdf-md/13. ITIL 4.md:283-295` (Estratégia, "TI para SEFAZ-RS", aula 13, p. 6). [[P2 - Tecnologia da Informação#Conceitos-chave de gerenciamento de serviços]] |
+
+T | 13/11 17:50 · princípio vem no imperativo (conduta); Planejamento, Medição e Entrega são domínios (reincidente de 10/11) |
+MCQ | No Guia PMBOK 7ª edição, contém **apenas princípios** de gerenciamento de projetos: |
+A | (C) Navegue pela complexidade; Otimize as respostas aos riscos; Demonstre comportamentos de liderança. |
+O | (A) Partes interessadas; Equipe; Incerteza. |
+O | (B) Planejamento; Medição; Entrega. |
+O | (D) Abordagem de desenvolvimento e ciclo de vida; Trabalho do projeto; Medição. |
+O | (E) Equidade; Responsabilidade; Respeito; Honestidade. |
+I | Você marcou B; gabarito C. Princípio é conduta: frase no imperativo ("navegue", "otimize", "demonstre"). Domínio é área de foco: substantivo ("Planejamento", "Medição", "Entrega"). A, B e D só têm domínios (os oito da PEPA que ENTREGOU uma MEDIDA INCERTA); E são os quatro valores (ERRHO), que não são princípios. Fonte: cofre `MATERIAS/P2 - Tecnologia da Informação.md:1134-1155, 1161` · `.vault-meta/pdf-md/12. PMBOK 7.md:378`. [[P2 - Tecnologia da Informação#Valores e os 12 princípios]] |
 
 ^learnkit-116434026
 T | 27/11 14:58 · SVS contém a CVS e as práticas, não o inverso |
@@ -169,6 +187,15 @@ O | (C) Organiza o projeto em fases, que podem ser sequenciais ou superpostas. |
 O | (E) Relaciona a escolha da abordagem ao grau de incerteza e de volatilidade dos requisitos. |
 I | Você marcou A; gabarito D. O domínio trata da abordagem (preditiva, adaptativa, híbrida), da cadência de entrega e das fases do ciclo de vida. Métricas e linhas de base são do domínio Medição — a **(D)** é a afirmação **incorreta**. Você marcou **(A)**, que é uma afirmação correta: o comando pedia a incorreta. Fonte: `MATERIAS/P2 - Tecnologia da Informação.md:1168` (Medição: `:1172`). [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]] |
 
+T | 04/12 21:50 · diferencial copia tudo desde o último completo |
+MCQ | Uma Sefaz faz backup completo no domingo e diferencial de segunda a sábado. O diferencial de quarta copia |
+A | (C) tudo o que mudou desde o backup completo de domingo. |
+O | (A) só o que mudou desde o diferencial de terça. |
+O | (B) todos os dados, alterados ou não. |
+O | (D) só o que mudou na própria quarta. |
+O | (E) apenas os arquivos marcados pelo incremental anterior. |
+I | Causa: não sabia. O diferencial não marca as flags dos arquivos copiados, então não reconhece os diferenciais anteriores e copia tudo o que mudou desde o último backup completo (segunda, terça e quarta). **(A)** e **(D)** descrevem o incremental, que parte do backup anterior de qualquer tipo; **(B)** é o completo. Questão deixada em branco. Fonte: `MATERIAS/P2 - Tecnologia da Informação.md:343`. [[P2 - Tecnologia da Informação#BACKUP]] |
+
 ^learnkit-610433936
 T | 04/12 21:50 · cold site é inativo e tem pequeno intervalo de indisponibilidade |
 MCQ | Num **cold site**, em comparação com o hot site, |
@@ -178,3 +205,30 @@ O | (C) não há indisponibilidade alguma na falha. |
 O | (D) a manutenção é obrigatória em toda organização. |
 O | (E) os testes são dispensados, porque o ambiente já está pronto. |
 I | Você marcou C; gabarito A. Causa: não sabia. O cold site é um ambiente preparado, mas inativo: na falha há um pequeno intervalo de indisponibilidade, o tempo de ligá-lo. Quem não tem indisponibilidade é o **hot site**, em que os dois datacenters operam ativamente. **(C)** descreveu o hot site. Fonte: `MATERIAS/P2 - Tecnologia da Informação.md:534-535` · Estratégia, PCN, p. 4-5. [[P2 - Tecnologia da Informação#Gestão de Continuidade de Negócio (PCN)]] |
+
+T | 24/12 00:34 · projeto influencia a estratégia e é influenciado por ela; não é operação |
+MCQ | Uma Secretaria de Fazenda conduz projeto de cruzamento de dados sujeito a mudanças de diretriz política e à atuação do controle externo. À luz do **sistema de entrega de valor** do PMBOK 7, é correto afirmar que o projeto |
+A | (B) integra um sistema de criação de valor, influenciando a estratégia e a governança e sendo influenciado por elas. |
+O | (A) se alinha à estratégia na autorização inicial, e depois disso segue o plano aprovado. |
+O | (C) preserva autonomia técnica diante das mudanças da organização, por ser temporário. |
+O | (D) deve ser conduzido como operação, dada a natureza contínua dos sistemas fiscais. |
+O | (E) deve priorizar a estabilidade do método, para neutralizar interferências externas. |
+I | Você marcou D; gabarito B. Causa: não sabia. O projeto é uma peça do sistema de entrega de valor, ao lado de portfólios, programas, produtos e operações: influencia a estratégia e é influenciado por ela. **(D)** confunde projeto com operação. O sistema fiscal entregue pode ser contínuo, mas o projeto que o cria é temporário, com início e fim. Fonte: `MATERIAS/P2 - Tecnologia da Informação.md:1329` e `:1333` · Questoes/Pontos (2026-11-15 TECNOLOGIA DA INFORMAÇÃO, Q14). [[P2 - Tecnologia da Informação#O que mudou no PMBOK 7]] |
+
+T | 24/12 00:34 · abordagem, cadência e fases são do domínio abordagem de desenvolvimento e ciclo de vida |
+MCQ | A equipe de um projeto decide que o escopo dos módulos legais será fixado no início, que os painéis serão construídos em iterações e que haverá entregas múltiplas, distribuídas em quatro fases. Essas decisões pertencem ao **domínio de desempenho** |
+A | (A) abordagem de desenvolvimento e ciclo de vida. |
+O | (B) planejamento. |
+O | (C) entrega. |
+O | (D) trabalho do projeto. |
+O | (E) medição. |
+I | Você marcou B; gabarito A. Causa: não sabia. O domínio abordagem de desenvolvimento e ciclo de vida define abordagem, cadência e fases. No caso: escopo fixo mais iterações é abordagem híbrida, entregas múltiplas é cadência, quatro fases é ciclo de vida. **(B)** Planejamento cuida de estimativas, cronograma, orçamento, comunicação e aquisições. Fonte: `MATERIAS/P2 - Tecnologia da Informação.md:1381-1382` · PDF (TI para SEFAZ-RS, aula 12, p. 90-109). [[P2 - Tecnologia da Informação#Os 8 domínios de desempenho]] |
+
+T | 24/12 00:34 · restaurar pelo diferencial exige o completo e o último diferencial |
+MCQ | Um órgão faz backup completo no domingo e outro backup por dia, de segunda a sábado, sempre às 23h. O servidor Alfa usa o diferencial nos dias úteis; o servidor Beta, o incremental. Na quinta-feira, às 10h, os dois perdem todos os dados. Para restaurá-los até o último backup, é **correto** afirmar que serão necessários |
+A | (D) em Alfa, o completo e o de quarta; em Beta, o completo e os de segunda, terça e quarta. |
+O | (A) em Alfa, o completo e os de segunda, terça e quarta; em Beta, o completo e o de quarta. |
+O | (B) em Alfa, apenas o de quarta; em Beta, o completo e os de segunda, terça e quarta. |
+O | (C) em Alfa e em Beta, o completo e os de segunda, terça e quarta. |
+O | (E) em Alfa e em Beta, o completo e o de quarta. |
+I | Você marcou B; gabarito D. Causa: não sabia. O diferencial guarda só o que mudou desde o último completo. O de quarta reúne as mudanças de segunda a quarta, mas não contém a base de domingo. Por isso a restauração pede o completo e o último diferencial. **(B)** esquece o completo em Alfa; a parte de Beta estava certa. Fonte: `MATERIAS/P2 - Tecnologia da Informação.md:479`. [[P2 - Tecnologia da Informação#BACKUP]] |

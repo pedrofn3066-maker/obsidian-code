@@ -75,6 +75,29 @@ O | (C) ('encoder', Label_Encoder ( ) ), ('modelo', DecisionTreeClassifier ( ) )
 O | (E) ('encoder', LabelBinarizer ( ) ), ('modelo', DecisionTreeClassifier (maxdepth=) ) |
 I | Você marcou C; gabarito D. Variável categórica na entrada → OneHotEncoder (com `handle_unknown='ignore'` para categorias novas no teste); árvore de **classificação** com parâmetros padrão → `DecisionTreeClassifier()`. **(A)** e **(B)** usam `DecisionTreeRegressor` (regressão, e nem foi importado). **(C)** `Label_Encoder` não existe com esse nome e o enunciado pediu OneHotEncoder. **(E)** `LabelBinarizer` é para o rótulo e `maxdepth=` não é parâmetro padrão. Fonte: (sem fonte confirmada no cofre; gabarito do TEC, sem comentário publicado). |
 
+T | 10/11 · reincidência: IA estreita se define pelo escopo predefinido, não pela infraestrutura |
+MCQ | Sobre a Inteligência Artificial Estreita (ANI), está correto: |
+A | (B) Opera só dentro de um conjunto de funções predefinidas, sem desviar do caminho programado. |
+O | (A) Evolui sozinha até a IA Geral (AGI), sem intervenção humana. |
+O | (C) Tem habilidades cognitivas completas, como as do cérebro humano. |
+O | (D) Faz tarefas fora do escopo treinado quando o usuário pede. |
+O | (E) É chamada de estreita porque roda em infraestrutura proprietária. |
+I | Você marcou E (chute); gabarito B. Causa: chute. Estreita quer dizer estreita no escopo: a IA só faz o que está no conjunto de funções predefinidas e não desvia do caminho programado. É a mesma regra do CD15, agora pelo outro lado: lá a infraestrutura proprietária era justificativa falsa; aqui virou definição falsa. (A) também erra: a ANI não evolui sozinha até a AGI. Fonte: cofre `MATERIAS/P2 - Fluência de Dados CD.md:838`. [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] |
+
+T | 10/11 · IA fraca é limite de escopo, não infraestrutura proprietária |
+MCQ | Assistentes virtuais como Siri e Alexa são IA fraca porque:
+I. realizam tarefas específicas, sem habilidades cognitivas completas.
+II. usam o ChatGPT como base de conhecimento.
+III. operam dentro de funções predefinidas e não fazem tarefas fora do escopo treinado.
+IV. usam só a infraestrutura proprietária do fabricante.
+Está correto o que se afirma apenas em: |
+A | (E) I e III. |
+O | (A) I e II. |
+O | (B) II e IV. |
+O | (C) I, III e IV. |
+O | (D) III e IV. |
+I | Você marcou C; gabarito E. A IA é fraca (estreita) pelo que ela **consegue fazer**: só tarefas específicas, dentro de funções predefinidas, sem habilidades cognitivas completas (I e III). **Quem é dono** da infraestrutura (IV) não tem relação com isso: uma IA forte também poderia rodar em servidor proprietário. II erra porque ChatGPT é só um dos modelos existentes, não o critério. Fonte: cofre `MATERIAS/P2 - Fluência de Dados CD.md:838`. [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] |
+
 ^learnkit-946592212
 T | 17/11 08:18 · princípio Apriori: superconjunto de infrequente nunca é frequente |
 MCQ | Comparando Apriori e FP-Growth, é **correto**: |
@@ -134,3 +157,21 @@ O | (C) gera subconjuntos com interseção não vazia, usados a cada rodada ao m
 O | (D) penaliza o conjunto de treino com *k* sorteios aleatórios para equilibrá-lo frente ao conjunto de teste. |
 O | (E) monta o conjunto de treino a partir de N sorteios com reposição sobre os dados originais. |
 I | Você marcou D; gabarito A. Causa: chute. O k-fold divide os dados em k dobras mutuamente exclusivas; em cada rodada, uma valida e as outras treinam. Na versão estratificada, cada dobra mantém a proporção de cada classe da base inteira (útil em base desbalanceada, como contribuinte de alto risco). **(D)** não existe: o k-fold não "penaliza" nem sorteia o treino. **(B)** é o holdout; **(E)** é o bootstrap; **(C)** erra porque as dobras não se sobrepõem. Reincidência: você marcou D nesta mesma questão no TEC. Fonte: `MATERIAS/P2 - Fluência de Dados CD.md:1191` (a nota não traz a versão estratificada) · TEC 102398442 Q20 (FGV DATAPREV 2024, adaptada). [[P2 - Fluência de Dados CD#Avaliação de modelos: holdout, K-Fold, acurácia, matriz de confusão e MSE]] |
+
+T | 24/12 00:34 · o que separa IA fraca de forte é escopo e consciência, não hardware |
+MCQ | Um órgão adota um assistente que redige textos e responde a perguntas com fluência. O gestor sustenta que se trata de IA forte. Diante desse cenário, assinale a afirmativa **correta**. |
+A | (B) O gestor se equivoca, pois o assistente simula inteligência em tarefas delimitadas, sem consciência. |
+O | (A) O gestor tem razão, pois a fluência em linguagem natural demonstra compreensão geral. |
+O | (C) O gestor tem razão, pois a IA fraca se limita a regras fixas, sem uso de dados. |
+O | (D) O gestor se equivoca, pois a IA forte exige apenas maior capacidade de *hardware*. |
+O | (E) O gestor se equivoca, pois a IA fraca é a que replica a consciência humana. |
+I | Você marcou D; gabarito B. Causa: desatenção. O assistente é IA fraca: faz tarefas delimitadas, sem compreensão nem consciência. **(D)** acerta que o gestor se equivoca, mas dá o motivo errado: a IA forte se define por raciocínio geral e autoconsciência, e não por mais *hardware*. Fonte: `MATERIAS/P2 - Fluência de Dados CD.md:1411-1414` · PDF (Estratégia RFB, IA, p. 124). [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] |
+
+T | 24/12 00:34 · agente baseado em modelo guarda estado interno; o reativo, não |
+MCQ | Num recinto alfandegado, um robô de inspeção não enxerga todo o pátio de uma vez. Para decidir, ele mantém uma representação interna do ambiente, atualizada com os estados passados e o atual. Não compara alternativas por pontuação nem melhora com a experiência. Trata-se de agente |
+A | (C) baseado em modelo. |
+O | (A) reativo simples. |
+O | (B) baseado em utilidade. |
+O | (D) de aprendizado. |
+O | (E) multiagente. |
+I | Você marcou A; gabarito C. Causa: não sabia. O agente baseado em modelo mantém um modelo interno, com estados passados e atuais, e por isso lida com ambiente parcialmente observável. **(A)** é o contrário: o reativo decide só pela percepção atual, por regras se–então, sem memória nem modelo interno. Fonte: `MATERIAS/P2 - Fluência de Dados CD.md:1508-1509` · PDF (Estratégia RFB, IA, p. 142). [[P2 - Fluência de Dados CD#Agentes de IA]] |

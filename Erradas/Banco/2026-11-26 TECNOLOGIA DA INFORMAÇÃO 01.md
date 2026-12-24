@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "R4"
 situacao: acertou depois
 volta_em: 2026-11-29
-erros_heading: 6
+erros_heading: 7
 ---
 # verificação e auditoria da qualidade são avaliação, custo da conformidade
 

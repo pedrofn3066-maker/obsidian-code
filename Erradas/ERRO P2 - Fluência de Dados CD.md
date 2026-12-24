@@ -25,6 +25,67 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/12
+
+> [!calendar]- 📅 24/12/2026 (2 dúvidas · clique para expandir)
+> > [!question]- 24/12 00:34 · Fluência de Dados CD · Treino de agentes de IA pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — agente baseado em modelo guarda estado interno; o reativo, não
+> > Num recinto alfandegado, um robô de inspeção não enxerga todo o pátio de uma vez. Para decidir, ele mantém uma representação interna do ambiente, atualizada com os estados passados e o atual. Não compara alternativas por pontuação nem melhora com a experiência. Trata-se de agente
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">reativo simples.</mark>
+> > (B) baseado em utilidade.
+> > (C) <mark style="background:#affad1">baseado em modelo.</mark>
+> > (D) de aprendizado.
+> > (E) multiagente.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O agente ==baseado em modelo== mantém um modelo interno, com estados passados e atuais, e por isso lida com ambiente <span class="g-cond">parcialmente observável</span>. **(A)** é o contrário: o reativo decide só pela percepção atual, por regras se–então, sem memória nem modelo interno.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Agente | Como decide |
+> > > | --- | --- |
+> > > | Reativo | percepção atual, sem memória |
+> > > | Baseado em modelo | estado interno, passado e atual |
+> > > | Baseado em objetivo | aproxima-se de uma meta |
+> > > | Baseado em utilidade | maximiza uma função |
+> > > | De aprendizado | melhora com a experiência |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Não aprender com a experiência não torna o agente reativo: o que separa os dois é ter ou não estado interno.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Agentes de IA]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados CD.md:1508-1509` · PDF (Estratégia RFB, IA, p. 142)
+>
+> > [!question]- 24/12 00:34 · Fluência de Dados CD · Treino de IA fraca e IA forte pela /slot S5 (estilo FGV, item ilustrativo, sem lastro de prova) — o que separa IA fraca de forte é escopo e consciência, não hardware
+> > Um órgão adota um assistente que redige textos e responde a perguntas com fluência. O gestor sustenta que se trata de IA forte. Diante desse cenário, assinale a afirmativa **correta**.
+> >
+> > (A) O gestor tem razão, pois a fluência em linguagem natural demonstra compreensão geral.
+> > (B) <mark style="background:#affad1">O gestor se equivoca, pois o assistente simula inteligência em tarefas delimitadas, sem consciência.</mark>
+> > (C) O gestor tem razão, pois a IA fraca se limita a regras fixas, sem uso de dados.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">O gestor se equivoca, pois a IA forte exige apenas maior capacidade de *hardware*.</mark>
+> > (E) O gestor se equivoca, pois a IA fraca é a que replica a consciência humana.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O assistente é ==IA fraca==: faz tarefas delimitadas, <span class="g-cond">sem compreensão nem consciência</span>. **(D)** acerta que o gestor se equivoca, mas dá o motivo errado: a IA forte se define por raciocínio geral e autoconsciência, e não por mais *hardware*.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | | IA fraca | IA forte |
+> > > | --- | --- | --- |
+> > > | Escopo | tarefa específica | qualquer tarefa cognitiva |
+> > > | Consciência | não tem | teria |
+> > > | Existe hoje? | sim | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Conclusão certa com justificativa errada: leia o que vem depois do pois.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]]
+> > > **Fonte:** `MATERIAS/P2 - Fluência de Dados CD.md:1411-1414` · PDF (Estratégia RFB, IA, p. 124)
+
 ### 13/12
 
 > [!calendar]- 📅 13/12/2026 (1 dúvida · clique para expandir)

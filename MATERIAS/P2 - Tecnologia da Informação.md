@@ -1326,7 +1326,7 @@ Responder
 
 | Termo | Definição |
 | --- | --- |
-| **Projeto** | esforço <mark>temporário</mark> empreendido para criar um produto, serviço ou resultado <mark>único</mark>; tem início e fim |
+| **Projeto** | esforço <mark>temporário</mark> empreendido para criar um produto, serviço ou resultado <mark>único</mark>; <mark style="background:rgba(255,0,0,0.25)">tem início e fim</mark> |
 | **Programa** | grupo de projetos, subprogramas e atividades gerenciados de forma coordenada para obter benefícios que não viriam se fossem gerenciados individualmente |
 | **Portfólio** | projetos, programas, subportfólios e operações gerenciados em grupo para alcançar objetivos estratégicos |
 | **Resultado** | consequência final de um processo ou projeto; foca nos benefícios e no valor |

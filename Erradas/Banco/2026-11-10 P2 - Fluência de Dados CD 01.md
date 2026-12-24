@@ -18,9 +18,9 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "CD15"
-situacao: dominado
-volta_em: 2026-11-27
-erros_heading: 2
+situacao: ainda errando
+volta_em: 2026-12-25
+erros_heading: 3
 ---
 # IA fraca é limite de escopo, não infraestrutura proprietária
 
