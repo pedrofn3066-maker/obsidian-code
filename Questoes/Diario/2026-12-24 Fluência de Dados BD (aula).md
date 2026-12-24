@@ -5,10 +5,11 @@ materia: "Fluência de Dados BD"
 bloco: "Fluência de Dados"
 assuntos:
   - "SQL: consulta, agregação, junção"
+  - "NULL e lógica de três valores"
 slot:
-total: 1
-acertos: 1
-tempo_min: 2
+total: 3
+acertos: 2
+tempo_min: 11
 erro_tipo:
 banca: FGV
 origem: aula
@@ -18,6 +19,6 @@ obs: "Gerado de Questoes/Aula/2026-12-24.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Nenhum.
+- NULL e lógica de três valores — 0/1
 
 Log completo: [[2026-12-24]] (`Questoes/Aula/`).

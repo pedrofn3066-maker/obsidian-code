@@ -7,9 +7,9 @@ assuntos:
   - "Métodos de Seleção, Estratificação, Projeção e NBC T 11"
   - "2. RISCO DE AUDITORIA"
 slot:
-total: 2
-acertos: 1
-tempo_min: 2
+total: 3
+acertos: 2
+tempo_min: 6
 erro_tipo:
 banca: FGV
 origem: aula
@@ -19,6 +19,6 @@ obs: "Gerado de Questoes/Aula/2026-12-24.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- 2. RISCO DE AUDITORIA — 0/1
+- 2. RISCO DE AUDITORIA — 1/2
 
 Log completo: [[2026-12-24]] (`Questoes/Aula/`).

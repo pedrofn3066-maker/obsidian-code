@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/12
+
+> [!question]- 24/12/2026 · P2 - Fluência de Dados BD · coluna <> NULL não traz nenhuma linha (análise enxuta do lote R5 da /revisao)
+> **Explicação do Tutor:**
+> NULL é ==desconhecido==: =, <> ou > com NULL dão UNKNOWN, e o WHERE descarta.
+> Para testar nulo, só ==IS NULL== e ==IS NOT NULL==. COUNT(*) conta tudo; COUNT(coluna) pula os nulos.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Condição | Linhas trazidas |
+> > | --- | --- |
+> > | salario <> NULL | 0 |
+> > | salario = NULL | 0 |
+> > | salario IS NULL | 3 |
+> > | salario IS NOT NULL | 7 |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Fluência de Dados BD#NULL e lógica de três valores]] — MATERIAS/P2 - Fluência de Dados BD.md:1427, :1457 e :1641 · FGV 2025, SEFAZ-PR (caderno TEC, Q10)
+
 ### 20/12
 
 > [!question]- 20/12/2026 · P2 - Fluência de Dados BD · potência é ** no Python (análise enxuta do lote SM2 da /simulado)

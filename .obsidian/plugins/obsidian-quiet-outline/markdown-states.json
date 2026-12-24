@@ -3,7 +3,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 5.791024565696716,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 6,
@@ -87,7 +87,7 @@
     "expandedKeys": [
       "item-1-0"
     ],
-    "scroll": 0
+    "scroll": 14.497903722495849
   },
   "SEFAZ RS/P2 - Legislação Tributária Estadual (RS).md": {
     "expandedKeys": [
@@ -330,7 +330,7 @@
       "item-1-0",
       "item-2-3"
     ],
-    "scroll": 0.919732441471572,
+    "scroll": 6.7683868408203125,
     "cursor": {
       "from": {
         "line": 5,
@@ -1566,7 +1566,7 @@
         "ch": 0
       }
     },
-    "scroll": 60.266048177083334
+    "scroll": 0
   },
   "Painel/Dia/Destravar 2026-12-21.md": {
     "scroll": 10.06960745418773
@@ -1607,5 +1607,8 @@
   },
   "Detalhes/CLAUDE-historico.md": {
     "scroll": 22.613717158225995
+  },
+  "Painel/Dia/Destravar 2026-12-24.md": {
+    "scroll": 105.83213588169643
   }
 }

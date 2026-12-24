@@ -26,6 +26,42 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/12
+
+> [!calendar]- 📅 24/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 24/12 10:55 · Fluência de Dados BD · Treino de NULL em SQL pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — coluna <> NULL não traz nenhuma linha
+> > A tabela servidores tem 10 linhas, e em 3 delas o campo salario é nulo. Considere: I. o valor de SELECT COUNT(*) FROM servidores; II. o valor de SELECT COUNT(salario) FROM servidores; III. o número de linhas de SELECT * FROM servidores WHERE salario <> NULL. Os resultados são, respectivamente:
+> >
+> > (A) 10, 10 e 7.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">10, 7 e 7.</mark>
+> > (C) <mark style="background:#affad1">10, 7 e 0.</mark>
+> > (D) 7, 7 e 0.
+> > (E) 10, 10 e 0.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > NULL quer dizer ==valor desconhecido==. Perguntar se 5.000 é diferente de um desconhecido não dá verdadeiro nem falso: dá ==UNKNOWN==. O WHERE só deixa passar o que é verdadeiro, então nenhuma linha sai: <span class="g-num">0</span>.
+> > > A B erra ao ler <> NULL como "preenchido". Para as 7 linhas preenchidas, use <span class="g-cond">IS NOT NULL</span>.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Condição | Linhas trazidas |
+> > > | --- | --- |
+> > > | salario <> NULL | 0 |
+> > > | salario = NULL | 0 |
+> > > | salario IS NULL | 3 |
+> > > | salario IS NOT NULL | 7 |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > <> NULL parece dizer "não nulo". Reincidência: a mesma troca derrubou a Q10 do caderno de 23/12.
+> >
+> > > [!tip] 💡 Macete
+> > > Com NULL, sinal não funciona; só IS.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Fluência de Dados BD#NULL e lógica de três valores]]
+> > > **Fonte:** MATERIAS/P2 - Fluência de Dados BD.md:1427, :1457 e :1641 · FGV 2025, SEFAZ-PR (caderno TEC, Q10)
+
 ### 23/12
 
 > [!calendar]- 📅 23/12/2026 (6 dúvidas · clique para expandir)

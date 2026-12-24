@@ -55,6 +55,9 @@ tags:
 > * **Matéria:** [[Claude - P1 - Contabilidade Geral|P1 - Contabilidade Geral]]
 >   * **Assunto:** ágio na emissão de ações não entra no resultado abrangente (lote R4 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Contabilidade Geral (análise enxuta, com quadro).
+> * **Matéria:** [[Claude - P2 - Fluência de Dados BD|P2 - Fluência de Dados BD]]
+>   * **Assunto:** coluna <> NULL não traz nenhuma linha (lote R5 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Fluência de Dados BD (análise enxuta, com quadro).
 
 > [!calendar]- 📅 23/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]

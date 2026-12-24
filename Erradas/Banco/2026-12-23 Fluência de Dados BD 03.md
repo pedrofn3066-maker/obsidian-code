@@ -20,7 +20,7 @@ nivel: ""
 lote: ""
 situacao: sem retreino
 volta_em: 
-erros_heading: 1
+erros_heading: 2
 ---
 # COUNT(coluna), NULLIF e comparação com NULL
 

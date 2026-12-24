@@ -1424,7 +1424,7 @@ UPDATE produto SET estoque = estoque - 20, valor = valor * 1,2 WHERE codigo = 17
 | Valor **ausente** (retido) | existe, mas foi retido de propósito (telefone que a pessoa não quer listar) |
 | Valor **indefinido** | o atributo não se aplica à tupla (CONJUGE de quem não é casado) |
 
-**Comparar com NULL** *(p. 140)*: o NULL não é considerado um valor válido, e <mark>`NULL = NULL` não é verdadeiro</mark>. Comparação com `=`, `!=` ou outro operador relacional dá um terceiro valor, <mark>UNKNOWN</mark>. Para testar nulo, só <mark>`IS NULL` / `IS NOT NULL`</mark>.
+**Comparar com NULL** *(p. 140)*: o NULL não é considerado um valor válido, e <mark>`NULL = NULL` não é verdadeiro</mark>. Comparação com `=`, `!=` ou outro operador relacional dá um terceiro valor, <mark><mark style="background:rgba(255,0,0,0.25)">UNKNOWN</mark></mark>. Para testar nulo, só <mark>`IS NULL` / `IS NOT NULL`</mark>.
 
 **Lógica de três valores** *(p. 263)*:
 

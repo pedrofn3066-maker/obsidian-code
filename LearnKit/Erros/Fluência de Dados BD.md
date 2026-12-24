@@ -188,3 +188,15 @@ O | (C) aplicar um CROSS JOIN entre a tabela de pagamentos e a de órgãos. |
 O | (D) criar um CURSOR para iterar sobre cada linha da tabela. |
 O | (E) utilizar a função DATEDIFF dentro de um WHERE simples. |
 I | Você marcou A; gabarito B. A **CTE** (cláusula `WITH`) dá nome a um resultado temporário, definido antes da consulta principal e usado nela como tabela. **(A)** a view é objeto salvo no banco; a CTE só existe enquanto a consulta roda. **(C)** o CROSS JOIN combina todas as linhas e não calcula média. **(D)** o cursor percorre linha a linha. **(E)** DATEDIFF calcula diferença entre datas. Fonte: cofre `MATERIAS/P2 - Fluência de Dados BD.md:1593` · o TEC não publicou comentário. [[P2 - Fluência de Dados BD#CTE (WITH) e window functions]] |
+
+T | 24/12 10:55 · coluna <> NULL não traz nenhuma linha |
+MCQ | A tabela servidores tem 10 linhas, e em 3 delas o campo salario é nulo. Considere:
+I. o valor de SELECT COUNT(*) FROM servidores;
+II. o valor de SELECT COUNT(salario) FROM servidores;
+III. o número de linhas de SELECT * FROM servidores WHERE salario <> NULL. Os resultados são, respectivamente: |
+A | (C) 10, 7 e 0. |
+O | (A) 10, 10 e 7. |
+O | (B) 10, 7 e 7. |
+O | (D) 7, 7 e 0. |
+O | (E) 10, 10 e 0. |
+I | Você marcou B; gabarito C. Causa: chute. NULL quer dizer valor desconhecido. Perguntar se 5.000 é diferente de um desconhecido não dá verdadeiro nem falso: dá UNKNOWN. O WHERE só deixa passar o que é verdadeiro, então nenhuma linha sai: 0. A B erra ao ler <> NULL como "preenchido". Para as 7 linhas preenchidas, use IS NOT NULL. Fonte: MATERIAS/P2 - Fluência de Dados BD.md:1427, :1457 e :1641 · FGV 2025, SEFAZ-PR (caderno TEC, Q10). [[P2 - Fluência de Dados BD#NULL e lógica de três valores]] |

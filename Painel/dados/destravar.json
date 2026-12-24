@@ -850,5 +850,80 @@
    ],
    "fonte": "P2 - Legislação Aduaneira:151-153 e a lupa \"modelo antigo × Novo Processo\" do mesmo heading (PDF, p. 6 e 10)"
   }
+ },
+ {
+  "nota": "P2 - Comércio Internacional",
+  "heading": "Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause",
+  "dia": "2026-12-24",
+  "n": 5,
+  "formato": "confronto",
+  "motivo": "o mesmo ponto caiu 3 vezes (carta de crédito é autônoma em relação ao contrato de compra e venda; banco paga contra documentos conformes)",
+  "endereco": "Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause",
+  "min": 3,
+  "conteudo": {
+   "logica": "Seus erros têm a mesma raiz: olhar para os documentos ou para a briga, em vez de perguntar ==o que o banco prometeu==.\n\n1. **Vendedor e comprador estão longe e não confiam um no outro.** O exportador teme embarcar e não receber; o importador teme pagar e não ter os documentos.\n2. **Na cobrança, o banco só entra como cobrador.** Ele segura os documentos para pressionar o importador, mas não promete nada com dinheiro próprio. O aceite obriga o ==importador==, não o banco.\n3. **Na carta de crédito, o banco dá a própria palavra.** Nasce uma segunda obrigação, ==do banco com o exportador==, ao lado da compra e venda.\n4. **Por isso ela é autônoma.** Se qualquer reclamação do importador travasse o pagamento, a promessa do banco não valeria nada, e o exportador voltaria ao risco do passo 1.\n5. **E por isso o banco olha papel, não mercadoria.** Ele prometeu pagar contra ==documentos conformes==; não participou da venda nem inspeciona a carga.\n6. **A briga continua, mas em outro lugar.** O importador discute o defeito com o exportador, pelo contrato de compra e venda.\n\n*O porquê é leitura didática; os papéis, a autonomia e a formalidade documental são da nota.*",
+   "exemplo": "A vinícola gaúcha Vale Alto vende dois lotes a uma rede chilena. No **lote 1**, usa cobrança a prazo: a rede aceita a cambial, retira os documentos e não paga no vencimento. O banco não deve nada; a Vale Alto terá de cobrar a rede. No **lote 2**, usa carta de crédito: a rede diz que o vinho chegou avinagrado e pede ao banco emitente que não pague. Os documentos estão conformes, então o banco **paga**. A rede que discuta o vinho com a vinícola.",
+   "bizu": [
+    "Primeira pergunta sempre: **o banco prometeu?** Cobrança, não. Carta de crédito, sim.",
+    "**Aceite obriga quem aceitou**, o importador. Nunca o banco.",
+    "**Banco lê papel, não abre caixa.** Documento conforme, paga.",
+    "Briga da compra e venda **fica na compra e venda**.",
+    "**Emitente e confirmador pagam.** O confirmador não espera o emitente falhar."
+   ],
+   "confronto": {
+    "colunas": [
+     "Pergunta",
+     "Cobrança documentária",
+     "Carta de crédito"
+    ],
+    "linhas": [
+     [
+      "O banco prometeu pagar?",
+      "**Não.** É mero cobrador",
+      "**Sim.** O emitente, desde a emissão; o confirmador, se houver"
+     ],
+     [
+      "Quem é o cliente do banco?",
+      "O **exportador**, que manda cobrar",
+      "O **importador**, que pede a emissão"
+     ],
+     [
+      "Para que servem os documentos?",
+      "São **retidos** até o importador pagar (à vista) ou aceitar a cambial (a prazo)",
+      "Conformes, **fazem o banco pagar** ao exportador"
+     ],
+     [
+      "O importador não paga. E agora?",
+      "O prejuízo é do **exportador**, mesmo que tenha havido aceite",
+      "O exportador recebe do **banco**, que assume o risco do importador"
+     ],
+     [
+      "Há briga sobre a mercadoria. E agora?",
+      "O banco não garante nada, com ou sem briga",
+      "O banco **paga**: a carta não depende da compra e venda"
+     ],
+     [
+      "Segurança e custo",
+      "Menos segura para o exportador, mais barata",
+      "Mais segura, mais cara"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Na cobrança a prazo, o importador aceitou a cambial e não pagou. O banco responde? Por quê?",
+     "r": "Não. O banco é mero cobrador; o aceite obriga só o importador."
+    },
+    {
+     "p": "O importador prova que a mercadoria veio com defeito e pede ao banco emitente que segure o pagamento. Os documentos estão conformes. O que o banco faz?",
+     "r": "Paga. A carta é independente da compra e venda, e o banco examina documentos, não mercadoria."
+    },
+    {
+     "p": "Quem é o cliente do banco em cada modalidade?",
+     "r": "Na cobrança, o exportador; na carta de crédito, o importador."
+    }
+   ],
+   "fonte": "P2 - Comércio Internacional:3584-3589, 3596-3597, 3606-3621 e 3633"
+  }
  }
 ]
