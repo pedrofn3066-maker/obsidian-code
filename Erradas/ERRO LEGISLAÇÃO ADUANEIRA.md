@@ -19,6 +19,104 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 24/12
+
+> [!calendar]- 📅 24/12/2026 (3 dúvidas · clique para expandir)
+> > [!question]- 24/12 00:10 · Legislação Aduaneira · Treino de fontes do Direito Aduaneiro pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — o RA consolida as leis esparsas, não as revoga
+> > Ao defender um cliente autuado, um advogado discute a natureza do Regulamento Aduaneiro (Decreto 6.759/2009). Está **correta** a tese de que o Regulamento:
+> >
+> > (A) introduz as normas primárias do sistema aduaneiro brasileiro.
+> > (B) tem força de lei complementar, por tratar de tributos.
+> > (C) esgota a legislação aduaneira, o que impede instruções normativas sobre o tema.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">revogou as leis esparsas ao reunir seu conteúdo em um só texto.</mark>
+> > (E) <mark style="background:#affad1">é norma infralegal, que consolida e disciplina leis esparsas.</mark>
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O Regulamento Aduaneiro é um decreto: está ==abaixo da lei==. Ele reúne e disciplina o que as leis esparsas já dizem, e elas continuam em vigor. **(D)** troca consolidar por revogar; um decreto não revoga lei.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | O RA faz | O RA não faz |
+> > > | --- | --- |
+> > > | consolida e disciplina leis esparsas | revogar essas leis |
+> > > | detalha a aplicação | criar norma primária |
+> > > | convive com as INs da RFB | esgotar a legislação aduaneira |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: o mesmo ponto caiu em 15/12. Reunir em um só texto não é substituir as leis.
+> >
+> > > [!tip] 💡 Macete
+> > > Decreto arruma a estante; não joga os livros fora.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:46` · PDF p. 30-31 e 33
+>
+> > [!question]- 24/12 00:10 · Legislação Aduaneira · Treino de regimes aduaneiros pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — regime especial mira a mercadoria; área especial mira o lugar
+> > O que distingue os regimes aduaneiros **especiais** dos **aplicados em áreas especiais** é que:
+> >
+> > (A) <mark style="background:#affad1">os primeiros se dirigem a mercadorias; os segundos, a cidades ou áreas delimitadas por lei.</mark>
+> > (B) os primeiros dispensam tributos federais e estaduais; os segundos, só os federais.
+> > (C) os primeiros alcançam produtos importados; os segundos beneficiam só pessoas jurídicas.
+> > (D) os primeiros são incentivos fiscais; os segundos, apenas benefícios fiscais.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">os primeiros têm só incentivos federais; os segundos visam às condições de vida dos povos.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > O regime especial olha a ==mercadoria==, que entra com a exigibilidade do tributo suspensa. O regime em área especial olha o ==lugar==: uma área delimitada do território, para o desenvolvimento regional. **(E)** parece certa porque lembra o desenvolvimento regional, mas troca o critério de distinção, que é mercadoria × área.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Regime | Mira | Exemplos |
+> > > | --- | --- | --- |
+> > > | Especial | mercadoria | admissão temporária, drawback |
+> > > | Área especial | lugar delimitado | ZFM, ZPE, ALC |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A finalidade (desenvolver a região) aparece no lugar do critério (área delimitada).
+> >
+> > > [!tip] 💡 Macete
+> > > Especial = o quê; área especial = onde.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:3564` · PDF p. 4-5 · FGV, RFB 2023
+>
+> > [!question]- 24/12 00:10 · Legislação Aduaneira · Treino de comercial exportadora e Reintegra pela /slot S6 (estilo FGV, item ilustrativo, sem lastro de prova) — o Reintegra é de quem vende à trading, e a venda se equipara à exportação
+> > A indústria Alfa vende manufaturados à comercial exportadora Beta e os remete **diretamente para embarque**, por conta e ordem de Beta. Considere atendidos os demais requisitos legais e analise as afirmativas.
+> > I. A venda é equiparada à exportação, e Alfa recebe os benefícios fiscais correspondentes.
+> > II. O Reintegra dessa operação cabe a Beta, que promove a saída da mercadoria do País.
+> > III. O crédito do Reintegra pode ser compensado com tributos ou ressarcido em espécie.
+> > Está correto o que se afirma em:
+> >
+> > (A) I, apenas.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">II, apenas.</mark>
+> > (C) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (D) II e III, apenas.
+> > (E) I, II e III.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O benefício fica com ==quem produz==. A venda de Alfa para a trading, com remessa direta para embarque, já é tratada como exportação (I certa). Por isso o Reintegra é de ==Alfa==, e não de Beta (II errada). O crédito pode ser compensado ou devolvido em dinheiro (III certa). **(B)** entrega o benefício a quem só embarca a mercadoria.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Ponto | Produtor (Alfa) | Trading (Beta) |
+> > > | --- | --- | --- |
+> > > | Benefícios da exportação na venda | sim | — |
+> > > | Reintegra | sim | não |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > A banca dá o Reintegra a quem promove a saída física da mercadoria.
+> >
+> > > [!tip] 💡 Macete
+> > > Reintegra segue a fábrica, não o navio.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Aduaneira.md:3305` e `MATERIAS/P2 - Legislação Aduaneira.md:3308` · PDF p. 206-207 e 209-211
+
 ### 23/12
 
 > [!calendar]- 📅 23/12/2026 (4 dúvidas · clique para expandir)

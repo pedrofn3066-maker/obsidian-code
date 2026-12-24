@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P1"
 situacao: acertou depois
 volta_em: 2026-12-21
-erros_heading: 1
+erros_heading: 3
 ---
 # armazenagem é atividade de apoio, não primária
 

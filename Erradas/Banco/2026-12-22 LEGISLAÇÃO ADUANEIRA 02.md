@@ -18,9 +18,9 @@ conf: "?"
 causa: "chute"
 nivel: "intermediário"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-23
-erros_heading: 2
+situacao: acertou depois
+volta_em: 2026-12-28
+erros_heading: 3
 ---
 # 3% é pelo porte, com ou sem Simples
 

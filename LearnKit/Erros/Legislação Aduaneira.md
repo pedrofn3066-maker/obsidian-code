@@ -1,6 +1,6 @@
 # Erros · Legislação Aduaneira
 
-Gerado por `python3 PY/learnkit-erros.py` em 23/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 24/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-546904618
 T | 08/12 09:58 · DI e LI ainda convivem com DUIMP; exportação já unificada na DU-E |
@@ -40,16 +40,6 @@ O | (B) o prazo é de 90 dias, prorrogável sucessivamente enquanto houver compr
 O | (C) o prazo é de 90 dias contados do registro da declaração de importação, prorrogável uma vez. |
 O | (E) o prazo é de 90 dias, e abastecer embarcação estrangeira em viagem internacional vale como exportação para extinguir o regime. |
 I | Você marcou C; gabarito D. Causa: não sabia. O REPEX dura 90 dias, prorrogável uma única vez por igual período, e o relógio começa no desembaraço aduaneiro de admissão, não no registro da declaração. A C acertou o prazo e a prorrogação, mas trocou o termo inicial. Repare que a regra dos acréscimos no prazo descumprido conta do registro da admissão (art. 468, § 3º): é aí que mora a confusão. Fonte: MATERIAS/P2 - Legislação Aduaneira.md:4738 e 4748 · RA, art. 466. [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
-
-^learnkit-875084896
-T | 15/12 11:19 · receita de exportação é imune à COFINS |
-MCQ | Empresa brasileira exporta máquinas industriais e recebe a respectiva receita. Entre os tributos abaixo, pode incidir sobre a operação |
-A | (B) o IE. |
-O | (A) o IPI. |
-O | (C) o ICMS. |
-O | (D) a COFINS sobre a receita de exportação. |
-O | (E) a CBS. |
-I | Você marcou D; gabarito B. O Brasil evita exportar tributo: na saída, só cabe o IE, feito para regular a exportação. O resto é **imunidade**. **(D)** esquece que as contribuições sociais não incidem sobre receitas de exportação (CF, art. 149, § 2º, I). Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:743`. [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]] |
 
 ^learnkit-179916531
 T | 15/12 11:19 · a Receita não tem discricionariedade sobre imunidade |
@@ -125,16 +115,6 @@ O | (D) R$ 800. |
 O | (E) R$ 905. |
 I | Você marcou D; gabarito B. Causa: chute. O piso impede exportar por preço artificialmente baixo. Soma-se custo e tributos (700 + 100 = 800) e aplica-se a margem de 15% **sobre a soma**: 800 × 1,15 = R$ 920. **(D)** parou em R$ 800, sem a margem. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:1473` e `:1486` (art. 214, § 2º). [[P2 - Legislação Aduaneira#Imposto de Exportação (RA, arts. 212 a 217)]] |
 
-^learnkit-692104577
-T | 16/12 10:01 · receita de exportação é imune à COFINS; só o IE pode incidir |
-MCQ | Uma indústria exporta diretamente máquinas de sua fabricação. Quanto aos tributos sobre essa operação e a receita dela, é correto afirmar que |
-A | (B) o IE pode incidir, e a COFINS não. |
-O | (A) a COFINS incide, e o IPI não. |
-O | (C) o ICMS incide, e o IE não. |
-O | (D) o IBS e a CBS incidem, e o ICMS não. |
-O | (E) o IE e a COFINS são afastados por imunidade. |
-I | Você marcou A; gabarito B. O país não exporta tributo: na saída, só o Imposto de Exportação pode incidir. As contribuições sociais sobre a receita de exportação são imunes, e a COFINS é uma delas. **(A)** acerta o IPI e esquece que a imunidade também alcança a COFINS. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:743`. [[P2 - Legislação Aduaneira#Tributação do comércio exterior e princípios (CF)]] |
-
 T | 16/12 17:38 · o prazo começa no desembaraço, não no registro |
 MCQ | Uma empresa habilitada registrou a declaração de admissão de óleo combustível no REPEX em 2 de março. O desembaraço aduaneiro de admissão ocorreu em 10 de março. O prazo de vigência do regime é de |
 A | (D) 90 dias, contados de 10 de março, prorrogável uma única vez por igual período. |
@@ -193,15 +173,6 @@ O | (D) o depositário, no extravio de mercadoria em armazém. |
 O | (E) o beneficiário do entreposto aduaneiro, ao receber a mercadoria para armazenar. |
 I | Você marcou B; gabarito C. Causa: chute. O II tem só três contribuintes: o importador, o destinatário de remessa postal indicado pelo remetente e o adquirente de mercadoria entrepostada. O encomendante predeterminado é responsável solidário, não contribuinte; transportador e depositário são responsáveis; o beneficiário do entreposto não é contribuinte, quem é contribuinte é o adquirente. Fonte: P2 - Legislação Aduaneira.md:1032-1035 (RA, arts. 104 a 106). [[P2 - Legislação Aduaneira#II: sujeitos e mercadoria não identificada]] |
 
-T | 22/12 12:24 · 3% é pelo porte, com ou sem Simples |
-MCQ | Uma indústria enquadrada como EPP, não optante pelo Simples Nacional, exporta manufaturado de fabricação própria e cumpre os requisitos do Reintegra. Pelas regras hoje em vigor, **é correto afirmar que** ela apura crédito de |
-A | (B) 3%, com uso por compensação ou por ressarcimento em espécie. |
-O | (A) 0,1%, pois o percentual de 3% exige a opção pelo Simples Nacional. |
-O | (C) 3%, com uso exclusivamente por compensação. |
-O | (D) 0,1%, com uso exclusivamente por ressarcimento em espécie. |
-O | (E) 3%, desde que exporte por comercial exportadora, que será a titular do crédito. |
-I | Você marcou A; gabarito B. Causa: chute. O percentual do Reintegra depende do porte: MEI, ME e EPP têm 3%, optantes ou não do Simples. O uso é por compensação ou ressarcimento em espécie. **(A)** cria uma condição que não existe: a opção pelo Simples. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:3284` e `:3330` · PDF, p. 209–211. [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]] |
-
 T | 22/12 12:24 · prazo conta do desembaraço de admissão, não do registro |
 MCQ | Sobre o REPEX, julgue as afirmativas como verdadeiras (V) ou falsas (F).
 ( ) O prazo de vigência é de noventa dias, prorrogável uma única vez por igual período.
@@ -231,16 +202,6 @@ O | (C) Alterações no imposto de importação só produzem efeitos no ano fisc
 O | (D) Os produtos de baixo valor agregado (abaixo de US$ 50,00) enviados por pessoas jurídicas têm isenção do imposto de importação. |
 I | Você marcou A; gabarito B. São isentas as importações realizadas pela União (**RA, art. 136, I, "a"**), da qual as Forças Armadas fazem parte. **(A)** a União não pode instituir tributo que não seja uniforme no território nacional (CF, art. 151, I), salvo incentivos para o equilíbrio entre as regiões; se a região for a de origem da mercadoria, vale a nação mais favorecida. **(C)** o II é exceção à anterioridade. **(D)** o baixo valor, em remessa de pessoa jurídica, não dava isenção. Fonte: cofre `MATERIAS/P2 - Legislação Aduaneira.md:2506` · comentário do TEC · CF, art. 151, I. [[P2 - Legislação Aduaneira#II: isenções, reduções e ex-tarifários]] |
 
-T | 23/12 · Momento do fato gerador do II: registro da DI, não o desembaraço |
-MCQ | Nos termos do Art. 1º do Decreto-Lei nº 37/1966, o Imposto de Importação incide sobre mercadoria estrangeira e tem como fato gerador sua entrada no território nacional.
-Dada, porém, a dificuldade de se estabelecer o momento exato em que a mercadoria cruza a linha divisória do território nacional, para fins de lançamento considera-se ocorrido o fato gerador do imposto |
-A | (B) a data do registro da Declaração de Importação no Sistema integrado de Comércio Exterior (Siscomex). |
-O | (A) o momento em que o importador ingressa no Siscomex com o pedido de licenciamento para importar. |
-O | (C) a data do desembaraço Aduaneiro, visto que só nesse momento a mercadoria é disponibilizada ao importador. |
-O | (D) somente quando o importador recebe a mercadoria desembaraçada pelo Auditor-Fiscal da Receita Federal do Brasil. |
-O | (E) o momento em que é concedido o licenciamento da importação, quando também serão pagos os tributos devidos. |
-I | Você marcou C; gabarito B. Para o cálculo, no despacho para consumo, o fato gerador do II ocorre na data do registro da DI (**RA, art. 73, I**). **(C)** o desembaraço é o fato gerador do IPI na importação (RA, art. 238). **(A)** e **(E)** o licenciamento é controle administrativo. **(D)** a entrega vem depois do desembaraço. Fonte: cofre `MATERIAS/P2 - Legislação Aduaneira.md:2057` · comentário do TEC. [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] |
-
 T | 23/12 11:55 · prazo conta do desembaraço; o registro só serve para calcular os tributos do descumprimento |
 MCQ | A Petrosul importou petróleo bruto sob o REPEX. A Agrosul emitiu documento fiscal eletrônico de exportação de grãos e, passados 200 dias, não comprovou a operação. Não há prazo maior previsto em regulamento. Assinale a afirmativa **correta**. |
 A | (D) A operação da Agrosul é considerada onerosa, e o IBS e a CBS são exigidos dela, com acréscimos. |
@@ -249,3 +210,34 @@ O | (B) A Petrosul comprova a exportação ao abastecer navio estrangeiro com o 
 O | (C) O IBS e a CBS da operação da Agrosul são exigidos do adquirente no exterior. |
 O | (E) A Agrosul mantém a imunidade e responde apenas por multa pela falta de comprovação. |
 I | Você marcou D (acerto com motivo errado); gabarito D. Causa: não sabia. A letra estava certa, mas o motivo dado sobre o REPEX não. O prazo do regime (90 dias, prorrogável uma vez) conta do desembaraço de admissão. A data do registro da declaração só aparece se o prazo for descumprido, para determinar os tributos exigidos. Fonte: P2 - Legislação Aduaneira:4939-4940 (RA, arts. 466 e 468, § 3º); P2 - Reforma Tributária:3491 (LC 214/2025, art. 81-A). [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] |
+
+T | 24/12 00:10 · o RA consolida as leis esparsas, não as revoga |
+MCQ | Ao defender um cliente autuado, um advogado discute a natureza do Regulamento Aduaneiro (Decreto 6.759/2009). Está **correta** a tese de que o Regulamento: |
+A | (E) é norma infralegal, que consolida e disciplina leis esparsas. |
+O | (A) introduz as normas primárias do sistema aduaneiro brasileiro. |
+O | (B) tem força de lei complementar, por tratar de tributos. |
+O | (C) esgota a legislação aduaneira, o que impede instruções normativas sobre o tema. |
+O | (D) revogou as leis esparsas ao reunir seu conteúdo em um só texto. |
+I | Você marcou D; gabarito E. Causa: ilusão de saber. O Regulamento Aduaneiro é um decreto: está abaixo da lei. Ele reúne e disciplina o que as leis esparsas já dizem, e elas continuam em vigor. **(D)** troca consolidar por revogar; um decreto não revoga lei. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:46` · PDF p. 30-31 e 33. [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]] |
+
+T | 24/12 00:10 · o Reintegra é de quem vende à trading, e a venda se equipara à exportação |
+MCQ | A indústria Alfa vende manufaturados à comercial exportadora Beta e os remete **diretamente para embarque**, por conta e ordem de Beta. Considere atendidos os demais requisitos legais e analise as afirmativas.
+I. A venda é equiparada à exportação, e Alfa recebe os benefícios fiscais correspondentes.
+II. O Reintegra dessa operação cabe a Beta, que promove a saída da mercadoria do País.
+III. O crédito do Reintegra pode ser compensado com tributos ou ressarcido em espécie.
+Está correto o que se afirma em: |
+A | (C) I e III, apenas. |
+O | (A) I, apenas. |
+O | (B) II, apenas. |
+O | (D) II e III, apenas. |
+O | (E) I, II e III. |
+I | Você marcou B; gabarito C. Causa: não sabia. O benefício fica com quem produz. A venda de Alfa para a trading, com remessa direta para embarque, já é tratada como exportação (I certa). Por isso o Reintegra é de Alfa, e não de Beta (II errada). O crédito pode ser compensado ou devolvido em dinheiro (III certa). **(B)** entrega o benefício a quem só embarca a mercadoria. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:3305` e `MATERIAS/P2 - Legislação Aduaneira.md:3308` · PDF p. 206-207 e 209-211. [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]] |
+
+T | 24/12 00:10 · regime especial mira a mercadoria; área especial mira o lugar |
+MCQ | O que distingue os regimes aduaneiros **especiais** dos **aplicados em áreas especiais** é que: |
+A | (A) os primeiros se dirigem a mercadorias; os segundos, a cidades ou áreas delimitadas por lei. |
+O | (B) os primeiros dispensam tributos federais e estaduais; os segundos, só os federais. |
+O | (C) os primeiros alcançam produtos importados; os segundos beneficiam só pessoas jurídicas. |
+O | (D) os primeiros são incentivos fiscais; os segundos, apenas benefícios fiscais. |
+O | (E) os primeiros têm só incentivos federais; os segundos visam às condições de vida dos povos. |
+I | Você marcou E; gabarito A. Causa: não sabia. O regime especial olha a mercadoria, que entra com a exigibilidade do tributo suspensa. O regime em área especial olha o lugar: uma área delimitada do território, para o desenvolvimento regional. **(E)** parece certa porque lembra o desenvolvimento regional, mas troca o critério de distinção, que é mercadoria × área. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:3564` · PDF p. 4-5 · FGV, RFB 2023. [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)]] |

@@ -1,6 +1,6 @@
 # Erros · Comércio Internacional
 
-Gerado por `python3 PY/learnkit-erros.py` em 23/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 24/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-746524850
 T | 11/12 17:49 · diferenças + economias de escala |
@@ -231,15 +231,6 @@ O | (D) exige prova da intenção do exportador de dominar o mercado. |
 O | (E) é proibido em si, como prática desleal, independentemente dos efeitos. |
 I | Você marcou E; gabarito C. Causa: não sabia. Dumping é exportar a preço inferior ao valor normal, inclusive sob drawback (Decreto 8.058/2013, art. 7º). **(E)** erra porque ele não é proibido em si: só é condenável com dano e nexo causal. Fonte: `MATERIAS/P2 - Comércio Internacional.md:1241` e `:1245` · Decreto 8.058/2013, art. 7º. [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] |
 
-T | 21/12 22:49 · acima de 2 dias úteis é câmbio futuro; taxa na contratação, IOF na liquidação |
-MCQ | Uma empresa contrata hoje a compra de dólares para pagar uma importação, com liquidação em cinco dias úteis. Nessa operação: |
-A | (E) o câmbio é futuro, a taxa é definida na contratação e o IOF é devido na liquidação. |
-O | (A) o câmbio é pronto, e a taxa é definida na contratação. |
-O | (B) o câmbio é pronto, e o IOF é devido na contratação. |
-O | (C) o câmbio é futuro, e a taxa só é definida na liquidação. |
-O | (D) o câmbio é futuro, e o IOF é devido na contratação. |
-I | Você marcou B; gabarito E. Causa: não sabia. Cinco dias úteis passam de 2 dias úteis: câmbio futuro. A taxa é travada na **contratação**; o IOF é devido na liquidação (RIOF, art. 11, parágrafo único). **(B)** erra os dois pontos. Fonte: `MATERIAS/P2 - Comércio Internacional.md:2211` e `:2219` · Decreto 6.306/2007, art. 11, parágrafo único. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
-
 T | 21/12 22:49 · critério objetivo e automático tira a especificidade; meta de exportação torna o subsídio proibido e específico |
 MCQ | Segundo o Decreto 10.839/2021, **não** é específico o subsídio concedido: |
 A | (C) a toda empresa com até cem empregados, de forma automática e por critério objetivo previsto em lei. |
@@ -302,3 +293,66 @@ O | (B) pode ir diretamente ao TPR, desde que discuta apenas questões de direit
 O | (C) não pode ir diretamente ao TPR e precisa antes submeter o caso ao Grupo Mercado Comum. |
 O | (D) não pode ir diretamente ao TPR nem acionar o Tribunal Arbitral Ad Hoc sem a concordância do Paraguai. |
 I | Você marcou A; gabarito E. Causa: desatenção. O acesso direto ao TPR pula o Tribunal Ad Hoc e suprime uma instância, por isso pede acordo expresso das partes. O Paraguai discordou, então o atalho está fechado. O que a Argentina faz **sozinha** é acionar o Tribunal Ad Hoc. **(A)** dá ao atalho a regra do TAH e do recurso de revisão, que são unilaterais. Fonte: `MATERIAS/P2 - Comércio Internacional.md:1207` · PDF p. 80–81 (Protocolo de Olivos). [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |
+
+T | 23/12 23:24 · venda de moeda estrangeira pelo BACEN = taxa de cobertura, não repasse |
+MCQ | Para conter a alta do dólar, o Banco Central negocia moeda estrangeira com os bancos. A operação adequada e a taxa correspondente são |
+A | (A) venda de moeda estrangeira, taxa de cobertura. |
+O | (B) venda de moeda estrangeira, taxa de repasse. |
+O | (C) compra de moeda estrangeira, taxa de cobertura. |
+O | (D) compra de moeda estrangeira, taxa de repasse. |
+O | (E) venda de moeda estrangeira, taxa primária. |
+I | Você marcou B; gabarito A. Para segurar o dólar, o BACEN aumenta a oferta, ou seja, vende. Quando ele vende aos bancos, a taxa é de cobertura; quando compra deles, é de repasse. A B acertou a operação e trocou o nome da taxa. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:3376 e :3385. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
+
+T | 23/12 23:24 · dobrar o giro com vendas constantes = metade do estoque médio |
+MCQ | Uma distribuidora gira seu estoque 10 vezes por ano e quer passar a 20 vezes. As vendas anuais permanecerão constantes. Para isso, a empresa deve |
+A | (B) reduzir o estoque médio à metade. |
+O | (A) dobrar o estoque médio. |
+O | (C) reduzir o estoque médio a um quarto. |
+O | (D) manter o estoque médio e reduzir o número de pedidos. |
+O | (E) quadruplicar o estoque médio. |
+I | Você marcou C; gabarito B. Causa: chute. Giro é quantas vezes o estoque médio cabe nas vendas do período: TGE = consumido ÷ estoque médio. Com vendas constantes, giro e estoque médio são inversamente proporcionais: dobrou um, o outro cai à metade. A C (um quarto) só valeria se o giro quadruplicasse. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:2804. [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]] |
+
+T | 23/12 23:24 · 3 fluxos (suprimentos, informações e capital) × 3 ciclos de Moura |
+MCQ | A logística integrada reúne três fluxos. São eles: |
+A | (B) suprimentos, informações e capital. |
+O | (A) suprimentos, desenvolvimento de produtos e capital. |
+O | (C) informações, transformação de produtos e distribuição. |
+O | (D) pedidos, estoques e transportes. |
+O | (E) aprovisionamento, apoio à produção e distribuição física. |
+I | Você marcou E; gabarito B. Causa: chute. Fluxo é o que corre pela cadeia: suprimentos, informações e capital. A E traz os 3 ciclos de Moura, que são etapas: abastecer, apoiar a produção e distribuir. A D traz as 3 atividades primárias de Ballou. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:2801 e :2803. [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]] |
+
+T | 23/12 23:24 · antidumping: aplicação discricionária e seletiva pela origem |
+MCQ | Uma investigação comprovou dumping, dano à indústria doméstica e nexo causal. Sobre o direito antidumping nesse caso, assinale a afirmativa correta. |
+A | (D) Sua aplicação continua a ser decisão discricionária. |
+O | (A) A indústria doméstica passa a ter direito subjetivo à sua aplicação. |
+O | (B) A autoridade competente fica obrigada a aplicá-lo. |
+O | (C) Ele alcança o produto similar de todas as origens. |
+O | (E) Ele tem natureza tributária, por incidir na importação. |
+I | Você marcou C; gabarito D. Causa: chute. Provar dumping, dano e nexo permite aplicar a medida, mas a aplicação continua facultativa: decisão discricionária da CAMEX. A e B dizem o mesmo por lados opostos (se a indústria tem direito, a autoridade é obrigada), e as duas caem juntas. A C é traço da salvaguarda: o antidumping só atinge a origem investigada. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:1400 e :1401. [[P2 - Comércio Internacional#Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)]] |
+
+T | 23/12 23:24 · laudo ex aequo et bono é obrigatório e não admite recurso de revisão ao TPR |
+MCQ | Por acordo das partes, um Tribunal Arbitral Ad Hoc do Mercosul decidiu uma controvérsia ex aequo et bono. Esse laudo |
+A | (E) é obrigatório e não admite recurso de revisão. |
+O | (A) admite recurso de revisão limitado a questões de direito. |
+O | (B) admite recurso de revisão sobre fatos e direito. |
+O | (C) é nulo, pois o tribunal só pode aplicar as fontes jurídicas do Mercosul. |
+O | (D) depende de homologação do Grupo Mercado Comum. |
+I | Você marcou A; gabarito E. Ex aequo et bono é julgar por equidade, e não pela regra jurídica. O recurso ao TPR só discute questão de direito; como o laudo por equidade não a tem, não cabe recurso de revisão. A A traz a regra geral dos laudos do Tribunal Ad Hoc, que aqui é afastada. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:1208. [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |
+
+T | 23/12 23:24 · reajuste periódico pelo governo = taxa flexível (crawling peg), não flutuante |
+MCQ | O governo de Beta reajusta a taxa de câmbio periodicamente, em pequenos intervalos. Essa taxa classifica-se como |
+A | (E) flexível. |
+O | (A) fixa. |
+O | (B) estável. |
+O | (C) flutuante. |
+O | (D) de flutuação suja. |
+I | Você marcou C; gabarito E. Causa: chute. A pergunta que separa é quem move a taxa. Na flexível (crawling peg), o governo a reajusta periodicamente, em pequenos intervalos. Na flutuante (C), quem move é a oferta e a procura; as duas variam, mas o motor é outro. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:3374. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
+
+T | 23/12 23:24 · alta da taxa no incerto = real desvalorizado, exportação mais competitiva |
+MCQ | A cotação no Brasil passou de US$ 1,00 = R$ 5,00 para US$ 1,00 = R$ 6,00. Mantidos os preços em reais, é correto afirmar que o real se |
+A | (D) desvalorizou, e as exportações ficaram mais competitivas. |
+O | (A) valorizou, e as importações ficaram mais baratas. |
+O | (B) desvalorizou, e as importações ficaram mais baratas. |
+O | (C) valorizou, e as exportações ficaram mais competitivas. |
+O | (E) desvalorizou, e as exportações ficaram menos competitivas. |
+I | Você marcou C; gabarito D. O Brasil usa a cotação do incerto: o número diz quantos reais custa 1 dólar. Se passou a custar mais reais, o real vale menos: desvalorizou. O produto em reais fica mais barato em dólares, e a exportação ganha competitividade. A C acertou o efeito na exportação e errou a causa. Fonte: cofre MATERIAS/P2 - Comércio Internacional.md:3368 e :3384. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |

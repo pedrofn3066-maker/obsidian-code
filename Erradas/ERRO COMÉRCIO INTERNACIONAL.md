@@ -20,7 +20,7 @@ tags:
 
 ### 23/12
 
-> [!calendar]- 📅 23/12/2026 (3 dúvidas · clique para expandir)
+> [!calendar]- 📅 23/12/2026 (10 dúvidas · clique para expandir)
 > > [!question]- 23/12 11:36 · Comércio Internacional · Treino de cobrança documentária × carta de crédito pela /revisao S1 (estilo FGV, item ilustrativo, sem lastro de prova) — na cobrança o banco não garante; na carta o emitente paga contra documentos
 > > Sobre as modalidades de pagamento internacional, assinale a afirmativa **correta**.
 > >
@@ -108,6 +108,169 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]
 > > > **Fonte:** `MATERIAS/P2 - Comércio Internacional.md:1207` · PDF p. 80–81 (Protocolo de Olivos)
+>
+> > [!question]- 23/12 23:24 · Comércio Internacional · Treino de logística integrada pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — dobrar o giro com vendas constantes = metade do estoque médio
+> > Uma distribuidora gira seu estoque 10 vezes por ano e quer passar a 20 vezes. As vendas anuais permanecerão constantes. Para isso, a empresa deve
+> >
+> > (A) dobrar o estoque médio.
+> > (B) <mark style="background:#affad1">reduzir o estoque médio à metade.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">reduzir o estoque médio a um quarto.</mark>
+> > (D) manter o estoque médio e reduzir o número de pedidos.
+> > (E) quadruplicar o estoque médio.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Giro é quantas vezes o estoque médio cabe nas vendas do período: ==TGE = consumido ÷ estoque médio==. Com vendas constantes, giro e estoque médio são inversamente proporcionais: dobrou um, o outro cai à <span class="g-num">metade</span>. A C (um quarto) só valeria se o giro quadruplicasse.
+> >
+> > > [!tip] 💡 Macete
+> > > O fator do giro é o divisor do estoque.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]
+> > > **Fonte:** cofre MATERIAS/P2 - Comércio Internacional.md:2804
+>
+> > [!question]- 23/12 23:24 · Comércio Internacional · Treino de mercado de câmbio pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — venda de moeda estrangeira pelo BACEN = taxa de cobertura, não repasse
+> > Para conter a alta do dólar, o Banco Central negocia moeda estrangeira com os bancos. A operação adequada e a taxa correspondente são
+> >
+> > (A) <mark style="background:#affad1">venda de moeda estrangeira, taxa de cobertura.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">venda de moeda estrangeira, taxa de repasse.</mark>
+> > (C) compra de moeda estrangeira, taxa de cobertura.
+> > (D) compra de moeda estrangeira, taxa de repasse.
+> > (E) venda de moeda estrangeira, taxa primária.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Para segurar o dólar, o BACEN aumenta a oferta, ou seja, vende. Quando ele ==vende aos bancos, a taxa é de cobertura==; quando compra deles, é de repasse. A B acertou a operação e trocou o nome da taxa.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Taxa | O que o BACEN faz | Efeito no mercado |
+> > > | --- | --- | --- |
+> > > | Repasse | compra moeda estrangeira dos bancos | retira dólares |
+> > > | Cobertura | vende moeda estrangeira aos bancos | injeta dólares |
+> >
+> > > [!tip] 💡 Macete
+> > > REpasse = BACEN REcebe; CObertura = BACEN CObre a falta.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]
+> > > **Fonte:** cofre MATERIAS/P2 - Comércio Internacional.md:3376 e :3385
+>
+> > [!question]- 23/12 23:24 · Comércio Internacional · Treino de mercado de câmbio pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — alta da taxa no incerto = real desvalorizado, exportação mais competitiva
+> > A cotação no Brasil passou de US$ 1,00 = R$ 5,00 para US$ 1,00 = R$ 6,00. Mantidos os preços em reais, é correto afirmar que o real se
+> >
+> > (A) valorizou, e as importações ficaram mais baratas.
+> > (B) desvalorizou, e as importações ficaram mais baratas.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">valorizou, e as exportações ficaram mais competitivas.</mark>
+> > (D) <mark style="background:#affad1">desvalorizou, e as exportações ficaram mais competitivas.</mark>
+> > (E) desvalorizou, e as exportações ficaram menos competitivas.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > O Brasil usa a cotação do incerto: o número diz quantos reais custa 1 dólar. Se passou a custar mais reais, ==o real vale menos: desvalorizou==. O produto em reais fica mais barato em dólares, e a exportação ganha competitividade. A C acertou o efeito na exportação e errou a causa.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Real valorizado e exportação favorecida nunca andam juntos por efeito do câmbio.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]
+> > > **Fonte:** cofre MATERIAS/P2 - Comércio Internacional.md:3368 e :3384
+>
+> > [!question]- 23/12 23:24 · Comércio Internacional · Treino de mercado de câmbio pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — reajuste periódico pelo governo = taxa flexível (crawling peg), não flutuante
+> > O governo de Beta reajusta a taxa de câmbio periodicamente, em pequenos intervalos. Essa taxa classifica-se como
+> >
+> > (A) fixa.
+> > (B) estável.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">flutuante.</mark>
+> > (D) de flutuação suja.
+> > (E) <mark style="background:#affad1">flexível.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > A pergunta que separa é quem move a taxa. Na ==flexível (crawling peg), o governo a reajusta periodicamente==, em pequenos intervalos. Na flutuante (C), quem move é a oferta e a procura; as duas variam, mas o motor é outro.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Taxa | Quem move |
+> > > | --- | --- |
+> > > | Fixa | governo a mantém invariável |
+> > > | Estável | fixa que oscila dentro de uma banda |
+> > > | Flexível (crawling peg) | governo reajusta periodicamente |
+> > > | Flutuante | oferta e procura |
+> > > | Flutuação suja (Brasil) | mercado, com intervenção do BACEN |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]
+> > > **Fonte:** cofre MATERIAS/P2 - Comércio Internacional.md:3374
+>
+> > [!question]- 23/12 23:24 · Comércio Internacional · Treino de Protocolo de Olivos pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — laudo ex aequo et bono é obrigatório e não admite recurso de revisão ao TPR
+> > Por acordo das partes, um Tribunal Arbitral Ad Hoc do Mercosul decidiu uma controvérsia ex aequo et bono. Esse laudo
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">admite recurso de revisão limitado a questões de direito.</mark>
+> > (B) admite recurso de revisão sobre fatos e direito.
+> > (C) é nulo, pois o tribunal só pode aplicar as fontes jurídicas do Mercosul.
+> > (D) depende de homologação do Grupo Mercado Comum.
+> > (E) <mark style="background:#affad1">é obrigatório e não admite recurso de revisão.</mark>
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > Ex aequo et bono é julgar por equidade, e não pela regra jurídica. O recurso ao TPR só discute questão de direito; como o laudo por equidade não a tem, ==não cabe recurso de revisão==. A A traz a regra geral dos laudos do Tribunal Ad Hoc, que aqui é afastada.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Reincidência: errado em 18, 20 e 21/12. A banca oferece a regra geral (recurso limitado ao direito) no caso da exceção.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]
+> > > **Fonte:** cofre MATERIAS/P2 - Comércio Internacional.md:1208
+>
+> > [!question]- 23/12 23:24 · Comércio Internacional · Treino de práticas desleais × defesa comercial pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — antidumping: aplicação discricionária e seletiva pela origem
+> > Uma investigação comprovou dumping, dano à indústria doméstica e nexo causal. Sobre o direito antidumping nesse caso, assinale a afirmativa correta.
+> >
+> > (A) A indústria doméstica passa a ter direito subjetivo à sua aplicação.
+> > (B) A autoridade competente fica obrigada a aplicá-lo.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">Ele alcança o produto similar de todas as origens.</mark>
+> > (D) <mark style="background:#affad1">Sua aplicação continua a ser decisão discricionária.</mark>
+> > (E) Ele tem natureza tributária, por incidir na importação.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 D
+> >
+> > > [!success] ✅ Resposta — D
+> > > Provar dumping, dano e nexo permite aplicar a medida, mas ==a aplicação continua facultativa: decisão discricionária da CAMEX==. A e B dizem o mesmo por lados opostos (se a indústria tem direito, a autoridade é obrigada), e as duas caem juntas. A C é traço da salvaguarda: o antidumping só atinge a <span class="g-cond">origem investigada</span>.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Duas alternativas que dizem a mesma coisa se eliminam juntas.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)]]
+> > > **Fonte:** cofre MATERIAS/P2 - Comércio Internacional.md:1400 e :1401
+>
+> > [!question]- 23/12 23:24 · Comércio Internacional · Treino de logística integrada pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — 3 fluxos (suprimentos, informações e capital) × 3 ciclos de Moura
+> > A logística integrada reúne três fluxos. São eles:
+> >
+> > (A) suprimentos, desenvolvimento de produtos e capital.
+> > (B) <mark style="background:#affad1">suprimentos, informações e capital.</mark>
+> > (C) informações, transformação de produtos e distribuição.
+> > (D) pedidos, estoques e transportes.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">aprovisionamento, apoio à produção e distribuição física.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Fluxo é o que corre pela cadeia: ==suprimentos, informações e capital==. A E traz os 3 ciclos de Moura, que são etapas: abastecer, apoiar a produção e distribuir. A D traz as 3 atividades primárias de Ballou.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Trio | Itens |
+> > > | --- | --- |
+> > > | 3 fluxos | suprimentos, informações, capital |
+> > > | 3 ciclos (Moura) | aprovisionamento, apoio à produção, distribuição física |
+> > > | 3 primárias (Ballou) | processamento de pedidos, manutenção de estoques, transporte |
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]]
+> > > **Fonte:** cofre MATERIAS/P2 - Comércio Internacional.md:2801 e :2803
 
 ### 22/12
 

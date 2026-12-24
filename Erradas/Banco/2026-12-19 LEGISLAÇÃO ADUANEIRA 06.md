@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P2"
 situacao: acertou depois
 volta_em: 2026-12-24
-erros_heading: 2
+erros_heading: 3
 ---
 # tributos normais; isenção só de AFRMM e CIDE
 

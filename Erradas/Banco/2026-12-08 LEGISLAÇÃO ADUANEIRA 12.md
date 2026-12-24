@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "P2"
 situacao: acertou depois
 volta_em: 2026-12-12
-erros_heading: 1
+erros_heading: 2
 ---
 # regra: até 1 ano, prorrogável até 5 anos; 90 dias é do REPEX
 

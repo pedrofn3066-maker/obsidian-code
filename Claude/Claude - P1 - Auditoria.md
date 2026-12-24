@@ -8,6 +8,15 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 23/12
+
+> [!question]- 23/12/2026 · P1 - Auditoria · 0150 lista só os participantes com documento escriturado, não todos os clientes e fornecedores (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> 0150 e 0200 são tabelas de apoio do Bloco 0. ==0150: só participantes de documentos escriturados. 0200: um código, um item.== Desconfie de todos e ainda que sem operação.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros]] — questão resolvida FCC 2026 SEFAZ-MT, Q52 (gabarito preliminar) · cofre MATERIAS/P1 - Auditoria.md:3219 (o Guia Prático não foi conferido)
+
 ### 22/12
 
 > [!question]- 22/12/2026 · P1 - Auditoria · custo do período pede analíticos e corte, não inspeção nem circularização (análise enxuta do lote P1 da /slot S2)

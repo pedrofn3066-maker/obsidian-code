@@ -30,6 +30,34 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 23/12
+
+> [!calendar]- 📅 23/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 23/12 23:24 · Auditoria · Treino de Guia Prático da EFD pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — 0150 lista só os participantes com documento escriturado, não todos os clientes e fornecedores
+> > Sobre a EFD-ICMS/IPI, analise as afirmativas a seguir.
+> > I. O Bloco H destina-se ao inventário físico.
+> > II. O registro 0150 relaciona todos os clientes e fornecedores do contribuinte, ainda que sem operação escriturada no período.
+> > III. O registro 0200 admite o mesmo código para itens distintos do mesmo grupo de mercadorias.
+> > Está correto apenas o que se afirma em
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">I e II.</mark>
+> > (B) II e III.
+> > (C) <mark style="background:#affad1">I.</mark>
+> > (D) I e III.
+> > (E) III.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O 0150 é a tabela de apoio dos documentos do arquivo: ==só entra o participante que aparece em documento escriturado==. Por isso o item II, que põe todos os clientes e fornecedores, é falso. O III também: cada código do 0200 identifica um único item. Sobra o I.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > O exagero está em «todos» e «ainda que sem operação».
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros]]
+> > > **Fonte:** questão resolvida FCC 2026 SEFAZ-MT, Q52 (gabarito preliminar) · cofre MATERIAS/P1 - Auditoria.md:3219 (o Guia Prático não foi conferido)
+
 ### 22/12
 
 > [!calendar]- 📅 22/12/2026 (13 dúvidas · clique para expandir)

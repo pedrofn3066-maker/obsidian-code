@@ -11,7 +11,7 @@ Gerado por `python3 PY/revisao-fila.py` em 23/12/2026 22:01. **Não edite à mã
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só as notas de MATERIAS/; RS, Santos e Bahia ficam de fora.
 
-**Hoje (23/12/2026):** 9 tópico(s) travado(s) · 3 ilusão(ões) de saber · 24 tópico(s) para reler · 12 para refazer · 35 por esquecimento · 634 conceito(s) voltam hoje · 197 dominado(s) vencem.
+**Hoje (23/12/2026):** 10 tópico(s) travado(s) · 3 ilusão(ões) de saber · 24 tópico(s) para reler · 12 para refazer · 35 por esquecimento · 634 conceito(s) voltam hoje · 197 dominado(s) vencem.
 
 ## 🧱 Travados (3 erros nas últimas 6 respostas) — destravar antes de mais questão
 
@@ -19,6 +19,7 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | --- | --- | --- | --- |
 | [[P2 - Legislação Aduaneira#REPEX (RA, arts. 463 a 470)]] | o mesmo ponto caiu 3 vezes (REPEX: prazo conta do desembaraço de admissão, não do registro da DI) | 2 | o confronto |
 | [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] | o mesmo ponto caiu 3 vezes (empresário é segurado obrigatório (CI); empresa contratante pode reter e recolher) | 2 | o confronto |
+| [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 2 | a lógica |
 | [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]] | o mesmo ponto caiu 2 vezes (cidades fronteiriças: ponto de fronteira para tráfego local e exclusivo de veículos matriculados nelas) | 2 | o confronto |
 | [[P2 - Direito Tributário#Compensação de prejuízos fiscais (arts. 579 a 586)]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 2 | a lógica |
 | [[P1 - Direito Constitucional#Efeitos das Decisões e Modulação Temporal]] | o mesmo ponto caiu 2 vezes (ADI: regra ex tunc com maioria absoluta (6 Ministros); 2/3 (8) só para modular) | 1 | o confronto |

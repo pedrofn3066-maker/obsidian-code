@@ -57,6 +57,77 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] — `MATERIAS/P2 - Comércio Internacional.md:1207` · PDF p. 80–81 (Protocolo de Olivos)
 
+> [!question]- 23/12/2026 · P2 - Comércio Internacional · dobrar o giro com vendas constantes = metade do estoque médio (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Giro = consumido ÷ estoque médio. Vendas constantes: ==giro ×2 → estoque ÷2; giro ×4 → estoque ÷4==. Teste com número: vende 1.000 e gira 10, estoque 100; para girar 20, estoque 50.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]] — cofre MATERIAS/P2 - Comércio Internacional.md:2804
+
+> [!question]- 23/12/2026 · P2 - Comércio Internacional · venda de moeda estrangeira pelo BACEN = taxa de cobertura, não repasse (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Olhe sempre do lado do BACEN: ==REpasse = REcebe (compra); CObertura = CObre a falta (vende)==. Dólar subindo: ele vende, então cobertura.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Taxa | O que o BACEN faz | Efeito no mercado |
+> > | --- | --- | --- |
+> > | Repasse | compra moeda estrangeira dos bancos | retira dólares |
+> > | Cobertura | vende moeda estrangeira aos bancos | injeta dólares |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] — cofre MATERIAS/P2 - Comércio Internacional.md:3376 e :3385
+
+> [!question]- 23/12/2026 · P2 - Comércio Internacional · alta da taxa no incerto = real desvalorizado, exportação mais competitiva (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Taxa no Brasil = preço do dólar em reais. ==Taxa sobe → real desvaloriza → exportação favorecida, importação encarecida.== Conta: produto de R$ 2.000 a R$ 5 custa US$ 400; a R$ 6, US$ 333,33.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] — cofre MATERIAS/P2 - Comércio Internacional.md:3368 e :3384
+
+> [!question]- 23/12/2026 · P2 - Comércio Internacional · reajuste periódico pelo governo = taxa flexível (crawling peg), não flutuante (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Quem move a taxa? ==Governo, aos poucos e periodicamente = flexível; mercado = flutuante; mercado com intervenção do BACEN = flutuação suja (Brasil)==; governo a mantém parada = fixa; fixa com banda = estável.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Taxa | Quem move |
+> > | --- | --- |
+> > | Fixa | governo a mantém invariável |
+> > | Estável | fixa que oscila dentro de uma banda |
+> > | Flexível (crawling peg) | governo reajusta periodicamente |
+> > | Flutuante | oferta e procura |
+> > | Flutuação suja (Brasil) | mercado, com intervenção do BACEN |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] — cofre MATERIAS/P2 - Comércio Internacional.md:3374
+
+> [!question]- 23/12/2026 · P2 - Comércio Internacional · laudo ex aequo et bono é obrigatório e não admite recurso de revisão ao TPR (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Recurso ao TPR = só questão de direito. ==Equidade não tem questão de direito → não há o que revisar → laudo final e obrigatório.== Viu ex aequo et bono, a porta do recurso fechou.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] — cofre MATERIAS/P2 - Comércio Internacional.md:1208
+
+> [!question]- 23/12/2026 · P2 - Comércio Internacional · antidumping: aplicação discricionária e seletiva pela origem (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Requisitos provados = ==pode aplicar, não deve==. Direito da indústria e obrigação da autoridade são a mesma ideia, ambas erradas. Todas as origens = salvaguarda; origem investigada = antidumping e compensatória.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)]] — cofre MATERIAS/P2 - Comércio Internacional.md:1400 e :1401
+
+> [!question]- 23/12/2026 · P2 - Comércio Internacional · 3 fluxos (suprimentos, informações e capital) × 3 ciclos de Moura (análise enxuta do lote P1 da /slot S3)
+> **Explicação do Tutor:**
+> Pergunte o que a lista descreve. ==O que circula = fluxos (suprimentos, informações, capital)==; etapas = ciclos de Moura; tarefas = atividades primárias de Ballou. Desenvolver e transformar produto não é logística.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Trio | Itens |
+> > | --- | --- |
+> > | 3 fluxos | suprimentos, informações, capital |
+> > | 3 ciclos (Moura) | aprovisionamento, apoio à produção, distribuição física |
+> > | 3 primárias (Ballou) | processamento de pedidos, manutenção de estoques, transporte |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]] — cofre MATERIAS/P2 - Comércio Internacional.md:2801 e :2803
+
 ### 22/12
 
 > [!question]- 22/12/2026 · P2 - Comércio Internacional · cobrança a prazo libera documentos com o aceite; só a carta obriga banco a pagar (análise enxuta do lote R1 da /revisao S1)

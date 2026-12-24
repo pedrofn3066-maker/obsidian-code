@@ -17,6 +17,15 @@ tags:
 ### Dezembro 2026
 
 
+> [!calendar]- 📅 24/12/2026 (Clique para expandir)
+> * **Matéria:** [[Claude - P2 - Legislação Aduaneira|P2 - Legislação Aduaneira]]
+>   * **Assunto:** o RA consolida as leis esparsas, não as revoga (lote P1 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** regime especial mira a mercadoria; área especial mira o lugar (lote P1 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+>   * **Assunto:** o Reintegra é de quem vende à trading, e a venda se equipara à exportação (lote P1 da /slot S6).
+>   * **Ação:** Salvo em Claude - P2 - Legislação Aduaneira (análise enxuta, com quadro).
+
 > [!calendar]- 📅 23/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
 >   * **Assunto:** na cobrança o banco não garante; na carta o emitente paga contra documentos (lote R1 da /revisao S1).
@@ -24,6 +33,20 @@ tags:
 >   * **Assunto:** há dumping sem dano, mas sem dano não há direito antidumping (lote R2 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
 >   * **Assunto:** acesso direto ao TPR só por acordo expresso; sozinho, só o TAH (lote R3 da /revisao).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** dobrar o giro com vendas constantes = metade do estoque médio (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** venda de moeda estrangeira pelo BACEN = taxa de cobertura, não repasse (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** alta da taxa no incerto = real desvalorizado, exportação mais competitiva (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** reajuste periódico pelo governo = taxa flexível (crawling peg), não flutuante (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** laudo ex aequo et bono é obrigatório e não admite recurso de revisão ao TPR (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** antidumping: aplicação discricionária e seletiva pela origem (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** 3 fluxos (suprimentos, informações e capital) × 3 ciclos de Moura (lote P1 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
 > * **Matéria:** [[Claude - P2 - Legislação Tributária Federal|P2 - Legislação Tributária Federal]]
 >   * **Assunto:** no factoring, contribuinte é quem aliena os créditos (lote R1 da /revisao S1).
@@ -37,6 +60,9 @@ tags:
 > * **Matéria:** [[Claude - P2 - Direito Previdenciário|P2 - Direito Previdenciário]]
 >   * **Assunto:** CI equiparado a empresa e missão diplomática não descontam (lote R2 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Direito Previdenciário (análise enxuta).
+> * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
+>   * **Assunto:** 0150 lista só os participantes com documento escriturado, não todos os clientes e fornecedores (lote P1 da /slot S3).
+>   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta).
 
 > [!calendar]- 📅 22/12/2026 (Clique para expandir)
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]

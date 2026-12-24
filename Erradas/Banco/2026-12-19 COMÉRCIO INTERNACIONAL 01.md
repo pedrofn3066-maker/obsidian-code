@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "R2"
 situacao: acertou depois
 volta_em: 2026-12-22
-erros_heading: 7
+erros_heading: 8
 ---
 # GMC é facultativo; TAH se aciona sozinho
 

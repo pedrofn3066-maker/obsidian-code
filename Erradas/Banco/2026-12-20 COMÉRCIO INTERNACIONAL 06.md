@@ -20,7 +20,7 @@ nivel: "intermediário"
 lote: "P2"
 situacao: ainda errando
 volta_em: 2026-12-24
-erros_heading: 7
+erros_heading: 8
 ---
 # acesso direto pede acordo expresso, sem GMC
 

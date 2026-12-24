@@ -8,6 +8,48 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 24/12
+
+> [!question]- 24/12/2026 · P2 - Legislação Aduaneira · o RA consolida as leis esparsas, não as revoga (análise enxuta do lote P1 da /slot S6)
+> **Explicação do Tutor:**
+> O Regulamento Aduaneiro é ==norma infralegal==. Ele ==consolida== leis esparsas, que seguem em vigor, e não cria norma primária. Se a alternativa disser que ele revogou, inovou ou esgotou o tema, está errada.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | O RA faz | O RA não faz |
+> > | --- | --- |
+> > | consolida e disciplina leis esparsas | revogar essas leis |
+> > | detalha a aplicação | criar norma primária |
+> > | convive com as INs da RFB | esgotar a legislação aduaneira |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]] — `MATERIAS/P2 - Legislação Aduaneira.md:46` · PDF p. 30-31 e 33
+
+> [!question]- 24/12/2026 · P2 - Legislação Aduaneira · regime especial mira a mercadoria; área especial mira o lugar (análise enxuta do lote P1 da /slot S6)
+> **Explicação do Tutor:**
+> Pergunte o que o regime mira. ==Mercadoria== = regime especial (admissão temporária, drawback). ==Área delimitada== = regime em área especial (ZFM, ZPE, ALC), voltado ao desenvolvimento regional.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Regime | Mira | Exemplos |
+> > | --- | --- | --- |
+> > | Especial | mercadoria | admissão temporária, drawback |
+> > | Área especial | lugar delimitado | ZFM, ZPE, ALC |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Regimes aduaneiros especiais: conceito, despacho para admissão e prazos (RA, arts. 307 a 309)]] — `MATERIAS/P2 - Legislação Aduaneira.md:3564` · PDF p. 4-5 · FGV, RFB 2023
+
+> [!question]- 24/12/2026 · P2 - Legislação Aduaneira · o Reintegra é de quem vende à trading, e a venda se equipara à exportação (análise enxuta do lote P1 da /slot S6)
+> **Explicação do Tutor:**
+> O Reintegra devolve o tributo preso na ==cadeia de produção==, então vai para o ==produtor==. A trading não recebe. A venda a ela para o fim específico de exportação já se ==equipara à exportação==. O crédito serve para compensar ou ser ressarcido em espécie.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Ponto | Produtor (Alfa) | Trading (Beta) |
+> > | --- | --- | --- |
+> > | Benefícios da exportação na venda | sim | — |
+> > | Reintegra | sim | não |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Aduaneira#Empresa comercial exportadora, exportação ficta, Simples Nacional e Reintegra (RA, arts. 228 a 233)]] — `MATERIAS/P2 - Legislação Aduaneira.md:3305` e `MATERIAS/P2 - Legislação Aduaneira.md:3308` · PDF p. 206-207 e 209-211
+
 ### 23/12
 
 > [!question]- 23/12/2026 · P2 - Legislação Aduaneira · prazo conta do desembaraço; o registro só serve para calcular os tributos do descumprimento (análise enxuta do lote R2 da /revisao)

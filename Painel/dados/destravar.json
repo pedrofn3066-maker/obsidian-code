@@ -676,5 +676,80 @@
    ],
    "fonte": "P2 - Comércio Internacional:1201-1213 (Protocolo de Olivos, Decreto 4.982/2004)"
   }
+ },
+ {
+  "nota": "P2 - Comércio Internacional",
+  "heading": "Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos",
+  "dia": "2026-12-23",
+  "n": 7,
+  "formato": "logica",
+  "motivo": "4 pontos diferentes do mesmo tópico: falta a base que liga um ao outro",
+  "endereco": "Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos",
+  "min": 4,
+  "conteudo": {
+   "logica": "Troque a palavra **dólar** por ==uma mercadoria à venda no Brasil, com preço em reais==. A taxa de câmbio é só a etiqueta de preço. Seus quatro erros saem de quatro perguntas sobre essa mercadoria.\n\n1. **Quanto custa?** Se a etiqueta passa de R$ 5 para R$ 6, são precisos mais reais para levar o mesmo dólar. ==O real vale menos: desvalorizou.== Isso é a cotação do incerto, a do Brasil.\n2. **Quem ganha com o preço alto?** Quem tem dólar para vender, o ==exportador==. Quem precisa comprar, o importador, paga mais.\n3. **O que o BACEN faz para segurar o preço?** O mesmo que com qualquer mercadoria: põe mais à venda. Dólar subindo, ele ==vende== (cobertura). Quando ==compra== dos bancos, é repasse.\n4. **Quem escreve a etiqueta?** O governo, e não mexe: fixa. O governo, de tempos em tempos e aos poucos: ==flexível==. A oferta e a procura: ==flutuante==. No Brasil é o mercado, com intervenção do BACEN: flutuação suja.\n5. **Quando se fecha o preço e quando se entrega?** O preço se fecha na ==contratação==; a moeda se entrega na ==liquidação==, e é a entrega que faz nascer o IOF-câmbio. Pronta ou futura depende só do intervalo entre as duas datas: até 2 dias úteis, ou mais.\n\n*A imagem da mercadoria com etiqueta é leitura didática; as classificações e os prazos são da nota.*",
+   "exemplo": "A Serra Azul exporta café e vai receber US$ 1.000. Na segunda-feira, fecha o câmbio com seu banco a R$ 6,00, com entrega em 10 dias úteis. No dia da entrega, o dólar está a R$ 5,50. Ela recebe **R$ 6.000**, porque o preço foi travado na contratação. A operação é **futura**, pois passou de 2 dias úteis. Se tivesse vendido quando o dólar custava R$ 5,00, receberia R$ 5.000: o real mais fraco favoreceu quem exporta.",
+   "bizu": [
+    "**Taxa sobe → real cai → exportador ganha.** Os três andam juntos; “valorizou” com “exportação mais competitiva” não fecha.",
+    "Sempre do lado do BACEN: **RE**passe = **RE**cebe (compra); **CO**bertura = **CO**bre a falta (vende).",
+    "**Quem move a taxa?** Governo, aos poucos = flexível (*crawling peg*). Mercado = flutuante.",
+    "**Contratação = preço. Liquidação = entrega + IOF.** Vale para a pronta e para a futura.",
+    "Até **2 dias úteis** é pronta; D+3 já é futura."
+   ],
+   "confronto": {
+    "colunas": [
+     "Pergunta",
+     "De um lado",
+     "Do outro"
+    ],
+    "linhas": [
+     [
+      "A taxa subiu ou caiu? (incerto)",
+      "Subiu: real desvalorizado, favorece exportar",
+      "Caiu: real valorizado, favorece importar"
+     ],
+     [
+      "O BACEN compra ou vende?",
+      "Compra dos bancos: repasse",
+      "Vende aos bancos: cobertura"
+     ],
+     [
+      "Quem move a taxa?",
+      "Governo, periodicamente: flexível",
+      "Oferta e procura: flutuante"
+     ],
+     [
+      "O governo a segura?",
+      "Sem variar: fixa",
+      "Dentro de uma banda: estável"
+     ],
+     [
+      "Qual é a data?",
+      "Contratação: define a taxa",
+      "Liquidação: entrega a moeda, nasce o IOF"
+     ],
+     [
+      "Qual é o prazo?",
+      "Até 2 dias úteis: pronta",
+      "Mais de 2 dias úteis: futura"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "A taxa caiu de R$ 6 para R$ 5 por dólar. O que houve com o real, e quem foi favorecido?",
+     "r": "O real se valorizou, e o importador foi favorecido: precisa de menos reais para comprar o mesmo dólar."
+    },
+    {
+     "p": "O dólar está caindo demais e o BACEN quer sustentar o preço. O que ele faz com os bancos, e como se chama a taxa?",
+     "r": "Compra moeda estrangeira dos bancos; é a taxa de repasse."
+    },
+    {
+     "p": "Flexível e flutuante variam. O que separa uma da outra?",
+     "r": "Quem move a taxa: na flexível, o governo, com reajustes periódicos; na flutuante, a oferta e a procura."
+    }
+   ],
+   "fonte": "P2 - Comércio Internacional:3362-3387 (RIOF, art. 11, para o IOF na liquidação)"
+  }
  }
 ]

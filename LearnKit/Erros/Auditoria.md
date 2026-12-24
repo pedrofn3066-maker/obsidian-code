@@ -1,6 +1,6 @@
 # Erros · Auditoria
 
-Gerado por `python3 PY/learnkit-erros.py` em 23/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
+Gerado por `python3 PY/learnkit-erros.py` em 24/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
 ^learnkit-951066126
 T | 29/09 · Continuidade: condição operacional × financeira (NBC TA 570) |
@@ -204,15 +204,6 @@ O | (D) Mudança nas condições de pagamento a fornecedores, de a prazo para à
 O | (E) Incapacidade de obter financiamento para novos produtos essenciais. |
 I | Você marcou E; gabarito A. Causa: não sabia. Condição operacional trata do negócio em si: decisão da administração, pessoas-chave, mercado, suprimentos. A intenção de liquidar a entidade é desse grupo. **(E)** fala de financiamento, isto é, de dinheiro: é condição financeira, ainda que cite produtos. Fonte: `MATERIAS/P1 - Auditoria.md:3536`, `:3550` e `:3553` · Estratégia Aud. 12, p. 18 (FGV, Funsaúde-CE 2021). [[P1 - Auditoria#- Continuidade Normal das Atividades da Entidade;]] |
 
-T | 22/12 23:24 · sem atribuição da UF, vale o perfil A |
-MCQ | A administração tributária do Estado Delta **não atribuiu perfil** de apresentação da EFD a um estabelecimento. Nesse caso, o contribuinte deve |
-A | (E) seguir o leiaute do perfil A. |
-O | (A) escolher livremente entre os perfis A, B e C. |
-O | (B) adotar o perfil B, de informações sintéticas. |
-O | (C) adotar o perfil C, o mais sintético. |
-O | (D) aguardar a atribuição, sem transmitir o arquivo. |
-I | Você marcou B; gabarito E. Causa: não sabia. Quem atribui o perfil é a UF. Se ela silencia, vale o perfil A, o mais detalhado. **(B)** troca o residual pelo perfil sintético, que só se usa quando a UF o atribui. Fonte: `MATERIAS/P1 - Auditoria.md:3092` e `:3099` · Ajuste SINIEF 02/2009, cl. 5ª, p. 4. [[P1 - Auditoria#2. AJUSTE SINIEF Nº 02/2009 — EFD]] |
-
 T | 22/12 23:24 · risco é não atingir o objetivo dos trabalhos |
 MCQ | A análise dos riscos da Auditoria Interna deve ser feita na fase de planejamento dos trabalhos. Eles estão relacionados à **possibilidade de** |
 A | (E) não se atingir, de forma satisfatória, o objetivo dos trabalhos. |
@@ -235,3 +226,16 @@ O | (C) III e IV. |
 O | (D) I, II e III. |
 O | (E) II, III e IV. |
 I | Você marcou D; gabarito B. Causa: não sabia. O registro 0000 abre o arquivo e identifica o contribuinte e o período. Por isso é obrigatório em toda EFD transmitida, inclusive sem movimentação. **(D)** aceita a I, que inventa uma dispensa nos meses sem movimento. Fonte: `MATERIAS/P1 - Auditoria.md:3206` e `:3208` · `FCC 2025 - SEFAZ-SP - Auditor Fiscal da Receita Estadual (Básicos)`, Q80 (gabarito oficial) · `FCC 2026 - SEFAZ-MT - Fiscal de Tributos Estaduais (Gerais e Básicos)`, Q52, item I. A obrigatoriedade sem movimento não está no texto da nota. [[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros]] |
+
+T | 23/12 23:24 · 0150 lista só os participantes com documento escriturado, não todos os clientes e fornecedores |
+MCQ | Sobre a EFD-ICMS/IPI, analise as afirmativas a seguir.
+I. O Bloco H destina-se ao inventário físico.
+II. O registro 0150 relaciona todos os clientes e fornecedores do contribuinte, ainda que sem operação escriturada no período.
+III. O registro 0200 admite o mesmo código para itens distintos do mesmo grupo de mercadorias.
+Está correto apenas o que se afirma em |
+A | (C) I. |
+O | (A) I e II. |
+O | (B) II e III. |
+O | (D) I e III. |
+O | (E) III. |
+I | Você marcou A; gabarito C. O 0150 é a tabela de apoio dos documentos do arquivo: só entra o participante que aparece em documento escriturado. Por isso o item II, que põe todos os clientes e fornecedores, é falso. O III também: cada código do 0200 identifica um único item. Sobra o I. Fonte: questão resolvida FCC 2026 SEFAZ-MT, Q52 (gabarito preliminar) · cofre MATERIAS/P1 - Auditoria.md:3219 (o Guia Prático não foi conferido). [[P1 - Auditoria#2.1 Guia Prático da EFD-ICMS/IPI — Estrutura de Blocos e Registros]] |
