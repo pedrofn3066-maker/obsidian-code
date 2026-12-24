@@ -53,6 +53,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados BD#CTE (WITH) e window functions]] — já estava grifado
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1593` · o TEC não publicou comentário
+> >
+> > - Revisar CTE (WITH) × view: resultado temporário com nome × objeto salvo no banco #tec/erro [cad:: 3d] [prox:: 2026-12-26]
 >
 > > [!question]- 23/12 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (TCE-PI, Auditor, 2025, #3235029) — WHERE × HAVING: condição sobre cada venda
 > > Em um banco de dados SQL, suponha que existe uma tabela chamada Vendas com as colunas VendaID, VendedorID e ValorVenda.
@@ -87,6 +89,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]] — corrigido em 23/12/2026: a coluna tem de estar no `GROUP BY`, não no `SELECT`
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1657` · comentário do TEC · documentação do PostgreSQL (SELECT, *HAVING Clause*)
+> >
+> > - Revisar WHERE × HAVING: condição sobre cada linha vai no WHERE; coluna solta não entra no HAVING #tec/erro [cad:: 3d] [prox:: 2026-12-26]
 >
 > > [!question]- 23/12 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (SEFAZ-PR, Auditor Fiscal, 2025, #3401358) — COUNT(coluna), NULLIF e comparação com NULL
 > > Considere a tabela funcionarios, que possui os campos id (inteiro), nome (texto), salario (numérico) e comissao (numérico).
@@ -131,6 +135,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados BD#NULL e lógica de três valores]] — já estava grifado; `NULLIF` não está no cofre
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1427` · comentário do TEC · documentação do PostgreSQL (NULLIF)
+> >
+> > - Revisar NULL: COUNT(coluna) ignora nulos; só IS NULL / IS NOT NULL testa nulo; NULLIF #tec/erro [cad:: 3d] [prox:: 2026-12-26]
 >
 > > [!question]- 23/12 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (SEFAZ-PR, Auditor Fiscal, 2025, #3401341) — HAVING: filtro sobre a média do grupo
 > > Em consultas SQL que envolvem funções agregadas, é essencial compreender a sintaxe e a lógica no uso das cláusulas relevantes.
@@ -167,6 +173,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]] — `MATERIAS` já traz a regra e a ordem de execução
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1639` · comentário do TEC
+> >
+> > - Revisar HAVING com AVG depois do GROUP BY; agregação não entra no WHERE #tec/erro [cad:: 3d] [prox:: 2026-12-26]
 >
 > > [!question]- 23/12 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (MPU, Analista, 2025, #3387638) — = × ILIKE: maiúsculas e minúsculas
 > > Observe os registros incluídos na tabela Processo pelo seguinte script SQL:
@@ -207,6 +215,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados BD#Consultas (SELECT)]] — já estava na nota
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1408` · comentário do TEC
+> >
+> > - Revisar ILIKE × =: maiúsculas e minúsculas #tec/erro [cad:: 3d] [prox:: 2026-12-26]
 >
 > > [!question]- 23/12 (mesma captura, sem hora registrada) · Fluência de Dados [BD] · FGV (Nova Iguaçu, Auditor Fiscal, 2024, #3093347) — Subconsulta correlacionada no HAVING
 > > Seja um banco de dados relacional especificado em SQL de uma empresa de correspondência entre clientes, instituições financeiras e empréstimos contratados por esses clientes nessas instituições, previamente implementado em um banco de dados como a seguir:
@@ -286,6 +296,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Fluência de Dados BD#Subconsultas: IN, EXISTS e anti-junção]] — já estava grifado (correlacionada referencia coluna da externa)
 > > > **Fonte:** cofre `MATERIAS/P2 - Fluência de Dados BD.md:1492` · o TEC não publicou comentário
+> >
+> > - Revisar subconsulta correlacionada: ligar a tabela de dentro à de fora (cliente, financeira, ano) #tec/erro [cad:: 3d] [prox:: 2026-12-26]
 
 ### 20/12
 

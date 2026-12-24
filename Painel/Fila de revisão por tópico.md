@@ -1,17 +1,17 @@
 ---
 tipo: painel
-gerado: 23/12/2026 11:39
+gerado: 23/12/2026 22:01
 ---
 
 # Fila de revisão por tópico
 
 <div class="botoes-painel"><a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=filarevisao01">🔁 Regerar a fila</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=planodia01">📅 Plano do dia</a> <a class="botao" href="obsidian://shell-commands/?vault=nexus&amp;execute=s1ontem01">🧠 S1 - Revisão de ontem</a></div>
 
-Gerado por `python3 PY/revisao-fila.py` em 23/12/2026 11:39. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
+Gerado por `python3 PY/revisao-fila.py` em 23/12/2026 22:01. **Não edite à mão**: a skill `/revisao` roda o script no começo e lê este painel. Cada linha é um heading ou um conceito, não a matéria inteira.
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só as notas de MATERIAS/; RS, Santos e Bahia ficam de fora.
 
-**Hoje (23/12/2026):** 9 tópico(s) travado(s) · 3 ilusão(ões) de saber · 27 tópico(s) para reler · 9 para refazer · 34 por esquecimento · 640 conceito(s) voltam hoje · 197 dominado(s) vencem.
+**Hoje (23/12/2026):** 9 tópico(s) travado(s) · 3 ilusão(ões) de saber · 24 tópico(s) para reler · 12 para refazer · 35 por esquecimento · 634 conceito(s) voltam hoje · 197 dominado(s) vencem.
 
 ## 🧱 Travados (3 erros nas últimas 6 respostas) — destravar antes de mais questão
 
@@ -39,21 +39,18 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
-| [[P1 - Auditoria#- Testes em Áreas Específicas das Demonstrações Contábeis;]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 21.7% | 2 |
 | [[P1 - Direito Administrativo#- Licitações e Contratos Administrativos (Lei nº 14.133/2021).]] | errou em 21/12 (0%) · releia o heading antes de refazer questões | 17.4% | 4 |
-| [[P1 - Estatística#Amostragem e Intervalos de Confiança]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 7.6% | 2 |
+| [[P1 - Estatística#Amostragem e Intervalos de Confiança]] | errou em 23/12 (0%) · releia o heading antes de refazer questões | 7.6% | 2 |
 | [[P1 - Auditoria#- Materialidade, Relevância e Risco em Auditoria Independente;]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 7.1% | 3 |
-| [[P1 - Auditoria#Auditoria Interna;]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 6.6% | 0 |
+| [[P2 - Estatística Aplicada#Estimação e intervalos de confiança]] | errou em 23/12 (0%) e nada foi escrito sobre isso · heading ainda sem conteúdo escrito | 7.6% | 2 |
 | [[P1 - Auditoria#- Amostragem em Auditoria;]] | errou em 22/12 (50%) · releia o heading antes de refazer questões | 9.9% | 4 |
 | [[P1 - Língua Portuguesa#Concordância nominal e verbal]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 4.3% | 2 |
 | [[P1 - Direito Administrativo#Conceito, atos da administração, fatos administrativos e silêncio]] | errou em 21/12 (50%) · releia o heading antes de refazer questões | 5.5% | 4 |
 | [[P1 - Auditoria#- Auditoria Fiscal;]] | errou em 22/12 (50%) · releia o heading antes de refazer questões | 4.3% | 0 |
 | [[P2 - Contabilidade Avançada e de Custos#- Contabilidade Básica;]] | errou em 12/12 (50%) · releia o heading antes de refazer questões | 4.1% | 4 |
-| [[P2 - Direito Previdenciário#MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 1.4% | — |
 | [[P1 - Língua Inglesa#Vocabulário, sinônimos e equivalências FGV (PDF 1: 25 verbetes + 15 pares de prova)]] | errou em 22/12 (25%) · releia o heading antes de refazer questões | 1.7% | — |
-| [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] | errou em 22/12 (0%) · releia o heading antes de refazer questões | 1.0% | 0 |
+| [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] | errou em 21/12 (0%) · releia o heading antes de refazer questões | 0.9% | — |
 | [[P2 - Comércio Internacional#Práticas desleais × medidas de defesa comercial: seletividade, facultatividade e vedação de dupla neutralização (GATT, art. VI; Decreto 10.839/2021, art. 2º, § 2º)]] | errou em 21/12 (0%) · releia o heading antes de refazer questões | 0.9% | — |
-| [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] | errou em 21/12 (0%) · releia o heading antes de refazer questões | 0.9% | — |
 | [[P2 - Comércio Internacional#Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)]] | errou em 21/12 (0%) · releia o heading antes de refazer questões | 0.9% | — |
 | [[P2 - Comércio Internacional#Sistema de transporte internacional: frota própria × terceirizada e os 5 modais básicos (rodoviário, ferroviário, aquaviário, aéreo e dutoviário)]] | errou em 18/12 (0%) · releia o heading antes de refazer questões | 0.9% | — |
 | [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] | errou em 21/12 (0%) · releia o heading antes de refazer questões | 0.9% | — |
@@ -64,12 +61,16 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] | errou em 20/12 (0%) · releia o heading antes de refazer questões | 0.5% | — |
 | [[P2 - Direito Previdenciário#SUS: financiamento mínimo, agentes comunitários, piso da enfermagem e competências (CF, arts. 198, §§ 2º a 15, e 200)]] | errou em 22/12 (67%) · releia o heading antes de refazer questões | 1.4% | — |
 | [[P2 - Legislação Tributária Federal#IPI: imunidade na exportação, exportação sem saída e por conta e ordem (RIPI, arts. 18, § 2º, 19 e 19-A)]] | errou em 20/12 (50%) · releia o heading antes de refazer questões | 0.5% | — |
-| _(+2 tópico(s); rode com `--max N`)_ | | | |
+| [[P2 - Legislação Tributária Federal#IPI: equiparados por lei: importação e encomenda (RIPI, art. 9º, I, II, IV, V e IX)]] | errou em 21/12 (50%) · releia o heading antes de refazer questões | 0.5% | — |
+| [[P1 - Administração Geral#- Processo de planejamento]] | errou em 17/12 (67%) · releia o heading antes de refazer questões | 0.5% | — |
 
 ## 2. Refazer questões (desatenção, correção já escrita ou bateria curta)
 
 | Tópico | Por quê | Peso | dom |
 | --- | --- | --- | --- |
+| [[P2 - Fluência de Dados BD#- Sublinguagens SQL (DDL, DML, DQL, DCL e DTL)]] | errou em 23/12 (60%) · refaça uma bateria curta (~15 questões) | 14.2% | 3 |
+| [[P2 - Direito Tributário#Legislação Tributária;]] | errou em 23/12 (67%) · refaça uma bateria curta (~15 questões) | 9.2% | 3 |
+| [[P2 - Comércio Internacional#Dumping: conceito, produto similar e espécies doutrinárias (Decreto 8.058/2013, arts. 7º a 9º)]] | errou em 23/12 (0%) · erro de desatenção — não releia o conteúdo, refaça as questões | 0.9% | — |
 | [[P2 - Comércio Internacional#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]] | errou em 23/12 (0%) · erro de desatenção — não releia o conteúdo, refaça as questões | 0.9% | — |
 | [[P2 - Comércio Internacional#Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause]] | errou em 23/12 (0%) · erro de desatenção — não releia o conteúdo, refaça as questões | 0.9% | — |
 | [[P2 - Contabilidade Avançada e de Custos#- Empréstimos;]] | errou em 22/12 (67%) · correção já escrita em 22/12 — refaça questões do tópico | 2.2% | 0 |
@@ -92,6 +93,7 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P1 - Contabilidade Geral#Ativo, passivo e patrimônio líquido]] | último contato 27/10 (57 dias) · intervalo de 7d para acerto recente de 70% | 3.6% | 3 |
 | [[P1 - Penal#- Aplicação da lei penal]] | último contato 25/11 (28 dias) · intervalo de 15d para acerto recente de 80% | 5.1% | 4 |
 | [[P1 - Macro Economia#- Balanço de Pagamentos;]] | revisão agendada vencida desde 24/08 | 4.1% | 1 |
+| [[P1 - Auditoria#Auditoria Interna;]] | revisão agendada vencida desde 28/08 | 6.6% | 0 |
 | [[P2 - Fluência de Dados BD#- Conceitos Iniciais de Banco de Dados]] | último contato 16/12 (7 dias) · intervalo de 7d para acerto recente de 70% | 4.8% | 0 |
 | [[P2 - Fluência de Dados CD#Conceitos Iniciais e Gerais de IA]] | último contato 16/12 (7 dias) · intervalo de 7d para acerto recente de 70% | 4.8% | 0 |
 | [[P2 - Contabilidade Avançada e de Custos#- Depreciação, Amortização e Exaustão;]] | último contato 12/11 (41 dias) · intervalo de 29d para acerto recente de 90% | 4.6% | 4 |
@@ -108,8 +110,7 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 | [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] | último contato 14/12 (9 dias) · intervalo de 4d para acerto recente de 62% | 0.5% | — |
 | [[P2 - Comércio Internacional#Multimodalidade × intermodalidade e o Operador de Transporte Multimodal — OTM (Lei 9.611/1998, arts. 2º, 3º, 5º a 8º, 11, 12, 16 e 17)]] | último contato 19/12 (4 dias) · intervalo de 4d para acerto recente de 62% | 0.9% | — |
 | [[P1 - Administração Geral#Resumo do capítulo Administrador]] | revisão agendada vencida desde 30/09 | 0.5% | — |
-| [[P2 - Legislação Tributária Federal#IRPF: contribuintes, residentes × não residentes e regimes de apuração (RIR/2018, arts. 1º e 2º; IN SRF 208/2002)]] | último contato 12/12 (11 dias) · intervalo de 7d para acerto recente de 70% | 0.5% | — |
-| _(+9 tópico(s); rode com `--max N`)_ | | | |
+| _(+10 tópico(s); rode com `--max N`)_ | | | |
 
 ## 4. Conceitos que voltam hoje (log da /aula)
 
@@ -231,12 +232,6 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - proposta de obra abaixo de 85% do orçado: garantia adicional é a diferença entre o orçado e a proposta — ❌ 01/11 (FCC, caso prático) → ✅ 01/11 (FCC, comparação) · ângulo sugerido: **definição**
 - prazos mínimos de propostas: 10 dias úteis (serviços comuns) e 25 (especiais) — ✅ 17/11 (FCC, comparação) → ❌ 22/11 (FCC, caso prático) → ❌ 22/11 (FCC, caso prático) → ✅ 22/11 (FCC, comparação) → ✅ 23/11 (FCC, comparação) → ✅ 23/11 (FCC, caso prático) · ângulo sugerido: **definição**
 
-### [[P2 - Reforma Tributária#Exportações (arts. 79 a 83)]] (4)
-- OEA para suspender o IBS exige anuência da RFB e também dos Estados e Municípios (item disse só a RFB) — ❌ 13/10 (drill) · ângulo sugerido: **definição**
-- 180 dias do DF-e sem comprovar a exportação: considera-se operação onerosa e cobra-se do exportador (art. 81-A) — ❌ 21/12 (FGV, caso prático) → ❌ 22/12 (FGV, exceção) · ângulo sugerido: **definição**
-- adquirente de agropecuário in natura com suspensão responde pelo tributo se não exportar em 180 dias — ❌ 13/10 (drill) → ✅ 01/11 (FCC, caso prático) · ângulo sugerido: **definição**
-- exportadora comercial: patrimônio líquido igual ou superior ao maior entre R$ 1 milhão e o valor dos tributos suspensos — ✅ 13/10 (drill) → ❌ 01/11 (FCC, caso prático) → ✅ 01/11 (FCC, comparação) → ✅ 15/11 (FCC, caso prático) → ✅ 07/12 (FGV, caso prático) · ângulo sugerido: **definição**
-
 ### [[P2 - Direito Tributário#Contribuições especiais na CF (arts. 149 e 195; art. 8º, IV)]] (4)
 - CSLL, concursos de prognósticos e contribuição do trabalhador financiam a seguridade; COSIP e CIDE não — ❌ 17/12 (FGV, comparação) · ângulo sugerido: **definição**
 - contribuições sociais e CIDE não incidem na exportação e incidem também na importação — ❌ 16/11 (FCC, definição) → ✅ 17/11 (FCC, definição) → ✅ 22/11 (FCC, definição) → ✅ 17/12 (FGV, definição) → ✅ 21/12 (FGV, caso prático) · ângulo sugerido: **exceção**
@@ -278,7 +273,12 @@ Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda
 - prazos curtos (30 e 60 dias) valem para créditos de aquisição de bens e serviços — ❌ 12/10 (drill) → ✅ 30/10 (FCC, definição) · ângulo sugerido: **caso prático**
 - fiscalização do pedido de ressarcimento não passa de 360 dias — ❌ 12/10 (drill) → ✅ 27/10 (FCC, caso prático) → ✅ 27/10 (FCC, comparação) → ✅ 11/11 (FCC, caso prático) · ângulo sugerido: **definição**
 
-_(+356 heading(s); rode com `--max N`)_
+### [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] (3)
+- requisitar (§4º) é diferente de compartilhar bases, que dispensa requisição — ❌ 13/10 (drill, comparação) → ✅ 13/10 (drill, exceção) → ✅ 13/10 (IBAM, caso prático) → ✅ 10/12 (FGV, caso prático) · ângulo sugerido: **definição**
+- requisição do §4º convive com o art. 197 e o compartilhamento não exige convênio — ❌ 13/10 (FCC, comparação) → ✅ 10/12 (FGV, caso prático) · ângulo sugerido: **definição**
+- termo de início vai no livro fiscal exibido, senão cópia autenticada — ❌ 13/10 (drill, sequência) → ✅ 13/10 (IBAM, comparação) → ✅ 07/12 (FGV, caso prático) · ângulo sugerido: **definição**
+
+_(+354 heading(s); rode com `--max N`)_
 
 ## 5. Dominados que vencem hoje (manutenção, no máximo 1 item em cada 5)
 
@@ -311,6 +311,7 @@ _(+356 heading(s); rode com `--max N`)_
 ## 6. Reincidentes do caderno sem nenhum treino na /aula
 
 - [[P1 - Contabilidade Geral#Dividendos]] — 3 erros, o último em 26/10
+- [[P2 - Fluência de Dados BD#SQL: consulta, agregação, junção]] — 2 erros, o último em 23/12
 - [[P2 - Contabilidade Avançada e de Custos#- Imobilizado (CPC 27);]] — 2 erros, o último em 18/12
 - [[P2 - Reforma Tributária#Apuração e confissão de dívida (arts. 42 a 46)]] — 2 erros, o último em 06/11
 - [[P2 - Reforma Tributária#Não cumulatividade: dispensa da extinção, vedações e efeitos (arts. 48 a 52)]] — 2 erros, o último em 04/11

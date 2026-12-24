@@ -28,6 +28,7 @@ At 320 px, keep names and key values readable without hover. Wrap long labels an
 
 - Put the answer first. A `data-kpi` div takes a label, plain text value and optional note. Add a labeled `data-delta="+12% vs May"` or a small `data-sparkline="12,15,14,19,23,24"` when useful. Group several in `<div class="w-grid">`.
 - For one series with evenly spaced labels, use `data-chart="line"` or `data-chart="bar"` with `libs="chartjs"`. Give one raw number per label. Omit `data-format` for plain numbers, give a currency code, or use `data-unit=" ms"` for a suffix. For labels with commas use `data-labels='["1,000","2,000"]'`.
+- Color custom markup with the theme variables: `var(--palette-1)` to `var(--palette-6)` for data, then `--text`, `--text-muted`, `--border` and `--surface`. For a fill with a label on it use `color-mix(in srgb, var(--palette-1) 22%, var(--surface))` and keep the label in `--text`. Fixed colors and `px` font sizes ignore the reader's theme and text size.
 - Markup previews as you write. Charts and scripts run once the fence closes. Label illustrative data and keep units visible.
 
 ## Switch views and show a share

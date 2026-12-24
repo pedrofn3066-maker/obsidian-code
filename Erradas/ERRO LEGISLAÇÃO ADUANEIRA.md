@@ -87,6 +87,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#II: fato gerador e seu momento]] — já estava grifado
 > > > **Fonte:** cofre `MATERIAS/P2 - Legislação Aduaneira.md:2057` · comentário do TEC
+> >
+> > - Revisar momento do fato gerador: II = registro da DI; IPI = desembaraço #tec/erro [cad:: 3d] [prox:: 2026-12-26]
 >
 > > [!question]- 23/12 (mesma captura, sem hora registrada) · Legislação Aduaneira · CEBRASPE (Apex-Brasil, 2021, #1672691) — Isenção do II para a União (Forças Armadas)
 > > Considerando a utilização do imposto de importação como instrumento tributário no comércio exterior, assinale a opção correta.
@@ -113,6 +115,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#II: isenções, reduções e ex-tarifários]] — grifado agora: art. 136, I, "a"
 > > > **Fonte:** cofre `MATERIAS/P2 - Legislação Aduaneira.md:2506` · comentário do TEC · CF, art. 151, I
+> >
+> > - Revisar isenção do II para a União (RA, art. 136, I, "a"), inclusive Forças Armadas #tec/erro [cad:: 3d] [prox:: 2026-12-26]
 >
 > > [!question]- 23/12 (mesma captura, sem hora registrada) · Legislação Aduaneira · SELECON (EMGEPRON, 2021, #1695982) — Não incidência do II: destruição em trânsito e reposição
 > > Incide Imposto de Importação (I.I) sobre:
@@ -148,6 +152,8 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Legislação Aduaneira#II: não ocorrência e não incidência]] — grifado agora: art. 71, VII; a condição de a original ter pago vem do gabarito, não do texto do art. 71, II
 > > > **Fonte:** cofre `MATERIAS/P2 - Legislação Aduaneira.md:2161` · comentário do TEC
+> >
+> > - Revisar não incidência do II (RA, art. 71): destruída em trânsito × extraviada; reposição de defeituosa #tec/erro [cad:: 3d] [prox:: 2026-12-26]
 
 ### 22/12
 

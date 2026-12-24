@@ -350,7 +350,17 @@
       "item-1-0",
       "item-2-1"
     ],
-    "scroll": 5.820224719101123
+    "scroll": 2.84019961696439,
+    "cursor": {
+      "from": {
+        "line": 6,
+        "ch": 0
+      },
+      "to": {
+        "line": 6,
+        "ch": 0
+      }
+    }
   },
   "MATERIAS/P2 - CASP.md": {
     "expandedKeys": [
@@ -518,7 +528,7 @@
     "scroll": 59.20754716981132
   },
   "Erradas/ERRO Fluência de Dados BD.md": {
-    "scroll": 17.875
+    "scroll": 76.3992141038768
   },
   "Erradas/ERRO Fluência de Dados SGE.md": {
     "scroll": 7.540983606557377
@@ -770,7 +780,7 @@
     "scroll": 0.1721311475409836
   },
   "Detalhes/Painel/Hoje.md": {
-    "scroll": 1.6176470588235294,
+    "scroll": 1.156045726701325,
     "expandedKeys": [],
     "cursor": {
       "from": {

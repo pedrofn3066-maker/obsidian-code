@@ -36,7 +36,7 @@ widget.chart('revenue', {
 </script>
 ```
 
-- Pass the canvas ID without `#`. The `w-plot` wrapper reserves 200–280 px during streaming, depending on width. A bare canvas gets a wrapper when the script runs.
+- Pass the canvas ID without `#`. The `w-plot` wrapper reserves 190–280 px, depending on width, and more in the expanded view. A bare canvas gets a wrapper when the script runs.
 - Choose `type: 'line'` for trends or `type: 'bar'` for categories and discrete periods. Supply short `labels` and one numeric entry in `values` per label. Bars start at zero.
 - Omit `format` for plain numbers. Pass a currency code like `'EUR'` or a function like `n => n + ' ms'` for other units. Large axis labels can shorten to $25K. Hover for the full value.
 - Save the returned Chart instance to update it from controls as in `explainers.md`. The text alternative updates with the chart. Keep any visible summary in sync too.
@@ -53,7 +53,7 @@ For grouped bars, lines or filled areas use `bar`, `line` or `area` with `data-s
 
 ## Custom charts
 
-Use `new Chart(canvas, config)` directly for custom horizontal bars, scatter plots or custom scales. Give the canvas a dedicated `w-plot` parent, set `maintainAspectRatio: false` and `animation: false`, and use the theme tokens for fonts, data, grid and tooltips. Label the canvas and include the key values in text.
+Use `new Chart(canvas, config)` directly for custom horizontal bars, scatter plots or custom scales. Give the canvas a dedicated `w-plot` parent, set `maintainAspectRatio: false` and color the data with the palette tokens. Fonts, text, grid, legend and tooltips already follow the theme. Label the canvas and include the key values in text.
 
 - Use category labels for evenly spaced dates. For uneven dates, use numeric timestamps on a `linear` x-axis and format ticks and tooltips as dates. The bundle has no date adapter for `time` scales.
 - For long names use `indexAxis: 'y'`, allow about 28 px per row plus 40 px for the axis and wrap labels with arrays of lines. Start bars at zero.
