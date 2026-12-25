@@ -19,8 +19,8 @@ causa: ""
 nivel: "intermediário"
 lote: "3"
 situacao: ainda errando
-volta_em: 2026-12-17
-erros_heading: 1
+volta_em: 2026-12-26
+erros_heading: 2
 ---
 # o órgão máximo é a Conferência Ministerial, não o Conselho Geral
 

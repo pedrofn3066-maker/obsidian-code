@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "Transparência (art. 150, §5º) — Lei 12.741/2012"
 conceito: "transparência: a CF (art. 150, § 5º) fala em impostos; a Lei 12.741/2012 alcança tributos"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando

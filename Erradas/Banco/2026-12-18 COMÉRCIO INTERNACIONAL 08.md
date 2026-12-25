@@ -18,8 +18,8 @@ conf: "?"
 causa: "chute"
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-20
+situacao: acertou depois
+volta_em: 2026-12-27
 erros_heading: 8
 ---
 # sem protecionismo líquido a terceiros (§ 5º, a)

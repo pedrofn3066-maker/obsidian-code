@@ -19,8 +19,8 @@ causa: "não sabia"
 nivel: "iniciante"
 lote: "P6"
 situacao: ainda errando
-volta_em: 2026-12-22
-erros_heading: 1
+volta_em: 2026-12-26
+erros_heading: 4
 ---
 # critério objetivo e automático tira a especificidade; meta de exportação torna o subsídio proibido e específico
 

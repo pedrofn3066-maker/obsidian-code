@@ -18,8 +18,8 @@ conf: ""
 causa: ""
 nivel: "iniciante"
 lote: "P1"
-situacao: ainda errando
-volta_em: 2026-12-19
+situacao: acertou depois
+volta_em: 2026-12-27
 erros_heading: 1
 ---
 # sem urgência e frete mínimo → aquaviário

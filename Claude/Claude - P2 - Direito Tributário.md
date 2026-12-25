@@ -52,6 +52,20 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Direito Tributário#Fiscalização e Dívida Ativa (LC 236/2026)]] — CTN, art. 194-A (LC 236/2026); nota P2 - Direito Tributário, heading Fiscalização e Dívida Ativa
 
+> [!question]- 25/12/2026 · P2 - Direito Tributário · ADI 2.405: Estado pode criar por lei própria, ordinária ou complementar, a dação em móveis e imóveis (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Pergunta sobre o CTN: imóveis. Pergunta sobre o STF: lei própria do ente.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Os cinco elementos do art. 3º (detalhados)]] — STF, ADI 2.405/RS; CTN, art. 156, XI; nota P2 - Direito Tributário, linhas 125, 128 e 3807
+
+> [!question]- 25/12/2026 · P2 - Direito Tributário · IS pode repetir fato gerador e base; IPI zero em 2027 tem exceção da Zona Franca (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> O IPI ficou para proteger a Zona Franca.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Direito Tributário#Reforma Tributária: EC 132/2023, LC 214/2025 e LC 227/2026]] — CF, art. 153, § 6º, V; ADCT, arts. 126, III, e 136; nota P2 - Reforma Tributária, linhas 756, 1140 e 1182
+
 ### 24/12
 
 > [!question]- 24/12/2026 · P2 - Direito Tributário · pedido de parcelamento indeferido interrompe, não suspende (análise enxuta do lote R3 da /revisao)

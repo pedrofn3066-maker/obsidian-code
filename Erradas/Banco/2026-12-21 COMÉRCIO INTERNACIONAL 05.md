@@ -18,8 +18,8 @@ conf: "?"
 causa: "não sabia"
 nivel: "iniciante"
 lote: "P6"
-situacao: ainda errando
-volta_em: 2026-12-25
+situacao: acertou depois
+volta_em: 2026-12-27
 erros_heading: 1
 ---
 # a briga sobre o contrato não suspende a carta de crédito

@@ -536,7 +536,7 @@ O | (A) pode ser instituído por lei ordinária. |
 O | (B) pode ser cumulativo. |
 O | (C) pode ter fato gerador igual ao de outro imposto previsto na Constituição. |
 O | (D) pode ter base de cálculo igual à de outro imposto previsto na Constituição. |
-I | Você marcou C; gabarito E. O imposto residual precisa de fato gerador e base de cálculo diversos dos impostos já discriminados na Constituição, lei complementar e não cumulatividade. Do produto da arrecadação, 20% pertencem aos Estados e ao DF. Fonte: CF, arts. 154, I, e 157, II; nota P2 - Direito Tributário, linhas 983 e 1003. [[P2 - Direito Tributário#Características e classificação da competência]] |
+I | Você marcou C; gabarito E. Causa: não sabia. O imposto residual precisa de fato gerador e base de cálculo diversos dos impostos já discriminados na Constituição, lei complementar e não cumulatividade. Do produto da arrecadação, 20% pertencem aos Estados e ao DF. Fonte: CF, arts. 154, I, e 157, II; nota P2 - Direito Tributário, linhas 983 e 1003. [[P2 - Direito Tributário#Características e classificação da competência]] |
 
 T | 25/12 16:08 · O art. 150, § 5º, diz impostos; a Lei 12.741/2012 foi além e alcançou tributos |
 MCQ | Quanto ao esclarecimento do consumidor, compare o art. 150, § 5º, da Constituição com a lei que o concretizou. |
@@ -545,7 +545,7 @@ O | (B) A Constituição menciona tributos, e a lei se limita a impostos. |
 O | (C) Ambas se limitam a impostos. |
 O | (D) Ambas mencionam tributos. |
 O | (E) A Constituição menciona impostos, e a lei se limita a contribuições. |
-I | Você marcou B; gabarito A. Causa: chute. A Constituição manda esclarecer os consumidores sobre os impostos que incidam sobre mercadorias e serviços. A lei ampliou: totalidade dos tributos federais, estaduais e municipais. Fonte: CF, art. 150, § 5º; Lei 12.741/2012, art. 1º; nota P2 - Direito Tributário, linha 1647. [[P2 - Direito Tributário#Transparência (art. 150, §5º) — Lei 12.741/2012]] |
+I | Você marcou B; gabarito A. Causa: não sabia. A Constituição manda esclarecer os consumidores sobre os impostos que incidam sobre mercadorias e serviços. A lei ampliou: totalidade dos tributos federais, estaduais e municipais. Fonte: CF, art. 150, § 5º; Lei 12.741/2012, art. 1º; nota P2 - Direito Tributário, linha 1647. [[P2 - Direito Tributário#Transparência (art. 150, §5º) — Lei 12.741/2012]] |
 
 T | 25/12 16:08 · Documento fiscal traz valor aproximado de todos os tributos que influem no preço, dos três níveis |
 MCQ | Na venda ao consumidor, o documento fiscal deve informar |
@@ -554,7 +554,7 @@ O | (A) o valor exato dos tributos federais, estaduais e municipais. |
 O | (B) o valor aproximado apenas dos tributos federais. |
 O | (C) o valor exato dos tributos devidos ao ente que autorizou o documento. |
 O | (D) o valor aproximado dos tributos federais e estaduais, dispensados os municipais. |
-I | Você marcou C; gabarito E. A lei pede valor aproximado, não exato, e a totalidade dos tributos federais, estaduais e municipais que influem na formação do preço, não só os do ente que autorizou o documento. Fonte: Lei 12.741/2012, art. 1º; nota P2 - Direito Tributário, linhas 1647 a 1650. [[P2 - Direito Tributário#Transparência (art. 150, §5º) — Lei 12.741/2012]] |
+I | Você marcou C; gabarito E. Causa: não sabia. A lei pede valor aproximado, não exato, e a totalidade dos tributos federais, estaduais e municipais que influem na formação do preço, não só os do ente que autorizou o documento. Fonte: Lei 12.741/2012, art. 1º; nota P2 - Direito Tributário, linhas 1647 a 1650. [[P2 - Direito Tributário#Transparência (art. 150, §5º) — Lei 12.741/2012]] |
 
 T | 25/12 16:32 · Trânsito em julgado com efeito vinculante vincula também a administração tributária |
 MCQ | Transitou em julgado decisão definitiva do STF, com efeito vinculante no âmbito judicial, sobre um tributo federal. Quanto à Receita Federal, essa decisão |
@@ -563,7 +563,7 @@ O | (A) só a vincula depois de lei que a incorpore. |
 O | (B) só a vincula nos processos em que ela foi parte. |
 O | (C) serve apenas de orientação, sem vincular. |
 O | (E) só a vincula depois de confirmada pelo STJ. |
-I | Você marcou B; gabarito D. Causa: chute. O CTN estende à administração tributária a decisão definitiva do STF ou do STJ que já vincula os juízes. Limitar às partes seria tratar a decisão como comum, sem efeito vinculante. Fonte: CTN, art. 194-A (LC 236/2026); nota P2 - Direito Tributário, heading Fiscalização e Dívida Ativa. [[P2 - Direito Tributário#Fiscalização e Dívida Ativa (LC 236/2026)]] |
+I | Você marcou B; gabarito D. Causa: não sabia. O CTN estende à administração tributária a decisão definitiva do STF ou do STJ que já vincula os juízes. Limitar às partes seria tratar a decisão como comum, sem efeito vinculante. Fonte: CTN, art. 194-A (LC 236/2026); nota P2 - Direito Tributário, heading Fiscalização e Dívida Ativa. [[P2 - Direito Tributário#Fiscalização e Dívida Ativa (LC 236/2026)]] |
 
 T | 25/12 16:32 · Baixo recolhimento espontâneo: 60 dias úteis da exigibilidade |
 MCQ | Um contribuinte tem histórico de baixo recolhimento espontâneo. Salvo lei em sentido contrário, o crédito definitivamente constituído contra ele deve ser encaminhado para inscrição em dívida ativa em até |
@@ -572,7 +572,7 @@ O | (B) 60 dias corridos da exigibilidade. |
 O | (C) 90 dias úteis da exigibilidade. |
 O | (D) 120 dias úteis da exigibilidade. |
 O | (E) 180 dias corridos da exigibilidade. |
-I | Você marcou B; gabarito A. Causa: chute. O número estava certo; a contagem, não. Os três prazos são em dias úteis: 90 na regra, até 120 para maior conformidade e 60 para baixo recolhimento espontâneo. Fonte: CTN, art. 201, § 3º (LC 236/2026); nota P2 - Direito Tributário, heading Fiscalização e Dívida Ativa. [[P2 - Direito Tributário#Fiscalização e Dívida Ativa (LC 236/2026)]] |
+I | Você marcou B; gabarito A. Causa: não sabia. O número estava certo; a contagem, não. Os três prazos são em dias úteis: 90 na regra, até 120 para maior conformidade e 60 para baixo recolhimento espontâneo. Fonte: CTN, art. 201, § 3º (LC 236/2026); nota P2 - Direito Tributário, heading Fiscalização e Dívida Ativa. [[P2 - Direito Tributário#Fiscalização e Dívida Ativa (LC 236/2026)]] |
 
 T | 25/12 16:32 · Terceiro intimado por escrito pelo Fisco deve informar, sem ordem judicial |
 MCQ | A Receita Federal intimou por escrito uma administradora de imóveis a informar os aluguéis de um cliente. Orientada por advogado, ela não respondeu. A conduta da administradora foi |
@@ -581,4 +581,25 @@ O | (A) correta, pois o pedido da Receita é ilegal. |
 O | (B) correta, pois só ordem judicial a obrigaria. |
 O | (C) correta, pois só o Banco Central poderia pedir os dados. |
 O | (E) incorreta, salvo se o contrato com o cliente vedar a informação. |
-I | Você marcou B; gabarito D. Basta a intimação escrita da autoridade administrativa. As administradoras de bens estão entre os terceiros obrigados a informar. A ressalva é o segredo profissional imposto por lei, não o contrato. Fonte: CTN, art. 197, III e parágrafo único; nota P2 - Direito Tributário, heading Fiscalização Tributária. [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] |
+I | Você marcou B; gabarito D. Causa: não sabia. Basta a intimação escrita da autoridade administrativa. As administradoras de bens estão entre os terceiros obrigados a informar. A ressalva é o segredo profissional imposto por lei, não o contrato. Fonte: CTN, art. 197, III e parágrafo único; nota P2 - Direito Tributário, heading Fiscalização Tributária. [[P2 - Direito Tributário#Fiscalização Tributária (arts. 194 a 200 do CTN)]] |
+
+T | 25/12 16:59 · ADI 2.405: Estado pode criar por lei própria, ordinária ou complementar, a dação em móveis e imóveis |
+MCQ | Um Estado quer criar, para seus créditos tributários, nova modalidade de extinção por dação em bens. Segundo a jurisprudência do STF, essa modalidade |
+A | (E) pode abranger móveis e imóveis, por lei estadual complementar ou ordinária. |
+O | (A) viola o conceito de tributo, que deve ser pago em moeda. |
+O | (B) só pode abranger imóveis, por lei complementar estadual. |
+O | (C) viola o CTN, que só admite a dação em imóveis. |
+O | (D) só pode abranger móveis, por lei complementar estadual. |
+I | Você marcou C; gabarito E. Causa: não sabia. O CTN só prevê a dação em imóveis, mas não proíbe outras. Na ADI 2.405, o STF decidiu que o ente pode criar formas de quitar os próprios créditos por lei sua, sem reserva de lei complementar federal. Fonte: STF, ADI 2.405/RS; CTN, art. 156, XI; nota P2 - Direito Tributário, linhas 125, 128 e 3807. [[P2 - Direito Tributário#Os cinco elementos do art. 3º (detalhados)]] |
+
+T | 25/12 16:59 · IS pode repetir fato gerador e base; IPI zero em 2027 tem exceção da Zona Franca |
+MCQ | I. O Imposto Seletivo poderá ter o mesmo fato gerador e a mesma base de cálculo de outros tributos.
+II. O IPI terá alíquota zero em todo o país a partir de 2027.
+III. A reforma previu contribuições estaduais transitórias sobre produtos primários e semielaborados.
+Está correto o que se afirma em |
+A | (C) I e III, apenas. |
+O | (A) I, apenas. |
+O | (B) I e II, apenas. |
+O | (D) II e III, apenas. |
+O | (E) II, apenas. |
+I | Você marcou E; gabarito C. Causa: não sabia. O item II falha no 'em todo o país': o IPI continua para produtos com industrialização incentivada na Zona Franca de Manaus. O I e o III estão no texto constitucional: o Imposto Seletivo pode repetir fato gerador e base, e os Estados que tinham fundos ligados ao ICMS podem cobrar a contribuição até 31/12/2043. Fonte: CF, art. 153, § 6º, V; ADCT, arts. 126, III, e 136; nota P2 - Reforma Tributária, linhas 756, 1140 e 1182. [[P2 - Direito Tributário#Reforma Tributária: EC 132/2023, LC 214/2025 e LC 227/2026]] |

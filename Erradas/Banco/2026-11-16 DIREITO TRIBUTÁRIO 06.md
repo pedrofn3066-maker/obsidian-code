@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "CD1"
 situacao: dominado
 volta_em: 2026-12-01
-erros_heading: 1
+erros_heading: 2
 ---
 # só bens imóveis
 

@@ -15,7 +15,7 @@ nota: "P2 - Direito Previdenciário"
 secao: "MEI e quem recolhe pelo contribuinte individual: Q17 FGV 2023 (LC 123/2006, arts. 18-A e 18-C; LC 238/2026; Lei 10.666/2003, arts. 4º e 4º-A)"
 conceito: "CI equiparado a empresa não desconta do CI contratado; empresa e cooperativa de trabalho descontam"
 conf: "?"
-causa: "chute"
+causa: "desatenção"
 nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando

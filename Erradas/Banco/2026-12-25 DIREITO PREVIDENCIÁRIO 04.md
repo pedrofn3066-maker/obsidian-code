@@ -15,7 +15,7 @@ nota: "P2 - Direito Previdenciário"
 secao: "Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)"
 conceito: "mesma família: quem serve à pousada é empregado; babá contínua é doméstica; lavador de um dia por conta própria é contr…"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "intermediário"
 lote: "P2"
 situacao: ainda errando

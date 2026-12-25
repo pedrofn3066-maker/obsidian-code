@@ -1606,5 +1606,75 @@
    ],
    "fonte": "MATERIAS/P2 - Direito Previdenciário.md:1166-1171 (doméstico e diarista) e 1204-1207 (avulso); LC 150/2015, art. 1º; RPS, art. 9º, II, VI e § 15, VI; a lógica é leitura didática"
   }
+ },
+ {
+  "nota": "P2 - Comércio Internacional",
+  "heading": "Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)",
+  "dia": "2026-12-25",
+  "n": 4,
+  "formato": "confronto",
+  "motivo": "o mesmo ponto caiu 2 vezes (subsídio não é específico se o acesso é automático e por critério objetivo e horizontal, como número de empregados)",
+  "endereco": "Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)",
+  "min": 6,
+  "conteudo": {
+   "logica": "1. Todo governo gasta com a economia: estrada, escola, imposto baixo para todos. Se qualquer gasto fosse atacável, nada escaparia. O sistema só mira o subsídio que **escolhe vencedores**.\n2. Isso é a **especificidade**. A pergunta é uma só: alguém ficou de fora por escolha do governo?\n3. Escolher empresa ou setor é específico. Escolher **lugar** também: a empresa de fora da região não entra, mesmo que lá dentro caibam vários setores.\n4. Critério objetivo, automático e horizontal, como número de empregados, não escolhe ninguém: quem cumpre, entra. Não é específico.\n5. Daí o encadeamento: **não específico, não acionável**. A análise para ali.\n6. Os proibidos (meta de exportação e preferência por insumo nacional) distorcem o comércio pelo próprio desenho. Por isso são tratados como específicos, e a OMC dispensa a prova de dano.\n7. A medida brasileira tem outra função: **reparar** a indústria nacional. Sem dano não há o que reparar, então dano e nexo são exigidos sempre, até do proibido.",
+   "exemplo": "O país Z tem três programas. O primeiro dá crédito a toda empresa com faturamento até certo teto, de forma automática: não é específico, e a análise acaba. O segundo só atende fábricas de uma ilha: é específico, e o Brasil pode agir se provar dano e nexo. O terceiro paga um prêmio por unidade exportada: é proibido; o Brasil pode reclamar na OMC sem provar dano, mas, para cobrar o direito compensatório aqui, precisa provar que a indústria nacional foi prejudicada.",
+   "bizu": [
+    "Alguém ficou de fora por escolha do governo? Então é específico.",
+    "Escolheu lugar, escolheu empresa.",
+    "Porte com regra automática não escolhe ninguém: não específico, não acionável.",
+    "Proibido: exportar mais ou usar insumo nacional.",
+    "OMC ataca a prática; Brasil repara o dano."
+   ],
+   "confronto": {
+    "colunas": [
+     "",
+     "OMC",
+     "Brasil (medida compensatória)"
+    ],
+    "linhas": [
+     [
+      "quem reage",
+      "um Estado reclama de outro Estado",
+      "a autoridade brasileira investiga a importação"
+     ],
+     [
+      "o que se busca",
+      "que a prática seja contestada",
+      "neutralizar o prejuízo à indústria nacional"
+     ],
+     [
+      "subsídio proibido",
+      "contestável sem prova de dano",
+      "é específico por definição, mas ainda exige dano e nexo"
+     ],
+     [
+      "subsídio específico comum",
+      "recorrível, com dano a outro membro",
+      "acionável; a medida exige dano e nexo"
+     ],
+     [
+      "subsídio não específico",
+      "fora das disciplinas do Acordo",
+      "não acionável"
+     ]
+    ]
+   },
+   "perguntas": [
+    {
+     "p": "Por que um subsídio regional é específico mesmo quando atende vários setores?",
+     "r": "Porque exclui as empresas de fora da região: o governo escolheu quem pode receber."
+    },
+    {
+     "p": "Um subsídio não é específico. O que acontece com a medida compensatória, e por quê?",
+     "r": "Não cabe: só o subsídio específico é acionável."
+    },
+    {
+     "p": "Por que o subsídio proibido dispensa dano na OMC, mas não na medida brasileira?",
+     "r": "A OMC contesta a prática em si; a medida brasileira existe para neutralizar um prejuízo, que precisa ser provado com o nexo."
+    }
+   ],
+   "fonte": "MATERIAS/P2 - Comércio Internacional.md:1830-1847 e lupa das duas réguas; requisitos da medida no heading Investigação compensatória; Decreto 10.839/2021, arts. 10 a 14; a lógica é leitura didática"
+  }
  }
 ]

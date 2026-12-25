@@ -10,7 +10,7 @@ slot:
 total: 4
 acertos: 2
 tempo_min: 4
-erro_tipo:
+erro_tipo: desatencao
 banca: FGV
 origem: aula
 tec:

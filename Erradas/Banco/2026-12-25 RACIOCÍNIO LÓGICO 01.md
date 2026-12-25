@@ -15,7 +15,7 @@ nota: "P1 - Raciocínio Lógico"
 secao: "Diagramas Lógicos e Lógica de Primeira Ordem"
 conceito: "negação de 'todo A é B ou C': algum A não é B e não é C"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando

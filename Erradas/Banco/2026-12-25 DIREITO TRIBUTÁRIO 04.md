@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "Fiscalização e Dívida Ativa (LC 236/2026)"
 conceito: "encaminhamento à dívida ativa: 90 dias úteis, até 120 com maior conformidade, 60 com baixo recolhimento espontâneo"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando

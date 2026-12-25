@@ -15,7 +15,7 @@ nota: "P2 - Reforma Tributária"
 secao: "BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações"
 conceito: "cashback automático na cobrança: energia, água, esgoto, gás canalizado e telecom; GLP fora"
 conf: ""
-causa: ""
+causa: "desatenção"
 nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando

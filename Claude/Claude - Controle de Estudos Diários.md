@@ -30,6 +30,20 @@ tags:
 > * **Matéria:** [[Claude - P2 - Comércio Internacional|P2 - Comércio Internacional]]
 >   * **Assunto:** liquidação em D+3 já é câmbio futuro (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta, com quadro).
+>   * **Assunto:** Critério objetivo, automático e horizontal: não específico, logo não acionável (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** Vantagem dada a qualquer país vale para o produto similar de todos os membros, só deles (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** OMC dispensa o dano no subsídio proibido; a medida compensatória brasileira exige dano e nexo (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** Acordo expresso após as negociações diretas: instância única, fatos e direito, sem passar pelo GMC (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** Limitado a empresas de uma região delimitada: específico (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** Julgamento ex aequo et bono fecha o recurso de revisão ao TPR (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
+>   * **Assunto:** Reunião ao menos a cada dois anos: Conferência Ministerial; nos intervalos, Conselho Geral (lote P4 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Comércio Internacional (análise enxuta).
 > * **Matéria:** [[Claude - P1 - Auditoria|P1 - Auditoria]]
 >   * **Assunto:** o auditor só mexe no risco de detecção, não no de controle (lote R3 da /revisao).
 >   * **Ação:** Salvo em Claude - P1 - Auditoria (análise enxuta, com quadro).
@@ -57,6 +71,10 @@ tags:
 >   * **Assunto:** Terceiro intimado por escrito pelo Fisco deve informar, sem ordem judicial (lote P2 da /slot S2).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
 >   * **Assunto:** Trânsito em julgado com efeito vinculante vincula também a administração tributária (lote P2 da /slot S2).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** ADI 2.405: Estado pode criar por lei própria, ordinária ou complementar, a dação em móveis e imóveis (lote P3 da /slot S3).
+>   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
+>   * **Assunto:** IS pode repetir fato gerador e base; IPI zero em 2027 tem exceção da Zona Franca (lote P3 da /slot S3).
 >   * **Ação:** Salvo em Claude - P2 - Direito Tributário (análise enxuta).
 > * **Matéria:** [[Claude - P1 - Raciocínio Lógico|P1 - Raciocínio Lógico]]
 >   * **Assunto:** A negação de 'todo... ou...' troca todo por há, nega as duas partes e troca ou por e (lote P1 da /slot S2).

@@ -15,7 +15,7 @@ nota: "P2 - Reforma Tributária"
 secao: "BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações"
 conceito: "cashback: RFB/CGIBS disponibilizam em 15 dias; agente financeiro transfere em 10 dias"
 conf: "?"
-causa: "chute"
+causa: "desatenção"
 nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando

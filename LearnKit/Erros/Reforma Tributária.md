@@ -118,7 +118,7 @@ O | (A) nas três operações. |
 O | (B) apenas no botijão de gás. |
 O | (C) na conta de água e no botijão de gás. |
 O | (E) apenas nas compras do mercado. |
-I | Você marcou C; gabarito D. A lei manda devolver na cobrança nos serviços que chegam à casa em conta: energia, água, esgoto, gás canalizado e telecomunicações. O botijão tem o percentual maior de devolução (100% da CBS e 20% do IBS), mas não está na lista do momento da cobrança; segue o momento definido em regulamento, como o mercado. Fonte: LC 214/2025, arts. 116, caput e § 1º, e 118, I (Planalto, lido em 25/12/2026). [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] |
+I | Você marcou C; gabarito D. Causa: desatenção. A lei manda devolver na cobrança nos serviços que chegam à casa em conta: energia, água, esgoto, gás canalizado e telecomunicações. O botijão tem o percentual maior de devolução (100% da CBS e 20% do IBS), mas não está na lista do momento da cobrança; segue o momento definido em regulamento, como o mercado. Fonte: LC 214/2025, arts. 116, caput e § 1º, e 118, I (Planalto, lido em 25/12/2026). [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] |
 
 T | 25/12 16:32 · Órgão gestor tem 15 dias; agente financeiro, 10 |
 MCQ | Apurada a devolução, o órgão gestor liberou o valor ao agente financeiro no 12º dia. O agente o transferiu à família 14 dias após a liberação. Quanto aos prazos legais, |
@@ -127,4 +127,4 @@ O | (A) os dois cumpriram o prazo. |
 O | (B) os dois descumpriram o prazo. |
 O | (D) só o órgão gestor descumpriu o prazo. |
 O | (E) a lei não fixa prazo para nenhum dos dois. |
-I | Você marcou A; gabarito C. Causa: chute. O órgão gestor tem até 15 dias após a apuração para liberar: 12 está no prazo. O agente financeiro tem até 10 dias após a liberação para transferir: 14 passou. Fonte: LC 214/2025, art. 116, §§ 3º e 4º (Planalto, lido em 25/12/2026). [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] |
+I | Você marcou A; gabarito C. Causa: desatenção. O órgão gestor tem até 15 dias após a apuração para liberar: 12 está no prazo. O agente financeiro tem até 10 dias após a liberação para transferir: 14 passou. Fonte: LC 214/2025, art. 116, §§ 3º e 4º (Planalto, lido em 25/12/2026). [[P2 - Reforma Tributária#BLOCO 4 . LC 214: Operacionalização, Cashback, Cesta Básica Nacional, Importações e Exportações]] |

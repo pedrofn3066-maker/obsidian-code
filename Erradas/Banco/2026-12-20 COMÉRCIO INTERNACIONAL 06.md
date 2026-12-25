@@ -19,8 +19,8 @@ causa: "desatenção"
 nivel: "intermediário"
 lote: "P2"
 situacao: ainda errando
-volta_em: 2026-12-24
-erros_heading: 8
+volta_em: 2026-12-26
+erros_heading: 10
 ---
 # acesso direto pede acordo expresso, sem GMC
 

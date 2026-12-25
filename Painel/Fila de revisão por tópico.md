@@ -11,12 +11,13 @@ Gerado por `python3 PY/revisao-fila.py` em 25/12/2026 13:32. **Não edite à mã
 
 Dois olhares juntos: o **plano do dia** (`PY/plano-dia.py`: erro recente, agenda vencida, esquecimento pelo `dom`, com o remédio do `erro_tipo`) e a **fila da /aula** (`PY/aula-fila.py`: o que volta hoje, ilusão de saber, dominados que vencem). Só as notas de MATERIAS/; RS, Santos e Bahia ficam de fora.
 
-**Hoje (25/12/2026):** 10 tópico(s) travado(s) · 5 ilusão(ões) de saber · 16 tópico(s) para reler · 31 para refazer · 18 por esquecimento · 751 conceito(s) voltam hoje · 211 dominado(s) vencem.
+**Hoje (25/12/2026):** 11 tópico(s) travado(s) · 5 ilusão(ões) de saber · 16 tópico(s) para reler · 31 para refazer · 18 por esquecimento · 751 conceito(s) voltam hoje · 211 dominado(s) vencem.
 
 ## 🧱 Travados (3 erros nas últimas 6 respostas) — destravar antes de mais questão
 
 | Tópico | Por quê | Peso | Comece por |
 | --- | --- | --- | --- |
+| [[P2 - Comércio Internacional#Cláusula da nação mais favorecida (GATT, art. I)]] | o mesmo ponto caiu 2 vezes (NMF: vantagem dada a um país estende-se imediata e incondicionalmente ao produto similar dos demais membros) | 2 | o confronto |
 | [[P2 - Comércio Internacional#Logística integrada: conceito, atividades primárias × de apoio (Ballou) e três dimensões logísticas (Martins e Alt)]] | 3 pontos diferentes do mesmo tópico: falta a base que liga um ao outro | 2 | a lógica |
 | [[P2 - Direito Tributário#Limitações ao Poder de Tributar;]] | os erros são de número, prazo ou limite | 2 | o bizu |
 | [[P2 - Legislação Aduaneira#Portos, aeroportos e pontos de fronteira alfandegados; alfandegamento (RA, arts. 8º, 13, 13-A e 14)]] | o mesmo ponto caiu 2 vezes (cidades fronteiriças: ponto de fronteira para tráfego local e exclusivo de veículos matriculados nelas) | 2 | o confronto |

@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "Características e classificação da competência"
 conceito: "imposto residual: lei complementar, não cumulativo, fato gerador e base novos; 20% aos Estados e ao DF"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "intermediário"
 lote: "P1"
 situacao: ainda errando

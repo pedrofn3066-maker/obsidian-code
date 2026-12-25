@@ -374,7 +374,7 @@ cssclasses:
 - [ ] status [dom:: 0] [peso:: 2]
 
 - **Personalidade jurídica** própria e os privilégios e imunidades necessários às funções (art. VIII) (p. 24).
-- **Conferência Ministerial:** <mark style="background:rgba(255,0,0,0.25)">órgão máximo</mark>, com representantes de **todos** os membros, reúne-se <mark>ao menos uma vez a cada dois anos</mark> e decide sobre qualquer assunto dos acordos multilaterais (art. IV, § 1º).
+- **Conferência Ministerial:** <mark style="background:rgba(255,0,0,0.25)">órgão máximo</mark>, com representantes de **todos** os membros, reúne-se <mark><mark style="background:rgba(255,0,0,0.25)">ao menos uma vez a cada dois anos</mark></mark> e decide sobre qualquer assunto dos acordos multilaterais (art. IV, § 1º).
 - **Conselho Geral:** também com **todos** os membros, reúne-se quando cabível e <mark>exerce as funções da Conferência nos intervalos</mark> (art. IV, § 2º). Funciona ainda como **Órgão de Solução de Controvérsias** e como **Órgão de Exame das Políticas Comerciais**, cada um podendo ter presidente próprio (art. IV, §§ 3º e 4º).
 - **Três Conselhos** sob o Conselho Geral (art. IV, § 5º): **Bens** (supervisiona o Anexo 1A), **Serviços** (GATS) e **TRIPS**. Cada um cria os **comitês** de que precisar (§ 6º); os comitês do Anexo 1A cuidam de acordos como agricultura, SPS, TBT e TRIMS (p. 25).
 - **Comitês da Conferência Ministerial** (art. IV, § 7º): Comércio e Desenvolvimento, Restrições por Balanço de Pagamentos e Assuntos Orçamentários, Financeiros e Administrativos (o PDF cita ainda Comércio e Meio Ambiente e Acordos Regionais, p. 25).
@@ -1248,7 +1248,7 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   1. **Negociações diretas (obrigatória):** prazo máximo de <mark>15 dias</mark> da comunicação de início da controvérsia, salvo acordo diverso (art. 5º, § 1º).
   2. **Intervenção do GMC (facultativa):** <mark style="background:rgba(255,0,0,0.25)">só ocorre por **comum acordo**</mark> dos Estados envolvidos — ou por pedido justificado de **terceiro Estado Parte** ao fim das negociações diretas (nesse caso, não interrompe arbitragem já iniciada salvo acordo). O GMC emite recomendações em <mark>30 dias</mark>.
   3. **Tribunal Arbitral Ad Hoc — TAH (unilateral):** não resolvida a controvérsia (com ou sem GMC), **qualquer Estado envolvido** pode acionar o TAH. Composto por **3 árbitros** (1 de cada parte da lista registrada na SM + 3º de comum acordo; sem acordo, a **SM sorteia**, excluídos nacionais das partes). Prazo para o laudo: <mark>60 dias, prorrogáveis por mais 30</mark>.
-  4. **Tribunal Permanente de Revisão — TPR:** (a) via **recurso de revisão** de qualquer parte contra laudo do TAH, limitado a <mark>questões de direito e interpretações jurídicas</mark> (laudo do TPR prevalece e é definitivo); ou (b) **<mark style="background:rgba(255,0,0,0.25)">acesso direto em instância única</mark>** após as negociações diretas, mediante <mark><mark style="background:rgba(255,0,0,0.25)">acordo expresso</mark></mark> das partes (sem limitação a questões de direito).
+  4. **Tribunal Permanente de Revisão — TPR:** (a) via **recurso de revisão** de qualquer parte contra laudo do TAH, limitado a <mark>questões de direito e interpretações jurídicas</mark> (laudo do TPR prevalece e é definitivo); ou (b) **<mark style="background:rgba(255,0,0,0.25)">acesso direto em instância única</mark>** <mark style="background:rgba(255,0,0,0.25)">após as negociações diretas</mark>, mediante <mark><mark style="background:rgba(255,0,0,0.25)">acordo expresso</mark></mark> das partes (sem limitação a questões de direito).
 - **Direito aplicável, *ex aequo et bono*, votação e sanções (p. 81):** julgam pelas fontes jurídicas do Mercosul + princípios/disposições de Direito Internacional aplicáveis. Por **acordo das partes**, podem julgar ***ex aequo et bono*** (equidade) — nesse caso, <mark>não cabe recurso de revisão ao TPR</mark> <mark style="background:rgba(255,0,0,0.25)">(pois não há questão de direito)</mark>. Decisões tomadas por **maioria**, em **votos confidenciais**, com laudos **obrigatórios**. Descumprido o laudo (**art. 31**), a outra parte pode aplicar **medidas compensatórias temporárias** (ex.: suspensão de concessões ou obrigações equivalentes).
 
 > [!tip]- Lupa: o que é obrigatório, o que pede consenso e o bloqueio do *ex aequo et bono*
@@ -1831,20 +1831,20 @@ Tudo neste `###` é só pelo PDF (p. 15–21).
   - é específico se a lei ou a autoridade <mark>limita explicitamente</mark> o acesso a determinadas empresas (I);
   - **não** é específico se o acesso depende de **critérios objetivos**, <mark style="background:rgba(255,0,0,0.25)">imparciais, econômicos e horizontais</mark> (número de empregados, porte), com elegibilidade **automática** e verificável (II e § 1º);
   - mesmo sem especificidade aparente, pode ser específico **de fato**: uso por poucas empresas, uso predominante, parcela desproporcional, modo de exercer a discricionariedade (III).
-- **Regional** (art. 11): limitado a empresas de uma <mark>região geográfica delimitada</mark> é específico. **Alíquota tributária geral**, de qualquer nível de governo, não é subsídio específico (par. ún.).
+- **Regional** (art. 11): limitado a empresas de uma <mark><mark style="background:rgba(255,0,0,0.25)">região geográfica delimitada</mark></mark> é específico. **Alíquota tributária geral**, de qualquer nível de governo, não é subsídio específico (par. ún.).
 - **Prova:** a especificidade tem de ser fundamentada em **evidências positivas** (art. 12).
 - **Proibidos** (art. 13), salvo o Acordo sobre Agricultura:
   - vinculados, de fato ou de direito, ao <mark>desempenho exportador</mark> (I);
   - vinculados ao <mark>uso preferencial de produto doméstico</mark> em vez do importado (conteúdo nacional) (II);
   - dar subsídio a empresa que **por acaso** exporta não basta para ser subsídio à exportação (§ 2º);
   - proibido é **considerado específico** (§ 3º).
-- **Acionável** (art. 14): o subsídio <mark>específico</mark> é acionável e sujeito a medida compensatória. Não específico = não acionável.
+- **Acionável** (art. 14): o subsídio <mark>específico</mark> é acionável e sujeito a medida compensatória. <mark style="background:rgba(255,0,0,0.25)">Não específico = não acionável</mark>.
 - **Classificação da OMC** (Acordo SMC, pelo PDF, p. 50–52), que serve para levar o caso ao **Órgão de Solução de Controvérsias**:
   - **proibidos:** contestáveis **sem prova de dano**;
   - **recorríveis:** específicos e com dano a outro membro (dano à indústria, anulação de vantagens do GATT ou **grave dano**; grave dano, entre outros, quando o subsídio passa de **5%** ou cobre prejuízo operacional ou perdoa dívida);
   - **irrecorríveis:** não específicos, autorizados pelo Acordo sobre Agricultura ou de assistência a **pesquisa**, a **região desfavorecida** ou a **adaptação ambiental** (Acordo SMC, art. 8.2).
   - ⚠️ **O que caducou:** a categoria do art. 8.2 (pesquisa, região, ambiente) e a presunção de grave dano (caso dos 5%) eram provisórias, por 5 anos, e <mark>caducaram em 31/12/1999</mark>, sem prorrogação (OMC). Hoje se trabalha com **proibidos** e **recorríveis**; o subsídio não específico segue fora das disciplinas do Acordo.
-- ⚠️ **Dano na via interna:** na OMC, o subsídio proibido dispensa dano. No Brasil ele só é "considerado específico" (art. 13, § 3º) e a medida compensatória ainda exige **dano e nexo** (p. 50–51).
+- ⚠️ **Dano na via interna:** na OMC, o subsídio proibido dispensa dano. No Brasil ele só é "considerado específico" (art. 13, § 3º) e a medida compensatória ainda exige **<mark style="background:rgba(255,0,0,0.25)">dano e nexo</mark>** (p. 50–51).
 
 > [!quote]- Texto literal: Decreto 10.839/2021, arts. 10 a 14 (Planalto)
 > Art. 10. Com vistas a determinar se um subsídio, nos termos do disposto no art. 9º, é específico a uma empresa ou indústria, ou a um grupo de empresas ou indústrias, doravante denominadas determinadas empresas, na jurisdição da autoridade outorgante, serão aplicados os seguintes princípios:

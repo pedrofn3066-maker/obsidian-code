@@ -20,7 +20,7 @@ nivel: "iniciante"
 lote: "5"
 situacao: acertou depois
 volta_em: 2026-12-22
-erros_heading: 8
+erros_heading: 10
 ---
 # a passagem pelo GMC não é obrigatória
 

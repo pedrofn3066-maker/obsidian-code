@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "Fiscalização Tributária (arts. 194 a 200 do CTN)"
 conceito: "administradora de bens intimada por escrito deve informar bens e negócios de terceiros, sem ordem judicial"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "intermediário"
 lote: "P2"
 situacao: ainda errando

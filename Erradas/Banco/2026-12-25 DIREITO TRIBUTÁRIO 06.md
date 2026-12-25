@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "Fiscalização e Dívida Ativa (LC 236/2026)"
 conceito: "decisão definitiva do STF ou do STJ com efeito vinculante, transitada em julgado, vincula também a administração tribut…"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "iniciante"
 lote: "P2"
 situacao: ainda errando

@@ -15,7 +15,7 @@ nota: "P2 - Direito Previdenciário"
 secao: "Empregado doméstico: requisitos, mais de 2 dias por semana e diarista (LC 150/2015, art. 1º; Lei 8.212/1991, art. 12, II; RPS, art. 9º, II e § 15, VI)"
 conceito: "diarista até 2 dias por semana, por conta própria, é contribuinte individual, não doméstica"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando

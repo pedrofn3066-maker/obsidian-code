@@ -27,6 +27,55 @@ tags:
 > > [!info]- 🔗 Na matéria
 > > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] — `MATERIAS/P2 - Comércio Internacional.md:3378` e `:3386` · IOF: `MATERIAS/P2 - Legislação Tributária Federal.md:7554`
 
+> [!question]- 25/12/2026 · P2 - Comércio Internacional · Critério objetivo, automático e horizontal: não específico, logo não acionável (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Específico abre a porta; sem ele, não há ação.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)]] — Decreto 10.839/2021, arts. 10, II e § 1º, e 14; nota P2 - Comércio Internacional, heading Especificidade e as classificações
+
+> [!question]- 25/12/2026 · P2 - Comércio Internacional · Vantagem dada a qualquer país vale para o produto similar de todos os membros, só deles (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Dispara: qualquer país. Beneficia: só membro.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Cláusula da nação mais favorecida (GATT, art. I)]] — GATT 1947, art. I, § 1º; nota P2 - Comércio Internacional, heading Cláusula da nação mais favorecida
+
+> [!question]- 25/12/2026 · P2 - Comércio Internacional · OMC dispensa o dano no subsídio proibido; a medida compensatória brasileira exige dano e nexo (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Na OMC ataca-se a prática; no Brasil repara-se o dano.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)]] — Decreto 10.839/2021, arts. 13, § 3º, e 14; Acordo SMC; nota P2 - Comércio Internacional, heading Especificidade e as classificações
+
+> [!question]- 25/12/2026 · P2 - Comércio Internacional · Acordo expresso após as negociações diretas: instância única, fatos e direito, sem passar pelo GMC (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Negociou e concordou: vai direto.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] — Protocolo de Olivos (Decreto 4.982/2004); nota P2 - Comércio Internacional, heading Mercosul: solução de controvérsias
+
+> [!question]- 25/12/2026 · P2 - Comércio Internacional · Limitado a empresas de uma região delimitada: específico (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Escolheu lugar, escolheu empresa.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)]] — Decreto 10.839/2021, art. 11; nota P2 - Comércio Internacional, heading Especificidade e as classificações
+
+> [!question]- 25/12/2026 · P2 - Comércio Internacional · Julgamento ex aequo et bono fecha o recurso de revisão ao TPR (análise enxuta do lote P3 da /slot S3)
+> **Explicação do Tutor:**
+> Recurso só de direito; equidade não é direito; logo, sem recurso.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] — Protocolo de Olivos (Decreto 4.982/2004); nota P2 - Comércio Internacional, heading Mercosul: solução de controvérsias
+
+> [!question]- 25/12/2026 · P2 - Comércio Internacional · Reunião ao menos a cada dois anos: Conferência Ministerial; nos intervalos, Conselho Geral (análise enxuta do lote P4 da /slot S3)
+> **Explicação do Tutor:**
+> Data marcada a cada dois anos: Conferência. Entre uma e outra: Conselho.
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Comércio Internacional#Estrutura institucional e processo decisório da OMC (Acordo Constitutivo, arts. IV, VI, VIII e IX)]] — Acordo Constitutivo da OMC, art. IV, §§ 1º e 2º; nota P2 - Comércio Internacional, heading Estrutura institucional e processo decisório da OMC
+
 ### 24/12
 
 > [!question]- 24/12/2026 · P2 - Comércio Internacional · repasse × cobertura, do lado do BACEN (análise enxuta do lote R1 da /revisao S1)

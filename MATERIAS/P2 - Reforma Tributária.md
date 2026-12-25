@@ -1179,7 +1179,7 @@ O inciso VIII do § 1º do art. 225 manda <mark style="background:#fff88f">mante
 >
 > III - o IPI:
 >
-> a) terá suas <mark>alíquotas reduzidas a zero</mark>, <span class="g-cond">exceto</span> em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar; e b) <mark style="background:#fff88f">não incidirá de forma cumulativa com o Imposto Seletivo</mark>.
+> a) terá suas <mark>alíquotas reduzidas a zero</mark>, <span class="g-cond">exceto</span> em relação aos produtos que tenham industrialização incentivada na <mark style="background:rgba(255,0,0,0.25)">Zona Franca de Manaus</mark>, conforme critérios estabelecidos em lei complementar; e b) <mark style="background:#fff88f">não incidirá de forma cumulativa com o Imposto Seletivo</mark>.
 >
 > Art. 127. Em <span class="g-prazo">2027 e 2028</span>, o IBS será cobrado à <mark style="background:rgba(255,0,0,0.25)">alíquota estadual de <span class="g-num">0,05%</span> e à alíquota municipal de <span class="g-num">0,05%</span></mark>. Parágrafo único. No período referido no caput, a alíquota da CBS será <mark style="background:rgba(255,0,0,0.25)">reduzida em <span class="g-num">0,1 ponto percentual</span></mark>.
 >

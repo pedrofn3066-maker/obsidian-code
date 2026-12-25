@@ -2,16 +2,6 @@
 
 Gerado por `python3 PY/learnkit-erros.py` em 25/12/2026: erros ainda errando, sem retreino do `Erradas/Banco`. **Não edite à mão**: regerar sobrescreve (as linhas de id do LearnKit são mantidas). As letras (A)–(E) são as da questão original, para a explicação fazer sentido mesmo com as alternativas embaralhadas.
 
-^learnkit-746524850
-T | 11/12 17:49 · diferenças + economias de escala |
-MCQ | Segundo Paul Krugman, os dois motivos básicos para os países comerciarem são |
-A | (C) as diferenças entre os países e as economias de escala. |
-O | (A) o acúmulo de metais e o superávit comercial. |
-O | (B) as dotações absolutas de fatores e a proteção à indústria nascente. |
-O | (D) a concorrência perfeita e os retornos constantes de escala. |
-O | (E) a semelhança de renda e os conflitos entre nações. |
-I | Você marcou E; gabarito C. Causa: chute. Para Krugman, os países comerciam por diferenças entre si (cada um se especializa no que faz melhor) e por economias de escala (produzir mais e com mais eficiência). A E mistura Linder (semelhança de renda) com a economia política, e erra de novo: para Krugman, pesam mais os conflitos dentro das nações do que os conflitos entre elas. Fonte: P2 - Comércio Internacional.md:43; PDF Estratégia CI aula 1, p. 3–4. [[P2 - Comércio Internacional#Fundamentos do comércio internacional, Mercantilismo e Teoria das Vantagens Absolutas (Adam Smith)]] |
-
 ^learnkit-910903002
 T | 11/12 17:49 · Smith não explica o país melhor em tudo |
 MCQ | Uma crítica à teoria das vantagens absolutas é que ela |
@@ -91,26 +81,6 @@ O | (B) o grupo de especialistas tem 5 membros e prazo de 60 dias. |
 O | (C) o GMC só pode rejeitar a reclamação por maioria. |
 O | (E) o parecer do grupo de especialistas dispensa unanimidade para dar procedência. |
 I | Você marcou C; gabarito D. Causa: chute. A reclamação anda assim: Seção Nacional do GMC → consultas de 15 dias → GMC, que só rejeita por consenso (a C erra ao dizer maioria) → grupo de 3 especialistas, parecer em 30 dias improrrogáveis. Procedência pede parecer unânime. Fonte: MATERIAS/P2 - Comércio Internacional.md:1101-1104 (Protocolo de Olivos, arts. 41 a 43). [[P2 - Comércio Internacional#Mercosul: Tribunal Permanente de Revisão (TPR), opiniões consultivas e reclamações de particulares (Protocolo de Olivos)]] |
-
-^learnkit-247331544
-T | 18/12 12:44 · sem urgência e frete mínimo → aquaviário |
-MCQ | Uma fábrica precisa transportar um grande volume de álcool gel, sem urgência e com o menor frete possível, e sem limitação de localização. O modal adequado é o |
-A | (B) aquaviário. |
-O | (A) aeroviário. |
-O | (C) dutoviário. |
-O | (D) rodoviário. |
-O | (E) infoviário. |
-I | Você marcou D; gabarito B. O aquaviário é o de menor custo unitário e o mais lento: serve a grandes volumes sem pressa. O rodoviário ganha em flexibilidade e prazo, mas custa mais por unidade; aqui a urgência não existia. Fonte: MATERIAS/P2 - Comércio Internacional.md:3442. [[P2 - Comércio Internacional#Sistema de transporte internacional: frota própria × terceirizada e os 5 modais básicos (rodoviário, ferroviário, aquaviário, aéreo e dutoviário)]] |
-
-^learnkit-180356964
-T | 18/12 12:44 · sem protecionismo líquido a terceiros (§ 5º, a) |
-MCQ | Na formação de uma união aduaneira, o GATT exige que a tarifa externa comum e as regras do bloco |
-A | (E) não sejam, no seu conjunto, mais restritivas perante terceiros do que as vigentes nos membros antes do bloco. |
-O | (A) sejam mais restritivas que as anteriores, para proteger o bloco. |
-O | (B) sejam idênticas às do país mais aberto do bloco. |
-O | (C) fiquem dispensadas de exame pela OMC. |
-O | (D) eliminem toda tarifa perante terceiros. |
-I | Você marcou B; gabarito E. Causa: chute. O bloco é exceção à nação mais favorecida, mas não pode virar fortaleza: a TEC e as regras da união aduaneira não podem ser, em seu conjunto, mais restritivas perante terceiros do que antes. Não se exige igualar ao país mais aberto (B), só não piorar na média. Fonte: MATERIAS/P2 - Comércio Internacional.md:728. [[P2 - Comércio Internacional#Estágios de integração regional: ZPT, ALC, União Aduaneira, Mercado Comum, União Econômica e Integração Total (Bela Balassa e GATT, art. XXIV)]] |
 
 ^learnkit-388837995
 T | 18/12 12:44 · mandatos do TPR: 2 anos (renovável 2×) e 3 anos (5º, não renovável) |
@@ -257,15 +227,6 @@ O | (C) entrega os documentos contra o aceite da cambial. |
 O | (D) não participa, porque os documentos vão direto do exportador ao importador. |
 O | (E) atua como banco contratado pelo importador, que é o cliente da operação. |
 I | Você marcou B; gabarito A. Causa: não sabia. Na cobrança, o banco retém os documentos até o pagamento (à vista) ou o aceite (a prazo), mas não garante que o importador pague. **(B)** descreve a carta de crédito. Fonte: `MATERIAS/P2 - Comércio Internacional.md:2369` a `:2373` (só pelo PDF). [[P2 - Comércio Internacional#Remessa sem saque e cobrança documentária: fluxo de documentos, risco e marco à vista × a prazo]] |
-
-T | 21/12 22:49 · a briga sobre o contrato não suspende a carta de crédito |
-MCQ | Um importador discute em juízo o contrato de compra e venda e pede ao banco emitente que não pague a carta de crédito. O exportador apresentou todos os documentos conformes. O banco emitente: |
-A | (C) deve pagar, porque a carta de crédito é autônoma em relação ao contrato. |
-O | (A) deve suspender o pagamento até a decisão judicial sobre o contrato. |
-O | (B) deve inspecionar a mercadoria antes de pagar. |
-O | (D) só deve pagar se o banco avisador não o fizer. |
-O | (E) pode revogar a carta, a pedido do importador. |
-I | Você marcou A; gabarito C. Causa: não sabia. A carta de crédito é independente do contrato comercial: subsiste mesmo com ele questionado em juízo. Documentos conformes, o emitente paga. **(A)** amarra a carta ao contrato. Fonte: `MATERIAS/P2 - Comércio Internacional.md:2392` e `:2401` (só pelo PDF; UCP 600 não conferida na fonte). [[P2 - Comércio Internacional#Carta de crédito (crédito documentário): autonomia, UCP 600, 7 atores e Red Clause]] |
 
 T | 22/12 08:55 · cobrança a prazo libera documentos com o aceite; só a carta obriga banco a pagar |
 MCQ | A exportadora Alfa fez duas vendas ao mesmo importador: a primeira em cobrança documentária a prazo, a segunda com carta de crédito. Nas duas, embarcou a mercadoria e apresentou documentos conformes. O importador recebeu os bens, alegou defeito e se recusou a pagar ambas. É **correto** afirmar que: |
@@ -421,3 +382,66 @@ O | (C) A operação é futura, e tanto a taxa quanto o IOF se definiram na quin
 O | (D) A operação é futura, e tanto a taxa quanto o IOF se definiram na segunda-feira. |
 O | (E) A operação é pronta, a taxa foi definida na quinta-feira e o IOF tornou-se devido na segunda-feira. |
 I | Você marcou B; gabarito A. Causa: desatenção. O câmbio é pronto quando se liquida em até 2 dias úteis da contratação; acima disso é futuro. De segunda a quinta são 3 dias úteis (D+3), portanto futuro. A (B) acerta a taxa na contratação e o IOF na liquidação, e erra só a classificação. Fonte: `MATERIAS/P2 - Comércio Internacional.md:3378` e `:3386` · IOF: `MATERIAS/P2 - Legislação Tributária Federal.md:7554`. [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]] |
+
+T | 25/12 16:59 · OMC dispensa o dano no subsídio proibido; a medida compensatória brasileira exige dano e nexo |
+MCQ | Quanto à prova de dano em caso de subsídio proibido, |
+A | (A) a OMC a dispensa, mas a medida compensatória brasileira a exige. |
+O | (B) a OMC a exige, mas a medida compensatória brasileira a dispensa. |
+O | (C) a OMC e a medida compensatória brasileira a exigem. |
+O | (D) a OMC e a medida compensatória brasileira a dispensam. |
+O | (E) a OMC a exige só quando o subsídio passa de 5%. |
+I | Você marcou C; gabarito A. Causa: não sabia. Na OMC, o subsídio proibido é contestável por si, sem prova de dano. No Brasil, ser proibido só garante a especificidade; a medida compensatória ainda depende de dano à indústria e nexo. Fonte: Decreto 10.839/2021, arts. 13, § 3º, e 14; Acordo SMC; nota P2 - Comércio Internacional, heading Especificidade e as classificações. [[P2 - Comércio Internacional#Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)]] |
+
+T | 25/12 16:59 · Acordo expresso após as negociações diretas: instância única, fatos e direito, sem passar pelo GMC |
+MCQ | Encerradas as negociações diretas sem acordo, dois Estados Partes concordam expressamente em levar a controvérsia direto ao Tribunal Permanente de Revisão. Esse acesso |
+A | (B) é admitido, em instância única, com exame de fatos e de direito. |
+O | (A) é vedado, pois o tribunal só julga recursos. |
+O | (C) é admitido, em instância única, limitado a questões de direito. |
+O | (D) é admitido, desde que o Grupo Mercado Comum já tenha atuado. |
+O | (E) é admitido, com recurso posterior ao Tribunal Arbitral Ad Hoc. |
+I | Você marcou D; gabarito B. Causa: desatenção. Só duas coisas são exigidas: negociações diretas encerradas e acordo expresso. O Grupo Mercado Comum é etapa facultativa. Como não houve julgamento anterior, o tribunal examina fatos e direito. Fonte: Protocolo de Olivos (Decreto 4.982/2004); nota P2 - Comércio Internacional, heading Mercosul: solução de controvérsias. [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |
+
+T | 25/12 16:59 · Limitado a empresas de uma região delimitada: específico |
+MCQ | Um governo subsidia apenas as indústrias instaladas em certo vale do seu território. Quanto à especificidade, esse subsídio |
+A | (C) é específico, pela limitação a uma região delimitada. |
+O | (A) não é específico, pois alcança vários setores. |
+O | (B) só será específico se exigir exportação. |
+O | (D) não é específico, por equivaler a uma alíquota tributária geral. |
+O | (E) só será específico se exigir uso de insumo nacional. |
+I | Você marcou A; gabarito C. Causa: não sabia. Alcançar vários setores não basta. Quem está fora do vale não tem acesso, e a limitação a uma região delimitada já torna o subsídio específico. Fonte: Decreto 10.839/2021, art. 11; nota P2 - Comércio Internacional, heading Especificidade e as classificações. [[P2 - Comércio Internacional#Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)]] |
+
+T | 25/12 16:59 · Critério objetivo, automático e horizontal: não específico, logo não acionável |
+MCQ | Lei de um país concede benefício automático a toda empresa com até 50 empregados, de qualquer setor. O critério é verificável e rigorosamente cumprido. No Brasil, à luz das regras de defesa comercial, esse subsídio |
+A | (B) não é específico nem acionável. |
+O | (A) é específico, pois exclui as empresas maiores. |
+O | (C) não é específico, mas é acionável. |
+O | (D) é proibido, pois distingue empresas pelo porte. |
+O | (E) é específico, mas não é acionável. |
+I | Você marcou C; gabarito B. Causa: desatenção. A primeira metade estava certa: número de empregados é critério objetivo e horizontal. Mas só o subsídio específico é acionável e sujeito a medida compensatória. Sem especificidade, a via se fecha. Fonte: Decreto 10.839/2021, arts. 10, II e § 1º, e 14; nota P2 - Comércio Internacional, heading Especificidade e as classificações. [[P2 - Comércio Internacional#Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)]] |
+
+T | 25/12 16:59 · Vantagem dada a qualquer país vale para o produto similar de todos os membros, só deles |
+MCQ | O Brasil reduziu o imposto de importação do café torrado vindo do país W, que não é membro da OMC. Pela cláusula da nação mais favorecida, a redução |
+A | (C) estende-se ao produto similar de todos os membros da OMC. |
+O | (A) não se estende a ninguém, pois W não é membro. |
+O | (B) estende-se a todos os países, membros ou não. |
+O | (D) estende-se só aos membros que derem vantagem equivalente. |
+O | (E) estende-se a todos os produtos dos membros da OMC. |
+I | Você marcou B; gabarito C. Causa: não sabia. Quem recebeu a vantagem pode ser qualquer país. Quem tem direito à extensão é só o membro da OMC, e só para o produto similar. País fora da OMC não pode invocar a cláusula. Fonte: GATT 1947, art. I, § 1º; nota P2 - Comércio Internacional, heading Cláusula da nação mais favorecida. [[P2 - Comércio Internacional#Cláusula da nação mais favorecida (GATT, art. I)]] |
+
+T | 25/12 16:59 · Julgamento ex aequo et bono fecha o recurso de revisão ao TPR |
+MCQ | Por acordo das partes, o Tribunal Arbitral Ad Hoc julgou a controvérsia por equidade (ex aequo et bono). O Estado vencido quer recorrer ao Tribunal Permanente de Revisão. O recurso |
+A | (B) não cabe. |
+O | (A) cabe, para reexame de fatos e de direito. |
+O | (C) cabe, limitado a questões de direito. |
+O | (D) cabe, se o Grupo Mercado Comum autorizar. |
+O | (E) cabe, se o laudo não tiver sido unânime. |
+I | Você marcou C; gabarito B. Causa: desatenção. A regra geral é essa que foi marcada: o recurso se limita a questões de direito. Por isso mesmo ele não cabe aqui: o laudo por equidade não decidiu questão de direito, e não sobra nada para revisar. Fonte: Protocolo de Olivos (Decreto 4.982/2004); nota P2 - Comércio Internacional, heading Mercosul: solução de controvérsias. [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]] |
+
+T | 25/12 19:26 · Reunião ao menos a cada dois anos: Conferência Ministerial; nos intervalos, Conselho Geral |
+MCQ | Um diplomata prepara a reunião do órgão da OMC que reúne todos os membros ao menos uma vez a cada dois anos e decide sobre qualquer assunto dos acordos multilaterais. Trata-se |
+A | (A) da Conferência Ministerial. |
+O | (B) do Conselho Geral. |
+O | (C) da Secretaria. |
+O | (D) do Órgão de Solução de Controvérsias. |
+O | (E) do Conselho de Bens. |
+I | Você marcou B; gabarito A. Causa: desatenção. Os dois órgãos têm todos os membros, então isso não separa um do outro. O que separa é a frequência: a Conferência Ministerial se reúne ao menos uma vez a cada dois anos; o Conselho Geral se reúne quando cabível e exerce as funções dela nos intervalos. Fonte: Acordo Constitutivo da OMC, art. IV, §§ 1º e 2º; nota P2 - Comércio Internacional, heading Estrutura institucional e processo decisório da OMC. [[P2 - Comércio Internacional#Estrutura institucional e processo decisório da OMC (Acordo Constitutivo, arts. IV, VI, VIII e IX)]] |

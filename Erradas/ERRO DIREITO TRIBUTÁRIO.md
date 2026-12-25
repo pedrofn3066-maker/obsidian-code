@@ -68,7 +68,7 @@ tags:
 
 ### 25/12
 
-> [!calendar]- 📅 25/12/2026 (6 dúvidas · clique para expandir)
+> [!calendar]- 📅 25/12/2026 (8 dúvidas · clique para expandir)
 > > [!question]- 25/12 16:08 · Direito Tributário · Treino de Lei 12.741/2012: o que a nota fiscal informa pela /slot S2 (estilo FGV, item ilustrativo, sem lastro de prova) — Documento fiscal traz valor aproximado de todos os tributos que influem no preço, dos três níveis
 > > Na venda ao consumidor, o documento fiscal deve informar
 > >
@@ -194,6 +194,48 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Direito Tributário#Fiscalização e Dívida Ativa (LC 236/2026)]]
 > > > **Fonte:** CTN, art. 194-A (LC 236/2026); nota P2 - Direito Tributário, heading Fiscalização e Dívida Ativa
+>
+> > [!question]- 25/12 16:59 · Direito Tributário · Treino de Dação em bens criada por lei estadual pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — ADI 2.405: Estado pode criar por lei própria, ordinária ou complementar, a dação em móveis e imóveis
+> > Um Estado quer criar, para seus créditos tributários, nova modalidade de extinção por dação em bens. Segundo a jurisprudência do STF, essa modalidade
+> >
+> > (A) viola o conceito de tributo, que deve ser pago em moeda.
+> > (B) só pode abranger imóveis, por lei complementar estadual.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">viola o CTN, que só admite a dação em imóveis.</mark>
+> > (D) só pode abranger móveis, por lei complementar estadual.
+> > (E) <mark style="background:#affad1">pode abranger móveis e imóveis, por lei estadual complementar ou ordinária.</mark>
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 E
+> >
+> > > [!success] ✅ Resposta — E
+> > > O CTN só prevê a dação em imóveis, mas não proíbe outras. Na ADI 2.405, o STF decidiu que o ente pode criar formas de quitar os próprios créditos por lei sua, sem reserva de lei complementar federal.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Ler a previsão do CTN como proibição do resto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Os cinco elementos do art. 3º (detalhados)]]
+> > > **Fonte:** STF, ADI 2.405/RS; CTN, art. 156, XI; nota P2 - Direito Tributário, linhas 125, 128 e 3807
+>
+> > [!question]- 25/12 16:59 · Direito Tributário · Treino de EC 132: Imposto Seletivo, IPI e contribuição estadual pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — IS pode repetir fato gerador e base; IPI zero em 2027 tem exceção da Zona Franca
+> > I. O Imposto Seletivo poderá ter o mesmo fato gerador e a mesma base de cálculo de outros tributos. II. O IPI terá alíquota zero em todo o país a partir de 2027. III. A reforma previu contribuições estaduais transitórias sobre produtos primários e semielaborados. Está correto o que se afirma em
+> >
+> > (A) I, apenas.
+> > (B) I e II, apenas.
+> > (C) <mark style="background:#affad1">I e III, apenas.</mark>
+> > (D) II e III, apenas.
+> > (E) <mark style="background:rgba(163, 67, 31, 0.2)">II, apenas.</mark>
+> >
+> > **Marquei:** 🟥 E · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > O item II falha no 'em todo o país': o IPI continua para produtos com industrialização incentivada na Zona Franca de Manaus. O I e o III estão no texto constitucional: o Imposto Seletivo pode repetir fato gerador e base, e os Estados que tinham fundos ligados ao ICMS podem cobrar a contribuição até 31/12/2043.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aceitar a afirmação sem exceção sobre o IPI.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Direito Tributário#Reforma Tributária: EC 132/2023, LC 214/2025 e LC 227/2026]]
+> > > **Fonte:** CF, art. 153, § 6º, V; ADCT, arts. 126, III, e 136; nota P2 - Reforma Tributária, linhas 756, 1140 e 1182
 
 ### 24/12
 

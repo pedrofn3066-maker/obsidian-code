@@ -20,7 +20,7 @@ tags:
 
 ### 25/12
 
-> [!calendar]- 📅 25/12/2026 (1 dúvida · clique para expandir)
+> [!calendar]- 📅 25/12/2026 (8 dúvidas · clique para expandir)
 > > [!question]- 25/12 14:25 · Comércio Internacional · Treino de mercado de câmbio pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — liquidação em D+3 já é câmbio futuro
 > > A importadora Lírio contratou câmbio em uma segunda-feira para pagar um fornecedor estrangeiro. A liquidação ocorreu na quinta-feira da mesma semana, sem feriados no período. Quanto à classificação da operação, à definição da taxa e ao IOF-câmbio, assinale a afirmativa correta.
 > >
@@ -48,6 +48,153 @@ tags:
 > > > [!info] 🔗 Na matéria
 > > > [[P2 - Comércio Internacional#Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos]]
 > > > **Fonte:** `MATERIAS/P2 - Comércio Internacional.md:3378` e `:3386` · IOF: `MATERIAS/P2 - Legislação Tributária Federal.md:7554`
+>
+> > [!question]- 25/12 16:59 · Comércio Internacional · Treino de Subsídio não específico não é acionável pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — Critério objetivo, automático e horizontal: não específico, logo não acionável
+> > Lei de um país concede benefício automático a toda empresa com até 50 empregados, de qualquer setor. O critério é verificável e rigorosamente cumprido. No Brasil, à luz das regras de defesa comercial, esse subsídio
+> >
+> > (A) é específico, pois exclui as empresas maiores.
+> > (B) <mark style="background:#affad1">não é específico nem acionável.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">não é específico, mas é acionável.</mark>
+> > (D) é proibido, pois distingue empresas pelo porte.
+> > (E) é específico, mas não é acionável.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A primeira metade estava certa: número de empregados é critério objetivo e horizontal. Mas só o subsídio específico é acionável e sujeito a medida compensatória. Sem especificidade, a via se fecha.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Separar especificidade de acionabilidade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)]]
+> > > **Fonte:** Decreto 10.839/2021, arts. 10, II e § 1º, e 14; nota P2 - Comércio Internacional, heading Especificidade e as classificações
+>
+> > [!question]- 25/12 16:59 · Comércio Internacional · Treino de Nação mais favorecida: vantagem dada a não membro pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — Vantagem dada a qualquer país vale para o produto similar de todos os membros, só deles
+> > O Brasil reduziu o imposto de importação do café torrado vindo do país W, que não é membro da OMC. Pela cláusula da nação mais favorecida, a redução
+> >
+> > (A) não se estende a ninguém, pois W não é membro.
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">estende-se a todos os países, membros ou não.</mark>
+> > (C) <mark style="background:#affad1">estende-se ao produto similar de todos os membros da OMC.</mark>
+> > (D) estende-se só aos membros que derem vantagem equivalente.
+> > (E) estende-se a todos os produtos dos membros da OMC.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Quem recebeu a vantagem pode ser qualquer país. Quem tem direito à extensão é só o membro da OMC, e só para o produto similar. País fora da OMC não pode invocar a cláusula.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Confundir quem dispara a cláusula com quem se beneficia dela.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Cláusula da nação mais favorecida (GATT, art. I)]]
+> > > **Fonte:** GATT 1947, art. I, § 1º; nota P2 - Comércio Internacional, heading Cláusula da nação mais favorecida
+>
+> > [!question]- 25/12 16:59 · Comércio Internacional · Treino de Subsídio proibido: dano na OMC e no Brasil pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — OMC dispensa o dano no subsídio proibido; a medida compensatória brasileira exige dano e nexo
+> > Quanto à prova de dano em caso de subsídio proibido,
+> >
+> > (A) <mark style="background:#affad1">a OMC a dispensa, mas a medida compensatória brasileira a exige.</mark>
+> > (B) a OMC a exige, mas a medida compensatória brasileira a dispensa.
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">a OMC e a medida compensatória brasileira a exigem.</mark>
+> > (D) a OMC e a medida compensatória brasileira a dispensam.
+> > (E) a OMC a exige só quando o subsídio passa de 5%.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Na OMC, o subsídio proibido é contestável por si, sem prova de dano. No Brasil, ser proibido só garante a especificidade; a medida compensatória ainda depende de dano à indústria e nexo.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aplicar a regra brasileira à OMC.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)]]
+> > > **Fonte:** Decreto 10.839/2021, arts. 13, § 3º, e 14; Acordo SMC; nota P2 - Comércio Internacional, heading Especificidade e as classificações
+>
+> > [!question]- 25/12 16:59 · Comércio Internacional · Treino de Acesso direto ao Tribunal Permanente de Revisão pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — Acordo expresso após as negociações diretas: instância única, fatos e direito, sem passar pelo GMC
+> > Encerradas as negociações diretas sem acordo, dois Estados Partes concordam expressamente em levar a controvérsia direto ao Tribunal Permanente de Revisão. Esse acesso
+> >
+> > (A) é vedado, pois o tribunal só julga recursos.
+> > (B) <mark style="background:#affad1">é admitido, em instância única, com exame de fatos e de direito.</mark>
+> > (C) é admitido, em instância única, limitado a questões de direito.
+> > (D) <mark style="background:rgba(163, 67, 31, 0.2)">é admitido, desde que o Grupo Mercado Comum já tenha atuado.</mark>
+> > (E) é admitido, com recurso posterior ao Tribunal Arbitral Ad Hoc.
+> >
+> > **Marquei:** 🟥 D · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > Só duas coisas são exigidas: negociações diretas encerradas e acordo expresso. O Grupo Mercado Comum é etapa facultativa. Como não houve julgamento anterior, o tribunal examina fatos e direito.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Tratar a atuação do Grupo Mercado Comum como etapa obrigatória.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]
+> > > **Fonte:** Protocolo de Olivos (Decreto 4.982/2004); nota P2 - Comércio Internacional, heading Mercosul: solução de controvérsias
+>
+> > [!question]- 25/12 16:59 · Comércio Internacional · Treino de Subsídio regional é específico pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — Limitado a empresas de uma região delimitada: específico
+> > Um governo subsidia apenas as indústrias instaladas em certo vale do seu território. Quanto à especificidade, esse subsídio
+> >
+> > (A) <mark style="background:rgba(163, 67, 31, 0.2)">não é específico, pois alcança vários setores.</mark>
+> > (B) só será específico se exigir exportação.
+> > (C) <mark style="background:#affad1">é específico, pela limitação a uma região delimitada.</mark>
+> > (D) não é específico, por equivaler a uma alíquota tributária geral.
+> > (E) só será específico se exigir uso de insumo nacional.
+> >
+> > **Marquei:** 🟥 A · **Gabarito:** 🟩 C
+> >
+> > > [!success] ✅ Resposta — C
+> > > Alcançar vários setores não basta. Quem está fora do vale não tem acesso, e a limitação a uma região delimitada já torna o subsídio específico.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Olhar só para o setor e esquecer o lugar.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Especificidade e as classificações: proibido, recorrível, irrecorrível, acionável (Decreto 10.839/2021, arts. 10 a 14)]]
+> > > **Fonte:** Decreto 10.839/2021, art. 11; nota P2 - Comércio Internacional, heading Especificidade e as classificações
+>
+> > [!question]- 25/12 16:59 · Comércio Internacional · Treino de Laudo por equidade não admite recurso pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — Julgamento ex aequo et bono fecha o recurso de revisão ao TPR
+> > Por acordo das partes, o Tribunal Arbitral Ad Hoc julgou a controvérsia por equidade (ex aequo et bono). O Estado vencido quer recorrer ao Tribunal Permanente de Revisão. O recurso
+> >
+> > (A) cabe, para reexame de fatos e de direito.
+> > (B) <mark style="background:#affad1">não cabe.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">cabe, limitado a questões de direito.</mark>
+> > (D) cabe, se o Grupo Mercado Comum autorizar.
+> > (E) cabe, se o laudo não tiver sido unânime.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > A regra geral é essa que foi marcada: o recurso se limita a questões de direito. Por isso mesmo ele não cabe aqui: o laudo por equidade não decidiu questão de direito, e não sobra nada para revisar.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Aplicar a regra geral do recurso ao laudo por equidade.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Mercosul: solução de controvérsias — evolução, escolha de foro e fases do Protocolo de Olivos (negociações diretas, GMC, TAH e TPR)]]
+> > > **Fonte:** Protocolo de Olivos (Decreto 4.982/2004); nota P2 - Comércio Internacional, heading Mercosul: solução de controvérsias
+>
+> > [!question]- 25/12 19:26 · Comércio Internacional · Treino de Conferência Ministerial × Conselho Geral pela /slot S3 (estilo FGV, item ilustrativo, sem lastro de prova) — Reunião ao menos a cada dois anos: Conferência Ministerial; nos intervalos, Conselho Geral
+> > Um diplomata prepara a reunião do órgão da OMC que reúne todos os membros ao menos uma vez a cada dois anos e decide sobre qualquer assunto dos acordos multilaterais. Trata-se
+> >
+> > (A) <mark style="background:#affad1">da Conferência Ministerial.</mark>
+> > (B) <mark style="background:rgba(163, 67, 31, 0.2)">do Conselho Geral.</mark>
+> > (C) da Secretaria.
+> > (D) do Órgão de Solução de Controvérsias.
+> > (E) do Conselho de Bens.
+> >
+> > **Marquei:** 🟥 B · **Gabarito:** 🟩 A
+> >
+> > > [!success] ✅ Resposta — A
+> > > Os dois órgãos têm todos os membros, então isso não separa um do outro. O que separa é a frequência: a Conferência Ministerial se reúne ao menos uma vez a cada dois anos; o Conselho Geral se reúne quando cabível e exerce as funções dela nos intervalos.
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Decidir por 'todos os membros', que vale para os dois.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Comércio Internacional#Estrutura institucional e processo decisório da OMC (Acordo Constitutivo, arts. IV, VI, VIII e IX)]]
+> > > **Fonte:** Acordo Constitutivo da OMC, art. IV, §§ 1º e 2º; nota P2 - Comércio Internacional, heading Estrutura institucional e processo decisório da OMC
 
 ### 24/12
 

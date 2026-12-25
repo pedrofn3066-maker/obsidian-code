@@ -15,7 +15,7 @@ nota: "P2 - Direito Tributário"
 secao: "Transparência (art. 150, §5º) — Lei 12.741/2012"
 conceito: "Lei 12.741/2012: documento fiscal informa o valor aproximado da totalidade dos tributos federais, estaduais e municipais"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando

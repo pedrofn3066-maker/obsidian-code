@@ -351,15 +351,6 @@ O | (D) O vale-transporte integra a base de cálculo da contribuição. |
 O | (E) Se o vencimento cair em dia não útil, o pagamento passa para o primeiro dia útil seguinte. |
 I | Você marcou E; gabarito B. Causa: não sabia. A cooperativa que usa as exclusões no mês recolhe sobre a receita e também sobre a folha. O vencimento é o 25º dia do mês subsequente; se não for dia útil, o pagamento é antecipado, não adiado como diz a letra E. Fonte: P2 - Legislação Tributária Federal:6062-6064 (IN RFB 2.121/2022, arts. 301, § 1º, e 305, parágrafo único). [[P2 - Legislação Tributária Federal#PIS/PASEP sobre folha de salários: fato gerador, 10 entidades contribuintes, base (Lei 8.212), imunidade e prazo (MP 2.158-35/2001, art. 13; IN RFB 2.121/2022, arts. 8º e 300 a 305)]] |
 
-T | 24/12 15:52 · denúncia a qualquer tempo, efeitos em 1º de janeiro |
-MCQ | O Município Alfa quer celebrar convênio com a União para fiscalizar, lançar de ofício e cobrar o ITR. Assinale a afirmativa correta. |
-A | (A) O termo de opção é exercido só por meio eletrônico, com certificado digital válido. |
-O | (B) A celebração depende de anuência prévia do Ministério das Cidades. |
-O | (C) Alfa poderá conceder isenções do ITR por lei municipal específica. |
-O | (D) Alfa poderá dispor sobre as obrigações acessórias do ITR em legislação própria. |
-O | (E) Alfa só poderá denunciar o convênio a partir do exercício seguinte ao da adesão. |
-I | Você marcou E; gabarito A. Causa: não sabia. O termo de opção é exclusivamente eletrônico, com certificado digital. A denúncia pode ser feita a qualquer tempo; o que espera 1º de janeiro do ano seguinte são os efeitos dela. A letra E trocou o momento da denúncia pelo momento dos efeitos. Fonte: P2 - Legislação Tributária Federal:8264-8265 (Decreto 6.433/2008, arts. 10, §§ 1º e 2º, e 11). [[P2 - Legislação Tributária Federal#ITR: convênio com Municípios e DF — capacidade ativa e totalidade da arrecadação (Lei 11.250/2005, art. 1º; Decreto 6.433/2008, arts. 10 a 13)]] |
-
 T | 24/12 15:52 · 5% só sobre o excedente |
 MCQ | Em 2026, Marta, pessoa física, aportou R$ 400.000,00 em um VGBL da seguradora X e R$ 300.000,00 em outro, da seguradora Y. O IOF devido sobre os aportes do ano é de |
 A | (C) R$ 5.000,00. |

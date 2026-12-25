@@ -19,8 +19,8 @@ causa: ""
 nivel: "iniciante"
 lote: "P1"
 situacao: ainda errando
-volta_em: 2026-12-24
-erros_heading: 8
+volta_em: 2026-12-26
+erros_heading: 10
 ---
 # laudo ex aequo et bono é obrigatório e não admite recurso de revisão ao TPR
 
