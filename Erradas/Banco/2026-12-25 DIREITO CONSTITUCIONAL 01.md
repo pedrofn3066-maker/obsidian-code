@@ -15,7 +15,7 @@ nota: "P1 - Direito Constitucional"
 secao: "Dos Precatórios (art. 100 da CF/1988)"
 conceito: "concessões e PPP fora dos precatórios: paga-se pelo contrato; esgotado o prazo judicial, cabe sequestro"
 conf: "?"
-causa: "chute"
+causa: "não sabia"
 nivel: "intermediário"
 lote: "R1"
 situacao: ainda errando

@@ -426,3 +426,12 @@ O | (B) A revenda não é tributada, pois a contribuição já incidiu na import
 O | (D) O valor devido na revenda é pago no próprio dia de cada venda. |
 O | (E) A cobrança da contribuição devida na revenda compete à ANP. |
 I | Você marcou B; gabarito C. A CIDE é plurifásica: incide na importação e também na comercialização no mercado interno. Para não pesar em cascata, deduz-se da CIDE da revenda a que foi paga na importação. A letra B troca a dedução por não incidência. Fonte: P2 - Legislação Tributária Federal:8568 e 8579-8581 (Lei 10.336/2001, arts. 3º e 7º, I); PDF 15. CIDE e CSLL, p. 6. [[P2 - Legislação Tributária Federal#CIDE-Combustíveis: não cumulatividade, dedução de PIS/Cofins, pagamento e administração (Lei 10.336, arts. 5º, § 7º, 6º a 8º e 13)]] |
+
+T | 25/12 14:35 · o IOF-câmbio é devido na liquidação, não na contratação |
+MCQ | A Cia. Safira contratou câmbio em uma quinta-feira, com liquidação na segunda-feira seguinte, sem feriados no período. Assinale a afirmativa correta sobre a operação. |
+A | (B) É pronta, a taxa foi definida na quinta-feira e o IOF tornou-se devido na segunda-feira. |
+O | (A) É futura, a taxa foi definida na quinta-feira e o IOF tornou-se devido na segunda-feira. |
+O | (C) É pronta, e tanto a taxa quanto o IOF se definiram na quinta-feira. |
+O | (D) É futura, e tanto a taxa quanto o IOF se definiram na segunda-feira. |
+O | (E) É pronta, e tanto a taxa quanto o IOF se definiram na segunda-feira. |
+I | Você marcou C; gabarito B. Causa: desatenção. O fato gerador do IOF-câmbio é a entrega da moeda, que ocorre na liquidação. A contratação só define a taxa. De quinta a segunda são 2 dias úteis, portanto câmbio pronto. A (C) acerta a classificação e a taxa, mas antecipa o IOF para o dia do contrato. Fonte: `MATERIAS/P2 - Legislação Tributária Federal.md:7554` e `:7563` (RIOF, art. 11, parágrafo único) · `MATERIAS/P2 - Comércio Internacional.md:3378`. [[P2 - Legislação Tributária Federal#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]] |

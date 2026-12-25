@@ -15,7 +15,7 @@ nota: "P2 - Legislação Aduaneira"
 secao: "Direito aduaneiro e fontes (CF, art. 22, VIII)"
 conceito: "Direito Aduaneiro é ramo autônomo: há perdimento sem prejuízo à arrecadação"
 conf: ""
-causa: ""
+causa: "não sabia"
 nivel: "intermediário"
 lote: "R1"
 situacao: ainda errando

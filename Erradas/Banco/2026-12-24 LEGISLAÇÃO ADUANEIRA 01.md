@@ -19,7 +19,7 @@ causa: "ilusão de saber"
 nivel: "intermediário"
 lote: "P1"
 situacao: acertou depois
-volta_em: 2026-12-27
+volta_em: 2026-12-29
 erros_heading: 3
 ---
 # o RA consolida as leis esparsas, não as revoga

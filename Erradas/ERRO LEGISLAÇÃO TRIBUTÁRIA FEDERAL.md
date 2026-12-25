@@ -18,6 +18,36 @@ tags:
 
 *(Dúvidas tiradas com `/tirar-duvida`, com a questão e o apontamento. Uma por callout, agrupadas por dia: o dia mais novo fica no topo e cada dia é um bloco recolhível.)*
 
+### 25/12
+
+> [!calendar]- 📅 25/12/2026 (1 dúvida · clique para expandir)
+> > [!question]- 25/12 14:35 · Legislação Tributária Federal · Treino de IOF-câmbio pela /revisao (estilo FGV, item ilustrativo, sem lastro de prova) — o IOF-câmbio é devido na liquidação, não na contratação
+> > A Cia. Safira contratou câmbio em uma quinta-feira, com liquidação na segunda-feira seguinte, sem feriados no período. Assinale a afirmativa correta sobre a operação.
+> >
+> > (A) É futura, a taxa foi definida na quinta-feira e o IOF tornou-se devido na segunda-feira.
+> > (B) <mark style="background:#affad1">É pronta, a taxa foi definida na quinta-feira e o IOF tornou-se devido na segunda-feira.</mark>
+> > (C) <mark style="background:rgba(163, 67, 31, 0.2)">É pronta, e tanto a taxa quanto o IOF se definiram na quinta-feira.</mark>
+> > (D) É futura, e tanto a taxa quanto o IOF se definiram na segunda-feira.
+> > (E) É pronta, e tanto a taxa quanto o IOF se definiram na segunda-feira.
+> >
+> > **Marquei:** 🟥 C · **Gabarito:** 🟩 B
+> >
+> > > [!success] ✅ Resposta — B
+> > > O fato gerador do IOF-câmbio é a ==entrega da moeda==, que ocorre na <span class="g-cond">liquidação</span>. A contratação só define a taxa. De quinta a segunda são 2 dias úteis, portanto câmbio pronto. A (C) acerta a classificação e a taxa, mas antecipa o IOF para o dia do contrato.
+> >
+> > > [!example]- 🧩 Quadro
+> > > | Momento | O que se define |
+> > > | --- | --- |
+> > > | Contratação | taxa de câmbio |
+> > > | Liquidação | entrega da moeda e IOF |
+> >
+> > > [!warning] ⚠️ Pegadinha da banca
+> > > Juntar taxa e IOF no mesmo dia. São dois momentos: contrato define a taxa, entrega gera o imposto.
+> >
+> > > [!info] 🔗 Na matéria
+> > > [[P2 - Legislação Tributária Federal#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]]
+> > > **Fonte:** `MATERIAS/P2 - Legislação Tributária Federal.md:7554` e `:7563` (RIOF, art. 11, parágrafo único) · `MATERIAS/P2 - Comércio Internacional.md:3378`
+
 ### 24/12
 
 > [!calendar]- 📅 24/12/2026 (22 dúvidas · clique para expandir)

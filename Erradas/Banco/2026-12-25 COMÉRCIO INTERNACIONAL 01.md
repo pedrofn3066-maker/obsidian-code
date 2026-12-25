@@ -15,7 +15,7 @@ nota: "P2 - Comércio Internacional"
 secao: "Mercado de câmbio e taxas cambiais: agentes, cotação do certo × incerto, regimes, classificações e prazos"
 conceito: "câmbio pronto até 2 dias úteis, futuro acima; taxa definida na contratação e IOF devido na liquidação"
 conf: ""
-causa: ""
+causa: "desatenção"
 nivel: "avançado"
 lote: "R3"
 situacao: ainda errando

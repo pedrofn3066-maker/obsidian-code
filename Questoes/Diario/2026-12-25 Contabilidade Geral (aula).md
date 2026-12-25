@@ -9,7 +9,7 @@ slot:
 total: 2
 acertos: 1
 tempo_min: 4
-erro_tipo:
+erro_tipo: desconhecimento
 banca: FGV
 origem: aula
 tec:

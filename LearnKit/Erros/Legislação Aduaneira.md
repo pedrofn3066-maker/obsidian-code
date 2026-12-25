@@ -278,4 +278,4 @@ O | (A) V – V – F |
 O | (B) V – F – V |
 O | (C) F – F – V |
 O | (E) F – V – F |
-I | Você marcou C; gabarito D. O Direito Aduaneiro protege o controle do comércio exterior, não só o caixa: segurança nacional, saúde e concorrência leal. Por isso há infração com perdimento sem prejuízo à arrecadação, como a interposição fraudulenta de terceiros. A (C) acerta a primeira e a terceira, mas trata a segunda como falsa. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:44` e `:46` · PDF (Estratégia, p. 30-31). [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]] |
+I | Você marcou C; gabarito D. Causa: não sabia. O Direito Aduaneiro protege o controle do comércio exterior, não só o caixa: segurança nacional, saúde e concorrência leal. Por isso há infração com perdimento sem prejuízo à arrecadação, como a interposição fraudulenta de terceiros. A (C) acerta a primeira e a terceira, mas trata a segunda como falsa. Fonte: `MATERIAS/P2 - Legislação Aduaneira.md:44` e `:46` · PDF (Estratégia, p. 30-31). [[P2 - Legislação Aduaneira#Direito aduaneiro e fontes (CF, art. 22, VIII)]] |

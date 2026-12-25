@@ -9,10 +9,10 @@ assuntos:
   - "IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)"
   - "CSLL: indedutibilidade e regras comuns ao IRPJ (Lei 9.316/1996, art. 1º; RE 582.525; Lei 8.981/1995, art. 57; Lei 9.430/1996, art. 28)"
 slot:
-total: 5
+total: 6
 acertos: 5
-tempo_min: 12
-erro_tipo:
+tempo_min: 13
+erro_tipo: desatencao
 banca: FGV
 origem: aula
 tec:
@@ -21,6 +21,6 @@ obs: "Gerado de Questoes/Aula/2026-12-25.md pela /aula. Itens inéditos curtos, 
 
 ## Erros a revisar
 
-- Nenhum.
+- IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17) — 1/2
 
 Log completo: [[2026-12-25]] (`Questoes/Aula/`).

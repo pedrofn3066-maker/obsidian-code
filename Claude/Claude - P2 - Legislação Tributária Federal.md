@@ -8,6 +8,24 @@ tags:
 
 ## 💭 Dúvidas respondidas
 
+### 25/12
+
+> [!question]- 25/12/2026 · P2 - Legislação Tributária Federal · o IOF-câmbio é devido na liquidação, não na contratação (análise enxuta do lote R4 da /revisao)
+> **Explicação do Tutor:**
+> Contratou: define a ==taxa==.
+> Liquidou: entregou a moeda e ==deve o IOF==.
+> Vale para câmbio pronto e futuro.
+> O prazo de 2 dias se conta em dias úteis.
+>
+> > [!example]- 📊 Quadro de Confronto
+> > | Momento | O que se define |
+> > | --- | --- |
+> > | Contratação | taxa de câmbio |
+> > | Liquidação | entrega da moeda e IOF |
+>
+> > [!info]- 🔗 Na matéria
+> > [[P2 - Legislação Tributária Federal#IOF-câmbio: fato gerador na liquidação, contribuinte, responsável, base e cobrança (RIOF, arts. 11 a 14 e 17)]] — `MATERIAS/P2 - Legislação Tributária Federal.md:7554` e `:7563` (RIOF, art. 11, parágrafo único) · `MATERIAS/P2 - Comércio Internacional.md:3378`
+
 ### 24/12
 
 > [!question]- 24/12/2026 · P2 - Legislação Tributária Federal · condomínio paga só sobre a folha (análise enxuta do lote P3 da /slot S2)
